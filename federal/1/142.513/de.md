@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2006-303-20220601-de-xml-1.xml"
+version: "2022-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20221122/de/xml/fedlex-data-admin-ch-eli-cc-2006-303-20221122-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Zentrale Migrationsinformationssystem
 
 (ZEMIS-Verordnung)
 
-vom 12. April 2006 (Stand am 1. Juni 2022)
+vom 12. April 2006 (Stand am 22. November 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -40,19 +40,20 @@ Diese Verordnung regelt für das Zentrale Migrationsinformationssystem (ZEMIS), 
 In dieser Verordnung bedeuten:
 
 - a.
-  Daten des Ausländerbereichs: Personendaten, die im Rahmen der Aufgaben nach den folgenden Erlassen bearbeitet werden:
-  - 1.[^2] Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^3] (AIG)[^4],
-  - 2.[^5] Bürgerrechtsgesetz vom 20. Juni 2014[^6] (BüG),
-  - 3. Abkommen vom 21. Juni 1999[^7]<sup></sup>zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen EU),
-  - 4. Abkommen vom 21. Juni 2001[^8] zur Änderung des EFTA-Übereinkommens (Freizügigkeitsabkommen EFTA),
-  - 5.[^9] die Schengen- und Dublin-Assoziierungsabkommen; diese Abkommen sind in Anhang 4 aufgeführt,
-  - 6.[^10] Abkommen vom 25. Februar 2019[^11] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens;
+  Daten des Ausländerbereichs: Personendaten, die im Rahmen der Aufgaben nach den folgenden Erlassen oder Bestimmungen bearbeitet werden:[^2]
+  - 1.[^3] Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^4] (AIG)[^5],
+  - 2.[^6] Bürgerrechtsgesetz vom 20. Juni 2014[^7] (BüG),
+  - 3. Abkommen vom 21. Juni 1999[^8]<sup></sup>zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen EU),
+  - 4. Abkommen vom 21. Juni 2001[^9] zur Änderung des EFTA-Übereinkommens (Freizügigkeitsabkommen EFTA),
+  - 5.[^10] die Schengen- und Dublin-Assoziierungsabkommen; diese Abkommen sind in Anhang 4 aufgeführt,
+  - 6.[^11] Abkommen vom 25. Februar 2019[^12] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens,
+  - 7.[^13] Artikel 66*a* und 66*a*<sup>bis</sup> Schweizerisches Strafgesetzbuch (StGB)[^14] sowie Artikel 49*a* und 49*a*<sup>bis</sup> Militärstrafgesetz vom 13. Juni 1927[^15] (MStG);
 - b.
   Daten des Asylbereichs: Personendaten, die im Rahmen der Aufgaben nach den folgenden Erlassen bearbeitet werden:
-  - 1. Asylgesetz vom 26. Juni 1998[^12] (AsylG),
-  - 2. Abkommen vom 28. Juli 1951[^13] über die Rechtsstellung der Flüchtlinge,
-  - 3. Übereinkommen vom 28. September 1954[^14] über die Rechtsstellung der Staatenlosen,
-  - 4.[^15] die Dublin-Assoziierungsabkommen;
+  - 1. Asylgesetz vom 26. Juni 1998[^16] (AsylG),
+  - 2. Abkommen vom 28. Juli 1951[^17] über die Rechtsstellung der Flüchtlinge,
+  - 3. Übereinkommen vom 28. September 1954[^18] über die Rechtsstellung der Staatenlosen,
+  - 4.[^19] die Dublin-Assoziierungsabkommen;
 - c. Ausländerinnen und Ausländer: Personen aus dem Ausländer- und Asylbereich;
 - d. Verschwinden: Personen aus dem Asylbereich, welche sich beim zuständigen Aufnahme-Kanton nicht gemeldet haben oder während eines laufenden Asylverfahrens an ihrem Aufenthaltsort nicht mehr zu erreichen sind;
 - e. Wiederauftauchen: Personen aus dem Asylbereich, die als verschwunden galten, sich erneut bei den zuständigen Behörden melden oder während eines laufenden Asylverfahrens an ihrem Aufenthaltsort erneut erreichbar sind.
@@ -65,12 +66,12 @@ In dieser Verordnung bedeuten:
 
 ZEMIS umfasst folgende Subsysteme:
 
-- a.[^16] …
-- b.[^17] ein automatisiertes Personendossier- und Dokumentationssystem (ZEMIS-eDossier).
+- a.[^20] …
+- b.[^21] ein automatisiertes Personendossier- und Dokumentationssystem (ZEMIS-eDossier).
 
-<sup>2</sup> Eine Suche in ZEMIS führt zu einer Online-Abfrage innerhalb des automatisierten Polizeifahndungssystems (RIPOL).[^18]
+<sup>2</sup> Eine Suche in ZEMIS führt zu einer Online-Abfrage innerhalb des automatisierten Polizeifahndungssystems (RIPOL).[^22]
 
-<sup>3</sup> Für die Rechnungsverwaltung verfügt ZEMIS über eine Schnittstelle zum vom Staatssekretariat für Migration (SEM) benutzten Finanzinformationssystem.[^19]
+<sup>3</sup> Für die Rechnungsverwaltung verfügt ZEMIS über eine Schnittstelle zum vom Staatssekretariat für Migration (SEM) benutzten Finanzinformationssystem.[^23]
 
 ###### Art. 4 Inhalt von ZEMIS (Art. 4 BGIAA)
 
@@ -87,19 +88,19 @@ Der allgemeine Teil mit den Stammdaten setzt sich aus Personendaten der folgende
 
 - a. Personalien der betroffenen Person (Namen, Vornamen, Aliasnamen, Geburtsdatum, Geschlecht, Staatsangehörigkeit, Zivilstand);
 - b. Personennummer;
-- c.[^20] AHV-Nummer.
+- c.[^24] AHV-Nummer.
 
-<sup>3</sup> In Anhang 1 werden die in ZEMIS enthaltenen Daten abschliessend aufgeführt und die Berechtigungen zur Abfrage und Bearbeitung der Daten festgelegt.[^21]
+<sup>3</sup> In Anhang 1 werden die in ZEMIS enthaltenen Daten abschliessend aufgeführt und die Berechtigungen zur Abfrage und Bearbeitung der Daten festgelegt.[^25]
 
-<sup>4</sup> …[^22]
+<sup>4</sup> …[^26]
 
 # 3. Abschnitt: Meldepflichten
 
-###### Art. 5[^23] Meldungen der kantonalen und kommunalen Behörden (Art. 7 Abs. 1 und 4 BGIAA)
+###### Art. 5[^27] Meldungen der kantonalen und kommunalen Behörden (Art. 7 Abs. 1 und 4 BGIAA)
 
 <sup>1</sup>
 
-Die kantonalen und kommunalen Ausländerbehörden sowie die kantonalen und kommunalen Arbeitsmarktbehörden melden unverzüglich:
+Die kantonalen und kommunalen Ausländerbehörden, die für den Vollzug der Landesverweisung zuständigen Behörden sowie die kantonalen und kommunalen Arbeitsmarktbehörden melden unverzüglich:[^28]
 
 - a. die erstmaligen Kurzaufenthalts- oder Aufenthaltsbewilligungen sowie deren Erneuerung, Verlängerung, Änderung oder Widerruf und die arbeitsmarktlichen Vorentscheide;
 - b. die Umwandlungen von Kurzaufenthaltsbewilligungen;
@@ -113,26 +114,28 @@ Die kantonalen und kommunalen Ausländerbehörden sowie die kantonalen und kommu
 - j. die ordentlichen Einbürgerungen, die Bürgerrechtsfeststellungen und die Nichtigkeitserklärungen;
 - k. die Änderungen und die Berichtigungen der Personalien;
 - l. die Adressen der um eine Bewilligung ersuchenden Arbeitgeberinnen und Arbeitgeber;
-- m. die entsandten Arbeitnehmerinnen und Arbeitnehmer nach Artikel 1 des Bundesgesetzes vom 8. Oktober 1999[^24] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie die übrigen Arbeitnehmerinnen und Arbeitnehmer und die selbständig Erwerbstätigen, die keine Kurzaufenthalts- oder Aufenthaltsbewilligung benötigen;
-- n. das Verschwinden sowie das Wiederauftauchen von Personen im Asylbereich.
+- m. die entsandten Arbeitnehmerinnen und Arbeitnehmer nach Artikel 1 des Bundesgesetzes vom 8. Oktober 1999[^29] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie die übrigen Arbeitnehmerinnen und Arbeitnehmer und die selbständig Erwerbstätigen, die keine Kurzaufenthalts- oder Aufenthaltsbewilligung benötigen;
+- n. das Verschwinden sowie das Wiederauftauchen von Personen im Asylbereich;
+- o.[^30] die Wegweisungsentscheide, jede Verzögerung oder Aussetzung des Vollzugs sowie deren Aufhebung;
+- p.[^31] die Landesverweisungen bei der Vollzugsanordnung, deren Aufschub und die Aufhebung des Aufschubs.
 
 <sup>2</sup> Die kantonalen und kommunalen Sozialhilfebehörden melden das Verschwinden sowie das Wiederauftauchen von Personen im Asylbereich.
 
-###### Art. 6 Meldungen weiterer Behörden[^25] (Art. 7 Abs. 1 und 2 BGIAA)[^26]
+###### Art. 6 Meldungen weiterer Behörden[^32] (Art. 7 Abs. 1 und 2 BGIAA)[^33]
 
 <sup>1</sup>
 
-Folgende Behörden melden folgende Daten:[^27]
+Folgende Behörden melden folgende Daten:[^34]
 
-- a.[^28] das Staatssekretariat des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), die schweizerischen Auslandvertretungen sowie die Missionen: die Personendaten nach den Weisungen des SEM im Zusammenhang mit der Erteilung von Visa, soweit diese Personendaten für die Erfüllung der Aufgaben nach dem AIG[^29] und nach den Schengen-Assoziierungsabkommen[^30] benötigt werden;
-- b. die Grenzposten: die Personendaten über Rückweisungen und die Erteilung von Ausnahmevisa. Das SEM[^31] erlässt hierüber Weisungen;
+- a.[^35] das Staatssekretariat des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), die schweizerischen Auslandvertretungen sowie die Missionen: die Personendaten nach den Weisungen des SEM im Zusammenhang mit der Erteilung von Visa, soweit diese Personendaten für die Erfüllung der Aufgaben nach dem AIG[^36] und nach den Schengen-Assoziierungsabkommen[^37] benötigt werden;
+- b. die Grenzposten: die Personendaten über Rückweisungen und die Erteilung von Ausnahmevisa. Das SEM[^38] erlässt hierüber Weisungen;
 - c. die zuständigen Behörden des Bundes und der Kantone: die Listen von Ausländerinnen und Ausländern, bei denen eine vertiefte Prüfung von allfälligen Einreise- oder Aufenthaltsgesuchen erforderlich ist.
 
 <sup>2</sup> Das SEM kann Meldungen über Ausländerinnen und Ausländer aufnehmen, die aus der Schweiz ausgereist sind oder deren Aufenthaltsort nicht bekannt ist und die ihren öffentlich-rechtlichen Pflichten oder ihren Alimentenverpflichtungen nicht nachkommen.
 
-###### Art. 6a[^32] Daten zum Meldeverfahren im Hinblick auf eine kurzfristige Erwerbstätigkeit
+###### Art. 6a[^39] Daten zum Meldeverfahren im Hinblick auf eine kurzfristige Erwerbstätigkeit
 
-<sup>1</sup> Erfolgt die Meldung nach Artikel 6 des Entsendegesetzes vom 8. Oktober 1999[^33] oder Artikel 9 Absatz 1<sup>bis</sup> der Verordnung vom 22. Mai 2002[^34] über die Einführung des freien Personenverkehrs online, werden die entsprechenden Personendaten auf Servern des Eidgenössischen Justiz- und Polizeidepartements (EJPD) zwischengespeichert und dann an ZEMIS übermittelt.
+<sup>1</sup> Erfolgt die Meldung nach Artikel 6 des Entsendegesetzes vom 8. Oktober 1999[^40] oder Artikel 9 Absatz 1<sup>bis</sup> der Verordnung vom 22. Mai 2002[^41] über die Einführung des freien Personenverkehrs online, werden die entsprechenden Personendaten auf Servern des Eidgenössischen Justiz- und Polizeidepartements (EJPD) zwischengespeichert und dann an ZEMIS übermittelt.
 
 <sup>2</sup> Daten im Zwischenspeicher, die seit zwei Jahren nicht mehr aktualisiert worden sind, werden automatisch vernichtet.
 
@@ -142,15 +145,15 @@ Folgende Behörden melden folgende Daten:[^27]
 
 Die Personendaten können gemeldet werden:
 
-- a.[^35] online über die Webanwendung;
-- b.[^36] elektronisch über die entsprechenden Schnittstellen;
+- a.[^42] online über die Webanwendung;
+- b.[^43] elektronisch über die entsprechenden Schnittstellen;
 - c. in Papierform auf Meldeformularen.
 
 <sup>2</sup> Das SEM legt fest, unter welchen Voraussetzungen die Personendaten automatisiert gemeldet werden können und wie sie bei einer Online-Meldung vor der Übermittlung zu überprüfen sind (Plausibilitätstests).
 
-<sup>3</sup> Es erfasst die gemeldeten Daten unverzüglich in ZEMIS.[^37]
+<sup>3</sup> Es erfasst die gemeldeten Daten unverzüglich in ZEMIS.[^44]
 
-###### Art. 8[^38] Daten über Beschwerden (Art. 8 BGIAA)
+###### Art. 8[^45] Daten über Beschwerden (Art. 8 BGIAA)
 
 Das Bundesverwaltungsgericht übermittelt dem SEM regelmässig in elektronischer Form die Daten über den Eingang und über die Erledigung von Beschwerden.
 
@@ -161,49 +164,50 @@ Das Bundesverwaltungsgericht übermittelt dem SEM regelmässig in elektronischer
 Daten des Ausländerbereichs kann das SEM folgenden Behörden durch ein Abrufverfahren zugänglich machen:
 
 - a. den kantonalen und kommunalen Ausländerbehörden, den kantonalen und kommunalen Polizei-, Arbeitsmarkt- und Bürgerrechtsbehörden: für ihre Aufgaben im Ausländerbereich sowie den kantonalen und kommunalen Polizeibehörden zur Personenidentifikation;
+- a<sup>bis</sup>.[^46] den Behörden, die für den Vollzug der Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^47] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^48] zuständig sind, um sie als Ausschreibungen zum Zweck der Rückkehr oder zur Einreiseverweigerung im nationalen Teil des Schengener Informationssystems zu erfassen;
 - b.
   folgenden Stellen im Bundesamt für Polizei (fedpol):
-  - 1.[^39] Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 1997[^40] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) sowie zur Prüfung von Entfernungs- und Fernhaltemassnahmen nach dem AIG[^41],
-  - 2.[^42] der für das automatisierte Polizeifahndungssystem (RIPOL) zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom 15. Oktober 2008[^43],
-  - 3.[^44] den Dienststellen, welche für den Interpol-Schriftverkehr zuständig sind, sowie der Abteilung Einsatzzentrale: ausschliesslich zur Personenidentifikation in den Bereichen des interkantonalen und internationalen polizeilichen Nachrichtenaustausches, namentlich im Rahmen der Zusammenarbeit mit dem europäischen Polizeiamt (Europol), sowie zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz,
-  - 4.[^45]
+  - 1.[^49] Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 1997[^50] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) sowie zur Prüfung von Entfernungs- und Fernhaltemassnahmen nach dem AIG[^51],
+  - 2.[^52] der für das automatisierte Polizeifahndungssystem (RIPOL) zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom 15. Oktober 2008[^53],
+  - 3.[^54] den Dienststellen, welche für den Interpol-Schriftverkehr zuständig sind, der Abteilung Einsatzzentrale, dem SIRENE-Büro: ausschliesslich zur Personenidentifikation in den Bereichen des interkantonalen und internationalen polizeilichen Nachrichtenaustausches, namentlich im Rahmen der Zusammenarbeit mit dem europäischen Polizeiamt (Europol), sowie zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz,
+  - 4.[^55]
     den zuständigen Dienststellen der Bundeskriminalpolizei: ausschliesslich:
     - – zur Personenidentifikation im Zusammenhang mit der Amtshilfe, bei sicherheits- und gerichtspolizeilichen Ermittlungen und im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
     - – zur Prüfung der Eignung einer Person für ein Zeugenschutzprogramm und zur Durchführung von Gefährdungsanalysen,
   - 5. dem Dienst Ausweisschriften und Nachforschungen nach vermissten Personen: ausschliesslich für Nachforschungen im Zusammenhang mit dem Aufenthalt von Personen,
-  - 6.[^46] der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich zur Personenidentifikation nach Artikel 102 Absatz 1 AIG[^47],
-  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^48];
-- c.[^49]
+  - 6.[^56] der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich zur Personenidentifikation nach Artikel 102 Absatz 1 AIG[^57],
+  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^58];
+- c.[^59]
   folgenden Stellen im Bundesamt für Justiz:
-  - 1. der Abteilung Internationale Rechtshilfe im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^50] über internationale Rechtshilfe in Strafsachen,
-  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem Bundesgesetz vom 21. Dezember 2007[^51] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE);
-- d.[^52] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AIG;
-- e. den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle und zur Erteilung von Ausnahmevisa;
+  - 1. der Abteilung Internationale Rechtshilfe im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^60] über internationale Rechtshilfe in Strafsachen,
+  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem Bundesgesetz vom 21. Dezember 2007[^61] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE);
+- d.[^62] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AIG;
+- e.[^63] den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle, zur Erteilung von Ausnahmevisa und zur Ausschreibung der Ausreise von Personen, welche den Schengen-Raum verlassen müssen;
 - f. den schweizerischen Auslandvertretungen und Missionen: zur Prüfung der Visumgesuche und zur Erfüllung ihrer Aufgaben im Bereich des Schweizer Bürgerrechts;
-- g.[^53] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Prüfung und zum Entscheid über Visumgesuche im Zuständigkeitsbereich des Departements;
-- h. der Zentralen Ausgleichsstelle: zur Abklärung von Leistungsgesuchen sowie zur Zuteilung und Überprüfung der AHV-Nummer[^54];
+- g.[^64] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Prüfung und zum Entscheid über Visumgesuche im Zuständigkeitsbereich des Departements;
+- h. der Zentralen Ausgleichsstelle: zur Abklärung von Leistungsgesuchen sowie zur Zuteilung und Überprüfung der AHV-Nummer[^65];
 - i. den kantonalen Steuerbehörden: für ihre Aufgaben bei der Erhebung der Quellensteuer;
-- j. den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober 1999[^55] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 2003[^56] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
-- k.[^57] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^58] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^59];
-- l. den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich zur Gewährleistung der Sozialhilfe nach dem AsylG[^60];
-- m.[^61] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^62] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
-- n.[^63]
+- j. den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober 1999[^66] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 2003[^67] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
+- k.[^68] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^69] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^70];
+- l. den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich zur Gewährleistung der Sozialhilfe nach dem AsylG[^71];
+- m.[^72] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^73] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
+- n.[^74]
   dem Nachrichtendienst des Bundes (NDB):
-  - 1. zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des Nachrichtendienstgesetzes vom 25. September 2015[^64] (NDG),
-  - 2. zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^65], dem AIG und dem AsylG,
+  - 1. zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des Nachrichtendienstgesetzes vom 25. September 2015[^75] (NDG),
+  - 2. zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^76], dem AIG und dem AsylG,
   - 3. zur Prüfung von Entfernungs- und Fernhaltemassnahmen nach dem AIG;
-- o.[^66]
+- o.[^77]
   der Eidgenössischen Steuerverwaltung für ihre Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf den im Inland von steuerpflichtigen Personen gegen Entgelt erbrachten Leistungen (Inlandsteuer) und auf dem Bezug von Leistungen von Unternehmen mit Sitz im Ausland durch Empfängerinnen und Empfänger im Inland (Bezugsteuer) und bei der Durchführung der Verrechnungssteuer,
   - 2. bei der Durchführung von Strafverfahren sowie von Amts- und Rechtshilfeverfahren;
-- p.[^67]
-  dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^68] zur Erfüllung seiner Aufgaben:
+- p.[^78]
+  dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^79] zur Erfüllung seiner Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf der Einfuhr von Gegenständen (Einfuhrsteuer),
   - 2. im Bereich der Zollfahndung: zur Personenidentifikation;
-- q.[^69] …
-- r.[^70]
+- q.[^80] …
+- r.[^81]
   dem Bundesamt für Sozialversicherungen für seine Aufgaben:
-  - 1. als zuständige Behörde für Amtshilfe nach Artikel 76 Absatz 2 der Verordnung (EG) Nr. 883/2004[^71],
+  - 1. als zuständige Behörde für Amtshilfe nach Artikel 76 Absatz 2 der Verordnung (EG) Nr. 883/2004[^82],
   - 2. als Verbindungsstelle bei der Durchführung der Amtshilfe im Bereich der Familienleistungen nach den Artikeln 67–69 der Verordnung (EG) Nr. 883/2004.
 
 ###### Art. 10 Daten des Asylbereichs (Art. 9 Abs. 2 BGIAA)
@@ -213,39 +217,39 @@ Daten des Asylbereichs kann das SEM folgenden Behörden durch ein Abrufverfahren
 - a. den kantonalen und kommunalen Ausländerbehörden, den kantonalen und kommunalen Polizeibehörden, Asyl- und Flüchtlingskoordinationsstellen und Arbeitsmarktbehörden: für ihre Aufgaben im Asylbereich sowie den kantonalen und kommunalen Polizeibehörden zur Personenidentifikation;
 - b.
   folgenden Stellen von fedpol:
-  - 1.[^72] dem Rechtsdienst: ausschliesslich zum Erlass von Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem BWIS,
-  - 2.[^73] der für das RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom 15. Oktober 2008[^74],
-  - 3. den Dienststellen, welche für den Interpol Schriftverkehr zuständig sind, sowie der Einsatzzentrale: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches, namentlich im Rahmen der Zusammenarbeit mit dem europäischen Polizeiamt <br> (Europol),
-  - 4.[^75]
+  - 1.[^83] dem Rechtsdienst: ausschliesslich zum Erlass von Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem BWIS,
+  - 2.[^84] der für das RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom 15. Oktober 2008[^85],
+  - 3.[^86] den Dienststellen, welche für den Interpol-Schriftverkehr zuständig sind, der Abteilung Einsatzzentrale und dem SIRENE-Büro: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches, namentlich im Rahmen der Zusammenarbeit mit Europol,
+  - 4.[^87]
     den zuständigen Dienststellen der Bundeskriminalpolizei: ausschliesslich:
     - – zur Personenidentifikation im Zusammenhang mit der Amtshilfe, bei sicherheits- und gerichtspolizeilichen Ermittlungen und im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
     - – zur Prüfung der Eignung einer Person für ein Zeugenschutzprogramm und zur Durchführung von Gefährdungsanalysen,
   - 5. dem Dienst Ausweisschriften und Nachforschungen nach vermissten Personen: ausschliesslich für Nachforschungen im Zusammenhang mit dem Aufenthalt von Personen,
-  - 6. der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich zur Personenidentifikation nach Artikel 99 AsylG[^76],
-  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^77];
-- c.[^78]
+  - 6. der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich zur Personenidentifikation nach Artikel 99 AsylG[^88],
+  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^89];
+- c.[^90]
   folgenden Stellen im Bundesamt für Justiz:
-  - 1. der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^79] über internationale Rechtshilfe in Strafsachen,
-  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem BG-KKE[^80];
-- d.[^81] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AsylG;
+  - 1. der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^91] über internationale Rechtshilfe in Strafsachen,
+  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem BG-KKE[^92];
+- d.[^93] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AsylG;
 - e. den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle und zur Erteilung von Ausnahmevisa;
 - f. der Eidgenössischen Finanzkontrolle: zur Wahrung der Finanzaufsicht;
 - g. der Zentralen Ausgleichsstelle: zur Abklärung von Leistungsgesuchen sowie zur Zuteilung und Überprüfung der AHV-Nummer;
 - h. den kantonalen Steuerbehörden: für ihre Aufgaben bei der Erhebung der Quellensteuer;
-- i.[^82] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^83] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^84];
-- j.[^85] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^86] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
-- k.[^87] dem NDB: ausschliesslich zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des NDG[^88] sowie zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^89], dem AIG[^90] und dem AsylG;
-- l.[^91]
+- i.[^94] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^95] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^96];
+- j.[^97] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^98] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
+- k.[^99] dem NDB: ausschliesslich zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des NDG[^100] sowie zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^101], dem AIG[^102] und dem AsylG;
+- l.[^103]
   der Eidgenössischen Steuerverwaltung für ihre Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf den im Inland von steuerpflichtigen Personen gegen Entgelt erbrachten Leistungen (Inlandsteuer) und auf dem Bezug von Leistungen von Unternehmen mit Sitz im Ausland durch Empfängerinnen und Empfänger im Inland (Bezugsteuer) und bei der Durchführung der Verrechnungssteuer,
   - 2. bei der Durchführung von Strafverfahren sowie von Amts- und Rechtshilfeverfahren;
-- m.[^92]
+- m.[^104]
   dem BAZG zur Erfüllung ihrer Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf der Einfuhr von Gegenständen (Einfuhrsteuer),
   - 2. im Bereich der Zollfahndung: zur Personenidentifikation;
-- n.[^93] …
-- o.[^94] den schweizerischen Auslandvertretungen und Missionen: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat;
-- p.[^95] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat.
+- n.[^105] …
+- o.[^106] den schweizerischen Auslandvertretungen und Missionen: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat;
+- p.[^107] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat.
 
 ###### Art. 11 Gewährung des Zugriffs an beauftragte Dritte (Art. 11 BGIAA)
 
@@ -278,14 +282,14 @@ Das SEM kann in ZEMIS bearbeitete Personendaten den folgenden Behörden oder Org
 
 - a. den Behörden nach Artikel 9 und 10;
 - b. den beauftragten Dritten nach Artikel 11 BGIAA;
-- c. der Schweizerischen Flüchtlingshilfe zur Koordination der den zugelassenen Hilfswerken nach dem AsylG[^96] übertragenen Aufgaben;
+- c. der Schweizerischen Flüchtlingshilfe zur Koordination der den zugelassenen Hilfswerken nach dem AsylG[^108] übertragenen Aufgaben;
 - d. der Schweizerischen Ausgleichskasse und den kantonalen Ausgleichskassen für ihre Aufgaben im Bereich der Finanzierung und allfälligen Rückvergütung der AHV-Mindestbeiträge für nicht erwerbstätige Asylsuchende.
 
 <sup>2</sup> Den Behörden und Stellen nach Absatz 1 Buchstaben c und d dürfen nur die Personendaten in Anhang 2 bekannt gegeben werden.
 
-<sup>3</sup> Die Datenlieferungen im Rahmen der Verordnung vom 30. Juni 1993[^97] über die Durchführung von statistischen Erhebungen des Bundes und der Registerharmonisierungsverordnung vom 21. November 2007[^98] erfolgen über Sedex oder mittels elektronischen Datenträgers.[^99]
+<sup>3</sup> Die Datenlieferungen im Rahmen der Verordnung vom 30. Juni 1993[^109] über die Durchführung von statistischen Erhebungen des Bundes und der Registerharmonisierungsverordnung vom 21. November 2007[^110] erfolgen über Sedex oder mittels elektronischen Datenträgers.[^111]
 
-<sup>4</sup> Die Daten nach Artikel 5 Absatz 2 Buchstabe a werden dem UID-Register des Bundesamtes für Statistik laufend in Form von elektronischen Datensätzen bekannt gegeben.[^100]
+<sup>4</sup> Die Daten nach Artikel 5 Absatz 2 Buchstabe a werden dem UID-Register des Bundesamtes für Statistik laufend in Form von elektronischen Datensätzen bekannt gegeben.[^112]
 
 ###### Art. 14 Für planerische, wissenschaftliche und statistische Zwecke
 
@@ -312,7 +316,7 @@ Ausnahmsweise können diesen Stellen auch nicht anonymisierte Personendaten beka
 
 <sup>2</sup> Es kann der ausländischen Behörde, der privaten Person oder Organisation ausschliesslich die Adresse und bei Personen aus dem Ausländerbereich zusätzlich die Art der Anwesenheitsbewilligung der betroffenen Person bekannt geben, wenn die anfragende Behörde, Person oder Organisation glaubhaft macht, dass die betroffene Person die Auskunft verweigert hat, um die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen zu verwehren. Das SEM gibt der betroffenen Person vorher Gelegenheit zur Stellungnahme, sofern dies möglich und zumutbar ist.
 
-###### Art. 15a[^101]
+###### Art. 15a[^113]
 
 # 6. Abschnitt: Datenschutz und Informatiksicherheit
 
@@ -328,12 +332,12 @@ Ausnahmsweise können diesen Stellen auch nicht anonymisierte Personendaten beka
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^102] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^103].[^104]
+- a. der Verordnung vom 14. Juni 1993[^114] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^115].[^116]
 
-<sup>2</sup> Das SEM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik, die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach dem AsylG[^105] beauftragten Dritten, die Schweizerische Ausgleichskasse und die kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
+<sup>2</sup> Das SEM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik, die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach dem AsylG[^117] beauftragten Dritten, die Schweizerische Ausgleichskasse und die kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 
-###### Art. 18 Archivierung und Vernichtung[^106], Einschränkung des Zugriffs (Art. 17 Bst. c und d BGIAA)
+###### Art. 18 Archivierung und Vernichtung[^118], Einschränkung des Zugriffs (Art. 17 Bst. c und d BGIAA)
 
 <sup>1</sup> Daten, die nicht mehr benötigt werden, werden dem Bundesarchiv zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten werden vernichtet.
 
@@ -349,15 +353,15 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 - b. Sofern für ein Pflege- oder Adoptivkind keine Anwesenheitsregelung erfolgt ist, werden die Daten des Einreiseentscheids für Pflege- und Adoptivkinder nach 26 Monaten vernichtet.
 - c. Im Todesfall werden die Daten fünf Jahre nach dem Tod vernichtet.
 - d. Im Falle der Beendigung der Anwesenheit in der Schweiz werden die Daten 15 Jahre nach der Beendigung vernichtet.
-- e.[^107] Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34 der Verordnung vom 24. Oktober 2007[^108] über Zulassung, Aufenthalt und Erwerbstätigkeit werden nach zehn Jahren vernichtet.
-- f.[^109] Verpflichtungserklärungen werden nach fünf Jahren vernichtet;
-- g.[^110] Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen Erfassung oder spätestens fünf Jahre nach der Erfassung vernichtet.
+- e.[^119] Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34 der Verordnung vom 24. Oktober 2007[^120] über Zulassung, Aufenthalt und Erwerbstätigkeit werden nach zehn Jahren vernichtet.
+- f.[^121] Verpflichtungserklärungen werden nach fünf Jahren vernichtet;
+- g.[^122] Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen Erfassung oder spätestens fünf Jahre nach der Erfassung vernichtet.
 
 <sup>5</sup> Bestand in einem Fall nach Absatz 4 Buchstabe d eine Entfernungs- oder Fernhaltemassnahme, so werden die Personendaten frühestens fünf Jahre nach Ablauf dieser Massnahme vernichtet.
 
 ###### Art. 19 Rechte der Betroffenen (Art. 6 BGIAA)
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^111] über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 1968[^112] über das Verwaltungsverfahren sowie nach den Artikeln 111*e–*111*g* AIG[^113].[^114]
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^123] über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 1968[^124] über das Verwaltungsverfahren sowie nach den Artikeln 111*e–*111*g* AIG[^125].[^126]
 
 <sup>2</sup> Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim SEM einzureichen.
 
@@ -369,7 +373,7 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 
 <sup>1</sup> Das SEM erstellt, soweit es zur Erfüllung seiner gesetzlichen Aufgaben erforderlich ist, in Zusammenarbeit mit dem Bundesamt für Statistik periodisch Statistiken aufgrund der in ZEMIS erfassten Daten. Diese Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
 
-<sup>2</sup> Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken ab, die sie für die Erfüllung ihrer Aufgaben nach dem AIG[^115], AsylG[^116], BüG[^117], Freizügigkeitsabkommen[^118] und EFTA-Übereinkommen[^119] sowie nach den Schengen-Assoziierungsabkommen[^120] und den Dublin-Assoziierungsabkommen[^121] benötigen.[^122]
+<sup>2</sup> Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken ab, die sie für die Erfüllung ihrer Aufgaben nach dem AIG[^127], AsylG[^128], BüG[^129], Freizügigkeitsabkommen[^130] und EFTA-Übereinkommen[^131] sowie nach den Schengen-Assoziierungsabkommen[^132] und den Dublin-Assoziierungsabkommen[^133] benötigen.[^134]
 
 <sup>3</sup> Es veröffentlicht die wichtigsten Statistiken.
 
@@ -377,10 +381,10 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 
 <sup>5</sup>
 
-Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Statistikerhebungsverordnung vom 30. Juni 1993[^123]:
+Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Statistikerhebungsverordnung vom 30. Juni 1993[^135]:
 
 - a. regelmässig Einzeldaten über Bestand und Bewegungen der in ZEMIS aufgeführten Ausländerinnen und Ausländer;
-- b. die für die Erstellung der Sozialhilfestatistik notwendigen Daten über Asylsuchende, vorläufig Aufgenommene und Flüchtlinge.[^124]
+- b. die für die Erstellung der Sozialhilfestatistik notwendigen Daten über Asylsuchende, vorläufig Aufgenommene und Flüchtlinge.[^136]
 
 <sup>6</sup> Es kann den auf ZEMIS zugriffsberechtigten Stellen bewilligen, aufgrund ihrer eigenen Daten selbst Statistiken zu erstellen.
 
@@ -394,7 +398,7 @@ Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes
 
 ###### Art. 22
 
-<sup>1</sup> Private Personen und Organisationen schulden dem SEM für Anfragen nach Artikel 15 Absatz 2 eine Gebühr von 40 Franken.[^125]
+<sup>1</sup> Private Personen und Organisationen schulden dem SEM für Anfragen nach Artikel 15 Absatz 2 eine Gebühr von 40 Franken.[^137]
 
 <sup>2</sup>
 
@@ -405,23 +409,23 @@ Eine kostendeckende Gebühr schuldet dem SEM:
 
 <sup>3</sup> Hat eine Person die unrichtige Erfassung ihrer Daten pflichtwidrig verursacht, so können ihr die Kosten für die Berichtigung in Rechnung gestellt werden.
 
-<sup>4</sup> Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AIG vom 24. Oktober 2007[^126] anwendbar.[^127]
+<sup>4</sup> Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AIG vom 24. Oktober 2007[^138] anwendbar.[^139]
 
 # 9. Abschnitt: Schlussbestimmungen
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. November 1994[^128] über das Zentrale Ausländerregister wird aufgehoben.
+Die Verordnung vom 23. November 1994[^140] über das Zentrale Ausländerregister wird aufgehoben.
 
 ###### Art. 24 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang 3 geregelt.
 
-###### Art. 25[^129]
+###### Art. 25[^141]
 
-###### Art. 25a[^130] Übergangsbestimmungen zur Änderung vom 21. November 2007
+###### Art. 25a[^142] Übergangsbestimmungen zur Änderung vom 21. November 2007
 
-<sup>1</sup> Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buchstabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 2006[^131] in Kraft.
+<sup>1</sup> Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buchstabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 2006[^143] in Kraft.
 
 <sup>2</sup>
 
@@ -430,7 +434,7 @@ Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe 
 - a. es sich um eine Person des Ausländerbereichs handelt, welche über eine gültige Aufenthaltsbewilligung von mehr als vier Monaten verfügt;
 - b. es sich um eine Person des Asylbereichs handelt, deren Einreisegeschäft in der Schweiz noch nicht abgeschlossen ist.
 
-<sup>3</sup> Das Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Nummer an ZEMIS richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^132] über die Alters- und Hinterlassenenversicherung.
+<sup>3</sup> Das Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Nummer an ZEMIS richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^144] über die Alters- und Hinterlassenenversicherung.
 
 ###### Art. 26 Inkrafttreten
 
@@ -450,43 +454,43 @@ Anhang 1
 
 (Art. 4 Abs. 3)
 
-# Berechtigungen zur Abfrage und Bearbeitung der Daten
+# Zugriffsstufen und Berechtigungen zur Bearbeitung der Daten
 
 ## Zeichenerklärung
 
-Zugriffsstufen:
+Zugriffsstufen
 
 - A Online-Abfrage
 - B Bearbeiten
 - W Weitergabe über eine IKT-Plattform im Einzelfall
 - Leer Kein Zugriff
 
-Organisationseinheiten:
+Organisationseinheiten
 
 - AV Auslandvertretungen und Missionen
 - BAZG Bundesamt für Zoll und Grenzsicherheit
 - BJ Bundesamt für Justiz: Direktionsbereich Internationale Rechtshilfe, Direktionsbereich Privatrecht
 - BSV Bundesamt für Sozialversicherungen
-- BÜG kantonale Bürgerrechtsbehörden
+- BüG Kantonale Bürgerrechtsbehörden
 - BVGer Bundesverwaltungsgericht
 - – I sechste Abteilung
 - – II vierte und fünfte Abteilung
 - EDA Eidgenössisches Departement für auswärtige Angelegenheiten: Staatssekretariat, Politische Direktion und Konsularische Direktion
 - EFK Eidgenössische Finanzkontrolle
 - ESTV Eidgenössische Steuerverwaltung
-- EWK kantonale und kommunale Einwohnerkontrollbehörden
-- Fedpol Bundesamt für Polizei
+- EWK Kantonale und kommunale Einwohnerkontrollbehörden
+- fedpol Bundesamt für Polizei
 - – I Abteilung Recht und Massnahmen
 - – II Bundeskriminalpolizei (BKP)
-- – III Nationales Zentralbüro INTERPOL, Abteilung Einsatzzentrale (insb. SIRENE-Büro), Abteilung Ausweise und Zentralstellen, Abteilung biometrische Identifikation, Meldestelle für Geldwäscherei (MROS)
-- – IV Abteilung Fahndung und Aufsicht
+- – III Nationales Zentralbüro INTERPOL, Abteilung Einsatzzentrale, SIRENE-Büro, Abteilung Ausweise und Zentralstellen, Abteilung biometrische Identifikation, Meldestelle für Geldwäscherei (MROS)
+- – IV Bereich Fahndungen RIPOL
 - GREPO Grenzkontrollorgane des Bundes und der Kantone
-- KAA kantonale und kommunale Arbeitsämter
-- KAPO kantonale und kommunale Polizeibehörden
-- KOM tripartite Kommissionen nach Artikel 7 Absatz 1 Buchstabe b des Entsendegesetzes vom 8. Oktober 1999[^133]
-- KSt kantonale Steuerbehörden
-- MIGRA kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörden des Fürstentums Liechtenstein
-- NDB Nachrichtendienst des Bundes
+- KAA Kantonale und kommunale Arbeitsämter
+- KAPO Kantonale und kommunale Polizeibehörden
+- KOM Tripartite Kommissionen nach Artikel 7 Absatz 1 Buchstabe b des Entsendegesetzes vom 8. Oktober 1999[^145]
+- KSt Kantonale Steuerbehörden
+- MIGRA Kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörden des Fürstentums Liechtenstein
+- NDB Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport, Nachrichtendienst des Bundes
 - SEM Staatssekretariat für Migration
 - – I Planung und Ressourcen / Informatik Leistungserbringer
 - – II Sachbearbeiter/in Ausländerbereich, ohne Bürgerrechtsbereich
@@ -494,371 +498,392 @@ Organisationseinheiten:
 - – IV Sachbearbeiter/in Asylbereich
 - – V Sachbearbeiter/in Bürgerrechtsbereich
 - SOZ Asyl- und Flüchtlingskoordinationsstellen
+- LV Vollzugsbehörden von Landesverweisungen
 - ZAS Zentrale Ausgleichsstelle
-- ZstB kantonale und kommunale Zivilstandsbehörden
+- ZstB Kantonale und kommunale Zivilstandsbehörden
 
 ## Datenkatalog ZEMIS
 
-| Bezeichnung der Datenfelder | SEM | SEM-Partner |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  |  |  | MIGRA | KAA | GREPO | KAPO | ZstB | Fedpol |  |  |  | NDB | BVGer I | ZAS | AV | EDA | BVGer II | BJ | KOM | BÜG | EFK | SOZ | KSt | EWK | ESTV | BAZG | BSV |
-|  | I | II | III | IV | V |  |  |  |  |  | I | II | III | IV |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| I. Stammdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1. Personalien |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Aliasnamen | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Namen | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Vornamen | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Geburtsdatum | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Staatsangehörigkeit | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Geschlecht | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Zivilstand | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Telefonnummer | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Email | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
-| Fotografie | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Fingerabdrücke | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Unterschrift | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 2. Personennummer |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Personen-ID ZEMIS (e-Dossier-Nr.) | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A |  |
-| Pers.-Nr. Ausländerbereich | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |
-| Pers.-Nr. Asylbereich | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |
-| AHV-Versichertennummer | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
-| II. eDossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1. Dossierverwaltung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dossierinhaber/in | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| In Bearbeitung bei Sachbearbeiter/in | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| In Bearbeitung seit dem / bis am | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Dossierstatus | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Datum Dossiereröffnung | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Annullierungsdatum | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Archivierungsklasse | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| 2. Dokument-Informationen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kategorie (AIG[^134], AsylG[^135], BüG[^136]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Bezeichnung des Dokuments | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Datum des Dokuments | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Zuständige/r Sachbearbeiter/in | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Herkunft (Datum/Art) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Annullierungsdatum | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| III. Elektronische ausländerrechtliche Bewilligung (eARB) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Geschäft-ID | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Geschäftsart | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Fallkategorie | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Bearbeitungsstatus | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Mitteilungen | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Benutzer/in eARB | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Datum Gesuch | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Datum Vorentscheid | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| IV. Elektronische asylrechtliche Bewilligung (eAsyl) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Geschäft-ID | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Geschäftsart | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Fallkategorie | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Bearbeitungsstatus | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Mitteilungen | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Benutzer/in eAsyl | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Datum Gesuch | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| Datum Vorentscheid | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
-| V. Papierdossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1. Dossierstandort |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Standort | B | B | B | B | B | B | A |  |  |  |  | B |  | B |  | A | A |  |  | A | A |  |  |  |  |  |  | A |  |  |
-| 2. Dossierinformation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dossierkategorie | B | A | B | B | B | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Dossiernummer | B | A | B | B | B | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Bestellgrund | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 3. Dossierinhalt |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Bezeichnung des Dokuments | B | B | B | B | B | A |  |  |  |  |  |  |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Herkunft (Sachbearbeiter/in, Datum) | A | A | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Eingangsdatum | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Ausgangsdatum<br>(z. B. heimatl. Urkunde) | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| VI. Übrige ZEMIS-Datenfelder |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1. Referenznummern |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Referenznr. | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  |
-| Referenznr. Kanton | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  |
-| Referenznr. BÜG | B | B | B | A | B | A |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |
-| Gemeinde | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  |
-| Dossier (Standort, Datum, Zeit und Gültigkeitsdauer) | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  |
-| Mitteilung aus dem Erfassungszentrum Biometrie | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Token (Code) | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Termin für die Erfassung der Biometrie | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 2. Ausländerbereich |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Personalien |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ersterfassungsdatum | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |
-| Personenstatus (Code) | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | W | A | A |  |
-| Ausländische Sozialversicherungsnummer | B | A |  | A | A | B | B |  |  |  |  | A |  |  |  |  | A |  |  |  |  | A |  |  |  | A |  | A | A | A |
-| Herkunftsland | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  | A | A | W | A | A | A |
-| Herkunftsort | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A | W | A | A | A |
-| Aufenthaltsstatus im Entsendestaat | B | A |  | A | A | B | B |  |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |
-| Staatsangehörigkeit Ehepartner/in | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A |
-| Staatsangehörigkeit<br>eingetragene/r Partner/in | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A |
-| Geburtsort | B | B | B | B | B | B | B | B | A | A |  | A | A | A |  | A | A | A | A |  |  |  | A |  |  | A | W | A | A | A |
-| Geburt in der Schweiz (ja/nein) | B | B | B | A | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A |  |  | A | W | A | A | A |
-| Sterbedatum | B | B | A | A | A | B | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A | A | A | A |  | A | A | A |
-| Ehepartner/in ist Schweizer/in (ja/nein) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
-| Eingetragene/r Partner/in ist Schweizer/in (ja/nein) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A | A | W | A | A | A |
-| Ausländerausweis der Eltern | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  | A |  |  | A |  |  |  |  |
-| Elternteil ist Schweizer/in (ja/nein) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A | A |  | A | A | A |
-| Namen, Vornamen der Eltern | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A |  |  | A |  | A | A | W |  |  | A |
-| Namen, Vornamen, Geburtsdatum der Kinder | B | A |  | A | A | B | B | A |  | A |  | A |  |  |  |  | A |  |  | A |  |  | A |  | A | A | W |  |  | A |
-| Familie oder Gruppe (Code) | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | W |  |  |  |
-| Familien- oder Gruppennummer | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |
-| Prozesskontrollnummer (PCN) | B | A | A | A | A | B |  | A | A |  | A | A | A | A | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| b. Adressen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Auslandadresse | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  |  | A |  | A | A | A |
-| Inlandadresse | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
-| Wohngemeinde | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
-| Zustelladresse | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  |  | A |  | A | A | A |
-| Adresse gültig ab dem | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  | A | A |  | A | A | A |
-| Kontaktadresse entsandter Arbeitnehmer/innen | B | A |  | A | A | B | B | A |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |
-| c. Reisedokumente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Art des Ausweispapiers | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |
-| Ausstellende Behörde | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |
-| Ausstellungsdatum und Gültigkeitsdauer | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |
-| Nummer | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |
-| d. Einreise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Grenzland | B | A |  | A | A | B | B | A |  |  |  | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A |  | A | A | A |
-| Zuständige Auslandvertretung | B | B | A | B | A | B | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  | A |  | A | A |  |
-| Einreiseentscheid gültig ab und bis zum | B | B | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  | A |  | A | A | A |
-| Voraussichtliche Aufenthaltsdauer | B | B | A | B | A | B | A | A |  | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A |  | A | A |  |
-| Anzahl mitreisende Angehörige | B | B | A | A | A | B | A | A | A |  | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |
-| Beruf | B | B | A | A | A | B | A | A |  |  | A | A | A | A | A |  | A |  |  |  | A |  |  |  |  | A |  | A | A |  |
-| Einreisebedingungen | B | B | A | A | A | B | A | A | A | A | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  | A |  | A | A |  |
-| Beantragte Aufenthaltsdauer | B | B | A | A | A | B |  | A |  | A |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  | A |  | A | A | A |
-| e. Zwangsmassnahmen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Haftart | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Haftbeginn | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Haftende | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Tage in Haft | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Rückführung (ja/nein) | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Rechtsvertretung bei Minderjährigen (ja/nein) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kindesschutzmassnahmen (ja/nein) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ort der Inhaftierung | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dauer der angeordneten Haft | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| f. Aufenthalt und Ausreise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ausweisnummer | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |
-| Status | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  | A | A | A |
-| Angaben zur Ausweisausstellung | A | A | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |
-| Art des Ausweises | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A | A | W | A | A |  |
-| Tatsächliches Einreisedatum | B | B | A | B | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | W | A | A | A |
-| Anrechenbares Datum für Niederlassung | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |
-| Statusänderungsdatum | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |
-| Grund anrechenbares Datum | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  |  |  |  | A | A |  |
-| Anmeldedatum | B | B | A | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Bewilligung gültig ab und bis zum | B | B | A | A | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A | A |  | A | A | A |
-| Ausstellende Behörde | A | A | A | A | A | B | A | A |  |  |  | A | A |  | A |  |  |  |  |  |  |  |  |  |  | A |  | A | A |  |
-| Art der Zulassung (Code) | B | B | A | A | A | B | B | A |  |  |  | A |  |  | A | A | A | A | A | A |  |  |  |  | A | A | W | A | A |  |
-| g. Arbeitsmarktliche Vorentscheide (AVOR) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Referenz der Arbeitsmarktstelle | B | B | A |  |  | B | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Gültigkeitsdauer der Verfügung | B | B | A |  |  | A | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Kontingentsart | A | A | A |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Kontingentsnummer | A | A | A |  |  | A | A |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Kontingentsperiode | B | B | A |  |  | A | B |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Kontingentseinheiten | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Erfassungsdatum | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Gesuchsdatum | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Artikel (nachgesucht/bewilligt) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Anzahl Monate<br>(mindestens/höchstens) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Bearbeitungsstatus | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Bedingungen | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Begründung | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Referenz der Firma | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| h. Erwerbstätigkeit |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ausgeübte Tätigkeit | B | B | A | B | A | B | B | B | A |  | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A |  | A | A | A |
-| Stellung im Beruf | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A | A |  |  | A |  | A | A |  |
-| Aufnahme und Aufgabe der Erwerbstätigkeit | B | B | A | B | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A | A |
-| Arbeitsstaat | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
-| Nebenerwerb | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
-| Arbeitsstunden pro Woche | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
-| Einsatzort und -adresse | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |
-| Stand Meldeverfahren nach dem Freizügigkeitsabkommen | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |
-| Geleistete Diensttage | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |
-| Negativentscheid für selbstständige Erwerbstätigkeit gemäss VEP[^137] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |
-| Lohn | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |
-| i. Betriebsdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Betriebsnummer ZEMIS | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |
-| Firmenname | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |
-| Adresse | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |
-| Agglomeration | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
-| Erwerbsgruppe | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
-| Arbeitsgemeinde | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
-| Letzte Mutation (Benutzer/in / Datum) | A | A | A | A | A | A | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  | A | A |  | A | A | A |
-| Staat (Code) | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
-| Unternehmenssammelnummer | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
-| Höchstzahl Tänzer/innen pro Betrieb | B | B | B |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Entsendebetrieb | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |
-| j. Bürgerrechtsdaten allgemein |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dossiernummer und -kategorie | B | A | B | A | B | A |  |  |  |  |  |  |  | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Geschäftsart und -nummer | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Muttersprache | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Geburtsdatum Ehepartner/in | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Geburtsdatum eingetragene/r Partner/in | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Geburtsort | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Sterbedatum | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Namen und Vornamen der Eltern | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Schweiz. Staatsangehörigkeit (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Ehepartner/in ist Schweizer/in (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Eingetragene/r Partner/in ist Schweizer/in (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Elternteil ist Schweizer/in (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Art und Dauer der Aufenthaltsbewilligung | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Heimatort | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Einreise- und Ausreisedatum | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Adresse im In- und Ausland | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
-| Auslandvertretung bei Gesuch aus Ausland | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Einbürgerungsart | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Einbürgerungsgemeinde | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Datum des Entscheids | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Zuständige/r Sachbearbeiter/in | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Einbürgerungsdatum | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Datum der Rechtskraft | B | A | B | A | B | A |  |  |  |  |  |  |  |  | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Getroffene Anordnungen oder Massnahmen | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Namen und Adressen von Beteiligten | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Erledigungskontrolle | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
-| Rechnungsverwaltung | B | A | B | A | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| k. Bürgerrechtsdaten Nichtigkeitsverfahren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum des Entscheids des jüngsten Einbürgerungsverfahrens | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Geburtsdatum der Person, deren Bürgerrecht nichtig erklärt werden soll | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Geburtsdatum Ehepartner/in oder eingetragene/r Partner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum der Eheschliessung | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Namen und Vornamen schweizerische/r Ehepartner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum Direktbefragung Ehepartner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum kantonale Befragung Ehepartner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Trennung am | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Anzahl Monate bis zur Trennung | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erklärung eheliche Gemeinschaft | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Unterzeichnungsdatum Erklärung eheliche Gemeinschaft | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Scheidung beantragt von | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Scheidung beantragt am | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Scheidungsdatum | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| l. Entfernungs- und Fernhaltemassnahmen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Eröffnungsdatum | B | B | A | A | A | B |  | B |  | A |  | A |  | A |  | A |  |  |  |  |  |  | A |  |  |  |  | A | A |  |
-| Gültig ab und bis zum | B | B | A | A | A | B |  | B | A | A | A | A | A | A | A | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  |
-| Aufgehoben am | B | B | A | A | A | B |  | B |  | A |  | A |  | A |  | A |  | A | A |  |  |  | A |  |  |  |  | A | A |  |
-| Begründung | B | B | A | A | A | B |  | B |  | A | A |  | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  |
-| Erwerbsart | B | B | A | A | A | B |  | B |  |  |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Antragsdatum | B | B | A | A | A | B |  | B |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Ausreisefrist | B | B | A | A | A | B | A | B |  | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| Ausreisefrist erstreckt bis | B | B | A | A | A | B | A | B |  | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| Ausreisedatum | B | B | A | A | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  | A |  | A | A |  |
-| Suspension ab und bis zum | B | B | A | A | A | B |  | B |  | A | A | A | A | A | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
-| Bemerkung gemäss Verfügung | B | B | A | A | A | B |  | B |  | A |  | A |  | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  |
-| m. Grenzkontrollrapport |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Grenzposten-Nummer | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| Bezeichnung des Grenzpostens und der Beamtin bzw. des Beamten | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
-| Grenzübertrittsort | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
-| Datum der Einreise und der Ausreise | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| Transportmittel | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| Grund der Anhaltung | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Grenzübertritt beobachtet durch / nicht beobachtet | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Sachverhalt | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Interne Vermerke | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Fälschungsbeschreibung | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| Datum/Zeit der Rückweisung | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
-| Polizeirapport erstellt (ja/nein) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| Rückweisungsgründe (Code) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
-| Datum/Zeit der Übergabe an Polizei | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
-| n. Strukturierte Bemerkungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Bemerkungscodes | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  |
-| Bemerkungscodes gültig ab und bis zum | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sachbearbeiter/in | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Benutzer/in | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Mutationsdatum | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| o. Aufenthaltsnachforschung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gesuchsteller/in (Namen/<br>Adresse nur für Gebührenabrechnung) | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| p. Gebühren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gebühren der Ausländerbehörden | B | B | A | A | A | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gebühren der Arbeitsmarktbehörden | B | B |  | A | A | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gebühren der Bürgerrechtsbehörden | B | B |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |
-| Saldo Kasse | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| q. Mutationsprotokoll |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Mutationsarten | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
-| Benutzer/in | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
-| Mutationsdatum | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
-| Ereignisdatum | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
-| Ausstellungsdatum | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A | A | A |  |  |  | A |  | A |  |  |  |  |  |
-| Ausstellende und antragstellende Behörde | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
-| Art der Verfügung | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  | A |  | A |  | A |  |  |  | A |  |
-| 3. Asylbereich |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Personalien |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Religion | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |
-| Muttersprache | B | A | B | B | A | A |  | A |  |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
-| Ethnische Gruppe | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
-| Staatsangehörigkeit bei Geburt | B | A |  | B | A | A |  | A |  | A |  | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |
-| Geburtsort | B | A |  | B | A | A |  | A | A | A |  | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |
-| Herkunftscode | B | B |  | B | A | A | A | A | A |  | A | A | A | A | A |  |  |  |  | A |  |  |  |  | A | A | W | A | A |  |
-| Vornamen und Namen der Eltern | B | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A |  |
-| Eigenmittel | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |
-| Verpflichtungserklärung | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |
-| Adresse | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A | W | A | A |  |
-| Identitätskategorien <br>(NINA-Code) | B | A | B | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
-| b. Heimatliche Urkunden |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Klassifizierung (Original, Kopie, usw.) | B | B | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |
-| c. Verfahren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Allgemeines: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Medizinalfall | B | A | B | B |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Geschäftsart | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
-| Erledigungsart | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
-| Datum und Uhrzeit der Gesuchseinreichung | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |
-| Stand des Verfahrens | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |
-| Namen und Adressen von Beteiligten | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |
-| Zugewiesener Kanton | B | A | B | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |
-| Datum Geschäftseröffnung | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |
-| Datum Geschäftserledigung | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
-| Rechtskraft | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
-| Fristen | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |
-| Bemerkungscode | B | A | B | A | A | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Datum Beschwerdeeingang und -erledigung | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |
-| Zuständige/r Sachbearbeiter/in | A | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  | A | A | A |  |  |  |  |  |
-| Fingerabdruckabnahme: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Prozesskontrollnummer (PCN) | B | A | B | A | A | A |  | A | A |  | A | A | B | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |
-| Ort, Datum und Uhrzeit der Fingerabdruckabnahme | B | A | B | A | A | A |  | A | A |  | A | A | B | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |
-| Zuweisung und Verteilung: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erledigungsdatum Zuweisungsentscheid | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Mutationsgrund | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Verteilkanton | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Verteildatum | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Anrechnen ja/nein | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Kommentarzeile | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Sachbearbeiter/in | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Ausweis Asylbereich: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kategorie | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |
-| Gültig bis | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |
-| Datum Erstellung | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |
-| Erwerbstätigkeit | B | A | A | A | A | B | B |  |  |  |  | A | A | A |  | A | A |  |  | A |  |  |  | A | A | A |  | A | A |  |
-| Name und Adresse Arbeitgeber | B | A | A | A | A | B | A | A | A |  |  | A | A | A |  | A |  |  |  | A |  |  |  | A | A | A |  | A | A |  |
-| Sachbearbeiter/in | B | A | B | A | A | B |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
-| Sonderabgabe: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sonderabgabepflicht | B | A | A | B | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Maximalpflicht | B | A | A | B | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Restbetrag | B | A | A | B | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| Historie | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
-| d. Daten zu Herkunftsabklärungen aufgrund der Sprache (LINGUA-Daten) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Auftrag: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Empfangsdatum <br>(Eingang Auftrag) | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Angegebenes Herkunftsland | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Angegebene Herkunftsregion | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sprachkenntnisse | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sprachkenntnisse getestet | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Beherrschung der Sprache | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Muttersprache | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Auftragsstatus | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Weitere Angaben der Gesuchstellerin bzw. des Gesuchstellers | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gesprächsdatum | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Abschlussdatum | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erfasst am | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Land | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Aufenthaltsorte oder -region | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum Beginn und Ende des Aufenthalts | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Analysen und Berichte: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Tonaufzeichnung | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Expertin bzw. Experte | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gespräch durch | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Zuständige/r Linguist/in | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Art des Berichts | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sprache des Berichts | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Resultat: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Analysierte Bereiche | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kategorie | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Land | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Region | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Milieu oder Sprachgemeinschaft | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Herkunftsangabe bestätigt | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ZEMIS-Datenfelder | SEM |  |  |  |  | Partner des SEM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | MIGRA | KAA | GREPO | KAPO | ZstB | fedpol |  |  |  | NDB | BVGer I | ZAS | AV | EDA | BVGer II | BJ | KOM | BüG | EFK | SOZ | KSt | EWK | ESTV | BAZG | BSV | LV |
+|  | I | II | III | IV | V |  |  |  |  |  | I | II | III | IV |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| I. Stammdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Personalien |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Aliasnamen | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Namen | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Vornamen | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Geburtsdatum | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Staatsangehörigkeit | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Geschlecht | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Zivilstand | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Telefonnummer | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| E-Mail | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |
+| Fotografie | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fingerabdrücke | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Unterschrift | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2. Personennummer |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Personen-ID ZEMIS<br>(e-Dossier-Nr.) | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A |  | A |
+| Pers.-Nr. Ausländerbereich | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  | A |
+| Pers.-Nr. Asylbereich | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |  |
+| AHV-Versichertennummer | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A | A |
+| II. eDossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Dossierverwaltung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dossierinhaber/in | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| In Bearbeitung bei Sachbearbeiter/in | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| In Bearbeitung seit dem / bis am | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Dossierstatus | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Dossiereröffnung | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Annullierungsdatum | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Archivierungsklasse | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| 2. Dokument-Informationen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kategorie (AIG[^146], AsylG[^147], BüG[^148]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Bezeichnung des Dokuments | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Datum des Dokuments | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Zuständige/r Sachbearbeiter/in | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Herkunft (Datum/Art) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Annullierungsdatum | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| III. Elektronische ausländerrechtliche Bewilligung (eARB) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geschäft-ID | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Geschäftsart | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Fallkategorie | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Bearbeitungsstatus | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Mitteilungen | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Benutzer/in eARB | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Gesuch | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Vorentscheid | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| IV. Elektronische asylrechtliche Bewilligung (eAsyl) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geschäft-ID | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Geschäftsart | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Fallkategorie | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Bearbeitungsstatus | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Mitteilungen | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Benutzer/in eAsyl | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Gesuch | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Vorentscheid | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| V. Papierdossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Dossierstandort |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Standort | B | B | B | B | B | B | A |  |  |  |  | B |  | B |  | A | A |  |  | A | A |  |  |  |  |  |  | A |  |  |  |
+| 2. Dossierinformation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dossierkategorie | B | A | B | B | B | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |
+| Dossiernummer | B | A | B | B | B | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |
+| Bestellgrund | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3. Dossierinhalt |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bezeichnung des Dokuments | B | B | B | B | B | A |  |  |  |  |  |  |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |
+| Herkunft (Sachbearbeiter/in, Datum) | A | A | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |
+| Eingangsdatum | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |
+| Ausgangsdatum (z. B. heimatl. Urkunde) | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |
+| VI. Übrige ZEMIS-Datenfelder |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Referenznummern |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Referenznr. | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | A |
+| Referenznr. Kanton | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  |  |
+| Referenznr. BüG | B | B | B | A | B | A |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |  |
+| Gemeinde | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  | A |
+| Dossier (Standort, Datum, Zeit und Gültigkeitsdauer) | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  |  |
+| Mitteilung aus dem Erfassungszentrum Biometrie | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Token (Code) | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Termin für die Erfassung der Biometrie | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2. Ausländerbereich |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Personalien |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ersterfassungsdatum | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A | A |
+| Personenstatus (Code) | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | W | A | A |  | A |
+| Ausländische Sozialversicherungsnummer | B | A |  | A | A | B | B |  |  |  |  | A |  |  |  |  | A |  |  |  |  | A |  |  |  | A |  | A | A | A |  |
+| Herkunftsland | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  | A | A | W | A | A | A |  |
+| Herkunftsort | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A | W | A | A | A |  |
+| Aufenthaltsstatus im Entsendestaat | B | A |  | A | A | B | B |  |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Staatsangehörigkeit Ehepartner/in | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A | A |
+| Staatsangehörigkeit eingetragene/r Partner/in | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A | A |
+| Geburtsort | B | B | B | B | B | B | B | B |  | A |  | A | A | A |  | A | A | A | A |  |  |  | A |  |  | A | W | A | A | A | B |
+| Geburt in der Schweiz (ja/nein) | B | B | B | A | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A |  |  | A | W | A | A | A | A |
+| Sterbedatum | B | B | A | A | A | B | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A | A | A | A |  | A | A | A |  |
+| Ehepartner/in ist Schweizer/in (ja/nein) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A | A |
+| Eingetragene/r Partner/in ist Schweizer/in (ja/nein) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A | A | W | A | A | A | A |
+| Ausländerausweis der Eltern | B | B | B | A | A | B | B |  |  |  |  | A | A |  |  | A | A |  |  |  |  |  | A |  |  | A |  |  |  |  | A |
+| Elternteil ist Schweizer/in (ja/nein) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A | A |  | A | A | A |  |
+| Namen, Vornamen der Eltern | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A |  |  | A |  | A | A | W |  |  | A | B |
+| Namen, Vornamen, Geburtsdatum der Kinder | B | A |  | A | A | B | B | A |  | A |  | A |  |  |  |  | A |  |  | A |  |  | A |  | A | A | W |  |  | A |  |
+| Familie oder Gruppe (Code) | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | W |  |  |  |  |
+| Familien- oder Gruppennummer | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |
+| Prozesskontrollnummer (PCN) | B | B | A | A | A | B |  | A | B |  | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |
+| Ort, Datum und Uhrzeit der Fingerabdruckabnahme | B | B | A | A | A | B |  | A | B |  | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| b. Adressen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Auslandadresse | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  |  | A |  | A | A | A |  |
+| Inlandadresse | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |  |
+| Wohngemeinde | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |  |
+| Zustelladresse | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  |  | A |  | A | A | A |  |
+| Adresse gültig ab dem | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  | A | A |  | A | A | A |  |
+| Kontaktadresse entsandter Arbeitnehmer/innen | B | A |  | A | A | B | B | A |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |
+| c. Reise- oder Identitätsdokumente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Klassifizierung <br>(Original, Kopie usw.) | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B |
+| Art des Ausweispapiers | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B |
+| Ausstellende Behörde, Ort und Land | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B |
+| Ausstellungsdatum und Gültigkeitsdauer | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B |
+| Nummer | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B |
+| d. Einreise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Grenzland | B | A |  | A | A | B | B | A |  |  |  | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A |  | A | A | A |  |
+| Zuständige Auslandvertretung | B | B | A | B | A | B | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  | A |  | A | A |  |  |
+| Einreiseentscheid gültig ab und bis zum | B | B | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  | A |  | A | A | A |  |
+| Voraussichtliche Aufenthaltsdauer | B | B | A | B | A | B | A | A |  | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A |  | A | A |  |  |
+| Anzahl mitreisende Angehörige | B | B | A | A | A | B | A | A | A |  | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Beruf | B | B | A | A | A | B | A | A |  |  | A | A | A | A | A |  | A |  |  |  | A |  |  |  |  | A |  | A | A |  |  |
+| Einreisebedingungen | B | B | A | A | A | B | A | A | A | A | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  | A |  | A | A |  |  |
+| Beantragte Aufenthaltsdauer | B | B | A | A | A | B |  | A |  | A |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  | A |  | A | A | A |  |
+| e. Zwangsmassnahmen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Haftart | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A | A |  |
+| Haftbeginn | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Haftende | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Tage in Haft | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A | A |  |
+| Rückführung (ja/nein) | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Rechtsvertretung bei Minderjährigen (ja/nein) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kindesschutzmassnahmen (ja/nein) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ort der Inhaftierung | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dauer der angeordneten Haft | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| f. Aufenthalt und Ausreise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ausweisnummer | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |  |
+| Status | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  | A | A | A |  |
+| Angaben zur Ausweisausstellung | A | A | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |  |
+| Art des Ausweises | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A | A | W | A | A |  | A |
+| Tatsächliches Einreisedatum | B | B | A | B | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | W | A | A | A |  |
+| Anrechenbares Datum für Niederlassung | B | B | A | A | A | B | A |  |  |  |  | A | A |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |  |
+| Statusänderungsdatum | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |  |
+| Grund anrechenbares Datum | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  |  |  |  | A | A |  |  |
+| Anmeldedatum | B | B | A | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Bewilligung gültig ab und bis zum | B | B | A | A | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A | A |  | A | A | A |  |
+| Ausstellende Behörde | A | A | A | A | A | B | A | A |  |  |  | A | A |  | A |  |  |  |  |  |  |  |  |  |  | A |  | A | A |  |  |
+| Art der Zulassung (Code) | B | B | A | A | A | B | B | A |  |  |  | A | A |  | A | A | A | A | A | A |  |  |  |  | A | A | W | A | A |  |  |
+| g. Arbeitsmarktliche Vorentscheide (AVOR) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Referenz der Arbeitsmarktstelle | B | B | A |  |  | B | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Gültigkeitsdauer der Verfügung | B | B | A |  |  | A | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Kontingentsart | A | A | A |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Kontingentsnummer | A | A | A |  |  | A | A |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Kontingentsperiode | B | B | A |  |  | A | B |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Kontingentseinheiten | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Erfassungsdatum | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Gesuchsdatum | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Artikel (nachgesucht/bewilligt) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Anzahl Monate (mindestens/höchstens) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Bearbeitungsstatus | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Bedingungen | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Begründung | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Referenz der Firma | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| h. Erwerbstätigkeit |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ausgeübte Tätigkeit | B | B | A | B | A | B | B | B | A |  | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A |  | A | A | A |  |
+| Stellung im Beruf | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A | A |  |  | A |  | A | A |  |  |
+| Aufnahme und Aufgabe der Erwerbstätigkeit | B | B | A | B | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A | A |  |
+| Arbeitsstaat | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |
+| Nebenerwerb | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |
+| Arbeitsstunden pro Woche | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |
+| Einsatzort und -adresse | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |  |
+| Stand Meldeverfahren nach dem Freizügigkeitsabkommen | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Geleistete Diensttage | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |
+| Negativentscheid für selbstständige Erwerbstätigkeit gemäss VEP[^149] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Lohn | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |  |
+| i. Betriebsdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Betriebsnummer ZEMIS | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |  |
+| Firmenname | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |
+| Adresse | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |
+| Agglomeration | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Erwerbsgruppe | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Arbeitsgemeinde | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |
+| Letzte Mutation <br>(Benutzer/in / Datum) | A | A | A | A | A | A | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  | A | A |  | A | A | A |  |
+| Staat (Code) | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Unternehmenssammelnummer | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Höchstzahl Tänzer/innen pro Betrieb | B | B | B |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Entsendebetrieb | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |
+| j. Bürgerrechtsdaten allgemein |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dossiernummer und -kategorie | B | A | B | A | B | A |  |  |  |  |  |  |  | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Geschäftsart und -nummer | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Muttersprache | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Geburtsdatum Ehepartner/in | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Geburtsdatum eingetragene/r Partner/in | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Geburtsort | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Sterbedatum | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Namen und Vornamen <br>der Eltern | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Schweiz. Staatsangehörigkeit (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Ehepartner/in ist Schweizer/in (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Eingetragene/r Partner/in ist Schweizer/in (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Elternteil ist Schweizer/in (ja/nein) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Art und Dauer der Aufenthaltsbewilligung | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Heimatort | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Einreise- und Ausreisedatum | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Adresse im In- und Ausland | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |
+| Auslandvertretung bei Gesuch aus Ausland | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Einbürgerungsart | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Einbürgerungsgemeinde | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Datum des Entscheids | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Zuständige/r Sachbearbeiter/in | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Einbürgerungsdatum | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Datum der Rechtskraft | B | A | B | A | B | A |  |  |  |  |  |  |  |  | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Getroffene Anordnungen oder Massnahmen | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Namen und Adressen <br>von Beteiligten | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Erledigungskontrolle | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Rechnungsverwaltung | B | A | B | A | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| k. Bürgerrechtsdaten Nichtigkeitsverfahren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Datum des Entscheids des jüngsten Einbürgerungsverfahrens | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geburtsdatum der Person, deren Bürgerrecht nichtig erklärt werden soll | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geburtsdatum Ehepartner/in oder eingetragene/r Partner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Datum der Eheschliessung | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Namen und Vornamen schweizerische/r Ehepartner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Direktbefragung Ehepartner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Datum kantonale Befragung Ehepartner/in | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Trennung am | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Anzahl Monate bis zur Trennung | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Erklärung eheliche Gemeinschaft | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Unterzeichnungsdatum Erklärung eheliche Gemeinschaft | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Scheidung beantragt von | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Scheidung beantragt am | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Scheidungsdatum | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| l. Entfernungs- und Fernhaltemassnahmen (Rückkehrentscheide nach Art. 68a Abs. 1, Bst. a, c und d AIG und Einreiseverbot nach Art. 67 AIG) eMAP |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Zuständige Behörde | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  | B |
+| Entscheid (Art) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |
+| Datum des Entscheids | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |
+| Verzicht auf die Anordnung einer obligatorischen Landesverweisung | A | A | A | A | A | A |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| Grund (Rückkehrentscheid) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |
+| Nachfolgende Einreiseverbot (ja/nein) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| Gefahr für öffentliche Sicherheit und Ordnung (ja/nein) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| begangene Straftaten | A | A | A | A | A | A |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| Besondere Merkmale | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |
+| Eröffnungsdatum / Inkrafttretensdatum | B | B | A | A | A | B |  | B | A | A |  | A | A | A |  | A |  |  |  |  |  |  | A |  |  |  |  | A | A |  | B |
+| Gültig ab und bis zum / Dauer | B | B | A | A | A | B |  | B | A | A | A | A | A | A | A | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  | B |
+| Aufhebung | B | B | A | B | A | B |  | B | A | A |  | A | A | A |  | A |  | A | A |  |  |  | A |  |  |  |  | A | A |  | B |
+| Grund (Einreiseverbot) | B | B | A | A | A | B |  | B | A | A | A |  | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |
+| Erwerbsart | B | B | A | A | A | B |  | B |  |  |  | A | A | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Antragsdatum | B | B | A | A | A | B |  | B |  |  |  | A | A |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Ausreisefrist | B | B | A | B | A | B | A | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  | B |
+| Datum und Ort der Ausreise | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  | A |  | A | A |  | B |
+| Staat, in den die Person zurückkehrt | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |
+| Kategorie der Ausreise | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |
+| Suspension / Sistierung / Aufschub | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  | B |
+| Bemerkung gemäss Verfügung | B | B | A | A | A | B |  | B | A | A |  | A | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |
+| Gerichtsbehörde und Aktenzeichen des Urteils | A | A | A | A | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |
+| Familienmitglied eines Bürgers der EU/EFTA | B | B |  | B |  | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |
+| SIS Status | B | B |  | B |  | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |
+| Numerisierte Dokumente <br>(Entscheide, Urteile, etc.) | B | B | B | B |  | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |
+| m. Grenzkontrollrapport |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Grenzposten-Nummer | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |
+| Bezeichnung des Grenzpostens und der Beamtin bzw. des Beamten | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |
+| Grenzübertrittsort | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |
+| Datum der Einreise und der Ausreise | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |
+| Transportmittel | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |
+| Grund der Anhaltung | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Grenzübertritt beobachtet durch / nicht beobachtet | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Sachverhalt | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Interne Vermerke | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Fälschungsbeschreibung | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| Datum/Zeit der Rückweisung | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |
+| Polizeirapport erstellt (ja/nein) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |
+| Rückweisungsgründe (Code) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |
+| Datum/Zeit der Übergabe an Polizei | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |
+| n. Strukturierte Bemerkungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bemerkungscodes | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A |
+| Bemerkungscodes gültig ab und bis zum | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| Sachbearbeiter/in | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| Benutzer/in | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| Mutationsdatum | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |
+| o. Aufenthaltsnachforschung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gesuchsteller/in <br>(Namen/Adresse nur für Gebührenabrechnung) | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| p. Gebühren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gebühren der Ausländerbehörden | B | B | A | A | A | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gebühren der Arbeitsmarktbehörden | B | B |  | A | A | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gebühren der Bürgerrechtsbehörden | B | B |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |  |
+| Saldo Kasse | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| q. Mutationsprotokoll |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mutationsarten | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |
+| Benutzer/in | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |
+| Mutationsdatum | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |
+| Ereignisdatum | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |
+| Ausstellungsdatum | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A | A | A |  |  |  | A |  | A |  |  |  |  |  |  |
+| Ausstellende und antragstellende Behörde | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |
+| Art der Verfügung | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  | A |  | A |  | A |  |  |  | A |  |  |
+| 3. Asylbereich |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Personalien |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Religion | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  |
+| Muttersprache | B | A | B | B | A | A |  | A |  |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| Ethnische Gruppe | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| Staatsangehörigkeit bei Geburt | B | A |  | B | A | A |  | A |  | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |  |
+| Geburtsort | B | A |  | B | A | A |  | A | A | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |  |
+| Herkunftscode | B | B |  | B | A | A | A | A | A |  | A | A | A | A | A |  |  |  |  | A |  |  |  |  | A | A | W | A | A |  |  |
+| Vornamen und Namen <br>der Eltern | B | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A |  |  |
+| Eigenmittel | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |  |
+| Verpflichtungserklärung | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |  |
+| Adresse | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A | W | A | A |  |  |
+| Identitätskategorien <br>(NINA-Code) | B | A | B | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |
+| b. Reisedokumente oder Identitätsdokumente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Klassifizierung <br>(Original, Kopie usw.) | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| Art des Ausweispapiers | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| Ausstellende Behörde, Ort und Land | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| Ausstellungsdatum und Gültigkeitsdauer | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| Nummer | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| c. Verfahren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Allgemeines: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Medizinalfall | B | A | B | B |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geschäftsart | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |
+| Erledigungsart | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |
+| Datum und Uhrzeit <br>der Gesuchseinreichung | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |  |
+| Stand des Verfahrens | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |  |
+| Namen und Adressen <br>von Beteiligten | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |  |
+| Zugewiesener Kanton | B | A | B | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |  |
+| Datum Geschäftseröffnung | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |  |
+| Datum Geschäftserledigung | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |
+| Rechtskraft | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |
+| Fristen | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |  |
+| Bemerkungscode | B | A | B | A | A | A |  | A |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Beschwerdeeingang und -erledigung | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |  |
+| Zuständige/r Sachbearbeiter/in | A | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  | A | A | A |  |  |  |  |  |  |
+| Fingerabdruckabnahme: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Prozesskontrollnummer (PCN) | B | B | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |
+| Ort, Datum und Uhrzeit der Fingerabdruckabnahme | B | B | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |
+| Zuweisung und Verteilung: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Erledigungsdatum Zuweisungsentscheid | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Mutationsgrund | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Verteilkanton | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Verteildatum | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Anrechnen ja/nein | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Kommentarzeile | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Sachbearbeiter/in | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Ausweis Asylbereich: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kategorie | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  |
+| Gültig bis | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  |
+| Datum Erstellung | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  |
+| Erwerbstätigkeit | B | A | A | A | A | B | A |  |  |  |  | A | A | A |  | A | A |  |  | A |  |  |  | A | A | A |  | A | A |  |  |
+| Name und Adresse Arbeitgeber | B | A | A | A | A | B | A | A | A |  |  | A | A | A |  | A |  |  |  | A |  |  |  | A | A | A |  | A | A |  |  |
+| Sachbearbeiter/in | B | A | B | A | A | B |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |
+| Sonderabgabe: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sonderabgabepflicht | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Maximalpflicht | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Restbetrag | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| Historie | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |
+| d. Daten zu Herkunftsabklärungen aufgrund der Sprache (LINGUA-Daten) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Auftrag: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Empfangsdatum <br>(Eingang Auftrag) | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Angegebenes Herkunftsland | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Angegebene Herkunftsregion | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sprachkenntnisse | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sprachkenntnisse getestet | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Beherrschung der Sprache | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muttersprache | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Auftragsstatus | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Weitere Angaben der Gesuchstellerin bzw. des Gesuchstellers | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gesprächsdatum | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Abschlussdatum | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Erfasst am | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Land | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Aufenthaltsorte oder -region | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Datum Beginn und Ende des Aufenthalts | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Analysen und Berichte: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tonaufzeichnung | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Expertin bzw. Experte | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gespräch durch | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Zuständige/r Linguist/in | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Art des Berichts | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sprache des Berichts | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Resultat: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Analysierte Bereiche | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kategorie | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Land | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Region | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Milieu oder Sprachgemeinschaft | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Herkunftsangabe bestätigt | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Anhang 2
 
@@ -904,7 +929,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-…[^138]
+…[^150]
 
 Anhang 4
 
@@ -916,167 +941,179 @@ Anhang 4
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^139] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^140] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^141] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^142] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^143] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^144] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^151] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^152] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^153] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^154] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^155] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^156] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 ## 2. Dublin-Assoziierungsabkommen
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^145] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- b. Übereinkommen vom 17. Dezember 2004[^146] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^147] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^148] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^157] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- b. Übereinkommen vom 17. Dezember 2004[^158] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^159] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^160] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 [^1]: SR 142.51
-[^2]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^3]: SR 142.20
-[^4]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^5]: Fassung gemäss Anhang Ziff. II 3 der Bürgerrechtsverordnung vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 2577).
-[^6]: SR 141.0
-[^7]: SR 0.142.112.681
-[^8]: SR 0.632.31
-[^9]: Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^10]: Eingefügt durch Ziff. III 3 der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5853).
-[^11]: SR 0.142.113.672
-[^12]: SR 142.31
-[^13]: SR 0.142.30
-[^14]: SR 0.142.40
-[^15]: Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^16]: Aufgehoben durch Anhang 4 der Visa-Informationssystem-Verordnung vom 18. Dez. 2013, mit Wirkung seit 20. Jan. 2014 (AS 2014 3).
-[^17]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. März 2022 (AS 2022 73).
-[^18]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^19]: Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017 (AS 2017 2177).
-[^20]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007 (AS 2007 6719). Fassung gemäss Anhang Ziff. II 3 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^21]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
-[^22]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5615). Aufgehoben durch Ziff. I der V vom 1. Mai 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1453).
-[^23]: Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019 (AS 2019 1453).
-[^24]: SR 823.20
-[^25]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^26]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^27]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^28]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017 (AS 2017 2177).
-[^29]: SR 142.20
-[^30]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
-[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^32]: Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin) (AS 2008 5421). Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
-[^33]: SR 823.20
-[^34]: SR 142.203
-[^35]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. März 2022 (AS 2022 73).
-[^36]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. März 2022 (AS 2022 73).
-[^37]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^38]: Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^39]: Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^40]: SR 120
-[^41]: SR 142.20
-[^42]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^43]: SR 361.0
+[^2]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^3]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^4]: SR 142.20
+[^5]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Fassung gemäss Anhang Ziff. II 3 der Bürgerrechtsverordnung vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 2577).
+[^7]: SR 141.0
+[^8]: SR 0.142.112.681
+[^9]: SR 0.632.31
+[^10]: Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^11]: Eingefügt durch Ziff. III 3 der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5853).
+[^12]: SR 0.142.113.672
+[^13]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^14]: SR 311.0
+[^15]: SR 321.0
+[^16]: SR 142.31
+[^17]: SR 0.142.30
+[^18]: SR 0.142.40
+[^19]: Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^20]: Aufgehoben durch Anhang 4 der Visa-Informationssystem-Verordnung vom 18. Dez. 2013, mit Wirkung seit 20. Jan. 2014 (AS 2014 3).
+[^21]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. März 2022 (AS 2022 73).
+[^22]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^23]: Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017 (AS 2017 2177).
+[^24]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007 (AS 2007 6719). Fassung gemäss Anhang Ziff. II 3 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^25]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
+[^26]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5615). Aufgehoben durch Ziff. I der V vom 1. Mai 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1453).
+[^27]: Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019 (AS 2019 1453).
+[^28]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^29]: SR 823.20
+[^30]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^31]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^32]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^33]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^34]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^35]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017 (AS 2017 2177).
+[^36]: SR 142.20
+[^37]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
+[^38]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^39]: Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin) (AS 2008 5421). Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
+[^40]: SR 823.20
+[^41]: SR 142.203
+[^42]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. März 2022 (AS 2022 73).
+[^43]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. März 2022 (AS 2022 73).
 [^44]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^45]: Fassung gemäss Anhang Ziff. 3 der V vom 7. Nov. 2012 über den ausserprozessualen Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
-[^46]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^47]: SR 142.20
-[^48]: SR 955.0
-[^49]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^50]: SR 351.1
-[^51]: SR 211.222.32
-[^52]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^53]: Fassung gemäss Anhang 4 der Visa-Informationssystem-Verordnung vom 18. Dez. 2013, in Kraft seit 20. Jan. 2014 (AS 2014 3).
-[^54]: Ausdruck gemäss Anhang Ziff. II 3 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^55]: SR 823.20
-[^56]: SR 823.201
-[^57]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^58]: SR 210
-[^59]: SR 211.231
-[^60]: SR 142.31
-[^61]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^62]: SR 431.02
-[^63]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^64]: SR 121
-[^65]: SR 141.0
-[^66]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^67]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
-[^68]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^69]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
-[^70]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^71]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1372/2013, ABl. L 346 vom 20.12.2013, S. 27.
-[^72]: Fassung gemäss Anhang Ziff. 9 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
-[^73]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^74]: SR 361.0
-[^75]: Fassung gemäss Anhang Ziff. 3 der V vom 7. Nov. 2012 über den ausserprozessualen Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
-[^76]: SR 142.31
-[^77]: SR 955.0
-[^78]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^79]: SR 351.1
-[^80]: SR 211.222.32
-[^81]: Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^82]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^83]: SR 210
-[^84]: SR 211.231
-[^85]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^86]: SR 431.02
-[^87]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
-[^88]: SR 121
-[^89]: SR 141.0
-[^90]: SR 142.20
-[^91]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^92]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
-[^93]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
-[^94]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^95]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^96]: SR 142.31
-[^97]: SR 431.012.1
-[^98]: SR 431.021
-[^99]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^100]: Eingefügt durch Anhang Ziff. 1 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^101]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010 (AS 2011 99). Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 933).
-[^102]: SR 235.11
-[^103]: SR 120.73
-[^104]: Fassung gemäss Anhang Ziff. 5 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^105]: SR 142.31
-[^106]: Ausdruck gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^107]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^108]: SR 142.201
-[^109]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^110]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011 (AS 2011 99).
-[^111]: SR 235.1
-[^112]: SR 172.021
-[^113]: SR 142.20
-[^114]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^115]: SR 142.20
-[^116]: SR 142.31
-[^117]: SR 141.0
-[^118]: SR 0.142.112.681
-[^119]: SR 0.632.31
-[^120]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
-[^121]: Diese Abk. sind in Anhang 4 Ziff. 2 aufgeführt.
-[^122]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^123]: SR 431.012.1
-[^124]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^125]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^126]: SR 142.209
-[^127]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^128]: [AS 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 Art. 35 Ziff. 3; 2003 1380 Art. 18 Ziff. 1; 2004 1569 Ziff. II 3, 4813 Anhang Ziff. 4; 2005 1321]
-[^129]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. März 2022 (AS 2022 73).
-[^130]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^131]: SR 431.02
-[^132]: SR 831.101
-[^133]: SR 823.20
-[^134]: SR 142.20
-[^135]: SR 142.31
-[^136]: SR 141.0
-[^137]: Verordnung vom 22. Mai 2002 über die Einführung des freien Personenverkehrs (SR 142.203)
-[^138]: Die Änderungen können unter AS 2006 1945 konsultiert werden.
-[^139]: SR 0.362.31
-[^140]: SR 0.362.1
-[^141]: SR 0.362.11
-[^142]: SR 0.362.32
-[^143]: SR 0.362.33
-[^144]: SR 0.362.311
-[^145]: SR 0.142.392.68
-[^146]: SR 0.362.32
-[^147]: SR 0.142.393.141
-[^148]: SR 0.142.395.141
+[^45]: Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^46]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^47]: SR 311.0
+[^48]: SR 321.0
+[^49]: Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^50]: SR 120
+[^51]: SR 142.20
+[^52]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^53]: SR 361.0
+[^54]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^55]: Fassung gemäss Anhang Ziff. 3 der V vom 7. Nov. 2012 über den ausserprozessualen Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+[^56]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^57]: SR 142.20
+[^58]: SR 955.0
+[^59]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^60]: SR 351.1
+[^61]: SR 211.222.32
+[^62]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^63]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^64]: Fassung gemäss Anhang 4 der Visa-Informationssystem-Verordnung vom 18. Dez. 2013, in Kraft seit 20. Jan. 2014 (AS 2014 3).
+[^65]: Ausdruck gemäss Anhang Ziff. II 3 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^66]: SR 823.20
+[^67]: SR 823.201
+[^68]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^69]: SR 210
+[^70]: SR 211.231
+[^71]: SR 142.31
+[^72]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^73]: SR 431.02
+[^74]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^75]: SR 121
+[^76]: SR 141.0
+[^77]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^78]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
+[^79]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^80]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
+[^81]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^82]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1372/2013, ABl. L 346 vom 20.12.2013, S. 27.
+[^83]: Fassung gemäss Anhang Ziff. 9 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+[^84]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^85]: SR 361.0
+[^86]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^87]: Fassung gemäss Anhang Ziff. 3 der V vom 7. Nov. 2012 über den ausserprozessualen Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+[^88]: SR 142.31
+[^89]: SR 955.0
+[^90]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^91]: SR 351.1
+[^92]: SR 211.222.32
+[^93]: Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^94]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^95]: SR 210
+[^96]: SR 211.231
+[^97]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^98]: SR 431.02
+[^99]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
+[^100]: SR 121
+[^101]: SR 141.0
+[^102]: SR 142.20
+[^103]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^104]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
+[^105]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
+[^106]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^107]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^108]: SR 142.31
+[^109]: SR 431.012.1
+[^110]: SR 431.021
+[^111]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^112]: Eingefügt durch Anhang Ziff. 1 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^113]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010 (AS 2011 99). Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 933).
+[^114]: SR 235.11
+[^115]: SR 120.73
+[^116]: Fassung gemäss Anhang Ziff. 5 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^117]: SR 142.31
+[^118]: Ausdruck gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^119]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^120]: SR 142.201
+[^121]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^122]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011 (AS 2011 99).
+[^123]: SR 235.1
+[^124]: SR 172.021
+[^125]: SR 142.20
+[^126]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^127]: SR 142.20
+[^128]: SR 142.31
+[^129]: SR 141.0
+[^130]: SR 0.142.112.681
+[^131]: SR 0.632.31
+[^132]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
+[^133]: Diese Abk. sind in Anhang 4 Ziff. 2 aufgeführt.
+[^134]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^135]: SR 431.012.1
+[^136]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^137]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^138]: SR 142.209
+[^139]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^140]: [AS 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 Art. 35 Ziff. 3; 2003 1380 Art. 18 Ziff. 1; 2004 1569 Ziff. II 3, 4813 Anhang Ziff. 4; 2005 1321]
+[^141]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. März 2022 (AS 2022 73).
+[^142]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^143]: SR 431.02
+[^144]: SR 831.101
+[^145]: SR 823.20
+[^146]: SR 142.20
+[^147]: SR 142.31
+[^148]: SR 141.0
+[^149]: Verordnung vom 22. Mai 2002 über den freien Personenverkehrs (SR 142.203)
+[^150]: Die Änderungen können unter AS 2006 1945 konsultiert werden.
+[^151]: SR 0.362.31
+[^152]: SR 0.362.1
+[^153]: SR 0.362.11
+[^154]: SR 0.362.32
+[^155]: SR 0.362.33
+[^156]: SR 0.362.311
+[^157]: SR 0.142.392.68
+[^158]: SR 0.362.32
+[^159]: SR 0.142.393.141
+[^160]: SR 0.142.395.141
