@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20220101-it-xml-1.xml"
+version: "2022-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20221122/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20221122-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul trattamento dei dati segnaletici <br>di natura biometrica
 
-del 6 dicembre 2013 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 6 dicembre 2013 (Stato 22 novembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -25,7 +25,7 @@ ordina:
 
 ###### Art. 1 Oggetto e scopo
 
-<sup>1</sup> La presente ordinanza disciplina il trattamento dei dati segnaletici di natura biometrica da parte dell’Ufficio federale di polizia (fedpol) e della Segreteria di Stato della migrazione (SEM).[^2]
+<sup>1</sup> La presente ordinanza disciplina il trattamento dei dati segnaletici di natura biometrica da parte dell’Ufficio federale di polizia (fedpol) e il trattamento di dati segnaletici di natura biometrica da parte della Segreteria di Stato della migrazione (SEM) nell’ambito dei suoi compiti nel settore degli stranieri.[^2]
 
 <sup>2</sup> Il trattamento dei dati segnaletici ha lo scopo di permettere alle autorità della Confederazione e dei Cantoni di identificare persone vive e morte, di identificare le tracce rilevate sul luogo di un reato, nonché di individuare connessioni tra i reati.
 
@@ -59,7 +59,7 @@ I servizi competenti di fedpol trattano dati segnaletici nell’ambito dei segue
 
 ###### Art. 3a[^7] Competenza della SEM
 
-In caso di segnalazioni ai fini della non ammissione e del divieto di soggiorno, la SEM può fornire in via automatizzata le impronte digitali e le immagini del viso al N-SIS a partire da AFIS. La persona interessata è informato sull’utilizzazione di questi dati conformemente all’articolo 14 della legge federale del 19 giugno 1992[^8] sulla protezione dei dati (LPD).
+In caso di segnalazioni ai fini del rimpatrio o della non ammissione e del divieto di soggiorno, la SEM può fornire per via informatizzata le impronte digitali e le immagini del viso al N‑SIS a partire da AFIS. L’interessato è informato sull’utilizzazione di questi dati conformemente all’articolo 14 della legge federale del 19 giugno 1992[^8] sulla protezione dei dati (LPD).
 
 ###### Art. 4 Autorità committenti
 
@@ -324,12 +324,12 @@ Gli atti normativi qui appresso sono modificati come segue:
 …[^29]
 
 [^1]: RS 311.0
-[^2]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^2]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 650).
 [^3]: RS 142.201
 [^4]: RS 631.01
 [^5]: Introdotta dal n. III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
 [^6]: ISO/IEC 17025: 2005 Requisiti generali per la competenza dei laboratori di prova e di taratura. La norma può essere consultata gratuitamente presso fedpol od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^7]: Introdotto dal n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS (RU 2019 1257). Nuovo testo giusta il n. III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
+[^7]: Introdotto dal n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS (RU 2019 1257). Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 650).
 [^8]: RS 235.1
 [^9]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
 [^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
@@ -350,5 +350,5 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^25]: RS 321.0
 [^26]: Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^27]: RS 361.2
-[^28]: [RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
+[^28]: [RU 2002 171; 2004 2577, 4813 all. n. 11; 2006 957, 1945 all. 3 n. 7; 2008 4943 n. I 13]
 [^29]: Le mod. possono essere consultate alla RU 2014 163.

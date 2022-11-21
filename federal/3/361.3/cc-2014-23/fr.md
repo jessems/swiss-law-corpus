@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20220101-fr-xml-1.xml"
+version: "2022-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20221122/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20221122-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le traitement des données signalétiques biométriques
 
-du 6 décembre 2013 (Etat le 1<sup>er</sup> janvier 2022)
+du 6 décembre 2013 (État le 22 novembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -25,7 +25,7 @@ arrête:
 
 ###### Art. 1 Objet et but
 
-<sup>1</sup> La présente ordonnance règle le traitement des données signalétiques biométriques par l’Office fédéral de la police (fedpol) et par le Secrétariat d’État aux migrations (SEM).[^2]
+<sup>1</sup> La présente ordonnance règle le traitement des données signalétiques biométriques par l’Office fédéral de la police (fedpol) et le traitement de données signalétiques biométriques par le Secrétariat d’État aux migrations (SEM) dans le cadre de ses tâches relevant du domaine des étrangers.[^2]
 
 <sup>2</sup> Le traitement des données signalétiques biométriques a pour but de permettre aux autorités fédérales et cantonales d’identifier des personnes vivantes ou décédées, d’identifier les traces relevées sur les lieux d’une infraction et d’établir des liens entre plusieurs infractions.
 
@@ -59,7 +59,7 @@ Les services compétents de fedpol traitent des données signalétiques lorsqu�
 
 ###### Art. 3a[^7] Compétence du SEM
 
-Lors de signalements aux fins de non-admission et d’interdiction de séjour, le SEM peut livrer de manière automatisée au N-SIS les empreintes digitales et les images faciales à partir du AFIS. La personne concernée est informée de l’utilisation de ces données conformément à l’art. 14 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^8].
+Lors de signalements aux fins de retour ou de non-admission et d’interdiction de séjour, le SEM peut livrer de manière automatisée au N-SIS les empreintes digitales et les images faciales à partir d’AFIS. La personne concernée est informée de l’utilisation de ces données conformément à l’art. 14 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^8].
 
 ###### Art. 4 Autorités requérantes
 
@@ -324,12 +324,12 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 …[^29]
 
 [^1]: RS 311.0
-[^2]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 650).
 [^3]: RS 142.201
 [^4]: RS 631.01
 [^5]: Introduite par le ch. III de l’O du 11 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 368).
 [^6]: ISO/IEC 17025: 2005 Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais. La norme peut être consultée gratuitement auprès de fedpol ou obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^7]: Introduit par le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257). Nouvelle teneur selon le ch. III de l’O du 11 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 368).
+[^7]: Introduit par le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS (RO 2019 1257). Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 650).
 [^8]: RS 235.1
 [^9]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
 [^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
