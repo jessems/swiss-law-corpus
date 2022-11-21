@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20220101-de-xml-1.xml"
+version: "2022-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20221122/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20221122-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Bearbeitung biometrischer <br>erkennungsdienstlicher Daten
 
-vom 6. Dezember 2013 (Stand am 1. Januar 2022)
+vom 6. Dezember 2013 (Stand am 22. November 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -25,7 +25,7 @@ verordnet:
 
 ###### Art. 1 Gegenstand und Zweck
 
-<sup>1</sup> Diese Verordnung regelt die Bearbeitung biometrischer erkennungsdienstlicher Daten durch das Bundesamt für Polizei (fedpol) und das Staatssekretariat für Migration (SEM).[^2]
+<sup>1</sup> Diese Verordnung regelt die Bearbeitung biometrischer erkennungsdienstlicher Daten durch das Bundesamt für Polizei (fedpol) und die Bearbeitung biometrischer erkennungsdienstlicher Daten durch das Staatssekretariat für Migration (SEM) im Rahmen seiner Aufgaben im Ausländerbereich.[^2]
 
 <sup>2</sup> Die Bearbeitung dient den Behörden des Bundes und der Kantone zur Identifikation von lebenden und toten Personen, zur Identifikation von Spuren, die an einem Tatort gesichert worden sind, sowie zum Erkennen von Tatzusammenhängen.
 
@@ -59,7 +59,7 @@ Die zuständigen Dienste von fedpol bearbeiten erkennungsdienstliche Daten bei d
 
 ###### Art. 3a[^7] Befugnis des SEM
 
-Das SEM kann die Fingerabdrücke und Gesichtsbilder bei Ausschreibungen zur Einreise- und Aufenthaltsverweigerung aus dem AFIS dem N-SIS automatisch liefern. Die betreffende Person wird über die Verwendung dieser Daten informiert in Einklang mit Artikel 14 des Bundesgesetzes vom 19. Juni 1992[^8] über den Datenschutz (DSG).
+Das SEM kann die Fingerabdrücke und Gesichtsbilder bei Ausschreibungen zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung aus dem AFIS dem N-SIS automatisch liefern. Die betreffende Person wird über die Verwendung dieser Daten informiert in Einklang mit Artikel 14 des Bundesgesetzes vom 19. Juni 1992[^8] über den Datenschutz (DSG).
 
 ###### Art. 4 Auftraggebende Behörden
 
@@ -321,15 +321,15 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^29]
+…[^29]
 
 [^1]: SR 311.0
-[^2]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
+[^2]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 650).
 [^3]: SR 142.201
 [^4]: SR 631.01
 [^5]: Eingefügt durch Ziff. III der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
 [^6]: ISO/IEC 17025: 2005 Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien. Die Norm kann bei fedpol kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^7]: Eingefügt durch Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS (AS 2019 1257). Fassung gemäss Ziff. III der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
+[^7]: Eingefügt durch Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS (AS 2019 1257). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 650).
 [^8]: SR 235.1
 [^9]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
 [^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
