@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2008-698-20220601-it-xml-2.xml"
+version: "2022-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20221122/it/xml/fedlex-data-admin-ch-eli-cc-2008-698-20221122-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui sistemi d’informazione di polizia<br>della Confederazion
 
 (LSIP)
 
-del 13 giugno 2008 (Stato 1° giugno 2022)
+del 13 giugno 2008 (Stato 22 novembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -63,6 +63,14 @@ Le persone incaricate della manutenzione informatica e della programmazione poss
 - a. sia assolutamente necessario allo svolgimento dei lavori di manutenzione e di programmazione; e
 - b. sia garantita la sicurezza dei dati.
 
+###### Art. 5a[^3] Trattamento indebito di dati del N-SIS
+
+Chi tratta dati del N-SIS per uno scopo diverso da quelli di cui all’articolo 16 è punito con la multa.
+
+###### Art. 5b[^4] Perseguimento penale
+
+Il perseguimento e il giudizio delle infrazioni di cui all’articolo 5*a*spettano ai Cantoni.
+
 ###### Art. 6 Durata di conservazione, cancellazione, archiviazione e distruzione dei dati
 
 <sup>1</sup> I dati trattati nei sistemi d’informazione di polizia possono essere conservati soltanto finché è necessario allo scopo del trattamento, ma al massimo fino allo scadere della durata di conservazione stabilita secondo l’articolo 19 lettera d; in seguito sono cancellati.
@@ -82,15 +90,15 @@ La cancellazione dei dati allo scadere della durata di conservazione è effettua
 
 ###### Art. 7 Diritto d’accesso
 
-<sup>1</sup> Il diritto d’accesso è retto dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^3] sulla protezione dei dati (LPD).
+<sup>1</sup> Il diritto d’accesso è retto dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^5] sulla protezione dei dati (LPD).
 
-<sup>2</sup> Fedpol fornisce le informazioni richieste dopo aver consultato l’autorità che ha iscritto o fatto iscrivere i dati nel sistema d’informazione; sono fatti salvi gli articoli 8 e 8*a*.[^4]
+<sup>2</sup> Fedpol fornisce le informazioni richieste dopo aver consultato l’autorità che ha iscritto o fatto iscrivere i dati nel sistema d’informazione; sono fatti salvi gli articoli 8 e 8*a*.[^6]
 
-<sup>3</sup> La Segreteria di Stato della migrazione (SEM)[^5] fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 16 relativi ai divieti d’entrata di sua competenza in virtù dell’articolo 67 capoversi 1 e 2 della legge federale del 16 dicembre 2005[^6] sugli stranieri e la loro integrazione (LStrI)[^7].[^8]
+<sup>3</sup> La Segreteria di Stato della migrazione (SEM)[^7] fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 16 relativi ai divieti d’entrata di sua competenza in virtù dell’articolo 67 capoversi 1 e 2 della legge federale del 16 dicembre 2005[^8] sugli stranieri e la loro integrazione (LStrI)[^9].[^10]
 
-- [tab] <sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^9] (CPP).[^10]
+- [tab] <sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^11] (CPP).[^12]
 
-###### Art. 8[^11] Restrizione del diritto d’accesso concernente il sistema di trattamento dei dati relativi ai reati federali
+###### Art. 8[^13] Restrizione del diritto d’accesso concernente il sistema di trattamento dei dati relativi ai reati federali
 
 <sup>1</sup>
 
@@ -101,7 +109,7 @@ Qualora una persona domandi alla Polizia giudiziaria federale (PGF) se stia trat
 
 <sup>2</sup> Fedpol comunica al richiedente il differimento dell’informazione rendendolo attento al fatto che può chiedere all’Incaricato federale della protezione dei dati e della trasparenza (Incaricato) di verificare se dati che lo concernono sono trattati in modo lecito e se interessi preponderanti al mantenimento del segreto giustificano il differimento.
 
-<sup>3</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali o relativi al differimento dell’informazione, che ha aperto un’inchiesta conformemente all’articolo 22 della legge del 28 settembre 2018[^12] sulla protezione dei dati in ambito Schengen (LPDS).
+<sup>3</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali o relativi al differimento dell’informazione, che ha aperto un’inchiesta conformemente all’articolo 22 della legge del 28 settembre 2018[^14] sulla protezione dei dati in ambito Schengen (LPDS).
 
 <sup>4</sup> Se riscontra errori nel trattamento dei dati o relativi al differimento dell’informazione, l’Incaricato ordina a fedpol di porvi rimedio.
 
@@ -111,17 +119,25 @@ Qualora una persona domandi alla Polizia giudiziaria federale (PGF) se stia trat
 
 <sup>7</sup> Qualora l’interessato renda verosimile che il differimento dell’informazione gli arrecherebbe un danno rilevante e irreparabile, l’Incaricato può ordinare che, a titolo eccezionale, fedpol fornisca immediatamente le informazioni richieste, se e nella misura in cui ciò non pregiudichi la sicurezza interna o esterna.
 
-###### Art. 8a[^13] Restrizione del diritto d’accesso in caso di segnalazioni per l’arresto a scopo di estradizione
+###### Art. 8a[^15] Restrizione del diritto d’accesso in caso di segnalazioni per l’arresto a scopo di estradizione
 
 <sup>1</sup> Qualora una persona domandi a fedpol se è segnalata in un sistema d’informazione di polizia per l’arresto a scopo di estradizione, fedpol le comunica che nessun dato che la concerne è trattato in modo illecito e che può chiedere all’Incaricato di verificare se gli eventuali dati che la concernono sono trattati in modo lecito.
 
-<sup>2</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 22 LPDS[^14].
+<sup>2</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 22 LPDS[^16].
 
 <sup>3</sup> Se riscontra errori nel trattamento dei dati, l’Incaricato ordina a fedpol di porvi rimedio.
 
 <sup>4</sup> Le comunicazioni di cui ai capoversi 1 e 2 hanno sempre lo stesso tenore e non vengono motivate.
 
 <sup>5</sup> La comunicazione di cui al capoverso 2 non è impugnabile.
+
+###### Art. 8b[^17] Vigilanza sul trattamento dei dati nell’ambito della cooperazione Schengen
+
+<sup>1</sup> Le autorità cantonali di protezione dei dati e l’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) cooperano nell’ambito delle rispettive competenze.
+
+<sup>2</sup> L’IFPDT esercita la vigilanza sul trattamento dei dati personali nell’ambito della cooperazione Schengen. Coordina l’attività di vigilanza con le autorità cantonali di protezione dei dati.
+
+<sup>3</sup> Per l’esecuzione dei suoi compiti coopera con il Responsabile europeo della protezione dei dati, per il quale funge da autorità nazionale di vigilanza.
 
 # Sezione 2: Rete dei sistemi d’informazione di polizia
 
@@ -145,23 +161,23 @@ Fedpol gestisce una rete di sistemi d’informazione; la rete comprende:
 
 <sup>2</sup> Il sistema contiene i dati raccolti dalla PGF nel corso delle indagini di polizia giudiziaria da essa svolte nell’ambito di procedimenti penali pendenti.
 
-<sup>3</sup> I dati raccolti sono trattati conformemente agli articoli 95–99 CPP[^15].[^16]
+<sup>3</sup> I dati raccolti sono trattati conformemente agli articoli 95–99 CPP[^18].[^19]
 
 <sup>4</sup>
 
-Hanno accesso a questi dati mediante procedura di richiamo:[^17]
+Hanno accesso a questi dati mediante procedura di richiamo:[^20]
 
-- a.[^18] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- a.[^21] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
 - b. il Ministero pubblico della Confederazione;
 - c. le autorità di polizia e di perseguimento penale dei Cantoni;
-- d.[^19] fedpol e il Servizio delle attività informative della Confederazione (SIC)[^20], per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
-- e.[^21] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
+- d.[^22] fedpol e il Servizio delle attività informative della Confederazione (SIC)[^23], per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
+- e.[^24] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
 
 <sup>5</sup> L’accesso ai dati concernenti un determinato procedimento penale può essere limitato per decisione del Ministero pubblico della Confederazione.
 
 ###### Art. 11 Sistema di trattamento dei dati relativi ai reati federali
 
-<sup>1</sup> Fedpol gestisce il sistema di trattamento dei dati relativi ai reati federali. Il sistema contiene dati raccolti dalla PGF nell’ambito dei suoi compiti d’informazione e di coordinamento al di fuori di un procedimento penale, previsti dalla legge federale del 7 ottobre 1994[^22] sugli Uffici centrali di polizia giudiziaria della Confederazione e dagli accordi internazionali di cooperazione di polizia.
+<sup>1</sup> Fedpol gestisce il sistema di trattamento dei dati relativi ai reati federali. Il sistema contiene dati raccolti dalla PGF nell’ambito dei suoi compiti d’informazione e di coordinamento al di fuori di un procedimento penale, previsti dalla legge federale del 7 ottobre 1994[^25] sugli Uffici centrali di polizia giudiziaria della Confederazione e dagli accordi internazionali di cooperazione di polizia.
 
 <sup>2</sup>
 
@@ -180,11 +196,11 @@ Il sistema contiene dati relativi a persone e organizzazioni sospettate di parte
 
 Hanno accesso a questi dati mediante procedura di richiamo:
 
-- a.[^23] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
-- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^24] sull’assistenza internazionale in materia penale;
+- a.[^26] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^27] sull’assistenza internazionale in materia penale;
 - c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti legali, collaborano con la PGF;
-- d.[^25] fedpol e il SIC, per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
-- e[^26]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
+- d.[^28] fedpol e il SIC, per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
+- e[^29]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
 
 <sup>6</sup>
 
@@ -213,7 +229,7 @@ Fedpol gestisce il sistema di trattamento dei dati relativi alla cooperazione di
 Il sistema contiene:
 
 - a. dati trasmessi ad altre autorità di polizia e di perseguimento penale nell’ambito di Interpol, di Schengen e di Europol nonché nell’ambito di altri canali della cooperazione di polizia;
-- b. dati trattati nell’ambito del coordinamento di indagini nazionali e internazionali ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 1994[^27] sugli Uffici centrali di polizia giudiziaria della Confederazione.
+- b. dati trattati nell’ambito del coordinamento di indagini nazionali e internazionali ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 1994[^30] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
 <sup>3</sup>
 
@@ -231,10 +247,10 @@ Il sistema contiene dati su persone segnalate a fedpol:
 
 Hanno accesso a questi dati mediante procedura di richiamo:
 
-- a.[^28] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
-- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^29] sull’assistenza internazionale in materia penale;
+- a.[^31] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^32] sull’assistenza internazionale in materia penale;
 - c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti, collaborano con la PGF;
-- d[^30]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
+- d[^33]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
 
 ###### Art. 13 Sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale
 
@@ -250,94 +266,114 @@ Hanno accesso a questi dati mediante procedura di richiamo:
 
 <sup>1</sup> Fedpol gestisce il sistema d’informazione per l’identificazione di persone nell’ambito di procedimenti penali e di ricerche di persone scomparse. Il sistema contiene dati relativi alle persone oggetto di una segnalazione (identità, motivo della segnalazione, informazioni concernenti il reato) e i dati relativi alle tracce rilevate sul luogo di un reato.
 
-<sup>2</sup> I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati, disciplinati rispettivamente dalla legge del 20 giugno 2003[^31] sui profili del DNA e dall’articolo 354 del Codice penale[^32]. I profili del DNA e i dati segnaletici sono collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli altri dati.
+<sup>2</sup> I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati, disciplinati rispettivamente dalla legge del 20 giugno 2003[^34] sui profili del DNA e dall’articolo 354 del Codice penale (CP)[^35].[^36] I profili del DNA e i dati segnaletici sono collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli altri dati.
 
 <sup>3</sup>
 
 Il trattamento dei dati nel sistema d’informazione è riservato al personale di fedpol specializzato in materia d’identificazione. Hanno accesso a questi dati mediante procedura di richiamo:
 
-- a.[^33] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
-- b. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^34] sull’assistenza internazionale in materia penale;
+- a.[^37] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^38] sull’assistenza internazionale in materia penale;
 - c. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia, per verificare l’identità delle persone oggetto di una ricerca.
 
 # Sezione 3: Altri sistemi d’informazione di polizia
 
-###### Art. 15 Sistema di ricerca informatizzato di polizia
+###### Art. 15[^39] Sistema di ricerca informatizzato di polizia
 
 <sup>1</sup>
 
-Fedpol gestisce, in collaborazione con i Cantoni, un sistema di ricerca informatizzato di persone e oggetti. Il sistema serve a sostenere le autorità federali e cantonali nell’adempimento dei compiti seguenti:[^35]
+Fedpol gestisce, in collaborazione con i Cantoni, un sistema di ricerca informatizzato di persone e oggetti. Il sistema serve a sostenere le autorità federali e cantonali nell’adempimento dei compiti seguenti:
 
 - a. arrestare una persona o individuarne il luogo di dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
-- b.[^36] trattenere una persona per applicarle una misura di protezione dei minori o degli adulti o per ricoverarla a scopo di assistenza;
-- c. individuare il luogo di dimora di persone scomparse;
-- d.[^37] eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale, l’articolo 66*a*o 66*a*<sup>bis</sup> del Codice penale[^38] o l’articolo 49*a*o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^39], la LStrI[^40] e la legge del 26 giugno 1998[^41] sull’asilo;
-- d<sup>bis</sup>.[^42] confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente all’articolo 104*a*capoverso 4 LStrI;
-- e. comunicare disconoscimenti di licenze di condurre straniere non valide in Svizzera;
-- f. individuare il luogo di dimora di conducenti di veicoli a motore sprovvisti di un’assicurazione di responsabilità civile;
-- g. ricercare veicoli e oggetti smarriti o rubati;
-- g<sup>bis</sup>.[^43] eseguire misure di polizia atte a prevenire attività terroristiche ai sensi della sezione 5 della legge federale del 21 marzo 1997[^44] sulle misure per la salvaguardia della sicurezza interna (LMSI);
-- h.[^45] segnalare le persone nei confronti delle quali è stato pronunciato un divieto di recarsi in un Paese determinato ai sensi dell’articolo 24*c* LMSI;
-- i.[^46] prevenire il rapimento internazionale di minori, previo ordine di un’autorità giudiziaria o dell’autorità di protezione dei minori;
-- j.[^47] procedere alla sorveglianza discreta o al controllo mirato di persone, veicoli, natanti, aeromobili e container conformemente all’articolo 3*b* della legge federale del 7 ottobre 1994[^48] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati o alle disposizioni del diritto cantonale al fine di avviare un procedimento penale o prevenire minacce per la pubblica sicurezza o per la sicurezza interna o esterna.
-- k. controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 del Codice penale[^49].
+- b cercare autori presunti di reato la cui identità è sconosciuta;
+- c.
+  eseguire le seguenti misure di protezione delle persone:
+  - 1. trattenere o prendere in custodia una persona per applicarle una misura di protezione dei minori o degli adulti o per ricoverarla a scopo di assistenza,
+  - 2. prevenire il rapimento internazionale di minori, previo ordine di un’autorità giudiziaria o dell’autorità di protezione dei minori e degli adulti,
+  - 3. trattenere adulti capaci di discernimento per garantirne l’incolumità, previo consenso dell’interessato o previo ordine delle autorità cantonali di polizia;
+- d. individuare il luogo di dimora di persone scomparse e trattenerle o prenderle in custodia;
+- e. eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale (Cost.), l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^40] o l’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^41] (CPM), la LStrI[^42] e la legge del 26 giugno 1998[^43] sull’asilo (LAsi);
+- f. confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente all’articolo 104*a* capoverso 4 LStrI;
+- g. comunicare divieti di far uso di licenze di condurre straniere non valide in Svizzera;
+- g<sup>bis</sup>. eseguire misure di polizia atte a prevenire attività terroristiche ai sensi della sezione 5 della legge federale del 21 marzo 1997[^44] sulle misure per la salvaguardia della sicurezza interna (LMSI);
+- h. individuare il luogo di dimora di conducenti di veicoli a motore sprovvisti di un’assicurazione di responsabilità civile;
+- i. ricercare veicoli, aeromobili e natanti, inclusi i motori e altre parti identificabili, nonché container, documenti ufficiali, targhe di immatricolazione o altri oggetti;
+- j. segnalare le persone nei confronti delle quali è stato pronunciato un divieto di recarsi in un Paese determinato ai sensi dell’articolo 24*c* LMSI;
+- j<sup>bis</sup>. procedere alla sorveglianza discreta o al controllo mirato di persone, veicoli, natanti, aeromobili e container conformemente all’articolo 3*b* della legge federale del 7 ottobre 1994[^45] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati o alle disposizioni del diritto cantonale al fine di avviare un procedimento penale o prevenire minacce per la pubblica sicurezza o per la sicurezza interna o esterna;
+- k. raccogliere e scambiare informazioni mediante sorveglianza discreta, controllo di indagine o controllo mirato di persone, veicoli o altri oggetti allo scopo di avviare un procedimento penale, eseguire una pena, prevenire minacce per la pubblica sicurezza o salvaguardare la sicurezza interna o esterna;
+- l. controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 CP;
+- m. individuare il luogo di dimora di persone che devono prestare servizio civile o di persone astrette al lavoro conformemente all’articolo 80*b* capoverso 1 lettera g della legge federale del 6 ottobre 1995[^46] sul servizio civile sostitutivo.
 
-<sup>2</sup> Il sistema contiene i dati che permettono di identificare le persone e gli oggetti ricercati e i dati relativi alle circostanze della ricerca, alle misure da adottare in caso di ritrovamento, alle autorità competenti, a terzi implicati (testimoni, danneggiati, rappresentanti legali, detentori, inventori) e ai reati non chiariti.
+<sup>2</sup> Il sistema informatizzato contiene i dati che permettono di identificare le persone e gli oggetti ricercati, i dati segnaletici e i dati relativi alle circostanze della ricerca, alle misure da adottare in caso di ritrovamento, alle autorità competenti, ai terzi implicati (testimoni, danneggiati, rappresentanti legali, detentori, persona che ha trovato l’oggetto) e ai reati non chiariti.
 
 <sup>3</sup>
 
 Le seguenti autorità possono diffondere segnalazioni per mezzo del sistema informatizzato:
 
 - a. fedpol, per l’adempimento dei compiti secondo il capoverso 1;
-- b. la Commissione federale delle case da gioco, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- b. la Commissione federale delle case da gioco, per l’adempimento dei compiti secondo il capoverso 1 lettere a e i;
 - c. il Ministero pubblico della Confederazione, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
-- d. l’Autorità centrale in materia di rapimento internazionale dei minori secondo la Convenzione del 25 ottobre 1980[^50] sugli aspetti civili del rapimento internazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1 lettere c ed i;
-- e. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^51] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
-- f.[^52] la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere d e d<sup>bis</sup>;
-- g. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
-- h. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
-- i. le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1;
-- j. le altre autorità civili cantonali designate mediante ordinanza dal Consiglio federale, per l’adempimento dei compiti secondo il capoverso 1 lettere b, c, e, f, g ed i;
-- k.[^53] il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera j.
+- d. l’Autorità centrale in materia di rapimento internazionale di minori secondo la Convenzione del 25 ottobre 1980[^47] sugli aspetti civili del rapimento internazionale di minori, per l’adempimento dei compiti secondo il capoverso 1 lettera d;
+- e. le autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM, per l’adempimento dei compiti di cui al capoverso 1 lettera e;
+- f. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^48] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e i;
+- g. la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere e ed f;
+- h. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e i;
+- i. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
+- j. le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1;
+- k. le altre autorità civili cantonali designate dal Consiglio federale mediante ordinanza, per l’adempimento dei compiti secondo il capoverso 1 lettere c, d, g, h e i;
+- l. il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera k.
 
 <sup>4</sup>
 
-Nell’adempimento dei loro compiti, le autorità e i servizi seguenti possono consultare i dati del sistema informatizzato mediante procedura di richiamo:[^54]
+Nell’adempimento dei loro compiti, le autorità e i servizi seguenti possono consultare i dati del sistema informatizzato mediante procedura di richiamo:
 
 - a. le autorità menzionate nel capoverso 3;
 - b. il Corpo delle guardie di confine e gli uffici doganali;
-- c. le rappresentanze svizzere all’estero e la sezione Protezione consolare del Dipartimento federale degli affari esteri;
+- c. le rappresentanze svizzere all’estero e la sezione Protezione consolare del Dipartimento federale degli affari esteri (DFAE);
 - d. la Segreteria generale di Interpol e gli Uffici centrali nazionali di Interpol di altri Stati, per quanto concerne la ricerca di veicoli e di oggetti, esclusi i dati relativi alle persone;
-- e. gli uffici della circolazione stradale, per quanto concerne i veicoli;
-- f. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI;
-- g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti nel settore della migrazione e del mercato del lavoro, per verificare se uno straniero è iscritto nel sistema d’informazione;
-- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^55] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
-- i.[^56] il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^57] sulle attività informative (LAIn);
-- j. le altre autorità giudiziarie e amministrative designate mediante ordinanza dal Consiglio federale;
-- k[^58]. la polizia dei trasporti.
+- e. gli uffici della circolazione stradale e della navigazione, per quanto concerne i veicoli, i natanti nonché i relativi documenti e le targhe di immatricolazione;
+- f. l’autorità incaricata di effettuare i controlli di sicurezza relativi alle persone conformemente all’articolo 21 capoverso 1 LMSI;
+- g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti in materia di migrazione e di mercato del lavoro, per verificare se uno straniero è iscritto nel sistema informatizzato;
+- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^49] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
+- i. il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^50] sulle attività informative (LAIn);
+- j. l’Ufficio federale dell’aviazione civile, per quanto concerne gli aeromobili, inclusi i relativi documenti, motori e altre parti identificabili;
+- k.
+  la SEM nonché le autorità cantonali e comunali di migrazione:
+  - 1. per la verifica delle condizioni per l’entrata e il soggiorno in Svizzera,
+  - 2. per le procedure concernenti l’acquisizione o la perdita della cittadinanza nel quadro della legge del 20 giugno 2014[^51] sulla cittadinanza (LCit);
+- l.[^52] la polizia dei trasporti;
+- m.[^53] le altre autorità giudiziarie e amministrative designate dal Consiglio federale mediante ordinanza.
 
-<sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati al capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
+<sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati nel capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
 
-###### Art. 16 Parte nazionale del Sistema d’informazione Schengen
+###### Art. 16[^54] Parte nazionale del Sistema d’informazione Schengen
 
-<sup>1</sup> Fedpol gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS), avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali.
+<sup>1</sup> Fedpol gestisce il N-SIS, avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali.
 
 <sup>2</sup>
 
 Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei compiti seguenti:
 
 - a. arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere all’estradizione;
-- b.[^59] ordinare e controllare i divieti d’entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^60];
-- c. individuare il luogo di dimora di persone scomparse;
-- d.[^61] trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle una misura di protezione dei minori o degli adulti, per ricoverarla a scopo di assistenza o per prevenire minacce;
-- e. individuare il domicilio o il luogo di dimora di testimoni nonché di persone accusate o imputate nell’ambito di un procedimento penale o condannate alla conclusione dello stesso;
-- f. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza;
-- g. ricercare veicoli e altri oggetti smarriti o rubati;
-- g<sup>bis</sup>.[^62] ricercare documenti d’identità rubati, altrimenti sottratti, smarriti o invalidati, quali passaporti, carte d’identità, licenze di condurre, titoli di soggiorno e documenti di viaggio;
-- h. verificare se i veicoli loro presentati possono essere immatricolati;
-- i.[^63] confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N-SIS, conformemente all’articolo 104*a* capoverso 4 LStrI[^64].
+- b. cercare autori presunti di reato la cui identità è sconosciuta;
+- c. ordinare, eseguire e controllare le misure di allontanamento e di respingimento secondo l’articolo 121 capoverso 2 Cost., l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^55] o l’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^56], la LStrI[^57] o la LAsi[^58] nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen secondo l’allegato 3;
+- d. individuare il luogo di dimora di persone scomparse;
+- e. trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle una misura di protezione dei minori o degli adulti, per ricoverarla a scopo di assistenza o per prevenire minacce;
+- f. individuare il domicilio o il luogo di dimora di testimoni nonché di persone accusate o imputate nell’ambito di un procedimento penale o condannate alla conclusione dello stesso;
+- g. raccogliere e scambiare informazioni mediante sorveglianza discreta, controllo di indagine o controllo mirato di persone, veicoli o altri oggetti allo scopo di avviare un procedimento penale, eseguire una pena, prevenire minacce per la pubblica sicurezza o salvaguardare la sicurezza interna o esterna;
+- h. ricercare veicoli, aeromobili e natanti, inclusi i motori e altre parti identificabili, nonché container, documenti ufficiali, targhe di immatricolazione o altri oggetti;
+- i. verificare se i veicoli, gli aeromobili e i natanti, inclusi i motori, presentati o sottoposti alla registrazione possono essere immatricolati;
+- j. verificare se vi sono aspetti da considerare nel quadro del rilascio di autorizzazioni relative ad armi da fuoco secondo la legge del 20 giugno 1997[^59] sulle armi (LArm) e la legge federale del 13 dicembre 1996[^60] sul materiale bellico (LMB);
+- k. confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N‑SIS, conformemente all’articolo 104*a* capoverso 4 LStrI;
+- l. verificare le condizioni di entrata e di soggiorno dei cittadini di Stati terzi in Svizzera e prendere le decisioni del caso;
+- m. identificare i cittadini di Stati terzi che sono entrati o soggiornano illegalmente in Svizzera;
+- n. identificare i richiedenti l’asilo;
+- o. controllare le frontiere secondo il regolamento (UE) 2016/399 (codice frontiere Schengen)[^61];
+- p. verificare le domande di visto e prendere le decisioni del caso secondo il regolamento (CE) n. 810/2009 (codice dei visti)[^62];
+- q. svolgere la procedura per l’acquisizione o la perdita della cittadinanza nel quadro della LCit[^63];
+- r. procedere a controlli doganali sul territorio svizzero.
 
-<sup>3</sup> Il sistema contiene dati segnaletici relativi alle persone, ai veicoli e agli altri oggetti ricercati.
+<sup>3</sup> Il sistema contiene i dati di cui all’articolo 15 capoverso 2. A fini identificativi può contenere anche profili del DNA di persone scomparse.
 
 <sup>4</sup>
 
@@ -347,27 +383,40 @@ I seguenti uffici possono comunicare segnalazioni da inserire nel N-SIS per svol
 - b. il Ministero pubblico della Confederazione;
 - c. l’Ufficio federale di giustizia;
 - d. le autorità di polizia e di perseguimento penale dei Cantoni;
-- e. le autorità preposte all’esecuzione delle pene;
-- f.[^65] le autorità della giustizia militare e il SIC;
-- g. la SEM;
-- i. le autorità cantonali e comunali competenti nel settore della migrazione;
-- j. gli uffici cantonali della circolazione stradale;
-- k. le altre autorità cantonali designate per ordinanza dal Consiglio federale e incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
+- e. il SIC;
+- f. la SEM nonché le competenti autorità cantonali e comunali e le autorità di controllo alla frontiera per i compiti di cui al capoverso 2 lettera c;
+- g. le autorità competenti in materia di rilascio dei visti in Svizzera e all’estero per i compiti di cui al capoverso 2 lettera l;
+- h. le autorità preposte all’esecuzione delle pene;
+- i. le autorità della giustizia militare;
+- j. le altre autorità cantonali designate dal Consiglio federale tramite ordinanza che svolgono compiti di cui al capoverso 2 lettere d ed e.
 
 <sup>5</sup>
 
-I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati che figurano nel N-SIS per svolgere i compiti di cui al capoverso 2:
+I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati che figurano nel N‑SIS per svolgere i compiti di cui al capoverso 2:
 
-- a.[^66] fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni nonché le autorità doganali e di confine;
-- b. la SEM, le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
-- b<sup>bis</sup>.[^67] la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
-- c. gli uffici cantonali della circolazione stradale.
+- a. le autorità menzionate nel capoverso 4 lettere a–d;
+- b. il SIC, esclusivamente allo scopo di prevenire o accertare reati di terrorismo o altri reati gravi;
+- c.
+  le autorità doganali e di confine, per:
+  - 1. il controllo di frontiera conformemente al codice frontiere Schengen,
+  - 2. il controllo doganale sul territorio svizzero;
+- d. la SEM, dopo il confronto sistematico dei dati del sistema d’informazione sui passeggeri con il N‑SIS, conformemente all’articolo 104*a* capoverso 4 LStrI;
+- e. la SEM, le rappresentanze svizzere in Svizzera e all’estero e le missioni, le autorità cantonali di migrazione competenti in materia di visti e le autorità comunali cui i Cantoni hanno delegato queste competenze, la Segreteria di Stato e la Direzione politica del DFAE, per esaminare le domande e prendere le relative decisioni conformemente al codice dei visti;
+- f.
+  la SEM e le autorità cantonali e comunali di migrazione, per:
+  - 1. verificare le condizioni di entrata e di soggiorno in Svizzera dei cittadini di Stati terzi e prendere le decisioni del caso,
+  - 2. svolgere la procedura per l’acquisizione o la perdita della cittadinanza nel quadro della LCit;
+- g. la SEM e le autorità cantonali di migrazione e di polizia, per identificare i richiedenti l’asilo e i cittadini di Stati terzi che sono entrati o soggiornano illegalmente in Svizzera;
+- h. le autorità che pronunciano ed eseguono le misure di allontanamento e di respingimento secondo l’articolo 121 capoverso 2 Cost., l’articolo 66*a* o 66*a*<sup>bis</sup> CP o l’articolo 49*a* o 49*a*<sup>bis</sup> CPM, la LStrI o la LAsi;
+- i. fedpol, la SECO e gli uffici cantonali competenti per il rilascio di autorizzazioni relative alle armi da fuoco secondo la LArm e la LMB;
+- j. l’Ufficio federale dell’aviazione civile;
+- k. gli uffici della circolazione stradale e della navigazione.
 
-<sup>6</sup> Nella misura in cui il SIC tratti dati del N-SIS, si applica la legge del 28 settembre 2018[^68] sulla protezione dei dati in ambito Schengen.[^69]
+<sup>6</sup> Nella misura in cui il SIC tratti dati del N-SIS, si applica la legge del 28 settembre 2018[^64] sulla protezione dei dati in ambito Schengen.
 
-<sup>7</sup> I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utilizzando altri sistemi d’informazione, nella misura in cui gli utenti dispongano delle pertinenti autorizzazioni.[^70]
+<sup>7</sup> I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utilizzando altri sistemi d’informazione, nella misura in cui gli utenti dispongano delle pertinenti autorizzazioni.
 
-<sup>8</sup> Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di polizia, nel sistema automatizzato d’identificazione delle impronte digitali di cui all’articolo 354 CP e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1 della legge federale del 20 giugno 2003[^71] sul sistema d’informazione per il settore degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.[^72]
+<sup>8</sup> Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di polizia, nel sistema automatizzato d’identificazione delle impronte digitali di cui all’articolo 354 CP e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1 della legge federale del 20 giugno 2003[^65] sul sistema d’informazione per il settore degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.
 
 <sup>9</sup>
 
@@ -383,9 +432,9 @@ Basandosi sugli Accordi di associazione alla normativa di Schengen, il Consiglio
   - 1. tali persone non hanno potuto rendersi conto dell’inserimento delle segnalazioni nel N-SIS,
   - 2. non vi si oppongono interessi preponderanti inerenti al procedimento penale o di terzi, e
   - 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
-- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.[^73]
+- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
 
-<sup>10</sup> Per quanto attiene ai diritti di cui al capoverso 9 lettere e ed f, sono fatti salvi l’articolo 8 della presente legge e gli articoli 63–66 LAIn[^74].[^75]
+<sup>10</sup> Per quanto attiene ai diritti di cui al capoverso 9 lettere e ed f, sono fatti salvi l’articolo 8 della presente legge e gli articoli 63–66 LAIn[^66].
 
 ###### Art. 17 Registro nazionale di polizia
 
@@ -421,12 +470,12 @@ Hanno accesso a questi dati mediante procedura di richiamo informatizzata:
 - e. l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 - f. le autorità cantonali di polizia;
 - g. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia;
-- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^76] sull’assistenza internazionale in materia penale;
+- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^67] sull’assistenza internazionale in materia penale;
 - i. il Corpo delle guardie di confine e i servizi antifrode doganale;
 - j. la sicurezza militare;
 - k. le autorità della giustizia militare;
-- l. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI[^77];
-- m.[^78] la SEM per l’adempimento dei compiti conferitile dagli articoli 5 capoverso 1 lettera c, 98*c*e 99 LStrI[^79] nonché dagli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^80] sull’asilo.
+- l. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI[^68];
+- m.[^69] la SEM per l’adempimento dei compiti conferitile dagli articoli 5 capoverso 1 lettera c, 98*c*e 99 LStrI[^70] nonché dagli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^71] sull’asilo.
 
 <sup>5</sup> Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui al capoverso 3, sia i sistemi di cui al capoverso 1.
 
@@ -441,7 +490,7 @@ Le autorità cantonali decidono autonomamente se collegare il proprio sistema al
 - a. i criteri stabiliti dalla Confederazione per il genere di reati da inserire nel registro; e
 - b. gli standard tecnici stabiliti dalla Confederazione per facilitare lo scambio di dati.
 
-###### Art. 17a[^81] Registro dei dati sul terrorismo
+###### Art. 17a[^72] Registro dei dati sul terrorismo
 
 <sup>1</sup>
 
@@ -450,16 +499,16 @@ Fedpol gestisce il registro dei dati sul terrorismo. Il registro contiene dati c
 - a. i dati concernono persone sospettate di essere coinvolte in attività criminali correlate al terrorismo;
 - b.
   i dati sono comunicati a fedpol sulla base:
-  - 1. dell’articolo 351 del Codice penale[^82],
-  - 2. del Trattato del 25 maggio 1973[^83] tra la Confederazione Svizzera e gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
-  - 3. della legge federale del 3 ottobre 1975[^84] relativa al Trattato conchiuso con gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
-  - 4. dell’articolo 75*a* della legge del 20 marzo 1981[^85] sull’assistenza internazionale in materia penale.
+  - 1. dell’articolo 351 del Codice penale[^73],
+  - 2. del Trattato del 25 maggio 1973[^74] tra la Confederazione Svizzera e gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
+  - 3. della legge federale del 3 ottobre 1975[^75] relativa al Trattato conchiuso con gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
+  - 4. dell’articolo 75*a* della legge del 20 marzo 1981[^76] sull’assistenza internazionale in materia penale.
 
 <sup>2</sup> In relazione a una determinata persona, fedpol può confrontare i dati con le altre informazioni messe a sua disposizione nell’ambito della cooperazione nazionale e internazionale di polizia.
 
 <sup>3</sup> Le informazioni raccolte sulla base di un riscontro positivo nel registro dei dati sul terrorismo sono trattate da fedpol negli appositi sistemi d’informazione.
 
-###### Art. 17b[^86] Comunicazione di dati
+###### Art. 17b[^77] Comunicazione di dati
 
 <sup>1</sup> In casi specifici, fedpol può comunicare ad autorità estere le informazioni ottenute in base al confronto nel registro dei dati sul terrorismo, al fine di adempiere i suoi compiti in qualità di Ufficio centrale nazionale Interpol.
 
@@ -467,12 +516,12 @@ Fedpol gestisce il registro dei dati sul terrorismo. Il registro contiene dati c
 
 Fedpol può comunicare, spontaneamente o su richiesta, le informazioni alle seguenti autorità nazionali:
 
-- a. al Ministero pubblico della Confederazione, per adempiere i compiti che gli sono assegnati dal CPP[^87];
-- b. al SIC, all’UDSC, alla SEM, alle autorità di controllo ai sensi dell’articolo 21 capoverso 1 LMSI[^88] e alle autorità cantonali di polizia e di perseguimento penale, nella misura in cui necessitano di tali informazioni per adempiere i loro compiti legali.
+- a. al Ministero pubblico della Confederazione, per adempiere i compiti che gli sono assegnati dal CPP[^78];
+- b. al SIC, all’UDSC, alla SEM, alle autorità di controllo ai sensi dell’articolo 21 capoverso 1 LMSI[^79] e alle autorità cantonali di polizia e di perseguimento penale, nella misura in cui necessitano di tali informazioni per adempiere i loro compiti legali.
 
 <sup>3</sup> La comunicazione di dati è registrata nel sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale (art. 12).
 
-###### Art. 18[^89] Sistemi di gestione delle pratiche e degli atti di fedpol
+###### Art. 18[^80] Sistemi di gestione delle pratiche e degli atti di fedpol
 
 <sup>1</sup> Fedpol gestisce sistemi informatizzati per la gestione interna delle pratiche e degli atti.
 
@@ -487,12 +536,12 @@ Fedpol può comunicare, spontaneamente o su richiesta, le informazioni alle segu
 I sistemi contengono inoltre, separatamente dagli altri dati:
 
 - a. i dati concernenti pratiche dei servizi competenti in materia di documenti d’identità e di ricerca di persone scomparse;
-- b. le informazioni necessarie per ordinare misure atte a prevenire attività terroristiche ai sensi della sezione 5 LMSI[^90];
-- c. le decisioni di fedpol ai sensi degli articoli 67 capoverso 4 e 68 LStrI[^91].
+- b. le informazioni necessarie per ordinare misure atte a prevenire attività terroristiche ai sensi della sezione 5 LMSI[^81];
+- c. le decisioni di fedpol ai sensi degli articoli 67 capoverso 4 e 68 LStrI[^82].
 
 <sup>6</sup> I dati di cui al capoverso 5 lettere b e c sono conservati per una durata massima di 15 anni.
 
-<sup>7</sup> L’accesso a questi sistemi mediante procedura di richiamo informatizzata è riservato al personale di fedpol e all’UFG, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^92] sull’assistenza internazionale in materia penale. Hanno accesso ai sistemi allo scopo di trattare i dati di cui al capoverso 5 lettere b e c i collaboratori di fedpol responsabili del trattamento delle rispettive decisioni.
+<sup>7</sup> L’accesso a questi sistemi mediante procedura di richiamo informatizzata è riservato al personale di fedpol e all’UFG, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^83] sull’assistenza internazionale in materia penale. Hanno accesso ai sistemi allo scopo di trattare i dati di cui al capoverso 5 lettere b e c i collaboratori di fedpol responsabili del trattamento delle rispettive decisioni.
 
 # Sezione 4: Disposizioni finali
 
@@ -522,7 +571,7 @@ Il coordinamento tra la presente legge e le disposizioni di altri atti normativi
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 5 dicembre 2008[^93]
+Data dell’entrata in vigore: 5 dicembre 2008[^84]
 
 Allegato 1
 
@@ -530,106 +579,118 @@ Allegato 1
 
 # Modifica del diritto vigente
 
-…[^94]
+…[^85]
 
 Allegato 2
 
 (art. 21)
 
-...[^95]
+...[^86]
+
+Allegato 3
+
+(art. 16 cpv. 2 lett. c)
+
+# Accordi di associazione alla normativa di Schengen
+
+Gli Accordi di associazione alla normativa di Schengen comprendono:
+
+- a. l’Accordo del 26 ottobre 2004[^87] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. l’Accordo del 26 ottobre 2004[^88] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. la Convenzione del 22 settembre 2011[^89] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. l’Accordo del 17 dicembre 2004[^90] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. l’Accordo del 28 aprile 2005[^91] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. il Protocollo del 28 febbraio 2008[^92] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 [^1]: RS 101
 [^2]: FF 2006 4631
-[^3]: RS 235.1
-[^4]: Nuovo testo giusta il n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^6]: RS 142.20
-[^7]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: Nuovo testo giusta l’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^9]: RS 312.0
-[^10]: Vedi l’all. 2 n. I 2, qui appresso.
-[^11]: Nuovo testo dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
-[^12]: RS 235.3
-[^13]: Introdotto dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^3]: Introdotto dall’all. 1 n 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^4]: Introdotto dall’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^5]: RS 235.1
+[^6]: Nuovo testo giusta il n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: RS 142.20
+[^9]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta l’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^11]: RS 312.0
+[^12]: Vedi l’all. 2 n. I 2, qui appresso.
+[^13]: Nuovo testo dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
 [^14]: RS 235.3
-[^15]: RS 312.0
-[^16]: Vedi l’all. 2 n. I 2, qui appresso.
-[^17]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^18]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^19]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^20]: Nuova espr. giusta il n. I 5 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
-[^21]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935). Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. e della presente legge diventa lett. f.
-[^22]: RS 360
-[^23]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^24]: RS 351.1
-[^25]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^26]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935). Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. e della presente legge diventa lett. f.
-[^27]: RS 360
+[^15]: Introdotto dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^16]: RS 235.3
+[^17]: Introdotto dall’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^18]: RS 312.0
+[^19]: Vedi l’all. 2 n. I 2, qui appresso.
+[^20]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^21]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^22]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^23]: Nuova espr. giusta il n. I 5 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
+[^24]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935). Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. e della presente L diventa lett. f.
+[^25]: RS 360
+[^26]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^27]: RS 351.1
 [^28]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^29]: RS 351.1
-[^30]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935). Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. d della presente legge diventa lett. e.
-[^31]: RS 363
-[^32]: RS 311.0
-[^33]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^34]: RS 351.1
-[^35]: Nuovo testo giusta l’all. n. 16a della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; 2012 7501; FF 2006 6391).
-[^36]: Nuovo testo giusta l’all. n. 16a della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; 2012 7501; FF 2006 6391).
-[^37]: Nuovo testo giusta l’all. n. 8 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^38]: RS 311.0
-[^39]: RS 321.0
-[^40]: RS 142.20
-[^41]: RS 142.31
-[^42]: Introdotta dall’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^43]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^29]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935). Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. e della presente L diventa lett. f.
+[^30]: RS 360
+[^31]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^32]: RS 351.1
+[^33]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935). Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. d della presente L diventa lett. e.
+[^34]: RS 363
+[^35]: RS 311.0
+[^36]: Nuovo testo giusta l’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^37]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^38]: RS 351.1
+[^39]: Nuovo testo giusta l’all. 1 n. 5 e 2 n. 2 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^40]: RS 311.0
+[^41]: RS 321.0
+[^42]: RS 142.20
+[^43]: RS 142.31
 [^44]: RS 120
-[^45]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^46]: Nuovo testo giusta l’all. n. 16a della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; 2012 7501; FF 2006 6391).
-[^47]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^48]: RS 360
-[^49]: RS 311.0
-[^50]: RS 0.211.230.02
-[^51]: RS 351.1
-[^52]: Nuovo testo giusta l’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^53]: Introdotta dall’all. n. II 7 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^54]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^55]: RS 143.1
-[^56]: Nuovo testo giusta l’all. n. II 7 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^57]: RS 121
-[^58]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. k della presente legge diventa lett. l.
-[^59]: Nuovo testo giusta l’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^60]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 28 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32); Prot. del 28 feb. 2008 tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311).
-[^61]: Nuovo testo giusta l’all. n. 16a della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; 2012 7501; FF 2006 6391).
-[^62]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^63]: Introdotta dall’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^64]: RS 142.20
-[^65]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^66]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^67]: Introdotta dall’all. n. 3 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^68]: RS 235.3
-[^69]: Nuovo testo giusta l’all. 1 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 1° lug. 2021 (RU 2021 365; FF 2020 3117).
-[^70]: Nuovo testo giusta l’all. 1 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 1° lug. 2021 (RU 2021 365; FF 2020 3117).
-[^71]: RS 142.51
-[^72]: Nuovo testo giusta l’all. 1 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 1° lug. 2021 (RU 2021 365; FF 2020 3117).
-[^73]: Introdotto dall’all. 1 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 1° lug. 2021 (RU 2021 365; FF 2020 3117).
-[^74]: RS 121
-[^75]: Nuovo testo giusta l’all. 1 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 1° lug. 2021 (RU 2021 365; FF 2020 3117).
+[^45]: RS 360
+[^46]: RS 824.0
+[^47]: RS 0.211.230.02
+[^48]: RS 351.1
+[^49]: RS 143.1
+[^50]: RS 121
+[^51]: RS 141.0
+[^52]: Originaria lett. k. Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^53]: Originaria lett. l
+[^54]: Nuovo testo giusta l’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), i cpv. 6 -10 in vigore dal 1° lug. 2021, le altre disposizione dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^55]: RS 311.0
+[^56]: RS 321.0
+[^57]: RS 142.20
+[^58]: RS 142.31
+[^59]: RS 514.54
+[^60]: RS 514.51
+[^61]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2018/1240, GU L 236 del 19.9.2018, pag. 1.
+[^62]: Regolamento (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, che istituisce un codice comunitario dei visti (codice dei visti), GU L 243 del 15.9.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1155, GU L 77 del 12.7.2019, pag. 25.
+[^63]: RS 141.0
+[^64]: RS 235.3
+[^65]: RS 142.51
+[^66]: RS 121
+[^67]: RS 351.1
+[^68]: RS 120
+[^69]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^70]: RS 142.20
+[^71]: RS 142.31
+[^72]: Introdotto dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^73]: RS 311.0
+[^74]: RS 0.351.933.6
+[^75]: RS 351.93
 [^76]: RS 351.1
-[^77]: RS 120
-[^78]: Introdotta dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935). Con l’entrata in vigore della LF del 25 set. 2020 sui precursori di sostanze esplodenti (FF 2020 6827) la lett. m della presente legge diventa lett. n.
-[^79]: RS 142.20
-[^80]: RS 142.31
-[^81]: Introdotto dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^82]: RS 311.0
-[^83]: RS 0.351.933.6
-[^84]: RS 351.93
-[^85]: RS 351.1
-[^86]: Introdotto dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^87]: RS 312.0
-[^88]: RS 120
-[^89]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^90]: RS 120
-[^91]: RS 142.20
-[^92]: RS 351.1
-[^93]: DCF del 15 ott. 2008.
-[^94]: Le mod. possono essere consultate alla RU 2008 4989.
-[^95]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
+[^77]: Introdotto dal n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^78]: RS 312.0
+[^79]: RS 120
+[^80]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^81]: RS 120
+[^82]: RS 142.20
+[^83]: RS 351.1
+[^84]: DCF del 15 ott. 2008.
+[^85]: Le mod. possono essere consultate alla RU 2008 4989.
+[^86]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
+[^87]: RS 0.362.31
+[^88]: RS 0.362.1
+[^89]: RS 0.362.11
+[^90]: RS 0.362.32
+[^91]: RS 0.362.33
+[^92]: RS 0.362.311
