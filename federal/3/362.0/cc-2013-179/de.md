@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20220101-de-xml-1.xml"
+version: "2022-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20221122/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20221122-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über den nationalen Teil des Schengener <br>Informationssystems (
 
 (N-SIS-Verordnung)
 
-vom 8. März 2013 (Stand am 1. Januar 2022)
+vom 8. März 2013 (Stand am 22. November 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 355*e* des Strafgesetzbuches[^1] und <br>auf Artikel 16 des Bundesgesetzes vom 13. Juni 2008[^2] über die polizeilichen <br>Informationssysteme des Bundes (BPI),
+gestützt auf Artikel 355*e* des Strafgesetzbuches (StGB)[^1] und <br>auf Artikel 16 des Bundesgesetzes vom 13. Juni 2008[^2] über die polizeilichen <br>Informationssysteme des Bundes (BPI),[^3]
 
 verordnet:
 
@@ -33,38 +33,43 @@ Diese Verordnung regelt:
 
 - a. die Verantwortung für den nationalen Teil des Schengener Informationssystems (N-SIS), die Systemarchitektur des N-SIS sowie das Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros;
 - b. die Zugriffsrechte und die Zuständigkeiten der Behörden in Bezug auf das N-SIS;
-- b<sup>bis</sup>.[^3]
+- b<sup>bis</sup>.[^4]
   die Kompetenz zum Abschluss von Verträgen von beschränkter Tragweite in Verbindung mit folgenden Verordnungen:
-  - 1.[^4] Verordnung (EU) 2018/1861[^5],
-  - 2.[^6] Verordnung (EU) 2018/1862[^7],
-  - 3.[^8] Verordnung (EU) 2019/817[^9],
-  - 4.[^10] Verordnung (EU) 2019/818[^11],
-  - 5. Verordnung (EU 2020/493[^12];
+  - 1.[^5] Verordnung (EU) 2018/1861[^6],
+  - 2.[^7] Verordnung (EU) 2018/1862[^8],
+  - 3.[^9] Verordnung (EU) 2019/817[^10],
+  - 4.[^11] Verordnung (EU) 2019/818[^12],
+  - 5. Verordnung (EU 2020/493[^13];
 - c. die Organisation und die Aufgaben des SIRENE-Büros;
 - d. den Austausch von Zusatzinformationen durch das SIRENE-Büro;
 - e. die Verfahren, die Voraussetzungen, die Massnahmen und die Kennzeichnung der Personen- und Sachausschreibungen im N-SIS;
 - f. die Bearbeitung und die Aufbewahrungsdauer der Daten;
 - g. die Rechte der betroffenen Personen;
-- h. die Datensicherheit, die Datenschutzberatung sowie die Aufsicht über die Datenbearbeitung.
+- h. die Datensicherheit, die Datenschutzberatung sowie die Aufsicht über die Datenbearbeitung;
+- i.[^14] das Konsultationsverfahren mit anderen SIRENE-Büros.
 
 <sup>2</sup> Diese Verordnung gilt, soweit die Schengen-Assoziierungsabkommen nichts anderes vorsehen.
 
-<sup>3</sup> Die Schengen-Assoziierungsabkommen sind in Anhang 1 aufgeführt.
+<sup>3</sup> …[^15]
 
 ###### Art. 2 Begriffe
 
 Für diese Verordnung gelten folgende Begriffe:
 
-- a. *Ausschreibung:* ein Datensatz zum Zweck der Einreise- und Aufenthaltsverweigerung oder der Personen- und Sachfahndung, der im Schengener Informationssystem (SIS) gespeichert werden soll oder bereits gespeichert ist;
+- a.[^16] *Ausschreibung**:* ein Datensatz zu Personen oder Sachen, der für die vorgesehenen Zwecke im Schengener Informationssystem (SIS) gespeichert werden soll oder bereits gespeichert ist;
 - b. *ausgehende Ausschreibung:* eine von den schweizerischen Behörden erfasste und freigegebene Ausschreibung;
-- c. *eingehende Ausschreibung:* eine von den Behörden eines anderen Staates, der durch eines der Schengen-Assoziierungsabkommen[^13] gebunden ist (Schengen-Staat), erfasste und freigegebene Ausschreibung;
+- c.[^17] *eingehende Ausschreibung**:* eine von den Behörden eines anderen Schengen-Staates erfasste und freigegebene Ausschreibung;
 - d. *Zusatzinformationen:* nicht im SIS gespeicherte Informationen, die mit Ausschreibungen in Zusammenhang stehen und zwischen den SIRENE-Büros ausgetauscht werden;
 - e. *ergänzende Daten:* im SIS gespeicherte und mit SIS-Ausschreibungen verknüpfte Daten;
 - f. *Drittstaat:* jeder Staat, der nicht Mitgliedstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) ist;
 - g. *Kennzeichnung:* Markierung einer Ausschreibung, die zur Folge hat, dass die mit der Ausschreibung verlangte Massnahme von einem bestimmten Schengen-Staat nicht vollzogen wird oder dass dieser Staat stattdessen eine subsidiäre Massnahme vollzieht;
 - h. *SIRENE:*Anträge auf Zusatzinformationen bei der nationalen Anlauf- und Verbindungsstelle(**S**upplementary **I**nformation **RE**quest at the **N**ational **E**ntry);
-- i.[^14] *terroristische Straftaten*: die in Anhang 1*a* aufgeführten Straftaten;
-- j.[^15] *sonstige* *schwere Straftaten*: die in Anhang 1*b* aufgeführten Straftaten.
+- i.[^18] *Konsultationsverfahren**:* Informationsaustausch mit anderen SIRENE-Büros und schweizerischen Behörden zum Bestand einzelner Ausschreibungen;
+- j.[^19] *Gesichtsbild**:* eine digitale Aufnahme des Gesichts in ausreichender Bildauflösung und Qualität für den automatisierten biometrischen Abgleich;
+- k.[^20] *Lichtbild:* eine digitale Aufnahme;
+- l.[^21] *Schengen-Staat**:* Staat, der durch eines der Schengen-Assoziierungsabkommen[^22] gebunden ist;
+- m.[^23] *terroristische Straftaten*: die in Anhang 1*a* aufgeführten Straftaten;
+- n.[^24] *sonstige* *schwere Straftaten*: die in Anhang 1*b* aufgeführten Straftaten.
 
 # 2. Kapitel: Systemverantwortung, Systemarchitektur sowie Geschäfts- und <br>Aktenverwaltungssystem des SIRENE-Büros
 
@@ -72,7 +77,9 @@ Für diese Verordnung gelten folgende Begriffe:
 
 <sup>1</sup> Das Bundesamt für Polizei (fedpol) trägt die Verantwortung für das N-SIS.
 
-<sup>2</sup> Es legt in einem Bearbeitungsreglement namentlich die Massnahmen fest, die zur Gewährleistung des Datenschutzes und der Datensicherheit notwendig sind.
+<sup>1bis</sup> Es gewährleistet die höchstmögliche Verfügbarkeit der SIS-Daten für die Benutzer.[^25]
+
+<sup>2</sup> Es legt in Einklang mit den Artikeln 10 und 45 der Verordnung (EU) 2018/1861[^26] sowie den Artikeln 10 und 60 der Verordnung (EU) 2018/1862[^27] in einem Bearbeitungsreglement namentlich die Massnahmen fest, die zur Gewährleistung des Datenschutzes und der Datensicherheit notwendig sind.[^28]
 
 <sup>3</sup> Die Kantone sind in ihrem Bereich für Massnahmen nach Absatz 2 verantwortlich.
 
@@ -91,28 +98,28 @@ Für diese Verordnung gelten folgende Begriffe:
 Der Zugriff auf Daten des N-SIS erfolgt über:
 
 - a. das automatisierte Polizeifahndungssystem (RIPOL) nach Artikel 15 BPI;
-- b. das zentrale Migrationsinformationssystem (ZEMIS) nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^16] über das Informationssystem für den Ausländer- und den Asylbereich;
+- b. das zentrale Migrationsinformationssystem (ZEMIS) nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^29] über das Informationssystem für den Ausländer- und den Asylbereich;
 - c. das Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros;
-- d.[^17] das Passagier-Informationssystem (API-System) nach Artikel 104*a* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^18] (AIG)[^19].
+- d.[^30] das Passagier-Informationssystem (API-System) nach Artikel 104*a* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^31] (AIG)[^32].
 
 <sup>6</sup>
 
 Das Bearbeitungsreglement nach Artikel 3 Absatz 2 legt fest:
 
-- a. in welchen Fällen Daten aus dem RIPOL, aus dem ZEMIS sowie aus dem Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros in einem automatisierten Verfahren in das N-SIS überführt werden;
-- b. die automatisierte Übermittlung von Daten aus dem RIPOL und dem ZEMIS in das Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros, insbesondere bei festgestellten Mehrfachausschreibungen.
+- a. in welchen Fällen Daten aus dem RIPOL, aus dem ZEMIS, aus dem Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros sowie aus dem automatisierten Fingerabdruck-Identifikationssystem (AFIS) in einem automatisierten Verfahren in das N-SIS überführt werden;
+- b. die automatisierte Übermittlung von Daten aus dem RIPOL, dem ZEMIS und dem AFIS in das Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros, insbesondere bei festgestellten Mehrfachausschreibungen.[^33]
 
 ###### Art. 5 Geschäfts- und Aktenverwaltungssystem
 
-<sup>1</sup> Das Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros wird als automatisiertes Geschäftsvorgangsbewältigungssystem geführt. Es dokumentiert die Tätigkeit des SIRENE-Büros und verwaltet die Unterlagen und Dossiers, die im Zusammenhang mit Ausschreibungen und dem Austausch von Zusatzinformationen stehen.
+<sup>1</sup> Das Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros wird als automatisiertes Geschäftsvorgangsbewältigungssystem geführt. Es dokumentiert die Tätigkeit des SIRENE-Büros und verwaltet die Unterlagen und Dossiers, die im Zusammenhang mit Ausschreibungen und dem Austausch von Zusatzinformationen und ergänzenden Daten stehen.[^34]
 
-<sup>2</sup> Das System enthält die ausgetauschten Zusatzinformationen sowie weitere Mitteilungen, die im Zusammenhang mit einer Ausschreibung stehen, insbesondere solche, die per Telefon, E-Mail, Brief und Fax an das SIRENE-Büro gerichtet sind oder von ihm ausgehen. Im System können die im Strafregister-Informationssystem <br><br><br>(VOSTRA) einsehbaren Daten (Art. 21 Abs. 5 der VOSTRA-Verordnung vom 29. September 2006[^20]) gespeichert werden.[^21]
+<sup>2</sup> Das System enthält die ausgetauschten Zusatzinformationen sowie weitere Mitteilungen, die im Zusammenhang mit einer Ausschreibung stehen, insbesondere solche, die per Telefon, E-Mail, Brief und Fax an das SIRENE-Büro gerichtet sind oder von ihm ausgehen. Im System können die im Strafregister-Informationssystem (VOSTRA) einsehbaren Daten (Art. 21 Abs. 5 der VOSTRA-Verordnung vom 29. September 2006[^35]) gespeichert werden.[^36]
 
-<sup>3</sup> Die im System bearbeiteten Daten können nach Ausschreibungen, Personen oder Sachen erschlossen werden. Die Daten können mit dem N-SIS, dem RIPOL und dem ZEMIS verknüpft werden.
+<sup>3</sup> Die im System bearbeiteten Daten können nach Ausschreibungen, Personen, Sachen, Lichtbildern, Gesichtsbildern, daktyloskopischen Daten oder DNA-Profilen erschlossen werden.[^37]
 
 <sup>4</sup> Fedpol erlässt ein Bearbeitungsreglement über das System.
 
-<sup>5</sup> Der Umfang der Zugriffs- und Bearbeitungsrechte der Mitarbeiterinnen und Mitarbeiter von fedpol, des Bundesamtes für Justiz (BJ) und des Staatssekretariates für Migration (SEM)[^22] hinsichtlich der Daten des Geschäfts- und Aktenverwaltungssystems des SIRENE-Büros ist in Anhang 2 festgelegt.
+<sup>5</sup> Der Umfang der Zugriffs- und Bearbeitungsrechte der Mitarbeiterinnen und Mitarbeiter von fedpol, des Bundesamtes für Justiz (BJ) und des Staatssekretariates für Migration (SEM)[^38] hinsichtlich der Daten des Geschäfts- und Aktenverwaltungssystems des SIRENE-Büros ist in Anhang 2 festgelegt.
 
 # 3. Kapitel: Berechtigungen der Behörden im N-SIS
 
@@ -121,8 +128,8 @@ Das Bearbeitungsreglement nach Artikel 3 Absatz 2 legt fest:
 Die folgenden Behörden sind zur Erfüllung ihrer Aufgaben nach Artikel 16 Absatz 2 BPI berechtigt, Ausschreibungen für die Verbreitung im SIS zu melden:
 
 - a. die Behörden nach Artikel 16 Absatz 4 Buchstaben a–j BPI;
-- b. die kantonalen Justizbehörden, Erbschaftsbehörden und Vormundschaftsbehörden, soweit sie Aufgaben nach Artikel 16 Absatz 2 Buchstaben c und d BPI wahrnehmen;
-- c.[^23] die für den Vollzug der Landesverweisung zuständigen Behörden, soweit sie Aufgaben nach Artikel 16 Absatz 2 Buchstabe b BPI wahrnehmen.
+- b.[^39] die kantonalen Justizbehörden, Erbschaftsbehörden und Kindes- und Erwachsenenschutzbehörden, soweit sie Aufgaben nach Artikel 16 Absatz 2 Buchstaben d und e BPI wahrnehmen;
+- c.[^40] die für den Vollzug der Landesverweisungen nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^41] zuständigen Behörden (die für den Vollzug der Landesverweisung zuständigen Behörden), soweit sie Aufgaben nach Artikel 16 Absatz 2 Buchstabe c BPI wahrnehmen.
 
 ###### Art. 7 Zugriffsberechtigte Behörden
 
@@ -132,49 +139,69 @@ Die folgenden Behörden haben zur Erfüllung ihrer Aufgaben nach Artikel 16 Absa
 
 - a.
   bei fedpol:
-  - 1.[^24] der Rechtsdienst: zum Erlass von Entfernungs- und Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AIG[^25],
+  - 1.[^42] die Stellen, die nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AIG[^43] zuständig sind für den Erlass von Entfernungs- und Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz,
   - 2. die für das RIPOL zuständigen Dienststellen: zur Kontrolle und Freigabe von Personen- und Sachausschreibungen,
   - 3. die Dienststellen, die für den Interpol-Schriftverkehr zuständig sind, sowie die Einsatzzentrale und das SIRENE-Büro: zur Wahrnehmung ihrer Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches sowie zur Kontrolle und Freigabe von Personenausschreibungen,
   - 4. die Bundeskriminalpolizei,
-  - 5. die Sektion Ausweisschriften und Nachforschungen nach vermissten Personen: für Nachforschungen im Zusammenhang mit dem Aufenthalt von Personen sowie der Bearbeitung von Meldungen über gestohlene, sonst abhanden gekommene oder ungültig gemachte Ausweise,
-  - 6. die für die Führung des automatisierten Fingerabdruckidentifikationssystems (AFIS) zuständige Dienststelle: zur Bearbeitung erkennungsdienstlicher Daten,
-  - 7. die Meldestelle Geldwäscherei;
+  - 5.[^44] die Stellen, die zuständig sind für Nachforschungen im Zusammenhang mit dem Aufenthalt von Personen sowie der Bearbeitung von Meldungen über gestohlene, sonst abhanden gekommene oder ungültig gemachte Ausweise,
+  - 6.[^45] die für die Bearbeitung von biometrischen erkennungsdienstlichen Daten zuständigen Dienststellen,
+  - 7. die Meldestelle Geldwäscherei,
+  - 8.[^46] die Zentralstelle Waffen: zur Überprüfung,
+    - – ob die Person, die eine Bewilligung beantragt, zwecks Auslieferung oder zum Zweck verdeckter Kontrollen, Ermittlungsanfragen oder gezielter Kontrollen gesucht wird und
+    - – ob die betreffende Feuerwaffe zur Sicherstellung oder Beweissicherung in Strafverfahren gesucht wird,
+  - 9.[^47] die Stelle, die für den internationalen polizeilichen Informationsaustausch bei Sportveranstaltungen zuständig ist: für die Informationsgewinnung und den Informationsaustausch im Rahmen einer verdeckten Registrierung, Ermittlungsanfrage oder gezielten Kontrolle von Personen, Fahrzeugen oder anderen Gegenständen für die Abwehr von Gefahren für die öffentliche Sicherheit oder der Wahrung der inneren oder äusseren Sicherheit;
 - b. die Bundesanwaltschaft: im Rahmen ihrer Zuständigkeiten für die Bekämpfung internationaler Verbrechen und Vergehen sowie für die Verfolgung von Straftaten, die der Bundesgerichtsbarkeit unterstehen;
 - c.
   im BJ:
-  - 1. der Direktionsbereich Internationale Rechtshilfe: im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 1981[^26],
-  - 2. die Zentralbehörde zur Behandlung internationaler Kindesentführungen: im Zusammenhang mit ihren Aufgaben nach dem Übereinkommen vom 25. Oktober 1980[^27] über die zivilrechtlichen Aspekte internationaler Kindesentführung;
-- d.[^28] die kantonalen Polizei- und Justizbehörden sowie die zum Vollzug der Landesverweisung zuständigen Behörden;
+  - 1. der Direktionsbereich Internationale Rechtshilfe: im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 1981[^48],
+  - 2. die Zentralbehörde zur Behandlung internationaler Kindesentführungen: im Zusammenhang mit ihren Aufgaben nach dem Übereinkommen vom 25. Oktober 1980[^49] über die zivilrechtlichen Aspekte internationaler Kindesentführung;
+- d.[^50] die kantonalen Polizei- und Justizbehörden sowie die zum Vollzug der Landesverweisung zuständigen Behörden;
 - e.
-  im Bundesamt für Zoll und Grenzsicherheit[^29]:
+  im Bundesamt für Zoll und Grenzsicherheit[^51]:
   - 1. das Grenzwachtkorps,
-  - 2.[^30] die Hauptabteilung Zollfahndung: im Rahmen ihrer Aufgaben der Vorermittlung, Untersuchung, Strafverfolgung und Strafvollstreckung sowie der internationalen Amts- und Rechtshilfe,
+  - 2.[^52] die Hauptabteilung Zollfahndung: im Rahmen ihrer Aufgaben der Vorermittlung, Untersuchung, Strafverfolgung und Strafvollstreckung sowie der internationalen Amts- und Rechtshilfe,
   - 3.
     die Zollstellen:
     - – das Zollinspektorat: zur Überwachung und Kontrolle des Personen- und des Warenverkehrs,
     - – alle anderen Zollstellen: zur Überwachung und Kontrolle des Warenverkehrs;
-- f.[^31]
-  der Direktionsbereich Zuwanderung und Integration im SEM:
-  - 1.[^32] für die Prüfung eines Visumsgesuchs, die Erteilung eines Aufenthaltstitels, die Anordnung und Überprüfung von Einreise- und Aufenthaltsverweigerungen gegenüber Drittstaatsangehörigen sowie für die Kontrolle und Freigabe solcher Ausschreibungen im SIS,
-  - 2. für den systematischen Abgleich von Daten des API-Systems mit Daten des SIS zur Verbesserung der Grenzkontrollen und zur wirksamen Bekämpfung der rechtswidrigen Einreisen in den Schengen-Raum und der rechtswidrigen Durchreisen durch die internationalen Transitzonen der Flughäfen,
-  - 3.[^33] im Rahmen von Identifikationsmassnahmen und Sicherheitsüberprüfungen;
+- f.[^53]
+  die zuständigen Stellen im Direktionsbereich Zuwanderung und Integration im SEM:
+  - 1. für die Prüfung eines Visumsgesuchs, die Erteilung eines Aufenthaltstitels oder eines Reisedokuments, die Anordnung und Überprüfung von Einreise- und Aufenthaltsverweigerungen gegenüber Drittstaatsangehörigen sowie für die Kontrolle und Freigabe solcher Ausschreibungen im SIS,
+  - 2. für den systematischen und automatisierten Abgleich von vorab übermittelten Flugpassagierdaten durch das API-System mit Daten des SIS: zur Verbesserung der Grenzkontrollen und zur wirksamen Bekämpfung der rechtswidrigen Einreisen in den Schengen-Raum und der rechtswidrigen Durchreisen durch die internationalen Transitzonen der Flughäfen und zur Bekämpfung des organisierten und international tätigen Verbrechens sowie des Terrorismus, des verbotenen Nachrichtendienstes und der Vorbereitung von verbotenem Handel mit Waffen und radioaktiven Materialien sowie von verbotenem Technologietransfer,
+  - 3. für die Identifikation von Personen, die ein Asylgesuch gestellt haben,
+  - 4. für die Prüfung von Einbürgerungsanträgen;
+- f<sup>bis</sup>.[^54] die zuständigen Stellen in den Direktionsbereichen Zuwanderung und Integration sowie Asyl im SEM: zur Abfrage der Ausschreibungen zur Rückkehr im SIS sowie für die Kontrolle und Freigabe solcher Ausschreibungen im SIS;
+- f<sup>ter</sup>.[^55] die zuständigen Stellen im Direktionsbereich Internationales im SEM: zur Unterstützung der Kantone bei ihren Aufgaben betreffend den Vollzug der Wegweisungen und der Landesverweisungen;
 - g. die schweizerischen Vertretungen im Ausland: zur Prüfung eines Visumsgesuchs;
-- h.[^34] die für den Vollzug des Nachrichtendienstgesetzes vom 25. September 2015[^35] (NDG) zuständigen Einheiten des Nachrichtendienstes des Bundes: zur Feststellung des Aufenthaltsorts von Personen und des Standorts von Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle von Personen und Fahrzeugen nach Massgabe ihrer Aufgaben im Rahmen des NDG;
-- i.[^36]
-  die kantonalen Migrationsbehörden:
+- h.[^56]
+  die für den Vollzug des Nachrichtendienstgesetzes vom 25. September 2015[^57] (NDG) zuständigen Stellen des Nachrichtendienstes des Bundes:
+  - 1. zur Feststellung des Aufenthaltsorts von Personen und des Standorts von Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle von Personen und Fahrzeugen nach Massgabe ihrer Aufgaben zur Gewährleistung der inneren Sicherheit,
+  - 2. zur Verhütung oder Aufdeckung terroristischer oder sonstiger schwerer Straftaten;
+- [tab]
+  h<sup>bis</sup>.[^58] die für die Erteilung von Ausfuhrbewilligungen für Feuerwaffen zuständigen Stellen im SECO:
+  - 1. zur Überprüfung, ob die Person, die eine Bewilligung beantragt, zwecks Auslieferung oder zum Zweck verdeckter Kontrollen, Ermittlungsanfragen oder gezielter Kontrollen gesucht wird,
+  - 2. zur Überprüfung, ob die auszuführende Feuerwaffe zur Sicherstellung oder Beweissicherung in Strafverfahren gesucht wird;
+- h<sup>ter</sup>.[^59] die Stellen im Bundesamt für Zivilluftfahrt, die Bewilligungen für die Zulassung von Luftfahrzeugen erteilen: zur Überprüfung, ob die zur Zulassung vorgeführten Luftfahrzeuge und dazugehörige Motoren gestohlen sind oder als Beweismittel in Strafverfahren gesucht werden;
+- i.[^60]
+  die kantonalen und kommunalen Migrationsbehörden:
   - 1. für die Prüfung eines Visumsgesuchs, die Erteilung eines Aufenthaltstitels sowie zur Überprüfung von Ausschreibungen zur Einreise- und Aufenthaltsverweigerung gegenüber Drittstaatsangehörigen im SIS,
-  - 2. im Rahmen von Identifikationsmassnahmen und Sicherheitsüberprüfungen;
-- j. die Strassenverkehrsämter: zur Überprüfung, ob das ihnen vorgeführte Fahrzeug gestohlen oder sonst abhanden gekommen ist oder ob es zur Beweissicherung in Strafverfahren gesucht wird.
+  - 2. zur Abfrage der Ausschreibungen zur Rückkehr im SIS sowie für die Kontrolle und Freigabe solcher Ausschreibungen im SIS;
+- i<sup>bis</sup>.[^61] die kantonalen und kommunalen Behörden: zur Prüfung von Einbürgerungsgesuchen;
+- j.[^62] die Strassenverkehrsämter: zur Überprüfung, ob das ihnen vorgeführte Fahrzeug, das zugehörige Dokument oder Nummernschild gestohlen oder sonst abhanden gekommen ist oder ob es zur Beweissicherung in Strafverfahren gesucht wird;
+- k.[^63] die Schifffahrtsämter: zur Überprüfung, ob das ihnen vorgezeigte Wasserfahrzeug oder der dazugehörige Motor gestohlen oder sonst abhanden gekommen ist oder zur Beweissicherung in Strafverfahren gesucht wird;
+- l.[^64] die kantonalen Waffenbüros: zur Überprüfung,
+  - 1. ob die Person, die eine Bewilligung beantragt, zwecks Auslieferung oder zum Zweck verdeckter Kontrollen, Ermittlungsanfragen oder gezielter Kontrollen gesucht wird, und
+  - 2. ob die betreffende Feuerwaffe zur Sicherstellung oder Beweissicherung in Strafverfahren gesucht wird.
 
 <sup>2</sup> Der Umfang der Zugriffs- und Bearbeitungsrechte der Behörden hinsichtlich der Ausschreibungskategorien im SIS ist in Anhang 3 Kapitel 1 festgelegt.
 
-# 3a. Kapitel:[^37] zuständige Behörde für den Abschluss völkerrechtlicher Verträge
+# 3a. Kapitel:[^65] zuständige Behörde für den Abschluss völkerrechtlicher Verträge
 
 ###### Art. 7a Abschluss völkerrechtlicher Verträge im Zusammenhang mit dem Schengener Informationssystem
 
 <sup>1</sup>
 
-Fedpol ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^38] (RVOG) darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnungen (EU) 2018/1861[^39] und (EU) 2018/1862[^40] erlassen wurden und Folgendes regeln:
+Fedpol ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^66] (RVOG) darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnungen (EU) 2018/1861[^67] und (EU) 2018/1862[^68] erlassen wurden und Folgendes regeln:
 
 - a. die Aufgaben des SIRENE-Büros und den Austausch von Zusatzinformationen in Form eines Handbuchs mit der Bezeichnung «SIRENE-Handbuch», (Art. 8 Abs. 4 der Verordnungen (EU) 2018/1861 und (EU) 2018/1862);
 - b. den gemeinsamen Standard, Protokolle und das technische Verfahren für das N-SIS (Art. 9 Abs. 5 der Verordnungen (EU) 2018/1861 und (EU) 2018/1862);
@@ -194,20 +221,20 @@ Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Über
 
 ###### Art. 7b Abschluss völkerrechtlicher Verträge im Zusammenhang mit der Interoperabilität zwischen den Informationssystemen der Zusammenarbeit von Schengen/Dublin
 
-Fedpol ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^41] darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnungen (EU) 2019/817[^42] und (EU) 2019/818[^43] erlassen wurden und Folgendes regeln:
+Fedpol ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^69] darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnungen (EU) 2019/817[^70] und (EU) 2019/818[^71] erlassen wurden und Folgendes regeln:
 
-- a.[^44] die technischen Einzelheiten zu den Nutzerprofilen für das Europäische Suchportal (ESP; Art. 8 Abs. 2 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
+- a.[^72] die technischen Einzelheiten zu den Nutzerprofilen für das Europäische Suchportal (ESP; Art. 8 Abs. 2 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
 - b. Vorschriften für die Erstellung von Verknüpfungen zwischen Daten aus unterschiedlichen Informationssystemen (Art. 28 Abs. 7 der Verordnungen (EU) 2019/817 und (EU) 2019/818);
 - c. Modalitäten der Zusammenarbeit im Falle eines Sicherheitsvorfalls zwischen den betroffenen Schengen-Staaten, der ETIAS-Zentralstelle, Europol und eu-LISA (Art. 43 Abs. 5 der Verordnungen (EU) 2019/817 und (EU) 2019/818);
-- d.[^45] das technische Verfahren für Abfragen der Schengen/Dublin-Informationssysteme und deren Komponenten, von Europol-Daten und Interpol-Datenbanken durch das ESP und das Format der vom ESP erteilten Antworten (Art. 9 Abs. 7 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
-- e. [^46] die Leistungsanforderungen und praktischen Vorkehrungen für die Überwachung der Leistung des Gemeinsamen Dienstes für den Abgleich biometrischer Daten (sBMS; Art. 13 Abs. 5 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
-- f.[^47] die Spezifikationen der technischen Lösung zur Verwaltung von Anträgen der Nutzer auf Zugang und zur Erleichterung der Erhebung der aufgeführten Informationen für die Zwecke der Erstellung von Berichten und Statistiken (Art. 74 Abs. 10 der Verordnung [EU] 2019/818 und Art. 78 Abs. 10 der Verordnung [EU] 2019/817).
+- d.[^73] das technische Verfahren für Abfragen der Schengen/Dublin-Informationssysteme und deren Komponenten, von Europol-Daten und Interpol-Datenbanken durch das ESP und das Format der vom ESP erteilten Antworten (Art. 9 Abs. 7 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
+- e. [^74] die Leistungsanforderungen und praktischen Vorkehrungen für die Überwachung der Leistung des Gemeinsamen Dienstes für den Abgleich biometrischer Daten (sBMS; Art. 13 Abs. 5 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
+- f.[^75] die Spezifikationen der technischen Lösung zur Verwaltung von Anträgen der Nutzer auf Zugang und zur Erleichterung der Erhebung der aufgeführten Informationen für die Zwecke der Erstellung von Berichten und Statistiken (Art. 74 Abs. 10 der Verordnung [EU] 2019/818 und Art. 78 Abs. 10 der Verordnung [EU] 2019/817).
 
-<sup>2</sup> Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten Rechtsakten der Europäischen Kommission zu den Verordnungen (EU) 2019/817 und (EU) 2019/818, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen und sofern die delegierten Rechtsakte gestützt auf Artikel 39 Absatz 5 der Verordnungen (EU) 2019/817 und (EU) 2019/818 erlassen wurden und den Betrieb des zentralen Speichers für Berichte und Statistiken (CRRS), einschliesslich spezifischer Garantien für die Verarbeitung personenbezogener Daten und die für den Speicher geltenden Sicherheitsvorschriften, regeln.[^48]
+<sup>2</sup> Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten Rechtsakten der Europäischen Kommission zu den Verordnungen (EU) 2019/817 und (EU) 2019/818, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen und sofern die delegierten Rechtsakte gestützt auf Artikel 39 Absatz 5 der Verordnungen (EU) 2019/817 und (EU) 2019/818 erlassen wurden und den Betrieb des zentralen Speichers für Berichte und Statistiken (CRRS), einschliesslich spezifischer Garantien für die Verarbeitung personenbezogener Daten und die für den Speicher geltenden Sicherheitsvorschriften, regeln.[^76]
 
 ###### Art. 7c Abschluss völkerrechtlicher Verträge im Zusammenhang mit dem System über gefälschte und echte Dokumente online (FADO)
 
-Fedpol ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^49] darstellen und sofern die Durchführungsrechtsakte gestützt auf Artikel 6 Absatz 1 der Verordnung (EU) 2020/493[^50] erlassen wurden und Folgendes regeln:
+Fedpol ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^77] darstellen und sofern die Durchführungsrechtsakte gestützt auf Artikel 6 Absatz 1 der Verordnung (EU) 2020/493[^78] erlassen wurden und Folgendes regeln:
 
 - a. die Systemarchitektur;
 - b. die technischen Spezifikationen für die Eingabe von Informationen und für deren Speicherung;
@@ -217,7 +244,7 @@ Fedpol ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur �
 
 ###### Art. 8 Organisation
 
-<sup>1</sup> Fedpol führt das schweizerische SIRENE-Büro. Es kann organisatorisch-technische Weisungen erlassen, welche die Aufgaben des SIRENE-Büros konkretisieren.[^51]
+<sup>1</sup> Fedpol führt das schweizerische SIRENE-Büro. Es kann organisatorisch-technische Weisungen erlassen, welche die Aufgaben des SIRENE-Büros konkretisieren.[^79]
 
 <sup>2</sup>
 
@@ -233,50 +260,106 @@ Das SIRENE-Büro ist Anlauf- und Verbindungsstelle für:
 Das SIRENE-Büro ist mit folgenden Aufgaben betraut:
 
 - a. Es ist zuständig für die Konsultationsverfahren der Schweizer Behörden sowie diejenigen der anderen Schengen-Staaten im Rahmen einer Ausschreibung.
+- a<sup>bis</sup>.[^80] Es leitet die geforderten Massnahmen ein, wenn Ausschreibungen zu Personen oder Sachen zu einem Treffer führen.
 - b. Es gibt auf Anordnung des BJ Ausschreibungen zur Festnahme zum Zweck der Auslieferung frei.
-- c. Es gibt alle übrigen Personenausschreibungen frei; ausgenommen sind die Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthaltsverweigerung durch das SEM.
-- d. Es überprüft die ausgehenden Ausschreibungen samt ergänzenden Daten sowie die Zusatzinformationen auf ihre formelle Zulässigkeit, Richtigkeit, Vollständigkeit und Aktualität; ausgenommen sind die Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthaltsverweigerung durch das SEM.
+- c.[^81] Es gibt alle Personenausschreibungen frei; ausgenommen sind die Ausschreibungen von Drittstaatsangehörigen zur Rückkehr und zur Einreise- und Aufenthaltsverweigerung durch das SEM und die Kantone; diese Ausnahme gilt nicht bei Ausschreibungen, die eine Landesverweisung betreffen.
+- d.[^82] Es überprüft die ausgehenden Ausschreibungen samt ergänzenden Daten sowie die Zusatzinformationen auf ihre formelle Zulässigkeit, Richtigkeit, Vollständigkeit und Aktualität; ausgenommen sind die Ausschreibungen von Drittstaatsangehörigen zur Rückkehr und zur Einreise- und Aufenthaltsverweigerung durch das SEM und die Kantone; diese Ausnahme gilt nicht bei Ausschreibungen, die eine Landesverweisung betreffen.
 - e. Es veranlasst die Kennzeichnung eingehender Ausschreibungen zur Festnahme zum Zweck der Auslieferung auf Anordnung des BJ.
 - f. Es veranlasst die Kennzeichnung eingehender Ausschreibungen von Vermissten und eingehender Ausschreibungen zwecks verdeckter Registrierung oder gezielter Kontrolle.
 - g. Es kennzeichnet ausgehende Ausschreibungen auf Verlangen anderer SIRENE-Büros.
 - h. Es führt den Meinungsaustausch nach Artikel 13 Absatz 4 auf Anordnung der ausschreibenden Behörde durch.
 - i. Es führt den Meinungsaustausch nach Artikel 40 Absatz 1 auf Anordnung der ausschreibenden Behörde durch.
-- j. Es ist verantwortlich für den Empfang, den Austausch und die Aufbewahrung von Zusatzinformationen.
+- j.[^83] Es nimmt die erforderlichen Abfragen in den Informationssystemen vor und ist verantwortlich für den Empfang, den Austausch und die Aufbewahrung von Zusatzinformationen und ausschreibungsbegründenden Unterlagen.
 - k. Es berät und unterstützt die Behörden des Bundes und der Kantone sowie die internationalen Partner im Zusammenhang mit dem SIS.
 - l. Es nimmt Verknüpfungen nach Artikel 14 vor.
 - m. Es prüft, ob Mehrfachausschreibungen bestehen.
 - n. Es führt das Verfahren für Fälle des Missbrauchs der Identität einer Person durch und ergänzt ausgehende Ausschreibungen nach Artikel 42.
+- o.[^84] Es ergänzt die Ausschreibung mit weiteren oder anderen Daten nach den Artikeln 11–11*b*, wenn ihm solche bekannt gegeben werden.
+- p.[^85] Es ist zuständig für die Überprüfung der Qualität der eingegebenen Daten und meldet der für die Ausschreibung zuständigen Behörde, wenn diese eine Ausschreibung zu korrigieren oder zu löschen hat.
+
+###### Art. 9a[^86] Abfrage der Informationssysteme durch das SIRENE-Büro
+
+Das SIRENE-Büro kann zur Erfüllung seiner Aufgaben im Rahmen seiner Zugriffsrechte mit einer Abfrage prüfen, ob Informationen zu Personen- oder Sachausschreibungen aus in- oder ausländischen Meldungen in den folgenden Informationssystemen erfasst sind:
+
+- a. im N-SIS;
+- b. im RIPOL;
+- c. im ZEMIS;
+- d. im Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros;
+- e. im VOSTRA;
+- f. im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem des Bundesamts für Polizei (IPAS);
+- g. im Informationssystem der Bundeskriminalpolizei (JANUS);
+- h. im nationalen Visumsystem (ORBIS); und
+- i. in der Datenbank Automated Search Facility von Interpol (ASF).
 
 # 5. Kapitel: N-SIS
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
+###### Art. 9b[^87] Verhältnismässigkeit
+
+<sup>1</sup> Vor der Erfassung und der Verlängerung einer Ausschreibung prüft die ausschreibende Behörde, ob die Ausschreibung nach den Artikeln 21 der Verordnungen (EU) 2018/1862[^88] und (EU) 2018/1861[^89] verhältnismässig ist.
+
+<sup>2</sup> Die Verhältnismässigkeit gilt grundsätzlich als gegeben, wenn die Ausschreibung im Zusammenhang mit einer terroristischen Straftat erfolgt.
+
+<sup>3</sup> Aus Gründen der öffentlichen oder der inneren Sicherheit kann ausnahmsweise von der Eingabe einer Ausschreibung abgesehen werden, wenn davon auszugehen ist, dass sie Untersuchungen, Ermittlungen oder ein laufendes Verfahren behindern könnte.
+
+###### Art. 9c[^90] Vereinbarkeit von Ausschreibungen
+
+<sup>1</sup> Vor der Erfassung einer Ausschreibung prüft die erfassende Behörde, ob die auszuschreibende Person oder Sache bereits ausgeschrieben ist. Die Prüfung zu Personen erfolgt, sofern diese Daten verfügbar sind, anhand daktyloskopischer Daten.
+
+<sup>2</sup> Besteht bereits eine Ausschreibung, so richtet sich das weitere Verfahren zum Vorgehen nach Artikel 23 Absätze 2–4 der Verordnungen (EU) 2018/1862[^91] und (EU) 2018/1861[^92], Artikel 61 der Verordnung (EU) 2018/1862 und Artikel 46 der Verordnung (EU) 2018/1861.
+
 ###### Art. 10 Voraussetzung für die Datenfreigabe
 
 Eine Ausschreibung kann nur freigegeben werden, wenn der Datensatz bereits im ZEMIS oder im RIPOL erfasst ist.
 
-###### Art. 11 Daten
+###### Art. 11[^93] Daten
 
 <sup>1</sup> Die im SIS gespeicherten Personen- und Sachdaten sind in Anhang 3 Kapitel 2 abschliessend aufgeführt.
 
 <sup>2</sup>
 
-Bei Personenausschreibungen sind alle Daten nach Anhang 3 Kapitel 2 Ziffer 2.1 zu erfassen, soweit sie verfügbar sind. Zwingend zu erfassen sind folgende Daten:
+Bei Personenausschreibungen müssen folgende Daten erfasst werden:
 
-- a. Nachnamen und Vornamen, alternativ Geburtsnamen, frühere Namen oder Aliasnamen;
+- a. Nachnamen;
 - b. Geburtsdatum;
-- c. Geschlecht;
-- d. Ausschreibungsgrund;
-- e. die zu ergreifende Massnahme;
-- f.[^52] Fingerabdrücke und Personenbilder, sofern vorhanden.
+- c. Ausschreibungsgrund;
+- d. die zu ergreifende Massnahme;
+- e. daktyloskopische Daten und Gesichtsbilder, sofern vorhanden.
 
-<sup>3</sup> Bei Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthaltsverweigerung sind zusätzlich die zugrunde liegende Verfügung oder das zugrunde liegende Urteil zu erfassen sowie eine Bezugnahme auf die Entscheidung, die der Ausschreibung zugrunde liegt.[^53]
+<sup>3</sup> Die im System bearbeiteten Daten können nach Ausschreibungen, Personen, Sachen, Lichtbildern, Gesichtsbildern, daktyloskopischen Daten oder Spuren oder DNA-Profilen erschlossen werden.
 
-###### Art. 11a[^54] Abfrage anhand daktyloskopischer Daten
+<sup>4</sup> Werden weitere oder andere Daten zu einer bereits bestehenden Ausschreibung bekannt, so sind diese in Einklang mit Artikel 59 Absatz 2 der Verordnung (EU) 2018/1862[^94] und Artikel 44 Absatz 2 der Verordnung (EU) 2018/1861[^95] bei der Ausschreibung zu ergänzen.
 
-Eine Abfrage nur anhand daktyloskopischer Daten darf erfolgen:
+###### Art. 11a[^96] Zusätzliche Daten bei bestimmten Personenausschreibungen
 
-- a. zu Identifikationszwecken, wenn die Identität der Person nicht anhand von Daten zu deren Identität festgestellt werden kann; oder
+Folgende Daten sind zwingend zu erfassen:
+
+- a. bei Ausschreibungen zur Auslieferung und zu unbekannten Personen: die Art der Straftat;
+- b.
+  bei Ausschreibungen von schutzbedürftigen Personen:
+  - 1. die ausschreibende Behörde,
+  - 2. die zugrundeliegende Verfügung oder das zugrundeliegende Urteil,
+  - 3. die Kategorisierung der Art des Falls;
+- c.
+  bei Ausschreibungen von Drittstaatsangehörigen zur Rückkehr:
+  - 1. eine Bezugnahme auf die Entscheidung, die der Ausschreibung zugrunde liegt,
+  - 2. die Frist für die freiwillige Ausreise, sofern eine gewährt wurde,
+  - 3. die Angabe, ob der Entscheid mit einem Einreiseverbot verbunden ist;
+- d.
+  bei Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthaltsverweigerung:
+  - 1. eine Bezugnahme auf die Entscheidung, die der Ausschreibung zugrunde liegt,
+  - 2. die Kategorie der Gründe für die Ausschreibung.
+
+###### Art. 11b[^97] Umgang mit DNA-Profilen, daktyloskopischen Daten und Spuren, Lichtbildern und Gesichtsbildern
+
+<sup>1</sup> DNA-Profile, daktyloskopische Daten und Spuren, Lichtbilder und Gesichtsbilder dürfen nur im SIS erfasst werden, wenn sie die Voraussetzungen der Durchführungsbeschlüsse (EU) 2020/2165[^98] und 2021/31[^99] erfüllen.
+
+<sup>2</sup>
+
+Eine Abfrage darf ausschliesslich anhand daktyloskopischer Daten und Spuren erfolgen:
+
+- a. zu Zwecken der Identifikation, wenn die Identität der Person nicht anhand von Daten zur Identität festgestellt werden kann;
 - b. wenn diese an Tatorten terroristischer oder sonstiger schwerer Straftaten aufgefunden wurden, sie mit hoher Wahrscheinlichkeit einem Täter oder einer Täterin zuzuordnen sind und die Abfrage gleichzeitig im AFIS erfolgt.
 
 ###### Art. 12 Personenausschreibungen über andere Fahndungskanäle
@@ -287,7 +370,7 @@ Ausschreibungen im SIS und der diesbezügliche Informationsaustausch haben immer
 
 <sup>1</sup>
 
-Das SIRENE-Büro verlangt vom SIRENE-Büro des ausschreibenden Schengen-Staates die Kennzeichnung einer eingehenden Ausschreibung einer vermissten Person oder einer Person oder Sache zwecks verdeckter Registrierung oder gezielter Kontrolle, wenn die Ausschreibung nicht vereinbar ist mit:
+Das SIRENE-Büro verlangt vom SIRENE-Büro des ausschreibenden Schengen-Staates die Kennzeichnung einer eingehenden Ausschreibung einer vermissten oder schutzbedürftigen Person oder einer Person oder Sache zwecks verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle, wenn die Ausschreibung nicht vereinbar ist mit:[^100]
 
 - a. dem schweizerischen Recht;
 - b. den sich aus völkerrechtlichen Verträgen ergebenden Verpflichtungen; oder
@@ -311,31 +394,74 @@ Das SIRENE-Büro verlangt vom SIRENE-Büro des ausschreibenden Schengen-Staates 
 
 <sup>5</sup> Ist eine von einem anderen Schengen-Staat vorgenommene Verknüpfung zwischen Ausschreibungen nicht mit dem schweizerischen Recht oder mit den internationalen Verpflichtungen der Schweiz vereinbar, so muss das SIRENE-Büro die erforderlichen Massnahmen ergreifen, um sicherzustellen, dass die Verknüpfung für die schweizerischen Behörden nicht ersichtlich ist.
 
+###### Art. 14a[^101] Ergänzung einer Personenausschreibung mit einer Sache
+
+<sup>1</sup> Zur Ermittlung des Aufenthalts einer ausgeschriebenen Person kann bei einer Personenausschreibung ein Kraftfahrzeug, Anhänger, Wohnwagen, Wasserfahrzeug, Container, Luftfahrzeug oder ein amtliches Blankodokument als Zusatzinformation ergänzt werden, wenn ein eindeutiger Hinweis darauf besteht, dass die Sache mit der ausgeschriebenen Person in Verbindung steht.
+
+<sup>2</sup>
+
+Das Verfahren nach Absatz 1 ist bei den folgenden Ausschreibungen möglich:
+
+- a. zur Festnahme zum Zweck der Auslieferung;
+- b. im Hinblick auf die Teilnahme an einem Strafverfahren;
+- c. von Vermissten oder schutzbedürftigen Personen.
+
+<sup>3</sup> Eine Personenausschreibung nach Absatz 2 Buchstabe a kann auch mit einer Feuerwaffe ergänzt werden.
+
+###### Art. 14b[^102] Verknüpfung von Ausschreibungen bei der verdeckten Registrierung, Ermittlungsanfrage oder gezielten Kontrolle
+
+Zur Ermittlung des Aufenthalts einer ausgeschriebenen Person oder zum Auffinden einer ausgeschriebenen Sache kann ein Kraftfahrzeug, Anhänger, Wohnwagen, Wasserfahrzeug, Container, Luftfahrzeug, Feuerwaffe, ein Blankodokument, ein abhanden gekommenes Identitätsdokument oder bargeldloses Zahlungsmittel ausgeschrieben werden, wenn die Voraussetzungen nach Artikel 36 Absatz 5 der Verordnung (EU) 2018/1862[^103] erfüllt sind. Die Sachausschreibung ist mit der Personen- oder der ursprünglichen Sachausschreibung zur verdeckten Registrierung, Ermittlungsanfrage oder gezielten Kontrolle zu verknüpfen.
+
 ###### Art. 15 Austausch von Zusatzinformationen
 
 <sup>1</sup>
 
-Das SIRENE-Büro tauscht im Einklang mit den Bestimmungen des SIRENE-Handbuchs[^55] in den folgenden Fällen mit anderen SIRENE-Büros und den zuständigen Schweizer Behörden Zusatzinformationen aus, die im Zusammenhang mit der Ausschreibung erforderlich sind:
+Das SIRENE-Büro tauscht im Einklang mit den SIRENE-Handbüchern in den folgenden Fällen mit anderen SIRENE-Büros und den zuständigen Schweizer Behörden so schnell wie möglich, jedoch spätestens innerhalb von zwölf Stunden Zusatzinformationen aus, die im Zusammenhang mit einer Ausschreibung erforderlich sind:[^104]
 
 - a. bei Freigabe einer Ausschreibung;
 - b. nach einem Treffer, damit die geeigneten Massnahmen ergriffen werden können;
 - c. in Fällen, in denen die erforderlichen Massnahmen nicht ergriffen werden können;
 - d. bei Fragen der Qualität der Daten;
-- e. bei Fragen der Kompatibilität und Priorität von Ausschreibungen;
+- e.[^105] bei Fragen der Vereinbarkeit und Rangfolge von Ausschreibungen;
 - f. in Fällen, in denen Ausschreibungen verknüpft werden;
 - g. in Fällen des Missbrauchs der Identität einer Person;
 - h. bei Fragen des Auskunftsrechts;
-- i. im Rahmen von Konsultationsverfahren vor Erteilung eines Aufenthaltstitels für zur Einreise- und Aufenthaltsverweigerung ausgeschriebene Drittstaatsangehörige oder zur Prüfung, ob ausreichend Gründe für die Einziehung des Aufenthaltstitels vorliegen, wenn Drittstaatsangehörige über einen gültigen Aufenthaltstitel eines EU-Staates verfügen, aber zur Einreise- und Aufenthaltsverweigerung ausgeschrieben sind.
+- i.[^106]
+  im Rahmen von Konsultationsverfahren:
+  - 1. vor Erteilung eines Aufenthaltstitels oder eines Visums für den längerfristigen Aufenthalt für zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung ausgeschriebene Drittstaatsangehörige,
+  - 2. zur Prüfung, ob ausreichend Gründe für die Einziehung des Aufenthaltstitels oder des Visums vorliegen, wenn Drittstaatsangehörige zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung ausgeschrieben sind;
+- j.[^107] wenn ergänzende oder geänderte Daten zu einer Ausschreibung eines anderen Schengen-Staates vorliegen.
 
-<sup>2</sup> Der Austausch von Zusatzinformationen erfolgt ausschliesslich im Einzelfall. Vorbehalten bleibt Artikel 26.
+<sup>1bis</sup>
+
+In den folgenden Fällen handelt das SIRENE-Büro umgehend:
+
+- a. bei Ausschreibungen wegen terroristischer Straftaten;
+- b. bei Ausschreibungen zur Festnahme zum Zweck der Auslieferung;
+- c. bei Ausschreibungen von schutzbedürftigen Personen;
+- d. bei dringend gekennzeichneten Ausschreibungen nach Artikel 33.[^108]
+
+<sup>2</sup> Der Austausch von Zusatzinformationen erfolgt ausschliesslich im Einzelfall. Vorbehalten bleiben die Artikel 26 und 33 Absatz 2 Buchstabe c.[^109]
+
+<sup>3</sup> Das SIRENE-Büro unterrichtet Europol mittels des Austauschs von Zusatzinformationen über Treffer zu Ausschreibungen im Zusammenhang mit terroristischen Straftaten. Keine Information erfolgt, wenn sie laufende Ermittlungen oder die Sicherheit einer Person gefährden könnte oder wenn sie wesentlichen Interessen der Sicherheit des ausschreibenden Schengen-Staates zuwiderlaufen würde.[^110]
+
+###### Art. 15a[^111] Rolle des SEM
+
+<sup>1</sup> Das SEM ist die Kontaktstelle des SIRENE-Büros für Fragen zu den Konsultationen oder zum Austausch von Zusatzinformationen zu den Ausschreibungen zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung.
+
+<sup>2</sup> Es trifft die erforderlichen Massnahmen, um die Informationen fristgerecht für das SIRENE-Büro bereitzustellen.
+
+<sup>3</sup> Bei Bedarf kann das SEM von den ausschreibenden Behörden Zusatzinformationen einholen.
+
+<sup>4</sup> Es kann als Kontaktstelle alle Ausschreibungen zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung mutieren oder vervollständigen.
 
 ## 2. Abschnitt: Verfahren
 
 ###### Art. 16 Personenausschreibungen
 
-<sup>1</sup> Die Behörden erfassen die Personenausschreibung im RIPOL oder im ZEMIS und übermitteln dem SIRENE-Büro alle relevanten Zusatzinformationen.[^56]
+<sup>1</sup> Die Behörden erfassen die Personenausschreibung im RIPOL oder im ZEMIS und übermitteln dem SIRENE-Büro alle relevanten Zusatzinformationen.[^112]
 
-<sup>2</sup> ...[^57]
+<sup>2</sup> …[^113]
 
 <sup>3</sup> In dringenden Fällen richten sich die Behörden nach Absatz 1 direkt an das SIRENE-Büro.
 
@@ -351,9 +477,9 @@ Das SIRENE-Büro tauscht im Einklang mit den Bestimmungen des SIRENE-Handbuchs[^
 
 Sachausschreibungen werden durch das RIPOL automatisch im SIS ausgeschrieben, wenn sie über eines der folgenden Informationssysteme erfasst wurden:
 
-- a.[^58] über das Informationssystem Verkehrszulassung (IVZ) nach den Artikeln 89*a*–89*h* des Strassenverkehrsgesetzes vom 19. Dezember 1958[^59];
-- b. über das Informationssystem Ausweisschriften (ISA) nach Artikel 11 des Ausweisgesetzes vom 22. Juni 2001[^60];
-- c. über das Informationssystem für Reisepapiere (ISR) nach Artikel 111 AIG[^61].
+- a.[^114] über das Informationssystem Verkehrszulassung (IVZ) nach den Artikeln 89*a*–89*h* des Strassenverkehrsgesetzes vom 19. Dezember 1958[^115];
+- b. über das Informationssystem Ausweisschriften (ISA) nach Artikel 11 des Ausweisgesetzes vom 22. Juni 2001[^116];
+- c. über das Informationssystem für Reisepapiere (ISR) nach Artikel 111 AIG[^117].
 
 ###### Art. 18 Verfahren bei einem Treffer in der Schweiz
 
@@ -369,9 +495,9 @@ Ergibt eine Abfrage nach einer Person oder einer Sache, dass diese ausgeschriebe
 
 <sup>3</sup> Es informiert unverzüglich das BJ, wenn eine zur Festnahme zum Zweck der Auslieferung ausgeschriebene Person angehalten wird.
 
-<sup>4</sup> Es informiert unverzüglich den Rechtsdienst fedpol, wenn eine Person angehalten wird, die nach Artikel 67 Absatz 4 oder 68 Absatz 3 AIG[^62] zur Einreise- und Aufenthaltsverweigerung ausgeschrieben ist.[^63]
+<sup>4</sup> Es informiert unverzüglich den Rechtsdienst fedpol, wenn eine Person angehalten wird, die nach Artikel 67 Absatz 4 oder 68 Absatz 3 AIG[^118] zur Einreise- und Aufenthaltsverweigerung ausgeschrieben ist.[^119]
 
-<sup>5</sup> Es informiert unverzüglich die zuständige Vollzugsbehörde, wenn eine Person angehalten wird, die zur Landesverweisung ausgeschrieben ist.[^64]
+<sup>5</sup> …[^120]
 
 ###### Art. 19 Verfahren bei einem Treffer im Ausland
 
@@ -379,35 +505,97 @@ Ergibt eine Abfrage nach einer Person oder einer Sache, dass diese ausgeschriebe
 
 <sup>2</sup> Das SIRENE-Büro fordert bei Bedarf von der ausschreibenden Behörde Zusatzinformationen an und übermittelt diese an das SIRENE-Büro des Schengen-Staates, in dem der Treffer erfolgt ist.
 
-<sup>3</sup> Bei einer Ausschreibung zur Einreise- und Aufenthaltsverweigerung kann die Kontaktnahme nach Absatz 1 unterbleiben, wenn die in einer Ausschreibung vorgesehene Massnahme ergriffen wurde.
+<sup>3</sup> …[^121]
 
 # 6. Kapitel: Ausschreibungskategorien
 
-## 1. Abschnitt: Ausschreibungen von Drittstaatsangehörigen<br>zur Einreise- und Aufenthaltsverweigerung
+## 1. Abschnitt:[^122] Ausschreibungen von Drittstaatsangehörigen zur Rückkehr
 
-###### Art. 20[^65] Voraussetzung
+###### Art. 19a Voraussetzung
+
+Drittstaatsangehörige können nur zur Rückkehr ausgeschrieben werden, wenn der entsprechende Entscheid einer Verwaltungs- oder Justizbehörde vorliegt. Die Ausschreibung der Landesverweisung im N-SIS wird vom urteilenden Gericht angeordnet.
+
+###### Art. 19b Ausschreibungsverfahren
+
+<sup>1</sup> Das SEM, die kantonalen Migrationsbehörden und die für den Vollzug der Landesverweisung zuständigen Behörden erfassen die Ausschreibungen von Drittstaatsangehörigen zur Rückkehr im ZEMIS und prüfen, ob die Voraussetzungen für eine Ausschreibung im SIS erfüllt sind.
+
+<sup>2</sup>
+
+Die ausschreibende Behörde konsultiert via das SIRENE-Büro den betreffenden Schengen-Staat zur Beurteilung, ob eine Drittstaatangehörige oder ein Drittstaatsangehöriger auszuschreiben ist, oder, falls sie oder er bereits ausgeschrieben ist, ob die Ausschreibung beizubehalten ist, wenn diese oder dieser Drittstaatsangehörige im Besitz ist:
+
+- a. eines gültigen Aufenthaltstitels des konsultierten Schengen-Staates; oder
+- b. eines gültigen Visums für einen längerfristigen Aufenthalt, das vom konsultierten Schengen-Staat ausgestellt wurde.
+
+<sup>3</sup> Ist die Ausschreibung noch nicht erfolgt, so kann das SEM die zuständige Behörde des entsprechenden Schengen-Staates direkt konsultieren.
+
+<sup>4</sup> fedpol erfasst die von ihm nach Artikel 68 Absatz 1 AIG[^123] verfügten Entscheide im RIPOL.
+
+<sup>5</sup> Das SEM, die kantonalen Migrationsbehörden, fedpol und die für den Vollzug der Landesverweisung zuständigen Behörden stellen sicher, dass das SIRENE-Büro die erforderlichen Informationen zu ihren Entscheiden, inklusive der ausschreibungsbegründenden Unterlagen so schnell wie möglich erhält, spätestens aber zwölf Stunden nach Eingang der Anfrage um Zusatzinformation.
+
+<sup>6</sup> Das SEM und fedpol können die im AFIS vorhandenen biometrischen erkennungsdienstlichen Daten automatisiert an das N-SIS liefern.
+
+###### Art. 19c Massnahmen
+
+<sup>1</sup> Im Trefferfall an der Aussengrenze wird die Ausschreibung gelöscht und eine allfällige Ausschreibung zur Einreiseverweigerung aktiviert. Wenn ein anderer Schengen-Staat die Ausschreibung vorgenommen hat, informiert das SIRENE-Büro diesen Staat über den Treffer.
+
+<sup>2</sup> Im Trefferfall im Inland bestimmen die für den Vollzug des AIG[^124] oder der Landesverweisung zuständigen Behörden die zu ergreifende Massnahme im Einzelfall, sofern nicht das Verfahren nach Absatz 3 zur Anwendung gelangt.
+
+<sup>3</sup> Sind Drittstaatsangehörige ausgeschrieben, die in Anwendung des Abkommens vom 21. Juni 1999[^125] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeitoder des Übereinkommens vom 4. Januar 1960[^126] zur Errichtung der Europäischen FreihandelsassoziationFreizügigkeit geniessen, so konsultiert das SIRENE-Büro den ausschreibenden Schengen-Staat, um den schweizerischen Behörden unverzüglich alle notwendigen Informationen mitzuteilen, insbesondere die Gründe, die zu einer Ausschreibung geführt haben. Dasselbe gilt, wenn der ausgeschriebene Drittstaatsangehörige ein Visum für einen längerfristigen Aufenthalt oder einen Aufenthaltstitel besitzt.
+
+<sup>4</sup> Möchte die schweizerische Behörde einem ausgeschriebenen Drittstaatsangehörigen einen Aufenthaltstitel oder ein Visum für einen längerfristigen Aufenthalt ausstellen, so konsultiert das SIRENE-Büro den Staat, der die Ausschreibung zur Rückkehr vorgenommen hat.
+
+###### Art. 19d Aufgaben der für die Ausschreibung zuständigen Behörden
+
+<sup>1</sup> Die für die Ausschreibung zur Rückkehr zuständigen Behörden nach Artikel 19*b* Absatz 1 prüfen, ob die Voraussetzungen für eine Ausschreibung im SIS erfüllt sind.
+
+<sup>2</sup>
+
+Sie stellen dem SIRENE-Büro die folgenden Dokumente und Angaben zur Verfügung:
+
+- a. das Urteil oder die Verfügung, die der Rückkehr zugrunde liegt und diese auf den Schengen Raum ausdehnt;
+- b. eine Zusammenfassung der Gründe für die Massnahmen; und
+- c. erkennungsdienstliche Angaben zur ausgeschriebenen Person, sofern vorhanden.
+
+<sup>3</sup> Sie nehmen die ihnen vom SIRENE-Büro mitgeteilten Änderungen von Personalien im System vor.
+
+<sup>4</sup> Sie stellen ihre Erreichbarkeit sicher.
+
+## 1a. Abschnitt:[^127] Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthaltsverweigerung
+
+###### Art. 20[^128] Voraussetzung
 
 Drittstaatsangehörige können nur zur Einreise- und Aufenthaltsverweigerung ausgeschrieben werden, wenn der entsprechende Entscheid einer Verwaltungs- oder einer Justizbehörde vorliegt. Die Ausschreibung der Landesverweisung im SIS wird vom urteilenden Gericht angeordnet.
 
-###### Art. 21 Ausschreibungsverfahren
+###### Art. 21[^129] Ausschreibungsverfahren
 
-<sup>1</sup> Das SEM erfasst die Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthaltsverweigerung im ZEMIS. Es kann die im AFIS vorhandenen biometrischen erkennungsdienstlichen Daten automatisiert an das N-SIS liefern.[^66]
+<sup>1</sup> Das SEM und die für den Vollzug der Landesverweisung zuständigen Behörden stellen die Ausschreibung der betroffenen Person im ZEMIS sicher.
 
-<sup>1bis</sup> Die für den Vollzug der Landesverweisung zuständigen Behörden stellen die Ausschreibung der betroffenen Person im RIPOL sicher.[^67]
+<sup>2</sup>
 
-<sup>2</sup> Für die vom Rechtsdienst fedpol nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AIG[^68] verfügten Einreiseverbote richtet sich das Ausschreibungsverfahren nach Artikel 16 Absatz 1.
+Die ausschreibende Behörde konsultiert via das SIRENE-Büro den betreffenden Schengen-Staat zur Beurteilung, ob ein Drittstaatsangehöriger auszuschreiben ist, oder, falls er bereits ausgeschrieben ist, ob die Ausschreibung beizubehalten ist, wenn dieser Drittstaatsangehörige im Besitz ist:
 
-<sup>3</sup> Das SEM, der Rechtsdienst fedpol und die für den Vollzug der Landesverweisung zuständigen Behörden stellen sicher, dass das SIRENE-Büro zum Zweck des Austauschs von Zusatzinformationen die erforderlichen Informationen zu ihren Entscheiden unverzüglich, spätestens aber zwölf Stunden nach Eingang der Anfrage, erhält.[^69]
+- a. eines gültigen Aufenthaltstitels des konsultierten Schengen-Staates; oder
+- b. eines gültigen Visums für einen längerfristigen Aufenthalt, das vom konsultierten Schengen-Staat ausgestellt wurde.
+
+<sup>3</sup> Ist die Ausschreibung noch nicht erfolgt, so kann das SEM die zuständige Behörde des Schengen-Staates direkt konsultieren.
+
+<sup>4</sup> fedpol erfasst die von ihm nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AIG[^130] verfügten Einreiseverbote im RIPOL.
+
+<sup>5</sup> Das SEM, fedpol und die für den Vollzug der Landesverweisung zuständigen Behörden stellen sicher, dass das SIRENE-Büro die erforderlichen Informationen zu ihren Entscheiden, inklusive der ausschreibungsbegründenden Unterlagen so schnell wie möglich erhält, spätestens aber zwölf Stunden nach Eingang der Anfrage um Zusatzinformation.
+
+<sup>6</sup> Das SEM und fedpol können die im AFIS vorhandenen biometrischen erkennungsdienstlichen Daten automatisiert an das N-SIS liefern.
 
 ###### Art. 22 Massnahmen
 
 <sup>1</sup> Im Trefferfall an der Grenze wird die Einreise verweigert, sofern nicht das Verfahren nach Absatz 3 zur Anwendung gelangt.
 
-<sup>2</sup> Im Trefferfall im Inland bestimmen die für den Vollzug des AIG[^70] oder der Landesverweisung zuständigen Behörden die zu ergreifende Massnahme im Einzelfall nach den anwendbaren Rechtsgrundlagen, sofern nicht das Verfahren nach Absatz 3 zur Anwendung gelangt.[^71]
+<sup>2</sup> Im Trefferfall im Inland bestimmen die für den Vollzug des AIG[^131] oder der Landesverweisung zuständigen Behörden die zu ergreifende Massnahme im Einzelfall nach den anwendbaren Rechtsgrundlagen, sofern nicht das Verfahren nach Absatz 3 zur Anwendung gelangt.[^132]
 
-<sup>3</sup> Sind Drittstaatsangehörige ausgeschrieben, die in Anwendung des Abkommens vom 21. Juni 1999[^72] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeitoder des Übereinkommens vom 4. Januar 1960[^73] zur Errichtung der Europäischen FreihandelsassoziationFreizügigkeit geniessen, so konsultiert das SIRENE-Büro den ausschreibenden Schengen-Staat, um den schweizerischen Behörden unverzüglich die Gründe, die zu einer Ausschreibung geführt haben, mitzuteilen.
+<sup>3</sup> Sollen Drittstaatsangehörige ausgeschrieben werden, die in Anwendung des Abkommens vom 21. Juni 1999[^133] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeitoder des Übereinkommens vom 4. Januar 1960[^134] zur Errichtung der Europäischen FreihandelsassoziationFreizügigkeit geniessen, so konsultiert das SIRENE-Büro den ausschreibenden Schengen-Staat, um den schweizerischen Behörden unverzüglich die Gründe oder weitere massgebende Informationen, die zu einer Ausschreibung geführt haben, mitzuteilen. Dasselbe gilt, wenn der ausgeschriebene Drittstaatsangehörige ein Visum für einen längerfristigen Aufenthalt oder einen Aufenthaltstitel besitzt.[^135]
 
-###### Art. 22a[^74] Aufgaben der für den Vollzug der Ausschreibungen zuständigen Behörden
+<sup>4</sup> Möchte die Behörde einem ausgeschriebenen Drittstaatsangehörigen einen Aufenthaltstitel oder ein Visum für einen längerfristigen Aufenthalt ausstellen, konsultiert das SIRENE-Büro den Staat, der die Ausschreibung vorgenommen hat.[^136]
+
+###### Art. 22a[^137] Aufgaben der für den Vollzug der Ausschreibungen zuständigen Behörden
 
 <sup>1</sup> Die für den Vollzug der Ausschreibung zur Einreiseverweigerung zuständigen Behörden prüfen, ob die Voraussetzungen für eine Ausschreibung im SIS erfüllt sind.
 
@@ -445,6 +633,8 @@ Die Ausschreibung von Personen zur Festnahme zum Zweck der Auslieferung kann nur
 
 <sup>4</sup> Das BJ stellt sicher, dass das SIRENE-Büro zum Zweck des Austauschs von Zusatzinformationen jederzeit Einsicht in die Originaldokumente nehmen kann.
 
+<sup>5</sup> Die Ausschreibung kann nach Artikel 14*a* Absatz 2 Buchstabe a mit Sachen ergänzt werden, wenn ein eindeutiger Hinweis besteht, dass diese mit der ausgeschriebenen Person in Verbindung stehen.[^138]
+
 ###### Art. 25 Dringlichkeitsverfahren
 
 <sup>1</sup> Duldet die Ausschreibung keinen Aufschub, so kann das BJ sie gegenüber dem SIRENE-Büro auch per E-Mail, per Fax oder telefonisch anordnen.
@@ -457,9 +647,23 @@ Die Ausschreibung von Personen zur Festnahme zum Zweck der Auslieferung kann nur
 
 <sup>5</sup> Das schriftliche Ersuchen und die entsprechenden Dokumente sind in jedem Fall spätestens am nächsten Werktag dem BJ nachzureichen; andernfalls wird die Ausschreibung wieder gelöscht.
 
+###### Art. 25a[^139] Verbergen der Ausschreibung
+
+<sup>1</sup>
+
+Um eine Operation nicht zu gefährden, kann das SIRENE-Büro eine Ausschreibung zur Festnahme zum Zweck der Auslieferung in folgenden Fällen für die zugriffsberechtigten Stellen für höchstens 48 Stunden verbergen:
+
+- a. der Zweck der Operation kann nicht durch andere Massnahmen erreicht werden;
+- b. das BJ hat die Bewilligung dazu erteilt; und
+- c. die an der Operation beteiligten Schengen-Staaten wurden informiert.
+
+<sup>2</sup> Mit dem Einverständnis des BJ kann die Frist nach Absatz 1 jeweils um 48 Stunden verlängert werden, sofern dies für operative Zwecke erforderlich ist.
+
 ###### Art. 26 Zusatzinformationen
 
 <sup>1</sup> Das SIRENE-Büro informiert sämtliche Schengen-Staaten im Wege des Austausches von Zusatzinformationen automatisch über neue Ausschreibungen von Personen zur Festnahme zum Zweck der Auslieferung.
+
+<sup>1bis</sup> <sup></sup>Eine Information im Wege des Austauschs von Zusatzinformationen ergeht zudem automatisch an alle an einer Operation beteiligten Schengen-Staaten, wenn eine Ausschreibung nach Artikel 25*a* verborgen wurde.[^140]
 
 <sup>2</sup>
 
@@ -478,25 +682,38 @@ Das SIRENE-Büro übermittelt an alle Schengen-Staaten gleichzeitig mit der Frei
 
 Verlangt ein Schengen-Staat die Kennzeichnung einer ausgehenden Ausschreibung, so wandelt das SIRENE-Büro nach Rücksprache mit dem BJ die Ausschreibung für diesen Staat in eine Ausschreibung zur Aufenthaltsnachforschung um.
 
-## 3. Abschnitt: Ausschreibungen von Vermissten
+## 3. Abschnitt: Ausschreibungen von Vermissten und schutzbedürftigen Personen[^141]
 
-###### Art. 28 Vermisste
+###### Art. 28 Vermisste und schutzbedürftige Personen[^142]
 
-Personen können ausgeschrieben werden als:
+Folgende Personen können ausgeschrieben werden:[^143]
 
-- a. Vermisste, die im Interesse ihres eigenen Schutzes oder zur Gefahrenabwehr angehalten und in Gewahrsam genommen werden müssen; oder
-- b. Vermisste, deren Aufenthalt ermittelt wird.
+- a. Vermisste, die im Interesse ihres eigenen Schutzes oder zur Gefahrenabwehr angehalten und in Gewahrsam genommen werden müssen;
+- b. Vermisste, deren Aufenthalt ermittelt wird; oder
+- c.[^144] Personen, die im Interesse ihres eigenen Schutzes am Reisen gehindert werden müssen.
 
-###### Art. 29 Voraussetzungen
+###### Art. 29[^145] Voraussetzungen
 
-Personen dürfen nur dann als Vermisste nach Artikel 28 Buchstabe a ausgeschrieben werden, wenn sie:
+<sup>1</sup>
 
-- a. aufgrund der Anordnung einer zuständigen Behörde zwangsweise untergebracht werden müssen; oder
-- b. minderjährig sind.
+Personen dürfen nur in den folgenden beiden Fällen als Vermisste nach Artikel 28 Buchstabe a ausgeschrieben werden:
+
+- a. Sie müssen aufgrund der Anordnung einer zuständigen Behörde zwangsweise untergebracht werden.
+- b. Sie sind minderjährig.
+
+<sup>2</sup> Schutzbedürftige urteilsfähige Personen nach Artikel 28 Buchstabe c dürfen nur mit ihrer Einwilligung oder auf Anordnung der kantonalen Polizeibehörden ausgeschrieben werden.
+
+<sup>3</sup> Mit der Erfassung der Ausschreibung übermittelt die erfassende Behörde dem SIRENE-Büro die ausschreibungsbegründenden Unterlagen der zuständigen Behörde zu den Personen nach Artikel 28 Buchstaben a und c.
+
+<sup>4</sup> Die Voraussetzungen der Ausschreibung Vermisster und schutzbedürftiger Personen richten sich nach Artikel 32 der Verordnung (EU) 2018/1862[^146].
+
+<sup>5</sup> Ein DNA-Profil darf einer Ausschreibung von Vermissten nur hinzugefügt werden, wenn die Voraussetzungen nach Artikel 42 Absätze 3 und 4 der Verordnung (EU) 2018/1862 sowie des Durchführungsbeschlusses (EU) 2021/31[^147] erfüllt sind.
+
+<sup>6</sup> Die Ausschreibung kann nach Artikel 14*a* mit Sachen ergänzt werden, wenn ein eindeutiger Hinweis besteht, dass sie mit der ausgeschriebenen Person in Verbindung stehen.
 
 ###### Art. 30 Massnahmen
 
-<sup>1</sup> Das SIRENE-Büro teilt dem ausschreibenden Schengen-Staat den Aufenthaltsort der Person mit. Bei volljährigen Vermissten bedarf die Mitteilung des Aufenthaltsortes der Zustimmung der betroffenen Person.
+<sup>1</sup> Das SIRENE-Büro teilt dem ausschreibenden Schengen-Staat sofort den Aufenthaltsort der vermissten oder schutzbedürftigen Person mit und tauscht mit diesem zu Personen nach Artikel 28 Buchstaben a und c allfällige Zusatzinformationen über die zu treffenden Massnahmen aus. Bei volljährigen vermissten Personen bedarf die Mitteilung des Aufenthaltsortes der Zustimmung der betroffenen Person.[^148]
 
 <sup>2</sup> Verweigert eine volljährige vermisste Person die Zustimmung zur Mitteilung des Aufenthaltsortes, so teilt das SIRENE-Büro dem ausschreibenden Schengen-Staat lediglich mit, dass die Person gefunden wurde.
 
@@ -504,7 +721,9 @@ Personen dürfen nur dann als Vermisste nach Artikel 28 Buchstabe a ausgeschrieb
 
 <sup>4</sup> Personen, die nach Artikel 28 Buchstabe a ausgeschrieben sind, dürfen in Gewahrsam genommen und an der Weiterreise gehindert werden, wenn die Voraussetzungen für eine zwangsweise Unterbringung gemäss der schweizerischen Gesetzgebung erfüllt sind. Die Erfüllung der Voraussetzungen ist in jedem Einzelfall konkret zu prüfen.
 
-<sup>5</sup> Sind die Voraussetzungen für eine zwangsweise Unterbringung nicht erfüllt, so dürfen minderjährige Vermisste in Gewahrsam genommen und an der Weiterreise gehindert werden, wenn eine Person, der die elterliche Sorge zusteht, dies verlangt hat.
+<sup>5</sup> Sind die Voraussetzungen für eine zwangsweise Unterbringung nicht erfüllt, so dürfen minderjährige vermisste oder schutzbedürftige Personen in Gewahrsam genommen und an der Weiterreise gehindert werden, wenn eine Person, der die elterliche Sorge zusteht, dies verlangt hat oder eine Anordnung einer zuständigen Behörde vorliegt.[^149]
+
+<sup>6</sup> Ist die vermisste oder schutzbedürftige Person minderjährig, sind die zu ergreifenden Massnahmen in Einklang mit ihrem Wohl und spätestens nach zwölf Stunden zu treffen.[^150]
 
 ## 4. Abschnitt: Ausschreibungen von Personen, die im Hinblick auf ihre Teilnahme <br>an einem Strafverfahren gesucht werden
 
@@ -520,29 +739,32 @@ Es dürfen ausschliesslich folgende Personen ausgeschrieben werden:
 - b. Beschuldigte, die im Rahmen eines Strafverfahrens vor der Strafverfolgungsbehörde oder vor Gericht erscheinen müssen;
 - c. Beschuldigte oder Verurteilte, denen ein Strafurteil, andere Schriftstücke oder die Ladung zum Antritt einer Freiheitsstrafe zugestellt werden müssen.
 
+<sup>3</sup> Die Ausschreibung kann nach Artikel 14*a* mit Sachen ergänzt werden, wenn ein eindeutiger Hinweis besteht, dass diese mit der ausgeschriebenen Person in Verbindung stehen.[^151]
+
 ###### Art. 32 Massnahme
 
 Das SIRENE-Büro teilt dem ausschreibenden Schengen-Staat den Wohnsitz oder Aufenthaltsort der Person mit.
 
-## 5. Abschnitt: Personen- und Sachausschreibungen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle
+## 5. Abschnitt:[^152] Personen- und Sachausschreibungen zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle
 
 ###### Art. 33 Voraussetzungen
 
-<sup>1</sup> Zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle können Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container ausgeschrieben werden.
+<sup>1</sup> Zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle können Personen, Fahrzeuge, Anhänger, Wohnwagen, Wasserfahrzeuge, Luftfahrzeuge, Container, Feuerwaffen, amtliche Blankodokumente, Identitätsdokumente und bargeldlose Zahlungsmittel ausgeschrieben werden.
 
 <sup>2</sup>
 
-Die Ausschreibung von Personen zwecks verdeckter Registrierung oder gezielter Kontrolle ist nur zulässig, soweit das Bundesrecht oder das kantonale Recht diese zur Strafverfolgung, zur Abwehr von Gefahren für die öffentliche Sicherheit oder zur Wahrung der inneren oder äusseren Sicherheit der Schweiz vorsehen und wenn:
+Die Ausschreibung von Personen zwecks verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle ist nur zulässig, soweit das Bundesrecht oder das kantonale Recht diese zur Strafverfolgung, zur Abwehr von Gefahren für die öffentliche Sicherheit oder zur Wahrung der inneren oder äusseren Sicherheit der Schweiz vorsieht und wenn:
 
-- a. tatsächliche Anhaltspunkte dafür vorliegen, dass die betroffene Person eine schwere Straftat plant oder begeht;
-- b. die Gesamtbeurteilung einer Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie auch künftig schwere Straftaten begehen wird; oder
-- c. tatsächliche Anhaltspunkte dafür vorliegen, dass von der betroffenen Person eine erhebliche Gefährdung oder andere erhebliche Gefahren für die innere oder äussere Sicherheit ausgehen.
+- a. tatsächliche Anhaltspunkte dafür vorliegen, dass die betroffene Person eine terroristische oder sonstige schwere Straftat plant oder begeht;
+- b. die Gesamtbeurteilung einer Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie auch künftig schwere Straftaten begehen wird;
+- c. tatsächliche Anhaltspunkte dafür vorliegen, dass von der betroffenen Person eine erhebliche Gefährdung oder andere erhebliche Gefahren für die innere oder äussere Sicherheit ausgehen; oder
+- d. die Informationen zur Vollstreckung einer Freiheitsstrafe wegen einer terroristischen oder sonstigen schweren Straftat erforderlich sind.
 
 <sup>3</sup> Das SIRENE-Büro informiert die anderen Schengen-Staaten über Ausschreibungen nach Absatz 2 Buchstabe c.
 
-<sup>4</sup> Die Ausschreibung von Fahrzeugen, Wasserfahrzeugen, Luftfahrzeugen und Containern zwecks verdeckter Registrierung oder gezielter Kontrolle ist nur zulässig, soweit das Bundesrecht oder das kantonale Recht diese vorsehen und wenn tatsächliche Anhaltspunkte dafür vorliegen, dass eine Verbindung zu schweren Straftaten oder zu erheblichen Gefahren nach Absatz 2 bestehen.
+<sup>4</sup> Die Ausschreibung von Gegenständen nach Absatz 1 zwecks verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle ist nur zulässig, soweit das Bundesrecht oder das kantonale Recht diese vorsehen und wenn tatsächliche Anhaltspunkte dafür vorliegen, dass eine Verbindung zu terroristischen oder sonstigen schweren Straftaten oder zu erheblichen Gefahren nach Absatz 2 besteht.
 
-<sup>5</sup> Als schwere Straftaten im Sinne der Absätze 2 und 4 gelten die Straftaten nach Artikel 286 Absatz 2 der Strafprozessordnung[^75].
+<sup>5</sup> Die Ausschreibung kann nach Artikel 14*b* mit einer Sachausschreibung verknüpft werden, wenn die Voraussetzungen von Artikel 36 Absatz 5 der Verordnung 2018/1862[^153] erfüllt sind.
 
 ###### Art. 34 Massnahmen
 
@@ -553,28 +775,71 @@ Die zuständigen Behörden können folgende Informationen, die sie anlässlich v
 - a. Ort, Zeit und Anlass der Kontrolle;
 - b. Reiseweg und Reiseziel;
 - c. Begleitpersonen oder Insassen des Fahrzeugs, Wasserfahrzeugs oder Luftfahrzeugs, bei denen begründeterweise davon ausgegangen werden kann, dass sie mit der betreffenden Person in Verbindung stehen;
-- d. benutztes Fahrzeug, Wasserfahrzeug, Luftfahrzeug oder benutzter Container;
-- e. mitgeführte Sachen;
-- f. Umstände des Auffindens der Person oder des Fahrzeugs, Wasserfahrzeugs, Luftfahrzeugs oder Containers.
+- d. jede offengelegte Identität und Beschreibung der Person, die das ausgeschriebene amtliche Blanko- oder Identitätsdokument verwendet;
+- e. ausfindig gemachte Gegenstände nach Artikel 33 Absatz 1;
+- f. benutztes Fahrzeug, Wasserfahrzeug, Luftfahrzeug oder benutzter Container;
+- g. mitgeführte Sachen und Reisedokumente;
+- h. Umstände des Auffindens der Person oder der Sache nach Artikel 33 Absatz 1;
+- i. alle weiteren Informationen, die vom ausschreibenden Schengen-Staat beantragt wurden, sofern dies in Einklang steht mit Artikel 7 Absatz 1 des Bundesgesetzes vom 28. September 2018[^154] über den Datenschutz im Rahmen der Anwendung des Schengen-Besitzstands in Strafsachen.
 
-<sup>2</sup> Eine Behörde kann Daten nur übermitteln lassen, wenn sie selber verdeckte Registrierungen oder gezielte Kontrollen vornehmen kann.
+<sup>2</sup> Wurde die Personen- und Sachausschreibung mit einer Ausschreibung nach Artikel 14*b* verknüpft, so kann das SIRENE-Büro dazu dem ausschreibenden Staat die Informationen nach Absatz 1 übermitteln.
 
-<sup>3</sup> Hat sie keine Befugnis, gezielte Kontrollen vorzunehmen, so sind die Informationen im Sinne einer verdeckten Registrierung zu übermitteln, sofern die Behörde verdeckte Registrierungen vornehmen darf.
+<sup>3</sup> Die Befugnisse im Rahmen der verdeckten Registrierung, der Ermittlungsanfrage und der gezielten Kontrolle richten sich nach Artikel 37 Absätze 3–5 der Verordnung (EU) 2018/1862[^155].
+
+<sup>4</sup> Eine Behörde kann Daten nur übermitteln lassen, wenn sie selbst verdeckte Registrierungen, Ermittlungsanfragen oder gezielte Kontrollen vornehmen darf.
+
+<sup>5</sup> Darf eine Behörde Ermittlungsanfragen vornehmen, hat sie aber keine Befugnis, gezielte Kontrollen vorzunehmen, so sind die Informationen als Ermittlungsanfrage zu übermitteln.
+
+<sup>6</sup> Darf eine Behörde verdeckte Registrierungen vornehmen, hat sie aber keine Befugnis, Ermittlungsanfragen vorzunehmen, so sind die Informationen im Sinne einer verdeckten Registrierung zu übermitteln.
+
+## 5a. Abschnitt:[^156] Ausschreibungen von tatverdächtigen Personen, deren Identität unbekannt ist
+
+###### Art. 34a Voraussetzungen
+
+Zur Identifizierung von unbekannten gesuchten Personen können vollständige oder unvollständige daktyloskopische Daten und daktyloskopische Spuren von tatverdächtigen Personen, deren Identität unbekannt ist, im SIS erfasst werden, wenn:
+
+- a. die daktyloskopischen Daten und daktyloskopischen Spuren an Tatorten von terroristischen oder sonstigen schweren Straftaten gefunden wurden;
+- b. sie mit hoher Wahrscheinlichkeit vom Täter oder der Täterin stammen; und
+- c. sie weder in anderen nationalen noch in internationalen Informationssystemen eine Identifizierung ermöglichten.
+
+###### Art. 34b Massnahmen
+
+<sup>1</sup>
+
+Das SIRENE-Büro kontaktiert im Trefferfall den ausschreibenden Schengen-Staat und lässt von diesem überprüfen:
+
+- a. die Identität der Person;
+- b. ob eine Übereinstimmung der daktyloskopischen Daten oder Spuren vorliegt.
+
+<sup>2</sup>
+
+Bestätigt der ausschreibende Schengen-Staat die Identität der Person oder die Übereinstimmung der daktyloskopischen Daten oder Spuren, so übermittelt das SIRENE-Büro dem anfragenden Staat:
+
+- a. die Angaben zur Identität der Person; oder
+- b. die Information, dass die Angaben zur Identität nicht bekannt sind.
+
+<sup>3</sup> Wurde eine ausgeschriebene Person identifiziert, so löscht der ausschreibende Schengen-Staat die entsprechende Ausschreibung.
 
 ## 6. Abschnitt: Sachausschreibungen zur Sicherstellung oder Beweissicherung <br>in Strafverfahren
 
-###### Art. 35 Voraussetzungen
+###### Art. 35[^157] Voraussetzungen
+
+<sup>1</sup>
 
 Folgende Gegenstände können zur Sicherstellung oder Beweissicherung in Strafverfahren ausgeschrieben werden:
 
-- a. Motorfahrzeuge mit einem Hubraum von mehr als 50 cm<sup>3</sup>, Wasserfahrzeuge und Luftfahrzeuge;
-- b. Anhänger mit einem Leergewicht von mehr als 750 kg, Wohnwagen, industrielle Ausrüstungen, Aussenbordmotoren und Container;
+- a. Motorfahrzeuge, Wasserfahrzeuge und Wasserfahrzeugmotoren sowie Luftfahrzeuge und Luftfahrzeugmotoren;
+- b. Anhänger mit einem Leergewicht von mehr als 750 kg, Wohnwagen, industrielle Ausrüstungen und Container;
 - c. Feuerwaffen;
-- d. gestohlene, unterschlagene oder sonst abhanden gekommene Blankodokumente;
-- e. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte ausgefüllte Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente;
-- f. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Fahrzeugpapiere und Motorfahrzeug-Kennzeichen;
-- g. Banknoten;
-- h. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Wertpapiere und Zahlungsmittel wie Cheques, Kreditkarten, Obligationen, Aktien und Anteilspapiere.
+- d. echte und gefälschte amtliche Blankodokumente;
+- e. echte und gefälschte Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente;
+- f. echte und gefälschte Fahrzeugpapiere und Motorfahrzeug-Kennzeichen;
+- g. echte und gefälschte Banknoten (Registriergeld);
+- h. Gegenstände der Informationstechnik;
+- i. identifizierbare Teile von Motorfahrzeugen und industrieller Ausrüstung;
+- j. andere hochwertige identifizierbare Gegenstände.
+
+<sup>2</sup> Gegenstände nach den Buchstaben h und i dürfen nur ausgeschrieben werden, wenn dies zur Bekämpfung der schweren grenzüberschreitenden Kriminalität oder des Terrorismus erforderlich ist.
 
 ###### Art. 36 Massnahmen
 
@@ -602,15 +867,15 @@ Die Bearbeitung ist nur zulässig:
 - b. aus schwerwiegenden Gründen der inneren Sicherheit; oder
 - c. zur Verhütung einer schweren Straftat.
 
-<sup>3</sup> Als schwere Straftaten im Sinne von Absatz 2 Buchstabe c gelten die Straftaten nach Artikel 286 Absatz 2 der Strafprozessordnung[^76].
+<sup>3</sup> Als schwere Straftaten im Sinne von Absatz 2 Buchstabe c gelten die Straftaten nach Artikel 286 Absatz 2 der Strafprozessordnung[^158].
 
 ###### Art. 39 Qualität der Daten
 
-<sup>1</sup> Die ausschreibende Behörde ist für die Richtigkeit und Aktualität der Daten sowie die Rechtmässigkeit der Eingabe in das SIS verantwortlich.
+<sup>1</sup> Die ausschreibende Behörde ist für die Richtigkeit und Aktualität der Daten sowie für die Rechtmässigkeit der Eingabe in das SIS verantwortlich.[^159]
 
 <sup>2</sup> Bestehen Anhaltspunkte, dass Daten unrichtig sind oder unrechtmässig bearbeitet wurden, so ist dies dem SIRENE-Büro unverzüglich mitzuteilen; die diesbezüglichen Dokumente sind ihm schriftlich zu übermitteln.
 
-<sup>3</sup> Wird bei einer ausgehenden Ausschreibung bekannt, dass Daten unrichtig sind oder eine unrechtmässige Bearbeitung erfolgte, so informiert das SIRENE-Büro unverzüglich die für die Ausschreibung zuständige Behörde. Diese nimmt die erforderlichen Anpassungen im ZEMIS oder im RIPOL vor. Bei einer eingehenden Ausschreibung leitet das SIRENE-Büro dem ausschreibenden Schengen-Staat die Information innerhalb von zehn Tagen weiter.[^77]
+<sup>3</sup> Wird bei einer ausgehenden Ausschreibung bekannt, dass Daten unrichtig sind oder eine unrechtmässige Bearbeitung erfolgte, so informiert das SIRENE-Büro unverzüglich die für die Ausschreibung zuständige Behörde. Diese nimmt die erforderlichen Anpassungen im ZEMIS oder im RIPOL vor. Bei einer eingehenden Ausschreibung leitet das SIRENE-Büro dem ausschreibenden Schengen-Staat die Information innerhalb von zehn Tagen weiter.[^160]
 
 ###### Art. 40 Unterscheidung von Personen mit ähnlichen Merkmalen
 
@@ -624,7 +889,7 @@ Die Bearbeitung ist nur zulässig:
 
 <sup>1</sup> Eine Person oder Sache kann nicht Gegenstand von mehr als einer ausgehenden Ausschreibung sein.
 
-<sup>2</sup> Wird bei der Ausschreibung einer Person oder Sache festgestellt, dass diese bereits Gegenstand einer ausgehenden Ausschreibung ist, so ermittelt das SIRENE-Büro den Vorrang der Ausschreibungen anhand des SIRENE-Handbuchs[^78] und nach Rücksprache mit den ausschreibenden Behörden.
+<sup>2</sup> Wird bei der Ausschreibung einer Person oder Sache festgestellt, dass diese bereits Gegenstand einer ausgehenden Ausschreibung ist, so ermittelt das SIRENE-Büro den Vorrang der Ausschreibungen anhand von Artikel 9*c* und der SIRENE-Handbücher sowie nach Rücksprache mit den ausschreibenden Behörden.[^161]
 
 <sup>3</sup> Wird bei der Ausschreibung einer Person festgestellt, dass diese bereits Gegenstand einer eingehenden Ausschreibung ist, so stimmt sich das SIRENE-Büro über die Aufnahme der neuen Ausschreibung mit dem SIRENE-Büro des Schengen-Staates ab, der als erster die Person ausgeschrieben hat.
 
@@ -646,43 +911,72 @@ Daten zu Personen, deren Identität missbraucht wurde, dürfen nur zu folgenden 
 Zu Personen, deren Identität missbraucht wurde, dürfen ausschliesslich die folgenden Personendaten erfasst und bearbeitet werden:
 
 - a. Nachnamen und Vornamen, Geburtsnamen und frühere Namen sowie Aliasnamen;
-- b. besondere unveränderliche körperliche Merkmale;
-- c. Geburtsdatum und -ort;
+- b.[^162] besondere objektive unveränderliche körperliche Merkmale;
+- c.[^163] Geburtsdatum, -ort und -land;
 - d. Geschlecht;
-- e. Fotos;
-- f. Fingerabdrücke;
+- e.[^164] Licht- und Gesichtsbilder;
+- f.[^165] Finger- und Handflächenabdrücke;
 - g. Staatsangehörigkeiten;
-- h. Nummern und Ausstellungsdaten von Ausweisen.
+- h.[^166] Art, Nummern, Ausstellungsländer und Ausstellungsdaten von Identifizierungsdokumenten;
+- i.[^167] Adresse;
+- j.[^168] Namen des Vaters und der Mutter.
 
 <sup>4</sup> Die Daten nach Absatz 3 werden zum selben Zeitpunkt wie die entsprechende Ausschreibung oder auf Antrag der betreffenden Person gelöscht.
 
 <sup>5</sup> Die Daten nach Absatz 3 sind für Behörden nur dann ersichtlich, wenn sie über ein Zugriffsrecht auf die entsprechende Ausschreibung verfügen.
 
-###### Art. 43 Dauer der Personenausschreibungen
+###### Art. 43[^169] Dauer, Löschung und Verlängerung der Personenausschreibungen
 
-<sup>1</sup> Personenausschreibungen müssen gelöscht werden, wenn der Zweck der Ausschreibung erfüllt ist.
+<sup>1</sup> Personenausschreibungen müssen in Einklang mit den Artikeln 53 Absätze 1–7 und 55 Absätze 1–4 und 6 der Verordnung (EU) 2018/1862[^170], den Artikeln 39 und 40 der Verordnung (EU) 2018/1861[^171] und Artikel 14 der Verordnung (EU) 2018/1860[^172] gelöscht werden, wenn der Zweck der Ausschreibung erfüllt ist.
 
-<sup>2</sup> Sie werden nach drei Jahren automatisch gelöscht. Personenausschreibungen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle werden nach einem Jahr automatisch gelöscht.
+<sup>2</sup> Ausschreibungen zur Rückkehr werden gelöscht, sobald die Rückkehr aus der Schweiz erfolgt ist oder eine Rückkehrbestätigung eingegangen ist. Das SEM kann die Aufgaben der Kantone übernehmen, sofern dies die Löschung vereinfacht.
 
-<sup>3</sup> Das SIRENE-Büro, die für den Vollzug der Landesverweisung zuständigen Behörden und, für Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthaltsverweigerung, das SEM werden mit einem Vorlauf von vier Monaten automatisch auf die im System programmierte Löschung hingewiesen.[^79]
+<sup>3</sup>
 
-<sup>4</sup> Das SIRENE-Büro prüft in Absprache mit der im RIPOL ausschreibenden Behörde die Erforderlichkeit einer Verlängerung, bevor die Ausschreibung automatisch gelöscht wird.
+Personenausschreibungen werden innert folgender Fristen automatisch gelöscht:
 
-<sup>5</sup> Eine Ausschreibung kann verlängert werden, wenn dies für ihren Zweck erforderlich ist. Voraussetzung dafür ist eine individuelle Bewertung; diese ist zu protokollieren.
+- a. zur Rückkehr oder zur Verweigerung der Einreise und des Aufenthalts: nach drei Jahren;
+- b. zur Festnahme zum Zweck der Auslieferung: nach fünf Jahren;
+- c. von Vermissten: nach fünf Jahren;
+- d. von schutzbedürftigen Personen: nach einem Jahr;
+- e. zum Zweck der Teilnahme an einem Strafverfahren: nach drei Jahren;
+- f. zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle: nach einem Jahr;
+- g. von tatverdächtigen Personen, deren Identität unbekannt ist: nach drei Jahren.
 
-<sup>6</sup> Im Fall einer Verlängerung gelten die Absätze 1–3 entsprechend.
+<sup>4</sup> Das SIRENE-Büro wird mit einem Vorlauf von vier Monaten automatisch auf die im System programmierte Löschung hingewiesen.
 
-###### Art. 44 Dauer der Sachausschreibungen
+<sup>5</sup> Das SIRENE-Büro prüft in Absprache mit der im RIPOL ausschreibenden Behörde die Erforderlichkeit einer Verlängerung der Ausschreibung.
+
+<sup>6</sup> Das SEM wird mit einem Vorlauf von vier Monaten automatisch auf die im System programmierte Löschung der vom ZEMIS ausgehenden Ausschreibungen hingewiesen.
+
+<sup>7</sup> Das SEM prüft die Erforderlichkeit einer Verlängerung der Ausschreibung und nimmt falls notwendig mit der im ZEMIS ausschreibenden Behörde Kontakt auf, bevor sie automatisch gelöscht wird.
+
+<sup>8</sup> Eine Ausschreibung kann verlängert werden, wenn dies für ihren Zweck erforderlich und verhältnismässig ist. Voraussetzung dafür ist eine individuelle Bewertung; diese ist zu protokollieren.
+
+<sup>9</sup> Im Fall einer Verlängerung gelten die Absätze 1–7 entsprechend.
+
+<sup>10</sup> Erkennt das SIRENE-Büro, dass eine Personenausschreibung ihren Zweck erfüllt hat, so richtet sich das Verfahren nach Artikel 53 Absatz 9 der Verordnung (EU) 2018/1862 und Artikel 39 Absatz 7 der Verordnung (EU) 2018/1861.
+
+###### Art. 44[^173] Dauer, Löschung und Verlängerung der Sachausschreibungen sowie der Ergänzungen und Verknüpfungen von Ausschreibungen
 
 <sup>1</sup> Sachausschreibungen müssen gelöscht werden, wenn der Zweck der Ausschreibung erfüllt ist.
 
-<sup>2</sup> Sachausschreibungen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle werden spätestens nach fünf Jahren automatisch gelöscht.
+<sup>2</sup>
 
-<sup>3</sup> Sachausschreibungen zur Sicherstellung oder Beweissicherung in Strafverfahren werden spätestens nach zehn Jahren automatisch gelöscht.
+Sachausschreibungen werden innert folgender Fristen automatisch gelöscht:
 
-<sup>4</sup> Eine Ausschreibung kann verlängert werden, wenn dies für ihren Zweck erforderlich ist. Voraussetzung dafür ist eine individuelle Bewertung; diese ist zu protokollieren.
+- a. zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle: nach einem Jahr;
+- b. zur Sicherstellung oder Beweissicherung in Strafverfahren: nach zehn Jahren;
+- c. von Containern zwecks Sicherstellung oder Beweissicherung in Strafverfahren: nach fünf Jahren;
+- d. von Gegenständen der Informationstechnik: nach einem Jahr.
 
-<sup>5</sup> Im Fall einer Verlängerung gelten die Absätze 1–3 entsprechend.
+<sup>3</sup> Ergänzungen von Personenausschreibungen und Verknüpfungen mit Ausschreibungen bei der verdeckten Registrierung, Ermittlungsanfrage oder gezielten Kontrolle werden gelöscht, sobald sie nicht mehr erforderlich sind. Die Löschung erfolgt automatisch, spätestens aber zusammen mit der Löschung der Personenausschreibung nach Artikel 43 Absatz 3 Buchstaben c–g.
+
+<sup>4</sup> Eine Ausschreibung kann in Einklang mit Artikel 54 Absatz 4 der Verordnung (EU) 2018/1862[^174] verlängert werden, wenn dies für ihren Zweck erforderlich ist. Voraussetzung dafür ist eine individuelle Bewertung; diese ist zu protokollieren.
+
+<sup>5</sup> Im Fall einer Verlängerung gelten die Absätze 1–4 entsprechend.
+
+<sup>6</sup> Im Übrigen richtet sich die Löschung von Sachausschreibungen nach Artikel 55 Absatz Absätze 4, 5 und 7 der Verordnung (EU) 2018/1862 und Artikel 40 der Verordnung (EU) 2018/1861[^175].
 
 ###### Art. 45 Aufbewahrungsdauer von Zusatzinformationen
 
@@ -703,11 +997,15 @@ Ungeachtet von Absatz 2 können folgende Daten in eidgenössischen oder kantonal
 
 Daten, die im SIS bearbeitet werden, dürfen Drittstaaten oder internationalen Organisationen nicht bekannt gegeben werden.
 
+###### Art. 46a[^176] Bekanntgabe von Daten an Drittstaaten zum Zweck der Rückkehr
+
+Daten, die in Zusammenhang mit den Ausschreibungen zum Zweck der Rückkehr im SIS erfasst werden, und die damit verbundenen Zusatzinformationen dürfen Drittstaaten bekannt gegeben werden, wenn die Voraussetzungen nach Artikel 15 der Verordnung EU 2018/1860[^177] erfüllt sind.
+
 ###### Art. 47 Datenaustausch mit Europol und Eurojust
 
-<sup>1</sup> Europol hat im Rahmen seiner Aufgaben Zugriff im Abrufverfahren auf die nach den Artikeln 23, 32 und 34 in das SIS eingegebenen Daten. Die Bearbeitung der durch die Abfrage im SIS eingeholten Informationen unterliegt der Zustimmung der ausschreibenden Behörde. Die Bearbeitung muss nach Massgabe des Abkommens vom 24. September 2004[^80] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt erfolgen. Europol kann die Schweiz um weitere Informationen ersuchen, sofern die Ausschreibung von der Schweiz ausgeht.
+<sup>1</sup> Europol hat im Rahmen seiner Aufgaben Zugriff im Abrufverfahren auf die in das SIS eingegebenen Daten. Die Bearbeitung der durch die Abfrage im SIS eingeholten Informationen unterliegt der Zustimmung der ausschreibenden Behörde. Europol kann die Schweiz um weitere Informationen ersuchen, sofern die Ausschreibung von der Schweiz ausgeht. Der Austausch von Zusatzinformationen mit Europol erfolgt in Einklang mit Artikel 48 der Verordnung (EU) 2018/1862[^178] und dem SIRENE-Handbuch.[^179]
 
-<sup>2</sup> Die nationalen Mitglieder von Eurojust und die sie unterstützenden Personen haben im Rahmen ihrer Aufgaben Zugriff im Abrufverfahren auf die nach den Artikeln 23, 27, 30 und 34 in das SIS eingegebenen Daten. Stellt sich bei der Abfrage durch ein nationales Mitglied von Eurojust heraus, dass eine Ausschreibung der Schweiz im SIS erfasst ist, so informiert das Mitglied die Schweiz darüber. Die bei einer solchen Abfrage erlangten Informationen dürfen nur mit Zustimmung der ausschreibenden Behörde an Drittländer und -stellen bekannt gegeben werden.
+<sup>2</sup> Die nationalen Mitglieder von Eurojust und die sie unterstützenden Personen haben im Rahmen ihrer Aufgaben Zugriff im Abrufverfahren auf die nach den Artikeln 23, 28, 31, 34*a* und 35 in das SIS eingegebenen Daten.[^180] Stellt sich bei der Abfrage durch ein nationales Mitglied von Eurojust heraus, dass eine Ausschreibung der Schweiz im SIS erfasst ist, so informiert das Mitglied die Schweiz darüber. Die bei einer solchen Abfrage erlangten Informationen dürfen nur mit Zustimmung der ausschreibenden Behörde an Drittländer und -stellen bekannt gegeben werden.
 
 <sup>3</sup> Die Benutzer nach den Absätzen 1 und 2 dürfen nur auf die Daten zugreifen, die zur Erfüllung ihrer Aufgaben erforderlich sind.
 
@@ -722,22 +1020,30 @@ Fedpol bietet dem Bundesarchiv die folgenden nicht länger benötigten oder zur 
 
 <sup>2</sup> Vom Bundesarchiv als nicht archivwürdig bezeichnete Daten und Unterlagen werden vernichtet.
 
-###### Art. 49 Statistik
+###### Art. 49[^181] Statistik
 
 <sup>1</sup>
 
 Das SIRENE-Büro erstellt jährlich anonymisierte Statistiken mit Angaben über die Anzahl:
 
-- a. Ausschreibungen pro Ausschreibungskategorie;
+- a. Ausschreibungen, Mutationen und Löschungen pro Ausschreibungskategorie;
 - b. Treffer pro Ausschreibungskategorie;
 - c. Zugriffe auf das SIS;
-- d. Ausschreibungen, deren Erfassungsdauer verlängert worden ist.
+- d. Ausschreibungen, deren Erfassungsdauer verlängert worden ist;
+- e. Ausschreibungen, die gekennzeichnet worden sind;
+- f. Ausschreibungen, die verborgen wurden;
+- g. die erfolgte Rückkehr.
 
-<sup>1bis</sup> Es erstellt separate Statistiken über den Informationsaustausch mit Europol.[^81]
+<sup>2</sup>
 
-<sup>2</sup> Das SEM und die Sektion N-SIS und internationale Anwendungen liefern dem SIRENE-Büro die für die Erstellung der Statistiken benötigten Daten.
+Separate Statistiken sind zu erstellen:
 
-<sup>3</sup> Im Rahmen der Meldepflichten nach den Schengen-Assoziierungsabkommen[^82] können die Statistiken den Organen der EU bekannt gegeben werden.
+- a. über die Anzahl der Abfragen durch Behörden nach Artikel 7 Absatz 1 Buchstabe a Ziffer 8, h<sup>bis</sup>, h<sup>ter</sup>, j–l, aus denen auch die Anzahl der Treffer pro Ausschreibungskategorie auszuweisen ist, sowie über den Informationsaustausch mit Europol; und
+- b. über den Informationsaustausch nach Artikel 31 der Verordnung (EU) 2018/1861[^182] und Artikel 13 der Verordnung (EU) 2018/1860[^183].
+
+<sup>3</sup> Das SEM und das N-SIS-Office von fedpol liefern dem SIRENE-Büro die für die Erstellung der Statistiken benötigten Daten.
+
+<sup>4</sup> Im Rahmen der Meldepflichten nach den Schengen-Assoziierungsabkommen und nach den Verordnungen (EU) 2018/1862[^184], 2018/1861 und 2018/1860 dürfen die Statistiken den Organen der EU bekannt gegeben werden.
 
 ## 2. Abschnitt: Rechte der Betroffenen
 
@@ -753,9 +1059,9 @@ Das SIRENE-Büro erstellt jährlich anonymisierte Statistiken mit Angaben über 
 
 <sup>5</sup> Stellt eine Person ein Gesuch um Berichtigung oder Löschung, so ist sie spätestens drei Monate nach Eingang ihres Gesuchs über die getroffenen Massnahmen zu informieren.
 
-###### Art. 51 Recht auf Information bei der Auferlegung einer Einreise- und Aufenthaltsverweigerung[^83]
+###### Art. 51 Recht auf Information bei der Ausschreibung zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung[^185]
 
-<sup>1</sup> Drittstaatsangehörige, die Gegenstand einer Ausschreibung zur Einreise- und Aufenthaltsverweigerung sind, erhalten von Amtes wegen die in Artikel 8 des Bundesgesetzes vom 19. Juni 1992[^84] über den Datenschutz (DSG) genannten Informationen.
+<sup>1</sup> Drittstaatsangehörige, die Gegenstand einer Ausschreibung zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung sind, erhalten von Amtes wegen die in Artikel 14 des Bundesgesetzes vom 19. Juni 1992[^186] über den Datenschutz (DSG) genannten Informationen.[^187]
 
 <sup>2</sup>
 
@@ -765,9 +1071,13 @@ Die Auskunftserteilung nach Absatz 1 kann unterbleiben, wenn:
 - b. der oder die betroffene Drittstaatsangehörige bereits über die Informationen verfügt; oder
 - c. eine Einschränkung des Rechts auf Information nach Artikel 9 DSG vorgesehen ist.
 
+###### Art. 51a[^188] Bericht an den Europäischen Datenschutzausschuss
+
+Fedpol erstattet dem Europäischen Datenschutzausschuss jährlich Bericht über die Geltendmachung des Auskunfts-, Berichtigungs- oder Löschungsrechts und die in diesem Zusammenhang eingeleiteten Verfahren nach Artikel 68 der Verordnung (EU) 2018/1862[^189], Artikel 54 der Verordnung (EU) 2018/1861[^190] und Artikel 19 der Verordnung (EU) 2018/1860[^191]. Der Bericht wird über den Datenschutz- und Öffentlichkeitsbeauftragten an den Europäischen Datenschutzausschuss übermittelt.
+
 ###### Art. 52 Schadenersatz
 
-Die Haftung für Schäden im Zusammenhang mit dem Betrieb des SIS richtet sich nach den Artikeln 19*a*–19*c* des Verantwortlichkeitsgesetzes vom 14. März 1958[^85].
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des SIS richtet sich nach den Artikeln 19*a*–19*c* des Verantwortlichkeitsgesetzes vom 14. März 1958[^192].
 
 ## 3. Abschnitt: Datensicherheit, Datenschutzberatung und Aufsicht über <br>die Datenbearbeitung
 
@@ -777,11 +1087,25 @@ Die Haftung für Schäden im Zusammenhang mit dem Betrieb des SIS richtet sich n
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^86] zum Bundesgesetz über den Datenschutz;
-- b.[^87] der Cyberrisikenverordnung vom 27. Mai 2020[^88];
-- c.[^89] ...
+- a. der Verordnung vom 14. Juni 1993[^193] zum Bundesgesetz über den Datenschutz;
+- b.[^194] der Cyberrisikenverordnung vom 27. Mai 2020[^195];
+- c.[^196] …
 
 <sup>2</sup> Fedpol legt im Bearbeitungsreglement nach Artikel 3 Absatz 2 die organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt die automatische Protokollierung der Datenbearbeitung und der Dateneinsicht.
+
+###### Art. 53a[^197] Protokollierung
+
+<sup>1</sup>
+
+Jede Bearbeitung von Daten im N-SIS ist in einem Protokoll festzuhalten. Zu protokollieren sind folgende Informationen:
+
+- a. die Historie der Ausschreibung;
+- b. das Datum und die Uhrzeit der Datenverarbeitung;
+- c. die für die Abfrage verwendeten Daten;
+- d. die Angabe zu den verarbeiteten Daten; und
+- e. die persönliche und eindeutige Nutzerkennung der zuständigen Behörde und der Person, die die Daten verarbeitet.
+
+<sup>2</sup> Die Protokolle sind drei Jahre aufzubewahren. Die Modalitäten richten sich nach Artikel 12 der Verordnungen (EU) 2018/1862[^198] und (EU) 2018/1861[^199].
 
 ###### Art. 54 Datenschutzberatung
 
@@ -797,13 +1121,7 @@ Die Datenschutzberaterinnen und Datenschutzberater dieser Bundesämter sorgen f�
 - d. die rasche Behebung von Mängeln;
 - e. die Meldung des Koordinationsbedarfs an die Datenschutzberaterin oder den Datenschutzberater des EJPD.
 
-###### Art. 55 Aufsicht über die Bearbeitung von Daten
-
-<sup>1</sup> Die kantonalen Datenschutzbehörden und der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) arbeiten im Rahmen ihrer jeweiligen Zuständigkeiten aktiv zusammen und sorgen für eine koordinierte Aufsicht über die Bearbeitung von Personendaten.
-
-<sup>2</sup> Der EDÖB übt insbesondere die Aufsicht über die Bearbeitung personenbezogener SIS-Daten aus. Er koordiniert die Aufsichtstätigkeit mit den kantonalen Datenschutzbehörden.
-
-<sup>3</sup> Er arbeitet bei der Wahrnehmung seiner Aufgaben eng mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
+###### Art. 55[^200]
 
 # 8. Kapitel: Schlussbestimmungen
 
@@ -813,7 +1131,7 @@ Das EJPD kann die Anhänge im Einvernehmen mit den betroffenen Departementen anp
 
 ###### Art. 57 Aufhebung bisherigen Rechts
 
-Die N-SIS-Verordnung vom 7. Mai 2008[^90] wird aufgehoben.
+Die N-SIS-Verordnung vom 7. Mai 2008[^201] wird aufgehoben.
 
 ###### Art. 58 Inkrafttreten
 
@@ -823,24 +1141,13 @@ Anhang 1
 
 (Art. 1 Abs. 3)
 
-# Schengen-Assoziierungsabkommen
-
-Die Schengen-Assoziierungsabkommen umfassen:
-
-- a. Abkommen vom 26. Oktober 2004[^91] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
-- b. Abkommen vom 26. Oktober 2004[^92] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^93] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^94] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^95] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^96] zwischen der Europäischen Union, der Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen Gemeinschaft und über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
-
 Anhang 1a
 
-(Art. 2 Bst. i)
+(Art. 2 Bst. m)
 
-# Straftaten nach schweizerischem Recht, die denjenigen der Richtlinie (EU) 2017/541[^97] entsprechen oder gleichwertig sind (terroristische Straftaten)
+# Straftaten nach schweizerischem Recht, die denjenigen der Richtlinie (EU) 2017/541[^202] entsprechen oder gleichwertig sind (terroristische Straftaten)
 
-- 1. Schreckung der Bevölkerung (Art. 258 StGB[^98]);
+- 1. Schreckung der Bevölkerung (Art. 258 StGB[^203]);
 - 2. öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit (Art. 259 StGB);
 - 3. Landfriedensbruch (Art. 260 StGB);
 - 4. strafbare Vorbereitungshandlungen (Art. 260<sup>bis</sup> StGB);
@@ -849,50 +1156,50 @@ Anhang 1a
 - 7. Finanzierung des Terrorismus (Art. 260<sup>quinquies</sup> StGB);
 - 8. Anwerbung, Ausbildung und Reisen im Hinblick auf eine terroristische Straftat (Art. 260<sup>sexies</sup> StGB);
 - 9. rechtswidrige Vereinigung (Art. 275<sup>ter</sup> StGB);
-- 10. Organisationsverbot (Art. 74 NDG[^99]);
-- 11. Strafbestimmungen nach Artikel 2 des Bundesgesetzes vom 12. Dezember 2014[^100] über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen; sowie
+- 10. Organisationsverbot (Art. 74 NDG[^204]);
+- 11. Strafbestimmungen nach Artikel 2 des Bundesgesetzes vom 12. Dezember 2014[^205] über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen; sowie
 - 12. Gewaltverbrechen, mit dem die Bevölkerung eingeschüchtert oder ein Staat oder eine internationale Organisation zu einem Tun oder Unterlassen genötigt werden soll.
 
 Anhang 1b
 
-(Art. 2 Bst. j)
+(Art. 2 Bst. n)
 
-# Straftaten nach schweizerischem Recht, <br>die denjenigen des Rahmenbeschlusses 2002/584/JI[^101]<br>entsprechen oder gleichwertig sind
+# Straftaten nach schweizerischem Recht, die denjenigen des Rahmenbeschlusses 2002/584/JI[^206] entsprechen oder gleichwertig sind
 
-| Rahmenbeschluss 2002/584/JAI | Straftaten nach schweizerischem Recht |
+| Rahmenbeschluss 2002/584/JI | Straftaten nach schweizerischem Recht |
 |---|---|
-| 1. Vorsätzliche Tötung, schwere Körperverletzung | Tötung (vorsätzliche Tötung, Mord, Totschlag, Tötung auf Verlangen, Kindestötung), schwere Körperverletzung, Verstümmelung weiblicher Genitalien (Art. 111–114, 116, 122 und 124 StGB[^102]) |
-| 2. Diebstahl in organisierter Form oder mit Waffen | Diebstahl und Raub (Art. 139 Ziff. 3 <br>und 140 StGB) |
+| 1. Vorsätzliche Tötung, schwere Körperverletzung | Vorsätzliche Tötung, Mord, Totschlag, Tötung auf Verlangen, Kindestötung, schwere Körperverletzung, Verstümmelung weiblicher Genitalien (Art. 111–114, 116, 122 und 124 StGB[^207]) |
+| 2. Diebstahl in organisierter Form oder mit Waffen | Diebstahl und Raub (Art. 139 Ziff. 3 und 140 StGB) |
 | 3. Cyberkriminalität | Unbefugte Datenbeschaffung, unbefugtes Eindringen in ein Datenverarbeitungssystem, Datenbeschädigung, betrügerischer Missbrauch einer Datenverarbeitungsanlage, Erschleichen einer Leistung (Art. 143, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 Abs. 1 und 2 sowie 150 StGB) |
 | 4. Sabotage | Sachbeschädigung, Brandstiftung, Verursachung einer Explosion, Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht, Herstellen, Verbergen, Weiterschaffen von Sprengstoffen und giftigen Gasen, Verursachen einer Überschwemmung oder eines Einsturzes, Beschädigung von elektrischen Anlagen, Wasserbauten und Schutzvorrichtungen (Art. 144, 221, 223, 224, 226, 227 und 228 StGB) |
 | 5. Betrug | Betrug (Art. 146 Abs. 1 und 2 StGB) |
-| 6. Betrugsdelikte, einschliesslich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens <br>vom 26. Juli 1995[^103] aufgrund von Artikel K3 des Vertrags über die Europäische Union über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften | Betrügerischer Missbrauch einer Datenverarbeitungsanlage, Check- und Kreditkartenmissbrauch, Zechprellerei, Erschleichen einer Leistung, arglistige Vermögensschädigung, unwahre Angaben über kaufmännische Gewerbe, unwahre Angaben gegenüber Handelsregisterbehörden, Warenfälschung, betrügerischer Konkurs und Pfändungsbetrug, Erschleichung eines gerichtlichen Nachlassvertrages (Art. 147–150, 151–155, 163 und 170 StGB) Leistungs- und Abgabebetrug, Urkundenfälschung; Erschleichen einer falschen Beurkundung, Unterdrückung von Urkunden (Art. 14 Abs. 1 und 4, 15, 16 Abs. 1 und 3 des Bundesgesetzes <br>vom 22. März 1974[^104] über das Verwaltungsstrafrecht) Steuerbetrug, Veruntreuung von Quellensteuern (Art. 186 Abs. 1, 187 Abs. 1 des Bundesgesetzes vom 14. Dezember 1990[^105] über die direkte Bundessteuer) Steuerbetrug (Art. 59 Abs. 1 des Steuerharmonisierungsgesetzes vom 14. Dezember 1990[^106]) Verbrechen und Vergehen <br>(Art. 148 Abs. 1 des Kollektivanlagengesetzes vom 23. Juni 2006[^107]) Fälschung, Falschbeurkundungen, Erschleichen falscher Beurkundungen, Gebrauch von unechten oder unwahren Bescheinigungen, Ausländische Urkunden, unberechtigtes Ausstellen von Konformitätserklärungen, unberechtigtes Anbringen und Verwenden von Konformitätszeichen (Art. 23–28 des Bundesgesetzes vom 6. Oktober 1995[^108] über die technischen Handelshemmnisse) |
-| 7. Nachahmung und Produktpiraterie | Warenfälschung (Art. 155 StGB) Markenrechtsverletzung, betrügerischer Markengebrauch, reglementswidriger Gebrauch einer Garantie- oder Kollektivmarke, Gebrauch unzutreffender Herkunftsangaben (Art. 61 Abs. 3, 62 Abs. 2, 63 Abs. 4 sowie 64 Abs. 2 des Markenschutzgesetzes vom 28. August 1992[^109]) Designrechtsverletzung <br>(Art. 41 Abs. 2 des Designgesetzes <br>vom 5. Oktober 2001[^110]) Urheberrechtsverletzung, Verletzung von verwandten Schutzrechten <br>(Art. 67 Abs. 2 und 69 Abs. 2 des Urheberrechtsgesetzes <br>vom 9. Oktober 1992[^111]) Patentverletzung (Art. 81, Abs. 3 des Patentgesetzes vom 25. Juni 1954[^112]) |
+| 6. Betrugsdelikte, einschliesslich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens vom 26. Juli 1995[^208] aufgrund von Artikel K3 des Vertrags über die Europäische Union über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften | Betrügerischer Missbrauch einer Datenverarbeitungsanlage, Check- und Kreditkartenmissbrauch, Zechprellerei, Erschleichen einer Leistung, arglistige Vermögensschädigung, unwahre Angaben über kaufmännische Gewerbe, unwahre Angaben gegenüber Handelsregisterbehörden, Warenfälschung, betrügerischer Konkurs und Pfändungsbetrug, Erschleichung eines gerichtlichen Nachlassvertrages (Art. 147–150, 151–155, 163 und 170 StGB) Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung, Unterdrückung von Urkunden gemäss Bundesgesetz über das Verwaltungsstrafrecht (Art. 14, Abs. 1 und 4, 15, 16, Abs. 1 und 3 VStrR[^209]) Steuerbetrug, Veruntreuung von Quellensteuern (Art. 186 Abs. 1 und 187 Abs. 1 DBG[^210]) Steuerbetrug (Art. 59 Abs. 1 StHG[^211]) Verbrechen und Vergehen (Art. 148 Abs. 1 KAG[^212]) Fälschung, Falschbeurkundungen, Erschleichen falscher Beurkundungen, Gebrauch von unechten oder unwahren Bescheinigungen, Ausländische Urkunden, Unberechtigtes Ausstellen von Konformitätserklärungen, unberechtigtes Anbringen und Verwenden von Konformitätszeichen (Art. 23–28 THG[^213]) |
+| 7. Nachahmung und Produktpiraterie | Warenfälschung (Art. 155 StGB) Markenrechtsverletzung, betrügerischer Markengebrauch, Reglementswidriger Gebrauch einer Garantie- oder Kollektivmarke, Gebrauch unzutreffender Herkunftsangaben (Art. 61 Abs. 3, 62 Abs. 2, 63 Abs. 4 und 64 Abs. 2 MSchG[^214]) Designrechtsverletzung (Art. 41 Abs. 2 DesG[^215]) Urheberrechtsverletzung, Verletzung von verwandten Schutzrechten (Art. 67 Abs. 2 und 69 Abs. 2 URG[^216]) Patentverletzung (Art. 81 Abs. 3 PatG[^217]) |
 | 8. Erpressung und Schutzgelderpressung | Erpressung (Art. 156 StGB) |
 | 9. Flugzeug- und Schiffsentführung | Erpressung, Nötigung, Freiheitsberaubung und Entführung, Geiselnahme (Art. 156, 181 und 183–185 StGB) |
-| 10. Handel mit gestohlenen Kraftfahrzeugen | Hehlerei <br>(Art. 160 StGB) |
+| 10. Handel mit gestohlenen Kraftfahrzeugen | Hehlerei (Art. 160 StGB) |
 | 11. Menschenhandel | Zwangsheirat, erzwungene eingetragene Partnerschaft, Menschenhandel (Art. 181*a*, 182 Abs. 1, 2 und 4 StGB) |
 | 12. Entführung, Freiheitsberaubung und Geiselnahme | Freiheitsberaubung und Entführung, erschwerende Umstände, Geiselnahme (Art. 183–185 StGB) Verbotene Handlungen für einen fremden Staat (Art. 271 Ziff. 2 StGB) |
-| 13. Sexuelle Ausbeutung von Kindern und Kinderpornografie | Gefährdung der Entwicklung von Unmündigen: sexuelle Handlungen mit Kindern, Pornografie (Art. 187, 189, 191, 195 Bst. a, 196, 197 Abs. 1,3, 4 und 5 StGB) |
-| 14. Vergewaltigung | Vergewaltigung (Art. 190 StGB) |
+| 13. Sexuelle Ausbeutung von Kindern und Kinderpornografie | Sexuelle Handlungen mit Kindern, Pornografie (Art. 187, 195 Bst. a, 196, 197 Abs. 1, 3, 4 und 5 StGB) |
+| 14. Vergewaltigung | Vergewaltigung (Art. 189–191 StGB) |
 | 15. Brandstiftung | Brandstiftung (Art. 221 StGB) |
-| 16. Illegaler Handel mit nuklearen und radioaktiven Substanzen | Gefährdung durch Kernenergie, Radioaktivität und ionisierende Strahlen, strafbare Vorbereitungshandlungen <br>(Art. 226<sup>bis</sup> und 226<sup>ter</sup> StGB) Missachtung von Sicherheits- und Sicherungsmassnahmen des Kernenergiegesetzes (Art. 88 bis 91 des Kernenergiegesetzes vom <br>21. März 2003[^113]) |
-| 17. Geldfälschung, einschliesslich der Euro-Fälschung | Geldfälschung, Geldverfälschung <br>(Art. 240 und 241 StGB) |
-| 18. Geldfälschung, einschliesslich der Euro-Fälschung | Geldfälschung, Geldverfälschung, in Umlaufsetzen falschen Geldes, Nachmachen von Banknoten, <br>Münzen oder amtlichen Wertzeichen ohne Fälschungsabsicht, Einführen, Erwerben, Lagern falschen Geldes <br>(Art. 240–244 StGB) |
-| 19. Fälschung von amtlichen Dokumenten und Handel damit | Fälschung amtlicher Wertzeichen, Fälschung amtlicher Zeichen, Fälschung von Mass und Gewicht, Urkundenfälschung, Fälschung von Ausweisen, Erschleichung einer falschen Beurkundung, Urkundenfälschung im Amt (Art. 245, 246, 248, 251 bis 253 und Art. 317 Ziff. 1 StGB) |
-| 20. Beteiligung an einer kriminellen Vereinigung | Kriminelle Organisation, rechtswidrige Vereinigung <br>(Art. 260<sup>ter</sup> und 275<sup>ter</sup> StGB) |
-| 21. Illegaler Handel mit Waffen, <br>Munition und Sprengstoffen | Gefährdung der öffentlichen Sicherheit mit Waffen (Art. 260<sup>quater</sup> StGB) Vergehen (Artikel 33 Absätze 1 und 3 des Waffengesetzes vom 20. Juni 1997[^114]) |
-| 22. Terrorismus | Schreckung der Bevölkerung, öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, strafbare Vorbereitungshandlungen, kriminelle und terroristische Organisationen, Gefährdung der öffentlichen Sicherheit mit Waffen, Finanzierung des Terrorismus, Anwerbung, Ausbildung und Reisen im Hinblick auf eine terroristische Straftat, rechtswidrige Vereinigung (Art. 258 bis 260<sup>bis</sup>, 260<sup>ter</sup>, 260<sup>quater</sup>, 260<sup>quinquies</sup>, 260<sup>sexies</sup>, 275<sup>ter</sup> StGB) Organisationsverbot <br>(Art. 74 NDG[^115]) Strafbestimmungen nach Artikel 2 des Bundesgesetzes vom 12. Dezember 2014[^116] über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen) |
-| 23. Rassismus und Fremdenfeindlichkeit | Diskriminierung und Aufruf zu Hass (Art. 261<sup>bis</sup>StGB) |
-| 24. Verbrechen, die in die Zuständigkeit des Internationalen Strafgerichtshofs fallen | Völkermord, Verbrechen gegen die Menschlichkeit, schwere Verletzungen der Genfer Konventionen, andere Kriegsverbrechen, Angriffe gegen zivile Personen und Objekte, ungerechtfertigte medizinische Behandlung, Verletzung der sexuellen Selbstbestimmung und der Menschenwürde, Rekrutierung und Verwendung von Kindersoldaten, verbotene Methoden der Kriegführung, Einsatz verbotener Waffen, Bruch eines Waffenstillstandes oder des Friedens. Vergehen gegen einen Parlamentär, verzögerte Heimschaffung von Kriegsgefangenen, andere Verstösse gegen das humanitäre Völkerrecht (Art. 264, 264*a*, 264*c*–264*j* StGB) |
-| 25. Wäsche von Erträgen aus Straftaten | Geldwäscherei (Art. 305bis StGB) |
-| 26. Korruption | Bestechung schweizerischer Amtsträger (Bestechen, sich bestechen lassen, Vorteilsgewährung, Vorteilsannahme), Bestechung fremder Amtsträger (Art. 322<sup>ter</sup> –322<sup>septies</sup> StGB) |
-| 27. Beihilfe zur illegalen Einreise <br>und zum illegalen Aufenthalt | Förderung der rechtswidrigen Ein- und Ausreise sowie des rechtswidrigen Aufenthalts (Art. 116 Abs. 1 Bst. a, a<sup>bis</sup> und c in Verbindung mit Abs. 3 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^117]) |
-| 28. Illegaler Handel mit Hormonen und anderen Wachstumsförderern | Strafbestimmung <br>(Art. 22 des Sportförderungsgesetzes vom 17. Juni 2011[^118]) Vergehen und Verbrechen <br>(Art. 63 des Lebensmittelgesetzes vom 20. Juni 2014[^119]) Vergehen und Verbrechen (Art. 86 Abs. 1, 2 und 3 des Heilmittelgesetzes vom 15. Dezember 2000[^120]) |
-| 29. Illegaler Handel mit Kulturgütern, einschliesslich Antiquitäten und Kunstgegenstände | Strafbestimmungen (Art. 24–29 des Kulturgütertransfergesetzes <br>vom 20. Juni 2003[^121]) |
-| 30. Illegaler Handel mit Organen und menschlichem Gewebe | Vergehen (Art. 24 Abs. 1–3 des Stammzellenforschungsgesetzes <br>vom 19. Dezember 2003[^122]) Missbrauch von Keimgut und Handeln ohne Einwilligung oder Bewilligung (Art. 32 und 34 des Fortpflanzungsmedizingesetzes <br>vom 18. Dezember 1998[^123]) Vergehen (Art. 69 Abs. 1 und 2 des Transplantationsgesetzes <br>vom 8. Oktober 2004[^124]) |
-| 31. Illegaler Handel mit Drogen und psychotropen Stoffen | Strafbestimmungen <br>(Art. 19 Abs. 1 und 2, 19<sup>bis</sup>, 20 und 21 des Betäubungsmittelgesetzes <br>vom 3. Oktober 1951[^125]) |
-| 32. Umweltkriminalität, einschliesslich des illegalen Handels mit bedrohten Tierarten oder mit bedrohten Pflanzen- und Baumarten | Vergehen (Art. 60 Abs. 1 des Umweltschutzgesetzes <br>vom 7. Oktober 1983[^126]) Vergehen (Art. 70 Abs. 1 des Gewässerschutzgesetzes <br>vom 24. Januar 1991[^127]) Strafbestimmungen (Art. 43 und 43*a* Abs. 1 des Strahlenschutzgesetzes vom 22. März 1991[^128]) Strafbestimmungen <br>(Art. 35 Abs. 1 des Gentechnikgesetzes vom 21. März 2003[^129]) |
+| 16. Illegaler Handel mit nuklearen und radioaktiven Substanzen | Gefährdung durch Kernenergie, Radioaktivität und ionisierende Strahlen, strafbare Vorbereitungshandlungen (Art. 226<sup>bis</sup> und 226<sup>ter</sup> StGB) Missachtung von Sicherheits- und Sicherungsmassnahmen des Kernenergiegesetzes (Art. 88–91 KEG[^218]) |
+| 17. Geldfälschung, einschliesslich der Euro-Fälschung | Geldfälschung, Geldverfälschung (Art. 240 und 241 StGB) |
+| 18. Fälschung von Zahlungsmitteln | Geldfälschung, Geldverfälschung, in Umlaufsetzen falschen Geldes, Nachmachen von Banknoten, Münzen oder amtlichen Wertzeichen ohne Fälschungsabsicht, Einführen, Erwerben, Lagern falschen Geldes (Art. 240–244 StGB) |
+| 19. Fälschung von amtlichen Dokumenten und Handel damit | Fälschung amtlicher Wertzeichen, Fälschung amtlicher Zeichen, Fälschung von Mass und Gewicht, Urkundenfälschung, Fälschung von Ausweisen, Erschleichung einer falschen Beurkundung, Urkunden des Auslandes, Urkundenfälschung im Amt (Art. 245, 246, 248, 251–253, 255 und 317 Ziff. 1 StGB) |
+| 20. Beteiligung an einer kriminellen Vereinigung | Kriminelle Organisation, rechtswidrige Vereinigung (Art. 260<sup>ter</sup> und 275<sup>ter</sup> StGB) |
+| 21. Illegaler Handel mit Waffen, Munition und Sprengstoffen | Gefährdung der öffentlichen Sicherheit mit Waffen (Art. 260<sup>quater</sup> StGB) Vergehen gemäss Waffengesetz (Art. 33 Abs. 1 und 3 WG[^219]) |
+| 22. Terrorismus | Schreckung der Bevölkerung, öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, strafbare Vorbereitungshandlungen, kriminelle und terroristische Organisationen, Gefährdung der öffentlichen Sicherheit mit Waffen, Finanzierung des Terrorismus, Anwerbung, Ausbildung und Reisen im Hinblick auf eine terroristische Straftat, rechtswidrige Vereinigung (Art. 258–260<sup>bis</sup>, 260<sup>ter</sup>, 260<sup>quater</sup>, 260<sup>quinquies</sup>, 260<sup>sexies</sup>, 275<sup>ter</sup> StGB) Organisationsverbot (Art. 74 NDG[^220]) Strafbestimmungen (Art. 2 Bundesgesetz über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen[^221]) |
+| 23. Rassismus und Fremdenfeindlichkeit | Diskriminierung und Aufruf zu Hass (Art. 261<sup>bis</sup> StGB) |
+| 24. Verbrechen, die in die Zuständigkeit des Internationalen Strafgerichtshofs fallen | Völkermord, Verbrechen gegen die Menschlichkeit, schwere Verletzungen der Genfer Konventionen, andere Kriegsverbrechen, Angriffe gegen zivile Personen und Objekte, ungerechtfertigte medizinische Behandlung, Verletzung der sexuellen Selbstbestimmung und der Menschenwürde, Rekrutierung und Verwendung von Kindersoldaten, verbotene Methoden der Kriegführung, Einsatz verbotener Waffen, Bruch eines Waffenstillstandes oder des Friedens, Vergehen gegen einen Parlamentär. Verzögerte Heimschaffung von Kriegsgefangenen, andere Verstösse gegen das humanitäre Völkerrecht (Art. 264, 264*a*, 264*c*–264*j* StGB) |
+| 25. Wäsche von Erträgen aus Straftaten | Geldwäscherei (Art. 305<sup>bis</sup> StGB) |
+| 26. Korruption | Bestechung schweizerischer Amtsträger (bestechen, sich bestechen lassen, Vorteilsgewährung, Vorteilsannahme), Bestechung fremder Amtsträger (Art. 322<sup>ter</sup>–322<sup>septies</sup> StGB) |
+| 27. Beihilfe zur illegalen Einreise und zum illegalen Aufenthalt | Förderung der rechtswidrigen Ein- und Ausreise sowie des rechtswidrigen Aufenthalts (Art. 116 Abs. 1 Bst. a, a<sup>bis</sup> und c in Verbindung mit Abs. 3 AIG[^222]) |
+| 28. Illegaler Handel mit Hormonen und anderen Wachstumsförderern | Strafbestimmung des Bundesgesetzes über die Förderung von Sport und Bewegung (Art. 22 SpoFög[^223]) Vergehen und Verbrechen gemäss Lebensmittelgesetz (Art. 63 LMG[^224]) Vergehen und Verbrechen gemäss Heilmittelgesetz (Art. 86 Abs. 1–3 HMG[^225]) |
+| 29. Illegaler Handel mit Kulturgütern, einschliesslich Antiquitäten und Kunstgegenstände | Strafbestimmungen gemäss Kulturgütertransfergesetz (Art. 24–29 KGTG[^226]) |
+| 30. Illegaler Handel mit Organen und menschlichem Gewebe | Vergehen gemäss Stammzellenforschungsgesetz (Art. 24 Abs. 1–3 StFG[^227]) Missbrauch von Keimgut und Handeln ohne Einwilligung oder Bewilligung gemäss Fortpflanzungsmedizingesetz (Art. 32 und 34 FMedG[^228]) Vergehen gemäss dem Gesetz über die Transplantation von Organen, Geweben und Zellen (Art. 69 Abs. 1 und 2 Transplantationsgesetz[^229]) |
+| 31. Illegaler Handel mit Drogen und psychotropen Stoffen | Strafbestimmungen des Betäubungsmittelgesetzes (Art. 19 Abs. 1 und 2, 19<sup>bis</sup>, 20 und 21 BetmG[^230]) |
+| 32. Umweltkriminalität, einschliesslich des illegalen Handels mit bedrohten Tierarten oder mit bedrohten Pflanzen- und Baumarten | Vergehen gemäss Umweltschutzgesetz (Art. 60 Abs. 1 USG[^231]) Vergehen gemäss Gewässerschutzgesetz (Art. 70 Abs. 1 GSchG[^232]) Strafbestimmungen des Strahlenschutzgesetzes (Art. 43 und 43*a* Abs. 1 StSG[^233]) Strafbestimmungen des Gentechnikgesetzes (Art. 35 Abs. 1 GTG[^234]) Strafbestimmungen des Bundesgesetzes über den Verkehr mit Tieren und Pflanzen geschützter Arten (Art. 26 Abs. 2 BGCITES[^235]) |
 
 Anhang 2
 
@@ -900,28 +1207,33 @@ Anhang 2
 
 # Zugriffs- und Bearbeitungsrechte beim Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros
 
-**Zugriffsstufen**
+Zugriffsstufen
 
 - A = Abfragen
 - B = Bearbeiten
 - leer = kein Zugriff
 
-**Abkürzungen für Behörden**
+Abkürzungen für Behörden
 
-- fedpol I I Im Bundesamt für Polizei: der Rechtsdienst
-- fedpol II Im Bundesamt für Polizei: die Dienststellen, die für den Interpol-Schriftverkehr zuständig sind, sowie die Einsatzzentrale und das SIRENE-Büro (*Die Dienststellen, die für den Interpol-Schriftverkehr zuständig sind, erhalten nur Abfragerechte mit <br> Ausnahme des Kommissariats Internationale Identifizierungen.)
+- fedpol I Im Bundesamt für Polizei: die Abteilung Recht
+- fedpol II Im Bundesamt für Polizei: die Dienststellen, die für den Interpol-Schriftverkehr und den Bereich Personenfahndung zuständig sind, sowie die Einsatz- und Alarmzentrale
+- fedpol III Im Bundesamt für Polizei: das SIRENE-Büro
+- fedpol IV Im Bundesamt für Polizei: die für die Bearbeitung von biometrischen erkennungsdienstlichen Daten zuständigen Dienststellen
 - BJ I Im Bundesamt für Justiz: der Direktionsbereich Internationale Rechtshilfe
-- SEM Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration
+- SEM Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration (* nur für Identitätsdokumente und Aufenthaltstitel)
 
-|  | fedpol I | fedpol II* | BJ I | SEM |
-|---|---|---|---|---|
-| Ausschreibungszweck |  |  |  |  |
-| a. Drittstaatsangehörige zur Einreise- und Aufenthaltsverweigerung | A | B (A) |  | B |
-| b. Personen zur Festnahme zum Zweck der Auslieferung | A | B (A) | B |  |
-| c. Vermisste | A | B (A) |  |  |
-| d. Personen, die im Hinblick auf ihre Teilnahme an einem Strafverfahren gesucht werden | A | B (A) |  |  |
-| e. Personen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle | A | B (A) |  |  |
-| f. Sachausschreibungen | A | B (A) |  |  |
+|  | fedpol I | fedpol II | fedpol III | fedpol IV | BJ I | SEM |
+|---|---|---|---|---|---|---|
+| Ausschreibungszweck |  |  |  |  |  |  |
+| a. Drittstaatsangehörige zur Einreise- und Aufenthaltsverweigerung | A | A | B | B |  | B |
+| b. Ausschreibungen zur Rückkehr | A | A | B | B |  | B |
+| c. Personen zur Festnahme zum Zweck der Auslieferung | A | A | B | B | B |  |
+| d. Vermisste | A | A | B | B |  |  |
+| e. Personen, die im Hinblick auf ihre Teilnahme an einem Strafverfahren gesucht werden | A | A | B | B | A |  |
+| f. Personen zum Zweck der verdeckten Registrierung, Ermittlungsanfrage oder der gezielten Kontrolle | A | A | B | B |  |  |
+| g. Tatverdächtige Personen, deren Identität unbekannt ist | A | A | B | B |  |  |
+| h. Anhaltung oder Gewahrsamnahme von schutzbedürftigen Personen | A | A | B | B |  |  |
+| i. Sachausschreibungen | A | A | B | A |  | A* |
 
 Anhang 3
 
@@ -937,58 +1249,74 @@ Zugriffsstufen
 
 Abkürzungen für Behörden
 
-- fedpol I Im Bundesamt für Polizei: der Rechtsdienst
-- fedpol II Im Bundesamt für Polizei: die Dienststellen, die für den Interpol-Schriftverkehr zuständig sind, sowie die Einsatzzentrale und <br> das SIRENE-Büro (* Die Dienststellen, die für den Interpol-Schriftverkehr zuständig sind, erhalten nur Abfragerechte.)
-- fedpol III Im Bundesamt für Polizei: die für die Führung des AFIS zuständige Dienststelle
-- fedpol IV Im Bundesamt für Polizei: die Bundeskriminalpolizei
-- fedpol V Im Bundesamt für Polizei: die Sektion Ausweisschriften und Nachforschungen nach vermissten Personen
-- fedpol VI Im Bundesamt für Polizei: die für das RIPOL zuständigen Dienststellen
-- fedpol VII Im Bundesamt für Polizei: die Meldestelle Geldwäscherei (* Abfrage nur via Swisspol-Index)
+- fedpol I Im Bundesamt für Polizei: die Abteilung Recht
+- fedpol II Im Bundesamt für Polizei: die Dienststellen, die für den Interpol-Schriftverkehr zuständig sind, sowie die Einsatz- und Alarmzentrale
+- fedpol III Im Bundesamt für Polizei: das SIRENE-Büro
+- fedpol IV Im Bundesamt für Polizei: die für die Bearbeitung von biometrischen erkennungsdienstlichen Daten zuständigen Dienststellen
+- fedpol V Im Bundesamt für Polizei: die Bundeskriminalpolizei
+- fedpol VI Im Bundesamt für Polizei: der Bereich Ausweise
+- fedpol VII Im Bundesamt für Polizei: die für das RIPOL zuständigen Dienststellen
+- fedpol VIII Im Bundesamt für Polizei: die Meldestelle Geldwäscherei (* Abfrage nur via SwissPol-Index)
+- fedpol IX Im Bundesamt für Polizei: die Zentralstelle Waffen
+- fedpol X Im Bundesamt für Polizei: die für den internationalen polizeilichen Informationsaustausch bei Sportveranstaltungen zuständige Stelle
 - NDB Nachrichtendienst des Bundes
 - BA Bundesanwaltschaft
 - BJ I Im Bundesamt für Justiz: der Direktionsbereich Internationale Rechtshilfe
 - BJ II Im Bundesamt für Justiz: die Zentralbehörde zur Behandlung internationaler Kindesentführungen
 - SEM I Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 1
-- SEM II Im Staatsekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 2
-- SEM III Im Staatsekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 3
+- SEM II Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 2
+- SEM III Im Staatssekretariat für Migration: die Direktionsbereiche Zuwanderung und Integration sowie Asyl für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f<sup>bis</sup>, sowie der Direktionsbereich Internationales für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f<sup>ter</sup>
+- SEM IV Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 3
+- SEM V Im Staatsekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 4
+- NAT Die kantonalen und kommunalen Behörden zur Prüfung von Einbürgerungsgesuchen
 - GWK Grenzwachtkorps
 - BAZG I Im Bundesamt für Zoll und Grenzsicherheit: Hauptabteilung Zollfahndung
 - BAZG II Im Bundesamt für Zoll und Grenzsicherheit: die Zollstellen
 - BAZG III Innerhalb der Zollstellen: Zollinspektorat Schweizer Flughäfen (BE, BS, ZH)
+- BAZL Bundesamt für Zivilluftfahrt
+- SECO Im Staatssekretariat für Wirtschaft: Ressort Rüstungskontrolle und Rüstungskontrollpolitik für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe h<sup>bis</sup>
 - KAPO Strafverfolgungs-, Gerichts- und Strafvollstreckungsbehörden der Kantone
-- FREPO I Fremdenpolizei, Migrationsamt, regionale und kommunale Ausländerbehörden für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe i Ziffer 1
-- FREPO II Fremdenpolizei, Migrationsamt, regionale und kommunale Ausländerbehörden für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe i Ziffer 2
-- SVA Strassenverkehrsämter
+- WAFF Kantonale Waffenbüros für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe l
+- FREPO Fremdenpolizei, Migrationsamt, regionale und kommunale Ausländerbehörden für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe i Ziffer 1 und 2
+- SVSA Strassenverkehrs- und Schifffahrtsämter für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe k
 - OAS Schweizerische Vertretungen im Ausland
 
-| Datenfeldnamen | Bund |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Kantone |  |  | Ausland |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | fedpol I | fedpol II* | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII* | NDB | BA | BJ I | BJ II | SEM I | SEM II | SEM III | GWK | BAZG I | BAZG II | BAZG III | KAPO | FREPO I | FREPO II | SVA | OAS |
-| **1.****Personenausschreibungen** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Drittstaatsangehörige zur Einreise- und Aufenthaltsverweigerung | A | A | A | A | A | B | A | A |  |  |  | B | A | A | A | A |  | A | A | A | A |  | A |
-| b. Personen zur Festnahme zum Zweck der Auslieferung | A | B (A) | A | A | A | B | A | A | A | A | A |  |  | A | A | A |  | A | B |  | A |  |  |
-| c. Vermisste | A | B (A) | A | A | A | B | A |  |  | A | A |  |  | A | A | A |  | A | B |  | A |  |  |
-| d. Personen, die im Hinblick auf ihre Teilnahme an einem Strafverfahren gesucht werden | A | B (A) | A | A | A | B | A | A | A | A | A |  |  | A | A | A |  | A | B |  | A |  |  |
-| e. Personen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle | A | B (A) | A | A | A | B | A | A | A | A | A |  |  | A | A | A |  | A | B |  | A |  |  |
-| **2.****Sachausschreibungen** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Motorfahrzeug mit Hubraum > 50 cm<sup>3</sup> | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| b. Wasserfahrzeug | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| c. Luftfahrzeug | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| d. Anhänger mit Leergewicht > 750 kg | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| e. Wohnwagen | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| f. industrielle Ausrüstung wie Arbeitsmaschinen | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| g. Aussenbordmotor | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| h. Container | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| i. Feuerwaffe | A | A |  | A |  | B | A |  | A |  |  |  |  |  | A | A | A | A | B |  |  |  |  |
-| j. Blankodokument | A | A |  | A | A | B | A |  |  |  |  | A | A | A | A | A | A | A | B | A | A |  | A |
-| k. Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente | A | A |  | A | A | B | A |  |  |  |  | A | A | A | A | A | A | A | B | A | A |  | A |
-| l. Fahrzeugpapiere | A | A |  | A | A | B | A |  |  |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| m. Motorfahrzeug-Kennzeichen | A | A |  | A |  | B | A | A | A |  |  |  |  |  | A | A | A | A | B |  |  | A |  |
-| n. Banknote | A | A |  | A |  | B | A |  |  |  |  |  |  |  | A | A | A | A | B |  |  |  |  |
-| o. Wertpapiere und Zahlungsmittel | A | A |  | A |  | B | A |  |  |  |  |  |  |  | A | A | A | A | B |  |  |  |  |
-| p. Sachen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle | A | A |  | A |  | B | A | A | A | A | A |  |  | A | A | A | A | A | B |  |  | A |  |
+| Datenfeldnamen | Bund |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Kantone |  |  |  |  | Ausland |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | fedpol I | fedpol II* | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII | fedpol VIII* | fedpol IX | fedpol X | NDB | BA | BJ I | BJ II | SEM I | SEM II | SEM III | SEM IV | SEM V | GWK | BAZG I | BAZG II | BAZG III | BAZL | SECO | KAPO | WAFF | FREPO | NAT | SVSA | OAS |
+| **1.****Personenaus****schreibungen** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Drittstaatsangehörige zur Einreise- und Aufenthaltsverweigerung | A | A | B | B | A |  | B | A |  | A | A |  | A |  | B | A | A | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
+| b. Drittstaatsangehörige zur Rückkehr | A | A | B | B | A |  | B | A |  | A | A |  | A |  | B | A | B | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
+| c. Personen zur Festnahme zum Zweck der Auslieferung | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | A | A | A | A |  | A |
+| d. Vermisste | A | A | B | B | A |  | B | A |  | A |  | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
+| e. Personen, die im Hinblick auf ihre Teilnahme an einem Strafverfahren gesucht werden | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  | B |  | A | A |  | A |
+| f. Personen zum Zweck der verdeckten Registrierung, der Ermittlungs-anfrage oder der gezielten Kontrolle | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | B | A | A | A |  | A |
+| g. Tatverdächtige Personen, deren Identität unbekannt ist |  |  | B | B |  |  | B |  |  |  |  |  |  |  |  |  |  | A |  | A | A |  |  |  |  | B |  |  |  |  |  |
+| h. Schutzbedürftige Personen | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
+| **2.****Sachausschreibungen** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Motorfahrzeuge | A | A | B |  | A |  | B | A |  | A | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| b. Wasserfahrzeuge | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| c. Wasserfahrzeugmotoren | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| d. Luftfahrzeuge | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  | A |  |
+| e. Flugzeugmotoren | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  | A |  |
+| f. Anhänger mit Leergewicht > 750 kg | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| g. Wohnwagen | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| h. industrielle Ausrüstung wie Arbeitsmaschinen | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| i. Container | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| j. Feuerwaffen | A | A | B |  | A |  | B | A | A | A | A | A |  |  |  |  |  |  |  | A | A | A | A |  | A | B | A |  |  |  |  |
+| k. Amtliche Blankodokumente | A | A | B |  | A | A | B | A |  | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
+| l. Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente | A | A | B |  | A | A | B | A |  | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
+| m. Fahrzeugpapiere | A | A | B |  | A | A | B | A |  | A | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| n. Motorfahrzeug-Kennzeichen | A | A | B |  | A |  | B | A |  | A | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| o. Banknoten | A | A | B |  | A |  | B | A |  |  |  | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| p. Gegenstände der Informationstechnik | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| q. identifizierbare Teile von Motorfahrzeugen | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| r. identifizierbare Teile von industrieller Ausrüstung | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| s. andere hochwertige identifizierbare Gegenstände | A | A | B |  | A |  | B | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| t. Sachen zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle | A | A | B |  | A |  | B | A | A | A | A | A | A | A | A* | A* |  | A* | A* | A | A | A | A | A | A | B | A | A* | A* |  | A* |
+| * Diese Abfragemöglichkeit beschränkt sich auf die Sachausschreibungen, auf die die Behörde gemäss dieser Tabelle Zugriff hat. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-# 2 Im SIS gespeicherte Daten
+# 2. Im SIS gespeicherte Daten
 
 ## 2.1 Personenausschreibungen
 
@@ -1000,6 +1328,8 @@ Hauptdatensatz
 
 Identitätskategorie
 
+Personenregistrierungsnummer und -land
+
 Namen
 
 Vornamen
@@ -1008,13 +1338,11 @@ Geburtsdatum
 
 Geschlecht
 
-Geburtsort
+Geburtsort und -land
 
-Staatsangehörigkeit
+Staatsangehörigkeit(en)
 
-Grund der Verhaftung
-
-Aliasnummer
+Identitätsnummer
 
 Geburtsnamen
 
@@ -1052,9 +1380,27 @@ Zähne
 
 Gang
 
-### 2.1.2 Zusatzinformationen bei missbräuchlich verwendeter <br>Identität
+Fingerabdrücke, Handflächen- und Handkantenabdrücke
 
-Alertinformation
+Fotos und Gesichtsbild
+
+Eingescanntes Bild/Identitätsdokument
+
+Dokumentkategorie
+
+Dokumentennummer 1 und 2
+
+Ausstelldatum
+
+Ausstellende Behörde
+
+Ausstellendes Land
+
+Dokumentbild
+
+### 2.1.2 Zusatzinformationen bei missbräuchlich verwendeter Identität
+
+Ausschreibungsinfos
 
 Namen
 
@@ -1064,47 +1410,115 @@ Geburtsnamen
 
 Früher verwendete Namen
 
-Aliasnamen
+Alias
+
+Geburtsdatum
+
+Geburtsort und -land
 
 Körpermerkmal
 
-Dokumentennummer
+Geschlecht
+
+Staatsangehörigkeit(en)
+
+Name des Vaters
+
+Name der Mutter
+
+Adresse
+
+Fingerabdrücke, Handflächen- und Handkantenabdrücke
+
+Fotos und Gesichtsbild
+
+Dokumentkategorie
+
+Dokumentennummer 1 und 2
 
 Ausstelldatum
 
 Ausstellende Behörde
 
+Ausstellendes Land
+
 ### 2.1.3 Informationen zu binären Daten
 
-Art des Bildes
+Dateinummer
 
-Grösse der Datei
+Typ
 
 Art der Datei
 
-Auflösung
+Grösse der Datei
 
-Datum, an dem das Bild aufgenommen wurde
+Format der Datei
 
-Ort, an dem das Bild aufgenommen wurde
+Nationale Referenz
 
-Wichtigstes Bild
+Datum, an dem die Datei aufgenommen wurde
+
+Ort, an dem die Datei aufgenommen wurde
+
+Wichtigste Datei
 
 Qualität für Automationsprozess
 
-Qualität für Nutzer/innen
+Körpermerkmal
 
-Körpermerkmal ersichtlich
+Aufnahmedatum
 
-Fingerabdrücke
+### 2.1.4 Informationen zur Fahndung
 
-Personenbild
+Ausschreibungsgrund
 
-Europäischer Haftbefehl/Identitätsdokument
+Zu ergreifende Massnahme
 
-Eingescanntes Bild/Identitätsdokument
+Art des Vergehens (nur für Art. 26 und 40 der Verordnung SIS [EU] 2018/1862 zwingend)
 
-Sachbild
+Ausschreibende Behörde (nur für Art. 32 Abs. 1 Bst. c, d und e der Verordnung SIS [EU] 2018/1862 zwingend)
+
+Verfügung oder Urteil (nur für Art. 3, 24 und 32 Abs. 1 Bst. c, d und e der Verordnung SIS [EU] 2018/1862 zwingend)
+
+### 2.1.5 Zusatzinformationen bei Ausschreibungen zur Rückkehr
+
+Freiwillige Ausreise gewährt
+
+Letzter Tag der Frist für die freiwillige Ausreise
+
+Angabe, ob der Vollzug der Entscheidung ausgesetzt oder aufgehoben wurde
+
+Einreiseverbot, falls vorhanden
+
+Angabe, ob die Entscheidung gegen einen Drittstaatsangehörigen ergeht, der eine Gefahr für die öffentliche Ordnung, die öffentliche Sicherheit oder die nationale Sicherheit darstellt
+
+### 2.1.6 Zusatzinformationen bei Ausschreibungen zur Einreise- und Aufenthaltsverweigerung
+
+Bezugnahme auf Entscheidung
+
+Hinweis auf EU-Familienangehöriger/Freizügigkeitsberechtigter
+
+### 2.1.7 Zusatzinformationen bei Ausschreibungen zur Auslieferung
+
+Europäischer Haftbefehl
+
+### 2.1.8 Zusatzinformationen bei Ausschreibungen von Vermissten und schutzbedürftigen Personen
+
+Art des Verschwindens
+
+DNA-Profil (nur für Art. 32 Abs. 1 Bst a der Verordnung SIS [EU] 2018/1862)
+
+### 2.1.9 Zusatzinformationen bei Ausschreibungen von unbekannten gesuchten Personen
+
+Keine weiteren Felder
+
+### 2.1.10 Zusatzinformationen bei Ausschreibungen zur Aufenthaltsnachforschung
+
+Keine weiteren Felder
+
+### 2.1.11 Zusatzinformationen bei Ausschreibungen zum Zweck der verdeckten Registrierung, Ermittlungsanfrage oder der gezielten Kontrolle
+
+Zu erhebende Information
 
 ## 2.2 Sachausschreibungen
 
@@ -1118,6 +1532,8 @@ Staat
 
 Seriennummer (Range)
 
+Status des Ausweises
+
 ### 2.2.2 Waffe
 
 Waffennummer
@@ -1130,7 +1546,9 @@ Modell
 
 Kaliber
 
-RFID-set-ID[^130]
+Andere Nummer 1 und andere Nummer 2
+
+RFID-set-ID[^236]
 
 RFID-tag-Nummer
 
@@ -1156,7 +1574,11 @@ Geburtsdatum
 
 Geschlecht
 
+Personenregistrierungsnummer und -land
+
 Diebstahl/Verlust
+
+Status des Ausweises
 
 ### 2.2.4 Banknote
 
@@ -1192,6 +1614,8 @@ Kennzeichen
 
 Fahrzeug-Identifizierungsnummer (VIN, Vehicle Identification Number)
 
+Andere Nummer 1 und andere Nummer 2
+
 RFID-set-ID
 
 RFID-tag-Nummer
@@ -1215,6 +1639,8 @@ Seriennummer
 Flottennummer
 
 Motorennummer
+
+Andere Nummer 1 und andere Nummer 2
 
 Motorenkapazität
 
@@ -1248,6 +1674,8 @@ Seriennummer
 
 Registrationsnummer der Internationalen Zivilluftfahrt-Organisation <br>(ICAO-Registrationsnummer)
 
+Andere Nummer 1 und andere Nummer 2
+
 Jahrgang
 
 Name
@@ -1264,7 +1692,19 @@ RFID-tag-Nummer
 
 Warnung
 
-### 2.2.8 Boot
+Attribute eines Flugzeugmotors
+
+### 2.2.8 Flugzeugmotor
+
+Seriennummer
+
+Marke
+
+Modell
+
+Andere Nummer 1 und andere Nummer 2
+
+### 2.2.9 Boot
 
 Kategorie
 
@@ -1302,31 +1742,17 @@ Segelnummer
 
 External-ID-Nummer
 
+Andere Nummer 1 und andere Nummer 2
+
 RFID-set-ID
 
 RFID-tag-Nummer
 
 Warnung
 
-Seriennummer
+Attribute eines Bootsmotors
 
-Marke und Seriennummer
-
-Kategorie
-
-Marke
-
-Typ
-
-Produktionsjahr
-
-Farbe
-
-Motorenstärke
-
-Kraftstofftyp
-
-### 2.2.9 Bootsmotor
+### 2.2.10 Bootsmotor
 
 Seriennummer
 
@@ -1344,9 +1770,13 @@ Farbe
 
 Motorenstärke
 
-Kraftstofftyp
+Andere Nummer 1 und andere Nummer 2
 
-### 2.2.10 Container
+RFID-set-ID
+
+RFID-tag-Nummer
+
+### 2.2.11 Container
 
 Nummer des Bureau International des Containers et du Transport Intermodal (BIC-Nummer)
 
@@ -1362,7 +1792,7 @@ RFID-tag-Nummer
 
 Warnung
 
-### 2.2.11 Kennzeichen
+### 2.2.12 Kennzeichen
 
 Kennzeichen
 
@@ -1370,7 +1800,9 @@ Staat
 
 Diebstahl/Verlust
 
-### 2.2.12 Wertschrift
+Status des Kennzeichens
+
+### 2.2.13 Bargeldlose Zahlungsmittel
 
 International Securities Identification Number (ISIN-Nummer)
 
@@ -1396,7 +1828,7 @@ Zahlstelle
 
 Bankkennzeichen (BIC, Bank Identifier Code)
 
-Rechtsprechung
+Gerichtsstand
 
 Ursprünglicher Betrag
 
@@ -1408,7 +1840,7 @@ Hinweis
 
 Diebstahl/Verlust
 
-### 2.2.13 Fahrzeugausweis
+### 2.2.14 Fahrzeugausweis
 
 Ausweisnummer
 
@@ -1440,6 +1872,66 @@ VIN
 
 Diebstahl/Verlust
 
+Status des Ausweises
+
+### 2.2.15 Gegenstand der Informationstechnik
+
+Typ
+
+Marke
+
+Modell
+
+Seriennummer
+
+Andere Nummer 1 und andere Nummer 2
+
+### 2.2.16 Identifizierbare Teile von Motorfahrzeugen
+
+Typ
+
+Marke
+
+Fahrzeug-Identifizierungsnummer (VIN, Vehicle Identification Number)
+
+Seriennummer
+
+Farbe
+
+Andere Nummer 1 und andere Nummer 2
+
+### 2.2.17 Identifizierbare Teile von industrieller Ausrüstung
+
+Typ
+
+Marke
+
+Ausrüstung-Identifizierungsnummer (VIN, Vehicle Identification Number)
+
+Seriennummer
+
+Farbe
+
+Andere Nummer 1 und andere Nummer 2
+
+### 2.2.18 Hochwertige identifizierbare Gegenstände
+
+Typ
+
+Marke
+
+Modell
+
+Seriennummer
+
+Andere Nummer 1 und andere Nummer 2
+
+Gravur
+
+Material
+
+Sicherheitsmarkierung
+
 Anhang 4
 
 (Art. 26 Abs. 2 und 3)
@@ -1447,6 +1939,10 @@ Anhang 4
 # Zusatzinformationen bei Ausschreibungen zur Festnahme <br>zum Zweck der Auslieferung
 
 ## 1 Identität
+
+Hauptidentität
+
+Identitätsnummer
 
 Familiennamen
 
@@ -1460,13 +1956,17 @@ Geburtsdatum
 
 Geburtsort
 
+Geburtsland
+
 Geschlecht
 
-Staatsangehörigkeiten
+Staatsangehörigkeit(en)
 
 Aliasdaten
 
 Missbräuchlich verwendete Identitäten
+
+Information, wie die Identität herausgefunden wurde
 
 ## 2 Zusätzliche Informationen zur Identität
 
@@ -1480,7 +1980,11 @@ Fotos
 
 Fingerabdrücke
 
-DNS
+Handflächen- und Handkantenabdrücke
+
+DNA
+
+Weitere Information zur Identität
 
 Ursprungsland des Passes oder der Identitätskarte
 
@@ -1502,15 +2006,17 @@ Name und Vorname der Mutter
 
 Haftbefehl, rechtskräftiges und vollstreckbares Urteil oder Urkunde mit der gleichen Rechtswirkung
 
+Dossierverweis/Aktennummer/Referenznummer
+
 Datum des Haftbefehls
 
 Name der ausstellenden Behörde, Gericht
 
 Adresse
 
-Aktennummer/Referenznummer
-
 Datum des Urteils oder der Urkunde mit der gleichen Rechtswirkung
+
+Zuständige Behörde/Gericht
 
 Höchststrafe
 
@@ -1528,7 +2034,7 @@ Kontumazialurteil, Kontumazialinformationen, Rechtsgarantien
 
 ## 4 Informationen zu den Straftaten
 
-Anzahl der Straftaten
+Anzahl der Straftaten und deren Zeitpunkte
 
 Tatzeit
 
@@ -1541,6 +2047,8 @@ Teilnahmeart (Haupttäter/in, Mittäter/in, Gehilfe/Gehilfin, andere)
 Anwendbare Gesetzesbestimmungen
 
 Rechtliche Beschreibung der Straftat
+
+Folgen der Straftat
 
 ## 5 Zusätzliche Informationen
 
@@ -1570,139 +2078,247 @@ Dateiformat
 
 Dateiname
 
+Übersetzung
+
 ## 8 Weitere Informationen
 
 Verknüpfungen zu anderen Ausschreibungen
 
-Gefahrenhinweise (bewaffnet, gewalttätig, auf der Flucht)
+Gefahrenhinweise (bewaffnet, gewalttätig, auf der Flucht, selbstmordgefährdet, Gefahr für die öffentliche Sicherheit, an terroristischen Straftaten beteiligt)
 
 [^1]: SR 311.0
 [^2]: SR 361
-[^3]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2841).
-[^4]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^5]: Verordnung (EU) 2018/1861 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABl. L 312 vom 7.12.2018, S. 14; zuletzt geändert durch Verordnung (EU) 2021/1152, ABl. L 249 vom 14.7.2021, S. 15.
-[^6]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^7]: Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission, ABl. L 312 vom 7.12.2018, S. 56; zuletzt geändert durch Verordnung (EU) 2021/1150, ABl. L 249 vom 14.7.2021, S. 1.
-[^8]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^9]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, ABl. L 135 vom 22.5.2019, S. 27; zuletzt geändert durch Verordnung (EU) 2021/1152, ABl. L 249 vom 14.7.2021, S. 15.
-[^10]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^11]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, ABl. L 135 vom 22.5.2019, S. 85; zuletzt geändert durch Verordnung (EU) 2021/1150, ABl. L 249 vom 14.7.2021, S. 1.
-[^12]: Verordnung (EU) 2020/493 des Europäischen Parlaments und des Rates vom 30. März 2020 über das System über gefälschte und echte Dokumente online (FADO) und zur Aufhebung der Gemeinsamen Massnahme 98/700/JI des Rates, Fassung gemäss ABl. L 107 vom 6.4.2020, S. 1.
-[^13]: Diese Abk. sind in Anhang 1 aufgeführt.
-[^14]: Eingefügt durch Ziff. I der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
-[^15]: Eingefügt durch Ziff. I der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
-[^16]: SR 142.51
-[^17]: Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3035).
-[^18]: SR 142.20
-[^19]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^20]: SR 331
-[^21]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^22]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^23]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^24]: Fassung gemäss Anhang Ziff. 2 der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3035).
-[^25]: SR 142.20
-[^26]: SR 351.1
-[^27]: SR 0.211.230.02
-[^28]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^29]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^30]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4615).
-[^31]: Fassung gemäss Anhang Ziff. 2 der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3035).
-[^32]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^33]: Eingefügt durch Ziff. I 3 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
-[^34]: Fassung gemäss Anhang 4 Ziff. II 8 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^35]: SR 121
-[^36]: Fassung gemäss Ziff. I 3 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
-[^37]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2841).
-[^38]: SR 172.010
-[^39]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. bbis Ziff. 1
-[^40]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. bbis Ziff. 2
-[^41]: SR 172.010
-[^42]: Siehe Fussnoten zu Art. 1 Abs. 1 Bst. bbis Ziff. 3
-[^43]: Siehe Fussnoten zu Art. 1 Abs. 1 Bst. bbis Ziff. 4
-[^44]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^45]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^46]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^47]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^48]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
-[^49]: SR 172.010
-[^50]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. bbis Ziff. 5
-[^51]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2945).
-[^52]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^53]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^54]: Eingefügt durch Ziff. I der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
-[^55]: Siehe Fussnote zu Art. 8 Abs. 1.
-[^56]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^57]: Aufgehoben durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, mit Wirkung seit 1. März 2017 (AS 2017 563).
-[^58]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^59]: SR 741.01
-[^60]: SR 143.1
-[^61]: SR 142.20
-[^62]: SR 142.20
-[^63]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^64]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^65]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^66]: Fassung gemäss Ziff. I 3 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
-[^67]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^68]: SR 142.20
-[^69]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^70]: SR 142.20
-[^71]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^72]: SR 0.142.112.681
-[^73]: SR 0.632.31
-[^74]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^75]: SR 312.0
-[^76]: SR 312.0
-[^77]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^78]: Siehe Fussnote zu Art. 8 Abs. 1.
-[^79]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^80]: SR 0.362.2
-[^81]: Eingefügt durch Ziff. I der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
-[^82]: Diese Abk. sind in Anhang 1 aufgeführt.
-[^83]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^84]: SR 235.1
-[^85]: SR 170.32
-[^86]: SR 235.11
-[^87]: Fassung gemäss Anhang Ziff. 12 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^88]: SR 120.73
-[^89]: Aufgehoben durch Anhang Ziff. 22 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^90]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18]
-[^91]: SR 0.362.31
-[^92]: SR 0.362.1
-[^93]: SR 0.362.11
-[^94]: SR 0.362.32
-[^95]: SR 0.362.33
-[^96]: SR 0.362.311
-[^97]: Richtlinie (EU) 2017/541 des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, Fassung gemäss ABl. L 88 vom 31.3.2017, S. 6.
-[^98]: SR 311.0
-[^99]: SR 121
-[^100]: SR 122
-[^101]: Rahmenbeschluss des Rates vom 13. Juni 2002 über den Europäischen Haftbefehl und die Übergabeverfahren zwischen den Mitgliedstaaten, Fassung gemäss ABl. L 190 vom 18.7.2002, S. 1.
-[^102]: SR 311.0
-[^103]: ABl. C 316 vom 27.11.1995, S. 49
-[^104]: SR 313.0
-[^105]: SR 642.11
-[^106]: SR 642.14
-[^107]: SR 951.31
-[^108]: SR 946.51
-[^109]: SR 232.11
-[^110]: SR 232.12
-[^111]: SR 231.1
-[^112]: SR 232.14
-[^113]: SR 732.1
-[^114]: SR 514.54
-[^115]: SR 121
-[^116]: SR 122
+[^3]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^4]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2841).
+[^5]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^6]: Verordnung (EU) 2018/1861 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABl. L 312 vom 7.12.2018, S. 14; zuletzt geändert durch Verordnung (EU) 2021/1152, ABl. L 249 vom 14.7.2021, S. 15.
+[^7]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^8]: Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission, ABl. L 312 vom 7.12.2018, S. 56; zuletzt geändert durch Verordnung (EU) 2021/1150, ABl. L 249 vom 14.7.2021, S. 1.
+[^9]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^10]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, ABl. L 135 vom 22.5.2019, S. 27; zuletzt geändert durch Verordnung (EU) 2021/1152, ABl. L 249 vom 14.7.2021, S. 15.
+[^11]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^12]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, ABl. L 135 vom 22.5.2019, S. 85; zuletzt geändert durch Verordnung (EU) 2021/1150, ABl. L 249 vom 14.7.2021, S. 1.
+[^13]: Verordnung (EU) 2020/493 des Europäischen Parlaments und des Rates vom 30. März 2020 über das System über gefälschte und echte Dokumente online (FADO) und zur Aufhebung der Gemeinsamen Massnahme 98/700/JI des Rates, Fassung gemäss ABl. L 107 vom 6.4.2020, S. 1.
+[^14]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^15]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 651, 672).
+[^16]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^17]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^18]: Eingefügt durch Ziff. I der V vom 11. Juni 2021 (AS 2021 368). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^19]: Eingefügt durch Ziff. I der V vom 11. Juni 2021 (AS 2021 368). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^20]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^21]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651, 672).
+[^22]: Diese Abk. sind in Anhang 3 BPI (SR 361) aufgeführt.
+[^23]: Ursprünglich: Bst. i. Eingefügt durch Ziff. I der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368). Berichtigung vom 11. Nov. 2022 (AS 2022 672).
+[^24]: Ursprünglich: Bst. j. Eingefügt durch Ziff. I der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368). Berichtigung vom 11. Nov. 2022 (AS 2022 672).
+[^25]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^26]: Verordnung (EU) 2018/1861 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, Fassung gemäss ABI. L 312 vom 7.12.2018, S. 14.
+[^27]: Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission, Fassung gemäss ABl. L 312 vom 7.12.2018, S. 56.
+[^28]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^29]: SR 142.51
+[^30]: Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3035).
+[^31]: SR 142.20
+[^32]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^33]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^34]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^35]: SR 331
+[^36]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^37]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^38]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^39]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^40]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^41]: SR 321.0
+[^42]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^43]: SR 142.20
+[^44]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^45]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^46]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^47]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^48]: SR 351.1
+[^49]: SR 0.211.230.02
+[^50]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^51]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^52]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4615).
+[^53]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^54]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^55]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^56]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^57]: SR 121
+[^58]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^59]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^60]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^61]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^62]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^63]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^64]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^65]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2841).
+[^66]: SR 172.010
+[^67]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. bbis Ziff. 1
+[^68]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. bbis Ziff. 2
+[^69]: SR 172.010
+[^70]: Siehe Fussnoten zu Art. 1 Abs. 1 Bst. bbis Ziff. 3
+[^71]: Siehe Fussnoten zu Art. 1 Abs. 1 Bst. bbis Ziff. 4
+[^72]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^73]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^74]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^75]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^76]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 15. Sept. 2021 (AS 2021 504).
+[^77]: SR 172.010
+[^78]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. bbis Ziff. 5
+[^79]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2945).
+[^80]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^81]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^82]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^83]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^84]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^85]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^86]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^87]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^88]: Siehe Fussnoten zu Artikel 3 Absatz 2.
+[^89]: Siehe Fussnoten zu Artikel 3 Absatz 2.
+[^90]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^91]: Siehe Fussnoten zu Artikel 3 Absatz 2.
+[^92]: Siehe Fussnoten zu Artikel 3 Absatz 2.
+[^93]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^94]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^95]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^96]: Eingefügt durch Ziff. I der V vom 11. Juni 2021 (AS 2021 368). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^97]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^98]: Durchführungsbeschluss (EU) 2020/2165 der Kommission vom 9. Dezember 2020 zur Festlegung der Vorschriften für die Anwendung der Verordnung (EU) 2018/1861 des Europäischen Parlaments und des Rates hinsichtlich der Mindestqualitätsstandards für Daten und der technischen Spezifikationen für die Eingabe von Lichtbildern und daktyloskopischen Daten in das Schengener Informationssystem (SIS) im Bereich Grenzkontrollen und Rückkehr, ABl. L 431 vom 21.12.2020, S. 61.
+[^99]: Durchführungsbeschluss (EU) 2021/31 der Kommission vom 13. Januar 2021 zur Festlegung der Vorschriften für die Anwendung der Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates hinsichtlich der Mindestqualitätsstandards für Daten und der technischen Spezifikationen für die Eingabe von Lichtbildern, DNA-Profilen und daktyloskopischen Daten in das Schengener Informationssystem (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen und zur Aufhebung des Durchführungsbeschlusses (EU) 2016/1345 der Kommission, ABl. L 15 vom 18.1.2021, S. 1.
+[^100]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^101]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^102]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^103]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^104]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^105]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^106]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^107]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^108]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^109]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^110]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^111]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^112]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^113]: Aufgehoben durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, mit Wirkung seit 1. März 2017 (AS 2017 563).
+[^114]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^115]: SR 741.01
+[^116]: SR 143.1
 [^117]: SR 142.20
-[^118]: SR 415.0
-[^119]: SR 817.0
-[^120]: SR 812.21
-[^121]: SR 444.1
-[^122]: SR 810.31
-[^123]: SR 810.11
-[^124]: SR 810.21
-[^125]: SR 812.121
-[^126]: SR 814.01
-[^127]: SR 814.20
-[^128]: SR 814.50
-[^129]: SR 814.91
-[^130]: RFID: Radio-frequency identification (Identifizierung mithilfe elektromagnetischer Wellen)
+[^118]: SR 142.20
+[^119]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^120]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 651).
+[^121]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 651).
+[^122]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^123]: SR 142.20
+[^124]: SR 142.20
+[^125]: SR 0.142.112.681
+[^126]: SR 0.632.31
+[^127]: Ursprünglich: 1. Abschn.
+[^128]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^129]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^130]: SR 142.20
+[^131]: SR 142.20
+[^132]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^133]: SR 0.142.112.681
+[^134]: SR 0.632.31
+[^135]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^136]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^137]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^138]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^139]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^140]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^141]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^142]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^143]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^144]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^145]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^146]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^147]: Siehe Fussnote zu Artikel 11b Abs. 1.
+[^148]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^149]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^150]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^151]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^152]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^153]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^154]: SR 235.3
+[^155]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^156]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^157]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^158]: SR 312.0
+[^159]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^160]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^161]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^162]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^163]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^164]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^165]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^166]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^167]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^168]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^169]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^170]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^171]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^172]: Verordnung (EU) 2018/1860 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Nutzung des Schengener Informationssystems für die Rückkehr illegal aufhältiger Drittstaatsangehöriger, Fassung gemäss ABl. L 312 vom 7.12.2018, S. 1.
+[^173]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^174]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^175]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^176]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^177]: Siehe Fussnote zu Artikel 43 Absatz 1.
+[^178]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^179]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^180]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^181]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^182]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^183]: Siehe Fussnote zu Artikel 43 Absatz 1.
+[^184]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^185]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^186]: SR 235.1
+[^187]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^188]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^189]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^190]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^191]: Siehe Fussnote zu Artikel 43 Absatz 1.
+[^192]: SR 170.32
+[^193]: SR 235.11
+[^194]: Fassung gemäss Anhang Ziff. 12 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^195]: SR 120.73
+[^196]: Aufgehoben durch Anhang Ziff. 22 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^197]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
+[^198]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^199]: Siehe Fussnote zu Artikel 3 Absatz 2.
+[^200]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 651).
+[^201]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18]
+[^202]: Richtlinie (EU) 2017/541 des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, Fassung gemäss ABl. L 88 vom 31.3.2017, S. 6.
+[^203]: SR 311.0
+[^204]: SR 121
+[^205]: SR 122
+[^206]: Rahmenbeschluss des Rates vom 13. Juni 2002 über den Europäischen Haftbefehl und die Übergabeverfahren zwischen den Mitgliedstaaten, Fassung gemäss ABl. L 190 vom 18. Juli 2002, S. 1; zuletzt geändert durch Rahmenbeschluss 2009/299/JI des Rates vom 26. Februar 2009, ABl. L 81 vom 27.2.2009, S. 24.
+[^207]: Strafgesetzbuch (SR 311.0)
+[^208]: ABl. C 316 vom 27.11.1995, S. 49.
+[^209]: BG vom 22. März 1974 über das Verwaltungsstrafrecht (SR 313.0)
+[^210]: BG vom 14. Dezember 1990 über die direkte Bundessteuer (SR 642.11)
+[^211]: BG vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (SR 642.14)
+[^212]: BG vom 23. Juni 2006 über die kollektiven Kapitalanlagen (SR 951.31)
+[^213]: BG vom 6. Oktober 1995 über die technischen Handelshemmnisse (SR 946.51)
+[^214]: Markenschutzgesetz vom 28. August 1992 (SR 232.11)
+[^215]: Designgesetz vom 5. Oktober 2001 (SR 232.12)
+[^216]: Urheberrechtsgesetz vom 9. Oktober 1992 (SR 231.1)
+[^217]: BG vom 25. Juni 1954 über die Erfindungspatente (SR 232.14)
+[^218]: Kernenergiegesetz vom 21. März 2003 (SR 732.1)
+[^219]: Waffengesetz vom 20. Juni 1997 (SR 514.54)
+[^220]: BG vom 25. September 2015 über den Nachrichtendienst (SR 121)
+[^221]: BG vom 12. Dezember 2014 über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen (SR 122)
+[^222]: BG vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (SR 142.20)
+[^223]: BG vom 17. Juni 2011 über die Förderung von Sport und Bewegung (SR 415.0)
+[^224]: BG vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (SR 817.0)
+[^225]: Heilmittelgesetz vom 15. Dezember 2000 (SR 812.21)
+[^226]: Kulturgütertransfergesetz vom 20. Juni 2003 (SR 444.1)
+[^227]: Stammzellenforschungsgesetz vom 19. Dezember 2003 (SR 810.31)
+[^228]: Fortpflanzungsmedizingesetz vom 18. Dezember 1998 (SR 810.11)
+[^229]: Transplantationsgesetz vom 8. Oktober 2004 (SR 810.21)
+[^230]: Betäubungsmittelgesetz vom 3. Oktober 1951 (SR 812.121)
+[^231]: Umweltschutzgesetz vom 7. Oktober 1983 (SR 814.01)
+[^232]: Gewässerschutzgesetz vom 24. Januar 1991 (SR 814.20)
+[^233]: Strahlenschutzgesetz vom 22. März 1991 (SR 814.50)
+[^234]: Gentechnikgesetz vom 21. März 2003 (SR 814.91)
+[^235]: Bundesgesetz über den Verkehr mit Tieren und Pflanzen geschützter Arten vom 16. März 2012 (SR 453)
+[^236]: RFID: Radio-frequency identification (Identifizierung mithilfe elektromagnetischer Wellen).
