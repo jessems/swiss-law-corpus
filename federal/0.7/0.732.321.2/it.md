@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convenzione del 26 settembre 1986 relativa all'assistenza in caso di incidente nucleare o di situazione di emergenza radiologica"
 lang: "it"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20200526/it/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20200526-it-xml-1.xml"
+version: "2022-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20221125/it/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20221125-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 26 maggio 2020)
+(Stato 25 novembre 2022)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -271,7 +271,7 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale dell’Energia 
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 26 maggio 2020
+Campo d’applicazione il 25 novembre 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -292,6 +292,7 @@ Campo d’applicazione il 26 maggio 2020
 | Brasile | 4 dicembre | 1990 | 4 gennaio | 1991 |
 | Bulgaria | 24 febbraio | 1988 | 26 marzo | 1988 |
 | Burkina Faso | 7 agosto | 2014 A | 6 settembre | 2014 |
+| Cambogia<sup>*</sup> | 26 settembre | 2022 A | 26 ottobre | 2022 |
 | Camerun | 17 gennaio | 2006 | 16 febbraio | 2006 |
 | Canada<sup>*</sup> | 12 agosto | 2002 | 12 settembre | 2002 |
 | Ceca, Repubblica | 24 marzo | 1993 S | 1° gennaio | 1993 |
@@ -301,6 +302,7 @@ Campo d’applicazione il 26 maggio 2020
 | Colombia<sup>*</sup> | 23 giugno | 2005 A | 23 luglio | 2005 |
 | [tab]Comunità Europea dell’Energia Atomica (CEEA/EURATOM)<sup>*</sup> | 14 novembre | 2006 A | 14 dicembre | 2006 |
 | Corea (Sud)<sup>*</sup> | 8 giugno | 1990 A | 9 luglio | 1990 |
+| Costa d’Avorio | 21 settembre | 2020 | 21 ottobre | 2020 |
 | Costa Rica | 16 settembre | 1991 | 17 ottobre | 1991 |
 | Croazia | 29 settembre | 1992 S | 8 ottobre | 1991 |
 | Cuba<sup>*</sup> | 8 gennaio | 1991 | 8 febbraio | 1991 |
@@ -333,7 +335,7 @@ Campo d’applicazione il 26 maggio 2020
 | Kazakistan | 10 marzo | 2010 A | 9 aprile | 2010 |
 | Kuwait | 13 maggio | 2003 A | 13 giugno | 2003 |
 | Laos | 10 maggio | 2013 A | 9 giugno | 2013 |
-| Lesotho | 17 settembre | 2013 | 17 ottobre | 2013 |
+| Lesotho | 17 settembre | 2013 A | 17 ottobre | 2013 |
 | Lettonia | 28 dicembre | 1992 A | 28 gennaio | 1993 |
 | Libano | 17 aprile | 1997 | 18 maggio | 1997 |
 | Libia | 27 giugno | 1990 A | 28 luglio | 1990 |
@@ -342,6 +344,7 @@ Campo d’applicazione il 26 maggio 2020
 | Lussemburgo | 26 settembre | 2000 A | 27 ottobre | 2000 |
 | Macedonia del Nord | 20 settembre | 1996 S | 17 novembre | 1991 |
 | Madagascar | 3 marzo | 2017 A | 2 aprile | 2017 |
+| Malawi | 11 febbraio | 2022 A | 13 marzo | 2022 |
 | Malaysia<sup>*</sup> | 1° settembre | 1987 F | 2 ottobre | 1987 |
 | Mali | 1° ottobre | 2007 | 31 ottobre | 2007 |
 | Marocco | 7 ottobre | 1993 | 7 novembre | 1993 |
@@ -353,19 +356,23 @@ Campo d’applicazione il 26 maggio 2020
 | Mongolia | 11 giugno | 1987 | 12 luglio | 1987 |
 | Montenegro | 21 marzo | 2007 S | 3 giugno | 2006 |
 | Mozambico | 30 ottobre | 2009 A | 29 novembre | 2009 |
+| Myanmar<sup>*</sup> | 4 ottobre | 2022 A | 3 novembre | 2022 |
+| Namibia<sup>*</sup> | 27 luglio | 2020 A | 26 agosto | 2020 |
 | Nicaragua<sup>*</sup> | 11 novembre | 1993 A | 12 dicembre | 1993 |
 | Niger | 5 dicembre | 2016 | 4 gennaio | 2017 |
 | Nigeria | 10 agosto | 1990 | 10 settembre | 1990 |
 | Norvegia<sup>*</sup> | 26 settembre | 1986 F | 26 febbraio | 1987 |
 | Nuova Zelanda<sup>*</sup> | 11 marzo | 1987 A | 11 aprile | 1987 |
+| Cook, Isole | 11 marzo | 1987 A | 11 aprile | 1987 |
+| Niue | 11 marzo | 1987 A | 11 aprile | 1987 |
 | Oman<sup>*</sup> | 9 luglio | 2009 A | 8 agosto | 2009 |
-| Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura (FAO)<sup>*</sup> | 19 ottobre | 1990 A | 19 novembre | 1990 |
-| Organizzazione Meteorologica Mondiale (OMM)<sup>*</sup> | 17 aprile | 1990 A | 18 maggio | 1990 |
-| Organizzazione mondiale della sanità (OMS)<sup>*</sup> | 10 agosto | 1988 A | 10 settembre | 1988 |
+| [tab]Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura (FAO)<sup>*</sup> | 19 ottobre | 1990 A | 19 novembre | 1990 |
+| [tab]Organizzazione Meteorologica Mondiale (OMM)<sup>*</sup> | 17 aprile | 1990 A | 18 maggio | 1990 |
+| [tab]Organizzazione mondiale della sanità (OMS)<sup>*</sup> | 10 agosto | 1988 A | 10 settembre | 1988 |
 | Paesi Bassi<sup>*</sup> | 23 settembre | 1991 | 24 ottobre | 1991 |
 | Aruba | 23 settembre | 1991 | 24 ottobre | 1991 |
 | Curaçao | 10 ottobre | 2010 | 10 ottobre | 2010 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Sint Maarten | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Pakistan<sup>*</sup> | 11 settembre | 1989 A | 12 ottobre | 1989 |
 | Panama | 1° aprile | 1999 | 2 maggio | 1999 |
@@ -376,13 +383,14 @@ Campo d’applicazione il 26 maggio 2020
 | Qatar | 4 novembre | 2005 A | 4 dicembre | 2005 |
 | Regno Unito<sup>*</sup> | 9 febbraio | 1990 | 12 marzo | 1990 |
 | Romania<sup>*</sup> | 12 giugno | 1990 A | 13 luglio | 1990 |
+| Ruanda | 23 settembre | 2021 A | 23 ottobre | 2021 |
 | Russia<sup>*</sup> | 23 dicembree | 1986 | 26 febbraio | 1987 |
 | Saint Vincent e Grenadine | 18 settembre | 2001 A | 19 ottobre | 2001 |
 | Senegal | 24 dicembre | 2008 | 23 gennaio | 2009 |
 | Serbia | 5 febbraio | 2002 S | 27 aprile | 1992 |
 | Singapore | 15 dicembre | 1997 A | 15 gennaio | 1998 |
 | Siria* | 17 settembre | 2018 | 17 ottobre | 2018 |
-| Slovacchia<sup>*</sup> | 10 febbraio | 1993 S | 1° gennaio | 1993 |
+| Slovacchia | 10 febbraio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 7 luglio | 1992 S | 28 giugno | 1991 |
 | Spagna<sup>*</sup> | 13 settembre | 1989 | 14 ottobre | 1989 |
 | Sri Lanka<sup>*</sup> | 11 gennaio | 1991 A | 11 febbraio | 1991 |
@@ -399,7 +407,7 @@ Campo d’applicazione il 26 maggio 2020
 | Ungheria | 10 marzo | 1987 | 10 aprile | 1987 |
 | Uruguay | 21 dicembre | 1989 A | 21 gennaio | 1990 |
 | Vietnam<sup>*</sup> | 29 settembre | 1987 A | 30 ottobre | 1987 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup>La Conv. non si applica alle Isole Faeroer e alla Groenlandia. [tab] |  |  |  |  |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup>La Conv. non si applica alle Isole Faeroer e alla Groenlandia. |  |  |  |  |
+| Zimbabwe | 20 settembre | 2021 | 20 ottobre | 2021 |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeroer e alla Groenlandia. |  |  |  |  |
 
 [^1]: RU 1988 1370
