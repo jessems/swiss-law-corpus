@@ -4,14 +4,14 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Übereinkommen vom 26. September 1986 über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen"
 lang: "de"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20200526/de/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20200526-de-xml-1.xml"
+version: "2022-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20221125/de/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20221125-de-xml-3.xml"
 format: "akn"
 ---
 
 0.732.321.2
 
-AS **1988** 1371, BBl **1987** III 105
+AS **1988** 1371; BBl **1987** III 105
 
 Übersetzung
 
@@ -19,7 +19,7 @@ AS **1988** 1371, BBl **1987** III 105
 
 Abgeschlossen in Wien am 26. September 1986 <br>Von der Bundesversammlung genehmigt am 3. März 1988[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988 <br>In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 26. Mai 2020)
+(Stand am 25. November 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -252,7 +252,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie‑Organisati
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Mai 2020
+Geltungsbereich am 25. November 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -275,15 +275,16 @@ Geltungsbereich am 26. Mai 2020
 | Chile | 22. September | 2004 | 23. Oktober | 2004 |
 | China* | 10. September | 1987 | 11. Oktober | 1987 |
 | Costa Rica | 16. September | 1991 | 17. Oktober | 1991 |
+| Côte d’Ivoire | 21. September | 2020 | 21. Oktober | 2020 |
 | Dänemark* <sup>a</sup> | 26. September | 2008 | 26. Oktober | 2008 |
 | Deutschland* | 14. September | 1989 | 15. Oktober | 1989 |
 | Ecuador | 16. September | 2019 B | 16. Oktober | 2019 |
 | El Salvador* | 28. Juli | 2005 B | 27. August | 2005 |
 | Eritrea* | 13. März | 2020 B | 12. April | 2020 |
 | Estland | 9. Mai | 1994 B | 9. Juni | 1994 |
-| [tab]Europäische Atomgemeinschaft (EURATOM)* | 14. November | 2006 B | 14. Dezember | 2006 |
+| Europäische Atomgemeinschaft <br> (EURATOM)* | 14. November | 2006 B | 14. Dezember | 2006 |
 | Finnland* | 27. November | 1990 | 28. Dezember | 1990 |
-| [tab]Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO)* | 19. Oktober | 1990 B | 19. November | 1990 |
+| Ernährungs- und <br> Landwirtschaftsorganisation <br> der Vereinten Nationen (FAO)* | 19. Oktober | 1990 B | 19. November | 1990 |
 | Frankreich* | 6. März | 1989 | 6. April | 1989 |
 | Gabun | 19. Februar | 2008 B | 20. März | 2008 |
 | Georgien | 10. April | 2018 B | 10. April | 2018 |
@@ -300,6 +301,7 @@ Geltungsbereich am 26. Mai 2020
 | Italien* | 25. Oktober | 1990 | 25. November | 1990 |
 | Japan* | 9. Juni | 1987 | 10. Juli | 1987 |
 | Jordanien | 11. Dezember | 1987 | 11. Januar | 1988 |
+| Kambodscha* | 26. September | 2022 B | 26. Oktober | 2022 |
 | Kamerun | 17. Januar | 2006 | 16. Februar | 2006 |
 | Kanada* | 12. August | 2002 | 12. September | 2002 |
 | Kasachstan | 10. März | 2010 B | 9. April | 2010 |
@@ -310,7 +312,7 @@ Geltungsbereich am 26. Mai 2020
 | Kuba* | 8. Januar | 1991 | 8. Februar | 1991 |
 | Kuwait | 13. Mai | 2003 B | 13. Juni | 2003 |
 | Laos | 10. Mai | 2013 B | 9. Juni | 2013 |
-| Lesotho | 17. September | 2013 | 17. Oktober | 2013 |
+| Lesotho | 17. September | 2013 B | 17. Oktober | 2013 |
 | Lettland | 28. Dezember | 1992 B | 28. Januar | 1993 |
 | Libanon | 17. April | 1997 | 18. Mai | 1997 |
 | Libyen | 27. Juni | 1990 B | 28. Juli | 1990 |
@@ -318,6 +320,7 @@ Geltungsbereich am 26. Mai 2020
 | Litauen | 21. September | 2000 B | 22. Oktober | 2000 |
 | Luxemburg | 26. September | 2000 B | 27. Oktober | 2000 |
 | Madagaskar | 3. März | 2017 B | 2. April | 2017 |
+| Malawi | 11. Februar | 2022 B | 13. März | 2022 |
 | Malaysia* | 1. September | 1987 U | 2. Oktober | 1987 |
 | Mali | 1. Oktober | 2007 | 31. Oktober | 2007 |
 | Marokko | 7. Oktober | 1993 | 7. November | 1993 |
@@ -329,12 +332,16 @@ Geltungsbereich am 26. Mai 2020
 | Mongolei | 11. Juni | 1987 | 12. Juli | 1987 |
 | Montenegro | 21. März | 2007 N | 3. Juni | 2006 |
 | Mosambik | 30. Oktober | 2009 B | 29. November | 2009 |
+| Myanmar* | 4. Oktober | 2022 B | 3. November | 2022 |
+| Namibia* | 27. Juli | 2020 B | 26. August | 2020 |
 | Neuseeland* | 11. März | 1987 B | 11. April | 1987 |
+| Cook-Inseln | 11. März | 1987 B | 11. April | 1987 |
+| Niue | 11. März | 1987 B | 11. April | 1987 |
 | Nicaragua* | 11. November | 1993 B | 12. Dezember | 1993 |
 | Niederlande* | 23. September | 1991 | 24. Oktober | 1991 |
 | Aruba | 23. September | 1991 | 24. Oktober | 1991 |
 | Curaçao | 10. Oktober | 2010 | 10. Oktober | 2010 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Sint Maarten | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Niger | 5. Dezember | 2016 | 4. Januar | 2017 |
 | Nigeria | 10. August | 1990 | 10. September | 1990 |
@@ -349,6 +356,7 @@ Geltungsbereich am 26. Mai 2020
 | Philippinen | 5. Mai | 1997 B | 5. Juni | 1997 |
 | Polen | 24. März | 1988 | 24. April | 1988 |
 | Portugal | 23. Oktober | 2003 | 23. November | 2003 |
+| Ruanda | 23. September | 2021 B | 23. Oktober | 2021 |
 | Rumänien* | 12. Juni | 1990 B | 13. Juli | 1990 |
 | Russland* | 23. Dezember | 1986 | 26. Februar | 1987 |
 | Saudi-Arabien* | 3. November | 1989 B | 4. Dezember | 1989 |
@@ -356,8 +364,9 @@ Geltungsbereich am 26. Mai 2020
 | Schweiz | 31. Mai | 1988 | 1. Juli | 1988 |
 | Senegal | 24. Dezember | 2008 | 23. Januar | 2009 |
 | Serbien | 5. Februar | 2002 N | 27. April | 1992 |
+| Simbabwe | 20. September | 2021 | 20. Oktober | 2021 |
 | Singapur | 15. Dezember | 1997 B | 15. Januar | 1998 |
-| Slowakei* | 10. Februar | 1993 N | 1. Januar | 1993 |
+| Slowakei | 10. Februar | 1993 N | 1. Januar | 1993 |
 | Slowenien | 7. Juli | 1992 N | 28. Juni | 1991 |
 | Spanien* | 13. September | 1989 | 14. Oktober | 1989 |
 | Sri Lanka* | 11. Januar | 1991 B | 11. Februar | 1991 |
@@ -377,8 +386,8 @@ Geltungsbereich am 26. Mai 2020
 | Vereinigte Staaten* | 19. September | 1988 | 20. Oktober | 1988 |
 | Vereinigtes Königreich* | 9. Februar | 1990 | 12. März | 1990 |
 | Vietnam* | 29. September | 1987 B | 30. Oktober | 1987 |
-| [tab]Weltgesundheitsorganisation (WHO)* | 10. August | 1988 B | 10. September | 1988 |
-| [tab]Weltorganisation für <br>Meteorologie (WMO)* | 17. April | 1990 B | 18. Mai | 1990 |
+| Weltgesundheitsorganisation <br> (WHO)* | 10. August | 1988 B | 10. September | 1988 |
+| Weltorganisation für <br> Meteorologie (WMO)* | 17. April | 1990 B | 18. Mai | 1990 |
 | Zypern | 4. Januar | 1989 B | 4. Februar | 1989 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
