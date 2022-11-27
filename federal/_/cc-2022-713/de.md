@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/713"
 title: "Verordnung des BLV vom 24. November 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2022-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20221125/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20221125-de-xml-2.xml"
+version: "2022-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20221128/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20221128-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung <br>der Weiterverbreitung der Aviären Influenza
 
-vom 24. November 2022 (Stand am 25. November 2022)
+vom 24. November 2022 (Stand am 28. November 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
-gestützt auf die Artikel 24 Absatz 3 Buchstabe a und 57 Absatz 2 Buchstabe b des Tierseuchengesetzes vom 1. Juli 1966[^1],<br>auf die Artikel 88 Absatz 1 und 122*f*Absätze 1 und 2 der Tierseuchenverordnung vom 27. Juni 1995[^2] (TSV) und <br>auf die Artikel 5 Absatz 4 und 25 Absatz 1 Buchstabe a der Verordnung <br>vom 18. November 2015[^3] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen,
+gestützt auf die Artikel 24 Absatz 3 Buchstabe a und 57 Absatz 2 Buchstabe b des Tierseuchengesetzes vom 1. Juli 1966[^1], <br>auf die Artikel 88 Absatz 1 und 122*f*Absätze 1 und 2 der Tierseuchenverordnung vom 27. Juni 1995[^2] (TSV) und <br>auf die Artikel 5 Absatz 4 und 25 Absatz 1 Buchstabe a der Verordnung <br>vom 18. November 2015[^3] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen,
 
 verordnet:
 
@@ -84,9 +84,61 @@ Die Ausfuhr von Tierprodukten nach Artikel 1 Absatz 1 Buchstaben c–e aus den S
 - e. die Durchfuhrbedingungen allfälliger Durchfuhrstaaten eingehalten werden; und
 - f. aufgrund der aktuellen Seuchenlage keine Gründe gegen eine Ausfuhr sprechen.
 
-# 3. Abschnitt: …
+# 3. Abschnitt: Kontrollgebiet
 
-###### Art. 7–12[^6]
+###### Art. 7 Umfang des Kontrollgebietes
+
+Das Kontrollgebiet umfasst die ganze Schweiz.
+
+###### Art. 8 Massnahmen der Tierhalterinnen und Tierhalter
+
+<sup>1</sup>
+
+Tierhalterinnen und Tierhalter im Kontrollgebiet müssen ihre Tierhaltung vor einer Einschleppung der Aviären Influenza schützen. Zu diesem Zweck treffen sie eine der folgenden Massnahmen:
+
+- a. Sie beschränken den Auslauf des Hausgeflügels auf den geschlossenen Aussenklimabereich.
+- b. Sie stellen sicher, dass im Aussenbereich Futter- und Tränkestellen nicht zugänglich sind für Wildvögel und dass die Auslaufflächen und Wasserbecken durch Zäune oder Netze mit einer Maschenweite von höchstens 4 cm gegen den Zuflug von Wildvögeln gesichert sind.
+- c. Sie halten das Hausgeflügel in einem geschlossenen Stall oder in einem anderen geschlossenen Haltungssystem, das für Wildvögel nicht zugänglich ist.
+
+<sup>2</sup> Sie müssen die Vögel der Ordnung Hühnervögel (*Galliformes*) von den Vögeln der Ordnungen Gänsevögel (*An**seriformes*) und Laufvögel (S*truthioniformes*) getrennt halten.
+
+<sup>3</sup>
+
+Sie müssen die Einschleppung des Virus in die Tierhaltung über Personen und Geräte verhindern, indem sie:
+
+- a. die Anzahl Personen mit Zutritt zur Tierhaltung auf das Notwendige beschränken;
+- b. eine Hygieneschleuse einrichten;
+- c.
+  dafür sorgen, dass:
+  - 1. die Tierhaltung ausschliesslich mit Kleidern und Schuhen betreten wird, die nur für die Arbeiten in der Tierhaltung verwendet und die regelmässig gewaschen beziehungsweise gereinigt werden, und
+  - 2. alle Personen vor dem Betreten der Tierhaltung und nach Abschluss der Arbeiten die Hände waschen und desinfizieren.
+
+###### Art. 9 Melde- und Aufzeichnungspflicht von Tierhalterinnen und Tierhaltern
+
+<sup>1</sup> Tierhalterinnen und Tierhalter müssen ausgeprägte respiratorische Symptome bei Tieren in ihrer Geflügelhaltung, einen Rückgang der Legeleistung oder eine Abnahme der Futter- und Wasseraufnahme einer Tierärztin oder einem Tierarzt melden.
+
+<sup>2</sup> Tierhalterinnen und Tierhalter, die 100 und mehr Stück Geflügel halten, müssen zusätzlich Aufzeichnungen zu umgestandenen Tieren und besonderen Krankheitsanzeichen machen.
+
+###### Art. 10 Meldepflichten von Tierärztinnen und Tierärzten
+
+<sup>1</sup>
+
+Tierärztinnen und Tierärzten müssen der zuständigen kantonalen Veterinärbehörde Geflügelhaltungen melden mit:
+
+- a. Tieren mit respiratorischen Symptomen;
+- b. einem Rückgang der Legeleistung um mehr als 20 Prozent während 3 Tagen;
+- c. einer Abnahme der Futter- und Wasseraufnahme von mehr als 20 Prozent während 3 Tagen; oder
+- d. einem Anstieg der Mortalitätsrate auf mehr als drei Prozent in einer Woche.
+
+<sup>2</sup> Abweichend von Absatz 1 Buchstabe d müssen Tierärztinnen und Tierärzte Geflügelhaltungen mit weniger als 100 Tieren der zuständigen kantonalen Veterinärbehörde melden, wenn mehr als zwei Tiere in einer Woche gestorben sind.
+
+###### Art. 11 Märkte und Ausstellungen
+
+An Märkten, Ausstellungen und ähnlichen Veranstaltungen im Kontrollgebiet darf kein Geflügel aufgeführt werden.
+
+###### Art. 12 Überwachung der Geflügelhaltungen
+
+Auf Anordnung des BLV sorgt die Kantonstierärztin oder der Kantonstierarzt dafür, dass im Kontrollgebiet stichprobenweise Untersuchungen auf Influenza-A-Viren in Geflügelhaltungen durchgeführt werden.
 
 # 4. Abschnitt: Inkrafttreten und Geltungsdauer
 
@@ -179,4 +231,3 @@ Uesslingen-Buch
 [^3]: SR 916.443.11
 [^4]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
 [^5]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1720, ABl. L 386 vom 18.11.2020, S. 6.
-[^6]: Treten am 28. Nov. 2022 in Kraft.
