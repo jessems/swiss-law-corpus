@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2022-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20220228/it/xml/fedlex-data-admin-ch-eli-cc-2003-515-20220228-it-xml-1.xml"
+version: "2022-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20221128/it/xml/fedlex-data-admin-ch-eli-cc-2003-515-20221128-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Consiglio degli Stati
 
 (RCS)
 
-del 20 giugno 2003 (Stato 28 febbraio 2022) (Stato 28 febbraio 2022)
+del 20 giugno 2003 (Stato 28 novembre 2022)
 
 Il Consiglio degli Stati,
 
@@ -156,7 +156,7 @@ Nella prima sessione di ogni legislatura è istituita una commissione speciale i
 
 ###### Art. 11 Sottocommissioni
 
-<sup>1</sup> Con il consenso dell’Ufficio, ogni commissione può istituire sottocommissioni al proprio interno.
+<sup>1</sup> Ogni commissione può istituire sottocommissioni al proprio interno.[^5]
 
 <sup>2</sup> La commissione definisce il mandato delle sue sottocommissioni precisandone i compiti e i termini entro cui riferire al plenum.
 
@@ -233,7 +233,7 @@ Gli oggetti in deliberazione ai sensi dell’articolo 71 LParl sono esaminati pr
 
 <sup>3</sup> Un intervento parlamentare è sottoposto ad esame preliminare soltanto se la commissione di merito o la Camera lo decide.
 
-<sup>4</sup> ...[^5]
+<sup>4</sup> ...[^6]
 
 ###### Art. 18 Assegnazione
 
@@ -255,7 +255,7 @@ Gli oggetti in deliberazione ai sensi dell’articolo 71 LParl sono esaminati pr
 
 <sup>2</sup> Se i documenti di cui al capoverso 1 non pervengono per tempo ai deputati, l’Ufficio esamina se l’oggetto in deliberazione non debba essere tolto dal programma della sessione.
 
-###### Art. 20a[^6]
+###### Art. 20a[^7]
 
 ## Sezione 2: Oggetti in deliberazione e loro trattazione
 
@@ -269,7 +269,7 @@ Un deputato può presentare per scritto un’iniziativa o un intervento durante 
 
 <sup>1</sup> Il testo stesso dell’iniziativa, della mozione o del postulato non deve contenere una motivazione.
 
-<sup>2</sup> Il deputato che presenta un’iniziativa, una mozione o un postulato deve allegare una motivazione.[^7]
+<sup>2</sup> Il deputato che presenta un’iniziativa, una mozione o un postulato deve allegare una motivazione.[^8]
 
 ###### Art. 23 Risposta agli interventi
 
@@ -287,7 +287,7 @@ Il destinatario di un intervento parlamentare vi risponde per scritto per la ses
 
 <sup>1</sup> Le iniziative parlamentari e gli interventi possono essere firmati da più deputati. Ne è considerato autore il primo firmatario.
 
-<sup>1bis</sup> ...[^8]
+<sup>1bis</sup> ...[^9]
 
 <sup>2</sup> L’autore può ritirare l’iniziativa o l’intervento anche senza il consenso dei cofirmatari.
 
@@ -297,9 +297,9 @@ Il destinatario di un intervento parlamentare vi risponde per scritto per la ses
 
 <sup>2</sup> La dichiarazione d’urgenza compete all’Ufficio.
 
-<sup>3</sup> Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.[^9]
+<sup>3</sup> Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.[^10]
 
-<sup>4</sup> L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in un’interrogazione urgente.[^10]
+<sup>4</sup> L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in un’interrogazione urgente.[^11]
 
 ### b. Dichiarazioni
 
@@ -317,7 +317,7 @@ Il destinatario di un intervento parlamentare vi risponde per scritto per la ses
 
 <sup>2</sup> Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una tale dichiarazione.
 
-### c.[^11] Soppressione dell’immunità
+### c.[^12] Soppressione dell’immunità
 
 ###### Art. 28a
 
@@ -347,7 +347,7 @@ Nei casi di cui all’articolo 44 capoverso 2, il segretario della Camera redige
 - a. gli oggetti in deliberazione trattati;
 - b. le proposte;
 - c. il risultato di votazioni ed elezioni;
-- d. i nomi dei deputati scusati.[^12]
+- d. i nomi dei deputati scusati.[^13]
 
 <sup>2</sup> Il verbale va sottoposto per approvazione al presidente.
 
@@ -355,7 +355,7 @@ Nei casi di cui all’articolo 44 capoverso 2, il segretario della Camera redige
 
 Il presidente accerta se la Camera è in numero legale:
 
-- a. prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^13];
+- a. prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^14];
 - b. a richiesta di un deputato.
 
 ###### Art. 32 Presenza
@@ -417,7 +417,7 @@ Ogni deputato può fare una breve dichiarazione personale. Può farlo per rispon
 
 <sup>1</sup> Le proposte vanno presentate per scritto al presidente, di norma prima della discussione dell’oggetto in deliberazione cui si riferiscono.
 
-<sup>1bis</sup> ...[^14]
+<sup>1bis</sup> ...[^15]
 
 <sup>2</sup> Il presidente verifica la legalità formale delle proposte pervenutegli.
 
@@ -451,15 +451,15 @@ Prima della votazione, il presidente riepiloga brevemente le proposte e propone 
 
 <sup>1</sup> Nessun deputato è obbligato a votare.
 
-<sup>2</sup> Prima di una votazione sul complesso o di una votazione finale su un progetto o disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^15], ogni deputato può motivare brevemente il suo voto o la sua astensione.
+<sup>2</sup> Prima di una votazione sul complesso o di una votazione finale su un progetto o disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^16], ogni deputato può motivare brevemente il suo voto o la sua astensione.
 
-###### Art. 44[^16] Espressione del voto
+###### Art. 44[^17] Espressione del voto
 
 <sup>1</sup> Ogni deputato vota dal proprio banco mediante il sistema di voto elettronico.
 
 <sup>2</sup> In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la votazione avviene per alzata di mano o per appello nominale.
 
-###### Art. 44a[^17] Rilevamento e pubblicazione dei dati relativi alle votazioni
+###### Art. 44a[^18] Rilevamento e pubblicazione dei dati relativi alle votazioni
 
 <sup>1</sup> Il sistema di voto elettronico conta e registra i voti emessi durante ogni votazione.
 
@@ -467,7 +467,7 @@ Prima della votazione, il presidente riepiloga brevemente le proposte e propone 
 
 <sup>3</sup> Il presidente comunica il risultato della votazione.
 
-<sup>4</sup> Il risultato è pubblicato sotto forma di elenco nominativo.[^18]
+<sup>4</sup> Il risultato è pubblicato sotto forma di elenco nominativo.[^19]
 
 <sup>5</sup>
 
@@ -479,15 +479,15 @@ Sull’elenco nominativo si menziona per ogni deputato se:
 - d. non ha partecipato al voto; o
 - e. è scusato.
 
-<sup>6</sup> È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, a causa di un decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o malattia.[^19]
+<sup>6</sup> È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, a causa di un decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o malattia.[^20]
 
-<sup>6bis</sup> Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per una parte della giornata a causa di un mandato conferitogli da un organo parlamentare è considerato scusato per quella parte della giornata.[^20]
+<sup>6bis</sup> Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per una parte della giornata a causa di un mandato conferitogli da un organo parlamentare è considerato scusato per quella parte della giornata.[^21]
 
-<sup>7</sup> ...[^21]
+<sup>7</sup> ...[^22]
 
-###### Art. 45 Votazione per alzata di mano[^22]
+###### Art. 45 Votazione per alzata di mano[^23]
 
-<sup>1</sup> Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinunciare al conteggio dei voti qualora il risultato della votazione sia manifesto.[^23]
+<sup>1</sup> Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinunciare al conteggio dei voti qualora il risultato della votazione sia manifesto.[^24]
 
 <sup>2</sup>
 
@@ -495,9 +495,9 @@ I voti e le astensioni sono conteggiati in ogni caso:
 
 - a. nelle votazioni sul complesso;
 - b. nelle votazioni finali;
-- c. nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^24].
+- c. nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^25].
 
-###### Art. 46[^25] Votazione per appello nominale
+###### Art. 46[^26] Votazione per appello nominale
 
 <sup>1</sup> Nei casi di cui all’articolo 44 capoverso 2 la votazione si svolge per appello nominale se la mozione d’ordine presentata a tal fine è accolta da almeno dieci deputati.
 
@@ -548,7 +548,7 @@ Durante le sessioni hanno accesso all’aula della Camera e alle sale laterali:
 
 ###### Art. 49 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 1986[^26] è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 1986[^27] è abrogato.
 
 ###### Art. 50 Entrata in vigore
 
@@ -558,25 +558,26 @@ Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente al
 [^2]: FF 2003 2999
 [^3]: Abrogato dal n. I del D del CS del 20 mar. 2008, con effetto dal 1° apr. 2008 (RU 2008 1215; FF 2008 1585 1587).
 [^4]: Nuovo testo giusta il n. I del D del CS del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1215; FF 2008 1585 1587).
-[^5]: Abrogato dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per la trattazione delle richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4635; FF 2010 6497 6537).
-[^6]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1605; FF 2020 3911).
-[^7]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (213; FF 2011 6049 6085).
-[^8]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1605; FF 2020 3911).
-[^9]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3695; FF 2011 6049 6085).
+[^5]: Nuovo testo giusta il n. I del D del CS del 30 set. 2022 (Istituzione di sottocommissioni), in vigore dal 28 nov. 2022 (RU 2022 677; FF 2022 301, 433).
+[^6]: Abrogato dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per la trattazione delle richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4635; FF 2010 6497 6537).
+[^7]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1605; FF 2020 3911).
+[^8]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (213; FF 2011 6049 6085).
+[^9]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1605; FF 2020 3911).
 [^10]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3695; FF 2011 6049 6085).
-[^11]: Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4635; FF 2010 6497 6537).
-[^12]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^13]: RS 101
-[^14]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-[^15]: RS 101
-[^16]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^17]: Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^18]: Nuovo testo giusta il n. I del D del CS del 17 dic. 2021 (Elenco nominativo per ogni votazione), in vigore dal 28 feb. 2022 (RU 2022 107; FF 2021 2696).
-[^19]: Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
-[^20]: Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
-[^21]: Abrogato dal n. I del D del CS del 17 dic. 2021 (Elenco nominativo per ogni votazione), con effetto dal 28 feb. 2022 (RU 2022 107; FF 2021 2696).
-[^22]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^11]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3695; FF 2011 6049 6085).
+[^12]: Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4635; FF 2010 6497 6537).
+[^13]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^14]: RS 101
+[^15]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+[^16]: RS 101
+[^17]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^18]: Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^19]: Nuovo testo giusta il n. I del D del CS del 17 dic. 2021 (Elenco nominativo per ogni votazione), in vigore dal 28 feb. 2022 (RU 2022 107; FF 2021 2696).
+[^20]: Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+[^21]: Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+[^22]: Abrogato dal n. I del D del CS del 17 dic. 2021 (Elenco nominativo per ogni votazione), con effetto dal 28 feb. 2022 (RU 2022 107; FF 2021 2696).
 [^23]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^24]: RS 101
-[^25]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^26]: [RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 e 241]
+[^24]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^25]: RS 101
+[^26]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^27]: [RU 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1, 241]
