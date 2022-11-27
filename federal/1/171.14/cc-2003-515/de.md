@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2022-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20220228/de/xml/fedlex-data-admin-ch-eli-cc-2003-515-20220228-de-xml-1.xml"
+version: "2022-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20221128/de/xml/fedlex-data-admin-ch-eli-cc-2003-515-20221128-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement des Ständerates
 
 (GRS)
 
-vom 20. Juni 2003 (Stand am 28. Februar 2022)
+vom 20. Juni 2003 (Stand am 28. November 2022)
 
 Der Ständerat,
 
@@ -156,7 +156,7 @@ Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperi
 
 ###### Art. 11 Subkommissionen
 
-<sup>1</sup> Jede Kommission kann mit Zustimmung des Büros aus ihrer Mitte Subkommissionen einsetzen.
+<sup>1</sup> Jede Kommission kann aus ihrer Mitte Subkommissionen einsetzen.[^5]
 
 <sup>2</sup> Die Kommission erteilt ihrer Subkommission einen Auftrag, der ihre Aufgabe umschreibt und ihr eine Frist für die Berichterstattung an die Kommission setzt.
 
@@ -233,7 +233,7 @@ Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Komm
 
 <sup>3</sup> Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der Rat dies beschliesst.
 
-<sup>4</sup> …[^5]
+<sup>4</sup> …[^6]
 
 ###### Art. 18 Zuweisung
 
@@ -255,7 +255,7 @@ Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Komm
 
 <sup>2</sup> Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
 
-###### Art. 20a[^6]
+###### Art. 20a[^7]
 
 ## 2. Abschnitt: Beratungsgegenstände und ihre Behandlung
 
@@ -269,7 +269,7 @@ Ein Ratsmitglied kann eine parlamentarische Initiative oder einen Vorstoss währ
 
 <sup>1</sup> Das Begehren einer parlamentarischen Initiative, einer Motion oder eines Postulats darf keine Begründung enthalten.
 
-<sup>2</sup> Das Ratsmitglied muss einer parlamentarischen Initiative, einer Motion oder einem Postulat eine Begründung beifügen.[^7]
+<sup>2</sup> Das Ratsmitglied muss einer parlamentarischen Initiative, einer Motion oder einem Postulat eine Begründung beifügen.[^8]
 
 ###### Art. 23 Beantwortung von Vorstössen
 
@@ -287,7 +287,7 @@ Der Adressat eines Vorstosses beantwortet diesen schriftlich auf die nächste or
 
 <sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitgliedern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende Ratsmitglied.
 
-<sup>1bis</sup> …[^8]
+<sup>1bis</sup> …[^9]
 
 <sup>2</sup> Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zustimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
 
@@ -297,9 +297,9 @@ Der Adressat eines Vorstosses beantwortet diesen schriftlich auf die nächste or
 
 <sup>2</sup> Zuständig für die Dringlicherklärung ist das Büro.
 
-<sup>3</sup> Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der gleichen Session beantwortet.[^9]
+<sup>3</sup> Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der gleichen Session beantwortet.[^10]
 
-<sup>4</sup> Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.[^10]
+<sup>4</sup> Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.[^11]
 
 ### b. Erklärungen
 
@@ -317,9 +317,9 @@ Der Adressat eines Vorstosses beantwortet diesen schriftlich auf die nächste or
 
 <sup>2</sup> Der Rat kann auf Antrag eines Mitgliedes eine Diskussion über die Erklärung beschliessen.
 
-### c. Aufhebung der Immunität
+### c.[^12] Aufhebung der Immunität
 
-###### Art. 28a[^11]
+###### Art. 28a
 
 Die Kommission für Rechtsfragen ist zuständig für die Behandlung von Gesuchen um Aufhebung der Immunität eines Ratsmitgliedes oder einer Magistratsperson und von ähnlichen Gesuchen.
 
@@ -347,7 +347,7 @@ In den Fällen nach Artikel 44 Absatz 2 erstellt die Ratssekretärin oder der Ra
 - a. die behandelten Beratungsgegenstände;
 - b. die Anträge;
 - c. das Ergebnis der Abstimmungen und Wahlen;
-- d. die entschuldigten Ratsmitglieder.[^12]
+- d. die entschuldigten Ratsmitglieder.[^13]
 
 <sup>2</sup> Die Präsidentin oder der Präsident genehmigt das Protokoll.
 
@@ -355,7 +355,7 @@ In den Fällen nach Artikel 44 Absatz 2 erstellt die Ratssekretärin oder der Ra
 
 Die Präsidentin oder der Präsident prüft, ob der Rat verhandlungsfähig ist:
 
-- a. vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^13] erforderlich ist;
+- a. vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^14] erforderlich ist;
 - b. auf Antrag eines Ratsmitglieds.
 
 ###### Art. 32 Anwesenheit
@@ -417,7 +417,7 @@ Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben; mit dieser d
 
 <sup>1</sup> Ein Antrag ist der Präsidentin oder dem Präsidenten schriftlich und in der Regel vor der Beratung des betreffenden Beratungsgegenstandes einzureichen.
 
-<sup>1bis</sup> …[^14]
+<sup>1bis</sup> …[^15]
 
 <sup>2</sup> Sie oder er prüft die Anträge bei der Einreichung auf ihre formale Rechtmässigkeit.
 
@@ -451,15 +451,15 @@ Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersic
 
 <sup>1</sup> Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
 
-<sup>2</sup> Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung[^15] erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
+<sup>2</sup> Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung[^16] erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
 
-###### Art. 44[^16] Stimmabgabe
+###### Art. 44[^17] Stimmabgabe
 
 <sup>1</sup> Jedes Ratsmitglied stimmt von seinem Pult aus mit dem elektronischen Abstimmungssystem.
 
 <sup>2</sup> Bei geheimer Beratung oder falls die elektronische Abstimmungsanlage defekt ist, erfolgt die Stimmabgabe durch Handerheben oder unter Namensaufruf.
 
-###### Art. 44a[^17] Erfassung und Veröffentlichung der Abstimmungsdaten
+###### Art. 44a[^18] Erfassung und Veröffentlichung der Abstimmungsdaten
 
 <sup>1</sup> Das elektronische Abstimmungssystem zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung.
 
@@ -467,7 +467,7 @@ Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersic
 
 <sup>3</sup> Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
 
-<sup>4</sup> Das Ergebnis wird in Form einer Namensliste veröffentlicht.[^18]
+<sup>4</sup> Das Ergebnis wird in Form einer Namensliste veröffentlicht.[^19]
 
 <sup>5</sup>
 
@@ -479,15 +479,15 @@ Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 - d. an der Abstimmung nicht teilnimmt; oder
 - e. entschuldigt ist.
 
-<sup>6</sup> Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder Krankheit abgemeldet hat.[^19]
+<sup>6</sup> Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder Krankheit abgemeldet hat.[^20]
 
-<sup>6bis</sup> Als teilweise entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für Teile des Sitzungstages aufgrund eines Auftrages eines parlamentarischen Organes abgemeldet hat.[^20]
+<sup>6bis</sup> Als teilweise entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für Teile des Sitzungstages aufgrund eines Auftrages eines parlamentarischen Organes abgemeldet hat.[^21]
 
-<sup>7</sup> …[^21]
+<sup>7</sup> …[^22]
 
-###### Art. 45 Stimmabgabe durch Handerheben[^22]
+###### Art. 45 Stimmabgabe durch Handerheben[^23]
 
-<sup>1</sup> Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung offensichtlich ist.[^23]
+<sup>1</sup> Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung offensichtlich ist.[^24]
 
 <sup>2</sup>
 
@@ -495,9 +495,9 @@ Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
 
 - a. Gesamtabstimmungen;
 - b. Schlussabstimmungen;
-- c. Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^24] erforderlich ist.
+- c. Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^25] erforderlich ist.
 
-###### Art. 46[^25] Namensaufruf
+###### Art. 46[^26] Namensaufruf
 
 <sup>1</sup> Die Stimmabgabe findet in den Fällen nach Artikel 44 Absatz 2 unter Namensaufruf statt, wenn einem entsprechenden Ordnungsantrag mindestens zehn Ratsmitglieder zustimmen.
 
@@ -548,7 +548,7 @@ Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
 
 ###### Art. 49 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Ständerates vom 24. September 1986[^26] wird aufgehoben.
+Das Geschäftsreglement des Ständerates vom 24. September 1986[^27] wird aufgehoben.
 
 ###### Art. 50 Inkrafttreten
 
@@ -556,27 +556,28 @@ Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember 200
 
 [^1]: SR 171.10
 [^2]: BBl 2003 3508
-[^3]: Aufgehoben durch Ziff. I des Beschlusses vom 20. März 2008, mit Wirkung seit 1. April 2008 (AS 2008 1215; BBl 2008 1861 1863).
-[^4]: Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1215; BBl 2008 1861 1863).
-[^5]: Aufgehoben durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), mit Wirkung seit 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-[^6]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^7]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^8]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^9]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^10]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^11]: Eingefügt durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-[^12]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^13]: SR 101
-[^14]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^15]: SR 101
-[^16]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^17]: Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^18]: Fassung gemäss Ziff. I des Beschlusses vom 17. Dez. 2021 (Namensliste bei allen Abstimmungen), in Kraft seit 28. Febr. 2022 (AS 2022 107; BBl 2021 2696).
-[^19]: Fassung gemäss Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
-[^20]: Eingefügt durch Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
-[^21]: Aufgehoben durch Ziff. I des Beschlusses vom 17. Dez. 2021 (Namensliste bei allen Abstimmungen), mit Wirkung seit 28. Febr. 2022 (AS 2022 107; BBl 2021 2696).
-[^22]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^3]: Aufgehoben durch Ziff. I des Beschlusses vom 20. März 2008, mit Wirkung seit 1. April 2008 (AS 2008 1215; BBl 2008 1861, 1863).
+[^4]: Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1215; BBl 2008 1861, 1863).
+[^5]: Fassung gemäss Ziff. I des Beschlusses vom 30. Sept. 2022 (Einsetzung von Subkommissionen), in Kraft seit 28. Nov. 2022 (AS 2022 677; BBl 2022 301, 433).
+[^6]: Aufgehoben durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), mit Wirkung seit 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345, 7385).
+[^7]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^8]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793, 6829).
+[^9]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^10]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793, 6829).
+[^11]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793, 6829).
+[^12]: Eingefügt durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345, 7385).
+[^13]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^14]: SR 101
+[^15]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^16]: SR 101
+[^17]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^18]: Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^19]: Fassung gemäss Ziff. I des Beschlusses vom 17. Dez. 2021 (Namensliste bei allen Abstimmungen), in Kraft seit 28. Febr. 2022 (AS 2022 107; BBl 2021 2696).
+[^20]: Fassung gemäss Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
+[^21]: Eingefügt durch Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
+[^22]: Aufgehoben durch Ziff. I des Beschlusses vom 17. Dez. 2021 (Namensliste bei allen Abstimmungen), mit Wirkung seit 28. Febr. 2022 (AS 2022 107; BBl 2021 2696).
 [^23]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^24]: SR 101
-[^25]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^26]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1, 241]
+[^24]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^25]: SR 101
+[^26]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^27]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1, 241]

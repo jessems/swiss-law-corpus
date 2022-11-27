@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Standing Orders of the Council of States of 20 June 2003 (SO-CS)"
 short: "SO-CS"
 lang: "en"
-version: "2022-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20220228/en/xml/fedlex-data-admin-ch-eli-cc-2003-515-20220228-en-xml-1.xml"
+version: "2022-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20221128/en/xml/fedlex-data-admin-ch-eli-cc-2003-515-20221128-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Standing Orders of the Council of States
 
 (SO-CS)
 
-of 20 June 2003 (Status as of 28 February 2022)
+of 20 June 2003 (Status as of 28 November 2022)
 
 The Council of States,
 
@@ -44,15 +44,15 @@ The Council acknowledges the notifications by the Cantons concerning the results
 
 # Chapter 2 Organs
 
-## Section 1 Election of the Presiding College and of the Bureau
+## Section 1 Election of the Presiding College and of the Office
 
 ###### Art. 3
 
-<sup>1</sup> The Council shall elect the members of the Presiding College and of the Bureau individually at the beginning of each winter session.
+<sup>1</sup> The Council shall elect the members of the Presiding College and of the Office individually at the beginning of each winter session.
 
 <sup>2</sup> Immediate re-election to the same office is not possible, apart from to the office in accordance with Article 5 paragraph 1 letter d.
 
-<sup>3</sup> If the office of a member of the Bureau becomes vacant during the term of office, the Council shall elect a substitute member for the remaining period; if the post of President becomes vacant, the Council shall hold a substitute election if the President leaves office before the start of the summer session.
+<sup>3</sup> If the office of a member of the Office becomes vacant during the term of office, the Council shall elect a substitute member for the remaining period; if the post of President becomes vacant, the Council shall hold a substitute election if the President leaves office before the start of the summer session.
 
 ## Section 2 President and Presiding College
 
@@ -63,11 +63,11 @@ The Council acknowledges the notifications by the Cantons concerning the results
 The President shall fulfil the tasks conferred on him or her by law and:
 
 - a. chair the Council meetings;
-- b. establish the agenda, subject to Council decisions to the contrary, taking into consideration the programme of the parliamentary session established by the Bureau;
-- c. chair the Presiding College and the Council Bureau;
+- b. establish the agenda, subject to Council decisions to the contrary, taking into consideration the programme of the parliamentary session established by the Office;
+- c. chair the Presiding College and the Council Office;
 - d. represent the Council in its external dealings.
 
-<sup>2</sup> If the President is unable to chair the meeting, or wishes by way of exception to participate in a debate, he or she shall be replaced provisionally by the First Vice-President, or if need be by the Second Vice-President.
+<sup>2</sup> If the President is unable to chair the meeting, or wishes by way of exception to participate in a debate, he or she shall be replaced provisionally by the First Vice-President, or if need be, by the Second Vice-President.
 
 <sup>3</sup>
 
@@ -85,26 +85,26 @@ The Vice-Presidents:
 
 <sup>5</sup> Decisions of the Presiding College require the approval of at least two of its members.
 
-## Section 3 The Bureau
+## Section 3 The Office
 
 ###### Art. 5 Composition and procedure
 
 <sup>1</sup>
 
-The Bureau comprises:
+The Office comprises:
 
 - a. the three members of the Presiding College;
 - b. a Teller;
 - c. a Deputy Teller;
-- d. a further member from each group of the Federal Assembly with at least five members in the Council of States which is not represented among the members of the Bureau under letters a–c.
+- d. a further member from each group of the Federal Assembly with at least five members in the Council of States which is not represented among the members of the Office under letters a–c.
 
-<sup>2</sup> The Bureau is subject to the procedural rules of the committees.
+<sup>2</sup> The Office is subject to the procedural rules of the committees.
 
 ###### Art. 6 Tasks
 
 <sup>1</sup>
 
-The Bureau:
+The Office:
 
 - a. plans the activities of the Council and establishes the session programme, subject to decisions by the Council to modify the list of items of business, or to add or withdraw such items;
 - b. sets the remit of the standing committees and institutes special committees;
@@ -117,7 +117,7 @@ The Bureau:
 - i. examines whether incompatibilities exist under Article 14 letters b–f ParlA, and, if necessary, requests the Council to confirm the existence of any incompatibility;
 - j. handles all other issues of organisation and procedure in the Council.
 
-<sup>2</sup> The Bureau shall consult the presidents of the committees before taking decisions on matters concerning paragraph 1 letters b, c, and f.
+<sup>2</sup> The Office shall consult the presidents of the committees before taking decisions on matters concerning paragraph 1 letters b, c, and f.
 
 <sup>3</sup> Council members have three days in which to contest an election under paragraph 1 letter g and propose the nomination of another member of the Council; the decision rests with the Council.
 
@@ -146,7 +146,7 @@ The following standing committees exist:
 
 ###### Art. 8 Special committees
 
-In exceptional cases, the Bureau may institute special committees. Prior to doing so, it shall consult the presidents of the standing committees whose area of competence may be affected.
+In exceptional cases, the Office may institute special committees. Prior to doing so, it shall consult the presidents of the standing committees whose area of competence may be affected.
 
 ###### Art. 9 Delegations
 
@@ -158,7 +158,7 @@ The Legislature Planning Committee is constituted in the first session of the le
 
 ###### Art. 11 Sub-committees
 
-<sup>1</sup> Every committee may, with the approval of the Bureau, establish its own sub-committees.
+<sup>1</sup> Every committee may establish its own sub-committees from its members.[^5]
 
 <sup>2</sup> The committee shall issue the sub-committee with an assignment that specifies its task and sets a deadline for the submission of its reports.
 
@@ -191,7 +191,7 @@ The President of the committee:
 
 <sup>1</sup> A committee member may be substituted for a single meeting or individual meeting days.
 
-<sup>2</sup> If a committee member leaves the Council, the parliamentary group shall nominate a replacement, as long as the Bureau has not assigned another member to the position.
+<sup>2</sup> If a committee member leaves the Council, the parliamentary group shall nominate a replacement, as long as the Office has not assigned another member to the position.
 
 <sup>3</sup> The committee secretariat shall be notified of the replacement member under paragraphs 1 and 2 without delay.
 
@@ -235,13 +235,13 @@ Items of business under Article 71 ParlA is subject to preliminary examination b
 
 <sup>3</sup> A procedural request may be subjected to preliminary examination if the responsible committee or the Council so decides.
 
-<sup>4</sup> ...[^5]
+<sup>4</sup> ...[^6]
 
 ###### Art. 18 Allocation
 
 <sup>1</sup> New items of business are generally allocated to a committee for preliminary examination as soon as possible.
 
-<sup>2</sup> A Federal Council report may be allocated directly to the responsible committee. The committee may request the Bureau to include the report in the session programme.
+<sup>2</sup> A Federal Council report may be allocated directly to the responsible committee. The committee may request the Office to include the report in the session programme.
 
 ###### Art. 19 Examination of formal legality
 
@@ -249,15 +249,15 @@ Items of business under Article 71 ParlA is subject to preliminary examination b
 
 <sup>2</sup> The evaluation of formal legality according to Article 71 ParlA is only conducted by the President on request. If the item of business is pending in the Federal Assembly, the President of the National Council shall be consulted.
 
-<sup>3</sup> If an item of items of business is declared inadmissible by the President, the author may appeal to the Bureau. The decision of the Bureau is final.
+<sup>3</sup> If an item of items of business is declared inadmissible by the President, the author may appeal to the Office. The decision of the Office is final.
 
 ###### Art. 20 Communication to the Council of the results of the preliminary examination
 
 <sup>1</sup> Legislative bills produced by a committee or proposals submitted by the committee responsible for the preliminary examination of a legislative bill put forward by the Federal Council must be sent to members of the Council at least fourteen days before they are due to come before the Council; this rule does not apply to legislative bills examined by both chambers in the same session (Art. 85 ParlA).
 
-<sup>2</sup> If the documents are not submitted in time, the Bureau shall consider removing the item of business from the session programme.
+<sup>2</sup> If the documents are not submitted in time, the Office shall consider removing the item of business from the session programme.
 
-###### Art. 20a[^6]
+###### Art. 20a[^7]
 
 ## Section 2 Business and Procedure
 
@@ -271,11 +271,11 @@ A member of the Council may submit a parliamentary initiative or a procedural re
 
 <sup>1</sup> The wording of a parliamentary initiative and of a procedural request must not contain a statement of reasons.
 
-<sup>2</sup> The Council member must add a statement of reasons to a parliamentary initiative. motion or a postulate.[^7]
+<sup>2</sup> The Council member must add a statement of reasons to a parliamentary initiative. motion or a postulate.[^8]
 
 ###### Art. 23 Answering of procedural requests
 
-The addressee of a procedural request shall respond to the request in writing by the next ordinary session following submission of the request. If the addressee of a procedural request is unable to respond to the request within the specified period, he or she shall inform the Bureau and the author stating a reason for the delay.
+The addressee of a procedural request shall respond to the request in writing by the next ordinary session following submission of the request. If the addressee of a procedural request is unable to respond to the request within the specified period, he or she shall inform the Office and the author stating a reason for the delay.
 
 ###### Art. 24 Procedure in the Council
 
@@ -289,7 +289,7 @@ The addressee of a procedural request shall respond to the request in writing by
 
 <sup>1</sup> A parliamentary initiative or procedural request may be signed by more than one council member. The member signing first is considered the author.
 
-<sup>1bis</sup> ...[^8]
+<sup>1bis</sup> ...[^9]
 
 <sup>2</sup> The author may withdraw the initiative or request without approval of the co-signatories.
 
@@ -297,11 +297,11 @@ The addressee of a procedural request shall respond to the request in writing by
 
 <sup>1</sup> An interpellation or a question may be declared urgent.
 
-<sup>2</sup> The Bureau is responsible for the declaration of urgency.
+<sup>2</sup> The Office is responsible for the declaration of urgency.
 
-<sup>3</sup> An urgent question must be submitted at the latest one week before the close of the session, and in one-week sessions on the first day. It shall be answered by the Federal Council in writing within three weeks.[^9]
+<sup>3</sup> An urgent question must be submitted at the latest one week before the close of the session, and in one-week sessions on the first day. It shall be answered by the Federal Council in writing within three weeks.[^10]
 
-<sup>4</sup> The Bureau may with the consent of its author convert an urgent interpellation into an urgent question.[^10]
+<sup>4</sup> The Office may with the consent of its author convert an urgent interpellation into an urgent question.[^11]
 
 ### b. Statements
 
@@ -319,9 +319,9 @@ The addressee of a procedural request shall respond to the request in writing by
 
 <sup>2</sup> At the request of a member, the Council may decide to hold a discussion on the statement.
 
-### c. Lifting Immunity
+### c.[^12] Lifting Immunity
 
-###### Art. 28a[^11]
+###### Art. 28a
 
 The Legal Affairs Committee is responsible for dealing with requests to lift the immunity of a Council member, a member of the Federal Council, the Federal Chancellor or federal judges, or similar requests.
 
@@ -349,7 +349,7 @@ In the cases under Article 44 paragraph 2, the Clerk to the Council shall take t
 - a. the matters that have been discussed;
 - b. the proposals made;
 - c. the result of the votes and elections;
-- d. the members of the Council who have been excused.[^12]
+- d. the members of the Council who have been excused.[^13]
 
 <sup>2</sup> The President shall approve the minutes.
 
@@ -357,7 +357,7 @@ In the cases under Article 44 paragraph 2, the Clerk to the Council shall take t
 
 The President shall verify whether the Council is quorate:
 
-- a. before elections, votes on entire bills and final votes as well as votes on provisions that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^13] in order to be accepted;
+- a. before elections, votes on entire bills and final votes as well as votes on provisions that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^14] in order to be accepted;
 - b. at the request of a member of the Council.
 
 ###### Art. 32 Attendance
@@ -419,7 +419,7 @@ Any member of the Council may make a brief personal statement; this may be used 
 
 <sup>1</sup> A proposed amendment must be submitted to the President in writing and normally before the debate on the item of business concerned.
 
-<sup>1bis</sup> ...[^14]
+<sup>1bis</sup> ...[^15]
 
 <sup>2</sup> He or she shall examine the proposed amendments on their filing to confirm that they fulfil the formal requirements.
 
@@ -453,15 +453,15 @@ Before the vote, the President shall provide a brief summary of the proposed ame
 
 <sup>1</sup> No member of the Council is obliged to vote.
 
-<sup>2</sup> Prior to votes on entire bills and final votes on legislative bills, as well as votes in which the approval of a majority of members of the Council is required under Article 159 paragraph 3 of the Federal Constitution[^15], each member of the Council shall be entitled to state briefly the reasons for his or her vote or abstention.
+<sup>2</sup> Prior to votes on entire bills and final votes on legislative bills, as well as votes in which the approval of a majority of members of the Council is required under Article 159 paragraph 3 of the Federal Constitution[^16], each member of the Council shall be entitled to state briefly the reasons for his or her vote or abstention.
 
-###### Art. 44[^16] Voting
+###### Art. 44[^17] Voting
 
 <sup>1</sup> Each member of the Council votes from his or her desk using the electronic voting system.
 
 <sup>2</sup> If sittings are held in camera or if the electronic voting equipment is defective, voting is by show of hands or roll call.
 
-###### Art. 44a[^17] Recordings and publishing voting data
+###### Art. 44a[^18] Recordings and publishing voting data
 
 <sup>1</sup> The electronic voting system counts and records the votes cast in every vote.
 
@@ -469,7 +469,7 @@ Before the vote, the President shall provide a brief summary of the proposed ame
 
 <sup>3</sup> The President announces the result.
 
-<sup>4</sup> The result is published in the form of a list of names.[^18]
+<sup>4</sup> The result is published in the form of a list of names.[^19]
 
 <sup>5</sup>
 
@@ -481,15 +481,15 @@ On the list of names, for each member it is indicated whether he or she:
 - d. does not participate in the vote; or
 - e. is excused.
 
-<sup>6</sup> A person is regarded as excused if he or she gives notice of being unable to attend an entire day's sitting at the latest by the start of the sitting due to an assignment from a permanent delegation in accordance with Article 60 ParlA or due to close family bereavement, maternity, accident or illness.[^19]
+<sup>6</sup> A person is regarded as excused if he or she gives notice of being unable to attend an entire day's sitting at the latest by the start of the sitting due to an assignment from a permanent delegation in accordance with Article 60 ParlA or due to close family bereavement, maternity, accident or illness.[^20]
 
-<sup>6bis</sup> A person is regarded as partially excused if he or she gives notice of being unable to attend part of a day's sitting at the latest by the start of the sitting due to an assignment from a parliamentary body.[^20]
+<sup>6bis</sup> A person is regarded as partially excused if he or she gives notice of being unable to attend part of a day's sitting at the latest by the start of the sitting due to an assignment from a parliamentary body.[^21]
 
-<sup>7</sup> …[^21]
+<sup>7</sup> …[^22]
 
-###### Art. 45 Voting by a show of hands[^22]
+###### Art. 45 Voting by a show of hands[^23]
 
-<sup>1</sup> When voting by a show of hands in accordance with Article 44 paragraph 2, the votes need not be counted if the result of the vote is obvious.[^23]
+<sup>1</sup> When voting by a show of hands in accordance with Article 44 paragraph 2, the votes need not be counted if the result of the vote is obvious.[^24]
 
 <sup>2</sup>
 
@@ -497,9 +497,9 @@ The number of votes cast and the number of abstentions must be counted in every 
 
 - a. votes on entire bills;
 - b. final votes;
-- c. votes that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^24] in order to be accepted.
+- c. votes that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^25] in order to be accepted.
 
-###### Art. 46[^25] Roll call voting
+###### Art. 46[^26] Roll call voting
 
 <sup>1</sup> Voting takes place in the cases under Article 44 paragraph 2 by calling the roll if this is requested by at least 10 members of the Council.
 
@@ -550,7 +550,7 @@ The following persons are allowed access to the Chamber and its anterooms (the L
 
 ###### Art. 49 Repeal of current legislation
 
-The Standing Orders of the Council of States of 24 September 1986[^26] are repealed.
+The Standing Orders of the Council of States of 24 September 1986[^27] are repealed.
 
 ###### Art. 50 Commencement
 
@@ -560,25 +560,26 @@ These Standing Orders come into force together with the Parliament Act on 1 Dece
 [^2]: BBl 2003 3508
 [^3]: Repealed by No I of the Decree of 20 March 2008, with effect from 1 April 2008 (AS 2008 1215; BBl 2008 1861 1863).
 [^4]: Amended by No I of the Decree of 20 March 2008, in force since 1 April 2008 (AS 2008 1215; BBl 2008 1861 1863).
-[^5]: Repealed by No I of the Decree of 17 June 2011 (Council body responsible for application to lift immunity), with effect from 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-[^6]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^7]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^8]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^9]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^5]: Amended by No I of the Decree of 30 Sept. 2022 (Appointing Subcommittees), in force since 28 Nov. 2022 (AS 2022 677; BBl 2022 301, 433).
+[^6]: Repealed by No I of the Decree of 17 June 2011 (Council body responsible for application to lift immunity), with effect from 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+[^7]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^8]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^9]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
 [^10]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^11]: Inserted by No I of the Decree of 17 June 2011 (Council body responsible for application to lift immunity), in force since 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-[^12]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^13]: SR 101
-[^14]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^15]: SR 101
-[^16]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^17]: Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^18]: Amended by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), in force since 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
-[^19]: Amended by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
-[^20]: Inserted by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
-[^21]: Repealed by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), with effect from 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
-[^22]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^11]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^12]: Inserted by No I of the Decree of 17 June 2011 (Council body responsible for application to lift immunity), in force since 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+[^13]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^14]: SR 101
+[^15]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^16]: SR 101
+[^17]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^18]: Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^19]: Amended by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), in force since 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
+[^20]: Amended by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
+[^21]: Inserted by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
+[^22]: Repealed by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), with effect from 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
 [^23]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^24]: SR 101
-[^25]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^26]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1 and 241]
+[^24]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^25]: SR 101
+[^26]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^27]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1 and 241].
