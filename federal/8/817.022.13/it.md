@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale (ORDOA)"
 short: "ORDOA"
 lang: "it"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2017-154-20220315-it-xml-1.xml"
+version: "2022-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20221128/it/xml/fedlex-data-admin-ch-eli-cc-2017-154-20221128-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza del DFI<br>concernente i limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale
 
-(ORDOA)**[^1]**
+(ORDOA)[^1]
 
-del 16 dicembre 2016 (Stato 15 marzo 2022)
+del 16 dicembre 2016 (Stato 28 novembre 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1946,12 +1946,12 @@ Campo di applicazione
 
 ## 5 Elenco dei valori di riferimento per interventi
 
-| Sostanze farmacologicamente attive | Matrice | Valore di riferimento per interventi |
+| Sostanze farmacologicamente attive | Valore di riferimento per interventi | Altre disposizioni |
 |---|---|---|
-| Cloramfenicolo | carne uova latte urina carne di prodotti d’acquacoltura miele | 0,3 μg/kg |
-| Medrossiprogesterone acetato | grasso di rognone di maiale | 1 μg/kg |
-| Metaboliti di nitrofurani:– furazolidone– furaltadone– nitrofurantoina– nitrofurazone | carne di pollame carne di prodotti d’acquacoltura | 1 μg/kg per i singoli metaboliti di nitrofurani |
-| Somma di verde malachite e di verde leucomalachite | carne di prodotti d’acquacoltura | 2 μg/kg |
+| Cloramfenicolo | 0.15 µg/kg |  |
+| Verde malachite | 0.5 µg/kg | 0.5 µg/kg per la somma di verde malachite e di verde leucomalachite |
+| Nitrofurani e loro metaboliti | 0.5 µg/kg* | 0.5 µg/kg per ognuno dei metaboliti di furazolidone (AOZo 3-ammino-2- ossazolidinone), furaltadone (AMOZ o 3-ammino-<br>5-metilmorfolino-2-ossazolidinone),nitrofurantoina (AHD o <br>1-amminohidantoina), nitrofurazone (SEM o semicarbazide) e nifursol (DNSH oidrazite dell’acido 3,5-dinitrosalicilico) |
+| * A causa della presenza naturale di SEM nei gamberi di fiume a livelli superiori all’RPA, solo i livelli di AOZ, AMOZ, AHD e DNSH superiori all’RPA indicano chiaramente un impiego illegale di nitrofurani e dei loro metaboliti. L’RPA di 0,5 µg/kg per il SEM nei gamberi di fiume si applica solo se è stato accertato l’impiego illegale di nitrofurazone per i gamberi di fiume. |  |  |
 
 [^1]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1245).
 [^2]: RS 817.02

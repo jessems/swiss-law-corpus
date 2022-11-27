@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de substances pharmacologiquement actives et d'additifs pour l'alimentation animale dans les denrées alimentaires d'origine animale (ORésDAlan)"
 short: "ORésDAlan"
 lang: "fr"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2017-154-20220315-fr-xml-1.xml"
+version: "2022-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20221128/fr/xml/fedlex-data-admin-ch-eli-cc-2017-154-20221128-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les limites maximales applicables aux résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale
 
-(ORésDAlan)**[^1]**
+(ORésDAlan)[^1]
 
-du 16 décembre 2016 (Etat le 15 mars 2022)
+du 16 décembre 2016 (Etat le 28 novembre 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1945,12 +1945,12 @@ Champ d’application
 
 ## 5 Liste des valeurs de référence
 
-| Substances pharmacologiquement actives | Matrice | Valeur de référence |
+| Substances pharmacologiquement actives | Valeur de référence | Autres dispositions |
 |---|---|---|
-| Chloramphénicol | Viande Œufs Lait Urine Chair des produits de l’aquaculture Miel | 0,3 μg/kg |
-| Médroxyprogestéroneacétate | Graisse de rognons de porcs | 1 μg/kg |
-| Métabolites des nitrofuranes:– Furazolidone– Furaltadone– Nitrofurantoine– Nitrofural | Viande de volaille Chair des produits de l’aquaculture | 1 μg/kg pour les différents métabolites du nitrofurane |
-| Somme du vert malachite et du vert leucomalachite | Chair des produits de l’aquaculture | 2 g/kg |
+| Chloramphénicol | 0,15 µg/kg |  |
+| Vert de malachite | 0,5 µg/kg | 0,5 µg/kg pour la somme du vert de malachite et du vert de leucomalachite |
+| Nitrofuranes et leurs métabolites | 0,5 µg/kg* | 0,5 µg/kg pour chacun des métabolites de la furazolidone (AOZ ou <br>3-amino-2-oxazolidinone), de la furaltadone (AMOZ ou 3-amino-5-méthylmorpholino2-oxazolidinone), de la nitrofurantoïne (AHD ou 1-aminohydantoïne), de la nitrofurazone (SEM ou semicarbazide) et du nifursol (DNSH ou hydrazide de l’acide 3,5-dinitrosalicylique) |
+| * Compte tenu de la présence naturelle de SEM dans les écrevisses à des niveaux supérieurs à la VR, seuls les niveaux d’AOZ, d’AMOZ, d’AHD et de DNSH supérieurs à la VR constituent un indicateur clair de l’utilisation illégale de nitrofuranes et de leurs métabolites. La VR de 0,5 µg/kg pour le SEM dans les écrevisses n’est appliquée que lorsque l’utilisation illégale de nitrofurazone en ce qui concerne ces animaux a été établie. |  |  |
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1245).
 [^2]: RS 817.02

@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft (VRLtH)"
 short: "VRLtH"
 lang: "de"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2017-154-20220315-de-xml-1.xml"
+version: "2022-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20221128/de/xml/fedlex-data-admin-ch-eli-cc-2017-154-20221128-de-xml-2.xml"
 format: "akn"
 ---
 
 817.022.13
 
-Verordnung des EDI<br>über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft**[^1]**
+Verordnung des EDI<br>über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft[^1]
 
 (VRLtH)
 
-vom 16. Dezember 2016 (Stand am 15. März 2022)
+vom 16. Dezember 2016 (Stand am 28. November 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1945,12 +1945,12 @@ Anwendungszweck:
 
 ## 5 Liste der Referenzwerte für Massnahmen
 
-| Pharmakologsich wirksame Stoffe | Matrix | Referenzwert für Massnahmen |
+| Pharmakologisch wirksame Stoffe | Referenzwert für Massnahmen | Sonstige Bestimmungen |
 |---|---|---|
-| Chloramphenicol | Fleisch Eier Milch Urin Fleisch von Erzeugnissen der Aquakultur Honig | 0,3 μg/kg |
-| Medroxy-Progesteron-Acetat | Schweinenierenfett | 1 μg/kg |
-| Nitrofuranmetaboliten:– Furazolidon– Furaltadon– Nitrofurantoin– Nitrofural | Geflügelfleisch Fleisch von Erzeugnissen der Aquakultur | 1 μg/kg für die einzelnen Nitrofuranmetaboliten |
-| Summe von Malachit- und Leukomalachitgrün | Fleisch von Erzeugnissen der Aquakultur | 2 μg/kg |
+| Chloramphenicol | 0.15 µg/kg |  |
+| Malachitgrün | 0.5 µg/kg | 0.5 µg/kg für die Summe von Malachitgrün und Leukomalachitgrün |
+| Nitrofurane und deren <br>Metaboliten | 0.5 µg/kg* | 0.5 µg/kg für jeden der Metaboliten von Furazolidon (AOZ<br>oder 3-Amino-2-oxazolidinon), Furaltadon (AMOZ oder 3‑Amino-5-methylmorpholino-2-oxazolidinon), Nitrofurantoin (AHD oder 1‑Aminohydantoin), Nitrofurazon (SEM oder Semicarbazid) und Nifursol (DNSH oder <br>3.5-Dinitrosalicylsäurehydrazid) |
+| * Da bei Flusskrebsen der natürlich vorkommende Gehalt an SEM den RWM überschreitet, sind nur Gehalte an AOZ, AMOZ, AHD und DNSH, die über dem RWM liegen, ein eindeutiger Hinweis auf die illegale Verwendung von Nitrofuranen und deren Metaboliten. Der RWM von 0.5 µg/kg für SEM bei Flusskrebsen findet nur Anwendung, wenn die illegale Verwendung von Nitrofurazon bei Flusskrebsen nachgewiesen wurde. |  |  |
 
 [^1]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1245).
 [^2]: SR 817.02
