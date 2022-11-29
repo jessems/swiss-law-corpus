@@ -4,8 +4,8 @@ sr: "0.672.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725"
 title: "Convenzione del 19 gennaio 1971 tra la Confederazione Svizzera e il Giappone intesa a evitare la doppia imposizione nel campo delle imposte sul reddito (con Scambio di note e Scambi di lettere)"
 lang: "it"
-version: "2012-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725/20120907/it/xml/fedlex-data-admin-ch-eli-cc-1971-1720_1725_1725-20120907-it-xml-1.xml"
+version: "2022-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725/20221130/it/xml/fedlex-data-admin-ch-eli-cc-1971-1720_1725_1725-20221130-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,19 @@ format: "akn"
 
 RU **1971**1725; FF **1971**I 455
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>tra la Confederazione Svizzera <br>e il Giappone intesa ad evitare la doppia imposizione <br>nel campo delle imposte sul reddito
 
-Conchiusa il 19 gennaio 1971 <br>Approvata dall’Assemblea federale il 20 settembre 1971[^2] <br>Istrumeni di ratificazione scambiati il 26 novembre 1971 <br>Entrata in vigore il 26 dicembre 1971
+Conchiusa il 19 gennaio 1971 <br>Approvata dall’Assemblea federale il 20 settembre 1971[^1] <br>Istrumeni di ratificazione scambiati il 26 novembre 1971 <br>Entrata in vigore il 26 dicembre 1971
 
-(Stato 7 settembre 2012)
+(Stato 30 novembre 2022)
 
 Il Consiglio federale svizzero <br>e <br>il Governo del Giappone,
 
-animati dal desiderio di conchiudere una convenzione intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito,
+desiderosi di sviluppare ulteriormente le loro relazioni economiche e di migliorare la cooperazione in materia fiscale,
+
+nell’intento di concludere una Convenzione per eliminare la doppia imposizione in materia di imposte sul reddito, senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti di Stati terzi),[^2]
 
 hanno convenuto quanto segue:
 
@@ -37,7 +39,14 @@ La presente convenzione si applica alle persone che sono residenti di uno Stato 
 
 Le imposte a cui si applica la presente convenzione sono:
 
-- a. per quanto riguarda il Giappone: l’imposta sul reddito, l’imposta sulle società e le imposte locali su gli abitanti. (in seguito: imposta giapponese);
+- a)[^3]
+  per quanto riguarda il Giappone:
+  - (i) l’imposta sul reddito,
+  - (ii) l’imposta sulle società,
+  - (iii) l’imposta speciale sul reddito per le ricostruzioni
+  - (iv) l’imposta locale sulle società
+  - (v) l’imposta locale sugli abitanti
+  - [tab] (in seguito: imposta giapponese);
 - b. per quanto riguarda la Svizzera: le imposte federali, cantonali e comunali sul reddito (reddito complessivo, reddito del lavoro, reddito della sostanza, utili industriali e commerciali, guadagni di capitale e altri redditi) (in seguito: imposta svizzera).
 
 <sup>2.</sup> La presente convenzione si applicherà anche a tutte le altre imposte di natura analoga a quella delle imposte menzionate al paragrafo 1, che, dopo la firma della presente convenzione, verranno istituite da uno Stato contraente, da una delle sue suddivisioni politiche o da uno dei suoi enti locali. Le autorità competenti degli Stati contraenti si comunicheranno, entro un termine appropriato, le modificazioni apportate alle legislazioni fiscali rispettive.
@@ -52,23 +61,23 @@ Le imposte a cui si applica la presente convenzione sono:
 
 Ai fini della presente convenzione, a meno che il contesto non richieda una interpretazione diversa:
 
-- a.[^3] il termine «Giappone», in senso geografico, designa tutto il territorio del Giappone incluse le acque territoriali in cui si applica la legislazione fiscale giapponese, e i territori situati fuori dalle sue acque territoriali inclusi il fondo e il sottosuolo marini su cui, in accordo con il diritto internazionale, può esercitare i suoi diritti sovrani e in cui si applica la legislazione fiscale giapponese;
+- a.[^4] il termine «Giappone», in senso geografico, designa tutto il territorio del Giappone incluse le acque territoriali in cui si applica la legislazione fiscale giapponese, e i territori situati fuori dalle sue acque territoriali inclusi il fondo e il sottosuolo marini su cui, in accordo con il diritto internazionale, può esercitare i suoi diritti sovrani e in cui si applica la legislazione fiscale giapponese;
 - b. il termine «Svizzera» designa la Confederazione Svizzera;
 - c. le espressioni «uno Stato contraente» e «l’altro Stato contraente» designano il Giappone o la Svizzera, come il contesto richiede;
 - d. il termine «imposta» designa l’imposta giapponese o l’imposta svizzera, come il contesto richiede;
 - e. il termine «persona» comprende le persone fisiche, le società e ogni altra unione di persone;
 - f. il termine «società» designa le persone giuridiche o gli enti che, ai fini fiscali, sono considerati persone giuridiche;
 - g. le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stato contraente» designano rispettivamente un’impresa esercitata da un residente di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
-- h.[^4] l’espressione «traffico internazionale» designa qualsiasi trasporto effettuato per mezzo di una nave o di un aeromobile esercitato da un’impresa di uno Stato contraente, ad eccezione del caso in cui la nave o l’aeromobile sia esercitato esclusivamente tra località situate nell’altro Stato contraente;
-- i.[^5]
+- h.[^5] l’espressione «traffico internazionale» designa qualsiasi trasporto effettuato per mezzo di una nave o di un aeromobile, ad eccezione dei casi in cui la nave o l’aeromobile sia impiegato esclusivamente tra località situate in uno Stato contraente e l’impresa che impiega la nave o l’aeromobile non sia un’impresa di questo Stato contraente;
+- i.[^6]
   il termine «nazionale» designa:
   - (i) in Giappone: ogni persona fisica che ha la cittadinanza giapponese e ogni persona giuridica costituita od organizzata in conformità della legislazione vigente in Giappone, nonché tutte le unioni senza personalità giuridica che ai fini dell’imposizione giapponese vengono trattate come le persone giuridiche costituite od organizzate in conformità della legislazione vigente in Giappone, e
   - (ii) in Svizzera: tutti i cittadini svizzeri, tutte le persone giuridiche, nonché tutte le altre unioni ed associazioni di persone costituite in conformità della legislazione vigente in Svizzera;
-- j.[^6]
+- j.[^7]
   l’espressione «autorità competente» designa:
   - (i) in Giappone: il ministro delle finanze o il suo rappresentante autorizzato, e
-  - (ii) in Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato; e
-- k.[^7]
+  - (ii)[^8] in Svizzera, il capo del Dipartimento federale delle finanze o il suo rappresentante autorizzato; e
+- k.[^9]
   l’espressione «cassa pensioni o istituzione di previdenza» designa una persona:
   - (i) costituita in conformità della legislazione di uno Stato contraente,
   - (ii) principalmente impiegata nell’amministrazione o nel versamento di rendite, pensioni o altre rimunerazioni analoghe oppure nel conseguimento di redditi per altre casse pensioni o istituzioni di previdenza, ed
@@ -78,7 +87,9 @@ Ai fini della presente convenzione, a meno che il contesto non richieda una inte
 
 ###### Art. 4
 
-1.[^8] Ai fini della presente Convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di tale Stato, è assoggettata ad imposta nello stesso Stato, a motivo del suo domicilio, della sua residenza, della sua sede principale, della sede della sua direzione o di ogni altro criterio di natura analoga, e include anche:
+<sup>1.</sup>
+
+Ai fini della presente Convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di tale Stato, è assoggettata ad imposta nello stesso Stato, a motivo del suo domicilio, della sua residenza, della sua sede principale, della sede della sua direzione o di ogni altro criterio di natura analoga, e include anche:[^10]
 
 - a. questo Stato contraente, una sua suddivisione politica o a un suo ente locale;
 - b. casse pensioni o un’istituzioni di previdenza costituite secondo la legislazione di questo Stato contraente; e
@@ -86,7 +97,9 @@ Ai fini della presente convenzione, a meno che il contesto non richieda una inte
 
 Tuttavia, questa espressione non comprende le persone che sono imponibili in questo Stato soltanto per il reddito che esse ricavano da fonti situate in detto Stato.
 
-2.[^9] Quando, in base alle disposizioni del paragrafo 1, una persona fisica è considerata residente di entrambi gli Stati contraenti, la sua situazione è determinata nel seguente modo:
+<sup>2.</sup>
+
+Quando, in base alle disposizioni del paragrafo 1, una persona fisica è considerata residente di entrambi gli Stati contraenti, la sua situazione è determinata nel seguente modo:[^11]
 
 - a. detta persona è considerata residente dello Stato contraente nel quale ha un’abitazione permanente; se essa dispone di un’abitazione permanente in ciascuno degli Stati contraenti, è considerata residente soltanto dello Stato contraente nel quale le sue relazioni personali ed economiche sono più strette (centro degli interessi vitali);
 - b. se non si può determinare lo Stato contraente nel quale detta persona ha il centro dei suoi interessi vitali, o se la medesima non ha un’abitazione permanente in alcuno degli Stati contraenti, essa è considerata residente soltanto dello Stato contraente in cui soggiorna abitualmente;
@@ -95,9 +108,11 @@ Tuttavia, questa espressione non comprende le persone che sono imponibili in que
 
 <sup>3.</sup> Quando, in base alle disposizioni del paragrafo 1, una persona diversa da una persona fisica è considerata residente di entrambi gli Stati contraenti, si reputa che essa è residente dello Stato contraente in cui si trova la sua sede principale.
 
-4.[^10] Se uno Stato contraente accorda in base alla presente Convenzione uno sgravio o un’esenzione dell’imposta per i redditi di un residente in un altro Stato contraente e, secondo la legislazione di questo altro Stato, questo reddito è imponibile solo per la parte trasferita o riscossa in questo altro Stato contraente e non per il suo importo complessivo, l’esenzione o la riduzione della aliquota da concedere si applica solo alla parte del reddito che è trasferita o riscossa nell’altro Stato.
+<sup>4.</sup> Se uno Stato contraente accorda in base alla presente Convenzione uno sgravio o un’esenzione dell’imposta per i redditi di un residente in un altro Stato contraente e, secondo la legislazione di questo altro Stato, questo reddito è imponibile solo per la parte trasferita o riscossa in questo altro Stato contraente e non per il suo importo complessivo, l’esenzione o la riduzione della aliquota da concedere si applica solo alla parte del reddito che è trasferita o riscossa nell’altro Stato.[^12]
 
-5.[^11] Ai fini dell’applicazione della presente Convenzione:
+<sup>5.</sup>
+
+Ai fini dell’applicazione della presente Convenzione:[^13]
 
 - a.
   i redditi:
@@ -129,9 +144,11 @@ L’espressione «stabile organizzazione» comprende in particolare:
 - d. un’officina;
 - e. un laboratorio;
 - f. una miniera, una cava od ogni altro luogo di estrazione di risorse naturali;
-- g. un cantiere di costruzione o di montaggio la cui durata superi dodici mesi.
+- g.[^14] ...
 
-<sup>3.</sup>
+<sup>3.</sup> Un cantiere di costruzione o di montaggio costituisce una stabile organizzazione unicamente se la sua durata supera dodici mesi.[^15]
+
+<sup>4.</sup>
 
 Non si considera che vi sia una stabile organizzazione se:
 
@@ -140,17 +157,17 @@ Non si considera che vi sia una stabile organizzazione se:
 - c. le merci appartenenti all’impresa sono immagazzinate ai soli fini della trasformazione da parte di un’altra impresa;
 - d. un’installazione fissa di affari serve ai soli fini di acquistare merci o di raccogliere informazioni per l’impresa;
 - e. un’installazione fissa di affari serve, per l’impresa, ai soli fini di pubblicità, di fornire informazioni, di ricerche scientifiche o di attività analoghe che abbiano carattere preparatorio o ausiliare;
-- f.[^12] una sede fissa di affari è utilizzata ai soli fini dell’esercizio cumulativo di attività menzionate alle lettere a– e, a condizione che l’insieme delle attività della sede fissa di affari risultante da questo cumulo mantenga un carattere preparatorio o ausiliario.
+- f.[^16] una sede fissa di affari è utilizzata ai soli fini dell’esercizio cumulativo di attività menzionate alle lettere a– e, a condizione che l’insieme delle attività della sede fissa di affari risultante da questo cumulo mantenga un carattere preparatorio o ausiliario.[^17]
 
-4.[^13] Nonostante le disposizioni dei paragrafi 1 e 2, se una persona – diversa da un agente che goda di uno statuto indipendente, di cui al paragrafo 5 – agisce per conto di un’impresa e dispone in uno Stato contraente di poteri che esercita abitualmente e che le permettono di concludere contratti a nome dell’impresa, si considera che questa impresa abbia in questo Stato contraente una stabile organizzazione per tutte le attività che questa persona esercita a suo nome, a meno che le attività di questa persona non si limitino a quelle menzionate nel paragrafo 3 e che, se fossero esercitate per il tramite di una sede fissa di affari, non permetterebbero di considerare tale sede come una stabile organizzazione giusta le disposizioni di tale paragrafo.
+<sup>5.</sup> Nonostante le disposizioni dei paragrafi 1 e 2, se una persona – diversa da un agente che goda di uno statuto indipendente, di cui al paragrafo 6 – agisce per conto di un’impresa e dispone in uno Stato contraente di poteri che esercita abitualmente e che le permettono di concludere contratti a nome dell’impresa, si considera che questa impresa abbia in questo Stato contraente una stabile organizzazione per tutte le attività che questa persona esercita a suo nome, a meno che le attività di questa persona non si limitino a quelle menzionate nel paragrafo 4 e che, se fossero esercitate per il tramite di una sede fissa di affari, non permetterebbero di considerare tale sede come una stabile organizzazione giusta le disposizioni di tale paragrafo.[^18]
 
-5.[^14] Non si considera che un’impresa di uno Stato contraente abbia una stabile organizzazione nell’altro Stato contraente per il fatto che vi esercita la propria attività per mezzo di un mediatore, di un commissionario generale o di ogni altro intermediario che goda di uno statuto indipendente, a condizione che dette persone agiscano nell’ambito della loro attività normale.
+<sup>6.</sup> Non si considera che un’impresa di uno Stato contraente abbia una stabile organizzazione nell’altro Stato contraente per il fatto che vi esercita la propria attività per mezzo di un mediatore, di un commissionario generale o di ogni altro intermediario che goda di uno statuto indipendente, a condizione che dette persone agiscano nell’ambito della loro attività normale.[^19]
 
-6.[^15] Il fatto che una società residente di uno Stato contraente controlli una società residente dell’altro Stato contraente, o ne sia invece controllata, ovvero vi svolga la sua attività (per mezzo di una stabile organizzazione o no), non costituisce, di per sé, motivo sufficiente per far considerare una qualsiasi delle dette società una stabile organizzazione dell’altra.
+<sup>7.</sup> Il fatto che una società residente di uno Stato contraente controlli una società residente dell’altro Stato contraente, o ne sia invece controllata, ovvero vi svolga la sua attività (per mezzo di una stabile organizzazione o no), non costituisce, di per sé, motivo sufficiente per far considerare una qualsiasi delle dette società una stabile organizzazione dell’altra.[^20]
 
 ###### Art. 6
 
-1.[^16] I redditi che un residente di uno Stato contraente ritrae da beni immobili (compresi i redditi delle attività agricole e forestali) situati nell’altro Stato contraente, sono imponibili in detto altro Stato.
+<sup>1.</sup> I redditi che un residente di uno Stato contraente ritrae da beni immobili (compresi i redditi delle attività agricole e forestali) situati nell’altro Stato contraente, sono imponibili in detto altro Stato.[^21]
 
 <sup>2.</sup> L’espressione «beni immobili» è definita conformemente al diritto dello Stato contraente dove i beni stessi sono situati. Detta espressione comprende, in ogni caso, gli accessori, le scorte vive o morte delle aziende agricole o forestali, i diritti ai quali si applicano le disposizioni del diritto privato riguardante la proprietà immobiliare, l’usufrutto di beni immobili e i diritti a canoni fissi o variabili per lo sfruttamento o la concessione dello sfruttamento di giacimenti minerari, sorgenti e altre ricchezze del suolo. Le navi e gli aeromobili non sono considerati beni immobili.
 
@@ -158,21 +175,15 @@ Non si considera che vi sia una stabile organizzazione se:
 
 <sup>4.</sup> Le disposizioni dei paragrafi 1 e 3 si applicano anche ai redditi provenienti da beni immobili di un’impresa e ai redditi di beni immobili che servono all’esercizio di una libera professione.
 
-###### Art. 7
+###### Art. 7[^22]
 
-<sup>1.</sup> Gli utili di un’impresa di uno Stato contraente sono imponibili soltanto in detto Stato, a meno che l’impresa non svolga la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la sua attività, gli utili dell’impresa sono imponibili nell’altro Stato contraente, ma soltanto nella misura in cui essi sono attribuibili alla stabile organizzazione.
+<sup>1.</sup> Gli utili di un’impresa di uno Stato contraente sono imponibili soltanto in detto Stato, a meno che l’impresa non svolga la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la sua attività, gli utili attribuibili alla stabile organizzazione in accordo con la disposizione del paragrafo 2 sono imponibili nell’altro Stato.
 
-<sup>2.</sup> Quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata, in ciascun Stato contraente sono attribuiti a detta stabile organizzazione gli utili che si ritiene potrebbero essere stati da essa conseguiti se la stabile organizzazione fosse stata un’impresa distinta e separata, svolgente attività identiche o analoghe, in condizioni identiche o analoghe, ed agente in piena indipendenza con l’impresa di cui essa è una stabile organizzazione.
+<sup>2.</sup> Ai fini del presente articolo e dell’articolo 23, gli utili che in ciascuno Stato contraente sono attribuibili alla stabile organizzazione di cui al paragrafo 1 sono quelli che l’impresa potrebbe conseguire, in particolare nell’ambito delle proprie relazioni economiche con altre parti dell’impresa, se si trattasse di un’impresa distinta e indipendente svolgente attività identiche o analoghe in condizioni identiche o analoghe, tenuto conto delle funzioni esercitate, degli attivi impiegati e dei rischi assunti dall’impresa per il tramite della stabile organizzazione e delle altre parti dell’impresa.
 
-<sup>3.</sup> Nella determinazione degli utili di una stabile organizzazione sono ammesse in deduzione le spese sostenute per gli scopi che si prefigge la stabile organizzazione, comprese le spese di direzione e quelle generali di amministrazione, sia nello Stato contraente dove è situata la stabile organizzazione, sia altrove.
+<sup>3.</sup> Quando, conformemente al paragrafo 2, uno Stato contraente esegue una rettifica degli utili attribuibili a una stabile organizzazione di un’impresa situata in uno degli Stati contraenti e tassa di conseguenza utili dell’impresa che sono stati tassati nell’altro Stato, quest’ultimo procede, nella misura in cui ciò è necessario per eliminare la doppia imposizione di questi utili, a una rettifica appropriata. Se necessario, le autorità competenti degli Stati contraenti si consultano per determinare questa rettifica.
 
-<sup>4.</sup> Qualora uno degli Stati contraenti segua la prassi di determinare gli utili da attribuire a una stabile organizzazione in base a riparto degli utili complessivi dell’impresa fra le diverse sue parti, la disposizione del § 2 non impedisce a detto Stato contraente di determinare gli utili imponibili in. base al riparto in uso; il metodo di riparto adottato deve, tuttavia, essere tale che il risultato ottenuto sia conforme ai principi contenuti nel presente articolo.
-
-<sup>5.</sup> Nessun utile può essere attribuito alla stabile organizzazione per il semplice fatto di aver essa acquistato delle merci per l’impresa.
-
-<sup>6.</sup> Ai fini dei paragrafi precedenti, gli utili da attribuire alla stabile organizzazione sono determinati ogni anno con lo stesso metodo, a meno che non esistano motivi validi e sufficienti per procedere diversamente.
-
-<sup>7.</sup> Allorquando negli utili siano compresi elementi di reddito considerati separatamente in altri articoli della presente convenzione, le disposizioni di tali articoli non sono modificate da quelle del presente articolo.
+<sup>4.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.
 
 ###### Art. 8
 
@@ -182,7 +193,7 @@ Non si considera che vi sia una stabile organizzazione se:
 
 <sup>3.</sup> Le disposizioni dei paragrafi 1 e 2 si applicano anche alle partecipazioni di un’impresa di uno Stato contraente, che esercita in traffico internazionale delle navi o degli aeromobili, ad un qualsiasi fondo comune («pool»), esercizio in comune o organismo d’esercizio internazionale.
 
-###### Art. 9[^17]
+###### Art. 9[^23]
 
 <sup>1.</sup>
 
@@ -193,31 +204,25 @@ Quando:
 
 e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte diverse da quelle che sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati in conseguenza.
 
-<sup>2.</sup> Quando, in conformità con il paragrafo 1, uno Stato contraente include negli utili di un’impresa di questo Stato – e tassa in conseguenza – utili sui quali un’impresa dell’altro Stato contraente è stata tassata in questo altro Stato e le autorità competenti degli Stati contraenti si accordano che gli utili così inclusi sono utili o parti di utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede ad un aggiustamento dell’ammontare d’imposta prelevato su questi utili. Per determinare questo aggiustamento occorre tener conto delle altre disposizioni della presente Convenzione.
+<sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di detto Stato, e tassa di conseguenza, utili sui quali un’impresa dell’altro Stato contraente è stata tassata in detto altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede a una rettifica appropriata dell’ammontare d’imposta prelevato su questi utili. Per determinare questa rettifica occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti si consultano.[^24]
 
 <sup>3.</sup> Nonostante il paragrafo 1, uno Stato contraente non aggiusta gli utili di un’impresa nei casi previsti dal paragrafo 1 dopo lo spirare dei termini previsti dalla sua legislazione nazionale e, in ogni caso dopo sette anni dalla fine dell’anno fiscale in cui gli utili oggetto di tale aggiustamento sarebbero stati conseguiti da un’impresa di questo Stato. Il presente paragrafo non è applicabile in caso di frode od omissione volontaria.
 
-###### Art. 10[^18]
+###### Art. 10[^25]
 
 <sup>1.</sup> I dividendi pagati da una società residente di uno Stato contraente a un residente dell’altro Stato contraente sono imponibili in detto altro Stato.
 
-<sup>2.</sup>
-
-Tuttavia, tali dividendi possono essere anche tassati nello Stato contraente di cui la società che paga i dividendi è residente ed in conformità alla legislazione di detto Stato contraente, ma, se la persona che riceve i dividendi è residente dell’altro Stato contraente, l’imposta così applicata non può eccedere:
-
-- a. il 5 per cento dell’ammontare lordo dei dividendi, se il beneficiario è una società che ha posseduto direttamente o indirettamente, durante un periodo di sei mesi che termina il giorno in cui è fissata la data del diritto ai dividendi,
-  - (i) azioni per almeno il 10 per cento dei diritti di voto della società che paga i dividendi se questa è residente in Giappone, o
-  - (ii) azioni per almeno il 10 per cento del capitale o dei diritti di voto della società che paga i dividendi se questa società è residente in Svizzera;
-- b. il 10 per cento dell’ammontare lordo dei dividendi, in tutti gli altri casi.
+<sup>2.</sup> Tuttavia, i dividendi pagati da una società residente di uno Stato contraente a una società possono essere tassati anche in detto Stato contraente in conformità della legislazione di questo Stato, ma, se il beneficiario effettivo dei dividendi è un residente dell’altro Stato contraente, l’imposta così applicata non può eccedere il 10 per cento dell’ammontare lordo dei dividendi.[^26]
 
 <sup>3.</sup>
 
-Nonostante le disposizioni del paragrafo 2, i dividendi non sono imponibili nello Stato contraente di cui la società che paga i dividendi è residente se il beneficiario dei dividendi è un residente dell’altro Stato contraente, ed:
+Nonostante le disposizioni del paragrafo 2, i dividendi pagati da una società residente di uno Stato contraente sono imponibili soltanto in detto altro Stato se il beneficiario effettivo dei dividendi è un residente dell’altro Stato contraente e:
 
-- a. è una società che ha posseduto direttamente o indirettamente, durante un periodo di sei mesi (che termina il giorno in cui è fissata la data del diritto ai dividendi),
-  - (i) azioni per almeno il 50 per cento dei diritti di voto della società che paga i dividendi se questa società è residente in Giappone, o
-  - (ii) azioni per almeno il 50 per cento dei diritti di voto della società che paga i dividendi se questa società è residente in Svizzera; o
-- b. è una cassa pensioni o un’istituzione di previdenza, purché i dividendi provengano da attività ai sensi del numero (ii) della lettera k del paragrafo 1 dell’articolo 3.
+- a)
+  una società che detiene direttamente o indirettamente per un periodo di 365 giorni comprendente il giorno del pagamento dei dividendi (per calcolare questo periodo non si terrà conto di alcun cambiamento di proprietà che risulterebbe direttamente da una fusione, una scissione o una trasformazione della società che detiene le quote o paga i dividendi) almeno il 10 per cento:
+  - (i) dei diritti di voto della società che paga i dividendi se questa è residente in Giappone,
+  - (ii) del capitale o dei diritti di voto della società che paga i dividendi se questa società è residente in Svizzera; o
+- b) una cassa pensioni o un’istituzione di previdenza, purché i dividendi provengano da attività ai sensi del numero ii) della lettera k) del paragrafo 1 dell’articolo 3.[^27]
 
 <sup>4.</sup> I paragrafi 2 e 3 non modificano l’imposizione della società per gli utili con i quali sono pagati i dividendi.
 
@@ -236,64 +241,30 @@ Un residente di uno Stato contraente non è considerato come beneficiario dei di
 
 detenga azioni o partecipazioni simili equivalenti a quelle del primo residente.
 
-###### Art. 11[^19]
+###### Art. 11[^28]
 
-<sup>1.</sup> Gli interessi provenienti da uno Stato contraente e corrisposti a un residente dell’altro Stato contraente sono imponibili in quest’ultimo Stato.
+<sup>1.</sup> Gli interessi provenienti da uno Stato contraente e il cui beneficiario effettivo è un residente dell’altro Stato contraente sono imponibili soltanto in detto altro Stato contraente.[^29]
 
-<sup>2.</sup> Tuttavia, tali interessi possono essere tassati anche nello Stato contraente dal quale essi provengono e in conformità della legislazione di detto Stato, ma, se il beneficiario degli interessi è un residente dell’altro Stato contraente, l’imposta così applicata non può eccedere il 10 per cento dell’ammontare lordo degli interessi.
+<sup>2.</sup> Nonostante le disposizioni del paragrafo 1, gli interessi provenienti da uno Stato contraente pagati a un residente dell’altro Stato contraente che sono determinati in base a entrate, vendite, redditi, utili o altri flussi di tesoreria del debitore o di una persona associata, variazioni di valore dei beni del debitore o di una persona associata oppure dividendi, distribuzioni di una società di persone o pagamenti analoghi di un debitore o una persona associata, oppure altri interessi analoghi provenienti da uno Stato contraente sono imponibili in questo Stato in conformità alla sua legislazione nazionale, ma se il beneficiario effettivo degli interessi è residente dell’altro Stato contraente, l’imposta così calcolata non può eccedere il 10 per cento dell’ammontare lordo degli interessi[^30]
 
-<sup>3.</sup>
+<sup>3.</sup> Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da crediti di ogni natura, corredati o no di diritti di pegno o di una clausola di partecipazione agli utili del debitore, e segnatamente i redditi provenienti da prestiti pubblici e obbligazioni di prestiti, compresi i premi e altri frutti relativi a detti titoli, nonché tutti i proventi assimilabili, in base alla legislazione dello Stato contraente da cui i redditi provengono, ai redditi di somme date in prestito. Il termine «interessi» non comprende tuttavia i redditi menzionati all’articolo 10.[^31]
 
-Nonostante le disposizioni del paragrafo 2, gli interessi provenienti da uno Stato contraente sono imponibili solo nell’altro Stato contraente se:
+<sup>4.</sup> Le disposizioni dei paragrafi 1 e 2 non si applicano nel caso in cui il beneficiario effettivo degli interessi, residente di uno Stato contraente, esercita, nell’altro Stato contraente dal quale provengono gli interessi, un’attività industriale o commerciale per mezzo di una stabile organizzazione ivi situata o una professione indipendente mediante una base fissa ivi situata, e il credito generatore degli interessi si ricollega effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi, trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.[^32]
 
-- a. il beneficiario degli interessi è il Governo dell’altro Stato contraente, una sua suddivisione politica, un suo ente locale o la banca di emissione dell’altro Stato contraente o un suo ente governativo;
-- b. il beneficiario degli interessi è un residente dell’altro Stato contraente i cui interessi sono pagati in dipendenza di crediti garantiti, assicurati o finanziati indirettamente da detto altro Stato contraente, o dalle sue suddivisioni politiche, o dai suoi enti locali o dalla banca di emissione dell’altro Stato contraente o da un ente governativo;
-- c.
-  il beneficiario degli interessi è un residente dell’altro Stato contraente ed è:
-  - (i) una banca,
-  - (ii) una società d’assicurazioni,
-  - (iii) un commerciante di valori mobiliari, o
-  - (iv) un’altra impresa, purché, durante i tre anni fiscali precedenti l’anno fiscale in cui gli interessi sono pagati, oltre il 50 per cento dei suoi passivi siano dovuti all’emissione di obbligazioni su mercati finanziari o alla remunerazione di depositi dietro interesse e purché oltre il 50 per cento dei suoi attivi siano costituiti da crediti nei confronti di persone che non hanno relazioni con l’impresa ai sensi della lettera a o b del paragrafo 1 dell’articolo 9;
-- d. il beneficiario degli interessi è una cassa pensioni o un istituzione di previdenza dell’altro Stato contraente, purché questi interessi provengano da attività giusta il numero (ii) della lettera k del paragrafo 1 dell’articolo 3; o
-- e. il beneficiario di questi interessi è un residente dell’altro Stato contraente e questi interessi sono pagati per un debito derivante dalla vendita a credito di equipaggiamenti o merci da parte di un residente dell’altro Stato.
+<sup>5.</sup> Gli interessi si considerano provenire da uno Stato contraente anche quando il debitore è una persona residente di detto Stato. Tuttavia, quando il debitore degli interessi, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente una stabile organizzazione o una sede fissa per le cui necessità viene contratto il debito sul quale sono pagati gli interessi e tali interessi sono a carico della stabile organizzazione o sede fissa, gli interessi stessi si considerano provenienti dallo Stato in cui è situata la stabile organizzazione o sede fissa.[^33]
 
-<sup>4.</sup>
+<sup>6.</sup> Se, in conseguenza di particolari relazioni esistenti tra debitore e beneficiario o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato convenuto tra debitore e beneficiario in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.[^34]
 
-Ai fini del paragrafo 3 le espressioni «la banca di emissione» ed «ente governativo» significano:
-
-- a.
-  in Giappone:
-  - (i) la Banca del Giappone (the Bank of Japan),
-  - (ii) la Società finanziaria giapponese (the Japan Finance Corporation),
-  - (iii) l’Agenzia giapponese per la cooperazione internazionale (the Japan International Cooperation Agency),
-  - (iv) l’Assicurazione giapponese per le esportazioni e gli investimenti (the Nippon Export and Investment Insurance), e
-  - (v) qualsiasi altro ente simile appartenente al Governo giapponese, per cui i Governi degli Stati contraenti si accordano caso per caso tramite uno scambio di note diplomatiche;
-- b.
-  Svizzera:
-  - (i) la Banca nazionale svizzera,
-  - (ii) l’Assicurazione svizzera contro i rischi delle esportazioni,
-  - (iii) l’Istituto nazionale svizzero di assicurazione contro gli infortuni (SUVA),
-  - (iv) un istituto ai sensi della legge federale del 20 dicembre 1946[^20] su l’assicurazione per la vecchiaia e per i superstiti, e
-  - (v) qualsiasi altro ente simile appartenente al Governo svizzero, per cui i Governi degli Stati contraenti si accordano caso per caso tramite uno scambio di note diplomatiche.
-
-<sup>5.</sup> Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da crediti di ogni natura, corredati o no di diritti di pegno o di una clausola di partecipazione agli utili del debitore, e segnatamente i redditi provenienti da prestiti pubblici e obbligazioni di prestiti, compresi i premi e altri frutti relativi a detti titoli, nonché tutti i proventi assimilabili, in base alla legislazione dello Stato contraente da cui i redditi provengono, ai redditi di somme date in prestito. Il termine «interessi» non comprende tuttavia i redditi menzionati all’articolo 10.
-
-<sup>6.</sup> Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario effettivo degli interessi, residente di uno Stato contraente, esercita, nell’altro Stato contraente dal quale provengono gli interessi, un’attività industriale o commerciale per mezzo di una stabile organizzazione ivi situata o una professione indipendente mediante una base fissa ivi situata, e il credito generatore degli interessi si ricollega effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi, trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
-
-<sup>7.</sup> Gli interessi si considerano provenire da uno Stato contraente anche quando il debitore è una persona residente di detto Stato. Tuttavia, quando il debitore degli interessi, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente una stabile organizzazione o una sede fissa per le cui necessità viene contratto il debito sul quale sono pagati gli interessi e tali interessi sono a carico della stabile organizzazione o sede fissa, gli interessi stessi si considerano provenienti dallo Stato in cui è situata la stabile organizzazione o sede fissa.
-
-<sup>8.</sup> Se, in conseguenza di particolari relazioni esistenti tra debitore e beneficiario o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato convenuto tra debitore e beneficiario in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.
-
-<sup>9.</sup>
+<sup>7.</sup>
 
 Un residente di uno Stato contraente non è considerato come beneficiario degli interessi provenienti dall’altro Stato contraente in relazione a un credito se la pretesa di questo credito risulta dal fatto che una persona:
 
 - a. la quale non beneficia, per gli interessi provenienti dall’altro Stato contraente, di vantaggi equivalenti o maggiori a quelli accordati dalla presente Convenzione a un residente del primo Stato contraente; e
 - b. non è residente di uno degli Stati contraenti;
 
-detenga un credito equivalente nei confronti del primo residente.
+detenga un credito equivalente nei confronti del primo residente.[^35]
 
-###### Art. 12[^21]
+###### Art. 12[^36]
 
 <sup>1.</sup> I canoni provenienti da uno Stato contraente e pagati ad un residente dell’altro Stato contraente sono imponibili in detto altro Stato, se questo residente ne è il beneficiario.
 
@@ -310,7 +281,7 @@ Un residente di uno Stato contraente non è considerato come beneficiario dei ca
 - a. che non beneficia, per i canoni provenienti dall’altro Stato contraente, di vantaggi equivalenti o maggiori a quelli accordati dalla presente Convenzione a un residente del primo Stato contraente; e
 - b. non è residente di uno degli Stati contraenti.
 
-###### Art. 13[^22]
+###### Art. 13[^37]
 
 <sup>1.</sup> Gli utili che un residente di uno Stato contraente ritrae dall’alienazione di beni immobili secondo la definizione di cui all’articolo 6 e situati nell’altro Stato contraente, sono imponibili in quest’ultimo Stato.
 
@@ -337,23 +308,23 @@ Un residente di uno Stato contraente non è considerato come beneficiario dei ca
 
 ###### Art. 15
 
-<sup>1.</sup> Salve le disposizioni degli articoli 16, 18 e 19[^23], gli stipendi, i salari e le altre rimunerazioni analoghe che un residente di uno Stato contraente riceve in corrispettivo di un’attività dipendente sono imponibili soltanto in detto Stato contraente a meno che tale attività non venga svolta nell’altro Stato contraente. In quest’ultimo caso, le rimunerazioni percepite a detto titolo sono imponibili in questo altro Stato contraente.
+<sup>1.</sup> Salve le disposizioni degli articoli 16, 18 e 19[^38], gli stipendi, i salari e le altre rimunerazioni analoghe che un residente di uno Stato contraente riceve in corrispettivo di un’attività dipendente sono imponibili soltanto in detto Stato contraente a meno che tale attività non venga svolta nell’altro Stato contraente. In quest’ultimo caso, le rimunerazioni percepite a detto titolo sono imponibili in questo altro Stato contraente.
 
 <sup>2.</sup>
 
 Nonostante le disposizioni del paragrafo 1, le rimunerazioni che un residente di uno Stato contraente riceve in corrispettivo di un’attività dipendente svolta nell’altro Stato contraente sono imponibili soltanto nel primo Stato contraente se:
 
-- a. il beneficiario soggiorna nell’altro Stato contraente per un periodo o periodi di non più di 183 giorni, in totale, dell’anno civile considerato;
+- a.[^39] il beneficiario soggiorna nell’altro Stato contraente per un periodo o periodi che non eccedono in totale i 183 giorni nell’arco di 12 mesi che iniziano o terminano durante l’anno fiscale considerato; e
 - b. le rimunerazioni sono pagate da o a nome di un datore di lavoro che non è residente dell’altro Stato contraente
 - c. l’onere delle rimunerazioni non è sostenuto da una stabile organizzazione o sede fissa che il datore di lavoro ha nell’altro Stato contraente.
 
-<sup>3.</sup> Nonostante le disposizioni precedenti del presente articolo, le rimunerazioni dovute per attività dipendente svolta a bordo di navi o di aeromobili che un’impresa di uno Stato contraente esercita in traffico internazionale sono imponibili in questo Stato contraente.
+<sup>3.</sup> Nonostante le disposizioni precedenti del presente articolo, le rimunerazioni percepite da un residente di uno Stato contraente in corrispettivo di un’attività dipendente svolta come membro dell’equipaggio permanente a bordo di una nave o un aeromobile impiegato nel traffico internazionale sono imponibili soltanto in detto Stato contraente. Tuttavia, se la nave o l’aeromobile è impiegato da un’impresa dell’altro Stato contraente, tali rimunerazioni possono essere tassate anche nell’altro Stato contraente.[^40]
 
-###### Art. 16
+###### Art. 16[^41]
 
-Le rimunerazioni che un residente di uno Stato contraente riceve come membro del consiglio di vigilanza o di amministrazione di una società residente dell’altro Stato contraente sono imponibili in detto altro Stato contraente.
+I compensi, i gettoni di presenza e altre retribuzioni analoghe che un residente di uno Stato contraente riceve come membro del consiglio di amministrazione o di vigilanza o di un altro consiglio di una società residente dell’altro Stato contraente sono imponibili in detto altro Stato contraente.
 
-###### Art. 17[^24]
+###### Art. 17[^42]
 
 <sup>1.</sup> Nonostante le disposizioni degli articoli 14 e 15, i redditi che un residente di uno Stato contraente ritrae dalle sue prestazioni personali esercitate nell’altro Stato contraente in qualità di artista dello spettacolo, come artista di teatro, del cinema, della radio o della televisione, o in qualità di musicista o di sportivo, sono imponibili in detto altro Stato.
 
@@ -369,17 +340,17 @@ Salve le disposizioni del’articolo 19 paragrafo 1 le pensioni e le altre rimun
 
 <sup>2.</sup> Gli articoli 15, 16, 17 e 18 si applicano alle rimunerazioni o alle pensioni pagate per lavoro dipendente prestato in relazione ad un’attività commerciale o industriale, avente scopi di lucro, svolta da uno degli Stati contraenti, da una sua suddivisione politica o da un suo ente locale.
 
-###### Art. 20[^25]
+###### Art. 20[^43]
 
-###### Art. 21
+###### Art. 21[^44]
 
-Le somme che uno studente o un praticante – il quale soggiorna in uno Stato contraente soltanto con lo scopo di proseguire i suoi studi (3 la sua formazione professionale ed è o era prima residente dell’altro Stato contraente – riceve per sopperire alle spese di mantenimento, di studio o di formazione non sono imponibili nel primo Stato contraente, a condizione che tali somme provengano da fonti situate fuori di questo Stato contraente.
+Le somme che uno studente o un apprendista, il quale è o era, immediatamente prima di recarsi in uno Stato contraente, residente dell’altro Stato contraente e che soggiorna nel primo Stato al solo scopo di compiervi i suoi studi o la propria formazione professionale, riceve per sopperire alle spese di mantenimento, di studio o di formazione professionale non sono imponibili nel primo Stato, a condizione che tali somme provengano da fonti situate al di fuori di detto Stato. Per gli apprendisti, l’esenzione prevista dal presente articolo si applica al massimo per un periodo di quattro anni a contare dalla data in cui iniziano la loro formazione professionale in questo Stato contraente.
 
-###### Art. 21A[^26]
+###### Art. 21A[^45]
 
-Nonostante le altre diposizioni di questa Convenzione, i redditi e gli utili ricevuti da un finanziatore (Sleeping Partner) di un contratto di una società di persone (Tokumei Kumiai) o da un altro contratto simile, sono imponibili nello Stato contraente da cui provengono tali redditi o utili e secondo la legislazione di questo Stato contraente.
+Nonostante le altre disposizioni della presente Convenzione, i redditi che un socio tacito residente di uno Stato contraente riceve a seguito di un contratto di società tacita (nel caso del Giappone: Tokumei Kumiai) o di un altro contratto analogo sono imponibili nell’altro Stato contraente conformemente alla legislazione di questo altro Stato, purché tali redditi provengano da questo altro Stato contraente e vi siano deducibili per il calcolo del reddito imponibile di colui che lo paga.
 
-###### Art. 22[^27]
+###### Art. 22[^46]
 
 <sup>1.</sup> Gli altri redditi di un beneficiario di uno Stato contraente, qualsiasi ne sia la provenienza, (designati nel presente articolo come «altri redditi») che non sono stati trattati negli articoli precedenti della presente Convenzione sono imponibili soltanto in questo Stato.
 
@@ -394,9 +365,9 @@ Un residente di uno Stato contraente non è considerato come beneficiario degli 
 - a. non beneficia, per gli altri redditi provenienti dall’altro Stato contraente, di vantaggi equivalenti o maggiori a quelli accordati dalla presente Convenzione a un residente del primo Stato contraente; e
 - b. non è residente di uno degli Stati contraenti.
 
-## Art. 22A[^28]
+###### Art. 22A[^47]
 
-<sup>1.</sup> Salvo disposizioni contrarie al presente articolo, un residente di uno Stato contraente che ritrae redditi dall’altro Stato contraente di cui al paragrafo 3 dell’articolo 10, alle lettere c, d o e del paragrafo 3 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22, può beneficiare per un anno fiscale dei vantaggi accordati dalle disposizioni di queste lettere, paragrafi o articoli solo se questo residente è un avente diritto ai sensi del paragrafo 2 e se soddisfa tutte le altre condizioni previste da queste lettere, paragrafi o articoli per beneficiare di tali vantaggi.
+<sup>1.</sup> Salvo disposizioni contrarie al presente articolo, un residente di uno Stato contraente che ritrae redditi dall’altro Stato contraente di cui al paragrafo 3 dell’articolo 10, al paragrafo 1 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22, può beneficiare per un anno fiscale dei vantaggi accordati dalle disposizioni di questi paragrafi o articoli, solo se questo residente è un avente diritto ai sensi del paragrafo 2 e se soddisfa tutte le altre condizioni previste da questi paragrafi o articoli, per beneficiare di tali vantaggi.
 
 <sup>2.</sup>
 
@@ -409,7 +380,7 @@ Un residente di uno Stato contraente è un avente diritto per un anno fiscale so
 - e. una persona, ai sensi della lettera b o c del paragrafo 1 dell’articolo 4, purché – nel caso di una persona secondo questa lettera b – oltre il 50 per cento dei beneficiari, membri o partecipanti siano persone fisiche residenti in uno Stato contraente alla fine dell’anno fiscale precedente; o
 - f. un’altra persona diversa una persona fisica purché gli aventi diritto secondo le lettere a, b, c, d o e del presente paragrafo siano persone residenti di uno degli Stati contraenti che detengono direttamente o indirettamente azioni o altre partecipazioni rappresentanti almeno il 50 per cento del capitale o dei diritti di voto di questa persona.
 
-<sup>3.</sup> Una società residente di uno Stato contraente può, anche se non è un avente diritto, beneficiare dei vantaggi previsti dalla Convenzione di cui al paragrafo 3 dell’articolo 10, alle lettere c, d o e del paragrafo 3 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22, in relazione ai redditi di cui a queste lettere, paragrafi o articoli provenienti dall’altro Stato contraente, se tale residente soddisfa tutte le altre condizioni previste in questi articoli, paragrafi o lettere per beneficiare di tali vantaggi e se le azioni che ammontano ad almeno il 75 per cento del capitale o dei diritti di voto sono detenute direttamente o indirettamente al massimo da sette persone che sono beneficiari equivalenti.
+<sup>3.</sup> Una società residente di uno Stato contraente può, anche se non è un avente diritto, beneficiare dei vantaggi previsti dalla Convenzione di cui al paragrafo 3 dell’articolo 10, al paragrafo 1 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22, in relazione ai redditi di cui a questi paragrafi o articoli, provenienti dall’altro Stato contraente, se tale residente soddisfa tutte le altre condizioni previste in questi articoli, paragrafi o lettere per beneficiare di tali vantaggi e se le azioni che ammontano ad almeno il 75 per cento del capitale o dei diritti di voto sono detenute direttamente o indirettamente al massimo da sette persone che sono beneficiari equivalenti.
 
 <sup>4.</sup>
 
@@ -418,7 +389,7 @@ Ai fini dell’applicazione della lettera f del paragrafo 2 o del paragrafo 3 si
 - a. in relazione all’imposizione alla fonte, soddisfa le condizioni descritte in questa lettera o paragrafo per l’anno fiscale in cui il pagamento è effettuato, se queste condizioni sono soddisfatte durante un periodo di 12 mesi precedente la data del pagamento del reddito o, nel caso dei dividendi, la data nella quale è stato stabilito il diritto ai dividendi;
 - b. in tutti gli altri casi, soddisfa le condizioni descritte in questa lettera o paragrafo per l’anno fiscale in cui il pagamento è effettuato, se queste condizioni sono soddisfatte per almeno la metà dei giorni dell’anno fiscale in considerazione.
 - 5. a.
-  Una società residente di uno Stato contraente può, anche se non è un avente diritto, beneficiare dei vantaggi della Convenzione previsti al paragrafo 3 dell’articolo 10, alle lettere c, d o e del paragrafo 3 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22 in relazione ai redditi di cui a queste lettere, paragrafi o articoli provenienti dall’altro Stato contraente, se:
+  Una società residente di uno Stato contraente può, anche se non è un avente diritto, beneficiare dei vantaggi della Convenzione previsti al paragrafo 3 dell’articolo 10, al paragrafo 1 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22 in relazione ai redditi di cui a questi paragrafi o articoli provenienti dall’altro Stato contraente, se:
   - (i) questo residente esercita la funzione di una società che è la sede amministrativa principale di un gruppo d’imprese multinazionale,
   - (ii) i redditi provenienti dall’altro Stato contraente sono realizzati con l’esercizio di un’attività commerciale secondo il numero (ii) della lettera b o sono a essa accessori, e
   - (iii) questo residente soddisfa le altre condizioni previste in questi articoli, paragrafi o lettere per beneficiare di tali vantaggi della Convenzione.
@@ -432,7 +403,7 @@ Ai fini dell’applicazione della lettera f del paragrafo 2 o del paragrafo 3 si
   - (vi) questo residente è sottoposto, nello Stato contraente di cui è residente, alle stesse disposizioni concernenti le imposte sul reddito come i residenti di cui al paragrafo 6.
 - c. Ai sensi della lettera b si ritiene che un residente di uno Stato contraente soddisfa le condizioni richieste ai numeri (ii), (iii) o (iv) della presente lettera relative all’origine dei redditi lordi per l’anno fiscale in cui il reddito è conseguito, se questo residente soddisfa ognuna di queste condizioni per la media dei redditi conseguiti nei tre anni precedenti.
 - 6. a.
-  Una società residente di uno Stato contraente può, anche se non è un avente diritto, beneficiare dei vantaggi della Convenzione previsti al paragrafo 3 dell’articolo 10, alle lettere c, d o e del paragrafo 3 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22 in relazione ai redditi di cui a queste lettere, paragrafi o articoli provenienti dall’altro Stato contraente, se:
+  Una società residente di uno Stato contraente può, anche se non è un avente diritto, beneficiare dei vantaggi della Convenzione previsti al paragrafo 3 dell’articolo 10, al paragrafo 1 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22 in relazione ai redditi di cui a questi paragrafi o articoli provenienti dall’altro Stato contraente, se:
   - (i) questo residente esercita un’attività commerciale (diversa da un’attività che consiste nell’effettuare, nel gestire investimenti di capitali per proprio conto, a meno che non si tratti di attività bancarie o assicurative oppure di operazioni su titoli esercitate da una banca o da una società d’assicurazioni o da un commerciante di titoli),
   - (ii) i redditi provenienti dall’altro Stato contraente sono realizzati con l’esercizio di questa attività o sono ad essa accessori, e
   - (iii) questo residente soddisfa le altre condizioni previste in questi articoli, paragrafi o lettere per beneficiare di tali vantaggi della Convenzione.
@@ -459,11 +430,11 @@ Ai fini del presente articolo:
     un residente di uno Stato contraente che ha una Convenzione per evitare le doppie imposizioni con lo Stato contraente a cui è richiesto di accordare i vantaggi della presente Convenzione a condizione che:
     - aa. la Convenzione contenga una disposizione per uno scambio di informazioni effettivo,
     - bb. questo residente sia un avente diritto ai sensi della disposizione sulla limitazione dei vantaggi della Convenzione o, se la Convenzione non lo prevede, sarebbe considerato come avente diritto se la presente Convenzione sarebbe interpretata come se contenesse la disposizione corrispondente al paragrafo 2, e
-    - cc. trattandosi di redditi di cui al paragrafo 3 dell’articolo 10, alle lettere c, d o e del paragrafo 3 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22, in virtù della presente Convenzione questo residente ha diritto per i redditi a cui sono richiesti i vantaggi della Convenzione, a un’aliquota d’imposta bassa almeno quanto l’aliquota applicabile in base alla presente Convenzione; o
+    - cc. trattandosi di redditi di cui al paragrafo 3 dell’articolo 10, al paragrafo 1 dell’articolo 11, all’articolo 12, al paragrafo 6 dell’articolo 13 o all’articolo 22, in virtù della presente Convenzione questo residente ha diritto per i redditi a cui sono richiesti i vantaggi della Convenzione, a un’aliquota d’imposta bassa almeno quanto l’aliquota applicabile in base alla presente Convenzione; o
   - (ii) un avente diritto ai sensi delle lettere a, b, c, d o e del paragrafo 2;
 - e. l’espressione «redditi lordi» designa tutti i redditi conseguiti da un’impresa, dedotte le spese direttamente legate alla realizzazione di questi redditi.
 
-###### Art. 23[^29]
+###### Art. 23[^48]
 
 <sup>1.</sup> Conformemente alla legislazione giapponese concernente il computo sull’imposta giapponese dell’imposta da pagarsi in un altro Stato che non sia il Giappone, se un residente del Giappone ritrae redditi dalla Svizzera che secondo le disposizioni della presente Convenzione sono imponibili in Svizzera, l’importo corrispondente all’imposta gravante su questi redditi viene computato sull’imposta giapponese dovuta da questa persona. L’ammontare computato non può tuttavia eccedere la frazione dell’imposta giapponese che corrisponde a questi redditi imponibili.
 
@@ -485,13 +456,15 @@ La Svizzera determina la natura dello sgravio e ne disciplina la procedura secon
 
 <sup>6.</sup> Se un residente di Svizzera percepisce redditi ai sensi della lettera a del paragrafo 3 dell’articolo 13, la Svizzera accorda su richiesta un computo sull’imposta svizzera uguale all’imposta pagata in Giappone conformemente al paragrafo 3 dell’articolo 13; l’ammontare computato non può tuttavia eccedere la frazione dell’imposta, calcolata prima del computo, che corrisponde al reddito imponibile in Giappone.
 
+<sup>7.</sup> Le disposizioni del paragrafo 3 non si applicano ai redditi di un residente di Svizzera se il Giappone applica le disposizioni della presente Convenzione per esentare questi redditi dall’imposta oppure applica a questi redditi le disposizioni di cui al paragrafo 2 dell’articolo 10 o al paragrafo 2 dell’articolo 11.[^49]
+
 ###### Art. 24
 
 <sup>1.</sup> I cittadini di uno Stato contraente non sono assoggettati nell’altro Stato contraente ad alcuna imposizione od obbligazione ad essa inerente, diversa o più onerosa di quella cui sono o potranno essere assoggettati i cittadini di detto altro Stato trovantisi nella medesima situazione.
 
-2.[^30] L’imposizione di una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato contraente non può essere in quest’ultimo Stato meno favorevole dell’imposizione delle imprese dello stesso Stato che svolgono la medesima attività. La presente disposizione non può essere interpretata nel senso che faccia obbligo ad uno Stato contraente di accordare ai residenti dell’altro Stato contraente deduzioni personali, esenzioni e riduzioni d’imposta che esso accorda ai propri residenti in relazione alla loro situazione e ai loro oneri familiari.
+<sup>2.</sup> L’imposizione di una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato contraente non può essere in quest’ultimo Stato meno favorevole dell’imposizione delle imprese dello stesso Stato che svolgono la medesima attività. La presente disposizione non può essere interpretata nel senso che faccia obbligo ad uno Stato contraente di accordare ai residenti dell’altro Stato contraente deduzioni personali, esenzioni e riduzioni d’imposta che esso accorda ai propri residenti in relazione alla loro situazione e ai loro oneri familiari.[^50]
 
-3.[^31] A meno che non siano applicabili le disposizioni del paragrafo 1 dell’articolo 9, del paragrafo 8 dell’articolo 11, del paragrafo 4 dell’articolo 12 o del paragrafo 3 dell’articolo 22, gli interessi, i canoni e altre spese pagati da un’impresa di uno Stato contraente a un residente dell’altro Stato contraente sono deducibili, ai fini della determinazione degli utili imponibili di tale impresa, come se fossero pagati a un residente del primo Stato contraente.
+<sup>3.</sup> A meno che non siano applicabili le disposizioni del paragrafo 1 dell’articolo 9, del paragrafo 6 dell’articolo 11, del paragrafo 4 dell’articolo 12 o del paragrafo 3 dell’articolo 22, gli interessi, i canoni e altre spese pagati da un’impresa di uno Stato contraente a un residente dell’altro Stato contraente sono deducibili, ai fini della determinazione degli utili imponibili di tale impresa, come se fossero pagati a un residente del primo Stato contraente.[^51]
 
 <sup>4.</sup> Le imprese di uno Stato contraente, il cui capitale è, in tutto o in parte, direttamente o indirettamente, posseduto o controllato da uno o più residenti dell’altro Stato contraente, non sono assoggettate nel primo Stato contraente ad alcuna imposizione od obbligazione ad essa inerente, diversa o più onerosa di quella cui sono o potranno essere assoggettate le altre imprese dello stesso genere del primo Stato contraente.
 
@@ -501,7 +474,7 @@ La Svizzera determina la natura dello sgravio e ne disciplina la procedura secon
 
 ###### Art. 25
 
-1.[^32] Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alla presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di tali Stati contraenti, sottoporre il suo caso all’autorità competente dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di applicazione del paragrafo 1 dell’articolo 24, a quella dello Stato contraente di cui possiede la cittadinanza. Il caso dovrà essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
+<sup>1.</sup> Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportino o comporteranno per essa un’imposizione non conforme alle disposizioni della presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di detti Stati, sottoporre il caso all’autorità competente di uno dei due Stati contraenti. Il caso deve essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.[^52]
 
 <sup>2.</sup> Detta autorità competente, se il reclamo le appare fondato ed essa stessa non è in grado di trovare una soluzione soddisfacente, si sforzerà di risolvere il caso in via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare un’imposizione non conforme alle disposizioni della presente convenzione.
 
@@ -509,11 +482,51 @@ La Svizzera determina la natura dello sgravio e ne disciplina la procedura secon
 
 <sup>4.</sup> Le autorità competenti degli Stati contraenti possono comunicare direttamente fra di loro al fine di pervenire ad un accordo nel senso dei paragrafi precedenti.
 
-###### Art. 25A[^33]
+<sup>5.</sup> Qualora,
+
+- a) in virtù del paragrafo 1 una persona abbia sottoposto un caso all’autorità competente di uno Stato contraente in quanto le misure adottate da uno o da entrambi gli Stati contraenti hanno comportato per tale persona un’imposizione non conforme alle disposizioni della Convenzione; e
+- b) le autorità competenti non siano in grado di raggiungere un accordo per risolvere il caso secondo il paragrafo 2 entro tre anni dal giorno in cui tutte le informazioni richieste dalle autorità competenti per trattare il caso sono state comunicate alle due autorità competenti,
+
+le questioni non risolte relative al caso sono sottoposte, se la persona ne fa richiesta per scritto, ad arbitrato. Tuttavia, tali questioni irrisolte non possono essere sottoposte ad arbitrato se una decisione sulle stesse è già stata resa in sede giudiziaria o da un tribunale amministrativo di uno dei due Stati. Salvo che una persona direttamente interessata dal caso non accetti l’accordo amichevole che dà attuazione alla decisione arbitrale, tale decisione sarà vincolante per entrambi gli Stati contraenti e sarà attuata indipendentemente dai termini previsti dalla loro legislazione nazionale. Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità di applicazione del presente paragrafo.[^53]
+
+- 6. a) Se un’autorità competente di uno Stato contraente ha sospeso la procedura di amichevole composizione di cui ai paragrafi 1 e 2 (di seguito «procedura amichevole») poiché un caso riguardante una o più delle stesse questioni è pendente in sede giudiziaria o davanti a un tribunale amministrativo, il periodo di cui alla lettera b) del paragrafo 5 si interrompe fino al momento in cui il caso sia stato sospeso o ritirato.
+- b) Se la persona che ha sottoposto il caso e un’autorità competente di uno Stato contraente hanno concordato di sospendere la procedura di amichevole, il periodo di cui alla lettera b) del paragrafo 5 si interrompe fino a quando la sospensione sia stata revocata.
+- c) Se entrambe le autorità competenti degli Stati contraenti convengono che una persona direttamente interessata dal caso non abbia fornito in tempo utile ogni informazione aggiuntiva rilevante richiesta da una delle due autorità competenti successivamente all’inizio del periodo di tempo di cui alla lettera b) del paragrafo 5, questo periodo di tempo è esteso per un lasso di tempo pari al periodo che ha inizio alla data in cui l’informazione era stata richiesta e che termina alla data in cui l’informazione è stata fornita.[^54]
+- 7. a)
+  Le seguenti regole disciplinano la nomina dei membri del collegio arbitrale:
+  - (i) il collegio arbitrale è composto da tre membri, persone fisiche, con competenze o esperienza in materia di fiscalità internazionale;
+  - (ii) ciascuna autorità competente designa un membro del collegio. I due membri del collegio così designati nominano un terzo membro che assume le funzioni di Presidente del collegio arbitrale. Il Presidente non deve avere la nazionalità né essere residente di uno dei due Stati contraenti;
+  - (iii) ogni membro nominato nel collegio arbitrale deve essere imparziale e indipendente rispetto alle autorità competenti, alle amministrazioni fiscali e ai ministeri delle finanze degli Stati contraenti e a tutte le persone direttamente interessate dal caso (nonché dei loro consulenti) al momento dell’accettazione della nomina, deve mantenere la propria imparzialità e indipendenza durante tutta la procedura e deve evitare successivamente, per un periodo di tempo ragionevole, qualsiasi condotta che possa pregiudicare l’aspetto di imparzialità e indipendenza dei membri del collegio rispetto alla procedura.
+- b) Le autorità competenti degli Stati contraenti assicurano che i membri del collegio arbitrale e i loro collaboratori si impegnino per scritto, prima di partecipare a una procedura arbitrale, a trattare qualsiasi informazione concernente la procedura arbitrale in conformità agli obblighi di confidenzialità e di non divulgazione indicati nelle disposizioni del paragrafo 2 dell’articolo 25A nonché ai sensi delle leggi applicabili degli Stati contraenti.
+- c) Soltanto ai fini dell’applicazione delle disposizioni del presente articolo e dell’articolo 25A così come della legislazione nazionale degli Stati contraenti relative allo scambio di informazioni, alla confidenzialità e all’assistenza amministrativa, i membri del collegio arbitrale e un massimo di tre collaboratori per ogni membro (e i potenziali membri del collegio arbitrale soltanto nella misura necessaria a verificare la loro capacità di soddisfare i requisiti per esercitare la funzione di arbitro) sono considerati persone o autorità alle quali si possono comunicare informazioni. Le informazioni ricevute dal collegio arbitrale o dai potenziali membri del collegio arbitrale e le informazioni che le autorità competenti ricevono dal collegio arbitrale sono considerate informazioni scambiate ai sensi del paragrafo 1 dell’articolo 25A.[^55]
+- 8. a) La decisione arbitrale è definitiva.
+- b) La decisione arbitrale non è vincolante per entrambi gli Stati contraenti se una decisione definitiva di un tribunale di uno degli Stati contraenti dichiara che la decisione arbitrale è invalida. In tal caso, la richiesta di arbitrato ai sensi del paragrafo 5 è considerata come non presentata e la procedura arbitrale è considerata come non avvenuta (salvo ai fini delle lett. b) e c) del par. 7 e del par 11). In tal caso, può essere presentata una nuova richiesta di arbitrato, a meno che le autorità competenti degli Stati contraenti convengano che tale nuova richiesta non è consentita.
+- c) La decisione arbitrale non ha valore di precedente.[^56]
+- 9. a) Se una persona direttamente interessata dal caso non accetta l’accordo amichevole che dà attuazione alla decisione arbitrale, il caso non può essere oggetto di ulteriore esame da parte delle autorità competenti degli Stati contraenti.
+- b) L’accordo amichevole che dà attuazione alla decisione arbitrale concernente il caso si considera non accettato da una persona direttamente interessata dal caso, se ciascuna persona direttamente interessata dal caso non ritira, entro 60 giorni dalla data in cui la notifica dell’accordo amichevole è inviata alla persona, tutte le questioni risolte nell’accordo amichevole che dà attuazione alla decisione arbitrale, dall’esame di qualsiasi sede giudiziaria o tribunale amministrativo o altrimenti termina qualsiasi procedimento giudiziario o amministrativo pendente relativo a tali questioni, coerentemente con detto accordo amichevole.[^57]
+
+<sup>10.</sup>
+
+Ai fini del presente articolo e delle disposizioni delle lettere a) e b), la procedura amichevole riguardante un caso si conclude se, in qualsiasi momento dopo la presentazione di una richiesta di arbitrato e prima che il collegio arbitrale abbia comunicato la propria decisione alle autorità competenti degli Stati contraenti:
+
+- a) le autorità competenti degli Stati contraenti raggiungono un accordo amichevole per risolvere il caso conformemente al paragrafo 2;
+- b) la persona che ha sottoposto il caso ritira la richiesta di arbitrato o la richiesta di procedura amichevole; o
+- c) una decisione sulle questioni non risolte concernenti il caso è resa in sede giudiziaria o da un tribunale amministrativo di uno degli Stati contraenti.[^58]
+
+<sup>11.</sup> Ciascuna autorità competente degli Stati contraenti sostiene le proprie spese e quelle del membro del collegio da essa designato. Salvo diverso accordo tra le autorità competenti degli Stati contraenti, il costo del Presidente del collegio arbitrale e le altre spese associate alla conduzione della procedura arbitrale sono a carico degli Stati contraenti in parti uguali.[^59]
+
+<sup>12.</sup>
+
+Le disposizioni dei paragrafi 5–11 non sono applicabili ai casi seguenti:
+
+- a) ai casi di cui al paragrafo 3 dell’articolo 4; e
+- b) ai casi di rettifiche degli utili nelle circostanze menzionate nel paragrafo 1 dell’articolo 9 concernente i beni immateriali di difficile valutazione, se queste rettifiche sono effettuate in un anno fiscale per il quale gli utili possono essere sottoposti a tale rettifica in virtù delle disposizioni in materia di prescrizione previste dalla legislazione dello Stato contraente che effettua la rettifica e in virtù delle disposizioni del paragrafo 3 dell’articolo 9, ma la rettifica riguarda transazioni con beni immateriali di difficile valutazione eseguite in un altro anno fiscale per il quale non è ammessa una rettifica degli utili in virtù di queste disposizioni.[^60]
+
+###### Art. 25A[^61]
 
 <sup>1.</sup> Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente Convenzione oppure per l’applicazione o l’esecuzione della legislazione interna relativa alle imposte di ogni natura e denominazione riscosse per conto degli Stati contraenti, delle loro suddivisioni politiche o enti locali nella misura in cui l’imposizione prevista non sia contraria alla Convenzione. Lo scambio di informazioni non è limitato dagli articoli 1 e 2.
 
-<sup>2.</sup> Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e le autorità amministrative) che si occupano dell’accertamento o della riscossione delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale oppure della decisione di ricorrere a rimedi giuridici inerenti a queste imposte. Tali persone o autorità possono utilizzare le informazioni unicamente per questi fini. Possono rivelarle nell’ambito di una procedura giudiziaria pubblica o in una decisione giudiziaria.
+<sup>2.</sup> Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e le autorità amministrative) che si occupano dell’accertamento o della riscossione delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale, della decisione di ricorrere a rimedi giuridici inerenti a queste imposte oppure pure della vigilanza su dette persone o autorità. Tali persone o autorità possono utilizzare le informazioni unicamente per questi fini. Possono rivelarle nell’ambito di una procedura giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno Stato contraente può utilizzare ad altri fini le informazioni ricevute, se tali informazioni possono essere impiegate per tali altri fini secondo la legislazione di entrambi gli Stati e se l’autorità competente dello Stato richiesto ne ha approvato l’impiego.[^62]
 
 <sup>3.</sup>
 
@@ -525,9 +538,9 @@ I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo
 
 <sup>4.</sup> Qualora, ai sensi del presente articolo, uno Stato contraente chieda informazioni, l’altro Stato contraente usa le possibilità a sua disposizione al fine di ottenere le informazioni richieste, anche qualora queste informazioni non gli siano utili a fini fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di comunicare informazioni a uno Stato contraente unicamente poggiandosi sul fatto che queste ultime non presentano per lui alcun interesse per la sua legislazione fiscale nazionale.
 
-<sup>5.</sup> In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel senso che permettono a uno Stato contraente di rifiutare di comunicare informazioni unicamente perché queste sono detenute da una banca, un altro istituto finanziario, un mandatario o una persona operante come agente o fiduciario oppure perché dette informazioni si rifanno ai diritti di proprietà di una persona. Nonostante le disposizioni del paragrafo 3 o le disposizioni contrarie del diritto interno, le autorità fiscali dello Stato richiesto sono autorizzate a divulgare le informazioni menzionate in questo paragrafo.
+<sup>5.</sup> In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel senso che permettono a uno Stato contraente di rifiutare di comunicare informazioni unicamente perché queste sono detenute da una banca, un altro istituto finanziario, un mandatario o una persona operante come agente o fiduciario oppure perché dette informazioni si rifanno ai diritti di proprietà di una persona. ...[^63]
 
-###### Art. 26[^34]
+###### Art. 26[^64]
 
 <sup>1.</sup> Le disposizioni della presente Convenzione non pregiudicano i privilegi fiscali di cui beneficiano i membri di missioni diplomatiche o di rappresentanze consolari in virtù delle regole generali del diritto internazionale o di accordi particolari.
 
@@ -562,11 +575,10 @@ La presente convenzione rimane in vigore a tempo indeterminato. Essa può, però
 
 Fatto a Tokio il 19 gennaio 1971 in sei esemplari originali, due in lingua tedesca, due in lingua giapponese e due in lingua inglese, i quali tutti fanno ugualmente fede; qualora si diano interpretazioni differenti del testo in lingua tedesca e di quello in lingua giapponese, il testo in lingua inglese è decisivo.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo del Giappone: |
+| Per il <br>Consiglio federale svizzero: Emil Stadelhofer | Per il <br>Governo del Giappone: Küchi Aichi |
 |---|---|
-| Emil Stadelhofer | Kiichi Aichi |
 
-Articolo 21 paragrafi 2 e 3 del Protocollo del 21 maggio 2010
+# Articolo 21 paragrafi 2 e 3 del Protocollo del 21 maggio 2010[^65]
 
 2. La Convenzione si applicherà:
 
@@ -576,27 +588,51 @@ Articolo 21 paragrafi 2 e 3 del Protocollo del 21 maggio 2010
 
 3. Lo scambio di informazioni secondo le disposizioni dell’articolo 25A della Convenzione, così come previsto dal Protocollo di modifica, è accordato per gli anni fiscali dal 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del Protocollo di modifica, o dopo tale data.
 
-# Protocollo[^35]
+# Articolo 19 paragrafi 2 a 4 del Protocollo del 16 giugno 2021[^66]
+
+2. Il Protocollo si applicherà:
+
+- a)
+  in Giappone:
+  - (i) con riferimento alle imposte prelevate sulla base di un anno fiscale, alle imposte per tutti gli anni fiscali che iniziano il 1° gennaio dell’anno civile che segue l’entrata in vigore del Protocollo, o dopo tale data,
+  - (ii) con riferimento alle imposte che non sono prelevate sulla base di un anno fiscale, alle imposte prelevate il 1° gennaio dell’anno civile che segue l’entrata in vigore del Protocollo, o dopo tale data;
+- b)
+  in Svizzera:
+  - (i) con riferimento alle imposte prelevate alla fonte, agli importi pagati o accreditati il 1° gennaio dell’anno civile che segue l’anno di entrata in vigore del Protocollo,
+  - (ii) con riferimento alle altre imposte, per gli anni fiscali che iniziano il 1° gennaio dell’anno civile che segue l’anno di entrata in vigore del Protocollo, o dopo tale data.
+
+3. Nonostante le disposizioni del paragrafo 2, le disposizioni del paragrafo 1 dell’articolo 25 della Convenzione nel tenore modificato dal paragrafo 1 dell’articolo 16 del presente Protocollo si applicano dalla data di entrata in vigore del Protocollo, indipendentemente dalla data alla quale sono prelevate le imposte e dall’anno fiscale a cui si riferiscono le imposte.
+
+4. Nonostante le disposizioni del paragrafo 2, le disposizioni dei paragrafi 5–12 dell’articolo 25 della Convenzione nel tenore modificato dal paragrafo 2 dell’articolo 16 del presente Protocollo si applicano dalla data di entrata in vigore del presente Protocollo:
+
+- a) con riferimento ai casi che sono oggetto di esame da parte delle autorità competenti degli Stati contraenti alla data di entrata in vigore del Protocollo. Per questi casi, le questioni non risolte che ne derivano non possono essere sottoposte ad arbitrato prima della scadenza di un termine di tre anni a decorrere dalla data di entrata in vigore del Protocollo;
+- b) con riferimento ai casi che sono oggetto di esame da parte delle autorità competenti degli Stati contraenti dopo la data di entrata in vigore del Protocollo.
+
+# Protocollo[^67]
 
 All’atto della firma del Protocollo che modifica la Convenzione del 19 gennaio 1971 tra la Confederazione Svizzera e il Giappone intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito, il Consiglio federale svizzero e il Governo del Giappone hanno convenuto le seguenti disposizioni, che sono parte integrante della Convenzione:
 
 1. Per tutta la Convenzione:
 
-Non è accordato alcuno sgravio in virtù della Convenzione se lo scopo principale di una persona che crea o cede un diritto oppure una proprietà, e per cui è stato pagato un reddito, è di ottenere in tal modo i vantaggi della Convenzione.
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di sostanza, se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
 
 2. Ad art. 3 cpv. 1 lett. k della Convenzione:
 
 Resta inteso che una cassa pensioni o un’istituzione di previdenza è esentata dall’imposta sul reddito per le attività di cui al numero (ii) della presente lettera, anche se questo reddito è soggiace all’imposta secondo gli articoli 8 o 10-2 della legge giapponese sulle imprese (legge n. 34 del 1965) o secondo l’articolo 20 paragrafo 1 delle disposizioni complementari di questa legge.
 
-3. Ad art. 10 della Convenzione:
+3. Ad art. 7 par. 3 e art. 9 par. 2 della Convenzione:
 
-La lettera a del paragrafo 2 e la lettera a del paragrafo 3 del presente articolo non sono applicabili nel caso di dividendi pagati da una società che ha il diritto di dedurre i dividendi versati dal reddito imponibile nello Stato contraente di cui è residente.
+Resta inteso che uno Stato contraente deve eseguire una rettifica in virtù del paragrafo 3 dell’articolo 7 o del paragrafo 2 dell’articolo 9 della Convenzione soltanto se questo Stato ritiene che la rettifica eseguita dall’altro Stato contraente sia giustificata sia in base al principio contenuto nel paragrafo 2 dell’articolo 7 o nel paragrafo 1 dell’articolo 9 della Convenzione sia in riferimento all’importo determinato secondo questo principio.
 
-4. Ad art. 11 par. 3 e 22A della Convenzione:
+4. Ad art. 10 della Convenzione:
+
+La lettera a del paragrafo 3 del presente articolo non é applicabili nel caso di dividendi pagati da una società che ha il diritto di dedurre i dividendi versati dal reddito imponibile nello Stato contraente di cui è residente.
+
+5. Ad art. 22A della Convenzione:
 
 Resta inteso che il termine «assicurazione» include la riassicurazione.
 
-5. Ad art. 25A della Convenzione:
+6. Ad art. 25A della Convenzione:
 
 - a. Le disposizioni del presente articolo non possono essere interpretate nel senso di imporre a uno Stato contraente l’obbligo di fornire informazioni se l’altro Stato contraente non ha esaurito le fonti abituali di informazioni previste dalla sua legislazione e dalla sua prassi amministrativa, eccetto quelle che comportano difficoltà sproporzionate.
 - b. Resta inteso che lo scambio di informazioni previsto in questo articolo non comprende alcun provvedimento finalizzato alla ricerca generalizzata e indiscriminata di informazioni («fishing expedition»).
@@ -617,13 +653,12 @@ Il presente Protocollo entra in vigore lo stesso giorno del Protocollo che modif
 
 Fatto in duplice esemplare a Berna, il 21 maggio 2010, nelle lingue tedesca, giapponese e inglese, tutti i testi facenti egualmente fede. In caso di divergenza d’interpretazione farà stato il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo del Giappone: |
+| Per il <br>Consiglio federale svizzero: Hans-Rudolf Merz | Per il <br>Governo del Giappone: Ichiro Komatsu |
 |---|---|
-| Hans-Rudolf Merz | Ichiro Komatsu |
 
-# Scambio di lettere del 21 maggio 2010[^36] <br>tra il Consiglio federale svizzero e il Governo del Giappone <br>concernente la Convenzione intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito firmata a Tokio il 19 gennaio 1971, nella versione conforme al Protocollo firmato in data odierna
+# Scambio di lettere del 21 maggio 2010[^68] <br>tra il Consiglio federale svizzero e il Governo del Giappone <br>concernente la Convenzione intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito firmata a Tokio il 19 gennaio 1971, nella versione conforme al Protocollo firmato in data odierna
 
-Traduzione*[^37]*
+Traduzione
 
 Berna, 21 maggio 2010
 
@@ -661,10 +696,10 @@ Resta inteso che l’espressione «cassa pensioni o istituzione di previdenza» 
   - (xii) Small Enterprise Mutual Relief Projects Law (Law No. 102 of 1965), e
   - (xiii) Cabinet Order of Income Tax Law (Cabinet Order No. 96 of 1965); e
 - b. in Svizzera, tutti i piani e modelli secondo
-  - (i) la legge federale del 20 dicembre 1946[^38] su l’assicurazione per la vecchiaia e per i superstiti;
-  - (ii) la legge federale del 19 giugno 1959[^39] su l’assicurazione per l’invalidità,
-  - (iii) la legge federale del 6 ottobre 2006[^40] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
-  - (iv) la legge federale del 25 giugno 1982[^41] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e
+  - (i) la legge federale del 20 dicembre 1946[^69] su l’assicurazione per la vecchiaia e per i superstiti;
+  - (ii) la legge federale del 19 giugno 1959[^70] su l’assicurazione per l’invalidità,
+  - (iii) la legge federale del 6 ottobre 2006[^71] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
+  - (iv) la legge federale del 25 giugno 1982[^72] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e
   - (v) le forme previdenziali riconosciute della previdenza individuale vincolata equiparabili alla previdenza professionale secondo l’articolo 82 della legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 Resta inoltre inteso che l’espressione «cassa pensioni o istituzione di previdenza» comprende i fondi di investimento e trust a condizione che tutte le parti di questi fondi e trust siano tenute da casse pensioni o istituzioni di previdenza.
@@ -690,11 +725,11 @@ Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.
 |  | Hans-Rudolf Merz <br>Capo del Dipartimento federale delle finanze della Confederazione Svizzera |
 |---|---|
 
-# Scambio di lettere del 15 maggio 2012[^42] <br>tra il Consiglio federale svizzero e il Governo del Giappone<br>concernente la Convenzione tra la Confederazione Svizzera e <br>il Giappone intesa a evitare la doppia imposizione <br>nel campo delle imposte sul reddito firmata a Tokyo il 19 gennaio 1971, nel tenore modificato dal Protocollo firmato a Berna il 21 maggio 2010
+# Scambio di lettere del 15 maggio 2012[^73] <br>tra il Consiglio federale svizzero e il Governo del Giappone<br>concernente la Convenzione tra la Confederazione Svizzera e <br>il Giappone intesa a evitare la doppia imposizione <br>nel campo delle imposte sul reddito firmata a Tokyo il 19 gennaio 1971, nel tenore modificato dal Protocollo firmato a Berna il 21 maggio 2010
 
 Entrato in vigore il 15 maggio 2012
 
-Traduzione*[^43]*
+Traduzione
 
 | Kazuyoshi Umemoto | Berna, 15 maggio 2012 |
 |---|---|
@@ -709,7 +744,7 @@ Onorevole Presidente della Confederazione,
 
 ho l’onore di confermare la sua lettera del 15 maggio 2012 del seguente tenore:
 
-«In riferimento alla Convenzione tra la Confederazione Svizzera e il Giappone intesa a evitare la doppia imposizione nel campo delle imposte sul reddito firmata a Tokyo il 19 gennaio 1971, nel tenore modificato dal Protocollo firmato a Berna il 21 maggio 2010[^44] (di seguito «la Convenzione») nonché al Protocollo parte integrante della Convenzione firmato a Berna il 21 maggio 2010 (di seguito «il Protocollo»), ho l’onore di confermare, in nome del Consiglio federale svizzero, l’Accordo seguente tra il Consiglio federale svizzero e il Governo del Giappone:
+«In riferimento alla Convenzione tra la Confederazione Svizzera e il Giappone intesa a evitare la doppia imposizione nel campo delle imposte sul reddito firmata a Tokyo il 19 gennaio 1971, nel tenore modificato dal Protocollo firmato a Berna il 21 maggio 2010[^74] (di seguito «la Convenzione») nonché al Protocollo parte integrante della Convenzione firmato a Berna il 21 maggio 2010 (di seguito «il Protocollo»), ho l’onore di confermare, in nome del Consiglio federale svizzero, l’Accordo seguente tra il Consiglio federale svizzero e il Governo del Giappone:
 
 In riferimento alle richieste di assistenza amministrativa secondo l’articolo 25*a* della Convenzione resta inteso che:
 
@@ -725,11 +760,11 @@ Voglia gradire, onorevole Presidente della Confederazione, l’espressione della
 |  | Kazuyoshi Umemoto |
 |---|---|
 
-# Scambio di lettere[^45] <br>tra il Consiglio federale svizzero e il Governo del Giappone <br>concernente la Convenzione tra la Confederazione Svizzera e <br>il Giappone intesa ad evitare la doppia imposizione nel campo <br>delle imposte sul reddito firmata il 19 gennaio 1971 a Tokio nel tenore modificato dal Protocollo firmato il 21 maggio 2010 a Berna
+# Scambio di lettere[^75] <br>tra il Consiglio federale svizzero e il Governo del Giappone <br>concernente la Convenzione tra la Confederazione Svizzera e <br>il Giappone intesa ad evitare la doppia imposizione nel campo <br>delle imposte sul reddito firmata il 19 gennaio 1971 a Tokio nel tenore modificato dal Protocollo firmato il 21 maggio 2010 a Berna
 
 Concluso il 7 settembre 2012 <br>Entrato in vigore il 7 settembre 2012
 
-Traduzione*[^46]*
+Traduzione
 
 | Eveline Widmer-Schlumpf <br>Presidente della Confederazione <br>Capo del Dipartimento federale <br>delle finanze | Berna, 7 settembre 2012 |
 |---|---|
@@ -739,7 +774,7 @@ Eccellenza,
 
 Ho l’onore di confermare il ricevimento della nota di Sua Eccellenza in data odierna del seguente tenore:
 
-«In riferimento alla Convenzione tra la Confederazione Svizzera e il Giappone intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito firmata il 19 gennaio 1971[^47] a Tokio nel tenore modificato dal Protocollo firmato il 21 maggio 2010[^48] a Berna (di seguito «la Convenzione»), ho l’onore di confermare, in nome del Governo del Giappone, l’accordo seguente tra i due Governi:
+«In riferimento alla Convenzione tra la Confederazione Svizzera e il Giappone intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito firmata il 19 gennaio 1971[^76] a Tokio nel tenore modificato dal Protocollo firmato il 21 maggio 2010[^77] a Berna (di seguito «la Convenzione»), ho l’onore di confermare, in nome del Governo del Giappone, l’accordo seguente tra i due Governi:
 
 In riferimento al paragrafo 4 dell’articolo 11 della Convenzione resta inteso che la «Japan Bank for International Cooperation» sia considerata un ente ai sensi del sottoparagrafo (v) lettera a del paragrafo 4 dell’articolo 11 della Convenzione.
 
@@ -752,13 +787,13 @@ Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.
 |  | Eveline Widmer-Schlumpf |
 |---|---|
 
-# Scambio di lettere[^49] <br>tra il Consiglio federale svizzero e il Governo del Giappone <br>concernente la Convenzione tra la Confederazione Svizzera e <br>il Giappone intesa ad evitare la doppia imposizione nel campo <br>delle imposte sul reddito firmata il 19 gennaio 1971 a Tokio nel tenore modificato dal Protocollo firmato il 21 maggio 2010 a Berna
+# Scambio di lettere[^78] <br>tra il Consiglio federale svizzero e il Governo del Giappone <br>concernente la Convenzione tra la Confederazione Svizzera e <br>il Giappone intesa ad evitare la doppia imposizione nel campo <br>delle imposte sul reddito firmata il 19 gennaio 1971 a Tokio nel tenore modificato dal Protocollo firmato il 21 maggio 2010 a Berna
 
 Concluso il 7 settembre 2012
 
 Entrato in vigore il 7 settembre 2012
 
-Traduzione*[^50]*
+Traduzione
 
 | Kazuyoshi Umemoto<br>Ambasciatore del Giappone <br>in Svizzera<br>Berna | Berna, 7 settembre 2012 |
 |---|---|
@@ -768,7 +803,7 @@ Onorevole Presidente della Confederazione,
 
 Ho l’onore di confermare la sua lettera odierna del seguente tenore:
 
-«In riferimento al Protocollo firmato il 21 maggio 2010 a Berna che modifica la Convenzione tra la Confederazione Svizzera e il Giappone intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito firmata il 19 gennaio 1971[^51] a Tokio, nel tenore modificato dal Protocollo firmato a Berna il 21 maggio 2010[^52] (di seguito «la Convenzione»), nonché al Protocollo parte integrante della Convenzione firmato a Berna il 21 maggio 2010 (di seguito «il Protocollo») ho l’onore di confermare, in nome del Consiglio federale Svizzero, l’accordo seguente tra i due Governi:
+«In riferimento al Protocollo firmato il 21 maggio 2010 a Berna che modifica la Convenzione tra la Confederazione Svizzera e il Giappone intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito firmata il 19 gennaio 1971[^79] a Tokio, nel tenore modificato dal Protocollo firmato a Berna il 21 maggio 2010[^80] (di seguito «la Convenzione»), nonché al Protocollo parte integrante della Convenzione firmato a Berna il 21 maggio 2010 (di seguito «il Protocollo») ho l’onore di confermare, in nome del Consiglio federale Svizzero, l’accordo seguente tra i due Governi:
 
 In riferimento alla lettera c) del numero 5 del Protocollo resta inteso che è possibile rispondere a una richiesta di assistenza amministrativa anche quando è possibile identificare il presunto detentore delle informazioni con altre informazioni trasmesse dallo Stato richiedente, oltre a quelle richieste sulla base dei sottoparagrafi (i)–(iv) della lettera c) del numero 5 del Protocollo.
 
@@ -781,55 +816,114 @@ Voglia gradire, onorevole Presidente della Confederazione, l’espressione della
 |  | Kazuyoshi Umemoto |
 |---|---|
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RU 1971 1724
-[^3]: Nuovo testo giusta l’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
+# Scambio di lettere[^81]<br>tra il Consiglio federale svizzero e il Governo del Giappone <br>concernente la Convenzione intesa ad evitare la doppia imposizione <br>nel campo delle imposte sul reddito firmata il 19 gennaio 1971 <br>a Tokio nel tenore modificato dal Protocollo firmato <br>in data odierna a Berna
+
+Entrato in vigore il 30 novembre 2022
+
+Traduzione
+
+|  | Berna, 16 luglio 2021 Kojiro Shiraish Ambasciatore straordinario e<br>plenipotenziario del Giappone in Svizzera |
+|---|---|
+
+Eccellenza,
+
+ho l’onore di confermare il ricevimento della lettera di Sua Eccellenza in data odierna del seguente tenore:
+
+«Ho l’onore di riferirmi al Protocollo firmato in data odierna («Protocollo del 2021»), alla Convenzione del 19 gennaio 1971 tra la Confederazione Svizzera e il Giappone intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito nel tenore modificato dal Protocollo firmato il 21 maggio a Berna e dal Protocollo del 2021 («Convenzione») e all’accordo concluso nel quadro dello scambio di lettere del 21 maggio 2010 tra il Consiglio federale svizzero e il Governo del Giappone concernente l’imposizione («scambio di lettere del 2010»), e di sottoporle, in nome del Governo del Giappone, le proposte seguenti:
+
+1. Le disposizioni del paragrafo 2 dello scambio di lettere del 2010 non sono più valide per le imposte alle quali il Protocollo del 2021 è applicabile conformemente alle relative disposizioni del paragrafo 2 dell’articolo 19.
+
+2. In riferimento alla lettera b) del paragrafo 12 dell’articolo 25 della Convenzione:
+
+Resta inteso che una rettifica degli utili nelle circostanze menzionate nel paragrafo 1 dell’articolo 9 della Convenzione concernente i beni immateriali di difficile valutazione si riferisce a una rettifica degli utili eseguita conformemente al capitolo VI D.4 delle Linee guida dell’OCSE sui prezzi di trasferimento per le imprese multinazionali e le amministrazioni fiscali di luglio 2017 o conformemente a una versione aggiornata di queste Linee guida.
+
+Nella misura in cui il Consiglio federale svizzero approva le suddette proposte, ho l’onore di proporre che la presente lettera e la risposta di Sua Eccellenza siano considerate quale accordo tra i due Governi che entra in vigore il giorno dell’entrata in vigore del Protocollo del 2021.»
+
+Il Consiglio federale svizzero approva le suddette proposte. Ho l’onore di confermare che la lettera di Sua Eccellenza e la presente lettera sono considerate quale accordo tra i due Governi che entra in vigore contemporaneamente al Protocollo firmato in data odierna.
+
+Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.
+
+|  | Stefan Flückiger Ambasciatore<br>Sostituto della Segreteria di Stato <br>per le questioni finanziarie internazionali |
+|---|---|
+
+[^1]: RU 1971 1724
+[^2]: Nuovo testo giusta l’art. 1 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^3]: Nuovo testo giusta l’art. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
 [^4]: Nuovo testo giusta l’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^5]: Introdotta dall’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^6]: Introdotta dall’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^7]: Introdotta dall’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^8]: Nuovo testo giusta l’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^9]: Nuovo testo giusta l’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^10]: Introdotto dall’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^11]: Introdotto dall’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^12]: Introdotta dall’art. 3 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^13]: Nuovo testo giusta l’art. 3 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^14]: Originario n. 6
-[^15]: Originario n. 7
-[^16]: Nuovo testo giusta l’art. 4 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^17]: Nuovo testo giusta l’art. 5 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^18]: Nuovo testo giusta l’art. 6 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^19]: Nuovo testo giusta l’art. 7 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^20]: RS 831.10
-[^21]: Nuovo testo giusta l’art. 8 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^22]: Nuovo testo giusta l’art. 9 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^23]: Nuova espressione giusta l’art. 10 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^24]: Nuovo testo giusta l’art. 11 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^25]: Abrogato dall’art. 12 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, con effetto dal 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^26]: Introdotto dall’art. 13 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^27]: Nuovo testo giusta l’art. 14 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^28]: Introdotto dall’art. 15 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^29]: Nuovo testo giusta l’art. 16 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^30]: Nuovo testo giusta l’art. 17 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^31]: Nuovo testo giusta l’art. 17 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^32]: Nuovo testo giusta l’art. 18 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^33]: Introdotto dall’art. 19 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^34]: Nuovo testo giusta l’art. 20 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381 6379; FF 2010 5187).
-[^35]: RU 2011 6381 6379; FF 2010 5187
-[^36]: RU 2011 6381 6379; FF 2010 5187
-[^37]: Dal testo originale inglese.
-[^38]: RS 831.10
-[^39]: RS 831.20
-[^40]: RS 831.30
-[^41]: RS 831.40
-[^42]: RU 2012 4475
-[^43]: Traduzione dal testo originale inglese.
-[^44]: RU 2011 6381
-[^45]: RU 2012 6267
-[^46]: Traduzione dal testo originale inglese.
-[^47]: RS 0.672.946.31
-[^48]: RU 2011 6381
-[^49]: RU 2012 6269
-[^50]: Traduzione dal testo originale inglese.
-[^51]: RS 0.672.946.31
-[^52]: RU 2011 6381
+[^5]: Nuovo testo giusta l’art. 3 par. 1 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^6]: Introdotta dall’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^7]: Introdotta dall’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^8]: Nuovo testo giusta l’art. 3 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^9]: Introdotta dall’art. 1 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^10]: Nuovo testo giusta l’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^11]: Nuovo testo giusta l’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^12]: Introdotto dall’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^13]: Introdotto dall’art. 2 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^14]: Abrogata dall’art. 4 par. 1 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, con effetto dal 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^15]: Introdotto dall’art. 4 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^16]: Introdotta dall’art. 3 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^17]: Originario par. 3.
+[^18]: Originario par. 4. Nuovo testo giusta l’art. 3 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011 (RU 2011 6381, 6379; FF 2010 5187). Aggiornato dall’art. 4 par. 3 e 4 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^19]: Originario par. 5
+[^20]: Originario par. 6
+[^21]: Nuovo testo giusta l’art. 4 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^22]: Nuovo testo giusta l’art. 5 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^23]: Nuovo testo giusta l’art. 5 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^24]: Nuovo testo giusta l’art. 6 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^25]: Nuovo testo giusta l’art. 6 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^26]: Nuovo testo giusta l’art. 7 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^27]: Nuovo testo giusta l’art. 7 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^28]: Nuovo testo giusta l’art. 7 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^29]: Nuovo testo giusta l’art. 8 par. 1 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^30]: Nuovo testo giusta l’art. 8 par. 1 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^31]: Originario par. 5.
+[^32]: Originario par. 6. Aggiornato dall’art. 8 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^33]: Originario par. 7.
+[^34]: Originario par. 8.
+[^35]: Originario par. 9.
+[^36]: Nuovo testo giusta l’art. 8 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^37]: Nuovo testo giusta l’art. 9 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^38]: Nuova espr. giusta l’art. 10 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^39]: Nuovo testo giusta l’art. 9 par. 1 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^40]: Nuovo testo giusta l’art. 9 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^41]: Nuovo testo giusta l’art. 10 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^42]: Nuovo testo giusta l’art. 11 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^43]: Abrogato dall’art. 12 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, con effetto dal 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^44]: Nuovo testo giusta l’art. 11 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^45]: Introdotto dall’art. 13 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011 (RU 2011 6381, 6379; FF 2010 5187). Nuovo testo giusta l’art. 12 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^46]: Nuovo testo giusta l’art. 14 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^47]: Introdotto dall’art. 15 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011 (RU 2011 6381, 6379; FF 2010 5187). Aggiornato dall’art. 13 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^48]: Nuovo testo giusta l’art. 16 del Prot. del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^49]: Introdotto dall’art. 14 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^50]: Nuovo testo giusta l’art. 17 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^51]: Nuovo testo giusta l’art. 17 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, (RU 2011 6381, 6379; FF 2010 5187). Aggiornato dall’art. 15 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^52]: Nuovo testo giusta l’art. 16 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^53]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^54]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^55]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^56]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^57]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^58]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^59]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^60]: Introdotto dall’art 16 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^61]: Introdotto dall’art. 19 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^62]: Nuovo testo giusta dall’art 17 par. 1 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^63]: Per abrogato dall’art 17 par. 2 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, con effetto dal 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^64]: Nuovo testo giusta l’art. 20 del Prot. del 21 mag. 2010, approvato dall’AF il 17 giu. 2011, entrato in vigore il 30 dic. 2011 (RU 2011 6381, 6379; FF 2010 5187).
+[^65]: RU 2011 6381, 6379; FF 2010 5187
+[^66]: RU 2022 686, 685; FF 2021 2830
+[^67]: RU 2011 6381, 6379; FF 2010 5187. Aggiornato dall’art. 18 del Prot. del 16 lug. 2021, approvato dall’AF il 17 giu. 2022, entrato in vigore il 30 nov. 2022 (RU 2022 686, 685; FF 2021 2830).
+[^68]: RU 2011 6381 6379; FF 2010 5187
+[^69]: RS 831.10
+[^70]: RS 831.20
+[^71]: RS 831.30
+[^72]: RS 831.40
+[^73]: RU 2012 4475
+[^74]: RU 2011 6381
+[^75]: RU 2012 6267
+[^76]: RS 0.672.946.31
+[^77]: RU 2011 6381
+[^78]: RU 2012 6269
+[^79]: RS 0.672.946.31
+[^80]: RU 2011 6381
+[^81]: RU 2022 686, 685; FF 2021 2830
