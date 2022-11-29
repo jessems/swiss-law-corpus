@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3303/show_as_json"
+version: "2022-11-30"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 01.06.2022)
+vom 24.10.1979 (Stand 30.11.2022)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -734,7 +734,15 @@ als Reglement:[^7]
 
 ###### Art. 68\* Sessionen a) ordentliche
 
-<sup>1</sup> Der Kantonsrat versammelt sich zu ordentlichen Sessionen in der Regel im Juni, im September, im November, im Februar und im April.\*
+<sup>1</sup> Der Kantonsrat versammelt sich viermal jährlich zu ordentlichen Sessionen, im letzten Jahr der Amtsdauer zusätzlich zu einer Aufräumsession.\*
+
+<sup>1<sup>bis</sup></sup> Die ordentlichen Sessionen finden in der Regel wie folgt statt:\*
+
+- a) Frühjahrssession: Anfang März;
+- b) Sommersession: Anfang Juni;
+- c) Herbstsession: Mitte September;
+- d) Wintersession: Anfang Dezember;
+- e) Aufräumsession: Anfang Mai.
 
 <sup>2</sup> Das Präsidium legt auf wenigstens vier Jahre fest, wann die ordentlichen Sessionen beginnen.
 
@@ -760,15 +768,15 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Session dauert höchstens drei Tage.
 
-<sup>2</sup> Das Präsidium gibt die Sessionsdauer frühzeitig, spätestens mit dem Geschäftsverzeichnis bekannt.
+<sup>2</sup> Das Präsidium gibt spätestens an der Session die maximale Dauer der nächsten Session bekannt.\*
 
 ###### Art. 72\* Sitzungen a) Dauer
 
-<sup>1</sup> Die erste Sitzung der Session beginnt am Montag um 14.15 Uhr und dauert bis 18.00 Uhr. Zur ersten Sitzung einer Amtsdauer versammelt sich der Kantonsrat um 10.00 Uhr, um die Rechtspflegekommission zu bestellen.
+<sup>1</sup> Die erste Sitzung der Session beginnt am Montag um 14.00 Uhr und dauert bis 18.00 Uhr. Zur ersten Sitzung einer Amtsdauer versammelt sich der Kantonsrat um 10.00 Uhr, um die Rechtspflegekommission zu bestellen.\*
 
-<sup>2</sup> An den folgenden Tagen beginnen die Sitzungen um 08.30 Uhr und dauern bis 17.00 Uhr. Sie können durch Pausen unterbrochen werden.
+<sup>2</sup> An den folgenden Tagen beginnen die Sitzungen um 08.30 Uhr und dauern bis 17.00 Uhr, ausgenommen vom Präsidium verkürzte Sitzungen. Die Sitzungen können durch Pausen unterbrochen werden.\*
 
-<sup>3</sup> Der Präsident kann die Sitzung um höchstens eine Stunde verlängern. Der Rat kann weitere Verlängerungen und zusätzliche Sitzungen beschliessen.
+<sup>3</sup> Der Rat kann Verlängerungen und zusätzliche Sitzungen beschliessen.\*
 
 <sup>4</sup> Eine halbe Stunde vor Beginn der Sitzung wird mit einer Glocke der Kathedrale geläutet.
 
@@ -1483,7 +1491,7 @@ als Reglement:[^7]
 - a) ausserhalb der Sitzungstage des Kantonsrates;
 - b) an einem Sitzungstag des Kantonsrates.
 
-<sup>2</sup> Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag je Jahr entschädigt.
+<sup>2</sup> Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag sowie eine zusätzliche Fraktionssitzung je Jahr entschädigt.\*
 
 <sup>3</sup> Zur Vorbereitung der Beratung anspruchsvoller Vorlagen kann das Präsidium die Ausrichtung der Entschädigung für eine zusätzliche Fraktionssitzung beschliessen.
 
@@ -1773,10 +1781,16 @@ nGS 14–85
 | Gliederungstitel 3. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 68 | geändert | 46–99 | 28.09.2011 | 01.06.2012 |
 | Art. 68, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 68, Abs. 1 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
+| Art. 68, Abs. 1<sup>bis</sup> | eingefügt | 2022-063 | 30.11.2022 | 30.11.2022 |
 | Art. 69 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 70 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 71 | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
+| Art. 71, Abs. 2 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
 | Art. 72 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 72, Abs. 1 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
+| Art. 72, Abs. 2 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
+| Art. 72, Abs. 3 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
 | Art. 73 | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 75 | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 75, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
@@ -1932,6 +1946,7 @@ nGS 14–85
 | Art. 156 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 156, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 158 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 158, Abs. 2 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
 | Art. 158<sup>bis</sup> | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 158<sup>ter</sup> | eingefügt | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 158<sup>ter</sup>, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
@@ -2346,6 +2361,13 @@ nGS 14–85
 | 01.12.2021 | 01.01.2022 | Art. 49<sup>bis</sup> | eingefügt | 2021-091 |
 | 01.12.2021 | 01.06.2022 | Art. 143, Abs. 3 | geändert | 2021-092 |
 | 01.12.2021 | 01.06.2022 | Art. 143, Abs. 3<sup>bis</sup> | eingefügt | 2021-092 |
+| 30.11.2022 | 30.11.2022 | Art. 68, Abs. 1 | geändert | 2022-063 |
+| 30.11.2022 | 30.11.2022 | Art. 68, Abs. 1<sup>bis</sup> | eingefügt | 2022-063 |
+| 30.11.2022 | 30.11.2022 | Art. 71, Abs. 2 | geändert | 2022-063 |
+| 30.11.2022 | 30.11.2022 | Art. 72, Abs. 1 | geändert | 2022-063 |
+| 30.11.2022 | 30.11.2022 | Art. 72, Abs. 2 | geändert | 2022-063 |
+| 30.11.2022 | 30.11.2022 | Art. 72, Abs. 3 | geändert | 2022-063 |
+| 30.11.2022 | 30.11.2022 | Art. 158, Abs. 2 | geändert | 2022-063 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
