@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218980/de"
+version: "2022-11-30"
+source: "https://www.lexfind.ch/tolv/223392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 131.11
 
 Geschäftsreglement des Kantonsrates*
-vom 24. Oktober 1979 (Stand 1. Juni 2022)
+vom 24. Oktober 1979 (Stand 30. November 2022)
 
 Der Grosse Rat des Kantons St.Gallen
 hat den Bericht des Büros und der Fraktionspräsidenten 1 vom 21. April 19772 und
@@ -1324,13 +1324,31 @@ Art. 68*
 Sessionen
 a) ordentliche
 
-Der Kantonsrat versammelt sich zu ordentlichen Sessionen in der Regel im Juni,
-im September, im November, im Februar und im April.*
+Der Kantonsrat versammelt sich viermal jährlich zu ordentlichen Sessionen, im
+letzten Jahr der Amtsdauer zusätzlich zu einer Aufräumsession.*
 1
+
+1bis
+
+a)
+b)
+c)
+d)
+e)
+
+Die ordentlichen Sessionen finden in der Regel wie folgt statt:*
+Frühjahrssession: Anfang März;
+Sommersession: Anfang Juni;
+Herbstsession: Mitte September;
+Wintersession: Anfang Dezember;
+Aufräumsession: Anfang Mai.
 
 Das Präsidium legt auf wenigstens vier Jahre fest, wann die ordentlichen Sessionen beginnen.
 2
 
+22
+
+131.11
 Art. 69*
 1
 
@@ -1341,9 +1359,6 @@ Der Kantonsrat kann ausserordentliche Sessionen beschliessen.
 Ausserdem versammelt er sich, wenn das Präsidium oder die Regierung es anordnet oder wenn es der Kantonsrat auf Antrag aus seiner Mitte beschliesst.
 2
 
-22
-
-131.11
 Art. 70*
 
 c) Geschäftsverzeichnis
@@ -1370,7 +1385,8 @@ d) Sitzungstage
 
 Die Session dauert höchstens drei Tage.
 
-Das Präsidium gibt die Sessionsdauer frühzeitig, spätestens mit dem Geschäftsverzeichnis bekannt.
+Das Präsidium gibt spätestens an der Session die maximale Dauer der nächsten
+Session bekannt.*
 2
 
 Art. 72*
@@ -1378,18 +1394,18 @@ Art. 72*
 Sitzungen
 a) Dauer
 
-Die erste Sitzung der Session beginnt am Montag um 14.15 Uhr und dauert bis
+Die erste Sitzung der Session beginnt am Montag um 14.00 Uhr und dauert bis
 18.00 Uhr. Zur ersten Sitzung einer Amtsdauer versammelt sich der Kantonsrat
-um 10.00 Uhr, um die Rechtspflegekommission zu bestellen.
+um 10.00 Uhr, um die Rechtspflegekommission zu bestellen.*
 1
 
 An den folgenden Tagen beginnen die Sitzungen um 08.30 Uhr und dauern bis
-17.00 Uhr. Sie können durch Pausen unterbrochen werden.
+17.00 Uhr, ausgenommen vom Präsidium verkürzte Sitzungen. Die Sitzungen können durch Pausen unterbrochen werden.*
 2
 
-Der Präsident kann die Sitzung um höchstens eine Stunde verlängern. Der Rat
-kann weitere Verlängerungen und zusätzliche Sitzungen beschliessen.
 3
+
+Der Rat kann Verlängerungen und zusätzliche Sitzungen beschliessen.*
 
 Eine halbe Stunde vor Beginn der Sitzung wird mit einer Glocke der Kathedrale
 geläutet.
@@ -1402,6 +1418,9 @@ b) Tagesordnung
 Die Tagesordnung des ersten Sitzungstages einer Session wird dem Geschäftsverzeichnis beigefügt.
 1
 
+23
+
+131.11
 Die Tagesordnung der weiteren Sitzungstage wird am Vortag im Ratssaal ausgeteilt.
 2
 
@@ -1409,9 +1428,6 @@ Die Tagesordnung der weiteren Sitzungstage wird am Vortag im Ratssaal ausgeteilt
 
 Der Präsident bestimmt die Tagesordnung.
 
-23
-
-131.11
 Art. 74
 
 Entschuldigung
@@ -1472,16 +1488,17 @@ Für geführte Gruppen kann Platz reserviert werden. Die Parlamentsdienste vermi
 Zuhörer, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung stören, werden weggewiesen.
 3
 
-Art. 79*
-1
-
-Medien
-
-Den Vertretern der Medien werden soweit möglich besondere Plätze angewiesen.
-
 24
 
 131.11
+Art. 79*
+
+Medien
+
+1
+
+Den Vertretern der Medien werden soweit möglich besondere Plätze angewiesen.
+
 2
 
 Sie haben sich bei den Parlamentsdiensten zu melden.*
@@ -2751,8 +2768,8 @@ a) ausserhalb der Sitzungstage des Kantonsrates;
 b) an einem Sitzungstag des Kantonsrates.
 1
 
-Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag je Jahr
-entschädigt.
+Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag sowie
+eine zusätzliche Fraktionssitzung je Jahr entschädigt.*
 2
 
 Zur Vorbereitung der Beratung anspruchsvoller Vorlagen kann das Präsidium
@@ -4008,10 +4025,16 @@ Art. 67, Abs. 3
 Gliederungstitel 3.
 Art. 68
 Art. 68, Abs. 1
+Art. 68, Abs. 1
+Art. 68, Abs. 1bis
 Art. 69
 Art. 70
 Art. 71
+Art. 71, Abs. 2
 Art. 72
+Art. 72, Abs. 1
+Art. 72, Abs. 2
+Art. 72, Abs. 3
 Art. 73
 Art. 75
 Art. 75, Abs. 2
@@ -4020,11 +4043,6 @@ Art. 77
 Art. 78, Abs. 2
 Art. 79
 Art. 79, Abs. 2
-Art. 80
-Art. 82
-Art. 82, Abs. 3
-Art. 83
-Art. 83
 
 Änderungstyp
 eingefügt
@@ -4052,6 +4070,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -4063,11 +4082,11 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
 geändert
 geändert
-Artikeltitel geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2015-002
@@ -4124,10 +4143,16 @@ keine Angabe
 37–76
 46–99
 2016-054
+2022-063
+2022-063
 43–82
 45–83
 39–98
+2022-063
 37–76
+2022-063
+2022-063
+2022-063
 39–98
 37–1
 2019-064
@@ -4136,11 +4161,6 @@ keine Angabe
 2016-036
 37–76
 2016-036
-37–76
-37–76
-2015-002
-41–35
-2015-002
 
 18.09.2019
 18.09.2019
@@ -4155,10 +4175,16 @@ keine Angabe
 25.09.2002
 28.09.2011
 26.04.2016
+30.11.2022
+30.11.2022
 16.04.2008
 22.09.2010
 21.09.2004
+30.11.2022
 25.09.2002
+30.11.2022
+30.11.2022
+30.11.2022
 21.09.2004
 29.11.2001
 18.09.2019
@@ -4167,11 +4193,6 @@ keine Angabe
 03.06.2015
 25.09.2002
 03.06.2015
-25.09.2002
-25.09.2002
-26.11.2014
-04.04.2006
-26.11.2014
 
 18.09.2019
 18.09.2019
@@ -4186,10 +4207,16 @@ keine Angabe
 keine Angabe
 01.06.2012
 01.06.2016
+30.11.2022
+30.11.2022
 keine Angabe
 keine Angabe
 keine Angabe
+30.11.2022
 keine Angabe
+30.11.2022
+30.11.2022
+30.11.2022
 keine Angabe
 keine Angabe
 18.09.2019
@@ -4198,16 +4225,16 @@ keine Angabe
 01.06.2016
 keine Angabe
 01.06.2016
-keine Angabe
-keine Angabe
-26.11.2014
-keine Angabe
-26.11.2014
 
 53
 
 131.11
 Bestimmung
+Art. 80
+Art. 82
+Art. 82, Abs. 3
+Art. 83
+Art. 83
 Art. 83, Abs. 2, b)
 Art. 84
 Art. 84
@@ -4243,16 +4270,15 @@ Art. 106
 Art. 107
 Art. 107, Abs. 2bis
 Art. 108
-Art. 109, Abs. 1, a)
-Art. 109, Abs. 1, b)
-Art. 110, Abs. 1
-Art. 111
-Art. 111, Abs. 1
-Art. 112
 
 54
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+Artikeltitel geändert
 geändert
 geändert
 Artikeltitel geändert
@@ -4287,25 +4313,37 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
-2019-064
+37–76
+37–76
+2015-002
 41–35
 2015-002
 
 Erlassdatum
-18.09.2019
+25.09.2002
+25.09.2002
+26.11.2014
 04.04.2006
 26.11.2014
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+26.11.2014
+keine Angabe
+26.11.2014
+
+2019-064
+41–35
+2015-002
+
+18.09.2019
+04.04.2006
+26.11.2014
+
 18.09.2019
 keine Angabe
 26.11.2014
@@ -4400,12 +4438,6 @@ keine Angabe
 41–35
 2019-064
 41–65
-26–30
-26–30
-34–1
-37–76
-2016-054
-37–76
 
 26.04.2016
 25.09.2002
@@ -4413,12 +4445,6 @@ keine Angabe
 04.04.2006
 18.09.2019
 26.09.2006
-20.02.1991
-20.02.1991
-03.12.1998
-25.09.2002
-26.04.2016
-25.09.2002
 
 01.06.2016
 keine Angabe
@@ -4426,15 +4452,15 @@ keine Angabe
 keine Angabe
 18.09.2019
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2016
-keine Angabe
 
 131.11
 Bestimmung
+Art. 109, Abs. 1, a)
+Art. 109, Abs. 1, b)
+Art. 110, Abs. 1
+Art. 111
+Art. 111, Abs. 1
+Art. 112
 Art. 112, Abs. 1
 Art. 113, Abs. 2
 Art. 114
@@ -4472,12 +4498,6 @@ Gliederungstitel 3.3.1.
 Art. 130, Abs. 2
 Art. 132
 Art. 132, Abs. 1
-Gliederungstitel 3.3.2.
-Art. 133bis
-Art. 133ter
-Art. 133quater
-Gliederungstitel 3.3.3.
-Art. 133quinquies
 
 Änderungstyp
 geändert
@@ -4489,6 +4509,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -4517,14 +4543,14 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
 
 nGS-Fundstelle
+26–30
+26–30
+34–1
+37–76
+2016-054
+37–76
 2016-054
 30–2
 22–1
@@ -4562,14 +4588,14 @@ nGS-Fundstelle
 34–1
 43–82
 2019-064
-37–1
-37–1
-37–1
-41–35
-37–1
-37–1
 
 Erlassdatum
+20.02.1991
+20.02.1991
+03.12.1998
+25.09.2002
+26.04.2016
+25.09.2002
 26.04.2016
 01.12.1994
 27.11.1986
@@ -4607,14 +4633,14 @@ Erlassdatum
 03.12.1998
 16.04.2008
 18.09.2019
-29.11.2001
-29.11.2001
-29.11.2001
-04.04.2006
-29.11.2001
-29.11.2001
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
 01.06.2016
 keine Angabe
 keine Angabe
@@ -4652,17 +4678,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 18.09.2019
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 55
 
 131.11
 Bestimmung
+Gliederungstitel 3.3.2.
+Art. 133bis
+Art. 133ter
+Art. 133quater
+Gliederungstitel 3.3.3.
+Art. 133quinquies
 Art. 135, Abs. 1
 Art. 135, Abs. 1, abis)
 Art. 135, Abs. 1, b)
@@ -4700,15 +4726,16 @@ Art. 149ter
 Art. 150
 Art. 150, Abs. 1
 Art. 150, Abs. 2
-Art. 150, Abs. 3
-Art. 150, Abs. 4
-Art. 150bis
-Art. 150bis
-Art. 151
 
 56
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -4746,13 +4773,14 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
 
 nGS-Fundstelle
+37–1
+37–1
+37–1
+41–35
+37–1
+37–1
 22–1
 22–1
 30–2
@@ -4786,6 +4814,12 @@ nGS-Fundstelle
 2015-002
 
 Erlassdatum
+29.11.2001
+29.11.2001
+29.11.2001
+04.04.2006
+29.11.2001
+29.11.2001
 27.11.1986
 27.11.1986
 01.12.1994
@@ -4825,6 +4859,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.06.2016
 keine Angabe
 18.09.2019
@@ -4857,11 +4897,6 @@ keine Angabe
 37–76
 2020-038
 2020-038
-2020-038
-2020-038
-41–65
-2020-038
-37–76
 
 26.11.2014
 25.09.2002
@@ -4869,11 +4904,6 @@ keine Angabe
 25.09.2002
 19.02.2020
 19.02.2020
-19.02.2020
-19.02.2020
-26.09.2006
-19.02.2020
-25.09.2002
 
 26.11.2014
 keine Angabe
@@ -4881,14 +4911,14 @@ keine Angabe
 keine Angabe
 01.06.2020
 01.06.2020
-01.06.2020
-01.06.2020
-keine Angabe
-01.06.2020
-keine Angabe
 
 131.11
 Bestimmung
+Art. 150, Abs. 3
+Art. 150, Abs. 4
+Art. 150bis
+Art. 150bis
+Art. 151
 Art. 151
 Art. 151, Abs. 1
 Art. 151, Abs. 2
@@ -4905,6 +4935,7 @@ Art. 155
 Art. 156
 Art. 156, Abs. 1
 Art. 158
+Art. 158, Abs. 2
 Art. 158bis
 Art. 158ter
 Art. 158ter, Abs. 1
@@ -4916,7 +4947,13 @@ Art. 161
 Art. 164
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
 Artikeltitel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4944,9 +4981,26 @@ eingefügt
 
 nGS-Fundstelle
 2020-038
+2020-038
+41–65
+2020-038
+37–76
+2020-038
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.02.2020
+19.02.2020
+26.09.2006
+19.02.2020
+25.09.2002
+19.02.2020
+
+Vollzugsbeginn
+01.06.2020
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
 01.06.2020
 
 2020-038
@@ -4964,6 +5018,7 @@ Erlassdatum Vollzugsbeginn
 41–65
 2020-038
 41–65
+2022-063
 41–65
 41–65
 2020-038
@@ -4989,6 +5044,7 @@ Erlassdatum Vollzugsbeginn
 26.09.2006
 19.02.2020
 26.09.2006
+30.11.2022
 26.09.2006
 26.09.2006
 19.02.2020
@@ -5014,6 +5070,7 @@ keine Angabe
 keine Angabe
 01.06.2020
 keine Angabe
+30.11.2022
 keine Angabe
 keine Angabe
 01.06.2020
@@ -5030,12 +5087,6 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
 geändert
 
 nGS-Fundstelle
@@ -5062,19 +5113,7 @@ Art. 55
 27.11.1986
 27.11.1986
 27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-20.02.1991
-20.02.1991
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -5082,27 +5121,19 @@ keine Angabe
 Art. 59, Abs. 2
 Art. 59, Abs. 2
 Art. 64, Abs. 1
-Art. 114
-Art. 135, Abs. 1
-Art. 135, Abs. 1, abis)
-Art. 161
-Art. 64, Abs. 2
-Art. 109, Abs. 1, a)
 
 22–1
 22–1
 22–1
-22–1
-22–1
-22–1
-22–1
-26–30
-26–30
 
 57
 
 131.11
 Erlassdatum
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
 20.02.1991
 20.02.1991
 20.02.1991
@@ -5111,6 +5142,8 @@ Erlassdatum
 20.02.1991
 20.02.1991
 20.02.1991
+20.02.1991
+20.02.1991
 01.12.1994
 01.12.1994
 01.12.1994
@@ -5140,12 +5173,6 @@ Erlassdatum
 03.12.1998
 03.12.1998
 03.12.1998
-03.12.1998
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
 
 58
 
@@ -5195,6 +5222,12 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 114
+Art. 135, Abs. 1
+Art. 135, Abs. 1, abis)
+Art. 161
+Art. 64, Abs. 2
+Art. 109, Abs. 1, a)
 Art. 109, Abs. 1, b)
 Art. 119, Abs. 1
 Art. 120
@@ -5232,16 +5265,16 @@ Art. 114, Abs. 1
 Art. 120, Abs. 1
 Art. 124, Abs. 1
 Art. 130, Abs. 2
-Art. 141, Abs. 1
-Art. 75
-Gliederungstitel 3.3.1.
-Gliederungstitel 3.3.2.
-Art. 133bis
-Art. 133ter
 
 Änderungstyp
 geändert
 geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -5277,14 +5310,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+22–1
+22–1
+22–1
+22–1
 26–30
 26–30
 26–30
@@ -5293,6 +5324,8 @@ nGS-Fundstelle
 26–30
 26–30
 26–30
+26–30
+26–30
 30–2
 30–2
 30–2
@@ -5322,25 +5355,19 @@ nGS-Fundstelle
 34–1
 34–1
 34–1
-34–1
-37–1
-37–1
-37–1
-37–1
-37–1
 
 131.11
 Erlassdatum
+03.12.1998
 29.11.2001
 29.11.2001
 29.11.2001
 29.11.2001
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
 25.09.2002
 25.09.2002
 25.09.2002
@@ -5421,6 +5448,12 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 141, Abs. 1
+Art. 75
+Gliederungstitel 3.3.1.
+Gliederungstitel 3.3.2.
+Art. 133bis
+Art. 133ter
 Gliederungstitel 3.3.3.
 Art. 133quinquies
 Art. 136
@@ -5458,15 +5491,15 @@ Gliederungstitel 2.3.
 Art. 60
 Art. 61
 Gliederungstitel 3.
-Art. 72
-Art. 76
-Art. 77
-Art. 79
-Art. 80
-Art. 82
 
 Änderungstyp
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -5502,25 +5535,19 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 nGS-Fundstelle
+34–1
 37–1
 37–1
 37–1
 37–1
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
+37–1
+37–1
+37–1
+37–1
+37–1
 37–76
 37–76
 37–76
@@ -5580,6 +5607,12 @@ Erlassdatum
 25.09.2002
 25.09.2002
 25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
 26.09.2002
 21.09.2004
 21.09.2004
@@ -5594,12 +5627,6 @@ Erlassdatum
 04.04.2006
 04.04.2006
 04.04.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
 26.09.2006
 26.09.2006
 
@@ -5651,6 +5678,12 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 72
+Art. 76
+Art. 77
+Art. 79
+Art. 80
+Art. 82
 Art. 91
 Art. 93
 Art. 101
@@ -5688,14 +5721,14 @@ Art. 147bis
 Art. 149
 Art. 89
 Art. 94
-Art. 108
-Art. 115
-Art. 122
-Art. 145
-Art. 147
-Art. 150bis
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -5733,12 +5766,6 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 37–76
@@ -5763,6 +5790,12 @@ nGS-Fundstelle
 37–76
 37–76
 37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
 39–98
 39–98
 39–98
@@ -5776,12 +5809,6 @@ nGS-Fundstelle
 41–35
 41–35
 41–35
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
 41–65
 41–65
 
@@ -5791,6 +5818,12 @@ Erlassdatum
 26.09.2006
 26.09.2006
 26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
 16.04.2008
 16.04.2008
 16.04.2008
@@ -5824,12 +5857,6 @@ Erlassdatum
 22.09.2010
 22.09.2010
 22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-14.02.2011
-14.02.2011
 
 Vollzugsbeginn
 keine Angabe
@@ -5877,6 +5904,12 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 108
+Art. 115
+Art. 122
+Art. 145
+Art. 147
+Art. 150bis
 Art. 156
 Art. 158
 Art. 158bis
@@ -5914,17 +5947,17 @@ Art. 58
 Art. 66
 Art. 70
 Art. 87
-Art. 118
-Art. 124bis
-Art. 124ter
-Art. 140
-Art. 15
-Art. 106
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -5938,12 +5971,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5971,6 +5998,12 @@ nGS-Fundstelle
 41–65
 41–65
 41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
 43–82
 43–82
 43–82
@@ -6004,17 +6037,17 @@ nGS-Fundstelle
 45–83
 45–83
 45–83
-45–83
-45–83
-45–83
-45–83
-46–50
-46–50
 
 61
 
 131.11
 Erlassdatum
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+14.02.2011
+14.02.2011
 28.09.2011
 26.11.2014
 26.11.2014
@@ -6022,6 +6055,12 @@ Erlassdatum
 26.11.2014
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.06.2012
 26.11.2014
 26.11.2014
@@ -6029,6 +6068,12 @@ Vollzugsbeginn
 26.11.2014
 
 Bestimmung
+Art. 118
+Art. 124bis
+Art. 124ter
+Art. 140
+Art. 15
+Art. 106
 Art. 68
 Art. 2, Abs. 1, f)
 Art. 7, Abs. 1, cquater
@@ -6117,9 +6162,7 @@ Art. 85
 26.11.2014
 26.11.2014
 26.11.2014
-26.11.2014
 
-26.11.2014
 26.11.2014
 26.11.2014
 26.11.2014
@@ -6135,31 +6178,18 @@ Art. 93, Abs. 2
 Art. 124bis, Abs. 3
 Art. 124ter, Abs. 2
 Art. 149, Abs. 1
-Art. 149bis
-
-26.11.2014
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-
-26.11.2014
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-Art. 149bis, Abs. 1
-Art. 7, Abs. 1, cbis)
-Art. 7, Abs. 1, g)
-Art. 7, Abs. 1, h)
-Art. 31ter, Abs. 1
 
 62
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 Artikeltitel geändert
@@ -6188,16 +6218,16 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 
 nGS-Fundstelle
+45–83
+45–83
+45–83
+45–83
+46–50
+46–50
 46–99
 2015-002
 2015-002
@@ -6230,15 +6260,13 @@ nGS-Fundstelle
 2015-002
 2015-002
 2015-002
-2015-002
-2015-002
-2016-036
-2016-036
-2016-036
-2016-036
 
 131.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+26.11.2014
+26.11.2014
+Art. 149bis
+26.11.2014
 03.06.2015
 03.06.2015
 03.06.2015
@@ -6271,21 +6299,17 @@ Erlassdatum
 03.06.2015
 03.06.2015
 03.06.2015
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
 26.04.2016
 26.04.2016
 26.04.2016
 26.04.2016
 26.04.2016
 
-Vollzugsbeginn
-01.06.2016
-01.06.2016
+26.11.2014
 01.06.2016
 01.06.2016
 01.06.2016
@@ -6328,7 +6352,11 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 
-Bestimmung
+Art. 149bis, Abs. 1
+Art. 7, Abs. 1, cbis)
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, h)
+Art. 31ter, Abs. 1
 Art. 35
 Art. 41
 Art. 43, Abs. 1
@@ -6366,14 +6394,14 @@ Art. 7, Abs. 1, g)
 Art. 7, Abs. 4
 Art. 12, Abs. 1, dbis)
 Art. 15, Abs. 1, abis)
-Art. 15, Abs. 4, 1.
-Art. 16, Abs. 1, b)
-Art. 16, Abs. 3
-Art. 16bis
-Art. 16ter
-Art. 16quater
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6411,14 +6439,10 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+2015-002
+2015-002
 2016-036
 2016-036
 2016-036
@@ -6451,12 +6475,10 @@ nGS-Fundstelle
 2016-036
 2016-036
 2016-036
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
+2016-036
+2016-036
+2016-036
+2016-036
 2016-054
 2016-054
 2016-054
@@ -6474,6 +6496,12 @@ Erlassdatum
 26.04.2016
 26.04.2016
 26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
 
 Vollzugsbeginn
 01.06.2016
@@ -6483,8 +6511,20 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Bestimmung
+Art. 15, Abs. 4, 1.
+Art. 16, Abs. 1, b)
+Art. 16, Abs. 3
+Art. 16bis
+Art. 16ter
+Art. 16quater
 Art. 18, Abs. 2
 Art. 19, Abs. 1
 Art. 23quater, Abs. 2
@@ -6523,12 +6563,6 @@ Art. 104
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 
 01.06.2016
 01.06.2016
@@ -6536,12 +6570,6 @@ Art. 104
 01.06.2016
 01.06.2016
 01.06.2016
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6597,16 +6625,16 @@ Art. 15, Abs. 1, c)
 Art. 15, Abs. 2
 Art. 15, Abs. 3
 Art. 15, Abs. 3, a)
-Art. 15, Abs. 3, b)
-Art. 15, Abs. 3, c)
-Art. 15, Abs. 3, d)
-Art. 15, Abs. 3, e)
-Art. 15, Abs. 4
-Art. 16, Abs. 1
 
 64
 
 Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -6644,12 +6672,6 @@ geändert
 aufgehoben
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
 
 nGS-Fundstelle
 2016-054
@@ -6665,12 +6687,12 @@ nGS-Fundstelle
 2016-054
 2016-054
 2016-054
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
 2019-064
 2019-064
 2019-064
@@ -6709,6 +6731,12 @@ Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 
 Vollzugsbeginn
 18.09.2019
@@ -6722,8 +6750,20 @@ Vollzugsbeginn
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 
 Bestimmung
+Art. 15, Abs. 3, b)
+Art. 15, Abs. 3, c)
+Art. 15, Abs. 3, d)
+Art. 15, Abs. 3, e)
+Art. 15, Abs. 4
+Art. 16, Abs. 1
 Art. 16, Abs. 1, a)
 Art. 16, Abs. 1, b)
 Art. 16, Abs. 1, c)
@@ -6790,13 +6830,7 @@ Art. 51
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 
-18.09.2019
-18.09.2019
-18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6822,20 +6856,14 @@ Art. 55, Abs. 3
 Art. 55bis, Abs. 1
 Art. 57, Abs. 1
 Art. 61, Abs. 1
-Art. 66bis, Abs. 1
-Art. 66bis, Abs. 2
-Art. 67
-
-18.09.2019
-18.09.2019
-
-18.09.2019
-18.09.2019
-
-Art. 67, Abs. 1, a)
-Art. 67, Abs. 1, b)
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6869,15 +6897,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
 geändert
 geändert
 
 nGS-Fundstelle
+2019-064
 2019-064
 2019-064
 2019-064
@@ -6926,36 +6950,53 @@ Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
-19.02.2020
 
 Vollzugsbeginn
 18.09.2019
 18.09.2019
 18.09.2019
+
+Bestimmung
+Art. 66bis, Abs. 1
+Art. 66bis, Abs. 2
+Art. 67
+
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6982,7 +7023,8 @@ Vollzugsbeginn
 01.06.2020
 01.06.2020
 
-Bestimmung
+Art. 67, Abs. 1, a)
+Art. 67, Abs. 1, b)
 Art. 67, Abs. 1, c)
 Art. 67, Abs. 2
 Art. 67, Abs. 2, a)
@@ -7021,19 +7063,7 @@ Art. 151
 19.02.2020
 19.02.2020
 19.02.2020
-19.02.2020
-19.02.2020
-20.05.2020
-20.05.2020
-20.05.2020
-20.05.2020
 
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -7053,16 +7083,15 @@ Art. 154bis, Abs. 2
 Art. 156, Abs. 1
 Art. 158ter, Abs. 1
 Art. 158ter, Abs. 2
-Art. 158ter, Abs. 3
-Art. 158ter, Abs. 4
-Art. 7, Abs. 1, g)
-Art. 7, Abs. 1, gbis)
-Art. 8, Abs. 3
-Art. 43, Abs. 2
 
 66
 
 Änderungstyp
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -7100,12 +7129,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 2019-064
@@ -7129,6 +7152,11 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
 2020-038
 2020-038
 2020-038
@@ -7145,15 +7173,15 @@ nGS-Fundstelle
 2020-038
 2020-038
 2020-038
-2020-038
-2020-038
-2020-040
-2020-040
-2020-040
-2020-040
 
 131.11
 Erlassdatum
+19.02.2020
+19.02.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
 20.05.2020
 20.05.2020
 20.05.2020
@@ -7163,8 +7191,21 @@ Erlassdatum
 01.12.2021
 01.12.2021
 01.12.2021
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
 
 Vollzugsbeginn
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -7174,8 +7215,21 @@ Vollzugsbeginn
 01.01.2022
 01.06.2022
 01.06.2022
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
+30.11.2022
 
 Bestimmung
+Art. 158ter, Abs. 3
+Art. 158ter, Abs. 4
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, gbis)
+Art. 8, Abs. 3
+Art. 43, Abs. 2
 Art. 43, Abs. 3
 Art. 45bis, Abs. 1
 Art. 45bis, Abs. 2, a)
@@ -7185,9 +7239,22 @@ Art. 45bis, Abs. 2, c)
 Art. 49bis
 Art. 143, Abs. 3
 Art. 143, Abs. 3bis
+Art. 68, Abs. 1
+Art. 68, Abs. 1bis
+Art. 71, Abs. 2
+Art. 72, Abs. 1
+Art. 72, Abs. 2
+Art. 72, Abs. 3
+Art. 158, Abs. 2
 
 Änderungstyp
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -7196,8 +7263,21 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+2020-038
+2020-038
+2020-040
+2020-040
+2020-040
+2020-040
 2020-040
 2020-040
 2020-040
@@ -7207,5 +7287,12 @@ nGS-Fundstelle
 2021-091
 2021-092
 2021-092
+2022-063
+2022-063
+2022-063
+2022-063
+2022-063
+2022-063
+2022-063
 
 67
