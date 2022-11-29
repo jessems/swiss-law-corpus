@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2022-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220915/it/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220915-it-xml-2.xml"
+version: "2022-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20221130/it/xml/fedlex-data-admin-ch-eli-cc-2016-325-20221130-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>di blocco di valori patrimoniali nel contesto dell’Ucraina
 
 (O-Ucraina)
 
-del 25 maggio 2016 (Stato 15 settembre 2022)
+del 25 maggio 2016 (Stato 30 novembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -67,9 +67,7 @@ Allegato
 
 *Oleksandr (Aleksandr) Viktorovych YANUKOVYCH,* nato il 10 luglio 1973, figlio dell’ex presidente, imprenditore
 
-*Viktor Fedorovych**YANUKOVYCH,* nato il 9 luglio 1950, ex presidente
-
-*Oleksandr (Aleksandr) Serhiyovych YEFREMOV,* nato il 22 agosto 1954, capo del gruppo politico del Partito delle regioni
+*Viktor Fedorovych YANUKOVYCH,* nato il 9 luglio 1950, ex presidente
 
 *Vitaliy Yuriyovych ZAKHARCHENKO,* nato il 20 gennaio 1963, ex ministro dell’interno
 
