@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "514.21"
 title: "Beschluss über eine Finanzhilfe an Schützengesellschaften"
 lang: "fr"
-version: "2010-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/514.21/versions/5253/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/514.21/versions/8586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4541"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté sur l'aide financière accordée aux sociétés de tir
 
-du 11.12.2001 (version entrée en vigueur le 01.07.2010)
+du 11.12.2001 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Le présent arrêté détermine les conditions et les modalités de l'octroi de la subvention pour les exercices de tir, fixée par le budget de l'Etat en application de la loi du 31 décembre 1913 sur la subvention des exercices de tir.
+<sup>1</sup> Le présent arrêté détermine les conditions et les modalités de l'octroi de la subvention pour les exercices de tir, fixée par le budget de l'Etat en application de la loi du 31 décembre 1913 sur la subvention des exercices de tir[^1].
 
 ###### Art. 2
 
@@ -59,7 +59,7 @@ Arrête:
 
 ###### Art. 5
 
-<sup>1</sup> Le Service de la protection de la population et des affaires militaires établit chaque année le décompte des aides financières et procède à leur versement.
+<sup>1</sup> Le Service de la sécurité civile et militaire établit chaque année le décompte des aides financières et procède à leur versement.
 
 <sup>2</sup> Le montant des aides financières émarge au budget du Service.
 
@@ -82,6 +82,7 @@ BL/AGS 2001 f 674 / d 687
 | 11.12.2001 | Acte | acte de base | 01.01.2002 | BL/AGS 2001 f 674 / d 687 |
 | 04.02.2003 | Art. 5 | modifié | 01.01.2003 | 2003_029 |
 | 09.11.2010 | Art. 5 | modifié | 01.07.2010 | 2010_117 |
+| 08.11.2022 | Art. 5 al. 1 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -90,3 +91,6 @@ BL/AGS 2001 f 674 / d 687
 | Acte | acte de base | 11.12.2001 | 01.01.2002 | BL/AGS 2001 f 674 / d 687 |
 | Art. 5 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 5 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 5 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+
+[^1]: RSF 514.2
