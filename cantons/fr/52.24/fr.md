@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.24"
 title: "Verordnung über die Kommunikation bei ausserordentlichen Ereignissen"
 lang: "fr"
-version: "2016-03-14"
-source: "https://www.lexfind.ch/tolv/220272/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/260408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6645"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 52.24
 Ordonnance sur la communication en cas d'événement
 extraordinaire
-du 14.03.2016 (version entrée en vigueur le 14.03.2016)
+du 14.03.2016 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 17 de l'ordonnance fédérale du 18 août 2010 sur l'alerte et
@@ -44,17 +44,22 @@ Art. 2
 Définitions
 1
 Par événements extraordinaires, on entend les catastrophes, les situations
-d'urgence ainsi que les accidents et les sinistres majeurs (art. 2 LProtPop).
-2
-Par alerte, on entend l'avertissement destiné à informer préalablement les
-autorités et/ou les organisations partenaires ainsi qu'à mettre en disponibilité
-opérationnelle les organes de conduite.
+d'urgence ainsi que les accidents et les sinistres majeurs (art. 2 LProtPop 1)).
+
+1)
+
+RSF 52.2
+
 1
 
 Communication en cas d'événement extraordinaire – O
 
 52.24
 
+Par alerte, on entend l'avertissement destiné à informer préalablement les
+autorités et/ou les organisations partenaires ainsi qu'à mettre en disponibilité
+opérationnelle les organes de conduite.
+3
 Par alarme, on entend l'avertissement destiné à informer la population de la
 survenue d'un événement extraordinaire et, le cas échéant, à lui transmettre
 des recommandations ou des consignes de comportement lors d'un tel événement.
@@ -64,7 +69,7 @@ de la prévention et de la préparation ainsi que lors de la gestion d'événeme
 extraordinaires.
 5
 Par population, on entend les habitants (résidants et non-résidants), les entreprises et les institutions.
-3
+2
 
 Art. 3
 Principes
@@ -95,16 +100,15 @@ Moyens utilisés
 Les moyens d'alerte, d'alarme et d'information sont instaurés et utilisés en
 fonction des principes d'efficacité et de proximité.
 2
-Les médias sont des partenaires privilégiés.
-
-2
 
 Communication en cas d'événement extraordinaire – O
 
 52.24
 
+Les médias sont des partenaires privilégiés.
 L'organisation et l'exploitation des moyens sont, sauf disposition contraire, à
 la charge des collectivités publiques responsables de la protection de la population.
+2
 3
 
 Art. 6
@@ -115,9 +119,7 @@ ordonnance concernant, notamment:
 a) le contenu et la forme des messages d'alerte et d'alarme ainsi que de
 l'information (art. 2);
 b) les moyens d'alerte, d'alarme et d'information (art. 5);
-c) la répartition des tâches d'information entre l'OCC et le Service de la
-protection de la population et des affaires militaires (SPPAM) (art. 8
-al. 2);
+c) la répartition des tâches d'information entre l'OCC et le Service de la sécurité civile et militaire (SSCM) (art. 8 al. 2);
 d) la collaboration avec les entreprises en matière d'information (art. 3
 al. 1).
 2
@@ -147,6 +149,13 @@ Conseil d'Etat peut décider de se charger lui-même de l'information.
 3
 L'OCC informe le Conseil d'Etat ainsi que les préfets et les communes
 concernés de toutes les mesures prises.
+
+3
+
+Communication en cas d'événement extraordinaire – O
+
+52.24
+
 Art. 9
 
 Alerte, alarme et information en cas d'événement extraordinaire
@@ -154,27 +163,20 @@ Alerte, alarme et information en cas d'événement extraordinaire
 1
 La Police cantonale assure l'alerte des organisations partenaires et/ou des
 autorités.
-3
-
-Communication en cas d'événement extraordinaire – O
-
-52.24
-
+2
 Elle assure l'alarme et coordonne l'information de la population.
+3
 Le préfet informe sur les mesures qu'il prend dans sa sphère de compétence.
 4
 La Police cantonale informe le ou la chef-fe OCC ainsi que le préfet et l'organe communal de conduite (ORCOC) concernés de toutes les mesures
 prises.
-2
-3
-
 Art. 10
 Tâches des préfets
 1
 Si plusieurs communes sont concernées par un événement extraordinaire, le
 préfet assure la coordination de l'information sur le plan local.
 2
-L'article 16 al. 2 in fine LProtPop est réservé.
+L'article 16 al. 2 in fine LProtPop 2) est réservé.
 3
 
 Organisation communale
@@ -207,7 +209,11 @@ Disposition finale
 
 Art. 13
 1
+
+2)
+
 Cette ordonnance entre en vigueur immédiatement.
+RSF 52.2
 
 4
 
@@ -220,38 +226,48 @@ Adoption
 Elément touché
 
 14.03.2016
+08.11.2022
 
 Acte
+Art. 6 al. 1, c)
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 14.03.2016
+01.12.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 14.03.2016
+01.12.2022
 
 Source (ROF depuis 2002)
 
 2016_039
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6 al. 1, c)
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 14.03.2016
+08.11.2022
 
 5
 
 2016_039
+2022_113

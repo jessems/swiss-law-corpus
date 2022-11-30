@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.24"
 title: "Verordnung über die Kommunikation bei ausserordentlichen Ereignissen"
 lang: "de"
-version: "2016-03-14"
-source: "https://www.lexfind.ch/tolv/220272/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/260408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6645"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 52.24
 Verordnung über die Kommunikation bei
 ausserordentlichen Ereignissen
-vom 14.03.2016 (Fassung in Kraft getreten am 14.03.2016)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 17 der Verordnung des Bundes vom 18. August 2010
@@ -43,7 +43,11 @@ Alarmierung bleiben vorbehalten.
 Art. 2
 Definitionen
 1
-Als ausserordentliche Ereignisse gelten Katastrophen, Notlagen sowie Grossunfälle und andere grössere Schadenfälle (Art. 2 BevSG).
+Als ausserordentliche Ereignisse gelten Katastrophen, Notlagen sowie Grossunfälle und andere grössere Schadenfälle (Art. 2 BevSG 1)).
+
+1)
+
+SGF 52.2
 
 1
 
@@ -112,7 +116,7 @@ a) den Inhalt und die Form der Warnungen und der Alarmierungen sowie
 der Informationen (Art. 2);
 b) die Mittel zur Warnung, Alarmierung und Information (Art. 5);
 c) die Aufteilung der Informationsaufgaben zwischen dem KFO und dem
-Amt für Bevölkerungsschutz und Militär (ABSM) (Art. 8 Abs. 2);
+Amt für zivile Sicherheit und Militär (AZSM) (Art. 8 Abs. 2);
 d) die Zusammenarbeit mit den Unternehmen im Bereich der Information
 (Art. 3 Abs.1).
 2
@@ -166,7 +170,7 @@ Wenn mehrere Gemeinden von einem ausserordentlichen Ereignis betroffen
 sind, stellt die Oberamtsperson die Koordination der Information auf lokaler
 Ebene sicher.
 2
-Artikel 16 Abs. 2 in fine BevSG bleibt vorbehalten.
+Artikel 16 Abs. 2 in fine BevSG 2) bleibt vorbehalten.
 3
 
 Kommunale Organisation
@@ -190,22 +194,30 @@ Bei einem lokalen Ereignis stellen die GFO die Warnung und die Alarmierung auf l
 2
 Die Gemeinden koordinieren die Information zusammen mit den beteiligten
 Partnern.
-3
-Die kommunalen Organe informieren das KFO und die Oberamtspersonen
-über die getroffenen Massnahmen.
+
+2)
+
+SGF 52.2
 
 4
 
 Kommunikation bei ausserordentlichen Ereignissen – V
 
-4 Schlussbestimmung
+52.24
+
+Die kommunalen Organe informieren das KFO und die Oberamtspersonen
+über die getroffenen Massnahmen.
+3
+
+4
+
+Schlussbestimmung
+
 Art. 13
 1
 Diese Verordnung tritt sofort in Kraft.
 
 5
-
-52.24
 
 Kommunikation bei ausserordentlichen Ereignissen – V
 
@@ -214,29 +226,39 @@ Kommunikation bei ausserordentlichen Ereignissen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.03.2016
+08.11.2022
 
 Berührtes Element
 Erlass
+Art. 6 Abs. 1, c)
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 14.03.2016
 2016_039
+01.12.2022
+2022_113
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 6 Abs. 1, c)
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 14.03.2016
+08.11.2022
 
 6
 
 Inkrafttreten Quelle (ASF seit 2002)
 14.03.2016
 2016_039
+01.12.2022
+2022_113
