@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7051/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les forêts et la protection contre les catastrophes naturelles
 
 (RFCN)
 
-du 11.12.2001 (version entrée en vigueur le 01.01.2022)
+du 11.12.2001 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -371,7 +371,7 @@ Arrête:
 
 ###### Art. 33 Feux en forêt (art. 32 LFCN)
 
-<sup>1</sup> Le Service est chargé d'évaluer le degré de danger d'incendie de forêt. Il élabore la stratégie cantonale de prévention contre les incendies de forêts. Il collabore avec l'Etablissement cantonal d'assurance des bâtiments ainsi qu'avec le Service de la protection de la population et des affaires militaires.
+<sup>1</sup> Le Service est chargé d'évaluer le degré de danger d'incendie de forêt. Il élabore la stratégie cantonale de prévention contre les incendies de forêts. Il collabore avec l'Etablissement cantonal d'assurance des bâtiments ainsi qu'avec le Service de la sécurité civile et militaire.
 
 <sup>2</sup> Les feux ne peuvent être allumés qu'à distance raisonnable des arbres de façon à éviter tout dégât.
 
@@ -1108,6 +1108,7 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | 23.11.2021 | Art. 68a | abrogé | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 68b | abrogé | 01.01.2022 | 2021_148 |
 | 14.12.2021 | Art. 55 al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 08.11.2022 | Art. 33 al. 1 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -1219,6 +1220,7 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | Art. 30 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 32 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 33 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 33 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 33 al. 2 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 33 al. 3 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 33 al. 4 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
