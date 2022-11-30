@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2022-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221010/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221010-fr-xml-4.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (État le 10 octobre 2022)
+du 4 juin 2021 (État le 1<sup>er</sup> décembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -808,7 +808,9 @@ Annexe 5
   - – Togo
 - 2.3
   Sont reconnus les certificats de vaccination qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par les États et les régions suivants:
+  - – Brésil
   - – Colombie
+  - – République de Corée
   - – Équateur
   - – Indonésie
   - – Jordanie
@@ -817,7 +819,6 @@ Annexe 5
   - – Oman
   - – Pérou
   - – Philippines
-  - – République de Corée
   - – Tunisie
 - 2.4 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
 
