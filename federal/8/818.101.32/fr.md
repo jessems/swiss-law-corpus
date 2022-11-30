@@ -4,8 +4,8 @@ sr: "818.101.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/299"
 title: "Ordonnance du 29 avril 2015 sur les laboratoires de microbiologie"
 lang: "fr"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-2015-299-20220217-fr-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-299-20221201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les laboratoires de microbiologie
 
-du 29 avril 2015 (Etat le 17 février 2022)
+du 29 avril 2015 (État le 1<sup>er</sup> décembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -551,14 +551,14 @@ Annexe 2
 
 # Systèmes de gestion de la qualité dans les laboratoires
 
-1. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses diagnostiques ou épidémiologique et des analyses visant à exclure des maladies transmissibles tiennent compte des normes ISO[^20] suivantes:
+1. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses diagnostiques ou épidémiologiques et des analyses visant à exclure des maladies transmissibles doivent satisfaire aux exigences des normes suivantes[^20]:
 
-- a. SN EN ISO/CEI 17025: 2005 (Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais);
-- b. SN EN ISO/CEI 15189: 2012 (Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la qualité et la compétence)
+- a. SN EN ISO/CEI 17025:2018 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais);
+- b. SN EN ISO 15189:2012 (Laboratoires d’analyses de biologie médicale – Exigences concernant la qualité et la compétence).
 
-2. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses d’échantillons prélevés dans l’environnement tiennent compte de la norme ISO[^21] suivante:
+2. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses d’échantillons prélevés dans l’environnement doivent satisfaire aux exigences de la norme suivante[^21]:
 
-- SN EN ISO/CEI 17025: 2005 (Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais).
+- SN EN ISO/CEI 17025:2018 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais).
 
 [^1]: RS 818.101
 [^2]: RS 832.102
@@ -579,5 +579,5 @@ Annexe 2
 [^17]: RO 1974 1071
 [^18]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 300 Berne 9 ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^19]: RS 812.213
-[^20]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 3000 Berne 9 ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^21]: Cette norme peut être consultée auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 3000 Berne 9 ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^20]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^21]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
