@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "402"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/53973/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10148"
 format: "pdf"
 ---
 
 Nr. 402
 Kulturförderungsgesetz
-vom 13. September 1994 (Stand 1. Januar 2015)
+vom 13. September 1994 (Stand 1. Dezember 2022)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 4. Februar 1994 1,
@@ -85,12 +85,11 @@ Unterstützung von Kulturbetrieben und -organisationen,
 i.
 Beteiligung an Kulturbetrieben.
 2
-Der Kanton führt das Historische Museum und das Natur-Museum. Er kann weitere
-Anstalten errichten oder eigene kulturelle Sammlungen unterhalten.
-3
-
+Der Kanton führt ein Museum zu den Themen Natur, Geschichte und Gesellschaft. Er
+kann weitere Anstalten errichten oder eigene kulturelle Sammlungen unterhalten. *
 Der Kanton bemüht sich um gute Rahmenbedingungen für das Kulturschaffen und die
 Kulturförderung.
+3
 
 § 4
 
@@ -98,14 +97,14 @@ Zusammenarbeit
 Zur Koordination der Kulturförderung arbeitet der Kanton mit Gemeinden, Gemeindeverbänden, andern Kantonen, dem Bund, Kirchen und Privaten zusammen.
 1
 
-2
-
 Er regt zur Zusammenarbeit unter Kulturträgern an und fördert den Kulturkontakt und
 den Kulturaustausch. *
-3
+2
 
 Die Förderung lokal und regional bedeutender Kultur ist Sache der Gemeinden. Sie
 arbeiten zu diesem Zwecke zusammen. *
+3
+
 4
 
 …*
@@ -123,11 +122,11 @@ Zuständigkeiten
 Der Regierungsrat erlässt die für die Anwendung dieses Gesetzes notwendigen Verordnungen.
 1
 
-2
-
 Er wählt zur fachlichen Beratung der zuständigen Behörden eine kantonale Kulturförderungskommission auf eine ordentliche Amtsdauer von vier Jahren und beruft bei Bedarf weitere Fachkommissionen und Jurys. Er kann der Kulturförderungskommission
 und allfälligen weiteren Fachkommissionen für besondere Bereiche oder Gegenstände
 seine Entscheidsbefugnis übertragen.
+2
+
 Das Bildungs- und Kulturdepartement2 vollzieht das Gesetz und die Verordnungen des
 Regierungsrates.
 3
@@ -155,12 +154,11 @@ Für die wiederkehrende Unterstützung von Kulturbetrieben und -organisationen s
 die Beteiligung an ihnen kann der Kanton Subventionsverträge abschliessen.
 1
 
-3
-
 Der Kanton führt zur Mitfinanzierung der kantonalen Kulturförderung einen separaten
 Fonds. Dieser wird durch Beiträge aus dem kantonalen Anteil am Gewinn der Lotterien
 geäufnet, welche durch die Genossenschaft Swisslos Interkantonale Landeslotterie
 durchgeführt werden. Die Zuteilung der Beiträge richtet sich nach der Lotteriegesetzgebung. *
+3
 
 § 7a *
 
@@ -169,8 +167,6 @@ Der Zweckverband für die Finanzierung grosser Kulturbetriebe ist eine Körpersc
 des kantonalen öffentlichen Rechts im Sinn von § 56 des Gemeindegesetzes vom 4. Mai
 20043.
 1
-
-2
 
 Verbandsmitglieder sind
 a.
@@ -182,19 +178,20 @@ Der Zweckverband bestimmt die grossen Kulturbetriebe des Kantons Luzern, denen e
 Beiträge ausrichtet, und schliesst mit ihnen Leistungsvereinbarungen ab. Der Beschluss
 des Zweckverbandes, dass einem Kulturbetrieb Beiträge ausgerichtet werden, bedarf der
 Genehmigung des Kantonsrates und der Stadt Luzern. *
-4
+2
 
-Die Ausgaben des Zweckverbands werden von den Mitgliedern im Verhältnis ihrer Beteiligungen getragen. Beitragserhöhungen, die über eine Anpassung an die Teuerung hinausgehen, bedürfen der Genehmigung des Kantonsrates und der Stadt Luzern.
-5
+Die Ausgaben des Zweckverbands werden von den Mitgliedern im Verhältnis ihrer Beteiligungen getragen. Beitragserhöhungen, die über eine Anpassung an die Teuerung
+hinausgehen, bedürfen der Genehmigung des Kantonsrates und der Stadt Luzern.
+4
 
 Die festen Finanzierungsanteile gemäss Absatz 4 binden die Ausgaben im Sinn von
 § 26 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September
-20104. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung
-beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet. *
-6
+20104. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet. *
+5
 
 Das Nähere wird nach den Vorgaben des Gemeindegesetzes vom 4. Mai 2004 in den
 Statuten geregelt.
+6
 
 § 8*
 
@@ -220,14 +217,13 @@ Der Zweckverband beschliesst über die Beiträge ab 2009. Die Finanzierungsantei
 von Kanton und Stadt Luzern gemäss § 7a kommen ab 2012 zur Anwendung.
 1
 
-2
-
 Bei der Finanzierung des Kunstmuseums Luzern kommen für die Jahre 2009 bis 2011
 die heutigen Finanzierungsanteile von Kanton und Stadt zur Anwendung.
-3
+2
 
 Bei der Finanzierung des Luzerner Sinfonieorchesters und des Luzerner Theaters werden die Beitragssätze für die Jahre 2009 bis 2011, ausgehend von einer hälftigen Kostentragung von Kanton und Stadt im Jahre 2008, schrittweise den Beitragssätzen gemäss
 § 7a Absatz 2 angepasst.
+3
 
 § 10
 
@@ -246,11 +242,12 @@ Nr. 402
 Änderungstabelle - nach Paragraf
 Element
 Erlass
-§ 2 Abs. 1, a.bis
+§ 2 Abs. 1, a. bis
+§ 3 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 4
-§ 7 Abs. 1, a.bis
+§ 7 Abs. 1, a. bis
 § 7 Abs. 3
 § 7a
 § 7a Abs. 3
@@ -261,6 +258,7 @@ Erlass
 Beschlussdatum
 13.09.1994
 16.03.2015
+12.09.2022
 10.09.2007
 10.09.2007
 10.09.2007
@@ -275,6 +273,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.1995
 01.01.2015
+01.12.2022
 01.01.2008
 01.01.2008
 01.01.2008
@@ -291,6 +290,7 @@ Erstfassung
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -303,6 +303,7 @@ geändert
 Fundstelle G
 K 1994 2591 | G 1994 405
 G 2015 163
+G 2022-066
 G 2007 342
 G 2007 342
 G 2007 342
@@ -332,6 +333,7 @@ Beschlussdatum
 16.03.2015
 16.03.2015
 16.03.2015
+12.09.2022
 
 Inkrafttreten
 01.01.1995
@@ -346,6 +348,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.12.2022
 
 Element
 Erlass
@@ -356,10 +359,11 @@ Erlass
 §8
 §9
 § 7a Abs. 5
-§ 2 Abs. 1, a.bis
-§ 7 Abs. 1, a.bis
+§ 2 Abs. 1, a. bis
+§ 7 Abs. 1, a. bis
 § 7 Abs. 3
 § 7a Abs. 3
+§ 3 Abs. 2
 
 Änderung
 Erstfassung
@@ -373,6 +377,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -388,3 +393,4 @@ G 2015 163
 G 2015 163
 G 2015 163
 G 2015 163
+G 2022-066
