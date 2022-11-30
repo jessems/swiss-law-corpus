@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2022-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20221006/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20221006-it-xml-4.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20221201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell'utilizzazione di determina
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 6 ottobre 2022)
+del 18 maggio 2005 (Stato 1° dicembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -2100,7 +2100,7 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 
 <sup>4bis</sup> D’intesa con gli organi di valutazione dell’UFAM, dell’UFSP e della SECO, l’organo di notifica può rinunciare, ove appropriato, a presentare determinate informazioni ai sensi del capoverso 4.
 
-<sup>5</sup> Le domande secondo il capoverso 4 devono essere inoltrate almeno 18 mesi prima della scadenza del periodo transitorio di cui al numero 5 capoverso 1. L’ufficio di notifica concede una proroga adeguata del termine se al più tardi 18 mesi dalla scadenza del termine del periodo transitorio può essere reso verosimile che la documentazione necessaria non può essere prodotta nel rispetto del termine.
+<sup>5</sup> Le domande secondo il capoverso 4 devono essere inoltrate almeno 18 mesi prima della scadenza del periodo transitorio di cui al numero 5 capoverso 1. L’organo di notifica concede una proroga adeguata del termine se al più tardi 18 mesi dalla scadenza del termine del periodo transitorio può essere reso verosimile che la documentazione necessaria non può essere prodotta nel rispetto del termine.
 
 <sup>6</sup> Per gli impieghi per cui la Commissione europea ha rifiutato l’autorizzazione in virtù dell’articolo 60 capoverso 1 del regolamento (CE) n. 1907/2006, può ancora essere inoltrata una domanda secondo il capoverso 4 entro un termine di 3 mesi da tale rifiuto. Oltre alla documentazione secondo il capoverso 4 lettera a, alla domanda devono essere allegati:
 
@@ -4901,7 +4901,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^186]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
 [^187]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE) 2012/2017 del Parlamento europeo e del Consiglio, GU L 305 del 21.11.2017, pag. 8.
 [^188]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2015/863 della Commissione, GU L 137 del 4.6.2015, pag. 10.
-[^189]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 dell’1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2021/884, GU L 194 del 2.6.2021, pag. 37.
+[^189]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 dell’1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2022/1632, GU L 245 del 22.9.2022, pag. 48.
 [^190]: Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008, relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
 [^191]: Cfr. nota al n. 1 cpv. 1.
 [^192]: Cfr. nota al n. 1 cpv. 1.
