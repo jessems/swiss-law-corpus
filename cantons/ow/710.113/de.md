@@ -1,180 +1,145 @@
 ---
 jurisdiction: "OW"
 number: "710.113"
-title: "Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Zuständigkeiten, Verfahren und Gestaltungsvorschriften für Solaranlagen)"
+title: "Ausführungsbestimmungen über die Solaranlagen"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/221179/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/236861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13940"
 format: "pdf"
 ---
 
 710.113
 Ausführungsbestimmungen
-zum Bundesgesetz über die Raumplanung
-(Zuständigkeiten, Verfahren und
-Gestaltungsvorschriften für Solaranlagen)
-vom 1. März 2016 (Stand 1. April 2016)
+über die Solaranlagen
+(AB Solar)
+vom 22. November 2022 (Stand 1. Dezember 2022)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 18a und Artikel 27 des Bundesgesetzes über
-die Raumplanung vom 22. Juni 1979 (Raumplanungsgesetz; RPG) 1), sowie Artikel 32a der Raumplanungsverordnung vom 28. Juni 2000 (RPV) 2),
+die Raumplanung vom 22. Juni 1979 (Raumplanungsgesetz; RPG) 1), sowie Artikel 32a der Raumplanungsverordnung vom 28. Juni 2000 (RPV)2),
 gestützt auf Artikel 36 Absatz 2 des Raumplanungsgesetzes, Artikel 52
 Absatz 6 der Raumplanungsverordnung, Artikel 75 Ziffer 1 und Artikel 76
-Absatz 2 Ziffern 1 und 4 der Kantonsverfassung vom 19. Mai 1968 3), sowie Artikel 3 der Organisationsverordnung vom 7. November 1989 4),
+Absatz 2 Ziffern 1 und 4 der Kantonsverfassung vom 19. Mai 1968 3), sowie Artikel 3 der Organisationsverordnung vom 7. November 19894),
 beschliesst:
 Art. 1
 
 Geltungsbereich und Zweck
 
-Diese Ausführungsbestimmungen gelten für alle Solaranlagen nach Art.
-18a RPG. Sie gehen den Bestimmungen über das vereinfachte Baubewilligungsverfahren und die bewilligungsfreien Bauvorhaben nach der Verordnung zum Baugesetz5), vor.
 1
 
-Sie:
+Diese Ausführungsbestimmungen
 a.
-bestimmen die Gebiete und Zonen, innerhalb welchen eine Baubewilligungspflicht für Solaranlagen nach Art. 18a Abs. 2 und 3 RPG
-gilt;
+bestimmen die Schutzgebiete, in denen eine Baubewilligungspflicht
+für Solaranlagen gilt (Art. 18a Abs. 2 Bst. b RPG),
 b.
-regeln das Meldeverfahren nach Art. 18a Abs. 1 RPG, die Prüfung
-und die Berichterstattung für bewilligungsfreie, meldepflichtige Solaranlagen sowie die Zuständigkeiten und
+regeln das Meldeverfahren und die Prüfung für bewilligungsfreie Solaranlagen sowie die Zuständigkeiten nach Art. 32a Abs. 3 RPV und
 c.
-legen die kantonalen Gestaltungsvorschriften fest.
-2
+legen die kantonalen Gestaltungsvorschriften für Solaranlagen fest
+(Art. 32a Abs. 2 RPV).
 
 1)
 2)
 3)
 4)
-5)
 
 SR 700
 SR 700.1
 GDB 101.0
 GDB 133.11
-GDB 710.11 (Art. 25 und 26)
 
-OGS 2016, 13
+OGS 2022, 28
 
 710.113
 Art. 2
 
 Gebiete und Objekte mit Baubewilligungspflicht für Solaranlagen
 
-Bewilligungspflichtig sind Solaranlagen auf Kulturdenkmälern von kantonaler und nationaler Bedeutung gemäss Art. 18a Abs. 3 RPG und solche,
-die folgende Gebiete und Objekte betreffen:
-a.
-Umgebungsschutzgebiete von Kulturobjekten, Ortsbildschutzgebiete
-sowie Schutzobjekte gemäss der Denkmalschutzverordnung 6);
-b.
-kantonale Landschaftsschutzgebiete7), Landschaften und Naturdenkmäler von nationaler Bedeutung und besonderer Schönheit 8) sowie
-Moorlandschaften9) von besonderer Schönheit und nationaler Bedeutung gemäss dem Bundesgesetz über den Natur- und Heimatschutz10).
 1
 
+Bewilligungspflichtig gemäss Art. 18a Abs. 2 Bst. b RPG sind Anlagen,
+die folgende Gebiete bzw. Objekte betreffen:
+a.
+Umgebungsschutzgebiete von Kulturobjekten, Ortsbildschutzgebiete
+sowie Schutzobjekte gemäss der Denkmalschutzverordnung5);
+b.
+kantonale Landschaftsschutzgebiete, Landschaften und Naturdenkmäler von nationaler Bedeutung sowie Moorlandschaften von besonderer Schönheit und nationaler Bedeutung gemäss dem Bundesgesetz über den Natur- und Heimatschutz6).
 Art. 3
 
 Meldepflicht für Solaranlagen
-a. Bestandteil der Meldung
+a. Inhalt der Meldung
 
-Die Errichtung bewilligungsfreier aber meldepflichtiger Solaranlagen
-nach Art. 18a Abs. 1 RPG muss dem Bauamt der Gemeinde auf einem
-besonderen Meldeformular durch die Bauherrschaft vor Beginn der Bauarbeiten gemeldet werden.
 1
 
-Bestandteil der Meldungen von Solaranlagen mittels Meldeformular sind
-insbesondere:
+Die Errichtung bewilligungsfreier Solaranlagen nach Art. 18a Abs. 1
+RPG ist dem Bauamt der Gemeinde mit dem Meldeformular für Solaranlagen durch die Bauherrschaft vor Beginn der Bauarbeiten zu melden.
+2
+
+Zusammen mit dem Meldeformular gemäss Absatz 1 sind die folgenden
+Unterlagen einzureichen:
 a.
-Angaben über die gesuchstellende Person, die betroffenen Parzellen und Gebäude, die massgebende Zone gemäss Zonenplan und
-Baureglement der Gemeinde sowie den geplanten Baubeginn und
-den voraussichtlichen Termin für den Abschluss der Installationen;
-b.
 Grundriss und Ansichten mit Vermassung der Lage und Abmessung
 der Anlage auf dem Gebäude;
+b.
+Querschnitt durch Anlage und Dach, aus dem die Montageart ersichtlich wird;
 c.
-Querschnitt durch Anlage und Gebäude, aus dem die Montageart
-ersichtlich wird;
+Fotografien bzw. Luftbild oder Satellitenbild der betroffenen Gebäudepartien vor der Montage der Anlage;
 d.
-Fotografie/n der betroffenen Gebäudepartie/n vor der Montage der
-Anlage;
-2
-
-6)
-7)
-8)
-9)
-10)
-
-2
-
-GDB 451.21
-GDB 786.11
-SR 451.11
-SR 451.35
-SR 451
-
-710.113
-e.
-
-Technische Angaben/Produktbeschriebe des vorgesehenen Anlagetyps mit Illustrationen über das Erscheinungsbild der flächigen Elemente und der vorgesehenen Befestigungen entsprechend den Vorschriften des Bundes11) und den kantonalen Gestaltungsvorschriften.
-
+Technische Angaben/Produktbeschriebe zur vorgesehenen Anlage
+mit einer Darstellung zum Erscheinungsbild der flächigen Elemente
+und der vorgesehenen Befestigungen entsprechend den Vorschriften des Bundes und den kantonalen Gestaltungsvorschriften.
 Art. 4
 
 b. Meldeverfahren
 
-Das Bauamt der Gemeinde prüft die Meldungen für bewilligungsfreie Anlagen innerhalb der Bauzonen, Meldungen betreffend Anlagen ausserhalb
-der Bauzonen leitet das Bauamt innert fünf Arbeitstagen der kantonalen
-Baukoordination weiter, welche für die Prüfung zuständig ist.
 1
 
-Die Prüfung klärt ab, ob die geplante Anlage auf einem Dach als genü gend angepasst im Sinne von Art. 32a Abs. 1 RPV bzw. im Sinne der
-kantonalen Gestaltungsvorgaben (Anhang 1 und 2) und damit als bewilligungsfrei gilt. Nach durchgeführter Prüfung erhält die Bauherrschaft in der
-Regel innert 20 Tagen vom bzw. via Bauamt der Gemeinde die Bestätigung, ob die bewilligungsfreie Errichtung der Anlage zulässig ist.
+Das Bauamt der Gemeinde beurteilt die Meldungen für bewilligungsfreie
+Anlagen innerhalb der Bauzonen. Meldungen betreffend Anlagen ausserhalb der Bauzonen sind innert fünf Arbeitstagen der kantonalen Baukoordination zur Beurteilung weiterzuleiten.
+
+5)
+6)
+
 2
 
-Erfüllt die geplante Solaranlage die Anforderungen an eine bewilligungsfreie Errichtung nicht, teilt die kantonale Baukoordination bzw. das Bauamt der Bauherrschaft mit, in welcher Art die Anlage zu ändern ist oder
-dass die Anlage als baubewilligungspflichtig gilt. Auf Verlangen wird darüber durch den Gemeinderat (für Anlagen innerhalb der Bauzone) bzw.
-das Bau- und Raumentwicklungsdepartement (in den übrigen Fällen) eine
-Verfügung erlassen.
+GDB 451.21
+SR 451
+
+710.113
+2
+
+Sind die Voraussetzungen für eine bewilligungsfreie Anlage gemäss den
+Anhängen 1 bis 3 erfüllt, erhält die Bauherrschaft vom Bauamt der
+Gemeinde innert 30 Tagen eine schriftliche Bestätigung.
 3
 
+Erfüllt die geplante Solaranlage die Anforderungen an eine bewilligungsfreie Errichtung nicht, teilt die kantonale Baukoordination bzw. das Bauamt der Bauherrschaft innert 30 Tagen mit, in welcher Art die Anlage zu
+ändern ist oder dass die Anlage als baubewilligungspflichtig gilt.
 Art. 5
 
 c. Beginn der Bauarbeiten und Kontrolle
 
-Mit den Bauarbeiten darf erst begonnen werden, wenn die zuständige
-Behörde auf dem Meldeformular bestätigt hat, dass die Anlage den geltenden Anforderungen entspricht.
 1
 
-Nach Ausführung bewilligungsfreier Solaranlagen muss die Bauherrschaft dem zuständigen Bauamt innert 30 Tagen eine Fotodokumentation
-zustellen, mit welcher sich die Einhaltung der massgebenden Bestimmungen (Anordnung, Montageweise, Materialien, Farben und Zuleitungen)
-überprüfen lässt.
+Mit den Bauarbeiten darf erst begonnen werden, wenn das Bauamt der
+Gemeinde schriftlich bestätigt hat, dass die Solaranlage bewilligungsfrei
+ist.
 2
 
-Das Bauamt kontrolliert die Ausführung der meldepflichtigen Anlage gemäss den massgebenden Bestimmungen anhand der von der Bauherrschaft einzureichenden Fotodokumentation. Werden bei dieser Prüfung
-Mängel festgestellt oder wird keine Dokumentation eingereicht, so ordnet
-das Bauamt nötige Änderungen oder Ersatzmassnahmen an.
+Nach Ausführung bewilligungsfreier Solaranlagen stellt die Bauherrschaft dem Bauamt der Gemeinde innert 30 Tagen eine Fotodokumentation zu, mit welcher sich die Einhaltung der massgebenden Vorgaben (Anordnung, Montageweise, Materialien, Farben und Zuleitungen) überprüfen
+lässt.
 3
 
-11)
+Das Bauamt kontrolliert die Ausführung der bewilligungsfreien Anlage
+anhand der eingereichten Fotodokumentation. Werden dabei Mängel festgestellt, so ordnet das Bauamt nötige Änderungen oder Ersatzmassnahmen an.
 
-SR 700.1 (Art. 32a, Abs. 1)
 3
 
 710.113
-Art. 6
 
-d. Berichterstattung
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-Die Gemeinden erstatten dem Bau- und Raumentwicklungsdepartement
-jährlich auf einer besonderen Liste Bericht über die Kontrollergebnisse.
-1
-
-4
-
-710.113
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Inkrafttreten
 
 Element
 
@@ -182,25 +147,26 @@ Element
 
 Fundstelle
 
-01.03.2016
+22.11.2022
+
+01.12.2022
 
 Erlass
 
 Erstfassung
 
-OGS 2016, 13
+OGS 2022, 28
 
-01.04.2016
-
-5
+4
 
 710.113
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -208,315 +174,189 @@ Fundstelle
 
 Erlass
 
-01.03.2016
+22.11.2022
+
+01.12.2022
 
 Erstfassung
 
-OGS 2016, 13
-
-6
-
-01.04.2016
-
-710.113
-Anhang 1: Gestaltungsvorschriften Solaranlagen innerhalb von Bauzonen
-a. Photovoltaische Nutzung
-Installationsort
-
-Gestaltungsvorgaben
-
-Kein Schutzobjekt oder
-Umgebungsschutzgebiet
-und kein Ortsbildschutz
-betroffen
-1
-Umgebungsschutzgebiet
-2
-oder Ortsbildschutzgebiet
-oder Schutzobjekt von
-regionaler oder nationaler
-3
-Bedeutung betroffen
-
-- Photovoltaik nach Art. 18a RPG möglich
-- Ergänzende Beurteilung gemäss Bau- und
-Zonenreglement der Gemeinde
-- Keine ergänzenden Vorschriften des Kantons
-
-Schutzobjekt von lokaler
-4
-Bedeutung betroffen
-
-- Photovoltaik nach Art. 18a RPG möglich
-- Monokristalline oder Dünnschichtzelle
-- Ganzflächige Abdeckung des Daches oder
-Rechteckfeld mit mind. 1.5 m Firstabstand
-und je 1 m seitlichem Dachrandabstand
-
-- Photovoltaik nur möglich, wenn nicht störend
-- Monokristalline oder Dünnschichtzelle
-- Ganzflächige Abdeckung des Daches oder
-Rechteckfeld mit mind. 1.5 m Firstabstand
-und je 1 m seitlichem Dachrandabstand
-
-b. Thermische Nutzung
-Installationsort
-
-Gestaltungsvorgaben
-
-Kein Schutzobjekt oder
-Umgebungsschutzgebiet
-und kein Ortsbildschutz
-betroffen
-5
-Umgebungsschutzgebiet
-6
-oder Ortsbildschutzgebiet
-oder Schutzobjekt von
-regionaler oder nationaler
-7
-Bedeutung betroffen
-
-- Kollektoren nach Art. 18a RPG möglich
-- Ergänzende Beurteilung gemäss Bau- und
-Zonenreglement der Gemeinde
-- Keine ergänzenden Vorschriften des Kantons
-
-1
-GDB 451.21 (Art. 12)
-2
-
-GDB 451.21 (Art. 10)
-
-3
-GDB 451.21 (Art. 11)
-4
-
-GDB 451.21 (Art. 11)
+OGS 2022, 28
 
 5
-GDB 451.21 (Art. 12)
-6
 
-GDB 451.21 (Art. 10)
-
-OGS 2016, 13
-
--
-
-Kollektoren nur möglich, wenn nicht störend
-Nicht reflektierende Kollektoren
-Dunkler Absorber
-Kollektoreneinfassung und Backsheet dunkle
-Farbe
-- Sichtbare Leitungen und Armaturen in matten, dunklen Farbtönen
-- Nur als Indach-Anlage
-
-710.113
-
-Installationsort
+Anhang 1: Photovoltaikanlagen auf Dächern
+Installationsort und Verfahren
 
 Gestaltungsvorgaben
 
-Schutzobjekt von lokaler
-8
-Bedeutung betroffen
+Auf Schrägdächern innerhalb
+der Bauzone oder in Landund Alpwirtschaftszone
+(jeweils ausserhalb von
+Schutzgebieten)
 
--
+Genügend angepasst gemäss Art. 32a Abs. 1 RPV
+(s. Voraussetzungen unten);
 
-7
-8
+Meldeverfahren (Meldeformular)
 
-2
+vollschwarze oder dem Dach und der Umgebung
+angepasste Farbe (alle sichtbaren Teile inkl. Einfassung,
+Rückseitenfolie, Zellen);
+ganzflächige Abdeckung des Dachs oder allseitig
+genügend Abstand zu First, Dachrand und Traufe;
+Kleinanlagen bis 2 m2 ohne Gestaltungsvorgaben.
 
-GDB 451.21 (Art. 11)
-GDB 451.21 (Art. 11)
+Auf Flachdächern innerhalb
+der Bauzone oder in Landund Alpwirtschaftszone
+(jeweils ausserhalb von
+Schutzgebieten)
 
-Kollektoren nach Art. 18a RPG möglich
-Nicht reflektierende Kollektoren
-Dunkler Absorber
-Kollektoreneinfassung und Backsheet dunkle
-Farbe
-- Sichtbare Leitungen und Armaturen in matten, dunklen Farbtönen
-- Nur als Indach-Anlage
+Genügend angepasst gemäss Art. 32a Abs. 1bis RPV (s.
+Voraussetzungen unten);
+Kleinanlagen bis 2 m2 ohne Gestaltungsvorgaben.
 
-710.113
+Meldeverfahren (Meldeformular)
+Auf Dächern in
+Schutzgebieten oder auf
+Schutzobjekten von
+nationaler, regionaler oder
+lokaler Bedeutung
+Baubewilligungsverfahren
+(ordentliches Baugesuch)
 
-Anhang 2: Gestaltungsvorschriften Solaranlagen ausserhalb von Bauzonen
-a. Photovoltaische Nutzung
-Installationsort
+Keine Störung des betroffenen Schutzobjektes und
+genügend angepasst gemäss Art. 32a Abs. 1 RPV
+(Schrägdächer) bzw. Art. 32a Abs. 1bis RPV
+(Flachdächer);
+vollschwarze oder dem Dach und der Umgebung
+angepasste Farbe (alle sichtbaren Teile inkl. Einfassung,
+Rückseitenfolie, Zellen);
+ganzflächige Abdeckung des Dachs oder als kompakte
+Fläche mit allseitig genügend Abstand zu First, Dachrand
+und Traufe.
 
-Gestaltungsvorgaben
+Hinweise: Solaranlagen auf Dächern in Bauzonen und Landwirtschaftszonen sind
+bewilligungsfrei, wenn sie gem. Art. 32a Abs. 1 RPV "genügend angepasst" sind, d.h.:
+a. die Dachfläche im rechten Winkel um höchstens 20 cm überragen;
+b. von oben gesehen nicht über die Dachfläche hinausragen;
+c. nach dem Stand der Technik reflexionsarm ausgeführt werden; und
+d. kompakt angeordnet sind; technisch bedingte Auslassungen oder eine versetzte
+Anordnung aufgrund der verfügbaren Fläche sind zulässig.
+Gemäss Art. 32a Abs. 1bis RPV gelten auf einem Flachdach Solaranlagen auch dann als
+genügend angepasst, wenn sie anstelle der in Abs. 1 genannten Voraussetzungen:
+a. die Oberkante des Dachrandes um höchstens einen Meter überragen;
+b. von der Dachkante so weit zurückversetzt sind, dass sie, von unten in einem Winkel
+von 45 Grad betrachtet, nicht sichtbar sind; und
+c. nach dem Stand der Technik reflexionsarm ausgeführt werden.
 
-Ausserhalb von Schutzge9
-bieten
-
-- Photovoltaik nach Art. 18a RPG möglich
-- Als Indach- oder Aufdachanlage oder in Fassade integriert (nicht aufgeständert und nicht
-am Boden)
-- Kollektoreneinfassung dunkle Farbe
-2
-- Kleinanlagen bis 1.5 m ohne Gestaltungsvorgaben
-- Photovoltaik nach Art. 18a RPG möglich
-- Monokristalline Zellen
-- Ganzflächige Abdeckung des Daches oder
-falls nicht möglich, ist die Farbe des Daches
-auf die Farbe der Photovoltaikanlage abzustimmen
-- Vollschwarze Farbe (Kollektoreneinfassung,
-Backsheet, Zellen, sichtbare Leitungen und
-Armaturen)
-2
-- Kleinanlagen bis 1.5 m ohne ergänzende
-Gestaltungsvorgaben
-2
-- Photovoltaik bis 12 m möglich
-- Monokristalline Zellen
-- Vollschwarze Farbe (Kollektoreneinfassung,
-Backsheet, Zellen, sichtbare Leitungen und
-Armaturen)
-- Die Farbe des Daches ist auf die Farbe der
-Photovoltaikanlage abzustimmen
-- Photovoltaik nur möglich, wenn nicht störend
-- Monokristalline oder Dünnschichtzelle
-- Ganzflächige Abdeckung des Daches oder
-Rechteckfeld mit mind. 1.5 m Firstabstand
-und je 1 m seitlichem Dachrandabstand
-
-BLN oder Landschaftsschutzgebiet betroffen
-
-Moorlandschaft betroffen
-
-10
-
-Umgebungsschutzgebiet
-oder Ortsbildschutzge11
-biet oder Schutzobjekt
-von regionaler oder natio12
-naler Bedeutung betroffen
-
-9
-
-SR 700 (Art. 18a)
-
-10
-GDB 451.21 (Art. 12)
-11
-12
-
-GDB 451.21 (Art. 10)
-GDB 451.21 (Art. 11)
-3
-
-710.113
-
-Installationsort
+Anhang 2: Weitere Photovoltaikanlagen
+Installationsort und Verfahren
 
 Gestaltungsvorgaben
 
-Schutzobjekt von lokaler
-13
-Bedeutung betroffen
+An Gebäudefassaden
 
-- Photovoltaik nach Art. 18a RPG möglich
-- Monokristalline oder Dünnschichtzelle
-- Ganzflächige Abdeckung des Daches oder
-Rechteckfeld mit mind. 1.5 m Firstabstand
-und je 1 m seitlichem Dachrandabstand
+Bezüglich Lage, Form, Farbe und Materialisierung
+sehr gut an das Gebäude angepasst;
 
-b. Thermische Anlagen
-Installationsort
+Baubewilligungsverfahren
+(ordentliches Baugesuch)
 
-Gestaltungsvorgaben
+Auf bzw. an
+Infrastrukturanlagen
 
-Ausserhalb von Schutzge14
-bieten
+nicht seitlich über die Fassadenfläche hinausragend;
+reflexionsarm und als kompakte Fläche
+zusammenhängend.
 
--
+Sehr gut eingegliedert in die Landschaft;
+reflexionsarm und als kompakte Fläche
+zusammenhängend.
 
-BLN oder Landschaftsschutzgebiet betroffen
+Baubewilligungsverfahren
+(ordentliches Baugesuch)
+Auf dem Boden inkl.
+Böschungen
 
--
+Baubewilligungsverfahren
+(ordentliches Baugesuch)
 
-Moorlandschaft betroffen
+Reflexionsarm und als kompakte Fläche
+zusammenhängend;
+sehr gut eingepasst in der Landschaft und nicht an
+visuell exponierter Lage;
 
--
+Hinweise: Solaranlagen mit Anschluss ans Stromnetz können ausserhalb der Bauzonen
+gemäss Art. 32c Abs. 1 RPV insbesondere dann standortgebunden sein, wenn sie:
+a. optisch eine Einheit bilden mit Bauten oder Anlagen, die voraussichtlich längerfristig
+rechtmässig bestehen;
+b. schwimmend auf einem Stausee oder auf anderen künstlichen Gewässerflächen
+angebracht werden; oder
+c. in wenig empfindlichen Gebieten Vorteile für die landwirtschaftliche Produktion
+bewirken oder entsprechenden Versuchs- und Forschungszwecken dienen.
+In jedem Fall ist für solche Anlagen eine Interessensabwägung durchzuführen (Art. 31c Abs.
+3 RPV). Fallen die Bewilligungsvoraussetzungen dahin, so müssen die entsprechenden
+Anlagen und Anlageteile zurückgebaut werden (Art. 32c Abs. 4 RPV).
 
-15
-
-Umgebungsschutzgebiet
-oder Ortsbildschutzge16
-biet oder Schutzobjekt
-von regionaler oder natio17
-naler Bedeutung betroffen
-
--
-
-13
-GDB 451.21 (Art. 11)
-14
-
-SR 700 (Art. 18a)
-
-15
-GDB 451.21 (Art. 12)
-16
-17
-
-4
-
-GDB 451.21 (Art. 10)
-GDB 451.21 (Art. 11)
-
-Kollektoren nach Art. 18a RPG möglich
-Nicht reflektierende Kollektoren
-Dunkler Absorber
-Kollektoreneinfassung dunkle Farbe
-Als Indach- oder Aufdachanlage oder in Fassade integriert (nicht aufgeständert und nicht
-am Boden)
-Kollektoren nach Art. 18a RPG möglich
-Nicht reflektierende Kollektoren
-Dunkler Absorber
-Kollektoreneinfassung und Backsheet dunkle
-Farbe
-Sichtbare Leitungen und Armaturen in matten, dunklen Farbtönen
-Nur als Indach-Anlage
-2
-Kollektoren bis 12 m möglich
-Nicht reflektierende Kollektoren
-Dunkler Absorber
-Kollektoreneinfassung und Backsheet dunkle
-Farbe
-Sichtbare Leitungen und Armaturen in matten, dunklen Farbtönen
-Nur als Indach-Anlage
-Kollektoren nur möglich, wenn nicht störend
-Nicht reflektierende Kollektoren
-Dunkler Absorber
-Kollektoreneinfassung und Backsheet dunkle
-Farbe
-Sichtbare Leitungen und Armaturen in matten, dunklen Farbtönen
-Nur als Indach-Anlage
-
-710.113
-
-Installationsort
+Anhang 3: Thermische Solaranlagen
+Installationsort und Verfahren
 
 Gestaltungsvorgaben
 
-Schutzobjekt von lokaler
-18
-Bedeutung betroffen
+Auf Dächern in der Bauzone
+oder Land- und Alpwirtschaftszone (jeweils ausserhalb von
+Schutzgebieten)
 
--
+Genügend angepasst gemäss Art. 32a Abs. 1 RPV;
+Kollektoreinfassung, sichtbare Leitungen und
+Armaturen in matter, dunkler Farbe.
 
-18
+Meldeverfahren (Meldeformular)
 
-Kollektoren nach Art. 18a RPG möglich
-Nicht reflektierende Kollektoren
-Dunkler Absorber
-Kollektoreneinfassung und Backsheet dunkle
-Farbe
-- Sichtbare Leitungen und Armaturen in matten, dunklen Farbtönen
-- Nur als Indach-Anlage
+Weitere Anlagen in der
+Bauzone oder in der Land- und
+Alpwirtschaftszone (jeweils
+ausserhalb von
+Schutzgebieten)
 
-GDB 451.21 (Art. 11)
-5
+Kollektoreinfassung, sichtbare Leitungen und
+Armaturen in matter, dunkler Farbe;
+an Fassaden, Gebäudeteilen oder Böschungen in der
+Nähe von Gebäuden: sehr gut an das Gebäude
+angepasst und in die Landschaft eingepasst.
+
+Baubewilligungsverfahren
+(ordentliches Baugesuch)
+
+Auf Dächern in Schutzgebieten oder auf
+Schutzobjekten von nationaler,
+regionaler oder lokaler
+Bedeutung
+Baubewilligungsverfahren
+(ordentliches Baugesuch)
+
+Keine Störung des betroffenen Schutzobjektes und
+genügend angepasst gemäss Art. 32a Abs. 1 RPV
+(Schrägdächer) bzw. Art. 32a Abs. 1bis RPV
+(Flachdächer);
+Kollektoreinfassung, sichtbare Leitungen und
+Armaturen in matter, dunkler Farbe.
+
+Hinweise: Solaranlagen auf Dächern in Bauzonen und Landwirtschaftszonen sind
+bewilligungsfrei, wenn sie gem. Art. 32a Abs. 1 RPV "genügend angepasst" sind, d.h.:
+e. die Dachfläche im rechten Winkel um höchstens 20 cm überragen;
+f.
+
+von oben gesehen nicht über die Dachfläche hinausragen;
+
+g. nach dem Stand der Technik reflexionsarm ausgeführt werden; und
+h. kompakt angeordnet sind; technisch bedingte Auslassungen oder eine versetzte
+Anordnung aufgrund der verfügbaren Fläche sind zulässig.
+Gemäss Art. 32a Abs. 1bis RPV gelten auf einem Flachdach Solaranlagen auch dann als
+genügend angepasst, wenn sie anstelle der in Abs. 1 genannten Voraussetzungen:
+d. die Oberkante des Dachrandes um höchstens einen Meter überragen;
+e. von der Dachkante so weit zurückversetzt sind, dass sie, von unten in einem Winkel
+von 45 Grad betrachtet, nicht sichtbar sind; und
+f.
+
+nach dem Stand der Technik reflexionsarm ausgeführt werden.
