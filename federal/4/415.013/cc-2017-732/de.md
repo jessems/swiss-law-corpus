@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/732"
 title: "Verordnung vom 15. November 2017 über die Gebühren des Bundesamts für Sport (GebV-BASPO)"
 short: "GebV-BASPO"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2017-732-20211001-de-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2017-732-20221201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,23 +16,23 @@ Verordnung <br>über die Gebühren des Bundesamts für Sport
 
 (GebV-BASPO)
 
-vom 15. November 2017 (Stand am 1. Oktober 2021)
+vom 15. November 2017 (Stand am 1. Dezember 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 30 Absatz 1 des Sportförderungsgesetzes vom 17. Juni 2011[^1] (SpoFöG) und <br>auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],
+gestützt auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1],[^2]
 
 verordnet:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Gebühren für die amtlichen Leistungen des Bundesamts für Sport (BASPO). Sie ist nicht anwendbar auf gewerbliche Leistungen nach Artikel 29 SpoFöG.
+<sup>1</sup> Diese Verordnung regelt die Gebühren für die amtlichen Leistungen des Bundesamts für Sport (BASPO). Sie ist nicht anwendbar auf gewerbliche Leistungen nach Artikel 29 des Sportförderungsgesetzes vom 17. Juni 2011[^3] (SpoFöG).
 
 <sup>2</sup> Als amtliche Leistungen gelten Leistungen, die das BASPO im Rahmen des gesetzlichen Auftrags zur Förderung von Sport und Bewegung zu erbringen hat.
 
 ###### Art. 2 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmun-gen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmun-gen der Allgemeinen Gebührenverordnung vom 8. September 2004[^4].
 
 ###### Art. 3 Gebührenpflicht
 
@@ -57,7 +57,8 @@ Keine Gebühren werden erhoben für:
 - b. Anerkennungen von Kaderpersonen bei J+S und ESA;
 - c. die Teilnahme an Kursen und Modulen der J+S-Experten-Aus- und -Weiterbildung, die vom BASPO durchgeführt werden;
 - d. die Teilnahme an Kursen und Modulen der J+S-Coach-Aus- und -Weiterbildung;
-- e. die Abgabe von Lehrmaterial an J+S-Coaches.
+- e. die Abgabe von Lehrmaterial an J+S-Coaches;
+- f.[^5] Verfügungen über gutgeheissene Registrierungen als Organisator nach Artikel 10*a* Sportförderungsverordnung vom 23. Mai 2012[^6].
 
 ###### Art. 5 Mehrwertsteuer
 
@@ -83,18 +84,20 @@ Für die Beanspruchung von Dienstleistungen nach Artikel 3 Buchstaben a–c, g u
 
 Das BASPO kann die Gebühren für die Erbringung von Dienstleistungen, an denen ein erhebliches öffentliches Interesse besteht, herabsetzen oder erlassen, sofern sie erbracht werden:
 
-- a. für Personen und Organisationen, die nach den Bestimmungen des SpoFöG Finanzhilfen erhalten;
+- a. für Personen und Organisationen, die nach den Bestimmungen des SpoFöG[^7] Finanzhilfen erhalten;
 - b. zur Förderung von Programmen und Projekten nach Artikel 3 SpoFöG oder zur Promotion von J+S.
-- [tab] <sup>2</sup> In den Fällen nach Absatz 1 Buchstabe a regelt das BASPO mit den betroffenen Personen und Organisationen die Herabsetzung oder den Erlass der Gebühren in einem öffentlich-rechtlichen Vertrag.
-- [tab] <sup>3</sup> Werden reservierte Dienstleistungen aus entschuldbaren Gründen nicht beansprucht, so kann das BASPO die Gebühr herabsetzen.
+
+<sup>2</sup> In den Fällen nach Absatz 1 Buchstabe a regelt das BASPO mit den betroffenen Personen und Organisationen die Herabsetzung oder den Erlass der Gebühren in einem öffentlich-rechtlichen Vertrag.
+
+<sup>3</sup> Werden reservierte Dienstleistungen aus entschuldbaren Gründen nicht beansprucht, so kann das BASPO die Gebühr herabsetzen.
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Verordnung des VBS vom 14. September 2012[^4] über die Gebühren des Bundesamts für Sport wird aufgehoben.
+Die Verordnung des VBS vom 14. September 2012[^8] über die Gebühren des Bundesamts für Sport wird aufgehoben.
 
 ###### Art. 10 Änderung eines anderen Erlasses
 
-...[^5]
+…[^9]
 
 ###### Art. 11 Inkrafttreten
 
@@ -126,13 +129,10 @@ Anhang
 | Lunchpaket/Zwischenverpflegung (je nach Angebot) | 7–15 | je Person |
 | 4. Aus- und Weiterbildung |  |  |
 | Kurse und Module der Kaderbildung J+S/ESA, Tagespauschale für Unterricht und Transporte innerhalb der Kurse und Module (je nach Umfang, Aufwand und Bedeutung im Programm J+S) | max. 140 | je Kurstag |
-| Lehrunterlagen J+S (komplettes Handbuch) | 50 | je Exemplar |
-| Lehrunterlagen J+S (nur Grundlagendokument) | 15 | je Exemplar |
-| Lehrunterlagen J+S (Handbuch ohne Grundlagendokument) | 35 | je Exemplar |
-| J+S-Handbuch Lagersport/Trekking beim Bezug durch Jugendverbände, die mit der Kaderbildung beauftragt sind | 25 | je Exemplar |
-| Handbuch ESA | 50 | je Exemplar |
+| Komplette Lernunterlagen J+S je Sportart | 50 | je Exemplar <br>(gedruckt oder elektronisch) |
+| Komplette Lernunterlagen ESA | 50 | je Exemplar <br>(gedruckt oder elektronisch) |
 | Leihmaterial J+S | 0,60 | je Kilogramm (brutto) |
-| Kurse und Module der Trainerbildung (je nach Umfang und Aufwand) | 50–250 | je Kurstag |
+| Kurse und Module der Trainerbildung <br>(je nach Umfang und Aufwand) | 50–250 | je Kurstag |
 | 5. Leistungsdiagnostik |  |  |
 | Ausdauertests, insbesondere Laktatstufentest, Höhenabklärung, VO<sub>2max</sub>-Test und Blutvolumenmessung (je nach Ausgestaltung) | 120–400 | je Person/Test |
 | Krafttests, insbesondere Muskelleistungs- und Grundkrafttest (je nach Ausgestaltung) | 80–240 | je Person/Test |
@@ -148,16 +148,20 @@ Anhang
 | Standardisierte sportpsychologische Tests (je Umfang und Aufwand) | 20–100 | je Person/Test |
 | 9. Verschiedenes |  |  |
 | Parkplatzbenutzung | max. 5 | je Stunde |
-| Publikationen in den Formaten A5 und A4 |  | gemäss Gebührenverordnung Publikationen vom 19. November 2014[^6] |
+| Publikationen in den Formaten A5 und A4 |  | gemäss Gebührenverordnung Publikationen vom 19. November 2014[^10] |
 | Publikationen ausserhalb der Formate A5 und A4, bis maximal Format A0 (je nach Format, Papierqualität, Farbe, Aufwand für grafische Aufbereitung und Gestaltung) | 1–150 | je Seite |
 | Bilder (je nach Weiterverwendung zu kommerziellen oder nicht kommerziellen Zwecken, Auflage und Grösse) | 10–1000 | je Bild |
 | Ersatzbadge | 30 |  |
 | Ersatzschlüssel | 50 |  |
 | * Bei festinstallierten Einrichtungen ist die Sportanlagenutzung in der Gebühr eingeschlossen. | [tab] | [tab] |
 
-[^1]: SR 415.0
-[^2]: SR 172.010
-[^3]: SR 172.041.1
-[^4]: [AS 2012 4901; 2015 4139]
-[^5]: Die Änderung kann unter AS 2017 6601 konsultiert werden.
-[^6]: SR 172.041.11
+[^1]: SR 172.010
+[^2]: Fassung gemäss Ziff. II der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^3]: SR 415.0
+[^4]: SR 172.041.1
+[^5]: Eingefügt durch Ziff. II der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^6]: SR 415.01
+[^7]: SR 415.0
+[^8]: [AS 2012 4901; 2015 4139]
+[^9]: Die Änderung kann unter AS 2017 6601 konsultiert werden.
+[^10]: SR 172.041.11

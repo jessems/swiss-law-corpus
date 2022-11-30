@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/732"
 title: "Ordonnance du 15 novembre 2017 sur les émoluments de l'Office fédéral du sport (OEmol-OFSPO)"
 short: "OEmol-OFSPO"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-732-20211001-fr-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-732-20221201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,23 +16,23 @@ Ordonnance<br>sur les émoluments de l’Office fédéral du sport
 
 (OEmol-OFSPO)
 
-du 15 novembre 2017 (Etat le 1<sup>er</sup> octobre 2021)
+du 15 novembre 2017 (Etat le 1<sup>er</sup> décembre 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 30, al. 1 de la loi du 17 juin 2011 sur l’encouragement du sport (LESp)[^1],<br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],
+vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^1],[^2]
 
 arrête:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La présente ordonnance régit les émoluments requis pour les prestations officielles de l’Office fédéral du sport (OFSPO). Elle ne s’applique pas aux prestations commerciales visées à l’art. 29 LESp.
+<sup>1</sup> La présente ordonnance régit les émoluments requis pour les prestations officielles de l’Office fédéral du sport (OFSPO). Elle ne s’applique pas aux prestations commerciales visées à l’art. 29 de la loi du 17 juin 2011 sur l’encouragement du sport (LESp)[^3].
 
 <sup>2</sup> Sont considérées comme prestations officielles les prestations que l’OFSPO doit fournir dans le cadre de son mandat légal d’encouragement du sport et de l’activité physique.
 
 ###### Art. 2 Applicabilité de l’ordonnance générale sur les émoluments
 
-Sauf disposition contraire de la présente ordonnance, l’ordonnance générale du 8 septembre 2004 sur les émoluments1[^3] est applicable.
+Sauf disposition contraire de la présente ordonnance, l’ordonnance générale du 8 septembre 2004 sur les émoluments1[^4] est applicable.
 
 ###### Art. 3 Régime des émoluments
 
@@ -57,7 +57,8 @@ Aucun émolument n’est perçu pour:
 - b. les reconnaissances de cadres J+S et ESA;
 - c. la participation à des cours et des modules de la formation de base et de la formation continue des experts J+S réalisés par l’OFSPO;
 - d. la participation à des cours et des modules de la formation de base et de la formation continue des coachs J+S;
-- e. la remise de matériel didactique aux coachs J+S.
+- e. la remise de matériel didactique aux coachs J+S;
+- f.[^5] les décisions concernant les demandes d’enregistrement en tant qu’organisateur approuvées conformément à l’art. 10*a* de l’ordonnance du 23 mai 2012 sur l’encouragement du sport[^6].
 
 ###### Art. 5 Taxe sur la valeur ajoutée
 
@@ -83,7 +84,7 @@ Les prestations visées à l’art. 3, let. a à c, g et h, sont soumises à ré
 
 L’OFSPO peut accorder une remise ou réduire le montant des émoluments pour la fourniture de prestations présentant un intérêt public particulier, pour autant que ces prestations aient été fournies:
 
-- a. à des personnes et des organisations qui reçoivent des aides financières selon les dispositions de la LESp;
+- a. à des personnes et des organisations qui reçoivent des aides financières selon les dispositions de la LESp[^7];
 - b. dans le but de promouvoir des programmes et des projets au sens de l’art. 3 LESp ou de promouvoir le programme J+S.
 
 <sup>2</sup> Dans les cas prévus à l’al. 1, let. a, l’OFSPO règle la réduction ou la remise des émoluments avec les personnes et organisations concernées dans un contrat de droit public.
@@ -92,11 +93,11 @@ L’OFSPO peut accorder une remise ou réduire le montant des émoluments pour l
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du DDPS du 14 septembre 2012 sur les émoluments de l’Office fédéral du sport[^4] est abrogée.
+L’ordonnance du DDPS du 14 septembre 2012 sur les émoluments de l’Office fédéral du sport[^8] est abrogée.
 
 ###### Art. 10 Modification d’un autre acte
 
-…[^5]
+…[^9]
 
 ###### Art. 11 Entrée en vigueur
 
@@ -128,13 +129,10 @@ Annexe
 | Collation/en-cas (en fonction de l’offre) | 7 à 15 | par personne |
 | 4. Formation et formation continue |  |  |
 | Cours et modules de la formation des cadres J+S/ESA, forfaits journaliers pour l’enseignement et les transports dans le cadre de ces cours et de ces modules (en fonction de la durée, du travail que cela représente et de l’importance de ces cours et modules dans le programme J+S) | max. 140 | par journée de cours |
-| Documents didactiques J+S (manuel complet) | 50 | par exemplaire |
-| Documents didactiques J+S (seulement document de base) | 15 | par exemplaire |
-| Documents didactiques J+S (manuel sans le document de base) | 35 | par exemplaire |
-| Manuel J+S Sport de camp/Trekking commandé auprès d’associations de jeunesse chargées de la formation des cadres | 25 | par exemplaire |
-| Manuel ESA | 50 | par exemplaire |
+| Supports didactiques J+S complets par sport | 50 | par exemplaire (imprimé ou électronique) |
+| Supports didactiques ESA complets | 50 | par exemplaire (imprimé ou électronique) |
 | Matériel de prêt J+S | 0,60 | par kilogramme (brut) |
-| Cours et modules de la formation des entraîneurs (en fonction de la durée et du travail que cela représente) | de 50 à 250 | par journée de cours |
+| Cours et modules de la Formation des entraîneurs (en fonction de la durée et du travail que cela représente) | 50–250 | par journée de cours |
 | 5. Diagnostic de la performance |  |  |
 | Tests d’endurance, notamment détermination du lactate, test d’altitude, mesure de la VO<sub>2max</sub> et mesure du volume sanguin (en fonction de la prestation convenue) | 120 à 400 | par personne et par test |
 | Tests de force, notamment test de la force musculaire et test de la force de base (en fonction de la prestation convenue) | 80 à 240 | par personne et par test |
@@ -150,16 +148,20 @@ Annexe
 | Tests psychologiques standardisés (en fonction du nombre et du travail que cela représente) | 20 à 100 | par personne et par test |
 | 9. Divers |  |  |
 | Utilisation des places de stationnement | max. 5 | par heure |
-| Publications en format A5 et A4 |  | selon l’ordonnance du 29 novembre 2014 sur les émoluments relatifs aux publications[^6] |
+| Publications en format A5 et A4 |  | selon l’ordonnance du 29 novembre 2014 sur les émoluments relatifs aux publications[^10] |
 | Publications dans un autre format que A5 ou A4, jusqu’au format A0 (en fonction du format, de la qualité du papier, de la couleur, du temps de travail pour la préparation graphique et la mise en page) | 1 à 150 | par page |
 | Images (selon qu’elles seront utilisées à des fins commerciales ou non commerciales, et selon le tirage et les dimensions) | 10 à 1000 | par image |
 | Badge de remplacement | 30 |  |
 | Clé de remplacement | 50 |  |
 | * Pour les équipements fixes, l’utilisation de l’installation sportive est incluse dans l’émolument. | [tab] | [tab] |
 
-[^1]: RS 415.0
-[^2]: RS 172.010
-[^3]: RS 172.041.1
-[^4]: [RO 2015 4139]
-[^5]: La mod. peut être consultée au RO 2017 6601.
-[^6]: RS 172.041.11
+[^1]: RS 172.010
+[^2]: Nouvelle teneur selon le ch. II de l’O du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 217).
+[^3]: RS 415.0
+[^4]: RS 172.041.1
+[^5]: Introduite par le ch. II de l’O du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 217).
+[^6]: RS 415.01
+[^7]: RS 415.0
+[^8]: [RO 2015 4139]
+[^9]: La mod. peut être consultée au RO 2017 6601.
+[^10]: RS 172.041.11
