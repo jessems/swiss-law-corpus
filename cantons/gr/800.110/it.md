@@ -1,320 +1,148 @@
 ---
 jurisdiction: "GR"
 number: "800.110"
-title: "Verordnung über die Immobilien des Kantons"
+title: "Verordnung über die Immobilien"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/185610/it"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/263366/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7981"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-800.110
+Ordinanza sugli immobili (OImm)
 
-Ordinanza sugli immobili del Cantone (OImm)
-del 4 luglio 2006 (stato 1 gennaio 2009)
+del 22 novembre 2022 (stato 1 dicembre 2022)
 
-emanata dal Governo il 4 luglio 2006
-visti gli art. 43 cpv. 2 e 49 cpv. 1 della Costituzione cantonale1)
+emanata dal Governo il 22 novembre 2022
 
-1. In generale
-Art. 1
-Oggetto
-1
-La presente ordinanza disciplina:
-a)
-i compiti e le competenze, nonché le questioni del coordinamento e della collaborazione nel settore della pianificazione, della realizzazione e della gestione di immobili dell'Amministrazione cantonale, dei tribunali e degli istituti dipendenti del Cantone;
-b)
-la collaborazione dell'Ufficio edile dei Grigioni (Ufficio edile) per quanto riguarda le costruzioni e gli impianti sussidiati dal Cantone.
-2
-La presente ordinanza non si applica agli immobili della Cassa cantonale pensioni
-e all'acquisto terreni per la costruzione di strade.
-Art. 2
-Concetti
-1
-La gestione immobiliare comprende la totalità dei provvedimenti atti a coprire il
-fabbisogno di spazio dell'Amministrazione cantonale, dei tribunali e degli istituti dipendenti del Cantone, nonché a salvaguardare gli interessi del Cantone quale proprietario e possessore di immobili o quale committente. Essa comprende in particolare l'analisi e la strutturazione del portafoglio immobiliare, lo sviluppo di strategie
-per la sua ottimizzazione, nonché la pianificazione, la realizzazione e la gestione di
-immobili.
-2
-Sono considerati immobili ai sensi della presente ordinanza tutti i fondi, le costruzioni e gli impianti di proprietà o in possesso del Cantone, segnatamente in virtù di
-un contratto di locazione, di affitto o di leasing.
+visti l'art. 43 cpv. 2 e l'art. 49 cpv. 1 della Costituzione cantonale[^1]
 
-1)
+# 1. Aspetti generali
 
-CSC 110.100
+###### Art. 1 Oggetto
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> La presente ordinanza disciplina i compiti e le competenze nel management immobiliare del Cantone nei seguenti settori:
 
-1
+- a) pianificazione e direzione strategiche del portafoglio immobiliare;
+- b) gestione di progetti in relazione a progetti di costruzione;
+- c) gestione di immobili;
+- d) prestazione di altri servizi.
 
-800.110
-3
+###### Art. 2 Campo di applicazione
 
-Sono considerati progetti di costruzione le nuove costruzioni, le ristrutturazioni e
-gli ampliamenti, nonché la manutenzione e lo smantellamento di costruzioni di proprietà del Cantone o in affitto.
-4
-Sono considerati grandi progetti ai sensi della presente ordinanza:
-a)
-i progetti di costruzione che sottostanno a referendum;
-b)
-le misure di manutenzione edilizia che vengono regolate tramite il conto degli
-investimenti.
-5
-Per operazioni immobiliari s'intendono:
-a)
-l'acquisto, la vendita e lo scambio di immobili, nonché la costituzione, la mo difica, l'esercizio e la soppressione di diritti di prelazione, di acquisto e di ricupera su immobili;
-b)
-la costituzione, la modifica e la soppressione di diritti di superficie e di altri
-diritti reali limitati;
-c)
-la locazione, l'affitto e il leasing di immobili;
-d)
-l'annotazione di locazione e affitto.
-6
-Vengono definite organizzazioni di utenti le unità organizzative che utilizzano un
-immobile.
-Art. 3
-Competenze
-1
-La gestione immobiliare compete all'Ufficio edile.
-2
-L'Ufficio edile può delegare singoli compiti nel quadro di accordi.
-3
-Il Dipartimento infrastrutture, energia e mobilità (Dipartimento) designa le persone
-autorizzate a rappresentare il Cantone nelle operazioni immobiliari, nonché dinanzi
-agli uffici del registro fondiario.
-Art. 4
-Basi
-1
-Per ottenere soluzioni equilibrate dal punto di vista operativo, economico e architettonico, l'Ufficio edile elabora, nel rispetto delle relative norme specifiche e in con siderazione della sostenibilità e delle esigenze delle persone portatrici di handicap, le
-relative basi e direttive per:
-a)
-l'acquisto, la pianificazione, la realizzazione e la gestione di immobili e per la
-loro dotazione;
-b)
-i progetti di costruzione cantonali;
-c)
-la verifica tecnica di costruzioni e impianti sussidiati e cofinanziati, nei limiti
-delle relative legislazioni speciali;
-d)
-le organizzazioni di utenti.
-2
-L'Ufficio edile può emanare altre norme e direttive tecniche.
+<sup>1</sup> La presente ordinanza si applica a immobili di proprietà del Cantone nei beni amministrativi e nei beni patrimoniali nonché agli immobili presi in locazione dal Cantone.
 
-2
+<sup>2</sup> Essa non si applica a immobili degli istituti autonomi di diritto pubblico e dei tribunali nonché a fondi la cui acquisizione avviene in relazione alla legge stradale del Cantone dei Grigioni[^2] oppure alla legge sulla promozione dello sviluppo economico nei Grigioni[^3]. Sono fatti salvi accordi divergenti.
 
-800.110
-2. Pianificazione e realizzazione di progetti di costruzione
-(gestione di progetti)
-Art. 5
-Organizzazione del progetto
-1
-In caso di grandi progetti il Dipartimento designa, su richiesta dell'Ufficio edile,
-l'organizzazione del progetto per dirigere un progetto di costruzione dalla pianificazione fino alla realizzazione. Esso decide in particolare sulla formazione, sull'insediamento e sullo scioglimento di una commissione di pianificazione ed edilizia. *
-2
-Per tutti gli altri progetti di costruzione l'Ufficio edile stabilisce l'organizzazione
-adeguata.
-Art. 6
-Committente
-1
-In caso di grandi progetti il Dipartimento rappresenta il Cantone quale committente
-ed esercita la vigilanza sui progetti di costruzione. Il Dipartimento può definire
-l'Ufficio edile quale committente.
-2
-Per tutti gli altri progetti di costruzione l'Ufficio edile rappresenta il Cantone quale
-committente.
-Art. 7
-Pianificazione e realizzazione del progetto
-1
-Nell'ambito della pianificazione e della realizzazione del progetto l'Ufficio edile
-svolge in particolare i seguenti compiti:
-a)
-verifica della legalità, dell'opportunità e dell'economicità delle esigenze presentate;
-b)
-consulenza alle istanze coinvolte nel progetto di costruzione, in particolare al
-Governo, al Dipartimento e all'organizzazione di utenti;
-c)
-coordinamento tra tutte le istanze, autorità e persone incaricate coinvolte nel
-progetto di costruzione;
-d)
-controllo di tutte le fasi della pianificazione e della realizzazione;
-e)
-controllo dei costi, delle scadenze e della qualità;
-f)
-informazione del Dipartimento su eventi particolari;
-g)
-pubblicazione di commesse di costruzione, fornitura e prestazioni di servizio;
-h)
-collaudo e controllo del conteggio finale;
-i)
-archiviazione.
-Art. 8
-Organizzazione di utenti
-1
-L'organizzazione di utenti collabora nell'organizzazione del progetto, nei limiti delle direttive del committente e dell'Ufficio edile.
-Art. 9
-Avvio
-1
-In caso di grandi progetti o di studi impegnativi la pianificazione viene avviata dal
-committente.
-3
+###### Art. 3 Principi
 
-800.110
-Art. 10
-Comprova della necessità
-1
-La comprova della necessità di un progetto di costruzione deve essere fornita
-dall'organizzazione di utenti, d'intesa con il Dipartimento preposto, in conformità
-alle direttive dell'Ufficio edile.
-Art. 11
-Approvazione del progetto
-1
-Un progetto preliminare con calcolo dei costi e un conto dei costi d'esercizio costi tuiscono di regola le basi per l'approvazione del progetto da parte delle istanze competenti.
-2
-Per l'arte nell'architettura può essere previsto un importo adeguato all'opera.
-Art. 12
-Concessione e utilizzo dei crediti
-1
-La concessione e l'utilizzo dei crediti si conformano alle disposizioni della legislazione sulla gestione finanziaria.
-Art. 13
-Divergenze dal progetto
-1
-Il rappresentante del committente può decidere divergenze dal progetto approvato
-nella misura in cui queste si impongano in seguito alla pianificazione di dettaglio o
-siano necessarie per motivi operativi, economici o architettonici e il credito non ven ga superato.
-2
-Cambiamenti di destinazione necessitano del consenso dell'istanza che ha approvato il progetto.
+<sup>1</sup> Con il proprio management immobiliare, il Cantone assume una funzione di modello e si impegna per la promozione della cultura edilizia nonché a favore di soluzioni innovative.
 
-3. Gestione di immobili (facility management)
-Art. 14
-Concetto e compiti
-1
-Per una gestione ottimale degli immobili, l'Ufficio edile svolge nell'ambito del facility management in particolare i seguenti compiti:
-a)
-verifica e inoltro di proposte in caso di operazioni immobiliari, nonché conclusione dei relativi contratti e accordi;
-b)
-controllo, gestione, manutenzione, ripristino e rinnovo di immobili;
-c)
-verifica della legalità, dell'opportunità e dell'economicità delle esigenze presentate;
-d)
-assegnazione di immobili e locali alle organizzazioni di utenti;
-e)
-pianificazione e organizzazione di traslochi di uffici;
-f)
-gestione delle locazioni;
-g)
-gestione dei posteggi;
-h)
-gestione dell'inventario degli immobili e dei beni mobili;
-i)
-amministrazione degli indicatori relativi agli edifici e dei piani;
-j)
-manutenzione, pulizia e smaltimento;
-k)
-acquisto e gestione di chiavi, mobilia e apparecchi;
-4
+<sup>2</sup> Esso agisce secondo i principi della necessità, dell'adeguatezza, della sostenibilità e tenendo in particolare considerazione l'orientamento agli utenti.
 
-800.110
-l)
-m)
+<sup>3</sup> Esso mira alla trasparenza dei costi, alla consapevolezza dei costi nonché al comportamento economico tenendo in particolare considerazione i costi del ciclo di vita.
 
-approvvigionamento energetico;
-archiviazione.
+###### Art. 4 Definizioni
 
-Art. 15
-Manutenzione
-1
-L'Ufficio edile ha diritto di dare istruzioni tecniche alle persone che svolgono lavori di manutenzione all'immobile.
+<sup>1</sup> Nella presente ordinanza, le seguenti espressioni significano:
 
-4. Servizi particolari dell'Ufficio edile
-Art. 16
-Consulenza
-1
-L'Ufficio edile può fornire consulenza e seguire i comuni, gli altri enti di diritto
-pubblico, nonché gli enti di utilità pubblica nella pianificazione e nella realizzazione
-di costruzioni ed impianti.
-2
-L'Ufficio edile può fornire altri servizi a terzi.
-Art. 17
-Fatturazione
-1
-Se per servizi a terzi non vi sono tariffe d'onorario raccomandate dalle associazioni
-professionali, vengono applicate le tariffe fissate annualmente dal Dipartimento delle finanze.
-2
-La fatturazione interna delle prestazioni ad altri servizi si conforma ai principi fissati dal Governo.
+- a) Immobili: costruzioni e impianti ancorati in modo permanente al terreno, singole parti di edifici nonché fondi ai sensi dell'articolo 655 del Codice civile svizzero[^4];
+- b) Management immobiliare: la totalità dei provvedimenti atti a coprire il fabbisogno di superfici e di spazio dell'Amministrazione cantonale nonché a salvaguardare gli interessi del Cantone quale proprietario e possessore di immobili o quale committente;
+- c) Operazioni immobiliari: acquisto, realizzazione e scambio di immobili, costituzione, modifica, esercizio e soppressione di diritti di prelazione, di acquisto e di ricupera nonché di diritti di superficie e di altri diritti reali limitati su immobili, locazione e affitto di immobili inclusa l'annotazione;
+- d) Progetto di costruzione: nuove costruzioni, ristrutturazioni e ampliamenti, ripristini, rinnovi nonché smantellamento di immobili;
+- e) Grandi progetti: progetti di costruzione soggetti al referendum finanziario obbligatorio;
+- f) Gestione: amministrazione, esercizio e manutenzione di immobili;
+- g) Manutenzione: misure finalizzate alla conservazione dell'efficienza funzionale dell'immobile e dei relativi impianti tecnici, in particolare la revisione e la cura;
+- h) Ripristino: misure per recuperare l'efficienza funzionale e la sicurezza dell'immobile e dei relativi impianti tecnici;
+- i) Rinnovo: intervento per riportare un'intera opera o parti di essa a uno stato comparabile a quello della costruzione originaria a nuovo;
+- j) Comprova della necessità: derivazione e descrizione della necessità di spazio e di dotazione sulla base di piani di esercizio e di utilizzo nonché sulla base di programmi dei locali;
+- k) Committente: mandante responsabile dal profilo etico, giuridico ed economico e organo decisionale supremo per l'esecuzione di progetti di costruzione;
+- l) Utenti: unità organizzative che utilizzano un immobile.
 
-5. Disposizioni finali
-Art. 18
-Abrogazione del diritto previgente
-1
-Vengono abrogati:
-a)
-il Regolamento per l'Ufficio edile cantonale del 19 maggio 1998 1);
-b)
-l'ordinanza sulla pianificazione e l'esecuzione di edifici cantonali (Ordinanza
-sull'edilizia) del 7 dicembre 19812).
-2
-Se atti normativi vigenti rinviano a disposizioni in contrasto con la presente ordinanza, vengono applicate le disposizioni corrispondenti della presente ordinanza.
-Art. 19
-Entrata in vigore e diritto transitorio
-1
-La presente ordinanza entra in vigore il 1° giugno 2006.
-2
-Essa si applica a tutti i progetti di costruzione in corso e nuovi.
+###### Art. 5 Competenze
 
-1)
-2)
+<sup>1</sup> Il management immobiliare compete all'Ufficio edile.
 
-AGS 1998, 4071
-AGS 1981, 928, AGS 1994, 2930, AGS 1997, 3958 e AGS 2003, FUC 2258
+<sup>2</sup> L'Ufficio edile può delegare compiti nel quadro di accordi, mantiene tuttavia il diritto di impartire istruzioni tecniche.
 
-5
+<sup>3</sup> Per le operazioni immobiliari fanno stato le seguenti competenze:
 
-800.110
+- a) il Dipartimento infrastrutture, energia e mobilità o il Governo designa le persone autorizzate a rappresentare il Cantone nelle operazioni immobiliari nonché dinanzi agli uffici del registro fondiario;
+- b) l'Ufficio edile è autorizzato a prendere in via definitiva e autonomamente decisioni di acquisto e di vendita in relazione a operazioni immobiliari fino a 50 000 franchi nonché a disporre il trasferimento preliminare necessario dai beni amministrativi ai beni patrimoniali.
+
+<sup>4</sup> Per i progetti di costruzione fanno stato le seguenti competenze:
+
+- a) in caso di grandi progetti il Dipartimento infrastrutture, energia e mobilità rappresenta il Cantone quale committente, istituisce una commissione di pianificazione ed edilizia ed esercita la vigilanza sui progetti di costruzione. Può definire l'Ufficio edile quale committente;
+- b) in caso di progetti di costruzione che non sono soggetti al referendum finanziario obbligatorio, l'Ufficio edile rappresenta il Cantone quale committente;
+- c) la comprova della necessità di un progetto di costruzione deve essere fornita dagli utenti d'intesa con il Dipartimento preposto indicando le motivazioni e in modo chiaro;
+- d) gli utenti collaborano nell'organizzazione del progetto secondo le direttive del committente e dell'Ufficio edile;
+- e) in caso di grandi progetti o di studi impegnativi la pianificazione viene avviata dal committente;
+- f) l'utilizzo dei crediti si conforma alle disposizioni della legislazione sulla gestione finanziaria;
+- g) il committente può decidere divergenze dal progetto approvato nella misura in cui queste si impongano in seguito alla pianificazione di dettaglio o siano necessarie per motivi operativi, economici o architettonici e il credito non venga superato.
+
+###### Art. 6 Direttive e istruzioni
+
+<sup>1</sup> Per rispettare i principi immobiliari l'Ufficio edile elabora le direttive necessarie ed emana istruzioni per l'acquisto, la pianificazione, la realizzazione, la gestione, l'utilizzo e la dotazione di immobili. Si tiene adeguatamente conto delle esigenze degli utenti.
+
+# 2. Compiti
+
+###### Art. 7 Pianificazione e direzione strategiche del portafoglio immobiliare
+
+<sup>1</sup> Nel quadro della pianificazione e della direzione strategiche del portafoglio immobiliare l'Ufficio edile svolge i seguenti compiti:
+
+- a) pianificazione del portafoglio e degli investimenti proattiva e orientata sul lungo termine;
+- b) strutturazione del portafoglio immobiliare nonché ottimizzazione e direzione del sub-portafoglio;
+- c) definizione di standard in materia di spazi e di dotazione per l'Amministrazione cantonale;
+- d) verifica della fattibilità delle esigenze degli utenti notificate e conformità agli obiettivi strategici e ai principi immobiliari;
+- e) valutazione dell'ubicazione e piano di occupazione di immobili;
+- f) stipula e scioglimento di contratti immobiliari quali contratti d'acquisto e di locazione, servitù, contratti di servizio e di revisione e simili.
+
+###### Art. 8 Gestione di progetti in relazione a progetti di costruzione
+
+<sup>1</sup> Nel quadro di progetti di costruzione l'Ufficio edile svolge i seguenti compiti:
+
+- a) determinazione degli obiettivi di progetto e sorveglianza su tutte le fasi del progetto;
+- b) determinazione di forme di organizzazione del progetto idonee per la direzione dei progetti di costruzione;
+- c) preparazione ed esecuzione di procedure a garanzia della qualità per l'acquisto delle prestazioni edili, dei servizi e delle forniture necessari;
+- d) allestimento della domanda di credito a destinazione delle istanze competenti;
+- e) approvazione e autorizzazione di risultati in considerazione degli obiettivi di progetto stabiliti;
+- f) considerazione dell'arte nell'architettura in modo riferito al progetto;
+- g) collaudo e controllo del conteggio finale;
+- h) conclusione del progetto e documentazione.
+
+###### Art. 9 Gestione di immobili
+
+<sup>1</sup> Nel quadro della gestione di immobili l'Ufficio edile svolge i seguenti compiti:
+
+- a) determinazione di standard di esercizio e di livelli di servizio;
+- b) monitoraggio dello stato, esercizio e manutenzione;
+- c) amministrazione e tenuta a giorno di contratti immobiliari;
+- d) pulizia, approvvigionamento e smaltimento, cura dei dintorni nonché servizio invernale;
+- e) gestione di sistemi di controllo degli accessi;
+- f) pianificazione e organizzazione di traslochi;
+- g) acquisto e controlling dell'energia;
+- h) acquisto di mobili;
+- i) fatturazione interna all'Amministrazione di locazioni figurative di locali.
+
+###### Art. 10 Prestazione di altri servizi
+
+<sup>1</sup> L'Ufficio edile contribuisce alla procedura di approvazione legale per sussidi edilizi a favore di costruzioni sovvenzionate e fornisce consulenza ai servizi competenti in questioni edilizie tecniche.
+
+<sup>2</sup> Può fornire altri servizi per committenti pubblici e a questo scopo stipula accordi corrispondenti.
 
 Tabella modifiche - Secondo decisione
-Decisione
-04.07.2006
-28.10.2008
 
-6
-
-Entrata in vigore
-01.06.2006
-01.01.2009
-
-Elemento
-atto normativo
-Art. 5 cpv. 1
-
-Cambiamento
-prima versione
-modifica
-
-Rimando AGS
--
-
-800.110
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 22.11.2022 | 01.12.2022 | atto normativo | prima versione | 2022-038 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 5 cpv. 1
 
-Decisione
-04.07.2006
-28.10.2008
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 22.11.2022 | 01.12.2022 | prima versione | 2022-038 |
 
-Entrata in vigore
-01.06.2006
-01.01.2009
-
-Cambiamento
-prima versione
-modifica
-
-Rimando AGS
--
-
-7
+[^1]: CSC 110.100
+[^2]: CSC 807.100
+[^3]: CSC 932.100
+[^4]: RS 210
