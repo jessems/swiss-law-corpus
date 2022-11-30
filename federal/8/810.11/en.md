@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Federal Act of 18 December 1998 on Medically Assisted Reproduction (Reproductive Medicine Act, RMA)"
 short: "RMA"
 lang: "en"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2000-554-20220701-en-xml-2.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20221201/en/xml/fedlex-data-admin-ch-eli-cc-2000-554-20221201-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Medically Assisted Reproduction
 
 (Reproductive Medicine Act, RMA)
 
-of 18 December 1998 (Status as of 1 July 2022)
+of 18 December 1998 (Status as of 1 December 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -76,7 +76,7 @@ They may only be used in couples:
 
 <sup>4</sup> Reproductive cells or impregnated ova may not be used after the death of the person from whom they were obtained. The foregoing does not apply to sperm cells from sperm donors.[^6]
 
-<sup>5</sup> Impregnated ova and embryos in vitro may no longer be used following the death of any one oft he couple concerned.[^7]
+<sup>5</sup> Impregnated ova and embryos *in vitro* may no longer be used following the death of any one oft he couple concerned.[^7]
 
 ###### Art. 4 Prohibited practices
 
@@ -95,7 +95,7 @@ Assisted reproductive techniques may be used only if:
 
 <sup>2</sup>
 
-The analysis of the genetic material of embryos in vitro and their selection according to sex or according to other characteristics are only permitted if:
+The analysis of the genetic material of embryos *in vitro* and their selection according to sex or according to other characteristics are only permitted if:
 
 - a. there is no other way of avoiding the risk of an embryo with a hereditary predisposition for a serious disease from implanting in the uterus;
 - b. it is probable that the serious disease will occur before the age of 50;
@@ -134,14 +134,14 @@ Before an assisted reproductive technique is used, the physician must adequately
 
 <sup>1</sup>
 
-Before reproductive techniques with the analysis of the genetic material of reproductive cells or embryos in vitro or with the selection of donor sperm cells to prevent the transmission of a serious disease are carried out, the physician shall, in addition to the provision of information and counselling in accordance with Article 6, ensure that the couple concerned receive non-directive, expert genetic counselling. In this connection, the couple must receive sufficient information on:
+Before reproductive techniques with the analysis of the genetic material of reproductive cells or embryos *in vitro* or with the selection of donor sperm cells to prevent the transmission of a serious disease are carried out, the physician shall, in addition to the provision of information and counselling in accordance with Article 6, ensure that the couple concerned receive non-directive, expert genetic counselling. In this connection, the couple must receive sufficient information on:
 
 - a. the frequency, significance and probability of contracting the disease and its potential symptoms;
 - b. prophylactic and therapeutic measures that may be taken against the disease;
 - c. ways of organising the life of a child that suffers from the disease;
 - d. the informative value of and risk of error in the analysis of the genetic material;
 - e. risks that reproductive techniques carry for offspring;
-- f. associations for parents of children with disabilities, self-help groups and information and counselling centres in terms of Article 17 of the Federal Act of 8 October 2004[^13] on Human Genetic Testing (HGTA).
+- f.[^13] associations for parents of children with disabilities, self-help groups and information and counselling centres in terms of Article 24 of the Federal Act of 15 June 2018[^14] on Human Genetic Testing (HGTA).
 
 <sup>2</sup> Counselling may only concern the individual and family situation of the couple concerned and not the interests of society as a whole.
 
@@ -149,29 +149,34 @@ Before reproductive techniques with the analysis of the genetic material of repr
 
 <sup>4</sup> The physician must keep records of the counselling sessions.
 
-###### Art. 6b[^14] Protection and disclosure of genetic data
+###### Art. 6b[^15] Applicable Provisions of the HGTA
 
-The protection and disclosure of genetic data is governed by Articles 7 and 19 HGTA[^15].
+The following provisions of the HGTA[^16] apply *mutatis mutandis* to assisted reproductive techniques with the analysis of the genetic material of reproductive cells or embryos *in vitro*:
 
-###### Art. 7[^16]
+- a. with regard to the right to information and the right not to know genetic data: Articles 7 and 8 HGTA;
+- b. with regard to avoiding an excess of information when conducting analyses: Article 9 HGTA;
+- c. with regard to protecting samples and genetic data, the duration of their retention and their use for a different purpose: Articles 10–12 HGTA;
+- d. with regard to handling genetic data in relation to employment and insurance and in liability cases: Articles 39 letter b, 43 paragraph 3 and 45 HGTA.
+
+###### Art. 7[^17]
 
 ## Section 2 Licensing requirements
 
-###### Art. 8[^17] Principles
+###### Art. 8[^18] Principles
 
 <sup>1</sup>
 
 A cantonal licence is required by any person who:
 
 - a. uses assisted reproductive techniques;
-- b. receives reproductive cells, impregnated ova or embryos in vitro for preservation or arranges the supply of donated sperm cells without personally using assisted reproductive techniques.
-- [tab] <sup>2</sup> Laboratories that conduct analyses of genetic material in connection with reproductive techniques in terms of Article 5*a* require a licence in terms of Article 8 paragraph 1 HGTA[^18].
+- b. receives reproductive cells, impregnated ova or embryos *in vitro* for preservation or arranges the supply of donated sperm cells without personally using assisted reproductive techniques.
+- [tab] <sup>2</sup> Laboratories that conduct analyses of genetic material in connection with reproductive techniques in terms of Article 5*a* require a licence in terms of Article 28 paragraph 1 HGTA[^19].[^20]
 
 <sup>3</sup> No licence is required for insemination using a partner’s sperm cells.
 
 ###### Art. 9 Use of assisted reproductive techniques
 
-<sup>1</sup> A licence in accordance with Article 8 paragraph 1 letter a shall only be granted to physicians.[^19]
+<sup>1</sup> A licence in accordance with Article 8 paragraph 1 letter a shall only be granted to physicians.[^21]
 
 <sup>2</sup>
 
@@ -181,18 +186,18 @@ They must:
 - b. ensure that such activities are carried out with due care and in compliance with the law;
 - c. together with staff, ensure that the persons to be treated receive comprehensive counselling and support with regard to the medical, reproductive biological and socio-psychological aspects of the procedure;
 - d. have the necessary laboratory equipment;
-- e.[^20] ensure that the reproductive cells, impregnated ova and embryos in vitro are preserved according to the state of the art in science and practice.
+- e.[^22] ensure that the reproductive cells, impregnated ova and embryos *in vitro* are preserved according to the state of the art in science and practice.
 
 <sup>3</sup>
 
-If the genetic material from reproductive cells or embryos in vitro is analysed as part of the reproductive technique, they must also:
+If the genetic material from reproductive cells or embryos *in vitro* is analysed as part of the reproductive technique, they must also:
 
 - a. demonstrate they have sufficient knowledge of medical genetics; and
-- b. guarantee that the procedure and cooperation with the laboratories concerned accords with the state of the art in science and practice.[^21]
+- b. guarantee that the procedure and cooperation with the laboratories concerned accords with the state of the art in science and practice.[^23]
 
-###### Art. 10 Preservation and supply of reproductive cells, impregnated ova and embryos in vitro[^22]
+###### Art. 10 Preservation and supply of reproductive cells, impregnated ova and embryos in vitro[^24]
 
-<sup>1</sup> A licence in accordance with Article 8 paragraph 1 letter b shall only be granted to physicians.[^23]
+<sup>1</sup> A licence in accordance with Article 8 paragraph 1 letter b shall only be granted to physicians.[^25]
 
 <sup>2</sup>
 
@@ -200,11 +205,11 @@ They must:
 
 - a. ensure that such activities are carried out with due care and in compliance with the law;
 - b. together with staff, ensure that sperm donors are carefully selected; and
-- c.[^24] ensure that reproductive cells, impregnated ova and embryos in vitro are preserved according to the state of science and practice.
+- c.[^26] ensure that reproductive cells, impregnated ova and embryos *in vitro* are preserved according to the state of science and practice.
 
 ###### Art. 11 Reporting
 
-<sup>1</sup> Persons holding a licence in accordance with Article 8 paragraph 1 must submit an annual report on their activities to the cantonal licensing authority.[^25]
+<sup>1</sup> Persons holding a licence in accordance with Article 8 paragraph 1 must submit an annual report on their activities to the cantonal licensing authority.[^27]
 
 <sup>2</sup>
 
@@ -214,14 +219,14 @@ The report must provide information on:
 - b. the type of indications;
 - c. the use of donated sperm cells;
 - d. the number of pregnancies and their outcome;
-- e.[^26] the preservation and use of reproductive cells, impregnated ova and embryos in vitro;
+- e.[^28] the preservation and use of reproductive cells, impregnated ova and embryos *in vitro*;
 - f. the number of surplus embryos.
 
 <sup>3</sup> It must not contain any information revealing the identity of specific people.
 
-<sup>4</sup> The cantonal licensing authority shall transmit the data to the Federal Statistical Office for evaluation and publication.[^27]
+<sup>4</sup> The cantonal licensing authority shall transmit the data to the Federal Statistical Office for evaluation and publication.[^29]
 
-###### Art. 12[^28] Supervision
+###### Art. 12[^30] Supervision
 
 <sup>1</sup>
 
@@ -236,17 +241,17 @@ The licensing authority shall verify whether:
 
 <sup>4</sup> The Federal Council may delegate enforcement tasks, and in particular inspection tasks, to public or private organisations and persons. It shall ensure that payment is made for the delegated tasks.
 
-###### Art. 13[^29]
+###### Art. 13[^31]
 
 ###### Art. 14 Implementing provisions
 
 The Federal Council shall enact the implementing provisions concerning the granting and withdrawal of licences, and reporting and supervision.
 
-## Section 2a[^30] Evaluation
+## Section 2a[^32] Evaluation
 
 ###### Art. 14a
 
-<sup>1</sup> The Federal Office of Public Health (FOPH) shall ensure that the impact of the provisions of this Act relating to the analysis of the genetic material of embryos in vitro and their selection is evaluated.
+<sup>1</sup> The Federal Office of Public Health (FOPH) shall ensure that the impact of the provisions of this Act relating to the analysis of the genetic material of embryos *in vitro* and their selection is evaluated.
 
 <sup>2</sup>
 
@@ -265,7 +270,7 @@ The evaluation shall relate in particular to:
 
 ###### Art. 15 Preservation of reproductive cells
 
-<sup>1</sup> Reproductive cells may be preserved only with the written consent of the person from whom they were obtained, and for a maximum of five years. At the request of this person, the preservation period shall be extended by a maximum of five years.[^31]
+<sup>1</sup> Reproductive cells may be preserved only with the written consent of the person from whom they were obtained, and for a maximum of five years. At the request of this person, the preservation period shall be extended by a maximum of five years.[^33]
 
 <sup>2</sup> A longer preservation period may be agreed with persons who have their reproductive cells preserved with a view to producing their own offspring at a later date because medical treatment they undergo or an activity they carry out could lead to infertility or damage to their genetic material.
 
@@ -273,30 +278,30 @@ The evaluation shall relate in particular to:
 
 <sup>4</sup> If consent is revoked or the preservation period expires, then the reproductive cells are to be destroyed immediately.
 
-###### Art. 16 Preservation of impregnated ova and embryos in vitro[^32]
+###### Art. 16 Preservation of impregnated ova and embryos in vitro[^34]
 
 <sup>1</sup>
 
-Impregnated ova and embryos in vitro may only be preserved if:[^33]
+Impregnated ova and embryos *in vitro* may only be preserved if:[^35]
 
-- a.[^34] the couple concerned give their written consent; and
+- a.[^36] the couple concerned give their written consent; and
 - b. preservation is intended to permit subsequent establishment of a pregnancy.
 
-<sup>2</sup> The preservation period is limited to five years. At the request of the couple concerned, the preservation period shall be extended by a maximum of five years.[^35]
+<sup>2</sup> The preservation period is limited to five years. At the request of the couple concerned, the preservation period shall be extended by a maximum of five years.[^37]
 
-<sup>3</sup> Either partner may revoke his or her consent at any time in writing.[^36]
+<sup>3</sup> Either partner may revoke his or her consent at any time in writing.[^38]
 
-<sup>4</sup> If consent is revoked and the preservation period expires, then the impregnated ova and the embryos in vitro shall be be destroyed immediately. The provisions of the Stem Cell Research Act of 19 December 2003[^37] are reserved.[^38]
+<sup>4</sup> If consent is revoked and the preservation period expires, then the impregnated ova and the embryos *in vitro* shall be be destroyed immediately. The provisions of the Stem Cell Research Act of 19 December 2003[^39] are reserved.[^40]
 
-<sup>5</sup> ...[^39]
+<sup>5</sup> ...[^41]
 
 ###### Art. 17 Development of embryos
 
-<sup>1</sup> The number of impregnated ova developed into embryos outside the woman’s body within one treatment cycle must not be greater than is required for medically assisted reproduction or for the analysis of the genetic material of the embryos; the maximum number shall be twelve.[^40]
+<sup>1</sup> The number of impregnated ova developed into embryos outside the woman’s body within one treatment cycle must not be greater than is required for medically assisted reproduction or for the analysis of the genetic material of the embryos; the maximum number shall be twelve.[^42]
 
 <sup>2</sup> The embryo may only be developed outside the woman’s body to the extent that is essential in order to permit implantation in the uterus.
 
-<sup>3</sup> ...[^41]
+<sup>3</sup> ...[^43]
 
 ## Section 4 Sperm Donation
 
@@ -328,13 +333,13 @@ No payment shall be made for sperm donation as such.
 
 <sup>2</sup> Sperm cells from one donor may be used to produce a maximum of eight children.
 
-<sup>3</sup> When an assisted reproductive technique is used, the relationship between the persons from whom the reproductive cells are obtained must not constitute an impediment to marriage in accordance with Article 95 CC[^42].
+<sup>3</sup> When an assisted reproductive technique is used, the relationship between the persons from whom the reproductive cells are obtained must not constitute an impediment to marriage in accordance with Article 95 CC[^44].
 
 <sup>4</sup> When donated sperm cells are selected, only the donor’s blood group and similarity in physical appearance to the man with whom filiation is to be established shall be taken into account.
 
 ###### Art. 23 Filiation
 
-<sup>1</sup> If a child is conceived through sperm donation in accordance with the provisions of this Act, neither the child nor the husband or wife of the mother can contest filiation with the husband or wife of the mother.[^43]
+<sup>1</sup> If a child is conceived through sperm donation in accordance with the provisions of this Act, neither the child nor the husband or wife of the mother can contest filiation with the husband or wife of the mother.[^45]
 
 <sup>2</sup> If a child has been conceived through sperm donation, a paternity action against the sperm donor (Art. 261 ff. CC) is not permitted; however, such an action is permissible if the donor knowingly donated sperm at the place of a person who was not licensed to use assisted reproductive techniques or to preserve and supply donated sperm cells.
 
@@ -353,7 +358,7 @@ In particular, the following data about the donor is to be recorded:
 
 <sup>3</sup>
 
-The following data concerning the woman for whom the donated sperm cells are used and her husband or wife shall be recorded:[^44]
+The following data concerning the woman for whom the donated sperm cells are used and her husband or wife shall be recorded:[^46]
 
 - a. family name and first name, date and place of birth, place of residence, place of origin in Switzerland or nationality;
 - b. date on which the sperm cells are used.
@@ -380,7 +385,7 @@ The Federal Office shall retain the data for 80 years.
 
 <sup>4</sup> The Federal Council may assign responsibility for handling requests for information to a specialised federal commission.
 
-<sup>5</sup> ...[^45]
+<sup>5</sup> ...[^47]
 
 # Chapter 3 National Ethics Commission
 
@@ -403,7 +408,7 @@ In particular, the commission shall have the following tasks:
 
 # Chapter 4 Criminal Provisions
 
-###### Art. 29[^46] Production of embryos for illegitimate purposes
+###### Art. 29[^48] Production of embryos for illegitimate purposes
 
 <sup>1</sup> Any person who produces an embryo by impregnation with the intention of using it or having it used for purposes other than the establishment of a pregnancy shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -411,17 +416,17 @@ In particular, the commission shall have the following tasks:
 
 ###### Art. 30 Development of embryos outside the woman’s body
 
-<sup>1</sup> Any person who allows an embryo to develop outside the woman’s body beyond the point at which implantation in the uterus remains possible shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^47]
+<sup>1</sup> Any person who allows an embryo to develop outside the woman’s body beyond the point at which implantation in the uterus remains possible shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^49]
 
 <sup>2</sup> The same penalty shall apply to any person who transfers a human embryo to an animal.
 
 ###### Art. 31 Surrogate motherhood
 
-<sup>1</sup> Any person who uses an assisted reproductive technique in a surrogate mother shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^48]
+<sup>1</sup> Any person who uses an assisted reproductive technique in a surrogate mother shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^50]
 
 <sup>2</sup> The same penalty shall apply to any person who acts as an intermediary for surrogate motherhood.
 
-###### Art. 32[^49] Misuse of reproductive material
+###### Art. 32[^51] Misuse of reproductive material
 
 <sup>1</sup> Any person who uses reproductive material obtained from an embryo or foetus to bring about impregnation or further development into an embryo shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -429,19 +434,19 @@ In particular, the commission shall have the following tasks:
 
 <sup>3</sup> If the offender acts in a professional capacity, the penalty shall be a custodial sentence not exceeding three years or to a monetary penalty. A custodial sentence must be combined with a monetary penalty
 
-###### Art. 33[^50] Analysis of the genetic material and selection of reproductive cells and embryos in vitro
+###### Art. 33[^52] Analysis of the genetic material and selection of reproductive cells and embryos in vitro
 
-Any person who in the course of a reproductive technique analyses the genetic material of reproductive cells or embryos in vitro and selects them according to their sex or according to other characteristics without overcoming infertility or avoiding the transmission of the predisposition to a serious disease to the offspring shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+Any person who in the course of a reproductive technique analyses the genetic material of reproductive cells or embryos *in vitro* and selects them according to their sex or according to other characteristics without overcoming infertility or avoiding the transmission of the predisposition to a serious disease to the offspring shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-###### Art. 34[^51] Acting without consent or a licence
+###### Art. 34[^53] Acting without consent or a licence
 
 <sup>1</sup> Any person who uses an assisted reproductive technique without the consent of the person from whom the reproductive cells are obtained or of the couple being treated shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2</sup> The same penalty shall apply to any person who, acting without a licence or having obtained a licence by fraudulent means, uses assisted reproductive techniques or preserves or supplies reproductive cells, impregnated ova or embryos in vitro or arranges analyses of the genetic material of embryos in vitro.
+<sup>2</sup> The same penalty shall apply to any person who, acting without a licence or having obtained a licence by fraudulent means, uses assisted reproductive techniques or preserves or supplies reproductive cells, impregnated ova or embryos *in vitro* or arranges analyses of the genetic material of embryos *in vitro*.
 
 ###### Art. 35 Germ-line modifications
 
-<sup>1</sup> Any person who genetically modifies a germline cell or an embryonic cell shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^52]
+<sup>1</sup> Any person who genetically modifies a germline cell or an embryonic cell shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^54]
 
 <sup>2</sup> The same penalty shall apply to any person who uses a genetically modified reproductive cell for impregnation or uses a similarly modified impregnated ovum for further development into an embryo.
 
@@ -449,7 +454,7 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 
 ###### Art. 36 Cloning, chimera and hybrid formation
 
-<sup>1</sup> Any person who creates a clone, a chimera or a hybrid shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^53]
+<sup>1</sup> Any person who creates a clone, a chimera or a hybrid shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^55]
 
 <sup>2</sup> The same penalty shall apply to any person who transfers a chimera or a hybrid to a woman or to an animal.
 
@@ -458,18 +463,18 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 Any person who wilfully:
 
 - a. uses an assisted reproductive technique in a woman in contravention of Article 3 paragraph 2 letter a and paragraph 3;
-- b.[^54] uses reproductive cells obtained from a person who is deceased, with the exception of the sperm cells of a deceased sperm donor;
-- b<sup>bis</sup>.[^55] uses impregnated ova or embryos in vitro obtained from a couple one of whom is deceased;
+- b.[^56] uses reproductive cells obtained from a person who is deceased, with the exception of the sperm cells of a deceased sperm donor;
+- b<sup>bis</sup>.[^57] uses impregnated ova or embryos *in vitro* obtained from a couple one of whom is deceased;
 - c. uses donated ova, develops an embryo using donated ova and donated sperm cells, or transfers a donated embryo to a woman;
 - d. uses assisted reproductive techniques in the absence of a permissible indication;
-- e.[^56] ...
+- e.[^58] ...
 - f. preserves reproductive material in contravention of Articles 15, 16 and 42;
 - g. develops embryos in contravention of Article 17 paragraph 1;
 - h. donates sperm cells to several holders of licences under Article 8 paragraph 1;
 - i. uses donated sperm cells in contravention of Article 22 paragraphs 1–3;
 - j. incorrectly or incompletely records data required in accordance with Article 24;
 
-shall be liable to a fine not exceeding 100,000 francs.[^57]
+shall be liable to a fine not exceeding 100,000 francs.[^59]
 
 ###### Art. 38 Competent authority
 
@@ -481,7 +486,7 @@ The prosecution and adjudication of offences under this Act is the responsibilit
 
 ###### Art. 39
 
-…[^58]
+…[^60]
 
 ## Section 2 Transitional Provisions
 
@@ -501,13 +506,13 @@ The prosecution and adjudication of offences under this Act is the responsibilit
 
 <sup>1</sup> Any person who is storing embryos when this Act commences must inform the licensing authority accordingly within three months. Article 11 applies.
 
-<sup>2</sup> ...[^59]
+<sup>2</sup> ...[^61]
 
 ###### Art. 43 Filiation
 
 Article 23 also applies to children conceived before the commencement of this Act by means of an assisted reproductive technique using donor sperm.
 
-###### Art. 43a[^60] Transitional Provision to the Amendment of 12 December 2014
+###### Art. 43a[^62] Transitional Provision to the Amendment of 12 December 2014
 
 The submission of reports and proposals in accordance with Article 14*a* paragraph 4 shall take place for the first time five years after the Amendment of 12 December 2014 comes into force.
 
@@ -519,7 +524,7 @@ The submission of reports and proposals in accordance with Article 14*a* paragra
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2001[^61]
+Commencement date: 1 January 2001[^63]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -533,14 +538,14 @@ Commencement date: 1 January 2001[^61]
 [^10]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^11]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^12]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^13]: SR 810.12
-[^14]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^15]: SR 810.12
-[^16]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^17]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^18]: SR 810.12
-[^19]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^20]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^13]: Amended by Annex No II 2 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
+[^14]: SR 810.12
+[^15]: Inserted by No I of the FA of 12 Dec. 2014 (AS 2017 3641; BBl 2013 5853). Amended by Annex No II 2 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
+[^16]: SR 810.12
+[^17]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^18]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^19]: SR 810.12
+[^20]: Amended by Annex No II 2 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
 [^21]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^22]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^23]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -549,25 +554,25 @@ Commencement date: 1 January 2001[^61]
 [^26]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^27]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^28]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^29]: Repealed by Annex No 87 of the FA on the Federal Administrative Court of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^30]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^31]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^32]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^29]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^30]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^31]: Repealed by Annex No 87 of the FA on the Federal Administrative Court of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^32]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^33]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^34]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^35]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^36]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^37]: SR 810.31
-[^38]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^39]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^36]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^37]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^38]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^39]: SR 810.31
 [^40]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^41]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^42]: SR 210
-[^43]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^44]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^45]: Repealed by Annex No 87 of the FA on the Federal Administrative Court of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^46]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^47]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^42]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^43]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^44]: SR 210
+[^45]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^46]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^47]: Repealed by Annex No 87 of the FA on the Federal Administrative Court of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^48]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^49]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^50]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -575,10 +580,12 @@ Commencement date: 1 January 2001[^61]
 [^52]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^53]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^54]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^55]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^56]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^57]: Sentence amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^58]: The amendment may be consulted under AS 2000 3055.
-[^59]: Amended by No I of the FA of 3 Oct. 2003, in force until 31 Dec. 2008 (AS 2003 3681; BBl 2003 1163).
-[^60]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^61]: FCD of 4 Dec. 2000.
+[^55]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^56]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^57]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^58]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^59]: Sentence amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^60]: The amendment may be consulted under AS 2000 3055.
+[^61]: Amended by No I of the FA of 3 Oct. 2003, in force until 31 Dec. 2008 (AS 2003 3681; BBl 2003 1163).
+[^62]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^63]: FCD of 4 Dec. 2000.
