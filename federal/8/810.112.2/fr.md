@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordonnance du 4 décembre 2000 sur la procréation médicalement assistée (OPMA)"
 short: "OPMA"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-555-20220701-fr-xml-2.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-555-20221201-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la procréation médicalement assistée
 
 (OPMA)
 
-du 4 décembre 2000 (Etat le 1<sup>er</sup> juillet 2022)
+du 4 décembre 2000 (État le 1<sup>er</sup> décembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -43,8 +43,13 @@ Doit être en possession de l’autorisation visée à l’art. 8, al. 1, de la 
 
 Toute personne qui entend pratiquer la procréation médicalement assistée doit:
 
-- a. être titulaire du titre postgrade fédéral en gynécologie et obstétrique avec une formation approfondie en endocrinologie gynécologique et en médecine de la procréation ou être titulaire d’un titre postgrade étranger équivalent et reconnu, et
-- b. avoir l’autorisation cantonale d’exercer une activité sous sa propre responsabilité professionnelle.
+- a. être titulaire du titre postgrade fédéral en gynécologie et obstétrique ou d’un titre postgrade étranger reconnu comme équivalent;
+- b. disposer des qualifications requises pour appliquer les méthodes conformément à l’état des connaissances scientifiques et de la pratique, et
+- c. disposer de l’autorisation cantonale d’exercer une activité sous sa propre responsabilité professionnelle.[^4]
+
+<sup>1bis</sup> Les qualifications visées à l’al. 1, let. b, sont réputées acquises lorsque la personne remplit les exigences prévues à l’annexe 3.[^5]
+
+<sup>1ter</sup> Le Département fédéral de l’intérieur peut adapter l’annexe 3 si des modifications touchant les exigences professionnelles requises pour la pratique de la procréation médicalement assistée l’exigent.[^6]
 
 <sup>2</sup>
 
@@ -53,14 +58,14 @@ Toute personne qui pratique uniquement l’insémination avec du sperme provenan
 - a. être titulaire du titre postgrade fédéral en gynécologie et obstétrique ou d’un titre postgrade étranger équivalent et reconnu, et
 - b. disposer de l’autorisation cantonale d’exercer une activité sous sa propre responsabilité professionnelle.
 
-###### Art. 3[^4] Qualifications requises pour conserver et pratiquer la cession du patrimoine germinal
+###### Art. 3[^7] Qualifications requises pour conserver et pratiquer la cession du patrimoine germinal
 
 Toute personne qui conserve des gamètes, des ovules imprégnés ou des embryons *in vitro*ou pratique la cession de sperme provenant de dons, sans mettre elle-même en œuvre les méthodes de procréation médicalement assistée, doit:
 
 - a. être titulaire d’un titre postgrade fédéral en médecine ou d’un titre étranger reconnu, et
 - b. disposer de l’autorisation cantonale d’exercer une activité sous sa propre responsabilité professionnelle.
 
-###### Art. 4[^5] Laboratoire de procréation médicalement assistée
+###### Art. 4[^8] Laboratoire de procréation médicalement assistée
 
 <sup>1</sup>
 
@@ -68,7 +73,7 @@ Toute personne qui pratique la procréation médicalement assistée doit dispose
 
 - a.
   il est dirigé par une personne:
-  - 1. qui a achevé une formation universitaire au sens de la loi du 23 juin 2006 sur les professions médicales[^6] ou un master en biologie ou en chimie délivré par une haute école universitaire accréditée au sens de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^7], ou par une haute école universitaire étrangère reconnue ou accréditée,
+  - 1. qui a achevé une formation universitaire au sens de la loi du 23 juin 2006 sur les professions médicales[^9] ou un master en biologie ou en chimie délivré par une haute école universitaire accréditée au sens de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^10], ou par une haute école universitaire étrangère reconnue ou accréditée,
   - 2. qui dispose d’une formation postgrade spécialisée jugée adéquate par l’autorité de surveillance, et
   - 3. qui, grâce à une formation continue adéquate, est informée de l’état actuel des connaissances et de la technique;
 - b. le personnel dispose des compétences et des qualifications techniques nécessaires;
@@ -94,7 +99,7 @@ Toute personne qui entend céder du sperme provenant de dons doit exposer dans s
 
 <sup>3</sup> Toute modification doit être annoncée à l’autorité de surveillance.
 
-###### Art. 6[^8] Conseils et accompagnement
+###### Art. 6[^11] Conseils et accompagnement
 
 <sup>1</sup> La demande d’autorisation de pratiquer la procréation médicalement assistée doit comprendre un concept relatif aux conseils et à l’accompagnement sur le plan de la psychologie sociale selon l’art. 9, al. 2, let. c, de la loi.
 
@@ -120,19 +125,19 @@ Toute personne qui entend céder du sperme provenant de dons doit exposer dans s
 
 <sup>2</sup> Elle peut être limitée dans le temps et assortie de conditions et de charges.
 
-<sup>3</sup> …[^9]
+<sup>3</sup> …[^12]
 
-###### Art. 10[^10] Surveillance
+###### Art. 10[^13] Surveillance
 
 <sup>1</sup> L’autorité de surveillance charge un expert d’effectuer un contrôle dans l’année qui suit l’octroi de l’autorisation. Par la suite, un contrôle est effectué aussi souvent que nécessaire, mais au moins tous les trois ans.
 
 <sup>2</sup> L’autorité de surveillance peut faire appel à un expert indépendant.
 
-<sup>3</sup> Lorsque le laboratoire dispose d’une accréditation au sens de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^11], l’autorité de surveillance peut renoncer totalement ou partiellement à la vérification du système de gestion de la qualité.
+<sup>3</sup> Lorsque le laboratoire dispose d’une accréditation au sens de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^14], l’autorité de surveillance peut renoncer totalement ou partiellement à la vérification du système de gestion de la qualité.
 
 <sup>4</sup> Le Service d’accréditation suisse annonce à l’autorité de surveillance, dans un délai raisonnable, les accréditations octroyées ou renouvelées ainsi que d’éventuels suspensions ou retraits.
 
-###### Art. 11 et 12[^12]
+###### Art. 11 et 12[^15]
 
 ###### Art. 13 Expiration
 
@@ -146,7 +151,7 @@ L’autorisation expire lorsque le titulaire cesse d’exercer l’activité aut
 
 <sup>3</sup> Pour garantir une récolte uniforme des données, l’Office fédéral de la statistique met un formulaire à la disposition des autorités de surveillance. Ce formulaire peut également être utilisé pour établir le rapport d’activités selon l’al. 1.
 
-###### Art. 14a[^13] Évaluation
+###### Art. 14a[^16] Évaluation
 
 Sur demande de l’Office fédéral de la santé publique, l’autorité de surveillance transmet les données nécessaires à l’évaluation au sens de l’art. 14*a*, al. 2, let. c, de la loi, ainsi que les coordonnées des titulaires de l’autorisation visée à l’art. 8, al. 1, de la loi.
 
@@ -154,13 +159,13 @@ Sur demande de l’Office fédéral de la santé publique, l’autorité de surv
 
 ## Section 1 Registre des donneurs de sperme
 
-###### Art. 15[^14] Autorité compétente
+###### Art. 15[^17] Autorité compétente
 
 <sup>1</sup> L’Office fédéral de l’état civil (office) tient un registre contenant les données visées à l’art. 24 de la loi (registre des donneurs de sperme).
 
 <sup>2</sup> L’office édicte un règlement sur l’institution et la tenue du registre, en particulier sur la structure et les processus ainsi que sur les autorisations d’accès.
 
-###### Art. 15a[^15] Tenue informatisée
+###### Art. 15a[^18] Tenue informatisée
 
 <sup>1</sup> Le registre des donneurs de sperme est tenu sous forme électronique.
 
@@ -174,7 +179,7 @@ Le système électronique utilisé pour la tenue du registre et la conservation 
 - b. la sauvegarde des données correspond aux normes reconnues et à l’état actuel de la technique;
 - c. le programme et le format des données sont documentés.
 
-###### Art. 15b[^16] Structure du registre des donneurs de sperme
+###### Art. 15b[^19] Structure du registre des donneurs de sperme
 
 <sup>1</sup> Le registre comprend un répertoire des donneurs de sperme.
 
@@ -186,7 +191,7 @@ Le système électronique utilisé pour la tenue du registre et la conservation 
 - b. les résultats des examens médicaux (art. 16, al. 1);
 - c. le cas échéant, les autres données consignées sur demande du donneur de sperme (art. 17).
 
-###### Art. 16[^17] Transmission des données à l’office
+###### Art. 16[^20] Transmission des données à l’office
 
 <sup>1</sup> La transmission des données par le médecin traitant à l’office selon les art. 24 et 25 de la loi s’effectue en même temps que l’annonce, sur papier (art. 16*a*) ou sous forme électronique (art. 16*b*), au moyen du formulaire de consignation établi par l’office.
 
@@ -203,13 +208,13 @@ Le formulaire de consignation contient les données suivantes:
   - 3. résultats des examens médicaux,
   - 4. renseignements sur l’aspect physique: corpulence, taille, couleur des cheveux, couleur des yeux, couleur de la peau, signes particuliers;
 - b.
-  concernant la femme bénéficiaire du don de sperme et son époux ou son épouse:[^18]
+  concernant la femme bénéficiaire du don de sperme et son époux ou son épouse:[^21]
   - 1. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité,
   - 2. date de l’insémination ou du transfert de l’embryon;
 - c. concernant l’enfant, si le médecin en a connaissance: nom et prénom, date et lieu de naissance, sexe, domicile; s’il n’a pas connaissance de la naissance: la date présumée de celle-ci;
 - d. le cas échéant concernant le médecin qui a conservé ou qui a cédé le sperme, s’il ne s’agit pas du médecin traitant: nom et adresse.
 
-###### Art. 16a[^19] Transmission sur papier
+###### Art. 16a[^22] Transmission sur papier
 
 <sup>1</sup> S’il est rempli à la main, le formulaire doit être rédigé de manière lisible, en caractères d’imprimerie, et signé.
 
@@ -217,13 +222,13 @@ Le formulaire de consignation contient les données suivantes:
 
 <sup>3</sup> La transmission à l’office des données visées à l’art. 24 de la loi et à l’art. 17 de la présente ordonnance doit être faite par lettre recommandée ou par un service de courrier privé.
 
-###### Art. 16b[^20] Transmission sous forme électronique
+###### Art. 16b[^23] Transmission sous forme électronique
 
-<sup>1</sup> L’office peut exiger des médecins qui désirent transmettre leurs données par voie électronique qu’ils s’enregistrent sur une plateforme de messagerie sécurisée reconnue au sens de l’art. 2 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^21].
+<sup>1</sup> L’office peut exiger des médecins qui désirent transmettre leurs données par voie électronique qu’ils s’enregistrent sur une plateforme de messagerie sécurisée reconnue au sens de l’art. 2 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^24].
 
 <sup>2</sup> Les médecins utilisent le formulaire électronique mis à leur disposition par l’office sur son site internet, sur la plateforme de messagerie sécurisée ou par envoi postal.
 
-<sup>3</sup> Le formulaire doit être muni d’une signature électronique qualifiée au sens de l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique[^22].[^23]
+<sup>3</sup> Le formulaire doit être muni d’une signature électronique qualifiée au sens de l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique[^25].[^26]
 
 <sup>4</sup> Une signature électronique qualifiée n’est pas requise lorsque l’identification de l’expéditeur et l’intégrité de la communication sont assurées de manière adéquate par d’autres moyens.
 
@@ -245,21 +250,21 @@ Sur demande du donneur de sperme, l’office peut consigner d’autres données 
 
 Le couple concerné peut demander une mise à jour des données consignées dans le registre des donneurs de sperme. Il transmet les indications nécessaires.
 
-###### Art. 19[^24] Sécurité des données
+###### Art. 19[^27] Sécurité des données
 
 <sup>1</sup> L’office prend les mesures propres à garantir une conservation sûre des données consignées dans le registre des donneurs de sperme et des données visées à l’art. 15*b*, al. 2, conformément aux principes fixés par le droit sur la protection des données.
 
 <sup>2</sup> Il protège les données en particulier contre les risques d’incendie, d’inondation, de vol et de traitement non autorisé.
 
-###### Art. 19a[^25] Supports électroniques
+###### Art. 19a[^28] Supports électroniques
 
 <sup>1</sup> Les dossiers sur papier sont numérisés et conservés sous forme électronique. Après les opérations de numérisation, le support papier est détruit.
 
-<sup>2</sup> L’office peut confier ces opérations à une entreprise externe, qui s’engage à numériser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le cadre d’une convention écrite. L’art. 10*a* de la loi fédérale du 19 juin 1992 sur la protection des données[^26] est applicable par analogie.
+<sup>2</sup> L’office peut confier ces opérations à une entreprise externe, qui s’engage à numériser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le cadre d’une convention écrite. L’art. 10*a* de la loi fédérale du 19 juin 1992 sur la protection des données[^29] est applicable par analogie.
 
 <sup>3</sup> L’office certifie sur demande que les documents numérisés sont conformes aux originaux figurant sur un support papier.
 
-###### Art. 20[^27] Archivage et destruction des données
+###### Art. 20[^30] Archivage et destruction des données
 
 <sup>1</sup> À l’expiration du délai de conservation de 80 ans (art. 26 de la loi), les données du registre des donneurs de sperme et les données visées à l’art. 15*b*, al. 2, sont proposées aux Archives fédérales.
 
@@ -271,9 +276,9 @@ Le couple concerné peut demander une mise à jour des données consignées dans
 
 <sup>1</sup> L’enfant qui veut obtenir des informations sur le donneur de sperme doit faire sa demande par écrit à l’office en vertu de l’art. 27, al. 1 ou al. 2, de la loi, en mentionnant l’identité de sa mère.
 
-<sup>2</sup> Il doit attester de son identité, par l’envoi d’une copie de son passeport, de sa carte d’identité ou d’un document d’identité équivalent, et prouver que les conditions fixées par l’art. 27, al. 1 ou 2, de la loi sont remplies.[^28]
+<sup>2</sup> Il doit attester de son identité, par l’envoi d’une copie de son passeport, de sa carte d’identité ou d’un document d’identité équivalent, et prouver que les conditions fixées par l’art. 27, al. 1 ou 2, de la loi sont remplies.[^31]
 
-<sup>3</sup> Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui demander de faire appel à un représentant.[^29]
+<sup>3</sup> Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui demander de faire appel à un représentant.[^32]
 
 ###### Art. 22 Information du donneur
 
@@ -283,7 +288,7 @@ Le couple concerné peut demander une mise à jour des données consignées dans
 
 <sup>3</sup> L’office informe le donneur que son identité va être communiquée à l’enfant. Il lui impartit un délai raisonnable pour dire s’il accepte d’avoir des contacts avec ce dernier.
 
-###### Art. 23[^30] Information de l’enfant
+###### Art. 23[^33] Information de l’enfant
 
 <sup>1</sup>
 
@@ -302,7 +307,7 @@ Si les conditions fixées à l’art. 27, al. 1 ou 2, de la loi sont remplies, l
 
 <sup>6</sup> L’office informe l’enfant des offres en matière de conseil.
 
-###### Art. 24[^31]
+###### Art. 24[^34]
 
 ###### Art. 25 Protection des données
 
@@ -312,15 +317,15 @@ Si les conditions fixées à l’art. 27, al. 1 ou 2, de la loi sont remplies, l
 
 ###### Art. 26 Émoluments
 
-Les émoluments et les débours perçus pour la communication des informations sont réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^32].
+Les émoluments et les débours perçus pour la communication des informations sont réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^35].
 
 # Chapitre 3 Dispositions finales
 
 ###### Art. 27 Modification du droit en vigueur
 
-…[^33]
+…[^36]
 
-###### Art. 28[^34] Dispositions transitoires concernant la modification du 21 juin 2017
+###### Art. 28[^37] Dispositions transitoires concernant la modification du 21 juin 2017
 
 <sup>1</sup> Les titulaires de l’autorisation visée à l’art. 8, al. 1, let. a, de la loi qui pratiquent déjà la procréation médicalement assistée au moment de l’entrée en vigueur de la modification du 21 juin 2017 et qui entendent continuer à le faire doivent, dans un délai de trois ans, soumettre une demande à l’autorité de surveillance et prouver que les conditions prévues à l’art. 4, al. 1, sont remplies. Ils peuvent poursuivre leur activité jusqu’à ce que l’autorité de surveillance rende la décision ayant force de loi.
 
@@ -338,40 +343,55 @@ Annexe 2
 
 # Système de gestion de la qualité
 
-Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189:2012 (Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence)[^35].
+Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189:2012 (Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence)[^38].
+
+Annexe 3
+
+(art. 2, al. 1<sup>bis</sup>et 1<sup>ter</sup>)
+
+# Exigences relatives à la qualification requise pour appliquer les méthodes de procréation médicalement assistée conformément à l’état des connaissances scientifiques et de la pratique
+
+Sont réputées qualifiées pour appliquer les méthodes de procréation médicalement assistée conformément à l’état des connaissances scientifiques et de la pratique les personnes ayant:
+
+- a. une formation approfondie en médecine de la reproduction et en endocrinologie gynécologique conforme au programme de formation postgraduée de l’Institut suisse pour la formation médicale postgraduée et continue du 23 juin 2022[^39] ou à une version antérieure de ce programme, ou
+- b. une formation étrangère équivalente.
 
 [^1]: RS 810.11
 [^2]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^6]: RS 811.11
-[^7]: RS 414.20
+[^4]: Nouvelle teneur selon l’annexe 6 ch. II 2 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^5]: Introduit par l’annexe 6 ch. II 2 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^6]: Introduit par l’annexe 6 ch. II 2 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^9]: Abrogé par le ch. I de l’O du 21 juin 2017, avec effet au 1er sept. 2017 (RO 2017 3651).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^11]: RS 946.512
-[^12]: Abrogés par le ch. I de l’O du 21 juin 2017, avec effet au 1er sept. 2017 (RO 2017 3651).
-[^13]: Introduit par le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^15]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^16]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^9]: RS 811.11
+[^10]: RS 414.20
+[^11]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
+[^12]: Abrogé par le ch. I de l’O du 21 juin 2017, avec effet au 1er sept. 2017 (RO 2017 3651).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
+[^14]: RS 946.512
+[^15]: Abrogés par le ch. I de l’O du 21 juin 2017, avec effet au 1er sept. 2017 (RO 2017 3651).
+[^16]: Introduit par le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^18]: Nouvelle teneur selon le ch. II de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^18]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
 [^19]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^20]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^21]: RS 272.1
-[^22]: RS 943.03
-[^23]: Nouvelle teneur selon l’annexe ch. II 8 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^25]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^26]: RS 235.1
+[^20]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^21]: Nouvelle teneur selon le ch. II de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
+[^22]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^23]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^24]: RS 272.1
+[^25]: RS 943.03
+[^26]: Nouvelle teneur selon l’annexe ch. II 8 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
-[^31]: Abrogé par le ch. I de l’O du 14 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4681).
-[^32]: RS 172.042.110
-[^33]: Les mod. peuvent être consultées au RO 2000 3068.
-[^34]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^35]: Ces normes peuvent être consultées auprès de l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^28]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^29]: RS 235.1
+[^30]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
+[^34]: Abrogé par le ch. I de l’O du 14 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4681).
+[^35]: RS 172.042.110
+[^36]: Les mod. peuvent être consultées au RO 2000 3068.
+[^37]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
+[^38]: Ces normes peuvent être consultées auprès de l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^39]: Ce texte peut être consulté à l’adresse suivante: www.isfm.ch > Titres de spécialistes et formations approfondies > Gynécologie et obstétrique > Annexes au programme de formation postgraduée > Annexe 4 / Formation approfondie en médecine de reproduction et endocrinologie gynécologique.
