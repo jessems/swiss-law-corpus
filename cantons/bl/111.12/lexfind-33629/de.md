@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.12"
 title: "Verordnung über das kantonale Gebäude- und Wohnungsregister"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/222442/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/238959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33629"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das kantonale Gebäude- und Wohnungsregister
 (VkGWR)
-Vom 26. Oktober 2021 (Stand 1. November 2021)
+Vom 26. Oktober 2021 (Stand 1. Dezember 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 17b Abs. 2, 17c Abs. 2 und 17e Abs. 4 des Anmeldungsund Registergesetzes (ARG) vom 19. Juni 20081),
 beschliesst:
@@ -74,16 +74,15 @@ c.
 Projektkosten.
 2
 Die im kGWR geführten Informationen mit den zugehörigen Merkmalen sind
-im Anhang I aufgeführt.
+im Anhang 1 aufgeführt.
 
 2 Datenmeldungen ans kGWR
 § 4
 Meldepflichtige Institutionen (§ 17d Abs. 2 Bst. a ARG)
 1
-Meldepflichtige Institutionen für die Gebäude- und Wohnungsdaten des
-kGWR sind:
+Meldepflichtige Institutionen für die Gebäude- und Wohnungsdaten des kGWR sind:
 a.
-das Statistische Amt;
+das Amt für Daten und Statistik;
 b.
 das Amt für Geoinformation;
 c.
@@ -92,7 +91,7 @@ die Baubewilligungsbehörde.
 Meldepflichtige Institutionen für die Vervollständigung und Nachführung der
 Gebäude- und Wohnungsdaten des kGWR sind:
 a.
-das Statistische Amt;
+das Amt für Daten und Statistik;
 b.
 das Amt für Geoinformation;
 c.
@@ -106,14 +105,14 @@ die Basellandschaftliche Gebäudeversicherung;
 g.
 die Einwohnergemeinden.
 3
-Die meldepflichtigen Institutionen liefern die Daten gemäss Anhang II.
+Die meldepflichtigen Institutionen liefern die Daten gemäss Anhang 2.
 § 5
 Periodizität (§ 17d Abs. 2 Bst. b ARG)
 1
 Die meldepflichtigen Institutionen gemäss § 4 Abs. 1 melden die Daten verzugslos.
 2
-Diejenigen gemäss § 4 Abs. 2 melden die Daten gemäss den Vereinbarungen zwischen ihnen und dem Statistischen Amt, jedoch mindestens einmal pro
-Kalenderjahr.
+Diejenigen gemäss § 4 Abs. 2 melden die Daten gemäss den Vereinbarungen zwischen ihnen und dem Amt für Daten und Statistik, jedoch mindestens
+einmal pro Kalenderjahr.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -126,7 +125,8 @@ GS 2021.089
 § 6
 Anforderungen (§ 17d Abs. 2 Bst. c ARG)
 1
-Die Anforderungen an die elektronischen Datenmeldungen werden vom Statistischen Amt in Absprache mit der meldepflichtigen Institution festgelegt.
+Die Anforderungen an die elektronischen Datenmeldungen werden vom Amt
+für Daten und Statistik in Absprache mit der meldepflichtigen Institution festgelegt.
 
 3 Datenmeldungen des kGWR
 § 7
@@ -141,15 +141,16 @@ Art. 10 Abs. 2 der Verordnung über das eidgenössische Gebäude- und Wohnungsre
 Öffentlich zugängliche Datenabfrage (§ 17f Abs. 1 und 4 Bst. a
 ARG)
 1
-Die Daten aus dem kGWR gemäss Anhang III sind der Öffentlichkeit voraussetzungslos zugänglich.
+Die Daten aus dem kGWR gemäss Anhang 3 sind der Öffentlichkeit voraussetzungslos zugänglich.
 2
 Die Daten der öffentlichen Datenabfrage werden über das kantonale Geoportal zugänglich gemacht.
 § 9
 Dauernde Datenabfrage (§ 17f Abs. 2 und 4 Bst. a ARG)
 1
 Die kantonalen Stellen, die kantonalen öffentlich-rechtlichen Anstalten, die
-Einwohnergemeinden sowie Dritte, die im Anhang IV b aufgeführt sind, dürfen
-dauernd die Daten gemäss den Anhängen IV a und IV b aus dem kGWR abfragen oder sich systematisch melden lassen (dauernde Datenabfrage).
+Einwohnergemeinden sowie Dritte, die im Anhang 4b aufgeführt sind, dürfen
+dauernd die Daten gemäss den Anhängen 4a und 4b aus dem kGWR abfragen
+oder sich systematisch melden lassen (dauernde Datenabfrage).
 2
 Die Daten der dauernden Datenabfrage können über das kantonale Geoportal abgefragt werden.
 § 10
@@ -164,8 +165,6 @@ b.
 Abfrage der Gebäude- und Wohnungsdaten (Nutzerkategorie II);
 c.
 Abfrage der Bauprojekt- und Gebäudedaten (Nutzerkategorie III);
-d.
-Abfrage der Gebäudedaten (Nutzerkategorie IV);
 5) SR 431.841
 
 * Änderungstabellen am Schluss des Erlasses
@@ -176,6 +175,8 @@ GS 2021.089
 
 111.12
 
+d.
+Abfrage der Gebäudedaten (Nutzerkategorie IV);
 e.
 Abfrage der Projektkosten (Nutzerkategorie V);
 f.
@@ -196,11 +197,12 @@ festgelegt.
 Gesuch um einmalige Datenabfrage (§ 17f Abs. 3 und 4 Bst. b
 ARG)
 1
-Das Gesuch der Stellen und Dritten gemäss § 17f Abs. 3 ARG, einmalig Daten aus dem kGWR abzufragen (einmalige Datenabfrage), ist dem Statistischen Amt einzureichen.
+Das Gesuch der Stellen und Dritten gemäss § 17f Abs. 3 ARG, einmalig Daten aus dem kGWR abzufragen (einmalige Datenabfrage), ist dem Amt für Daten und Statistik einzureichen.
 2
 Die einmalige Datenabfrage ist unter Vorbehalt von Abs. 3 kostenlos.
 3
-Das Statistische Amt kann Gesuchstellenden Daten aus dem kGWR individuell aufbereiten. Der Arbeitsaufwand ist bis zu 1 Stunde kostenlos. Für jede weitere Stunde wird eine Gebühr von CHF 150.– erhoben.
+Das Amt für Daten und Statistik kann Gesuchstellenden Daten aus dem kGWR individuell aufbereiten. Der Arbeitsaufwand ist bis zu 1 Stunde kostenlos.
+Für jede weitere Stunde wird eine Gebühr von CHF 150.– erhoben.
 
 5 Aktualisierung der Daten aus dem Gebäude- und Wohnungsregister
 (GWR) bei den Einwohnergemeinden
@@ -229,8 +231,8 @@ GS 2021.089
 
 5
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -249,6 +251,46 @@ Erlass
 Erstfassung
 
 GS 2021.089
+
+29.11.2022
+
+01.12.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.092
+
+29.11.2022
+
+01.12.2022
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2022.092
+
+29.11.2022
+
+01.12.2022
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2022.092
+
+29.11.2022
+
+01.12.2022
+
+Anhang 4
+
+Inhalt geändert
+
+GS 2022.092
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -261,7 +303,7 @@ GS 2021.089
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -279,80 +321,92 @@ Erstfassung
 
 GS 2021.089
 
+Anhang 1
+
+29.11.2022
+
+01.12.2022
+
+Inhalt geändert
+
+GS 2022.092
+
+Anhang 2
+
+29.11.2022
+
+01.12.2022
+
+Inhalt geändert
+
+GS 2022.092
+
+Anhang 3
+
+29.11.2022
+
+01.12.2022
+
+Inhalt geändert
+
+GS 2022.092
+
+Anhang 4
+
+29.11.2022
+
+01.12.2022
+
+Inhalt geändert
+
+GS 2022.092
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.089
 
-SGS 111.12 – Anhang 1
-
 1
 
-Anhang I: Informationen mit den zugehörigen Merkmalen (§ 4
+SGS 111.12 – Anhang 1, Stand 01.12.2022
+
+Anhang 1: Informationen mit den zugehörigen Merkmalen (§ 3
 Abs. 2)
+Im kGWR werden zu jedem Bauprojekt folgende vom Bund verlangten Informationen geführt:
 1
 
-Im kGWR werden zu jedem Bauprojekt folgende vom Bund verlangten Informationen geführt:
-a.
-
-Eidgenössischer Bauprojektidentifikator (EPROID), enthaltend folgendes Merkmal:
+a. Eidgenössischer Bauprojektidentifikator (EPROID), enthaltend folgendes Merkmal:
 1. Eidgenössischer Bauprojektidentifikator (EPROID).
-
-b.
-
-Einwohnergemeinde, enthaltend folgendes Merkmal:
+b. Einwohnergemeinde, enthaltend folgendes Merkmal:
 1. Bauort (BFS-Gemeindenummer).
-
-c.
-
-Referenz zu den Grundstücken, enthaltend folgendes Merkmal:
+c. Referenz zu den Grundstücken, enthaltend folgendes Merkmal:
 1. Eidgenössischer Grundstücksidentifikator (EGRID).
-
-d.
-
-Beschreibung des Bauprojekts, enthaltend folgende Merkmale:
-1.
-2.
-3.
-4.
-5.
-
-e.
-
-Umschreibung Bauprojekt;
-Amtliche Baudossiernummer;
-Amtliche Baudossiernummer Zusatz;
-Art der Bauwerke;
-Typ der Bauwerke.
-
-Bauherrschaft, enthaltend folgendes Merkmal:
+d. Beschreibung des Bauprojekts, enthaltend folgende Merkmale:
+1. Umschreibung Bauprojekt;
+2. Amtliche Baudossiernummer;
+3. Amtliche Baudossiernummer Zusatz;
+4. Art der Bauwerke;
+5. Typ der Bauwerke.
+e. Bauherrschaft, enthaltend folgendes Merkmal:
 1. Typ der Auftraggeber.
-
-f.
-
-Art der Arbeiten, enthaltend folgende Merkmale:
+f. Art der Arbeiten, enthaltend folgende Merkmale:
 1. Art der Arbeiten;
 2. Energetische Sanierung;
 3. Sanierung des Heizsystems;
-
-SGS 111.12 – Anhang 1
-
-2
-
 4. Umbauten / Renovationen im Innenbereich;
 5. Umnutzung;
 6. Beheizte Erweiterung;
 7. Nicht beheizte Erweiterung;
 8. Thermische Solaranlage;
-9. Photovoltaische Solaranlage;
+9. Fotovoltaische Solaranlage;
 10. Andere Umbauten.
-g.
 
-Projektkosten, enthaltend folgendes Merkmal:
+2
+
+SGS 111.12 – Anhang 1, Stand 01.12.2022
+
+g. Projektkosten, enthaltend folgendes Merkmal:
 1. Projektkosten total.
-
-h.
-
-Projektstatus, enthaltend folgende Merkmale:
+h. Projektstatus, enthaltend folgende Merkmale:
 1. Status Bauprojekt;
 2. Datum Baueingabe;
 3. Datum Baubewilligung;
@@ -363,172 +417,102 @@ Projektstatus, enthaltend folgende Merkmale:
 8. Datum Nichtrealisierung;
 9. Datum Rückzug des Baugesuchs;
 10. Voraussichtliche Baudauer.
-
-i.
-
-Typ der Ausnahmebewilligung, enthaltend folgendes Merkmal:
+i. Typ der Ausnahmebewilligung, enthaltend folgendes Merkmal:
 1. Bewilligungsgrund.
-
 2
 
 Im kGWR werden zu jedem Bauprojekt folgende kantonale Informationen geführt:
-a.
 
-Projektkosten, enthaltend folgende Merkmale:
-
-SGS 111.12 – Anhang 1
-
-3
-
+a. Projektkosten, enthaltend folgende Merkmale:
 1. Budgetierte Kosten bei Baueingabe;
 2. Budgetierte Kosten bei Baubeginn;
 3. Kosten bei Bauende.
 Im kGWR werden zu jedem Gebäude folgende vom Bund verlangte
 Informationen geführt:
-a.
-Eidgenössischer Gebäudeidentifikator (EGID), enthaltend folgendes Merkmal:
+a. Eidgenössischer Gebäudeidentifikator (EGID), enthaltend folgendes Merkmal:
+1. Eidgenössischer Gebäudeidentifikator (EGID).
 3
 
-1. Eidgenössischer Gebäudeidentifikator (EGID).
-b.
+b. Eidgenössischer Gebäudeeingangsidentifikator (EDID), enthaltend folgendes Merkmal:
 
-eidgenössischer Gebäudeeingangsidentifikator (EDID), enthaltend folgendes Merkmal:
+3
+
+SGS 111.12 – Anhang 1, Stand 01.12.2022
+
 1. Eidgenössischer Gebäudeeingangsidentifikator (EDID).
-
-c.
-
-Einwohnergemeinde, enthaltend folgendes Merkmal:
+c. Einwohnergemeinde, enthaltend folgendes Merkmal:
 1. BFS-Gemeindenummer.
-
-d.
-
-Referenz zu den Grundstücken, enthaltend folgende Merkmale:
-1.
-2.
-3.
-4.
-
-e.
-
-Eidgenössischer Grundstücksidentifikator (EGRID);
-Grundstücksnummer;
-Suffix der Grundstücksnummer;
-Typ des Grundstücks.
-
-Adressierungsangaben nach Artikel 26a und 26b GeoNV1,
-enthaltend folgende Merkmale:
-1.
-2.
-3.
-4.
-
-Eidgenössischer Strassenidentifikator (ESID);
-Strassenbezeichnung;
-Eingangsnummer Gebäude;
-E-Gebäudeeingangskoordinate;
-
-1 SR 510.625
-
-SGS 111.12 – Anhang 1
-
-4
-
-5.
-6.
-7.
-8.
-f.
-
-N-Gebäudeeingangskoordinate;
-Offizielle Adresse;
-Postleitzahl;
-Postleitzahl-Zusatzziffer.
-
-Gebäudekategorie, enthaltend folgende Merkmale:
+d. Referenz zu den Grundstücken, enthaltend folgende Merkmale:
+1. Eidgenössischer Grundstücksidentifikator (EGRID);
+2. Grundstücksnummer;
+3. Suffix der Grundstücksnummer;
+4. Typ des Grundstücks.
+e. Adressierungsangaben nach Artikel 26a und 26b GeoNV 1, enthaltend folgende Merkmale:
+1. Eidgenössischer Strassenidentifikator (ESID);
+2. Strassenbezeichnung;
+3. Eingangsnummer Gebäude;
+4. E-Gebäudeeingangskoordinate;
+5. N-Gebäudeeingangskoordinate;
+6. Offizielle Adresse;
+7. Postleitzahl;
+8. Postleitzahl-Zusatzziffer.
+f. Gebäudekategorie, enthaltend folgende Merkmale:
 1. Name des Gebäudes;
 2. Gebäudekategorie;
 3. Gebäudeklasse.
-
-g.
-
-Gebäudestatus, enthaltend folgendes Merkmal:
+g. Gebäudestatus, enthaltend folgendes Merkmal:
 1. Gebäudestatus.
+h. Baudatum oder -periode und Abbruchdatum oder -periode des Gebäudes, enthaltend folgende Merkmale:
+1. Baujahr des Gebäudes;
+2. Baumonat des Gebäudes;
+3. Bauperiode;
+1 SR 510.625
 
-h.
+4
 
-Baudatum oder -periode und Abbruchdatum oder -periode
-des Gebäudes, enthaltend folgende Merkmale:
-1.
-2.
-3.
-4.
+SGS 111.12 – Anhang 1, Stand 01.12.2022
 
-i.
-
-Gebäudedimensionen, enthaltend folgende Merkmale:
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-
-j.
-
-Baujahr des Gebäudes;
-Baumonat des Gebäudes;
-Bauperiode;
-Abbruchjahr des Gebäudes.
-
-Gebäudefläche;
-Gebäudevolumen;
-Gebäudevolumen: Norm;
-Informationsquelle zum Gebäudevolumen;
-Energiebezugsfläche;
-E-Gebäudekoordinate;
-N-Gebäudekoordinate;
-Koordinatenherkunft.
-
-Gebäudestruktur, enthaltend folgende Merkmale:
+4. Abbruchjahr des Gebäudes.
+i. Gebäudedimensionen, enthaltend folgende Merkmale:
+1. Gebäudefläche;
+2. Gebäudevolumen;
+3. Gebäudevolumen: Norm;
+4. Informationsquelle zum Gebäudevolumen;
+5. Energiebezugsfläche;
+6. E-Gebäudekoordinate;
+7. N-Gebäudekoordinate;
+8. Koordinatenherkunft.
+j. Gebäudestruktur, enthaltend folgende Merkmale:
 1. Anzahl Geschosse;
-
-SGS 111.12 – Anhang 1
+2. Anzahl separate Wohnräume.
+k. Gebäudetechnische Installationen (Heizsystem, Schutzraum):
+1. Wärmeerzeuger Heizung 1;
+2. Energie-/Wärmequelle Heizung 1;
+3. Informationsquelle Heizung 1;
+4. Aktualisierungsdatum Heizung 1;
+5. Wärmeerzeuger Heizung 2;
+6. Energie-/Wärmequelle Heizung 2;
+7. Informationsquelle Heizung 2;
+8. Aktualisierungsdatum Heizung 2;
+9. Wärmeerzeuger Warmwasser 1;
+10. Energie-/Wärmequelle Warmwasser 1;
+11. Informationsquelle Warmwasser 1;
+12. Aktualisierungsdatum Warmwasser 1;
+13. Wärmeerzeuger Warmwasser 2;
+14. Energie-/Wärmequelle Warmwasser 2;
+15. Informationsquelle Warmwasser 2;
+16. Aktualisierungsdatum Warmwasser 2;
+17. Zivilschutzraum.
 
 5
 
-2. Anzahl separate Wohnräume.
-k.
+SGS 111.12 – Anhang 1, Stand 01.12.2022
 
-Gebäudetechnische Hauptinstallationen, enthaltend folgende
-Merkmale:
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-
-Zivilschutzraum;
-Wärmeerzeuger Heizung;
-Energie-/Wärmequelle Heizung;
-Informationsquelle Heizung;
-Aktualisierungsdatum Heizung;
-Wärmeerzeuger Warmwasser;
-Energie-/Wärmequelle Warmwasser;
-Informationsquelle Warmwasser;
-Aktualisierungsdatum Warmwasser.
-
-Im kGWR werden zu jedem Gebäude folgende kantonale Informationen geführt:
 4
 
-a.
+Im kGWR werden zu jedem Gebäude folgende kantonale Informationen geführt:
 
-Energetische Ausstattung der Gebäude, enthaltend folgende
+a. Energetische Ausstattung der Gebäude, enthaltend folgende
 Merkmale:
 1. Flag Zentrale Wärmeverbund;
 2. ID Wärmeverbund;
@@ -541,108 +525,66 @@ Merkmale:
 9. Datenquelle Sonnenkollektor;
 10. Erhebungsjahr Sonnenkollektor;
 11. Heizwärmebedarf;
-12. Photovoltaik;
-13. Datenquelle Photovoltaik;
-14. Erhebungsjahr Photovoltaik;
-
-SGS 111.12 – Anhang 1
+12. Fotovoltaik;
+13. Datenquelle Fotovoltaik;
+14. Erhebungsjahr Fotovoltaik;
+15. Leistung Fotovoltaik.
+b. Schätzwert der Gebäude, enthaltend folgende Merkmale:
+1. Versicherungsneuwert;
+2. Brandlagerwert;
+3. Art der Schätzung;
+4. Datum der Schätzung.
+c. Gebäudenummer des Kantons oder der Einwohnergemeinde, enthaltend folgendes Merkmal:
+1. Amtliche Gebäudenummer.
+d. Gebäudestruktur, enthaltend folgendes Merkmal:
+1. Anzahl Wohnungen.
 
 6
 
-15. Leistung Photovoltaik.
-b.
-
-Schätzwert der Gebäude, enthaltend folgende Merkmale:
-1.
-2.
-3.
-4.
-
-c.
-
-Versicherungsneuwert;
-Einfacher Brandlagerwert;
-Art der Schätzung;
-Datum der Schätzung.
-
-Gebäudenummer des Kantons oder der Einwohnergemeinde,
-enthaltend folgendes Merkmal:
-1. Amtliche Gebäudenummer.
-
-d.
-
-Gebäudedimensionen, enthaltend folgende Merkmale:
-1. Gebäudegrundriss.
-
-e.
-
-Gebäudestruktur, enthaltend folgendes Merkmal:
-1. Anzahl Wohnungen.
+SGS 111.12 – Anhang 1, Stand 01.12.2022
 
 5
 
 Im kGWR werden zu jeder Wohnung folgende vom Bund verlangte
 Informationen geführt:
-a.
 
-Eidgenössischer Wohnungsidentifikator (EWID), enthaltend
-folgendes Merkmal:
+a. Eidgenössischer Wohnungsidentifikator (EWID), enthaltend folgendes Merkmal:
 1. Eidgenössischer Wohnungsidentifikator (EWID).
-
-b.
-
-Referenz zu den Grundstücken bei Wohnungen im Stockwerkeigentum, enthaltend folgende Merkmale:
-1.
-2.
-3.
-4.
-
-Eidgenössischer Grundstücksidentifikator (EGRID);
-Grundstücksnummer;
-Suffix der Grundstücksnummer;
-Typ des Grundstücks.
-
-7
-
-SGS 111.12 – Anhang 1
-
-c.
-
-Lokalisierung der Wohnung im Gebäude, enthaltend folgende
+b. Referenz zum Gebäude, enthaltend folgendes Merkmal:
+1. Eidgenössischer Gebäudeidentifikator (EGID);
+c. Referenz zu den Grundstücken bei Wohnungen im Stockwerkeigentum, enthaltend folgende Merkmale:
+1. Eidgenössischer Grundstücksidentifikator (EGRID);
+2. Grundstücksnummer;
+3. Suffix der Grundstücksnummer;
+4. Typ des Grundstücks.
+d. Lokalisierung der Wohnung im Gebäude, enthaltend folgende
 Merkmale:
 1. Stockwerk;
 2. Lage auf dem Stockwerk;
 3. Administrative Wohnungsnummer (falls Punkt 2 nicht vorhanden).
-
-d.
-
-Baudatum oder -periode und Abbruchdatum oder -periode der
+e. Baudatum oder -periode und Abbruchdatum oder -periode der
 Wohnung, enthaltend folgende Merkmale:
 1. Baujahr der Wohnung;
 2. Abbruchjahr der Wohnung.
-
-e.
-
-Wohnungsstatus, enthaltend folgendes Merkmal:
+f. Wohnungsstatus, enthaltend folgendes Merkmal:
 1. Wohnungsstatus.
 
-f.
+7
 
-Wohnungsdimensionen, enthaltend folgendes Merkmal:
+SGS 111.12 – Anhang 1, Stand 01.12.2022
+
+g. Wohnungsdimensionen, enthaltend folgendes Merkmal:
 1. Wohnungsfläche.
-
-g.
-
-Wohnungsstruktur, enthaltend folgende Merkmale:
+h. Wohnungsstruktur, enthaltend folgende Merkmale:
 1. Anzahl Zimmer;
 2. Kocheinrichtung;
 3. Mehrgeschossige Wohnung.
 
-SGS 111.12 – Anhang 2
-
 1
 
-Anhang II: Inhalt der Datenmeldungen an das kGWR (§ 5
+SGS 111.12 – Anhang 2, Stand 01.12.2022
+
+Anhang 2: Inhalt der Datenmeldungen an das kGWR (§ 4
 Abs. 3)
 Die meldepflichtigen Institutionen gemäss § 5 Abs. 1 und 2 melden
 die folgenden Informationen und die dazugehörigen Merkmale an das
@@ -651,8 +593,9 @@ kGWR:
 
 a.
 
-das Statistische Amt meldet:
+das Amt für Daten und Statistik meldet:
 1.
+
 1.1
 1.1.1
 
@@ -680,19 +623,21 @@ Art der Arbeiten, enthaltend folgende Merkmale:
 1.3.6 Beheizte Erweiterung;
 1.3.7 Nicht beheizte Erweiterung;
 1.3.8 Thermische Solaranlage;
-1.3.9 Photovoltaische Solaranlage;
+1.3.9 Fotovoltaische Solaranlage;
 1.3.10 Andere Umbauten.
 
 1.4
+1.4.1
+1.4.2
 
 Projektkosten, enthaltend folgendes Merkmal:
-
-SGS 111.12 – Anhang 2
+Projektkosten total;
+Budgetierte Kosten bei Baueingabe;
 
 2
 
-1.4.1
-1.4.2
+SGS 111.12 – Anhang 2, Stand 01.12.2022
+
 1.4.3
 1.4.4
 1.5
@@ -701,6 +646,7 @@ SGS 111.12 – Anhang 2
 1.5.3
 1.5.4
 2.
+
 2.1
 2.1.1
 2.2
@@ -711,9 +657,10 @@ SGS 111.12 – Anhang 2
 2.3.3
 2.4
 2.4.1
+2.5
 
-Projektkosten total;
-Budgetierte Kosten bei Baueingabe;
+2.5.1
+
 Budgetierte Kosten bei Baubeginn;
 Kosten bei Bauende.
 Projektstatus, enthaltend folgende Merkmale:
@@ -734,14 +681,14 @@ Gebäudekategorie;
 Gebäudeklasse.
 Gebäudestatus, enthaltend folgendes Merkmal:
 Gebäudestatus.
-
-SGS 111.12 – Anhang 2
+Baudatum oder -periode und Abbruchdatum
+oder -periode des Gebäudes, enthaltend folgende Merkmale:
+Baujahr des Gebäudes;
 
 3
 
-2.5
+SGS 111.12 – Anhang 2, Stand 01.12.2022
 
-2.5.1
 2.5.2
 2.5.3
 2.5.4
@@ -762,10 +709,11 @@ SGS 111.12 – Anhang 2
 2.8.6
 2.8.7
 2.8.8
+2.9
+2.9.1
+2.9.2
+2.9.3
 
-Baudatum oder -periode und Abbruchdatum
-oder -periode des Gebäudes, enthaltend folgende Merkmale:
-Baujahr des Gebäudes;
 Baumonat des Gebäudes;
 Bauperiode;
 Abbruchjahr des Gebäudes.
@@ -787,15 +735,15 @@ Wärmeerzeuger Warmwasser;
 Energie-/Wärmequelle Warmwasser;
 Informationsquelle Warmwasser;
 Aktualisierungsdatum Warmwasser.
-
-SGS 111.12 – Anhang 2
+Energetische Ausstattung der Gebäude, enthaltend folgende Merkmale:
+Flag Zentrale Wärmeverbund;
+Referenz Wärmeverbund;
+Standort Heizung;
 
 4
 
-Energetische Ausstattung der Gebäude, enthaltend folgende Merkmale:
-2.9.1 Flag Zentrale Wärmeverbund;
-2.9.2 Referenz Wärmeverbund;
-2.9.3 Standort Heizung;
+SGS 111.12 – Anhang 2, Stand 01.12.2022
+
 2.9.4 Sonnenkollektor;
 2.9.5 Fläche Sonnenkollektor;
 2.9.6 Art des Sonnenkollektors;
@@ -803,14 +751,12 @@ Energetische Ausstattung der Gebäude, enthaltend folgende Merkmale:
 2.9.8 Datenquelle Sonnenkollektor;
 2.9.9 Erhebungsjahr Sonnenkollektor;
 2.9.10 Heizwärmebedarf;
-2.9.11 Photovoltaik;
-2.9.12 Datenquelle Photovoltaik;
-2.9.13 Erhebungsjahr Photovoltaik;
-2.9.14 Leistung Photovoltaik.
-
-2.9
-
+2.9.11 Fotovoltaik;
+2.9.12 Datenquelle Fotovoltaik;
+2.9.13 Erhebungsjahr Fotovoltaik;
+2.9.14 Leistung Fotovoltaik.
 3.
+
 3.1
 3.1.1
 
@@ -818,6 +764,11 @@ Energetische Ausstattung der Gebäude, enthaltend folgende Merkmale:
 3.2.1
 3.2.2
 3.2.3
+
+3.3
+
+3.3.1
+3.3.2
 
 Pro Wohnung:
 Eidgenössischer Wohnungsidentifikator (EWID), enthaltend folgendes Merkmal:
@@ -827,15 +778,15 @@ Stockwerk;
 Lage auf dem Stockwerk;
 Administrative Wohnungsnummer (falls Punkt
 2 nicht vorhanden).
-
-SGS 111.12 – Anhang 2
+Baudatum oder -periode und Abbruchdatum
+oder -periode der Wohnung, enthaltend folgende Merkmale:
+Baujahr der Wohnung;
+Abbruchjahr der Wohnung.
 
 5
 
-3.3
+SGS 111.12 – Anhang 2, Stand 01.12.2022
 
-3.3.1
-3.3.2
 3.4
 3.4.1
 3.5
@@ -847,10 +798,6 @@ SGS 111.12 – Anhang 2
 
 b.
 
-Baudatum oder -periode und Abbruchdatum
-oder -periode der Wohnung, enthaltend folgende Merkmale:
-Baujahr der Wohnung;
-Abbruchjahr der Wohnung.
 Wohnungsstatus, enthaltend folgendes Merkmal:
 Wohnungsstatus.
 Wohnungsdimensionen, enthaltend folgendes
@@ -869,23 +816,31 @@ Pro Bauprojekt:
 1.1.1
 
 2.
-2.1
 
 Referenz zu den Grundstücken, enthaltend
 folgendes Merkmal:
 Eidgenössischer Grundstücksidentifikator
 (EGRID).
+
 Pro Gebäude:
 eidgenössischer Gebäudeeingangsidentifikator (EDID), enthaltend folgendes Merkmal:
-
-SGS 111.12 – Anhang 2
-
-6
-
 2.1.1 Eidgenössischer Gebäudeeingangsidentifikator (EDID).
+
+2.1
+
 2.2
 2.2.1
 2.2.2
+
+Adressierungsangaben nach Artikel 26a und
+26b GeoNV4, enthaltend folgende Merkmale:
+Eidgenössischer Strassenidentifikator (ESID);
+Strassenbezeichnung;
+
+6
+
+SGS 111.12 – Anhang 2, Stand 01.12.2022
+
 2.2.3
 2.2.4
 2.2.5
@@ -897,17 +852,18 @@ SGS 111.12 – Anhang 2
 2.3.2
 2.3.3
 2.3.4
-2.3.5
 2.4
 2.4.1
 2.5
 
 2.5.1
+2.6
+2.6.1
+2.6.2
+2.6.3
+2.7
+2.7.1
 
-Adressierungsangaben nach Artikel 26a und
-26b GeoNV4, enthaltend folgende Merkmale:
-Eidgenössischer Strassenidentifikator (ESID);
-Strassenbezeichnung;
 Eingangsnummer Gebäude;
 E-Gebäudeeingangskoordinate;
 N-Gebäudeeingangskoordinate;
@@ -919,30 +875,21 @@ Merkmale:
 Gebäudefläche;
 E-Gebäudekoordinate;
 N-Gebäudekoordinate;
-Koordinatenherkunft;
-Gebäudegrundriss.
+Koordinatenherkunft.
 Gebäudetechnische Hauptinstallationen, enthaltend folgendes Merkmal:
 Zivilschutzraum.
 Gebäudenummer des Kantons oder der Einwohnergemeinde, enthaltend folgendes Merkmal:
 Amtliche Gebäudenummer.
-
-SGS 111.12 – Anhang 2
-
-7
-
-2.6
-2.6.1
-2.6.2
-2.6.3
-2.7
-2.7.1
-
 Gebäudekategorie, enthaltend folgende Merkmale:
 Name des Gebäudes;
 Gebäudekategorie;
 Gebäudeklasse.
 Gebäudestatus, enthaltend folgendes Merkmal:
 Gebäudestatus.
+
+7
+
+SGS 111.12 – Anhang 2, Stand 01.12.2022
 
 2.8
 Referenz zu den Grundstücken, enthaltend
@@ -953,6 +900,7 @@ folgende Merkmale:
 2.8.3 Suffix der Grundstücksnummer;
 2.8.4 Typ des Grundstücks.
 3.
+
 3.1
 
 3.1.1
@@ -973,26 +921,22 @@ die Baubewilligungsbehörde meldet:
 1. Pro Bauprojekt:
 1.1
 Beschreibung des Bauprojekts, enthaltend folgende Merkmale:
-
-SGS 111.12 – Anhang 2
-
-8
-
-1.1.1
-1.1.2
-1.1.3
-1.1.4
+1.1.1 Umschreibung Bauprojekt;
+1.1.2 Amtliche Baudossiernummer;
+1.1.3 Amtliche Baudossiernummer Zusatz;
+1.1.4 Art der Bauwerke.
 1.2
 1.2.1
 
-Umschreibung Bauprojekt;
-Amtliche Baudossiernummer;
-Amtliche Baudossiernummer Zusatz;
-Art der Bauwerke.
 Einwohnergemeinde, enthaltend folgendes
 Merkmal:
 Bauort (BFS-Gemeindenummer).
 
+8
+
+SGS 111.12 – Anhang 2, Stand 01.12.2022
+
+1.3
 1.3.1
 
 Referenz zu den Grundstücken, enthaltend
@@ -1015,8 +959,6 @@ Datum Ablehnung des Baugesuchs;
 Datum Nichtrealisierung;
 Datum Rückzug des Baugesuchs.
 
-1.3
-
 1.5
 Typ der Ausnahmebewilligung, enthaltend folgendes Merkmal:
 1.5.1 Bewilligungsgrund.
@@ -1031,17 +973,21 @@ Gebäudetechnische Hauptinstallationen, enthaltend folgende Merkmale:
 1.1.1 Wärmeerzeuger Heizung;
 1.1.2 Energie-/Wärmequelle Heizung;
 1.1.3 Aktualisierungsdatum Heizung;
-
-SGS 111.12 – Anhang 2
-
-9
-
-1.1.4
-1.1.5
-1.1.6
+1.1.4 Wärmeerzeuger Warmwasser;
+1.1.5 Energie-/Wärmequelle Warmwasser;
+1.1.6 Aktualisierungsdatum Warmwasser.
 1.2
 1.2.1
 1.2.2
+
+Energetische Ausstattung der Gebäude, enthaltend folgende Merkmale:
+Standort Heizung;
+Sonnenkollektor;
+
+9
+
+SGS 111.12 – Anhang 2, Stand 01.12.2022
+
 1.2.3
 1.2.4
 1.2.5
@@ -1049,12 +995,6 @@ SGS 111.12 – Anhang 2
 1.2.7
 1.2.8
 
-Wärmeerzeuger Warmwasser;
-Energie-/Wärmequelle Warmwasser;
-Aktualisierungsdatum Warmwasser.
-Energetische Ausstattung der Gebäude, enthaltend folgende Merkmale:
-Standort Heizung;
-Sonnenkollektor;
 Fläche Sonnenkollektor;
 Art des Sonnenkollektors;
 Nutzung Sonnenkollektor;
@@ -1084,21 +1024,13 @@ Pro Gebäude:
 1.1
 Gebäudekategorie, enthaltend folgende Merkmale:
 1.1.1 Gebäudekategorie;
-
-SGS 111.12 – Anhang 2
-
-10
-
-1.1.2
+1.1.2 Gebäudeklasse.
 1.2
 1.2.1
 1.2.2
 1.2.3
 1.2.4
 
-g.
-
-Gebäudeklasse.
 Schätzwert der Gebäude, enthaltend folgende
 Merkmale:
 Versicherungsneuwert;
@@ -1106,48 +1038,37 @@ Einfacher Brandlagerwert;
 Art der Schätzung;
 Datum der Schätzung.
 
+10
+
+SGS 111.12 – Anhang 2, Stand 01.12.2022
+
+g.
+
 die Einwohnergemeinden sind verpflichtet, Unstimmigkeiten
 an das kGWR zu melden.
 
-SGS 111.12 – Anhang 3
-
 1
 
-Anhang III: Öffentliche Datenabfrage (§ 9 Abs. 1)
+SGS 111.12 – Anhang 3, Stand 01.12.2022
+
+Anhang 3: Öffentliche Datenabfrage (§ 8 Abs. 1)
 Der öffentlichen Datenabfrage sind folgende Informationen zugänglich:
 1
 
 Informationen zu den Gebäuden:
 
-a.
-
-Eidgenössischer Gebäudeidentifikator (EGID), enthaltend
-folgendes Merkmal:
+a. Eidgenössischer Gebäudeidentifikator (EGID), enthaltend folgendes Merkmal:
 1. Eidgenössischer Gebäudeidentifikator (EGID).
-
-b.
-
-Gebäudenummer des Kantons oder der Einwohnergemeinde,
-enthaltend folgendes Merkmal:
+b. Gebäudenummer des Kantons oder der Einwohnergemeinde, enthaltend folgendes Merkmal:
 1. Amtliche Gebäudenummer.
-
-c.
-
-Einwohnergemeinde, enthaltend folgendes Merkmal:
+c. Einwohnergemeinde, enthaltend folgendes Merkmal:
 1. BFS-Gemeindenummer.
-
-d.
-
-Referenz zu den Grundstücken, enthaltend folgende Merkmale:
-1. Eidgenössischer Grundstückidentifikator (EGRID);
+d. Referenz zu den Grundstücken, enthaltend folgende Merkmale:
+1. Eidgenössischer Grundstücksidentifikator (EGRID);
 2. Grundstücknummer;
 3. Suffix der Grundstücksnummer;
 4. Typ des Grundstücks.
-
-e.
-
-Adressierungsangaben nach Artikel 26a und 26b GeoNV1,
-enthaltend folgende Merkmale:
+e. Adressierungsangaben nach Artikel 26a und 26b GeoNV 1, enthaltend folgende Merkmale:
 1. Eidgenössischer Gebäudeadressidentifikator (EGAID);
 2. Eidgenössischer Strassenidentifikator (ESID);
 3. Strassenbezeichnung;
@@ -1155,39 +1076,26 @@ enthaltend folgende Merkmale:
 5. E-Gebäudeeingangskoordinate;
 6. N-Gebäudeeingangskoordinate;
 7. Offizielle Adresse;
-
+8. Postleitzahl;
 1 SR 510.625
-
-SGS 111.12 – Anhang 3
 
 2
 
-8. Postleitzahl;
-9. Postleitzahl-Zusatzziffer.
-f.
+SGS 111.12 – Anhang 3, Stand 01.12.2022
 
-Gebäudekategorie, enthaltend folgende Merkmale:
+9. Postleitzahl-Zusatzziffer.
+f. Gebäudekategorie, enthaltend folgende Merkmale:
 1. Name des Gebäudes;
 2. Gebäudekategorie;
 3. Gebäudeklasse.
-
-g.
-
-Gebäudestatus, enthaltend folgendes Merkmal:
+g. Gebäudestatus, enthaltend folgendes Merkmal:
 1. Gebäudestatus (projektiert, erstellt, abgebrochen).
-
-h.
-
-Baudatum oder –periode und Abbruchdatum oder –periode
-des Gebäudes, enthaltend folgende Merkmale:
+h. Baudatum oder -periode und Abbruchdatum oder -periode des Gebäudes, enthaltend folgende Merkmale:
 1. Baujahr des Gebäudes;
 2. Baumonat des Gebäudes;
 3. Bauperiode;
 4. Abbruchjahr des Gebäudes.
-
-i.
-
-Gebäudedimensionen, enthaltend folgende Merkmale:
+i. Gebäudedimensionen, enthaltend folgende Merkmale:
 1. Gebäudefläche;
 2. Gebäudevolumen;
 3. Gebäudevolumen: Norm;
@@ -1196,46 +1104,72 @@ Gebäudedimensionen, enthaltend folgende Merkmale:
 6. E-Gebäudekoordinate;
 7. N-Gebäudekoordinate;
 8. Koordinatenherkunft.
+j. Gebäudetechnische Installationen (Heizsystem, Schutzraum):
+1. Wärmeerzeuger Heizung 1;
+2. Energie-/Wärmequelle Heizung 1;
+3. Informationsquelle Heizung 1;
+4. Aktualisierungsdatum Heizung 1;
+5. Wärmeerzeuger Heizung 2;
+6. Energie-/Wärmequelle Heizung 2;
+7. Informationsquelle Heizung 2;
 
-k.
+3
 
-Gebäudestruktur, enthaltend folgende Merkmale:
+SGS 111.12 – Anhang 3, Stand 01.12.2022
+
+8. Aktualisierungsdatum Heizung 2;
+9. Wärmeerzeuger Warmwasser 1;
+10. Energie-/Wärmequelle Warmwasser 1;
+11. Informationsquelle Warmwasser 1;
+12. Aktualisierungsdatum Warmwasser 1;
+13. Wärmeerzeuger Warmwasser 2;
+14. Energie-/Wärmequelle Warmwasser 2;
+15. Informationsquelle Warmwasser 2;
+16. Aktualisierungsdatum Warmwasser 2;
+17. Zivilschutzraum.
+k. Gebäudestruktur, enthaltend folgende Merkmale:
 1. Anzahl Geschosse;
 2. Anzahl separate Wohnräume;
 3. Anzahl Wohnungen.
-
 2
 
 Informationen zu den Wohnungen:
 
-a.
-
-eidgenössischer Wohnungsidentifikator (EWID), enthaltend
-
-3
-
-SGS 111.12 – Anhang 3
-
-folgendes Merkmal:
-1. Eidgenössischer Wohnungsodentifikator (EWID)
-b.
-
-Lokalisierung der Wohnung im Gebäude, enthaltend folgende
+a. Eidgenössischer Wohnungsidentifikator (EWID), enthaltend folgendes Merkmal:
+1. Eidgenössischer Wohnungsidentifikator (EWID).
+b. Referenz zum Gebäude, enthaltend folgendes Merkmal:
+1. Eidgenössischer Gebäudeidentifikator (EGID).
+c. Referenz zu den Grundstücken bei Wohnungen im Stockwerkeigentum, enthaltend folgende Merkmale:
+1. Eidgenössischer Grundstücksidentifikator (EGRID).
+d. Lokalisierung der Wohnung im Gebäude, enthaltend folgende
 Merkmale:
 1. Stockwerk;
 2. Lage auf dem Stockwerk.
+3. Administrative Wohnungsnummer (falls Punkt 2 nicht vorhanden).
 
-c.
+4
 
-Wohnungsstatus, enthaltend folgendes Merkmal:
+SGS 111.12 – Anhang 3, Stand 01.12.2022
+
+e. Baudatum oder -periode und Abbruchdatum oder -periode der
+Wohnung, enthaltend folgende Merkmale:
+1. Baujahr der Wohnung;
+2. Abbruchjahr der Wohnung.
+f. Wohnungsstatus, enthaltend folgendes Merkmal:
 1. Wohnungsstatus (projektiert, erstellt, abgebrochen).
-
-SGS 111.12 – Anhang 4
+g. Wohnungsdimensionen, enthaltend folgendes Merkmal:
+1. Wohnungsfläche.
+h. Wohnungsstruktur, enthaltend folgende Merkmale:
+1. Anzahl Zimmer;
+2. Kocheinrichtung;
+3. Mehrgeschossige Wohnung.
 
 1
 
-Anhang IV: Dauernde Datenabfrage
-Anhang IV a: Informationen und Merkmale (§ 11 Abs. 1 und 2)
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
+Anhang 4: Dauernde Datenabfrage
+Anhang 4a: Informationen und Merkmale (§ 10 Abs. 1 und 2)
 1
 
 Folgende Nutzerkategorien sind zu folgenden Merkmalsabfragen berechtigt:
@@ -1270,7 +1204,7 @@ x
 
 -
 
-Bauort (BFS- Gemeindenummer)
+Bauort (BFSGemeindenummer)
 
 x
 
@@ -1342,9 +1276,10 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
-
 2
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -1515,9 +1450,10 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
-
 3
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -1533,7 +1469,7 @@ V
 
 VI
 
-Photovoltaische Solaranlage
+Fotovoltaische Solaranlage
 
 x
 
@@ -1688,9 +1624,10 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
-
 4
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -1853,9 +1790,10 @@ x
 
 Gebäude
 
-SGS 111.12 – Anhang 4
-
 5
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -2042,9 +1980,10 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
-
 6
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -2229,9 +2168,10 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
-
 7
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -2432,9 +2372,10 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
-
 8
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -2449,34 +2390,6 @@ IV
 V
 
 VI
-
-Datenquelle Heizung
-
-x
-
-x
-
-x
-
-x
-
--
-
--
-
-Datenquelle Warmwasserversorgung
-
-x
-
-x
-
-x
-
-x
-
--
-
--
 
 Flag Zentrale Wärmeverbund
 
@@ -2633,9 +2546,10 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
-
 9
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -2651,7 +2565,7 @@ V
 
 VI
 
-Photovoltaik
+Fotovoltaik
 
 x
 
@@ -2665,7 +2579,7 @@ x
 
 -
 
-Datenquelle Photovoltaik
+Datenquelle Fotovoltaik
 
 x
 
@@ -2679,7 +2593,7 @@ x
 
 -
 
-Erhebungsjahr Photovoltaik
+Erhebungsjahr Fotovoltaik
 
 x
 
@@ -2693,7 +2607,7 @@ x
 
 -
 
-Leistung Photovoltaik
+Leistung Fotovoltaik
 
 x
 
@@ -2764,37 +2678,10 @@ Datum der Schätzung
 
 x
 
-Gebäudegrundriss
-
-x
-
-x
-
-x
-
-x
-
--
-
--
-
-Anzahl Wohnungen
-
-x
-
-x
-
-x
-
-x
-
--
-
--
-
-SGS 111.12 – Anhang 4
-
 10
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Nutzerkategorie
 Merkmal
 
@@ -2812,6 +2699,21 @@ VI
 
 Eidg. Wohnungsidentifikator
 (EWID)
+
+x
+
+x
+
+-
+
+-
+
+-
+
+-
+
+Eidg. Gebäudeidentifikator
+(EGID)
 
 x
 
@@ -2910,7 +2812,8 @@ x
 
 -
 
-Administrative Wohnungsnummer
+Administrative
+Wohnungsnummer
 
 x
 
@@ -2952,6 +2855,12 @@ x
 
 -
 
+Wohnung
+
+11
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Wohnungsstatus
 
 x
@@ -2980,11 +2889,10 @@ x
 
 -
 
-Wohnung
+12
 
-SGS 111.12 – Anhang 4
+SGS 111.12 – Anhang 4, Stand 01.12.2022
 
-11
 Nutzerkategorie
 Merkmal
 
@@ -3042,10 +2950,11 @@ x
 
 -
 
-SGS 111.12 – Anhang 4
+13
 
-12
 2
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
 
 Folgende Nutzerkategorien sind zu folgenden Ereignismeldungen berechtigt:
 Nutzerkategorie
@@ -3207,10 +3116,11 @@ Bauprojekt
 
 Gebäude
 
-SGS 111.12 – Anhang 4
+14
 
-13
+SGS 111.12 – Anhang 4, Stand 01.12.2022
 Nutzerkategorie
+
 Ereignis
 
 I
@@ -3224,6 +3134,35 @@ IV
 V
 
 VI
+
+Nichtrealisierung des Gebäudes
+
+x
+
+x
+
+x
+
+x
+
+-
+
+-
+
+Annullierung des Gebäudes
+(Fehlerfassung)
+
+x
+
+x
+
+x
+
+x
+
+-
+
+-
 
 Adressvergabe
 
@@ -3268,7 +3207,8 @@ gemäss Police
 
 x
 
-Veränderung einfacher Brandlagerwert
+Veränderung einfacher
+Brandlagerwert
 
 -
 
@@ -3353,33 +3293,36 @@ x
 
 -
 
-Annullation der Wohnung
-(Fehlerfassung)
-
-x
-
-x
-
--
-
--
-
--
-
--
-
 Wohnung
 
+15
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
+Annullation der Wohnung
+(Fehlerfassung)
 x = Berechtigung
+
+x
 
 - = Keine Berechtigung
 
-SGS 111.12 – Anhang 4
+x
 
-14
+-
 
-Anhang IV b: Stellen (§§ 10 Abs. 1 und 11 Abs. 3)
-Folgende Stellen gemäss § 10 Abs. 1 sind zu folgenden dauernden Datenabfragen berechtigt:
+-
+
+-
+
+-
+
+16
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
+Anhang 4b: Stellen (§§ 9 Abs. 1 und 10 Abs. 3)
+Folgende Stellen gemäss § 9 Abs. 1 sind zu folgenden dauernden Datenabfragen berechtigt:
 Amt/Dienststelle
 
 Nutzerkategorie
@@ -3398,7 +3341,7 @@ Nein
 
 alle Gemeinden
 
-Statistisches Amt
+Amt für Daten und Statistik
 
 I, V, VI
 
@@ -3429,9 +3372,10 @@ Finanz- und Kirchendirektion
 
 Volkswirtschafts- und Gesundheitsdirektion
 
-SGS 111.12 – Anhang 4
+17
 
-15
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Amt/Dienststelle
 
 Nutzerkategorie
@@ -3455,7 +3399,7 @@ Amt für Raumplanung
 
 I
 
-Nein
+Ja
 
 alle Gemeinden
 
@@ -3483,11 +3427,16 @@ Ja
 
 alle Gemeinden
 
+Amt für Militär und
+Bevölkerungsschutz
+
 I
 
-Nein
+Ja
 
 alle Gemeinden
+
+Zivilrechtsverwaltung
 
 IV
 
@@ -3498,13 +3447,11 @@ alle Gemeinden
 Bau- und Umweltschutzdirektion
 
 Sicherheitsdirektion
-Amt für Militär und
-Bevölkerungsschutz
-Zivilrechtsverwaltung
 
-SGS 111.12 – Anhang 4
+18
 
-16
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
 Amt/Dienststelle
 
 Nutzerkategorie
@@ -3555,9 +3502,25 @@ Gemeinde
 Einwohnergemeinden
 
 Dritte, welchen die Erfüllung einer öffentlichen Aufgabe übertragen ist
-Geometer, welche für die Nachführung der amtlichen Vermessung
-gemäss § 172 EG ZGB (SGS 21)
-sowie § 27 Abs. 2 KVAV (SGS
-211.53) zuständig sind.
+Geometer, welche für die
+Nachführung der amtlichen
+Vermessung gemäss § 172 EG
+ZGB (SGS 211) sowie § 27 Abs. 2
+KVAV (SGS 211.53) zuständig
+sind.
 
 III
+
+19
+Netzbetreiber, welchen gemäss
+§ 25 Abs. 1 des kantonalen
+Energiegesetzes (SGS 490) ein
+Netzgebiet im Kanton BaselLandschaft zugewiesen wurde.
+
+SGS 111.12 – Anhang 4, Stand 01.12.2022
+
+I
+
+Ja
+
+Netzgebiet
