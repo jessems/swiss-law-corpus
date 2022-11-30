@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "464.12"
 title: "Verordnung über die Sportschiessanlagen"
 lang: "fr"
-version: "2022-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.12/versions/7265/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.12/versions/8572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33862"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur les installations de tir sportif
 
-du 22.02.2022 (version entrée en vigueur le 01.03.2022)
+du 22.02.2022 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,7 +39,7 @@ Arrête:
 
 ###### Art. 2 Organe compétent
 
-<sup>1</sup> Le service compétent en matière de sécurité des installations de tir sportif est le Service de la protection de la population et des affaires militaires (SPPAM).
+<sup>1</sup> Le service compétent en matière de sécurité des installations de tir sportif est le Service de la sécurité civile et militaire (SSCM).
 
 ###### Art. 3 Expert ou experte cantonal-e des installations de tir sportif
 
@@ -54,7 +54,7 @@ Arrête:
 
 ###### Art. 4 Registre des installations de tir sportif
 
-<sup>1</sup> Le SPPAM tient un registre des installations de tir sportif sises dans le canton de Fribourg. Ce registre contient les informations suivantes:
+<sup>1</sup> Le SSCM tient un registre des installations de tir sportif sises dans le canton de Fribourg. Ce registre contient les informations suivantes:
 
 - a) le type de l'installation;
 - b) les disciplines admises;
@@ -70,7 +70,7 @@ Arrête:
 
 ###### Art. 6 Procédure d'autorisation de l'exploitation – Procès-verbal de réception
 
-<sup>1</sup> L'expert ou l'experte cantonal-e établit un procès-verbal de réception à l'intention du SPPAM.
+<sup>1</sup> L'expert ou l'experte cantonal-e établit un procès-verbal de réception à l'intention du SSCM.
 
 <sup>2</sup> Ce procès-verbal est transmis aux instances et aux responsables suivants:
 
@@ -82,7 +82,7 @@ Arrête:
 
 ###### Art. 7 Autorisation d'exploiter
 
-<sup>1</sup> Le SPPAM délivre l'autorisation d'exploiter l'installation de tir sportif si:
+<sup>1</sup> Le SSCM délivre l'autorisation d'exploiter l'installation de tir sportif si:
 
 - a) le procès-verbal de réception atteste la conformité de l'installation avec les exigences techniques et de sécurité émises par les organisations faîtières régissant la pratique du tir sportif;
 - b) l'exploitant ou l'exploitante présente une attestation d'assurance valable.
@@ -101,14 +101,14 @@ Arrête:
 
 ###### Art. 9 Retrait de l'autorisation d'exploiter et fermeture
 
-<sup>1</sup> Pour des motifs de sécurité, le SPPAM peut d'office:
+<sup>1</sup> Pour des motifs de sécurité, le SSCM peut d'office:
 
 - a) retirer l'autorisation d'exploitation d'une installation de tir sportif;
 - b) ordonner la fermeture complète ou partielle d'une installation de tir sportif.
 
 <sup>2</sup> Le retrait de l'autorisation d'exploitation et la fermeture d'une installation de tir sportif peuvent également être prononcés à la demande de l'exploitant ou de l'exploitante, ou du ou de la propriétaire de l'installation.
 
-<sup>3</sup> L'expert ou l'experte cantonal-e peut, pour des raisons de sécurité, ordonner la fermeture provisoire d'une installation de tir jusqu'à la décision du SPPAM.
+<sup>3</sup> L'expert ou l'experte cantonal-e peut, pour des raisons de sécurité, ordonner la fermeture provisoire d'une installation de tir jusqu'à la décision du SSCM.
 
 ###### Art. 10 Obligation des exploitants et exploitantes
 
@@ -134,11 +134,11 @@ Arrête:
 
 ###### Art. 13 Indemnités
 
-<sup>1</sup> Les indemnités de l'expert ou l'experte cantonal-e sont calculées conformément à l'ordonnance du DDPS sur les officiers fédéraux de tir et les commissions cantonales de tir.
+<sup>1</sup> Les indemnités de l'expert ou l'experte cantonal-e sont calculées conformément à l'ordonnance du DDPS sur les officiers fédéraux de tir et les commissions cantonales de tir[^1].
 
 ###### Art. 14 Voies de droit
 
-<sup>1</sup> Les décisions prises en application de la présente ordonnance peuvent faire l'objet d'un recours conformément au code de procédure et de juridiction administrative.
+<sup>1</sup> Les décisions prises en application de la présente ordonnance peuvent faire l'objet d'un recours conformément au code de procédure et de juridiction administrative[^2].
 
 2022_021
 
@@ -147,9 +147,24 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 22.02.2022 | Acte | acte de base | 01.03.2022 | 2022_021 |
+| 08.11.2022 | Art. 2 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 4 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 6 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 7 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 9 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 9 al. 3 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 22.02.2022 | 01.03.2022 | 2022_021 |
+| Art. 2 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 4 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 6 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 7 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 9 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 9 al. 3 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+
+[^1]: RS 512.313
+[^2]: RSF 150.1
