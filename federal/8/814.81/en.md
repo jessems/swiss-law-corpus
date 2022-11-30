@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2022-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20221006/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20221006-en-xml-3.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20221201/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20221201-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Status as of 6 October 2022)
+of 18 May 2005 (Status as of 1 December 2022)
 
 The Swiss Federal Council,
 
@@ -611,7 +611,7 @@ The FOEN shall decide on complete applications within two months of receiving th
 
 ## 7 Transitional provision
 
-Preparations and articles which were manufactured with substances that deplete the ozone layer and are listed in an Annex to the Montreal Protocol (No. 3.2.1 let. b) may continue to be imported for one year after the relevant Annex to the Montreal Protocol comes into force.
+Preparations and articles which were manufactured with substances that deplete the ozone layer and are listed in an Annex to the Montreal Protocol (No 3.2.1 let. b) may continue to be imported for one year after the relevant Annex to the Montreal Protocol comes into force.
 
 Annex 1.5
 
@@ -3774,7 +3774,7 @@ Owners of appliances containing more than 8kg of ozone-depleting extinguishing a
 - c. the quantity of extinguishing agents supplied for appliances and systems;
 - d. the quantity of extinguishing agents received from owners of decommissioned appliances and systems;
 - e. the quantity of extinguishing agents no longer needed which were submitted for treatment;
-- f. the quantity of extinguishing agents re-imported after being recycled abroad (No. 2.2 let. c).
+- f. the quantity of extinguishing agents re-imported after being recycled abroad (No 2.2 let. c).
 
 <sup>2</sup> The information must be classified by:
 
@@ -4732,7 +4732,7 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^185]: See footnote to No 5.3 para. 1.
 [^186]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Directive (EU) 2017/2102 of the European Parliament and of the Council, OJ L 305 of 21.11.2017, p. 8.
 [^187]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174 of 1.7.2011, p. 88; last amended by Delegated Directive (EU) (EU) 2015/863, OJ L 137 of 4.6.2015, p. 10.
-[^188]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Commission Delegated Directive (EU) 2021/884, OJ L 194 of 2.6.2021, p. 37.
+[^188]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Commission Delegated Directive (EU) 2022/1632, OJ L 245 of 22.9.2022, p. 48.
 [^189]: Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008 on a common framework for the marketing of products, and repealing Council Decision 93/465/EEC, OJ L 218, 13.8.2008, p. 82.
 [^190]: See footnote to No 1 para. 1.
 [^191]: See footnote to No 1 para. 1.
