@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordinanza del 4 dicembre 2000 sulla medicina della procreazione (OMP)"
 short: "OMP"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2000-555-20220701-it-xml-2.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2000-555-20221201-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla medicina della procreazione
 
 (OMP)
 
-del 4 dicembre 2000 (Stato 1° luglio 2022)
+del 4 dicembre 2000 (Stato 1° dicembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -43,8 +43,13 @@ Necessita dell’autorizzazione di cui all’articolo 8 capoverso 1 della legge 
 
 Chi applica metodi di procreazione necessita:
 
-- a. del titolo federale di perfezionamento in ginecologia e ostetricia con una formazione approfondita in endocrinologia ginecologica e medicina della riproduzione oppure deve disporre di un titolo estero di perfezionamento equivalente e riconosciuto; e
-- b. dell’autorizzazione cantonale all’esercizio della professione sotto la propria responsabilità professionale.
+- a. di un titolo federale di perfezionamento in ginecologia e ostetricia o di un titolo estero di perfezionamento corrispondente e riconosciuto;
+- b. delle qualifiche richieste per applicare i metodi di procreazione secondo lo stato della scienza e della pratica; e
+- c. dell’autorizzazione cantonale all’esercizio della professione sotto la propria responsabilità professionale.[^4]
+
+<sup>1bis</sup> Si può presumere il possesso delle qualifiche di cui al capoverso 1 lettera b se i requisiti di cui all’allegato 3 sono soddisfatti.[^5]
+
+<sup>1ter</sup> Il Dipartimento federale dell’interno può aggiornare l’allegato 3 qualora lo richiedano modifiche dei requisiti professionali per l’applicazione dei metodi di procreazione.[^6]
 
 <sup>2</sup>
 
@@ -53,14 +58,14 @@ Chi limita l’attività all’inseminazione mediante sperma di un donatore nece
 - a del titolo federale di perfezionamento in ginecologia e ostetricia o di un titolo estero di perfezionamento equivalente e riconosciuto; e
 - b. dell’autorizzazione cantonale all’esercizio della professione sotto la propria responsabilità professionale.
 
-###### Art. 3[^4] Qualifiche richieste per la conservazione e la mediazione di gameti
+###### Art. 3[^7] Qualifiche richieste per la conservazione e la mediazione di gameti
 
 Chi prende in consegna gameti, oociti impregnati o embrioni *in vitro* allo scopo di conservarli o procura spermatozoi donati, senza applicare egli stesso metodi di procreazione, necessita:
 
 - a. di un titolo federale di perfezionamento in medicina o di un titolo estero di perfezionamento riconosciuto; e
 - b. dell’autorizzazione cantonale all’esercizio della professione sotto la propria responsabilità professionale.
 
-###### Art. 4[^5] Laboratorio di medicina della procreazione
+###### Art. 4[^8] Laboratorio di medicina della procreazione
 
 <sup>1</sup>
 
@@ -68,7 +73,7 @@ Chi applica metodi di procreazione necessita di un laboratorio di medicina della
 
 - a.
   il laboratorio è posto sotto la direzione di una persona che:
-  - 1. ha concluso una formazione universitaria secondo la legge del 23 giugno 2006[^6] sulle professioni mediche o ha conseguito un master nel campo della biologia o della chimica presso una scuola universitaria accreditata conformemente alla legge federale del 30 settembre 2011[^7] sulla promozione e sul coordinamento del settore universitario svizzero o presso una scuola universitaria estera riconosciuta o accreditata dallo Stato,
+  - 1. ha concluso una formazione universitaria secondo la legge del 23 giugno 2006[^9] sulle professioni mediche o ha conseguito un master nel campo della biologia o della chimica presso una scuola universitaria accreditata conformemente alla legge federale del 30 settembre 2011[^10] sulla promozione e sul coordinamento del settore universitario svizzero o presso una scuola universitaria estera riconosciuta o accreditata dallo Stato,
   - 2. ha conseguito un titolo di perfezionamento professionale ritenuto adeguato dall’autorità di vigilanza, e
   - 3. si tiene costantemente aggiornata sullo stato della scienza e della tecnica mediante un’adeguata formazione continua;
 - b. esso impiega personale dotato delle competenze e qualifiche professionali necessarie;
@@ -94,7 +99,7 @@ Chi intende cedere lo sperma donato, deve indicare:
 
 <sup>3</sup> Qualsiasi modifica va annunciata all’autorità di vigilanza.
 
-###### Art. 6[^8] Consulenza e cure
+###### Art. 6[^11] Consulenza e cure
 
 <sup>1</sup> Alla domanda d’autorizzazione per l’applicazione di metodi di procreazione va accluso il piano di consulenza e di cure socio-psicologiche di cui all’articolo 9 capoverso 2 lettera c della legge.
 
@@ -120,19 +125,19 @@ Chi intende cedere lo sperma donato, deve indicare:
 
 <sup>2</sup> L’autorizzazione può essere limitata nel tempo nonché vincolata a oneri e condizioni.
 
-<sup>3</sup> ...[^9]
+<sup>3</sup> ...[^12]
 
-###### Art. 10[^10] Vigilanza
+###### Art. 10[^13] Vigilanza
 
 <sup>1</sup> Entro un anno dal rilascio dell’autorizzazione, l’autorità di vigilanza fa effettuare un’ispezione da un perito. In seguito, l’ispezione ha luogo ogni qualvolta ve ne sia la necessità, ma almeno una volta ogni tre anni.
 
 <sup>2</sup> L’autorità di vigilanza può far capo a un perito indipendente.
 
-<sup>3</sup> Se il laboratorio è accreditato ai sensi dell’ordinanza del 17 giugno 1996[^11] sull’accreditamento e sulla designazione, l’autorità di vigilanza può rinunciare, totalmente o in parte, alla verifica del sistema di gestione della qualità.
+<sup>3</sup> Se il laboratorio è accreditato ai sensi dell’ordinanza del 17 giugno 1996[^14] sull’accreditamento e sulla designazione, l’autorità di vigilanza può rinunciare, totalmente o in parte, alla verifica del sistema di gestione della qualità.
 
 <sup>4</sup> Il Servizio di accreditamento svizzero notifica all’autorità di vigilanza, entro un termine ragionevole, gli accreditamenti rilasciati o rinnovati nonché eventuali sospensioni o ritiri.
 
-###### Art. 11 e 12[^12]
+###### Art. 11 e 12[^15]
 
 ###### Art. 13 Estinzione
 
@@ -146,7 +151,7 @@ L’autorizzazione si estingue quando il titolare cessa di esercitare la profess
 
 <sup>3</sup> Al fine di garantire l’uniformità della registrazione dei dati, l’Ufficio federale di statistica mette a disposizione delle autorità di vigilanza un modulo. Quest’ultimo può essere utilizzato anche per il rapporto annuo secondo il capoverso 1.
 
-###### Art. 14a[^13] Valutazione
+###### Art. 14a[^16] Valutazione
 
 Su richiesta, l’autorità di vigilanza trasmette all’Ufficio federale della sanità pubblica i dati necessari alla valutazione di cui all’articolo 14*a* capoverso 2 lettera c della legge, nonché i dati di contatto dei titolari di un’autorizzazione di cui all’articolo 8 capoverso 1 della legge.
 
@@ -154,13 +159,13 @@ Su richiesta, l’autorità di vigilanza trasmette all’Ufficio federale della 
 
 ## Sezione 1: Registro dei donatori di sperma
 
-###### Art. 15[^14] Autorità competente
+###### Art. 15[^17] Autorità competente
 
 <sup>1</sup> L’Ufficio federale dello stato civile (Ufficio) tiene un registro (registro dei donatori di sperma) nel quale conserva i dati di cui all’articolo 24 della legge.
 
 <sup>2</sup> In un regolamento per il trattamento, l’Ufficio disciplina l’istituzione e la tenuta del registro dei donatori di sperma, definendo in particolare la struttura, le procedure e le persone autorizzate ad accedere al registro.
 
-###### Art. 15a[^15] Tenuta elettronica
+###### Art. 15a[^18] Tenuta elettronica
 
 <sup>1</sup> Il registro dei donatori di sperma è tenuto sotto forma elettronica.
 
@@ -174,7 +179,7 @@ Il sistema elettronico per la tenuta del registro e per la conservazione dei dat
 - b. la salvaguardia dei dati è conforme alle norme riconosciute e allo stato attuale della tecnica;
 - c. la programmazione e il formato dei dati sono documentati.
 
-###### Art. 15b[^16] Struttura del registro dei donatori di sperma
+###### Art. 15b[^19] Struttura del registro dei donatori di sperma
 
 <sup>1</sup> Il registro contiene un elenco dei donatori di sperma.
 
@@ -186,7 +191,7 @@ A ogni dossier di dono di sperma sono allegate le informazioni seguenti:
 - b. i risultati degli esami medici (art. 16 cpv. 1);
 - c. se del caso, gli altri dati da conservare su richiesta del donatore di sperma (art. 17).
 
-###### Art. 16[^17] Trasmissione di dati all’Ufficio
+###### Art. 16[^20] Trasmissione di dati all’Ufficio
 
 <sup>1</sup> La trasmissione da parte del medico all’Ufficio dei dati concernenti i donatori secondo gli articoli 24 e 25 della legge avviene contemporaneamente alla comunicazione cartacea (art. 16*a*) o elettronica (art. 16*b*) mediante modulo per l’iscrizione allestito dall’Ufficio.
 
@@ -203,13 +208,13 @@ Il modulo per l’iscrizione contiene i dati seguenti:
   - 3. risultati degli esami medici,
   - 4. informazioni relative all’aspetto fisico: corporatura, altezza, colore dei capelli, colore degli occhi, colore della pelle, segni particolari;
 - b.
-  in merito alla donna che riceve gli spermatozoi donati e al marito o alla moglie:[^18]
+  in merito alla donna che riceve gli spermatozoi donati e al marito o alla moglie:[^21]
   - 1. cognome e nome, data e luogo di nascita, domicilio, luogo d’origine o nazionalità,
   - 2. data dell’inseminazione o del trasferimento embrionale;
 - c. in merito al figlio, se il medico curante è informato della nascita: cognome e nome, data e luogo di nascita, sesso, domicilio; se non è informato della nascita: la data presunta;
 - d. in merito al medico che ha conservato o ha procurato lo sperma, se non si tratta del medico curante: nome e indirizzo.
 
-###### Art. 16a[^19] Trasmissione per via cartacea
+###### Art. 16a[^22] Trasmissione per via cartacea
 
 <sup>1</sup> Se compilato a mano, il modulo cartaceo deve essere redatto in modo leggibile, in stampatello e firmato.
 
@@ -217,13 +222,13 @@ Il modulo per l’iscrizione contiene i dati seguenti:
 
 <sup>3</sup> I dati di cui all’articolo 24 della legge e all’articolo 17 della presente ordinanza vanno trasmessi all’Ufficio mediante lettera raccomandata o per il tramite di un corriere privato.
 
-###### Art. 16b[^20] Trasmissione per via elettronica
+###### Art. 16b[^23] Trasmissione per via elettronica
 
-<sup>1</sup> L’Ufficio può chiedere ai medici che intendono trasmettere i dati per via elettronica di registrarsi su una piattaforma riconosciuta per la trasmissione sicura ai sensi dell’articolo 2 dell’ordinanza del 18 giugno 2010[^21] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
+<sup>1</sup> L’Ufficio può chiedere ai medici che intendono trasmettere i dati per via elettronica di registrarsi su una piattaforma riconosciuta per la trasmissione sicura ai sensi dell’articolo 2 dell’ordinanza del 18 giugno 2010[^24] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
 
 <sup>2</sup> I medici utilizzano il modulo messo a disposizione dall’Ufficio sul suo sito Internet, sulla piattaforma per la trasmissione sicura oppure per invio postale.
 
-<sup>3</sup> Il modulo deve essere munito di una firma elettronica qualificata ai sensi dell’articolo 2 lettera e della legge del 18 marzo 2016[^22] sulla firma elettronica.[^23]
+<sup>3</sup> Il modulo deve essere munito di una firma elettronica qualificata ai sensi dell’articolo 2 lettera e della legge del 18 marzo 2016[^25] sulla firma elettronica.[^26]
 
 <sup>4</sup> La firma elettronica qualificata non è richiesta se l’identificazione del mittente e l’integrità della trasmissione sono adeguatamente garantite per altri mezzi.
 
@@ -245,21 +250,21 @@ Oltre ai dati di cui all’articolo 24 della legge, su richiesta del donatore si
 
 Su richiesta della coppia interessata, si aggiornano i dati figuranti nel registro dei donatori di sperma. La coppia fornisce le indicazioni relative.
 
-###### Art. 19[^24] Sicurezza nella conservazione dei dati
+###### Art. 19[^27] Sicurezza nella conservazione dei dati
 
 <sup>1</sup> L’Ufficio provvede affinché le iscrizioni nel registro dei donatori di sperma e i dati di cui all’articolo 15*b* capoverso 2 siano conservati in modo sicuro secondo i principi del diritto sulla protezione dei dati.
 
 <sup>2</sup> Provvede in particolare a proteggere i dati dal fuoco, dall’acqua, dal furto e dal trattamento abusivo.
 
-###### Art. 19a[^25] Supporti elettronici
+###### Art. 19a[^28] Supporti elettronici
 
 <sup>1</sup> I dossier cartacei trasmessi sono digitalizzati e conservati sotto forma elettronica. Dopo la digitalizzazione, il supporto cartaceo è distrutto.
 
-<sup>2</sup> L’Ufficio può affidare questo compito a un’impresa esterna che, nel quadro di un accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità e la sicurezza. Si applica per analogia l’articolo 10*a* della legge federale del 19 giugno 1992[^26] sulla protezione dei dati.
+<sup>2</sup> L’Ufficio può affidare questo compito a un’impresa esterna che, nel quadro di un accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità e la sicurezza. Si applica per analogia l’articolo 10*a* della legge federale del 19 giugno 1992[^29] sulla protezione dei dati.
 
 <sup>3</sup> Su richiesta, l’Ufficio conferma che i documenti digitalizzati corrispondono agli originali cartacei.
 
-###### Art. 20[^27] Archiviazione e distruzione dei dati
+###### Art. 20[^30] Archiviazione e distruzione dei dati
 
 <sup>1</sup> Scaduto il termine di conservazione di 80 anni (art. 26 della legge), i dati del registro dei donatori di sperma e i dati di cui all’articolo 15*b* capoverso 2 sono offerti all’Archivio federale per l’archiviazione.
 
@@ -271,9 +276,9 @@ Su richiesta della coppia interessata, si aggiornano i dati figuranti nel regist
 
 <sup>1</sup> Il figlio che vuole ottenere informazioni in merito al donatore di sperma deve inoltrare per scritto all’Ufficio la domanda d’informazioni di cui all’articolo 27 capoverso 1 o 2 della legge, dietro indicazione delle generalità della madre.
 
-<sup>2</sup> Deve provare la sua identità, mediante una copia del passaporto, della carta d’identità o di un documento d’identità equivalente, e l’adempimento delle condizioni di cui all’articolo 27 capoverso 1 o 2 della legge.[^28]
+<sup>2</sup> Deve provare la sua identità, mediante una copia del passaporto, della carta d’identità o di un documento d’identità equivalente, e l’adempimento delle condizioni di cui all’articolo 27 capoverso 1 o 2 della legge.[^31]
 
-<sup>3</sup> Se il figlio non è manifestamente in grado di condurre da sé la sua causa, l’Ufficio può chiedergli di designare un rappresentante.[^29]
+<sup>3</sup> Se il figlio non è manifestamente in grado di condurre da sé la sua causa, l’Ufficio può chiedergli di designare un rappresentante.[^32]
 
 ###### Art. 22 Informazione del donatore di sperma
 
@@ -283,7 +288,7 @@ Su richiesta della coppia interessata, si aggiornano i dati figuranti nel regist
 
 <sup>3</sup> L’Ufficio informa il donatore di sperma in merito al fatto che le sue generalità sono comunicate al figlio. Esso gli impartisce un termine adeguato per dichiarare se è disposto a incontrare il figlio.
 
-###### Art. 23[^30] Informazione del figlio
+###### Art. 23[^33] Informazione del figlio
 
 <sup>1</sup>
 
@@ -302,7 +307,7 @@ Se sono adempiute le condizioni di cui all’articolo 27 capoverso 1 o 2 della l
 
 <sup>6</sup> L’Ufficio informa il figlio in merito a offerte di consulenza.
 
-###### Art. 24[^31]
+###### Art. 24[^34]
 
 ###### Art. 25 Protezione dei dati
 
@@ -312,15 +317,15 @@ Se sono adempiute le condizioni di cui all’articolo 27 capoverso 1 o 2 della l
 
 ###### Art. 26 Emolumenti
 
-Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti dall’ordinanza del 27 ottobre 1999[^32] sugli emolumenti in materia di stato civile.
+Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti dall’ordinanza del 27 ottobre 1999[^35] sugli emolumenti in materia di stato civile.
 
 # Capitolo 3: Disposizioni finali
 
 ###### Art. 27 Modifica del diritto vigente
 
-…[^33]
+…[^36]
 
-###### Art. 28[^34] Disposizioni transitorie della modifica del 21 giugno 2017
+###### Art. 28[^37] Disposizioni transitorie della modifica del 21 giugno 2017
 
 <sup>1</sup> I titolari di un’autorizzazione di cui all’articolo 8 capoverso 1 lettera a della legge, i quali al momento dell’entrata in vigore della modifica del 21 giugno 2017 applicavano già metodi di procreazione e intendono continuare a esercitare tale attività, devono presentare all’autorità di vigilanza, entro tre anni, una richiesta in tal senso in cui dimostrano che i requisiti di cui all’articolo 4 capoverso 1 sono soddisfatti. Possono continuare a esercitare la loro attività fino a quando la decisione dell’autorità competente non sarà cresciuta in giudicato.
 
@@ -338,40 +343,55 @@ Allegato 2
 
 # Sistema di gestione della qualità
 
-Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei laboratori di prova e di taratura) o ISO 15189:2012 (Laboratori medici – Requisiti riguardanti la qualità e la competenza)[^35]
+Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei laboratori di prova e di taratura) o ISO 15189:2012 (Laboratori medici – Requisiti riguardanti la qualità e la competenza)[^38]
+
+Allegato 3
+
+(art. 2 cpv. 1<sup>bis</sup> e 1<sup>ter</sup>)
+
+# Qualifiche richieste per applicare metodi di procreazione secondo lo stato della scienza e della pratica
+
+Sono in possesso delle qualifiche richieste per applicare metodi di procreazione secondo lo stato della scienza e della pratica le persone con:
+
+- a. la formazione approfondita in medicina della riproduzione ed endocrinologia ginecologica secondo il programma di perfezionamento professionale dell’Istituto svizzero per la formazione medica del 23 giugno 2022[^39] o secondo una versione anteriore di questo programma; oppure
+- b. un perfezionamento professionale estero equivalente.
 
 [^1]: RS 810.11
 [^2]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
 [^3]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^4]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^5]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^6]: RS 811.11
-[^7]: RS 414.20
+[^4]: Nuovo testo giusta l’all. 6 n. II 2 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^5]: Introdotto dall’all. 6 n. II 2 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^6]: Introdotto dall’all. 6 n. II 2 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^7]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
 [^8]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^9]: Abrogato dal n. I dell’O del 21 giu. 2017, con effetto dal 1° set. 2017 (RU 2017 3651).
-[^10]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^11]: RS 946.512
-[^12]: Abrogati dal n. I dell’O del 21 giu. 2017, con effetto dal 1° set. 2017 (RU 2017 3651).
-[^13]: Introdotto dal n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^14]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^15]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^16]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^9]: RS 811.11
+[^10]: RS 414.20
+[^11]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
+[^12]: Abrogato dal n. I dell’O del 21 giu. 2017, con effetto dal 1° set. 2017 (RU 2017 3651).
+[^13]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
+[^14]: RS 946.512
+[^15]: Abrogati dal n. I dell’O del 21 giu. 2017, con effetto dal 1° set. 2017 (RU 2017 3651).
+[^16]: Introdotto dal n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
 [^17]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^18]: Nuovo testo giusta il n. II dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^18]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 [^19]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^20]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^21]: RS 272.1
-[^22]: RS 943.03
-[^23]: Nuovo testo giusta il n. II 8 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^24]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^25]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^26]: RS 235.1
+[^20]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^21]: Nuovo testo giusta il n. II dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^22]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^23]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^24]: RS 272.1
+[^25]: RS 943.03
+[^26]: Nuovo testo giusta il n. II 8 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^27]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^28]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
-[^29]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
-[^30]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
-[^31]: Abrogato dal n. I dell’O del 14 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4681).
-[^32]: RS 172.042.110
-[^33]: Le mod. possono essere consultate alla RU 2000 3068.
-[^34]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^35]: Le norme ISO sono consultabili gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3003 Berna, o possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^28]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^29]: RS 235.1
+[^30]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^31]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
+[^32]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
+[^33]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
+[^34]: Abrogato dal n. I dell’O del 14 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4681).
+[^35]: RS 172.042.110
+[^36]: Le mod. possono essere consultate alla RU 2000 3068.
+[^37]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
+[^38]: Le norme ISO sono consultabili gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3003 Berna, o possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^39]: Consultabile in lingua tedesca all’indirizzo www.siwf.ch > Facharzttitel und Schwerpunkte > Gynäkologie und Geburtshilfe > Anhänge zum Weiterbildungsprogramm > Anhang 4 / Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie o in lingua francese all’indirizzo www.siwf.ch > Titres de spécialiste et formations approfondies > Gynécologie et obstétrique > Annexes aux programmes de formation postgraduée > Annexe 4 / Formation approfondie en médecine de la reproduction et endocrinologie gynécologique.
