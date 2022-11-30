@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/732"
 title: "Ordinanza del 15 novembre 2017 sugli emolumenti dell'Ufficio federale dello sport (OEm UFSPO)"
 short: "OEm UFSPO"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2017-732-20211001-it-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2017-732-20221201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,23 +16,23 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dello sport
 
 (OEm UFSPO)
 
-del 15 novembre 2017 (Stato 1° ottobre 2021)
+del 15 novembre 2017 (Stato 1° dicembre 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 30 capoverso 1 della legge del 17 giugno 2011[^1] sulla promozione dello sport (LPSpo);<br>visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,
+visto l’articolo 46*a* della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione,[^2]
 
 ordina:
 
 ###### Art. 1 Oggetto
 
-<sup>1</sup> La presente ordinanza disciplina gli emolumenti per le prestazioni ufficiali dell’Ufficio federale dello sport (UFSPO). Essa non si applica alle prestazioni commerciali ai sensi dell’articolo 29 LPSpo.
+<sup>1</sup> La presente ordinanza disciplina gli emolumenti per le prestazioni ufficiali dell’Ufficio federale dello sport (UFSPO). Essa non si applica alle prestazioni commerciali ai sensi dell’articolo 29 della legge del 17 giugno 2011[^3] sulla promozione dello sport (LPSpo).
 
 <sup>2</sup> Per prestazioni ufficiali si intendono le prestazioni che l’UFSPO deve effettuare nel quadro del mandato legale per la promozione dello sport e dell’attività fisica.
 
 ###### Art. 2 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^3] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^4] sugli emolumenti.
 
 ###### Art. 3 Obbligo di pagamento
 
@@ -41,7 +41,7 @@ Chi ottiene una prestazione o causa l’emanazione di una decisione deve pagare 
 - a. l’uso di impianti sportivi e di spazi infrastrutturali;
 - b. l’uso di apparecchiature, segnatamente attrezzi sportivi, veicoli a motore e infrastrutture sportive mobili;
 - c. i servizi riguardanti l’alloggio e la ristorazione;
-- d. la partecipazione a formazioni e perfezionamenti dell’UFSPO nei programmi «Gioventù+Sport» (G+S) e Sport per gli adulti (ESA), nonché in altri programmi del sostegno generale dello sport e dell’attività fisica;
+- d. la partecipazione a formazioni e formazioni continue dell’UFSPO nei programmi «Gioventù+Sport» (G+S) e Sport per gli adulti (ESA), nonché in altri programmi del sostegno generale dello sport e dell’attività fisica;
 - e. la decisione relativa alla revoca, alla sospensione e al riottenimento del riconoscimento di quadri in G+S ed ESA;
 - f. la redazione di perizie e resoconti;
 - g. le prestazioni nei campi della medicina, della psicologia, della fisioterapia e del massaggio sportivi;
@@ -55,9 +55,10 @@ Non sono riscossi emolumenti per:
 
 - a. decisioni concernenti la concessione di aiuti finanziari;
 - b. riconoscimenti dei quadri di G+S ed ESA;
-- c. la partecipazione a corsi e moduli di formazione e perfezionamento degli esperti G+S;
-- d. la partecipazione a corsi e moduli di formazione e perfezionamento dei coach G+S;
-- e. la consegna di materiale didattico ai coach G+S.
+- c. la partecipazione a corsi e moduli di formazione e formazione continua[^5] degli esperti G+S;
+- d. la partecipazione a corsi e moduli di formazione e formazione continua dei coach G+S;
+- e. la consegna di materiale didattico ai coach G+S;
+- f.[^6] decisioni concernenti le registrazioni approvate come organizzatore secondo l’articolo 10*a* dell’ordinanza del 23 maggio 2012[^7] sulla promozione dello sport.
 
 ###### Art. 5 Imposta sul valore aggiunto
 
@@ -83,7 +84,7 @@ Per ottenere le prestazioni di cui all’articolo 3 lettere a–c, g ed h è nec
 
 L’UFSPO può ridurre o condonare gli emolumenti per la fornitura di prestazioni per le quali sussiste un interesse pubblico preponderante, nella misura in cui vengono fornite:
 
-- a. a persone od organizzazioni che ricevono aiuti finanziari ai sensi delle disposizioni della LPSpo;
+- a. a persone od organizzazioni che ricevono aiuti finanziari ai sensi delle disposizioni della LPSpo[^8];
 - b. per sostenere programmi e progetti secondo l’articolo 3 LPSpo o volti alla promozione di G+S.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettera a l’UFSPO regola con le persone od organizzazioni interessate la riduzione o il condono degli emolumenti in un contratto di diritto pubblico.
@@ -92,11 +93,11 @@ L’UFSPO può ridurre o condonare gli emolumenti per la fornitura di prestazion
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-L’ordinanza del DDPS del 14 settembre 2012[^4] concernente gli emolumenti dell’Ufficio federale dello sport è abrogata.
+L’ordinanza del DDPS del 14 settembre 2012[^9] concernente gli emolumenti dell’Ufficio federale dello sport è abrogata.
 
 ###### Art. 10 Modifica di un altro atto normativo
 
-...*[^5]*
+...[^10]
 
 ###### Art. 11 Entrata in vigore
 
@@ -126,15 +127,12 @@ Allegato
 | Pranzo (in base all’offerta) | 12–21 | a persona |
 | Cena (in base all’offerta) | 10–21 | a persona |
 | Pranzo al sacco/merenda (in base all’offerta) | 7–15 | a persona |
-| 4. Formazione e perfezionamento |  |  |
-| Corsi e moduli della formazione dei quadri G+S ed ESA, forfait giornaliero per lezioni e trasporti nell’ambito di corsi e moduli (a seconda di dimensioni, tempo impiegato e importanza nel quadro del programma G+S) | max. 140 | per giorno di corso |
-| Documentazione G+S (manuale completo) | 50 | a esemplare |
-| Documentazione G+S (solo documento di base) | 15 | a esemplare |
-| Documentazione G+S (manuale senza documento di base) | 35 | a esemplare |
-| Manuale G+S Sport di campo/Trekking, se ritirato presso le federazioni giovanili incaricate della formazione dei quadri | 25 | a esemplare |
-| Manuale ESA | 50 | a esemplare |
+| 4. Formazione e formazione continua |  |  |
+| Corsi e moduli della formazione dei quadri G+S ed ESA, forfait giornaliero per lezioni e trasporti nell’ambito di corsi e moduli (a seconda di dimensioni, tempo impiegato e importanza nel quadro del programma G+S) | max. 140 | per giorno<br> di corso |
+| Documentazione didattica completa G+S <br>per disciplina sportiva | 50 | a esemplare (stampato o in forma elettronica) |
+| Documentazione didattica completa ESA | 50 | a esemplare (stampato o in forma elettronica) |
 | Materiale G+S in prestito | 0,60 | al chilo (lordo) |
-| Corsi e moduli della formazione degli allenatori (a seconda di dimensioni e tempo) | 50–250 | per giorno<br> di corso |
+| Corsi e moduli della formazione degli allenatori (a seconda di dimensioni e tempo) | 50– 250 | per giorno<br> di corso |
 | 5. Diagnostica delle prestazioni |  |  |
 | Test della resistenza, in particolare test del lattato, accertamenti in altitudine, misurazione del VO<sub>2max</sub> e misurazione del volume sanguigno | 120–400 | a persona/test |
 | Test della forza, in particolare delle prestazioni muscolari e della forza di base (a seconda delle prove) | 80–240 | a persona/test |
@@ -150,16 +148,21 @@ Allegato
 | Test standard di psicologia dello sport (in base al lavoro e al tempo impiegato) | 20–100 | a persona/test |
 | 9. Varia |  |  |
 | Uso del parcheggio | max. 5 | all’ora |
-| Pubblicazioni nei formati A5 e A4 |  | secondo l’ordinanza del 19 novembre 2014[^6] sugli emolumenti per le pubblicazioni |
+| Pubblicazioni nei formati A5 e A4 |  | secondo l’ordinanza del 19 novembre 2014[^11] sugli emolumenti per le pubblicazioni |
 | Pubblicazioni diverse dai formati A4 e A5, fino al formato A0 al massimo (a seconda del formato, della qualità della carta, del colore, del lavoro necessario per la presentazione grafica e l’impaginazione) | 1–150 | a pagina |
 | Immagini (in funzione dell’uso, se a fini commerciali o non commerciali, tiratura e formato) | 10–1000 | a immagine |
 | Badge sostitutivo | 30 |  |
 | Chiave sostitutiva | 50 |  |
 | * Nel caso di installazioni fisse, nell’emolumento è compreso l’uso di impianti sportivi. | [tab] | [tab] |
 
-[^1]: RS 415.0
-[^2]: RS 172.010
-[^3]: RS 172.041.1
-[^4]: [RU 2012 4901, 2015 4139]
-[^5]: La mod. può essere consultata alla RU 2017 6601.
-[^6]: RS 172.041.11
+[^1]: RS 172.010
+[^2]: Nuovo testo giusta il n. II dell’O del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 217).
+[^3]: RS 415.0
+[^4]: RS 172.041.1
+[^5]: Nuova espr. giusta il n. II dell’O del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 217). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Introdotta dall n. II dell’O del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 217).
+[^7]: RS 415.01
+[^8]: RS 415.0
+[^9]: [RU 2012 4901, 2015 4139]
+[^10]: La mod. può essere consultata alla RU 2017 6601.
+[^11]: RS 172.041.11
