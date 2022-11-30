@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20161001/it/xml/fedlex-data-admin-ch-eli-cc-2004-811-20161001-it-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2004-811-20221201-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sull’utilizzo di profili del DNA nel procedimento penale<br>
 
 (Legge sui profili del DNA)
 
-del 20 giugno 2003 (Stato 1° ottobre 2016)
+del 20 giugno 2003 (Stato 1° dicembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -54,7 +54,7 @@ Le disposizioni della sezione 2 della presente legge concernenti il procedimento
 
 ###### Art. 2 Profilo del DNA e uso previsto
 
-<sup>1</sup> Il profilo del DNA è un codice alfanumerico specifico di un individuo, determinato mediante tecniche di biologia molecolare a partire da sequenze non codificanti del patrimonio genetico DNA.
+<sup>1</sup> Il profilo del DNA contiene informazioni su caratteristiche del patrimonio genetico specifiche di una persona, determinate mediante un esame genetico e utilizzate per identificare tale persona.[^7]
 
 <sup>2</sup> L’analisi del DNA non può essere utilizzata per accertare né lo stato di salute, né altre caratteristiche individuali della persona implicata, ad eccezione del sesso.
 
@@ -83,9 +83,9 @@ Un profilo del DNA può essere allestito a partire da materiale biologico pertin
 
 Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’allestimento di un profilo del DNA si può prelevare un campione su persone:
 
-- a.[^7] che sono state condannate a una pena detentiva o a una privazione della libertà superiore a un anno per aver commesso intenzionalmente un crimine;
+- a.[^8] che sono state condannate a una pena detentiva o a una privazione della libertà superiore a un anno per aver commesso intenzionalmente un crimine;
 - b. che sono state condannate per un crimine o delitto intenzionale contro la vita o l’integrità della persona o contro l’integrità sessuale; oppure
-- c.[^8] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 del Codice penale, CP[^9]), l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^10] sul diritto penale minorile.
+- c.[^9] nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 del Codice penale, CP[^10]), l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu. 2003[^11] sul diritto penale minorile.
 
 ###### Art. 6 Identificazione al di fuori del procedimento penale
 
@@ -155,7 +155,9 @@ L’autorità competente dispone la distruzione del campione prelevato su una pe
 
 <sup>1</sup> Il sistema d’informazione basato sui profili del DNA consente il confronto di profili del DNA ai fini del procedimento penale e dell’identificazione di persone ignote o scomparse.
 
-<sup>2</sup> Il sistema d’informazione è gestito esclusivamente dalla Confederazione.
+<sup>2</sup> Il sistema d’informazione è gestito esclusivamente dalla Confederazione. Il Consiglio federale può affidare la gestione operativa del sistema e i relativi compiti a uno dei laboratori riconosciuti (Ufficio di coordinamento). Per finanziare le proprie attività, quest’ultimo riscuote emolumenti.[^12]
+
+<sup>3</sup> Il Consiglio federale stabilisce i compiti dell’Ufficio di coordinamento e l’importo degli emolumenti.[^13]
 
 ###### Art. 11 Registrazione nel sistema d’informazione
 
@@ -189,13 +191,13 @@ Non sono registrati nel sistema d’informazione i profili del DNA concernenti:
 
 ###### Art. 12 Autorità federale responsabile
 
-<sup>1</sup> Il Consiglio federale designa l’ufficio federale responsabile del sistema d’informazione (Ufficio federale) ai sensi della legge federale del 19 giugno 1992[^11] sulla protezione dei dati.
+<sup>1</sup> Il Consiglio federale designa l’ufficio federale responsabile del sistema d’informazione (Ufficio federale) ai sensi della legge federale del 19 giugno 1992[^14] sulla protezione dei dati.
 
 <sup>2</sup> I laboratori riconosciuti possono essere collegati online al sistema d’informazione. La decisione in merito al collegamento spetta al Dipartimento.
 
 ###### Art. 13 Collaborazione internazionale
 
-<sup>1</sup> Nell’ambito della collaborazione con Interpol ai sensi degli articoli 351<sup>ter</sup> e 351<sup>quinquies</sup> CP[^12], l’Ufficio federale può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere.
+<sup>1</sup> Nell’ambito della collaborazione con Interpol ai sensi degli articoli 351<sup>ter</sup> e 351<sup>quinquies</sup> CP[^15], l’Ufficio federale può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere.
 
 <sup>2</sup> La collaborazione internazionale presuppone che siano soddisfatte le condizioni del prelievo dei campioni giusta la presente legge e che sia garantita la possibilità di confrontare i profili del DNA.
 
@@ -217,7 +219,7 @@ Non sono registrati nel sistema d’informazione i profili del DNA concernenti:
 
 <sup>2</sup> Ognuno ha il diritto di informarsi presso l’Ufficio federale se nel sistema d’informazione è registrato sotto il suo nome un profilo del DNA.
 
-<sup>3</sup> Il diritto all’informazione nonché il rifiuto, la limitazione o il differimento della stessa sono disciplinati dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^13] sulla protezione dei dati.
+<sup>3</sup> Il diritto all’informazione nonché il rifiuto, la limitazione o il differimento della stessa sono disciplinati dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^16] sulla protezione dei dati.
 
 ###### Art. 16 Cancellazione dei profili del DNA di persone
 
@@ -229,24 +231,24 @@ L’Ufficio federale cancella i profili del DNA di persone allestiti giusta gli 
 - b. dopo la morte della persona implicata;
 - c. non appena il procedimento in corso si è concluso con una sentenza d’assoluzione passata in giudicato;
 - d. un anno dopo l’abbandono definitivo del procedimento;
-- e.[^14] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
-- f.[^15] cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
-- g.[^16] cinque anni dopo un’ammonizione, dopo il pagamento di una multa o dopo la fine di una prestazione personale ai sensi degli articoli 22–24 DPMin[^17];
-- h.[^18] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
-- i.[^19] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
-- j.[^20] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
-- k.[^21] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
-- l.[^22] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67*b* CP[^23], 50 e 50*b* del Codice penale militare del 13 giugno 1927[^24] o 16*a* DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
+- e.[^17] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
+- f.[^18] cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
+- g.[^19] cinque anni dopo un’ammonizione, dopo il pagamento di una multa o dopo la fine di una prestazione personale ai sensi degli articoli 22–24 DPMin[^20];
+- h.[^21] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
+- i.[^22] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
+- j.[^23] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
+- k.[^24] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
+- l.[^25] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67*b* CP[^26], 50 e 50*b* del Codice penale militare del 13 giugno 1927[^27] o 16*a* DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, il profilo del DNA non viene cancellato se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
 
 <sup>3</sup> Dopo 30 anni, l’Ufficio federale cancella tutti i profili del DNA che già non lo siano stati in virtù del capoverso 1. Rimane salva una cancellazione successiva secondo il capoverso 4.
 
-<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura o dell’espulsione.[^25]
+<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura o dell’espulsione.[^28]
 
 ###### Art. 17 Cancellazioni subordinate a consenso
 
-<sup>1</sup> Nei casi di cui all’articolo 16 capoversi 1 lettere e–k e 4, l’Ufficio federale chiede il consenso dell’autorità giudiziaria competente.[^26] Questa può negare il consenso se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.
+<sup>1</sup> Nei casi di cui all’articolo 16 capoversi 1 lettere e–k e 4, l’Ufficio federale chiede il consenso dell’autorità giudiziaria competente.[^29] Questa può negare il consenso se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.
 
 <sup>2</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
 
@@ -288,11 +290,11 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 ###### Art. 23 Disposizioni transitorie
 
-<sup>1</sup> La presente legge è parimenti applicabile ai profili del DNA già registrati nel sistema d’informazione in virtù dell’ordinanza del 31 maggio 2000[^27] concernente il sistema d’informazione basato sui profili di DNA (ordinanza SIDNA).
+<sup>1</sup> La presente legge è parimenti applicabile ai profili del DNA già registrati nel sistema d’informazione in virtù dell’ordinanza del 31 maggio 2000[^30] concernente il sistema d’informazione basato sui profili di DNA (ordinanza SIDNA).
 
 <sup>2</sup> Il riconoscimento provvisorio dei laboratori secondo l’articolo 20 dell’ordinanza SIDNA permane valido per due anni dopo l’entrata in vigore della presente legge.
 
-<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^28], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
+<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^31], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
 
 ###### Art. 24 Referendum ed entrata in vigore
 
@@ -300,34 +302,37 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2005[^29]
+Data dell’entrata in vigore: 1° gennaio 2005[^32]
 
 [^1]: RS 101
 [^2]: FF 2001 11
-[^3]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^4]: Abrogato dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^5]: Introdotto dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^3]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^4]: Abrogato dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^5]: Introdotto dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 [^6]: RS 312.0
-[^7]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^8]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^9]: RS 311.0
-[^10]: RS 311.1
-[^11]: RS 235.1
-[^12]: RS 311.0
-[^13]: RS 235.1
-[^14]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^15]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^16]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^17]: RS 311.1
-[^18]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^19]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^20]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^21]: Introdotta dal n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^22]: Introdotta dal n. 4 dell’all. alla LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765).
-[^23]: RS 311.0
-[^24]: RS 321.0
-[^25]: Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^26]: Nuovo testo giusta il n. 4 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^27]: [RU 2000 1715, 2002 111 art. 19 n. 1]
-[^28]: RS 311.0
-[^29]: DCF del 3 dic. 2004.
+[^7]: Nuovo testo giusta l’all. n. II 1 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^8]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^9]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^10]: RS 311.0
+[^11]: RS 311.1
+[^12]: Nuovo testo giusta l’all. n. II 1 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^13]: Introdotto dall’all. n. II 1 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^14]: RS 235.1
+[^15]: RS 311.0
+[^16]: RS 235.1
+[^17]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^18]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^19]: Introdotto dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^20]: RS 311.1
+[^21]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^22]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^23]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^24]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^25]: Introdotta dall’all. n. 4 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765).
+[^26]: RS 311.0
+[^27]: RS 321.0
+[^28]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^29]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^30]: [RU 2000 1715, 2002 111 art. 19 n. 1]
+[^31]: RS 311.0
+[^32]: DCF del 3 dic. 2004.
