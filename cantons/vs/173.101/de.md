@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "de"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2983/show_as_json"
+version: "2022-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/3101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Staatsanwaltschaft des Kantons Wallis
 
-vom 03.01.2011 (Stand 01.09.2021)
+vom 03.01.2011 (Stand 01.12.2022)
 
 Das Büro der Staatsanwaltschaft
 
@@ -236,6 +236,16 @@ beschliesst:
 
 <sup>9</sup> Für das administrative Personal gelten die kantonalen Bestimmungen über die Beamten und Angestellten des Staates Wallis.
 
+###### Art. 20a \* Schutz gegen Drohungen und Angriffe sowie Rechtsschutz
+
+<sup>1</sup> Das Büro der Staatsanwaltschaft trifft alle notwendigen Massnahmen zum Schutz von Magistraten und Mitarbeitern, die aufgrund vorschriftsmässiger Ausübung ihrer Funktion Drohungen oder Angriffen ausgesetzt sind.
+
+<sup>2</sup> Auf Antrag können die Verfahrenskosten und Anwaltshonorare, die einem Magistraten oder einem Mitarbeiter aufgrund eines zivil-, straf-, verwaltungs- oder disziplinarrechtlichen Verfahrens entstehen, das von Dritten gegen ihn wegen Tatsachen im Zusammenhang mit seiner beruflichen Tätigkeit eingeleitet wurde, von der Staatsanwaltschaft übernommen werden. Dasselbe gilt, wenn die angemessene Verteidigung der Interessen eines Magistraten oder Mitarbeiters, der bedroht oder angegriffen wurde, die Einleitung eines Gerichtsverfahrens erfordert.
+
+<sup>3</sup> Der Magistrat oder Mitarbeiter richtet sein Gesuch um Kostenübernahme an das Büro der Staatsanwaltschaft. Das Gesuch enthält insbesondere eine detaillierte Beschreibung des Sachverhalts sowie sämtliche zweckdienlichen Unterlagen, andernfalls tritt das Büro der Staatsanwaltschaft darauf nicht ein. Die Übernahme der Verfahrenskosten und Anwaltshonorare erfolgt in der Regel in Form von Vorschüssen während des Verfahrens gestützt auf einen Entscheid des Büros der Staatsanwaltschaft. Die Magistraten oder Mitarbeiter informieren das Büro der Staatsanwaltschaft über den Verlauf des Verfahrens und übermitteln ihm alle Verfügungen, Urteile oder Entscheide, die im Verfahren ergangen sind, für das die Staatsanwaltschaft die Verfahrenskosten und Anwaltshonorare übernimmt.
+
+<sup>4</sup> Die Kosten dieses Rechtsschutzes werden dem Magistraten oder Mitarbeiter ganz oder teilweise auferlegt, wenn er seine Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat.
+
 # 3 Aufsicht und einheitliche Kriminalitätsbekämpfung
 
 ###### Art. 21 Vorkontrolle von Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie von Strafbefehlen
@@ -379,6 +389,7 @@ CSW BO/Abl. 2/2011
 | 01.09.2021 | 01.09.2021 | Art. 27 Abs. 3 | eingefügt | RO/AGS 2021-154 |
 | 01.09.2021 | 01.09.2021 | Art. 27 Abs. 4 | eingefügt | RO/AGS 2021-154 |
 | 01.09.2021 | 01.09.2021 | Art. 27 Abs. 5 | eingefügt | RO/AGS 2021-154 |
+| 01.12.2022 | 01.12.2022 | Art. 20a | eingefügt | RO/AGS 2022-096 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -398,6 +409,7 @@ CSW BO/Abl. 2/2011
 | Art. 18a | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
 | Art. 18a | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
 | Art. 18a Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 20a | 01.12.2022 | 01.12.2022 | eingefügt | RO/AGS 2022-096 |
 | Art. 22 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
 | Art. 23 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
 | Art. 25 Abs. 5, c) | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |

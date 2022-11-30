@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "fr"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2983/show_as_json"
+version: "2022-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/3101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>du ministère public du canton du Valais
 
-du 03.01.2011 (état 01.09.2021)
+du 03.01.2011 (état 01.12.2022)
 
 Le bureau du ministère public du canton du Valais
 
@@ -236,6 +236,16 @@ arrête:
 
 <sup>9</sup> Les dispositions cantonales régissant le statut des fonctionnaires et les employés de l'Etat du Valais s'appliquent au personnel administratif.
 
+###### Art. 20a \* Protection contre les menaces ou attaques et assistance juridique
+
+<sup>1</sup> Le bureau du ministère public prend toutes les mesures nécessaires à assurer la protection des magistrats et collaborateurs qui font l'objet de menaces ou d'attaques pour des motifs liés à l'exercice conforme de leur fonction.
+
+<sup>2</sup> Sur requête, les frais de procédure et honoraires d'avocat à la charge d'un magistrat ou d’un collaborateur en raison d'une procédure de nature civile, pénale, administrative ou disciplinaire initiée contre lui par des tiers pour des faits en relation avec son activité professionnelle peuvent être pris en charge par le ministère public. Il en est de même si la défense adéquate des intérêts d'un magistrat ou collaborateur, menacé ou agressé, nécessite que celui-ci intente une action en justice.
+
+<sup>3</sup> Le magistrat ou collaborateur adresse sa requête de prise en charge au bureau du ministère public, laquelle contient, notamment, la description détaillée des faits, ainsi que tout document utile, à défaut de quoi le bureau du ministère public n'entrera pas en matière. La prise en charge des frais de procédure et honoraires d’avocat intervient en principe sous forme d’avances en cours de procédure, sur la base d’une décision du bureau du ministère public. Le magistrat ou le collaborateur renseigne le bureau du ministère public sur le déroulement des procédures et lui transmet toute ordonnance, jugement ou arrêt rendu dans la procédure dont le ministère public prend en charge les frais de procédure et honoraires d'avocat.
+
+<sup>4</sup> Les frais d'assistance sont mis totalement ou partiellement à la charge du magistrat ou collaborateur si celui-ci a violé intentionnellement ou par négligence grave ses devoirs de fonction.
+
 # 3 Surveillance et lutte uniforme contre la criminalité
 
 ###### Art. 21 Contrôle préalable des ordonnances de classement, de non-entrée en matière et de suspension ainsi que des ordonnances pénales
@@ -379,6 +389,7 @@ RCV BO/Abl. 2/2011
 | 01.09.2021 | 01.09.2021 | Art. 27 al. 3 | introduit | RO/AGS 2021-154 |
 | 01.09.2021 | 01.09.2021 | Art. 27 al. 4 | introduit | RO/AGS 2021-154 |
 | 01.09.2021 | 01.09.2021 | Art. 27 al. 5 | introduit | RO/AGS 2021-154 |
+| 01.12.2022 | 01.12.2022 | Art. 20a | introduit | RO/AGS 2022-096 |
 
 # Tableau des modifications par disposition
 
@@ -398,6 +409,7 @@ RCV BO/Abl. 2/2011
 | Art. 18a | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
 | Art. 18a | 01.09.2021 | 01.09.2021 | titre modifié | RO/AGS 2021-154 |
 | Art. 18a al. 1 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 20a | 01.12.2022 | 01.12.2022 | introduit | RO/AGS 2022-096 |
 | Art. 22 al. 2 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
 | Art. 23 al. 2 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
 | Art. 25 al. 5, c) | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
