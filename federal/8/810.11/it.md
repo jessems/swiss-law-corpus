@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Legge federale del 18 dicembre 1998 concernente la procreazione con assistenza medica (Legge sulla medicina della procreazione, LPAM)"
 short: "LPAM"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2000-554-20220701-it-xml-2.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2000-554-20221201-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la procreazione con assistenza medica
 
 (Legge sulla medicina della procreazione, LPAM)
 
-del 18 dicembre 1998 (Stato 1° luglio 2022)
+del 18 dicembre 1998 (Stato 1° dicembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -137,7 +137,7 @@ Prima dell’applicazione di un metodo di procreazione che prevede l’esame del
 - c. i possibili modi di organizzare la vita con un figlio affetto da tale malattia;
 - d. il valore indicativo e il rischio di errore dell’esame del patrimonio genetico;
 - e. i rischi che il metodo può presentare per i discendenti;
-- f. le associazioni di genitori di bambini disabili, i gruppi di mutua assistenza nonché i centri d’informazione e i consultori di cui all’articolo 17 della legge federale dell’8 ottobre 2004[^13] sugli esami genetici sull’essere umano (LEGU).
+- f.[^13] le associazioni di genitori di bambini disabili, i gruppi di mutua assistenza nonché i centri d’informazione e i consultori di cui all’articolo 24 della legge federale del 15 giugno 2018[^14] concernente gli esami genetici sull’essere umano (LEGU).
 
 <sup>2</sup> La consulenza tiene conto unicamente della situazione individuale e familiare della coppia interessata e non di interessi sociali generali.
 
@@ -145,15 +145,20 @@ Prima dell’applicazione di un metodo di procreazione che prevede l’esame del
 
 <sup>4</sup> Il medico è tenuto a documentare i colloqui di consulenza.
 
-###### Art. 6b[^14] Protezione e comunicazione dei dati genetici
+###### Art. 6b[^15] Disposizioni applicabili della LEGU
 
-La protezione e la comunicazione dei dati genetici sono disciplinate dagli articoli 7 e 19 LEGU[^15].
+Ai metodi di procreazione che prevedono l’esame del patrimonio genetico di cellule germinali o embrioni *in vitro* si applicano per analogia le seguenti disposizioni della LEGU[^16]:
 
-###### Art. 7[^16]
+- a. in merito al diritto di essere informati e al diritto di non essere informati sui dati genetici, gli articoli 7 e 8 LEGU;
+- b. in merito al principio secondo cui nell’ambito dell’esecuzione degli esami vanno evitate le informazioni eccedenti, l’articolo 9 LEGU;
+- c. in merito alla protezione dei campioni e dei dati genetici, alla durata della loro conservazione e alla loro utilizzazione per un altro scopo, gli articoli 10–12 LEGU;
+- d. in merito alle operazioni relative ai dati genetici nell’ambito di rapporti di lavoro e assicurativi e nei casi di responsabilità civile, gli articoli 39 lettera b, 43 capoverso 3 e 45 LEGU.
+
+###### Art. 7[^17]
 
 ## Sezione 2: Obbligo d’autorizzazione
 
-###### Art. 8[^17] Principi
+###### Art. 8[^18] Principi
 
 <sup>1</sup>
 
@@ -162,63 +167,63 @@ Necessita di un’autorizzazione cantonale chiunque:
 - a. applica metodi di procreazione;
 - b. prende in consegna gameti, oociti impregnati o embrioni *in vitro* allo scopo di conservarli o procura spermatozoi donati, senza applicare egli stesso metodi di procreazione.
 
-<sup>2</sup> I laboratori che eseguono esami del patrimonio genetico ai sensi dell’articolo 5*a* nell’ambito di metodi di procreazione necessitano di un’autorizzazione secondo l’articolo 8 capoverso 1 LEGU[^18].
+<sup>2</sup> I laboratori che eseguono esami del patrimonio genetico ai sensi dell’articolo 5*a* nell’ambito di metodi di procreazione necessitano di un’autorizzazione secondo l’articolo 28 capoverso 1 LEGU[^19].[^20]
 
 <sup>3</sup> L’inseminazione con spermatozoi del partner non soggiace ad autorizzazione.
 
 ###### Art. 9 Applicazione dei metodi di procreazione
 
-<sup>1</sup> L’autorizzazione di cui all’articolo 8 capoverso 1 lettera a è rilasciata soltanto a medici.[^19]
+<sup>1</sup> L’autorizzazione di cui all’articolo 8 capoverso 1 lettera a è rilasciata soltanto a medici.[^21]
 
 <sup>2</sup>
 
-I medici devono:[^20]
+I medici devono:[^22]
 
 - a. disporre della necessaria formazione ed esperienza nei metodi della procreazione con assistenza medica;
 - b. offrire garanzia di un’attività diligente e conforme alla legge;
 - c. assicurare alle persone in cura, unitamente ai collaboratori, una consulenza e cure complete mediche, socio-psicologiche, nonché inerenti alla biologia della procreazione;
 - d. disporre delle attrezzature di laboratorio necessarie;
-- e.[^21] provvedere secondo lo stato della scienza e della pratica a una conservazione dei gameti, degli oociti impregnati e degli embrioni *in vitro*.
+- e.[^23] provvedere secondo lo stato della scienza e della pratica a una conservazione dei gameti, degli oociti impregnati e degli embrioni *in vitro*.
 
 <sup>3</sup>
 
 Se nell’applicazione di un metodo di procreazione è esaminato il patrimonio genetico di gameti o di embrioni *in vitro*, i medici devono inoltre:
 
 - a. dimostrare di possedere sufficienti conoscenze nel settore della genetica medica; e
-- b. assicurare che il metodo e la collaborazione con i laboratori interessati corrispondano allo stato della scienza e della pratica.[^22]
+- b. assicurare che il metodo e la collaborazione con i laboratori interessati corrispondano allo stato della scienza e della pratica.[^24]
 
-###### Art. 10 Conservazione e mediazione di gameti, oociti impregnati ed embrioni in vitro[^23]
+###### Art. 10 Conservazione e mediazione di gameti, oociti impregnati ed embrioni in vitro[^25]
 
-<sup>1</sup> L’autorizzazione di cui all’articolo 8 capoverso 1 lettera b è rilasciata soltanto a medici.[^24]
+<sup>1</sup> L’autorizzazione di cui all’articolo 8 capoverso 1 lettera b è rilasciata soltanto a medici.[^26]
 
 <sup>2</sup>
 
-I medici devono:[^25]
+I medici devono:[^27]
 
 - a. offrire garanzia di un’attività diligente e conforme alla legge;
 - b. assicurare, unitamente ai collaboratori, una selezione accurata dei donatori di sperma; e
-- c.[^26] provvedere secondo lo stato della scienza e della pratica a una conservazione dei gameti, degli oociti impregnati e degli embrioni *in vitro*.
+- c.[^28] provvedere secondo lo stato della scienza e della pratica a una conservazione dei gameti, degli oociti impregnati e degli embrioni *in vitro*.
 
 ###### Art. 11 Rapporto sull’operato
 
-<sup>1</sup> I titolari dell’autorizzazione di cui all’articolo 8 capoverso 1 presentano ogni anno un rapporto all’autorità cantonale competente.[^27]
+<sup>1</sup> I titolari dell’autorizzazione di cui all’articolo 8 capoverso 1 presentano ogni anno un rapporto all’autorità cantonale competente.[^29]
 
 <sup>2</sup>
 
-Il rapporto informa su:[^28]
+Il rapporto informa su:[^30]
 
 - a. il numero e il genere dei trattamenti;
 - b. il genere delle indicazioni;
 - c. l’uso degli spermatozoi donati;
 - d. il numero delle gravidanze e l’esito corrispettivo;
-- e.[^29] la conservazione e l’uso di gameti, oociti impregnati ed embrioni *in vitro*;
+- e.[^31] la conservazione e l’uso di gameti, oociti impregnati ed embrioni *in vitro*;
 - f. il numero degli embrioni in sovrannumero.
 
 <sup>3</sup> Il rapporto non deve contenere indicazioni che permettano di risalire a determinate persone.
 
-<sup>4</sup> L’autorità cantonale preposta all’autorizzazione trasmette i dati all’Ufficio federale di statistica, che li valuta e pubblica.[^30]
+<sup>4</sup> L’autorità cantonale preposta all’autorizzazione trasmette i dati all’Ufficio federale di statistica, che li valuta e pubblica.[^32]
 
-###### Art. 12[^31] Vigilanza
+###### Art. 12[^33] Vigilanza
 
 <sup>1</sup>
 
@@ -233,13 +238,13 @@ L’autorità preposta all’autorizzazione controlla che:
 
 <sup>4</sup> Il Consiglio federale può delegare compiti esecutivi, in particolare compiti di controllo, a organizzazioni e a persone di diritto pubblico o privato. Provvede a finanziare i compiti delegati.
 
-###### Art. 13[^32]
+###### Art. 13[^34]
 
 ###### Art. 14 Disposizioni d’esecuzione
 
 Il Consiglio federale emana le disposizioni d’esecuzione concernenti il rilascio e la revoca dell’autorizzazione, nonché il rapporto e la vigilanza.
 
-## Sezione 2a:[^33] Valutazione
+## Sezione 2a:[^35] Valutazione
 
 ###### Art. 14a
 
@@ -262,7 +267,7 @@ La valutazione riguarda in particolare:
 
 ###### Art. 15 Conservazione di gameti
 
-<sup>1</sup> I gameti si possono conservare soltanto previo consenso scritto della persona dalla quale provengono e per la durata massima di cinque anni. Se tale persona ne fa richiesta, la durata di conservazione è prorogata di cinque anni al massimo.[^34]
+<sup>1</sup> I gameti si possono conservare soltanto previo consenso scritto della persona dalla quale provengono e per la durata massima di cinque anni. Se tale persona ne fa richiesta, la durata di conservazione è prorogata di cinque anni al massimo.[^36]
 
 <sup>2</sup> Una durata di conservazione più lunga può essere concordata con persone che intendono conservare i propri gameti in vista della procreazione di discendenti, perché si sottopongono a un trattamento medico oppure esercitano attività tali da poter causare la sterilità o danneggiare il patrimonio genetico.
 
@@ -270,30 +275,30 @@ La valutazione riguarda in particolare:
 
 <sup>4</sup> I gameti vanno distrutti immediatamente nei casi di revoca del consenso o di scadenza del termine di conservazione.
 
-###### Art. 16 Conservazione di oociti impregnati e di embrioni in vitro[^35]
+###### Art. 16 Conservazione di oociti impregnati e di embrioni in vitro[^37]
 
 <sup>1</sup>
 
-Gli oociti impregnati e gli embrioni *in vitro* si possono conservare solo se:[^36]
+Gli oociti impregnati e gli embrioni *in vitro* si possono conservare solo se:[^38]
 
-- a.[^37] la coppia interessata dà il proprio consenso scritto; e
+- a.[^39] la coppia interessata dà il proprio consenso scritto; e
 - b. la conservazione serve a causare una futura gravidanza.
 
-<sup>2</sup> La durata di conservazione è limitata a cinque anni. Se la coppia interessata ne fa richiesta, la durata di conservazione è prorogata di cinque anni al massimo.[^38]
+<sup>2</sup> La durata di conservazione è limitata a cinque anni. Se la coppia interessata ne fa richiesta, la durata di conservazione è prorogata di cinque anni al massimo.[^40]
 
-<sup>3</sup> Ogni membro della coppia può, in qualsiasi momento, revocare per scritto il proprio consenso.[^39]
+<sup>3</sup> Ogni membro della coppia può, in qualsiasi momento, revocare per scritto il proprio consenso.[^41]
 
-<sup>4</sup> In caso di revoca del consenso o di scadenza del termine di conservazione gli oociti impregnati e gli embrioni *in vitro* vanno distrutti immediatamente. Sono fatte salve le disposizioni della legge del 19 dicembre 2003[^40] sulle cellule staminali.[^41]
+<sup>4</sup> In caso di revoca del consenso o di scadenza del termine di conservazione gli oociti impregnati e gli embrioni *in vitro* vanno distrutti immediatamente. Sono fatte salve le disposizioni della legge del 19 dicembre 2003[^42] sulle cellule staminali.[^43]
 
-<sup>5</sup> …[^42]
+<sup>5</sup> …[^44]
 
 ###### Art. 17 Sviluppo degli embrioni
 
-<sup>1</sup> Durante un ciclo di trattamento, all’esterno del corpo materno può essere sviluppato al massimo il numero di oociti umani necessario ai fini della procreazione con assistenza medica o dell’esame del patrimonio genetico degli embrioni; non possono in ogni caso essere sviluppati più di 12 oociti.[^43]
+<sup>1</sup> Durante un ciclo di trattamento, all’esterno del corpo materno può essere sviluppato al massimo il numero di oociti umani necessario ai fini della procreazione con assistenza medica o dell’esame del patrimonio genetico degli embrioni; non possono in ogni caso essere sviluppati più di 12 oociti.[^45]
 
 <sup>2</sup> L’embrione deve svilupparsi all’esterno del corpo materno soltanto quanto indispensabile per potersi annidare nell’utero.
 
-<sup>3</sup> …[^44]
+<sup>3</sup> …[^46]
 
 ## Sezione 4: Dono di sperma
 
@@ -325,13 +330,13 @@ Il dono di spermatozoi è di per sé gratuito.
 
 <sup>2</sup> Gli spermatozoi di un donatore si possono usare per la procreazione di otto figli al massimo.
 
-<sup>3</sup> Tra le persone che donano cellule germinali in vista dell’applicazione di un metodo di procreazione non possono sussistere impedimenti al matrimonio secondo l’articolo 95 del CC[^45].
+<sup>3</sup> Tra le persone che donano cellule germinali in vista dell’applicazione di un metodo di procreazione non possono sussistere impedimenti al matrimonio secondo l’articolo 95 del CC[^47].
 
 <sup>4</sup> Nella scelta degli spermatozoi donati si possono prendere in considerazione soltanto il gruppo sanguigno e la compatibilità delle caratteristiche fisiche dell’uomo con il quale va instaurato un rapporto di filiazione.
 
 ###### Art. 23 Rapporto di filiazione
 
-<sup>1</sup> Se il figlio è stato concepito mediante dono di spermatozoi secondo la presente legge, il rapporto di filiazione rispetto alla moglie o al marito della madre non può essere impugnato né dal figlio, né dalla moglie o dal marito della madre.[^46]
+<sup>1</sup> Se il figlio è stato concepito mediante dono di spermatozoi secondo la presente legge, il rapporto di filiazione rispetto alla moglie o al marito della madre non può essere impugnato né dal figlio, né dalla moglie o dal marito della madre.[^48]
 
 <sup>2</sup> L’azione di paternità (art. 261 segg. CC) contro il donatore è esclusa qualora il figlio sia stato concepito mediante dono di spermatozoi; l’azione è tuttavia ammissibile se il dono degli spermatozoi è effettuato scientemente presso una persona che non è titolare dell’autorizzazione per i metodi di procreazione o per la conservazione e la mediazione di spermatozoi donati.
 
@@ -350,7 +355,7 @@ In merito al donatore vanno registrati in particolare i dati seguenti:
 
 <sup>3</sup>
 
-In merito alla donna che riceve gli spermatozoi donati, nonché in merito al marito o alla moglie vanno registrati i dati seguenti:[^47]
+In merito alla donna che riceve gli spermatozoi donati, nonché in merito al marito o alla moglie vanno registrati i dati seguenti:[^49]
 
 - a. cognome e nome, data e luogo di nascita, luogo di domicilio, luogo d’origine o nazionalità;
 - b. data dell’uso degli spermatozoi.
@@ -377,7 +382,7 @@ L’Ufficio conserva i dati per la durata di 80 anni.
 
 <sup>4</sup> Il Consiglio federale può affidare il disbrigo delle domande d’informazione a una commissione federale specializzata.
 
-<sup>5</sup> …[^48]
+<sup>5</sup> …[^50]
 
 # Capitolo 3: Commissione nazionale di etica
 
@@ -400,7 +405,7 @@ Spettano alla Commissione segnatamente i compiti seguenti:
 
 # Capitolo 4: Disposizioni penali
 
-###### Art. 29[^49] Produzione abusiva di embrioni
+###### Art. 29[^51] Produzione abusiva di embrioni
 
 <sup>1</sup> Chiunque produce un embrione mediante impregnazione, nell’intento di usarlo o di permetterne l’uso per uno scopo diverso da quello di causare una gravidanza, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -408,17 +413,17 @@ Spettano alla Commissione segnatamente i compiti seguenti:
 
 ###### Art. 30 Sviluppo di embrioni all’esterno del corpo materno
 
-<sup>1</sup> Chiunque lascia sviluppare un embrione all’esterno del corpo materno per un periodo che eccede il tempo nel quale è ancora possibile l’annidamento nell’utero è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^50]
+<sup>1</sup> Chiunque lascia sviluppare un embrione all’esterno del corpo materno per un periodo che eccede il tempo nel quale è ancora possibile l’annidamento nell’utero è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^52]
 
 <sup>2</sup> È parimenti punibile chi trasferisce un embrione umano su un animale.
 
 ###### Art. 31 Maternità sostitutiva
 
-<sup>1</sup> Chiunque applica un metodo di procreazione a una madre sostitutiva è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^51]
+<sup>1</sup> Chiunque applica un metodo di procreazione a una madre sostitutiva è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^53]
 
 <sup>2</sup> È parimenti punibile chi fa da mediatore per maternità sostitutive.
 
-###### Art. 32[^52] Abuso di patrimonio germinale
+###### Art. 32[^54] Abuso di patrimonio germinale
 
 <sup>1</sup> Chiunque provoca un’impregnazione o un susseguente sviluppo fino allo stadio di embrione, usando patrimonio germinale ricavato da un embrione o feto, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -426,11 +431,11 @@ Spettano alla Commissione segnatamente i compiti seguenti:
 
 <sup>3</sup> Se il colpevole ha agito per mestiere, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.
 
-###### Art. 33[^53] Esame del patrimonio genetico e selezione di gameti o di embrioni in vitro
+###### Art. 33[^55] Esame del patrimonio genetico e selezione di gameti o di embrioni in vitro
 
 Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio genetico di gameti o di embrioni *in vitro* e li seleziona in base al sesso o ad altre caratteristiche senza che si intenda, con tale procedura, rimediare alla sterilità o evitare di trasmettere ai discendenti la predisposizione a una malattia grave, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-###### Art. 34[^54] Applicazione senza consenso o autorizzazione
+###### Art. 34[^56] Applicazione senza consenso o autorizzazione
 
 <sup>1</sup> Chiunque applica un metodo di procreazione senza il consenso della persona dalla quale provengono i gameti, o della coppia interessata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -438,7 +443,7 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 
 ###### Art. 35 Interventi sulla via germinale
 
-<sup>1</sup> Chiunque interviene sul patrimonio genetico di una cellula della via germinale o di una cellula embrionale, modificandone l’informazione genetica, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^55]
+<sup>1</sup> Chiunque interviene sul patrimonio genetico di una cellula della via germinale o di una cellula embrionale, modificandone l’informazione genetica, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^57]
 
 <sup>2</sup> È parimenti punibile chi usa per un’impregnazione una cellula germinale il cui patrimonio genetico è stato artificialmente modificato, o un oocita impregnato, modificato nel medesimo modo, per l’ulteriore sviluppo fino a divenire un embrione.
 
@@ -446,7 +451,7 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 
 ###### Art. 36 Clonazione, creazione di chimere e di ibridi
 
-<sup>1</sup> Chiunque produce un clone, una chimera o un ibrido è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^56]
+<sup>1</sup> Chiunque produce un clone, una chimera o un ibrido è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^58]
 
 <sup>2</sup> È parimenti punibile chi trasferisce una chimera o un ibrido in una donna o in un animale.
 
@@ -455,18 +460,18 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 Chiunque intenzionalmente,
 
 - a. in violazione dell’articolo 3 capoversi 2 lettera a e 3, applica a una donna un metodo di procreazione;
-- b.[^57] usa gameti provenienti da una persona defunta, salvo che si tratti di spermatozoi di un donatore defunto;
-- b<sup>bis</sup>.[^58] usa oociti impregnati o embrioni *in vitro* provenienti da una coppia di cui un membro è deceduto;
+- b.[^59] usa gameti provenienti da una persona defunta, salvo che si tratti di spermatozoi di un donatore defunto;
+- b<sup>bis</sup>.[^60] usa oociti impregnati o embrioni *in vitro* provenienti da una coppia di cui un membro è deceduto;
 - c. usa oociti donati, sviluppa un embrione mediante oociti e spermatozoi donati o trasferisce a una donna un embrione donato;
 - d. applica metodi di procreazione senza indicazione consentita;
-- e. [^59] …
+- e. [^61] …
 - f. in violazione degli articoli 15, 16 e 42, conserva patrimonio germinale;
 - g. in violazione dell’articolo 17 capoverso 1, sviluppa embrioni;
 - h. in qualità di donatore, mette spermatozoi a disposizione di diversi titolari di un’autorizzazione secondo l’articolo 8 capoverso 1;
 - i. in violazione dell’articolo 22 capoversi 1-3, usa spermatozoi donati;
 - j. non registra in modo corretto o sufficiente i dati prescritti dall’articolo 24,
 
-è punito con la multa sino a 100 000 franchi.[^60]
+è punito con la multa sino a 100 000 franchi.[^62]
 
 ###### Art. 38 Autorità competente
 
@@ -478,7 +483,7 @@ Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai C
 
 ###### Art. 39
 
-… [^61]
+… [^63]
 
 ## Sezione 2: Disposizioni transitorie
 
@@ -498,13 +503,13 @@ Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai C
 
 <sup>1</sup> Chiunque, all’entrata in vigore della presente legge, conserva embrioni deve comunicarlo entro tre mesi all’autorità preposta all’autorizzazione. È applicabile l’articolo 11.
 
-<sup>2</sup> …[^62]
+<sup>2</sup> …[^64]
 
 ###### Art. 43 Rapporto di filiazione
 
 L’articolo 23 si applica anche ai figli concepiti, nell’ambito di un metodo di procreazione, con spermatozoi donati prima dell’entrata in vigore della presente legge.
 
-###### Art. 43a[^63] Disposizione transitoria della modifica del 12 dicembre 2014
+###### Art. 43a[^65] Disposizione transitoria della modifica del 12 dicembre 2014
 
 Il rapporto di valutazione e le proposte di cui all’articolo 14*a* capoverso 4 sono sottoposti al Consiglio federale per la prima volta al più tardi cinque anni dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
@@ -516,7 +521,7 @@ Il rapporto di valutazione e le proposte di cui all’articolo 14*a* capoverso 4
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2001[^64]
+Data dell’entrata in vigore: 1° gennaio 2001[^66]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
@@ -530,14 +535,14 @@ Data dell’entrata in vigore: 1° gennaio 2001[^64]
 [^10]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^11]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^12]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^13]: RS 810.12
-[^14]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^15]: RS 810.12
-[^16]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^17]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^18]: RS 810.12
-[^19]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^20]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^13]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^14]: RS 810.12
+[^15]: Introdotto dal n. I della LF del 12 dic. 2014 (RU 2017 3641; FF 2013 5041). Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^16]: RS 810.12
+[^17]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^18]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^19]: RS 810.12
+[^20]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
 [^21]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^22]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^23]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
@@ -549,25 +554,25 @@ Data dell’entrata in vigore: 1° gennaio 2001[^64]
 [^29]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^30]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^31]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^32]: Abrogato dall’all. n. 87 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^33]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^34]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^35]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^32]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^33]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^34]: Abrogato dall’all. n. 87 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^35]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^36]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^37]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^38]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^39]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^40]: RS 810.31
-[^41]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^42]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^39]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^40]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^41]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^42]: RS 810.31
 [^43]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^44]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^45]: RS 210
-[^46]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^47]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^48]: Abrogato dall’all. n. 87 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^49]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^50]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^45]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^46]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^47]: RS 210
+[^48]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^49]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^50]: Abrogato dall’all. n. 87 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^51]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^52]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^53]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
@@ -575,10 +580,12 @@ Data dell’entrata in vigore: 1° gennaio 2001[^64]
 [^55]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^56]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^57]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^58]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^59]: Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^60]: Nuovo testo della comminatoria giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^61]: La mod. può essere consultata alla RU 2000 3055.
-[^62]: Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008 (RU 2003 3681; FF 2003 1045).
-[^63]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^64]: DCF del 4 dic. 2000.
+[^58]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^59]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^60]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^61]: Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^62]: Nuovo testo della comminatoria giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^63]: La mod. può essere consultata alla RU 2000 3055.
+[^64]: Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008 (RU 2003 3681; FF 2003 1045).
+[^65]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^66]: DCF del 4 dic. 2000.
