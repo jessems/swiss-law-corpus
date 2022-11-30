@@ -4,8 +4,8 @@ sr: "814.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/501"
 title: "Ordonnance du DFI du 26 juin 2020 sur les validations de compétences et les attestations de compétences requises pour les manifestations avec rayonnement laser"
 lang: "fr"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20200801/fr/xml/fedlex-data-admin-ch-eli-cc-2020-501-20200801-fr-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-501-20221201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les validations de compétences et les attestations <br>de compétences requises pour les manifestations <br>avec rayonnement laser
 
-du 26 juin 2020 (Etat le 1<sup>er</sup> août 2020)
+du 26 juin 2020 (État le 1<sup>er</sup> décembre 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -61,10 +61,10 @@ Annexe
 
 - 1. La validation de compétences prévue à l’art. 16, al. 1, let. a, O-LRNIS (VC) et l’attestation de compétences prévue à l’art. 16, al. 1, let. b, O-LRNIS (AC) autorisent leurs titulaires à utiliser des installations laser des classes 1M, 2M, 3R, 3B et 4 lors de manifestations avec rayonnement laser:
 
-| Désignation | Organismes d’responsables de l’examen habilités à délivrer le titre de qualification |
+| Désignation | Organismes responsables de l’examen habilités à délivrer le titre de qualification |
 |---|---|
-| VC pour les manifestations sans rayonnement laser dans la zone réservée au public | – Technische Berufsschule Zürich; <br>Ausstellungsstrasse 70, 8090 Zurich– Laserworld Switzerland SA; <br>Kreuzlingerstrasse 5, 8574 Lengwil |
-| AC pour les manifestations avec rayonnement laser dans la zone réservée au public | – Technische Berufsschule Zürich; <br>Ausstellungsstrasse 70, 8090 Zurich– Laserworld Switzerland SA; <br>Kreuzlingerstrasse 5, 8574 Lengwil |
+| VC pour les manifestations sans rayonnement laser dans la zone réservée au public | – LASERwerk Laser- und Projektionstechnik, <br>Fellenbergstrasse 14, 3012 Berne– Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
+| AC pour les manifestations avec rayonnement laser dans la zone réservée au public | – Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
 
 - 2.
   La VC et l’AC comprennent les indications suivantes:
