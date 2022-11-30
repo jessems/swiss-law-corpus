@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221010/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221010-it-xml-4.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 10 ottobre 2022)
+del 4 giugno 2021 (Stato 1° dicembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -799,7 +799,9 @@ Allegato 5
   - – Togo
 - 2.3
   Sono riconosciuti i certificati di vaccinazione che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi dagli Stati e dalle regioni seguenti:
+  - – Brasile
   - – Colombia
+  - – Repubblica di Corea
   - – Ecuador
   - – Filippine
   - – Giordania
@@ -808,7 +810,6 @@ Allegato 5
   - – Madagascar
   - – Oman
   - – Perù
-  - – Repubblica di Corea
   - – Tunisia
 - 2.4 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
 
