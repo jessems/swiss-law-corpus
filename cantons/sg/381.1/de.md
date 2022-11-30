@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/2871/show_as_json"
+version: "2022-12-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/3412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 27.09.1998 (Stand 01.01.2020)
+vom 27.09.1998 (Stand 01.12.2022)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -671,44 +671,97 @@ als Gesetz:[^2]
 - c) Geltendmachung der Leistungsabgeltung gegenüber anderen Kantonen und Kostenübernahmegarantien;
 - d) Berechnung von Beiträgen der Unterhaltspflichtigen und Leistungsabgeltungen.
 
+# (4<sup>bis</sup>) IV<sup>bis</sup>. Weitere Beiträge\*
+
+###### Art. 45a\* Integrationspauschalen a) Grundsatz
+
+<sup>1</sup> Der Kanton und die politischen Gemeinden sorgen im Rahmen ihrer jeweiligen Zuständigkeiten und im Sinn der Grundsätze der Integrationsförderung[^34] für einen möglichst zielgruppenspezifischen und wirkungsvollen Einsatz der Integrationspauschalen, die der Bund nach Art. 58 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^35] ausrichtet.
+
+<sup>2</sup> Die Hauptverantwortung für die Erfüllung der Aufgaben, die mit den Integrationspauschalen finanziert werden, liegt bei den politischen Gemeinden.
+
+###### Art. 45b\* b) politische Gemeinden
+
+<sup>1</sup> Die politischen Gemeinden sind insbesondere zuständig für:
+
+- a) die Verwendung der Mittel aus den Integrationspauschalen im Rahmen der bundesrechtlichen Vorgaben und der Vereinbarung nach Art. 45f dieses Erlasses;
+- b) die Berichterstattung über die Verwendung der Mittel an die zuständige Stelle des Kantons.
+
+<sup>2</sup> Sie stellen für die in ihrer Zuständigkeit liegenden Personen nach Art. 58 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^36] eine durchgehende Fallführung, in der Regel gestützt auf einen individuellen Integrationsplan, sicher.
+
+<sup>3</sup> Sie beachten bei der Verwendung der Mittel aus den Integrationspauschalen die Vorgaben der Gesetzgebung über das öffentliche Beschaffungswesen, soweit diese im Rahmen der Aufgaben, die mit den Integrationspauschalen finanziert werden, anwendbar sind.
+
+###### Art. 45c\* c) zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement ist insbesondere zuständig für:
+
+- a) die Mitteilung über die jährliche Zuweisung und Auszahlung der Mittel aus den Integrationspauschalen an die einzelnen politischen Gemeinden. Die Zuweisung richtet sich insbesondere nach der Zahl vorläufig Aufgenommener und Flüchtlinge je politischer Gemeinde;
+- b) die Aufsicht über die Mittelverwendung im Rahmen der bundesrechtlichen Vorgaben und der Vereinbarung nach Art. 45f dieses Erlasses;
+- c) die Berichterstattung über die Verwendung der Integrationspauschalen an den Bund.
+
+<sup>2</sup> Bei der Wahrnehmung seiner Zuständigkeiten trägt das zuständige Departement der Hauptverantwortung der politischen Gemeinden für die Erfüllung der Aufgaben, die mit den Integrationspauschalen finanziert werden, Rechnung.
+
+###### Art. 45d\* Verwendung der Mittel a) durchgehende Fallführung
+
+<sup>1</sup> Ein Teil der Mittel kann zur Deckung der Kosten für die durchgehende Fallführung verwendet werden.
+
+###### Art. 45e\* b) durch die politische Gemeinde nicht ausgeschöpfte Mittel
+
+<sup>1</sup> Durch die politische Gemeinde nicht ausgeschöpfte Mittel werden dem Kanton zurückerstattet. Sie stehen in den Folgejahren unter Berücksichtigung der bundesrechtlichen Vorgaben vollumfänglich sämtlichen politischen Gemeinden zur Verfügung, gemäss deren jeweiligem Anteil an den zuzuweisenden Mitteln.
+
+###### Art. 45f\* Vereinbarung
+
+<sup>1</sup> Zur Umsetzung der Bestimmungen dieses Abschnitts schliessen die Regierung und die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten eine Vereinbarung ab. Darin werden insbesondere festgelegt:
+
+- a) grundlegende Kriterien, die Angebote erfüllen müssen, damit sie mit den Integrationspauschalen finanziert werden können;
+- b) Einzelheiten der Finanzierung, insbesondere:
+  -  Verteilschlüssel für die Zuweisung der Mittel aus den Integrationspauschalen an die einzelnen politischen Gemeinden sowie Auszahlungsmodalitäten;
+  -  Anrechenbarkeit von Kosten für die durchgehende Fallführung;
+  -  Massnahmen bei nicht korrekter Mittelverwendung durch die politischen Gemeinden;
+- c) Massnahmen zur Qualitätssicherung und Qualitätsentwicklung;
+- d) Vorgaben für die Berichterstattung der politischen Gemeinden über die Verwendung der Mittel aus den Integrationspauschalen an die zuständige Stelle des Kantons;
+- e) Einzelheiten zur Wahrnehmung der Aufsicht über die Mittelverwendung durch das zuständige Departement;
+- f) soweit erforderlich Übergangsbestimmungen für den Wechsel vom bisherigen Finanzierungssystem für die Verwendung der Mittel aus den Integrationspauschalen zum Finanzierungssystem nach Art. 45a ff. dieses Erlasses.
+
+<sup>2</sup> Die Vereinbarung wird unbefristet abgeschlossen. Sie kann im gegenseitigen Einvernehmen geändert werden.
+
 # (5.) V. Schlussbestimmungen
 
-###### Art. 46 [^34]
+###### Art. 46 [^37]
 
-###### Art. 47 [^35]
+###### Art. 47 [^38]
 
-###### Art. 48 [^36]
+###### Art. 48 [^39]
 
-###### Art. 49 [^37]
+###### Art. 49 [^40]
 
-###### Art. 50 [^38]
+###### Art. 50 [^41]
 
-###### Art. 51 [^39]
+###### Art. 51 [^42]
 
-###### Art. 52 [^40]
+###### Art. 52 [^43]
 
-###### Art. 53 [^41]
+###### Art. 53 [^44]
 
-###### Art. 54 [^42]
+###### Art. 54 [^45]
 
 ###### Art. 55 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^43]
-- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^44]
-- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^45]
-- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^46]
+- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^46]
+- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^47]
+- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^48]
+- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^49]
 
 ###### Art. 56 Übergangsbestimmungen a) laufende Unterstützung
 
-<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^47] ausgerichtet.
+<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^50] ausgerichtet.
 
 <sup>2</sup> Die Rückerstattung richtet sich nach neuem Recht. Die Frist nach Art. 21 Abs. 2 dieses Gesetzes beginnt mit dessen Vollzugsbeginn zu laufen.
 
 ###### Art. 57 b) Gemeindebeitrag an die Invalidenversicherung
 
-<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^48] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
+<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^51] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
 
 <sup>2</sup> Sie bestimmt Zahl und Höhe der Raten.
 
@@ -720,7 +773,7 @@ als Gesetz:[^2]
 
 <sup>2</sup> Kommt innert zwei Jahren seit Vollzugsbeginn dieses Erlasses keine Vereinbarung über die Abtretung und Entschädigung nach Abs. 1 dieser Bestimmung zustande, entscheidet das zuständige Departement.
 
-###### Art. 57b\* d) des V. Nachtrags vom 29. Januar 2019[^49]
+###### Art. 57b\* d) des V. Nachtrags vom 29. Januar 2019[^52]
 
 <sup>1</sup> Die bei Vollzugsbeginn dieses Nachtrags dem Bereich A der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE unterstellten Einrichtungen gelten als beitragsberechtigte Einrichtungen nach Art. 40d dieses Erlasses.
 
@@ -736,7 +789,7 @@ als Gesetz:[^2]
 
 ###### Art. 61 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^50]
+<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^53]
 
 nGS 33–104
 
@@ -904,6 +957,13 @@ nGS 33–104
 | Art. 44 | aufgehoben | 47–139 | 07.08.2012 | 01.01.2013 |
 | Art. 45 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
 | Art. 45, Abs. 1, b) | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Gliederungstitel 4<sup>bis</sup> | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
+| Art. 45a | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
+| Art. 45b | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
+| Art. 45c | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
+| Art. 45d | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
+| Art. 45e | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
+| Art. 45f | eingefügt | 2022-060 | 15.11.2022 | 01.12.2022 |
 | Art. 57a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 57b | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 58 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
@@ -1077,6 +1137,13 @@ nGS 33–104
 | 29.01.2019 | 01.01.2020 | Art. 43a | eingefügt | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 45, Abs. 1, b) | geändert | 2019-024 |
 | 29.01.2019 | 01.01.2020 | Art. 57b | eingefügt | 2019-024 |
+| 15.11.2022 | 01.12.2022 | Gliederungstitel 4<sup>bis</sup> | eingefügt | 2022-060 |
+| 15.11.2022 | 01.12.2022 | Art. 45a | eingefügt | 2022-060 |
+| 15.11.2022 | 01.12.2022 | Art. 45b | eingefügt | 2022-060 |
+| 15.11.2022 | 01.12.2022 | Art. 45c | eingefügt | 2022-060 |
+| 15.11.2022 | 01.12.2022 | Art. 45d | eingefügt | 2022-060 |
+| 15.11.2022 | 01.12.2022 | Art. 45e | eingefügt | 2022-060 |
+| 15.11.2022 | 01.12.2022 | Art. 45f | eingefügt | 2022-060 |
 
 [^1]: ABl 1997, 1769.
 [^2]: Abgekürzt SHG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 27. September 1998; in Vollzug ab 1. Januar 1999.
@@ -1111,20 +1178,23 @@ nGS 33–104
 [^31]: SR 211.222.338.
 [^32]: sGS 381.31.
 [^33]: SR 312.1.
-[^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^34]: Art. 53 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005, SR 142.20.
+[^35]: SR 142.20.
+[^36]: SR 142.20.
 [^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^42]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^43]: nGS 19–81 (sGS 373.1).
-[^44]: nGS 28–48 (sGS 381.1).
-[^45]: nGS 28–17 (sGS 382.1).
-[^46]: nGS 27–24 (sGS 387.2).
+[^43]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^44]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^45]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^46]: nGS 19–81 (sGS 373.1).
 [^47]: nGS 28–48 (sGS 381.1).
-[^48]: sGS 350.1.
-[^49]: nGS 2019-024.
-[^50]: Art. 6 RIG, sGS 125.1.
+[^48]: nGS 28–17 (sGS 382.1).
+[^49]: nGS 27–24 (sGS 387.2).
+[^50]: nGS 28–48 (sGS 381.1).
+[^51]: sGS 350.1.
+[^52]: nGS 2019-024.
+[^53]: Art. 6 RIG, sGS 125.1.
