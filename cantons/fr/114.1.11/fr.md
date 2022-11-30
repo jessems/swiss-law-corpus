@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220390/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
 
 114.1.11
 Règlement sur le droit de cité fribourgeois (RDCF)
-du 19.03.2018 (version entrée en vigueur le 01.01.2022)
+du 19.03.2018 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 2014 sur la nationalité suisse (LN);
@@ -457,7 +457,7 @@ Communications
 1
 Les décisions de naturalisation, de réintégration ou de libération prononcées
 par l'autorité cantonale sont communiquées notamment:
-a) au Service de la protection de la population et des affaires militaires;
+a) au Service de la sécurité civile et militaire;
 b) au Service de la population et des migrants;
 c) à la commune de domicile;
 d) aux autorités d'état civil compétentes.
@@ -588,6 +588,7 @@ Elément touché
 03.11.2021
 03.11.2021
 03.11.2021
+08.11.2022
 
 Acte
 Art. 11a
@@ -608,6 +609,7 @@ Art. A1-1 al. 1, a), 11.
 Art. A1-1 al. 1, a), 12.
 Art. A1-1 al. 1, a), 14.
 Art. A1-1 al. 1, f), 4.
+Art. 23 al. 1, a)
 
 Type de
 modification
@@ -630,6 +632,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -652,6 +655,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -666,6 +670,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.12.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -698,6 +703,7 @@ Source (ROF depuis 2002)
 2021_135
 2021_135
 2021_135
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
@@ -710,6 +716,7 @@ Art. 11a
 Art. 15
 Art. 18 al. 4, c)
 Art. 18 al. 4, d)
+Art. 23 al. 1, a)
 Art. A1-1 al. 1
 Art. A1-1 al. 1, a), 4.
 Art. A1-1 al. 1, a), 5.
@@ -730,6 +737,7 @@ introduit
 modifié
 introduit
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -753,6 +761,7 @@ Adoption
 03.11.2021
 03.11.2021
 03.11.2021
+08.11.2022
 03.11.2021
 03.11.2021
 03.11.2021
@@ -775,6 +784,7 @@ Adoption
 2021_135
 2021_135
 2021_135
+2022_113
 2021_135
 2021_135
 2021_135

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220390/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
 
 114.1.11
 Reglement über das freiburgische Bürgerrecht (BRR)
-vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2022)
+vom 19.03.2018 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG);
@@ -482,7 +482,7 @@ Mitteilungen
 1
 Die Entscheide der Kantonsbehörde über Einbürgerung, Wiedereinbürgerung oder Entlassung aus dem Bürgerrecht werden namentlich folgenden
 Stellen mitgeteilt:
-a) dem Amt für Bevölkerungsschutz und Militär;
+a) dem Amt für zivile Sicherheit und Militär;
 b) dem Amt für Bevölkerung und Migration;
 c) der Wohnsitzgemeinde;
 d) den zuständigen Zivilstandsbehörden.
@@ -607,6 +607,7 @@ Beschluss
 03.11.2021
 03.11.2021
 03.11.2021
+08.11.2022
 
 Berührtes Element
 Erlass
@@ -637,6 +638,7 @@ Art. A1-1 Abs. 1, a),
 14.
 Art. A1-1 Abs. 1, f),
 4.
+Art. 23 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -725,6 +727,12 @@ geändert
 
 2021_135
 
+geändert
+
+01.12.2022
+
+2022_113
+
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -736,13 +744,12 @@ Art. 11a
 Art. 15
 Art. 18 Abs. 4, c)
 Art. 18 Abs. 4, d)
+Art. 23 Abs. 1, a)
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1, a),
 4.
 Art. A1-1 Abs. 1, a),
 5.
-Art. A1-1 Abs. 1, a),
-6.
 
 Änderungstyp
 Grunderlass
@@ -752,6 +759,7 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -767,6 +775,7 @@ Beschluss
 03.11.2021
 03.11.2021
 03.11.2021
+08.11.2022
 03.11.2021
 03.11.2021
 
@@ -780,6 +789,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.12.2022
 01.01.2022
 01.01.2022
 
@@ -793,15 +803,8 @@ Quelle (ASF seit 2002)
 2021_135
 2021_135
 2021_135
+2022_113
 2021_135
-2021_135
-
-geändert
-
-03.11.2021
-
-01.01.2022
-
 2021_135
 
 geändert
@@ -818,6 +821,8 @@ geändert
 
 Freiburgisches Bürgerrecht – R
 Berührtes Element
+Art. A1-1 Abs. 1, a),
+6.
 Art. A1-1 Abs. 1, a),
 7.
 Art. A1-1 Abs. 1, a),
@@ -839,6 +844,14 @@ Beschluss
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2022
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
 2021_135
 
 geändert
