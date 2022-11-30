@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20210415/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20210415-it-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20221201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulla cartella informatizzata del paziente
 
 (OCIP-DFI)
 
-del 22 marzo 2017 (Stato 15 aprile 2021)
+del 22 marzo 2017 (Stato 1° dicembre 2022) (Stato 1° dicembre 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -86,6 +86,10 @@ L’allegato 5 stabilisce in applicazione dell’articolo 10 capoverso 3 lettere
 
 <sup>3</sup> L’UFSP può adeguare le prescrizioni allo stato della tecnica secondo il capoverso 2.
 
+###### Art. 8b[^9] Disposizione transitoria della modifica del 28 ottobre 2022
+
+Fino al 31 dicembre 2023 le comunità e le comunità di riferimento non sono tenute ad attuare la modifica del 28 ottobre 2022.
+
 ###### Art. 9 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 aprile 2017.
@@ -136,56 +140,56 @@ Allegato 2
 
 (art. 2)
 
-# Condizioni tecniche e organizzative di certificazione per le comunità e le comunità di riferimento[^9]
+# Condizioni tecniche e organizzative di certificazione per le comunità e le comunità di riferimento[^10]
 
 Allegato 3
 
 (art. 3)
 
-# Metadati per lo scambio di dati medici<sup>[^10]</sup>
+# Metadati per lo scambio di dati medici<sup>[^11]</sup>
 
 Allegato 4
 
 (art. 4)
 
-# Formati di scambio<sup>[^11]</sup>
+# Formati di scambio<sup>[^12]</sup>
 
 Allegato 5
 
 (art. 5)
 
-# Profili d’integrazione<sup>[^12]</sup>
+# Profili d’integrazione
 
-## 1 Profili d’integrazione IHE<sup>[^13]</sup>
+## 1 Profili d’integrazione IHE[^13]
 
-| Profili d’integrazione | Documento tecnico | Transazioni | Adeguamenti nazionali |
+| Profilo d’integrazione | Documento tecnico | Transazioni | Adeguamenti nazionali |
 |---|---|---|---|
-| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Authenticate Node [ITI‑19] Record Audit Event [ITI‑20] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| CT | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Maintain Time [ITI-1] | No |
-| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.7, July 24, 2018 | Provider Information Query [ITI-58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| PDQv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Demographics Query HL7 V3 [ITI-47] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| PIXv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Identity Feed HL7 V3 [ITI-44] PIXV3 Query [ITI-45] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update, Revision 1.0, <br>May 23, 2018 | Restricted Update Document Set [ITI‑92] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| SVS | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Retrieve Value Set [ITI‑48] | No |
-| XCA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Query [ITI-38] Cross Gateway Retrieve [ITI-39] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, July 27, 2018 | Cross Gateway Retrieve Image Document Set [RAD-75] | No |
-| XCPD | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Patient Discovery [ITI-55] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| XDM | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Distribute Document Set on Media [ITI-32] | No |
-| XDS | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Registry Stored Query [ITI-18] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-|  | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] |  |
-| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, July 27, 2018 | Provide & Register Imaging Document <br>Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.10, July 24, 2018 | Update Document Set [ITI-57] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
-| XUA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Authenticate User Get X-User Assertion Provide X-User <br>Assertion [ITI-40] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
+| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0,<br>July 24, 2018 | Authenticate Node <br>[ITI-19] Record Audit Event <br>[ITI-20] | Allegato 5 complemento 1[^14] OCIP-DFI, <br>edizione 5 |
+| CT | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0,<br>July 24, 2018 | Maintain Time [ITI-1] | No |
+| HPD | IHE IT Infrastructure Technical Framework, Supplement <br>Healthcare Provider Directory (HPD), <br>Revision 1.7,<br>July 24, 2018 | Provider Information <br>Query [ITI-58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| PDQv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Patient Demographics Query HL7 V3 [ITI-47] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| PIXv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Patient Identity Feed HL7 V3 [ITI-44] PIXV3 Query [ITI-45] PIXV3 Update Notification [ITI-46] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update, Revision 1.0,<br>May 23, 2018 | Restricted Update Document Set [ITI‑92] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| SVS | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Retrieve Value Set <br>[ITI-48] | No |
+| XCA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Cross Gateway Query <br>[ITI-38] Cross Gateway Retrieve [ITI-39] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), <br>Revision 17.0, <br>July 27, 2018 | Cross Gateway Retrieve Image Document Set [RAD-75] | No |
+| XCPD | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Cross Gateway Patient Discovery [ITI-55] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| XDM | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Distribute Document Set on Media [ITI-32] | No |
+| XDS | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), <br>Revision 15.0,<br>July 24, 2018 | Registry Stored Query <br>[ITI-18] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+|  | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] |  |
+| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0,<br>July 27, 2018 | Provide & Register Imaging Document <br>Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.10,<br>July 24, 2018 | Update Document Set <br>[ITI-57] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
+| XUA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Allegato 5 complemento 1 OCIP-DFI, <br>edizione 5 |
 
 ## 2 Profili d’integrazione nazionali
 
-| Profili d’integrazione | Documento tecnico | Transazioni |
+| Profilo d’integrazione | Documento tecnico | Transazioni |
 |---|---|---|
-| CH:ADR | Allegato 5 complemento 2.1 OCIP-DFI, profilo d’integrazione Authorization Decision Request (CH:ADR), edizione 4 | Authorization Decision Request (CH:ADR) |
-| CH:ATC | Allegato 5 complemento 2.2 OCIP-DFI, profilo d’integrazione Audit Trail Consumption (CH:ATC), edizione 3 | Retrieve ATNA Audit Event [ITI‑81] |
-|  | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), August 31, 2015 | Incorporate Authorization Token [ITI-72] |
-| CH:CPI | Allegato 5 complemento 2.3 OCIP-DFI, profilo d’integrazione Community Portal Index (CH:CPI), edizione 4 | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
-| CH:PPQ | Allegato 5 complemento 2.1 OCIP-DFI, profilo d’integrazione Privacy Policy Query (CH:PPQ), edizione 4 | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve (CH:PPQ-2) |
+| CH:ADR | Allegato 5 complemento 2.1[^15] OCIP-DFI, profilo d’integrazione Authorization Decision Request (CH:ADR), edizione 4 | Authorization Decision Request (CH:ADR) |
+| CH:ATC | Allegato 5 complemento 2.2[^16] OCIP-DFI, profilo d’integrazione Audit Trail Consumption (CH:ATC), edizione 3 | Retrieve ATNA Audit<br>Event [ITI-81] |
+|  | IHE IT Infrastructure Technical Framework, Supplement <br>Internet User Authorization (IUA), August 31, 2015 | Incorporate Authorization Token [ITI-72] |
+| CH:CPI | Allegato 5 complemento 2.3[^17] OCIP-DFI, profilo d’integrazione Community Portal Index (CH:CPI), edizione 4 | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
+| CH:PPQ | Allegato 5 complemento 2.1 OCIP-DFI, profilo d’integrazione Privacy Policy Query (CH:PPQ), edizione 4 | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve <br>(CH:PPQ-2) |
 
 Allegato 6
 
@@ -260,8 +264,8 @@ Allegato 7
   - 1.1.1 conoscenze in materia di informatica medica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore dell’informatica medica oppure una formazione completa di almeno un anno, con approfondimento nell’informatica medica, presso una scuola universitaria o una scuola universitaria professionale;
   - 1.1.2 conoscenze del diritto in materia di protezione dei dati: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della protezione dei dati oppure una formazione completa di almeno un anno, con approfondimento nel diritto sulla protezione dei dati, presso una scuola universitaria o una scuola universitaria professionale;
   - 1.1.3 conoscenze in materia di sicurezza informatica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della sicurezza informatica oppure una formazione completa di almeno un anno, con approfondimento nella sicurezza informatica, presso una scuola universitaria o una scuola universitaria professionale;
-  - 1.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^14];
-  - 1.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^15].
+  - 1.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^18];
+  - 1.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^19].
 - 1.2 L’organismo di certificazione deve provare di disporre di personale qualificato per i singoli settori. La perizia da parte di un gruppo interdisciplinare è autorizzata.
 
 ## 2 Certificazione degli emittenti di strumenti d’identificazione
@@ -271,21 +275,21 @@ Allegato 7
   - 2.1.1 conoscenze in materia di identificazione e autenticazione: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore dell’identificazione e autenticazione oppure una formazione completa di almeno un anno, con approfondimento nell’identificazione e autenticazione, presso una scuola universitaria o una scuola universitaria professionale;
   - 2.1.2 conoscenze del diritto in materia di protezione dei dati: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della protezione dei dati oppure una formazione completa di almeno un anno, con approfondimento nel diritto sulla protezione dei dati, presso una scuola universitaria o una scuola universitaria professionale;
   - 2.1.3 conoscenze in materia di sicurezza informatica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della sicurezza informatica oppure una formazione completa di almeno un anno, con approfondimento nella sicurezza informatica, presso una scuola universitaria o una scuola universitaria professionale;
-  - 2.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^16];
-  - 2.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^17].
+  - 2.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^20];
+  - 2.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^21].
 - 2.2 L’organismo di certificazione deve provare di disporre di personale qualificato per i singoli settori. La perizia da parte di un gruppo interdisciplinare è autorizzata.
 
 Allegato 8
 
 (art. 8)
 
-# Requisiti di certificazione tecnici e organizzativi per emittenti di strumenti d'identificazione<sup>[^18]</sup>
+# Requisiti di certificazione tecnici e organizzativi per emittenti di strumenti d'identificazione<sup>[^22]</sup>
 
 Allegato 9
 
 (art. 8*a*)
 
-# Metadati per il servizio di ricerca di dati delle strutture sanitarie e dei professionisti della salute[^19]
+# Metadati per il servizio di ricerca di dati delle strutture sanitarie e dei professionisti della salute[^23]
 
 [^1]: RS 816.11
 [^2]: Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
@@ -295,14 +299,18 @@ Allegato 9
 [^6]: Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
 [^7]: Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
 [^8]: RS 431.903
-[^9]: Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna, o consultato sul sito Internet www.ehealth.admin.ch.
-[^10]: Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
-[^11]: Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
-[^12]: I profili d’integrazione menzionati possono essere consultati gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna, www.ehealth.admin.ch o l’IHE Suisse, Oberstrasse 222, 9014 San Gallo, www.ihe-suisse.ch. Il testo degli adeguamenti nazionali dei profili d’integrazione non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
+[^9]: Introdotto dal n. I dell’O del DFI del 28 ott. 2022, in vigore dal 1° dic. 2022 (RU 2022 657).
+[^10]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^11]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^12]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^13]: Integrating the Healthcare Enterprise
-[^14]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
-[^15]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
-[^16]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
-[^17]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
-[^18]: Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
-[^19]: Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna, o consultato sul sito Internet www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
+[^14]: Il contenuto dell’allegato 5 complemento 1 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^15]: Il contenuto dell’allegato 5 complemento 2.1 può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
+[^16]: Il contenuto dell’allegato 5 complemento 2.2 può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
+[^17]: Il contenuto dell’allegato 5 complemento 2.3 può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
+[^18]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+[^19]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+[^20]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+[^21]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+[^22]: Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
+[^23]: Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna, o consultato sul sito Internet www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
