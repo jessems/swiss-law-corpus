@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.1"
 title: "Gesetz über den Umweltschutz"
 lang: "fr"
-version: "2020-01-24"
-source: "https://lex.vs.ch/api/fr/texts_of_law/814.1/versions/2655/show_as_json"
+version: "2022-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.1/versions/3503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la protection de l'environnement
 
 (LcPE)
 
-du 18.11.2010 (état 24.01.2020)
+du 18.11.2010 (état 01.12.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -277,13 +277,9 @@ ordonne:[^1]
 
 <sup>4</sup> Le département en charge des routes rend compte à l'autorité fédérale compétente de l'utilisation des subventions.
 
-## 2.5 Protection contre les sons et lasers
+## 2.5 … \*
 
-###### Art. 34 Compétence
-
-<sup>1</sup> Les communes sont chargées de l'exécution de l'ordonnance sur la protection contre les nuisances sonores et les rayons laser lors de manifestations.
-
-<sup>2</sup> Le service met à disposition des communes les instruments de mesure adéquats.
+###### Art. 34 \* …
 
 ## 2.6 Protection contre le rayonnement non ionisant
 
@@ -403,7 +399,7 @@ ordonne:[^1]
 
 <sup>5</sup> La part des coûts à la charge d'un responsable inconnu ou insolvable incombe aux communes. En sus des indemnités fédérales concernées, le canton participe à la part communale de ces frais, par une subvention de 40 pour cent des coûts imputables. Les mesures d'investigation, de surveillance et d'assainissement respectent les exigences fédérales.
 
-<sup>5<sup>bis</sup></sup> La part des coûts à la charge des sociétés de tir responsables et exploitant un stand de tir intercommunal ou organisant des tirs incombe, au prorata, aux communes sur le territoire desquelles les sociétés de tir ont leur siège, lorsqu’elles sont considérées comme insolvables. \*
+<sup>5<sup>bis</sup></sup> … \*
 
 <sup>6</sup> Les montants sont attribués en fonction d'une liste de priorités établie par le département.
 
@@ -517,6 +513,8 @@ RCV BO/Abl 48/2010, 17/2011
 | 16.05.2013 | 01.01.2014 | Art. 55 al. 2 | modifié | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 55a | introduit | BO/Abl. 36/2013, 52/2013 |
 | 12.12.2019 | 24.01.2020 | Art. 48 al. 5<sup>bis</sup> | introduit | RO/AGS 2020-039 |
+| 12.12.2019 | 01.12.2022 | Titre 2.5 | abrogé | RO/AGS 2022-001 |
+| 12.12.2019 | 01.12.2022 | Art. 34 | abrogé | RO/AGS 2022-001 |
 
 # Tableau des modifications par disposition
 
@@ -541,6 +539,8 @@ RCV BO/Abl 48/2010, 17/2011
 | Art. 27 al. 1 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 27 al. 2 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 27 al. 3 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
+| Titre 2.5 | 12.12.2019 | 01.12.2022 | abrogé | RO/AGS 2022-001 |
+| Art. 34 | 12.12.2019 | 01.12.2022 | abrogé | RO/AGS 2022-001 |
 | Art. 40 | 16.05.2013 | 01.01.2014 | révisé totalement | BO/Abl. 36/2013, 52/2013 |
 | Art. 48 al. 5<sup>bis</sup> | 12.12.2019 | 24.01.2020 | introduit | RO/AGS 2020-039 |
 | Art. 50 | 16.05.2013 | 01.01.2014 | abrogé | BO/Abl. 36/2013, 52/2013 |

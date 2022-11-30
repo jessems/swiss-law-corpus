@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.1"
 title: "Gesetz über den Umweltschutz"
 lang: "de"
-version: "2020-01-24"
-source: "https://lex.vs.ch/api/fr/texts_of_law/814.1/versions/2655/show_as_json"
+version: "2022-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.1/versions/3503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Umweltschutz
 
 (kUSG)
 
-vom 18.11.2010 (Stand 24.01.2020)
+vom 18.11.2010 (Stand 01.12.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -277,13 +277,9 @@ verordnet:[^1]
 
 <sup>4</sup> Das für den Strassenbau zuständige Department legt der zuständigen Bundesbehörde Rechenschaft über die Verwendung der Beihilfen ab.
 
-## 2.5 Schutz vor Schalleinwirkungen und Laserstrahlen
+## 2.5 … \*
 
-###### Art. 34 Zuständigkeit
-
-<sup>1</sup> Die Gemeinden sind mit dem Vollzug der Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen beauftragt.
-
-<sup>2</sup> Die Dienststelle stellt den Gemeinden geeignete Messinstrumente zur Verfügung.
+###### Art. 34 \* …
 
 ## 2.6 Schutz vor nichtionisierender Strahlung
 
@@ -403,7 +399,7 @@ verordnet:[^1]
 
 <sup>5</sup> Wenn der Verursacher unbekannt oder zahlungsunfähig ist, trägt dessen Kostenanteil die Gemeinde. Nebst den Abgeltungen des Bundes leistet der Kanton an die Gemeinde einen Beitrag von 40 Prozent an den anrechenbaren Kosten. Die Massnahmen zur Untersuchung, Überwachung und Sanierung richten sich nach den gesetzlichen Anforderungen des Bundes.
 
-<sup>5<sup>bis</sup></sup> Wenn es sich bei den Verursachern um Schiessvereine handelt, die einen interkommunalen Schiesstand betreiben oder Schiessübungen darin organisieren und als zahlungsunfähig eingestuft werden, so wird deren Kostenanteil von den Gemeinden übernommen, in denen die Schiessvereine ihre Sitze haben. \*
+<sup>5<sup>bis</sup></sup> … \*
 
 <sup>6</sup> Die Beträge werden anhand einer Prioritätenliste geleistet, die das Departement erstellt.
 
@@ -517,6 +513,8 @@ CSW BO/Abl 48/2010, 17/2011
 | 16.05.2013 | 01.01.2014 | Art. 55 Abs. 2 | geändert | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 55a | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | 12.12.2019 | 24.01.2020 | Art. 48 Abs. 5<sup>bis</sup> | eingefügt | RO/AGS 2020-039 |
+| 12.12.2019 | 01.12.2022 | Titel 2.5 | aufgehoben | RO/AGS 2022-001 |
+| 12.12.2019 | 01.12.2022 | Art. 34 | aufgehoben | RO/AGS 2022-001 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -541,6 +539,8 @@ CSW BO/Abl 48/2010, 17/2011
 | Art. 27 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 27 Abs. 2 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 27 Abs. 3 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
+| Titel 2.5 | 12.12.2019 | 01.12.2022 | aufgehoben | RO/AGS 2022-001 |
+| Art. 34 | 12.12.2019 | 01.12.2022 | aufgehoben | RO/AGS 2022-001 |
 | Art. 40 | 16.05.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 36/2013, 52/2013 |
 | Art. 48 Abs. 5<sup>bis</sup> | 12.12.2019 | 24.01.2020 | eingefügt | RO/AGS 2020-039 |
 | Art. 50 | 16.05.2013 | 01.01.2014 | aufgehoben | BO/Abl. 36/2013, 52/2013 |
