@@ -4,8 +4,8 @@ sr: "818.101.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/299"
 title: "Verordnung vom 29. April 2015 über mikrobiologische Laboratorien"
 lang: "de"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20220217/de/xml/fedlex-data-admin-ch-eli-cc-2015-299-20220217-de-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2015-299-20221201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über mikrobiologische Laboratorien
 
-vom 29. April 2015 (Stand am 17. Februar 2022)
+vom 29. April 2015 (Stand am 1. Dezember 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -551,14 +551,14 @@ Anhang 2
 
 # Qualitätsmanagementsysteme in Laboratorien
 
-1. Laboratorien, die diagnostische oder epidemiologische Untersuchungen und Untersuchungen zum Ausschluss von übertragbaren Krankheiten durchführen, berücksichtigen bei der Erstellung der Qualitätsmanagementsysteme die folgenden ISO-Normen[^20]:
+1. Laboratorien, die diagnostische oder epidemiologische Untersuchungen und Untersuchungen zum Ausschluss von übertragbaren Krankheiten durchführen, müssen bei der Erstellung der Qualitätsmanagementsysteme die Vorgaben der folgenden Normen[^20] erfüllen:
 
-- a. SN EN ISO/IEC 17025, 2005, (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien);
-- b. SN EN ISO/IEC 15189, 2012, (Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz)
+- a. SN EN ISO/IEC 17025:2018 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien);
+- b. SN EN ISO 15189:2012 (Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz).
 
-2. Laboratorien, die Untersuchungen von Umweltproben durchführen, berücksichtigen bei der Erstellung der Qualitätsmanagmentsysteme die folgende ISO-Norm[^21]:
+2. Laboratorien, die Untersuchungen von Umweltproben durchführen, müssen bei der Erstellung der Qualitätsmanagementsysteme die Vorgaben der folgenden Norm[^21] erfüllen:
 
-- SN EN ISO/IEC 17025, 2005, (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien)
+- SN EN ISO/IEC 17025:2018 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien).
 
 [^1]: SR 818.101
 [^2]: SR 832.102
@@ -579,5 +579,5 @@ Anhang 2
 [^17]: AS 1974 1071
 [^18]: Der Text dieser Normen kann beim Schweizerischen Heilmittelinstitut, Hallerstrasse 7, 3000 Bern 9, eingesehen werden; er kann auch gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^19]: SR 812.213
-[^20]: Der Text dieser Normen kann beim Schweizerischen Heilmittelinstitut, Hallerstrasse 7, 3000 Bern 9, eingesehen werden; er kann auch gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^21]: Der Text dieser Norm kann beim Schweizerischen Heilmittelinstitut, Hallerstrasse 7, 3000 Bern 9, eingesehen werden; er kann auch gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^20]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^21]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
