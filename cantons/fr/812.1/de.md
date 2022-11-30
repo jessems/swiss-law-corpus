@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7212/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewässergesetz
 
 (GewG)
 
-vom 18.12.2009 (Fassung in Kraft getreten am 01.03.2020)
+vom 18.12.2009 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -433,7 +433,7 @@ beschliesst:
 
 <sup>2</sup> Die Kosten der Ausbau-, Instandsetzungs- und Unterhaltsarbeiten gehen zu Lasten der betroffenen Gemeinde. Diese kann von den betroffenen Drittpersonen eine Beteiligung verlangen.
 
-<sup>3</sup> Die Kosten der Arbeiten nach Artikel 27 Abs. 3 und 4 werden von der Betreiberin oder vom Betreiber des künstlichen Sees getragen.
+<sup>3</sup> Die Kosten für die Arbeiten nach Artikel 27 Abs. 3 und 4 sind von denjenigen zu tragen, denen die Ausführung obliegt.
 
 ###### Art. 46 Beteiligung von Drittpersonen
 
@@ -453,7 +453,17 @@ beschliesst:
 
 <sup>3</sup> Wenn die Kosten der Ausbau- und Instandsetzungsarbeiten im Verhältnis zu den Schutzgütern unverhältnismässig hoch sind, wird keine Subvention gewährt; die Revitalisierungsarbeiten und Notfallmassnahmen werden dabei nicht berücksichtigt.
 
-<sup>4</sup> Der Staatsrat kann über Beiträge bis 500'000 Franken je Projekt entscheiden.
+<sup>3a</sup> Für die Verwaltung der Subventionen und die Nachkontrolle gelten die Bestimmungen der Subventionsgesetzgebung.
+
+<sup>4</sup> …
+
+###### Art. 47a Subventionen: Zuständigkeiten
+
+<sup>1</sup> In den Grenzen des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates fallen die Verfügungen über die Gewährung und die Höhe von Subventionen in die Zuständigkeit des Staatsrats.
+
+<sup>2</sup> Der Staatsrat kann der Direktion die Kompetenz zur Gewährung von Subventionen bis zu 500'000 Franken übertragen.
+
+<sup>3</sup> Bei Projekten, die Bestandteil einer Programmvereinbarung sind, umfasst der für die Festlegung der Zuständigkeit berücksichtigte Subventionsbetrag den Anteil des Staates und die Beträge, die er vom Bund erhält. Bei Projekten, die nicht Bestandteil einer Programmvereinbarung sind, ist allein die Höhe der staatlichen Subventionen massgebend.
 
 ###### Art. 48 Zusätzliche Subventionen – Wild- und Gebirgsbäche sowie Bodenverbesserungsarbeiten
 
@@ -593,6 +603,8 @@ beschliesst:
 
 <sup>3</sup> In jedem Fall werden die Wasserbauunternehmen 10 Jahre nach dem Inkrafttreten dieses Gesetzes aufgelöst.
 
+<sup>3a</sup> Der Staatsrat kann nach Anhörung der betroffenen Gemeinden die Auflösung von Wasserbauunternehmen aus wichtigen Gründen und für einen begrenzten Zeitraum aufschieben. Der Staatsrat kann seinen Entscheid rückwirkend auf den 1. Januar 2021 gelten lassen.
+
 <sup>4</sup> Die Gemeinden können diese Aufgaben im Rahmen eines Gemeindeverbands übernehmen, wenn das Wasserbauunternehmen für ein gemeindeübergreifendes Gebiet zuständig war. Die Tabelle der Beitragssätze des Wasserbauunternehmens bleibt auch für den Gemeindeverband gültig. Das Reglement regelt die Beiträge der Eigentümerschaft.
 
 ###### Art. 65 Änderung bisherigen Rechts – Anwendung des Zivilgesetzbuchs
@@ -648,6 +660,11 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 08.09.2011 | Art. 56 | geändert | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 56 | geändert | 01.01.2013 | 2012_016 |
 | 04.02.2020 | Art. 42 Abs. 1, a) | geändert | 01.03.2020 | 2020_015 |
+| 14.10.2022 | Art. 45 Abs. 3 | geändert | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 47 Abs. 3a | eingefügt | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 47 Abs. 4 | aufgehoben | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 47a | eingefügt | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 64 Abs. 3a | eingefügt | 01.12.2022 | 2022_109 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -655,9 +672,14 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 42 Abs. 1, a) | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 45 Abs. 3 | geändert | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 47 Abs. 3a | eingefügt | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 47 Abs. 4 | aufgehoben | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 47a | eingefügt | 14.10.2022 | 01.12.2022 | 2022_109 |
 | Art. 56 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 56 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 61 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 64 Abs. 3a | eingefügt | 14.10.2022 | 01.12.2022 | 2022_109 |
 
 [^1]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^2]: Datum des Inkrafttretens: 1. Januar 2011 (StRB 23.2.2010).

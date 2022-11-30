@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2020-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7212/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les eaux
 
 (LCEaux)
 
-du 18.12.2009 (version entrée en vigueur le 01.03.2020)
+du 18.12.2009 (version entrée en vigueur le 01.12.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -453,7 +453,17 @@ Décrète:
 
 <sup>3</sup> Toute subvention est refusée si le coût des travaux d'aménagement ou de réfection, à l'exclusion des travaux de revitalisation et des mesures d'urgence, est disproportionné par rapport à la valeur des biens à protéger.
 
-<sup>4</sup> La compétence du Conseil d'Etat en matière de subvention est limitée à 500'000 francs par projet.
+<sup>3a</sup> La gestion et le suivi des subventions sont assurés conformément aux dispositions de la législation sur les subventions.
+
+<sup>4</sup> …
+
+###### Art. 47a Subventions: compétences
+
+<sup>1</sup> Dans les limites fixées par la loi du 25 novembre 1994 sur les finances de l'Etat, les décisions sur l'octroi et le montant des subventions sont de la compétence du Conseil d'Etat.
+
+<sup>2</sup> Le Conseil d'Etat peut déléguer à la Direction la compétence d'octroyer des subventions jusqu'à 500'000 francs.
+
+<sup>3</sup> Pour les projets intégrés aux conventions-programmes, le montant de la subvention considéré pour définir les compétences d'octroi comprend la part de l'Etat et les montants qu'il reçoit de la Confédération. Pour les projets hors conventions-programmes, seul le montant de la subvention de l'Etat est considéré.
 
 ###### Art. 48 Subventions complémentaires – en montagne ou lors de travaux d'améliorations foncières
 
@@ -593,6 +603,8 @@ Décrète:
 
 <sup>3</sup> Dans tous les cas, les entreprises d'endiguement sont dissoutes de plein droit dix ans après l'entrée en vigueur de la présente loi.
 
+<sup>3a</sup> Après consultation des communes concernées, le Conseil d'Etat peut prolonger l'existence des entreprises d'endiguement pour de justes motifs et pour une période limitée. Le Conseil d'Etat peut donner à sa décision un effet rétroactif au 1<sup>er</sup> janvier 2021.
+
 <sup>4</sup> Les communes peuvent reprendre ces tâches dans le cadre d'une association intercommunale lorsque l'entreprise d'endiguement concernait un périmètre intercommunal. Le tableau des taux de contributions de l'entreprise d'endiguement reste valable pour l'association intercommunale. Le règlement fixe les modalités concernant les contributions des propriétaires.
 
 ###### Art. 65 Modifications – Application du code civil
@@ -648,6 +660,11 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 08.09.2011 | Art. 56 | modifié | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 56 | modifié | 01.01.2013 | 2012_016 |
 | 04.02.2020 | Art. 42 al. 1, a) | modifié | 01.03.2020 | 2020_015 |
+| 14.10.2022 | Art. 45 al. 3 | modifié | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 47 al. 3a | introduit | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 47 al. 4 | abrogé | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 47a | introduit | 01.12.2022 | 2022_109 |
+| 14.10.2022 | Art. 64 al. 3a | introduit | 01.12.2022 | 2022_109 |
 
 # Tableau des modifications – Par article
 
@@ -655,9 +672,14 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 42 al. 1, a) | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
+| Art. 45 al. 3 | modifié | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 47 al. 3a | introduit | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 47 al. 4 | abrogé | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 47a | introduit | 14.10.2022 | 01.12.2022 | 2022_109 |
 | Art. 56 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 56 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 61 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 64 al. 3a | introduit | 14.10.2022 | 01.12.2022 | 2022_109 |
 
 [^1]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 [^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2011 (ACE 23.2.2010).
