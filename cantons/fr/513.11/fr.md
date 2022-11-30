@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "513.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2010-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/513.11/versions/5251/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/513.11/versions/7628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la taxe d'exemption de l'obligation de servir
 
-du 06.10.2008 (version entrée en vigueur le 01.07.2010)
+du 06.10.2008 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 ###### Art. 2 Autorité compétente
 
-<sup>1</sup> Le Service de la protection de la population et des affaires militaires est l'autorité compétente pour prendre toutes les mesures et décisions en matière de taxe d'exemption de l'obligation de servir.
+<sup>1</sup> Le Service de la sécurité civile et militaire est l'autorité compétente pour prendre toutes les mesures et décisions en matière de taxe d'exemption de l'obligation de servir.
 
 ###### Art. 3 Accès aux données du Service cantonal des contributions
 
@@ -47,7 +47,7 @@ Arrête:
 
 ###### Art. 5 Emoluments
 
-<sup>1</sup> Les décisions prises par le Service de la protection de la population et des affaires militaires sont exemptes d'émoluments.
+<sup>1</sup> Les décisions prises par le Service de la sécurité civile et militaire sont exemptes d'émoluments.
 
 ###### Art. 6 Entrée en vigueur
 
@@ -63,6 +63,8 @@ Arrête:
 | 24.10.2008 | Art. 5 | modifié | 01.01.2009 | 2008_106a |
 | 09.11.2010 | Art. 2 | modifié | 01.07.2010 | 2010_117 |
 | 09.11.2010 | Art. 5 | modifié | 01.07.2010 | 2010_117 |
+| 08.11.2022 | Art. 2 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 5 al. 1 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -70,5 +72,7 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 06.10.2008 | 01.01.2009 | 2008_106 |
 | Art. 2 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 2 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 5 | modifié | 24.10.2008 | 01.01.2009 | 2008_106a |
 | Art. 5 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 5 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
