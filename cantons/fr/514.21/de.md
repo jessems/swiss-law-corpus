@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "514.21"
 title: "Beschluss über eine Finanzhilfe an Schützengesellschaften"
 lang: "de"
-version: "2010-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/514.21/versions/5253/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/514.21/versions/8586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4541"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über eine Finanzhilfe an Schützengesellschaften
 
-vom 11.12.2001 (Fassung in Kraft getreten am 01.07.2010)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Dieser Beschluss definiert die Bedingungen und Modalitäten der Subvention für die Schiessübungen, die im Staatsvoranschlag in Anwendung des Gesetzes vom 31. Dezember 1913 zur Subventionierung der Schiessübungen vorgesehen ist.
+<sup>1</sup> Dieser Beschluss definiert die Bedingungen und Modalitäten der Subvention für die Schiessübungen, die im Staatsvoranschlag in Anwendung des Gesetzes vom 31. Dezember 1913 zur Subventionierung der Schiessübungen[^1] vorgesehen ist.
 
 ###### Art. 2
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Das Amt für Bevölkerungsschutz und Militär erstellt jedes Jahr eine Zusammenstellung der Finanzhilfen und veranlasst deren Zahlung.
+<sup>1</sup> Das Amt für zivile Sicherheit und Militär erstellt jedes Jahr eine Zusammenstellung der Finanzhilfen und veranlasst deren Zahlung.
 
 <sup>2</sup> Der für die Finanzhilfen bestimmte Kredit wird im Voranschlag des Amtes aufgeführt.
 
@@ -82,6 +82,7 @@ BL/AGS 2001 f 674 / d 687
 | 11.12.2001 | Erlass | Grunderlass | 01.01.2002 | BL/AGS 2001 f 674 / d 687 |
 | 04.02.2003 | Art. 5 | geändert | 01.01.2003 | 2003_029 |
 | 09.11.2010 | Art. 5 | geändert | 01.07.2010 | 2010_117 |
+| 08.11.2022 | Art. 5 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -90,3 +91,6 @@ BL/AGS 2001 f 674 / d 687
 | Erlass | Grunderlass | 11.12.2001 | 01.01.2002 | BL/AGS 2001 f 674 / d 687 |
 | Art. 5 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 5 | geändert | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 5 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+
+[^1]: SGF 514.2
