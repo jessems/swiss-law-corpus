@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "402"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/402/versions/2753/show_as_json"
+version: "2022-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/402/versions/3990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10148"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kulturförderungsgesetz
 
-vom 13.09.1994 (Stand 01.01.2015)
+vom 13.09.1994 (Stand 01.12.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -54,7 +54,7 @@ beschliesst:
 - h. Unterstützung von Kulturbetrieben und -organisationen,
 - i. Beteiligung an Kulturbetrieben.
 
-<sup>2</sup> Der Kanton führt das Historische Museum und das Natur-Museum. Er kann weitere Anstalten errichten oder eigene kulturelle Sammlungen unterhalten.
+<sup>2</sup> Der Kanton führt ein Museum zu den Themen Natur, Geschichte und Gesellschaft. Er kann weitere Anstalten errichten oder eigene kulturelle Sammlungen unterhalten. \*
 
 <sup>3</sup> Der Kanton bemüht sich um gute Rahmenbedingungen für das Kulturschaffen und die Kulturförderung.
 
@@ -133,6 +133,7 @@ K 1994 2591 | G 1994 405
 |---|---|---|---|---|
 | Erlass | 13.09.1994 | 01.01.1995 | Erstfassung | K 1994 2591 \| G 1994 405 |
 | § 2 Abs. 1, a.<sup>bis</sup> | 16.03.2015 | 01.01.2015 | eingefügt | G 2015 163 |
+| § 3 Abs. 2 | 12.09.2022 | 01.12.2022 | geändert | G 2022-066 |
 | § 4 Abs. 2 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 4 Abs. 3 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 4 Abs. 4 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
@@ -160,6 +161,7 @@ K 1994 2591 | G 1994 405
 | 16.03.2015 | 01.01.2015 | § 7 Abs. 1, a.<sup>bis</sup> | eingefügt | G 2015 163 |
 | 16.03.2015 | 01.01.2015 | § 7 Abs. 3 | eingefügt | G 2015 163 |
 | 16.03.2015 | 01.01.2015 | § 7a Abs. 3 | geändert | G 2015 163 |
+| 12.09.2022 | 01.12.2022 | § 3 Abs. 2 | geändert | G 2022-066 |
 
 [^1]: GR 1994 384
 [^2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
