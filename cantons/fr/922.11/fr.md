@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2022-07-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7511/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la chasse
 
 (OCha)
 
-du 06.06.2016 (version entrée en vigueur le 08.07.2022)
+du 06.06.2016 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -464,7 +464,7 @@ Arrête:
 
 <sup>1</sup> Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconnues par l'expert ou l'experte cantonal-e des installations de tir sportif et sous réserve de l'accord des responsables desdites places et des propriétaires des terrains.
 
-<sup>2</sup> L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la protection de la population et des affaires militaires; celui-ci requiert l'avis de l'expert ou l'experte cantonal-e des installations de tir sportif.
+<sup>2</sup> L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la sécurité civile et militaire; celui-ci requiert l'avis de l'expert ou l'experte cantonal-e des installations de tir sportif.
 
 ## 4.6 Chiens de chasse et chiens de rouge
 
@@ -1178,6 +1178,7 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | 28.06.2022 | Art. 67 al. 1, a), 2. | introduit | 08.07.2022 | 2022_078 |
 | 28.06.2022 | Section 7 | modifié | 08.07.2022 | 2022_078 |
 | 28.06.2022 | Art. 88a | introduit | 08.07.2022 | 2022_078 |
+| 08.11.2022 | Art. 40 al. 2 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -1247,6 +1248,7 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | Art. 40 al. 1 | modifié | 22.02.2022 | 01.03.2022 | 2022_021 |
 | Art. 40 al. 2 | modifié | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 40 al. 2 | modifié | 22.02.2022 | 01.03.2022 | 2022_021 |
+| Art. 40 al. 2 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 43 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 al. 2 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 al. 3 | abrogé | 26.05.2021 | 01.07.2021 | 2021_059 |
