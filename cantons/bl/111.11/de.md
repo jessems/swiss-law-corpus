@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/221909/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 111.11
 
 Anmeldungs- und Registerverordnung (ARV)
-Vom 13. Mai 2014 (Stand 1. Juli 2022)
+Vom 13. Mai 2014 (Stand 1. Dezember 2022)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -509,7 +509,8 @@ e.
 § 18
 Antrag auf Erteilung von Abfragerechten
 1
-Die für die Stelle zuständige Direktion stellt dem Regierungsrat Antrag auf Erteilung von Abfragerechten. Die Zuständigkeit richtet sich nach § 19. *
+Die für die Stelle zuständige Direktion bzw. die Landeskanzlei stellt dem Regierungsrat Antrag auf Erteilung von Abfragerechten. Die Zuständigkeit richtet
+sich nach § 19. *
 2
 Der Antrag umfasst formell die Ergänzung des Anhangs II, in der pro abfrageberechtigter Stelle oder Aufgabenbereich beantragt wird:
 a.
@@ -524,11 +525,11 @@ gegebenenfalls die Bekanntgabe des kantonalen Personenidentifikators,
 e.
 gegebenenfalls die Protokollierung der Abfragen ohne diejenige der abgefragten Person.
 § 19
-Zuständige Direktionen für die Antragstellung
+Zuständigkeit für die Antragstellung *
 1
-Diejenige Direktion ist für die Antragstellung gemäss § 18 zuständig, der die
-Stelle gemäss der Verordnung vom 6. April 19996) über die Zuordnung der
-Dienststellen zugeordnet ist. *
+Diejenige Direktion bzw. die Landeskanzlei ist für die Antragstellung gemäss
+§ 18 zuständig, der die Stelle gemäss der Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft vom 19. Dezember 20176) zugeordnet
+ist. *
 2
 Zudem sind für die Antragstellung zuständig:
 a.
@@ -537,10 +538,7 @@ b.
 die Volkswirtschafts- und Gesundheitsdirektion für das Krebsregister beider Basel;
 c.
 die Bau- und Umweltschutzdirektion für die Geschäftsleitung des Tarifverbunds Nordwestschweiz;
-d.
-die Sicherheitsdirektion für die Landeskanzlei, das Staatsarchiv, die Kindes- und Erwachsenenschutzbehörden sowie für die Gerichte;
-6) GS 33.641, SGS 140.11, neu seit 1. Januar 2018: Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz
-Basel-Landschaft.
+6) SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -550,17 +548,21 @@ GS 2014.043
 
 111.11
 
-e.
+d. *
 
+die Sicherheitsdirektion für die Kindes- und Erwachsenenschutzbehörden
+sowie für die Gerichte;
+e.
 die Bildungs-, Kultur- und Sportdirektion für die Schulen in kantonaler
 Trägerschaft.
 3
-Für Stellen, die nicht von den Abs. 1 oder 2 erfasst sind, ist diejenige Direktion für die Antragstellung zuständig, der die Stelle administrativ zugeordnet ist
-oder die den engsten Sachbezug zur Stelle aufweist.
+Für Stellen, die nicht von den Abs. 1 oder 2 erfasst sind, ist diejenige Direktion oder die Landeskanzlei für die Antragstellung zuständig, der die Stelle
+administrativ zugeordnet ist oder die den engsten Sachbezug zur Stelle aufweist. *
 § 20
 Begründung
 1
-Die antragstellende Direktion fasst die Begründung des Antrags wie folgt ab:
+Die antragstellende Direktion bzw. die Landeskanzlei fasst die Begründung
+des Antrags wie folgt ab: *
 a.
 detaillierte Beschreibung der datenrelevanten Gesetzesvollzugsaufgaben
 und -tätigkeiten,
@@ -582,32 +584,27 @@ Besprechung, Mitbericht
 Vor der Einleitung des Mitberichtsverfahrens führt die Fachstelle Register mit
 der anschlusswilligen Stelle eine Besprechung über die Details der Antragstellung durch. *
 2
-Die Direktionen begrüssen im Mitberichtsverfahren mindestens das Statistische Amt, die Zentrale Informatik, den Rechtsdienst von Regierungsrat und
-Landrat, die Finanzverwaltung sowie die Landeskanzlei. *
+Die Direktionen bzw. die Landeskanzlei begrüssen im Mitberichtsverfahren
+mindestens die 5 Stellen gemäss Abs. 3. *
 3
 Die 5 Stellen nehmen im Mitbericht folgende Prüfung vor: *
 a. * Statistisches Amt: insbesondere technische und zeitliche Machbarkeit
 des Anschlusses an das Personenregister sowie die Projektführung für
 den Anschluss;
-*
-b.
-Zentrale Informatik: technische und zeitliche Machbarkeit des Anschlusses an das Personenregister;
-*
-c.
-Rechtsdienst von Regierungsrat und Landrat: Plausibilität der Richtigkeit
+b. * Zentrale Informatik: technische und zeitliche Machbarkeit des Anschlusses an das Personenregister;
+c. * Rechtsdienst von Regierungsrat und Landrat: Plausibilität der Richtigkeit
 der angegebenen gesetzlichen Grundlage;
-*
-d.
-Finanzverwaltung: finanzrechtliche Prüfung;
-e. * Landeskanzlei: gesetzestechnische Stimmigkeit.
-
+d. * Finanzverwaltung: finanzrechtliche Prüfung;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
 
-12
-
 111.11
+
+12
+e. *
+
+Landeskanzlei: gesetzestechnische Stimmigkeit.
 
 § 22
 Anschluss ans Personenregister
@@ -649,11 +646,7 @@ Kollektivstellen sind die Verwaltungen der Einwohnergemeinden, der gemeinsamen S
 der Bürgergemeinden sowie der Kirchgemeinden.
 3
 Für die Kollektivstellen gelten die §§ 18 bis 22 analog.
-§ 25
-Abfragebetrieb bei Kollektivstellen
-1
-Der Abfragebetrieb der Verwaltungen der Einwohnergemeinden richtet sich
-nach § 23. Die Leiterin oder der Leiter gemäss § 23 Abs. 2 ist die Gemeindeverwalterin oder der Gemeindeverwalter.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -662,6 +655,12 @@ GS 2014.043
 
 111.11
 
+§ 25
+Abfragebetrieb bei Kollektivstellen
+1
+Der Abfragebetrieb der Verwaltungen der Einwohnergemeinden richtet sich
+nach § 23. Die Leiterin oder der Leiter gemäss § 23 Abs. 2 ist die Gemeindeverwalterin oder der Gemeindeverwalter.
+1bis
 Der Abfragebetrieb der Kindes- und Erwachsenenschutzbehörden richtet
 sich nach § 23. Die Leiterin oder der Leiter gemäss § 23 Abs. 2 ist die Leiterin
 oder der Leiter des jeweiligen Behördensekretariats. *
@@ -683,8 +682,6 @@ Der Abfragebetrieb der Christkatholischen Landeskirche richtet sich nach
 2
 Die Abfragebetriebe der übrigen Kollektivstellen werden bei deren Anschluss
 an das kantonale Personenregister durch Anpassung dieser Verordnung geregelt.
-1bis
-
 4.2 Einmalabfragerecht
 § 26
 Bewilligung
@@ -700,7 +697,15 @@ Vor dem Bewilligungsantrag ist der Mitbericht des Statistischen Amts einzuholen.
 Protokollierung der Abfragen
 1
 Jede Abfrage von Daten aus dem kantonalen Personenregister wird elektronisch protokolliert.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.043
+
+111.11
+
+14
+
 Die Protokollierung umfasst:
 a.
 die abfragende Stelle oder der abfragende Aufgabenbereich sowie die
@@ -709,17 +714,10 @@ b.
 die abgefragte Person,
 c.
 den Zeitpunkt der Abfrage.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2014.043
-
-14
-
-111.11
-
+3
 Die Fachstelle Register führt die Protokollierung der Abfragen. Sie löscht die
 Protokollierung 2 Jahre nach der Abfrage. *
-3
+2
 
 § 28
 Zweck der Protokollierung
@@ -746,43 +744,23 @@ c.
 wie technisch und organisatorisch sichergestellt ist, dass die Datenbearbeitungen rechtmässig und verhältnismässig erfolgen und durch Kontrollmassnahmen überprüfbar sind;
 d.
 wie technisch und organisatorisch sichergestellt ist, dass die aufgenommenen Daten in Bestand und Qualität langfristig erhalten bleiben;
-e. * wie die Verantwortlichkeiten für den Datenschutz und die Datensicherheit
+*
+e.
+wie die Verantwortlichkeiten für den Datenschutz und die Datensicherheit
 unter der Direktion und der Fachstelle Register sowie unter den Datenlieferanten und den Datenbezügern geregelt sind.
 
 5 Übergangsbestimmung *
 § 30 *
-Einführung des eUmzugs
-1
-Die technische Einführung des eUmzugs bei den Einwohnergemeinden und
-beim Kanton wird durch den externen Dritten durchgeführt. Der Kanton
-schliesst den entsprechenden Einführungsvertrag mit dem externen Dritten ab.
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
+
+111.11
 
 15
-
-111.11
-
-Der Kanton belastet den Einwohnergemeinden die Kosten weiter, die ihm vertraglich aus der Einführung des eUmzugs bei den Einwohnergemeinden entstehen. Die Aufteilung der Kosten unter den Einwohnergemeinden erfolgt nach
-deren Einwohnerzahl. Diese richtet sich nach der mittleren Wohnbevölkerung
-gemäss der kantonalen Bevölkerungsstatistik.
-3
-Der Kanton beauftragt auf seine Kosten eine Fachperson, die das Projekt des
-Anschlusses der Einwohnerregister an die Plattform des externen Dritten leitet.
-4
-Der Kanton trägt im Rahmen des Projekts die Kosten der Einführung des
-Supports.
-2
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2014.043
-
-111.11
-
-16
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -1181,7 +1159,7 @@ GS 2014.043
 
 111.11
 
-17
+16
 Beschlussdatum
 
 Inkraft seit
@@ -1608,7 +1586,7 @@ GS 2014.043
 
 111.11
 
-18
+17
 Beschlussdatum
 
 Inkraft seit
@@ -1879,13 +1857,103 @@ Inhalt geändert
 
 GS 2022.055
 
+29.11.2022
+
+01.12.2022
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+§ 19
+
+Titel geändert
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+§ 19 Abs. 2, lit. d.
+
+geändert
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+§ 19 Abs. 3
+
+geändert
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+§ 20 Abs. 1
+
+geändert
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+§ 21 Abs. 2
+
+geändert
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+§ 30
+
+aufgehoben
+
+GS 2022.090
+
+29.11.2022
+
+01.12.2022
+
+Anhang II
+
+Inhalt geändert
+
+GS 2022.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
 
 111.11
 
-19
+18
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2284,7 +2352,7 @@ GS 2014.043
 
 111.11
 
-20
+19
 Element
 
 Beschlussdatum
@@ -2315,6 +2383,26 @@ geändert
 
 GS 2016.035
 
+§ 18 Abs. 1
+
+29.11.2022
+
+01.12.2022
+
+geändert
+
+GS 2022.090
+
+§ 19
+
+29.11.2022
+
+01.12.2022
+
+Titel geändert
+
+GS 2022.090
+
 § 19 Abs. 1
 
 23.08.2016
@@ -2324,6 +2412,46 @@ GS 2016.035
 geändert
 
 GS 2016.035
+
+§ 19 Abs. 1
+
+29.11.2022
+
+01.12.2022
+
+geändert
+
+GS 2022.090
+
+§ 19 Abs. 2, lit. d.
+
+29.11.2022
+
+01.12.2022
+
+geändert
+
+GS 2022.090
+
+§ 19 Abs. 3
+
+29.11.2022
+
+01.12.2022
+
+geändert
+
+GS 2022.090
+
+§ 20 Abs. 1
+
+29.11.2022
+
+01.12.2022
+
+geändert
+
+GS 2022.090
 
 § 21 Abs. 1
 
@@ -2344,6 +2472,16 @@ GS 2022.051
 geändert
 
 GS 2016.035
+
+§ 21 Abs. 2
+
+29.11.2022
+
+01.12.2022
+
+geändert
+
+GS 2022.090
 
 § 21 Abs. 3
 
@@ -2575,6 +2713,16 @@ eingefügt
 
 GS 2020.030
 
+§ 30
+
+29.11.2022
+
+01.12.2022
+
+aufgehoben
+
+GS 2022.090
+
 Anhang II
 
 21.10.2014
@@ -2624,6 +2772,23 @@ Anhang II
 Inhalt geändert
 
 GS 2015.037
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.043
+
+111.11
+
+20
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Anhang II
 
@@ -2704,23 +2869,6 @@ Anhang II
 Inhalt geändert
 
 GS 2016.050
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2014.043
-
-111.11
-
-21
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Anhang II
 
@@ -2982,6 +3130,16 @@ Inhalt geändert
 
 GS 2022.055
 
+Anhang II
+
+29.11.2022
+
+01.12.2022
+
+Inhalt geändert
+
+GS 2022.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -3053,7 +3211,7 @@ u. Todesdatum.
 
 1
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Anhang II: Abfragerechte 1
 A.
@@ -3074,14 +3232,14 @@ A.1.3.4
 Direktionen und ihre Bereiche und Dienststellen
 Finanz- und Kirchendirektion
 Generalsekretariat
-Finanzverwaltung
-Aufgabenbereich Vollzug Verlustscheinübernahme obligatorische Krankenpflegeversicherung 2
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-Zugängliche Datenstände: der aktuelle
-Zugängliche Daten: Merkmale gemäss Art. 6 Bst. a, b, e, f, g, h, i, j, k (ohne Trennung und Auflösungsgrund), m, o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2 Abs. 3 Bst. a und b ARG
-Kantonaler Personenidentifikator: keine Bekanntgabe
-Protokollierung: vollständig
-Kantonales Sozialamt 3
+Finanzverwaltung2
+Aufgabenbereich Vollzug Verlustscheinübernahme obligatorische Krankenpflegeversicherung 3
+Zugängliche Datenbestände: –
+Zugängliche Datenstände: –
+Zugängliche Daten: –
+Kantonaler Personenidentifikator: –
+Protokollierung: –
+Kantonales Sozialamt 4
 Sozialhilfe
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
@@ -3108,17 +3266,19 @@ Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemein
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Bst. b, e, f, g, h, j, k (ohne Auflösungsgrund), m, n, o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2
 Abs. 3 Bst. a, b, c und d ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
 
 GS 2016.035, 23.08.2016.
-GS 2015.073, 24.11.2015.
+GS 2022.090, 29.11.2022.
 3
+GS 2015.073, 24.11.2015.
+4
 GS 2015.027, 28.04.2015.
 1
 2
 
 2
-
-Anhang zu SGS 111.11, Stand 01.07.2022
 
 A.1.4
 A.1.5
@@ -3135,19 +3295,17 @@ A.1.6.2
 
 A.1.7
 
-1
-2
+Anhang zu SGS 111.11, Stand 01.12.2022
 
-Kantonaler Personenidentifikator: keine Bekanntgabe
-Protokollierung: vollständig
 Personalamt
 Statistisches Amt des Kantons Basel-Landschaft 1
 Fachbereich Bevölkerung
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
-Zugängliche Daten: Merkmale gemäss Art. 6 Bst. b, c, d, e (nur Amtlicher Name), f
-(nur Vornamen), h (nur Geburtsdatum), j, k (nur Zivilstand), l, m, n (nur Ausländerkategorie), o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2 Abs. 3
-Bst. c ARG
+Zugängliche Daten: Merkmale gemäss Art. 6 Bst. a 2, b, c, d, e (nur Amtlicher
+Name), f (nur Vornamen), h (nur Geburtsdatum), j, k (nur Zivilstand), l, m, n (nur
+Ausländer-kategorie), o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie
+§ 2 Abs. 3 Bst. c ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Fachbereich Bildung
@@ -3157,11 +3315,11 @@ Zugängliche Daten: Merkmale gemäss Art. 6 Bst. a, b, e (nur Amtlicher Name), f
 (nur Geburtsdatum), j, m, o, p, q, r (nur Wegzugsdatum) und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-Fachbereich Leerstände 2
+Fachbereich Leerstände 3
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
-Zugängliche Daten: Merkmale gemäss Art. 6 Bst. b, c, d (ohne Haushaltsart), e (nur
-Amtlicher Name), f (ohne Rufname), g (ohne Zustelladresse), o, q (ohne Herkunftsort), r (ohne Zielort), s und u RHG
+Zugängliche Daten: Merkmale gemäss Art. 6 Bst. a 4, b, c, d (ohne Haushaltsart), e
+(nur Amtlicher Name), f (ohne Rufname), g (ohne Zustelladresse), o, q (ohne Herkunftsort), r (ohne Zielort), s und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Steuerverwaltung
@@ -3182,11 +3340,17 @@ Protokollierung: vollständig
 Zentrale Informatik
 
 GS 2017.061, 07.11.2017.
+GS 2022.090, 29.11.2022.
+3
 GS 2021.053, 22.06.2021.
+4
+GS 2022.090, 29.11.2022.
+1
+2
 
 3
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 A.2
 A.2.1
@@ -3255,7 +3419,7 @@ GS 2016.081, 20.12.2016.
 
 4
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 i, j, k (ohne Auflösungsgrund), m, n, o, p, q, r und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2 Abs. 3 Bst. c und d ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
@@ -3326,7 +3490,7 @@ GS 2015.062, 27.10.2015.
 
 5
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
 Zugängliche Daten: Merkmale gemäss Art. 6 Bst. b, c, d, e, f, g, h, i, j, k, l, m, n, o,
@@ -3397,7 +3561,7 @@ A.4.6.3
 
 A.4.6.4
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Bereich Sicherheit 2
 Massnahmenzentrum für junge Erwachsene Arxhof
@@ -3468,7 +3632,7 @@ A.5
 A.5.1
 A.5.1.1
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Handelsregisteramt
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
@@ -3523,7 +3687,7 @@ GS 2014.103, 21.10.2014.
 
 8
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Bst. a, b, e, f, g, h (ohne Geburtsort), i,
@@ -3591,7 +3755,7 @@ A.5.5.2
 A.5.6
 A.5.6.1
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 j, k (ohne Auflösungsgrund), m, o, p, q, r, s und u RHG sowie § 2 Abs. 3 Bst. a, b, c
 und d ARG
@@ -3660,7 +3824,7 @@ GS 2017.052, 17.10.2017.
 
 10
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Anderer Name), f, g, h (ohne Geburtsort), j, o, p, q, r, s und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
@@ -3730,7 +3894,7 @@ GS 2018.082, 11.12.2018.
 
 11
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Protokollierung: unvollständig (ohne Identifikation der abgefragten Person)
 F.
@@ -3795,7 +3959,7 @@ GS 2018.030, 24.04.2018.
 
 12
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
@@ -3875,7 +4039,7 @@ L.8
 
 1
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Kindergarten und Primarschule1
 Kindergarten und Primarschule (Webeinzelabfrage)
@@ -3929,7 +4093,7 @@ GS 2019.050, 17.09.2019.
 
 14
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 L.9
 
@@ -4001,7 +4165,7 @@ GS 2018.004, 23.01.2018.
 
 15
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 M.3
 M.3.1
@@ -4090,7 +4254,7 @@ P.5.1
 
 P.5.2
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
@@ -4141,7 +4305,7 @@ Zugängliche Datenstände: der aktuelle und die vorangegangenen
 
 17
 
-Anhang zu SGS 111.11, Stand 01.07.2022
+Anhang zu SGS 111.11, Stand 01.12.2022
 
 Zugängliche Daten: Merkmale gemäss Art. 6 Bst. b, d (ohne Wohnungsidentifikator),
 e, f, g, h (ohne Geburtsort), j, k (ohne Auflösungsgrund), l, m, o, p, q (ohne Herkunftsort), r (ohne Zielort), s und u RHG sowie § 2 Abs. 3 Bst. a, b, c und d ARG
