@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.22"
 title: "Verordnung über die Ausbildung und die Übungen der für den Bevölkerungsschutz zuständigen Organe"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/220127/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6376"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 52.22
 Verordnung über die Ausbildung und die Übungen der für
 den Bevölkerungsschutz zuständigen Organe
-vom 09.02.2010 (Fassung in Kraft getreten am 01.07.2010)
+vom 09.02.2010 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 11 Abs. 3 Bst. b des Gesetzes vom 13. Dezember 2007
@@ -60,9 +60,8 @@ Kommunales Führungsorgan – Ausbildung
 1
 Die Chefin oder der Chef und die Mitglieder des kommunalen Führungsorgans müssen sich im Hinblick auf die Erfüllung ihrer Aufgaben ausbilden.
 2
-Sie besuchen die Kurse, die vom Amt für Bevölkerungsschutz und Militär
-(das Amt) unter der Leitung des kantonalen Führungsorgans durchgeführt
-werden.
+Sie besuchen die Kurse, die vom Amt für zivile Sicherheit und Militär (das
+Amt) unter der Leitung des kantonalen Führungsorgans durchgeführt werden.
 3
 Sie können weitere Kurse, insbesondere solche zu Risikoanalyse und Prävention, besuchen.
 Art. 5
@@ -88,16 +87,12 @@ Die Kosten für die Organisation der Kurse und Übungen werden von derjenigen K�
 Der Staat übernimmt die Kosten für die Organisation:
 a) der Kurse, die vom Amt zugunsten der Mitglieder der kommunalen
 Führungsorgane durchgeführt werden (Art. 4 Abs. 2);
-
+b) der Übungen, die sowohl kantonale als auch kommunale Organe betreffen.
 2
 
 Bevölkerungsschutz, Ausbildung und Übungen der Organe – V
 
-b)
-
 52.22
-
-der Übungen, die sowohl kantonale als auch kommunale Organe betreffen.
 
 Art. 8
 Kosten – Teilnahme an den Kursen und Übungen
@@ -124,38 +119,52 @@ Bevölkerungsschutz, Ausbildung und Übungen der Organe – V
 Beschluss
 09.02.2010
 09.11.2010
+08.11.2022
 
 Berührtes Element
 Erlass
 Art. 4
+Art. 4 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.03.2010
-2010_022
 01.07.2010
+01.12.2022
+
+Quelle (ASF seit 2002)
+2010_022
 2010_117
+2022_113
+
+Inkrafttreten
+01.03.2010
+01.07.2010
+01.12.2022
+
+Quelle (ASF seit 2002)
+2010_022
+2010_117
+2022_113
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 4
+Art. 4 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 
 Beschluss
 09.02.2010
 09.11.2010
+08.11.2022
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.03.2010
-2010_022
-01.07.2010
-2010_117
