@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7051/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Wald und den Schutz vor Naturereignissen
 
 (WSR)
 
-vom 11.12.2001 (Fassung in Kraft getreten am 01.01.2022)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -371,7 +371,7 @@ beschliesst:
 
 ###### Art. 33 Feuer im Wald (Art. 32 WSG)
 
-<sup>1</sup> Das Amt ist zuständig für die Einschätzung der Waldbrandgefahr. Es erarbeitet die kantonale Strategie zur Waldbrandverhütung. Es arbeitet mit der Kantonalen Gebäudeversicherung und mit dem Amt für Bevölkerungsschutz und Militär zusammen.
+<sup>1</sup> Das Amt ist zuständig für die Einschätzung der Waldbrandgefahr. Es erarbeitet die kantonale Strategie zur Waldbrandverhütung. Es arbeitet mit der Kantonalen Gebäudeversicherung und mit dem Amt für zivile Sicherheit und Militär zusammen.
 
 <sup>2</sup> Feuer darf nur in einem vernünftigen Abstand zu den Bäumen entfacht werden, um jegliche Schäden zu vermeiden.
 
@@ -1108,6 +1108,7 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | 23.11.2021 | Art. 68a | aufgehoben | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 68b | aufgehoben | 01.01.2022 | 2021_148 |
 | 14.12.2021 | Art. 55 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 08.11.2022 | Art. 33 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1219,6 +1220,7 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | Art. 30 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 32 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 33 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 33 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 33 Abs. 2 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 33 Abs. 3 | eingefügt | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 33 Abs. 4 | eingefügt | 22.09.2020 | 01.10.2020 | 2020_114 |
