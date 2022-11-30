@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.24"
 title: "Verordnung über die Kommunikation bei ausserordentlichen Ereignissen"
 lang: "de"
-version: "2016-03-14"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.24/versions/5259/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.24/versions/8611/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6645"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Kommunikation bei ausserordentlichen Ereignissen
 
-vom 14.03.2016 (Fassung in Kraft getreten am 14.03.2016)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### Art. 2 Definitionen
 
-<sup>1</sup> Als ausserordentliche Ereignisse gelten Katastrophen, Notlagen sowie Grossunfälle und andere grössere Schadenfälle (Art. 2 BevSG).
+<sup>1</sup> Als ausserordentliche Ereignisse gelten Katastrophen, Notlagen sowie Grossunfälle und andere grössere Schadenfälle (Art. 2 BevSG[^1]).
 
 <sup>2</sup> Als Warnung gilt der Gefahrenhinweis zur vorgängigen Information der Behörden und/oder Partnerorganisationen und zur Bereitstellung der Führungsorgane für den Einsatz.
 
@@ -85,7 +85,7 @@ beschliesst:
 
 - a) den Inhalt und die Form der Warnungen und der Alarmierungen sowie der Informationen (Art. 2);
 - b) die Mittel zur Warnung, Alarmierung und Information (Art. 5);
-- c) die Aufteilung der Informationsaufgaben zwischen dem KFO und dem Amt für Bevölkerungsschutz und Militär (ABSM) (Art. 8 Abs. 2);
+- c) die Aufteilung der Informationsaufgaben zwischen dem KFO und dem Amt für zivile Sicherheit und Militär (AZSM) (Art. 8 Abs. 2);
 - d) die Zusammenarbeit mit den Unternehmen im Bereich der Information (Art. 3 Abs.1).
 
 # 2 Kantonale Organisation
@@ -120,7 +120,7 @@ beschliesst:
 
 <sup>1</sup> Wenn mehrere Gemeinden von einem ausserordentlichen Ereignis betroffen sind, stellt die Oberamtsperson die Koordination der Information auf lokaler Ebene sicher.
 
-<sup>2</sup> Artikel 16 Abs. 2 in fine BevSG bleibt vorbehalten.
+<sup>2</sup> Artikel 16 Abs. 2 in fine BevSG[^2] bleibt vorbehalten.
 
 # 3 Kommunale Organisation
 
@@ -153,9 +153,14 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.03.2016 | Erlass | Grunderlass | 14.03.2016 | 2016_039 |
+| 08.11.2022 | Art. 6 Abs. 1, c) | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.03.2016 | 14.03.2016 | 2016_039 |
+| Art. 6 Abs. 1, c) | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+
+[^1]: SGF 52.2
+[^2]: SGF 52.2

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.24"
 title: "Verordnung über die Kommunikation bei ausserordentlichen Ereignissen"
 lang: "fr"
-version: "2016-03-14"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.24/versions/5259/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.24/versions/8611/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6645"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la communication en cas d'événement extraordinaire
 
-du 14.03.2016 (version entrée en vigueur le 14.03.2016)
+du 14.03.2016 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 
 ###### Art. 2 Définitions
 
-<sup>1</sup> Par événements extraordinaires, on entend les catastrophes, les situations d'urgence ainsi que les accidents et les sinistres majeurs (art. 2 LProtPop).
+<sup>1</sup> Par événements extraordinaires, on entend les catastrophes, les situations d'urgence ainsi que les accidents et les sinistres majeurs (art. 2 LProtPop[^1]).
 
 <sup>2</sup> Par alerte, on entend l'avertissement destiné à informer préalablement les autorités et/ou les organisations partenaires ainsi qu'à mettre en disponibilité opérationnelle les organes de conduite.
 
@@ -85,7 +85,7 @@ Arrête:
 
 - a) le contenu et la forme des messages d'alerte et d'alarme ainsi que de l'information (art. 2);
 - b) les moyens d'alerte, d'alarme et d'information (art. 5);
-- c) la répartition des tâches d'information entre l'OCC et le Service de la protection de la population et des affaires militaires (SPPAM) (art. 8 al. 2);
+- c) la répartition des tâches d'information entre l'OCC et le Service de la sécurité civile et militaire (SSCM) (art. 8 al. 2);
 - d) la collaboration avec les entreprises en matière d'information (art. 3 al. 1).
 
 # 2 Organisation cantonale
@@ -120,7 +120,7 @@ Arrête:
 
 <sup>1</sup> Si plusieurs communes sont concernées par un événement extraordinaire, le préfet assure la coordination de l'information sur le plan local.
 
-<sup>2</sup> L'article 16 al. 2 in fine LProtPop est réservé.
+<sup>2</sup> L'article 16 al. 2 in fine LProtPop[^2] est réservé.
 
 # 3 Organisation communale
 
@@ -153,9 +153,14 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.03.2016 | Acte | acte de base | 14.03.2016 | 2016_039 |
+| 08.11.2022 | Art. 6 al. 1, c) | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.03.2016 | 14.03.2016 | 2016_039 |
+| Art. 6 al. 1, c) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+
+[^1]: RSF 52.2
+[^2]: RSF 52.2
