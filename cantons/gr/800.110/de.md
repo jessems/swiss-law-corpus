@@ -1,329 +1,148 @@
 ---
 jurisdiction: "GR"
 number: "800.110"
-title: "Verordnung über die Immobilien des Kantons"
+title: "Verordnung über die Immobilien"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/185610/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/263366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7981"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-800.110
+Verordnung über die Immobilien (ImV)
 
-Verordnung über die Immobilien des Kantons (ImV)
-Vom 4. Juli 2006 (Stand 1. Januar 2009)
+Vom 22. November 2022 (Stand 1. Dezember 2022)
 
-Gestützt auf Art. 43 Abs. 2 und Art. 49 Abs. 1 der Kantonsverfassung1)
-von der Regierung erlassen am 4. Juli 2006
+Gestützt auf Art. 43 Abs. 2 und Art. 49 Abs. 1 der Kantonsverfassung[^1]
 
-1. Allgemeines
-Art. 1
-Gegenstand
-1
-Diese Verordnung regelt:
-a)
-die Aufgaben und Zuständigkeiten sowie die Fragen der Koordination und Zusammenarbeit im Bereich der Planung, Realisierung und Bewirtschaftung von
-Immobilien der kantonalen Verwaltung, der Gerichte und der unselbständigen
-Anstalten des Kantons;
-b)
-die Mitwirkung des Hochbauamtes Graubünden (Hochbauamt) bei vom
-Kanton subventionierten Bauten und Anlagen.
-2
-Diese Verordnung findet keine Anwendung auf die Immobilien der Kantonalen
-Pensionskasse sowie auf den Landerwerb des Strassenbaus.
-Art. 2
-Begriffe
-1
-Das Immobilienmanagement umfasst die Gesamtheit aller Massnahmen zur Deckung des Raumbedarfs der kantonalen Verwaltung, der Gerichte und der unselbständigen Anstalten des Kantons sowie zur Wahrung der Interessen des Kantons als
-Immobilieneigentümer und -besitzer oder als Bauherrschaft. Es beinhaltet insbesondere die Analyse und Strukturierung des Immobilienportfolios, die Entwicklung von
-Strategien zu dessen Optimierung sowie die Planung, die Realisierung und die Bewirtschaftung von Immobilien.
-2
-Als Immobilien im Sinne dieser Verordnung gelten alle Grundstücke, Bauten und
-Anlagen, die entweder im Eigentum oder im Besitze, namentlich Miete, Pacht oder
-Leasing, des Kantons stehen.
+von der Regierung erlassen am 22. November 2022
 
-1)
+# 1. Allgemeines
 
-BR 110.100
+###### Art. 1 Gegenstand
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Diese Verordnung regelt die Aufgaben und Zuständigkeiten im Immobilienmanagement des Kantons in den folgenden Bereichen:
 
-1
+- a) strategische Planung und Steuerung des Immobilienportfolios;
+- b) Projektmanagement bei Bauvorhaben;
+- c) Bewirtschaftung von Immobilien;
+- d) Erbringung von weiteren Dienstleistungen.
 
-800.110
-3
+###### Art. 2 Geltungsbereich
 
-Als Bauvorhaben gelten Neu-, Um- und Erweiterungsbauten sowie Instandsetzungen und der Rückbau von kantonseigenen oder gemieteten Bauten.
-4
-Als Grossprojekte im Sinne dieser Verordnung gelten:
-a)
-Bauvorhaben, die dem Referendum unterstehen;
-b)
-bauliche Unterhaltsmassnahmen, die über die Investitionsrechnung abgewickelt werden.
-5
-Als Immobiliengeschäfte gelten:
-a)
-der Kauf, Verkauf und Tausch von Immobilien sowie die Begründung, Änderung, Ausübung und Aufhebung von Vorkaufs-, Kaufs- und Rückkaufsrechten
-an Immobilien;
-b)
-die Begründung, Änderung und Aufhebung von Baurechten und anderen beschränkten dinglichen Rechten;
-c)
-die Miete, Pacht und das Leasing von Immobilien;
-d)
-die Vormerkung von Miete und Pacht.
-6
-Als Benutzerorganisation werden die organisatorischen Einheiten bezeichnet, die
-eine Immobilie nutzen.
-Art. 3
-Zuständigkeiten
-1
-Das Immobilienmanagement obliegt dem Hochbauamt.
-2
-Das Hochbauamt kann im Rahmen von Vereinbarungen einzelne Aufgaben delegieren.
-3
-Für die Vertretung des Kantons bei Immobiliengeschäften sowie vor den Grundbuchämtern bezeichnet das Departement für Infrastruktur, Energie und Mobilität
-(Departement) die bevollmächtigten Personen.
-Art. 4
-Grundlagen
-1
-Zur Erzielung von betrieblich, wirtschaftlich und architektonisch ausgewogenen
-Lösungen erarbeitet das Hochbauamt unter Beachtung der einschlägigen Fachnormen sowie unter Berücksichtigung der Nachhaltigkeit und der Anliegen von Menschen mit Behinderungen die entsprechenden Grundlagen und Vorgaben für:
-a)
-die Beschaffung, Planung, Realisierung und Bewirtschaftung von Immobilien
-und deren Ausstattung;
-b)
-die kantonseigenen Bauvorhaben;
-c)
-die fachtechnische Prüfung von subventionierten und mitfinanzierten Bauten
-und Anlagen im Rahmen der entsprechenden Spezialgesetzgebungen;
-d)
-die Benutzerorganisationen.
-2
-Das Hochbauamt kann zusätzliche fachtechnische Normen und Weisungen erlassen.
+<sup>1</sup> Diese Verordnung gilt für kantonseigene Immobilien im Verwaltungs- und im Finanzvermögen sowie für Immobilien, die vom Kanton gemietet werden.
 
-2
+<sup>2</sup> Sie findet keine Anwendung auf Immobilien der selbständigen öffentlich-rechtlichen Anstalten und der Gerichte sowie auf Grundstücke, deren Erwerb im Zusammenhang mit dem Strassengesetz des Kantons Graubünden[^2] oder dem Gesetz über die Förderung der wirtschaftlichen Entwicklung in Graubünden[^3] steht. Abweichende Vereinbarungen bleiben vorbehalten.
 
-800.110
-2. Planung und Realisierung von Bauvorhaben
-(Projektmanagement)
-Art. 5
-Projektorganisation
-1
-Das Departement bestimmt bei Grossprojekten auf Antrag des Hochbauamtes die
-Projektorganisation für die Führung eines Bauvorhabens von der Planung bis zum
-Abschluss der Realisierung. Es entscheidet insbesondere über die Bildung, Einsetzung und Auflösung einer Planungs- und Baukommission. *
-2
-Bei allen anderen Bauvorhaben legt das Hochbauamt die geeignete Organisation
-fest.
-Art. 6
-Bauherrschaft
-1
-Bei Grossprojekten vertritt das Departement den Kanton als Bauherrschaft und übt
-die Aufsicht über die Bauvorhaben aus. Das Departement kann dem Hochbauamt die
-Bauherrschaft übertragen.
-2
-Bei allen anderen Bauvorhaben vertritt das Hochbauamt den Kanton als Bauherrschaft.
-Art. 7
-Projektplanung und -realisierung
-1
-Im Rahmen der Projektplanung und -realisierung nimmt das Hochbauamt insbesondere folgende Aufgaben wahr:
-a)
-Überprüfung der angemeldeten Bedürfnisse auf Rechtmässigkeit, Zweckmässigkeit und Wirtschaftlichkeit;
-b)
-Beratung der am Bauvorhaben beteiligten Instanzen, insbesondere der Regierung, des Departements und der Benutzerorganisation;
-c)
-Koordination zwischen allen am Bauvorhaben involvierten Instanzen, Behörden und Beauftragten;
-d)
-Überwachung sämtlicher Phasen der Planung und der Realisierung;
-e)
-Kosten-, Termin- und Qualitätskontrolle;
-f)
-Orientierung des Departementes über besondere Vorkommnisse;
-g)
-Ausschreibung von Bau-, Liefer- und Dienstleistungsaufträgen;
-h)
-Bauabnahme und Kontrolle der Schlussabrechnung;
-i)
-Archivierung.
-Art. 8
-Benutzerorganisation
-1
-Die Benutzerorganisation wirkt im Rahmen der Vorgaben der Bauherrschaft und
-des Hochbauamtes in der Projektorganisation mit.
-Art. 9
-Einleitung
-1
-Die Einleitung der Planung erfolgt bei Grossprojekten oder bei anspruchsvollen
-Studien durch die Bauherrschaft.
-3
+###### Art. 3 Grundsätze
 
-800.110
-Art. 10
-Bedarfsnachweis
-1
-Der Bedarfsnachweis für ein Bauvorhaben ist von der Benutzerorganisation im
-Einvernehmen mit dem vorgesetzten Departement nach den Vorgaben des Hochbauamtes zu erbringen.
-Art. 11
-Projektgenehmigung
-1
-Für die Projektgenehmigung durch die zuständigen Instanzen bilden in der Regel
-ein Vorprojekt mit Kostenermittlung sowie eine Betriebskostenrechnung die Grundlagen.
-2
-Für die Kunst am Bau kann ein dem Bauwerk angemessener Betrag vorgesehen
-werden.
-Art. 12
-Kreditgewährung und -verwendung
-1
-Die Kreditgewährung und -verwendung richtet sich nach den Bestimmungen der
-Finanzhaushaltsgesetzgebung.
-Art. 13
-Abweichungen vom Projekt
-1
-Die Bauherrschaftsvertretung kann Abweichungen vom genehmigten Projekt beschliessen, soweit sich diese aus der Detailplanung aufdrängen oder aus betrieblichen, wirtschaftlichen oder architektonischen Gründen notwendig sind und der Kredit nicht überschritten wird.
-2
-Zweckänderungen bedürfen der Zustimmung der Instanz, die das Projekt genehmigt hat.
+<sup>1</sup> Der Kanton nimmt mit seinem Immobilienmanagement eine Vorbildfunktion ein und setzt sich für die Förderung der Baukultur sowie innovativer Lösungen ein.
 
-3. Bewirtschaftung von Immobilien (Facility-Management)
-Art. 14
-Begriff und Aufgaben
-1
-Für eine optimale Bewirtschaftung von Immobilien nimmt das Hochbauamt im
-Rahmen des Facility-Managements insbesondere folgende Aufgaben wahr:
-a)
-Prüfung und Antragstellung bei Immobiliengeschäften sowie Abschluss der
-entsprechenden Verträge und Vereinbarungen;
-b)
-Überwachung, Betrieb, Instandhaltung, Instandsetzung und Erneuerung der
-Immobilien;
-c)
-Überprüfung der angemeldeten Bedürfnisse auf Rechtmässigkeit, Zweckmässigkeit und Wirtschaftlichkeit;
-d)
-Zuteilung von Immobilien und Räumlichkeiten an die Benutzerorganisationen;
-e)
-Planung und Organisation von Büroumzügen;
-f)
-Mietverwaltung;
-g)
-Parkplatzbewirtschaftung;
-h)
-Inventarverwaltung der Immobilien und Mobilien;
-4
+<sup>2</sup> Er handelt nach den Grundsätzen der Erforderlichkeit, der Zweckmässigkeit, der Nachhaltigkeit und unter besonderer Berücksichtigung der Nutzerorientierung.
 
-800.110
-i)
-j)
-k)
-l)
-m)
+<sup>3</sup> Er strebt Kostentransparenz, Kostenbewusstsein sowie wirtschaftliches Verhalten unter besonderer Berücksichtigung der Lebenszykluskosten an.
 
-Bewirtschaftung von Gebäudekennzahlen und Planunterlagen;
-Hauswartung, Reinigung und Entsorgung;
-Schlüssel-, Mobiliar- und Gerätebeschaffung und Bewirtschaftung;
-Energiebeschaffung;
-Archivierung.
+###### Art. 4 Begriffe
 
-Art. 15
-Hauswartung
-1
-Gegenüber Personen, die Hauswartungsarbeiten an Immobilien ausführen, hat das
-Hochbauamt fachtechnisches Weisungsrecht.
+<sup>1</sup> In dieser Verordnung bedeuten:
 
-4. Besondere Dienstleistungen des Hochbauamtes
-Art. 16
-Beratung
-1
-Das Hochbauamt kann Gemeinden, andere öffentlich-rechtliche Körperschaften sowie gemeinnützige Trägerschaften bei der Planung und Realisierung von Bauten und
-Anlagen beraten und begleiten.
-2
-Das Hochbauamt kann weitere Dienstleistungen für Dritte erbringen.
-Art. 17
-Verrechnung
-1
-Sofern für Dienstleistungen an Dritte keine von Fachverbänden empfohlenen
-Honorierungsansätze vorhanden sind, werden die vom Finanzdepartement jährlich
-festgelegten Ansätze verwendet.
-2
-Die interne Weiterverrechnung von Leistungen an andere Dienststellen richtet sich
-nach den von der Regierung festgelegten Grundsätzen.
+- a) Immobilien: Mit dem Boden fest und dauernd verbundene Bauten und Anlagen, einzelne Gebäudebestandteile sowie Grundstücke im Sinne von Artikel 655 des Schweizerischen Zivilgesetzbuchs[^4];
+- b) Immobilienmanagement: Gesamtheit aller Massnahmen zur Deckung des Flächen- und Raumbedarfs der kantonalen Verwaltung sowie zur Wahrung der Interessen des Kantons als Immobilieneigentümer und -besitzer oder als Bauherrschaft;
+- c) Immobiliengeschäfte: Kauf, Verwertung und Tausch von Immobilien, Begründung, Änderung, Ausübung und Aufhebung von Vorkaufs-, Kaufs- und Rückkaufsrechten sowie von Baurechten und anderen beschränkten dinglichen Rechten an Immobilien, Miete und Pacht von Immobilien samt Vormerkung;
+- d) Bauvorhaben: Neu-, Um- und Erweiterungsbauten, Instandsetzungen, Erneuerungen sowie Rückbau von Immobilien;
+- e) Grossprojekte: Bauvorhaben, die dem obligatorischen Finanzreferendum unterstehen;
+- f) Bewirtschaftung: Verwaltung, Betrieb und Instandhaltung von Immobilien;
+- g) Instandhaltung: Massnahmen, die der Bewahrung der Gebrauchstauglichkeit der Immobilie und der zugehörigen betriebstechnischen Anlagen dienen, insbesondere die Wartung und Pflege;
+- h) Instandsetzung: Massnahmen zur Wiederherstellung der Gebrauchstauglichkeit und Sicherheit der Immobilie und der zugehörigen betriebstechnischen Anlagen;
+- i) Erneuerung: Wiederherstellung eines gesamten Bauwerks oder von Teilen desselben in einen mit dem ursprünglichen Neubau vergleichbaren Zustand;
+- j) Bedarfsnachweis: Herleitung und Beschreibung von Raum- und Ausstattungsbedarf anhand von Betriebs- und Nutzungskonzepten sowie Raumprogrammen;
+- k) Bauherrschaft: Ethisch, rechtlich und wirtschaftlich verantwortlicher Auftraggeber und oberster Entscheidungsträger bei der Durchführung von Bauvorhaben;
+- l) Nutzer: Organisatorische Einheiten, die eine Immobilie nutzen.
 
-5. Schlussbestimmungen
-Art. 18
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a)
-das Reglement für das kantonale Hochbauamt vom 19. Mai 19981);
-b)
-die Verordnung über die Planung und Ausführung von kantonalen Hochbauten
-(Hochbautenverordnung) vom 7. Dezember 19812).
-2
-Verweisen geltende Erlasse auf Bestimmungen, welche mit dieser Verordnung im
-Widerspruch stehen, so finden die entsprechenden Bestimmungen dieser Verordnung
-Anwendung.
+###### Art. 5 Zuständigkeiten
 
-1)
-2)
+<sup>1</sup> Das Immobilienmanagement obliegt dem Hochbauamt.
 
-AGS 1998, 4071
-AGS 1981, 928, AGS 1994, 2930, AGS 1997, 3958 und AGS 2003, KA 2258
+<sup>2</sup> Das Hochbauamt kann im Rahmen von Vereinbarungen Aufgaben delegieren, behält aber das fachtechnische Weisungsrecht.
 
-5
+<sup>3</sup> Für Immobiliengeschäfte gelten folgende Zuständigkeiten:
 
-800.110
-Art. 19
-In-Kraft-Treten und Übergangsrecht
-1
-Diese Verordnung tritt am 1. Juni 2006 in Kraft.
-2
-Sie findet Anwendung auf alle laufenden und neuen Bauvorhaben.
+- a) für die Vertretung des Kantons bei Immobiliengeschäften sowie vor den Grundbuchämtern bezeichnet das Departement für Infrastruktur, Energie und Mobilität oder die Regierung die bevollmächtigten Personen;
+- b) das Hochbauamt ist ermächtigt, Kauf- und Verkaufsentscheide von Immobiliengeschäften bis und mit 50 000 Franken abschliessend und autonom zu tätigen sowie den vorgängig notwendigen Übertrag vom Verwaltungs- in das Finanzvermögen zu veranlassen.
 
-6
+<sup>4</sup> Für Bauvorhaben gelten folgende Zuständigkeiten:
 
-800.110
+- a) bei Grossprojekten vertritt das Departement für Infrastruktur, Energie und Mobilität den Kanton als Bauherrschaft, setzt eine Planungs- und Baukommission ein und übt die Aufsicht über die Bauvorhaben aus. Es kann dem Hochbauamt die Bauherrschaft übertragen;
+- b) bei Bauvorhaben, die nicht dem obligatorischen Finanzreferendum unterstehen, vertritt das Hochbauamt den Kanton als Bauherrschaft;
+- c) der Bedarfsnachweis für ein Bauvorhaben ist von den Nutzern im Einvernehmen mit ihrem vorgesetzten Departement begründet und nachvollziehbar zu erbringen;
+- d) die Nutzer wirken nach den Vorgaben der Bauherrschaft und des Hochbauamts in der Projektorganisation mit;
+- e) die Einleitung der Planung erfolgt bei Grossprojekten oder bei anspruchsvollen Studien durch die Bauherrschaft;
+- f) die Kreditverwendung richtet sich nach den Bestimmungen der Finanzhaushaltsgesetzgebung;
+- g) die Bauherrschaft kann Abweichungen vom genehmigten Projekt beschliessen, soweit sich diese aus der Detailplanung aufdrängen oder aus betrieblichen, wirtschaftlichen oder architektonischen Gründen notwendig sind und der Kredit nicht überschritten wird.
+
+###### Art. 6 Vorgaben und Weisungen
+
+<sup>1</sup> Zur Einhaltung der Immobiliengrundsätze erarbeitet das Hochbauamt die erforderlichen Vorgaben und erlässt Weisungen für die Beschaffung, Planung, Realisierung, Bewirtschaftung, Nutzung und Ausstattung von Immobilien. Dabei werden die Nutzerbedürfnisse angemessen berücksichtigt.
+
+# 2. Aufgaben
+
+###### Art. 7 Strategische Planung und Steuerung des Immobilienportfolios
+
+<sup>1</sup> Das Hochbauamt nimmt im Rahmen der strategischen Planung und Steuerung des Immobilienportfolios folgende Aufgaben wahr:
+
+- a) proaktive und langfristig ausgerichtete Portfolio- und Investitionsplanung;
+- b) Portfoliostrukturierung sowie Optimierung und Steuerung der Teilportfolios;
+- c) Definition von Raum- und Ausstattungsstandards für die kantonale Verwaltung;
+- d) Überprüfung von angemeldeten Nutzerbedürfnissen auf Realisierbarkeit und Übereinstimmung mit den strategischen Zielen und Immobiliengrundsätzen;
+- e) Standortevaluation und Belegungsplanung von Immobilien;
+- f) Abschluss und Auflösung von Immobilienverträgen wie Kauf- und Mietverträge, Dienstbarkeiten, Service- und Wartungsverträge und dergleichen.
+
+###### Art. 8 Projektmanagement bei Bauvorhaben
+
+<sup>1</sup> Das Hochbauamt nimmt im Rahmen von Bauvorhaben folgende Aufgaben wahr:
+
+- a) Festlegung der Projektziele und Überwachung sämtlicher Projektphasen;
+- b) Festlegung geeigneter Projektorganisationsformen für die Steuerung der Bau-vorhaben;
+- c) Vorbereitung und Durchführung von qualitätssichernden Verfahren zur Beschaffung der erforderlichen Bau- und Dienstleistungen sowie Lieferungen;
+- d) Erstellung des Kreditantrags an die zuständigen Instanzen;
+- e) Genehmigung und Freigabe von Ergebnissen unter Berücksichtigung der festgelegten Projektziele;
+- f) projektbezogene Berücksichtigung von Kunst am Bau;
+- g) Bauabnahme und Kontrolle der Schlussabrechnung;
+- h) Projektabschluss und Dokumentation.
+
+###### Art. 9 Bewirtschaftung von Immobilien
+
+<sup>1</sup> Das Hochbauamt nimmt im Rahmen der Bewirtschaftung von Immobilien folgende Aufgaben wahr:
+
+- a) Festlegung von betrieblichen Standards und Servicelevels;
+- b) Zustandsüberwachung, Betrieb und Instandhaltung;
+- c) Verwaltung und Nachführung von Immobilienverträgen;
+- d) Reinigung, Ver- und Entsorgung, Umgebungspflege sowie Winterdienst;
+- e) Bewirtschaftung von Zutrittskontrollsystemen;
+- f) Planung und Organisation von Umzügen;
+- g) Energiebeschaffung und -controlling;
+- h) Beschaffung von Mobiliar;
+- i) verwaltungsinterne Verrechnung von kalkulatorischen Raummieten.
+
+###### Art. 10 Erbringung von weiteren Dienstleistungen
+
+<sup>1</sup> Das Hochbauamt wirkt im gesetzlichen Genehmigungsverfahren für Baubeiträge subventionierter Bauten mit und berät die zuständigen Dienststellen in bautechnischen Belangen.
+
+<sup>2</sup> Es kann weitere Dienstleistungen für öffentliche Bauherrschaften erbringen und schliesst hierfür entsprechende Vereinbarungen ab.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-04.07.2006
-28.10.2008
 
-Inkrafttreten
-01.06.2006
-01.01.2009
-
-Element
-Erlass
-Art. 5 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-
-AGS Fundstelle
--
-
-7
-
-800.110
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 22.11.2022 | 01.12.2022 | Erlass | Erstfassung | 2022-038 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 5 Abs. 1
 
-8
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.11.2022 | 01.12.2022 | Erstfassung | 2022-038 |
 
-Beschluss
-04.07.2006
-28.10.2008
-
-Inkrafttreten
-01.06.2006
-01.01.2009
-
-Änderung
-Erstfassung
-geändert
-
-AGS Fundstelle
--
+[^1]: BR 110.100
+[^2]: BR 807.100
+[^3]: BR 932.100
+[^4]: SR 210
