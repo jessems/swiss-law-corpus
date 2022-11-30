@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220354/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
 
 52.11
 Règlement sur la protection civile (RPCi)
-du 23.06.2004 (version entrée en vigueur le 01.02.2022)
+du 23.06.2004 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 23 mars 2004 sur la protection civile (LPCi);
@@ -42,7 +42,7 @@ Direction de la sécurité, de la justice et du sport (art. 4 LPCi)
 1
 La Direction de la sécurité, de la justice et du sport (ci-après: la Direction)
 est l'autorité cantonale compétente en matière de protection civile. Elle
-exerce ses tâches et compétences par le Service de la protection de la population et des affaires militaires (ci-après: le Service), conformément aux dispositions du présent règlement.
+exerce ses tâches et compétences par le Service de la sécurité civile et militaire (ci-après: le Service), conformément aux dispositions du présent règlement.
 2
 Elle nomme les commandants des compagnies d'intervention, les commandants remplaçants et les officiers de l'état-major de ces compagnies. Les préfets concernés donnent leur préavis.
 1
@@ -1025,19 +1025,23 @@ Elément touché
 
 11.03.2022
 11.03.2022
+08.11.2022
 
 Art. 2
+Art. 2 al. 1
 Art. 2 al. 1
 
 Type de
 modification
 titre modifié
 modifié
+modifié
 
 Entrée en
 vigueur
 01.02.2022
 01.02.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -1050,6 +1054,7 @@ vigueur
 01.01.2013
 01.02.2022
 01.02.2022
+01.12.2022
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1078,8 +1083,6 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2012
 01.01.2013
 01.01.2012
 01.01.2013
@@ -1089,6 +1092,7 @@ Source (ROF depuis 2002)
 
 2022_030
 2022_030
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
@@ -1098,6 +1102,7 @@ Art. 1
 Art. 2
 Art. 2
 Art. 2
+Art. 2 al. 1
 Art. 2 al. 1
 Art. 4
 Art. 5
@@ -1131,8 +1136,6 @@ Art. 41
 Art. 48
 Art. 48
 Art. 48a
-Art. 48a
-Art. 48b
 
 Type de
 modification
@@ -1143,6 +1146,7 @@ modifié
 modifié
 titre modifié
 modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1174,8 +1178,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-abrogé
 introduit
 
 Adoption
@@ -1186,6 +1188,7 @@ Adoption
 11.12.2012
 11.03.2022
 11.03.2022
+08.11.2022
 11.12.2012
 11.12.2012
 11.12.2012
@@ -1214,8 +1217,6 @@ Adoption
 11.12.2012
 11.12.2012
 11.12.2012
-11.12.2012
-20.12.2011
 11.12.2012
 20.12.2011
 11.12.2012
@@ -1230,6 +1231,7 @@ Adoption
 2012_123
 2022_030
 2022_030
+2022_113
 2012_123
 2012_123
 2012_123
@@ -1258,8 +1260,6 @@ Adoption
 2012_123
 2012_123
 2012_123
-2012_123
-2011_149
 2012_123
 2011_149
 2012_123
@@ -1269,6 +1269,8 @@ Adoption
 
 Protection civile – R
 Elément touché
+Art. 48a
+Art. 48b
 Art. 48b
 Art. 48b
 Art. 50
@@ -1282,6 +1284,8 @@ Annexe 2
 
 Type de
 modification
+abrogé
+introduit
 modifié
 abrogé
 modifié
@@ -1294,6 +1298,8 @@ abrogé
 abrogé
 
 Adoption
+11.12.2012
+20.12.2011
 15.06.2012
 11.12.2012
 30.11.2010
@@ -1309,6 +1315,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2013
+01.01.2012
 01.01.2012
 01.01.2013
 01.01.2011
@@ -1321,6 +1329,8 @@ vigueur
 01.01.2013
 
 Source (ROF depuis 2002)
+2012_123
+2011_149
 2011_149a
 2012_123
 2010_153

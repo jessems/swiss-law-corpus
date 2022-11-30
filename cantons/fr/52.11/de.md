@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220354/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
 
 52.11
 Reglement über den Zivilschutz (ZSR)
-vom 23.06.2004 (Fassung in Kraft getreten am 01.02.2022)
+vom 23.06.2004 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 23. März 2004 über den Zivilschutz (ZSG);
@@ -44,8 +44,8 @@ Art. 2
 Sicherheits-, Justiz- und Sportdirektion (Art. 4 ZSG)
 1
 Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist die zuständige kantonale Behörde im Bereich des Zivilschutzes. Für die Erfüllung ihrer
-Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den Bestimmungen dieses Reglements verfügt sie über das Amt für Bevölkerungsschutz
-und Militär (das Amt).
+Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den Bestimmungen dieses Reglements verfügt sie über das Amt für zivile Sicherheit und
+Militär (das Amt).
 
 1
 
@@ -1009,16 +1009,21 @@ Quelle (ASF seit 2002)
 Zivilschutz – R
 Beschluss
 11.03.2022
+08.11.2022
 
 Berührtes Element
 Art. 2 Abs. 1
+Art. 2 Abs. 1
 
 Änderungstyp
+geändert
 geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.02.2022
 2022_030
+01.12.2022
+2022_113
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1028,6 +1033,7 @@ Art. 1
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 4
 Art. 5
@@ -1064,8 +1070,6 @@ Art. 48a
 Art. 48a
 Art. 48b
 Art. 48b
-Art. 48b
-Art. 50
 
 Änderungstyp
 Grunderlass
@@ -1075,42 +1079,41 @@ geändert
 geändert
 Titel geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 geändert
 
 Beschluss
@@ -1121,6 +1124,7 @@ Beschluss
 11.12.2012
 11.03.2022
 11.03.2022
+08.11.2022
 11.12.2012
 11.12.2012
 11.12.2012
@@ -1156,8 +1160,6 @@ Beschluss
 11.12.2012
 20.12.2011
 15.06.2012
-11.12.2012
-30.11.2010
 
 17
 
@@ -1169,6 +1171,7 @@ Inkrafttreten
 01.01.2013
 01.02.2022
 01.02.2022
+01.12.2022
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1204,8 +1207,6 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2012
-01.01.2013
-01.01.2011
 
 Quelle (ASF seit 2002)
 2004_081
@@ -1215,6 +1216,7 @@ Quelle (ASF seit 2002)
 2012_123
 2022_030
 2022_030
+2022_113
 2012_123
 2012_123
 2012_123
@@ -1250,13 +1252,13 @@ Quelle (ASF seit 2002)
 2012_123
 2011_149
 2011_149a
-2012_123
-2010_153
 
 52.11
 
 Zivilschutz – R
 Berührtes Element
+Art. 48b
+Art. 50
 Art. 50
 Art. 51
 Art. 52
@@ -1266,6 +1268,8 @@ Anhang 1
 Anhang 2
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1275,6 +1279,8 @@ aufgehoben
 aufgehoben
 
 Beschluss
+11.12.2012
+30.11.2010
 11.12.2012
 11.12.2012
 11.12.2012
@@ -1287,6 +1293,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.01.2011
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1295,6 +1303,8 @@ Inkrafttreten
 01.01.2013
 
 Quelle (ASF seit 2002)
+2012_123
+2010_153
 2012_123
 2012_123
 2012_123
