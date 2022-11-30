@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20220101-it-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/it/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20221201-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>contro la concorrenza sleale
 
 (LCSl)
 
-del 19 dicembre 1986 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 19 dicembre 1986 (Stato 1° dicembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -131,9 +131,13 @@ Agisce in modo sleale, segnatamente, chiunque non rispetta condizioni di lavoro 
 
 Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali generali che, violando il principio della buona fede, comportano a detrimento dei consumatori un notevole e ingiustificato squilibrio tra i diritti e gli obblighi contrattuali.
 
-## Sezione 2: Disposizioni di procedura[^25]
+###### Art. 8a[^25] Utilizzo di clausole di parità nei confronti delle aziende alberghiere
 
-###### Art. 9 Legittimazione attiva[^26]
+Agisce in modo sleale, segnatamente, chiunque, in quanto gestore di una piattaforma in linea per la prenotazione di servizi di alloggio, utilizza condizioni commerciali generali che limitano direttamente o indirettamente la fissazione dei prezzi e dell’offerta da parte delle aziende alberghiere mediante clausole di parità, in particolare mediante clausole di parità di tariffe, disponibilità e condizioni.
+
+## Sezione 2: Disposizioni di procedura[^26]
+
+###### Art. 9 Legittimazione attiva[^27]
 
 <sup>1</sup>
 
@@ -145,56 +149,56 @@ Chi è leso o minacciato da concorrenza sleale nella clientela, nel credito, nel
 
 <sup>2</sup> Può in particolare chiedere che una rettificazione o la sentenza sia comunicata a terzi o pubblicata.
 
-<sup>3</sup> Può inoltre, giusta il Codice delle obbligazioni[^27], proporre azioni di risarcimento del danno, di riparazione morale e di consegna dell’utile conformemente alle disposizioni sulla gestione d’affari senza mandato.
+<sup>3</sup> Può inoltre, giusta il Codice delle obbligazioni[^28], proporre azioni di risarcimento del danno, di riparazione morale e di consegna dell’utile conformemente alle disposizioni sulla gestione d’affari senza mandato.
 
-###### Art. 10 Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazione[^28]
+###### Art. 10 Legittimazione attiva di clienti e di organizzazioni, nonché della Confederazione[^29]
 
 <sup>1</sup> Le azioni previste nell’articolo 9 possono pure essere proposte da clienti minacciati o lesi da concorrenza sleale nei loro interessi economici.
 
 <sup>2</sup>
 
-Le azioni previste nell’articolo 9 capoversi 1 e 2 possono inoltre essere proposte da:[^29]
+Le azioni previste nell’articolo 9 capoversi 1 e 2 possono inoltre essere proposte da:[^30]
 
 - a. associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
 - b. organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
-- c.[^30] ...
+- c.[^31] ...
 
 <sup>3</sup>
 
 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche dalla Confederazione, se essa ritiene necessario tutelare l’interesse pubblico, segnatamente se:
 
 - a. è minacciata o lesa la reputazione della Svizzera all’estero e le persone colpite nei loro interessi economici risiedono all’estero; o
-- b. sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti appartenenti a un determinato settore economico oppure altri interessi collettivi.[^31]
+- b. sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti appartenenti a un determinato settore economico oppure altri interessi collettivi.[^32]
 
-<sup>4</sup> Qualora sia necessario per tutelare l’interesse pubblico, il Consiglio federale può informare l’opinione pubblica sui comportamenti sleali di determinate ditte citandole per nome. Quando l’interesse pubblico non sussiste più, le informazioni pubblicate sono cancellate.[^32]
+<sup>4</sup> Qualora sia necessario per tutelare l’interesse pubblico, il Consiglio federale può informare l’opinione pubblica sui comportamenti sleali di determinate ditte citandole per nome. Quando l’interesse pubblico non sussiste più, le informazioni pubblicate sono cancellate.[^33]
 
-<sup>5</sup> In caso di azioni proposte dalla Confederazione, la presente legge è imperativamente applicata ai sensi dell’articolo 18 della legge federale del 18 dicembre 1987[^33] sul diritto internazionale privato.[^34]
+<sup>5</sup> In caso di azioni proposte dalla Confederazione, la presente legge è imperativamente applicata ai sensi dell’articolo 18 della legge federale del 18 dicembre 1987[^34] sul diritto internazionale privato.[^35]
 
 ###### Art. 11 Azioni contro il datore di lavoro
 
 Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliario nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche contro il datore di lavoro.
 
-###### Art. 12 e 13[^35]
+###### Art. 12 e 13[^36]
 
-###### Art. 13a[^36] Inversione dell’onere della prova
+###### Art. 13a[^37] Inversione dell’onere della prova
 
 <sup>1</sup> Il giudice può esigere dall’inserzionista la prova dell’esattezza materiale delle allegazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
 
-<sup>2</sup> ... [^37]
+<sup>2</sup> ... [^38]
 
-###### Art. 14 e 15[^38]
+###### Art. 14 e 15[^39]
 
-# Capitolo 3: Disposizioni di diritto amministrativo[^39]
+# Capitolo 3: Disposizioni di diritto amministrativo[^40]
 
 ###### Art. 16 Obbligo d’indicare i prezzi
 
-<sup>1</sup> Per le merci offerte in vendita ai consumatori devono essere indicati i prezzi da pagare effettivamente, salvo le eccezioni previste dal Consiglio federale.[^40] Eccezioni sono in particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo sussiste per le prestazioni di servizi designate dal Consiglio federale.
+<sup>1</sup> Per le merci offerte in vendita ai consumatori devono essere indicati i prezzi da pagare effettivamente, salvo le eccezioni previste dal Consiglio federale.[^41] Eccezioni sono in particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo sussiste per le prestazioni di servizi designate dal Consiglio federale.
 
 <sup>2</sup> Il Consiglio federale disciplina l’indicazione dei prezzi e delle mance.
 
-<sup>3</sup> ...[^41]
+<sup>3</sup> ...[^42]
 
-###### Art. 16a[^42] Indicazione del prezzo unitario per merci e servizi misurabili
+###### Art. 16a[^43] Indicazione del prezzo unitario per merci e servizi misurabili
 
 <sup>1</sup> Per merci e servizi misurabili offerti in vendita ai consumatori devono essere indicati la quantità e il prezzo, nonché il prezzo unitario per permettere di fare confronti.
 
@@ -220,14 +224,14 @@ Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indic
 
 Sottostanno all’obbligo d’informare:
 
-- a.[^43] le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
+- a.[^44] le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 - b. le persone e le ditte che offrono servizi, li forniscono, li procurano o ne fanno uso;
 - c. le organizzazioni dell’economia;
 - d. le organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
 
-<sup>3</sup> L’obbligo d’informare decade se la deposizione può essere rifiutata giusta l’articolo 42 della legge del 4 dicembre 1947[^44] di procedura civile federale.
+<sup>3</sup> L’obbligo d’informare decade se la deposizione può essere rifiutata giusta l’articolo 42 della legge del 4 dicembre 1947[^45] di procedura civile federale.
 
-<sup>4</sup> Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre 2007[^45] e le disposizioni cantonali di procedura amministrativa.[^46]
+<sup>4</sup> Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre 2007[^46] e le disposizioni cantonali di procedura amministrativa.[^47]
 
 ###### Art. 20 Esecuzione
 
@@ -235,7 +239,7 @@ Sottostanno all’obbligo d’informare:
 
 <sup>2</sup> Il Consiglio federale emana le disposizioni esecutive.
 
-# Capitolo 3a: Collaborazione con le autorità estere di vigilanza[^47]
+# Capitolo 3a: Collaborazione con le autorità estere di vigilanza[^48]
 
 ###### Art. 21 Collaborazione
 
@@ -259,43 +263,43 @@ Nell’ambito della collaborazione prevista all’articolo 21, le autorità fede
 - c. le modalità finanziarie dell’operazione;
 - d. il blocco di caselle postali.
 
-<sup>2</sup> Esse possono comunicare i dati se i destinatari garantiscono la reciprocità e assicurano di trattare i dati unicamente per combattere le pratiche d’affari sleali. È fatto salvo l’articolo 6 della legge federale del 19 giugno 1992[^48] sulla protezione dei dati.
+<sup>2</sup> Esse possono comunicare i dati se i destinatari garantiscono la reciprocità e assicurano di trattare i dati unicamente per combattere le pratiche d’affari sleali. È fatto salvo l’articolo 6 della legge federale del 19 giugno 1992[^49] sulla protezione dei dati.
 
 <sup>3</sup> Se il destinatario dei dati è un’organizzazione internazionale o un ente internazionale, i dati possono essere comunicati anche in assenza di reciprocità.
 
 # Capitolo 4: Disposizioni penali
 
-###### Art. 23[^49] Concorrenza sleale
+###### Art. 23[^50] Concorrenza sleale
 
-<sup>1</sup> Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli articoli 3, 4, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.[^50]
+<sup>1</sup> Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli articoli 3, 4, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.[^51]
 
 <sup>2</sup> Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9 e 10.
 
-<sup>3</sup> La Confederazione ha i diritti procedurali di un accusatore privato.[^51]
+<sup>3</sup> La Confederazione ha i diritti procedurali di un accusatore privato.[^52]
 
 ###### Art. 24 Violazione dell’obbligo d’indicare i prezzi al consumatore
 
 <sup>1</sup>
 
-Chiunque, intenzionalmente:[^52]
+Chiunque, intenzionalmente:[^53]
 
-- a.[^53] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16*a*);
+- a.[^54] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16*a*);
 - b. contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità (art. 17);
 - c. indica prezzi in modo fallace (art. 18);
 - d. disattende l’obbligo di informare in materia d’indicazione dei prezzi (art. 19);
-- e.[^54] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16*a* e 20),
+- e.[^55] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16*a* e 20),
 
-è punito con una multa sino a 20 000 franchi.[^55]
+è punito con una multa sino a 20 000 franchi.[^56]
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-###### Art. 25[^56]
+###### Art. 25[^57]
 
 ###### Art. 26 Infrazioni commesse nell’azienda
 
-Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^57] sul diritto penale amministrativo.
+Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^58] sul diritto penale amministrativo.
 
-###### Art. 26a[^58] Revoca e blocco di nomi di dominio e di numeri di telefono
+###### Art. 26a[^59] Revoca e blocco di nomi di dominio e di numeri di telefono
 
 <sup>1</sup>
 
@@ -310,13 +314,13 @@ Se un nome di dominio o un numero di telefono è stato utilizzato per commettere
 
 <sup>1</sup> Il perseguimento penale spetta ai Cantoni.
 
-<sup>2</sup> Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al Dipartimento federale dell’economia, della formazione e della ricerca[^59], in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi procedere.[^60]
+<sup>2</sup> Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al Dipartimento federale dell’economia, della formazione e della ricerca[^60], in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi procedere.[^61]
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 28 Diritto previgente: abrogazione
 
-La legge federale del 30 settembre 1943[^61] sulla concorrenza sleale è abrogata.
+La legge federale del 30 settembre 1943[^62] sulla concorrenza sleale è abrogata.
 
 ###### Art. 29 Referendum ed entrata in vigore
 
@@ -324,16 +328,16 @@ La legge federale del 30 settembre 1943[^61] sulla concorrenza sleale è abrogat
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 1988[^62]
+Data dell’entrata in vigore: 1° marzo 1988[^63]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^3]: FF 1983 II 985
 [^4]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403).
-[^5]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-[^6]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^5]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III 2697).
+[^6]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III 2697).
 [^7]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017).
-[^8]: Introdotta dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^8]: Introdotta dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III 2697).
 [^9]: Introdotta dall’all. n. 1 della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^10]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^11]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
@@ -350,41 +354,42 @@ Data dell’entrata in vigore: 1° marzo 1988[^62]
 [^22]: Introdotto dall’art. 2 n. 1 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
 [^23]: Correzione della CdR dell’AF del 10 dic. 2015, pubblicata il 31 dic. 2015 (RU 2015 5999).
 [^24]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012 (RU 2011 4909; FF 2009 5337).
-[^25]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^25]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° dic. 2022 (RU 2022 690; FF 2021 2858).
 [^26]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^27]: RS 220
-[^28]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^29]: Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992 (RU 1992 1514; FF 1992 I 312).
-[^30]: Introdotta dal n. I della LF del 20 mar. 1992 (RU 1992 1514; FF 1992 I 312). Abrogata dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^31]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
+[^27]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^28]: RS 220
+[^29]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^30]: Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992 (RU 1992 1514; FF 1992 I 312).
+[^31]: Introdotta dal n. I della LF del 20 mar. 1992 (RU 1992 1514; FF 1992 I 312). Abrogata dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^32]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^33]: RS 291
-[^34]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^35]: Abrogati dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^36]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 375; FF 1993 I 609).
-[^37]: Abrogato dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^38]: Abrogati dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^39]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^40]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-[^41]: Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-[^42]: Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-[^43]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-[^44]: RS 273
-[^45]: RS 312.0
-[^46]: Nuovo testo giusta l’all. 1 n. II 7 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^47]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^48]: RS 235.1
-[^49]: Nuovo testo giusta l’art. 2 n. 1 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
-[^50]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099).
-[^51]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^52]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^33]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
+[^34]: RS 291
+[^35]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
+[^36]: Abrogati dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^37]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 375; FF 1993 I 609).
+[^38]: Abrogato dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^39]: Abrogati dall’all. 1 n. II 15 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^40]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
+[^41]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^42]: Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^43]: Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^44]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^45]: RS 273
+[^46]: RS 312.0
+[^47]: Nuovo testo giusta l’all. 1 n. II 7 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^48]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
+[^49]: RS 235.1
+[^50]: Nuovo testo giusta l’art. 2 n. 1 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
+[^51]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099).
+[^52]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^53]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
 [^54]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-[^55]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^56]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403).
-[^57]: RS 313.0
-[^58]: Introdotto dall’all. n. 2 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^59]: Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^60]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^61]: [CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057]
-[^62]: DCF del 14 dic. 1987.
+[^55]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^56]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 II 1669).
+[^57]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403).
+[^58]: RS 313.0
+[^59]: Introdotto dall’all. n. 2 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^60]: Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^61]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
+[^62]: [CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057]
+[^63]: DCF del 14 dic. 1987.
