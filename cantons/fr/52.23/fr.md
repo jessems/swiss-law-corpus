@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.23"
 title: "Verordnung über die Koordination und die Zusammenarbeit im Bereich des Bevölkerungsschutzes (Risikoanalyse und Prävention)"
 lang: "fr"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/220252/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6460"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur la coordination et la collaboration dans le
 domaine de la protection de la population (analyse des
 risques et prévention)
-du 22.02.2011 (version entrée en vigueur le 01.04.2011)
+du 22.02.2011 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 13 décembre 2007 sur la protection de la population (LProtPop),
@@ -35,9 +35,9 @@ a) Dangers naturels gravitaires (crues, avalanches, mouvements de terrain): la C
 collaboration des unités qui y sont représentées;
 b) Intempéries (ouragans, précipitations violentes): l'Etablissement cantonal d'assurance des bâtiments;
 c) Vague de chaleur (canicule): le Service du médecin cantonal;
-d) Sécheresse: le Service de la protection de la population et des affaires
-militaires, qui dispose à cet effet d'un groupe de coordination réunissant
-les représentants des unités concernées;
+d) Sécheresse: le Service de la sécurité civile et militaire, qui dispose à cet
+effet d'un groupe de coordination réunissant les représentants des unités
+concernées;
 e) Séismes: l'Etablissement cantonal d'assurance des bâtiments;
 f)
 Accidents majeurs, au sens de la législation fédérale sur la protection de
@@ -54,11 +54,10 @@ h)
 52.23
 
 Evénements ABC (nucléaire, radiologique, biologique, chimique): le
-Service de la protection de la population et des affaires militaires, qui
-dispose à cet effet de la collaboration des spécialistes du Service de
-l'environnement et des hautes écoles;
-Pannes de réseau et rupture d'approvisionnement (électricité, gaz naturel, réseaux informatiques et télécom): le Service de la protection de la
-population et des affaires militaires, qui dispose à cet effet de la collaboration des exploitants.
+Service de la sécurité civile et militaire, qui dispose à cet effet de la collaboration des spécialistes du Service de l'environnement et des hautes
+écoles;
+Pannes de réseau et rupture d'approvisionnement (électricité, gaz naturel, réseaux informatiques et télécom): le Service de la sécurité civile et
+militaire, qui dispose à cet effet de la collaboration des exploitants.
 
 Art. 2
 Collaboration avec les organes de conduite
@@ -70,8 +69,7 @@ Elles prennent en compte, dans l'accomplissement de leurs tâches, les besoins d
 Art. 3
 Observatoire des risques
 1
-Le Service de la protection de la population et des affaires militaires exerce,
-en ce qui concerne l'observation et l'évaluation des risques, une fonction générale de veille et de coordination.
+Le Service de la sécurité civile et militaire exerce, en ce qui concerne l'observation et l'évaluation des risques, une fonction générale de veille et de coordination.
 2
 Il établit périodiquement, sur la base des informations qui lui sont fournies
 par les unités spécialisées, une vue d'ensemble des risques auxquels sont exposées la population et ses bases d'existence.
@@ -103,38 +101,78 @@ Adoption
 Elément touché
 
 22.02.2011
+08.11.2022
+08.11.2022
+08.11.2022
+08.11.2022
 
 Acte
+Art. 1 al. 2, d)
+Art. 1 al. 2, g)
+Art. 1 al. 2, h)
+Art. 3 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
 01.04.2011
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.04.2011
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
 2011_017
+2022_113
+2022_113
+2022_113
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 2, d)
+Art. 1 al. 2, g)
+Art. 1 al. 2, h)
+Art. 3 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 22.02.2011
+08.11.2022
+08.11.2022
+08.11.2022
+08.11.2022
 
 3
 
 2011_017
+2022_113
+2022_113
+2022_113
+2022_113
