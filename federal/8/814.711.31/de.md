@@ -4,8 +4,8 @@ sr: "814.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/501"
 title: "Verordnung des EDI vom 26. Juni 2020 über die Sachkundebestätigungen und Sachkundenachweise für Veranstaltungen mit Laserstrahlung"
 lang: "de"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20200801/de/xml/fedlex-data-admin-ch-eli-cc-2020-501-20200801-de-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2020-501-20221201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Sachkundebestätigungen <br>und Sachkundenachweise <br>für Veranstaltungen mit Laserstrahlung
 
-vom 26. Juni 2020 (Stand am 1. August 2020)
+vom 26. Juni 2020 (Stand am 1. Dezember 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -63,8 +63,8 @@ Anhang
 
 | Bezeichnung | Ausstellende Prüfungsstellen |
 |---|---|
-| SB für Veranstaltungen ohne Laserstrahlung im Publikumsbereich | – Technische Berufsschule Zürich, <br>Ausstellungsstrasse 70, 8090 Zürich– Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
-| SN für Veranstaltungen mit Laserstrahlung im Publikumsbereich | – Technische Berufsschule Zürich, <br>Ausstellungsstrasse 70, 8090 Zürich– Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
+| SB für Veranstaltungen ohne Laserstrahlung im Publikumsbereich | – LASERwerk Laser- und Projektionstechnik, <br>Fellenbergstrasse 14, 3012 Bern– Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
+| SN für Veranstaltungen mit Laserstrahlung im Publikumsbereich | – Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
 
 - 2.
   Die SB und SN enthalten die folgenden Angaben:

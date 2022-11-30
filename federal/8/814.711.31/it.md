@@ -4,8 +4,8 @@ sr: "814.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/501"
 title: "Ordinanza del DFI del 26 giugno 2020 sulle conferme di competenza e gli attestati di competenza per le manifestazioni che prevedono l'impiego di radiazione laser"
 lang: "it"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20200801/it/xml/fedlex-data-admin-ch-eli-cc-2020-501-20200801-it-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2020-501-20221201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulle conferme di competenza e gli attestati <br>di competenza per le manifestazioni che prevedono l’impiego di radiazione laser
 
-del 26 giugno 2020 (Stato 1° agosto 2020)
+del 26 giugno 2020 (Stato 1° dicembre 2022) (Stato 1° dicembre 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -63,8 +63,8 @@ Allegato
 
 | Denominazione | Organi d’esame preposti al rilascio di CC e AC |
 |---|---|
-| CC per le manifestazioni in cui la radiazione laser non raggiunge il settore destinato al pubblico | – Technische Berufsschule Zürich; <br>Ausstellungsstrasse 70, 8090 Zurigo– Laserworld Switzerland AG; <br>Kreuzlingerstrasse 5, 8574 Lengwil |
-| AC per le manifestazioni in cui la radiazione laser <br>raggiunge il settore destinato al pubblico | – Technische Berufsschule Zürich; <br>Ausstellungsstrasse 70, 8090 Zurigo– Laserworld Switzerland AG; <br>Kreuzlingerstrasse 5, 8574 Lengwil |
+| CC per le manifestazioni in cui la radiazione laser non raggiunge il settore destinato al pubblico | – LASERwerk Laser- und Projektionstechnik, <br>Fellenbergstrasse 14, 3012 Berna– Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
+| AC per le manifestazioni in cui la radiazione laser raggiunge il settore destinato al pubblico | – Laserworld Switzerland AG, <br>Kreuzlingerstrasse 5, 8574 Lengwil |
 
 - 2.
   Le CC e gli AC devono contenere:
