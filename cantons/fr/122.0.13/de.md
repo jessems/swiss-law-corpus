@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/7236/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/7624/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
 
-vom 09.07.2002 (Fassung in Kraft getreten am 01.02.2022)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -53,7 +53,7 @@ beschliesst:
 
 - a) das Generalsekretariat (GS-SJSD);
 - b) die Kantonspolizei (Pol);
-- c) das Amt für Bevölkerungsschutz und Militär (BSMA);
+- c) das Amt für zivile Sicherheit und Militär (AZSM);
 - d) das Amt für Bevölkerung und Migration (BMA);
 - e) das Amt für Gewerbepolizei (GePoA);
 - f) das Amt für Justiz (AJ);
@@ -206,7 +206,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Organigramme (Art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/4030)
+- [Anhang 1: Organigramme (Art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/4792)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -306,6 +306,8 @@ beschliesst:
 | 18.02.2022 | Art. 4 | Titel geändert | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 4 Abs. 1, a) | geändert | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 7 Abs. 1, a) | geändert | 01.02.2022 | 2022_018 |
+| 08.11.2022 | Art. 2 Abs. 1, c) | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Anhang 1 | Inhalt geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -336,6 +338,7 @@ beschliesst:
 | Art. 2 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 2 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 2 Abs. 1, a) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 2 Abs. 1, c) | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 2 Abs. 1, k) | eingefügt | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 3 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
@@ -405,3 +408,4 @@ beschliesst:
 | Anhang 1 | Inhalt geändert | 31.08.2021 | 01.10.2020 | 2021_103 |
 | Anhang 1 | Inhalt geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Anhang 1 | Inhalt geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Anhang 1 | Inhalt geändert | 08.11.2022 | 01.12.2022 | 2022_113 |

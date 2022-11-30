@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/7236/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/7624/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.02.2022)
+du 09.07.2002 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -53,7 +53,7 @@ Arrête:
 
 - a) le Secrétariat général (SG-DSJS);
 - b) la Police cantonale (Pol);
-- c) le Service de la protection de la population et des affaires militaires (SPPAM);
+- c) le Service de la sécurité civile et militaire (SSCM);
 - d) le Service de la population et des migrants (SPoMi);
 - e) le Service de la police du commerce (SPoCo);
 - f) le Service de la justice (SJ);
@@ -206,7 +206,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/4029)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/4791)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -306,6 +306,8 @@ Arrête:
 | 18.02.2022 | Art. 4 | titre modifié | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 4 al. 1, a) | modifié | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 7 al. 1, a) | modifié | 01.02.2022 | 2022_018 |
+| 08.11.2022 | Art. 2 al. 1, c) | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Annexe 1 | contenu modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -336,6 +338,7 @@ Arrête:
 | Art. 2 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 2 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 2 al. 1, a) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 2 al. 1, c) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 2 al. 1, k) | introduit | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 3 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
@@ -405,3 +408,4 @@ Arrête:
 | Annexe 1 | contenu modifié | 31.08.2021 | 01.10.2020 | 2021_103 |
 | Annexe 1 | contenu modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Annexe 1 | contenu modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Annexe 1 | contenu modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
