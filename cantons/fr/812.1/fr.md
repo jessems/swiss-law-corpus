@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/220413/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
 
 812.1
 Loi sur les eaux (LCEaux)
-du 18.12.2009 (version entrée en vigueur le 01.03.2020)
+du 18.12.2009 (version entrée en vigueur le 01.12.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et
@@ -722,9 +722,29 @@ du 17 novembre 1999 sur les subventions (LSub).
 3
 Toute subvention est refusée si le coût des travaux d'aménagement ou de réfection, à l'exclusion des travaux de revitalisation et des mesures d'urgence,
 est disproportionné par rapport à la valeur des biens à protéger.
+3a
+La gestion et le suivi des subventions sont assurés conformément aux dispositions de la législation sur les subventions.
 4
-La compétence du Conseil d'Etat en matière de subvention est limitée à
-500'000 francs par projet.
+…
+Art. 47a Subventions: compétences
+1
+Dans les limites fixées par la loi du 25 novembre 1994 sur les finances de
+l'Etat, les décisions sur l'octroi et le montant des subventions sont de la compétence du Conseil d'Etat.
+2
+Le Conseil d'Etat peut déléguer à la Direction la compétence d'octroyer des
+subventions jusqu'à 500'000 francs.
+
+15
+
+812.1
+
+Eaux – L
+
+Pour les projets intégrés aux conventions-programmes, le montant de la subvention considéré pour définir les compétences d'octroi comprend la part de
+l'Etat et les montants qu'il reçoit de la Confédération. Pour les projets hors
+conventions-programmes, seul le montant de la subvention de l'Etat est considéré.
+3
+
 Art. 48
 
 Subventions complémentaires – en montagne ou lors de travaux
@@ -734,13 +754,6 @@ Une subvention complémentaire peut être accordée pour les travaux d'aménagem
 a) lorsqu'ils concernent des torrents ou des cours d'eau en montagne;
 b) lorsque les terrains sont acquis et répartis dans le cadre d'un projet
 d'améliorations foncières.
-
-15
-
-812.1
-
-Eaux – L
-
 Art. 49
 
 Subventions complémentaires – pour les travaux de revitalisation
@@ -769,8 +782,16 @@ Travaux urgents
 1
 En cas de force majeure, le Conseil d'Etat peut octroyer une avance de fonds
 pour le financement des travaux urgents.
-2
+
+16
+
+812.1
+
+Eaux – L
+
 Cette aide financière ne doit pas excéder le montant de la subvention cantonale prévisible.
+2
+
 5.3
 
 Ouvrages pour la navigation concessionnée
@@ -784,13 +805,6 @@ est à la charge de la commune.
 Lorsqu'un port ou débarcadère représente un avantage particulier pour
 d'autres communes ou des tiers, une participation financière est exigée. Cette
 participation est fixée selon le degré d'intérêt. Le règlement d'exécution définit le périmètre et les critères applicables.
-
-16
-
-812.1
-
-Eaux – L
-
 Art. 54
 Subvention
 1
@@ -820,6 +834,13 @@ Hypothèque légale
 Les taxes, redevances, impôts, contributions et frais prévus par la présente
 loi ou par un règlement communal sont garantis par une hypothèque légale
 (art. 73 LACC).
+
+17
+
+812.1
+
+Eaux – L
+
 Art. 57
 Emoluments
 1
@@ -835,17 +856,9 @@ Les données personnelles nécessaires à la mise en œuvre de la présente loi
 doivent être rendues accessibles au service compétent. Si ces données sont
 traitées par système informatique, elles peuvent être rendues accessibles au
 moyen d'une procédure d'appel électronique.
-
-17
-
-812.1
-
-Eaux – L
-
+2
 Le règlement d'exécution précise notamment les données accessibles ainsi
 que les instances chargées de leur transmission.
-2
-
 Art. 59
 Expropriation
 1
@@ -867,6 +880,13 @@ b) la Société suisse des ingénieurs et architectes (SIA).
 3
 Il peut déléguer l'édiction de directives ou recommandations au service
 compétent.
+
+18
+
+812.1
+
+Eaux – L
+
 7
 
 Dispositions pénales
@@ -881,15 +901,7 @@ c) n'exécute pas les travaux nécessités par la présence d'ouvrages ou instal
 d) enfreint les interdictions de police (art. 34);
 e) extrait sans autorisation des matériaux du domaine public des eaux (art.
 36 al. 1);
-
-18
-
-812.1
-
-Eaux – L
-
 f)
-
 contrevient à une décision d'application de la présente loi, à lui ou à elle
 communiquée sous commination des peines prévues par le présent article.
 2
@@ -921,6 +933,13 @@ Le plan et le règlement des zones de protection des eaux souterraines (art.
 17) doivent être établis dans le délai de trois ans dès l'entrée en vigueur de la
 présente loi. Passé ce délai, la Direction les établit aux frais du détenteur ou
 de la détentrice.
+
+19
+
+812.1
+
+Eaux – L
+
 Art. 63
 Subventions
 1
@@ -937,23 +956,19 @@ Art. 64
 Entreprises d'endiguement
 1
 Les entreprises d'endiguement au sens de l'ancien droit doivent être dissoutes ou transformées en associations de communes. Leurs droits et obligations sont repris par les communes concernées.
-19
-
-812.1
-
-Eaux – L
-
+2
 Les entreprises d'endiguement qui mènent d'importants travaux d'aménagement seront dissoutes au terme de ces travaux.
 3
 Dans tous les cas, les entreprises d'endiguement sont dissoutes de plein droit
 dix ans après l'entrée en vigueur de la présente loi.
+3a
+Après consultation des communes concernées, le Conseil d'Etat peut prolonger l'existence des entreprises d'endiguement pour de justes motifs et pour
+une période limitée. Le Conseil d'Etat peut donner à sa décision un effet rétroactif au 1er janvier 2021.
 4
 Les communes peuvent reprendre ces tâches dans le cadre d'une association
 intercommunale lorsque l'entreprise d'endiguement concernait un périmètre
 intercommunal. Le tableau des taux de contributions de l'entreprise d'endiguement reste valable pour l'association intercommunale. Le règlement fixe
 les modalités concernant les contributions des propriétaires.
-2
-
 Art. 65
 Modifications – Application du code civil
 1
@@ -964,6 +979,13 @@ Modifications – Aménagement du territoire et constructions
 1
 La loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC) (RSF 710.1) est modifiée comme il suit:
 ...
+
+20
+
+812.1
+
+Eaux – L
+
 Art. 67
 Modifications – Domaine public
 1
@@ -984,13 +1006,6 @@ sur la protection des eaux contre la pollution (RSF 812.1);
 b) la loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.1);
 c) le décret du 4 novembre 1976 relatif à l'application de l'article 42 de la
 loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.14).
-
-20
-
-812.1
-
-Eaux – L
-
 Art. 70
 Entrée en vigueur et referendum
 1
@@ -1022,12 +1037,22 @@ Elément touché
 08.09.2011
 10.02.2012
 04.02.2020
+14.10.2022
+14.10.2022
+14.10.2022
+14.10.2022
+14.10.2022
 
 Acte
 Art. 61
 Art. 56
 Art. 56
 Art. 42 al. 1, a)
+Art. 45 al. 3
+Art. 47 al. 3a
+Art. 47 al. 4
+Art. 47a
+Art. 64 al. 3a
 
 Type de
 modification
@@ -1036,6 +1061,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -1044,6 +1074,11 @@ vigueur
 01.01.2012
 01.01.2013
 01.03.2020
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -1051,9 +1086,14 @@ Entrée en
 vigueur
 01.01.2011
 01.03.2020
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 01.01.2012
 01.01.2013
 01.01.2011
+01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -1062,34 +1102,59 @@ Source (ROF depuis 2002)
 2011_107
 2012_016
 2020_015
+2022_109
+2022_109
+2022_109
+2022_109
+2022_109
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 42 al. 1, a)
+Art. 45 al. 3
+Art. 47 al. 3a
+Art. 47 al. 4
+Art. 47a
 Art. 56
 Art. 56
 Art. 61
+Art. 64 al. 3a
 
 Type de
 modification
 acte de base
 modifié
 modifié
+introduit
+abrogé
+introduit
 modifié
 modifié
+modifié
+introduit
 
 Adoption
 18.12.2009
 04.02.2020
+14.10.2022
+14.10.2022
+14.10.2022
+14.10.2022
 08.09.2011
 10.02.2012
 31.05.2010
+14.10.2022
 
 22
 
 2010_004
 2020_015
+2022_109
+2022_109
+2022_109
+2022_109
 2011_107
 2012_016
 2010_066
+2022_109

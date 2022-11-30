@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/220413/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
 
 812.1
 Gewässergesetz (GewG)
-vom 18.12.2009 (Fassung in Kraft getreten am 01.03.2020)
+vom 18.12.2009 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der
@@ -673,7 +673,7 @@ Staat getragen.
 Die Kosten der Ausbau-, Instandsetzungs- und Unterhaltsarbeiten gehen zu
 Lasten der betroffenen Gemeinde. Diese kann von den betroffenen Drittpersonen eine Beteiligung verlangen.
 3
-Die Kosten der Arbeiten nach Artikel 27 Abs. 3 und 4 werden von der Betreiberin oder vom Betreiber des künstlichen Sees getragen.
+Die Kosten für die Arbeiten nach Artikel 27 Abs. 3 und 4 sind von denjenigen zu tragen, denen die Ausführung obliegt.
 Art. 46
 Beteiligung von Drittpersonen
 1
@@ -711,8 +711,29 @@ Wenn die Kosten der Ausbau- und Instandsetzungsarbeiten im Verhältnis zu
 den Schutzgütern unverhältnismässig hoch sind, wird keine Subvention
 gewährt; die Revitalisierungsarbeiten und Notfallmassnahmen werden dabei
 nicht berücksichtigt.
+3a
+Für die Verwaltung der Subventionen und die Nachkontrolle gelten die Bestimmungen der Subventionsgesetzgebung.
 4
-Der Staatsrat kann über Beiträge bis 500'000 Franken je Projekt entscheiden.
+…
+Art. 47a Subventionen: Zuständigkeiten
+1
+In den Grenzen des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates fallen die Verfügungen über die Gewährung und die
+Höhe von Subventionen in die Zuständigkeit des Staatsrats.
+2
+Der Staatsrat kann der Direktion die Kompetenz zur Gewährung von Subventionen bis zu 500'000 Franken übertragen.
+3
+Bei Projekten, die Bestandteil einer Programmvereinbarung sind, umfasst
+der für die Festlegung der Zuständigkeit berücksichtigte Subventionsbetrag
+den Anteil des Staates und die Beträge, die er vom Bund erhält. Bei
+Projekten, die nicht Bestandteil einer Programmvereinbarung sind, ist allein
+die Höhe der staatlichen Subventionen massgebend.
+
+15
+
+812.1
+
+Gewässergesetz
+
 Art. 48
 
 Zusätzliche Subventionen – Wild- und Gebirgsbäche sowie Bodenverbesserungsarbeiten
@@ -727,17 +748,7 @@ Zusätzliche Subventionen – Revitalisierungs- und Unterhaltsarbeiten
 1
 Eine zusätzliche Subvention kann gewährt werden:
 a) für die im Richtplan des Einzugsgebiets vorgesehenen prioritären Revitalisierungsarbeiten; der Satz wird entsprechend der ökologischen Bedeutung der Arbeiten festgelegt;
-
-15
-
-812.1
-
-Gewässergesetz
-
-b)
-
-für Unterhaltsarbeiten an naturnahen oder revitalisierten Fliessgewässern, sofern diese Arbeiten gemäss einem von der zuständigen Dienststelle genehmigten Unterhaltsplan ausgeführt werden.
-
+b) für Unterhaltsarbeiten an naturnahen oder revitalisierten Fliessgewässern, sofern diese Arbeiten gemäss einem von der zuständigen Dienststelle genehmigten Unterhaltsplan ausgeführt werden.
 Art. 50
 Mindestkosten
 1
@@ -758,6 +769,13 @@ In Fällen höherer Gewalt kann der Staatsrat für die Finanzierung der dringlic
 2
 Der Vorschuss darf den voraussichtlichen Betrag der kantonalen Subvention
 nicht überschreiten.
+
+16
+
+812.1
+
+Gewässergesetz
+
 5.3 Bauwerke für die konzessionierte Schifffahrt
 Art. 53
 Kosten
@@ -774,13 +792,6 @@ Art. 54
 Subventionen
 1
 Der Staat kann die Bau-, Erneuerungs- und Instandsetzungsarbeiten subventionieren. Der Beitragssatz wird durch das Ausführungsreglement festgesetzt.
-
-16
-
-812.1
-
-Gewässergesetz
-
 6
 
 Vollzug
@@ -808,6 +819,13 @@ Gesetzliches Grundpfandrecht
 1
 Die in diesem Gesetz oder einem Gemeindereglement vorgesehenen Gebühren, Abgaben, Steuern, Beiträge und Kosten werden durch ein gesetzliches
 Grundpfandrecht sichergestellt (Art. 73 EGZGB).
+
+17
+
+812.1
+
+Gewässergesetz
+
 Art. 57
 Gebühren
 1
@@ -824,13 +842,6 @@ der zuständigen Dienststelle zur Verfügung gestellt. Werden diese Daten
 elektronisch verarbeitet, so können sie über ein elektronisches Abrufverfahren zur Verfügung gestellt werden.
 2
 Im Ausführungsreglement wird festgelegt, welche Daten zur Verfügung gestellt und welche Instanzen mit der Übermittlung beauftragt werden.
-
-17
-
-812.1
-
-Gewässergesetz
-
 Art. 59
 Enteignung
 1
@@ -852,6 +863,13 @@ a) der Verband Schweizer Abwasser- und Gewässerschutzfachleute
 b) der Schweizerische Ingenieur- und Architektenverein (SIA).
 3
 Es kann die Ausarbeitung von Richtlinien und Empfehlungen der zuständigen Dienststelle übertragen.
+
+18
+
+812.1
+
+Gewässergesetz
+
 7 Strafbestimmungen
 Art. 61
 1
@@ -864,15 +882,7 @@ oder Seen nötig sind, nicht ausführt (Art. 27 Abs. 4);
 d) gegen Verbote der Wasserbaupolizei verstösst (Art. 34);
 e) ohne Bewilligung Material aus öffentlichen Gewässern gewinnt (Art.
 36 Abs. 1);
-
-18
-
-812.1
-
-Gewässergesetz
-
 f)
-
 einer Verfügung, in der er oder sie unter Hinweis auf die Strafandrohung dieses Artikels zur Umsetzung dieses Gesetzes aufgefordert wird,
 zuwiderhandelt.
 2
@@ -884,8 +894,9 @@ Die Strafbestimmungen des Bundesrechts bleiben vorbehalten.
 Übergangs- und Schlussbestimmungen
 
 Art. 62
+
 Fristen
-1
+
 Die kantonale Planung (Art. 3) muss innert 4 Jahren nach dem Inkrafttreten
 dieses Gesetzes erstellt werden; innerhalb derselben Frist legt der Staatsrat
 die Perimeter der Einzugsgebiete fest und müssen sich die Gemeinden gemäss Artikel 9 Abs. 2 zusammenschliessen.
@@ -902,6 +913,14 @@ Der Plan und das Reglement der Grundwasserschutzzonen (Art. 17) müssen
 innert 3 Jahren nach dem Inkrafttreten dieses Gesetzes erstellt werden. Im
 Unterlassungsfall lässt die Direktion diese Arbeiten auf Kosten der Inhaberin
 oder des Inhabers ausführen.
+1
+
+19
+
+812.1
+
+Gewässergesetz
+
 Art. 63
 Subventionen
 1
@@ -917,20 +936,14 @@ Wasserbauunternehmen
 Die nach bisherigem Recht bestehenden Wasserbauunternehmen müssen
 aufgelöst oder in Gemeindeverbände umgewandelt werden. Ihre Rechte und
 Pflichten werden von den betroffenen Gemeinden übernommen.
-
-19
-
-812.1
-
-Gewässergesetz
-
+2
 Wasserbauunternehmen, die wichtige Wasserbauarbeiten durchführen, werden nach Abschluss dieser Arbeiten aufgelöst.
 3
 In jedem Fall werden die Wasserbauunternehmen 10 Jahre nach dem Inkrafttreten dieses Gesetzes aufgelöst.
+3a
+Der Staatsrat kann nach Anhörung der betroffenen Gemeinden die Auflösung von Wasserbauunternehmen aus wichtigen Gründen und für einen begrenzten Zeitraum aufschieben. Der Staatsrat kann seinen Entscheid rückwirkend auf den 1. Januar 2021 gelten lassen.
 4
 Die Gemeinden können diese Aufgaben im Rahmen eines Gemeindeverbands übernehmen, wenn das Wasserbauunternehmen für ein gemeindeübergreifendes Gebiet zuständig war. Die Tabelle der Beitragssätze des Wasserbauunternehmens bleibt auch für den Gemeindeverband gültig. Das Reglement regelt die Beiträge der Eigentümerschaft.
-2
-
 Art. 65
 Änderung bisherigen Rechts – Anwendung des Zivilgesetzbuchs
 1
@@ -942,6 +955,13 @@ Art. 66
 Das Raumplanungs- und Baugesetz vom 2. Dezember 2008 (RPBG) (SGF
 710.1) wird wie folgt geändert:
 ...
+
+20
+
+812.1
+
+Gewässergesetz
+
 Art. 67
 Änderung bisherigen Rechts – Öffentliche Sachen
 1
@@ -963,19 +983,9 @@ Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung
 (SGF 812.1);
 b) das Gesetz vom 26. November 1975 über den Wasserbau (SGF
 743.0.1);
-
-20
-
-812.1
-
-Gewässergesetz
-
-c)
-
-das Dekret vom 4. November 1976 über die Anwendung von Artikel 42
+c) das Dekret vom 4. November 1976 über die Anwendung von Artikel 42
 des Gesetzes vom 26. November 1975 über den Wasserbau (SGF
 743.0.14).
-
 Art. 70
 Inkrafttreten und Referendum
 1
@@ -1003,6 +1013,11 @@ Beschluss
 08.09.2011
 10.02.2012
 04.02.2020
+14.10.2022
+14.10.2022
+14.10.2022
+14.10.2022
+14.10.2022
 
 Berührtes Element
 Erlass
@@ -1010,6 +1025,11 @@ Art. 61
 Art. 56
 Art. 56
 Art. 42 Abs. 1, a)
+Art. 45 Abs. 3
+Art. 47 Abs. 3a
+Art. 47 Abs. 4
+Art. 47a
+Art. 64 Abs. 3a
 
 Änderungstyp
 Grunderlass
@@ -1017,6 +1037,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2011
@@ -1024,6 +1049,11 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.03.2020
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 
 Quelle (ASF seit 2002)
 2010_004
@@ -1031,41 +1061,71 @@ Quelle (ASF seit 2002)
 2011_107
 2012_016
 2020_015
+2022_109
+2022_109
+2022_109
+2022_109
+2022_109
 
 Inkrafttreten
 01.01.2011
 01.03.2020
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 01.01.2012
 01.01.2013
 01.01.2011
+01.12.2022
 
 Quelle (ASF seit 2002)
 2010_004
 2020_015
+2022_109
+2022_109
+2022_109
+2022_109
 2011_107
 2012_016
 2010_066
+2022_109
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 42 Abs. 1, a)
+Art. 45 Abs. 3
+Art. 47 Abs. 3a
+Art. 47 Abs. 4
+Art. 47a
 Art. 56
 Art. 56
 Art. 61
+Art. 64 Abs. 3a
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+eingefügt
+aufgehoben
+eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 Beschluss
 18.12.2009
 04.02.2020
+14.10.2022
+14.10.2022
+14.10.2022
+14.10.2022
 08.09.2011
 10.02.2012
 31.05.2010
+14.10.2022
 
 22
