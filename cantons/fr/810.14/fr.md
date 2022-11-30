@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.14/versions/7394/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.14/versions/7634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté d'exécution de dispositions fédérales sur la protection contre les accidents majeurs
 
-du 23.06.1992 (version entrée en vigueur le 01.02.2022)
+du 23.06.1992 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 - b) le Service de l'environnement (ci-après: Service),
 - c) le Groupe de coordination pour les accidents majeurs (ci-après: GROPAM),
 - d) l'Etablissement cantonal d'assurance des bâtiments (ci-après: ECAB),
-- e) le Service de la protection de la population et des affaires militaires, par l'Organe cantonal de conduite.
+- e) le Service de la sécurité civile et militaire, par l'Organe cantonal de conduite.
 
 ###### Art. 2
 
@@ -56,7 +56,7 @@ Arrête:
 - c) deux représentants de l'Etablissement cantonal d'assurance des bâtiments, soit un représentant de l'Inspection cantonale du feu et un représentant de l'Inspection cantonale des sapeurs-pompiers;
 - d) un représentant de la structure chargée de la protection des travailleurs auprès du Service public de l'emploi;
 - e) un représentant de la Conférence des commandants des centres de renfort du canton;
-- f) un représentant du Service de la protection de la population et des affaires militaires.
+- f) un représentant du Service de la sécurité civile et militaire.
 
 <sup>2</sup> Il peut, au besoin, s'adjoindre la collaboration d'autres spécialistes.
 
@@ -132,6 +132,8 @@ BL/AGS 1992 f 265 / d 265
 | 20.12.2011 | Art. 6a | modifié | 01.01.2012 | 2011_155 |
 | 03.12.2012 | Art. 4 | modifié | 01.01.2013 | 2012_115 |
 | 01.04.2022 | Art. 1 al. 1, a) | modifié | 01.02.2022 | 2022_045 |
+| 08.11.2022 | Art. 1 al. 1, e) | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 4 al. 1, f) | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -142,6 +144,7 @@ BL/AGS 1992 f 265 / d 265
 | Art. 1 | modifié | 17.02.2004 | 01.03.2004 | 2004_033 |
 | Art. 1 | modifié | 22.02.2011 | 01.04.2011 | 2011_017 |
 | Art. 1 al. 1, a) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 1 al. 1, e) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -149,6 +152,7 @@ BL/AGS 1992 f 265 / d 265
 | Art. 4 | modifié | 17.02.2004 | 01.03.2004 | 2004_033 |
 | Art. 4 | modifié | 22.02.2011 | 01.04.2011 | 2011_017 |
 | Art. 4 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 4 al. 1, f) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 4a | introduit | 17.02.2004 | 01.03.2004 | 2004_033 |
 | Art. 5 | modifié | 22.02.2011 | 01.04.2011 | 2011_017 |
 | Art. 6 | modifié | 17.02.2004 | 01.03.2004 | 2004_033 |
