@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/7322/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/8584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter
 
 (ARKGSG)
 
-vom 17.08.1993 (Fassung in Kraft getreten am 01.02.2022)
+vom 17.08.1993 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 # 1 Unterstützungsmassnahmen
 
-## 1.1 Unterstützung (Art. 11 Abs. 2 KGSG)
+## 1.1 Unterstützung (Art. 11 Abs. 2 KGSG[^1])
 
 ###### Art. 1 Gegenstand und Art
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>4</sup> Bis 20'000 Franken legt die Direktion die Höhe der Subvention fest. Über höhere Beträge entscheidet der Staatsrat.
 
-## 1.2 Finanzielle Unterstützung (Art. 13–18 KGSG)
+## 1.2 Finanzielle Unterstützung (Art. 13–18 KGSG[^2])
 
 ###### Art. 3 Gegenstand
 
@@ -116,7 +116,7 @@ beschliesst:
 
 <sup>1</sup> Die Behörde kann vom Beitragsempfänger verlangen, dass er:
 
-- a) auf eigene Kosten die Anmerkung über den gewährten Beitrag im Sinne einer öffentlich-rechtlichen Beschränkung des Grundeigentums gemäss Artikel 702 des Schweizerischen Zivilgesetzbuches im Grundbuch für zehn Jahre eintragen lässt;
+- a) auf eigene Kosten die Anmerkung über den gewährten Beitrag im Sinne einer öffentlich-rechtlichen Beschränkung des Grundeigentums gemäss Artikel 702 des Schweizerischen Zivilgesetzbuches[^3] im Grundbuch für zehn Jahre eintragen lässt;
 - b) dem Amt für Kulturgüter eine Dokumentation mit Fotografien über die Restaurationsarbeiten am Kulturgut einreicht;
 - c) nach Abschluss der Arbeiten eine Kontrolle des Kulturgutes gewährt;
 - d) dem Amt für Kulturgüter eine allfällige Veräusserung des geschützten Kulturgutes meldet, die innerhalb von zehn Jahren nach der Gewährung der finanziellen Unterstützung erfolgt.
@@ -133,11 +133,11 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Diese Beitragssätze werden auf die Hälfte reduziert, wenn der Eigentümer eine juristische Person des öffentlichen Rechts oder eine juristische Person des Kirchenrechts ist; eine Ausnahme bilden jedoch die Klöster und die Fälle nach Absatz 4.
 
-<sup>2</sup> Der gemäss Absatz 1 festgelegte Satz kann in den Fällen nach Artikel 16 Abs. 2 KGSG ausnahmsweise um bis zu 5 % erhöht oder herabgesetzt werden. Er kann jedoch 22 % nicht übersteigen ausser in den Fällen nach Absatz 4.
+<sup>2</sup> Der gemäss Absatz 1 festgelegte Satz kann in den Fällen nach Artikel 16 Abs. 2 KGSG[^4] ausnahmsweise um bis zu 5 % erhöht oder herabgesetzt werden. Er kann jedoch 22 % nicht übersteigen ausser in den Fällen nach Absatz 4.
 
 <sup>3</sup> Der Staatsrat legt von Fall zu Fall die Höhe der finanziellen Unterstützung fest, die nicht die Form einer Subvention hat.
 
-<sup>4</sup> Er legt den kantonalen Beitragssatz für Projekte fest, denen gemäss Artikel 16 Abs. 3 KGSG im Rahmen einer Programmvereinbarung eine Bundeshilfe gewährt wird.
+<sup>4</sup> Er legt den kantonalen Beitragssatz für Projekte fest, denen gemäss Artikel 16 Abs. 3 KGSG[^5] im Rahmen einer Programmvereinbarung eine Bundeshilfe gewährt wird.
 
 ###### Art. 11 Verweigerung der Subvention
 
@@ -176,7 +176,7 @@ beschliesst:
 
 # 2 Schutzmassnahmen für die beweglichen Kulturgüter
 
-## 2.1 Unterschutzstellung (Art. 21 KGSG)
+## 2.1 Unterschutzstellung (Art. 21 KGSG[^6])
 
 ###### Art. 17 Zuständigkeit
 
@@ -208,7 +208,7 @@ beschliesst:
 
 <sup>1</sup> Die beweglichen Kulturgüter werden durch Verfügung unter Schutz gestellt. Im Interesse des Schutzes kann dies auch durch Vertrag erfolgen, insbesondere wenn Lösungen ausgehandelt werden müssen.
 
-<sup>2</sup> Die Verfügung oder der Vertrag erwähnt ausdrücklich die Wirkungen der Unterschutzstellung nach den Artikeln 23 Abs. 1, 24, 25 Abs. 1, 26 Abs. 2 und 30 KGSG sowie die übrigen Wirkungen der Unterschutzstellung.
+<sup>2</sup> Die Verfügung oder der Vertrag erwähnt ausdrücklich die Wirkungen der Unterschutzstellung nach den Artikeln 23 Abs. 1, 24, 25 Abs. 1, 26 Abs. 2 und 30 KGSG[^7] sowie die übrigen Wirkungen der Unterschutzstellung.
 
 <sup>3</sup> Die Unterschutzstellung eines beweglichen Kulturgutes durch eine Massnahme der Raumplanung bleibt vorbehalten.
 
@@ -222,7 +222,7 @@ beschliesst:
 
 <sup>4</sup> Die Verfügung wird widerrufen, wenn der Schutz nicht oder nicht mehr gerechtfertigt ist. Wenn ein Vertrag vorliegt, kann dieser abgeändert werden. Wird keine Einigung erzielt, bleibt die verwaltungsrechtliche Klage vorbehalten.
 
-## 2.2 Veräusserung durch juristische Personen des öffentlichen Rechts (Art. 24 KGSG)
+## 2.2 Veräusserung durch juristische Personen des öffentlichen Rechts (Art. 24 KGSG[^8])
 
 ###### Art. 23 Bewilligungsgesuch
 
@@ -238,7 +238,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktion bewilligt die Veräusserung innert 60 Tagen ab Einreichung des Gesuchs.
 
-## 2.3 Vorkaufsrecht (Art. 25 und 26 KGSG)
+## 2.3 Vorkaufsrecht (Art. 25 und 26 KGSG[^9])
 
 ###### Art. 26 Verkaufsankündigung
 
@@ -264,7 +264,7 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen der Finanzgesetzgebung des Staates bleiben vorbehalten.
 
-## 2.4 Kontrolle der Restauration und des Handels (Art. 30 und 31 KGSG)
+## 2.4 Kontrolle der Restauration und des Handels (Art. 30 und 31 KGSG[^10])
 
 ###### Art. 29 Kontrolle der Restauration
 
@@ -283,11 +283,11 @@ beschliesst:
 
 <sup>2</sup> Er muss über den Erwerb und den Verkauf der Kulturgüter, die für das kulturelle Erbe Freiburgs von ausserordentlicher Bedeutung sind, Buch führen.
 
-# 3 Schutz bei bewaffneten Konflikten und im Krisenfall (Art. 32 und 33 KGSG)
+# 3 Schutz bei bewaffneten Konflikten und im Krisenfall (Art. 32 und 33 KGSG[^11])
 
 ###### Art. 31 Begriff
 
-<sup>1</sup> Der Begriff Krisenfall umfasst im Sinne des Gesetzes auch Katastrophensituationen.
+<sup>1</sup> Der Begriff Krisenfall umfasst im Sinne des Gesetzes[^12] auch Katastrophensituationen.
 
 ###### Art. 32 Zuständigkeit
 
@@ -297,7 +297,7 @@ beschliesst:
 
 ###### Art. 33 Befugnisse des Amts für Kulturgüter
 
-<sup>1</sup> Im Rahmen der Aufgaben, die das Gesetz dem Staat übertragt (Art. 33 KGSG), hat das Amt für Kulturgüter insbesondere folgende Befugnisse:
+<sup>1</sup> Im Rahmen der Aufgaben, die das Gesetz dem Staat übertragt (Art. 33 KGSG[^13]), hat das Amt für Kulturgüter insbesondere folgende Befugnisse:
 
 - a) Es beantragt beim «Schweizerischen Komitee für Kulturgüterschutz» die Nachführung des Schweizerischen Inventars der Kulturgüter von nationaler und regionaler Bedeutung im Kanton.
 - b) Es erstellt eine Sicherheitsdokumentation über die Kulturgüter von nationaler und regionaler Bedeutung und arbeitet für die Erstellung einer Dokumentation der Kulturgüter von lokaler Bedeutung mit den Gemeinden zusammen.
@@ -305,9 +305,9 @@ beschliesst:
 - d) Es arbeitet mit den Verantwortlichen des Kulturgüterschutzes, die von Gemeinden und Gemeindeverbindungen bezeichnet werden, bei der Ausführung ihrer Aufgabe zusammen.
 - e) Es überwacht die Ausführung der Aufgaben zum Schutz der Kulturgüter durch die Gemeinden und die Gemeindeverbindungen.
 
-<sup>2</sup> Das Amt für Kulturgüter kann für die Ausübung bestimmter Befugnisse die Mithilfe des Amts für Bevölkerungsschutz und Militär anfordern.
+<sup>2</sup> Das Amt für Kulturgüter kann für die Ausübung bestimmter Befugnisse die Mithilfe des Amts für zivile Sicherheit und Militär anfordern.
 
-# 4 Meldepflicht (Art. 34 KGSG)
+# 4 Meldepflicht (Art. 34 KGSG[^14])
 
 ###### Art. 34 Verfahren
 
@@ -317,7 +317,7 @@ beschliesst:
 
 <sup>3</sup> Das Amt für Kulturgüter oder das Amt für Archäologie identifiziert das Objekt und informiert die Direktion, die nach Bedarf die nötigen vorsorglichen Massnahmen trifft.
 
-# 5 Archäologische Ausgrabungen (Art. 37–43 KGSG)
+# 5 Archäologische Ausgrabungen (Art. 37–43 KGSG[^15])
 
 ###### Art. 35 Begriff
 
@@ -364,7 +364,7 @@ beschliesst:
 
 - a) die Ausgrabungen voraussichtlich länger dauern als zwei Wochen;
 - b) im Rahmen des Baubewilligungsverfahrens allfällige Ausgrabungen nicht vorbehalten wurden;
-- c) die Ausgrabungen in Anwendung des Artikels 38 Abs. 2 KGSG geplant und beschlossen wurden.
+- c) die Ausgrabungen in Anwendung des Artikels 38 Abs. 2 KGSG[^16] geplant und beschlossen wurden.
 
 <sup>2</sup> Der Vertrag hält die gegenseitigen Verpflichtungen des Staates und des betreffenden Eigentümers fest. Insbesondere werden darin der Ablauf und die voraussichtliche Dauer der Ausgrabungen und gegebenenfalls die Höhe der Entschädigung oder die Art ihrer Berechnung festgehalten.
 
@@ -415,11 +415,11 @@ beschliesst:
 
 # 6 Verzeichnis und Inventar
 
-## 6.1 Verzeichnis (Art. 44–47 KGSG)
+## 6.1 Verzeichnis (Art. 44–47 KGSG[^17])
 
 ###### Art. 47 Grundsatz – Inhalt
 
-<sup>1</sup> Die Kulturgüterkommission beauftragt die zuständigen Dienststellen, das Verzeichnis vorzubereiten, indem eine Dokumentation über die Kulturgüter gemäss Artikel 3 KGSG erstellt wird.
+<sup>1</sup> Die Kulturgüterkommission beauftragt die zuständigen Dienststellen, das Verzeichnis vorzubereiten, indem eine Dokumentation über die Kulturgüter gemäss Artikel 3 KGSG[^18] erstellt wird.
 
 <sup>2</sup> Das Verzeichnis enthält Angaben zum Wert des Objektes als Kulturgut, zu seinem Zustand und bei unbeweglichen Kulturgütern zu deren Standort innerhalb der Stätte.
 
@@ -482,7 +482,7 @@ C = Durchschnittliche Qualität: repräsentatives Objekt aufgrund gewisser wesen
 
 <sup>1</sup> Die Direktion erlässt Richtlinien über die Beteiligung der juristischen Personen des öffentlichen Rechts, einschliesslich der juristischen Personen des Kirchenrechts, an den Kosten der Aufnahme ins Verzeichnis von Gegenständen, deren Eigentümer sie sind.
 
-## 6.2 Inventar (Art. 48 KGSG)
+## 6.2 Inventar (Art. 48 KGSG[^19])
 
 ###### Art. 54
 
@@ -494,7 +494,7 @@ C = Durchschnittliche Qualität: repräsentatives Objekt aufgrund gewisser wesen
 
 # 7 Organisation
 
-## 7.1 Die Dienststellen der Direktion (Art. 55 Abs. 1 KGSG)
+## 7.1 Die Dienststellen der Direktion (Art. 55 Abs. 1 KGSG[^20])
 
 ###### Art. 55 Grundsatz
 
@@ -514,7 +514,7 @@ C = Durchschnittliche Qualität: repräsentatives Objekt aufgrund gewisser wesen
 - d) Es macht, im Rahmen der verfügbaren Mittel, das Wissen seiner Fachleute über Verfahren und Techniken der Erhaltung und der Restauration von Kulturgütern bekannt.
 - e) Es wacht im Einvernehmen mit der zuständigen Behörde über die Einhaltung der Pflichten, die den Eigentümern geschützter Kulturgüter obliegen.
 - f) Es erstellt zuhanden der Kommission das Verzeichnis der Kulturgüter und das Inventar der geschützten Kulturgüter, mit Ausnahme derjenigen, für die das Amt für Archäologie oder die kulturellen Institutionen des Staates zuständig sind.
-- g) Es schlägt der Direktion vorsorgliche Schutzmassnahmen vor im Sinne der Artikel 35 KGSG und 76 des Raumplanungs– und Baugesetzes vom 2. Dezember 2008 (RPBG).
+- g) Es schlägt der Direktion vorsorgliche Schutzmassnahmen vor im Sinne der Artikel 35 KGSG[^21] und 76 des Raumplanungs– und Baugesetzes vom 2. Dezember 2008 (RPBG)[^22].
 - h) Es fördert die Schaffung lokaler Kommissionen für den Kulturgüterschutz.
 - i) Es besorgt das Sekretariat der Kommission, des Büros und der Unterkommission.
 - j) Es führt alle weiteren Aufgaben aus, die ihm von der Direktion übertragen werden, und übt die übrigen Befugnisse aus, die ihm aus der Gesetzgebung über den Kulturgüterschutz erwachsen.
@@ -533,7 +533,7 @@ C = Durchschnittliche Qualität: repräsentatives Objekt aufgrund gewisser wesen
 - d) Es arbeitet mit den Eigentümern und den Gemeinden zusammen bei der Ausführung ihrer Aufgaben für den Schutz der archäologischen Kulturgüter.
 - e) Es macht, im Rahmen der verfügbaren Mittel, das Wissen seiner Fachleute über Arten und Techniken der Erhaltung und der Restauration der archäologischen Kulturgüter bekannt.
 - f) Es erstellt zuhanden der Kommission das Verzeichnis der beweglichen und der unbeweglichen archäologischen Kulturgüter und das Inventar der geschützten archäologischen Kulturgüter, namentlich das Inventar der archäologischen Stätten.
-- g) Es schlägt der Direktion vorsorgliche Schutzmassnahmen im Sinne der Artikel 35 KGSG und 76 RPBG vor.
+- g) Es schlägt der Direktion vorsorgliche Schutzmassnahmen im Sinne der Artikel 35 KGSG[^23] und 76 RPBG[^24] vor.
 - h) Akten betreffend den archäologischen Kulturgüterschutz, die der Kommission und der Unterkommission vorgelegt werden, werden von ihm geprüft und vorbereitet.
 - i) Es nimmt Stellung zu den Bewilligungsgesuchen für die Durchführung von Ausgrabungen.
 - j) Es führt alle übrigen Aufgaben aus, die ihm von der Direktion übertragen werden, und übt die übrigen Befugnisse aus, die ihm aus der Gesetzgebung über den Kulturgüterschutz erwachsen.
@@ -596,7 +596,7 @@ C = Durchschnittliche Qualität: repräsentatives Objekt aufgrund gewisser wesen
 
 <sup>4</sup> Wenn sich die Einschätzung des historischen, ästhetischen oder archäologischen Interesses als heikel erweist oder der Gegenstand eine Grundsatzfrage berührt, leitet das Büro die Akte zum Entscheid an die Kommission weiter.
 
-## 7.3 Die Unterkommission für bewegliche Kulturgüter (Art. 57 Abs. 3 KGSG)
+## 7.3 Die Unterkommission für bewegliche Kulturgüter (Art. 57 Abs. 3 KGSG[^25])
 
 ###### Art. 62 Einsetzung
 
@@ -748,6 +748,7 @@ BL/AGS 1993 f 373 / d 377
 | 26.06.2012 | Art. 10 | geändert | 01.03.2012 | 2012_054 |
 | 25.09.2012 | Art. 41 | geändert | 01.10.2012 | 2012_088 |
 | 04.03.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 08.11.2022 | Art. 33 Abs. 2 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -780,6 +781,7 @@ BL/AGS 1993 f 373 / d 377
 | Art. 33 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 33 | geändert | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 33 Abs. 2 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 34 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 34 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 35 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -818,3 +820,29 @@ BL/AGS 1993 f 373 / d 377
 | Art. 63 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 63 | geändert | 25.11.2003 | 01.01.2004 | 2003_163 |
 | Art. 64 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+
+[^1]: SGF 482.1
+[^2]: SGF 482.1
+[^3]: SR 210
+[^4]: SGF 482.1
+[^5]: SGF 482.1
+[^6]: SGF 482.1
+[^7]: SGF 482.1
+[^8]: SGF 482.1
+[^9]: SGF 482.1
+[^10]: SGF 482.1
+[^11]: SGF 482.1
+[^12]: SGF 482.1
+[^13]: SGF 482.1
+[^14]: SGF 482.1
+[^15]: SGF 482.1
+[^16]: SGF 482.1
+[^17]: SGF 482.1
+[^18]: SGF 482.1
+[^19]: SGF 482.1
+[^20]: SGF 482.1
+[^21]: SGF 482.1
+[^22]: SGF 710.1
+[^23]: SGF 482.1
+[^24]: SGF 710.1
+[^25]: SGF 482.1
