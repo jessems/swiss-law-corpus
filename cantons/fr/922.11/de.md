@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2022-07-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7511/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 08.07.2022)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -464,7 +464,7 @@ beschliesst:
 
 <sup>1</sup> Jagdwaffen dürfen nur auf den von der kantonalen Schiessanlagenexpertin oder vom kantonalen Schiessanlagenexperten anerkannten Schiessplätzen und unter Vorbehalt der Zustimmung der Verantwortlichen dieser Plätze und der Grundeigentümerinnen und ‑eigentümer erprobt werden.
 
-<sup>2</sup> Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für Bevölkerungsschutz und Militär; dieses holt die Stellungnahme der kantonalen Schiessanlagenexpertin oder des kantonalen Schiessanlagenexperten ein.
+<sup>2</sup> Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für zivile Sicherheit und Militär; dieses holt die Stellungnahme der kantonalen Schiessanlagenexpertin oder des kantonalen Schiessanlagenexperten ein.
 
 ## 4.6 Jagdhunde und Schweisshunde
 
@@ -1178,6 +1178,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | 28.06.2022 | Art. 67 Abs. 1, a), 2. | eingefügt | 08.07.2022 | 2022_078 |
 | 28.06.2022 | Abschnitt 7 | geändert | 08.07.2022 | 2022_078 |
 | 28.06.2022 | Art. 88a | eingefügt | 08.07.2022 | 2022_078 |
+| 08.11.2022 | Art. 40 Abs. 2 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1247,6 +1248,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 40 Abs. 1 | geändert | 22.02.2022 | 01.03.2022 | 2022_021 |
 | Art. 40 Abs. 2 | geändert | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 40 Abs. 2 | geändert | 22.02.2022 | 01.03.2022 | 2022_021 |
+| Art. 40 Abs. 2 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 43 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 Abs. 3 | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
