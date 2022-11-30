@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "513.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/220130/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6327"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 513.11
 Ordonnance concernant la taxe d'exemption de l'obligation
 de servir
-du 06.10.2008 (version entrée en vigueur le 01.07.2010)
+du 06.10.2008 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de
@@ -29,8 +29,9 @@ taxe d'exemption de l'obligation de servir.
 Art. 2
 Autorité compétente
 1
-Le Service de la protection de la population et des affaires militaires est l'autorité compétente pour prendre toutes les mesures et décisions en matière de
-taxe d'exemption de l'obligation de servir.
+Le Service de la sécurité civile et militaire est l'autorité compétente pour
+prendre toutes les mesures et décisions en matière de taxe d'exemption de
+l'obligation de servir.
 Art. 3
 Accès aux données du Service cantonal des contributions
 1
@@ -53,8 +54,8 @@ Le Tribunal cantonal est l'autorité cantonale de recours prévue par la législ
 Art. 5
 Emoluments
 1
-Les décisions prises par le Service de la protection de la population et des
-affaires militaires sont exemptes d'émoluments.
+Les décisions prises par le Service de la sécurité civile et militaire sont
+exemptes d'émoluments.
 Art. 6
 Entrée en vigueur
 1
@@ -72,11 +73,15 @@ Elément touché
 24.10.2008
 09.11.2010
 09.11.2010
+08.11.2022
+08.11.2022
 
 Acte
 Art. 5
 Art. 2
 Art. 5
+Art. 2 al. 1
+Art. 5 al. 1
 
 Type de
 modification
@@ -84,6 +89,8 @@ acte de base
 modifié
 modifié
 modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -91,6 +98,8 @@ vigueur
 01.01.2009
 01.07.2010
 01.07.2010
+01.12.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -98,8 +107,10 @@ Entrée en
 vigueur
 01.01.2009
 01.07.2010
+01.12.2022
 01.01.2009
 01.07.2010
+01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -107,17 +118,23 @@ Source (ROF depuis 2002)
 2008_106a
 2010_117
 2010_117
+2022_113
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2
+Art. 2 al. 1
 Art. 5
 Art. 5
+Art. 5 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -125,12 +142,16 @@ modifié
 Adoption
 06.10.2008
 09.11.2010
+08.11.2022
 24.10.2008
 09.11.2010
+08.11.2022
 
 3
 
 2008_106
 2010_117
+2022_113
 2008_106a
 2010_117
+2022_113
