@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214049/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Verordnung zur Bezeichnung der Verwaltungseinheiten der
 Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.02.2022)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -64,7 +64,7 @@ Sicherheits-, Justiz- und Sportdirektion (SJSD)
 Der Sicherheits-, Justiz- und Sportdirektion sind folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-SJSD);
 b) die Kantonspolizei (Pol);
-c) das Amt für Bevölkerungsschutz und Militär (BSMA);
+c) das Amt für zivile Sicherheit und Militär (AZSM);
 d) das Amt für Bevölkerung und Migration (BMA);
 e) das Amt für Gewerbepolizei (GePoA);
 f)
@@ -596,6 +596,8 @@ Anhang 1
 18.02.2022
 18.02.2022
 18.02.2022
+08.11.2022
+08.11.2022
 
 Art. 4 Abs. 2, c)
 Anhang 1
@@ -619,6 +621,8 @@ Art. 2 Abs. 1, a)
 Art. 4
 Art. 4 Abs. 1, a)
 Art. 7 Abs. 1, a)
+Art. 2 Abs. 1, c)
+Anhang 1
 
 Änderungstyp
 Inhalt geändert
@@ -665,6 +669,8 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+Inhalt geändert
 
 8
 
@@ -738,6 +744,8 @@ Quelle (ASF seit 2002)
 01.02.2022
 01.02.2022
 01.02.2022
+01.12.2022
+01.12.2022
 
 2021_103
 2021_103
@@ -761,6 +769,8 @@ Quelle (ASF seit 2002)
 2022_018
 2022_018
 2022_018
+2022_113
+2022_113
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
@@ -793,6 +803,7 @@ Art. 2
 Art. 2
 Art. 2 Abs. 1
 Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, c)
 Art. 2 Abs. 1, k)
 Art. 3
 Art. 3
@@ -811,7 +822,6 @@ Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 2, c)
-Art. 5
 Art. 5
 Art. 5
 Art. 5
@@ -845,6 +855,7 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -863,7 +874,6 @@ Titel geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -897,6 +907,7 @@ Beschluss
 31.01.2022
 31.01.2022
 18.02.2022
+08.11.2022
 31.01.2022
 03.12.2002
 27.03.2007
@@ -921,7 +932,6 @@ Beschluss
 11.02.2008
 19.05.2009
 15.09.2009
-28.02.2012
 
 9
 
@@ -951,6 +961,7 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.12.2022
 01.02.2022
 01.01.2003
 01.03.2007
@@ -975,7 +986,6 @@ Inkrafttreten
 01.01.2008
 01.06.2009
 01.01.2010
-01.01.2012
 
 Quelle (ASF seit 2002)
 2002_078
@@ -1003,6 +1013,7 @@ Quelle (ASF seit 2002)
 2022_009
 2022_009
 2022_018
+2022_113
 2022_009
 2002_131
 2007_044
@@ -1027,12 +1038,12 @@ Quelle (ASF seit 2002)
 2008_016
 2009_057
 2009_102
-2012_017
 
 122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 5
 Art. 5
 Art. 6
 Art. 6
@@ -1077,8 +1088,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -1123,8 +1136,10 @@ Titel und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Beschluss
+28.02.2012
 04.11.2014
 03.12.2002
 16.06.2015
@@ -1168,6 +1183,7 @@ Beschluss
 02.04.2019
 
 Inkrafttreten
+01.01.2012
 01.01.2015
 01.01.2003
 01.01.2016
@@ -1211,6 +1227,7 @@ Inkrafttreten
 01.04.2019
 
 Quelle (ASF seit 2002)
+2012_017
 2014_080
 2002_131
 2015_054
@@ -1256,14 +1273,17 @@ Quelle (ASF seit 2002)
 31.08.2021
 14.12.2021
 31.01.2022
+08.11.2022
 
 01.10.2020
 01.01.2022
 01.01.2022
+01.12.2022
 
 2021_103
 2021_186
 2022_010
+2022_113
 
 10
 

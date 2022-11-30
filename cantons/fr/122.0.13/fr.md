@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214049/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.02.2022)
+du 09.07.2002 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -65,15 +65,15 @@ Direction de la sécurité, de la justice et du sport (DSJS)
 La Direction de la sécurité, de la justice et du sport comprend les unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DSJS);
 b) la Police cantonale (Pol);
-c) le Service de la protection de la population et des affaires militaires
-(SPPAM);
+c) le Service de la sécurité civile et militaire (SSCM);
 d) le Service de la population et des migrants (SPoMi);
 e) le Service de la police du commerce (SPoCo);
 f)
 le Service de la justice (SJ);
 g) le Service de l'exécution des sanctions pénales et de la probation
 (SESPP);
-gbis) ...
+bis
+g ) ...
 h) …
 i)
 …
@@ -95,14 +95,13 @@ a) le Secrétariat général (SG-DIAF);
 b) le Service des affaires institutionnelles, des naturalisations et de l'état
 civil (SAINEC);
 c) le Service des communes (SCom);
-
+d) …
 2
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-d) …
 e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
 f)
 …
@@ -140,13 +139,13 @@ Direction de la santé et des affaires sociales (DSAS)
 La Direction de la santé et des affaires sociales comprend les unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DSAS);
 b) le Service de la santé publique (SSP);
+c) le Service du médecin cantonal (SMC);
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-c) le Service du médecin cantonal (SMC);
 d) le Service dentaire scolaire (SDS);
 e) …
 f)
@@ -605,6 +604,8 @@ Annexe 1
 18.02.2022
 18.02.2022
 18.02.2022
+08.11.2022
+08.11.2022
 
 Art. 4 al. 2, c)
 Annexe 1
@@ -628,6 +629,8 @@ Art. 2 al. 1, a)
 Art. 4
 Art. 4 al. 1, a)
 Art. 7 al. 1, a)
+Art. 2 al. 1, c)
+Annexe 1
 
 Type de
 modification
@@ -676,6 +679,8 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
+contenu modifié
 
 8
 
@@ -729,6 +734,8 @@ Source (ROF depuis 2002)
 01.02.2022
 01.02.2022
 01.02.2022
+01.12.2022
+01.12.2022
 
 2021_103
 2021_103
@@ -752,6 +759,8 @@ Source (ROF depuis 2002)
 2022_018
 2022_018
 2022_018
+2022_113
+2022_113
 
 2012_023
 2012_023
@@ -807,6 +816,7 @@ Art. 2
 Art. 2
 Art. 2 al. 1
 Art. 2 al. 1, a)
+Art. 2 al. 1, c)
 Art. 2 al. 1, k)
 Art. 3
 Art. 3
@@ -825,7 +835,6 @@ Art. 4
 Art. 4 al. 1
 Art. 4 al. 1, a)
 Art. 4 al. 2, c)
-Art. 5
 Art. 5
 Art. 5
 Art. 5
@@ -859,6 +868,7 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -877,7 +887,6 @@ titre modifié
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -910,6 +919,7 @@ Adoption
 31.01.2022
 31.01.2022
 18.02.2022
+08.11.2022
 31.01.2022
 03.12.2002
 27.03.2007
@@ -933,7 +943,6 @@ Adoption
 10.12.2007
 11.02.2008
 19.05.2009
-15.09.2009
 
 9
 
@@ -964,6 +973,7 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
+01.12.2022
 01.02.2022
 01.01.2003
 01.03.2007
@@ -987,7 +997,6 @@ vigueur
 01.01.2008
 01.01.2008
 01.06.2009
-01.01.2010
 
 Source (ROF depuis 2002)
 2002_078
@@ -1015,6 +1024,7 @@ Source (ROF depuis 2002)
 2022_009
 2022_009
 2022_018
+2022_113
 2022_009
 2002_131
 2007_044
@@ -1038,12 +1048,12 @@ Source (ROF depuis 2002)
 2007_126
 2008_016
 2009_057
-2009_102
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
+Art. 5
 Art. 5
 Art. 5
 Art. 6
@@ -1089,9 +1099,11 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -1137,11 +1149,13 @@ titre et contenu modifiés
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
+15.09.2009
 28.02.2012
 04.11.2014
 03.12.2002
@@ -1187,6 +1201,7 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.01.2010
 01.01.2012
 01.01.2015
 01.01.2003
@@ -1233,17 +1248,21 @@ vigueur
 31.08.2021
 14.12.2021
 31.01.2022
+08.11.2022
 
 01.10.2020
 01.01.2022
 01.01.2022
+01.12.2022
 
 2021_103
 2021_186
 2022_010
+2022_113
 
 10
 
+2009_102
 2012_017
 2014_080
 2002_131
