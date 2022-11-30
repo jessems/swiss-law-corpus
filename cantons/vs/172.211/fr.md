@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "fr"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/2830/show_as_json"
+version: "2022-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/3082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "lexwork"
 ---
 
 172.211
 
-Règlement<br>sur le temps de travail dans l'administration cantonale
+Règlement<br>sur le temps de travail dans l'administration cantonale \*
 
-du 29.11.2011 (état 01.09.2020)
+(RTTr)
+
+du 29.11.2011 (état 01.12.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -234,9 +236,9 @@ ordonne:[^1]
 
 <sup>1</sup> La différence entre les heures de travail dues quotidiennement et celles réellement effectuées peut s’exprimer en un crédit (solde positif) ou un débit (solde négatif).
 
-<sup>2</sup> Au 31 décembre de chaque année, le solde positif ne peut dépasser 60 heures et le solde négatif 20 heures.
+<sup>2</sup> Au 31 décembre de chaque année, le solde positif ne peut dépasser 60 heures et le solde négatif 20 heures. Les heures excédant 60 heures sont abandonnées sans indemnités ni compensations d'aucune sorte. \*
 
-<sup>3</sup> Au 31 décembre de chaque année, les heures excédant 60 heures sont abandonnées sans indemnités ni compensations d’aucune sorte, sauf si elles sont admises ultérieurement comme heures supplémentaires par le chef de service et qu’il est démontré que, pour des raisons de service, l’employé n’a pu compenser son solde auparavant.
+<sup>3</sup> … \*
 
 <sup>4</sup> Les chefs de service veillent à ce qu’un éventuel solde négatif supérieur à 20 heures au 31 décembre de chaque année soit compensé dans un délai raisonnable. Dans le cas contraire, le SRH pourra notamment procéder à une retenue sur salaire afin de compenser ce débit.
 
@@ -282,7 +284,7 @@ ordonne:[^1]
 
 <sup>5</sup> Au 31 décembre de chaque année, le solde ne peut dépasser 30 heures en positif et 10 heures en négatif pour l’employé travaillant à un taux d’activité égal ou inférieur à 50 pour cent.
 
-<sup>6</sup> Au 31 décembre de chaque année, les heures excédant les limites citées aux alinéas 4 et 5 sont abandonnées sans indemnités ni compensations d’aucune sorte, sauf si elles sont admises ultérieurement comme heures supplémentaires par le chef de service et qu’il est démontré que, pour des raisons de service, l’employé n’a pu compenser son solde auparavant.
+<sup>6</sup> Au 31 décembre de chaque année, les heures excédant les limites citées aux alinéas 4 et 5 sont abandonnées sans indemnités ni compensations d'aucune sorte. \*
 
 <sup>7</sup> Les chefs de service veillent à ce qu’un éventuel solde négatif supérieur à 20 heures, respectivement 10 heures, au 31 décembre de chaque année, soit compensé dans un délai raisonnable. Dans le cas contraire, le SRH pourra notamment procéder à une retenue sur salaire afin de compenser ce débit.
 
@@ -290,13 +292,13 @@ ordonne:[^1]
 
 ###### Art. 23 Règles particulières
 
-<sup>1</sup> Les chefs de service, les secrétaires généraux des états-majors et les délégués des départements gèrent librement leur temps de travail.
+<sup>1</sup> Les chefs de service, les secrétaires généraux des états-majors, les délégués des départements et les conseillers personnels des chefs de départements gèrent leur temps de travail en fonction de l’activité professionnelle. \*
 
 <sup>2</sup> Ils bénéficient de l’horaire de travail annuel et ne sont pas soumis au dispositif d’enregistrement du temps de travail.
 
-<sup>3</sup> Les heures de travail effectuées par les chefs de service et les secrétaires généraux des états-majors en sus de la durée du temps de référence ne donnent droit à aucune compensation financière et ne peuvent pas être comptabilisées.
+<sup>3</sup> Les heures de travail effectuées en sus de la durée du temps de référence ne donnent droit à aucune compensation financière et ne peuvent pas être comptabilisées. \*
 
-<sup>4</sup> Le chef de département peut, afin de compenser les éventuelles heures supplémentaires effectuées par les chefs de service et les secrétaires généraux des états-majors non soumis au dispositif d’enregistrement, et sur demande dûment motivée de ceux-ci, leur accorder jusqu’à cinq jours de vacances supplémentaires par année civile. La décision du chef de département est transmise au SRH pour enregistrement.
+<sup>4</sup> Le chef de département peut, afin de compenser les éventuelles heures supplémentaires effectuées par le personnel non soumis au dispositif d’enregistrement, et sur demande dûment motivée de celui-ci, lui accorder jusqu’à cinq jours de vacances supplémentaires par année civile. La décision du chef de département est transmise au SRH pour enregistrement. \*
 
 ###### Art. 24 Cessation des rapports de service
 
@@ -341,13 +343,27 @@ RCV BO/Abl. 50/2011
 | 29.11.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 50/2011 |
 | 18.12.2019 | 01.09.2020 | Art. 6 al. 2<sup>bis</sup> | introduit | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 6 al. 3 | modifié | RO/AGS 2020-011 |
+| 02.11.2022 | 01.12.2022 | Titre de l'acte législatif | modifié | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 19 al. 2 | modifié | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 19 al. 3 | abrogé | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 22 al. 6 | modifié | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 23 al. 1 | modifié | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 23 al. 3 | modifié | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 23 al. 4 | modifié | RO/AGS 2022-080 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 29.11.2011 | 01.01.2012 | première version | BO/Abl. 50/2011 |
+| Titre de l'acte législatif | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
 | Art. 6 al. 2<sup>bis</sup> | 18.12.2019 | 01.09.2020 | introduit | RO/AGS 2020-011 |
 | Art. 6 al. 3 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
+| Art. 19 al. 2 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
+| Art. 19 al. 3 | 02.11.2022 | 01.12.2022 | abrogé | RO/AGS 2022-080 |
+| Art. 22 al. 6 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
+| Art. 23 al. 1 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
+| Art. 23 al. 3 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
+| Art. 23 al. 4 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

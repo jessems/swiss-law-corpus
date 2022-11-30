@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "de"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/2830/show_as_json"
+version: "2022-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/3082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "lexwork"
 ---
 
 172.211
 
-Reglement<br>über die Arbeitszeit in der kantonalen Verwaltung
+Reglement<br>über die Arbeitszeit in der kantonalen Verwaltung \*
 
-vom 29.11.2011 (Stand 01.09.2020)
+(RAZ)
+
+vom 29.11.2011 (Stand 01.12.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -234,9 +236,9 @@ beschliesst:[^1]
 
 <sup>1</sup> Die Differenz zwischen den täglich zu leistenden und den tatsächlich geleisteten Arbeitsstunden kann ein ständiges Zeitguthaben (positiver Saldo) oder eine ständige Zeitschuld (negativer Saldo) aufweisen.
 
-<sup>2</sup> Am 31. Dezember jeden Jahres dürfen der positive Saldo 60 Stunden und der negative Saldo 20 Stunden nicht übersteigen.
+<sup>2</sup> Am 31. Dezember jeden Jahres dürfen der positive Saldo 60 Stunden und der negative Saldo 20 Stunden nicht übersteigen. Arbeitsstunden, welche 60 Stunden übersteigen, verfallen ohne Entschädigung oder Ausgleich jeglicher Art. \*
 
-<sup>3</sup> Am 31. Dezember jeden Jahres verfallen Arbeitsstunden, welche 60 Stunden übersteigen, ohne Entschädigung oder Ausgleich jeglicher Art, ausser wenn sie nachträglich vom Dienstchef als Überzeit anerkannt werden und wenn aufgezeigt wird, dass der Angestellte sie aus dienstlichen Gründen nicht vorgängig kompensieren konnte.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Dienstchefs haben dafür zu sorgen, dass ein allfälliger negativer Saldo, der am 31. Dezember 20 Stunden übersteigt, innert nützlicher Frist ausgeglichen wird. Andernfalls ist die DPM insbesondere dazu befugt, zur Kompensation dieser Schuld einen Lohnabzug vorzunehmen.
 
@@ -282,7 +284,7 @@ beschliesst:[^1]
 
 <sup>5</sup> Am 31. Dezember jeden Jahres darf für jene Angestellten, deren Beschäftigungsgrad 50 Prozent oder weniger beträgt, der positive Saldo 30 Stunden und der negative Saldo 10 Stunden nicht überschreiten.
 
-<sup>6</sup> Am 31. Dezember jeden Jahres verfallen Arbeitsstunden, welche die in den Absätzen 4 und 5 festgelegten Grenzwerte übersteigen, ohne Entschädigung oder Ausgleich jeglicher Art, ausser wenn sie nachträglich vom Dienstchef als Überzeit anerkannt werden und wenn aufgezeigt wird, dass der Angestellte sie aus dienstlichen Gründen nicht vorgängig kompensieren konnte.
+<sup>6</sup> Am 31. Dezember jeden Jahres verfallen Arbeitsstunden, welche die in den Absätzen 4 und 5 festgelegten Grenzwerte übersteigen, ohne Entschädigung oder Ausgleich jeglicher Art. \*
 
 <sup>7</sup> Die Dienstchefs haben dafür zu sorgen, dass ein allfälliger negativer Saldo, der am 31. Dezember 20 Stunden beziehungsweise 10 Stunden übersteigt, innert nützlicher Frist ausgeglichen wird. Andernfalls ist die DPM insbesondere dazu befugt, zur Kompensation dieser Schuld einen Lohnabzug vorzunehmen.
 
@@ -290,13 +292,13 @@ beschliesst:[^1]
 
 ###### Art. 23 Besondere Bestimmungen
 
-<sup>1</sup> Die Dienstchefs, die Generalsekretäre des Führungsstabes und die Departementsdelegierten verwalten ihre Arbeitszeit selbständig.
+<sup>1</sup> Die Dienstchefs, die Generalsekretäre des Führungsstabes, die Departementsdelegierten und die persönlichen Mitarbeiter der Departementsvorsteher verwalten ihre Arbeitszeit entsprechend der beruflichen Tätigkeit. \*
 
 <sup>2</sup> Sie kommen in den Genuss der Jahresarbeitszeit und unterstehen keiner Zeitererfassungspflicht.
 
-<sup>3</sup> Die Arbeitsstunden der Dienstchefs und der Generalsekretäre des Führungsstabes, welche die Referenzarbeitszeit übersteigen, geben keinen Anspruch auf jegliche finanzielle Entschädigung.
+<sup>3</sup> Die Arbeitsstunden, welche die Referenzarbeitszeit übersteigen, geben keinen Anspruch auf jegliche finanzielle Entschädigung und können nicht verbucht werden. \*
 
-<sup>4</sup> Zur Kompensation von allfälliger Überzeit von Dienstchefs und Generalsekretären im Führungsstab, die dem Kontrollsystem nicht unterstellt sind, kann ihnen der Departementsvorsteher auf ihr hinreichend begründetes Gesuch hin bis zu fünf zusätzliche Ferientage pro Kalenderjahr gewähren. Der Entscheid des Departementsvorstehers wird zur Erfassung an die DPM übermittelt.
+<sup>4</sup> Der Departementsvorsteher kann zum Ausgleich allfälliger Überstunden des nicht registrierungspflichtigen Personals und auf dessen begründeten Antrag hin bis zu fünf zusätzliche Ferientage pro Kalenderjahr gewähren. Der Entscheid des Departementsvorstehers wird zur Registrierung an die DPM weitergeleitet. \*
 
 ###### Art. 24 Beendigung des Dienstverhältnisses
 
@@ -341,13 +343,27 @@ CSW BO/Abl. 50/2011
 | 29.11.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 50/2011 |
 | 18.12.2019 | 01.09.2020 | Art. 6 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 6 Abs. 3 | geändert | RO/AGS 2020-011 |
+| 02.11.2022 | 01.12.2022 | Erlasstitel | geändert | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 19 Abs. 2 | geändert | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 19 Abs. 3 | aufgehoben | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 22 Abs. 6 | geändert | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 23 Abs. 1 | geändert | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 23 Abs. 3 | geändert | RO/AGS 2022-080 |
+| 02.11.2022 | 01.12.2022 | Art. 23 Abs. 4 | geändert | RO/AGS 2022-080 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | BO/Abl. 50/2011 |
+| Erlasstitel | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
 | Art. 6 Abs. 2<sup>bis</sup> | 18.12.2019 | 01.09.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 6 Abs. 3 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
+| Art. 19 Abs. 2 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
+| Art. 19 Abs. 3 | 02.11.2022 | 01.12.2022 | aufgehoben | RO/AGS 2022-080 |
+| Art. 22 Abs. 6 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
+| Art. 23 Abs. 1 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
+| Art. 23 Abs. 3 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
+| Art. 23 Abs. 4 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
 
 [^1]: Die im vorliegenden Reglement zur Bezeichnung von Personen, Status oder Funktion verwendeten Begriffe zielen gleichermassen auf Männer und Frauen ab.
