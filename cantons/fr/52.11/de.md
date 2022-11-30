@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.11/versions/7329/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.11/versions/7630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Zivilschutz
 
 (ZSR)
 
-vom 23.06.2004 (Fassung in Kraft getreten am 01.02.2022)
+vom 23.06.2004 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### Art. 2 Sicherheits-, Justiz- und Sportdirektion (Art. 4 ZSG)
 
-<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist die zuständige kantonale Behörde im Bereich des Zivilschutzes. Für die Erfüllung ihrer Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den Bestimmungen dieses Reglements verfügt sie über das Amt für Bevölkerungsschutz und Militär (das Amt).
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist die zuständige kantonale Behörde im Bereich des Zivilschutzes. Für die Erfüllung ihrer Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den Bestimmungen dieses Reglements verfügt sie über das Amt für zivile Sicherheit und Militär (das Amt).
 
 <sup>2</sup> Sie ernennt die Kommandanten der Einsatzkompanien, die stellvertretenden Kommandanten sowie die Stabsoffiziere dieser Kompanien. Die betroffenen Oberamtmänner nehmen dazu Stellung.
 
@@ -536,6 +536,7 @@ beschliesst:
 | 11.12.2012 | Anhang 2 | aufgehoben | 01.01.2013 | 2012_123 |
 | 11.03.2022 | Art. 2 | Titel geändert | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
+| 08.11.2022 | Art. 2 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -548,6 +549,7 @@ beschliesst:
 | Art. 2 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 2 | Titel geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 2 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 2 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 4 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 5 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 6 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
