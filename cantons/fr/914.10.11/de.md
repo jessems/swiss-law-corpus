@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211675/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/232401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
 
 914.10.11
 Tierseuchenverordnung (TiersV)
-vom 08.04.2014 (Fassung in Kraft getreten am 01.01.2022)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das eidgenössische Tierseuchengesetz vom 1. Juli 1966 (TSG)
@@ -215,15 +215,41 @@ Reglements vom 8. April 2014 über die Lebensmittelsicherheit.
 Das Amt kann gemäss Artikel 312 der Tierseuchenverordnung des Bundes
 vom 27. Juni 1995 (TSV) weitere anerkannte Laboratorien beauftragen.
 Art. 12
-Amt für Bevölkerungsschutz und Militär
+Amt für zivile Sicherheit und Militär
 1
-Das Amt für Bevölkerungsschutz und Militär nimmt folgende Aufgaben
-wahr:
+Das Amt für zivile Sicherheit und Militär nimmt folgende Aufgaben wahr:
 a) Es wirkt bei den vorbeugenden Massnahmen, den Vorbereitungs- und
 den Bekämpfungsmassnahmen des Amts mit.
 b) Es plant die Massnahmen für Notlagen in Zusammenarbeit mit dem
 Amt.
 c) Es ordnet die in Notlagen erforderlichen Massnahmen über das kantonale Führungsorgan (KFO) an.
+2a Tierseuchenfonds
+Art. 12a Zweck
+1
+Der Tierseuchenfonds hat den Zweck, das von der Kantonstierärztin oder
+vom Kantonstierarzt vertretene Amt finanziell zu unterstützen, wenn Massnahmen zur Bekämpfung von Tierseuchen ergriffen werden müssen.
+2
+Gemäss der eidgenössischen Tierseuchengesetzgebung versteht man unter
+Massnahmen zur Bekämpfung von Tierseuchen sämtliche Massnahmen, die
+getroffen werden, um das Auftreten und die Ausbreitung einer Tierseuche zu
+verhindern.
+
+5
+
+914.10.11
+
+Tierseuchen – V
+
+Art. 12b Modalitäten für die Verwendung des Fonds
+1
+Der Anteil am Fondsvermögen wird ausschliesslich für die Finanzierung
+von Massnahmen zur Tierseuchenbekämpfung und somit für die logistischen,
+analytischen und personellen Mittel verwendet, die dafür eingesetzt werden
+müssen. Die dafür erforderlichen Beträge werden dem Fonds entnommen.
+2
+Die Finanzkompetenzen für die Entnahme der erforderlichen Beträge werden wie folgt geregelt:
+a) Beträge bis 50'000 Franken müssen von der Direktion validiert werden;
+b) Beträge von über 50'000 Franken müssen vom Staatsrat validiert werden.
 3 Zusammenarbeit und Koordination
 Art. 13
 Sorgfalts- und Meldepflicht
@@ -234,22 +260,14 @@ insbesondere in Artikel 11, geregelt.
 Alle Personen, die mit den Kontrollen von Landwirtschaftsbetrieben gemäss
 der Bundesverordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben beauftragt sind, müssen dem Amt die offensichtlichen und
 gravierenden Verstösse melden, die sie im Bereich der Tierseuchen feststellen.
-
-5
-
-914.10.11
-
-Tierseuchen – V
-
 Art. 14
 Zusammenarbeit
 1
 Die Organe der Tierseuchenpolizei können bei der Ausübung ihres Auftrags
 Unterstützung von den kantonalen Verwaltungseinheiten, insbesondere der
-Kantonspolizei, des Amts für Bevölkerungsschutz und Militär, des Amts für
-Gesundheit, des Kantonsarztamts, des Amts für Umwelt, des Amts für Wald
-und Natur und der Sanima erhalten, um eine Tierseuche zu bekämpfen oder
-eine Ausbreitung der Seuche zu verhindern. Sie können zudem die örtlichen
+Kantonspolizei, des Amts für zivile Sicherheit und Militär, des Amts für Gesundheit, des Kantonsarztamts, des Amts für Umwelt, des Amts für Wald und
+Natur und der Sanima erhalten, um eine Tierseuche zu bekämpfen oder eine
+Ausbreitung der Seuche zu verhindern. Sie können zudem die örtlichen
 Landwirtschaftsverantwortlichen beiziehen und die Unterstützung der
 Oberämter und der Gemeinden anfordern.
 2
@@ -261,10 +279,17 @@ vorgängig das Amt.
 Tierhalterinnen und Tierhalter sowie Personen, deren Mitarbeit angefordert
 wird, sind zur Unterstützung verpflichtet. Sie müssen namentlich den Zutritt
 zu den Tieren, einschliesslich der Waben, gewährleisten.
-5
+6
+
+914.10.11
+
+Tierseuchen – V
+
 Tiere, von denen Proben entnommen werden oder die behandelt, geimpft
 oder sonst wie untersucht werden müssen, müssen von der Halterin oder vom
 Halter immobilisiert und unter Kontrolle gehalten werden, sodass die Sicherheit der seuchenpolizeilichen Organe garantiert ist.
+5
+
 Art. 15
 Koordination
 1
@@ -284,18 +309,10 @@ verfügen, die im Bundesrecht für die Übernahme der Funktionen nach den
 Artikeln 7–9 verlangt wird, müssen diese von Beginn des Arbeitsverhältnisses an gemäss der Planung des Amts absolvieren.
 2
 Der Staat übernimmt die Kosten der Ausbildung.
-
-6
-
-914.10.11
-
-Tierseuchen – V
-
+3
 Zu diesem Zweck schliesst die Direktion in Anwendung der Verordnung
 über die Weiterbildung des Staatspersonals bei der Anstellung der Mitarbeiterin oder des Mitarbeiters eine Vereinbarung ab, in der die Ausführungsmodalitäten der erforderlichen Ausbildung und der allfälligen Rückzahlung der
 Ausbildungskosten festgelegt werden.
-3
-
 Art. 17
 Weiterbildung
 1
@@ -306,6 +323,13 @@ vom Amt organisiert oder anerkannt werden.
 3
 Die Modalitäten dieser Weiterbildung werden in der Verordnung über die
 Weiterbildung des Staatspersonals geregelt.
+
+7
+
+914.10.11
+
+Tierseuchen – V
+
 5 Tiergesundheit
 Art. 18
 Tiergesundheitsdienste
@@ -328,13 +352,6 @@ Die Finanzierung dieser zusätzlichen Massnahmen ist gemäss Artikel 8
 Abs. 2 des Gesetzes vom 13. Februar 2003 über die Nutztierversicherung gedeckt.
 3
 Das Amt führt die kantonalen und nationalen Seuchenüberwachungskampagnen durch.
-
-7
-
-914.10.11
-
-Tierseuchen – V
-
 6
 
 Verkehr mit Tieren, tierischen Stoffen und anderen Gegenständen
@@ -352,6 +369,13 @@ Kennzeichnung der Tiere kontrolliert.
 Verweigern die Tierhalterinnen oder Tierhalter die Meldung, so kann das
 Amt die Registrierung von Amtes wegen auf ihre Kosten vornehmen; die in
 der Gesetzgebung vorgesehenen Strafen bleiben vorbehalten.
+
+8
+
+914.10.11
+
+Tierseuchen – V
+
 Art. 21
 Kennzeichnung
 1
@@ -375,17 +399,9 @@ Tierverkehr-Datenbank
 1
 Alle in der Bundesgesetzgebung vorgesehenen Meldungen an die Tierverkehr-Datenbank müssen von der Tierhalterin oder vom Tierhalter direkt beim
 Betreiber dieser Datenbank vorgenommen werden.
-
-8
-
-914.10.11
-
-Tierseuchen – V
-
+2
 Werden Fehler festgestellt, die der Betreiber der Datenbank nicht beheben
 kann, so ergreift das Amt die notwendigen Massnahmen zur Wiederherstellung des ordnungsgemässen Zustands.
-2
-
 Art. 25
 
 Viehmärkte, Viehausstellungen, Schauen und ähnliche Veranstaltungen
@@ -402,8 +418,15 @@ Beginn der Veranstaltung beim Amt eingereicht werden.
 Das Amt kann veterinärhygienische Massnahmen anordnen und die Organe
 der Tierseuchenpolizei bezeichnen, die für die Überwachung und Kontrolle
 der Veranstaltung zuständig sind.
+9
+
+914.10.11
+
+Tierseuchen – V
 5
+
 Die Bestimmungen der Tierschutzgesetzgebung bleiben vorbehalten.
+
 Art. 26
 Sömmerung
 1
@@ -425,15 +448,7 @@ Das Amt nimmt die folgenden Aufgaben in Zusammenhang mit Hauptoder Nebenpatenten
 a) Es erteilt die erwähnten Patente, wenn die Bedingungen der einschlägigen Gesetzgebung erfüllt sind.
 b) Es kontrolliert regelmässig, ob die Patentinhaberinnen und Patentinhaber die gesetzlichen Anforderungen einhalten, und kann gegebenenfalls
 Patente entziehen.
-9
-
-914.10.11
-
-Tierseuchen – V
-
-c)
-
-Es stellt sicher, dass die Patentinhaberinnen und Patentinhaber die erforderlichen Ausbildungen in diesem Bereich besuchen.
+c) Es stellt sicher, dass die Patentinhaberinnen und Patentinhaber die erforderlichen Ausbildungen in diesem Bereich besuchen.
 d) Es legt die jährliche Gebühr für das Patent für den Handel mit Grossvieh und Pferden auf 200 Franken und für den Handel mit Kleinvieh
 auf 100 Franken fest.
 2
@@ -444,6 +459,13 @@ b) Sie führt die entsprechenden Verwaltungsaufgaben aus.
 3
 Der kantonale Anteil des Erlöses aus der Schlachtabgabe nach Art. 56a TSG
 wird der Sanima zugewiesen.
+
+10
+
+914.10.11
+
+Tierseuchen – V
+
 Art. 29
 Besamung
 1
@@ -471,12 +493,7 @@ Art. 31
 Bildung
 1
 Die Direktion bildet auf Antrag des Amts eine Einsatzgruppe aus mindestens 16 Personen.
-10
-
-914.10.11
-
-Tierseuchen – V
-
+2
 Der Einsatzgruppe gehören mindestens an:
 a) die Gruppenleiterin oder der Gruppenleiter und deren oder dessen Stellvertreterin oder Stellvertreter;
 b) die Materialchefin oder der Materialchef und deren oder dessen Stellvertreterin oder Stellvertreter;
@@ -487,11 +504,17 @@ f)
 zwei auf die Desinfektion von Räumen und Fahrzeugen spezialisierte
 Personen;
 g) zwei Hilfspersonen.
-3
+
+11
+
+914.10.11
+
+Tierseuchen – V
+
 Die Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher können bei Einsätzen der Einsatzgruppe beigezogen werden. Gegebenenfalls unterstehen sie der Verpflichtung nach Artikel 34.
 4
 Die Kantonstierärztin oder der Kantonstierarzt legt den Rahmen des Auftrags und der Aufgaben der Einsatzgruppe fest und überwacht deren Ausführung.
-2
+3
 
 Art. 32
 Ausbildung
@@ -512,13 +535,6 @@ Art. 34
 Mobilisierung und Einsatz
 1
 Im Falle einer Tierseuche müssen die Mitglieder der Einsatzgruppe auf Anforderung der Kantonstierärztin oder des Kantonstierarztes sofort mobilisierbar sein und ihr oder ihm zur Verfügung stehen.
-
-11
-
-914.10.11
-
-Tierseuchen – V
-
 Art. 35
 Vergütung
 1
@@ -530,6 +546,13 @@ die Nutztierversicherung gedeckt werden können.
 3
 Die Entlöhnung und die Entschädigung der Einsatzgruppe werden von der
 Direktion, auf Stellungnahme des Amts für Personal und Organisation, in einer besonderen Verordnung geregelt.
+
+12
+
+914.10.11
+
+Tierseuchen – V
+
 Art. 36
 Zusammenarbeit mit der Einsatzgruppe – Grundsatz
 1
@@ -557,13 +580,6 @@ Kosten
 Art. 38
 1
 Der Tarif der Kosten des Amts wird in einer besonderen Verordnung geregelt.
-
-12
-
-914.10.11
-
-Tierseuchen – V
-
 9 Schlussbestimmungen
 Art. 39
 Aufhebung bisherigen Rechts
@@ -575,15 +591,26 @@ b) der Beschluss vom 1. Dezember 1998 über die Kreistierärzte (SGF
 c) die Verordnung vom 27. Dezember 1993 über das Sammeln und Verwerten von Abfällen als Tierfutter (SGF 914.10.511);
 d) der Beschluss vom 9. Februar 1954 betreffend Abgrenzung der Viehinspektoratskreise von Plaffeien, Plasselb, Jaun, Charmey, Cerniat und La
 Roche (SGF 914.11.13);
-e) die Verordnung vom 17. Oktober 2007 über die Einbindung des
-Kantons Freiburg in die Überwachungszone für die Blauzungenkrankheit und die vorbeugenden Massnahmen (SGF 914.11.141);
+
+13
+
+914.10.11
+
+Tierseuchen – V
+
+e)
 f)
+g)
+
+die Verordnung vom 17. Oktober 2007 über die Einbindung des
+Kantons Freiburg in die Überwachungszone für die Blauzungenkrankheit und die vorbeugenden Massnahmen (SGF 914.11.141);
 die Verordnung vom 4. Februar 2003 über die Entschädigungen im
 Rahmen der Bekämpfung der Lungenkrankheiten der Schweine (SGF
 914.20.36);
-g) der Ausführungsbeschluss vom 24. Oktober 1938 zum Gesetz vom
+der Ausführungsbeschluss vom 24. Oktober 1938 zum Gesetz vom
 2. Dezember 1899 über den Viehhandel, teilweise abgeändert durch die
 Gesetze vom 11. März 1921 und 17. November 1923 (SGF 914.3.21).
+
 Art. 40
 Änderungen – Subventionen
 1
@@ -602,13 +629,6 @@ Art. 42
 Das Reglement vom 11. März 2008 über die Hundehaltung (SGF 725.31)
 wird wie folgt geändert:
 ...
-
-13
-
-914.10.11
-
-Tierseuchen – V
-
 Art. 43
 Änderungen – Tierärztliche Apotheken
 1
@@ -621,6 +641,13 @@ Art. 44
 Das Reglement vom 18. Dezember 2012 über das Trinkwasser (SGF
 821.32.11) wird wie folgt geändert:
 ...
+
+14
+
+914.10.11
+
+Tierseuchen – V
+
 Art. 45
 
 Änderungen – Entschädigung der nichtamtlichen Tierärztinnen
@@ -647,7 +674,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2014 in Kraft.
 
-14
+15
 
 914.10.11
 
@@ -660,6 +687,12 @@ Beschluss
 19.08.2014
 02.04.2019
 14.12.2021
+08.03.2022
+08.03.2022
+08.03.2022
+08.11.2022
+08.11.2022
+08.11.2022
 
 Berührtes Element
 Erlass
@@ -668,6 +701,12 @@ Abschnitt 8
 Art. 38
 Art. 14 Abs. 1
 Art. 20 Abs. 1
+Abschnitt 2a
+Art. 12a
+Art. 12b
+Art. 12
+Art. 12 Abs. 1
+Art. 14 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -676,6 +715,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
 
 Inkrafttreten
 01.05.2014
@@ -684,6 +729,12 @@ Inkrafttreten
 01.09.2014
 01.04.2019
 01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.12.2022
+01.12.2022
+01.12.2022
 
 Quelle (ASF seit 2002)
 2014_039
@@ -692,10 +743,22 @@ Quelle (ASF seit 2002)
 2014_064
 2019_023
 2021_186
+2022_029
+2022_029
+2022_029
+2022_113
+2022_113
+2022_113
 
 Inkrafttreten
 01.05.2014
+01.12.2022
+01.12.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2019
+01.12.2022
 01.01.2022
 01.09.2014
 01.09.2014
@@ -703,7 +766,13 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2014_039
+2022_113
+2022_113
+2022_029
+2022_029
+2022_029
 2019_023
+2022_113
 2021_186
 2014_064
 2014_064
@@ -712,6 +781,12 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 12
+Art. 12 Abs. 1
+Abschnitt 2a
+Art. 12a
+Art. 12b
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 20 Abs. 1
 Art. 35
@@ -720,6 +795,12 @@ Art. 38
 
 Änderungstyp
 Grunderlass
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -728,10 +809,16 @@ geändert
 
 Beschluss
 08.04.2014
+08.11.2022
+08.11.2022
+08.03.2022
+08.03.2022
+08.03.2022
 02.04.2019
+08.11.2022
 14.12.2021
 19.08.2014
 19.08.2014
 19.08.2014
 
-15
+16

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211675/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/232401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
 
 914.10.11
 Ordonnance sur les épizooties (OEpiz)
-du 08.04.2014 (version entrée en vigueur le 01.01.2022)
+du 08.04.2014 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 1 er juillet 1966 sur les épizooties (LFE) et ses ordonnances d'application;
@@ -207,16 +207,44 @@ Le laboratoire reconnu pour les analyses d'épizooties au sens de l'ordonnance f
 Le Service peut mandater d'autres laboratoires reconnus selon l'article 312
 de l'ordonnance fédérale du 27 juin 1995 sur les épizooties (OFE).
 Art. 12
-Service de la protection de la population et des affaires militaires
+Service de la sécurité civile et militaire
 1
-Le Service de la protection de la population et des affaires militaires accomplit les tâches suivantes:
+Le Service de la sécurité civile et militaire accomplit les tâches suivantes:
 a) il collabore aux mesures du Service en matière de prévention, de préparation et de lutte;
 b) il planifie, en collaboration avec le Service, les mesures à mettre en
 œuvre en temps de crise;
 c) il ordonne les mesures nécessaires en temps de crise, par le biais de
 l'Organe cantonal de conduite (OCC).
+2a
+
+Fonds des épizooties
+
+Art. 12a But
+1
+Le fonds des épizooties a pour but de soutenir financièrement le Service représenté par le ou la vétérinaire cantonal-e lorsqu'il s'agit de prendre des mesures de lutte contre les épizooties.
+2
+Conformément à la législation fédérale sur les épizooties, on entend par mesures de lutte contre les épizooties, toutes les mesures qui sont prises pour
+empêcher l'apparition et la propagation d'une épizootie.
+Art. 12b Modalités d'utilisation du fonds
+1
+La part du capital du fonds est exclusivement réservée au financement des
+mesures de lutte contre les épizooties et par conséquent des moyens logistiques, analytiques et en personnel qui doivent être engagés. Les montants nécessaires à cet effet y sont prélevés.
+2
+Les compétences financières pour prélever les montants nécessaires sont réglées ainsi:
+a) par validation de la Direction pour un montant jusqu'à 50'000 francs;
+
+5
+
+914.10.11
+
+Epizooties – O
+
+b)
+
 3
 
+par validation du Conseil d'Etat pour un montant supérieur à 50'000
+francs.
 Collaboration et coordination
 
 Art. 13
@@ -232,15 +260,9 @@ Collaboration
 1
 Les agents ou agentes de la police des épizooties, dans l'exécution de leurs
 missions, peuvent obtenir l'appui des unités administratives cantonales, en
-particulier celui de la Police cantonale, du Service de la protection de la population et des affaires militaires, du Service de la santé publique, du Service
-du médecin cantonal, du Service de l'environnement, du Service des forêts et
-de la nature et de Sanima, pour éliminer une épizootie ou empêcher sa propagation. Ils peuvent également faire appel aux préposé-e-s locaux à l'agriculture et demander le soutien des préfectures et des communes.
-5
-
-914.10.11
-
-Epizooties – O
-
+particulier celui de la Police cantonale, du Service de la sécurité civile et militaire, du Service de la santé publique, du Service du médecin cantonal, du
+Service de l'environnement, du Service des forêts et de la nature et de Sanima, pour éliminer une épizootie ou empêcher sa propagation. Ils peuvent également faire appel aux préposé-e-s locaux à l'agriculture et demander le soutien des préfectures et des communes.
+2
 En présence d'une situation extraordinaire au sens de la législation sur la
 protection de la population, ils peuvent également obtenir l'appui des Organes
 communaux de conduite (ORCOC) dans le cadre de l'exécution de leurs missions sur le plan communal.
@@ -251,7 +273,12 @@ Les détenteurs ou détentrices et les personnes dont la collaboration est requi
 animaux, y compris aux rayons des ruchers.
 5
 Les animaux sur lesquels des prélèvements, des traitements, des vaccinations ou autres manipulations sont nécessaires doivent être immobilisés et tenus sous le contrôle de leur détenteur ou détentrice, de manière que la sécurité des agents ou agentes de la police des épizooties soit assurée.
-2
+
+6
+
+914.10.11
+
+Epizooties – O
 
 Art. 15
 Coordination
@@ -279,30 +306,30 @@ Formation continue
 Le Service veille à la mise à jour régulière des connaissances des organes de
 la police des épizooties et des personnes qui sont concernées par la lutte
 contre les épizooties.
-
-6
-
-914.10.11
-
-Epizooties – O
-
+2
 Ces personnes sont tenues de participer aux cours de perfectionnement qui
 sont organisés ou reconnus par le Service.
 3
 Les modalités de cette formation sont réglées par l'ordonnance relative à la
 formation continue du personnel de l'Etat.
-2
-
 5 Santé animale
 Art. 18
 Services de santé pour animaux
 1
 La Direction, dans le cadre des dispositions légales fédérales, peut encourager la création de services de santé pour animaux et la collaboration avec lesdits services.
-2
+
+7
+
+914.10.11
+
+Epizooties – O
+
 Une aide financière cantonale peut être octroyée par la Direction aux services de santé qui bénéficient d'une aide financière de la Confédération et qui
 sont régis par le droit fédéral. Le montant de la participation cantonale ne
 peut alors pas excéder le montant de la participation correspondante de la
 Confédération.
+2
+
 Art. 19
 Autres mesures de lutte
 1
@@ -325,27 +352,26 @@ Enregistrement
 Grangeneuve est responsable de l'enregistrement et de la mise à jour de
 toutes les unités de détention d'animaux à onglons, d'équidés, de volailles,
 d'abeilles et des piscicultures du canton ainsi que de la transmission des données à l'Office fédéral de l'agriculture, conformément à l'article 7 OFE.
+2
 Le Service participe à l'exécution de cette tâche, principalement en contrôlant la bonne tenue des registres, des documents d'accompagnement ainsi que
 de l'identification des animaux.
-2
-
-7
-
-914.10.11
-
-Epizooties – O
-
+3
 En cas de refus d'annonce, le Service peut procéder à un enregistrement
 d'office aux frais du détenteur ou de la détentrice, sans préjudice des pénalités
 prévues par la loi.
-3
-
 Art. 21
 Identification
 1
 Le détenteur ou la détentrice d'animaux d'espèces sujettes à identification
 selon la législation fédérale ne peut retirer les marques d'identification
 qu'après avoir reçu l'autorisation du Service.
+
+8
+
+914.10.11
+
+Epizooties – O
+
 Art. 22
 
 Commandes de documents et de marques d'identification – En
@@ -378,13 +404,7 @@ Les marchés de bétail, les expositions de bétail, les ventes aux enchères de
 bétail, les concours ainsi que les autres manifestations semblables, de portée
 suprarégionale, régionale et locale ou qui durent plus d'un jour, sont soumis à
 autorisation du Service.
-
-8
-
-914.10.11
-
-Epizooties – O
-
+2
 Lorsque la situation épizootique le permet, le ou la vétérinaire cantonal-e
 peut ne soumettre les manifestations locales ou régionales qu'à une obligation
 d'annonce.
@@ -394,9 +414,15 @@ Les demandes d'autorisation ou les annonces doivent être adressées au Service 
 Le Service peut ordonner des mesures sanitaires et désigner les agents ou
 agentes de la police des épizooties chargés de la surveillance et du contrôle
 de la manifestation.
-5
+
+9
+
+914.10.11
+
+Epizooties – O
+
 Les dispositions de la législation sur la protection des animaux sont réservées.
-2
+5
 
 Art. 26
 Estivage
@@ -424,25 +450,24 @@ Sanima exerce les tâches suivantes en lien avec les patentes, principales ou
 accessoires, de commerce du bétail:
 a) il facture et encaisse la taxe liée à leur octroi par le Service;
 b) il exerce la gestion administrative y relative.
-
-9
-
-914.10.11
-
-Epizooties – O
-
+3
 La part cantonale du produit de la taxe d'abattage au sens de l'article 56a
 LFE est affectée à Sanima.
-3
-
 Art. 29
 Insémination
 1
 Quiconque veut procéder à l'insémination en tant que technicien inséminateur ou technicienne inséminatrice ou en tant que détenteur ou détentrice
 d'animaux exerçant dans sa propre exploitation ou celle de son employeur ou
 employeuse doit au préalable suivre la formation exigible et déposer une demande auprès du Service.
-2
+10
+
+914.10.11
+
+Epizooties – O
+
 Le Service est compétent pour délivrer les autorisations de pratique d'insémination artificielle.
+2
+
 Art. 30
 Avortement
 1
@@ -474,18 +499,18 @@ e) trois personnes habituées à la conduite du bétail;
 f)
 deux personnes spécialisées dans la désinfection des locaux et véhicules;
 g) deux aides.
-10
-
-914.10.11
-
-Epizooties – O
-
+3
 En cas d'engagement, les gardes-faune peuvent être appelés à collaborer
 avec l'équipe d'intervention. Le cas échéant, ils sont soumis à l'obligation prévue à l'article 34.
 4
 Le ou la vétérinaire cantonal-e fixe le cadre de la mission et des tâches de
 l'équipe d'intervention et en surveille l'exécution.
-3
+
+11
+
+914.10.11
+
+Epizooties – O
 
 Art. 32
 Formation
@@ -524,13 +549,6 @@ Collaboration avec l'équipe d'intervention – Principe
 1
 En cas d'engagement de l'équipe d'intervention, le ou la vétérinaire cantonal-e peut faire appel aux autres unités administratives de l'Etat, aux préfectures, aux communes et aux vétérinaires non officiels pour intervenir sur le
 site du foyer de l'épizootie ou à la limite de la zone de protection.
-
-11
-
-914.10.11
-
-Epizooties – O
-
 Art. 37
 
 Collaboration avec l'équipe d'intervention – Conduite en situation extraordinaire
@@ -538,10 +556,17 @@ Collaboration avec l'équipe d'intervention – Conduite en situation extraordin
 En présence d'un événement épizootique qui ne peut plus être contenu par le
 Service avec ses propres moyens et les renforts des autres unités administratives de l'Etat, le ou la vétérinaire cantonal-e informe le ou la chef-fe de
 l'OCC.
-2
+12
+
+914.10.11
+
+Epizooties – O
+
 Le ou la chef-fe de l'OCC reprend la conduite de l'événement; le ou la vétérinaire cantonal-e assure la conduite technique.
 3
 Les dispositions en matière de protection de la population sont réservées.
+2
+
 8
 
 Frais
@@ -564,19 +589,16 @@ c) l'ordonnance du 27 décembre 1993 concernant la collecte et la valorisation d
 d) l'arrêté du 9 février 1954 délimitant les cercles d'inspectorat du bétail de
 Planfayon, Plasselb, Bellegarde, Charmey, Cerniat et La Roche (RSF
 914.11.13);
-e) l'ordonnance du 17 octobre 2007 plaçant le canton de Fribourg en zone
-de surveillance en relation avec la maladie de la langue bleue et ordonnant des mesures de prévention (RSF 914.11.141);
+e)
 f)
+g)
+
+l'ordonnance du 17 octobre 2007 plaçant le canton de Fribourg en zone
+de surveillance en relation avec la maladie de la langue bleue et ordonnant des mesures de prévention (RSF 914.11.141);
 l'ordonnance du 4 février 2003 concernant les indemnités à allouer dans
 le cadre de la lutte contre les pneumonies porcines (RSF 914.20.36);
-g) l'arrêté du 24 octobre 1938 concernant l'exécution de la loi du 2 décembre 1899 sur le commerce du bétail, révisée partiellement par les
+l'arrêté du 24 octobre 1938 concernant l'exécution de la loi du 2 décembre 1899 sur le commerce du bétail, révisée partiellement par les
 lois des 11 mars 1921 et 17 novembre 1923 (RSF 914.3.21).
-
-12
-
-914.10.11
-
-Epizooties – O
 
 Art. 40
 Modifications – Subventions
@@ -584,6 +606,13 @@ Modifications – Subventions
 Le règlement du 22 août 2000 sur les subventions (RSF 616.11) est modifié
 comme il suit:
 ...
+
+13
+
+914.10.11
+
+Epizooties – O
+
 Art. 41
 Modifications – Protection des animaux
 1
@@ -622,25 +651,25 @@ animaux
 1
 L'ordonnance du 16 avril 2013 fixant les primes et les taxes pour l'élimination des déchets animaux (RSF 914.10.66) est modifiée comme il suit:
 ...
-
-13
-
-914.10.11
-
-Epizooties – O
-
 Art. 47
 Modifications – Assurance des animaux de rente
 1
 L'ordonnance du 3 novembre 2003 d'exécution de la loi sur l'assurance des
 animaux de rente (RSF 914.20.11) est modifiée comme il suit:
 ...
+
+14
+
+914.10.11
+
+Epizooties – O
+
 Art. 48
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mai 2014.
 
-14
+15
 
 914.10.11
 
@@ -656,6 +685,12 @@ Elément touché
 19.08.2014
 02.04.2019
 14.12.2021
+08.03.2022
+08.03.2022
+08.03.2022
+08.11.2022
+08.11.2022
+08.11.2022
 
 Acte
 Art. 35
@@ -663,6 +698,12 @@ Section 8
 Art. 38
 Art. 14 al. 1
 Art. 20 al. 1
+Section 2a
+Art. 12a
+Art. 12b
+Art. 12
+Art. 12 al. 1
+Art. 14 al. 1
 
 Type de
 modification
@@ -670,6 +711,12 @@ acte de base
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+titre modifié
 modifié
 modifié
 
@@ -681,13 +728,25 @@ vigueur
 01.09.2014
 01.04.2019
 01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.12.2022
+01.12.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.05.2014
+01.12.2022
+01.12.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2019
+01.12.2022
 01.01.2022
 01.09.2014
 01.09.2014
@@ -701,10 +760,22 @@ Source (ROF depuis 2002)
 2014_064
 2019_023
 2021_186
+2022_029
+2022_029
+2022_029
+2022_113
+2022_113
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 12
+Art. 12 al. 1
+Section 2a
+Art. 12a
+Art. 12b
+Art. 14 al. 1
 Art. 14 al. 1
 Art. 20 al. 1
 Art. 35
@@ -714,6 +785,12 @@ Art. 38
 Type de
 modification
 acte de base
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -722,16 +799,28 @@ modifié
 
 Adoption
 08.04.2014
+08.11.2022
+08.11.2022
+08.03.2022
+08.03.2022
+08.03.2022
 02.04.2019
+08.11.2022
 14.12.2021
 19.08.2014
 19.08.2014
 19.08.2014
 
-15
+16
 
 2014_039
+2022_113
+2022_113
+2022_029
+2022_029
+2022_029
 2019_023
+2022_113
 2021_186
 2014_064
 2014_064
