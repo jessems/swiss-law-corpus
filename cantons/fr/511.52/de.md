@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "511.52"
 title: "Beschluss über die Zuweisung der Kompetenzen für militärische Disziplinarstrafen"
 lang: "de"
-version: "2010-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/511.52/versions/5250/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/511.52/versions/7627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5705"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Zuweisung der Kompetenzen für militärische Disziplinarstrafen
 
-vom 03.12.1991 (Fassung in Kraft getreten am 01.07.2010)
+vom 03.12.1991 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Das Amt für Bevölkerungsschutz und Militär ist zuständig, die Disziplinarstrafen zu verhängen, die die Militärgesetzgebung des Bundes bei ausserdienstlich begangenen Disziplinarfehlern und bei der Verletzung von Vorschriften über das militärische Kontrollwesen vorsieht.
+<sup>1</sup> Das Amt für zivile Sicherheit und Militär ist zuständig, die Disziplinarstrafen zu verhängen, welche die Militärgesetzgebung des Bundes bei ausserdienstlich begangenen Disziplinarfehlern und bei der Verletzung von Vorschriften über das militärische Kontrollwesen vorsieht.
 
 ###### Art. 2 …
 
@@ -49,6 +49,7 @@ BL/AGS 1991 f 787 / d 802
 | 04.02.2003 | Art. 1 | geändert | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 2 | aufgehoben | 01.01.2003 | 2003_029 |
 | 09.11.2010 | Art. 1 | geändert | 01.07.2010 | 2010_117 |
+| 08.11.2022 | Art. 1 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -57,4 +58,5 @@ BL/AGS 1991 f 787 / d 802
 | Erlass | Grunderlass | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 787 / d 802 |
 | Art. 1 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 1 | geändert | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 1 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 2 | aufgehoben | 04.02.2003 | 01.01.2003 | 2003_029 |
