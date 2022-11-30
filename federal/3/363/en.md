@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Federal Act of 20 June 2003 on the Use of DNA Profiles in Criminal Proceedings and for Identifying Unidentified or Missing Persons (DNA Profiles Act)"
 lang: "en"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20161001/en/xml/fedlex-data-admin-ch-eli-cc-2004-811-20161001-en-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20221201/en/xml/fedlex-data-admin-ch-eli-cc-2004-811-20221201-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act <br>on the Use of DNA Profiles <br>in Criminal Proceedings and for <
 
 (DNA Profiles Act)
 
-of 20 June 2003 (Status as of 1 October 2016)
+of 20 June 2003 (Status as of 1 December 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -56,7 +56,7 @@ If the prosecution or adjudication of an offence is regulated by the Criminal Pr
 
 ###### Art. 2 DNA profile and use
 
-<sup>1</sup> A DNA profile is a combination of letters and numbers unique to an individual that is obtained from the non-coding parts of DNA genetic material with the help of molecular biology techniques.
+<sup>1</sup> A DNA profile contains information about specific characteristics of the genetic material of a person that are determined by genetic testing and used to identify that person.[^7]
 
 <sup>2</sup> DNA analysis may only be used to determine the gender of the person concerned; it may not be used to determine their health or other personal characteristics.
 
@@ -85,9 +85,9 @@ A DNA profile is generated from biological material (trace evidence) relevant to
 
 Immediately on a conviction taking legal effect, a sample may be taken from and a DNA profile generated for persons:
 
-- a.[^7] who have been sentenced to a custodial sentence or measure of more than one year for wilfully committing a felony;
+- a.[^8] who have been sentenced to a custodial sentence or measure of more than one year for wilfully committing a felony;
 - b. who have been convicted of wilfully committing a felony or a misdemeanour against life and limb or sexual integrity; or
-- c.[^8] who have been ordered to undergo a therapeutic measure (Art. 59–63 of the Swiss Criminal Code, SCC[^9]), indefinite incarceration (Art. 64 SCC) or a placement (Art. 15 of the Juvenile Criminal Code of 20 June 2003[^10]).
+- c.[^9] who have been ordered to undergo a therapeutic measure (Art. 59–63 of the Swiss Criminal Code, SCC[^10]), indefinite incarceration (Art. 64 SCC) or a placement (Art. 15 of the Juvenile Criminal Code of 20 June 2003[^11]).
 
 ###### Art. 6 Identification outside criminal proceedings
 
@@ -157,7 +157,9 @@ The ordering authority shall arrange to have the sample taken from a person dest
 
 <sup>1</sup> The DNA profile information system facilitates the comparison of DNA profiles for the purpose of law enforcement and the identification of unidentified or missing persons.
 
-<sup>2</sup> The information system is operated exclusively by the Confederation.
+<sup>2</sup> The information system is operated exclusively by the Confederation. The Federal Council may delegate the operational management of the system and the related tasks to a recognised laboratory (coordination centre). This shall charge fees in order to finance its activities.[^12]
+
+<sup>3</sup> The Federal Council shall determine the tasks of the coordination centre and the level of its fees.[^13]
 
 ###### Art. 11 Registration in the information system
 
@@ -191,13 +193,13 @@ The DNA profiles of the following shall not be registered in the information sys
 
 ###### Art. 12 Responsible federal authority
 
-<sup>1</sup> The Federal Council shall designate the federal office responsible for the information system in accordance with the Federal Act of 19 June 1992[^11] on Data Protection (Federal Office).
+<sup>1</sup> The Federal Council shall designate the federal office responsible for the information system in accordance with the Federal Act of 19 June 1992[^14] on Data Protection (Federal Office).
 
 <sup>2</sup> Authorised laboratories may be connected online with the information system. The Department decides on the connection.
 
 ###### Art. 13 International cooperation
 
-<sup>1</sup> As part of INTERPOL cooperation under Articles 351<sup>ter</sup>and 351<sup>quinquies</sup> SCC[^12], the Federal Office may forward foreign requests for the verification of DNA profiles and submit Swiss requests.
+<sup>1</sup> As part of INTERPOL cooperation under Articles 351<sup>ter</sup>and 351<sup>quinquies</sup> SCC[^15], the Federal Office may forward foreign requests for the verification of DNA profiles and submit Swiss requests.
 
 <sup>2</sup> The provision of international cooperation is conditional on the conditions for taking samples complying with this Act and on the comparability of the DNA profiles.
 
@@ -219,7 +221,7 @@ The DNA profiles of the following shall not be registered in the information sys
 
 <sup>2</sup> Any person has the right to ask the Federal Office whether a DNA profile is registered in the information system under their name.
 
-<sup>3</sup> Articles 8 and 9 of the Federal Act of 19 June 1992[^13] on Data Protection govern the right to, and the refusal, restriction or deferral of information.
+<sup>3</sup> Articles 8 and 9 of the Federal Act of 19 June 1992[^16] on Data Protection govern the right to, and the refusal, restriction or deferral of information.
 
 ###### Art. 16 Deletion of the DNA profiles of persons
 
@@ -231,24 +233,24 @@ The Federal Office shall delete the DNA profiles of persons defined in Articles 
 - b. after the death of the person concerned;
 - c. as soon as the relevant proceedings have been legally concluded with an acquittal;
 - d. one year after proceedings have been definitively abandoned;
-- e.[^14] five years after expiry of the probationary period in the case of a suspended or partially suspended sentence;
-- [tab] f.[^15] five years after the payment of a monetary penalty, after the completion of community service or after any related converted sentence has been served;
-- g.[^16] five years after issue of a reprimand, after payment of a fine or completion of a personal work order in accordance with Articles 22–24 JCLA[^17];
-- h.[^18] five years after the probationary period for the suspended execution of a fine, a personal work order or a custodial measure in accordance with Article 35 JCLA;
-- i.[^19] five years after the enforcement of a protection measure in accordance with Articles 12–14 JCLA;
-- j.[^20] ten years after the enforcement of a deprivation of liberty in accordance with Article 25 JCLA;
-- k.[^21] ten years after ending the enforcement of a placement in accordance with Article 15 JCLA;
-- l.[^22] ten years after the end of a prohibition from carrying on an activity or of a contact prohibition and exclusion order in accordance with Article 67 and 67*b* SCC<sup>[^23]</sup>, Articles 50 and 50*b* of the Military Criminal Code of 13 June 1927<sup>[^24]</sup> or Article 16*a* JCLA, unless the profile must be deleted at later date in accordance with paragraph 4.
+- e.[^17] five years after expiry of the probationary period in the case of a suspended or partially suspended sentence;
+- [tab] f.[^18] five years after the payment of a monetary penalty, after the completion of community service or after any related converted sentence has been served;
+- g.[^19] five years after issue of a reprimand, after payment of a fine or completion of a personal work order in accordance with Articles 22–24 JCLA[^20];
+- h.[^21] five years after the probationary period for the suspended execution of a fine, a personal work order or a custodial measure in accordance with Article 35 JCLA;
+- i.[^22] five years after the enforcement of a protection measure in accordance with Articles 12–14 JCLA;
+- j.[^23] ten years after the enforcement of a deprivation of liberty in accordance with Article 25 JCLA;
+- k.[^24] ten years after ending the enforcement of a placement in accordance with Article 15 JCLA;
+- l.[^25] ten years after the end of a prohibition from carrying on an activity or of a contact prohibition and exclusion order in accordance with Article 67 and 67*b* SCC<sup>[^26]</sup>, Articles 50 and 50*b* of the Military Criminal Code of 13 June 1927<sup>[^27]</sup> or Article 16*a* JCLA, unless the profile must be deleted at later date in accordance with paragraph 4.
 
 <sup>2</sup> In the cases referred to in paragraph 1 letters c and d, the DNA profile is not deleted if the perpetrator is acquitted or proceedings are abandoned due to an absence of legal responsibility.
 
 <sup>3</sup> The Federal Office shall delete after 30 years all DNA profiles that have not already been deleted in accordance with paragraph 1, unless the profile must be deleted at later date in accordance with paragraph 4.
 
-<sup>4</sup> In cases involving a custodial sentence, indefinite incarceration, therapeutic measures or expulsion under Article 66*a* or 66*a*<sup>bis</sup> of the Criminal Code[^25] or Article 49*a* or 49*a*<sup>bis</sup> of the Military Criminal Code of 13 June 1927[^26], the Federal Office shall delete the DNA profile 20 years after release from custody, after incarceration, after enforcement of the therapeutic measure or after expulsion.[^27]
+<sup>4</sup> In cases involving a custodial sentence, indefinite incarceration, therapeutic measures or expulsion under Article 66*a* or 66*a*<sup>bis</sup> of the Criminal Code[^28] or Article 49*a* or 49*a*<sup>bis</sup> of the Military Criminal Code of 13 June 1927[^29], the Federal Office shall delete the DNA profile 20 years after release from custody, after incarceration, after enforcement of the therapeutic measure or after expulsion.[^30]
 
 ###### Art. 17 Deletions requiring authorisation
 
-<sup>1</sup> In cases where Article 16 paragraphs 1 letters e–k and 4 apply, the Federal Office shall obtain the authorisation of the appropriate judicial authority.[^28] The judicial authority may refuse to grant authorisation if definite suspicion of a felony or a misdemeanour that is not time-barred remains, or if there is concern about a repeat offence.
+<sup>1</sup> In cases where Article 16 paragraphs 1 letters e–k and 4 apply, the Federal Office shall obtain the authorisation of the appropriate judicial authority.[^31] The judicial authority may refuse to grant authorisation if definite suspicion of a felony or a misdemeanour that is not time-barred remains, or if there is concern about a repeat offence.
 
 <sup>2</sup> Obtaining the authorisation of a foreign authority may be waived.
 
@@ -285,16 +287,17 @@ The Federal Council shall issue the implementing provisions, in which it shall r
 - b. the details concerning the identification of unidentified living or deceased persons and missing persons;
 - c. the arrangements and processes for generating DNA profiles;
 - d. the conditions and the procedure for approving the laboratories;
+
 - e. the notification of the Federal Office on procedure completion;
 - f. the registration of DNA profiles generated abroad.
 
 ###### Art. 23 Transitional provisions
 
-<sup>1</sup> This Act also applies to DNA profiles already registered in the information system under the Ordinance of 31 May 2000[^29] on the DNA Profiles Information System (EDNA Ordinance).
+<sup>1</sup> This Act also applies to DNA profiles already registered in the information system under the Ordinance of 31 May 2000[^32] on the DNA Profiles Information System (EDNA Ordinance).
 
 <sup>2</sup> The temporary approval of laboratories under Article 20 of the EDNA Ordinance remains valid for two years after this Act comes into force.
 
-<sup>3</sup> A sample may be taken and a DNA profile generated and registered in the information system from persons who before this Act comes into force were sentenced to an unconditional custodial sentence exceeding one year or to a custodial measure under Articles 59, 61 or 64 SCC[^30], provided that the custodial sentence or custodial measure remains in force, but for a maximum of one year after this Act comes into force.
+<sup>3</sup> A sample may be taken and a DNA profile generated and registered in the information system from persons who before this Act comes into force were sentenced to an unconditional custodial sentence exceeding one year or to a custodial measure under Articles 59, 61 or 64 SCC[^33], provided that the custodial sentence or custodial measure remains in force, but for a maximum of one year after this Act comes into force.
 
 ###### Art. 24 Referendum and entry into force
 
@@ -302,7 +305,7 @@ The Federal Council shall issue the implementing provisions, in which it shall r
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2005[^31]
+Commencement date: 1 January 2005[^34]
 
 [^1]: SR 101
 [^2]: BBl 2001 29
@@ -310,28 +313,31 @@ Commencement date: 1 January 2005[^31]
 [^4]: Repealed by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, with effect from 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
 [^5]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
 [^6]: SR 312.0
-[^7]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^7]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
 [^8]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^9]: SR 311.0
-[^10]: SR 311.1
-[^11]: SR 235.1
-[^12]: SR 311.0
-[^13]: SR 235.1
-[^14]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^15]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^16]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^17]: SR 311.1
-[^18]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^9]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^10]: SR 311.0
+[^11]: SR 311.1
+[^12]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
+[^13]: Inserted by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
+[^14]: SR 235.1
+[^15]: SR 311.0
+[^16]: SR 235.1
+[^17]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^18]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
 [^19]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^20]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^20]: SR 311.1
 [^21]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^22]: Inserted by Annex No 4 of the FA of 13 December 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion orders, in force since 1 Jan. 2015 (AS 2014 2055); BBl 2012 8819).
-[^23]: SR 311.0
-[^24]: SR 321.0
-[^25]: SR 311.0
-[^26]: SR 321.0
-[^27]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 FC on the deportation of criminal foreigners), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^28]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^29]: [AS 2000 1715, 2002 111 Art. 19 No 1]
-[^30]: SR 311.0
-[^31]: FCD of 3 Dec. 2004.
+[^22]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^23]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^24]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^25]: Inserted by Annex No 4 of the FA of 13 December 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion orders, in force since 1 Jan. 2015 (AS 2014 2055); BBl 2012 8819).
+[^26]: SR 311.0
+[^27]: SR 321.0
+[^28]: SR 311.0
+[^29]: SR 321.0
+[^30]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 FC on the deportation of criminal foreigners), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^31]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^32]: [AS 2000 1715, 2002 111 Art. 19 No 1]
+[^33]: SR 311.0
+[^34]: FCD of 3 Dec. 2004.
