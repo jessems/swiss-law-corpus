@@ -4,8 +4,8 @@ sr: "818.101.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/299"
 title: "Ordinanza del 29 aprile 2015 concernente i laboratori di microbiologia"
 lang: "it"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20220217/it/xml/fedlex-data-admin-ch-eli-cc-2015-299-20220217-it-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2015-299-20221201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente i laboratori di microbiologia
 
-del 29 aprile 2015 (Stato 17 febbraio 2022)
+del 29 aprile 2015 (Stato 1° dicembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -551,14 +551,14 @@ Allegato 2
 
 # Sistemi di gestione della qualità nei laboratori
 
-1. I laboratori che effettuano analisi diagnostiche o epidemiologiche e analisi per escludere la presenza di malattie trasmissibili, nell’elaborazione dei sistemi di gestione della qualità rispettano le seguenti norme ISO[^20]:
+1. I laboratori che effettuano analisi diagnostiche o epidemiologiche e analisi per escludere la presenza di malattie trasmissibili, nell’allestimento dei sistemi di gestione della qualità devono adempiere le disposizioni delle seguenti norme[^20]:
 
-- a. SN EN ISO/IEC 17025, 2005, (Requisiti generali per la competenza dei laboratori di prova e di taratura);
-- b. SN EN ISO/IEC 15189, 2012, (Laboratori medici – Requisiti particolari riguardanti la qualità e la competenza).
+- a. SN EN ISO/IEC 17025:2018 (Requisiti generali per la competenza dei laboratori di prova e di taratura);
+- b. SN EN ISO/IEC 15189:2012 (Laboratori medici – Requisiti riguardanti la qualità e la competenza).
 
-2. I laboratori che effettuano analisi di campioni ambientali, nell’elaborazione dei sistemi di gestione della qualità, rispettano la seguente norma ISO[^21]:
+2. I laboratori che effettuano analisi di campioni ambientali, nell’allestimento dei sistemi di gestione della qualità devono adempiere le disposizioni della seguente norma[^21]:
 
-- SN EN ISO/IEC 17025, 2005, (Requisiti generali per la competenza dei laboratori di prova e di taratura)
+- SN EN ISO/IEC 17025:2018 (Requisiti generali per la competenza dei laboratori di prova e di taratura).
 
 [^1]: RS 818.101
 [^2]: RS 832.102
@@ -577,7 +577,7 @@ Allegato 2
 [^15]: [RU 1996 2324, 2001 3294 n. II 11, 2003 4835, 2004 4037 n. II cpv. 1]
 [^16]: Le mod. possono essere consultate alla RU 2015 1497.
 [^17]: RU 1974 1071
-[^18]: Il testo delle presenti norme può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^18]: Il testo delle presenti norme può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^19]: RS 812.213
-[^20]: Il testo delle presenti norme può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^21]: Il testo della presente norma può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^20]: Il testo di queste norme può essere consultato gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Le norme possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^21]: Il testo di queste norme può essere consultato gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Le norme possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch
