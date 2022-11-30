@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220478/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Reglement über den Wald und den Schutz vor
 Naturereignissen (WSR)
-vom 11.12.2001 (Fassung in Kraft getreten am 01.01.2022)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
@@ -569,8 +569,8 @@ Art. 33
 Feuer im Wald (Art. 32 WSG)
 1
 Das Amt ist zuständig für die Einschätzung der Waldbrandgefahr. Es erarbeitet die kantonale Strategie zur Waldbrandverhütung. Es arbeitet mit der
-Kantonalen Gebäudeversicherung und mit dem Amt für Bevölkerungsschutz
-und Militär zusammen.
+Kantonalen Gebäudeversicherung und mit dem Amt für zivile Sicherheit und
+Militär zusammen.
 2
 Feuer darf nur in einem vernünftigen Abstand zu den Bäumen entfacht werden, um jegliche Schäden zu vermeiden.
 3
@@ -2215,6 +2215,7 @@ Beschluss
 23.11.2021
 23.11.2021
 14.12.2021
+08.11.2022
 
 Berührtes Element
 Art. 56 Abs. 1
@@ -2254,6 +2255,7 @@ Art. 68 Abs. 2
 Art. 68a
 Art. 68b
 Art. 55 Abs. 1
+Art. 33 Abs. 1
 
 Änderungstyp
 geändert
@@ -2292,6 +2294,7 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 Inkrafttreten
@@ -2332,6 +2335,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.12.2022
 
 Quelle (ASF seit 2002)
 2020_114
@@ -2371,6 +2375,7 @@ Quelle (ASF seit 2002)
 2021_148
 2021_148
 2021_186
+2022_113
 
 Inkrafttreten
 01.01.2002
@@ -2380,7 +2385,6 @@ Inkrafttreten
 01.03.2016
 01.10.2020
 01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
 2002_008
@@ -2388,7 +2392,6 @@ Quelle (ASF seit 2002)
 2020_114
 2004_144
 2015_092
-2020_114
 2020_114
 2020_114
 
@@ -2401,7 +2404,6 @@ Art. 1
 Art. 1
 Art. 1
 Abschnitt 1.1a
-Abschnitt 1.1a.1
 
 Änderungstyp
 Grunderlass
@@ -2410,7 +2412,6 @@ aufgehoben
 geändert
 geändert
 aufgehoben
-eingefügt
 eingefügt
 
 Beschluss
@@ -2421,7 +2422,6 @@ Beschluss
 22.09.2015
 22.09.2020
 22.09.2020
-22.09.2020
 
 32
 
@@ -2429,6 +2429,7 @@ Beschluss
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Abschnitt 1.1a.1
 Art. 1a
 Art. 1b
 Abschnitt 1.1b
@@ -2480,7 +2481,6 @@ Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11a
-Art. 12
 
 Änderungstyp
 eingefügt
@@ -2488,6 +2488,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2534,9 +2535,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-Titel geändert
 
 Beschluss
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2588,11 +2589,11 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
 
 33
 
 Inkrafttreten
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2644,9 +2645,9 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
 2020_114
 2020_114
 2020_114
@@ -2698,12 +2699,12 @@ Quelle (ASF seit 2002)
 2020_114
 2020_114
 2020_114
-2020_114
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 12
 Art. 12 Abs. 1
 Art. 13
 Art. 15 Abs. 1
@@ -2750,14 +2751,14 @@ Art. 28
 Art. 30 Abs. 1
 Art. 32 Abs. 1
 Art. 33 Abs. 1
+Art. 33 Abs. 1
 Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 33 Abs. 4
 Art. 33a
-Art. 34 Abs. 1
-Art. 34 Abs. 2
 
 Änderungstyp
+Titel geändert
 geändert
 Titel geändert
 geändert
@@ -2805,13 +2806,13 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2858,16 +2859,16 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
+08.11.2022
 22.09.2020
 22.09.2020
 22.09.2020
 30.09.2008
-22.09.2020
-22.09.2020
 
 34
 
 Inkrafttreten
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2914,14 +2915,14 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
+01.12.2022
 01.10.2020
 01.10.2020
 01.10.2020
 01.01.2009
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
 2020_114
 2020_114
 2020_114
@@ -2968,17 +2969,18 @@ Quelle (ASF seit 2002)
 2020_114
 2020_114
 2020_114
+2022_113
 2020_114
 2020_114
 2020_114
 2008_104
-2020_114
-2020_114
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 34 Abs. 1
+Art. 34 Abs. 2
 Art. 34 Abs. 3
 Art. 35
 Art. 35
@@ -3029,10 +3031,10 @@ Art. 68b
 Art. 68b
 Art. 68c
 Art. 69
-Art. 69 Abs. 1
-Art. 69a
 
 Änderungstyp
+geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -3083,10 +3085,10 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-geändert
-eingefügt
 
 Beschluss
+22.09.2020
+22.09.2020
 22.09.2020
 25.11.2008
 22.09.2020
@@ -3137,12 +3139,12 @@ Beschluss
 23.11.2021
 22.09.2020
 16.12.2003
-22.09.2020
-22.09.2020
 
 35
 
 Inkrafttreten
+01.10.2020
+01.10.2020
 01.10.2020
 01.01.2009
 01.10.2020
@@ -3193,10 +3195,10 @@ Inkrafttreten
 01.01.2022
 01.10.2020
 01.01.2004
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
 2020_114
 2008_136
 2020_114
@@ -3247,13 +3249,13 @@ Quelle (ASF seit 2002)
 2021_148
 2020_114
 2003_188
-2020_114
-2020_114
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 69 Abs. 1
+Art. 69a
 Art. 70
 Art. 70a
 Art. 89
@@ -3283,6 +3285,8 @@ Anhang 1
 Anhang 2
 
 Änderungstyp
+geändert
+eingefügt
 aufgehoben
 eingefügt
 Titel geändert
@@ -3312,6 +3316,8 @@ aufgehoben
 aufgehoben
 
 Beschluss
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 02.04.2019
@@ -3345,6 +3351,8 @@ Beschluss
 Inkrafttreten
 01.10.2020
 01.10.2020
+01.10.2020
+01.10.2020
 01.04.2019
 01.04.2019
 01.10.2020
@@ -3372,6 +3380,8 @@ Inkrafttreten
 01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
 2020_114
 2020_114
 2019_023

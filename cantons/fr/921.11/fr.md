@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220478/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Règlement sur les forêts et la protection contre les
 catastrophes naturelles (RFCN)
-du 11.12.2001 (version entrée en vigueur le 01.01.2022)
+du 11.12.2001 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes
@@ -591,7 +591,7 @@ Art. 33
 Feux en forêt (art. 32 LFCN)
 1
 Le Service est chargé d'évaluer le degré de danger d'incendie de forêt. Il élabore la stratégie cantonale de prévention contre les incendies de forêts. Il collabore avec l'Etablissement cantonal d'assurance des bâtiments ainsi qu'avec
-le Service de la protection de la population et des affaires militaires.
+le Service de la sécurité civile et militaire.
 2
 Les feux ne peuvent être allumés qu'à distance raisonnable des arbres de façon à éviter tout dégât.
 3
@@ -2271,6 +2271,7 @@ Elément touché
 23.11.2021
 23.11.2021
 14.12.2021
+08.11.2022
 
 Art. 55 al. 2
 Art. 55 al. 3
@@ -2312,6 +2313,7 @@ Art. 68 al. 2
 Art. 68a
 Art. 68b
 Art. 55 al. 1
+Art. 33 al. 1
 
 Type de
 modification
@@ -2355,6 +2357,7 @@ introduit
 abrogé
 abrogé
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -2398,13 +2401,13 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2002
-01.10.2020
 01.10.2020
 
 Source (ROF depuis 2002)
@@ -2449,34 +2452,32 @@ Source (ROF depuis 2002)
 2021_148
 2021_148
 2021_186
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Section 1.1
-Section 1.1.1
 
 Type de
 modification
 acte de base
 abrogé
-abrogé
 
 Adoption
 11.12.2001
-22.09.2020
 22.09.2020
 
 32
 
 2002_008
 2020_114
-2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Section 1.1.1
 Art. 1
 Art. 1
 Art. 1
@@ -2527,10 +2528,10 @@ Art. 9 al. 2a
 Art. 9 al. 3
 Art. 10
 Art. 10 al. 1
-Art. 11
 
 Type de
 modification
+abrogé
 modifié
 modifié
 abrogé
@@ -2581,9 +2582,9 @@ introduit
 modifié
 titre modifié
 modifié
-modifié
 
 Adoption
+22.09.2020
 30.11.2004
 22.09.2015
 22.09.2020
@@ -2634,12 +2635,12 @@ Adoption
 22.09.2020
 22.09.2020
 22.09.2020
-25.11.2008
 
 33
 
 Entrée en
 vigueur
+01.10.2020
 01.06.2005
 01.03.2016
 01.10.2020
@@ -2690,9 +2691,9 @@ vigueur
 01.10.2020
 01.10.2020
 01.10.2020
-01.01.2009
 
 Source (ROF depuis 2002)
+2020_114
 2004_144
 2015_092
 2020_114
@@ -2743,12 +2744,12 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2020_114
-2008_136
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 11
 Art. 11
 Art. 11 al. 1
 Art. 11 al. 2
@@ -2799,10 +2800,10 @@ Art. 25
 Art. 28
 Art. 28
 Art. 30 al. 1
-Art. 32 al. 1
 
 Type de
 modification
+modifié
 titre modifié
 modifié
 introduit
@@ -2850,12 +2851,12 @@ introduit
 abrogé
 modifié
 abrogé
-modifié
 modifié
 modifié
 modifié
 
 Adoption
+25.11.2008
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2906,12 +2907,12 @@ Adoption
 14.11.2002
 25.11.2008
 22.09.2020
-22.09.2020
 
 34
 
 Entrée en
 vigueur
+01.01.2009
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2962,9 +2963,9 @@ vigueur
 01.01.2003
 01.01.2009
 01.10.2020
-01.10.2020
 
 Source (ROF depuis 2002)
+2008_136
 2020_114
 2020_114
 2020_114
@@ -3015,12 +3016,13 @@ Source (ROF depuis 2002)
 2002_120
 2008_136
 2020_114
-2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 32 al. 1
+Art. 33 al. 1
 Art. 33 al. 1
 Art. 33 al. 2
 Art. 33 al. 3
@@ -3070,13 +3072,13 @@ Art. 64 al. 2
 Art. 65 al. 1
 Art. 66
 Art. 67
-Art. 68 al. 1
-Art. 68 al. 2
 
 Type de
 modification
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -3124,11 +3126,11 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
 
 Adoption
 22.09.2020
+22.09.2020
+08.11.2022
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3177,14 +3179,14 @@ Adoption
 22.09.2020
 14.11.2002
 14.11.2002
-22.09.2020
-23.11.2021
 
 35
 
 Entrée en
 vigueur
 01.10.2020
+01.10.2020
+01.12.2022
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3233,11 +3235,11 @@ vigueur
 01.10.2020
 01.01.2003
 01.01.2003
-01.10.2020
-01.01.2022
 
 Source (ROF depuis 2002)
 2020_114
+2020_114
+2022_113
 2020_114
 2020_114
 2020_114
@@ -3286,13 +3288,13 @@ Source (ROF depuis 2002)
 2020_114
 2002_120
 2002_120
-2020_114
-2021_148
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 68 al. 1
+Art. 68 al. 2
 Art. 68a
 Art. 68a
 Art. 68b
@@ -3331,6 +3333,8 @@ Annexe 2
 
 Type de
 modification
+modifié
+introduit
 introduit
 abrogé
 introduit
@@ -3368,6 +3372,8 @@ abrogé
 abrogé
 
 Adoption
+22.09.2020
+23.11.2021
 22.09.2020
 23.11.2021
 22.09.2020
@@ -3413,6 +3419,8 @@ vigueur
 01.10.2020
 01.01.2022
 01.10.2020
+01.01.2022
+01.10.2020
 01.01.2004
 01.10.2020
 01.10.2020
@@ -3445,6 +3453,8 @@ vigueur
 01.10.2020
 
 Source (ROF depuis 2002)
+2020_114
+2021_148
 2020_114
 2021_148
 2020_114
