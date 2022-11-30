@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.700"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/229926/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/247213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/37"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen
-Vom 18. Februar 1993 (Stand 1. Februar 2022)
+Vom 18. Februar 1993 (Stand 1. Dezember 2022)
 
 Art. 1 Zweck
 1
@@ -51,7 +51,6 @@ Mitsprache und Mitwirkung der Kantone in internationalen Angelegenheiten.
 SR 414.71
 
 * Änderungstabellen am Schluss des Erlasses
-1995 S. 41
 
 1
 
@@ -117,10 +116,10 @@ Ausbildungsabschlüsse.
 2 Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in den
 amtlichen Publikationsorganen zu veröffentlichen.
 Art. 10 Rechtsschutz
-1 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage 1) hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes 2). *
+1 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage 2) hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes 3). *
 
-1)
 2)
+3)
 
 Redaktionelle Anpassung durch die EDK
 SR 173.110
@@ -130,11 +129,11 @@ SR 173.110
 400.700
 2 Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend
 
-die Gebühren gemäss Artikel 12ter Absatz 8 kann von betroffenen Privaten binnen
-30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die
-Vorschriften des Verwaltungsgerichtsgesetzes 1) finden sinngemäss Anwendung. Entscheide der Rekurskommission können von den Anerkennungsbehörden wie auch von
-den betroffenen Privaten gestützt auf die Artikel 82ff. des Bundesgerichtsgesetzes 2)
-beim Bundesgericht mit Beschwerde angefochten werden 3). *
+die Gebühren gemäss Artikel 12ter Absatz 8 kann von betroffenen Privaten binnen 30
+Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten
+Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die Vorschriften des Verwaltungsgerichtsgesetzes 4) finden sinngemäss Anwendung. Entscheide der Rekurskommission können von den Anerkennungsbehörden wie auch von
+den betroffenen Privaten gestützt auf die Artikel 82ff. des Bundesgerichtsgesetzes 5)
+beim Bundesgericht mit Beschwerde angefochten werden 6). *
 3 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement. *
 Art. 11 Strafbestimmung
 1 Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der den
@@ -154,9 +153,9 @@ b) * die Anerkennung ausländischer Ausbildungsabschlüsse,
 c) * die Meldepflicht für Dienstleistungserbringerinnen und -erbringer und
 d) * die Nachprüfung der beruflichen Qualifikationen der Dienstleistungserbringerinnen und -erbringer.
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 4
 
@@ -189,7 +188,7 @@ Abs. 2 schriftlich und begründet beschweren.
 Art. 12ter *
 Register über Gesundheitsfachpersonen
 1 Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im
-Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie über die Inhaberinnen und Inhaber entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD 1) gemeldet haben und
+Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie über die Inhaberinnen und Inhaber entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD 7) gemeldet haben und
 über den Abschluss in einem Beruf gemäss Anhang verfügen. *
 2 Die GDK kann die Führung des Registers an Dritte delegieren. *
 3 Der Vorstand der GDK passt den Anhang jeweils dem neuesten Stand an. *
@@ -198,7 +197,7 @@ der Information von in- und ausländischen Stellen, der Qualitätssicherung sowi
 statistischen Zwecken. Es dient ausserdem der Vereinfachung der für die Erteilung
 der Berufsausübungsbewilligungen notwendigen Abläufe. *
 
-1)
+7)
 
 SR 935.01
 
@@ -207,7 +206,7 @@ SR 935.01
 400.700
 5 Das Register enthält die Daten, die zur Erreichung des Zwecks nach Absatz 4 benö-
 
-tigt werden. Dazu gehören auch die in Absatz 7 Satz 2 genannten besonders schützenswerte Personendaten. Im Register wird ebenfalls die Versichertennummer gemäss Artikel 50e Absatz 3 des Bundesgesetzes vom 20. Dezember 1946 1) über die
+tigt werden. Dazu gehören auch die in Absatz 7 Satz 2 genannten besonders schützenswerte Personendaten. Im Register wird ebenfalls die Versichertennummer gemäss Artikel 50e Absatz 3 des Bundesgesetzes vom 20. Dezember 1946 8) über die
 Alters- und Hinterlassenenversicherung zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie der Aktualisierung der Personendaten systematisch
 verwendet. Der Vorstand der GDK erlässt nähere Bestimmungen. *
 6 Die für die Erteilung von inländischen und die für die Anerkennung von ausländischen Ausbildungsabschlüssen zuständigen Stellen teilen der registerführenden Stelle
@@ -228,7 +227,7 @@ Vermerk "gelöscht" angebracht. *
 10 Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet. *
 11 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung. *
 
-1)
+8)
 
 6
 
@@ -264,6 +263,7 @@ Inkrafttreten: 1. Januar 1995
 8
 
 Beschluss
+18.02.1993
 16.06.2005
 16.06.2005
 16.06.2005
@@ -285,6 +285,7 @@ Beschluss
 08.03.2012
 
 Inkrafttreten
+01.01.1995
 01.01.2008
 01.01.2008
 01.01.2008
@@ -306,6 +307,7 @@ Inkrafttreten
 01.01.2013
 
 Element
+Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 4
@@ -354,6 +356,7 @@ Anhang 1
 09.04.2015
 22.10.2015
 21.10.2021
+24.11.2022
 
 01.01.2017
 01.01.2017
@@ -383,6 +386,7 @@ Anhang 1
 01.05.2015
 01.11.2015
 01.02.2022
+01.12.2022
 
 Art. 1 Abs. 2
 Art. 6 Abs. 1, lit. c)
@@ -412,8 +416,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
+Erstfassung
 geändert
 geändert
 eingefügt
@@ -461,8 +467,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+1995 S. 41
 2007 S. 255
 2007 S. 255
 2007 S. 255
@@ -510,10 +518,12 @@ AGS Fundstelle
 2015/3-11
 2015/6-18
 2023/04-01
+2023/04-04
 
 400.700
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 2
@@ -559,6 +569,7 @@ Art. 12ter Abs. 11
 Anhang 1
 
 Beschluss
+18.02.1993
 16.06.2005
 16.06.2005
 21.11.2013
@@ -604,6 +615,7 @@ Beschluss
 08.03.2012
 
 Inkrafttreten
+01.01.1995
 01.01.2008
 01.01.2008
 01.01.2017
@@ -652,18 +664,22 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 26.06.2014
 09.04.2015
 22.10.2015
 21.10.2021
+24.11.2022
 
 01.09.2014
 01.05.2015
 01.11.2015
 01.02.2022
+01.12.2022
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -711,8 +727,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+1995 S. 41
 2007 S. 255
 2007 S. 255
 2017/5-01
@@ -760,11 +778,13 @@ AGS Fundstelle
 2015/3-11
 2015/6-18
 2023/04-01
+2023/04-04
 
 9
 
 400.700
-Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. Februar 2022)
+Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. Dezember 2022)
+–
 –
 –
 –
@@ -788,8 +808,9 @@ Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. Februar 2022)
 –
 
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
-Dipl. Logopäde/-pädin (EDK)
+Diplomierte Logopädin und diplomierter Logopäde (EDK)
 Master of Science FH in Ergotherapie
+Master of Science FH in Ernährung und Diätetik
 Master of Science FH in Hebamme
 Master of Science FH in Physiotherapie
 Master of Science FH in Pflege / Master of Science in Nursing
@@ -812,7 +833,7 @@ Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 Das Register über Gesundheitsfachpersonen gemäss Artikel 12 ter der Interkantonalen
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen umfasst zudem
 Angaben zu Personen mit Ausbildungsabschlüssen gemäss Artikel 8 bis 14 der
-Gesundheitsberufeanerkennungsverordnung (GesBAV) vom 13. Dezember 20192,
+Gesundheitsberufeanerkennungsverordnung (GesBAV) vom 13. Dezember 2019 2,
 die über keine Berufsausübungsbewilligung verfügen.
 
 1
