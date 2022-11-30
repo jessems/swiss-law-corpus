@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20220101-fr-xml-2.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20221201-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la transplantation d’organes, de tissus et de cellules d’o
 
 (Ordonnance sur la transplantation)
 
-du 16 mars 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 mars 2007 (État le 1<sup>er</sup> décembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -751,6 +751,16 @@ Pour accomplir les tâches qui leur incombent, les services suivants enregistren
 
 <sup>2</sup> Le service chargé du suivi des donneurs vivants enregistre les données relatives au don de cellules souches hématopoïétiques provenant de donneurs vivants.
 
+<sup>3</sup>
+
+En outre:
+
+- a. les donneurs de cellules souches hématopoïétiques peuvent enregistrer leurs propres données pour le suivi de leur état de santé;
+- b.
+  les centres de prélèvement peuvent:
+  - 1. enregistrer les données visées à l’annexe 2, ch. 1.2, let. a à f, h et j, et ch. 2.2, let. a et c, et
+  - 2. compléter les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé avec les données des contrôles médicaux.[^59]
+
 ###### Art. 49e Consultation des données
 
 <sup>1</sup>
@@ -769,7 +779,15 @@ Pour accomplir les tâches qui leur incombent, les services suivants peuvent con
   - 1. les données anonymisées de tous les donneurs,
   - 2. les évaluations et les statistiques.
 
-<sup>2</sup> Seul le service chargé du suivi des donneurs vivants peut consulter les données relatives aux dons de cellules souches hématopoïétiques provenant de donneurs vivants.
+<sup>2</sup>
+
+Pour accomplir les tâches qui leur incombent, les services suivants peuvent consulter en ligne les données du registre ci-après relatives aux dons de cellules souches hématopoïétiques faits par des donneurs vivants:
+
+- a.
+  les centres de prélèvement:
+  - 1. les données concernant les donneurs qu’ils ont eux-mêmes enregistrées,
+  - 2. les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé;
+- b. le service chargé du suivi des donneurs vivants: toutes les données.[^60]
 
 ###### Art. 49f Personnes bénéficiant des droits d’accès
 
@@ -792,7 +810,16 @@ Les personnes ci-après ont accès en ligne aux données relatives aux dons d’
 - c. au sein de l’institution commune: les collaborateurs gérant le fonds chargé du suivi des donneurs vivants;
 - d. à l’OFSP: les collaborateurs de la section Transplantation et procréation médicalement assistée chargés de l’exécution.
 
-<sup>2</sup> Au sein du service chargé du suivi des donneurs vivants, ont accès aux données relatives aux dons de cellules souches hématopoïétiques: les collaborateurs chargés du suivi de donneurs et les collaborateurs du secteur Swiss Blood Stem Cells.
+<sup>2</sup>
+
+Les personnes ci-après ont accès en ligne aux données relatives aux dons de cellules souches hématopoïétiques faits par des donneurs vivants saisies dans le registre:
+
+- a. au sein du service chargé du suivi des donneurs vivants: les collaborateurs chargés du suivi des donneurs du secteur Swiss Blood Stem Cells;
+- b.
+  dans les centres de prélèvement:
+  - 1. les personnes en charge de la coordination locale,
+  - 2. les médecins en charge des prélèvements de cellules souches hématopoïétiques et du suivi,
+  - 3. les personnes chargées de communiquer les données relatives aux dons de cellules souches hématopoïétiques faits par des donneurs vivants.[^61]
 
 ###### Art. 49g Communication des données
 
@@ -802,13 +829,13 @@ Lorsque des mesures s’avèrent nécessaires au vu des résultats des examens, 
 
 <sup>1</sup> Les demandes concernant les données personnelles ou des rectifications sont adressées au service chargé du suivi des donneurs vivants.
 
-<sup>2</sup> Pour le traitement des données à des fins de recherche, l’art. 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^59] s’applique par analogie.
+<sup>2</sup> Pour le traitement des données à des fins de recherche, l’art. 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^62] s’applique par analogie.
 
 ## Section 3 Registre des cellules souches
 
 ###### Art. 50 Tenue du registre des cellules souches
 
-<sup>1</sup> La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplantation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)[^60].
+<sup>1</sup> La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplantation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)[^63].
 
 <sup>2</sup> A cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment la rémunération, par la Confédération, des tâches déléguées.
 
@@ -816,9 +843,9 @@ Lorsque des mesures s’avèrent nécessaires au vu des résultats des examens, 
 
 <sup>1</sup> Transfusion CRS traite toutes les demandes de recherche de cellules souches hématopoïétiques histocompatibles avec un patient donné qui émanent de la Suisse ou de l’étranger.
 
-<sup>2</sup> Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules hématopoïétiques.[^61]
+<sup>2</sup> Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules hématopoïétiques.[^64]
 
-<sup>3</sup> Elle accomplit ses tâches conformément à l’état de la science et de la technique.[^62]
+<sup>3</sup> Elle accomplit ses tâches conformément à l’état de la science et de la technique.[^65]
 
 ###### Art. 52 Obligation de communiquer des données
 
@@ -836,7 +863,7 @@ La communication se fait sous une forme pseudonymisée et comprend notamment:
 
 # Chapitre 9 Dispositions finales
 
-###### Art. 53[^63] Mise à jour des annexes
+###### Art. 53[^66] Mise à jour des annexes
 
 <sup>1</sup> Le Département fédéral de l’intérieur peut mettre à jour les annexes 3 et 6. Ce faisant, il tient compte des développements internationaux, des progrès techniques, de l’évolution des coûts et du renchérissement.
 
@@ -844,17 +871,17 @@ La communication se fait sous une forme pseudonymisée et comprend notamment:
 
 ###### Art. 54 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur le contrôle des transplants[^64] est abrogée.
+L’ordonnance du 26 juin 1996 sur le contrôle des transplants[^67] est abrogée.
 
 ###### Art. 55 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 7.
 
-###### Art. 56[^65] Disposition transitoire relative à la modification du 18 octobre 2017
+###### Art. 56[^68] Disposition transitoire relative à la modification du 18 octobre 2017
 
 <sup>1</sup> Le service chargé du suivi des donneurs vivants déclare à l’institution commune, au plus tard le 14 février 2018, les dons antérieurs à l’entrée en vigueur de la modification du 18 octobre 2017. Pour les dons d’organe, il joint à sa déclaration les données visées à l’art. 15*c*.
 
-<sup>2</sup> L’institution commune calcule pour chaque don d’organe effectué avant le 1<sup>er</sup> janvier 2012 la différence par rapport à la somme forfaitaire visée à l’art. 12*a*, al. 1, en se basant sur la durée de vie restante prévisible pour le donneur et les coûts annuels résultant du suivi de son état de santé, et elle réclame le versement du montant en question. Elle calcule la durée de vie restante prévisible à l’aide des tables de mortalité transversales pour la Suisse (1900–2150) de l’Office fédéral de la statistique[^66].
+<sup>2</sup> L’institution commune calcule pour chaque don d’organe effectué avant le 1<sup>er</sup> janvier 2012 la différence par rapport à la somme forfaitaire visée à l’art. 12*a*, al. 1, en se basant sur la durée de vie restante prévisible pour le donneur et les coûts annuels résultant du suivi de son état de santé, et elle réclame le versement du montant en question. Elle calcule la durée de vie restante prévisible à l’aide des tables de mortalité transversales pour la Suisse (1900–2150) de l’Office fédéral de la statistique[^69].
 
 <sup>3</sup> Les institutions ayant assuré, avant l’entrée en vigueur de la modification du 18 octobre 2017, le suivi de l’état de santé des donneurs d’organes ou de cellules souches hématopoïétiques, transfèrent au fonds chargé du suivi des donneurs vivants, au plus tard le 14 février 2018, les moyens financiers qu’elles ont reçus des assureurs à cette fin.
 
@@ -873,7 +900,7 @@ Elles présentent en même temps à ce fonds un décompte indiquant les moyens f
 
 <sup>7</sup> L’institution commune verse au service chargé du suivi des donneurs vivants la somme provenant des assureurs, visée à l’al. 6, pour payer les frais administratifs du registre de l’année concernée.
 
-###### Art. 56a[^67]
+###### Art. 56a[^70]
 
 ###### Art. 57 Entrée en vigueur
 
@@ -885,7 +912,7 @@ Annexe 1
 
 # Directives
 
-Ch. II. 3. et ch. III. C.-H. des directives médico-éthiques de l’Académie Suisse des Sciences Médicales Diagnostic de la mort et préparation du prélèvement d’organes en vue de la transplantation d’organes, dans leur version du 16 mai 2017[^68].
+Ch. II. 3. et ch. III. C.-H. des directives médico-éthiques de l’Académie Suisse des Sciences Médicales Diagnostic de la mort et préparation du prélèvement d’organes en vue de la transplantation d’organes, dans leur version du 16 mai 2017[^71].
 
 Annexe 2
 
@@ -1116,7 +1143,7 @@ Annexe 7
 
 # Modification du droit en vigueur
 
-…[^69]
+…[^72]
 
 [^1]: RS 810.21
 [^2]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
@@ -1176,14 +1203,17 @@ Annexe 7
 [^56]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^57]: [RO 2012 705. RO 2018 3719 art. 15]. Voir actuellement l’O du 14 septembre 2018 de l’Institut suisse des produits thérapeutiques sur ses émoluments (RS 812.214.5).
 [^58]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^59]: RS 810.212.4
-[^60]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^61]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^64]: [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
+[^59]: Introduit par l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^60]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^61]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^62]: RS 810.212.4
+[^63]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^64]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^65]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^66]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch>Trouver des statistiques>Catalogues et banques de données>Données>Thème: Naissances et décès 01.04
-[^67]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
-[^68]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
-[^69]: Les mod. peuvent être consultées au RO 2007 1961.
+[^66]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^67]: [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
+[^68]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^69]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch>Trouver des statistiques>Catalogues et banques de données>Données>Thème: Naissances et décès 01.04
+[^70]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^71]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
+[^72]: Les mod. peuvent être consultées au RO 2007 1961.
