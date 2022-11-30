@@ -3,1057 +3,431 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/211041/de"
+version: "2022-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/3101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.101
 
-Reglement
-der Staatsanwaltschaft des Kantons Wallis
-vom 03.01.2011 (Stand 01.09.2021)
+Reglement<br>der Staatsanwaltschaft des Kantons Wallis
+
+vom 03.01.2011 (Stand 01.12.2022)
 
 Das Büro der Staatsanwaltschaft
-eingesehen Artikel 2 des Gesetzes über die Organisation der Räte und die
-Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
-eingesehen das Gesetz über die Rechtspflege vom 11. Februar 2009
-(RPflG);
+
+eingesehen Artikel 2 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
+
+eingesehen das Gesetz über die Rechtspflege vom 11. Februar 2009 (RPflG);
+
 eingesehen die kantonale Gesetzgebung über die Einführung des Schweizerischen Strafgesetzbuches und der Schweizerischen Strafprozessordnung,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Anwendungsbereich
+###### Art. 1 Anwendungsbereich
 
-Dieses Reglement ordnet die interne Organisation der Staatsanwaltschaft
-des Kantons Wallis, die interne Aufsicht, die Vorkontrolle von Einstellungs-,
-Nichtanhandnahme-, Sistierungsverfügungen und von Strafbefehlen, die Mitteilungen, die Beziehung zu den Medien und die Archivierung.
-1
+<sup>1</sup> Dieses Reglement ordnet die interne Organisation der Staatsanwaltschaft des Kantons Wallis, die interne Aufsicht, die Vorkontrolle von Einstellungs-, Nichtanhandnahme-, Sistierungsverfügungen und von Strafbefehlen, die Mitteilungen, die Beziehung zu den Medien und die Archivierung.
 
-2
+<sup>2</sup> Es gilt für alle Ämter der Staatsanwaltschaft des Kantons Wallis.
 
-Es gilt für alle Ämter der Staatsanwaltschaft des Kantons Wallis.
+<sup>3</sup> Vorrangiges Recht des Bundes oder des Kantons sowie Einzelanweisungen des Generalstaatsanwalts bleiben jeweils vorbehalten.
 
-Vorrangiges Recht des Bundes oder des Kantons sowie Einzelanweisungen des Generalstaatsanwalts bleiben jeweils vorbehalten.
-3
+<sup>4</sup> Soweit das vorliegende Reglement für die Stellung der Staatsanwälte keine Regelung enthält, sind sinngemäss die für das Staatspersonal in der Staatsverwaltung geltenden Vorschriften anwendbar.
 
-Soweit das vorliegende Reglement für die Stellung der Staatsanwälte keine
-Regelung enthält, sind sinngemäss die für das Staatspersonal in der Staatsverwaltung geltenden Vorschriften anwendbar.
-4
+###### Art. 2 Terminologie
 
-Art. 2
+<sup>1</sup> In diesem Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Frau und Mann.
 
-Terminologie
+<sup>2</sup> Soweit nicht anders bestimmt, ist mit der Bezeichnung Staatsanwalt der Generalstaatsanwalt, sein Stellvertreter, der Oberstaatsanwalt, der Staatsanwalt, der Staatsanwalt-Stellvertreter und der ausserordentliche Staatsanwalt gemeint.
 
-In diesem Reglement gilt jede Bezeichnung der Person, des Status oder
-der Funktion in gleicher Weise für Frau und Mann.
-1
+<sup>3</sup> Soweit nicht anders bestimmt, sind mit der Bezeichnung Amt oder Staatsanwaltschaft die Zentrale Staatsanwaltschaft und die Regionalen Staatsanwaltschaften gemeint.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>4</sup> Soweit nicht anders bestimmt, sind mit der Bezeichnung Amtsleitung der Generalstaatsanwalt und sein Stellvertreter für alle Ämter des Kantons und der Oberstaatsanwalt für das betreffende Regionale Amt gemeint.
 
-1
+###### Art. 2a \* Ernennungen
 
-173.101
-Soweit nicht anders bestimmt, ist mit der Bezeichnung Staatsanwalt der
-Generalstaatsanwalt, sein Stellvertreter, der Oberstaatsanwalt, der Staatsanwalt, der Staatsanwalt-Stellvertreter und der ausserordentliche Staatsanwalt gemeint.
-2
+<sup>1</sup> Alle Ernennungen, die nicht einer anderen Behörde vorbehalten bleiben, werden durch das Büro der Staatsanwaltschaft vorgenommen.
 
-Soweit nicht anders bestimmt, sind mit der Bezeichnung Amt oder Staatsanwaltschaft die Zentrale Staatsanwaltschaft und die Regionalen Staatsanwaltschaften gemeint.
-3
+<sup>2</sup> Grundsätzlich schreibt das Büro freie Stellen im Amtsblatt aus. Ausserdem kann die Ausschreibung auf anderen Wegen wie der Publikation in der Tagespresse erfolgen. Befriedigt das Ausschreibungsergebnis nicht, kann von einer Ernennung Umgang genommen, der Posten auf dem Berufungsweg besetzt oder nochmals ausgeschrieben werden.
 
-Soweit nicht anders bestimmt, sind mit der Bezeichnung Amtsleitung der
-Generalstaatsanwalt und sein Stellvertreter für alle Ämter des Kantons und
-der Oberstaatsanwalt für das betreffende Regionale Amt gemeint.
-4
+<sup>3</sup> Bei Veränderung des Beschäftigungsgrades oder für Anstellungen von kurzer Dauer kann von einer öffentlichen Ausschreibung abgesehen werden.
 
-Art. 2a *
+<sup>4</sup> Die Ernennung von Staatsanwälten, ausserordentlichen Staatsanwälten und Substituten sowie der Weibel wird im Amtsblatt publiziert.
 
-Ernennungen
+###### Art. 2b \* Wiederernennungen
 
-Alle Ernennungen, die nicht einer anderen Behörde vorbehalten bleiben,
-werden durch das Büro der Staatsanwaltschaft vorgenommen.
-1
+<sup>1</sup> Sofern keine Gründe für eine Nichtwiederernennung vorliegen, werden alle ernannten Staatsanwälte, ausserordentliche Staatsanwälte und Substitute jeweils auf den 1. Januar, welcher der Wiederwahl des Büros der Staatsanwaltschaft folgt, für die Dauer von vier Jahren wieder ernannt.
 
-Grundsätzlich schreibt das Büro freie Stellen im Amtsblatt aus. Ausserdem
-kann die Ausschreibung auf anderen Wegen wie der Publikation in der Tagespresse erfolgen. Befriedigt das Ausschreibungsergebnis nicht, kann von
-einer Ernennung Umgang genommen, der Posten auf dem Berufungsweg
-besetzt oder nochmals ausgeschrieben werden.
-2
+<sup>2</sup> Nichtwiederernennungen werden der betroffenen Person sechs Monate im Voraus schriftlich und begründet eröffnet. Sie muss vorgängig die Gelegenheit zur Stellungnahme haben.
 
-Bei Veränderung des Beschäftigungsgrades oder für Anstellungen von kurzer Dauer kann von einer öffentlichen Ausschreibung abgesehen werden.
-3
+###### Art. 2c \* Vereidigung und Amtsgeheimnis
 
-Die Ernennung von Staatsanwälten, ausserordentlichen Staatsanwälten
-und Substituten sowie der Weibel wird im Amtsblatt publiziert.
-4
+<sup>1</sup> Das Büro der Staatsanwaltschaft vereidigt alle Staatsanwälte, ausserordentliche Staatsanwälte und Substituten sowie die Weibel nach ihrer Ernennung sowie nach jeder Wiederernennung.
 
-Art. 2b *
+<sup>2</sup> Die Amtsleitung informiert das administrative Personal und die Praktikanten bei Amtsantritt über ihre Geheimhaltungspflicht.
 
-Wiederernennungen
+###### Art. 2d \* Demission von Magistraten
 
-Sofern keine Gründe für eine Nichtwiederernennung vorliegen, werden alle
-ernannten Staatsanwälte, ausserordentliche Staatsanwälte und Substitute
-jeweils auf den 1. Januar, welcher der Wiederwahl des Büros der Staatsanwaltschaft folgt, für die Dauer von vier Jahren wieder ernannt.
-1
+<sup>1</sup> Die Staatsanwälte und Substituten können jederzeit bei der Ernennungsbehörde ihre Kündigung einreichen. Sie haben dabei eine Frist von 6 Monaten auf Ende jedes Monats zu beachten. \*
 
-Nichtwiederernennungen werden der betroffenen Person sechs Monate im
-Voraus schriftlich und begründet eröffnet. Sie muss vorgängig die Gelegenheit zur Stellungnahme haben.
-2
+<sup>2</sup> Die Ernennungsbehörde kann diese Frist verkürzen.
 
-Art. 2c *
+# 2 Interne Organisation
 
-Vereidigung und Amtsgeheimnis
+###### Art. 3 Zuständigkeit des Zentralen Amtes
 
-Das Büro der Staatsanwaltschaft vereidigt alle Staatsanwälte, ausserordentliche Staatsanwälte und Substituten sowie die Weibel nach ihrer Ernennung sowie nach jeder Wiederernennung.
-1
+<sup>1</sup> Als Fälle von besonderer Bedeutung gelten ausser den in Artikel 7 EGStPO genannten Fällen insbesondere auch:
 
-2
+- a) Serienstraftaten, die einer einheitlichen Behandlung bedürfen;
+- b) Straftaten, die spezialisierten Staatsanwälten oder Mitarbeitern bei der Zentralen Staatsanwaltschaft zuzuweisen sind;
+- c) Straftaten im Zusammenhang mit Grossereignissen;
+- d) Straftaten, in die Magistraten oder Mitglieder der Walliser Kantonspolizei involviert sind.
 
-173.101
-Die Amtsleitung informiert das administrative Personal und die Praktikanten bei Amtsantritt über ihre Geheimhaltungspflicht.
-2
+###### Art. 4 Arbeitsaufteilung unter den Staatsanwälten
 
-Art. 2d *
+<sup>1</sup> Über die Fallzuteilung entscheidet die Amtsleitung nach allgemeinen oder besonderen Weisungen des Generalstaatsanwalts und nach Weisungen der Oberstaatsanwälte für das unter ihre Zuständigkeit fallende Amt.
 
-Demission von Magistraten
+<sup>2</sup> Die Staatsanwälte übernehmen entsprechend ihren Sprachkenntnissen grundsätzlich Fälle aus dem gesamten Zuständigkeitsbereich ihres Amtes.
 
-Die Staatsanwälte und Substituten können jederzeit bei der Ernennungsbehörde ihre Kündigung einreichen. Sie haben dabei eine Frist von 6 Monaten
-auf Ende jedes Monats zu beachten. *
-1
+###### Art. 5 Spezialisierung
 
-2
+<sup>1</sup> Der Generalstaatsanwalt kann innerhalb der zentralen Staatsanwaltschaft spezialisierte Staatsanwälte bezeichnen.
 
-Die Ernennungsbehörde kann diese Frist verkürzen.
+<sup>2</sup> Die Amtsleitung kann bestimmte Bereiche des Strafrechts prioritär spezialisierten Staatsanwälten zuweisen.
 
-2 Interne Organisation
-Art. 3
+<sup>3</sup> Der Generalstaatsanwalt kann für spezialisierte Bereiche einen kantonalen Koordinator einsetzen.
 
-Zuständigkeit des Zentralen Amtes
+<sup>4</sup> Das Büro der Staatsanwaltschaft bezeichnet die Staatsanwälte, welche die Aufgaben der Jugendstaatsanwaltschaft wahrnehmen (Art. 21 Schweizerische Jugendstrafprozessordnung und 26b Abs. 2 RPflG). \*
 
-Als Fälle von besonderer Bedeutung gelten ausser den in Artikel 7 EGStPO genannten Fällen insbesondere auch:
-1
+###### Art. 6 Stellvertretungen
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Die Staatsanwälte können sich in Verhinderungsfällen für einzelne Prozesshandlungen vertreten.
 
-Serienstraftaten, die einer einheitlichen Behandlung bedürfen;
-Straftaten, die spezialisierten Staatsanwälten oder Mitarbeitern bei der
-Zentralen Staatsanwaltschaft zuzuweisen sind;
-Straftaten im Zusammenhang mit Grossereignissen;
-Straftaten, in die Magistraten oder Mitglieder der Walliser Kantonspolizei involviert sind.
+<sup>2</sup> Die Amtsleitung kann ein Dossier aus Gründen der Sprachkenntnisse oder der besseren Arbeitsaufteilung vorübergehend oder zur Vornahme bestimmter Prozesshandlungen einem Stellvertreter übertragen.
 
-Art. 4
+<sup>3</sup> Der Oberstaatsanwalt bestimmt, welcher Staatsanwalt seines Amtes ihn im Verhinderungsfalle vertritt. Ist nichts anderes bestimmt, ist der Staatsanwalt mit der höchsten Amtsdauer sein Stellvertreter.
 
-Arbeitsaufteilung unter den Staatsanwälten
+###### Art. 7 Vertretung der Institution nach aussen
 
-Über die Fallzuteilung entscheidet die Amtsleitung nach allgemeinen oder
-besonderen Weisungen des Generalstaatsanwalts und nach Weisungen der
-Oberstaatsanwälte für das unter ihre Zuständigkeit fallende Amt.
-1
+<sup>1</sup> Die Staatsanwaltschaft wird nach aussen, insbesondere gegenüber dem Grossen Rat, dem Staatsrat und dem Kantonsgericht, durch den Generalstaatsanwalt vertreten.
 
-Die Staatsanwälte übernehmen entsprechend ihren Sprachkenntnissen
-grundsätzlich Fälle aus dem gesamten Zuständigkeitsbereich ihres Amtes.
-2
+<sup>2</sup> Bei Fragen von allgemeiner Bedeutung kann der Generalstaatsanwalt die Meinung der Staatsanwälte einholen.
 
-Art. 5
+###### Art. 8 Interne Organisation und Ausübung des Staatsanwaltsamtes
 
-Spezialisierung
+<sup>1</sup> Der Generalstaatsanwalt erlässt Weisungen über die interne Organisation der Ämter und die Ausübung des Staatsanwaltsamtes, insbesondere über die Abklärung der Zuständigkeiten, die Verfahrenseröffnung und den Verfahrensabschluss, die Strafuntersuchung generell und in Sonderfällen, Meldepflichten und Mitteilungen, Rechtshilfe, Einvernahmen, Zwangsmassnahmen und den Beizug von Gutachtern.
 
-Der Generalstaatsanwalt kann innerhalb der zentralen Staatsanwaltschaft
-spezialisierte Staatsanwälte bezeichnen.
-1
+<sup>2</sup> Die Amtsleitung organisiert nach Bedarf regelmässig Besprechungen unter den Staatsanwälten, an denen namentlich über Fragen der Organisation, Praxis und Zuteilung der Fälle beraten wird.
 
-Die Amtsleitung kann bestimmte Bereiche des Strafrechts prioritär spezialisierten Staatsanwälten zuweisen.
-2
+<sup>3</sup> Der Generalstaatsanwalt versammelt mindestens ein Mal im Jahr unter seiner Leitung alle Staatsanwälte.
 
-3
+###### Art. 9 Zusammenarbeit mit der Polizei
 
-173.101
-Der Generalstaatsanwalt kann für spezialisierte Bereiche einen kantonalen
-Koordinator einsetzen.
-3
+<sup>1</sup> Der Generalstaatsanwalt regelt die Zusammenarbeit der Staatsanwälte mit der Polizei in den Weisungen näher.
 
-Das Büro der Staatsanwaltschaft bezeichnet die Staatsanwälte, welche die
-Aufgaben der Jugendstaatsanwaltschaft wahrnehmen (Art. 21 Schweizerische Jugendstrafprozessordnung und 26b Abs. 2 RPflG). *
-4
+###### Art. 10 Bereitschaftsdienst (Pikett-Dienst) \*
 
-Art. 6
+<sup>1</sup> Die Staatsanwälte der regionalen Ämter leisten nach einem Turnus Bereitschaftsdienst. Der Generalstaatsanwalt kann einen Bereitschaftsdienst auch für die Zentrale Staatsanwaltschaft vorsehen.
 
-Stellvertretungen
+<sup>2</sup> Der Bereitschaftsdienst wird durch eine allgemeine Weisung des Generalstaatsanwalts sowie erforderlichenfalls durch Weisungen der Oberstaatsanwälte näher geregelt.
 
-Die Staatsanwälte können sich in Verhinderungsfällen für einzelne Prozesshandlungen vertreten.
-1
+###### Art. 11 Internationale Rechtshilfe
 
-Die Amtsleitung kann ein Dossier aus Gründen der Sprachkenntnisse oder
-der besseren Arbeitsaufteilung vorübergehend oder zur Vornahme bestimmter Prozesshandlungen einem Stellvertreter übertragen.
-2
+<sup>1</sup> Der Generalstaatsanwalt erlässt Weisungen über die Anforderungen an Rechtshilfeersuchen in Fällen internationaler Rechtshilfe (Art. 16 EGStPO und 54 ff. StPO). \*
 
-Der Oberstaatsanwalt bestimmt, welcher Staatsanwalt seines Amtes ihn im
-Verhinderungsfalle vertritt. Ist nichts anderes bestimmt, ist der Staatsanwalt
-mit der höchsten Amtsdauer sein Stellvertreter.
-3
+###### Art. 12 Nationale Rechtshilfe
 
-Art. 7
+<sup>1</sup> Nationale Rechtshilfebegehren werden grundsätzlich im direkten Geschäftsverkehr zwischen den beteiligten Staatsanwaltschaften ausgeführt (Art. 15 Abs. 1 EGStPO und Art. 46 StPO). \*
 
-Vertretung der Institution nach aussen
+<sup>2</sup> Der Generalstaatsanwalt erlässt diesbezüglich nähere Weisungen.
 
-Die Staatsanwaltschaft wird nach aussen, insbesondere gegenüber dem
-Grossen Rat, dem Staatsrat und dem Kantonsgericht, durch den Generalstaatsanwalt vertreten.
-1
+###### Art. 13 Konflikte über die Zuständigkeit und den Gerichtsstand
 
-Bei Fragen von allgemeiner Bedeutung kann der Generalstaatsanwalt die
-Meinung der Staatsanwälte einholen.
-2
+<sup>1</sup> Der Generalstaatsanwalt erlässt spezielle Weisungen über die Behandlung von Konflikten über die Zuständigkeit und den Gerichtsstand.
 
-Art. 8
+<sup>2</sup> Er entscheidet in innerkantonalen Konflikten über den Gerichtsstand zwischen den regionalen Ämtern (Art. 40 Abs. 1 StPO und Art. 7 Bst. c EGStPO).
 
-Interne Organisation und Ausübung des Staatsanwaltsamtes
+###### Art. 14 Dossierverwaltung, Dossierführung und Buchhaltung
 
-Der Generalstaatsanwalt erlässt Weisungen über die interne Organisation
-der Ämter und die Ausübung des Staatsanwaltsamtes, insbesondere über
-die Abklärung der Zuständigkeiten, die Verfahrenseröffnung und den Verfahrensabschluss, die Strafuntersuchung generell und in Sonderfällen, Meldepflichten und Mitteilungen, Rechtshilfe, Einvernahmen, Zwangsmassnahmen
-und den Beizug von Gutachtern.
-1
+<sup>1</sup> Der Generalstaatsanwalt bestimmt in den Weisungen, wie die Dossiers zu verwalten und zu führen sind. Er erlässt Weisungen für die Buchhaltung in den Ämtern.
 
-Die Amtsleitung organisiert nach Bedarf regelmässig Besprechungen unter
-den Staatsanwälten, an denen namentlich über Fragen der Organisation,
-Praxis und Zuteilung der Fälle beraten wird.
-2
+###### Art. 15 Inspektion und Rechenschaftsablegung
 
-Der Generalstaatsanwalt versammelt mindestens ein Mal im Jahr unter seiner Leitung alle Staatsanwälte.
-3
+<sup>1</sup> Der Generalstaatsanwalt führt bei jedem Amt und bei jedem Staatsanwalt im Hinblick auf die Erstattung des Berichtes über die Amtsführung der Staatsanwaltschaft jährlich eine Inspektion durch.
 
-4
+<sup>2</sup> Der inspizierte Staatsanwalt hat dabei über seine Amtsführung (Behandlung und Erledigung der Fälle, Dossierführung, interne Zusammenarbeit, Führung des Amtes usw.) umfassend Rechenschaft abzulegen.
 
-173.101
-Art. 9
+<sup>3</sup> Der Generalstaatsanwalt kann weitere allgemeine oder punktuelle Kontrollen durchführen oder anordnen.
 
-Zusammenarbeit mit der Polizei
+###### Art. 16 Arbeitszeit und Ferien
 
-Der Generalstaatsanwalt regelt die Zusammenarbeit der Staatsanwälte mit
-der Polizei in den Weisungen näher.
-1
+<sup>1</sup> Die Amtsleitung ist verantwortlich für die Ferienregelung und den Ausgleich der Überzeit. Sie achtet darauf, dass der ordentliche Gang der Geschäfte des Amtes gewährleistet ist.
 
-Art. 10
+<sup>2</sup> Der Generalstaatsanwalt kann für das administrative Personal die Einführung einer Arbeitszeitkontrolle mittels Stempeluhren anordnen.
 
-Bereitschaftsdienst (Pikett-Dienst) *
+<sup>3</sup> Für Überzeiten des administrativen Personals werden die in der kantonalen Gesetzgebung vorgesehenen Kompensationen gewährt.
 
-Die Staatsanwälte der regionalen Ämter leisten nach einem Turnus Bereitschaftsdienst. Der Generalstaatsanwalt kann einen Bereitschaftsdienst auch
-für die Zentrale Staatsanwaltschaft vorsehen.
-1
+###### Art. 17 Unabhängigkeit und Vertrauenswürdigkeit
 
-Der Bereitschaftsdienst wird durch eine allgemeine Weisung des Generalstaatsanwalts sowie erforderlichenfalls durch Weisungen der Oberstaatsanwälte näher geregelt.
-2
+<sup>1</sup> Die Staatsanwälte unterlassen alles, was ihre Unabhängigkeit und Vertrauenswürdigkeit in Frage stellen kann.
 
-Art. 11
+<sup>2</sup> Sie vermeiden jeden Missbrauch ihrer Stellung für eigene oder für Interessen von ihnen nahestehenden Personen.
 
-Internationale Rechtshilfe
+<sup>3</sup> Sie dürfen insbesondere in ihrer Funktion keine nicht gebührenden Vorteile für sich oder ihnen nahestehende Personen annehmen.
 
-Der Generalstaatsanwalt erlässt Weisungen über die Anforderungen an
-Rechtshilfeersuchen in Fällen internationaler Rechtshilfe (Art. 16 EGStPO
-und 54 ff. StPO). *
-1
+###### Art. 18 Nebenbeschäftigungen
 
-Art. 12
+<sup>1</sup> Die Staatsanwälte widmen ihre ganze Arbeitszeit der Tätigkeit für die Staatsanwaltschaft.
 
-Nationale Rechtshilfe
+<sup>2</sup> Nebenerwerbstätigkeiten, wie die Übernahme eines Mandates als Schiedsrichter oder Gutachter, Berater- oder Lehrtätigkeit und dergleichen, bedürfen der Bewilligung des Büros der Staatsanwaltschaft.
 
-Nationale Rechtshilfebegehren werden grundsätzlich im direkten Geschäftsverkehr zwischen den beteiligten Staatsanwaltschaften ausgeführt
-(Art. 15 Abs. 1 EGStPO und Art. 46 StPO). *
-1
+<sup>3</sup> Die Bewilligung darf nicht erteilt werden, wenn durch die Tätigkeit das Ansehen der Institution beeinträchtigt wird.
 
-2
+<sup>4</sup> Ein Mandat für eine ständige Beratung von öffentlichen Körperschaften, privaten Unternehmungen oder Privatpersonen darf nicht bewilligt werden.
 
-Der Generalstaatsanwalt erlässt diesbezüglich nähere Weisungen.
+<sup>5</sup> Eine Bewilligung darf namentlich erteilt werden für die Arbeit an wissenschaftlichen Projekten, die nebenerwerbsweise Arbeit für öffentliche Körperschaften, die Mitarbeit in öffentlichen Kommissionen oder für besondere Untersuchungen im Interesse der Allgemeinheit, wie die Ausübung des Amtes eines ausserordentlichen Staatsanwalts in einem anderen Kanton oder im Bund, wenn dadurch die Arbeitsleistung für das Amt nicht leidet.
 
-Art. 13
+<sup>6</sup> Die Bewilligung für grössere oder länger dauernde Arbeiten kann jedoch von einer Reduktion der Arbeitszeit, von einer Beurlaubung oder von einer anderweitigen einvernehmlichen Lösung der Besoldungsfrage abhängig gemacht werden.
 
-Konflikte über die Zuständigkeit und den Gerichtsstand
+<sup>7</sup> Keiner Bewilligung bedürfen die Publikation von wissenschaftlichen Werken, die Beteiligung an wissenschaftlichen Projekten, die Referententätigkeit an wissenschaftlichen Veranstaltungen, die Mitarbeit in wissenschaftlichen Kommissionen oder an Konferenzen und die Rechtsberatung im Familienkreis oder von Privatpersonen aus Gefälligkeit sowie private künstlerische oder wissenschaftliche Tätigkeiten; durch solche Tätigkeiten darf die Arbeitsleistung für das Amt aber nicht leiden.
 
-Der Generalstaatsanwalt erlässt spezielle Weisungen über die Behandlung von Konflikten über die Zuständigkeit und den Gerichtsstand.
-1
+<sup>8</sup> Übersteigt die jährliche Nettoentschädigung für die Nebenbeschäftigungen 20 Prozent des jährlichen Nettobesoldungsbetrages, so ist der Mehrbetrag der Staatskasse abzuliefern. Diese Ablieferungspflicht gilt nicht für die Entschädigung von Arbeiten, die bei Beurlaubung oder Teilzeitbeschäftigung in der Freizeit geleistet werden, oder für Urheberrechte und Lizenzgebühren aus privater künstlerischer oder wissenschaftlicher Tätigkeit. \*
 
-Er entscheidet in innerkantonalen Konflikten über den Gerichtsstand zwischen den regionalen Ämtern (Art. 40 Abs. 1 StPO und Art. 7 Bst. c EGStPO).
-2
+###### Art. 18a \* Register der Interessenverbindungen \*
 
-Art. 14
+<sup>1</sup> Das Register der Interessenverbindungen der Magistraten der Staatsanwaltschaft umfasst: \*
 
-Dossierverwaltung, Dossierführung und Buchhaltung
+- a) seine Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und des öffentlichen Rechts;
+- b) die Funktionen, die er in Kommissionen oder anderen Organen der Eidgenossenschaft, des Kantons und der Gemeinde ausübt;
+- c) die Nebenbeschäftigungen.
 
-Der Generalstaatsanwalt bestimmt in den Weisungen, wie die Dossiers zu
-verwalten und zu führen sind. Er erlässt Weisungen für die Buchhaltung in
-den Ämtern.
-1
+<sup>2</sup> Allfällige Änderungen sind bei deren Eintreten bekannt zu geben.
 
-5
+<sup>3</sup> Mit der Unterschrift auf dem Formular der Interessenverbindungen bestätigen die Magistraten alle ihre Interssenverbindungen bekannt gegeben zu haben. Das Büro der Staatsanwaltschaft entscheidet in Zweifelsfällen über die gemeldeten Interessenverbindungen.
 
-173.101
-Art. 15
+<sup>4</sup> Das Register wird auf der offiziellen Seite der Staatsanwaltschaft des Kantons Wallis publiziert.
 
-Inspektion und Rechenschaftsablegung
+###### Art. 19 Kleidung
 
-Der Generalstaatsanwalt führt bei jedem Amt und bei jedem Staatsanwalt
-im Hinblick auf die Erstattung des Berichtes über die Amtsführung der
-Staatsanwaltschaft jährlich eine Inspektion durch.
-1
+<sup>1</sup> Bei Verfahrenshandlungen tragen die Staatsanwälte einen Strassenanzug, die Robe oder eine andere den Umständen angepasste Kleidung.
 
-Der inspizierte Staatsanwalt hat dabei über seine Amtsführung (Behandlung und Erledigung der Fälle, Dossierführung, interne Zusammenarbeit,
-Führung des Amtes usw.) umfassend Rechenschaft abzulegen.
-2
+<sup>2</sup> Die Bestimmungen der Gerichtsbehörden über die Kleidung bleiben vorbehalten.
 
-Der Generalstaatsanwalt kann weitere allgemeine oder punktuelle Kontrollen durchführen oder anordnen.
-3
+###### Art. 20 Administratives Personal - Sekretariat
 
-Art. 16
+<sup>1</sup> Jedes Amt verfügt über ein dem Publikum zugängliches Sekretariat, deren Führung der Amtsleitung obliegt.
 
-Arbeitszeit und Ferien
+<sup>2</sup> Das administrative Personal erledigt die administrativen Arbeiten des Amtes, die Führung, die Klassierung, die Überbringung, den Versand, die Buchhaltung und die Archivierung der Dossiers, die Protokollierung der Verfahrenshandlungen sowie die weiteren ihm von der Amtsleitung zugewiesenen Aufgaben. Der Anstellungsgrad beträgt in der Regel mindestens 40 Prozent.
 
-Die Amtsleitung ist verantwortlich für die Ferienregelung und den Ausgleich
-der Überzeit. Sie achtet darauf, dass der ordentliche Gang der Geschäfte
-des Amtes gewährleistet ist.
-1
+<sup>3</sup> Das Sekretariat der Zentralen Staatsanwaltschaft unterstützt den Generalstaatsanwalt in den Bereichen allgemeine Verwaltung, Personal, Räumlichkeiten, Ausrüstung, Informatik, Buchführung und Budgetplanung.
 
-Der Generalstaatsanwalt kann für das administrative Personal die Einführung einer Arbeitszeitkontrolle mittels Stempeluhren anordnen.
-2
+<sup>4</sup> Die Protokollierung der Verfahrenshandlungen wird unter der Verantwortung des Staatsanwalts grundsätzlich vom Sekretariatspersonal vorgenommen.
 
-Für Überzeiten des administrativen Personals werden die in der kantonalen
-Gesetzgebung vorgesehenen Kompensationen gewährt.
-3
+<sup>5</sup> Der Staatsanwalt kann für die Protokollierung unmittelbar die sachbearbeitenden Polizisten beiziehen.
 
-Art. 17
+<sup>6</sup> Die Amtsleitung kann ein Mitglied des administrativen Personals mit der Leitung des Sekretariats betrauen und dem administrativen Personal besondere Aufgaben übertragen (wie Empfangsdienst, Buchhaltung, Zahlungswesen, Statistik, Informatik, Protokollierung, Archivierung, Weibeldienst, Logistik usw.).
 
-Unabhängigkeit und Vertrauenswürdigkeit
+<sup>7</sup> Das Büro der Staatsanwaltschaft kann im Rahmen der bewilligten Stellen über die Anstellung von spezialisiertem Personal entscheiden (wie in den Bereichen Informatik, Hausdienst oder Buchprüfung).
 
-Die Staatsanwälte unterlassen alles, was ihre Unabhängigkeit und Vertrauenswürdigkeit in Frage stellen kann.
-1
+<sup>8</sup> Für dringende Einsätze (Pikett-Einsätze) kann das administrative Personal jederzeit zur Arbeit aufgeboten werden.
 
-Sie vermeiden jeden Missbrauch ihrer Stellung für eigene oder für Interessen von ihnen nahestehenden Personen.
-2
+<sup>9</sup> Für das administrative Personal gelten die kantonalen Bestimmungen über die Beamten und Angestellten des Staates Wallis.
 
-Sie dürfen insbesondere in ihrer Funktion keine nicht gebührenden Vorteile
-für sich oder ihnen nahestehende Personen annehmen.
-3
+###### Art. 20a \* Schutz gegen Drohungen und Angriffe sowie Rechtsschutz
 
-Art. 18
+<sup>1</sup> Das Büro der Staatsanwaltschaft trifft alle notwendigen Massnahmen zum Schutz von Magistraten und Mitarbeitern, die aufgrund vorschriftsmässiger Ausübung ihrer Funktion Drohungen oder Angriffen ausgesetzt sind.
 
-Nebenbeschäftigungen
+<sup>2</sup> Auf Antrag können die Verfahrenskosten und Anwaltshonorare, die einem Magistraten oder einem Mitarbeiter aufgrund eines zivil-, straf-, verwaltungs- oder disziplinarrechtlichen Verfahrens entstehen, das von Dritten gegen ihn wegen Tatsachen im Zusammenhang mit seiner beruflichen Tätigkeit eingeleitet wurde, von der Staatsanwaltschaft übernommen werden. Dasselbe gilt, wenn die angemessene Verteidigung der Interessen eines Magistraten oder Mitarbeiters, der bedroht oder angegriffen wurde, die Einleitung eines Gerichtsverfahrens erfordert.
 
-Die Staatsanwälte widmen ihre ganze Arbeitszeit der Tätigkeit für die
-Staatsanwaltschaft.
-1
+<sup>3</sup> Der Magistrat oder Mitarbeiter richtet sein Gesuch um Kostenübernahme an das Büro der Staatsanwaltschaft. Das Gesuch enthält insbesondere eine detaillierte Beschreibung des Sachverhalts sowie sämtliche zweckdienlichen Unterlagen, andernfalls tritt das Büro der Staatsanwaltschaft darauf nicht ein. Die Übernahme der Verfahrenskosten und Anwaltshonorare erfolgt in der Regel in Form von Vorschüssen während des Verfahrens gestützt auf einen Entscheid des Büros der Staatsanwaltschaft. Die Magistraten oder Mitarbeiter informieren das Büro der Staatsanwaltschaft über den Verlauf des Verfahrens und übermitteln ihm alle Verfügungen, Urteile oder Entscheide, die im Verfahren ergangen sind, für das die Staatsanwaltschaft die Verfahrenskosten und Anwaltshonorare übernimmt.
 
-Nebenerwerbstätigkeiten, wie die Übernahme eines Mandates als Schiedsrichter oder Gutachter, Berater- oder Lehrtätigkeit und dergleichen, bedürfen
-der Bewilligung des Büros der Staatsanwaltschaft.
-2
+<sup>4</sup> Die Kosten dieses Rechtsschutzes werden dem Magistraten oder Mitarbeiter ganz oder teilweise auferlegt, wenn er seine Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat.
 
-Die Bewilligung darf nicht erteilt werden, wenn durch die Tätigkeit das Ansehen der Institution beeinträchtigt wird.
-3
+# 3 Aufsicht und einheitliche Kriminalitätsbekämpfung
 
-6
+###### Art. 21 Vorkontrolle von Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie von Strafbefehlen
 
-173.101
-Ein Mandat für eine ständige Beratung von öffentlichen Körperschaften,
-privaten Unternehmungen oder Privatpersonen darf nicht bewilligt werden.
-4
+<sup>1</sup> Die Genehmigung von Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie von Strafbefehlen durch die Amtsleitung (Art. 36 EGStPO) hat innert zehn Tagen zu erfolgen.
 
-Eine Bewilligung darf namentlich erteilt werden für die Arbeit an wissenschaftlichen Projekten, die nebenerwerbsweise Arbeit für öffentliche Körperschaften, die Mitarbeit in öffentlichen Kommissionen oder für besondere Untersuchungen im Interesse der Allgemeinheit, wie die Ausübung des Amtes
-eines ausserordentlichen Staatsanwalts in einem anderen Kanton oder im
-Bund, wenn dadurch die Arbeitsleistung für das Amt nicht leidet.
-5
+<sup>2</sup> Die Genehmigung ist ins Aktendossier aufzunehmen.
 
-Die Bewilligung für grössere oder länger dauernde Arbeiten kann jedoch
-von einer Reduktion der Arbeitszeit, von einer Beurlaubung oder von einer
-anderweitigen einvernehmlichen Lösung der Besoldungsfrage abhängig gemacht werden.
-6
+<sup>3</sup> Die Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie die Strafbefehle dürfen erst eröffnet werden, wenn die Genehmigung erteilt ist.
 
-Keiner Bewilligung bedürfen die Publikation von wissenschaftlichen Werken, die Beteiligung an wissenschaftlichen Projekten, die Referententätigkeit
-an wissenschaftlichen Veranstaltungen, die Mitarbeit in wissenschaftlichen
-Kommissionen oder an Konferenzen und die Rechtsberatung im Familienkreis oder von Privatpersonen aus Gefälligkeit sowie private künstlerische
-oder wissenschaftliche Tätigkeiten; durch solche Tätigkeiten darf die Arbeitsleistung für das Amt aber nicht leiden.
-7
+###### Art. 22 Strafmasse und Verfolgungsprioritäten
 
-Übersteigt die jährliche Nettoentschädigung für die Nebenbeschäftigungen
-20 Prozent des jährlichen Nettobesoldungsbetrages, so ist der Mehrbetrag
-der Staatskasse abzuliefern. Diese Ablieferungspflicht gilt nicht für die Entschädigung von Arbeiten, die bei Beurlaubung oder Teilzeitbeschäftigung in
-der Freizeit geleistet werden, oder für Urheberrechte und Lizenzgebühren
-aus privater künstlerischer oder wissenschaftlicher Tätigkeit. *
-8
+<sup>1</sup> Der Generalstaatsanwalt erlässt zur Gewährleistung einer einheitlichen Kriminalitätsbekämpfung (Art. 6 Abs. 1 EGStPO) Empfehlungen für Strafmasse bei Massendelikten (wie Strassenverkehr, Betäubungsmittel, Ausländerrecht, Internet-Pornographie usw.).
 
-Art. 18a * Register der Interessenverbindungen *
-Das Register der Interessenverbindungen der Magistraten der Staatsanwaltschaft umfasst: *
-1
+<sup>2</sup> Er folgt dabei den Strafmassempfehlungen nationaler Institutionen, namentlich der Schweizerischen Staatsanwälte-Konferenz (SSK) oder der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und –direktoren (KKJPD). \*
 
-a)
+<sup>3</sup> Der Generalstaatsanwalt kann allgemeine Verfolgungsprioritäten festlegen.
 
-b)
-c)
-2
+# 4 Akteneinsicht, Mitteilungen an Aufsichtsbehörden und Beziehung zu den Medien
 
-seine Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und
-des öffentlichen Rechts;
-die Funktionen, die er in Kommissionen oder anderen Organen der
-Eidgenossenschaft, des Kantons und der Gemeinde ausübt;
-die Nebenbeschäftigungen.
+###### Art. 23 Akteneinsicht, Mitteilungen gegenüber Aufsichtsbehörden über Aufsichtstatbestände
 
-Allfällige Änderungen sind bei deren Eintreten bekannt zu geben.
+<sup>1</sup> Die Staatsanwaltschaft kann Behörden, die Strafakten für die Erfüllung ihrer gesetzlichen Aufsichtspflicht benötigen, auf das behördliche Akteneinsichtsrecht nach Artikel 101 Absatz 2 StPO hinweisen.
 
-7
+<sup>2</sup> Der Entscheid über die Akteneinsicht (Art. 102 und 108 StPO) oder über die Mitteilung an eine andere Behörde (Art. 75 StPO und 22 Abs. 3 Gesetz betreffend die Information der Öffentlichkeit, den Datenschutz und die Archivierung; GIDA) ergeht in der Regel in Form einer beschwerdefähigen Verfügung (Art. 80 und 393 StPO). \*
 
-173.101
-Mit der Unterschrift auf dem Formular der Interessenverbindungen bestätigen die Magistraten alle ihre Interssenverbindungen bekannt gegeben zu
-haben. Das Büro der Staatsanwaltschaft entscheidet in Zweifelsfällen über
-die gemeldeten Interessenverbindungen.
-3
+###### Art. 24 Orientierung der Öffentlichkeit
 
-Das Register wird auf der offiziellen Seite der Staatsanwaltschaft des
-Kantons Wallis publiziert.
-4
+<sup>1</sup> Die Orientierung der Öffentlichkeit richtet sich unter Vorbehalt der Geheimhaltungspflicht von Art. 73 StPO nach Art. 74 StPO und ergänzend nach der kantonalen Ausführungsgesetzgebung. Für die Orientierung von Teilen der Öffentlichkeit oder bestimmter Dritter gelten die gleichen Grundsätze.
 
-Art. 19
+<sup>2</sup> Die Orientierung erfolgt in der Regel durch die öffentliche Gerichtsverhandlung und die öffentliche Urteilverkündung. Wenn es das öffentliche Interesse in besonderen Fällen verlangt, kann eine Mitteilung an die Medien gemacht werden.
 
-Kleidung
+<sup>3</sup> Die Orientierung der Öffentlichkeit liegt in der alleinigen Zuständigkeit des Generalstaatsanwalts. Er kann sie einem Oberstaatsanwalt oder dem verfahrensleitenden Staatsanwalt delegieren.
 
-Bei Verfahrenshandlungen tragen die Staatsanwälte einen Strassenanzug,
-die Robe oder eine andere den Umständen angepasste Kleidung.
-1
+<sup>4</sup> Ist ein Fall dem Strafgericht überwiesen oder bei der Beschwerdeinstanz oder dem Zwangsmassnahmegericht hängig, geht die Informationshoheit auf das Gericht über.
 
-Die Bestimmungen der Gerichtsbehörden über die Kleidung bleiben vorbehalten.
-2
+<sup>5</sup> Erweist es sich als erforderlich, dass über die Überweisung eines Falles an das Gericht (Art. 327 StPO) orientiert wird, ist hiefür in der Regel die Staatsanwaltschaft zuständig. Diese übermittelt die Medienmitteilung auch dem angerufenen Gericht.
 
-Art. 20
+<sup>6</sup> Der Generalstaatsanwalt erlässt über die Orientierung der Öffentlichkeit nähere Richtlinien.
 
-Administratives Personal - Sekretariat
+# 5 Archivierung
 
-Jedes Amt verfügt über ein dem Publikum zugängliches Sekretariat, deren
-Führung der Amtsleitung obliegt.
-1
+###### Art. 25 Organisation der Archive
 
-Das administrative Personal erledigt die administrativen Arbeiten des
-Amtes, die Führung, die Klassierung, die Überbringung, den Versand, die
-Buchhaltung und die Archivierung der Dossiers, die Protokollierung der Verfahrenshandlungen sowie die weiteren ihm von der Amtsleitung zugewiesenen Aufgaben. Der Anstellungsgrad beträgt in der Regel mindestens 40 Prozent.
-2
+<sup>1</sup> Die Ämter der Staatsanwaltschaft archivieren die Dossiers der abgeschlossenen Strafverfahren sowie die Verwaltungsakten, die für die Geschichte der Staatsanwaltschaft von Nutzen sind und von dieser nicht mehr dauernd benötigt werden.
 
-Das Sekretariat der Zentralen Staatsanwaltschaft unterstützt den Generalstaatsanwalt in den Bereichen allgemeine Verwaltung, Personal, Räumlichkeiten, Ausrüstung, Informatik, Buchführung und Budgetplanung.
-3
+<sup>2</sup> Die reglementarischen Bestimmungen des Kantonsgerichts über die Archivierung der an die Gerichte überwiesenen Fälle bleiben vorbehalten.
 
-Die Protokollierung der Verfahrenshandlungen wird unter der Verantwortung des Staatsanwalts grundsätzlich vom Sekretariatspersonal vorgenommen.
-4
+<sup>3</sup> Die auf elektronischen Datenträgern erfassten Daten werden durch das Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 geregelt.
 
-Der Staatsanwalt kann für die Protokollierung unmittelbar die sachbearbeitenden Polizisten beiziehen.
-5
+<sup>4</sup> Die Amtsleitung weist die Archivierung der abgeschlossenen Dossiers dem administrativen Personal zu. Der dossierführende Staatsanwalt überwacht die Archivierung.
 
-Die Amtsleitung kann ein Mitglied des administrativen Personals mit der
-Leitung des Sekretariats betrauen und dem administrativen Personal besondere Aufgaben übertragen (wie Empfangsdienst, Buchhaltung, Zahlungswesen, Statistik, Informatik, Protokollierung, Archivierung, Weibeldienst, Logistik usw.).
-6
+<sup>5</sup> Der Generalstaatsanwalt:
 
-8
+- a) kontrolliert die Anwendung der Vorschriften über die Archivierung;
+- b) erlässt die zur Vollziehung der Archivierungsvorschriften erforderlichen Weisungen und Massnahmen;
+- c) \* konsultiert soweit erforderlich das Staatsarchiv des Kantons Wallis als spezialisiertes Organ.
 
-173.101
-Das Büro der Staatsanwaltschaft kann im Rahmen der bewilligten Stellen
-über die Anstellung von spezialisiertem Personal entscheiden (wie in den
-Bereichen Informatik, Hausdienst oder Buchprüfung).
-7
+###### Art. 26 Aufbewahrungsdauer \*
 
-Für dringende Einsätze (Pikett-Einsätze) kann das administrative Personal
-jederzeit zur Arbeit aufgeboten werden.
-8
+<sup>1</sup> Grundsätzlich werden die Akten mindestens bis zum Ablauf der Verfolgungs- und Vollstreckungsverjährung aufbewahrt (Art. 103 Abs. 1 StPO). \*
 
-Für das administrative Personal gelten die kantonalen Bestimmungen über
-die Beamten und Angestellten des Staates Wallis.
-9
+- a) \* …
+- b) \* …
+- c) \* …
 
-3 Aufsicht und einheitliche Kriminalitätsbekämpfung
-Art. 21
+<sup>2</sup> Folgende Strafakten sind auf jeden Fall in den Archiven der Staatsanwaltschaft während 20 Jahren ab dem rechtskräftigen Abschluss des Verfahrens zu hinterlegen: \*
 
-Vorkontrolle von Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie von Strafbefehlen
+- a) \* die Akten der Verfahren, welche mit Nichtanhandnahme, Einstellung oder Strafbefehl abgeschlossenen wurden und die nicht an die Parteien zurückgesandt wurden (Art. 103 Abs. 2 StPO);
+- b) \* die Akten der Verfahren, welche mit selbständigen nachträglichen Entscheiden abgeschlossen wurden (Art. 363 Abs. 2 StPO);
+- c) \* Akten in Verfahren zur Abgrenzung der Zuständigkeit und zur Festsetzung des Gerichtsstandes sowie in Rechtshilfeverfahren erstellt worden sind.
 
-Die Genehmigung von Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie von Strafbefehlen durch die Amtsleitung (Art. 36 EGStPO) hat innert zehn Tagen zu erfolgen.
-1
+<sup>3</sup> Falls die Akten archivwürdig sind, sind diejenigen Strafverfahren während 30 Jahren zu archivieren, welche einen historischen oder wissenschaftlichen Wert haben. Einen solchen Wert haben Akten, welche Morde betreffen sowie sämtliche Verfahren, welche eine Verjährung von 30 Jahren haben. \*
 
-2
+<sup>4</sup> Unverjährbare Verfahren haben eine eigene archivarische Behandlung. Sie haben eine unbegrenzte Aufbewahrungsdauer, damit eine jederzeitige Wiederaufnahme möglich ist. \*
 
-Die Genehmigung ist ins Aktendossier aufzunehmen.
+<sup>5</sup> Für die Geschichte und Entwicklung der Staatsanwaltschaft wichtige administrative Akten werden dann archiviert, wenn sie archivwürdig sind. \*
 
-Die Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie
-die Strafbefehle dürfen erst eröffnet werden, wenn die Genehmigung erteilt
-ist.
-3
+###### Art. 27 Vernichtung oder Überführung ins Kantonsarchiv \*
 
-Art. 22
+<sup>1</sup> Nach Ablauf der Aufbewahrungsdauer gemäss Artikel 26 des vorliegenden Reglements sind diejenigen Akten, welche nicht ans Staatsarchiv übermittelt werden müssen zu vernichten. \*
 
-Strafmasse und Verfolgungsprioritäten
+<sup>2</sup> Ausser die durch Strafbefehl erledigten Verfahren, sind archivwürde Verfahren, nach einer Aufbewahrungsdauer von 30 Jahren dem Staatsarchiv zu übermitteln (Art. 42 GIDA). \*
 
-Der Generalstaatsanwalt erlässt zur Gewährleistung einer einheitlichen Kriminalitätsbekämpfung (Art. 6 Abs. 1 EGStPO) Empfehlungen für Strafmasse
-bei Massendelikten (wie Strassenverkehr, Betäubungsmittel, Ausländerrecht, Internet-Pornographie usw.).
-1
+<sup>3</sup> Verfahren, welche durch Strafbefehl erledigt wurden, sind nach einer Aufbewahrungsdauer von 20 Jahren für ordentliche Verfahren und nach 30 Jahren bei archivwürdigen Verfahren zu vernichten. \*
 
-Er folgt dabei den Strafmassempfehlungen nationaler Institutionen, namentlich der Schweizerischen Staatsanwälte-Konferenz (SSK) oder der
-Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und –direktoren
-(KKJPD). *
-2
+<sup>4</sup> Die Vernichtung sämtlicher Verfahrensakten unterliegen der Bewilligung durch das Staatsarchiv Wallis. \*
 
-3
+<sup>5</sup> Aus historischen Gründen, wird eine Auswahl von Verfahrensakten ins Staatsarchiv Wallis nach der Aufbewahrungsdauer, gemäss Artikel 26 des vorliegenden Reglements. Es handelt sich dabei um die ersten 5 Verfahrensakten von jedem Monat von jedem Amt unabhängig von der Art des Verfahrens. Die an die Gerichte übermittelten Verfahren sind in dieser Auswahl nicht enthalten. \*
 
-Der Generalstaatsanwalt kann allgemeine Verfolgungsprioritäten festlegen.
+###### Art. 28 Einsichtnahme in die archivierten Akten
 
-9
+<sup>1</sup> Für die Einsicht in die Akten der laufenden Verfahren gelten die Bestimmungen der Strafprozessordnung.
 
-173.101
-4 Akteneinsicht, Mitteilungen an Aufsichtsbehörden und
-Beziehung zu den Medien
-Art. 23
+<sup>2</sup> Für die Einsichtnahme in die archivierten Akten gelten die Bestimmungen der Artikel 369 StGB und Artikel 103 StPO sowie des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008.
 
-Akteneinsicht, Mitteilungen gegenüber Aufsichtsbehörden über
-Aufsichtstatbestände
+# 6 Entrée en vigueur
 
-Die Staatsanwaltschaft kann Behörden, die Strafakten für die Erfüllung ihrer gesetzlichen Aufsichtspflicht benötigen, auf das behördliche Akteneinsichtsrecht nach Artikel 101 Absatz 2 StPO hinweisen.
-1
+###### Art. 29 Inkrafttreten
 
-Der Entscheid über die Akteneinsicht (Art. 102 und 108 StPO) oder über
-die Mitteilung an eine andere Behörde (Art. 75 StPO und 22 Abs. 3 Gesetz
-betreffend die Information der Öffentlichkeit, den Datenschutz und die Archivierung; GIDA) ergeht in der Regel in Form einer beschwerdefähigen Verfügung (Art. 80 und 393 StPO). *
-2
+<sup>1</sup> Das vorliegende Reglement tritt am 3. Januar 2011 in Kraft.
 
-Art. 24
+CSW BO/Abl. 2/2011
 
-Orientierung der Öffentlichkeit
+# Änderungstabelle - Nach Beschluss
 
-Die Orientierung der Öffentlichkeit richtet sich unter Vorbehalt der Geheimhaltungspflicht von Art. 73 StPO nach Art. 74 StPO und ergänzend nach der
-kantonalen Ausführungsgesetzgebung. Für die Orientierung von Teilen der
-Öffentlichkeit oder bestimmter Dritter gelten die gleichen Grundsätze.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 03.01.2011 | 03.01.2011 | Erlass | Erstfassung | BO/Abl. 2/2011 |
+| 01.06.2017 | 01.06.2017 | Art. 2a | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2b | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2c | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2d | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 18a | eingefügt | BO/Abl. 24/2017 |
+| 01.09.2021 | 01.09.2021 | Art. 2d Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 5 Abs. 4 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 10 | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 11 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18 Abs. 8 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18a | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18a Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 22 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 23 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 25 Abs. 5, c) | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1, a) | aufgehoben | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1, b) | aufgehoben | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1, c) | aufgehoben | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2, a) | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2, b) | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2, c) | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 3 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 4 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 5 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 3 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 4 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 5 | eingefügt | RO/AGS 2021-154 |
+| 01.12.2022 | 01.12.2022 | Art. 20a | eingefügt | RO/AGS 2022-096 |
 
-Die Orientierung erfolgt in der Regel durch die öffentliche Gerichtsverhandlung und die öffentliche Urteilverkündung. Wenn es das öffentliche Interesse
-in besonderen Fällen verlangt, kann eine Mitteilung an die Medien gemacht
-werden.
-2
+# Änderungstabelle - Nach Artikel
 
-Die Orientierung der Öffentlichkeit liegt in der alleinigen Zuständigkeit des
-Generalstaatsanwalts. Er kann sie einem Oberstaatsanwalt oder dem verfahrensleitenden Staatsanwalt delegieren.
-3
-
-Ist ein Fall dem Strafgericht überwiesen oder bei der Beschwerdeinstanz
-oder dem Zwangsmassnahmegericht hängig, geht die Informationshoheit
-auf das Gericht über.
-4
-
-Erweist es sich als erforderlich, dass über die Überweisung eines Falles an
-das Gericht (Art. 327 StPO) orientiert wird, ist hiefür in der Regel die Staatsanwaltschaft zuständig. Diese übermittelt die Medienmitteilung auch dem
-angerufenen Gericht.
-5
-
-Der Generalstaatsanwalt erlässt über die Orientierung der Öffentlichkeit
-nähere Richtlinien.
-6
-
-10
-
-173.101
-5 Archivierung
-Art. 25
-
-Organisation der Archive
-
-Die Ämter der Staatsanwaltschaft archivieren die Dossiers der abgeschlossenen Strafverfahren sowie die Verwaltungsakten, die für die Geschichte der
-Staatsanwaltschaft von Nutzen sind und von dieser nicht mehr dauernd benötigt werden.
-1
-
-Die reglementarischen Bestimmungen des Kantonsgerichts über die Archivierung der an die Gerichte überwiesenen Fälle bleiben vorbehalten.
-2
-
-Die auf elektronischen Datenträgern erfassten Daten werden durch das
-Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 geregelt.
-3
-
-Die Amtsleitung weist die Archivierung der abgeschlossenen Dossiers dem
-administrativen Personal zu. Der dossierführende Staatsanwalt überwacht
-die Archivierung.
-4
-
-5
-
-Der Generalstaatsanwalt:
-
-a)
-b)
-c) *
-
-kontrolliert die Anwendung der Vorschriften über die Archivierung;
-erlässt die zur Vollziehung der Archivierungsvorschriften erforderlichen
-Weisungen und Massnahmen;
-konsultiert soweit erforderlich das Staatsarchiv des Kantons Wallis als
-spezialisiertes Organ.
-
-Art. 26
-
-Aufbewahrungsdauer *
-
-Grundsätzlich werden die Akten mindestens bis zum Ablauf der Verfolgungs- und Vollstreckungsverjährung aufbewahrt (Art. 103 Abs. 1 StPO). *
-1
-
-a) * …
-b) * …
-c) * …
-Folgende Strafakten sind auf jeden Fall in den Archiven der Staatsanwaltschaft während 20 Jahren ab dem rechtskräftigen Abschluss des Verfahrens
-zu hinterlegen: *
-2
-
-a) * die Akten der Verfahren, welche mit Nichtanhandnahme, Einstellung
-oder Strafbefehl abgeschlossenen wurden und die nicht an die Parteien zurückgesandt wurden (Art. 103 Abs. 2 StPO);
-b) * die Akten der Verfahren, welche mit selbständigen nachträglichen Entscheiden abgeschlossen wurden (Art. 363 Abs. 2 StPO);
-11
-
-173.101
-c) *
-
-Akten in Verfahren zur Abgrenzung der Zuständigkeit und zur Festsetzung des Gerichtsstandes sowie in Rechtshilfeverfahren erstellt worden sind.
-
-Falls die Akten archivwürdig sind, sind diejenigen Strafverfahren während
-30 Jahren zu archivieren, welche einen historischen oder wissenschaftlichen
-Wert haben. Einen solchen Wert haben Akten, welche Morde betreffen sowie sämtliche Verfahren, welche eine Verjährung von 30 Jahren haben. *
-3
-
-Unverjährbare Verfahren haben eine eigene archivarische Behandlung. Sie
-haben eine unbegrenzte Aufbewahrungsdauer, damit eine jederzeitige Wiederaufnahme möglich ist. *
-4
-
-Für die Geschichte und Entwicklung der Staatsanwaltschaft wichtige
-administrative Akten werden dann archiviert, wenn sie archivwürdig sind. *
-5
-
-Art. 27
-
-Vernichtung oder Überführung ins Kantonsarchiv *
-
-Nach Ablauf der Aufbewahrungsdauer gemäss Artikel 26 des vorliegenden
-Reglements sind diejenigen Akten, welche nicht ans Staatsarchiv übermittelt
-werden müssen zu vernichten. *
-1
-
-Ausser die durch Strafbefehl erledigten Verfahren, sind archivwürde Verfahren, nach einer Aufbewahrungsdauer von 30 Jahren dem Staatsarchiv zu
-übermitteln (Art. 42 GIDA). *
-2
-
-Verfahren, welche durch Strafbefehl erledigt wurden, sind nach einer Aufbewahrungsdauer von 20 Jahren für ordentliche Verfahren und nach 30
-Jahren bei archivwürdigen Verfahren zu vernichten. *
-3
-
-Die Vernichtung sämtlicher Verfahrensakten unterliegen der Bewilligung
-durch das Staatsarchiv Wallis. *
-4
-
-Aus historischen Gründen, wird eine Auswahl von Verfahrensakten ins
-Staatsarchiv Wallis nach der Aufbewahrungsdauer, gemäss Artikel 26 des
-vorliegenden Reglements. Es handelt sich dabei um die ersten 5 Verfahrensakten von jedem Monat von jedem Amt unabhängig von der Art des
-Verfahrens. Die an die Gerichte übermittelten Verfahren sind in dieser Auswahl nicht enthalten. *
-5
-
-Art. 28
-
-Einsichtnahme in die archivierten Akten
-
-Für die Einsicht in die Akten der laufenden Verfahren gelten die Bestimmungen der Strafprozessordnung.
-1
-
-12
-
-173.101
-Für die Einsichtnahme in die archivierten Akten gelten die Bestimmungen
-der Artikel 369 StGB und Artikel 103 StPO sowie des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9.
-Oktober 2008.
-2
-
-6 Entrée en vigueur
-Art. 29
-1
-
-Inkrafttreten
-
-Das vorliegende Reglement tritt am 3. Januar 2011 in Kraft.
-
-13
-
-173.101
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-03.01.2011
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-
-14
-
-Inkrafttreten
-03.01.2011
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-
-Element
-Erlass
-Art. 2a
-Art. 2b
-Art. 2c
-Art. 2d
-Art. 18a
-Art. 2d Abs. 1
-Art. 5 Abs. 4
-Art. 10
-Art. 11 Abs. 1
-Art. 12 Abs. 1
-Art. 18 Abs. 8
-Art. 18a
-Art. 18a Abs. 1
-Art. 22 Abs. 2
-Art. 23 Abs. 2
-Art. 25 Abs. 5, c)
-Art. 26
-Art. 26 Abs. 1
-Art. 26 Abs. 1, a)
-Art. 26 Abs. 1, b)
-Art. 26 Abs. 1, c)
-Art. 26 Abs. 2
-Art. 26 Abs. 2, a)
-Art. 26 Abs. 2, b)
-Art. 26 Abs. 2, c)
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-Art. 27
-Art. 27 Abs. 1
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 27 Abs. 4
-Art. 27 Abs. 5
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 2/2011
-BO/Abl. 24/2017
-BO/Abl. 24/2017
-BO/Abl. 24/2017
-BO/Abl. 24/2017
-BO/Abl. 24/2017
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-
-173.101
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2a
-Art. 2b
-Art. 2c
-Art. 2d
-Art. 2d Abs. 1
-Art. 5 Abs. 4
-Art. 10
-Art. 11 Abs. 1
-Art. 12 Abs. 1
-Art. 18 Abs. 8
-Art. 18a
-Art. 18a
-Art. 18a Abs. 1
-Art. 22 Abs. 2
-Art. 23 Abs. 2
-Art. 25 Abs. 5, c)
-Art. 26
-Art. 26 Abs. 1
-Art. 26 Abs. 1, a)
-Art. 26 Abs. 1, b)
-Art. 26 Abs. 1, c)
-Art. 26 Abs. 2
-Art. 26 Abs. 2, a)
-Art. 26 Abs. 2, b)
-Art. 26 Abs. 2, c)
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-Art. 27
-Art. 27 Abs. 1
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 27 Abs. 4
-Art. 27 Abs. 5
-
-Beschluss
-03.01.2011
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.06.2017
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-
-Inkrafttreten
-03.01.2011
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.06.2017
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-01.09.2021
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 2/2011
-BO/Abl. 24/2017
-BO/Abl. 24/2017
-BO/Abl. 24/2017
-BO/Abl. 24/2017
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-BO/Abl. 24/2017
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-RO/AGS 2021-154
-
-15
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 03.01.2011 | 03.01.2011 | Erstfassung | BO/Abl. 2/2011 |
+| Art. 2a | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2b | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2c | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2d | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2d Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 5 Abs. 4 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 10 | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 11 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 12 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 18 Abs. 8 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 18a | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 18a | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 18a Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 20a | 01.12.2022 | 01.12.2022 | eingefügt | RO/AGS 2022-096 |
+| Art. 22 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 23 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 25 Abs. 5, c) | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 1, a) | 01.09.2021 | 01.09.2021 | aufgehoben | RO/AGS 2021-154 |
+| Art. 26 Abs. 1, b) | 01.09.2021 | 01.09.2021 | aufgehoben | RO/AGS 2021-154 |
+| Art. 26 Abs. 1, c) | 01.09.2021 | 01.09.2021 | aufgehoben | RO/AGS 2021-154 |
+| Art. 26 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 2, a) | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 2, b) | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 2, c) | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 3 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 4 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 5 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 27 | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 27 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 27 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 27 Abs. 3 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 27 Abs. 4 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 27 Abs. 5 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
