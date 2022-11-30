@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.23"
 title: "Verordnung über die Koordination und die Zusammenarbeit im Bereich des Bevölkerungsschutzes (Risikoanalyse und Prävention)"
 lang: "de"
-version: "2011-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.23/versions/5258/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.23/versions/7632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6460"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Koordination und die Zusammenarbeit im Bereich des Bevölkerungsschutzes (Risikoanalyse und Prävention)
 
-vom 22.02.2011 (Fassung in Kraft getreten am 01.04.2011)
+vom 22.02.2011 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -32,11 +32,11 @@ beschliesst:
 - a) Gravitative Naturgefahren (Hochwasser, Lawinen, Erdrutsche): Naturgefahrenkommission, die dafür die in ihr vertretenen Einheiten beizieht;
 - b) Unwetter (Orkane, starke Niederschläge): Kantonale Gebäudeversicherung;
 - c) Hitzewelle: Kantonsarztamt;
-- d) Dürre: Amt für Bevölkerungsschutz und Militär, das dafür über eine Koordinationsgruppe verfügt, in der die betroffenen Einheiten vertreten sind;
+- d) Dürre: Amt für zivile Sicherheit und Militär, das dafür über eine Koordinationsgruppe verfügt, in der die betroffenen Einheiten vertreten sind;
 - e) Erdbeben: Kantonale Gebäudeversicherung;
 - f) Störfälle im Sinne der Umweltschutzgesetzgebung des Bundes (stationäre Anlagen und Verkehrswege): Amt für Umwelt, das dafür über die Koordinationsgruppe für Störfälle KOST verfügt;
-- g) ABC-Ereignisse (nuklear, radiologisch, biologisch, chemisch): Amt für Bevölkerungsschutz und Militär, das dafür die Fachleute des Amtes für Umwelt und der Hochschulen beizieht;
-- h) Netzausfälle und Versorgungsunterbrüche (Elektrizität, Erdgas, Informatik- und Telekommunikationsnetze): Amt für Bevölkerungsschutz und Militär, das dafür die Betreiber beizieht.
+- g) ABC-Ereignisse (nuklear, radiologisch, biologisch, chemisch): Amt für zivile Sicherheit und Militär, das dafür die Fachleute des Amtes für Umwelt und der Hochschulen beizieht;
+- h) Netzausfälle und Versorgungsunterbrüche (Elektrizität, Erdgas, Informatik- und Telekommunikationsnetze): Amt für zivile Sicherheit und Militär, das dafür die Betreiber beizieht.
 
 ###### Art. 2 Zusammenarbeit mit den Führungsorganen
 
@@ -46,7 +46,7 @@ beschliesst:
 
 ###### Art. 3 Risikobeobachtungsstelle
 
-<sup>1</sup> Das Amt für Bevölkerungsschutz und Militär nimmt bei der Beobachtung und Beurteilung der Risiken eine allgemeine Aufsichts- und Koordinationsfunktion wahr.
+<sup>1</sup> Das Amt für zivile Sicherheit und Militär nimmt bei der Beobachtung und Beurteilung der Risiken eine allgemeine Aufsichts- und Koordinationsfunktion wahr.
 
 <sup>2</sup> Aufgrund der Informationen, die es von den Fachstellen erhält, erstellt es periodisch eine Gesamtsicht der Risiken, denen die Bevölkerung und deren Lebensgrundlagen ausgesetzt sind.
 
@@ -73,9 +73,17 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 22.02.2011 | Erlass | Grunderlass | 01.04.2011 | 2011_017 |
+| 08.11.2022 | Art. 1 Abs. 2, d) | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 1 Abs. 2, g) | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 1 Abs. 2, h) | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 3 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.02.2011 | 01.04.2011 | 2011_017 |
+| Art. 1 Abs. 2, d) | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 1 Abs. 2, g) | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 1 Abs. 2, h) | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 3 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |

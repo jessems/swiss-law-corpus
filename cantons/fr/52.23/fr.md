@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.23"
 title: "Verordnung über die Koordination und die Zusammenarbeit im Bereich des Bevölkerungsschutzes (Risikoanalyse und Prävention)"
 lang: "fr"
-version: "2011-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.23/versions/5258/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.23/versions/7632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6460"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la coordination et la collaboration dans le domaine de la protection de la population (analyse des risques et prévention)
 
-du 22.02.2011 (version entrée en vigueur le 01.04.2011)
+du 22.02.2011 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -32,11 +32,11 @@ Arrête:
 - a) Dangers naturels gravitaires (crues, avalanches, mouvements de terrain): la Commission des dangers naturels, qui dispose à cet effet de la collaboration des unités qui y sont représentées;
 - b) Intempéries (ouragans, précipitations violentes): l'Etablissement cantonal d'assurance des bâtiments;
 - c) Vague de chaleur (canicule): le Service du médecin cantonal;
-- d) Sécheresse: le Service de la protection de la population et des affaires militaires, qui dispose à cet effet d'un groupe de coordination réunissant les représentants des unités concernées;
+- d) Sécheresse: le Service de la sécurité civile et militaire, qui dispose à cet effet d'un groupe de coordination réunissant les représentants des unités concernées;
 - e) Séismes: l'Etablissement cantonal d'assurance des bâtiments;
 - f) Accidents majeurs, au sens de la législation fédérale sur la protection de l'environnement (installations stationnaires et voies de communication): le Service de l'environnement, qui dispose à cet effet du Groupe de coordination pour les accidents majeurs GROPAM;
-- g) Evénements ABC (nucléaire, radiologique, biologique, chimique): le Service de la protection de la population et des affaires militaires, qui dispose à cet effet de la collaboration des spécialistes du Service de l'environnement et des hautes écoles;
-- h) Pannes de réseau et rupture d'approvisionnement (électricité, gaz naturel, réseaux informatiques et télécom): le Service de la protection de la population et des affaires militaires, qui dispose à cet effet de la collaboration des exploitants.
+- g) Evénements ABC (nucléaire, radiologique, biologique, chimique): le Service de la sécurité civile et militaire, qui dispose à cet effet de la collaboration des spécialistes du Service de l'environnement et des hautes écoles;
+- h) Pannes de réseau et rupture d'approvisionnement (électricité, gaz naturel, réseaux informatiques et télécom): le Service de la sécurité civile et militaire, qui dispose à cet effet de la collaboration des exploitants.
 
 ###### Art. 2 Collaboration avec les organes de conduite
 
@@ -46,7 +46,7 @@ Arrête:
 
 ###### Art. 3 Observatoire des risques
 
-<sup>1</sup> Le Service de la protection de la population et des affaires militaires exerce, en ce qui concerne l'observation et l'évaluation des risques, une fonction générale de veille et de coordination.
+<sup>1</sup> Le Service de la sécurité civile et militaire exerce, en ce qui concerne l'observation et l'évaluation des risques, une fonction générale de veille et de coordination.
 
 <sup>2</sup> Il établit périodiquement, sur la base des informations qui lui sont fournies par les unités spécialisées, une vue d'ensemble des risques auxquels sont exposées la population et ses bases d'existence.
 
@@ -73,9 +73,17 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 22.02.2011 | Acte | acte de base | 01.04.2011 | 2011_017 |
+| 08.11.2022 | Art. 1 al. 2, d) | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 1 al. 2, g) | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 1 al. 2, h) | modifié | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 3 al. 1 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 22.02.2011 | 01.04.2011 | 2011_017 |
+| Art. 1 al. 2, d) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 1 al. 2, g) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 1 al. 2, h) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 3 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
