@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.31"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185280/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/238173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16754"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Interkantonale Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen
 (Diplomanerkennungsvereinbarung)
-vom 18. Februar 1993 (Stand 1. Januar 2017)
+vom 18. Februar 1993 (Stand 1. Dezember 2022)
 1
 
 Art. 1
@@ -190,9 +190,9 @@ Rechtsschutz
 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes.*
 1
 
-Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend die Gebühren nach Art. 12 ter Abs. 8 kann von betroffenen Privaten binnen 30
+Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend die Gebühren nach Art. 12ter Abs. 8 kann von betroffenen Privaten binnen 30
 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden.
-Die Vorschriften des Verwaltungsgerichtsgesetzes 2 finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können von den Anerkennungsbehörden wie auch von den betroffenen Privaten gestützt auf die Art. 82 ff. des Bundesgerichtsgesetzes3 beim Bundesgericht mit Beschwerde angefochten werden.*
+Die Vorschriften des Verwaltungsgerichtsgesetzes2 finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können von den Anerkennungsbehörden wie auch von den betroffenen Privaten gestützt auf die Art. 82 ff. des Bundesgerichtsgesetzes3 beim Bundesgericht mit Beschwerde angefochten werden.*
 2
 
 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement.
@@ -285,7 +285,7 @@ Art. 12ter*
 Register über Gesundheitsfachpersonen
 
 Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaber
-entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD 4 gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen.*
+entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD4 gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen.*
 1
 
 2
@@ -560,6 +560,7 @@ Art. 12ter, Abs. 10
 Art. 12ter, Abs. 11
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 geändert
@@ -568,9 +569,10 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
-------
+-------
 
 Erlassdatum
 21.11.2013
@@ -579,6 +581,7 @@ Erlassdatum
 21.11.2013
 09.04.2015
 22.10.2015
+24.11.2022
 
 Vollzugsbeginn
 01.01.2017
@@ -587,6 +590,7 @@ Vollzugsbeginn
 01.01.2017
 01.05.2015
 01.11.2015
+01.12.2022
 
 Änderungstyp
 Grunderlass
@@ -620,7 +624,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 nGS-Fundstelle
 42-114
@@ -710,9 +713,7 @@ Art. 12
 21.11.2013
 21.11.2013
 21.11.2013
-21.11.2013
 
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -730,7 +731,6 @@ Art. 12, Abs. 3, b)
 Art. 12, Abs. 3, c)
 Art. 12, Abs. 3, d)
 Art. 12, Abs. 4
-Art. 12bis, Abs. 5
 
 10
 
@@ -749,8 +749,10 @@ Erlassdatum
 21.11.2013
 21.11.2013
 21.11.2013
+21.11.2013
 09.04.2015
 22.10.2015
+24.11.2022
 
 Vollzugsbeginn
 01.01.2017
@@ -764,10 +766,13 @@ Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
 01.05.2015
 01.11.2015
+01.12.2022
 
 Bestimmung
+Art. 12bis, Abs. 5
 Art. 12ter, Abs. 1
 Art. 12ter, Abs. 2
 Art. 12ter, Abs. 3
@@ -779,6 +784,7 @@ Art. 12ter, Abs. 8
 Art. 12ter, Abs. 9
 Art. 12ter, Abs. 10
 Art. 12ter, Abs. 11
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -793,44 +799,63 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
-------
+-------
 
 11
 
 230.31
 Anhang1
 Anhang gemäss Artikel 12 ter Absatz 1 IKV
-Osteopathin und Osteopath mit interkantonalem Diplom GDK
-Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Bachelor of Science FH in Ernährung und Diätetik
-Bachelor/Master of Science FH in Ergotherapie
-Bachelor of Science FH in Hebamme
-Bachelor/Master of Science FH in Physiotherapie
-Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 2
-Bachelor of Science FH in Optometrie
-Augenoptikerin und Augenoptiker HFP
-Naturheilpraktikerin und Naturheilpratiker mit eidgenössischem Diplom
-Aktivierungsfachfrau und Aktivierungsfachmann HF
-Biomedizinische Analytikerin und biomedizinischer Analytiker HF
-Dentalhygienikerin und Dentalhygieniker HF
-Drogistin und Drogist HF
-Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of
-Science HES-SO en technique en radiologie médicale 3
-Fachfrau und Fachmann Operationstechnik HF
-Orthoptistin und Orthoptist HF
-Pflegefachfrau und Pflegefachmann HF
-Podologin und Podologe HF
-Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
-Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
-Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
+–O
+ steopathin und Osteopath mit interkantonalem Diplom GDK
+–D
+ ipl. Logopäde/-pädin (EDK)
+–M
+ aster of Science FH in Ergotherapie
+–M
+ aster of Science FH in Ernährung und Diätetik
+–M
+ aster of Science FH in Hebamme
+–M
+ aster of Science FH in Physiotherapie
+–M
+ aster of Science FH in Pflege / Master of Science in Nursing
+–A
+ ugenoptikerin und Augenoptiker HFP
+–N
+ aturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
+–A
+ ktivierungsfachfrau und Aktivierungsfachmann HF
+–B
+ iomedizinische Analytikerin und biomedizinischer Analytiker HF
+–D
+ entalhygienikerin und Dentalhygieniker HF
+–D
+ rogistin und Drogist HF
+–R
+ adiologiefachfrau und Radiologiefachmann HF
+–B
+ achelor of Science HES-SO en technique en radiologie médicale
+–F
+ achfrau und Fachmann Operationstechnik HF
+–O
+ rthoptistin und Orthoptist HF
+–P
+ odologin und Podologe HF
+–R
+ ettungssanitäterin und Rettungssanitäter HF
+–A
+ ugenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+– Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
+– Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
+Das Register über Gesundheitsfachpersonen gemäss Art. 12 ter IKV umfasst zudem
+Angaben zu Personen mit Ausbildungsabschlüssen gemäss Art. 8 bis 14 der Gesundheitsberufeanerkennungsverordnung (SR 811.214), die über keine Berufsausübungsbewilligung verfügen.
 
-1	Geändert durch Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 22. Oktober 2015; Inkrafttreten per 1. November 2015.
-2 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
-3	Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z. Zt. ausschliesslich an der
-Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
+1	Geändert durch Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 24. November 2022; in Vollzug ab 1. Dezember 2022.
