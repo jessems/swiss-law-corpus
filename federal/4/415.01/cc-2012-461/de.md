@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20220101-de-xml-1.xml"
+version: "2022-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20221201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung von Sport und Bewegung
 
 (Sportförderungsverordnung, SpoFöV)
 
-vom 23. Mai 2012 (Stand am 1. Januar 2022)
+vom 23. Mai 2012 (Stand am 1. Dezember 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -45,7 +45,7 @@ Der Bund unterstützt Sport- und Bewegungsförderungsprogramme und -projekte, we
 - a. J+S gestaltet und fördert kinder- und jugendgerechten Sport und berücksichtigt dabei die Grundsätze der Fairness und der Sicherheit.
 - b. J+S ermöglicht Kindern und Jugendlichen, Sport ganzheitlich zu erleben und mitzugestalten, und fördert ihre Einbettung in eine Sportgemeinschaft.
 - c. J+S unterstützt unter pädagogischen, sozialen und gesundheitlichen Gesichtspunkten die Entwicklung und Entfaltung junger Menschen.
-- d.[^3] ...
+- d.[^3] …
 - e. J+S bereitet Sportleiterinnen und Sportleiter mit einer spezifischen Ausbildung auf ihre Aufgaben als J+S-Kader vor, bildet sie bedürfnisgerecht weiter und begleitet sie in der Ausübung ihrer J+S-Kaderfunktion.
 
 <sup>2</sup> Das Bundesamt für Sport (BASPO) kann zum Zweck der sozialen Integration, der Geschlechtergleichstellung, der Gesundheitsförderung oder der Promotion von J+S Massnahmen zur verstärkten Förderung von einzelnen J+S-Sportarten oder von J+S insgesamt bei bestimmten Gruppen von Kindern und Jugendlichen treffen.
@@ -115,18 +115,18 @@ In keinem Fall aufgenommen werden:
 
 In J+S werden sechs Nutzergruppen (NG) unterschieden. Das BASPO weist die J+S-Angebote den folgenden Nutzergruppen zu:[^7]
 
-- a.[^8] J+S-Angebote der NG 1 sind Angebote von Sportvereinen oder ähnlich funktionierenden Organisationen, die eine oder mehrere J+S-Sportarten mit Kindern oder Jugendlichen im Rahmen von Kursen regelmässig, zielgerichtet und unter Anleitung in einer beständigen Gruppe üben und anwenden.
+- a.[^8] J+S-Angebote der NG 1 sind Angebote von Sportvereinen oder ähnlich funktionierenden Organisationen, die eine oder mehrere J+S-Sportarten mit Kindern oder Jugendlichen im Rahmen von Kursen regelmässig, zielgerichtet und unter Anleitung in einer beständigen Gruppe üben und anwenden oder im Rahmen von Lagern zum Erleben von Sport und zur Pflege der sozialen Aspekte anleiten.
 - b. J+S-Angebote der NG 2 sind Angebote nach Buchstabe a, deren Regelmässigkeit jedoch abhängig ist von den äusseren Bedingungen, namentlich von Wind, Wasser oder Schnee.
 - c.[^9] J+S-Angebote der NG 3 sind Angebote von Jugendverbänden und -vereinen, die darin bestehen, dass Kinder oder Jugendliche im Rahmen von Lagern zu Spiel und Sport und zur Pflege der sozialen Aspekte angeleitet werden.
 - d. J+S-Angebote der NG 4 sind Angebote von Kantonen, Gemeinden oder nationalen Sportverbänden. Die Arbeit mit den Kindern oder Jugendlichen besteht darin, die Kinder und Jugendlichen im Rahmen von Lagern zum Erleben von Sport und zur Pflege der sozialen Aspekte anzuleiten oder sie dazu anzuleiten, eine oder mehrere J+S-Sportarten im Rahmen von Kursen regelmässig, zielgerichtet in einer beständigen Gruppe zu üben und anzuwenden.
 - e. J+S-Angebote der NG 5 sind Angebote von Schulen ausserhalb des Pflichtpensums der Schülerinnen und Schüler, bei denen eine oder mehrere J+S-Sportarten mit Kindern oder Jugendlichen im Rahmen von J+S-Kursen oder -Lagern regelmässig, zielgerichtet und unter Anleitung in einer beständigen Gruppe geübt und angewendet werden. J+S-Lager können auch während der Schulzeit durchgeführt werden.
 - f.
   J+S-Angebote der NG 6 sind Angebote von Kantonen, Gemeinden, Sportverbänden, Sportvereinen oder ähnlich funktionierenden Organisationen:
-  - 1.[^10] ...
+  - 1.[^10] …
   - 2. für besondere Fördermassnahmen nach Artikel 22 Absatz 4.
-- g.[^11] ...
+- g.[^11] …
 
-<sup>2</sup> ...[^12]
+<sup>2</sup> …[^12]
 
 ###### Art. 9 Spezifische Anforderungen für die einzelnen J+S-Sportarten und Nutzergruppen
 
@@ -135,18 +135,18 @@ In J+S werden sechs Nutzergruppen (NG) unterschieden. Das BASPO weist die J+S-An
 Das VBS legt für die einzelnen Nutzergruppen fest:
 
 - a. die Minimaldauer von Kursen und Lagern;
-- b. die Mindestanzahl der Lektionen oder Aktivitäten pro Kurs und Lager;
-- c. die Minimaldauer der einzelnen Lektionen oder Aktivitäten.
+- b.[^13] die Mindestanzahl der Aktivitäten pro Kurs und Lager;
+- c.[^14] die Minimaldauer der einzelnen Aktivitäten.
 
 <sup>2</sup> Es legt für die J+S-Kurse und -Lager in einzelnen Sportarten die höchstens zulässige Anzahl Teilnehmerinnen und Teilnehmer pro J+S-Leiterin und -Leiter fest.
 
-<sup>3</sup> Das BASPO kann innerhalb der Grenzen von Artikel 6 Absatz 3 SpoFöG das Teilnahmealter für bestimmte Sportarten, Aktivitäten oder Nutzergruppen einschränken.[^13]
+<sup>3</sup> Das BASPO kann innerhalb der Grenzen von Artikel 6 Absatz 3 SpoFöG das Teilnahmealter für bestimmte Sportarten, Aktivitäten oder Nutzergruppen einschränken.[^15]
 
-<sup>4</sup> Es legt die weiteren spezifischen Anforderungen für die Durchführung von J+S-Angeboten in den einzelnen Sportarten, Aktivitäten und Nutzergruppen fest.[^14]
+<sup>4</sup> Es legt die weiteren spezifischen Anforderungen für die Durchführung von J+S-Angeboten in den einzelnen Sportarten, Aktivitäten und Nutzergruppen fest.[^16]
 
 ### 4. Abschnitt: Organisatoren
 
-###### Art. 10[^15] Anforderungen an Organisatoren von J+S-Angeboten
+###### Art. 10[^17] Anforderungen an Organisatoren von J+S-Angeboten
 
 <sup>1</sup>
 
@@ -159,7 +159,7 @@ Wer in einer oder mehreren J+S-Sportarten J+S-Kurse oder -Lager durchführen wil
 
 <sup>2</sup> Juristische Personen, die als Kapitalgesellschaften oder Genossenschaften konstituiert sind, sowie natürliche Personen müssen ihre hauptsächliche Geschäfts- oder Berufstätigkeit im Bereich der sportlichen Ausbildung oder der Vermittlung von Sportaktivitäten haben.
 
-###### Art. 10a[^16] Registrierung als Organisator
+###### Art. 10a[^18] Registrierung als Organisator
 
 <sup>1</sup>
 
@@ -182,9 +182,9 @@ Das BASPO legt in seinem Entscheid fest:
 
 ###### Art. 11 Pflichten der Organisatoren von J+S-Angeboten
 
-<sup>1</sup> Die Organisatoren von J+S-Angeboten stellen sicher, dass die notwendigen Vorkehren zur Gewährleistung der Sicherheit und der Gesundheit der Teilnehmerinnen und Teilnehmer und zur Verhinderung von Unfällen getroffen und während des ganzen Kurses oder Lagers eingehalten werden.
+<sup>1</sup> Die Organisatoren von J+S-Angeboten stellen sicher, dass die Grundsätze des fairen und sicheren Sports umgesetzt, die notwendigen Vorkehren zur Gewährleistung der Sicherheit und der Gesundheit der Teilnehmerinnen und Teilnehmer und zur Verhinderung von Unfällen getroffen und während des ganzen Kurses oder Lagers eingehalten werden.[^19]
 
-<sup>2</sup> Stellt ein Organisator eines J+S-Angebots fest, dass die verantwortlichen J+S-Kadermitglieder bei der Durchführung des Angebots ihren Aufsichts- und Betreuungspflichten nicht genügend nachkommen, so ergreift er die erforderlichen Massnahmen und informiert die kantonale Behörde, die für die Durchführung von J+S zuständig ist. Stellt er die Begehung von Vergehen oder Verbrechen fest, so informiert er die Strafverfolgungsbehörden.
+<sup>2</sup> Stellt ein Organisator eines J+S-Angebots fest, dass die verantwortlichen J+S-Kadermitglieder bei der Durchführung des Angebots ihren Aufsichts- und Betreuungspflichten nicht genügend nachkommen, so ergreift er die erforderlichen Massnahmen und informiert das BASPO. Stellt er Vergehen oder Verbrechen fest, so informiert er das BASPO und die Strafverfolgungsbehörden.[^20]
 
 <sup>3</sup> Die Organisatoren von J+S-Angeboten informieren Teilnehmerinnen und Teilnehmer, deren gesetzliche Vertreterinnen und Vertreter sowie die Kadermitglieder der Organisatoren über mögliche Risiken im Zusammenhang mit der Sportausübung und machen sie auf den Zweck einer Unfall- und Haftpflichtversicherung aufmerksam.
 
@@ -192,11 +192,11 @@ Das BASPO legt in seinem Entscheid fest:
 
 <sup>1</sup> Organisatoren der Kaderbildung sind das BASPO oder die Kantone.
 
-<sup>2</sup> Das BASPO kann Sport- und Jugendverbände, Fachorganisationen von Sportleiterinnen und -leitern, Bildungsinstitutionen und das Heer mit der Kaderbildung betrauen.[^17]
+<sup>2</sup> Das BASPO kann Sport- und Jugendverbände, Fachorganisationen von Sportleiterinnen und -leitern, Bildungsinstitutionen und das Heer mit der Kaderbildung betrauen.[^21]
 
 <sup>3</sup> Es erlässt Weisungen zur Kaderbildung.
 
-<sup>4</sup> Das VBS legt eine von den Teilnehmerinnen und Teilnehmern zu entrichtende angemessene Kostenbeteiligung fest. Angebote der Kaderbildung, die vom Heer durchgeführt werden, sind kostenlos.[^18]
+<sup>4</sup> Das VBS legt eine von den Teilnehmerinnen und Teilnehmern zu entrichtende angemessene Kostenbeteiligung fest. Angebote der Kaderbildung, die vom Heer durchgeführt werden, sind kostenlos.[^22]
 
 ### 5. Abschnitt: J+S-Kader
 
@@ -206,12 +206,12 @@ Das BASPO legt in seinem Entscheid fest:
 
 Das J+S-Kader umfasst alle Personen mit einer Anerkennung als:
 
-- a.[^19] J+S-Leiterin oder -Leiter, einschliesslich der Anerkennung als J+S-Leiterin oder -Leiter Schulsport;
+- a.[^23] J+S-Leiterin oder -Leiter in einer J+S-Sportart oder als J+S-Leiterin oder <br> -Leiter Schulsport;
 - b. J+S-Coach;
-- c.[^20] ...
-- d. J+S-Expertin oder -Experte.
+- c.[^24] …
+- d.[^25] J+S-Expertin oder -Experte in einer J+S-Sportart oder als J+S-Expertin oder -Experte Schulsport.
 
-<sup>1bis</sup> Soweit diese Verordnung oder untergeordnete Verordnungen nichts anderes vorsehen, gelten die Bestimmungen für J+S-Leiterinnen und -Leiter gleichermassen für J+S-Leiterinnen und -Leiter Schulsport.[^21]
+<sup>1</sup> <sup>bis</sup> Soweit diese Verordnung oder untergeordnete Verordnungen nichts anderes vorsehen, gelten die Bestimmungen für J+S-Leiterinnen und -Leiter gleichermassen für J+S-Leiterinnen und -Leiter Schulsport und die Bestimmungen für J+S-Expertinnen und -Experten gleichermassen für J+S-Expertinnen und -Experten Schulsport.[^26]
 
 <sup>2</sup> Wer die entsprechende Ausbildung erfolgreich absolviert hat, kann als J+S-Kadermitglied anerkannt werden. Das BASPO erteilt die Anerkennung auf Antrag des Organisators der Kaderbildung. Es kann in begründeten Fällen vom Antrag abweichen.
 
@@ -239,7 +239,7 @@ Die J+S-Kadermitglieder setzen in ihrer Tätigkeit die Grundsätze des fairen un
 
 ###### Art. 16 J+S-Leiterinnen und -Leiter
 
-<sup>1</sup> J+S-Leiterinnen und -Leiter können J+S-Kurse und J+S-Lager oder einzelne Aktivitäten innerhalb von Kursen und Lagern eines Organisators leiten, soweit sie durch ihre Ausbildung dazu berechtigt sind.
+<sup>1</sup> J+S-Leiterinnen und -Leiter können J+S-Kurse und J+S-Lager oder einzelne Aktivitäten innerhalb von Kursen und Lagern eines Organisators leiten, soweit sie durch ihre Ausbildung dazu berechtigt sind und das 18. Altersjahr vollendet haben. Das VBS kann für einzelne Sportarten ein abweichendes Alter festlegen.[^27]
 
 <sup>2</sup> Das BASPO legt für die einzelnen Leitertätigkeiten die erforderlichen Ausbildungen fest.
 
@@ -247,35 +247,51 @@ Die J+S-Kadermitglieder setzen in ihrer Tätigkeit die Grundsätze des fairen un
 
 J+S-Coaches vertreten ihren Organisator gegenüber den kantonalen Amtsstellen für J+S und gegenüber dem BASPO. Sie sind die administrativen Leiterinnen und Leiter der J+S-Angebote ihrer Organisation.
 
-###### Art. 18[^22]
+###### Art. 18[^28]
 
-###### Art. 19[^23] J+S-Expertinnen und -Experten
+###### Art. 19[^29] J+S-Expertinnen und -Experten
 
 J+S-Expertinnen und -Experten bilden J+S-Leiterinnen und -Leiter, J+S-Coaches sowie andere J+S-Expertinnen und -Experten aus.
 
-###### Art. 20 Wegfall von Anerkennungen
+###### Art. 20[^30] Wegfall von Anerkennungen
 
-<sup>1</sup> Die Anerkennung als J+S Kadermitglied ist gültig bis zum Ende des übernächsten Kalenderjahres nach ihrer Ausstellung oder nach der letzten Weiterbildung; sie fällt dahin, wenn die Weiterbildungspflicht nicht erfüllt wird.
+<sup>1</sup> Die Anerkennung als J+S Kadermitglied ist gültig bis zum Ende des übernächsten Kalenderjahres nach ihrer Ausstellung oder nach der letzten Weiterbildung; sie fällt weg, wenn die Weiterbildungspflicht nicht erfüllt wird.
 
-<sup>2</sup> Die Anerkennung kann wiedererlangt werden, wenn die Weiterbildungspflicht innert vier Jahren erfüllt wird. Für Personen, deren Anerkennung mehr als vier Jahre weggefallen ist, kann das BASPO Wiedereinstiegsmodule vorsehen.
+<sup>2</sup> Eine weggefallene Anerkennung kann durch Absolvierung einer Weiterbildung wiedererlangt werden.
 
-<sup>3</sup> Fällt die Anerkennung eines J+S-Kadermitglieds während eines laufenden J+S-Angebots dahin, so kann dieses bis zum Ende bereits begonnener Kurse oder Lager eingesetzt bleiben; handelt es sich beim betroffenen Kadermitglied um einen J+S-Coach, so kann dieser bis zum Ende des Angebots eingesetzt bleiben.
+<sup>3</sup> Fällt die Anerkennung eines J+S-Kadermitglieds während eines laufenden J+S-Angebots weg, so kann das Kadermitglied bis zum Ende bereits begonnener Kurse oder Lager eingesetzt bleiben; handelt es sich beim betroffenen Kadermitglied um einen J+S-Coach, so kann dieser bis zum Ende des Angebots eingesetzt bleiben.
 
-<sup>4</sup> J+S-Leiterinnen und -Leiter, die zuletzt im Jahr 2019 eine J+S-Aus- oder -Weiterbildung erfolgreich absolviert haben, bleiben vorläufig berechtigt, J+S-Angebote durchzuführen.[^24]
+###### Art. 20a[^31] Sistierung und Entzug von Anerkennungen im Zusammenhang mit Straftaten
 
-###### Art. 21 Sistierung und Entzug von Anerkennungen
+<sup>1</sup> In Fällen nach Artikel 10 Absatz 2 SpoFöG sistiert das BASPO auf Anzeige oder von Amtes wegen die Kaderanerkennung ohne Verzug.
+
+<sup>2</sup> Es entscheidet nach Abschluss des Strafverfahrens über die Aufhebung der Sistierung oder über den Entzug der Anerkennung.
+
+###### Art. 21 Sistierung und Entzug von Anerkennungen bei Pflichtverletzungen[^32]
 
 <sup>1</sup>
 
-Das BASPO kann die Anerkennung von Kadermitgliedern sistieren oder entziehen wenn:
+Das BASPO kann die Anerkennung eines Kadermitgliedes sistieren oder entziehen, wenn:[^33]
 
 - a. das Kadermitglied gegen die im Gesetz, in dieser Verordnung oder in den darauf abgestützten Ausführungsbestimmungen festgelegten Verpflichtungen verstösst;
 - b. die Eignung des Kadermitglieds zur Ausübung seiner Aufgabe wegfällt; oder
-- c. die Zusammenarbeit zwischen dem Kadermitglied und dem BASPO oder der kantonalen Amtsstelle für J+S aufgrund eines zerrütteten Vertrauensverhältnisses nicht mehr möglich ist.
+- c. die Zusammenarbeit zwischen dem Kadermitglied und dem BASPO oder der kantonalen Amtsstelle für J+S aufgrund eines zerrütteten Vertrauensverhältnisses nicht mehr möglich ist;
+- d.[^34] das Kadermitglied zu Dopingzwecken Mittel nach Artikel 19 Absatz 3 SpoFöG konsumiert oder Methoden nach Artikel 19 Absatz 3 SpoFöG an sich selber angewendet hat;
+- e.[^35] das Kadermitglied an Online-Sportwetten teilgenommen hat, deren Zugang nach Artikel 86 des Geldspielgesetzes vom 29. September 2017[^36] gesperrt ist;
+- f.[^37] das Kadermitglied in das Informationssystem nach Artikel 24*a*des Bundesgesetzes vom 21. März 1997[^38] über Massnahmen zur Wahrung der inneren Sicherheit aufgenommen worden ist, weil es sich anlässlich von Sportveranstaltungen im In- oder Ausland gewalttätig verhalten hat; oder
+- g.[^39] das Kadermitglied (in seiner Eigenschaft als Mitglied oder als Beauftragte oder Beauftragter einer Sportorganisation) durch eine dafür zuständige Stelle eines Sportverbandes wegen Verstosses gegen die Bestimmungen des fairen und sicheren Sports disziplinarisch sanktioniert worden ist.
 
 <sup>2</sup> Anstelle einer Sistierung oder eines Entzugs kann das BASPO die weitere Tätigkeit des Kadermitglieds mit Auflagen verbinden.
 
 <sup>3</sup> In leichteren Fällen kann es eine Verwarnung aussprechen.
+
+###### Art. 21a[^40] Zusatzanerkennung Sicherheit
+
+<sup>1</sup> Wer eine J+S-Aktivität mit erhöhten Sicherheitsanforderungen leiten will, braucht eine Zusatzanerkennung Sicherheit. Diese wird erlangt durch das Absolvieren einer spezifischen Zusatzausbildung.
+
+<sup>2</sup> Das BASPO legt die Aktivitäten fest, die nur von Personen geleitet werden dürfen, die über die Zusatzanerkennung Sicherheit verfügen.
+
+<sup>3</sup> Die Zusatzanerkennung Sicherheit ist gültig bis am Ende des vierten Kalenderjahres nach Ausstellung.
 
 ### 6. Abschnitt: Beitragsgewährung
 
@@ -291,7 +307,7 @@ Die Beiträge werden gewährt, wenn:
 - b. die spezifischen Anforderungen an die Durchführung des J+S-Angebots eingehalten sind; und
 - c. die Abrechnungsunterlagen vom Organisator rechtzeitig nach Abschluss des J+S-Angebots eingereicht worden sind.
 
-<sup>2bis</sup> Kann in J+S-Kursen als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus die erforderliche Mindestanzahl von Aktivitäten nicht eingehalten werden, so gewährt das BASPO Beiträge; die Beiträge werden für die tatsächlich durchgeführten Aktivitäten gewährt.[^25]
+<sup>2bis</sup> Kann in J+S-Kursen als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus die erforderliche Mindestanzahl von Aktivitäten nicht eingehalten werden, so gewährt das BASPO Beiträge; die Beiträge werden für die tatsächlich durchgeführten Aktivitäten gewährt.[^41]
 
 <sup>3</sup> Das BASPO bestimmt im Einzelfall die Beiträge im Rahmen der bewilligten Kredite und der vom VBS festgelegten Maximalbeiträge.
 
@@ -300,16 +316,16 @@ Die Beiträge werden gewährt, wenn:
 Es kann einzelne Angebote des Kinder- und Jugendsports mit Sonderbeiträgen unterstützen, auch wenn diese Angebote die Voraussetzungen nach Artikel 8 Absatz 1 Buchstaben a–e nicht erfüllen, sofern sie:
 
 - a. im Zusammenhang mit besonderen Anlässen, wie internationalen Titelkämpfen, durchgeführt werden; oder
-- b. dazu dienen, vom BASPO veranlasste Projekte zur Weiterentwicklung von J+S praktisch zu erproben.[^26]
+- b. dazu dienen, vom BASPO veranlasste Projekte zur Weiterentwicklung von J+S praktisch zu erproben.[^42]
 
 <sup>5</sup>
 
 Bewilligungsinstanzen sind:
 
 - a. für Angebote der NG 1, 2, 3 und 5 sowie für Angebote von Gemeinden in der NG 4: die kantonale Behörde, die für die Durchführung von J+S zuständig ist, des Kantons, in dem die Organisation niedergelassen ist;
-- b.[^27] für Angebote von Kantonen und nationalen Sportverbänden in der NG 4 sowie für Angebote der NG 6: das BASPO.
+- b.[^43] für Angebote von Kantonen und nationalen Sportverbänden in der NG 4 sowie für Angebote der NG 6: das BASPO.
 
-<sup>6</sup> ...[^28]
+<sup>6</sup> …[^44]
 
 ###### Art. 23 Umfang der Beiträge für die Durchführung von J+S-Angeboten
 
@@ -320,8 +336,8 @@ Die Beiträge richten sich nach:
 - a. der Anzahl der Teilnehmerinnen und Teilnehmer;
 - b. der Anzahl, der Häufigkeit und dem Umfang von Trainings und Wettkämpfen innerhalb einer Zeitspanne;
 - c. der Nutzergruppe;
-- c<sup>bis</sup>.[^29] der Sportart;
-- d.[^30] ...
+- c<sup>bis</sup>.[^45] der Sportart;
+- d.[^46] …
 
 <sup>2</sup> Für Sportarten, zu deren Ausübung besondere Sicherheitsvorkehrungen zu treffen oder besonders qualifizierte Leiterinnen und Leiter beizuziehen sind, können zusätzliche Beiträge ausgerichtet werden. Das VBS legt die Sportarten fest.
 
@@ -332,11 +348,11 @@ Zusätzliche Beiträge können ausgerichtet werden an:
 - a. J+S-Angebote mit Kindern in der Nutzergruppe 5.
 - b. J+S-Angebote mit Kindern und Jugendlichen mit einer Behinderung.
 
-<sup>4</sup> ...[^31]
+<sup>4</sup> …[^47]
 
 <sup>5</sup> Das VBS legt den Umfang der Beiträge fest. Es passt die Beiträge periodisch der Teuerung an.
 
-###### Art. 23a[^32] Sonderbeitrag
+###### Art. 23a[^48] Sonderbeitrag
 
 <sup>1</sup> Das BASPO kann im Rahmen der bewilligten Kredite Organisatoren von J+S-Angeboten mit Sonderbeiträgen unterstützen.
 
@@ -352,7 +368,7 @@ Zusätzliche Beiträge können ausgerichtet werden an:
 
 <sup>1</sup> Die Beiträge für J+S-Coaches richten sich nach dem Umfang der Beiträge für die Durchführung der J+S-Angebote. Sie beträgt höchstens 10 Prozent der Gesamtsumme.
 
-<sup>2</sup> Zuschläge nach Artikel 23 Absätze 2 und 3 werden für die Berechnung der Gesamtsumme nicht berücksichtigt. ...[^33]
+<sup>2</sup> Zuschläge nach Artikel 23 Absätze 2 und 3 werden für die Berechnung der Gesamtsumme nicht berücksichtigt. …[^49]
 
 <sup>3</sup> Das VBS legt den Umfang der Beiträge fest.
 
@@ -383,7 +399,7 @@ Das BASPO kann einem Organisator die Beiträge kürzen oder verweigern, wenn:
 
 <sup>4</sup> Das BASPO kann in J+S-Sportarten, bei denen es im Verhältnis zur Gesamtzahl der durchgeführten Angebote zu übermässig vielen Verstössen gegen die im Gesetz, in dieser Verordnung oder in den darauf abgestützten Ausführungsbestimmungen festgelegten Bestimmungen kommt, die vom VBS festgesetzten Beiträge generell reduzieren oder die J+S-Sportart vorübergehend von der Förderung ausnehmen.
 
-###### Art. 27a[^34] Beiträge an nationale Verbände für deren Leistungen <br>in der J+S-Kaderbildung
+###### Art. 27a[^50] Beiträge an nationale Verbände für deren Leistungen <br>in der J+S-Kaderbildung
 
 <sup>1</sup> Das BASPO kann nationale Sport- und Jugendverbände für deren Leistungen in der J+S-Kaderbildung mit Beiträgen unterstützen. Die Unterstützung setzt voraus, dass der jeweilige nationale Sport- und Jugendverband Ausbildungskonzepte und -inhalte in der betroffenen J+S-Sportart umsetzt und weiterentwickelt.
 
@@ -413,9 +429,9 @@ Das BASPO schliesst mit dem nationalen Sport- und Jugendverband einen Leistungsv
 
 <sup>3</sup> Es kann Material für die Durchführung der J+S-Angebote und für die Kaderbildung zur Verfügung stellen sowie Sachleistungen anbieten.
 
-<sup>4</sup> Es kann die Kosten der Reise mit öffentlichen Verkehrsmitteln von Teilnehmerinnen und Teilnehmern, Leiterinnen und Leitern sowie Hilfspersonen der Kaderbildung zu den Aus- und Weiterbildungen übernehmen.[^35]
+<sup>4</sup> Es kann die Kosten der Reise mit öffentlichen Verkehrsmitteln von Teilnehmerinnen und Teilnehmern, Leiterinnen und Leitern sowie Hilfspersonen der Kaderbildung zu den Aus- und Weiterbildungen übernehmen.[^51]
 
-<sup>5</sup> ...[^36]
+<sup>5</sup> …[^52]
 
 ### 8. Abschnitt: Weitere organisatorische Bestimmungen
 
@@ -423,7 +439,7 @@ Das BASPO schliesst mit dem nationalen Sport- und Jugendverband einen Leistungsv
 
 <sup>1</sup> Die Kantone bezeichnen eine Behörde, die für die Durchführung von J+S zuständig ist. Sie stellen insbesondere die notwendige Infrastruktur sowie die finanziellen und die personellen Ressourcen zur Verfügung.
 
-<sup>2</sup> Sie fördern J+S aktiv durch eine angemessene Promotion. Das BASPO kann Promotionsartikel zur Verfügung stellen.[^37]
+<sup>2</sup> Sie fördern J+S aktiv durch eine angemessene Promotion. Das BASPO kann Promotionsartikel zur Verfügung stellen.[^53]
 
 <sup>3</sup> Das Bundesamt für Bauten und Logistik (BBL) besorgt bei Bedarf und in Absprache mit dem BASPO den Druck und den Vertrieb der Drucksachen, Lehr- und Lernmittel und der Auszeichnungen.
 
@@ -435,7 +451,7 @@ Das BASPO schliesst mit dem nationalen Sport- und Jugendverband einen Leistungsv
 
 <sup>3</sup> Stellen die Kantone Unregelmässigkeiten fest, so klären sie den Sachverhalt ab, ergreifen die erforderlichen Massnahmen und erstatten dem BASPO Bericht.
 
-<sup>4</sup> Das BASPO hat die Gesamtaufsicht über die Durchführung der J+S-Angebote und die Angebote der Kaderbildung. Es kann J+S-Expertinnen und -Experten beauftragen, J+S-Angebote und Angebote der Kaderbildung einer Qualitätskontrolle zu unterziehen.[^38]
+<sup>4</sup> Das BASPO hat die Gesamtaufsicht über die Durchführung der J+S-Angebote und die Angebote der Kaderbildung. Es kann J+S-Expertinnen und -Experten beauftragen, J+S-Angebote und Angebote der Kaderbildung einer Qualitätskontrolle zu unterziehen.[^54]
 
 ###### Art. 31 Zusammenarbeit des BASPO mit Kantonen und Verbänden
 
@@ -465,7 +481,7 @@ Das BASPO schliesst mit dem nationalen Sport- und Jugendverband einen Leistungsv
 
 ###### Art. 34 Kaderbildung
 
-<sup>1</sup> Das VBS regelt die Zulassung zur Kaderbildung und die erforderliche Weiterbildung zum Erhalt und zur Wiedererlangung der Anerkennung.[^39]
+<sup>1</sup> Das VBS regelt die Zulassung zur Kaderbildung und die erforderliche Weiterbildung zum Erhalt und zur Wiedererlangung der Anerkennung.[^55]
 
 <sup>2</sup> Es legt die Dauer und die Inhalte der Aus- und Weiterbildungen fest.
 
@@ -473,7 +489,7 @@ Das BASPO schliesst mit dem nationalen Sport- und Jugendverband einen Leistungsv
 
 Die ESA-Kaderpersonen setzen in ihrer Tätigkeit die Grundsätze des fairen und sicheren Sports sowie das Leitbild von ESA um. Sie treffen die erforderlichen Massnahmen zur Verhinderung von Unfällen.
 
-###### Art. 36[^40] ESA-Leiterinnen und -Leiter
+###### Art. 36[^56] ESA-Leiterinnen und -Leiter
 
 ESA-Leiterinnen und -Leiter können Sportangebote für Erwachsene leiten. Ausgeschlossen sind Aktivitäten in Sportarten nach Artikel 6 Absatz 2 Buchstaben a und c.
 
@@ -495,9 +511,9 @@ ESA-Leiterinnen und -Leiter können Sportangebote für Erwachsene leiten. Ausges
 
 ###### Art. 39 Wegfall und Entzug von Anerkennungen
 
-<sup>1</sup> Die Anerkennung als ESA-Kaderperson ist gültig bis zum Ende des übernächsten Kalenderjahres nach ihrer Ausstellung oder nach der letzten bestandenen Weiterbildung; sie fällt dahin, wenn die Weiterbildungspflicht nicht erfüllt wird.
+<sup>1</sup> Die Anerkennung als ESA-Kaderperson ist gültig bis zum Ende des übernächsten Kalenderjahres nach ihrer Ausstellung oder nach der letzten bestandenen Weiterbildung; sie fällt weg, wenn die Weiterbildungspflicht nicht erfüllt wird.[^57]
 
-<sup>2</sup> Die Anerkennung kann wiedererlangt werden, wenn ein Weiterbildungskurs erfolgreich absolviert wird.[^41]
+<sup>2</sup> Die Anerkennung kann wiedererlangt werden, wenn ein Weiterbildungskurs erfolgreich absolviert wird.[^58]
 
 <sup>3</sup>
 
@@ -506,9 +522,9 @@ Das BASPO entzieht die Anerkennung von Kadermitgliedern bei:
 - a. einer strafrechtlichen Verurteilung, welche begründete Zweifel an der Fähigkeit des ESA-Kadermitglieds hinterlässt, weiter seine Aufgaben korrekt wahrnehmen zu können;
 - b. wiederholten Verstössen gegen die Pflichten nach Artikel 35.
 
-<sup>4</sup> ...[^42]
+<sup>4</sup> …[^59]
 
-### 2. Abschnitt: Weitere Massnahmen der Sport- und Bewegungsförderung[^43]
+### 2. Abschnitt: Weitere Massnahmen der Sport- und Bewegungsförderung[^60]
 
 ###### Art. 40
 
@@ -516,15 +532,15 @@ Das BASPO entzieht die Anerkennung von Kadermitgliedern bei:
 
 <sup>2</sup> Es kann Kantonen, Gemeinden, Sportverbänden oder Veranstaltern von Sportveranstaltungen Angestellte für besondere Aufgaben zur Verfügung stellen.
 
-<sup>3</sup> Es kann zusammen mit anderen Institutionen den Erhalt und die Schaffung von geeigneten Sport- und Bewegungsräumen im Wohngebiet und in den Naherholungsgebieten unterstützen, indem es insbesondere an Programmen und Projekten sowie raumplanerischen Massnahmen mitwirkt.[^44]
+<sup>3</sup> Es kann zusammen mit anderen Institutionen den Erhalt und die Schaffung von geeigneten Sport- und Bewegungsräumen im Wohngebiet und in den Naherholungsgebieten unterstützen, indem es insbesondere an Programmen und Projekten sowie raumplanerischen Massnahmen mitwirkt.[^61]
 
-<sup>4</sup> Es kann die Organisatoren des Schweizerischen Schulsporttags mit einem Beitrag unterstützen. Der Beitrag ist höchstens gleich hoch wie der anrechenbare Betrag des Kantons und der Gemeinde, in welchem und welcher der Sporttag durchgeführt wird; er liegt jedoch höchstens bei 40 Prozent der Gesamtkosten. Das VBS legt den anrechenbaren Betrag fest.[^45]
+<sup>4</sup> Es kann die Organisatoren des Schweizerischen Schulsporttags mit einem Beitrag unterstützen. Der Beitrag ist höchstens gleich hoch wie der anrechenbare Betrag des Kantons und der Gemeinde, in welchem und welcher der Sporttag durchgeführt wird; er liegt jedoch höchstens bei 40 Prozent der Gesamtkosten. Das VBS legt den anrechenbaren Betrag fest.[^62]
 
-<sup>5</sup> Das Bundesamt für Gesundheit kann Programme und Projekte zur Bewegungsförderung, die der Prävention nichtübertragbarer Krankheiten dienen, selber durchführen oder solche mit Sachleistungen unterstützen, sofern die Programme und Projekte von öffentlichen oder privaten Organisationen durchgeführt werden, die in der Bewegungsförderung tätig sind.[^46]
+<sup>5</sup> Das Bundesamt für Gesundheit kann Programme und Projekte zur Bewegungsförderung, die der Prävention nichtübertragbarer Krankheiten dienen, selber durchführen oder solche mit Sachleistungen unterstützen, sofern die Programme und Projekte von öffentlichen oder privaten Organisationen durchgeführt werden, die in der Bewegungsförderung tätig sind.[^63]
 
 ## 4. Kapitel: Nationale Sportverbände
 
-###### Art. 41 ...[^47]
+###### Art. 41 …[^64]
 
 <sup>1</sup> Der Dachverband des Schweizer Sports erhält einen jährlichen Beitrag zur Förderung, Entwicklung und Unterstützung des Schweizer Sports.
 
@@ -536,16 +552,16 @@ Die Bundesbeiträge sind bestimmt:
 
 - a. zur Förderung der Ausbildung von Trainerinnen, Trainern, Athletinnen, Athleten, Funktionärinnen und Funktionären;
 - b. zur Förderung des Breitensports;
-- b<sup>bis</sup>.[^48] zur Erarbeitung von Konzepten für die Nachwuchs- und Spitzensportförderung;
+- b<sup>bis</sup>.[^65] zur Erarbeitung von Konzepten für die Nachwuchs- und Spitzensportförderung;
 - c. zur Unterstützung des leistungsorientierten Nachwuchs- und Spitzensports;
 - d. zur Umsetzung der Verpflichtungen im Bereich des fairen und sicheren Sports; und
-- e.[^49] zur Unterstützung der Durchführung von Trainings und Wettkämpfen auf Sportanlagen von nationaler Bedeutung.
+- e.[^66] zur Unterstützung der Durchführung von Trainings und Wettkämpfen auf Sportanlagen von nationaler Bedeutung.
 
 <sup>4</sup> Das BASPO kann Leistungen, die für die nationalen Sportverbände bestimmt sind, diesen direkt ausrichten und mit ihnen Leistungsverträge abschliessen.
 
-<sup>5</sup> Die Bundesbeiträge zur Unterstützung der Durchführung von Trainings und Wettkämpfen auf Sportanlagen von nationaler Bedeutung bemessen sich nach der effektiven Nutzung solcher Anlagen.[^50]
+<sup>5</sup> Die Bundesbeiträge zur Unterstützung der Durchführung von Trainings und Wettkämpfen auf Sportanlagen von nationaler Bedeutung bemessen sich nach der effektiven Nutzung solcher Anlagen.[^67]
 
-###### Art. 41a[^51]
+###### Art. 41a[^68]
 
 ## 5. Kapitel: Sportanlagen
 
@@ -595,7 +611,7 @@ Für die Ausrichtung der Finanzhilfen müssen folgende Voraussetzungen erfüllt 
 
 Das BASPO führt eine Fachstelle Sportanlagen, die Empfehlungen hinsichtlich Planung, Bau, Ausrüstung und Betrieb von Sportanlagen erarbeitet und Dritte diesbezüglich berät.
 
-###### Art. 45a[^52] Sportanlagen des BASPO
+###### Art. 45a[^69] Sportanlagen des BASPO
 
 <sup>1</sup>
 
@@ -652,7 +668,7 @@ Die Kantone sorgen dafür, dass den Lehrpersonen Sport ein stufenspezifischer Le
 
 ###### Art. 51 Obligatorium
 
-Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 2002[^53] ist der regelmässige Sportunterricht an den Berufsfachschulen obligatorisch.
+Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 2002[^70] ist der regelmässige Sportunterricht an den Berufsfachschulen obligatorisch.
 
 ###### Art. 52 Umfang
 
@@ -665,7 +681,7 @@ Bei betrieblich organisierter Grundbildung umfasst der Sportunterricht:
 
 <sup>2</sup> Bei schulisch organisierter Grundbildung umfasst der Sportunterricht pro Schuljahr mindestens 80 Lektionen.
 
-<sup>3</sup> Das Staatsekretariat für Bildung, Forschung und Innovation (SBFI)[^54] legt die Anzahl Lektionen in den Verordnungen über die beruflichen Grundbildungen fest.
+<sup>3</sup> Das Staatsekretariat für Bildung, Forschung und Innovation (SBFI)[^71] legt die Anzahl Lektionen in den Verordnungen über die beruflichen Grundbildungen fest.
 
 <sup>4</sup> Die Schullehrpläne regeln die Verteilung der Lektionen. Pro Tag werden höchstens vier Sportlektionen an die Mindestzahlen nach den Absätzen 1 und 2 angerechnet.
 
@@ -681,7 +697,7 @@ Bei betrieblich organisierter Grundbildung umfasst der Sportunterricht:
 
 Die Berufsfachschulen stellen sicher, dass im Sportunterricht pro Schuljahr mindestens eine Qualifizierung der Lernenden stattfindet und dass die Qualifizierung ausgewiesen wird.
 
-### 4. Abschnitt:[^55] Unterstützung der Aus- und Weiterbildung von Lehrerinnen und Lehrern
+### 4. Abschnitt:[^72] Unterstützung der Aus- und Weiterbildung von Lehrerinnen und Lehrern
 
 ###### Art. 54a Finanzhilfen für Aus- und Weiterbildungsangebote
 
@@ -704,7 +720,7 @@ Sie müssen:
 
 <sup>3</sup> Es besteht kein Anspruch auf Finanzhilfen.
 
-<sup>4</sup> Übersteigen die beantragten Finanzhilfen die verfügbaren Mittel, so erstellt das BASPO gestützt auf Artikel 13 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^56] eine Prioritätenordnung, nach der die Gesuche beurteilt werden. Dabei wird in erster Linie die Durchführung von Angeboten unterstützt, die der unmittelbaren Weiterbildung von Lehrerinnen und Lehrern, die Sport unterrichten, dienen.
+<sup>4</sup> Übersteigen die beantragten Finanzhilfen die verfügbaren Mittel, so erstellt das BASPO gestützt auf Artikel 13 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^73] eine Prioritätenordnung, nach der die Gesuche beurteilt werden. Dabei wird in erster Linie die Durchführung von Angeboten unterstützt, die der unmittelbaren Weiterbildung von Lehrerinnen und Lehrern, die Sport unterrichten, dienen.
 
 ###### Art. 54c Höhe und Bemessung der Finanzhilfen
 
@@ -721,11 +737,11 @@ Die Finanzhilfen bemessen sich nach:
 - c. den Eigenleistungen und Beiträgen von Bundesstellen oder Dritten;
 - d. dem Aufwand für die Qualitätssicherung.
 
-## 2. Kapitel: Eidgenössische Hochschule für Sport Magglingen[^57]
+## 2. Kapitel: Eidgenössische Hochschule für Sport Magglingen[^74]
 
 ### 1. Abschnitt: Stellung und Aufgaben
 
-###### Art. 55[^58] Auftrag, Leistungen und Grundsätze
+###### Art. 55[^75] Auftrag, Leistungen und Grundsätze
 
 <sup>1</sup> Die Eidgenössische Hochschule für Sport Magglingen (EHSM) ist Teil des BASPO und leistet einen Beitrag zur nationalen Sport- und Bewegungsförderung.
 
@@ -741,7 +757,7 @@ Sie erbringt die folgenden sportwissenschaftlichen Leistungen:
 
 <sup>4</sup> Die EHSM nimmt ihre Aufgaben selbstständig oder in Zusammenarbeit mit anderen in- und ausländischen Institutionen wahr.
 
-###### Art. 55a[^59] Organisation
+###### Art. 55a[^76] Organisation
 
 <sup>1</sup> Die Direktorin oder der Direktor des BASPO ist das strategische Führungsorgan der EHSM.
 
@@ -751,13 +767,13 @@ Sie erbringt die folgenden sportwissenschaftlichen Leistungen:
 
 <sup>4</sup> Das BASPO erlässt für die EHSM ein Organisationsreglement.
 
-###### Art. 55b[^60] EHSM-Beirat
+###### Art. 55b[^77] EHSM-Beirat
 
 <sup>1</sup> Das VBS ernennt die Mitglieder des EHSM-Beirats für eine Amtsdauer von vier Jahren. Es kann die Amtsdauer einmal um weitere vier Jahre verlängern.
 
 <sup>2</sup> Es kann Mitglieder des EHSM-Beirats aus wichtigen Gründen des Amtes entheben.
 
-###### Art. 56[^61] Hochschulangehörige und ihre Mitwirkungsrechte
+###### Art. 56[^78] Hochschulangehörige und ihre Mitwirkungsrechte
 
 <sup>1</sup>
 
@@ -777,7 +793,7 @@ Hochschulangehörige sind:
 
 <sup>5</sup> Das BASPO regelt die Einzelheiten im Organisationsreglement.
 
-###### Art. 57[^62] Lehre
+###### Art. 57[^79] Lehre
 
 <sup>1</sup>
 
@@ -795,17 +811,17 @@ Sie kann im Bereich Sportwissenschaften folgende Weiterbildungen anbieten:
 
 ###### Art. 58 Forschung und Entwicklung
 
-<sup>1</sup> Die EHSM betreibt anwendungsorientierte Forschung und Entwicklung auf dem Gebiet der Sportwissenschaft.[^63]
+<sup>1</sup> Die EHSM betreibt anwendungsorientierte Forschung und Entwicklung auf dem Gebiet der Sportwissenschaft.[^80]
 
 <sup>2</sup> Sie erfüllt Aufgaben der Ressortforschung des Bundes im Bereich Sport und Bewegung, namentlich für Politikberatung, Expertise, Evaluation und Monitoring.
 
-###### Art. 59[^64]
+###### Art. 59[^81]
 
-### 2. Abschnitt: Studiengänge[^65]
+### 2. Abschnitt: Studiengänge[^82]
 
-###### Art. 60[^66] Zulassung zu den Studienstufen
+###### Art. 60[^83] Zulassung zu den Studienstufen
 
-<sup>1</sup> Das VBS legt die Zulassungsvoraussetzungen zum Bachelorstudiengang gemäss dem Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^67] und seinen Ausführungsbestimmungen fest. Die Studienplätze sind beschränkt und werden aufgrund der Ergebnisse einer Eignungsabklärung vergeben.
+<sup>1</sup> Das VBS legt die Zulassungsvoraussetzungen zum Bachelorstudiengang gemäss dem Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^84] und seinen Ausführungsbestimmungen fest. Die Studienplätze sind beschränkt und werden aufgrund der Ergebnisse einer Eignungsabklärung vergeben.
 
 <sup>2</sup> Das VBS legt die Zulassungsvoraussetzungen zum Masterstudiengang gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz fest. Die Studienplätze sind beschränkt und werden gestützt auf ein Bewerbungsverfahren vergeben.
 
@@ -813,15 +829,15 @@ Sie kann im Bereich Sportwissenschaften folgende Weiterbildungen anbieten:
 
 ###### Art. 61 Gebühren
 
-<sup>1</sup> Das VBS legt die Gebühren für die einzelnen Studienstufen, die Weiterbildungen und die Kompetenznachweise an der EHSM fest.[^68]
+<sup>1</sup> Das VBS legt die Gebühren für die einzelnen Studienstufen, die Weiterbildungen und die Kompetenznachweise an der EHSM fest.[^85]
 
 <sup>2</sup> Es kann für ausländische Studierende, die bei der Anmeldung zur Eignungsabklärung oder zum Bewerbungsverfahren keinen Wohnsitz in der Schweiz hatten, höhere Gebühren vorsehen.
 
 ###### Art. 62 Bachelor- und Masterstudiengänge Sport
 
-<sup>1</sup> Die Bachelorstudiengänge bereiten die Studierenden auf eine berufliche Tätigkeit im Bereich Sport vor. Sie umfassen eine Studienleistung von 180 ECTS-Punkten; die ECTS-Punkte werden gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^69] berechnet.[^70]
+<sup>1</sup> Die Bachelorstudiengänge bereiten die Studierenden auf eine berufliche Tätigkeit im Bereich Sport vor. Sie umfassen eine Studienleistung von 180 ECTS-Punkten; die ECTS-Punkte werden gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^86] berechnet.[^87]
 
-<sup>2</sup> Die Masterstudiengänge bauen auf den Bachelorstudiengängen auf und vermitteln sportpraktisches und sportwissenschaftliches Spezial- und Vertiefungswissen. Sie umfassen eine Studienleistung von 90 oder 120 ECTS-Punkten; die ECTS-Punkte werden gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz berechnet.[^71]
+<sup>2</sup> Die Masterstudiengänge bauen auf den Bachelorstudiengängen auf und vermitteln sportpraktisches und sportwissenschaftliches Spezial- und Vertiefungswissen. Sie umfassen eine Studienleistung von 90 oder 120 ECTS-Punkten; die ECTS-Punkte werden gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz berechnet.[^88]
 
 <sup>3</sup>
 
@@ -838,7 +854,7 @@ Die Absolventinnen und Absolventen können folgende geschützte Titel führen:
 
 <sup>7</sup> Das BASPO kann Vorschriften über die Organisation der Studiengänge, die Ausbildungsinhalte der einzelnen Studiengänge und die Durchführung der Kompetenznachweise erlassen.
 
-###### Art. 63[^72] Weiterbildungsstudiengänge
+###### Art. 63[^89] Weiterbildungsstudiengänge
 
 <sup>1</sup>
 
@@ -852,9 +868,9 @@ Die EHSM kann Weiterbildungsstudiengänge anbieten, die zu einem der folgenden A
 
 <sup>3</sup> Personen, die über keinen Hochschulabschluss verfügen, können zugelassen werden, wenn sich die Befähigung zur Teilnahme aus einem anderen Nachweis ergibt.
 
-<sup>4</sup> Das VBS regelt die Ausrichtung und die Studienleistungen der Weiterbildungsstudiengänge sowie die Anforderungen an die Abschlüsse gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^73].
+<sup>4</sup> Das VBS regelt die Ausrichtung und die Studienleistungen der Weiterbildungsstudiengänge sowie die Anforderungen an die Abschlüsse gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^90].
 
-###### Art. 63a[^74] Anpassungen der Studiengänge während der Covid-19-Epidemie
+###### Art. 63a[^91] Anpassungen der Studiengänge während der Covid-19-Epidemie
 
 <sup>1</sup> Die EHSM kann Studiengänge, Weiterbildungen und Kompetenznachweise, die als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus nicht nach den Vorgaben des jeweils gültigen Modulhandbuchs durchgeführt werden können, bezüglich Inhalt, Zeitpunkt, Form und Umfang in anderer geeigneter Weise, die der Zielsetzung des Studiengangs entspricht, durchführen. Sie kann die Eignungsabklärungen zur Aufnahme ins Studium anpassen.
 
@@ -862,7 +878,7 @@ Die EHSM kann Weiterbildungsstudiengänge anbieten, die zu einem der folgenden A
 
 <sup>3</sup> Studierende, die als Folge eines angeordneten Militär-, Zivilschutz- oder Zivildiensteinsatzes zur Bekämpfung des Coronavirus während mehr als drei Wochen dem Unterricht fernbleiben mussten, haben das Recht, sich nachträglich für das Studiensemester beurlauben zu lassen. Geleistete Studiengebühren werden rückerstattet.
 
-###### Art. 64[^75]
+###### Art. 64[^92]
 
 ###### Art. 65 Disziplinarrecht an der EHSM
 
@@ -875,8 +891,8 @@ Studierende können disziplinarisch belangt werden, wenn sie:
 - c. die Präsenzordnung verletzen;
 - d. bei Studienarbeiten oder Prüfungen unredlich handeln;
 - e. die Hausordnung des BASPO verletzen;
-- f.[^76] durch ungebührliches Verhalten das Ansehen des BASPO beeinträchtigen;
-- g.[^77] Anstand und Respekt gegenüber dem Lehrkörper der EHSM oder Mitarbeiterinnen und Mitarbeitern des BASPO trotz erfolgter Mahnung wiederholt vermissen lassen.
+- f.[^93] durch ungebührliches Verhalten das Ansehen des BASPO beeinträchtigen;
+- g.[^94] Anstand und Respekt gegenüber dem Lehrkörper der EHSM oder Mitarbeiterinnen und Mitarbeitern des BASPO trotz erfolgter Mahnung wiederholt vermissen lassen.
 
 <sup>2</sup>
 
@@ -904,11 +920,11 @@ Die betroffene Person hat insbesondere das Recht:
 
 <sup>5</sup> Der Entscheid über eine Disziplinarmassnahme ist schriftlich zu eröffnen, zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
-## 3. Kapitel: Sportwissenschaftliche Forschung und Monitoring[^78]
+## 3. Kapitel: Sportwissenschaftliche Forschung und Monitoring[^95]
 
 ###### Art. 66 Allgemeines
 
-<sup>1</sup> Das BASPO beteiligt sich an der forschungspolitischen Planung und Koordination nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 1983[^79].
+<sup>1</sup> Das BASPO beteiligt sich an der forschungspolitischen Planung und Koordination nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 1983[^96].
 
 <sup>2</sup> Es erarbeitet ein Forschungskonzept für eine Dauer von jeweils vier Jahren. Das Konzept berücksichtigt die Forschungsstrategie der EHSM.
 
@@ -932,7 +948,7 @@ Das BASPO kann im Rahmen der bewilligten Kredite öffentlichen oder privaten For
 
 Das BASPO kann in Ergänzung zu den Statistiken des Bundesamts für Statistik sportstatistische Erhebungen und Untersuchungen durchführen oder durchführen lassen.
 
-###### Art. 70a[^80] Monitoring
+###### Art. 70a[^97] Monitoring
 
 <sup>1</sup> Das BASPO informiert die Öffentlichkeit periodisch über die Entwicklung des Schweizer Sports gestützt auf eine Dokumentation der relevanten Entwicklungen und Strukturen.
 
@@ -975,7 +991,7 @@ Die Höhe des Beitrags richtet sich nach:
 
 <sup>5</sup> Für die Unterstützung von internationalen Sportkongressen gelten die Absätze 1 Buchstaben a und b sowie 2 und 3 sinngemäss.
 
-###### Art. 72a[^81] Aus- und Weiterbildung von Trainerinnen und Trainern
+###### Art. 72a[^98] Aus- und Weiterbildung von Trainerinnen und Trainern
 
 <sup>1</sup> Das BASPO führt ein Kompetenzzentrum für die Aus- und Weiterbildung von Trainerinnen und Trainern im leistungsorientierten Nachwuchssport und im Spitzensport.
 
@@ -985,9 +1001,9 @@ Die Höhe des Beitrags richtet sich nach:
 
 <sup>4</sup> Es kann mit Organisationen der Arbeitswelt im Bereich der Trainerberufsbildung und mit weiteren inländischen oder ausländischen Institutionen im Bereich der Trainerbildung zusammenarbeiten.
 
-# 4. Titel: Fairness und Sicherheit[^82]
+# 4. Titel: Fairness und Sicherheit[^99]
 
-## 1. Kapitel: Doping[^83]
+## 1. Kapitel: Doping[^100]
 
 ###### Art. 73 Nationale Agentur zur Bekämpfung von Doping
 
@@ -1080,7 +1096,7 @@ Sie dürfen die Informationen nur weitergeben, wenn dadurch:
 - a. die Persönlichkeitsrechte Dritter nicht beeinträchtigt werden; und
 - b. der Zweck der Strafuntersuchung nicht gefährdet wird.
 
-## 2. Kapitel:[^84] Manipulation von Sportwettkämpfen
+## 2. Kapitel:[^101] Manipulation von Sportwettkämpfen
 
 ###### Art. 78a
 
@@ -1099,25 +1115,25 @@ Es gewährt Finanzhilfen nur an Sportorganisationen, die in ihrem Bereich über 
 - b. die Mitglieder der Organisation für das Risiko einer Manipulation von Sportwettbewerben durch Ausbildung, Beratung, Dokumentation und Information sensibilisieren;
 - c. vorsehen, dass die für einen Wettkampf vorgesehenen Kampfrichterinnen und Kampfrichter sowie Schiedsrichterinnen und Schiedsrichter zum spätestmöglichen Zeitpunkt benannt werden.
 
-<sup>4</sup> Das BASPO kann Finanzhilfen an Sportorganisationen streichen oder kürzen, wenn diese ihre Meldepflichten nach Artikel 64 Absatz 2 des Geldspielgesetzes vom 29. September 2017[^85] verletzen.
+<sup>4</sup> Das BASPO kann Finanzhilfen an Sportorganisationen streichen oder kürzen, wenn diese ihre Meldepflichten nach Artikel 64 Absatz 2 des Geldspielgesetzes vom 29. September 2017[^102] verletzen.
 
 # 5. Titel: Vollzug
 
 ###### Art. 79 Verfahren zur Ausrichtung von Finanzhilfen
 
-Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 1990[^86] anwendbar.
+Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 1990[^103] anwendbar.
 
 ###### Art. 80 Gebühren und Preise für Leistungen des BASPO
 
-<sup>1</sup> ...[^87]
+<sup>1</sup> …[^104]
 
-<sup>2</sup> Das BASPO beachtet bei der Festsetzung der Preise für Weiterbildungen nach Artikel 57 Absatz 2 die Grundsätze von Artikel 9 des Bundesgesetzes vom 20. Juni 2014[^88] über die Weiterbildung.[^89]
+<sup>2</sup> Das BASPO beachtet bei der Festsetzung der Preise für Weiterbildungen nach Artikel 57 Absatz 2 die Grundsätze von Artikel 9 des Bundesgesetzes vom 20. Juni 2014[^105] über die Weiterbildung.[^106]
 
 <sup>3</sup> Das BASPO veröffentlicht Preislisten für regelmässig erbrachte gewerbliche Leistungen.
 
 <sup>4</sup> Befinden sich Gebührenschuldnerinnen und -schuldner mit der Bezahlung von Gebühren im Verzug, so ist das BASPO berechtigt, sie bis zur vollständigen Bezahlung von der Erbringung weiterer Dienstleistungen auszuschliessen.
 
-###### Art. 80a[^90] Ausrüstung von Mitarbeiterinnen und Mitarbeitern des BASPO
+###### Art. 80a[^107] Ausrüstung von Mitarbeiterinnen und Mitarbeitern des BASPO
 
 <sup>1</sup> Das BASPO kann seinen Mitarbeiterinnen und Mitarbeitern einheitliche Kleidungsstücke abgeben zu ihrer Kennzeichnung, namentlich bei Ausbildungstätigkeiten und andern Tätigkeiten im Kontakt zu Dritten.
 
@@ -1129,36 +1145,40 @@ Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie abweic
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. Oktober 1987[^91] über die Förderung von Turnen und Sport;
-- 2. Verordnung vom 14. Juni 1976[^92] über Turnen und Sport an Berufsschulen;
-- 3. Verordnung vom 21. Oktober 1987[^93] über die Turn- und Sportlehrerausbildung an Hochschulen;
-- 4. Verordnung vom 17. Oktober 2001[^94] über die Mindestanforderungen bei der Durchführung von Dopingkontrollen.
+- 1. Verordnung vom 21. Oktober 1987[^108] über die Förderung von Turnen und Sport;
+- 2. Verordnung vom 14. Juni 1976[^109] über Turnen und Sport an Berufsschulen;
+- 3. Verordnung vom 21. Oktober 1987[^110] über die Turn- und Sportlehrerausbildung an Hochschulen;
+- 4. Verordnung vom 17. Oktober 2001[^111] über die Mindestanforderungen bei der Durchführung von Dopingkontrollen.
 
 ###### Art. 82 Änderung bisherigen Rechts
 
-...[^95]
+…[^112]
 
 ###### Art. 83 Übergangsbestimmungen
 
 <sup>1</sup> J+S-Angebote für Kinder und Jugendliche in den NG 1–5 sowie Angebote der J+S-Kaderbildung, die bei Inkraftsetzung dieser Verordnung bereits begonnen haben, werden nach bisherigem Recht zu Ende geführt und abgerechnet.
 
-<sup>2</sup> J+S-Angebote der NG 7, die bei Inkraftsetzung dieser Verordnung bereits begonnen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben Gültigkeit bis längstens zum 30. September 2014[^96].
+<sup>2</sup> J+S-Angebote der NG 7, die bei Inkraftsetzung dieser Verordnung bereits begonnen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben Gültigkeit bis längstens zum 30. September 2014[^113].
 
-<sup>3</sup> Der Rahmenlehrplan nach Artikel 53 ist innert zwei Jahren nach Inkrafttreten dieser Verordnung zu erlassen. Die Lehrpläne Sport sind innert zwei Jahren nach Inkrafttreten des Rahmenlehrplans zu erlassen.
+<sup>3</sup> …[^114]
 
-###### Art. 83a[^97] Übergangsbestimmung zur Änderung vom 20. August 2014
+###### Art. 83a[^115] Übergangsbestimmung zur Änderung vom 20. August 2014
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember 2015 gültig.
 
-###### Art. 83b[^98] Übergangbestimmung zur Änderung vom 11. September 2015
+###### Art. 83b[^116] Übergangbestimmung zur Änderung vom 11. September 2015
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember 2019 gültig.
 
-###### Art. 83c[^99] Übergangsbestimmung zur Änderung vom 3. April 2020
+###### Art. 83c[^117]
 
-J+S-Angebote von Organisatoren, die zwischen dem 1. Oktober 2018 und dem 30. September 2021 ein J+S-Angebot abgeschlossen haben, werden bis zum 31. Dezember 2023 auch dann bewilligt, wenn die Organisatoren nicht nach Artikel 10*a* registriert sind.
+###### Art. 83d[^118]
 
-###### Art. 83d[^100]
+###### Art. 83e[^119] Übergangsbestimmung zur Änderung vom 30. März 2022
+
+<sup>1</sup> J+S-Angebote von Organisatoren, die zwischen dem 1. Dezember 2019 und dem 30. November 2022 ein J+S-Angebot abgeschlossen haben, werden bis zum 30. November 2025 auch dann bewilligt, wenn die Organisatoren nicht nach Artikel 10*a* registriert sind.
+
+<sup>2</sup> Das BASPO kann die Zusatzanerkennung Sicherheit an Personen vergeben, die vor dem 31. Dezember 2025 eine Weiterbildung zu Themen der Sicherheit in der jeweiligen Sportart abgeschlossen haben.
 
 ###### Art. 84 Inkrafttreten
 
@@ -1180,7 +1200,7 @@ Pharmakologisch wirksame Substanzen, die nachfolgend nicht aufgeführt sind und 
 
 a. Exogene anabol-androgene Steroide
 
-**1-Androstendiol** (5α-androst-1-en-3β,17β-diol), **1-Androstendion** (5α-androst-1-en-3,17-dion), **Bolandiol** (estr-4-en-3β,17β-diol), **Bolasteron**, **Boldenon**, **Boldion** (androsta-1,4-dien-3,17-dion), **Calusteron**, **Clostebol**, **Danazol**(17α-ethynyl-17β-hydroxyandrost-4-eno[2,3-d]isoxazol), **Dehydrochlormethyltestosteron** (4-chloro-17β-hydroxy-17α-methylandrosta-1,4-dien-3-on), **Desoxymethyltestosteron** (17α-methyl-5α-androst-2-en-17β-ol), **Drostanolon**, **Ethylestrenol** (19-nor-17α-pregn-4-en-17-ol), **Fluoxymesteron**, **Formebolon**, **Furazabol** (17β-hydroxy-17α-methyl-5α-androstano[2,3-c]-furazan), **Gestrinon**, **4-Hydroxytestosteron** (4,17β-dihydroxy-androst-4-en-3-on), **Mestanolon**, **Mesterolon**, **Metenolon**, **Methandi****e****non** (17β-hydroxy-17α-methylandrosta-1,4-dien-3-on), **Methandriol**, **Methast****e****ron** (2α,17α-dimethyl-5α-androstan-3-on-17β-ol), **Methyldienolon** (17β-hydroxy-17α-methylestra-4,9-dien-3-on), **Methyl-1-testosteron** (17β-hydroxy-17α-methyl-5α-androst-1-en-3-on), **Methylnortestosteron** (17β-hydroxy-17α-methylestr-4-en-3-on), **Methyltestosteron**, **Metribolon**(Methyltrienolon 17β-hydroxy-17α-methylestra-4,9,11-trien-3-on), **Miboleron**, **Nandrolon**, **19-Norandrostendion** (estr-4-en-3,17-dion), **Norboleton**, **Norclostebol**, **Norethandrolon**, **Oxabolon**, **Oxandrolon**, **Oxymesteron**, **Oxymetholon**, **Prostanozol** (17β-hydroxy-5α-androstano[3,2-c]pyrazol), **Quinbolon**, **Stanozolol**, **Stenbolon**, **1-Testosteron** (17β-hydroxy-5α-androst-1-en-3-on), **Tetrahydrogestrinon** (18a-homo-pregna-4,9,11-trien-17β-ol-3-on), **Trenbolon**
+**1-Androstendiol** (5α-androst-1-en-3β,17β-diol), **1-Androstendion** (5α-androst-1-en-3,17-dion), **Bolandiol** (estr-4-en-3β,17β-diol), **Bolasteron**, **Boldenon**, **Boldion** (androsta-1,4-dien-3,17-dion), **Calusteron**, **Clostebol**, **Danazol**(17α-ethynyl-17β-hydroxyandrost-4-eno[2,3-d]isoxazol), **Dehydrochlormethyltestosteron** (4-chloro-17β-hydroxy-17α-methylandrosta-1,4-dien-3-on), **Desoxymethyltestosteron** (17α-methyl-5α-androst-2-en-17β-ol), **Drostanolon**, **Ethylestrenol** (19-nor-17α-pregn-4-en-17-ol), **Fluoxymesteron**, **Formebolon**, **Furazabol** (17β-hydroxy-17α-methyl-5α-androstano[2,3-c]-furazan), **Gestrinon**, **4-Hydroxytestosteron** (4,17β-dihydroxy-androst-4-en-3-on), **Mestanolon**, **Mesterolon**, **Metenolon**, **Methandienon** (17β-hydroxy-17α-methylandrosta-1,4-dien-3-on), **Methandriol**, **Methasteron** (2α,17α-dimethyl-5α-androstan-3-on-17β-ol), **Methyldienolon** (17β-hydroxy-17α-methylestra-4,9-dien-3-on), **Methyl-1-testosteron** (17β-hydroxy-17α-methyl-5α-androst-1-en-3-on), **Methylnortestosteron** (17β-hydroxy-17α-methylestr-4-en-3-on), **Methyltestosteron**, **Metribolon**(Methyltrienolon 17β-hydroxy-17α-methylestra-4,9,11-trien-3-on), **Miboleron**, **Nandrolon**, **19-Norandrostendion** (estr-4-en-3,17-dion), **Norboleton**, **Norclostebol**, **Norethandrolon**, **Oxabolon**, **Oxandrolon**, **Oxymesteron**, **Oxymetholon**, **Prostanozol** (17β-hydroxy-5α-androstano[3,2-c]pyrazol), **Quinbolon**, **Stanozolol**, **Stenbolon**, **1-Testosteron** (17β-hydroxy-5α-androst-1-en-3-on), **Tetrahydrogestrinon** (18a-homo-pregna-4,9,11-trien-17β-ol-3-on), **Trenbolon**
 
 b. Endogene anabol androgene Steroide
 
@@ -1253,96 +1273,115 @@ Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gü
 [^5]: SR 935.91
 [^6]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1513).
 [^7]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
-[^8]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^8]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
 [^9]: Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
 [^10]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1513).
 [^11]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
 [^12]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
-[^13]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^14]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^15]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1513).
-[^16]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1513).
-[^17]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^18]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^19]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^20]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
-[^21]: Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^22]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
-[^23]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
-[^24]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
-[^25]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
-[^26]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^27]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
-[^28]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1513).
-[^29]: Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
-[^30]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
-[^31]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
-[^32]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Aug. 2021 bis zum 31. Dez. 2022 (AS 2021 417).
-[^33]: Satz aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
-[^34]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^35]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^36]: Aufgehoben durch Ziff. I der V vom 20. Aug. 2014, mit Wirkung seit 1. Okt. 2014 (AS 2014 2841).
-[^37]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
-[^38]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^39]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^40]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^41]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^42]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
-[^43]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^44]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^45]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^46]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^47]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
-[^48]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
-[^49]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 17).
-[^50]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 17).
-[^51]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 1. Dez. 2020 (AS 2020 4579).
-[^52]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^53]: SR 412.10
-[^54]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^55]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^56]: SR 616.1
-[^57]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^58]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^59]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^60]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^61]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^62]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^63]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^64]: Aufgehoben durch Ziff. I der V vom 11. Aug. 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 498).
-[^65]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^66]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^67]: SR 414.20
-[^68]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^69]: SR 414.20
-[^70]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^71]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^72]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^73]: SR 414.20
-[^74]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
-[^75]: Aufgehoben durch Ziff. I der V vom 11. Aug. 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 498).
-[^76]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^77]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^78]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^79]: [AS 1984 28, 1992 1027 Art. 19, 1993 901 Anhang Ziff. 4 2080 Anhang Ziff. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 Anhang Ziff. 39, 2008 433, 2010 651, 2011 4497 Ziff. I 1, 2012 3655 Ziff. I 13, 2013 2639. AS 2013 4425 Art. 57 Abs. 1]. Siehe heute: das BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation (SR 420.1).
-[^80]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^81]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^82]: Fassung gemäss Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^83]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^84]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^85]: SR 935.51
-[^86]: SR 616.1
-[^87]: Aufgehoben durch Art. 10 der V vom 15. Nov. 2017 über die Gebühren des Bundesamts für Sport, mit Wirkung seit 1. Jan. 2018 (AS 2017 6601).
-[^88]: SR 419.1
+[^13]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^14]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^15]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^16]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^17]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1513).
+[^18]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1513).
+[^19]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^20]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^21]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^22]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^23]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^24]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
+[^25]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^26]: Eingefügt durch Ziff. I der V vom 11. Sept. 2015 (AS 2015 3701). Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^27]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^28]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
+[^29]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
+[^30]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^31]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^32]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^33]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^34]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^35]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^36]: SR 935.51
+[^37]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^38]: SR 120
+[^39]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^40]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^41]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
+[^42]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^43]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
+[^44]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1513).
+[^45]: Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
+[^46]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
+[^47]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
+[^48]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Aug. 2021 bis zum 31. Dez. 2022 (AS 2021 417).
+[^49]: Satz aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
+[^50]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^51]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^52]: Aufgehoben durch Ziff. I der V vom 20. Aug. 2014, mit Wirkung seit 1. Okt. 2014 (AS 2014 2841).
+[^53]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
+[^54]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^55]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^56]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^57]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^58]: Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^59]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^60]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^61]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^62]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^63]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^64]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^65]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
+[^66]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 17).
+[^67]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 17).
+[^68]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 1. Dez. 2020 (AS 2020 4579).
+[^69]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^70]: SR 412.10
+[^71]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^72]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^73]: SR 616.1
+[^74]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^75]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^76]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^77]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^78]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^79]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^80]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^81]: Aufgehoben durch Ziff. I der V vom 11. Aug. 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 498).
+[^82]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^83]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^84]: SR 414.20
+[^85]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^86]: SR 414.20
+[^87]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^88]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
 [^89]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^90]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^91]: [AS 1987 1703; 1990 981; 1994 1392; 1996 3018; 1998 1472; 2000 2427, 2966; 2002 723 Anhang 2 Ziff. 2, 4003, 2004 4593; 2005 257; 2006 4705 Ziff. II 28; 2007 4297, 5823 Ziff. I 3; 2011 5227 Ziff. I 4.2]
-[^92]: [AS 1976 1403; 1998 1822 Art. 24 Abs. 1 Bst. e]
-[^93]: [AS 1987 1464;1996 2243 Ziff. I 22 3021]
-[^94]: [AS 2001 2971; 2007 1469 Anhang 4 Ziff. 6]
-[^95]: Die Änderungen können unter AS 2012 3967 konsultiert werden.
-[^96]: S. auch: Art. 83a.
-[^97]: Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
-[^98]: Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^99]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^100]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^90]: SR 414.20
+[^91]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
+[^92]: Aufgehoben durch Ziff. I der V vom 11. Aug. 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 498).
+[^93]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^94]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^95]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^96]: [AS 1984 28; 1992 1027 Art. 19; 1993 901 Anhang Ziff. 4, 2080 Anhang Ziff. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 Anhang Ziff. 39; 2008 433; 2010 651; 2011 4497 Ziff. I 1; 2012 3655 Ziff. I 13; 2013 2639. AS 2013 4425 Art. 57 Abs. 1]. Siehe heute: das BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation (SR 420.1).
+[^97]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^98]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^99]: Fassung gemäss Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^100]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^101]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^102]: SR 935.51
+[^103]: SR 616.1
+[^104]: Aufgehoben durch Art. 10 der V vom 15. Nov. 2017 über die Gebühren des Bundesamts für Sport, mit Wirkung seit 1. Jan. 2018 (AS 2017 6601).
+[^105]: SR 419.1
+[^106]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^107]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^108]: [AS 1987 1703; 1990 981; 1994 1392; 1996 3018; 1998 1472; 2000 2427, 2966; 2002 723 Anhang 2 Ziff. 2, 4003, 2004 4593; 2005 257; 2006 4705 Ziff. II 28; 2007 4297, 5823 Ziff. I 3; 2011 5227 Ziff. I 4.2]
+[^109]: [AS 1976 1403; 1998 1822 Art. 24 Abs. 1 Bst. e]
+[^110]: [AS 1987 1464;1996 2243 Ziff. I 22, 3021]
+[^111]: [AS 2001 2971; 2007 1469 Anhang 4 Ziff. 6]
+[^112]: Die Änderungen können unter AS 2012 3967 konsultiert werden.
+[^113]: S. auch: Art. 83a.
+[^114]: Aufgehoben durch Ziff. I der V vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 217).
+[^115]: Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
+[^116]: Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^117]: Eingefügt durch Ziff. I der V vom 3. April 2020 (AS 2020 1513). Aufgehoben durch Ziff. I der V vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 217).
+[^118]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^119]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
