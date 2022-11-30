@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.22"
 title: "Verordnung über die Ausbildung und die Übungen der für den Bevölkerungsschutz zuständigen Organe"
 lang: "de"
-version: "2010-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.22/versions/5257/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.22/versions/7631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6376"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Ausbildung und die Übungen der für den Bevölkerungsschutz zuständigen Organe
 
-vom 09.02.2010 (Fassung in Kraft getreten am 01.07.2010)
+vom 09.02.2010 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>1</sup> Die Chefin oder der Chef und die Mitglieder des kommunalen Führungsorgans müssen sich im Hinblick auf die Erfüllung ihrer Aufgaben ausbilden.
 
-<sup>2</sup> Sie besuchen die Kurse, die vom Amt für Bevölkerungsschutz und Militär (das Amt) unter der Leitung des kantonalen Führungsorgans durchgeführt werden.
+<sup>2</sup> Sie besuchen die Kurse, die vom Amt für zivile Sicherheit und Militär (das Amt) unter der Leitung des kantonalen Führungsorgans durchgeführt werden.
 
 <sup>3</sup> Sie können weitere Kurse, insbesondere solche zu Risikoanalyse und Prävention, besuchen.
 
@@ -104,6 +104,7 @@ beschliesst:
 |---|---|---|---|---|
 | 09.02.2010 | Erlass | Grunderlass | 01.03.2010 | 2010_022 |
 | 09.11.2010 | Art. 4 | geändert | 01.07.2010 | 2010_117 |
+| 08.11.2022 | Art. 4 Abs. 2 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -111,3 +112,4 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.02.2010 | 01.03.2010 | 2010_022 |
 | Art. 4 | geändert | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 4 Abs. 2 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |

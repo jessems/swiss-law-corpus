@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.22"
 title: "Verordnung über die Ausbildung und die Übungen der für den Bevölkerungsschutz zuständigen Organe"
 lang: "fr"
-version: "2010-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.22/versions/5257/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.22/versions/7631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6376"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la formation et les exercices des organes de la protection de la population
 
-du 09.02.2010 (version entrée en vigueur le 01.07.2010)
+du 09.02.2010 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -54,7 +54,7 @@ Arrête:
 
 <sup>1</sup> Le ou la chef-fe et les membres de l'organe communal de conduite se forment à l'exercice de leurs fonctions.
 
-<sup>2</sup> Ils suivent à cet effet les cours qui sont dispensés, sous la direction de l'organe cantonal de conduite, par le Service de la protection de la population et des affaires militaires (ci-après: le Service).
+<sup>2</sup> Ils suivent à cet effet les cours qui sont dispensés, sous la direction de l'organe cantonal de conduite, par le Service de la sécurité civile et militaire (ci-après: le Service).
 
 <sup>3</sup> Ils peuvent suivre d'autres cours, particulièrement en matière d'analyse des risques et de prévention.
 
@@ -104,6 +104,7 @@ Arrête:
 |---|---|---|---|---|
 | 09.02.2010 | Acte | acte de base | 01.03.2010 | 2010_022 |
 | 09.11.2010 | Art. 4 | modifié | 01.07.2010 | 2010_117 |
+| 08.11.2022 | Art. 4 al. 2 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -111,3 +112,4 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 09.02.2010 | 01.03.2010 | 2010_022 |
 | Art. 4 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 4 al. 2 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
