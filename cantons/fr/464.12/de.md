@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "464.12"
 title: "Verordnung über die Sportschiessanlagen"
 lang: "de"
-version: "2022-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.12/versions/7265/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.12/versions/8572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33862"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Sportschiessanlagen
 
-vom 22.02.2022 (Fassung in Kraft getreten am 01.03.2022)
+vom 22.02.2022 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 2 Zuständiges Organ
 
-<sup>1</sup> Das Amt für Bevölkerungsschutz und Militär (BSMA) ist für die Sicherheit der Sportschiessanlagen zuständig.
+<sup>1</sup> Das Amt für zivile Sicherheit und Militär (AZSM) ist für die Sicherheit der Sportschiessanlagen zuständig.
 
 ###### Art. 3 Kantonale Schiessanlagenexpertin oder kantonaler Schiessanlagenexperte
 
@@ -52,7 +52,7 @@ beschliesst:
 
 ###### Art. 4 Verzeichnis der Sportschiessanlagen
 
-<sup>1</sup> Das BSMA führt das Verzeichnis der Sportschiessanlagen im Kanton Freiburg. Das Register enthält folgende Angaben:
+<sup>1</sup> Das AZSM führt das Verzeichnis der Sportschiessanlagen im Kanton Freiburg. Das Register enthält folgende Angaben:
 
 - a) Art der Anlage;
 - b) zugelassene Disziplinen;
@@ -68,7 +68,7 @@ beschliesst:
 
 ###### Art. 6 Betriebsbewilligungsverfahren – Abnahmebericht
 
-<sup>1</sup> Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte erstellt den Abnahmebericht zuhanden des BSMA.
+<sup>1</sup> Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte erstellt den Abnahmebericht zuhanden des AZSM.
 
 <sup>2</sup> Der Abnahmebericht wird den folgenden Stellen und Verantwortlichen zugestellt:
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### Art. 7 Betriebsbewilligung
 
-<sup>1</sup> Das BSMA erteilt die Betriebsbewilligung, wenn:
+<sup>1</sup> Das AZSM erteilt die Betriebsbewilligung, wenn:
 
 - a) der Abnahmebericht bestätigt, dass die Schiessanlage die sicherheitstechnischen Anforderungen der Dachorganisationen, die den Schiesssport regeln, erfüllt;
 - b) die Betreiberin oder der Betreiber einen gültigen Versicherungsnachweis vorlegt.
@@ -99,14 +99,14 @@ beschliesst:
 
 ###### Art. 9 Entzug der Betriebsbewilligung und Sperrung
 
-<sup>1</sup> Aus Sicherheitsgründen kann das BSMA von Amtes wegen:
+<sup>1</sup> Aus Sicherheitsgründen kann das AZSM von Amtes wegen:
 
 - a) die Betriebsbewilligung einer Sportschiessanlage entziehen;
 - b) die teilweise oder vollständige Sperrung einer Sportschiessanlage anordnen.
 
 <sup>2</sup> Der Entzug der Betriebsbewilligung und die Sperrung einer Sportschiessanlage können auch auf Ersuchen der Betreiberin bzw. des Betreibers oder der Eigentümerschaft verfügt werden.
 
-<sup>3</sup> Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte kann aus Sicherheitsgründen die provisorische Sperrung einer Sportschiessanlage bis zum Entscheid des BSMA verfügen.
+<sup>3</sup> Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte kann aus Sicherheitsgründen die provisorische Sperrung einer Sportschiessanlage bis zum Entscheid des AZSM verfügen.
 
 ###### Art. 10 Pflichten der Betreiberinnen und Betreiber
 
@@ -132,11 +132,11 @@ beschliesst:
 
 ###### Art. 13 Entschädigungen
 
-<sup>1</sup> Die Entschädigungen der kantonalen Schiessanlagenexpertin oder des kantonalen Schiessanlagenexperten richten sich nach der Verordnung des VBS über die eidgenössischen Schiessoffiziere und die kantonalen Schiesskommissionen.
+<sup>1</sup> Die Entschädigungen der kantonalen Schiessanlagenexpertin oder des kantonalen Schiessanlagenexperten richten sich nach der Verordnung des VBS über die eidgenössischen Schiessoffiziere und die kantonalen Schiesskommissionen[^1].
 
 ###### Art. 14 Rechtsmittel
 
-<sup>1</sup> Die in Anwendung dieser Verordnung getroffenen Entscheide können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+<sup>1</sup> Die in Anwendung dieser Verordnung getroffenen Entscheide können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege[^2] angefochten werden.
 
 2022_021
 
@@ -145,9 +145,24 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 22.02.2022 | Erlass | Grunderlass | 01.03.2022 | 2022_021 |
+| 08.11.2022 | Art. 2 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 4 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 6 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 7 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 9 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 08.11.2022 | Art. 9 Abs. 3 | geändert | 01.12.2022 | 2022_113 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.02.2022 | 01.03.2022 | 2022_021 |
+| Art. 2 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 4 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 6 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 7 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 9 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 9 Abs. 3 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+
+[^1]: SR 512.313
+[^2]: SGF 150.1
