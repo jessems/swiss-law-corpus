@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2022-07-08"
-source: "https://www.lexfind.ch/tolv/220481/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Jagdverordnung (JaV)
-vom 06.06.2016 (Fassung in Kraft getreten am 08.07.2022)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.12.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -737,8 +737,9 @@ oder vom kantonalen Schiessanlagenexperten anerkannten Schiessplätzen
 und unter Vorbehalt der Zustimmung der Verantwortlichen dieser Plätze und
 der Grundeigentümerinnen und -eigentümer erprobt werden.
 2
-Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für Bevölkerungsschutz und Militär; dieses holt die Stellungnahme der kantonalen Schiessanlagenexpertin
-oder des kantonalen Schiessanlagenexperten ein.
+Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für zivile Sicherheit und Militär;
+dieses holt die Stellungnahme der kantonalen Schiessanlagenexpertin oder
+des kantonalen Schiessanlagenexperten ein.
 4.6
 
 Jagdhunde und Schweisshunde
@@ -2288,6 +2289,7 @@ Beschluss
 28.06.2022
 28.06.2022
 28.06.2022
+08.11.2022
 
 Berührtes Element
 Art. 67 Abs. 3
@@ -2341,6 +2343,7 @@ Art. 67 Abs. 1, a), 1.
 Art. 67 Abs. 1, a), 2.
 Abschnitt 7
 Art. 88a
+Art. 40 Abs. 2
 
 Änderungstyp
 aufgehoben
@@ -2394,6 +2397,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 39
 
@@ -2449,6 +2453,7 @@ Inkrafttreten
 08.07.2022
 08.07.2022
 08.07.2022
+01.12.2022
 
 Quelle (ASF seit 2002)
 2021_059
@@ -2502,6 +2507,7 @@ Quelle (ASF seit 2002)
 2022_078
 2022_078
 2022_078
+2022_113
 
 922.11
 
@@ -2787,6 +2793,7 @@ Art. 39 Abs. 1, c)
 Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 40 Abs. 2
+Art. 40 Abs. 2
 Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 43 Abs. 3
@@ -2824,7 +2831,6 @@ Art. 66 Abs. 2
 Art. 66 Abs. 3
 Art. 66 Abs. 11
 Art. 66 Abs. 12
-Art. 66 Abs. 12
 
 Änderungstyp
 geändert
@@ -2836,6 +2842,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2878,7 +2885,6 @@ geändert
 aufgehoben
 geändert
 eingefügt
-aufgehoben
 
 Beschluss
 26.05.2021
@@ -2895,6 +2901,7 @@ Beschluss
 22.02.2022
 17.08.2020
 22.02.2022
+08.11.2022
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2932,7 +2939,6 @@ Beschluss
 28.06.2022
 28.06.2022
 26.05.2021
-28.06.2022
 
 41
 
@@ -2951,6 +2957,7 @@ Inkrafttreten
 01.03.2022
 01.09.2020
 01.03.2022
+01.12.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2988,7 +2995,6 @@ Inkrafttreten
 08.07.2022
 08.07.2022
 01.07.2021
-08.07.2022
 
 Quelle (ASF seit 2002)
 2021_059
@@ -3005,6 +3011,7 @@ Quelle (ASF seit 2002)
 2022_021
 2020_092
 2022_021
+2022_113
 2021_059
 2021_059
 2021_059
@@ -3042,12 +3049,12 @@ Quelle (ASF seit 2002)
 2022_078
 2022_078
 2021_059
-2022_078
 
 922.11
 
 Jagdverordnung
 Berührtes Element
+Art. 66 Abs. 12
 Art. 66 Abs. 13
 Art. 67 Abs. 1, a)
 Art. 67 Abs. 1, a)
@@ -3101,6 +3108,7 @@ Abschnitt 7
 Art. 88a
 
 Änderungstyp
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -3154,6 +3162,7 @@ geändert
 eingefügt
 
 Beschluss
+28.06.2022
 26.05.2021
 26.05.2021
 28.06.2022
@@ -3209,6 +3218,7 @@ Beschluss
 42
 
 Inkrafttreten
+08.07.2022
 01.07.2021
 01.07.2021
 08.07.2022
@@ -3262,6 +3272,7 @@ Inkrafttreten
 08.07.2022
 
 Quelle (ASF seit 2002)
+2022_078
 2021_059
 2021_059
 2022_078
@@ -3313,3 +3324,9 @@ Quelle (ASF seit 2002)
 2021_148
 2022_078
 2022_078
+
+922.11
+
+Jagdverordnung
+
+43

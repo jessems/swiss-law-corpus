@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2022-07-08"
-source: "https://www.lexfind.ch/tolv/220481/fr"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/223408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Ordonnance concernant la chasse (OCha)
-du 06.06.2016 (version entrée en vigueur le 08.07.2022)
+du 06.06.2016 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages ainsi que son ordonnance du 29 février 1988 (ordonnance fédérale sur la chasse);
@@ -770,8 +770,7 @@ Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconn
 sous réserve de l'accord des responsables desdites places et des propriétaires
 des terrains.
 2
-L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la protection de la population et des affaires militaires; celui-ci requiert l'avis de l'expert ou l'experte cantonal-e des
-installations de tir sportif.
+L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la sécurité civile et militaire; celui-ci requiert l'avis de l'expert ou l'experte cantonal-e des installations de tir sportif.
 4.6
 
 Chiens de chasse et chiens de rouge
@@ -809,6 +808,7 @@ peuvent faire usage des chiens durant les jours et les heures de chasse.
 4
 Il est toutefois interdit de laisser chasser des chiens:
 a) dans les lieux où la chasse est interdite;
+
 16
 
 922.11
@@ -2548,19 +2548,23 @@ Elément touché
 
 28.06.2022
 28.06.2022
+08.11.2022
 
 Section 7
 Art. 88a
+Art. 40 al. 2
 
 Type de
 modification
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
 08.07.2022
 08.07.2022
+01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -2606,12 +2610,12 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
 
 Source (ROF depuis 2002)
 
 2022_078
 2022_078
+2022_113
 
 Tableau des modifications – Par article
 Elément touché
@@ -2655,7 +2659,6 @@ Art. 22 al. 1, d)
 Art. 22 al. 1, e)
 Art. 23 al. 1, a)
 Art. 23 al. 1, b)
-Art. 23 al. 1, c)
 
 Type de
 modification
@@ -2699,7 +2702,6 @@ modifié
 introduit
 modifié
 modifié
-abrogé
 
 Adoption
 06.06.2016
@@ -2735,7 +2737,6 @@ Adoption
 26.05.2021
 26.05.2021
 17.08.2020
-26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2786,12 +2787,12 @@ Adoption
 2021_059
 2021_059
 2021_059
-2021_059
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 23 al. 1, c)
 Art. 23 al. 1, d)
 Art. 23 al. 1, e)
 Art. 23 al. 1, f)
@@ -2813,6 +2814,7 @@ Art. 36 al. 4
 Art. 39 al. 1, b)
 Art. 39 al. 1, c)
 Art. 40 al. 1
+Art. 40 al. 2
 Art. 40 al. 2
 Art. 40 al. 2
 Art. 43 al. 1
@@ -2841,8 +2843,6 @@ Art. 62 al. 1
 Art. 62 al. 3, a)
 Art. 62 al. 5
 Art. 64 al. 2
-Art. 64 al. 2a
-Art. 65 al. 1
 
 Type de
 modification
@@ -2850,6 +2850,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+abrogé
 introduit
 modifié
 modifié
@@ -2871,6 +2872,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2892,13 +2894,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
 modifié
 introduit
 modifié
 
 Adoption
+26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2922,6 +2923,7 @@ Adoption
 22.02.2022
 17.08.2020
 22.02.2022
+08.11.2022
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2948,8 +2950,6 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
 
 40
 
@@ -2960,6 +2960,7 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
 01.09.2020
 01.07.2021
 01.09.2020
@@ -2978,6 +2979,7 @@ vigueur
 01.03.2022
 01.09.2020
 01.03.2022
+01.12.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2998,8 +3000,6 @@ vigueur
 01.07.2017
 01.07.2021
 08.07.2022
-01.07.2021
-01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3008,6 +3008,7 @@ vigueur
 01.07.2021
 
 Source (ROF depuis 2002)
+2021_059
 2021_059
 2021_059
 2021_059
@@ -3031,6 +3032,7 @@ Source (ROF depuis 2002)
 2022_021
 2020_092
 2022_021
+2022_113
 2021_059
 2021_059
 2021_059
@@ -3057,13 +3059,13 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
-2021_059
-2021_059
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 64 al. 2a
+Art. 65 al. 1
 Art. 65 al. 2
 Art. 65 al. 3
 Art. 66
@@ -3113,11 +3115,11 @@ Art. 80 al. 1, c)
 Art. 80 al. 1, c), 1.
 Art. 80 al. 1, c), 2.
 Art. 80 al. 1, d)
-Art. 80 al. 1a
-Art. 80 al. 3
 
 Type de
 modification
+introduit
+modifié
 abrogé
 modifié
 titre modifié
@@ -3167,10 +3169,10 @@ modifié
 introduit
 introduit
 abrogé
-introduit
-abrogé
 
 Adoption
+26.05.2021
+26.05.2021
 26.05.2021
 26.05.2021
 28.06.2022
@@ -3220,13 +3222,13 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
 
 41
 
 Entrée en
 vigueur
+01.07.2021
+01.07.2021
 01.07.2021
 01.07.2021
 08.07.2022
@@ -3276,10 +3278,10 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
 
 Source (ROF depuis 2002)
+2021_059
+2021_059
 2021_059
 2021_059
 2022_078
@@ -3329,13 +3331,13 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
-2021_059
-2021_059
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 80 al. 1a
+Art. 80 al. 3
 Art. 80 al. 5
 Art. 80a
 Art. 82 al. 1
@@ -3349,6 +3351,8 @@ Art. 88a
 
 Type de
 modification
+introduit
+abrogé
 modifié
 introduit
 modifié
@@ -3361,6 +3365,8 @@ modifié
 introduit
 
 Adoption
+26.05.2021
+26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3381,6 +3387,8 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2021
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3388,6 +3396,8 @@ vigueur
 08.07.2022
 
 Source (ROF depuis 2002)
+2021_059
+2021_059
 2021_059
 2021_059
 2021_059
