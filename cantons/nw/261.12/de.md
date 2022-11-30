@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.12"
 title: "Landratsbeschluss über den Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht"
 lang: "de"
-version: "2010-06-09"
-source: "https://www.lexfind.ch/tolv/208181/de"
+version: "2022-12-01"
+source: "https://www.lexfind.ch/tolv/229279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13513"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 Landratsbeschluss
 über den Gesamtbeschäftigungsgrad der Präsidien am
 Kantonsgericht
-vom 9. Juni 2010 (Stand 9. Juni 2010)
+vom 9. Juni 2010 (Stand 1. Dezember 2022)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 7 und 130 des Gesetzes vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)1),
 beschliesst:
 Ziff. 1
-Der Beschäftigungsgrad der Präsidien beträgt insgesamt höchstens
-300 Stellenprozente.
+Der Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht beträgt insgesamt höchstens 350 Stellenprozente. *
 1
 
 Der Landrat legt bei der Wahl den Beschäftigungsgrad der einzelnen
@@ -49,7 +48,6 @@ NG 261.1
 1
 
 261.12
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -71,10 +69,19 @@ Erstfassung
 
 A 2010, 1092
 
+30.11.2022
+
+01.12.2022
+
+Ziff. 1 Abs. 1
+
+geändert
+
+2022-033
+
 2
 
 261.12
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -95,5 +102,15 @@ Erlass
 Erstfassung
 
 A 2010, 1092
+
+Ziff. 1 Abs. 1
+
+30.11.2022
+
+01.12.2022
+
+geändert
+
+2022-033
 
 3
