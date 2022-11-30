@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/7322/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/8584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur la protection des biens culturels
 
 (RELPBC)
 
-du 17.08.1993 (version entrée en vigueur le 01.02.2022)
+du 17.08.1993 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 # 1 Mesures d'encouragement
 
-## 1.1 Aide (art. 11 al. 2 LPBC)
+## 1.1 Aide (art. 11 al. 2 LPBC[^1])
 
 ###### Art. 1 Objet et nature
 
@@ -47,7 +47,7 @@ Arrête:
 
 <sup>4</sup> La Direction fixe le montant de la subvention, jusqu'à concurrence de 20'000 francs. Au-delà de cette somme, le Conseil d'Etat décide.
 
-## 1.2 Aide financière (art. 13 à 18 LPBC)
+## 1.2 Aide financière (art. 13 à 18 LPBC[^2])
 
 ###### Art. 3 Objet
 
@@ -116,7 +116,7 @@ Arrête:
 
 <sup>1</sup> L'autorité peut demander au bénéficiaire d'une aide financière de respecter les devoirs particuliers suivants:
 
-- a) procéder, à ses frais, à l'inscription de la mention au registre foncier, pour une durée de dix ans, de la subvention octroyée, en tant que restriction de droit public à la propriété au sens de l'article 702 du code civil suisse;
+- a) procéder, à ses frais, à l'inscription de la mention au registre foncier, pour une durée de dix ans, de la subvention octroyée, en tant que restriction de droit public à la propriété au sens de l'article 702 du code civil suisse[^3];
 - b) remettre au Service des biens culturels une documentation, avec photographies, sur les travaux de restauration du bien culturel;
 - c) permettre un examen du bien culturel après l'achèvement des travaux;
 - d) annoncer au Service des biens culturels une éventuelle aliénation du bien culturel protégé intervenant dans les dix ans dès l'octroi de l'aide financière.
@@ -133,11 +133,11 @@ Arrête:
 
 <sup>1<sup>bis</sup></sup> Ces taux sont réduits de moitié lorsque le propriétaire est une personne morale de droit public, y compris les personnes morales de droit public canonique, à l'exception toutefois des couvents et des cas visés par l'alinéa 4.
 
-<sup>2</sup> Le taux fixé conformément à l'alinéa 1 peut exceptionnellement être augmenté ou réduit jusqu'à 5 % dans les cas visés par l'article 16 al. 2 LPBC. Il ne peut toutefois être supérieur à 22 %, hormis dans les cas visés par l'alinéa 4.
+<sup>2</sup> Le taux fixé conformément à l'alinéa 1 peut exceptionnellement être augmenté ou réduit jusqu'à 5 % dans les cas visés par l'article 16 al. 2 LPBC[^4]. Il ne peut toutefois être supérieur à 22 %, hormis dans les cas visés par l'alinéa 4.
 
 <sup>3</sup> Le Conseil d'Etat détermine de cas en cas le montant des aides financières qui ne revêtent pas la forme de la subvention.
 
-<sup>4</sup> Il détermine le taux de la subvention cantonale pour les projets bénéficiant d'une aide financière fédérale dans le cadre d'une convention-programme, conformément à l'article 16 al. 3 LPBC.
+<sup>4</sup> Il détermine le taux de la subvention cantonale pour les projets bénéficiant d'une aide financière fédérale dans le cadre d'une convention-programme, conformément à l'article 16 al. 3 LPBC[^5].
 
 ###### Art. 11 Refus de la subvention
 
@@ -176,7 +176,7 @@ Arrête:
 
 # 2 Mesures de protection des biens culturels meubles
 
-## 2.1 Mise sous protection (art. 21 LPBC)
+## 2.1 Mise sous protection (art. 21 LPBC[^6])
 
 ###### Art. 17 Compétence
 
@@ -208,7 +208,7 @@ Arrête:
 
 <sup>1</sup> Les meubles sont mis sous protection par voie de décision. Ils peuvent toutefois l'être par voie contractuelle lorsque l'intérêt de la protection l'exige, notamment lorsque celle-ci appelle des solutions négociées.
 
-<sup>2</sup> La décision ou le contrat mentionne expressément la teneur des articles 23 al. 1, 24, 25 al. 1, 26 al. 2 et 30 LPBC ainsi que les autres effets de la mise sous protection.
+<sup>2</sup> La décision ou le contrat mentionne expressément la teneur des articles 23 al. 1, 24, 25 al. 1, 26 al. 2 et 30 LPBC[^7] ainsi que les autres effets de la mise sous protection.
 
 <sup>3</sup> La mise sous protection d'un meuble par une mesure relevant de l'aménagement du territoire demeure réservée.
 
@@ -222,7 +222,7 @@ Arrête:
 
 <sup>4</sup> La décision est révoquée lorsqu'il apparaît que la protection n'est pas ou plus justifiée. S'il s'agit d'un contrat, celui-ci peut être révisé. A défaut d'accord, la voie de l'action de droit administratif est réservée.
 
-## 2.2 Aliénation par des personnes morales de droit public (art. 24 LPBC)
+## 2.2 Aliénation par des personnes morales de droit public (art. 24 LPBC[^8])
 
 ###### Art. 23 Demande d'autorisation
 
@@ -238,7 +238,7 @@ Arrête:
 
 <sup>1</sup> La Direction autorise l'aliénation dans les soixante jours à compter du dépôt de la demande.
 
-## 2.3 Droit de préemption (art. 25 et 26 LPBC)
+## 2.3 Droit de préemption (art. 25 et 26 LPBC[^9])
 
 ###### Art. 26 Annonce de la vente
 
@@ -264,7 +264,7 @@ Arrête:
 
 <sup>2</sup> Les dispositions de la législation sur les finances de l'Etat demeurent réservées.
 
-## 2.4 Contrôle de la restauration et du commerce (art. 30 et 31 LPBC)
+## 2.4 Contrôle de la restauration et du commerce (art. 30 et 31 LPBC[^10])
 
 ###### Art. 29 Contrôle de la restauration
 
@@ -283,11 +283,11 @@ Arrête:
 
 <sup>2</sup> Ils doivent inscrire dans un registre les opérations d'acquisition et de vente des biens culturels qui revêtent une importance exceptionnelle pour le patrimoine culturel fribourgeois.
 
-# 3 Protection en cas de conflit armé et de crise(art. 32 et 33 LPBC)
+# 3 Protection en cas de conflit armé et de crise(art. 32 et 33 LPBC[^11])
 
 ###### Art. 31 Notion
 
-<sup>1</sup> Le terme de crise, au sens de la loi, englobe également les situations de catastrophe.
+<sup>1</sup> Le terme de crise, au sens de la loi[^12], englobe également les situations de catastrophe.
 
 ###### Art. 32 Compétence
 
@@ -297,7 +297,7 @@ Arrête:
 
 ###### Art. 33 Attributions du Service des biens culturels
 
-<sup>1</sup> Dans le cadre des tâches dévolues à l'Etat par la loi (art. 33 LPBC), le Service des biens culturels exerce notamment les attributions suivantes:
+<sup>1</sup> Dans le cadre des tâches dévolues à l'Etat par la loi (art. 33 LPBC[^13]), le Service des biens culturels exerce notamment les attributions suivantes:
 
 - a) il propose au Comité suisse de la protection des biens culturels la mise à jour de l'«Inventaire suisse des biens culturels» d'importance nationale et régionale du canton;
 - b) il crée une documentation de sécurité pour les biens culturels d'importance nationale et régionale et il collabore avec les communes à l'établissement d'une documentation des biens culturels d'importance locale;
@@ -305,9 +305,9 @@ Arrête:
 - d) il collabore avec les responsables de la protection des biens culturels, désignés par les communes et les groupements de communes, dans l'exécution de leurs tâches;
 - e) il contrôle l'exécution des tâches de protection des biens culturels par les communes et les groupements de communes.
 
-<sup>2</sup> Le Service des biens culturels peut requérir le concours du Service de la protection de la population et des affaires militaires pour l'exécution de certaines de ses attributions.
+<sup>2</sup> Le Service des biens culturels peut requérir le concours du Service de la sécurité civile et militaire pour l'exécution de certaines de ses attributions.
 
-# 4 Obligation d'avis (art. 34 LPBC)
+# 4 Obligation d'avis (art. 34 LPBC[^14])
 
 ###### Art. 34 Procédure
 
@@ -317,7 +317,7 @@ Arrête:
 
 <sup>3</sup> Le Service des biens culturels ou le Service archéologique procède à une identification de l'objet et informe la Direction, qui prend, au besoin, les mesures provisoires nécessaires.
 
-# 5 Fouilles archéologiques (art. 37 à 43 LPBC)
+# 5 Fouilles archéologiques (art. 37 à 43 LPBC[^15])
 
 ###### Art. 35 Notion
 
@@ -364,7 +364,7 @@ Arrête:
 
 - a) la durée présumée des fouilles est supérieure à quinze jours;
 - b) l'éventualité des fouilles n'a pas été réservée dans le cadre de la procédure du permis de construire;
-- c) les fouilles sont programmées et décidées en application de l'article 38 al. 2 LPBC.
+- c) les fouilles sont programmées et décidées en application de l'article 38 al. 2 LPBC[^16].
 
 <sup>2</sup> Le contrat définit les engagements réciproques de l'Etat et du propriétaire concerné. Il indique en particulier le déroulement et la durée présumée des fouilles et fixe, s'il y a lieu, le montant de l'indemnité ou en détermine le mode de calcul.
 
@@ -415,11 +415,11 @@ Arrête:
 
 # 6 Recensement et inventaire
 
-## 6.1 Recensement (art. 44 à 47 LPBC)
+## 6.1 Recensement (art. 44 à 47 LPBC[^17])
 
 ###### Art. 47 Principe – Contenu
 
-<sup>1</sup> La Commission charge les services concernés de préparer le recensement, en établissant une documentation sur les biens culturels énoncés à l'article 3 LPBC.
+<sup>1</sup> La Commission charge les services concernés de préparer le recensement, en établissant une documentation sur les biens culturels énoncés à l'article 3 LPBC[^18].
 
 <sup>2</sup> Le recensement contient des données sur la valeur de l'objet comme bien culturel, sur l'état de sa conservation et, de plus, pour les immeubles, sur leur implantation dans le site.
 
@@ -482,7 +482,7 @@ C = Qualité moyenne: objet représentatif par certains éléments essentiels do
 
 <sup>1</sup> La Direction émet des directives concernant la participation des personnes morales de droit public, y compris les personnes morales de droit canonique, aux coûts du recensement des objets dont elles sont propriétaires.
 
-## 6.2 Inventaire (art. 48 LPBC)
+## 6.2 Inventaire (art. 48 LPBC[^19])
 
 ###### Art. 54
 
@@ -494,7 +494,7 @@ C = Qualité moyenne: objet représentatif par certains éléments essentiels do
 
 # 7 Organisation
 
-## 7.1 Les Services de la Direction (art. 55 al. 1 LPBC)
+## 7.1 Les Services de la Direction (art. 55 al. 1 LPBC[^20])
 
 ###### Art. 55 Principe
 
@@ -514,7 +514,7 @@ C = Qualité moyenne: objet représentatif par certains éléments essentiels do
 - d) il prodigue, dans la mesure des moyens disponibles, les conseils de ses spécialistes sur les modes et les techniques de conservation et de restauration des biens culturels;
 - e) il veille, en accord avec l'autorité compétente, au respect des devoirs incombant aux propriétaires de biens culturels protégés;
 - f) il élabore, à l'intention de la Commission, le recensement des biens culturels et l'inventaire des biens culturels protégés, à l'exception de ceux qui relèvent du Service archéologique et des institutions culturelles de l'Etat;
-- g) il propose à la Direction des mesures de protection provisoires, au sens des articles 35 LPBC et 76 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC);
+- g) il propose à la Direction des mesures de protection provisoires, au sens des articles 35 LPBC[^21] et 76 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC)[^22];
 - h) il encourage la création de commissions locales pour la protection des biens culturels;
 - i) il assure le secrétariat de la Commission, et de son bureau, et de la sous-commission;
 - j) il effectue toute autre tâche qui lui est attribuée par la Direction et exerce les autres attributions qui lui sont dévolues par la législation relative à la protection des biens culturels.
@@ -533,7 +533,7 @@ C = Qualité moyenne: objet représentatif par certains éléments essentiels do
 - d) il collabore avec les propriétaires et les communes dans l'exercice de leurs tâches en matière de protection des biens culturels archéologiques;
 - e) il prodigue, dans la mesure des moyens disponibles, les conseils de ses spécialistes sur les modes et les techniques de conservation et de restauration des biens culturels archéologiques;
 - f) il élabore, à l'intention de la Commission, le recensement des biens archéologiques, mobiliers et immobiliers, et l'inventaire des biens archéologiques protégés, notamment l'inventaire des sites archéologiques;
-- g) il propose à la Direction des mesures de protection provisoires, au sens des articles 35 LPBC et 76 LATeC;
+- g) il propose à la Direction des mesures de protection provisoires, au sens des articles 35 LPBC[^23] et 76 LATeC[^24];
 - h) il examine et prépare les dossiers relatifs aux biens culturels archéologiques soumis à la Commission et à sa sous-commission;
 - i) il préavise les demandes d'autorisation d'effectuer des fouilles;
 - j) il effectue toute autre tâche qui lui est attribuée par la Direction et exerce les autres attributions qui lui sont dévolues par la législation relative à la protection des biens culturels.
@@ -596,7 +596,7 @@ C = Qualité moyenne: objet représentatif par certains éléments essentiels do
 
 <sup>4</sup> Lorsque l'appréciation de l'intérêt historique, esthétique ou archéologique s'avère délicate ou lorsque l'objet pose une question de principe, le bureau transmet le dossier à la Commission qui décide.
 
-## 7.3 La sous-commission des biens culturels mobiliers (art. 57 al. 3 LPBC)
+## 7.3 La sous-commission des biens culturels mobiliers (art. 57 al. 3 LPBC[^25])
 
 ###### Art. 62 Institution
 
@@ -748,6 +748,7 @@ BL/AGS 1993 f 373 / d 377
 | 26.06.2012 | Art. 10 | modifié | 01.03.2012 | 2012_054 |
 | 25.09.2012 | Art. 41 | modifié | 01.10.2012 | 2012_088 |
 | 04.03.2022 | Art. 2 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 08.11.2022 | Art. 33 al. 2 | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -780,6 +781,7 @@ BL/AGS 1993 f 373 / d 377
 | Art. 33 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 33 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 33 al. 2 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 34 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 34 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 35 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -818,3 +820,29 @@ BL/AGS 1993 f 373 / d 377
 | Art. 63 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 63 | modifié | 25.11.2003 | 01.01.2004 | 2003_163 |
 | Art. 64 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+
+[^1]: RSF 482.1
+[^2]: RSF 482.1
+[^3]: RS 210
+[^4]: RSF 482.1
+[^5]: RSF 482.1
+[^6]: RSF 482.1
+[^7]: RSF 482.1
+[^8]: RSF 482.1
+[^9]: RSF 482.1
+[^10]: RSF 482.1
+[^11]: RSF 482.1
+[^12]: RSF 482.1
+[^13]: RSF 482.1
+[^14]: RSF 482.1
+[^15]: RSF 482.1
+[^16]: RSF 482.1
+[^17]: RSF 482.1
+[^18]: RSF 482.1
+[^19]: RSF 482.1
+[^20]: RSF 482.1
+[^21]: RSF 482.1
+[^22]: RSF 710.1
+[^23]: RSF 482.1
+[^24]: RSF 710.1
+[^25]: RSF 482.1
