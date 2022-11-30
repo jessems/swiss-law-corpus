@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/6959/show_as_json"
+version: "2022-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/7623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur le droit de cité fribourgeois
 
 (RDCF)
 
-du 19.03.2018 (version entrée en vigueur le 01.01.2022)
+du 19.03.2018 (version entrée en vigueur le 01.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -279,7 +279,7 @@ Arrête:
 
 <sup>1</sup> Les décisions de naturalisation, de réintégration ou de libération prononcées par l'autorité cantonale sont communiquées notamment:
 
-- a) au Service de la protection de la population et des affaires militaires;
+- a) au Service de la sécurité civile et militaire;
 - b) au Service de la population et des migrants;
 - c) à la commune de domicile;
 - d) aux autorités d'état civil compétentes.
@@ -355,6 +355,7 @@ Arrête:
 | 03.11.2021 | Art. A1-1 al. 1, a), 12. | modifié | 01.01.2022 | 2021_135 |
 | 03.11.2021 | Art. A1-1 al. 1, a), 14. | modifié | 01.01.2022 | 2021_135 |
 | 03.11.2021 | Art. A1-1 al. 1, f), 4. | modifié | 01.01.2022 | 2021_135 |
+| 08.11.2022 | Art. 23 al. 1, a) | modifié | 01.12.2022 | 2022_113 |
 
 # Tableau des modifications – Par article
 
@@ -369,6 +370,7 @@ Arrête:
 | Art. 15 | abrogé | 03.11.2021 | 01.01.2022 | 2021_135 |
 | Art. 18 al. 4, c) | modifié | 03.11.2021 | 01.01.2022 | 2021_135 |
 | Art. 18 al. 4, d) | modifié | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. 23 al. 1, a) | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. A1-1 al. 1 | modifié | 03.11.2021 | 01.01.2022 | 2021_135 |
 | Art. A1-1 al. 1, a), 4. | modifié | 03.11.2021 | 01.01.2022 | 2021_135 |
 | Art. A1-1 al. 1, a), 5. | modifié | 03.11.2021 | 01.01.2022 | 2021_135 |
