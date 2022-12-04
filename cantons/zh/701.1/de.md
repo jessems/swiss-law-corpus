@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.1"
 title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "2021-06-07"
-source: "https://www.lexfind.ch/tolv/239149/de"
+version: "2022-12-05"
+source: "https://www.lexfind.ch/tolv/239567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
 format: "pdf"
 ---
@@ -96,6 +96,10 @@ Entsorgung»
 Beschluss des Kantonsrates über die Teilrevision 2017
 des kantonalen Richtplans, Kapitel 6 «Öffentliche
 Bauten und Anlagen»
+Beschluss des Kantonsrates über die Teilrevision
+«Gebietsentwicklung Flugplatzareal Dübendorf»
+und die Teilrevision 2018, Kapitel 4.7.2 «Weitere
+Flugplätze», des kantonalen Richtplans
 
 2
 
@@ -115,3 +119,5 @@ OS 75, 450
 OS 79, 76
 
 OS 79, 164
+
+OS 79, 187
