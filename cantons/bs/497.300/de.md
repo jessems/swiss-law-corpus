@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2022-09-29"
-source: "https://www.lexfind.ch/tolv/222704/de"
+version: "2022-12-06"
+source: "https://www.lexfind.ch/tolv/223514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Denkmalverzeichnis
 497.300
 
 Denkmalverzeichnis
-Vom 23. Juni 1981 (Stand 29. September 2022)
+Vom 23. Juni 1981 (Stand 6. Dezember 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 Der Regierungsrat veröffentlicht, gestützt auf die §§ 14 und 15 des Denkmalschutzgesetzes vom
 20. März 1980 1), erlässt folgendes Denkmalverzeichnis: 2)
@@ -1340,11 +1340,10 @@ Spalenring 117 180)
 Spalentorweg 29 181)
 Spalenvorstadt 13
 Spalenvorstadt 14
+Spalenvorstadt 23 182)
 Spalenvorstadt 30
 Spalenvorstadt 45
-Speiserstrasse 98 182)
-
-164)
+Speiserstrasse 98 183)
 
 Anhang 1
 
@@ -1381,25 +1380,26 @@ Krugsches Fideikommisshaus
 Alter Salmen
 Haus «zum neuen Singer» (Vorder-, Hinter-, Seitenfassaden, Dächer)
 
-RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 16.12.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+164) RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 16.12.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+165)
 
-165) RRB vom 25.4.2017 (KB 29.4.2017), geändert durch RRB vom 22.2.2022 (KB 26.2.2022).
-166)
+RRB vom 25.4.2017 (KB 29.4.2017), geändert durch RRB vom 22.2.2022 (KB 26.2.2022).
+
+166) RRB vom 6.11.2001 (wirksam seit 18.11.2001).
+167)
 
 RRB vom 6.11.2001 (wirksam seit 18.11.2001).
-RRB vom 6.11.2001 (wirksam seit 18.11.2001).
-168)
 RRB vom 13.3.2001 (wirksam seit 12.4.2001).
 169)
 RRB vom 5.6.2001 (wirksam seit 24.6.2001).
 170)
 RRB vom 5.6.2001 (wirksam seit 24.6.2001).
-171) RRB vom 5.6.2001 (wirksam seit 24.6.2001).
-172)
+171)
 RRB vom 5.6.2001 (wirksam seit 24.6.2001).
-173) RRB vom 9.4.1991 und Appellationsgerichtsurteil vom 24.1.1992 (bestätigt durch Bundesgerichtsurteil vom 2.11.1994).
-174)
-RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 27. 12. 2021 (einsehbar bei der kantonalen Denkmalpflege).
+172) RRB vom 5.6.2001 (wirksam seit 24.6.2001).
+173)
+RRB vom 9.4.1991 und Appellationsgerichtsurteil vom 24.1.1992 (bestätigt durch Bundesgerichtsurteil vom 2.11.1994).
+174) RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 27. 12. 2021 (einsehbar bei der kantonalen Denkmalpflege).
 175)
 RRB vom 15.3.2005 (wirksam seit 24.3. 2005).
 176)
@@ -1408,39 +1408,41 @@ RRB vom 15.3.2005 (wirksam seit 24. 3. 2005).
 RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
 178)
 Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adresse Spalenberg 11 heute die Adresse Spalenberg 9.
-179) Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adresse Spalenberg 11 heute die Adresse Spalenberg 9.
-180)
+179)
+Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adresse Spalenberg 11 heute die Adresse Spalenberg 9.
+180) RRB vom 3.6.2008 (wirksam seit 8.6.2008).
+181)
 RRB vom 3.6.2008 (wirksam seit 8.6.2008).
-181) RRB vom 3.6.2008 (wirksam seit 8.6.2008).
-182)
+182) RRB vom 6.12.2022 (KB 10.12.2022), Schutzumfang gemäss Vertrag vom 5.11.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+183)
 RRB vom 13.8.1991 (wirksam seit 18.8.1991).
-167)
+168)
 
 13
 
 Denkmalverzeichnis: Basel
-Spitalstrasse 21 183)
+Spitalstrasse 21 184)
 
 Spitalstrasse 22
-Stadthausgasse 10 / Marktplatz 34 184)
+Stadthausgasse 10 / Marktplatz 34 185)
 Stadthausgasse 11
 Stadthausgasse 13 / Totengässlein 6
-Stadthausgasse 14 185)
-Stadthausgasse 16 186)
-Stadthausgasse 18 187)
-Stadthausgasse 20 188)
-Stadthausgasse 22 189)
-Stadthausgasse 24 / Fischmarkt 5 190)
-Stapfelberg 1 / Freie Strasse 23 191)
+Stadthausgasse 14 186)
+Stadthausgasse 16 187)
+Stadthausgasse 18 188)
+Stadthausgasse 20 189)
+Stadthausgasse 22 190)
+Stadthausgasse 24 / Fischmarkt 5 191)
+Stapfelberg 1 / Freie Strasse 23 192)
 Stapfelberg 2, 4 / Schlüsselberg 3
 Stapfelberg 9
-Steinenberg 2/Freie Strasse 90 192)
+Steinenberg 2/Freie Strasse 90 193)
 Steinentorberg 20, 26, 28, 30 /
 Viaduktstrasse 8, 10, 12, 14 / Innere
-Margarethenstrasse 25, 27, 29 193)
+Margarethenstrasse 25, 27, 29 194)
 Steinenvorstadt 4
 Steinenvorstadt 6
-Steinenvorstadt 55 194)
+Steinenvorstadt 55 195)
 
 Anhang 1
 
@@ -1469,51 +1471,51 @@ Vorhang)
 Engelhof
 
 Stiftsgasse 1 / Nadelberg 4
-Strassburgerallee 5195)
+Strassburgerallee 5196)
 Theodorskirchplatz 7 / Oberer Rheinweg 95 Kartause
-183)
+184)
 
 RRB vom 22.12.2009 (wirksam seit 31.12.2009). Ergänzung der Eintragung durch RRB vom 8.2.2011 (wirksam seit 13.2.2011).
 
-184) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+185) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
 
 Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-185)
+186)
 Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
 Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-186) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+187) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
 Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-187)
+188)
 Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
 Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-188) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+189) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
 Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die Adresse Marktgasse 14 (Doppeladresse).
-189)
-Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
-Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
 190)
 Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
 Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
 191)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
+192)
 RRB vom 6.12.2005 (wirksam seit 12.2.2006).
-192) Die Adresse Steinenberg 2 redaktionell ergänzt.
-193)
+193) Die Adresse Steinenberg 2 redaktionell ergänzt.
+194)
 RRB vom 29.6.2010 (wirksam seit 4.7.2010).
-194) RRB vom 23.3.1993 (wirksam seit 28.3.1993), geändert durch RRB vom 18.3.2003 (wirksam seit 27.3.2003).
-195)
+195) RRB vom 23.3.1993 (wirksam seit 28.3.1993), geändert durch RRB vom 18.3.2003 (wirksam seit 27.3.2003).
+196)
 RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
 14
 
 Denkmalverzeichnis: Basel
 Tiergartenrain 1 - 5 / Birsigstrasse 54
-und 74 / Pelikanweg 3 - 7 196)
+und 74 / Pelikanweg 3 - 7 197)
 Totengässlein 3
 Totengässlein 6 / Stadthausgasse 13
 Totengässlein 9, 11
@@ -1536,23 +1538,23 @@ Totentanz 2
 Hebels Geburtshaus
 Totentanz 17, 18
 Bockstecherhof
-Türkheimerstrasse 17 197)
-Untere Rheingasse 12 / Sägergässlein 2, 4 198)
+Türkheimerstrasse 17 198)
+Untere Rheingasse 12 / Sägergässlein 2, 4 199)
 Utengasse 11, 13
 Utengasse 31
-Utengasse 32 / Rheingasse 31199)
-Utengasse 48 / Reverenzgässlein 8 200)
+Utengasse 32 / Rheingasse 31200)
+Utengasse 48 / Reverenzgässlein 8 201)
 Utengasse 50
 Viaduktstrasse 8, 10, 12, 14 /
 Steinentorberg 20, 26, 28, 30 /
-Innere Margarethenstrasse 25, 27, 29 201)
-Webergasse 25 202)
+Innere Margarethenstrasse 25, 27, 29 202)
+Webergasse 25 203)
 Webergasse 27
 Weilerweg 1
 Wiesenschanzweg 9 /
 Müllheimerstrasse 170 - 178 /
 Horburgstrasse 33 - 57 /
-Badenweilerstrasse 34, 40, 44 203) 204)
+Badenweilerstrasse 34, 40, 44 204) 205)
 
 Zum Silberberg
 Zur Himmelspforte
@@ -1604,23 +1606,23 @@ Urnenbrunnen Rittergass-Schule
 Nischenbrunnen
 Holbeinbrunnen
 
-196) RRB vom 10.5.2022 (KB 14.5.2022). Schutzumfang gemäss Vertrag vom 29.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-197)
+197) RRB vom 10.5.2022 (KB 14.5.2022). Schutzumfang gemäss Vertrag vom 29.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+198)
 
 Schutzumfang gemäss Vertrag vom 18. 3. 2021 (einsehbar bei der kantonalen Denkmalpflege). RRB vom 11. 5. 2021 (in Kraft seit 20.5.2021).
 Schutzumfang gemäss farbig angelegten «Werteplänen» vom Juni 2017 (einsehbar bei der Kantonalen Denkmalpflege). RRB vom 22.5.2018 (in
 Kraft seit 31.5.2018).
-199)
-RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
 200)
+RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
+201)
 Infolge Umnummerierung gelten heute anstelle der Adresse Utengasse 48 die Adressen Reverenzgässlein 8/Utengasse 48.
-201) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
-202)
+202) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
+203)
 RRB vom 17.8.2004 (wirksam seit 29.8.2004).
-203) Schutzumfang gemäss Vertrag vom 14 5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-204)
+204) Schutzumfang gemäss Vertrag vom 14 5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+205)
 RRB vom 19.10.2021 (in Kraft seit 28.10.2021).
-198)
+199)
 
 15
 
@@ -1638,9 +1640,9 @@ Weberbrunnen
 Caritasbrunnen Waisenhaus
 
 Archäologische Denkmäler
-Voltaplatz (Osthälfte) 205)
+Voltaplatz (Osthälfte) 206)
 
-205)
+206)
 
 Basel Gasfabrik
 
