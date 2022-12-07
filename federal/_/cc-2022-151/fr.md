@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2022-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221123/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221123-fr-xml-6.xml"
+version: "2022-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221208/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221208-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 23 novembre 2022)
+du 4 mars 2022 (État le 8 décembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1230,7 +1230,7 @@ Annexe 7
 | 8466 | Parties et accessoires reconnaissables comme étant exclusivement ou principalement destinés aux machines des n<sup>os</sup> 8456 à 8465, y compris les porte-pièces et porte-outils, les filières à déclenchement automatique, les dispositifs diviseurs et autres dispositifs spéciaux se montant sur machines-outils; porte-outils pour outils ou outillage à main, de tous types |
 | 8467 | Outils pneumatiques, hydrauliques ou à moteur (électrique ou non électrique) incorporé, pour emploi à la main |
 | 8468 | Machines et appareils pour le brasage ou le soudage, même pouvant couper, autres que ceux du n<sup>o</sup> 8515; machines et appareils aux gaz pour la trempe superficielle |
-| 8467 9030 | Machines à écrire autres que les imprimantes du n<sup>o</sup> 8443; machines pour le traitement des textes |
+| 8472 9030 | Machines à écrire autres que les imprimantes du n<sup>o</sup> 8443; machines pour le traitement des textes |
 | 8470 | Machines à calculer et machines de poche permettant d’enregistrer, de reproduire et d’afficher des informations, comportant une fonction de calcul; machines comptables, machines à affranchir, à établir les tickets et machines similaires, comportant un dispositif de calcul; caisses enregistreuses |
 | 8471 | Machines automatiques de traitement de l’information et leurs unités; lecteurs magnétiques ou optiques, machines de mise d’informations sur support sous forme codée et machines de traitement de ces informations, non dénommés ni compris ailleurs |
 | 8472 | Autres machines et appareils de bureau (duplicateurs hectographiques ou à stencils, machines à imprimer les adresses, distributeurs automatiques de billets de banque, machines à trier, à compter ou à encartoucher les pièces de monnaie, appareils à tailler les crayons, appareils à perforer ou à agrafer, par exemple) |
@@ -1510,7 +1510,7 @@ Sauf indication contraire dans la présente annexe, l’interdiction prévue à 
 | ex | 0712 39 00 | Autres |
 | ex | 2001 90 98 | Autres |
 |  | 2003 90 10 | Truffes |
-| ex | 2103 90 90 | Autres |
+| ex | 2103 90 00 | Autres |
 | ex | 2104 10 00 | Préparations pour soupes, potages ou bouillons; soupes, potages ou bouillons préparés |
 | ex | 2106 90 | Préparations alimentaires non dénommées ni comprises ailleurs |
 
@@ -1631,10 +1631,10 @@ Sauf indication contraire dans la présente annexe, l’interdiction prévue à 
 |  | 5702 91 | Autres, sans velours, confectionnés, de laine ou de poils fins |
 |  | 5702 92 | Autres, sans velours, confectionnés, de matières textiles synthétiques ou artificielles |
 |  | 5702 99 | Autres, sans velours, confectionnés, d’autres matières textiles |
-|  | 5703 00 00 | Tapis et autres revêtements de sol en matières textiles <br>(y compris le gazon), touffetés, même confectionnés |
+|  | 5703 00 00 | Tapis et autres revêtements de sol en matières textiles (y compris le gazon), touffetés, même confectionnés |
 |  | 5704 | Tapis et autres revêtements de sol, en feutre, non touffetés ni floqués, même confectionnés |
 |  | 5705 | Autres tapis et revêtements de sol en matières textiles, même confectionnés |
-|  | 5805 | Tapisseries tissées à la main (genre Gobelins, Flandres, Aubusson, Beauvais et similaires) et tapisseries à l’aiguille <br>(au petit point, au point de croix, par exemple), même confectionnées |
+|  | 5805 | Tapisseries tissées à la main (genre Gobelins, Flandres, Aubusson, Beauvais et similaires) et tapisseries à l’aiguille (au petit point, au point de croix, par exemple), même confectionnées |
 
 ## 10. Perles, pierres gemmes précieuses ou fines, ouvrages en perles, bijouterie et joaillerie, articles d’orfèvrerie
 
@@ -2217,7 +2217,9 @@ Annexe 28
 
 # Prix-plafond du pétrole et des produits pétroliers
 
-La présente annexe ne contient actuellement aucun prix-plafond.
+| Position tarifaire | Désignation | Prix du baril (USD) |
+|---|---|---|
+| 2709 00 | Huiles brutes de pétrole ou de minéraux bitumineux | 60 |
 
 Annexe 29
 
@@ -2414,7 +2416,7 @@ Annexe 29
 [^183]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
 [^184]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/708 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^185]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^186]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/631 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^186]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/780 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^187]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^188]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^189]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
