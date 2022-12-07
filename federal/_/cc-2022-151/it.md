@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2022-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221123/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221123-it-xml-6.xml"
+version: "2022-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221208/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221208-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 23 novembre 2022)
+del 4 marzo 2022 (Stato 8 dicembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1230,7 +1230,7 @@ Allegato 7
 | 8466 | Parti e accessori riconoscibili come destinati esclusivamente o principalmente alle macchine delle voci da 8456 a 8465, compresi i portapezzi e i portautensili, le filiere a scatto automatico, i dispositivi divisori e altri dispositivi speciali da applicare su macchine utensili; portautensili per utensileria a mano di qualsiasi specie |
 | 8467 | Utensili pneumatici, idraulici o a motore (elettrico o non elettrico) incorporato, per l’impiego a mano |
 | 8468 | Macchine e apparecchi per la brasatura o la saldatura, anche in grado di tagliare, diversi da quelli della voce 8515; macchine e apparecchi a gas per la tempera superficiale |
-| 8467 9030 | Macchine da scrivere diverse dalle stampanti della voce 8443; macchine per l’elaborazione di testi |
+| 8472 9030 | Macchine da scrivere diverse dalle stampanti della voce 8443; macchine per l’elaborazione di testi |
 | 8470 | Macchine calcolatrici e macchine tascabili che permettono la registrazione, la riproduzione e la visualizzazione delle informazioni, con funzione di calcoli; macchine contabili, macchine affrancatrici, macchine per la compilazione dei biglietti e simili macchine, con dispositivo di calcoli; registratori di cassa |
 | 8471 | Macchine automatiche per l’elaborazione dell’informazione e loro unità; lettori magnetici e ottici, macchine per l’inserimento di informazioni su supporto in forma codificata e macchine per l’elaborazione di queste informazioni, non nominate né comprese altrove |
 | 8472 | Altre macchine e apparecchi per ufficio (per esempio, duplicatori ettografici o a matrice (stencil), macchine per stampare gli indirizzi, distributori automatici di biglietti di banca, macchine per selezionare, contare o incartocciare i pezzi di moneta, apparecchi per temperare le matite, apparecchi per forare o per aggraffare) |
@@ -1480,7 +1480,7 @@ Allegato 17
 
 Allegato 18
 
-(art. 14b cpv. 1 e 2 lett. c)
+(art. 14*b* cpv. 1 e 2 lett. c)
 
 # Beni di lusso
 
@@ -1510,7 +1510,7 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 | ex | 0712 39 00 | Altri |
 | ex | 2001 90 98 | Altri |
 |  | 2003 90 10 | Tartufi |
-| ex | 2103 90 90 | Altri |
+| ex | 2103 90 00 | Altri |
 | ex | 2104 10 00 | Preparazioni per zuppe, minestre o brodi; zuppe, minestre o brodi, preparati |
 | ex | 2106 90 | Preparazioni alimentari non nominate né comprese altrove |
 
@@ -1674,7 +1674,7 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 
 ## 13. Vasellame di porcellana, di gres, di maiolica o di terraglia
 
-|  | Voce di tariffa<br>doganale | Designazione |
+|  | Voce di tariffa doganale | Designazione |
 |---|---|---|
 |  | 6911 | Vasellame, altri oggetti per uso domestico e oggetti di igiene o da toeletta, di porcellana |
 |  | 6912 | Vasellame, altri oggetti per uso domestico e oggetti di igiene o da toeletta, di ceramica, esclusa la porcellana |
@@ -1828,7 +1828,7 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 
 ## 19. Strumenti musicali di valore superiore a 1500 franchi
 
-|  | Voce di tariffa<br>doganale | Designazione |
+|  | Voce di tariffa doganale | Designazione |
 |---|---|---|
 | ex | 9201 | Pianoforti, anche automatici; clavicembali e altri strumenti a corde con tastiera |
 | ex | 9202 | Altri strumenti musicali a corde (per esempio: chitarre, violini, arpe) |
@@ -2206,11 +2206,13 @@ Allegato 27
 
 Allegato 28
 
-(art. 12*b* cpv. 3 e 4 lett. b)
+(art. 12*b*cpv. 3 e 4 lett. b)
 
 # Limiti massimi di prezzo per petrolio e prodotti petroliferi
 
-Il presente allegato non contiene attualmente alcun limite massimo di prezzo.
+| Voce di tariffa doganale | Designazione | Prezzo al barile (USD) |
+|---|---|---|
+| 2709 00 | Oli greggi di petrolio o di minerali bituminosi | 60 |
 
 Allegato 29
 
@@ -2410,7 +2412,7 @@ Allegato 29
 [^186]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^187]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^188]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^189]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/631 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^189]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/780 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^190]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^191]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^192]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

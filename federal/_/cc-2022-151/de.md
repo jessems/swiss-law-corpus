@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221123/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221123-de-xml-6.xml"
+version: "2022-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221208/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221208-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 23. November 2022)
+vom 4. März 2022 (Stand am 8. Dezember 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1155,7 +1155,7 @@ Anhang 7
 | Kapitel 27 | Mineralische Brennstoffe, Mineralöle und Erzeugnisse ihrer Destillation; bituminöse Stoffe; Mineralwachse |
 | Kapitel 28 | Anorganische chemische Erzeugnisse; anorganische oder organische Verbindungen von Edelmetallen, von Seltenerdmetallen, von radioaktiven Elementen oder von Isotopen |
 | Kapitel 29 | Organische chemische Erzeugnisse |
-| 3824 | Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter Industrien (einschliesslich Mischungen von Naturprodukten), anderweit weder genannt noch inbegriffen |
+| 3824 | Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter Industrien (einschl. Mischungen von Naturprodukten), anderweit weder genannt noch inbegriffen |
 | 3826 | Biodiesel und Biodieselmischungen, kein Erdöl oder Öl aus bituminösen Mineralien enthaltend oder mit einem Gehalt an Erdöl oder Öl aus bituminösen Materialien von weniger als 70 GHT |
 | Kapitel 72 | Eisen und Stahl |
 | Kapitel 73 | Waren aus Eisen oder Stahl |
@@ -1186,10 +1186,10 @@ Anhang 7
 | 8416 | Brenner für Feuerungen, die mit flüssigem Brennstoff, pulverisiertem festem Brennstoff oder Gas betrieben werden; automatische Feuerungen, einschliesslich ihrer mechanischen Beschicker, mechanischen Roste, mechanischen Entascher und ähnlichen Vorrichtungen |
 | 8417 | Nicht elektrische Industrie- und Laboratoriumsöfen, einschliesslich Verbrennungsöfen |
 | 8418 | Kühl- und Gefrierschränke, Gefrier- und Tiefkühltruhen und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer oder anderer Ausrüstung; Wärmepumpen, ausgenommen Klimageräte der Position 8415 |
-| 8420 | Kalander und Walzwerke (ausgenommen Metallwalzwerke und Glaswalzmaschinen) sowie Walzen für diese Maschinen |
+| 8420 | Kalander und Walzwerke (ausg. Metallwalzwerke und Glaswalzmaschinen) sowie Walzen für diese Maschinen |
 | 8421 | Zentrifugen, einschliesslich Zentrifugaltrockner; Apparate zum Filtrieren oder Reinigen von Flüssigkeiten oder Gasen |
-| 8422 | Geschirrspülmaschinen; Maschinen und Apparate zum Reinigen oder Trocknen von Flaschen oder anderen Behältnissen; Maschinen und Apparate zum Füllen, Verschliessen, Versiegeln oder Etikettieren von Flaschen, Dosen, Schachteln, Säcken oder anderen Behältnissen; Maschinen und Apparate zum Verkapseln von Flaschen, Gläsern, Tuben oder ähnlichen Behältnissen; andere Maschinen und Apparate zum Verpacken oder Umhüllen von Waren (einschliesslich Schrumpffolienverpackungsmaschinen); Maschinen und Apparate zum Versetzen von Getränken mit Kohlensäure |
-| 8423 | Waagen (einschliesslich Zähl- und Kontrollwaagen), ausgenommen Waagen mit einer Empfindlichkeit von 50 mg oder feiner; Gewichte für Waagen aller Art |
+| 8422 | Geschirrspülmaschinen; Maschinen und Apparate zum Reinigen oder Trocknen von Flaschen oder anderen Behältnissen; Maschinen und Apparate zum Füllen, Verschliessen, Versiegeln oder Etikettieren von Flaschen, Dosen, Schachteln, Säcken oder anderen Behältnissen; Maschinen und Apparate zum Verkapseln von Flaschen, Gläsern, Tuben oder ähnlichen Behältnissen; andere Maschinen und Apparate zum Verpacken oder Umhüllen von Waren (einschl. Schrumpffolienverpackungsmaschinen); Maschinen und Apparate zum Versetzen von Getränken mit Kohlensäure |
+| 8423 | Waagen (einschl. Zähl- und Kontrollwaagen), ausgenommen Waagen mit einer Empfindlichkeit von 50 mg oder feiner; Gewichte für Waagen aller Art |
 | 8424 | Mechanische Apparate, auch handbetrieben, zum Verteilen, Verspritzen oder Zerstäuben von Flüssigkeiten oder Pulver; Feuerlöscher, auch mit Füllung; Spritzpistolen und ähnliche Apparate; Sandstrahlmaschinen, Dampfstrahlapparate und ähnliche Strahlapparate |
 | 8425 | Flaschenzüge; Zugwinden und Spille; Hubwinden |
 | 8426 | Derrickkrane; Kabelkrane, Laufkrane, Verladebrücken und andere Krane; fahrbare Hubportale, Portalhubkraftkarren und Krankraftkarren |
@@ -1205,10 +1205,10 @@ Anhang 7
 | 8439 | Maschinen und Apparate zum Herstellen von Halbstoff aus cellulosehaltigen Faserstoffen oder zum Herstellen oder Fertigstellen von Papier oder Pappe |
 | 8440 | Buchbindereimaschinen und -apparate, einschliesslich Fadenheftmaschinen |
 | 8441 | Andere Maschinen und Apparate zum Be- oder Verarbeiten von Papierhalbstoff, Papier oder Pappe, einschliesslich Schneidemaschinen aller Art |
-| 8442 | Maschinen, Apparate und Geräte (ausgenommen Werkzeugmaschinen der Positionen 8456–8465) zum Zurichten oder Herstellen von Druckplatten, Druckformzylindern oder anderen Druckformen; Druckplatten, Druckformzylinder und andere Druckformen; Lithografiesteine, Platten und Zylinder, für den Druck zugerichtet (z. B. geschliffen, gekörnt, poliert) |
+| 8442 | Maschinen, Apparate und Geräte (ausg. Werkzeugmaschinen der Pos. 8456–8465) zum Zurichten oder Herstellen von Druckplatten, Druckformzylindern oder anderen Druckformen; Druckplatten, Druckformzylinder und andere Druckformen; Lithografiesteine, Platten und Zylinder, für den Druck zugerichtet (z. B. geschliffen, gekörnt, poliert) |
 | 8443 | Maschinen, Apparate und Geräte zum Drucken mittels Druckplatten, Druckformzylindern und anderen Druckformen der Position 8442; andere Drucker, Kopiergeräte und Fernkopierer, auch miteinander kombiniert; Teile und Zubehör für diese Maschinen, Apparate oder Geräte |
 | 8444 00 00 | Maschinen zum Düsenspinnen, Verstrecken, Texturieren oder Schneiden von synthetischen oder künstlichen Spinnstoffen |
-| 8445 | Maschinen zum Vorbereiten oder Aufbereiten von Spinnstoffen; Maschinen zum Spinnen, Dublieren oder Zwirnen von Spinnstoffen und andere Maschinen und Apparate zum Herstellen von Spinnstoffgarnen; Maschinen zum Spulen (einschliesslich Schussspulmaschinen), Wickeln oder Haspeln von Spinnstoffen sowie Maschinen zum Vorbereiten von Spinnstoffgarnen zur Verwendung auf Maschinen der Position 8446 oder 8447 |
+| 8445 | Maschinen zum Vorbereiten oder Aufbereiten von Spinnstoffen; Maschinen zum Spinnen, Dublieren oder Zwirnen von Spinnstoffen und andere Maschinen und Apparate zum Herstellen von Spinnstoffgarnen; Maschinen zum Spulen (einschl. Schussspulmaschinen), Wickeln oder Haspeln von Spinnstoffen sowie Maschinen zum Vorbereiten von Spinnstoffgarnen zur Verwendung auf Maschinen der Position 8446 oder 8447 |
 | 8447 | Wirk-, Strick-, Nähwirk-, Gimpen-, Tüll-, Spitzen-, Stick-, Posamentier-, Flecht-, Netzknüpf- und Tuftingmaschinen |
 | 8448 | Hilfsmaschinen und -apparate für Maschinen der Position 8444, 8445, 8446 oder 8447 (z. B. Schaftmaschinen, Jacquardmaschinen, Kett- und Schussfadenwächter und Webschützenwechsler); Teile und Zubehör, erkennbar ausschliesslich oder hauptsächlich für Maschinen und Apparate dieser Position oder der Position 8444, 8445, 8446 oder 8447 bestimmt (z. B. Spindeln, Spindelflügel, Kratzengarnituren, Webeblätter, Nadelstäbe, Spinndüsen, Webschützen, Weblitzen, Webschäfte, Nadeln und Platinen) |
 | 8449 00 00 | Maschinen und Apparate zum Herstellen oder Ausrüsten von Filz oder Vliesstoffen (als Meterware oder geformt), einschliesslich Maschinen und Apparate zum Herstellen von Filzhüten; Formen für die Hutmacherei |
@@ -1219,22 +1219,22 @@ Anhang 7
 | 8455 | Metallwalzwerke und Walzen dafür |
 | 8456 | Werkzeugmaschinen zum Abtragen von Stoffen aller Art durch Laser-, Licht- oder anderen Photonenstrahl, Ultraschall, Elektroerosion, elektrochemische Verfahren oder Elektronen-, Ionen- oder Plasmastrahl; Wasserstrahlschneidemaschinen |
 | 8457 | Bearbeitungszentren, Mehrwegemaschinen und Transfermaschinen, zum Bearbeiten von Metallen |
-| 8458 | Drehmaschinen (einschliesslich Drehzentren) zur spanabhebenden Metallbearbeitung |
-| 8459 | Spanabhebende Werkzeugmaschinen (einschliesslich Bearbeitungseinheiten auf Schlitten) zum Bohren, Ausbohren, Fräsen oder Aussen- oder Innengewindeschneiden von Metallen, ausgenommen Drehmaschinen (einschliesslich Drehzentren) der Position 8458 |
+| 8458 | Drehmaschinen (einschl. Drehzentren) zur spanabhebenden Metallbearbeitung |
+| 8459 | Spanabhebende Werkzeugmaschinen (einschl. Bearbeitungseinheiten auf Schlitten) zum Bohren, Ausbohren, Fräsen oder Aussen- oder Innengewindeschneiden von Metallen, ausgenommen Drehmaschinen (einschl. Drehzentren) der Position 8458 |
 | 8460 | Werkzeugmaschinen zum Entgraten, Schärfen, Schleifen, Honen, Läppen, Polieren oder zu anderem Fertigbearbeiten von Metallen oder Cermets mit Hilfe von Schleifscheiben, Schleifstoffen oder Poliermitteln, ausgenommen Verzahnmaschinen und Zahnfertigbearbeitungsmaschinen der Position 8461 |
 | 8461 | Hobelmaschinen, Waagerecht- und Senkrechtstossmaschinen, Räummaschinen, Verzahnmaschinen, Zahnfertigbearbeitungsmaschinen, Sägemaschinen, Trennmaschinen und andere Werkzeugmaschinen zur spanabhebenden Bearbeitung von Metallen oder Cermets, anderweit weder genannt noch inbegriffen |
-| 8462 | Werkzeugmaschinen (einschliesslich Pressen) zum Freiformschmieden, Gesenkschmieden oder Hämmern von Metallen; Werkzeugmaschinen (einschliesslich Pressen) zum Biegen, Abkanten, Richten, Scheren, Lochstanzen oder Ausklinken von Metallen; Pressen zum Bearbeiten von Metallen oder Metallcarbiden, vorstehend nicht genannt |
+| 8462 | Werkzeugmaschinen (einschl. Pressen) zum Freiformschmieden, Gesenkschmieden oder Hämmern von Metallen; Werkzeugmaschinen (einschl. Pressen) zum Biegen, Abkanten, Richten, Scheren, Lochstanzen oder Ausklinken von Metallen; Pressen zum Bearbeiten von Metallen oder Metallcarbiden, vorstehend nicht genannt |
 | 8463 | Andere Werkzeugmaschinen zum spanlosen Be- oder Verarbeiten von Metallen oder Cermets |
 | 8464 | Werkzeugmaschinen zum Bearbeiten von Steinen, keramischen Waren, Beton, Asbestzement oder ähnlichen mineralischen Stoffen oder zum Kaltbearbeiten von Glas |
-| 8465 | Werkzeugmaschinen (einschliesslich Nagel-, Heft-, Klebe-, Verleim- und andere Zusammenfügemaschinen) zum Bearbeiten von Holz, Kork, Bein, Hartkautschuk, harten Kunststoffen oder ähnlichen harten Stoffen |
+| 8465 | Werkzeugmaschinen (einschl. Nagel-, Heft-, Klebe-, Verleim- und andere Zusammenfügemaschinen) zum Bearbeiten von Holz, Kork, Bein, Hartkautschuk, harten Kunststoffen oder ähnlichen harten Stoffen |
 | 8466 | Teile und Zubehör, erkennbar ausschliesslich oder hauptsächlich für Maschinen der Positionen 8456–8465 bestimmt, einschliesslich Werkstück- und Werkzeughalter, selbstöffnende Gewindeschneidköpfe, Teilköpfe und andere Spezialvorrichtungen für Werkzeugmaschinen; Werkzeughalter für von Hand zu führende Werkzeuge aller Art |
 | 8467 | Pneumatische, hydraulische oder von eingebautem Motor (elektrisch oder nicht elektrisch) betriebene Werkzeuge, von Hand zu führen |
 | 8468 | Maschinen, Apparate und Geräte zum Löten oder Schweissen, auch wenn sie zum Brennschneiden verwendbar sind, jedoch ausgenommen solche der Position 8515; Maschinen und Apparate zum autogenen Oberflächenhärten |
-| 8467 9030 | Schreibmaschinen, ausgenommen Drucker der Position 8443; Textverarbeitungsmaschinen |
+| 8472 9030 | Schreibmaschinen, ausgenommen Drucker der Position 8443; Textverarbeitungsmaschinen |
 | 8470 | Rechenmaschinen und Geräte im Taschenformat, zum Aufzeichnen, Wiedergeben und Anzeigen von Daten, mit Rechenfunktionen; Abrechnungsmaschinen, Frankiermaschinen, Fahrkarten- oder Eintrittskarten-Ausgabemaschinen und ähnliche Maschinen, mit eingebautem Rechenwerk; Registrierkassen |
 | 8471 | Automatische Datenverarbeitungsmaschinen und ihre Einheiten; magnetische oder optische Leser, Maschinen zum Aufzeichnen von Daten auf Datenträger in codierter Form und Maschinen zum Verarbeiten solcher Daten, anderweit weder genannt noch inbegriffen |
 | 8472 | Andere Büromaschinen und -apparate (z. B. Hektografen, Schablonenvervielfältiger, Adressiermaschinen, automatische Banknotenausgabegeräte, Geldsortier-, Geldzähl- oder Geldeinwickelmaschinen, Bleistiftspitzmaschinen, Perforiermaschinen und Büroheftmaschinen) |
-| 8473 | Teile und Zubehör (ausgenommen Koffer, Schutzhüllen und dergleichen), erkennbar ausschliesslich oder hauptsächlich für Maschinen, Apparate oder Geräte der Positionen 8469–8472 bestimmt |
+| 8473 | Teile und Zubehör (ausg. Koffer, Schutzhüllen und dergleichen), erkennbar ausschliesslich oder hauptsächlich für Maschinen, Apparate oder Geräte der Positionen 8469–8472 bestimmt |
 | 8474 | Maschinen und Apparate zum Sortieren, Sieben, Trennen, Waschen, Zerkleinern, Mahlen, Mischen oder Kneten von Erden, Steinen, Erzen oder anderen festen (auch pulver- oder breiförmigen) mineralischen Stoffen; Maschinen zum Pressen oder Formen von festen mineralischen Brennstoffen, keramischen Massen, Zement, Gips oder anderen pulver- oder breiförmigen mineralischen Stoffen; Maschinen zum Herstellen von Giessformen aus Sand |
 | 8475 | Maschinen zum Zusammenbauen von mit Glaskolben oder Glasröhre ausgestatteten elektrischen Lampen, Elektronenröhren oder Blitzlampen; Maschinen zum Herstellen oder Warmbearbeiten von Glas oder Glaswaren |
 | 8476 | Warenverkaufsautomaten (z. B. Briefmarken-, Zigaretten-, Lebensmittel- oder Getränkeautomaten), einschliesslich Geldwechselautomaten |
@@ -1244,7 +1244,7 @@ Anhang 7
 | 8480 | Giesserei-Formkästen; Grundplatten für Formen; Giessereimodelle; Formen für Metalle (andere als solche zum Giessen von Ingots, Masseln oder dergl.), Metallcarbide, Glas, mineralische Stoffe, Kautschuk oder Kunststoff |
 | 8481 | Armaturen und ähnliche Apparate für Rohr- oder Schlauchleitungen, Dampfkessel, Sammelbehälter, Wannen oder ähnliche Behälter, einschliesslich Druckminderventile und thermostatisch gesteuerte Ventile |
 | 8482 | Wälzlager (Kugellager, Rollenlager und Nadellager) |
-| 8483 | Wellen (einschliesslich Nockenwellen und Kurbelwellen) und Kurbeln; Lagergehäuse mit eingebautem Wälzlager; Gleitlager; Lagergehäuse und Lagerschalen; Zahnräder, Zahnstangen, Friktionsräder, Kettenräder und Getriebe, auch in Form von Wechsel- oder Schaltgetrieben oder Drehmomentwandlern; Kugel- oder Rollenrollspindeln; Schwungräder, Riemen- und Seilscheiben (einschliesslich Seilrollenblöcke für Flaschenzüge); Schaltkupplungen und andere Wellenkupplungen (einschliesslich Universalkupplungen) |
+| 8483 | Wellen (einschl. Nockenwellen und Kurbelwellen) und Kurbeln; Lagergehäuse mit eingebautem Wälzlager; Gleitlager; Lagergehäuse und Lagerschalen; Zahnräder, Zahnstangen, Friktionsräder, Kettenräder und Getriebe, auch in Form von Wechsel- oder Schaltgetrieben oder Drehmomentwandlern; Kugel- oder Rollenrollspindeln; Schwungräder, Riemen- und Seilscheiben (einschl. Seilrollenblöcke für Flaschenzüge); Schaltkupplungen und andere Wellenkupplungen (einschl. Universalkupplungen) |
 | 8484 | Metalloplastische Dichtungen; Sätze oder Zusammenstellungen von Dichtungen verschiedener stofflicher Beschaffenheit, in Beuteln, Kartons oder ähnlichen Umschliessungen; mechanische Dichtungen |
 | 8486 | Maschinen, Apparate und Geräte von der ausschliesslich oder hauptsächlich zum Herstellen von Halbleiterbarren (boules), Halbleiterscheiben (wafers) oder Halbleiterbauelementen, elektronischen integrierten Schaltungen oder Flachbildschirmen verwendeten Art; in Anmerkung 9 C zu diesem Kapitel genannte Maschinen, Apparate und Geräte; Teile und Zubehör |
 | 8487 | Teile von Maschinen, Apparaten oder Geräten, in diesem Kapitel anderweit weder genannt noch inbegriffen, ausgenommen Teile mit elektrischer Isolierung, elektrischen Anschlussstücken, Wicklungen, Kontakten oder anderen charakteristischen Merkmalen elektrotechnischer Waren |
@@ -1253,7 +1253,7 @@ Anhang 7
 | 8503 | Teile, erkennbar ausschliesslich oder hauptsächlich für Elektromotoren, elektrische Generatoren, Stromerzeugungsaggregate oder elektrische rotierende Umformer bestimmt a.n.g. |
 | 8504 | Elektrische Transformatoren, elektrische Stromrichter (z. B. Gleichrichter) sowie Drossel- und andere Selbstinduktionsspulen, Teile davon |
 | 8505 | Elektromagnete (ausg. für medizinische Zwecke); Dauermagnete und Waren, die dazu bestimmt sind, nach Magnetisierung Dauermagnete zu werden; Spannplatten, Spannfutter und ähnl. dauermagnetische oder elektromagnetische Aufspannvorrichtungen; elektromagnetische Kupplungen und Bremsen; elektromagnetische Hebeköpfe; Teile davon |
-| 8507 | Akkumulatoren, elektrisch, einschl. Scheider (Separatoren) dafür, auch in quadratischer oder rechteckiger Form; Teile davon (ausg. ausgebrauchte sowie aus Weichkautschuk oder Spinnstoffen) |
+| 8507 | Akkumulatoren, elektrisch, einschliesslich Scheider (Separatoren) dafür, auch in quadratischer oder rechteckiger Form; Teile davon (ausg. ausgebrauchte sowie aus Weichkautschuk oder Spinnstoffen) |
 | 8511 | Elektrische Zündapparate, Zündvorrichtungen und Anlasser, für Verbrennungsmotoren mit Fremd- oder Selbstzündung (z. B. Magnetzünder, Lichtmagnetzünder, Zündspulen, Zündkerzen und Glühkerzen); mit den vorstehend genannten Motoren verwendete Lichtmaschinen (z. B. Gleich- und Wechselstrommaschinen) und Lade- oder Rückstromschalter, Teile davon |
 | 8514 | Elektrische Industrieöfen oder Laboratoriumsöfen, einschliesslich Induktionsöfen oder Öfen mit dielektrischer Erwärmung (ausg. Trockenöfen); andere Industrie- oder Laboratoriumsapparate zum Warmbehandeln von Stoffen mittels Induktion oder dielektrischer Erwärmung; Teile davon |
 | 8515 | Löt- und Schweissmaschinen, Schweissapparate und Schweissgeräte (auch wenn sie zum Schneiden verwendbar sind), elektrisch (auch mit elektrisch beheiztem Gas) oder mit Laserstrahl, Lichtstrahl oder anderem Photonenstrahl, mit Ultraschall, Elektronenstrahl, magnetischen Impulsen oder Plasmastrahl arbeitend; elektrische Maschinen, Apparate und Geräte zum Spritzen schmelzflüssiger Metalle, Hartmetalle oder Cermets; Teile davon (ausg. Warmspritzpistolen der Pos. 8424) |
@@ -1265,13 +1265,13 @@ Anhang 7
 | 8530 | Elektrische Verkehrssignal-, Verkehrssicherungs-, Verkehrsüberwachungs- und Verkehrssteuergeräte für Schienenwege oder dergleichen, Strassen, Binnenwasserstrassen, Parkplätze oder Parkhäuser, Hafenanlagen oder Flughäfen; Teile davon (ausg. mechanische oder elektromechanische Geräte der Pos. 8608) |
 | 8531 | Elektrische Hör- und Sichtsignalgeräte, (z. B. Läutewerke, Sirenen, Anzeigetafeln, Einbruchsalarmgeräte oder Diebstahlalarmgeräte und Feuermelder); Teile davon (ausg. von der für Kraftfahrzeuge, Fahrräder oder Verkehrswege verwendeten Art) |
 | 8532 | Elektrische Festkondensatoren, Drehkondensatoren und andere einstellbare Kondensatoren; Teile davon |
-| 8533 | Elektrische Widerstände, Teile davon (einschliesslich Rheostate und Potenziometer), ausgenommen Heizwiderstände |
+| 8533 | Elektrische Widerstände, Teile davon (einschl. Rheostate und Potenziometer), ausgenommen Heizwiderstände |
 | 8534 | Gedruckte Schaltungen |
 | 8535 | Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen Stromkreisen (z. B. Schalter, Sicherungen, Blitzschutzvorrichtungen, Spannungsbegrenzer, Überspannungsableiter, Steckvorrichtungen und Verbindungskästen), für eine Spannung von mehr als 1 000 V (ausg. Schaltschränke, Schaltpulte, Steuerungen usw. der Pos. 8537) |
 | 8536 | Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen Stromkreisen (z. B. Schalter, Relais, Sicherungen, Überspannungsableiter, Steckvorrichtungen, Lampenfassungen und Verbindungskästen), für eine Spannung von 1 000 V oder weniger (ausg. Schaltschränke, Schaltpulte, Steuerungen usw. der Pos. 8537) |
-| 8537 | Tafeln, Felder, Konsolen, Pulte, Schränke und andere Träger, mit mehreren Geräten der Pos. 8535 oder 8536, einschl. solcher mit eingebauten Instrumenten oder Geräten des Kapitels 90, zum elektrischen Schalten oder Steuern oder für die Stromverteilung sowie numerische Steuerungen (ausg. Vermittlungseinrichtungen für die drahtgebundene Fernsprechtechnik oder Telegrafentechnik oder Telegrafentechnik) |
+| 8537 | Tafeln, Felder, Konsolen, Pulte, Schränke und andere Träger, mit mehreren Geräten der Pos. 8535 oder 8536, einschliesslich solcher mit eingebauten Instrumenten oder Geräten des Kapitels 90, zum elektrischen Schalten oder Steuern oder für die Stromverteilung sowie numerische Steuerungen (ausg. Vermittlungseinrichtungen für die drahtgebundene Fernsprechtechnik oder Telegrafentechnik oder Telegrafentechnik) |
 | 8538 | Teile, erkennbar ausschliesslich oder hauptsächlich für Geräte der Pos. 8535, 8536 oder 8537 bestimmt, a.n.g. |
-| 8539 | Elektrische Glühlampen und Entladungslampen, einschl. innenverspiegelter Scheinwerferlampen (sealed beam lamp units), Ultraviolettlampen und Infrarotlampen sowie Bogenlampen; Teile davon |
+| 8539 | Elektrische Glühlampen und Entladungslampen, einschliesslich innenverspiegelter Scheinwerferlampen (sealed beam lamp units), Ultraviolettlampen und Infrarotlampen sowie Bogenlampen; Teile davon |
 | 8540 | Glühkathoden-, Kaltkathoden- und Fotokathoden-Elektronenröhren (z. B. Vakuumröhren, dampf- oder gasgefüllte Röhren, Quecksilberdampfgleichrichterröhren, Kathodenstrahlröhren und Bildaufnahmeröhren für Fernsehkameras), Teile davon |
 | 8541 | Dioden, Transistoren und ähnl. Halbleiterbauelemente; lichtempfindliche Halbleiterbauelemente (einschl. Fotoelemente, auch zu Modulen zusammengesetzt oder in Form von Tafeln) (ausg. fotovoltaische Generatoren); Leuchtdioden; gefasste oder montierte piezoelektrische Kristalle; Teile davon |
 | 8542 | Elektronische integrierte Schaltungen, Teile davon |
@@ -1283,7 +1283,7 @@ Anhang 7
 | 8548 | Abfälle und Schrott von elektrischen Primärelementen, Primärbatterien und Akkumulatoren; ausgebrauchte elektrische Primärelemente, Primärbatterien und Akkumulatoren; elektrische Teile von Maschinen, Apparaten oder Geräten, in Kapitel 85 anderweit weder genannt noch inbegriffen |
 |  | Vertrauliche Produkte des Kapitels 85; Waren des Kapitels 85, die als Post- oder Paketpostsendung (extra) versandt werden/zusammengesetzter Kode zur Verbreitung von Statistiken |
 | Kapitel 86 | Schienenfahrzeuge und ortsfestes Gleismaterial, Teile davon; mechanische (auch elektromechanische) Signalgeräte für Verkehrswege |
-| 8701 | Zugmaschinen (ausgenommen Zugkraftkarren der Position 8709) |
+| 8701 | Zugmaschinen (ausg. Zugkraftkarren der Pos. 8709) |
 | 8702 | Kraftfahrzeuge zum Befördern von 10 oder mehr Personen, einschliesslich Fahrer: |
 | 8704 | Lastkraftwagen |
 | 8705 | Kraftfahrzeuge zu besonderen Zwecken, ihrer Beschaffenheit nach nicht hauptsächlich zur Personen- oder Güterbeförderung bestimmt (z. B. Abschleppwagen, Kranwagen, Feuerwehrwagen, Betonmischwagen, Strassenkehrwagen, Strassensprengwagen, Werkstattwagen, Wagen mit Röntgenanlage) |
@@ -1294,9 +1294,9 @@ Anhang 7
 | Kapitel 88 | Luftfahrzeuge und Raumfahrzeuge, Teile davon |
 | Kapitel 89 | Wasserfahrzeuge und schwimmende Vorrichtungen |
 | Kapitel 98 | Vollständige Fabrikationsanlagen |
-| 7106 | Silber (einschliesslich vergoldetes oder platiniertes Silber), in Rohform oder als Halbzeug oder Pulver |
+| 7106 | Silber (einschl. vergoldetes oder platiniertes Silber), in Rohform oder als Halbzeug oder Pulver |
 | 7107 | Silberplattierungen auf unedlen Metallen, in Rohform oder als Halbzeug |
-| 7108 | Gold (einschliesslich platiniertes Gold), in Rohform oder als Halbzeug oder Pulver |
+| 7108 | Gold (einschl. platiniertes Gold), in Rohform oder als Halbzeug oder Pulver |
 | 7109 | Goldplattierungen auf unedlen Metallen oder auf Silber, in Rohform oder als Halbzeug |
 | 7110 | Platin, in Rohform oder als Halbzeug oder Pulver |
 | 7111 | Platinplattierungen auf unedlen Metallen, auf Silber oder auf Gold, in Rohform oder als Halbzeug |
@@ -1306,7 +1306,7 @@ Anhang 7
 | 9015 | Instrumente, Apparate und Geräte für die Geodäsie, Topografie, Fotogrammmetrie, Hydrografie, Ozeanografie, Hydrologie, Meteorologie oder Geophysik, ausgenommen Kompasse; Entfernungsmesser |
 | 9025 | Dichtemesser (Aräometer, Senkwaagen) und ähnliche schwimmende Instrumente, Thermometer, Pyrometer, Barometer, Hygrometer und Psychrometer, auch mit Registriervorrichtung, auch miteinander kombiniert |
 | 9026 | Instrumente, Apparate und Geräte zum Messen oder Überwachen von Durchfluss, Füllhöhe, Druck oder anderen veränderlichen Grössen von Flüssigkeiten oder Gasen (z. B. Durchflussmesser, Flüssigkeitsstand- oder Gasstandanzeiger, Manometer, Wärmemengenzähler), ausgenommen Instrumente, Apparate und Geräte der Position 9014, 9015, 9028 oder 9032 |
-| 9027 | Instrumente, Apparate und Geräte für physikalische oder chemische Untersuchungen (z. B. Polarimeter, Refraktometer, Spektrometer und Untersuchungsgeräte für Gase oder Rauch); Instrumente, Apparate und Geräte zum Bestimmen der Viskosität, Porosität, Dilatation, Oberflächenspannung oder dergleichen oder für kalorimetrische, akustische oder fotometrische Messungen (einschliesslich Belichtungsmesser); Mikrotome |
+| 9027 | Instrumente, Apparate und Geräte für physikalische oder chemische Untersuchungen (z. B. Polarimeter, Refraktometer, Spektrometer und Untersuchungsgeräte für Gase oder Rauch); Instrumente, Apparate und Geräte zum Bestimmen der Viskosität, Porosität, Dilatation, Oberflächenspannung oder dergleichen oder für kalorimetrische, akustische oder fotometrische Messungen (einschl. Belichtungsmesser); Mikrotome |
 | 9028 | Gaszähler, Flüssigkeitszähler oder Elektrizitätszähler, einschliesslich Eichzähler dafür |
 | 9029 | Andere Zähler (z. B. Tourenzähler, Produktionszähler, Taxameter, Kilometerzähler oder Schrittzähler); Tachometer und andere Geschwindigkeitsmesser, ausgenommen solche der Position 9014 oder 9015; Stroboskope |
 | 9030 | Oszilloskope, Spektralanalysatoren und andere Instrumente, Apparate und Geräte zum Messen oder Prüfen elektrischer Grössen; ausgenommen Zähler der Position 9028, Instrumente, Apparate und Geräte zum Messen oder zum Nachweis von Alpha-, Beta-, Gamma-, Röntgenstrahlen, kosmischen oder anderen ionisierenden Strahlen |
@@ -1510,11 +1510,11 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 | ex | 0712 39 00 | andere |
 | ex | 2001 90 98 | andere |
 |  | 2003 90 10 | Trüffel |
-| ex | 2103 90 90 | andere |
+| ex | 2103 90 00 | andere |
 | ex | 2104 10 00 | Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen und Brühen, zubereitet |
 | ex | 2106 90 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen |
 
-## 4. Weine (einschliesslich Schaumweine), Biere, Branntweine und andere alkoholhaltige Getränke
+## 4. Weine (einschl. Schaumweine), Biere, Branntweine und andere alkoholhaltige Getränke
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
@@ -1531,7 +1531,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
-|  | 2402 10 | Zigarren (einschliesslich Stumpen) und Zigarillos, Tabak enthaltend |
+|  | 2402 10 | Zigarren (einschl. Stumpen) und Zigarillos, Tabak enthaltend |
 | ex | 2402 90 | andere |
 
 ## 6. Parfüms, Toilettenwasser und Kosmetikartikel, einschliesslich Schönheits- und Schminkprodukten
@@ -1548,8 +1548,8 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
-|  | 4201 | Sattlerwaren für alle Tiere (einschliesslich Zugtaue, Leinen, Kniekappen, Maulkörbe, Satteldecken, Satteltaschen, Hundedecken und ähnliche Waren), aus Stoffen aller Art |
-|  | 4202 | Reisekoffer, Handkoffer aller Art, einschliesslich Toiletten- und Dokumentenkoffer, Aktenmappen, Schulsäcke, Brillenetuis, Etuis für Ferngläser, Fotoapparate, Filmkameras, Musikinstrumente oder Waffen und ähnliche Behältnisse; Reisetaschen, Isoliertaschen für Lebensmittel und Getränke, Toilette-Necessaires, Rucksäcke, Handtaschen, Einkaufstaschen, Brieftaschen, Geldbeutel, Kartentaschen, Zigarettenetuis, Tabakbeutel, Werkzeugtaschen, Taschen für Sportgeräte, Schachteln für Flakons oder Schmuck, Puderdosen, Etuis für Gold- und Silberschmiedewaren und ähnliche Behältnisse aus Leder, rekonstituiertem Leder, Kunststofffolien, Spinnstoffen, Vulkanfiber oder Pappe, oder ganz oder vorwiegend mit diesen Stoffen oder Papier überzogen |
+|  | 4201 | Sattlerwaren für alle Tiere (einschl. Zugtaue, Leinen, Kniekappen, Maulkörbe, Satteldecken, Satteltaschen, Hundedecken und ähnliche Waren), aus Stoffen aller Art |
+|  | 4202 | Reisekoffer, Handkoffer aller Art, einschliesslich Toiletten- und Dokumentenkoffer, Aktenmappen, Schulsäcke, Brillenetuis, Etuis für Ferngläser, Fotoapparate, Filmkameras, Musikinstrumente oder Waffen und ähnliche Behältnisse; Reisetaschen, Isoliertaschen für Lebensmittel und Getränke, Toilette-Necessaires, Rucksäcke, Handtaschen, Einkaufstaschen, Brieftaschen, Geldbeutel, Kartentaschen, Zigarettenetuis, Tabakbeutel, Werkzeugtaschen, Taschen für Sportgeräte, Schachteln für Flakons oder Schmuck, Puderdosen, Etuis für Gold- und Silberschmiedewaren und ähnliche Behältnisse aus Leder, rekonstituiertem Leder, Kunststofffolien, Spinnstoffen, Vulkanfiber oder Pappe oder ganz oder vorwiegend mit diesen Stoffen oder Papier überzogen |
 |  | 4205 00 | andere Waren aus Leder oder rekonstituiertem Leder |
 |  | 9605 | Reisezusammenstellungen (Necessaires) von Waren zur Körperpflege, zum Nähen oder zum Reinigen von Schuhen oder Bekleidungen |
 
@@ -1571,9 +1571,9 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | 6110 | Pullover, Westen (Cardigans), Gilets und ähnliche Waren, einschliesslich Unterziehpullis, gewirkt oder gestrickt |
 |  | 6111 | Bekleidung und Bekleidungszubehör, gewirkt oder gestrickt, für Kleinkinder |
 |  | 6112 | Trainingsanzüge, Skianzüge und Skiensembles, Badeanzüge und -hosen, gewirkt oder gestrickt |
-|  | 6113 | Bekleidung aus gewirkten oder gestrickten Stoffen der Nrn. 5903, 5906 oder 5907 |
+|  | 6113 | Bekleidung aus gewirkten oder gestrickten Stoffen der Nr. 5903, 5906 oder 5907 |
 |  | 6114 | Andere Bekleidung, gewirkt oder gestrickt |
-|  | 6115 | Strumpfhosen, Strümpfe, Kniestrümpfe, Socken und andere Strumpfwaren, einschliesslich Strumpfhosen, Strümpfe und Kniestrümpfe mit degressiver Kompression (z.B. Krampfadernstrümpfe), gewirkt oder gestrickt |
+|  | 6115 | Strumpfhosen, Strümpfe, Kniestrümpfe, Socken und andere Strumpfwaren, einschliesslich Strumpfhosen, Strümpfe und Kniestrümpfe mit degressiver Kompression (z. B. Krampfadernstrümpfe), gewirkt oder gestrickt |
 |  | 6116 | Handschuhe, Halbhandschuhe (Handschuhe ohne Fingerspitzen) und Fausthandschuhe, gewirkt oder gestrickt |
 |  | 6117 | Anderes konfektioniertes Bekleidungszubehör, gewirkt oder gestrickt; Teile von Bekleidung oder von Bekleidungszubehör, gewirkt oder gestrickt |
 |  | 6201 | Mäntel, Cabans, ärmellose Umhänge (Capes), Anoraks, Blousons (Windjacken) und ähnliche Waren, für Männer oder Knaben, ausgenommen Waren der Nr. 6203 |
@@ -1585,7 +1585,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | 6207 | Unterleibchen, Slips und andere Unterhosen, Nachthemden, Schlafanzüge (Pyjamas), Bademäntel, Hauskleider und ähnliche Waren, für Männer oder Knaben |
 |  | 6208 | Unterleibchen und Unterhemden, Unterröcke, Halbunterröcke, Slips und andere Unterhosen, Nachthemden, Schlafanzüge (Pyjamas), Negligés, Bademäntel, Hauskleider und ähnliche Waren, für Frauen oder Mädchen |
 |  | 6209 | Bekleidung und Bekleidungszubehör, für Kleinkinder |
-|  | 6210 | Bekleidung aus Erzeugnissen der Nrn. 5602, 5603, 5903, 5906 oder 5907 |
+|  | 6210 | Bekleidung aus Erzeugnissen der Nr. 5602, 5603, 5903, 5906 oder 5907 |
 |  | 6211 | Trainingsanzüge, Skianzüge und Skiensembles, Badeanzüge und -hosen; andere Bekleidung |
 |  | 6212 | Büstenhalter, Hüftgürtel, Korsette, Hosenträger, Strumpfhalter, Strumpfbänder und ähnliche Waren, und Teile davon, auch gewirkt oder gestrickt |
 |  | 6213 | Taschentücher und Ziertaschentücher |
@@ -1608,7 +1608,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | 6404 20 | Schuhe mit Laufsohlen aus Leder oder rekonstituiertem Leder |
 |  | 6405 | Andere Schuhe |
 |  | 6504 | Hüte und andere Kopfbedeckungen, geflochten oder durch Verbindung von Streifen hergestellt, aus Stoffen aller Art, auch ausgestattet |
-|  | 6505 | Hüte und andere Kopfbedeckungen, gewirkt oder gestrickt oder aus Stücken (ausgenommen Streifen) von Spitzen, Filz oder anderen Spinnstofferzeugnissen hergestellt, auch ausgestattet; Haarnetze aus Stoffen aller Art, auch ausgestattet |
+|  | 6505 | Hüte und andere Kopfbedeckungen, gewirkt oder gestrickt oder aus Stücken (ausg. Streifen) von Spitzen, Filz oder anderen Spinnstofferzeugnissen hergestellt, auch ausgestattet; Haarnetze aus Stoffen aller Art, auch ausgestattet |
 |  | 6506 99 | Andere Hüte und Kopfbedeckungen, auch ausgestattet, aus anderen Stoffen |
 |  | 6601 91 | Schirme mit teleskopischem Unter- oder Griffstock |
 |  | 6601 99 | andere |
@@ -1631,7 +1631,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | 5702 91 | andere, ohne Flor, konfektioniert, aus Wolle oder feinen Tierhaaren |
 |  | 5702 92 | andere, ohne Flor, konfektioniert, aus synthetischen oder künstlichen Spinnstoffen |
 |  | 5702 99 | andere, ohne Flor, konfektioniert, aus anderen Spinnstoffen |
-|  | 5703 00 00 | Teppiche und andere Bodenbeläge aus Spinnstoffen <br>(einschliesslich Rasen), getuftet, auch konfektioniert |
+|  | 5703 00 00 | Teppiche und andere Bodenbeläge aus Spinnstoffen <br>(einschl. Rasen), getuftet, auch konfektioniert |
 |  | 5704 | Teppiche und andere Bodenbeläge, aus Filz, weder getuftet noch beflockt, auch konfektioniert |
 |  | 5705 | Andere Teppiche und Bodenbeläge aus Spinnstoffen, auch konfektioniert |
 |  | 5805 | Tapisserien, handgewebt (Gobelins, Flandres, Aubusson, Beauvais und ähnliche) und Tapisserien als Nadelarbeit (z. B. Petit-Point, Kreuzstich), auch konfektioniert |
@@ -1645,9 +1645,9 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | 7103 | Edelsteine und Schmucksteine, andere als Diamanten, auch bearbeitet oder assortiert, jedoch weder aufgereiht noch montiert oder gefasst; Edelsteine und Schmucksteine, andere als Diamanten, nicht assortiert, zur Erleichterung des Transportes vorübergehend aufgereiht |
 | ex | 7104 91 00 | Diamanten, ausgenommen zu industriellen Zwecken |
 | ex | 7105 | Staub und Pulver von Edelsteinen, Schmucksteinen oder synthetischen Steinen, ausgenommen zu industriellen Zwecken |
-|  | 7106 | Silber (einschliesslich vergoldetes oder platiniertes Silber), in Rohform oder in Form von Halbzeug oder Pulver |
+|  | 7106 | Silber (einschl. vergoldetes oder platiniertes Silber), in Rohform oder in Form von Halbzeug oder Pulver |
 |  | 7107 | Silberplattierungen auf unedlen Metallen, in Rohform oder in Form von Halbzeug |
-|  | 7108 | Gold (einschliesslich platiniertes Gold), in Rohform oder in Form von Halbzeug oder Pulver |
+|  | 7108 | Gold (einschl. platiniertes Gold), in Rohform oder in Form von Halbzeug oder Pulver |
 |  | 7109 | Goldplattierungen auf unedlen Metallen oder auf Silber, in Rohform oder in Form von Halbzeug |
 |  | 7110 | Platin (inkl. Iridium, Osmium, Palladium, Rhodium und Ruthenium), in Rohform oder in Form von Halbzeug oder Pulver |
 |  | 7111 | Platinplattierungen auf unedlen Metallen, auf Silber oder auf Gold, in Rohform oder in Form von Halbzeug |
@@ -1661,14 +1661,14 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
 | ex | 4907 | Banknoten |
-|  | 7118 10 | Münzen (ausgenommen Goldmünzen), andere als gesetzliche Zahlungsmittel |
+|  | 7118 10 | Münzen (ausg. Goldmünzen), andere als gesetzliche Zahlungsmittel |
 |  | 7118 90 | andere |
 
 ## 12. Bestecke aus Edelmetallen und mit Edelmetallen überzogene oder plattierte Bestecke
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
-| ex | 8214 | Andere Messerschmiedewaren (z. B. Haarschneide- und Schermaschinen, Spaltmesser, Hackmesser und Wiegemesser für Metzger und zum Küchengebrauch und Papiermesser); Messerschmiedewaren und Zusammenstellungen, zur Hand- oder Fusspflege (einschliesslich Nagelfeilen) |
+| ex | 8214 | Andere Messerschmiedewaren (z. B. Haarschneide- und Schermaschinen, Spaltmesser, Hackmesser und Wiegemesser für Metzger und zum Küchengebrauch und Papiermesser); Messerschmiedewaren und Zusammenstellungen, zur Hand- oder Fusspflege (einschl. Nagelfeilen) |
 | ex | 8215 | Löffel, Gabeln, Schöpfkellen, Schaumlöffel, Tortenschaufeln, Fischmesser, Buttermesser, Zuckerzangen und ähnliche Waren |
 | ex | 9307 | Säbel, Degen, Bajonette, Lanzen und andere blanke Waffen, Teile davon sowie Scheiden |
 
@@ -1772,7 +1772,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
-| ex | 4011 10 | neue Luftreifen, aus Kautschuk, der für Personenautomobile (einschliesslich «Breaks» und Rennwagen) verwendeten Art |
+| ex | 4011 10 | neue Luftreifen, aus Kautschuk, der für Personenautomobile (einschl. «Breaks» und Rennwagen) verwendeten Art |
 | ex | 4011 20 | neue Luftreifen, aus Kautschuk, der für Gesellschaftswagen oder Lastwagen verwendeten Art |
 | ex | 4011 30 | neue Luftreifen, aus Kautschuk, von der für Luftfahrzeuge verwendeten Art |
 | ex | 4011 40 | neue Luftreifen, aus Kautschuk, der für Motorräder verwendeten Art |
@@ -1780,11 +1780,11 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 | ex | 7009 10 | Rückspiegel für Fahrzeuge |
 | ex | 8407 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
 | ex | 8408 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
-| ex | 8409 | Teile, erkennbar als ausschliesslich oder hauptsächlich für Motoren der Nrn. 8407 oder 8408 bestimmt |
+| ex | 8409 | Teile, erkennbar als ausschliesslich oder hauptsächlich für Motoren der Nr. 8407 oder 8408 bestimmt |
 | ex | 8411 | Turbostrahltriebwerke, Turbopropellertriebwerke und andere Gasturbinen |
-| ex | 8428 60 | Seilschwebebahnen (einschliesslich Sessellifte und Schlepplifte); Zugmechanismen für Standseilbahnen |
+| ex | 8428 60 | Seilschwebebahnen (einschl. Sessellifte und Schlepplifte); Zugmechanismen für Standseilbahnen |
 | ex | 8431 39 | Zubehör und Ersatzteile für Seilschwebebahnen, Sessellifte und Schlepplifte; Zugmechanismen für Standseilbahnen |
-| ex | 8483 | Transmissionswellen (einschliesslich Nockenwellen und Kurbelwellen) und Kurbeln; Lagergehäuse und Lagerschalen; Zahnradgetriebe und Friktionsräder; Umlaufspindeln mit Kugeln oder Rollen; Untersetzungs-, Übersetzungs- und Wechselgetriebe, einschliesslich Drehmomentwandler; Schwungräder, Riemen- und Seilscheiben, einschliesslich Rollenblöcke für Flaschenzüge; Schaltkupplungen und andere Wellenkupplungen, einschliesslich Gelenkverbindungen |
+| ex | 8483 | Transmissionswellen (einschl. Nockenwellen und Kurbelwellen) und Kurbeln; Lagergehäuse und Lagerschalen; Zahnradgetriebe und Friktionsräder; Umlaufspindeln mit Kugeln oder Rollen; Untersetzungs-, Übersetzungs- und Wechselgetriebe, einschliesslich Drehmomentwandler; Schwungräder, Riemen- und Seilscheiben, einschliesslich Rollenblöcke für Flaschenzüge; Schaltkupplungen und andere Wellenkupplungen, einschliesslich Gelenkverbindungen |
 | ex | 8511 | Elektrische Zündapparate, Zündvorrichtungen und Anlasser für Motoren mit Funken- oder Kompressionszündung (z. B. Magnetzünder, Lichtmagnetzünder, Zündspulen, Zünd- oder Glühkerzen); mit diesen Motoren verwendete Generatoren (z. B. Gleich- und Wechselstromerzeuger) und Lade- oder Rückstromschalter |
 | ex | 8512 20 | andere Beleuchtungsgeräte oder Geräte zum Geben von sichtbaren Signalen |
 | ex | 8512 30 | Diebstahlalarmanlagen von der für Kraftfahrzeuge verwendeten Art |
@@ -1792,16 +1792,16 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 | ex | 8512 40 | Scheibenwischer, Scheibenentfroster und Vorrichtungen gegen das Beschlagen der Fensterscheiben |
 | ex | 8544 30 | Zündkabelsätze und andere Kabelsätze der für Beförderungsmittel verwendeten Art |
 | ex | 8603 | Triebwagen und Schienenbusse, ausgenommen solche der Nr. 8604 |
-| ex | 8605 | Personenwagen, Gepäckwagen, Postwagen und andere schienengebundene Spezialwagen (ausgenommen Wagen der Nr. 8604 ) |
+| ex | 8605 | Personenwagen, Gepäckwagen, Postwagen und andere schienengebundene Spezialwagen (ausg. Wagen der Nr. 8604) |
 | ex | 8607 | Teile von Schienenfahrzeugen |
 | ex | 8702 | Automobile zum Befördern von 10 Personen oder mehr, einschliesslich Fahrer |
 | ex | 8703 | Personenautomobile und andere hauptsächlich zum Befördern von Personen gebaute Automobile (andere als solche der Nr. 8702), einschliesslich «Breaks» und Rennwagen |
-| ex | 8706 | Chassis für Motorfahrzeuge der Nrn. 8701 bis 8705, mit Motor |
-| ex | 8707 | Karosserien für Motorfahrzeuge der Nrn. 8701 bis 8705, einschliesslich Führerkabinen |
-| ex | 8708 | Teile und Zubehör für Motorfahrzeuge der Nrn. 8701 bis 8705 |
-| ex | 8711 | Motorräder (einschliesslich Motorfahrräder) und Fahrräder mit Hilfsmotor, auch mit Seitenwagen; Seitenwagen |
-| ex | 8712 | Zweiräder und andere Fahrräder (einschliesslich Lastendreiräder), ohne Motor |
-| ex | 8714 | Teile und Zubehör für Fahrzeuge der Nrn. 8711 bis 8713 |
+| ex | 8706 | Chassis für Motorfahrzeuge der Nrn. 8701–8705, mit Motor |
+| ex | 8707 | Karosserien für Motorfahrzeuge der Nrn. 8701–8705, einschliesslich Führerkabinen |
+| ex | 8708 | Teile und Zubehör für Motorfahrzeuge der Nrn. 8701–8705 |
+| ex | 8711 | Motorräder (einschl. Motorfahrräder) und Fahrräder mit Hilfsmotor, auch mit Seitenwagen; Seitenwagen |
+| ex | 8712 | Zweiräder und andere Fahrräder (einschl. Lastendreiräder), ohne Motor |
+| ex | 8714 | Teile und Zubehör für Fahrzeuge der Nrn. 8711–8713 |
 | ex | 8716 10 | Anhänger, einschliesslich Sattelanhänger, in der Art von Caravans, zu Wohn- oder Campingzwecken |
 | ex | 8716 40 | andere Anhänger, einschliesslich Sattelanhänger |
 | ex | 8716 90 | Teile |
@@ -1813,15 +1813,15 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
-| ex | 9101 | Armbanduhren, Taschenuhren und ähnliche Uhren <br>(einschliesslich Stoppuhren vom gleichen Typ), mit Gehäuse aus Edelmetallen oder Edelmetallplattierungen |
-| ex | 9102 | Armbanduhren, Taschenuhren und ähnliche Uhren (einschliesslich Stoppuhren vom gleichen Typ), andere als solche der Nr. 9101 |
+| ex | 9101 | Armbanduhren, Taschenuhren und ähnliche Uhren <br>(einschl. Stoppuhren vom gleichen Typ), mit Gehäuse aus Edelmetallen oder Edelmetallplattierungen |
+| ex | 9102 | Armbanduhren, Taschenuhren und ähnliche Uhren (einschl. Stoppuhren vom gleichen Typ), andere als solche der Nr. 9101 |
 | ex | 9103 | Wecker und Standührchen (Pendulettes), mit Kleinuhrwerk |
 | ex | 9104 00 00 | Armaturenbrettuhren und ähnliche Uhren, für Automobile, Luftfahrzeuge, Schiffe oder andere Fahrzeuge |
 | ex | 9105 | Wecker, Pendulen, Uhren und ähnliche Apparate der Uhrenindustrie, mit anderem als Kleinuhrwerk |
 | ex | 9108 | Kleinuhrwerke, vollständig und zusammengesetzt |
 | ex | 9109 | Uhrwerke, vollständig und zusammengesetzt, andere als Kleinuhrwerke |
 | ex | 9110 | Uhrwerke, vollständig, nicht zusammengesetzt oder teilweise zusammengesetzt (Schablonen); Uhrwerke, unvollständig, zusammengesetzt; Rohwerke von Uhren |
-| ex | 9111 | Gehäuse für Uhren der Nrn. 9101 oder 9102, und Teile davon |
+| ex | 9111 | Gehäuse für Uhren der Nr. 9101 oder 9102, und Teile davon |
 | ex | 9112 | Gehäuse für andere Uhren oder Apparate der Uhrenindustrie, und Teile davon |
 | ex | 9113 | Uhrenarmbänder und Teile davon |
 | ex | 9114 | Andere Uhrenbestandteile |
@@ -1878,7 +1878,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 | ex | 9506 70 | Schlittschuhe und Rollschuhe, einschliesslich Schuhe mit fest angebrachten Schlittschuhen oder Rollschuhen |
 | ex | 9506 91 00 | Geräte und Ausrüstungsgegenstände für Leibesübungen, Gymnastik oder Athletik |
 | ex | 9506 99 00 | andere |
-| ex | 9507 | Angelruten, Angelhaken und andere Angelgeräte; Handnetze zu Zwecken aller Art; Lockgeräte (andere als solche der Nrn. 9208 oder 9705) und ähnliche Jagdartikel |
+| ex | 9507 | Angelruten, Angelhaken und andere Angelgeräte; Handnetze zu Zwecken aller Art; Lockgeräte (andere als solche der Nr. 9208 oder 9705) und ähnliche Jagdartikel |
 
 ## 22. Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen (z. B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten betriebene Spiele
 
@@ -2221,9 +2221,11 @@ Anhang 28
 
 (Art. 12*b*Abs. 3 und 4 Bst. b)
 
-# Preisobergrenzen für Erdöl und Erdölerzeugnisse
+# Preise für Erdöl und Erdölerzeugnisse
 
-*Dieser Anhang enthält zurzeit keine Einträge.*
+| Zolltarifnummer | Bezeichnung | Preis je Barrel (USD) |
+|---|---|---|
+| 2709 00 | Erdöle oder Öle aus bituminösen Mineralien, roh | 60 |
 
 Anhang 29
 
@@ -2424,7 +2426,7 @@ Anhang 29
 [^187]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^188]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^189]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^190]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/631 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^190]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/ eli/oc/2022/780> Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^191]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^192]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^193]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
