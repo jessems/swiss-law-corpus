@@ -4,8 +4,8 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Accord du 23 novembre 2017 entre la Confédération suisse et l'Union européenne sur le couplage de leurs systèmes d'échange de quotas d'émission de gaz à effet de serre (avec annexes)"
 lang: "fr"
-version: "2021-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20211215/fr/xml/fedlex-data-admin-ch-eli-cc-2018-124-20211215-fr-xml-5.xml"
+version: "2022-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20221209/fr/xml/fedlex-data-admin-ch-eli-cc-2018-124-20221209-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RO **2018** 895; FF **2018** 399
 
-*Texte original*
+Texte original
 
 Accord<br>entre la Confédération suisse et l’Union européenne<br>sur le couplage de leurs systèmes d’échange<br>de quotas d’émission de gaz à effet de serre
 
 Conclu à Berne le 23 novembre 2017<br>Application provisoire des art. 11 à 13 dès le 23 novembre 2017<br>Approuvé par l’Assemblée fédérale le 22 mars 2019[^1]<br>Instrument de ratification suisse déposé le 6 décembre 2019<br>Entré en vigueur le 1<sup>er</sup> janvier 2020[^2] [^3]
 
-(Etat le 15 décembre 2021)
+(État le 9 décembre 2022)
 
 La Confédération suisse,<br>(ci-après dénommée la «Suisse»), d’une part,<br>et<br>l’Union européenne,<br>(ci-après dénommée «l’Union»), d’autre part,
 
@@ -385,7 +385,7 @@ Critères essentiels concernant l’ouverture et la gestion des comptes
 | – actes portant création de l’entité juridique et document attestant l’enregistrement de l’entité juridique; |
 | – casier judiciaire de la personne physique ou, pour une personne morale, de ses administrateurs. |
 
-| Représentants autorisés/du compte |
+| <br><br>Représentants autorisés/du compte |
 |---|
 | Pour chaque compte, le titulaire de compte potentiel désigne au moins un représentant autorisé ou représentant du compte. Les représentants autorisés/du compte lancent les transactions et autres processus au nom du titulaire de compte. Lors de la désignation du représentant autorisé/du compte, les informations suivantes le concernant sont transmises: |
 | – nom et coordonnées |
