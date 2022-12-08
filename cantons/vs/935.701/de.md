@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "935.701"
 title: "Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren"
 lang: "de"
-version: "2020-04-03"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.701/versions/2637/show_as_json"
+version: "2022-12-09"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.701/versions/3090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19100"
 format: "lexwork"
 ---
 
 935.701
 
-Reglement<br>betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren
+Reglement<br>betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren \*
 
-vom 23.07.1980 (Stand 03.04.2020)
+(RFnvS)
+
+vom 23.07.1980 (Stand 09.12.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -35,7 +37,7 @@ verfügt:
 
 ###### Art. 2
 
-<sup>1</sup> Die Hilfe des Fonds beläuft sich auf maximum 10 Prozent des vom Schweizerischen Hilfsfonds ermittelten Schadenbetrages, für von Schäden Betroffene in der Talebene (bis 1'000 m ü. M.) und auf maximum 15 Prozent für von Schäden Betroffene im Berggebiet (über 1'000 m ü. M.).
+<sup>1</sup> Die Hilfe des Fonds beträgt höchstens 5 Prozent des vom Schweizerischen Hilfsfonds für Opfer bei nicht versicherbaren Elementarschäden ermittelten Schadenbetrages. \*
 
 <sup>2</sup> Die durch den Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden, gemäss seiner Anleitung zur Behandlung der Schadenfälle ermittelten Beträge, werden in dem Masse, wie es die zur Verfügung stehenden Mittel erlauben, berücksichtigt.
 
@@ -76,12 +78,16 @@ CSW RO/AGS 1980 f 279 | d 286
 | 31.01.2018 | 24.01.2018 | Art. 3 Abs. 3, a) | geändert | BO/Abl. 6/2018 |
 | 18.03.2020 | 03.04.2020 | Art. 3 Abs. 2 | geändert | RO/AGS 2020-034 |
 | 18.03.2020 | 03.04.2020 | Art. 3 Abs. 4 | eingefügt | RO/AGS 2020-034 |
+| 30.11.2022 | 09.12.2022 | Erlasstitel | geändert | RO-AGS 2022-091 |
+| 30.11.2022 | 09.12.2022 | Art. 2 Abs. 1 | geändert | RO-AGS 2022-091 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 23.07.1980 | 01.01.1980 | Erstfassung | RO/AGS 1980 f 279 \| d 286 |
+| Erlasstitel | 30.11.2022 | 09.12.2022 | geändert | RO-AGS 2022-091 |
+| Art. 2 Abs. 1 | 30.11.2022 | 09.12.2022 | geändert | RO-AGS 2022-091 |
 | Art. 3 Abs. 1 | 08.03.2006 | 28.04.2006 | geändert | BO/Abl. 17/2006 |
 | Art. 3 Abs. 2 | 08.03.2006 | 28.04.2006 | geändert | BO/Abl. 17/2006 |
 | Art. 3 Abs. 2 | 18.03.2020 | 03.04.2020 | geändert | RO/AGS 2020-034 |
