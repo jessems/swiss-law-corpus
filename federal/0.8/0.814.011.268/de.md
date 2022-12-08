@@ -4,14 +4,14 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Abkommen vom 23. November 2017 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (mit Anhängen)"
 lang: "de"
-version: "2021-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20211215/de/xml/fedlex-data-admin-ch-eli-cc-2018-124-20211215-de-xml-5.xml"
+version: "2022-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20221209/de/xml/fedlex-data-admin-ch-eli-cc-2018-124-20221209-de-xml-8.xml"
 format: "akn"
 ---
 
 0.814.011.268
 
-AS **2****018** 895; BBl **2018** 411
+AS **2018** 895; BBl **2018** 411
 
 *Originaltext*
 
@@ -19,7 +19,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und<br>der Europäisc
 
 Abgeschlossen in Bern am 23. November 2017 <br>Provisorische Anwendung der Artikel 11–13 ab 23. November 2017 <br>Von der Bundesversammlung genehmigt am 22. März 2019[^1] <br>Ratifikationsurkunde hinterlegt am 6. Dezember 2019 <br>In Kraft getreten am 1. Januar 2020[^2] [^3]
 
-(Stand am 15. Dezember 2021)
+(Stand am 9. Dezember 2022)
 
 Die Schweizerische Eidgenossenschaft, <br>(im Folgenden «Schweiz»), einerseits, <br>und<br>die Europäische Union, <br>(im Folgenden «Union»), andererseits,
 
@@ -386,7 +386,7 @@ Wesentliche Kriterien in Bezug auf die Eröffnung und Verwaltung von Konten
 | – Gründungsurkunden und Eintragungsnachweis der juristischen Person |
 | – Führungszeugnis/Strafregisterauszug der natürlichen Person oder – bei einer juristischen Person – von deren Geschäftsführern |
 
-| Kontobevollmächtigte |
+| <br><br><br>Kontobevollmächtigte |
 |---|
 | Für jedes Konto gibt es zumindest einen vom künftigen Kontoinhaber benannten Kontobevollmächtigten. Die Kontobevollmächtigten veranlassen Transaktionen und andere Vorgänge im Namen des Kontoinhabers. Bei der Benennung des Kontobevollmächtigten werden mindestens die folgenden Angaben über den Kontobevollmächtigten übermittelt: |
 | – Name und Kontaktangaben |
