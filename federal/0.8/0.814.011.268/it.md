@@ -4,8 +4,8 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati)"
 lang: "it"
-version: "2021-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20211215/it/xml/fedlex-data-admin-ch-eli-cc-2018-124-20211215-it-xml-5.xml"
+version: "2022-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20221209/it/xml/fedlex-data-admin-ch-eli-cc-2018-124-20221209-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra la Confederazione Svizzera e l’Unione europea<br>sul collegamen
 
 Concluso a Berna il 23 novembre 2017<br>Applicazione provvisoria degli articoli 11–13 dal 23 novembre 2017<br>Approvato dall’Assemblea federale il 22 marzo 2019[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 6 dicembre 2019<br>In vigore dal 1° gennaio 2020[^2] [^3]
 
-(Stato 15 dicembre 2021)
+(Stato 9 dicembre 2022)
 
 La Confederazione Svizzera,<br>(in seguito denominata «Svizzera»), da una parte,<br>e<br>l’Unione europea,<br>(in seguito denominata «Unione»), dall’altra,
 
@@ -387,7 +387,7 @@ Criteri fondamentali relativi all’apertura e alla gestione dei conti
 | – gli strumenti che istituiscono la persona giuridica e un documento che ne attesti la registrazione; |
 | – estratto del casellario giudiziale della persona fisica o, per la persona giuridica, quello dei suoi amministratori. |
 
-| Rappresentanti autorizzati del conto |
+| <br>Rappresentanti autorizzati del conto |
 |---|
 | Per ogni conto esiste almeno un rappresentante autorizzato del conto nominato dal potenziale titolare. I rappresentanti autorizzati/del conto avviano le transazioni e altre procedure per conto del titolare. All’atto della nomina del rappresentante autorizzato del conto, sono trasmesse le seguenti informazioni relative al rappresentante autorizzato del conto: |
 | – nome e recapiti; |
@@ -401,7 +401,7 @@ Criteri fondamentali relativi all’apertura e alla gestione dei conti
 | – il potenziale rappresentante è oggetto di indagine o nei cinque anni precedenti è stato condannato per frode relativamente a quote o unità di Kyoto, riciclaggio di denaro, finanziamento del terrorismo o altri reati gravi per i quali il conto può essere strumentale; |
 | – motivi previsti dal diritto nazionale o dell’Unione. |
 
-| Riesame periodico delle informazioni sui conti |
+| <br>Riesame periodico delle informazioni sui conti |
 |---|
 | I titolari dei conti comunicano immediatamente all’amministratore nazionale (l’UFAM per la Svizzera) ogni cambiamento relativo al conto o ai dati dell’utente unitamente alle informazioni di supporto richieste dall’amministratore nazionale che è responsabile dell’approvazione tempestiva di detto aggiornamento. |
 | Almeno ogni tre anni l’amministratore nazionale verifica se le informazioni relative al conto sono ancora complete, aggiornate, accurate e veritiere, e chiede al titolare del conto di comunicare le eventuali modifiche. |
@@ -589,8 +589,6 @@ Sulla base dei livelli di riservatezza e d’integrità ai sensi della precedent
 | **Medio** | SSQE riservato (o SSQE a divulgazione limitata*) | SSQE riservato (o SSQE riservatissimo*) | SSQE riservatissimo |
 | **Alto** | SSQE riservatissimo | SSQE riservatissimo | SSQE riservatissimo |
 | * Variazione possibile da valutare caso per caso. |  |  |  |
-
-- [tab]
 
 [^1]: RU 2019 4327
 [^2]: RU 2019 5013
