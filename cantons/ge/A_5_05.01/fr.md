@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2022-02-16"
-source: "https://www.lexfind.ch/tolv/218188/fr"
+version: "2022-12-10"
+source: "https://www.lexfind.ch/tolv/225334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
 
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 16 février 2022
+Dernières modifications au 10 décembre 2022
 
 Règlement d’application de la loi
 sur l’exercice des droits
@@ -73,7 +73,7 @@ Art. 3A(12) Compétences du service pour le contrôle des signatures (art. 84A d
 La liste des communes ayant délégué le contrôle des signatures au service figure en annexe 4.
 Source SILGENEVE PUBLIC, 1
 
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 Art. 3B(12) Communication à des tiers de données personnelles à des fins politiques
 1 Le service est autorisé à fournir aux partis politiques, aux groupements, aux associations ou particuliers
 démontrant qu'ils entendent en user dans le cadre d'une campagne de votation ou d'élection des listes de
@@ -83,20 +83,21 @@ Art. 3C(13) Nombre de signatures pour une initiative populaire ou un référendu
 1 Le nombre de signatures pour une initiative populaire ou un référendum figure en annexe 5.
 2 Lorsqu'une demande de référendum portant sur le même objet est déposée par plusieurs comités
 référendaires, toutes les signatures reconnues valables sont additionnées pour déterminer si le nombre de
-signatures exigées par la constitution de la République et canton de Genève, du 14 octobre 2012, est atteint.(23)
+signatures exigées par la constitution de la République et canton de Genève, du 14 octobre 2012, est atteint. (23)
 Art. 3D(20) Mandataire d'un comité d'initiative ou référendaire
 1 Seul le mandataire désigné conformément à l'article 86, alinéa 1, lettre b, de la loi peut agir au nom du comité
 d'initiative ou référendaire.
 2 En cas d'aboutissement du référendum déposé par plusieurs comités référendaires en application de l'article
 3C, alinéa 2, ceux-ci doivent désigner un mandataire commun et en informer le service.(23)
 3 A défaut d'entente, le mandataire reconnu par le service est celui du comité référendaire ayant déposé le plus
-grand nombre de signatures valables à l'appui de la demande de référendum.(23)
+grand nombre de signatures valables à l'appui de la demande de référendum. (23)
 
 Chapitre III
 
-(11)
+(37)
 
-Dépôt des prises de position, des listes de candidats et des comptes
+Dépôt des prises de position, des listes de candidatures et des
+comptes
 
 Art. 4(35) Dispositions générales
 1 L'échéance du délai pour le dépôt des prises de position pour les votations ou des listes de candidatures pour
@@ -119,25 +120,39 @@ a) celles ou ceux désignés lors du premier tour;
 b) celles ou ceux désignés par l'ensemble des mandataires des listes du premier tour en cas de regroupement
 de celles-ci.
 8 La remplaçante ou le remplaçant n'intervient qu'en cas d'indisponibilité de la ou du mandataire.
-Art. 4A(26) Listes de candidats
+Art. 4A(37) Listes de candidatures
 Ordre des dépôts (art. 24, al. 3, de la loi)
-1 Les listes de candidats aux élections sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
-2 Un numéro d'ordre précédemment attribué à une liste déposée est perdu dans les cas suivants :
-a) ajout de candidats, hors remplacement;
-b) retrait de candidats si bien que la liste ne compte plus le nombre minimum de candidats;
-c) retrait de tous les candidats.
-Dépôt au second tour
-3 En cas de second tour, le dépôt des listes peut avoir lieu au plus tôt le lundi suivant le dernier jour du scrutin
-du premier tour.
-Art. 4B(26) Dépôt des comptes
-Compétences (art. 29A, al. 1, 3, 5 et 7, de la loi)
-
+1 Pour toutes les élections, à l'exception des élections prud'homales, la chancellerie d'Etat tire au sort les
+numéros d'ordre des listes de candidatures, lorsqu'elles deviennent définitives.
+2 Les listes de candidatures deviennent définitives :
+a) pour toutes les élections, à l'exception de l’élection du Conseil national et d'un second tour, à l'échéance
+du délai fixée à l'article 24, alinéa 8, de la loi pour présenter une candidature de remplacement;
+b) pour l'élection du Conseil national, à l’échéance du délai fixée par l’arrêté du Conseil d’Etat visé à l’article
+4B, alinéa 4, du présent règlement;
+c) pour un second tour, à l'échéance du délai de dépôt fixée à l'article 24, alinéa 1, lettre b, de la loi.
+3 Les mandataires ou les personnes remplaçantes de chaque liste peuvent être présents lors du tirage au sort
+des numéros des listes de candidatures.
+4 Dans l'hypothèse d'une publication provisoire, les listes de candidatures sont publiées par ordre alphabétique,
+avant de devenir définitives.
 Source SILGENEVE PUBLIC, 2
 
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-1 Les
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Dépôt au second tour
+5 En cas de second tour, le dépôt des listes de candidatures peut avoir lieu au plus tôt le lundi suivant le dernier
 
-partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes
+jour du scrutin du premier tour.
+Art. 4B(37) Candidatures au Conseil national
+1 Le délai pour le dépôt des listes de candidatures à l’élection au Conseil national échoit le premier lundi
+ouvrable du mois d’août, à midi.
+2 Les candidatures doivent être déposées au service.
+3 Le délai pour modifier les listes de candidatures échoit le premier lundi, à midi, qui suit la date limite du dépôt.
+Si les circonstances l'exigent, le délai peut être reporté d’une semaine, dans l’arrêté visé à l’alinéa 4, soit à midi,
+le deuxième lundi qui suit la date limite du dépôt.
+4 Le Conseil d’Etat fixe par arrêté les dates des échéances visées aux alinéas 1 et 3. Elles ne peuvent plus être
+modifiées ultérieurement.
+Art. 4C(37) Dépôt des comptes
+Compétences (art. 29A, al. 1, 3, 5 et 7, de la loi)
+1 Les partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes
 conformément à l’article 29A, alinéas 1 et 5, de la loi déposent les documents requis par la loi et le présent
 règlement auprès du service.
 2 Le service transmet les documents reçus à la direction du support et des opérations de vote de la chancellerie
@@ -152,8 +167,8 @@ Consultation (art. 29A, al. 8, de la loi)
 5 La consultation des comptes et des listes de donateurs a lieu dans les locaux du service.
 Attestation de conformité (art. 29A, al. 10, de la loi)
 6 Le contrôle des comptes doit donner une assurance raisonnable que les comptes sont conformes aux articles
-4D et 4E. La chancellerie d’Etat établit un modèle d’attestation de conformité. (26)
-Art. 4C(26) Fiduciaires reconnues (art. 29A, al. 9, de la loi)
+4E et 4F. La chancellerie d’Etat établit un modèle d’attestation de conformité.(37)
+Art. 4D(37) Fiduciaires reconnues (art. 29A, al. 9, de la loi)
 1 Est considéré comme fiduciaire reconnue par l’autorité compétente au sens de l’article 29A, alinéa 9, de la loi
 tout organe de contrôle :
 a) dont le réviseur effectuant le contrôle est un réviseur agréé au sens de l’article 5 de la loi fédérale sur
@@ -174,11 +189,16 @@ d) la collaboration à la tenue de la comptabilité du parti, de l’association
 e) l’acceptation de cadeaux de valeur ou d’avantages particuliers.
 Attestation d’indépendance
 4 L’organe de contrôle atteste par écrit qu’il respecte la condition de l’indépendance.
-Art. 4D(26) Modèle de comptes des partis politiques (art. 29A, al. 3, de la loi)
+Art. 4E(37) Modèle de comptes des partis politiques (art. 29A, al. 3, de la loi)
 1 Les partis politiques, groupements et associations au sens de l’article 29A, alinéa 1, de la loi établissent leurs
 comptes selon les principes et méthodes comptables figurant aux articles 957 et suivants du code des
 obligations.
-2 Les documents remis par les partis politiques, groupements et associations au service comprennent au
+Source SILGENEVE PUBLIC, 3
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+2 Les
+
+documents remis par les partis politiques, groupements et associations au service comprennent au
 minimum :
 a) un bilan;
 b) un compte de fonctionnement;
@@ -190,14 +210,11 @@ charges directement imputables à une activité politique.
 matérialité prévu à l'article 29A, alinéa 1, de la loi, les documents remis par ces derniers comprennent
 également :
 a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens
-de l’article 4C, alinéa 1, lettre a, du présent règlement;
-b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4C, alinéa 4, du présent
-règlement;
+de l’article 4D, alinéa 1, lettre a, du présent règlement;(37)
+b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4D, alinéa 4, du présent
+règlement;(37)
 c) l’attestation de conformité, établie par l’organe de contrôle.
-Source SILGENEVE PUBLIC, 3
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-Art. 4E(26) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
+Art. 4F(37) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
 1 Les groupements au sens de l’article 29A, alinéa 5, de la loi tiennent une comptabilité de caisse.
 2 Les documents remis par les groupements au service comprennent au minimum :
 a) un compte de fonctionnement;
@@ -208,8 +225,9 @@ campagne comprennent toutes les charges directement imputables à une activité 
 date atteignent le seuil de matérialité prévu à l'article 29A, alinéa 5, de la loi, les documents remis par ce dernier
 comprennent également :
 a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens
-de l’article 4C, alinéa 1, lettre a, du présent règlement;
-b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4C, alinéa 4, du présent règlement;
+de l’article 4D, alinéa 1, lettre a, du présent règlement;(37)
+b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4D, alinéa 4, du présent
+règlement;(37)
 c) l’attestation de conformité, établie par l’organe de contrôle.(26)
 
 Chapitre IV
@@ -244,6 +262,9 @@ Art. 8A(6) Explications
 1 Pour les votations communales, les explications comportent un commentaire des autorités d’une part et des
 auteurs du référendum ou de l’initiative d’autre part.
 2 La notice explicative pour les élections communales comporte une brève description du système électoral.
+Source SILGENEVE PUBLIC, 4
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 Art. 8B(6) Commentaire des autorités
 1 Le commentaire des autorités communales est rédigé par l’exécutif.
 2 Il exprime de façon objective le point de vue du Conseil municipal, et indique le résultat du vote en
@@ -259,12 +280,7 @@ communiquées aux auteurs.
 Art. 8D(6) Interdiction de propagande et informations supplémentaires
 1 Toute propagande unilatérale, déloyale ou trompeuse est interdite, de même que le financement occulte ou
 disproportionné de la campagne.
-Source SILGENEVE PUBLIC, 4
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-2 L’exécutif
-
-peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis
+2 L’exécutif peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis
 rectificatifs en cas de changement significatif des circonstances de droit ou de fait durant la campagne ou
 lorsque la liberté de vote risque d’être faussée par une information erronée ou tendancieuse provenant de tiers.
 3 Pour les votations communales, les communes peuvent organiser des débats contradictoires ou y participer.
@@ -277,26 +293,26 @@ Chapitre V
 
 Publication et affichage
 
-Art. 9(26) Publication
-Le service fait publier dans la Feuille d’avis officielle les listes des candidats régulièrement déposées avec leur
-numéro d'ordre, les noms, prénoms et communes de domicile des candidats au plus tard 8 jours avant le dernier
-jour du scrutin.
+Art. 9(37) Publication
+Le service fait publier dans la Feuille d’avis officielle les listes de candidatures régulièrement déposées avec
+leur numéro d'ordre, les noms, prénoms et communes de domicile des personnes candidates au plus tard 8
+jours avant le dernier jour du scrutin.
 Art. 10
 Affichage récapitulatif(13)
 Le service fait afficher dans les isoloirs des locaux de vote :(26)
 Prises de position
 a) les prises de position régulièrement déposées, dans l’ordre suivant :
-1° celles des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au
-Conseil municipal pour les votations communales, dans l’ordre du nombre de leurs sièges respectifs
+1° celles des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et
+au Conseil municipal pour les votations communales, dans l’ordre du nombre de leurs sièges respectifs
 dans chacun de ces conseils. Lorsque 2 partis ont le même nombre de sièges, l’ordre alphabétique
 s’applique,
 2° celles des comités référendaire et d’initiative,
 3° celles des autres associations ou groupements par ordre alphabétique; celles d’autres partis politiques,
 de sections de partis politiques ou de groupements internes de partis politiques sont comprises dans
 cette rubrique;
-Liste des candidats
-b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et
-communes de domicile des candidats.(8)
+Listes de candidatures
+b) les listes de candidatures régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et
+communes de domicile des personnes candidates.(37)
 Art. 10A(13) Affichage des partis politiques, autres associations ou groupements en votation (art. 30 de
 la loi)
 1 Les affiches mises à disposition des partis politiques, autres associations ou groupements lors des votations
@@ -305,6 +321,9 @@ sont au format F4 (89,5 cm de largeur et 128 cm de hauteur).
 Art. 10B(13) Affichage des partis politiques, autres associations ou groupements en élection (art. 30A de
 la loi)
 L’article 10A s’applique par analogie à l’affichage lors des élections.
+Source SILGENEVE PUBLIC, 5
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 
 Chapitre VI
 
@@ -328,12 +347,8 @@ de fonctionner plus d’une fois par année, qu’ils aient été convoqués par
 Dispense sur demande
 3 Peuvent être dispensés de la fonction de juré, sur leur demande écrite, les électeurs qui justifient d’un
 empêchement majeur. Les dispenses sont accordées, selon les possibilités, par le président ou par le service.
-Source SILGENEVE PUBLIC, 5
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Exemption d’office
 4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres
-
 fédérales, les membres du Grand Conseil, les conseillers d’Etat, les magistrats du pouvoir judiciaire, à
 l’exception des juges prud’hommes, les membres des Conseils administratifs, les maires, les adjoints et les
 ecclésiastiques, ainsi que les électeurs en service public à la date des opérations électorales.
@@ -372,7 +387,11 @@ certain nombre de votes de contrôle qui sont affectés à un arrondissement él
 « urne de contrôle ».
 4 Il est possible de voter par voie électronique jusqu’au samedi midi précédant immédiatement le scrutin.
 Art. 14D(12) Dépouillement de l’urne électronique
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 1 Le dépouillement de l’urne électronique ne peut avoir lieu que le dimanche, après l’expiration du délai pour
+
 voter par la voie électronique.
 2 Le dépouillement de l’urne électronique est rendu impossible sans les clés de chiffrement.
 3 Une délégation de la commission électorale centrale assiste au dépouillement de l’urne électronique.
@@ -387,16 +406,12 @@ module qui déchiffre l'urne électronique contenant les bulletins électronique
 3 Le code source, dans son étendue fixée à l'alinéa 1, est publié sur une plateforme dédiée.
 
 Chapitre VII
-Art. 15
 
 Aménagement des locaux de vote
 
+Art. 15
 Personnel des locaux de vote
-Source SILGENEVE PUBLIC, 6
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 1 Le personnel du local de vote est composé d’un président et d’un vice-président, ainsi que des jurés électoraux
-
 convoqués et des jurés électoraux volontaires.(5)
 Contrôle
 2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en
@@ -434,8 +449,14 @@ Chapitre VIII
 Composition et impression des bulletins
 
 Art. 18(23)
-Art. 19(23) Bulletins électoraux
+Art. 19(23)
+
+Bulletins électoraux
+Source SILGENEVE PUBLIC, 7
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 1 Les bulletins électoraux des partis, associations ou groupements sont imprimés conformément aux directives
+
 relatives à l’impression des bulletins électoraux éditées par le service à chaque élection et figurant dans le
 dossier de dépôt des candidatures.
 2 Les bulletins doivent figurer sur un papier identique à celui du bulletin officiel, présenter la même composition
@@ -456,12 +477,7 @@ pour prendre part aux opérations électorales.
 Obligatoire
 2 Nul ne peut exercer son droit de vote s’il n’est pas titulaire de sa carte de vote.
 Duplicata
-
-Source SILGENEVE PUBLIC, 7
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès du service pendant les
-
 heures de bureau et les heures de scrutin. Le duplicata permet à l’électeur de voter par correspondance ou au
 local de vote.(23)
 
@@ -502,13 +518,16 @@ Isoloirs
 2 Des isoloirs sont à disposition des électeurs.(23)
 Carte de vote
 3 L'électeur n'obtient l'accès à l'urne pour y déposer son ou ses enveloppes de vote contenant son ou ses
-bulletins que contre remise de sa carte de vote dûment signée ou de son duplicata.(20)
+bulletins que contre remise de sa carte de vote dûment signée ou de son duplicata. (20)
 Contrôle de l’urne
-4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne. (20)
+4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne.(20)
 Réclamations
 5 Les réclamations des électeurs sont consignées sur une formule spécialement réservée à cet usage.
 Dépôt d'un vote par un tiers
-6 Un électeur ne peut pas déposer le vote d'un tiers au local de vote.(20)
+Source SILGENEVE PUBLIC, 8
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+6 Un électeur ne peut pas déposer le vote d'un tiers au local de vote. (20)
 
 Section 4(21)
 
@@ -530,11 +549,7 @@ Section 1
 Dispositions générales
 
 Art. 25(12) Votes anticipés (art. 67 et 68 de la loi)(23)
-Source SILGENEVE PUBLIC, 8
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 1 Le dépouillement des votes par correspondance et des votes électroniques est effectué dès le dimanche matin
-
 à 0 h 01.(23)
 2 La commission électorale centrale vérifie le bon fonctionnement des lecteurs optiques en effectuant un
 dépouillement de contrôle avant le scrutin.
@@ -573,7 +588,11 @@ en considération.
 3 Dans les cas d'homonymie, les suffrages peuvent être attribués uniquement s'il n'y a aucune ambiguïté sur la
 volonté de l'électeur.(20)
 Art. 26B(32) Jurés du dépouillement centralisé(23)
+Source SILGENEVE PUBLIC, 9
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 1 La chancellerie d’Etat désigne les personnes chargées de diriger, de surveiller ou de participer à la préparation
+
 et à la clôture des opérations électorales, ainsi qu’au dépouillement.
 2 Les catégories des personnes officiant comme jurés sont les suivantes :
 a) les jurés de dépouillement, qui sont chargés principalement du dépouillement des bulletins de vote. Les
@@ -590,9 +609,6 @@ faisant l'objet du dépouillement centralisé ou être membre de la commission �
 a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au
 bon déroulement des opérations électorales ou du dépouillement, par exemple pour les fonctions
 techniques ou d'encadrement en cas d'absence d'un remplaçant formé;
-Source SILGENEVE PUBLIC, 9
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 b) les jurés de dépouillement, professionnels et miliciens dont l'âge se situe entre 15 ans et 18 ans, s'ils sont
 indispensables au bon déroulement des opérations électorales ou du dépouillement, par exemple des
 apprentis de l'Etat.
@@ -645,8 +661,12 @@ b) si les noms ne sont pas tous numérotés, selon l’ordre suivant :
 1° noms inscrits hors colonne,
 2° noms de la colonne de droite en commençant par le bas,
 3° noms inscrits dans les colonnes suivantes, de droite à gauche,
+Source SILGENEVE PUBLIC, 10
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 puis les noms numérotés, dans l’ordre prévu à la lettre a.
 3 L’alinéa 1 s’applique également aux élections majoritaires.
+
 Art. 28(23)
 Art. 29
 Divergence sur la dénomination
@@ -660,9 +680,6 @@ Décompte des bulletins
 Les bulletins doivent être comptés en tenant compte des catégories suivantes :
 a) compacts;
 b) modifiés;
-Source SILGENEVE PUBLIC, 10
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 c) sans dénomination de liste;
 d) blancs;
 e) nuls.
@@ -679,8 +696,8 @@ a) élection du Grand Conseil
 b) élections des magistrats du pouvoir judiciaire
 1 000 francs
 c) élections des conseillers municipaux de la
-Ville de Genève
 2 000 francs(26)
+Ville de Genève
 d) élections des conseillers municipaux dans les
 autres communes :
 1° communes jusqu’à 500 électeurs
@@ -698,7 +715,9 @@ Chapitre XII
 
 Taxes
 
-Art. 33(12) Tarifs
+Art. 33(12)
+
+Tarifs
 Listes de données personnelles (art. 3B)(15)
 1 Le service fournit les listes de données personnelles exclusivement sous forme de fichier électronique et pour
 un montant de 100 francs par fichier.
@@ -706,16 +725,20 @@ Expédition (art. 62, al. 2, de la loi)
 2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier
 facturent les frais de mise sous pli pour un montant de 250 francs jusqu'à 500 électeurs, puis de 250 francs par
 tranche supplémentaire de 500 électeurs. Les frais relatifs à l’acheminement postal et au retour des votes ne
-sont pas compris dans ce montant et sont facturés au prix coûtant directement par la poste. (20)
+sont pas compris dans ce montant et sont facturés au prix coûtant directement par la poste.(20)
 Impression et matériel électoral (art. 62, al. 2, de la loi)
 3 Pour les votations et élections communales ou spéciales, les frais d’impression ou de fourniture de matériel
 électoral sont facturés par le service au prix coûtant.
 Caution pour frais d’impression (art. 81, al. 4, de la loi)
 4 Lorsque les bulletins électoraux sont imprimés par le service alors que les frais d'impression sont à la charge
 des partis politiques, autres associations ou groupements, le service peut exiger le dépôt d'une avance en
-espèces avant de procéder à l'enregistrement de la liste des candidats.
+espèces avant de procéder à l'enregistrement de la liste de candidatures.(37)
 Contrôle des initiatives et référendums fédéraux (art. 84A, al. 3, de la loi)
+Source SILGENEVE PUBLIC, 11
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 5 Le service procède au contrôle des signatures à l’appui des initiatives et référendums fédéraux pour le compte
+
 des communes pour un tarif de 0,80 franc par signature contrôlée.
 Dépouillement centralisé relatif aux élections communales (art. 83A, al. 2, de la loi)
 6 La facturation aux communes des frais du dépouillement centralisé relatif aux élections communales est
@@ -732,11 +755,8 @@ a) pour une votation ou élection au système majoritaire jusqu’à 500 électe
 1° 1 000 francs par tranche pour la production du matériel électoral et l'affranchissement,
 2° 300 francs par tranche pour le matériel de dépouillement et le dépouillement;
 b) pour une élection au système proportionnel jusqu’à 500 électeurs inscrits et par tranche de 500 électeurs :
-Source SILGENEVE PUBLIC, 11
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 1° 1 500 francs par tranche pour la production du matériel électoral et l'affranchissement,
-2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement. (30)
+2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement.(30)
 
 Chapitre XIII
 
@@ -762,19 +782,13 @@ ANNEXE 1
 
 (31)
 
-Modèle de bilan pour les partis politiques
-
 ANNEXE 2
 
 (31)
 
-Modèle de compte de fonctionnement pour les partis politiques
-
 ANNEXE 3
 
 (24)
-
-Modèle de compte de fonctionnement pour les groupements
 
 ANNEXE 4
 
@@ -791,14 +805,6 @@ Bernex
 Carouge
 Cartigny
 Céligny
-Chêne-Bougeries
-Chêne-Bourg
-Choulex
-Collex-Bossy
-Collonge-Bellerive
-Cologny
-Confignon
-Corsier
 
 Gy
 Hermance
@@ -810,6 +816,24 @@ Onex
 Perly-Certoux
 Plan-les-Ouates
 Pregny-Chambésy
+Source SILGENEVE PUBLIC, 12
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Chêne-Bougeries
+Chêne-Bourg
+Choulex
+Collex-Bossy
+Collonge-Bellerive
+Cologny
+Confignon
+Corsier
+Dardagny
+Ville de Genève
+Genthod
+Grand-Saconnex
+
+ANNEXE 5
+
 Presinge
 Puplinge
 Russin
@@ -818,16 +842,6 @@ Soral
 Thônex
 Troinex
 Vandœuvres
-Source SILGENEVE PUBLIC, 12
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-Dardagny
-Ville de Genève
-Genthod
-Grand-Saconnex
-
-ANNEXE 5
-
 Vernier
 Versoix
 Veyrier
@@ -899,9 +913,6 @@ Aire-la-Ville
 Anières
 Avully
 Avusy
-Bardonnex
-Bellevue
-Bernex
 
 Nombre
 d’électeurs
@@ -909,6 +920,29 @@ d’électeurs
 1 618
 1 271
 1 059
+
+Pourcentage
+16%
+16%
+16%
+16%
+
+Nombre de
+signatures
+135
+258
+203
+169
+Source SILGENEVE PUBLIC, 13
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Communes
+Bardonnex
+Bellevue
+Bernex
+
+Nombre
+d’électeurs
 1 796
 2 125
 7 459
@@ -919,45 +953,11 @@ Carouge
 
 Cartigny
 Céligny
-
-721
-533
-
-Pourcentage
-16%
-16%
-16%
-16%
-16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-16%
-16%
-
-Nombre de
-signatures
-135
-258
-203
-169
-287
-340
-800
-1 224
-115
-85
-Source SILGENEVE PUBLIC, 13
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-Communes
 Chancy
 Chêne-Bougeries
 
-Nombre
-d’électeurs
+721
+533
 1 150
 8 679
 
@@ -1045,13 +1045,15 @@ Versoix
 
 8 248
 
-Veyrier
-
-8 212
-
-ANNEXE 6
-
 Pourcentage
+16%
+16%
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
+16%
+16%
 16%
 8%, mais au
 minimum 800
@@ -1100,11 +1102,15 @@ minimum 800
 minimum 800
 8%, mais au
 minimum 800
-8%, mais au
-minimum 800
 
 Nombre de
 signatures
+287
+340
+800
+1 224
+115
+85
 184
 800
 800
@@ -1140,15 +1146,31 @@ signatures
 304
 1 921
 800
+Source SILGENEVE PUBLIC, 14
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Communes
+Veyrier
+
+ANNEXE 6
+
+Nombre
+d’électeurs
+8 212
+
+Pourcentage
+
+Nombre de
+signatures
 800
+
+8%, mais au
+minimum 800
 
 (13)
 
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
 Le nombre minimal d’emplacements d’affichage par commune est le suivant :
-Source SILGENEVE PUBLIC, 14
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Affichages
 modulés sur
 emplacements
@@ -1196,15 +1218,6 @@ Plan-les-Ouates
 PregnyChambésy
 Presinge
 Puplinge
-Russin
-Satigny
-Soral
-Thônex
-Troinex
-Vandœuvres
-Vernier
-Versoix
-Veyrier
 
 Totaux
 
@@ -1354,6 +1367,41 @@ Totaux
 
 1 x 21
 1 x 21
+
+21
+21
+
+0
+0
+
+21
+21
+Source SILGENEVE PUBLIC, 15
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Affichages
+modulés sur
+emplacements
+fixes
+Quantités Sous-total
+Quantités
+Affichages
+temporaires en
+grappes
+
+Communes
+Russin
+Satigny
+Soral
+Thônex
+Troinex
+Vandœuvres
+Vernier
+Versoix
+Veyrier
+
+RSG
+
 1 x 21
 1 x 21
 1 x 21
@@ -1367,56 +1415,13 @@ Totaux
 21
 21
 21
-21
-21
 42
 21
 21
 84
 21
 21
-
-0
-0
-0
-0
-0
-42
-0
-0
-63
-0
-0
-
-21
-21
-21
-21
-21
-84
-21
-21
-147
-21
-21
-Source SILGENEVE PUBLIC, 15
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-Affichages
-modulés sur
-emplacements
-fixes
-Quantités Sous-total
-Quantités
-Affichages
-temporaires en
-grappes
-
-Communes
-
 1 878
-
-RSG
 
 Intitulé
 
@@ -1456,22 +1461,29 @@ a. : 10/c, 10/d, 10/e, 10/f
 (33/1 (sous-note))
 16. n.t. : annexe 4
 17. n.t. : annexe 5
-18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-19. n.t. : annexe 4
-20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
-24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
-29/2;
-n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
-26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
-a. : 30
-21. n.t. : section 2 du chap. VI, 14A, section
-4 du chap. IX, 24A
-22. n.t. : annexe 5
 
 Totaux
 
+0
+0
+0
+42
+0
+0
+63
+0
+0
 1 161
 
+21
+21
+21
+84
+21
+21
+147
+21
+21
 3 039
 
 Date
@@ -1532,26 +1544,23 @@ vigueur
 
 24.07.2013
 12.02.2014
-15.05.2014
-11.06.2014
-03.09.2014
 
 01.09.2013
 15.02.2014
-15.05.2014
-01.09.2014
-06.09.2014
-
-17.12.2014
-
-24.12.2014
-
-04.02.2015
-
-11.02.2015
 Source SILGENEVE PUBLIC, 16
 
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+19. n.t. : annexe 4
+20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
+24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
+29/2;
+n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
+26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
+a. : 30
+21. n.t. : section 2 du chap. VI, 14A, section
+4 du chap. IX, 24A
+22. n.t. : annexe 5
 23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4,
 21/3, 21/4, 25B;
 n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2,
@@ -1579,9 +1588,26 @@ n.t. : 26B, 26C/4
 34. n.t. : annexe 5
 35. n. : 17A, 17B; n.t. : 3°cons., 4°cons., 4
 36. n.t. : annexe 5
+37. n. : (d. : 4B-4E >> 4C-4F) 4B;
+n.t. : chap. III, 4A, 4C/6, 4E/4a, 4E/4b,
+4F/4a, 4F/4b, 9, 10/b, 33/4
 
+15.05.2014
+11.06.2014
+03.09.2014
+
+15.05.2014
+01.09.2014
+06.09.2014
+
+17.12.2014
+
+24.12.2014
+
+04.02.2015
 24.06.2015
 
+11.02.2015
 01.07.2015
 
 10.02.2016
@@ -1615,10 +1641,12 @@ n.t. : 26B, 26C/4
 24.02.2021
 20.10.2021
 09.02.2022
+16.11.2022
 
 18.03.2020
 03.03.2021
 17.11.2021
 16.02.2022
+10.12.2022
 
 Source SILGENEVE PUBLIC, 17
