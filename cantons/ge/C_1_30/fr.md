@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2019-06-08"
-source: "https://www.lexfind.ch/tolv/218323/fr"
+version: "2022-12-10"
+source: "https://www.lexfind.ch/tolv/223499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 30: Loi sur l'université (LU)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 juin 2019
+Dernières modifications au 10 décembre 2022
 
 Loi sur l'université
 (LU)
@@ -216,6 +216,9 @@ Enseignement et titres
 2 L’université confère les titres de bachelor (baccalauréat universitaire), master (maîtrise universitaire) et
 doctorat. Elle peut créer d’autres titres, décerner des attestations ou délivrer des titres conjoints avec d’autres
 hautes écoles.(6)
+Art. 18A(11) Egalité de traitement aux examens
+L’université fixe des modalités d’examens qui garantissent un traitement équitable des étudiantes et étudiants.
+Dans la mesure du possible, l’évaluation des examens écrits est anonymisée.
 Art. 19
 Services à la communauté universitaire
 L’université peut gérer ou soutenir des services et des institutions répondant aux besoins individuels des
@@ -243,7 +246,7 @@ Art. 21
 Convention d’objectifs
 1 L’Etat et l’université négocient les objectifs assignés à l’université, les modalités que celle-ci entend mettre en
 œuvre pour les atteindre, les méthodes et les critères permettant de déterminer si ces objectifs ont été atteints.
-Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25.(6)
+Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25. (6)
 2 Ces éléments sont consignés dans une convention d’objectifs pluriannuelle, en principe quadriennale, qui
 comprend les indemnités monétaires et non monétaires allouées par l’Etat en vue de son fonctionnement, les
 subventions d’investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat. (6)
@@ -260,15 +263,14 @@ universitaire sur ses orientations, sa gestion et ses résultats.
 2 L’université gère ses ressources et en règle dans son budget la répartition entre les différentes unités
 d’enseignement et de recherche et les services centraux. Le budget est inscrit dans un plan financier
 pluriannuel.(6)
-3 L’université dispose d’un système de contrôle interne comprenant au moins un service d’audit interne et un
-contrôle de gestion, conforme aux normes et principes édictés par le Conseil d’Etat. Le service d’audit interne
-est rattaché administrativement au rectorat et hiérarchiquement au comité d’audit.
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 30: Loi sur l'université (LU)
-4 Elle
+3 L’université dispose d’un système de contrôle interne comprenant au moins un service d’audit interne et un
 
-établit et publie un plan stratégique à long terme, périodiquement actualisé, qui est transmis pour
+contrôle de gestion, conforme aux normes et principes édictés par le Conseil d’Etat. Le service d’audit interne
+est rattaché administrativement au rectorat et hiérarchiquement au comité d’audit.
+4 Elle établit et publie un plan stratégique à long terme, périodiquement actualisé, qui est transmis pour
 information au Grand Conseil par l’intermédiaire du Conseil d’Etat.(6)
 5 Elle établit et remet au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au
 Grand Conseil le projet de loi relatif à leur approbation :
@@ -328,18 +330,18 @@ pour les étudiants qui sont mis au bénéfice d’un mandat de deux ans, renouv
 a) des unités principales d’enseignement et de recherche, qui correspondent notamment aux facultés, ellesmêmes susceptibles de comporter des subdivisions;
 b) d’autres unités d’enseignement et/ou de recherche;
 c) des services et subdivisions.
-
-Section 2
-Art. 27
-
-Rectorat
-Composition et mode de désignation
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 30: Loi sur l'université (LU)
+
+Section 2
+
+Rectorat
+
+Art. 27
+Composition et mode de désignation
 1 Le rectorat est composé d’une rectrice ou d’un recteur et de trois à cinq vice-rectrices ou vice-recteurs.
 2 La rectrice ou le recteur est désigné par l’assemblée de l’université après consultation du conseil d’orientation
-
 stratégique et nommé par le Conseil d’Etat. Son mandat est de quatre ans, renouvelable. En cas de vacance
 anticipée, le mandat de la nouvelle rectrice ou du nouveau recteur court jusqu’à la fin de la période suivante.
 3 Le Conseil d’Etat peut révoquer la rectrice ou le recteur.
@@ -395,15 +397,16 @@ r) adopter les règlements et programmes d’études, sur proposition des unité
 de recherche;
 s) décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de
 leur ratification par le Conseil d’Etat;
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 30: Loi sur l'université (LU)
 t) nommer et mettre fin aux rapports de service des fonctionnaires. Cette compétence ne peut pas être
 déléguée, sous quelque forme que ce soit.(6)
 
 Section 3
 
 Conseil rectorat – décanats
-Source SILGENEVE PUBLIC, 6
 
-rsGE C 1 30: Loi sur l'université (LU)
 Art. 30
 Composition et attributions
 1 Présidé par la rectrice ou le recteur, le conseil rectorat – décanats est composé des doyennes et doyens des
@@ -466,16 +469,17 @@ Art. 33
 Organe de révision
 1 L’organe de révision est nommé, en principe, pour une période initiale de deux ans, renouvelable deux fois.
 2 Il révise les comptes de l’université annuellement.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 30: Loi sur l'université (LU)
 3 Il s’acquitte de ses tâches selon les directives et le cahier des charges édictés à son intention par le comité
+
 d’audit, et collabore de manière appropriée avec les personnes responsables du contrôle interne.
 4 Ses rapports sont communiqués au rectorat et au département.
 
 Section 6
 
 Instances indépendantes
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 30: Loi sur l'université (LU)
 
 Art. 34
 Conseil d’orientation stratégique
@@ -487,7 +491,7 @@ Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, 
 3 Le rectorat sollicite l’avis du conseil d’orientation stratégique en particulier sur :
 a) le plan stratégique à long terme;
 b) la négociation de la convention d’objectifs avec l’Etat, le contenu du mandat de l’évaluation externe de la
-convention d’objectifs et les conclusions à tirer de cette évaluation externe;(6)
+convention d’objectifs et les conclusions à tirer de cette évaluation externe; (6)
 c) le budget inscrit dans un plan financier pluriannuel;
 d) la création et la suppression des unités principales d’enseignement et de recherche; (6)
 e) les collaborations institutionnelles.(6)
@@ -531,18 +535,15 @@ b) approuve le plan pluriannuel et le programme annuel du service d’audit inte
 de leurs exécutions;
 c) approuve le rapport annuel d’activités du service d’audit interne;
 d) examine les rapports d’audit;
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 30: Loi sur l'université (LU)
 e) examine les suites données par les responsables aux recommandations contenues dans les rapports
 d’audit;
 f) veille à la coordination des missions réalisées par le service d'audit interne et celles confiées à des organes
 extérieurs;
 g) mandate l’organe de révision externe.
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 30: Loi sur l'université (LU)
-3 Le comité d’audit peut être saisi par le Conseil d’Etat de questions relevant de son expérience et de
-
-son
-
+3 Le comité d’audit peut être saisi par le Conseil d’Etat de questions relevant de son expérience et de son
 expertise.
 4 Le comité d’audit rend semestriellement un rapport au Conseil d’Etat et au rectorat.
 Art. 36A(8) Loi sur l’organisation des institutions de droit public
@@ -601,18 +602,17 @@ c) les membres du comité d’éthique et de déontologie;
 d) les membres du comité d’audit.
 2 Le Conseil d’Etat négocie avec le rectorat la convention d’objectifs soumise à ratification du Grand Conseil,
 puis la met en œuvre pour ce qui concerne l’Etat. Il mandate une évaluation externe de sa mise en œuvre à
-laquelle l’université est associée. Cette évaluation est transmise pour information au Grand Conseil. (6)
+laquelle l’université est associée. Cette évaluation est transmise pour information au Grand Conseil.(6)
 3 Le Conseil d’Etat approuve, sur proposition de l’université :
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 30: Loi sur l'université (LU)
 a) le statut;
 b) le règlement interne sur le personnel;(6)
 c) le règlement interne sur les finances.(6)
 4 Le Conseil d’Etat soumet au Grand Conseil, pour approbation, les états financiers et le rapport de gestion de
 l’université de l’année écoulée.(6)
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 30: Loi sur l'université (LU)
 5 Le Conseil d’Etat ratifie la création et la suppression des unités principales d’enseignement et de recherche. (6)
-
 Art. 41
 Statut
 1 Le statut adopté par l’assemblée de l’université et approuvé par le Conseil d’Etat contient les dispositions
@@ -646,11 +646,11 @@ motif de non-renouvellement prévu par le règlement interne sur le personnel, e
 4 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le nonrenouvellement est contraire au droit, elle peut proposer à l’autorité de nomination la réintégration. En cas de
 refus de l’autorité de nomination ou du recourant, la chambre administrative de la Cour de justice fixe une
 indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à
-l’exclusion de tout autre élément de rémunération. (6)
+l’exclusion de tout autre élément de rémunération.(6)
 5 Les autorités en charge du traitement des oppositions internes d’étudiantes et d’étudiants statuent dans les 3
 mois dès leur saisine. Exceptionnellement, ce délai peut faire l’objet d’une unique prolongation d’un mois si les
 circonstances particulières du cas l’exigent. Une telle prolongation est communiquée par écrit avec l’indication
-des motifs à l’étudiante ou à l’étudiant avant l’expiration du premier délai. (10)
+des motifs à l’étudiante ou à l’étudiant avant l’expiration du premier délai.(10)
 6 Lorsque l’étudiante ou l’étudiant obtient l’extension d’un délai qu’elle ou il a sollicité, le délai imparti à l’autorité
 pour statuer en application de l’alinéa 5 est prolongé d’autant.(10)
 7 L’étudiant éliminé peut continuer sa formation universitaire au moins aussi longtemps que l’opposition interne
@@ -666,20 +666,22 @@ c) l’exclusion.
 2 La composition du conseil de discipline est fixée par le rectorat.
 
 Chapitre VI
+Art. 45
 
 Dispositions finales et transitoires
 
-Art. 45
 Régime transitoire
+
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 30: Loi sur l'université (LU)
 1 L’université et le Conseil d’Etat disposent d’un délai de 20 mois dès l’entrée en vigueur de la présente loi pour
+
 édicter les dispositions prévues à l’article 1, alinéa 3, à l’exception du règlement sur le personnel et du règlement
 du Conseil d’Etat prévu à l’article 38, qui entrent en vigueur simultanément à la présente loi.
 2 Dès l’entrée en vigueur de la présente loi, le conseil de l’université institué par la loi sur l’université, du 26 mai
 1973, est dissout, le rectorat et le conseil rectorat – décanats exercent les compétences prévues par la présente
 loi, les conseils de faculté ou d’école deviennent conseils participatifs.
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 30: Loi sur l'université (LU)
 Art. 46
 Règlement transitoire
 Jusqu’à l’entrée en vigueur du statut, toutes les dispositions d’exécution nécessaires sont édictées par le
@@ -705,26 +707,28 @@ RSG
 
 Intitulé
 
-C 1 30
-L sur l’université
+C 1 30 L sur l’université
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (12/1,
-12/2, 13/2, 38/2, 38/3)
-2. n.t. : rectification selon 7C/1, B 2 05 (43/2)
+1. n.t. : rectification selon 7C/1, B 2 05
+(12/1, 12/2, 13/2, 38/2, 38/3)
+2. n.t. : rectification selon 7C/1, B 2 05
+(43/2)
 3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d
 4. n.t. : 12/1, 13/2, 38/2
 5. n.t. : 17
 6. n. : 6/2, (d. : 16/2-7 >> 16/3-8) 16/2, 29/t,
 35/7, (d. : 40/4 >> 40/5) 40/4, 43/3, 43/4;
-n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1, 21/1,
-21/2, 22, 23/2, 23/4, 24/5, 25, 27/4, 29/f, 29/h,
-34/2, 34/3b, 35/2, 36/1, 40/2, 40/3b, 40/3c;
+n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1,
+21/1, 21/2, 22, 23/2, 23/4, 24/5, 25, 27/4,
+29/f, 29/h, 34/2, 34/3b, 35/2, 36/1, 40/2,
+40/3b, 40/3c;
 a. : 34/3d, 34/3e (d. : 34/3f-g >> 34/3d-e),
 40/3d, 40/3e
 7. n. : 27/5, 36A
 8. n.t. : 27/5, 36A
 9. n.t. : rectification selon 7C/1, B 2 05 (48)
 10. n. : 43/5, 43/6, 43/7
+11. n. : 18A
 
 Date
 d'adoption
@@ -741,12 +745,14 @@ vigueur
 31.08.2010
 
 01.01.2011
+
+01.01.2011
+
 04.10.2013
 17.09.2015
 01.09.2016
 07.04.2017
 
-01.01.2011
 01.01.2014
 01.01.2016
 05.11.2016
@@ -756,10 +762,12 @@ vigueur
 23.11.2018
 18.02.2019
 10.04.2019
+14.10.2022
 
 01.05.2018
 26.01.2019
 18.02.2019
 08.06.2019
+10.12.2022
 
 Source SILGENEVE PUBLIC, 11
