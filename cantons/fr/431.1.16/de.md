@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.16"
-title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2022/23"
+title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2023/24"
 lang: "de"
-version: "2021-11-03"
-source: "https://www.lexfind.ch/tolv/223517/de"
+version: "2022-12-12"
+source: "https://www.lexfind.ch/tolv/223578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6688"
 format: "pdf"
 ---
@@ -12,24 +12,24 @@ format: "pdf"
 431.1.16
 Verordnung über die Zulassungsbeschränkungen
 zum Master of Medicine (MMed) der Universität Freiburg
-im akademischen Jahr 2022/23
-vom 03.11.2021 (Fassung in Kraft getreten am 03.11.2021)
+im akademischen Jahr 2023/24
+vom 12.12.2022 (Fassung in Kraft getreten am 12.12.2022)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die Universität (UniG);
+gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
 in Erwägung:
 Der Grosse Rat des Kantons Freiburg hat am 7. September 2016 die Einführung eines Masters in Humanmedizin mit Vertiefung in Hausarztmedizin an
 der Universität Freiburg, in Partnerschaft mit dem Freiburger Spital, genehmigt.
 Der Studiengang hat im Herbstsemester 2019 begonnen. Die Anzahl Studienplätze ist dabei insbesondere wegen der Anforderungen an die klinische Ausbildung beschränkt. Da zu erwarten ist, dass die Aufnahmekapazitäten überschritten werden, müssen die Kriterien für die Zuteilung der Studienplätze
 festgelegt werden.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 13. September 2021 zu dieser Verordnung zustimmend Stellung genommen.
-Auf Antrag der Direktion für Erziehung, Kultur und Sport,
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 28. November 2022 dieser Verordnung zugestimmt.
+Auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten,
 
 beschliesst:
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung gilt für Studierende, die ab dem Herbstsemester 2022 den
+Diese Verordnung gilt für Studierende, die ab dem Herbstsemester 2023 den
 Masterstudiengang Humanmedizin (Master of Medicine – MMed) an der
 Universität Freiburg absolvieren möchten.
 Art. 2
@@ -111,7 +111,7 @@ Universität Freiburg kann bei der Rekurskommission der Universität Freiburg Be
 Universität, Master of Medicine (MMed) – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-03.11.2021
+12.12.2022
 
 Berührtes Element
 Erlass
@@ -120,8 +120,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-03.11.2021
-2021_134
+12.12.2022
+2022_138
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -131,10 +131,10 @@ Erlass
 Grunderlass
 
 Beschluss
-03.11.2021
+12.12.2022
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-03.11.2021
-2021_134
+12.12.2022
+2022_138

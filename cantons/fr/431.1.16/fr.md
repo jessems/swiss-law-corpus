@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.16"
-title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2022/23"
+title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2023/24"
 lang: "fr"
-version: "2021-11-03"
-source: "https://www.lexfind.ch/tolv/223517/fr"
+version: "2022-12-12"
+source: "https://www.lexfind.ch/tolv/223578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6688"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 431.1.16
 Ordonnance limitant le nombre de places d'études
 en Master of Medicine (MMed) à l'Université de Fribourg
-pour l'année académique 2022/23
-du 03.11.2021 (version entrée en vigueur le 03.11.2021)
+pour l'année académique 2023/24
+du 12.12.2022 (version entrée en vigueur le 12.12.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
+Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
 Le Grand Conseil du canton de Fribourg a approuvé, le 7 septembre 2016, la
 création à l'Université de Fribourg, en collaboration avec l'hôpital fribourgeois, d'un master en médecine humaine orienté vers la médecine de famille.
@@ -26,9 +26,8 @@ inhérentes à la formation clinique. Etant donné que l'on peut s'attendre à c
 que les capacités d'accueil soient dépassées, les critères pour l'attribution des
 places d'études doivent être fixés.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 13 septembre 2021.
-Sur la proposition de la Direction de l'instruction publique, de la culture et du
-sport,
+l'Université de Fribourg, en sa séance du 28 novembre 2022.
+Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
 Art. 1
@@ -36,7 +35,7 @@ Champ d'application
 1
 La présente ordonnance s'applique aux étudiants et étudiantes qui effectuent
 le master en médecine humaine (Master of Medicine – MMed) à l'Université
-de Fribourg à partir du semestre d'automne 2022.
+de Fribourg à partir du semestre d'automne 2023.
 Art. 2
 Nombre de places d'études
 1
@@ -130,7 +129,7 @@ Adoption
 
 Elément touché
 
-03.11.2021
+12.12.2022
 
 Acte
 
@@ -140,17 +139,17 @@ acte de base
 
 Entrée en
 vigueur
-03.11.2021
+12.12.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-03.11.2021
+12.12.2022
 
 Source (ROF depuis 2002)
 
-2021_134
+2022_138
 
 Tableau des modifications – Par article
 Elément touché
@@ -161,8 +160,8 @@ modification
 acte de base
 
 Adoption
-03.11.2021
+12.12.2022
 
 4
 
-2021_134
+2022_138
