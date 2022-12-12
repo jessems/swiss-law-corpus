@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/582"
 title: "Verordnung des BLV vom 12. Oktober 2022 über Massnahmen zur Verhinderung der Einschleppung der Schaf- und Ziegenpocken aus Spanien"
 lang: "de"
-version: "2022-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/582/20221105/de/xml/fedlex-data-admin-ch-eli-cc-2022-582-20221105-de-xml-2.xml"
+version: "2022-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/582/20221213/de/xml/fedlex-data-admin-ch-eli-cc-2022-582-20221213-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung der Einschleppung der Schaf- und Ziegenpocken aus Spanien
 
-vom 12. Oktober 2022 (Stand am 5. November 2022)
+vom 12. Oktober 2022 (Stand am 13. Dezember 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -114,7 +114,7 @@ Die Sperrzonen sind in folgendem Durchführungsbeschluss festgelegt:
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2022/1913 | Durchführungsbeschluss (EU) 2022/1913 der Kommission vom 4. Oktober 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Pockenseuche der Schafe und Ziegen in Spanien, ABl. L 261 vom 7.10.2022, S. 53; zuletzt geändert durch Durchführungsbeschluss (EU) 2022/2004, ABl. L 274 vom 24.10.2022, S. 69 |
+| Durchführungsbeschluss (EU) 2022/2333 | Durchführungsbeschluss (EU) 2022/2333 der Kommission vom 23. November 2022 betreffend bestimmte Sofortmassnahmen in Bezug auf die Pockenseuche der Schafe und Ziegen in Spanien und zur Aufhebung des Durchführungsbeschlusses (EU) 2022/1913, Fassung gemäss ABl. L 308 vom 29.11.2022, S. 22 |
 
 [^1]: SR 916.40
 [^2]: SR 916.443.11
