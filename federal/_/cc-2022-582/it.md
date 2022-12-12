@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/582"
 title: "Ordinanza dell’USAV del 12 ottobre 2022 che istituisce provvedimenti per evitare l’introduzione del vaiolo degli ovini e dei caprini dalla Spagna"
 lang: "it"
-version: "2022-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/582/20221105/it/xml/fedlex-data-admin-ch-eli-cc-2022-582-20221105-it-xml-2.xml"
+version: "2022-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/582/20221213/it/xml/fedlex-data-admin-ch-eli-cc-2022-582-20221213-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’introduzione del vaiolo degli ovini e dei caprini dalla Spagna
 
-del 12 ottobre 2022 (Stato 5 novembre 2022)
+del 12 ottobre 2022 (Stato 13 dicembre 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -114,7 +114,7 @@ Le zone soggette a restrizioni sono definite nella seguente decisione di esecuzi
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2022/1913 | Decisione di esecuzione (UE) 2022/1913 della Commissione, del 4 ottobre 2022, relativa ad alcune misure di emergenza contro il vaiolo degli ovini e dei caprini in Spagna, GU L 261 del 7.10.2022, pag. 53; modificata da ultimo dalla decisione di esecuzione (UE) 2022/2004 GU L 274 del 24.10.2022, pag. 69 |
+| Decisione di esecuzione (UE) 2022/2333 | Decisione di esecuzione (UE) 2022/2333 della Commissione, del 23 novembre 2022, relativa ad alcune misure di emergenza contro il vaiolo degli ovini e dei caprini in Spagna e che abroga la decisione di esecuzione (UE) 2022/1913, versione della GU L 308 del 29.11.2022, pag. 22. |
 
 [^1]: RS 916.40
 [^2]: RS 916.443.11

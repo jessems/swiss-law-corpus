@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/582"
 title: "Ordonnance de l’OSAV du 12 octobre 2022 instituant des mesures destinées à prévenir l’introduction de la clavelée et de la variole caprine présentes en Espagne"
 lang: "fr"
-version: "2022-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/582/20221105/fr/xml/fedlex-data-admin-ch-eli-cc-2022-582-20221105-fr-xml-2.xml"
+version: "2022-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/582/20221213/fr/xml/fedlex-data-admin-ch-eli-cc-2022-582-20221213-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir l’introduction de la clavelée et de la variole caprine présentes en Espagne
 
-du 12 octobre 2022 (État le 5 novembre 2022)
+du 12 octobre 2022 (État le 13 décembre 2022)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -114,7 +114,7 @@ Les zones réglementées sont inscrites dans la décision d’exécution suivant
 
 | Acte législatif de l’UE | Titre et date de publication de l’acte législatif et dates de publication <br>des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2022/1913 | Décision d’exécution (UE) 2022/1913 de la Commission du <br>4 octobre 2022 concernant certaines mesures d’urgence relatives <br>à la clavelée et à la variole caprine en Espagne, JO L 261 du 7.10.2022, p. 53; modifiée en dernier lieu par la décision d’exécution (UE) 2022/2004, JO L 274 du 24.10.2022, p. 69 |
+| Décision d’exécution (UE) 2022/2333 | Décision d’exécution (UE) 2022/2333 de la Commission du 23 novembre 2022 concernant certaines mesures d’urgence relatives à la clavelée et à la variole caprine en Espagne et abrogeant la décision d’exécution (UE) 2022/1913, version du JO L 308 du 29.11.2022, p. 22 |
 
 [^1]: RS 916.40
 [^2]: RS 916.443.11
