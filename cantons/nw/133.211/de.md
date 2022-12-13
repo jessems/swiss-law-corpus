@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2022"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2023"
 lang: "de"
-version: "2021-12-15"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/967/show_as_json"
+version: "2022-12-14"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/1070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
 format: "lexwork"
 ---
 
 133.211
 
-Regierungsratsbeschluss<br>über die Festlegung der Quorumszahlen für das Jahr 2022
+Regierungsratsbeschluss<br>über die Festlegung der Quorumszahlen für das Jahr 2023
 
-vom 14.12.2021 (Stand 15.12.2021)
+vom 13.12.2022 (Stand 14.12.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -23,48 +23,48 @@ stellt fest:
 
 ###### Ziff. 1
 
-<sup>1</sup> In den Gemeinden sind im Jahre 2022 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
+<sup>1</sup> In den Gemeinden sind im Jahre 2023 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
 
 <sup>2</sup> Politische Gemeinden und Schulgemeinden:
 
 | Politische Gemeinden und Schulgemeinden | Stimmberechtigte | Quorum 1/20 |
 |---|---|---|
-| Stans | 5'870 | 294 |
-| Ennetmoos | 1'662 | 84 |
-| Dallenwil | 1'399 | 70 |
-| Stansstad | 3'340 | 167 |
-| Oberdorf | 2'293 | 115 |
-| Buochs | 3'811 | 191 |
-| Ennetbürgen | 3'571 | 179 |
-| Wolfenschiessen | 1'505 | 76 |
-| Beckenried | 2'652 | 133 |
-| Hergiswil | 3'908 | 196 |
-| Emmetten | 1'121 | 57 |
+| Stans | 5'804 | 291 |
+| Ennetmoos | 1'669 | 84 |
+| Dallenwil | 1'400 | 70 |
+| Stansstad | 3'344 | 168 |
+| Oberdorf | 2'310 | 116 |
+| Buochs | 3'828 | 192 |
+| Ennetbürgen | 3'592 | 180 |
+| Wolfenschiessen | 1'475 | 74 |
+| Beckenried | 2'656 | 133 |
+| Hergiswil | 3'961 | 199 |
+| Emmetten | 1'128 | 57 |
 
 <sup>3</sup> Römisch-katholische Kirch- und Kapellgemeinden:
 
 | Römisch-katholische Kirch- und Kapellgemeinden | Stimmberechtigte | Quorum 1/20 |
 |---|---|---|
-| Stans-Oberdorf | 5'199 | 260 |
-| Dallenwil | 1'052 | 53 |
-| Buochs | 2'558 | 128 |
-| Ennetbürgen | 2'275 | 114 |
-| Wolfenschiessen | 1'093 | 55 |
-| Beckenried | 1'866 | 94 |
-| Hergiswil | 2'260 | 113 |
-| Emmetten | 664 | 34 |
-| Stansstad | 1'526 | 77 |
-| Obbürgen | 316 | 16 |
-| Ennetmoos | 1'133 | 57 |
-| Kehrsiten | 101 | 6 |
-| Büren / Niederrickenbach | 617 | 31 |
-| Oberrickenbach | 125 | 7 |
+| Stans-Oberdorf | 5'054 | 253 |
+| Dallenwil | 1'035 | 52 |
+| Buochs | 2'537 | 127 |
+| Ennetbürgen | 2'242 | 113 |
+| Wolfenschiessen | 1'076 | 54 |
+| Beckenried | 1'842 | 93 |
+| Hergiswil | 2'214 | 111 |
+| Emmetten | 650 | 33 |
+| Stansstad | 1'487 | 75 |
+| Obbürgen | 310 | 16 |
+| Ennetmoos | 1'108 | 56 |
+| Kehrsiten | 100 | 5 |
+| Büren / Niederrickenbach | 607 | 31 |
+| Oberrickenbach | 123 | 7 |
 
 <sup>4</sup> Evangelisch-reformierte Kirchgemeinden:
 
 | Evangelisch-reformierte Kirchgemeinden | Stimmberechtigte | Quorum 1/20 |
 |---|---|---|
-| Evangelisch-reformierte Kirchgemeinden | 3'210 | 161 |
+| Evangelisch-reformierte Kirchgemeinden | 3'158 | 158 |
 
 ###### Ziff. 2
 
@@ -74,18 +74,18 @@ stellt fest:
 
 <sup>1</sup> Dieser Beschluss tritt sofort in Kraft.
 
-A 2021, 2309
+2022-035
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 14.12.2021 | 15.12.2021 | Erlass | Erstfassung | A 2021, 2309 |
+| 13.12.2022 | 14.12.2022 | Erlass | Erstfassung | 2022-035 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 14.12.2021 | 15.12.2021 | Erstfassung | A 2021, 2309 |
+| Erlass | 13.12.2022 | 14.12.2022 | Erstfassung | 2022-035 |
 
 [^1]: NG 171.1
