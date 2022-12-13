@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.04"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2020-08-27"
-source: "https://www.lexfind.ch/tolv/218431/fr"
+version: "2022-12-14"
+source: "https://www.lexfind.ch/tolv/225141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31519"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 50.04: Règlement sur le registre foncier (RRF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2020
+Dernières modifications au 14 décembre 2022
 
 Règlement sur le registre foncier
 (RRF)
@@ -25,7 +25,7 @@ du 29 mai 2013
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 953 du code civil suisse, du 10 décembre 1907;
-vu l'ordonnance fédérale sur le registre foncier, du 23 septembre 2011;
+vu l'ordonnance fédérale sur le registre foncier, du 23 septembre 2011 (ci-après : l'ordonnance fédérale);(5)
 vu les articles 119 à 169 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile,
 du 11 octobre 2012,
 arrête :
@@ -49,10 +49,13 @@ Langue
 2 Toutes les réquisitions sont rédigées en français.
 3 Les annexes peuvent être rédigées dans une autre langue nationale. Une traduction, libre ou établie par un
 traducteur-juré assermenté, peut être exigée au besoin.
-Art. 4(4)
-Forme écrite
-Sous réserve des cas énoncés à l'article 48, alinéa 2, de l'ordonnance fédérale sur le registre foncier, du 23
-septembre 2011 (ci-après : l'ordonnance fédérale), toute réquisition doit être effectuée par écrit.
+Art. 4(5)
+Forme et transmission des réquisitions
+1 Les réquisitions peuvent être transmises à l'office du registre foncier sous forme papier ou par voie
+électronique via les plateformes de messagerie telles que définies sur le site Internet de l'Etat de Genève.
+2 La transmission mixte des pièces justificatives sous forme électronique et sous forme papier n'est admise que
+dans les cas où des cédules hypothécaires sur papier doivent être rattachées aux réquisitions transmises par
+voie électronique (art. 42 de l’ordonnance fédérale).
 Art. 5
 Attestation officielle
 L'attestation officielle visée à l'article 68, alinéa 2, de l’ordonnance fédérale est délivrée par un ingénieur
@@ -66,12 +69,14 @@ géométrie des lots de propriété par étages.
 2 Le plan du registre foncier est un document numérique, dont le contenu et la forme sont définis par
 l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, et produit dynamiquement à partir du
 système d'information de la mensuration officielle géré par la direction de l'information du territoire(3).
-3 Ce plan peut être utilisé à d'autres fins dont les conditions d'utilisation sont fixées par l'ordonnance fédérale
-sur la mensuration officielle, du 18 novembre 1992, et le règlement sur la mensuration officielle et les cadastres
-des restrictions de droit public à la propriété foncière, du sous-sol et 3D, du 24 juin 2015.(2)
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 50.04: Règlement sur le registre foncier (RRF)
+3 Ce plan peut être utilisé à d'autres fins dont les conditions d'utilisation sont fixées par l'ordonnance fédérale
+
+sur la mensuration officielle, du 18 novembre 1992, et le règlement sur la mensuration officielle et les cadastres
+des restrictions de droit public à la propriété foncière, du sous-sol et 3D, du 24 juin 2015.(2)
 Art. 7
 Registres accessoires
 1 L'office du registre foncier tient des registres accessoires :(4)
@@ -129,13 +134,16 @@ b) aux autorités fiscales et autres autorités fédérales, cantonales et commu
 2° concernant des immeubles qui leur appartiennent, ou
 3° concernant des immeubles sur lesquels elles ont des droits et pour autant que ces données soient
 nécessaires à la défense de leurs intérêts;
-c) aux banques, caisses de pensions et assurances, s'agissant des données dont elles ont besoin pour
-accomplir leurs tâches dans le domaine hypothécaire;
-d) aux avocats inscrits au registre des avocats, s'agissant des données nécessaires à l'exercice de leur
-profession, en rapport avec les actes juridiques concernant des immeubles;
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 50.04: Règlement sur le registre foncier (RRF)
+c) aux banques, caisses de pensions, assurances, institutions reconnues par la Confédération conformément
+à l'article 76, alinéa 1, lettre a, de loi fédérale sur le droit foncier rural, du 4 octobre 1991, et à la Société
+suisse de crédit hôtelier selon la loi fédérale sur l'encouragement du secteur de l'hébergement, du 20 juin
+2003, s'agissant des données dont elles ont besoin pour accomplir leurs tâches dans le domaine
+hypothécaire;(5)
+d) aux avocats inscrits au registre des avocats, s'agissant des données nécessaires à l'exercice de leur
+profession, en rapport avec les actes juridiques concernant des immeubles;
 e) aux personnes inscrites au registre du commerce s'agissant des données nécessaires à l'accomplissement
 des mandats de gérance immobilière confiés par des propriétaires d'immeubles pour des consultations
 qu'elles ont été habilitées à effectuer en tant qu'auxiliaires de ceux-ci.
@@ -159,6 +167,8 @@ dans une convention.
 non autorisé, est constaté.
 7 Le refus ou le retrait d'un droit d'accès peut, dans un délai de 30 jours suivant sa notification formelle, faire
 l'objet d'un recours auprès de l'autorité de surveillance judiciaire.
+8 La consultation en ligne des données du registre foncier se fait via les portails de renseignements
+électroniques définis sur le site Internet de l'Etat de Genève. (5)
 Art. 15(4) Effets juridiques
 1 Les données accessibles en ligne sont dépourvues de la foi publique. Elles constituent de simples moyens
 d'information. Seuls les extraits certifiés conformes par l'office du registre foncier déploient des effets juridiques.
@@ -177,7 +187,7 @@ d’application du code civil suisse et d’autres lois fédérales en matière 
 périmètre.
 2 L'arrêté est publié dans la Feuille d'avis officielle.
 3 L'office du registre foncier procède à l'épuration. Il détermine les inscriptions qui subsistent et celles qui doivent
-être radiées conformément à l'article 976 du code civil suisse. (4)
+être radiées conformément à l'article 976 du code civil suisse.(4)
 Art. 17
 Enquête publique
 1 Lorsque la procédure d'épuration est terminée, l'office du registre foncier procède aux radiations nécessaires,
@@ -188,21 +198,23 @@ présenter une réclamation par écrit s'ils estiment qu'un droit a été radié
 4 Faute de réclamation, dans le délai fixé dans la publication, les intéressés sont réputés avoir accepté
 l'épuration.
 Art. 18
+
 Réclamation
-1 L'office du registre foncier instruit les réclamations et statue en notifiant sa décision à chaque intéressé.(4)
-2 La décision sur réclamation peut, dans les 30 jours, faire l'objet d'un recours auprès de l'autorité de
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 1 50.04: Règlement sur le registre foncier (RRF)
+1 L'office du registre foncier instruit les réclamations et statue en notifiant sa décision à chaque intéressé. (4)
+2 La
+
+décision sur réclamation peut, dans les 30 jours, faire l'objet d'un recours auprès de l'autorité de
 surveillance judiciaire.
 Art. 19
 Mise en vigueur
 1 A l'expiration du délai de recours, l'office du registre foncier adresse un rapport au Conseil d'Etat qui procède,
 par voie d'arrêté, à la mise en vigueur de l'épuration. Cette mise en vigueur peut également concerner les droits
 litigieux.(4)
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 1 50.04: Règlement sur le registre foncier (RRF)
 2 L'arrêté est publié dans la Feuille d'avis officielle.
 3 La mention visée à l'article 976c, alinéa 2, du code civil suisse est, sous réserve des immeubles grevés de
-
 droits litigieux, radiée lors de la mise en vigueur du nouvel état de droit.
 
 Chapitre IV
@@ -247,6 +259,7 @@ Modifications :
 4. n.t. : 1, 2/2, 4, 7/1 phr. 1, 9/2, 10/1, 10/3,
 11, 13/3, 14, 15, 16/3, 17/1, 18/1, 19/1;
 a. : 8
+5. n. : 14/8; n.t. : 2°cons., 4, 14/1c
 
 Date
 d'adoption
@@ -269,5 +282,9 @@ vigueur
 01.07.2015
 04.09.2018
 27.08.2020
+
+02.11.2022
+
+14.12.2022
 
 Source SILGENEVE PUBLIC, 4
