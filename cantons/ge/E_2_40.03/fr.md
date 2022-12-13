@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40.03"
 title: "Règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral et aux membres du conseil supérieur de la magistrature"
 lang: "fr"
-version: "2022-07-13"
-source: "https://www.lexfind.ch/tolv/219635/fr"
+version: "2022-12-14"
+source: "https://www.lexfind.ch/tolv/223518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31055"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magist
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 13 juillet 2022
+Dernières modifications au 14 décembre 2022
 
 Règlement concernant les
 indemnités allouées à divers
@@ -168,6 +168,19 @@ par heure.
 Art. 10A(1) Tribunal de protection de l'adulte et de l'enfant
 Les indemnités allouées aux juges assesseurs et aux juges suppléants du Tribunal de protection de l'adulte et
 de l'enfant sont définies dans un règlement spécifique.
+Art. 10B(5) Ministère public
+1 Il est alloué aux procureurs extraordinaires du Ministère public :
+a) pour les audiences :
+1° pour la première heure : 300 francs,
+2° par heure supplémentaire : 50 francs;
+b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
+2 Les frais de déplacement, de repas et d'hébergement induits par l'activité de procureur extraordinaire sont pris
+en charge selon les modalités suivantes :
+a) les frais de déplacement sont remboursés à concurrence du prix effectif d’un billet CFF en 1 re classe.
+L'usage du véhicule privé ou d'un taxi n'est indemnisé ou pris en charge qu'à la condition que le
+déplacement en transports publics soit impossible en raison d'une desserte insuffisante;
+b) les repas sont pris en charge à concurrence de 35 francs;
+c) les frais d'hébergement sont remboursés à concurrence de 200 francs par nuitée y compris le petitdéjeuner.
 Art. 11
 Tarif horaire
 Les tarifs horaires prévus par le présent règlement sont appliqués comme suit :
@@ -180,24 +193,28 @@ Etat de frais
 délai fixés par la juridiction et les services financiers du pouvoir judiciaire. (3)
 2 L'état de frais établi par le juge ou le président est vérifié et visé par le greffier de juridiction et le président ou
 le vice-président de la juridiction ou de la composition.(3)
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
 3 Sur décision du président ou du vice-président de la juridiction ou de la composition, les indemnités prévues
-aux articles 1 à 10 peuvent être réduites en fonction de l'activité effective du juge ou du président concerné. (3)
+
+aux articles 1 à 10 et 10B peuvent être réduites en fonction de l'activité effective du juge ou du président
+concerné.(5)
 4 Sur requête du juge ou du président concerné, le président ou le vice-président de la juridiction ou de la
 composition peut augmenter les indemnités prévues aux articles 1 à 10. (3)
 5 En cas de contestation et sur demande du juge ou du président concerné, le président de la juridiction rend
 une décision motivée de réduction de l'état de frais. Ladite décision peut faire l'objet d'un recours à la
 commission de gestion du pouvoir judiciaire.(3)
-6 La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
-pouvoir judiciaire.
+6 Les alinéas 1 à 5 sont applicables par analogie aux procureurs extraordinaires du Ministère public, qui
+transmettent leur état de frais au président du conseil supérieur de la magistrature. (5)
+7 La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
+pouvoir judiciaire.(5)
 Art. 13
 Directives des juridictions
 1 Les juridictions peuvent adopter des directives d'application du présent règlement, qu'elles soumettent pour
 validation à la commission de gestion du pouvoir judiciaire.
 2 La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
 pouvoir judiciaire.
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
 Art. 14
 Clause abrogatoire
 Le règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, du 8 novembre 2000,
@@ -233,6 +250,8 @@ Modifications :
 n.t. : intitulé du règlement, 4/5, 4/6, 12/1,
 12/2, 12/3, 12/4, 12/5
 4. n.t. : 4/1, 4/2, 4/3
+5. n. : 10B, (d. : 12/6 >> 12/7) 12/6;
+n.t. : 12/3
 
 Date
 d'adoption
@@ -255,7 +274,9 @@ vigueur
 05.09.2018
 
 06.07.2022
+07.12.2022
 
 13.07.2022
+14.12.2022
 
 Source SILGENEVE PUBLIC, 4
