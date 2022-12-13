@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/787"
 title: "Ordonnance du DEFR et du DETEC du 14 novembre 2019 relative à l'ordonnance sur la santé des végétaux (OSaVé-DEFR-DETEC)"
 short: "OSaVé-DEFR-DETEC"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/787/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2019-787-20221201-fr-xml-3.xml"
+version: "2022-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/787/20221214/fr/xml/fedlex-data-admin-ch-eli-cc-2019-787-20221214-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DEFR et du DETEC <br>relative à l’ordonnance sur la santé des 
 
 (OSaVé-DEFR-DETEC)
 
-du 14 novembre 2019 (État le 1<sup>er</sup> décembre 2022)
+du 14 novembre 2019 (État le 14 décembre 2022)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR) et le Département fédéral de l’environnement, des transports, de l’énergie et <br>de la communication (DETEC),
 
