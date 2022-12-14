@@ -4,8 +4,8 @@ sr: "0.192.122.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/151"
 title: "Accordo del 29 novembre 1996 tra il Consiglio federale svizzero e la Federazione internazionale delle Società della Croce Rossa e della Mezzaluna Rossa per determinare lo statuto giuridico della Federazione internazionale in Svizzera"
 lang: "it"
-version: "2017-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/151/20171018/it/xml/fedlex-data-admin-ch-eli-cc-2001-151-20171018-it-xml-1.xml"
+version: "2022-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/151/20221215/it/xml/fedlex-data-admin-ch-eli-cc-2001-151-20221215-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,11 +19,9 @@ Accordo
 
 tra il Consiglio federale svizzero<br>e la Federazione internazionale delle Società della Croce Rossa<br>e della Mezzaluna Rossa per determinare lo statuto giuridico<br>della Federazione internazionale in Svizzera
 
-Concluso il 29 novembre 1996
+Concluso il 29 novembre 1996<br>Entrata in vigore il 29 novembre 1996
 
-Entrata in vigore il 29 novembre 1996
-
-(Stato 18 ottobre 2017)
+(Stato 15 dicembre 2022)
 
 Il Consiglio federale svizzero,
 
@@ -132,13 +130,13 @@ La Federazione internazionale non è soggetta, nella qualità di datore di lavor
 
 <sup>1.</sup> Fatto salvo l’articolo 21 del presente Accordo, il Presidente della Federazione internazionale, il Segretario generale, o, in caso di impedimento di questi, il suo sostituto, nonché gli alti funzionari del Segretariato godono dei privilegi, delle immunità e delle agevolazioni riconosciuti agli agenti diplomatici conformemente al diritto internazionale pubblico e agli usi internazionali.[^4]
 
-<sup>2.</sup> Le persone summenzionate non aventi la nazionalità svizzera sono esentate da ogni imposta federale, cantonale e comunale sulle retribuzioni, gratifiche e indennità versate loro dalla Federazione internazionale. Sono esenti in Svizzera al momento del loro versamento le prestazioni in capitale dovute in qualsiasi circostanza da una cassa pensione o da un istituto di previdenza ai sensi dell’articolo 12 del presente Accordo, nonché tutte le prestazioni in capitale eventualmente corrisposte alle suddette persone a titolo di indennità in seguito a malattia, infortunio, ecc.; per contro, non godono dell’esenzione i redditi dei capitali versati, nonché le rendite e le pensioni pagate alle persone che hanno smesso di esercitare le loro funzioni presso la Federazione internazionale.
+<sup>2.</sup> Le persone summenzionate non aventi la nazionalità svizzera sono esentate da ogni imposta federale, cantonale e comunale sulle retribuzioni, gratifiche e indennità versate loro dalla Federazione internazionale; tale esenzione si applica alle persone di nazionalità svizzera a condizione che la Federazione internazionale preveda un’imposizione interna.[^5] Sono esenti in Svizzera al momento del loro versamento le prestazioni in capitale dovute in qualsiasi circostanza da una cassa pensione o da un istituto di previdenza ai sensi dell’articolo 12 del presente Accordo, nonché tutte le prestazioni in capitale eventualmente corrisposte alle suddette persone a titolo di indennità in seguito a malattia, infortunio, ecc.; per contro, non godono dell’esenzione i redditi dei capitali versati, nonché le rendite e le pensioni pagate alle persone che hanno smesso di esercitare le loro funzioni presso la Federazione internazionale.
 
 La Svizzera si riserva, tuttavia, la possibilità di tener conto dei salari, delle retribuzioni e degli altri elementi del reddito oggetto dell’esenzione per determinare l’aliquota dell’imposta applicabile agli altri elementi, normalmente imponibili, del reddito di dette persone.
 
 <sup>3.</sup> Le persone summenzionate non aventi la nazionalità svizzera sono esentate dall’imposta sul valore aggiunto (IVA) conformemente alla legislazione svizzera per gli acquisti destinati all’uso strettamente personale e per tutte le prestazioni di servizi effettuate ad uso strettamente personale.
 
-<sup>4.</sup> I privilegi doganali sono concessi conformemente all’ordinanza del 13 novembre 1985[^5] concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri.
+<sup>4.</sup> I privilegi doganali sono concessi conformemente all’ordinanza del 13 novembre 1985[^6] concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri.
 
 ###### Art. 15 Privilegi e immunità concessi ai rappresentanti delle Società nazionali della Croce Rossa e della Mezzaluna Rossa membri della Federazione internazionale
 
@@ -153,7 +151,9 @@ I rappresentanti delle Società nazionali della Croce Rossa e della Mezzaluna Ro
 I collaboratori della Federazione internazionale beneficiano, indipendentemente dalla loro nazionalità, dei privilegi e delle immunità seguenti:
 
 - a) immunità di giurisdizione, per gli atti da essi compiuti nell’esercizio delle loro funzioni, comprese le espressioni verbali e scritte, anche dopo il termine delle loro funzioni, salvo quanto previsto all’articolo 21 del presente Accordo;
-- b) inviolabilità di tutte le carte, supporti di dati e documenti ufficiali.
+- b) inviolabilità di tutte le carte, supporti di dati e documenti ufficiali;
+- c)[^7] esenzione da ogni imposta federale, cantonale e comunale sulle retribuzioni, gratifiche e indennità versate loro dalla Federazione internazionale; tale esenzione si applica ai funzionari di nazionalità svizzera a condizione che la Federazione internazionale preveda un’imposizione interna. Sono parimenti esenti in Svizzera al momento del loro versamento le prestazioni in capitale dovute in qualsiasi circostanza da una cassa pensione o da un istituto di previdenza ai sensi dell’articolo 12 del presente Accordo, nonché tutte le prestazioni in capitale eventualmente corrisposte a collaboratori della Federazione internazionale a titolo di indennità in seguito a malattia, infortunio, ecc.; per contro, non godono dell’esenzione i redditi dei capitali versati, nonché le rendite e le pensioni pagate a ex collaboratori della Federazione internazionale.
+- La Svizzera si riserva, tuttavia, la possibilità di tener conto dei salari, delle retribuzioni e degli altri elementi del reddito oggetto dell’esenzione per determinare l’aliquota dell’imposta applicabile agli altri elementi, normalmente imponibili, del reddito dei collaboratori.
 
 ###### Art. 17 Privilegi e immunità concessi ai collaboratori non svizzeri della Federazione internazionale
 
@@ -163,14 +163,13 @@ Oltre ai privilegi e alle immunità di cui all’articolo 16, i collaboratori de
 - b) non sono soggetti, e con essi il loro congiunto o i familiari a loro carico, alle disposizioni restrittive di immigrazione e alle formalità di registrazione degli stranieri;
 - c) godono, per quanto riguarda le agevolazioni di cambio, degli stessi privilegi riconosciuti ai funzionari delle organizzazioni internazionali;
 - d) godono, e con essi i familiari a loro carico, delle stesse agevolazioni di rimpatrio dei funzionari delle organizzazioni internazionali;
-- e) sono esentati da ogni imposta federale, cantonale e comunale sulle retribuzioni, gratifiche e indennità versate loro dalla Federazione internazionale. Sono parimenti esenti in Svizzera al momento del loro versamento le prestazioni in capitale dovute in qualsiasi circostanza da una cassa pensione o da un istituto di previdenza ai sensi dell’articolo 12 del presente Accordo, nonché tutte le prestazioni in capitale eventualmente corrisposte a collaboratori della Federazione internazionale a titolo di indennità in seguito a malattia, infortunio, ecc.; per contro, non beneficiano dell’esenzione i redditi dei capitali versati, nonché le rendite e le pensioni pagate agli ex collaboratori della Federazione internazionale.
-- La Svizzera si riserva, tuttavia, la possibilità di tener conto dei salari, delle retribuzioni e degli altri elementi del reddito oggetto dell’esenzione per determinare l’aliquota dell’imposta applicabile agli altri elementi, normalmente imponibili, del reddito dei collaboratori.
+- e)[^8] ...
 
 ###### Art. 18 Previdenza sociale
 
 <sup>1.</sup> I collaboratori della Federazione internazionale non aventi la nazionalità svizzera non sono soggetti alla legislazione svizzera concernente l’assicurazione per la vecchiaia e per i superstiti, l’assicurazione per l’invalidità, l’assicurazione contro la disoccupazione, il sistema di indennità per perdita di guadagno e la previdenza professionale obbligatoria per la vecchiaia, i superstiti e l’invalidità.
 
-La situazione dei collaboratori di nazionalità svizzera è regolata mediante scambio di lettere[^6].
+La situazione dei collaboratori di nazionalità svizzera è regolata mediante scambio di lettere[^9].
 
 <sup>2.</sup> I collaboratori della Federazione internazionale, siano essi di nazionalità svizzera o estera, non sono tenuti ad assicurarsi presso l’assicurazione malattia svizzera. Possono, tuttavia, chiedere di essere sottoposti al regime dell’assicurazione malattia svizzera.
 
@@ -208,7 +207,7 @@ Le persone contemplate agli articoli 14, 15, 16 e 20 del presente Accordo non go
 
 Le autorità svizzere adottano tutte le misure atte ad agevolare l’entrata ed il soggiorno in territorio elvetico, nonché l’uscita del medesimo, di tutte le persone, indipendentemente dalla loro nazionalità, chiamate in veste ufficiale presso la Federazione internazionale, ossia:
 
-- a)[^7] il Presidente della Federazione internazionale, il Segretario generale o, in caso di impedimento di questi, il suo sostituto, e gli alti funzionari del Segretariato nonché i rispettivi familiari a carico che convivono con essi;
+- a)[^10] il Presidente della Federazione internazionale, il Segretario generale o, in caso di impedimento di questi, il suo sostituto, e gli alti funzionari del Segretariato nonché i rispettivi familiari a carico che convivono con essi;
 - b) i rappresentanti delle Società nazionali della Croce Rossa e della Mezzaluna Rossa membri della Federazione internazionale e i loro rispettivi congiunti;
 - c) i collaboratori, nonché i loro familiari a carico che convivono con essi;
 - d) gli esperti;
@@ -273,7 +272,7 @@ Il Dipartimento federale degli affari esteri è l’autorità svizzera cui compe
 
 Il presente Accordo può essere denunciato da ciascuna delle Parti con un preavviso scritto di due anni.
 
-###### Art. 33 Abrogazione dell’Accordo del 10 luglio 1952[^8]
+###### Art. 33 Abrogazione dell’Accordo del 10 luglio 1952[^11]
 
 L’Accordo tra il Consiglio federale svizzero e la Lega delle Società della Croce Rossa per determinare lo statuto fiscale in Svizzera di questa istituzione è abrogato il giorno dell’entrata in vigore del presente Accordo.
 
@@ -288,9 +287,12 @@ Fatto a Berna, il 29 novembre 1996, in duplice esemplare, in lingua francese.
 
 [^1]: RS 631.145.0
 [^2]: RS 0.784.02
-[^3]: Non pubblicata nella RU
+[^3]: I testi, francese ed inglese, possono essere consultati sul sito Internet dell’UIT: www.itu.int > Portail Histoire de l’UIT > Explore the digital collections > Constitution and Convention, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 [^4]: Nuovo testo giusta lo scambio di note del 5/18 ott. 2017, in vigore dal 18 ott. 2017 (RU 2017 6003).
-[^5]: RS 631.145.0
-[^6]: RS 0.192.122.513
-[^7]: Nuovo testo giusta lo scambio di note del 5/18 ott. 2017, in vigore dal 18 ott. 2017 (RU 2017 6003).
-[^8]: [RU 1989 1503]
+[^5]: Nuovo testo giusta lo scambio di note del 12/15 dic. 2022, in vigore dal 15 dic. 2022 (RU 2022 855).
+[^6]: RS 631.145.0
+[^7]: Introdotta dallo scambio di note del 12/15 dic. 2022, in vigore dal 15 dic. 2022 (RU 2022 855).
+[^8]: Abrogata dallo scambio di note del 12/15 dic. 2022, con effetto dal 15 dic. 2022 (RU 2022 855).
+[^9]: RS 0.192.122.513
+[^10]: Nuovo testo giusta lo scambio di note del 5/18 ott. 2017, in vigore dal 18 ott. 2017 (RU 2017 6003).
+[^11]: [RU 1989 1503]
