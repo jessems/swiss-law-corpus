@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/188"
 title: "Ordinanza dell'Autorità federale di sorveglianza dei revisori del 17 marzo 2008 concernente la sorveglianza delle imprese di revisione (Ordinanza sulla sorveglianza ASR, OS-ASR)"
 short: "OS-ASR"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20171001/it/xml/fedlex-data-admin-ch-eli-cc-2008-188-20171001-it-xml-1.xml"
+version: "2022-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20221215/it/xml/fedlex-data-admin-ch-eli-cc-2008-188-20221215-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Autorità federale di sorveglianza dei revisori<br>concernen
 
 (Ordinanza sulla sorveglianza ASR, OS-ASR)
 
-del 17 marzo 2008 (Stato 1° ottobre 2017) (Stato 1° ottobre 2017)
+del 17 marzo 2008 (Stato 15 dicembre 2022)
 
 L’Autorità federale di sorveglianza dei revisori (ASR),
 
@@ -44,9 +44,13 @@ Essa disciplina:
 
 # Sezione 2: Standard di revisione applicabili
 
-###### Art. 2 Standard svizzeri di revisione
+###### Art. 2[^5] Standard svizzeri di revisione contabile
 
-I conti annuali e i conti di gruppo allestiti in conformità alle disposizioni del codice delle obbligazioni (CO)[^5] o alle norme contabili svizzere della Fondazione per le raccomandazioni relative alla presentazione dei conti (Swiss GAAP RPC) devono essere sottoposti a verifica secondo gli standard di revisione emanati dalla Camera fiduciaria svizzera (standard svizzeri di revisione), riconosciuti dall’autorità di sorveglianza.
+I conti annuali e i conti di gruppo allestiti in conformità al Codice delle obbligazioni (CO)[^6] oppure in conformità a una delle seguenti raccomandazioni e disposizioni contabili sono verificati secondo gli standard svizzeri di revisione contabile dell’associazione di esperti contabili, fiscali e fiduciari «Expertsuisse» (SR-CH), riconosciuti dall’autorità di sorveglianza:
+
+- a. le raccomandazioni sulla presentazione dei conti della Fondazione per le raccomandazioni relative alla presentazione dei conti (Swiss GAAP RPC);
+- b. le disposizioni sulla presentazione dei conti dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) per banche e società di intermediazione mobiliare (art. 25–42 dell’ordinanza del 30 aprile 2014[^7] sulle banche); o
+- c. le disposizioni sulla presentazione dei conti della FINMA per gli investimenti collettivi di capitale (art. 91 della legge del 23 giugno 2006[^8] sugli investimenti collettivi di capitale).
 
 ###### Art. 3 Standard di revisione esteri
 
@@ -54,27 +58,27 @@ I conti annuali e i conti di gruppo allestiti in conformità alle disposizioni d
 
 <sup>2</sup> L'autorità di sorveglianza può riconoscere altri standard di revisione equivalenti.
 
-<sup>3</sup> Per la verifica di conti annuali e conti di gruppo di società con sede in Svizzera allestiti in conformità ai principi contabili esteri è necessario applicare anche gli standard svizzeri di revisione.
+<sup>3</sup> I conti annuali e i conti di gruppo di società con sede in Svizzera allestiti in conformità a principi contabili esteri sono verificati anche secondo gli SR-CH.[^9]
 
 ###### Art. 4 Revisioni speciali
 
-<sup>1</sup> Tutti i servizi di revisione previsti dalla legge forniti da società con sede in Svizzera che non hanno per oggetto la verifica di un conto annuale o di un conto di gruppo (revisioni speciali) devono essere sottoposti a verifica secondo gli standard svizzeri di revisione.
+<sup>1</sup> I servizi di revisione secondo l’articolo 2 lettera a numero 1 della legge federale del 16 dicembre 2005[^10] sull’abilitazione e la sorveglianza dei revisori (LSR) di società con sede in Svizzera che non hanno per oggetto la verifica di un conto annuale o di un conto di gruppo (revisioni speciali) sono verificati secondo gli SR-CH e gli standard svizzeri di revisione di Expertsuisse (SR).[^11]
 
 <sup>2</sup> Tutti i servizi di revisione previsti dalla legge forniti da società con sede all’estero che non hanno per oggetto la verifica di un conto annuale o di un conto di gruppo (revisioni speciali) devono essere sottoposti a verifica per analogia secondo gli standard di revisione esteri di cui all’articolo 3 capoversi 1 e 2.
 
-###### Art. 5[^6] Misure di assicurazione della qualità interna all’impresa
+###### Art. 5[^12] Misure di assicurazione della qualità interna all’impresa
 
-<sup>1</sup> Le imprese di revisione che applicano gli standard svizzeri di revisione per la verifica di conti annuali e conti di gruppo devono assicurare la qualità dei loro servizi di revisione secondo quanto prescritto dallo Standard svizzero di controllo della qualità 1 (SQ 1).
+<sup>1</sup> Le imprese di revisione che effettuano servizi di revisione secondo l’articolo 2 lettera a numero 1 LSR[^13] e applicano gli SR-CH e gli SR assicurano la qualità dei loro servizi di revisione secondo le disposizioni dello Standard svizzero di controllo della qualità 1 (ISQC-CH 1).
 
-<sup>2</sup> Le imprese di revisione che applicano gli standard di revisione dell’IAASB per la verifica di conti annuali e conti di gruppo devono assicurare la qualità dei loro servizi di revisione sia secondo la SQ 1 sia secondo gli International Standards on Quality Control 1 (ISQC 1).
+<sup>2</sup> Le imprese di revisione che applicano gli standard di revisione dell’IAASB per la verifica di conti annuali e conti di gruppo assicurano la qualità dei loro servizi di revisione sia secondo lo ISQC-CH 1 sia secondo gli standard internazionali di gestione della qualità «International Standards on Quality Management 1 e 2» (ISQM 1 e 2).
 
-###### Art. 6 Pubblicazione degli standard di revisione riconosciuti
+###### Art. 6[^14] Pubblicazione degli standard riconosciuti per la revisione e l’assicurazione della qualità
 
-L’autorità di sorveglianza pubblica un elenco degli standard di revisione riconosciuti.
+L’autorità di sorveglianza pubblica un elenco degli standard riconosciuti per la revisione e l’assicurazione della qualità.
 
-###### Art. 6a[^7] Standard di revisione per la verifica secondo le leggi sui mercati finanziari
+###### Art. 6a[^15] Standard di revisione per la verifica secondo le leggi sui mercati finanziari
 
-Nel fornire servizi di revisione ai sensi dell’articolo 2 lettera a numero 2 della legge del 16 dicembre 2005[^8] sui revisori (LSR), le società di audit si attengono ai principi di verifica stabiliti dall’Autorità federale di vigilanza sui mercati finanziari (FINMA).
+Quando forniscono servizi di revisione secondo l’articolo 2 lettera a numero 2 LSR[^16], le società di audit si attengono ai principi di verifica emanati o riconosciuti dalla FINMA.
 
 # Sezione 3: Procedura per il controllo delle imprese di revisione sotto sorveglianza statale (ispezioni)
 
@@ -97,17 +101,17 @@ In linea di principio, il controllo circa il rispetto delle prescrizioni e degli
 
 Il controllo è di regola annunciato all’impresa di revisione. È possibile rinunciare all’annuncio se ciò è funzionale allo scopo del controllo stesso.
 
-###### Art. 10[^9] Esigenze relative alla documentazione concernente la verifica e le misure di assicurazione della qualità
+###### Art. 10[^17] Esigenze relative alla documentazione concernente la verifica e le misure di assicurazione della qualità
 
-<sup>1</sup> La documentazione di verifica deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto della revisione effettuata (art. 730*c* CO[^10]).
+<sup>1</sup> La documentazione di verifica deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto della revisione effettuata (art. 730*c* CO[^18]).
 
 <sup>2</sup> Per documentazione di verifica s’intendono tutte le annotazioni che documentano il tipo, il momento e l’ampiezza delle procedure di verifica eseguite, nonché i relativi risultati e le conclusioni su tali procedure.
 
-<sup>3</sup> La documentazione relativa alle misure di assicurazione della qualità ai sensi dell’articolo 12 LSR[^11] deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto delle misure prese e dell’attuazione delle stesse.
+<sup>3</sup> La documentazione relativa alle misure di assicurazione della qualità ai sensi dell’articolo 12 LSR[^19] deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto delle misure prese e dell’attuazione delle stesse.
 
 <sup>4</sup> Per il resto si applicano le prescrizioni in materia di documentazione sancite dagli standard di revisione applicabili.
 
-###### Art. 11[^12] Controllo sui controlli effettuati dall’impresa
+###### Art. 11[^20] Controllo sui controlli effettuati dall’impresa
 
 Sulla base della documentazione relativa ai controlli effettuati dall’impresa, l’autorità di sorveglianza controlla in particolare:
 
@@ -119,7 +123,7 @@ Sulla base della documentazione relativa ai controlli effettuati dall’impresa,
 
 ###### Art. 12 Controllo della qualità dei servizi di revisione forniti
 
-<sup>1</sup> L’autorità di sorveglianza controlla la qualità dei servizi di revisione forniti in particolare attraverso la documentazione di verifica dell’impresa di revisione.[^13]
+<sup>1</sup> L’autorità di sorveglianza controlla la qualità dei servizi di revisione forniti in particolare attraverso la documentazione di verifica dell’impresa di revisione.[^21]
 
 <sup>2</sup> Se i controlli interni effettuati dall’impresa di revisione risultano adeguati e verificabili da parte dell’autorità di sorveglianza (art. 11), quest’ultima ne tiene conto all’atto del controllo.
 
@@ -142,7 +146,7 @@ Sulla base della documentazione relativa ai controlli effettuati dall’impresa,
 L’autorità di sorveglianza può in qualsiasi momento porre in atto un procedimento ed emanare decisioni, in particolare riguardo agli aspetti seguenti:
 
 - a. la constatazione di infrazioni a prescrizioni e standard applicabili;
-- b. il ripristino della situazione regolare (art. 16 cpv. 4 LSR[^14]);
+- b. il ripristino della situazione regolare (art. 16 cpv. 4 LSR[^22]);
 - c. l'irrogazione di sanzioni.
 
 ###### Art. 16 Rispetto di misure concordate e istruzioni impartite per regolarizzare la situazione
@@ -161,13 +165,21 @@ La presente ordinanza entra in vigore il 1° aprile 2008.
 [^2]: RS 221.302.3
 [^3]: Nuovo testo giusta l’art. 4 dell’O dell’ASR del 23 ago. 2017 sulla comunicazione ASR, in vigore dal 1° ott. 2017 (RU 2017 4867).
 [^4]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^5]: RS 220
-[^6]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^7]: Introdotta dal n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^8]: RS 221.302
-[^9]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^10]: RS 220
-[^11]: RS 221.302
-[^12]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^13]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^14]: RS 221.302
+[^5]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^6]: RS 220
+[^7]: RS 952.02
+[^8]: RS 951.31
+[^9]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^10]: RS 221.302
+[^11]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^12]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^13]: RS 221.302
+[^14]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^15]: Introdotto dal n. I dell’O dell’ASR del 10 nov. 2014 (RU 2014 4093). Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^16]: RS 221.302
+[^17]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
+[^18]: RS 220
+[^19]: RS 221.302
+[^20]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
+[^21]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
+[^22]: RS 221.302
