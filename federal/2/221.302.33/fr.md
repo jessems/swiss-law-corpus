@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/188"
 title: "Ordonnance de l'Autorité fédérale de surveillance en matière de révision du 17 mars 2008 sur la surveillance des entreprises de révision (Ordonnance ASR sur la surveillance, OSur-ASR)"
 short: "OSur-ASR"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20171001/fr/xml/fedlex-data-admin-ch-eli-cc-2008-188-20171001-fr-xml-1.xml"
+version: "2022-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20221215/fr/xml/fedlex-data-admin-ch-eli-cc-2008-188-20221215-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de l’Autorité fédérale de surveillance en matière de révisi
 
 (Ordonnance ASR sur la surveillance, OSur-ASR)
 
-du 17 mars 2008 (Etat le 1<sup>er</sup> octobre 2017)
+du 17 mars 2008 (État le 15 décembre 2022)
 
 L’Autorité fédérale de surveillance en matière de révision (ASR),
 
@@ -40,13 +40,17 @@ La présente ordonnance s’applique:
 Elle règle:
 
 - a. les normes de révision auxquelles les entreprises de révision doivent se conformer lorsqu’elles fournissent des prestations en matière de révision;
-- b. la procédure de contrôle appliquée par l’autorité de surveillance aux entreprises de révision soumises à la surveillance de l’Etat (inspections).
+- b. la procédure de contrôle appliquée par l’autorité de surveillance aux entreprises de révision soumises à la surveillance de l’État (inspections).
 
 # Section 2 Normes de révision applicables
 
-###### Art. 2 Normes de révision suisses
+###### Art. 2[^5] Normes de révision suisses
 
-Les comptes annuels et les comptes consolidés établis d’après le code des obligations (CO)[^5] ou d’après les normes comptables suisses éditées par la Fondation pour les Recommandations relatives à la présentation des comptes (Swiss GAAP RPC) doivent être révisés d’après les normes de révision de la Chambre fiduciaire suisse qui ont été reconnues par l’autorité de surveillance (normes d’audit suisses, NAS).
+Les comptes annuels et les comptes consolidés établis d’après le code des obligations (CO)[^6] ou d’après l’une des recommandations ou normes comptables suivantes doivent être révisés selon les Normes suisses d’audit des états financiers (NA-CH) de l’Association des experts en audit, fiscalité et fiduciaire «Expertsuisse», qui ont été reconnues par l’autorité de surveillance:
+
+- a. Recommandations relatives à la présentation des comptes de la Fondation pour les recommandations relatives à la présentation des comptes (Swiss GAAP RPC);
+- b. Normes comptables de l’Autorité fédérale de surveillance des marchés financiers (FINMA) pour les banques, les maisons de titres (art. 25 à 42 de l’ordonnance du 30 avril 2014 sur les banques[^7]);
+- c. Normes comptables de la FINMA pour les placements collectifs de capitaux (art. 91 de la loi du 23 juin 2006 sur les placements collectifs[^8]).
 
 ###### Art. 3 Normes de révision étrangères
 
@@ -54,39 +58,39 @@ Les comptes annuels et les comptes consolidés établis d’après le code des o
 
 <sup>2</sup> L’autorité de surveillance peut reconnaître d’autres normes de révision comme équivalentes.
 
-<sup>3</sup> Les comptes annuels et les comptes consolidés qu’une société sise en Suisse a établis d’après des normes comptables étrangères et qui ont été révisés d’après des normes de révision étrangères doivent en plus être révisés d’après les normes de révision suisses.
+<sup>3</sup> Les comptes annuels et les comptes consolidés qu’une société sise en Suisse a établis d’après des normes comptables étrangères et qui ont été révisés d’après des normes de révision étrangères doivent en outre être révisés selon les NA-CH.[^9]
 
 ###### Art. 4 Révisions spéciales
 
-<sup>1</sup> Toutes les prestations de révision fournies par des sociétés sises en Suisse en vertu de dispositions légales et dont l’objet n’est pas la révision de comptes annuels ni de comptes consolidés (révisions spéciales) doivent être vérifiées selon les normes de révision suisses.
+<sup>1</sup> Les prestations en matière de révision au sens de l’art. 2, let. a, ch. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^10] qui sont fournies par des sociétés sises en Suisse et qui n’ont pas pour objet la révision de comptes annuels ou de comptes consolidés (révisions spéciales) doivent être vérifiées selon les NA-CH et les Normes d’audit suisses d’Expertsuisse (NAS).[^11]
 
 <sup>2</sup> Toutes les prestations de révision fournies par des sociétés sises à l’étranger en vertu de dispositions légales et dont l’objet n’est pas la révision de comptes annuels ni de comptes consolidés (révisions spéciales) doivent être vérifiées par analogie selon les normes de révision étrangères visées à l’art. 3, al. 1 et 2.
 
-###### Art. 5[^6] Mesure d’assurance-qualité interne à l’entreprise
+###### Art. 5[^12] Mesure d’assurance-qualité interne à l’entreprise
 
-<sup>1</sup> Les entreprises de révision qui révisent des comptes annuels ou des comptes consolidés d’après les normes de révision suisses doivent garantir la qualité de leurs prestations conformément aux dispositions de la Norme Suisse de Contrôle Qualité 1 (NCQ 1).
+<sup>1</sup> Les entreprises de révision qui appliquent les NA-CH et les NAS lorsqu’elles fournissent des prestations de révision au sens de l’art. 2, let. a, ch. 1, LSR[^13] doivent garantir la qualité de leurs prestations conformément à la Norme suisse de contrôle qualité 1 (ISQC-CH 1).
 
-<sup>2</sup> Les entreprises de révision qui révisent des comptes annuels ou des comptes consolidés d’après les normes de révision de l’IAASB doivent garantir la qualité de leurs prestations aussi bien conformément à la NCQ 1 que conformément aux International Standards on Quality Control 1 (ISQC 1).
+<sup>2</sup> Les entreprises de révision qui révisent des comptes annuels ou des comptes consolidés d’après les normes de révision de l’IAASB doivent garantir la qualité de leurs prestations conformément et à la norme ISQC-CH 1 et aux normes internationales de contrôle qualité «International Standards on Quality Management 1 et 2» (ISQM 1 et 2).
 
-###### Art. 6 Publication des normes de révision reconnues
+###### Art. 6[^14] Publication des normes de révision et de contrôle qualité reconnues
 
-L’autorité de surveillance publie une liste des normes de révision reconnues.
+L’autorité de surveillance publie une liste des normes de révision et de contrôle qualité reconnues.
 
-###### Art. 6a[^7] Normes de révision pour l’audit selon les lois sur les marchés financiers
+###### Art. 6a[^15] Normes de révision pour l’audit selon les lois sur les marchés financiers
 
-Lorsqu’elles fournissent des prestations en matière de révision au sens de l’art. 2, let. a, ch. 2, de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^8], les sociétés d’audit se conforment aux principes d’audit établis par l’autorité fédérale de surveillance des marchés financiers (FINMA).
+Lorsqu’elles fournissent des prestations en matière de révision au sens de l’art. 2, let. a, ch. 2, LSR[^16], les sociétés d’audit se conforment aux principes d’audit édictés ou reconnus par la FINMA.
 
-# Section 3 Procédure de contrôle des entreprises de révision soumises à la surveillance de l’Etat (inspections)
+# Section 3 Procédure de contrôle des entreprises de révision soumises à la surveillance de l’État (inspections)
 
 ###### Art. 7 Objet du contrôle
 
 - [tab] <sup>1</sup> L’autorité de surveillance vérifie en particulier si:
 - a. les documents joints à la demande d’agrément et le rapport annuel remis à l’autorité de surveillance sont complets et corrects;
-- b. l’entreprise de révision soumise à la surveillance de l’Etat respecte les dispositions et les normes applicables en matière d’indépendance, d’assurance-qualité interne et d’assurance-qualité quant aux prestations de révision fournies;
+- b. l’entreprise de révision soumise à la surveillance de l’État respecte les dispositions et les normes applicables en matière d’indépendance, d’assurance-qualité interne et d’assurance-qualité quant aux prestations de révision fournies;
 
 <sup>2</sup> Dans la mesure où des mesures ont été convenues ou des directives pour régulariser la situation ont été données lors du contrôle précédent, l’autorité de surveillance vérifie leur respect et leur mise en œuvre.
 
-###### Art. 8 Etendue du contrôle
+###### Art. 8 Étendue du contrôle
 
 L’autorité de surveillance vérifie en principe le respect des dispositions et des normes applicables en fonction des risques.
 
@@ -94,17 +98,17 @@ L’autorité de surveillance vérifie en principe le respect des dispositions e
 
 - [tab] Le contrôle est généralement annoncé à l’entreprise de révision. Il peut être inopiné si son but l’exige.
 
-###### Art. 10[^9] Exigences relatives à la documentation d’audit et des mesures d’assurance-qualité
+###### Art. 10[^17] Exigences relatives à la documentation d’audit et des mesures d’assurance-qualité
 
-<sup>1</sup> La documentation d’audit doit être suffisamment complète et détaillée pour que l’autorité de surveillance puisse parvenir à une vue globale des contrôles effectués (art. 730*c* CO[^10]).
+<sup>1</sup> La documentation d’audit doit être suffisamment complète et détaillée pour que l’autorité de surveillance puisse parvenir à une vue globale des contrôles effectués (art. 730*c* CO[^18]).
 
 <sup>2</sup> Par documentation d’audit, on entend tous les enregistrements documentant la nature, l’étendue et le calendrier des opérations de révision effectuées ainsi que les résultats de ces opérations et les conclusions qui en sont tirées.
 
-<sup>3</sup> La documentation des mesures d’assurance-qualité au sens de l’art. 12 LSR[^11] doit être suffisamment complète et détaillée pour que l’autorité de surveillance puisse parvenir à une vue globale des contrôles effectués et de leur mise en pratique.
+<sup>3</sup> La documentation des mesures d’assurance-qualité au sens de l’art. 12 LSR[^19] doit être suffisamment complète et détaillée pour que l’autorité de surveillance puisse parvenir à une vue globale des contrôles effectués et de leur mise en pratique.
 
 <sup>4</sup> Au surplus, la documentation doit être conforme aux dispositions des normes de révision en vigueur.
 
-###### Art. 11[^12] Vérification des contrôles subséquents
+###### Art. 11[^20] Vérification des contrôles subséquents
 
 Se fondant sur la documentation relative aux contrôles subséquents effectués par l’entreprise de révision, l’autorité de surveillance vérifie notamment:
 
@@ -116,7 +120,7 @@ Se fondant sur la documentation relative aux contrôles subséquents effectués 
 
 ###### Art. 12 Vérification de la qualité des prestations de révision
 
-<sup>1</sup> L’autorité de surveillance vérifie la qualité des prestations de révision en se fon- dant en particulier sur la documentation d’audit de l’entreprise de révision.[^13]
+<sup>1</sup> L’autorité de surveillance vérifie la qualité des prestations de révision en se fon- dant en particulier sur la documentation d’audit de l’entreprise de révision.[^21]
 
 <sup>2</sup> Si les contrôles internes de l’entreprise de révision sont appropriés et vérifiables par l’autorité de surveillance (art. 11), celle-ci en tient compte lors de sa vérification.
 
@@ -135,7 +139,7 @@ Se fondant sur la documentation relative aux contrôles subséquents effectués 
 
 - [tab] L’autorité de surveillance peut en tout temps ouvrir une procédure et statuer par voie de décision en particulier sur:
 - a. la constatation d’infractions aux dispositions légales et aux normes;
-- b. la régularisation de la situation (art. 16, al. 4, LSR[^14]);
+- b. la régularisation de la situation (art. 16, al. 4, LSR[^22]);
 - c. l’application de sanctions.
 
 ###### Art. 16 Respect des mesures convenues et des directives données pour régulariser la situation
@@ -153,13 +157,21 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2008.
 [^2]: RS 221.302.3
 [^3]: Nouvelle teneur selon l’art. 4 de l’O ASR du 23 août 2017 sur la notification, en vigueur depuis le 1er oct. 2017 (RO 2017 4867).
 [^4]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
-[^5]: RS 220
-[^6]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
-[^7]: Introduit par le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
-[^8]: RS 221.302
-[^9]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
-[^10]: RS 220
-[^11]: RS 221.302
-[^12]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
-[^13]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
-[^14]: RS 221.302
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 18 nov. 2022, en vigueur depuis le 15 déc. 2022 (RO 2022 724).
+[^6]: RS 220
+[^7]: RS 952.02
+[^8]: RS 951.31
+[^9]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 18 nov. 2022, en vigueur depuis le 15 déc. 2022 (RO 2022 724).
+[^10]: RS 221.302
+[^11]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 18 nov. 2022, en vigueur depuis le 15 déc. 2022 (RO 2022 724).
+[^12]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 18 nov. 2022, en vigueur depuis le 15 déc. 2022 (RO 2022 724).
+[^13]: RS 221.302
+[^14]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 18 nov. 2022, en vigueur depuis le 15 déc. 2022 (RO 2022 724).
+[^15]: Introduit par le ch. I de l’O de l’ASR du 10 nov. 2014 (RO 2014 4093). Nouvelle teneur selon le ch. I de l’O de l’ASR du 18 nov. 2022, en vigueur depuis le 15 déc. 2022 (RO 2022 724).
+[^16]: RS 221.302
+[^17]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
+[^18]: RS 220
+[^19]: RS 221.302
+[^20]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
+[^21]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4093).
+[^22]: RS 221.302
