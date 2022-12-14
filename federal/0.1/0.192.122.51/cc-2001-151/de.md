@@ -4,8 +4,8 @@ sr: "0.192.122.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/151"
 title: "Abkommen vom 29. November 1996 zwischen dem Schweizerischen Bundesrat und der Internationalen Föderation der Rotkreuz- und Rothalbmond-Gesellschaften zur Festlegung der rechtlichen Stellung der Internationalen Föderation in der Schweiz"
 lang: "de"
-version: "2017-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/151/20171018/de/xml/fedlex-data-admin-ch-eli-cc-2001-151-20171018-de-xml-1.xml"
+version: "2022-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/151/20221215/de/xml/fedlex-data-admin-ch-eli-cc-2001-151-20221215-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 29. November 1996
 
 In Kraft getreten am 29. November 1996
 
-(Stand am 18. Oktober 2017)
+(Stand am 15. Dezember 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -126,17 +126,17 @@ Die Internationale Föderation unterliegt als Arbeitgeber nicht der schweizerisc
 
 # II. Vorrechte und Immunitäten für Personen in offizieller Eigenschaft bei der Internationalen Föderation
 
-###### Art. 14 Vorrechte und Immunitäten des Präsidenten <br>der Internationalen Föderation, des Generalsekretärs, <br>der Untersekretäre und des Stellvertretenden Generalsekretärs
+###### Art. 14 Vorrechte und Immunitäten des Präsidenten der Internationalen Föderation, des Generalsekretärs, der Untersekretäre und des Stellvertretenden Generalsekretärs
 
 <sup>1.</sup> Unter Vorbehalt von Artikel 21 des vorliegenden Abkommens geniessen der Präsident der Internationalen Föderation, der Generalsekretär, oder wenn er verhindert ist, sein Stellvertreter, und die Mitarbeiter der Hohen Direktion die Vorrechte und Immunitäten, die gemäss Völkerrecht und internationalen Gebräuchen den diplomatischen Vertretern eingeräumt werden.[^4]
 
-<sup>2.</sup> Die oben genannten Personen, die nicht das Schweizer Bürgerrecht besitzen, sind von allen Bundes-, Kantons- und Gemeindesteuern auf die ihnen von der Internationalen Föderation ausbezahlten Gehälter, Zulagen und Entschädigungen befreit. Kapitalleistungen, die aus irgendeinem Grunde von einer Pensionskasse oder Fürsorgeeinrichtung im Sinne von Artikel 12 dieses Abkommens geschuldet werden, sind in der Schweiz im Zeitpunkt ihrer Auszahlung von Steuern befreit; dasselbe gilt für alle Kapitalleistungen, die diesen Personen als Entschädigung für Krankheit, Unfall, usw. ausgerichtet werden; hingegen sind die Erträge von ausgerichteten Kapitalien sowie die Renten und Pensionen von diesen Personen, die ihre Tätigkeit bei der Internationalen Föderation eingestellt haben, von der Steuerpflicht nicht ausgenommen.
+<sup>2.</sup> Die oben genannten Personen, die nicht das Schweizer Bürgerrecht besitzen, sind von allen Bundes-, Kantons- und Gemeindesteuern auf die ihnen von der Internationalen Föderation ausbezahlten Gehältern, Zulagen und Entschädigungen befreit; diese Befreiung wird, sofern die Internationale Föderation eine interne Besteuerung vor-sieht, auch Personen mit schweizerischer Staatsangehörigkeit gewährt.[^5] Kapitalleistungen, die aus irgendeinem Grunde von einer Pensionskasse oder Fürsorgeeinrichtung im Sinne von Artikel 12 dieses Abkommens geschuldet werden, sind in der Schweiz im Zeitpunkt ihrer Auszahlung von Steuern befreit; dasselbe gilt für alle Kapitalleistungen, die diesen Personen als Entschädigung für Krankheit, Unfall, usw. ausgerichtet werden; hingegen sind die Erträge von ausgerichteten Kapitalien sowie die Renten und Pensionen von diesen Personen, die ihre Tätigkeit bei der Internationalen Föderation eingestellt haben, von der Steuerpflicht nicht ausgenommen.
 
 Überdies versteht es sich, dass die Schweiz die Möglichkeit wahrt, bei der Bestimmung des anwendbaren Steuersatzes für die anderen, normal steuerbaren Einkommensbestandteile dieser Personen den von der Steuerpflicht befreiten Salären, Gehältern und andern Bestandteilen des Einkommens Rechnung zu tragen.
 
 <sup>3.</sup> Die vorgenannten Personen, die nicht das Schweizer Bürgerrecht besitzen, sind für Bezüge zu ihrem ausschliesslich persönlichen Gebrauch und für alle Dienst-leistungen zu ihrem ausschliesslich persönlichen Gebrauch gemäss schweizerischer Gesetzgebung von der Mehrwertsteuer (MWST) befreit.
 
-<sup>4.</sup> Zollvorrechte werden gemäss der Verordnung vom 13. November 1985[^5] über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten gewährt.
+<sup>4.</sup> Zollvorrechte werden gemäss der Verordnung vom 13. November 1985[^6] über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten gewährt.
 
 ###### Art. 15 Vorrechte und Immunitäten der Vertreter der Nationalen Rotkreuz- und Rothalbmond-Gesellschaften, die Mitglieder der Internationalen Föderation sind
 
@@ -151,7 +151,9 @@ Die Vertreter der Nationalen Rotkreuz- und Rothalbmond-Gesellschaften, welche Mi
 Die Mitarbeiter der Internationalen Föderation geniessen, ohne Rücksicht auf ihre Staatsangehörigkeit, folgende Vorrechte und Immunitäten:
 
 - a) Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Amtes, bezüglich der von ihnen in Ausübung ihres Amtes vorgenommenen Handlungen, einschliesslich ihrer schriftlichen und mündlichen Äusserungen, unter Vorbehalt von Artikel 21 dieses Abkommens;
-- b) Unverletzlichkeit aller ihrer amtlichen Schriftstücke, Datenträger und Urkunden.
+- b) Unverletzlichkeit aller ihrer amtlichen Schriftstücke, Datenträger und Urkunden;
+- c)[^7] Befreiung von allen Bundes-, Kantons- und Gemeindesteuern auf den ihnen von der Internationalen Föderation ausbezahlten Gehältern, Zulagen und Entschädigungen; diese Befreiung wird, sofern die Internationale Föderation eine interne Besteuerung vorsieht, auch Beamten mit schweizerischer Staatsangehörigkeit gewährt. Kapitalleistungen, die von einer Pensionskasse oder Fürsorgeeinrichtung im Sinne von Artikel 12 dieses Abkommens ungeachtet der Umstände geschuldet werden, sind in der Schweiz im Zeitpunkt ihrer Auszahlung von Steuern befreit; dasselbe gilt für alle Kapitalleistungen, die den Mitarbeitern der Internationalen Föderation als Entschädigung für Krankheit, Unfall und dergleichen ausbezahlt werden; dagegen sind die Erträge von Kapitalleistungen sowie die Renten und Pensionen von ehemaligen Mitarbeitern, die ihre Tätigkeit bei der Internationalen Föderation eingestellt haben, nicht von der Besteuerung befreit.
+- Überdies versteht es sich, dass die Schweiz die Möglichkeit wahrt, bei der Bestimmung des anwendbaren Steuersatzes für die anderen, normal steuerbaren Einkommensbestandteile dieser Personen den von der Steuerpflicht befreiten Salären, Gehältern und anderen Bestandteilen des Einkommens Rechnung zu tragen.
 
 ###### Art. 17 Vorrechte und Immunitäten für nichtschweizerische Mitarbeiter <br>der Internationalen Föderation
 
@@ -161,14 +163,13 @@ Die Mitarbeiter der Internationalen Föderation, die nicht die schweizerische St
 - b) sie sind, wie auch ihre Ehegatten und die von ihnen unterhaltenen Familienmitglieder den die Einwanderung einschränkenden Bestimmungen und den Formalitäten der Ausländerregistrierung nicht unterstellt;
 - c) sie geniessen mit Bezug auf die Erleichterungen des Geldwechsels die gleichen Vorrechte wie sie den Beamten der internationalen Organisationen zuerkannt werden;
 - d) sie geniessen, ebenso wie die von ihnen unterhaltenen Familienmitglieder mit Bezug auf die Rückkehr in die Heimat die gleichen Erleichterungen wie die Beamten der internationalen Organisationen;
-- e) sie sind von allen Bundes-, Kantons- und Gemeindesteuern auf die ihnen von der Internationalen Föderation ausbezahlten Gehälter, Zulagen und Entschädigungen befreit. Kapitalleistungen, die aus irgendeinem Grunde von einer Pensionskasse oder Fürsorgeeinrichtung im Sinne von Artikel 12 dieses Abkommens geschuldet werden, sind in der Schweiz im Zeitpunkt ihrer Auszahlung ebenfalls von Steuern befreit; dasselbe gilt für alle Kapital-leistungen, die den Mitarbeitern der Internationalen Föderation als Entschädigung für Krankheit, Unfall, usw. ausgerichtet werden; hingegen sind die Erträge von ausgerichteten Kapitalien sowie die Renten und Pensionen von ehemaligen Mitarbeitern der Internationalen Föderation von der Steuerpflicht nicht ausgenommen.
-- Überdies versteht es sich, dass die Schweiz die Möglichkeit wahrt, bei der Bestimmung des anwendbaren Steuersatzes für die anderen, normal steuerbaren Einkommensbestandteile dieser Personen den von der Steuerpflicht befreiten Salären, Gehältern und andern Bestandteilen des Einkommens Rechnung zu tragen.
+- e)[^8] …
 
 ###### Art. 18 Sozialfürsorge
 
 <sup>1.</sup> Die Mitarbeiter der Internationalen Föderation, welche die schweizerische Staatsangehörigkeit nicht besitzen, unterliegen nicht der schweizerischen Gesetzgebung über die Alters- und Hinterlassenenversicherung, die Invalidenversicherung, die Arbeitslosenversicherung, die Erwerbsersatzordnung und die obligatorische berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 
-Die Stellung der Mitarbeiter schweizerischer Staatsangehörigkeit wird durch Briefwechsel[^6] geregelt.
+Die Stellung der Mitarbeiter schweizerischer Staatsangehörigkeit wird durch Briefwechsel[^9] geregelt.
 
 <sup>2.</sup> Die Mitarbeiter der Internationalen Föderation, ob ausländischer oder schweizerischer Nationalität, sind nicht gehalten, sich der schweizerischen Krankenversicherung anzuschliessen. Sie können aber die Unterstellung unter die schweizerische Krankenversicherung verlangen.
 
@@ -206,7 +207,7 @@ Die in den Artikeln 14, 15, 16 und 20 dieses Abkommens erwähnten Personen genie
 
 Die schweizerischen Behörden treffen alle zweckdienlichen Massnahmen, um die Einreise in die Schweiz, die Ausreise und den Aufenthalt aller Personen, ohne Rücksicht auf ihre Staatsangehörigkeit, die in amtlicher Eigenschaft an die Internationale Föderation berufen werden, zu erleichtern, das heisst:
 
-- a)[^7] des Präsidenten der Internationalen Föderation, des Generalsekretärs, oder wenn er verhindert ist, seines Stellvertreters, und der Mitarbeiter der Hohen Direktion sowie der in ihrem Haushalt lebenden Familienmitglieder, welche von ihnen unterhalten werden;
+- a)[^10] des Präsidenten der Internationalen Föderation, des Generalsekretärs, oder wenn er verhindert ist, seines Stellvertreters, und der Mitarbeiter der Hohen Direktion sowie der in ihrem Haushalt lebenden Familienmitglieder, welche von ihnen unterhalten werden;
 - b) der Vertreter der nationalen Rotkreuz- und Rothalbmond-Gesellschaften, die Mitglieder der Internationalen Föderation sind, und ihrer Ehegatten;
 - c) der Mitarbeiter, sowie der in ihrem Haushalt lebenden Familienmitglieder, welche von ihnen unterhalten werden;
 - d) der Experten;
@@ -271,7 +272,7 @@ Das Eidgenössische Departement für auswärtige Angelegenheiten ist die mit dem
 
 Das vorliegende Abkommen kann von der einen oder andern Partei schriftlich unter Einhaltung einer Frist von zwei Jahren gekündigt werden.
 
-###### Art. 33 Ausserkraftsetzung des Abkommens vom 10. Juli 1952[^8]
+###### Art. 33 Ausserkraftsetzung des Abkommens vom 10. Juli 1952[^11]
 
 Das Abkommen zwischen dem Schweizerischen Bundesrat und der Liga der Rotkreuzgesellschaften über das steuerliche Statut dieser Organisation in der Schweiz wird am Tage des Inkrafttretens dieses Abkommens ausser Kraft gesetzt.
 
@@ -285,10 +286,13 @@ Geschehen in Bern, am 29. November 1996, in doppelter Ausfertigung in französis
 |---|---|
 
 [^1]: SR 631.145.0
-[^2]: In der AS nicht veröffentlicht
+[^2]: Der Text dieser Änderungen kann in Französisch und Englisch auf der Internetseite der Internationalen Fernmeldeunion: www.itu.int > Portail Histoire de l’UIT > Explore the digital collections > Constitution and Convention eingesehen werden, oder ist erhältlich bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern.
 [^3]: SR 0.784.02
 [^4]: Fassung gemäss Briefwechsel vom 5./18. Okt. 2017, in Kraft seit 18. Okt. 2017 (AS 2017 6003).
-[^5]: SR 631.145.0
-[^6]: SR 0.192.122.513
-[^7]: Fassung gemäss Briefwechsel vom 5./18. Okt. 2017, in Kraft seit 18. Okt. 2017 (AS 2017 6003).
-[^8]: [AS 1989 1503]
+[^5]: Fassung gemäss Briefwechsel vom 12./15. Dez. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 855).
+[^6]: SR 631.145.0
+[^7]: Eingefügt durch Briefwechsel vom 12./15. Dez. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 855).
+[^8]: Aufgehoben durch Briefwechsel vom 12./15. Dez. 2022, mit Wirkung seit 15. Dez. 2022 (AS 2022 855).
+[^9]: SR 0.192.122.513
+[^10]: Fassung gemäss Briefwechsel vom 5./18. Okt. 2017, in Kraft seit 18. Okt. 2017 (AS 2017 6003).
+[^11]: [AS 1989 1503]
