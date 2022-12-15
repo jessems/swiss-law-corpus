@@ -4,8 +4,8 @@ sr: "0.672.944.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/793"
 title: "Abkommen vom 10. Juli 2014 zwischen der Schweizerischen Eidgenossenschaft und Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2015-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/793/20151106/de/xml/fedlex-data-admin-ch-eli-cc-2015-793-20151106-de-xml-2.xml"
+version: "2022-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/793/20221216/de/xml/fedlex-data-admin-ch-eli-cc-2015-793-20221216-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,19 @@ AS **2015** 4841; BBl **2014** 8941
 
 Originaltext
 
-Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und Island<br>zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
+Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und Island <br>zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
 
-Abgeschlossen am 10. Juli 2014<br>Von der Bundesversammlung genehmigt am 19. Juni 2015[^1]<br>In Kraft getreten am 6. November 2015
+Abgeschlossen am 10. Juli 2014 <br>Von der Bundesversammlung genehmigt am 19. Juni 2015[^1] <br>In Kraft getreten am 6. November 2015
 
-(Stand am 6. November 2015)
+(Stand am 16. Dezember 2022)
 
-Der Schweizerische Bundesrat<br>und<br>die Regierung von Island,
+Der Schweizerische Bundesrat <br>und <br>die Regierung von Island,
 
-vom Wunsch geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen abzuschliessen,
+von dem Wunsch geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen abzuschliessen,
 
-haben Folgendes vereinbart:
+in der Absicht, in Bezug auf die unter dieses Abkommen fallenden Steuern eine Doppelbesteuerung zu beseitigen, ohne Möglichkeiten zur Nichtbesteuerung oder reduzierten Besteuerung durch Steuerhinterziehung oder -umgehung (unter anderem durch missbräuchliche Gestaltungen mit dem Ziel des Erhalts von in diesem Abkommen vorgesehenen Erleichterungen zum mittelbaren Nutzen von in Drittstaaten oder gebieten ansässigen Personen) zu schaffen,
+
+haben Folgendes vereinbart:[^2]
 
 ###### Art. 1 Unter das Abkommen fallende Personen
 
@@ -344,6 +346,8 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
 <sup>3.</sup> Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Dividenden einer im anderen Vertragsstaat ansässigen Gesellschaft, so geniesst sie bei der Erhebung der Steuer des erstgenannten Staates auf diesen Dividenden die gleichen Vergünstigungen, wie wenn die die Dividenden zahlende Gesellschaft im erstgenannten Staat ansässig wäre.
 
+<sup>4.</sup> Buchstabe a von Absatz 2 gilt nicht für Einkünfte oder Vermögen einer in der Schweiz ansässigen Person, wenn Island dieses Abkommen so anwendet, dass diese Einkünfte oder dieses Vermögen von der Steuer befreit sind, oder wenn es Artikel 10 Absatz 2 oder Artikel 12 Absatz 2 für solche Einkünfte anwendet.[^3]
+
 ###### Art. 24 Gleichbehandlung
 
 <sup>1.</sup> Staatsangehörige eines Vertragsstaats dürfen im anderen Vertragsstaat keiner Besteuerung oder damit zusammenhängenden Verpflichtung unterworfen werden, die anders oder belastender ist als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen Staatsangehörige des anderen Staates unter gleichen Verhältnissen, insbesondere hinsichtlich der Ansässigkeit, unterworfen sind oder unterworfen werden können. Diese Bestimmung gilt ungeachtet des Artikels 1 auch für Personen, die in keinem Vertragsstaat ansässig sind.
@@ -358,7 +362,7 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
 ###### Art. 25 Verständigungsverfahren
 
-<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats, in dem sie ansässig ist, oder, sofern ihr Fall von Artikel 24 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaats unterbreiten, dessen Staatsangehörige sie ist. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
+<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde eines der beiden Vertragsstaaten unterbreiten.[^4] Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
 
 <sup>2.</sup> Hält die zuständige Behörde die Einwendung für begründet und kann sie nicht selbst eine befriedigende Lösung herbeiführen, so bemüht sie sich, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 
@@ -408,6 +412,10 @@ Ungeachtet des Artikels 4 gilt eine natürliche Person, die Mitglied einer diplo
 
 <sup>3.</sup> Das Abkommen gilt weder für internationale Organisationen, deren Organe oder Beamte noch für Mitglieder einer diplomatischen Mission, einer konsularischen Vertretung oder einer ständigen Vertretung eines Drittstaats, die sich in einem Vertragsstaat aufhalten und in keinem der Vertragsstaaten für die Zwecke der Steuern vom Einkommen oder vom Vermögen als ansässig gelten.
 
+###### Art. 27a[^5] Anspruch auf Vorteile
+
+Ungeachtet der anderen Bestimmungen dieses Abkommens wird eine Vergünstigung nach diesem Abkommen nicht für bestimmte Einkünfte oder Vermögenswerte gewährt, wenn unter Berücksichtigung aller massgebenden Tatsachen und Umstände die Feststellung gerechtfertigt ist, dass der Erhalt dieser Vergünstigung einer der Hauptzwecke einer Gestaltung oder Transaktion war, die unmittelbar oder mittelbar zu dieser Vergünstigung geführt hat, es sei denn, es wird nachgewiesen, dass die Gewährung dieser Vergünstigung unter diesen Umständen mit dem Ziel und Zweck der einschlägigen Bestimmungen dieses Abkommens im Einklang steht.
+
 ###### Art. 28 Inkrafttreten
 
 <sup>1.</sup> Die Regierungen der Vertragsstaaten notifizieren einander, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses Abkommens erfüllt sind.
@@ -425,7 +433,7 @@ Das Abkommen tritt am Tag des Eingangs der späteren der beiden in Absatz 1 erw�
   - (ii) die nach diesem Zeitpunkt eingeleitet werden.
 - Für die in Unterabsatz i genannten Fälle gilt das Datum des Inkrafttretens dieses Abkommens als Anfangszeitpunkt der Dreijahresfrist.
 
-<sup>3.</sup> Mit dem Inkrafttreten dieses Abkommens tritt das am 3. Juni 1988[^2] in Bern unterzeichnete Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen ausser Kraft. Das zweitgenannte Abkommen ist jedoch weiterhin auf Steuerjahre und Steuerperioden anwendbar, die vor dem Tag enden, an dem die Bestimmungen des erstgenannten Abkommens Anwendung finden.
+<sup>3.</sup> Mit dem Inkrafttreten dieses Abkommens tritt das am 3. Juni 1988[^6] in Bern unterzeichnete Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen ausser Kraft. Das zweitgenannte Abkommen ist jedoch weiterhin auf Steuerjahre und Steuerperioden anwendbar, die vor dem Tag enden, an dem die Bestimmungen des erstgenannten Abkommens Anwendung finden.
 
 ###### Art. 29 Kündigung
 
@@ -454,10 +462,10 @@ Es besteht Einvernehmen darüber, dass der Ausdruck «Vorsorgeeinrichtung» folg
 - a) in Island, das Pensionsgesetz, Nr. 129/1997;
 - b)
   in der Schweiz, sämtliche Pläne und Modelle nach:
-  - (i) dem Bundesgesetz vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung,
-  - (ii) dem Bundesgesetz vom 19. Juni 1959[^4] über die Invalidenversicherung,
-  - (iii) dem Bundesgesetz vom 6. Oktober 2006[^5] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
-  - (iv) dem Bundesgesetz vom 25. Juni 1982[^6] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, einschliesslich der nicht registrierten Vorsorgeeinrichtungen, die berufliche Vorsorgepläne anbieten, und der mit der beruflichen Vorsorge vergleichbaren anerkannten Formen der gebundenen Selbstvorsorge.
+  - (i) dem Bundesgesetz vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung,
+  - (ii) dem Bundesgesetz vom 19. Juni 1959[^8] über die Invalidenversicherung,
+  - (iii) dem Bundesgesetz vom 6. Oktober 2006[^9] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
+  - (iv) dem Bundesgesetz vom 25. Juni 1982[^10] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, einschliesslich der nicht registrierten Vorsorgeeinrichtungen, die berufliche Vorsorgepläne anbieten, und der mit der beruflichen Vorsorge vergleichbaren anerkannten Formen der gebundenen Selbstvorsorge.
 
 2. Zu Art. 4
 
@@ -470,21 +478,15 @@ Hinsichtlich Artikel 4 Absatz 1 besteht Einvernehmen darüber, dass der Ausdruck
 
 Wurde die Mindesthaltedauer nach Artikel 10 Absatz 3 Buchstabe a zum Zeitpunkt der Zahlung der Dividende nicht eingehalten und deshalb die Steuer gemäss Artikel 10 Absatz 2 anlässlich der Zahlung zurückbehalten und wird die Mindesthaltedauer nachträglich erfüllt, so kann die zur Nutzung der Dividende berechtigte Person die Rückerstattung der zurückbehaltenen Steuer verlangen.
 
-4. Zu den Art. 10, 11, 12 und 21
-
-- a) Die Artikel 10, 11, 12 und 21 gelten nicht für Einkünfte, die aus einem Geschäft, einem Teil eines Geschäfts oder einer Abfolge von Geschäften resultieren oder von einem Rechtsträger vereinnahmt werden, wenn der hauptsächliche Zweck des Abschlusses des Geschäfts, des Teils des Geschäfts, der Abfolge der Geschäfte oder der Errichtung des Rechtsträgers darin besteht, die Vorteile der Artikel 10, 11, 12 und 21 in Anspruch zu nehmen, und wenn bei Ausklammerung des Geschäfts, des Teils des Geschäfts, der Abfolge von Geschäften oder des Rechtsträgers diese Einkünfte einer Person zugerechnet würden, die in keinem der beiden Vertragsstaaten ansässig ist.
-- b) Artikel 10 Absatz 3 gilt nicht für Dividenden, die aus einem Geschäft, einem Teil eines Geschäfts oder einer Abfolge von Geschäften resultieren oder von einem Rechtsträger vereinnahmt werden, wenn der hauptsächliche Zweck des Abschlusses des Geschäfts, des Teils des Geschäfts, der Abfolge der Geschäfte oder der Errichtung des Rechtsträgers darin besteht, die Vorteile von Artikel 10 Absatz 3 in Anspruch zu nehmen, und wenn bei Ausklammerung des Geschäfts, des Teils des Geschäfts, der Abfolge von Geschäften oder des Rechtsträgers diese Dividenden einer Person zugerechnet würden, die die Voraussetzungen von Artikel 10 Absatz 3 in Bezug auf diese Dividenden nicht erfüllt.
-- c) Würden die Einkünfte bei Ausklammerung des Geschäfts, des Teils des Geschäfts, der Abfolge von Geschäften oder des Rechtsträgers einer Person zugerechnet, die nach einem Doppelbesteuerungsabkommen zwischen ihrem Ansässigkeitsstaat und dem Staat, aus dem die Einkünfte stammen, oder nach einem anderen Abkommen zu Vorteilen in Bezug auf diese Einkünfte berechtigt wäre, die gleichwertig oder günstiger sind als die einer in einem Vertragsstaat ansässigen Person nach dem vorliegenden Abkommen zustehenden Vorteile, so liegt der Hauptzweck des Geschäfts, des Teils des Geschäfts, der Abfolge von Geschäften oder des Rechtsträgers nicht in der Inanspruchnahme der Vorteile der Artikel 10, 11, 12 und 21.
-
-5. Zu Art. 18
+4. Zu Art. 18
 
 Es besteht Einvernehmen darüber, dass der in Artikel 18 verwendete Begriff «Ruhegehälter» nicht nur periodische Zahlungen, sondern auch Kapitalleistungen einschliesst.
 
-6. Zu den Art. 18 und 24
+5. Zu den Art. 18 und 24
 
 Hinsichtlich der Artikel 18 und 24 sind Beiträge, die von oder für Rechnung einer natürlichen Person, die in einem Vertragsstaat Dienste leistet, an eine im anderen Vertragsstaat errichtete und dort steuerlich anerkannte Vorsorgeeinrichtung entrichtet werden, für Zwecke der Ermittlung der im erstgenannten Staat von der natürlichen Person zu zahlenden Steuer und der Ermittlung der Unternehmensgewinne, die dort besteuert werden können, in gleicher Weise und unter den gleichen Bedingungen und Einschränkungen zu behandeln wie Beiträge, die an eine im erstgenannten Staat steuerlich anerkannte Vorsorgeeinrichtung gezahlt werden, sofern die natürliche Person unmittelbar vor der Aufnahme ihrer Tätigkeit in diesem Staat dort nicht ansässig war und schon zu diesem Zeitpunkt der Vorsorgeeinrichtung angehört hatte.
 
-7. Zu Art. 26
+6. Zu Art. 26
 
 - a) Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat.
 - b)
@@ -503,9 +505,22 @@ Geschehen zu Bern, am 10. Juli 2014, im Doppel in deutscher, isländischer und e
 | Für den <br>Schweizerischen Bundesrat: Fabrice Filliez | Für die <br>Regierung von Island: Einar Gunnarsson |
 |---|---|
 
+# Ziff. 4 der Verständigungsvereinbarung vom 15. Dez. 2022[^11]
+
+4. Die Verständigungsvereinbarung findet Anwendung:
+
+- a) bei an der Quelle erhobenen Steuern auf Beträge, die gezahlt oder gutgeschrieben werden, wenn das Ereignis, das zu diesen Steuern führt, am oder nach dem 1. Januar 2024 eintritt;
+- b) bei allen anderen Steuern für Steuern, die für Veranlagungszeiträume erhoben werden, die am oder nach dem 15. Juli 2023 beginnen.
+- c) Ungeachtet der Buchstaben a und b tritt Absatz 1 von Artikel 25 (Verständigungsverfahren) des Abkommens für Gesuche in Kraft, die ab dem 15. Januar 2023 gestellt werden.
+
 [^1]: AS 2015 4839
-[^2]: [AS 1989 1464]
-[^3]: SR 831.10
-[^4]: SR 831.20
-[^5]: SR 831.30
-[^6]: SR 831.40
+[^2]: Fassung gemäss Anhang I Ziff. I der Verständigungsvereinbarung vom 15. Dez. 2022, in Kraft seit 16. Dez. 2022 (AS 2023 110).
+[^3]: Eingefügt durch Anhang I Ziff. II der Verständigungsvereinbarung vom 15. Dez. 2022, in Kraft seit 16. Dez. 2022 (AS 2023 110).
+[^4]: Fassung gemäss Anhang I Ziff. III der Verständigungsvereinbarung vom 15. Dez. 2022, in Kraft seit 16. Dez. 2022 (AS 2023 110).
+[^5]: Eingefügt durch Anhang I Ziff. IV der Verständigungsvereinbarung vom 15. Dez. 2022, in Kraft seit 16. Dez. 2022 (AS 2023 110).
+[^6]: [AS 1989 1464]
+[^7]: SR 831.10
+[^8]: SR 831.20
+[^9]: SR 831.30
+[^10]: SR 831.40
+[^11]: AS 2023 110
