@@ -4,8 +4,8 @@ sr: "0.672.944.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/793"
 title: "Convenzione del 10 luglio 2014 tra la Confederazione Svizzera e l'Islanda per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con prot.)"
 lang: "it"
-version: "2015-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/793/20151106/it/xml/fedlex-data-admin-ch-eli-cc-2015-793-20151106-it-xml-2.xml"
+version: "2022-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/793/20221216/it/xml/fedlex-data-admin-ch-eli-cc-2015-793-20221216-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,21 @@ format: "akn"
 
 RU **2015** 4841; FF **2014** 7725
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>tra la Confederazione Svizzera e l’Islanda<br>per evitare le doppie imposizioni<br>in materia di imposte sul reddito e sul patrimonio
 
-Conclusa il 10 luglio 2014<br>Approvata dall’Assemblea federale il 19 giugno 2015[^2]<br>Entrata in vigore il 6 novembre 2015
+Conclusa il 10 luglio 2014<br>Approvata dall’Assemblea federale il 19 giugno 2015[^1]<br>Entrata in vigore il 6 novembre 2015
 
-(Stato 6 novembre 2015)
+(Stato 16 dicembre 2022)
 
-Il Consiglio federale svizzero<br>e<br>il Governo dell’Islanda,
+Il Consiglio federale svizzero e il Governo dell’Islanda,
 
-desiderosi di concludere una Convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
+desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
 
-hanno convenuto quanto segue:
+nell’intento di eliminare la doppia imposizione con riferimento alle imposte oggetto della presente Convenzione senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti in Stati e Giurisdizioni terzi),
+
+hanno convenuto quanto segue: [^2]
 
 ###### Art. 1 Persone considerate
 
@@ -46,7 +48,6 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
   - (i) le imposte sul reddito statali (tekjuskattar ríkissjóðs),
   - (ii) le imposte sul reddito comunali (útsvar til sveitarfélaganna),
   - [tab] (di seguito «imposta islandese»);
-- [tab]
 - b) per quanto concerne la Svizzera:
 - le imposte riscosse da Confederazione, Cantoni e Comuni
   - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi), e
@@ -345,6 +346,8 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
 
 <sup>3.</sup> Se una società residente di uno Stato contraente percepisce dividendi da una società residente dell’altro Stato contraente, essa fruisce, per quanto riguarda l’imposta del primo Stato afferente a detti dividendi, dei medesimi vantaggi di cui beneficerebbe se la società che paga i dividendi fosse un residente del primo Stato.
 
+<sup>4.</sup> Le disposizioni della lettera a del paragrafo 2 non si applicano ai redditi o al patrimonio di un residente della Svizzera se l’Islanda applica le disposizioni della presente Convenzione per esentare questi redditi o questo patrimonio dall’imposta oppure applica a questi redditi le disposizioni di cui al paragrafo 2 dell’articolo 10 o le disposizioni di cui al paragrafo 2 dell’articolo 12.[^3]
+
 ###### Art. 24 Non discriminazione
 
 <sup>1.</sup> I cittadini di uno Stato contraente non sono assoggettati nell’altro Stato contraente ad alcuna imposizione né ad alcun obbligo ad essa relativo, diversi o più onerosi di quelli cui sono o potranno essere assoggettati i cittadini di detto altro Stato che si trovino nella stessa situazione, in particolare in relazione alla residenza. Nonostante le disposizioni di cui all’articolo 1, la presente disposizione si applica anche alle persone fisiche non residenti di uno o di entrambi gli Stati contraenti.
@@ -359,7 +362,7 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
 
 ###### Art. 25 Procedura amichevole
 
-<sup>1.</sup> Se ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportino o comporteranno per lei un’imposizione non conforme alle disposizioni della presente Convenzione, una persona può, indipendentemente dai rimedi giuridici previsti dalla legislazione nazionale di detti Stati, sottoporre il suo caso all’autorità competente dello Stato contraente di cui è residente o, se il suo caso rientra nell’ambito di applicazione del paragrafo 1 dell’articolo 24, a quella dello Stato contraente di cui possiede la cittadinanza. Il caso dovrà essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
+<sup>1.</sup> Se ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alle disposizioni della presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di detti Stati, sottoporre il suo caso all’autorità competente di uno dei due Stati contraenti.[^4] Il caso dovrà essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
 
 <sup>2.</sup> Se considera il reclamo fondato e non è in grado di giungere autonomamente a una soluzione soddisfacente, l’autorità competente si adopera per regolare il caso per via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare una tassazione non conforme alla Convenzione.
 
@@ -409,6 +412,10 @@ Nonostante le disposizioni dell’articolo 4, ogni persona fisica che è membro 
 
 <sup>3.</sup> La Convenzione non si applica alle organizzazioni internazionali, ai loro organi o ai loro funzionari, né ai membri di una missione diplomatica, di un posto consolare o di una delegazione permanente di uno Stato terzo, qualora si trovino sul territorio di uno Stato contraente o non siano trattati, in materia di imposte sul reddito, come residenti dell’uno o dell’altro Stato contraente.
 
+###### Art. 27a[^5] Diritto ai benefici
+
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio, se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
+
 ###### Art. 28 Entrata in vigore
 
 <sup>1.</sup> I Governi dei due Stati contraenti si notificheranno reciprocamente l’adempimento delle procedure interne necessarie per l’entrata in vigore della presente Convenzione.
@@ -425,7 +432,7 @@ La presente Convenzione entra in vigore il giorno della ricezione dell’ultima 
   - (i) pendenti tra le autorità competenti degli Stati contraenti prima dell’entrata in vigore della presente Convenzione, o
   - (ii) avviate dopo tale data.
 - Si considera come inizio del termine di tre anni per i casi di cui al punto (i) la data dell’entrata in vigore della presente Convenzione.
-- [tab] 3. Con l’entrata in vigore della presente Convenzione, la Convenzione tra la Confederazione Svizzera e la Repubblica d’Islanda per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio firmata a Berna il 3 giugno 1988[^3] è abrogata. Tuttavia, le disposizioni della Convenzione del 1988 continueranno ad essere applicate agli anni e periodi fiscali terminati a decorrere dalla data in cui le disposizioni della presente Convenzione entrano in vigore.
+- [tab] 3. Con l’entrata in vigore della presente Convenzione, la Convenzione tra la Confederazione Svizzera e la Repubblica d’Islanda per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio firmata a Berna il 3 giugno 1988[^6] è abrogata. Tuttavia, le disposizioni della Convenzione del 1988 continueranno ad essere applicate agli anni e periodi fiscali terminati a decorrere dalla data in cui le disposizioni della presente Convenzione entrano in vigore.
 
 ###### Art. 29 Denuncia
 
@@ -454,10 +461,10 @@ Resta inteso che l’espressione «istituzione di previdenza» comprende le segu
 - a) in Islanda, la legge sulle pensioni, n. 129/1997;
 - b)
   in Svizzera, tutti i piani e le istituzioni secondo:
-  - (i) la legge federale del 20 dicembre 1946[^4] su l’assicurazione per la vecchiaia e per i superstiti,
-  - (ii) la legge federale del 19 giugno 1959[^5] su l’assicurazione per l’invalidità,
-  - (iii) la legge federale del 6 ottobre 2006[^6] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
-  - (iv) legge federale del 25 giugno 1982[^7] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e le forme previdenziali riconosciute della previdenza individuale vincolata.
+  - (i) la legge federale del 20 dicembre 1946[^7] su l’assicurazione per la vecchiaia e per i superstiti,
+  - (ii) la legge federale del 19 giugno 1959[^8] su l’assicurazione per l’invalidità,
+  - (iii) la legge federale del 6 ottobre 2006[^9] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
+  - (iv) legge federale del 25 giugno 1982[^10] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e le forme previdenziali riconosciute della previdenza individuale vincolata.
 
 2. Ad art. 4
 
@@ -470,21 +477,15 @@ Con riferimento al paragrafo 1 dell’articolo 4, resta inteso che, l’espressi
 
 Se la durata minima di detenzione di cui alla lettera a del paragrafo 3 dell’articolo 10 al momento del pagamento dei dividendi non è stata rispettata e pertanto l’imposta di cui al paragrafo 2 dell’articolo 10 è stata trattenuta in occasione del pagamento e la durata minima di detenzione è stata rispettata successivamente, il beneficiario effettivo dei dividendi è autorizzato a richiedere il rimborso dell’imposta trattenuta.
 
-4. Ad art. 10, 11, 12 e 21
-
-- a) Gli articoli 10, 11, 12 e 21 non si applicano ai redditi risultanti da un’operazione, da una parte di operazione o da una sequenza di operazioni oppure incassati da un ente, se lo scopo principale della conclusione di queste o dell’istituzione dell’ente consiste nel beneficiare dei vantaggi degli articoli 10, 11, 12 e 21 e se, facendo astrazione dell’operazione, della parte di operazione o della sequenza di operazioni oppure dell’ente, tali redditi sarebbero imputati a una persona non residente in alcuno dei due Stati contraenti.
-- b) Il paragrafo 3 dell’articolo 10 non si applica ai dividendi risultanti da un’operazione, da una parte di operazione o da una sequenza di operazioni oppure incassati da un ente, se lo scopo principale della conclusione di queste o dell’istituzione dell’ente consiste nel beneficiare dei vantaggi del paragrafo 3 dell’articolo 10 e se, facendo astrazione dell’operazione, della parte di operazione o della sequenza di operazioni oppure dell’ente, tali dividendi sarebbero imputati a una persona che non soddisfa le condizioni del paragrafo 3 dell’articolo 10 in merito a tali dividendi.
-- c) Se, facendo astrazione dell’operazione, della parte di operazione o della sequenza di operazioni oppure dell’ente, i redditi sarebbero imputati a una persona che, in base a una convenzione per evitare le doppie imposizioni tra il suo Stato di residenza e lo Stato da cui provengono i redditi oppure in base a un altro accordo, trarrebbe in relazione a tali redditi vantaggi equivalenti o più favorevoli rispetto ai vantaggi di cui gode un residente di uno Stato contraente della presente Convenzione, allora lo scopo principale dell’operazione, della parte di operazione o della sequenza di operazioni oppure dell’ente non consiste nel beneficiare dei vantaggi degli articoli 10, 11, 12 e 21.
-
-5. Ad art. 18
+4. Ad art. 18
 
 Resta inteso che il termine «pensioni» di cui all’articolo 18 non comprende soltanto pagamenti ricorrenti, ma anche prestazioni in capitale.
 
-6. Ad art. 18 e 24
+5. Ad art. 18 e 24
 
 Con riferimento agli articoli 18 e 24 i contributi pagati da o per conto di una persona che presta servizi in uno Stato contraente, a un’istituzione di previdenza o a un’altra istituzione simile che offre piani di previdenza e riconosciuta ai fini fiscali nell’altro Stato contraente, sono trattati, per la determinazione dell’imposta dovuta da tale persona fisica in questo primo Stato menzionato e per la determinazione degli utili aziendali ivi imponibili, secondo le stesse condizioni e limitazioni dei contributi pagati a un’istituzione di previdenza riconosciuta ai fini fiscali nel primo Stato contraente, se la persona fisica non era residente di questo Stato immediatamente prima di iniziarvi la sua attività e già allora era affiliata a questa istituzione di previdenza.
 
-7. Ad art. 26
+6. Ad art. 26
 
 - a) Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dalla sua procedura fiscale interna prima di richiedere informazioni.
 - b)
@@ -503,10 +504,22 @@ Fatto a Berna, il 10 luglio 2014, in due esemplari in lingua tedesca, islandese 
 | Per il <br>Consiglio federale svizzero: Fabrice Filliez | Per il <br>Governo dell’Islanda: Einar Gunnarsson |
 |---|---|
 
-[^1]: Dal testo originale tedesco.
-[^2]: RU 2015 4839
-[^3]: [RU 1989 1464]
-[^4]: RS 831.10
-[^5]: RS 831.20
-[^6]: RS 831.30
-[^7]: RS 831.40
+# Par. 4 dell’Accordo del 15 dicembre 2022[^11]
+
+L’Accordo amichevole si applica:
+
+- a) con riferimento alle imposte trattenute alla fonte sulle somme pagate o accreditate, quando il fatto generatore di tali imposte si verifica il, o successivamente al 1° gennaio 2024;
+- b) con riferimento a tutte le altre imposte, per le imposte prelevate con riferimento ai periodi d’imposta che iniziano il, o dopo il, 15 luglio 2023;
+- c) nonostante le lettere a) e b), le disposizioni del paragrafo 1 dell’articolo 25 (Procedura amichevole) della Convenzione entrano in vigore per le richieste formulate il, o successivamente al 15 gennaio 2023.
+
+[^1]: RU 2015 4839
+[^2]: Nuovo testo giusta l’all. I n. I dell’Acc. del 15 dic. 2022, in vigore dal 16 dic. 2022 (RU 2023 110).
+[^3]: Introdotto dall’all. I n. II dell’Acc. del 15 dic. 2022, in vigore dal 16 dic. 2022 (RU 2023 110).
+[^4]: Nuovo testo giusta l’all. I n. III dell’Acc. del 15 dic. 2022, in vigore dal 16 dic. 2022 (RU 2023 110).
+[^5]: Introdotto dall’all. I n. IV dell’Acc. del 15 dic. 2022, in vigore dal 16 dic. 2022 (RU 2023 110).
+[^6]: [RU 1989 1464]
+[^7]: RS 831.10
+[^8]: RS 831.20
+[^9]: RS 831.30
+[^10]: RS 831.40
+[^11]: RU 2023 110
