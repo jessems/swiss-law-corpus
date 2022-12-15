@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221209/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221209-de-xml-8.xml"
+version: "2022-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20221216/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20221216-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 9. Dezember 2022)
+vom 4. März 2022 (Stand am 16. Dezember 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -301,21 +301,22 @@ Die Verbote nach den Absätzen 1 und 2 gelten nicht:
 - a. für auf dem Seeweg transportiertes Rohöl und Erdölerzeugnisse gemäss Anhang 24, wenn diese Güter lediglich durch die Russische Föderation transportiert werden und nicht in russischem Eigentum stehen;
 - b. für Rohöl und Erdölerzeugnisse gemäss Anhang 24 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, die rechtmässig in einen EU-Mitgliedstaat eingeführt werden.
 
-###### Art. 12b[^56] Transport von Rohöl und Erdölerzeugnissen nach Drittstaaten
+###### Art. 12b[^56] Handel, Vermittlung und Transport von Rohöl und Erdölerzeugnissen mit oder nach Drittstaaten
 
-<sup>1</sup> Der Transport, einschliesslich des Umladens zwischen Schiffen, von Rohöl und Erdölerzeugnissen gemäss Anhang 24 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation nach Staaten ausserhalb der Schweiz und des EWR ist verboten.
+<sup>1</sup> Der Handel, die Vermittlung und der Transport, einschliesslich des Umladens zwischen Schiffen, von Rohöl und Erdölerzeugnissen gemäss Anhang 24 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation mit oder nach Staaten ausserhalb der Schweiz und des EWR sind verboten.
 
-<sup>2</sup> Die Erbringung von technischer Hilfe, die Vermittlung und Finanzdienstleistungen sowie die Gewährung von Finanzmitteln im Zusammenhang mit dem Transport von Rohöl und Erdölerzeugnissen gemäss Anhang 24 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation nach Staaten ausserhalb der Schweiz und des EWR sind verboten.
+<sup>2</sup> Die Erbringung von technischer Hilfe, Vermittlungsdiensten und Finanzdienstleistungen sowie die Gewährung von Finanzmitteln im Zusammenhang mit Tätigkeiten nach Absatz 1 sind verboten.
 
-<sup>3</sup> Die Erbringung von Dienstleistungen gemäss Absatz 2 für Schiffe, die Rohöl und Erdölerzeugnisse gemäss Anhang 24 befördert haben, deren Einkaufspreis zum Zeitpunkt des Vertragsabschlusses für einen solchen Kauf die in Anhang 28 festgelegte Preisobergrenze überstieg, ist verboten.
+<sup>3</sup> Die Erbringung von Dienstleistungen nach Absatz 2 für Schiffe, die Rohöl und Erdölerzeugnisse gemäss Anhang 24 befördert haben, deren Einkaufspreis zum Zeitpunkt des Vertragsabschlusses die in Anhang 28 festgelegte Preisobergrenze überstieg, ist während 90 Tagen ab der Entladung dieser Güter verboten, sofern der für die Beförderung verantwortliche Betreiber wusste oder Grund zur Annahme hatte, dass der Einkaufspreis zum Zeitpunkt des Vertragsabschlusses die in Anhang 28 festgelegte Preisobergrenze überstieg.
 
 <sup>4</sup>
 
 Die Verbote nach den Absätzen 1 und 2 gelten nicht für:
 
-- a. Güter, die lediglich durch die Russische Föderation transportiert werden und sich nicht in russischem Eigentum befinden;
+- a. Güter, die lediglich in der Russischen Föderation verladen werden, durch die Russische Föderation transportiert werden oder aus der Russischen Föderation abgehen, ihren Ursprung nicht in der Russischen Föderation haben und sich nicht in russischem Eigentum befinden;
 - b. Güter, deren Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze nicht übersteigt;
-- c. Güter gemäss Anhang 29, die während der dort genannten Dauer in die dort genannten Drittstaaten befördert werden.
+- c. Güter gemäss Anhang 29, die während der dort genannten Dauer in die dort genannten Drittstaaten befördert werden;
+- d. die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder die Umwelt haben wird, oder die Bewältigung von Naturkatastrophen, sofern das SECO unverzüglich nach Feststellung des Ereignisses oder der Naturkatastrophe unterrichtet wurde.
 
 <sup>5</sup> Das Verbot nach Absatz 1 gilt nicht für die Erbringung von Lotsendiensten, die aus Gründen der Sicherheit des Seeverkehrs erforderlich sind.
 
@@ -994,19 +995,20 @@ Artikel 12*b* Absätze 1 und 2 ist nicht anwendbar auf:
 
 - a. den Transport von Rohöl der Zolltarifnummer 2709 00, wenn dieser bis zum 5. Dezember 2022 erfolgt;
 - b. den Transport von Erdölerzeugnissen der Zolltarifnummer 2710, wenn dieser bis zum 5. Februar 2023 erfolgt;
-- c.
-  den Transport von Rohöl und Erdölerzeugnissen während 90 Tagen nach einer Änderung von Anhang 28, wenn:
-  - 1. der Transport auf der Grundlage eines Vertrags erfolgt, der vor der Änderung von Anhang 28 geschlossen wurde, und
-  - 2. der Einkaufspreis zum Zeitpunkt des Vertragsabschlusses die in Anhang 28 festgelegte Preisobergrenze nicht überstieg.[^186]
+- c.[^186]
+  den Transport von Rohöl und Erdölerzeugnissen während 90 Tagen nach einer Änderung von Anhang 28 und die Erbringung von technischer Hilfe, Vermittlungsdiensten und Finanzdienstleistungen sowie die Gewährung von Finanzmitteln im Zusammenhang mit einem solchen Transport, wenn:
+  - 1. die genannten Tätigkeiten auf der Grundlage eines Vertrags erfolgen, der vor der Änderung von Anhang 28 geschlossen wurde, und
+  - 2. der Einkaufspreis zum Zeitpunkt des Vertragsabschlusses die in Anhang 28 festgelegte Preisobergrenze nicht überstieg;
+- d.[^187] den Transport von Rohöl der Zolltarifnummer 2709 00 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, das vor dem 16. Dezember 2022 im Verladehafen auf ein Schiff verladen und vor dem 19. Januar 2023 im Endbestimmungshafen entladen wird und dessen Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze nicht übersteigt.[^188]
 
 <sup>26</sup>
 
 Artikel 24*a* Absatz 1 ist nicht anwendbar auf:
 
 - a. die Entgegennahme von Zahlungen, die von der in Anhang 15 unter der SSID-Nummer 175-57347 genannten Organisation aufgrund eines Vertrags geschuldet werden, der bis zum 4. Februar 2023 erfüllt wurde;
-- b. Transaktionen, die vor dem 24. November 2022 mit der in Anhang 15 unter der SSID-Nummer 175-57347 genannten Organisation vertraglich vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind.[^187]
+- b. Transaktionen, die vor dem 24. November 2022 mit der in Anhang 15 unter der SSID-Nummer 175-57347 genannten Organisation vertraglich vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind.[^189]
 
-<sup>27</sup> Artikel 28*e* Absatz 1<sup>bis</sup> ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um Verträge, die vor dem 24. November 2022 geschlossen wurden und mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 4. Februar 2023 zu beenden.[^188]
+<sup>27</sup> Artikel 28*e* Absatz 1<sup>bis</sup> ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um Verträge, die vor dem 24. November 2022 geschlossen wurden und mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 4. Februar 2023 zu beenden.[^190]
 
 ###### Art. 36 Inkrafttreten
 
@@ -1016,13 +1018,13 @@ Anhang 1
 
 (Art. 5 Abs. 1 und 2)
 
-# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^189]
+# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^191]
 
 Anhang 2
 
 (Art. 35 Abs. 4)
 
-# Endempfänger nach Art. 35 Abs. 4[^190]
+# Endempfänger nach Art. 35 Abs. 4[^192]
 
 Anhang 3
 
@@ -1320,49 +1322,49 @@ Anhang 8
 
 (Art. 15 Abs. 1 und 4 sowie 29 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^191]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^193]
 
 Anhang 9
 
 (Art. 18 Abs. 1 Bst. a und b sowie 19 Abs. 3 Bst. c)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^192]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^194]
 
 Anhang 10
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^193]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^195]
 
 Anhang 11
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^194]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^196]
 
 Anhang 12
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^195]
+# Banken und andere Unternehmen <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^197]
 
 Anhang 13
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^196]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^198]
 
 Anhang 14
 
 (Art. 27)
 
-# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^197]
+# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^199]
 
 Anhang 15
 
 (Art. 24*a* Abs. 1 Bst. a)
 
-# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^198]
+# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^200]
 
 Anhang 16
 
@@ -2177,7 +2179,7 @@ Anhang 23
 
 (Art. 11*a* Abs. 1)
 
-# Güter für die Stärkung der Industrie[^199]
+# Güter für die Stärkung der Industrie[^201]
 
 Anhang 24
 
@@ -2194,7 +2196,7 @@ Anhang 25
 
 (Art. 29*b*)
 
-# Russische Medien[^200]
+# Russische Medien[^202]
 
 Anhang 26
 
@@ -2294,7 +2296,7 @@ Anhang 29
 [^53]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^54]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^55]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^56]: Eingefügt durch Ziff. I der V vom 29. Juni 2022 (AS 2022 381). Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^56]: Eingefügt durch Ziff. I der V vom 29. Juni 2022 (AS 2022 381). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 16. Dez. 2022 um 18.00 Uhr (AS 2022 824).
 [^57]: Eingefügt durch Ziff. I der V vom 25. März 2022 (AS 2022 198). Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^58]: Tritt am 30. Sept. 2023 in Kraft (AS 2022 708).
 [^59]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
@@ -2424,18 +2426,20 @@ Anhang 29
 [^183]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^184]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^185]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^186]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^187]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^186]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 16. Dez. 2022 um 18.00 Uhr (AS 2022 824).
+[^187]: Eingefügt durch Ziff. I der V vom 16. Dez. 2022, in Kraft seit 16. Dez. 2022 um 18.00 Uhr (AS 2022 824).
 [^188]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^189]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^190]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^191]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/ eli/oc/2022/780> Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^189]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^190]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^191]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^192]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^193]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^193]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/ eli/oc/2022/780> Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^194]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^195]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^196]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^197]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^198]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^199]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^200]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^198]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^199]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^200]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^201]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^202]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
