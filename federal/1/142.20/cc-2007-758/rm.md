@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Lescha federala dals 16 da december 2005 davart las persunas estras (LEst)"
 short: "LEst"
 lang: "rm"
-version: "2022-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20221122/rm/xml/fedlex-data-admin-ch-eli-cc-2007-758-20221122-rm-xml-4.xml"
+version: "2022-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20221217/rm/xml/fedlex-data-admin-ch-eli-cc-2007-758-20221217-rm-xml-7.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart las persunas estras e l’integraziun
 
 (LEI)<sup>[^1]</sup>
 
-dals 16 da december 2005 (versiun dals 22 da november 2022)
+dals 16 da december 2005 (versiun dals 17 da december 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1015,7 +1015,7 @@ L’autoritad cumpetenta inscriva en il sistem d’infurmaziun da Schengen (SIS)
 
 <sup>1</sup> Las infurmaziuns supplementaras en connex cun ina publicaziun tenor l’artitgel 68*a* alineas 1 e 2 tranter ils stadis da Schengen vegnan barattadas sur il post da contact, da coordinaziun e da consultaziun per il barat d’infurmaziuns en connex cun las publicaziuns en il SIS (biro SIRENE).
 
-<sup>2</sup> Sche l’Uffizi federal de la duana e de la segirezza dals cunfins[^158] e las autoritads chantunalas da polizia, ch’èn responsablas per la controlla dals cunfins exteriurs da Schengen u cumpetentas sin il territori svizzer, constateschan ch’in burgais d’in terz stadi, ch’è vegnì publitgà d’in auter stadi da Schengen per il return, n’ha betg ademplì sia obligaziun da return, infurmeschan ellas il biro SIRENE.
+<sup>2</sup> Sche l’Uffizi federal da la duana e da la segirezza dals cunfins[^158] e las autoritads chantunalas da polizia, ch’èn responsablas per la controlla dals cunfins exteriurs da Schengen u cumpetentas sin il territori svizzer, constateschan ch’in burgais d’in terz stadi, ch’è vegnì publitgà d’in auter stadi da Schengen per il return, n’ha betg ademplì sia obligaziun da return, infurmeschan els il biro SIRENE.
 
 <sup>3</sup> Sch’igl è necessari da consultar las autoritads cumpetentas d’auters stadis da Schengen en connex cun ina publicaziun en il SIS, ha la consultaziun lieu sur il biro SIRENE.
 
@@ -2832,7 +2832,7 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^155]: SR 142.31
 [^156]: Ordinaziun (UE) 2018/1861 dal Parlament europeic e dal Cussegl dals 28 da nov. 2018 davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS) en il sectur da las controllas da cunfin, per midar la Convenziun davart la realisaziun da la Cunvegna da Schengen sco er per midar e per abolir l’Ordinaziun (CE) nr. 1987/2006, versiun tenor ABl. L 312 dals 7.12.2018, p. 14.
 [^157]: Integrà tras la cifra 1 da l’agiunta 1 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 22 da nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^158]: La denominaziun da l’unitad d’administraziun è vegnida adattada per il 1. da schaner 2022 (AS 2021 589) applitgond l’art. 20 al. 2 da l’Ordinaziun dals 7 d’october 2015 davart las publicaziuns uffizialas (AS 2015 3989).
+[^158]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 20 al. 2 da l’O dals 7 d’oct. 2015 davart las publicaziuns uffizialas (SR 170.512.1).
 [^159]: Integrà tras la cifra 1 da l’agiunta 1 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 22 da nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
 [^160]: Integrà tras la cifra 1 da l’agiunta 1 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 22 da nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
 [^161]: Integrà tras la cifra 1 da l’agiunta 1 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 22 da nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
@@ -2854,7 +2854,7 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^177]: Versiun tenor la cifra 1 da l’agiunta dal COF dal 1. d’oct. 2021 concernent la surpigliada da l’Ordinaziun (UE) 2019/1896 davart la Guardia europeica da cunfin e da costa, en vigur dapi il 1. da sett. 2022 (AS 2022 462; BBl 2020 7105).
 [^178]: Integrà tras la cifra 1 da l’agiunta dal COF dals 15 da dec. 2017 (surpigliada da l’Ordinaziun [UE] 2016/1624 davart la Guardia europeica da cunfin e da costa), en vigur dapi ils 15 da sett. 2018 (AS 2018 3161; BBl 2017 4155).
 [^179]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. da schan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
-[^180]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dals 2. d’oct. 2021 fin ils 31 da dec. 2022 (AS 2021 587; BBl 2021 1901).
+[^180]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dals 2 d’oct. 2021 fin ils 31 da dec. 2022 (AS 2021 587; BBl 2021 1901), prolungà dals 17 da dec. 2022 fin ils 30 da zer. 2024 tenor la cifra I da la LF dals 16 da dec. 2022 (test da COVID-19 tar l’expulsiun) (AS 2022 818; BBl 2022 1359).
 [^181]: SR 311.0
 [^182]: SR 321.0
 [^183]: Versiun tenor l’art. 2 cifra 1 dal COF dals 18 da zer. 2010 concernent la surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
