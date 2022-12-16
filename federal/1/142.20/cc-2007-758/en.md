@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Federal Act of 16 December 2005 on Foreign Nationals (FNA)"
 short: "FNA"
 lang: "en"
-version: "2022-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20221122/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20221122-en-xml-10.xml"
+version: "2022-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20221217/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20221217-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Foreign Nationals and Integration
 
 (Foreign Nationals and Integration Act, FNIA)<sup>[^1]</sup>
 
-of 16 December 2005 (Status as of 22 November 2022)
+of 16 December 2005 (Status as of 17 December 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -2251,7 +2251,7 @@ In this capacity, it may use automated procedures to disclose and retrieve in pa
 - c. information about the identity documents;
 - d. information about the places of stay and routes travelled.
 
-<sup>3</sup> The Swiss foreign representations may exchange data required at their location for consular cooperation with their partners from states that are bound by a Schengen Association Agreement, and in particular information about the use of forged or falsified documents and about human trafficking networks as well as data of the categories mentioned in paragraph 2.
+<sup>3</sup> The Swiss foreign representations may exchange data required at their location for consular cooperation with their partners from states that are bound by a Schengen Association Agreement, and in particular information about the use of forged or falsified documents and about human smuggling networks as well as data of the categories mentioned in paragraph 2.
 
 <sup>4</sup> The Federal Council may adapt the categories of personal data mentioned in paragraph 2 to the latest developments of the Schengen Acquis. For this purpose, it shall consult the Federal Data Protection Commissioner.
 
@@ -2853,7 +2853,7 @@ The following federal acts are amended as follows:
 [^177]: Amended by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
 [^178]: Inserted by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
 [^179]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
-[^180]: Amended by No I of the FA of 1 Oct. 2021, in force since 2 Oct. 2021 till 31 Dec. 2022 (AS 2021 587; BBl 2021 1901).
+[^180]: Amended by No I of the FA of 1 Oct. 2021, in force since 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 587; BBl 2021 1901), extended from 17 Dec. 2022 to 30 June 2024 in accordance with No I of the FA of 16 Dec. 2022 (Covid-19 Test on Deportation) (AS 2022 818; BBl 2022 1359).
 [^181]: SR 311.0
 [^182]: SR 321.0
 [^183]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).

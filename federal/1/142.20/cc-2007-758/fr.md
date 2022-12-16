@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI)"
 short: "LEI"
 lang: "fr"
-version: "2022-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20221122/fr/xml/fedlex-data-admin-ch-eli-cc-2007-758-20221122-fr-xml-12.xml"
+version: "2022-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20221217/fr/xml/fedlex-data-admin-ch-eli-cc-2007-758-20221217-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les étrangers et l’intégration<sup>[^1]</sup>
 
 (LEI)[^2]
 
-du 16 décembre 2005 (État le 22 novembre 2022)
+du 16 décembre 2005 (État le 17 décembre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2860,7 +2860,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^185]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 1er oct. 2021 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2019/1896 relatif au corps européen de garde-frontières et de garde-côtes, en vigueur depuis le 1er sept. 2022 (RO 2022 462; FF 2020 6893).
 [^186]: Introduit par l’annexe ch. 1 de l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
 [^187]: Introduit par l’annexe ch. 1 de la LF du 25 sept. 2015, en vigueur depuis le 1er janv. 2018 (RO 2016 3101, 2017 6171; FF 2014 7771).
-[^188]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur du 2 oct. 2021 au 31 déc. 2022 (RO 2021 587; FF 2021 1901).
+[^188]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur du 2 oct. 2021 au 31 déc. 2022 (RO 2021 587; FF 2021 1901) et prolongé par le ch. I de la LF du 16 déc. 2022 (Test COVID-19 en cas de renvoi ou d’expulsion) du 17 déc. 2022 au 30 juin 2024 (RO 2022 818; FF 2022 1359).
 [^189]: RS 311.0
 [^190]: RS 321.0
 [^191]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la Directive CE sur le retour (Directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925; FF 2009 8043).
