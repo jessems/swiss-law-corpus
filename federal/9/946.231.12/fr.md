@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2022-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20220920/fr/xml/fedlex-data-admin-ch-eli-cc-2005-442-20220920-fr-xml-3.xml"
+version: "2022-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20221220/fr/xml/fedlex-data-admin-ch-eli-cc-2005-442-20221220-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République<br>démocratique du Congo
 
-du 22 juin 2005 (État le 20 septembre 2022)
+du 22 juin 2005 (État le 20 décembre 2022)
 
 Le Conseil fédéral suisse,
 
@@ -89,7 +89,7 @@ Il peut, pour des personnes physiques visées à l’annexe 2, accorder des exce
 
 <sup>2</sup> Le Secrétariat d’État aux migrations[^12] surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 4.
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^13].
+<sup>3</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
 <sup>4</sup> Sur instructions du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, par exemple la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 
@@ -107,13 +107,13 @@ Il peut, pour des personnes physiques visées à l’annexe 2, accorder des exce
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Reprise automatique de listes et entrée en vigueur[^14]
+# Section 3 Reprise automatique de listes et entrée en vigueur[^13]
 
-###### Art. 7a[^15] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
+###### Art. 7a[^14] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement. Les inscriptions figurant à l’annexe 1 ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
-###### Art. 8 Entrée en vigueur[^16]
+###### Art. 8 Entrée en vigueur[^15]
 
 La présente ordonnance entre en vigueur le 23 juin 2005.
 
@@ -125,14 +125,14 @@ Annexe 1
 
 Remarque
 
-- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^17].
-- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^18].
+- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^16].
+- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^17].
 
 Annexe 2
 
 (art. 2, al. 1, et 4, al. 1 et 3)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières[^19]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières[^18]
 
 [^1]: RS 946.231
 [^2]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 21 fév. 2018 (RO 2018 863).
@@ -146,10 +146,9 @@ Annexe 2
 [^10]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 21 fév. 2018 (RO 2018 863).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15 juil. 2008 (RO 2008 3185).
 [^12]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^13]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^14]: Nouvelle teneur selon le ch. I 4 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^15]: Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 21 fév. 2018 (RO 2018 863).
-[^16]: Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^17]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité du Conseil concernant la République démocratique du Congo > Matériaux relatifs à la liste de sanctions.
-[^18]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^19]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/512 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
+[^13]: Nouvelle teneur selon le ch. I 4 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^14]: Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 21 fév. 2018 (RO 2018 863).
+[^15]: Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^16]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité du Conseil concernant la République démocratique du Congo > Matériaux relatifs à la liste de sanctions.
+[^17]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^18]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/831 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
