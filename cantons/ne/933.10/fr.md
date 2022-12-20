@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.10"
 title: "Loi sur les établissements publics"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194365/fr"
+version: "2022-12-21"
+source: "https://www.lexfind.ch/tolv/225243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10995"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les établissements publics (LEP)
 
 Etat au
-1er janvier 2021
+21 décembre 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -56,10 +56,8 @@ Exemption
 
 Art. 3 Ne sont pas soumis aux dispositions de la présente loi:
 a) les établissements qui en sont exemptés par la législation fédérale;
-b) les institutions régies par la législation sur la santé, à l'exception
+b) les institutions régies par la législation sur la santé, à l'exception des
 prestations accessibles au public;
-
-des
 
 FO 2014 No 11
 1) RSN 101
@@ -142,7 +140,7 @@ c) les communes;
 
 2
 
-Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+Teneur selon L du 26 mai 2020 (RSN 933.52; FO 2020 N° 24) avec effet au 1er janvier 2021
 
 933.10
 d) d’autres services chargés de tâches spéciales, désignés par le Conseil
@@ -472,8 +470,8 @@ d'une taxe de séjour.
 
 Montant
 
-Art. 37 1Le Conseil d'Etat fixe le montant de la taxe de séjour, en tenant compte
-du type d'hébergement, au maximum à 3 francs par nuitée.
+Art. 373) 1Le Conseil d'Etat fixe le montant de la taxe de séjour, en tenant
+compte du type d'hébergement, au maximum à 5 francs par nuitée.
 2
 
 Le Conseil d'Etat peut fixer un montant forfaitaire en fonction de la durée de
@@ -510,7 +508,7 @@ Inspection et
 prélèvement
 d’échantillons
 
-Art. 423) 1Dans l’accomplissement de leur tâche, les agents du service et
+Art. 424) 1Dans l’accomplissement de leur tâche, les agents du service et
 de la police ont accès, pendant les heures d’exploitation usuelles, aux biensfonds, exploitations, locaux et véhicules.
 2
 
@@ -521,7 +519,7 @@ b) requérir la production de pièces;
 c) prélever des échantillons.
 3
 
-Les dispositions du Code de procédure pénale suisse4) sont réservées.
+Les dispositions du Code de procédure pénale suisse5) sont réservées.
 
 Mesures
 
@@ -536,7 +534,9 @@ b) la fermeture de locaux ou l'enlèvement d'installations.
 
 3)
 4)
+5)
 
+Teneur selon L du 1er novembre 2022 (FO 2022 N° 46) avec effet immédiat
 Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1er janvier 2017
 RS 312.0
 
@@ -579,7 +579,7 @@ Recours
 
 Art. 47 Les décisions rendues par le service peuvent faire l'objet d'un recours
 au département puis au Tribunal cantonal, conformément à loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19795).
+et la juridiction administratives (LPJA), du 27 juin 19796).
 
 CHAPITRE 10
 Dispositions pénales
@@ -599,7 +599,7 @@ de l'amende.
 Ordonnances
 pénales
 
-Art. 506) 1Le service poursuit et sanctionne les contraventions à la présente loi
+Art. 507) 1Le service poursuit et sanctionne les contraventions à la présente loi
 par voie d'ordonnance pénale, conformément au code de procédure pénale.
 2
 
@@ -615,13 +615,13 @@ Art. 51 Toute décision prise par une autorité pénale du canton en vertu de la
 présente loi ou de ses dispositions d'exécution doit être communiquée:
 a) au département, lorsqu'elle concerne l'application du droit cantonal;
 
-5)
 6)
+7)
 
 8
 
 RSN 152.130
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
 933.10
 b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
@@ -666,25 +666,25 @@ Art. 55
 
 1
 
-La loi de santé, du 6 février 19957), est modifiée comme suit:
+La loi de santé, du 6 février 19958), est modifiée comme suit:
 
 Art. 50a, al. 1, let. f
 f) les établissements publics et les maisons de jeu au sens de la
 législation cantonale en la matière;
 2
 
-La loi sur la publication des actes officiels, du 20 mars 19728), est modifiée
+La loi sur la publication des actes officiels, du 20 mars 19729), est modifiée
 comme suit:
 Art. 6, al. 2, let. c
 c) les titulaires d'une autorisation de tenir un établissement public délivrée
-en application de la loi sur la police du commerce, du 18 février 20149),
+en application de la loi sur la police du commerce, du 18 février 201410),
 sous réserve des exceptions prévues par le Conseil d'Etat.
 Abrogation
 
 Art. 56 Sont abrogés:
-a) la loi sur les établissements publics (LEP), du 1er février 199310);
+a) la loi sur les établissements publics (LEP), du 1er février 199311);
 b) l'article 6 de la loi d'introduction de la loi fédérale sur les jeux de hasard et les
-maisons de jeu (LILMJ), du 24 octobre 200011).
+maisons de jeu (LILMJ), du 24 octobre 200012).
 
 Référendum,
 exécution,
@@ -701,14 +701,14 @@ La présente loi est soumise au référendum facultatif.
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
 fixe la date de son entrée en vigueur.
 
-7)
+8)
 
 RSN 800.1
 RSN 150.20
-9) RSN 941.01
-10) FO 1993 N° 12
-11) RSN 933.52
-8)
+10) RSN 941.01
+11) FO 1993 N° 12
+12) RSN 933.52
+9)
 
 9
 
