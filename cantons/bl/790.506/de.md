@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "790.506"
-title: "Verordnung über das Naturschutzgebiet «Zwischenflüe», Niederdorf und Lampenberg"
+title: "Verordnung über das Naturschutzgebiet «Zwischenflüe-Brunnenstig», Niederdorf und Lampenberg"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/222172/de"
+version: "2022-12-22"
+source: "https://www.lexfind.ch/tolv/237714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3966"
 format: "pdf"
 ---
@@ -14,20 +14,26 @@ format: "pdf"
 790.506
 
 Verordnung
-über das Naturschutzgebiet «Zwischenflüe», Niederdorf
-und Lampenberg
-Vom 12. Juni 2012 (Stand 1. Juli 2012)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
+über das Naturschutzgebiet «Zwischenflüe-Brunnenstig»,
+Niederdorf und Lampenberg
+Vom 29. November 2022 (Stand 22. Dezember 2022)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
+20. November 19911),
+beschliesst:
 § 1
 Schutzgebiet
 1
-Das Naturschutzgebiet «Zwischenflüe», Gemeinden Niederdorf und Lampenberg, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in
-das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus Teilflächen der Parzellen Nr. 290, 392 und 406 des
-Grundbuchs Niederdorf sowie einer Teilfläche der Parzelle Nr. 850 des Grundbuchs Lampenberg.
+Das Naturschutzgebiet «Zwischenflüe-Brunnenstig», Gemeinden Niederdorf
+und Lampenberg, durch Regierungsratsbeschluss als Objekt von regionaler
+Bedeutung in das Inventar der geschützten Naturobjekte des Kantons BaselLandschaft aufgenommen, besteht aus Teilflächen der Parzellen Nr. 290, 392
+und 406 des Grundbuchs Niederdorf sowie einer Teilfläche der Parzelle Nr.
+850 des Grundbuchs Lampenberg.
 2
 Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
-auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
-Die Gesamtfläche des Naturschutzgebiets beträgt 11.43 ha.
+einen integralen Bestandteil dieser Verordnung bildet und auf dem Geoportal
+des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche
+des Naturschutzgebiets beträgt 15,9 ha, davon sind 14,58 ha Wald.
 § 2
 Schutzziele
 1
@@ -36,214 +42,235 @@ a.
 Erhaltung und Förderung des Lebensraum-Mosaiks mit der vielfältigen
 Verzahnung von Wald und Offenland;
 b.
-Erhaltung der standortgemässen Waldgesellschaften mit ihrer typischen
-Fauna und Flora;
+Erhaltung und Förderung lichter Waldbestände mit offenen Waldstrukturen als Lebensraum für licht- und wärmeliebende Tier- und Pflanzenarten;
 c.
-Erhaltung und Förderung des Alt- und Totholz-Anteils;
-d.
-Förderung und Erhaltung von lichten Wäldern mit offenen Waldstrukturen
-als Lebensraum für licht- und wärmeliebende Tier- und Pflanzenarten;
-e.
 Fortführung der Mittelwald-Bewirtschaftung als kulturhistorische Bewirtschaftungsform;
+d.
+Erhaltung und Förderung des Alt- und Totholz-Anteils;
+e.
+Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
+ihren typischen Faunen und Floren;
 f.
 Erhaltung und Förderung der ungestörten Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
-g.
-Förderung von naturnahen, stufig aufgebauten Waldrändern, Feldgehölzen und Kleinstrukturen wie Gebüsche, Ast- und Steinhaufen;
-h.
-Erhaltung und Förderung von artenreichen, extensiv genutzten Magerwiesen;
-1) GS 31.59, SGS 790
+1) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 37.0942
+GS 2022.113
 
 2
 
 790.506
 
-i.
-j.
-k.
+g.
 
+Förderung von naturnahen, stufig aufgebauten Waldrändern, Felgehölzen
+und Kleinstrukturen wie Gebüsche, Ast- und Steinhaufen;
+Erhaltung und Förderung von artenreichen, extensiv genutzten Magerwiesen;
 Erhaltung und Förderung des Fliessgewässers in naturnahem Zustand;
 Erhaltung und Förderung des Laichgewässers für die Amphibien;
 Erhaltung und Förderung der seltenen und der geschützten Tier- und
-Pflanzenarten.
+Pflanzenarten, insbesondere der Alt- und Totholz bewohnenden Arten,
+der Arten der Licht- und Felsstandorte, der Waldränder und der Magerwiesen sowie der Arten der Roten Listen, insbesondere Vögel, Amphibien, Reptilien, Schmetterlinge und Orchideen.
+
+h.
+i.
+j.
+k.
 
 § 3
 Schutzmassnahmen
 1
-Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-2
 Verboten sind insbesondere:
 a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
-jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen
-sind;
+Bauten, Anlagen sowie Einrichtungen jeglicher Art;
 b.
+Boden- und Terrainveränderungen, sofern sie nicht den Schutzzielen entsprechen;
+c.
 Umwandlung der Magerwiesen-Flächen in Dauerweiden, Reb- oder
 Ackerfläche;
-c.
-Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden
-oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächigeStörungen oder Schädigungen von
-Standorten seltener oder geschützter Arten;
 d.
-Campieren oder Modellfliegen;
+Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden,
+oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von
+Standorten seltener oder geschützter Arten;
 e.
-Entfachen von Feuer ausserhalb der erlaubten Feuerstellen ;
+das Durchführen von nicht bewilligten Veranstaltungen mit mehr als
+50 Personen im Wald;
 f.
-Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
+das Campieren, Lagern in Gruppen sowie Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 g.
-Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 h.
-Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10
-kWaG2) und Motorfahrzeugverkehr gemäss Artikel 15 Absatz 2 WaG3);
+das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
+Flüssigkeiten aller Art;
 i.
-Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln auf den MagerwiesenFlächen und an den Waldrändern;
+das Laufenlassen von Hunden während der Hauptbrut- und Setzzeit (1.
+April–31. Juli);
 j.
-Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen sowie
-Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
+das Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10
+kWaG2) sowie Motorfahrzeugverkehr ausser zu forstlichen Zwecken gemäss Art. 15 WaG3);
 k.
-Erstellen neuer Wald-, Maschinen- und Fusswege.
-3
-Veranstaltungen, welche das Naturschutzgebiet betreffen, können im Ausnahmefall bewilligt werden, sofern die Schutzziele nicht gefährdet oder beeinträchtigt werden.
-4
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und
-Schutzkonzept zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Bekämpfung von fremdländischen Problemarten.
-2) GS 33.486, SGS 570
+das Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeglicher Art sowie das Ausbringen von Düngemitteln;
+
+2) SGS 570
 3) SR 921.0
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 37.0942
+GS 2022.113
 
 3
 
 790.506
 
+l.
+
+das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen sowie
+das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
+m. das Erstellen neuer Wald- und Maschinenwege.
+2
+Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
+4
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen.
+5
 Nutzung und Unterhalt der bestehenden Wege und Anlagen im bisherigen
-Rahmen bleiben gewährleistet.
+Rahmen bleiben gewährleistet. Insbesondere sind die Nutzung und der Unterhalt sowie die erforderliche Sicherheitspflege der im Waldentwicklungsplan enthaltenen offiziellen Feuerstelle am Nordrand des Gebiets gewährleistet.
 6
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle, des Amtes für Wald und der
-Grundeigentümerin vorgenommen werden.
+Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald beider Basel
+und der Grundeigentümerschaft vorgenommen werden.
 7
 Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde
 sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
-5
-
+8
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
+Schutzbestimmungen bewilligen.
 § 4
+Bewilligungen
+1
+Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt
+werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+2
+Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
+wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
+Basel zuständig. Für Veranstaltungen im Offenland erteilt der Gemeinderat die
+Bewilligung im Einverständnis mit der kantonalen Naturschutzfachstelle.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.113
+
+4
+
+790.506
+
+§ 5
 Aufsicht, Pflege und Unterhalt
 1
-Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
-Amt für Wald beider Basel und der Grundeigentümerin für die Betreuung und
-Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes vom
-20. November 19914) über den Natur- und Landschaftsschutz.
+Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit dem Amt
+für Wald beider Basel, der Grundeigentümerschaft und den Bewirtschaftern für
+die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28
+des Gesetzes über den Natur- und Landschaftsschutz vom 20. November 19914). Die verantwortlichen Stellen können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon Dritten übertragen. Der Kanton behält
+dabei die Oberaufsicht.
 2
-Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
-übertragen werden.
+Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. Die den
+Schutzzielen entsprechende Pflege der Offenlandbereiche wird mittels Bewirtschaftungsvereinbarungen sichergestellt. In gegenseitigem Einverständnis
+können Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
 3
-Das Nutz- und Schutzkonzept vom 26. November 2010 für die Wald-Naturschutzgebiete «Wil, Leisenberg, Rehhag, Hangelimatt, Zwischenflüe, Gugger»,
-Gemeinden Oberdorf und Niederdorf, mit der dazugehörigen Abgeltungsberechnung, bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. Die Schutzziele sind nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerin zu überprüfen und
-bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die
-nächste Periode zu entrichten. Für die im Nutz- und Schutzkonzept festgelegten Teilflächen mit Nutzungsverzicht (Altholzinseln) gelten die Schutzziele mindestens 50 Jahre.
+Das Nutz- und Schutzkonzept vom 26. November 2010 für die Wald-Naturschutzgebiete «Wil», «Leisenberg», «Rehhag», «Hangelimatt», «Zwischenflüe», «Gugger», Gemeinden Oberdorf und Niederdorf, mit der zugehörigen
+Abgeltungsberechnung sowie die Erweiterung des Nutz- und Schutzkonzepts
+und der Abgeltungsberechnung für das Wald-Naturschutzgebiet Mittelwald
+«Brunnenstig» vom 20. Januar 2022 bilden die Grundlage für Nutzung, Pflege
+und Unterhalt des geschützten Gebiets. Die Schutzziele sind nach 25 Jahren
+von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu
+ermitteln und für die nächste Periode zu entrichten.
 4
-Die den Schutzzielen entsprechende Pflege der Offenlandbereiche ist mittels
-Bewirtschaftungsvereinbarungen sicherzustellen.
-5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-§ 5
+§ 6
 Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+§ 7
+Waldareal
+1
+Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
 
-4) GS 31.59, SGS 790
+4) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 37.0942
+GS 2022.113
 
-4
+5
 
 790.506
 
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-2
-
-§ 6
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareals gelten die Grundsätze
-des naturnahen Waldbaus.
-2
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplans in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
-§ 7
+§ 8
 Jagd
 1
 Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
 gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
 2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
 verjüngt werden können.
-§ 8
+§ 9
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Amt
-für Wald beider Basel oder die kantonale Naturschutzfachstelle die Herstellung
-des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine
-solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die
-notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
-§ 9
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Juli 2012 in Kraft.
+Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
+verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
+Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
+durchführen zu lassen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 37.0942
-
-790.506
-
-5
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.06.2012
-
-01.07.2012
-
-Erlass
-
-Erstfassung
-
-GS 37.0942
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0942
+GS 2022.113
 
 790.506
 
 6
 
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+29.11.2022
+
+22.12.2022
+
+Erlass
+
+Erstfassung
+
+GS 2022.113
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.113
+
+790.506
+
+7
+
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -253,14 +280,33 @@ Publiziert mit
 
 Erlass
 
-12.06.2012
+29.11.2022
 
-01.07.2012
+22.12.2022
 
 Erstfassung
 
-GS 37.0942
+GS 2022.113
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 37.0942
+GS 2022.113
+
+Vom Regierungsrat des Kantons Basel-Landschaft
+genehmigt
+
+mit Beschluss Nr. 2022-1775 vom 29. November 2022
+
+Die Landschreiberin:
+
+_________________________________________
+
+Naturschutzgebiet "Zwischenflüe-Brunnenstig",
+Lampenberg und Niederdorf
+
+Legende
+Perimeter Naturschutzgebiete
+
+Format: A4
+
+VGD, LZE, Abt. NL, 27.4.2022 / pf
