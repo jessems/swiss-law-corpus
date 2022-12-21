@@ -3,106 +3,278 @@ jurisdiction: "BL"
 number: "790.418"
 title: "Verordnung über das Naturschutzgebiet «Dürstelberg», Langenbruck"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.418/versions/682/show_as_json"
+version: "2022-12-22"
+source: "https://www.lexfind.ch/tolv/252662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3972"
-format: "lexwork"
+format: "pdf"
 ---
+
+1
 
 790.418
 
-Verordnung<br>über das Naturschutzgebiet «Dürstelberg», Langenbruck
+Verordnung
+über das Naturschutzgebiet «Dürstelberg», Langenbruck
+Vom 29. November 2022 (Stand 22. Dezember 2022)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
+20. November 19911),
+beschliesst:
+§ 1
+Schutzgebiet
+1
+Das Naturschutzgebiet «Dürstelberg», Gemeinde Langenbruck, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der
+geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus Teilflächen der Parzellen Nr. 430, 431 und 432 des Grundbuchs
+Langenbruck.
+2
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+einen integralen Bestandteil dieser Verordnung bildet und auf dem Geoportal
+des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche
+des Naturschutzgebiets besteht aus Wald und beträgt 64,03 ha.
+§ 2
+Schutzziele
+1
+Für das Naturschutzgebiet gelten folgende Schutzziele:
+a.
+Erhaltung als ungenutztes und unberührtes Waldgebiet (Totalwaldreservat) mit eigendynamischer Waldentwicklung sowie als Lebensraum für
+störungsempfindliche und für Alt- und Totholz bewohnende Arten;
+b.
+Erhaltung und Förderung von naturnahen, stufig aufgebauten Waldrändern;
+c.
+Erhaltung und Förderung der seltenen und der geschützten Tier- und
+Pflanzenarten, insbesondere der Arten ungestörter Rückzugsgebiete und
+der Waldränder sowie Arten der Roten Listen, insbesondere Vögel, Reptilien und Tagfalter.
+§ 3
+Schutzmassnahmen
+1
+Verboten sind insbesondere:
+a.
+Bauten, Anlagen sowie Einrichtungen jeglicher Art;
+1) SGS 790
 
-Vom 27.05.1997 (Stand 01.01.2007)
+* Änderungstabellen am Schluss des Erlasses
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf §12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz beschliesst:
+GS 2022.112
 
-###### § 1 Schutzgebiet
+2
 
-<sup>1</sup> Das Gebiet «Dürstelberg» Langenbruck, bestehend aus Parzelle Nr. 432, im Eigentum der Bürgergemeinde Langenbruck, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+790.418
 
-<sup>2</sup> Der Perimeter des Schutzgebietes ist im beiliegenden Plan festgelegt. Dieser Plan kann bei der kantonalen Naturschutzfachstelle eingesehen werden.
+b.
 
-<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 52,85 ha.
+Boden- und Terrainveränderungen, sofern sie nicht den Schutzzielen entsprechen;
+c.
+Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden,
+oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von
+Standorten seltener oder geschützter Arten;
+d.
+das Durchführen von nicht bewilligten Veranstaltungen mit mehr als
+50 Personen;
+e.
+das Verlassen der Wege oder Betreten mit Hunden;
+f.
+das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
+g.
+das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
+h.
+das Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10
+kWaG2) und Waldentwicklungsplan sowie Motorfahrzeugverkehr ausser
+zu forstlichen Zwecken gemäss Art. 15 WaG3);
+i.
+das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
+Flüssigkeiten aller Art;
+j.
+das Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeglicher Art sowie das Ausbringen von Düngemitteln;
+k.
+das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen sowie
+das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
+l.
+das Erstellen neuer Wald- und Maschinenwege.
+2
+Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
+4
+Nutzung und Unterhalt der bestehenden Wege, Bauten und Anlagen bleiben
+unter Beachtung der Schutzziele im bisherigen Rahmen gewährleistet. Die
+Rechte der Grundeigentümerschaft bezüglich Eigengebrauchs bleiben unter
+Beachtung der Schutzziele im bisherigen Rahmen gewährleistet.
+5
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen.
 
-###### § 2 Schutzziel
+2) SGS 570
+3) SR 921.0
 
-<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
+* Änderungstabellen am Schluss des Erlasses
 
-- a. Erhaltung des Gebietes als Waldreservat mit unbeeinflusster Waldentwicklung;
-- b. Erhaltung unerschlossener Waldflächen, als Rückzugsgebiete für störungsempfindliche Tierarten;
-- c. Erhaltung und Förderung stufig aufgebauter Waldränder in den Randbereichen zur Verbesserung der Steinschlagschutzfunktion und als Lebensraum seltener Tier- und Pflanzenarten.
+GS 2022.112
 
-###### § 3 Schutzmassnahmen
+3
 
-<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+790.418
 
-<sup>2</sup> Verboten sind insbesondere:
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald beider Basel
+und der Grundeigentümerschaft vorgenommen werden.
+7
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
+Schutzbestimmungen bewilligen.
+6
 
-- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen, sofern diese nicht im Schutzkonzept vorgesehen sind;
-- b. Eingriffe jeglicher Art mit Ausnahme der Waldrandpflege;
-- c. Entfachen von Feuer ohne Bewilligung;
-- d. Campieren, Lagern in Gruppen, Modellfliegen, Klettern sowie Durchführen von sportlichen Veranstaltungen;
-- e. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-- f. Verlassen der Wege, Reiten oder Betreten mit Hunden;
-- g. Verwenden von chemischen Schädlingsbekämpfungsmitteln;
-- h. Befahren mit Mountainbikes oder Motorfahrzeugen ohne Berechtigung;
-- i. Pflücken, Ausgraben oder Ansiedeln von Pflanzen, Sammeln von Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- j. Erstellen neuer Wald- und Maschinenwege;
-- k. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, sofern dies im Nutzungs- und Pflegekonzept nicht vorgesehen ist.
+§ 4
+Bewilligungen
+1
+Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt
+werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+2
+Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
+wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
+Basel zuständig.
+§ 5
+Aufsicht, Pflege und Unterhalt
+1
+Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der
+Einwohnergemeinde Langenbruck, dem Amt für Wald beider Basel, der Grundeigentümerschaft und den Bewirtschaftern für die Betreuung und Pflege des
+Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes über den Naturund Landschaftsschutz vom 20. November 19914). Die verantwortlichen Stellen
+können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon
+Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
+2
+Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
+übertragen werden.
+3
+Das Schutzkonzept Dürstelberg vom 25. November 1996 und die darauf basierende Erweiterung «Wald-Naturschutzgebiet Dürstelberg, Langenbruck,
+Grundlagen zur Berechnung der Abgeltungen» vom 12. Oktober 2021 und
+8. März 2022 bilden die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. Die Schutzziele sind nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen
+und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist
+die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die
+nächste Periode zu entrichten. Für die Reservatsfläche mit Nutzungsverzicht
+(Totalwaldreservat) gelten die Schutzziele mindestens 50 Jahre.
 
-<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Schutzkonzept.
+4) SGS 790
 
-###### § 4 Aufsicht, Pflege und Unterhalt
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Aufsicht, Pflege und Unterhalt obliegen dem Grundeigentümer in Zusammenarbeit mit dem Forstamt beider Basel und der kantonalen Naturschutzfachstelle.
+GS 2022.112
 
-<sup>2</sup> Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+4
 
-<sup>3</sup> Das Schutzkonzept Dürstelberg vom 25. November 1996 bildet die Grundlage für den Schutz und den Unterhalt des Gebietes.
+790.418
 
-###### § 5 Haftung
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+4
 
-<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege des Naturschutzgebietes sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+§ 6
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege des Naturschutzgebiets sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen des Naturschutzgebiets oder bei Gewässerverunreinigungen.
+§ 7
+Waldareal
+1
+Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
+§ 8
+Jagd
+1
+Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
+gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
+2
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+§ 9
+Übertretungen
+1
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+2
+Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
+verfügen. Wird eine solche Anordnung nicht befolgt, ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 
-<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen des Naturschutzgebietes oder bei Gewässerverunreinigungen.
+* Änderungstabellen am Schluss des Erlasses
 
-###### § 6 Waldareal
+GS 2022.112
 
-<sup>1</sup> Das Schutzkonzept „Dürstelberg» bildet die Grundlage für den Schutz und den Unterhalt des Gebietes. Schutzziele und Schutzmassnahmen sind im Rahmen der nächsten Revision des Waldwirtschaftsplanes in die forstliche Planung zu integrieren.
+790.418
 
-###### § 7 Veränderungen im Schutzgebiet
+5
 
-<sup>1</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
-###### § 8 Jagd
+Inkraft seit
 
-<sup>1</sup> Die Jagd bleibt im bisherigen Rahmen gewährleistet. Der Wildbestand ist so zu regulieren, dass sich die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen im Rahmen der natürlichen Walddynamik verjüngen können.
+Element
 
-###### § 9 Übertretungen
+Wirkung
 
-<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. \*
+Publiziert mit
 
-<sup>2</sup> Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die Naturschutzfachstelle befugt, die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
+29.11.2022
 
-###### § 10 Inkrafttreten
+22.12.2022
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 1997 in Kraft.
+Erlass
 
-GS 32.835
+Erstfassung
 
-# Änderungstabelle - Nach Beschlussdatum
+GS 2022.112
 
-| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| 27.05.1997 | 01.07.1997 | Erlass | Erstfassung | GS 32.835 |
-| 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
+* Änderungstabellen am Schluss des Erlasses
 
-# Änderungstabelle - Nach Paragraf
+GS 2022.112
 
-| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| Erlass | 27.05.1997 | 01.07.1997 | Erstfassung | GS 32.835 |
-| § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
+790.418
 
-[^1]: GS 31.59, SGS 790
+6
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+29.11.2022
+
+22.12.2022
+
+Erstfassung
+
+GS 2022.112
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.112
+
+Dürstelberg (2022)
+
+Dürstelberg (1997)
+
+Vom Regierungsrat des Kantons Basel-Landschaft
+genehmigt
+
+Naturschutzgebiet "Dürstelberg", Langenbruck
+
+mit Beschluss Nr. 2022- 1774 vom 29. November 2022
+
+Legende
+Perimeter Naturschutzgebiete
+
+Die Landschreiberin:
+
+Totalwaldreservat (>5ha)
+
+Format: A4
+
+Altholzinsel (<5ha)
+
+_________________________________________
+VGD, Ebenrain, Abt. NL, 27.04.2022 / pf
