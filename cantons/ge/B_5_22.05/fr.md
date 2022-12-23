@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 22.05"
 title: "Règlement d’application de l’article 23 de la loi instituant la Caisse de prévoyance de l’Etat de Genève"
 lang: "fr"
-version: "2022-08-31"
-source: "https://www.lexfind.ch/tolv/220775/fr"
+version: "2022-12-24"
+source: "https://www.lexfind.ch/tolv/224691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31943"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituan
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2022
+Dernières modifications au 24 décembre 2022
 
 Règlement d’application de
 l’article 23 de la loi instituant la
@@ -108,8 +108,7 @@ Appointée ambulancière et appointé ambulancier (Aéroport)
 Appointée sapeuse-pompière professionnelle et appointé sapeurpompier professionnel (Aéroport)
 Assistante de vol – ambulancière et assistant de vol – ambulancier
 Assistante et assistant en soins et santé communautaire
-Assistante et assistant sécurité publique 3
-Assistante et assistant sécurité publique 4
+Agente et agent de sécurité publique armé(7)
 Assistante et assistant technique stérilisation
 Buandière / blanchisseuse et buandier / blanchisseur
 Cantonnière et cantonnier
@@ -121,12 +120,10 @@ Chargée et chargé de conduite et d'exploitation, niv. II (exploitation
 Aïre)
 Chauffeuse ambulancière et chauffeur ambulancier
 Chauffeuse et chauffeur poids lourds
+Cheffe et chef de groupe des gardes de l'environnement
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 5 22.05: Règlement d’application de l’article 23 de la loi instituant la Caisse de ...
-Cheffe et chef de groupe assistante et assistant de sécurité
-publique 3
-Cheffe et chef de groupe des gardes de l'environnement
 Cheffe et chef d'équipe entretien (Aéroport)
 Cheffe et chef d'équipe horticole (Aéroport)
 Conductrice et conducteur balayeuse/gros engins
@@ -171,6 +168,8 @@ Modifications :
 4. n.t. : annexe
 5. n.t. : annexe
 6. n.t. : annexe
+7. n.t. : annexe (ligne 24);
+a. : annexe (ligne 25, ligne 35)
 
 Date
 d'adoption
@@ -188,6 +187,7 @@ vigueur
 21.06.2017
 24.06.2020
 24.08.2022
+21.12.2022
 
 01.01.2014
 30.07.2014
@@ -195,5 +195,6 @@ vigueur
 28.06.2017
 01.07.2020
 31.08.2022
+24.12.2022
 
 Source SILGENEVE PUBLIC, 3
