@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/220680/fr"
+version: "2022-12-24"
+source: "https://www.lexfind.ch/tolv/224679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05: Loi sur la police (LPol)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 24 décembre 2022
 
 Loi sur la police
 (LPol)
@@ -41,7 +41,10 @@ dont elle reflète la diversité. Sa devise est : protéger et servir.
 2 En tout temps, le personnel de la police donne l’exemple de l’honneur, de l’impartialité, de la dignité et du
 respect des personnes et des biens. Il manifeste envers ses interlocuteurs le respect et l’écoute qu’il est
 également en droit d’attendre de leur part.
-3 Sauf dispositions légales contraires, la police est chargée des missions suivantes :
+3 L’action policière comprend l’activité de police administrative et de sécurité, ainsi que l’activité de police
+judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de
+procédure pénale; CPP), d’autre part.(7)
+4 Sauf dispositions légales contraires, la police est chargée des missions suivantes :
 a) assurer l’ordre, la sécurité et la tranquillité publics;
 b) prévenir la commission d’infractions et veiller au respect des lois, en particulier selon les priorités émises
 conjointement par le Conseil d’Etat et le Ministère public;
@@ -49,7 +52,7 @@ c) exercer la police judiciaire;
 d) exécuter les décisions des autorités judiciaires et administratives;
 e) coordonner les préparatifs et la conduite opérationnelle en cas de situation exceptionnelle en vue de
 protéger la population, les infrastructures et les conditions d’existence;
-f) exercer les actes de police administrative qui ne sont pas dévolus à d’autres autorités.
+f) exercer les actes de police administrative qui ne sont pas dévolus à d’autres autorités.(7)
 
 Section 2
 
@@ -62,111 +65,71 @@ population et de la santé(6) (ci-après : département).
 2 Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police
 judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de
 procédure pénale; CPP).
-Art. 3
-Conseil consultatif de sécurité
-1 Au début de chaque législature, le Conseil d’Etat nomme, sur proposition du chef du département, un conseil
-consultatif de sécurité composé de 11 à 15 membres reconnus pour leurs compétences et leur représentativité
-de la société civile.
-2 Le conseil consultatif de sécurité est notamment investi des tâches suivantes :
-a) observer les évolutions sociétales et leurs conséquences sur la sécurité;
-b) identifier les attentes et les besoins de la population;
-c) contribuer, par son analyse et son engagement, au renforcement des actions de prévention de la
-criminalité;
-d) faire part de recommandations sur l’orientation stratégique de l’action de la police, sur ses développements
-et adaptations.
-3 Le conseil consultatif de sécurité fait rapport au Conseil d’Etat.
-4 Le fonctionnement du conseil consultatif de sécurité et les moyens mis à sa disposition font l’objet d’un
-règlement du Conseil d’Etat.
+Art. 3(7)
+Priorité du service à la population
+La police est en tout temps organisée et le personnel de police attribué de façon à assurer de façon prioritaire
+une présence effective et une action au service de la population.
+Art. 4(7)
+Organisation et hiérarchie
+1 La hiérarchie policière est pyramidale.
+2 La police est dirigée par une commandante ou un commandant de la police, nommé par le Conseil d’Etat.
+Art. 5(7)
+Equipement
+Les membres du personnel de la police sont équipés et, cas échéant, armés, aux frais de l’Etat.
 Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 05: Loi sur la police (LPol)
-
-Art. 4
-Organisation militaire
-1 La police est organisée militairement.
-2 Elle est dirigée par un commandant de la police (ci-après : commandant) nommé par le Conseil d’Etat.
-Art. 5
-Equipement
-Les membres du personnel de la police sont armés et équipés aux frais de l’Etat.
 
 Section 3
 
 Organisation structurelle
 
-Art. 6
+Art. 6(7)
 Composition de la police
-La police comprend :
-a) les services d’appui que sont :
-1° la direction des services d’état-major,
-2° la direction de la stratégie,
-3° la direction des ressources humaines,
-4° la direction du support et de la logistique,
-5° la direction des finances;
-b) les services opérationnels que sont :
-6° la direction des opérations,
-7° police-secours,
-8° la police judiciaire,
-9° la police de proximité,
-10° la police internationale,
-11° la police routière;
-c) les commissaires de police.
-Art. 7
+1 La police, dirigée par une commandante ou un commandant, est formée des deux corps suivants :
+a) la gendarmerie; et
+b) la police judiciaire.
+2 Les services d’appuis, placés sous l'autorité du chef d'état-major, facilitent l’action de la police et sont
+composés de :
+a) la direction des services d'état-major;
+b) la direction de la stratégie;
+c) la direction des ressources humaines;
+d) la direction du support et de la logistique;
+e) la direction des finances.
+3 Les commissaires de police forment un service transversal.
+4 L’état-major appuie la commandante ou le commandant dans la conduite de l’action de la police.
+Art. 7(7)
+Commandement
+La commandante ou le commandant dispose d’un état-major composé des cheffes ou des chefs de la
+gendarmerie et de la police judiciaire, ainsi que d’une représentante ou d’un représentant des services d’appui.
+Art. 8(7)
 Tâches communes
-Tous les services opérationnels :
+Toutes les policières et tous les policiers :
 a) agissent de leur propre initiative ou sur réquisition du Ministère public (art. 2, al. 2);
 b) interviennent en cas de flagrant délit;
 c) assurent le traitement judiciaire des infractions.
-Art. 8
-Direction des opérations
-La direction des opérations :
-a) collecte, exploite et diffuse le renseignement;
-b) planifie et dirige les opérations de police impliquant plusieurs services ou concernant les événements
-majeurs; elle peut à cet effet disposer de l’ensemble des services de police;
-c) assure des missions et interventions ponctuelles de prévention des infractions et de maintien de l’ordre et
-de la sécurité publics; elle engage en outre la force d’appui opérationnel des autres services de la police.
-Art. 9
-Police-secours
-1 Police-secours assure en tout temps et en tout lieu les interventions d’urgence nécessaires pour garantir la
-sécurité publique et pourvoir à la protection des personnes et des biens.
-2 Par sa présence visible, police-secours assure en outre une action permanente de prévention des infractions.
-Art. 10
-Police judiciaire
-1 La police judiciaire élucide les crimes et délits qui, en raison de leur gravité ou de leur complexité, nécessitent
-un travail d’enquête approfondi.
+Art. 9(7)
+Policières et policiers
+Est policière ou policier au sens de la présente loi le détenteur d’un brevet fédéral de policier, habilité à assumer
+l’entier des prérogatives définies à l’article 1, alinéa 3, de la présente loi.
+Art. 10(7) Gendarmerie
+1 La gendarmerie assure auprès de la population une présence effective et préventive, et assume les
+prérogatives répressives prévues par la loi, notamment dans les domaines de la circulation, du secours
+d’urgence et de la proximité.
+2 Elle assure en outre la sécurité des personnes, des biens et des lieux en lien avec les activités diplomatiques,
+consulaires et plus généralement internationales de Genève, ainsi que celle du site aéroportuaire.
+3 Les postes de police concrétisent l’ancrage territorial de la gendarmerie.
+4 Les gendarmes accomplissent en principe leurs missions en uniforme.
+Art. 11(7) Police judiciaire
+1 La police judiciaire élucide notamment les crimes et délits qui, en raison de leur gravité, de leur récurrence ou
+de leur complexité, nécessitent un travail d’enquête approfondi.
 2 A cet effet, la police judiciaire recourt notamment à la recherche et à l’analyse du renseignement opérationnel.
-3 La police judiciaire contribue en outre au maintien de l’ordre public dans des domaines spécifiques et traite
-les affaires transmises par les autres services de la police.
-Art. 11
-Police de proximité
-1 Par sa visibilité et ses partenariats durables avec la population et l’ensemble des institutions publiques et
-privées, notamment les communes, la police de proximité assure la prévention de la criminalité, selon les
-spécificités sociétales de chacun des secteurs dans lesquels elle est déployée.
-2 La police de proximité contribue à la cohésion sociale et procède par une approche de résolution de
-problèmes. Elle assure en outre la récolte du renseignement.
-3 Les postes de police concrétisent l’ancrage territorial de la police de proximité.
-Source SILGENEVE PUBLIC, 2
-
-rsGE F 1 05: Loi sur la police (LPol)
-Art. 12
-Police internationale
-1 La police internationale assure la sécurité des personnes, des biens et des lieux en lien avec les activités
-diplomatiques, consulaires et plus généralement internationales de Genève, ainsi que celle du site
-aéroportuaire.
-2 La police internationale accomplit les missions qui lui sont déléguées par la Confédération dans certains
-domaines de spécialisation, notamment en matière de migration.
-Art. 13
-Police routière
-1 La police routière assure la sécurité des usagers des voies de circulation, surveille le trafic, et contribue à la
-fluidité de celui-ci.
-2 La police routière mène des actions de prévention et de dissuasion.
-Art. 14
-Commissaires de police
-Les commissaires de police sont chargés de la réponse d’urgence et de la prise de décisions en matière
-d’événements concernant la police, ainsi qu’en matière de procédure pénale et administrative.
-Art. 15
-Personnel en uniforme
-Police-secours, la police de proximité, la police internationale et la police routière constituent des services de
-gendarmerie dont le personnel, sauf dispositions contraires, porte l’uniforme.
+3 Les inspectrices et inspecteurs de la police judiciaire accomplissent leurs missions en tenue civile.
+Art. 12(7) Commissaires de police
+Les commissaires de police sont notamment chargés de la réponse d’urgence et de la prise de décisions en
+matière d’événements concernant la police, ainsi qu’en matière de procédure pénale et administrative. Ils
+exécutent des tâches de police judiciaire.
+[Art. 13, 14, 15](7)
 
 Section 4
 
@@ -178,6 +141,9 @@ Principe et extension
 2 En vertu de traités ou d’accords internationaux, de la législation fédérale, de concordats intercantonaux ou de
 conventions, elle est appelée à intervenir à l’extérieur du territoire cantonal et à collaborer avec d’autres forces
 de police, y compris pour des faits qui ne concerneraient pas le territoire genevois.
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 1 05: Loi sur la police (LPol)
 Art. 17
 Collaborations internationales, nationales et intercantonales
 Le département veille au développement de collaborations avec le réseau national de sécurité et les forces de
@@ -203,25 +169,23 @@ dispositions d’application.
 Art. 19
 Personnel
 1 La police comprend 3 catégories de personnel :
-a) les policiers;
-b) les assistants de sécurité publique;
-c) le personnel administratif.
-2 Le Conseil d'Etat fixe, en fonction des bassins de populations concernés, les effectifs nécessaires aux services
-opérationnels pour accomplir leurs missions respectives, telles qu'elles résultent de la présente loi.
+a) les gendarmes;
+b) les inspectrices et inspecteurs de la police judiciaire;
+c) le personnel non policier, y compris les agentes et agents de sécurité publique. (7)
+2 Le Conseil d’Etat fixe, en fonction des bassins de population concernés, les effectifs policiers nécessaires
+pour que la police accomplisse ses missions telles qu’elles résultent de la présente loi. (7)
 3 Le statut des assistants de sécurité publique ainsi que du personnel administratif doté de pouvoirs d’autorité
 fait l’objet d’un règlement du Conseil d’Etat.
 4 A titre exceptionnel et pour une durée limitée, la police peut conclure des contrats de mandat auprès
 d'entreprises spécialisées pour effectuer des tâches spécifiques ou techniques.
 Art. 20
-Commission du personnel
+Dialogue social(7)
 1 Il est institué une commission du personnel dont les membres représentent équitablement les intérêts de
 l’ensemble de celui-ci.
-Source SILGENEVE PUBLIC, 3
-
-rsGE F 1 05: Loi sur la police (LPol)
 2 Le Conseil d’Etat fixe le nombre des membres de la commission, les modalités de l’élection à celle-ci et son
-
 mode de fonctionnement.
+3 Le Conseil d’Etat et les organisations représentatives des membres du personnel de la police se rencontrent
+au minimum chaque trimestre lors de séances paritaires.(7)
 
 Section 2
 
@@ -232,11 +196,7 @@ Disponibilité
 1 Pour les besoins du service, l’autorité peut faire appel en tout temps au personnel de la police. Celui-ci
 intervient conformément aux instructions reçues, même si ses membres ne sont pas de service.
 2 En cas de nécessité, le département peut momentanément suspendre tous les congés et jours de repos.
-Art. 22
-Port de l’uniforme
-1 Sauf dispositions contraires, le port intégral de l’uniforme par le personnel de la police qui en est équipé (art.
-15) est obligatoire dès la prise de service.
-2 Le port abusif de l’uniforme ou d’un accessoire de l’équipement est interdit.
+Art. 22(7)
 Art. 23
 Activité hors service
 1 Les membres du personnel de la police ne peuvent exercer une activité incompatible avec la dignité de leur
@@ -244,7 +204,7 @@ fonction ou qui peut porter préjudice à l’accomplissement des devoirs de ser
 2 Ils ne peuvent exercer aucune activité rémunérée sans l’autorisation du chef du département.
 Art. 24
 Devoir de réserve et obligation de secret
-1 Le personnel de la police est tenu à un strict devoir de réserve.
+1 Le personnel de la police est tenu au devoir de réserve. (7)
 2 Il est tenu au secret pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans
 la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles,
 du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
@@ -252,11 +212,17 @@ du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les comm
 de garder le silence sur les faits qui parviennent à leur connaissance dans l’exercice de leur activité officielle,
 est réservé.
 4 L’obligation de garder le secret subsiste après la cessation des rapports de service.
+Source SILGENEVE PUBLIC, 3
+
+rsGE F 1 05: Loi sur la police (LPol)
 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre
+
 1937, sans préjudice du prononcé de sanctions disciplinaires.
 6 Le chef du département est l’autorité compétente pour lever le secret de fonction.
 7 Dans ses rapports avec les autres autorités de poursuite pénale et avec les tribunaux, au sens des articles 12
 et 13 du code de procédure pénale, le personnel de la police n’est pas tenu au secret de fonction.
+8 Sous réserve de l’alinéa 7, le Conseil d’Etat et son administration n’ont aucun accès aux données et au
+contenu des dossiers en lien avec l’activité de police judiciaire.(7)
 Art. 25
 Taux d’occupation minimum
 Les policiers ne sont pas autorisés à exercer une activité à temps partiel correspondant à moins de 50% de
@@ -286,9 +252,6 @@ Obsèques
 L’Etat prend en charge les frais d’obsèques des membres du personnel de la police lorsqu’ils décèdent dans
 l’accomplissement de leurs fonctions. L’organisation de la cérémonie est arrêtée d’un commun accord entre les
 proches du défunt et la police.
-Source SILGENEVE PUBLIC, 4
-
-rsGE F 1 05: Loi sur la police (LPol)
 
 Section 4
 
@@ -299,8 +262,9 @@ Conditions d’admission
 Le département fixe les conditions d’entrée dans la police.
 Art. 31
 Formation et développement personnel
-1 Une école de formation est organisée pour les candidats aux fonctions de policier et d’assistant de sécurité
-publique.
+1 Une école de formation cantonale est organisée dans le canton de Genève, par la police, pour les candidats,
+d’une part, aux fonctions de gendarme et, d’autre part, à la fonction d’inspectrice ou d’inspecteur de la police
+judiciaire. Un tronc commun de formation peut être prévu.(7)
 2 A ses débuts, le candidat prend l’engagement écrit de servir dans la police durant 3 ans au moins dès sa
 nomination. S’il démissionne ou si, par sa faute, les rapports de service prennent fin avant l’expiration de ce
 délai, il est tenu de rembourser, sauf circonstances particulières, une partie des frais que sa formation a
@@ -318,6 +282,9 @@ Les policiers, les assistants de sécurité publique et les membres du personnel
 département prêtent le serment suivant avant d’entrer en fonction :
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 1 05: Loi sur la police (LPol)
 de remplir avec dévouement les devoirs de la fonction à laquelle je suis appelé;
 de suivre exactement les prescriptions relatives à mon office qui me seront transmises par mes supérieurs
 dans l’ordre hiérarchique;
@@ -334,11 +301,12 @@ Avancement
 compétences, qualités, états de services et expérience.
 3 Pour les policiers, le premier grade correspond aux appellations respectives d’inspecteur dans la police
 judiciaire et de gendarme dans les autres services.
-Art. 34
-Affectation du personnel
-Le commandant, après consultation de la direction des ressources humaines, décide de l’affectation des
-membres du personnel selon les aptitudes de ceux-ci et les besoins de la police. Il tient également compte,
-dans la mesure du possible, des souhaits des personnes concernées.
+Art. 34(7) Affectation du personnel
+1 L’état-major décide de l’affectation initiale des membres du personnel selon les aptitudes de ceux-ci et les
+besoins de la police. Il tient également compte, dans la mesure du possible, des souhaits des personnes
+concernées.
+2 L’affectation dans un autre corps au sens de l’article 6, alinéa 1, de la présente loi ne peut se faire que sur
+demande ou avec l’accord des personnes concernées.
 
 Section 5
 
@@ -356,12 +324,8 @@ a) le blâme;
 b) les services hors tour;
 c) la réduction de traitement pour une durée déterminée;
 d) la dégradation pour une durée déterminée;
-Source SILGENEVE PUBLIC, 5
-
-rsGE F 1 05: Loi sur la police (LPol)
 e) la révocation.
 2 La dégradation entraîne une diminution de traitement, la révocation entraîne la suppression de ce dernier et
-
 de toute prestation à la charge de l’Etat. Les dispositions en matière de prévoyance demeurent réservées.
 3 La responsabilité disciplinaire se prescrit par 1 an après la connaissance de la violation des devoirs de service
 et en tout cas par 5 ans après la dernière violation. La prescription est suspendue pendant la durée de l’enquête
@@ -370,20 +334,24 @@ administrative, ou de l’éventuelle procédure pénale portant sur les mêmes 
 établissements publics médicaux, du 4 décembre 1997, n’est pas applicable.
 Art. 37
 Compétence
-1 Le chef du service concerné, au sens de l’article 6, prononce le blâme; le commandant inflige les services
-hors tour.
+1 La cheffe ou le chef du corps concerné prononce le blâme; la commandante ou le commandant inflige les
+services hors tour.(7)
 2 Le chef du département est compétent pour prononcer la réduction de traitement pour une durée déterminée
 et la dégradation pour une durée déterminée; la révocation est prononcée par le Conseil d’Etat.
 Art. 38
 Procédure
 1 Le chef du département et le commandant peuvent en tout temps ordonner l’ouverture d’une enquête
 administrative. La personne intéressée en est immédiatement informée.
-2 Lors de l’enquête, la personne concernée doit être entendue par le commandant ou par un chef de service,
-au sens de l’article 6, désigné par lui. Elle est invitée à se déterminer sur les faits qui lui sont reprochés et peut
-se faire assister d’une personne de son choix.
+2 Lors de l’enquête, la personne concernée doit être entendue par la commandante ou le commandant, ou par
+sa cheffe ou son chef de corps. Elle est invitée à se déterminer sur les faits qui lui sont reprochés et peut se
+faire assister par la personne de son choix.(7)
 3 A la fin de l’enquête, les résultats de celle-ci et la sanction envisagée sont communiqués à l’intéressé afin qu’il
 puisse faire valoir ses observations éventuelles.
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 1 05: Loi sur la police (LPol)
 4 Dans l’attente d’une enquête administrative ou pour répondre aux besoins du service, la personne mise en
+
 cause peut immédiatement être libérée de son obligation de travailler.
 Art. 39
 Suspension pour enquête
@@ -422,11 +390,7 @@ est qualifié, le Conseil d’Etat peut ordonner son transfert, prioritairement 
 autre service de l’Etat, où il servira dans des conditions salariales égales ou adaptées. Dans cette éventualité,
 tout ce qui a trait à la prévoyance professionnelle est réglé conformément au règlement de la caisse de
 prévoyance.
-Source SILGENEVE PUBLIC, 6
-
-rsGE F 1 05: Loi sur la police (LPol)
 2 Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au chef du département agissant d’entente avec
-
 l’office du personnel de l’Etat.
 Art. 43
 Prestations spéciales
@@ -460,6 +424,9 @@ les mesures d’urgence indispensables.
 Section 2
 
 Légitimation
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 1 05: Loi sur la police (LPol)
 
 Art. 46
 Légitimation
@@ -503,13 +470,7 @@ identité;
 c) lorsque des raisons de sécurité le justifient.
 2 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et
 décente que possible.
-Source SILGENEVE PUBLIC, 7
-
-rsGE F 1 05: Loi sur la police (LPol)
-3 Sauf si la sécurité immédiate l’exige, les
-
-personnes fouillées ne doivent l’être que par des membres du
-
+3 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des membres du
 personnel de la police du même sexe.
 Art. 50
 Fouille de choses mobilières
@@ -538,7 +499,9 @@ précise les conditions par voie réglementaire.
 Section 6
 
 Mesure d’éloignement
+Source SILGENEVE PUBLIC, 7
 
+rsGE F 1 05: Loi sur la police (LPol)
 Art. 53
 Mesure d’éloignement
 1 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé et lui en interdire l’accès, si :
@@ -585,12 +548,7 @@ b) d’autres mesures de recherche d’information n’ont pas abouti, n’aurai
 seraient excessivement difficiles.
 2 Lors de l’observation, la police peut recourir à des enregistrements audio ou vidéo ou à d’autres moyens
 techniques.
-Source SILGENEVE PUBLIC, 8
-
-rsGE F 1 05: Loi sur la police (LPol)
-3 La
-
-poursuite d’une observation préventive ordonnée par la police au-delà d’un mois est soumise à
+3 La poursuite d’une observation préventive ordonnée par la police au-delà d’un mois est soumise à
 l’autorisation du Ministère public.(2)
 4 La police informe le Ministère public de la fin de l’observation préventive.(2)
 5 L’article 283 du code de procédure pénale s’applique par analogie. (2)
@@ -611,6 +569,9 @@ Art. 58(a) Enquête sous couverture
 1 Avant l’ouverture d’une procédure pénale et afin de détecter la préparation de crimes ou de délits ou d’en
 empêcher la commission, le Ministère public peut ordonner des enquêtes sous couverture aux conditions
 suivantes :(2)
+Source SILGENEVE PUBLIC, 8
+
+rsGE F 1 05: Loi sur la police (LPol)
 a) il existe des indices sérieux qu’un crime ou un délit visé à l’article 286, alinéa 2, du code de procédure
 pénale pourrait être commis;(2)
 b) la gravité de l’infraction considérée le justifie;
@@ -654,11 +615,7 @@ autorité compétente par laquelle ce délai est prolongé.
 Art. 62
 Organe de médiation
 1 L’organe de médiation de la police se compose du médiateur principal et de ses adjoints.
-Source SILGENEVE PUBLIC, 9
-
-rsGE F 1 05: Loi sur la police (LPol)
 2 Il est chargé :
-
 a) d’entendre les justiciables qui s’estiment lésés par l’action de la police;
 b) d’entendre les membres de la police qui s’estiment lésés dans l’exercice de leur fonction;
 c) de procéder à des tentatives de médiation;
@@ -683,6 +640,9 @@ aux émoluments et frais découlant de l’intervention des services de police.
 Art. 65
 Clause abrogatoire
 La loi sur la police, du 26 octobre 1957, est abrogée.
+Source SILGENEVE PUBLIC, 9
+
+rsGE F 1 05: Loi sur la police (LPol)
 Art. 66
 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
@@ -698,7 +658,7 @@ Modifications du 25 mai 2018
 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 francs, pour les collaborateurs qui
 remplissent l’une des conditions suivantes :
 a) policiers au bénéfice d’une lettre d’engagement au 1er janvier 2018;
-b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1er janvier 2018;
+b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
 c) policiers ayant terminé au plus tard le 31 décembre 2018 l’école de police commencée en 2017;
 d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1 er janvier 2018
 et l’entrée en vigueur du présent alinéa.(3)
@@ -707,6 +667,11 @@ d’activité.(3)
 4 Dès le 1er janvier 2019, à défaut de remplir les conditions posées à l’alinéa 2, les policiers et les assistants de
 sécurité publique de niveau 4 ne bénéficient d’aucun droit à la prise en charge de l’assurance-maladie ni au
 versement d’une indemnité.(3)
+Modifications du 3 novembre 2022
+5 Les modifications emportant une réorganisation de la police, soit les articles 4, 6, 7, 10, 19, alinéas 1 et 2,
+ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1 er juin 2023 au plus tard.(7)
+6 La modification liée au retour de la formation dans le canton de Genève, soit l’article 31, alinéa 1, doit être
+effective au 1er janvier 2025 au plus tard.(7)
 
 RSG
 
@@ -722,6 +687,18 @@ constitutionnelle de la Cour de justice
 ACST/11/2016)
 2. n. : 56/4, 56/5, 57/2, 57/3, 57/4;
 n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1
+phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
+a. : 67/2
+3. n. : 67/2, 67/3, 67/4
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+7. n. : (d. : 1/3 >> 1/4) 1/3, 20/3, 24/8, 67/5,
+67/6;
+n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1,
+19/2, 20 (note), 24/1, 31/1, 34, 37/1,
+38/2;
+a. : 13, 14, 15, 22
 
 Date
 d'adoption
@@ -742,24 +719,16 @@ vigueur
 
 01.03.2017
 
-Source SILGENEVE PUBLIC, 10
-
-rsGE F 1 05: Loi sur la police (LPol)
-phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
-a. : 67/2
-3. n. : 67/2, 67/3, 67/4
-4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-
 25.05.2018
 04.09.2018
 14.05.2019
 31.08.2021
+03.11.2022
 
 28.07.2018
 04.09.2018
 14.05.2019
 31.08.2021
+24.12.2022
 
-Source SILGENEVE PUBLIC, 11
+Source SILGENEVE PUBLIC, 10
