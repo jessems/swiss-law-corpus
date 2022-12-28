@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/222811/de"
+version: "2022-12-29"
+source: "https://www.lexfind.ch/tolv/235928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt
 510.110
 1)
 
-Vom 3. Juni 1997 (Stand 1. Juli 2022)
+Vom 3. Juni 1997 (Stand 29. Dezember 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 63 Abs. 4, 67 Abs. 2, 71 Abs. 4 und 72 Abs. 1 des Gesetzes betreffend die
 Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996 2),
@@ -119,23 +119,32 @@ Aufnahmebedingungen
 Lebensgewohnheiten, Sitten und Gebräuchen sowie mit Sprache und Recht vertraut ist und eine innere
 Verbundenheit mit der gesellschaftlichen und kulturellen Eigenart unseres Kantons beweist.
 2
-Die Vorsteherin oder der Vorsteher des zuständigen Departementes entscheidet über die Aufnahme
-von Polizeibeamtinnen und Polizeibeamten in das Polizeikorps.
+… 8)
+1
+
+§ 2a 9)
+
+Körperliche Leistungsfähigkeit
+
+Die Angehörigen des Polizeikorps müssen in einer zur polizeilichen Aufgabenerfüllung adäquaten
+körperlichen Verfassung sein.
+2
+Die Kantonspolizei legt für sportliche Betätigungen der Korpsangehörigen während der Arbeitszeit
+ein Zeitkontingent fest. Dessen Bezug erfolgt unter Berücksichtigung der betrieblichen Verhältnisse.
+3
+Die Rahmenbedingungen werden in einer Dienstvorschrift festgelegt.
 1
 
 § 3
 
 Wohnsitzpflicht
 
-…
-… 9)
+… 10)
+… 11)
 3
 Pikettdienstleistende müssen die Einsatzzentrale innert 30 Minuten, Kommandopikettdienstleistende
-innert 60 Minuten erreichen können. 10)
+innert 60 Minuten erreichen können. 12)
 1
-
-8)
-
 2
 
 § 4
@@ -143,7 +152,7 @@ innert 60 Minuten erreichen können. 10)
 Pflichten ausser Dienst
 
 Die Angehörigen des Polizeikorps nehmen auch ausserhalb des Dienstes, sofern es ihnen zumutbar
-ist, polizeiliche Handlungen vor, namentlich
+ist, polizeiliche Handlungen vor, namentlich:
 1.
 wenn eine Person unmittelbar an Leib und Leben bedroht ist;
 2.
@@ -154,60 +163,66 @@ wenn eine erhebliche Störung der öffentlichen Sicherheit und Ordnung unmittelb
 zur Beseitigung einer erheblichen Störung der öffentlichen Sicherheit und Ordnung, falls
 im Dienst befindliche Beamtinnen und Beamte nicht innert nützlicher Frist verfügbar
 sind;
-5.
-zur Unterstützung im Dienst befindlicher Polizeibeamtinnen oder Polizeibeamten, welche
-Hilfe benötigen.
+5. 13)
+zur Unterstützung im Dienst befindlicher Polizistinnen oder Polizisten, welche Hilfe benötigen.
 1
 
-§ 5
+§ 5 14)
 
-Kein Anspruch auf Beförderung
-
-Aus dem Bestehen eines Ausbildungskurses entsteht kein Anspruch auf Beförderung.
-Ein Ausbildungskurs gilt als bestanden, wenn die vorgeschriebenen Prüfungen erfolgreich abgelegt
-wurden.
-1
-2
+…
 
 § 6
 
 Probezeit und Lohnzahlung bei Entlassung oder Austritt aus der Grundausbildung
 
+1
+
 Als Probezeit gilt die ganze Dauer der Grundausbildung (24 Monate).
-Im Falle der Entlassung wird der Lohn bis zum Ende des folgenden Monats ausbezahlt; bei einem
-Austritt endet die Lohnzahlung mit dem Tag des Austritts.
-1
-2
-
-§ 7
-1
-
-Erstattung der Ausbildungskosten
-
-Die maximale Rückerstattungssumme beträgt 30'000 Franken. 11)
 
 8)
 9)
 10)
 11)
+12)
+13)
+14)
 
+Aufgehoben am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Eingefügt am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
 Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
 Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
 Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Fassung vom 22. August 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017)
+Fassung vom 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Aufgehoben am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
 
 2
 
 Polizeiverordnung
 
-§ 8
-
 510.110
 
-Bewaffnung
+Im Falle der Entlassung wird der Lohn bis zum Ende des folgenden Monats ausbezahlt; bei einem
+Austritt endet die Lohnzahlung mit dem Tag des Austritts.
+2
 
-Die Kantonspolizei bestimmt, wann der Dienst von Polizeibeamtinnen und Polizeibeamten unbewaffnet versehen werden kann.
+§ 7
+
+Erstattung der Ausbildungskosten
+
+Wird das Arbeitsverhältnis innerhalb der Verpflichtungsdauer von vier Jahren nach Abschluss der
+Grundausbildung durch Mitarbeitende der Kantonspolizei gekündigt, beträgt die Rückerstattungssumme für Polizistinnen und Polizisten 100'000 Franken und für Sicherheitsassistentinnen und Sicherheitsassistenten sowie bewaffnete Sicherheitsassistentinnen und Sicherheitsassistenten 20'000 Franken. Die Höhe der Rückerstattung richtet sich nach der geleisteten Dienstzeit und reduziert sich monatlich pro rata temporis. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. 15)
+2
+Bei einem Abbruch der Polizeiausbildung vor Abschluss der Grundausbildung ohne triftigen Grund
+sind die bis dahin entstandenen Ausbildungskosten, begrenzt auf den Maximalbetrag von 100'000
+Franken, zurückzubezahlen. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. 16)
+3
+Bei einem Abbruch der Ausbildung zur Sicherheitsassistentin und zum Sicherheitsassistenten mit
+Fachrichtung Verkehr sowie zur bewaffneten Sicherheitsassistentin bzw. zum bewaffneten Sicherheitsassistenten vor Abschluss der Grundausbildung ohne triftigen Grund sind die bis dahin entstandenen Ausbildungskosten, begrenzt auf den Maximalbetrag von 20'000 Franken, zurückzubezahlen. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. 17)
 1
+
+§ 8 18)
+
+…
 
 II. Polizeiliche Massnahmen und polizeilicher Zwang
 § 9
@@ -240,7 +255,7 @@ nachdem der Rechtsgrund für eine Auslieferungshaft, Landesverweisung oder Einre
 nachdem der Grund für die erkennungsdienstliche Behandlung entfallen ist und diese auf
 einer anderen Rechtsgrundlage beruhte.
 
-§ 10a 12)
+§ 10a 19)
 
 Vorgaben für Beratungsstellen nach § 37d PolG
 
@@ -249,14 +264,33 @@ Kalenderwoche Kontakt auf.
 2
 Sie erarbeiten gemeinsam mit dem Fachdepartement Datenschutzrichtlinien und lassen diese vom
 kantonalen Datenschutzbeauftragten prüfen.
+1
+
+15)
+16)
+17)
+18)
+19)
+
+Fassung vom 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Eingefügt am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Eingefügt am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Aufgehoben am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 11.01.2020)
+
 3
+
+Polizeiverordnung
+
+510.110
+
 Sie vernichten die im Rahmen von § 37d Abs. 2 und 3 PolG erhaltenen Informationen spätestens
 nach Ablauf von zwei Jahren seit dem letzten Datenzuwachs.
 4
 Sie liefern anonymisierte Daten zur statistischen Auswertung an das Justiz- und Sicherheitsdeparte ment.
-1
+3
 
-§ 10b 13)
+§ 10b 20)
 
 Datenbekanntgabe zum Schutz privater Rechte
 
@@ -280,19 +314,7 @@ Sicherstellung von Tieren
 Die §§ 52–56 des Polizeigesetzes finden sinngemäss auch auf die Sicherstellung von Tieren Anwendung.
 1
 
-12)
-13)
-
-Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 11.01.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-
-3
-
-Polizeiverordnung
-
 § 13
-
-510.110
 
 Publikation
 
@@ -300,7 +322,7 @@ Kann die berechtigte Person nicht erreicht werden, wird die Abholungsaufforderun
 der Verwertungsfolge im Kantonsblatt publiziert.
 1
 
-§ 13a 14)
+§ 13a 21)
 
 Kaution
 
@@ -336,12 +358,24 @@ Um Verwechslungen zu verhindern, ist es Bewilligungsinhaberinnen und -inhabern i
 ähnlich sehen.
 1
 
+20)
+21)
+
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+§ 13a eingefügt durch RRB vom 16. 12. 1997 (wirksam seit 1. 1. 1998).
+
+4
+
+Polizeiverordnung
+
 § 17
 1
 
+510.110
+
 Private Alarmanlagen
 
-Die Berechtigung für eine Aufschaltung ins Alarmsystem der Kantonspolizei setzt voraus, dass: 15)
+Die Berechtigung für eine Aufschaltung ins Alarmsystem der Kantonspolizei setzt voraus, dass: 22)
 1.
 das Schutzobjekt höchste Werte materieller oder ideeller Art vereinigt;
 2.
@@ -349,52 +383,29 @@ die Kantonspolizei über ausreichende personelle Einsatzmöglichkeiten verfügt;
 3.
 die Empfangsanlage genügende Kapazität aufweist; Objekte mit hohem Gefährdungsgrad
 haben Priorität;
-4. 16)
+4. 23)
 ein Alarmeinsatzdispositiv erarbeitet wird, das den polizeitaktischen Gegebenheiten
 Rechnung trägt;
-5. 17)
+5. 24)
 ...
 6.
 die Alarme still erfolgen; Ausnahmen können bewilligt werden:
 a)
-wenn die Alarmierung zur Kantonspolizei gestört ist, 18)
+wenn die Alarmierung zur Kantonspolizei gestört ist, 25)
 b)
 für abgelegene Objekte mit langer Anfahrtszeit,
 c)
 für speziell gefährdete Objekte, um die Aufmerksamkeit von Passanten zu erhöhen;
-19)
-7.
+7. 26)
 der Zutritt grundsätzlich durch eine Kontaktperson, welche mit den örtlichen Gegebenheiten und spezifischen Eigenheiten vertraut ist, innerhalb von 15 Minuten gewährleistet
 werden kann.
 8.
 zwischen den verschiedenen Alarmursachen:
 a)
 Einbruch,
-
-14)
-15)
-16)
-17)
-18)
-19)
-
-§ 13a eingefügt durch RRB vom 16. 12. 1997 (wirksam seit 1. 1. 1998).
-§ 17 Abs. 1 Einleitungssatz in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-§ 17 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-§ 17 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-§ 17 Abs. 1 Ziff. 7 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-
-4
-
-Polizeiverordnung
-
 b)
-c)
-
-510.110
-
 Überfall,
+c)
 technische Störung an der Übertragungsleitung
 
 unterschieden werden kann.
@@ -404,8 +415,8 @@ Bewilligung entzogen oder der Gebührenansatz progressiv ausgestaltet werden.
 3
 Die Gebühren sind in § 18 (Gebühren) aufgeführt.
 
-IIIbis. Unterstützung 20)
-§ 17a 21)
+IIIbis. Unterstützung 27)
+§ 17a 28)
 
 Unterstützung Polizeivereine
 
@@ -417,47 +428,16 @@ Die Leitung der Kantonspolizei regelt die Einzelheiten in einer Dienstvorschrift
 1
 
 IV. Kostenersatz
-§ 17b 22)
+§ 17b 29)
 1
 
 Tarif für Polizeieinsätze
 
-Der Tarif für polizeiliche Einsätze wird wie folgt festgelegt: 23)
-1. 24)
+Der Tarif für polizeiliche Einsätze wird wie folgt festgelegt: 30)
+1. 31)
 Die Grundgebühr für den Einsatz einer Mitarbeiterin oder eines Mitarbeiters der Kantonspolizei Basel-Stadt beträgt mindestens Fr. 145 pro Stunde. Für angebrochene Stunden
 wird bis 30 Minuten die Hälfte davon erhoben, darüber hinaus die volle Gebühr.
-2. 25)
-Die Gebühr ist unabhängig vom Dienstgrad und beinhaltet Inkonvenienzentschädigungen,
-die Kosten für persönliche Ausrüstung, Verpflegung und allgemeines Verbrauchsmaterial
-sowie die Kosten für kantonseigene Motorräder, Personenwagen und Kleinbusse. Kosten
-für Spezialfahrzeuge und einsatzspezifisches Material sowie Drittkosten sind hingegen
-nicht darin enthalten und werden separat in Rechnung gestellt.
-3.
-Der Stundensatz wird periodisch überprüft und dem Schweizerischen Landesindex der
-Konsumentenpreise angepasst (Stand 1. 1. 2011).
-4.
-Dieser Tarif wie auch die indexierte Anpassung gelten ebenso für allfällig pauschalierte
-Beträge in § 18.
-26)
-5.
-Die Gebühren der Kantonspolizei sind mehrwertsteuerpflichtig. Die Mehrwertsteuer wird
-bei der Rechnungsstellung entsprechend zu den Ansätzen nach Abs. 1 und §§ 18 ff addiert.
 
-§ 18
-
-Grundsätze der Gebühren und des Kostenersatzes 27)
-
-Die Kantonspolizei erhebt Gebühren für Bewilligungen und verlangt Kostenersatz für sicherheits-,
-verkehrs- und kriminalpolizeiliche Massnahmen und Einsätze, welche über die Sicherstellung der polizeilichen Grundversorgung hinausgehen. Sofern diese Verordnung keine abweichenden Regelungen
-aufstellt, werden Massnahmen und Einsätze nach effektivem Aufwand in Rechnung gestellt. 28)
-1. 29)
-…
-2. 30)
-…
-1
-
-20)
-21)
 22)
 23)
 24)
@@ -467,56 +447,130 @@ aufstellt, werden Massnahmen und Einsätze nach effektivem Aufwand in Rechnung g
 28)
 29)
 30)
+31)
 
+§ 17 Abs. 1 Einleitungssatz in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
+§ 17 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
+§ 17 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+§ 17 Abs. 1 Ziff. 7 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 Titel IIIbis eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 § 17a eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 § 17b eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+
+5
+
+Polizeiverordnung
+
+2. 32)
+
+3.
+4.
+5. 33)
+
+§ 18
+
+510.110
+
+Die Gebühr ist unabhängig vom Dienstgrad und beinhaltet Inkonvenienzentschädigungen,
+die Kosten für persönliche Ausrüstung, Verpflegung und allgemeines Verbrauchsmaterial
+sowie die Kosten für kantonseigene Motorräder, Personenwagen und Kleinbusse. Kosten
+für Spezialfahrzeuge und einsatzspezifisches Material sowie Drittkosten sind hingegen
+nicht darin enthalten und werden separat in Rechnung gestellt.
+Der Stundensatz wird periodisch überprüft und dem Schweizerischen Landesindex der
+Konsumentenpreise angepasst (Stand 1. 1. 2011).
+Dieser Tarif wie auch die indexierte Anpassung gelten ebenso für allfällig pauschalierte
+Beträge in § 18.
+Die Gebühren der Kantonspolizei sind mehrwertsteuerpflichtig. Die Mehrwertsteuer wird
+bei der Rechnungsstellung entsprechend zu den Ansätzen nach Abs. 1 und §§ 18 ff addiert.
+Grundsätze der Gebühren und des Kostenersatzes 34)
+
+Die Kantonspolizei erhebt Gebühren für Bewilligungen und verlangt Kostenersatz für sicherheits-,
+verkehrs- und kriminalpolizeiliche Massnahmen und Einsätze, welche über die Sicherstellung der polizeilichen Grundversorgung hinausgehen. Sofern diese Verordnung keine abweichenden Regelungen
+aufstellt, werden Massnahmen und Einsätze nach effektivem Aufwand in Rechnung gestellt. 35)
+1. 36)
+…
+37)
+2.
+…
+3. 38)
+…
+39)
+4.
+…
+5. 40)
+…
+41)
+6.
+…
+7. 42)
+…
+43)
+8.
+…
+1
+
+Kosten und Leistungen der Kantonspolizei, die vorwiegend im Interesse einer Drittperson von der
+Kantonspolizei vorfinanziert wurden, wie Leichentransporte oder Türöffnungen, werden nach den Bestimmungen zur Geschäftsführung ohne Auftrag (Art. 419 ff Obligationenrecht vom 30. März 1911) in
+Rechnung gestellt. Kosten staatlicher Dienstleistungserbringer werden von der Kantonspolizei nicht
+vorfinanziert. 44)
+3
+… 45)
+3bis
+Verursachte Kosten wie Materialschäden oder Reinigungskosten an polizeilicher Infrastruktur werden der verursachenden Person zusätzlich zu einem allfälligen Kostenersatz nach § 18 Abs. 1 in Rech nung gestellt. 46)
+4
+Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14b der Verordnung zum
+Gesetz über die Verwaltungsgebühren vom 20. Juni 1972. 47)
+5
+Für verkehrspolizeiliche Leistungen gelten die in der Verordnung über den Strassenverkehr
+(Strassenverkehrsverordnung, StVO) vom 17. Mai 2011 aufgeführten Gebühren. 48)
+2
+
+32)
+33)
+34)
+35)
+36)
+37)
+38)
+39)
+40)
+41)
+42)
+43)
+44)
+45)
+46)
+47)
+48)
+
 Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Aufgehoben am 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 
-5
+6
 
 Polizeiverordnung
 
-3. 31)
-4. 32)
-5. 33)
-6. 34)
-7. 35)
-8. 36)
+§ 18a 49)
 
 510.110
-
-…
-…
-…
-…
-…
-…
-
-Kosten und Leistungen der Kantonspolizei, die vorwiegend im Interesse einer Drittperson von der
-Kantonspolizei vorfinanziert wurden, wie Leichentransporte oder Türöffnungen, werden nach den Bestimmungen zur Geschäftsführung ohne Auftrag (Art. 419 ff Obligationenrecht vom 30. März 1911) in
-Rechnung gestellt. Kosten staatlicher Dienstleistungserbringer werden von der Kantonspolizei nicht
-vorfinanziert. 37)
-3
-… 38)
-3bis
-Verursachte Kosten wie Materialschäden oder Reinigungskosten an polizeilicher Infrastruktur werden der verursachenden Person zusätzlich zu einem allfälligen Kostenersatz nach § 18 Abs. 1 in Rech nung gestellt. 39)
-4
-Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14b der Verordnung zum
-Gesetz über die Verwaltungsgebühren vom 20. Juni 1972. 40)
-5
-Für verkehrspolizeiliche Leistungen gelten die in der Verordnung über den Strassenverkehr
-(Strassenverkehrsverordnung, StVO) vom 17. Mai 2011 aufgeführten Gebühren. 41)
-2
-
-§ 18a 42)
 
 Verursachen eines Polizeieinsatzes
 
@@ -532,7 +586,7 @@ Die missbräuchliche Beanspruchung polizeilicher Übermittlungseinrichtungen (z.
 bei einem Aufwand von mehr als zwei Einsatzstunden mit Fr. 290 bis Fr.1'230 in Rechnung gestellt,
 sofern ein Verschulden der Verursacherin oder des Verursachers vorliegt.
 4
-Polizeiliche Einsätze, die durch eigenes vorsätzliches oder fahrlässiges Verschulden verursacht wer den, welches unmittelbar drohende Gefährdungen oder eintretende Störungen der öffentlichen Sicherheit und Ordnung oder der Umwelt zur Folge haben, werden nach dem effektiven Aufwand in Rechnung gestellt.
+Polizeiliche Einsätze, die durch eigenes vorsätzliches oder fahrlässiges Verschulden verursacht werden, welches unmittelbar drohende Gefährdungen oder eintretende Störungen der öffentlichen Sicherheit und Ordnung oder der Umwelt zur Folge haben, werden nach dem effektiven Aufwand in Rechnung gestellt.
 5
 Für polizeiliche Einsätze, die durch Gefährdung der öffentlichen Sicherheit oder Ordnung oder Ärgerniserregung im Rauschzustand verursacht werden, werden unabhängig eines allfälligen Strafverfahrens folgende Gebühren in Rechnung gestellt:
 1.
@@ -541,52 +595,19 @@ Personen mit Polizeigewahrsam: Fr. 650;
 Personen, die für medizinische Abklärungen des Rauschzustandes (z.B. durch Sanität,
 Ärztinnen und Ärzte oder Spitäler) polizeilich begleitet werden müssen und anschliessend
 in Polizeigewahrsam genommen werden: Fr. 870;
-1
-
-31)
-32)
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-
-6
-
-Polizeiverordnung
-
 3.
-4.
-5.
-
-§ 18b 43)
-
-510.110
-
 Personen, die für medizinische Abklärungen des Rauschzustandes (z.B. durch Sanität,
 Ärztinnen und Ärzte oder Spitäler) polizeilich begleitet werden müssen ohne anschliessenden Polizeigewahrsam: nach effektivem Aufwand;
+4.
 Unmündige Personen mit Rauschsymptomen, bei welchen die Obhutsberechtigten ihrer
 fürsorglichen Pflicht nicht nachkommen: Fr. 510;
+5.
 Allfällig anfallende Drittkosten, wie medizinische Leistungen, werden separat durch den
 Leistungserbringer in Rechnung gestellt.
+1
+
+§ 18b 50)
+
 Alarmwesen
 
 Die Kantonspolizei erhebt für private Sicherungseinrichtungen zur direkten Alarmierung der
@@ -602,14 +623,14 @@ Die Gebühr nach Ziff. 2 beinhaltet die jährliche Aufschaltgebühr sowie die St
 diese Stammdatenpflege überdurchschnittlich beansprucht, so kann die Kantonspolizei den effektiven
 Aufwand in Rechnung stellen.
 3
-Für private Sicherheitseinrichtungen, die nicht direkt bei der Kantonspolizei angeschlossen sind,
-sondern über einen privaten Sicherheitsdienstleister bewirtschaftet werden, wird im Falle eines Fehlalarms für das Erstellen des Einsatzdispositivs eine Gebühr von Fr. 300 erhoben.
+Für private Sicherheitseinrichtungen, die nicht direkt bei der Kantonspolizei angeschlossen sind, wird
+im Falle eines Fehlalarms für das Erstellen des Einsatzdispositivs eine Gebühr von Fr. 300 erhoben. 51)
 4
 Im Falle eines Fehlalarms wird zusätzlich zu allfälligen Gebühren nach Abs. 1 und 3 eine Gebühr
 nach § 18a Abs. 1 erhoben.
 2
 
-§ 18c 44)
+§ 18c 52)
 1
 
 Bewilligungen
@@ -618,16 +639,33 @@ Für polizeiliche Bewilligungen werden folgende Gebühren erhoben:
 1.
 Abschuss-, Schiess-, Spreng- und Feuerwerksbewilligungen nach § 66a PolG: je nach
 Aufwand Fr. 30 bis 435;
+
+49)
+50)
+51)
+52)
+
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+Fassung vom 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
+
+7
+
+Polizeiverordnung
+
 2.
+3.
+
+§ 18d 53)
+
+510.110
+
 Bewilligungen für Dienstleistungen im Sicherheitsbereich (§ 62 Abs. 5 PolG): je nach
 Aufwand Fr. 360 bis 580;
-3.
 Abklärung der Handlungsfähigkeit und des Leumunds für Gesuchstellende einer Bewilligung für Dienstleistungen im Sicherheitsbereich (§ 63 Abs. 1 PolG): Rechnungsstellung
 analog Art. 30 der Verordnung über das Strafregister (VOSTRA-Verordnung) vom
 29. September 2006.
-
-§ 18d 45)
-
 Polizeieinsätze anlässlich von Veranstaltungen
 
 Ausserordentliche Polizeieinsätze an Veranstaltungen sind grundsätzlich kostenpflichtig und werden
@@ -644,26 +682,11 @@ Die darüber hinausgehenden Einsatzkosten werden zu 50 % in Rechnung gestellt.
 Für Veranstaltungen im öffentlichen Raum mit ideellem, volkstümlichem oder kulturellem Interesse
 kann bei der Allmendverwaltung ein Gesuch auf partiellen oder vollständigen Kostenerlass gestellt
 werden.
+5
+Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1 bis 4 abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht der Departementsvorsteherin oder dem Departementsvorsteher zu, sofern nur geringe Kosten anfallen.
 1
 
-43)
-44)
-45)
-
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-
-7
-
-Polizeiverordnung
-
-510.110
-
-Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1 bis 4 abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht der Departementsvorsteherin oder dem Departementsvorsteher zu, sofern nur geringe Kosten anfallen.
-5
-
-§ 18e 46)
+§ 18e 54)
 
 Betreibungswesen
 
@@ -695,11 +718,13 @@ Aufhebung bisherigen Rechts
 
 Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997 wirksam. 47)
+Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997 wirksam. 55)
 
-46)
-47)
+53)
+54)
+55)
 
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
 
