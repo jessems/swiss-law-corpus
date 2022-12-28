@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accord du 15 août 1996 sur la conservation des oiseaux d'eaux migrateurs d'Afrique-Eurasie (avec annexes)"
 lang: "fr"
-version: "2022-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20220531/fr/xml/fedlex-data-admin-ch-eli-cc-2004-420-20220531-fr-xml-3.xml"
+version: "2022-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20221229/fr/xml/fedlex-data-admin-ch-eli-cc-2004-420-20221229-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Signé par la Suisse le 15 octobre 1996[^1]
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 1999
 
-(Etat le 31 mai 2022)
+(État le 29 décembre 2022)
 
 Les Parties contractantes,
 
@@ -348,7 +348,7 @@ Annexe 2
 | Polysticta stelleri | Eider de Steller |
 | Melanitta fusca | Macreuse brune |
 | Melanitta nigra | Macreuse noire |
-| Bucephala clangula | Garrot à oeil d’or |
+| Bucephala clangula | Garrot à œil d’or |
 | Mergellus albellus | Harle piette |
 | Mergus merganser | Harle bièvre |
 | Mergus serrator | Harle huppé |
@@ -405,7 +405,7 @@ Annexe 2
 | Amaurornis marginalis | Râle rayé |
 | Porphyrio alleni | Talève d’Allen |
 | Gallinula chloropus | Gallinule poule-d’eau |
-| Gallinula angulata | Gallinule africaine |
+| Paragallinula angulata | Gallinule africaine |
 | Fulica cristata | Foulque à crête |
 | Fulica atra | Foulque macroule |
 | Famille des GRUIDAE (grues) |  |
@@ -471,7 +471,7 @@ Annexe 2
 | Famille des PHALACROCORACIDAE (cormorans) |  |
 | Microcarbo coronatus | Cormoran couronné |
 | Microcarbo pygmaeus | Cormoran pygmée |
-| Phalacrocorax aristotelis | Cormoran huppé |
+| Gulosus aristotelis | Cormoran huppé |
 | Phalacrocorax carbo | Grand Cormoran |
 | Phalacrocorax capensis | Cormoran du Cap |
 | Phalacrocorax nigrogularis | Cormoran de Socotra |
@@ -678,7 +678,7 @@ Annexe 3
 - 3.1.2 Les Parties s’efforcent, en priorité, d’identifier tous les sites d’importance internationale ou nationale pour les populations figurant au tableau 1.
 - 3.2 *Conservation des espaces*
 - 3.2.1 Les Parties s’efforcent de poursuivre la création d’aires protégées afin de conserver des habitats importants pour les populations figurant au tableau 1 et d’élaborer et d’appliquer des plans de gestion pour ces aires.
-- 3.2.2 Les Parties s’efforcent d’assurer une protection spéciale aux zones humides qui répondent aux critères d’importance internationale acceptés au niveau international.
+- 3.2.2 Les Parties s’efforcent d’assurer une protection spéciale aux zones humides[^11] qui répondent aux critères d’importance internationale acceptés au niveau international.
 - 3.2.3
   Les Parties s’efforcent d’utiliser de manière rationnelle et durable toutes les zones humides de leur territoire. Elles s’efforcent en particulier d’éviter la dégradation et la perte d’habitats abritant des populations figurant au tableau 1, par l’adoption de réglementations, normes et mesures de contrôle appropriées. Elles s’efforcent notamment de:
   - a) faire en sorte que soient en place des mesures réglementaires adéquates, conformes à toute norme internationalement acceptée, portant sur l’utilisation des produits chimiques à usage agricole, des procédures de lutte contre les ravageurs et le rejet des eaux usées, et ayant pour objet de réduire au minimum les impacts défavorables de ces pratiques sur les populations figurant au tableau 1;
@@ -694,7 +694,7 @@ Annexe 3
 - 4.1.2 Le secrétariat de l’Accord est tenu informé par les Parties de leur législation sur la chasse des populations figurant au tableau 1.
 - 4.1.3 Les Parties coopèrent afin de développer un système fiable et harmonisé pour la collecte de données sur les prélèvements afin d’évaluer le prélèvement annuel effectué sur les populations figurant au tableau 1. Elles fournissent au secrétariat de l’Accord des estimations sur la totalité des prélèvements annuels pour chaque population lorsque ces renseignements sont disponibles.
 - 4.1.4 Les Parties s’efforcent de supprimer l’utilisation de la grenaille de plomb de chasse dans les zones humides dès que possible, conformément à des calendriers qu’elles se seront imposés et qu’elles auront publiés.
-- 4.1.5[^11] …
+- 4.1.5[^12] …
 - 4.1.6 Les Parties élaborent et appliquent des mesures pour réduire et, dans la mesure du possible, éliminer les prélèvements illégaux.
 - 4.1.7 S’il y a lieu, les Parties encouragent les chasseurs, aux niveaux local, national et international, à former leurs propres associations ou organisations, afin de coordonner leurs activités et mettre en œuvre le concept d’utilisation durable.
 - 4.1.8 S’il y a lieu, les Parties encouragent l’exigence de tests de compétence pour les chasseurs, y compris, entre autres, l’identification des oiseaux.
@@ -708,7 +708,7 @@ Annexe 3
 - 4.3.4 Les Parties coopèrent afin d’élaborer des plans de gestion par espèce pour les populations qui causent des dommages significatifs, en particulier aux cultures et à la pêche. Le secrétariat de l’Accord coordonne l’élaboration et l’harmonisation de ces plans.
 - 4.3.5 Les Parties, dans la mesure du possible, encouragent l’application de normes environnementales élevées dans la planification et la construction d’équipements en vue de réduire à un niveau minimal l’impact de ceux-ci sur les populations figurant au tableau 1. Elles devraient envisager les mesures à prendre pour réduire à un niveau minimal l’impact des équipements déjà existants lorsqu’il devient évident que ceux-ci ont un impact défavorable sur les populations concernées.
 - 4.3.6 Au cas où les perturbations humaines menacent l’état de conservation des populations d’oiseaux d’eau figurant au tableau 1, les Parties s’efforcent de prendre des mesures pour réduire la menace. Une attention particulière devrait être accordée aux perturbations causées par l’activité humaine sur les lieux de reproduction des colonies d’oiseaux d’eau nidifiant collectivement, en particulier lorsque ceux-ci se situent dans des endroits populaires pour la pratique d’activités récréatives de plein air. Les mesures appropriées pourraient comporter, entre autres, à l’intérieur de zones protégées, la création de zones libres de toute perturbation et dont l’accès serait interdit au public.
-- 4.3.7 Les Parties sont exhortées à prendre des mesures appropriées au niveau national ou dans le contexte des organismes régionaux de gestion de pêche (RFMOs) et des organisations internationales concernées pour minimiser l’impact de la pêche[^12] sur les oiseaux d’eau migrateurs et, si possible, coopèrent au sein de ces forums pour diminuer la mortalité dans les zones situées dans et au-delà de la juridiction nationale. Des mesures appropriées visent particulièrement la mise à mort accidentelle et les captures accidentelles dans les équipements de pêche, y compris la pêche au filet maillant, à la palangre et au chalut.
+- 4.3.7 Les Parties sont exhortées à prendre des mesures appropriées au niveau national ou dans le contexte des organismes régionaux de gestion de pêche (RFMOs) et des organisations internationales concernées pour minimiser l’impact de la pêche[^13] sur les oiseaux d’eau migrateurs et, si possible, coopèrent au sein de ces forums pour diminuer la mortalité dans les zones situées dans et au-delà de la juridiction nationale. Des mesures appropriées visent particulièrement la mise à mort accidentelle et les captures accidentelles dans les équipements de pêche, y compris la pêche au filet maillant, à la palangre et au chalut.
 - 4.3.8 Les Parties sont également exhortées à prendre des mesures au niveau national ou dans le contexte des organismes régionaux de gestion de pêche (RFMOs) et des organisations internationales concernées pour minimiser l’impact de la pêche sur les oiseaux d’eau migrateurs résultant notamment de la pêche non durable qui entraîne une diminution des ressources alimentaires pour les oiseaux d’eau migrateurs.
 - 4.3.9 Les Parties mettent en place et renforcent des mesures réglementaires adéquates pour le contrôle de la pollution, conformes à toute norme internationalement acceptée et aux accords juridiques, en particulier en ce qui concerne les marées noires, la décharge et l’immersion des déchets, afin de minimiser leurs impacts sur les populations figurant au tableau 1.
 - 4.3.10 Les Parties mettent en place des mesures appropriées, de façon idéale pour éliminer, sinon pour atténuer la menace que constituent les prédateurs terrestres non indigènes pour les oiseaux d’eau migrateurs se reproduisant sur des îles et îlots. Ces mesures devraient faire référence aux plans d’urgence pour prévenir les invasions, aux réponses d’urgence pour éliminer les prédateurs introduits et aux programmes de restauration pour les îles où les populations de prédateurs sont déjà établies.
@@ -768,7 +768,7 @@ Annexe 3
 - 7.6 Le Comité technique évalue les lignes directrices et les études préparées aux termes des par. 7.3 et 7.4 et prépare des projets de recommandations et de résolutions relatifs à leur élaboration, contenu et application qui seront soumis aux sessions de la Réunion des Parties.
 - 7.7 Le secrétariat de l’Accord procède régulièrement à l’examen de mécanismes susceptibles de fournir des ressources additionnelles (crédits et assistance technique) pour la mise en œuvre du Plan d’action, et soumet un rapport à ce sujet à la Réunion des Parties lors de chacune de ses sessions ordinaires.
 
-Tableau 1*[^13]*
+Tableau 1[^14]
 
 ## État des populations d’oiseaux d’eau migrateurs
 
@@ -781,8 +781,8 @@ Colonne A
 | Catégorie 1: | (a) espèces figurant à l’Annexe 1 de la Convention sur la conservation des espèces migratrices appartenant à la faune sauvage;(b) espèces qui sont inscrites comme menacé dans la Liste rouge des espèces menacées de l’UICN, telles que répertoriées dans le plus récent résumé par BirdLife International, ou(c) populations de moins de 10 000 individus. |
 |---|---|
 | Catégorie 2: | populations comptant approximativement entre 10 000 et 25 000 individus. |
-| Catégorie 3: | populations comptant approximativement entre 25 000 et 100 000 individus et considérées comme menacées en raison de:(a) leur concentration sur un petit nombre de sites à un stade ou l’autre de leur cycle annuel;(b) leur dépendance par rapport à un type d’habitat gravement menacé;(c) signes de leur déclin à long terme;(d) vastes fluctuations de la taille de la population, ou tendance allant dans ce sens, ou(e) signes de leur déclin rapide à court terme. |
-| Catégorie 4: | les espèces figurant dans la catégorie Quasi menacée de la Liste rouge de l’UICN des espèces menacées, telles que répertoriées dans le plus récent résumé de BirdLife International, mais qui ne remplissent pas le conditions pour entrer dans les catégories 1, 2 ou 3 décrites ci-dessus et pour lesquelles une action internationale est appropriée. |
+| Catégorie 3: | populations comptant approximativement entre 25 000 et 100 000 individus et considérées comme menacées en raison de:(a) leur concentration sur un petit nombre de sites à un stade ou l’autre de leur cycle annuel;(b) leur dépendance par rapport à un type d’habitat gravement menacé;(c) signes de leur déclin à long terme;(d) vastes fluctuations de la taille de la population, ou tendance allant dans ce sens; (e) signes de leur déclin rapide à court terme, ou(f) données insuffisantes. |
+| Catégorie 4: | les espèces figurant dans la catégorie Quasi menacée de la Liste rouge de l’UICN des espèces menacées, telles que répertoriées dans le plus récent résumé de BirdLife International, mais qui ne remplissent pas les conditions pour entrer dans les catégories 1, 2 ou 3 décrites ci-dessus et pour lesquelles une action internationale est appropriée. |
 
 Pour les espèces inscrites dans les catégories 2, 3 et 4 ci-dessus, voir le par. 2.1.1. du Plan d’action contenu en Annexe 3 de l’Accord.
 
@@ -790,7 +790,7 @@ Colonne B
 
 | Catégorie 1: | populations comptant approximativement entre 25 000 et 100 000 individus qui ne remplissent pas les conditions pour figurer dans la colonne A ci-dessus. |
 |---|---|
-| Catégorie 2: | populations comptant plus de 100 000 individus, ne remplissant pas les conditions pour figurer dans la colonne A, et considérées comme nécessitant une attention particulière en raison de:(a) leur concentration sur un petit nombre de sites à un stade ou l’autre de leur cycle annuel;(b) leur dépendance à l’égard d’un type d’habitat qui est gravement menacé;(c) signes de leur déclin à long terme;(d) vastes fluctuations de la taille de la population, ou tendance allant dans ce sens, ou(e) signes de leur déclin rapide à court terme. |
+| Catégorie 2: | populations comptant plus de 100 000 individus, ne remplissant pas les conditions pour figurer dans la colonne A, et considérées comme nécessitant une attention particulière en raison de:(a) leur concentration sur un petit nombre de sites à un stade ou l’autre de leur cycle annuel;(b) leur dépendance à l’égard d’un type d’habitat qui est gravement menacé;(c) signes de leur déclin à long terme;(d) vastes fluctuations de la taille de la population, ou tendance allant dans ce sens;(e) signes de leur déclin rapide à court terme, ou(f). données insuffisantes. |
 
 Colonne C
 
@@ -806,13 +806,13 @@ Le présent tableau sera:
 
 ### Définition de termes géographiques utilisés dans la description des aires de répartition
 
-Il est à noter que les aires de répartition des oiseaux d’eau connaissent des frontières biologiques mais non politiques et que la correspondance précise d’entités biologiques et politiques est extrêmement rare. Les descriptions des aires de répartition utilisées n’ont aucune signification politique et sont seulement données à titre d’indication générale. Pour des relevés concis et cartographiés des aires de répartition des oiseaux d’eau, se reporter à l’outil du Réseau de sites critiques à l’adresse suivante: http://wow.wetlands.org/informationflyway/criticalsitenetworktool/tabid/<br>1349/language/en-US/Default.aspx
+Il est à noter que les aires de répartition des oiseaux d’eau connaissent des frontières biologiques mais non politiques et que la correspondance précise d’entités biologiques et politiques est extrêmement rare. Les descriptions des aires de répartition utilisées n’ont aucune signification politique et sont seulement données à titre d’indication générale. Pour des relevés concis et cartographiés des aires de répartition des oiseaux d’eau, se reporter à l’outil du Réseau de sites critiques à l’adresse suivante: <br>http://criticalsites.wetlands.org/fr.
 
 | Afrique du Nord | Algérie, Égypte, Lybie, Maroc, Tunisie. |
 |---|---|
-| Afrique de l’Ouest | Bénin, Burkina Faso, Cameroun, Cabo Verde, Côte d’Ivoire, Gambie, Ghana, Guinée, Guinée-Bissau, Liberia, Mali, Mauritanie, Niger, Nigeria, Sénégal, Sierra Leone, Tchad, Togo. |
+| Afrique de l’Ouest | Bénin, Burkina Faso, Cabo Verde, Cameroun, Côte d’Ivoire, Gambie, Ghana, Guinée, Guinée-Bissau, Liberia, Mali, Mauritanie, Niger, Nigeria, Sénégal, Sierra Leone, Tchad, Togo. |
 | Afrique de l’Est | Burundi, Djibouti, Érythrée, Éthiopie, Kenya, Ouganda, Rwanda, Somalie, Soudan, Soudan du Sud, Tanzanie (République-Unie de). |
-| Afrique du Nord-Ouest | Maroc, Algérie et Tunisie. |
+| Afrique du Nord-Ouest | Algérie, Maroc, et Tunisie. |
 | Afrique du Nord-Est | Djibouti, Égypte, Érythrée, Éthiopie, Somalie, Soudan, Soudan du Sud. |
 | Afrique australe | Afrique du Sud, Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambique, Namibie, Zambie, Zimbabwe. |
 | Afrique centrale | Cameroun, Congo, Gabon, Guinée équatoriale, République centrafricaine, République démocratique du Congo, Sao Tomé-et-Principe. |
@@ -826,17 +826,17 @@ Il est à noter que les aires de répartition des oiseaux d’eau connaissent de
 | Europe de l’Est | Bélarus, Fédération de Russie à l’ouest de l’Oural, Ukraine. |
 | Europe centrale | Allemagne, Autriche, Estonie, Fédération de Russie autour du golfe de Finlande et de Kaliningrad, Hongrie, Lettonie, Liechtenstein, Lituanie, Pologne, République tchèque, Slovaquie, Suisse. |
 | Europe du Sud-Ouest | Espagne, France méditerranéenne, Italie, Malte, Portugal, Saint Marin. |
-| Europe du Sud-Est | Albanie, Arménie, Bosnie-Herzégovine, Bulgarie, Chypre, Croatie, Géorgie, Grèce, Macédoine du Nord, République de Moldavie, Monténégro, Roumanie, Serbie, Slovénie et Turquie. |
+| Europe du Sud-Est | Albanie, Arménie, Bosnie-Herzégovine, Bulgarie, Chypre, Croatie, Géorgie, Grèce, Macédoine du Nord, République de Moldavie, Monténégro, Roumanie, Serbie, Slovénie, Türkiye. |
 | Europe du Sud | Europe du Sud-Ouest et Europe du Sud-Est, telles que définies ci-dessus. |
 | Atlantique Nord | Côte Nord-Ouest de la Fédération de Russie, îles Féroé, Groenland, Irlande, Islande, Norvège, Royaume-Uni de Grande Bretagne et d’Irlande du Nord, Svalbard. |
 | Atlantique Est | Rivage européen de l’Atlantique et de l’Afrique du Nord, du nord de la Norvège au Maroc. |
 | Sibérie occidentale | Fédération de Russie de l’est de l’Oural au fleuve Ienisseï et au sud jusqu’à la frontière du Kazakhstan. |
 | Sibérie centrale | Fédération de Russie, du fleuve Ienisseï à la frontière orientale de la péninsule de Taïmyr et au sud jusqu’à l’Altaï. |
 | Méditerranée occidentale | Algérie, Espagne, France, Italie, Malte, Maroc, Monaco, Portugal, Saint-Marin, Tunisie. |
-| Méditerranée orientale | Albanie, Bosnie-Herzégovine, Chypre, Croatie, Égypte, Grèce, Israël, Lybie, Liban, Macédoine du Nord, Monténégro, République arabe syrienne, Serbie, Slovénie, Turquie. |
-| Mer Noire | Arménie, Bulgarie, Fédération de Russie, Géorgie, République de Moldavie, Roumanie, Turquie, Ukraine. |
+| Méditerranée orientale | Albanie, Bosnie-Herzégovine, Chypre, Croatie, Égypte, Grèce, Israël, Lybie, Liban, Macédoine du Nord, Monténégro, République arabe syrienne, Serbie, Slovénie, Türkiye. |
+| Mer Noire | Arménie, Bulgarie, Fédération de Russie, Géorgie, République de Moldavie, Roumanie, Türkiye, Ukraine. |
 | Mer Caspienne | Azerbaïdjan, Kazakhstan, Ouzbékistan, République islamique d’Iran, Sud-Ouest de la Fédération de Russie, Turkménistan. |
-| Asie du Sud-Ouest | Arabie Saoudite, Bahreïn, Émirats arabes unis, Irak, Israël, Jordanie, Kazakhstan, Koweït, Liban, Oman, Ouzbékistan, Qatar, République arabe syrienne, République islamique d’Iran, Turkménistan, Turquie orientale, Yémen. |
+| Asie du Sud-Ouest | Arabie Saoudite, Bahreïn, Émirats arabes unis, Irak, Israël, Jordanie, Kazakhstan, Koweït, Liban, Oman, Ouzbékistan, Qatar, République arabe syrienne, République islamique d’Iran, Turkménistan, Türkiye orientale, Yémen. |
 | Golfe | Le golfe Persique, golfe d’Oman et mer d’Arabie jusqu’au golfe d’Aden à l’ouest. |
 | Asie occidentale | Partie occidentale de la Fédération de Russie à l’est de l’Oural et des pays de la mer Caspienne. |
 | Asie centrale | Afghanistan, Kazakhstan, Kirghizistan, Ouzbékistan, Tadjikistan, Turkménistan. |
@@ -851,12 +851,12 @@ Il est à noter que les aires de répartition des oiseaux d’eau connaissent de
 | S: sud | O: ouest |
 | NE: nord-est | NO: nord-ouest |
 | SE: sud-est | SO: sud-ouest |
-| (): État de conservation de la population inconnu. État de conservation estimé. |  |
+| (): L’état de la population est incertain. L’état de conservation est estimé sur la base de tendances statistiquement incertaines ou de tailles de population inconnues. |  |
 | *: À titre exceptionnel, les populations figurant dans les catégories 2 et 3 de la colonne A et marquées d’un astérisque peuvent continuer à être chassées sur une base durable. Cette utilisation durable doit trouver place dans le cadre des dispositions spéciales d’un plan d’action international par espèce, qui devra chercher à mettre en œuvre les principes de gestion adaptive des prélèvements (voir le par. 2.1.1 de l’Annexe 3 de l’Accord). |  |
 
 Remarques
 
-1. Les données relatives aux populations utilisées dans le tableau 1 correspondent, dans la mesure du possible, au nombre d’individus de la population reproductrice potentielle, dans la zone de l’Accord. L’état de conservation est établi à partir des meilleures estimations de populations disponibles et publiées.
+1. Les données relatives aux populations utilisées dans le tableau 1 correspondent, dans la mesure du possible, au nombre d’individus de la population reproductrice potentielle dans la zone de l’Accord. L’état de conservation est établi à partir des meilleures estimations de populations disponibles et publiées.
 
 2. Les abréviations (rep) ou (hiv) utilisées dans le tableau servent uniquement aux fins d’identification des populations. Elles n’indiquent pas de restrictions saisonnières aux actions menées au regard de ces populations dans le cadre de l’Accord et du Plan d’action.
 
@@ -864,27 +864,28 @@ Remarques
 
 4. Les barres obliques (/) qui sont employées séparent les zones de reproduction des zones d’hivernage.
 
-5. Lorsque la population d’une espèce figure au tableau 1 sous plusieurs catégories, les obligations à prendre en compte au titre du Plan d’action sont celles qui découlent de la catégorie la plus stricte.
+5. Lorsque la population d’une espèce figure au tableau 1 sous plusieurs catégories, les obligations à prendre en compte au titre du Plan d’action sont celles qui découlent de la catégorie la plus stricte.<br>
 
 | Populations | A | B | C |
 |---|---|---|---|
 | Famille des ANATIDAE (canards, oies, cygnes) |  |  |  |
 | *Dendrocygna viduata* (Dendrocygne veuf) |  |  |  |
-| – Afrique de l’Ouest (Sénégal au Tchad) |  |  | 1 |
+| – Afrique de l’Ouest (Sénégal au Tchad) |  | (2e) |  |
 | – Afrique de l’Est & Afrique australe |  |  | 1 |
 | *Dendrocygna bicolor* (Dendrocygne fauve) |  |  |  |
-| – Afrique de l’Ouest (Sénégal au Tchad) |  | 1 |  |
-| – Afrique de l’Est & Afrique australe |  | 2c |  |
-| *Thalassornis leuconotus leuconotus* (Dendrocygne à dos blanc) |  |  |  |
+| – Afrique de l’Ouest (Sénégal au Tchad) |  | (1) |  |
+| – Afrique de l’Est & Afrique australe |  |  | (1) |
+| *Thalassornis leuconotus leuconotus* <br>(Dendrocygne à dos blanc) |  |  |  |
 | – Afrique de l’Ouest | 1c |  |  |
 | – Afrique de l’Est & Afrique australe | 2* |  |  |
 | *Oxyura maccoa* (Érismature maccoa) |  |  |  |
+| – Hauts plateaux éthiopiens | 1b/1c |  |  |
 | – Afrique de l’Est | 1b/1c |  |  |
 | – Afrique australe | 1b/1c |  |  |
 | *Oxyura leucocephala* (Érismature à tête blanche) |  |  |  |
 | – Méditerranée occidentale (Espagne & Maroc) | 1a/1b/1c |  |  |
-| – Algérie & Tunisie | 1a/1b/1c |  |  |
-| – Méditerranée orientale, Turquie & Asie du Sud‑Ouest | 1a/1b/1c |  |  |
+| – Algérie & Tunisie | 1a/1b/2 |  |  |
+| – Méditerranée orientale, Türkiye & Asie du Sud‑Ouest | 1a/1b/1c |  |  |
 | *Cygnus olor* (Cygne tuberculé) |  |  |  |
 | – Nord-Ouest du continent & Europe centrale |  |  | 1 |
 | – Mer Noire |  | 1 |  |
@@ -894,14 +895,14 @@ Remarques
 | – Nord-Ouest du continent européen |  |  | 1 |
 | – N Europe & O Sibérie/mer Noire & E méditerranéen | 2 |  |  |
 | – Sibérie occidentale & centrale/mer Caspienne | 2 |  |  |
-| *Cygnus columbianus bewickii* (Cygne siffleur, Cygne de Bewick) |  |  |  |
+| *Cygnus columbianus bewickii* <br>(Cygne siffleur, Cygne de Bewick) |  |  |  |
 | – Sibérie occidentale & NE Europe/Europe du Nord-Ouest | 2 |  |  |
 | – Sibérie du Nord/mer Caspienne | 1c |  |  |
 | *Branta bernicla bernicla* (Bernache cravant, Bernache cravant à ventre sombre) |  |  |  |
 | – Sibérie occidentale/Europe occidentale |  | 2b |  |
 | *Branta bernicla hrota* (Bernache cravant, Bernache cravant à ventre pâle) |  |  |  |
 | – Svalbard, Danemark & R-U | 2 |  |  |
-| – Canada & Groenland/Irlande | 3a |  |  |
+| – Canada & Groenland/Irlande | 3a/3e |  |  |
 | *Branta leucopsis* (Bernache nonnette) |  |  |  |
 | – Groenland de l’Est/Écosse & Irlande |  | 1 |  |
 | – Svalbard/Écosse du Sud-Ouest | 3a |  |  |
@@ -909,41 +910,44 @@ Remarques
 | *Branta ruficollis* (Bernache à cou roux) |  |  |  |
 | – Sibérie du Nord/mer Noire & mer Caspienne | 1a/1b/3a |  |  |
 | *Anser anser anser* (Oie cendrée) |  |  |  |
-| – Islande/R-U & Irlande |  | 1 |  |
+| – Islande/R-U & Irlande | 3a* |  |  |
 | – NO Europe/Europe du Sud-Ouest |  |  | 1 |
 | – Europe centrale/Afrique du Nord |  | 1 |  |
 | *Anser anser rubrirostris* (Oie cendrée) |  |  |  |
-| – Mer Noire & Turquie |  | 1 |  |
-| – Sibérie occidentale/mer Caspienne & Irak |  |  | 1 |
+| – Mer Noire & Türkiye | 3c |  |  |
+| – Sibérie occidentale/mer Caspienne & Irak |  | 2c/2e |  |
 | *Anser fabalis fabalis* (Oie des moissons, Oie des moissons de la taïga) |  |  |  |
-| – Europe du Nord-Est/Europe du Nord-Ouest | 3c* |  |  |
+| – Scandinavie/Danemark et Royaume-Uni | 1c |  |  |
+| – Finlande et NO Russie/Suède, Danemark et Allemagne | 3c* |  |  |
+| – Sibérie occidentale/Pologne et Allemagne | 2 |  |  |
 | *Anser fabalis johanseni* (Oie des moissons) |  |  |  |
 | – Sibérie occidentale & centrale/Turkménistan à l’ouest de la Chine | 1c |  |  |
 | *Anser fabalis rossicus* (Oie des moissons, Oie des moissons de la toundra) |  |  |  |
-| – Sibérie occidentale & centrale/NE & SO Europe |  |  | (1) |
+| – Sibérie occidentale & centrale/NE & SO Europe |  |  | 1 |
 | *Anser brachyrhynchus* (Oie à bec court) |  |  |  |
 | – Groenland de l’Est & Islande/R-U |  |  | 1 |
 | – Svalbard/Europe du Nord-Ouest |  | 1 |  |
 | *Anser albifrons albifrons* (Oie rieuse) |  |  |  |
 | – NO Sibérie & NE Europe/Europe du Nord-Ouest |  |  | 1 |
 | – Sibérie occidentale/Europe centrale |  |  | 1 |
-| – Sibérie occidentale/mer Noire & Turquie |  |  | 1 |
-| – Sibérie du Nord/mer Caspienne & Irak |  | 1 |  |
-| *Anser albifrons flavirostris* (Oie rieuse, Oie rieuse du Groenland) |  |  |  |
+| – Sibérie occidentale/mer Noire & Türkiye |  |  | 1 |
+| – Sibérie du Nord/mer Caspienne & Irak |  |  | (1) |
+| *Anser albifrons flavirostris* <br>(Oie rieuse, Oie rieuse du Groenland) |  |  |  |
 | – Groenland/Irlande & R-U | 2* |  |  |
 | *Anser erythropus* (Oie naine) |  |  |  |
-| – NE Europe & O Sibérie/mer Noire & mer Caspienne | 1a/1b/2 |  |  |
+| – NE Europe & O Sibérie/mer Noire & mer <br>Caspienne | 1a/1b/2 |  |  |
 | – Fennoscandie | 1a/1b/1c |  |  |
 | *Clangula hyemalis* (Harelde boréale) |  |  |  |
 | – Islande & Groenland (rep) | 1b |  |  |
 | – Sibérie occidentale/Europe du Nord (rep) | 1b |  |  |
 | *Somateria spectabilis* (Eider à tête grise) |  |  |  |
-| – Groenland de l’Est, NE de l’Europe & Sibérie occidentale |  |  | 1 |
+| – Groenland de l’Est, NE de l’Europe & Sibérie occidentale |  | (2e) |  |
 | *Somateria mollissima mollissima* (Eider à duvet) |  |  |  |
-| – Mer Baltique, Danemark & Pays-Bas | 4 |  |  |
+| – Mer Baltique, mer du Nord & mer Celtique | 4 |  |  |
 | – Norvège & Russie | 4 |  |  |
 | *Somateria mollissima borealis* (Eider à duvet) |  |  |  |
 | – Svalbard & Franz Joseph (rep) | 4 |  |  |
+| – Groenland de l’Est/Islande | 4 |  |  |
 | *Polysticta stelleri* (Eider de Steller) |  |  |  |
 | – Sibérie occidentale/Europe du Nord-Est | 1a/1b |  |  |
 | *Melanitta fusca* (Macreuse brune) |  |  |  |
@@ -952,20 +956,20 @@ Remarques
 | *Melanitta nigra* (Macreuse noire) |  |  |  |
 | – O Sibérie & N Europe/O Europe & NO Afrique |  | 2a |  |
 | *Bucephala clangula clangula* (Garrot à oeil d’or) |  |  |  |
-| – Europe du Nord-Ouest & Europe centrale (hiv) |  |  | 1 |
-| – Europe du Nord-Est/Adriatique |  |  | 1 |
+| – Europe du Nord-Ouest & Europe centrale (hiv) |  | 2c |  |
+| – Europe du Nord-Est/Adriatique |  | 2e |  |
 | – Sibérie occidentale & Europe du Nord-Est |  | 1 |  |
-| – Sibérie occidentale/mer Caspienne |  | 1 |  |
+| – Sibérie occidentale/mer Caspienne | (3c/3e) |  |  |
 | *Mergellus albellus* (Harle piette) |  |  |  |
 | – Europe du Nord-Ouest & Europe centrale (hiv) |  | 1 |  |
 | – Europe du Nord-Est/Mer Noire & Méditerranée orientale | 2 |  |  |
-| – Sibérie occidentale/Asie du Sud-Ouest |  | 1 |  |
+| – Sibérie occidentale/Asie du Sud-Ouest |  | (1) |  |
 | *Mergus merganser merganser* (Harle bièvre) |  |  |  |
 | – Europe du Nord-Ouest & Europe centrale (hiv) |  |  | 1 |
 | – Europe du Nord-Est/mer Noire | 2 |  |  |
-| – Sibérie occidentale/mer Caspienne | 2 |  |  |
+| – Sibérie occidentale/mer Caspienne | (2) |  |  |
 | *Mergus serrator* (Harle huppé) |  |  |  |
-| – Europe du Nord-Ouest & Europe centrale (hiv) | 3c |  |  |
+| – Europe du Nord-Ouest & Europe centrale (hiv) |  | 2c |  |
 | – Europe du Nord-Est/mer Noire & Méditerranée | 3c |  |  |
 | – Sibérie occidentale/Asie du Sud-Ouest & Asie centrale | 1c |  |  |
 | *Alopochen aegyptiaca* (Ouette d’Égypte) |  |  |  |
@@ -974,60 +978,60 @@ Remarques
 | *Tadorna tadorna* (Tadorne de Belon) |  |  |  |
 | – Europe du Nord-Ouest |  | 2a |  |
 | – Mer Noire & Méditerranée |  |  | 1 |
-| – Asie de l’Ouest/mer Caspienne & Moyen-Orient | 3c |  |  |
+| – Asie de l’Ouest/mer Caspienne & Moyen-Orient | 3c/(3e) |  |  |
 | *Tadorna ferruginea* (Tadorne casarca) |  |  |  |
 | – Afrique du Nord-Ouest | 1c |  |  |
 | – Méditerranée orientale & mer Noire/Afrique du Nord-Est |  | 1 |  |
 | – Asie de l’Ouest & mer Caspienne/Iran & Irak | 3c |  |  |
 | *Tadorna cana* (Tadorne à tête grise) |  |  |  |
-| – Afrique australe |  | 1 |  |
-| *Plectropterus gambensis gambensis* (Oie-armée de Gambie) |  |  |  |
+| – Afrique australe | 3c/(3e) |  |  |
+| *Plectropterus gambensis gambensis* <br>(Oie-armée de Gambie) |  |  |  |
 | – Afrique de l’Ouest |  | 1 |  |
 | – Afrique de l’Est (Soudan à la Zambie) |  |  | 1 |
-| *Plectropterus gambensis niger* (Oie-armée de Gambie) |  |  |  |
+| *Plectropterus gambensis niger* <br>(Oie-armée de Gambie) |  |  |  |
 | – Afrique australe |  | (1) |  |
 | *Sarkidiornis melanotos* (Canard à bosse) |  |  |  |
 | – Afrique de l’Ouest | 3c |  |  |
-| – Afrique australe & Afrique de l’Est |  | (2c) |  |
+| – Afrique australe & Afrique de l’Est |  | (2c/2e) |  |
 | *Nettapus auritus* (Anserelle naine) |  |  |  |
 | – Afrique de l’Ouest | 1c |  |  |
-| – Afrique australe & Afrique de l’Est |  |  | (1) |
-| *Marmaronetta angustirostris* (Marmaronette marbrée) |  |  |  |
+| – Afrique australe & Afrique de l’Est |  |  | 1 |
+| *Marmaronetta angustirostris* <br>(Marmaronette marbrée) |  |  |  |
 | – Méditerranée occidentale/Méditerranée occidentale &Afrique de l’Ouest | 1a/1b/1c |  |  |
 | – Méditerranée orientale | 1a/1b/1c |  |  |
 | – Asie du Sud-Ouest | 1a/1b/3c |  |  |
 | *Netta rufina* (Nette rousse) |  |  |  |
 | – Europe du Sud-Ouest & Europe centrale/ Méditerranée occidentale |  | 1 |  |
-| – Mer Noire &Méditerranée orientale |  | 1 |  |
-| – Asie de l’Ouest & Asie centrale/Asie du Sud‑Ouest |  | 2c |  |
+| – Mer Noire &Méditerranée orientale | 3e |  |  |
+| – Asie de l’Ouest & Asie centrale/Asie du Sud‑Ouest |  | (2c/2e) |  |
 | *Netta erythrophthalma brunnea* (Nette brune) |  |  |  |
 | – Afrique australe & Afrique de l’Est | 3c |  |  |
 | *Aythya ferina* (Fuligule milouin) |  |  |  |
 | – Europe du Nord-Est/Europe du Nord-Ouest | 1b |  |  |
-| – Europe centrale & NE Europe/mer Noire & Méditerranée | 1b[^14] |  |  |
+| – Europe centrale & NE Europe/mer Noire & Méditerranée | 1b[^15] |  |  |
 | – Sibérie occidentale/Asie du Sud-Ouest | 1b |  |  |
 | *Aythya nyroca* (Fuligule nyroca) |  |  |  |
 | – Méditerranée occidentale/Afrique du Nord et de l’Ouest | 1a/1c |  |  |
 | – Europe de l’Est/Méditerranée orientale & Afrique sahélienne | 1a |  |  |
 | – Asie de l’Ouest/SO Asie & NE Afrique | 1a |  |  |
 | *Aythya fuligula* (Fuligule morillon) |  |  |  |
-| – Europe du Nord-Ouest (hiv) |  |  | 1 |
+| – Europe du Nord-Ouest (hiv) |  | (2c) |  |
 | – Europe central, mer Noire & Méditerranée (hiv) |  |  | 1 |
-| – Sibérie occidentale/SO Asie & NE Afrique |  | 2c |  |
+| – Sibérie occidentale/SO Asie & NE Afrique |  | 2c/2e |  |
 | *Aythya marila marila* (Fuligule milouinan) |  |  |  |
-| – Europe du Nord/Europe occidentale |  | 2c |  |
-| – Sibérie occidentale/mer Noire & mer Caspienne |  | (2c) |  |
+| – Europe du Nord/Europe occidentale |  |  | 1 |
+| – Sibérie occidentale/mer Noire & mer Caspienne | (2c/2e) |  |  |
 | *Spatula querquedula* (Sarcelle d’été) |  |  |  |
 | – Sibérie occidentale & Europe/Afrique de l’Ouest |  |  | 1 |
-| – Sibérie occidentale/SO Asie, NE & Afrique de l’Est |  |  | (1) |
+| – Sibérie occidentale/SO Asie, NE & Afrique de l’Est |  | 2c/2e |  |
 | *Spatula hottentota* (Sarcelle hottentote) |  |  |  |
 | – Bassin du lac Tchad | 1c |  |  |
 | – Afrique de l’Est (Sud au N Zambie) |  | 1 |  |
-| – Afrique australe (Nord au S Zambie) |  | 1 |  |
+| – Afrique australe (Nord au S Zambie) | 3c/3e |  |  |
 | *Spatula clypeata* (Canard souchet) |  |  |  |
 | – Europe du Nord-Ouest & Europe centrale (hiv) |  | 1 |  |
 | – O Sibérie NE & E Europe/S Europe & Afrique de l’Ouest |  |  | 1 |
-| – O Sibérie/SO Asie, NE Afrique & Afrique de l’Est |  |  | 1 |
+| – O Sibérie/SO Asie, NE Afrique & Afrique de l’Est |  | 2c |  |
 | *Mareca strepera strepera* (Canard chipeau) |  |  |  |
 | – Europe du Nord-Ouest |  |  | 1 |
 | – Europe du Nord-Est/mer Noire & Méditerranée |  |  | 1 |
@@ -1037,23 +1041,23 @@ Remarques
 | – O Sibérie & NE Europe/mer Noire & Méditerranée |  | 2c |  |
 | – Sibérie occidentale/SO Asie & NE Afrique |  | 2c |  |
 | *Anas undulata undulata* (Canard à bec jaune) |  |  |  |
-| – Afrique australe |  |  | 1 |
+| – Afrique australe |  |  | (1) |
 | *Anas platyrhynchos platyrhynchos* (Canard colvert) |  |  |  |
 | – Europe du Nord-Ouest |  |  | 1 |
-| – Europe du Nord/Méditerranée occidentale |  |  | 1 |
+| – Europe du Nord/Méditerranée occidentale |  | 2c |  |
 | – Europe de l’Est/mer Noire & Méditerranée orientale |  |  | 1 |
-| – Sibérie occidentale/Asie du Sud-Ouest |  |  | 1 |
+| – Sibérie occidentale/Asie du Sud-Ouest |  | 2c |  |
 | *Anas capensis* (Canard du Cap) |  |  |  |
 | – Afrique de l’Est (Vallée du Rift) | 1c |  |  |
 | – Bassin du lac Tchad | 1c |  |  |
-| – Afrique australe (N à l’Angola & Zambie) |  | 1 |  |
+| – Afrique australe (N à l’Angola & Zambie) | 3c |  |  |
 | *Anas erythrorhyncha* (Canard à bec rouge) |  |  |  |
-| – Afrique australe |  |  | 1 |
+| – Afrique australe |  | (2c/2e) |  |
 | – Afrique de l’Est |  |  | 1 |
 | – Madagascar | 2 |  |  |
 | *Anas acuta* (Canard pilet) |  |  |  |
 | – Europe du Nord-Ouest |  | 1 |  |
-| – W Sibérie NE & E Europe/S Europe & Afrique de l’Ouest |  |  | 1 |
+| – W Sibérie NE & E Europe/S Europe & Afrique de l’Ouest |  | 2e |  |
 | – Sibérie occidentale/SO Asie & Afrique de l’Est |  | 2c |  |
 | *Anas crecca crecca* (Sarcelle d’hiver) |  |  |  |
 | – Europe du Nord-Ouest |  |  | 1 |
@@ -1063,13 +1067,13 @@ Remarques
 | *Tachybaptus ruficollis ruficollis* (Grèbe castagneux) |  |  |  |
 | – Europe & Afrique du Nord-Ouest |  |  | 1 |
 | *Podiceps grisegena grisegena* (Grèbe jougris) |  |  |  |
-| – Europe du Nord-Ouest (hiv) |  | 1 |  |
-| – Mer Noire & Méditerranée (hiv) |  | 1 |  |
+| – Europe du Nord-Ouest (hiv) | 3c |  |  |
+| – Mer Noire & Méditerranée (hiv) | 3c |  |  |
 | – Mer Caspienne (hiv) | 2 |  |  |
 | *Podiceps cristatus cristatus* (Grèbe huppé) |  |  |  |
 | – Europe du Nord-Ouest et occidentale |  |  | 1 |
 | – Mer Noire & Méditerranée (hiv) |  |  | 1 |
-| – Mer Caspienne & Asie du Sud-Ouest (hiv) | 3c |  |  |
+| – Mer Caspienne & Asie du Sud-Ouest (hiv) | 3c/3e |  |  |
 | *Podiceps cristatus infuscatus* (Grèbe huppé) |  |  |  |
 | – Afrique de l’Est (Éthiopie au N de la Zambie) | 1c |  |  |
 | – Afrique australe | 1c |  |  |
@@ -1078,21 +1082,21 @@ Remarques
 | – Europe du Nord-Est (petit bec) | 1b/2 |  |  |
 | – Mer Caspienne & Asie du Sud (hiv) | 1b/1c |  |  |
 | *Podiceps nigricollis nigricollis* (Grèbe à cou noir) |  |  |  |
-| – Europe/Europe du Sud & occidentale & Afrique du Nord |  |  | 1 |
+| – Europe/Europe du Sud & occidentale & Afrique du Nord |  | 2c |  |
 | – Asie de l’Ouest/Asie du Sud-Ouest & du Sud | 3c |  |  |
 | *Podiceps nigricollis gurneyi* (Grèbe à cou noir) |  |  |  |
 | – Afrique australe | 2 |  |  |
 | Famille des PHOENICOPTERIDAE (flamants) |  |  |  |
 | *Phoenicopterus roseus* (Flamant rose) |  |  |  |
-| – Afrique de l’Ouest | 3a |  |  |
-| – Afrique de l’Est | 3a/3c |  |  |
+| – Afrique de l’Ouest |  | 2a |  |
+| – Afrique de l’Est | 3a/3c/(3e) |  |  |
 | – Afrique australe (à Madagascar) |  | 2a |  |
 | – Méditerranée occidentale |  | 2a |  |
 | – Méditerranée orientale |  | 2a |  |
-| – Asie du Sud-Ouest & du Sud |  | 2a |  |
+| – Asie du Sud-Ouest & du Sud |  | 2a/2c/(2e) |  |
 | *Phoeniconaias minor* (Flamant nain) |  |  |  |
 | – Afrique de l’Ouest | 3a |  |  |
-| – Afrique de l’Est | (3c) |  |  |
+| – Afrique de l’Est | 4 |  |  |
 | – Afrique australe (à Madagascar) | 4 |  |  |
 | Famille des PHAETHONTIDAE (phaétons) |  |  |  |
 | *Phaethon aethereus aethereus* (Phaéton à bec rouge) |  |  |  |
@@ -1114,7 +1118,7 @@ Remarques
 | – Éthiopie | 1a/1b/1c |  |  |
 | – Afrique australe | 1a/1b/1c |  |  |
 | *Rallus aquaticus aquaticus* (Râle d’eau) |  |  |  |
-| – Europe & Afrique du Nord |  |  | (1) |
+| – Europe & Afrique du Nord |  |  | 1 |
 | *Rallus aquaticus korejewi* (Râle d’eau) |  |  |  |
 | – Sibérie occidentale/Asie du Sud-Ouest |  |  | (1) |
 | *Rallus caerulescens* (Râle bleuâtre) |  |  |  |
@@ -1124,7 +1128,7 @@ Remarques
 | *Crex crex* (Râle des genêts) |  |  |  |
 | – Europe & Asie de l’Ouest/Afrique sub-saharienne |  |  | 1 |
 | *Porzana porzana* (Marouette ponctuée) |  |  |  |
-| [tab]Europe/Afrique |  |  | 1 |
+| [tab]Europe/Afrique |  | 2c |  |
 | *Zapornia flavirostra* (Marouette à bec jaune) |  |  |  |
 | – Afrique sub-saharienne |  |  | 1 |
 | *Zapornia parva* (Marouette poussin) |  |  |  |
@@ -1135,18 +1139,18 @@ Remarques
 | – Afrique sub-saharienne | (2) |  |  |
 | *Porphyrio alleni* (Talève d’Allen) |  |  |  |
 | – Afrique sub-saharienne |  | (2c) |  |
-| *Gallinula chloropus chloropus* (Gallinule poule-d’eau) |  |  |  |
-| – Europe & Afrique du Nord |  |  | 1 |
-| – Asie de l’Ouest & du Sud-Ouest |  |  | (1) |
-| *Gallinula angulata* (Gallinule africaine) |  |  |  |
-| – Afrique sub-saharienne |  |  | (1) |
+| *Gallinula chloropus chloropus* <br>(Gallinule poule-d’eau) |  |  |  |
+| – Europe & Afrique du Nord |  | 2c |  |
+| – Asie de l’Ouest & du Sud-Ouest |  |  | 1 |
+| *Paragallinula angulata* (Gallinule africaine) |  |  |  |
+| – Afrique sub-saharienne | (3c/3e) |  | 1 |
 | *Fulica cristata* (Foulque à crête) |  |  |  |
-| – Afrique sub-saharienne |  |  | 1 |
+| – Afrique sub-saharienne |  | 2c |  |
 | – Espagne & Maroc | 1c |  |  |
 | *Fulica atra atra* (Foulque macroule) |  |  |  |
 | – Europe du Nord-Ouest (hiv) |  | 2c |  |
-| – Mer Noire & Méditerranée (hiv) |  |  | 1 |
-| – Asie du Sud-Ouest (hiv) |  |  | (1) |
+| – Mer Noire & Méditerranée (hiv) |  | 2c/2e |  |
+| – Asie du Sud-Ouest (hiv) |  | 2c/2e |  |
 | Famille des GRUIDAE (grues) |  |  |  |
 | *Balearica regulorum regulorum* (Grue royale, Grue royale d’Afrique du Sud) |  |  |  |
 | – Afrique australe (N à l’Angola & S Zimbabwe) | 1b/1c |  |  |
@@ -1164,17 +1168,18 @@ Remarques
 | – Extrême de l’Afrique australe | 1b |  |  |
 | *Anthropoides virgo* (Grue demoiselle) |  |  |  |
 | – Mer Noire (Ukraine)/Afrique du Nord-Est | 1c |  |  |
-| – Kalmykie/Afrique du Nord-Est |  | 1 |  |
+| – Kalmykie/Afrique du Nord-Est | 2 |  |  |
+| – Ouest de l’Asie centrale (rep) |  | 1 |  |
 | *Grus grus grus* (Grue cendrée) |  |  |  |
 | – Europe du Nord-Ouest/péninsule Ibérique |  |  | 1 |
 | – Europe du Nord-Est & Europe centrale/Afrique du Nord |  |  | 1 |
-| – Europe de l’Est/Turquie, Moyen-Orient & NE Afrique |  |  | 1 |
+| – Europe de l’Est/Türkiye, Moyen-Orient & NE Afrique |  |  | 1 |
 | – Sibérie occidentale/Asie du Sud |  | (1) |  |
 | *Grus grus archibaldi* (Grue cendrée) |  |  |  |
-| – Turquie & Géorgie (rep) | 1c |  |  |
+| – Türkiye & Géorgie (rep) | 1c |  |  |
 | Famille des GAVIIDAE (plongeons) |  |  |  |
 | *Gavia stellata* (Plongeon catmarin) |  |  |  |
-| – Europe du Nord-Ouest (hiv) |  |  | (1) |
+| – Europe du Nord-Ouest (hiv) |  | 2e |  |
 | – Mer Caspienne, mer Noire & Méditerranée orientale (hiv) | 1c |  |  |
 | *Gavia arctica arctica* (Plongeon arctique) |  |  |  |
 | – Europe du Nord & Sibérie occidentale/Europe |  | 2c |  |
@@ -1186,20 +1191,19 @@ Remarques
 | Famille des SPHENISCIDAE (manchots) |  |  |  |
 | *Spheniscus demersus* (Manchot du Cap) |  |  |  |
 | – Afrique australe | 1b/3c |  |  |
-| [tab] |  |  |  |
 | Famille des CICONIIDAE (cigognes et apparentés) |  |  |  |
 | *Leptoptilos crumenifer* (Marabout d’Afrique) |  |  |  |
 | – Afrique sub-saharienne |  |  | 1 |
 | *Mycteria ibis* (Tantale ibis) |  |  |  |
-| – Afrique sub-saharienne (non compris Madagascar) |  |  | 1 |
-| *Anastomus lamelligerus lamelligerus* (Bec‑ouvert africain) |  |  |  |
-| – Afrique sub-saharienne |  |  | 1 |
+| – Afrique sub-saharienne <br>(non compris Madagascar) |  | 2e |  |
+| *Anastomus lamelligerus lamelligerus* <br>(Bec‑ouvert africain) |  |  |  |
+| – Afrique sub-saharienne |  | 2e |  |
 | *Ciconia nigra* (Cigogne noire) |  |  |  |
 | – Afrique australe | 1c |  |  |
 | – Europe du Sud-Ouest/Afrique de l’Ouest | 1c |  |  |
 | – Europe centrale & de l’Est/Afrique sub-saharienne |  | 1 |  |
 | *Ciconia abdimii* (Cigogne d’Abdim) |  |  |  |
-| – Afrique sub-saharienne & SO Arabie |  | (2c) |  |
+| – Afrique sub-saharienne & SO Arabie |  | (2c/2e) |  |
 | *Ciconia microscelis* (Cigogne à pattes noires) |  |  |  |
 | – Afrique sub-saharienne |  | (1) |  |
 | *Ciconia ciconia ciconia* (Cigogne blanche) |  |  |  |
@@ -1209,11 +1213,12 @@ Remarques
 | – Asie de l’Ouest/Asie du Sud-Ouest | 3c |  |  |
 | Famille des THRESKIORNITHIDAE (ibis, spatules) |  |  |  |
 | *Platalea alba* (Spatule d’Afrique) |  |  |  |
-| – Afrique sub-saharienne |  | 1 |  |
+| – Afrique sub-saharienne | (3c/3e) |  |  |
 | *Platalea leucorodia leucorodia* (Spatule blanche) |  |  |  |
 | – Europe occidentale/Méditerranée occidentale & Afrique de l’Ouest | 2 |  |  |
-| – Europe centrale & SE Europe/Méditerranée & Afrique tropicale | 2 |  |  |
-| – Asie de l’Ouest/Asie du Sud-Ouest & du Sud | 2 |  |  |
+| – Europe centrale & Méditerranée centrale & Afrique tropicale | 1c |  |  |
+| – Europe du Sud-Est/Méditerranée, Asie du Sud-Ouest & Afrique de l’Est | 1c |  |  |
+| – Asie de l’Ouest/Asie du Sud-Ouest & du Sud |  | 1 |  |
 | *Platalea leucorodia balsaci* (Spatule blanche) |  |  |  |
 | – Littoral de l’Afrique de l’Ouest (Mauritanie) | 1c |  |  |
 | *Platalea leucorodia archeri* (Spatule blanche) |  |  |  |
@@ -1225,9 +1230,9 @@ Remarques
 | – Maroc | 1a/1b/1c |  |  |
 | – Asie du Sud-Ouest | 1a/1b/1c |  |  |
 | *Plegadis falcinellus* (Ibis falcinelle) |  |  |  |
-| – Afrique sub-saharienne (rep) |  | 1 |  |
+| – Afrique sub-saharienne (rep) | (3c/3e) |  |  |
 | – Mer Noire & Méditerranée/Afrique de l’Ouest |  | 1 |  |
-| – Asie du Sud-Ouest/Afrique de l’Est |  | (1) |  |
+| – Asie du Sud-Ouest/Afrique de l’Est |  | 1 |  |
 | Famille des ARDEIDAE (hérons, aigrettes et apparentés) |  |  |  |
 | *Botaurus stellaris stellaris* (Butor étoilé) |  |  |  |
 | – O Europe, NO Afrique (rep) | 1c |  |  |
@@ -1246,7 +1251,7 @@ Remarques
 | *Nycticorax nycticorax nycticorax* (Bihoreau gris) |  |  |  |
 | – Afrique sub-saharienne & Madagascar |  |  | 1 |
 | – O Europe, NO Afrique (rep) | 3c |  |  |
-| – C & E Europe/mer Noire & E Méditerranée (rep) |  |  | 1 |
+| – C & E Europe/mer Noire & E Méditerranée (rep) |  | 1 |  |
 | – Asie de l’Ouest/SO Asie & NE Afrique |  | (1) |  |
 | *Ardeola ralloides ralloides* (Crabier chevelu) |  |  |  |
 | – SO Europe, NO Afrique (rep) | 1c |  |  |
@@ -1260,7 +1265,7 @@ Remarques
 | – Afrique centrale, de l’Est & australe |  | (1) |  |
 | *Bubulcus ibis ibis* (Héron garde-bœufs) |  |  |  |
 | – Afrique australe |  | 2c |  |
-| – Afrique tropicale |  |  | (1) |
+| – Afrique tropicale |  | (2c/2e) |  |
 | – Europe du Sud-Ouest |  |  | 1 |
 | – Afrique du Nord-Ouest |  |  | 1 |
 | – Méditerranée orientale & Asie du Sud-Ouest |  | 1 |  |
@@ -1268,36 +1273,36 @@ Remarques
 | – Afrique sub-saharienne |  |  | 1 |
 | – Europe du Nord & occidentale |  |  | 1 |
 | – Europe centrale & de l’Est |  |  | 1 |
-| – Asie de l’Ouest & du Sud-Ouest (rep) |  | (1) |  |
+| – Asie de l’Ouest & du Sud-Ouest (rep) |  | (2c) |  |
 | *Ardea melanocephala* (Héron mélanocéphale) |  |  |  |
-| – Afrique sub-saharienne |  |  | (1) |
+| – Afrique sub-saharienne |  | 2c |  |
 | *Ardea purpurea purpurea* (Héron pourpré) |  |  |  |
 | – Afrique tropicale | (3c) |  |  |
 | – Europe occidentale & Méditerranée occidentale/ Afrique de l’Ouest |  | 1 |  |
-| – Europe de l’Est, Mer Noire & Méditerranée occidentale /Afrique sub-saharienne |  | 2c |  |
+| – Europe de l’Est, Mer Noire & Méditerranée occidentale /Afrique sub-saharienne |  |  | 1 |
 | – Asie du Sud-Ouest | (2) |  |  |
 | *Ardea alba alba* (Grande Aigrette) |  |  |  |
-| – O, C & SE Europe/Mer Noire & Méditerranée |  | 1 |  |
-| – Asie de l’Ouest/Asie du Sud-Ouest |  | 1 |  |
+| – O, C & SE Europe/Mer Noire & Méditerranée |  |  | 1 |
+| – Asie de l’Ouest/Asie du Sud-Ouest | (2c) |  |  |
 | *Ardea alba melanorhynchos* (Grande Aigrette) |  |  |  |
-| – Afrique sub-saharienne & Madagascar |  |  | (1) |
+| – Afrique sub-saharienne & Madagascar |  | 2e |  |
 | *Ardea brachyrhyncha* (Héron à bec jaune) |  |  |  |
 | – Afrique sub-saharienne |  | 1 |  |
 | *Egretta ardesiaca* (Aigrette ardoisée) |  |  |  |
-| – Afrique sub-saharienne |  | 1 |  |
+| – Afrique sub-saharienne |  | (1) |  |
 | *Egretta vinaceigula* (Aigrette vineuse) |  |  |  |
 | – Afrique australe centrale | 1b/1c |  |  |
 | *Egretta garzetta garzetta* (Aigrette garzette) |  |  |  |
-| – Afrique sub-saharienne |  |  | (1) |
+| – Afrique sub-saharienne |  | 2c |  |
 | – Europe occidentale, NO Afrique |  |  | 1 |
-| – Europe centrale & E Europe, mer Noire, E Méditerranée |  | 1 |  |
-| – Asie de l’Ouest/SO Asie & NE Afrique & Afrique de l’Est |  | (1) |  |
+| – Europe centrale & E Europe, mer Noire, <br>E Méditerranée |  | 1 |  |
+| – Asie de l’Ouest/SO Asie & NE Afrique & Afrique de l’Est | 3c |  |  |
 | *Egretta gularis gularis* (Aigrette à gorge blanche) |  |  |  |
 | – Afrique de l’Ouest | 2 |  |  |
-| *Egretta gularis schistacea* (Aigrette à gorge blanche) |  |  |  |
+| *Egretta gularis schistacea* <br>(Aigrette à gorge blanche) |  |  |  |
 | – Afrique du Nord-Est & mer Rouge | 2 |  |  |
 | – Asie du Sud-Ouest & Asie du Sud | 2 |  |  |
-| *Egretta gularis dimorpha* (Aigrette à gorge blanche) |  |  |  |
+| *Egretta gularis dimorpha* <br>(Aigrette à gorge blanche) |  |  |  |
 | – Littoral de l’Afrique de l’Est | 2 |  |  |
 | Famille des BALAENICIPITIDAE (bec-en-sabot) |  |  |  |
 | *Balaeniceps rex* (Bec-en-sabot du Nil) |  |  |  |
@@ -1309,9 +1314,9 @@ Remarques
 | *Pelecanus rufescens* (Pélican gris) |  |  |  |
 | – Afrique tropicale & Arabie du Sud-Ouest |  | 1 |  |
 | *Pelecanus onocrotalus* (Pélican blanc) |  |  |  |
-| – Afrique australe |  | 1 |  |
+| – Afrique australe | (3c/3e) |  |  |
 | – Afrique de l’Ouest |  | 1 |  |
-| – Afrique de l’Est |  | 2c |  |
+| – Afrique de l’Est |  | 2e |  |
 | – Europe & Asie de l’Ouest (rep) | 1a |  |  |
 | Famille des FREGATIDAE (frégates) |  |  |  |
 | *Fregata ariel iredalei* (Frégate ariel) |  |  |  |
@@ -1331,7 +1336,7 @@ Remarques
 | *Microcarbo pygmeus* (Cormoran pygmée) |  |  |  |
 | – Mer Noire & Méditerranée |  | 1 |  |
 | – Asie du Sud-Ouest |  | 1 |  |
-| *Phalacrocorax aristotelis desmarestii*(Cormoran huppé) |  |  |  |
+| *Gulosus aristotelis desmarestii*(Cormoran huppé) |  |  |  |
 | – Méditerranée orientale (Croatie, mer Adriatique) (rep) | 1c |  |  |
 | *Phalacrocorax carbo carbo* (Grand Cormoran) |  |  |  |
 | – Europe du Nord-Ouest |  |  | 1 |
@@ -1365,90 +1370,90 @@ Remarques
 | *Haematopus ostralegus ostralegus* (Huîtrier pie) |  |  |  |
 | – Europe/Europe du Sud & de l’Ouest & NO Afrique | 4 |  |  |
 | *Haematopus ostralegus longipes* (Huîtrier pie) |  |  |  |
-| – SE Eur & O Asie/SO Asie & NE Afrique | 4 |  |  |
+| – SE Eur & O Asie/SO & Sud Asie & NE Afrique | 4/(3c) |  |  |
 | Famille des RECURVIROSTRIDAE (avocettes, échasses) |  |  |  |
 | *Recurvirostra avosetta* (Avocette élégante) |  |  |  |
 | – Afrique australe | 2 |  |  |
 | – Afrique de l’Est |  | (1) |  |
 | – O Europe & Afrique du Nord-Ouest (rep) |  | 1 |  |
-| – Europe du Sud-Est, mer Noire & Turquie (rep) |  | 1 |  |
+| – Europe du Sud-Est, mer Noire & Türkiye (rep) |  | 1 |  |
 | – Asie de l’Ouest & du Sud-Ouest/Afrique de l’Est | 2 |  |  |
 | *Himantopus himantopus himantopus* (Échasse blanche) |  |  |  |
-| – Afrique sub-saharienne (non compris le Sud) |  |  | (1) |
+| – Afrique sub-saharienne (non compris le Sud) |  | 2e |  |
 | – Afrique australe | 2 |  |  |
-| – SO Europe & Afrique du Nord-Ouest/Afrique de l’Ouest |  |  | 1 |
+| – SO Europe & Afrique du Nord-Ouest/Afrique de l’Ouest |  | 2e |  |
 | – Europe centrale & Méditerranée orientale/ Afrique du Nord-Afrique centrale |  | 1 |  |
 | – O, C & SO Asie/SO Asie & NE Afrique |  | (1) |  |
 | Famille des CHARADRIIDAE (vanneaux, pluviers, gravelots) |  |  |  |
 | *Pluvialis squatarola squatarola* (Pluvier argenté) |  |  |  |
-| – O Sibérie/O Europe & O Afrique |  |  | 1 |
-| – C & E Sibérie/SO Asie, Afrique de l’Est & australe |  | 1 |  |
+| – O Sibérie/O Europe & O Afrique |  | 2e |  |
+| – C & E Sibérie/SO Asie, Afrique de l’Est & australe | 3c |  |  |
 | *Pluvialis apricaria apricaria* (Pluvier doré) |  |  |  |
-| – Grande-Bretagne, Irlande, Danemark, Allemagne & Baltique (rep) |  | 2c |  |
+| – Grande-Bretagne, Irlande, Danemark, Allemagne & Baltique (rep) |  |  | 1 |
 | *Pluvialis apricaria altifrons* (Pluvier doré) |  |  |  |
 | – Islande & îles Féroé/côte Est-Atlantique |  |  | 1 |
 | – Europe du Nord & Europe occidentale & NO Afrique |  |  | 1 |
-| – Sibérie du Nord/mer Caspienne & Asie mineure |  | (1) |  |
+| – Sibérie du Nord/mer Caspienne & Asie mineure |  |  | 1 |
 | *Pluvialis fulva* (Pluvier fauve) |  |  |  |
-| – Sibérie du Nord et centrale/Asie du Sud & SO Asie, NE Afrique |  | (1) |  |
+| – Sibérie du Nord et centrale/Asie du Sud & SO Asie, NE Afrique | 3c |  |  |
 | *Eudromias morinellus* (Pluvier guignard) |  |  |  |
 | – Europe/Afrique du Nord-Ouest | 3c |  |  |
-| – Asie/Moyen-Orient |  | (1) |  |
+| – Asie/Moyen-Orient | (3c) |  |  |
 | *Charadrius hiaticula hiaticula* (Grand Gravelot) |  |  |  |
 | – Europe du Nord/Europe & Afrique du Nord |  | 1 |  |
-| *Charadrius hiaticula psammodromus* (Grand Gravelot) |  |  |  |
-| – Canada, Groenland & Islande/O & S Afrique |  |  | (1) |
+| *Charadrius hiaticula psammodromus* <br>(Grand Gravelot) |  |  |  |
+| – Canada, Groenland & Islande/O & S Afrique |  | (2c) |  |
 | *Charadrius hiaticula tundrae* (Grand Gravelot) |  |  |  |
-| – NE Europe & Sibérie/SO Asie, E & S Afrique |  |  | (1) |
+| – NE Europe & Sibérie/SO Asie, E & S Afrique |  |  | 1 |
 | *Charadrius dubius curonicus* (Petit Gravelot) |  |  |  |
 | – Europe & Afrique du Nord-Ouest/Afrique de l’Ouest |  |  | 1 |
 | – Asie de l’Ouest & du Sud-Ouest/Afrique de l’Est |  |  | (1) |
 | *Charadrius pecuarius* (Gravelot pâtre) |  |  |  |
-| – Afrique australe & orientale |  |  | (1) |
-| – Afrique de l’Ouest |  | (1) |  |
+| – Afrique australe & orientale |  | (2c/2e) |  |
+| – Afrique de l’Ouest |  | 1 |  |
 | *Charadrius tricollaris* (Gravelot à triple collier) |  |  |  |
 | – Afrique australe & orientale |  | 1 |  |
 | *Charadrius forbesi* (Pluvier de Forbes) |  |  |  |
 | – Afrique de l’Ouest & centrale | 2 |  |  |
-| *Charadrius marginatus hesperius* (Pluvier à front blanc) |  |  |  |
+| *Charadrius marginatus hesperius* <br>(Pluvier à front blanc) |  |  |  |
 | – Afrique de l’Ouest | 2 |  |  |
-| *Charadrius marginatus mechowi* (Pluvier à front blanc) |  |  |  |
+| *Charadrius marginatus mechowi* <br>(Pluvier à front blanc) |  |  |  |
 | – Intérieur de l’Afrique orientale & centrale | 2 |  |  |
-| *Charadrius alexandrinus alexandrinus* (Gravelot à collier interrompu) |  |  |  |
-| – Europe occidentale & Méditerranée occidentale/ Afrique de l’Ouest |  | 1 |  |
+| *Charadrius alexandrinus alexandrinus* <br>(Gravelot à collier interrompu) |  |  |  |
+| – Europe occidentale & Méditerranée occidentale/ Afrique de l’Ouest | 3c |  |  |
 | – Mer Noire & Méditerranée orientale/zone est du Sahel | 3c |  |  |
-| – SO Asie & Asie centrale/SO Asie & NE Afrique |  | (1) |  |
+| – SO Asie & Asie centrale/SO Asie & NE Afrique |  |  | 1 |
 | *Charadrius pallidus pallidus* (Pluvier élégant) |  |  |  |
 | – Afrique australe | 2 |  |  |
 | *Charadrius pallidus venustus* (Pluvier élégant) |  |  |  |
 | – Afrique de l’Est | 1c |  |  |
 | *Charadrius mongolus pamirensis* (Gravelot mongol) |  |  |  |
 | – Asie de l’Ouest et centrale/SO Asie & Afrique de l’Est |  |  | 1 |
-| *Charadrius leschenaultii leschenaultii* (Gravelot de Leschenault) |  |  |  |
-| – Asie centrale/Afrique de l’Ouest & australe |  | (1) |  |
-| *Charadrius leschenaultii columbinus* (Gravelot de Leschenault) |  |  |  |
-| – Turquie & SO Asie/Méditerranée orientale & mer Rouge | 1c |  |  |
-| *Charadrius leschenaultii scythicus* (Gravelot de Leschenault) |  |  |  |
+| *Charadrius leschenaultii leschenaultii* <br>(Gravelot de Leschenault) |  |  |  |
+| – Asie centrale/Afrique de l’Ouest & australe | 3e |  |  |
+| *Charadrius leschenaultii columbinus* <br>(Gravelot de Leschenault) |  |  |  |
+| – Türkiye & SO Asie/Méditerranée orientale & mer Rouge | 1c |  |  |
+| *Charadrius leschenaultii scythicus* <br>(Gravelot de Leschenault) |  |  |  |
 | – mer Caspienne & SO Asie/Arabie & NE Afrique |  | (1) |  |
 | *Charadrius asiaticus* (Pluvier asiatique) |  |  |  |
 | – SE Europe & Asie de l’Ouest/E Afrique & Afrique australe centrale | 3c |  |  |
 | *Vanellus vanellus* (Vanneau huppé) |  |  |  |
 | – Europe/O Asie/Europe, N Afrique & SO Asie | 4 |  |  |
 | *Vanellus spinosus* (Vanneau à éperons) |  |  |  |
-| – Mer Noire & Méditerranée (rep) |  | 1 |  |
+| – Est de la Méditerranée & Moyen-Orient |  | 1 |  |
 | *Vanellus albiceps* (Vanneau à tête blanche) |  |  |  |
-| – Afrique de l’Ouest & centrale |  | (1) |  |
+| – Afrique de l’Ouest & centrale | 3e |  |  |
 | *Vanellus lugubris* (Vanneau terne) |  |  |  |
 | – Partie méridionale de l’Afrique de l’Ouest | 2 |  |  |
-| – Afrique centrale & de l’Est |  | 1 |  |
+| – Afrique centrale & de l’Est |  | (1) |  |
 | *Vanellus melanopterus minor* (Vanneau à ailes noires) |  |  |  |
 | – Afrique australe | 1c |  |  |
 | *Vanellus coronatus coronatus* (Vanneau couronné) |  |  |  |
 | – Afrique de l’Est & Afrique australe |  | (2c) |  |
 | – Afrique centrale | (1c) |  |  |
 | – Afrique du Sud-Ouest |  | (1) |  |
-| *Vanellus senegallus senegallus* (Vanneau du Sénégal) |  |  |  |
-| – Afrique de l’Ouest |  | (1) |  |
+| *Vanellus senegallus senegallus* <br>(Vanneau du Sénégal) |  |  |  |
+| – Afrique de l’Ouest | (3e) |  |  |
 | *Vanellus senegallus lateralis* (Vanneau du Sénégal) |  |  |  |
 | – Afrique de l’Est & du Sud-Ouest | (3c) |  |  |
 | *Vanellus superciliosus* (Vanneau à poitrine châtaine) |  |  |  |
@@ -1457,16 +1462,16 @@ Remarques
 | – Asie centrale/S, SO Asie, NE Afrique | 1a/1b/2 |  |  |
 | *Vanellus leucurus* (Vanneau à queue blanche) |  |  |  |
 | – C & SO Asie/NE Afrique, SO & S Asie |  | 1 |  |
-| Famille des SCOLOPACIDAE (bécasseaux, bécassines, phalaropes et apparentés) |  |  |  |
+| Famille des SCOLOPACIDAE <br>(bécasseaux, bécassines, phalaropes et apparentés) |  |  |  |
 | *Numenius phaeopus phaeopus* (Courlis corlieu) |  |  |  |
-| – Europe du Nord/Afrique de l’Ouest |  |  | (1) |
+| – Europe du Nord/Afrique de l’Ouest |  |  | 1 |
 | – Sibérie occidentale/Afrique australe & orientale |  |  | (1) |
 | *Numenius phaeopus islandicus* (Courlis corlieu) |  |  |  |
 | – Islande/Féroé & Écosse/Afrique de l’Ouest |  |  | 1 |
 | *Numenius phaeopus alboaxillaris* (Courlis corlieu) |  |  |  |
 | – Nord de la mer Caspienne/Afrique de l’Est | 1c |  |  |
 | *Numenius phaeopus rogachevae* (Courlis corlieu) |  |  |  |
-| – C Sibérie (rep) | [tab] | [tab] | [tab](1) |
+| – Sibérie centrale (rep) | [tab]2 | [tab] | [tab] |
 | *Numenius tenuirostris* (Courlis à bec grêle) |  |  |  |
 | – Sibérie centrale/Méditerranée & SO Asie | 1a/1b/1c |  |  |
 | *Numenius arquata arquata* (Courlis cendré) |  |  |  |
@@ -1481,8 +1486,8 @@ Remarques
 | – Sibérie occidentale/Afrique de l’Ouest & du Sud‑Ouest | 4 |  |  |
 | – Sibérie centrale/Asie du Sud & SO Asie & Afrique orientale | 4 |  |  |
 | *Limosa limosa limosa* (Barge à queue noire) |  |  |  |
-| – Europe occidentale, NO Afrique & Afrique de l’Ouest | 3c |  |  |
-| – Europe orientale/Afrique du Nord | 3c |  |  |
+| – Europe occidentale, NO Afrique & Afrique de l’Ouest | 3c/3e |  |  |
+| – Europe orientale/Afrique du Nord | 3c/3e |  |  |
 | – Asie de l’Ouest et centrale/SO Asie & Afrique de l’Est | 3c |  |  |
 | *Limosa limosa islandica* (Barge à queue noire) |  |  |  |
 | – Islande/Europe occidentale | 4 |  |  |
@@ -1498,52 +1503,52 @@ Remarques
 | – NE Canada & Groenland/Europe occidentale | 4 |  |  |
 | *Calidris pugnax* (Combattant varié) |  |  |  |
 | – Europe du Nord & Sibérie occidentale/Afrique de l’Ouest |  | 2c |  |
-| – Sibérie du Nord/SO Asie, E & S Afrique |  |  | 1 |
+| – Sibérie du Nord/SO Asie, E & S Afrique |  | (2c/2e) |  |
 | *Calidris falcinellus falcinellus* (Bécasseau falcinelle) |  |  |  |
-| – Europe du Nord/SO Asie & Afrique |  | 2c |  |
+| – Europe du Nord/SO Asie & Afrique |  | 2c/2e |  |
 | *Calidris ferruginea* (Bécasseau cocorli) |  |  |  |
 | – Sibérie occidentale/Afrique de l’Ouest | 4 |  |  |
 | – Sibérie centrale/SO Asie, E & S Afrique | 4 |  |  |
 | *Calidris temminckii* (Bécasseau de Temminck) |  |  |  |
-| – Fennoscandie/Afrique du Nord & de l’Ouest | 3c |  |  |
-| – NE Europe & O Sibérie/SO Asie & Afrique de l’Est |  |  | (1) |
+| – Fennoscandie/Afrique du Nord & de l’Ouest | 3c/3e |  |  |
+| – NE Europe & O Sibérie/SO Asie & Afrique de l’Est |  | (2c/2e) |  |
 | *Calidris alba alba* (Bécasseau sanderling) |  |  |  |
 | – Europe Est-Atlantique/Afrique de l’Ouest & Afrique australe (hiv) |  |  | 1 |
-| – Asie du Sud-Ouest, Afrique de l’Est & australe (hiv) |  |  | 1 |
+| – Asie du Sud-Ouest, Afrique de l’Est & australe (hiv) |  | (2e) |  |
 | *Calidris alpina alpina* (Becasseau variable) |  |  |  |
 | – E Europe & NO Sibérie/O Europe & NO Afrique |  |  | 1 |
 | *Calidris alpina arctica* (Bécasseau variable) |  |  |  |
 | – NE Groenland/Afrique de l’Ouest | 3a |  |  |
 | *Calidris alpina schinzii* (Bécasseau variable) |  |  |  |
 | – Islande & Groenland/NO Afrique et Afrique de l’Ouest |  |  | 1 |
-| – Grande-Bretagne& Irlande/SO Europe & NO Afrique |  | 1 |  |
+| – Grande-Bretagne& Irlande/SO Europe & NO Afrique | 3e |  |  |
 | – Mer Baltique/SO Europe & NO Afrique | 1c |  |  |
 | *Calidris alpina centralis* (Bécasseau variable) |  |  |  |
-| – Sibérie centrale/SO Asie & NE Afrique |  |  | (1) |
+| – Sibérie centrale/SO Asie & NE Afrique |  |  | 1 |
 | *Calidris maritima* (Bécasseau violet) |  |  |  |
 | – N Europe & O Sibérie (rep) |  | 1 |  |
 | – NE Canada & N Groenland/Europe (rep) | 2 |  |  |
 | *Calidris minuta* (Bécasseau minute) |  |  |  |
-| – N Europe/S Europe, Afrique du Nord & de l’Ouest |  | (2c) |  |
-| – Sibérie occidentale/SO Asie, E & S Afrique |  |  | (1) |
+| – N Europe/S Europe, Afrique du Nord & de l’Ouest |  | (2c/2e) |  |
+| – Sibérie occidentale/SO Asie, E & S Afrique |  | (2c/2e) |  |
 | *Scolopax rusticola* (Bécasse des bois) |  |  |  |
-| – Europe/Europe du Sud & de l’Ouest & Afrique du Nord |  |  | 1 |
-| – Sibérie occidentale/Asie du Sud-Ouest (mer Caspienne) |  |  | (1) |
+| – Europe/Europe du Sud & de l’Ouest & Afrique du Nord |  | 2c |  |
+| – Sibérie occidentale/Asie du Sud-Ouest <br>(mer Caspienne) |  |  | (1) |
 | *Gallinago stenura* (Bécassine à queue pointue) |  |  |  |
 | – Sibérie du Nord/Asie du Sud & Afrique de l’Est |  |  | (1) |
 | *Gallinago media* (Bécassine double) |  |  |  |
-| – Scandinavie/probablement Afrique de l’Ouest | 4 |  |  |
+| – Scandinavie/Afrique centrale | 4 |  |  |
 | – Sibérie occidentale & NE Europe/Afrique du Sud‑Est | 4 |  |  |
-| *Gallinago gallinago gallinago* (Bécassine des marais) |  |  |  |
+| *Gallinago gallinago gallinago* <br>(Bécassine des marais) |  |  |  |
 | – Europe/Europe du Sud & de l’Ouest & NO Afrique |  | 2c |  |
-| – Sibérie occidentale/Asie du Sud-Ouest & Afrique |  |  | 1 |
-| *Gallinago gallinago faeroeensis* (Bécassine des marais) |  |  |  |
-| – Islande/Féroé & Écosse du Nord/Irlande |  |  | 1 |
+| – Sibérie occidentale/Asie du Sud-Ouest & Afrique |  | (2c) |  |
+| *Gallinago gallinago faeroeensis* <br>(Bécassine des marais) |  |  |  |
+| – Islande/Féroé & Écosse du Nord/Irlande |  | 2c |  |
 | *Lymnocryptes minimus* (Bécassine sourde) |  |  |  |
 | – Europe du Nord/S & O Europe & Afrique de l’Ouest |  |  | 1 |
 | – Sibérie occidentale/SO Asie & NE Afrique |  |  | 1 |
 | *Phalaropus lobatus* (Phalarope à bec étroit) |  |  |  |
-| – Eurasie occidentale/mer d’Oman |  |  | 1 |
+| – NO Eurasie (rep)/mer d’Oman |  |  | (1) |
 | *Phalaropus fulicarius* (Phalarope à bec large) |  |  |  |
 | – Canada & Groenland/côte atlantique de l’Afrique |  | 2c |  |
 | *Xenus cinereus* (Chevalier bargette) |  |  |  |
@@ -1553,43 +1558,43 @@ Remarques
 | – E Europe & O Sibérie/Afrique centrale, E & S Afrique |  |  | (1) |
 | *Tringa ochropus* (Chevalier cul-blanc) |  |  |  |
 | – Europe du Nord/S & O Europe, Afrique de l’Ouest |  |  | 1 |
-| – Sibérie occidentale/SO Asie, NE Afrique & Afrique de l’Est |  | (2c) |  |
+| – Sibérie occidentale/SO Asie, NE Afrique & Afrique de l’Est |  |  | 1 |
 | *Tringa erythropus* (Chevalier arlequin) |  |  |  |
-| – N Europe/Europe du Sud, Afrique du Nord et de l’Ouest | 3c |  |  |
-| – Sibérie occidentale/SO Asie, NE Afrique & Afrique de l’Est |  | (1) |  |
+| – N Europe/Europe du Sud, Afrique du Nord et de l’Ouest | 3c/3e |  |  |
+| – Sibérie occidentale/SO Asie, NE Afrique & Afrique de l’Est |  | 2c/2e |  |
 | *Tringa nebularia* (Chevalier aboyeur) |  |  |  |
 | – Europe du Nord/SO Europe, NO & O Afrique |  |  | 1 |
-| – Sibérie occidentale/SO Asie, E & S Afrique |  |  | (1) |
+| – Sibérie occidentale/SO Asie, E & S Afrique |  | (2c) |  |
 | *Tringa totanus totanus* (Chevalier gambette) |  |  |  |
 | – Europe du Nord (reproduction) |  | 2c |  |
-| – Europe centrale & de l’Est (reproduction) |  | 2c |  |
-| – Grande-Bretagne & Irlande/Grande-Bretagne, Irlande, France | 3c |  |  |
+| – Europe centrale & de l’Est (reproduction) |  | 2c/2e |  |
+| – Grande-Bretagne & Irlande/Grande-Bretagne, Irlande, France | 3c/3e |  |  |
 | *Tringa totanus robusta* (Chevalier gambette) |  |  |  |
 | – Islande & Féroe/Europe occidentale |  |  | 1 |
 | *Tringa totanus ussuriensis* (Chevalier gambette) |  |  |  |
-| – Asie de l’Ouest/SO Asie & NE Afrique & Afrique de l’Est |  |  | (1) |
+| – Asie de l’Ouest/SO Asie & NE Afrique & Afrique de l’Est |  | (2c) |  |
 | *Tringa glareola* (Chevalier sylvain) |  |  |  |
 | – Europe du Nord-Ouest/Afrique de l’Ouest |  |  | 1 |
-| – NE Europe & O Sibérie/Afrique de l’Est et australe |  |  | (1) |
+| – NE Europe & O Sibérie/Afrique de l’Est et australe |  | 2c |  |
 | *Tringa stagnatilis* (Chevalier stagnatile) |  |  |  |
-| – Europe de l’Est/Afrique de l’Ouest & centrale |  | (1) |  |
-| – Asie de l’Ouest/SO Asie, Afrique orientale et australe |  | 1 |  |
+| – Europe de l’Est/Afrique de l’Ouest & centrale | (3c) |  |  |
+| – Asie de l’Ouest/SO Asie, Afrique orientale et australe |  | (2c/2e) |  |
 | Famille des DROMADIDAE (drome) |  |  |  |
 | *Dromas ardeola* (Drome ardéole) |  |  |  |
 | – Nord-Ouest de l’océan Indien, mer Rouge & Golfe |  | 1 |  |
 | Famille des GLAREOLIDAE (courvites, glaréoles) |  |  |  |
 | *Glareola pratincola pratincola* (Glaréole à collier) |  |  |  |
-| – Europe occidentale & NO Afrique/Afrique de l’Ouest |  | 1 |  |
+| – Europe occidentale & NO Afrique/Afrique de l’Ouest | 2 |  |  |
 | – Mer Noire & Méditerranée orientale/zone est du Sahel | 2 |  |  |
-| – SO Asie/SO Asie & NE Afrique |  | (1) |  |
+| – SO Asie/SO Asie & NE Afrique | 3c |  |  |
 | *Glareola nordmanni* (Glaréole à ailes noires) |  |  |  |
 | – SE Europe & Asie de l’Ouest/Afrique australe | 4 |  |  |
 | *Glareola ocularis* (Glaréole malgache) |  |  |  |
-| – Madagascar/Afrique de l’Est | 1b/1c |  |  |
+| – Madagascar/Afrique de l’Est | 1c |  |  |
 | *Glareola nuchalis nuchalis* (Glaréole auréolée) |  |  |  |
 | – Afrique de l’Est & Afrique centrale |  | (1) |  |
 | *Glareola nuchalis liberiae* (Glaréole auréolée) |  |  |  |
-| – Afrique de l’Ouest |  |  | 1 |
+| – Afrique de l’Ouest |  | (2c) |  |
 | *Glareola cinerea* (Glaréole grise) |  |  |  |
 | – SE Afrique de l’Ouest & Afrique centrale | (2) |  |  |
 | Famille des LARIDAE (goélands, mouettes et apparentés) |  |  |  |
@@ -1601,73 +1606,73 @@ Remarques
 | – Littoral de l’Afrique de l’Ouest & Afrique centrale | 1c |  |  |
 | – Afrique de l’Est & Afrique australe | 1c |  |  |
 | *Hydrocoloeus minutus* (Mouette pygmée) |  |  |  |
-| – Europe centrale & E Europe/SO Europe & Méditerranée occidentale |  | 1 |  |
-| – O Asie/Méditerranée orientale, mer noire & mer Caspienne | (3c) |  |  |
+| – Europe centrale & E Europe/SO Europe & Méditerranée occidentale | (3c/3e) |  |  |
+| – O Asie/Méditerranée orientale, mer noire & mer Caspienne | (3c/3e) |  |  |
 | *Xema sabini sabini* (Mouette de Sabine) |  |  |  |
 | – Canada & Groenland/SE Atlantique |  |  | (1) |
 | *Rissa tridactyla tridactyla* (Mouette tridactyle) |  |  |  |
 | – Arctique de NE Canada à Novaya Zemlya/N Atlantique | [tab]1b | [tab] | [tab] |
 | *Larus genei* (Goéland railleur) |  |  |  |
 | – Afrique de l’Ouest (rep) |  | 1 |  |
-| – Mer Noire & Méditerranée (rep) |  | 2a/(2c) |  |
-| – Asie de l’Ouest, du Sud-Ouest et du Sud (rep) |  |  | 1 |
+| – Mer Noire & Méditerranée (rep) |  | 2a/(2e) |  |
+| – Asie de l’Ouest, du Sud-Ouest et du Sud (rep) |  | 2c/2e |  |
 | *Larus ridibundus* (Mouette rieuse) |  |  |  |
 | – O Europe/O Europe, Méditerranée occidentale, Afrique de l’Ouest |  | 2c |  |
 | – Europe de l’Est/mer Noire & Méditerranée orientale |  |  | 1 |
-| – Asie de l’Ouest/SO Asie & NE Afrique |  |  | (1) |
+| – Asie de l’Ouest/SO Asie & NE Afrique |  |  | 1 |
 | *Larus hartlaubii* (Mouette de Hartlaub) |  |  |  |
-| – Littoral de l’Afrique du Sud-Ouest |  | 1 |  |
-| *Larus cirrocephalus poiocephalus* (Mouette à tête grise) |  |  |  |
+| – Littoral de l’Afrique du Sud-Ouest | 3c/3e |  |  |
+| *Larus cirrocephalus poiocephalus* <br>(Mouette à tête grise) |  |  |  |
 | – Afrique de l’Ouest |  | (1) |  |
 | – Afrique centrale, orientale et australe |  |  | (1) |
 | *Larus ichthyaetus* (Goéland ichthyaète) |  |  |  |
-| – Mer Noire & mer Caspienne/Asie du Sud-Ouest | 3a |  |  |
+| – Mer Noire & mer Caspienne/Asie du Sud-Ouest |  | 2a |  |
 | *Larus melanocephalus* (Mouette mélanocéphale) |  |  |  |
-| – O Europe, Méditerranée & NO Afrique |  | 2a |  |
+| – O Europe, Méditerranée & NO Afrique |  | 2a(2e) |  |
 | *Larus hemprichii* (Goéland de Hemprich) |  |  |  |
-| – Mer Rouge, Golfe, Arabie & Afrique de l’Est |  | 1 |  |
+| – Mer Rouge, Golfe, Arabie & Afrique de l’Est | 3c |  |  |
 | *Larus leucophthalmus* (Goéland à iris blanc) |  |  |  |
 | – Mer Rouge & côtes avoisinantes | 1a |  |  |
 | *Larus audouinii* (Goéland d’Audouin) |  |  |  |
 | – Méditerrannée/côtes N & O de l’Afrique | 1a/3a |  |  |
 | *Larus canus canus* (Goéland cendré) |  |  |  |
-| – NO & C Europe/côte Atlantique & Méditerrannée |  |  | 1 |
+| – NO & C Europe/côte Atlantique & Méditerrannée |  | 2c | 1 |
 | *Larus canus heinei* (Goéland cendré) |  |  |  |
-| – NE Europe & Sibérie occidentale/mer Noire & mer Caspienne |  |  | 1 |
+| – NE Europe & Sibérie occidentale/mer Noire & mer Caspienne |  | 2c/2e |  |
 | *Larus dominicanus vetula* (Goéland dominicain) |  |  |  |
-| – Littoral de l’Afrique australe |  | 1 |  |
+| – Littoral de l’Afrique australe | (3c) |  |  |
 | – Littoral de l’Afrique de l’Ouest | 1c |  |  |
-| *Larus fuscus fuscus* (Goéland brun, Goéland de la Baltique) |  |  |  |
+| *Larus fuscus fuscus* <br>(Goéland brun, Goéland de la Baltique) |  |  |  |
 | – NE Europe/mer Noire, SO Asie & Afrique orientale | 3c |  |  |
 | *Larus fuscus graellsii* (Goéland brun) |  |  |  |
-| – Europe occidentale/Méditerranée & Afrique de l’Ouest |  |  | 1 |
+| – Europe occidentale/Méditerranée & Afrique de l’Ouest |  | 2e |  |
 | *Larus fuscus intermedius* (Goéland brun) |  |  |  |
 | – S Scandinavie, Pays-Bas, delta de l’Ebre, Espagne |  |  | 1 |
-| *Larus fuscus heuglini* (Goéland brun, Goéland de Sibérie) |  |  |  |
+| *Larus fuscus heuglini* <br>(Goéland brun, Goéland de Sibérie) |  |  |  |
 | – NE Europe & O Sibérie/SO Asie & NE Afrique |  |  | (1) |
-| *Larus fuscus barabensis* (Goéland brun, Goéland de Baraba) |  |  |  |
-| – Sibérie du Sud-Ouest/Asie du Sud-Ouest |  |  | (1) |
+| *Larus fuscus barabensis* <br>(Goéland brun, Goéland de Baraba) |  |  |  |
+| – Sibérie du Sud-Ouest/Asie du Sud-Ouest |  |  | 1 |
 | *Larus argentatus argentatus* (Goéland argenté) |  |  |  |
-| – Europe du Nord et du Nord-Ouest |  | 2c |  |
+| – Europe du Nord et du Nord-Ouest |  | 2c/2e |  |
 | *Larus argentatus argenteus* (Goéland argenté) |  |  |  |
-| – Islande & Europe occidentale |  | 2c |  |
+| – Islande & Europe occidentale |  | 2c/2e |  |
 | *Larus armenicus* (Goéland d’Arménie) |  |  |  |
-| – Arménie, Turquie orientale & NO Iran | 3a/3c |  |  |
+| – Arménie, Türkiye orientale & NO Iran | 3a |  |  |
 | *Larus michahellis* (Goéland leucophée) |  |  |  |
 | – Méditerranée, péninsule Ibérique & Maroc |  |  | 1 |
 | *Larus cachinnans* (Goéland pontique) |  |  |  |
 | – Mer Noire & Asie de l’Ouest/SO Asie, NE Afrique |  |  | 1 |
-| *Larus glaucoides glaucoides* (Goéland ailes blanches) |  |  |  |
+| *Larus glaucoides glaucoides* <br>(Goéland ailes blanches) |  |  |  |
 | – Groenland/Islande & Europe du Nord-Ouest |  |  | 1 |
-| *Larus hyperboreus hyperboreus* (Goéland bourgmestre) |  |  |  |
-| – Svalbard & N Russie (rep) |  |  | (1) |
-| *Larus hyperboreus leuceretes* (Goéland bourgmestre) |  |  |  |
+| *Larus hyperboreus hyperboreus* <br>(Goéland bourgmestre) |  |  |  |
+| – Svalbard & N Russie (rep) |  | (1) |  |
+| *Larus hyperboreus leuceretes* <br>(Goéland bourgmestre) |  |  |  |
 | – Canada, Groenland & Irlande (rep) |  |  | (1) |
 | *Larus marinus* (Goéland marin) |  |  |  |
-| – Europe du Nord & occidentale |  |  | 1 |
+| – Europe du Nord & occidentale |  | 2c |  |
 | *Onychoprion fuscatus nubilosa* (Sterne fuligineuse) |  |  |  |
 | – Mer Rouge, golfe d’Aden, E au Pacifique |  | 2a |  |
-| *Onychoprion anaethetus melanopterus* (Sterne bridée) |  |  |  |
+| *Onychoprion anaethetus melanopterus* <br>(Sterne bridée) |  |  |  |
 | – O Afrique | 1c |  |  |
 | *Onychoprion anaethetus antarcticus* (Sterne bridée) |  |  |  |
 | – Mer Rouge, E Afrique, golfe Persique, mer d’Oman jusqu’en Inde occidentale |  |  | 1 |
@@ -1682,17 +1687,18 @@ Remarques
 | *Sternula saundersi* (Sterne de Saunders) |  |  |  |
 | – O Asie du Sud, mer Rouge, Golfe & Afrique de l’Est | 2 |  |  |
 | *Sternula balaenarum* (Sterne des baleiniers) |  |  |  |
-| – Namibie & Afrique du Sud/côte atlantique du Ghana | 1b/1c |  |  |
+| – Namibie & Afrique du Sud/côte atlantique du Ghana | 1c |  |  |
 | *Gelochelidon nilotica nilotica* (Sterne hansel) |  |  |  |
 | – Europe occidentale/Afrique de l’Ouest |  | 1 |  |
 | – Mer Noire & Méditerranée orientale/Afrique orientale | 3c |  |  |
 | – Asie de l’Ouest & Asie centrale/Asie du Sud‑Ouest | 2 |  |  |
 | *Hydroprogne caspia* (Sterne caspienne) |  |  |  |
+| – Madagascar (rep) | 1c |  |  |
 | – Afrique australe (rep) | 1c |  |  |
 | – Afrique de l’Ouest (rep) |  | 1 |  |
-| – Baltique (rep) |  | 1 |  |
+| – Baltique (rep) | 1 |  |  |
 | – Mer Noire (rep) | 1c |  |  |
-| – Mer Caspienne (rep) | 2 |  |  |
+| – Mer Caspienne (rep) |  | 1 |  |
 | *Chlidonias hybrida hybrida* (Guifette moustac) |  |  |  |
 | – Europe occidentale & Afrique du Nord-Ouest (rep) |  | 1 |  |
 | – Mer Noire & Méditerranée orientale (rep) |  |  | (1) |
@@ -1701,7 +1707,7 @@ Remarques
 | – Afrique orientale (Kenya & Tanzanie) | 2 |  |  |
 | – Afrique australe (Malawi & Zambie à l’Afrique du Sud) | 1c |  |  |
 | *Chlidonias leucopterus* (Guifette leucoptère) |  |  |  |
-| – Europe orientale & Asie de l’Ouest/Afrique |  |  | (1) |
+| – Europe orientale & Asie de l’Ouest/Afrique |  | 2c |  |
 | *Chlidonias niger niger* (Guifette noire) |  |  |  |
 | – Europe & Asie occidentale/côte atlantique de l’Afrique |  | 2c |  |
 | *Sterna dougallii dougallii* (Sterne de Dougall) |  |  |  |
@@ -1716,7 +1722,7 @@ Remarques
 | – Europe du Nord & de l’Est (rep) |  |  | 1 |
 | – Asie occidentale (rep) |  |  | (1) |
 | *Sterna repressa* (Sterne à joues blanches) |  |  |  |
-| – O Asie du Sud, mer Rouge, Golfe & Afrique de l’Est |  |  | 1 |
+| – O Asie du Sud, mer Rouge, Golfe & Afrique de l’Est |  |  | (1) |
 | *Sterna paradisaea* (Sterne arctique) |  |  |  |
 | – Eurasie occidentale (rep) |  |  | 1 |
 | *Sterna vittata vittata* (Sterne couronnée) |  |  |  |
@@ -1725,17 +1731,17 @@ Remarques
 | – Tristan da Cunha & Gough/Afrique du Sud | 1c |  |  |
 | *Sterna vittata sanctipauli*(Sterne couronnée*)* |  |  |  |
 | – Amsterdam et St Paul/Afrique du Sud | [tab]1c | [tab] | [tab] |
-| *Thalasseus bengalensis bengalensis* (Sterne voyageuse) |  |  |  |
+| *Thalasseus bengalensis bengalensis* <br>(Sterne voyageuse) |  |  |  |
 | – Golfe/Asie du Sud |  |  | 1 |
-| – Mer Rouge/Afrique orientale |  |  | 1 |
-| *Thalasseus bengalensis emigratus* (Sterne voyageuse) |  |  |  |
+| – Mer Rouge/Afrique orientale |  |  | (1) |
+| *Thalasseus bengalensis emigratus* <br>(Sterne voyageuse) |  |  |  |
 | – S méditerranéen/côtes NO & Afrique de l’Ouest | 1c |  |  |
 | *Thalasseus sandvicensis sandvicensis* (Sterne caugek) |  |  |  |
 | – Europe occidentale/Afrique de l’Ouest |  |  | 1 |
 | – Mer Noire & Méditerranée (rep) |  | 2a |  |
-| – Asie de l’Ouest & Asie centrale/Asie du Sud‑Ouest & du Sud |  |  | 1 |
+| – Asie de l’Ouest & Asie centrale/Asie du Sud‑Ouest & du Sud |  | 2c |  |
 | *Thalasseus maximus albidorsalis* (Sterne royale) |  |  |  |
-| – Afrique de l’Ouest (rep) |  | 2a |  |
+| – Afrique de l’Ouest (rep) |  | 2a/2e |  |
 | *Thalasseus bergii bergii* (Sterne huppée) |  |  |  |
 | – Afrique australe (Angola-Mozambique) | 2 |  |  |
 | – Madagascar & Mozambique/Afrique australe | 1c |  |  |
@@ -1744,39 +1750,45 @@ Remarques
 | *Thalasseus bergii thalassinus* (Sterne huppée) |  |  |  |
 | – Afrique orientale & Seychelles | 1c |  |  |
 | Famille des STERCORARIIDAE (labbes) |  |  |  |
-| *Stercorarius longicaudus longicaudus* (Labbe à longue queue) |  |  |  |
+| *Stercorarius longicaudus longicaudus* <br>(Labbe à longue queue) |  |  |  |
 | – N Europe & O Sibérie/S Atlantique | [tab] | [tab] | [tab]1 |
 | *Catharacta skua* (Grande Labbe) |  |  |  |
-| – N Europe/N Atlantique | [tab] | [tab]1 | [tab] |
+| – N Europe/N Atlantique |  | 1 |  |
 | Famille des ALCIDAE (guillemots, pingouins et apparentés) |  |  |  |
 | *Fratercula arctica* (Macareux moine) |  |  |  |
-| – Baie d’Hudson & Maine E au S Groenland, Islande, île Bear, Norvège au S Novaya Zemlya | 1b |  |  |
-| – NE du Canada, N Groenland à Jan Mayen, Svalbard, N Novaya Zemlya | 1b |  |  |
-| – Féroé, S Norvège & Suède, Grande-Bretagne, Irlande, NO France | 1b |  |  |
+| – Atlantique Est (rep) | 1b |  |  |
 | *Cepphus grylle grylle* (Guillemot à miroir) |  |  |  |
-| – Mer Baltique | 3c |  |  |
+| – Mer Baltique |  | 1 |  |
 | *Cepphus grylle mandtii* (Guillemot à miroir) |  |  |  |
-| – Arctique E Amérique du Nord au Groenland, Jan Mayen et Svalbard E en passant par la Sibérie à l’Alaska |  |  | 1 |
+| – Arctique canadien Est & Groenland de l’Ouest (rep) |  |  | 1 |
+| – Groenland de l’Est à l’Est de la mer de Laptev (rep) |  |  | (1) |
 | *Cepphus grylle arcticus* (Guillemot à miroir) |  |  |  |
-| – N Amérique, S Groenland, Grande-Bretagne, Irlande, Scandinavie, mer Blanche |  |  | 1 |
+| – Nord-Est de l’Amérique & Groenland du Sud (rep) |  |  | (1) |
+| – Îles britanniques & Europe du Nord |  |  | 1 |
 | *Cepphus grylle islandicus* (Guillemot à miroir) |  |  |  |
 | – Islande | 3c |  |  |
 | *Cepphus grylle faeroeensis* (Guillemot à miroir) |  |  |  |
 | – Féroé |  | (1) |  |
 | *Alca torda torda* (Pingouin torda) |  |  |  |
-| – E Amérique du Nord, Groenland, E à la mer Baltique & mer Blanche | 4 |  |  |
+| – Atlantique Ouest |  |  | 1 |
+| – Atlantique Ouest |  |  | 1 |
 | *Alca torda islandica* (Pingouin torda) |  |  |  |
-| – Islande, Féroé, Grande-Bretagne, Irlande, Helgoland, NO France | 4 |  |  |
+| – Islande, Féroé, Grande-Bretagne, Irlande, Helgoland, NO France |  |  | (1) |
 | *Alle alle alle* (Mergule nain) |  |  |  |
-| – Haut arctique, île de Baffin – Novaya Zemlya |  |  | 1 |
+| – Atlantique Ouest (rep) |  |  | (1) |
+| – Atlantique Est (rep) |  |  | (1) |
+| *Alle alle polaris* (Mergule nain) |  |  |  |
+| – Franz Josef & Severnaya Zemlya (rep) |  |  | (1) |
 | *Uria lomvia lomvia* (Guillemot de Brünnich) |  |  |  |
-| – E Amérique du Nord, Groenland, E à Severnaya Zemlya |  | 2c |  |
+| – Atlantique Ouest (rep) |  | 2c |  |
+| – Atlantique Est (rep) |  | 2c |  |
 | *Uria aalge aalge* (Guillemot de Troïl) |  |  |  |
-| – Islande, Féroé, Écosse, S Norvège, mer Baltique |  | 2c |  |
+| – Atlantique Est (rep) |  |  | 1 |
+| – Mer Baltique (rep) |  | 1 |  |
 | *Uria aalge albionis* (Guillemot de Troïl) |  |  |  |
 | – Irlande, S Grande-Bretagne, France, péninsule Ibérique, Helgoland |  |  | 1 |
 | *Uria aalge hyperborea* (Guillemot de Troïl) |  |  |  |
-| – Svalbard, N Norvège à Novaya Zemlya |  |  | 1 |
+| – Svalbard, N Norvège à Novaya Zemlya |  | 2c |  |
 
 Champ d’application le 31 mai 2022
 
@@ -1869,8 +1881,7 @@ Champ d’application le 31 mai 2022
 | Ukraine | 18 octobre | 2002 | 1<sup>er</sup> janvier | 2003 |
 | Union européenne (UE)* | 27 juillet | 2005 | 1<sup>er</sup> octobre | 2005 |
 | Zimbabwe | 8 mars | 2012 A | 1<sup>er</sup> juin | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Ministère des Affaires étrangères des Pays-Bas: https://treatydatabase.overheid.nl/ ou obtenus à la Direction du droit international public, Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Avec une réserve concernant le Groenland. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Avec une réserve concernant le Groenland. |  |  |  |  |
 
 [^1]: Sans réserve de ratification.
 [^2]: RS 0.451.46
@@ -1882,7 +1893,8 @@ Champ d’application le 31 mai 2022
 [^8]: La carte n’est pas publiée au RO.
 [^9]: L’«utilisation durable» signifie l’utilisation des composantes de la diversité biologique de façon et dans des proportions ne menant pas au déclin à long-terme de la biodiversité, et maintenant ainsi son potentiel à répondre aux besoins et aspirations des générations actuelles et futures.
 [^10]: La gestion adaptative des prélèvements correspond à la procédure périodique de mise en place de réglementations sur la chasse, basées sur un système de suivi des populations et des habitats, un suivi des niveaux de prélèvement, une analyse des données et la définition d’options réglementaires.
-[^11]: Nouvelle teneur selon les Am. adoptés le 18 mai 2012, en vigueur depuis le 16 août 2012.
-[^12]: «Pêche» englobe l’aquaculture et fait référence soit aux poissons marins, soit aux poissons d’eau douce, crustacés et mollusques (p. ex. bivalves, gastropodes et céphalopodes).
-[^13]: Tableau 1, «Etat des populations d’oiseaux d’eaux migrateurs» fait partie du Plan d’action contenu en Annexe 3 de l’Accord.
-[^14]: Le 18 février 2019 la Suisse a présenté une réserve conformément à l’art. X de l’Accord dans l’attente de l’accomplissement des procédures internes d’approbation concernant cet amendement, tel qu’accepté lors de la 7e session de la réunion des Parties à l’Accord.
+[^11]: Aux fins de la mise en œuvre de l’AEWA, la définition de «zones humides» telle que fournie par l’art. 1.1 de la Convention relative aux zones humides d’importance internationale particulièrement comme habitats des oiseaux d’eau (RS 0.451.45), s’appliquera.
+[^12]: Nouvelle teneur selon les Am. adoptés le 18 mai 2012, en vigueur depuis le 16 août 2012.
+[^13]: «Pêche» englobe l’aquaculture et fait référence soit aux poissons marins, soit aux poissons d’eau douce, aux crustacés et aux mollusques (p. ex. bivalves, gastropodes et céphalopodes).
+[^14]: Tableau 1, «État des populations d’oiseaux d’eaux migrateurs» fait partie du Plan d’action contenu en Annexe 3 de l’Accord.
+[^15]: Le 18 février 2019, la Suisse a présenté une réserve conformément à l’art. X de l’Accord dans l’attente de l’accomplissement des procédures internes d’approbation concernant cet amendement, tel qu’accepté lors de la 7e session de la Réunion des Parties à l’Accord.
