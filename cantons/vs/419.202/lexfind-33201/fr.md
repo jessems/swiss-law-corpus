@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.202"
 title: "Verordnung betreffend die Besoldung des Personals der Pädagogischen Hochschule Wallis"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.202/versions/2734/show_as_json"
+version: "2022-12-30"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.202/versions/3179/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le traitement du personnel de la Haute école pédagogi
 
 (OTP-HEP-VS)
 
-du 04.11.2020 (état 01.01.2021)
+du 04.11.2020 (état 30.12.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -713,7 +713,7 @@ Toutefois, une activité antérieure en relation avec le domaine d'enseignement 
 
 ###### Art. T1-1 Mesures transitoires
 
-<sup>1</sup> Durant la phase transitoire jusqu’au 31 décembre 2022, la HEP-VS peut continuer à bénéficier des conseils et appuis des services centraux de l’Administration cantonale, notamment de l’Administration cantonale des finances (ACF), de la Section des traitements du Service des ressources humaines (SRH) et du Service immobilier et patrimoine (SIP).
+<sup>1</sup> Durant la phase transitoire initialement prévue jusqu’au 31 décembre 2022 et prolongée jusqu'au 31 décembre 2023, la HEP-VS peut continuer à bénéficier des conseils et appuis des services centraux de l’Administration cantonale, notamment de l’Administration cantonale des finances (ACF), de la Section des traitements du Service des ressources humaines (SRH) et du Service immobilier et patrimoine (SIP). \*
 
 <sup>2</sup> Le temps de travail des professeurs, des professeurs/chargés d'enseignement, des chargés d'enseignement et des animateurs pédagogiques, tel que prévu à l'article 52, alinéa 2 de la présente ordonnance, est maintenu à 1'900 heures effectives de travail jusqu'au 31 août 2021.
 
@@ -724,11 +724,13 @@ RCV RO/AGS 2020-096
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 04.11.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-096 |
+| 01.03.2023 | 30.12.2022 | Art. T1-1 al. 1 | modifié | RO/AGS 2023-021 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 04.11.2020 | 01.01.2021 | première version | RO/AGS 2020-096 |
+| Art. T1-1 al. 1 | 01.03.2023 | 30.12.2022 | modifié | RO/AGS 2023-021 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
