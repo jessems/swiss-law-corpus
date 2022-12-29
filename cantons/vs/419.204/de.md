@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.204"
 title: "Verordnung über die Geschäftsführung und Finanzkontrolle der PH-VS"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.204/versions/2735/show_as_json"
+version: "2022-12-30"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.204/versions/3180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33119"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Geschäftsführung und Finanzkontrolle der PH-VS
 
 (VGFk-PH-VS)
 
-vom 04.11.2020 (Stand 01.01.2021)
+vom 04.11.2020 (Stand 30.12.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -387,7 +387,7 @@ verordnet[^1]:
 
 ###### Art. T1-2 Übergangsmassnahmen
 
-<sup>1</sup> Während der Übergangsphase bis zum 31. Dezember 2022 kann die PH-VS weiterhin die Ratschläge und die Unterstützung der Zentralen Dienste der Kantonsverwaltung in Anspruch nehmen, namentlich der Kantonalen Finanzverwaltung (KF), der Sektion Gehälter der Dienststelle für Personalmanagement (DPM) und der Dienststelle für Immobilien und Bauliches Erbe (DIB).
+<sup>1</sup> Während der Übergangsphase, die ursprünglich bis zum 31. Dezember 2022 vorgesehen war uns bis zum 31. Dezember 2023 verlängert wurde, kann die PH-VS weiterhin die Ratschläge und die Unterstützung der Zentralen Dienste der Kantonsverwaltung in Anspruch nehmen, namentlich der Kantonalen Finanzverwaltung (KF), der Sektion Gehälter der Dienststelle für Personalmanagement (DPM) und der Dienststelle für Immobilien und Bauliches Erbe (DIB). \*
 
 CSW RO/AGS 2020-097
 
@@ -396,11 +396,13 @@ CSW RO/AGS 2020-097
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 04.11.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-097 |
+| 01.03.2023 | 30.12.2022 | Art. T1-2 Abs. 1 | geändert | RO/AGS 2023-021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 04.11.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-097 |
+| Art. T1-2 Abs. 1 | 01.03.2023 | 30.12.2022 | geändert | RO/AGS 2023-021 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
