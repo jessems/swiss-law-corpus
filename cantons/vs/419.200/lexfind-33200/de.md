@@ -3,1834 +3,844 @@ jurisdiction: "VS"
 number: "419.200"
 title: "Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193111/de"
+version: "2022-12-30"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.200/versions/3178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33200"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.200
 
-Verordnung
-betreffend das Statut des Personals der
-Pädagogischen Hochschule Wallis
+Verordnung<br>betreffend das Statut des Personals der Pädagogischen Hochschule Wallis
+
 (VSP-PH-VS)
-vom 04.11.2020 (Stand 01.01.2021)
+
+vom 04.11.2020 (Stand 30.12.2022)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
-eingesehen Artikel 5, 5b, 5c, 5e, 5f, 28a, 29a, 30, 32 bis 37, 38a Absätze 2
-und 3 und Artikel 39a des Gesetzes über die Pädagogische Hochschule
-Wallis vom 4. Oktober 1996 (GPH);
+
+eingesehen Artikel 5, 5b, 5c, 5e, 5f, 28a, 29a, 30, 32 bis 37, 38a Absätze 2 und 3 und Artikel 39a des Gesetzes über die Pädagogische Hochschule Wallis vom 4. Oktober 1996 (GPH);
+
 eingesehen das Gesetz über das Personal des Staates Wallis vom 19. November 2010 (kGPers);
-eingesehen die Verordnung über das Personal des Staates Wallis vom 22.
-Juni 2011 (kVPers);
+
+eingesehen die Verordnung über das Personal des Staates Wallis vom 22. Juni 2011 (kVPers);
+
 auf Antrag des für die Bildung zuständigen Departements;
-verordnet 1):
-
-1 Allgemeine Bestimmungen
-Art. 1
 
-Zweck
+verordnet [^1]:
 
-Die vorliegende Verordnung definiert das Statut des Personals (nachfolgend: Mitarbeitende) der Pädagogischen Hochschule Wallis (nachfolgend:
-PH-VS).
-1
+# 1 Allgemeine Bestimmungen
 
-Sie legt die Grundsätze der Personalpolitik und der Personalverwaltung
-sowie die Rechte und Pflichten der Mitarbeitenden fest.
-2
+###### Art. 1 Zweck
 
-1)
+<sup>1</sup> Die vorliegende Verordnung definiert das Statut des Personals (nachfolgend: Mitarbeitende) der Pädagogischen Hochschule Wallis (nachfolgend: PH-VS).
 
-In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder
-der Funktion in gleicher Weise für Mann oder Frau.
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Sie legt die Grundsätze der Personalpolitik und der Personalverwaltung sowie die Rechte und Pflichten der Mitarbeitenden fest.
 
-1
+###### Art. 2 Anwendungsbereich
 
-419.200
-Art. 2
-1
+<sup>1</sup> Die vorliegende Verordnung gilt für die Mitarbeitenden der PH-VS.
 
-Anwendungsbereich
+<sup>2</sup> Die PH-VS ist der Arbeitgeber ihrer Mitarbeitenden, mit Ausnahme der pädagogischen Fachberater, deren Arbeitgeber der Staat Wallis ist.
 
-Die vorliegende Verordnung gilt für die Mitarbeitenden der PH-VS.
+<sup>3</sup> Die Direktion der PH-VS (nachfolgend: Direktion) ist die Verwaltungsbehörde der Dienstverhältnisse der von ihr beschäftigten Mitarbeitenden mit Ausnahme des Direktionspersonals.
 
-Die PH-VS ist der Arbeitgeber ihrer Mitarbeitenden, mit Ausnahme der
-pädagogischen Fachberater, deren Arbeitgeber der Staat Wallis ist.
-2
+###### Art. 3 Personalpolitische Grundsätze
 
-Die Direktion der PH-VS (nachfolgend: Direktion) ist die Verwaltungsbehörde der Dienstverhältnisse der von ihr beschäftigten Mitarbeitenden mit
-Ausnahme des Direktionspersonals.
-3
+<sup>1</sup> Die Direktion definiert und vertritt die Grundsätze der Personalpolitik. Diese orientiert sich an den Leistungsaufträgen des öffentlichen Dienstes und an den Bedürfnissen der Mitarbeitenden sowie insbesondere an folgenden Grundsätzen:
 
-Art. 3
+- a) sie trägt zu einer leistungsfähigen Institution bei, die enge Kontakte zu erzieherischen und schulischen Kreisen pflegt;
+- b) sie orientiert sich am Arbeitsmarkt und trägt den Möglichkeiten ihres Finanzhaushalts Rechnung;
+- c) sie strebt ein sozialpartnerschaftliches Verhältnis zwischen der PH-VS, ihren Mitarbeitenden und den Personalverbänden an;
+- d) sie zielt darauf ab, kompetente Mitarbeitende zu gewinnen und zu erhalten, die verantwortungsbewusst, kooperativ und qualitätsorientiert handeln;
+- e) sie nutzt und entwickelt die Kompetenzen und das Potenzial ihrer Mitarbeitenden, insbesondere durch Weiterbildung und Forschung, indem sie diese ihren Eignungen, Qualifikationen und Bedürfnissen entsprechend einsetzt und fördert;
+- f) sie legt ein wesentliches Augenmerk auf die Auswahl, Ausbildung und Entwicklung der Mitarbeitenden mit Führungsverantwortung;
+- g) sie unterstützt die berufliche Flexibilität und Mobilität innerhalb der PH-VS sowie eine dynamische Personalplanung;
+- h) sie fördert die Chancengleichheit innerhalb ihres Personals;
+- i) sie sorgt für eine angemessene Vertretung beider Amtssprachen sowie der verfassungsmässigen Regionen;
+- j) sie fördert die Zweisprachigkeit des Personals und kann auf dieses Kriterium bei den Stellenausschreibungen entsprechend Wert legen;
+- k) sie unterstützt die Vereinbarkeit von Berufs- und Privatleben und fördert flexible Arbeitsformen und Arbeitszeitmodelle;
+- l) sie schützt die Gesundheit der Mitarbeitenden, unterstützt Toleranz und Akzeptanz unter den Mitarbeitenden und verhindert jegliche Form von Diskriminierung;
+- m) sie fördert eine offene Kommunikation und sorgt für eine adressatengerechte und transparente Information der Mitarbeitenden;
+- n) sie bietet Lehrstellen und Ausbildungsplätze an und unterstützt die berufliche Eingliederung von Personen mit reduzierter Leistungsfähigkeit;
+- o) sie trägt dazu bei, Jugendlichen und Arbeitslosen Beschäftigungsmöglichkeiten anzubieten, um deren berufliche Ein- oder Wiedereingliederung zu erleichtern.
 
-Personalpolitische Grundsätze
+<sup>2</sup> Die Direktion sorgt für die Einhaltung der Grundsätze der Personalpolitik und trifft die entsprechenden Massnahmen.
 
-Die Direktion definiert und vertritt die Grundsätze der Personalpolitik. Diese orientiert sich an den Leistungsaufträgen des öffentlichen Dienstes und
-an den Bedürfnissen der Mitarbeitenden sowie insbesondere an folgenden
-Grundsätzen:
-1
+###### Art. 4 Anwendbares Recht
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Die Dienstverhältnisse der Mitarbeitenden werden durch das öffentliche Recht geregelt.
 
-e)
+<sup>2</sup> Für die in der vorliegenden Verordnung nicht geregelten Fälle gelten für die Mitarbeitenden sinngemäss die Bestimmungen des Gesetzes über das Personal des Staates Wallis (kGPers) und der Verordnung über das Personal des Staates Wallis (kVPers).
 
-f)
-g)
-h)
-i)
-j)
-k)
+<sup>3</sup> Vorbehalten bleiben die zwingenden Bestimmungen des Bundesgesetzes über die Arbeit.
 
-2
+###### Art. 5 Sozialpartner
 
-sie trägt zu einer leistungsfähigen Institution bei, die enge Kontakte
-zu erzieherischen und schulischen Kreisen pflegt;
-sie orientiert sich am Arbeitsmarkt und trägt den Möglichkeiten ihres
-Finanzhaushalts Rechnung;
-sie strebt ein sozialpartnerschaftliches Verhältnis zwischen der PHVS, ihren Mitarbeitenden und den Personalverbänden an;
-sie zielt darauf ab, kompetente Mitarbeitende zu gewinnen und zu erhalten, die verantwortungsbewusst, kooperativ und qualitätsorientiert
-handeln;
-sie nutzt und entwickelt die Kompetenzen und das Potenzial ihrer Mitarbeitenden, insbesondere durch Weiterbildung und Forschung, indem sie diese ihren Eignungen, Qualifikationen und Bedürfnissen entsprechend einsetzt und fördert;
-sie legt ein wesentliches Augenmerk auf die Auswahl, Ausbildung und
-Entwicklung der Mitarbeitenden mit Führungsverantwortung;
-sie unterstützt die berufliche Flexibilität und Mobilität innerhalb der
-PH-VS sowie eine dynamische Personalplanung;
-sie fördert die Chancengleichheit innerhalb ihres Personals;
-sie sorgt für eine angemessene Vertretung beider Amtssprachen sowie der verfassungsmässigen Regionen;
-sie fördert die Zweisprachigkeit des Personals und kann auf dieses
-Kriterium bei den Stellenausschreibungen entsprechend Wert legen;
-sie unterstützt die Vereinbarkeit von Berufs- und Privatleben und för dert flexible Arbeitsformen und Arbeitszeitmodelle;
+<sup>1</sup> Die von der PH-VS anerkannten Sozialpartner werden vorgängig über Entscheide und gesetzliche Bestimmungen mit wesentlichen Auswirkungen auf das Personal informiert und einbezogen.
 
-419.200
-l)
+<sup>2</sup> Die Mitarbeitenden haben das Recht, entweder direkt oder indirekt über die Sozialpartner, zu allgemein verbindlichen Entscheiden sowie zu Entwürfen von Reglementen, die sie betreffen, konsultiert und darüber informiert zu werden.
 
-m)
-n)
+# 2 Verwaltung der Organisation
 
-o)
+###### Art. 6 Finanzautonomie bei der Anstellung von Mitarbeitenden
 
-sie schützt die Gesundheit der Mitarbeitenden, unterstützt Toleranz
-und Akzeptanz unter den Mitarbeitenden und verhindert jegliche Form
-von Diskriminierung;
-sie fördert eine offene Kommunikation und sorgt für eine adressatengerechte und transparente Information der Mitarbeitenden;
-sie bietet Lehrstellen und Ausbildungsplätze an und unterstützt die
-berufliche Eingliederung von Personen mit reduzierter Leistungsfähigkeit;
-sie trägt dazu bei, Jugendlichen und Arbeitslosen Beschäftigungsmöglichkeiten anzubieten, um deren berufliche Ein- oder Wiedereingliederung zu erleichtern.
+<sup>1</sup> Die Direktion ist im Rahmen der budgetären Möglichkeiten für die Verwaltung ihres Personals verantwortlich. Sie stellt die für einen reibungslosen Betrieb erforderlichen Mitarbeitenden an.
 
-Die Direktion sorgt für die Einhaltung der Grundsätze der Personalpolitik
-und trifft die entsprechenden Massnahmen.
-2
+###### Art. 7 Verwaltungsjahr
 
-Art. 4
+<sup>1</sup> Das Verwaltungsjahr beginnt am 1. September und endet am 31. August.
 
-Anwendbares Recht
+###### Art. 8 Organisation der Teilzeitarbeit
 
-Die Dienstverhältnisse der Mitarbeitenden werden durch das öffentliche
-Recht geregelt.
-1
+<sup>1</sup> Im Rahmen der Vereinbarkeit von Berufs- und Privatleben unterstützt die Direktion die Möglichkeit, den Beschäftigungsgrad der Mitarbeitenden zu ändern.
 
-Für die in der vorliegenden Verordnung nicht geregelten Fälle gelten für
-die Mitarbeitenden sinngemäss die Bestimmungen des Gesetzes über das
-Personal des Staates Wallis (kGPers) und der Verordnung über das Personal des Staates Wallis (kVPers).
-2
+<sup>2</sup> Die Anstellungsbehörde kann eine Stelle nach Anhörung der betroffenen Mitarbeitenden in mehrere Teilzeitstellen aufteilen, sofern die Organisation der Arbeit dies erlaubt und die Effizienz oder der reibungslose Betrieb der Institution nicht beeinträchtigt werden.
 
-Vorbehalten bleiben die zwingenden Bestimmungen des Bundesgesetzes
-über die Arbeit.
-3
+<sup>3</sup> Teilzeitangestellte sind verpflichtet, an zwingenden Aktivitäten, die von der Direktion festgelegt werden, teilzunehmen.
 
-Art. 5
+<sup>4</sup> Vorbehaltlich Artikel 41 der vorliegenden Verordnung besteht kein Anrecht auf eine Änderung des Beschäftigungsgrades.
 
-Sozialpartner
+<sup>5</sup> Die Direktion kann aufgrund der Besonderheiten einer Funktion einen Mindestbeschäftigungsgrad voraussetzen.
 
-Die von der PH-VS anerkannten Sozialpartner werden vorgängig über
-Entscheide und gesetzliche Bestimmungen mit wesentlichen Auswirkungen
-auf das Personal informiert und einbezogen.
-1
+###### Art. 9 Umwandlung und Transfer einer Stelle
 
-Die Mitarbeitenden haben das Recht, entweder direkt oder indirekt über
-die Sozialpartner, zu allgemein verbindlichen Entscheiden sowie zu Entwürfen von Reglementen, die sie betreffen, konsultiert und darüber informiert
-zu werden.
-2
+<sup>1</sup> Die Direktion ist für die Umwandlung und den Transfer einer Stelle innerhalb der PH-VS zuständig. Sie achtet darauf, dass sämtliche Funktionen korrekt eingestuft sind.
 
-3
+###### Art. 10 Reorganisation
 
-419.200
-2 Verwaltung der Organisation
-Art. 6
+<sup>1</sup> Die Direktion setzt im Rahmen der budgetären Möglichkeiten alle notwendigen Mittel ein, um die Auswirkungen von Reorganisationen zu mindern.
 
-Finanzautonomie bei der Anstellung von Mitarbeitenden
+<sup>2</sup> Die folgenden Massnahmen müssen einer Kündigung des Dienstverhältnisses vorausgehen und grundsätzlich integrierender Bestandteil eines jeden Sozialplans sein:
 
-Die Direktion ist im Rahmen der budgetären Möglichkeiten für die Verwaltung ihres Personals verantwortlich. Sie stellt die für einen reibungslosen
-Betrieb erforderlichen Mitarbeitenden an.
-1
+- a) Zuteilung einer anderen Stelle an den Mitarbeitenden im Rahmen des Möglichen und unter der Bedingung, dass die betroffene Person in Bezug auf die Leistungen und das Arbeitsverhalten volle Zufriedenheit gibt;
+- b) Stellensuche für Mitarbeitende, denen eine Kündigung droht;
+- c) Ausbildung und berufliche Weiterbildung;
+- d) Frühpensionierung und Versetzung in die Frühpensionierung.
 
-Art. 7
-1
+<sup>3</sup> Die Mitarbeitenden unterstützen die Bemühungen des Arbeitgebers. Sie beteiligen sich aktiv an den getroffenen Massnahmen und zeigen Initiative, insbesondere bei der Suche nach einer neuen Arbeitsstelle.
 
-Verwaltungsjahr
+<sup>4</sup> Zusammen mit den von der PH-VS anerkannten Sozialpartnern ist die Direktion für die Ausarbeitung und Unterzeichnung des Sozialplans zuständig.
 
-Das Verwaltungsjahr beginnt am 1. September und endet am 31. August.
+<sup>5</sup> Jede Reorganisation muss dem für Bildung zuständigen Departement (nachfolgend: Departement) gemeldet werden.
 
-Art. 8
+###### Art. 11 Pflichtenheft
 
-Organisation der Teilzeitarbeit
+<sup>1</sup> Jeder Mitarbeitende erhält ein Pflichtenheft, das von der Anstellungsbehörde, dem Personalverantwortlichen und dem betroffenen Mitarbeitenden unterzeichnet wird.
 
-Im Rahmen der Vereinbarkeit von Berufs- und Privatleben unterstützt die
-Direktion die Möglichkeit, den Beschäftigungsgrad der Mitarbeitenden zu
-ändern.
-1
+<sup>2</sup> Das Pflichtenheft der Professoren, Professoren/Lehrbeauftragten und Lehrbeauftragten wird jährlich gemäss Pflichtenblatt festgelegt. Der Mitarbeitende bringt seine diesbezüglichen Wünsche an. Das Pflichtenblatt wird von der Direktion in Zusammenarbeit mit den betroffenen Verantwortlichen nach Anhörung des Mitarbeitenden erstellt. Sie bestimmt die Art und die Dauer der übertragenen Zuständigkeiten, Aufgaben und Arbeitsfelder.
 
-Die Anstellungsbehörde kann eine Stelle nach Anhörung der betroffenen
-Mitarbeitenden in mehrere Teilzeitstellen aufteilen, sofern die Organisation
-der Arbeit dies erlaubt und die Effizienz oder der reibungslose Betrieb der
-Institution nicht beeinträchtigt werden.
-2
+<sup>3</sup> Auf dem jährlichen Pflichtenblatt ist der Beschäftigungsgrad, grundsätzlich für ein Verwaltungsjahr, festgehalten.
 
-Teilzeitangestellte sind verpflichtet, an zwingenden Aktivitäten, die von der
-Direktion festgelegt werden, teilzunehmen.
-3
+<sup>4</sup> Das Pflichtenheft der pädagogischen Fachberater wird regelmässig in einem von der PH-VS definierten Aktionsplan präzisiert.
 
-Vorbehaltlich Artikel 41 der vorliegenden Verordnung besteht kein Anrecht
-auf eine Änderung des Beschäftigungsgrades.
-4
+###### Art. 12 Organisation der Mandate
 
-Die Direktion kann aufgrund der Besonderheiten einer Funktion einen Mindestbeschäftigungsgrad voraussetzen.
-5
+<sup>1</sup> Bei der Vergabe von Mandaten an Dritte muss sich die PH-VS vergewissern, dass der Mandatsnehmer für die auszuübende Tätigkeit als Selbstständigerwerbender im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung anerkannt ist und die Bestimmungen über das öffentliche Beschaffungswesen angewendet werden.
 
-Art. 9
+<sup>2</sup> Falls der Mandatsnehmer nicht als Selbstständigerwerbender anerkannt werden kann, wird die Vergabe des Mandats wie eine Anstellung eines Mitarbeitenden gemäss den entsprechenden Bestimmungen behandelt.
 
-Umwandlung und Transfer einer Stelle
+# 3 Personalverwaltung
 
-Die Direktion ist für die Umwandlung und den Transfer einer Stelle innerhalb der PH-VS zuständig. Sie achtet darauf, dass sämtliche Funktionen
-korrekt eingestuft sind.
-1
+###### Art. 13 Definition und Zielsetzungen
 
-Art. 10
+<sup>1</sup> Die Direktion sorgt dafür, dass sie über die Tools und Indikatoren verfügt, die es erlauben, die Anwendung und Entwicklung der Personalpolitik innerhalb der PH-VS auf strategischer und operationeller Ebene zu steuern.
 
-Reorganisation
+###### Art. 14 Verwaltungsinstrumente
 
-Die Direktion setzt im Rahmen der budgetären Möglichkeiten alle notwendigen Mittel ein, um die Auswirkungen von Reorganisationen zu mindern.
-1
+<sup>1</sup> Die Direktion erlässt in Form von Leitlinien die für ein integriertes Managementsystem nötigen Prozesse.
 
-4
+<sup>2</sup> Sie realisiert periodisch Mitarbeiterzufriedenheitsumfragen, um so die Personalpolitik überprüfen und entsprechende Aktionspläne vorschlagen zu können.
 
-419.200
-Die folgenden Massnahmen müssen einer Kündigung des Dienstverhältnisses vorausgehen und grundsätzlich integrierender Bestandteil eines jeden Sozialplans sein:
-2
+<sup>3</sup> Die betroffenen Verantwortlichen organisieren regelmässig Gespräche mit den Mitarbeitenden, insbesondere Beurteilungsgespräche, Wiederaufnahmegespräche nach längerer Abwesenheit sowie Austrittsgespräche.
 
-a)
+## 3.1 Personalkategorien
 
-b)
-c)
-d)
+###### Art. 15 Statut des Mitarbeitenden
 
-Zuteilung einer anderen Stelle an den Mitarbeitenden im Rahmen des
-Möglichen und unter der Bedingung, dass die betroffene Person in
-Bezug auf die Leistungen und das Arbeitsverhalten volle Zufriedenheit
-gibt;
-Stellensuche für Mitarbeitende, denen eine Kündigung droht;
-Ausbildung und berufliche Weiterbildung;
-Frühpensionierung und Versetzung in die Frühpensionierung.
+<sup>1</sup> Als Mitarbeitender gilt diejenige Person, die von der zuständigen Anstellungsbehörde in einem öffentlich-rechtlichen Arbeitsverhältnis auf unbestimmte oder bestimmte Zeit angestellt sowie monatlich, stundenweise oder gar nicht entschädigt wird.
 
-Die Mitarbeitenden unterstützen die Bemühungen des Arbeitgebers. Sie
-beteiligen sich aktiv an den getroffenen Massnahmen und zeigen Initiative,
-insbesondere bei der Suche nach einer neuen Arbeitsstelle.
-3
+<sup>2</sup> Alle Mitarbeitenden, die ein Pauschalgehalt oder einen Stundenlohn erhalten, sind nicht dem Beurteilungsprozess und dem System der leistungsorientierten Lohnerhöhung unterstellt.
 
-Zusammen mit den von der PH-VS anerkannten Sozialpartnern ist die Direktion für die Ausarbeitung und Unterzeichnung des Sozialplans zuständig.
-4
+<sup>3</sup> Personen, die für ihre Leistungen ein Honorar beziehen, sowie Experten gelten nicht als Mitarbeitende. Diese Personen sind der eidgenössischen Gesetzgebung über die Sozial- und Unfallversicherungen unterstellt. Die Bestimmungen über die Besoldung im Krankheitsfall werden nicht angewendet.
 
-Jede Reorganisation muss dem für Bildung zuständigen Departement
-(nachfolgend: Departement) gemeldet werden.
-5
+###### Art. 16 Definition
 
-Art. 11
+<sup>1</sup> Die Personalkategorien der PH-VS sind:
 
-Pflichtenheft
+- a) der Lehrkörper, zu dem das Direktionspersonal und das Lehrpersonal gehört;
+- b) die pädagogischen Fachberater, deren Arbeitgeber der Staat Wallis ist;
+- c) das administrative und technische Personal.
 
-Jeder Mitarbeitende erhält ein Pflichtenheft, das von der Anstellungsbehörde, dem Personalverantwortlichen und dem betroffenen Mitarbeitenden
-unterzeichnet wird.
-1
+<sup>2</sup> Die pädagogischen Fachberater unterliegen denselben Bestimmungen wie das Unterrichtspersonal vorbehaltlich der spezifischen Bestimmungen der vorliegenden Verordnung.
 
-Das Pflichtenheft der Professoren, Professoren/Lehrbeauftragten und
-Lehrbeauftragten wird jährlich gemäss Pflichtenblatt festgelegt. Der Mitarbeitende bringt seine diesbezüglichen Wünsche an. Das Pflichtenblatt wird
-von der Direktion in Zusammenarbeit mit den betroffenen Verantwortlichen
-nach Anhörung des Mitarbeitenden erstellt. Sie bestimmt die Art und die
-Dauer der übertragenen Zuständigkeiten, Aufgaben und Arbeitsfelder.
-2
+## 3.2 Direktionspersonal
 
-Auf dem jährlichen Pflichtenblatt ist der Beschäftigungsgrad, grundsätzlich
-für ein Verwaltungsjahr, festgehalten.
-3
+###### Art. 17 Zusammensetzung
 
-Das Pflichtenheft der pädagogischen Fachberater wird regelmässig in einem von der PH-VS definierten Aktionsplan präzisiert.
-4
+<sup>1</sup> Das Direktionspersonal besteht aus einem Direktor und aus Direktionsadjunkten.
 
-5
+###### Art. 18 Anstellungsbedingungen
 
-419.200
-Art. 12
+<sup>1</sup> Das Direktionspersonal muss sämtliche folgende Bedingungen erfüllen:
 
-Organisation der Mandate
+- a) über ausgewiesene wissenschaftliche Kompetenzen in einem der Arbeitsfelder der PH-VS verfügen, und
+- b) über ausgewiesene Führungsqualitäten sowie Fähigkeiten in Verwaltungsaufgaben, Kommunikation und Zusammenarbeit mit sämtlichen Mitarbeitenden und beteiligten Parteien der PH-VS verfügen, und
+- c) über eine zertifizierte Managementausbildung verfügen oder sich dazu verpflichten, eine solche zu absolvieren.
 
-Bei der Vergabe von Mandaten an Dritte muss sich die PH-VS vergewissern, dass der Mandatsnehmer für die auszuübende Tätigkeit als Selbstständigerwerbender im Sinne des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung anerkannt ist und die Bestimmungen über das
-öffentliche Beschaffungswesen angewendet werden.
-1
+<sup>2</sup> Der Staatsrat kann für das Direktionspersonal zusätzliche Anforderungen festlegen.
 
-Falls der Mandatsnehmer nicht als Selbstständigerwerbender anerkannt
-werden kann, wird die Vergabe des Mandats wie eine Anstellung eines Mitarbeitenden gemäss den entsprechenden Bestimmungen behandelt.
-2
+###### Art. 19 Aufgaben, Verantwortlichkeiten und Zuständigkeiten
 
-3 Personalverwaltung
-Art. 13
+<sup>1</sup> Die Aufgaben, Verantwortlichkeiten und Zuständigkeiten der Direktion werden in Artikel 28a des Gesetzes über die Pädagogische Hochschule Wallis (GPH) festgelegt.
 
-Definition und Zielsetzungen
+<sup>2</sup> Die Direktion ist für die Umsetzung und Erhaltung eines Qualitätssicherungssystems gemäss Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (HFKG) zuständig.
 
-Die Direktion sorgt dafür, dass sie über die Tools und Indikatoren verfügt,
-die es erlauben, die Anwendung und Entwicklung der Personalpolitik innerhalb der PH-VS auf strategischer und operationeller Ebene zu steuern.
-1
+###### Art. 20 Arbeitsweise
 
-Art. 14
+<sup>1</sup> Die PH-VS organisiert sich selbst, wobei sie sich auf interne Reglemente und Richtlinien stützt und den Hochschulangehörigen gemäss Artikel 30 Absatz 1 Buchstabe a Ziffer 4 des HFKG angemessene Mitwirkungsrechte zugesteht.
 
-Verwaltungsinstrumente
+<sup>2</sup> Die Organisation und die Arbeitsweise der Direktion werden in einem internen Reglement festgelegt. Es wird dem Departement zur Information übermittelt.
 
-Die Direktion erlässt in Form von Leitlinien die für ein integriertes Managementsystem nötigen Prozesse.
-1
+## 3.3 Unterrichtspersonal
 
-Sie realisiert periodisch Mitarbeiterzufriedenheitsumfragen, um so die Personalpolitik überprüfen und entsprechende Aktionspläne vorschlagen zu
-können.
-2
+###### Art. 21 Zusammensetzung
 
-Die betroffenen Verantwortlichen organisieren regelmässig Gespräche mit
-den Mitarbeitenden, insbesondere Beurteilungsgespräche, Wiederaufnahmegespräche nach längerer Abwesenheit sowie Austrittsgespräche.
-3
+<sup>1</sup> Das Unterrichtspersonal setzt sich zusammen aus den Professoren, den Professoren/Lehrbeauftragten, den Lehrbeauftragten, den Gastdozenten und dem Mittelbau.
 
-3.1 Personalkategorien
-Art. 15
+<sup>2</sup> In einem internen Reglement wird die Typologie der Funktionen des Lehrpersonals festgehalten.
 
-Statut des Mitarbeitenden
+###### Art. 22 Anstellungsbedingungen
 
-Als Mitarbeitender gilt diejenige Person, die von der zuständigen Anstellungsbehörde in einem öffentlich-rechtlichen Arbeitsverhältnis auf unbestimmte oder bestimmte Zeit angestellt sowie monatlich, stundenweise
-oder gar nicht entschädigt wird.
-1
+<sup>1</sup> Die Anstellungsbedingungen des Unterrichtspersonals sind in Artikel 35 GPH festgelegt. Der Kandidat muss zudem:
 
-6
+- a) die deutsche oder französische Sprache beherrschen und über solide Kenntnisse in der zweiten Sprache verfügen, um das Arbeiten in einem zweisprachigen Umfeld zu ermöglichen;
+- b) Mobilitätsbereitschaft an den Tag legen, die für den Betrieb einer Hochschule, deren Aktionsradius nicht nur kantonales, sondern auch nationales und sogar internationales Gebiet abdeckt, erforderlich ist;
+- c) dem Grundsatz des doppelten Kompetenzprofils entsprechen, der pädagogischen Hochschulen eigen ist;
+- d) über wissenschaftliche Kompetenz verfügen, die durch ein Doktorat zertifiziert ist, um als Forschungs- und Entwicklungsverantwortlicher angestellt zu werden;
+- e) über eine den jeweiligen Verantwortungen entsprechende Managementausbildung verfügen oder sich dazu verpflichten, eine solche zu absolvieren, um eine Kaderfunktion mit Führungsaufgaben zu übernehmen;
+- f) über mindestens einen Abschluss auf Bachelor-Stufe verfügen, falls er die Bedingungen gemäss Artikel 35 GPH nicht erfüllt, wobei seine Anstellung an die Bedingung des Erwerbs der erforderlichen Abschlüsse geknüpft wird.
 
-419.200
-Alle Mitarbeitenden, die ein Pauschalgehalt oder einen Stundenlohn erhalten, sind nicht dem Beurteilungsprozess und dem System der leistungsorientierten Lohnerhöhung unterstellt.
-2
+<sup>2</sup> Die Mitglieder des Mittelbaus müssen über einen Abschluss auf Bachelor-Stufe (FH/PH oder Universität) oder einen als gleichwertig geltenden Abschluss verfügen.
 
-Personen, die für ihre Leistungen ein Honorar beziehen, sowie Experten
-gelten nicht als Mitarbeitende. Diese Personen sind der eidgenössischen
-Gesetzgebung über die Sozial- und Unfallversicherungen unterstellt. Die
-Bestimmungen über die Besoldung im Krankheitsfall werden nicht angewendet.
-3
+###### Art. 23 Arbeitsfelder
 
-Art. 16
-1
+<sup>1</sup> Die Arbeitsfelder des Unterrichtspersonals decken folgende vier Bereiche ab:
 
-Definition
+- a) Unterricht: Planung und das eigentliche Unterrichten, Beurteilung der Lernfortschritte und wissenschaftliches Monitoring;
+- b) Pädagogische und administrative Betreuung: Begleitung der Studierenden und Teilnahme an den Sitzungen der PH-VS und der betroffenen Studiengänge;
+- c) Forschung und Entwicklung: Insbesondere Forschungs- und Entwicklungsarbeiten, Verbreitung wissenschaftlicher Informationen, Teilnahme an wissenschaftlichen Ausschüssen;
+- d) Sonderaufträge pädagogischer, wissenschaftlicher oder administrativer Natur: Insbesondere Übernahme der Verantwortung für einen Studiengang, einen Ausbildungsbereich, spezifische Dossiers im Zusammenhang mit dem Verwaltungsprozess von Studiengängen, Erstellung von Gutachten als Dienstleistung, gemeinnützige Tätigkeit, Beteiligung an kantonalen und interkantonalen Kommissionen oder Arbeitsgruppen.
 
-Die Personalkategorien der PH-VS sind:
+<sup>2</sup> Das Unterrichtspersonal hält sich in der Ausübung seiner Funktion an die berufsethischen Grundsätze.
 
-a)
-b)
-c)
+<sup>3</sup> Die Besonderheiten der in Absatz 1 dieses Artikels vorgesehenen Arbeitsfelder werden in einem internen Reglement festgelegt.
 
-der Lehrkörper, zu dem das Direktionspersonal und das Lehrpersonal
-gehört;
-die pädagogischen Fachberater, deren Arbeitgeber der Staat Wallis
-ist;
-das administrative und technische Personal.
+## 3.4 Pädagogische Fachberater
 
-Die pädagogischen Fachberater unterliegen denselben Bestimmungen
-wie das Unterrichtspersonal vorbehaltlich der spezifischen Bestimmungen
-der vorliegenden Verordnung.
-2
+###### Art. 24 Zusammensetzung, Besonderheiten und Arbeitsfelder
 
-3.2 Direktionspersonal
-Art. 17
+<sup>1</sup> Der pädagogische Fachberater erfüllt pädagogische Aufträge oder besondere Aufgaben zugunsten der öffentlichen Schulen des Kantons Wallis. Er ist grundsätzlich in zwei Funktionen angestellt, einerseits für den Unterricht auf der obligatorischen Schulstufe oder der allgemeinen Sekundarstufe II und andererseits im Dienst der PH-VS; er wirkt in einem vorgegebenen Bereich und beteiligt sich an den Arbeiten einer Fachschaft der PH-VS – diese Beteiligung wird im Pflichtenheft und im Aktionsplan präzisiert.
 
-Zusammensetzung
+<sup>2</sup> Im Rahmen des Leistungsauftrags überträgt das Departement die Weisungsbefugnisse und die Führung der pädagogischen Fachberater an die PH-VS.
 
-Das Direktionspersonal besteht aus einem Direktor und aus Direktionsadjunkten.
-1
+###### Art. 25 Anstellungsbedingungen
 
-Art. 18
-1
+<sup>1</sup> Um eine Anstellung als pädagogischer Fachberater zu erhalten, muss der Kandidat insbesondere:
 
-Anstellungsbedingungen
+- a) unterrichten oder unterrichtet haben und dies grundsätzlich auf der von der Beratertätigkeit betroffenen Stufe;
+- b) über eine Zusatzausbildung im von der Beratertätigkeit betroffenen Bereich verfügen und/oder über eine Qualifikation in der Erwachsenenbildung verfügen oder sich dazu verpflichten, eine solche zu erwerben. Die PH-VS kann eine solche Ausbildung unterstützen.
 
-Das Direktionspersonal muss sämtliche folgende Bedingungen erfüllen:
+## 3.5 Administratives und technisches Personal
 
-a)
-b)
+###### Art. 26 Zusammensetzung
 
-c)
+<sup>1</sup> Als administratives und technisches Personal gelten jene Mitarbeitende, die weder zum Lehrkörper gehören noch pädagogische Fachberater sind.
 
-über ausgewiesene wissenschaftliche Kompetenzen in einem der
-Arbeitsfelder der PH-VS verfügen, und
-über ausgewiesene Führungsqualitäten sowie Fähigkeiten in Verwaltungsaufgaben, Kommunikation und Zusammenarbeit mit sämtlichen
-Mitarbeitenden und beteiligten Parteien der PH-VS verfügen, und
-über eine zertifizierte Managementausbildung verfügen oder sich
-dazu verpflichten, eine solche zu absolvieren.
+<sup>2</sup> Lernende und Praktikanten sind Teil des administrativen und technischen Personals der PH-VS.
 
-7
+###### Art. 27 Anstellungsbedingungen
 
-419.200
-Der Staatsrat kann für das Direktionspersonal zusätzliche Anforderungen
-festlegen.
-2
+<sup>1</sup> Die Direktion bestimmt die Anstellungsbedingungen für die einzelnen Funktionen des administrativen und technischen Personals.
 
-Art. 19
+###### Art. 28 Arbeitsfelder
 
-Aufgaben, Verantwortlichkeiten und Zuständigkeiten
+<sup>1</sup> Die Arbeitsfelder des administrativen und technischen Personals sind im Pflichtenheft des betroffenen Mitarbeitenden festgelegt.
 
-Die Aufgaben, Verantwortlichkeiten und Zuständigkeiten der Direktion werden in Artikel 28a des Gesetzes über die Pädagogische Hochschule Wallis
-(GPH) festgelegt.
-1
+###### Art. 29 Lernende - Praktikanten
 
-Die Direktion ist für die Umsetzung und Erhaltung eines Qualitätssicherungssystems gemäss Bundesgesetz über die Förderung der Hochschulen
-und die Koordination im schweizerischen Hochschulbereich (HFKG) zuständig.
-2
+<sup>1</sup> Die Direktion legt in einem internen Reglement die Modalitäten für Lernende und Praktikanten fest und stützt sich dabei auf die vom Staatsrat erlassenen einschlägigen Bestimmungen.
 
-Art. 20
+# 4 Schaffung von neuen Stellen und Abänderung der Dienstverhältnisse
 
-Arbeitsweise
+###### Art. 30 Grundsatz
 
-Die PH-VS organisiert sich selbst, wobei sie sich auf interne Reglemente
-und Richtlinien stützt und den Hochschulangehörigen gemäss Artikel 30 Absatz 1 Buchstabe a Ziffer 4 des HFKG angemessene Mitwirkungsrechte zugesteht.
-1
+<sup>1</sup> Jede Änderung des Beschäftigungsgrads und jede Schaffung einer Stelle unterstehen der Genehmigung durch die Direktion, wobei diese die Bedürfnisse der Institution und die budgetären Möglichkeiten berücksichtigt.
 
-Die Organisation und die Arbeitsweise der Direktion werden in einem internen Reglement festgelegt. Es wird dem Departement zur Information
-übermittelt.
-2
+###### Art. 31 Ausschreibung
 
-3.3 Unterrichtspersonal
-Art. 21
+<sup>1</sup> Bevor eine neue oder vakante Stelle besetzt wird, müssen die Anstellungsbehörde und der direkte Vorgesetzte die Stellenbedarfsentwicklung und die damit verbundenen organisatorischen und persönlichen Massnahmen prüfen.
 
-Zusammensetzung
+<sup>2</sup> Extern zu besetzende Stellen müssen vorbehaltlich Absatz 3 im kantonalen Amtsblatt offiziell ausgeschrieben werden. Vorbehalten bleibt die Veröffentlichung der Ausschreibung mit anderen Mitteln, insbesondere wenn es sich um eine Kader- oder Spezialistenfunktion handelt oder es die Arbeitsmarktlage erfordert.
 
-Das Unterrichtspersonal setzt sich zusammen aus den Professoren, den
-Professoren/Lehrbeauftragten, den Lehrbeauftragten, den Gastdozenten
-und dem Mittelbau.
-1
+<sup>3</sup> Für befristete Projekte, insbesondere bei Stellvertretungen, dringenden Arbeiten oder der Realisierung von Forschungs- und Entwicklungsprojekten, ist keine Ausschreibung notwendig.
 
-In einem internen Reglement wird die Typologie der Funktionen des Lehrpersonals festgehalten.
-2
+<sup>4</sup> Das Anstellungsverfahren, für das die Direktion zuständig ist, wird in einer internen Richtlinie geregelt. Die Direktion definiert und garantiert einen transparenten, methodischen und standardisierten Ausschreibungs- und Anstellungsprozess.
 
-Art. 22
+###### Art. 32 Berufliche Mobilität der Mitarbeitenden
 
-Anstellungsbedingungen
+<sup>1</sup> Die PH-VS fördert die berufliche Mobilität ihrer Mitarbeitenden. Dies erlaubt den Betroffenen, sich beruflich weiterzuentwickeln und dem Arbeitgeber PH-VS, die Nachfolge durch interne Mitarbeitende zu sichern.
 
-Die Anstellungsbedingungen des Unterrichtspersonals sind in Artikel 35
-GPH festgelegt. Der Kandidat muss zudem:
-1
+<sup>2</sup> Die berufliche Mobilität wird insbesondere im Rahmen einer Personalplanung, anlässlich von Reorganisationen, internen Stellenausschreibungen, Einzelgesprächen sowie den jährlichen Beurteilungsgesprächen und Weiterbildungen gefördert.
 
-a)
+<sup>3</sup> Sie umfasst:
 
-8
+- a) eine Versetzung ohne Lohnklassenwechsel im Anschluss an eine Änderung des Pflichtenhefts mit dem gleichen Verantwortungsniveau in derselben oder einer neuen ähnlichen Funktion;
+- b) eine Versetzung mit Lohnklassenwechsel im Anschluss an eine Änderung des Pflichtenhefts mit einem höheren oder tieferen Verantwortungsniveau in einer neuen Funktion.
 
-die deutsche oder französische Sprache beherrschen und über solide
-Kenntnisse in der zweiten Sprache verfügen, um das Arbeiten in einem zweisprachigen Umfeld zu ermöglichen;
+<sup>4</sup> Bei der Prüfung der Wünsche und Möglichkeiten betreffend die berufliche Mobilität werden insbesondere die Leistungen, das Arbeitsverhalten, die Kompetenzen und das Potenzial der Mitarbeitenden berücksichtigt.
 
-419.200
-b)
+<sup>5</sup> Die Versetzung erfolgt auf Entscheid der Anstellungsbehörde.
 
-c)
-d)
+<sup>6</sup> Die Personalrekrutierungsprozesse sind anwendbar, insbesondere wenn mehrere Bewerbungen zu überprüfen sind.
 
-e)
+<sup>7</sup> Im Rahmen der beruflichen Mobilität können Stellen für administratives und technisches Personal innerhalb der PH-VS ausgeschrieben werden. Für die internen Stellenausschreibungen können lediglich Mitarbeitende berücksichtigt werden, die aufgrund einer externen Stellenausschreibung durch die zuständige Anstellungsbehörde angestellt worden sind.
 
-f)
+###### Art. 33 Anstellungsbehörde
 
-Mobilitätsbereitschaft an den Tag legen, die für den Betrieb einer
-Hochschule, deren Aktionsradius nicht nur kantonales, sondern auch
-nationales und sogar internationales Gebiet abdeckt, erforderlich ist;
-dem Grundsatz des doppelten Kompetenzprofils entsprechen, der
-pädagogischen Hochschulen eigen ist;
-über wissenschaftliche Kompetenz verfügen, die durch ein Doktorat
-zertifiziert ist, um als Forschungs- und Entwicklungsverantwortlicher
-angestellt zu werden;
-über eine den jeweiligen Verantwortungen entsprechende Managementausbildung verfügen oder sich dazu verpflichten, eine solche zu
-absolvieren, um eine Kaderfunktion mit Führungsaufgaben zu übernehmen;
-über mindestens einen Abschluss auf Bachelor-Stufe verfügen, falls
-er die Bedingungen gemäss Artikel 35 GPH nicht erfüllt, wobei seine
-Anstellung an die Bedingung des Erwerbs der erforderlichen
-Abschlüsse geknüpft wird.
+<sup>1</sup> Auf Vorschlag des Departements stellt der Staatsrat das Direktionspersonal an.
 
-Die Mitglieder des Mittelbaus müssen über einen Abschluss auf BachelorStufe (FH/PH oder Universität) oder einen als gleichwertig geltenden Abschluss verfügen.
-2
+<sup>2</sup> Auf Vorschlag der Direktion und Vormeinung des Auswahlkomitees stellt das Departement die pädagogischen Fachberater gemäss Artikel 4 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule (GPOS) an.
 
-Art. 23
+<sup>3</sup> Auf Vorschlag des Auswahlkomitees stellt die Direktion folgendes Personal an:
 
-Arbeitsfelder
+- a) Unterrichtspersonal;
+- b) administratives und technisches Personal.
 
-Die Arbeitsfelder des Unterrichtspersonals decken folgende vier Bereiche
-ab:
-1
+###### Art. 34 Anstellungsverfügung
 
-a)
-b)
+<sup>1</sup> Die Mitarbeitenden werden mittels Verwaltungsverfügung angestellt, die den Betroffenen schriftlich eröffnet wird. Die Verfügung beinhaltet insbesondere:
 
-c)
+- a) die Art der Anstellung (auf bestimmte/unbestimmte Zeit) und die Dauer der Probezeit;
+- b) die Funktion;
+- c) den Beschäftigungsgrad, gegebenenfalls die möglichen Schwankungen;
+- d) das Datum des Stellenantritts;
+- e) die Lohnklasse;
+- f) den Prozentsatz anfänglicher Erhöhung;
+- g) die Aufnahme in die Pensionskasse des Staates Wallis;
+- h) den üblichen Arbeitsort;
+- i) für das Unterrichtspersonal die Möglichkeit, den Beschäftigungsgrad um 10 Prozent des in der letzten Anstellungsverfügung festgehaltenen Prozentsatzes zu erhöhen oder herabzusetzen. Jede Änderung, die diese Rate überschreitet, ist Gegenstand einer neuen Anstellungsverfügung;
+- j) für das Unterrichtspersonal den Vermerk, dass das jährliche Pflichtenblatt den für die Berechnung der Besoldung massgebenden Beschäftigungsgrad enthält.
 
-d)
+<sup>2</sup> In den Anstellungsverfügungen der pädagogischen Fachberater ist zudem die doppelte Anstellungssituation vermerkt, einerseits für den Unterricht auf der obligatorischen Schulstufe oder der allgemeinen Sekundarstufe II und andererseits im Dienst der PH-VS.
 
-Unterricht: Planung und das eigentliche Unterrichten, Beurteilung der
-Lernfortschritte und wissenschaftliches Monitoring;
-Pädagogische und administrative Betreuung: Begleitung der Studierenden und Teilnahme an den Sitzungen der PH-VS und der betroffenen Studiengänge;
-Forschung und Entwicklung: Insbesondere Forschungs- und Entwicklungsarbeiten, Verbreitung wissenschaftlicher Informationen, Teilnahme an wissenschaftlichen Ausschüssen;
-Sonderaufträge pädagogischer, wissenschaftlicher oder administrativer Natur: Insbesondere Übernahme der Verantwortung für einen
-Studiengang, einen Ausbildungsbereich, spezifische Dossiers im Zusammenhang mit dem Verwaltungsprozess von Studiengängen, Erstellung von Gutachten als Dienstleistung, gemeinnützige Tätigkeit,
-Beteiligung an kantonalen und interkantonalen Kommissionen oder
-Arbeitsgruppen.
+###### Art. 35 Anstellung auf unbestimmte Zeit
 
-9
+<sup>1</sup> Im Allgemeinen werden die Mitarbeitenden auf unbestimmte Zeit angestellt.
 
-419.200
-Das Unterrichtspersonal hält sich in der Ausübung seiner Funktion an die
-berufsethischen Grundsätze.
-2
+###### Art. 36 Anstellung auf bestimmte Zeit
 
-Die Besonderheiten der in Absatz 1 dieses Artikels vorgesehenen Arbeitsfelder werden in einem internen Reglement festgelegt.
-3
+<sup>1</sup> Die Anstellung auf bestimmte Zeit bildet grundsätzlich eine Ausnahme und muss entweder durch spezielle Umstände, die Art der Stelle oder durch gegenseitige Vereinbarung gerechtfertigt sein.
 
-3.4 Pädagogische Fachberater
-Art. 24
+###### Art. 37 Anstellung als Gastdozent
 
-Zusammensetzung, Besonderheiten und Arbeitsfelder
+<sup>1</sup> Gastdozenten werden für eine befristete Dauer angestellt.
 
-Der pädagogische Fachberater erfüllt pädagogische Aufträge oder besondere Aufgaben zugunsten der öffentlichen Schulen des Kantons Wallis. Er
-ist grundsätzlich in zwei Funktionen angestellt, einerseits für den Unterricht
-auf der obligatorischen Schulstufe oder der allgemeinen Sekundarstufe II
-und andererseits im Dienst der PH-VS; er wirkt in einem vorgegebenen Bereich und beteiligt sich an den Arbeiten einer Fachschaft der PH-VS – diese
-Beteiligung wird im Pflichtenheft und im Aktionsplan präzisiert.
-1
+<sup>2</sup> Die für Gastdozenten anwendbaren Bestimmungen betreffend die Anstellung, die Abänderung sowie die Beendigung des Dienstverhältnisses entsprechen jenen für Lehrbeauftragte, mit Ausnahme der spezifisch für Mitarbeitende mit Anstellung auf bestimmte Zeit geltenden Bestimmungen.
 
-Im Rahmen des Leistungsauftrags überträgt das Departement die Weisungsbefugnisse und die Führung der pädagogischen Fachberater an die
-PH-VS.
-2
+###### Art. 38 Probezeit
 
-Art. 25
+<sup>1</sup> Bei einer Anstellung bestimmte oder unbestimmte Zeit von mehr als einem Jahr beträgt die Probezeit:
 
-Anstellungsbedingungen
+- a) zwölf Monate für die Mitglieder des Lehrkörpers und die pädagogischen Fachberater;
+- b) sechs Monate für die Mitglieder des administrativen und technischen Personals.
 
-Um eine Anstellung als pädagogischer Fachberater zu erhalten, muss der
-Kandidat insbesondere:
-1
+<sup>2</sup> Bei einer Anstellung auf bestimmte Zeit von einem Jahr oder weniger beträgt die Probezeit drei Monate. Falls es Zweifel an der Eignung, der Leistung oder dem Arbeitsverhalten des Mitarbeitenden gibt, kann die Anstellungsbehörde die Probezeit um höchstens drei Monate verlängern.
 
-a)
-b)
+<sup>3</sup> Wird während der Probezeit die Arbeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht unterbrochen, wird die Probezeit automatisch entsprechend verlängert.
 
-unterrichten oder unterrichtet haben und dies grundsätzlich auf der
-von der Beratertätigkeit betroffenen Stufe;
-über eine Zusatzausbildung im von der Beratertätigkeit betroffenen
-Bereich verfügen und/oder über eine Qualifikation in der Erwachsenenbildung verfügen oder sich dazu verpflichten, eine solche
-zu erwerben. Die PH-VS kann eine solche Ausbildung unterstützen.
+<sup>4</sup> Nach Ablauf der Probezeit organisieren die Direktion beziehungsweise ihre Anstellungsbehörde und die betroffenen Verantwortlichen mit dem jeweiligen Mitarbeitenden ein Kompetenzbeurteilungsgespräch.
 
-3.5 Administratives und technisches Personal
-Art. 26
+###### Art. 39 Erhöhung des Beschäftigungsgrades
 
-Zusammensetzung
+<sup>1</sup> Die Anstellungsbehörde kann den Beschäftigungsgrad eines Mitarbeitenden nach Absprache mit diesem und dessen Vorgesetzten erhöhen, sofern die budgetären Möglichkeiten dies erlauben.
 
-Als administratives und technisches Personal gelten jene Mitarbeitende,
-die weder zum Lehrkörper gehören noch pädagogische Fachberater sind.
-1
+###### Art. 40 Herabsetzung des Beschäftigungsgrades
 
-Lernende und Praktikanten sind Teil des administrativen und technischen
-Personals der PH-VS.
-2
+<sup>1</sup> Die Anstellungsbehörde kann, sofern die Organisation dies zulässt und vorbehaltlich Artikel 41 der vorliegenden Verordnung, auf Gesuch des Mitarbeitenden oder im gegenseitigen Einvernehmen, den Beschäftigungsgrad desselben herabsetzen.
 
-10
+###### Art. 41 Herabsetzung des Beschäftigungsgrades nach Geburt oder Adoption
 
-419.200
-Art. 27
+<sup>1</sup> Die Mitarbeitenden haben nach der Geburt oder Adoption eines oder mehrerer Kinder Anspruch auf eine Herabsetzung des Beschäftigungsgrades in ihrer Funktion um bis zu 20 Prozent bis zu einem verbleibenden Beschäftigungsgrad von 60 Prozent.
 
-Anstellungsbedingungen
+<sup>2</sup> Der Anspruch auf Herabsetzung des Beschäftigungsgrades muss innerhalb von zwölf Monaten nach der Geburt oder der Adoption des Kindes geltend gemacht werden.
 
-Die Direktion bestimmt die Anstellungsbedingungen für die einzelnen
-Funktionen des administrativen und technischen Personals.
-1
+<sup>3</sup> Die Arbeit mit herabgesetztem Beschäftigungsgrad beginnt spätestens am ersten Tag nach Ablauf der in Absatz 2 erwähnten Frist von zwölf Monaten.
 
-Art. 28
+<sup>4</sup> Die Anstellungsbehörde kann mittels Richtlinie Kategorien von Mitarbeitenden festlegen, die von der Anwendung der Bestimmungen dieses Artikels ausgenommen sind.
 
-Arbeitsfelder
+<sup>5</sup> Falls die Organisation es erlaubt, kann die Anstellungsbehörde einen Beschäftigungsgrad weniger als 60 Prozent genehmigen.
 
-Die Arbeitsfelder des administrativen und technischen Personals sind im
-Pflichtenheft des betroffenen Mitarbeitenden festgelegt.
-1
+# 5 Ende des Dienstverhältnisses
 
-Art. 29
+###### Art. 42 Beendigung des Dienstverhältnisses ohne Kündigung
 
-Lernende - Praktikanten
+<sup>1</sup> Das Dienstverhältnis endet ohne Kündigung:
 
-Die Direktion legt in einem internen Reglement die Modalitäten für Lernende und Praktikanten fest und stützt sich dabei auf die vom Staatsrat erlassenen einschlägigen Bestimmungen.
-1
+- a) am Ende des laufenden Monats, in dem der Mitarbeitende das gesetzliche AHV-Alter erreicht; das Arbeitsverhältnis kann höchstens bis zur Vollendung des 70. Altersjahrs verlängert werden, wobei die Anstellungsbehörde die Ausführungsbestimmungen festlegt;
+- b) beim Tod des Mitarbeitenden;
+- c) drei Monate nach dem Verschwinden eines Mitarbeitenden, der sich in Todesgefahr befindet oder keine Nachricht über seinen Verbleib hinterlassen hat;
+- d) nach Ablauf der Anstellung auf bestimmte Zeit, ausser bei einer Verlängerung der Anstellung.
 
-4 Schaffung von neuen Stellen und Abänderung der
-Dienstverhältnisse
-Art. 30
+###### Art. 43 Kündigung während der Probezeit
 
-Grundsatz
+<sup>1</sup> Während der Probezeit kann die Kündigung des Dienstverhältnisses von beiden Seiten auf Entscheidung der Anstellungsbehörde beziehungsweise mittels schriftlicher Mitteilung des Mitarbeitenden nur unter folgenden Bedingungen erfolgen:
 
-Jede Änderung des Beschäftigungsgrads und jede Schaffung einer Stelle
-unterstehen der Genehmigung durch die Direktion, wobei diese die Bedürfnisse der Institution und die budgetären Möglichkeiten berücksichtigt.
-1
+- a) unter Einhaltung einer Kündigungsfrist von drei Monaten auf Ende des Verwaltungsjahres für auf unbestimmte oder bestimmte Zeit von mehr als einem Jahr angestellte Mitglieder des Lehrkörpers und pädagogische Fachberater;
+- b) unter Einhaltung einer Kündigungsfrist von einem Monat auf das Ende eines Monats für auf unbestimmte oder bestimmte Zeit von mehr als einem Jahr angestellte Mitglieder des administrativen und technischen Personals und für Mitarbeitende mit einer befristeten Anstellung von einem Jahr oder weniger.
 
-Art. 31
+<sup>2</sup> Diese Fristen können im gegenseitigen Einverständnis geändert werden.
 
-Ausschreibung
+###### Art. 44 Ordentliche Kündigung durch einen auf unbestimmte Zeit angestellten Mitarbeitenden
 
-Bevor eine neue oder vakante Stelle besetzt wird, müssen die Anstellungsbehörde und der direkte Vorgesetzte die Stellenbedarfsentwicklung
-und die damit verbundenen organisatorischen und persönlichen Massnahmen prüfen.
-1
+<sup>1</sup> Nach der Probezeit kann ein auf unbestimmte Zeit angestellter Mitarbeitender seine Kündigung mittels schriftlicher Mitteilung und unter Einhaltung folgender Kündigungsfrist einreichen:
 
-Extern zu besetzende Stellen müssen vorbehaltlich Absatz 3 im kantonalen Amtsblatt offiziell ausgeschrieben werden. Vorbehalten bleibt die Veröffentlichung der Ausschreibung mit anderen Mitteln, insbesondere wenn es
-sich um eine Kader- oder Spezialistenfunktion handelt oder es die Arbeitsmarktlage erfordert.
-2
+- a) sechs Monate auf das Ende eines Monats für die Mitglieder des Lehrkörpers mit Ausnahme des Mittelbaus;
+- b) drei Monate auf das Ende eines Monats für die Mitglieder des Mittelbaus mit Ausnahme des administrativen und technischen Personals;
+- c) fünf Monate (letzte Frist: 31. März) auf das Ende des Verwaltungsjahres für pädagogische Fachberater.
 
-Für befristete Projekte, insbesondere bei Stellvertretungen, dringenden
-Arbeiten oder der Realisierung von Forschungs- und Entwicklungsprojekten, ist keine Ausschreibung notwendig.
-3
+<sup>2</sup> Unter Wahrung derselben Frist hat ein Mitarbeitender nach Eintritt des Mindestalters der flexiblen Rente das Recht, in den Ruhestand zu treten. Die durch den Staatsrat in einer Verordnung festgelegten Modalitäten gelten sinngemäss.
 
-11
+###### Art. 45 Ordentliche Kündigung einer Anstellung auf unbestimmte Zeit durch die zuständige Behörde
 
-419.200
-Das Anstellungsverfahren, für das die Direktion zuständig ist, wird in einer
-internen Richtlinie geregelt. Die Direktion definiert und garantiert einen
-transparenten, methodischen und standardisierten Ausschreibungs- und
-Anstellungsprozess.
-4
+<sup>1</sup> Nach Ablauf der Probezeit kann die Anstellungsbehörde das Dienstverhältnis eines auf unestimmte Zeit angestellten Mitarbeitenden aus objektiven Gründen durch eine innerhalb folgender Fristen eröffnete Verfügung komplett oder teilweise kündigen:
 
-Art. 32
+- a) sechs Monate auf das Ende eines Monats für die Mitglieder des Lehrkörpers mit Ausnahme des Mittelbaus;
+- b) drei Monate auf das Ende eines Monats für die Mitglieder des Mittelbaus und des administrativen und technischen Personals;
+- c) fünf Monate (letzte Frist: 31. März) auf das Ende des Verwaltungsjahres für pädagogische Fachberater.
 
-Berufliche Mobilität der Mitarbeitenden
+<sup>2</sup> Ein solcher Kündigungsgrund besteht insbesondere in folgenden Fällen:
 
-Die PH-VS fördert die berufliche Mobilität ihrer Mitarbeitenden. Dies erlaubt den Betroffenen, sich beruflich weiterzuentwickeln und dem Arbeitgeber PH-VS, die Nachfolge durch interne Mitarbeitende zu sichern.
-1
+- a) wiederholte oder dauerhafte Mängel in der Leistung und/oder im Arbeitsverhalten;
+- b) mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen Aufgaben zu erfüllen;
+- c) Wegfall einer der Anstellungsbedingungen gemäss Verordnung oder Anstellungsverfügung.
 
-Die berufliche Mobilität wird insbesondere im Rahmen einer Personalplanung, anlässlich von Reorganisationen, internen Stellenausschreibungen,
-Einzelgesprächen sowie den jährlichen Beurteilungsgesprächen und Weiterbildungen gefördert.
-2
+<sup>3</sup> Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfall während der Kündigungsfrist wird die in Absatz 1 dieses Artikels festgesetzte Kündigungsfrist um die Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit, höchstens aber um 30 Tage während des ersten Dienstjahres, um 90 Tage während des zweiten bis dritten Dienstjahres sowie um 180 Tage ab dem vierten Dienstjahr verlängert.
 
-3
+###### Art. 46 Kündigung einer Anstellung auf unbestimmte Zeit durch die zuständige Anstellungsbehörde infolge bleibender Arbeitsunfähigkeit
 
-Sie umfasst:
+<sup>1</sup> Die Bestimmungen des kGPers gelten sinngemäss.
 
-a)
+###### Art. 47 Verlängerung des Dienstverhältnisses über das gesetzliche AHV-Alter hinaus
 
-b)
+<sup>1</sup> Sofern die Erfordernisse der Institution nicht dagegen sprechen, kann die Anstellungsbehörde das Dienstverhältnis eines Mitarbeitenden, der das gesetzliche AHV-Alter erreicht hat, auf Anfrage ganz oder teilweise verlängern, wenn er darum ersucht und folgende Bedingungen kumulativ erfüllt:
 
-eine Versetzung ohne Lohnklassenwechsel im Anschluss an eine Änderung des Pflichtenhefts mit dem gleichen Verantwortungsniveau in
-derselben oder einer neuen ähnlichen Funktion;
-eine Versetzung mit Lohnklassenwechsel im Anschluss an eine Änderung des Pflichtenhefts mit einem höheren oder tieferen Verantwortungsniveau in einer neuen Funktion.
+- a) der Mitarbeitende erfüllt sämtliche Aufgaben seines Pflichtenhefts und gibt sowohl in Bezug auf die Leistungen als auch hinsichtlich des Arbeitsverhaltens volle Zufriedenheit, und
+- b) gegen den Mitarbeitenden darf während der letzten 5 Jahre keine administrative Massnahme verhängt worden sein, und
+- c) der Mitarbeitende muss die allgemeinen, seiner Funktion entsprechenden Pflichten gemäss Artikel 55 dieser Verordnung erfüllen.
 
-Bei der Prüfung der Wünsche und Möglichkeiten betreffend die berufliche
-Mobilität werden insbesondere die Leistungen, das Arbeitsverhalten, die
-Kompetenzen und das Potenzial der Mitarbeitenden berücksichtigt.
-4
+<sup>2</sup> Der Mitarbeitende muss spätestens sechs Monate vor Erreichen des gesetzlichen AHV-Alters beziehungsweise sechs Monate vor jeder weiteren Verlängerung um die Verlängerung ersuchen.
 
-5
+<sup>3</sup> Die Verlängerung beträgt grundsätzlich ein Jahr. Auf begründetes Gesuch des Mitarbeitenden können weitere Verlängerungen des Dienstverhältnisses für die Dauer eines Jahres vorgesehen werden.
 
-Die Versetzung erfolgt auf Entscheid der Anstellungsbehörde.
+<sup>4</sup> Der Anstellungsstatus zum Zeitpunkt der Annahme der Verlängerung ist auf die in den voranstehenden Absätzen genannten Verlängerungen anwendbar.
 
-Die Personalrekrutierungsprozesse sind anwendbar, insbesondere wenn
-mehrere Bewerbungen zu überprüfen sind.
-6
+<sup>5</sup> Die Anstellungsbehörde und das Mitglied des Lehrkörpers, welches das gesetzliche AHV-Alter während des Verwaltungsjahres erreicht hat, können vereinbaren, das Dienstverhältnis bis zum Ende des Verwaltungsjahres fortzusetzen. Das Gesuch muss grundsätzlich zu Beginn des Verwaltungsjahres, spätestens jedoch drei Monate vor dem Erreichen des gesetzlichen AHV-Alters vorliegen.
 
-Im Rahmen der beruflichen Mobilität können Stellen für administratives
-und technisches Personal innerhalb der PH-VS ausgeschrieben werden.
-Für die internen Stellenausschreibungen können lediglich Mitarbeitende berücksichtigt werden, die aufgrund einer externen Stellenausschreibung
-durch die zuständige Anstellungsbehörde angestellt worden sind.
-7
+###### Art. 48 Versetzung in den vorzeitigen Ruhestand durch die Anstellungsbehörde
 
-Art. 33
+<sup>1</sup> Die Anstellungsbehörde kann einen Mitarbeitenden, der das 62. Lebensjahr vollendet hat, ganz oder teilweise in den vorzeitigen Ruhestand versetzen, und dies zu folgenden alternativen Bedingungen:
 
-Anstellungsbehörde
+- a) Mängel bei den Leistungen und/oder beim Arbeitsverhalten, oder
+- b) ungenügende Eignung oder Fähigkeiten, um gewisse, zur Funktion gehörende Aufgaben zu erfüllen, oder
+- c) fehlende Motivation, oder
+- d) Beeinträchtigung der geistigen und/oder körperlichen Gesundheit, oder
+- e) Weigerung, an obligatorischen Schulungen teilzunehmen, die für die Ausübung der Funktion erforderlich sind, oder
+- f) Aufhebung oder Änderung der Stelle.
 
-Auf Vorschlag des Departements stellt der Staatsrat das Direktionspersonal an.
-1
+###### Art. 49 Aufhebung oder Änderung der Stelle
 
-12
+<sup>1</sup> Wird eine Stelle aufgehoben oder erfolgt eine strukturelle Änderung, so dass der Mitarbeitende sein Pflichtenheft nicht mehr erfüllen kann, wird er im Rahmen verfügbarer Stellen in eine Funktion versetzt, die seiner Ausbildung und seiner Eignung entspricht.
 
-419.200
-Auf Vorschlag der Direktion und Vormeinung des Auswahlkomitees stellt
-das Departement die pädagogischen Fachberater gemäss Artikel 4 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule (GPOS) an.
-2
+<sup>2</sup> Wenn keine Stelle verfügbar ist, die der Ausbildung und Eignung des Mitarbeitenden entspricht, wird das Dienstverhältnis aufgehoben, unter Vorbehalt einer Versetzung in eine tieferrangige Funktion im Einverständnis mit dem Mitarbeitenden.
 
-Auf Vorschlag des Auswahlkomitees stellt die Direktion folgendes Personal an:
-3
+<sup>3</sup> Die Kündigungsfrist ist in Artikel 45 Absatz 1 dieser Verordnung festgelegt.
 
-a)
-b)
+<sup>4</sup> Unter Vorbehalt des nachfolgenden Absatzes hat der Mitarbeitende, dessen Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird und deren Betrag höchstens einem Jahresgehalt entspricht.
 
-Unterrichtspersonal;
-administratives und technisches Personal.
+<sup>5</sup> Die Entschädigung ist nicht geschuldet, wenn der Mitarbeitende das Angebot einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht, ausgeschlagen hat, oder wenn die Anstellungsbehörde dem Mitarbeitenden eine Stelle mit vergleichbaren Bedingungen wie bisher bei einem anderen öffentlichen oder privaten Arbeitgeber verschafft hat.
 
-Art. 34
+<sup>6</sup> Im Falle der Aufhebung mehrerer Stellen in derselben Organisationseinheit erstellt die Anstellungsbehörde nach Verhandlungen mit den anerkannten Sozialpartnern einen Sozialplan mit angemessenen finanziellen Begleitmassnahmen.
 
-Anstellungsverfügung
+###### Art. 50 Fristlose Auflösung aus wichtigen Gründen
 
-Die Mitarbeitenden werden mittels Verwaltungsverfügung angestellt, die
-den Betroffenen schriftlich eröffnet wird. Die Verfügung beinhaltet insbesondere:
-1
+<sup>1</sup> Aus wichtigen Gründen kann die Anstellungsbehörde das Dienstverhältnis jederzeit auflösen.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>2</sup> Als wichtiger Grund gilt insbesondere jeder Umstand, bei dessen Vorhandensein dem Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann.
 
-j)
+<sup>3</sup> Das Verfahren zur Kündigung aus wichtigen Gründen kann anstelle der administrativen Massnahme angewandt werden.
 
-die Art der Anstellung (auf bestimmte/unbestimmte Zeit) und die Dauer der Probezeit;
-die Funktion;
-den Beschäftigungsgrad, gegebenenfalls die möglichen Schwankungen;
-das Datum des Stellenantritts;
-die Lohnklasse;
-den Prozentsatz anfänglicher Erhöhung;
-die Aufnahme in die Pensionskasse des Staates Wallis;
-den üblichen Arbeitsort;
-für das Unterrichtspersonal die Möglichkeit, den Beschäftigungsgrad
-um 10 Prozent des in der letzten Anstellungsverfügung festgehaltenen Prozentsatzes zu erhöhen oder herabzusetzen. Jede Änderung,
-die diese Rate überschreitet, ist Gegenstand einer neuen Anstellungsverfügung;
-für das Unterrichtspersonal den Vermerk, dass das jährliche Pflichtenblatt den für die Berechnung der Besoldung massgebenden Beschäftigungsgrad enthält.
+###### Art. 51 Befreiung von der Arbeitspflicht
 
-In den Anstellungsverfügungen der pädagogischen Fachberater ist zudem
-die doppelte Anstellungssituation vermerkt, einerseits für den Unterricht auf
-der obligatorischen Schulstufe oder der allgemeinen Sekundarstufe II und
-andererseits im Dienst der PH-VS.
-2
+<sup>1</sup> Während der Auflösung des Dienstverhältnisses durch den Arbeitgeber innerhalb der gesetzlichen Fristen kann der Arbeitgeber ausnahmsweise den Mitarbeitenden von der Arbeitspflicht befreien, wenn das Vertrauensverhältnis gestört ist oder wenn es die Umstände erfordern.
 
-13
+<sup>2</sup> Im Falle einer Befreiung von der Arbeitspflicht werden der Feriensaldo und eventuelle Überstunden gestrichen.
 
-419.200
-Art. 35
+###### Art. 52 Kündigung einer Anstellung auf bestimmte Zeit
 
-Anstellung auf unbestimmte Zeit
+<sup>1</sup> Die Anstellung auf bestimmte Zeit kann vor ihrem Ablauf im gegenseitigen Einverständnis der Parteien gekündigt werden.
 
-Im Allgemeinen werden die Mitarbeitenden auf unbestimmte Zeit angestellt.
-1
+###### Art. 53 Folgen einer rechtlich unbegründeten Kündigung
 
-Art. 36
+<sup>1</sup> Erweist sich eine Kündigung als rechtlich unbegründet, wird der Mitarbeitende wieder in die Funktion eingegliedert, falls er selbst und die Anstellungsbehörde diese Wiedereingliederung akzeptieren.
 
-Anstellung auf bestimmte Zeit
+<sup>2</sup> Falls eine der Parteien die Wiedereingliederung verweigert, hat der Mitarbeitende Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem Jahresgehalt entspricht, falls der Arbeitgeber die Wiedereingliederung verweigert, und höchstens sechs Monatsgehältern, falls der Mitarbeitende seine Wiedereingliederung verweigert.
 
-Die Anstellung auf bestimmte Zeit bildet grundsätzlich eine Ausnahme und
-muss entweder durch spezielle Umstände, die Art der Stelle oder durch gegenseitige Vereinbarung gerechtfertigt sein.
-1
+<sup>3</sup> Die Höhe der Entschädigung wird von der Anstellungsbehörde im Rahmen von Absatz 2 des vorliegenden Artikels und der betreffenden Skala (vgl. Beilage) festgelegt.
 
-Art. 37
-1
+###### Art. 54 Spezifische Bedingungen bei der Beendigung des Dienstverhältnisses eines pädagogischen Fachberaters
 
-Anstellung als Gastdozent
+<sup>1</sup> Die Tätigkeit eines pädagogischen Fachberaters ist an einen Leistungsauftrag gebunden und kann hinsichtlich Dauer oder Beschäftigungsgrad variieren.
 
-Gastdozenten werden für eine befristete Dauer angestellt.
+<sup>2</sup> Der pädagogische Fachberater untersteht den in Artikel 27 Absatz 3 des Gesetzes über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule (GBOS) festgehaltenen Bedingungen.
 
-Die für Gastdozenten anwendbaren Bestimmungen betreffend die Anstellung, die Abänderung sowie die Beendigung des Dienstverhältnisses entsprechen jenen für Lehrbeauftragte, mit Ausnahme der spezifisch für Mitarbeitende mit Anstellung auf bestimmte Zeit geltenden Bestimmungen.
-2
+# 6 Pflichten der Mitarbeitenden
 
-Art. 38
+###### Art. 55 Allgemeine Pflichten
 
-Probezeit
+<sup>1</sup> Der Mitarbeitende ist verpflichtet, Leistungen von Qualität zu erbringen. Er erfüllt seine Arbeit im Bemühen um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber. Er arbeitet in einer Gesinnung der gegenseitigen Unterstützung und der Zusammenarbeit. Er nimmt aktiv am partizipativen Prozess der PH-VS teil.
 
-Bei einer Anstellung bestimmte oder unbestimmte Zeit von mehr als einem Jahr beträgt die Probezeit:
-1
+<sup>2</sup> Der Mitarbeitende handelt unter allen Umständen professionell und gemäss den Interessen der PH-VS, in Beachtung der geltenden Normen, der im Rahmen des Leistungsauftrags übertragenen Aufgaben und der Zielsetzungen.
 
-a)
-b)
+<sup>3</sup> Der Mitarbeitende trägt die Verantwortung für die ihm übertragenen Pflichten persönlich und beachtet dabei das Qualitätssicherungssystem.
 
-zwölf Monate für die Mitglieder des Lehrkörpers und die pädagogischen Fachberater;
-sechs Monate für die Mitglieder des administrativen und technischen
-Personals.
+<sup>4</sup> Der Mitarbeitende ist für seine persönliche Weiterbildung verantwortlich.
 
-Bei einer Anstellung auf bestimmte Zeit von einem Jahr oder weniger beträgt die Probezeit drei Monate. Falls es Zweifel an der Eignung, der Leistung oder dem Arbeitsverhalten des Mitarbeitenden gibt, kann die Anstellungsbehörde die Probezeit um höchstens drei Monate verlängern.
-2
+<sup>5</sup> Das Unterrichtspersonal ist unter Einhaltung der Lehrpläne des jeweiligen Studiengangs für die Aktualisierung des ihm anvertrauten Unterrichts verantwortlich.
 
-Wird während der Probezeit die Arbeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht unterbrochen,
-wird die Probezeit automatisch entsprechend verlängert.
-3
+<sup>6</sup> Die Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
 
-Nach Ablauf der Probezeit organisieren die Direktion beziehungsweise
-ihre Anstellungsbehörde und die betroffenen Verantwortlichen mit dem jeweiligen Mitarbeitenden ein Kompetenzbeurteilungsgespräch.
-4
+###### Art. 56 Arbeitsverhalten und Benehmung
 
-14
+<sup>1</sup> Der Mitarbeitende muss die gesamte für die Ausübung seiner Funktion vertraglich vorgesehene Zeit auch tatsächlich dafür einsetzen. Vorbehaltlich der Bestimmungen bezüglich Ausübung von nebenamtlichen Tätigkeiten und öffentlichen Ämtern sind Tätigkeiten, die nichts mit der Institution zu tun haben, nicht zulässig.
 
-419.200
-Art. 39
+<sup>2</sup> Der Mitarbeitende darf nicht unter Einfluss von psychoaktiven Substanzen (Alkohol, Drogen, Medikamenten) stehen.
 
-Erhöhung des Beschäftigungsgrades
+<sup>3</sup> Die Direktion erlässt Richtlinien zur Nutzung der Informatikmittel und der Telefonie, insbesondere Nutzungsbedingungen und Überwachungsmassnahmen.
 
-Die Anstellungsbehörde kann den Beschäftigungsgrad eines Mitarbeitenden nach Absprache mit diesem und dessen Vorgesetzten erhöhen, sofern
-die budgetären Möglichkeiten dies erlauben.
-1
+<sup>4</sup> Der Mitarbeitende achtet darauf, dass sein Arbeitsverhalten und seine Kleidung seiner Tätigkeit entsprechend angemessen sind.
 
-Art. 40
+###### Art. 57 Amtsgeheimnis
 
-Herabsetzung des Beschäftigungsgrades
+<sup>1</sup> Die Mitarbeitenden sind an das Amtsgeheimnis gebunden. Die Verpflichtung, das Amtsgeheimnis zu wahren, bleibt nach Beendigung des Dienstverhältnisses bestehen.
 
-Die Anstellungsbehörde kann, sofern die Organisation dies zulässt und
-vorbehaltlich Artikel 41 der vorliegenden Verordnung, auf Gesuch des Mitarbeitenden oder im gegenseitigen Einvernehmen, den Beschäftigungsgrad
-desselben herabsetzen.
-1
+<sup>2</sup> Der Mitarbeitende darf sich vor Gericht über Wahrnehmungen, die er in Ausübung seiner Funktion festgestellt hat, nur mit ausdrücklicher Ermächtigung der Direktion bzw. der Anstellungsbehörde für die Direktion äussern. Diese Ermächtigung bleibt auch nach Beendigung des Dienstverhältnisses erforderlich.
 
-Art. 41
+<sup>3</sup> Stellt ein Mitarbeitender eine möglicherweise strafbare Handlung fest, die von Amtes wegen verfolgt wird, meldet er dies unverzüglich der Direktion beziehungsweise seiner Anstellungsbehörde und der zuständigen Strafverfolgungsbehörde.
 
-Herabsetzung des Beschäftigungsgrades nach Geburt oder
-Adoption
+###### Art. 58 Anwesenheit am Arbeitsort
 
-Die Mitarbeitenden haben nach der Geburt oder Adoption eines oder mehrerer Kinder Anspruch auf eine Herabsetzung des Beschäftigungsgrades in
-ihrer Funktion um bis zu 20 Prozent bis zu einem verbleibenden Beschäftigungsgrad von 60 Prozent.
-1
+<sup>1</sup> Die Mitarbeitenden müssen für sämtliche Tätigkeiten, welche dies erfordern, an ihrem Arbeitsort anwesend sein.
 
-Der Anspruch auf Herabsetzung des Beschäftigungsgrades muss innerhalb von zwölf Monaten nach der Geburt oder der Adoption des Kindes geltend gemacht werden.
-2
+<sup>2</sup> Muss ein Mitarbeitender seine Arbeit verlassen, hat er den betroffenen Verantwortlichen unverzüglich darüber in Kenntnis zu setzen.
 
-Die Arbeit mit herabgesetztem Beschäftigungsgrad beginnt spätestens am
-ersten Tag nach Ablauf der in Absatz 2 erwähnten Frist von zwölf Monaten.
-3
+<sup>3</sup> In einem internen Reglement werden folgende Modalitäten festgelegt:
 
-Die Anstellungsbehörde kann mittels Richtlinie Kategorien von Mitarbeitenden festlegen, die von der Anwendung der Bestimmungen dieses Artikels ausgenommen sind.
-4
+- a) Anwesenheit am Arbeitsort;
+- b) administrative Schliessung der PH-VS;
+- c) Kompensation der Arbeitszeit.
 
-Falls die Organisation es erlaubt, kann die Anstellungsbehörde einen Beschäftigungsgrad weniger als 60 Prozent genehmigen.
-5
+###### Art. 59 Planung der Arbeitszeit
 
-15
+<sup>1</sup> Die für die verschiedenen Tätigkeiten und Aufgaben des Unterrichtspersonals und der pädagogischen Fachberater eingesetzte Zeit wird mindestens einmal pro Jahr mit Hilfe eines dafür geeigneten Tools individuell geplant.
 
-419.200
-5 Ende des Dienstverhältnisses
-Art. 42
-1
+###### Art. 60 Zuwendungen Dritter
 
-Beendigung des Dienstverhältnisses ohne Kündigung
+<sup>1</sup> Unter Vorbehalt von vereinbarten Sonderbestimmungen im Zusammenhang mit Forschungsprojekten fallen sämtliche Subventionen oder Beteiligungen an Besoldungen, die von eidgenössischen bzw. kantonalen Instanzen oder von Dritten geleistet werden, der PH-VS zu. Dasselbe gilt für Vergütungen, die für besondere Arbeiten bezahlt werden sowie für alle erhobenen Gebühren.
 
-Das Dienstverhältnis endet ohne Kündigung:
+###### Art. 61 Geschenke oder andere Vorteile
 
-a)
+<sup>1</sup> Den Mitarbeitenden ist es untersagt, für sich oder für andere Geschenke oder andere Vorteile zu beanspruchen, anzunehmen oder sich versprechen zu lassen, wenn dies aufgrund ihrer beruflichen Situation geschieht.
 
-b)
-c)
+###### Art. 62 Gemeinnützige Tätigkeit, Unterstützung von Wirtschaft, Gemeinwesen und wissenschaftlichen Institutionen
 
-d)
+<sup>1</sup> Die PH-VS fördert die Erhaltung und Entwicklung der Fachkompetenz ihres Personals in verschiedenen Formen, beispielsweise indem sie ihre Mitarbeitenden dazu ermutigt, sich im regionalen, insbesondere pädagogischen und wirtschaftlichen Umfeld zu engagieren, sofern dieses Engagement ihr keinen Schade zufügt.
 
-am Ende des laufenden Monats, in dem der Mitarbeitende das gesetzliche AHV-Alter erreicht; das Arbeitsverhältnis kann höchstens bis
-zur Vollendung des 70. Altersjahrs verlängert werden, wobei die Anstellungsbehörde die Ausführungsbestimmungen festlegt;
-beim Tod des Mitarbeitenden;
-drei Monate nach dem Verschwinden eines Mitarbeitenden, der sich
-in Todesgefahr befindet oder keine Nachricht über seinen Verbleib
-hinterlassen hat;
-nach Ablauf der Anstellung auf bestimmte Zeit, ausser bei einer Verlängerung der Anstellung.
+###### Art. 63 Nebenbeschäftigungen
 
-Art. 43
+<sup>1</sup> Nebenbeschäftigungen sämtlicher Mitarbeitender müssen von der Anstellungsbehörde bewilligt werden.
 
-Kündigung während der Probezeit
+<sup>2</sup> Die Bewilligung wird abgelehnt, falls ein Risiko besteht, dass die Nebenbeschäftigung der einwandfreien Ausübung der beruflichen Aufgaben schadet oder falls diese infolge Bezugs zur Funktion als unvereinbar befunden wird.
 
-Während der Probezeit kann die Kündigung des Dienstverhältnisses von
-beiden Seiten auf Entscheidung der Anstellungsbehörde beziehungsweise
-mittels schriftlicher Mitteilung des Mitarbeitenden nur unter folgenden Bedingungen erfolgen:
-1
+<sup>3</sup> Die Anstellungsbehörde kann falls nötig je nach Art der ausgeübten Nebenbeschäftigung eine Anpassung des Beschäftigungsgrads des Mitarbeitenden verlangen.
 
-a)
+<sup>4</sup> Die Anstellungsbehörde erlässt die nötigen Bestimmungen.
 
-b)
+###### Art. 64 Öffentliches Amt
 
-2
+<sup>1</sup> Jeder wahlfähige Mitarbeitende kann für ein öffentliches Amt kandidieren.
 
-16
+<sup>2</sup> Der Mitarbeitende, der für ein öffentliches Amt kandidieren will, muss die Anstellungsbehörde schriftlich darüber informieren. Diese nimmt davon Kenntnis, informiert den Mitarbeitenden über eine allfällige Unvereinbarkeit und macht ihn auf die entsprechenden Konsequenzen aufmerksam.
 
-unter Einhaltung einer Kündigungsfrist von drei Monaten auf Ende
-des Verwaltungsjahres für auf unbestimmte oder bestimmte Zeit von
-mehr als einem Jahr angestellte Mitglieder des Lehrkörpers und
-pädagogische Fachberater;
-unter Einhaltung einer Kündigungsfrist von einem Monat auf das
-Ende eines Monats für auf unbestimmte oder bestimmte Zeit von
-mehr als einem Jahr angestellte Mitglieder des administrativen und
-technischen Personals und für Mitarbeitende mit einer befristeten Anstellung von einem Jahr oder weniger.
+<sup>3</sup> Der gewählte Mitarbeitende muss die Anstellungsbehörde über seine Wahl und deren Annahme unterrichten.
 
-Diese Fristen können im gegenseitigen Einverständnis geändert werden.
+<sup>4</sup> Die Anstellungsbehörde erlässt die nötigen Bestimmungen, namentlich die notwendigen Massnahmen aufgrund einer allfälligen rechtlichen Unvereinbarkeit.
 
-419.200
-Art. 44
+###### Art. 65 Nachhaltige Entwicklung
 
-Ordentliche Kündigung durch einen auf unbestimmte Zeit
-angestellten Mitarbeitenden
+<sup>1</sup> Die Mitarbeitenden legen im Bereich der nachhaltigen Entwicklung, insbesondere des Umweltschutzes, ein verantwortungsbewusstes Verhalten an den Tag.
 
-Nach der Probezeit kann ein auf unbestimmte Zeit angestellter Mitarbeitender seine Kündigung mittels schriftlicher Mitteilung und unter Einhaltung
-folgender Kündigungsfrist einreichen:
-1
+###### Art. 66 Ärztliche Untersuchung
 
-a)
-b)
-c)
+<sup>1</sup> Vorbehalten bleiben die Bestimmungen über die berufliche Vorsorge.
 
-sechs Monate auf das Ende eines Monats für die Mitglieder des Lehrkörpers mit Ausnahme des Mittelbaus;
-drei Monate auf das Ende eines Monats für die Mitglieder des Mittelbaus mit Ausnahme des administrativen und technischen Personals;
-fünf Monate (letzte Frist: 31. März) auf das Ende des Verwaltungsjahres für pädagogische Fachberater.
+<sup>2</sup> Die Anstellungsbehörde kann verlangen, dass der Mitarbeitende sich bei der Anstellung oder während der Anstellungsdauer einer ärztlichen Untersuchung unterzieht, falls ein triftiger Grund diese Massnahme rechtfertigt, dies unter Vorbehalt der Bestimmungen über den Schutz der Persönlichkeit. Eine solche Massnahme kann insbesondere bei wiederholter Abwesenheit, Verdacht auf Missbrauch oder Sucht, bei erheblichem Leistungsabfall und unangebrachtem Arbeitsverhalten getroffen werden.
 
-Unter Wahrung derselben Frist hat ein Mitarbeitender nach Eintritt des
-Mindestalters der flexiblen Rente das Recht, in den Ruhestand zu treten.
-Die durch den Staatsrat in einer Verordnung festgelegten Modalitäten gelten sinngemäss.
-2
+<sup>3</sup> Die Weigerung des Mitarbeitenden, sich bei der Anstellung oder später einer ärztlichen Untersuchung zu unterziehen, kann einen Grund für eine sofortige Auflösung der Anstellung darstellen.
 
-Art. 45
+<sup>4</sup> Der arbeitsunfähige Mitarbeitende, dessen Lohnanspruch bald zu Ende geht, muss sich einer ärztlichen Untersuchung durch den Vertrauensarzt der PKWAL unterziehen.
 
-Ordentliche Kündigung einer Anstellung auf unbestimmte Zeit
-durch die zuständige Behörde
+<sup>5</sup> Die PH-VS arbeitet hinsichtlich der frühzeitigen Erkennung möglicher gesundheitlicher Probleme ihrer Mitarbeitenden eng mit der IV zusammen, um dadurch deren berufliche Wiedereingliederung zu fördern.
 
-Nach Ablauf der Probezeit kann die Anstellungsbehörde das Dienstverhältnis eines auf unestimmte Zeit angestellten Mitarbeitenden aus objektiven Gründen durch eine innerhalb folgender Fristen eröffnete Verfügung
-komplett oder teilweise kündigen:
-1
+###### Art. 67 Anstellungsbedingungen
 
-a)
-b)
-c)
-2
+<sup>1</sup> Die Anstellungsbehörde kann Richtlinien zu einer ergänzenden Überprüfung und/oder einer Sicherheitskontrolle erlassen, welche dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) Rechnung tragen.
 
-sechs Monate auf das Ende eines Monats für die Mitglieder des Lehrkörpers mit Ausnahme des Mittelbaus;
-drei Monate auf das Ende eines Monats für die Mitglieder des Mittelbaus und des administrativen und technischen Personals;
-fünf Monate (letzte Frist: 31. März) auf das Ende des Verwaltungsjahres für pädagogische Fachberater.
+<sup>2</sup> Wenn der Bewerber seine Zustimmung für einen Test oder eine Kontrolle im Sinne von Absatz 1 verweigert, wird seine Bewerbung nicht berücksichtigt.
 
-Ein solcher Kündigungsgrund besteht insbesondere in folgenden Fällen:
+<sup>3</sup> Die im Rahmen dieser Tests und Kontrollen gesammelten Daten werden dem Bewerber mitgeteilt.
 
-a)
-b)
-c)
+<sup>4</sup> Die Anstellungsbehörde kann nach der Anstellung vom Mitarbeitenden jederzeit den Nachweis verlangen, dass er die Bedingungen für die Ausübung seiner Funktion immer noch erfüllt. Die Verweigerung, sich einer Kontrolle zu unterziehen, kann andere administrative Massnahmen gemäss Gesetzgebung nach sich ziehen.
 
-wiederholte oder dauerhafte Mängel in der Leistung und/oder im
-Arbeitsverhalten;
-mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen
-Aufgaben zu erfüllen;
-Wegfall einer der Anstellungsbedingungen gemäss Verordnung oder
-Anstellungsverfügung.
+###### Art. 68 Information bei Strafverfolgung
 
-17
+<sup>1</sup> Ein Mitarbeitender, der aufgrund eines Verbrechens oder Vergehens strafrechtlich verfolgt wird, ist verpflichtet, die Anstellungsbehörde über die Direktion darüber in Kenntnis zu setzen.
 
-419.200
-Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfall während der
-Kündigungsfrist wird die in Absatz 1 dieses Artikels festgesetzte Kündigungsfrist um die Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit,
-höchstens aber um 30 Tage während des ersten Dienstjahres, um 90 Tage
-während des zweiten bis dritten Dienstjahres sowie um 180 Tage ab dem
-vierten Dienstjahr verlängert.
-3
+# 7 Folgen der Dienstpflichtverletzung
 
-Art. 46
+###### Art. 69 Grundsatz der disziplinarischen Verantwortlichkeit
 
-1
+<sup>1</sup> Der Mitarbeitende, der vorsätzlich oder fahrlässig seine Dienstpflicht verletzt, ist für sein Handeln haftbar.
 
-Kündigung einer Anstellung auf unbestimmte Zeit durch die zuständige Anstellungsbehörde infolge bleibender Arbeitsunfähigkeit
+<sup>2</sup> Das Recht, administrative Massnahmen zu ergreifen, bleibt unabhängig von der Eröffnung eines Zivil- oder Strafverfahrens, das aufgrund derselben Tatsachen eingeleitet wurde, fortbestehen.
 
-Die Bestimmungen des kGPers gelten sinngemäss.
+<sup>3</sup> Die zuständige Anstellungsbehörde verhängt die administrativen Massnahmen.
 
-Art. 47
+###### Art. 70 Administrative Massnahmen
 
-Verlängerung des Dienstverhältnisses über das gesetzliche
-AHV-Alter hinaus
+<sup>1</sup> Die Bestimmungen des GPOS gelten sinngemäss für den Lehrkörper und die pädagogischen Fachberater.
 
-Sofern die Erfordernisse der Institution nicht dagegen sprechen, kann die
-Anstellungsbehörde das Dienstverhältnis eines Mitarbeitenden, der das gesetzliche AHV-Alter erreicht hat, auf Anfrage ganz oder teilweise verlängern, wenn er darum ersucht und folgende Bedingungen kumulativ erfüllt:
-1
+<sup>2</sup> Die Bestimmungen des kGPers gelten sinngemäss für das administrative und technische Personal.
 
-a)
+<sup>3</sup> Mittels vorsorglicher Massnahmen kann die Anstellungsbehörde einen Mitarbeitenden, gegen den eine administrative und/oder strafrechtliche Untersuchung hängig ist, während deren Dauer suspendieren.
 
-b)
-c)
+###### Art. 71 Strafrechtliche Verantwortlichkeit
 
-der Mitarbeitende erfüllt sämtliche Aufgaben seines Pflichtenhefts und
-gibt sowohl in Bezug auf die Leistungen als auch hinsichtlich des
-Arbeitsverhaltens volle Zufriedenheit, und
-gegen den Mitarbeitenden darf während der letzten 5 Jahre keine
-administrative Massnahme verhängt worden sein, und
-der Mitarbeitende muss die allgemeinen, seiner Funktion entsprechenden Pflichten gemäss Artikel 55 dieser Verordnung erfüllen.
+<sup>1</sup> Für die strafrechtliche Verantwortlichkeit der Mitarbeitenden gelten die Bestimmungen der eidgenössischen Strafgesetzgebung, insbesondere des Strafgesetzbuchs, und der kantonalen Strafgesetzgebung.
 
-Der Mitarbeitende muss spätestens sechs Monate vor Erreichen des gesetzlichen AHV-Alters beziehungsweise sechs Monate vor jeder weiteren
-Verlängerung um die Verlängerung ersuchen.
-2
+###### Art. 72 Zivilrechtliche Verantwortlichkeit
 
-Die Verlängerung beträgt grundsätzlich ein Jahr. Auf begründetes Gesuch
-des Mitarbeitenden können weitere Verlängerungen des Dienstverhältnisses für die Dauer eines Jahres vorgesehen werden.
-3
+<sup>1</sup> Die zivilrechtliche Verantwortlichkeit der Mitarbeitenden wird sinngemäss durch das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger geregelt.
 
-Der Anstellungsstatus zum Zeitpunkt der Annahme der Verlängerung ist
-auf die in den voranstehenden Absätzen genannten Verlängerungen anwendbar.
-4
+<sup>2</sup> Die PH-VS haftet primär gegenüber dem Geschädigten.
 
-18
+<sup>3</sup> Der PH-VS steht gemäss Artikel 14 ff. des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger der Rückgriff auf den Urheber des Schadens zu.
 
-419.200
-Die Anstellungsbehörde und das Mitglied des Lehrkörpers, welches das
-gesetzliche AHV-Alter während des Verwaltungsjahres erreicht hat, können
-vereinbaren, das Dienstverhältnis bis zum Ende des Verwaltungsjahres
-fortzusetzen. Das Gesuch muss grundsätzlich zu Beginn des Verwaltungsjahres, spätestens jedoch drei Monate vor dem Erreichen des gesetzlichen
-AHV-Alters vorliegen.
-5
+<sup>4</sup> Mitarbeitende, welche die PH-VS direkt geschädigt haben, übernehmen dieser gegenüber gemäss Artikel 13 des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger die primäre Haftung.
 
-Art. 48
+# 8 Rechte der Mitarbeitenden
 
-Versetzung in den vorzeitigen Ruhestand durch die Anstellungsbehörde
+###### Art. 73 Arbeitsort
 
-Die Anstellungsbehörde kann einen Mitarbeitenden, der das 62. Lebensjahr vollendet hat, ganz oder teilweise in den vorzeitigen Ruhestand versetzen, und dies zu folgenden alternativen Bedingungen:
-1
+<sup>1</sup> Jedem Mitarbeitenden wird ein Arbeitsort zugeteilt, der auf dem Anstellungsentscheid aufgeführt ist.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>2</sup> Der Arbeitsort kann durch eine ergänzende Verfügung der Anstellungsbehörde abgeändert werden.
 
-Mängel bei den Leistungen und/oder beim Arbeitsverhalten, oder
-ungenügende Eignung oder Fähigkeiten, um gewisse, zur Funktion
-gehörende Aufgaben zu erfüllen, oder
-fehlende Motivation, oder
-Beeinträchtigung der geistigen und/oder körperlichen Gesundheit,
-oder
-Weigerung, an obligatorischen Schulungen teilzunehmen, die für die
-Ausübung der Funktion erforderlich sind, oder
-Aufhebung oder Änderung der Stelle.
+<sup>3</sup> Falls es die Tätigkeit verlangt, können einem Mitarbeitenden mehrere Arbeitsorte zugeteilt werden.
 
-Art. 49
+###### Art. 74 Schutz der Persönlichkeit und Datenschutz
 
-Aufhebung oder Änderung der Stelle
+<sup>1</sup> Die PH-VS schützt die Persönlichkeit ihrer Mitarbeitenden.
 
-Wird eine Stelle aufgehoben oder erfolgt eine strukturelle Änderung, so
-dass der Mitarbeitende sein Pflichtenheft nicht mehr erfüllen kann, wird er
-im Rahmen verfügbarer Stellen in eine Funktion versetzt, die seiner Ausbildung und seiner Eignung entspricht.
-1
+<sup>2</sup> In diesem Rahmen:
 
-Wenn keine Stelle verfügbar ist, die der Ausbildung und Eignung des Mitarbeitenden entspricht, wird das Dienstverhältnis aufgehoben, unter Vorbehalt einer Versetzung in eine tieferrangige Funktion im Einverständnis mit
-dem Mitarbeitenden.
-2
+- a) unternimmt sie alle notwendigen Schritte, um Diskriminierung zwischen den Mitarbeitenden zu verhindern, insbesondere in Bezug auf Geschlecht, Rasse, Kultur, Herkunft, Religion und Lebensstil, vor allem die sexuelle Ausrichtung;
+- b) trifft sie alle notwendigen Massnahmen für den Schutz von Mitarbeitenden, die in der Ausübung ihrer Funktion mit mutmasslich ungerechtfertigten Drohungen und Attacken oder anderen Angriffen auf die Persönlichkeit konfrontiert werden;
+- c) unterstützt sie falls nötig Mitarbeitende, welche die Pflicht haben, eventuelle Straftaten, die von Amtes wegen geahndet werden, zur Anzeige zu bringen;
+- d) trifft sie alle Massnahmen, um den Schutz der persönlichen Daten zu gewährleisten;
+- e) stellt sie den Mitarbeitenden Rechtsschutz zur Verfügung;
+- f) bietet sie den Mitarbeitenden Unterstützungs-, Hilfs- und Beratungsleistungen an.
 
-3
+<sup>3</sup> Der Mitarbeitende, der Opfer eines widerrechtlichen Angriffs durch andere Angestellte der PH-VS wurde, hat auf seinen Wunsch Parteistellung im Disziplinarverfahren gegen den Urheber des Angriffs.
 
-Die Kündigungsfrist ist in Artikel 45 Absatz 1 dieser Verordnung festgelegt.
+<sup>4</sup> Die Anstellungsbehörde kann einem Mitarbeitenden Rechtsbeistand gewähren, sofern der Antrag zu Beginn der Streitsache gestellt wurde:
 
-Unter Vorbehalt des nachfolgenden Absatzes hat der Mitarbeitende, dessen Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung,
-die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird und deren Betrag höchstens einem Jahresgehalt entspricht.
-4
+- a) im Zivilrecht, wenn er diesen aufgrund eines erlittenen Schadens in der Ausübung seiner Funktion beantragt oder wenn er in einer Klage gegen die PH-VS als Nebenintervenient auftritt;
+- b) im Strafrecht, wenn er aufgrund einer erlittenen Rechtsverletzung in der Ausübung seiner Funktion als Kläger auftritt oder wenn er als Angeklagter einer Streitsache im Zusammenhang mit der Ausübung seiner Funktion auftritt.
 
-19
+<sup>5</sup> Die Direktion erlässt Richtlinien zum Rechtsbeistand.
 
-419.200
-Die Entschädigung ist nicht geschuldet, wenn der Mitarbeitende das
-Angebot einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht, ausgeschlagen hat, oder wenn die Anstellungsbehörde dem Mitarbeitenden eine Stelle mit vergleichbaren Bedingungen wie bisher bei einem
-anderen öffentlichen oder privaten Arbeitgeber verschafft hat.
-5
+###### Art. 75 Schutz der Gesundheit und Sicherheit
 
-Im Falle der Aufhebung mehrerer Stellen in derselben Organisationseinheit erstellt die Anstellungsbehörde nach Verhandlungen mit den anerkannten Sozialpartnern einen Sozialplan mit angemessenen finanziellen Begleitmassnahmen.
-6
+<sup>1</sup> Die PH-VS sieht die personellen, finanziellen und infrastrukturellen Mittel vor, die notwendig sind, um Massnahmen zum Schutz der Gesundheit und zur Vorbeugung von Berufsrisiken (Krankheiten und Berufsunfälle) umzusetzen.
 
-Art. 50
+<sup>2</sup> Diese Massnahmen zielen darauf ab, Gefahren zu beseitigen und Risiken zu vermindern, arbeitsbedingte Erkrankungen frühzeitig zu diagnostizieren, einer Verschlechterung der Symptome vorzubeugen und die Betreuung sowie die Eingliederung der Personen mit arbeitsbedingten Erkrankungen zu gewährleisten.
 
-Fristlose Auflösung aus wichtigen Gründen
+<sup>3</sup> Um diese Massnahmen umzusetzen, stattet sich die PH-VS mit zweckmässigen, internen und externen Kompetenzen aus (z. B. in den Bereichen Ergonomie, Gesundheit, Hygiene, Sicherheit und Arbeitsmedizin).
 
-Aus wichtigen Gründen kann die Anstellungsbehörde das Dienstverhältnis
-jederzeit auflösen.
-1
+<sup>4</sup> Die Direktion erlässt die nötigen Bestimmungen.
 
-Als wichtiger Grund gilt insbesondere jeder Umstand, bei dessen Vorhandensein dem Arbeitgeber nach Treu und Glauben die Fortsetzung des
-Dienstverhältnisses nicht mehr zugemutet werden kann.
-2
+###### Art. 76 Gesundheitsscheck
 
-Das Verfahren zur Kündigung aus wichtigen Gründen kann anstelle der
-administrativen Massnahme angewandt werden.
-3
+<sup>1</sup> Im Sinne eines Gesundheitsschecks wird jedem Mitarbeitenden, der PKWAL-beitragspflichtig ist, ab dem 55. Lebensjahr ein Beitrag von 200 Franken ausbezahlt, unabhängig von der Höhe des Beschäftigungsgrades. Dieser Gesundheitsscheck wird bis spätestens ein Jahr vor dem ordentlichen Rentenalter ausgestellt. Dieser Scheck stellt eine Unterstützung zum Erhalt und zum Schutz der Gesundheit dar. Die gesetzlichen Bestimmungen im Bereiche der Sozialversicherungen sind anwendbar.
 
-Art. 51
+<sup>2</sup> Der vorgesehene Betrag wird mit dem Lohn des Monats, in welchem der Mitarbeitende Geburtstag hat, ausbezahlt.
 
-Befreiung von der Arbeitspflicht
+<sup>3</sup> Die Direktion legt die Anwendungsmodalitäten fest.
 
-Während der Auflösung des Dienstverhältnisses durch den Arbeitgeber innerhalb der gesetzlichen Fristen kann der Arbeitgeber ausnahmsweise den
-Mitarbeitenden von der Arbeitspflicht befreien, wenn das Vertrauensverhältnis gestört ist oder wenn es die Umstände erfordern.
-1
+###### Art. 77 Unterstützungsorgan
 
-Im Falle einer Befreiung von der Arbeitspflicht werden der Feriensaldo und
-eventuelle Überstunden gestrichen.
-2
+<sup>1</sup> Die Direktion stellt ein Organ bereit, das Mitarbeitende in beruflich oder ausserberuflich schwierigen Situationen unterstützt. Es trägt insbesondere aktiv zur Lösung zwischenmenschlicher Konflikte bei.
 
-Art. 52
+<sup>2</sup> Die Aufgaben dieses Organs werden in einer Richtlinie festgehalten.
 
-Kündigung einer Anstellung auf bestimmte Zeit
+<sup>3</sup> Die Sitzungen finden grundsätzlich ausserhalb der Arbeitszeit des Mitarbeitenden, das heisst, ausserhalb des Arbeitsfeldes, statt.
 
-Die Anstellung auf bestimmte Zeit kann vor ihrem Ablauf im gegenseitigen
-Einverständnis der Parteien gekündigt werden.
-1
+###### Art. 78 Recht auf Information
 
-Art. 53
+<sup>1</sup> Die Direktion informiert ihre Mitarbeitenden regelmässig über die Projekte, Massnahmen und wichtigen Entscheide, von denen sie betroffen sind.
 
-Folgen einer rechtlich unbegründeten Kündigung
+<sup>2</sup> Zur Kommunikation und Information nutzt sie die geeigneten, sachdienlichen Informationskanäle.
 
-Erweist sich eine Kündigung als rechtlich unbegründet, wird der Mitarbeitende wieder in die Funktion eingegliedert, falls er selbst und die Anstellungsbehörde diese Wiedereingliederung akzeptieren.
-1
+<sup>3</sup> Die betroffenen Verantwortlichen leiten die Informationen weiter und geben falls notwendig und bei Rückfragen Erklärungen ab. Sie sind insbesondere auch beauftragt, den Mitarbeitenden alle notwendigen und nützlichen Informationen im Rahmen der Ausführung ihrer Tätigkeiten zu übermitteln.
 
-20
+###### Art. 79 Mitwirkungsrecht
 
-419.200
-Falls eine der Parteien die Wiedereingliederung verweigert, hat der Mitarbeitende Anspruch auf eine Entschädigung, die aufgrund des Alters und der
-Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem
-Jahresgehalt entspricht, falls der Arbeitgeber die Wiedereingliederung verweigert, und höchstens sechs Monatsgehältern, falls der Mitarbeitende seine Wiedereingliederung verweigert.
-2
+<sup>1</sup> Die Mitarbeitenden haben das Recht, zu Vorentwürfen für gesetzliche oder reglementarische Grundlagen sowie Entscheiden im Zusammenhang mit dem Personal befragt zu werden. Die Befragung kann in Zusammenarbeit mit der allgemeinen Konferenz der Mitarbeitenden, der Delegiertenkonferenz der konstituierenden Körperschaften oder den von der PH-VS anerkannten Sozialpartnern organisiert oder von Letzteren durchgeführt werden.
 
-Die Höhe der Entschädigung wird von der Anstellungsbehörde im Rahmen
-von Absatz 2 des vorliegenden Artikels und der betreffenden Skala (vgl.
-Beilage) festgelegt.
-3
+<sup>2</sup> Die allgemeine Konferenz der Mitarbeitenden trifft sich so oft wie es von der Direktion für notwendig erachtet wird, mindestens jedoch einmal pro Jahr.
 
-Art. 54
+<sup>3</sup> Die Delegiertenkonferenz der konstituierenden Körperschaften trifft sich regelmässig und trägt zur Entwicklung der PH-VS und ihres Qualitätssystems bei.
 
-Spezifische Bedingungen bei der Beendigung des Dienstverhältnisses eines pädagogischen Fachberaters
+<sup>4</sup> Die als konstituierende Körperschaften anerkannten Mitarbeiterkategorien sind:
 
-Die Tätigkeit eines pädagogischen Fachberaters ist an einen Leistungsauftrag gebunden und kann hinsichtlich Dauer oder Beschäftigungsgrad variieren.
-1
+- a) Unterrichtspersonal;
+- b) pädagogische Fachberater;
+- c) administratives und technisches Personal.
 
-Der pädagogische Fachberater untersteht den in Artikel 27 Absatz 3 des
-Gesetzes über die Besoldung des Personals der obligatorischen Schulzeit
-und der allgemeinen Mittelschule und Berufsfachschule (GBOS) festgehaltenen Bedingungen.
-2
+<sup>5</sup> In einem internen Reglement werden die Arbeitsweise und die Befugnisse der Delegiertenkonferenz der konstituierenden Körperschaften festgehalten
 
-6 Pflichten der Mitarbeitenden
-Art. 55
+###### Art. 80 Persönliche Entwicklung, berufliche Aus- und Weiterbildung
 
-Allgemeine Pflichten
+<sup>1</sup> Die berufliche Aus- und Weiterbildung und die Personalentwicklungsmassnahmen erlauben:
 
-Der Mitarbeitende ist verpflichtet, Leistungen von Qualität zu erbringen. Er
-erfüllt seine Arbeit im Bemühen um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber.
-Er arbeitet in einer Gesinnung der gegenseitigen Unterstützung und der Zusammenarbeit. Er nimmt aktiv am partizipativen Prozess der PH-VS teil.
-1
+- a) die Mitarbeitenden in der Realisierung ihrer aktuellen und zukünftigen Tätigkeiten und Herausforderungen zu unterstützen;
+- b) den Bedarf an qualifiziertem und motiviertem Personal, Spezialisten, Projekt- und Führungsmanagern zu decken;
+- c) den Anforderungen des Arbeitsmarktes zu entsprechen;
+- d) das technologische, wissenschaftliche und methodische Monitoring zu fördern;
+- e) die den Mitarbeitenden gebotene Flexibilität und Mobilität zu wahren und zu verbessern;
+- f) an der persönlichen Entwicklung der Mitarbeitenden teilzuhaben;
+- g) die Zufriedenheit der Mitarbeitenden und die Attraktivität der PH-VS als Arbeitgeber zu fördern.
 
-Der Mitarbeitende handelt unter allen Umständen professionell und gemäss den Interessen der PH-VS, in Beachtung der geltenden Normen, der
-im Rahmen des Leistungsauftrags übertragenen Aufgaben und der Zielsetzungen.
-2
+<sup>2</sup> Die Direktion schafft die Voraussetzungen für eine nachhaltige persönliche und berufliche Entwicklung.
 
-Der Mitarbeitende trägt die Verantwortung für die ihm übertragenen Pflichten persönlich und beachtet dabei das Qualitätssicherungssystem.
-3
+<sup>3</sup> Die Direktion legt die Bestimmungen für die individuelle berufliche Aus- und Weiterbildung auf dem Reglementsweg fest und fördert die persönlichen, fachlichen, sozialen und führungsrelevanten Kompetenzen des Personals.
 
-4
+<sup>4</sup> Die Direktion stellt gemäss den finanziellen Möglichkeiten die notwendigen Mittel zur Verfügung, um eine angemessene Personalentwicklung zu gewährleisten.
 
-Der Mitarbeitende ist für seine persönliche Weiterbildung verantwortlich.
+###### Art. 81 Geistiges Eigentum
 
-21
+<sup>1</sup> Das an Tätigkeiten im Rahmen der beruflichen Anstellung an der PH-VS gebundene geistige Eigentum gehört dieser.
 
-419.200
-Das Unterrichtspersonal ist unter Einhaltung der Lehrpläne des jeweiligen
-Studiengangs für die Aktualisierung des ihm anvertrauten Unterrichts verantwortlich.
-5
+<sup>2</sup> Die Direktion kann diesbezügliche Richtlinien erlassen.
 
-6
+###### Art. 82 Anerkennung der Diensttreue
 
-Die Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
+<sup>1</sup> Die PH-VS anerkennt gemäss den finanziellen Möglichkeiten die Treue ihrer Mitarbeitenden durch materielle und/oder immaterielle Massnahmen.
 
-Art. 56
+<sup>2</sup> Die Anstellungsbehörde legt auf dem Reglements- oder Verordnungsweg die Modalitäten zur Gewährung der Anerkennung der Diensttreue fest, wozu sie sich an den für das Personal des Staates Wallis geltenden Grundsätzen orientiert.
 
-Arbeitsverhalten und Benehmung
+###### Art. 83 Chancengleichheit
 
-Der Mitarbeitende muss die gesamte für die Ausübung seiner Funktion
-vertraglich vorgesehene Zeit auch tatsächlich dafür einsetzen. Vorbehaltlich
-der Bestimmungen bezüglich Ausübung von nebenamtlichen Tätigkeiten
-und öffentlichen Ämtern sind Tätigkeiten, die nichts mit der Institution zu
-tun haben, nicht zulässig.
-1
+<sup>1</sup> Die PH-VS fördert die Chancengleichheit zwischen Frauen und Männern und unterstützt in diesem Sinne angemessene Massnahmen.
 
-Der Mitarbeitende darf nicht unter Einfluss von psychoaktiven Substanzen
-(Alkohol, Drogen, Medikamenten) stehen.
-2
+<sup>2</sup> Die Massnahmen zugunsten der Chancengleichheit bestehen insbesondere in der Ermutigung zu einer ausgeglichenen Geschlechterverteilung auf allen Hierarchieebenen und in allen Funktionen der PH-VS.
 
-Die Direktion erlässt Richtlinien zur Nutzung der Informatikmittel und der
-Telefonie, insbesondere Nutzungsbedingungen und Überwachungsmassnahmen.
-3
+###### Art. 84 Vereinbarkeit von Berufs- und Privatleben
 
-Der Mitarbeitende achtet darauf, dass sein Arbeitsverhalten und seine
-Kleidung seiner Tätigkeit entsprechend angemessen sind.
-4
+<sup>1</sup> Die PH-VS unterstützt und fördert die Vereinbarkeit von Berufs- und Privatleben durch angemessene Massnahmen. Sie informiert die Mitarbeitenden über die im Rahmen der budgetären und organisatorischen Möglichkeiten angebotenen Leistungen und legt die Modalitäten auf dem Reglementsweg fest.
 
-Art. 57
+<sup>2</sup> Die Massnahmen sind in den Anwendungs- und Ausführungsbestimmungen definiert und beinhalten insbesondere folgende Aspekte:
 
-Amtsgeheimnis
+- a) die flexiblen Arbeitsbedingungen, -zeiten und -formen;
+- b) den bezahlten und unbezahlten Urlaub;
+- c) die privaten erzieherischen Aufgaben;
+- d) die Massnahmen zur beruflichen (Wieder-)Eingliederung;
+- e) die Unterstützung der Mitarbeitenden in Notfallsituationen ihrer Kinder oder Angehörigen;
+- f) die Bedingungen und Modalitäten betreffend die berufliche Vorsorge.
 
-Die Mitarbeitenden sind an das Amtsgeheimnis gebunden. Die Verpflichtung, das Amtsgeheimnis zu wahren, bleibt nach Beendigung des Dienstverhältnisses bestehen.
-1
+###### Art. 85 Arbeitszeugnis und Austrittsgespräch
 
-Der Mitarbeitende darf sich vor Gericht über Wahrnehmungen, die er in
-Ausübung seiner Funktion festgestellt hat, nur mit ausdrücklicher Ermächtigung der Direktion bzw. der Anstellungsbehörde für die Direktion äussern.
-Diese Ermächtigung bleibt auch nach Beendigung des Dienstverhältnisses
-erforderlich.
-2
+<sup>1</sup> Der Mitarbeitende kann jederzeit ein Zeugnis über die Art und die Dauer des Dienstverhältnisses sowie über die Qualität seiner Arbeit und sein Arbeitsverhalten verlangen.
 
-Stellt ein Mitarbeitender eine möglicherweise strafbare Handlung fest, die
-von Amtes wegen verfolgt wird, meldet er dies unverzüglich der Direktion
-beziehungsweise seiner Anstellungsbehörde und der zuständigen Strafverfolgungsbehörde.
-3
+<sup>2</sup> Auf ausdrücklichen Wunsch des Mitarbeitenden kann das Zeugnis nur über die Art und die Dauer des Dienstverhältnisses Auskunft geben.
 
-Art. 58
+<sup>3</sup> Das Arbeitszeugnis wird grundsätzlich durch den betroffenen Verantwortlichen beim Austrittsgespräch übergeben.
 
-Anwesenheit am Arbeitsort
+<sup>4</sup> Die Direktion erlässt Bestimmungen zu einer standardisierten Erstellung von Arbeitszeugnissen sowie zur standardisierten Führung von Austrittsgesprächen.
 
-Die Mitarbeitenden müssen für sämtliche Tätigkeiten, welche dies erfordern, an ihrem Arbeitsort anwesend sein.
-1
+###### Art. 86 Wohnort
 
-22
+<sup>1</sup> Der Mitarbeitende ist frei, seinen Wohnort dort zu wählen, wo es ihm beliebt.
 
-419.200
-Muss ein Mitarbeitender seine Arbeit verlassen, hat er den betroffenen
-Verantwortlichen unverzüglich darüber in Kenntnis zu setzen.
-2
+<sup>2</sup> Der Mitarbeitende muss unabhängig von seinem Wohnort sämtliche beruflichen Aufgaben erfüllen und gewährleisten, dass ein reibungsloser institutioneller Betrieb möglich ist.
 
-3
+###### Art. 87 Aufnahme in die Vorsorgeeinrichtungen
 
-In einem internen Reglement werden folgende Modalitäten festgelegt:
+<sup>1</sup> Die Versicherung für die Altersleistungen beginnt am 1. Januar des Jahres, das auf den 21. Geburtstag folgt.
 
-a)
-b)
-c)
+<sup>2</sup> Die Aufnahmepflicht besteht, wenn der Jahreslohn den Mindestlohn gemäss Artikel 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) übersteigt. Es gelten die Bestimmungen des Grundreglements der PKWAL.
 
-Anwesenheit am Arbeitsort;
-administrative Schliessung der PH-VS;
-Kompensation der Arbeitszeit.
+# 9 Rechtsmittel
 
-Art. 59
+###### Art. 88 Beschwerdeinstanzen
 
-Planung der Arbeitszeit
+<sup>1</sup> Gegen Verfügungen der Anstellungsbehörde im Zusammenhang mit der vorliegenden Verordnung kann innert 30 Tagen nach deren Eröffnung beim Staatsrat Beschwerde eingereicht werden.
 
-Die für die verschiedenen Tätigkeiten und Aufgaben des Unterrichtspersonals und der pädagogischen Fachberater eingesetzte Zeit wird mindestens
-einmal pro Jahr mit Hilfe eines dafür geeigneten Tools individuell geplant.
-1
+<sup>2</sup> Gegen Entscheide des Staatsrates, die in Anwendung der vorliegenden Verordnung erlassen werden, kann innert 30 Tagen nach deren Eröffnung beim Kantonsgericht Beschwerde eingereicht werden.
 
-Art. 60
+<sup>3</sup> Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
 
-Zuwendungen Dritter
+###### Art. 89 Hängige Verfahren
 
-Unter Vorbehalt von vereinbarten Sonderbestimmungen im Zusammenhang mit Forschungsprojekten fallen sämtliche Subventionen oder Beteiligungen an Besoldungen, die von eidgenössischen bzw. kantonalen Instanzen oder von Dritten geleistet werden, der PH-VS zu. Dasselbe gilt für
-Vergütungen, die für besondere Arbeiten bezahlt werden sowie für alle erhobenen Gebühren.
-1
+<sup>1</sup> Die vor Inkrafttreten der vorliegenden Verordnung eingereichten Verfahren werden nach bisherigem Recht behandelt.
 
-Art. 61
+# T1 Übergangsbestimmungen
 
-Geschenke oder andere Vorteile
+###### Art. T1-1 Übertritt der Mitarbeitenden
 
-Den Mitarbeitenden ist es untersagt, für sich oder für andere Geschenke
-oder andere Vorteile zu beanspruchen, anzunehmen oder sich versprechen
-zu lassen, wenn dies aufgrund ihrer beruflichen Situation geschieht.
-1
+<sup>1</sup> Die Arbeitsverhältnisse der Mitarbeitenden werden mit Inkrafttreten der vorliegenden Verordnung von Gesetzes wegen an die PH-VS übertragen, ausser wenn sie gemäss dem bisherigen Recht aufgehoben wurden.
 
-Art. 62
+###### Art. T1-2 Übergangsmassnahmen
 
-Gemeinnützige Tätigkeit, Unterstützung von Wirtschaft,
-Gemeinwesen und wissenschaftlichen Institutionen
+<sup>1</sup> Während der Übergangsphase, die ursprünglich bis zum 31. Dezember 2022 vorgesehen war und bis zum 31. Dezember 2023 verlängert wurde, kann die Pädagogische Hochschule Wallis weiterhin die Ratschläge und die Unterstützung der Zentralen Dienste der Kantonsverwaltung in Anspruch nehmen, namentlich der Kantonalen Finanzverwaltung (KF), der Sektion Gehälter der Dienststelle für Personalmanagement (DPM) und der Dienststelle für Immobilien und Bauliches Erbe (DIB). \*
 
-Die PH-VS fördert die Erhaltung und Entwicklung der Fachkompetenz ihres Personals in verschiedenen Formen, beispielsweise indem sie ihre Mitarbeitenden dazu ermutigt, sich im regionalen, insbesondere pädagogischen und wirtschaftlichen Umfeld zu engagieren, sofern dieses Engagement ihr keinen Schade zufügt.
-1
+CSW RO/AGS 2020-095
 
-Art. 63
+# Änderungstabelle - Nach Beschluss
 
-Nebenbeschäftigungen
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 04.11.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-095 |
+| 01.03.2023 | 30.12.2022 | Art. T1-2 Abs. 1 | geändert | RO/AGS 2023-021 |
 
-Nebenbeschäftigungen sämtlicher Mitarbeitender müssen von der Anstellungsbehörde bewilligt werden.
-1
+# Änderungstabelle - Nach Artikel
 
-23
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 04.11.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-095 |
+| Art. T1-2 Abs. 1 | 01.03.2023 | 30.12.2022 | geändert | RO/AGS 2023-021 |
 
-419.200
-Die Bewilligung wird abgelehnt, falls ein Risiko besteht, dass die Nebenbeschäftigung der einwandfreien Ausübung der beruflichen Aufgaben schadet oder falls diese infolge Bezugs zur Funktion als unvereinbar befunden
-wird.
-2
-
-Die Anstellungsbehörde kann falls nötig je nach Art der ausgeübten
-Nebenbeschäftigung eine Anpassung des Beschäftigungsgrads des Mitarbeitenden verlangen.
-3
-
-4
-
-Die Anstellungsbehörde erlässt die nötigen Bestimmungen.
-
-Art. 64
-1
-
-Öffentliches Amt
-
-Jeder wahlfähige Mitarbeitende kann für ein öffentliches Amt kandidieren.
-
-Der Mitarbeitende, der für ein öffentliches Amt kandidieren will, muss die
-Anstellungsbehörde schriftlich darüber informieren. Diese nimmt davon
-Kenntnis, informiert den Mitarbeitenden über eine allfällige Unvereinbarkeit
-und macht ihn auf die entsprechenden Konsequenzen aufmerksam.
-2
-
-Der gewählte Mitarbeitende muss die Anstellungsbehörde über seine
-Wahl und deren Annahme unterrichten.
-3
-
-Die Anstellungsbehörde erlässt die nötigen Bestimmungen, namentlich die
-notwendigen Massnahmen aufgrund einer allfälligen rechtlichen Unvereinbarkeit.
-4
-
-Art. 65
-
-Nachhaltige Entwicklung
-
-Die Mitarbeitenden legen im Bereich der nachhaltigen Entwicklung, insbesondere des Umweltschutzes, ein verantwortungsbewusstes Verhalten an
-den Tag.
-1
-
-Art. 66
-1
-
-Ärztliche Untersuchung
-
-Vorbehalten bleiben die Bestimmungen über die berufliche Vorsorge.
-
-Die Anstellungsbehörde kann verlangen, dass der Mitarbeitende sich bei
-der Anstellung oder während der Anstellungsdauer einer ärztlichen Untersuchung unterzieht, falls ein triftiger Grund diese Massnahme rechtfertigt,
-dies unter Vorbehalt der Bestimmungen über den Schutz der Persönlichkeit. Eine solche Massnahme kann insbesondere bei wiederholter Abwesenheit, Verdacht auf Missbrauch oder Sucht, bei erheblichem Leistungsabfall und unangebrachtem Arbeitsverhalten getroffen werden.
-2
-
-24
-
-419.200
-Die Weigerung des Mitarbeitenden, sich bei der Anstellung oder später einer ärztlichen Untersuchung zu unterziehen, kann einen Grund für eine sofortige Auflösung der Anstellung darstellen.
-3
-
-Der arbeitsunfähige Mitarbeitende, dessen Lohnanspruch bald zu Ende
-geht, muss sich einer ärztlichen Untersuchung durch den Vertrauensarzt
-der PKWAL unterziehen.
-4
-
-Die PH-VS arbeitet hinsichtlich der frühzeitigen Erkennung möglicher gesundheitlicher Probleme ihrer Mitarbeitenden eng mit der IV zusammen,
-um dadurch deren berufliche Wiedereingliederung zu fördern.
-5
-
-Art. 67
-
-Anstellungsbedingungen
-
-Die Anstellungsbehörde kann Richtlinien zu einer ergänzenden Überprüfung und/oder einer Sicherheitskontrolle erlassen, welche dem Gesetz über
-die Information der Öffentlichkeit, den Datenschutz und die Archivierung
-(GIDA) Rechnung tragen.
-1
-
-Wenn der Bewerber seine Zustimmung für einen Test oder eine Kontrolle
-im Sinne von Absatz 1 verweigert, wird seine Bewerbung nicht berücksichtigt.
-2
-
-Die im Rahmen dieser Tests und Kontrollen gesammelten Daten werden
-dem Bewerber mitgeteilt.
-3
-
-Die Anstellungsbehörde kann nach der Anstellung vom Mitarbeitenden jederzeit den Nachweis verlangen, dass er die Bedingungen für die Ausübung seiner Funktion immer noch erfüllt. Die Verweigerung, sich einer
-Kontrolle zu unterziehen, kann andere administrative Massnahmen gemäss
-Gesetzgebung nach sich ziehen.
-4
-
-Art. 68
-
-Information bei Strafverfolgung
-
-Ein Mitarbeitender, der aufgrund eines Verbrechens oder Vergehens strafrechtlich verfolgt wird, ist verpflichtet, die Anstellungsbehörde über die Direktion darüber in Kenntnis zu setzen.
-1
-
-7 Folgen der Dienstpflichtverletzung
-Art. 69
-
-Grundsatz der disziplinarischen Verantwortlichkeit
-
-Der Mitarbeitende, der vorsätzlich oder fahrlässig seine Dienstpflicht verletzt, ist für sein Handeln haftbar.
-1
-
-25
-
-419.200
-Das Recht, administrative Massnahmen zu ergreifen, bleibt unabhängig
-von der Eröffnung eines Zivil- oder Strafverfahrens, das aufgrund derselben
-Tatsachen eingeleitet wurde, fortbestehen.
-2
-
-Die zuständige Anstellungsbehörde verhängt die administrativen Massnahmen.
-3
-
-Art. 70
-
-Administrative Massnahmen
-
-Die Bestimmungen des GPOS gelten sinngemäss für den Lehrkörper und
-die pädagogischen Fachberater.
-1
-
-Die Bestimmungen des kGPers gelten sinngemäss für das administrative
-und technische Personal.
-2
-
-Mittels vorsorglicher Massnahmen kann die Anstellungsbehörde einen Mitarbeitenden, gegen den eine administrative und/oder strafrechtliche Untersuchung hängig ist, während deren Dauer suspendieren.
-3
-
-Art. 71
-
-Strafrechtliche Verantwortlichkeit
-
-Für die strafrechtliche Verantwortlichkeit der Mitarbeitenden gelten die Bestimmungen der eidgenössischen Strafgesetzgebung, insbesondere des
-Strafgesetzbuchs, und der kantonalen Strafgesetzgebung.
-1
-
-Art. 72
-
-Zivilrechtliche Verantwortlichkeit
-
-Die zivilrechtliche Verantwortlichkeit der Mitarbeitenden wird sinngemäss
-durch das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger geregelt.
-1
-
-2
-
-Die PH-VS haftet primär gegenüber dem Geschädigten.
-
-Der PH-VS steht gemäss Artikel 14 ff. des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger der Rückgriff
-auf den Urheber des Schadens zu.
-3
-
-Mitarbeitende, welche die PH-VS direkt geschädigt haben, übernehmen
-dieser gegenüber gemäss Artikel 13 des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger die primäre Haftung.
-4
-
-26
-
-419.200
-8 Rechte der Mitarbeitenden
-Art. 73
-
-Arbeitsort
-
-Jedem Mitarbeitenden wird ein Arbeitsort zugeteilt, der auf dem Anstellungsentscheid aufgeführt ist.
-1
-
-Der Arbeitsort kann durch eine ergänzende Verfügung der Anstellungsbehörde abgeändert werden.
-2
-
-Falls es die Tätigkeit verlangt, können einem Mitarbeitenden mehrere
-Arbeitsorte zugeteilt werden.
-3
-
-Art. 74
-
-Schutz der Persönlichkeit und Datenschutz
-
-1
-
-Die PH-VS schützt die Persönlichkeit ihrer Mitarbeitenden.
-
-2
-
-In diesem Rahmen:
-
-a)
-
-b)
-
-c)
-
-d)
-e)
-f)
-
-unternimmt sie alle notwendigen Schritte, um Diskriminierung zwischen den Mitarbeitenden zu verhindern, insbesondere in Bezug auf
-Geschlecht, Rasse, Kultur, Herkunft, Religion und Lebensstil, vor allem die sexuelle Ausrichtung;
-trifft sie alle notwendigen Massnahmen für den Schutz von Mitarbeitenden, die in der Ausübung ihrer Funktion mit mutmasslich ungerechtfertigten Drohungen und Attacken oder anderen Angriffen auf die
-Persönlichkeit konfrontiert werden;
-unterstützt sie falls nötig Mitarbeitende, welche die Pflicht haben,
-eventuelle Straftaten, die von Amtes wegen geahndet werden, zur Anzeige zu bringen;
-trifft sie alle Massnahmen, um den Schutz der persönlichen Daten zu
-gewährleisten;
-stellt sie den Mitarbeitenden Rechtsschutz zur Verfügung;
-bietet sie den Mitarbeitenden Unterstützungs-, Hilfs- und Beratungsleistungen an.
-
-Der Mitarbeitende, der Opfer eines widerrechtlichen Angriffs durch andere
-Angestellte der PH-VS wurde, hat auf seinen Wunsch Parteistellung im Disziplinarverfahren gegen den Urheber des Angriffs.
-3
-
-27
-
-419.200
-Die Anstellungsbehörde kann einem Mitarbeitenden Rechtsbeistand
-gewähren, sofern der Antrag zu Beginn der Streitsache gestellt wurde:
-4
-
-a)
-
-b)
-
-5
-
-im Zivilrecht, wenn er diesen aufgrund eines erlittenen Schadens in
-der Ausübung seiner Funktion beantragt oder wenn er in einer Klage
-gegen die PH-VS als Nebenintervenient auftritt;
-im Strafrecht, wenn er aufgrund einer erlittenen Rechtsverletzung in
-der Ausübung seiner Funktion als Kläger auftritt oder wenn er als
-Angeklagter einer Streitsache im Zusammenhang mit der Ausübung
-seiner Funktion auftritt.
-
-Die Direktion erlässt Richtlinien zum Rechtsbeistand.
-
-Art. 75
-
-Schutz der Gesundheit und Sicherheit
-
-Die PH-VS sieht die personellen, finanziellen und infrastrukturellen Mittel
-vor, die notwendig sind, um Massnahmen zum Schutz der Gesundheit und
-zur Vorbeugung von Berufsrisiken (Krankheiten und Berufsunfälle) umzusetzen.
-1
-
-Diese Massnahmen zielen darauf ab, Gefahren zu beseitigen und Risiken
-zu vermindern, arbeitsbedingte Erkrankungen frühzeitig zu diagnostizieren,
-einer Verschlechterung der Symptome vorzubeugen und die Betreuung sowie die Eingliederung der Personen mit arbeitsbedingten Erkrankungen zu
-gewährleisten.
-2
-
-Um diese Massnahmen umzusetzen, stattet sich die PH-VS mit zweckmässigen, internen und externen Kompetenzen aus (z. B. in den Bereichen
-Ergonomie, Gesundheit, Hygiene, Sicherheit und Arbeitsmedizin).
-3
-
-4
-
-Die Direktion erlässt die nötigen Bestimmungen.
-
-Art. 76
-
-Gesundheitsscheck
-
-Im Sinne eines Gesundheitsschecks wird jedem Mitarbeitenden, der PKWAL-beitragspflichtig ist, ab dem 55. Lebensjahr ein Beitrag von 200 Franken ausbezahlt, unabhängig von der Höhe des Beschäftigungsgrades. Dieser Gesundheitsscheck wird bis spätestens ein Jahr vor dem ordentlichen
-Rentenalter ausgestellt. Dieser Scheck stellt eine Unterstützung zum Erhalt
-und zum Schutz der Gesundheit dar. Die gesetzlichen Bestimmungen im
-Bereiche der Sozialversicherungen sind anwendbar.
-1
-
-Der vorgesehene Betrag wird mit dem Lohn des Monats, in welchem der
-Mitarbeitende Geburtstag hat, ausbezahlt.
-2
-
-3
-
-28
-
-Die Direktion legt die Anwendungsmodalitäten fest.
-
-419.200
-Art. 77
-
-Unterstützungsorgan
-
-Die Direktion stellt ein Organ bereit, das Mitarbeitende in beruflich oder
-ausserberuflich schwierigen Situationen unterstützt. Es trägt insbesondere
-aktiv zur Lösung zwischenmenschlicher Konflikte bei.
-1
-
-2
-
-Die Aufgaben dieses Organs werden in einer Richtlinie festgehalten.
-
-Die Sitzungen finden grundsätzlich ausserhalb der Arbeitszeit des Mitarbeitenden, das heisst, ausserhalb des Arbeitsfeldes, statt.
-3
-
-Art. 78
-
-Recht auf Information
-
-Die Direktion informiert ihre Mitarbeitenden regelmässig über die Projekte,
-Massnahmen und wichtigen Entscheide, von denen sie betroffen sind.
-1
-
-Zur Kommunikation und Information nutzt sie die geeigneten, sachdienlichen Informationskanäle.
-2
-
-Die betroffenen Verantwortlichen leiten die Informationen weiter und geben falls notwendig und bei Rückfragen Erklärungen ab. Sie sind insbesondere auch beauftragt, den Mitarbeitenden alle notwendigen und nützlichen
-Informationen im Rahmen der Ausführung ihrer Tätigkeiten zu übermitteln.
-3
-
-Art. 79
-
-Mitwirkungsrecht
-
-Die Mitarbeitenden haben das Recht, zu Vorentwürfen für gesetzliche
-oder reglementarische Grundlagen sowie Entscheiden im Zusammenhang
-mit dem Personal befragt zu werden. Die Befragung kann in Zusammenarbeit mit der allgemeinen Konferenz der Mitarbeitenden, der Delegiertenkonferenz der konstituierenden Körperschaften oder den von der PH-VS anerkannten Sozialpartnern organisiert oder von Letzteren durchgeführt werden.
-1
-
-Die allgemeine Konferenz der Mitarbeitenden trifft sich so oft wie es von
-der Direktion für notwendig erachtet wird, mindestens jedoch einmal pro
-Jahr.
-2
-
-Die Delegiertenkonferenz der konstituierenden Körperschaften trifft sich
-regelmässig und trägt zur Entwicklung der PH-VS und ihres Qualitätssystems bei.
-3
-
-Die als konstituierende Körperschaften anerkannten Mitarbeiterkategorien
-sind:
-4
-
-a)
-b)
-
-Unterrichtspersonal;
-pädagogische Fachberater;
-29
-
-419.200
-c)
-
-administratives und technisches Personal.
-
-In einem internen Reglement werden die Arbeitsweise und die Befugnisse
-der Delegiertenkonferenz der konstituierenden Körperschaften festgehalten
-5
-
-Art. 80
-
-Persönliche Entwicklung, berufliche Aus- und Weiterbildung
-
-Die berufliche Aus- und Weiterbildung und die Personalentwicklungsmassnahmen erlauben:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-die Mitarbeitenden in der Realisierung ihrer aktuellen und zukünftigen
-Tätigkeiten und Herausforderungen zu unterstützen;
-den Bedarf an qualifiziertem und motiviertem Personal, Spezialisten,
-Projekt- und Führungsmanagern zu decken;
-den Anforderungen des Arbeitsmarktes zu entsprechen;
-das technologische, wissenschaftliche und methodische Monitoring zu
-fördern;
-die den Mitarbeitenden gebotene Flexibilität und Mobilität zu wahren
-und zu verbessern;
-an der persönlichen Entwicklung der Mitarbeitenden teilzuhaben;
-die Zufriedenheit der Mitarbeitenden und die Attraktivität der PH-VS
-als Arbeitgeber zu fördern.
-
-Die Direktion schafft die Voraussetzungen für eine nachhaltige persönliche
-und berufliche Entwicklung.
-2
-
-Die Direktion legt die Bestimmungen für die individuelle berufliche Ausund Weiterbildung auf dem Reglementsweg fest und fördert die persönlichen, fachlichen, sozialen und führungsrelevanten Kompetenzen des Personals.
-3
-
-Die Direktion stellt gemäss den finanziellen Möglichkeiten die notwendigen
-Mittel zur Verfügung, um eine angemessene Personalentwicklung zu
-gewährleisten.
-4
-
-Art. 81
-
-Geistiges Eigentum
-
-Das an Tätigkeiten im Rahmen der beruflichen Anstellung an der PH-VS
-gebundene geistige Eigentum gehört dieser.
-1
-
-2
-
-30
-
-Die Direktion kann diesbezügliche Richtlinien erlassen.
-
-419.200
-Art. 82
-
-Anerkennung der Diensttreue
-
-Die PH-VS anerkennt gemäss den finanziellen Möglichkeiten die Treue ihrer Mitarbeitenden durch materielle und/oder immaterielle Massnahmen.
-1
-
-Die Anstellungsbehörde legt auf dem Reglements- oder Verordnungsweg
-die Modalitäten zur Gewährung der Anerkennung der Diensttreue fest,
-wozu sie sich an den für das Personal des Staates Wallis geltenden Grundsätzen orientiert.
-2
-
-Art. 83
-
-Chancengleichheit
-
-Die PH-VS fördert die Chancengleichheit zwischen Frauen und Männern
-und unterstützt in diesem Sinne angemessene Massnahmen.
-1
-
-Die Massnahmen zugunsten der Chancengleichheit bestehen insbesondere in der Ermutigung zu einer ausgeglichenen Geschlechterverteilung auf
-allen Hierarchieebenen und in allen Funktionen der PH-VS.
-2
-
-Art. 84
-
-Vereinbarkeit von Berufs- und Privatleben
-
-Die PH-VS unterstützt und fördert die Vereinbarkeit von Berufs- und Privatleben durch angemessene Massnahmen. Sie informiert die Mitarbeitenden über die im Rahmen der budgetären und organisatorischen Möglichkeiten angebotenen Leistungen und legt die Modalitäten auf dem Reglementsweg fest.
-1
-
-Die Massnahmen sind in den Anwendungs- und Ausführungsbestimmungen definiert und beinhalten insbesondere folgende Aspekte:
-2
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-die flexiblen Arbeitsbedingungen, -zeiten und -formen;
-den bezahlten und unbezahlten Urlaub;
-die privaten erzieherischen Aufgaben;
-die Massnahmen zur beruflichen (Wieder-)Eingliederung;
-die Unterstützung der Mitarbeitenden in Notfallsituationen ihrer Kinder
-oder Angehörigen;
-die Bedingungen und Modalitäten betreffend die berufliche Vorsorge.
-
-Art. 85
-
-Arbeitszeugnis und Austrittsgespräch
-
-Der Mitarbeitende kann jederzeit ein Zeugnis über die Art und die Dauer
-des Dienstverhältnisses sowie über die Qualität seiner Arbeit und sein
-Arbeitsverhalten verlangen.
-1
-
-31
-
-419.200
-Auf ausdrücklichen Wunsch des Mitarbeitenden kann das Zeugnis nur
-über die Art und die Dauer des Dienstverhältnisses Auskunft geben.
-2
-
-Das Arbeitszeugnis wird grundsätzlich durch den betroffenen Verantwortlichen beim Austrittsgespräch übergeben.
-3
-
-Die Direktion erlässt Bestimmungen zu einer standardisierten Erstellung
-von Arbeitszeugnissen sowie zur standardisierten Führung von Austrittsgesprächen.
-4
-
-Art. 86
-
-Wohnort
-
-Der Mitarbeitende ist frei, seinen Wohnort dort zu wählen, wo es ihm beliebt.
-1
-
-Der Mitarbeitende muss unabhängig von seinem Wohnort sämtliche
-beruflichen Aufgaben erfüllen und gewährleisten, dass ein reibungsloser institutioneller Betrieb möglich ist.
-2
-
-Art. 87
-
-Aufnahme in die Vorsorgeeinrichtungen
-
-Die Versicherung für die Altersleistungen beginnt am 1. Januar des
-Jahres, das auf den 21. Geburtstag folgt.
-1
-
-Die Aufnahmepflicht besteht, wenn der Jahreslohn den Mindestlohn gemäss Artikel 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) übersteigt. Es gelten die Bestimmungen
-des Grundreglements der PKWAL.
-2
-
-9 Rechtsmittel
-Art. 88
-
-Beschwerdeinstanzen
-
-Gegen Verfügungen der Anstellungsbehörde im Zusammenhang mit der
-vorliegenden Verordnung kann innert 30 Tagen nach deren Eröffnung beim
-Staatsrat Beschwerde eingereicht werden.
-1
-
-Gegen Entscheide des Staatsrates, die in Anwendung der vorliegenden
-Verordnung erlassen werden, kann innert 30 Tagen nach deren Eröffnung
-beim Kantonsgericht Beschwerde eingereicht werden.
-2
-
-Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
-3
-
-32
-
-419.200
-Art. 89
-
-Hängige Verfahren
-
-Die vor Inkrafttreten der vorliegenden Verordnung eingereichten Verfahren
-werden nach bisherigem Recht behandelt.
-1
-
-T1 Übergangsbestimmungen
-Art. T1-1
-
-Übertritt der Mitarbeitenden
-
-Die Arbeitsverhältnisse der Mitarbeitenden werden mit Inkrafttreten der
-vorliegenden Verordnung von Gesetzes wegen an die PH-VS übertragen,
-ausser wenn sie gemäss dem bisherigen Recht aufgehoben wurden.
-1
-
-Art. T1-2
-
-Übergangsmassnahmen
-
-Während der Übergangsphase bis zum 31. Dezember 2022 kann die
-Pädagogische Hochschule Wallis weiterhin die Ratschläge und die Unterstützung der Zentralen Dienste der Kantonsverwaltung in Anspruch nehmen, namentlich der Kantonalen Finanzverwaltung (KF), der Sektion Gehälter der Dienststelle für Personalmanagement (DPM) und der Dienststelle
-für Immobilien und Bauliches Erbe (DIB).
-1
-
-33
-
-419.200
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-04.11.2020
-
-34
-
-Inkrafttreten
-01.01.2021
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2020-095
-
-419.200
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-04.11.2020
-
-Inkrafttreten
-01.01.2021
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2020-095
-
-35
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
