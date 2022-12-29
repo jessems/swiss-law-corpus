@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.200"
 title: "Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.200/versions/2733/show_as_json"
+version: "2022-12-30"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.200/versions/3178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33200"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend das Statut des Personals der Pädagogischen Hochschule 
 
 (VSP-PH-VS)
 
-vom 04.11.2020 (Stand 01.01.2021)
+vom 04.11.2020 (Stand 30.12.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -825,7 +825,7 @@ verordnet [^1]:
 
 ###### Art. T1-2 Übergangsmassnahmen
 
-<sup>1</sup> Während der Übergangsphase bis zum 31. Dezember 2022 kann die Pädagogische Hochschule Wallis weiterhin die Ratschläge und die Unterstützung der Zentralen Dienste der Kantonsverwaltung in Anspruch nehmen, namentlich der Kantonalen Finanzverwaltung (KF), der Sektion Gehälter der Dienststelle für Personalmanagement (DPM) und der Dienststelle für Immobilien und Bauliches Erbe (DIB).
+<sup>1</sup> Während der Übergangsphase, die ursprünglich bis zum 31. Dezember 2022 vorgesehen war und bis zum 31. Dezember 2023 verlängert wurde, kann die Pädagogische Hochschule Wallis weiterhin die Ratschläge und die Unterstützung der Zentralen Dienste der Kantonsverwaltung in Anspruch nehmen, namentlich der Kantonalen Finanzverwaltung (KF), der Sektion Gehälter der Dienststelle für Personalmanagement (DPM) und der Dienststelle für Immobilien und Bauliches Erbe (DIB). \*
 
 CSW RO/AGS 2020-095
 
@@ -834,11 +834,13 @@ CSW RO/AGS 2020-095
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 04.11.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-095 |
+| 01.03.2023 | 30.12.2022 | Art. T1-2 Abs. 1 | geändert | RO/AGS 2023-021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 04.11.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-095 |
+| Art. T1-2 Abs. 1 | 01.03.2023 | 30.12.2022 | geändert | RO/AGS 2023-021 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
