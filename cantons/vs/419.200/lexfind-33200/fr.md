@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.200"
 title: "Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.200/versions/2733/show_as_json"
+version: "2022-12-30"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.200/versions/3178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33200"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le statut du personnel de la Haute école pédagogique 
 
 (OSP-HEP-VS)
 
-du 04.11.2020 (état 01.01.2021)
+du 04.11.2020 (état 30.12.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -825,7 +825,7 @@ ordonne[^1]:
 
 ###### Art. T1-2 Mesures transitoires
 
-<sup>1</sup> Durant la phase transitoire jusqu’au 31 décembre 2022, la Haute école pédagogique du Valais peut continuer à bénéficier des conseils et appuis des services centraux de l’Administration cantonale, notamment de l’Administration cantonale des finances (ACF), de la Section des traitements du Service des ressources humaines (SRH) et du Service immobilier et patrimoine (SIP).
+<sup>1</sup> Durant la phase transitoire initialement prévue jusqu’au 31 décembre 2022 et prolongée jusqu'au 31 décembre 2023, la Haute école pédagogique du Valais peut continuer à bénéficier des conseils et appuis des services centraux de l’Administration cantonale, notamment de l’Administration cantonale des finances (ACF), de la Section des traitements du Service des ressources humaines (SRH) et du Service immobilier et patrimoine (SIP). \*
 
 RCV RO/AGS 2020-095
 
@@ -834,11 +834,13 @@ RCV RO/AGS 2020-095
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 04.11.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-095 |
+| 01.03.2023 | 30.12.2022 | Art. T1-2 al. 1 | modifié | RO/AGS 2023-021 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 04.11.2020 | 01.01.2021 | première version | RO/AGS 2020-095 |
+| Art. T1-2 al. 1 | 01.03.2023 | 30.12.2022 | modifié | RO/AGS 2023-021 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
