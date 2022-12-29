@@ -3,857 +3,406 @@ jurisdiction: "VS"
 number: "419.204"
 title: "Verordnung über die Geschäftsführung und Finanzkontrolle der PH-VS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193042/fr"
+version: "2022-12-30"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.204/versions/3180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33119"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.204
 
-Ordonnance
-concernant la gestion et le contrôle financiers
-de la Haute école pédagogique du Valais
+Ordonnance<br>concernant la gestion et le contrôle financiers de la Haute école pédagogique du Valais
+
 (OGCF-HEP-VS)
-du 04.11.2020 (état 01.01.2021)
+
+du 04.11.2020 (état 30.12.2022)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 alinéa 2 de la Constitution cantonale;
-vu les articles 2, 3, 5a, 5d, 5e, 28 alinéa 2 lettre a et 28a alinéa 3, 4 et 6, de
-la loi concernant la Haute école pédagogique du Valais du 4 octobre 1996
-(LHEP);
-vu la loi sur la gestion et le contrôle administratifs et financiers du canton
-du 24 juin 1980 (LGCAF);
+
+vu les articles 2, 3, 5a, 5d, 5e, 28 alinéa 2 lettre a et 28a alinéa 3, 4 et 6, de la loi concernant la Haute école pédagogique du Valais du 4 octobre 1996 (LHEP);
+
+vu la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980 (LGCAF);
+
 sur la proposition du département en charge de la formation,
-ordonne1):
 
-1 Généralités
-Art. 1
+ordonne[^1]:
 
-Champ d'application
+# 1 Généralités
 
-La présente ordonnance précise et complète les dispositions de la loi
-concernant la Haute école pédagogique du Valais (LHEP) dans les domaines concernant la gestion financière, les normes comptables, ainsi que
-le contrôle des finances et des prestations de la Haute école pédagogique
-du Valais (ci-après: HEP-VS).
-1
+###### Art. 1 Champ d'application
 
-2
+<sup>1</sup> La présente ordonnance précise et complète les dispositions de la loi concernant la Haute école pédagogique du Valais (LHEP) dans les domaines concernant la gestion financière, les normes comptables, ainsi que le contrôle des finances et des prestations de la Haute école pédagogique du Valais (ci-après: HEP-VS).
 
-La présente ordonnance règle:
+<sup>2</sup> La présente ordonnance règle:
 
-a)
-b)
+- a) les compétences financières de la HEP-VS et les modalités de délégation;
+- b) la procédure relative aux rapports de controlling et aux reports de crédits/fonds de réserve;
+- c) les modalités des conditions locales particulières;
+- d) les modalités relatives aux infrastructures nécessaires aux missions de la HEP-VS.
 
-les compétences financières de la HEP-VS et les modalités de délégation;
-la procédure relative aux rapports de controlling et aux reports de crédits/fonds de réserve;
+<sup>3</sup> Pour le surplus, les dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF) s’appliquent.
 
-1)
+###### Art. 2 Principes de la gestion financière
 
-Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction,
-vise indifféremment l’homme ou la femme.
-* Tableaux des modifications à la fin du document
+<sup>1</sup> La gestion financière de la HEP-VS est assurée par un système financier et comptable indépendant de la comptabilité cantonale ainsi que par des procédures de gestion transparentes, efficaces et efficientes.
 
-1
+<sup>2</sup> La gestion financière répond aux exigences de la légalité, de l'équilibre budgétaire, de l'emploi économique et judicieux des fonds ainsi que de l'urgence.
 
-419.204
-c)
-d)
+<sup>3</sup> Lors de l'exécution d'un projet, d'une tâche ou lors de la réalisation d'une prestation, la solution économique la plus efficiente, compte tenu des objectifs fixés, doit être choisie.
 
-les modalités des conditions locales particulières;
-les modalités relatives aux infrastructures nécessaires aux missions
-de la HEP-VS.
+###### Art. 3 Principes de la gestion des prestations
 
-Pour le surplus, les dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF) s’appliquent.
-3
+<sup>1</sup> Toutes les prestations fournies par la HEP-VS doivent se fonder sur une base légale.
 
-Art. 2
+<sup>2</sup> Conformément au principe de transparence, toutes les prestations de la HEP-VS doivent être clairement identifiées et définies. Dans ce but, sont notamment décrits les effets et résultats attendus des prestations, ainsi que les ressources financières et humaines nécessaires à leur réalisation.
 
-Principes de la gestion financière
+<sup>3</sup> Le principe de qualité exige que les prestations répondent aux besoins et aux attentes légitimes de leurs destinataires, que leur réalisation soit planifiée, contrôlée et évaluée et que, en cas d'écart de résultat quantitatif ou qualitatif, des mesures d'amélioration soient mises en œuvre.
 
-La gestion financière de la HEP-VS est assurée par un système financier
-et comptable indépendant de la comptabilité cantonale ainsi que par des
-procédures de gestion transparentes, efficaces et efficientes.
-1
+###### Art. 4 Principes de controlling
 
-La gestion financière répond aux exigences de la légalité, de l'équilibre
-budgétaire, de l'emploi économique et judicieux des fonds ainsi que de l'urgence.
-2
+<sup>1</sup> La HEP-VS définit ses principes de controlling, par analogie à la LGCAF.
 
-Lors de l'exécution d'un projet, d'une tâche ou lors de la réalisation d'une
-prestation, la solution économique la plus efficiente, compte tenu des objectifs fixés, doit être choisie.
-3
+<sup>2</sup> Le controlling du mandat de prestations conclu avec le Conseil d’Etat est effectué conformément à l'article 19 de la présente ordonnance.
 
-Art. 3
+# 2 Principes de la comptabilité
 
-Principes de la gestion des prestations
+###### Art. 5 Principes de la comptabilité
 
-Toutes les prestations fournies par la HEP-VS doivent se fonder sur une
-base légale.
-1
+<sup>1</sup> La comptabilité financière de la HEP-VS respecte le modèle comptable harmonisé en vigueur à l’Etat du Valais.
 
-Conformément au principe de transparence, toutes les prestations de la
-HEP-VS doivent être clairement identifiées et définies. Dans ce but, sont
-notamment décrits les effets et résultats attendus des prestations, ainsi que
-les ressources financières et humaines nécessaires à leur réalisation.
-2
+<sup>2</sup> La comptabilité analytique de la HEP-VS respecte le standard unifié au niveau fédéral par swissuniversities pour les hautes écoles pédagogiques.
 
-Le principe de qualité exige que les prestations répondent aux besoins et
-aux attentes légitimes de leurs destinataires, que leur réalisation soit planifiée, contrôlée et évaluée et que, en cas d'écart de résultat quantitatif ou
-qualitatif, des mesures d'amélioration soient mises en œuvre.
-3
+<sup>3</sup> Le budget et la comptabilité de la HEP-VS sont établis par année civile et respectent le principe d’annualité des comptes.
 
-Art. 4
-1
+# 3 Mesures en cas de déficit
 
-Principes de controlling
+###### Art. 6 Mesures en cas de déficit
 
-La HEP-VS définit ses principes de controlling, par analogie à la LGCAF.
+<sup>1</sup> En cas d'exercice déficitaire, la HEP-VS soumet au département en charge de la formation (ci-après: département) pour approbation, des mesures pour la couverture des pertes d'exploitation.
 
-Le controlling du mandat de prestations conclu avec le Conseil d’Etat est
-effectué conformément à l'article 19 de la présente ordonnance.
-2
+<sup>2</sup> Si les pertes reportées au bilan dépassent les trois pour cent du budget annuel d'exploitation, des mesures d'assainissement doivent être mises en œuvre par la HEP-VS dès l'année suivante. Ces mesures sont soumises au département pour approbation.
 
-2
+# 4 Fonds de réserve
 
-419.204
-2 Principes de la comptabilité
-Art. 5
+###### Art. 7 Fonds de réserve
 
-Principes de la comptabilité
+<sup>1</sup> La HEP-VS dispose des fonds de réserve suivants:
 
-La comptabilité financière de la HEP-VS respecte le modèle comptable
-harmonisé en vigueur à l’Etat du Valais.
-1
+- a) un fonds de réserve pour le financement des projets stratégiques de la HEP-VS, notamment dans le domaine de la recherche et développement (R&D);
+- b) un fonds de réserve pour la compensation des fluctuations des activités liées aux différentes missions prévues dans la LHEP.
 
-La comptabilité analytique de la HEP-VS respecte le standard unifié au niveau fédéral par swissuniversities pour les hautes écoles pédagogiques.
-2
+<sup>2</sup> Les montants prévisibles attribués et prélevés doivent être annoncés au budget de la HEP-VS.
 
-Le budget et la comptabilité de la HEP-VS sont établis par année civile et
-respectent le principe d’annualité des comptes.
-3
+<sup>3</sup> Les comptes spécifiques intitulés “fonds de réserve“ figurent au bilan dans les fonds propres de la HEP-VS.
 
-3 Mesures en cas de déficit
-Art. 6
+<sup>4</sup> La création d'autres réserves ou provisions à caractère général n'est pas autorisée. Les fonds hors bilan ne sont pas autorisés.
 
-Mesures en cas de déficit
+<sup>5</sup> Le fonctionnement des fonds de réserve est précisé dans un règlement interne. Il est transmis au département pour information.
 
-En cas d'exercice déficitaire, la HEP-VS soumet au département en
-charge de la formation (ci-après: département) pour approbation, des mesures pour la couverture des pertes d'exploitation.
-1
+###### Art. 8 Alimentation des fonds de réserve
 
-Si les pertes reportées au bilan dépassent les trois pour cent du budget
-annuel d'exploitation, des mesures d'assainissement doivent être mises en
-œuvre par la HEP-VS dès l'année suivante. Ces mesures sont soumises
-au département pour approbation.
-2
+<sup>1</sup> Les excédents de recettes sont imputés aux fonds de réserve.
 
-4 Fonds de réserve
-Art. 7
-1
+<sup>2</sup> Les fonds ne portent pas d'intérêts.
 
-Fonds de réserve
+<sup>3</sup> Demeurent réservées d'autres sources de financement.
 
-La HEP-VS dispose des fonds de réserve suivants:
+###### Art. 9 Prélèvements sur les fonds de réserve
 
-a)
+<sup>1</sup> Les excédents de dépenses doivent être prélevés sur le fonds de réserve mentionné à l'article 7 alinéa 1 lettre b de la présente ordonnance.
 
-b)
+<sup>2</sup> Le financement de projets spécifiques ressortant des missions de la HEP-VS ainsi que des projets prioritaires d'intérêt cantonal peut faire l'objet d'un prélèvement sur les fonds de réserve.
 
-un fonds de réserve pour le financement des projets stratégiques de
-la HEP-VS, notamment dans le domaine de la recherche et développement (R&D);
-un fonds de réserve pour la compensation des fluctuations des activités liées aux différentes missions prévues dans la LHEP.
+<sup>3</sup> Les compétences pour les prélèvements sur les fonds de réserve sont définies dans le règlement interne cité à l'article 7 alinéa 5 de la présente ordonnance.
 
-Les montants prévisibles attribués et prélevés doivent être annoncés au
-budget de la HEP-VS.
-2
+###### Art. 10 Limite supérieure
 
-3
+<sup>1</sup> L'alimentation des fonds de réserve est autorisée jusqu'à concurrence de vingt pour cent des charges brutes de fonctionnement. Au-delà de ce plafond, le bénéfice éventuel est restitué à l’Etat du Valais.
 
-419.204
-Les comptes spécifiques intitulés “fonds de réserve“ figurent au bilan dans
-les fonds propres de la HEP-VS.
-3
+###### Art. 11 Transparence
 
-La création d'autres réserves ou provisions à caractère général n'est pas
-autorisée. Les fonds hors bilan ne sont pas autorisés.
-4
+<sup>1</sup> La situation financière des fonds de réserve fait l'objet d'une présentation détaillée dans les comptes annuels de la HEP-VS. L'autorité de surveillance se réserve le droit de solliciter, en tout temps, un suivi financier des fonds de réserve.
 
-Le fonctionnement des fonds de réserve est précisé dans un règlement
-interne. Il est transmis au département pour information.
-5
+<sup>2</sup> Les mouvements financiers effectués sur les fonds de réserve font l'objet d'une présentation distincte dans le compte de fonctionnement de la HEP-VS.
 
-Art. 8
+# 5 Ressources
 
-Alimentation des fonds de réserve
+###### Art. 12 Ressources de la HEP-VS
 
-1
+<sup>1</sup> Les ressources directement perçues par la HEP-VS sont les suivantes:
 
-Les excédents de recettes sont imputés aux fonds de réserve.
+- a) les contributions financières cantonales versées à titre de subvention par l’Etat du Valais, selon le mandat de prestations, pour le financement des coûts liés à l’exécution des missions de la HEP-VS;
+- b) une part des subventions fédérales adressées aux cantons bilingues, en raison de l’implantation de la HEP-VS sur les deux régions linguistiques du canton et de sa mission de promotion du bilinguisme, déterminée dans le cadre du mandat de prestations;
+- c) la contribution des communes sièges, en application de la loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges et des dispositions légales s’y rapportant;
+- d) les contributions extra-cantonales, en application de l’accord intercantonal sur les hautes écoles spécialisées (AHES) à partir de 2005;
+- e) les autres sommes perçues directement par la HEP-VS:
+  -  taxes d’études, autres contributions et émoluments payés par les étudiants ou toute personne ou institution bénéficiant de prestations d’enseignement délivrées par la HEP-VS,
+  -  subventions cantonales, fédérales, institutionnelles ou de tiers pour des activités de recherche et développement (R&D),
+  -  revenus des activités déployées hors du champ de l’enseignement, notamment pour les prestations de services,
+  -  participations institutionnelles dans le cadre d’activités organisées en réseau ou en partenariat,
+  -  dons ou legs,
+  -  autres produits de mécénat et sponsoring.
 
-2
+<sup>2</sup> La HEP-VS recherche activement des sources de financement complémentaires, publiques, institutionnelles et privées.
 
-Les fonds ne portent pas d'intérêts.
+# 6 Contribution des communes sièges
 
-3
+###### Art. 13 Calcul et facturation des contributions communales
 
-Demeurent réservées d'autres sources de financement.
+<sup>1</sup> En application de la loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges et des dispositions légales s'y rapportant, la HEP-VS est responsable du calcul du montant de la contribution communale.
 
-Art. 9
+<sup>2</sup> Le montant de la contribution communale est communiqué par la HEP-VS aux communes sièges concernées pour information.
 
-Prélèvements sur les fonds de réserve
+<sup>3</sup> La HEP-VS facture aux communes sièges concernées les montants calculés selon l'alinéa 1 du présent article.
 
-Les excédents de dépenses doivent être prélevés sur le fonds de réserve
-mentionné à l'article 7 alinéa 1 lettre b de la présente ordonnance.
-1
+<sup>4</sup> Les contributions des communes sièges sont encaissées par la HEP-VS et figurent aux comptes de fonctionnement et d'investissement de la HEP-VS. Elles sont utilisées pour le financement des tâches spécifiques définies par le Conseil d'Etat dans le cadre du mandat de prestations.
 
-Le financement de projets spécifiques ressortant des missions de la HEPVS ainsi que des projets prioritaires d'intérêt cantonal peut faire l'objet d'un
-prélèvement sur les fonds de réserve.
-2
+###### Art. 14 Voie de droit
 
-Les compétences pour les prélèvements sur les fonds de réserve sont définies dans le règlement interne cité à l'article 7 alinéa 5 de la présente ordonnance.
-3
+<sup>1</sup> La commune siège qui entend contester la facturation faite par la HEP-VS peut déposer un recours auprès du Conseil d'Etat dans les trente jours à compter de la notification.
 
-Art. 10
+<sup>2</sup> La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives (LPJA).
 
-Limite supérieure
+# 7 Contributions extra-cantonales
 
-L'alimentation des fonds de réserve est autorisée jusqu'à concurrence
-de vingt pour cent des charges brutes de fonctionnement. Au-delà de ce
-plafond, le bénéfice éventuel est restitué à l’Etat du Valais.
-1
+###### Art. 15 Calcul et facturation des contributions extra-cantonales
 
-Art. 11
+<sup>1</sup> En application de l’accord intercantonal sur les hautes écoles spécialisées (AHES) à partir de 2005 et des dispositions s'y rapportant, la HEP-VS est responsable du calcul du montant des contributions à fournir par les cantons de domicile des étudiants immatriculés à la HEP-VS et non domiciliés en Valais.
 
-Transparence
+<sup>2</sup> Le montant de la contribution extra-cantonale est communiqué par la HEP-VS au département pour information.
 
-La situation financière des fonds de réserve fait l'objet d'une présentation
-détaillée dans les comptes annuels de la HEP-VS. L'autorité de surveillance
-se réserve le droit de solliciter, en tout temps, un suivi financier des fonds
-de réserve.
-1
+<sup>3</sup> La HEP-VS facture aux instances cantonales concernées les montants calculés selon l'alinéa 1 du présent article.
 
-Les mouvements financiers effectués sur les fonds de réserve font l'objet
-d'une présentation distincte dans le compte de fonctionnement de la HEPVS.
-2
+<sup>4</sup> Les contributions des instances cantonales sont encaissées par la HEP-VS et figurent au compte de fonctionnement de la HEP-VS.
 
-4
+# 8 Principes et structure de la gestion par mandat de prestations
 
-419.204
-5 Ressources
-Art. 12
-1
+###### Art. 16 Plan stratégique pluriannuel
 
-Ressources de la HEP-VS
+<sup>1</sup> Un plan stratégique pluriannuel est établi entre le département et la direction de la HEP-VS en début de législature, portant sur la période législative en cours.
 
-Les ressources directement perçues par la HEP-VS sont les suivantes:
+<sup>2</sup> Le contenu du plan stratégique pluriannuel peut être révisé si les circonstances le nécessitent.
 
-a)
+<sup>3</sup> Le plan stratégique pluriannuel est décliné en mandat de prestations.
 
-b)
+###### Art. 17 Mandat de prestations
 
-c)
+<sup>1</sup> Les objectifs stratégiques et opérationnels ainsi que les moyens mis à disposition de la HEP-VS nécessaires au financement de la réalisation de ses missions sont définis dans le cadre d'un mandat de prestations pluriannuel, décliné par année civile.
 
-d)
-e)
+<sup>2</sup> Le département est compétent pour l'élaboration, le suivi et le controlling du mandat de prestations.
 
-les contributions financières cantonales versées à titre de subvention
-par l’Etat du Valais, selon le mandat de prestations, pour le financement des coûts liés à l’exécution des missions de la HEP-VS;
-une part des subventions fédérales adressées aux cantons bilingues,
-en raison de l’implantation de la HEP-VS sur les deux régions linguistiques du canton et de sa mission de promotion du bilinguisme, déterminée dans le cadre du mandat de prestations;
-la contribution des communes sièges, en application de la loi fixant la
-localisation des écoles cantonales du degré tertiaire et la contribution
-des communes sièges et des dispositions légales s’y rapportant;
-les contributions extra-cantonales, en application de l’accord intercantonal sur les hautes écoles spécialisées (AHES) à partir de 2005;
-les autres sommes perçues directement par la HEP-VS:
-1.
-taxes d’études, autres contributions et émoluments payés par
-les étudiants ou toute personne ou institution bénéficiant de
-prestations d’enseignement délivrées par la HEP-VS,
-2.
-subventions cantonales, fédérales, institutionnelles ou de tiers
-pour des activités de recherche et développement (R&D),
-3.
-revenus des activités déployées hors du champ de l’enseignement, notamment pour les prestations de services,
-4.
-participations institutionnelles dans le cadre d’activités organisées en réseau ou en partenariat,
-5.
-dons ou legs,
-6.
-autres produits de mécénat et sponsoring.
+<sup>3</sup> Le mandat de prestations peut être révisé annuellement si les circonstances le nécessitent.
 
-La HEP-VS recherche activement des sources de financement complémentaires, publiques, institutionnelles et privées.
-2
+###### Art. 18 Structure et contenu du mandat de prestations
 
-5
+<sup>1</sup> Le contenu du mandat de prestations conclu entre le Conseil d’Etat et la HEP-VS est conforme aux dispositions de la loi sur les subventions ainsi qu'aux directives du Conseil d'Etat relatives à la conclusion de mandats de prestations entre le canton et les institutions.
 
-419.204
-6 Contribution des communes sièges
-Art. 13
+<sup>2</sup> Le mandat de prestations comprend l’enveloppe budgétaire globale pluriannuelle attribuée à la HEP-VS, déclinée par année civile, sous réserve de la décision du Grand Conseil relative au budget de l'Etat du Valais.
 
-Calcul et facturation des contributions communales
+<sup>3</sup> Il contient notamment, outre les missions permanentes, les priorités d’actions et les indicateurs permettant d’évaluer la réalisation des objectifs stratégiques et opérationnels, ainsi que les ressources humaines et financières.
 
-En application de la loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges et des dispositions légales s'y rapportant, la HEP-VS est responsable du calcul du montant de la
-contribution communale.
-1
+<sup>4</sup> En cas de la suppression d’une activité de formation dans le cadre d'un mandat de prestations, les étudiants qui ont débuté leur cursus avant le terme du mandat doivent être en mesure de terminer leur formation.
 
-Le montant de la contribution communale est communiqué par la HEP-VS
-aux communes sièges concernées pour information.
-2
+###### Art. 19 Controlling du mandat de prestations
 
-La HEP-VS facture aux communes sièges concernées les montants calculés selon l'alinéa 1 du présent article.
-3
+<sup>1</sup> Le controlling du mandat de prestations est effectué annuellement par le département.
 
-Les contributions des communes sièges sont encaissées par la HEP-VS
-et figurent aux comptes de fonctionnement et d'investissement de la HEPVS. Elles sont utilisées pour le financement des tâches spécifiques définies
-par le Conseil d'Etat dans le cadre du mandat de prestations.
-4
+<sup>2</sup> Le rapport de controlling annuel fait le point sur l'état de réalisation des objectifs, priorités et indicateurs fixés.
 
-Art. 14
+<sup>3</sup> Le département peut demander à la HEP-VS un controlling intermédiaire du mandat de prestations.
 
-Voie de droit
+# 9 Planification intégrée pluriannuelle, budget, comptes, rapport de gestion et fonds de roulement
 
-La commune siège qui entend contester la facturation faite par la HEP-VS
-peut déposer un recours auprès du Conseil d'Etat dans les trente jours à
-compter de la notification.
-1
+###### Art. 20 Planification intégrée pluriannuelle
 
-La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives (LPJA).
-2
+<sup>1</sup> La HEP-VS est responsable de l'élaboration d'une planification intégrée pluriannuelle portant en principe sur une période de quatre ans.
 
-7 Contributions extra-cantonales
-Art. 15
+<sup>2</sup> La HEP-VS transmet chaque année pour information au Conseil d'Etat, par l'intermédiaire du département, une planification intégrée pluriannuelle, dans les délais fixés par le département.
 
-Calcul et facturation des contributions extra-cantonales
+<sup>3</sup> La première année de la planification intégrée pluriannuelle correspond au budget.
 
-En application de l’accord intercantonal sur les hautes écoles spécialisées
-(AHES) à partir de 2005 et des dispositions s'y rapportant, la HEP-VS est
-responsable du calcul du montant des contributions à fournir par les cantons de domicile des étudiants immatriculés à la HEP-VS et non domiciliés
-en Valais.
-1
+###### Art. 21 Structure et contenu de la planification intégrée pluriannuelle
 
-Le montant de la contribution extra-cantonale est communiqué par la
-HEP-VS au département pour information.
-2
+<sup>1</sup> La planification intégrée pluriannuelle donne une vue d'ensemble sur:
 
-La HEP-VS facture aux instances cantonales concernées les montants
-calculés selon l'alinéa 1 du présent article.
-3
+- a) les objectifs, les priorités et les critères de qualité et de performance à atteindre;
+- b) les charges et les revenus du compte de fonctionnement nécessaires à la réalisation des objectifs, priorités et critères fixés;
+- c) l'estimation des ressources humaines, des besoins financiers et des possibilités de financement;
+- d) l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité;
+- e) l'évolution de la fortune et de l'endettement.
 
-6
+###### Art. 22 Budget et compétence
 
-419.204
-Les contributions des instances cantonales sont encaissées par la HEPVS et figurent au compte de fonctionnement de la HEP-VS.
-4
+<sup>1</sup> La HEP-VS est responsable de l'élaboration d’un budget annuel équilibré.
 
-8 Principes et structure de la gestion par mandat de prestations
-Art. 16
+<sup>2</sup> La HEP-VS soumet chaque année au département un budget détaillé accompagné d'une synthèse, structurée conformément à l'article 23 alinéa 2 de la présente ordonnance, dans les délais fixés par le département. La synthèse de ce budget constitue le cadre financier du mandat de prestations pour l’année suivante.
 
-Plan stratégique pluriannuel
+<sup>3</sup> Les contributions financières cantonales à la HEP-VS sont soumises à l’approbation du Grand Conseil dans le cadre du budget de l'Etat du Valais.
 
-Un plan stratégique pluriannuel est établi entre le département et la direction de la HEP-VS en début de législature, portant sur la période législative
-en cours.
-1
+<sup>4</sup> Le Conseil d’Etat approuve l’enveloppe budgétaire globale de la HEP-VS sous réserve de la décision du Grand Conseil relative au budget de l'Etat du Valais.
 
-Le contenu du plan stratégique pluriannuel peut être révisé si les circonstances le nécessitent.
-2
+<sup>5</sup> Le département communique au Conseil d'Etat la synthèse du budget de la HEP-VS pour information.
 
-3
+###### Art. 23 Contenu et structure du budget
 
-Le plan stratégique pluriannuel est décliné en mandat de prestations.
+<sup>1</sup> Le budget est élaboré dans le respect des principes définis aux articles 2 et 5 alinéa 3 de la présente ordonnance, sur la base du plan stratégique pluriannuel, de la planification intégrée pluriannuelle et du mandat de prestations.
 
-Art. 17
+<sup>2</sup> Il est décliné par domaine, selon la répartition en vigueur au niveau de la HEP-VS. Les différentes missions, telles que définies à l'article 4 LHEP, sont présentées individuellement.
 
-Mandat de prestations
+###### Art. 24 Comptes et compétence
 
-Les objectifs stratégiques et opérationnels ainsi que les moyens mis à disposition de la HEP-VS nécessaires au financement de la réalisation de ses
-missions sont définis dans le cadre d'un mandat de prestations pluriannuel,
-décliné par année civile.
-1
+<sup>1</sup> La HEP-VS est responsable de son bouclement comptable et de l'établissement consolidé de ses comptes et de son annexe.
 
-Le département est compétent pour l'élaboration, le suivi et le controlling
-du mandat de prestations.
-2
+<sup>2</sup> L'annexe aux comptes mentionne notamment les éléments suivants:
 
-Le mandat de prestations peut être révisé annuellement si les circonstances le nécessitent.
-3
+- a) les règles régissant la présentation des comptes et les justifications des divergences par rapport à celles-ci;
+- b) les principes relatifs à la présentation des comptes, y compris les principes essentiels de l'établissement du bilan et de son évaluation (en particulier les méthodes et les taux d'amortissement);
+- c) l'état du capital propre;
+- d) le tableau des provisions;
+- e) la liste des participations à des personnes morales;
+- f) les engagements hors bilan;
+- g) le tableau des immobilisations;
+- h) des indications supplémentaires permettant d'apprécier l'état de la fortune, des finances et des revenus et les risques financiers (notamment les contrats de leasing et les autres engagements financiers).
 
-Art. 18
+<sup>3</sup> La HEP-VS soumet chaque année au département la synthèse de ses comptes approuvés par la direction, structurée conformément à l'article 25 alinéa 2 de la présente ordonnance, ainsi que le rapport de l'organe de révision, dans les délais fixés par le département.
 
-Structure et contenu du mandat de prestations
+<sup>4</sup> Le département communique au Conseil d'Etat la synthèse des comptes de la HEP-VS pour approbation.
 
-Le contenu du mandat de prestations conclu entre le Conseil d’Etat et la
-HEP-VS est conforme aux dispositions de la loi sur les subventions ainsi
-qu'aux directives du Conseil d'Etat relatives à la conclusion de mandats de
-prestations entre le canton et les institutions.
-1
+<sup>5</sup> L'Inspection cantonale des finances est l'organe de révision de la HEP-VS. Elle examine les comptes annuels ainsi que le bilan. Elle établit un rapport de révision ainsi qu'un rapport de détail, à l'attention de la direction.
 
-Le mandat de prestations comprend l’enveloppe budgétaire globale pluriannuelle attribuée à la HEP-VS, déclinée par année civile, sous réserve de
-la décision du Grand Conseil relative au budget de l'Etat du Valais.
-2
+###### Art. 25 Contenu et structure des comptes
 
-Il contient notamment, outre les missions permanentes, les priorités d’actions et les indicateurs permettant d’évaluer la réalisation des objectifs stratégiques et opérationnels, ainsi que les ressources humaines et financières.
-3
+<sup>1</sup> Les comptes sont établis dans le respect des principes définis aux articles 2 et 5 alinéas 1 et 3 de la présente ordonnance.
 
-7
+<sup>2</sup> Ils sont déclinés par domaine, selon la répartition en vigueur au niveau de la HEP-VS. Les différentes missions, telles que définies à l'article 4 LHEP, sont présentées individuellement.
 
-419.204
-En cas de la suppression d’une activité de formation dans le cadre d'un
-mandat de prestations, les étudiants qui ont débuté leur cursus avant le
-terme du mandat doivent être en mesure de terminer leur formation.
-4
+###### Art. 26 Rapport de gestion, compétence et contenu
 
-Art. 19
+<sup>1</sup> La HEP-VS est responsable de son rapport de gestion.
 
-Controlling du mandat de prestations
+<sup>2</sup> La HEP-VS soumet chaque année au département un rapport de gestion dans les délais fixés par le département. Le département communique ce rapport de gestion pour information au Conseil d'Etat.
 
-Le controlling du mandat de prestations est effectué annuellement par le
-département.
-1
+<sup>3</sup> Le rapport de gestion comprend en particulier les documents suivants:
 
-Le rapport de controlling annuel fait le point sur l'état de réalisation des
-objectifs, priorités et indicateurs fixés.
-2
+- a) le plan stratégique pluriannuel actualisé;
+- b) le budget inscrit dans la planification intégrée pluriannuelle;
+- c) les comptes de l’exercice écoulé et le bilan financier;
+- d) les informations sur la mise en œuvre des objectifs stratégiques et opérationnels.
 
-Le département peut demander à la HEP-VS un controlling intermédiaire
-du mandat de prestations.
-3
+###### Art. 27 Liquidités
 
-9 Planification intégrée pluriannuelle, budget, comptes, rapport
-de gestion et fonds de roulement
-Art. 20
+<sup>1</sup> La HEP-VS est responsable de la gestion de sa trésorerie.
 
-Planification intégrée pluriannuelle
+<sup>2</sup> Elle n’est pas autorisée à octroyer des prêts, garanties ou cautions ni à contracter des emprunts. La HEP-VS peut solliciter l'Etat du Valais pour ses besoins de liquidités en compte courant.
 
-La HEP-VS est responsable de l'élaboration d'une planification intégrée
-pluriannuelle portant en principe sur une période de quatre ans.
-1
+<sup>3</sup> Les demandes de paiement adressées par la HEP-VS au département déclenchent le versement à la HEP-VS d'un acompte sur le montant de la subvention annuelle accordée. Elles doivent couvrir les besoins effectifs courants de la HEP-VS.
 
-La HEP-VS transmet chaque année pour information au Conseil d'Etat,
-par l'intermédiaire du département, une planification intégrée pluriannuelle,
-dans les délais fixés par le département.
-2
+<sup>4</sup> Le versement de l'acompte est effectué par le département dans un délai de 30 jours à compter de la demande d’acompte.
 
-La première année de la planification intégrée pluriannuelle correspond au
-budget.
-3
+<sup>5</sup> Les modalités de versement sont traitées dans le cadre du mandat de prestations.
 
-Art. 21
-1
+<sup>6</sup> Tous les comptes de liquidités de la HEP-VS sont soumis à la signature collective à deux, selon les compétences financières définies à l’article 29 de la présente ordonnance.
 
-La planification intégrée pluriannuelle donne une vue d'ensemble sur:
+###### Art. 28 Fonds de roulement
 
-a)
-b)
-c)
-d)
+<sup>1</sup> La HEP-VS suit l'évolution du fonds de roulement et établit régulièrement un budget de trésorerie qu'elle tient à la disposition du département.
 
-8
+<sup>2</sup> La HEP-VS informe régulièrement le département, au minimum deux fois par année, sur l'évolution du fonds de roulement.
 
-Structure et contenu de la planification intégrée pluriannuelle
+# 10 Compétences financières
 
-les objectifs, les priorités et les critères de qualité et de performance
-à atteindre;
-les charges et les revenus du compte de fonctionnement nécessaires
-à la réalisation des objectifs, priorités et critères fixés;
-l'estimation des ressources humaines, des besoins financiers et des
-possibilités de financement;
-l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité;
+###### Art. 29 Compétences financières
 
-419.204
-e)
+<sup>1</sup> Le Conseil d'Etat approuve les compétences financières des organes de la HEP-VS définies par la direction de la HEP-VS.
 
-l'évolution de la fortune et de l'endettement.
+<sup>2</sup> La délégation est formalisée par la HEP-VS au moyen d'un règlement financier et de directives qui définissent les compétences financières et en matière de représentation de la HEP-VS vis-à-vis de tiers, pour chaque niveau hiérarchique ou organisationnel et qui précisent notamment les principes généraux de l'équilibre financier, de l'emploi économique et judicieux des fonds ainsi que de l'urgence. Le règlement financier est soumis au Conseil d'Etat pour approbation.
 
-Art. 22
-1
+<sup>3</sup> Dans le cadre de l’autonomie conférée à la HEP-VS, des dispositions en matière de gestion financière et comptable et quant à son organisation interne, dans les limites du mandat de prestations et de l’enveloppe budgétaire globale approuvée, la HEP-VS est compétente pour gérer ses ressources financières et en régler la répartition. A ce titre, elle peut engager toute dépense de biens et services et en matière de ressources humaines liée à son compte de fonctionnement ou aux investissements annuels.
 
-Budget et compétence
+<sup>4</sup> En cas de participation à une personne morale la HEP-VS doit obtenir l'approbation du Grand Conseil ou du Conseil d'Etat, conformément aux dispositions de la loi sur les participations de l'Etat à des personnes morales et autres entités (LPartEt). La participation au sens de la présente ordonnance désigne toute participation financière ou non financière de la HEP-VS à une personne morale de droit privé ou de droit public. Est également considérée comme une participation, la participation de la HEP-VS à la haute direction d'une personne morale, sans engagement financier.
 
-La HEP-VS est responsable de l'élaboration d’un budget annuel équilibré.
+<sup>5</sup> Tout engagement hors bilan est soumis à l'approbation de l'Etat du Valais.
 
-La HEP-VS soumet chaque année au département un budget détaillé accompagné d'une synthèse, structurée conformément à l'article 23 alinéa
-2 de la présente ordonnance, dans les délais fixés par le département. La
-synthèse de ce budget constitue le cadre financier du mandat de prestations pour l’année suivante.
-2
+<sup>6</sup> La HEP-VS applique la législation sur les marchés publics.
 
-Les contributions financières cantonales à la HEP-VS sont soumises à
-l’approbation du Grand Conseil dans le cadre du budget de l'Etat du Valais.
-3
+<sup>7</sup> La HEP-VS élabore et met en œuvre un système de contrôle interne.
 
-Le Conseil d’Etat approuve l’enveloppe budgétaire globale de la HEP-VS
-sous réserve de la décision du Grand Conseil relative au budget de l'Etat
-du Valais.
-4
+# 11 Surveillance et contrôle de la gestion financière
 
-Le département communique au Conseil d'Etat la synthèse du budget de
-la HEP-VS pour information.
-5
+###### Art. 30 Surveillance et contrôle de la gestion financière
 
-Art. 23
+<sup>1</sup> La HEP-VS est placée sous la haute surveillance du Conseil d’Etat, qui l’exerce par l’intermédiaire du département.
 
-Contenu et structure du budget
+<sup>2</sup> Le département assure les tâches de surveillance et de contrôle de la gestion financière de la HEP-VS.
 
-Le budget est élaboré dans le respect des principes définis aux articles 2
-et 5 alinéa 3 de la présente ordonnance, sur la base du plan stratégique
-pluriannuel, de la planification intégrée pluriannuelle et du mandat de prestations.
-1
+<sup>3</sup> L’autorité de surveillance s'assure de l'exécution des dispositions relatives à la gestion financière de la HEP-VS de manière conforme aux bases légales cantonales, ainsi qu'au plan stratégique pluriannuel et au mandat de prestations conclu entre le Conseil d’Etat et la HEP-VS.
 
-Il est décliné par domaine, selon la répartition en vigueur au niveau de la
-HEP-VS. Les différentes missions, telles que définies à l'article 4 LHEP,
-sont présentées individuellement.
-2
+<sup>4</sup> L'intervention de l'autorité de surveillance ne libère pas de leur responsabilité les organes de la HEP-VS.
 
-Art. 24
+###### Art. 31 Relations de service
 
-Comptes et compétence
+<sup>1</sup> Dans l'exécution de son mandat, l'autorité de surveillance rapporte au Chef du département, à l'intention du Conseil d'Etat, sur le résultat de ses travaux.
 
-La HEP-VS est responsable de son bouclement comptable et de l'établissement consolidé de ses comptes et de son annexe.
-1
+<sup>2</sup> Elle est soumise au secret de fonction.
 
-2
+###### Art. 32 Documentation et renseignements
 
-L'annexe aux comptes mentionne notamment les éléments suivants:
+<sup>1</sup> La HEP-VS communique à l'autorité de surveillance toutes les dispositions d'application relatives à la gestion financière, notamment les règlements et directives ayant un impact sur la gestion financière.
 
-a)
-b)
+<sup>2</sup> La direction de la HEP-VS ainsi que les collaborateurs responsables concernés sont tenus de lui apporter l'aide nécessaire à l'exécution de sa mission. A cet effet, ils sont expressément déliés du secret de fonction.
 
-c)
+<sup>3</sup> L'autorité de surveillance peut faire appel à des experts lorsqu'un mandat de contrôle nécessite des connaissances particulières, notamment les services cantonaux en charge des finances.
 
-les règles régissant la présentation des comptes et les justifications
-des divergences par rapport à celles-ci;
-les principes relatifs à la présentation des comptes, y compris les
-principes essentiels de l'établissement du bilan et de son évaluation
-(en particulier les méthodes et les taux d'amortissement);
-l'état du capital propre;
-9
+<sup>4</sup> La HEP-VS communique systématiquement à l'autorité de surveillance les rapports émis par l'organe de révision ainsi que les rapports des experts mandatés par l’autorité de surveillance.
 
-419.204
-d)
-e)
-f)
-g)
-h)
+# 12 Mise à disposition des infrastructures
 
-le tableau des provisions;
-la liste des participations à des personnes morales;
-les engagements hors bilan;
-le tableau des immobilisations;
-des indications supplémentaires permettant d'apprécier l'état de la
-fortune, des finances et des revenus et les risques financiers (notam ment les contrats de leasing et les autres engagements financiers).
+###### Art. 33 Mise à disposition des terrains et des bâtiments
 
-La HEP-VS soumet chaque année au département la synthèse de ses
-comptes approuvés par la direction, structurée conformément à l'article 25
-alinéa 2 de la présente ordonnance, ainsi que le rapport de l'organe de révision, dans les délais fixés par le département.
-3
+<sup>1</sup> Les terrains et les constructions nécessaires à l'activité de la HEP-VS mis à disposition par l'Etat du Valais restent propriété de ce dernier et font l'objet d'une rétribution financière.
 
-Le département communique au Conseil d'Etat la synthèse des comptes
-de la HEP-VS pour approbation.
-4
+<sup>2</sup> La mise à disposition est réglée dans le cadre de la loi sur le Fonds de financement de l'investissement et de la gestion des immeubles de l'Etat (Fonds FIGI), et fait l'objet de contrats de location entre la HEP-VS et le service en charge des bâtiments de l'Etat du Valais.
 
-L'Inspection cantonale des finances est l'organe de révision de la HEPVS. Elle examine les comptes annuels ainsi que le bilan. Elle établit un rapport de révision ainsi qu'un rapport de détail, à l'attention de la direction.
-5
+###### Art. 34 Transfert de propriété des équipements
 
-Art. 25
+<sup>1</sup> L’Etat du Valais transfère à la HEP-VS les équipements disponibles à la valeur comptable le jour de leur transfert.
 
-Contenu et structure des comptes
+<sup>2</sup> L'acquisition de nouveaux équipements est à la charge de la HEP-VS dès l'entrée en vigueur de la présente ordonnance.
 
-Les comptes sont établis dans le respect des principes définis aux articles
-2 et 5 alinéas 1 et 3 de la présente ordonnance.
-1
+###### Art. 35 Couverture d'assurance
 
-Ils sont déclinés par domaine, selon la répartition en vigueur au niveau de
-la HEP-VS. Les différentes missions, telles que définies à l'article 4 LHEP,
-sont présentées individuellement.
-2
+<sup>1</sup> La HEP-VS contracte les assurances choses et responsabilité civile nécessaires à son fonctionnement.
 
-Art. 26
-1
+# T1 Dispositions transitoires
 
-Rapport de gestion, compétence et contenu
+###### Art. T1-1 Bilan de reprise
 
-La HEP-VS est responsable de son rapport de gestion.
+<sup>1</sup> La HEP-VS reprend les actifs et passifs figurant au bilan du 31 décembre 2020 sur la base d'un inventaire détaillé et signé pour chaque poste, à l'exception des terrains et des bâtiments.
 
-La HEP-VS soumet chaque année au département un rapport de gestion
-dans les délais fixés par le département. Le département communique ce
-rapport de gestion pour information au Conseil d'Etat.
-2
+<sup>2</sup> Les stocks et autres inventaires sont repris au maximum à leur prix d'acquisition. Si les prix d'acquisition sont supérieurs à la valeur vénale du bien, les diminutions de valeur économiquement nécessaires doivent être apportées avant la reprise par la HEP-VS.
 
-3
+<sup>3</sup> Le solde ressortant du bilan de reprise de la HEP-VS au 1<sup>er</sup> janvier 2021 est enregistré au bilan de la HEP-VS dans un compte courant avec l'Etat du Valais. Le solde du compte courant ne porte pas d'intérêts.
 
-Le rapport de gestion comprend en particulier les documents suivants:
+###### Art. T1-2 Mesures transitoires
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Durant la phase transitoire initialement prévue jusqu’au 31 décembre 2022 et prolongée jusqu'au 31 décembre 2023, la HEP-VS peut continuer à bénéficier des conseils et appuis des services centraux de l’Administration cantonale, notamment de l’Administration cantonale des finances (ACF), de la Section des traitements du Service des ressources humaines (SRH) et du Service immobilier et patrimoine (SIP). \*
 
-10
+RCV RO/AGS 2020-097
 
-le plan stratégique pluriannuel actualisé;
-le budget inscrit dans la planification intégrée pluriannuelle;
-les comptes de l’exercice écoulé et le bilan financier;
-les informations sur la mise en œuvre des objectifs stratégiques et
-opérationnels.
+# Tableau des modifications par date de décision
 
-419.204
-Art. 27
-1
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 04.11.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-097 |
+| 01.03.2023 | 30.12.2022 | Art. T1-2 al. 1 | modifié | RO/AGS 2023-021 |
 
-Liquidités
+# Tableau des modifications par disposition
 
-La HEP-VS est responsable de la gestion de sa trésorerie.
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 04.11.2020 | 01.01.2021 | première version | RO/AGS 2020-097 |
+| Art. T1-2 al. 1 | 01.03.2023 | 30.12.2022 | modifié | RO/AGS 2023-021 |
 
-Elle n’est pas autorisée à octroyer des prêts, garanties ou cautions ni à
-contracter des emprunts. La HEP-VS peut solliciter l'Etat du Valais pour ses
-besoins de liquidités en compte courant.
-2
-
-Les demandes de paiement adressées par la HEP-VS au département
-déclenchent le versement à la HEP-VS d'un acompte sur le montant de la
-subvention annuelle accordée. Elles doivent couvrir les besoins effectifs
-courants de la HEP-VS.
-3
-
-Le versement de l'acompte est effectué par le département dans un délai
-de 30 jours à compter de la demande d’acompte.
-4
-
-Les modalités de versement sont traitées dans le cadre du mandat de
-prestations.
-5
-
-Tous les comptes de liquidités de la HEP-VS sont soumis à la signature
-collective à deux, selon les compétences financières définies à l’article 29
-de la présente ordonnance.
-6
-
-Art. 28
-
-Fonds de roulement
-
-La HEP-VS suit l'évolution du fonds de roulement et établit régulièrement
-un budget de trésorerie qu'elle tient à la disposition du département.
-1
-
-La HEP-VS informe régulièrement le département, au minimum deux fois
-par année, sur l'évolution du fonds de roulement.
-2
-
-10 Compétences financières
-Art. 29
-
-Compétences financières
-
-Le Conseil d'Etat approuve les compétences financières des organes de
-la HEP-VS définies par la direction de la HEP-VS.
-1
-
-La délégation est formalisée par la HEP-VS au moyen d'un règlement financier et de directives qui définissent les compétences financières et en
-matière de représentation de la HEP-VS vis-à-vis de tiers, pour chaque niveau hiérarchique ou organisationnel et qui précisent notamment les principes généraux de l'équilibre financier, de l'emploi économique et judicieux
-des fonds ainsi que de l'urgence. Le règlement financier est soumis
-au Conseil d'Etat pour approbation.
-2
-
-11
-
-419.204
-Dans le cadre de l’autonomie conférée à la HEP-VS, des dispositions en
-matière de gestion financière et comptable et quant à son organisation interne, dans les limites du mandat de prestations et de l’enveloppe budgétaire globale approuvée, la HEP-VS est compétente pour gérer ses ressources financières et en régler la répartition. A ce titre, elle peut engager
-toute dépense de biens et services et en matière de ressources humaines
-liée à son compte de fonctionnement ou aux investissements annuels.
-3
-
-En cas de participation à une personne morale la HEP-VS doit obtenir
-l'approbation du Grand Conseil ou du Conseil d'Etat, conformément aux
-dispositions de la loi sur les participations de l'Etat à des personnes morales et autres entités (LPartEt). La participation au sens de la présente ordonnance désigne toute participation financière ou non financière de la
-HEP-VS à une personne morale de droit privé ou de droit public. Est également considérée comme une participation, la participation de la HEP-VS à
-la haute direction d'une personne morale, sans engagement financier.
-4
-
-5
-
-Tout engagement hors bilan est soumis à l'approbation de l'Etat du Valais.
-
-6
-
-La HEP-VS applique la législation sur les marchés publics.
-
-7
-
-La HEP-VS élabore et met en œuvre un système de contrôle interne.
-
-11 Surveillance et contrôle de la gestion financière
-Art. 30
-
-Surveillance et contrôle de la gestion financière
-
-La HEP-VS est placée sous la haute surveillance du Conseil d’Etat, qui
-l’exerce par l’intermédiaire du département.
-1
-
-Le département assure les tâches de surveillance et de contrôle de la
-gestion financière de la HEP-VS.
-2
-
-L’autorité de surveillance s'assure de l'exécution des dispositions relatives
-à la gestion financière de la HEP-VS de manière conforme aux bases légales cantonales, ainsi qu'au plan stratégique pluriannuel et au mandat de
-prestations conclu entre le Conseil d’Etat et la HEP-VS.
-3
-
-L'intervention de l'autorité de surveillance ne libère pas de leur responsabilité les organes de la HEP-VS.
-4
-
-12
-
-419.204
-Art. 31
-
-Relations de service
-
-Dans l'exécution de son mandat, l'autorité de surveillance rapporte au
-Chef du département, à l'intention du Conseil d'Etat, sur le résultat de ses
-travaux.
-1
-
-2
-
-Elle est soumise au secret de fonction.
-
-Art. 32
-
-Documentation et renseignements
-
-La HEP-VS communique à l'autorité de surveillance toutes les dispositions
-d'application relatives à la gestion financière, notamment les règlements et
-directives ayant un impact sur la gestion financière.
-1
-
-La direction de la HEP-VS ainsi que les collaborateurs responsables
-concernés sont tenus de lui apporter l'aide nécessaire à l'exécution de sa
-mission. A cet effet, ils sont expressément déliés du secret de fonction.
-2
-
-L'autorité de surveillance peut faire appel à des experts lorsqu'un mandat
-de contrôle nécessite des connaissances particulières, notamment les services cantonaux en charge des finances.
-3
-
-La HEP-VS communique systématiquement à l'autorité de surveillance les
-rapports émis par l'organe de révision ainsi que les rapports des experts
-mandatés par l’autorité de surveillance.
-4
-
-12 Mise à disposition des infrastructures
-Art. 33
-
-Mise à disposition des terrains et des bâtiments
-
-Les terrains et les constructions nécessaires à l'activité de la HEP-VS mis
-à disposition par l'Etat du Valais restent propriété de ce dernier et font l'objet d'une rétribution financière.
-1
-
-La mise à disposition est réglée dans le cadre de la loi sur le Fonds de financement de l'investissement et de la gestion des immeubles de l'Etat
-(Fonds FIGI), et fait l'objet de contrats de location entre la HEP-VS et le
-service en charge des bâtiments de l'Etat du Valais.
-2
-
-Art. 34
-
-Transfert de propriété des équipements
-
-L’Etat du Valais transfère à la HEP-VS les équipements disponibles à la
-valeur comptable le jour de leur transfert.
-1
-
-13
-
-419.204
-L'acquisition de nouveaux équipements est à la charge de la HEP-VS dès
-l'entrée en vigueur de la présente ordonnance.
-2
-
-Art. 35
-
-Couverture d'assurance
-
-La HEP-VS contracte les assurances choses et responsabilité civile nécessaires à son fonctionnement.
-1
-
-T1 Dispositions transitoires
-Art. T1-1
-
-Bilan de reprise
-
-La HEP-VS reprend les actifs et passifs figurant au bilan du 31 décembre
-2020 sur la base d'un inventaire détaillé et signé pour chaque poste, à l'exception des terrains et des bâtiments.
-1
-
-Les stocks et autres inventaires sont repris au maximum à leur prix d'acquisition. Si les prix d'acquisition sont supérieurs à la valeur vénale du bien,
-les diminutions de valeur économiquement nécessaires doivent être apportées avant la reprise par la HEP-VS.
-2
-
-Le solde ressortant du bilan de reprise de la HEP-VS au 1 er janvier 2021
-est enregistré au bilan de la HEP-VS dans un compte courant avec l'Etat
-du Valais. Le solde du compte courant ne porte pas d'intérêts.
-3
-
-Art. T1-2
-
-Mesures transitoires
-
-Durant la phase transitoire jusqu’au 31 décembre 2022, la HEP-VS peut
-continuer à bénéficier des conseils et appuis des services centraux de l’Administration cantonale, notamment de l’Administration cantonale des finances (ACF), de la Section des traitements du Service des ressources humaines (SRH) et du Service immobilier et patrimoine (SIP).
-1
-
-14
-
-419.204
-
-Tableau des modifications par date de décision
-Décision
-04.11.2020
-
-Entrée en
-vigueur
-01.01.2021
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-RO/AGS 2020-097
-
-15
-
-419.204
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-04.11.2020
-
-16
-
-Entrée en
-vigueur
-01.01.2021
-
-Modification
-
-Source publication
-
-première
-version
-
-RO/AGS 2020-097
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
