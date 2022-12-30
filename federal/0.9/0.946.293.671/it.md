@@ -4,8 +4,8 @@ sr: "0.946.293.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1071"
 title: "Accordo commerciale dell' 11 febbraio 2019 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord (con Allegati et Dichiarazioni)"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221001-it-xml-3.xml"
+version: "2022-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221231/it/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221231-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 19 giugno 2020[^1]
 
 Entrato in vigore mediante scambio di note il 1° gennaio 2021
 
-(Stato 1° ottobre 2022)
+(Stato 31 dicembre 2022)
 
 La Confederazione Svizzera<br>(«Svizzera»)<br>e<br>il Regno Unito di Gran Bretagna e Irlanda del Nord<br>(«Regno Unito»),<br>congiuntamente denominati «Parti»;
 
@@ -1433,11 +1433,13 @@ Ciascuna Parte dà tempestivamente notifica per scritto all’altra Parte ogni q
 
 ###### Art. 6 Durata e riesame
 
-<sup>1.</sup> Il presente allegato si applica per un periodo transitorio di 24 mesi a decorrere dalla data di entrata in vigore o di applicazione provvisoria dell’Accordo commerciale tra la Confederazione svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord, che è stato fatto a Berna l’11 febbraio 2019.
+<sup>1.</sup> Il presente allegato si applica per un periodo transitorio che scade il 31 dicembre 2024.
 
 <sup>2.</sup> Entro e non oltre sei mesi prima dello scadere del periodo transitorio, il gruppo di lavoro esamina se il presente allegato debba continuare a essere applicato oppure debba essere sostituito da un allegato più completo. Su raccomandazione del gruppo di lavoro, il Comitato misto decide se il presente allegato debba continuare a essere applicato senza interruzioni, con o senza modifiche, per un periodo transitorio più lungo, oppure se debba essere sostituito.
 
 <sup>3.</sup> Ciascuna Parte può, in ogni momento, notificare la sua decisione di denunciare o di sospendere l’applicazione del presente allegato. La denuncia o la sospensione ha effetto 30 giorni dopo la ricezione della notifica da parte dell’altra parte.
+
+<sup>4.</sup> Al fine di rafforzare la cooperazione in materia di equivalenza e allo scopo di mantenere e sviluppare le loro strette relazioni commerciali ed economiche, le Parti possono prendere in considerazione l’istituzione di una procedura per il riconoscimento dell’equivalenza basata sulle pertinenti disposizioni della legislazione sui prodotti biologici, sulle norme di produzione e sui regimi di controllo. Tale procedura può comprendere, tra l’altro, il processo di consultazione, i requisiti in materia di informazione, le scadenze adeguate e le rispettive responsabilità delle parti importatrici ed esportatrici. Le Parti determinano la forma più appropriata di tale procedura.
 
 Appendice I
 
@@ -1446,7 +1448,7 @@ Appendice I
 | **Categoria di prodotti** | **Codice** | **Limitazioni** |
 |---|---|---|
 | Prodotti vegetali <br>non trasformati | A |  |
-| Animali vivi o prodotti animali non trasformati | B | Ad eccezione dei conigli e dei relativi prodotti derivati non trasformati |
+| Animali vivi o prodotti <br>animali non trasformati | B | Ad eccezione dei conigli e dei relativi prodotti derivati non trasformati |
 | Prodotti agricoli trasformati destinati ad essere utilizzati come derrate alimentari | D | Ad eccezione dei prodotti trasformati, i cui componenti ottenuti secondo i metodi di produzione biologica contengono prodotti derivati da conigli. |
 | Prodotti agricoli trasformati destinati ad essere utilizzati come alimenti per animali | E |  |
 | Materiale vegetativo di moltiplicazione e sementi per la coltura | F |  |
@@ -1637,6 +1639,30 @@ Email: organics@iol.ie
 
 Website: www.organic-trust.org
 
+## 9 Global Trust Certification Ltd (GB-ORG-16)
+
+3<sup>rd</sup> Floor
+
+Block 3
+
+Quayside Business Park
+
+Mill Street Dundalk
+
+Co. Louth
+
+Republic of Ireland
+
+A91 WNH1
+
+Telephone: (+353) 42 932 0912
+
+Fax: (+353) 42 938 6864
+
+Email: eoghan.stedman@saiglobal.com
+
+Website: www.saiglobal.com
+
 Appendice IV
 
 # Legislazione rilevante sull’agricoltura biologica
@@ -1655,7 +1681,7 @@ Regolamento (CE) n. 889/2008 della Commissione del 5 settembre 2008 recante moda
 
 Regolamento (CE) n. 1235/2008 della Commissione, dell’8 dicembre 2008, recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai Paesi terzi, in vigore immediatamente prima che gli Accordi commerciali tra Svizzera e Unione europea cessino di essere applicabili al Regno Unito.
 
-»
+Regolamento (UE) 2018/848 del Parlamento europeo e del Consiglio del 30 maggio 2018 relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CE) n. 834/2007 del Consiglio, nella misura in cui si applica al Regno Unito rispetto all’Irlanda del Nord in virtù del protocollo su Irlanda/Irlanda del Nord relativo all’*Accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica*.
 
 Allegato 5
 
