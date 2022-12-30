@@ -4,8 +4,8 @@ sr: "0.946.293.671"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1071"
 title: "Accord commercial du 11 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexes et déclarations)"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221001-fr-xml-3.xml"
+version: "2022-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1071/20221231/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1071-20221231-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 19 juin 2020[^1]
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2021
 
-(État le 1<sup>er</sup> octobre 2022)
+(État le 31 décembre 2022)
 
 La Confédération suisse<br>(la «Suisse»)<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord<br>(le «Royaume-Uni»),<br>dénommés collectivement les «Parties»,
 
@@ -2012,11 +2012,13 @@ Chaque Partie fournit des informations à l’autre Partie par écrit et en temp
 
 ###### Art. 6 Durée de validité et réexamen
 
-<sup>1.</sup> La présente annexe sera appliquée pendant une période transitoire de 24 mois, après l’entrée en vigueur ou l’application provisoire de l’accord commercial entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, qui a eu lieu à Berne le 11 février 2019.
+<sup>1.</sup> La présente annexe sera appliquée pendant une période transitoire se terminant le 31 décembre 2024.
 
 <sup>2.</sup> Au moins six mois avant la fin de la période transitoire, le Groupe de travail examinera si la présente annexe doit être encore appliquée ou remplacée par une annexe plus complète. Le Comité mixte peut, sur recommandation du Groupe de travail, décider de continuer à appliquer la présente annexe, avec ou sans modifications, pendant une période transitoire prolongée, ou de la remplacer.
 
 <sup>3.</sup> Chaque Partie peut à tout moment communiquer sa décision de mettre fin à l’application de la présente annexe ou de la suspendre. L’extinction ou la suspension prend effet 30 jours après réception de la notification par l’autre partie.
+
+<sup>4.</sup> Afin de renforcer la coopération en matière d’équivalence et dans le but de maintenir et de développer leurs étroites relations commerciales et économiques, les Parties peuvent envisager d’établir une procédure de reconnaissance de l’équivalence fondée sur les règlements sur les produits biologiques, les règles de production et les dispositions de contrôle pertinentes. Une telle procédure peut inclure, entre autres, le processus de consultation, les exigences en matière d’information, les délais appropriés et les responsabilités respectives des parties importatrices et exportatrices. Les Parties déterminent la forme la plus appropriée d’une telle procédure.
 
 Appendice I
 
@@ -2216,6 +2218,30 @@ Email: organics@iol.ie
 
 Website: www.organic-trust.org
 
+## 9 Global Trust Certification Ltd (GB-ORG-16)
+
+3<sup>rd</sup> Floor
+
+Block 3
+
+Quayside Business Park
+
+Mill Street Dundalk
+
+Co. Louth
+
+Republic of Ireland
+
+A91 WNH1
+
+Téléphone: (+353) 42 932 0912
+
+Fax: (+353) 42 938 6864
+
+Courriel: eoghan.stedman@saiglobal.com
+
+Site Internet: www.saiglobal.com»
+
 Appendice IV
 
 # Législation sur les produits biologiques applicable
@@ -2232,7 +2258,9 @@ Règlement (CE) n<sup>o</sup> 834/2007 du Conseil du 28 juin 2007 relatif à la 
 
 Règlement (CE) n<sup>o</sup> 889/2008 de la Commission du 5 septembre 2008 portant modalités d’application du règlement (CE) n<sup>o</sup> 834/2007 du Conseil relatif à la production biologique et à l’étiquetage des produits biologiques en ce qui concerne la production biologique, l’étiquetage et les contrôles, en vigueur juste avant que les accords commerciaux entre la Suisse et l’Union européenne cessent de s’appliquer au Royaume-Uni.
 
-Règlement (CE) n<sup>o</sup> 1235/2008 de la Commission du 8 décembre 2008 portant modalités d’application du règlement (CE) n<sup>o</sup> 834/2007 du Conseil en ce qui concerne le régime d’importation de produits biologiques en provenance des pays tiers, en vigueur juste avant que les accords commerciaux entre la Suisse et l’Union européenne cessent de s’appliquer au Royaume-Uni.»
+Règlement (CE) n<sup>o</sup> 1235/2008 de la Commission du 8 décembre 2008 portant modalités d’application du règlement (CE) n<sup>o</sup> 834/2007 du Conseil en ce qui concerne le régime d’importation de produits biologiques en provenance des pays tiers, en vigueur juste avant que les accords commerciaux entre la Suisse et l’Union européenne cessent de s’appliquer au Royaume-Uni.
+
+Règlement (UE) 2018/848 du Parlement européen et du Conseil du 30 mai 2018 relatif à la production biologique et à l’étiquetage des produits biologiques, et abrogeant le règlement (CE) n<sup>o</sup> 834/2007 du Conseil, dans la mesure où il s’applique au Royaume-Uni en ce qui concerne l’Irlande du Nord, en vertu du protocole sur l’Irlande/l’Irlande du Nord de l’*Accord**sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique.*»
 
 Annexe 5
 
