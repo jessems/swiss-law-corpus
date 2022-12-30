@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/225224/de"
+version: "2022-12-31"
+source: "https://www.lexfind.ch/tolv/231210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9955"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 520b
 Statut
 der Hochschule Luzern, FH Zentralschweiz
 (FHZ-Statut)
-vom 26. August 2021 (Stand 1. September 2021)
+vom 26. August 2021 (Stand 31. Dezember 2022)
 
 Der Fachhochschulrat,
 gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111,
@@ -580,12 +580,12 @@ Art. 35
 
 Entschädigung der Mitglieder der Mitwirkungsorgane
 Die Tätigkeit Mitarbeitender in den Mitwirkungsorganen kann wie folgt an die jährliche Arbeitszeit angerechnet werden:
-a.
-das Präsidium des Mitwirkungsrates mit pauschal 50 Stunden,
+a. * das Präsidium des Mitwirkungsrates mit pauschal 50 Stunden bzw. die Mitglieder
+des Co-Präsidiums mit pauschal je 40 Stunden,
 b.
 das Präsidium einer Mitwirkungskommission mit pauschal 50 Stunden,
-c.
-bei allen übrigen Mitgliedern des Mitwirkungsrates oder einer Mitwirkungskommission mit pauschal 30 Stunden.
+c. * bei allen übrigen Mitgliedern des Mitwirkungsrates oder einer Mitwirkungskommission mit pauschal 30 Stunden,
+d. * die Stellvertretungen der Mitglieder des Mitwirkungsrates mit pauschal 10 Stunden.
 1
 
 Art. 36
@@ -693,18 +693,33 @@ Nr. 520b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 35 Abs. 1, a.
+Art. 35 Abs. 1, c.
+Art. 35 Abs. 1, d.
 
 Beschlussdatum
 26.08.2021
+13.06.2023
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.09.2021
+31.12.2022
+31.12.2022
+31.12.2022
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2021-070
+G 2023-074
+G 2023-074
+G 2023-074
 
 Nr. 520b
 
@@ -713,18 +728,33 @@ Nr. 520b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 26.08.2021
+13.06.2023
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.09.2021
+31.12.2022
+31.12.2022
+31.12.2022
 
 Element
 Erlass
+Art. 35 Abs. 1, a.
+Art. 35 Abs. 1, c.
+Art. 35 Abs. 1, d.
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2021-070
+G 2023-074
+G 2023-074
+G 2023-074
 
 Anhang 1
 (Stand 01.09.2021)
