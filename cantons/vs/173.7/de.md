@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/200694/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Justizrat
 (GJR)
-vom 13.09.2019 (Stand 01.09.2020)
+vom 13.09.2019 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a, 42 Absatz 1 und 65a der
@@ -22,7 +22,7 @@ Kantonsverfassung;
 eingesehen Artikel 39 des Gesetzes über die Organisation der Räte und die
 Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 auf Antrag des Staatsrates,
-beschliesst: 1)
+beschliesst:1)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -49,10 +49,10 @@ den Rechtsmittelweg gegen die disziplinarischen Entscheide;
 die Beziehungen des Justizrates zum Grossen Rat, den Gerichtsbehörden und der Staatsanwaltschaft;
 die Mitarbeit des Justizrates bei den richterlichen Wahlen.
 
-1)
-
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann oder Frau.
 * Änderungstabellen am Schluss des Erlasses
+1)
 
 1
 
@@ -85,16 +85,14 @@ richterlichen Gewalt unabhängig.
 Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
 
 Art. 3
+1
 
 Vorbehaltene Gesetzesbestimmungen
 
-Vorbehalten bleiben die Bestimmungen der kantonalen Gesetzgebung
-zur:
-1
+Vorbehalten bleiben die Bestimmungen der kantonalen Gesetzgebung zur:
 
 a)
 b)
-
 c)
 
 Verwaltungsdirektion, der internen Organisation und der Leitung der
@@ -121,6 +119,7 @@ Art. 5
 Von Amtes wegen Mitglied sind:
 
 a)
+
 2
 
 Mitglieder von Amtes wegen
@@ -131,17 +130,16 @@ der Generalstaatsanwalt;
 b)
 c)
 
-ein Mitglied des Vorstands des Walliser Anwaltsverbands, das von
-diesem bezeichnet wird;
-ein Mitglied der Verwaltungskommission des Kantonsgerichts, das
-von diesem bezeichnet wird.
+ein Mitglied des Vorstands des Walliser Anwaltsverbands, das von diesem bezeichnet wird;
+ein Mitglied der Verwaltungskommission des Kantonsgerichts, das von
+diesem bezeichnet wird.
 
 Art. 6
 
 Gewählte Mitglieder
 
-In der Session nach der konstituierenden Session wählt der Grosse Rat
-für eine Amtsdauer von 4 Jahren (Mandat zweimal erneuerbar):
+In der Session nach der konstituierenden Session wählt der Grosse Rat für
+eine Amtsdauer von 4 Jahren (Mandat zweimal erneuerbar):
 1
 
 a)
@@ -174,9 +172,6 @@ mehrerer Mitglieder nicht erreicht werden kann (Art. 14 Abs. 1), wählt der
 Grosse Rat auf Vorschlag der Justizkommission ein oder mehrere ausserordentliche Mitglieder.
 1
 
-3
-
-173.7
 3 Organisation des Justizrates
 Art. 8
 
@@ -185,11 +180,15 @@ Grundsatz
 Unter Vorbehalt der nachfolgenden Bestimmungen legt der Justizrat in einem Reglement seine Organisation und Funktionsweise sowie die Organisation und Führung der Archive fest.
 1
 
+3
+
+173.7
 Art. 9
 
 Präsidium
 
-Der Justizrat ernennt aus seinen Reihen den Präsidenten und den Vizepräsidenten für eine Amtsdauer von 2 Jahren. Diese können einmal in ihrem Amt bestätigt werden.
+Der Justizrat ernennt aus seinen Reihen den Präsidenten und den Vizepräsidenten für eine Amtsdauer von 2 Jahren. Diese können einmal in ihrem
+Amt bestätigt werden.
 1
 
 Der Präsident des Kantonsgerichts und der Generalstaatsanwalt können
@@ -200,11 +199,10 @@ Art. 10
 
 Mitglieder
 
-Die Mitglieder des Justizrates legen vor ihrem Amtsantritt den Eid oder
-das feierliche Gelöbnis auf gewissenhafte Pflichterfüllung ab. Sie leisten
-den Eid oder das feierliche Gelöbnis vor dem Grossen Rat. Der Wortlaut
-der Eidesformel und des feierlichen Gelöbnisses ist im Reglement des
-Grossen Rates festgehalten.
+Die Mitglieder des Justizrates legen vor ihrem Amtsantritt den Eid oder das
+feierliche Gelöbnis auf gewissenhafte Pflichterfüllung ab. Sie leisten den Eid
+oder das feierliche Gelöbnis vor dem Grossen Rat. Der Wortlaut der Eidesformel und des feierlichen Gelöbnisses ist im Reglement des Grossen Rates
+festgehalten.
 1
 
 Die Mitglieder des Justizrates sind verpflichtet, das Amtsgeheimnis über
@@ -214,15 +212,17 @@ ihrer Mitglieder vom Amtsgeheimnis zuständig ist.
 2
 
 Die Mitglieder des Justizrates legen bei Amtsantritt und bei jeder erfolgten
-Änderung die im Organisationsreglement umschriebenen Interessenbindungen offen. Der Präsident des Justizrates erstellt ein öffentlich einsehbares Register mit den gemachten Angaben und veröffentlicht es auf der offiziellen Website des Justizrates.
+Änderung die im Organisationsreglement umschriebenen Interessenbindungen offen. Der Präsident des Justizrates erstellt ein öffentlich einsehbares
+Register mit den gemachten Angaben und veröffentlicht es auf der offiziellen
+Website des Justizrates.
 3
 
 Art. 11
 
 Entschädigung
 
-Der Präsident des Justizrates erhält ein Pauschalhonorar von jährlich
-3'000 Franken.
+Der Präsident des Justizrates erhält ein Pauschalhonorar von jährlich 3'000
+Franken.
 1
 
 2
@@ -233,9 +233,6 @@ Die übrigen Mitglieder erhalten die gleiche Amtsentschädigung wie sie den
 Grossräten pro Tag, Halbtag oder pro Stunde gewährt wird.
 3
 
-4
-
-173.7
 Die Reiseentschädigungen des Präsidenten und der Mitglieder des Justizrates sind identisch mit jenen der Grossräte.
 4
 
@@ -243,11 +240,13 @@ Art. 12
 
 Ausstand
 
-Für die Mitglieder des Justizrates gelten analog die Bestimmungen des
-Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege
+Für die Mitglieder des Justizrates gelten analog die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 (VVRG) betreffend den Ausstand.
 1
 
+4
+
+173.7
 Art. 13
 1
 
@@ -302,9 +301,6 @@ Auf Vorschlag des Präsidenten verabschiedet der Justizrat seinen jährlichen T�
 
 Er legt die Form des Berichts und den Umfang der Publikation fest.
 
-5
-
-173.7
 Art. 18
 1
 
@@ -316,6 +312,9 @@ Er kann sich insbesondere öffentlich zu Angelegenheiten äussern, die in
 seine Zuständigkeit fallen.
 2
 
+5
+
+173.7
 4 Administrative Aufsicht
 Art. 19
 
@@ -340,7 +339,6 @@ die Haushaltsführung.
 Die administrative Aufsicht soll sicherstellen, dass:
 
 a)
-
 b)
 
 die Aufgaben, die den Gerichtsbehörden und der Staatsanwaltschaft
@@ -368,16 +366,13 @@ Er muss insbesondere:
 
 a)
 b)
-6
 
 die Berichte der Gerichtsbehörden und der Staatsanwaltschaft prüfen;
 Anzeigen gegen Richter und Staatsanwälte behandeln.
 
-173.7
 Die Gerichtsbehörden und die Staatsanwaltschaft müssen dem Justizrat
-alle Informationen und Dokumente zur Verfügung stellen, die dieser zur
-Ausübung der administrativen Aufsicht benötigt. Das Amtsgeheimnis kann
-dem Justizrat nicht entgegengehalten werden.
+alle Informationen und Dokumente zur Verfügung stellen, die dieser zur Ausübung der administrativen Aufsicht benötigt. Das Amtsgeheimnis kann dem
+Justizrat nicht entgegengehalten werden.
 3
 
 Liegt ein Sachverhalt vor, der nach Ansicht des Justizrates Anlass zu einer
@@ -385,6 +380,9 @@ Strafe geben könnte, so eröffnet er ein Disziplinarverfahren. Er informiert
 das Kantonsgericht respektive das Büro der Staatsanwaltschaft darüber.
 4
 
+6
+
+173.7
 Art. 21
 1
 
@@ -399,10 +397,13 @@ c)
 d)
 
 eine Untersuchung anordnen, um Sachverhalte abzuklären;
-die Inspektion eines Gerichts oder eines Amtes der Staatsanwaltschaft vornehmen, sofern er dies für nötig hält;
-allgemeine Richtlinien herausgeben, Weisungen erteilen und sämtliche Massnahmen ergreifen, die nötig sind, um die Organisation und
-die Funktionsweise der Gerichtsbehörden und der Staatsanwaltschaft
-zu verbessern oder aber um die Ausübung der administrativen Aufsicht zu vereinfachen;
+die Inspektion eines Gerichts oder eines Amtes der Staatsanwaltschaft
+vornehmen, sofern er dies für nötig hält;
+allgemeine Richtlinien herausgeben, Weisungen erteilen und sämtliche
+Massnahmen ergreifen, die nötig sind, um die Organisation und die
+Funktionsweise der Gerichtsbehörden und der Staatsanwaltschaft zu
+verbessern oder aber um die Ausübung der administrativen Aufsicht
+zu vereinfachen;
 dem Grossen Rat Vorschläge zur Verbesserung der Funktionsweise
 der Justiz unterbreiten.
 
@@ -410,14 +411,12 @@ Art. 22
 
 Jahresbericht
 
-Der Justizrat fasst seine Tätigkeit im Bereich der administrativen Aufsicht
-in einem jährlichen Tätigkeitsbericht zusammen, den er dem Grossen Rat
-unterbreitet.
+Der Justizrat fasst seine Tätigkeit im Bereich der administrativen Aufsicht in
+einem jährlichen Tätigkeitsbericht zusammen, den er dem Grossen Rat unterbreitet.
 1
 
-Wenn im jährlichen Tätigkeitsbericht Informationen zum Ergebnis einer
-Untersuchung enthalten sind, müssen die Behörden und/oder die betroffenen Personen Stellung beziehen können und dürfen verlangen, dass ihre
-Aussagen in den Bericht integriert werden.
+Wenn im jährlichen Tätigkeitsbericht Informationen zum Ergebnis einer Untersuchung enthalten sind, müssen die Behörden und/oder die betroffenen
+Personen Stellung beziehen können und dürfen verlangen, dass ihre Aussagen in den Bericht integriert werden.
 2
 
 5 Disziplinarische Aufsicht
@@ -428,9 +427,6 @@ Grundsatz
 Gegen einen Richter oder Staatsanwalt, der seine Dienstpflichten vorsätzlich oder fahrlässig verletzt, können Disziplinarstrafen verhängt werden.
 1
 
-7
-
-173.7
 Art. 24
 
 Verfahren
@@ -443,12 +439,14 @@ Die Untersuchung wird vom Präsidenten des Justizrates oder einem vom
 Justizrat bestimmten Mitglied durchgeführt.
 2
 
+7
+
+173.7
 Die betroffene Person wird angehört. Am Ende der Untersuchung kann sie
 eine Rechtsschrift einreichen und eine ergänzende Untersuchung verlangen.
 3
 
-Der Untersuchungsleiter stellt dem Justizrat anschliessend seinen
-Schlussbericht zu.
+Der Untersuchungsleiter stellt dem Justizrat anschliessend seinen Schlussbericht zu.
 4
 
 Im Übrigen kommt das Gesetz über das Verwaltungsverfahren und die
@@ -460,10 +458,11 @@ Art. 25
 Verjährung
 
 Die disziplinarische Verantwortlichkeit verjährt, wenn innert Frist eines
-Jahres nach Bekanntwerden der Dienstpflichtverletzung kein Disziplinarverfahren eröffnet wurde und in jedem Fall fünf Jahre nach der letzten Verlet zung dieser Pflichten.
+Jahres nach Bekanntwerden der Dienstpflichtverletzung kein Disziplinarverfahren eröffnet wurde und in jedem Fall fünf Jahre nach der letzten Verletzung dieser Pflichten.
 1
 
-Während eines Beschwerdeverfahrens betreffend das Disziplinarverfahren wird die Verjährung unterbrochen.
+Während eines Beschwerdeverfahrens betreffend das Disziplinarverfahren
+wird die Verjährung unterbrochen.
 2
 
 Art. 26
@@ -476,12 +475,10 @@ Es können folgende Disziplinarstrafen verhängt werden:
 a)
 b)
 c)
-
 d)
 
 schriftlicher Verweis;
-Kürzung der Besoldung um bis zu einem Drittel während höchstens
-eines Jahres;
+Kürzung der Besoldung um bis zu einem Drittel während höchstens eines Jahres;
 Versetzung in eine andere bzw. eine gleichwertige oder tiefer eingestufte Funktion mit einer der neuen Situation entsprechenden Besoldung;
 disziplinarische Abberufung.
 
@@ -489,9 +486,6 @@ Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherig
 Dienstpflichtverletzung.
 2
 
-8
-
-173.7
 Bei leichtem Verschulden kann von einer Disziplinarstrafe abgesehen werden.
 4
 
@@ -501,22 +495,23 @@ Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände
 und der verschiedenen Interessen die angemessenste Lösung ist.
 5
 
+8
+
+173.7
 Art. 27
 
 Kompetenzen des Grossen Rates
 
-Wenn der Justizrat am Ende seiner Untersuchung feststellt, dass der
-Sachverhalt die disziplinarische Abberufung eines vom Grossen Rat
-gewählten Richters oder Staatsanwalts rechtfertigt, leitet er die Akte an den
-Grossen Rat weiter, der diese der Justizkommission zur Stellungnahme unterbreitet.
+Wenn der Justizrat am Ende seiner Untersuchung feststellt, dass der Sachverhalt die disziplinarische Abberufung eines vom Grossen Rat gewählten
+Richters oder Staatsanwalts rechtfertigt, leitet er die Akte an den Grossen
+Rat weiter, der diese der Justizkommission zur Stellungnahme unterbreitet.
 1
 
 Die Justizkommission prüft die Akte, hört die betroffene Person an und
 macht dem Plenum einen Vorschlag.
 2
 
-Die Beratungen finden unter Ausschluss der Öffentlichkeit statt und die
-Abstimmung wird geheim durchgeführt.
+Die Beratungen finden unter Ausschluss der Öffentlichkeit statt und die Abstimmung wird geheim durchgeführt.
 3
 
 Der Grosse Rat kann eine disziplinarische Abberufung aussprechen oder
@@ -550,15 +545,15 @@ Darüber hinaus kann er eine teilweise oder vollständige Einstellung der
 Lohnzahlung verfügen.
 2
 
-9
-
-173.7
 Für die Dauer der Suspendierung bleibt die betroffene Person den Versicherungen und Vorsorgeeinrichtungen angeschlossen.
 3
 
 Stellt sich die Suspendierung als ungerechtfertigt heraus, wird die betroffene Person wieder in ihre Rechte eingesetzt. Namentlich wird ihr der entstandene Lohnausfall ersetzt. Vorbehalten bleiben ihre Schadenersatzforderungen.
 4
 
+9
+
+173.7
 Art. 30
 
 Jahresbericht
@@ -605,32 +600,30 @@ Grossen Rat vorgeschlagen, für 4 Jahre gewählt und vereidigt werden.
 
 Nicht gewählt werden können:
 
-a)
+a) * im Kanton amtierende Richter, Beisitzer und Staatsanwälte;
 b)
-c)
-
-10
-
-im Kanton amtierende Richter und Staatsanwälte;
 Angestellte der Gerichte und der Staatsanwaltschaft des Kantons;
+c)
 amtierende Mitglieder des Staatsrates und des Grossen Rates des
 Kantons Wallis.
-
-173.7
 Die Mitglieder und Suppleanten müssen ein Anwaltsdiplom vorweisen. Inhaber eines Lizentiats, Masters oder Doktorats der Rechte oder eines
 gleichwertigen akademischen Titels sind wählbar, wenn sie den Nachweis
 einer hinreichenden praktischen Erfahrung erbringen.
 3
 
-Die Rekurskommission legt ihre Organisation und Funktionsweise in einem Reglement fest.
+Die Rekurskommission legt ihre Organisation und Funktionsweise in einem
+Reglement fest.
 4
 
+10
+
+173.7
 Art. 34
 
 Kanzlei
 
-Der Präsident der Rekurskommission kann einen juristischen Schreiber
-mit der Behandlung einer bestimmten Sache beauftragen.
+Der Präsident der Rekurskommission kann einen juristischen Schreiber mit
+der Behandlung einer bestimmten Sache beauftragen.
 1
 
 Art. 35
@@ -662,16 +655,12 @@ Art. 37
 
 Budget - Jahresrechnung
 
-Der Justizrat unterbreitet dem Grossen Rat über den Staatsrat seinen
-Budgetentwurf.
+Der Justizrat unterbreitet dem Grossen Rat über den Staatsrat seinen Budgetentwurf.
 1
 
-11
-
-173.7
-Im Falle von Meinungsverschiedenheiten zwischen dem Staatsrat und
-dem Justizrat kann letzterer über seinen Präsidenten direkt an den
-Grossen Rat gelangen. Der Präsident des Justizrates kann ermächtigt werden, mit beratender Stimme an den Sitzungen des Grossen Rates teilzunehmen.
+Im Falle von Meinungsverschiedenheiten zwischen dem Staatsrat und dem
+Justizrat kann letzterer über seinen Präsidenten direkt an den Grossen Rat
+gelangen. Der Präsident des Justizrates kann ermächtigt werden, mit beratender Stimme an den Sitzungen des Grossen Rates teilzunehmen.
 2
 
 Die Jahresrechnung untersteht der Kontrolle des kantonalen Finanzinspektorates, soweit es die Oberaufsicht des Grossen Rates verlangt.
@@ -685,8 +674,12 @@ Der Justizrat legt dem Grossen Rat seinen jährlichen Tätigkeitsbericht auf
 die Junisession hin vor.
 1
 
-Zudem erstattet er ihm jedes Mal Bericht, wenn die Situation dies verlangt.
+11
+
+173.7
 2
+
+Zudem erstattet er ihm jedes Mal Bericht, wenn die Situation dies verlangt.
 
 Die Justizkommission prüft die an den Grossen Rat gerichteten Berichte
 des Justizrates. Der Präsident des Justizrates stellt seinen Bericht vor und
@@ -699,7 +692,8 @@ Informationsrecht der Justizkommission
 
 Die Bestimmungen des GORBG zum Informationsrecht im Rahmen der
 Beziehungen zwischen den parlamentarischen Kommissionen und dem
-Staatsrat gelten analog für die Beziehungen zwischen der Justizkommission und dem Justizrat.
+Staatsrat gelten analog für die Beziehungen zwischen der Justizkommission
+und dem Justizrat.
 1
 
 Art. 40
@@ -714,17 +708,16 @@ Art. 41
 
 Beziehungen zu einer parlamentarischen Untersuchungskommission
 
-Setzt der Grosse Rat aufgrund schwerer Vorkommnisse in der Rechtspflege eine Untersuchungskommission ein, kann der Präsident des Justizrates an den Beratungen der Kommission mit beratender Stimme teilnehmen.
+Setzt der Grosse Rat aufgrund schwerer Vorkommnisse in der Rechtspflege eine Untersuchungskommission ein, kann der Präsident des Justizrates
+an den Beratungen der Kommission mit beratender Stimme teilnehmen.
 1
 
-12
-
-173.7
 Art. 42
 
 Meinungsaustausch
 
-Der Justizrat kann sich regelmässig mit der Justizkommission über aktuelle Fragen zu den Gerichtsbehörden austauschen.
+Der Justizrat kann sich regelmässig mit der Justizkommission über aktuelle
+Fragen zu den Gerichtsbehörden austauschen.
 1
 
 7.2 Beziehungen zu den Gerichtsbehörden und der Staatsanwaltschaft
@@ -732,12 +725,13 @@ Art. 43
 
 Grundsatz
 
-Die Beziehungen des Justizrates zu den Gerichtsbehörden und der
-Staatsanwaltschaft werden hauptsächlich durch die Bestimmungen des
-vorliegenden Gesetzes zur administrativen Aufsicht, zur disziplinarischen
-Aufsicht und zur Mitarbeit bei den richterlichen Wahlen geregelt.
+Die Beziehungen des Justizrates zu den Gerichtsbehörden und der Staatsanwaltschaft werden hauptsächlich durch die Bestimmungen des vorliegenden Gesetzes zur administrativen Aufsicht, zur disziplinarischen Aufsicht
+und zur Mitarbeit bei den richterlichen Wahlen geregelt.
 1
 
+12
+
+173.7
 Art. 44
 
 Jährliche Tätigkeitsberichte
@@ -746,8 +740,7 @@ Dem Justizrat werden die jährlichen Tätigkeitsberichte der Gerichtsbehörden u
 1
 
 Vorbehalten bleiben die Gesetzesbestimmungen, die dem Kantonsgericht
-und dem Generalstaatsanwalt vorschreiben, diese Berichte über den
-Staatsrat an den Grossen Rat zu richten.
+und dem Generalstaatsanwalt vorschreiben, diese Berichte über den Staatsrat an den Grossen Rat zu richten.
 2
 
 Art. 45
@@ -766,20 +759,18 @@ Art. 46
 
 Grundsatz
 
-Die Kantonsrichter und die Staatsanwälte, die Mitglied des Büros der
-Staatsanwaltschaft sind, werden auf Vorschlag Justizkommission und aufgrund eines Berichts des Justizrates vom Grossen Rat gewählt. Vom
-Grossen Rat wählbar sind alle form- und fristgerecht beim Justizrat eingereichten Kandidaturen.
+Die Kantonsrichter, Beisitzer und Staatsanwälte, die Mitglied des Büros der
+Staatsanwaltschaft sind, werden auf Vorschlag der Justizkommission und
+aufgrund eines Berichts des Justizrates vom Grossen Rat gewählt. Vom
+Grossen Rat wählbar sind alle form- und fristgerecht beim Justizrat eingereichten Kandidaturen. *
 1
 
-13
-
-173.7
 Art. 47
 
 Verfahren
 
-Im Vorfeld einer Wahl schreibt der Justizrat die vakante Stelle im Amtsblatt und den wichtigen Tageszeitungen aus. Er kann die Stelle zudem auf
-anderem Wege ausschreiben.
+Im Vorfeld einer Wahl schreibt der Justizrat die vakante Stelle im Amtsblatt
+und den wichtigen Tageszeitungen aus. Er kann die Stelle zudem auf anderem Wege ausschreiben.
 1
 
 In der Anzeige wird angegeben, dass die Bewerbungen innert einer Frist
@@ -791,6 +782,12 @@ Bei der Prüfung der Bewerbungen übernimmt der Justizrat folgende Aufgaben:
 
 a)
 
+er prüft, ob die Wählbarkeitsvoraussetzungen gemäss RPflG sowie die
+Anforderungen an den Leumund und die Zahlungsfähigkeit in Zusammenhang mit dem Amt erfüllt sind;
+
+13
+
+173.7
 b)
 c)
 d)
@@ -799,8 +796,6 @@ e)
 
 14
 
-er prüft, ob die Wählbarkeitsvoraussetzungen gemäss RPflG sowie
-die Anforderungen an den Leumund und die Zahlungsfähigkeit in Zusammenhang mit dem Amt erfüllt sind;
 er überprüft den Einfluss jeder Bewerbung auf das Erfordernis der repräsentativen Vertretung gemäss RPflG;
 er bewertet die Bewerbungen;
 er hört die Kandidaten an, die aufgrund der Dossiers in die engere
@@ -811,21 +806,36 @@ Die Justizkommission unterbreitet ihre Vorschläge dem Grossen Rat.
 
 173.7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdat
+um
 13.09.2019
+11.03.2022
+11.03.2022
 
 Inkrafttreten
-01.09.2020
 
 Element
-Erlass
 
 Änderung
-Erstfassung
 
 Quelle Publikation
+
+01.09.2020
+01.01.2023
+01.01.2023
+
+Erlass
+Art. 33 Abs. 2, a)
+Art. 46 Abs. 1
+
+Erstfassung
+geändert
+geändert
+
 RO/AGS 2020-054
+RO/AGS 2022-102
+RO/AGS 2022-102
 
 15
 
@@ -834,17 +844,31 @@ RO/AGS 2020-054
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 33 Abs. 2, a)
+Art. 46 Abs. 1
 
 16
 
-Beschluss
+Beschlussdat
+um
 13.09.2019
+11.03.2022
+11.03.2022
 
 Inkrafttreten
-01.09.2020
 
 Änderung
-Erstfassung
 
 Quelle Publikation
+
+01.09.2020
+01.01.2023
+01.01.2023
+
+Erstfassung
+geändert
+geändert
+
 RO/AGS 2020-054
+RO/AGS 2022-102
+RO/AGS 2022-102
