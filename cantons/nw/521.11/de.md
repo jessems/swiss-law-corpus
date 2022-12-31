@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1008/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Steuern des Kantons und der Gemeinden
 
 (Steuerverordnung, StV)
 
-vom 19.12.2000 (Stand 01.01.2022)
+vom 19.12.2000 (Stand 01.01.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -584,15 +584,20 @@ beschliesst:
 
 ###### § 75 Verwaltungskosten
 
-<sup>1</sup> Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren und Bussen dem Gesamtsteuerertrag des Kantons und der Gemeinden belastet. \*
+<sup>1</sup> Die Verwaltungskosten für die Erhebung und den Bezug von Steuern und Feuerwehrersatzabgaben werden beim Kanton erfasst. Sie werden den verschiedenen Körperschaften belastet. \*
 
 <sup>2</sup> Die Verwaltungskosten beinhalten:
 
-- 1. \* die Personal- und Sachkosten des kantonalen Steueramtes;
-- 2. den Kostenanteil des Amtes für Informatik;
-- 3. den Kostenanteil des Grundbuchamtes;
-- 4. den Kostenanteil der Finanzverwaltung;
-- 5. eine leistungsbezogene Entschädigung der politischen Gemeinden für die Führung der Gemeindesteuerämter.
+- 1. \* die Nettoaufwendungen des Kantonalen Steueramtes gemäss der Erfolgsrechnung ohne Ausgleichskonto Steuerverwaltungskosten;
+- 2. \* die Entschädigung des Kantons an die politischen Gemeinden für die Führung der Gemeindesteuerämter.
+- 3.–5. \* …
+
+<sup>3</sup> Die Verwaltungskosten werden aufgeteilt: \*
+
+- 1. zu einem Sechstel zulasten des Kantons, zuzüglich seines Anteils gemäss Ziff. 2;
+- 2. zu fünf Sechsteln zulasten der Körperschaften.
+
+<sup>4</sup> Der Regierungsrat legt die Aufteilung des Anteils von fünf Sechsteln unter den Körperschaften in einem Beschluss fest. \*
 
 ## 6.2 Allgemeine Verfahrensgrundsätze
 
@@ -943,9 +948,9 @@ beschliesst:
 
 <sup>1</sup> Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozent.
 
-<sup>2</sup> Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte Steuern gemäss § 83 beträgt 0 Prozent. \*
+<sup>2</sup> Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte Steuern gemäss § 83 beträgt 0.1 Prozent. \*
 
-<sup>3</sup> Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern, Gebühren und Bussen gemäss § 84 beträgt 0 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. \*
+<sup>3</sup> Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern, Gebühren und Bussen gemäss § 84 beträgt 0.1 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. \*
 
 ## A1.9 Quellensteuern
 
@@ -960,18 +965,16 @@ beschliesst:
 <sup>1</sup> Der Abzug für Versicherungsprämien wird in folgendem Ausmass angerechnet:
 
 - 1. AHV/IV/EO-Beiträge:
-- 2. Beiträge an die Arbeitslosenkasse:
-  -  bis Fr. 148'200.–:
-  -  ab Fr. 148'201.–:
+- 2. \* Beiträge an die Arbeitslosenkasse:
 - 3. Beiträge an die Nichtberufsunfallversicherung:
-- 4. Berufliche Vorsorge:
+- 4. \* Berufliche Vorsorge:
 - 5. Prämien für Krankenkassen, Unfall- und Lebensversicherungen:
   -  Ledige:
   -  Verheiratete:
 
 ###### § A1-21 \* Abzüge für Familienlasten
 
-<sup>1</sup> Der Abzug für Familienlasten beträgt Fr. 6'000.– für den Kinderabzug und Fr. 3'000.– für den Eigenbetreuungsabzug.
+<sup>1</sup> Der Abzug für Familienlasten beträgt Fr. 6'000.– für den Kinderabzug und Fr. 3'100.– für den Eigenbetreuungsabzug. \*
 
 ###### § A1-22 \* Tarifcode G
 
@@ -998,7 +1001,7 @@ beschliesst:
 
 ###### § A1-23 \* Steuerfuss
 
-<sup>1</sup> Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2020 ein Steuerfuss von 4.97 Einheiten zugrunde gelegt.
+<sup>1</sup> Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2022 ein Steuerfuss von 4.90 Einheiten zugrunde gelegt. \*
 
 ###### § A1-24 \* Quellensteuertarife
 
@@ -1132,6 +1135,24 @@ A 2000, 1807
 | 01.12.2020 | 01.01.2021 | § A1-24 | totalrevidiert | A 2020, 2392 |
 | 30.11.2021 | 01.01.2022 | § A1-18 Abs. 2 | geändert | A 2021, 2212 |
 | 30.11.2021 | 01.01.2022 | § A1-18 Abs. 3 | geändert | A 2021, 2212 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 1 | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 2, 1. | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 2, 2. | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 2, 3. | aufgehoben | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 2, 4. | aufgehoben | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 2, 5. | aufgehoben | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 3 | eingefügt | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § 75 Abs. 4 | eingefügt | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-18 Abs. 2 | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-18 Abs. 3 | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-20 Abs. 1, 2. | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-20 Abs. 1, 2., a) | aufgehoben | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-20 Abs. 1, 2., b) | aufgehoben | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-20 Abs. 1, 4. | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-20 Abs. 1, 5., a) | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-20 Abs. 1, 5., b) | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-21 Abs. 1 | geändert | 2022-037 |
+| 13.12.2022 | 01.01.2023 | § A1-23 Abs. 1 | geändert | 2022-037 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1201,7 +1222,15 @@ A 2000, 1807
 | § 74a | 31.10.2006 | 01.01.2007 | eingefügt | A 2006, 1894 |
 | § 74a | 16.11.2010 | 01.01.2011 | aufgehoben | A 2010, 2003 |
 | § 75 Abs. 1 | 31.10.2006 | 01.01.2007 | geändert | A 2006, 1894 |
+| § 75 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
 | § 75 Abs. 2, 1. | 06.12.2011 | 01.01.2012 | geändert | A 2011, 1659 |
+| § 75 Abs. 2, 1. | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
+| § 75 Abs. 2, 2. | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
+| § 75 Abs. 2, 3. | 13.12.2022 | 01.01.2023 | aufgehoben | 2022-037 |
+| § 75 Abs. 2, 4. | 13.12.2022 | 01.01.2023 | aufgehoben | 2022-037 |
+| § 75 Abs. 2, 5. | 13.12.2022 | 01.01.2023 | aufgehoben | 2022-037 |
+| § 75 Abs. 3 | 13.12.2022 | 01.01.2023 | eingefügt | 2022-037 |
+| § 75 Abs. 4 | 13.12.2022 | 01.01.2023 | eingefügt | 2022-037 |
 | § 76 Abs. 1, 4. | 02.09.2008 | 01.10.2008 | geändert | A 2008, 1835 |
 | § 76 Abs. 1, 6. | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
 | § 77a | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
@@ -1245,18 +1274,28 @@ A 2000, 1807
 | § A1-18 | 05.12.2017 | 01.01.2018 | totalrevidiert | A 2017,2140 |
 | § A1-18 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
 | § A1-18 Abs. 2 | 30.11.2021 | 01.01.2022 | geändert | A 2021, 2212 |
+| § A1-18 Abs. 2 | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
 | § A1-18 Abs. 3 | 30.11.2021 | 01.01.2022 | geändert | A 2021, 2212 |
+| § A1-18 Abs. 3 | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
 | § A1-19 | 16.11.2010 | 01.01.2011 | totalrevidiert | A 2010, 2003 |
 | § A1-20 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
 | § A1-20 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-20 Abs. 1, 2. | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
+| § A1-20 Abs. 1, 2., a) | 13.12.2022 | 01.01.2023 | aufgehoben | 2022-037 |
+| § A1-20 Abs. 1, 2., b) | 13.12.2022 | 01.01.2023 | aufgehoben | 2022-037 |
+| § A1-20 Abs. 1, 4. | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
+| § A1-20 Abs. 1, 5., a) | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
+| § A1-20 Abs. 1, 5., b) | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
 | § A1-21 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
 | § A1-21 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-21 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
 | § A1-22 | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
 | § A1-23 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
 | § A1-23 | 17.12.2007 | 01.01.2008 | totalrevidiert | A 2008, 7 |
 | § A1-23 | 25.11.2008 | 01.01.2009 | totalrevidiert | A 2008, 2379 |
 | § A1-23 | 06.12.2011 | 01.01.2012 | totalrevidiert | A 2011, 1659 |
 | § A1-23 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-23 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
 | § A1-24 | 06.12.2011 | 01.01.2012 | totalrevidiert | A 2011, 1659 |
 | § A1-24 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
 
