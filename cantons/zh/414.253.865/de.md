@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.865"
 title: "Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/414.253.865-108.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.865-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24015"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -100,9 +100,9 @@ Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des 
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 12 Titel
+###### § 12[^8] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Accounting and Controlling» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Accounting and Controlling» abgeschlossen.
 
 ###### § 13 Abschluss des Studiums
 
@@ -114,7 +114,7 @@ Der Mastertitel wird vergeben, wenn a.[^4] alle erforderlichen Pflichtmodule bes
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 15[^8] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 15[^9] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -131,7 +131,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang Accounting and Controll
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -148,5 +148,6 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^5]: Fassung gemäss B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In Kraft seit 1. April 2017.
 [^6]: Aufgehoben durch B vom 23. August 2018 (OS 74, 40; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^7]: Fassung gemäss B vom 22. August 2019 (OS 75, 53; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^8]: Eingefügt durch B vom 22. August 2019 (OS 75, 53; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^9]: Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^8]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 522; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^9]: Eingefügt durch B vom 22. August 2019 (OS 75, 53; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^10]: Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In Kraft seit 1. April 2017.
