@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "805.120"
-title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
+title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/2994/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3187/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "lexwork"
 ---
 
 805.120
 
-Beschluss<br>betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen
+Beschluss<br>über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen
 
-vom 01.12.2021 (Stand 01.01.2022)
+vom 21.12.2022 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,54 +38,94 @@ beschliesst:
 - a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege, und
 - b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
-###### Art. 2 Fakturierbare Kosten 2022
+###### Art. 2 Fakturierbare Kosten 2023
 
 <sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
-- c) bei einem Pflegebedarf von 41 bis 60 Minuten:
-- d) bei einem Pflegebedarf von 61 bis 80 Minuten:
-- e) bei einem Pflegebedarf von 81 bis 100 Minuten:
-- f) bei einem Pflegebedarf von 101 bis 120 Minuten:
-- g) bei einem Pflegebedarf von 121 bis 140 Minuten:
-- h) bei einem Pflegebedarf von 141 bis 160 Minuten:
-- i) bei einem Pflegebedarf von 161 bis 180 Minuten:
-- j) bei einem Pflegebedarf von 181 bis 200 Minuten:
-- k) bei einem Pflegebedarf von 201 bis 220 Minuten:
-- l) bei einem Pflegebedarf von mehr als 220 Minuten:
+- c) \* bei einem Pflegebedarf von 41 bis 60 Minuten:
+- d) \* bei einem Pflegebedarf von 61 bis 80 Minuten:
+- e) \* bei einem Pflegebedarf von 81 bis 100 Minuten:
+- f) \* bei einem Pflegebedarf von 101 bis 120 Minuten:
+- g) \* bei einem Pflegebedarf von 121 bis 140 Minuten:
+- h) \* bei einem Pflegebedarf von 141 bis 160 Minuten:
+- i) \* bei einem Pflegebedarf von 161 bis 180 Minuten:
+- j) \* bei einem Pflegebedarf von 181 bis 200 Minuten:
+- k) \* bei einem Pflegebedarf von 201 bis 220 Minuten:
+- l) \* bei einem Pflegebedarf von mehr als 220 Minuten:
 
-###### Art. 3 Restbeitrag 2022
+###### Art. 3 Restbeitrag 2023
 
 <sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
-- c) bei einem Pflegebedarf von 41 bis 60 Minuten:
-- d) bei einem Pflegebedarf von 61 bis 80 Minuten:
-- e) bei einem Pflegebedarf von 81 bis 100 Minuten:
-- f) bei einem Pflegebedarf von 101 bis 120 Minuten:
-- g) bei einem Pflegebedarf von 121 bis 140 Minuten:
-- h) bei einem Pflegebedarf von 141 bis 160 Minuten:
-- i) bei einem Pflegebedarf von 161 bis 180 Minuten:
-- j) bei einem Pflegebedarf von 181 bis 200 Minuten:
-- k) bei einem Pflegebedarf von 201 bis 220 Minuten:
-- l) bei einem Pflegebedarf von mehr als 220 Minuten:
+- c) \* bei einem Pflegebedarf von 41 bis 60 Minuten:
+- d) \* bei einem Pflegebedarf von 61 bis 80 Minuten:
+- e) \* bei einem Pflegebedarf von 81 bis 100 Minuten:
+- f) \* bei einem Pflegebedarf von 101 bis 120 Minuten:
+- g) \* bei einem Pflegebedarf von 121 bis 140 Minuten:
+- h) \* bei einem Pflegebedarf von 141 bis 160 Minuten:
+- i) \* bei einem Pflegebedarf von 161 bis 180 Minuten:
+- j) \* bei einem Pflegebedarf von 181 bis 200 Minuten:
+- k) \* bei einem Pflegebedarf von 201 bis 220 Minuten:
+- l) \* bei einem Pflegebedarf von mehr als 220 Minuten:
 
 ###### Art. 4 Schlussbestimmungen
 
 <sup>1</sup> Das für die Gesundheit zuständigen Departements wird mit der Ausführung dieses Beschlusses beauftragt.
 
-CSW RO/AGS 2021-166
+CSW RO/AGS 2022-109
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 01.12.2021 | 01.01.2022 | Erlass | Erstfassung | RO/AGS 2021-166 |
+| 21.12.2022 | 01.01.2023 | Erlass | Erstfassung | RO/AGS 2022-109 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, i) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, j) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, k) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 Abs. 1, l) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, d) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, e) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, g) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, i) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, j) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, k) | geändert | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2023-028 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 01.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-166 |
+| Erlass | 21.12.2022 | 01.01.2023 | Erstfassung | RO/AGS 2022-109 |
+| Art. 2 Abs. 1, c) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, d) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, e) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, f) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, g) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, h) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, i) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, j) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, k) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 2 Abs. 1, l) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, c) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, d) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, e) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, f) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, g) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, h) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, i) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, j) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, k) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |
+| Art. 3 Abs. 1, l) | 01.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-028 |

@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "805.120"
-title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
+title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/2994/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3187/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les structures de soins de jour ou de nuit
 
-du 01.12.2021 (état 01.01.2022)
+du 21.12.2022 (état 01.01.2023)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -38,54 +38,94 @@ arrête:
 - a) les coûts facturables pour les prestations de soins au sens de l’article 21 alinéa 2 de l’ordonnance sur la planification et le financement des soins de longue durée, et
 - b) les contributions résiduelles des pouvoirs publics aux coûts des soins pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3 et 4 de l’ordonnance sur la planification et le financement des soins de longue durée.
 
-###### Art. 2 Coûts facturables 2022
+###### Art. 2 Coûts facturables 2023
 
 <sup>1</sup> Pour les structures de soins de jour ou de nuit, les coûts facturables pour les prestations de soins s’élèvent, par jour, à:
 
 - a) jusqu’à 20 minutes de soins requis:
 - b) de 21 à 40 minutes de soins requis:
-- c) de 41 à 60 minutes de soins requis:
-- d) de 61 à 80 minutes de soins requis:
-- e) de 81 à 100 minutes de soins requis:
-- f) de 101 à 120 minutes de soins requis:
-- g) de 121 à 140 minutes de soins requis:
-- h) de 141 à 160 minutes de soins requis:
-- i) de 161 à 180 minutes de soins requis:
-- j) de 181 à 200 minutes de soins requis:
-- k) de 201 à 220 minutes de soins requis:
-- l) plus de 220 minutes de soins requis:
+- c) \* de 41 à 60 minutes de soins requis:
+- d) \* de 61 à 80 minutes de soins requis:
+- e) \* de 81 à 100 minutes de soins requis:
+- f) \* de 101 à 120 minutes de soins requis:
+- g) \* de 121 à 140 minutes de soins requis:
+- h) \* de 141 à 160 minutes de soins requis:
+- i) \* de 161 à 180 minutes de soins requis:
+- j) \* de 181 à 200 minutes de soins requis:
+- k) \* de 201 à 220 minutes de soins requis:
+- l) \* plus de 220 minutes de soins requis:
 
-###### Art. 3 Contributions résiduelles 2022
+###### Art. 3 Contributions résiduelles 2023
 
 <sup>1</sup> Pour les structures de soins de jour ou de nuit, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 
 - a) jusqu’à 20 minutes de soins requis:
 - b) de 21 à 40 minutes de soins requis:
-- c) de 41 à 60 minutes de soins requis:
-- d) de 61 à 80 minutes de soins requis:
-- e) de 81 à 100 minutes de soins requis:
-- f) de 101 à 120 minutes de soins requis:
-- g) de 121 à 140 minutes de soins requis:
-- h) de 141 à 160 minutes de soins requis:
-- i) de 161 à 180 minutes de soins requis:
-- j) de 181 à 200 minutes de soins requis:
-- k) de 201 à 220 minutes de soins requis:
-- l) plus de 220 minutes de soins requis:
+- c) \* de 41 à 60 minutes de soins requis:
+- d) \* de 61 à 80 minutes de soins requis:
+- e) \* de 81 à 100 minutes de soins requis:
+- f) \* de 101 à 120 minutes de soins requis:
+- g) \* de 121 à 140 minutes de soins requis:
+- h) \* de 141 à 160 minutes de soins requis:
+- i) \* de 161 à 180 minutes de soins requis:
+- j) \* de 181 à 200 minutes de soins requis:
+- k) \* de 201 à 220 minutes de soins requis:
+- l) \* plus de 220 minutes de soins requis:
 
 ###### Art. 4 Dispositions finales
 
 <sup>1</sup> Le département en charge de la santé est chargé de l’exécution du présent arrêté.
 
-RCV RO/AGS 2021-166
+RCV RO/AGS 2022-109
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 01.12.2021 | 01.01.2022 | Acte législatif | première version | RO/AGS 2021-166 |
+| 21.12.2022 | 01.01.2023 | Acte législatif | première version | RO/AGS 2022-109 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, c) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, d) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, e) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, f) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, g) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, h) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, i) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, j) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, k) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 2 al. 1, l) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, c) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, d) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, e) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, f) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, g) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, h) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, i) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, j) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, k) | modifié | RO/AGS 2023-028 |
+| 01.03.2023 | 01.01.2023 | Art. 3 al. 1, l) | modifié | RO/AGS 2023-028 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 01.12.2021 | 01.01.2022 | première version | RO/AGS 2021-166 |
+| Acte législatif | 21.12.2022 | 01.01.2023 | première version | RO/AGS 2022-109 |
+| Art. 2 al. 1, c) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, d) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, e) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, f) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, g) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, h) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, i) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, j) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, k) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 2 al. 1, l) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, c) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, d) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, e) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, f) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, g) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, h) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, i) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, j) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, k) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
+| Art. 3 al. 1, l) | 01.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-028 |
