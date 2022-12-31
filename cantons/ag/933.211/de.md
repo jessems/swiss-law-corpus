@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/193767/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "pdf"
 ---
@@ -14,13 +14,15 @@ format: "pdf"
 Verordnung
 zum Jagdgesetz des Kantons Aargau (Jagdverordnung des
 Kantons Aargau, AJSV)
-Vom 23. September 2009 (Stand 1. September 2017)
+Vom 23. September 2009 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 5, 8 Abs. 3, 10, 11 Abs. 3 und 4, 14 Abs. 2, 16 Abs. 2, 17
 Abs. 2, 19 Abs. 2, 22, 25 Abs. 2, 28 Abs. 1 und 36 Abs. 4 des Einführungsgesetzes
 zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel
-(Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009 1),
+(Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009 1) sowie § 2 Abs. 1
+des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November
+1977 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -35,13 +37,15 @@ Fischerei (Fachstelle), oder eine andere Stelle als zuständig bezeichnet wird.
 Die Jagdprüfungskommission besteht aus fünf bis sieben Prüfungsexpertinnen und
 Prüfungsexperten. Für jedes Mitglied wird eine Stellvertretung gewählt. Die Fachstelle ist in der Kommission mit einer Person vertreten.
 3
-Die Jagdkommission besteht aus maximal 10 Mitgliedern. Bei der Wahl werden die
-Interessen von Jagd, Land- und Waldwirtschaft, Natur- und Tierschutz sowie der
+Die Jagdkommission besteht aus maximal 10 Mitgliedern. Bei der Wahl werden
+die Interessen von Jagd, Land- und Waldwirtschaft, Natur- und Tierschutz sowie der
 Gemeinden berücksichtigt.
 
 1)
+2)
 
 SAR 933.200
+SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
 2009 S. 322
@@ -165,8 +169,8 @@ Ist die Jagdprüfung nicht bestanden, kann eine erneute Anmeldung erst nach Abla
 Jagdprüfung; Rechtsmittel und Gebühren
 (§ 10 AJSG)
 1
-Wer die Jagdprüfung nicht bestanden hat, kann innert 10 Tagen nach Eröffnung des
-Ergebnisses einen schriftlichen Prüfungsentscheid verlangen.
+Wer die Jagdprüfung nicht bestanden hat, kann innert 10 Tagen nach Eröffnung
+des Ergebnisses einen schriftlichen Prüfungsentscheid verlangen.
 2
 Gegen den Prüfungsentscheid der Jagdprüfungskommission kann innert 30 Tagen
 nach Zustellung beim Regierungsrat Beschwerde geführt werden.
@@ -198,8 +202,7 @@ gemäss § 12 erbracht ist.
 5
 Die Gebühren betragen:
 a)
-Jahresjagdpass: Fr. 400.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau
-Fr. 200.–,
+Jahresjagdpass: Fr. 400.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 200.–,
 b)
 Mehrtagesjagdpass für sechs Tage: Fr. 200.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 100.– ,
 c)
@@ -223,8 +226,7 @@ Jagdgäste aus.
 Nachweis Schiessfertigkeit
 (§ 8 AJSG)
 1
-Der Nachweis der Schiessfertigkeit ist jedes Jahr zu erbringen. Er ist gültig bis
-Ende des folgenden Kalenderjahrs. *
+Der Nachweis der Schiessfertigkeit ist jedes Jahr zu erbringen. Er ist gültig bis Ende des folgenden Kalenderjahrs. *
 2
 Es gelten die Anforderungen des eidgenössischen Treffsicherheitsnachweises. *
 3
@@ -240,23 +242,21 @@ Abschussplanungen
 (§§ 14, 15 AJSG)
 1
 Die Jagdgesellschaften vereinbaren gestützt auf Wildbestandserhebungen mit den
-betroffenen Gemeinden und Forstrevieren alle zwei Jahre eine Abschussplanung
-beim Rehwild und stellen der Fachstelle eine Kopie der Vereinbarung zu. Kommt
-keine Vereinbarung zustande oder widerspricht die Vereinbarung kantonalen Richtlinien, entscheidet die Fachstelle über die Abschussplanung.
+betroffenen Forstrevieren alle zwei Jahre eine Abschussplanung beim Rehwild und
+stellen der Fachstelle eine Kopie der Vereinbarung zu. Kommt keine Vereinbarung
+zustande oder widerspricht die Vereinbarung kantonalen Richtlinien, entscheidet die
+Fachstelle über die Abschussplanung. *
 2
-Die Fachstelle legt die kantonsweit abzustimmenden Massnahmen zur Beeinflussung der Bestandesentwicklung, insbesondere für Wildschwein, Rothirsch, Gämse
-und Kormoran fest.
+Die Fachstelle legt die kantonsweit abzustimmenden Massnahmen zur Beeinflussung der Bestandsentwicklung, insbesondere für Wildschwein, Rothirsch, Gämse
+und Kormoran, in betreffenden Massnahmenplänen fest. *
 § 14
 
 Jagdzeiten
 (14 AJSG)
 1
 Für das Rehwild gelten die folgenden Jagdzeiten:
-a)
-Rehbock vom 1. Mai bis 31. Dezember,
-b)
-Schmalreh und Galtgeiss vom 1. Mai bis 15. Juni sowie vom 1. September bis
-31. Dezember,
+a) * Rehbock, Schmalreh und Galtgeiss vom 1. Mai bis 31. Dezember,
+b) * …
 c)
 Rehgeiss und Rehkitz vom 1. September bis 31. Dezember.
 2
@@ -306,40 +306,49 @@ Für den Fangschuss aus naher Distanz sind Faustfeuerwaffen und Einsatzpatronen
 in Flinten (Mindestkaliber .22) gestattet.
 6
 Die Verwendung von Bleischrot für die Wasserjagd ist verboten.
+6bis
+Die Fachstelle kann die Verwendung verbotener Hilfsmittel gemäss Artikel 3 der
+Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV) vom 29. Februar 1988 1) ausnahmsweise bewilligen. *
 7
 Im Übrigen gelten die bundesrechtlichen Bestimmungen bezüglich verbotener
 Hilfsmittel.
+
+1)
+
+6
+
+SR 922.01
+
+933.211
 § 17
 
 Verwendung von Jagdhunden
 (§ 14 AJSG)
 1
 Auf der Jagd sind zum Aufstöbern, zur Baujagd, zum Vorstehen, zur Nachsuche
-und zum Apportieren nur geeignete und eingeübte Hunde zu verwenden.
-
-6
-
-933.211
+und zum Apportieren nur geeignete Jagdhunde zu verwenden. *
 2
-
-Als Stöberhunde sind ausser Deutschen Wachtelhunden, Spaniels,
-Laufhunden/Bracken nur Jagdhunde mit einer Risthöhe bis 42 cm zugelassen. Diese
-Einschränkung gilt nicht für die Wasserjagd.
+Als Stöberhunde sind ausser Deutschen Wachtelhunden, Spaniels, Laufhunden/
+Bracken nur Jagdhunde mit einer Risthöhe bis 42 cm zugelassen. Diese Einschränkung gilt nicht für die Wasserjagd.
 3
 Die Verwendung von spur- und fährtenlauten Stöberhunden ist vom 1. Oktober bis
-31. Dezember erlaubt. Für die Wasserjagd können Jagdhunde vom 1. September bis
-Ende Februar eingesetzt werden. *
+31. Dezember erlaubt. Für die Wasserjagd und die Verlorensuche müssen geprüfte
+Apportierhunde eingesetzt werden. *
 4
-Die Baujagd ist nur mit einem am Kunstbau eingeübten Bodenhund zulässig.
+Die Baujagd ist nur mit einem am Kunstbau geprüften Bodenhund zulässig. *
 5
-Jeder Jagdgesellschaft muss für die Nachsuche jederzeit ein nach schweizerischem
-Standard geprüfter Schweisshund zur Verfügung stehen.
+Für jedes beschossene oder verunfallte Wildtier, das nicht auf Sichtdistanz verendet ist, muss eine fachgerechte Nachsuche mit einem geprüften Nachsuchehund
+durchgeführt werden. *
+6
+Anerkannt sind Prüfungen und Nachweise gemäss schweizerischem Standard oder
+gemäss Reglementen mit vergleichbaren Anforderungen. *
 § 18
 
 Jagdstatistik
 (§ 15 AJSG)
 1
-Die Jagdgesellschaften melden der Fachstelle die jagdstatistischen Angaben des abgelaufenen Pachtjahrs bis spätestens 31. Januar des Folgejahrs.
+Die Jagdgesellschaften melden der Fachstelle die jagdstatistischen Angaben des
+abgelaufenen Pachtjahrs bis spätestens 31. Januar des Folgejahrs.
 2
 Die Jagdstatistik umfasst die für den Bund und den Kanton benötigten Angaben zu
 Abschüssen, Fallwild und Beständen der wichtigsten Wildtierarten.
@@ -363,15 +372,18 @@ Artenschutz
 Zusätzlich zu den bundesrechtlich geschützten Wildtierarten sind im Kanton Aargau geschützt:
 a)
 der Baummarder (Edelmarder),
+7
+
+933.211
 b)
 die Waldschnepfe.
 2
 Weibliche Wildschweine (Bachen) sind vom 1. April bis 30. September geschützt,
 solange sie laktierend sind. Leitbachen sind zu schonen. *
-
-7
-
-933.211
+3
+Das Füttern von Wildtieren ist verboten, ausser in kleinen Mengen bei der Singvogelfütterung und der Lockjagd gemäss § 15 Abs. 3. *
+4
+Die Bewilligung zur Haltung von einheimischen jagdbaren und geschützten Wildtieren wird durch die Fachstelle gemäss den Artikeln 6 und 6bis JSV erteilt. *
 § 21
 
 Schutz vor Störungen
@@ -405,30 +417,27 @@ Verhütungsmassnahmen (§ 21 AJSG)
 Massnahmen zur Verhütung von Wildschäden müssen zweckmässig und einer
 ordnungsgemässen Bewirtschaftung sowie Bejagung angepasst sein. Sie sollen dem
 Lebensraum, den Wechseln und den Fluchtwegen der Wildtiere Rechnung tragen.
-§ 24
-Selbsthilfemassnahmen (§ 22 AJSG)
-1 3)
-Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt, Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
 1)
 2)
-3)
 
 8
 
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 
 933.211
-2 1)
-
+§ 24
+Selbsthilfemassnahmen (§ 22 AJSG)
+1 1)
+Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt, Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
+2 2)
 Selbsthilfemassnahmen dürfen gegen folgende Wildtiere ergriffen werden:
 a)
 Dachs, Fuchs, Steinmarder, Marderhund und Waschbär (Haarraubwild),
 b) * Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube, Star und Amsel (Vögel).
-3 2)
-In Wohn- und Ökonomiegebäuden und deren nächster Umgebung (50 m), nicht
-aber im Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig. *
+3
+In Wohn- und Ökonomiegebäuden, mobilen Freilaufställen und deren nächster
+Umgebung (50 m), nicht aber im Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig. *
 4 3)
 In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-,
 Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im
@@ -436,8 +445,9 @@ Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
 5 4)
 Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz 4
 sind mit der zuständigen Jagdgesellschaft abzusprechen. *
-6 5)
-Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig.
+6
+Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig. Die Schonzeiten der jeweiligen Tierarten gemäss Artikel 5 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986 5), Artikel 3bis JSV und § 20
+dieser Verordnung sind dabei einzuhalten. *
 § 25
 Bagatellschaden (§ 23 AJSG)
 1 6)
@@ -446,11 +456,6 @@ Als Bagatellschaden gilt ein Schaden, der Fr. 150.– im Einzelfall nicht übers
 Abgeltung und Beiträge (§ 25 AJSG)
 1 7)
 Für Schäden, welche durch die gemäss Art. 13 Abs. 4 des Bundesgesetzes bestimmten, geschützten Wildtierarten verursacht werden, leistet der Kanton Abgeltungen.
-2 8)
-Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der
-Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des Zaun materials.
-3 9)
-Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
 
 1)
 2)
@@ -459,22 +464,25 @@ Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei deren
 5)
 6)
 7)
-8)
-9)
 
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+SR 922.0
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 
 9
 
 933.211
+2 1)
+
+Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der
+Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des Zaunmaterials.
+3 2)
+Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
+
 5. Jagdaufsicht
 § 27
 
@@ -499,8 +507,7 @@ e)
 Melde- und Koordinationsstelle bei Fragen und Problemen im Zusammenhang
 mit Wildtieren, insbesondere bei Unfällen mit Wildtieren.
 2
-Jagdaufseherinnen und Jagdaufseher nehmen an den Weiterbildungskursen gemäss
-§ 33 Abs. 1 AJSG teil.
+Jagdaufseherinnen und Jagdaufseher nehmen an den Aus- und Weiterbildungskursen gemäss § 33 Abs. 1 AJSG teil. *
 
 6. Bildung und Information
 § 28
@@ -511,6 +518,16 @@ Beiträge
 Das Departement kann an kantonale Organisationen für qualitativ gute und breit
 genutzte Ausbildungs- und Weiterbildungsangebote Beiträge gemäss § 33 Abs. 2
 AJSG leisten. Voraussetzung für die Entrichtung von Beiträgen ist der Abschluss einer Leistungsvereinbarung.
+
+1)
+2)
+
+10
+
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+
+933.211
 § 29
 
 Nachwuchsförderung
@@ -518,27 +535,45 @@ Nachwuchsförderung
 1
 Die Jagdgesellschaften fördern Kandidierende für die Jagdprüfung und ermöglichen ihnen den Jagdlehrgang im Revier.
 
-10
+6bis Gebühren *
+§ 29a * Wildunfälle
+1
+Jagdaufseherinnen und Jagdaufseher erheben für ihre bei Wildunfällen im
+Strassenverkehr erbrachten Leistungen von den Verursachenden eine Gebühr von
+pauschal Fr. 200.–.
 
-933.211
 7. Strafbestimmungen
 § 30
 
 Fehlabschüsse
 (§ 36 AJSG)
 1
-Ein Fehlabschuss gemäss § 36 Abs. 4 AJSG liegt nur vor, wenn im Rahmen der
-Wildschweinbejagung vom 1. April bis 30. September versehentlich eine laktierende
-Bache erlegt wird. *
+Ein Fehlabschuss gemäss § 36 Abs. 4 AJSG liegt nur vor, wenn *
+a) * im Rahmen der Wildschweinbejagung vom 1. April bis 30. September versehentlich eine laktierende Bache erlegt wird,
+b) * im Rahmen der Rehwildbejagung vom 1. Mai bis 31. August versehentlich eine laktierende Rehgeiss erlegt wird,
+c) * im Rahmen der Gams- und Rotwildbejagung versehentlich ein gemäss Massnahmenplan nicht freigegebenes Tier erlegt wird.
 2
 Die betreffende Jägerin oder der betreffende Jäger meldet Fehlabschüsse der Fachstelle innert zwei Arbeitstagen schriftlich. Die betreffende Jagdgesellschaft bestätigt
 mit ihrem Visum, dass sie von der Meldung Kenntnis genommen hat.
 3
-Bei einem Fehlabschuss ist dem Kanton ein Betrag von Fr. 80.– abzuliefern.
+Bei einem Fehlabschuss zahlt die fehlbare Person dem Kanton *
+a) * für ein Wildschwein
+Fr. 80.–,
+b) * für ein Reh
+Fr. 250.–,
+c) * für eine Gämse
+Fr. 300.–,
+d) * für einen Rothirsch
+Fr. 800.–.
+3bis
+Trophäen von Fehlabschüssen gehören dem Kanton und sind diesem abzuliefern. *
 4
 Das Departement kann wiederholte oder von der betreffenden Jagdgesellschaft
 nicht bestätigte Fehlabschüsse den kantonalen Strafverfolgungsbehörden zur Anzeige bringen.
 
+11
+
+933.211
 8. Schlussbestimmungen
 § 31
 Publikation, Inkrafttreten
@@ -560,10 +595,10 @@ Inkrafttreten: 1. Januar 2010 2)
 1)
 2)
 
+12
+
 SAR 933.200
 RRB vom 11. November 2009
-
-11
 
 933.211
 
@@ -589,8 +624,34 @@ Beschluss
 14.06.2017
 14.06.2017
 14.06.2017
-
-12
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 
 Inkrafttreten
 01.01.2011
@@ -613,6 +674,34 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 § 16 Abs. 1, lit. a)
@@ -635,6 +724,34 @@ Element
 § 24 Abs. 2, lit. b)
 § 24 Abs. 3
 § 30 Abs. 1
+Ingress
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14 Abs. 1, lit. a)
+§ 14 Abs. 1, lit. b)
+§ 16 Abs. 6bis
+§ 17 Abs. 1
+§ 17 Abs. 3
+§ 17 Abs. 4
+§ 17 Abs. 5
+§ 17 Abs. 6
+§ 20 Abs. 3
+§ 20 Abs. 4
+§ 24 Abs. 3
+§ 24 Abs. 6
+§ 27 Abs. 2
+Titel 6bis
+§ 29a
+§ 30 Abs. 1
+§ 30 Abs. 1, lit. a)
+§ 30 Abs. 1, lit. b)
+§ 30 Abs. 1, lit. c)
+§ 30 Abs. 3
+§ 30 Abs. 3, lit. a)
+§ 30 Abs. 3, lit. b)
+§ 30 Abs. 3, lit. c)
+§ 30 Abs. 3, lit. d)
+§ 30 Abs. 3bis
 
 Änderung
 geändert
@@ -657,6 +774,34 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2009 S. 337
@@ -679,77 +824,194 @@ AGS Fundstelle
 2017/6-02
 2017/6-02
 2017/6-02
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+
+13
 
 933.211
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 2 Abs. 2
 § 10 Abs. 2
 § 10 Abs. 3
 § 12 Abs. 1
 § 12 Abs. 2
 § 12 Abs. 3
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14 Abs. 1, lit. a)
+§ 14 Abs. 1, lit. b)
 § 15 Abs. 1
 § 16 Abs. 1
 § 16 Abs. 1, lit. a)
 § 16 Abs. 2
+§ 16 Abs. 6bis
+§ 17 Abs. 1
 § 17 Abs. 3
+§ 17 Abs. 3
+§ 17 Abs. 4
+§ 17 Abs. 5
+§ 17 Abs. 6
 § 19 Abs. 1
 § 20 Abs. 2
+§ 20 Abs. 3
+§ 20 Abs. 4
 § 21
 § 21 Abs. 3
 § 24 Abs. 2, lit. b)
 § 24 Abs. 3
+§ 24 Abs. 3
 § 24 Abs. 5
+§ 24 Abs. 6
 § 25 Abs. 1
+§ 27 Abs. 2
+Titel 6bis
+§ 29a
 § 30 Abs. 1
+§ 30 Abs. 1
+§ 30 Abs. 1, lit. a)
+§ 30 Abs. 1, lit. b)
+§ 30 Abs. 1, lit. c)
+§ 30 Abs. 3
+§ 30 Abs. 3, lit. a)
+§ 30 Abs. 3, lit. b)
+§ 30 Abs. 3, lit. c)
+§ 30 Abs. 3, lit. d)
+§ 30 Abs. 3bis
+
+14
 
 Beschluss
+21.09.2022
 14.06.2017
 14.06.2017
 14.06.2017
 14.06.2017
 14.06.2017
 14.06.2017
-14.06.2017
-14.06.2017
-23.09.2009
-14.06.2017
-14.06.2017
-14.06.2017
-14.06.2017
-14.06.2017
-14.06.2017
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 14.06.2017
 14.06.2017
 23.09.2009
+14.06.2017
+21.09.2022
+21.09.2022
+14.06.2017
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+14.06.2017
+14.06.2017
+21.09.2022
+21.09.2022
+14.06.2017
+14.06.2017
+14.06.2017
+14.06.2017
+21.09.2022
+23.09.2009
+21.09.2022
 17.12.2014
+21.09.2022
+21.09.2022
+21.09.2022
 14.06.2017
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
+21.09.2022
 
 Inkrafttreten
+01.01.2023
 01.09.2017
 01.09.2017
 01.09.2017
 01.09.2017
 01.09.2017
 01.09.2017
-01.09.2017
-01.09.2017
-01.01.2011
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.09.2017
 01.09.2017
 01.01.2011
+01.09.2017
+01.01.2023
+01.01.2023
+01.09.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.09.2017
+01.09.2017
+01.01.2023
+01.01.2023
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.01.2023
+01.01.2011
+01.01.2023
 01.01.2015
+01.01.2023
+01.01.2023
+01.01.2023
 01.09.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -759,10 +1021,22 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 Titel geändert
 eingefügt
 geändert
@@ -770,27 +1044,68 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2022/15-10
 2017/6-02
 2017/6-02
 2017/6-02
 2017/6-02
 2017/6-02
 2017/6-02
-2017/6-02
-2017/6-02
-2009 S. 337
-2017/6-02
-2017/6-02
-2017/6-02
-2017/6-02
-2017/6-02
-2017/6-02
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
 2017/6-02
 2017/6-02
 2009 S. 337
+2017/6-02
+2022/15-10
+2022/15-10
+2017/6-02
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2017/6-02
+2017/6-02
+2022/15-10
+2022/15-10
+2017/6-02
+2017/6-02
+2017/6-02
+2017/6-02
+2022/15-10
+2009 S. 337
+2022/15-10
 2014/6-22
+2022/15-10
+2022/15-10
+2022/15-10
 2017/6-02
-
-13
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
+2022/15-10
