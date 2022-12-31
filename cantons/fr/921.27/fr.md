@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/5996/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/7724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature
 
-du 09.07.1991 (version entrée en vigueur le 01.04.2019)
+du 09.07.1991 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -149,7 +149,7 @@ Arrête:
 
 <sup>4</sup> Les gardes-faune qui utilisent dans le cadre de leurs fonctions leur matériel informatique personnel pour exercer leur activité (travail de bureau) bénéficient de l'indemnité fixée à l'article 10b du présent règlement.
 
-<sup>5</sup> Les gardes-faune qui utilisent leur véhicule privé pour effectuer les déplacements nécessaires à l'accomplissement de leur travail touchent une indemnité kilométrique calculée selon le barème figurant dans l'annexe 2 du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex. appareils de pêche électrique, bacs à poissons) ou lorsque le véhicule tracte une remorque, l'indemnité kilométrique est de 89 centimes.
+<sup>5</sup> Les gardes-faune qui utilisent leur véhicule privé pour effectuer les déplacements nécessaires à l'accomplissement de leur travail touchent une indemnité kilométrique de 1 franc.
 
 ###### Art. 11b Gardes auxiliaires
 
@@ -224,6 +224,7 @@ BL/AGS 1991 f 332 / d 338
 | 02.04.2019 | Titre de l'acte | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 10b al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 17.01.2023 | Art. 11a al. 5 | modifié | 01.01.2023 | 2023_006 |
 
 # Tableau des modifications – Par article
 
@@ -282,5 +283,6 @@ BL/AGS 1991 f 332 / d 338
 | Art. 11a | introduit | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 11a | modifié | 08.07.2008 | 01.07.2008 | 2008_085 |
 | Art. 11a | modifié | 14.12.2010 | 01.01.2011 | 2010_142 |
+| Art. 11a al. 5 | modifié | 17.01.2023 | 01.01.2023 | 2023_006 |
 | Art. 11b | introduit | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 11b | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
