@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.111"
 title: "Verordnung über die bernischen Landeskirchen"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/213815/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24145"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die bernischen Landeskirchen (LKV)
-vom 24.04.2019 (Stand 01.03.2021)
+vom 24.04.2019 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 21. März 2018 über die bernischen
@@ -167,7 +167,7 @@ Die Einwohnergemeinden und die gemischten Gemeinden führen die Kirchensteuerreg
 Sie melden den Kirchgemeinden und den Gesamtkirchgemeinden die erforderlichen Personendaten für die Führung ihrer Mitgliederverzeichnisse und
 Stimmregister monatlich oder nach Absprache mit den Kirchgemeinden und
 den Gesamtkirchgemeinden. Sie melden namentlich die Versichertennummer
-nach Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)1)
+nach Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)3)
 Art. 13
 Entschädigung für die Registerführung
 1
@@ -199,7 +199,7 @@ Austritt von Kindern
 Der Austritt von Kindern, die das 16. Altersjahr noch nicht vollendet haben, ist
 von den Inhaberinnen und Inhabern der elterlichen Sorge zu erklären.
 
-1)
+3)
 
 SR 831.10
 
@@ -249,11 +249,11 @@ Erfassung und Nachführen der Geobasisdaten
 Die erstmalige Erfassung der Kirchgemeindegrenzen in Geobasisdaten basiert auf
 a
 
-1)
+4)
 
 dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung
 der evangelisch-reformierten Kirchgemeinden des Kantons Bern (Stand
-31.12.2019)1),
+31.12.2019)4),
 BSG 411.21
 
 410.111
@@ -264,11 +264,11 @@ b
 
 dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung
 der römisch-katholischen Kirchgemeinden des Kantons Bern (Stand
-31.12.2019)2),
+31.12.2019)5),
 c
 dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung
 der christkatholischen Kirchgemeinden des Kantons Bern (Stand am
-31.12.2019)3)
+31.12.2019)6)
 2
 Die Nachführung der Geobasisdaten erfolgt jeweils gestützt auf einen Regierungsratsbeschluss, mit dem die angepassten Kirchgemeindegrenzen genehmigt werden. Der Beschluss wird den betroffenen Landeskirchen zur Kenntnis
 gebracht.
@@ -283,8 +283,7 @@ Nimmt der Regierungsrat Änderungen der Gemeindegrenzen vor, hat er in
 seinem Beschluss über deren Auswirkungen auf die Grenzen der Kirchgemeinden zu entscheiden.
 2
 
-Blosse Grenz- und Fehlerbereinigungen bei den Gemeindegrenzen gelten
-ohne weiteres auch für die Kirchgemeindegrenzen.
+Blosse Grenz- und Fehlerbereinigungen bei den Gemeindegrenzen gelten ohne weiteres auch für die Kirchgemeindegrenzen.
 
 6.2 Zugehörigkeit zu einer französisch- oder einer zweisprachigen
 Kirchgemeinde im deutschsprachigen Kantonsgebiet
@@ -303,8 +302,8 @@ angehören.
 Das Wahlrecht gilt auch für die Ehegattin oder den Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner und für die Kinder, sofern diese
 der evangelisch-reformierten Landeskirche angehören.
 
-2)
-3)
+5)
+6)
 
 BSG 411.31
 BSG 411.41
@@ -383,7 +382,7 @@ Art. 27
 1
 Die Zugangsberechtigung und der Umfang des Zugangs der Kirchgemeinden
 und Gesamtkirchgemeinden zu den Daten der Gemeinderegistersysteme-Plattform (GERES-Plattform) richten sich nach der Verordnung vom 20. Januar
-2021 über die Gemeinderegistersysteme-Plattform (GERES V)1). *
+2021 über die Gemeinderegistersysteme-Plattform (GERES V)7). *
 
 8 Beiträge des Kantons für Leistungen im
 gesamtgesellschaftlichen Interesse
@@ -402,7 +401,7 @@ gesamtgesellschaftlichen Interesse erbrachten Leistungen.
 2
 
 Die Berichterstattung umfasst auch die von den Kirchgemeinden, Gesamtkirchgemeinden und regionalen Einheiten eingesetzten Mittel.
-1)
+7)
 
 BSG 152.051
 
@@ -568,7 +567,7 @@ Form und auf Papier.
 
 Alle Personaldaten werden von der oder dem Beauftragten für kirchliche und
 religiöse Angelegenheiten aufbewahrt und fünf Jahre nach der Übergabe der
-Dienstverhältnisse von dieser oder diesem vernichtet (Art. 6 Abs. 3 Personalverordnung vom 18. Mai 2005 (PV)1).
+Dienstverhältnisse von dieser oder diesem vernichtet (Art. 6 Abs. 3 Personalverordnung vom 18. Mai 2005 (PV)8).
 Art. 41
 Aufhebung von Erlassen
 1
@@ -579,14 +578,14 @@ Folgende Erlasse werden aufgehoben:
 4.
 5.
 
-Verordnung vom 19. Oktober 1994 betreffend die Feststellung der Zugehörigkeit zu einer Landeskirche2);
+Verordnung vom 19. Oktober 1994 betreffend die Feststellung der Zugehörigkeit zu einer Landeskirche9);
 Verordnung vom 21. November 2012 über die Zugehörigkeit zu einer französischsprachigen evangelisch-reformierten Kirchgemeinde im deutschen
-Sprachgebiet3);
+Sprachgebiet10);
 Verordnung vom 22. September 1976 über die Mitgliedschaft bei der
-Französischen römisch-katholischen Kirchgemeinde Bern und Umgebung4);
+Französischen römisch-katholischen Kirchgemeinde Bern und Umgebung11);
 Verordnung vom 24. April 2013 über das Arbeitsverhältnis der evangelisch-reformierten und christkatholischen Lernvikarinnen und Lernvikare
-(Lernvikariatsanstellungsverordnung, LVAV)5);
-Verordnung vom 19. Oktober 1994 über die Entschädigung der Gemeinden für die Registerführung im Kirchenwesen6).
+(Lernvikariatsanstellungsverordnung, LVAV)12);
+Verordnung vom 19. Oktober 1994 über die Entschädigung der Gemeinden für die Registerführung im Kirchenwesen13).
 
 Art. 42
 Vorläufige Weitergeltung von Erlassen
@@ -595,22 +594,23 @@ Die folgenden Erlasse finden nur noch auf die gestützt auf Artikel 38 Absatz 1
 LKG weiterhin vom Kanton angestellten Geistlichen Anwendung und bleiben
 solange in Kraft, bis diese an andere Arbeitgeber übergeben worden sind:
 a
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+8)
 
-Verordnung vom 9. November 2005 über die Weiterbildung und den Studienurlaub für Pfarrerinnen und Pfarrer der Landeskirchen 7);
+Verordnung vom 9. November 2005 über die Weiterbildung und den Studienurlaub für Pfarrerinnen und Pfarrer der Landeskirchen14);
+
 BSG 153.011.1
 BSG 410.141
+10)
 BSG 411.211
+11)
 BSG 411.324.12
+12)
 BSG 414.312
+13)
 BSG 415.11
+14)
 BSG 414.111
+9)
 
 13
 
@@ -618,9 +618,9 @@ BSG 414.111
 
 b
 
-Verordnung vom 19. Oktober 2011 über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen (APHV)1);
+Verordnung vom 19. Oktober 2011 über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen (APHV)15);
 c
-Verordnung vom 10. September 2008 über die Entschädigung für pfarramtliche Funktionen bei Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV)2).
+Verordnung vom 10. September 2008 über die Entschädigung für pfarramtliche Funktionen bei Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV)16).
 2
 Die Aufhebung der in Absatz 1 genannten Verordnungen ist öffentlich zu publizieren.
 Art. 43
@@ -628,13 +628,12 @@ Art. 43
 1
 Die folgenden Erlasse werden geändert:
 a
-
-Verordnung vom 12. März 2008 über die Harmoniniserung amtlicher Register (RegV)3).
-Personalverordnung vom 18. Mai 2005 (PV)4);
-Verordnung vom 5. November 1997 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)5).
-
 b
 c
+
+Verordnung vom 12. März 2008 über die Harmoniniserung amtlicher Register (RegV)17).
+Personalverordnung vom 18. Mai 2005 (PV)18);
+Verordnung vom 5. November 1997 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)19).
 
 Art. 44
 Inkrafttreten
@@ -655,11 +654,7 @@ Der Verwaltungskreis Berner Jura umfasst die folgenden Kirchgemeinden:
 8
 9
 10
-1)
-2)
-3)
-4)
-5)
+15)
 
 Bévilard
 Corgémont-Cortébert
@@ -674,9 +669,13 @@ Nods
 
 BSG 414.311
 BSG 414.522
+17)
 BSG 152.051
+18)
 BSG 153.011.1
+19)
 BSG 910.112
+16)
 
 410.111
 
@@ -858,7 +857,7 @@ Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
 7 * Bolligen
 8 * Frauenkappelen
 9 * Gerzensee
-10 * Grafenried
+10 * Grafenried-Limpach
 11 * Grosshöchstetten
 
 17
@@ -871,7 +870,7 @@ Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
 18 * Köniz
 19 * Konolfingen
 20 * Laupen
-21 * Limpach
+21 * …
 22 * Linden
 23 * Meikirch
 24 * Mühleberg
@@ -1063,8 +1062,8 @@ Langnau im Emmental
 Art. A2-4 Verwaltungsregion Bern-Mittelland
 1
 Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
-1 * Gesamtkirchgemeinde Bern und Umgebung, umfassend die zwölf Kirchgemeinden Dreifaltigkeit, Bern; Sankt Marien, Bern; Sankt Antonius, Bern;
-Sankt Mauritius, Bern; Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb; Sankt Franziskus, Zollikofen; Sankt Josef, Köniz; Sankt Michael, Wabern; Paroisse de langue française de Berne et environs
+1 * Gesamtkirchgemeinde Bern und Umgebung, umfassend die zwölf Kirchgemeinden Dreifaltigkeit, Bern; Sankt Marien, Bern; Bern-West, Bern;
+Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb; Sankt Franziskus, Zollikofen; Sankt Josef, Köniz; Sankt Michael, Wabern; Paroisse de langue française de Berne et environs
 2 * Konolfingen
 3 * Münsingen
 4–11 *
@@ -1881,8 +1880,18 @@ Inkrafttreten
 01.01.2020
 
 20.01.2021
+23.11.2022
 
 01.03.2021
+01.01.2023
+
+23.11.2022
+
+01.01.2023
+
+23.11.2022
+
+01.01.2023
 
 Element
 Art. A2-4 Abs. 1,
@@ -1908,6 +1917,12 @@ Art. A3-1 Abs. 1,
 Art. A3-1 Abs. 1,
 3
 Art. 27 Abs. 1
+Art. A1-4 Abs. 1,
+10
+Art. A1-4 Abs. 1,
+21
+Art. A2-4 Abs. 1,
+1
 
 Änderung
 aufgehoben
@@ -1956,8 +1971,18 @@ geändert
 19-068
 
 geändert
+geändert
 
 21-006
+22-108
+
+aufgehoben
+
+22-108
+
+geändert
+
+22-108
 
 410.111
 
@@ -2192,6 +2217,8 @@ Art. A1-4 Abs. 1,
 Art. A1-4 Abs. 1,
 10
 Art. A1-4 Abs. 1,
+10
+Art. A1-4 Abs. 1,
 11
 Art. A1-4 Abs. 1,
 12
@@ -2214,6 +2241,8 @@ Art. A1-4 Abs. 1,
 Art. A1-4 Abs. 1,
 21
 Art. A1-4 Abs. 1,
+21
+Art. A1-4 Abs. 1,
 22
 Art. A1-4 Abs. 1,
 23
@@ -2229,10 +2258,6 @@ Art. A1-4 Abs. 1,
 28
 Art. A1-4 Abs. 1,
 29
-Art. A1-4 Abs. 1,
-30
-Art. A1-4 Abs. 1,
-31
 
 410.111
 Beschluss
@@ -2255,6 +2280,14 @@ geändert
 
 19-068
 
+23.11.2022
+
+01.01.2023
+
+geändert
+
+22-108
+
 06.11.2019
 
 01.01.2020
@@ -2343,21 +2376,13 @@ eingefügt
 
 19-068
 
-06.11.2019
+23.11.2022
 
-01.01.2020
+01.01.2023
 
-eingefügt
+aufgehoben
 
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
+22-108
 
 06.11.2019
 
@@ -2425,6 +2450,10 @@ eingefügt
 
 410.111
 Element
+Art. A1-4 Abs. 1,
+30
+Art. A1-4 Abs. 1,
+31
 Art. A1-4 Abs. 1,
 32
 Art. A1-4 Abs. 1,
@@ -2468,10 +2497,6 @@ Art. A1-5 Abs. 3,
 Art. A2-4 Abs. 1
 Art. A2-4 Abs. 1,
 1
-Art. A2-4 Abs. 1,
-2
-Art. A2-4 Abs. 1,
-3
 
 28
 Beschluss
@@ -2599,6 +2624,22 @@ eingefügt
 19-068
 
 06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
 06.11.2019
 
 01.01.2020
@@ -2648,26 +2689,16 @@ geändert
 geändert
 
 19-068
-19-068
-
-06.11.2019
-
-01.01.2020
-
-geändert
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-geändert
-
 19-068
 
 29
 Element
+Art. A2-4 Abs. 1,
+1
+Art. A2-4 Abs. 1,
+2
+Art. A2-4 Abs. 1,
+3
 Art. A2-4 Abs. 1,
 4
 Art. A2-4 Abs. 1,
@@ -2693,15 +2724,39 @@ Art. A3-1 Abs. 1,
 
 410.111
 Beschluss
-06.11.2019
+23.11.2022
 
 Inkrafttreten
-01.01.2020
+01.01.2023
 
 Änderung
-aufgehoben
+geändert
 
 BAG-Fundstelle
+22-108
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
 19-068
 
 06.11.2019
