@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "371.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.11/versions/2349/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.11/versions/3404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14554"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen
 
-vom 05.12.2017 (Stand 01.01.2018)
+vom 05.12.2017 (Stand 01.01.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -55,7 +55,9 @@ als Verordnung:[^2]
 <sup>3</sup> Der Familienausgleichskasse für das Staatspersonal gehören an:
 
 - a) der Kanton als Arbeitgeber der Mitarbeiterinnen und Mitarbeiter von Departementen und Staatskanzlei sowie von Gerichten und anderen Justizbehörden;
-- b) Arbeitgeberinnen und Arbeitgeber, soweit diese am 27. Juni 2017 die Lohnverwaltung und die Lohnauszahlung dem Kanton übertragen haben. Wird die Lohnverwaltung und die Lohnauszahlung nicht mehr durch den Kanton wahrgenommen, richtet sich die Kassenzugehörigkeit nach Art. 8 des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni 2017[^6].
+- b)\* weitere Arbeitgeberinnen und Arbeitgeber nach Art. 2 und Art. 9 des Personalgesetzes vom 25. Januar 2011[^6], soweit diese ihr am 27. Juni 2017 bereits angeschlossen waren.
+
+<sup>4</sup> Selbständige öffentlich-rechtliche Anstalten, die Nachfolgeorganisationen von Arbeitgeberinnen oder Arbeitgebern nach Abs. 3 Bst. b dieser Bestimmung sind, können sich der Familienausgleichskasse für das Staatspersonal anschliessen.\*
 
 ###### Art. 4 Auflösung und Zusammenschluss von Familienausgleichskassen
 
@@ -131,19 +133,23 @@ nGS 2018-011
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2018-011 | 05.12.2017 | 01.01.2018 |
+| Art. 3, Abs. 3, b) | geändert | 2022-052 | 27.09.2022 | 01.01.2023 |
+| Art. 3, Abs. 4 | eingefügt | 2022-052 | 27.09.2022 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 05.12.2017 | 01.01.2018 | Erlass | Grunderlass | 2018-011 |
+| 27.09.2022 | 01.01.2023 | Art. 3, Abs. 3, b) | geändert | 2022-052 |
+| 27.09.2022 | 01.01.2023 | Art. 3, Abs. 4 | eingefügt | 2022-052 |
 
 [^1]: sGS 371.1.; abgekürzt EG-FamZG.
 [^2]: Im Amtsblatt veröffentlicht am 18. Dezember 2017, ABl 2017, 3711 ff.; in Vollzug ab 1. Januar 2018.
 [^3]: Art. 3 Abs. 1 EG-FamZG.
 [^4]: Art. 4 EG-FamZG.
 [^5]: sGS 371.1.
-[^6]: sGS 371.1.
+[^6]: sGS 143.1.
 [^7]: Art. 14 der eidgV über die Familienzulagen vom 31. Oktober 2007, SR 836.21.
 [^8]: sGS 371.1.
 [^9]: SR 836.2.
