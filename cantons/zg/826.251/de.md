@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.251"
 title: "Verordnung über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/826.251/versions/2209/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.251/versions/2406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21665"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung
 
-Vom 6. Dezember 2018 (Stand 1. Januar 2021)
+Vom 6. Dezember 2018 (Stand 1. Januar 2023)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -25,10 +25,10 @@ beschliesst:
 
 <sup>1</sup> Die Ansätze zur Berechnung des Lebensbedarfs sowie der Vermögensgrenze werden in den nachfolgend genannten Bestimmungen des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 1988[^3] wie folgt an die Preisentwicklung angepasst:
 
-- a) \* Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1635.– sowie für ein Ehepaar pro Monat Fr. 2451.– (§ 5 Abs. 1 Bst. a).
-- b) \* Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von Fr. 347.– berechnet (§ 5 Abs. 1 Bst. b).
-- c) \* Prämien für Kranken- und Unfallversicherungen, höchstens jedoch Fr. 389.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 260.– und Fr. 88.– pro Monat und Kind (§ 5 Abs. 2 Bst. b).
-- d) \* Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge besteht, beträgt 88'601.– (§ 7 Abs. 1).
+- a) \* Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1675.– sowie für ein Ehepaar pro Monat Fr. 2513.– (§ 5 Abs. 1 Bst. a).
+- b) \* Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von Fr. 356.– berechnet (§ 5 Abs. 1 Bst. b).
+- c) \* Prämien für Kranken- und Unfallversicherungen, höchstens jedoch Fr. 405.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 280.– und Fr. 92.– pro Monat und Kind (§ 5 Abs. 2 Bst. b).
+- d) \* Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge besteht, beträgt 90'825.– (§ 7 Abs. 1).
 
 GS 2019/011
 
@@ -41,6 +41,10 @@ GS 2019/011
 | 12.01.2021 | 01.01.2021 | § 1 Abs. 1, b) | geändert | GS 2021/004 |
 | 12.01.2021 | 01.01.2021 | § 1 Abs. 1, c) | geändert | GS 2021/004 |
 | 12.01.2021 | 01.01.2021 | § 1 Abs. 1, d) | geändert | GS 2021/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, a) | geändert | GS 2023/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, b) | geändert | GS 2023/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, c) | geändert | GS 2023/004 |
+| 10.01.2023 | 01.01.2023 | § 1 Abs. 1, d) | geändert | GS 2023/004 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -48,9 +52,13 @@ GS 2019/011
 |---|---|---|---|---|
 | Erlass | 06.12.2018 | 01.01.2019 | Erstfassung | GS 2019/011 |
 | § 1 Abs. 1, a) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, a) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
 | § 1 Abs. 1, b) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, b) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
 | § 1 Abs. 1, c) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, c) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
 | § 1 Abs. 1, d) | 12.01.2021 | 01.01.2021 | geändert | GS 2021/004 |
+| § 1 Abs. 1, d) | 10.01.2023 | 01.01.2023 | geändert | GS 2023/004 |
 
 [^1]: BGS 826.25
 [^2]: BGS 153.3
