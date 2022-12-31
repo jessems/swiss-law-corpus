@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3034/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3255/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden \*
 
 (Gemeindegesetz, GG)
 
-Vom 19.12.1978 (Stand 01.01.2022)
+Vom 19.12.1978 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -212,8 +212,8 @@ beschliesst:
 - b) \* …
 - c) \* …
 - d) Wahlkreise für von der Gemeinde zu treffende Wahlen;
-- e) \* die Erhöhung der Zahl der Unterschriften beim fakultativen Referendum;
-- f) \* die Zuständigkeit des Gemeinderates für die Zusicherung des Gemeindebürgerrechts an Ausländerinnen und Ausländer.
+- e) \* die Erhöhung oder Herabsetzung der Zahl der Unterschriften bei Referendums- und Initiativbegehren;
+- f) \* die Zuständigkeit des Gemeinderats für die Zusicherung des Gemeindebürgerrechts an Ausländerinnen und Ausländer.
 
 ## 2.2. Die Organisation mit Gemeindeversammlung
 
@@ -260,7 +260,9 @@ beschliesst:
 
 <sup>1</sup> Die Gemeindeversammlung wird durch den Gemeinderat einberufen.
 
-<sup>2</sup> Durch begründetes schriftliches Begehren kann ein Zehntel der Stimmberechtigten die Behandlung eines Gegenstandes in der Versammlung verlangen. Gleichzeitig kann die Einberufung einer ausserordentlichen Versammlung verlangt werden.
+<sup>2</sup> Durch begründetes schriftliches Begehren können 10 % der Stimmberechtigten die Behandlung eines Gegenstandes in der Versammlung verlangen. Gleichzeitig kann die Einberufung einer ausserordentlichen Versammlung verlangt werden. \*
+
+<sup>2<sup>bis</sup></sup> Die Gemeindeordnung kann die Zahl der gemäss Absatz 2 erforderlichen Unterschriften bis auf 5 % der Stimmberechtigten reduzieren. \*
 
 <sup>3</sup> Die Gemeindeversammlung ist verhandlungsfähig, wenn sie ordnungsgemäss einberufen worden ist.
 
@@ -292,7 +294,7 @@ beschliesst:
 
 <sup>1</sup> Jeder Stimmberechtigte hat das Recht, zu den in der Traktandenliste aufgeführten Sachgeschäften Anträge zur Geschäftsordnung und zur Sache zu stellen.
 
-<sup>2</sup> Abstimmungen werden offen vorgenommen, wenn nicht ein Viertel der anwesenden Stimmberechtigten geheime Abstimmung verlangt. Es entscheidet die Mehrheit der Stimmenden. Bei Stimmengleichheit gibt bei offenen Abstimmungen der Vorsitzende den Stichentscheid.
+<sup>2</sup> Abstimmungen werden offen vorgenommen, wenn nicht 25 % der anwesenden Stimmberechtigten eine geheime Abstimmung verlangen. Es entscheidet die Mehrheit der Stimmenden. Bei Stimmengleichheit gibt bei offenen Abstimmungen der Vorsitzende den Stichentscheid. \*
 
 ###### § 28 g) Vorschlagsrecht
 
@@ -306,13 +308,13 @@ beschliesst:
 
 ###### § 30 5. Abschliessende Beschlussfassung
 
-<sup>1</sup> Die Gemeindeversammlung entscheidet über die zur Behandlung stehenden Sachgeschäfte abschliessend, wenn die beschliessende Mehrheit wenigstens einen Fünftel der Stimmberechtigten ausmacht.
+<sup>1</sup> Die Gemeindeversammlung entscheidet über die zur Behandlung stehenden Sachgeschäfte abschliessend, wenn die beschliessende Mehrheit wenigstens 20 % der Stimmberechtigten ausmacht. \*
 
 ###### § 31 6. Fakultatives Referendum
 
-<sup>1</sup> Positive und negative Beschlüsse der Gemeindeversammlung sind der Urnenabstimmung zu unterstellen, wenn dies von einem Zehntel der Stimmberechtigten innert 30 Tagen, gerechnet ab Veröffentlichung, schriftlich verlangt wird.
+<sup>1</sup> Positive und negative Beschlüsse der Gemeindeversammlung sind der Urnenabstimmung zu unterstellen, wenn dies 10 % der Stimmberechtigten innert 30 Tagen, gerechnet ab Veröffentlichung, schriftlich verlangen. \*
 
-<sup>2</sup> Die Gemeindeordnung kann die Zahl der erforderlichen Unterschriften auf höchstens einen Viertel der Stimmberechtigten erhöhen.
+<sup>2</sup> Die Gemeindeordnung kann die Zahl der gemäss Absatz 1 erforderlichen Unterschriften bis auf 25 % der Stimmberechtigten erhöhen beziehungsweise bis auf 5 % der Stimmberechtigten reduzieren. \*
 
 ###### § 32 7. Rechtsgültigkeit von Beschlüssen
 
@@ -477,7 +479,7 @@ beschliesst:
 
 <sup>1</sup> Die Einführung der Organisation mit Einwohnerrat ist durch einen Grundsatzbeschluss an der Urne zu fassen.
 
-<sup>2</sup> Die Durchführung der Urnenabstimmung können der Gemeinderat, die Gemeindeversammlung oder ein Fünftel der Stimmberechtigten durch schriftliches Begehren verlangen.
+<sup>2</sup> Die Durchführung der Urnenabstimmung können der Gemeinderat, die Gemeindeversammlung oder 20 % der Stimmberechtigten durch schriftliches Begehren verlangen. \*
 
 ###### § 53 2. Gemeindeordnung
 
@@ -517,7 +519,7 @@ beschliesst:
 
 ###### § 58 3. Fakultatives Referendum
 
-<sup>1</sup> Gegen alle übrigen positiven und negativen Beschlüsse des Einwohnerrates kann von einem Zehntel der Stimmberechtigten innert 30 Tagen, von der Veröffentlichung an gerechnet, das Referendum ergriffen werden, soweit der Einwohnerrat nicht eine endgültige Entscheidungsbefugnis besitzt.
+<sup>1</sup> Gegen alle übrigen positiven und negativen Beschlüsse des Einwohnerrats können 5 % der Stimmberechtigten innert 30 Tagen, von der Veröffentlichung an gerechnet, das Referendum ergreifen, soweit der Einwohnerrat nicht eine endgültige Entscheidungsbefugnis besitzt. \*
 
 <sup>2</sup> Der Einwohnerrat kann ein Sachgeschäft auch von sich aus der Urnenabstimmung unterstellen.
 
@@ -529,7 +531,7 @@ beschliesst:
 
 ###### § 60 5. Initiative a) Voraussetzung
 
-<sup>1</sup> Ein Zehntel der Stimmberechtigten kann in Form einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfes die Behandlung von Gegenständen, die in die Zuständigkeit der Gesamtheit der Stimmberechtigten oder des Einwohnerrates fallen, beim Präsidenten des Einwohnerrates verlangen.
+<sup>1</sup> 5 % der Stimmberechtigten können in Form einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfes die Behandlung von Gegenständen, die in die Zuständigkeit der Gesamtheit der Stimmberechtigten oder des Einwohnerrats fallen, beim Präsidenten des Einwohnerrats verlangen. \*
 
 ###### § 61 b) Verfahren aa) Obligatorisches Referendum
 
@@ -553,7 +555,7 @@ beschliesst:
 
 <sup>1</sup> Im Übrigen regelt die Gemeindeordnung das Verfahren für die Initiative und das Referendum.
 
-###### § 65 III. Der Einwohnerrat 1. Zusammensetzung, Wahl
+###### § 65 III. Der Einwohnerrat 1. Zusammensetzung, Wahl und Vertretung \*
 
 <sup>1</sup> Der Einwohnerrat besteht aus mindestens 30 und höchstens 80 Mitgliedern. Die Gemeindeordnung bestimmt die Mitgliederzahl. Diese darf während der Amtsdauer nicht verändert werden.
 
@@ -562,6 +564,8 @@ beschliesst:
 <sup>3</sup> Die Gemeindeordnung kann für das Gemeindepersonal die Unvereinbarkeit mit der Mitgliedschaft im Einwohnerrat vorsehen. \*
 
 <sup>4</sup> Die Wahl erfolgt nach den Grundsätzen für die Wahl des Grossen Rates. Die Festlegung eines Quorums ist nicht zulässig. Organisation und Vorverfahren der Wahl regelt der Regierungsrat durch Verordnung. \*
+
+<sup>5</sup> Die Gemeindeordnung kann die Vertretung längerfristig verhinderter Mitglieder des Einwohnerrates vorsehen. Die Bestimmungen über die Vertretung längerfristig verhinderter Mitglieder des Grossen Rates gemäss § 7a des Gesetzes über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung (Geschäftsverkehrsgesetz, GVG) vom 19. Juni 1990[^8] kommen sinngemäss zur Anwendung. \*
 
 ###### § 66 2. Zuständigkeit
 
@@ -589,7 +593,7 @@ beschliesst:
 
 - a) \* zur Behandlung des Budgets, der Jahresrechnung mit Rechenschaftsbericht und der Kreditabrechnungen,
 - b) wenn es der Präsident für notwendig erachtet,
-- c) auf Begehren eines Fünftels der Ratsmitglieder oder eines Zehntels der Stimmberechtigten unter Angabe der Gründe,
+- c) \* auf Begehren von 20 % der Ratsmitglieder oder 5 % der Stimmberechtigten unter Angabe der Gründe,
 - d) auf Begehren des Gemeinderates.
 
 ###### § 70 6. Geschäftsreglement
@@ -606,7 +610,7 @@ beschliesst:
 
 ###### § 71a \* I. Reorganisation der Verwaltung; Versuche
 
-<sup>1</sup> Gemeindeversammlung oder Einwohnerrat können befristete Versuche zur Reorganisation der Verwaltungsführung und ‑organisation (Pilotprojekte) beschliessen. Der Gemeinderat informiert das Departement des Innern[^8] über die Versuche.
+<sup>1</sup> Gemeindeversammlung oder Einwohnerrat können befristete Versuche zur Reorganisation der Verwaltungsführung und ‑organisation (Pilotprojekte) beschliessen. Der Gemeinderat informiert das Departement des Innern[^9] über die Versuche.
 
 <sup>2</sup> Der Regierungsrat kann Ausnahmen von den Bestimmungen dieses Gesetzes zulassen, soweit solche für die Versuche erforderlich sind.
 
@@ -730,13 +734,13 @@ beschliesst:
 
 ###### § 77a \* Referendum
 
-<sup>1</sup> Beschlüsse der Abgeordnetenversammlung oder, sofern die Satzungen keine solche vorsehen, des Vorstandes, werden der Volksabstimmung unterbreitet, wenn
+<sup>1</sup> Beschlüsse der Abgeordnetenversammlung oder, sofern die Satzungen keine solche vorsehen, des Vorstands, werden der Volksabstimmung unterbreitet, wenn \*
 
 - a) 5 % der Stimmberechtigten der Verbandsgemeinden beziehungsweise 1'500 Stimmberechtigte dies innert 60 Tagen, von der Veröffentlichung an gerechnet, verlangen,
-- b) die Gemeinderäte von einem Viertel der Verbandsgemeinden dies innert 60 Tagen, von der Veröffentlichung an gerechnet, verlangen,
+- b) \* die Gemeinderäte von 25 % der Verbandsgemeinden dies innert 60 Tagen, von der Veröffentlichung an gerechnet, verlangen,
 - c) die Abgeordnetenversammlung oder, sofern die Satzungen keine solche vorsehen, der Vorstand dies beschliesst.
 
-<sup>2</sup> Die Satzungen können die Zahl der gemäss Absatz 1 lit. a erforderlichen Unterschriften auf 10 % der Stimmberechtigten der Verbandsgemeinden, höchstens aber auf 3'000 Stimmberechtigte, erhöhen.
+<sup>2</sup> Die Satzungen können die Zahl der gemäss Absatz 1 lit. a erforderlichen Unterschriften bis auf 10 % der Stimmberechtigten der Verbandsgemeinden, höchstens aber auf 3'000 Stimmberechtigte, erhöhen. \*
 
 <sup>3</sup> Die Satzungen können das fakultative Referendum ausschliessen, mit Ausnahme von Beschlüssen zu folgenden Geschäften:
 
@@ -747,11 +751,11 @@ beschliesst:
 
 ###### § 77b \* Initiative
 
-<sup>1</sup> 5 % der Stimmberechtigten der Verbandsgemeinden beziehungsweise 1'500 Stimmberechtigte oder die Gemeinderäte von einem Viertel der Verbandsgemeinden können in Form einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfs die Behandlung von Gegenständen verlangen, die in die Zuständigkeit der Abgeordnetenversammlung oder, sofern die Satzungen keine solche vorsehen, des Vorstandes fallen.
+<sup>1</sup> 5 % der Stimmberechtigten der Verbandsgemeinden beziehungsweise 1'500 Stimmberechtigte oder die Gemeinderäte von 25 % der Verbandsgemeinden können in Form einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfs die Behandlung von Gegenständen verlangen, die in die Zuständigkeit der Abgeordnetenversammlung oder, sofern die Satzungen keine solche vorsehen, des Vorstands fallen. \*
 
 <sup>2</sup> Für das Verfahren gelten die Bestimmungen über das Initiativrecht in Gemeinden mit Einwohnerrat sinngemäss.
 
-<sup>3</sup> Die Satzungen können die Zahl der gemäss Absatz 1 erforderlichen Unterschriften auf 10 % der Stimmberechtigten der Verbandsgemeinden, höchstens aber auf 3'000 Stimmberechtigte, erhöhen.
+<sup>3</sup> Die Satzungen können die Zahl der gemäss Absatz 1 erforderlichen Unterschriften bis auf 10 % der Stimmberechtigten der Verbandsgemeinden, höchstens aber auf 3'000 Stimmberechtigte, erhöhen. \*
 
 ###### § 78 V. Organisation
 
@@ -1194,7 +1198,7 @@ beschliesst:
 <sup>1</sup> Das zuständige Departement
 
 - a) vollzieht die staatliche Aufsicht über die kommunalen Haushalte,
-- b) stellt die Kontenpläne nach den Vorgaben des Kontenrahmens des Harmonisierten Rechnungsmodells 2[^9] auf,
+- b) stellt die Kontenpläne nach den Vorgaben des Kontenrahmens des Harmonisierten Rechnungsmodells 2[^10] auf,
 - c) \* prüft die Budgets und Jahresrechnungen sowie die Aufgaben- und Finanzplanungen,
 - d) ordnet die erforderlichen Massnahmen an bei mangelhaften und nicht ordnungsgemässen Budgets und Rechnungen sowie in denjenigen Fällen, in denen aufgrund des Budgets und der Aufgaben- und Finanzplanung Anhaltspunkte dafür bestehen, dass die Einhaltung der Finanzierungsvorschriften in den Folgejahren nicht mehr gewährleistet ist,
 - e) führt in Zusammenarbeit mit den zuständigen Fachorganisationen die erforderlichen Aus- und Weiterbildungskurse durch,
@@ -1312,7 +1316,7 @@ beschliesst:
 
 <sup>1</sup> Entscheide der Organe von Gemeinden, Gemeindeverbänden sowie selbstständigen öffentlich-rechtlichen Gemeindeanstalten und interkommunalen Gemeindeanstalten können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. \*
 
-<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^10], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
+<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^11], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
 
 ###### § 106 II. Gemeindebeschwerde, 1. Grundsatz, Beschwerdegründe
 
@@ -1331,7 +1335,7 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind auf die Gemeindebeschwerde insoweit anwendbar, als dies mit deren besonderer Natur vereinbar ist.
 
-<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^11] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
+<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^12] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
 
 ###### § 108 \* …
 
@@ -1373,28 +1377,28 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse und Bestimmungen aufgehoben, insbesondere:
 
-- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^12], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
-- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^13];
-- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^14];
-- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^15];
-- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^16];
-- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^17];
-- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^18] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^19];
-- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^20];
-- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^21];
-- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^22].
+- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^13], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
+- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^14];
+- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^15];
+- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^16];
+- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^17];
+- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^18];
+- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^19] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^20];
+- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^21];
+- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^22];
+- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^23].
 
-<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^23]
+<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^24]
 
 ###### § 115 IV. Änderung bisherigen Rechts 1. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^24] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^25] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
 ###### § 116 2. Bürgerrechtsgesetz
 
-<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^25] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^26] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1404,7 +1408,7 @@ beschliesst:
 
 ###### § 117a \* 4. Finanzausgleichsgesetz
 
-<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^26] wird wie folgt geändert:
+<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^27] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1444,7 +1448,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 2. März 1980.*
 
-*Inkrafttreten: 1. Juli 1981*[^27]
+*Inkrafttreten: 1. Juli 1981*[^28]
 
 Bd. 10 S. 169
 
@@ -1700,6 +1704,25 @@ Bd. 10 S. 169
 | 10.12.2019 | 01.01.2022 | § 56 Abs. 2, lit. c) | aufgehoben | 2021/12-03 |
 | 10.12.2019 | 01.01.2022 | § 71 Abs. 2 | geändert | 2021/12-03 |
 | 08.12.2020 | 01.07.2021 | § 45 Abs. 2, lit. c) | aufgehoben | 2021/07-03 |
+| 18.01.2022 | 01.01.2023 | § 65 | Titel geändert | 2022/18-03 |
+| 18.01.2022 | 01.01.2023 | § 65 Abs. 5 | eingefügt | 2022/18-03 |
+| 22.03.2022 | 01.01.2023 | § 18 Abs. 2, lit. e) | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 18 Abs. 2, lit. f) | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 22 Abs. 2 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 22 Abs. 2<sup>bis</sup> | eingefügt | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 27 Abs. 2 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 30 Abs. 1 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 31 Abs. 1 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 31 Abs. 2 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 52 Abs. 2 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 58 Abs. 1 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 60 Abs. 1 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 69 Abs. 1, lit. c) | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 77a Abs. 1 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 77a Abs. 1, lit. b) | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 77a Abs. 2 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 77b Abs. 1 | geändert | 2022/15-04 |
+| 22.03.2022 | 01.01.2023 | § 77b Abs. 3 | geändert | 2022/15-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1733,7 +1756,9 @@ Bd. 10 S. 169
 | § 18 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 18 Abs. 2, lit. c) | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
 | § 18 Abs. 2, lit. e) | 12.03.2013 | 01.01.2014 | geändert | 2013/7-04 |
+| § 18 Abs. 2, lit. e) | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
 | § 18 Abs. 2, lit. f) | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-04 |
+| § 18 Abs. 2, lit. f) | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
 | § 20 Abs. 2, lit. a) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 20 Abs. 2, lit. b) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 20 Abs. 2, lit. f) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
@@ -1742,10 +1767,16 @@ Bd. 10 S. 169
 | § 20 Abs. 3 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 21 Abs. 1, lit. b) | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 21 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 22 Abs. 2 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 22 Abs. 2<sup>bis</sup> | 22.03.2022 | 01.01.2023 | eingefügt | 2022/15-04 |
 | § 24 Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 24 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 24 Abs. 2 | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 25 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
+| § 27 Abs. 2 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 30 Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 31 Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 31 Abs. 2 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
 | § 35 Abs. 1 | 29.11.1983 | 01.07.1984 | geändert | Bd. 11 S. 216 |
 | § 35 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 35 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
@@ -1789,14 +1820,20 @@ Bd. 10 S. 169
 | § 47 Abs. 3 | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 49 | 16.05.2000 | 01.04.2001 | totalrevidiert | 2000 S. 245 |
 | § 50 | 16.05.2000 | 01.04.2001 | totalrevidiert | 2000 S. 245 |
+| § 52 Abs. 2 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
 | § 56 Abs. 2, lit. c) | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 57 Abs. 1, lit. c) | 18.12.2001 | 01.01.2003 | aufgehoben | 2002 S. 344 |
+| § 58 Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 60 Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 65 | 18.01.2022 | 01.01.2023 | Titel geändert | 2022/18-03 |
 | § 65 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 65 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 65 Abs. 4 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 128 |
 | § 65 Abs. 4 | 07.06.2011 | 01.05.2012 | geändert | 2012/2-02 |
+| § 65 Abs. 5 | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-03 |
 | § 66 Abs. 4 | 10.03.1992 | 01.01.1993 | eingefügt | Bd. 14 S. 189 |
 | § 69 Abs. 1, lit. a) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
+| § 69 Abs. 1, lit. c) | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
 | § 71 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | Titel 2.4. | 18.01.2005 | 01.01.2006 | geändert | 2005 S. 690 |
 | § 71a | 18.01.2005 | 01.01.2006 | eingefügt | 2005 S. 690 |
@@ -1806,8 +1843,13 @@ Bd. 10 S. 169
 | § 71e | 18.01.2005 | 01.01.2006 | eingefügt | 2005 S. 690 |
 | § 77 Abs. 2, lit. a) | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-06 |
 | § 77a | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-06 |
+| § 77a Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 77a Abs. 1, lit. b) | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 77a Abs. 2 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
 | § 77a Abs. 3, lit. a) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 77b | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-06 |
+| § 77b Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 77b Abs. 3 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
 | § 79 Abs. 3 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 81 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 81 Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
@@ -1961,23 +2003,24 @@ Bd. 10 S. 169
 [^5]: SAR 531.200
 [^6]: SAR 271.200
 [^7]: Heute: Departement Volkswirtschaft und Inneres
-[^8]: Heute: Departement Volkswirtschaft und Inneres
-[^9]: Konferenz der Kantonalen Finanzdirektoren; Handbuch Harmonisiertes Rechnungsmodell für die Kantone und Gemeinden HRM2
-[^10]: SAR 271.200
-[^11]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
-[^12]: AGS Bd. 1 S. 57
-[^13]: AGS Bd. 5 S. 359
-[^14]: AGS Bd. 1 S. 232
-[^15]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
-[^16]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-[^17]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
-[^18]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-[^19]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-[^20]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-[^21]: AGS Bd. 6 S. 139
-[^22]: AGS Bd. 6 S. 475
-[^23]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
-[^24]: SAR 210.100
-[^25]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-[^26]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
-[^27]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
+[^8]: SAR 152.200
+[^9]: Heute: Departement Volkswirtschaft und Inneres
+[^10]: Konferenz der Kantonalen Finanzdirektoren; Handbuch Harmonisiertes Rechnungsmodell für die Kantone und Gemeinden HRM2
+[^11]: SAR 271.200
+[^12]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
+[^13]: AGS Bd. 1 S. 57
+[^14]: AGS Bd. 5 S. 359
+[^15]: AGS Bd. 1 S. 232
+[^16]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+[^17]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+[^18]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+[^19]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+[^20]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+[^21]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+[^22]: AGS Bd. 6 S. 139
+[^23]: AGS Bd. 6 S. 475
+[^24]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
+[^25]: SAR 210.100
+[^26]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+[^27]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+[^28]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
