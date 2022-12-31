@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222631/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. November 2022)
+vom 25. Oktober 2004 (Stand 1. Januar 2023)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -5001,7 +5001,7 @@ erbracht hat.6)
 § 255 Absatz 2 Fassung vom 24. Oktober 2016.
 § 256 Fassung vom 11. August 2015.
 § 256bis eingefügt am 8. Juni 2010.
-S 257 aufgehoben am 15. Dezember 2020.
+§ 257 aufgehoben am 15. Dezember 2020.
 § 258 Absatz 1 Fassung vom 8. Mai 2012.
 
 87
@@ -5021,29 +5021,43 @@ beurteilt.2)
 2. Lohnnebenleistungen
 § 259. Vergütung für inkonveniente Dienste von Chefärztinnen und ärzten sowie Leitenden Ärztinnen und Ärzten
 Chefärztinnen und -ärzte sowie Leitende Ärztinnen und Ärzte haben keinen Anspruch auf Vergütung für inkonveniente Dienste.
-§ 260. Besitzstandsregelung
-1
-Für bestehende Anstellungsverhältnisse gelten folgende Regelungen:
-a) Mitarbeitende des technischen Dienstes der Spitäler erhalten für die
-Leistung von Pikettdienst (§ 146 GAV) weiterhin eine Geldzulage von
-Fr. 6.– pro Stunde.
-b) Die übrigen Angestellten der Spitäler erhalten für die Leistung von
-Pikettdienst (§ 146 GAV) weiterhin eine Geldzulage von Fr. 4.– pro
-Stunde.
+§ 259bis. 3) Zeitzuschlag
+Für Arbeit, die zwischen 23.00 und 06.00 Uhr geleistet wird, wird ein Zeitzuschlag von 25% gewährt.
+§ 259ter.4) Geldzulage für Arbeit
+Es besteht Anspruch auf eine Zulage von 8 Franken pro Stunde für Arbeiten:
+a) von Montag bis Freitag zwischen 19.00 und 07.00 Uhr;
+b) am Samstag, am Sonntag und an Feiertagen rund um die Uhr.
+§ 259quater.5) Geldzulage für das Bereithalten
+Die Zulage für Pikettdienst beträgt während der gesamten Dauer 4 Franken pro Stunde.
 2
-Neu eintretende Arbeitnehmende erhalten eine Pikettentschädigung
-nach dem Allgemeinen Teil der Normativen Bestimmungen.
+Mitarbeitende des technischen Dienstes der Spitäler, die bereits vor Inkrafttreten des GAV am 1. Januar 2005 angestellt waren, erhalten für die
+Leistung von Pikettdienst (§ 146 GAV) weiterhin eine Geldzulage von 6
+Franken pro Stunde.
+1
+
+§ 260. …6)
 
 )
 )
-
+)
+4
+)
+5
+)
+6
+)
 1
 2
+3
 
 88
 
 § 258 Absatz 3 angefügt am 8. Mai 2012.
 § 258 Absatz 4 angefügt am 8. Mai 2012.
+§ 259bis eingefügt am 31. Januar 2023.
+§ 259ter eingefügt am 31. Januar 2023.
+§ 259quater eingefügt am 31. Januar 2023.
+§ 260 aufgehoben am 31. Januar 2023.
 
 126.3
 c. Pensionskasse
@@ -5226,16 +5240,6 @@ Titel aufgehoben am 30. August 2022.
 
 126.3
 §§ 277. - 278. ...1)
-
-)
-
-1
-
-§§ 277-278 aufgehoben am 12. März 2007.
-
-93
-
-126.3
 § 279. Versicherungspflicht
 Die Polizei-Offiziere haben für die Benützung des Dienstfahrzeuges für
 private Fahrten auf eigene Kosten eine Vollkaskoversicherung abzuschliessen.
@@ -5263,24 +5267,26 @@ Das Polizeikommando hat jährlich (Ende Januar) dem Personalamt zu
 melden, welche Korpsangehörigen im vergangenen Kalenderjahr mehr als
 110% Arbeitszeit geleistet haben.
 
-bbis. Frei-Tage1)
-§ 281bis.2) Frei-Tage
-c) 1 Die Angehörigen des Polizeikorps haben Anspruch auf jährlich 104
+bbis. Frei-Tage2)
+§ 281bis.3) Frei-Tage
+a) 1 Die Angehörigen des Polizeikorps haben Anspruch auf jährlich 104
 Frei-Tage.
 2
 Ausser den Ferien und ordentlichen Frei-Tagen haben die Korpsangehörigen zudem Anspruch auf 10 ausserordentliche Frei-Tage pro Kalenderjahr,
 als Ersatz für die gesetzlichen Feiertage.
-
+)
 )
 )
 
 1
 2
+3
 
-94
-
+§§ 277-278 aufgehoben am 12. März 2007.
 Titel bbis eingefügt am 8. Juni 2010.
 § 281bis eingefügt am 8. Juni 2010.
+
+93
 
 126.3
 Bei Militärdienst, Krankheit oder Unfall reduziert sich der Frei-TageAnspruch wie folgt:
@@ -5331,13 +5337,12 @@ und Feiertagen von 06.00 bis 20.00 Uhr.
 
 1
 
-§ 283 Fassung vom 30. August 2022.
+94
 
-95
+§ 283 Fassung vom 30. August 2022.
 
 126.3
 § 286. Zeitzuschlag für Spezialdienste
-1
 Als Spezialdienste gelten Einsätze, bei denen aus betrieblichen Gründen
 keine ordentliche Pause eingehalten und das Dienstende nicht festgesetzt
 werden kann. Sie sind im Dienstplan als solche zu bezeichnen und dauern
@@ -5345,6 +5350,8 @@ in der Regel mindestens 6, höchstens 10 Stunden.
 2
 Der Zeitzuschlag beträgt 10% pro Stunde, zusätzlich zum Zeitzuschlag
 für Nacht-, Wochenend- und Feiertagsarbeit.
+1
+
 3. Lohnnebenleistungen
 § 287. Nachtdienst
 Für einen Nachtdienst wird dem Korpsangehörigen eine Hauptmahlzeit
@@ -5378,7 +5385,7 @@ Wohnort als Arbeitszeit. Es kann kein zusätzlicher Wegbonus geltend gemacht wer
 § 292. Anschaffung und Haltung von Diensthunden
 Die Halter von einsatzfähigen Diensthunden erhalten jährlich eine Entschädigung von 3'000 Franken. Das Kommando setzt die Bezugsberechtigung fest. Während der Ausbildungszeit des Junghundes und bis zur Er1
 
-96
+95
 
 126.3
 langung seiner Einsatzfähigkeit als Diensthund erhalten die Halter jährlich
@@ -5432,14 +5439,14 @@ e) 4 bestandene Fitnesstests in 5 Jahren.
 2
 3
 
+96
+
 § 292 Absatz 1 Fassung vom 30. August 2022.
 § 292 Absatz 3 eingefügt am 30. August 2022.
 Abschnitt d mit §§ 292bis-292quater eingefügt am 26. September 2006.
 § 292bis Absatz 1 erstes Lemma Fassung vom 30. August 2022.
 § 292bis Buchstabe d Fassung vom 12. August 2014.
 § 292bis Absatz 1 viertes Lemma Buchstabe c aufgehoben am 30. August 2022.
-
-97
 
 126.3
 2
@@ -5494,9 +5501,9 @@ Gradierung vor.
 
 1
 
-98
-
 § 292ter Absatz 8 Fassung vom 30. April 2019.
+
+97
 
 126.3
 D. Verantwortlichkeit, Rechtsbeistand,
@@ -5506,7 +5513,7 @@ Der Kanton gewährt den Korpsangehörigen unentgeltlich Rechtsbeistand
 nach § 207 GAV sowie in den Fällen, in denen ihr Verhalten beanstandet
 wird.
 
-99
+98
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5547,10 +5554,10 @@ pro Jahr Anspruch auf eine Kleiderentschädigung von 200 Franken.2)
 1
 2
 
-100
-
 § 297 aufgehoben am 5. Juni 2018.
 § 299 Absatz 2 Fassung vom 5. Juni 2018.
+
+99
 
 126.3
 § 299. Verpflegungsentschädigung
@@ -5584,13 +5591,13 @@ Die Entschädigung bei einem Einsatz aus Pikett richtet sich nach
 2
 3
 
+100
+
 § 300 Absatz 1 Fassung vom 5. Juni 2018.
 § 301 aufgehoben am 5. Juni 2018.
 § 302 aufgehoben am 5. Juni 2018.
 § 303 aufgehoben am 5. Juni 2018.
 § 304 aufgehoben am 5. Juni 2018.
-
-101
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5631,11 +5638,11 @@ Die viermonatige Kündigungsfrist gilt beidseitig.3)
 2
 3
 
-102
-
 § 307 Sachüberschrift Fassung vom 18. August 2015.
 § 307 Absatz 1 Fassung vom 18. August 2015.
 § 307 Absatz 3 angefügt am 18. August 2015.
+
+101
 
 126.3
 C. Inhalt des Anstellungsverhältnisses
@@ -5673,12 +5680,12 @@ Für die Altersentlastung gelten sinngemäss die Bestimmungen im Besonderen Teil
 2
 3
 
+102
+
 § 309 aufgehoben am 18. August 2015.
 § 310 Absatz 2 Fassung vom 18. August 2015.
 § 310 Absatz 3 Fassung vom 18. August 2015.
 § 310 Absatz 4 aufgehoben am 18. August 2015.
-
-103
 
 126.3
 2. Ferien
@@ -5731,11 +5738,11 @@ Gründe Ausnahmen gewähren.
 2
 3
 
-104
-
 § 311 Fassung vom 18. August 2015.
 § 312 aufgehoben am 18. August 2015.
 § 314 Absatz 1 Satz 1 Fassung vom 9. Mai 2011.
+
+103
 
 126.3
 b. Stellvertretung
@@ -5769,12 +5776,12 @@ V. …3)
 2
 3
 
+104
+
 § 317 Fassung vom 18. August 2015.
 § 318 aufgehoben am 18. August 2015.
 Teil V aufgehoben am 8. Mai 2012.
 §§ 319 – 323 aufgehoben am 8. Mai 2012.
-
-105
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5817,9 +5824,9 @@ Ausbildungsstand festgesetzt.
 
 1
 
-106
-
 § 327 Fassung vom 8. Mai 2012.
+
+105
 
 126.3
 C. Rechtspraktikanten
@@ -5842,10 +5849,10 @@ Pauschalentschädigung nach Buchstabe a.
 1
 2
 
+106
+
 § 328 Buchstabe a Fassung vom 4. Dezember 2018.
 § 328 Buchstabe d Fassung vom 15. Dezember 2020.
-
-107
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5894,10 +5901,10 @@ b) dem Obergerichtsweibel:
 1
 2
 
-108
-
 § 329bis eingefügt am 3. Dezember 2007.
 § 330 Absatz 1 Buchstabe e angefügt am 25. Januar 2016.
+
+107
 
 126.3
 § 332. Verpflegungsentschädigung für spezielle Funktionen
@@ -5926,10 +5933,10 @@ sowie an ihre Stellvertreter und Stellvertreterinnen (BGS 123.425).
 1
 2
 
+108
+
 § 332bis eingefügt am 3. Dezember 2007.
 § 335 Buchstabe a aufgehoben am 8. Juni 2010.
-
-109
 
 126.3
 Normative Bestimmungen, Besonderer Teil
@@ -5978,12 +5985,12 @@ zwei Jahre sichergestellt ist, wird im unbefristeten Vertrag der gesicherte
 2
 3
 
-110
-
 Titel VIII Fassung vom 26. Juni 2012.
 § 336 erster Satz Fassung vom 26. Juni 2012.
 § 337bis eingefügt am 20. Juni 2011.
 § 338 Fassung vom 12. August 2014.
+
+109
 
 126.3
 Pensenteil (Sockelpensum) und ein darüber hinausgehender Pensenrahmen von höchstens drei Lektionen (Maximalpensum) für den nicht gesicherten Pensenteil festgelegt.
@@ -6027,12 +6034,12 @@ c) zwei Monate vor Ende des Mutterschaftsurlaubes.
 )
 2
 
+110
+
 § 338bis eingefügt am 12. August 2014.
 § 338bis Absatz 1 aufgehoben am 28. April 2020.
 § 338bis Absatz 1bis eingefügt am 28. April 2020.
 § 339 Fassung vom 17. Februar 2015.
-
-111
 
 126.3
 E. Inhalt des Anstellungsverhältnisses
@@ -6080,12 +6087,12 @@ Absatz 2 Buchstabe b verpflichtet werden.3)
 2
 3
 
-112
-
 § 341 Fassung vom 9. Mai 2011.
 § 342 Fassung vom 9. Mai 2011.
 § 342 Absatz 2 Fassung vom 26. Juni 2012.
 § 342 Absatz 3 aufgehoben am 9. Mai 2011.
+
+111
 
 126.3
 § 342bis.1) Umgestaltung des Anstellungsverhältnisses
@@ -6134,10 +6141,10 @@ direkt vorgesetzten Schulbehörde und bei den einzelnen Lehrpersonen.
 1
 2
 
+112
+
 § 342bis eingefügt am 25. Juni 2018.
 § 344 Absatz 2 Fassung vom 15. Dezember 2020.
-
-113
 
 126.3
 § 348. Nicht vorhersehbare Unterrichtsausfälle
@@ -6191,14 +6198,14 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 2
 3
 
-114
-
 § 347 aufgehoben am 9. Mai 2011.
 § 348 Absatz 2 aufgehoben am 12. Januar 2016.
 Titel Fassung vom 9. Mai 2011.
 § 349 Fassung vom 9. Mai 2011.
 § 349 Absatz 1 Fassung vom 26. Juni 2012.
 § 350 Fassung vom 9. Mai 2011.
+
+113
 
 126.3
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen
@@ -6247,10 +6254,10 @@ Ein Teilpensum beträgt in der Regel mindestens 10 Lektionen.
 1
 2
 
+114
+
 § 352 Absatz 4 angefügt am 26. August 2013.
 § 353 aufgehoben am 26. Juni 2012.
-
-115
 
 126.3
 § 356.1) Unterrichtspensum der Lehrpersonen des zusätzlichen
@@ -6302,8 +6309,6 @@ Die Altersentlastung für Lehrpersonen ohne Schulleitungsfunktion beträgt 3 Lek
 2
 3
 
-116
-
 § 356 Fassung vom 20. Juni 2011.
 § 357 Fassung vom 26. Juni 2012.
 § 358 Absatz 1 Fassung vom 9. Mai 2011.
@@ -6311,6 +6316,8 @@ Die Altersentlastung für Lehrpersonen ohne Schulleitungsfunktion beträgt 3 Lek
 § 359 Fassung vom 4. Juni 2013.
 § 360 Fassung vom 4. Juni 2013.
 § 360 Absatz 1 Fassung vom 4. Dezember 2018.
+
+115
 
 126.3
 2
@@ -6357,12 +6364,12 @@ Lohnes. Arbeitgeber und Arbeitnehmende haben weiterhin die vollen Beiträge an d
 2
 3
 
+116
+
 § 360 Absatz 2 Einleitungssatz Fassung vom 4. Dezember 2018.
 § 362 Fassung vom 4. Juni 2013.
 § 364 Absatz 1 Fassung vom 26. Juni 2012.
 § 364 Absatz 2 Fassung vom 26. Juni 2012.
-
-117
 
 126.3
 b. Löhne, Lohnnebenleistungen und Treueprämie
@@ -6401,9 +6408,9 @@ zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werde
 
 1
 
-118
-
 § 371 Fassung vom 20. Juni 2011.
+
+117
 
 126.3
 Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
@@ -6447,10 +6454,10 @@ berücksichtigt.
 1
 2
 
+118
+
 § 374 aufgehoben am 26. Juni 2012.
 § 376 Fassung vom 20. Juni 2011.
-
-119
 
 126.3
 1bis
@@ -6491,9 +6498,9 @@ Die Entschädigung für Zusatzstunden, die vor dem 1. Februar 2005 geleistet wor
 
 1
 
-120
-
 § 378 Absatz 1bis eingefügt am 8. Mai 2012.
+
+119
 
 126.3
 § 383bis.1) Übergangsbestimmung zur Änderung vom 20. Juni 2011
@@ -6515,10 +6522,10 @@ pro Woche gewährt.
 1
 2
 
+120
+
 § 383bis eingefügt am 20. Juni 2011.
 § 383ter eingefügt am 26. Juni 2012.
-
-121
 
 126.3
 Anhang 1: Lohn
@@ -6568,12 +6575,12 @@ Berufsausbildung oder Maturität
 2
 3
 
-122
-
 § 384 Fassung vom 20. Juni 2011.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
 § 384 Absatz 1 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
+
+121
 
 126.3
 Lehrpersonen und Lehrbeauftragte für den sonder- bzw. heilpädagogischen Unterricht werden wie folgt eingereiht:1)
@@ -6632,14 +6639,14 @@ Ein-
 2
 3
 
+122
+
 § 384 Absatz 2 Fassung vom 21. Dezember 2021.
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.3.
-
-123
 
 126.3
 
@@ -6684,6 +6691,14 @@ Lehrbeauftragte2)
 
 4
 
+)
+)
+)
+
+1
+2
+3
+
 Kantonales Kindergärtnerinnendiplom
 
 17
@@ -6701,24 +6716,15 @@ oder Studierende
 Berufsausbildung oder Maturität
 
 12
+9
 
 …3)
-
-)
-)
-)
-
-1
-2
-3
-
-124
 
 EDK Rechtssammlung 4.2.2.3.
 § 384 Absatz 3 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
 § 384 Absatz 4 aufgehoben am 26. Juni 2012.
 
-9
+123
 
 126.3
 5
@@ -6781,12 +6787,12 @@ und die Teuerungszulage.
 2
 3
 
+124
+
 EDK Rechtssammlung 4.2.2.3.
 § 384 Absatz 5 Kategorie «Lehrbeauftragte» Fassung vom 31. Mai 2022.
 EDK Rechtssammlung 4.2.2.5.
 § 385 Fassung vom 20. Juni 2011.
-
-125
 
 126.3
 2
@@ -6811,13 +6817,13 @@ b. …3)
 2
 3
 
-126
-
 Titel aufgehoben am 20. Juni 2011.
 §§ 386 – 392 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 393 - 394 aufgehoben am 20. Juni 2011.
 § 395 aufgehoben am 3. Dezember 2007.
+
+125
 
 126.3
 Anhang 2: Lohnnebenleistungen
@@ -6861,10 +6867,10 @@ und Beratung angemessene Entschädigungen festsetzen.
 1
 2
 
+126
+
 § 399 Fassung vom 26. Juni 2012.
 § 400 aufgehoben am 3. Dezember 2007.
-
-127
 
 126.3
 Anhang 3: Weitere Regelungen
@@ -6886,12 +6892,12 @@ e) ...4)
 2
 3
 
-128
-
 § 401 Buchstabe a aufgehoben am 8. Juni 2010.
 § 401 Buchstabe c aufgehoben am 8. Juni 2010.
 § 401 Buchstabe d aufgehoben am 3. Dezember 2007.
 § 401 Buchstabe e aufgehoben am 9. Mai 2011.
+
+127
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6938,11 +6944,11 @@ Unterrichtstätigkeit an einer Mittelschule und dem Bestehen eines schulinternen
 1
 2
 
+128
+
 § 402 bis eingefügt am 17. Februar 2015.
 § 403 Fassung vom 20. Juni 2011.
 § 404 Fassung vom 20. Juni 2011.
-
-129
 
 126.3
 Soweit das Pensum oder ein Teil davon voraussichtlich nicht für mehr als
@@ -6987,11 +6993,11 @@ Volksschule angelegten Prozess fort und legt Grundlagen für weitere Entwicklung
 1
 2
 
-130
-
 § 404bis eingefügt am 20. Juni 2011.
 § 405 Fassung vom 17. Februar 2015.
 § 406 Fassung vom 9. Mai 2011.
+
+129
 
 126.3
 Die Lehrpersonen sind verantwortlich für das Fach und den Unterricht,
@@ -7036,9 +7042,9 @@ in der Schulentwicklung;
 
 1
 
-§ 406bis eingefügt am 9. Mai 2011.
+130
 
-131
+§ 406bis eingefügt am 9. Mai 2011.
 
 126.3
 - Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbil-
@@ -7095,8 +7101,6 @@ Dauer vom Departement für Bildung und Kultur gewährt.
 3
 4
 
-132
-
 Die Aufhebung von § 406bis Absatz 2 Buchstabe b viertes Lemma vom 26. August 2013 (Inkrafttreten 1. August 2014) wurde mit RRB Nr. 2014/570 vom
 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch
 nicht in Kraft. Inkrafttreten gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018
@@ -7105,6 +7109,8 @@ am 1. August 2019.
 § 407 Absatz 3 angefügt am 9. Mai 2011.
 § 407 Absatz 4 angefügt am 9. Mai 2011.
 § 407bis eingefügt am 25. Juni 2018.
+
+131
 
 126.3
 Diese Regelung gilt nicht für den Mutterschafts- und Vaterschaftsurlaub.1)
@@ -7152,10 +7158,10 @@ Die jährliche Gesamtarbeitsleistung der Lehrpersonen entspricht grundsätzlich 
 1
 2
 
+132
+
 § 409 Absatz 2 Fassung vom 15. Dezember 2020.
 § 412bis eingefügt am 9. Mai 2011.
-
-133
 
 126.3
 zit festgesetzt. Die zeitliche Mehrbelastung wird in der unterrichtsfreien
@@ -7214,8 +7220,6 @@ angesetzt werden.
 
 5
 
-134
-
 Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
 Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
 § 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
@@ -7225,6 +7229,8 @@ Die Änderung von § 413 Absatz 4 eingefügt am 26. August 2013 (Inkrafttreten
 1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft. Inkrafttreten
 gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018 am 1. August 2019.
 § 313bis eingefügt am 9. Mai 2011.
+
+133
 
 126.3
 1b. Weiterbildung1)
@@ -7277,14 +7283,14 @@ Lehrpersonen, die eine Intensivweiterbildung absolvieren, sind verpflichtet, der
 2
 3
 
+134
+
 Titel eingefügt am 9. Mai 2011.
 § 414 Fassung vom 20. Juni 2011.
 § 414bis eingefügt am 9. Mai 2011.
 § 414ter eingefügt am 9. Mai 2011.
 § 414quater eingefügt am 9. Mai 2011.
 § 414quinquies eingefügt am 9. Mai 2011.
-
-135
 
 126.3
 2. Urlaub
@@ -7339,13 +7345,13 @@ b) für ein Pensum von 14–18.5 Lektionen: 2 Lektionen pro Woche;
 2
 3
 
-136
-
 § 415 Absatz 3 Fassung vom 15. Dezember 2020.
 § 417 Fassung vom 4. Juni 2013.
 § 418 Fassung vom 4. Juni 2013.
 § 418 Absatz 1 Fassung vom 4. Dezember 2018.
 § 418 Absatz 1bis eingefügt am 4. Dezember 2018.
+
+135
 
 126.3
 c) für ein Pensum von 9.5–13.5 Lektionen: 1 Lektion pro Woche.
@@ -7391,9 +7397,9 @@ Lohnes. Arbeitgeber und Arbeitnehmer haben weiterhin die vollen Beiträge an die
 
 1
 
-§ 420 Fassung vom 4. Juni 2013.
+136
 
-137
+§ 420 Fassung vom 4. Juni 2013.
 
 126.3
 b. Löhne und Lohnnebenleistungen
@@ -7434,9 +7440,9 @@ möglich ist, werden die Zusatzlektionen entschädigt.
 
 1
 
-138
-
 § 425 Fassung vom 20. Juni 2011.
+
+137
 
 126.3
 § 430.1) Entschädigung für Zusatzlektionen
@@ -7474,13 +7480,13 @@ in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 2
 3
 
+138
+
 § 430 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 432 – 437 aufgehoben am 20. Juni 2011.
 § 438 Fassung vom 20. Juni 2011.
 § 439bis eingefügt am 8. Mai 2012.
-
-139
 
 126.3
 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
@@ -7507,10 +7513,10 @@ dem neuen Lohn entspricht.
 1
 2
 
-140
-
 § 440bis eingefügt am 20. Juni 2011.
 § 440ter eingefügt am 17. Februar 2015.
+
+139
 
 126.3
 Anhang 1: Lohn
@@ -7563,6 +7569,8 @@ Anhang 2: …6)
 2
 3
 
+140
+
 § 441 aufgehoben am 20. Juni 2011.
 § 442 Fassung vom 17. Februar 2015.
 § 443 Fassung vom 20. Juni 2011.
@@ -7571,8 +7579,6 @@ Anhang 2: …6)
 Anhang 2 aufgehoben am 20. Juni 2011.
 §§ 445 und 446 aufgehoben am 20. Juni 2011.
 § 447 aufgehoben am 9. Mai 2011.
-
-141
 
 126.3
 Anhang 3: Einzelregelungen
@@ -7602,10 +7608,10 @@ Anhang 4: …1)
 1
 2
 
-142
-
 Anhang 4 aufgehoben am 9. Mai 2011.
 § 451 aufgehoben am 9. Mai 2011.
+
+141
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7652,11 +7658,11 @@ wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen
 2
 3
 
+142
+
 § 452 Fassung vom 9. Mai 2011.
 § 453 Fassung vom 20. Juni 2011.
 § 454 Fassung vom 20. Juni 2011.
-
-143
 
 126.3
 § 454bis.1) Befristete Anstellung
@@ -7709,12 +7715,12 @@ sich durch eine hohe Professionalität aus.4)
 1
 2
 
-144
-
 § 454bis eingefügt am 20. Juni 2011.
 § 455 Fassung vom 17. Februar 2015.
 § 456 Sachüberschrift Fassung vom 9. Mai 2011.
 § 456 Absatz 3 Fassung vom 9. Mai 2011.
+
+143
 
 126.3
 Die gewissenhafte Erfüllung der Pflichten allein vermag den Lehrerfolg
@@ -7760,13 +7766,13 @@ e) Übernahme von besonderen Aufgaben in Absprache mit der Schulleitung wie Schu
 2
 3
 
+144
+
 § 456 Absatz 5 Fassung vom 9. Mai 2011.
 § 456 Absatz 6 Fassung vom 9. Mai 2011.
 § 456 Absatz 7 Fassung vom 9. Mai 2011.
 § 456 Absatz 8 aufgehoben am 9. Mai 2011.
 § 456bis eingefügt am 9. Mai 2011.
-
-145
 
 126.3
 § 457. Pflichten bei Teilzeitbeschäftigung
@@ -7816,12 +7822,12 @@ verursachen, vorbehältlich anderslautender eidgenössischer oder kantona)
 2
 3
 
-146
-
 § 457 Absatz 1 Fassung vom 9. Mai 2011.
 § 457 Absatz 2 aufgehoben am 9. Mai 2011.
 § 457bis eingefügt am 25. Juni 2018.
 § 459 Absatz 2 Fassung vom 15. Dezember 2020.
+
+145
 
 126.3
 ler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Der Direktor
@@ -7868,9 +7874,9 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 
 1
 
-§ 463bis eingefügt am 9. Mai 2011.
+146
 
-147
+§ 463bis eingefügt am 9. Mai 2011.
 
 126.3
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen,
@@ -7922,8 +7928,6 @@ Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, d
 
 7
 
-148
-
 § 464 Fassung vom 22. April 2008.
 § 464 Absatz 1 Fassung vom 20. Juni 2011.
 § 464 Absatz 2 Fassung vom 20. Juni 2011.
@@ -7933,6 +7937,8 @@ Die Änderung von § 464 Absatz 5 eingefügt am 26. August 2013 (Inkrafttreten
 1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft. Inkrafttreten
 gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018 am 1. August 2019.
 § 465 Sachüberschrift Fassung vom 20. Juni 2011.
+
+147
 
 126.3
 2. Urlaub
@@ -7979,9 +7985,9 @@ Schuldienstes im Kanton Solothurn zu beziehen.
 
 1
 
-§ 466 Absatz 3 Fassung vom 15. Dezember 2020.
+148
 
-149
+§ 466 Absatz 3 Fassung vom 15. Dezember 2020.
 
 126.3
 6
@@ -8036,9 +8042,9 @@ Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
 
 1
 
-150
-
 § 474 Fassung vom 4. Juni 2013.
+
+149
 
 126.3
 5
@@ -8091,12 +8097,12 @@ Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektione
 2
 3
 
+150
+
 § 475 Fassung vom 4. Juni 2013.
 § 475 Absatz 1 Fassung vom 4. Dezember 2018.
 § 475 Absatz 1bis eingefügt am 4. Dezember 2018.
 § 477 Fassung vom 4. Juni 2013.
-
-151
 
 126.3
 2
@@ -8134,9 +8140,9 @@ Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 
 1
 
-152
-
 § 482 Fassung vom 20. Juni 2011.
+
+151
 
 126.3
 2. Zusatzlektionen
@@ -8176,13 +8182,13 @@ Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen s
 2
 3
 
+152
+
 § 487 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
 Titel 4. eingefügt am 8. Mai 2012.
 § 494bis eingefügt am 8. Mai 2012.
-
-153
 
 126.3
 E. Schlussbestimmungen
@@ -8205,9 +8211,9 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 1
 
-154
-
 § 496bis eingefügt am 20. Juni 2011.
+
+153
 
 126.3
 Anhang 1: Lohn
@@ -8255,12 +8261,12 @@ die Einreihung nach Absatz 1. Eine Höhereinreihung als in die maximale
 2
 3
 
+154
+
 § 497 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 § 498 Fassung vom 20. Juni 2011.
 § 499 Fassung vom 20. Juni 2011.
-
-155
 
 126.3
 Lohnklasse für Lehrpersonen der entsprechenden Berufsschulstufe ist nicht
@@ -8288,12 +8294,12 @@ c. …3)
 2
 3
 
-156
-
 Titel aufgehoben am 20. Juni 2011.
 § 500 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 501 und 502 aufgehoben am 20. Juni 2011.
+
+155
 
 126.3
 Anhang 2: Einzelregelungen
@@ -8335,12 +8341,12 @@ Mentorate errichten.
 2
 3
 
+156
+
 § 503 aufgehoben am 20. Juni 2011.
 Titel Fassung vom 22. April 2014.
 § 505 Fassung vom 22. April 2014.
 Sachüberschrift Fassung vom 22. April 2014.
-
-157
 
 126.3
 Wo die besonderen Umstände es erfordern, kann auch einer bereits im
@@ -8378,7 +8384,7 @@ oder die betreffende Mentorin während der Dauer der Stundenentlastung
 für andere Betreuungsaufgaben einsetzen.
 1
 
-158
+157
 
 126.3
 § 514. Entschädigung
@@ -8414,12 +8420,12 @@ Anhang 3: …3)
 2
 3
 
+158
+
 Titel c aufgehoben am 22. April 2008.
 §§ 516-518 aufgehoben am 22. April 2008.
 Anhang 3 aufgehoben am 9. Mai 2011.
 § 519 aufgehoben am 9. Mai 2011.
-
-159
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -8435,17 +8441,19 @@ A. ...2)
 2
 3
 
-160
-
 Titel XI aufgehoben am 8. Juni 2010.
 Titel A aufgehoben am 8. Juni 2010.
 §§ 520 - 521 aufgehoben am 8. Juni 2010.
+
+159
 
 126.3
 Inkrafttreten GAV am 1. Januar 2005 (§ 21).1)
 )
 
 1
+
+160
 
 Inkrafttreten der Änderungen vom:
 - 6. Dezember 2005 am 1. Juli 2005;
@@ -8505,10 +8513,9 @@ Bst. d);
 - 31. Mai 2022 am 1. August 2022;
 - 7. Juni 2022 am 1. August 2022;
 
-161
-
 126.3
-- 30. August 2022 am 1. September 2022,
-- 24. Oktober 2022 am 1. November 2022.
+- 30. August 2022 am 1. September 2022;
+- 24. Oktober 2022 am 1. November 2022;
+- 31. Januar 2023 am 1. Januar 2023.
 
-162
+161
