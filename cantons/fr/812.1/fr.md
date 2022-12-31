@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7649/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les eaux
 
 (LCEaux)
 
-du 18.12.2009 (version entrée en vigueur le 01.12.2022)
+du 18.12.2009 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -209,9 +209,11 @@ Décrète:
 
 <sup>4</sup> Aucune nouvelle zone d'activité ne peut être créée dans un périmètre de protection des eaux souterraines.
 
-###### Art. 21 Intervention en cas d'accident et police de la protection des eaux (art. 49 LEaux)
+###### Art. 21 Intervention en cas de pollution environnementale et police de la protection des eaux (art. 49 LEaux)
 
-<sup>1</sup> L'intervention en cas d'accident par hydrocarbures ou autres substances polluantes et la police de la protection des eaux sont assurées par les organismes désignés par le règlement d'exécution. Celui-ci fixe les modalités d'intervention.
+<sup>1</sup> L'intervention en cas de pollution environnementale et la police de la protection des eaux sont assurées par les organismes désignés par le règlement d'exécution. La législation sur la défense incendie et les secours est réservée.
+
+<sup>2</sup> L'intervention couvre les atteintes nuisibles au sens de la loi fédérale sur la protection des eaux. Elle couvre en outre toutes les atteintes à l'environnement au sens de la loi fédérale sur la protection de l'environnement.
 
 # 4 Aménagement des cours d'eau et des lacs
 
@@ -343,17 +345,9 @@ Décrète:
 
 <sup>7</sup> L'éventuel bénéfice de la vente des matériaux, après déduction des taxes et des frais d'extraction, est destiné aux travaux d'aménagement, de revitalisation et d'entretien des cours d'eau prévus par le plan directeur du bassin versant concerné.
 
-## 4.3 Ouvrages pour la navigation concessionnée
+## 4.3 …
 
-###### Art. 37 Obligation de construire et de conserver
-
-<sup>1</sup> L'obligation de construire, de reconstruire et de conserver les ports et débarcadères utilisés par les bateaux d'une entreprise de navigation concessionnée incombe à la commune du lieu de situation du port.
-
-<sup>2</sup> Les môles, digues, ouvrages et travaux destinés à assurer le maintien de la navigabilité des voies d'eau sont assimilés aux ports.
-
-<sup>3</sup> Les conventions intercantonales concernant la reconstruction et la conservation des ouvrages de la IIe correction des eaux du Jura sont réservées.
-
-<sup>4</sup> La législation fédérale sur la navigation intérieure est réservée.
+###### Art. 37 …
 
 # 5 Financement
 
@@ -495,31 +489,27 @@ Décrète:
 
 <sup>2</sup> Cette aide financière ne doit pas excéder le montant de la subvention cantonale prévisible.
 
-## 5.3 Ouvrages pour la navigation concessionnée
+## 5.3 …
 
-###### Art. 53 Coût
+###### Art. 53 …
 
-<sup>1</sup> Le coût des travaux des ouvrages pour la navigation concessionnée (art. 37) est à la charge de la commune.
-
-<sup>2</sup> Lorsqu'un port ou débarcadère représente un avantage particulier pour d'autres communes ou des tiers, une participation financière est exigée. Cette participation est fixée selon le degré d'intérêt. Le règlement d'exécution définit le périmètre et les critères applicables.
-
-###### Art. 54 Subvention
-
-<sup>1</sup> L'Etat peut subventionner les travaux de construction, de reconstruction et de réfection. Le taux est fixé par le règlement d'exécution.
+###### Art. 54 …
 
 # 6 Exécution
 
-###### Art. 55 Frais d'intervention en cas d'atteinte nuisible aux eaux
+###### Art. 55 Frais d'intervention en cas d'atteinte nuisible
 
-<sup>1</sup> Les frais d'intervention résultant d'une atteinte nuisible (art. 59 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement) sont mis à la charge de celui ou celle qui a provoqué l'intervention (le perturbateur ou la perturbatrice).
+<sup>1</sup> Les frais d'intervention résultant d'une atteinte nuisible (art. 59 de la loi fédérale sur la protection de l'environnement et art. 54 de la loi fédérale sur la protection des eaux) sont mis à la charge de celui ou celle qui a provoqué l'intervention (le perturbateur ou la perturbatrice).
 
 <sup>2</sup> Lorsqu'il y a plusieurs perturbateurs ou perturbatrices, les frais sont répartis dans une proportion correspondant à la part de responsabilité de chacun ou chacune.
 
-<sup>3</sup> Lorsque le perturbateur ou la perturbatrice est inconnu-e ou insolvable, les frais sont pris en charge à parts égales par l'Etat et par la commune sur le territoire de laquelle l'atteinte a été causée.
+<sup>3</sup> …
 
 <sup>4</sup> La procédure d'avance de frais et de recouvrement est précisée dans le règlement d'exécution.
 
 <sup>5</sup> Les frais sont calculés sur la base du tarif fixé par le Conseil d'Etat.
+
+<sup>6</sup> Les frais d'intervention des sapeurs-pompiers sont réglés dans la législation sur la défense incendie et les secours.
 
 ###### Art. 56 Hypothèque légale
 
@@ -660,6 +650,18 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 08.09.2011 | Art. 56 | modifié | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 56 | modifié | 01.01.2013 | 2012_016 |
 | 04.02.2020 | Art. 42 al. 1, a) | modifié | 01.03.2020 | 2020_015 |
+| 26.03.2021 | Art. 21 | titre modifié | 01.01.2023 | 2021_044 |
+| 26.03.2021 | Art. 21 al. 1 | modifié | 01.01.2023 | 2021_044 |
+| 26.03.2021 | Art. 21 al. 2 | introduit | 01.01.2023 | 2021_044 |
+| 26.03.2021 | Art. 55 | titre modifié | 01.01.2023 | 2021_044 |
+| 26.03.2021 | Art. 55 al. 1 | modifié | 01.01.2023 | 2021_044 |
+| 26.03.2021 | Art. 55 al. 3 | abrogé | 01.01.2023 | 2021_044 |
+| 26.03.2021 | Art. 55 al. 6 | introduit | 01.01.2023 | 2021_044 |
+| 05.11.2021 | Section 4.3 | abrogé | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 37 | abrogé | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Section 5.3 | abrogé | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 53 | abrogé | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 54 | abrogé | 01.01.2023 | 2021_147 |
 | 14.10.2022 | Art. 45 al. 3 | modifié | 01.12.2022 | 2022_109 |
 | 14.10.2022 | Art. 47 al. 3a | introduit | 01.12.2022 | 2022_109 |
 | 14.10.2022 | Art. 47 al. 4 | abrogé | 01.12.2022 | 2022_109 |
@@ -671,11 +673,23 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 21 | titre modifié | 26.03.2021 | 01.01.2023 | 2021_044 |
+| Art. 21 al. 1 | modifié | 26.03.2021 | 01.01.2023 | 2021_044 |
+| Art. 21 al. 2 | introduit | 26.03.2021 | 01.01.2023 | 2021_044 |
+| Section 4.3 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 37 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 42 al. 1, a) | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 45 al. 3 | modifié | 14.10.2022 | 01.12.2022 | 2022_109 |
 | Art. 47 al. 3a | introduit | 14.10.2022 | 01.12.2022 | 2022_109 |
 | Art. 47 al. 4 | abrogé | 14.10.2022 | 01.12.2022 | 2022_109 |
 | Art. 47a | introduit | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Section 5.3 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 53 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 54 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 55 | titre modifié | 26.03.2021 | 01.01.2023 | 2021_044 |
+| Art. 55 al. 1 | modifié | 26.03.2021 | 01.01.2023 | 2021_044 |
+| Art. 55 al. 3 | abrogé | 26.03.2021 | 01.01.2023 | 2021_044 |
+| Art. 55 al. 6 | introduit | 26.03.2021 | 01.01.2023 | 2021_044 |
 | Art. 56 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 56 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 61 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
