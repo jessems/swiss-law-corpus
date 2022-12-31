@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "256"
 title: "Verordnung über die öffentlichen Beurkundungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/256/versions/3005/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/256/versions/3994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10498"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die öffentlichen Beurkundungen
 
 (Beurkundungsverordnung, BeurkV)
 
-vom 24.11.1973 (Stand 01.01.2016)
+vom 24.11.1973 (Stand 01.01.2023)
 
 Das Obergericht des Kantons Luzern,
 
@@ -33,11 +33,11 @@ beschliesst:
 
 - a. der Ausweis über das Ergebnis der Notariatsprüfung;
 - b. der Ausweis über die Haftpflichtversicherung;
-- c. der Ausweis über den Wohnsitz im Kanton Luzern.
+- c. \* der Ausweis über den Wohnsitz in der Schweiz.
 
 <sup>3</sup> Inhaber eines ausserkantonalen Anwaltspatentes haben dem Gesuch die Bewilligung zur Berufsausübung im Kanton Luzern beizulegen.
 
-<sup>4</sup> Gemeindeschreiber und vollamtliche, patentierte Gemeindeschreibersubstituten haben dem Gesuch das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl zum Gemeindeschreiber bzw. zum vollamtlichen Gemeindeschreibersubstituten beizulegen.
+<sup>4</sup> Gemeindeschreiber und ihre voll- oder hauptamtlichen, patentierten Substituten haben dem Gesuch das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl zum Gemeindeschreiber bzw. zum voll- oder hauptamtlichen Substituten beizulegen. \*
 
 <sup>5</sup> Andere Beamte mit Gemeindeschreiberfunktionen haben darzutun, dass für die Zuerkennung der Beurkundungsbefugnis ein Bedürfnis besteht. Ferner haben sie dem Gesuch das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl zum Beamten mit Gemeindeschreiberfunktionen beizulegen.
 
@@ -503,6 +503,8 @@ V XVIII 748
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.11.1973 | 01.01.1974 | Erstfassung | V XVIII 748 |
+| § 1 Abs. 2, c. | 27.09.2022 | 01.01.2023 | geändert | G 2022-055 |
+| § 1 Abs. 4 | 27.09.2022 | 01.01.2023 | geändert | G 2022-055 |
 | § 3 Abs. 1, a. | 03.10.2002 | 01.04.2003 | geändert | G 2002 510 |
 | § 3 Abs. 1, b. | 30.09.1987 | 01.01.1988 | geändert | G 1987 275 |
 | § 3 Abs. 1, b. | 12.10.2015 | 01.01.2016 | geändert | G 2015 240 |
@@ -665,6 +667,8 @@ V XVIII 748
 | 12.10.2015 | 01.01.2016 | § 44 Abs. 1 | geändert | G 2015 240 |
 | 12.10.2015 | 01.01.2016 | § 45 Abs. 5 | geändert | G 2015 240 |
 | 12.10.2015 | 01.01.2016 | § 48 Abs. 1 | geändert | G 2015 240 |
+| 27.09.2022 | 01.01.2023 | § 1 Abs. 2, c. | geändert | G 2022-055 |
+| 27.09.2022 | 01.01.2023 | § 1 Abs. 4 | geändert | G 2022-055 |
 
 [^1]: SRL Nr. 255
 [^2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 1–5, 7, 8 und 51 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
