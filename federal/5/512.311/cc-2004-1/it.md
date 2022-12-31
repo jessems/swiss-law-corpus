@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Ordinanza del DDPS dell' 11 dicembre 2003 sul tiro fuori del servizio (Ordinanza del DDPS sul tiro)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2004-1-20160101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2004-1-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DDPS <br>sul tiro fuori del servizio
 
 (Ordinanza del DDPS sul tiro)
 
-dell’11 dicembre 2003 (Stato 1° gennaio 2016) (Stato 1° gennaio 2016)
+dell’11 dicembre 2003 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS), <br>d’intesa con il Dipartimento federale delle finanze,
 
@@ -27,7 +27,8 @@ ordina:
 
 ###### Art. 1
 
-- [tab] L’istruzione al tiro a 300 m con il fucile d’assalto e l’istruzione al tiro a 25 e 50 m con la pistola comprende:
+L’istruzione al tiro a 300 m con il fucile d’assalto e l’istruzione al tiro a 25 e 50 m con la pistola comprende:
+
 - a. l’istruzione alla tecnica di tiro;
 - b. l’istruzione alla partenza del colpo;
 - c. l’apprendimento e il consolidamento del maneggio corretto dell’arma;
@@ -48,15 +49,15 @@ La Confederazione consegna munizione gratuita per le manifestazioni di tiro segu
 
 <sup>2</sup> Per gli esercizi di tiro facoltativi del tiro fuori del servizio, la Confederazione conse-gna munizione a pagamento a un prezzo d’acquisto stabilito nell’allegato 7.[^3]
 
-###### Art. 3 Tiri per giovani con fucile d’assalto
+###### Art. 3 Manifestazioni di tiro per giovani con fucile d’assalto[^4]
 
-<sup>1</sup> I tiri per giovani sono sostenuti, su richiesta, mediante la consegna di munizione a pagamento e, sempre che le scorte lo consentano, il prestito di fucili d’assalto 90 <br>(F ass 90). Per il prestito sono applicabili per analogia le disposizioni degli articoli 48 segg.
+<sup>1</sup> Le manifestazioni di tiro per giovani sono sostenute, su richiesta, mediante la consegna di munizione a pagamento e, sempre che le scorte lo consentano, il prestito di fucili d’assalto 90 (F ass 90). Per il prestito sono applicabili per analogia le disposizioni degli articoli 48 segg.[^5]
 
 <sup>2</sup> I tiri per giovani possono essere organizzati soltanto da società di tiro riconosciute. I partecipanti devono essere istruiti al maneggio dell’arma e assistiti da monitori di tiro o da allenatori della Federazione sportiva svizzera di tiro (FST).
 
 <sup>3</sup> Le domande devono essere presentate all’Aggruppamento Difesa, allegando i documenti comprovanti l’esistenza di una copertura assicurativa ai sensi dell’articolo 5, al più tardi tre mesi prima della manifestazione. L’Aggruppamento Difesa decide in merito alla consegna di munizione a pagamento e al prestito di fucili d’assalto 90.
 
-<sup>4</sup> Per i corsi d’istruzione dei giovani non sono consegnate armi in prestito.[^4]
+<sup>4</sup> Per i corsi d’istruzione dei giovani non sono consegnate armi in prestito.[^6]
 
 ###### Art. 4 Tiri al di fuori delle società di tiro riconosciute
 
@@ -69,7 +70,7 @@ Al di fuori delle società di tiro riconosciute possono essere effettuati, previ
 
 <sup>2</sup> Le domande devono essere presentate, al più tardi tre mesi prima del tiro, all’Aggruppamento Difesa allegando i documenti giustificativi conformemente al capoverso 1. L’Aggruppamento Difesa decide in merito alle domande e alla consegna di munizione a pagamento.
 
-###### Art. 4a[^5] Tiri storici
+###### Art. 4a[^7] Tiri storici
 
 <sup>1</sup>
 
@@ -83,23 +84,23 @@ L’Aggruppamento Difesa sostiene i tiri storici. Su domanda, possono beneficiar
 
 <sup>3</sup> L’Aggruppamento Difesa decide in merito alle domande, alla consegna di munizione a pagamento e ai premi della Confederazione.
 
-###### Art. 5[^6] Copertura assicurativa
+###### Art. 5[^8] Copertura assicurativa
 
-I partecipanti a tiri per giovani, a manifestazioni di tiro al di fuori delle società di tiro riconosciute e a tiri storici devono essere assicurati contro le conseguenze di infortuni e di danni materiali nonché le pretese in materia di responsabilità civile.
+L’organizzazione responsabile dello svolgimento del tiro fuori del servizio assicura i partecipanti alle manifestazioni di tiro per giovani, a manifestazioni di tiro al di fuori delle società riconosciute e a tiri storici contro le conseguenze di infortuni e di danni materiali nonché le pretese in materia di responsabilità civile.
 
-# Capitolo 3: Dispense[^7]
+# Capitolo 3: Dispense[^9]
 
 ###### Art. 6
 
 Sono dispensati dal tiro obbligatorio segnatamente:
 
 - a. gli obbligati al tiro che durante l’anno in questione prestano almeno 45 giorni di servizio militare con soldo;
-- a<sup>bis</sup>.[^8] gli obbligati al tiro che durante l’anno in questione prestano almeno 45 giorni di istruzione o impiego nell’ambito della promozione della pace, del rafforzamento dei diritti dell’uomo e dell’aiuto umanitario;
+- a<sup>bis</sup>.[^10] gli obbligati al tiro che durante l’anno in questione prestano almeno 45 giorni di istruzione o impiego nell’ambito della promozione della pace, del rafforzamento dei diritti dell’uomo e dell’aiuto umanitario;
 - b. gli obbligati al tiro che hanno ottenuto un congedo per l’estero prima del 1° agosto, nonché le persone soggette all’obbligo di prestare servizio militare che rientrano da un congedo all’estero e sono riequipaggiati con l’arma personale soltanto dopo il 31 luglio;
-- c. gli obbligati al tiro ai quali l’arma personale è stata ritirata in via cautelare conformemente all’articolo 7 dell’ordinanza del 5 dicembre 2003[^9] sull’equipaggiamento personale dei militari ed è stata riconsegnata soltanto dopo il 31 luglio;
+- c. gli obbligati al tiro ai quali l’arma personale è stata ritirata in via cautelare conformemente all’articolo 7 dell’ordinanza del 5 dicembre 2003[^11] sull’equipaggiamento personale dei militari ed è stata riconsegnata soltanto dopo il 31 luglio;
 - d. le persone soggette all’obbligo di prestare servizio militare rincorporate nell’esercito e riequipaggiate con l’arma personale soltanto dopo il 31 luglio;
 - e. i militari dispensati da una Commissione per la visita sanitaria (CVS), se la dispensa scade dopo il 31 luglio;
-- f. i militari dispensati dalle autorità militari del Cantone di domicilio a causa di privazione della libertà personale o malattia, se la dispensa scade dopo il 31 luglio;
+- f.[^12] i militari dispensati dalle autorità militari del Cantone di domicilio a causa di privazione della libertà personale, malattia, infortunio o maternità, se la dispensa scade dopo il 31 luglio;
 - g. gli obbligati al tiro che, in seguito a rifiuto del servizio, sono oggetto di un’inchiesta penale o stanno scontando una pena;
 - h. gli obbligati al tiro che hanno presentato una domanda per il servizio militare non armato, fino al momento in cui la pertinente decisione è passata in giudicato;
 - i. gli obbligati al tiro che hanno presentato una domanda d’ammissione al servizio civile, fino al momento in cui la pertinente decisione è passata in giudicato.
@@ -116,17 +117,17 @@ La FST è l’unica associazione nazionale di tiratori riconosciuta.
 
 ###### Art. 8 Monitori di tiro
 
-<sup>1</sup> È riconosciuto come monitore di tiro a 300 m chi ha assolto con successo un corso per monitori di tiro a 300 m o un corso per monitori dei giovani tiratori.
+<sup>1</sup> È riconosciuto come monitore di tiro a 300 m chi ha assolto con successo un corso per monitori di tiro a 300 m o un corso per capi dei giovani tiratori[^13].
 
 <sup>2</sup> È riconosciuto come monitore di tiro a 25/50 m chi ha assolto con successo un corso per monitori di tiro a 25/50 m.
 
-<sup>3</sup> I monitori di tiro dirigono gli esercizi federali e gli esercizi di tiro facoltativi secondo l’articolo 4 capoverso 1 lettere a e b dell’ordinanza sul tiro. Sono in particolare responsabili dell’assistenza ai tiratori deboli e inesperti.[^10]
+<sup>3</sup> I monitori di tiro dirigono gli esercizi federali e gli esercizi di tiro facoltativi secondo l’articolo 4 capoverso 1 lettere a e b dell’ordinanza sul tiro. Sono in particolare responsabili dell’assistenza ai tiratori deboli e inesperti.[^14]
 
-###### Art. 9 Monitori dei giovani tiratori
+###### Art. 9 Capi dei giovani tiratori
 
-<sup>1</sup> È riconosciuto come monitore dei giovani tiratori chi ha assolto con successo un corso per monitori dei giovani tiratori.
+<sup>1</sup> È riconosciuto come monitore dei giovani tiratori chi ha assolto con successo un corso per capi dei giovani tiratori.
 
-<sup>2</sup> I monitori dei giovani tiratori sono competenti segnatamente per l’istruzione dei giovani tiratori e possono essere attivi come monitori di tiro a 300 m.
+<sup>2</sup> I capi dei giovani tiratori sono competenti per l’istruzione dei giovani tiratori e possono essere attivi come monitori di tiro a 300 m.[^15]
 
 ###### Art. 10 Rapporto d’istruzione
 
@@ -138,13 +139,13 @@ Partecipano al rapporto in qualità di rappresentanti delle società di tiro:
 
 - a. il presidente;
 - b. il segretario di tiro;
-- c. i monitori di tiro a 300 m;
-- d. i monitori di tiro a 25/50 m; e
-- e. i monitori dei giovani tiratori.
+- c.[^16] almeno un monitore di tiro a 300 m;
+- d.[^17] almeno un monitore di tiro a 25/50 m; e
+- e. i capi dei giovani tiratori.
 
-<sup>3</sup> I monitori dei giovani tiratori devono partecipare soltanto se nell’anno in questione è organizzato un corso per giovani tiratori.
+<sup>3</sup> I capi dei giovani tiratori devono partecipare soltanto se nell’anno in questione è organizzato un corso per giovani tiratori.
 
-###### Art. 11[^11] Via di servizio
+###### Art. 11[^18] Via di servizio
 
 Le società di tiro indirizzano tutte le domande, le richieste e le notificazioni al membro competente della commissione cantonale di tiro.
 
@@ -152,7 +153,7 @@ Le società di tiro indirizzano tutte le domande, le richieste e le notificazion
 
 Le società di tiro poste sotto sorveglianza speciale possono organizzare esercizi federali soltanto in presenza di un membro della commissione cantonale di tiro.
 
-###### Art. 12a[^12] Pubblicazione di classifiche
+###### Art. 12a[^19] Pubblicazione di classifiche
 
 <sup>1</sup> Le società di tiro possono allestire e pubblicare classifiche di gare di tiro svolte nel quadro di esercizi di tiro e corsi d’istruzione secondo l’articolo 4 capoverso 1 dell’ordinanza sul tiro.
 
@@ -162,19 +163,19 @@ Le società di tiro poste sotto sorveglianza speciale possono organizzare eserci
 
 # Capitolo 5: Organizzazione dei tiri
 
-###### Art. 13[^13] Prescrizioni di sicurezza
+###### Art. 13[^20] Prescrizioni di sicurezza
 
-<sup>1</sup> Per il tiro fuori del servizio sono applicabili i regolamenti delle armi emanati dall’esercito e l’ordinanza del 15 novembre 2004[^14] sugli impianti per il tiro fuori del servizio.
+<sup>1</sup> Per il tiro fuori del servizio sono applicabili i regolamenti delle armi emanati dall’esercito e l’ordinanza del 15 novembre 2004[^21] sugli impianti per il tiro fuori del servizio.
 
 <sup>2</sup> I monitori di tiro sono responsabili del rispetto delle prescrizioni di sicurezza.
 
-###### Art. 14[^15] Sorveglianza
+###### Art. 14[^22] Sorveglianza
 
 <sup>1</sup> I monitori di tiro assumono la responsabilità dei tiri nell’ambito degli esercizi federali e degli esercizi di tiro facoltativi.
 
 <sup>2</sup> Essi eseguono il controllo della scarica.
 
-###### Art. 15[^16] Protezione dell’udito
+###### Art. 15[^23] Protezione dell’udito
 
 <sup>1</sup> Durante gli esercizi di tiro, tutte le persone presenti nello stand di tiro devono portare cuffie di protezione dell’udito. I pertinenti avvisi devono essere esposti in modo ben visibile negli stand di tiro.
 
@@ -188,11 +189,11 @@ Le società di tiro poste sotto sorveglianza speciale possono organizzare eserci
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 16[^17] Avviso concernente gli esercizi federali, gli esercizi di tiro<br>e i corsi di tiro
+###### Art. 16[^24] Avviso concernente gli esercizi federali, gli esercizi di tiro<br>e i corsi di tiro
 
-<sup>1</sup> La società di tiro iscrive nel sistema Amministrazione della federazione e delle società (AFS), almeno 14 giorni prima del primo esercizio federale, ma al più tardi entro il 10 aprile, la data, l’ora e il luogo di tutti gli esercizi federali, gli esercizi di tiro facoltativi e i corsi di tiro previsti entro il 31 agosto.
+<sup>1</sup> La società di tiro iscrive nel sistema di informazione Tiro e attività fuori del servizio (SAT-Admin), almeno 14 giorni prima del primo esercizio di tiro, ma al più tardi entro il 10 aprile, la data, l’ora e il luogo di tutti gli esercizi federali previsti entro il 31 agosto ed entro la fine dell’anno civile tutti gli altri esercizi di tiro facoltativi e i corsi di tiro.[^25]
 
-<sup>2</sup> Se una registrazione deve essere modificata dopo il 10 aprile, tale modifica deve essere comunicata immediatamente al membro della commissione cantonale di tiro, che provvede ad aggiornare la registrazione nel sistema AFS.
+<sup>2</sup> Se una registrazione deve essere modificata dopo il 10 aprile, tale modifica deve essere comunicata immediatamente al membro della commissione cantonale di tiro, che provvede ad aggiornare la registrazione nel sistema SAT-Admin.[^26]
 
 <sup>3</sup> Prima del rapporto d’istruzione, le società possono svolgere esercizi federali, corsi per giovani tiratori e corsi per giovani tiratori alla pistola soltanto con il consenso del presidente della commissione cantonale di tiro competente.
 
@@ -200,17 +201,17 @@ Le società di tiro poste sotto sorveglianza speciale possono organizzare eserci
 
 <sup>1</sup> Chi, nell’anno in questione, compie il 20° anno d’età o ha assolto la scuola reclute è autorizzato a eseguire in una società di tiro, una volta l’anno e per genere di arma, gli esercizi federali con l’arma corta da fuoco e l’arma da fuoco portatile.
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> ...[^27]
 
 <sup>3</sup> Il programma obbligatorio con la pistola e il tiro in campagna con la pistola possono essere effettuati ognuno soltanto una volta. La scelta delle distanze è libera.
 
 <sup>4</sup> I dettagli concernenti gli esercizi federali sono disciplinati nell’allegato 1.
 
-<sup>5</sup> Agli esercizi federali può essere ammesso unicamente chi offre la garanzia di maneggiare con sicurezza l’arma. I comitati delle società di tiro sono responsabili per l’ammissione.[^19]
+<sup>5</sup> Agli esercizi federali può essere ammesso unicamente chi offre la garanzia di maneggiare con sicurezza l’arma. I comitati delle società di tiro sono responsabili per l’ammissione.[^28]
 
 ###### Art. 18 Diritto di partecipazione per giovani tiratori e per giovani tiratori con la pistola
 
-<sup>1</sup> Agli esercizi federali alla distanza di 300 m possono essere ammessi anche i partecipanti ai corsi per giovani tiratori.
+<sup>1</sup> Agli esercizi federali alla distanza di 300 m sono ammessi anche i partecipanti ai corsi per giovani tiratori.[^29]
 
 <sup>2</sup> Agli esercizi federali alla distanza di 25 m possono essere ammessi anche i tiratori che nell’anno in questione compiono il 17° anno d’età e partecipano a un corso d’istruzione per giovani al tiro con la pistola.
 
@@ -224,7 +225,7 @@ I tiratori stranieri possono partecipare agli esercizi federali, sempre che adem
 
 <sup>1</sup> I sottufficiali e i militari di truppa obbligati al tiro eseguono il programma obbligatorio a 300 m con la loro arma personale. Gli esercizi possono essere eseguiti con l’arma di un altro tiratore soltanto per motivi di forza maggiore.
 
-<sup>2</sup> Gli ufficiali subalterni obbligati al tiro eseguono il programma obbligatorio a 300 m con la loro arma personale in prestito. Se non hanno un’arma personale in prestito, possono utilizzare l’arma di un altro tiratore. [^20]
+<sup>2</sup> Gli ufficiali subalterni obbligati al tiro eseguono il programma obbligatorio a 300 m con la loro arma personale in prestito. Se non hanno un’arma personale in prestito, possono utilizzare l’arma di un altro tiratore. [^30]
 
 <sup>3</sup> Gli ufficiali subalterni obbligati al tiro eseguono il programma obbligatorio a 25 m con la loro arma personale.
 
@@ -232,7 +233,7 @@ I tiratori stranieri possono partecipare agli esercizi federali, sempre che adem
 
 <sup>5</sup> I membri dei corpi di polizia e del Corpo delle guardie di confine possono eseguire gli esercizi federali con la propria arma di servizio.
 
-<sup>6</sup> Gli altri tiratori eseguono gli esercizi federali con un’arma d’ordinanza o un’arma autorizzata secondo l’elenco dei mezzi ausiliari.[^21]
+<sup>6</sup> Gli altri tiratori eseguono gli esercizi federali con un’arma d’ordinanza o un’arma autorizzata secondo l’elenco dei mezzi ausiliari.[^31]
 
 ###### Art. 21 Fogli di stand
 
@@ -249,7 +250,7 @@ L’Aggruppamento Difesa designa:
 
 <sup>2</sup> I dettagli concernenti i bersagli e il modo di marcare sono disciplinati negli allegati 2 e 3.
 
-###### Art. 23[^22] Marcatori
+###### Art. 23[^32] Marcatori
 
 Una persona può essere impiegata come marcatore a partire dall’anno in cui compie 15 anni.
 
@@ -261,7 +262,7 @@ Una persona può essere impiegata come marcatore a partire dall’anno in cui co
 
 <sup>2</sup> Su richiesta, l’ufficiale federale di tiro competente può autorizzare eccezioni.
 
-###### Art. 25[^23] Controllo
+###### Art. 25[^33] Controllo
 
 <sup>1</sup> In occasione degli esercizi federali a 300 m il controllo d’entrata dev’essere eseguito da un monitore di tiro.
 
@@ -273,7 +274,7 @@ Una persona può essere impiegata come marcatore a partire dall’anno in cui co
 
 <sup>5</sup> La società di tiro verifica l’identità degli obbligati al tiro e determina se il programma obbligatorio non è già stato svolto presso un’altra società di tiro.
 
-###### Art. 26[^24] Colpi di prova
+###### Art. 26[^34] Colpi di prova
 
 <sup>1</sup> Prima dei singoli esercizi i tiratori possono acquistare cartucce per colpi di prova.
 
@@ -298,11 +299,11 @@ Il tiro obbligatorio è considerato assolto quando l’obbligato al tiro:
 
 <sup>2</sup> Per ogni ripetizione dev’essere utilizzato un nuovo foglio di stand con l’avvertenza «Ripetizione 1 o 2».
 
-<sup>3</sup> Nel libretto delle prestazioni o nel libretto di tiro devono essere iscritti i risultati di tutti i programmi tirati. Le ripetizioni vanno contrassegnate con l’avvertenza «Ripetizione 1 o 2».
+<sup>3</sup> Nel libretto delle prestazioni sono iscritti i risultati di tutti i programmi tirati. Le ripetizioni vanno contrassegnate con l’avvertenza «Ripetizione 1» o «ripetizione 2».[^35]
 
-<sup>4</sup> Gli obbligati al tiro che, dopo due ripetizioni, non hanno assolto il tiro obbligatorio a 300 m sono considerati «rimasti».
+<sup>4</sup> Gli obbligati al tiro che non hanno assolto il tiro obbligatorio a 300 m sono considerati «rimasti».[^36]
 
-<sup>5</sup> Gli obbligati al tiro che, dopo due ripetizioni, non hanno assolto il tiro obbligatorio a 25 m, devono eseguire il programma obbligatorio a 300 m (art. 10 cpv. 2 dell’ordinanza sul tiro).
+<sup>5</sup> Gli obbligati al tiro che non hanno assolto il tiro obbligatorio a 25 m, devono eseguire il programma obbligatorio a 300 m (art. 10 cpv. 2 dell’ordinanza sul tiro).[^37]
 
 ## Sezione 3: Tiro in campagna
 
@@ -320,7 +321,7 @@ Il tiro obbligatorio è considerato assolto quando l’obbligato al tiro:
 
 <sup>1</sup> La FST stabilisce le giornate di tiro d’intesa con l’Aggruppamento Difesa.
 
-<sup>2</sup> Negli impianti di tiro nei quali ha luogo il tiro in campagna, durante le mezze giornate riservate a tal fine non è consentito tirare, prima o contemporaneamente, altri esercizi alla stessa distanza.
+<sup>2</sup> ...[^38]
 
 ###### Art. 31 Attestazione
 
@@ -330,7 +331,7 @@ I risultati ottenuti al tiro in campagna devono essere attestati dalla società 
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 32[^25]
+###### Art. 32[^39]
 
 ###### Art. 33 Mezzi ausiliari autorizzati
 
@@ -338,13 +339,13 @@ I risultati ottenuti al tiro in campagna devono essere attestati dalla società 
 
 <sup>2</sup> L’Aggruppamento Difesa allestisce un catalogo dei mezzi ausiliari autorizzati per le armi d’ordinanza.
 
-<sup>3</sup> Prima di emanare l’elenco consulta la FST.[^26]
+<sup>3</sup> Prima di emanare l’elenco consulta la FST.[^40]
 
-###### Art. 34[^27] Armi difettose
+###### Art. 34[^41] Armi difettose
 
 Le armi d’ordinanza della Confederazione che durante gli esercizi si rivelano difettose vanno spedite dai loro detentori, etichettate e accompagnate da una descrizione del guasto, al più vicino punto di ristabilimento della Base logistica dell’esercito (BLEs).
 
-###### Art. 35[^28] Scambio o perdita
+###### Art. 35[^42] Scambio o perdita
 
 <sup>1</sup> I tiratori sono personalmente responsabili della loro arma.
 
@@ -354,7 +355,7 @@ Le armi d’ordinanza della Confederazione che durante gli esercizi si rivelano 
 
 ###### Art. 36 Custodia
 
-<sup>1</sup> Le armi possono essere custodite negli stand dei tiratori soltanto se i locali o i contenitori sono conformi ai requisiti di sicurezza per l’immagazzinamento di munizioni. Gli otturatori devono essere custoditi sotto chiave separatamente dalle armi.[^29]
+<sup>1</sup> Le armi possono essere custodite negli stand dei tiratori soltanto se i locali o i contenitori sono conformi ai requisiti di sicurezza per l’immagazzinamento di munizioni. Gli otturatori devono essere custoditi sotto chiave separatamente dalle armi.[^43]
 
 <sup>2</sup> Le armi e la munizione devono essere immagazzinate separatamente.
 
@@ -365,7 +366,7 @@ Le armi d’ordinanza della Confederazione che durante gli esercizi si rivelano 
 Le armi personali in prestito possono essere consegnate:
 
 - a. agli Svizzeri domiciliati in Svizzera;
-- b. agli stranieri con permesso di domicilio per la durata del loro mandato di monitori di tiro o di monitori dei giovani tiratori.
+- b. agli stranieri con permesso di domicilio per la durata del loro mandato di monitori di tiro o di capi dei giovani tiratori.
 
 ###### Art. 38 Istruzione all’arma
 
@@ -375,64 +376,70 @@ Le armi personali in prestito possono essere consegnate:
 
 È istruito alla pertinente arma chi:
 
-- a.[^30] ha prestato almeno 45 giorni in una scuola reclute o 35 giorni in un servizio d’istruzione di base per aspiranti quadri e quadri equipaggiato con il fucile d’assalto 90 o la pistola 75;
+- a.[^44] ha prestato almeno 45 giorni in una scuola reclute o 35 giorni in un servizio d’istruzione di base per aspiranti quadri e quadri equipaggiato con il fucile d’assalto 90 o la pistola 75;
 - b. ha prestato un servizio d’istruzione durante il quale la sua formazione è stata riequipaggiata con il fucile d’assalto 90 o la pistola 75;
 - c. è stato equipaggiato più tardi con l’arma e ha prestato un corso di ripetizione;
 - d. ha effettuato un corso di tiro con il fucile d’assalto 90 o la pistola 75;
 - e. può presentare un’attestazione scritta del presidente della propria società di tiro concernente l’istruzione al maneggio e al tiro con detta arma.
 
-###### Art. 39[^31] Limitazioni in materia di consegna
+###### Art. 39[^45] Limitazioni in materia di consegna
 
 Le armi in prestito non possono essere consegnate ai tiratori:
 
-- a. dichiarati inabili al servizio giusta i numeri NM IV (R) oppure NM 2460–2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 e 3930 o NM 240–247, 250, 251, 253, 259–262, 270–275, 280–290, 306, 307, 392 e 393 dei codici della *Nosologia Milit**a**ris*[^32];
-- b. esclusi dal servizio o dall’esercito conformemente alla legge militare del 3 febbraio 1995[^33] e al Codice penale militare del 13 giugno 1927[^34];
+- a. dichiarati inabili al servizio giusta i numeri NM IV (R) oppure NM 2460–2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 e 3930 o NM 240–247, 250, 251, 253, 259–262, 270–275, 280–290, 306, 307, 392 e 393 dei codici della *Nosologia Militaris*[^46];
+- b. esclusi dal servizio o dall’esercito conformemente alla legge militare del 3 febbraio 1995[^47] e al Codice penale militare del 13 giugno 1927[^48];
 - c. verosimilmente suscettibili di mettere in pericolo con l’arma se stessi o terzi;
 - d. inabili al tiro;
 - e. che hanno rinunciato a ricevere un’arma personale in dotazione;
-- f.[^35] che hanno già ricevuto in proprietà dalla Confederazione un’arma dello stesso tipo oppure che sono equipaggiati di una tale arma come arma personale;
-- g.[^36] ...
-- h. a causa del ritiro di armi dell’esercito sono registrati nella banca dati di cui all’articolo 32*a* capoverso 1 lettera d della legge sulle armi del 20 giugno 1997[^37].
+- f.[^49] che hanno già ricevuto in proprietà dalla Confederazione un’arma dello stesso tipo oppure che sono equipaggiati di una tale arma come arma personale;
+- g.[^50] ...
+- h. a causa del ritiro di armi dell’esercito sono registrati nella banca dati di cui all’articolo 32*a* capoverso 1 lettera d della legge sulle armi del 20 giugno 1997[^51];
+- i.[^52] che sono stati ammessi al servizio civile.
 
 ###### Art. 40 Precondizione in materia di scorte
 
 La consegna di armi personali in prestito ha luogo nella misura in cui lo consentono le scorte.
 
-###### Art. 41 Armi personali in prestito
+###### Art. 41[^53] Prestito di armi personali
 
-Le armi personali in prestito possono essere prestate a terzi per partecipare a esercizi di tiro fuori del servizio e a gare militari ai sensi dell’articolo 41 capoverso 3 dell’ordinanza del DDPS del 9 dicembre 2003[^38] sull’equipaggiamento personale dei militari, sempre che l’utente offra garanzie per un maneggio, una manutenzione e una custodia dell’arma conformi alle prescrizioni.
+Le armi personali in prestito possono essere prestate a terzi per partecipare a esercizi di tiro fuori del servizio e a gare militari ai sensi dell’articolo 20 dell’ordinanza del 21 novembre 2018[^54] sull’equipaggiamento personale dei militari, sempre che l’utente offra garanzie per un maneggio, una manutenzione e una custodia dell’arma conformi alle prescrizioni.
 
-###### Art. 42[^39]
+###### Art. 42[^55]
 
-###### Art. 43[^40]
+###### Art. 43[^56]
 
-###### Art. 44[^41]
+###### Art. 44[^57]
 
-###### Art. 45[^42] Precondizione per la consegna di un’arma personale in prestito
+###### Art. 45[^58] Condizione per la consegna di un’arma personale in prestito
 
-<sup>1</sup> I tiratori aventi diritto a un’arma in prestito ottengono un’arma in prestito se dimostrano, al punto di ristabilimento della BLEs più vicino, che negli ultimi tre anni hanno eseguito due volte il programma obbligatorio e due volte il tiro in campagna con la corrispondente arma.[^43]
+<sup>1</sup> I tiratori aventi diritto a un’arma in prestito ottengono un’arma in prestito se dimostrano, al punto di ristabilimento della BLEs più vicino, che negli ultimi tre anni civili hanno eseguito quattro esercizi federali con la corrispondente arma.
 
-<sup>2</sup> Il libretto delle prestazioni o il libretto di tiro deve contenere le relative iscrizioni.
+<sup>2</sup> I militari dispensati dal tiro obbligatorio non sono esenti dall’obbligo di fornire la prova di questi tiri.
 
-<sup>3</sup> ...[^44]
+<sup>3</sup> Il libretto delle prestazioni e il sistema SAT-Admin devono contenere le relative iscrizioni.
 
-<sup>4</sup> I tiratori aventi diritto a un’arma in prestito non incorporati nell’esercito ricevono l’arma personale in prestito se presentano un permesso d’acquisto di armi valido secondo l’articolo 8 capoverso 1 della legge del 20 giugno 1997[^45] sulle armi.[^46]
+<sup>4</sup> I tiratori aventi diritto a un’arma in prestito non incorporati nell’esercito ricevono l’arma personale in prestito se presentano un permesso d’acquisto di armi valido secondo l’articolo 8 capoverso 1 della legge del 20 giugno 1997[^59] sulle armi. In casi eccezionali è sufficiente una copia della domanda di permesso d’acquisto di armi, trasmessa da almeno 30 giorni civili all’ufficio delle armi competente. Se entro 30 giorni civili non è presentato alcun permesso d’acquisto di armi valido, la BLEs ritira l’arma in prestito.
 
-<sup>5</sup> I militari che sono stati riequipaggiati con un’altra arma personale ricevono un’arma personale in prestito senza dover presentare il certificato di tiro secondo il capoverso 1.[^47]
+<sup>5</sup> I militari che sono stati riequipaggiati con un’altra arma personale ricevono un’arma personale in prestito senza dover presentare il certificato di tiro secondo il capoverso 1.
 
-###### Art. 46[^48] Controllo delle armi in prestito
+###### Art. 46[^60] Controllo delle armi in prestito
 
-<sup>1</sup> Il punto di ristabilimento della BLEs più vicino tiene un controllo delle armi in prestito consegnate. I detentori di un’arma personale in prestito devono presentarla spontaneamente, unitamente al libretto di servizio, al libretto delle prestazioni o al libretto di tiro, almeno ogni tre anni al centro logistico dell’esercito più vicino per il controllo. Nella stessa occasione, devono dimostrare che hanno il diritto di conservare l’arma.
+<sup>1</sup> La BLEs tiene il controllo delle armi in prestito consegnate. I detentori di un’arma personale in prestito devono presentarla spontaneamente almeno ogni tre anni al centro logistico dell’esercito più vicino per il controllo. Nella stessa occasione, devono dimostrare che hanno il diritto di conservare l’arma.[^61]
 
 <sup>2</sup> Le condizioni per conservare un’arma in prestito sono adempiute se il detentore di un’arma in prestito ha fornito il certificato di tiro secondo l’articolo 45 capoverso 1.
 
-<sup>3</sup> I detentori di un’arma in prestito si assumono le spese di viaggio e di trasporto.
+<sup>3</sup>
 
-<sup>4</sup> ...[^49]
+Il certificato di tiro secondo l’articolo 45 capoverso 1 viene documentato con le relative iscrizioni:
 
-<sup>5</sup> La BLEs può riesaminare in ogni momento il diritto di conservare l’arma in prestito. Emana le istruzioni necessarie.[^50]
+- a. nel sistema SAT-Admin; e
+- b. nel libretto di tiro o nel libretto delle prestazioni militari.[^62]
 
-###### Art. 47[^51] Restituzione e ritiro dell’arma personale in prestito
+<sup>4</sup> I detentori di un’arma in prestito si assumono le spese di viaggio e di trasporto.[^63]
+
+<sup>5</sup> La BLEs può riesaminare in ogni momento il diritto di conservare l’arma in prestito. Emana le istruzioni necessarie.[^64]
+
+###### Art. 47[^65] Restituzione e ritiro dell’arma personale in prestito
 
 <sup>1</sup>
 
@@ -446,11 +453,15 @@ Il detentore di un’arma personale in prestito la restituisce immediatamente al
 La BLEs ritira l’arma personale in prestito segnatamente se:
 
 - a. il suo detentore ha effettuato modifiche non regolamentari o ha permesso che queste fossero effettuate;
-- b. il suo detentore non ha presentato il certificato di tiro secondo l’articolo 45 capoverso 1;
+- b.[^66] il suo detentore non ha presentato il certificato di tiro secondo l’articolo 45 capoverso 1; può richiedere un riesame da parte della BLEs entro 30 giorni;
 - c. il suo detentore non ha ottemperato all’obbligo del controllo secondo l’articolo 46 capoverso 1 dopo il richiamo;
 - d. sussiste una limitazione in materia di consegna secondo l’articolo 39.
 
-<sup>3</sup> Il ritiro secondo il capoverso 2 lettera a è definitivo. Il ritiro secondo il capoverso 2 lettera c dura almeno tre anni.
+<sup>3</sup> Il ritiro secondo il capoverso 2 lettera a è definitivo. Il ritiro secondo il capoverso 2 lettera c dura almeno un anno.[^67]
+
+###### Art. 47a[^68] Danno o perdita
+
+Il detentore è responsabile dell’arma in prestito confidatagli e risponde in caso di danno o perdita.
 
 ## Sezione 3: Armi non personali in prestito
 
@@ -458,29 +469,29 @@ La BLEs ritira l’arma personale in prestito segnatamente se:
 
 <sup>1</sup> Le società di tiro riconosciute possono ottenere fucili d’assalto 90 per l’organizzazione di corsi per giovani tiratori. Le disposizioni per la consegna sono emanate dall’Aggruppamento Difesa.
 
-<sup>2</sup> I fucili d’assalto in prestito devono essere ordinati tre settimane prima dell’inizio del corso mediante il sistema AFS.[^52]
+<sup>2</sup> I fucili d’assalto in prestito devono essere ordinati con il sistema SAT-Admin tre settimane prima dell’inizio del corso.[^69]
 
-<sup>3</sup> I fucili d’assalto in prestito sono approntati per la consegna dal punto di ristabilimento della BLEs più vicino a partire dal 15 febbraio dell’anno del corso. La consegna ha luogo soltanto a monitori dei giovani tiratori in grado di legittimarsi come tali e che presentano un documento d’identità ufficiale, oppure, dietro presentazione di un documento d’identità ufficiale, a una persona accreditata dal monitore dei giovani tiratori che ha effettuato l’ordinazione.[^53]
+<sup>3</sup> I fucili d’assalto in prestito sono approntati per la consegna dal punto di ristabilimento della BLEs più vicino a partire dal 15 febbraio dell’anno del corso. La consegna ha luogo soltanto a capi dei giovani tiratori in grado di legittimarsi come tali e che presentano un documento d’identità ufficiale, oppure, dietro presentazione di un documento d’identità ufficiale, a una persona accreditata dal monitore dei giovani tiratori che ha effettuato l’ordinazione.[^70]
 
-<sup>4</sup> Il monitore dei giovani tiratori responsabile deve restituire i fucili d’assalto in prestito al termine dei corsi per giovani tiratori, ma al più tardi entro il 31 ottobre del pertinente anno, al punto di ristabilimento della BLEs che ha effettuato la consegna. Su richiesta, il punto di ristabilimento della BLEs può autorizzare la restituzione a una data ulteriore. Prima della restituzione deve essere eseguito un servizio di parco.[^54]
+<sup>4</sup> Il monitore dei giovani tiratori responsabile deve restituire i fucili d’assalto in prestito al termine dei corsi per giovani tiratori, ma al più tardi entro il 31 ottobre del pertinente anno, al punto di ristabilimento della BLEs che ha effettuato la consegna. Su richiesta, il punto di ristabilimento della BLEs può autorizzare la restituzione a una data ulteriore. Prima della restituzione deve essere eseguito un servizio di parco.[^71]
 
 <sup>5</sup> L’organizzazione del trasporto per il ritiro e la riconsegna delle armi in prestito per i corsi per giovani tiratori incombe alla società di tiro interessata.
 
 ###### Art. 49 Armi in prestito per l’istruzione dei giovani al tiro alla pistola
 
-<sup>1</sup> Gli allenatori della FST istruiti alla Scuola svizzera di tiro alla pistola possono ottenere pistole 75 in prestito per i giovani (art. 18 cpv. 2) che partecipano agli esercizi federali e ai tiri facoltativi alla pistola.
+<sup>1</sup> I monitori e gli allenatori istruiti della FST possono ottenere pistole 75 in prestito per i giovani che partecipano agli esercizi federali e ai tiri facoltativi alla pistola.[^72]
 
 <sup>2</sup> Le domande per ottenere le pistole in prestito devono essere presentate all’Aggruppamento Difesa indicando i dati personali dei giovani tiratori.
 
-###### Art. 50[^55]
+###### Art. 50[^73]
 
 ###### Art. 51 Responsabilità
 
-<sup>1</sup> I comitati delle società di tiro sono responsabili che le armi consegnate in prestito per l’istruzione dei giovani tiratori e per l’istruzione dei giovani al tiro alla pistola siano sottoposte a manutenzione, custodite e impiegate correttamente.[^56]
+<sup>1</sup> I comitati delle società di tiro sono responsabili che le armi consegnate in prestito per l’istruzione dei giovani tiratori e per l’istruzione dei giovani al tiro alla pistola siano sottoposte a manutenzione, custodite e impiegate correttamente.[^74]
 
-<sup>2</sup> È consentito consegnare in custodia ai giovani tiratori che hanno compiuto 17 anni un fucile d’assalto in prestito soltanto se privo dell’otturatore.[^57]
+<sup>2</sup> È consentito consegnare in custodia ai giovani tiratori che hanno compiuto 17 anni un fucile d’assalto in prestito soltanto se privo dell’otturatore.[^75]
 
-<sup>3</sup> Non è consentito consegnare in custodia ai giovani tiratori alla pistola le pistole in prestito.[^58]
+<sup>3</sup> Non è consentito consegnare in custodia ai giovani tiratori alla pistola le pistole in prestito.[^76]
 
 ###### Art. 52 Spese di riparazione e di pulizia
 
@@ -492,7 +503,7 @@ La BLEs ritira l’arma personale in prestito segnatamente se:
 
 ###### Art. 53 Disposizioni generali
 
-<sup>1</sup> Con le armi d’ordinanza oppure con le armi ammesse secondo l’elenco dei mezzi ausiliari, in tutti gli esercizi di tiro e in tutti i corsi d’istruzione di cui all’articolo 4 dell’ordinanza sul tiro può essere sparata soltanto munizione d’ordinanza non modificata oppure munizione ammessa secondo l’elenco dei mezzi ausiliari.[^59]
+<sup>1</sup> Con le armi d’ordinanza oppure con le armi ammesse secondo l’elenco dei mezzi ausiliari, in tutti gli esercizi di tiro e in tutti i corsi d’istruzione di cui all’articolo 4 dell’ordinanza sul tiro può essere sparata soltanto munizione d’ordinanza non modificata oppure munizione ammessa secondo l’elenco dei mezzi ausiliari.[^77]
 
 <sup>2</sup> Può essere consegnata ai tiratori unicamente la quantità di munizione gratuita e di munizione a pagamento necessaria per il pertinente esercizio di tiro.
 
@@ -502,7 +513,7 @@ La BLEs ritira l’arma personale in prestito segnatamente se:
 
 L’ordinazione e la restituzione della munizione sono disciplinate nell’allegato 4.
 
-###### Art. 55[^60] Centro di fornitura
+###### Art. 55[^78] Centro di fornitura
 
 La munizione per il tiro fuori del servizio è consegnata dall’Aggruppamento Difesa.
 
@@ -512,13 +523,15 @@ La munizione per il tiro fuori del servizio è consegnata dall’Aggruppamento D
 
 <sup>2</sup> Le società di tiro riconosciute sono autorizzate a ordinare una volta l’anno, conformemente all’allegato 4 e nei limiti dei crediti concessi, la munizione gratuita e a pagamento sufficiente a coprire il loro fabbisogno annuale.
 
+<sup>3</sup> I gestori di impianti di tiro collettivi possono ottenere munizioni di ordinanza presso il DDPS per i tiri secondo la presente ordinanza. Provvedono a un controllo adeguato della consegna della munizione.[^79]
+
 ###### Art. 57 Utilizzazione
 
 <sup>1</sup> La munizione ritirata per il tiro fuori del servizio può essere utilizzata unicamente negli impianti di tiro o sulle piazze di tiro autorizzate.
 
-<sup>2</sup> e <sup>3</sup> …[^61]
+<sup>2 e <sup>3</sup></sup> …[^80]
 
-###### Art. 58 Consegna[^62]
+###### Art. 58 Consegna[^81]
 
 <sup>1</sup> È vietato consegnare munizione a società di tiro non riconosciute, a organizzazioni o a unità militari.
 
@@ -528,9 +541,9 @@ Sono eccettuati:
 
 - a. le consegne di munizione per i corsi di tiro, contro buono;
 - b. le consegne di munizione per manifestazioni di tiro poco importanti giusta l’allegato 4 numero 3.
-- c.[^63] ...
+- c.[^82] ...
 
-<sup>3</sup> Lo scambio di munizione tra società di tiro riconosciute è consentito fino a 5000 colpi per genere di munizione.[^64]
+<sup>3</sup> Lo scambio di munizione tra società di tiro riconosciute è consentito fino a 5000 colpi per genere di munizione.[^83]
 
 ###### Art. 59 Contabilità
 
@@ -540,7 +553,7 @@ Le società di tiro riconosciute tengono una contabilità della munizione ritira
 
 <sup>1</sup>
 
-In caso di difetti alla munizione, si devono spedire immediatamente al centro di fornitura della munizione:
+In caso di difetti alla munizione, si devono spedire immediatamente all’Aggruppamento Difesa:[^84]
 
 - a. le cartucce o i bossoli in questione;
 - b. il pacco con il resto della munizione, la carta d’imballaggio con l’etichetta munita delle indicazioni di fabbricazione, i piombi e l’avviso d’imballaggio;
@@ -552,17 +565,17 @@ In caso di difetti alla munizione, si devono spedire immediatamente al centro di
   - 4. una descrizione del magazzino della munizione,
   - 5. i dati personali del tiratore, del monitore di tiro e del presidente della società.
 
-<sup>2</sup> Se contemporaneamente al difetto della munizione si è manifestato un difetto dell’arma, occorre spedire l’arma, etichettata, nello stato in cui si trova e senza che sia stata pulita, al punto di ristabilimento della BLEs più vicino a fini di accertamento, unitamente a quanto menzionato nel capoverso 1.[^65]
+<sup>2</sup> Se contemporaneamente al difetto della munizione si è manifestato un difetto dell’arma della Confederazione, occorre spedire l’arma, etichettata, nello stato in cui si trova e senza che sia stata pulita, al punto di ristabilimento della BLEs più vicino a fini di accertamento, unitamente a quanto menzionato nel capoverso 1.[^85]
 
-###### Art. 61 Munizione e imballaggi difettosi
+###### Art. 61[^86] Munizione e imballaggi difettosi
 
-Eventuali difetti alla munizione e all’imballaggio devono essere comunicati tempestivamente e direttamente al centro di fornitura della munizione allegando il bollettino di consegna e l’imballaggio con l’etichetta del pertinente invio.
+Eventuali difetti alla munizione e all’imballaggio devono essere comunicati immediatamente all’Aggruppamento Difesa allegando il bollettino di consegna e l’imballaggio con l’etichetta del pertinente invio.
 
 ###### Art. 62 Custodia
 
 <sup>1</sup> I comitati delle società provvedono affinché la munizione sia custodita in modo appropriato e sicuro. Le esigenze tecniche per l’immagazzinamento della munizione sono disciplinate in istruzioni.
 
-<sup>2</sup> La munizione con danni imputabili a cattivo immagazzinamento o all’umidità dev’essere immediatamente riconsegnata al centro di fornitura. Il rapporto sulla causa del danno dev’essere vistato dalla commissione cantonale di tiro competente e spedito all’Aggruppamento Difesa. Quest’ultimo decide se la munizione dev’essere sostituita.[^66]
+<sup>2</sup> La munizione con danni imputabili a cattivo immagazzinamento o all’umidità dev’essere immediatamente riconsegnata al centro di fornitura. Il rapporto sulla causa del danno dev’essere vistato dalla commissione cantonale di tiro competente e spedito all’Aggruppamento Difesa. Quest’ultimo decide se la munizione dev’essere sostituita.[^87]
 
 <sup>3</sup> Le cartucce danneggiate devono essere rinviate al centro di fornitura. Tali cartucce non sono sostituite; esse sono però bonificate alla società di tiro nel rendiconto annuo.
 
@@ -584,7 +597,7 @@ Le indennità alla FST sono versate conformemente all’allegato 6 in base ai ra
 
 <sup>1</sup> Le prestazioni della Confederazione alle società sono concesse conformemente all’allegato 6 quando i fogli di stand e i rapporti di tiro sono stati compilati secondo le prescrizioni e inoltrati entro i termini fissati.
 
-<sup>2</sup> Le prestazioni della Confederazione sono versate una volta l’anno per ogni esercizio federale e soltanto per gli esercizi tirati e terminati conformemente alle prescrizioni, sempre che per i tiratori possa essere dimostrata, tra il 1° gennaio e il 31 agosto dell’anno corrente, un’incorporazione o un’appartenenza secondo l’articolo 40 capoverso 2 dell’ordinanza sul tiro.
+<sup>2</sup> Le prestazioni della Confederazione sono versate una volta all’anno per ogni esercizio federale e soltanto per gli esercizi tirati e terminati conformemente alle prescrizioni, sempre che per i tiratori possa essere dimostrata, tra il 1° gennaio e il 31 agosto dell’anno corrente, l’appartenenza a una categoria secondo l’articolo 40 capoverso 2 dell’ordinanza sul tiro.[^88]
 
 <sup>3</sup> Nelle prestazioni della Confederazione alle società è compresa un’indennità per la copertura assicurativa contro le conseguenze di danni materiali e le pretese in materia di responsabilità civile per i partecipanti agli esercizi federali, ai relativi esercizi preliminari e ai corsi di tiro secondo l’articolo 42 capoverso 2 dell’ordinanza sul tiro.
 
@@ -628,33 +641,33 @@ L’esattezza delle iscrizioni dev’essere attestata dalla firma di un membro d
 
 <sup>5</sup> Le iscrizioni sono gratuite.
 
-###### Art. 70[^67] Avviso circa l’adempimento del tiro obbligatorio
+###### Art. 70[^89] Avviso relativo agli esercizi federali
 
-Le società di tiro registrano tutti i partecipanti agli esercizi federali nel sistema AFS conformemente allo scadenzario dell’Aggruppamento Difesa.
+Le società di tiro registrano tutti i partecipanti agli esercizi federali nel sistema SAT-Admin conformemente allo scadenzario dell’Aggruppamento Difesa.
 
 ## Sezione 3: Elenco dei tiratori «rimasti»
 
-###### Art. 71[^68]
+###### Art. 71[^90]
 
-La società di tiro annuncia i tiratori «rimasti» al membro competente della commissione cantonale di tiro mediante il sistema AFS.
+La società di tiro annuncia i tiratori «rimasti» al membro competente della commissione cantonale di tiro mediante il sistema SAT-Admin.
 
 ## Sezione 4: Rapporto di tiro
 
-###### Art. 72[^69] Allestimento e trasmissione del rapporto di tiro
+###### Art. 72[^91] Allestimento e trasmissione del rapporto di tiro
 
-<sup>1</sup> Sulla base dei fogli di stand, il comitato della società di tiro allestisce il rapporto di tiro annuale nel sistema AFS.
+<sup>1</sup> Sulla base dei fogli di stand, il comitato della società di tiro allestisce il rapporto di tiro annuale nel sistema SAT-Admin.
 
-<sup>2</sup> Il comitato della società di tiro certifica, mediante il rilevamento dei dati e la vidimazione elettronica nel sistema AFS, l’esattezza dei fogli di stand e del rapporto di tiro.
+<sup>2</sup> Il comitato della società di tiro certifica, mediante il rilevamento dei dati e la vidimazione elettronica nel sistema SAT-Admin, l’esattezza dei fogli di stand e del rapporto di tiro.
 
 <sup>3</sup>
 
 Le società di tiro trasmettono annualmente, entro i termini previsti, al membro competente della commissione cantonale di tiro:
 
 - a. i fogli di stand degli esercizi federali e del corso per giovani tiratori;
-- b. il rapporto di tiro, per il tramite del sistema AFS;
-- c. l’ordinazione di munizioni per l’anno successivo, per il tramite del sistema AFS.
+- b. il rapporto di tiro, per il tramite del sistema SAT-Admin;
+- c. l’ordinazione di munizioni per l’anno successivo, per il tramite del sistema SAT-Admin.
 
-###### Art. 73[^70] Conservazione dei fogli di stand e dei rapporti di tiro
+###### Art. 73[^92] Conservazione dei fogli di stand e dei rapporti di tiro
 
 La società di tiro deve conservare i fogli di stand e i rapporti di tiro per cinque anni dalla loro restituzione da parte del membro della commissione cantonale di tiro.
 
@@ -672,19 +685,25 @@ Per le decisioni di revisione dell’Aggruppamento Difesa è determinante esclus
 
 L’informazione degli interessati e i moduli sono disciplinati nell’allegato 5.
 
-###### Art. 77 Rendiconto annuo
+###### Art. 77[^93] Versamento di contributi federali e indennizzo di munizione gratuita
 
-<sup>1</sup> L’Aggruppamento Difesa trasmette alle società di tiro, entro la fine dell’anno, il rendiconto annuo. Esso indica l’ammontare degli averi della società per i sussidi, il diritto alla munizione gratuita esplosa e i crediti della Confederazione per la munizione a pagamento ritirata, nonché eventuali altre voci di calcolo.
+<sup>1</sup> L’Aggruppamento Difesa trasmette alle società di tiro, entro la fine dell’anno, il rendiconto annuo. Esso indica l’ammontare degli averi della società per i sussidi e il diritto alla munizione gratuita esplosa.
 
-<sup>2</sup> Se il rendiconto annuo chiude a favore della società, il suo avere le sarà versato entro la fine dell’anno. Se esso chiude a favore della Confederazione, l’importo va saldato entro 30 giorni dalla data dell’invio del rendiconto.
+<sup>2</sup> L’importo a favore della società di tiro è versato a quest’ultima entro la fine dell’anno.
 
-<sup>3</sup> Le società morose vengono sollecitate un’unica volta dall’Aggruppamento Difesa, che stabilisce un nuovo termine. Se detta sollecitatoria non ha successo, contro le società interessate possono essere presi provvedimenti giusta l’articolo 51 capoverso 2 dell’ordinanza sul tiro.
+<sup>3</sup> I reclami contro il rendiconto annuo o eventuali decisioni di revisione devono essere presentati all’Aggruppamento Difesa, per la via di servizio, entro dieci giorni dal ricevimento di tali documenti.
 
-<sup>4</sup> I reclami contro il rendiconto annuo o eventuali decisioni di revisione devono essere presentati all’Aggruppamento Difesa, per la via di servizio, entro dieci giorni dal ricevimento di tali documenti.
+<sup>4</sup> Entro la fine dell’anno l’Aggruppamento Difesa mette a disposizione della FST le cifre relative alla munizione ritirata da ciascuna società.
+
+###### Art. 77a[^94] Fattura delle munizioni
+
+<sup>1</sup> L’Aggruppamento Difesa fattura alle società di tiro le munizioni d’ordinanza ordinate l’anno precedente, comprese le ordinazioni supplettive.
+
+<sup>2</sup> Le società morose vengono sollecitate un’unica volta dall’Aggruppamento Difesa, che stabilisce un nuovo termine. Se la fattura non è saldata entro il termine prescritto, contro le società interessate possono essere presi provvedimenti secondo l’articolo 51 capoverso 2 dell’ordinanza sul tiro.
 
 # Capitolo 11: Disposizioni finali
 
-###### Art. 78[^71] Esecuzione
+###### Art. 78[^95] Esecuzione
 
 <sup>1</sup> L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanza.
 
@@ -692,7 +711,7 @@ L’informazione degli interessati e i moduli sono disciplinati nell’allegato 
 
 ###### Art. 79 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 29 febbraio 1996[^72] sul tiro fuori del servizio è abrogata.
+L’ordinanza del DDPS del 29 febbraio 1996[^96] sul tiro fuori del servizio è abrogata.
 
 ###### Art. 80 Entrata in vigore
 
@@ -716,11 +735,11 @@ Allegato 1
 
 ### 12 Posizioni
 
-<sup>1</sup> Con il moschetto o il fucile, i singoli esercizi possono essere eseguiti nella posizione a terra con l’arma sia libera, sia appoggiata. Con il fucile d’assalto 57, il programma dev’essere eseguito con l’arma su appoggio mediano oppure anteriore, con il fucile d’assalto 90, con l’arma su bipiede.
+<sup>1</sup> Con il moschetto o il fucile, i singoli esercizi possono essere eseguiti nella posizione a terra con l’arma sia libera, sia appoggiata oppure con l’arma su bipiede. Con il fucile d’assalto 57, il programma dev’essere eseguito con l’arma su appoggio mediano oppure anteriore, con il fucile d’assalto 90, con l’arma su bipiede.
 
 <sup>2</sup> Nella posizione «a terra, arma libera» con il moschetto o il fucile, il busto può poggiare soltanto sui due gomiti. Né la parte superiore del braccio o l’avambraccio né il dorso della mano o il paragrilletto possono essere appoggiati. L’utilizzazione di cuscini o imbottiture analoghe è vietata.
 
-<sup>3</sup> Nella posizione «a terra, arma appoggiata» con il moschetto o il fucile, l’arma deve poggiare liberamente e senza fissaggio. Invece di poggiare direttamente l’arma, può essere appoggiata al sostegno la mano che tiene l’arma oppure l’avambraccio.
+<sup>3</sup> Nella posizione «a terra, arma appoggiata» con il moschetto o il fucile, l’arma appoggia sul supporto libero e senza fissaggio. Invece di appoggiare direttamente l’arma è possibile appoggiare sul supporto la mano che tiene l’arma oppure adagiare l’avambraccio. In questo caso il fucile non può toccare il supporto. La parte superiore del braccio non può né appoggiare sopra né contro il supporto.
 
 <sup>4</sup> Come sostegno possono essere utilizzati supporti in legno imbottiti o treppiedi e altri supporti simili. I supporti che permettono di stabilizzare lateralmente l’arma sono vietati.
 
@@ -728,7 +747,7 @@ Allegato 1
 
 <sup>6</sup> Con armi corte da fuoco è permesso tirare con una o due mani, senza appoggio e con le braccia libere. L’arma stessa (impugnatura) dev’essere tenuta con una sola mano. È vietato l’uso di cappi.
 
-<sup>7</sup> Nel tiro con la pistola, per tutti i generi di fuoco e i programmi cronometrati il tiro inizia dalla posizione «Pronti». Il braccio di tiro o, se si tira con le due mani, le braccia, devono essere inclinati verso il basso di 45 gradi al massimo rispetto alla verticale e tenuti in tale posizione. Se il banco di carica lo impedisce, le braccia devono essere abbassate almeno fino sopra detto banco.
+<sup>7</sup> Nel tiro con la pistola, per tutti i generi di fuoco e i programmi cronometrati il tiro inizia dalla posizione «Pronti». Il braccio di tiro o, se si tira con le due mani, le braccia, devono essere inclinati verso il basso di 45 gradi al massimo rispetto alla verticale e tenuti in tale posizione. Se il banco di carica lo impedisce, la pistola e il braccio di tiro devono essere abbassati almeno fino a sopra detto banco senza toccarlo.
 
 <sup>8</sup> Nella posizione «Pronti», il tiratore attende tenendo l’arma verso il basso fino al comando «Fuoco» o fino all’apparizione dei bersagli. Soltanto al comando «Fuoco» o quando i bersagli cominciano a girare, il tiratore può puntare l’arma. Levando l’arma, il bersaglio dev’essere mirato soltanto puntando l’arma dal basso.
 
@@ -1048,7 +1067,7 @@ Il valore dei colpiti è indicato come segue:
 
 ## 10 Validità dei colpiti
 
-<sup>1</sup> I colpi non tirati entro il tempo stabilito sono iscritti nel foglio di stand con zeri. Un tiro suppletivo è consentito soltanto in caso di rottura del materiale. I guasti all’arma e i disturbi di carica sono a carico del tiratore.
+<sup>1</sup> I colpi non tirati entro il tempo stabilito sono iscritti nel foglio di stand con zeri. Un tiro suppletivo è consentito soltanto in caso di rottura del materiale, cartucce inesplose o guasti che il tiratore non avrebbe potuto evitare di sua iniziativa.
 
 <sup>2</sup> Per i colpi tirati in ritardo nel fuoco rapido, colpo per colpo, dev’essere annullato il medesimo numero dei migliori colpiti. Negli impianti di bersagli elettronici vengono cancellati gli ultimi colpiti in più.
 
@@ -1076,50 +1095,48 @@ Allegato 4
 
 <sup>1</sup> La FST deve inviare le sue ordinazioni all’Aggruppamento Difesa.
 
-<sup>2</sup> I comitati d’organizzazione (CO) che organizzano una manifestazione di tiro per incarico della FST inviano la loro ordinazione all’Aggruppamento Difesa presentando un attestato d’assicurazione.
+<sup>2</sup> I comitati d’organizzazione (CO) che organizzano una manifestazione di tiro autorizzata dalla FST inviano la loro ordinazione all’Aggruppamento Difesa presentando un attestato d’assicurazione.
 
-### 12 Società di tiro riconosciute
+### 12 Società di tiro riconosciute e impianti di tiro collettivi
 
-<sup>1</sup> Le società di tiro inviano, per mezzo del sistema AFS, le ordinazioni di munizioni, unitamente ai rapporti di tiro, al membro competente della commissione cantonale di tiro per verifica e trasmissione al presidente della commissione cantonale di tiro. Quest’ultimo trasmette le ordinazioni per mezzo del sistema AFS all’Aggruppamento Difesa entro il 30 ottobre dell’anno corrente.
+<sup>1</sup> Le società di tiro inviano, entro il 20 settembre dell’anno in corso, per mezzo del sistema SAT-Admin le ordinazioni di munizioni, unitamente ai rapporti di tiro, al membro competente della commissione cantonale di tiro per verifica e trasmissione al presidente della commissione cantonale di tiro. Quest’ultimo trasmette le ordinazioni per mezzo del sistema SAT-Admin all’Aggruppamento Difesa entro il 30 ottobre dell’anno corrente.
 
-<sup>2</sup> Eventuali ordinazioni suppletive devono essere effettuate direttamente per mezzo del sistema AFS.
+<sup>2</sup> Le ordinazioni di munizioni per gli impianti di tiro collettivi devono essere inviate, entro il 20 settembre dell’anno in corso, per mezzo del sistema SAT-Admin al membro competente della commissione cantonale di tiro per verifica e trasmissione al presidente di tale commissione. Quest’ultimo trasmette le ordinazioni per mezzo del sistema SAT-Admin all’Aggruppamento Difesa entro il 30 ottobre dell’anno corrente.
 
-### 13 Organizzazione di tiri al di fuori delle società di tiro riconosciute
+<sup>3</sup> Eventuali ordinazioni supplettive devono essere effettuate direttamente per mezzo del sistema SAT-Admin.
 
-L’ordinazione di munizione è indirizzata all’Aggruppamento Difesa unitamente alla domanda di cui all’articolo 4.
+### 13 Organizzazione di tiri al di fuori delle società di tiro riconosciute o di tiri storici
 
-### 14 Tiri per giovani
+L’ordinazione di munizione è indirizzata all’Aggruppamento Difesa unitamente alla domanda di cui agli articoli 4 e 4*a*.
+
+### 14 Manifestazioni di tiro per giovani
 
 L’ordinazione di munizione è indirizzata all’Aggruppamento Difesa unitamente alla domanda di cui all’articolo 3.
 
 ### 15 Manifestazioni di tiro poco importanti
 
-<sup>1</sup> A richiesta, la munizione per manifestazioni di tiro poco importanti, fino a 5000 colpi per genere di munizione, può essere ritirata presso una società di tiro.
+<sup>1</sup> La munizione per manifestazioni di tiro poco importanti, fino a 5000 colpi per genere di munizione, può essere ritirata presso una società di tiro.
 
-<sup>2</sup> Per la procedura è applicabile il numero 3.
+<sup>2</sup> *...*
 
-## 2 Fornitura di munizioni da parte del Centro logistico di Thun, sede esterna del deposito centrale di Uttigen<br>(Cen log Es-TH/AS ZL Uttigen)
+## 2 Fornitura di munizioni da parte del Centro logistico di Thun, sede esterna del deposito centrale di Uttigen <br>(Cen log Es-TH/AS ZL Uttigen)
 
-| Organizzazione | Gruppo | Ordinazione/<br>destinatario | Termine | Fornitura | Restituzione | Fatturazione |
+| Organizzazione | Categoria | Ordinazione/<br>destinatario | Termine | Fornitura | Restituzione | Fatturazione |
 |---|---|---|---|---|---|---|
-| 21 FST (o in sostituzione, da parte del CO della pertinente manifestazione) | A, B, C* | Aggruppamento Difesa | secondo <br>le prescrizioni della FST | bollettino di consegna del Cen log Es‑TH/AS ZL Uttigen | lista di sgombero/documento di trasporto al Cen log Es‑TH /AS ZL Uttigen. Tutta la munizione rimanente va interamente resa | Aggruppamento Difesa |
+| 21 SSV (o in sostituzione, da parte del CO della pertinente manifestazione) | A, B, C* | Aggruppamento Difesa | secondo le prescrizioni della FST | bollettino di consegna del Cen log Es-TH/AS ZL Uttigen | lista di sgombero/documento di trasporto al Cen log Es‑TH/AS ZL Uttigen. Tutta la munizione rimanente va interamente resa | Aggruppamento Difesa |
 
-Per l’acquisto di munizione per un importo superiore a 30 000 franchi occorre presentare all’Aggruppamento Difesa una garanzia bancaria per la totalità dell’importo valevole fino al pagamento della fattura oppure versare un acconto pari al 50 per cento dell’ammontare della munizione ordinata.
+Per l’acquisto di munizione per un importo superiore a 30 000 franchi occorre versare all’Aggruppamento Difesa un acconto pari al 50 per cento della munizione ordinata.
 
 * A = esercizi federali, B = gare di tiro della società, C = feste di tiro
 
-| Organizzazione | Gruppo | Ordinazione/<br>destinatario | Termine | Fornitura | Restituzione | Fatturazione |
+| Organizzazione | Categoria | Ordinazione/<br>destinatario | Termine | Fornitura | Restituzione | Fatturazione |
 |---|---|---|---|---|---|---|
-| 22 Società di tiro riconosciute | A, B | AFS | entro il 20. 9. dell’anno precedente | bollettino di consegna del <br>Cen log Es-TH /AS ZL <br>Uttigen |  | conteggio via rendiconto annuo delle prestazioni della Confederazione e munizione |
-|  | C | AFS | istruzioni della FST |  |  | Aggruppamento Difesa |
-| Ordinazioni suppletive | A, B | AFS | entro il 10. 9. dell’anno in corso |  |  | conteggio via rendiconto annuo della società |
-| 23 Manifesta- zioni di tiro al di fuori delle società di tiro | C | Aggruppamento Difesa | 3 mesi prima della manifestazione | bollettino di consegna del Cen log Es-TH /AS ZL Uttigen | tutta la munizione rimanente va interamente resa | Aggruppamento Difesa |
+| 22 Società di tiro riconosciute e impianti di tiro collettivi | A, B | SAT-Admin | entro il 20. 9. dell’anno precedente | bollettino di consegna del Cen log Es-TH /AS ZL Uttigen |  | Fattura da parte dell’Aggruppamento Difesa Restituzione della munizione gratuita da parte dell’Aggruppamento Difesa |
+|  | C | Aggruppamento <br>Difesa | istruzioni della FST |  |  | Fattura da parte dell’Aggruppamento Difesa |
+| Ordinazioni supplettive | A, B | SAT-Admin | nell’anno in corso |  |  | Fattura da parte dell’Aggruppamento Difesa |
+| 23 Manifesta- zioni di tiro al di fuori delle società di tiro e tiri storici | B, C | accordo della società di tiro e menzione dell’autorizzazione dell’Aggruppamento Difesa per l’esecuzione e per il ritiro della munizione | 3 mesi prima della manifestazione | bollettino di consegna del Cen log Es-TH /AS ZL Uttigen | tutta la munizione rimanente va interamente resa | Fattura da parte dell’Aggruppamento Difesa |
 
-## 3 Ritiro di munizione presso una società di tiro riconosciuta (fino a 5000 colpi per genere di munizione)
-
-| Organizzazione | Gruppo | Ordinazione / destinatario | Termine | Fornitura | Restituzione | Fatturazione |
-|---|---|---|---|---|---|---|
-| 31<br>Manifesta-zioni di tiro al di fuori delle società di tiro | B, C | accordo della società di tiro e menzione dell’auto- rizzazione dell’Aggruppamento Difesa per l’esecu-zione e per il ritiro della munizione | 3 mesi prima della manife-stazione | fornitura da parte della società di tiro | la munizione rimanente e il materiale d’imballaggio alla società di tiro | pagamento direttamente alla società di tiro |
+## 3 ...
 
 ## 4 Trasporto
 
@@ -1163,24 +1180,13 @@ Allegato 5
 
 # Prescrizioni e moduli
 
-## 1 Manuale per il tiro fuori del servizio
+## 1 Manuale elettronico per il tiro fuori del servizio
 
-<sup>1</sup> Il «Manuale per il tiro fuori del servizio» contiene le prescrizioni e i moduli concernenti il tiro fuori del servizio. Esso è consegnato:
-
-- a. agli ufficiali federali di tiro;
-- b. ai presidenti e ai membri delle commissioni cantonali di tiro;
-- c. alle amministrazioni militari dei Cantoni;
-- d. alla FST;
-- e. alle società di tiro riconosciute;
-- f. ai responsabili di grandi impianti di tiro;
-- g. ai monitori di tiro;
-- h. ai monitori dei giovani tiratori.
-
-<sup>2</sup> Le prescrizioni e i moduli fanno parte degli atti di servizio, che devono essere tenuti a giorno e trasmessi al successore in caso di cambiamento di funzione.
+Il «Manuale per il tiro fuori del servizio» in versione elettronica (App-SAT) contiene le prescrizioni e i moduli concernenti il tiro fuori del servizio.
 
 ## 2 Moduli e stampati
 
-<sup>1</sup> Al più tardi alla fine di febbraio, sulla base delle loro ordinazioni nel sistema AFS le società di tiro ricevono automaticamente il fabbisogno annuale di moduli, in particolare di fogli di stand, dall’Ufficio federale delle costruzioni e della logistica (UFCL), per incarico dell’Aggruppamento Difesa.
+<sup>1</sup> Al più tardi alla fine di febbraio, sulla base delle loro ordinazioni nel sistema SAT-Admin le società di tiro ricevono automaticamente il fabbisogno annuale di moduli, in particolare di fogli di stand, dall’Ufficio federale delle costruzioni e della logistica, per incarico dell’Aggruppamento Difesa.
 
 <sup>2</sup> Le ordinazioni suppletive di stampati devono essere indirizzate all’Aggruppamento Difesa.
 
@@ -1188,7 +1194,7 @@ Allegato 5
 
 <sup>4</sup> Gli UFT, le commissioni cantonali di tiro e le autorità militari cantonali ricevono i modelli dei moduli in vigore.
 
-<sup>5</sup> I moduli obsoleti non vanno più utilizzati, ma devono essere distrutti. I moduli in vigore sono visualizzabili in Internet all’indirizzo www.armee.ch/SAT.
+<sup>5</sup> I moduli obsoleti non vanno più utilizzati e devono essere distrutti. I moduli in vigore sono visualizzabili in Internet all’indirizzo www.armee.ch/SAT o scaricati dall’App-SAT.
 
 Allegato 6
 
@@ -1203,13 +1209,13 @@ Allegato 6
 <sup>2</sup> L’indennità ammonta a due franchi:
 
 - a.
-  per ogni programma obbligatorio (PO) eseguito con il F ass 90, la pistola 75 o, se ne sono equipaggiati, con il F ass 57, la pistola 49 o la pistola 03 da:
-  - 1. militari, eccettuate le persone assegnate all’esercito,
+  per ogni programma obbligatorio (PO) eseguito con il F ass 90, la pistola 75 o, se ne sono equipaggiati, con il F ass 57, la pistola 49 o la pistola 12/15 da:
+  - 1. militari,
   - 2. UFT,
   - 3. presidenti e membri delle commissioni cantonali di tiro,
   - 4. partecipanti ai corsi per giovani tiratori a 300 m,
   - 5. partecipanti ai corsi di tiro alla pistola per giovani;
-- b. per ogni tiro in campagna eseguito da partecipanti secondo gli articoli 17 e 18, di nazionalità svizzera, con il F ass 90, la pistola 75 o, se ne sono equipaggiati, con il F ass 57, la pistola 49 o la pistola 03;
+- b. per ogni tiro in campagna eseguito da partecipanti secondo gli articoli 17 e 18, di nazionalità svizzera, con il F ass 90, la pistola 75 o, se ne sono equipaggiati, con il F ass 57, la pistola 49 o la pistola 12/15;
 - c. per ogni partecipante a un corso di tiro per ritardatari.
 
 ## 2 Società di tiro riconosciute
@@ -1220,15 +1226,15 @@ Allegato 6
 
 - a. 50 franchi come contributo di base annuale;
 - b.
-  20,50 franchi per ogni PO eseguito con il F ass 90, la pistola 75 oppure, se ne sono equipaggiati, con il F ass 57, la pistola 49 o la pistola 03 da:
-  - 1. militari, eccettuate le persone assegnate all’esercito,
-  - 2. UFT,
+  20.50 franchi per ogni PO, eseguito con il F ass 90, la pistola 75 oppure, se ne sono equipaggiati, con il F ass 57, la pistola 49 o la pistola 12/15 da:
+  - 1. militari,
+  - 2. ESO,
   - 3. presidenti e membri delle commissioni cantonali di tiro,
   - 4. partecipanti ai corsi per giovani tiratori a 300 m,
   - 5. partecipanti ai corsi di tiro alla pistola per giovani;
 - c. 6 franchi per ogni PO ripetuto da obbligati al tiro.
 
-<sup>3</sup> L’indennità per il tiro in campagna eseguito con il F ass 90 o 57 oppure con la pistola 75, la pistola 49 o la pistola 03 ammonta a 10 franchi per ogni partecipante secondo gli articoli 17 e 18 di nazionalità svizzera.
+<sup>3</sup> L’indennità per il tiro in campagna eseguito con il F ass 90 o 57 oppure con la pistola 75, la pistola 49 o la pistola 12/15 ammonta a 10 franchi per ogni partecipante secondo gli articoli 17 e 18 di nazionalità svizzera.
 
 <sup>4</sup> Le indennità per i corsi dei giovani tiratori ammontano a:
 
@@ -1264,72 +1270,96 @@ Allegato 7
 [^1]: RS 512.31
 [^2]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
 [^3]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^4]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^5]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^6]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^7]: Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 6797).
-[^8]: Introdotta dall’art. 12 dell’O del DDPS del 25 ago. 2009 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario, in vigore dal 1° ott. 2009 (RU 2009 4773).
-[^9]: RS 514.10
-[^10]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^11]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^12]: Introdotto dal n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^13]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^14]: RS 510.512
-[^15]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^16]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^17]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^18]: Abrogato dal n. I dell’O del DDPS del 16 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6465).
-[^19]: Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 6797).
+[^4]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^5]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^6]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^7]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^8]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^9]: Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 6797).
+[^10]: Introdotta dall’art. 12 dell’O del DDPS del 25 ago. 2009 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario, in vigore dal 1° ott. 2009 (RU 2009 4773).
+[^11]: RS 514.10
+[^12]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^13]: Nuova espr. giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825). Di detta mod. é tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^15]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^16]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^17]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^18]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^19]: Introdotto dal n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
 [^20]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^21]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^21]: RS 510.512
 [^22]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^23]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^23]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
 [^24]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^25]: Abrogato dal n. I dell’O del DDPS del 4 dic. 2007, con effetto dal 1° gen. 2008 (RU 2007 6797).
-[^26]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^27]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^28]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^29]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^30]: Nuovo testo giusta il n. I dell’O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6733).
-[^31]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^32]: Regolamento 59.10; non pubblicato nella RU.
-[^33]: RS 510.10
-[^34]: RS 321.0
-[^35]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^36]: Abrogata dal n. I dell’O del DDPS del 23 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 557).
-[^37]: RS 514.54
-[^38]: RS 514.101
-[^39]: Abrogato dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
-[^40]: Abrogato dal n. I dell’O del DDPS del 2 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6733).
-[^41]: Abrogato dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
+[^25]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^26]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^27]: Abrogato dal n. I dell’O del DDPS del 16 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6465).
+[^28]: Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 6797).
+[^29]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^30]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^31]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^32]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^33]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^34]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^35]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^36]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^37]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^38]: Abrogato dal n. I dell’O del DDPS del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 825).
+[^39]: Abrogato dal n. I dell’O del DDPS del 4 dic. 2007, con effetto dal 1° gen. 2008 (RU 2007 6797).
+[^40]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^41]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
 [^42]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^43]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^44]: Abrogato dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
-[^45]: RS 514.54
-[^46]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^47]: Introdotto dal n. I dell’O del DDPS del 23 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 557).
-[^48]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^49]: Abrogato dal n. I dell’O del DDPS del 23 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 557).
-[^50]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^51]: Nuovo testo giusta il n. I dell’O del DDPS del 23 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 557).
-[^52]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^53]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^54]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^43]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^44]: Nuovo testo giusta il n. I dell’O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6733).
+[^45]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^46]: Regolamento 59.10; non pubblicato nella RU.
+[^47]: RS 510.10
+[^48]: RS 321.0
+[^49]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^50]: Abrogata dal n. I dell’O del DDPS del 23 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 557).
+[^51]: RS 514.54
+[^52]: Introdotta dal n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^53]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^54]: RS 514.10
 [^55]: Abrogato dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
-[^56]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^57]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^58]: Introdotto dal n. I dell’O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6733).
-[^59]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^60]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^61]: Abrogati dal n. I dell’O del DDPS del 4 dic. 2007, con effetto dal 1° gen. 2008 (RU 2007 6797).
-[^62]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^63]: Abrogata dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
-[^64]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^65]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^66]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^67]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^68]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^69]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^70]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
-[^71]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
-[^72]: [RU 1996 1351, 1999 1378, 2003 362]
+[^56]: Abrogato dal n. I dell’O del DDPS del 2 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6733).
+[^57]: Abrogato dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
+[^58]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^59]: RS 514.54
+[^60]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^61]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^62]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^63]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^64]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^65]: Nuovo testo giusta il n. I dell’O del DDPS del 23 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 557).
+[^66]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^67]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^68]: Introdotto dal n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^69]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^70]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643)
+[^71]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^72]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^73]: Abrogato dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
+[^74]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^75]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^76]: Introdotto dal n. I dell’O del DDPS del 2 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6733).
+[^77]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^78]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^79]: Introdotto dal n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^80]: Abrogati dal n. I dell’O del DDPS del 4 dic. 2007, con effetto dal 1° gen. 2008 (RU 2007 6797).
+[^81]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^82]: Abrogata dal n. I dell’O del DDPS del 14 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5643).
+[^83]: Introdotto dal n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^84]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^85]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^86]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^87]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^88]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^89]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^90]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^91]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^92]: Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6465).
+[^93]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^94]: Introdotto dal n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 825).
+[^95]: Nuovo testo giusta il n. I dell’O del DDPS del 14 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5643).
+[^96]: [RU 1996 1351, 1999 1378, 2003 362]

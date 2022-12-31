@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Ordonnance du DDPS du 11 décembre 2003 sur le tir hors du service (Ordonnance du DDPS sur le tir)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-1-20160101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-1-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DDPS<br>sur le tir hors du service
 
 (Ordonnance du DDPS sur le tir)
 
-du 11 décembre 2003 (Etat le 1<sup>er</sup> janvier 2016)
+du 11 décembre 2003 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),<br>en accord avec le Département fédéral des finances,
 
@@ -27,7 +27,8 @@ arrête:
 
 ###### Art. 1
 
-- [tab] L’instruction au tir à 300 m avec le fusil d’assaut et l’instruction au tir à 25 m et à 50 m avec le pistolet comprend:
+L’instruction au tir à 300 m avec le fusil d’assaut et l’instruction au tir à 25 m et à 50 m avec le pistolet comprend:
+
 - a. l’instruction à la technique de tir;
 - b. l’instruction du départ du coup;
 - c. l’apprentissage et le perfectionnement du maniement réglementaire de l’arme;
@@ -48,15 +49,15 @@ La Confédération remet gratuitement des munitions pour les manifestations de t
 
 <sup>2</sup> La Confédération vend les munitions pour les exercices volontaires du tir hors du service au prix fixé dans l’annexe 7 à la présente ordonnance.[^3]
 
-###### Art. 3 Tirs de jeunesse avec le fusil d’assaut
+###### Art. 3 Manifestations de tir de jeunesse avec le fusil d’assaut[^4]
 
-<sup>1</sup> Sur demande, les tirs de jeunesse sont soutenus par la remise de munitions à acheter et, si les stocks le permettent, par le prêt de fusils d’assaut 90 (Fass 90). Pour le prêt, les dispositions des art. 48 ss sont applicables par analogie.
+<sup>1</sup> Les manifestations de tir de jeunesse sont, sur demande, soutenues par la remise de munitions à acheter et, si les stocks le permettent, par le prêt de fusils d’assaut 90 (Fass 90). Pour le prêt, les dispositions des art. 48 ss sont applicables par analogie.[^5]
 
 <sup>2</sup> Les tirs de jeunesse peuvent être organisés uniquement par des sociétés de tir reconnues. Les participants sont instruits au maniement de l’arme et encadrés par des moniteurs de tir ou des entraîneurs de la Fédération sportive suisse de tir (FST).
 
 <sup>3</sup> Les demandes, accompagnées de la preuve de l’existence d’une couverture d’assurance selon l’art. 5, doivent être soumises au Groupement Défense trois mois au plus tard avant le tir. Le Groupement Défense statue sur la remise de munitions à acheter et sur le prêt de Fass 90.
 
-<sup>4</sup> Aucune arme n’est remise en prêt pour les cours de formation destinés aux jeunes.[^4]
+<sup>4</sup> Aucune arme n’est remise en prêt pour les cours de formation destinés aux jeunes.[^6]
 
 ###### Art. 4 Tirs en dehors des sociétés de tir reconnues
 
@@ -69,7 +70,7 @@ Les tirs avec des armes d’ordonnance et avec des munitions d’ordonnance peuv
 
 <sup>2</sup> Les demandes, accompagnées des pièces justificatives selon l’al. 1, doivent être soumises au Groupement Défense trois mois au plus tard avant le tir. Le Groupement Défense statue sur les demandes et sur la remise de munitions à acheter.
 
-###### Art. 4a[^5] Tirs historiques
+###### Art. 4a[^7] Tirs historiques
 
 <sup>1</sup>
 
@@ -83,23 +84,23 @@ Le Groupement Défense soutient les tirs historiques. Ceux-ci peuvent avoir lieu
 
 <sup>3</sup> Le Groupement Défense statue sur les demandes ainsi que sur la remise de munitions à acheter et de dons fédéraux.
 
-###### Art. 5[^6] Couverture d’assurance
+###### Art. 5[^8] Couverture d’assurance
 
-Les participants aux tirs de jeunesse, aux tirs en dehors des sociétés de tir reconnues et aux tirs historiques doivent être assurés contre les accidents et les dommages matériels ainsi que contre les prétentions relevant de la responsabilité civile.
+Les organisateurs assurent les participants aux manifestations de tir de jeunesse, de tir en dehors des sociétés de tir reconnues et de tirs historiques contre les accidents et les dommages matériels ainsi que contre les prétentions relevant de la responsabilité civile.
 
-# Chapitre 3 Dispenses[^7]
+# Chapitre 3 Dispenses[^9]
 
 ###### Art. 6
 
 Sont notamment dispensés du tir obligatoire:
 
 - a. les militaires astreints au tir qui, au cours de l’année, ont accompli au moins 45 jours de service soldé;
-- a<sup>bis</sup>.[^8] les militaires astreints au tir qui, au cours de l’année, ont accompli au moins 45 jours de formation ou d’engagement en faveur de la promotion de la paix, du renforcement des droits de l’homme ou de l’aide humanitaire;
+- a<sup>bis</sup>.[^10] les militaires astreints au tir qui, au cours de l’année, ont accompli au moins 45 jours de formation ou d’engagement en faveur de la promotion de la paix, du renforcement des droits de l’homme ou de l’aide humanitaire;
 - b. les militaires astreints au tir qui ont obtenu un congé pour l’étranger avant le 1<sup>er</sup> août ainsi que les militaires astreints au service qui rentrent d’un congé à l’étranger et qui ne sont rééquipés d’une arme personnelle qu’après le 31 juillet;
-- c. les militaires astreints au tir dont l’arme personnelle a été retirée par mesure de précaution selon l’art. 7 de l’ordonnance du 5 décembre 2003 sur l’équipement personnel des militaires[^9] et qui ne l’ont pas reçue qu’après le 31 juillet;
+- c. les militaires astreints au tir dont l’arme personnelle a été retirée par mesure de précaution selon l’art. 7 de l’ordonnance du 5 décembre 2003 sur l’équipement personnel des militaires[^11] et qui ne l’ont pas reçue qu’après le 31 juillet;
 - d. les militaires astreints au service qui ont été réincorporés dans l’armée et qui n’ont été rééquipés d’une arme personnelle qu’après le 31 juillet;
 - e. les militaires dispensés du service par une Commission de visite médicale (CVM), pour autant que la dispense expire après le 31 juillet;
-- f. les militaires dispensés du service par l’autorité militaire du canton de domicile pour cause de détention ou de maladie, pour autant que la dispense expire après le 31 juillet;
+- f.[^12] les militaires dispensés du service par l’autorité militaire du canton de domicile pour cause de détention, de maladie, d’accident ou de congé maternité, pour autant que la dispense expire après le 31 juillet;
 - g. les militaires astreints au tir qui, pour refus de servir, font l’objet d’une enquête pénale ou purgent une peine;
 - h. les militaires astreints au tir qui ont fait une demande de service militaire non armé, jusqu’à ce que la décision ayant force exécutoire ait été prise;
 - i. les militaires astreints au tir qui ont fait une demande pour accomplir un service civil, jusqu’à ce que la décision ayant force exécutoire ait été prise.
@@ -108,25 +109,25 @@ Sont notamment dispensés du tir obligatoire:
 
 ## Section 1 Fédération sportive suisse de tir
 
-###### Art. 7
+###### Art. 7[^13]
 
-La FST est reconnue comme étant la seule et unique association nationale de tir.
+La FST est la seule association nationale de tir reconnue.
 
 ## Section 2 Sociétés de tir
 
 ###### Art. 8 Moniteurs de tir
 
-<sup>1</sup> Est reconnue comme moniteur de tir à 300 m toute personne qui a suivi avec succès un cours pour moniteurs de tir à 300 m ou un cours pour moniteurs de tir de jeunes tireurs.
+<sup>1</sup> Est reconnue comme moniteur de tir à 300 m toute personne qui a suivi avec succès un cours pour moniteurs de tir à 300 m ou un cours pour directeurs de jeunes tireurs[^14].
 
 <sup>2</sup> Est reconnue comme moniteur de tir à 25/50 m toute personne qui a suivi avec succès un cours pour moniteurs de tir à 25/50 m.
 
-<sup>3</sup> Les moniteurs de tir dirigent les exercices fédéraux et les exercices de tir facultatifs selon l’art. 4, al. 1, let. a et b, de l’ordonnance sur le tir. Ils ont notamment la responsabilité d’encadrer les tireurs qui sont faibles et inexpérimentés.[^10]
+<sup>3</sup> Les moniteurs de tir dirigent les exercices fédéraux et les exercices de tir facultatifs selon l’art. 4, al. 1, let. a et b, de l’ordonnance sur le tir. Ils ont notamment la responsabilité d’encadrer les tireurs qui sont faibles et inexpérimentés.[^15]
 
-###### Art. 9 Moniteurs de tir de jeunes tireurs
+###### Art. 9 Directeurs de jeunes tireurs
 
-<sup>1</sup> Est reconnue comme moniteur de tir de jeunes tireurs toute personne qui a suivi avec succès un cours pour moniteurs de tir de jeunes tireurs.
+<sup>1</sup> Est reconnue comme moniteur de tir de jeunes tireurs toute personne qui a suivi avec succès un cours pour directeurs de jeunes tireurs.
 
-<sup>2</sup> Les moniteurs de tir de jeunes tireurs sont notamment responsables de l’instruction des jeunes tireurs et peuvent œuvrer en qualité de moniteurs de tir à 300 m.
+<sup>2</sup> Les directeurs de jeunes tireurs sont responsables de l’instruction des jeunes tireurs et peuvent œuvrer en qualité de moniteurs de tir à 300 m.[^16]
 
 ###### Art. 10 Rapport d’instruction
 
@@ -138,13 +139,13 @@ Participent à ce rapport en tant que représentants des sociétés de tir:
 
 - a. le président;
 - b. le secrétaire des tirs;
-- c. le moniteur de tir à 300 m;
-- d. le moniteur de tir à 25/50 m, et
+- c.[^17] au moins un moniteur de tir à 300 m;
+- d.[^18] au moins un moniteur de tir à 25/50 m, et
 - e. le moniteur de tir de jeunes tireurs.
 
-<sup>3</sup> Les moniteurs de tir de jeunes tireurs ne doivent y participer que si un cours pour jeunes tireurs a lieu l’année en question.
+<sup>3</sup> Les directeurs de jeunes tireurs ne doivent y participer que si un cours pour jeunes tireurs a lieu l’année en question.
 
-###### Art. 11[^11] Voie hiérarchique
+###### Art. 11[^19] Voie hiérarchique
 
 Les sociétés de tir doivent adresser toutes les demandes, requêtes et communications au membre responsable de la commission cantonale de tir.
 
@@ -152,7 +153,7 @@ Les sociétés de tir doivent adresser toutes les demandes, requêtes et communi
 
 Les sociétés de tir soumises à une surveillance particulière peuvent organiser des exercices fédéraux uniquement en présence d’un membre de la commission cantonale de tir.
 
-###### Art. 12a[^12] Publication des résultats
+###### Art. 12a[^20] Publication des résultats
 
 <sup>1</sup> Les sociétés de tir peuvent établir et publier les résultats des concours de tir se déroulant dans le cadre des exercices de tir et des cours d’instruction selon l’art. 4, al. 1, de l’ordonnance sur le tir.
 
@@ -162,19 +163,19 @@ Les sociétés de tir soumises à une surveillance particulière peuvent organis
 
 # Chapitre 5 Organisation des tirs
 
-###### Art. 13[^13] Prescriptions de sécurité
+###### Art. 13[^21] Prescriptions de sécurité
 
-<sup>1</sup> Les règlements de l’armée concernant les armes et l’ordonnance du 15 novembre 2004 sur les installations de tir[^14] sont applicables au tir hors du service.
+<sup>1</sup> Les règlements de l’armée concernant les armes et l’ordonnance du 15 novembre 2004 sur les installations de tir[^22] sont applicables au tir hors du service.
 
 <sup>2</sup> Le moniteur de tir est responsable du respect des prescriptions de sécurité.
 
-###### Art. 14[^15] Surveillance
+###### Art. 14[^23] Surveillance
 
 <sup>1</sup> Les moniteurs de tir assument la responsabilité de la surveillance des activités de tir lors des exercices fédéraux et des exercices facultatifs.
 
 <sup>2</sup> Ils procèdent au contrôle du retrait des cartouches.
 
-###### Art. 15[^16] Protection de l’ouïe
+###### Art. 15[^24] Protection de l’ouïe
 
 <sup>1</sup> Toutes les personnes présentes dans le stand de tir sont tenues de porter les coquilles protège-ouïe pendant les exercices de tir. Les prescriptions y relatives doivent être affichées de manière bien visible dans les stands de tir.
 
@@ -188,11 +189,11 @@ Les sociétés de tir soumises à une surveillance particulière peuvent organis
 
 ## Section 1 Dispositions générales
 
-###### Art. 16[^17] Annonce des exercices fédéraux, des exercices de tir et des cours de tir
+###### Art. 16[^25] Annonce des exercices fédéraux, des exercices de tir et des cours de tir
 
-<sup>1</sup> La société de tir saisit, au moins 14 jours avant le premier exercice fédéral mais au plus tard avant le 10 avril, la date et le lieu des exercices fédéraux, des exercices de tir facultatifs et des cours de tir prévus jusqu’au 31 août, dans le système Administration de la Fédération et des sociétés (AFS).
+<sup>1</sup> Au moins quatorze jours avant le premier exercice de tir, mais au plus tard avant le 10 avril, la société de tir saisit, dans le système d’information Tir et activités hors du service (SAT-Admin), la date et le lieu des exercices fédéraux prévus jusqu’au 31 août et, jusqu’à la fin de l’année civile, tous les autres exercices de tir facultatifs et cours de tir.[^26]
 
-<sup>2</sup> Si une saisie postérieure au 10 avril doit être modifiée, elle doit être immédiatement annoncée au membre de la commission cantonale de tir qui effectue la modification dans le système de l’AFS.
+<sup>2</sup> Si une saisie doit être modifiée après le 10 avril, il y a lieu de l’annoncer sans délai au membre de la commission cantonale de tir chargé des modifications dans SAT-Admin.[^27]
 
 <sup>3</sup> Avant le rapport d’instruction, les sociétés de tir ne peuvent organiser des exercices fédéraux, des cours pour jeunes tireurs et des cours pour jeunes tireurs au pistolet qu’avec l’autorisation du président de la commission cantonale de tir concernée.
 
@@ -200,17 +201,17 @@ Les sociétés de tir soumises à une surveillance particulière peuvent organis
 
 <sup>1</sup> Le tireur qui a terminé son école de recrues ou qui a atteint l’âge de 20 ans pendant l’année est autorisé à participer une fois par année et par genre d’arme aux exercices fédéraux dans une société de tir, une fois avec l’arme portative et une fois avec l’arme de poing.
 
-<sup>2</sup> …[^18]
+<sup>2</sup> …[^28]
 
 <sup>3</sup> Le programme obligatoire avec le pistolet et le tir en campagne au pistolet ne peuvent être accomplis qu’une seule fois. Le choix des distances est libre.
 
 <sup>4</sup> Les modalités des exercices fédéraux sont réglées dans l’annexe 1.
 
-<sup>5</sup> Ne sont admis aux exercices fédéraux que les militaires qui garantissent un maniement sûr de l’arme. Les comités des sociétés répondent de leur admission.[^19]
+<sup>5</sup> Ne sont admis aux exercices fédéraux que les militaires qui garantissent un maniement sûr de l’arme. Les comités des sociétés répondent de leur admission.[^29]
 
 ###### Art. 18 Droit de participation des jeunes tireurs et des juniors au pistolet
 
-<sup>1</sup> Les participants aux cours pour jeunes tireurs peuvent également être admis aux exercices fédéraux à 300 m.
+<sup>1</sup> Les participants aux cours pour jeunes tireurs sont également admis aux exercices fédéraux à 300 m.[^30]
 
 <sup>2</sup> Peuvent également participer aux exercices fédéraux à 25 m les tireurs qui atteignent l’âge de 17 ans pendant l’année et qui participent à un cours d’instruction au tir au pistolet pour juniors.
 
@@ -224,7 +225,7 @@ Les tireurs étrangers peuvent participer aux exercices fédéraux si les condit
 
 <sup>1</sup> Les sous-officiers et les membres de la troupe astreints au tir effectuent le programme obligatoire à 300 m avec leur arme personnelle. Ils ne peuvent effectuer les exercices avec l’arme d’un autre tireur que si des raisons impérieuses l’exigent.
 
-<sup>2</sup> Les officiers subalternes astreints au tir effectuent le programme obligatoire à 300 m avec leur arme personnelle en prêt. S’ils ne disposent pas d’une arme personnelle en prêt, ils peuvent se servir de l’arme d’un autre tireur.[^20]
+<sup>2</sup> Les officiers subalternes astreints au tir effectuent le programme obligatoire à 300 m avec leur arme personnelle en prêt. S’ils ne disposent pas d’une arme personnelle en prêt, ils peuvent se servir de l’arme d’un autre tireur.[^31]
 
 <sup>3</sup> Les officiers subalternes astreints au tir effectuent le programme obligatoire à 25 m avec leur arme personnelle.
 
@@ -232,7 +233,7 @@ Les tireurs étrangers peuvent participer aux exercices fédéraux si les condit
 
 <sup>5</sup> Les membres des corps de police et du Corps des gardes-frontière peuvent effectuer les exercices fédéraux avec leur arme de service.
 
-<sup>6</sup> Les autres tireurs exécutent les exercices fédéraux avec une arme d’ordonnance ou une arme admise selon la liste des moyens auxiliaires.[^21]
+<sup>6</sup> Les autres tireurs exécutent les exercices fédéraux avec une arme d’ordonnance ou une arme admise selon la liste des moyens auxiliaires.[^32]
 
 ###### Art. 21 Feuilles de stand
 
@@ -249,7 +250,7 @@ Le Groupement Défense désigne les cibles d’ordonnance:
 
 <sup>2</sup> Le règlement concernant les cibles et le règlement à l’usage des cibarres figurent aux annexes 2 et 3.
 
-###### Art. 23[^22] Cibarres
+###### Art. 23[^33] Cibarres
 
 Peuvent être engagées comme cibarres les personnes ayant 15 ans révolus dans l’année concernée.
 
@@ -261,7 +262,7 @@ Peuvent être engagées comme cibarres les personnes ayant 15 ans révolus dans 
 
 <sup>2</sup> Sur demande, l’officier fédéral de tir responsable peut autoriser des exceptions.
 
-###### Art. 25[^23] Contrôle
+###### Art. 25[^34] Contrôle
 
 <sup>1</sup> Un moniteur de tir doit procéder à un contrôle d’entrée pour les exercises fédéraux de tir à 300 m.
 
@@ -273,7 +274,7 @@ Peuvent être engagées comme cibarres les personnes ayant 15 ans révolus dans 
 
 <sup>5</sup> La société de tir contrôle l’identité du militaire astreint au tir et s’assure que celui-ci n’a pas déjà exécuté le programme obligatoire dans une autre société.
 
-###### Art. 26[^24] Coups d’essai
+###### Art. 26[^35] Coups d’essai
 
 <sup>1</sup> Les tireurs peuvent, avant chaque exercice, acquérir des cartouches pour des coups d’essai.
 
@@ -298,11 +299,11 @@ Le tir obligatoire est considéré comme réussi lorsque le militaire astreint a
 
 <sup>2</sup> Une nouvelle feuille de stand portant la remarque «répétition 1 ou 2» est établie pour chaque répétition.
 
-<sup>3</sup> Les résultats de chaque programme obligatoire doivent être inscrits dans le livret de performances ou de tir. Les répétitions sont signalées par la remarque «répétition 1 ou 2».
+<sup>3</sup> Les résultats de chaque programme obligatoire doivent être inscrits dans le livret de performances. Les répétitions sont signalées par la remarque «répétition 1» ou «répétition 2».[^36]
 
-<sup>4</sup> Le militaire astreint au tir qui, après deux répétitions, n’a pas réussi le tir obligatoire à 300 m est considéré comme resté.
+<sup>4</sup> Le tireur astreint qui n’a pas réussi le tir obligatoire à 300 m est considéré comme resté.[^37]
 
-<sup>5</sup> Le militaire astreint au tir qui, après deux répétitions n’a pas réussi le tir obligatoire à 25 m doit effectuer le programme obligatoire à 300 m (art. 10, al. 2, de l’ordonnance sur le tir).
+<sup>5</sup> Le tireur astreint qui n’a pas réussi le tir obligatoire à 25 m doit effectuer le programme obligatoire à 300 m (art. 10, al. 2, de l’ordonnance sur le tir).[^38]
 
 ## Section 3 Tir en campagne
 
@@ -320,7 +321,7 @@ Le tir obligatoire est considéré comme réussi lorsque le militaire astreint a
 
 <sup>1</sup> La FST fixe les jours de tir en accord avec le Groupement Défense.
 
-<sup>2</sup> Dans les installations de tir où a lieu le tir en campagne, aucun autre exercice ne peut être organisé sur la même distance, avant ou simultanément, pendant les demi-journées de tir.
+<sup>2</sup> …[^39]
 
 ###### Art. 31 Attestation
 
@@ -330,7 +331,7 @@ La société de tir organisatrice atteste les résultats du tir en campagne en a
 
 ## Section 1 Dispositions générales
 
-###### Art. 32[^25]
+###### Art. 32[^40]
 
 ###### Art. 33 Moyens auxiliaires autorisés
 
@@ -338,13 +339,13 @@ La société de tir organisatrice atteste les résultats du tir en campagne en a
 
 <sup>2</sup> Le Groupement Défense établit une liste des moyens auxiliaires autorisés pour les armes d’ordonnance*.*
 
-<sup>3</sup> Avant de prendre sa décision, le Groupement Défense entend la FST.[^26]
+<sup>3</sup> Avant de prendre sa décision, le Groupement Défense entend la FST.[^41]
 
-###### Art. 34[^27] Défauts constatés sur les armes
+###### Art. 34[^42] Défauts constatés sur les armes
 
 Les armes d’ordonnance appartenant à la Confédération sur lesquelles des défauts sont constatés doivent être remises par le détenteur au magasin de rétablissement de la Base logistique de l’armée (BLA) le plus proche, munies d’une étiquette décrivant la défectuosité.
 
-###### Art. 35[^28] Echange par erreur ou perte d’armes
+###### Art. 35[^43] Échange par erreur ou perte d’armes
 
 <sup>1</sup> Les tireurs sont personnellement responsables de leurs armes.
 
@@ -354,7 +355,7 @@ Les armes d’ordonnance appartenant à la Confédération sur lesquelles des d�
 
 ###### Art. 36 Conservation de l’arme
 
-<sup>1</sup> Les armes ne peuvent être conservées dans des stands que si les locaux ou les conteneurs satisfont aux exigences en matière de sécurité pour l’entreposage des munitions. La culasse est retirée de l’arme et doit être conservée sous clé.[^29]
+<sup>1</sup> Les armes ne peuvent être conservées dans des stands que si les locaux ou les conteneurs satisfont aux exigences en matière de sécurité pour l’entreposage des munitions. La culasse est retirée de l’arme et doit être conservée sous clé.[^44]
 
 <sup>2</sup> Les armes et les munitions doivent être entreposées séparément.
 
@@ -365,7 +366,7 @@ Les armes d’ordonnance appartenant à la Confédération sur lesquelles des d�
 Les armes personnelles en prêt peuvent être remises aux personnes suivantes:
 
 - a. Suisses domiciliés en Suisse;
-- b. étrangers titulaires d’un permis d’établissement, pour la durée de la fonction comme moniteurs de tir ou comme moniteurs de tir de jeunes tireurs.
+- b. étrangers titulaires d’un permis d’établissement, pour la durée de la fonction comme moniteurs de tir ou comme directeurs de jeunes tireurs.
 
 ###### Art. 38 Instruction à l’arme
 
@@ -375,64 +376,70 @@ Les armes personnelles en prêt peuvent être remises aux personnes suivantes:
 
 Est réputé instruit à l’arme en question quiconque:
 
-- a.[^30] équipé du Fass 90 ou du pistolet 75, a accompli au moins 45 jours d’école de recrues ou 35 jours dans un service d’instruction de base des candidats cadres et des cadres;
+- a.[^45] équipé du Fass 90 ou du pistolet 75, a accompli au moins 45 jours d’école de recrues ou 35 jours dans un service d’instruction de base des candidats cadres et des cadres;
 - b. a accompli un service d’instruction pendant lequel sa formation a été rééquipée avec le Fass 90 ou le pistolet 75;
 - c. a été équipé ultérieurement de son arme et a accompli un cours de répétition;
 - d. a accompli un cours de tir avec le Fass 90 ou le pistolet 75;
 - e. peut présenter une attestation écrite du président de sa société de tir relative à la formation au maniement de cette arme et au tir avec cette arme.
 
-###### Art. 39[^31] Restriction en matière de remise de l’arme
+###### Art. 39[^46] Restriction en matière de remise de l’arme
 
 Aucune arme en prêt ne peut être remise aux tireurs qui:
 
-- a. ont été déclarés inaptes au service conformément aux ch. NM IV (R) ou NM 2460 à 2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902, 2940 à 2970, 3060 à 3074, 3910, 3920 et 3930 ou encore NM 240 à 247, 250, 251, 253, 259 à 262, 270 à 275, 280 à 290, 306, 307, 392 et 393 des codes de la *N**o**sologia Militaris*[^32];
-- b. ont été exclus du service personnel ou de l’armée en vertu de la loi du 3 février 1995 sur l’armée et l’administration militaire[^33] ou du code pénal militaire du 13 juin 1927[^34].
+- a. ont été déclarés inaptes au service conformément aux ch. NM IV (R) ou NM 2460 à 2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902, 2940 à 2970, 3060 à 3074, 3910, 3920 et 3930 ou encore NM 240 à 247, 250, 251, 253, 259 à 262, 270 à 275, 280 à 290, 306, 307, 392 et 393 des codes de la *Nosologia Militaris*[^47];
+- b. ont été exclus du service personnel ou de l’armée en vertu de la loi du 3 février 1995 sur l’armée et l’administration militaire[^48] ou du code pénal militaire du 13 juin 1927[^49].
 - c. donnent de bonnes raisons de penser qu’ils peuvent représenter, avec leur arme, un danger pour eux-mêmes ou pour des tiers;
 - d. sont inaptes au tir;
 - e. ont renoncé à être équipés d’une arme personnelle;
-- f.[^35] ont déjà reçu en toute propriété une arme du même type de la part de la Confédération ou en sont équipés à titre d’arme personnelle;
-- g.[^36] …
-- h. ont été, conformément à l’art. 32*a*, let. d, de la loi du 20 juin 1997 sur les armes[^37], enregistrés dans la base de données parce qu’ils se sont vus retirer leur arme de l’armée.
+- f.[^50] ont déjà reçu en toute propriété une arme du même type de la part de la Confédération ou en sont équipés à titre d’arme personnelle;
+- g.[^51] …
+- h. ont été, conformément à l’art. 32*a*, let. d, de la loi du 20 juin 1997 sur les armes[^52], enregistrés dans la base de données parce qu’ils se sont vus retirer leur arme de l’armée;
+- i.[^53] ont été admis au service civil.
 
 ###### Art. 40 Réserve quant aux stocks
 
 Les armes personnelles en prêt ne sont remises que si les stocks le permettent.
 
-###### Art. 41 Prêt d’armes personnelles en prêt
+###### Art. 41[^54] Prêt d’armes personnelles
 
-Les armes personnelles en prêt peuvent être prêtées à des tiers qui participent à des exercices de tir hors du service et à des concours militaires, conformément à l’art. 41, al. 3, de l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires[^38], pour autant que l’utilisateur offre la garantie qu’il maniera, entretiendra et conservera l’arme conformément aux prescriptions.
+Les armes personnelles peuvent être prêtées à des tiers qui participent à des exercices de tir hors du service et à des concours militaires, au sens de l’art. 20 de l’ordonnance du 21 novembre 2018 concernant l’équipement personnel des militaires[^55], pour autant que l’utilisateur offre la garantie qu’il maniera, entretiendra et conservera l’arme conformément aux prescriptions.
 
-###### Art. 42[^39]
+###### Art. 42[^56]
 
-###### Art. 43[^40]
+###### Art. 43[^57]
 
-###### Art. 44[^41]
+###### Art. 44[^58]
 
-###### Art. 45[^42] Condition pour l’obtention d’armes personnelles
+###### Art. 45[^59] Condition pour l’obtention d’armes personnelles
 
-<sup>1</sup> Les tireurs ayant droit à une arme en prêt la reçoivent s’ils apportent au magasin de rétablissement de la BLA le plus proche la preuve qu’au cours des trois dernières années, ils ont effectué deux fois le programme obligatoire et deux fois le tir en campagne avec l’arme en question.[^43]
+<sup>1</sup> Les tireurs ayant droit à une arme en prêt la reçoivent s’ils apportent au magasin de rétablissement de la BLA le plus proche la preuve qu’au cours des trois dernières années, ils ont effectué quatre exercices fédéraux avec l’arme en question.
 
-<sup>2</sup> Les informations à ce sujet doivent avoir été reportées dans le livret de performances militaire ou le livret de tir.
+<sup>2</sup> Les militaires dispensés de tir obligatoire ne sont pas libérés de l’obligation de prouver ces tirs.
 
-<sup>3</sup> …[^44]
+<sup>3</sup> Il y a lieu de saisir les informations correspondantes dans le livret de performances ainsi que dans SAT-Admin.
 
-<sup>4</sup> Les tireurs non incorporés au sein de l’armée et ayant droit à une arme personnelle en prêt la reçoivent sur présentation d’un permis d’acquisition d’armes valable conformément à l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes[^45].[^46]
+<sup>4</sup> Les tireurs qui ont droit à une arme en prêt et qui ne sont pas incorporés au sein de l’armée reçoivent l’arme en question sur présentation d’un permis d’acquisition d’armes au sens de l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes[^60]. À titre exceptionnel, une copie de leur demande de permis d’acquisition d’armes suffit pour autant que celle-ci ait été déposée depuis 30 jours au moins auprès du bureau des armes compétent. Si aucun permis d’acquisition d’armes valable n’est présenté dans les 30 jours, la BLA retire l’arme en prêt.
 
-<sup>5</sup> Les militaires rééquipés d’une autre arme personnelle reçoivent une arme en prêt sans devoir fournir l’attestation de tir visée à l’al. 1.[^47]
+<sup>5</sup> Les militaires rééquipés d’une autre arme personnelle reçoivent une arme personnelle en prêt sans devoir fournir l’attestation de tir visée à l’al. 1.
 
-###### Art. 46[^48] Contrôle des armes en prêt
+###### Art. 46[^61] Contrôle des armes en prêt
 
-<sup>1</sup> Le magasin de rétablissement de la BLA le plus proche tient un contrôle des armes remises en prêt. Les détenteurs d’armes personnelles en prêt doivent les présenter de leur propre chef au centre logistique de l’armée le plus proche, accompagnées du livret de service, du livret de performances ou du livret de tir, au moins une fois tous les trois ans. A cette occasion, ils doivent prouver leur droit de garder l’arme.
+<sup>1</sup> La BLA tient un contrôle des armes remises en prêt. Les détenteurs d’armes personnelles en prêt doivent les présenter spontanément au centre logistique de l’armée le plus proche au moins fois tous les trois ans. À cette occasion, ils doivent prouver leur droit de garder l’arme.[^62]
 
 <sup>2</sup> Les conditions pour le maintien du prêt de l’arme sont remplies si le détenteur de l’arme en prêt dispose de l’attestation de tir conformément à l’art. 45, al. 1.
 
-<sup>3</sup> Les détenteurs d’une arme en prêt assument eux-mêmes les frais de voyage et de transport.
+<sup>3</sup>
 
-<sup>4</sup> …[^49]
+La preuve de tir visée à l’art. 45, al. 1, est apportée par les annotations figurant dans:
 
-<sup>5</sup> La BLA peut contrôler à tout moment le droit de conserver une arme en prêt. Elle édicte les directives nécessaires.[^50]
+- a. SAT-Admin, et
+- b. le livret de tir ou le livret de performances militaire.[^63]
 
-###### Art. 47[^51] Restitution et retrait de l’arme personnelle en prêt
+<sup>4</sup> Les détenteurs d’armes en prêt assument eux-mêmes leurs frais de déplacement et de transport.[^64]
+
+<sup>5</sup> La BLA peut contrôler à tout moment le droit de conserver une arme en prêt. Elle édicte les directives nécessaires.[^65]
+
+###### Art. 47[^66] Restitution et retrait de l’arme personnelle en prêt
 
 <sup>1</sup>
 
@@ -446,11 +453,15 @@ Le détenteur d’une arme personnelle en prêt doit la restituer immédiatement
 La BLA retire en particulier l’arme personnelle en prêt lorsque:
 
 - a. le détenteur lui a apporté des modifications non réglementaires ou les a autorisées;
-- b. le détenteur n’a pas fourni l’attestation de tir visée à l’art. 45, al. 1;
+- b.[^67] le détenteur n’a pas fourni l’attestation de tir visée à l’art. 45, al. 1; celui-ci dispose de 30 jours pour demander un réexamen à la BLA;
 - c. le détenteur a manqué à l’obligation de contrôle visée à l’art. 46, al. 1, malgré un avertissement;
 - d. une restriction en matière de remise de l’arme au sens de l’art. 39 est établie.
 
-<sup>3</sup> Le retrait selon l’al. 2, let. a, est définitif. Le retrait selon l’al. 2, let. c, dure au moins trois ans.
+<sup>3</sup> Le retrait selon l’al. 2, let. a, est définitif. La durée du retrait selon l’al. 2, let. c, est d’une année au moins.[^68]
+
+###### Art. 47a[^69] Dommages et perte
+
+Le détenteur est responsable de l’arme en prêt qui lui a été confiée et sa responsabilité civile est engagée en cas de dommages ou de perte.
 
 ## Section 3 Armes non personnelles en prêt
 
@@ -458,29 +469,29 @@ La BLA retire en particulier l’arme personnelle en prêt lorsque:
 
 <sup>1</sup> Les sociétés de tir reconnues sont autorisées à se faire remettre des Fass 90 en vue de l’organisation de cours pour jeunes tireurs. Les prescriptions de remise sont édictées par le Groupement Défense.
 
-<sup>2</sup> Les Fass en prêt doivent être commandés trois semaines avant le début du cours au moyen du système de l’AFS.[^52]
+<sup>2</sup> Les Fass en prêt doivent être commandés trois semaines avant le début du cours dans SAT-Admin.[^70]
 
-<sup>3</sup> Les fusils d’assaut en prêt sont préparés par le magasin de rétablissement de la BLA le plus proche dès le 15 février de l’année en cours en vue de la prise en charge. Ils ne sont remis qu’aux moniteurs de tir de jeunes tireurs en mesure d’attester de leur fonction et de présenter une pièce d’identité ou, sur présentation d’un document officiel, à une personne mandatée par le moniteur de tir de jeunes tireurs auteur de la commande.[^53]
+<sup>3</sup> Les fusils d’assaut en prêt sont préparés par le magasin de rétablissement de la BLA le plus proche dès le 15 février de l’année en cours en vue de la prise en charge. Ils ne sont remis qu’aux directeurs de jeunes tireurs en mesure d’attester de leur fonction et de présenter une pièce d’identité ou, sur présentation d’un document officiel, à une personne mandatée par le moniteur de tir de jeunes tireurs auteur de la commande.[^71]
 
-<sup>4</sup> Le moniteur de tir pour jeunes tireurs responsable doit rendre au magasin de rétablissement de la BLA qui les a remis les Fass en prêt à la fin des cours pour jeunes tireurs mais au plus tard le 31 octobre. Sur demande, le magasin de rétablissement de la BLA peut accorder une prolongation du délai de remise. Un service de parc doit être effectué avant la remise.[^54]
+<sup>4</sup> Le moniteur de tir pour jeunes tireurs responsable doit rendre au magasin de rétablissement de la BLA qui les a remis les Fass en prêt à la fin des cours pour jeunes tireurs mais au plus tard le 31 octobre. Sur demande, le magasin de rétablissement de la BLA peut accorder une prolongation du délai de remise. Un service de parc doit être effectué avant la remise.[^72]
 
 <sup>5</sup> Le transport des armes en prêt pour cours pour jeunes tireurs incombe à la société de tir.
 
 ###### Art. 49 Armes en prêt pour l’instruction de juniors au tir au pistolet
 
-<sup>1</sup> Les instructeurs de la FST formés à l’École suisse de tir au pistolet sont autorisés à retirer des pistolets 75 en prêt, à l’intention des juniors (art. 18, al. 2) qui participent aux exercices fédéraux et aux tirs volontaires au pistolet.
+<sup>1</sup> Les moniteurs et entraîneurs formés de la FST sont autorisés à retirer des pistolets 75 en prêt à l’intention des juniors (art. 18, al. 2) qui participent aux exercices fédéraux et aux tirs volontaires au pistolet.[^73]
 
 <sup>2</sup> Les demandes de remise doivent être adressées au Groupement Défense avec indication de l’identité des juniors intéressés.
 
-###### Art. 50[^55]
+###### Art. 50[^74]
 
 ###### Art. 51 Responsabilité
 
-<sup>1</sup> Les comités des sociétés veillent à ce que les armes en prêt qui ont été remises pour l’instruction des jeunes tireurs et des juniors qui pratiquent le tir au pistolet soient entretenues, conservées et utilisées dans les règles.[^56]
+<sup>1</sup> Les comités des sociétés veillent à ce que les armes en prêt qui ont été remises pour l’instruction des jeunes tireurs et des juniors qui pratiquent le tir au pistolet soient entretenues, conservées et utilisées dans les règles.[^75]
 
-<sup>2</sup> Les fusils d’assaut en prêt ne peuvent être laissés pour conservation aux jeunes tireurs âges de 17 ans révolus que si la culasse en a été retirée.[^57]
+<sup>2</sup> Les fusils d’assaut en prêt ne peuvent être laissés pour conservation aux jeunes tireurs âges de 17 ans révolus que si la culasse en a été retirée.[^76]
 
-<sup>3</sup> Les pistolets en prêt ne peuvent pas être laissés, pour conservation, aux juniors pratiquant le tir au pistolet. [^58]
+<sup>3</sup> Les pistolets en prêt ne peuvent pas être laissés, pour conservation, aux juniors pratiquant le tir au pistolet. [^77]
 
 ###### Art. 52 Frais de réparation et de nettoyage
 
@@ -492,7 +503,7 @@ La BLA retire en particulier l’arme personnelle en prêt lorsque:
 
 ###### Art. 53 Généralités
 
-<sup>1</sup> Seules des munitions d’ordonnance non modifiées ou des munitions autorisées en vertu de la liste des moyens auxiliaires peuvent être tirées avec les armes d’ordonnance ou les armes autorisées en vertu de la liste des moyens auxiliaires lors de tous les exercices de tir et les cours d’instruction selon l’art. 4 de l’ordonnance sur le tir.[^59]
+<sup>1</sup> Seules des munitions d’ordonnance non modifiées ou des munitions autorisées en vertu de la liste des moyens auxiliaires peuvent être tirées avec les armes d’ordonnance ou les armes autorisées en vertu de la liste des moyens auxiliaires lors de tous les exercices de tir et les cours d’instruction selon l’art. 4 de l’ordonnance sur le tir.[^78]
 
 <sup>2</sup> On ne peut remettre aux tireurs que la quantité de munitions gratuites et de munitions à acheter nécessaires à l’exercice de tir en question.
 
@@ -502,7 +513,7 @@ La BLA retire en particulier l’arme personnelle en prêt lorsque:
 
 Les commandes et l’évacuation de munitions sont réglées à l’annexe 4.
 
-###### Art. 55[^60] Centre de distribution
+###### Art. 55[^79] Centre de distribution
 
 La distribution des munitions pour les tirs hors du service incombe au Groupement Défense.
 
@@ -512,13 +523,15 @@ La distribution des munitions pour les tirs hors du service incombe au Groupemen
 
 <sup>2</sup> Pour couvrir leurs besoins annuels, les sociétés de tir reconnues sont autorisées à commander, chaque année, conformément à l’annexe 4 et dans les limites des crédits accordés, des munitions gratuites ou à acheter.
 
+<sup>3</sup> Les exploitants d’installations de tir collectives peuvent obtenir des munitions d’ordonnance auprès du DDPS pour les tirs prévus par la présente ordonnance. Ils veillent à un contrôle approprié de la remise de munitions.[^80]
+
 ###### Art. 57 Utilisation
 
 <sup>1</sup> Les munitions acquises pour le tir hors du service ne peuvent être utilisées que dans des installations de tir agréées ou sur des terrains de tir autorisés.
 
-<sup>2</sup> et <sup>3</sup> …[^61]
+<sup>2 et <sup>3</sup></sup> …[^81]
 
-###### Art. 58 Remise[^62]
+###### Art. 58 Remise[^82]
 
 <sup>1</sup> Il est interdit de remettre des munitions à des sociétés de tir non reconnues, à des organisations ou à des unités militaires.
 
@@ -528,9 +541,9 @@ Font exception à cette règle:
 
 - a. les munitions remises contre bon pour des cours de tir;
 - b. les munitions remises conformément à l’annexe 4, ch. 3, pour des tirs de peu d’importance;
-- c.[^63] …
+- c.[^83] …
 
-<sup>3</sup> L’échange entre sociétés de tir reconnues est autorisé pour un nombre inférieur ou égal à 5000 coups pour chaque type de munitions.[^64]
+<sup>3</sup> L’échange entre sociétés de tir reconnues est autorisé pour un nombre inférieur ou égal à 5000 coups pour chaque type de munitions.[^84]
 
 ###### Art. 59 Comptabilité
 
@@ -540,7 +553,7 @@ Les sociétés de tir reconnues doivent tenir une comptabilité de leurs munitio
 
 <sup>1</sup>
 
-Lors de dérangements provoqués par les munitions, il importe de faire parvenir sans retard au centre de distribution des munitions:
+Lors de dérangements provoqués par des munitions, il importe de faire parvenir sans retard au Groupement Défense:[^85]
 
 - a. la cartouche ou la douille en cause;
 - b. le paquet avec le solde de munitions ainsi que, s’ils n’ont pas été jetés, le papier d’emballage avec l’étiquette portant les indications de fabrication, le plomb et la fiche d’emballage;
@@ -552,17 +565,17 @@ Lors de dérangements provoqués par les munitions, il importe de faire parvenir
   - 4. la description du dépôt de munitions,
   - 5. l’identité du tireur, du moniteur de tir et du président de la société.
 
-<sup>2</sup> Si le dérangement est accompagné d’une défectuosité de l’arme, celle-ci doit également être envoyée, munie d’une étiquette, pour contrôle au magasin de rétablissement de la BLA le plus proche avec l’annonce mentionnée à l’al. 1, dans l’état où elle se trouve et sans avoir été nettoyée.[^65]
+<sup>2</sup> Si le dérangement dû aux munitions est accompagné d’une défectuosité d’une arme appartenant à la Confédération, l’arme doit, dans l’état où elle se trouve, sans avoir été nettoyée, être munie d’une étiquette puis envoyée pour un contrôle au magasin de rétablissement de la BLA le plus proche avec le rapport mentionné à l’al. 1.[^86]
 
-###### Art. 61 Munitions et emballages défectueux
+###### Art. 61[^87] Munitions et emballages défectueux
 
-Les munitions et les emballages défectueux doivent être annoncés sans retard au centre de distribution des munitions, en joignant le bulletin de livraison et l’emballage avec l’étiquette de l’envoi en question.
+Les munitions et emballages défectueux doivent être annoncés sans retard au Groupement Défense, en joignant le bulletin de livraison et l’emballage avec l’étiquette de l’envoi en question.
 
 ###### Art. 62 Entreposage
 
 <sup>1</sup> Les comités des sociétés veillent à ce que les munitions soient entreposées dans un endroit approprié et sûr. Les exigences techniques en matière d’entreposage des munitions sont réglées dans des directives.
 
-<sup>2</sup> Les munitions qui présentent des dommages dus à l’entreposage et à l’humidité doivent être renvoyées immédiatement au centre de distribution. Le rapport précisant la cause des dégâts, visé par la commission cantonale de tir concernée, doit être adressé au Groupement Défense. Celui-ci décide si les munitions doivent être remplacées.[^66]
+<sup>2</sup> Les munitions qui présentent des dommages dus à l’entreposage et à l’humidité doivent être renvoyées immédiatement au centre de distribution. Le rapport précisant la cause des dégâts, visé par la commission cantonale de tir concernée, doit être adressé au Groupement Défense. Celui-ci décide si les munitions doivent être remplacées.[^88]
 
 <sup>3</sup> Les cartouches endommagées doivent être renvoyées au centre de distribution. Ces cartouches ne sont pas remplacées, mais elles sont bonifiées à la société de tir dans le décompte annuel.
 
@@ -584,7 +597,7 @@ Les indemnités en faveur de la FST sont versées selon l’annexe 6 sur la base
 
 <sup>1</sup> Les prestations de la Confédération sont octroyées selon l’annexe 6 lorsque les feuilles de stand et les rapports de tir sont remplis conformément aux prescriptions et soumis dans les délais.
 
-<sup>2</sup> Les prestations de la Confédération sont payées une fois par année par exercice fédéral et uniquement pour les exercices fédéraux terminés et effectués conformément aux prescriptions, pour autant qu’il puisse être prouvé que les tireurs concernés répondent entre le 1<sup>er</sup> janvier et le 31 août de l’année en cours aux conditions fixées à l’art. 40, al. 2, de l’ordonnance sur le tir.
+<sup>2</sup> Les prestations de la Confédération sont payées une fois par année par exercice fédéral et uniquement pour les exercices fédéraux terminés et effectués conformément aux prescriptions, pour autant qu’il puisse être prouvé que les tireurs concernés ont appartenu à l’une des catégories prévues par l’art. 40, al. 2, de l’ordonnance sur le tir entre le 1<sup>er</sup> janvier et le 31 août de l’année en cours.[^89]
 
 <sup>3</sup> Le montant nécessaire à la couverture d’assurance contre les suites de dommages matériels et les prétentions relevant de la responsabilité civile des participants aux exercices fédéraux et aux exercices préparatoires correspondants ainsi qu’aux cours de tir selon l’art. 42, al. 2, de l’ordonnance sur le tir, est inclus dans les prestations de la Confédération versées aux sociétés de tir.
 
@@ -628,35 +641,35 @@ L’exactitude des inscriptions est attestée par la signature d’un membre du 
 
 <sup>5</sup> Les inscriptions sont gratuites.
 
-###### Art. 70[^67] Annonce de l’accomplissement du tir obligatoire
+###### Art. 70[^90] Annonce relative aux exercices fédéraux
 
-Les sociétés de tir inscrivent tous les participants aux exercices fédéraux dans le système de l’AFS selon la liste des délais du Groupement Défense.
+Les sociétés de tir inscrivent tous les participants aux exercices fédéraux dans SAT-Admin selon la liste des délais du Groupement Défense.
 
 ## Section 3 Liste des tireurs restés
 
-###### Art. 71[^68]
+###### Art. 71[^91]
 
-La société de tir annonce les tireurs restés au membre responsable de la commission cantonale de tir en les inscrivant dans le système de l’AFS.
+La société de tir annonce les tireurs restés au membre responsable de la commission cantonale de tir en les inscrivant dans SAT-Admin.
 
 ## Section 4 Rapport de tir
 
-###### Art. 72[^69] Rapport de tir
+###### Art. 72[^92] Rapport de tir
 
-<sup>1</sup> Le comité de la société de tir établit le rapport annuel de tir en fonction des feuilles de stand en le saisissant dans le système de l’AFS.
+<sup>1</sup> Le comité de la société de tir établit le rapport annuel de tir sur la base des feuilles de stand en le saisissant dans SAT-Admin.
 
-<sup>2</sup> Par la saisie des données et son visa électronique dans le système de l’AFS, le comité de la société atteste l’exactitude des indications figurant dans le rapport de tir et sur les feuilles de stand.
+<sup>2</sup> Par la saisie des données et son visa informatique dans SAT-Admin, le comité de la société atteste l’exactitude des indications figurant sur les feuilles de stand et dans le rapport de tir.
 
 <sup>3</sup>
 
 Les sociétés de tir transmettent chaque année, dans les délais prescrits, au membre responsable de la commission cantonale de tir:
 
 - a. les feuilles de stand des exercices fédéraux et du cours pour jeunes tireurs;
-- b. le rapport de tir par le biais du système de l’AFS;
-- c. la commande de munitions pour l’année suivante par le biais du système de l’AFS;
+- b. le rapport de tir par SAT-Admin;
+- c. la commande de munitions pour l’année suivante par SAT-Admin.
 
-###### Art. 73[^70] Conservation des feuilles de stand et des rapports de tir
+###### Art. 73[^93] Conservation des feuilles de stand et des rapports de tir
 
-- [tab] Après leur restitution par le membre de la commission cantonale de tir, la société de tir doit conserver pendant cinq ans les feuilles de stand et les rapports de tir.
+Après leur restitution par le membre de la commission cantonale de tir, la société de tir doit conserver pendant cinq ans les feuilles de stand et les rapports de tir.
 
 ###### Art. 74 Contrôle subséquent des rapports
 
@@ -672,25 +685,31 @@ Seul le rapport de tir établi pas la société de tir est déterminant pour les
 
 L’information des personnes concernées et les formulaires sont réglés à l’annexe 5.
 
-###### Art. 77 Décompte annuel
+###### Art. 77[^94] Versement des prestations de la Confédération et munitions gratuites
 
-<sup>1</sup> Le Groupement Défense adresse le décompte annuel aux sociétés de tir avant la fin de l’année. Ce décompte présente le montant des subsides dus, le droit aux munitions gratuites tirées, les revendications de la Confédération pour les munitions achetées et les éventuels autres postes de compensation.
+<sup>1</sup> Le Groupement Défense adresse le décompte annuel aux sociétés de tir avant la fin de l’année. Ce décompte indique les subventions versées en espèces et celles relatives aux munitions gratuites tirées à bon droit.
 
-<sup>2</sup> Si le décompte annuel est bouclé en faveur de la société de tir, son dû lui est versé avant la fin de l’année. S’il est bouclé au profit de la Confédération, le montant dû est versé dans les 30 jours qui suivent l’établissement du décompte.
+<sup>2</sup> Le montant dû à la société de tir lui est versé au plus tard à la fin de l’année en cours.
 
-<sup>3</sup> Les sociétés retardataires font l’objet d’un seul rappel du Groupement Défense, avec indication d’un délai. Si ce rappel est sans effet, des mesures peuvent être prises contre la société concernée conformément à l’art. 51, al. 2, de l’ordonnance sur le tir.
+<sup>3</sup> Les recours contre les décomptes annuels ou contre les décisions de révision doivent être adressés par la voie hiérarchique au Groupement Défense, dans les dix jours suivant la réception des documents.
 
-<sup>4</sup> Les recours contre les décomptes annuels ou les décisions de révision sont adressés par la voie hiérarchique au Groupement Défense, dans les dix jours suivant la réception des documents.
+<sup>4</sup> Le Groupement Défense informe la FST du nombre de munitions touchées par chaque société jusqu’à la fin de l’année.
+
+###### Art. 77a[^95] Facture de munitions
+
+<sup>1</sup> Le Groupement Défense facture aux sociétés de tir les munitions d’ordonnance commandées l’année précédente, commandes supplémentaires incluses.
+
+<sup>2</sup> Le Groupement Défense ne fait parvenir qu’un seul rappel, assorti d’un délai, aux sociétés retardataires. Si la facture n’est pas payée dans ce délai, des mesures peuvent être prises contre la société concernée conformément à l’art. 51, al. 2, de l’ordonnance sur le tir.
 
 # Chapitre 11 Dispositions finales
 
-###### Art. 78[^71] Exécution
+###### Art. 78[^96] Exécution
 
 Le Groupement Défense est chargé de l’exécution de la présente ordonnance. Il édicte les directives requises et dresse la liste des moyens auxiliaires.
 
 ###### Art. 79 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS du 29 février 1996 sur le tir[^72] est abrogée.
+L’ordonnance du DDPS du 29 février 1996 sur le tir[^97] est abrogée.
 
 ###### Art. 80 Entrée en vigueur
 
@@ -714,11 +733,11 @@ Annexe 1
 
 ### 12 Positions
 
-<sup>1</sup> Avec le mousqueton (mq) ou le fusil long, les exercices peuvent être accomplis en position soit «couché bras franc», soit «couché avec appui». Avec le Fass 57, le programme doit être accompli avec l’appui médian ou avec le bipied en position avant, avec le Fass 90 avec le bipied.
+<sup>1</sup> Avec le mousqueton (mq) ou le fusil long, les exercices peuvent être accomplis en position «couché sans appui», «couché avec appui» ou sur bipied. Avec le Fass 57, le programme doit être accompli avec appui médian ou sur bipied en position avant; avec le Fass 90, sur bipied.
 
 <sup>2</sup> Pour la position «couché bras franc» avec le mousqueton ou le fusil long, le haut du corps ne peut reposer que sur les deux coudes. Le bras et l’avant-bras, le dos des mains ainsi que le pontet de sous-garde doivent être libres. L’emploi de coussins ou de rembourrages similaires est interdit.
 
-<sup>3</sup> Pour la position «couché avec appui», avec le mousqueton ou le fusil long, l’arme doit reposer directement sur la base d’appui, sans y être fixée. La main qui supporte l’arme peut également servir d’appui intercalaire et l’avant-bras être appuyé contre la base d’appui.
+<sup>3</sup> Pour la position «couché avec appui», avec le mousqueton ou le fusil long, l’arme doit reposer directement sur la base d’appui, sans y être fixée. La main qui supporte l’arme peut également servir d’appui intercalaire et l’avant-bras être appuyé contre la base d’appui. Dans ce cas, l’arme ne doit pas être en contact avec la base d’appui. La partie supérieure du bras ne doit être ni posée ni appuyée.
 
 <sup>4</sup> Les éléments d’appui peuvent être des chevalets ou des trépieds rembourrés ou d’autres constructions similaires. Les supports qui stabilisent l’arme latéralement sont interdits.
 
@@ -726,7 +745,7 @@ Annexe 1
 
 <sup>6</sup> Avec les armes de poing, on ne peut tirer qu’en position debout, à bras franc, à une ou à deux mains. L’arme elle-même (crosse) ne peut être tenue que d’une main. L’emploi de lanières est interdit.
 
-<sup>7</sup> Pour le tir au pistolet, dans toutes les passes et dans tous les concours limités dans le temps, le tir débute par la position «Prêt». Le bras ou les bras (lors du tir à deux mains) tenant l’arme doit former un angle d’au moins 45° avec la verticale. Si la banquette de tir ne le permet pas, le bras doit être au minimum abaissé sur celle‑ci.
+<sup>7</sup> Pour le tir au pistolet, pour tous les exercices limités dans le temps, le tir débute par la position «*Prêt*». Il convient de tenir le (en cas de tir à deux mains, les) bras tenant l’arme de manière à former un angle de 45° au maximum depuis le bas avec la verticale et de maintenir cette position. Si la banquette de tir ne le permet pas, le bras ou le pistolet doit être abaissé au moins à la hauteur de celle-ci sans la toucher.
 
 <sup>8</sup> Le tireur attend en position «Prêt» l’apparition des cibles ou le commandement «Feu». Au moment où les cibles se mettent à tourner ou au commandement «Feu», le tireur est autorisé à lever son arme en position de tir. L’arme doit être pointée vers le but, de bas en haut.
 
@@ -742,7 +761,7 @@ Annexe 1
 
 <sup>5</sup> Au tir coup par coup, l’arme doit être déposée après chaque coup sur la banquette de tir, déchargée (magasin retiré, culasse ouverte), le canon dirigé vers les cibles.
 
-<sup>6</sup> A la fin d’un tir de vitesse, l’arme doit être déposée sur la banquette de tir déchargée (magasin retiré, culasse ouverte), le canon dirigé vers les cibles.
+<sup>6</sup> À la fin d’un tir de vitesse, l’arme doit être déposée sur la banquette de tir déchargée (magasin retiré, culasse ouverte), le canon dirigé vers les cibles.
 
 <sup>7</sup> Lorsque toutes les armes sont déposées conformément aux al. 5 et 6, suit le commandement «Marquez».
 
@@ -750,7 +769,7 @@ Annexe 1
 
 <sup>9</sup> Une fois l’ordre de charger exécuté, le programme doit être commandé comme suit:
 
-#### Installations de cibles pivotantes à 25 m:
+Installations de cibles pivotantes à 25 m:
 
 «Tireurs prêts?»;
 
@@ -762,7 +781,7 @@ le temps accordé pour le tir débute et prend fin avec la rotation des cibles;
 
 les indications du temps sont données toutes les 10 secondes et les 5 dernières secondes sont annoncées une à une (45, 35 et 25 secondes).
 
-#### Installations à 25 m avec cibles fixes (aussi cibles-piquets):
+Installations à 25 m avec cibles fixes (aussi cibles-piquets):
 
 «Tireurs prêts?»;
 
@@ -776,7 +795,7 @@ le temps accordé pour le tir débute avec le commandement «Feu» et prend fin 
 
 les indications du temps sont données toutes les 10 secondes et les 5 dernières secondes sont annoncées une à une.
 
-#### Installations à 50 m:
+Installations à 50 m:
 
 «Tireurs prêts?»;
 
@@ -870,7 +889,7 @@ Cible d’ordonnance pour le tir de vitesse au pistolet
 | 3 | Coup par coup rapide 1 × 6 coups en 60 secondes | B 4 pts | 6 |
 | Total |  |  | 18 |
 
-<sup>2</sup> L’arme ne peut être mise en joue que sur le commandement «Epaulez».
+<sup>2</sup> L’arme ne peut être mise en joue que sur le commandement «Épaulez».
 
 <sup>3</sup> Les temps prescrits sont valables pour le Fass, le mousqueton et le fusil long. Dans l’exercice coup par coup, le temps est indiqué toutes les 60 secondes, puis après 5 minutes, toutes les 10 secondes. Les 5 dernières secondes sont annoncées une à une. Pour le coup par coup rapide, le temps est compté à partir du commandement «Feu». Les indications de temps sont données toutes les 10 secondes. Les 5 dernières secondes sont annoncées une à une.
 
@@ -993,24 +1012,29 @@ Pour que la valeur des touchés soit déterminée correctement, les trous doiven
 
 La valeur des touchés est indiquée avec les palettes suivantes:
 
-- a.
-  cible à 4 points:
-  - 4 points: palette rouge et blanche, immobile
-  - 3 points: palette blanche, immobile, en touchant légèrement la silhouette
-  - 2 points: palette orange, immobile
-  - 1 point: palette noire, immobile
-- b.
-  cible à 5 points:
-  - 5 points: palette-fanion rouge, en montrant tout d’abord l’impact, puis en la balançant devant la cible
-  - 4 points: palette rouge et blanche, immobile
-  - 3 points: palette blanche, immobile
-  - 2 points: palette orange, immobile
-  - 1 point: palette noire, immobile
-- c.
-  cible à 10 points:
-  - 10 points: palette blanche, en montrant tout d’abord l’impact, puis en décrivant un cercle sur la valeur 8
-  - 9 points: palette rouge et blanche, en montrant tout d’abord l’impact, puis en décrivant un cercle sur la valeur 7
-  - 8 points à 1 point: palette orange montre l’impact selon ch. 4; ensuite, la palette noire montre la valeur du touché sur le bord de la cible d’après le schéma suivant:
+- a. cible à 4 points:
+
+|  | 4 points: | palette rouge et blanche, immobile |
+|---|---|---|
+|  | 3 points: | palette blanche, immobile, en touchant légèrement la silhouette |
+|  | 2 points: | palette orange, immobile |
+|  | 1 point: | palette noire, immobile |
+
+- b. cible à 5 points:
+
+|  | 5 points: | palette-fanion rouge, en montrant tout d’abord l’impact, puis en la balançant devant la cible |
+|---|---|---|
+|  | 4 points: | palette rouge et blanche, immobile |
+|  | 3 points: | palette blanche, immobile |
+|  | 2 points: | palette orange, immobile |
+|  | 1 point: | palette noire, immobile |
+
+- c. cible à 10 points:
+
+|  | 10 points: | palette blanche, en montrant tout d’abord l’impact, puis en décrivant un cercle sur la valeur 8 |
+|---|---|---|
+|  | 9 points: | palette rouge et blanche, en montrant tout d’abord l’impact, puis en décrivant un cercle sur la valeur 7 |
+|  | 8 points <br>à 1 point: | palette orange montre l’impact selon ch. 4; ensuite, la palette noire montre la valeur du touché sur le bord de la cible d’après le schéma suivant: |
 
 |  | 6 |  | 7 |  | 8 |
 |---|---|---|---|---|---|
@@ -1036,7 +1060,7 @@ La valeur des touchés est indiquée avec les palettes suivantes:
 
 ## 10 Impacts valables
 
-<sup>1</sup> Les coups qui ne sont pas tirés dans le temps prescrit doivent être inscrits comme zéros sur la feuille de stand. Une répétition du tir n’est admise qu’en cas de non-fonctionnement de l’installation électronique. Les dérangements de l’arme ou de charge sont de la responsabilité du tireur.
+<sup>1</sup> Les coups qui ne sont pas tirés dans le temps prescrit doivent être inscrits comme zéros sur la feuille de stand. Une répétition du tir n’est admise qu’en cas de bris de matériel, de raté ou de dérangement que le tireur n’aurait pas été en mesure d’éviter lui-même.
 
 <sup>2</sup> Pour les coups tirés trop tard dans les tirs coup par coup rapide, le même nombre des meilleurs touchés est biffé. En cas de marquage électronique des coups, les coups surnuméraires sont biffés.
 
@@ -1064,50 +1088,48 @@ Annexe 4
 
 <sup>1</sup> La FST doit remettre ses commandes de munitions au Groupement Défense.
 
-<sup>2</sup> Les comités d’organisation (CO) qui organisent un tir à la demande de la FST doivent adresser leurs commandes, accompagnées de la preuve de l’existence d’une couverture d’assurance, au Groupement Défense.
+<sup>2</sup> Les comités d’organisation (CO) qui organisent un tir approuvé par la FST doivent adresser leurs commandes, accompagnées de la preuve de l’existence d’une couverture d’assurance, au Groupement Défense.
 
-### 12 Sociétés de tir reconnues
+### 12 Sociétés de tir et installations de tir collectives reconnues
 
-<sup>1</sup> Les commandes de munitions doivent être adressées par la société de tir, en même temps que le rapport de tir, par le biais du système de l’AFS au membre compétent de la commission cantonale de tir, qui, après vérification, les transmet au président de la commission cantonale de tir. Ce dernier transmet les commandes au Groupement Défense par le biais du système de l’AFS au plus tard le 30 octobre.
+<sup>1</sup> Au plus tard le 20 septembre de l’année en cours, les sociétés de tir doivent envoyer par SAT-Admin leurs commandes de munitions avec le rapport de tir au membre compétent de la commission cantonale de tir, qui les transmet après vérification au président de la commission. Le 30 octobre au plus tard, celui-ci les transmet à son tour au Groupement Défense, toujours par SAT-Admin.
 
-<sup>2</sup> Les commandes ultérieures doivent être faites directement par le biais du système de l’AFS.
+<sup>2</sup> Au plus tard le 20 septembre de l’année en cours, les commandes de munitions pour les installations de tir collectives doivent être envoyées par SAT-Admin avec le rapport de tir au membre compétent de la commission cantonale de tir, qui les transmet après vérification au président de la commission. Le 30 octobre au plus tard, celui-ci les transmet à son tour au Groupement Défense, toujours par SAT-Admin.
 
-### 13 Organisation de tirs hors des sociétés de tir reconnues
+<sup>3</sup> Les éventuelles commandes supplémentaires doivent être effectuées directement dans SAT-Admin.
 
-La commande de munitions doit être adressée au Groupement Défense en même temps que la demande d’autorisation prévue à l’art. 4.
+### 13 Organisation de tirs historiques et de tirs en dehors des sociétés de tir reconnues
 
-### 14 Tirs de jeunesse
+La commande de munitions doit être adressée au Groupement Défense en même temps que la demande d’autorisation prévue aux art. 4 et 4*a*.
+
+### 14 Manifestations de tirs de jeunesse
 
 La commande de munitions doit être adressée au Groupement Défense en même temps que la demande d’autorisation prévue à l’art. 3.
 
 ### 15 Manifestations de tir peu importantes
 
-<sup>1</sup> Sur demande, des munitions pour des manifestations de tir peu importantes, soit jusqu’à 5000 coups par sorte de munitions, peuvent être retirées auprès d’une société de tir.
+<sup>1</sup> Les munitions pour les manifestations de tir peu importantes, soit jusqu’à 5000 coups par sorte de munitions, peuvent être retirées auprès d’une société de tir.
 
-<sup>2</sup> La procédure est régie par le ch. 3.
+<sup>2</sup> …
 
-## 2 Livraison des munitions par le Centre logistique de l’armée Thoune, site extérieur dépôt central d’Uttigen (CLA-T / site Uttigen)
+## 2 Livraison des munitions par le Centre logistique de l’armée de Thoune, site extérieur, dépôt central d’Uttigen (CLA-T / site Uttigen)
 
-| Organisation | Groupe | Commande / Adresse | Délai | Livraison | Evacuation | Facturation |
+| Organisation | Catégorie | Commande / Adresse | Délai | Livraison | Évacuation | Facturation |
 |---|---|---|---|---|---|---|
-| 21 FST (ou par délégation, CO de la manifestation) | A, B, C* | Groupement Défense | Selon les prescriptions de la FST | Bulletin de livraison du CLA-T / site Uttigen | Liste d’évacuation / documents de transport au CLA-T / site Uttigen. Le solde des munitions doit être retourné dans sa totalité | Groupement Défense |
+| 21 FST (ou, sur délégation, par le CO de la manifestation) | A, B, C* | Groupe-ment Défense | Selon prescriptions de la FST | Bulletin de livraison du CLA-T / site Uttigen | Liste d’évacuation / documents de transport à l’intention du CLA-T / site Uttigen Le solde des munitions doit être retourné dans sa totalité | Groupement Défense |
 
-Si les acquisitions de munitions dépassent 30 000 francs, une garantie bancaire couvrant la totalité du montant est remise au Groupement Défense, ou un acompte représentant 50 % de la facture des munitions commandées lui est versé.
+Pour les commandes de munitions qui dépassent 30 000 francs, il y a lieu de verser un acompte de 50 % au Groupement Défense
 
 * A = exercices fédéraux, B = concours de sociétés, C = fêtes de tir
 
-| Organisation | Groupe | Commande / Adresse | Délai | Livraison | Evacuation | Facturation |
+| Organisation | Catégorie | Commande / Adresse | Délai | Livraison | Évacuation | Facturation |
 |---|---|---|---|---|---|---|
-| 22 Sociétés de tir reconnues | A, B | AFSadmin | Jusqu’au 20 septem-bre de l’année précédente | Bulletin de livraison du CLA-T / site Uttigen |  | Via décompte annuel des prestations de la Confédération et des munitions |
-|  | C | AFSadmin | Directives de la FST |  |  | Groupement Défense |
-| Commandes supplémentaires | A, B | AFSadmin | Jusqu’au 10 septem-bre de l’année en cours |  |  | Via le décompte annuel de la société |
-| 23 Manifestations de tir en dehors des sociétés de tir | C | Groupement Défense | 3 mois avant la manifestation | Bulletin de livraison du CLA-T / site Uttigen | Le solde des munitions doit être retourné dans sa totalité | Groupement Défense |
+| 22 Sociétés de tir et installations de tir collectives reconnues | A, B | SAT-Admin | Jusqu’au 20 septem-bre de l’année précédente | Bulletin de livraison du CLA-T / site Uttigen |  | Facturation par le Groupement Défense Remboursement des munitions gratuites par le Groupement Défense |
+|  | C | Groupement Défense | Directives de la FST |  |  | Facturation par le Groupement Défense |
+| Commandes ultérieures | A, B | SAT-Admin | Dans l’année en cours |  |  | Facturation par le Groupement Défense |
+| 23 Manifesta-tions de tir en dehors des sociétés de tir et tirs historiques | B, C | Accord de la société de tir et autorisation du Groupement Défense pour l’organisation et l’obtention de munitions | 3 mois avant la manifestation | Bulletin de livraison du CLA-T / site Uttigen | Le solde des munitions doit être retourné dans sa totalité | Facturation par le Groupement Défense |
 
-## 3 Acquisition de munitions auprès d’une société de tir reconnue (jusqu’à 5000 coups par sorte de munitions)
-
-| Organisation | Groupe | Commande / Adresse | Délai | Livraison | Évacuation | Facturation |
-|---|---|---|---|---|---|---|
-| 31 Manifestations de tir en dehors des sociétés de tir | B, C | Accord de la société de tir. Mention de l’autorisation par le Groupement Défense pour l’organisation et pour l’obtention des munitions | 3 mois avant la manifestation | Livraison par la société | Solde des munitions et matériel d’emballage à la société | Paiement directement à la société |
+## 3 …
 
 ## 4 Transport
 
@@ -1117,7 +1139,7 @@ Si les acquisitions de munitions dépassent 30 000 francs, une garantie bancaire
 
 <sup>2</sup> Pour la prise en charge des munitions et pour la restitution des munitions surnuméraires et du matériel d’emballage, aucuns frais de transport ne sont remboursés.
 
-### 42 Evacuation par des sociétés de tir reconnues
+### 42 Évacuation par des sociétés de tir reconnues
 
 <sup>1</sup> L’évacuation des munitions après le 20 septembre de l’année en cours est portée sur le compte de l’année suivante.
 
@@ -1125,7 +1147,7 @@ Si les acquisitions de munitions dépassent 30 000 francs, une garantie bancaire
 
 <sup>3</sup> Le matériel d’emballage doit être évacué. Ledit matériel, y compris les bandes de chargement des cartouches pour fusil 90, peut être évacué à mesure ou lors de l’approvisionnement en munitions.
 
-### 43 Evacuation par des sociétés de tir et des organisations non reconnues
+### 43 Évacuation par des sociétés de tir et des organisations non reconnues
 
 Les munitions qui n’ont pas été tirées de même que le matériel d’emballage doivent être renvoyés au centre de distribution dans les dix jours suivant la fin de la manifestation.
 
@@ -1151,24 +1173,13 @@ Annexe 5
 
 # Prescriptions et formulaires
 
-## 1 Manuel pour le tir hors du service
+## 1 Version informatisée du manuel pour le tir hors du service
 
-<sup>1</sup> Les prescriptions et les formulaires concernant le tir hors du service sont contenus dans le «Manuel pour le tir hors du service». Celui-ci est remis aux personnes et instances suivantes besoin annuel en formulaires:
-
-- a. officiers fédéraux de tir;
-- b. présidents et membres des commissions cantonales de tir;
-- c. administrations militaires des cantons;
-- d. FST;
-- e. sociétés de tir reconnues;
-- f. chefs de stand des grandes installations de tir;
-- g. moniteurs de tir;
-- h. moniteurs de tir de jeunes tireurs.
-
-<sup>2</sup> Les prescriptions et les formulaires font partie des actes de service. Ils doivent être tenus à jour et transmis au successeur en cas de changement de fonction.
+Le *Manuel pour le tir hors du service*, disponible en ligne (App-SAT), contient les prescriptions et les formulaires concernant le tir hors du service.
 
 ## 2 Formulaires et imprimés
 
-<sup>1</sup> Le besoin annuel en formulaires, notamment en feuilles de stand, est couvert par un envoi de l’Office fédéral des constructions et de la logistique (OFCL) aux sociétés de tir sur la base de leurs commandes au système de l’AFS, sur mandat du Groupement Défense, au plus tard à fin février.
+<sup>1</sup> Le besoin annuel en formulaires, notamment en feuilles de stand, est couvert par un envoi de l’Office fédéral des constructions et de la logistique aux sociétés de tir sur la base de leurs commandes par SAT-Admin, sur mandat du Groupement Défense, au plus tard à fin février.
 
 <sup>2</sup> Les commandes complémentaires d’imprimés doivent être adressées au Groupement Défense.
 
@@ -1176,7 +1187,7 @@ Annexe 5
 
 <sup>4</sup> Des modèles des formulaires actuellement en usage sont envoyés aux officiers fédéraux de tir, aux commissions cantonales de tir et aux autorités militaires cantonales.
 
-<sup>5</sup> Les formulaires caducs ne doivent plus être utilisés et sont détruits. Les formulaires actuels peuvent être téléchargés via Internet à l’adresse www.armee.ch/SAT.
+<sup>5</sup> Les anciens formulaires ne seront plus utilisés et doivent être détruits. Les formulaires actuels peuvent être téléchargés à l’adresse www.armee.ch/SAT ou directement extraits de l’App-SAT.
 
 Annexe 6
 
@@ -1191,13 +1202,13 @@ Annexe 6
 <sup>2</sup> L’indemnité s’élève à deux francs:
 
 - a.
-  par programme obligatoire (PO) accompli avec le Fass 90, le pistolet 75 ou, si le tireur en est équipé, avec le Fass 57, le pistolet 49 ou le pistolet 03, par:
-  - 1. des militaires; sauf les personnes attribuées à l’armée,
-  - 2. des OFT
+  par programme obligatoire (PO) accompli avec le Fass 90, le pistolet 75 ou, si le tireur en est équipé, avec le Fass 57, le pistolet 49 ou le pistolet 12/15, par:
+  - 1. des militaires,
+  - 2. des OFT,
   - 3. des présidents et des membres des commissions cantonales de tir,
   - 4. des participants aux cours pour jeunes tireurs à 300 m,
-  - 5. des participants à des cours de tir au pistolet pour juniors,
-- b. par tir en campagne accompli par des participants de nationalité suisse selon les art. 17 et 18 avec le Fass 90, le pistolet 75 ou, si le tireur en est équipé, avec le Fass 57, le pistolet 49 ou le pistolet 03;
+  - 5. des participants à des cours de tir au pistolet pour juniors;
+- b. par tir en campagne accompli par des participants de nationalité suisse selon les art. 17 et 18 avec le Fass 90, le pistolet 75 ou, si le tireur en est équipé, avec le Fass 57, le pistolet 49 ou le pistolet 12/15;
 - c. par participant au cours pour retardataires.
 
 ## 2 Sociétés de tir reconnues
@@ -1208,15 +1219,15 @@ Annexe 6
 
 - a. 50 francs comme contribution annuelle de base;
 - b.
-  20 fr. 50 par PO accompli avec le Fass 90, le pistolet 75 ou, si le tireur en est équipé, avec le Fass 57, le pistolet 49 ou le pistolet 03, par:
-  - 1. des miltaires, sauf les personnes attribuées à l’armée,
+  20 francs 50 par PO accompli avec le Fass 90, le pistolet 75 ou, si le tireur en est équipé, avec le Fass 57, le pistolet 49 ou le pistolet 12/15, par:
+  - 1. des militaires,
   - 2. des OFT,
   - 3. des présidents et des membres des commissions cantonales de tir,
   - 4. des participants aux cours pour jeunes tireurs à 300 m,
   - 5. des participants à des cours de tir au pistolet pour juniors;
 - c. 6 francs par PO répété par des militaires astreints au tir.
 
-<sup>3</sup> L’indemnité versée pour le tir en campagne accompli avec le Fass 90 ou 57 ou avec le pistolet 75, le pistolet 49 ou le pistolet 03 s’élève à 10 francs par participant de nationalité suisse selon les art. 17 et 18.
+<sup>3</sup> L’indemnité versée pour le tir en campagne accompli avec le Fass 90, le pistolet 75 ou, si le tireur en est équipé, avec le Fass 57, le pistolet 49 ou le pistolet 12/15, s’élève à 10 francs par participant de nationalité suisse selon les art. 17 et 18.
 
 <sup>4</sup> Les indemnités pour les cours pour jeunes tireurs s’élèvent à:
 
@@ -1252,72 +1263,97 @@ Annexe 7
 [^1]: RS 512.31
 [^2]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
 [^3]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^4]: Introduit par le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^5]: Introduit par le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^6]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6797).
-[^8]: Introduite par l’art. 12 de l’O du DDPS du 25 août 2009 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire, en vigueur depuis le 1er oct. 2009 (RO 2009 4773).
-[^9]: RS 514.10
-[^10]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^11]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^12]: Introduit par le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^14]: RS 510.512
-[^15]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^16]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^18]: Abrogé par le ch. I de l’O du DDPS du 16 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6465).
-[^19]: Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6797).
-[^20]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^21]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^22]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^6]: Introduit par le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^7]: Introduit par le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6797).
+[^10]: Introduite par l’art. 12 de l’O du DDPS du 25 août 2009 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire, en vigueur depuis le 1er oct. 2009 (RO 2009 4773).
+[^11]: RS 514.10
+[^12]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^14]: Nouvelle expression selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^19]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^20]: Introduit par le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^22]: RS 510.512
 [^23]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
 [^24]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^25]: Abrogé par le ch. I de l’O du DDPS du 4 déc. 2007, avec effet au 1er janv. 2008 (RO 2007 6797).
-[^26]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^27]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^28]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^29]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^30]: Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6733).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^28]: Abrogé par le ch. I de l’O du DDPS du 16 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6465).
+[^29]: Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6797).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
 [^31]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^32]: Règl. 59.10; non publié dans le RO.
-[^33]: RS 510.10
-[^34]: RS 321.0
-[^35]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^36]: Abrogée par le ch. I de l’O du DDPS du 23 janv. 2013, avec effet au 1er mars 2013 (RO 2013 557).
-[^37]: RS 514.54
-[^38]: RS 514.101
-[^39]: Abrogé par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
-[^40]: Abrogé par le ch. I de l’O du DDPS du 2 déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6733).
-[^41]: Abrogé par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
+[^32]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^33]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^34]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^35]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^36]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^37]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^38]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^39]: Abrogé par le ch. I de l’O du DDPS du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 825).
+[^40]: Abrogé par le ch. I de l’O du DDPS du 4 déc. 2007, avec effet au 1er janv. 2008 (RO 2007 6797).
+[^41]: Introduit par le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
 [^42]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^43]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^44]: Abrogé par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
-[^45]: RS 514.54
-[^46]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^47]: Introduit par le ch. I de l’O du DDPS du 23 janv. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 557).
-[^48]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^49]: Abrogé par le ch. I de l’O du DDPS du 23 janv. 2013, avec effet au 1er mars 2013 (RO 2013 557).
+[^43]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^44]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^45]: Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6733).
+[^46]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^47]: Règl. 59.10; non publié dans le RO.
+[^48]: RS 510.10
+[^49]: RS 321.0
 [^50]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^51]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 janv. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 557).
-[^52]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^53]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^54]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^55]: Abrogé par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
-[^56]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^57]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^58]: Introduit par le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6733).
-[^59]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^60]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^61]: Abrogés par le ch. I de l’O du DDPS du 4 déc. 2007, avec effet au 1er janv. 2008 (RO 2007 6797).
-[^62]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^63]: Abrogée par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
-[^64]: Introduit par le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^65]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^66]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^67]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^68]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^69]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
-[^70]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^51]: Abrogée par le ch. I de l’O du DDPS du 23 janv. 2013, avec effet au 1er mars 2013 (RO 2013 557).
+[^52]: RS 514.54
+[^53]: Introduite par le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^54]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^55]: RS 514.10
+[^56]: Abrogé par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
+[^57]: Abrogé par le ch. I de l’O du DDPS du 2 déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6733).
+[^58]: Abrogé par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
+[^59]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^60]: RS 514.54
+[^61]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^62]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^63]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^64]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^65]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^66]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 janv. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 557).
+[^67]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^68]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^69]: Introduit par le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^70]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
 [^71]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
-[^72]: [RO 1996 1351, 1999 1378, 2003 362]
+[^72]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^73]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^74]: Abrogé par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
+[^75]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^76]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^77]: Introduit par le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6733).
+[^78]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^79]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^80]: Introduit par le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^81]: Abrogés par le ch. I de l’O du DDPS du 4 déc. 2007, avec effet au 1er janv. 2008 (RO 2007 6797).
+[^82]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^83]: Abrogée par le ch. I de l’O du DDPS du 14 déc. 2015, avec effet au 1er janv. 2016 (RO 2015 5643).
+[^84]: Introduit par le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^85]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^86]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^87]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^88]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^89]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^90]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^91]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^92]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^93]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
+[^94]: Nouvelle teneur selon le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^95]: Introduit par le ch. I de l’O du DDPS du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 825).
+[^96]: Nouvelle teneur selon le ch. I de l’O du DDPS du 14 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5643).
+[^97]: [RO 1996 1351, 1999 1378, 2003 362]
