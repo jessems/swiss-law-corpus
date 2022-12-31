@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (Loi sur le partenariat, LPart)"
 short: "LPart"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-782-20220701-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-782-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le partenariat enregistré entre personnes du même sexe
 
 (Loi sur le partenariat, LPart)
 
-du 18 juin 2004 (Etat le 1<sup>er</sup> juillet 2022)
+du 18 juin 2004 (Etat le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -187,7 +187,7 @@ Lorsqu’un bien est en copropriété, un partenaire peut, à la dissolution du 
 
 <sup>1</sup> Les partenaires peuvent convenir d’une réglementation spéciale sur les biens pour le cas de la dissolution du partenariat enregistré. Ils peuvent notamment convenir que les biens seront partagés conformément aux art. 196 à 219 CC[^18].[^19]
 
-<sup>2</sup> La convention ne peut porter atteinte à la réserve des descendants de l’un ou l’autre des partenaires.
+<sup>2</sup> ...[^20]
 
 <sup>3</sup> Elle est reçue en la forme authentique et elle est signée par les partenaires et, le cas échéant, par le représentant légal.
 
@@ -195,19 +195,19 @@ Lorsqu’un bien est en copropriété, un partenaire peut, à la dissolution du 
 
 ## Section 3 Effets particuliers
 
-###### Art. 26[^20]
+###### Art. 26[^21]
 
 ###### Art. 27 Enfants du partenaire
 
 <sup>1</sup> Lorsque l’un des partenaires a des enfants, l’autre est tenu de l’assister de façon appropriée dans l’accomplissement de son obligation d’entretien et dans l’exercice de l’autorité parentale et de le représenter lorsque les circonstances l’exigent. Les droits des parents sont garantis dans tous les cas.
 
-<sup>2</sup> En cas de suspension de la vie commune ou en cas de dissolution du partenariat enregistré, un partenaire peut se voir accorder par l’autorité tutélaire le droit d’entretenir des relations personnelles avec l’enfant de l’autre partenaire en vertu de l’art. 274*a* CC[^21].
+<sup>2</sup> En cas de suspension de la vie commune ou en cas de dissolution du partenariat enregistré, un partenaire peut se voir accorder par l’autorité tutélaire le droit d’entretenir des relations personnelles avec l’enfant de l’autre partenaire en vertu de l’art. 274*a* CC[^22].
 
-###### Art. 27a[^22] Adoption par un partenaire de l’enfant de l’autre
+###### Art. 27a[^23] Adoption par un partenaire de l’enfant de l’autre
 
-Lorsque l’un des deux partenaires a adopté l’enfant mineur de l’autre, les art. 270 à 327*c* CC[^23] sont applicables par analogie.
+Lorsque l’un des deux partenaires a adopté l’enfant mineur de l’autre, les art. 270 à 327*c* CC[^24] sont applicables par analogie.
 
-###### Art. 28[^24] Adoption et procréation médicalement assistée
+###### Art. 28[^25] Adoption et procréation médicalement assistée
 
 Les personnes liées par un partenariat enregistré ne sont pas autorisées à adopter un enfant conjointement ni à recourir à la procréation médicalement assistée.
 
@@ -229,7 +229,7 @@ Un partenaire peut demander la dissolution du partenariat enregistré si, au mom
 
 ## Section 2 Effets
 
-###### Art. 30a[^25] Nom
+###### Art. 30a[^26] Nom
 
 Le partenaire qui a changé de nom lors de l’enregistrement du partenariat conserve ce nom après la dissolution; il peut toutefois déclarer en tout temps à l’officier de l’état civil vouloir reprendre son nom de célibataire.
 
@@ -237,7 +237,12 @@ Le partenaire qui a changé de nom lors de l’enregistrement du partenariat con
 
 <sup>1</sup> Les partenaires cessent d’être les héritiers légaux l’un de l’autre au moment de la dissolution du partenariat enregistré.
 
-<sup>2</sup> Ils perdent tous les avantages résultant de dispositions pour cause de mort faites avant l’ouverture de la procédure en dissolution.
+<sup>2</sup>
+
+Sauf clause contraire, les partenaires perdent tous les avantages résultant de dispositions pour cause de mort:
+
+- 1. au moment de la dissolution du partenariat;
+- 2. au moment du décès si une procédure de dissolution entraînant la perte de la réserve du partenaire survivant est pendante.[^27]
 
 ###### Art. 32 Attribution du logement commun
 
@@ -259,11 +264,11 @@ Les prestations de sortie de la prévoyance professionnelle acquises pendant la 
 
 <sup>3</sup> En outre, un partenaire peut demander une contribution d’entretien équitable lorsqu’il tombe dans le dénuement en raison de la dissolution du partenariat enregistré et que le versement de la contribution peut être raisonnablement imposé à son ex‑partenaire, compte tenu des circonstances.
 
-<sup>4</sup> Au surplus, les art. 125, al. 2 et 3, et 126 à 134 CC[^26] sont applicables par analogie.[^27]
+<sup>4</sup> Au surplus, les art. 125, al. 2 et 3, et 126 à 134 CC[^28] sont applicables par analogie.[^29]
 
-# Chapitre 4a Conversion du partenariat enregistré en mariage[^28]
+# Chapitre 4a Conversion du partenariat enregistré en mariage[^30]
 
-###### Art. 35[^29] Déclaration de conversion
+###### Art. 35[^31] Déclaration de conversion
 
 <sup>1</sup> Les partenaires peuvent en tout temps déclarer ensemble à tout officier de l’état civil vouloir convertir leur partenariat enregistré en mariage.
 
@@ -273,7 +278,7 @@ Les prestations de sortie de la prévoyance professionnelle acquises pendant la 
 
 <sup>4</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
-###### Art. 35a[^30] Effets de la déclaration de conversion
+###### Art. 35a[^32] Effets de la déclaration de conversion
 
 <sup>1</sup> Dès que la déclaration de conversion est effectuée, les partenaires sont considérés comme mariés.
 
@@ -291,9 +296,9 @@ La modification du droit en vigueur est réglée en annexe.
 
 ###### Art. 37 Coordination avec la modification d’autres actes législatifs
 
-…[^31]
+…[^33]
 
-###### Art. 37a[^32] Disposition transitoire relative à la modification du 30 septembre 2011
+###### Art. 37a[^34] Disposition transitoire relative à la modification du 30 septembre 2011
 
 Lorsque le partenariat a été enregistré avant l’entrée en vigueur de la modification du 30 septembre 2011 du code civil, les partenaires peuvent, dans le délai d’un an à compter de l’entrée en vigueur de la modification, déclarer à l’officier de l’état civil vouloir porter un nom commun; ils peuvent choisir entre le nom de célibataire de l’un ou de l’autre.
 
@@ -303,7 +308,7 @@ Lorsque le partenariat a été enregistré avant l’entrée en vigueur de la mo
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^33]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^35]
 
 Annexe
 
@@ -311,7 +316,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^34]
+…[^36]
 
 [^1]: RS 101
 [^2]: FF 2003 1192
@@ -332,18 +337,20 @@ Annexe
 [^17]: Introduit par le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 [^18]: RS 210
 [^19]: Nouvelle teneur de la phrase selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^20]: Abrogé par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), avec effet au 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
-[^21]: RS 210
-[^22]: Introduit par par le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^23]: RS 210
-[^24]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^25]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
-[^26]: RS 210
-[^27]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^28]: Introduit par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
-[^29]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^20]: Abrogé par l’annexe ch. 1 de la LF du 18 déc. 2020 (Droit des successions), avec effet au 1er janv. 2023 (RO 2021 312; FF 2018 5865).
+[^21]: Abrogé par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), avec effet au 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^22]: RS 210
+[^23]: Introduit par par le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^24]: RS 210
+[^25]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^26]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^27]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1er janv. 2023 (RO 2021 312; FF 2018 5865).
+[^28]: RS 210
+[^29]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 [^30]: Introduit par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
-[^31]: Les disp. de coordination peuvent être consultées au RO 2005 5685.
-[^32]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
-[^33]: ACF du 9 déc. 2005
-[^34]: Les mod. peuvent être consultées au RO 2005 5685.
+[^31]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^32]: Introduit par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^33]: Les disp. de coordination peuvent être consultées au RO 2005 5685.
+[^34]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^35]: ACF du 9 déc. 2005
+[^36]: Les mod. peuvent être consultées au RO 2005 5685.
