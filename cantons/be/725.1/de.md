@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214394/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD)
-vom 22.03.1994 (Stand 01.03.2022)
+vom 22.03.1994 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 143 Absatz 1 Buchstabe b des Baugesetzes vom 9. Juni
@@ -703,8 +703,8 @@ Veröffentlichung
 Die Baubewilligungsbehörde macht das Gesuch durch Veröffentlichung bekannt. Artikel 27 bleibt vorbehalten.
 2
 
-Die Veröffentlichung erfolgt in zwei aufeinanderfolgenden Nummern des amtlichen Anzeigers. Vorbehalten bleibt die Veröffentlichung im Amtsblatt, wenn
-die Gesetzgebung dies vorsieht. *
+Die Veröffentlichung erfolgt an zwei aufeinanderfolgenden Herausgabedaten
+im amtlichen Publikationsorgan der Gemeinde. Vorbehalten bleibt die Veröffentlichung im Amtsblatt, wenn die Gesetzgebung dies vorsieht. *
 3
 
 a
@@ -727,9 +727,9 @@ die Androhung der Verwirkung von Lastenausgleichsansprüchen, die der
 Gemeindebehörde nicht innert der Einsprachefrist angemeldet werden
 (Art. 31 Abs. 4 Bst. a BauG),
 h * den Hinweis, dass Kollektiveinsprachen und vervielfältigte oder weitgehend identische Einsprachen anzugeben haben, wer befugt ist, die Einsprechergruppe rechtsverbindlich zu vertreten,
-i * den Hinweis, dass Verfügungen und Entscheide im amtlichen Anzeiger
-oder im Amtsblatt veröffentlicht werden können, wenn die Postzustellung
-wegen der grossen Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden wäre.
+i * den Hinweis, dass Verfügungen und Entscheide im Amtsblatt oder im
+amtlichen Publikationsorgan der Gemeinde veröffentlicht werden können,
+wenn die Postzustellung wegen der grossen Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden wäre.
 
 725.1
 
@@ -1868,6 +1868,8 @@ Beschluss
 03.12.2020
 03.12.2020
 03.12.2020
+08.12.2021
+08.12.2021
 
 725.1
 Inkrafttreten
@@ -1902,6 +1904,8 @@ Inkrafttreten
 01.03.2022
 01.03.2022
 01.03.2022
+01.01.2023
+01.01.2023
 
 Element
 Art. 22 Abs. 3
@@ -1935,6 +1939,8 @@ Art. 28 Abs. 2
 Art. 28 Abs. 3
 Art. 47a Abs. 1
 Art. 50 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3, i
 
 Änderung
 geändert
@@ -1966,6 +1972,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -2001,6 +2009,8 @@ BAG-Fundstelle
 21-082
 21-082
 21-082
+22-063
+22-063
 
 725.1
 
@@ -2270,9 +2280,9 @@ Art. 22 Abs. 3
 Art. 22a
 Art. 23
 Art. 26 Abs. 2
+Art. 26 Abs. 2
 Art. 26 Abs. 3, d
 Art. 26 Abs. 3, h
-Art. 26 Abs. 3, i
 Art. 26 Abs. 3, i
 
 725.1
@@ -2318,10 +2328,10 @@ Beschluss
 09.06.2016
 09.06.2016
 26.01.2010
+08.12.2021
 06.09.2000
 28.01.2009
 28.01.2009
-26.01.2010
 
 Inkrafttreten
 01.03.2022
@@ -2365,10 +2375,10 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.01.2011
+01.01.2023
 01.01.2001
 01.09.2009
 01.09.2009
-01.01.2011
 
 Änderung
 geändert
@@ -2413,9 +2423,9 @@ eingefügt
 Titel geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-082
@@ -2459,13 +2469,15 @@ BAG-Fundstelle
 17-009
 17-009
 10-84
+22-063
 00-128
 09-65
 09-65
-10-84
 
 725.1
 Element
+Art. 26 Abs. 3, i
+Art. 26 Abs. 3, i
 Art. 27
 Art. 27 Abs. 1
 Art. 27 Abs. 1, a
@@ -2500,6 +2512,8 @@ Art. 50 Abs. 1
 
 34
 Beschluss
+26.01.2010
+08.12.2021
 28.01.2009
 09.06.2016
 09.06.2016
@@ -2533,6 +2547,8 @@ Beschluss
 03.12.2020
 
 Inkrafttreten
+01.01.2011
+01.01.2023
 01.09.2009
 01.04.2017
 01.04.2017
@@ -2571,6 +2587,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -2599,6 +2617,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+10-84
+22-063
 09-65
 17-009
 17-009

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214394/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224148/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Décret
 concernant la procédure d'octroi du permis de construire (DPC)
-du 22.03.1994 (état au 01.03.2022)
+du 22.03.1994 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 143, alinéa 1, lettre b de la loi du 9 juin 1985 sur les constructions
@@ -759,8 +759,8 @@ Publication
 L'autorité d'octroi du permis de construire procède à la publication de la demande. L'article 27 est réservé.
 2
 
-La publication a lieu dans deux numéros consécutifs de la feuille officielle
-d'avis. La publication dans la Feuille officielle cantonale est réservée pour les
+La parution a lieu à deux dates consécutives de l’organe de publication officiel
+de la commune. La publication dans la Feuille officielle est réservée pour les
 cas où la législation la prévoit. *
 3
 
@@ -787,9 +787,10 @@ des charges qui ne seraient pas annoncées à l'autorité communale dans
 le délai d'opposition (art. 31, 4e al., lit. a LC1)),
 h * la communication, en cas d’oppositions collectives et d’oppositions multicopiées ou en grande partie identiques, de l’obligation d’indiquer le nom
 de la personne autorisée à représenter valablement le groupe d’opposants,
-i * la communication selon laquelle l’autorité peut publier les décisions et les
-décisions sur recours dans la feuille officielle d’avis ou la feuille officielle
-cantonale si la notification par la poste implique des frais excessifs en raison du nombre élevé d’oppositions.
+i * la communication selon laquelle l’autorité peut faire paraître les décisions
+et les décisions sur recours dans la Feuille officielle ou dans l'organe de
+publication officiel de la commune si la notification par la poste implique
+des frais excessifs en raison du nombre élevé d’oppositions.
 Art. 27 *
 Petit permis de construire non publié
 1
@@ -1977,6 +1978,8 @@ Décision
 03.12.2020
 03.12.2020
 03.12.2020
+08.12.2021
+08.12.2021
 
 32
 Entrée en vigueur
@@ -2013,6 +2016,8 @@ Entrée en vigueur
 01.03.2022
 01.03.2022
 01.03.2022
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -2053,6 +2058,8 @@ Art. 28 al. 2
 Art. 28 al. 3
 Art. 47a al. 1
 Art. 50 al. 1
+Art. 26 al. 2
+Art. 26 al. 3, i
 
 modifié
 modifié
@@ -2087,6 +2094,8 @@ introduit
 introduit
 modifié
 modifié
+modifié
+modifié
 
 17-009
 17-009
@@ -2121,6 +2130,8 @@ modifié
 21-082
 21-082
 21-082
+22-063
+22-063
 
 33
 
@@ -2396,8 +2407,8 @@ Art. 22 al. 3
 Art. 22a
 Art. 23
 Art. 26 al. 2
+Art. 26 al. 2
 Art. 26 al. 3, d
-Art. 26 al. 3, h
 
 03.12.2020
 03.12.2020
@@ -2441,8 +2452,8 @@ Art. 26 al. 3, h
 09.06.2016
 09.06.2016
 26.01.2010
+08.12.2021
 06.09.2000
-28.01.2009
 
 Entrée en vigueur
 01.03.2022
@@ -2487,8 +2498,8 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.01.2011
+01.01.2023
 01.01.2001
-01.09.2009
 
 Modification
 
@@ -2537,7 +2548,7 @@ introduit
 titre modifié
 modifié
 modifié
-introduit
+modifié
 
 21-082
 21-082
@@ -2581,8 +2592,8 @@ introduit
 17-009
 17-009
 10-84
+22-063
 00-128
-09-65
 
 35
 
@@ -2592,6 +2603,8 @@ Elément
 
 Décision
 
+Art. 26 al. 3, h
+Art. 26 al. 3, i
 Art. 26 al. 3, i
 Art. 26 al. 3, i
 Art. 27
@@ -2627,7 +2640,9 @@ Art. 50 al. 1
 Art. 50 al. 1
 
 28.01.2009
+28.01.2009
 26.01.2010
+08.12.2021
 28.01.2009
 09.06.2016
 09.06.2016
@@ -2662,7 +2677,9 @@ Art. 50 al. 1
 
 Entrée en vigueur
 01.09.2009
+01.09.2009
 01.01.2011
+01.01.2023
 01.09.2009
 01.04.2017
 01.04.2017
@@ -2700,6 +2717,8 @@ Modification
 Référence ROB
 
 introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -2734,7 +2753,9 @@ modifié
 modifié
 
 09-65
+09-65
 10-84
+22-063
 09-65
 17-009
 17-009
