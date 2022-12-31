@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "C 1 24"
 title: "Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/218315/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/233033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31983"
 format: "pdf"
 ---
 
-rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat ...
+rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 1er janvier 2023
 
 Accord intercantonal sur le
 domaine suisse des hautes
@@ -36,7 +36,7 @@ But
 L’accord règle la collaboration des cantons concordataires entre eux et avec la Confédération pour la
 coordination qu’ils exercent dans le domaine suisse des hautes écoles. Il crée en particulier les bases
 nécessaires à la réalisation, avec la Confédération, des tâches communes définies dans la loi fédérale sur
-l’encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (LEHE) [1], à
+l’encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (LEHE) 1, à
 savoir :
 a. veiller à la coordination, à la qualité et à la compétitivité du domaine suisse des hautes écoles, en particulier
 en instituant des organes communs;
@@ -69,7 +69,7 @@ prennent les mesures nécessaires pour coordonner leur politique des hautes éco
 II. Organes communs
 Source SILGENEVE PUBLIC, 1
 
-rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat ...
+rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes ...
 Art. 5
 Principe
 1 Par leur convention de coopération, les cantons concordataires et la Confédération créent les organes prévus
@@ -134,7 +134,7 @@ Art. 10
 Tâches et compétences
 Source SILGENEVE PUBLIC, 2
 
-rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat ...
+rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes ...
 1 La Conférence des cantons concordataires est responsable de l’exécution de l’accord. Elle a en particulier
 
 compétence pour conclure des conventions au sens de l’article 4, alinéas 1 et 2, pour décider des mesures à
@@ -147,8 +147,8 @@ IV. Financement intercantonal des hautes écoles
 Art. 11
 Contributions intercantonales aux hautes écoles
 Les contributions intercantonales aux hautes écoles sont versées sur la base de l’accord intercantonal
-universitaire, du 20 février 1997 (AIU)[2], et de l’accord intercantonal du 12 juin 2003 sur les hautes écoles
-spécialisées (AHES)[3].
+universitaire, du 20 février 1997 (AIU)2, et de l’accord intercantonal du 12 juin 2003 sur les hautes écoles
+spécialisées (AHES)3.
 
 V. Protection des titres
 Art. 12
@@ -175,7 +175,7 @@ Règlement des différends
 1 Les différends issus du présent accord se règlent selon la procédure prévue dans l’accord-cadre du 24 juin
 2005 pour la collaboration intercantonale assortie d’une compensation des charges (ACI).
 2 Si le différend ne peut se régler, le Tribunal fédéral tranche par voie d’action en application de l’article 120,
-alinéa 1, lettre b, de la loi sur le Tribunal fédéral[4].
+alinéa 1, lettre b, de la loi sur le Tribunal fédéral4.
 Art. 15
 Adhésion
 L’adhésion au présent accord se fait par déclaration au Comité de la Conférence suisse des directeurs
@@ -196,7 +196,7 @@ vigueur de la LEHE.
 Berne, le 20 juin 2013
 Source SILGENEVE PUBLIC, 3
 
-rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat ...
+rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes ...
 Au nom de la Conférence suisse des directeurs cantonaux de l’instruction publique
 La présidente :
 
@@ -206,7 +206,7 @@ Isabelle Chassot
 
 Hans Ambühl
 
-ANNEXE(4)
+ANNEXE(5)
 I.
 
 Représentation au Conseil des hautes écoles conformément à l’article 6
@@ -216,13 +216,14 @@ Conseil
 des hautes écoles
 
 Nombre
-d’étudiants
+d’étudiantes
+et étudiants
 
 Zurich : Université de Zurich, Haute école
 spécialisée zurichoise, Haute école intercantonale de
 pédagogie spécialisée
 
-47 702,50
+50 725,50
 
 Berne : Université de Berne, Haute école spécialisée
 bernoise, Haute école pédagogique de Berne
@@ -230,33 +231,26 @@ bernoise, Haute école pédagogique de Berne
 BEJUNE et de la Haute école spécialisée de Suisse
 occidentale sis dans le canton de Berne
 
-25 359,50
+27 137,00
 
 Vaud : Université de Lausanne, Haute école
 pédagogique du canton de Vaud, sites de la Haute
 école spécialisée de Suisse occidentale sis dans le
 canton de Vaud
 
-24 895,00
+26 922,00
 
 Genève : Université de Genève, sites de la Haute
 école spécialisée de Suisse occidentale sis dans le
 canton de Genève
 
-22 492,00
+24 864,50
 
 Bâle-Ville : Université de Bâle, sites de la Haute
 école spécialisée de Suisse nord-occidentale sis
 dans le canton de Bâle-Ville
 
-15 477,50
-
-Fribourg : Université de Fribourg, Haute école
-pédagogique fribourgeoise, sites de la Haute école
-spécialisée de Suisse occidentale sis dans le canton
-de Fribourg
-
-13 333,50
+15 404,00
 
 Saint-Gall : Université de Saint-Gall, Haute école
 pédagogique de Saint-Gall, Haute école suisse de
@@ -264,19 +258,26 @@ logopédie de Rorschach, sites de la Haute école
 spécialisée de Suisse orientale sis dans le canton de
 Saint-Gall
 
-13 683,00
+14 244,50
+
+Fribourg : Université de Fribourg, Haute école
+pédagogique fribourgeoise, sites de la Haute école
+spécialisée de Suisse occidentale sis dans le canton
+de Fribourg
+
+13 478,00
 
 Lucerne : Université de Lucerne, sites de la Haute
 école spécialisée de Suisse centrale sis dans le
 canton de Lucerne (Haute école de Lucerne), Haute
 école pédagogique de Lucerne
 
-11 039,00
+12 076,50
 
 Tessin : Université de la Suisse italienne, Haute
 école spécialisée de la Suisse italienne
 
-8 116,50
+9 230,00
 
 Neuchâtel : Université de Neuchâtel, sites de la
 Haute école spécialisée de Suisse occidentale sis
@@ -284,10 +285,10 @@ dans le canton de Neuchâtel, sites de la Haute école
 pédagogique BEJUNE sis dans le canton de
 Neuchâtel
 
-5 954,00
+6 246,50
 Source SILGENEVE PUBLIC, 4
 
-rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat ...
+rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes ...
 
 Autres
 représentations
@@ -297,66 +298,66 @@ l’article 6, alinéa 3, du concordat sur les hautes
 écoles
 
 Nombre
-d’étudiants
-
-Valais : Haute école pédagogique du Valais, sites de
-la Haute école spécialisée de Suisse occidentale sis
-dans le canton du Valais, Unidistance Suisse
-
-4 725,50
+d’étudiantes
+et étudiants
 
 Argovie : sites de la Haute école spécialisée de
 Suisse nord-occidentale sis dans le canton d’Argovie
 
-3 541,00
+3 433,00
 
 Grisons : Haute école pédagogique des Grisons,
 Haute école spécialisée des Grisons
 
-2 155,00
-
-Schwyz : Haute école pédagogique de Schwyz
-
-352,00
-
-Cantons non représentés au Conseil des hautes
-écoles
-
-Nombre
-d’étudiants
-
-Soleure : sites de la Haute école spécialisée de
-Suisse nord-occidentale sis dans le canton de
-Soleure
-
-3 358,50
-
-Bâle-Campagne : sites de la Haute école spécialisée
-de Suisse nord-occidentale sis dans le canton de
-Bâle-Campagne
-
-3 368,00
-
-Thurgovie : Haute école pédagogique de Thurgovie
-
-680,00
+2 348,00
 
 Zoug : Haute école pédagogique de Zoug, sites de la
 Haute école spécialisée de Suisse centrale sis dans
 le canton de Zoug (Haute école de Lucerne)
 
-1 342,00
+1 927,00
 
 Jura : sites de la Haute école spécialisée de Suisse
 occidentale et de la Haute école pédagogique
 BEJUNE sis dans le canton du Jura
 
-414,00
+465,00
+
+Cantons non représentés au Conseil des hautes
+écoles
+
+Nombre
+d’étudiantes
+et étudiants
+
+Valais : Haute école pédagogique du Valais, sites de
+la Haute école spécialisée de Suisse occidentale sis
+dans le canton du Valais, Unidistance Suisse
+
+5 108,50
+
+Bâle-Campagne : sites de la Haute école
+spécialisée de Suisse nord-occidentale sis dans le
+canton de Bâle-Campagne
+
+3 937,50
+
+Soleure : sites de la Haute école spécialisée de
+Suisse nord-occidentale sis dans le canton de
+Soleure
+
+3 592,00
+
+Thurgovie : Haute école pédagogique de Thurgovie
+
+748,00
+
+Schwyz : Haute école pédagogique de Schwyz
+
+394,50
 
 Schaffhouse :
 Schaffhouse
-
-180,00
 
 Haute
 
@@ -365,6 +366,7 @@ Haute
 pédagogique
 
 de
+191,00
 
 Nidwald
 
@@ -396,12 +398,11 @@ Attribution des points servant à pondérer les voix pour les décisions du Cons
 conformément à l’article 7
 
 Les points sont calculés tous les 2 ans sur la base des moyennes des années précédentes. La Conférence des
-cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ciaprès sont basés sur la moyenne des effectifs estudiantins 2018/2019 et 2019/2020 (source : Office fédéral de
+cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ciaprès sont basés sur la moyenne des effectifs estudiantins 2020/2021 et 2021/2022 (source : Office fédéral de
 la statistique) et sur les indications fournies par les cantons.
-
 Source SILGENEVE PUBLIC, 5
 
-rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat ...
+rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes ...
 Selon le commentaire du concordat sur les hautes écoles (art. 7), les points servant à pondérer les voix pour
 les décisions du Conseil des hautes écoles sont répartis proportionnellement à l’effectif estudiantin que
 représente chaque canton. Les cantons reçoivent un point pour 1 000 étudiantes et étudiants (valeurs ≤ 499
@@ -410,20 +411,20 @@ sont représentés au Conseil des hautes écoles reçoivent un point.
 Selon la décision de la Conférence des cantons concordataires le 26 février 2015, les cantons responsables
 d’une haute école qui ne sont pas représentés au Conseil des hautes écoles cèdent pour une période de 4 ans
 les points qui leur reviennent à un membre élu avec lequel ils partagent la responsabilité d’une haute école
-intercantonale. Selon la décision du 30 octobre 2020, 4 cantons disposant de points et non représentés au
+intercantonale. Selon la décision du 28 octobre 2022, 4 cantons disposant de points et non représentés au
 Conseil des hautes écoles ont cédé ceux-ci à un membre dudit Conseil.
 canton de Bâle-Campagne :
 canton de Soleure :
 canton de Thurgovie :
-canton de Zoug :
+canton du Valais :
 
-3 points cédés au canton de BâleVille
-3 points cédés au canton d’Argovie
+4 points cédés au canton de BâleVille
+4 points cédés au canton d’Argovie
 1 point cédé au canton de Saint-Gall
-1 point cédé au canton de Lucerne
+5 points cédés au canton du Jura
 
 La répartition des points servant à pondérer les voix pour les décisions du Conseil des hautes écoles est donc
-la suivante pour la période 2021/2022 :
+la suivante pour la période 2023/2024 :
 Représentation des
 cantons universitaires au
 Conseil des hautes
@@ -439,35 +440,35 @@ points
 
 Zurich
 
-48
+51
 
-48
+51
 
 Berne
 
-25
+27
 
-25
+27
 
 Vaud
 
-25
+27
 
-25
+27
 
 Genève
 
-22
+25
 
-22
+25
 
 Bâle-Ville
 
 15
 
-Fribourg
+4 (BL)
 
-13
+19
 
 Saint-Gall
 
@@ -477,19 +478,23 @@ Saint-Gall
 
 15
 
+Fribourg
+
+13
+
+13
+
 Lucerne
 
-11
-
-1 (ZG)
+12
 
 12
 
 Tessin
 
-8
+9
 
-8
+9
 
 Neuchâtel
 
@@ -497,15 +502,25 @@ Neuchâtel
 
 6
 
-Valais
-
-5
-
-5
-
+Autres représentations
+conformément à l’article
+6, alinéa 3, du concordat
+sur les hautes écoles
 Argovie
 
-4
+3
+
+4 (SO)
+
+7
+
+Jura
+
+1
+
+5 (VS)
+
+6
 
 Grisons
 
@@ -513,37 +528,35 @@ Grisons
 
 2
 
-Schwyz
+Zoug
 
-1
+2
 
-1
-
-3 (BL)
-
-18
-13
-
-Autres représentations
-conformément à l’article
-6, alinéa 3, du concordat
-sur les hautes écoles
-
-3 (SO)
-
-7
+2
 
 Total des points
 
 Source SILGENEVE PUBLIC, 6
 
-rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat ...
-
+rsGE C 1 24: Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes ...
 Total
 
-8
-
 207
+
+14
+
+221
+
+1
+
+Loi fédérale du 30 septembre 2011 sur l’encouragement des hautes écoles et la
+coordination dans le domaine suisse des hautes écoles.
+2
+Recueil des bases légales de la CDIP, chiffre 3.1.
+3
+Recueil des bases légales de la CDIP, chiffre 3.3.
+4
+Loi du 17 juin 2005 sur le Tribunal fédéral (LTF); RS 173.110.
 
 Date
 d'adoption
@@ -560,6 +573,7 @@ Modifications :
 2. n.t. : annexe
 3. n.t. : annexe
 4. n.t. : annexe
+5. n.t. : annexe
 
 20.06.2013
 
@@ -569,11 +583,13 @@ Modifications :
 23.06.2016
 26.10.2018
 30.10.2020
+28.10.2022
 
 26.02.2015
 01.01.2017
 01.01.2019
 01.01.2021
+01.01.2023
 
 1. Argovie
 2. Bâle-Ville
@@ -652,15 +668,8 @@ Modifications :
 
 RSG
 
-199
-
 Intitulé
 
 C 1 24
-
-[1] Loi fédérale du 30 septembre 2011 sur l’encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles.
-[2] Recueil des bases légales de la CDIP, chiffre 3.1.
-[3] Recueil des bases légales de la CDIP, chiffre 3.3.
-[4] Loi du 17 juin 2005 sur le Tribunal fédéral (LTF); RS 173.110.
 
 Source SILGENEVE PUBLIC, 7
