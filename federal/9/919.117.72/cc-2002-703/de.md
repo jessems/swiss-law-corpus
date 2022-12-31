@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-703-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-703-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung <br>über die Ausdehnung der Selbsthilfemassnahmen <br>von Branchen- und Produzentenorganisationen
 
-(Verordnung über die Branchen- und <br>Produzentenorganisationen, VBPO**<sup>[^1]</sup>**)
+(Verordnung über die Branchen- und <br>Produzentenorganisationen, VBPO<sup>[^1]</sup>)
 
-vom 30. Oktober 2002 (Stand am 1. Januar 2022)
+vom 30. Oktober 2002 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -350,7 +350,7 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 ## 2. Verwendung der Beiträge
 
-Der gemäss Ziffer 1 geleistete Beitrag darf nur für die jährlichen Werbekampagnen der Jahre 2020–2022 zur Förderung von Schweizer Wein eingesetzt werden. Die nach Ablauf eines Jahres nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf die neue Rechnung vorgetragen werden.
+Der gemäss Ziffer 1 geleistete Beitrag darf nur für die jährlichen Werbekampagnen der Jahre 2023–2025 zur Förderung von Schweizer Wein eingesetzt werden. Die nach Ablauf eines Jahres nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf die neue Rechnung vorgetragen werden.
 
 ## 3. Weitergabe von Daten
 
@@ -361,7 +361,7 @@ Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen St
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2022.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 [^1]: Abkürzung eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5581).
 [^2]: SR 910.1

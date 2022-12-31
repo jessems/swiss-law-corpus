@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-703-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-703-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’extension des mesures d’entraide des interprofessions et
 
 (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)
 
-du 30 octobre 2002 (Etat le 1<sup>er</sup> janvier 2022)
+du 30 octobre 2002 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -348,7 +348,7 @@ L’obligation des non-membres de payer des contributions s’applique jusqu’a
 
 ## 2. Utilisation des contributions
 
-La contribution visée au ch. 1 ne peut être utilisée que pour la campagne de promotion des vins suisses des années 2020 à 2022. Les moyens non utilisés au terme de chaque année peuvent être reportés sur les comptes de l’année suivante pour financer les mêmes mesures.
+La contribution visée au ch. 1 ne peut être utilisée que pour la campagne de promotion des vins suisses des années 2023 à 2025. Les moyens non utilisés au terme de chaque année peuvent être reportés sur les comptes de l’année suivante pour financer les mêmes mesures.
 
 ## 3. Transmission des données
 
@@ -359,7 +359,7 @@ Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vend
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2022.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
 
 [^1]: RS 910.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6465).
