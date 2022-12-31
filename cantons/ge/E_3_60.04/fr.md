@@ -1,28 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2022"
+title: "Normes d’insaisissabilité pour l’année 2023"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213061/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
 
 Source SILGENEVE PUBLIC
 
 Refonte
 
 Normes d’insaisissabilité pour
-l’année 2022
-(NI-2022)
+l’année 2023
+(NI-2023)
 
 E 3 60.04
 
-du 17 novembre 2021
-(Entrée en vigueur : 1er janvier 2022)
+du 16 novembre 2022
+(Entrée en vigueur : 1er janvier 2023)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon
@@ -33,7 +33,7 @@ points et ne prévoyant une nouvelle adaptation des montants que si cet indice d
 en-dessous de 95 points (BlSchK 2009 p. 192 et ss);
 vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2022 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2023 sont les suivantes :
 
 I.
 
@@ -84,7 +84,7 @@ doivent être ajoutées au montant de base à la place du loyer. Celles-ci sont 
 hypothécaires (sans l'amortissement), des taxes de droit public et des coûts (moyens) d'entretien.
 Source SILGENEVE PUBLIC, 1
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
 Un loyer disproportionné par rapport à la situation économique et personnelle du débiteur doit être ramené à
 un niveau normal selon l'usage local après expiration du prochain délai de résiliation du contrat de bail; il faudra
 procéder de manière semblable pour un débiteur propriétaire d'un immeuble qui se trouve confronté à des
@@ -142,7 +142,7 @@ jusqu'à la maturité ou diplôme de formation.
 
 Source SILGENEVE PUBLIC, 2
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
 Selon le contrat de vente, ils doivent être pris en considération aussi longtemps que le débiteur est tenu
 contractuellement de payer des acomptes et justifie des paiements. A une condition : le vendeur doit s’être
 réservé la propriété de l’objet et ladite réserve doit être inscrite au registre des pactes de réserves de propriété.
@@ -210,11 +210,11 @@ VII.
 Saisie des gains
 Source SILGENEVE PUBLIC, 3
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
 
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes
 normes sont aussi applicables par analogie.
-Genève, le 17 novembre 2021
+Genève, le 16 novembre 2022
 Chambre de surveillance des
 Offices des poursuites et des faillites
 La présidente : Verena PEDRAZZINI RIZZI
@@ -224,7 +224,7 @@ RSG
 Intitulé
 
 E 3 60.04 Normes d'insaisissabilité pour
-l'année 2022
+l'année 2023
 Modification : néant
 
 Date
@@ -233,8 +233,8 @@ d'adoption
 Entrée en
 vigueur
 
-17.11.2021
+16.11.2022
 
-01.01.2022
+01.01.2023
 
 Source SILGENEVE PUBLIC, 4
