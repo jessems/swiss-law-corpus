@@ -4,8 +4,8 @@ sr: "910.184"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/954"
 title: "Ordonnance de l'OFAG du 11 novembre 2020 sur l'agriculture biologique"
 lang: "fr"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/954/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2020-954-20220315-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/954/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-954-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l*’*OFAG<br>sur l*’*agriculture biologique
 
-du 11 novembre 2020 (Etat le 15 mars 2022)
+du 11 novembre 2020 (État le 1<sup>er</sup> janvier 2023)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -43,7 +43,7 @@ Annexe 1
 
 ## 1.1 Catégories de produits
 
-Selon l’annexe IV du règlement (CE) n<sup>o</sup> 1235/2008[^2], les catégories de produit sont identifiées par les codes suivants:
+Selon l’annexe I du règlement (CE) 2021/2325[^2], les catégories de produits sont identifiées par les codes suivants:
 
 | Catégorie de produits | Code |
 |---|---|
@@ -90,13 +90,13 @@ Servicio Nacional de Sanidad y Calidad Agroalimentaria SENASA, www.senasa.gov.ar
 | Numéro de code | Nom | Adresse internet |
 |---|---|---|
 | AR-BIO-001 | Food Safety S.A. | www.foodsafety.com.ar |
-| AR-BIO-002 | Instituto Argentino para la Certificación y Promoción de Productos Agropecuarios Orgánicos S.A. (Argencert) | www.argencert.com |
+| AR-BIO-002 | Ecocert Argentina SA | www.ecocert.com/es-AR/ |
 | AR-BIO-003 | Letis S.A. | www.letis.org |
 | AR-BIO-004 | Organización Internacional Agropecuaria (OIA) | www.oia.com.ar |
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2022.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 ## Australie
 
@@ -130,10 +130,60 @@ Department of Agriculture and Water Resources, <br>www.agriculture.gov.au/export
 | AU-BIO-004 | NASAA Certified Organic (NCO) | www.nasaa.com.au |
 | AU-BIO-005 | Organic Food Chain Pty Ltd. (OFC) | www.organicfoodchain.com.au |
 | AU-BIO-006 | AUS-QUAL Pty Ltd. | www.ausqual.com.au |
+| AU-BIO-007 | Southern Cross Certified Australia Pty Ltd. | www.sxcertified.com.au |
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
+
+## Canada
+
+1. Catégories de produits:
+
+| Catégorie de produits | Code | Limitations |
+|---|---|---|
+| Produits végétaux non transformés | A |  |
+| Animaux vivants ou produits animaux non transformés | B |  |
+| Produits agricoles transformés destinés <br>à l’alimentation humaine | D |  |
+| Produits agricoles transformés destinés <br>à l’alimentation animale | E |  |
+| Matériel de reproduction végétative et semences utilisés à des fins de culture | F |  |
+
+2. Provenance:
+
+Produits des catégories A, B et F, et ingrédients entrant dans la composition des produits des catégories D et E transformés au Canada, qui ont été produits au Canada ou qui ont été importés au Canada dans le respect des dispositions légales canadiennes.
+
+3. Prescriptions de production:
+
+Organic Products Regulation
+
+4. Autorité compétente:
+
+Canadian Food Inspection Agency (CFIA), www.inspection.gc.ca
+
+5. Organismes de certification:
+
+| Numéro de code | Nom | Adresse internet |
+|---|---|---|
+| CA-ORG-002 | British Columbia Association for <br>Regenerative Agriculture (BCARA) | www.certifiedorganic.bc.ca |
+| CA-ORG-003 | CCOF Certification Services | www.ccof.org |
+| CA-ORG-004 | Centre for Systems Integration (CSI) | www.csi-ics.com |
+| CA-ORG-005 | Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB SRL) | www.ccpb.it |
+| CA-ORG-006 | Ecocert Canada | www.ecocertcanada.com |
+| CA-ORG-007 | Fraser Valley Organic Producers Association (FVOPA) | www.fvopa.ca |
+| CA-ORG-009 | International Certification Services Incorporated (ICS) | www.ics-intl.com |
+| CA-ORG-010 | LETIS SA | www.letis.org |
+| CA-ORG-013 | Organic Crop Improvement Association (OCIA) | www.ocia.org |
+| CA-ORG-014 | Organic Producers Association of Manitoba Cooperative Incorporated (OPAM) | www.opam-mb.com |
+| CA-ORG-015 | Pacific Agricultural Certification Society (PACS) | www.pacscertifiedorganic.ca |
+| CA-ORG-016 | Pro-Cert Organic Systems Ltd (Pro-Cert) | www.ocpro.ca |
+| CA-ORG-017 | Quality Assurance International Incorporated (QAI) | www.qai-inc.com |
+| CA-ORG-018 | Quality Certification Services (QCS) | www.qcsinfo.org |
+| CA-ORG-019 | Organisme de Certification Québec Vrai (OCQV) | www.quebecvrai.org |
+| CA-ORG-021 | TransCanada Organic Certification Services (TCO Cert) | www.tcocert.ca/contacts/ |
+
+6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
+
+*7. Admission valable jusqu’au* 31 décembre 2026.
 
 ## Chili
 
@@ -172,7 +222,7 @@ Servicio Agricola y Ganadero (SAG), Ministère de l’Agriculture, <br>www.sag.c
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 ## Costa Rica
 
@@ -203,13 +253,11 @@ Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería, www.s
 |---|---|---|
 | CR-BIO-002 | Kiwa BCS Costa Rica Limitada | www.kiwa.lat |
 | CR-BIO-003 | Eco-LOGICA | www.eco-logica.com |
-| CR-BIO-004 | Control Union Perú | www.cuperu.com |
-| CR-BIO-006 | PrimusLabs.com CR S.A. | www.primusauditingops.com |
 | CR-BIO-007 | Primus Auditing Operations de Costa Rica S.A. | www.primusauditingops.com |
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 ## États membres de l’UE
 
@@ -228,12 +276,12 @@ Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería, www.s
 Produits des catégories A et F produits dans l’UE et produits des catégories D et E transformés dans l’UE contenant des ingrédients biologiques qui ont été produits dans l’UE ou importés dans l’UE:
 
 - a. de Suisse, ou
-- b. d’un pays tiers reconnu en vertu des art. 33, al. 2, 38, let. d, et 40 du règlement (CE) n<sup>o</sup> 834/2007[^4], en relation avec l’annexe III du règlement (CE) n<sup>o</sup> 1235/2008, dans la mesure où cette reconnaissance est applicable au produit concerné, ou
-- [tab] c. d’un pays tiers, les produits doivent avoir été certifiés par une autorité ou un organisme de contrôle reconnus comme équivalents par l’UE en application de l’art. 33, al. 3, du règlement (CE) n<sup>o</sup> 834/2007, en relation avec l’annexe IV du règlement (CE) n<sup>o</sup> 1235/2008, et cette reconnaissance doit être applicable à la catégorie de produits et au rayon géographique de validité concernés.
+- b. d’un pays tiers reconnu en vertu de l’article 46 du règlement (UE) 2018/848[^4] en liaison avec l’annex I du règlement /UE) 2021/2325, à condition que cette reconnaissance s’applique au produit en question, ou
+- c. d’un pays tiers; les produits doivent être certifiés par une autorité ou un organisme de contrôle reconnu comme équivalent par l’UE conformément à l’article 46 du règlement (UE) 2018/848 en liaison avec l’annexe II du règlement (UE) 2021/2325, et cette reconnaissance doit être pour la catégorie de produit et la portée géographique pertinentes s’appliquent.
 
 3. Prescriptions de production:
 
-Règlement (CEE) n<sup>o</sup> 834/2007 du Conseil du 28 juin 2007
+Règlement (CEE) 2018/848 du Conseil du 30 mai 2018
 
 4. Autorité compétente:
 
@@ -241,11 +289,104 @@ European Commission, Agriculture Directorate-General, Unit H3
 
 5. Organismes de certification:
 
-Services ou autorités de contrôle prévus à l’art. 27 du règlement (CEE) n<sup>o</sup> 834/2007
+Services ou autorités de contrôle prévus à l’art. 46 du règlement (CEE) 2018/848
 
 6. Certificat de contrôle non requis.
 
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
+
+## États-Unis d’Amérique
+
+1. Catégories de produits:
+
+| Catégorie de produits | Code | Limitations |
+|---|---|---|
+| Produits végétaux non transformés | A |  |
+| Animaux vivants ou produits animaux <br>non transformés | B |  |
+| Produits agricoles transformés destinés <br>à l’alimentation humaine | D | Uniquement les vins produits et étiquetés conformément à l’ordonnance sur l’agriculture biologique |
+| Produits agricoles transformés destinés <br>à l’alimentation animale | E |  |
+| Matériel de reproduction végétative <br>et semences utilisés à des fins de culture | F |  |
+
+2. Provenance:
+
+Produits des catégories A, B et F et composants des catégories D et E, issus d’un mode de production biologique qui ont été produits aux États-Unis ou y ont été importés et qui ont été transformés ou conditionnés conformément à la législation américaine.
+
+3. Prescriptions de production:
+
+Organic Foods Production Act of 1990 (7 U.S.C 65 et seq.), National Organic Program (7 CFR 205)
+
+4. Autorité compétente:
+
+United States Department of Agriculture (USDA), Agricultural Marketing Service (AMS), www.usda.gov
+
+5. Organismes de certification:
+
+| Numéro de code | Nom | Adresse internet |
+|---|---|---|
+| US-ORG-001 | Where Food Comes From Organic | www.wfcforganic.com |
+| US-ORG-002 | Agricultural Services Certified Organic | www.ascorganic.com |
+| US-ORG-003 | Baystate Organic Certifiers | www.baystateorganic.org |
+| US-ORG-004 | Kiwa BCS Öko-Garantie GmbH | www.bcs-oeko.com |
+| US-ORG-005 | BioAgriCert | www.bioagricert.org/English/ |
+| US-ORG-006 | CCOF Certification Services | www.ccof.org |
+| US-ORG-007 | Colorado Department of Agriculture | www.colorado.gov |
+| US-ORG-008 | Control Union Certifications | www.skalint.com |
+| US-ORG-009 | Departement of Plant Industry – Clemson University | www.clemson.edu/organic |
+| US-ORG-010 | Ecocert S.A. | www.ecocert.com |
+| US-ORG-011 | Georgia Crop Improvement Association, Inc. | www.certifiedseed.org |
+| US-ORG-013 | Global Organic Alliance, Inc | www.goa-online.org |
+| US-ORG-015 | Idaho State Department of Agriculture | www.agri.idaho.gov/<br>Categories/PlantsInsects/<br>Organic/indexOrganicHome.<br>php |
+| US-ORG-016 | Ecocert ICO, LLC | www.ecocertico.com |
+| US-ORG-017 | International Certification Services, Inc. | www.ics-intl.com |
+| US-ORG-018 | Iowa Department of Agriculture and Land Stewardship | www.iowaagriculture.gov |
+| US-ORG-019 | Kentucky Department of Agriculture | www.kyagr.com/marketing/<br>plantmktg/organic/index.htm |
+| US-ORG-020 | LACON GmbH | www.lacon-institut.com |
+| US-ORG-022 | Marin Organic Certified Agriculture | www.marincounty.org/depts/ag/moca |
+| US-ORG-023 | Maryland Department of Agriculture | http://mda.maryland.gov/ |
+| US-ORG-024 | Mayacert S.A. | www.mayacert.com |
+| US-ORG-025 | Midwest Organic Services Association, Inc. | www.mosaorganic.org |
+| US-ORG-026 | Minnesota Crop Improvement Association | www.mncia.org |
+| US-ORG-027 | MOFGA Certification Services, LLC | www.mofga.org/ |
+| US-ORG-028 | Montana Department of Agriculture | www.agr.mt.gov.organic/<br>Program.asp |
+| US-ORG-029 | Monterey County Certified Organic | www.ag.co.monterey.ca.us/<br>pages/organics |
+| US-ORG-030 | Natural Food Certifiers | www.nfccertification.com |
+| US-ORG-031 | Nature’s International Certification Services | www.naturesinternational.com/ |
+| US-ORG-033 | New Hampshire Department of Agriculture, Division of Regulatory Services, | http://agriculture.nh.gov/ |
+| US-ORG-034 | New Jersey Department of Agriculture | www.nj.us/agriculture/division |
+| US-ORG-035 | New Mexico Department of Agriculture, Organic Program | http://nmdaweb.nmsu.edu/<br>organics-program/<br>Organic%20Program.html |
+| US-ORG-036 | NOFA - New York Certified Organic, LLC | www.nofany.org |
+| US-ORG-037 | Ohio Ecological Food and Farm Association | www.oeffa.org |
+| US-ORG-038 | American International | www.americertorganic.com |
+| US-ORG-039 | Oklahoma Department of Agriculture Food and Forestry | www.oda.state.ok.us |
+| US-ORG-040 | OneCert | www.onecert.com |
+| US-ORG-041 | Oregon Department of Agriculture | www.oregon.gov/ODA/CID |
+| US-ORG-042 | Oregon Tilth Certified Organic | www.tilth.org |
+| US-ORG-043 | Organic Certifiers, Inc. | www.organiccertifiers.com |
+| US-ORG-044 | Organic Crop Improvement Association | www.ocia.org |
+| US-ORG-046 | Organizacion Internacional Agropecuraria | www.oia.com.ar |
+| US-ORG-047 | Pennsylvania Certified Organic | www.paorganic.org |
+| US-ORG-048 | Primus Auditing Operations | www.primusauditingops.com |
+| US-ORG-049 | Pro-Cert Organic Systems, Ltd | www.pro-cert.org |
+| US-ORG-050 | Quality Assurance International | www.qai-inc.com |
+| US-ORG-051 | Quality Certification Services | www.QCSinfo.org |
+| US-ORG-052 | Rhode Island Department of Environmental Management | www.dem.ri.gov/programs/<br>bnatres/agricult/orgcert.htm |
+| US-ORG-053 | SCS Global Services, Inc. | www.scs.globalservices.com |
+| US-ORG-055 | Texas Department of Agriculture | www.texasagriculture.gov/ |
+| US-ORG-056 | Utah Department of Agriculture | http://ag.utah.gov/divisions/<br>plant/organic/index.html |
+| US-ORG-057 | Vermont Organic Farmers, LLC | www.nofavt.org |
+| US-ORG-058 | Washington State Department of Agriculture | http://agr.wa.gov/FoodAnimal/Organic |
+| US-ORG-059 | Yolo County Department of Agriculture | www.yolocounty.org/general-governement |
+| US-ORG-062 | CERES | http://www.ceres-cert.com/ |
+| US-ORG-063 | Eco-Logica S.A | http://www.eco-logica-com/ |
+| US-ORG-064 | Food Safety S.A | http://www.foodsafety.com.ar/ |
+| US-ORG-065 | IBD Certifications | http://www.ibd.com.br/ |
+| US-ORG-066 | Istituto per la Certificazione Etica e Ambientale (ICEA) | http://www.icea.info/ |
+| US-ORG-067 | OnMark Certification Services | http://onmarkcertification.com/ |
+| US-ORG-068 | Perry Johnson Registrar Food Safety, Inc. | http://www.pjrfsi.com/ |
+
+6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
+
+7*. Admission valable jusqu’au* 31 décembre 2026.
 
 ## Inde
 
@@ -275,21 +416,18 @@ Agricultural and Processed Food Products Export Development Authority (APEDA), w
 | IN-ORG-001 | Aditi Organic Certifications Pvt. Ltd. | www.aditicert.net |
 | IN-ORG-002 | APOF Organic Certification Agency (AOCA) | www.aoca.in |
 | IN-ORG-003 | Bureau Veritas Certification India Pvt. Ltd. | www.bureauveritas.co.in |
-| IN-ORG-006 | Food Cert India Pvt. Ltd. | www.foodcert.in |
+| IN-ORG-006 | TQ Cert Services Private Limited | www.tqcert.in |
 | IN-ORG-007 | IMO Control Private Limited | www.imocontrol.in |
-|  | Indian Organic Certification Agency <br>(Indocert) | www.indocert.org |
-| IN-ORG-009 | ISCOP (Indian Society for Certification of Organic Products) | www.iscoporganiccertification.org |
 | IN-ORG-011 | Natural Organic Certification Agro Pvt. Ltd. | www.nocaagro.com |
 | IN-ORG-013 | SGS India Pvt. Ltd. | www.sgsgroup.in |
 | IN-ORG-014 | Uttarakhand State Organic Certification Agency (USOCA) | www.organicuttarakhand.org/<br>certification.html |
-| IN-ORG-016 | Rajasthan Organic Certification Agency (ROCA) | www.krishi.rajasthan.gov.in |
+| IN-ORG-016 | Rajasthan State Organic Certification Agency (RSOCA) | www.agriculture.rajasthan.gov.in/rssopca |
 | IN-ORG-017 | Chhattisgarh Certification Society (CGCERT) | www.cgcert.com |
 | IN-ORG-018 | Tamil Nadu Organic Certification Department (TNOCD) | www.tnocd.net |
-| IN-ORG-020 | Intertek India Pvt. Ltd. | www.intertek.com |
-| IN-ORG-021 | Madhya Pradesh State Organic Certification Agency (MPSOCA) | www.mpkrishi.org |
+| IN-ORG-021 | Madhya Pradesh State Organic Certification Agency (MPSOCA) | www.mpsoca.org |
 | IN-ORG-023 | Faircert Certification Services Pvt. Ltd. | www.faircert.com |
 | IN-ORG-024 | Odisha State Organic Certification Agency | www.ossopca.nic.in |
-| IN-ORG-025 | Gujarat Organic Products Certification <br>Agency | www.gopca.in |
+| IN-ORG-025 | Gujarat Organic Products Certification Agency | www.gopca.in |
 | IN-ORG-026 | Uttar Pradesh State Organic Certification Agency | www.upsoca.org |
 | IN-ORG-027 | Karnataka State Organic Certification Agency | www.kssooca.org |
 | IN-ORG-028 | Sikkim State Organic Certification Agency (SSOCA) | www.ssoca.in |
@@ -298,11 +436,11 @@ Agricultural and Processed Food Products Export Development Authority (APEDA), w
 | IN-ORG-031 | Telangana State Organic Certification Authority | www.tsoca.telangana.gov.in |
 | IN-ORG-032 | Bihar State and Organic Certification Agency (BSSOCA) | www.bssca.co.in |
 | IN-ORG-033 | Reliable Organic Certification Organization | https://rococert.com |
-| IN-ORG-034 | Bhumaatha Organic Certification Bureau (BOCB) | http://www.agricertbocb.in |
+| IN-ORG-034 | Bhumaatha Organic Certification Bureau (BOCB) | www.agricertbocb.in |
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 ## Israël
 
@@ -341,7 +479,7 @@ Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 ## Japon
 
@@ -375,7 +513,7 @@ Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of Agr
 |---|---|---|
 | JP-BIO-001 | Hyogo prefectural Organic Agriculture Society, HOAS | www.hyoyuken.org |
 | JP-BIO-002 | AFAS Certification Center Co. Ltd. | www.afasseq.com |
-| JP-BIO-003 | NPO Kagoshima Organic Agriculture Association | www.koaa.or.jp |
+| JP-BIO-003 | NPO Kagoshima Organic Agriculture <br>Association | www.koaa.or.jp |
 | JP-BIO-004 | Center of Japan Organic Farmers Group | www.yu-ki.or.jp |
 | JP-BIO-005 | Japan Organic & Natural Foods Association | http://jona-japan.org/english/ |
 | JP-BIO-006 | Ecocert Japan Ltd. | http://ecocert.co.jp |
@@ -400,7 +538,7 @@ Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of Agr
 | JP-BIO-027 | NPO Kumamoto Organic Agriculture <br>Association | www.kumayuken.org/jas/ certification/index.html |
 | JP-BIO-028 | Hokkaido Organic Promoters Association | www.hosk.jp/CCP.html |
 | JP-BIO-029 | Association of organic agriculture certification Kochi corporation NPO | www8.ocn.ne.jp/~koaa/<br>jisseki.html |
-| JP-BIO-031 | Wakayama Organic Certified Association | www.vaw.ne.jp/aso/woca |
+| JP-BIO-031 | Wakayama Organic Certified Association | https://woca.jpn.org/w/ |
 | JP-BIO-032 | Shimane Organic Agriculture Association | www.shimane-yuki.or.jp/ index.html |
 | JP-BIO-034 | International Nature Farming Research Center | www.infrc.or.jp |
 | JP-BIO-035 | Organic Certification Center | www.organic-cert.or.jp |
@@ -410,61 +548,10 @@ Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of Agr
 | JP-BIO-039 | Japan Grain Inspection Association | www.kokken.or.jp |
 | JP-BIO-040 | Okayama Agriculture Devlopment Institute | www.nokaiken.or.jp |
 | JP-BIO-041 | Japan Agricultural Standard Certification Alliance | http://jascert.or.hp |
-| JP-BIO-042 | Agriculture and Forestry Research Foundation of Nagano Prefecture | www.iijan.or.jp/nourin/<br>authorization/index.php |
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2025.
-
-## Canada
-
-1. Catégories de produits:
-
-| Catégorie de produits | Code | Limitations |
-|---|---|---|
-| Produits végétaux non transformés | A |  |
-| Animaux vivants ou produits animaux non transformés | B |  |
-| Produits agricoles transformés destinés <br>à l’alimentation humaine | D |  |
-| Produits agricoles transformés destinés <br>à l’alimentation animale | E |  |
-| Matériel de reproduction végétative et semences utilisés à des fins de culture | F |  |
-
-2. Provenance:
-
-Produits des catégories A, B et F, et ingrédients entrant dans la composition des produits des catégories D et E transformés au Canada, qui ont été produits au Canada ou qui ont été importés au Canada dans le respect des dispositions légales canadiennes.
-
-3. Prescriptions de production:
-
-Organic Products Regulation
-
-4. Autorité compétente:
-
-Canadian Food Inspection Agency (CFIA), www.inspection.gc.ca
-
-5. Organismes de certification:
-
-| Numéro de code | Nom | Adresse internet |
-|---|---|---|
-| CA-ORG-002 | British Columbia Association for <br>Regenerative Agriculture (BCARA) | www.certifiedorganic.bc.ca |
-| CA-ORG-003 | CCOF Certification Services | www.ccof.org |
-| CA-ORG-004 | Centre for Systems Integration (CSI) | www.csi-ics.com |
-| CA-ORG-005 | Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB SRL) | www.ccpb.it |
-| CA-ORG-006 | Ecocert Canada | www.ecocertcanada.com |
-| CA-ORG-007 | Fraser Valley Organic Producers Association (FVOPA) | www.fvopa.ca |
-| CA-ORG-008 | Global Organic Alliance | www.goa-online.org |
-| CA-ORG-009 | International Certification Services Incorporated (ICS) | www.ics-intl.com |
-| CA-ORG-010 | LETIS SA | www.letis.org |
-| CA-ORG-013 | Organic Crop Improvement Association (OCIA) | www.ocia.org |
-| CA-ORG-014 | Organic Producers Association of Manitoba Cooperative Incorporated (OPAM) | www.opam-mb.com |
-| CA-ORG-015 | Pacific Agricultural Certification Society (PACS) | www.pacscertifiedorganic.ca |
-| CA-ORG-016 | Pro-Cert Organic Systems Ltd (Pro-Cert) | www.ocpro.ca |
-| CA-ORG-017 | Quality Assurance International Incorporated (QAI) | www.qai-inc.com |
-| CA-ORG-018 | Quality Certification Services (QCS) | www.qcsinfo.org |
-| CA-ORG-019 | Organisme de Certification Québec Vrai (OCQV) | www.quebecvrai.org |
-| CA-ORG-021 | TransCanada Organic Certification Services (TCO Cert) | www.tcocert.ca/contacts/ |
-
-6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
-
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 ## Nouvelle-Zélande
 
@@ -504,7 +591,7 @@ Ministry for Primary Industries (MPI), www.mpi.govt.nz/exporting/food/organics
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 4.
 
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 ## Tunisie
 
@@ -541,92 +628,7 @@ Ministère de l’Agriculture, des Ressources Hydrauliques et de la Pêche, www.
 
 6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
 
-7. Admission valable jusqu’au 31 décembre 2025.
-
-## États-Unis d’Amérique
-
-1. Catégories de produits:
-
-| Catégorie de produits | Code | Limitations |
-|---|---|---|
-| Produits végétaux non transformés | A |  |
-| Animaux vivants ou produits animaux <br>non transformés | B |  |
-| Produits agricoles transformés destinés <br>à l’alimentation humaine | D | Uniquement les vins produits et étiquetés conformément à l’ordonnance sur l’agriculture biologique |
-| Produits agricoles transformés destinés <br>à l’alimentation animale | E |  |
-| Matériel de reproduction végétative <br>et semences utilisés à des fins de culture | F |  |
-
-2. Provenance:
-
-Produits des catégories A, B et F et composants des catégories D et E, issus d’un mode de production biologique qui ont été produits aux États-Unis ou y ont été importés et qui ont été transformés ou conditionnés conformément à la législation américaine.
-
-3. Prescriptions de production:
-
-Organic Foods Production Act of 1990 (7 U.S.C 65 et seq.), National Organic Program (7 CFR 205)
-
-4. Autorité compétente:
-
-United States Department of Agriculture (USDA), Agricultural Marketing Service (AMS), www.usda.gov
-
-5. Organismes de certification:
-
-| Numéro de code | Nom | Adresse internet |
-|---|---|---|
-| US-ORG-001 | A Bee Organic | www.abeeorganic.com |
-| US-ORG-002 | Agricultural Services | www.ascorganic.com |
-| US-ORG-003 | Baystate Organic Certifiers | www.baystateorganic.org |
-| US-ORG-004 | Kiwa BCS Öko-Garantie GmbH | www.bcs-oeko.com |
-| US-ORG-005 | BioAgriCert | www.bioagricert.org/English/<br>index.php |
-| US-ORG-006 | CCOF Certification Services | www.ccof.org |
-| US-ORG-007 | Colorado Department of Agriculture | www.colorado.gov |
-| US-ORG-008 | Control Union Certifications | www.skalint.com |
-| US-ORG-009 | Clemson University | www.clemson.edu/public/<br>regulatory/plant_industry/<br>organic_certification |
-| US-ORG-010 | Ecocert S.A. | www.ecocert.com |
-| US-ORG-011 | Georgia Crop Improvement Association, Inc. | www.certifiedseed.org |
-| US-ORG-015 | Idaho State Department of Agriculture | www.agri.idaho.gov/<br>Categories/PlantsInsects/<br>Organic/indexOrganicHome.<br>php |
-| US-ORG-016 | Ecocert ICO, LLC | www.ecocertico.com |
-| US-ORG-017 | International Certification Services, Inc. | www.ics-intl.com |
-| US-ORG-018 | Iowa Department of Agriculture and Land Stewardship | www.agriculture.state.ia.us |
-| US-ORG-019 | Kentucky Department of Agriculture | www.kyagr.com/marketing/<br>plantmktg/organic/index.htm |
-| US-ORG-020 | LACON GmbH | www.lacon-institut.com |
-| US-ORG-022 | Marin Organic Certified Agriculture | www.marincounty.org/depts/ag/moca |
-| US-ORG-023 | Maryland Department of Agriculture | www.mda.state.md.us/<br>md_products/certified_md_<br>organic_farms/index.php |
-| US-ORG-024 | Mayacert S.A. | www.mayacert.com |
-| US-ORG-025 | Midwest Organic Services Association, Inc. | www.mosaorganic.org |
-| US-ORG-026 | Minnesota Crop Improvement Association | www.mncia.org |
-| US-ORG-027 | MOFGA Certification Services, LLC | www.mofga.org/ |
-| US-ORG-028 | Montana Department of Agriculture | www.agr.mt.gov.organic/<br>Program.asp |
-| US-ORG-029 | Monterey County Certified Organic | www.ag.co.monterey.ca.us/<br>pages/organics |
-| US-ORG-030 | Natural Food Certifiers | www.nfccertification.com |
-| US-ORG-031 | Nature’s International Certification Services | www.naturesinternational.com/ |
-| US-ORG-033 | New Hampshire Department of Agriculture, Division of Regulatory Services, | http://agriculture.nh.gov/<br>divisions/markets/<br>organic_certification.htm |
-| US-ORG-034 | New Jersey Department of Agriculture | www.state.nj.us/agriculture/ |
-| US-ORG-035 | New Mexico Department of Agriculture, Organic Program | http://nmdaweb.nmsu.edu/<br>organics-program/<br>Organic%20Program.html |
-| US-ORG-036 | NOFA—New York Certified Organic, LLC | www.nofany.org |
-| US-ORG-037 | Ohio Ecological Food and Farm Association | www.oeffa.org |
-| US-ORG-038 | American International (AI) | www.americertorganic.com |
-| US-ORG-039 | Oklahoma Department of Agriculture | www.oda.state.ok.us |
-| US-ORG-040 | OneCert | www.onecert.com |
-| US-ORG-041 | Oregon Department of Agriculture | www.oregon.gov/ODA/CID |
-| US-ORG-042 | Oregon Tilth Certified Organic | www.tilth.org |
-| US-ORG-043 | Organic Certifiers, Inc. | www.organiccertifiers.com |
-| US-ORG-044 | Organic Crop Improvement Association | www.ocia.org |
-| US-ORG-046 | Organizacion Internacional Agropecuraria | www.oia.com.ar |
-| US-ORG-047 | Pennsylvania Certified Organic | www.paorganic.org |
-| US-ORG-048 | Primuslabs.com | www.primuslabs.com |
-| US-ORG-049 | Pro-Cert Organic Systems, Ltd | www.pro-cert.org |
-| US-ORG-050 | Quality Assurance International | www.qai-inc.com |
-| US-ORG-051 | Quality Certification Services | www.QCSinfo.org |
-| US-ORG-052 | Rhode Island Department of Environmental Management | www.dem.ri.gov/programs/<br>bnatres/agricult/orgcert.htm |
-| US-ORG-053 | Scientific Certification Systems | www.SCScertified.com |
-| US-ORG-055 | Texas Department of Agriculture | www.agr.state.tx.us |
-| US-ORG-056 | Utah Department of Agriculture | http://ag.utah.gov/divisions/<br>plant/organic/index.html |
-| US-ORG-057 | Vermont Organic Farmers, LLC | www.nofavt.org |
-| US-ORG-058 | Washington State Department of Agriculture | http://agr.wa.gov/FoodAnimal?Organic/default.htm |
-| US-ORG-059 | Yolo County Department of Agriculture | www.yolocounty.org/<br>Index.aspx?page=501 |
-
-6. Autorités délivrant le certificat de contrôle: comme au ch. 5.
-
-7. Admission valable jusqu’au 31 décembre 2025.
+7. Admission valable jusqu’au 31 décembre 2026.
 
 Annexe 2
 
@@ -648,6 +650,21 @@ Annexe 2
 | Royaume-Uni | GB-ORG-06 | X | X | – | X | X | X |
 
 4. Exceptions: produits en conversion
+
+## Global Trust Certification Ltd
+
+1. Adresse: 3rd Floor Block 3, Quayside Business Park, Mill Street Dundalk, Co. Louth Republic of Ireland, A91 WNHI
+
+2. Site internet: https://www.saiglobal.com
+
+3. Pays, numéros de code et catégories de produits concernés:
+
+| Land | Codenummer | Erzeugniskategorie |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+|  |  | A | B | C | D | E | F |
+| Royaume-Uni | GB-ORG-0X | X | X | – | X | X | X |
+
+*4. Exceptions:* produits en conversion
 
 ## Irish Organic Association
 
@@ -773,6 +790,6 @@ Annexe 2
 4. Exceptions: produits en conversion
 
 [^1]: RS 910.18
-[^2]: Règlement (CE) no 1235/2008 de la Commission du 8 décembre 2014 portant modalités d’application du règlement (UE) no 834/2007 du Conseil en ce qui concerne le régime d’importation de produits biologiques en provenance des pays tiers, JO L 334 du 12.12.2008, p. 25; modifié en dernier lieu par le règlement (UE) no 2020/479, JO L 102 du 2.4.2020, p. 4.
+[^2]: Règlement d’exécution (UE) 2021/2325 de la Commission du 16 décembre 2021 portant création - conformément au règlement (UE) 2018/848 du Parlement européen et du Conseil – la liste des pays tiers et la liste des autorités de contrôle et organismes de contrôle requis en vertu de l’art. 33, par. 2 et 3, du règlement (CE) no 834/2007 du Conseil aux fins de l’importation de produits biologiques dans l’Union, version selon le JO L 465 du 29.12.2021, p. 8.
 [^3]: Le document peut être consulté en anglais à l’adresse suivante: www.blw.admin.ch > Instruments > Agriculture biologique
-[^4]: Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CEE) no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
+[^4]: Règlement (UE) 2018/848 du Parlement européen et du Conseil du 30 mai 2018 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CE) no 834/2007 du Conseil, version selon JO L 150 du 14 juin 2018, p.1; modifié en dernier lieu par le règlement délégué (UE) 2022/474, JO L 98 du 25.3.2022, p. 1.
