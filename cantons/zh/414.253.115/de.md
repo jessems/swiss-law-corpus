@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.115"
 title: "Studienordnung für den Masterstudiengang Architektur an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-04-01"
-source: "https://zh.odat.ch/cc/414.253.115-068.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.115-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23745"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -116,9 +116,9 @@ Das Masterdiplom wird erteilt, wenn
 
 <sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
 
-###### § 16 Titel
+###### § 16[^3] Titel
 
-Der Masterstudiengang Architektur wird mit dem Titel «Master of Arts ZFH in Architektur» abgeschlossen.
+Der Masterstudiengang Architektur wird mit dem Titel «Master of Arts ZHAW in Architektur» abgeschlossen.
 
 # E. Schluss- und Übergangsbestimmungen
 
@@ -138,3 +138,4 @@ Der Masterstudiengang Architektur wird mit dem Titel «Master of Arts ZFH in Arc
 
 [^1]: OS 65, 128. Vom Fachhochschulrat genehmigt am 2. Februar 2010.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 491; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
