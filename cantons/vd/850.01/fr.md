@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213847/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 16.02.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 24.09.2024
 
 LOI
 850.01
@@ -597,8 +597,6 @@ Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
 
 8
 
-b.
-
 2.
 
 des diverses dépenses visées à l'article 15, alinéa 1, lettres g et h, dans sa teneur en vigueur
@@ -609,9 +607,17 @@ jusqu'au 31 décembre 2020 ;
 en dérogation à l'article 15, alinéa 1, lettre e, de la totalité de la subvention à l'association
 Appartenances.
 
+b.
+
 le financement complet par l'Etat des charges de fonctionnement des agences d'assurances
 sociales, dans la mesure où ces charges se rapportent à l'exécution des missions sociales
 cantonales (hors activités spécifiquement communales) ;
+
+c.
+
+les effets pour les communes de la révision du mode de calcul des coûts pour l'exercice des
+missions générales de police, conformément à l'article 45, alinéa 1er de la loi sur l'organisation
+policière vaudoise.
 
 3 Compte tenu de ces diverses mesures, la participation des communes à la cohésion sociale au sens
 
@@ -644,13 +650,10 @@ Dispositions transitoires de la loi du 8 décembre 2020 13
 jusqu'en 2028 selon le calendrier suivant :
 Année
 
-2021 2022 2023 2024 2025 2026 2027 2028
+2021 2022 2023 2024 2025 2026
 
-Montant du
-
-25
+Montant du 25
 mio
-
 rééquilibrage
 
 60
@@ -668,6 +671,10 @@ mio
 100
 mio
 
+2027
+
+2028
+
 125
 mio
 
@@ -679,12 +686,6 @@ mio
 millions, le montant du rééquilibrage sera augmenté d'autant, mais au maximum jusqu'à CHF 30
 millions.
 
-3 En cas de résultat positif des comptes annuels de l'Etat, le Conseil d'Etat est autorisé, conformément
-
-à l'engagement pris dans le Protocole d'accord entre l'Etat de Vaud et l'Union des communes vaudoises
-du 25 août 2020, à accélérer la progression du rééquilibrage financier, de manière à atteindre le
-montant-cible prévu à l'article 17b dès 2026.
-
 Modifié par la loi du 28.06.2005 entrée en vigueur le 01.01.2006
 Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
 1
@@ -695,6 +696,11 @@ Modifié par la loi du 24.05.2005 entrée en vigueur le 01.01.2006
 
 9
 
+3 En cas de résultat positif des comptes annuels de l'Etat, le Conseil d'Etat est autorisé, conformément
+
+à l'engagement pris dans le Protocole d'accord entre l'Etat de Vaud et l'Union des communes vaudoises
+du 25 août 2020, à accélérer la progression du rééquilibrage financier, de manière à atteindre le
+montant-cible prévu à l'article 17b dès 2026.
 4 Dans tous les cas, si les comptes de l'Etat présentent un déficit qui contraint celui-ci à prendre des
 
 mesures d'assainissement au sens de l'article 165 de la Constitution cantonale, le Conseil d'Etat pourra
