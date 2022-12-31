@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/226070/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-1er août 2022
+1er janvier 2023
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -286,7 +286,7 @@ supérieure
 Art. 1213) 1Par formation professionnelle supérieure on entend une formation
 tertiaire non universitaire (art. 15 LFP).
 Le Conseil d’Etat est compétent pour définir l'offre menant aux diplômes d’école
-supérieure.
+supérieure; le département édicte les règlements de filière.
 2
 
 3
@@ -334,12 +334,12 @@ professionnelle
 
 Art. 13a15) 1Les pôles organisent les examens pour la maturité professionnelle
 et publient les résultats.
-
 12)
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-13) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+13) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022 et A du 23 janvier
+2023 (FO 2023 N° 4) avec effet rétroactif au 1er janvier 2023
 14) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 15) Introduit par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et modifié par A
@@ -428,13 +428,13 @@ signée de la ou du candidat-e.
 
 16)
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 20
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 20
 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 17) Teneur selon A du 23 mars 2011 (FO 2011 N° 12) et A du 11 janvier 2021 (FO 2021 N° 2)
 avec effet rétroactif au 1er janvier 2021
 18) Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet à la rentrée scolaire 2014-2015 et
 A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-19) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+19) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 
 5
 
@@ -532,9 +532,9 @@ a) nomination et
 révocation
 20)
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-22) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+22) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 21)
 
@@ -774,7 +774,7 @@ Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 
 32) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018, A du 31 août
 2020 (FO 2020 N° 36) avec effet rétroactif à la rentrée scolaire 2020-2021 et A du 22 juin 2022
 (FO 2022 N° 25) avec effet au 1er août 2022
-33) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
+33) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 
 9
 
@@ -854,10 +854,10 @@ dispense octroyée par le service.
 
 34)
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 35) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
-36) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+36) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 37) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 
@@ -1101,7 +1101,7 @@ salariales
 
 43)
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et modifié par
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et modifié par
 A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 44) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 
@@ -1181,7 +1181,7 @@ vérifiées.
 45)
 
 Teneur selon A du 20 mai 2015 (FO 2015 N° 20) avec effet à la rentrée scolaire 2015-2016, A
-du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017 et A du 19 février 2018
+du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du 19 février 2018
 (FO 2018 N° 11) avec effet au 1er mai 2018
 46) Introduit par A du 20 mai 2015 (FO 2015 N° 20) avec effet à la rentrée scolaire 2015-2016 et
 modifié par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
@@ -1352,7 +1352,7 @@ de constituer des classes d'un effectif ad hoc en regroupant des apprenti-e-s de
 Abrogé par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-54) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+54) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 53)
 
@@ -1519,7 +1519,7 @@ A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 58) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 59) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-60) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+60) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
 18
 
@@ -1690,7 +1690,7 @@ formatrice et la personne en formation.
 
 20
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
 414.110
@@ -1895,7 +1895,7 @@ les organes concernés;
 Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 73) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017-2018
-pour le personnel enseignant des lycées et dès le 1 er janvier 2018 pour le personnel enseignant
+pour le personnel enseignant des lycées et dès le 1er janvier 2018 pour le personnel enseignant
 des établissements de formation professionnelle et A du 22 juin 2022 (FO 2022 N° 25) avec
 effet au 1er août 2022
 
@@ -1959,8 +1959,8 @@ stratégique de la formation professionnelle;
 
 74)
 
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011, A
-du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin 2022 (FO 2022
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011, A
+du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin 2022 (FO 2022
 N° 25) avec effet au 1er août 2022
 75) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
@@ -2175,8 +2175,8 @@ formation.
 
 81)
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 83) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
 82)
 
@@ -2260,7 +2260,7 @@ Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 20
 Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 86) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
 87) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
-par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 85)
 
 28
@@ -2347,7 +2347,7 @@ juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 90) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-91) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+91) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 92) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
 29
