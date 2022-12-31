@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-08-01"
-source: "https://zh.odat.ch/cc/414.253.615-105.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.615-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -120,9 +120,9 @@ Der Mastertitel wird vergeben, wenn die Masterarbeit bestanden ist und insgesamt
 
 <sup>2</sup> Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 15 Titel
+###### § 15[^4] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Sozialer Arbeit mit Vertiefung in Transitionen und Interventionen» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Sozialer Arbeit mit Vertiefung in Transitionen und Interventionen» abgeschlossen.
 
 # E. Schlussbestimmungen
 
@@ -141,6 +141,24 @@ Studierende, die ihr Studium vor dem Frühlingssemester 2016 begonnen haben, sch
 
 Studierende, die ihr Studium bis Ende Frühlingssemester 2019 nicht abgeschlossen haben, werden in die Studienordnung vom 23. August 2018 überführt.
 
+# Anhang[^5] zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Bildung
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
 [^1]: OS 74, 28; Begründung siehe ABl 2018-12-07. Vom Fachhochschulrat genehmigt am 13. November 2018.
 [^2]: Inkrafttreten: 1. August 2019.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^5]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
