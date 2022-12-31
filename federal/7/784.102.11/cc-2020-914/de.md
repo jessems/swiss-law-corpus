@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Verordnung des BAKOM vom 18. November 2020 über die Nutzung des Funkfrequenzspektrums (VVNF)"
 short: "VVNF"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20230101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über die Nutzung des Funkfrequenzspektrums
 
 (VVNF)
 
-vom 18. November 2020 (Stand am 1. Januar 2022)
+vom 18. November 2020 (Stand am 1. Januar 2023)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -140,9 +140,9 @@ Anhang 1
 
 (Art. 1 Abs. 1)
 
-# Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind[^6]
+# Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind<sup>[^6]</sup>
 
-Fassung 4 vom 11. November 2021
+Fassung 5 vom 8. November 2022
 
 Anhang 2
 
@@ -193,7 +193,7 @@ Anhang 4
 
 ## 1. Frequenzbereiche für Inhaberinnen und Inhaber <br>eines Fähigkeitszeugnisses nach Artikel 44 Absatz 1 Buchstabe a Ziffern 1–3 VNF
 
-| Frequenzbereich |  |  | Status für <br>terrestrische Verbindungen | Status für Verbindungen über Amateurfunk-Satelliten | Maximale <br>Senderleistung<sup>a</sup> |
+| Frequenzbereich |  |  | Status für <br>terrestrische <br>Verbindungen | Status für Verbindungen über Amateurfunk-Satelliten | Maximale <br>Senderleistung<sup>a</sup> |
 |---|---|---|---|---|---|
 | 135,700 | – | 137,800 kHz | sekundär<sup>b</sup> | nicht zulässig | 1 W ERP<sup>e</sup> |
 | 472,000 | – | 479,000 kHz | sekundär<sup>b</sup> | nicht zulässig | 5 W EIRP<sup>f</sup> |
@@ -209,7 +209,9 @@ Anhang 4
 | 21000,000 | – | 21450,000 kHz | primär | primär | 1000 W |
 | 24890,000 | – | 24990,000 kHz | primär | primär | 1000 W |
 | 28000,000 | – | 29700,000 kHz | primär | primär | 1000 W |
-| 50,000 | – | 52,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 100 W |
+| 50,000 | – | 52,000 MHz | sekundär <sup>b</sup> | nicht zulässig | 100 W |
+| 70,000 | – | 70,0375 MHz | sekundär <sup>b</sup> | nicht zulässig | 25 W ERP <sup>e</sup> |
+| 70,1125 | – | 70,500 MHz | sekundär <sup>b</sup> | nicht zulässig | 25 W ERP <sup>e</sup> |
 | 144,000 | – | 146,000 MHz | primär | primär | 1000 W |
 | 430,000 | – | 435,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 1000 W |
 | 435,000 | – | 438,000 MHz | primär | sekundär<sup>b</sup> | 1000 W |
@@ -240,7 +242,7 @@ Anhang 4
 
 ## 2. Frequenzbereiche für Inhaberinnen und Inhaber eines Fähigkeitszeugnisses nach Artikel 44 Absatz 1 Buchstabe a <br>Ziffer 4 VNF
 
-| Frequenzbereich |  |  | Status für <br>terrestrische Verbindungen | Status für Verbindungen über Amateurfunk-Satelliten | Maximale <br>Senderleistung<sup>a</sup> |
+| Frequenzbereich |  |  | Status für <br>terrestrische <br>Verbindungen | Status für Verbindungen über Amateurfunk-Satelliten | Maximale <br>Senderleistung<sup>a</sup> |
 |---|---|---|---|---|---|
 | 144,000 | – | 146,000 MHz | primär | primär | 50 W |
 | 430,000 | – | 435,000 MHz | sekundär<sup>b</sup> | nicht zulässig | 50 W |
@@ -271,5 +273,5 @@ Anhang 5
 [^3]: SR 784.10
 [^4]: SR 784.104
 [^5]: [AS 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^6]: Der Text von Anhang 1 wird in der AS und in der SR per Verweis publiziert (Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 [SR 170.512]). Er kann beim Bundesamt für Kommunikation (BAKOM), Sektion KF-FK, Zukunftstrasse 44, Postfach 256, 2501 Biel kostenlos bestellt oder unter www.bakom.admin.ch > Frequenzen und Antennen > Frequenznutzung mit oder ohne Konzessionen eingesehen werden.
+[^6]: Der Inhalt des Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/671 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.admin.ch), gegen Bezahlung bezogen werden.
 [^7]: Der Text der Prüfungsvorschriften kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder unter www.bakom.admin.ch > Frequenzen und Antennen > Funkerprüfungen bezogen werden.
