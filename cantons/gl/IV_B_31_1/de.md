@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/194040/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 IV B/31/1
 Verordnung über die Volksschule *
 (Volksschulverordnung, VSV)
-Vom 23. Dezember 2009 (Stand 1. August 2017)
+Vom 23. Dezember 2009 (Stand 1. Januar 2023)
 
 Der Landrat,
 gestützt auf die Artikel 25, 43, 104, 105, 105a und 115 des Gesetzes vom
-6. Mai 2001 über Schule und Bildung (Bildungsgesetz) 1), *
+6. Mai 2001 über Schule und Bildung (Bildungsgesetz)1), *
 verordnet:
 
 1. Allgemeine Bestimmungen
@@ -32,10 +32,9 @@ Art. 2
 
 Lektionsdauer
 
-Im Kindergarten, auf der Primarstufe und auf der Sekundarstufe I dauert
-eine Lektion 45 Minuten. *
+Im Kindergarten, auf der Primarstufe und auf der Sekundarstufe I dauert eine Lektion 45 Minuten. *
 2
-…… *
+…*
 1
 
 Art. 3
@@ -216,7 +215,7 @@ Art. 11
 
 Aufgaben von Kanton und Gemeinden
 
-Die Gemeinden sind für die Förderangebote gemäss den Artikeln 48-51 Bil dungsgesetz und den darauf basierenden Bestimmungen des Regierungsrates verantwortlich, der Kanton ist für den Bereich der verstärkten Massnah men sowie für die Zeit vor der Einschulung zuständig.
+Die Gemeinden sind für die Förderangebote gemäss den Artikeln 48-51 Bildungsgesetz und den darauf basierenden Bestimmungen des Regierungsrates verantwortlich, der Kanton ist für den Bereich der verstärkten Massnahmen sowie für die Zeit vor der Einschulung zuständig.
 1
 
 2.2. Verfahren bei verstärkten Massnahmen
@@ -227,7 +226,7 @@ Abklärungsverfahren
 Die kantonale Abklärungsstelle leitet das Verfahren zur Bedarfsabklärung
 auf Antrag der Schulleitung ein.
 2
-Die Ermittlung des individuellen Bedarfs erfolgt im Rahmen eines standar disierten Abklärungsverfahrens.
+Die Ermittlung des individuellen Bedarfs erfolgt im Rahmen eines standardisierten Abklärungsverfahrens.
 3
 Gestützt auf die Resultate der Abklärungen entwirft die Abklärungsstelle
 unter Beizug der Erziehungsberechtigten und allfälligen weiteren Betroffenen Massnahmen, welche der Fachstelle Sonderpädagogik (Fachstelle) zum
@@ -350,25 +349,9 @@ abschliessen.
 1
 
 3. Finanzielle Bestimmungen
-Art. 22
+Art. 22 *
 
-Bemessung der Beiträge an die Tagesstrukturen für Schulpflichtige und an die Betreuung vorschulpflichtiger Kinder *
-
-Der Kanton richtet jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus. *
-2
-Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch
-genommenen Betreuung und nach der wirtschaftlichen Leistungsfähigkeit
-der Erziehungsberechtigten gemäss Sozialtarif. *
-3
-Der Landrat bestimmt auf Antrag des Regierungsrates jährlich mit dem
-Budget den Höchstwert einer Beitragspauschale mit Wirkung auf Beginn
-des folgenden Schuljahres. *
-4
-Der Regierungsrat legt die Abstufung der Sozialtarife fest. *
-5
-Von den Gesamtkosten der Tagesstrukturen für Schulpflichtige trägt jede
-Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent. *
-1
+…*
 
 Art. 23
 
@@ -380,9 +363,6 @@ Der Umfang der Entschädigung wird zwischen der Fachstelle und der
 Schulleitung der Regelschule mittels Vereinbarung im Einzelfall festgelegt.
 1
 
-6
-
-IV B/31/1
 Art. 24
 
 Elternbeiträge für die Sonderschulung
@@ -402,14 +382,18 @@ Rechtsschutz
 
 Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit
 öffentlichem Auftrag beteiligt sind, kann das Departement angerufen werden, welches darüber einen Entscheid trifft.
-2
+1
+
+6
+
+IV B/31/1
 Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft beteiligt sind, entscheidet die oberste
 Schulinstanz als kantonale Schulbehörde im Sinne von Artikel 114 Absatz 3
 des Bildungsgesetzes.
 3
 Um Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
 diese Verordnung nach Artikel 114 des Bildungsgesetzes.
-1
+2
 
 Art. 26
 
@@ -423,12 +407,12 @@ Art. 27
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2011 in Kraft. Der Regierungsrat kann
-einzelne Bestimmungen vorzeitig in Kraft setzen. 1) Über das Inkrafttreten der
+einzelne Bestimmungen vorzeitig in Kraft setzen.2) Über das Inkrafttreten der
 Artikel 22 und 23 Absatz 1 befindet der Regierungsrat nach der Neuregelung
 des innerkantonalen Finanzausgleichs.
 1
 
-1)
+2)
 
 Art. 3 in Kraft ab 1. August 2010 (B RR 09.02.2010); Art. 8–10, 12–19 und 24 in
 Kraft ab 1. August 2010 (B RR 15.06.2010)
@@ -588,6 +572,16 @@ geändert
 
 SBE 2016 06
 
+07.12.2022
+
+01.01.2023
+
+Art. 22
+
+aufgehoben
+
+SBE 2022 62
+
 8
 
 IV B/31/1
@@ -692,6 +686,16 @@ Art. 22
 Sachüberschrift geänd.
 
 SBE 2015 24
+
+Art. 22
+
+07.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 62
 
 Art. 22 Abs. 1
 
