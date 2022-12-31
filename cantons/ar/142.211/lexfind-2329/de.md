@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/211131/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Besoldungsverordnung
 (BVO)
-vom 30. Oktober 2006 (Stand 1. Juli 2021)
+vom 30. Oktober 2006 (Stand 1. Januar 2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 74 der Verfassung des Kantons Appenzell A.Rh. vom 30.
@@ -30,9 +30,9 @@ Art. 1
 
 Regelungsbereich
 
+Die Verordnung regelt das Nähere zu folgenden Bestimmungen des Personalgesetzes:
 1
 
-Die Verordnung regelt das Nähere zu folgenden Bestimmungen des Personalgesetzes:
 a)
 b)
 c)
@@ -44,23 +44,22 @@ weitere Leistungen nach Art. 46 (Anerkennungsprämie) und 47
 (Dienstaltersgeschenk);
 Pikettdienst und ausserordentliche Arbeitszeit nach Art. 61.
 
-2
-
 Der Regierungsrat legt die Abgeltung von Zulagen, Spesen, Pikettdienst
 und ausserordentlicher Arbeitszeit in Ergänzung zu dieser Verordnung fest. *
+2
+
 Art. 2
 
 Anwendungsbereich
 
-1
-
 Diese Verordnung gilt für die Angestellten des Kantons einschliesslich seiner unselbständigen Anstalten und Betriebe sowie der Gerichte. *
-1)
+1
 
 KV (bGS 111.1)
 PG (bGS 142.21)
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 965
+1)
 2)
 
 1
@@ -69,10 +68,10 @@ Lf. Nr. / Abl. 965
 
 Ausserrhodische Gesetzessammlung
 
-2
-
 Sofern keine besondere Regelung besteht, gilt diese Verordnung auch für
 die Angestellten von selbständigen Anstalten und Betrieben des Kantons. *
+2
+
 II. Lohn
 Art. 3
 
@@ -80,39 +79,39 @@ Art. 3
 
 Allgemeine Bestimmungen
 
-1
-
 Die Lohntabelle im Anhang 1 mit den minimalen und maximalen Werten einer Gehaltsklasse und den zugeordneten Funktionswerten ist ein integrierter
 Bestandteil der Verordnung. Die Gehaltsklassen beinhalten Jahreslöhne.
 Die Lohntabelle wird bei generellen Lohnanpassungen entsprechend nachgeführt.
-2
+1
 
 Jede Stelle wird mittels einer Funktionsbewertung einer Gehaltsklasse zugeordnet (funktionelle Lohnbestimmung). Der Lohn innerhalb der bestimmten Gehaltsklasse wird aufgrund der individuellen Lohnbestimmung festgelegt.
+2
+
 3
 
 …*
 
-4
-
 Der ordentliche Stundenlohn wird aus dem Jahreslohn geteilt durch 2184
 Jahresarbeitsstunden berechnet. *
-5
+4
 
 Für die ausnahmsweise Auszahlung von Überstunden nach Art. 62 Abs. 3
 PG werden die Stundenteiler nach Abs. 4 angewendet. Bei den Lehrenden
 ist die Anzahl der Lektionen massgebend: 40 Wochen mal Lektionenzahl pro
 Woche. Der Betrag ergibt sich, indem der Jahreslohn durch die Anzahl der
 Lektionen pro Jahr geteilt wird und davon 80 % berechnet werden.
-6
+5
 
 Erhalten Angestellte von Dritten oder vom Bund Lohnzahlungen, Honorare,
 Sitzungsgelder oder dergleichen im Rahmen ihrer dienstlichen Aufgabenerfüllung oder Tätigkeit im Auftrag des Arbeitgebers, stehen diese dem Arbeitgeber zu. Ausgenommen sind Spesenvergütungen. *
+6
+
 Art. 4
-1
 
 Funktionsbewertung und funktionelle Lohnbestimmung
 
 Eine Funktionsbewertungskommission erstellt für jede Stelle eine Bewertung, abgestützt auf den Stellenbeschrieb. Im Rahmen der Funktionsbewertung werden die stellenbezogenen Anforderungen, insbesondere die fachlichen Voraussetzungen, die Prozessanforderungen, die beruflichen Rahmenbedingungen und die Ergebnisverantwortung nach einem einheitlichen System (Anhang 2) bewertet. *
+1
 
 2
 
@@ -120,17 +119,17 @@ Ausserrhodische Gesetzessammlung
 
 142.211
 
-2
-
 Aus der Bewertung einer Stelle ergibt sich ein Funktionswert, der die Zuordnung der Stelle zu einer Gehaltsklasse bestimmt (funktionelle Lohnbestimmung). Die Anstellungsbehörde sowie die oder der Angestellte können
 bei der Funktionsbewertungskommission Antrag auf eine Überprüfung stellen. *
-3
+2
 
 Bei einer Änderung des Stellenbeschriebs aufgrund wesentlich veränderter
 Anforderungen ist die Funktionsbewertung zu überprüfen und gegebenenfalls anzupassen.
-4
+3
 
 Der Regierungsrat bestimmt die Mitglieder der Funktionsbewertungskommission. Ihr gehören an:
+4
+
 a)
 b)
 c) *
@@ -147,24 +146,23 @@ Art. 5
 
 Individuelle Lohnbestimmung
 
-1
-
 Die Anstellungsbehörde legt nach Rücksprache mit dem Personalamt im
 Rahmen der Anstellungsbedingungen den konkreten Lohn innerhalb einer
 funktionell bestimmten Gehaltsklasse fest. *
-2
+1
 
 Die Höhe des Lohnes richtet sich nach den individuellen Eigenschaften
 (Art. 34 PG) wie Qualifikation und Leistung der oder des Angestellten (individuelle Lohnbestimmung). Als Basis gilt der Mittelwert innerhalb einer Gehaltsklasse gemäss Lohntabelle.
-3
+2
 
 Die Jahreslöhne werden in 13 Teilen ausbezahlt, im Monat November zwei
 Teile. Die Stundenlöhne werden monatlich ausbezahlt und enthalten die Anteile für Ferien, Feier- und Freitage sowie den 13. Monatslohn. Beiträge der
 Angestellten an die gesetzlich vorgeschriebenen Vorsorgeeinrichtungen sowie Sozial- und andere Abgaben werden vom Lohn abgezogen.
-4
+3
 
 Bei der Auflösung des Arbeitsverhältnisses wird der 13. Monatslohn pro
 rata temporis ausbezahlt.
+4
 
 3
 
@@ -175,13 +173,13 @@ Ausserrhodische Gesetzessammlung
 
 Abweichende Lohnbestimmung
 
-1
-
 In begründeten Fällen kann die Anstellungsbehörde für die Zeit der Einarbeitung oder der Entwicklung der individuellen Eigenschaften einen Anfangslohn von bis zu 5 % unterhalb des Minimums einer Gehaltsklasse festlegen. *
-2
+1
 
 Die Anstellungsbehörde kann mit Zustimmung des Personalamtes zur
 Gewinnung oder Erhaltung von besonders qualifizierten Angestellten in begründeten Ausnahmefällen einen bis zu 10 % über dem Maximum einer Gehaltsklasse liegenden Lohn gewähren. *
+2
+
 3
 
 …*
@@ -190,18 +188,18 @@ Art. 7
 
 Lohnanpassungen
 
-1
-
 Individuelle Lohnerhöhungen setzen eine gute Leistung voraus. Grundlage
 ist die Beurteilung der oder des Angestellten durch die vorgesetzte Stelle.
 Die Beurteilung ist schriftlich festzuhalten. *
-2
+1
 
 Die vorgesetzte Stelle orientiert die Anstellungsbehörde auf dem Dienstweg über die Beurteilung und kann eine individuelle Lohnerhöhung für die
 oder den Angestellten beantragen. *
-3
+2
 
 Die Anstellungsbehörde entscheidet im Rahmen der zur Verfügung stehenden Lohnsumme über die individuellen Lohnerhöhungen der Angestellten. *
+3
+
 III. Abgeltungen
 Art. 8
 
@@ -209,16 +207,16 @@ Art. 8
 
 Allgemeines
 
-1
-
 Der Anspruch auf Abgeltungen ist im Arbeitsvertrag festzuhalten und ergibt
 sich aus dieser Verordnung und den Ausführungsvorschriften. Er beginnt mit
 dem Monat, in dem der massgebende Sachverhalt erfüllt ist, und endet mit
 dem Monat, in dem die Voraussetzungen nicht mehr gegeben sind. *
-2
+1
 
 Abgeltungen werden einzeln nach den tatsächlichen Umständen monatlich
 berechnet. Die Ausführungsvorschriften können monatliche Pauschalen festlegen. *
+2
+
 3
 
 4
@@ -237,9 +235,7 @@ Pikettdienst und ausserordentliche Arbeitszeit
 Pikettdienst wird als Präsenzdienst oder Bereitschaftsdienst geleistet: *
 
 a) *
-
 b) *
-
 c) *
 
 Präsenzdienst liegt vor, wenn Angestellte bei Abruf sofort am Arbeitsplatz zur Verfügung zu stehen und sich darum in unmittelbarer Nähe
@@ -251,15 +247,15 @@ Bei Abruf der Arbeitsleistung während des Pikettdienstes wird für die
 nun beginnende Arbeitszeit keine Pikettdienst-Entschädigung oder
 keine Pikettdienst-Zeitgutschrift mehr gewährt.
 
-2
-
 Angeordnete Arbeit ausserhalb der ordentlichen Arbeitszeit (Überstunden),
 das heisst in der Nacht von 19.00 bis 07.00 Uhr sowie an Samstagen, Sonnund Feiertagen, wird branchenüblich entschädigt. Die Ausführungsvorschriften können zusätzlich eine Zeitgutschrift von bis zu 20 % der geleisteten
 Arbeitszeit vorsehen. *
-3
+2
 
 Angestellte, die aufgrund des Arbeitsvertrages zeitverschoben, in Schicht
 oder an Samstagen, Sonn- und Feiertagen arbeiten, erhalten keine Entschädigung, wenn sie bereits im Lohn berücksichtigt ist.
+3
+
 4–5
 
 …*
@@ -268,10 +264,10 @@ Art. 10
 
 Zusätzliche Dienste: Funktionszulagen
 
-1
-
 Mit der Übernahme einer zeitlich befristeten Zusatzfunktion kann die Anstellungsbehörde einer oder einem Angestellten eine Zulage von bis zu 15
 % des Lohnes gewähren, solange die Zusatzfunktion ausgeübt wird. *
+1
+
 2
 
 Die Ausführungsvorschriften können monatliche Pauschalen festlegen. *
@@ -280,11 +276,11 @@ Art. 11
 
 Ausserfamiliäre Kinderbetreuung
 
-1
-
 Angestellte mit einem oder mehreren Kindern, für die sie die elterliche Sorge nach Art. 296 ff. ZGB tragen oder für die ein bewilligtes Pflegeverhältnis
 im Hinblick auf eine Adoption besteht, erhalten unter folgenden Voraussetzungen eine Zulage von Fr. 200.-- pro Monat und Kind bis zum 12. Altersjahr
 für die ausserfamiliäre Kinderbetreuung:
+1
+
 a)
 
 Der Beschäftigungsgrad beträgt mindestens die Hälfte eines vollen
@@ -294,7 +290,6 @@ Pensums;
 
 142.211
 b)
-
 c)
 d)
 e)
@@ -309,37 +304,36 @@ der Kanton stellt kein eigenes oder entsprechend vergünstigtes
 Betreuungsangebot zur Verfügung;
 es werden anderweitig keine Beiträge ausgerichtet.
 
-2
-
 Pro Kind wird nur eine Zulage gewährt. Sie wird halbjährlich gegen Nachweis der Betreuungskosten ausbezahlt. Die Anspruchsberechtigung ist von
 der oder dem Angestellten nachzuweisen.
+2
+
 Art. 12
 
 Spesen
-
-1
 
 Spesen sind Auslagen, die bei der Erfüllung dienstlicher Aufgaben anfallen
 wie für Reisen, Verpflegung und Unterkunft. Sie werden aufgrund der tatsächlichen Auslagen vergütet, soweit sie angemessen sind. In besonderen
 Fällen kann die Anstellungsbehörde im Arbeitsvertrag oder im Einzelfall eine
 pauschale Spesenentschädigung festlegen. *
-2
+1
 
 Bei Dienstreisen werden in der Regel die Kosten für die Benützung öffentlicher Verkehrsmittel entschädigt. Sofern von der zuständigen Stelle bewilligt,
 werden die Kosten für die Benützung privater Motorfahrzeuge entschädigt. *
-3
+2
 
 Die Kosten für Mahlzeiten werden entschädigt, wenn sie wegen einer
 dienstlichen Verpflichtung auswärts eingenommen werden müssen. Für eine
 auswärtige Übernachtung werden die effektiven Kosten eines Mittelklassehotels vergütet, wenn eine Rückkehr zum Wohnort entweder nicht zumutbar
 oder teurer ist.
+3
+
 4
 
 Spesenrechnungen sind durch die vorgesetzte Stelle zu visieren.
 
 IV. Weitere Leistungen
 Art. 13
-1
 
 (1.4.)
 
@@ -347,6 +341,7 @@ Anerkennungsprämien
 
 Der Gesamtbetrag für Anerkennungsprämien darf 0.5 % der gesamten
 Lohnsumme nicht übersteigen. *
+1
 
 6
 
@@ -354,14 +349,14 @@ Ausserrhodische Gesetzessammlung
 
 142.211
 
-2
-
 Der Regierungsrat bestimmt jährlich den Betrag, welcher der Kantonskanzlei, den Departementen und den Gerichten für die Ausrichtung von Anerkennungsprämien zur Verfügung gestellt wird. Die selbständigen Anstalten und
 Betriebe regeln die Zuständigkeit für die Ausrichtung von Anerkennungsprämien. *
-3
+2
 
 Über die Ausrichtung der Anerkennungsprämie an einzelne Angestellte
 entscheidet die Anstellungsbehörde. Die Prämie beträgt maximal Fr. 3 000.pro Jahr und Person. *
+3
+
 Art. 14
 1
 
@@ -369,19 +364,19 @@ Dienstaltersgeschenk
 
 …*
 
-2
-
 Für die Berechnung des Dienstalters werden alle Dienstjahre beim Kanton
 berücksichtigt.
-3
+2
 
 Bei Arbeitsverhinderung wegen Krankheit, Unfall, militärischen und ähnlichen Dienstleistungen von weniger als 24 Monaten sowie bezahltem Urlaub
 von weniger als sechs Monaten wird diese Zeit für die Berechnung der
 Dienstjahre mitgezählt. Bei Mutterschaft besteht keine zeitliche Einschränkung.
-4
+3
 
 Bei Beendigung des Arbeitsverhältnisses nach Art. 18 PG werden keine
 Leistungen pro rata temporis gewährt.
+4
+
 5
 
 …*
@@ -433,9 +428,9 @@ Art. 18
 
 Lohnbestimmung für Lehrende an kantonalen Schulen
 
+Die Lehrenden werden ohne Funktionsbewertung folgenden Kategorien zugeteilt:
 1
 
-Die Lehrenden werden ohne Funktionsbewertung folgenden Kategorien zugeteilt:
 a)
 
 b)
@@ -452,9 +447,9 @@ Kategorie C: Lehrende mit Lehrbefähigung für die Sekundarstufe I,
 Lehrende mit Fachhochschul- und pädagogischer Ausbildung, Lehrende mit Meisterprüfung bzw. höherer Fachprüfung und pädagogischer Ausbildung und Lehrende, welche Einzelunterricht erteilen.
 Kategorie D: alle übrigen Lehrenden
 
+Sie werden wie folgt in die Gehaltsklassen eingeteilt (funktionelle Lohnbestimmung): *
 2
 
-Sie werden wie folgt in die Gehaltsklassen eingeteilt (funktionelle Lohnbestimmung): *
 Kategorie
 
 1. – 10. Dienstjahr: Gehaltsklasse
@@ -484,33 +479,33 @@ Ausserrhodische Gesetzessammlung
 
 142.211
 
-3
-
 Die individuelle Lohnbestimmung richtet sich sinngemäss nach Art. 5. Der
 Lohn für Studienabgängerinnen und Studienabgänger einer Kategorie entspricht dem jeweiligen Minimum der Gehaltsklasse 11. Beim Wechsel in die
 Gehaltsklasse 15 ist der jeweilige Minimallohn oder ein bestehender höherer
 Lohn garantiert. *
-4
+3
 
 Der Gehaltsanspruch für das 1. Semester eines Schuljahres erstreckt sich
 vom 1. August bis zum 31. Januar, derjenige für das 2. Semester vom 1. Februar bis zum 31. Juli.
-5
+4
 
 Der Regierungsrat erlässt Weisungen über weitere Kriterien für die individuelle Lohnbestimmung sowie die Entschädigung von Stellvertretungen und
 besonderen Aufgaben.
-6
+5
 
 Für kantonale Lehrende an Volksschulabteilungen kantonaler Schulen gemäss Schulgesetz1) richtet sich die Besoldung nach der Verordnung über die
 Anstellung der Lehrenden an den Volksschulen2).
+6
+
 Art. 19
 
 Lohnbestimmung für Fachpersonen der Logopädie und Psychomotorik
 
-1
-
 Fachpersonen mit einem von der Erziehungsdirektorenkonferenz (EDK)
 anerkannten oder einem von ihr äquivalent beurteilten Diplomabschluss werden ohne Funktionsbewertung wie folgt in die Gehaltsklassen eingeteilt
 (funktionelle Lohnbestimmung):
+1
+
 a)
 b)
 2
@@ -575,9 +570,8 @@ Polizeioffizierin/ Polizeioffizier (gemäss Funktionswert) Klasse 13–17
 Polizeikommandantin/ Polizeikommandant
 Klasse 19
 
-2
-
 Bei einem Wechsel in eine Funktion, die einem tieferen Dienstgrad entspricht, ist der Lohn nach der entsprechenden Gehaltsklasse neu zu bestimmen. In der Regel ist damit keine Änderung im Dienstgrad verbunden.
+2
 
 …*
 
@@ -594,22 +588,20 @@ Art. 22
 
 Aufhebung bisherigen Rechts
 
-1
-
 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden
 Erlasse, Bestimmungen, Regelungen, Vereinbarungen und Abmachungen
 aufgehoben.
-2
+1
 
 Insbesondere wird die Verordnung über Taggelder und Spesen1) aufgehoben.
+2
+
 3
 
 Insbesondere werden geändert:2)
 
 a)
 b)
-
-1)
 
 Verordnung zum Polizeigesetz3)
 Verordnung über die Anstellungsbedingungen der Chef- und Leitenden Ärzte an den kantonalen Spitälern4)
@@ -620,6 +612,7 @@ Die Änderungen wurden in den betreffenden Erlassen eingefügt.
 bGS 521.11
 4)
 bGS 812.111.2
+1)
 2)
 
 10
@@ -632,31 +625,31 @@ Art. 23
 
 Überführung der bestehenden Besoldungen
 
-1
-
 Für die Überführung wird die bestehende Besoldung aufgeteilt in den Lohn
 und allfällige Abgeltungen nach Art. 8 ff.
-2
+1
 
 Es besteht bei der Überführung ins neue Lohnsystem grundsätzlich kein
 Anspruch auf eine Lohnanpassung aufgrund des Funktionswertes in die entsprechende Gehaltsklasse.
-3
+2
 
 Ein im Spitalverbund bereits bezogener Anteil des Dienstaltersgeschenks
 von 1 Woche nach 5 Dienstjahren wird angerechnet.
+3
+
 Art. 24
 
 Lohnbestimmung für Lehrende an kantonalen Schulen
 
-1
-
 Die Lohnbestimmung für Lehrende nach Art. 18 Abs. 2 und 3 wird erstmals
 für die Löhne, die ab dem 1. August 2010 gelten, angewendet. In der Zwischenzeit werden die Löhne gemäss Anhang 3 als integrierter Bestandteil
 dieser Verordnung bestimmt. Die Lohntabelle wird bei generellen Lohnanpassungen entsprechend nachgeführt.
-2
+1
 
 Die Löhne 2009 werden bei der Überführung ins neue Besoldungssystem
 gemäss Anhang 1 auf den 1. August 2010 garantiert.
+2
+
 Art. 25
 
 Inkrafttreten
@@ -935,7 +928,35 @@ Lf. Nr. / Abl.
 
 Ausserrhodische Gesetzessammlung
 
+Beschluss
+29.03.2021
+
+Inkrafttreten
+01.01.2023
+
+Element
+Anhang 1
+
+29.03.2021
+
+01.01.2023
+
+Anhang 3
+
+Änderung
+Name und Inhalt geändert
+Name und Inhalt geändert
+
 142.211
+Lf. Nr. / Abl.
+1427 / 01.04.2021
+1427 / 01.04.2021
+
+13
+
+142.211
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -988,6 +1009,8 @@ Art. 20 Abs. 1, abis)
 Art. 20 Abs. 1, e)
 Titel 3.
 Art. 21
+
+14
 
 Beschluss
 26.09.2016
@@ -1193,20 +1216,40 @@ Lf. Nr. / Abl.
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
 
-13
+Ausserrhodische Gesetzessammlung
+
+Element
+Anhang 1
+
+Beschluss
+29.03.2021
+
+Inkrafttreten
+01.01.2023
+
+Anhang 3
+
+29.03.2021
+
+01.01.2023
+
+Änderung
+Name und Inhalt geändert
+Name und Inhalt geändert
 
 142.211
+Lf. Nr. / Abl.
+1427 / 01.04.2021
+1427 / 01.04.2021
 
-14
-
-Ausserrhodische Gesetzessammlung
+15
 
 142.211
 
 Anhang 1
 
-Lohntabelle 2022
-(Löhne 2022; ohne generelle Erhöhung)
+Lohntabelle 2023
+(Löhne 2023; mit genereller Erhöhung)
 
 Jahresgehalt
 
@@ -1216,415 +1259,423 @@ Gehaltsklasse
 
 Funktionswerte
 
+Mittelwert
+
+Minimum
+
+Maximum
+
+Differenz
+
+Mittelwert
+
+Minimum
+
+Maximum
+
+Differenz
+
 1
 
 1 - 108
 
-Mittelwert
-53'921
+54'999
 
-Minimum
-43'136
+43'999
 
-Maximum
-64'705
+65'999
 
-Differenz
-21'569
+22'000
 
-Mittelwert
-4'148
+4'231
 
-Minimum
-3'318
+3'385
 
-Maximum
-4'977
+5'077
 
-Differenz
-1'659
+1'692
 
 2
 
 109 - 135
 
-57'958
+59'117
 
-46'367
+47'294
 
-69'548
+70'939
 
-23'181
+23'645
 
-4'459
+4'548
 
-3'567
+3'638
 
-5'350
+5'457
 
-1'783
+1'819
 
 3
 
 136 - 163
 
-62'296
+63'542
 
-50'459
+51'468
 
-74'133
+75'616
 
-23'674
+24'148
 
-4'792
+4'888
 
-3'881
+3'959
 
-5'703
+5'817
 
-1'822
+1'858
 
 4
 
 164 - 192
 
-66'959
+68'299
 
-54'237
+55'322
 
-79'681
+81'275
 
-25'444
+25'953
 
-5'151
+5'254
 
-4'172
+4'256
 
-6'129
+6'252
 
-1'957
+1'996
 
 5
 
 193 - 222
 
-71'973
+73'412
 
-59'016
+60'196
 
-84'929
+86'628
 
-25'913
+26'432
 
-5'537
+5'647
 
-4'540
+4'630
 
-6'533
+6'664
 
-1'993
+2'034
 
 6
 
 223 - 253
 
-77'362
+78'909
 
-63'437
+64'706
 
-91'286
+93'112
 
-27'849
+28'406
 
-5'951
+6'070
 
-4'880
+4'977
 
-7'022
+7'162
 
-2'142
+2'185
 
 7
 
 254 - 285
 
-83'153
+84'816
 
-69'017
+70'397
 
-97'288
+99'234
 
-28'271
+28'837
 
-6'397
+6'524
 
-5'309
+5'415
 
-7'484
+7'633
 
-2'175
+2'218
 
 8
 
 286 - 318
 
-89'378
+91'166
 
-74'183
+75'667
 
-104'573
+106'664
 
-30'390
+30'997
 
-6'875
+7'013
 
-5'706
+5'821
 
-8'044
+8'205
 
-2'338
+2'384
 
 9
 
 319 - 352
 
-96'069
+97'991
 
-80'698
+82'312
 
-111'440
+113'669
 
-30'742
+31'357
 
-7'390
+7'538
 
-6'208
+6'332
 
-8'572
+8'744
 
-2'364
+2'412
 
 10
 
 353 - 387
 
-103'259
+105'325
 
-86'737
+88'472
 
-119'781
+122'177
 
-33'044
+33'705
 
-7'943
+8'102
 
-6'672
+6'806
 
-9'214
+9'398
 
-2'542
+2'592
 
 11
 
 388 - 423
 
-110'991
+113'211
 
-94'343
+96'230
 
-127'638
+130'191
 
-33'295
+33'961
 
-8'538
+8'709
 
-7'257
+7'402
 
-9'818
+10'015
 
-2'561
+2'613
 
 12
 
 424 - 460
 
-119'299
+121'685
 
-101'403
+103'431
 
-137'194
+139'938
 
-35'791
+36'507
 
-9'177
+9'360
 
-7'800
+7'956
 
-10'553
+10'764
 
-2'753
+2'808
 
 13
 
 461 - 498
 
-128'231
+130'795
 
-108'995
+111'175
 
-147'466
+150'415
 
-38'471
+39'240
 
-9'864
+10'061
 
-8'384
+8'552
 
-11'344
+11'570
 
-2'960
+3'018
 
 14
 
 499 - 537
 
-137'830
+140'587
 
-117'156
+119'499
 
-158'504
+161'674
 
-41'348
+42'175
 
-10'603
+10'814
 
-9'012
+9'192
 
-12'193
+12'436
 
-3'181
+3'244
 
 15
 
 538 - 577
 
-148'149
+151'112
 
-125'927
+128'446
 
-170'370
+173'777
 
-44'443
+45'331
 
-11'396
+11'624
 
-9'687
+9'880
 
-13'105
+13'367
 
-3'418
+3'487
 
 16
 
 578 - 618
 
-159'237
+162'422
 
-135'351
+138'058
 
-183'123
+186'785
 
-47'772
+48'727
 
-12'249
+12'494
 
-10'412
+10'620
 
-14'086
+14'368
 
-3'674
+3'748
 
 17
 
 619 - 660
 
-171'158
+174'582
 
-145'486
+148'396
 
-196'830
+200'767
 
-51'344
+52'371
 
-13'166
+13'430
 
-11'191
+11'415
 
-15'141
+15'444
 
-3'950
+4'029
 
 18
 
 661 - 703
 
-183'971
+187'650
 
-156'375
+159'503
 
-211'566
+215'797
 
-55'191
+56'294
 
-14'152
+14'435
 
-12'029
+12'269
 
-16'274
+16'600
 
-4'245
+4'331
 
 19
 
 704 - 747
 
-197'741
+201'696
 
-168'079
+171'441
 
-227'402
+231'950
 
-59'323
+60'509
 
-15'211
+15'515
 
-12'929
+13'188
 
-17'492
+17'842
 
-4'563
+4'654
 
 20
 
 ab 748
 
-212'543
+216'794
 
-180'660
+184'273
 
-244'425
+249'314
 
-63'765
+65'041
 
-16'350
+16'677
 
-13'897
+14'175
 
-18'802
+19'178
 
-4'905
+5'003
 
-Gemäss RRB-2021-548 vom 14. Dezember 2021
+Gemäss RRB-2022-520 vom 13. Dezember 2022
 
 "OIBOH
 
@@ -1836,227 +1887,422 @@ Total
 
 Anhang 3
 
-Lohntabelle für kantonale Lehrende für das Jahr 2022
-Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über die Kriterien zur individuellen
-Lohnbestimmung für Lehrende an kantonalen Schulen vom 26. Mai 2010 (bGS 142.211.3).
+Lohntabelle für kantonale Lehrende für das Jahr 2023
+Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über die Kriterien zur
+individuellen Lohnbestimmung für Lehrende an kantonalen Schulen vom 26. Mai 2010 (bGS 142.211.3).
 Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
-Laufbahnstufe
 
 Kategorie A
 
 Kategorie B
-97,5% Kat. A
+97,5 % Kat. A
 
 Kategorie C
-95,0% Kat. A
+95,0 % Kat. A
 
 Kategorie D
-90% Kat. A
+90 % Kat. A
 
 1
+
+96'230
+
+93'824
+
+91'419
+
+86'607
+
 2
+
+101'741
+
+99'197
+
+96'654
+
+91'567
+
 3
+
+107'252
+
+104'571
+
+101'889
+
+96'527
+
 4
+
+114'522
+
+111'659
+
+108'796
+
+103'070
+
 5
+
+117'902
+
+114'954
+
+112'007
+
+106'112
+
 6
+
+123'540
+
+120'452
+
+117'363
+
+111'186
+
 7
+
+125'920
+
+122'772
+
+119'624
+
+113'328
+
 8
+
+128'177
+
+124'973
+
+121'768
+
+115'359
+
 9
+
+129'305
+
+126'072
+
+122'840
+
+116'375
+
 10
+
+130'191
+
+126'936
+
+123'681
+
+117'172
+
 11
+
+139'600
+
+136'110
+
+132'620
+
+125'640
+
 12
+
+141'860
+
+138'314
+
+134'767
+
+127'674
+
 13
+
+144'120
+
+140'517
+
+136'914
+
+129'708
+
 14
+
+146'379
+
+142'720
+
+139'060
+
+131'741
+
 15
+
+148'640
+
+144'924
+
+141'208
+
+133'776
+
 16
+
+155'418
+
+151'533
+
+147'647
+
+139'876
+
 17
+
+157'987
+
+154'037
+
+150'088
+
+142'188
+
 18
+
+159'118
+
+155'140
+
+151'162
+
+143'206
+
 19
+
+159'940
+
+155'942
+
+151'943
+
+143'946
+
 20
+
+161'674
+
+157'632
+
+153'590
+
+145'507
+
 21
+
+162'279
+
+158'222
+
+154'165
+
+146'051
+
 22
+
+162'885
+
+158'813
+
+154'741
+
+146'597
+
 23
+
+163'490
+
+159'403
+
+155'316
+
+147'141
+
 24
+
+164'096
+
+159'994
+
+155'891
+
+147'686
+
 25
+
+164'699
+
+160'582
+
+156'464
+
+148'229
+
 26
+
+165'306
+
+161'173
+
+157'041
+
+148'775
+
 27
+
+165'910
+
+161'762
+
+157'615
+
+149'319
+
 28
+
+166'516
+
+162'353
+
+158'190
+
+149'864
+
 29
+
+167'120
+
+162'942
+
+158'764
+
+150'408
+
 30
+
+167'727
+
+163'534
+
+159'341
+
+150'954
+
 31
+
+168'331
+
+164'123
+
+159'914
+
+151'498
+
 32
+
+168'936
+
+164'713
+
+160'489
+
+152'042
+
 33
+
+169'540
+
+165'302
+
+161'063
+
+152'586
+
 34
+
+170'147
+
+165'893
+
+161'640
+
+153'132
+
 35
+
+170'751
+
+166'482
+
+162'213
+
+153'676
+
 36
+
+171'357
+
+167'073
+
+162'789
+
+154'221
+
 37
+
+171'963
+
+167'664
+
+163'365
+
+154'767
+
 38
+
+172'568
+
+168'254
+
+163'940
+
+155'311
+
 39
 
-94'343
-99'746
-105'149
-112'276
-115'590
-121'118
-123'451
-125'664
-126'770
-127'638
-136'863
-139'078
-141'294
-143'509
-145'725
-152'371
-154'889
-155'998
-156'804
-158'504
-159'097
-159'691
-160'284
-160'878
-161'470
-162'065
-162'657
-163'251
-163'843
-164'438
-165'030
-165'624
-166'216
-166'811
-167'403
-167'997
-168'591
-169'184
-169'778
-170'370
+173'174
 
-91'984
-97'252
-102'520
-109'469
-112'700
-118'090
-120'365
-122'522
-123'601
-124'447
-133'441
-135'601
-137'762
-139'921
-142'082
-148'562
-151'017
-152'098
-152'884
-154'541
-155'120
-155'699
-156'277
-156'856
-157'433
-158'013
-158'591
-159'170
-159'747
-160'327
-160'904
-161'483
-162'061
-162'641
-163'218
-163'797
-164'376
-164'954
-165'534
-166'111
+168'845
 
-89'626
-94'759
-99'892
-106'662
-109'811
-115'062
-117'278
-119'381
-120'432
-121'256
-130'020
-132'124
-134'229
-136'334
-138'439
-144'752
-147'145
-148'198
-148'964
-150'579
-151'142
-151'706
-152'270
-152'834
-153'397
-153'962
-154'524
-155'088
-155'651
-156'216
-156'779
-157'343
-157'905
-158'470
-159'033
-159'597
-160'161
-160'725
-161'289
-161'852
+164'515
 
-84'909
-89'771
-94'634
-101'048
-104'031
-109'006
-111'106
-113'098
-114'093
-114'874
-123'177
-125'170
-127'165
-129'158
-131'153
-137'134
-139'400
-140'398
-141'124
-142'654
-143'187
-143'722
-144'256
-144'790
-145'323
-145'859
-146'391
-146'926
-147'459
-147'994
-148'527
-149'062
-149'594
-150'130
-150'663
-151'197
-151'732
-152'266
-152'800
-153'333
+155'857
 
 40
 
-Gemäss RRB-2021-548 vom 14. Dezember 2021
+173'777
+
+169'433
+
+165'088
+
+156'399
+
+Laufbahnstufe
+
+Gemäss RRB-2022-520 vom 13. Dezember 2022
