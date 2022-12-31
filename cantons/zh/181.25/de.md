@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "181.25"
-title: "Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen"
+title: "Verordnung über die Entschädigungen an Mitglieder landeskirchlicher Behörden, Organe und Kommissionen"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/181.25-087.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/181.25-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen (Entschädigungsreglement)
+Verordnung über die Entschädigungen an Mitglieder landeskirchlicher Behörden, Organe und Kommissionen (Entschädigungsverordnung)[^1]
 
-(vom 20. März 2007)[^1]
+(vom 20. März 2007)[^2]
 
 Die Kirchensynode,
 
-gestützt auf Art. 214 lit. h der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 17. März 2009[^2] und § 65 Abs. 2 der Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 11. Mai 2010 (PVO)[^3][^4]
+gestützt auf Art. 214 lit. h der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 17. März 2009[^3] und § 65 Abs. 2 der Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 11. Mai 2010 (PVO)[^4][^5]
 
 beschliesst:
 
@@ -24,7 +24,7 @@ beschliesst:
 
 ###### § 1 Entschädigungen
 
-Die Entschädigungen für Sitzungen, Abordnungen, Beauftragungen und Reisekosten betragen, soweit dieses Reglement keine Abweichungen enthält:
+Die Entschädigungen für Sitzungen, Abordnungen, Beauftragungen und Reisekosten betragen, soweit diese Verordnung keine Abweichungen enthält[^1]:
 
 | a. Sitzungen: |  |
 |---|---|
@@ -107,79 +107,107 @@ Fraktionspräsidentinnen und Fraktionspräsidenten erhalten für ihre Arbeit sow
 
 # 3. Landeskirchliche Rekurskommission
 
-###### § 12[^5] Besondere Entschädigungen
+###### § 12[^1] Besondere Entschädigungen
 
-<sup>1</sup> Die Mitglieder der landeskirchlichen Rekurskommission erhalten für die Behandlung von Rekursfällen neben den Entschädigungen gemäss § 1 lit. a und c:
+Die Mitglieder der Landeskirchlichen Rekurskommission erhalten für die Behandlung von Rekursfällen neben den Entschädigungen gemäss § 1 lit. a und c:
 
-- Zulage für die persönliche Vorbereitungsarbeit (Akten- und Rechtsstudium), pro Fall Fr. 135
-- Referatsentschädigung, pro Referat Fr. 440
-- Sitzungsprotokoll Fr. 165
-- Ausfertigung des Rekursentscheids, pro Entscheid Fr. 165
+- Verfahrensleitung, Ausarbeitung von Referaten und Entscheiden sowie persönliche Vorbereitungszeit (Akten- und Rechtsstudium), einschliesslich Büro-infrastrukturkosten, pro Stunde Fr. 110
+- Erstellung des Sitzungsprotokolls Fr. 160
+- Ausfertigung des Rekursentscheids, pro Entscheid Fr. 160
 
-<sup>2</sup> Die Geschäftsleitung der Rekurskommission kann bei umfangreicheren Fällen die Entschädigungen gemäss Abs. 1 auf höchstens den vierfachen Betrag erhöhen.
+###### § 12a[^6] Präsidium
 
-###### § 12a[^6] Sekretariatsentschädigung
+Die Präsidentin oder der Präsident der Rekurskommission erhält neben den Entschädigungen gemäss §§ 1 lit. a und c, 12, 12 b und 12 c für die Erfüllung der mit dem Amt verbundenen Aufgaben eine jährliche Pauschale von Fr. 1000.
+
+###### § 12b[^7] Sekretariatsentschädigung
 
 Die Mitglieder der landeskirchlichen Rekurskommission erhalten neben den Entschädigungen gemäss §§ 1 und 12 eine Entschädigung von Fr. 50 pro Stunde für umfangreichere Sekretariatsarbeiten.
 
-###### § 12b[^6] Auslagenersatz
+###### § 12c[^7] Auslagenersatz
 
 Ausgewiesene Auslagen, namentlich für Büromaterialien, Porti und Telefonspesen, werden aufgrund jährlicher Abrechnungen vergütet.
 
 # 4. Kirchenrat
 
-###### § 13[^4] Mitglieder des Kirchenrates
+###### § 13[^5] Mitglieder des Kirchenrates
 
-<sup>1</sup> Die Mitglieder des Kirchenrates beziehen einen Lohn gemäss § 65 Abs. 1 PVO[^3].
+<sup>1</sup> Die Mitglieder des Kirchenrates beziehen einen Lohn gemäss § 65 Abs. 1 PVO[^4].
 
 <sup>2</sup> Der Lohn des Kirchenratspräsidenten oder der Kirchenratspräsidentin entspricht dem Maximum des oberen Bereichs der Lohnklasse 21, jener der weiteren Mitglieder des Kirchenrates dem Maximum des oberen Bereichs der Lohnklasse 19.
 
 <sup>3</sup> Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
 
-§§ 14 und 15.[^7]
+###### § 14[^6] Abgangsentschädigung – a. Anspruch
+
+<sup>1</sup> Die Mitglieder des Kirchenrates haben bei Nichtwiederwahl für eine weitere Amtsdauer Anspruch auf eine Abgangsentschädigung, sofern sie bei der Beendigung des Amtes das Altersjahr, das den Anspruch auf eine Altersrente der Alters- und Hinterlassenenversicherung begründet, noch nicht vollendet haben.
+
+<sup>2</sup> Mitglieder des Kirchenrates, die ihr Amt nach weniger als vier Jahren gemäss Abs. 1 beenden, haben Anspruch auf die halbe Abgangsentschädigung gemäss § 15.
+
+<sup>3</sup> Kein Anspruch auf eine Abgangsentschädigung besteht bei Beendigung des Amtes:
+
+- a. invaliditätshalber, altershalber oder bei vorzeitigem Altersrücktritt,
+- b. aufgrund einer schweren Amtspflichtverletzung oder einer rechtskräftigen Verurteilung wegen eines Verbrechens.
+
+###### § 15[^6] b. Bemessung
+
+<sup>1</sup> Die Abgangsentschädigung wird in Monatsbetreffnissen berechnet. Als Monatsbetreffnis gilt ein Zwölftel des Jahres-Bruttolohns im Zeitpunkt der Beendigung des Amtes zuzüglich der ständigen Zulagen. Eine später eintretende Teuerung wird nicht berücksichtigt.
+
+<sup>2</sup> Die Abgangsentschädigung beträgt sechs Monatsbetreffnisse.
+
+###### § 15a[^6] c. Kürzung
+
+<sup>1</sup> Erzielt das berechtigte Mitglied des Kirchenrates während der Dauer des Anspruchs auf eine Abgangsentschädigung aus einer beruflichen oder amtlichen Tätigkeit ein Einkommen, wird die Abgangsentschädigung gekürzt, wenn diese Tätigkeit und das bisherige Pensum als Mitglied des Kirchenrates zusammen ein volles Pensum übersteigen. Die Abgangsentschädigung wird um so viel gekürzt, wie ein volles Pensum überschritten wird.
+
+<sup>2</sup> Mitglieder des Kirchenrates, die eine Abgangsentschädigung erhalten, sind verpflichtet, den Kirchenrat über das während der Dauer des Anspruchs auf eine Abgangsentschädigung aus beruflichen und amtlichen Tätigkeiten erzielte Einkommen zu informieren.
 
 ###### § 16 Kirchenrätliche Kommissionen
 
 Die Mitglieder kirchenrätlicher Kommissionen erhalten die Entschädigungen gemäss § 1.
 
-# 5. Bezirkskirchenpflege, Dekanat und Diakonatskapitelspräsidium
+# 5. Organe der kirchlichen Bezirke[^1]
 
-###### § 17 Bezirkskirchenpflege – a. Entschädigungen
+###### § 17[^1] Bezirkskirchenpflegen – a. Entschädigungen
 
 <sup>1</sup> Die Mitglieder der Bezirkskirchenpflegen erhalten für Visitationen und Sitzungen die Entschädigungen gemäss § 1.
 
-<sup>2</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt[^8]
+<sup>2</sup> Mitglieder von Bezirkskirchenpflegen, die über eine Universitäts- oder Fachhochschulstudium in Rechtswissenschaft verfügen und als Referentin oder Referent Rekursfälle oder Aufsichtsbeschwerden behandeln, erhalten neben den Entschädigungen gemäss § 1 lit. a und c:
+
+- Verfahrensleitung, persönliche Vorbereitungszeit sowie Ausarbeitung von Referaten und Entscheiden (Akten- und Rechtsstudium), pro Stunde Fr. 85
+- Ausfertigung des Entscheids, pro Entscheid Fr. 160
+
+<sup>3</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt[^8]
 
 - a. für Bezirkskirchenpflegen mit 5 Mitgliedern Fr. 7000,
 - b. für Bezirkskirchenpflegen mit 7 Mitgliedern Fr. 10 000,
 - c. für Bezirkskirchenpflegen mit 9 Mitgliedern Fr. 14 000,
 - d. für Bezirkskirchenpflegen mit 11 und mehr Mitgliedern Fr. 20 000.
 
-<sup>3</sup> Die Bezirkskirchenpflege entscheidet zu Beginn jeder Amtsdauer über die Aufteilung der Pauschale. Sie meldet den Verteilerschlüssel dem Kirchenrat.
+<sup>4</sup> Die Bezirkskirchenpflege entscheidet zu Beginn jeder Amtsdauer über die Aufteilung der Pauschale. Sie meldet den Verteilerschlüssel dem Kirchenrat.
 
 ###### § 18 b. Auslagenersatz
 
 Ausgewiesene Auslagen, namentlich für Büromaterialien und Telefonspesen, werden aufgrund jährlicher Abrechnungen vergütet.
 
-###### § 19 Dekanat, Diakonatskapitelspräsidium
+###### § 19[^1] Kapitel
 
-Der Kirchenrat regelt die Entschädigungen und den Auslagenersatz für Dekaninnen und Dekane, Vizedekaninnen und Vizedekane, Präsidentinnen und Präsidenten sowie Vizepräsidentinnen und Vizepräsidenten der Diakonatskapitel.
+Der Kirchenrat regelt die Entschädigungen und den Auslagenersatz für Dekaninnen, Dekane, Vizedekaninnen und Vizedekane sowie Präsidentinnen, Präsidenten, Vizepräsidentinnen und Vizepräsidenten der Diakonats-, Kirchenmusik- und Katechetikkapitel.
 
 # 6. Schlussbestimmungen
 
-###### § 20 Revision
+###### § 20[^1] Revision
 
-Änderungen dieses Reglements werden von der Kirchensynode beschlossen. Sie setzen einen gemeinsamen Antrag des Büros der Kirchensynode und des Kirchenrates voraus.
+Änderungen dieser Verordnung werden von der Kirchensynode beschlossen. Soweit sie die Entschädigungen der Kirchensynode betreffen, setzen sie einen gemeinsamen Antrag des Büros der Kirchensynode und des Kirchenrates voraus.
 
 ###### § 21 Inkrafttreten
 
 Dieses Reglement tritt auf den 15. Juni 2007 in Kraft und ersetzt das Entschädigungsreglement vom 31. März 1992.
 
-[^1]: OS 62, 110.
-[^2]: LS 181.10.
-[^3]: LS 181.40.
-[^4]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
-[^5]: Fassung gemäss B vom 25. November 2014 (OS 69, 602; ABl 2014-11-28). In Kraft seit 1. Januar 2015.
-[^6]: Eingefügt durch B vom 25. November 2014 (OS 69, 602; ABl 2014-11-28). In Kraft seit 1. Januar 2015.
-[^7]: Aufgehoben durch B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
+[^1]: Fassung gemäss B vom 28. Juni 2022 (OS 77, 529; ABl 2022-09-23). In Kraft seit 1. Januar 2023.
+[^2]: OS 62, 110.
+[^3]: LS 181.10.
+[^4]: LS 181.40.
+[^5]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
+[^6]: Eingefügt durch B vom 28. Juni 2022 (OS 77, 529; ABl 2022-09-23). In Kraft seit 1. Januar 2023.
+[^7]: Nummerierung gemäss B vom 28. Juni 2022 (OS 77, 529; ABl 2022-09-23). In Kraft seit 1. Januar 2023.
 [^8]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Januar 2012.
+[^9]: Obsolet.
