@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II E/2/1"
 title: "Korporationsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20E/2/1/versions/2071/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20E/2/1/versions/2385/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Korporationsverordnung
 
 (KorpV)
 
-Vom 23.05.2017 (Stand 01.01.2019)
+Vom 23.05.2017 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ erlässt:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für die privatrechtlichen und öffentlich-rechtlichen Korporationen des kantonalen Rechts im Sinne der Artikel 59 und 703 des Schweizerischen Zivilgesetzbuches[^3] bzw. der Artikel 34 ff. und 161 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^4]. Für diese gilt das Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden[^5] nicht.
+<sup>1</sup> Diese Verordnung gilt für die privatrechtlichen und öffentlich-rechtlichen Korporationen des kantonalen Rechts im Sinne der Artikel 59 und 703 des Schweizerischen Zivilgesetzbuches[^3] bzw. der Artikel 34 ff. und 161 ff. des Einführungsgesetzes zum Zivilgesetzbuch[^4]. \*
 
 <sup>2</sup> Sie regelt das Aufsichts- und das Genehmigungsverfahren.
 
@@ -84,7 +84,7 @@ erlässt:
 - a. Weisungen an die Korporation oder an die Revisionsstelle erteilt;
 - b. Beschlüsse der Korporation ändert, aufhebt oder ersatzweise an deren Stelle fasst;
 - c. Organe der Korporation abberuft und interimistische Verwaltungen einsetzt;
-- d. die Vollstreckung von Entscheiden und Verfügungen im Sinne von Artikel 130 des Verwaltungsrechtspflegegesetzes[^6] durchsetzt.
+- d. die Vollstreckung von Entscheiden und Verfügungen im Sinne von Artikel 130 des Verwaltungsrechtspflegegesetzes[^5] durchsetzt.
 
 <sup>2</sup> Die Kosten für Anordnungen gemäss Absatz 1 oder weiterer allenfalls notwendiger Massnahmen gehen grundsätzlich zulasten der Korporation.
 
@@ -113,8 +113,8 @@ erlässt:
 <sup>4</sup> Ausserordentliche Aufwendungen werden wie folgt verrechnet:
 
 - a. Mahnungen einfach:
-- b. Bekanntgabe von Daten (Art. 8 Abs. 2), pro Datensatz:
-- c. Erstellen von Fotokopien (je Kopie):
+- b. \* Bekanntgabe von Daten (Art. 8 Abs. 2), je Datensatz:
+- c. \* Erstellen von Fotokopien, je Kopie:
 - d. Spesen und Barauslagen:
 
 SBE 2017 07
@@ -128,20 +128,25 @@ SBE 2017 07
 | 04.12.2018 | 01.01.2019 | Art. 4 Abs. 3 | eingefügt | SBE 2018 47 |
 | 04.12.2018 | 01.01.2019 | Art. 8 | Sachüberschrift geänd. | SBE 2018 47 |
 | 04.12.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | SBE 2018 47 |
+| 06.12.2022 | 01.01.2023 | Art. 1 Abs. 1 | geändert | SBE 2022 57 |
+| 06.12.2022 | 01.01.2023 | Art. 10 Abs. 4, b. | geändert | SBE 2022 57 |
+| 06.12.2022 | 01.01.2023 | Art. 10 Abs. 4, c. | geändert | SBE 2022 57 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2017 | 01.07.2017 | Erstfassung | SBE 2017 07 |
+| Art. 1 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | SBE 2022 57 |
 | Art. 4 | 04.12.2018 | 01.01.2019 | Sachüberschrift geänd. | SBE 2018 47 |
 | Art. 4 Abs. 3 | 04.12.2018 | 01.01.2019 | eingefügt | SBE 2018 47 |
 | Art. 8 | 04.12.2018 | 01.01.2019 | Sachüberschrift geänd. | SBE 2018 47 |
 | Art. 8 Abs. 1 | 04.12.2018 | 01.01.2019 | geändert | SBE 2018 47 |
+| Art. 10 Abs. 4, b. | 06.12.2022 | 01.01.2023 | geändert | SBE 2022 57 |
+| Art. 10 Abs. 4, c. | 06.12.2022 | 01.01.2023 | geändert | SBE 2022 57 |
 
 [^1]: GS II E/2
 [^2]: GS II A/3/2
 [^3]: SR 210
 [^4]: GS III B/1/1
-[^5]: GS VI A/1/2
-[^6]: GS III G/1
+[^5]: GS III G/1
