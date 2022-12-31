@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.111"
 title: "Verordnung über die bernischen Landeskirchen"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/213815/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24145"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les Eglises nationales bernoises (OEgN)
-du 24.04.2019 (état au 01.03.2021)
+du 24.04.2019 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 37 de la loi du 21 mars 2018 sur les Eglises nationales bernoises (loi
@@ -179,7 +179,7 @@ Elles communiquent aux paroisses et aux paroisses générales, mensuellement ou 
 celles-ci ont besoin pour la tenue du registre de leurs membres et du registre
 des votants. Elles leur fournissent notamment les numéros d’assuré au sens
 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants
-(LAVS)1).
+(LAVS)3).
 Art. 13
 Indemnité pour la tenue du registre
 1
@@ -205,7 +205,7 @@ Toute personne qui entend sortir d’une Eglise nationale est tenue de l’indiq
 
 La déclaration de sortie doit être adressée au conseil de paroisse ou à un service que ce dernier aura désigné à cet effet.
 
-1)
+3)
 
 RS 831.10
 
@@ -265,14 +265,14 @@ fonde sur
 a
 
 l’arrêté du Grand Conseil du 6 juin 2012 concernant la circonscription des
-paroisses réformées évangéliques du canton de Berne (état au 31 décembre 2019)1),
+paroisses réformées évangéliques du canton de Berne (état au 31 décembre 2019)4),
 b
 l’arrêté du Grand Conseil du 6 juin 2012 concernant la circonscription des
 paroisses catholiques romaines du canton de Berne (état au 31 décembre
-2019)2),
+2019)5),
 c
 l’arrêté du Grand Conseil du 6 juin 2012 concernant la circonscription des
-paroisses catholiques chrétiennes du canton de Berne (état au 31 décembre 2019)3).
+paroisses catholiques chrétiennes du canton de Berne (état au 31 décembre 2019)6).
 2
 La mise à jour des géodonnées de base a lieu au cas par cas par la voie d’un
 arrêté du Conseil-exécutif approuvant l’adaptation des limites paroissiales. L'arrêté est porté à la connaissance des Eglises nationales concernées.
@@ -300,9 +300,9 @@ le domicile se trouve dans la partie germanophone du canton et sur le territoire
 d’une paroisse francophone ou bilingue selon l’annexe 1 peuvent faire partie
 soit de cette dernière, soit de la paroisse germanophone dans laquelle se situe
 leur domicile.
-1)
-2)
-3)
+4)
+5)
+6)
 
 RSB 411.21
 RSB 411.31
@@ -390,7 +390,7 @@ Art. 27
 1
 Les droits d’accès et l’étendue de l’accès des paroisses et paroisses générales aux données de la plate-forme des systèmes des registres communaux
 (plate-forme GERES) sont régis par l’ordonnance du 20 janvier 2021 sur la
-plate-forme des systèmes des registres communaux (O GERES)1). *
+plate-forme des systèmes des registres communaux (O GERES)7). *
 
 8 Subventions cantonales pour les prestations d’intérêt général
 Art. 28
@@ -399,7 +399,7 @@ Prestations d’intérêt général
 Les prestations d’intérêt général au sens de l'article 31 LEgN sont les prestations des Eglises nationales qui servent le bien commun et sont offertes à toute
 personne.
 
-1)
+7)
 
 RSB 152.051
 
@@ -467,7 +467,7 @@ Volume des prestations reconnues d’intérêt général
 1
 Le délégué ou la déléguée aux affaires ecclésiastiques et religieuses discute
 avec les Eglises nationales de l’ensemble des prestations reconnues d’intérêt
-général par le canton que chacune d’elles a fournies, puis met au net son éva luation des comptes rendus avant d’en soumettre le résultat à l’approbation de
+général par le canton que chacune d’elles a fournies, puis met au net son évaluation des comptes rendus avant d’en soumettre le résultat à l’approbation de
 la Direction de l’intérieur et de la justice.
 2
 
@@ -487,7 +487,7 @@ l’intérieur et de la justice.
 2
 
 Si le délégué ou la déléguée aux affaires ecclésiastiques et religieuses et les
-Eglises nationales ne parviennent pas à s’entendre sur le montant de la subvention ou que la Direction de l’intérieur et de la justice n’approuve pas le mon tant négocié, cette dernière poursuit les négociations à cet égard avec les
+Eglises nationales ne parviennent pas à s’entendre sur le montant de la subvention ou que la Direction de l’intérieur et de la justice n’approuve pas le montant négocié, cette dernière poursuit les négociations à cet égard avec les
 Eglises nationales puis décide, à la fin de la quatrième année de la période de
 subventionnement au plus tard, de la proposition relative au montant de la subvention qu’elle soumet au Conseil-exécutif.
 3
@@ -583,7 +583,7 @@ des contrats de travail avec les ecclésiastiques qu'elles reprennent.
 
 Il ou elle conserve l'ensemble des données concernant le personnel pendant
 cinq ans à compter du transfert des contrats de travail, puis les détruit (art. 6,
-al. 3 de l'ordonnance du 18 mai 2005 sur le personnel, OPers) 1).
+al. 3 de l'ordonnance du 18 mai 2005 sur le personnel, OPers)8).
 Art. 41
 Abrogation d’actes législatifs
 1
@@ -592,21 +592,21 @@ Les actes législatifs suivants sont abrogés:
 2.
 3.
 
-1)
-2)
-3)
-4)
+8)
 
 ordonnance du 19 octobre 1994 sur la constatation de l'appartenance à
-une Eglise nationale2),
+une Eglise nationale9),
 ordonnance du 21 novembre 2012 concernant l'appartenance à une paroisse réformée évangélique de langue française dans les régions de
-langue allemande3),
-ordonnance du 22 septembre 1976 sur l'appartenance à la Paroisse catholique romaine de langue française de Berne et environs 4),
+langue allemande10),
+ordonnance du 22 septembre 1976 sur l'appartenance à la Paroisse catholique romaine de langue française de Berne et environs11),
 
 RSB 153.011.1
 RSB 410.141
+10)
 RSB 411.211
+11)
 RSB 411.324.12
+9)
 
 13
 
@@ -616,9 +616,9 @@ RSB 411.324.12
 
 ordonnance du 24 avril 2013 sur les rapports de travail des stagiaires de
 l’Eglise réformée évangélique et de l’Eglise catholique chrétienne (ordonnance sur les rapports de travail des stagiaires au sein de l’Eglise,
-ORSE)1),
+ORSE)12),
 ordonnance du 19 octobre 1994 concernant les indemnités versées aux
-communes pour la tenue des registres ecclésiastiques2).
+communes pour la tenue des registres ecclésiastiques13).
 
 5.
 
@@ -630,14 +630,14 @@ jusqu'au transfert des contrats de travail de ces derniers à un autre employeur
 a
 
 ordonnance du 9 novembre 2005 sur le perfectionnement et le congé de
-formation des ecclésiastiques des Eglises nationales3),
+formation des ecclésiastiques des Eglises nationales14),
 b
 ordonnance du 19 octobre 2011 sur les rapports de travail des titulaires
-de poste d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA)4),
+de poste d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA)15),
 c
 ordonnance du 10 septembre 2008 concernant les indemnités versées
 lors de suppléances pour l'exercice de fonctions pastorales (ordonnance
-sur les indemnités de suppléances; OlSup)5).
+sur les indemnités de suppléances; OlSup)16).
 2
 L'abrogation des ordonnances énumérées à l'alinéa 1 doit être officiellement
 publiée.
@@ -650,32 +650,32 @@ b
 c
 
 ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels
-(OReg)6),
-ordonnance du 18 mai 2005 sur le personnel (OPers) 7),
+(OReg)17),
+ordonnance du 18 mai 2005 sur le personnel (OPers)18),
 ordonnance du 5 novembre 1997 sur la préservation des bases naturelles
-de la vie et des paysages (OPBNP)8).
+de la vie et des paysages (OPBNP)19).
 
 Art. 44
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2020.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
+12)
 
 RSB 414.312
 RSB 415.11
+14)
 RSB 414.111
+15)
 RSB 414.311
+16)
 RSB 414.522
+17)
 RSB 152.051
+18)
 RSB 153.011.1
+19)
 RSB 910.112
+13)
 
 410.111
 
@@ -882,7 +882,7 @@ Bümpliz, paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Johann
 7 * Bolligen
 8 * Frauenkappelen
 9 * Gerzensee
-10 * Grafenried
+10 * Grafenried-Limpach
 11 * Grosshöchstetten
 12 * Guggisberg
 13 * Jegenstorf-Urtenen
@@ -893,7 +893,7 @@ Bümpliz, paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Johann
 18 * Köniz
 19 * Konolfingen
 20 * Laupen
-21 * Limpach
+21 * …
 22 * Linden
 23 * Meikirch
 24 * Mühleberg
@@ -1094,8 +1094,10 @@ Art. A2-4 Région administrative de Berne-Mittelland
 L'arrondissement administratif de Berne-Mittelland comprend les paroisses
 suivantes: *
 1 * Paroisse générale de Berne et environs, composée de douze paroisses:
-Dreifaltigkeit, Bern; Sankt Marien, Bern; Sankt Antonius, Bern; Sankt
-Mauritius, Bern; Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb; Sankt Franziskus, Zollikofen; Sankt Josef, Köniz; Sankt Michael, Wabern; paroisse de langue française de Berne et environs
+Dreifaltigkeit, Bern; Sankt Marien, Bern; Bern-West, Bern; Bruderklaus,
+Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb;
+Sankt Franziskus, Zollikofen; Sankt Josef, Köniz; Sankt Michael, Wabern;
+paroisse de langue française de Berne et environs
 2 * Konolfingen
 3 * Münsingen
 4–11 *
@@ -1139,19 +1141,19 @@ Art. A3-1 Paroisses
 1
 Les paroisses catholiques chrétiennes sont les suivantes:
 1
-Bern
-2 * Bienne
-3 * Saint-Imier
-
-410.111
+2*
+3*
 4
 
-22
-
+Bern
+Bienne
+Saint-Imier
 Thun
 
+410.111
 Berne, le 24 avril 2019
 
+22
 Au nom du Conseil-exécutif,
 le président: Neuhaus
 le chancelier: Auer
@@ -1423,6 +1425,8 @@ Décision
 06.11.2019
 06.11.2019
 20.01.2021
+23.11.2022
+23.11.2022
 
 24
 Entrée en vigueur
@@ -1468,6 +1472,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.03.2021
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -1517,6 +1523,8 @@ Art. A2-5 al. 3
 Art. A3-1 al. 1, 2
 Art. A3-1 al. 1, 3
 Art. 27 al. 1
+Art. A1-4 al. 1, 10
+Art. A1-4 al. 1, 21
 
 introduit
 introduit
@@ -1560,6 +1568,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
 
 19-068
 19-068
@@ -1603,10 +1613,32 @@ modifié
 19-068
 19-068
 21-006
+22-108
+22-108
 
 25
+Décision
+23.11.2022
 
 410.111
+Entrée en vigueur
+01.01.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A2-4 al. 1, 1
+
+modifié
+
+22-108
+
+410.111
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -1638,6 +1670,7 @@ Art. A1-4 al. 1, 7
 Art. A1-4 al. 1, 8
 Art. A1-4 al. 1, 9
 Art. A1-4 al. 1, 10
+Art. A1-4 al. 1, 10
 Art. A1-4 al. 1, 11
 Art. A1-4 al. 1, 12
 Art. A1-4 al. 1, 13
@@ -1649,11 +1682,10 @@ Art. A1-4 al. 1, 18
 Art. A1-4 al. 1, 19
 Art. A1-4 al. 1, 20
 Art. A1-4 al. 1, 21
+Art. A1-4 al. 1, 21
 Art. A1-4 al. 1, 22
 Art. A1-4 al. 1, 23
 Art. A1-4 al. 1, 24
-Art. A1-4 al. 1, 25
-Art. A1-4 al. 1, 26
 
 24.04.2019
 20.01.2021
@@ -1680,6 +1712,7 @@ Art. A1-4 al. 1, 26
 06.11.2019
 06.11.2019
 06.11.2019
+23.11.2022
 06.11.2019
 06.11.2019
 06.11.2019
@@ -1691,8 +1724,7 @@ Art. A1-4 al. 1, 26
 06.11.2019
 06.11.2019
 06.11.2019
-06.11.2019
-06.11.2019
+23.11.2022
 06.11.2019
 06.11.2019
 06.11.2019
@@ -1723,6 +1755,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1734,8 +1767,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
+01.01.2023
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1771,6 +1803,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -1780,8 +1813,7 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
+abrogé
 introduit
 introduit
 introduit
@@ -1811,6 +1843,7 @@ introduit
 19-068
 19-068
 19-068
+22-108
 19-068
 19-068
 19-068
@@ -1822,20 +1855,21 @@ introduit
 19-068
 19-068
 19-068
+22-108
 19-068
 19-068
 19-068
-19-068
-19-068
+
+27
 
 410.111
-
-26
 
 Elément
 
 Décision
 
+Art. A1-4 al. 1, 25
+Art. A1-4 al. 1, 26
 Art. A1-4 al. 1, 27
 Art. A1-4 al. 1, 28
 Art. A1-4 al. 1, 29
@@ -1864,6 +1898,7 @@ Art. A1-5 al. 3, 2
 Art. A1-5 al. 3, 5
 Art. A2-4 al. 1
 Art. A2-4 al. 1, 1
+Art. A2-4 al. 1, 1
 Art. A2-4 al. 1, 2
 Art. A2-4 al. 1, 3
 Art. A2-4 al. 1, 4
@@ -1877,7 +1912,6 @@ Art. A2-4 al. 1, 11
 Art. A2-4 al. 2
 Art. A2-5 al. 3
 Art. A3-1 al. 1, 2
-Art. A3-1 al. 1, 3
 
 06.11.2019
 06.11.2019
@@ -1908,6 +1942,8 @@ Art. A3-1 al. 1, 3
 06.11.2019
 06.11.2019
 06.11.2019
+06.11.2019
+23.11.2022
 06.11.2019
 06.11.2019
 06.11.2019
@@ -1953,6 +1989,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
+01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1990,6 +2028,8 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 abrogé
 introduit
 introduit
@@ -2000,16 +2040,16 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 
@@ -2043,6 +2083,7 @@ modifié
 19-068
 19-068
 19-068
+22-108
 19-068
 19-068
 19-068
@@ -2054,4 +2095,28 @@ modifié
 19-068
 19-068
 19-068
+19-068
+19-068
+
+410.111
+
+28
+
+Elément
+
+Décision
+
+Art. A3-1 al. 1, 3
+
+06.11.2019
+
+Entrée en vigueur
+01.01.2020
+
+Modification
+
+Référence ROB
+
+modifié
+
 19-068
