@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)"
 short: "LAVS"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20220101/it/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20220101-it-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20230101/it/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20230101-it-xml-15.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale <br>su l’assicurazione per la vecchiaia e per i superstiti
 
-(LAVS)**[^1]**
+(LAVS)[^1]
 
-del 20 dicembre 1946 (Stato 1° gennaio 2022)
+del 20 dicembre 1946 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -85,9 +85,9 @@ Possono aderire all’assicurazione:
 
 <sup>3</sup> Gli assicurati sono esclusi dall’assicurazione facoltativa se non forniscono le informazioni richieste o non pagano i contributi nel termine prescritto.
 
-<sup>4</sup> I contributi degli assicurati che esercitano un’attività lucrativa sono pari all’8,7 per cento del reddito determinante. Il contributo minimo è comunque di 826 franchi[^24] all’anno.[^25]
+<sup>4</sup> I contributi degli assicurati che esercitano un’attività lucrativa sono pari all’8,7 per cento del reddito determinante. Il contributo minimo è comunque di 844 franchi[^24] all’anno.[^25]
 
-<sup>5</sup> Gli assicurati senza attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo è di 826 franchi[^26] all’anno. Il contributo massimo corrisponde a 25 volte il contributo minimo.[^27]
+<sup>5</sup> Gli assicurati senza attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo è di 844 franchi[^26] all’anno. Il contributo massimo corrisponde a 25 volte il contributo minimo.[^27]
 
 <sup>6</sup> Il Consiglio federale emana disposizioni completive sull’assicurazione facoltativa, disciplina segnatamente il termine e le modalità di adesione, di recesso e di esclusione. Disciplina inoltre la determinazione e la riscossione dei contributi, nonché la concessione delle prestazioni. Può adeguare alle particolarità dell’assicurazione facoltativa la durata dell’obbligo di pagare i contributi, come pure il calcolo e il computo dei contributi.
 
@@ -166,9 +166,9 @@ Il Consiglio federale può stabilire salari complessivi per i familiari che lavo
 
 ###### Art. 8[^43] Contributi sul reddito di un’attività lucrativa indipendente<br>1. Regola
 
-<sup>1</sup> Dal reddito di un’attività lucrativa indipendente è prelevato un contributo dell’8,1 per cento. Per il calcolo del contributo il reddito è arrotondato al multiplo di 100 franchi immediatamente inferiore. Se il reddito è inferiore a 57 400 franchi[^44], ma è almeno di 9600 franchi[^45] l’anno, il tasso del contributo è ridotto fino al 4,35 per cento secondo una tavola scalare stabilita dal Consiglio federale.
+<sup>1</sup> Dal reddito di un’attività lucrativa indipendente è prelevato un contributo dell’8,1 per cento. Per il calcolo del contributo il reddito è arrotondato al multiplo di 100 franchi immediatamente inferiore. Se il reddito è inferiore a 58 800 franchi[^44], ma è almeno di 9800 franchi[^45] l’anno, il tasso del contributo è ridotto fino al 4,35 per cento secondo una tavola scalare stabilita dal Consiglio federale.
 
-<sup>2</sup> Se il reddito annuo di un’attività lucrativa indipendente è uguale o inferiore a 9500 franchi[^46], l’assicurato deve pagare il contributo minimo di 413 franchi[^47] l’anno, salvo che tale importo sia già stato pagato sul suo salario determinante. In questo caso l’assicurato può chiedere che il contributo sul reddito dell’attività lucrativa indipendente sia riscosso al tasso più basso della tavola scalare.
+<sup>2</sup> Se il reddito annuo di un’attività lucrativa indipendente è uguale o inferiore a 9700 franchi[^46], l’assicurato deve pagare il contributo minimo di 422 franchi[^47] l’anno, salvo che tale importo sia già stato pagato sul suo salario determinante. In questo caso l’assicurato può chiedere che il contributo sul reddito dell’attività lucrativa indipendente sia riscosso al tasso più basso della tavola scalare.
 
 ###### Art. 9 2. Nozione e determinazione
 
@@ -199,7 +199,7 @@ Il Consiglio federale può adeguare all’indice delle rendite secondo l’artic
 
 ###### Art. 10[^56]
 
-<sup>1</sup> Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo è di 413 franchi[^57]; il contributo massimo corrisponde a 50 volte il contributo minimo. Gli assicurati che esercitano un’attività lucrativa e che, durante un anno civile, pagano contributi inferiori 413 franchi, incluso il contributo di un eventuale datore di lavoro, sono considerati persone senza attività lucrativa. Il Consiglio federale può aumentare l’importo limite in funzione delle condizioni sociali dell’assicurato per le persone che non esercitano durevolmente un’attività lucrativa a tempo pieno.[^58]
+<sup>1</sup> Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo è di 422 franchi[^57]; il contributo massimo corrisponde a 50 volte il contributo minimo. Gli assicurati che esercitano un’attività lucrativa e che, durante un anno civile, pagano contributi inferiori 422 franchi, incluso il contributo di un eventuale datore di lavoro, sono considerati persone senza attività lucrativa. Il Consiglio federale può aumentare l’importo limite in funzione delle condizioni sociali dell’assicurato per le persone che non esercitano durevolmente un’attività lucrativa a tempo pieno.[^58]
 
 <sup>2</sup>
 
@@ -585,7 +585,7 @@ Se deve essere fissata una nuova rendita di vecchiaia in seguito all’insorgere
 
 <sup>1</sup> Di regola ogni due anni all’inizio dell’anno civile, il Consiglio federale adegua le rendite ordinarie all’evoluzione dei prezzi e dei salari fissando, su proposta della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, un nuovo indice delle rendite.
 
-<sup>2</sup> L’indice delle rendite corrisponde alla media aritmetica dell’indice dei salari, determinato dalla Segreteria di Stato d’economia[^167], e dell’indice nazionale dei prezzi al consumo.
+<sup>2</sup> L’indice delle rendite corrisponde alla media aritmetica dell’indice dei salari, determinato dall’Ufficio federale di statistica[^167], e dell’indice nazionale dei prezzi al consumo.
 
 <sup>3</sup> Il Consiglio federale propone, secondo la situazione finanziaria dell’assicurazione, di modificare il rapporto fra i due valori degli indici menzionati nel capoverso 2.
 
@@ -615,7 +615,7 @@ Sono applicabili le disposizioni seguenti:
 
 <sup>4</sup> L’importo minimo è pagato fino a un reddito annuo medio determinante uguale a dodici volte il suo ammontare e l’importo massimo a partire da un reddito annuo medio determinante uguale o superiore a settantadue volte l’importo minimo.
 
-<sup>5</sup> L’importo minimo della rendita completa di vecchiaia di 1195 franchi corrisponde a un indice delle rendite di 217,3 punti.[^171]
+<sup>5</sup> L’importo minimo della rendita completa di vecchiaia di 1225 franchi corrisponde a un indice delle rendite di 222,7 punti.[^171]
 
 ###### Art. 35[^172] 2. Somma delle due rendite per coniugi
 
@@ -1705,9 +1705,9 @@ Allegato
 [^21]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
 [^22]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
 [^23]: Nuovo testo giusta il n. I 3 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
-[^24]: Nuovi importi giusta l’art. 2 cpv. 2 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
+[^24]: Nuovo importo giusta l’art. 2 cpv. 2 dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
 [^25]: Nuovo testo giusta il n. I 5 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
-[^26]: Nuovi importi giusta l’art. 2 cpv. 2 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
+[^26]: Nuovo importo giusta l’art. 2 cpv. 2 dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
 [^27]: Nuovo testo giusta il n. I 5 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^28]: Il termine «contributo» è stato sostituito al termine «quota» dal n. II cpv. 1 della LF del 19 giu. 1959, a contare dal 1° gen. 1960 (RU 1959 872; FF 1958 975).
 [^29]: Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466 FF 1990 II 1).
@@ -1725,10 +1725,10 @@ Allegato
 [^41]: Nuovo testo giusta il n. I 5 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^42]: Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^43]: Nuovo testo giusta il n. I 5 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
-[^44]: Nuovo importo giusta l’art. 1 lett. a dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
-[^45]: Nuovo importo giusta l’art. 1 lett. b dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
-[^46]: Nuovo importo giusta l’art. 2 cpv. 1 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
-[^47]: Nuovo importo giusta l’art. 2 cpv. 2 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
+[^44]: Nuovo importo giusta l’art. 1 lett. a dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
+[^45]: Nuovo importo giusta l’art. 1 lett. b dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
+[^46]: Nuovo importo giusta l’art. 2 cpv. 1 dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
+[^47]: Nuovo importo giusta l’art. 2 cpv. 2 dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
 [^48]: Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^49]: Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 [^50]: Introdotta dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS) (RU 1996 2466; FF 1990 II 1). Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
@@ -1738,7 +1738,7 @@ Allegato
 [^54]: Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 [^55]: Introdotto dal n. I della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^56]: Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-[^57]: Nuovo contributo giusta l’art. 2 cpv. 2 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
+[^57]: Nuovo contributo giusta l’art. 2 cpv. 2 dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
 [^58]: Nuovo testo giusta il n. I 5 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^59]: Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^60]: Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
@@ -1848,11 +1848,11 @@ Allegato
 [^164]: Nuovo testo del per. giusta l’all. n. 3 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 [^165]: Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 [^166]: Introdotto dal n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-[^167]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo
+[^167]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1).
 [^168]: Nuovo testo giusta il n. I della LF del 13 dic. 1991, in vigore dal 1° gen. 1992 (RU 1992 1286; FF 1991 I 181).
 [^169]: Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 [^170]: Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-[^171]: Nuovo importo e livello dell’indice giusta gli art. 3 e 4 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2021 (RU 2020 4609).
+[^171]: Nuovo importo e livello dell’indice giusta gli art. 3 e 4 dell’O 23 del 12 ott. 2022 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2023 (RU 2022 604).
 [^172]: Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 [^173]: Introdotto dal n. I della LF del 19 dic. 1963 (RU 1964 277; FF 1963 1209). Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1). Vedi anche le disp. fin. di detta mod. alla fine del presente testo
 [^174]: Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
