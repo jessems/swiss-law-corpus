@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.1"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.1/versions/3397/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.1/versions/3452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbaugesetz
 
 (WBG)
 
-vom 17.05.2009 (Stand 01.10.2022)
+vom 17.05.2009 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -549,12 +549,17 @@ als Gesetz:[^7]
 
 <sup>1</sup> Ist ein Notentlastungsraum ausgeschieden, besteht
 
-- a)\* der Versicherungsschutz nach den Bestimmungen des Gesetzes über die Gebäudeversicherung[^28], wenn die verhältnismässigen und zumutbaren Massnahmen getroffen worden sind;
-- b) ein Anspruch auf Entschädigung nach dem Gesetz über die Kantonshilfskasse für nichtversicherbare Schäden bei Elementarereignissen.[^29]
+- a)\* für Schäden an Gebäuden der Versicherungsschutz nach den Bestimmungen des Gesetzes über die Gebäudeversicherung[^28], wenn die verhältnismässigen und zumutbaren Massnahmen getroffen worden sind;
+- b)\* für übrige Schäden, soweit sie nicht durch Dritte gedeckt werden, ein Anspruch auf Entschädigung durch den Kanton bei Hochwasser eines kantonalen Gewässers und durch die politischen Gemeinden bei Hochwasser eines Gemeindegewässers insbesondere für:
+  -  die Schadenbehebung;
+  -  die Instandstellung und Rekultivierung der beanspruchten Flächen;
+  -  aus dem Schadenfall resultierende Nutzungseinschränkungen.
+
+<sup>2</sup> Die Schätzungskommission nach dem Enteignungsgesetz vom 31. Mai 1984[^29] entscheidet über Entschädigungen nach Abs. 1 Bst. b dieser Bestimmung, wenn sich die Wasserbaupflichtigen mit dem Geschädigten nicht einigen können. Die Bestimmungen des Enteignungsgesetzes vom 31. Mai 1984[^30] werden sachgemäss angewendet.\*
 
 ###### Art. 59a\* Rückhalteräume
 
-<sup>1</sup> Ist ein Rückhalteraum ausgeschieden, werden die dinglich und die obligatorisch Berechtigten entschädigt für finanzielle Einbussen und allenfalls erforderliche Objektschutzmassnahmen. Das Enteignungsgesetz vom 31. Mai 1984[^30] wird im Übrigen sachgemäss angewendet.
+<sup>1</sup> Ist ein Rückhalteraum ausgeschieden, werden die dinglich und die obligatorisch Berechtigten entschädigt für finanzielle Einbussen und allenfalls erforderliche Objektschutzmassnahmen. Das Enteignungsgesetz vom 31. Mai 1984[^31] wird im Übrigen sachgemäss angewendet.
 
 <sup>2</sup> Im Schadenfall obliegen dem Wasserbaupflichtigen insbesondere:
 
@@ -562,9 +567,9 @@ als Gesetz:[^7]
 - b) Instandstellung und Rekultivierung der beanspruchten Flächen, einschliesslich der Kostentragung;
 - c) finanzielle Entschädigung für aus dem Schadenfall resultierende Nutzungseinschränkungen.
 
-<sup>3</sup> Die Schätzungskommission nach dem Enteignungsgesetz vom 31. Mai 1984[^31] entscheidet über Entschädigungen, wenn sich die Wasserbaupflichtigen mit dem Geschädigten nicht einigen können. Die Bestimmungen des Enteignungsgesetzes vom 31. Mai 1984[^32] werden sachgemäss angewendet.
+<sup>3</sup> Die Schätzungskommission nach dem Enteignungsgesetz vom 31. Mai 1984[^32] entscheidet über Entschädigungen, wenn sich die Wasserbaupflichtigen mit dem Geschädigten nicht einigen können. Die Bestimmungen des Enteignungsgesetzes vom 31. Mai 1984[^33] werden sachgemäss angewendet.
 
-<sup>4</sup> Für Schäden an Gebäuden besteht der Versicherungsschutz nach den Bestimmungen des Gesetzes über die Gebäudeversicherung[^33], wenn die verhältnismässigen und zumutbaren Massnahmen getroffen worden sind.
+<sup>4</sup> Für Schäden an Gebäuden besteht der Versicherungsschutz nach den Bestimmungen des Gesetzes über die Gebäudeversicherung[^34], wenn die verhältnismässigen und zumutbaren Massnahmen getroffen worden sind.
 
 <sup>5</sup> Die Rückhalteverpflichtung wird im Grundbuch angemerkt.
 
@@ -590,23 +595,23 @@ als Gesetz:[^7]
 
 <sup>1</sup> Strafurteile, die sich auf die kantonale Wasserbaugesetzgebung stützen, werden der zuständigen Stelle des Kantons mitgeteilt.
 
-###### Art. 63 [^34]
+###### Art. 63 [^35]
 
-###### Art. 64 [^35]
+###### Art. 64 [^36]
 
-###### Art. 65 [^36]
+###### Art. 65 [^37]
 
-###### Art. 66 [^37]
+###### Art. 66 [^38]
 
-###### Art. 67 [^38]
+###### Art. 67 [^39]
 
-###### Art. 68 [^39]
+###### Art. 68 [^40]
 
-###### Art. 69 [^40]
+###### Art. 69 [^41]
 
 ###### Art. 70 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Wasserbaugesetz vom 23. März 1969[^41] wird aufgehoben.
+<sup>1</sup> Das Wasserbaugesetz vom 23. März 1969[^42] wird aufgehoben.
 
 ###### Art. 71 Übergangsbestimmung
 
@@ -614,11 +619,11 @@ als Gesetz:[^7]
 
 ###### Art. 71a\* Übergangsbestimmungen des Nachtrags vom 13. April 2021 a) ordentliches Planverfahren
 
-<sup>1</sup> Auf wasserbauliche Massnahmen, die bei Vollzugsbeginn dieses Nachtrags nach Art. 22 des Wasserbaugesetzes vom 17. Mai 2009[^42] in der Fassung vor Vollzugsbeginn dieses Nachtrags bereits öffentlich aufgelegen sind, werden die Verfahrensvorschriften des bisherigen Rechts angewendet.
+<sup>1</sup> Auf wasserbauliche Massnahmen, die bei Vollzugsbeginn dieses Nachtrags nach Art. 22 des Wasserbaugesetzes vom 17. Mai 2009[^43] in der Fassung vor Vollzugsbeginn dieses Nachtrags bereits öffentlich aufgelegen sind, werden die Verfahrensvorschriften des bisherigen Rechts angewendet.
 
 ###### Art. 71b\* b) vereinfachtes Planverfahren
 
-<sup>1</sup> Auf wasserbauliche Massnahmen, für die bei Vollzugsbeginn dieses Nachtrags das vereinfachte Planverfahren nach Art. 27 des Wasserbaugesetzes vom 17. Mai 2009[^43] in der Fassung vor Vollzugsbeginn dieses Nachtrags bereits eingeleitet war, werden die Verfahrensvorschriften des bisherigen Rechts angewendet.
+<sup>1</sup> Auf wasserbauliche Massnahmen, für die bei Vollzugsbeginn dieses Nachtrags das vereinfachte Planverfahren nach Art. 27 des Wasserbaugesetzes vom 17. Mai 2009[^44] in der Fassung vor Vollzugsbeginn dieses Nachtrags bereits eingeleitet war, werden die Verfahrensvorschriften des bisherigen Rechts angewendet.
 
 ###### Art. 72 Vollzug
 
@@ -628,7 +633,7 @@ als Gesetz:[^7]
 
 ###### Art. 73 Referendum
 
-<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^44]
+<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^45]
 
 nGS 44–116
 
@@ -721,6 +726,12 @@ nGS 44–116
 | Art. 55, Abs. 2 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Gliederungstitel 5.5. | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 59, Abs. 1, a) | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
+| Art. 59, Abs. 1, a) | geändert | 2023-001 | 24.01.2023 | 01.01.2023 |
+| Art. 59, Abs. 1, b) | geändert | 2023-001 | 24.01.2023 | 01.01.2023 |
+| Art. 59, Abs. 1, b), 1. | eingefügt | 2023-001 | 24.01.2023 | 01.01.2023 |
+| Art. 59, Abs. 1, b), 2. | eingefügt | 2023-001 | 24.01.2023 | 01.01.2023 |
+| Art. 59, Abs. 1, b), 3. | eingefügt | 2023-001 | 24.01.2023 | 01.01.2023 |
+| Art. 59, Abs. 2 | eingefügt | 2023-001 | 24.01.2023 | 01.01.2023 |
 | Art. 59a | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 71a | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 71b | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
@@ -817,6 +828,12 @@ nGS 44–116
 | 13.04.2021 | 01.07.2021 | Art. 71a | eingefügt | 2021-052 |
 | 13.04.2021 | 01.07.2021 | Art. 71b | eingefügt | 2021-052 |
 | 09.08.2022 | 01.10.2022 | Art. 32, Abs. 1<sup>ter</sup> | eingefügt | 2022-045 |
+| 24.01.2023 | 01.01.2023 | Art. 59, Abs. 1, a) | geändert | 2023-001 |
+| 24.01.2023 | 01.01.2023 | Art. 59, Abs. 1, b) | geändert | 2023-001 |
+| 24.01.2023 | 01.01.2023 | Art. 59, Abs. 1, b), 1. | eingefügt | 2023-001 |
+| 24.01.2023 | 01.01.2023 | Art. 59, Abs. 1, b), 2. | eingefügt | 2023-001 |
+| 24.01.2023 | 01.01.2023 | Art. 59, Abs. 1, b), 3. | eingefügt | 2023-001 |
+| 24.01.2023 | 01.01.2023 | Art. 59, Abs. 2 | eingefügt | 2023-001 |
 
 [^1]: ABl 2008, 2175 ff.
 [^2]: sGS 111.1.
@@ -846,19 +863,20 @@ nGS 44–116
 [^26]: sGS 871.1.
 [^27]: sGS 421.1.
 [^28]: sGS 873.1.
-[^29]: sGS 383.1.
+[^29]: sGS 735.1.
 [^30]: sGS 735.1.
 [^31]: sGS 735.1.
 [^32]: sGS 735.1.
-[^33]: sGS 873.1.
-[^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^33]: sGS 735.1.
+[^34]: sGS 873.1.
 [^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^41]: nGS 18–58 (sGS 734.11).
-[^42]: sGS 734.1.
+[^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^42]: nGS 18–58 (sGS 734.11).
 [^43]: sGS 734.1.
-[^44]: Art. 6 RIG, sGS 125.1.
+[^44]: sGS 734.1.
+[^45]: Art. 6 RIG, sGS 125.1.
