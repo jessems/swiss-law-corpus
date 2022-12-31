@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "212.910"
 title: "Ordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/223303/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4793"
 format: "pdf"
 ---
 
-Stiftungsaufsicht: Ordnung
+Personen- und Familienaufsicht: Spezielle Erlasse
 
 212.910
 
 Ordnung über die Stiftungsaufsicht
-Vom 23. Januar 2012 (Stand 1. Januar 2018)
+Vom 23. Januar 2012 (Stand 1. Januar 2023)
 Der Verwaltungsrat der BSABB (BVG- und Stiftungsaufsicht beider Basel),
 gestützt auf § 6 lit. j und l des BVG- und Stiftungsaufsichtsvertrags vom 8./14. Juni 2011 1),
 beschliesst:
@@ -42,9 +42,9 @@ Die BSABB wacht darüber, dass die Stiftungen die gesetzlichen Vorschriften einh
 
 Übernahme der Aufsicht
 
-Bei Neugründungen erfolgt die Übernahme der Aufsicht mit Verfügung der BSABB nach Eintragung
-der neugegründeten Stiftung im zuständigen Handelsregister. Voraussetzung für den Erlass der Verfügung sind eine rechtsgültige Stiftungsurkunde, allfällige Reglemente und urkundengemäss bestellte
-Stiftungsorgane.
+Bei Neugründungen erfolgt die Übernahme der Aufsicht mit Verfügung der BSABB grundsätzlich
+nach Eintragung der neugegründeten Stiftung im zuständigen Handelsregister. Voraussetzung für den
+Erlass der Verfügung sind eine rechtsgültige Stiftungsurkunde, allfällige Reglemente und urkundengemäss bestellte Stiftungsorgane. *
 2
 Bei Sitzverlegungen aus anderen Kantonen erfolgt die Übernahme der Aufsicht nach Rechtskraft der
 Verfügung betreffend die Genehmigung der Sitzverlegung durch die die Aufsicht übergebende Behörde. Der zuständige Stiftungsrat reicht dem zuständigen Handelsregister die Stiftungsurkunde zur Eintragung ein.
@@ -75,7 +75,7 @@ SG BS 833.100; SGS BL 211.2.
 
 1
 
-Stiftungsaufsicht: Ordnung
+Personen- und Familienaufsicht: Spezielle Erlasse
 
 d)
 
@@ -83,8 +83,8 @@ d)
 
 die Übereinstimmungen von Reglementen und anderen Erlassen der Stiftung mit der Urkunde und dem Gesetz.
 
-Die BSABB prüft und genehmigt Urkundenänderungen im Sinne von Art. 85, 86 und 86a und 86b
-ZGB.
+Die BSABB prüft und genehmigt Urkundenänderungen im Sinne von Art. 85, 86, 86a und 86b
+ZGB. *
 3
 Die BSABB hebt Stiftungen auf Antrag oder von Amtes wegen auf, wenn diese ihren Zweck nachweislich nicht mehr erfüllen können, oder wenn deren Zweck widerrechtlich oder unsittlich geworden
 ist.
@@ -156,7 +156,7 @@ schriftlich und mit einer kurzen Begründung versehen einzureichen.
 
 2
 
-Stiftungsaufsicht: Ordnung
+Personen- und Familienaufsicht: Spezielle Erlasse
 2
 
 212.910
@@ -175,11 +175,11 @@ e)
 allfällige weitere von der BSABB einverlangte Unterlagen, insbesondere den umfassenden Bericht bei Vorliegen einer ordentlichen Revision.
 
 Die Vorschriften des Obligationenrechts über die kaufmännische Buchführung und Rechnungslegung
-gelten sinngemäss. 3)
+gelten sinngemäss. *
 4
 Die Berichterstattungsunterlagen sind im Original und rechtsgültig unterzeichnet einzureichen.
 5
-… 4)
+…*
 3
 
 § 9
@@ -187,7 +187,7 @@ Die Berichterstattungsunterlagen sind im Original und rechtsgültig unterzeichne
 Revisionsstelle
 
 Die BSABB kann die Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen, wenn die
-Voraussetzungen nach Art. 83b ZGB sowie der Verordnung über die Revisionsstellen von Stiftungen 5)
+Voraussetzungen nach Art. 83b ZGB sowie der Verordnung über die Revisionsstellen von Stiftungen 3)
 erfüllt sind und einfache finanzielle Verhältnisse vorliegen. Diese Befreiung ist jederzeit widerrufbar.
 2
 Das Gesuch um Befreiung ist der BSABB spätestens drei Monate vor dem Rechnungsabschluss der
@@ -233,33 +233,29 @@ der Stiftungsratsbeschluss gemäss Abs. 2 lit. b und c.
 Die Unterlagen können im Entwurf zur Vorprüfung bei der BSABB eingereicht werden.
 3
 
-3)
-4)
-5)
-
-§ 8 Abs. 3 in der Fassung des VR-Beschlusses vom 2. 10. 2014 (wirksam seit 1. 1. 2015).
-§ 8 Abs. 5 aufgehoben durch VR-Beschluss vom 2. 10. 2014 (wirksam seit 1. 1. 2015).
-SR 211.121.3.
-
-3
-
-Stiftungsaufsicht: Ordnung
-
 § 11
-
-212.910
 
 Mitteilungspflichten
 
 Vom Stiftungsrat erlassene Reglemente und deren Änderungen sind der BSABB umgehend zur
 Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden. Die Unterlagen sind der BSABB
-in Papierform zuzustellen. Vorbehältlich anderer Abmachung mit der BSABB löst die Einreichung
-von Unterlagen in elektronischer Form Gebühren zu Lasten der Stiftung aus.
-2
+in Papierform oder über deren Portal elektronisch zuzustellen. *
+1
+
+3)
+
+SR 211.121.3.
+
+3
+
+Personen- und Familienaufsicht: Spezielle Erlasse
+
+212.910
+
 Alle Mitglieder des Stiftungsrates sowie die Revisionsstelle sind im zuständigen Handelsregister einzutragen.
 3
 Änderungen der Stiftungsorgane und ihrer Zusammensetzung sind, soweit sie im Handelsregister einzutragen sind, dem zuständigen Handelsregister zur Eintragung zu melden. Die Änderungen sind un abhängig von der Eintragungspflicht umgehend der BSABB mitzuteilen.
-1
+2
 
 IV. Gebühren
 § 12
@@ -268,13 +264,208 @@ nach dem Arbeitsaufwand und dem Vermögen der Stiftungen.
 1
 
 V. Schlussbestimmung
-Diese Ordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. 6)
 
-6)
+Diese Ordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. 4)
+
+4)
 
 Publiziert am 28. 1. 2012.
 
 4
+
+212.910
+
+Personen- und Familienaufsicht: Spezielle Erlasse
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+23.01.2012
+
+01.01.2012
+
+Erlass
+
+Erstfassung
+
+KB 28.01.2012
+
+02.10.2014
+
+01.01.2015
+
+§ 8 Abs. 3
+
+geändert
+
+-
+
+02.10.2014
+
+01.01.2015
+
+§ 8 Abs. 5
+
+aufgehoben
+
+-
+
+25.10.2017
+
+01.01.2018
+
+Anhang 212.910
+
+Inhalt geändert
+
+KB 25.11.2017
+
+29.08.2022
+
+01.01.2023
+
+§ 3 Abs. 1
+
+geändert
+
+KB 29.10.2022
+
+29.08.2022
+
+01.01.2023
+
+§ 4 Abs. 2
+
+geändert
+
+KB 29.10.2022
+
+29.08.2022
+
+01.01.2023
+
+§ 11 Abs. 1
+
+geändert
+
+KB 29.10.2022
+
+29.08.2022
+
+01.01.2023
+
+Anhang 212.910
+
+Inhalt geändert
+
+KB 29.10.2022
+
+5
+
+212.910
+
+Personen- und Familienaufsicht: Spezielle Erlasse
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+23.01.2012
+
+01.01.2012
+
+Erstfassung
+
+KB 28.01.2012
+
+§ 3 Abs. 1
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+KB 29.10.2022
+
+§ 4 Abs. 2
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+KB 29.10.2022
+
+§ 8 Abs. 3
+
+02.10.2014
+
+01.01.2015
+
+geändert
+
+-
+
+§ 8 Abs. 5
+
+02.10.2014
+
+01.01.2015
+
+aufgehoben
+
+-
+
+§ 11 Abs. 1
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+KB 29.10.2022
+
+Anhang 212.910
+
+25.10.2017
+
+01.01.2018
+
+Inhalt geändert
+
+KB 25.11.2017
+
+Anhang 212.910
+
+29.08.2022
+
+01.01.2023
+
+Inhalt geändert
+
+KB 29.10.2022
+
+6
 
 Anhang 212.910
 
@@ -283,7 +474,8 @@ Stiftungsaufsicht: Ordnung
 Anhang zur Ordnung über die Stiftungsaufsicht 1)
 1
 
-Die jährliche Grundgebühr für die Ausübung der Aufsicht richtet sich nach dem jeweils ausgewiesenen Bruttovermögen (Bilanzsumme):
+Die jährliche Grundgebühr für die Ausübung der Aufsicht richtet sich nach dem jeweils ausgewiesenen
+Bruttovermögen (Bilanzsumme):
 Bilanzsumme in Fr.
 bis
 
@@ -293,69 +485,64 @@ Gebühr in Fr.
 
 100‘000
 
-295
+340
 
 100‘001 - 500‘000
 
-455
+555
 
 500‘001 - 1‘000‘000
 
-620
+755
 
 1‘000‘001 - 5‘000‘000
 
-880
+1‘115
 
 5‘000‘001 - 10‘000‘000
 
-1‘260
+1‘600
 
 10‘000‘001 - 20‘000‘000
 
-1‘635
+2‘075
 
 20‘000‘001 - 50‘000‘000
 
-2‘025
+2‘675
 
 50‘000‘001 - 100‘000‘000
 
-2‘410
+3‘185
 
 100‘000‘001 - 250‘000‘000
 
-2‘835
+3‘745
 
 250‘000‘001 - 500‘000‘000
 
-3‘345
+4‘420
 
 500‘000‘001 - 750‘000‘000
 
-3‘750
+4‘955
 
 750‘000‘001 - 1‘000‘000‘000
 
-4‘250
+5‘620
 
 1‘000‘000‘001 - 2‘500‘000‘000
 
-4‘600
+6‘080
 
-2‘500‘000‘001 - 5‘000‘000‘000
+2‘500‘000‘001
 
-4‘950
-
-5‘000‘000‘001
-
-4‘950
+6‘545
 
 2
 
 Die BSABB erhebt für die nachfolgend umschriebenen Handlungen Gebühren in folgendem Gebührenrahmen:
 Handlung
-a)
 
 Gebühr in Fr.
 
@@ -374,7 +561,7 @@ vorgängige notarielle Beurkundung
 
 d)
 
-Sitzverlegungen / Aufsichtentlassungen
+Sitzverlegungen / Aufsichtsentlassungen
 
 500 - 2‘000
 
@@ -408,13 +595,13 @@ Anordnung von Massnahmen nach Art. 83d, bzw. 84 ZGB und § 5
 
 500 - 7‘500
 
+a)
 b)
 c)
 
 1)
 
-Anhang in der Fassung des VR-Beschlusses vom 25. 10. 2017 (wirksam seit 1. 1. 2018).
-
+Fassung vom 29. August 2022, in Kraft seit 1. Januar 2023 (KB 29.10.2022)
 1
 
 Stiftungsaufsicht: Ordnung
@@ -461,29 +648,19 @@ Mahnungen von Berichterstattungsunterlagen (inkl. Vollständigkeitsmahnungen) un
 
 50
 
-Kopiaturen von elektronisch eingereichten Prüfunterlagen (z. B. PDFFormat):
-Grundgebühr
-zusätzliche Seite
-
-30
-2
-2
-
 p)
+
+Einsichtnahme in das Stiftungsverzeichnis und Kopiaturen daraus:
+
+50 – 500
 
 q)
 
-Einsichtnahme in das Stiftungsverzeichnis und Kopiaturen daraus
-
-50 - 500
-
-r)
-
-Registerauszug pro Stiftung
+Auszug aus dem Verzeichnis pro Stiftung
 
 50
 
-s)
+r)
 
 Adressverzeichnis über alle Stiftungen
 Grundgebühr
@@ -494,12 +671,12 @@ Zusatzgebühr pro Adresse
 
 3
 
-Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die Amtshandlung veranlasst. Wer
-eine Amtshandlung veranlasst, kann zudem zur Leistung eines Kostenvorschusses angehalten werden.
-Bei Aufsichtsbeschwerden werden die Gebühren der unterliegenden Partei auferlegt.
+Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die Amtshandlung veranlasst. Wer eine
+Amtshandlung veranlasst, kann zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei
+Aufsichtsbeschwerden werden die Gebühren der unterliegenden Partei auferlegt.
 4
-Gibt eine Stiftung Anlass zu ausserordentlicher Kontrolle oder zu ausserordentlichen Abklärungen,
-so können die Gebühren, bei Gebührenrahmen die obere Gebühr, maximal verdoppelt werden.
+Gibt eine Stiftung Anlass zu ausserordentlicher Kontrolle oder zu ausserordentlichen Abklärungen, so
+können die Gebühren, bei Gebührenrahmen die obere Gebühr, maximal verdoppelt werden.
 5
 Die Gebühr wird bei Rechnungsstellung fällig und sie ist innert 30 Tagen zu bezahlen.
 
