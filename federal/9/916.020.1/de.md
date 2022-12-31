@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/821"
 title: "Verordnung des WBF vom 23. November 2005 über die Hygiene bei der Primärproduktion (VHyPrP)"
 short: "VHyPrP"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20150701/de/xml/fedlex-data-admin-ch-eli-cc-2005-821-20150701-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-821-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Verordnung des WBF<br>über die Hygiene bei der Primärproduktion
 
 (VHyPrP)
 
-vom 23. November 2005 (Stand am 1. Juli 2015)
+vom 23. November 2005 (Stand am 1. Januar 2023)
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)*[^1]*,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
 
 gestützt auf die Artikel 4 Absatz 4 und 5 Absatz 1 der Verordnung vom 23. November 2005[^2] über die Primärproduktion <br>sowie auf Artikel 42 Absatz 6 der Futtermittel-Verordnung vom 26. Oktober 2011[^3],[^4]
 
@@ -28,6 +28,8 @@ verordnet:
 
 <sup>1</sup> Die Anlagen, Ausrüstungen, Behälter, Transportkisten und Transportmittel, die für die Pflanzenproduktion verwendet werden, müssen regelmässig gereinigt werden.
 
+<sup>1bis</sup> Die Ausrüstungen, Behälter, Transportkisten und Transportmittel, die für die Ernte, zur Beförderung oder zur Lagerung eines der in Anhang 6 der Verordnung des EDI vom 16. Dezember 2016[^5] betreffend die Information über Lebensmittel (LIV) genannten Erzeugnisse, die Allergien oder andere unerwünschte Reaktionen auslösen können, verwendet werden, dürfen nicht für die Ernte, zur Beförderung oder zur Lagerung von Lebensmitteln verwendet werden, die dieses Erzeugnis nicht enthalten, es sei denn, sie wurden gereinigt und es wurde zumindest überprüft, dass sie keine sichtbaren Reste dieses Erzeugnisses enthalten.[^6]
+
 <sup>2</sup> Frischgemüse und frische Früchte dürfen nur mit Trinkwasser gewaschen werden.
 
 <sup>3</sup> Abfälle und gefährliche Stoffe müssen getrennt gelagert werden, sodass eine Kontamination der Lebensmittel und Futtermittel verhindert wird.
@@ -36,9 +38,11 @@ verordnet:
 
 <sup>5</sup> Es sind alle erforderlichen Massnahmen gegen Krankheiten zu treffen, die nachteilige Auswirkungen auf die menschliche Gesundheit haben können.
 
-###### Art. 2 Anforderung an die Tierproduktion
+###### Art. 2 Anforderungen an die Tierproduktion[^7]
 
 <sup>1</sup> Anlagen, einschliesslich der zur Lagerung und Behandlung von Futtermitteln verwendeten Anlagen, Stallungen, Einrichtungen, insbesondere solche zur Fütterung von Tieren, Behälter, Transportkisten und Transportmittel müssen regelmässig gereinigt und gegebenenfalls nach der Reinigung in geeigneter Weise desinfiziert werden.
+
+<sup>1bis</sup> Die Ausrüstungen, Behälter, Transportkisten und Transportmittel, die für die Ernte, zur Beförderung oder zur Lagerung eines der in Anhang 6 LIV[^8] genannten Erzeugnisse, die Allergien oder andere unerwünschte Reaktionen auslösen können, verwendet werden, dürfen nicht zur Beförderung oder zur Lagerung von Lebensmitteln verwendet werden, die dieses Erzeugnis nicht enthalten, es sei denn, sie wurden gereinigt und es wurde zumindest überprüft, dass sie keine sichtbaren Reste dieses Erzeugnisses enthalten.[^9]
 
 <sup>2</sup> Nutztiere müssen sauber sein.
 
@@ -56,17 +60,17 @@ verordnet:
 
 ###### Art. 3 Milchproduktion
 
-Für die Milchproduktion gelten die Vorschriften der Verordnung des EDI*[^5]* vom 23. November 2005[^6] über die Hygiene in der Milchproduktion.
+Für die Milchproduktion gelten die Vorschriften der Verordnung des EDI*[^10]* vom 23. November 2005[^11] über die Hygiene in der Milchproduktion.
 
 ###### Art. 4 Eierproduktion
 
 Eier müssen im Betrieb sauber, trocken und frei von Fremdgeruch aufbewahrt und wirksam vor Stössen und Sonnenstrahlung geschützt werden.
 
-###### Art. 5 Buchführung
+###### Art. 5 Rückverfolgbarkeit und Register in der Pflanzenproduktion[^12]
 
 <sup>1</sup>
 
-Die in der Primärproduktion tätigen Betriebe müssen zuhanden der zuständigen Behörde Buch führen über:
+Die in der Pflanzenproduktion tätigen Betriebe müssen zuhanden der zuständigen Behörde Buch führen über:[^13]
 
 - a. die Verwendung von Pflanzenschutzmitteln und Bioziden;
 - b. die Verwendung von gentechnisch verändertem Saatgut.
@@ -75,11 +79,11 @@ Die in der Primärproduktion tätigen Betriebe müssen zuhanden der zuständigen
 
 <sup>3</sup> Sie müssen die Ergebnisse von Analysen von Pflanzenmaterialproben aufbewahren, die für die menschliche Gesundheit von Belang sind und die die Betriebe im Rahmen anderer Bestimmungen erhalten.
 
-###### Art. 6 Rückverfolgbarkeit und Register
+###### Art. 6 Rückverfolgbarkeit und Register in der Tierproduktion[^14]
 
 <sup>1</sup> Die in der Tierproduktion tätigen Betriebe müssen jederzeit in der Lage sein, anhand von schriftlichen Dokumenten die Art und Herkunft der an die Tiere verfütterten Futtermittel darlegen zu können.
 
-<sup>2</sup> Für die Anwendung von Tierarzneimitteln gelten die Bestimmungen der Verordnung vom 18. August 2004[^7] über die Tierarzneimittel.
+<sup>2</sup> Für die Anwendung von Tierarzneimitteln gelten die Bestimmungen der Verordnung vom 18. August 2004[^15] über die Tierarzneimittel.
 
 <sup>3</sup> Die Betriebe müssen der zuständigen Behörde die Ergebnisse der Analyse von Tiermaterialproben oder Berichte über Untersuchungen an Tieren oder Erzeugnissen tierischen Ursprungs zur Verfügung halten, die für die menschliche Gesundheit von Belang sind und die die Betriebe im Rahmen anderer Bestimmungen erhalten*.*
 
@@ -91,6 +95,14 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 [^2]: SR 916.020
 [^3]: SR 916.307
 [^4]: Fassung gemäss Ziff. III der V des WBF vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1793).
-[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^6]: SR 916.351.021.1
-[^7]: SR 812.212.27
+[^5]: SR 817.022.16
+[^6]: Eingefügt durch Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^7]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^8]: SR 817.022.16
+[^9]: Eingefügt durch Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^11]: SR 916.351.021.1
+[^12]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^13]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^14]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^15]: SR 812.212.27
