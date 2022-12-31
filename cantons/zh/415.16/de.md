@@ -3,30 +3,42 @@ jurisdiction: "ZH"
 number: "415.16"
 title: "Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/415.16-101.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/415.16-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22602"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich
+Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich (VüFL)[^1]
 
-(vom 16. April 2003)[^1]
+(vom 16. April 2003)[^2]
 
 Der Regierungsrat,
 
-gestützt auf § 6 des Gesetzes über die Universität[^2],
+gestützt auf § 6 des Gesetzes über die Universität[^3],
 
 beschliesst:
 
 # A. Allgemeines
 
-###### § 1[^3] Ziel
+###### § 1[^1] Ziel
 
-Die Universität und die Vertragsspitäler gemäss § 6 Abs. 2 gewährleisten in enger Zusammenarbeit eine hochstehende medizinische Forschung und Lehre, akademische Nachwuchsförderung sowie Gesundheitsversorgung.
+Die Universität und die Vertragsspitäler gemäss § 1 a gewährleisten in enger Zusammenarbeit eine hochstehende
 
-###### § 1a[^4] Netzwerk Universitäre Medizin Zürich
+- a. medizinische Forschung und Lehre sowie akademische Nachwuchsförderung im Gesundheitsbereich (universitäre Leistungen),
+- b. Gesundheits- und Patientenversorgung.
+
+###### § 1a[^4] Vertragsspitäler
+
+Vertragsspitäler sind:
+
+- a. das Universitätsspital Zürich,
+- b. die Psychiatrische Universitätsklinik Zürich,
+- c. das Universitäts-Kinderspital Zürich,
+- d. die Universitätsklinik Balgrist (Orthopädische Universitätsklinik Balgrist und Schweizerisches Paraplegikerzentrum).
+
+###### § 1b[^5] Netzwerk Universitäre Medizin Zürich
 
 <sup>1</sup> Die Universität und die Vertragsspitäler bilden für ihre Zusammenarbeit das Netzwerk Universitäre Medizin Zürich (UMZH).
 
@@ -34,15 +46,15 @@ Die Universität und die Vertragsspitäler gemäss § 6 Abs. 2 gewährleisten in
 
 <sup>3</sup> Dem Netzwerk können weitere Institutionen assoziiert werden.
 
-# B. Organisation UMZH[^4]
+# B. Organisation UMZH[^6]
 
-###### § 1b[^4] Beirat – a. Zusammensetzung
+###### § 1c[^5] Beirat – a. Zusammensetzung
 
 <sup>1</sup> Der Beirat setzt sich aus je einer Vertretung der strategischen Organe der Universität, der Vertragsspitäler und der ETH Zürich (UMZH-Institutionen) zusammen. Die Vertretung der Universität hat den Vorsitz.
 
 <sup>2</sup> Die Direktorin oder der Direktor Universitäre Medizin sowie je eine Vertretung der Bildungsdirektion und der Gesundheitsdirektion nehmen an den Sitzungen des Beirates mit beratender Stimme teil.
 
-###### § 1c[^4] b. Funktion und Aufgaben
+###### § 1d[^5] b. Funktion und Aufgaben
 
 <sup>1</sup> Der Beirat ist das oberste Organ der UMZH. Er fördert die Ausrichtung der UMZH-Institutionen auf eine gemeinsame Dachstrategie in Forschung und Lehre, Nachwuchsförderung und Gesundheitsversorgung.
 
@@ -54,7 +66,7 @@ Die Universität und die Vertragsspitäler gemäss § 6 Abs. 2 gewährleisten in
 
 <sup>3</sup> Der Beirat regelt seine Organisation und die Behandlung seiner Geschäfte.
 
-###### § 1d[^4] Koordinationsgremium – a. Zusammensetzung
+###### § 1e[^5] Koordinationsgremium – a. Zusammensetzung
 
 <sup>1</sup> Das Koordinationsgremium setzt sich zusammen aus:
 
@@ -70,7 +82,7 @@ Die Universität und die Vertragsspitäler gemäss § 6 Abs. 2 gewährleisten in
 
 <sup>4</sup> Die Direktorin oder der Direktor Universitäre Medizin hat den Vorsitz des Koordinationsgremiums. Dieses kann zur Behandlung einzelner Geschäfte Fachpersonen beiziehen und Arbeitsgruppen einsetzen.
 
-###### § 1e[^4] b. Funktion und Aufgaben
+###### § 1f[^5] b. Funktion und Aufgaben
 
 <sup>1</sup> Das Koordinationsgremium ist das operative Leitungsorgan der UMZH. Es erarbeitet die Grundlagen für die Koordination der von den UMZH-Institutionen erbrachten Leistungen in Forschung und Lehre, Nachwuchsförderung und Gesundheitsversorgung.
 
@@ -86,7 +98,7 @@ Die Universität und die Vertragsspitäler gemäss § 6 Abs. 2 gewährleisten in
 
 <sup>3</sup> Das Koordinationsgremium regelt seine Organisation und die Behandlung seiner Geschäfte.
 
-###### § 1f[^4] Direktorium
+###### § 1g[^5] Direktorium
 
 <sup>1</sup> Die Direktorin oder der Direktor Universitäre Medizin sowie die Dekanin oder der Dekan der Medizinischen Fakultät und deren oder dessen Stellvertretung bilden das Direktorium.
 
@@ -100,92 +112,131 @@ Die Universität und die Vertragsspitäler gemäss § 6 Abs. 2 gewährleisten in
 - 4. stellt die Einhaltung der akademischen Standards durch die Vertragsspitäler sicher,
 - 5. beantragt die Zuweisung der universitären Mittel zur Abgeltung der Leistungen der UMZH-Institutionen in Forschung und Lehre zuhanden der zuständigen Gremien.
 
-<sup>4</sup> Für die Organisation des Direktoriums gilt das Organisationsreglement der Medizinischen Fakultät[^5].
+<sup>4</sup> Für die Organisation des Direktoriums gilt das Organisationsreglement der Medizinischen Fakultät[^7].
 
-# C.[^3] Verträge über die Forschungs- und Lehrleistungen
+# C. Zusammenwirken von Universität und Vertragsspitälern[^1]
 
-## I. Grundlagen
+## I. Leistungsaufträge[^1]
 
-###### § 2 Leistungsauftrag der Universität
+###### § 2[^1] Leistungsauftrag der Universität – a. Inhalt
 
-<sup>1</sup> Die Universität sorgt für eine hochstehende[^3] Forschung und Lehre, einschliesslich der universitären Weiter- und Fortbildung. Im Bereich der Lehre richten sich die Leistungen nach der eidgenössischen Medizinalgesetzgebung.
+<sup>1</sup> Die Universität sorgt für eine hochstehende[^8] Forschung und Lehre, einschliesslich der universitären Weiter- und Fortbildung. Im Bereich der Lehre richten sich die Leistungen nach der eidgenössischen Medizinalgesetzgebung.
 
 <sup>2</sup> Über diesen Grundauftrag hinaus setzt sich die Universität für den akademischen Nachwuchs ein und fördert besondere Forschungsvorhaben unter Berücksichtigung ihrer Qualität und strategischen Ausrichtung sowie besondere Lehrleistungen.
 
-<sup>3</sup> Sie evaluiert regelmässig die Leistungen in Forschung, Lehre sowie universitärer Weiter- und Fortbildung anhand von Qualitätsindikatoren wie namentlich Publikationen in Fachzeitschriften, Zitationen, Erhalt kompetitiver Drittmittel, Auszeichnungen sowie Befragungen. Aufgrund der Evaluationsergebnisse legt sie Art, Menge und Umfang der universitären Leistungen in den Vertragsspitälern fest.
+<sup>3</sup> Sie überprüft regelmässig die Leistungen in Forschung, Lehre sowie universitärer Weiter- und Fortbildung anhand von Qualitätsindikatoren wie Publikationen in Fachzeitschriften, Leistungen bei Patenten oder Beiträgen an Konferenzen. Die Überprüfung kann zudem anhand quantitativer, personenbezogener Indikatoren erfolgen. Aufgrund der Ergebnisse ermittelt die Universität ihren Bedarf an universitären Leistungen in den Vertragsspitälern.
 
-<sup>4</sup> Sie unterstützt die Gesundheitsdirektion und die Vertragsspitäler bei der Sicherstellung einer hochstehenden[^3] Gesundheits- und Patientenversorgung.
+<sup>4</sup> Die Universität unterstützt die Gesundheitsdirektion und die Vertragsspitäler bei der Sicherstellung einer hochstehenden Gesundheits- und Patientenversorgung.
+
+###### § 2a[^4] b. Erfüllung
+
+Leistungserbringer der Universität sind:
+
+- a. in den Vertragsspitälern tätige Professorinnen und Professoren,
+- b. Zentrum für Zahnmedizin,
+- c. Institut für Medizinische Genetik,
+- d. Institut für Medizinische Mikrobiologie,
+- e. Institut für Rechtsmedizin,
+- f. Institut für Epidemiologie, Biostatistik und Prävention,
+- g. Institut für Medizinische Virologie,
+- h. Zentrum für Reisemedizin.
 
 ###### § 3 Leistungsauftrag der Gesundheitsdirektion und der Vertragsspitäler
 
-<sup>1</sup> Die Gesundheitsdirektion und die Vertragsspitäler stellen eine hochstehende[^3] Gesundheits- und Patientenversorgung gemäss Gesundheitsgesetzgebung sicher. Darüber hinaus fördern sie im Rahmen des Bedarfs besondere Dienstleistungen sowie die spezialisierte und hoch spezialisierte Medizin.
+<sup>1</sup> Die Gesundheitsdirektion und die Vertragsspitäler stellen eine hochstehende[^8] Gesundheits- und Patientenversorgung gemäss Gesundheitsgesetzgebung sicher. Darüber hinaus fördern sie im Rahmen des Bedarfs besondere Dienstleistungen sowie die spezialisierte und hoch spezialisierte Medizin.
 
-<sup>2</sup> Sie schaffen ein optimales Umfeld zur Ausübung von universitärer Forschung, Lehre und Dienstleistung und unterstützen die Universität bei der Erbringung dieser Leistungen.
+<sup>2</sup> Sie schaffen ein optimales Umfeld zur Erbringung universitärer Leistungen und unterstützen die Universität bei der Erfüllung ihres Leistungsauftrags.[^1]
 
-## II. Abschluss
+## II. Leistungsverträge und Entschädigung[^1]
 
-###### § 4 Vertragsparteien
+###### § 4[^1] Leistungsverträge – a. Inhalt und Arten
 
-<sup>1</sup> Die Verträge werden zwischen der Universität und der Gesundheitsdirektion oder öffentlichen und privaten Spitälern mit Rechtspersönlichkeit abgeschlossen.
+<sup>1</sup> Die Universität und die Vertragsspitäler vereinbaren insbesondere:
 
-<sup>2</sup> Sie bedürfen der Genehmigung durch den Universitätsrat.
+- a. Art, Menge und Umfang der von den Vertragsspitälern zu erbringenden Leistungen gemäss § 3 Abs. 2,
+- b. die Entschädigung der Leistungen der Vertragsspitäler,
+- c. die Verwendung der Entschädigungen,
+- d. die Nachwuchsförderung,
+- e. die finanzielle und akademische Berichterstattung,
+- f. die Kontrolle der Leistungserbringung durch die Universität.
 
-## III. Inhalt
+<sup>2</sup> Die Vertragsinhalte werden geregelt in
 
-###### § 5 Gegenstand
+- a. einem Rahmenvertrag zwischen der Universität und allen Vertragsspitälern,
+- b. Einzelverträgen zwischen der Universität und jedem einzelnen Vertragsspital.
 
-Die Verträge legen die zu erbringenden Leistungen fest und regeln die Entschädigung.
+<sup>3</sup> In den Einzelverträgen wird das Gebot der Gleichbehandlung der Vertragsspitäler beachtet.
 
-###### § 6[^3] Leistungserbringer
+<sup>4</sup> Die Geltungsdauer des Rahmenvertrags beträgt vier Jahre, jene der Einzelverträge ein Jahr.
 
-<sup>1</sup> Leistungserbringer der Universität sind:
+<sup>5</sup> Der Rahmenvertrag und die Einzelverträge bedürfen der Genehmigung durch den Universitätsrat. Der Universitätsrat prüft die Rechtmässigkeit sowie die Vollständigkeit und Klarheit der vertraglichen Regelungen. Er kann Teilgenehmigungen vornehmen.
 
-- 1. im klinischen Bereich:
-  - a. Zentrum für Zahnmedizin,
-  - b. in den Spitälern tätige Professorinnen und Professoren;
-- 2. im nicht klinischen Bereich namentlich folgende Organisationseinheiten:
-  - a. Institut für medizinische Genetik,
-  - b. Institut für medizinische Mikrobiologie,
-  - c. Institut für Rechtsmedizin,
-  - d. Institut für Epidemiologie, Biostatistik und Prävention,
-  - e. Institut für medizinische Virologie.
+###### § 5[^1] b. Festlegung durch den Regierungsrat
 
-<sup>2</sup> Als Vertragsspitäler erbringen Leistungen:
+<sup>1</sup> Der Regierungsrat legt den Vertragsinhalt fest, wenn
 
-- 1. das Universitätsspital Zürich,
-- 2. die Psychiatrische Universitätsklinik,
-- 3. das Universitäts-Kinderspital Zürich,
-- 4. die Universitätsklinik Balgrist (Orthopädische Universitätsklinik Balgrist und Schweizerisches Paraplegikerzentrum).
+- a. sich die Parteien nicht einigen können,
+- b. der neue Rahmenvertrag nicht bis spätestens neun Monate vor Ablauf des geltenden Vertrags abgeschlossen wurde,
+- c. ein neuer Einzelvertrag nicht bis spätestens drei Monate vor Ablauf des geltenden Vertrags abgeschlossen wurde.
 
-###### § 7 Entschädigung der Vertragsspitäler – 1. Grundbetrag
+<sup>2</sup> Die Festlegung erfolgt auf Antrag der Bildungsdirektion und in Kenntnis der Stellungnahmen der Vertragsparteien.
 
-<sup>1</sup> Die Universität erstattet den Spitälern einen Grundbetrag. Dieser deckt vorbehältlich Abs. 2 den Personal- und Sachaufwand, der den Spitälern durch die Unterstützung von universitärer Forschung, Lehre sowie Weiter- und Fortbildung gemäss § 2 Abs. 1 entsteht.
+###### § 6[^1] c. Streitbeilegung
 
-<sup>2</sup> Die Lehraufträge werden von der Universität ausserhalb des Grundbetrags entschädigt.
+<sup>1</sup> Bei Streitigkeiten über die Leistungsvereinbarungen oder über die Anwendung der Bestimmungen darüber suchen paritätisch zusammengesetzte Vertretungen des Universitätsrates und des obersten Leitungsgremiums des betreffenden Vertragsspitals eine Lösung. Für die Verhandlungen können weitere Vertreterinnen und Vertreter der Parteien beigezogen werden.
 
-<sup>3</sup> Der Grundbetrag wird grundsätzlich im Rahmen einer Vollkostenrechnung anhand der in den Spitalrechnungen ausgewiesenen Personal- und Sachkosten ermittelt. Kostenträger sind:
+<sup>2</sup> Kann keine Lösung gefunden werden, entscheidet der Regierungsrat endgültig.
 
-- 1. Forschung,
-- 2. Lehre Vorklinik und Klinik,
-- 3. universitäre Weiter- und Fortbildung.
+###### § 6a[^4] d. Einsicht in Einzelverträge
 
-<sup>4</sup> Die Vertragsparteien überprüfen den Grundbetrag in regelmässigen Abständen in Absprache mit der Bildungsdirektion. In begründeten Fällen sind ausserordentliche Anpassungen möglich.
+Die Vertragsspitäler gewähren einander Einsicht in die Einzelverträge.
 
-###### § 8 2. Zusatzbetrag
+###### § 6b[^4] e. Verlängerung
 
-<sup>1</sup> Die Universität stellt den Spitälern projektbezogen einen Zusatzbetrag für jenen Teil der Leistungen bereit, mit denen sie die Universität bei der Erbringung der Leistungen gemäss § 2 Abs. 2 unterstützen.
+Die Parteien nehmen rechtzeitig vor Ablauf der Leistungsverträge Verhandlungen über deren Verlängerung auf.
 
-<sup>2</sup> Der Zusatzbetrag wird aufgrund von Projektanträgen der Professorinnen und Professoren zugeteilt. Die Projektdauer beträgt in der Regel drei Jahre. Verlängerungen und Verkürzungen sind möglich.
+###### § 6c[^4] f. Anpassungen an veränderte Verhältnisse
 
-###### § 9[^3] Entschädigung der Universität
+<sup>1</sup> Bei wesentlicher Veränderung der Vertragsgrundlagen kann jede Vertragspartei frühestens ein Jahr nach Vertragsabschluss die Anpassung des Rahmenvertrags verlangen. Die Vertragsparteien hören vorgängig die Bildungsdirektion an.
 
-Die Gesundheitsdirektion entschädigt die Universität für die vertraglich vereinbarten Leistungen, die das Zentrum für Zahnmedizin und die nicht klinischen Organisationseinheiten im Auftrag der Gesundheitsdirektion im Dienste einer hochstehenden Gesundheitsversorgung gemäss § 3 Abs. 1 erbringen.
+<sup>2</sup> Vertragsanpassungen unterstehen der Genehmigungspflicht gemäss § 4 Abs. 5. Eine Anpassung des Grundbetrags gemäss § 7 bedarf der Genehmigung des Regierungsrates.
+
+###### § 7[^1] Entschädigung der Vertragsspitäler – a. Grundbetrag
+
+<sup>1</sup> Die Universität richtet den Vertragsspitälern einen pauschalen Grundbetrag aus zur Deckung ihrer Kosten für die Erbringung universitärer Leistungen.
+
+<sup>2</sup> Der Grundbetrag setzt sich zusammen aus
+
+- a. den Personal- und Sachkosten für die Forschungsleistung der im Entwicklungs- und Finanzplan (EFP) der Universität vorgesehenen Professuren, ausgenommen sind die Löhne der betreffenden Professorinnen und Professoren,
+- b. einem Zuschlag von 122,2% für alle übrigen Kosten der universitären Leistungen und der durch Drittmittel finanzierten Projekte, insbesondere für Miete, Nebenkosten, Personalaufwand für Professuren ausserhalb des EFP und Kosten der Lehre.
+
+<sup>3</sup> Der Regierungsrat legt den Grundbetrag für jedes Vertragsspital für jeweils vier Jahre fest. Vorbehalten bleibt eine Anpassung an veränderte Verhältnisse gemäss § 6 c.
+
+<sup>4</sup> Die Vertragsspitäler setzen den Grundbetrag zu mindestens 45% für Personal- und Sachkosten gemäss Abs. 2 lit. a ein.
+
+<sup>5</sup> Der Grundbetrag wird auf spitalinternen Kostenstellen zugunsten der betreffenden Professuren verwaltet.
+
+###### § 8[^1] b. Zusatzbetrag
+
+<sup>1</sup> Im Rahmen der Umsetzung der UMZH-Dachstrategie können sich die Vertragsspitäler bei der UMZH mit Forschungsprojekten um zusätzliche Mittel bewerben.
+
+<sup>2</sup> Der Regierungsrat legt jährlich den Betrag fest, welcher der Universität für die Ausrichtung zur Verfügung steht.
+
+###### § 8a[^4] Controlling
+
+Die Universität und die Vertragsspitäler führen ein gemeinsames Controlling über die Erfüllung der universitären Leistungen und deren Entschädigung.
+
+###### § 9[^8] Verträge mit der Gesundheitsdirektion
+
+<sup>1</sup> Die Gesundheitsdirektion entschädigt die Universität für die vertraglich vereinbarten Leistungen, die das Zentrum für Zahnmedizin und die nicht klinischen Organisationseinheiten im Auftrag der Gesundheitsdirektion im Dienste einer hochstehenden Gesundheitsversorgung gemäss § 3 Abs. 1 erbringen.
+
+<sup>2</sup> Die Verträge bedürfen der Genehmigung durch den Universitätsrat.[^4]
 
 ###### § 10 Zuordnung von Drittmitteln
 
 Für Forschung und Lehre zur Verfügung gestellte Drittmittel werden der Universität zugeordnet. Bei unklarem Verwendungszweck einigen sich die Universitätsleitung und die Spitalträgerschaft über die Zuordnung.
 
-# D.[^3] Personal
+# D.[^8] Personal
 
 ###### § 11 Spitalangestellte
 
@@ -211,19 +262,19 @@ Die Behandlung von Patientinnen und Patienten im Privatpatientenstatus gegen zus
 
 ###### § 15 Erfindungen
 
-Für Erfindungen, die in Vertragsspitälern gemacht werden, gilt die Personalverordnung der Universität[^6].
+Für Erfindungen, die in Vertragsspitälern gemacht werden, gilt die Personalverordnung der Universität[^9].
 
-# E.[^3] Lehrstühle
+# E.[^8] Lehrstühle
 
 ###### § 16 Grundsatz
 
 <sup>1</sup> Das Verfahren zur Planung, Besetzung und Ausstattung von Lehrstühlen im Gesundheitsbereich richtet sich vorbehältlich der Bestimmungen dieses Abschnitts nach dem für die Universität anwendbaren Recht.
 
-<sup>2</sup> Die Lehrstühle des Zentrums für Zahnmedizin sind denjenigen nicht klinischer Organisationseinheiten gleichgestellt.[^3]
+<sup>2</sup> Die Lehrstühle des Zentrums für Zahnmedizin sind denjenigen nicht klinischer Organisationseinheiten gleichgestellt.[^8]
 
 ###### § 17 Lehrstuhlplanung
 
-<sup>1</sup> Die Universitätsleitung einigt sich mit der Spitalträgerschaft im Rahmen der Lehrstuhlplanung über die Ausrichtung der zu besetzenden Lehrstühle klinischer Organisationseinheiten. Das Koordinationsgremium UMZH wird in die Planungsarbeiten einbezogen.[^3]
+<sup>1</sup> Die Universitätsleitung einigt sich mit der Spitalträgerschaft im Rahmen der Lehrstuhlplanung über die Ausrichtung der zu besetzenden Lehrstühle klinischer Organisationseinheiten. Das Koordinationsgremium UMZH wird in die Planungsarbeiten einbezogen.[^8]
 
 <sup>2</sup> Die Universitätsleitung legt in Zusammenarbeit mit der Spitaldirektion die Ausstattung dieser Lehrstühle fest.
 
@@ -233,13 +284,13 @@ Für Erfindungen, die in Vertragsspitälern gemacht werden, gilt die Personalver
 
 <sup>1</sup> Genehmigt der Universitätsrat die Lehrstuhlplanung, kann das Berufungsverfahren eröffnet werden.
 
-<sup>2</sup> Die Universitätsleitung setzt auf Antrag der Direktorin oder des Direktors Universitäre Medizin eine Berufungskommission ein.[^3]
+<sup>2</sup> Die Universitätsleitung setzt auf Antrag der Direktorin oder des Direktors Universitäre Medizin eine Berufungskommission ein.[^8]
 
-<sup>3</sup> Für die Besetzung von Lehrstühlen klinischer Organisationseinheiten setzt sich die Berufungskommission aus Vertreterinnen und Vertretern der Medizinischen Fakultät und der Spitaldirektion, Ständedelegierten sowie aus mindestens zwei externen Expertinnen oder Experten zusammen.[^3]
+<sup>3</sup> Für die Besetzung von Lehrstühlen klinischer Organisationseinheiten setzt sich die Berufungskommission aus Vertreterinnen und Vertretern der Medizinischen Fakultät und der Spitaldirektion, Ständedelegierten sowie aus mindestens zwei externen Expertinnen oder Experten zusammen.[^8]
 
 <sup>4</sup> Die Besetzung von Lehrstühlen nicht klinischer Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, erfolgt nach Anhörung der Gesundheitsdirektion.
 
-###### § 19[^3] Direktberufungsverfahren
+###### § 19[^8] Direktberufungsverfahren
 
 In begründeten Fällen kann die Direktorin oder der Direktor Universitäre Medizin im Einvernehmen mit der Universitätsleitung und der Spitalträgerschaft ein Direktberufungsverfahren ohne Evaluation mehrerer Kandidatinnen und Kandidaten einleiten.
 
@@ -249,14 +300,14 @@ In begründeten Fällen kann die Direktorin oder der Direktor Universitäre Medi
 
 <sup>2</sup> Die Berufungsverhandlungen umfassen auch die Ernennung als Direktorin oder Direktor einer klinischen Organisationseinheit und die Regelung der Behandlung von Patientinnen und Patienten im Privatpatientenstatus.
 
-# F.[^3] Organisationseinheiten
+# F.[^8] Organisationseinheiten
 
 ###### § 21 Schaffung und Aufhebung
 
 Die Schaffung und Aufhebung von Organisationseinheiten erfolgt im gegenseitigen Einvernehmen
 
 - 1. der Trägerschaft des betreffenden Vertragsspitals und der Universität bei klinischen Organisationseinheiten, namentlich Departementen und Kliniken,
-- 2. [^3] der Gesundheitsdirektion und der Universität beim Zentrum für Zahnmedizin sowie bei nicht klinischen Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, namentlich Instituten.
+- 2. [^8] der Gesundheitsdirektion und der Universität beim Zentrum für Zahnmedizin sowie bei nicht klinischen Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, namentlich Instituten.
 
 ###### § 22 Direktion
 
@@ -266,15 +317,24 @@ Die Schaffung und Aufhebung von Organisationseinheiten erfolgt im gegenseitigen 
 
 <sup>3</sup> Kommt im Rahmen des Berufungsverfahrens keine Einigung zu Stande und wird die medizinische Versorgung dadurch gefährdet, kann die Gesundheitsdirektion dem Regierungsrat Antrag auf die vorübergehende Besetzung der Direktion einer klinischen Organisationseinheit stellen.
 
-# G.[^3] Schlussbestimmung
+# G.[^8] Schlussbestimmung
 
 ###### § 23 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-[^1]: OS 58, 82.
-[^2]: LS 415.11.
-[^3]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 133; ABl 2018-02-09). In Kraft seit 1. August 2018.
-[^4]: Eingefügt durch RRB vom 31. Januar 2018 (OS 73, 133; ABl 2018-02-09). In Kraft seit 1. August 2018.
-[^5]: LS 415.431.
-[^6]: LS 415.21.
+# Übergangsbestimmung zur Änderung vom 16. März 2022
+
+(OS 77, 288)
+
+Leistungsverträge gemäss §§ 4 ff. mit Wirkung ab 1. Januar 2023 sind spätestens bis 31. Oktober 2022 abzuschliessen.
+
+[^1]: Fassung gemäss RRB vom 16. März 2022 (OS 77, 288; ABl 2022-03-2). In Kraft seit 1. Januar 2023.
+[^2]: OS 58, 82.
+[^3]: LS 415.11.
+[^4]: Eingefügt durch RRB vom 16. März 2022 (OS 77, 288; ABl 2022-03-2). In Kraft seit 1. Januar 2023.
+[^5]: Nummerierung gemäss RRB vom 16. März 2022 (OS 77, 288; ABl 2022-03-2). In Kraft seit 1. Januar 2023.
+[^6]: Eingefügt durch RRB vom 31. Januar 2018 (OS 73, 133; ABl 2018-02-09). In Kraft seit 1. August 2018.
+[^7]: LS 415.431.
+[^8]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 133; ABl 2018-02-09). In Kraft seit 1. August 2018.
+[^9]: LS 415.21.
