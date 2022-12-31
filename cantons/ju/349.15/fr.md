@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.15"
 title: "Arrêté approuvant le règlement du 30 mars 2017 sur l’exécution des peines sous la forme du travail d’intérêt général (Règlement sur le TIG)"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/51262/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9722"
 format: "pdf"
 ---
@@ -81,6 +81,52 @@ La chancelière : Gladys Winkler Docourt
 
 349.15
 
+Arrêté
+approuvant la modification du règlement du 30 mars 2017
+sur l’exécution des peines sous la forme du travail d’intérêt
+général (Règlement sur le TIG)
+du 10 janvier 2023
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat du 10 avril 2006 sur l’exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins,
+vu l'article 45 de la loi du 2 octobre 2013 sur l’exécution des peines et
+mesures2),
+arrête :
+
+Article premier 1 La modification du 3 novembre 2022 du règlement du
+30 mars 2017 sur l’exécution des peines sous la forme du travail d’intérêt
+général (Règlement sur le TIG), adoptée par la Conférence latine des
+autorités cantonales compétentes en matière d’exécution des peines et des
+mesures, est approuvée.
+2 L'article 7, lettres d et e, du règlement est modifié comme il suit :
+
+…8)
+3 L'article 13, alinéa 2, du règlement est modifié comme il suit :
+
+…8)
+
+3
+
+349.15
+
+Art. 2 Le présent arrêté prend effet le 1er janvier 2023.
+Delémont, le 10 janvier 2023
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Jacques Gerber
+Le chancelier : Jean-Baptiste Maître
+
+4
+
+349.15
+
 Annexe
 Règlement sur l’exécution des peines sous la forme du travail
 d’intérêt général (Règlement sur le TIG)
@@ -107,7 +153,7 @@ Principes
 
 Article premier 1 Les conditions d’octroi du travail d’intérêt général (TIG)
 sont définies par l’article 79a CP3).
-2 Le TIG est admissible pour les peines privatives de liberté, les amendes 5) et
+2 Le TIG est admissible pour les peines privatives de liberté, les amendes5) et
 
 les peines pécuniaires.
 3 Le TIG n’est pas admis si l’amende ou la peine pécuniaire n’a pas été payée
@@ -120,7 +166,7 @@ Art. 2 1 Le TIG doit être accompli au profit d’institutions sociales, d’œu
 d’utilité publique ou de personnes dans le besoin.
 2 Le condamné exécute son TIG durant son temps libre.
 
-3
+5
 
 349.15
 3 Il n’est pas rémunéré.
@@ -174,7 +220,7 @@ l’infraction qui a conduit à la sanction;
 g) des garanties quant au respect des conditions-cadre posées par l’autorité
 d’exécution et par l’entreprise d’engagement.
 
-4
+6
 
 349.15
 
@@ -185,7 +231,7 @@ Procédure
 Tâches de
 l’autorité
 
-Art. 7 L’autorité d’exécution :
+Art. 712) L’autorité d’exécution :
 
 Obligation de la
 personne
@@ -199,7 +245,11 @@ a) informe la personne condamnée des modalités de cette forme d’exécution;
 b) impartit à la personne condamnée un délai pour le dépôt d’une demande
 relative à cette forme particulière d’exécution;
 c) examine la demande de la personne condamnée et les pièces jointes;
-d) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de
+d) contacte, si nécessaire, toutes les autorités compétentes, notamment en
+matière de droit des étrangers, en vue de s'assurer de la compatibilité de
+cette forme d'exécution avec la situation personnelle de la personne
+condamnée;
+e) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de
 l’exécution, ainsi que les conditions auxquelles elle est soumise.
 
 2 En particulier, la personne condamnée de nationalité étrangère remet une
@@ -228,14 +278,14 @@ b) le plan d’engagement du TIG, avec le début de l’engagement et le temps
 de travail;
 c) la surveillance du TIG, la communication du non-respect de l’obligation de
 travailler et l’annonce de la fin de l’engagement.
-2 La personne condamnée effectue huit heures de travail d’intérêt général par
 
-semaine au minimum.
-
-5
+7
 
 349.15
 
+2 La personne condamnée effectue huit heures de travail d’intérêt général par
+
+semaine au minimum.
 3
 
 La durée des déplacements et le temps des repas ne sont pas pris en
@@ -278,11 +328,12 @@ de
 Art. 13 1 Le cumul d’une peine privative de liberté de substitution pour
 amende ou peine pécuniaire pendant l’exécution du TIG implique en règle
 générale l’interruption du TIG.
-2 Si la personne condamnée ne remplit plus les conditions personnelles pour
+2 Si la personne condamnée ne remplit plus les conditions fixées aux articles
 
-le TIG ou si elle y renonce, celui-ci est interrompu. Le solde de peine privative
-de liberté est exécuté sous la forme ordinaire ou sous celle de la semidétention, si elle en remplit les conditions. Le cas échéant, la peine pécuniaire
-ou l’amende est recouvrée.
+4, 5 et 6 ou si elle y renonce, le TIG est interrompu. Le solde de peine
+privative de liberté est exécuté sous la forme ordinaire ou sous celle de la
+semi-détention, si elle en remplit les conditions. Le cas échéant, la peine
+pécuniaire ou l’amende est recouvrée.13)
 VI.
 Avertissement
 
@@ -292,13 +343,11 @@ Art. 14 L'autorité dont le condamné dépend peut adresser un avertissement
 au condamné qui ne respecte pas les conditions inhérentes au TIG ou si, de
 toute autre manière, il trompe la confiance mise en lui, notamment s’il :
 a) n’effectue pas le travail dans les délais;
-b) possède ou consomme des produits stupéfiants;
-c) ne respecte pas une obligation qui lui a été faite.
-
-6
+8
 
 349.15
-
+b) possède ou consomme des produits stupéfiants;
+c) ne respecte pas une obligation qui lui a été faite.
 Révocation du
 régime
 
@@ -343,18 +392,19 @@ condamnée.
 
 cas échéant, l’imputation se fait sur les amendes ou peines pécuniaires qui se
 prescrivent en premier.
+
+9
+
+349.15
+
 VIII. Participation aux frais d’exécution
 Principe
 
 Art. 20 La personne condamnée assume elle-même les frais liés à
 l’accomplissement du TIG, notamment les frais de déplacement entre le
 domicile et le lieu de travail et les frais des repas.
-
-7
-
-349.15
-
 IX.
+
 Principe
 
 Libération conditionnelle
@@ -388,26 +438,23 @@ sous forme de travail d’intérêt général.
 Le présent règlement est également applicable aux peines qui ont été
 prononcées avant son entrée en vigueur, mais dont l’exécution n’a pas encore
 débuté.
+
+10
+
+349.15
+
 4 Il est publié sur le site internet de la Conférence et par chaque canton selon
 
 la procédure qui lui est propre.
 Suivent les signatures
 
 1)
-2)
-3)
-4)
 
 RSJU 349.1
 RSJU 341.1
-RS 311.0
-RS 311.01
-
-8
-
-349.15
-
-Le TIG n’entre pas en ligne de compte pour les amendes d’ordre. Si la personne
+3) RS 311.0
+4) RS 311.01
+5) Le TIG n’entre pas en ligne de compte pour les amendes d’ordre. Si la personne
 condamnée ne paie pas l’amende d’ordre immédiatement ou dans le délai prescrit, elle fait
 l’objet d’une procédure pénale ordinaire. L’amende d’ordre infligée dans la procédure
 pénale ordinaire demeure réservée (voir les art. 6 et 14 de la loi du 18 mars 2016 sur les
@@ -427,10 +474,14 @@ la peine prononcée, avec imputation de la détention déjà effectuée.
 10) Est un employeur au sens du présent règlement toute institution ou personne auprès de
 laquelle une personne condamnée exécute un TIG.
 11) Abrogée par l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
-5)
+12) Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 10 janvier 2023, en vigueur
+depuis le 1er janvier 2023
+13) Nouvelle teneur selon l'article premier, alinéa 3, de l'arrêté du 10 janvier 2023, en vigueur
+depuis le 1er janvier 2023
+2)
 
-9
+11
 
 349.15
 
-10
+12
