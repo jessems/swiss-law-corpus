@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "130.11"
 title: "Justizreglement"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220382/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6324"
 format: "pdf"
 ---
 
 130.11
 Justizreglement (JR)
-vom 30.11.2010 (Fassung in Kraft getreten am 01.02.2022)
+vom 30.11.2010 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Schweizerische Zivilprozessordnung vom 19. Dezember
@@ -666,16 +666,20 @@ der Gerichtsschreiberei, so beträgt die Gebühr 50 Franken.
 Mediation (Art. 127 Abs. 3 JG)
 
 Art. 52
-Kosten der Mediation – Allgemeines
-1
-Das Honorar der Mediatorin oder des Mediators im Rahmen eines gerichtlichen Verfahrens wird von der in der Sache zuständigen Behörde aufgrund eines Stundentarifs von 150 Franken festgesetzt.
-2
-Die Auslagen werden zusätzlich in Rechnung gestellt.
+
+…
+
 Art. 53
-Kosten der Mediation – Bei unentgeltlicher Mediation
-1
-Bei unentgeltlicher Mediation beträgt die Entschädigung der Mediatorin
-oder des Mediators 130 Franken pro Stunde.
+
+…
+
+Art. 54
+
+…
+
+Art. 55
+
+…
 
 14
 
@@ -683,16 +687,6 @@ oder des Mediators 130 Franken pro Stunde.
 
 Justizreglement
 
-Art. 54
-
-Kosten der Mediation – Kindes- und familienrechtliche Angelegenheiten nicht vermögensrechtlicher Natur
-1
-In kindes- und familienrechtlichen Angelegenheiten nicht vermögensrechtlicher Natur (Art. 127 Abs. 2 JG) entspricht die Entschädigung pro Stunde derjenigen der unentgeltlichen Rechtspflege.
-Art. 55
-Kosten der Mediation – Rückforderung
-1
-In den Fällen nach Artikel 127 Abs. 2 JG kann das Amt für Justiz die
-Kosten innerhalb von zehn Jahren gemäss den Prozessordnungen zurückfordern.
 2.4
 
 Unentgeltliche Rechtspflege (Art. 123 und 124)
@@ -725,28 +719,28 @@ Auslagen
 1
 Die für die Führung des Prozesses notwendigen Auslagen werden zum
 Selbstkostenpreis verrechnet; die folgenden Bestimmungen bleiben vorbehalten.
-15
-
-130.11
-
-Justizreglement
-
+2
 Die Behörde legt die Kosten für Kopien, Portos und Telefonate pauschal auf
 5% der Grundentschädigung fest.
 3
 Die Reiseentschädigungen umfassen sämtliche Kosten (Transport, Verpflegung usw.) sowie die aufgewendete Zeit; sie werden nach den Artikeln 76 ff.
 dieses Reglements festgesetzt.
-2
-
 Art. 59
 Rückforderung (Art. 123 Abs. 3 JG)
 1
 Das Amt für Justiz kann die Rückerstattung der Kosten für die unentgeltliche Rechtspflege verlangen.
 2
 Es kann alle Unterlagen anfordern, die für die Feststellung der wirtschaftlichen Situation der rückgabepflichtigen Person notwendig sind.
-3
+15
+
+130.11
+
+Justizreglement
+
 Im Falle einer Bestreitung erlässt es eine Verfügung nach dem Gesetz über
 die Verwaltungsrechtspflege.
+3
+
 Art. 60
 Bereitschaftsdienst (Art. 144 JG)
 1
@@ -768,13 +762,6 @@ aufgeführt werden.
 Art. 61a Beschwerde
 1
 Die Festsetzungsentscheide können nach der Zivil- und der Strafprozessordnung mit Beschwerde beim Kantonsgericht angefochten werden.
-
-16
-
-130.11
-
-Justizreglement
-
 2.5
 2.5.1
 
@@ -791,6 +778,13 @@ Sie gelten für Kindes- und Erwachsenenschutzsachen sinngemäss.
 Sie gelten ebenfalls sinngemäss für die Parteientschädigungen, die von den
 Organen der Ziviljustiz zugesprochen werden, wenn sie über Streitsachen des
 Schuldbetreibungsrechts urteilen; die Spezialtarife bleiben vorbehalten.
+
+16
+
+130.11
+
+Justizreglement
+
 2.5.2
 
 Honorar
@@ -823,15 +817,7 @@ der Entschädigung: 6000 Franken;
 b) bei Streitigkeiten, die im vereinfachten Verfahren behandelt werden,
 wenn der Streitwert 30'000 Franken nicht übersteigt: Höchstbetrag der
 Entschädigung: 6000 Franken;
-17
-
-130.11
-
-Justizreglement
-
-c)
-
-bei Streitigkeiten, in denen die Kindes- und Erwachsenenschutzbehörde
+c) bei Streitigkeiten, in denen die Kindes- und Erwachsenenschutzbehörde
 eine Parteientschädigung zuspricht: Höchstbetrag der Entschädigung:
 3000 Franken;
 d) bei Intervention als Zivilpartei im Strafprozess:
@@ -845,7 +831,16 @@ e) bei Beschwerden gegen die Urteile des Einzelgerichts gemäss Buchstabe a: Hö
 f)
 bei Beschwerden gegen Urteile in vereinfachten Verfahren: derselbe
 Höchstbetrag der Entschädigung wie in erster Instanz;
-g) bei Beschwerden nach den Artikeln 103, 110 und 319 Bst. b ZPO:
+
+17
+
+130.11
+
+Justizreglement
+
+g)
+
+bei Beschwerden nach den Artikeln 103, 110 und 319 Bst. b ZPO:
 Höchstbetrag der Entschädigung: 3000 Franken;
 h) …
 2
@@ -867,16 +862,7 @@ In vermögensrechtlichen Streitigkeiten werden die gemäss Artikel 65 festgesetz
 a) um 15% für einen Streitwert von 42'000 Franken; dieser Satz erhöht
 sich je weitere 1000 Franken bis zum Betrag von 140'000 Franken gemäss Abstufung im Anhang 2; der Streitwert wird auf die nächsttieferen
 1000 Franken abgerundet;
-
-18
-
-130.11
-
-Justizreglement
-
-b)
-
-um 50% für einen Streitwert von 140'000 Franken; dieser Satz erhöht
+b) um 50% für einen Streitwert von 140'000 Franken; dieser Satz erhöht
 sich je weitere 5000 Franken bis zum Betrag von 700'000 Franken gemäss Abstufung im Anhang 2; der Streitwert wird auf die nächsttieferen
 5000 Franken abgerundet;
 c) um 150% für einen Streitwert von 700'000 Franken; dieser Satz erhöht
@@ -888,7 +874,12 @@ nächsttieferen 500'000 Franken abgerundet;
 e) um 350% für einen Streitwert von 17'000'000 Franken und mehr.
 3
 Der Streitwert nach Absatz 2 ist der nach den Artikeln 91 ff. ZPO berechnete Streitwert.
-4
+18
+
+130.11
+
+Justizreglement
+
 Wenn in einem Prozess zwischen Ehegatten güterrechtliche Ansprüche Gegenstand des Beweisverfahrens waren, bemisst die Behörde nach Billigkeit
 die für die entsprechenden Rechtsbegehren spezifische Arbeit und spricht die
 Hälfte des dem Streitwert der Rechtsbegehren entsprechenden Zuschlags zu.
@@ -902,23 +893,17 @@ Der Zuschlag kann bis auf die Hälfte des in Absatz 2 festgesetzten Betrags
 herabgesetzt werden, wenn der Prozess ohne Urteil erledigt wird, die zur Parteientschädigung verurteilte Partei säumig war, das Verfahren besonders kurz
 war oder ein offensichtliches Missverhältnis zwischen dem Streitwert und
 dem Interesse der Parteien am Prozess besteht.
+4
+
 Art. 67
 Detaillierte Festsetzung – Korrespondenz
 1
 Korrespondenz und Telefongespräche, die zur Führung des Prozesses notwendig waren und den Rahmen einer einfachen Aktenverwaltung nicht überschreiten, insbesondere Übermittlungsschreiben, Gesuche um Fristerstreckung oder um Verschiebung einer Verhandlung, geben einzig Anspruch auf
 ein Pauschalhonorar von höchstens 500 Franken.
-
-19
-
-130.11
-
-Justizreglement
-
+2
 Die Festsetzungsbehörde kann ausnahmsweise einen Betrag von bis zu 700
 Franken zusprechen, namentlich wenn die Korrespondenz ausserordentlich
 umfangreich war.
-2
-
 2.5.3
 
 Auslagen
@@ -935,6 +920,12 @@ dieses Reglements festgesetzt.
 4
 Wird das Honorar ohne Vorlage einer Kostenliste global festgesetzt, so berücksichtigt die Behörde die Auslagen bei der Festsetzung der Entschädigung
 angemessen.
+19
+
+130.11
+
+Justizreglement
+
 2.5.4
 
 Verfahren
@@ -959,13 +950,6 @@ Die Kostenliste kann durch eine Kopie der Buchhaltungskarte ersetzt werden, die 
 3
 Ferner führt die Liste nach der detaillierten Aufstellung der Leistungen das
 Total des Honorars, der Reiseentschädigungen und der übrigen Auslagen auf.
-
-20
-
-130.11
-
-Justizreglement
-
 Art. 71
 Vorlegen der Kostenliste – Vorlegefrist
 1
@@ -987,7 +971,13 @@ Die Festsetzungsbehörde entscheidet aufgrund der Gerichtsakten und gegebenenfal
 2
 Wurde die detaillierte Kostenliste nicht gemäss den Anforderungen der Artikel 69–71 dieses Reglements eingereicht, so entscheidet die Festsetzungsbehörde von Amtes wegen, gestützt auf die Gerichtsakten und die vorgelegten
 Belege.
-3
+
+20
+
+130.11
+
+Justizreglement
+
 Bei detaillierter Festsetzung wird der Festsetzungsentscheid grundsätzlich
 unmittelbar auf der Kostenliste vermerkt, indem das Total der zugesprochenen Beträge sowie die Höhe der Parteientschädigung, die sich daraus ergibt,
 angegeben wird; die Festsetzungsbehörde gibt auf der Liste ausserdem an, in
@@ -995,6 +985,8 @@ welchem Umfang sie Auslagen oder Honorare nicht gutgeheissen hat.
 4
 Der Entscheid zur Festsetzung der Auslagen ist Teil des Endentscheids und
 enthält eine Rechtsmittelbelehrung.
+3
+
 Art. 74
 
 …
@@ -1008,16 +1000,9 @@ Art. 75a
 1
 Der Staat übernimmt die Kosten der Verteidigung unter den Bedingungen
 nach Artikel 429 Abs. 1 Bst. a und 430 StPO.
-21
-
-130.11
-
-Justizreglement
-
+2
 Die als Parteientschädigung geschuldeten Anwaltshonorare und Anwaltsauslagen werden nach einem Stundentarif von 250 Franken festgesetzt. In
 Fällen, die eine besondere Komplexität aufweisen oder besondere Fachkenntnisse erfordern, kann der Stundenansatz jedoch bis auf 350 Franken angehoben werden.
-2
-
 2.6
 
 Reiseentschädigungen der Anwältinnen und Anwälte (Art. 124 JG
@@ -1037,12 +1022,19 @@ ihre Praktikantinnen und Praktikanten Anspruch auf eine Entschädigung von
 2.50 Franken je Kilometer.
 2
 Die Entfernung wird nach der kürzesten Strassenstrecke berechnet; massgebend ist der Distanzenanzeiger im Anhang 1 dieses Reglements.
-3
+21
+
+130.11
+
+Justizreglement
+
 Für Reisen ausserhalb des Kantons wird die Entschädigung gemäss Absatz
 1 festgesetzt.
 4
 Für Reisen innerhalb des Ortes, in dem sich das Anwaltsbüro befindet, wird
 die Entschädigung für den Hin- und Rückweg pauschal auf 30 Franken festgesetzt.
+3
+
 Art. 78
 Bei unentgeltlicher Rechtspflege
 1
@@ -1053,21 +1045,11 @@ und 90 Franken je Nacht.
 2
 Die mit der Auszahlung betraute Behörde berichtigt von Amtes wegen Entschädigungen, die nicht gemäss diesem Artikel berechnet wurden.
 Art. 79
-
 Anwältinnen und Anwälte aus andern Kantonen
-
-Die Reiseentschädigungen für Anwältinnen und Anwälte aus andern Kantonen werden gemäss Artikel 77 dieses Reglements festgesetzt.
 1
-
-22
-
-130.11
-
-Justizreglement
-
-Die Entschädigungen gehen zu Lasten der Klientin oder des Klienten, sofern die Richterin oder der Richter sie nicht ausdrücklich im Rahmen von Artikel 104 ff. ZPO teilweise oder ganz der Gegenpartei auferlegt.
+Die Reiseentschädigungen für Anwältinnen und Anwälte aus andern Kantonen werden gemäss Artikel 77 dieses Reglements festgesetzt.
 2
-
+Die Entschädigungen gehen zu Lasten der Klientin oder des Klienten, sofern die Richterin oder der Richter sie nicht ausdrücklich im Rahmen von Artikel 104 ff. ZPO teilweise oder ganz der Gegenpartei auferlegt.
 2a Entschädigung der Mitglieder der Gerichtsbehörden
 Art. 79a Sitzungsgelder – Nichtständige Mitglieder
 1
@@ -1079,6 +1061,13 @@ Franken, wenn die Sitzung weniger als zwei Stunden dauert.
 3
 Die Teilnahme an Sitzungen, die nach 17 Uhr beginnen, wird auf die gleiche Weise entschädigt; die Sitzungen werden jedoch selbst dann wie eine
 halbtägige Sitzung entschädigt, wenn sie weniger als zwei Stunden dauert.
+
+22
+
+130.11
+
+Justizreglement
+
 Art. 79b
 
 Sitzungsgelder – Ersatzrichterinnen und Ersatzrichter des
@@ -1102,17 +1091,9 @@ Sonntagen oder Feiertagen angesetzt sind.
 Art. 79d Übrige Entschädigungen
 1
 Die Bestimmungen des Reglements über das Staatspersonal gelten sinngemäss für Verpflegungs- und Reiseentschädigungen sowie für Entschädigungen im Schadensfall.
-
-23
-
-130.11
-
-Justizreglement
-
+2
 Die Reiseentschädigungen der Mitglieder des Kantonsgerichts werden hingegen zu 74 Rappen pro Kilometer der kürzesten Strecke berechnet, wenn die
 oder der Berechtigte ihr oder sein Privatauto benützt, oder nach den tatsächlichen Kosten, wenn sie oder er ein anderes Verkehrsmittel benützt.
-2
-
 Art. 79e Überweisung und periodische Anpassungen
 1
 Die gemäss diesem Abschnitt 2 geschuldeten Entschädigungen werden vom
@@ -1124,6 +1105,13 @@ die Entwicklung des Index der Konsumentenpreise an. Die Anpassung wird
 am Ende einer Legislaturperiode, Ende November, berechnet (Basis-Index:
 Dezember 2014 = 100 Pkt.); sie tritt in der folgenden Legislaturperiode in
 Kraft.
+
+23
+
+130.11
+
+Justizreglement
+
 3 Schlussbestimmungen
 Art. 80
 Übergangsbestimmung
@@ -1146,6 +1134,19 @@ und bei der Hilfe an Opfer von Straftaten (SGF 136.12);
 e) der Tarif vom 28. Juni 1988 der als Parteikosten in Zivilsachen geschuldeten Anwaltshonorare und -auslagen (SGF 137.21);
 f)
 der Beschluss vom 4. Juni 1974 betreffend die Festsetzung der Reiseentschädigungen der Rechtsanwälte (SGF 137.25);
+g) der Ausführungsbeschluss vom 9. Juli 1996 zum Bundesgesetz über die
+Gleichstellung von Frau und Mann (SGF 222.5.21);
+h) der Beschluss vom 23. November 1998 zur Bezeichnung der Offiziere
+der Kantonspolizei, denen die Aufgaben von Offizieren der Gerichtspolizei übertragen werden (SGF 32.15);
+i)
+der Tarif vom 16. November 1998 der Parteientschädigungen in
+Strafsachen (SGF 32.16);
+j)
+die Verordnung vom 27. Januar 2009 über den Zugriff der Gerichtsbehörden auf Daten der Kantonalen Steuerverwaltung über ein Abrufverfahren (SGF 32.17);
+k) die Verordnung vom 21. Dezember 2004 über die verdeckte Ermittlung
+(SGF 32.71);
+l)
+der Beschluss vom 4. September 1920 zwecks Festsetzung von Massnahmen zur Aufrechterhaltung von Ruhe und Ordnung (SGF 550.14);
 
 24
 
@@ -1153,25 +1154,9 @@ der Beschluss vom 4. Juni 1974 betreffend die Festsetzung der Reiseentschädigun
 
 Justizreglement
 
-g)
-h)
-i)
-j)
-k)
-l)
 m)
 n)
 
-der Ausführungsbeschluss vom 9. Juli 1996 zum Bundesgesetz über die
-Gleichstellung von Frau und Mann (SGF 222.5.21);
-der Beschluss vom 23. November 1998 zur Bezeichnung der Offiziere
-der Kantonspolizei, denen die Aufgaben von Offizieren der Gerichtspolizei übertragen werden (SGF 32.15);
-der Tarif vom 16. November 1998 der Parteientschädigungen in
-Strafsachen (SGF 32.16);
-die Verordnung vom 27. Januar 2009 über den Zugriff der Gerichtsbehörden auf Daten der Kantonalen Steuerverwaltung über ein Abrufverfahren (SGF 32.17);
-die Verordnung vom 21. Dezember 2004 über die verdeckte Ermittlung
-(SGF 32.71);
-der Beschluss vom 4. September 1920 zwecks Festsetzung von Massnahmen zur Aufrechterhaltung von Ruhe und Ordnung (SGF 550.14);
 die Verordnung vom 31. März 2008 über die Überwachung des Fernmeldeverkehrs bei der Suche nach einer vermissten Person (SGF
 551.42);
 der Beschluss vom 16. August 1995 über die Einführung eines einfachen und raschen Verfahrens für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung (SGF 842.1.19).
@@ -1196,7 +1181,20 @@ die Verordnung vom 9. Juli 2002 zur Bezeichnung der Verwaltungseinheiten der Dir
 5.
 das Reglement vom 17. Dezember 2002 über das Staatspersonal (StPR)
 (SGF 122.70.11);
-
+6.
+der Beschluss vom 19. November 1990 über die Einreihung der Funktionen des Staatspersonals (SGF 122.72.21);
+7.
+der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21);
+8.
+der Beschluss vom 8. Weinmonat (Oktober) 1832 betreffend die Festsetzung des Rangs der untergeordneten Behörden bei den öffentlichen
+Feierlichkeiten (SGF 129.3.21);
+9.
+der Beschluss vom 8. Juli 1986 über die Ausweise für Magistraten und
+Mitarbeiter des Staates (SGF 129.4.11);
+10. der Beschluss vom 5. Dezember 1977 betreffend die Festsetzung der
+Entschädigungen der Mitglieder der Gerichtsbehörden (SGF 131.0.16);
+11. der Tarif vom 17. Dezember 1991 der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz (SGF 150.12);
+12. der Beschluss vom 16. August 1989 über die Aufnahme von Pflegekindern (SGF 212.3.85);
 1)
 
 Anhang mit den Änderungen in der SGF nicht wiedergegeben.
@@ -1207,13 +1205,6 @@ Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 
 Justizreglement
 
-6.
-7.
-8.
-9.
-10.
-11.
-12.
 13.
 14.
 15.
@@ -1225,17 +1216,15 @@ Justizreglement
 20.
 21.
 22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
 
-der Beschluss vom 19. November 1990 über die Einreihung der Funktionen des Staatspersonals (SGF 122.72.21);
-der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21);
-der Beschluss vom 8. Weinmonat (Oktober) 1832 betreffend die Festsetzung des Rangs der untergeordneten Behörden bei den öffentlichen
-Feierlichkeiten (SGF 129.3.21);
-der Beschluss vom 8. Juli 1986 über die Ausweise für Magistraten und
-Mitarbeiter des Staates (SGF 129.4.11);
-der Beschluss vom 5. Dezember 1977 betreffend die Festsetzung der
-Entschädigungen der Mitglieder der Gerichtsbehörden (SGF 131.0.16);
-der Tarif vom 17. Dezember 1991 der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz (SGF 150.12);
-der Beschluss vom 16. August 1989 über die Aufnahme von Pflegekindern (SGF 212.3.85);
 der Beschluss vom 14. Juni 2000 über die unentgeltliche Rechtspflege
 bei der fürsorgerischen Freiheitsentziehung (SGF 212.5.52);
 das Ausführungsreglement vom 9. Dezember 1986 zum Gesetz über
@@ -1255,31 +1244,6 @@ die Verordnung vom 13. Mai 2003 über das Vorrücken und die Beförderung der Be
 551.13);
 die Verordnung vom 12. Dezember 2005 über die DNA-Profile (SGF
 551.17);
-
-26
-
-130.11
-
-Justizreglement
-
-23.
-24.
-25.
-26.
-27.
-28.
-29.
-30.
-31.
-32.
-33.
-34.
-35.
-36.
-37.
-38.
-39.
-
 das Reglement vom 20. Dezember 1983 betreffend die Pensionierung
 der Beamten der Kantonspolizei (SGF 551.33);
 der Ausführungsbeschluss vom 15. Dezember 1998 zum Konkordat
@@ -1293,6 +1257,28 @@ der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- 
 der Beschluss vom 24. März 1981 über den Schutz von Weinbergschnecken (SGF 721.1.21);
 der Beschluss vom 9. Juni 1998 über das Sammeln von Pilzen (SGF
 721.1.51);
+26
+
+130.11
+
+Justizreglement
+
+31.
+32.
+33.
+34.
+35.
+36.
+37.
+38.
+39.
+40.
+41.
+42.
+43.
+44.
+45.
+
 die Verordnung vom 14. Dezember 2009 über das Pilzreservat La
 Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF
 721.1.52);
@@ -1312,6 +1298,17 @@ der Vollziehungsbeschluss vom 4. Juni 1973 zum Bundesgesetz vom
 21. März 1969 über den Verkehr mit Giften (Giftgesetz) (SGF 818.11);
 der Beschluss vom 5. Dezember 2000 über die Bestattungen (SGF
 821.5.11);
+der Beschluss vom 3. Oktober 1983 betreffend Inkraftsetzung und Einführung des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) (SGF 841.4.12);
+das Ausführungsreglement vom 5. Februar 1990 zum Gesetz über die
+Schaffung einer Einigungsstelle für kollektive Arbeitsstreitigkeiten
+(SGF 862.21);
+der Beschluss vom 22. Weinmonat (Oktober) 1880 betreffend Anwendung der verschiedenen Gesetze über die Heiligung der Sonn- und Festtage (SGF 865.11);
+die Verordnung vom 2. Juni 2004 über die flankierenden Massnahmen
+zum freien Personenverkehr (FMV) (SGF 866.0.31);
+der Ausführungsbeschluss vom 9. Februar 1971 zur Bundesgesetzgebung über die Tierseuchen (ABTSG) (SGF 914.10.11);
+der Ausführungsbeschluss vom 24. Oktober 1938 zum Gesetz vom 2.
+Dezember 1899 über den Viehhandel, teilweise abgeändert durch die
+Gesetze vom 11. März 1921 und 17. November 1923 (SGF 914.3.21);
 
 27
 
@@ -1319,20 +1316,9 @@ der Beschluss vom 5. Dezember 2000 über die Bestattungen (SGF
 
 Justizreglement
 
-40.
+46.
 
-der Beschluss vom 3. Oktober 1983 betreffend Inkraftsetzung und Einführung des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) (SGF 841.4.12);
-41. das Ausführungsreglement vom 5. Februar 1990 zum Gesetz über die
-Schaffung einer Einigungsstelle für kollektive Arbeitsstreitigkeiten
-(SGF 862.21);
-42. der Beschluss vom 22. Weinmonat (Oktober) 1880 betreffend Anwendung der verschiedenen Gesetze über die Heiligung der Sonn- und Festtage (SGF 865.11);
-43. die Verordnung vom 2. Juni 2004 über die flankierenden Massnahmen
-zum freien Personenverkehr (FMV) (SGF 866.0.31);
-44. der Ausführungsbeschluss vom 9. Februar 1971 zur Bundesgesetzgebung über die Tierseuchen (ABTSG) (SGF 914.10.11);
-45. der Ausführungsbeschluss vom 24. Oktober 1938 zum Gesetz vom 2.
-Dezember 1899 über den Viehhandel, teilweise abgeändert durch die
-Gesetze vom 11. März 1921 und 17. November 1923 (SGF 914.3.21);
-46. das Reglement vom 11. Dezember 2001 über den Wald und den Schutz
+das Reglement vom 11. Dezember 2001 über den Wald und den Schutz
 vor Naturereignissen (WSR) (SGF 921.11);
 47. die Verordnung vom 16. Dezember 2003 über die Aufsicht über die
 Tier- und Pflanzenwelt und über die Jagd und die Fischerei (AufsV)
@@ -1353,12 +1339,6 @@ Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 
-28
-
-130.11
-
-Justizreglement
-
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 Anhang 2:
@@ -1367,7 +1347,7 @@ Distanzenanzeiger Hin und Rückfahrt in Kilometern zwischen
 den Bezirkshauptorten (Art. 77 Abs. 2)
 Honorare in vermögensrechtlichen Streitigkeiten (Art. 66)
 
-29
+28
 
 130.11
 
@@ -1529,7 +1509,7 @@ eingefügt
 Inhalt geändert
 geändert
 
-30
+29
 
 Inkrafttreten
 01.01.2011
@@ -1643,30 +1623,50 @@ Beschluss
 18.02.2022
 18.02.2022
 18.02.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Berührtes Element
 Art. 22
 Art. 3 Abs. 1
 Art. 7 Abs. 2
 Art. 79e Abs. 2
+Art. 52
+Art. 53
+Art. 54
+Art. 55
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Inkrafttreten
 01.01.2018
 01.02.2022
 01.02.2022
 01.02.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2017_076
 2022_018
 2022_018
 2022_018
+2022_125
+2022_125
+2022_125
+2022_125
 
 Inkrafttreten
 01.01.2011
@@ -1698,18 +1698,14 @@ Inkrafttreten
 01.01.2013
 01.07.2015
 01.07.2015
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2015
 01.07.2015
 01.07.2015
 01.01.2013
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
 
 Quelle (ASF seit 2002)
 2010_153
@@ -1741,18 +1737,14 @@ Quelle (ASF seit 2002)
 2012_129
 2015_057
 2015_057
+2022_125
+2022_125
+2022_125
+2022_125
 2015_057
 2015_057
 2015_057
 2012_129
-2012_129
-2015_057
-2016_038
-2015_057
-2015_057
-2015_057
-2015_057
-2015_057
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1785,18 +1777,14 @@ Art. 42
 Art. 43
 Art. 43
 Art. 47
+Art. 52
+Art. 53
+Art. 54
+Art. 55
 Art. 57
 Art. 58
 Art. 61a
 Art. 62
-Art. 64
-Art. 64
-Art. 64
-Art. 65
-Art. 68
-Art. 69
-Art. 71
-Art. 72
 
 Änderungstyp
 Grunderlass
@@ -1828,17 +1816,13 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 Beschluss
@@ -1871,25 +1855,29 @@ Beschluss
 18.12.2012
 22.06.2015
 22.06.2015
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 22.06.2015
 22.06.2015
 22.06.2015
 18.12.2012
-18.12.2012
-22.06.2015
-14.03.2016
-22.06.2015
-22.06.2015
-22.06.2015
-22.06.2015
-22.06.2015
 
-31
+30
 
 130.11
 
 Justizreglement
 Berührtes Element
+Art. 64
+Art. 64
+Art. 64
+Art. 65
+Art. 68
+Art. 69
+Art. 71
+Art. 72
 Art. 73
 Art. 74
 Abschnitt 2.5a
@@ -1906,6 +1894,14 @@ Anhang 1
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1920,6 +1916,14 @@ geändert
 Inhalt geändert
 
 Beschluss
+18.12.2012
+22.06.2015
+14.03.2016
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
 22.06.2015
 22.06.2015
 22.06.2015
@@ -1934,9 +1938,17 @@ Beschluss
 18.02.2022
 22.06.2015
 
-32
+31
 
 Inkrafttreten
+01.01.2013
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
@@ -1952,6 +1964,14 @@ Inkrafttreten
 01.07.2015
 
 Quelle (ASF seit 2002)
+2012_129
+2015_057
+2016_038
+2015_057
+2015_057
+2015_057
+2015_057
+2015_057
 2015_057
 2015_057
 2015_057
