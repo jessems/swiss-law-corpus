@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.22"
 title: "Verordnung über die Organisation des öffentlichen Beschaffungswesens"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222608/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23870"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Ordonnance
 sur l’organisation des marchés publics (OOMP)
-du 05.11.2014 (état au 01.11.2022)
+du 05.11.2014 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 20, alinéa 4 et l'article 21, alinéa 1 de la loi du 20 juin 1995 sur l'or ganisation du Conseil-exécutif et de l'administration (loi d'organisation,
-LOCA)1),
+vu l'article 20, alinéa 4 et l'article 21, alinéa 1 de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
 sur proposition de la Direction des finances,
 arrête:
 
@@ -52,20 +51,21 @@ qui leur sont subordonnées, à l'exception de celles qui se gèrent de façon a
 Elle s'applique aussi à d'autres organisations cantonales chargées de tâches
 publiques, dans la mesure où celles-ci participent à des marchés de l'administration cantonale.
 
+1)
+
 RSB 152.01
 * Tableaux des modifications à la fin du document
 14-109
-1)
 
 731.22
 
 2
 
+3
+
 Elle ne s'applique pas à d'autres organisations chargées de tâches publiques,
 dont notamment les communes et les autres collectivités qui relèvent de la législation sur les communes, ainsi que les organisations privées chargées de
 tâches publiques. L'offre de conseils est aussi réservée pour ces entités.
-3
-
 Art. 4
 Définitions
 1
@@ -97,11 +97,11 @@ Art. 6a *
 Durabilité
 1
 Les services d'achat prennent en considération le caractère durable des prestations achetées.
+2
+
 Ils prévoient à cette fin des critères correspondants ou des spécifications
 techniques, pour autant que cela n'implique pas une restriction excessive de la
 concurrence.
-2
-
 3
 
 Ils tiennent compte dans le prix, lorsque c'est possible, de tous les coûts pendant et après la durée d'utilisation prévue de la prestation.
@@ -127,10 +127,10 @@ Politique fournisseurs
 1
 Le nombre de fournisseurs par catégorie de prestations est aussi faible que
 possible et aussi élevé que nécessaire.
-Il est possible de recourir à plusieurs fournisseurs pour éliminer certains
-risques, en particulier celui d'une dépendance excessive.
 2
 
+Il est possible de recourir à plusieurs fournisseurs pour éliminer certains
+risques, en particulier celui d'une dépendance excessive.
 Art. 8a *
 Recours à des conseillères et conseillers externes
 1
@@ -150,10 +150,10 @@ ou ayant les compétences requises.
 Les services d'achat documentent la satisfaction aux conditions énoncées à
 l’alinéa 1 avant d’attribuer des marchés d’une valeur supérieure à 200'000
 francs.
-La Conférence cantonale des achats (CCA) édicte un guide sur l’application
-de cette disposition.
 3
 
+La Conférence cantonale des achats (CCA) édicte un guide sur l’application
+de cette disposition.
 Art. 8b *
 Tâches de conseil
 1
@@ -245,9 +245,8 @@ a
 
 La CAC mène la procédure d'achat, conclut des contrats-cadres et fixe
 d'autres conditions générales de la commande de prestations.
-b
-Les services demandeurs inscrivent les ressources financières dans leur
-budget et leur planification financière.
+b * Les services demandeurs inscrivent les ressources financières dans le
+budget et le plan intégré mission-financement.
 c
 Les services demandeurs ou, selon les prescriptions relatives aux compétences en matière d'autorisation de dépenses, les services qui leur sont
 supérieurs autorisent les dépenses et commandent les différentes prestations. Ils supportent les risques correspondants.
@@ -264,12 +263,12 @@ tôt leurs besoins à la CAC, en règle générale par Direction et dans le cadr
 processus de planification, en fournissant toutes les indications nécessaires à
 l'appel d'offres. Ils groupent si possible leurs besoins de biens ou de services
 de même nature.
+2
+
 En se fondant sur les besoins annoncés et les indications transmises par les
 services demandeurs et avec le concours de ceux-ci, la CAC fixe les exigences
 auxquelles doivent répondre les prestations à acquérir en tenant compte du
 principe de rentabilité.
-2
-
 3
 
 Elle informe sur les services qu'elle fournit.
@@ -278,10 +277,10 @@ Elle informe sur les services qu'elle fournit.
 
 6
 
-Elle permet aux personnes compétentes des services demandeurs de commander les prestations de manière aussi simple et dénuée de bureaucratie que
-possible.
 4
 
+Elle permet aux personnes compétentes des services demandeurs de commander les prestations de manière aussi simple et dénuée de bureaucratie que
+possible.
 5
 
 Elle édicte, avec le concours des services demandeurs, des instructions sur
@@ -307,14 +306,15 @@ Art. 17
 Contrats
 1
 Les services d'achat appliquent les conditions générales et les modèles de
-contrat prescrits par la CAC pour son domaine de compétence ou par le Bu reau central de coordination des achats (BCCA), à moins que l'affaire ne nécessite de par sa nature la négociation de conditions spéciales. Les normes et
+contrat prescrits par la CAC pour son domaine de compétence ou par le Bureau central de coordination des achats (BCCA), à moins que l'affaire ne nécessite de par sa nature la négociation de conditions spéciales. Les normes et
 standards usuels de la branche s'appliquent dans le domaine des constructions.
+2
+
 Pour des prestations qui sont périodiquement nécessaires, les services
 d'achat concluent en principe des contrats d'une durée maximale de cinq ans.
 Dans des cas motivés, ils peuvent conclure un contrat portant sur une durée
 plus longue ou convenir d'une prolongation modérée d'un contrat existant. Ils
 inscrivent ladite motivation au dossier.
-2
 
 3.2 Organes et tâches
 Art. 18
@@ -345,9 +345,9 @@ Elle se compose des responsables des CAC et du BCCA, ainsi que d'une représenta
 3
 
 Elle peut se faire assister de tiers ou de représentations d'autorités de surveillance, de services d'achat ou de services demandeurs.
-Elle peut désigner des groupes de spécialistes et leur déléguer des tâches relevant de son domaine.
 4
 
+Elle peut désigner des groupes de spécialistes et leur déléguer des tâches relevant de son domaine.
 5
 
 La direction de la CCA incombe à l'Office d'informatique et d'organisation
@@ -375,8 +375,8 @@ achats lorsqu'elles concernent les tâches des services d'achat de plusieurs Dir
 f
 Il assure le secrétariat de la CCA.
 g * Il attribue des certificats conformément à l'article 7, alinéa 4 de l'ordonnance du 17 novembre 2021 concernant l’accord intercantonal sur les
-marchés publics (OAIMP)1).
-1)
+marchés publics (OAIMP)2).
+2)
 
 RSB 731.21
 
@@ -450,8 +450,9 @@ Les organes chargés des achats travaillent en partenariat dans l'accomplissemen
 
 Les instances de recours internes à l'administration communiquent au BCCA
 les décisions sur recours dans le domaine des achats.
-Les CAC et le BCCA accèdent aux données du système d'informations financières et de simap.ch pour analyser les achats.
 3
+
+Les CAC et le BCCA accèdent aux données du système d'informations financières et de simap.ch pour analyser les achats.
 
 4 Dispositions finales
 Art. 22
@@ -461,12 +462,12 @@ Les organes chargés des achats et les services qui leur sont supérieurs exécu
 2
 
 La mise en œuvre des méthodes d'achat prévues dans la présente ordonnance et l'introduction des instructions, outils, processus et moyens informatiques correspondants s'effectuent progressivement et en fonction de la durée
-des contrats et des cycles de vie des prestations déjà achetées. L'ancienne ré partition des compétences est maintenue tant que la mise en œuvre n'est pas
+des contrats et des cycles de vie des prestations déjà achetées. L'ancienne répartition des compétences est maintenue tant que la mise en œuvre n'est pas
 encore intervenue.
-Les services d'achat ont jusqu'au 1er janvier 2019 pour mettre les contrats
-existants, pour lesquels ils sont compétents, en conformité avec l'article 17.
 3
 
+Les services d'achat ont jusqu'au 1er janvier 2019 pour mettre les contrats
+existants, pour lesquels ils sont compétents, en conformité avec l'article 17.
 Art. 23
 Modification d'actes législatifs
 1
@@ -476,18 +477,18 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 
-1)
-2)
 3)
 4)
+5)
+6)
 
 Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la
-Chancellerie d'Etat (Ordonnance d'organisation CHA, OO CHA): 1)
+Chancellerie d'Etat (Ordonnance d'organisation CHA, OO CHA):3)
 Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la police et des affaires militaires (Ordonnance d'organisation
-POM, OO POM):2)
-Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (Ordonnance d'organisation FIN, OO FIN): 3)
+POM, OO POM):4)
+Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (Ordonnance d'organisation FIN, OO FIN):5)
 Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (Ordonnance
-d'organisation TTE, OO TTE):4)
+d'organisation TTE, OO TTE):6)
 RSB 152.211
 RSB 152.221.141
 RSB 152.221.171
@@ -500,9 +501,9 @@ RSB 152.221.191
 
 10
 
-Ordonnance du 18 mai 2005 sur le personnel (OPers): 5)
-Ordonnance fixant les émoluments de l'administration cantonale (Ordonnance sur les émoluments; OEmo):6)
-Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP): 7)
+Ordonnance du 18 mai 2005 sur le personnel (OPers):7)
+Ordonnance fixant les émoluments de l'administration cantonale (Ordonnance sur les émoluments; OEmo):8)
+Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP):9)
 
 Art. 24
 Entrée en vigueur
@@ -511,9 +512,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2015.
 
 Berne, le 5 novembre 2014
 
-5)
-6)
 7)
+8)
+9)
 
 RSB 153.011.1
 RSB 154.21
@@ -545,6 +546,7 @@ Décision
 21.09.2022
 21.09.2022
 21.09.2022
+16.11.2022
 
 Entrée en vigueur
 01.01.2015
@@ -563,6 +565,7 @@ Entrée en vigueur
 01.11.2022
 01.11.2022
 01.11.2022
+01.01.2023
 
 Elément
 
@@ -586,6 +589,7 @@ Art. 10 al. 2
 Art. 11 al. 1, b
 Art. 12
 Art. 14 al. 1
+Art. 14 al. 1, b
 
 première version
 modifié
@@ -602,6 +606,7 @@ abrogé
 modifié
 modifié
 abrogé
+modifié
 modifié
 
 14-109
@@ -620,6 +625,7 @@ modifié
 22-085
 22-085
 22-085
+22-099
 
 731.22
 
@@ -642,6 +648,7 @@ Art. 12
 Art. 12 al. 1
 Art. 13 al. 1, b
 Art. 14 al. 1
+Art. 14 al. 1, b
 Art. 19 al. 1, g
 Art. 19 al. 1, n
 Art. 21
@@ -659,6 +666,7 @@ Annexe 1
 17.11.2021
 10.03.2021
 21.09.2022
+16.11.2022
 17.11.2021
 17.11.2021
 17.11.2021
@@ -677,6 +685,7 @@ Entrée en vigueur
 01.02.2022
 01.05.2021
 01.11.2022
+01.01.2023
 01.02.2022
 01.02.2022
 01.02.2022
@@ -699,6 +708,7 @@ abrogé
 modifié
 modifié
 modifié
+modifié
 introduit
 titre modifié
 Contenu modifié
@@ -715,6 +725,7 @@ Contenu modifié
 21-111
 21-026
 22-085
+22-099
 21-111
 21-111
 21-111
