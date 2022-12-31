@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.211"
 title: "Besondere Studienordnung für den Studiengang Bachelor of Arts in Design der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/414.263.211-101.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.263.211-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23682"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -329,7 +329,7 @@ Ein unbegründet versäumter Leistungsnachweis wird mit dem Buchstaben F bewerte
 
 <sup>1</sup> Der Bachelortitel wird verliehen, wenn 180 ECTS-Punkte nachgewiesen und beide Teile der Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
 
-<sup>2</sup> Der Bachelorstudiengang wird mit dem Titel «Bachelor of Arts ZFH in Design mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.[^4]
+<sup>2</sup> Der Bachelorstudiengang wird mit dem Titel «Bachelor of Arts ZHdK in Design mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.[^4]
 
 # H. Schlussbestimmungen
 
@@ -340,6 +340,7 @@ Ein unbegründet versäumter Leistungsnachweis wird mit dem Buchstaben F bewerte
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Besondere Studienordnung des Studiengangs Bachelor of Arts in Design vom 6. September 2005 aufgehoben.
 
 [^1]: OS 64, 454. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
-[^2]: LS 414.262.
+[^2]: Obsolet.
 [^3]: Fassung gemäss B vom 7. Februar 2018 (OS 73, 253; ABl 2018-05-18). In Kraft seit 1. August 2018.
-[^4]: Eingefügt durch B vom 7. Februar 2018 (OS 73, 253; ABl 2018-05-18). In Kraft seit 1. August 2018.
+[^4]: Fassung gemäss B vom 24. August 2022 (OS 77, 577; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
+[^5]: Eingefügt durch B vom 7. Februar 2018 (OS 73, 253; ABl 2018-05-18). In Kraft seit 1. August 2018.
