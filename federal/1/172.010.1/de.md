@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220701-de-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230101-de-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Juli 2022)
+vom 25. November 1998 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -200,13 +200,13 @@ In Anhang 1 sind mit ihrer Zuordnung zu einem Departement abschliessend aufgelis
 
 <sup>2</sup> Für die Wahl besteht keine Altersbeschränkung.[^20]
 
-###### Art. 8c Vertretung der Geschlechter
+###### Art. 8c[^21] Vertretung der Geschlechter
 
-<sup>1</sup> Frauen und Männer müssen in einer ausserparlamentarischen Kommission mindestens mit je 30 Prozent vertreten sein. Längerfristig ist eine paritätische Vertretung beider Geschlechter anzustreben.
+<sup>1</sup> Frauen und Männer müssen in einer ausserparlamentarischen Kommission mindestens mit je 40 Prozent vertreten sein. Längerfristig ist eine paritätische Vertretung beider Geschlechter anzustreben.
 
-<sup>2</sup> Beträgt der Anteil der Frauen oder der Männer weniger als 30 Prozent, so verlangt die Bundeskanzlei vom zuständigen Departement eine schriftliche Begründung.
+<sup>2</sup> Beträgt der Anteil der Frauen oder der Männer weniger als 40 Prozent, so verlangt die Bundeskanzlei vom zuständigen Departement eine schriftliche Begründung.
 
-###### Art. 8c<sup>bis</sup>[^21] Vertretung der Sprachgemeinschaften
+###### Art. 8c<sup>bis</sup>[^22] Vertretung der Sprachgemeinschaften
 
 <sup>1</sup> In den ausserparlamentarischen Kommissionen müssen nach Möglichkeit deutsch-, französisch- und italienischsprachige Personen vertreten sein. Eine Vertretung einer rätoromanischsprachigen Person ist anzustreben.
 
@@ -233,25 +233,25 @@ Eine Überschreitung ist insbesondere dann gerechtfertigt, wenn:
 Die Einsetzungsverfügung hat insbesondere folgenden Inhalt:
 
 - a. Sie begründet die Notwendigkeit der Kommission und umschreibt detailliert ihre Aufgaben.
-- b.[^22] …
-- c.[^23] Sie nennt die Mitgliederzahl und gegebenenfalls die Gründe für eine Überschreitung der gesetzlichen Höchstzahl an Mitgliedern.
-- d.[^24] …
+- b.[^23] …
+- c.[^24] Sie nennt die Mitgliederzahl und gegebenenfalls die Gründe für eine Überschreitung der gesetzlichen Höchstzahl an Mitgliedern.
+- d.[^25] …
 - e. Sie regelt die Organisation.
 - f. Sie regelt die Berichterstattung und die Information der Öffentlichkeit.
 - g. Sie regelt die Schweigepflicht.
-- g<sup>bis</sup>.[^25] Sie hält fest, welcher Entschädigungskategorie die Kommission nach den Artikeln 8*n* und 8*p* sowie dem Anhang 2 angehört.
+- g<sup>bis</sup>.[^26] Sie hält fest, welcher Entschädigungskategorie die Kommission nach den Artikeln 8*n* und 8*p* sowie dem Anhang 2 angehört.
 - h. Sie legt die Verwendungsrechte des Bundes an allenfalls entstehenden urheberrechtlich geschützten Werken und Verfahren fest.
 - i. Sie regelt wenn nötig die Beziehungen der Kommission zu Kantonen und Parteien sowie zu anderen Organisationen.
-- j.[^26] Sie teilt die Kommission der zuständigen Behörde (Departement oder Bundeskanzlei) zu und bezeichnet die Verwaltungsstelle, die für die Kommission das Sekretariat führt.
-- k.[^27] Sie nennt die Dienststelle, die für die Finanzierung der ausserparlamentarischen Kommission zuständig ist.
-- l.[^28] Sie regelt das Auskunftsrecht der Kommission gegenüber der Verwaltung.
-- m.[^29] Für ausserparlamentarische Kommissionen, die mit Aufsichts- oder Regulierungsaufgaben betraut sind, enthält sie das Anforderungsprofil für deren Mitglieder.
+- j.[^27] Sie teilt die Kommission der zuständigen Behörde (Departement oder Bundeskanzlei) zu und bezeichnet die Verwaltungsstelle, die für die Kommission das Sekretariat führt.
+- k.[^28] Sie nennt die Dienststelle, die für die Finanzierung der ausserparlamentarischen Kommission zuständig ist.
+- l.[^29] Sie regelt das Auskunftsrecht der Kommission gegenüber der Verwaltung.
+- m.[^30] Für ausserparlamentarische Kommissionen, die mit Aufsichts- oder Regulierungsaufgaben betraut sind, enthält sie das Anforderungsprofil für deren Mitglieder.
 
-###### Art. 8e<sup>bis</sup>[^30] Wahl der Mitglieder
+###### Art. 8e<sup>bis</sup>[^31] Wahl der Mitglieder
 
 Der Bundesrat wählt die Mitglieder. Er bestimmt deren Funktion, soweit diese sich nicht aus spezialrechtlichen Bestimmungen über die Organisation der betreffenden Kommission ergibt.
 
-###### Art. 8e<sup>ter</sup>[^31] Karenzfrist für Mitglieder von Kommissionen, die mit Aufsichts‑ und Regulierungsaufgaben betraut sind
+###### Art. 8e<sup>ter</sup>[^32] Karenzfrist für Mitglieder von Kommissionen, die mit Aufsichts‑ und Regulierungsaufgaben betraut sind
 
 <sup>1</sup> Der Bundesrat kann für Mitglieder von Kommissionen, die mit Aufsichts- und Regulierungsaufgaben betraut sind, im Wahlbeschluss eine Karenzfrist ansetzen, wenn zu erwarten ist, dass der unmittelbare Wechsel eines Mitglieds nach dem Ausscheiden aus der Kommission in eine Tätigkeit bei Arbeits- oder Auftraggebern des beaufsichtigten oder regulierten Bereichs zu einem Interessenkonflikt führt.
 
@@ -270,7 +270,7 @@ Ein Interessenkonflikt liegt insbesondere vor, wenn:
 
 <sup>6</sup> Zu Unrecht bezogene Karenzfristentschädigungen müssen zurückerstattet werden.
 
-###### Art. 8f[^32] Offenlegung der Interessenbindungen
+###### Art. 8f[^33] Offenlegung der Interessenbindungen
 
 <sup>1</sup>
 
@@ -282,13 +282,13 @@ Jedes Kommissionsmitglied informiert über seine:
 - d. dauernden Leitungs- oder Beratungstätigkeiten für schweizerische und ausländische Interessengruppen;
 - e. Mitwirkung in anderen Organen des Bundes.
 
-<sup>2</sup> Das Berufsgeheimnis im Sinne des Strafgesetzbuches[^33] bleibt vorbehalten.
+<sup>2</sup> Das Berufsgeheimnis im Sinne des Strafgesetzbuches[^34] bleibt vorbehalten.
 
-<sup>3</sup> Das Kommissionsmitglied meldet jede Änderung der Interessenbindungen während der Amtsdauer unverzüglich dem zuständigen Departement. Dieses aktualisiert das Verzeichnis nach Artikel 8*k*.[^34]
+<sup>3</sup> Das Kommissionsmitglied meldet jede Änderung der Interessenbindungen während der Amtsdauer unverzüglich dem zuständigen Departement. Dieses aktualisiert das Verzeichnis nach Artikel 8*k*.[^35]
 
-<sup>4</sup> Das Kommissionsmitglied, das seine Interessenbindungen anlässlich der Wahl nicht vollständig offengelegt oder Änderungen der Interessenbindungen während der Amtsdauer nicht gemeldet hat und dies auch nach entsprechender Aufforderung durch die zuständige Behörde unterlässt, kann abberufen werden.[^35]
+<sup>4</sup> Das Kommissionsmitglied, das seine Interessenbindungen anlässlich der Wahl nicht vollständig offengelegt oder Änderungen der Interessenbindungen während der Amtsdauer nicht gemeldet hat und dies auch nach entsprechender Aufforderung durch die zuständige Behörde unterlässt, kann abberufen werden.[^36]
 
-###### Art. 8f<sup>bis</sup>[^36] Verwendung interner Informationen
+###### Art. 8f<sup>bis</sup>[^37] Verwendung interner Informationen
 
 <sup>1</sup> Kommissionsmitglieder dürfen nicht öffentlich bekannte Informationen, die sie im Rahmen ihrer Kommissionstätigkeit erlangen, nur für ihre Kommissionstätigkeit verwenden.
 
@@ -296,7 +296,7 @@ Jedes Kommissionsmitglied informiert über seine:
 
 ###### Art. 8g Amtsdauer
 
-<sup>1</sup> Die Amtsdauer der Mitglieder ausserparlamentarischer Kommissionen beträgt vier Jahre. Sie richtet sich nach der Legislaturperiode des Nationalrates. Sie beginnt am 1. Januar und endet am 31. Dezember.[^37]
+<sup>1</sup> Die Amtsdauer der Mitglieder ausserparlamentarischer Kommissionen beträgt vier Jahre. Sie richtet sich nach der Legislaturperiode des Nationalrates. Sie beginnt am 1. Januar und endet am 31. Dezember.[^38]
 
 <sup>2</sup> Das Mandat von Mitgliedern, die während der Amtsdauer gewählt werden, endet mit deren Ablauf.
 
@@ -316,7 +316,7 @@ Jedes Kommissionsmitglied informiert über seine:
 
 <sup>3</sup> Die Amtszeitbeschränkung gilt nicht für Bundesangestellte, deren Mitgliedschaft für die Aufgabenerfüllung erforderlich ist oder in einem anderen Erlass zwingend vorgeschrieben wird.
 
-###### Art. 8i<sup>bis</sup>[^38] Kommissionssekretariate
+###### Art. 8i<sup>bis</sup>[^39] Kommissionssekretariate
 
 <sup>1</sup> Jeder ausserparlamentarischen Kommission steht ein Sekretariat zur Verfügung, das von einer Stelle in der zentralen Bundesverwaltung geführt wird.
 
@@ -324,21 +324,21 @@ Jedes Kommissionsmitglied informiert über seine:
 
 <sup>3</sup> Vorbehalten bleiben abweichende spezialrechtliche Bestimmungen oder Bestimmungen in der Einsetzungsverfügung.
 
-###### Art. 8i<sup>ter</sup>[^39] Information der Öffentlichkeit
+###### Art. 8i<sup>ter</sup>[^40] Information der Öffentlichkeit
 
 Kommissionen, die gemäss ihrer Einsetzungsverfügung ohne Rücksprache mit der zuständigen Behörde kommunizieren, achten bei der Information der Öffentlichkeit zu politischen Fragen auf die gebotene Zurückhaltung.
 
-## 1b. Abschnitt:[^40] Leitungsorgane von Organisationen des Bundes sowie Bundesvertretungen in Organisationen des öffentlichen oder <br>privaten Rechts[^41]
+## 1b. Abschnitt:[^41] Leitungsorgane von Organisationen des Bundes sowie Bundesvertretungen in Organisationen des öffentlichen oder <br>privaten Rechts[^42]
 
-###### Art. 8j Befugnisse des Bundesrates[^42]
+###### Art. 8j Befugnisse des Bundesrates[^43]
 
-<sup>1</sup> Der Bundesrat wählt nach Massgabe der Organisationserlasse die Mitglieder der Leitungsorgane von öffentlich-rechtlichen Organisationen des Bundes, insbesondere die Mitglieder des Verwaltungs- oder Institutsrats von Anstalten des Bundes.[^43]
+<sup>1</sup> Der Bundesrat wählt nach Massgabe der Organisationserlasse die Mitglieder der Leitungsorgane von öffentlich-rechtlichen Organisationen des Bundes, insbesondere die Mitglieder des Verwaltungs- oder Institutsrats von Anstalten des Bundes.[^44]
 
-<sup>1bis</sup> Soweit die Wahl einem andern Wahlorgan obliegt oder ein Organisationserlass des öffentlichen oder privaten Rechts die Vertretung des Bundes in einem Leitungsorgan vorsieht, bestimmt oder wählt der Bundesrat die Mitglieder des entsprechenden Leitungsorgans, insbesondere die von der Generalversammlung zu wählenden und die nach den Artikeln 762 und 926 des Obligationenrechts[^44] abzuordnenden Vertreterinnen und Vertreter des Bundes.[^45]
+<sup>1bis</sup> Soweit die Wahl einem andern Wahlorgan obliegt oder ein Organisationserlass des öffentlichen oder privaten Rechts die Vertretung des Bundes in einem Leitungsorgan vorsieht, bestimmt oder wählt der Bundesrat die Mitglieder des entsprechenden Leitungsorgans, insbesondere die von der Generalversammlung zu wählenden und die nach den Artikeln 762 und 926 des Obligationenrechts[^45] abzuordnenden Vertreterinnen und Vertreter des Bundes.[^46]
 
 <sup>2</sup> Der Bundesrat erstellt für jede Organisation ein Anforderungsprofil mit den persönlichen und fachlichen Voraussetzungen einer Vertretung. Er übt sein Wahl- und Bestimmungsrecht gestützt auf dieses Anforderungsprofil aus.
 
-###### Art. 8j<sup>bis</sup>[^46] Karenzfrist für Mitglieder von Verwaltungs- und Institutsräten von Anstalten des Bundes, die mit Aufsichts- und Regulierungsaufgaben betraut sind
+###### Art. 8j<sup>bis</sup>[^47] Karenzfrist für Mitglieder von Verwaltungs- und Institutsräten von Anstalten des Bundes, die mit Aufsichts- und Regulierungsaufgaben betraut sind
 
 <sup>1</sup> Der Bundesrat kann für Mitglieder von Verwaltungs- und Institutsräten von Anstalten des Bundes, die mit Aufsichts- und Regulierungsaufgaben betraut sind, im Wahlbeschluss eine Karenzfrist ansetzen, wenn zu erwarten ist, dass der unmittelbare Wechsel eines Mitgliedes nach dem Ausscheiden aus dem Verwaltungs- und dem Institutsrat in eine Tätigkeit bei Arbeits- oder Auftraggebern des beaufsichtigten oder regulierten Bereichs zu einem Interessenkonflikt führt.
 
@@ -351,11 +351,11 @@ Ein Interessenkonflikt liegt insbesondere vor, wenn:
 
 <sup>3</sup> Artikel 8*e*<sup>ter</sup> Absätze 3–6 gelten sinngemäss.
 
-## 1c. Abschnitt:[^47] Verzeichnis der Mitglieder von ausserparlamentarischen <br>Kommissionen, Leitungsorganen und Bundesvertretungen
+## 1c. Abschnitt:[^48] Verzeichnis der Mitglieder von ausserparlamentarischen <br>Kommissionen, Leitungsorganen und Bundesvertretungen
 
 ###### Art. 8k
 
-<sup>1</sup> Die Bundeskanzlei veröffentlicht unter Mitwirkung der Departemente in elektronischer Form ein Verzeichnis der Mitglieder ausserparlamentarischer Kommissionen, der Mitglieder der Leitungsorgane von Organisationen des Bundes sowie der Vertreterinnen und Vertreter des Bundes in Organisationen des öffentlichen oder privaten Rechts.[^48]
+<sup>1</sup> Die Bundeskanzlei veröffentlicht unter Mitwirkung der Departemente in elektronischer Form ein Verzeichnis der Mitglieder ausserparlamentarischer Kommissionen, der Mitglieder der Leitungsorgane von Organisationen des Bundes sowie der Vertreterinnen und Vertreter des Bundes in Organisationen des öffentlichen oder privaten Rechts.[^49]
 
 <sup>2</sup>
 
@@ -366,18 +366,18 @@ Das Verzeichnis enthält über die Personen nach Absatz 1 folgende Angaben:
 - c. Muttersprache;
 - d. Geburtsjahr;
 - e. Titel;
-- f.[^49] Interessenbindungen;
-- g.[^50] Kanton gemäss Korrespondenzadresse.
+- f.[^50] Interessenbindungen;
+- g.[^51] Kanton gemäss Korrespondenzadresse.
 
-<sup>3</sup> …[^51]
+<sup>3</sup> …[^52]
 
 <sup>4</sup> Die Daten sind nach erfolgter Wahl bis zum Ausscheiden der Person abrufbar.
 
 <sup>5</sup> Sie können zu statistischen Zwecken historisiert werden.
 
-## 1d. Abschnitt:[^52] Entschädigung der Mitglieder ausserparlamentarischer Kommissionen
+## 1d. Abschnitt:[^53] Entschädigung der Mitglieder ausserparlamentarischer Kommissionen
 
-###### Art. 8l[^53] Anspruchsberechtigte
+###### Art. 8l[^54] Anspruchsberechtigte
 
 Anspruch auf eine Entschädigung im Sinne dieses Abschnittes hat die Person, die als Mitglied oder als Ersatzmitglied einer ausserparlamentarischen Kommission gewählt wurde und für diese Kommission tätig ist.
 
@@ -398,13 +398,13 @@ Die gesellschaftsorientierten Kommissionen werden in Bezug auf die Entschädigun
 - b. der Kategorie G2, wenn die Tätigkeit der Kommission von ihren Mitgliedern ein hohes allgemeines Fachwissen verlangt und die Kommission hoheitliche Entscheidbefugnisse hat;
 - c. der Kategorie G1, wenn die Tätigkeit der Kommission von ihren Mitgliedern ein hohes allgemeines Fachwissen verlangt und die Kommission beratende Aufgaben hat.
 
-<sup>2</sup> Die Zuteilung der gesellschaftsorientierten Kommissionen zu den Entschädigungskategorien ist in Anhang 2 Ziffer 1 geregelt.[^54]
+<sup>2</sup> Die Zuteilung der gesellschaftsorientierten Kommissionen zu den Entschädigungskategorien ist in Anhang 2 Ziffer 1 geregelt.[^55]
 
 ###### Art. 8o Entschädigung der Mitglieder gesellschaftsorientierter <br>Kommissionen
 
 <sup>1</sup> Die Mitglieder und die Ersatzmitglieder gesellschaftsorientierter Kommissionen haben für ihre Kommissionstätigkeit Anspruch auf ein Taggeld.
 
-<sup>2</sup> Es gelten die in Anhang 2 Ziffer 1 aufgeführten Ansätze. Diese gelten für die Vizepräsidentin oder den Vizepräsidenten und für die übrigen Mitglieder.[^55]
+<sup>2</sup> Es gelten die in Anhang 2 Ziffer 1 aufgeführten Ansätze. Diese gelten für die Vizepräsidentin oder den Vizepräsidenten und für die übrigen Mitglieder.[^56]
 
 <sup>3</sup> Die Präsidentin oder der Präsident erhält ein um 25 Prozent erhöhtes Taggeld. Die zuständige Behörde kann der Präsidentin oder dem Präsidenten in begründeten Ausnahmefällen höchstens das doppelte Taggeld ausrichten.
 
@@ -413,9 +413,9 @@ Die gesellschaftsorientierten Kommissionen werden in Bezug auf die Entschädigun
 Verlangt die Spezialgesetzgebung oder die Einsetzungsverfügung von einem Mitglied einer Kommission Unabhängigkeit von der Branche, deren Tätigkeit in das Aufgabengebiet der Kommission fällt, und wird das Mitglied dadurch in der Ausübung seiner beruflichen Tätigkeiten eingeschränkt, so kann die zuständige Behörde:
 
 - a. sein Taggeld höchstens um 50 Prozent erhöhen; handelt es sich um die Präsidentin oder den Präsidenten, so wird das nach Absatz 3 erhöhte Taggeld berücksichtigt; und
-- b. dem Mitglied zusätzlich zu seinem Taggeld eine Pauschale von höchstens 30 000 Franken pro Jahr ausrichten; die ausgerichteten Pauschalen sind im Rahmen der Berichterstattung über die Gesamterneuerungswahlen nach Artikel 8*h* Absatz 3 auszuweisen und zu begründen.[^56]
+- b. dem Mitglied zusätzlich zu seinem Taggeld eine Pauschale von höchstens 30 000 Franken pro Jahr ausrichten; die ausgerichteten Pauschalen sind im Rahmen der Berichterstattung über die Gesamterneuerungswahlen nach Artikel 8*h* Absatz 3 auszuweisen und zu begründen.[^57]
 
-<sup>4</sup> Ist ein Mitglied ausserhalb von Sitzungen und Augenscheinen durch Aktenstudium, Berichte oder Vorbereitung von Referaten aussergewöhnlich beansprucht, so kann die zuständige Behörde ihm pro Jahr höchstens 16 zusätzliche Taggelder ausrichten. Erfordert ein in der Spezialgesetzgebung festgelegter Auftrag einen höheren Aufwand, so kann die zuständige Behörde im Einzelfall bewilligen, dass mehr als 16 zusätzliche Taggelder ausgerichtet werden. Taggelder, die über die 16 zusätzlichen Taggelder hinaus ausgerichtet werden, sind im Rahmen der Berichterstattung über die Gesamterneuerungswahlen nach Artikel 8*h* Absatz 3 auszuweisen und zu begründen.[^57]
+<sup>4</sup> Ist ein Mitglied ausserhalb von Sitzungen und Augenscheinen durch Aktenstudium, Berichte oder Vorbereitung von Referaten aussergewöhnlich beansprucht, so kann die zuständige Behörde ihm pro Jahr höchstens 16 zusätzliche Taggelder ausrichten. Erfordert ein in der Spezialgesetzgebung festgelegter Auftrag einen höheren Aufwand, so kann die zuständige Behörde im Einzelfall bewilligen, dass mehr als 16 zusätzliche Taggelder ausgerichtet werden. Taggelder, die über die 16 zusätzlichen Taggelder hinaus ausgerichtet werden, sind im Rahmen der Berichterstattung über die Gesamterneuerungswahlen nach Artikel 8*h* Absatz 3 auszuweisen und zu begründen.[^58]
 
 <sup>5</sup> Muss ein Kommissionsmitglied seinen Wohnort am Tag vor der Sitzung verlassen oder kann es erst am Tag nach der Sitzung dorthin zurückkehren, so richtet ihm die zuständige Behörde für den Reisetag ein halbes Taggeld aus.
 
@@ -434,13 +434,13 @@ Die marktorientierten Kommissionen werden in Bezug auf die Entschädigung ihrer 
 - c. der Kategorie M2/B, wenn die Arbeitsergebnisse der Kommission Einfluss auf eine ganze Branche haben, die Kommission das Funktionieren eines Marktes aber nur unterstützt und nicht beaufsichtigt;
 - d. der Kategorie M1, wenn die Arbeitsergebnisse der Kommission Einfluss auf einen Branchenbereich haben oder die Kommission Aufgaben im Schiedsbereich ausübt.
 
-<sup>2</sup> Die Zuteilung der marktorientierten Kommissionen zu den Entschädigungskategorien ist in Anhang 2 Ziffer 2 geregelt.[^58]
+<sup>2</sup> Die Zuteilung der marktorientierten Kommissionen zu den Entschädigungskategorien ist in Anhang 2 Ziffer 2 geregelt.[^59]
 
 ###### Art. 8q Entschädigung der Mitglieder marktorientierter Kommissionen
 
 <sup>1</sup> Die Mitglieder marktorientierter Kommissionen haben für ihre Kommissionstätigkeit Anspruch auf eine pauschale Entschädigung.
 
-<sup>2</sup> Es gelten die in Anhang 2 Ziffer 2 aufgeführten Ansätze. Im Rahmen dieser Ansätze und der nachfolgenden Bestimmungen dieses Artikels kann das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^59] für die Kommission für Technologie und Innovation eine differenzierte Entschädigungsregelung vorsehen.[^60]
+<sup>2</sup> Es gelten die in Anhang 2 Ziffer 2 aufgeführten Ansätze.[^60]
 
 <sup>3</sup> In diesen Ansätzen sind alle Kosten mit Ausnahme des Auslagenersatzes enthalten.
 
@@ -988,10 +988,10 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |---|---|---|---|---|
 |  |  | 1.1 | Bundeskanzlei (BK) Chancellerie fédérale (ChF) Cancelleria federale (CaF) Chanzlia federala (ChF) |  |
-|  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
+|  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
 |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  | 2.1.1 | Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB) Préposé fédéral à la protection des données et à la transparence (PFPDT) Incaricato federale della protezione dei dati e della trasparenza (IFPDT) Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) |
-|  |  | **2.2** | **Re****chtlich verselbstständigte Körperschaften, Anstalten und <br>Sti****f****tungen:** |  |
+|  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und****<br>Stif****tungen:** |  |
 |  |  |  | Keine |  |
 |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  | Keine |  |
@@ -1001,7 +1001,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) <br>Département fédéral des affaires étrangères (DFAE) <br>Dipartimento federale degli affari esteri (DFAE) <br>Departament federal d’affars exteriurs (DFAE) |  |  |
 |---|---|---|---|---|
-|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwa****l****tung:** |  |
+|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
 |  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’Etat du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
 |  |  |  | 1.3 | *Aufgehoben* |
@@ -1010,7 +1010,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.6 | *Aufgehoben* |
 |  |  |  | 1.7 | Direktion für Ressourcen (DR) Direction des ressources (DR) Direzione delle risorse (DR) Direcziun da resursas (DR) |
 |  |  |  | 1.8 | Konsularische Direktion (KD) Direction consulaire (DC) Direzione consolare (DC) Direcziun consulara (DC) |
-|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |
+|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |
 |  |  |  |  | Keine |
 
 |  | II. | Eidgenössisches Departement des Innern (EDI) <br>Département fédéral de l’intérieur (DFI) <br>Dipartimento federale dell’interno (DFI) <br>Departament federal da l’intern (DFI) |  |  |  |
@@ -1025,15 +1025,15 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.7 | Bundesamt für Statistik (BFS) Office fédéral de la statistique (OFS) Ufficio federale di statistica (UST) Uffizi federal da statistica (UST) |  |
 |  |  |  | 1.8 | Bundesamt für Sozialversicherungen (BSV) Office fédéral des assurances sociales (OFAS) Ufficio federale delle assicurazioni sociali (UFAS) Uffizi federal d’assicuranzas socialas (UFAS) |  |
 |  |  |  | 1.9 | Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) Office fédéral de la sécurité alimentaire et des affaires <br>vétérinaires (OSAV) Ufficio federale della sicurezza alimentare e di veterinaria (USAV) Uffizi federal da segirezza alimentara e fatgs veterinars (USAV) |  |
-|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
+|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
 |  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  |  | Keine |
-|  |  |  | **2.****2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
+|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
-|  |  |  |  | 2.2.4 | Compenswiss (Ausgleichsfonds AHV/IV/EO) compenswiss (Fonds de compensation AVS/AI/APG) compenswiss (Fondi die compensazione AVS/AI/IPG) Compenswiss (Fonds da cumpensaziun AVS/AI/UCG) |
-|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bu****n****des:** |  |
+|  |  |  |  | 2.2.4 | Ausgleichsfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi di compensazione AVS/AI/IPG (compenswiss) Fonds da cumpensaziun AVS/AI/UCG (Compenswiss) |
+|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  |  |  | Keine |
 
 |  | III. | Eidgenössisches Justiz- und Polizeidepartement (EJPD) <br>Département fédéral de justice et police (DFJP) <br>Dipartimento federale di giustizia e polizia (DFGP) <br>Departament federal da giustia e polizia (DFGP) |  |  |  |
@@ -1043,17 +1043,17 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.2 | Bundesamt für Justiz (BJ) Office fédéral de la justice (OFJ) Ufficio federale di giustizia (UFG) Uffizi federal da giustia (UFG) |  |
 |  |  |  | 1.3 | Bundesamt für Polizei (fedpol) Office fédéral de la police (fedpol) Ufficio federale di polizia (fedpol) Uffizi federal da polizia (fedpol) |  |
 |  |  |  | 1.4 | Staatssekretariat für Migration (SEM) Secrétariat d’Etat aux migrations (SEM) Segreteria di Stato della migrazione (SEM) Secretariat da stadi per migraziun (SEM) |  |
-|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersö****n****lichkeit:** |  |
-|  |  |  |  | 2.1.1 | *A**ufgehoben* |
+|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
+|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
+|  |  |  |  | 2.1.1 | *Aufgehoben* |
 |  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
-|  |  |  | **2.****2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
+|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) |
 |  |  |  |  | 2.2.3 | Eidgenössische Revisionsaufsichtsbehörde (RAB) Autorité fédérale de surveillance en matière de révision (ASR) Autorità federale di sorveglianza dei revisori (ASR) Autoritad federala da surveglianza en chaussas da revisiun (ASR) |
-|  |  |  |  | 2.2.4 | Eidgenössisches Institut für Metrologie METAS Institut fédéral de métrologie METAS Istituto federale di metrologia METAS Institut federal da metrologia METAS |
-|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bu****n****des:** |  |
+|  |  |  |  | 2.2.4 | Eidgenössisches Institut für Metrologie (METAS) Institut fédéral de métrologie (METAS) Istituto federale di metrologia (METAS) Institut federal da metrologia (METAS) |
+|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  |  | Keine |  |
 
 |  | IV. | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) <br>Département fédéral de la défense, de la protection de la population <br>et des sports (DDPS) <br>Dipartimento federale della difesa, della protezione della popolazione <br>e dello sport (DDPS) <br>Departament federal da defensiun, protecziun da la populaziun e sport (DDPS) |  |  |  |
@@ -1072,7 +1072,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.5*a* | Bundesamt für Landestopografie (swisstopo) Office fédéral de topographie (swisstopo) Ufficio federale di topografia (swisstopo) Uffizi federal da topografia (swisstopo) |  |
 |  |  |  | 1.6 | Bundesamt für Bevölkerungsschutz (BABS) Office fédéral de la protection de la population (OFPP) Ufficio federale della protezione della popolazione (UFPP) Uffizi federal da protecziun da la populaziun (UFPP) |  |
 |  |  |  | 1.7 | Bundesamt für Sport (BASPO) Office fédéral du sport (OFSPO) Ufficio federale dello sport (UFSPO) Uffizi federal da sport (UFSPO) |  |
-|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
+|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 2.1 | Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit: |  |
 |  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità de vigilanza indipendente sulle attività informative Autoridad da surveglianza independenta davart las activitads d'informaziun |
 
@@ -1088,14 +1088,14 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.7 | Bundesamt für Informatik und Telekommunikation (BIT) Office fédéral de l’informatique et de la télécommunication (OFIT) Ufficio federale dell’informatica e della telecomunicazione (UFIT) Uffizi federal d’informatica e da telecommunicaziun (UFIT) |  |
 |  |  |  | 1.8 | Bundesamt für Bauten und Logistik (BBL) Office fédéral des constructions et de la logistique (OFCL) Ufficio federale delle costruzioni e della logistica (UFCL) Uffizi federal per edifizis e logistica (UFEL) |  |
 |  |  |  | 1.9 | *Aufgehoben* |  |
-|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersö****n****lichkeit:** |  |
+|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
+|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) |
-|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
+|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) |
 |  |  |  |  |  | Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da finanzas (FINMA) |
-|  |  |  |  | 2.2.2 | Pensionskasse des Bundes PUBLICA Caisse fédérale de pensions PUBLICA Cassa pensioni della Confederazione PUBLICA Cassa federala da pensiun PUBLICA |
-|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bu****n****des:** |  |
+|  |  |  |  | 2.2.2 | Pensionskasse des Bundes (PUBLICA) Caisse fédérale de pensions (PUBLICA) Cassa pensioni della Confederazione (PUBLICA) Cassa federala da pensiun (PUBLICA) |
+|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  |  | Keine |  |
 
 |  | VI. | Eidgenössisches Departement für Wirtschaft, <br>Bildung und Forschung (WBF) <br>Département fédéral de l’économie, de la formation et <br>de la recherche (DEFR) <br>Dipartimento federale dell’economia, della formazione e <br>della ricerca (DEFR) <br>Departament federal d’economia, furmaziun e retschertga (DEFR) |  |  |  |
@@ -1110,10 +1110,10 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.7 | Bundesamt für wirtschaftliche Landesversorgung (BWL) Office fédéral pour l’approvisionnement économique du pays (OFAE) Ufficio federale per l’approvvigionamento economico del Paese (UFAE) Uffizi federal per il provediment economic dal pajais (UFPE) |  |
 |  |  |  | 1.8 | Bundesamt für Wohnungswesen (BWO) Office fédéral du logement (OFL) Ufficio federale delle abitazioni (UFAB) Uffizi federal d’abitaziuns (UFAB) |  |
 |  |  |  | 1.9 | Bundesamt für Zivildienst (ZIVI) Office fédéral du service civil (CIVI) Ufficio federale del servizio civile (CIVI) Uffizi federal dal servetsch civil (CIVI) |  |
-|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch versel****bstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
+|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
+|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  | 2.1.1 | Bereich der Eidgenössischen Technischen Hochschulen <br>(ETH-Bereich) Domaine des écoles polytechniques fédérales <br>(domaine des EPF) Settore dei politecnici federali (settore dei PF) Sectur da las scolas politecnicas federalas <br>(sectur da las PF) |
-|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
+|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
@@ -1125,7 +1125,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA) Laboratoire fédéral d’essai des matériaux et de recherche (EMPA) Laboratorio federale di prova dei materiali e di ricerca (EMPA) Institut federal da controlla da material e da perscrutaziun (EMPA) |
 |  |  |  |  | 2.2.10 | Eidgenössische Anstalt für Wasserversorgung, <br>Abwasserreinigung und Gewässerschutz (EAWAG) Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG) Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (EAWAG) Institut federal per provediment, serenaziun e protecziun da las auas (EAWAG) |
 |  |  |  |  | 2.2.11 | Schweizerische Agentur für Innovationsförderung <br>(Innosuisse) Agence suisse pour l’encouragement de l’innovation (Innosuisse) Agenzia svizzera per la promozione dell’innovazione (Innosuisse) Agentura svizra per la promoziun da l’innovaziun <br>(Innosuisse) |
-|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bu****n****des:** |  |
+|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  |  | 2.3.1 | Swiss Investment Fund for Emerging Markets <br>(SIFEM AG) Swiss Investment Fund for Emerging Markets <br>(SIFEM SA) Swiss Investment Fund for Emerging Markets <br>(SIFEM SA) Swiss Investment Fund for Emerging Markets <br>(SIFEM SA) |
 
 |  | VII. | Eidgenössisches Departement für Umwelt, Verkehr, Energie <br>und Kommunikation (UVEK) <br>Département fédéral de l’environnement, des transports, de l’énergie <br>et de la communication (DETEC) <br>Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC) <br>Departament federal per ambient, traffic, energia e communicaziun (DATEC) |  |  |  |
@@ -1139,14 +1139,14 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.6 | Bundesamt für Kommunikation (BAKOM) Office fédéral de la communication (OFCOM) Ufficio federale delle comunicazioni (UFCOM) Uffizi federal da communicaziun (UFCOM) |  |
 |  |  |  | 1.7 | Bundesamt für Umwelt (BAFU) Office fédéral de l’environnement (OFEV) Ufficio federale dell’ambiente (UFAM) Uffizi federal d’ambient (UFAM) |  |
 |  |  |  | 1.8 | Bundesamt für Raumentwicklung (ARE) Office fédéral du développement territorial (ARE) Ufficio federale dello sviluppo territoriale (ARE) Uffizi federal da svilup dal territori (ARE) |  |
-|  |  | **2.** | **Verwaltungseinheiten****der**dezentralen**Bundesverwa****l****tung:** |  |  |
+|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
 |  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  | Keine |  |
-|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
+|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössisches Nuklearsicherheitsinspektorat (ENSI) Inspection fédérale de la sécurité nucléaire (IFSN) Ispettorato federale della sicurezza nucleare (IFSN) Inspecturat federal per la segirezza nucleara (IFSN) |
 |  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen Fonds de désaffectation et Fonds de gestion pour les installations nucléaires Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari Fond da serrada e fond da dismessa per ils implants nuclears |
 |  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (Trassenvergabestelle) Service suisse d’attribution des sillons (Service d’attribution des sillons) Servizio svizzero di assegnazione delle tracce (Servizio di assegnazione delle tracce) Servetsch svizzer d’attribuziun dals trassés (Servetsch d’attribuziun dals trassés) |
-|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bu****n****des:** |  |
+|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  |  | Keine |  |
 
 Anhang 2
@@ -1182,7 +1182,7 @@ Anhang 2
 | Zuständiges <br>Departement | Ausserparlamentarische Kommission |
 |---|---|
 | EDA | Beratende Kommission für internationale Zusammenarbeit Schweizerische UNESCO-Kommission |
-| EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung und <br>‑bewältigung Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland Eidgenössische Kommission für die Belange des Artenschutzübereinkommens Kommission für Stalleinrichtungen |
+| EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die Belange des Artenschutzübereinkommens CITES Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung und <br>‑bewältigung Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland Kommission für Stalleinrichtungen |
 | EFD | Kommission für die Harmonisierung der direkten Steuern des <br>Bundes, der Kantone und der Gemeinden Schlichtungskommission nach Gleichstellungsgesetz Mehrwertsteuer-Konsultativgremium |
 | EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^113] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
 | WBF | Beratende Kommission für Landwirtschaft Tripartite eidgenössische Kommission für Angelegenheiten der IAO Eidgenössische Arbeitskommission Eidgenössische Berufsbildungskommission Eidgenössische Kommission für Konsumentenfragen Eidgenössische Kommission für Weltraumfragen Eidgenössische Kommission für Wohnungswesen Eidgenössische Akkreditierungskommission Eidgenössische Berufsmaturitätskommission Eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten Eidgenössische Stipendienkommission für ausländische Studierende Fachkommission für Zolltariffragen KMU-Forum Kommission für Wirtschaftspolitik Kommission für das Beschaffungswesen Bund-Kantone Landwirtschaftlicher Forschungsrat Schweizerisches nationales FAO-Komitee Tripartite Kommission des Bundes im Rahmen der flankierenden Massnahmen zum freien Personenverkehr Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen |
@@ -1256,46 +1256,46 @@ Anhang 3
 [^18]: Fassung gemäss Anhang Ziff. 1 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
 [^19]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5949).
 [^20]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
-[^21]: Eingefügt durch Anhang Ziff. II 2 der Sprachenverordnung vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2653).
-[^22]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3819).
-[^23]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
-[^24]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3819).
-[^25]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^26]: Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6137).
-[^27]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
+[^21]: Fassung gemäss Ziff. I 1 der V vom 9. Dez. 2022 über die Anpassung von Verordnungen infolge der Überprüfung 2022 der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2023 (AS 2022 842).
+[^22]: Eingefügt durch Anhang Ziff. II 2 der Sprachenverordnung vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2653).
+[^23]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3819).
+[^24]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
+[^25]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3819).
+[^26]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^27]: Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6137).
 [^28]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
-[^29]: Eingefügt durch Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^30]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
-[^31]: Eingefügt durch Ziff. I 1 der Karenzfristverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5019).
-[^32]: Siehe auch Abs. 2 der UeB der Änd. vom 26. Nov. 2008 am Schluss dieses Textes.
-[^33]: SR 311.0
-[^34]: Fassung gemäss Ziff. I 8.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^35]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
-[^36]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 205).
-[^37]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
-[^38]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 205).
-[^39]: Eingefügt durch Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4445).
-[^40]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5949).
-[^41]: Fassung gemäss Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^42]: Eingefügt durch Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^43]: Fassung gemäss Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^44]: SR 220
-[^45]: Eingefügt durch Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^46]: Eingefügt durch Ziff. I 1 der Karenzfristverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5019).
-[^47]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5949).
-[^48]: Fassung gemäss Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^49]: Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
-[^50]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
-[^51]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4813).
-[^52]: Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6137).
-[^53]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 205).
-[^54]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^29]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
+[^30]: Eingefügt durch Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^31]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
+[^32]: Eingefügt durch Ziff. I 1 der Karenzfristverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5019).
+[^33]: Siehe auch Abs. 2 der UeB der Änd. vom 26. Nov. 2008 am Schluss dieses Textes.
+[^34]: SR 311.0
+[^35]: Fassung gemäss Ziff. I 8.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^36]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
+[^37]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 205).
+[^38]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
+[^39]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 205).
+[^40]: Eingefügt durch Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4445).
+[^41]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5949).
+[^42]: Fassung gemäss Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^43]: Eingefügt durch Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^44]: Fassung gemäss Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^45]: SR 220
+[^46]: Eingefügt durch Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^47]: Eingefügt durch Ziff. I 1 der Karenzfristverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5019).
+[^48]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5949).
+[^49]: Fassung gemäss Ziff. I der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^50]: Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
+[^51]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
+[^52]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4813).
+[^53]: Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6137).
+[^54]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 205).
 [^55]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^56]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3819). Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
-[^57]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 7 427).
-[^58]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^59]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^60]: Fassung gemäss Ziff. IV der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5461).
+[^56]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^57]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3819). Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
+[^58]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 7 427).
+[^59]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^60]: Fassung gemäss Ziff. I 1 der V vom 9. Dez. 2022 über die Anpassung von Verordnungen infolge der Überprüfung 2022 der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2024 (AS 2022 842).
 [^61]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3819).
 [^62]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 205).
 [^63]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
