@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20210601-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur l’approvisionnement en électricité
 
 (LApEl)
 
-du 23 mars 2007 (Etat le 1<sup>er</sup> juin 2021)
+du 23 mars 2007 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -495,11 +495,25 @@ L’ElCom est notamment compétente pour:
 
 Les décisions de l’ElCom peuvent faire l’objet d’un recours auprès du Tribunal administratif fédéral.
 
+# Chapitre 4a[^41] Projets pilotes
+
+###### Art. 23a
+
+<sup>1</sup> Le DETEC peut autoriser des projets pilotes visant le développement de technologies, de modèles d’affaires ou de produits innovants dans le secteur de l’énergie dans la mesure où ils permettent de recueillir des expériences en vue d’une modification de la loi.
+
+<sup>2</sup> Les projets pilotes sont limités d’un point de vue matériel, temporel et géographique. Leur durée maximale est de quatre ans. Elle peut être prolongée une fois de deux ans au plus.
+
+<sup>3</sup> Le DETEC règle les conditions-cadres pour chaque projet pilote ainsi que les droits et devoirs des participants par voie d’ordonnance. Les modalités de l’approvisionnement de base, les tâches des gestionnaires de réseau et l’utilisation du réseau peuvent s’écarter des dispositions de la présente loi.
+
+<sup>4</sup> Si dans le cadre d’un projet pilote, des consommateurs finaux sont exemptés de l’obligation de verser la rémunération pour l’utilisation du réseau, le DETEC peut prévoir que les coûts de réseau non couverts font partie des services-système de la société nationale du réseau de transport.
+
+<sup>5</sup> Le Conseil fédéral règle les conditions préalables, le déroulement et l’évaluation des projets pilotes.
+
 # Chapitre 5 Conventions internationales
 
 ###### Art. 24
 
-Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^41], le Conseil fédéral peut conclure des conventions internationales entrant dans le champ d’application de la présente loi.
+Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^42], le Conseil fédéral peut conclure des conventions internationales entrant dans le champ d’application de la présente loi.
 
 # Chapitre 6 Obligation de renseigner, secrets de fonction et d’affaires, taxe de surveillance
 
@@ -507,7 +521,7 @@ Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organis
 
 <sup>1</sup> Les entreprises du secteur de l’électricité sont tenues de donner aux autorités compétentes les informations nécessaires à l’exécution de la présente loi et de mettre à leur disposition les documents requis.
 
-<sup>2</sup> Les services de la Confédération et des cantons sont tenus de participer aux investigations de l’ElCom et de l’OFEN[^42] et de mettre à leur disposition les documents requis.
+<sup>2</sup> Les services de la Confédération et des cantons sont tenus de participer aux investigations de l’ElCom et de l’OFEN[^43] et de mettre à leur disposition les documents requis.
 
 ###### Art. 26 Secret de fonction et secret d’affaires
 
@@ -543,7 +557,7 @@ Est puni d’une amende de 100 000 francs au plus celui qui, délibérément:
 
 <sup>2</sup> Si l’auteur de l’infraction agit par négligence, l’amende peut atteindre 20 000 francs.
 
-<sup>3</sup> L’OFEN poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^43].
+<sup>3</sup> L’OFEN poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^44].
 
 # Chapitre 8 Dispositions finales
 
@@ -575,17 +589,17 @@ Les recettes provenant de procédures d’attribution axées sur les règles du 
 
 <sup>4</sup> Cinq ans au plus tard après l’entrée en vigueur de la présente loi, les entreprises d’approvisionnement en électricité transfèrent le réseau de transport à l’échelon de la Suisse à la société nationale. En contrepartie, elles se voient attribuer des actions de la société ainsi qu’éventuellement d’autres droits. Toute perte dépassant la valeur des actions et droits attribués fait l’objet d’une compensation de la part de la société nationale.
 
-<sup>5</sup> Si les entreprises d’approvisionnement en électricité ne s’acquittent pas de l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires d’office ou sur proposition de la société nationale. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^44] ne sont pas applicables.
+<sup>5</sup> Si les entreprises d’approvisionnement en électricité ne s’acquittent pas de l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires d’office ou sur proposition de la société nationale. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^45] ne sont pas applicables.
 
 <sup>6</sup> Les restructurations requises en vertu des al. 1 et 4 ne sont assujetties à aucun impôt fédéral, cantonal ou communal direct ou indirect.
 
-###### Art. 33a[^45] Disposition transitoire de la modification du 12 décembre 2014
+###### Art. 33a[^46] Disposition transitoire de la modification du 12 décembre 2014
 
 L’imputation des coûts pour l’énergie d’ajustement, appliquée sur la base du droit en vigueur, reste valable.
 
-###### Art. 33b[^46] Disposition transitoire relative à la modification du 17 mars 2017
+###### Art. 33b[^47] Disposition transitoire relative à la modification du 17 mars 2017
 
-<sup>1</sup> Les demandes de priorité dans le réseau de transport transfrontalier pour des livraisons au sens de l’art. 13, al. 3, effectuées conformément à l’ancien art. 17, al. 2[^47], et qui sont pendantes lors de l’entrée en vigueur de la modification du 17 mars 2017, sont traitées selon l’ancien droit.
+<sup>1</sup> Les demandes de priorité dans le réseau de transport transfrontalier pour des livraisons au sens de l’art. 13, al. 3, effectuées conformément à l’ancien art. 17, al. 2[^48], et qui sont pendantes lors de l’entrée en vigueur de la modification du 17 mars 2017, sont traitées selon l’ancien droit.
 
 <sup>2</sup> Les recours contre les décisions relatives aux demandes visées à l’al. 1 sont également traitées selon l’ancien droit.
 
@@ -599,7 +613,7 @@ L’imputation des coûts pour l’énergie d’ajustement, appliquée sur la ba
 
 <sup>3</sup> Un arrêté fédéral sujet au référendum met en vigueur les art. 7 et 13, al. 3, let. b, et abroge les art. 6, 13, al. 3, let. a, et 29, al. 1, let. a, cinq ans après l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur[^48]: 1<sup>er</sup> janv. 2008<br>Art. 21 et 22: 15 juillet 2007<br>Annexe ch. 2 (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur l’énergie): 1<sup>er</sup> avril 2008<br>Annexe ch. 2 (art. 7*a*, al. 2 et 3, de la modification de la loi sur l’énergie): <br>1<sup>er</sup> mai 2008<br>Les art. 13 al. 1, 2, et le l’annexe ch. 2 (dispositions restantes): 1<sup>er</sup> janvier 2009
+Date de l’entrée en vigueur[^49]: 1<sup>er</sup> janv. 2008<br>Art. 21 et 22: 15 juillet 2007<br>Annexe ch. 2 (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur l’énergie): 1<sup>er</sup> avril 2008<br>Annexe ch. 2 (art. 7*a*, al. 2 et 3, de la modification de la loi sur l’énergie): <br>1<sup>er</sup> mai 2008<br>Les art. 13 al. 1, 2, et le l’annexe ch. 2 (dispositions restantes): 1<sup>er</sup> janvier 2009
 
 Annexe
 
@@ -609,7 +623,7 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^49]
+…[^50]
 
 [^1]: RS 101
 [^2]: FF 2005 1493
@@ -651,12 +665,13 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^38]: RS 120
 [^39]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
 [^40]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
-[^41]: RS 172.010
-[^42]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679). Il n’a été tenu compte de cette modification que dans les dispositions mentionnées dans le RO.
-[^43]: RS 313.0
-[^44]: RS 711
-[^45]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^46]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
-[^47]: RO 2007 3425
-[^48]: ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008 (RO 2008 775)
-[^49]: Les mod. peuvent être consultées au RO 2007 3425.
+[^41]: Introduit par le ch. III de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^42]: RS 172.010
+[^43]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679). Il n’a été tenu compte de cette modification que dans les dispositions mentionnées dans le RO.
+[^44]: RS 313.0
+[^45]: RS 711
+[^46]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
+[^47]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
+[^48]: RO 2007 3425
+[^49]: ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008 (RO 2008 775)
+[^50]: Les mod. peuvent être consultées au RO 2007 3425.
