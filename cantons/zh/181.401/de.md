@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211896/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ a. als Arbeitstage die Arbeitstage der massgebenden 5-, 5½- oder 6Tage-Woche,
 b. als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
 tatsächliche Kalendermonate.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 1
 
@@ -140,7 +140,7 @@ gemäss § 19 PVO.
 2 Der Kirchenrat kann Richtlinien über den notwendigen Inhalt
 und die Gestaltung von Stellenbeschreibungen erlassen.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 3
 
@@ -240,7 +240,7 @@ zurücktreten wollen, reichen ihr Gesuch um Entlassung aus dem Amt dem Pfarramt
 dem Kirchenrat mindestens drei Monate vorher ein. Sie stellen der
 Kirchenpflege gleichzeitig eine Kopie ihres Gesuchs zu.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 5
 
@@ -349,7 +349,7 @@ und Verhalten sowie der Überprüfung der Arbeitssituation und der a. Zweck und
 Zielvereinbarung. Die vorgesetzte Stelle erhält von den Angestellten Gegenstand
 Rückmeldungen zu ihrem Führungsverhalten.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 7
 
@@ -435,7 +435,7 @@ die Dekanin oder der Dekan auch an den weiteren Standortbestimmungen teilnehmen.
 Personalakten der Kirchenpflege. Die Pfarrerin oder der Pfarrer erhalten eine Kopie, die Dekanin oder der Dekan, sofern sie oder er am
 Gespräch teilgenommen hat.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 9
 
@@ -516,7 +516,7 @@ Pfarrer, der Angestellten oder dem Angestellten und der Anstellungsinstanz eine 
 medizinischen Daten, die zwischen ihr, der Pfarrerin, dem Pfarrer, der
 Angestellten oder dem Angestellten, der Vertrauensärztin oder dem
 Vertrauensarzt und den zuständigen Versicherungen ausgetauscht werden können.
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 11
 
@@ -600,7 +600,7 @@ Gebrauch geeigneten und erforderlichen Daten aufgezeichnet werden. Einrichtungen
 2 Daten über die private Benützung dieser Einrichtungen dürfen
 nur zur Gebührenverrechnung erhoben werden.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 13
 
@@ -689,7 +689,7 @@ tigten Person ab.
 2 Der Kirchenrat überweist den Kirchgemeinden den Mietwert für
 Pfarrhäuser und Pfarrwohnungen, die von in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrern genutzt werden.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 15
 
@@ -790,7 +790,7 @@ schriftlich zu bewilligen.
 verhältnisses im Verlauf eines Monats wird der Lohn nach den zum Austritt
 Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 17
 
@@ -883,7 +883,7 @@ dere Pfarrerinnen, Pfarrern und Angestellten gewährt werden,
 a. deren Aufgaben, wie sie sich aus der Stellenbeschreibung oder den
 Amtspflichten ergeben, durch die bestehende Einreihung nicht hinreichend abgedeckt sind und deren Höhereinreihung nicht gerechtfertigt ist,
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 19
 
@@ -974,7 +974,7 @@ stehen.
 2 Die Vergütung erfolgt als Kilometerentschädigung. Sie entspricht
 den Ansätzen des Kantons für Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 21
 
@@ -1062,7 +1062,7 @@ Kirchgemeinden und Landeskirche tragen den Selbstbehalt dieser Versicherung, sow
 § 80. Die Zuständigkeit von Kirchgemeinden und Landeskirche Zuständigkeit
 im Rahmen von §§ 78 und 79 richtet sich nach § 76 Abs. 1.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 23
 
@@ -1158,7 +1158,7 @@ Partner oder in faktischer Lebensgemeinschaft zusammenleben, so übernimmt die L
 Sonntagsgottesdienst, soweit eine Stellvertretung gemäss Abs. 1 nicht
 möglich ist, höchstens aber entsprechend dem Ferienanspruch der betreffenden Personen.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 25
 
@@ -1258,7 +1258,7 @@ Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse sowie 
 solche im Zusammenhang mit der Ehegattin beziehungsweise dem Ehegatten auch für die eingetragene Partnerin oder den eingetragenen
 Partner und die Lebenspartnerin oder den Lebenspartner.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 27
 
@@ -1348,7 +1348,7 @@ dienstlichen Interesse an eine Veranstaltung, namentlich an Konferenzen, Tagunge
 Weiterbildungsveranstaltungen.23
 2 Eine Abordnung bedarf der Bewilligung durch die Anstellungsinstanz, wenn sie im Einzelfall mehr als fünf Arbeitstage beansprucht.
 Der Kirchenrat nimmt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern vorgängig Rücksprache mit der Kirchenpflege.
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 29
 
@@ -1434,7 +1434,7 @@ Woche, so reichen Pfarrerinnen, Pfarrer und Angestellte der Anstellungsinstanz b
 hin ein ärztliches Zeugnis ein. Die Anstellungsinstanz kann auch für
 Dienstaussetzungen von weniger als einer Woche ein ärztliches Zeugnis verlangen.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 31
 
@@ -1525,7 +1525,7 @@ der Lohnfortzahlung bei Krankheit oder Unfall wieder vollständig
 arbeitsfähig waren, erneut teilweise arbeitsunfähig, so wird ihnen der
 volle Lohn während längstens dreier Monate weiter ausgerichtet.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 33
 
@@ -1609,7 +1609,7 @@ versicherten Lohn ausrichten.
 2 Komplementärrenten von Einrichtungen der beruflichen Vorsorge
 werden auf die Leistungen gemäss Abs. 1 angerechnet.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 35
 
@@ -1682,7 +1682,7 @@ ununterbrochen bestanden,
 3. die gegenseitige Unterstützungspflicht wurde schriftlich vereinbart und die Vereinbarung wurde innert dreier Monate nach
 dem Todesfall der Anstellungsinstanz eingereicht,
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 37
 
@@ -1769,7 +1769,7 @@ Freitag endet,
 d. einen Freisonntag unmittelbar nach der Leitung eines Lagers oder
 einer vergleichbaren Veranstaltung im Rahmen der religionspädagogischen Module, sofern diese ununterbrochen mindestens fünf Tage
 dauern und erst am vorangehenden Freitag enden.
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 39
 
@@ -1843,7 +1843,7 @@ Sonntagen und kirchlichen Feiertagen zu leisten haben.
 2 Die Arbeitszeit wird nach Massgabe der nachfolgenden Bestimmungen flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse
 der Anstellungsinstanz.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 41
 
@@ -1918,7 +1918,7 @@ Arbeitszeit.
 2 Für zusätzliche Pausen können pro halben Arbeitstag höchstens
 15 Minuten auf die Arbeitszeit angerechnet werden.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 43
 
@@ -2009,7 +2009,7 @@ einer wöchentlichen Arbeitszeit von 42 Stunden 1앛2184 des Jahreslohns.
 Die Anstellungsinstanz kann ausnahmsweise eine höhere Stundenzahl
 vergüten.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 45
 
@@ -2092,7 +2092,7 @@ Angestellte zu einer bestimmten Weiterbildung verpflichten.
 2 Der Kirchenrat kann den Besuch einer Weiterbildungsveranstaltung für Pfarrerinnen, Pfarrer und Angestellte als verbindlich erklären.27
 3 Der Nachweis der besuchten Weiterbildungen obliegt den Pfarrerinnen, Pfarrern und Angestellten.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 47
 
@@ -2178,7 +2178,7 @@ f. die Folgen eines erfolglosen Abschlusses der Zusatzausbildung.
 Fortbildung in begründeten Fällen gemäss Abs. 2 und 3 regeln.
 5 Gewährte Beteiligungen an den Kosten von Weiterbildungen werden von der Anstellungsinstanz zuhanden des Personaldossiers der betreffenden Pfarrerinnen, Pfarrer und Angestellten erfasst.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 49
 
@@ -2256,7 +2256,7 @@ b. die Übernahme der Kosten für eine Stellvertretung in der amtlichen oder die
 § 161.23 1 Pfarrerinnen, Pfarrer und Angestellte tragen unter Vor- i. Spesen23
 behalt von Abs. 2 die im Zusammenhang mit einer Weiterbildung anfallenden Spesen selber.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 51
 
@@ -2336,7 +2336,7 @@ der Kirchensynode bewilligten Budgets gewährt. Gesuche, die nicht und Pfarrer
 berücksichtigt werden können, werden für das Folgejahr vorgemerkt. (§
 PVO)
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 53
 
@@ -2420,7 +2420,7 @@ ein.
 bildungsurlaub gewährt wird, tragen die im Zusammenhang mit dem Spesen
 Weiterbildungsurlaub anfallenden Kosten und Spesen.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 55
 
@@ -2505,7 +2505,7 @@ nicht ausgeglichen werden.
 einem halben Tag pro Woche.
 4 Einkünfte aus Nebenbeschäftigungen, die abzüglich von Spesenentschädigungen den Betrag von insgesamt 8000 Franken im Jahr übersteigen, sind der Anstellungsinstanz abzuliefern, ausser wenn die beanspruchte Arbeitszeit ausgeglichen wird.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 57
 
@@ -2587,7 +2587,7 @@ Fotokopien
 3 Die Anstellungsinstanz setzt die zu leistenden Vergütungen fest
 und regelt deren Einzug.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 59
 
@@ -2659,7 +2659,7 @@ E-Mail und elektronischen Kommunikationsplattformen zur Kenntnis
 genommen haben.
 2 Die Bestätigung wird im Personaldossier abgelegt.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 61
 
@@ -2745,7 +2745,7 @@ mehr zustimmende als ablehnende Stimmen auf sich vereinigt.
 § 188 d.19 1 Die Versammlung der Mitarbeiterinnen und Mitarbei- Versammlung
 ter setzt sich aus den Angestellten der Gesamtkirchlichen Dienste sowie
 den Pfarrerinnen und Pfarrern in Institutionen zusammen.
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 63
 
@@ -2830,7 +2830,7 @@ als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei
 Jahre angestellt werden.
 2 Aushilfen unterstehen der Personalverordnung und dieser Verordnung, soweit der Kirchenrat keine abweichenden Vorschriften erlässt.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 65
 
@@ -2923,7 +2923,7 @@ Inkrafttreten
 § 160 a ist auf die im Zeitpunkt von dessen Inkrafttreten bereits
 bewilligten Weiterbildungen nicht anwendbar.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 67
 
@@ -2987,7 +2987,9 @@ seit 1. Juli 2019.
 seit 1. August 2019.
 27 Fassung gemäss B vom 25. August 2021 (OS 76, 467; ABl 2021-09-03). In Kraft
 seit 1. Januar 2022.
-1. 1. 22 - 115
+28 Fassung gemäss B vom 30. November 2022 (OS 78, 29). In Kraft seit 1. Januar
+2023.
+1. 4. 23 - 120
 
 69
 
@@ -3070,7 +3072,7 @@ Sachbearbeiter/in
 Sozialarbeiter/in HF
 Sozialdiakon/in HF
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 71
 
@@ -3164,7 +3166,7 @@ Gemeindepfarrer/in
 Geschäftsleiter/in
 Pfarrer/in in Institutionen
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 73
 
@@ -3187,7 +3189,7 @@ Kirchenratspräsident/in
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
-Anhang 2: Beträge der Lohnklassen24
+Anhang 2: Beträge der Lohnklassen28
 LK
 
 1
@@ -3214,847 +3216,833 @@ LK
 
 B3 10
 
-71 259
+73 753
 
-73 491
+76 063
 
-76 091
+78 754
 
-79 073
+81 841
 
-82 468
+85 354
 
-86 320
+89 341
 
-90 649
+93 822
 
-95 494 100 884 106 855
+98 836 104 415 110 595
 
 35
 
 B3 9
 
-70 651
+73 124
 
-72 864
+75 414
 
-75 443
+78 084
 
-78 399
+81 143
 
-81 765
+84 627
 
-85 584
+88 579
 
-89 877
+93 023
 
-94 679 100 024 105 944
+97 993 103 525 109 652
 
 34
 
 B3 8
 
-70 044
+72 496
 
-72 238
+74 766
 
-74 794
+77 412
 
-77 725
+80 445
 
-81 062
+83 899
 
-84 848
+87 818
 
-89 104
+92 223
 
-93 866
-
-99 164 105 034
+97 151 102 635 108 710
 
 33
 
 B3 7
 
-69 436
+71 866
 
-71 612
+74 118
 
-74 145
+76 740
 
-77 052
+79 749
 
-80 359
+83 172
 
-84 113
+87 057
 
-88 332
+91 424
 
-93 053
-
-98 305 104 123
+96 310 101 746 107 767
 
 32
 
 B3 6
 
-68 829
+71 238
 
-70 985
+73 469
 
-73 497
+76 069
 
-76 377
+79 050
 
-79 656
+82 444
 
-83 377
+86 295
 
-87 560
+90 625
 
-92 238
-
-97 445 103 212
+95 466 100 856 106 824
 
 31
 
 B3 5
 
-68 221
+70 609
 
-70 359
+72 822
 
-72 848
+75 398
 
-75 703
+78 353
 
-78 954
+81 717
 
-82 641
+85 533
 
-86 787
+89 825
 
-91 425
+94 625
 
-96 586 102 302
+99 967 105 883
 
 30
 
 B3 4
 
-67 615
+69 982
 
-69 732
+72 173
 
-72 200
+74 727
 
-75 029
+77 655
 
-78 251
+80 990
 
-81 906
+84 773
 
-86 015
+89 026
 
-90 610
+93 781
 
-95 726 101 391
+99 076 104 940
 
 29
 
 B3 3
 
-67 007
+69 352
 
-69 106
+71 525
 
-71 552
+74 056
 
-74 355
+76 957
 
-77 547
+80 261
 
-81 170
+84 011
 
-85 242
+88 225
 
-89 797
+92 940
 
-94 866 100 480
+98 186 103 997
 
 28
 
 B3 2
 
-66 400
+68 724
 
-68 480
+70 877
 
-70 903
+73 385
 
-73 682
+76 261
 
-76 845
+79 535
 
-80 434
+83 249
 
-84 469
+87 425
 
-88 983
+92 097
 
-94 006
-
-99 569
+97 296 103 054
 
 27
 
 B3 1
 
-65 792
+68 095
 
-67 854
+70 229
 
-70 255
+72 714
 
-73 007
+75 562
 
-76 142
+78 807
 
-79 699
+82 488
 
-83 696
+86 625
 
-88 169
+91 255
 
-93 146
-
-98 659
+96 406 102 112
 
 26
 
 B2 10
 
-65 185
+67 466
 
-67 228
+69 581
 
-69 606
+72 042
 
-72 334
+74 866
 
-75 440
+78 080
 
-78 963
+81 727
 
-82 924
+85 826
 
-87 355
+90 412
 
-92 286
-
-97 748
+95 516 101 169
 
 25
 
 B2 9
 
-64 578
+66 838
 
-66 602
+68 933
 
-68 957
+71 370
 
-71 660
+74 168
 
-74 736
+77 352
 
-78 227
+80 965
 
-82 151
+85 026
 
-86 541
+89 570
 
-91 427
-
-96 838
+94 627 100 227
 
 24
 
 B2 8
 
-63 971
+66 210
 
-65 975
+68 284
 
-68 309
+70 700
 
-70 985
+73 469
 
-74 034
+76 625
 
-77 491
+80 203
 
-81 379
+84 227
 
-85 727
+88 727
 
-90 567
+93 737
 
-95 926
+99 283
 
 23
 
 B2 7
 
-63 363
+65 581
 
-65 349
+67 636
 
-67 660
+70 028
 
-70 312
+72 773
 
-73 331
+75 898
 
-76 756
+79 442
 
-80 606
+83 427
 
-84 914
+87 886
 
-89 707
+92 847
 
-95 016
+98 342
 
 22
 
 B2 6
 
-62 756
+64 952
 
-64 722
+66 987
 
-67 012
+69 357
 
-69 638
+72 075
 
-72 627
+75 169
 
-76 020
+78 681
 
-79 834
+82 628
 
-84 099
+87 042
 
-88 847
+91 957
 
-94 105
+97 399
 
 21
 
 B2 5
 
-62 148
+64 323
 
-64 096
+66 339
 
-66 364
+68 687
 
-68 964
+71 378
 
-71 925
+74 442
 
-75 284
+77 919
 
-79 061
+81 828
 
-83 286
+86 201
 
-87 987
+91 067
 
-93 195
+96 457
 
 20
 
 B2 4
 
-61 541
+63 695
 
-63 470
+65 691
 
-65 715
+68 015
 
-68 290
+70 680
 
-71 222
+73 715
 
-74 549
+77 158
 
-78 288
+81 028
 
-82 472
+85 359
 
-87 127
+90 176
 
-92 283
+95 513
 
 19
 
 B2 3
 
-60 934
+63 067
 
-62 843
+65 043
 
-65 066
+67 343
 
-67 617
+69 984
 
-70 520
+72 988
 
-73 813
+76 396
 
-77 516
+80 229
 
-81 658
+84 516
 
-86 268
+89 287
 
-91 373
+94 571
 
 18
 
 B2 2
 
-60 327
+62 438
 
-62 217
+64 395
 
-64 418
+66 673
 
-66 942
+69 285
 
-69 816
+72 260
 
-73 077
+75 635
 
-76 743
+79 429
 
-80 845
+83 675
 
-85 408
+88 397
 
-90 462
+93 628
 
 17
 
 B2 1
 
-59 719
+61 809
 
-61 591
+63 747
 
-63 769
+66 001
 
-66 269
+68 588
 
-69 114
+71 533
 
-72 342
+74 874
 
-75 971
+78 630
 
-80 030
+82 831
 
-84 548
+87 507
 
-89 552
+92 686
 
 16
 
 B1 14
 
-59 112
+61 181
 
-60 964
+63 098
 
-63 121
+65 330
 
-65 595
+67 891
 
-68 411
+70 805
 
-71 606
+74 112
 
-75 198
+77 830
 
-79 217
+81 990
 
-83 688
+86 617
 
-88 642
+91 744
 
 15
 
 B1 13
 
-58 504
+60 552
 
-60 338
+62 450
 
-62 473
+64 660
 
-64 920
+67 192
 
-67 708
+70 078
 
-70 870
+73 350
 
-74 426
+77 031
 
-78 402
+81 146
 
-82 828
+85 727
 
-87 730
+90 801
 
 14
 
 B1 12
 
-57 898
+59 924
 
-59 711
+61 801
 
-61 824
+63 988
 
-64 247
+66 496
 
-67 005
+69 350
 
-70 135
+72 590
 
-73 653
+76 231
 
-77 589
+80 305
 
-81 969
+84 838
 
-86 820
+89 859
 
 13
 
 B1 11
 
-57 290
+59 295
 
-59 085
+61 153
 
-61 176
+63 317
 
-63 573
+65 798
 
-66 302
+68 623
 
-69 399
+71 828
 
-72 880
+75 431
 
-76 774
+79 461
 
-81 109
+83 948
 
-85 909
+88 916
 
 12
 
 B1 10
 
-56 683
+58 667
 
-58 459
+60 505
 
-60 527
+62 645
 
-62 899
+65 100
 
-65 600
+67 896
 
-68 663
+71 066
 
-72 108
+74 632
 
-75 961
+78 620
 
-80 249
+83 058
 
-84 999
+87 974
 
 11
 
 B1 9
 
-56 075
+58 038
 
-57 832
+59 856
 
-59 878
+61 974
 
-62 225
+64 403
 
-64 896
+67 167
 
-67 928
+70 305
 
-71 335
+73 832
 
-75 147
+77 777
 
-79 389
+82 168
 
-84 087
+87 030
 
 10
 
 B1 8
 
-55 468
+57 409
 
-57 206
+59 208
 
-59 230
+61 303
 
-61 552
+63 706
 
-64 193
+66 440
 
-67 192
+69 544
 
-70 563
+73 033
 
-74 333
+76 935
 
-78 529
+81 278
 
-83 177
+86 088
 
 9
 
 B1 7
 
-54 860
+56 780
 
-56 580
+58 560
 
-58 581
+60 631
 
-60 877
+63 008
 
-63 491
+65 713
 
-66 456
+68 782
 
-69 790
+72 233
 
-73 519
+76 092
 
-77 669
+80 387
 
-82 266
+85 145
 
 8
 
 B1 6
 
-54 254
+56 153
 
-55 953
+57 911
 
-57 933
+59 961
 
-60 203
+62 310
 
-62 788
+64 986
 
-65 721
+68 021
 
-69 018
+71 434
 
-72 705
+75 250
 
-76 810
+79 498
 
-81 356
+84 203
 
 7
 
 B1 5
 
-53 646
+55 524
 
-55 327
+57 263
 
-57 285
+59 290
 
-59 529
+61 613
 
-62 085
+64 258
 
-64 985
+67 259
 
-68 245
+70 634
 
-71 892
+74 408
 
-75 950
+78 608
 
-80 444
+83 260
 
 6
 
 B1 4
 
-53 039
+54 895
 
-54 700
+56 615
 
-56 635
+58 617
 
-58 855
+60 915
 
-61 382
+63 530
 
-64 249
+66 498
 
-67 472
+69 834
 
-71 078
+73 566
 
-75 090
+77 718
 
-79 534
+82 318
 
 5
 
 B1 3
 
-52 431
+54 266
 
-54 074
+55 967
 
-55 987
+57 947
 
-58 182
+60 218
 
-60 680
+62 804
 
-63 514
+65 737
 
-66 699
+69 033
 
-70 264
+72 723
 
-74 230
+76 828
 
-78 623
+81 375
 
 4
 
 B1 2
 
-51 824
+53 638
 
-53 448
+55 319
 
-55 339
+57 276
 
-57 507
+59 520
 
-59 977
+62 076
 
-62 778
+64 975
 
-65 927
+68 234
 
-69 450
+71 881
 
-73 370
+75 938
 
-77 713
+80 433
 
 3
 
 B1 1
 
-51 216
+53 009
 
-52 821
+54 670
 
-54 690
+56 604
 
-56 834
+58 823
 
-59 273
+61 348
 
-62 042
+64 213
 
-65 154
+67 434
 
-68 636
+71 038
 
-72 510
+75 048
 
-76 802
+79 490
 
 2
 
 B1 0
 
-50 610
+52 381
 
-52 195
+54 022
 
-54 042
+55 933
 
-56 160
+58 126
 
-58 571
+60 621
 
-61 307
+63 453
 
-64 382
+66 635
 
-67 822
+70 196
 
-71 651
+74 159
 
-75 891
+78 547
 
 1
 
 AS
 
-49 395
+51 124
 
-50 942
+52 725
 
-52 745
+54 591
 
-54 812
+56 730
 
-57 165
+59 166
 
-59 835
+61 929
 
-62 837
+65 036
 
-66 194
+68 511
 
-69 931
+72 379
 
-74 070
+76 662
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 75
 
@@ -4091,282 +4079,265 @@ LK
 
 B3 10
 
-113 437 120 672 128 587 136 111 145 514 155 709 165 625 177 534 190 360 204 138 218 915
+117 407 124 896 133 088 140 875 150 607 161 159 171 422 183 748 197 023 211 283 226 577
 
 35
 
 B3 9
 
-112 471 119 644 127 491 134 952 144 274 154 382 164 213 176 021 188 738 202 398 217 050
+116 407 123 832 131 953 139 675 149 324 159 785 169 960 182 182 195 344 209 482 224 647
 
 34
 
 B3 8
 
-111 504 118 614 126 395 133 792 143 034 153 055 162 802 174 508 187 115 200 659 215 184
+115 407 122 765 130 819 138 475 148 040 158 412 168 500 180 616 193 664 207 682 222 715
 
 33
 
 B3 7
 
-110 537 117 586 125 299 132 632 141 793 151 727 161 391 172 995 185 493 198 919 213 319
+114 406 121 702 129 684 137 274 146 756 157 037 167 040 179 050 191 985 205 881 220 785
 
 32
 
 B3 6
 
-109 571 116 558 124 203 131 471 140 554 150 401 159 979 171 482 183 870 197 179 211 453
+113 406 120 638 128 550 136 072 145 473 155 665 165 578 177 484 190 305 204 080 218 854
 
 31
 
 B3 5
 
-108 604 115 529 123 107 130 311 139 314 149 073 158 567 169 969 182 248 195 439 209 587
+112 405 119 573 127 416 134 872 144 190 154 291 164 117 175 918 188 627 202 279 216 923
 
 30
 
 B3 4
 
-107 636 114 501 122 011 129 151 138 073 147 747 157 156 168 456 180 626 193 699 207 722
+111 403 118 509 126 281 133 671 142 906 152 918 162 656 174 352 186 948 200 478 214 992
 
 29
 
 B3 3
 
-106 670 113 473 120 916 127 992 136 833 146 419 155 744 166 943 179 004 191 959 205 856
+110 403 117 445 125 148 132 472 141 622 151 544 161 195 172 786 185 269 198 678 213 061
 
 28
 
 B3 2
 
-105 703 112 443 119 820 126 832 135 593 145 093 154 333 165 430 177 381 190 220 203 990
+109 403 116 379 124 014 131 271 140 339 150 171 159 735 171 220 183 589 196 878 211 130
 
 27
 
 B3 1
 
-104 736 111 415 118 723 125 671 134 352 143 765 152 921 163 917 175 759 188 480 202 124
+108 402 115 315 122 878 130 069 139 054 148 797 158 273 169 654 181 911 195 077 209 198
 
 26
 
 B2 10
 
-103 770 110 387 117 628 124 511 133 112 142 438 151 509 162 404 174 136 186 740 200 258
+107 402 114 251 121 745 128 869 137 771 147 423 156 812 168 088 180 231 193 276 207 267
 
 25
 
 B2 9
 
-102 803 109 359 116 532 123 351 131 873 141 111 150 097 160 891 172 514 185 000 198 393
+106 401 113 187 120 611 127 668 136 489 146 050 155 350 166 522 178 552 191 475 205 337
 
 24
 
 B2 8
 
-101 836 108 330 115 436 122 191 130 632 139 784 148 686 159 377 170 891 183 260 196 527
+105 400 112 122 119 476 126 468 135 204 144 676 153 890 164 955 176 872 189 674 203 405
 
 23
 
 B2 7
 
-100 870 107 302 114 339 121 032 129 392 138 457 147 275 157 864 169 269 181 521 194 661
+104 400 111 058 118 341 125 268 133 921 143 303 152 430 163 389 175 193 187 874 201 474
 
 22
 
 B2 6
 
-99 902 106 273 113 244 119 871 128 152 137 130 145 864 156 351 167 647 179 781 192 795
+103 399 109 993 117 208 124 066 132 637 141 930 150 969 161 823 173 515 186 073 199 543
 
 21
 
 B2 5
 
-98 935 105 244 112 148 118 711 126 911 135 803 144 451 154 838 166 025 178 041 190 929
+102 398 108 928 116 073 122 866 131 353 140 556 149 507 160 257 171 836 184 272 197 612
 
 20
 
 B2 4
 
-97 969 104 216 111 052 117 551 125 671 134 476 143 040 153 325 164 402 176 301 189 064
+101 398 107 864 114 939 121 665 130 069 139 183 148 046 158 691 170 156 182 472 195 681
 
 19
 
 B2 3
 
-97 002 103 188 109 957 116 391 124 432 133 149 141 628 151 812 162 780 174 561 187 198
+100 397 106 800 113 805 120 465 128 787 137 809 146 585 157 125 168 477 180 671 193 750
 
 18
 
 B2 2
 
-96 035 102 160 108 860 115 231 123 191 131 822 140 217 150 299 161 157 172 822 185 332
+99 396 105 736 112 670 119 264 127 503 136 436 145 125 155 559 166 797 178 871 191 819
 
 17
 
 B2 1
 
-95 069 101 131 107 764 114 071 121 951 130 495 138 806 148 786 159 535 171 082 183 466
+98 396 104 671 111 536 118 063 126 219 135 062 143 664 153 994 165 119 177 070 189 887
 
 16
 
 B1 14
 
-94 102 100 102 106 669 112 911 120 711 129 167 137 393 147 273 157 912 169 342 181 600
+97 396 103 606 110 402 116 863 124 936 133 688 142 202 152 428 163 439 175 269 187 956
 
 15
 
 B1 13
 
-93 135
-
-99 074 105 573 111 751 119 470 127 841 135 982 145 760 156 290 167 602 179 734
+96 395 102 542 109 268 115 662 123 651 132 315 140 741 150 862 161 760 173 468 186 025
 
 14
 
 B1 12
 
-92 167
-
-98 045 104 477 110 591 118 230 126 513 134 571 144 247 154 668 165 862 177 869
+95 393 101 477 108 134 114 462 122 368 130 941 139 281 149 296 160 081 171 667 184 094
 
 13
 
 B1 11
 
-91 201
-
-97 017 103 380 109 430 116 990 125 187 133 159 142 734 153 046 164 123 176 003
+94 393 100 413 106 998 113 260 121 085 129 569 137 820 147 730 158 403 169 867 182 163
 
 12
 
 B1 10
 
-90 234
+93 392
 
-95 989 102 285 108 270 115 750 123 859 131 748 141 221 151 423 162 383 174 138
+99 349 105 865 112 059 119 801 128 194 136 359 146 164 156 723 168 066 180 233
 
 11
 
 B1 9
 
-89 267
+92 391
 
-94 961 101 189 107 111 114 510 122 532 130 335 139 708 149 801 160 643 172 272
+98 285 104 731 110 860 118 518 126 821 134 897 144 598 155 044 166 266 178 302
 
 10
 
 B1 8
 
-88 301
+91 392
 
-93 931 100 093 105 951 113 270 121 205 128 924 138 195 148 178 158 903 170 406
+97 219 103 596 109 659 117 234 125 447 133 436 143 032 153 364 164 465 176 370
 
 9
 
 B1 7
 
-87 334
+90 391
 
-92 903
-
-98 997 104 791 112 029 119 878 127 513 136 681 146 556 157 163 168 541
+96 155 102 462 108 459 115 950 124 074 131 976 141 465 151 685 162 664 174 440
 
 8
 
 B1 6
 
-86 367
+89 390
 
-91 875
-
-97 901 103 630 110 789 118 551 126 101 135 168 144 933 155 424 166 675
+95 091 101 328 107 257 114 667 122 700 130 515 139 899 150 006 160 864 172 509
 
 7
 
 B1 5
 
-85 401
+88 390
 
-90 846
-
-96 805 102 470 109 549 117 224 124 690 133 655 143 311 153 684 164 809
+94 026 100 193 106 056 113 383 121 327 129 054 138 333 148 327 159 063 170 577
 
 6
 
 B1 4
 
-84 433
+87 388
 
-89 818
+92 962
 
-95 710 101 310 108 309 115 897 123 278 132 142 141 689 151 944 162 943
+99 060 104 856 112 100 119 953 127 593 136 767 146 648 157 262 168 646
 
 5
 
 B1 3
 
-83 466
+86 387
 
-88 790
+91 898
 
-94 614 100 151 107 069 114 570 121 866 130 629 140 067 150 204 161 077
+97 925 103 656 110 816 118 580 126 131 135 201 144 969 155 461 166 715
 
 4
 
 B1 2
 
-82 500
+85 388
 
-87 762
+90 834
 
-93 517
-
-98 991 105 829 113 243 120 455 129 116 138 444 148 464 159 212
+96 790 102 456 109 533 117 207 124 671 133 635 143 290 153 660 164 784
 
 3
 
 B1 1
 
-81 533
+84 387
 
-86 732
+89 768
 
-92 422
-
-97 830 104 588 111 916 119 043 127 603 136 822 146 724 157 346
+95 657 101 254 108 249 115 833 123 210 132 069 141 611 151 859 162 853
 
 2
 
 B1 0
 
-80 566
+83 386
 
-85 704
+88 704
 
-91 326
-
-96 670 103 348 110 589 117 632 126 090 135 199 144 985 155 480
+94 522 100 053 106 965 114 460 121 749 130 503 139 931 150 059 160 922
 
 1
 
 AS
 
-78 633
+81 385
 
-83 647
+86 575
 
-89 134
-
-94 350 100 868 107 935 114 808 123 064 131 954 141 505 151 748
+92 254
 
 76
+
+97 652 104 398 111 713 118 826 127 371 136 572 146 458 157 059
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
-Anhang 3: Beträge der Lohnklassen 16 und 17 für Pfarrerinnen und
-Pfarrer in den Kirchgemeinden und in Institutionen24, 25
+Anhang 3: Beträge der Lohnklassen 16 und 17 für Pfarrerinnen
+und Pfarrer in den Kirchgemeinden
+und in Institutionen28
 LK
 
 16
@@ -4415,90 +4386,90 @@ LK
 2
 1
 
-163 671
-162 344
-161 017
-159 690
-158 363
-157 036
-155 709
-154 382
-153 055
-151 727
-150 401
-149 073
-147 747
-146 419
-145 093
-143 765
-142 438
-141 111
-139 784
-138 457
-137 130
-135 803
-134 476
-133 149
-131 822
-130 495
-129 167
-127 841
-126 513
-125 187
-123 859
-122 532
-121 205
-119 878
-118 551
-117 224
-115 897
-114 570
-113 243
-111 916
-110 589
+169 399
+168 026
+166 653
+165 279
+163 906
+162 532
+161 159
+159 785
+158 412
+157 037
+155 665
+154 291
+152 918
+151 544
+150 171
+148 797
+147 423
+146 050
+144 676
+143 303
+141 930
+140 556
+139 183
+137 809
+136 436
+135 062
+133 688
+132 315
+130 941
+129 569
+128 194
+126 821
+125 447
+124 074
+122 700
+121 327
+119 953
+118 580
+117 207
+115 833
+114 460
 
-174 095
-172 684
-171 271
-169 860
-168 449
-167 037
-165 625
-164 213
-162 802
-161 391
-159 979
-158 567
-157 156
-155 744
-154 333
-152 921
-151 509
-150 097
-148 686
-147 275
-145 864
-144 451
-143 040
-141 628
-140 217
-138 806
-137 393
-135 982
-134 571
-133 159
-131 748
-130 335
-128 924
-127 513
-126 101
-124 690
-123 278
-121 866
-120 455
-119 043
-117 632
+180 188
+178 728
+177 265
+175 805
+174 345
+172 883
+171 422
+169 960
+168 500
+167 040
+165 578
+164 117
+162 656
+161 195
+159 735
+158 273
+156 812
+155 350
+153 890
+152 430
+150 969
+149 507
+148 046
+146 585
+145 125
+143 664
+142 202
+140 741
+139 281
+137 820
+136 359
+134 897
+133 436
+131 976
+130 515
+129 054
+127 593
+126 131
+124 671
+123 210
+121 749
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 77
