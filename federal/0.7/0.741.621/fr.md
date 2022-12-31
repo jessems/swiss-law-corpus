@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2022-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220722/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220722-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,13 +16,13 @@ RO **1972** 1085; FF **1969** II 1
 
 Texte original
 
-Accord <br>relatif au transport international<br>des marchandises dangereuses par route**<sup>[^1]</sup>**
+Accord <br>relatif au transport international<br>des marchandises dangereuses par route<sup>[^1]</sup>
 
 (ADR)
 
 Conclu à Genève le 30 septembre 1957<br>Approuvé par l’Assemblée fédérale le 4 décembre 1969[^2]<br>Instrument de ratification déposé le 20 juin 1972<br>Entré en vigueur pour la Suisse le 20 juillet 1972<br>Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le 30 décembre 1971
 
-(Etat le 22 juillet 2022)
+(État le 1<sup>er</sup> janvier 2023)
 
 Les Parties contractantes,
 
@@ -35,7 +35,7 @@ sont convenues de ce qui suit:
 Aux fins du présent Accord, on entend:
 
 - a) par «véhicules», les automobiles, les véhicules articulés, les remorques et les semi-remorques, tels qu’ils sont définis par l’art. 4 de la Convention sur la circulation routière en date du 19 septembre 1949 à l’exception des véhicules qui appartiennent aux Forces armées d’une Partie contractante ou se trouvent sous la responsabilité de ces Forces armées;
-- b) par «marchandises dangereuses», les matières et objets dont les annexes A et B[^3] interdisent le transport international par route ou ne l’autorisent que sous certaines conditions;
+- b) par «marchandises dangereuses», les matières et objets dont les annexes A et B interdisent le transport international par route ou ne l’autorisent que sous certaines conditions;
 - c) par «transport international», tout transport effectué sur le territoire d’au moins deux Parties contractantes par des véhicules définis en a ci-dessus.
 
 ###### Art. 2
@@ -133,7 +133,7 @@ Les pays membres de la Commission économique pour l’Europe et les pays admis 
 
 <sup>2.</sup> Le Secrétaire général communiquera à toutes les Parties contractantes et portera à la connaissance des autres pays visés au par. 1 de l’art. 6 toute proposition faite conformément au par. 1 du présent article.
 
-3.[^4] Tout projet d’amendement aux annexes sera réputé accepté à moins que, dans le délai de trois mois à compter de la date à laquelle le Secrétaire général l’a transmis, le tiers au moins des Parties contractantes, ou cinq d’entre elles si le tiers est supérieur à ce chiffre, n’aient notifié par écrit au Secrétaire général leur opposition à l’amendement proposé. Si l’amendement est réputé accepté, il entrera en vigueur pour toutes les Parties contractantes à l’expiration d’un nouveau délai qui sera de trois mois, sauf dans les cas ci-après:
+3.[^3] Tout projet d’amendement aux annexes sera réputé accepté à moins que, dans le délai de trois mois à compter de la date à laquelle le Secrétaire général l’a transmis, le tiers au moins des Parties contractantes, ou cinq d’entre elles si le tiers est supérieur à ce chiffre, n’aient notifié par écrit au Secrétaire général leur opposition à l’amendement proposé. Si l’amendement est réputé accepté, il entrera en vigueur pour toutes les Parties contractantes à l’expiration d’un nouveau délai qui sera de trois mois, sauf dans les cas ci-après:
 
 - a) au cas où des amendements analogues ont été apportés ou seront vraisemblablement apportés aux autres accords internationaux visés au par. 1 du présent article, l’amendement entrera en vigueur à l’expiration d’un délai qui sera fixé par le Secrétaire général de façon à permettre dans toute la mesure du possible l’entrée en vigueur simultanée dudit amendement et de ceux qui ont été ou seront vraisemblablement apportés à ces autres accords; le délai ne pourra, toutefois, être inférieur à un mois;
 - b) la Partie contractante qui soumet le projet d’amendement pourra spécifier dans sa proposition un délai d’une durée supérieure à trois mois pour l’entrée en vigueur de l’amendement au cas où il serait accepté.
@@ -248,9 +248,8 @@ Champ d’application le 22 juillet 2022
 | Tunisie | 3 septembre | 2008 A | 3 octobre | 2008 |
 | Turquie | 22 février | 2010 A | 22 mars | 2010 |
 | Ukraine | 1<sup>er</sup> mai | 2000 A | 1<sup>er</sup> juin | 2000 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe |  |  |  |  |
 
 [^1]: Erratum du 23 fév. 2022 (RO 2022 127).
 [^2]: RO 1972 1081
-[^3]: Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
-[^4]: Nouvelle teneur selon le prot. en vigueur depuis le 19 avr. 1985 (RO 1985 816).
+[^3]: Nouvelle teneur selon le prot. en vigueur depuis le 19 avr. 1985 (RO 1985 816).
