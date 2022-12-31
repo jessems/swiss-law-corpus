@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2020-12-12"
-source: "https://www.lexfind.ch/tolv/214364/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 910.11
 
 Landwirtschaftsverordnung * (LwV)
-vom 10. April 2001 (Stand 12. Dezember 2020)
+vom 10. April 2001 (Stand 1. Januar 2023)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -20,24 +20,20 @@ Vollzugsbereich
 1 Diese Verordnung enthält Bestimmungen zum Vollzug folgender Erlasse:
 1.
 Bundesgesetz über die Landwirtschaft 1) und dazugehörige Verordnungen des
-Bundes;
+Bundes
 2.
-kantonales Landwirtschaftsgesetz2).
+kantonales Landwirtschaftsgesetz2)
 § 2
 Departement
-1 Das Departement für Inneres und Volkswirtschaft ist zuständiges Departement.
+1 Das Departement für Inneres und Volkswirtschaft (DIV) ist zuständiges Departement.
 § 3
 Landwirtschaftsamt
 1 Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem Landwirtschaftsamt.
 § 4*
-
 BBZ Arenenberg
-
-Die Zuständigkeit im Bereich Beratung sowie im fachtechnischen Vollzug der Produktionstechnik obliegt dem Bildungs- und Beratungszentrum Arenenberg (BBZ
+1 Die Zuständigkeit im Bereich Beratung sowie im fachtechnischen Vollzug der Produktionstechnik obliegt dem Bildungs- und Beratungszentrum Arenenberg (BBZ
 Arenenberg).
 2 Das BBZ Arenenberg führt Fachstellen und Betriebe.
-1
-
 § 5
 Gemeindestelle für Landwirtschaft
 1 Jede Politische Gemeinde führt eine Gemeindestelle für Landwirtschaft und meldet
@@ -65,9 +61,9 @@ beim Pflanzenschutz und bei der Kontrolle der Produktionsvorschriften. *
 § 6
 Unterstützung von Organisationen
 1 Als Branchen- und Selbsthilfeorganisationen werden namentlich unterstützt:
-1. * Agro Marketing Thurgau AG;
+1. * Agro Marketing Thurgau AG
 2.
-Maschinen- und Betriebshelferringe.
+Maschinen- und Betriebshelferringe
 § 7
 Produkteförderung
 1 Gesuche um Beiträge im Rahmen der Produkteförderung im Sinne von § 7 des Gesetzes sind beim Landwirtschaftsamt einzureichen.
@@ -146,14 +142,14 @@ Schadorganismen und Wirtspflanzen *
 Der Pflanzenschutzdienst kann weitere, im Bundesrecht nicht geregelte Schadorganismen und Wirtspflanzen bezeichnen, die zu überwachen oder zu bekämpfen
 sind. *
 2 Für die Kontrolle und für die Überwachung oder Bekämpfung der Quarantäneorganismen, geregelten Nicht-Quarantäneorganismen, potenziellen Quarantäneorganismen und weiteren Schadorganismen sowie deren Wirtspflanzen sind zuständig: *
-1. * die Bewirtschaftenden für ihre Kulturen;
-2. * das kantonale Tiefbauamt entlang von Kantonsstrassen;
+1. * die Bewirtschaftenden für ihre Kulturen
+2. * das kantonale Tiefbauamt entlang von Kantonsstrassen
 3. * die Gemeinde im öffentlichen Raum des Siedlungsgebietes und entlang von
-Gemeindestrassen;
+Gemeindestrassen
 3a. * die Eigentümer und Eigentümerinnen sowie die Besitzer und Besitzerinnen
-für ihre Grundstücke im Siedlungsgebiet;
+für ihre Grundstücke im Siedlungsgebiet
 4.
-die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige Gebiet.
+die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige Gebiet
 1
 
 § 18a * Überwachung und Bekämpfung des Feuerbrandes
@@ -164,7 +160,7 @@ Wirtspflanzen des Feuerbrandes sind im gesamten Kantonsgebiet verboten.
 kann der Pflanzenschutzdienst insbesondere anordnen, dass befallene oder positiv
 getestete Pflanzenteile durch Rückschnitt beziehungsweise Rückriss entfernt und
 sachgerecht vernichtet werden. *
-3 Als Gebiete mit geringer Prävalenz gelten: *
+3 Als Gebiete mit geringer Prävalenz gelten, *
 1. * die im Anhang 5 zu dieser Verordnung aufgeführten Politischen Gemeinden
 und
 2. * einzelne wertvolle Bestände von Wirtspflanzen des Feuerbrandes im übrigen
@@ -211,11 +207,11 @@ Beiträge der Bewirtschaftenden
 Ausschluss des Entschädigungsanspruchs
 1 Ein Entschädigungsanspruch ist ausgeschlossen für:
 1.
-Bewirtschaftende, die ihr Land in der jährlich stattfindenden landwirtschaftlichen Betriebsstrukturerhebung nicht deklariert haben;
+Bewirtschaftende, die ihr Land in der jährlich stattfindenden landwirtschaftlichen Betriebsstrukturerhebung nicht deklariert haben
 2.
-Bewirtschaftende, die beim letzten Beitragseinzug nicht beitragspflichtig waren oder keine Beiträge geleistet haben;
+Bewirtschaftende, die beim letzten Beitragseinzug nicht beitragspflichtig waren oder keine Beiträge geleistet haben
 3.
-Schäden an Zier- und Wildpflanzen.
+Schäden an Zier- und Wildpflanzen
 § 25
 Schätzungskommission
 1 Zur Ermittlung der Schäden wählt das Departement auf Amtsdauer eine aus fünf
@@ -286,19 +282,19 @@ für die Kontrollen von angemeldeten Programmen für folgende Direktzahlungsarte
 erhoben:
 1.
 Beitrag für extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen,
-Ackerbohnen und Raps;
+Ackerbohnen und Raps
 2.
-Beitrag für graslandbasierte Milch- und Fleischproduktion;
+Beitrag für graslandbasierte Milch- und Fleischproduktion
 3.
 Tierwohlbeitrag BTS pro Tiergattung (maximal zwei Tiergattungen pro
-Betrieb);
+Betrieb)
 4.
 Tierwohlbeitrag RAUS pro Tiergattung (maximal zwei Tiergattungen pro
-Betrieb);
+Betrieb)
 5.
-Beitrag für emissionsmindernde Ausbringverfahren;
+Beitrag für emissionsmindernde Ausbringverfahren
 6.
-Beitrag für schonende Bodenbearbeitung.
+Beitrag für schonende Bodenbearbeitung
 4 Für zusätzliche Kontrollen gemäss Art. 4 Abs. 1 lit. a VKKL, die aufgrund von
 Mängeln bei früheren Kontrollen durchgeführt werden, wird ein Pauschalbetrag von
 Fr. 250 erhoben.
@@ -383,10 +379,10 @@ Zusatzbezeichnung gemäss § 36a Ziff. 2 oder Ziff. 3 versehen werden.
 1. * …
 2.
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung Thurgau nach
-Gemeinden, ehemaligen Gemeinden oder Ortsteilen (Anhang 2);
+Gemeinden, ehemaligen Gemeinden oder Ortsteilen (Anhang 2)
 3.
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung Thurgau nach
-Reblagen (Anhang 3).
+Reblagen (Anhang 3)
 § 36abis * Weinspezifische Begriffe
 1 Es werden folgende Begriffe definiert:
 1.
@@ -439,13 +435,13 @@ Anbaumethoden, Weinbereitung
 1 Milliäquivalent 0.06 Gramm pro Liter flüchtiger Säure entspricht: *
 1.
 18 Milliäquivalent pro Liter bei teilweise vergorenem Traubenmost sowie bei
-Weisswein und Roséwein;
+Weisswein und Roséwein
 2.
-20 Milliäquivalent pro Liter bei Rotwein;
+20 Milliäquivalent pro Liter bei Rotwein
 3.
-30 Milliäquivalent pro Liter bei Süsswein;
+30 Milliäquivalent pro Liter bei Süsswein
 4.
-35 Milliäquivalent pro Liter bei Eiswein;
+35 Milliäquivalent pro Liter bei Eiswein
 4 Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung sind die Verfahren erlaubt, die im Anhang 9 der Verordnung des EDI über Getränke aufgelistet
 und in dessen Anlagen 1 bis 16 geregelt sind. *
 5 Die Süssung von Weinen mit kontrollierter Ursprungsbezeichnung ist zugelassen,
@@ -1314,6 +1310,17 @@ Inkrafttreten
 
 Anhang 2
 Anhang 2
+Anhang 2
+
+25.06.2019
+08.12.2020
+25.10.2022
+
+01.07.2019
+12.12.2020
+01.01.2023
+
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 4
@@ -1321,15 +1328,13 @@ Anhang 5
 
 25.06.2019
 08.12.2020
-25.06.2019
-08.12.2020
+25.10.2022
 08.12.2020
 08.12.2020
 
 01.07.2019
 12.12.2020
-01.07.2019
-12.12.2020
+01.01.2023
 12.12.2020
 12.12.2020
 
@@ -1337,6 +1342,9 @@ Anhang 5
 Name und Inhalt
 geändert
 Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1348,8 +1356,10 @@ Amtsblatt
 ABl. 39/2014
 ABl. 26/2019
 ABl. 50/2020
+ABl. 43/2022
 ABl. 26/2019
 ABl. 50/2020
+ABl. 43/2022
 ABl. 50/2020
 ABl. 50/2020
 
@@ -1359,73 +1369,37 @@ ABl. 50/2020
 
 LwV
 
-Anhang 2:
+Anhang 2
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung
 Thurgau nach Gemeinden, ehemaligen Gemeinden oder
 Ortsteilen
-Kontrollierte
-Ursprungsbezeichnung
-Thurgau gemäss § 36 Absatz 2
+Kontrollierte Ursprungsbezeichnung
+Thurgau gemäss § 36 Abs. 2
 
-Zusätzliche Bezeichnung nach Gemeinden,
-ehemaligen Gemeinden oder Ortsteilen
+Zusätzliche Bezeichnung nach Gemeinden, ehemaligen Gemeinden oder
+Ortsteilen1)
 
 Thurgau
 
-Aadorf, Ettenhausen
-Amlikon-Bissegg
-Amriswil, Hagenwil
-Basadingen-Schlattingen, Basadingen, Schlattingen
-Berg, Mauren
-Berlingen
-Bussnang
-Diessenhofen
-Erlen, Götighofen
-Ermatingen, Triboltingen
-Eschenz
-Eschlikon
-Frauenfeld
-Hauptwil
-Herdern
-Hüttlingen
-Hüttwilen, Nussbaumen
-Kradolf-Schönenberg, Buhwil, Kreuzlingen
-Lommis, Weingarten
-Mammern
+Amlikon
+Götighofen
+Hüttwilen
+Iselisberg
+Nussbaumen
+Ottenberg
+Ottoberg
+
+1)
+
+Ausserhalb der Zusatzbezeichnungen gilt die Bezeichnung der Politischen Gemeinde.
 
 1
 
 910.11
-Kontrollierte
-Ursprungsbezeichnung
-Thurgau gemäss § 36 Absatz 2
 
 LwV
 
-Zusätzliche Bezeichnung nach Gemeinden,
-ehemaligen Gemeinden oder Ortsteilen
-Märstetten, Ottoberg
-Müllheim
-Neunforn, Niederneunforn, Oberneunforn
-Pfyn, Dettighofen
-Romanshorn
-Salenstein
-Steckborn
-Stettfurt
-Sulgen, Götighofen
-Tägerwilen
-Uesslingen-Buch, Iselisberg, Dietingen
-Warth-Weiningen
-Weinfelden, Ottenberg
-Wigoltingen
-
-2
-
-910.11
-
-LwV
-
-Anhang 3:
+Anhang 3
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung
 Thurgau nach Reblagen
 Politische
@@ -1436,7 +1410,18 @@ Reblage
 Fläche Flurname oder geographische Lage
 (Aren)
 
+Aadorf
+
+Ettenhausen
+
+23
+
+Räbe, Rebbergstrasse
+
 Amriswil
+
+BasadingenSchlattingen
+Berlingen
 
 Egg
 
@@ -1450,16 +1435,18 @@ Schloss Hagenwil
 
 Huswis, Iifang, nordwestlich Hagenwil
 
-BasadingenSchlattingen
-
-Heerenberg
+Schlattinger
+Rodebärg
+Basadingen
 
 790
 
 Halde, Heerenberg, nordöstlich
 Schlattingen
 
-Berlingen
+40
+
+Guggebüel
 
 Sändere
 
@@ -1479,12 +1466,11 @@ Wisli
 
 Wisli, südlich Berlingen
 
-Diessenhofen St. Katharinental
-
 48
 
 Chlosterlinde, westlich Diessenhofen
 
+Diessenhofen St. Katharinental
 Erlen
 
 Götighofer
@@ -1508,7 +1494,7 @@ Arenenberg
 
 52
 
-Arenenbergstrasse /
+Arenenbergstrasse/
 Avenue d'Ermatingen
 
 Westerfeld
@@ -1535,9 +1521,6 @@ Entenstall
 
 Äntestall
 
-Eschenz
-Frauenfeld
-
 Guggenhürli
 
 15
@@ -1555,6 +1538,9 @@ Bannhalde
 46
 
 Mülitöbeli, südwestlich Bannhalde
+
+Eschenz
+Frauenfeld
 
 1
 
@@ -1587,21 +1573,21 @@ Herdern, Scharlachbärg
 
 Guggenhüsli
 
-526 1)
+5261)
 
 Oberi und Underi Halde, Grueb, Lussi
 
 Stadtschryber
 
-8101)
+810
 
 Stadtschriiber, Heerewingerte
 
-St. Anna-Ölenberg 187
+St. AnnaÖlenberg
+
+187
 
 Ölebärg, westlich Nussbaumen
-
-Hüttwilen
 
 ChindsruetChardüsler
 
@@ -1617,13 +1603,32 @@ Steinegger Rai
 Staanegger Raa, südlich Schloss
 Steinegg
 
+KradolfBuhwil
+Schönenberg
+
+3
+
+Buhwil, Guggenbühl
+
 Lommis
+
+Kalthäusern
+
+48
+
+nördlich Kalthäusern
 
 Steig
 
 104
 
 Konstanzer, Staag, westlich Zezikon
+
+Weingarten
+
+134
+
+nördlich Weingarten
 
 Märstetten
 
@@ -1670,7 +1675,7 @@ Chrachefels, Seiler
 
 Fahrhof
 
-7601)
+760
 
 Vogelsang, Wiibärg
 
@@ -1681,13 +1686,38 @@ Süssenberg
 Süessebärg, Chrachefels, südlich
 Oberneunforn
 
-Pfyn
-
+Dettighofen
 Fröhlichshalde
 
 111
 
 Fröölichshalde, südlich Dettighofen
+
+Hüttwilen
+
+Pfyn
+
+1)
+
+2
+
+1)
+
+1)
+
+Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+
+910.11
+
+LwV
+
+Politische
+Gemeinde
+
+Reblage
+
+Fläche Flurname oder geographische Lage
+(Aren)
 
 Salenstein
 
@@ -1718,28 +1748,6 @@ Tal
 
 Tal, nordöstlich Steckborn
 
-Steckborn
-
-1)
-
-2
-
-Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-
-910.11
-
-LwV
-
-Politische
-Gemeinde
-
-Reblage
-
-Fläche Flurname oder geographische Lage
-(Aren)
-
-Stettfurt
-
 Schloss Sonnenberg
 
 100
@@ -1758,8 +1766,6 @@ Hohenfels
 
 Hofels, südlich Gutbertshausen
 
-Sulgen
-
 Buchenberg
 
 374
@@ -1768,7 +1774,7 @@ Buechebärg, nördlich Götighofen
 
 Schützenhalde
 
-83 1)
+83
 
 Schlibrig, Halde, nördliche Weinmoos
 
@@ -1804,26 +1810,18 @@ Kartause Ittingen
 Mülizälg, Chänzeli, Hase, östlich und
 südwestlich Kartause Ittingen
 
-WarthWeiningen
-
-Weinfelden
-
-1)
-
-Nüüsatz, nordwestlich Tägerwilen
-1)
-
-Iselisberg, Älikerbärg, Staagässli,
-nördlich und östlich Dietingen
-
-Karthause Ittingen/ 215
+Kartause Ittingen/
 Kirchwingert
+
+215
 
 Halde, Warth, nordöstlich Kartause
 Ittingen
 
-Karthause Ittingen/ 500
+Kartause Ittingen/
 Warthwingert
+
+500
 
 Noodli, Wartwinget, Ruuchhalde,
 östlich Kartause Ittingen
@@ -1834,6 +1832,44 @@ Rooswies
 219
 
 Rooswis, südlich Kartause Ittingen
+
+Steckborn
+Stettfurt
+
+Sulgen
+
+WarthWeiningen
+
+1)
+
+1)
+
+Nüüsatz, nordwestlich Tägerwilen
+1)
+
+Iselisberg, Älikerbärg, Staagässli,
+nördlich und östlich Dietingen
+
+Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+
+3
+
+910.11
+Politische
+Gemeinde
+
+Weinfelden
+
+1)
+
+4
+
+LwV
+
+Reblage
+
+Fläche Flurname oder geographische Lage
+(Aren)
 
 Weininger Ochsenfurt
 
@@ -1863,26 +1899,9 @@ Schmälzler, Sunehalde, Bühl, südöstlich Schloss Weinfelden
 
 Straussberg
 
-53 1)
+531)
 
 Straussberg, östlich Straussberg
-
-Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-
-3
-
-910.11
-Politische
-Gemeinde
-
-4
-
-LwV
-
-Reblage
-
-Fläche Flurname oder geographische Lage
-(Aren)
 
 Sunnehalde
 
@@ -1924,12 +1943,14 @@ Schmälzler
 
 Schmälzler, nördlich Weinfelden
 
+Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+
 LwV
 
 910.11
 
-Anhang 4:
-Wirtspflanzen des Feuerbrandes gemäss § 18a Absatz 1
+Anhang 4
+Wirtspflanzen des Feuerbrandes gemäss § 18a Abs. 1
 Verboten sind der Anbau und das Anpflanzen folgender Gattungen und Arten:
 Cotoneaster Ehrh. (Stein-, Zwergmispel)
 Photinia davidiana und Photinia nussia (Stranvaesia)
@@ -1940,9 +1961,9 @@ Photinia davidiana und Photinia nussia (Stranvaesia)
 
 LwV
 
-Anhang 5:
+Anhang 5
 Politische Gemeinden als Gebiete mit geringer Prävalenz gemäss
-§ 18a Absatz 3 Ziffer 1
+§ 18a Abs. 3 Ziff. 1
 Altnau
 Amriswil
 Arbon
