@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.121"
 title: "Beschluss des Departementes des Innern über die Zivilstandskreise und die Amtssitze"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.121/versions/487/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.121/versions/3416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16980"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss des Departementes des Innern über die Zivilstandskreise und die Amtssitze
 
-vom 08.12.2010 (Stand 01.01.2011)
+vom 08.12.2010 (Stand 01.01.2023)
 
 Das Departement des Innern des Kantons St.Gallen
 
@@ -34,11 +34,11 @@ als Beschluss:[^3]
 | Rheintal | Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet, Rüthi | Altstätten |
 | Werdenberg | Sennwald, Gams, Grabs, Buchs, Sevelen, Wartau | Buchs |
 | Sarganserland | Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt, Quarten | Vilters-Wangs |
-| Uznach | Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon | Uznach |
-| See-Linth | Rapperswil-Jona, Eschenbach, Goldingen, St.Gallenkappel | Rapperswil-Jona |
-| Toggenburg | Wildhaus-Alt St.Johann, Stein, Nesslau-Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig, Oberhelfenschwil, Neckertal, Hemberg, Krinau, Bütschwil, Lütisburg, Mosnang, Ganterschwil | Wattwil |
+| Uznach | Amden, Weesen, Schänis, Benken, Kaltbrunn, Gommiswald, Uznach, Schmerikon\* | Uznach |
+| Rapperswil-Jona\* | Rapperswil-Jona, Eschenbach\* | Rapperswil-Jona |
+| Toggenburg | Wildhaus-Alt St.Johann, Nesslau, Ebnat-Kappel, Wattwil, Lichtensteig, Neckertal, Bütschwil-Ganterschwil, Lütisburg, Mosnang\* | Wattwil |
 | Uzwil | Jonschwil, Oberuzwil, Uzwil, Flawil, Oberbüren | Uzwil |
-| Wil | Kirchberg, Wil, Bronschhofen, Zuzwil, Niederhelfenschwil | Wil |
+| Wil | Kirchberg, Wil, Zuzwil, Niederhelfenschwil\* | Wil |
 | Gossau | Niederbüren, Waldkirch, Andwil, Gossau, Gaiserwald | Gossau |
 
 ###### Art. 2 Vollzugsbeginn
@@ -52,12 +52,22 @@ nGS 46–37
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–37 | 08.12.2010 | 01.01.2011 |
+| Art. 1, Abs. 1, Tabelle, "Uznach" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" | umbenannt | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Toggenburg" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Wil" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 08.12.2010 | 01.01.2011 | Erlass | Grunderlass | 46–37 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Uznach" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" | umbenannt | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Toggenburg" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Wil" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
 
 [^1]: SR 211.112.2.
 [^2]: sGS 912.1.
