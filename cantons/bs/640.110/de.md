@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/223452/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/233043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 Verordnung zum Gesetz über die direkten Steuern
 (Steuerverordnung, StV)
-Vom 14. November 2000 (Stand 1. Januar 2022)
+Vom 14. November 2000 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Ausführung des Gesetzes über die direkten Steuern (StG) vom 12. April 2000 1),
 beschliesst:
@@ -628,8 +628,8 @@ eine gleichartige Nutzung aufweist.
 36)
 
 § 35 lit. a aufgehoben durch RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 36 lit. a: Art. 5 bis 8 der Verordnung des Schweizerischen Bundesrates vom 24. August 1992 über den Abzug der Kosten von Liegenschaften
-des Privatvermögens, SR 642.116; Verordnung des Eidgenössischen Finanzdepartementes vom 24. August 1992 über die Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien, SR 642.116.1.
+§ 36 lit. a: Art. 1 der Verordnung des Schweizerischen Bundesrates vom 9. März 2018 über den Abzug der Kosten von Liegenschaften des Pri vatvermögens, SR 642.116; Verordnung des Eidgenössischen Finanzdepartementes vom 24. August 1992 über die Massnahmen zur rationellen
+Energieverwendung und zur Nutzung erneuerbarer Energien, SR 642.116.1.
 Eingefügt am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
 Eingefügt am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
 
@@ -895,12 +895,12 @@ Steuerkonferenz und der Eidgenössischen Steuerverwaltung herausgegebenen «Wegl
 d)
 für Forderungen und Guthaben gilt der Nominalwert.
 
-Sperrfristen auf Mitarbeiterbeteiligungen gemäss § 18b Abs. 1 des Gesetzes werden mit einem Einschlag auf dem Verkehrswert von 20% berücksichtigt. 45)
+Sperrfristen auf Mitarbeiterbeteiligungen gemäss § 18b Abs. 1 des Gesetzes werden mit einem Einschlag auf dem Verkehrswert von 30 % berücksichtigt. 45)
 2
 
 45)
 
-§ 48 Abs. 2 eingefügt durch RRB vom 29. 1. 2013 (wirksam seit 1. 1. 2013, publiziert am 2. 2. 2013).
+Fassung vom 22. März 2022, in Kraft seit 1. Januar 2023 (KB 26.03.2022)
 
 13
 
@@ -2795,15 +2795,8 @@ betreffend die kommunale Einkommens- oder Grundstückgewinnsteuer obliegt der ka
 
 8. Teil: Erhebung der Handänderungssteuer 208)
 § 150b 209)
-Der Vollzug des Gesetzes über die Handänderungssteuer obliegt, soweit nicht besondere Behörden
-bezeichnet sind, der Steuerverwaltung.
-2
-Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer ist die Finanzverwaltung.
-3
-Die Bestimmungen des Gesetzes über die direkten Steuern betreffend die Organisation der Behörden
-und das Verfahren finden, soweit das Handänderungssteuergesetz keine abweichenden Vorschriften
-enthält, auf die Erhebung der Handänderungssteuer sinngemäss Anwendung.
-1
+
+…
 
 9. Teil: Schlussbestimmungen 210)
 § 151
@@ -2852,31 +2845,6 @@ vom 17. 9. 2013, KtBl 2013 II 1574).
 Der Satz für den Zinsausgleich ist wie folgt festgelegt worden:
 –
 
-für das Kalenderjahr 2015 bei natürlichen und juristischen Personen auf 0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 4 % für Belastungszins bei Steuerausständen
-(RRB vom 16. 9. 2014, KtBl 2014 II 1654);
-
-–
-
-für das Kalenderjahr 2016 bei natürlichen und juristischen Personen auf 0.25% für Gutschriftszins auf Steuervorauszahlungen und auf 4 % für Belastungszins bei Steuerausständen (RRB
-vom 15. 9. 2015, KtBl 2015 II 1815);
-
-–
-
-für das Kalenderjahr 2017 bei natürlichen und juristischen Personen auf 0.25% für Gutschriftszins auf Steuervorauszahlungen und auf 4 % für Belastungszins bei Steuerausständen (RRB
-vom 13. 9. 2016, KtBl 2016 II 1732).
-
-–
-
-für das Kalenderjahr 2018 bei natürlichen und juristischen Personen auf 0.1% für Gutschriftszins auf Steuervorauszahlungen und auf 3.5 % für Belastungszins bei Steuerausständen
-(RRB vom 19. 9. 2017, KtBl 2017 II 1761).
-
-–
-
-für das Kalenderjahr 2019 bei natürlichen und juristischen Personen auf 0.1% für Gutschriftszins auf Steuervorauszahlungen und auf 3.5 % für Belastungszins bei Steuerausständen
-(RRB vom 25. 9. 2018, KB 20. 03. 2019).
-
-–
-
 für das Kalenderjahr 2020 bei natürlichen und juristischen Personen auf 0.1% für Gutschriftszins auf Steuervorauszahlungen und auf 3.5 % für Belastungszins bei Steuerausständen
 (RRB vom 17. 9. 2019, KB 21. 09. 2019).
 
@@ -2889,5 +2857,16 @@ für das Kalenderjahr 2021 bei natürlichen und juristischen Personen auf 0.1% f
 
 für das Kalenderjahr 2022 bei natürlichen und juristischen Personen auf 0.1% für Gutschriftszins auf Steuervorauszahlungen und auf 3 % für Belastungszins bei Steuerausständen
 (RRB vom 31. 08. 2021, KB 04. 09. 2021).
+
+–
+
+für das Kalenderjahr 2023 bei natürlichen und juristischen Personen auf 0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 3,5 % für Belastungszins bei Steuerausständen
+(RRB vom 27. 09. 2022, KB 01. 10. 2022).
+
+–
+
+für das Kalenderjahr 2024 bei natürlichen und juristischen Personen auf 1 % für Gutschriftszins
+auf Steuervorauszahlungen und auf 3,5 % für Belastungszins bei Steuerausständen (RRB vom
+19. 09. 2023, KB 23. 09. 2023).
 
 1
