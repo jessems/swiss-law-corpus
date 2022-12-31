@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "640.22"
-title: "Reglement über Aufnahmen und Übertritte"
+title: "Reglement über Aufnahmen und Übertritte --> 640.221"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/222467/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2077"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Reglement über Aufnahmen und Übertritte
-Vom 5. März 2021 (Stand 1. März 2021)
+Vom 5. März 2021 (Stand 1. Januar 2023)
 Die Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH),
 gestützt auf § 67 Abs. 3 der Verordnung über die schulische Laufbahn vom
 11. Juni 20131),
@@ -31,9 +31,9 @@ Maturitätsabteilung und die Fachmittelschule (FMS) der Gymnasien sowie die Aufn
 b.
 die Übertritte zwischen der Maturitätsabteilung und der FMS der Gymnasien sowie der BMS und der WMS.
 2
-Zuständig für die Aufnahme an die Maturitätsabteilung und die FMS der Gymnasien ist die Dienststelle BMH, Hauptabteilung Mittelschulen. Zuständig für
-den Übertritt an die Maturitätsabteilung und an die FMS ist die Schulleitung der
-aufnehmenden Schule nach Rücksprache mit der Dienststelle BMH, Hauptabteilung Mittelschulen.
+Zuständig für die Aufnahme an die Maturitätsabteilung und die FMS der Gymnasien ist die Dienststelle BMH, Hauptabteilung Berufs- und Mittelschulen. Zuständig für den Übertritt an die Maturitätsabteilung und an die FMS ist die
+Schulleitung der aufnehmenden Schule nach Rücksprache mit der Dienststelle
+BMH, Hauptabteilung Berufs- und Mittelschulen. *
 3
 Zuständig für die Aufnahme und den Übertritt an die BMS und WMS ist die
 Schulleitung der BMS, an der die lernende Person den Berufsmaturitätsunterricht besucht, bzw. die Schulleitung der WMS.
@@ -59,8 +59,8 @@ entsprechenden Vereinbarung, wobei gemäss Art. 14 Abs. 3 der Verordnung
 Berufsmaturitätsunterricht zugelassen ist, wer im Wohnsitzkanton das Zulassungsverfahren erfolgreich durchlaufen hat. Vorbehalten bleiben abweichende
 kantonale Freizügigkeitsregelungen.
 2
-In den übrigen Fällen entscheidet die Schulleitung nach Rücksprache mit der
-Dienststelle BMH. Sie kann ihren Entscheid von einer Leistungsabklärung abhängig machen.
+In den übrigen Fällen kann die aufnehmende Stelle ihren Entscheid von einer
+Leistungsabklärung abhängig machen. *
 3
 Bei Eintritt ins 1. Schuljahr der Maturitätsabteilung oder der FMS der Gymnasien erfolgt die Aufnahme aus Privatschulen in der Regel provisorisch, aus
 staatlichen Schulen nach Promotionsentscheid.
@@ -241,6 +241,26 @@ Erstfassung
 
 GS 2021.020
 
+16.02.2023
+
+01.01.2023
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2023.014
+
+16.02.2023
+
+01.01.2023
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2023.014
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.020
@@ -269,6 +289,26 @@ Erlass
 Erstfassung
 
 GS 2021.020
+
+§ 1 Abs. 2
+
+16.02.2023
+
+01.01.2023
+
+geändert
+
+GS 2023.014
+
+§ 2 Abs. 2
+
+16.02.2023
+
+01.01.2023
+
+geändert
+
+GS 2023.014
 
 * Änderungstabellen am Schluss des Erlasses
 
