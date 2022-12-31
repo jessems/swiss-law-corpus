@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.411"
 title: "Besondere Studienordnung für den Bachelor of Arts in Fine Arts der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/133996/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23935"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ B. Zulassung zum Studium
 Vorausa. die Zulassungsvoraussetzungen gemäss den Bestimmungen der über- setzungen
 geordneten fachhochschulspezifischen Erlasse erfüllt,
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 1
 
@@ -146,7 +146,7 @@ Lehrangebote
 2 Die Hochschulleitung regelt die Einzelheiten dieser Module in
 einem Reglement.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 3
 
@@ -236,7 +236,7 @@ werden, wenn sie in Inhalt und Lernzielen vergleichbar sind. Die Teilnahme und A
 3 Beim Nachweis gleichwertiger Studienleistungen, die innerhalb
 vorangegangener abgeschlossener Ausbildungen erbracht wurden, können Teile der Ausbildung von der Studiengangsleitung erlassen werden.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 5
 
@@ -318,7 +318,7 @@ ZHdK-Adresse abrufbar sind.
 3 Die Studierenden sind verpflichtet, Änderungen ihrer persönlichen
 Daten umgehend im Intranet der ZHdK zu erfassen.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 7
 
@@ -377,7 +377,7 @@ wurden.
 3 Zum Diplom werden der Diplomzusatz und ein Transcript of Records mit den Bewertungen der erbrachten Studienleistungen ausgestellt.
 4 Die Diplomurkunde wird am Ende des Abschlusssemesters überreicht.
 5 Der Bachelorstudiengang wird mit dem Titel «Bachelor of Arts
-ZFH in Fine Arts» abgeschlossen.
+ZHdK in Fine Arts» abgeschlossen.4
 
 H. Schlussbestimmungen
 § 33. Diese Studienordnung ersetzt die Besondere Studienordnung Aufhebung bisdes Studiengangs Bachelor of Arts in Kunst & Medien vom 30. Juni 2016. herigen Rechts
@@ -394,7 +394,9 @@ Frühlingssemester 2022 ab.
 
 OS 74, 150; Begründung siehe ABl 2019-02-01. Vom Fachhochschulrat genehmigt am 11. Dezember 2018.
 2 Inkrafttreten: 1. August 2019.
-3 LS 414.262.
-1. 7. 19 - 105
+3 Obsolet.
+4 Fassung gemäss B vom 24. August 2022 (OS 77, 579; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
+1. 1. 23 - 119
 
 9
