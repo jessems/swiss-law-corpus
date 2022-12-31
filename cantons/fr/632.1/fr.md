@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/6642/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/8653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts communaux
 
 (LICo)
 
-du 10.05.1963 (version entrée en vigueur le 01.01.2021)
+du 10.05.1963 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -35,7 +35,7 @@ Décrète:
 
 <sup>3</sup> Les impôts sont appelés ordinaires ou spéciaux.
 
-<sup>4</sup> Les règles générales de la loi sur les impôts cantonaux directs sont applicables par analogie, sous réserve des prononcés d'amendes et des dispositions particulières de la présente loi.
+<sup>4</sup> Les règles générales de la loi sur les impôts cantonaux directs[^1] sont applicables par analogie, sous réserve des prononcés d'amendes et des dispositions particulières de la présente loi.
 
 ###### Art. 2 Exonération
 
@@ -132,7 +132,7 @@ Décrète:
 
 ###### Art. 15 Impôt sur les successions et les donations
 
-<sup>1</sup> Les communes peuvent décider le prélèvement de centimes additionnels à l'impôt sur les successions et les donations perçu sur les libéralités entre vifs ou pour cause de mort, jusqu'à concurrence du taux fixé par la loi sur l'impôt sur les successions et les donations.
+<sup>1</sup> Les communes peuvent décider le prélèvement de centimes additionnels à l'impôt sur les successions et les donations perçu sur les libéralités entre vifs ou pour cause de mort, jusqu'à concurrence du taux fixé par la loi sur l'impôt sur les successions et les donations[^2].
 
 <sup>2</sup> Une attribution faite à titre de capital constitutif de fondation est assimilable à une libéralité.
 
@@ -142,7 +142,7 @@ Décrète:
 
 ###### Art. 16 Droits de mutation
 
-<sup>1</sup> Les communes peuvent décider le prélèvement de centimes additionnels aux droits de mutation pour les transferts immobiliers portant sur des immeubles situés sur leur territoire, jusqu'à concurrence du taux fixé par la loi sur les droits de mutation et les droits sur les gages immobiliers.
+<sup>1</sup> Les communes peuvent décider le prélèvement de centimes additionnels aux droits de mutation pour les transferts immobiliers portant sur des immeubles situés sur leur territoire, jusqu'à concurrence du taux fixé par la loi sur les droits de mutation et les droits sur les gages immobiliers[^3].
 
 ###### Art. 17 …
 
@@ -154,11 +154,7 @@ Décrète:
 
 ###### Art. 20 …
 
-###### Art. 21 Taxe d'exemption du service de sapeurs-pompiers
-
-<sup>1</sup> Les communes peuvent prélever une taxe annuelle d'exemption du service de sapeurs-pompiers, conformément à la loi sur la police du feu.
-
-<sup>2</sup> Cette taxe peut être perçue aussi longtemps que dure l'obligation du service personnel.
+###### Art. 21 …
 
 ###### Art. 22 …
 
@@ -176,11 +172,11 @@ Décrète:
 
 ###### Art. 24 Règlements communaux
 
-<sup>1</sup> Les impôts et taxes prévus à l'article 23 font l'objet d'un règlement communal soumis à l'approbation de la Direction en charge des communes[^1].
+<sup>1</sup> Les impôts et taxes prévus à l'article 23 font l'objet d'un règlement communal soumis à l'approbation de la Direction en charge des communes[^4].
 
 ###### Art. 25 Contribution temporaire
 
-<sup>1</sup> Les communes peuvent percevoir une contribution temporaire pour couvrir les frais d'exécution de travaux, tels que voies de communication, endiguements, assainissements, adduction d'eau.
+<sup>1</sup> Les communes peuvent percevoir une contribution temporaire pour couvrir les frais d'exécution de travaux, tels qu'endiguements, assainissements, adduction d'eau, ainsi que de construction ou réaménagement d'infrastructures de mobilité.
 
 <sup>2</sup> Cette contribution atteint les propriétaires, en proportion des avantages que chacun retire des travaux exécutés.
 
@@ -234,7 +230,7 @@ Décrète:
 
 ###### Art. 41 Taxation et perception
 
-<sup>1</sup> Les communes peuvent procéder à la taxation pour leurs impôts spéciaux. Les communes fixent la valeur fiscale des immeubles, exonérés selon la loi sur les impôts cantonaux, mais qui sont imposables en vertu de la présente loi.
+<sup>1</sup> Les communes peuvent procéder à la taxation pour leurs impôts spéciaux. Les communes fixent la valeur fiscale des immeubles, exonérés selon la loi sur les impôts cantonaux[^5], mais qui sont imposables en vertu de la présente loi.
 
 <sup>2</sup> Ils établissent chaque année le rôle de perception et notifient les bordereaux d'impôts.
 
@@ -250,7 +246,7 @@ Décrète:
 
 <sup>2</sup> La décision sur réclamation est sujette à recours au Tribunal cantonal.
 
-<sup>3</sup> La procédure est régie par l'application analogique des dispositions de la loi sur les impôts cantonaux relatives aux voies de droit et, pour le surplus, par le code de procédure et de juridiction administrative.
+<sup>3</sup> La procédure est régie par l'application analogique des dispositions de la loi sur les impôts cantonaux[^6] relatives aux voies de droit et, pour le surplus, par le code de procédure et de juridiction administrative[^7].
 
 <sup>4</sup> Les décisions concernant les droits d'enregistrement sont attaquables conformément à la loi sur les droits d'enregistrement.
 
@@ -300,7 +296,7 @@ Décrète:
 
 ###### Art. 49
 
-<sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi; il fixera la date de son entrée en vigueur.[^2]
+<sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi; il fixera la date de son entrée en vigueur.[^8]
 
 <sup>2</sup> L'entrée en vigueur peut être munie d'effet rétroactif.
 
@@ -446,6 +442,8 @@ BL/AGS 1963 f 46 / d 46
 | 22.03.2018 | Art. 41 al. 1 | modifié | 01.01.2021 | 2018_021 |
 | 22.03.2018 | Art. 43 al. 1 | modifié | 01.01.2021 | 2018_021 |
 | 17.09.2020 | Art. 23 al. 1, b) | modifié | 01.01.2021 | 2020_120 |
+| 26.03.2021 | Art. 21 | abrogé | 01.01.2023 | 2021_044 |
+| 05.11.2021 | Art. 25 al. 1 | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -509,6 +507,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 18 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 19 | abrogé | 07.07.1972 | 01.01.1973 | BL/AGS 1972 f 160 / d 161 |
 | Art. 20 | abrogé | 07.07.1972 | 01.01.1973 | BL/AGS 1972 f 160 / d 161 |
+| Art. 21 | abrogé | 26.03.2021 | 01.01.2023 | 2021_044 |
 | Art. 22 | abrogé | 14.12.1967 | 01.01.1968 | BL/AGS 1967 f 114 / d 117 |
 | Art. 23 | modifié | 25.09.1997 | 01.01.1999 | BL/AGS 1997 f 450 / d 457 |
 | Art. 23 al. 1, b) | modifié | 17.09.2020 | 01.01.2021 | 2020_120 |
@@ -517,6 +516,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 24 | modifié | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 08.10.2008 | 01.01.2009 | 2008_115 |
+| Art. 25 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 27 | abrogé | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 27 | modifié | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
 | Art. 28 | abrogé | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
@@ -584,5 +584,11 @@ BL/AGS 1963 f 46 / d 46
 | Art. 47b | introduit | 17.10.2001 | 01.01.2001 | BL/AGS 2001 f 505 / d 513 |
 | Art. 49 | introduit | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 
-[^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1964, à l'exception des articles 1 à 11 et 34 à 37 qui sont entrés en vigueur le 1<sup>er</sup> janvier 1963 (ACE 26.7.1963); pour l'article 4 al. 3, date reportée au 1.1.1964 (ACE 18.10.1963).
+[^1]: RSF 631.1
+[^2]: RSF 635.2.1
+[^3]: RSF 635.1.1
+[^4]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^5]: RSF 631.1
+[^6]: RSF 631.1
+[^7]: RSF 150.1
+[^8]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1964, à l'exception des articles 1 à 11 et 34 à 37 qui sont entrés en vigueur le 1<sup>er</sup> janvier 1963 (ACE 26.7.1963); pour l'article 4 al. 3, date reportée au 1.1.1964 (ACE 18.10.1963).
