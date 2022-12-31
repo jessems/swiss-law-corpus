@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.65"
 title: "LOI sur la protection des données personnelles"
 lang: "fr"
-version: "2018-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/155f3f2f-b61d-4bc7-a1b1-64ea61a66f26/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/186113db-6d7e-4c72-a77b-6be26b403f13/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21923"
 format: "portal-html"
 ---
@@ -47,6 +47,8 @@ décrète
 - cbis. la Cour des comptes ;
 - d. les communes, ainsi que les ententes, associations, fédérations, fractions et agglomérations de communes ;
 - e. les personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques, dans l'exécution desdites tâches.
+- f. le Ministère public ;
+- g. le Conseil de la magistrature.
 
 <sup>3</sup> La présente loi ne s'applique pas :
 
