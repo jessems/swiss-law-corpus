@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.11"
 title: "Loi d’organisation du Gouvernement et de l’administration cantonale"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/47046/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Loi
 d’organisation du Gouvernement et de l’administration
-cantonale
+cantonale (LOGA)21)
 du 26 octobre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -524,7 +524,8 @@ subordonnés.
 de service et d'office peuvent édicter sous la forme de circulaires, des
 prescriptions de détail portant en particulier sur l'organisation et la
 gestion administratives. L'article 8, alinéa 2, est réservé.
-TITRE QUATRIEME : Dispositions transitoires et finales13)
+TITRE QUATRIEME : Dispositions
+finales13)22)
 Prolongation de
 la législature
 Durée de
@@ -532,6 +533,12 @@ fonction de
 commissions
 ou groupes de
 travail
+
+transitoires,
+
+diverses
+
+et
 
 Art. 38a12) 1 Lorsque, selon l'ancienne législation, la durée de fonction
 des membres de commissions ou groupes de travail cantonaux est de
@@ -541,13 +548,59 @@ législature.
 
 durée de quatre ans à une fonction au sens de l'alinéa 1, celle-ci se
 termine à la fin de la législature en cours.
-3 Le Gouvernement peut, par voie d'arrêté, déroger dans une situation
-
-particulière aux alinéas 1 et 2.
 
 9
 
 172.11
+
+3 Le Gouvernement peut, par voie d'arrêté, déroger dans une situation
+
+particulière aux alinéas 1 et 2.
+Transmission de
+documents
+administratifs à
+fin d'impression
+
+Art. 38b23) 1 Les unités administratives sont autorisées à transmettre,
+à fin d'impression, à une autre unité administrative des documents
+soumis au secret de fonction et susceptibles de contenir des données
+personnelles, y compris sensibles.
+2
+
+L'entité mandatée supprime toutes les données en sa possession
+après l'accomplissement de sa tâche.
+3 Toute personne collaborant, à un titre ou un autre, au sein de l'entité
+
+tierce mandatée et susceptible de prendre connaissance du contenu
+des documents mentionnés à l'alinéa premier est soumise au secret de
+fonction et aux règles cantonales en matière de protection des
+données.
+4 Pour le surplus, le Gouvernement prend, de manière contractuelle,
+
+les autres mesures utiles à la préservation du secret de fonction, en
+particulier sur les plans organisationnel, technique et procédural. Il
+désigne notamment l'entité mandatée et définit l'étendue du mandat.
+Harmonisation
+des bases de
+données
+concernant des
+personnes
+physiques ou
+morales
+
+Art. 38c23) Le Gouvernement peut autoriser les unités administratives
+à mettre à jour les bases de données qu'elles utilisent dans
+l'accomplissement de leurs tâches légales en recourant à l'échange
+automatisé des données suivantes détenues par d'autres unités
+administratives :
+a) nom, prénom, numéro AVS, adresse, date de naissance, état civil
+de personnes physiques;
+b) raison sociale, numéro d'identification de l'entreprise, adresse de
+personnes morales;
+c) d'autres coordonnées fournies par l'administré et permettant
+d'effectuer des transactions avec celui-ci (tels le numéro de
+téléphone, l'adresse de courrier électronique et des références
+bancaires).
 
 Clause
 abrogatoire
@@ -558,6 +611,10 @@ contraire de la législation reçue dans la République et Canton du Jura.
 Référendum
 
 Art. 40 La présente loi est soumise au peuple.
+
+10
+
+172.11
 
 Entrée en
 vigueur
@@ -579,8 +636,8 @@ RSJU 175.1
 3)
 RSJU 170.51
 4)
-Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1 er
-janvier 1981
+Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le
+1er janvier 1981
 5)
 Abrogé par le ch. II, alinéa 1, de la loi du 13 décembre 2006, en vigueur depuis le
 1er mars 2007
@@ -588,8 +645,8 @@ Abrogé par le ch. II, alinéa 1, de la loi du 13 décembre 2006, en vigueur dep
 Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 er juillet
 1991
 7)
-Abrogé par la section 1 de la loi du 25 octobre 1990, en vigueur depuis le 15
-janvier 1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur
+Abrogé par la section 1 de la loi du 25 octobre 1990, en vigueur depuis le
+15 janvier 1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur
 depuis le 1er juillet 1991
 8)
 Abrogé par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 er juillet
@@ -601,37 +658,38 @@ le 15 janvier 1991
 11) Nouvelle teneur selon le ch. IV de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre
 2010
-12) Introduit par le ch. IV de la loi du 1er septembre 2010 modifiant les actes législatifs
+12) Introduit par le ch. IV de la loi du 1 er septembre 2010 modifiant les actes législatifs
 liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
-2)
-
-10
-
-172.11
-
-13)
-
-Nouvelle teneur du titre selon le ch. IV de la loi du 1 er septembre 2010 modifiant
+13) Nouvelle teneur du titre selon le ch. IV de la loi du 1 er septembre 2010 modifiant
 les actes législatifs liés à la prolongation de la législature, en vigueur depuis le
 1er décembre 2010
-14) Nouvelle teneur selon le ch. III de la loi du 1er octobre 2014 portant modification
+14) Nouvelle teneur selon le ch. III de la loi du 1 er octobre 2014 portant modification
 des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 15) Introduit par le ch. IV de la loi du 17 décembre 2014 modifiant les actes législatifs
 liés au rattachement du Secrétariat du Parlement à la Chancellerie d'Etat, en
 vigueur depuis le 1er août 2015
-16) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014 modifiant les actes
-législatifs liés à la création de postes de déléguée dans l'administration cantonale,
-en vigueur depuis le 1er janvier 2016
-17) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er
-août 2016
-18) Abrogé le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août 2016
-19) Introduit par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1er août 2016
-20) Nouvelle dénomination selon le ch. II de la loi du 27 avril 2016, en vigueur depuis
-le 1er août 2016
+2)
 
 11
 
 172.11
+
+16)
+
+Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014 modifiant les actes
+législatifs liés à la création de postes de déléguée dans l'administration cantonale,
+en vigueur depuis le 1er janvier 2016
+17) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le
+1er août 2016
+18) Abrogé le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août 2016
+19) Introduit par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août 2016
+20) Nouvelle dénomination selon le ch. II de la loi du 27 avril 2016, en vigueur depuis
+le 1er août 2016
+21) Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis
+le 1er janvier 2023
+22) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+1er janvier 2023
+23) Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 2023
 
 12
