@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.53"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/3046/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/3435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (VKB)
 
-vom 11.12.2007 (Stand 01.01.2021)
+vom 11.12.2007 (Stand 01.01.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -192,7 +192,7 @@ als Verordnung:[^2]
   -  Aufzugständer (Bettgalgen);
   -  automatische Zusätze zu Sanitäreinrichtungen, wenn eine Person ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist;
   -  Nachtstühle.
-- c)\* der Anschaffungskosten für Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal Fr. 30.– und wird auf besonderes Gesuch hin ausgerichtet.
+- c)\* …
 
 <sup>2</sup> Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrags der AHV bei Hilfsmitteln:
 
@@ -246,6 +246,7 @@ nGS 43–14
 | Art. 13 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
 | Art. 15 | geändert | 47–15 | 20.12.2011 | *keine Angabe* |
 | Art. 15, Abs. 1, c) | eingefügt | 2020-063 | 25.08.2020 | 01.09.2020 |
+| Art. 15, Abs. 1, c) | aufgehoben | 2022-074 | 13.12.2022 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -278,6 +279,7 @@ nGS 43–14
 | 13.10.2020 | 01.01.2021 | Art. 11, Abs. 2 | geändert | 2020-084 |
 | 13.10.2020 | 01.01.2021 | Art. 12, Abs. 4 | aufgehoben | 2020-084 |
 | 13.10.2020 | 01.01.2021 | Art. 12a | eingefügt | 2020-084 |
+| 13.12.2022 | 01.01.2023 | Art. 15, Abs. 1, c) | aufgehoben | 2022-074 |
 
 [^1]: sGS 351.5; Abstimmungsvorlage siehe ABl 2007, 2404 f.
 [^2]: Abgekürzt VKB. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3604 ff.; in Vollzug ab 1. Januar 2008.
