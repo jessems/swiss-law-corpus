@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220901-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (Etat le 1<sup>er</sup> septembre 2022)
+du 26 mai 2016 (État le 1<sup>er</sup> janvier 2023)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -152,9 +152,9 @@ Annexe 2
 | RIR0104 | Systèmes de détresse aéronautique | 4 |
 | RIR0105 | Télémétrie/télécommandes aéronautiques | 3 |
 | RIR0201 | Émetteurs de radiodiffusion terrestre | 16 |
-| RIR0203 | Services pour réalisation de programmes et d’événements spéciaux (PMSE) | 21 |
-| RIR0301 | Faisceaux hertziens point à multipoint | 11 |
-| RIR0302 | Faisceaux hertziens point à point | 29 |
+| RIR0203 | Services pour la réalisation de programmes et d’événements spéciaux (PMSE) | 22 |
+| RIR0301 | Faisceaux hertziens point à multipoint | 12 |
+| RIR0302 | Faisceaux hertziens point à point | 30 |
 | RIR0501 | Téléphonie digitale cellulaire | 18 |
 | RIR0503 | Téléphones sans fil | 9 |
 | RIR0504 | Équipements radio pour services d’urgence | 11 |
@@ -167,25 +167,26 @@ Annexe 2
 | RIR0702 | Sondes météorologiques | 7 |
 | RIR0703 | Radars météorologiques | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 17 |
-| RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 18 |
+| RIR0805 | Liaisons d’alimentation (Feeder Links) | 1 |
+| RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 18 |
+| RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 19 |
 | RIR0809 | Systèmes de radionavigation par satellite (RNSS) | 4 |
 | RIR1001 | Systèmes d’alarme | 12 |
 | RIR1002 | Applications ferroviaires | 11 |
 | RIR1003 | Recherche, suivi et acquisition de données | 17 |
-| RIR1004 | Radiorepérage | 16 |
+| RIR1004 | Radiorepérage | 17 |
 | RIR1005 | Applications inductives | 13 |
-| RIR1006 | Applications sans fil dans le domaine de la santé | 18 |
+| RIR1006 | Applications sans fil dans le domaine de la santé | 19 |
 | RIR1007 | Télécommandes de modèles réduits | 9 |
 | RIR1008 | Applications à courte portée non spécifiques | 22 |
 | RIR1009 | Microphones sans fil | 25 |
-| RIR1010 | Systèmes de transmission de données à large bande | 18 |
+| RIR1010 | Systèmes de transmission de données à large bande | 19 |
 | RIR1011 | Identification par fréquence radio (RFID) | 12 |
 | RIR1012 | Télématique des transports et du trafic (TTT) | 16 |
 | RIR1013 | Applications audio sans fil | 16 |
 | RIR1021 | Télécommande, transmission de données et télémétrie à puissance élevée | 12 |
 | RIR1023 | Applications à bande ultra large (UWB) | 11 |
-| RIR1101 | Équipements radioamateurs | 13 |
+| RIR1101 | Équipements radioamateurs | 14 |
 | RIR1102 | Équipements radio CB | 9 |
 | RIR1108 | Radiolocalisation (civil) | 9 |
 
