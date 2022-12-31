@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII A/2/1"
 title: "Einführungsgesetz zum Geoinformationsgesetz"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20A/2/1/versions/1625/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20A/2/1/versions/2361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7562"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Geoinformationsgesetz
 
 (EG Geoinformationsgesetz; EG GeoIG)
 
-Vom 02.05.2010 (Stand 01.09.2014)
+Vom 02.05.2010 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -100,7 +100,7 @@ soweit solche durch den Regierungsrat oder die Gemeinden gemäss den Artikeln 4 
 
 ###### Art. 10 Datenschutz
 
-<sup>1</sup> Soweit dieses Gesetz keine abweichenden Regelungen enthält, gelten die Vorgaben der Datenschutzgesetzgebung[^1].
+<sup>1</sup> Soweit dieses Gesetz keine abweichenden Regelungen enthält, gelten die Vorgaben des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^1]. \*
 
 <sup>2</sup> Auch die Nutzerinnen und Nutzer sind im Zusammenhang mit der Nutzung der Geodaten zur Einhaltung dieser Vorschriften verpflichtet.
 
@@ -301,14 +301,16 @@ SBE XI/5 342
 |---|---|---|---|---|
 | 02.05.2010 | 01.09.2012 | Erlass | Erstfassung | SBE XI/5 342 |
 | 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, c. | geändert | SBE 2014 39 |
+| 05.09.2021 | 01.01.2023 | Art. 10 Abs. 1 | geändert | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.09.2012 | Erstfassung | SBE XI/5 342 |
+| Art. 10 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 16 Abs. 1, c. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 
-[^1]: GS I F
+[^1]: GS I F/1
 [^2]: GS III G/1
 [^3]: 1. September 2012, B RR vom 21. August 2012 (bei Erstpublikation per 1. Oktober 2011 vorgesehen gewesen)
