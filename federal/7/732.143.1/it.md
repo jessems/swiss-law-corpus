@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/377"
 title: "Ordinanza del 9 giugno 2006 sulle esigenze per il personale degli impianti nucleari (OEPIN)"
 short: "OEPIN"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20090101/it/xml/fedlex-data-admin-ch-eli-cc-2006-377-20090101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-377-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle esigenze per il personale degli impianti nucleari
 
 (OEPIN)
 
-del 9 giugno 2006 (Stato 1° gennaio 2009)
+del 9 giugno 2006 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -320,15 +320,17 @@ Il responsabile dell’esercizio tecnico ai sensi dell’articolo 30 capoverso 4
 
 <sup>5</sup> L’IFSN può consultare la documentazione.[^37]
 
-###### Art. 24 Idoneità dal profilo della salute
+###### Art. 24[^38] Idoneità dal profilo della salute
 
 <sup>1</sup> La verifica dell’idoneità dal profilo della salute serve a provare che le esigenze specifiche di una funzione che vengono poste alla salute e sono necessarie all’esercizio sicuro di un impianto nucleare sono adempiute, quali una sufficiente percettività, idoneità al lavoro a turni e nessuna dipendenza da sostanze psicotrope.
 
-<sup>2</sup> Un medico di fiducia dell’INSAI esamina ogni anno, nel quadro delle visite profilattiche nel settore della medicina del lavoro, se il personale di impianti nucleari sia idoneo dal profilo della salute. Egli trasmette il risultato degli esami all’INSAI.
+<sup>2</sup> Un medico esamina ogni anno se il personale di impianti nucleari sia idoneo dal profilo della salute. Se non si tratta di uno specialista in medicina del lavoro, il medico trasmette il risultato dell’esame a uno specialista di tale settore.
 
-<sup>3</sup> L’INSAI decide sull’idoneità dal profilo della salute e comunica il risultato della sua decisione per scritto al titolare della licenza. Quest’ultimo integra la comunicazione nella sua documentazione secondo l’articolo 37.
+<sup>3</sup> Lo specialista in medicina del lavoro valuta, sulla base degli esami effettuati, l’idoneità del personale dal profilo della salute. Esso trasmette tale valutazione al titolare della licenza.
 
-<sup>4</sup> L’ IFSN può consultare la documentazione.[^38]
+<sup>4</sup> Il titolare della licenza integra la valutazione di medicina del lavoro nella documentazione di cui all’articolo 37. Fondandosi su di essa, decide in merito all’idoneità del personale dal profilo della salute e registra il risultato nella documentazione.
+
+<sup>5</sup> L’IFSN può consultare la documentazione.
 
 # Capitolo 5: Autorizzazione del personale d’esercizio
 
@@ -618,53 +620,53 @@ La presente ordinanza entra in vigore il 1° luglio 2006.
 [^1]: RS 732.1
 [^2]: RS 814.50
 [^3]: RS 732.11
-[^4]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^4]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^5]: RS 732.11
-[^6]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^7]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^8]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^9]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^6]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^7]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^8]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^9]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^10]: RS 412.10
-[^11]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^12]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^13]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^14]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^15]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^16]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^17]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^18]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^11]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^12]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^13]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^14]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^15]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^16]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^17]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^18]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^19]: RS 412.10
-[^20]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^21]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^22]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^23]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^24]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^20]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^21]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^22]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^23]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^24]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^25]: RS 732.11
-[^26]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^26]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^27]: RS 412.10
-[^28]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^29]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^28]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^29]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^30]: RS 412.10
-[^31]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^32]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^31]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^32]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^33]: RS 732.11
 [^34]: RS 732.11
-[^35]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^36]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^37]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^38]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^39]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^40]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^41]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^42]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^43]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^35]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^36]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^37]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^38]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 799).
+[^39]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^40]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^41]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^42]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^43]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^44]: RS 732.143.3
-[^45]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^46]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^47]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^48]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^49]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^50]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^45]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^46]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^47]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^48]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^49]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^50]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^51]: RS 732.143.3
 [^52]: RS 235.1
-[^53]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^53]: Nuovo testo giusta il n. 14 dell’all. dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
