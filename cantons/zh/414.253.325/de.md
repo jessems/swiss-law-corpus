@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.325"
 title: "Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-11-01"
-source: "https://zh.odat.ch/cc/414.253.325-115.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.325-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23821"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -132,9 +132,9 @@ Wer ein Modul nicht besteht, muss alle Leistungsnachweise des Moduls wiederholen
 
 <sup>2</sup> Die Modulnoten werden nach der Anzahl der ECTS-Credits eines Moduls gewichtet.
 
-###### § 17 Titel
+###### § 17[^4] Titel
 
-Der Masterstudiengang wird mit dem Titel «Master of Science ZFH in Real Estate & Facility Management mit Vertiefung in [gewählten Vertiefungsrichtung]» abgeschlossen.
+Der Masterstudiengang wird mit dem Titel «Master of Science ZHAW in Real Estate & Facility Management mit Vertiefung in [gewählten Vertiefungsrichtung]» abgeschlossen.
 
 # E. Schlussbestimmung
 
@@ -152,7 +152,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang Real Estate & Facility 
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -165,3 +165,4 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 76, 379; Begründung siehe ABl 2021-07-23.
 [^2]: Inkrafttreten: 1. November 2021.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 500; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
