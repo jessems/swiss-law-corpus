@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220420/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "pdf"
 ---
 
 812.11
 Règlement sur les eaux (RCEaux)
-du 21.06.2011 (version entrée en vigueur le 01.02.2022)
+du 21.06.2011 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et
@@ -606,36 +606,40 @@ Art. 37
 Annonce
 1
 Quiconque est témoin d'une pollution ou d'un accident mettant en cause la
-protection des eaux informe le centre d'engagement et d'alarmes de la police
-cantonale (ci-après: CEA).
+protection des eaux ou de l'environnement informe le centre d'engagement et
+d'alarmes de la police cantonale (ci-après: CEA).
 2
 Tout service d'intervention alerté directement par un informateur ou une informatrice avertit immédiatement le CEA.
 Art. 38
-Modalités d'intervention – Centres de renfort
-1
-Les centres de renfort (ci-après: CR) de Fribourg, Bulle et Morat sont compétents pour intervenir en cas de pollution ou d'accident impliquant des substances chimiques (CR chimiques).
-Les CR de Fribourg, Düdingen, Bulle, Morat, Romont, Estavayer-le-Lac et
-Châtel-Saint-Denis sont compétents pour intervenir en cas de pollution ou
-d'accident impliquant des hydrocarbures ou d'autres substances polluantes
-(CR hydrocarbures).
-3
-Le CR de Fribourg dispose d'un groupe de mesures. Celui-ci a pour mission
-de qualifier et quantifier des échantillons en cas de pollution ou d'accident
-impliquant des substances chimiques.
-2
+
+…
 
 Art. 39
-Modalités d'intervention – Commandement
-1
-Le commandant du CR ou l'officier désigné par lui dirige les interventions,
-décide des moyens à mettre en œuvre et ordonne les mesures nécessaires. Il
-peut demander le concours d'autres instances par l'intermédiaire du CEA.
+
+…
+
 Art. 40
 
-Modalités d'intervention – Equipement et instruction
+…
 
-Les CR sont dotés par l'Etat et les communes du matériel et des engins nécessaires à l'accomplissement des tâches fixées dans le présent règlement.
+Art. 41
+
+…
+
+Art. 42
+Service d'assistance en cas de pollution
 1
+Un service d'assistance en cas de pollution (ci-après: SAPo) est mis sur pied
+au sein du SEn, lequel peut en déléguer la mission à un tiers.
+2
+Il est chargé de porter assistance en cas de pollution et de conseiller sur les
+mesures de lutte contre la pollution et les mesures immédiates d'élimination
+des déchets.
+3
+…
+Art. 43
+
+…
 
 12
 
@@ -643,43 +647,11 @@ Les CR sont dotés par l'Etat et les communes du matériel et des engins nécess
 
 Eaux – R
 
-Les CR établissent une planification de l'équipement et de l'instruction. Ils
-la soumettent pour accord à l'Etablissement cantonal d'assurance des bâtiments (ci-après: ECAB) et au SEn.
-3
-L'ECAB supervise l'instruction et l'intervention des CR. Il peut établir des
-directives et s'assure de l'état de préparation des CR.
-2
-
-Art. 41
-Modalités d'intervention – Corps des sapeurs-pompiers local
-1
-Le corps des sapeurs-pompiers local n'intervient que sur ordre du CR compétent et exécute les tâches qui lui sont confiées par celui-ci.
-Art. 42
-Service d'assistance en cas de pollution
-1
-Un service d'assistance en cas de pollution (ci-après: SAPo) est mis sur pied
-au sein du SEn.
-2
-Il est chargé de porter assistance en cas de pollution et de conseiller sur les
-mesures de lutte contre la pollution et les mesures immédiates d'élimination
-des déchets.
-3
-Pour les cas de pollution des eaux où il n'y a pas intervention d'un CR ou
-d'un corps de sapeurs-pompiers local, le SAPo et le Service des forêts et de la
-nature définissent les mesures nécessaires.
-Art. 43
-Pollution sur les routes nationales
-1
-Les cas de pollution par hydrocarbures sur les routes nationales sont régis
-par l'arrêté concernant la lutte contre le feu et la pollution par hydrocarbures
-sur les routes nationales.
 Art. 44
-Frais d'intervention – en cas de pollution environnementale
+Frais d'intervention
 1
-Les factures des CR, celles des sapeurs-pompiers locaux intervenus sur
-ordre d'un CR et préalablement contrôlées par celui-ci, celles des services et
-celles d'éventuels tiers sont transmises au SEn. Celui-ci procède à leur
-contrôle et à leur règlement à titre d'avance de frais.
+Les factures d'éventuels tiers mandatés par le SEn lui sont transmises. Il
+procède à leur règlement à titre d'avance de frais.
 2
 Le SEn rend une décision fixant les frais à la charge du perturbateur ou de la
 perturbatrice. Il fixe la répartition des frais en cas de pluralité de perturbateurs ou de perturbatrices. Il procède au recouvrement des frais.
@@ -687,68 +659,31 @@ perturbatrice. Il fixe la répartition des frais en cas de pluralité de perturb
 Le risque de pollution ayant nécessité une intervention est assimilé à un cas
 de pollution.
 4
-Les frais d'intervention sont à la charge de l'employeur lorsque l'atteinte est
+Ces frais d'intervention sont à la charge de l'employeur lorsque l'atteinte est
 le fait d'un de ses travailleurs ou d'une de ses travailleuses ou autres auxiliaires dans l'accomplissement du travail (art. 55 CO).
-
-13
-
-812.11
-
-Eaux – R
-
-Lorsque le perturbateur ou la perturbatrice est inconnu-e ou insolvable et
-que l'origine de la pollution ne peut être attribuée précisément à une commune, la DIME rend une décision fixant une répartition équitable de la part
-communale entre les communes concernées si celles-ci n'ont pas trouvé une
-entente.
 5
-
+…
 Art. 45
 
-Frais d'intervention – sur les routes et sans pollution environnementale
-1
-Les factures des CR, celles des sapeurs-pompiers locaux intervenus sur
-ordre d'un CR et préalablement contrôlées par celui-ci, celles des services et
-celles d'éventuels tiers sont transmises:
-a) à l'ECAB, pour les interventions sur une route nationale;
-b) au SPC, pour les interventions sur une route cantonale;
-c) à la commune, pour les interventions sur une route communale.
-2
-Si l'intervention concerne plusieurs routes de diverses catégories, c'est l'instance responsable de la catégorie supérieure qui assure le suivi administratif.
-3
-L'organe responsable selon l'alinéa 1 procède au contrôle des factures et les
-règle à titre d'avance de frais. Il rend une décision fixant les frais à la charge
-du perturbateur ou de la perturbatrice, le cas échéant leur répartition en cas de
-pluralité de perturbateurs ou perturbatrices.
+…
+
 Art. 46
-Frais des CR
+
+Frais des sapeurs-pompiers liés à la lutte contre la pollution et les
+hydrocarbures
 1
-Les frais des CR sont répartis à parts égales entre l'Etat et les communes,
-déduction faite d'une subvention de l'ECAB de 50 % des frais. La part de
-chaque commune est fixée par le SEn sur la base de la valeur d'assurance-incendie des bâtiments situés sur son territoire. L'Administration des finances
-est chargée du recouvrement des participations communales.
+Les frais des sapeurs-pompiers liés à la lutte contre la pollution et les hydrocarbures sont assumés par l'Etat, déduction faite du solde de la part perçue
+par l'ECAB pour le fonds des routes nationales. Ils comprennent:
+a) l'entretien des véhicules et des engins;
+b) les frais de formation;
+c) l'achat et le renouvellement du matériel et des équipements;
+d) les assurances en responsabilité civile et casco des véhicules.
 2
-Les dépenses prévisibles d'instruction, d'équipement et d'exploitation sont
-proposées par les CR et approuvées par l'ECAB et le SEn. Ce dernier les intègre dans son budget.
+Les frais d'acquisition des véhicules et engins sont assumés par l'Etat, déduction faite d'une subvention de l'ECAB de 50 % des frais.
 3
-Les frais d'entretien et d'exploitation des CR en relation avec le présent règlement ne concernent que la lutte contre les hydrocarbures et les substances
-chimiques. Ils comprennent:
-a) les frais d'instruction, y compris la solde du personnel non permanent
-desservant les véhicules lors des cours d'instruction ou lors d'exercices;
-b) l'achat et le renouvellement du matériel et des équipements;
-c) l'entretien des véhicules et les réparations;
-d) l'entreposage du matériel et des équipements;
-
-14
-
-812.11
-
-Eaux – R
-
-e) les assurances en responsabilité civile et casco des véhicules.
+…
 4
-Les CR font parvenir le décompte trimestriel de leurs frais à l'ECAB qui le
-contrôle et le transmet au SEn. Celui-ci en assure le règlement et requiert les
-subventions.
+…
 2.7
 
 Débits et prélèvements
@@ -760,6 +695,13 @@ Le régime hydrologique doit présenter les caractéristiques proches de l'état
 naturel. A défaut, il doit être rétabli dans cet état dans la mesure du possible.
 2
 Les techniques économes en eau doivent être privilégiées.
+
+13
+
+812.11
+
+Eaux – R
+
 Art. 48
 Débits résiduels convenables
 1
@@ -787,20 +729,12 @@ fait l'objet d'une planification adoptée par la DIME après consultation des
 services et organes concernés.
 2
 En exécution de la planification, la DIME ordonne les mesures d'assainissement nécessaires après consultation des services et organes concernés.
-
-15
-
-812.11
-
-Eaux – R
-
+3
 Avant d'ordonner ces mesures, la DIME entend le détenteur ou la détentrice
 de l'installation et les organisations concernées en leur communiquant le projet de décision.
 4
 La décision d'assainissement est notifiée au détenteur ou à la détentrice de
 l'installation. Elle fait l'objet d'une publication dans la Feuille officielle.
-3
-
 3
 
 Aménagement des cours d'eau et des lacs
@@ -811,7 +745,15 @@ Entretien des cours d'eau et des lacs – Travaux
 L'entretien consiste en particulier dans les travaux suivants:
 a) l'entretien de la végétation du lit et des rives (fauchage et faucardage);
 la sécurisation d'arbres et d'arbustes présentant des dangers; le rajeunissement du boisement (taille périodique et élagage); la plantation complémentaire d'espèces indigènes adaptées au milieu;
-b) le nettoyage des cours d'eau, des lacs et de leurs rives (évacuation des
+14
+
+812.11
+
+Eaux – R
+
+b)
+
+le nettoyage des cours d'eau, des lacs et de leurs rives (évacuation des
 bois pouvant obstruer les profils d'écoulement, évacuation des corps
 flottants et des déchets);
 c) les opérations de curage (vidange de dépotoirs, enlèvement de dépôts
@@ -833,12 +775,6 @@ Le SEn est consulté avant le début des travaux prévus à l'article 51 al. 1 l
 c à e. Il sollicite le préavis des services concernés et, le cas échéant, les autorisations mentionnées à l'alinéa 1.
 3
 La demande d'autorisation pour le curage ou la vidange de bassins de retenue doit être accompagnée d'une notice d'impact sur l'environnement.
-16
-
-812.11
-
-Eaux – R
-
 Art. 53
 Mesures de protection contre les crues
 1
@@ -853,6 +789,13 @@ et des lacs (art. 3 al. 1 let. e LCEaux).
 La revitalisation peut être une mesure complémentaire au sens de l'article 28
 LEaux ou de l'article 5 LCEaux. Elle ne peut cependant pas remplacer les
 mesures qui doivent être prises à l'origine des atteintes.
+
+15
+
+812.11
+
+Eaux – R
+
 Art. 55
 Procédure pour l'aménagement des cours d'eau
 1
@@ -878,13 +821,7 @@ de construction, qui se superpose à la zone d'affectation préexistante
 2
 L'espace réservé aux eaux doit aussi être délimité pour les cours d'eau enterrés. Des exceptions peuvent être accordées conformément à l'article 41a al. 5
 OEaux.
-
-17
-
-812.11
-
-Eaux – R
-
+3
 En vue d'une future remise à ciel ouvert, l'espace réservé aux eaux peut être
 délimité selon un tracé différent du cours d'eau enterré. Dans ce cas, une limite de construction de 4 mètres est fixée de part et d'autre du cours d'eau enterré afin de garantir l'accès à l'ouvrage dans l'attente de la remise à ciel ouvert du cours d'eau.
 4
@@ -892,8 +829,6 @@ Le franchissement de cours d'eau par des routes ou des chemins doit garantir les
 dommages.
 5
 L'espace réservé aux eaux n'est pas délimité en forêt.
-3
-
 Art. 57
 Mesures urgentes (art. 30 LCEaux)
 1
@@ -901,13 +836,20 @@ Les mesures urgentes comprennent les travaux de déblaiement et de remise
 en état des ouvrages de protection exécutés pendant l'événement ainsi que les
 travaux permettant de remédier le plus rapidement possible aux déficits de
 sécurité.
-2
+16
+
+812.11
+
+Eaux – R
+
 Les principes applicables aux mesures urgentes sont les suivants:
 a) la priorité doit être accordée aux mesures efficaces qui minimisent les
 risques et les dommages;
 b) elles ne doivent pas porter préjudice aux solutions à long terme;
 c) les services concernés doivent être consultés pour préavis et autorisations exigées par la législation fédérale; toutefois, les mesures prises
 pendant l'événement ou rapidement après celui-ci peuvent être exécutées sans autorisation. Le SEn doit en être informé.
+2
+
 Art. 58
 Extraction de matériaux du domaine public des eaux
 1
@@ -921,13 +863,6 @@ type et l'importance du cours d'eau ainsi que selon la quantité de gravier à e
 Les dépotoirs ne sont pas soumis à cette obligation.
 4
 L'obligation du permis de construire imposée par la législation sur l'aménagement du territoire et les constructions est réservée.
-
-18
-
-812.11
-
-Eaux – R
-
 4
 4.1
 
@@ -951,7 +886,12 @@ commencer avant que la couverture des frais ne soit assurée.
 2
 La compétence d'octroyer les subventions jusqu'à 500'000 francs par projet
 est déléguée à la DIME.
-3
+17
+
+812.11
+
+Eaux – R
+
 Pour les projets d'aménagement de cours d'eau, les exigences suivantes
 doivent être respectées pour avoir droit aux subventions:
 a) les investissements doivent être économiquement justifiés (rapport
@@ -972,12 +912,7 @@ dangers.
 6
 Les décisions d'octroi de subventions sont prises dans les limites des crédits
 accordés à cet effet et dans les limites des moyens reçus en vertu des conventions-programmes conclues avec la Confédération.
-
-19
-
-812.11
-
-Eaux – R
+3
 
 Art. 61
 Subvention pour l'aménagement des cours d'eau
@@ -1008,6 +943,12 @@ Taux de subvention
 
 32 %
 
+18
+
+812.11
+
+Eaux – R
+
 Pour les projets d'aménagement intégrés aux conventions-programmes, la
 part de la subvention fédérale reçue est ajoutée à la part de l'Etat. Le montant
 de la contribution de la Confédération est déterminé selon les règles établies
@@ -1033,12 +974,7 @@ des zones agricoles définies par l'Office fédéral de l'agriculture.
 2
 Le taux de la subvention complémentaire pour les travaux d'aménagement
 de cours d'eau dont les terrains sont acquis et répartis dans le cadre d'un projet d'améliorations foncières est de 5 %.
-20
-
-812.11
-
-Eaux – R
-
+3
 Le taux de la subvention complémentaire pour la revitalisation varie entre
 10 et 20 %. Il se calcule selon le total des points attribués en fonction de l'application des critères suivants:
 a) largeur de l'espace réservé aux eaux après revitalisation: au maximum 2
@@ -1048,8 +984,6 @@ c) longueur du tronçon revitalisé: au maximum 2 points;
 d) bénéfice pour les activités de loisirs: au maximum 1 point.
 4
 La règle de conversion du total des points en taux de subvention est la suivante:
-3
-
 Total des points (P)
 
 Taux de subvention
@@ -1065,6 +999,12 @@ Taux de subvention
 5<P≤7
 
 20 %
+
+19
+
+812.11
+
+Eaux – R
 
 Le taux de la subvention complémentaire pour les travaux d'entretien des
 cours d'eau naturels ou revitalisés est de 15 %.
@@ -1085,38 +1025,21 @@ l'établissement de l'avant-projet, les frais sont pris en charge à parts égal
 entre l'Etat et les communes concernées.
 4.3
 
-Ouvrages pour la navigation concessionnée
+…
 
 Art. 66
-Coût
-1
-Lorsqu'un port ou débarcadère représente un avantage particulier pour
-d'autres communes ou des tiers, leur participation financière est calculée selon leur degré d'intérêt.
 
-21
-
-812.11
-
-Eaux – R
-
-Quatre périmètres d'influence sont définis à partir de l'ouvrage selon l'éloignement: distance inférieure à 1 km, à 2 km, à 3 km et à 4 km. La participation financière de chaque commune est déterminée selon le rapport entre la
-surface de son territoire comprise dans les périmètres d'influence et la surface
-totale de ces périmètres.
-3
-Est réservée toute convention fixant une autre répartition des frais.
-2
+…
 
 Art. 67
-Subvention
-1
-En cas de construction, de reconstruction et de réfection d'ouvrage pour la
-navigation concessionnée, le taux de la subvention est de 30 %.
+
+…
+
 5
 
 Accès aux données
 
 Art. 68
-1
 Sont mises à la disposition du SEn:
 a) par l'ECAB, d'une part, les données qu'il détient sur les installations
 d'entreposage de liquides pouvant polluer les eaux et qui sont nécessaires à l'établissement du registre des installations indiqué à l'article 35
@@ -1127,6 +1050,14 @@ aux immatriculations des véhicules des garagistes professionnels afin
 de vérifier les risques pour l'environnement (art. 23 al. 2 de l'ordonnance fédérale du 20 novembre 1959 sur l'assurance des véhicules,
 OAV);
 c) par Grangeneuve, les données du système d'information GELAN (Gesamtlösung EDV Landwirtschaft) nécessaires à l'application de la législation sur les eaux.
+1
+
+20
+
+812.11
+
+Eaux – R
+
 6
 
 Dispositions finales
@@ -1136,13 +1067,6 @@ Subventions
 1
 Les travaux d'aménagement de cours d'eau au bénéfice de subventions selon
 l'ancien droit doivent être terminés dans les cinq ans suivant l'entrée en vigueur de la loi. A l'échéance de ce délai, il y a extinction du droit à la subvention.
-
-22
-
-812.11
-
-Eaux – R
-
 Art. 69a Délais (art. 62 al. 1 LCEaux)
 1
 Les communes disposent d'un délai jusqu'à la fin de 2016 pour se grouper
@@ -1174,6 +1098,12 @@ provenant de l'exploitation agricole du sol (RSF 812.18);
 i)
 l'arrêté du 20 janvier 1998 relatif à l'entreposage des engrais de ferme
 (RSF 812.19).
+21
+
+812.11
+
+Eaux – R
+
 Art. 71
 Modifications – Aménagement du territoire et constructions
 1
@@ -1181,13 +1111,6 @@ Le règlement du 1er décembre 2009 d'exécution de la loi sur l'aménagement
 du territoire et les constructions (ReLATeC) (RSF 710.11) est modifié
 comme il suit:
 ...
-
-23
-
-812.11
-
-Eaux – R
-
 Art. 72
 
 Modifications – Feu et pollution par hydrocarbures sur les routes
@@ -1230,6 +1153,15 @@ Surpierre, Torny, Vallon, Villeneuve, Vuissens.
 
 Le bassin versant Chandon comprend les communes suivantes: Grolley, Léchelles, Misery-Courtion, Ponthaux, Villarepos, Wallenried.
 
+22
+
+812.11
+
+Eaux – R
+Bassin versant
+
+Délimitation
+
 3. Glâne-Neirigue
 
 Le bassin versant Glâne-Neirigue comprend les communes
@@ -1244,15 +1176,6 @@ Le bassin versant Gérine comprend les communes suivantes:
 Arconciel, Ependes, Ferpicloz, Giffers, Marly, Le Mouret,
 Pierrafortscha, Plasselb, Rechthalten, St. Silvester, Senèdes,
 Tentlingen, Treyvaux, Villarsel-sur-Marly.
-
-24
-
-812.11
-
-Eaux – R
-Bassin versant
-
-Délimitation
 
 5. Haute-Broye
 
@@ -1293,6 +1216,15 @@ Le bassin versant Sarine comprend les communes suivantes:
 Fribourg/Freiburg, Givisiez, Granges-Paccot, Hauterive (FR),
 Matran, Neyruz, Villars-sur-Glâne.
 
+23
+
+812.11
+
+Eaux – R
+Bassin versant
+
+Délimitation
+
 13. Sonnaz-Crausaz
 
 Le bassin versant Sonnaz-Crausaz comprend les communes
@@ -1310,7 +1242,7 @@ Kleinbösingen, St. Antoni, St. Ursen, Schmitten, Tafers, Ueberstorf, Wünnewil-
 
 Le bassin versant Veveyse comprend la commune de ChâtelSaint-Denis.
 
-25
+24
 
 812.11
 
@@ -1356,6 +1288,19 @@ Elément touché
 01.04.2022
 01.04.2022
 01.04.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
 
 Acte
 Art. 11a
@@ -1393,6 +1338,19 @@ Art. 50 al. 3
 Art. 58 al. 2
 Art. 60 al. 2
 Art. 63 al. 1
+Art. 37 al. 1
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42 al. 1
+Art. 42 al. 3
+Art. 43
+Art. 44
+Art. 44 al. 1
+Art. 44 al. 4
+Art. 44 al. 5
+Art. 45
 
 Type de
 modification
@@ -1432,6 +1390,21 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+
+25
 
 Entrée en
 vigueur
@@ -1471,19 +1444,21 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.07.2011
-01.02.2022
-01.02.2022
-01.02.2022
-01.05.2016
-
-Source (ROF depuis 2002)
-
 2011_061
 2014_110
 2014_110
@@ -1520,6 +1495,133 @@ Source (ROF depuis 2002)
 2022_045
 2022_045
 2022_045
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+
+812.11
+
+Eaux – R
+Adoption
+
+Elément touché
+
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+20.12.2022
+20.12.2022
+20.12.2022
+
+Art. 46
+Art. 46 al. 1
+Art. 46 al. 1, a)
+Art. 46 al. 1, b)
+Art. 46 al. 1, c)
+Art. 46 al. 1, d)
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 4
+Section 4.3
+Art. 66
+Art. 67
+
+Type de
+modification
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
+Entrée en
+vigueur
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.07.2011
+01.02.2022
+01.02.2022
+01.02.2022
+01.05.2016
+01.05.2016
+01.02.2022
+01.01.2015
+01.02.2022
+01.02.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.04.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.02.2022
+01.01.2023
+
+Source (ROF depuis 2002)
+
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_147
+2022_147
+2022_147
 
 Tableau des modifications – Par article
 Elément touché
@@ -1528,34 +1630,6 @@ Art. 2
 Art. 2 al. 1
 Art. 3 al. 2
 Art. 4
-
-Type de
-modification
-acte de base
-titre modifié
-modifié
-modifié
-modifié
-
-Adoption
-21.06.2011
-01.04.2022
-01.04.2022
-01.04.2022
-12.09.2016
-
-26
-
-2011_061
-2022_045
-2022_045
-2022_045
-2016_111
-
-812.11
-
-Eaux – R
-Elément touché
 Art. 5
 Art. 10 al. 1, b)
 Art. 11a
@@ -1568,28 +1642,28 @@ Art. 30 al. 2
 Art. 33 al. 1
 Art. 34 al. 1
 Art. 34 al. 2
+Art. 37 al. 1
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42 al. 1
 Art. 42 al. 3
+Art. 42 al. 3
+Art. 43
+Art. 44
+Art. 44 al. 1
+Art. 44 al. 4
 Art. 44 al. 5
-Art. 48
-Art. 49 al. 1
-Art. 49 al. 2
-Art. 50 al. 1
-Art. 50 al. 2
-Art. 50 al. 3
-Art. 52
-Art. 55
-Art. 57
-Art. 58 al. 2
-Art. 60
-Art. 60 al. 2
-Art. 63 al. 1
-Art. 68 al. 1, c)
-Art. 69a
-Section A1
-Art. A1-1
+Art. 44 al. 5
 
 Type de
 modification
+acte de base
+titre modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 introduit
@@ -1603,26 +1677,26 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
+abrogé
 
 Adoption
+21.06.2011
+01.04.2022
+01.04.2022
+01.04.2022
+12.09.2016
 12.09.2016
 01.04.2022
 15.12.2014
@@ -1635,8 +1709,134 @@ Adoption
 14.12.2021
 14.12.2021
 14.12.2021
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
 02.04.2019
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
 01.04.2022
+04.07.2022
+
+26
+
+2011_061
+2022_045
+2022_045
+2022_045
+2016_111
+2016_111
+2022_045
+2014_110
+2022_045
+2022_045
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2019_023
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_045
+2022_088
+
+812.11
+
+Eaux – R
+Elément touché
+Art. 45
+Art. 46
+Art. 46 al. 1
+Art. 46 al. 1, a)
+Art. 46 al. 1, b)
+Art. 46 al. 1, c)
+Art. 46 al. 1, d)
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 48
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 52
+Art. 55
+Art. 57
+Art. 58 al. 2
+Art. 60
+Art. 60 al. 2
+Art. 63 al. 1
+Section 4.3
+Art. 66
+Art. 67
+Art. 68 al. 1, c)
+Art. 69a
+Section A1
+Art. A1-1
+
+Type de
+modification
+abrogé
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+
+Adoption
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
 12.09.2016
 01.04.2022
 01.04.2022
@@ -1650,6 +1850,9 @@ Adoption
 12.09.2016
 01.04.2022
 01.04.2022
+20.12.2022
+20.12.2022
+20.12.2022
 14.12.2021
 15.12.2014
 15.12.2014
@@ -1659,20 +1862,16 @@ Adoption
 
 Entrée en
 vigueur
-01.05.2016
-01.02.2022
-01.01.2015
-01.02.2022
-01.02.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.04.2019
-01.02.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.05.2016
 01.02.2022
 01.02.2022
@@ -1686,26 +1885,25 @@ vigueur
 01.05.2016
 01.02.2022
 01.02.2022
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
 01.01.2015
 01.01.2015
 01.01.2015
 
 Source (ROF depuis 2002)
-2016_111
-2022_045
-2014_110
-2022_045
-2022_045
-2021_186
-2021_186
-2021_186
-2021_186
-2021_186
-2021_186
-2021_186
-2019_023
-2022_045
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
+2022_088
 2016_111
 2022_045
 2022_045
@@ -1719,6 +1917,9 @@ Source (ROF depuis 2002)
 2016_111
 2022_045
 2022_045
+2022_147
+2022_147
+2022_147
 2021_186
 2014_110
 2014_110
