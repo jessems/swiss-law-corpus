@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/3/versions/1940/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/3/versions/2390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Schule und Bildung
 
 (Bildungsgesetz)
 
-Vom 06.05.2001 (Stand 01.08.2017)
+Vom 06.05.2001 (Stand 01.01.2023)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -326,7 +326,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>3</sup> Sie erheben von den Erziehungsberechtigten für die Nutzung der Tagesstrukturen einen angemessenen Kostenbeitrag.
 
-<sup>4</sup> Die Aufsicht richtet sich nach den Bestimmungen des Bundes (Pflegekinderverordnung). Der Regierungsrat regelt die Übertragung der Aufsicht. \*
+<sup>4</sup> … \*
 
 # 4. Erziehungsberechtigte
 
@@ -612,13 +612,9 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> Der Kanton trägt die Kosten der Sonderschulung gemäss Artikel 25 sowie die Kosten der kantonalen Schulen, soweit das Gesetz nichts Abweichendes vorsieht.
 
-<sup>3</sup> Der Kanton leistet für die Tagesstrukturen gemäss Artikel 54 Absatz 2 pauschale Beiträge. Der Landrat regelt die Bemessung der Beiträge durch Verordnung und befindet über deren Höhe mit dem Budget. \*
+<sup>3</sup> … \*
 
-###### Art. 105a \* Beiträge an die Betreuung vorschulpflichtiger Kinder
-
-<sup>1</sup> Der Kanton richtet Institutionen für die Betreuung von vorschulpflichtigen Kindern Beiträge gemäss Artikel 105 Absatz 3 aus.
-
-###### Art. 106–112 \* …
+###### Art. 105a–112 \* …
 
 # 10. Rechtsschutz-, Übergangs- und Schlussbestimmungen
 
@@ -825,6 +821,9 @@ SBE VII/9 448
 | 01.05.2016 | 01.08.2017 | Art. 75 Abs. 1 | aufgehoben | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 75 Abs. 2 | aufgehoben | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 75 Abs. 3 | aufgehoben | SBE 2017 11 |
+| 01.05.2022 | 01.01.2023 | Art. 54 Abs. 4 | aufgehoben | SBE 2022 61 |
+| 01.05.2022 | 01.01.2023 | Art. 105 Abs. 3 | aufgehoben | SBE 2022 61 |
+| 01.05.2022 | 01.01.2023 | Art. 105a | aufgehoben | SBE 2022 61 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -897,6 +896,7 @@ SBE VII/9 448
 | Art. 54 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 54 Abs. 2 | 03.05.2015 | 01.08.2015 | geändert | SBE 2015 23 |
 | Art. 54 Abs. 4 | 03.05.2015 | 01.08.2015 | geändert | SBE 2015 23 |
+| Art. 54 Abs. 4 | 01.05.2022 | 01.01.2023 | aufgehoben | SBE 2022 61 |
 | Art. 55 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
 | Art. 56 Abs. 3 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 56 Abs. 5 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
@@ -966,7 +966,9 @@ SBE VII/9 448
 | Art. 104 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 105 | 03.05.2009 | 01.01.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 105 Abs. 3 | 03.05.2015 | 01.08.2015 | geändert | SBE 2015 23 |
+| Art. 105 Abs. 3 | 01.05.2022 | 01.01.2023 | aufgehoben | SBE 2022 61 |
 | Art. 105a | 03.05.2015 | 01.08.2015 | eingefügt | SBE 2015 23 |
+| Art. 105a | 01.05.2022 | 01.01.2023 | aufgehoben | SBE 2022 61 |
 | Art. 106 | 04.05.2003 | 01.07.2003 | totalrevidiert | SBE VIII/8 447 |
 | Art. 106 | 03.05.2009 | 31.12.2010 | aufgehoben | SBE XI/2 144 |
 | Art. 107 | 04.05.2003 | 01.07.2003 | totalrevidiert | SBE VIII/8 447 |
