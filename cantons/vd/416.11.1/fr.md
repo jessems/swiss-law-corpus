@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "416.11.1"
 title: "RÈGLEMENT d'application de la loi du 1er juillet 2014 sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/219655/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18960"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2021 (Actuelle)
-Document généré le : 15.07.2022
+Entrée en vigueur dès le 01.01.2023 (Actuelle)
+Document généré le : 07.02.2023
 
 RÈGLEMENT
 416.11.1
@@ -1297,6 +1297,29 @@ Dispositions transitoires du règlement modifiant du 6 juillet 2022 2
 
 1er mars 2021.
 
+Art. 55c
+
+Dispositions transitoires du règlement modifiant du 1er février 2023 3
+
+1 Les barèmes des charges normales de base et des charges complémentaires modifiés au 1er janvier
+
+2023 sont appliquées dès l'année de formation 2023-2024.
+
+2 Pour l'année de formation 2022-2023, la modification du barème conduit, pour tous les bénéficiaires
+
+de bourse en formation au 1er janvier 2023, au versement d'une allocation unique correspondant à
+9,52% du montant de la bourse perçu pour les mois de janvier à juillet 2023.
+
+1
+2
+3
+
+Modifié par le règlement du 27.03.2019 entré en vigueur le 01.04.2019
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.03.2021
+Modifié par le règlement du 01.02.2023 entré en vigueur le 01.01.2023
+
+19
+
 Art. 56
 
 Abrogation (art. 49 de la loi)
@@ -1313,161 +1336,264 @@ Entrée en vigueur (art. 51 de la loi)
 
 règlement qui entre en vigueur le 1er avril 2016.
 
-Annexes 1
+Annexes 1, 3
+1. Barèmes
 
 1
-2
+3
 
 Modifié par le règlement du 27.03.2019 entré en vigueur le 01.04.2019
-Modifié par le règlement du 06.07.2022 entré en vigueur le 01.03.2021
-
-19
-
-1. Barèmes
+Modifié par le règlement du 01.02.2023 entré en vigueur le 01.01.2023
 
 20
 
 Barèmes
 
-Annexe au Règlement d’application de la loi sur les aides à la formation
-(RLAEF)
+Annexe au Règlement d’application de la loi sur les aides à la formation (RLAEF)
+1
 
-1 Charges normales (34 RLAEF)
+Charges normales (34 RLAEF)
+
 1.1 Charges normales de base
-1.1.1. Charges normales de base totales des parents du requérant et du
-requérant
+1.1.1. Charges normales de base totales des parents du requérant et du requérant
 Les charges normales de base totales des parents du requérant (art. 21 al. 1 et 2 RLAEF), ainsi
 que celles du requérant dépendant (art. 24 al. 1 RLAEF) sont établies sur la base des normes
-suivantes :
+mensuelles suivantes :
+Zone 1
 
 Zone 2
-Composition Nb
-de la cellule personnes
-
-Zone 1
-Nyon-Rolle
-
-Est-Lausannois, Morges-Aubonne,
-Prilly-Echallens, Lausanne, Ouestlausannois, Orbe-Cossonay-La
-Vallée, Riviera, Yverdon-Grandson
 
 Zone 3
+
 Aigle-Bex, Pays
 d’Enhaut, Broye
 
+Composition de la
+cellule
+
+Nombre de
+personnes
+
+Nyon-Rolle
+
+Est-Lausannois,
+Morges-Aubonne,
+Prilly-Echallens,
+Lausanne, Ouestlausannois, OrbeCossonay-La Vallée,
+Riviera, YverdonGrandson
+
 1A
+
 1
-2'000
-1'960
-1'850
+
+2'050
+
+2'010
+
+1'900
+
 1A+1E
+
 2
-3'200
-3'200
-3'000
+
+3'280
+
+3'280
+
+3'080
+
 1A+2E
+
 3
-3'600
-3'600
-3'400
+
+3'690
+
+3'690
+
+3'490
+
 1A+3E
+
 4
-4'500
-4'400
-4'200
+
+4'620
+
+4'510
+
+4'310
+
 1A+4E
+
 5
-5'000
-4'900
-4'700
+
+5'130
+
+5'030
+
+4'820
+
 1A+5E
+
 6
-5'500
-5'400
-5'100
+
+5'640
+
+5'540
+
+5'230
+
 1A+6E
+
 7
-5'900
-5'800
-5'600
-1A+7E
-8
-6'350
-6'250
+
 6'050
-1A+8E
-9
-6'800
-6'700
-6'500
-1A+9E
-10
-7'250
-7'150
-6'950
-2A
-2
-2'800
-2'700
-2'600
-2A+1E
-3
-3'800
-3'700
-3'600
-2A+2E
-4
-4'200
-4'200
-4'000
-2A+3E
-5
-5'000
-4'900
-4'700
-2A+4E
-6
-5'500
-5'400
-5'100
-2A+5E
-7
-5'700
-5'600
-5'400
-2A+6E
+
+5'950
+
+5'740
+
+1A+7E
+
 8
-6'200
-6'100
-5'800
-2A+7E
+
+6'510
+
+6'410
+
+6'210
+
+1A+8E
+
 9
-6'650
-6'550
-6'250
-2A+8E
+
+6'970
+
+6'870
+
+6'670
+
+1A+9E
+
 10
-7'100
-7'000
-6'700
+
+7'440
+
+7'330
+
+7'130
+
+2A
+
+2
+
+2'870
+
+2'770
+
+2'670
+
+2A+1E
+
+3
+
+3'900
+
+3'800
+
+3'690
+
+2A+2E
+
+4
+
+4'310
+
+4'310
+
+4'100
+
+2A+3E
+
+5
+
+5'130
+
+5'030
+
+4'820
+
+2A+4E
+
+6
+
+5'640
+
+5'540
+
+5'230
+
+2A+5E
+
+7
+
+5'850
+
+5'740
+
+5'540
+
+2A+6E
+
+8
+
+6'360
+
+6'260
+
+5'950
+
+2A+7E
+
+9
+
+6'820
+
+6'720
+
+6'410
+
+2A+8E
+
+10
+
+7'280
+
+7'180
+
+6'870
+
 2A+9E
+
 11
-7'550
-7'450
-7'150
+
+7'740
+
+7'640
+
+7'330
+
 Ces normes servent également de base au calcul des charges normales de base du requérant
 qui a son propre ménage avec enfants (art. 24 al. 3 RLAEF), ainsi qu’au conjoint du requérant
 et à leurs enfants (art. 25 RLAEF).
 Le supplément forfaitaire pour le logement accordé au requérant séparé ou divorcé pour son
-enfant dont il a la garde partagée (art. 26 al. 2 RLAEF) s’élève à 250.-.
-2019 – page 1
+enfant dont il a la garde partagée (art. 26 al. 2 RLAEF) s’élève à CHF 260.-.
+2023 - page 1
 
-1.1.2. Charges normales de base totales du requérant dans son logement
-propre:
+1.1.2. Charges normales de base totales du requérant dans son logement propre:
 Lorsque le requérant est dépendant et peut prétendre à la prise en considération d’un
 logement propre, lorsqu’il est partiellement indépendant ou indépendant (art. 24 al. 2 RLAEF),
-ses charges normales de base sont établies comme suit :
-Composition cellule du requérant
+ses charges normales de base mensuelles sont établies comme suit :
+Composition de la cellule du requérant
 
 Zone 1
 
@@ -1477,66 +1603,58 @@ Zone 3
 
 Requérant vivant seul
 
-1'790.-
+1’840
 
-1'760.-
+1’810
 
-1'680.-
+1'730
 
 Requérant et son conjoint
 
-2'510.-
+2’580
 
-2'465.-
+2’530
 
-2'350.-
+2’410
 
 Ces normes servent également de base au calcul des charges normales de base du conjoint du
 requérant dépendant sans logement propre (art. 25 al. 2 RLAEF).
 
-Lorsque le domicile déterminant des parents ou le lieu de formation du requérant se trouve hors du
-Canton de Vaud, en Suisse, le forfait applicable est celui de la zone 2.
-Lorsque celui-ci se trouve à l’étranger, ce forfait est pondéré selon le pourvoir d’achat du pays
+Lorsque le domicile déterminant des parents ou le lieu de formation du requérant se trouve
+hors du Canton de Vaud, en Suisse, le forfait applicable est celui de la zone 2.
+Lorsque celui-ci se trouve à l’étranger, ce forfait est pondéré selon le pouvoir d’achat du pays
 considéré conformément aux définis à l’article 8 de l’ordonnance du 31 octobre 2007 sur les
 allocations familiales (OAFam), à savoir :
-a)
-à 100% du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à plus
+a) à 100% du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à plus
 des deux tiers du pouvoir d’achat en Suisse ;
-b)
-à deux tiers du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à
+b) à deux tiers du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à
 plus d’un tiers du pouvoir d’achat en Suisse ;
-c)
-à un tiers du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à un
+c) à un tiers du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à un
 tiers ou moins du pouvoir d’achat en Suisse.
 
-1.2 Charges normales complémentaires (art. 34 al. 4RLAEF)
-Les charges normales complémentaires sont allouées au titre de complément aux charges normales
-de base telles que déterminées au point 1.1 ci-dessus selon les valeurs suivantes :
-
-annuel
-
-<18 ans
+1.2 Charges normales complémentaires (art. 34 al. 4 RLAEF)
+Les charges normales complémentaires sont allouées au titre de complément aux charges
+normales de base telles que déterminées au point 1.1 ci-dessus selon les valeurs suivantes
+annuelles :
+< 18 ans
+1’170
 
 18-25 ans
+3’720
 
->25 ans
+> 25 ans
+4’090
 
-1’100
+2023 - page 2
 
-3’500
-
-3’850
-
-2019 – page 2
-
-1.3. Charge fiscale (art. 34 al. 5 RLAEF)
-Lorsque le revenu est imposé en Suisse, un montant forfaitaire est ajouté aux charges
-normales de base telles que déterminées au point 1.1 ci-dessus défini selon les pourcentages
-suivants :
+1.3 Charge fiscale (art. 34 al. 5 RLAEF)
+Lorsque le revenu est imposé en Suisse, un montant forfaitaire est ajouté aux charges normales
+de base telles que déterminées au point 1.1 ci-dessus défini selon les pourcentages suivants :
 Composition
 cellule/
 Revenu
 imposable
+0 – 10’000
 
 1A
 
@@ -1571,6 +1689,30 @@ imposable
 
 1A+
 5E+
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
 
 > 10'000
 
@@ -1598,8 +1740,7 @@ imposable
 
 2.1
 
-0
->20'000
+> 20'000
 
 7.5
 
@@ -1963,11 +2104,13 @@ imposable
 
 9.9
 
-2 Frais de formation (art.35 à 41 RLAEF)
-2.1 Frais d’études (art. 36 RLAEF):
-Les frais d’études pris en compte sont établis comme suit :
-Niveau
+2
+2.1
 
+Frais de formation (art.35 à 41 RLAEF)
+Frais d’études (art. 36 RLAEF):
+Les frais d’études annuels pris en compte sont établis comme suit :
+Niveau
 Secondaire II
 
 Catégorie
@@ -1980,13 +2123,13 @@ Temps partiel ou
 redoublement
 -
 
-Passerelles et
+Passerelle et
 300
-transitions
-Gymnases
+transition
+Gymnase
 1'500
 1’100
-Apprentissages
+Apprentissage
 600
 300
 Formation en école
@@ -2008,52 +2151,99 @@ Université
 Les forfaits ci-dessus sont également applicables aux formations poursuivies hors du Canton de
 Vaud, en Suisse ou à l’étranger, selon les niveaux et catégories correspondants.
 
-2019 – page 3
+2023 - page 3
 
 2.2 Frais de transport (art. 37 RLAEF)
-Les frais de transport pour une formation poursuivie dans le Canton de Vaud sont pris en
-compte comme suit :
-Nombre de zones
+Les frais de transport annuels pour une formation poursuivie dans le Canton de Vaud sont pris
+en compte comme suit :
+
 1
+
+< 25 ans
+423
+
+≥ 25 ans
+660
+
 2
+
+468
+
+740
+
 3
 4
+
+684
+864
+
+1’080
+1’370
+
 5
+
+1’035
+
+1’640
+
 6
 7
+
+1’206
+1’341
+
+1’910
+2’120
+
 8
+
+1’449
+
+2’300
+
 9
 10
+
+1’548
+1’620
+
+2’450
+2’560
+
 11
 12
 AG
 
-< 25ans
-NOUVEAU
-423.468.684.864.1'035.1'206.1'341.1'449.1'548.1'620.1'647.1'665.2'650.-
+1’647
+1’665
+2’650
 
-≥ 25 ans
-NOUVEAU
-660.740.1'080.1'370.1'640.1'910.2'120.2'300.2'450.2'560.2'610.2'640.3'860.-
+2’610
+2’640
+3’860
 
-Lorsque la formation est poursuivie hors des zones ou hors du canton, en Suisse ou à
-l’étranger, les frais de transport reconnus sont pris en considération jusqu’à concurrence des
-forfaits ci-dessus.
+Nombre de zones
+
+Lorsque la formation est poursuivie hors des zones ou hors du canton, en Suisse ou à l’étranger,
+les frais de transport reconnus sont pris en considération jusqu’à concurrence des forfaits cidessus.
 
 2.3 Frais de repas (art. 38 RLAEF)
 Un complément aux frais de repas de CHF 10.- par repas est accordé, soit au maximum
-CHF 1'900.- par an pour les formations en école et CHF 2'200.- par an pour les formations
+CHF 1’900.- par an pour les formations en école et CHF 2’200.- par an pour les formations
 duales.
 
 2.4 Frais de logement séparé et pension (art. 39 RLAEF)
 Les frais d’un logement séparé sont pris en considération jusqu’à un montant maximal de
 CHF 500.- par mois durant l’année de formation.
 Les frais de pension alloués en sus s’élèvent à CHF 340.- par mois de formation, soit au
-maximum à CHF 3'400.- pour les formations en école et CHF 3'740.-pour les formations duales.
+maximum à CHF 3'400.- pour les formations en école et CHF 3’740.- pour les formations duales.
 
-2019 – page 4
+2023 - page 4
 
-3 Indépendance financière
+3
+
+Indépendance financière
+
 3.1 Activité lucrative suffisante (art. 33 RLAEF)
 Pour se prévaloir de son indépendance financière, le requérant doit pouvoir justifier d’une
 activité lucrative suffisante pour couvrir ses charges normales de base telles que déterminées
@@ -2061,13 +2251,13 @@ au point 1.1.2 ci-dessus.
 L’exercice d’une activité lucrative suffisante doit être attesté notamment par une taxation
 fiscale, par la production de fiches de salaire ou, à défaut, des relevés bancaires.
 
-3.2 Rôle de la fortune des parents des indépendants dans la répartition
+3.2 Rôle de la fortune des parents du requérant indépendant dans la répartition
 prêt/bourse (art. 23 al. 6 RLAEF)
-L’importance de la fortune imposable des parents du requérant indépendant pour la
-répartition de l’allocation entre bourse et prêt est établie comme suit :
-De la fortune retenue, l’office déduira 50% pour le conjoint et divisera le solde par le nombre
-de personnes qui constituent la famille (conjoint et enfants compris). Le résultat obtenu
-intervient comme suit dans la répartition bourse / prêt :
+L’importance de la fortune imposable des parents du requérant indépendant pour la répartition
+de l’allocation entre bourse et prêt est établie comme suit :
+De la fortune retenue, l’office déduira 50% pour le conjoint et divisera le solde par le nombre de
+personnes qui constituent la famille (conjoint et enfants compris). Le résultat obtenu intervient
+comme suit dans la répartition bourse / prêt :
 
 Jusqu’à 99'999.100'000 à 199'999
 200'000 à 299'999
@@ -2092,4 +2282,4 @@ prêt (à disposition)
 95%
 sur examen
 
-2019 – page 5
+2023 - page 5
