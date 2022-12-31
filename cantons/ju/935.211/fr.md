@@ -3,446 +3,262 @@ jurisdiction: "JU"
 number: "935.211"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/49610/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9371"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-935.211
+Loi sur le tourisme (LTour)
 
-Loi
-sur le tourisme
-du 31 mai 1990
+du 22 juin 2022
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 46, alinéa 4, et 47 de la Constitution cantonale 1),
+
+vu les articles 46, alinéa 4, et 47 de la Constitution cantonale[^1],
+
 arrête :
 
-SECTION 1 : But et organisation
-But
-
-1 La présente loi a pour but d’encourager le
-Article premier
-développement de l'économie touristique tout en veillant à ce que
-l'environnement soit ménagé.
-2 Elle définit l'organisation du tourisme, la nature et le champ d'application
+# SECTION 1 : Buts et organisation
 
-des mesures financières; elle règle l'institution, la perception et
-l'affectation des taxes touristiques.
-Organisation
+###### Article premier Buts
 
-Art. 22) Les mesures propres à stimuler et à maîtriser le développement
-touristique de la République et Canton du Jura incombent à l'Etat, aux
-communes et à la Fédération jurassienne du tourisme (dénommée ciaprès : "Jura Tourisme").
+<sup>1</sup> La présente loi a pour but de favoriser le développement et la promotion du tourisme jurassien.
 
-1. Etat
-a) Gouvernement
-
-Art. 32) Le Gouvernement a notamment les tâches suivantes :
-
-b) Département
-de l'Economie
-
-Art. 4 Le Département de l'Economie3) a notamment les tâches suivantes
-:
-
-a) exercer la haute surveillance sur le développement du tourisme;
-b) définir les lignes directrices de la politique touristique en tenant compte
-des objectifs du programme de développement économique et du plan
-directeur cantonal d'aménagement du territoire.
-
-a) vérifier que la politique touristique est appliquée conformément aux
-lignes directrices arrêtées par le Gouvernement;
-b) veiller à ce que les mesures soient coordonnées et les intérêts en
-présence équitablement considérés.
-
-1
-
-935.211
-
-Assises du
-tourisme
-
-Art. 52)
-Aux fins de recueillir l'avis des milieux touristiques, le
-Département de l'Economie consulte, deux fois par année au moins, les
-représentants des institutions touristiques ou proches du tourisme.
-
-2. Jura Tourisme
-
-Art. 6 1 Jura Tourisme est une association de droit privé reconnue d'utilité
-publique dès que ses statuts ont été approuvés par le Gouvernement.
-2
-
-Il est l'interlocuteur de l'Etat pour toutes les questions relatives au
-tourisme.
-3
-
-L'Etat et les communes sont représentés au sein des organes de
-l'association.
-4 Le comité de Jura Tourisme comprend onze membres au plus. L'Etat et
-
-les communes disposent de cinq sièges au moins.
-Tâches
-
-Art. 72) 1 Les tâches de Jura Tourisme sont notamment les suivantes :
-a) définir et mettre en œuvre la politique touristique conformément aux
-lignes directrices du Gouvernement, après consultation des milieux
-intéressés;
-b) représenter et défendre les intérêts du tourisme à l'intérieur et à
-l'extérieur du Canton;
-c) assurer la promotion du tourisme;
-d) organiser l'accueil des touristes et veiller à la qualité de leur
-hébergement et des prestations qui leur sont offertes;
-e) coordonner et soutenir les initiatives prises par les sociétés de
-tourisme régionales et locales, ou par les organismes liés au tourisme;
-f) susciter si nécessaire l'aménagement d'infrastructures adaptées au
-développement du tourisme ainsi que l'organisation de manifestations
-d'intérêt régional et touristique;
-g) favoriser la mise en valeur du patrimoine naturel, culturel et historique
-de la région.
-2 Jura Tourisme ouvre, en accord avec la commune hôte, les bureaux
-
-d'accueil que nécessitent les besoins du tourisme. En cas de désaccord
-avec une commune, le Gouvernement tranche.
-3 Après avoir consulté Jura Tourisme, l'Etat peut confier certaines tâches
-
-à d'autres organismes spécialisés, en particulier à ceux qui œuvrent à
-l'échelon intercantonal.10)
-
-2
-
-935.211
-
-3. Communes
-
-Art. 8 Les communes ont notamment les tâches suivantes :
-a) veiller à ce que les infrastructures de base soient conçues de manière
-à favoriser le développement touristique;
-b) soutenir les activités des offices régionaux et des sociétés locales de
-tourisme;
-c) collaborer à la perception des taxes touristiques.
-SECTION 2 : Finances
-
-Principe
-
-Art. 92) 1 L'Etat et les communes soutiennent financièrement Jura
-Tourisme. L'Etat peut confier à Jura Tourisme un mandat de prestations.
-2 L'Etat peut confier, contre rémunération, des mandats pour des projets
-
-intéressant le développement touristique.
-3
-
-Il peut accorder des prestations financières pour la réalisation
-d'investissements touristiques et pour le perfectionnement professionnel
-dans les branches liées étroitement au tourisme.
-Jura Tourisme
-
-Art. 102) 1 Jura Tourisme reçoit chaque année :
-a) une subvention de l'Etat ou une contribution financière en contrepartie
-d'un mandat de prestations;
-b) une contribution des communes fixée par voie d'arrêté du Parlement;
-c) le produit de la taxe de séjour, après déduction des frais
-d'encaissement et de la part revenant aux communes.
-2 Demeurent réservées les contributions spéciales octroyées par l'Etat à
-
-Jura Tourisme en vertu de l'article 9, alinéa 2, ou sur la base d'autres
-dispositions légales.
-Art. 11 et 124)
-Investissements
-1. Champ
-d'application
-
-Art. 13 Une aide financière peut être octroyée pour favoriser la
-réalisation de projets liés au tourisme tels que :
-a) la construction ou la rénovation d'hôtels ou de locaux d'hébergement;
-b) l'aménagement de chemins pédestres, de pistes cyclables, de pistes
-de ski et d'équitation, et de sites qui présentent un fort attrait
-touristique;
-c) la construction et l'amélioration d'infrastructures sportives, culturelles
-ou de loisirs, qui offrent un intérêt touristique évident;
-3
-
-935.211
-d) l'aménagement de zones de détente et de places publiques de
-stationnement situées dans des lieux touristiques;
-e) tout autre aménagement ou construction susceptible d'améliorer
-sensiblement l'offre touristique.
-2. Nature
-
-Art. 14 1 L'aide financière peut revêtir les formes suivantes :
-a) le cautionnement;
-b) la prise en charge d'intérêts de crédits d'investissement;
-c) le prêt;
-c) le subventionnement;
-d) la participation au capital social.
-2
-
-Le montant de l'aide financière ne dépassera pas le tiers du coût
-considéré. Dans des cas particuliers, notamment lorsque l'investissement
-revêt une importance économique majeure, cette proportion peut être
-portée jusqu'à la moitié du coût considéré.
-3
-
-Le Gouvernement arrête les critères de calcul afférents à l'aide
-financière.
-3. Coût
-considéré
-
-Art. 15 1 Le coût considéré d'un investissement est égal au coût total
-diminué des éléments du projet qui ne sont pas subventionnables du fait
-que :
-a) leur nature ne s'y prête pas;
-b) ils n'ont pas un caractère touristique;
-c) ils concurrencent sensiblement des investissements analogues.
-2 Le Gouvernement fixe par voie d'ordonnance les critères de calcul du
-
-coût considéré.
-4. Conditions
-d'octroi
-
-Art. 16 1 L'octroi de l'aide financière est notamment subordonné aux
-conditions suivantes, le requérant devant démontrer qu'il y satisfait :
-a) le projet présente un intérêt touristique certain et ne concurrence pas
-exagérément des investissements analogues;
-b) l'éventuel déficit d'exploitation ne doit pas être couvert par
-l'endettement.
-2
-
-Le Gouvernement peut fixer d'autres conditions d'octroi, notamment
-subordonner son aide à la participation des communes concernées par le
-projet.
-
-4
-
-935.211
-
-3
-
-L'octroi de l'aide financière tient compte des autres sources de
-financement public et privé possibles.
-4 Il n'existe aucun droit à l'obtention d'une prestation financière.
-
-5. Refus
-
-Art. 17 Aucune aide financière n'est accordée pour :
-a) les projets manifestement disproportionnés;
-b) les projets relevant des tâches ordinaires des communes;
-c) les projets qui ne donnent pas les garanties suffisantes d'une gestion
-efficace;
-d) les investissements qui ne profitent qu'à un cercle restreint
-d'utilisateurs;
-e) la couverture des frais d'exploitation d'une infrastructure touristique.
-SECTION 3 : Taxes
-
-Compétence
-
-Art. 18 1 Seul l'Etat est habilité à instaurer et à percevoir une taxe sur le
-séjour des touristes (dénommée ci-après : "taxe de séjour").
-2 Demeure réservée la compétence des communes de percevoir une taxe
-
-sur le séjour auprès des propriétaires de résidences secondaires et celui
-des utilisateurs de places de camping résidentiel, ainsi qu'une taxe sur
-des activités non économiques à caractère touristique, conformément aux
-articles 116 et 117 de la loi d'impôt5).
-Taxe de séjour
-a) Assujettissement
-
-Art. 19 La taxe de séjour est due par la personne logée contre
-rémunération dans une commune qui n'est pas celle de son domicile
-fiscal.
-
-b) Exonération
-
-Art. 20 1 Ne sont pas soumis à la taxe de séjour :
-a) les personnes qui n'ont pas atteint l'âge de 16 ans révolus;
-b) les patients qui séjournent dans des hôpitaux, cliniques, maisons de
-santé, établissements de cure et foyers de convalescence;
-c) les pensionnaires logés dans des foyers pour personnes âgées;
-d) les personnes qui logent dans des établissements d'enseignement et
-des pensionnats.
-2 Le Gouvernement peut prévoir d'autres cas d'exonération.
-
-5
-
-935.211
-
-c) Montant
-
-Art. 21 1 Le Gouvernement fixe le montant de la taxe de séjour par
-personne et par nuitée.
-2 La taxe de séjour est de 0,50 franc au moins et de 3 francs au plus par
-
-personne et par nuitée. Le Gouvernement peut adapter ces montants à
-l'indice suisse des prix à la consommation. L'indice de référence sera
-celui de la fin du mois qui suit l'entrée en vigueur de la présente loi.
-3
-
-Le Gouvernement peut moduler la taxe de séjour selon les formes
-d'hébergement et en fonction de la situation touristique de la commune.
-4 Le Gouvernement peut autoriser la taxation forfaitaire calculée selon les
-
-critères prévus aux alinéas 2 et 3.
-d) Encaissement
-
-Art. 22 1 La taxe de séjour est encaissée auprès de l'assujetti.
-2 Le Gouvernement prévoit les cas où elle peut être encaissée auprès du
-
-propriétaire ou du gérant du lieu d'hébergement.
-e) Remise
-
-Art. 23 Le Service de l'économie6) peut faire remise totale ou partielle de
-la taxe de séjour dans les cas prévus par l'ordonnance.
-
-f) Taxation et
-perception
-
-Art. 24 1 Le Gouvernement désigne les autorités de taxation et celles qui
-perçoivent la taxe de séjour.
-2 Jura Tourisme peut être désigné comme telle. 2)
-3 L'autorité de taxation et de perception peut consulter tous les documents
-
-propres à déterminer la taxation de l'assujetti ou en exiger la production. 7)
-g) Affectation
-
-Art. 25 1 Le produit de la taxe de séjour est affecté à des buts
-touristiques exclusivement.
-2 Les 20 % du produit brut de la taxe de séjour sont acquis à la commune,
-
-qui les utilise conformément à l'alinéa 1.
-
-6
-
-935.211
-
-SECTION 4 : Fonds du tourisme
-Création
-
-Art. 26 Le Parlement crée, par financement spécial, le fonds du tourisme.
-
-Alimentation
-
-Art. 27 Le fonds est alimenté par :
-a) une contribution annuelle portée au budget de l'Etat;
-b) le produit de la taxe de séjour, diminué des frais de perception et de la
-part revenant aux communes selon l'article 25, alinéa 2;
-c) les taxes à but touristique que l'Etat perçoit sur des entreprises ou les
-re- venus qu'il touche du fait de ses participations dans des
-établissements à caractère touristique;
-d) la part au produit de recettes affectée au tourisme sur la base d'autres
-dispositions légales;7)
-e) les intérêts du fonds.7)
-
-Utilisation
-
-Art. 282) 1 Le fonds est utilisé pour :
-a)11) le subventionnement de Jura Tourisme ainsi que des organismes
-spécialisés au sens de l'article 7, alinéa 3;
-b)
-l'octroi de mandats au sens de l'article 9, alinéa 2;
-c)11) l'octroi d'aides financières au sens des articles 13 et suivants;
-d)
-le financement des mesures relatives au perfectionnement
-professionnel.
-2 Le produit net de la taxe de séjour, au sens de l'article 27, lettre b, est
-
-versé à Jura Tourisme.
-SECTION 5 : Voies de droit et amende
-
-Opposition et
-recours
-
-Art. 29 1 Les décisions de l'autorité de taxation peuvent faire l'objet d'une
-réclamation dans les 30 jours auprès du Service de l'économie.
-2 Il peut être recouru contre les décisions du Service de l'économie dans
-
-les 30 jours auprès de la Cour administrative conformément aux
-dispositions du Code de procédure administrative8).
-
-7
-
-935.211
-
-Amende
-
-Art. 30 1 Quiconque se soustrait au paiement de la taxe de séjour, fournit
-des indications fausses ou incomplètes aux organes compétents, leur
-refuse les renseignements demandés, se rend coupable de négligences
-graves ou de retards importants, contrevient aux dispositions de la
-présente loi ou de l'ordonnance, est passible d'une amende d'un montant
-allant de 50 à 3 000 francs. Les amendes sont prononcées par le Service
-de l'économie.
-2 Indépendamment de l'amende, la totalité de la taxe éludée est due.
-3
-
-Le Service de l'économie détermine d'office la taxation si les
-renseignements demandés sont refusés ou si les indications données
-sont fausses ou incomplètes.
-4
-
-Le recours auprès de la Cour administrative, conformément aux
-dispositions du Code de procédure administrative, est réservé.
-Prescription
-
-Art. 31 1 La poursuite des infractions se prescrit par cinq ans dès la fin
-des agissements délictueux.
-2 Dès qu'elle est devenue exécutoire, l'amende se prescrit par deux ans.
-
-SECTION 6 : Dispositions finales
-Dispositions
-d'application
-
-Art. 32 Le Gouvernement édicte les dispositions d'application de la
-présente loi.
-
-Abrogation
-
-Art. 33 La loi du 26 octobre 1978 sur l'encouragement du tourisme est
-abrogée.
-
-Statuts
-
-Art. 33a7) Les statuts de Jura Tourisme sont modifiés en fonction de la
-présente loi et soumis au Gouvernement pour approbation.
-
-8
-
-935.211
-
-Entrée en
-vigueur
-
-Art. 34 Le Gouvernement fixe l'entrée en vigueur9) de la présente loi.
-Delémont, le 31 mai 1990
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Mathilde Jolidon
-Le secrétaire : Jean-Claude Montavon
-
-1)
-
-RSJU 101
-Nouvelle teneur selon le ch. I de la loi du 21 octobre 1998, en vigueur depuis le 1 er
-janvier 1999
-3) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
-(RSJU 172.111)
-4) Abrogés par le ch. I de la loi du 21 octobre 1998, en vigueur depuis le 1 er janvier 1999
-5) RSJU 641.11
-6) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
-(RSJU 172.111). Il a été tenu compte de cette modification dans tout le présent texte.
-7) Introduit par le ch. I de la loi du 21 octobre 1998, en vigueur depuis le 1 er janvier 1999
-8) RSJU 175.1
-9) 1er janvier 1991
-10) Introduit par le ch. I de la loi du 18 décembre 2013, en vigueur depuis le 1 er avril 2014
-11) Nouvelle teneur selon le ch. I de la loi du 18 décembre 2013, en vigueur depuis le 1 er
-avril 2014
-2)
-
-9
-
-935.211
-
-10
+<sup>2</sup> Elle vise à exploiter les synergies avec les autres secteurs d'activité économiques, notamment afin de :
+
+- a) développer un tourisme de qualité, selon les principes du développement durable;
+- b) mettre en valeur les richesses naturelles, historiques, culturelles et traditionnelles du canton;
+- c) améliorer la compétitivité et la valeur ajoutée du tourisme jurassien.
+
+<sup>3</sup> Elle règle les modalités de taxation et de perception de la taxe de séjour.
+
+<sup>4</sup> Elle institue le fonds cantonal du tourisme.
+
+###### Art. 2 Terminologie
+
+Les termes utilisés dans la présente loi pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
+
+###### Art. 3 Organisation
+
+Les tâches publiques relatives au tourisme incombent à l'Etat, aux communes et à l'Association Jura Tourisme.
+
+###### Art. 4 Etat
+
+<sup>1</sup> L'Etat a notamment pour tâches de définir les objectifs en matière de développement touristique et d'assurer la mise en œuvre des mesures qui en découlent au niveau cantonal.
+
+<sup>2</sup> Il veille à la coordination des activités déployées par les communes et l'Association Jura Tourisme.
+
+<sup>3</sup> Il peut confier certaines tâches à d'autres organismes d'utilité publique actifs dans le canton ou aux niveaux intercantonal ou transfrontalier.
+
+<sup>4</sup> Il peut accorder des prestations financières pour le perfectionnement professionnel dans les branches liées étroitement au tourisme.
+
+###### Art. 5 Communes
+
+<sup>1</sup> Les communes définissent et mettent en œuvre leur propre politique touristique.
+
+<sup>2</sup> Elles coordonnent leurs actions sur le plan régional avec l'Etat et l'Association Jura Tourisme.
+
+###### Art. 6 Association Jura Tourisme
+
+<sup>1</sup> L'Association Jura Tourisme collabore avec l'Etat et les communes conformément aux objectifs en matière de développement touristique.
+
+<sup>2</sup> Elle a notamment pour tâches de réaliser et de coordonner les mesures qui lui sont confiées par l'Etat et les communes.
+
+<sup>3</sup> L'Etat et les communes assurent le financement des prestations confiées à l'Association Jura Tourisme. A ce titre, celle-ci reçoit chaque année :
+
+- a) une subvention de l’Etat sous la forme d’un contrat de prestations;
+- b) une contribution financière des communes fixée par le Parlement par voie d’arrêté.
+
+<sup>4</sup> Le Gouvernement est compétent pour définir les prestations confiées à l’Association Jura Tourisme et octroyer la subvention annuelle.
+
+# SECTION 2 : Aides financières
+
+###### Art. 7 Champ d’application
+
+<sup>1</sup> Une aide financière peut être octroyée par l’Etat pour des projets présentant un intérêt touristique avéré, une innovation démontrée ou une amélioration significative de l’offre touristique, notamment pour :
+
+- a) le secteur de l’hébergement;
+- b) l'aménagement et l’entretien d’itinéraires de mobilités douces et de randonnées;
+- c) l’aménagement et l’entretien de sites présentant un intérêt touristique manifeste;
+- d) la construction et l'amélioration d'infrastructures sportives, culturelles ou de loisirs;
+- e) l'aménagement de zones de détente et de places publiques de stationnement;
+- f) tout autre aménagement ou construction.
+
+<sup>2</sup> En règle générale, la décision d’octroi se fonde sur une évaluation de l’Association Jura Tourisme ou une expertise externe.
+
+###### Art. 8 Nature
+
+<sup>1</sup> L’aide financière peut revêtir les formes suivantes :
+
+- a) le subventionnement;
+- b) le prêt.
+
+<sup>2</sup> Le Gouvernement règle, par voie de directives, les modalités d’octroi et les critères de calcul afférents à l’aide financière.
+
+<sup>3</sup> Pour le surplus, les dispositions de la loi du 29 octobre 2008 sur les subventions[^2] sont applicables.
+
+# SECTION 3 : Taxe de séjour
+
+###### Art. 9 Compétence
+
+<sup>1</sup> Seul l'Etat est habilité à instaurer et à percevoir une taxe sur le séjour des touristes (dénommée ci-après : "taxe de séjour").
+
+<sup>2</sup> Demeure réservée la compétence des communes de percevoir une taxe sur le séjour auprès des propriétaires de résidences secondaires et celui des utilisateurs de places de camping résidentiel, ainsi qu'une taxe sur des activités non économiques à caractère touristique, conformément aux articles 116 et 117 de la loi d'impôt[^3].
+
+###### Art. 10 Assujettissement
+
+Toute personne logée contre rémunération dans une commune qui n'est pas celle de son domicile fiscal est assujettie à la taxe de séjour.
+
+###### Art. 11 Exonération et remise
+
+<sup>1</sup> Ne sont pas assujettis à la taxe de séjour :
+
+- a) les personnes qui séjournent dans une commune qui est leur lieu de taxation s’agissant de l’impôt direct sur le revenu au sens de l’article 152 de la loi d’impôt[^3];
+- b) les personnes qui n'ont pas atteint l'âge de 16 ans révolus;
+- c) les militaires en service commandé et les personnes engagées dans des exercices de protection civile;
+- d) les patients qui séjournent dans des hôpitaux, cliniques, institutions psychiatriques et maisons de naissance;
+- e) les résidents des institutions pour personnes âgées (court ou long séjour);
+- f) les personnes qui logent dans des établissements d'enseignement et des pensionnats, lorsqu’elles sont élèves ou employées de ces institutions;
+- g) les personnes qui se livrent au camping résidentiel.
+
+<sup>2</sup> Les personnes qui séjournent dans une résidence secondaire leur appartenant ne sont pas assujetties à la taxe de séjour. En revanche, si elles louent leur résidence secondaire à des tierces personnes, ces dernières sont assujetties à la taxe de séjour.
+
+<sup>3</sup> Sur demande motivée, le département auquel est rattaché le Service de l’économie et de l’emploi peut accorder une remise totale ou partielle de la taxe de séjour, en particulier si le but du séjour permet de promouvoir le canton du Jura auprès de l’extérieur.
+
+###### Art. 12 Montant
+
+<sup>1</sup> Le Gouvernement fixe, par voie d’arrêté, le montant de la taxe de séjour par personne et par nuitée en tenant compte du type d’hébergement.
+
+<sup>2</sup> La taxe de séjour est de 1,50 franc au moins et de 5 francs au plus par personne et par nuitée.
+
+<sup>3</sup> Pour les résidences secondaires, autres locaux ou places d’hébergement mis à la disposition d’hôtes assujettis au paiement de la taxe de séjour, le Gouvernement peut autoriser une taxation forfaitaire au mètre carré.
+
+###### Art. 13 Taxation et perception
+
+<sup>1</sup> Le Gouvernement désigne l’autorité de taxation et de perception de la taxe de séjour.
+
+<sup>2</sup> L’Association Jura Tourisme peut être désignée comme telle.
+
+###### Art. 14 Encaissement
+
+<sup>1</sup> L'exploitant d'un établissement hôtelier ou parahôtelier, d'une place de camping ou de toute autre forme d'hébergement est responsable de l'encaissement de la taxe de séjour. Il est tenu d’utiliser la plateforme en ligne mise à disposition par l’autorité de taxation et de perception de la taxe de séjour.
+
+<sup>2</sup> Le propriétaire qui loue sa résidence secondaire ou d'autres locaux ou places d'hébergement ou les met à la disposition d'hôtes assujettis au paiement de la taxe de séjour est tenu de déclarer les nuitées à l’autorité de taxation et de perception. Il procède à l'encaissement de la taxe, sous peine de répondre personnellement du paiement de celle-ci.
+
+<sup>3</sup> Les montants impayés dans les délais prescrits sont frappés d'un intérêt moratoire dont le taux correspond à celui fixé conformément à l’article 181a de la loi d’impôt[^3].
+
+###### Art. 15 Taxation d’office
+
+<sup>1</sup> Les responsables de l’encaissement de la taxe de séjour qui fournissent des indications fausses ou incomplètes ou qui refusent de donner les renseignements requis font l'objet, après sommation infructueuse, d'une taxation d'office.
+
+<sup>2</sup> La taxation d'office est effectuée par le Service de l’économie et de l’emploi, sur la base d'éléments connus et de comparaisons avec d'autres situations semblables.
+
+<sup>3</sup> La taxation d’office est sujette à émolument. Le montant de l’émolument est arrêté dans le décret fixant les émoluments de l'administration cantonale[^4].
+
+###### Art. 16 Affectation
+
+<sup>1</sup> Une part du produit de la taxe de séjour est prélevée pour couvrir les frais de taxation, de perception et d’encaissement.
+
+<sup>2</sup> Les 20 % du produit brut de la taxe de séjour sont acquis aux communes qui les affectent à des buts touristiques exclusivement.
+
+<sup>3</sup> Le solde du produit de la taxe est versé dans le fonds du tourisme.
+
+###### Art. 17 Protection des données
+
+<sup>1</sup> L’autorité de taxation et de perception de la taxe de séjour peut consulter tous les documents propres à déterminer la taxation du responsable de l’encaissement de la taxe de séjour ou en exiger la production.
+
+<sup>2</sup> Le Service de l’économie et de l’emploi, l’autorité de taxation et de perception de la taxe de séjour si elle est différente de ce dernier, ainsi que les communes, sont autorisés à s’échanger, d’office ou sur requête, les informations personnelles nécessaires :
+
+- a) à la taxation et à la perception de la taxe de séjour;
+- b) au contrôle des conditions personnelles d’exploitation des établissements publics soumis à patente ou à permis au sens des articles 16, 42 et 45 de la loi du 18 mars 1998 sur l’hôtellerie, la restauration et le commerce de boissons alcooliques[^5].
+
+<sup>3</sup> Les dispositions de la convention intercantonale des 8 et 9 mai 2012 relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE)[^6] sont réservées pour le surplus.
+
+# SECTION 4 : Fonds du tourisme
+
+###### Art. 18 Institution
+
+Un fonds cantonal du tourisme est institué.
+
+###### Art. 19 Affectation
+
+<sup>1</sup> Le fonds est affecté :
+
+- a) au financement des tâches confiées par l'Etat à l’Association Jura Tourisme ou à des organismes d'utilité publique actifs dans le canton ou aux niveaux intercantonal ou transfrontalier;
+- b) à l’octroi d’aides financières au sens des articles 7 et 8;
+- c) au financement de mesures relatives au perfectionnement professionnel;
+- d) à la couverture des frais administratifs en lien avec la mise en œuvre de la politique touristique cantonale.
+
+<sup>2</sup> Le Gouvernement règle, par voie d’ordonnance, les modalités de gestion et d'utilisation du fonds.
+
+###### Art. 20 Alimentation
+
+Le fonds est alimenté notamment par :
+
+- a) le produit net de la taxe de séjour;
+- b) la part de l’impôt cantonal sur les maisons de jeu affectée au tourisme (art. 19, al. 3, LiLJAr[^7]);
+- c) la part du produit des taxes prélevées pour les patentes d’auberge, les dépassements de l’horaire légal et les licences d’alcool affectée à l’amélioration de l’offre touristique (art. 14, al. 2, lettre b, du décret concernant les taxes perçues en matière de patentes d’auberge, de licences d’alcool et d’autorisations de spectacle[^8]);
+- d) une contribution annuelle portée au budget de l'Etat;
+- e) les intérêts du fonds.
+
+# SECTION 5 : Voies de droit
+
+###### Art. 21
+
+<sup>1</sup> Les décisions de l’autorité de taxation et de perception peuvent faire l'objet d'une réclamation dans les 30 jours auprès du Service de l’économie et de l’emploi.
+
+<sup>2</sup> Il peut être recouru contre les décisions sur réclamation du Service de l’économie et de l’emploi dans les 30 jours auprès de la Cour administrative conformément aux dispositions du Code de procédure administrative[^9].
+
+# SECTION 6 : Disposition pénale
+
+###### Art. 22
+
+<sup>1</sup> Quiconque se soustrait au paiement de la taxe de séjour, fournit des indications fausses ou incomplètes aux organes compétents, refuse de donner à ceux-ci les renseignements demandés, se rend coupable de négligences graves ou de retards importants, contrevient aux dispositions de la présente loi ou de l'ordonnance, est passible d'une amende d'un montant maximal de 5 000 francs.
+
+<sup>2</sup> Le paiement de l’amende ne dispense pas des taxes éludées.
+
+<sup>3</sup> La poursuite pénale incombe aux autorités de la justice pénale.
+
+# SECTION 7 : Dispositions finales
+
+###### Art. 23 Dispositions d’exécution
+
+Le Gouvernement édicte les dispositions d’exécution de la présente loi par voie d’ordonnance.
+
+###### Art. 24 Modification du décret fixant les émoluments de l’administration cantonale
+
+Le décret du 24 mars 2010 fixant les émoluments de l’administration cantonale[^4] est modifié comme il suit :
+
+Article 10, chiffre 19 …[^10]
+
+###### Art. 25 Abrogation du droit en vigueur
+
+Sont abrogés :
+
+- 1. la loi du 31 mai 1990 sur le tourisme;
+- 2. l’arrêté du 20 octobre 1993 relatif au financement de la Fédération du tourisme de la République et Canton du Jura.
+
+###### Art. 26 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 27 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^11] de la présente loi.
+
+Delémont, le 22 juin 2022
+
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Brigitte Favre Le secrétaire : Fabien Kohler
+
+[^1]: RSJU 101
+[^2]: RSJU 621
+[^3]: RSJU 641.11
+[^4]: RSJU 176.21
+[^5]: RSJU 935.11
+[^6]: RSJU 170.41
+[^7]: RSJU 935.52
+[^8]: RSJU 643.1
+[^9]: RSJU 175.1
+[^10]: Texte inséré dans ledit décret
+[^11]: 1er janvier 2023
