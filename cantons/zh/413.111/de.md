@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213511/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ aufweist.
 5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
 oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 4. 22 - 116
+1. 4. 23 - 120
 
 1
 
@@ -128,7 +128,7 @@ Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des 
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
 Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
 
-1. 4. 22 - 116
+1. 4. 23 - 120
 
 3
 
@@ -204,7 +204,7 @@ und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
 Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
-1. 4. 22 - 116
+1. 4. 23 - 120
 
 5
 
@@ -250,6 +250,8 @@ seit 1. August 2012.
 Kraft seit 1. August 2018.
 19 Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 9; ABl 2021-11-05). In
 Kraft seit 1. Januar 2022.
+20 Fassung gemäss RRB vom 21. September 2022 (OS 78, 24; ABl 2022-09-30).
+In Kraft seit 1. Januar 2023.
 2
 
 6
@@ -285,7 +287,7 @@ Fach oder mit Fachhochschulabschluss für die
 Oberstufe oder mit gleichwertiger Ausbildung im
 zu unterrichtenden Fach
 
-1. 4. 22 - 116
+1. 4. 23 - 120
 
 7
 
@@ -360,7 +362,7 @@ und dieses unterrichten
 c. Schulleitungsmitglieder
 III.11
 
-1. 4. 22 - 116
+1. 4. 23 - 120
 
 9
 
@@ -368,7 +370,7 @@ III.11
 
 Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
-B. Lohnskala (§ 6)19
+B. Lohnskala (§ 6)20
 Lohnstufen
 
 Klasse
@@ -417,173 +419,173 @@ Klasse
 2
 1
 
-131 079
-129 786
-128 491
-127 198
-125 905
-124 613
-123 317
-122 024
-120 733
-119 439
-118 144
-116 850
-115 557
-114 670
-113 782
-112 491
-111 198
-108 179
-105 160
-102 140
-99 124
-96 920
-93 905
-90 883
-87 866
-84 847
-81 827
+135 667
+134 329
+132 988
+131 650
+130 312
+128 974
+127 633
+126 295
+124 959
+123 619
+122 279
+120 940
+119 602
+118 683
+117 764
+116 428
+115 090
+111 965
+108 841
+105 715
+102 593
+100 312
+97 192
+94 064
+90 941
+87 817
+84 691
 
-139 842
-138 462
-137 083
-135 703
-134 325
-132 945
-131 565
-130 184
-128 803
-127 423
-126 046
-124 664
-123 284
-121 904
-120 522
-119 144
-117 763
-115 359
-112 137
-108 919
-105 696
-102 476
-99 258
-96 850
-93 630
-90 408
-87 191
+144 736
+143 308
+141 881
+140 453
+139 026
+137 598
+136 170
+134 740
+133 311
+131 883
+130 458
+129 027
+127 599
+126 171
+124 740
+123 314
+121 885
+119 397
+116 062
+112 731
+109 395
+106 063
+102 732
+100 240
+96 907
+93 572
+90 243
 
-149 410
-147 933
-146 459
-144 985
-143 509
-142 036
-140 563
-139 088
-137 611
-136 138
-134 662
-133 189
-131 712
-130 240
-128 766
-127 292
-125 817
-122 376
-118 935
-115 494
-112 870
-109 430
-105 988
-102 550
-99 109
-96 483
-93 042
+154 639
+153 111
+151 585
+150 059
+148 532
+147 007
+145 483
+143 956
+142 427
+140 903
+139 375
+137 851
+136 322
+134 798
+133 273
+131 747
+130 221
+126 659
+123 098
+119 536
+116 820
+113 260
+109 698
+106 139
+102 578
+99 860
+96 298
 
-159 810
-158 234
-156 658
-155 081
-153 505
-151 926
-150 349
-148 771
-147 193
-145 617
-144 040
-142 464
-140 886
-139 310
-137 733
-136 156
-134 578
-130 899
-127 217
-123 537
-119 859
-116 179
-113 314
-109 633
-105 956
-102 273
-98 592
+165 403
+163 772
+162 141
+160 509
+158 878
+157 243
+155 611
+153 978
+152 345
+150 714
+149 081
+147 450
+145 817
+144 186
+142 554
+140 921
+139 288
+135 480
+131 670
+127 861
+124 054
+120 245
+117 280
+113 470
+109 664
+105 853
+102 043
 
-171 098
-169 410
-167 720
-166 032
-164 344
-162 655
-160 968
-159 279
-157 590
-155 902
-154 214
-152 524
-150 836
-149 148
-147 460
-145 770
-144 081
-140 143
-136 201
-132 264
-128 325
-124 383
-120 443
-116 505
-113 377
-109 440
-105 499
+177 086
+175 339
+173 590
+171 843
+170 096
+168 348
+166 602
+164 854
+163 106
+161 359
+159 611
+157 862
+156 115
+154 368
+152 621
+150 872
+149 124
+145 048
+140 968
+136 893
+132 816
+128 736
+124 659
+120 583
+117 345
+113 270
+109 191
 
-183 308
-181 501
-179 694
-177 884
-176 073
-174 265
-172 456
-170 645
-168 835
-167 029
-165 222
-163 412
-161 601
-159 792
-157 986
-156 176
-154 366
-150 145
-145 922
-141 702
-137 484
-133 263
-129 039
+189 724
+187 854
+185 983
+184 110
+182 236
+180 364
+178 492
+176 618
+174 744
+172 875
+171 005
+169 131
+167 257
+165 385
+163 516
+161 642
+159 769
+155 400
+151 029
+146 662
+142 296
+137 927
+133 555
+129 188
 124 819
-120 598
-116 379
-112 971
+120 452
+116 925
 
 2. Maximum
 
