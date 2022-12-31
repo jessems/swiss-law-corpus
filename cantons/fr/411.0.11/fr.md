@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2022-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/7573/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/8485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement de la loi sur la scolarité obligatoire
 
 (RLS)
 
-du 19.04.2016 (version entrée en vigueur le 01.08.2022)
+du 19.04.2016 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,19 +33,19 @@ Arrête:
 
 ## 1.1 Début de scolarité, lieu et gratuité
 
-###### Art. 1 Début de la scolarité obligatoire (art. 6 al. 1 LS)
+###### Art. 1 Début de la scolarité obligatoire (art. 6 al. 1 LS[^1])
 
 <sup>1</sup> Les communes établissent chaque année la liste des enfants domiciliés sur leur territoire devant commencer l'école obligatoire et en informent les parents concernés jusqu'au 31 janvier.
 
 <sup>2</sup> A la rentrée scolaire, la direction d'établissement s'assure que l'obligation scolaire est respectée sur la base des informations fournies par les communes.
 
-###### Art. 2 Dérogation à l'âge d'entrée (art. 6 al. 2 LS)
+###### Art. 2 Dérogation à l'âge d'entrée (art. 6 al. 2 LS[^2])
 
 <sup>1</sup> Les parents peuvent adresser par écrit, jusqu'au 30 mars, une demande à l'inspecteur ou à l'inspectrice scolaire afin de reporter l'âge d'entrée de leur enfant à l'école.
 
 <sup>2</sup> L'inspecteur ou l'inspectrice scolaire s'entretient avec les parents avant d'accorder par écrit la dérogation, dont une copie est adressée à la direction d'établissement et à la commune de domicile ou de résidence habituelle de l'enfant.
 
-###### Art. 3 Changement de domicile ou de type d'enseignement (art. 5 al. 1 et 13 LS)
+###### Art. 3 Changement de domicile ou de type d'enseignement (art. 5 al. 1 et 13 LS[^3])
 
 <sup>1</sup> Lorsqu'un ou une élève change de domicile ou de résidence habituelle, ses parents en informent sans délai la commune du nouveau domicile ou de la nouvelle résidence habituelle.
 
@@ -57,7 +57,7 @@ Arrête:
 
 <sup>5</sup> L'attribution de la classe est décidée par la direction d'établissement.
 
-###### Art. 4 Résidence habituelle (art. 13 al. 1 LS)
+###### Art. 4 Résidence habituelle (art. 13 al. 1 LS[^4])
 
 <sup>1</sup> L'enfant qui ne vit pas au domicile de ses parents a sa résidence dans la commune où il ou elle séjourne habituellement et durablement au moins du lundi au vendredi, nuitées comprises.
 
@@ -67,7 +67,7 @@ Arrête:
 
 <sup>4</sup> En cas de garde partagée lors d'une séparation, les parents désignent l'une de leurs communes de domicile comme lieu de scolarisation pour leur enfant.
 
-###### Art. 5 Changement de cercle scolaire (art. 14 LS) – Procédure
+###### Art. 5 Changement de cercle scolaire (art. 14 LS[^5]) – Procédure
 
 <sup>1</sup> L'inspecteur ou l'inspectrice scolaire du domicile ou de la résidence habituelle de l'élève statue sur requête écrite et motivée des parents, de la direction d'établissement ou de l'autorité de protection de l'enfant. Les parents sont entendus lorsque la requête n'émane pas d'eux.
 
@@ -79,19 +79,19 @@ Arrête:
 
 <sup>5</sup> Avant toute décision de changement de cercle scolaire imposé, l'inspecteur ou l'inspectrice scolaire tient compte du coût et de la faisabilité du transport scolaire suivant le principe de la proportionnalité.
 
-###### Art. 6 Changement de cercle scolaire (art. 14 LS) – Frais (art. 15 et 16 LS)
+###### Art. 6 Changement de cercle scolaire (art. 14 LS[^6]) – Frais (art. 15 et 16 LS[^7])
 
 <sup>1</sup> Les montants maximaux pouvant être facturés entre communes et aux parents sont fixés par voie d'ordonnance.
 
 ###### Art. 7 Changement d'établissement à l'intérieur d'un cercle scolaire
 
-<sup>1</sup> L'inspecteur ou l'inspectrice scolaire peut autoriser ou obliger un ou une élève à fréquenter un autre établissement du même cercle scolaire, au sens de l'article 50 al. 3 de la loi scolaire, si l'intérêt de l'élève ou de l'école le commande.
+<sup>1</sup> L'inspecteur ou l'inspectrice scolaire peut autoriser ou obliger un ou une élève à fréquenter un autre établissement du même cercle scolaire, au sens de l'article 50 al. 3 de la loi scolaire[^8], si l'intérêt de l'élève ou de l'école le commande.
 
 <sup>2</sup> L'article 5 s'applique par analogie.
 
 <sup>3</sup> La décision indique quel établissement doit accueillir l'élève. Le coût et l'organisation d'un transport scolaire éventuel sont à la charge des parents, sauf lorsque le changement d'établissement est imposé. Dans ce cas, le coût et l'organisation du transport scolaire sont à la charge de la ou des communes du cercle scolaire.
 
-###### Art. 8 Fréquentation scolaire intercantonale (art. 13 al. 2 LS)
+###### Art. 8 Fréquentation scolaire intercantonale (art. 13 al. 2 LS[^9])
 
 <sup>1</sup> Conformément aux conventions intercantonales, la Direction peut, pour de justes motifs, autoriser la fréquentation d'un établissement situé dans un autre canton et émettre une garantie de prise en charge pour les contributions aux écolages demandées.
 
@@ -99,11 +99,11 @@ Arrête:
 
 <sup>3</sup> Le montant des contributions aux écolages pour les élèves ayant leur domicile civil en dehors du canton est conforme aux tarifs fixés dans les conventions intercantonales. Il peut être réduit pour correspondre au montant que le canton de domicile demande pour accueillir dans ses établissements les élèves fribourgeois.
 
-<sup>4</sup> La Direction répartit à l'intérieur du canton, conformément aux articles 67 et 72 de la loi scolaire, les contributions aux écolages versées et perçues.
+<sup>4</sup> La Direction répartit à l'intérieur du canton, conformément aux articles 67 et 72 de la loi scolaire[^10], les contributions aux écolages versées et perçues.
 
 <sup>5</sup> Les communes ne peuvent pas percevoir auprès des parents des élèves extracantonaux d'autres montants que ceux qui sont habituellement perçus auprès des parents du cercle scolaire.
 
-###### Art. 9 Contributions des parents (art. 10 al. 3 à 6 LS)
+###### Art. 9 Contributions des parents (art. 10 al. 3 à 6 LS[^11])
 
 <sup>1</sup> …
 
@@ -111,7 +111,7 @@ Arrête:
 
 <sup>3</sup> Les montants maximaux pouvant être facturés aux parents sont fixés par voie d'ordonnance.
 
-## 1.2 Transports scolaires (art. 17 LS)
+## 1.2 Transports scolaires (art. 17 LS[^12])
 
 ###### Art. 10 Principe
 
@@ -140,11 +140,11 @@ Arrête:
 
 ###### Art. 15 Reconnaissance – Compétence
 
-<sup>1</sup> Les communes sont compétentes pour reconnaître les transports gratuits au sens de l'article 17 de la loi scolaire.
+<sup>1</sup> Les communes sont compétentes pour reconnaître les transports gratuits au sens de l'article 17 de la loi scolaire[^13].
 
 ###### Art. 16 Modalités de la gratuité
 
-<sup>1</sup> Lorsqu'un transport scolaire est reconnu, l'élève a droit au remboursement du titre du transport public.
+<sup>1</sup> Lorsqu'un transport scolaire est reconnu, l'élève a droit au remboursement du titre du transport public. En outre, les communes assurent un accompagnant adéquat dans le bus pour les élèves de moins de 7 ans.
 
 <sup>2</sup> A défaut de courses publiques suffisantes, son droit s'étend, en principe, à un transport collectif du centre de la localité de son domicile ou de sa résidence habituelle à son établissement ou, alternativement, à une indemnité pour l'utilisation d'un véhicule privé par les parents.
 
@@ -154,7 +154,7 @@ Arrête:
 
 <sup>1</sup> Sont gratuits pour les élèves les déplacements, durant le temps scolaire, d'un lieu d'enseignement à un autre, notamment pour se rendre aux lieux de l'éducation physique et sportive, des activités créatrices ou de l'enseignement religieux.
 
-<sup>2</sup> La gratuité ne s'applique pas aux déplacements pour se rendre à une activité facultative au sens de l'article 10 al. 4 de la loi scolaire, à une activité payante proposée lors d'une semaine thématique à options au sens de l'article 10 al. 5 de la loi scolaire et aux structures d'accueil extrascolaire.
+<sup>2</sup> La gratuité ne s'applique pas aux déplacements pour se rendre à une activité facultative au sens de l'article 10 al. 4 de la loi scolaire[^14], à une activité payante proposée lors d'une semaine thématique à options au sens de l'article 10 al. 5 de la loi scolaire[^15] et aux structures d'accueil extrascolaire.
 
 <sup>3</sup> Les dispositions relatives aux dispositifs d'apprentissage de la langue partenaire et aux mesures de soutien sont réservées.
 
@@ -168,7 +168,7 @@ Arrête:
 
 ## 1.3 Structures et dispositifs scolaires
 
-###### Art. 19 Médiation et travail social en milieu scolaire (art. 4 al. 2 LS)
+###### Art. 19 Médiation et travail social en milieu scolaire (art. 4 al. 2 LS[^16])
 
 <sup>1</sup> La médiation et le travail social en milieu scolaire comptent parmi les dispositifs dont les établissements peuvent bénéficier afin de développer et maintenir un climat scolaire de qualité.
 
@@ -184,7 +184,7 @@ Arrête:
 
 <sup>7</sup> Elles peuvent exercer leur mission dans un ou plusieurs établissements.
 
-###### Art. 20 Bureau «santé à l'école» (art. 41 al. 1 LS)
+###### Art. 20 Bureau «santé à l'école» (art. 41 al. 1 LS[^17])
 
 <sup>1</sup> Le bureau inter-directions «santé à l'école» coordonne les activités de promotion de la santé et de prévention dans les écoles. Travaillant de concert avec les diverses institutions de santé au bénéfice d'un agrément, il est à la disposition des établissements pour:
 
@@ -194,7 +194,7 @@ Arrête:
 - d) recevoir et étudier les demandes d'agrément pour les intervenants ou intervenantes externes à l'école;
 - e) coordonner les activités du Réseau fribourgeois d'écoles en santé.
 
-###### Art. 21 Premier cycle (art. 8 al. 2 LS)
+###### Art. 21 Premier cycle (art. 8 al. 2 LS[^18])
 
 <sup>1</sup> La ou les communes d'un cercle scolaire, sur la proposition de la direction d'établissement, peuvent décider de réunir les élèves du premier cycle (1–4H) dans une même classe dans la mesure où:
 
@@ -210,7 +210,7 @@ Arrête:
 
 <sup>4</sup> La ou les communes du cercle scolaire concerné supportent le coût du taux d'activité supplémentaire d'une telle classe par rapport au coût moyen cantonal d'une classe ordinaire.
 
-###### Art. 22 Types de classes à l'école du cycle d'orientation (art. 9 LS)
+###### Art. 22 Types de classes à l'école du cycle d'orientation (art. 9 LS[^19])
 
 <sup>1</sup> L'école du cycle d'orientation comprend les types de classes suivants:
 
@@ -222,7 +222,7 @@ Arrête:
 
 <sup>3</sup> La direction d'établissement peut organiser un enseignement commun pour des disciplines générales, artistiques et sportives, sans distinction de types de classes. La direction d'établissement définit les modalités des groupes d'enseignement et les soumet pour approbation à l'inspecteur ou à l'inspectrice scolaire.
 
-###### Art. 23 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS) – Echanges linguistiques
+###### Art. 23 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS[^20]) – Echanges linguistiques
 
 <sup>1</sup> Afin d'améliorer et de consolider les connaissances et compétences des élèves dans la langue partenaire, les enseignants et enseignantes peuvent organiser des échanges linguistiques dont les formes varient en fonction de l'âge des élèves. L'échange peut avoir lieu avec un établissement de l'autre partie linguistique du canton, de la Suisse ou de l'étranger.
 
@@ -232,7 +232,7 @@ Arrête:
 
 <sup>4</sup> Lorsqu'ils sont organisés en Suisse, les séjours linguistiques sont obligatoires et gratuits pour les élèves. Seuls les frais de repas sont à la charge des parents, dans les limites fixées par le Conseil d'Etat.
 
-###### Art. 24 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS) – 12<sup>e</sup> année linguistique
+###### Art. 24 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS[^21]) – 12<sup>e</sup> année linguistique
 
 <sup>1</sup> L'élève ayant achevé sa scolarité obligatoire peut être autorisé-e à effectuer une 12<sup>e</sup> année linguistique, exceptionnellement une 13<sup>e</sup> année, dans un établissement de l'autre partie linguistique du canton.
 
@@ -244,9 +244,9 @@ Arrête:
 
 <sup>5</sup> Les frais de repas ainsi que le coût et l'organisation du transport sont à la charge des parents.
 
-<sup>6</sup> Les conventions intercantonales en matière de fréquentation d'une école située dans un autre canton sont réservées (art. 13 al. 2 LS et 8 RLS).
+<sup>6</sup> Les conventions intercantonales en matière de fréquentation d'une école située dans un autre canton sont réservées (art. 13 al. 2 LS[^22] et 8 RLS).
 
-###### Art. 25 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS) – Activités ou séquences d'enseignement dans la langue partenaire
+###### Art. 25 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS[^23]) – Activités ou séquences d'enseignement dans la langue partenaire
 
 <sup>1</sup> Des activités ou des séquences d'enseignement dans les disciplines autres que celles qui sont destinées spécifiquement aux langues peuvent être dispensées dans la langue partenaire.
 
@@ -256,7 +256,7 @@ Arrête:
 
 <sup>4</sup> Les connaissances et les compétences des élèves sont évaluées en principe dans la langue d'enseignement principale (L1), mais peuvent également l'être dans la langue partenaire (L2).
 
-###### Art. 26 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS) – Classes bilingues
+###### Art. 26 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS[^24]) – Classes bilingues
 
 <sup>1</sup> Des classes bilingues peuvent être constituées en fonction des savoirs linguistiques des élèves et des contingences locales, en particulier des ressources disponibles au sein du corps enseignant.
 
@@ -292,7 +292,7 @@ Arrête:
 
 <sup>3</sup> En cas de doute sur l'opportunité ou la qualité d'une intervention, ou en cas d'interventions régulières, la direction d'établissement transmet la demande au Service de l'enseignement obligatoire (ci-après: le Service).
 
-<sup>4</sup> Les partenaires légitimés par une législation ou par la Direction sont de fait autorisés à intervenir dans les établissements. La procédure d'agrément prévue à l'article 8 du règlement du 14 juin 2004 concernant la promotion de la santé et la prévention est réservée.
+<sup>4</sup> Les partenaires légitimés par une législation ou par la Direction sont de fait autorisés à intervenir dans les établissements. La procédure d'agrément prévue à l'article 8 du règlement du 14 juin 2004 concernant la promotion de la santé et la prévention[^25] est réservée.
 
 ###### Art. 29 Collaboration avec le secteur privé
 
@@ -300,7 +300,7 @@ Arrête:
 
 <sup>2</sup> La Direction émet des directives concernant la collecte de fonds, le parrainage et d'autres formes de collaboration avec le secteur privé.
 
-###### Art. 30 Temps hebdomadaire d'enseignement (art. 18 al. 4 LS)
+###### Art. 30 Temps hebdomadaire d'enseignement (art. 18 al. 4 LS[^26])
 
 <sup>1</sup> L'horaire hebdomadaire compte les unités d'enseignement suivantes, de cinquante minutes:
 
@@ -337,7 +337,7 @@ Arrête:
 
 <sup>4</sup> En cas de vacance dans l'horaire, les élèves restent sous la responsabilité et la surveillance de l'école.
 
-###### Art. 33 Activités scolaires (art. 10 al. 2 à 6 LS)
+###### Art. 33 Activités scolaires (art. 10 al. 2 à 6 LS[^27])
 
 <sup>1</sup> L'enseignement peut être organisé, durant dix jours de classe au maximum par année scolaire, sous forme notamment d'excursions, de courses d'école, de classes vertes, de semaines thématiques, de voyages d'étude, de camps, de journées sportives ou culturelles. Ces activités doivent poursuivre des objectifs en lien avec les plans d'études.
 
@@ -357,7 +357,7 @@ Arrête:
 
 <sup>2</sup> Les directions d'établissement soumettent la liste des cours facultatifs pour approbation à l'inspecteur ou à l'inspectrice scolaire.
 
-###### Art. 35 Demi-jours de congé hebdomadaire à l'école primaire (art. 20 al. 1 LS)
+###### Art. 35 Demi-jours de congé hebdomadaire à l'école primaire (art. 20 al. 1 LS[^28])
 
 <sup>1</sup> En plus du mercredi après-midi, le nombre de demi-jours de congé hebdomadaire est le suivant:
 
@@ -370,7 +370,7 @@ Arrête:
 
 <sup>3</sup> Dans les classes à petit effectif, l'enseignement alterné peut être supprimé sur décision de l'inspecteur ou de l'inspectrice scolaire.
 
-###### Art. 36 Congé à une classe, à un établissement ou à un cercle scolaire (art. 21 LS)
+###### Art. 36 Congé à une classe, à un établissement ou à un cercle scolaire (art. 21 LS[^29])
 
 <sup>1</sup> L'inspecteur ou l'inspectrice scolaire peut octroyer à une classe, à un établissement ou à un cercle scolaire un congé d'un jour au maximum par année scolaire, lorsque des circonstances exceptionnelles le justifient.
 
@@ -380,7 +380,7 @@ Arrête:
 
 <sup>4</sup> Les parents et les communes sont informés au plus tôt de la mise en congé des élèves.
 
-###### Art. 36a Jours joker (art. 21 al.2 LS)
+###### Art. 36a Jours joker (art. 21 al.2 LS[^30])
 
 <sup>1</sup> Les jours joker ne peuvent pas être utilisés le premier jour d'école de l'année scolaire, lors des activités scolaires définies à l'article 33 et durant les jours de tests de référence cantonale, intercantonale ou internationale.
 
@@ -394,7 +394,7 @@ Arrête:
 
 <sup>6</sup> Les parents sont responsables des congés qu'ils sollicitent pour leurs enfants et assument le suivi des programmes. A la demande de l'école, les élèves rattrapent la matière et les évaluations manquées.
 
-###### Art. 37 Congé à un ou une élève (art. 21 LS) – Principes
+###### Art. 37 Congé à un ou une élève (art. 21 LS[^31]) – Principes
 
 <sup>1</sup> Un congé peut être octroyé à un ou une élève pour des motifs justifiés. Sont seuls pris en considération les motifs dûment attestés pouvant exceptionnellement l'emporter sur l'obligation de fréquenter l'école tels que:
 
@@ -405,7 +405,7 @@ Arrête:
 
 <sup>2</sup> …
 
-###### Art. 38 Congé à un ou une élève (art. 21 LS) – Procédure
+###### Art. 38 Congé à un ou une élève (art. 21 LS[^32]) – Procédure
 
 <sup>1</sup> La demande de congé est présentée par écrit suffisamment à l'avance, à tout le moins dès que le motif est connu, à la direction d'établissement. Elle est motivée, le cas échéant, avec une pièce justificative, et signée des parents.
 
@@ -449,7 +449,7 @@ Arrête:
 
 <sup>2</sup> Cette mesure ne peut être décidée qu'une seule fois au cours de la scolarité obligatoire.
 
-###### Art. 40 Absences imputables aux parents (art. 32 LS)
+###### Art. 40 Absences imputables aux parents (art. 32 LS[^33])
 
 <sup>1</sup> Lorsqu'une absence illégitime ou des arrivées tardives et répétées d'un ou d'une élève sont dues au fait des parents ou lorsqu'un congé a été obtenu sur la base de fausses déclarations, la direction d'établissement dénonce les parents à la préfecture.
 
@@ -461,17 +461,17 @@ Arrête:
 
 <sup>1</sup> Les enseignants et enseignantes contrôlent les absences des élèves en classe et les inscrivent selon les modalités fixées par la Direction.
 
-###### Art. 42 Enseignement religieux confessionnel (art. 23 LS)
+###### Art. 42 Enseignement religieux confessionnel (art. 23 LS[^34])
 
 <sup>1</sup> La Direction détermine le nombre d'unités réservé à l'enseignement religieux confessionnel, après avoir pris l'avis des Eglises et des communautés religieuses reconnues.
 
-<sup>2</sup> A la demande des autorités ecclésiastiques compétentes, la direction d'établissement accorde aux élèves qui souhaitent se préparer aux actes cultuels importants jusqu'à deux jours de congé par acte, choisis d'un commun accord.
+<sup>2</sup> A la demande des autorités ecclésiastiques compétentes, la direction d'établissement accorde aux élèves qui souhaitent se préparer aux actes culturels importants jusqu'à deux jours de congé par acte, choisis d'un commun accord.
 
 <sup>3</sup> La déclaration écrite des parents selon laquelle leur enfant ne suivra pas le cours d'enseignement religieux confessionnel est adressée, avant le début de l'année scolaire, à la direction d'établissement. Les élèves âgés de 16 ans révolus peuvent agir par eux-mêmes.
 
 <sup>4</sup> Les élèves dispensés restent sous la responsabilité et la surveillance de l'école.
 
-###### Art. 43 Projets pédagogiques (art. 24 LS)
+###### Art. 43 Projets pédagogiques (art. 24 LS[^35])
 
 <sup>1</sup> Est considéré comme projet pédagogique un projet dont les buts sont en adéquation avec les objectifs des plans d'études et qui concourt à les faire atteindre ou qui servent au développement de l'école sur le plan organisationnel, pédagogique, didactique ou éducatif. Le projet peut concerner un groupe d'élèves, un établissement, une région ou l'ensemble du canton.
 
@@ -481,11 +481,11 @@ Arrête:
 
 <sup>4</sup> Les communes sont consultées au préalable lorsque le projet touche à l'organisation et au fonctionnement de leur cercle scolaire.
 
-###### Art. 44 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire a) Effectifs des 1H et 2H
+###### Art. 44 Effectifs des classes (art. 26 et 27 LS[^36]) – Ecole primaire a) Effectifs des 1H et 2H
 
 <sup>1</sup> Les élèves en 1H et 2H sont regroupés dans une même classe.
 
-<sup>2</sup> Le nombre de classes de chaque cercle scolaire ou établissement au sens de l'article 50 al. 3 de la loi scolaire est établi en fonction du nombre total d'élèves de 1H et 2H comme il suit:
+<sup>2</sup> Le nombre de classes de chaque cercle scolaire ou établissement au sens de l'article 50 al. 3 de la loi scolaire[^37] est établi en fonction du nombre total d'élèves de 1H et 2H comme il suit:
 
 | Nombre d'élèves | Nombre de classes |
 |---|---|
@@ -503,9 +503,9 @@ Arrête:
 
 <sup>3</sup> Chaque élève au bénéfice d'une mesure d'aide renforcée de pédagogie spécialisée et intégré-e en classe ordinaire compte pour trois élèves dans le cercle scolaire ou dans l'établissement.
 
-###### Art. 45 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire b) Effectifs des 3H à 8H
+###### Art. 45 Effectifs des classes (art. 26 et 27 LS[^38]) – Ecole primaire b) Effectifs des 3H à 8H
 
-<sup>1</sup> Le nombre de classes de chaque cercle scolaire ou établissement au sens de l'article 50 al. 3 de la loi scolaire est établi en fonction du nombre total d'élèves de la 3H à la 8H.
+<sup>1</sup> Le nombre de classes de chaque cercle scolaire ou établissement au sens de l'article 50 al. 3 de la loi scolaire[^39] est établi en fonction du nombre total d'élèves de la 3H à la 8H.
 
 <sup>2</sup> Le nombre de classes est déterminé comme il suit:
 
@@ -565,7 +565,7 @@ Arrête:
 | de 12 à 22 élèves | 2 classes |
 | ... |  |
 
-###### Art. 46 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire c) Commission des effectifs scolaires primaires
+###### Art. 46 Effectifs des classes (art. 26 et 27 LS[^40]) – Ecole primaire c) Commission des effectifs scolaires primaires
 
 <sup>1</sup> En application des articles 53 al. 1 et 2 et 54, il peut être dérogé aux effectifs fixés aux articles 44 et 45 sur la base d'objectifs fixés par le Conseil d'Etat. La Direction prend alors l'avis de la commission des effectifs scolaires.
 
@@ -575,13 +575,13 @@ Arrête:
 
 <sup>4</sup> Si les objectifs fixés par le Conseil d'Etat ne peuvent être raisonnablement atteints, la Direction en informe le Conseil d'Etat.
 
-###### Art. 47 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire d) Répartition des classes primaires
+###### Art. 47 Effectifs des classes (art. 26 et 27 LS[^41]) – Ecole primaire d) Répartition des classes primaires
 
 <sup>1</sup> La direction d'établissement répartit les classes par année d'enseignement en fonction du nombre de classes attribué au cercle scolaire ou à l'établissement. Elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
 
 <sup>2</sup> Les classes sont attribuées aux enseignants et enseignantes par la direction d'établissement.
 
-###### Art. 48 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation a) Effectifs des types de classes
+###### Art. 48 Effectifs des classes (art. 26 et 27 LS[^42]) – Ecole du cycle d'orientation a) Effectifs des types de classes
 
 <sup>1</sup> Une classe prégymnasiale doit comprendre au minimum 15 élèves et au maximum 29 élèves. Le nombre de classes est déterminé comme il suit:
 
@@ -620,13 +620,13 @@ Arrête:
 
 <sup>5</sup> Chaque élève au bénéfice d'une mesure d'aide renforcée de pédagogie spécialisée et intégré-e en classe ordinaire compte pour trois élèves dans sa classe.
 
-###### Art. 49 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation b) Cours à option et cours facultatifs à l'école du cycle d'orientation
+###### Art. 49 Effectifs des classes (art. 26 et 27 LS[^43]) – Ecole du cycle d'orientation b) Cours à option et cours facultatifs à l'école du cycle d'orientation
 
 <sup>1</sup> Un cours à option ou un cours facultatif doit comprendre au moins 8 élèves.
 
 <sup>2</sup> Lorsque des circonstances particulières le justifient, la Direction peut déroger à cette limite.
 
-###### Art. 50 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation c) Répartition des classes du cycle d'orientation
+###### Art. 50 Effectifs des classes (art. 26 et 27 LS[^44]) – Ecole du cycle d'orientation c) Répartition des classes du cycle d'orientation
 
 <sup>1</sup> La direction d'établissement répartit les classes par année d'enseignement en fonction du nombre de classes attribué à l'établissement. Elle répartit également les élèves dans les classes et les classes dans les locaux scolaires. Ces répartitions sont soumises pour approbation aux communes et à l'inspecteur ou à l'inspectrice scolaire.
 
@@ -642,7 +642,7 @@ Arrête:
 
 <sup>1</sup> Les communes tiennent la statistique des effectifs scolaires, surveillent leur évolution et en prévoient les conséquences en termes d'ouverture et de fermeture de classes en collaboration avec la direction d'établissement.
 
-###### Art. 53 Ouverture et fermeture d'une classe (art. 27 LS)
+###### Art. 53 Ouverture et fermeture d'une classe (art. 27 LS[^45])
 
 <sup>1</sup> L'ouverture ou la fermeture d'une classe est décidée sur la base des effectifs arrêtés au 15 mai selon les articles 44 à 51.
 
@@ -650,7 +650,7 @@ Arrête:
 
 <sup>3</sup> Exceptionnellement, la Direction peut décider de l'ouverture d'une classe après le 15 mai, notamment en raison d'un flux migratoire important.
 
-###### Art. 54 Maintien d'une classe (art. 27 LS)
+###### Art. 54 Maintien d'une classe (art. 27 LS[^46])
 
 <sup>1</sup> Une classe peut être maintenue malgré un effectif inférieur à celui qui était prévu:
 
@@ -659,11 +659,11 @@ Arrête:
 - c) à l'école primaire, lorsque sa fermeture impliquerait la création de classes à plus de deux années successives;
 - d) à l'école du cycle d'orientation, lorsqu'elle est la seule de ce type.
 
-<sup>2</sup> Est en outre réservé l'article 27 al. 3 de la loi scolaire.
+<sup>2</sup> Est en outre réservé l'article 27 al. 3 de la loi scolaire[^47].
 
 # 3 Parents
 
-###### Art. 55 Information des parents (art. 30 LS)
+###### Art. 55 Information des parents (art. 30 LS[^48])
 
 <sup>1</sup> Les parents sont régulièrement informés du parcours scolaire de leur enfant au travers d'entretiens individuels et du bulletin scolaire. D'autres moyens d'information peuvent faire le lien entre l'école et les parents.
 
@@ -671,13 +671,13 @@ Arrête:
 
 <sup>3</sup> Les parents sont représentés dans les conseils de parents.
 
-###### Art. 56 Interprétariat (art. 30 LS)
+###### Art. 56 Interprétariat (art. 30 LS[^49])
 
 <sup>1</sup> Lorsque la communication avec des parents allophones établis dans le canton en principe depuis moins de deux ans ou avec des parents atteints de surdité s'avère insuffisante, les établissements peuvent faire appel à des interprètes interculturels ou en langue des signes.
 
 <sup>2</sup> La Direction, en collaboration avec les communes, désigne les partenaires habilités à l'interprétariat et fixe avec elles les modalités du contrat de prestation.
 
-###### Art. 57 Collaboration entre l'école et les parents (art. 30 LS)
+###### Art. 57 Collaboration entre l'école et les parents (art. 30 LS[^50])
 
 <sup>1</sup> Les parents encouragent et soutiennent leur enfant dans ses apprentissages en créant un environnement propice au travail scolaire et en veillant à ce que ses occupations en dehors de l'école ne nuisent pas à son travail scolaire.
 
@@ -695,13 +695,13 @@ Arrête:
 
 <sup>8</sup> En cas de difficulté de collaboration, la direction d'établissement ou les parents peuvent exiger un entretien.
 
-###### Art. 58 Conseil des parents (art. 31 LS) – Rôle
+###### Art. 58 Conseil des parents (art. 31 LS[^51]) – Rôle
 
 <sup>1</sup> Le conseil des parents permet l'échange d'informations et le débat de propositions entre les parents, l'établissement et les communes. Il défend les préoccupations des parents et l'intérêt des élèves en général. Le conseil des parents n'est informé ni ne traite d'aucune situation individuelle.
 
 <sup>2</sup> Le conseil des parents peut remplir des tâches en lien avec la vie de l'établissement. Il peut, après concertation avec la direction d'établissement, organiser différentes actions ou activités auxquelles il participe.
 
-###### Art. 59 Conseil des parents (art. 31 LS) – Constitution
+###### Art. 59 Conseil des parents (art. 31 LS[^52]) – Constitution
 
 <sup>1</sup> Les communes, en collaboration avec la direction d'établissement, constituent le conseil des parents. Le règlement scolaire communal fixe notamment le nombre de membres, le mode de désignation ainsi que les règles générales d'organisation et de fonctionnement.
 
@@ -709,11 +709,11 @@ Arrête:
 
 <sup>3</sup> Les communes peuvent démettre une personne qui nuit au fonctionnement ou à l'image du conseil des parents ou de l'école. Sauf cas grave, cette décision est précédée d'un avertissement.
 
-###### Art. 60 Conseil des parents (art. 31 LS) – Réunions
+###### Art. 60 Conseil des parents (art. 31 LS[^53]) – Réunions
 
 <sup>1</sup> Le conseil des parents se réunit au moins deux fois par année scolaire. Les réunions du conseil ne sont pas publiques.
 
-###### Art. 61 Conseil des parents (art. 31 LS) – Information du public
+###### Art. 61 Conseil des parents (art. 31 LS[^54]) – Information du public
 
 <sup>1</sup> La présidence est la porte-parole du conseil. Elle est compétente pour traiter, conformément à la législation cantonale y relative, les demandes d'accès aux documents du conseil.
 
@@ -723,13 +723,13 @@ Arrête:
 
 ## 4.1 Droits et obligations des élèves
 
-###### Art. 62 Egalité des droits entre garçons et filles (art. 33 al. 2 LS)
+###### Art. 62 Egalité des droits entre garçons et filles (art. 33 al. 2 LS[^55])
 
 <sup>1</sup> Les garçons et les filles reçoivent un enseignement identique et suivent les mêmes cours obligatoires dispensés dans des classes mixtes.
 
 <sup>2</sup> L'enseignement de l'éducation physique et sportive peut être donné séparément aux garçons et aux filles.
 
-###### Art. 63 Droits (art. 33 LS)
+###### Art. 63 Droits (art. 33 LS[^56])
 
 <sup>1</sup> Les élèves sont informés et associés à la vie générale de la classe et de l'établissement, et possibilité leur est donnée d'exprimer leur avis et d'émettre des propositions. Les modalités de participation à la vie scolaire sont définies dans le règlement d'établissement.
 
@@ -737,7 +737,7 @@ Arrête:
 
 <sup>3</sup> Pour que l'élève soit impliqué-e dans ses apprentissages, il ou elle participe en principe aux entretiens entre l'école et ses parents.
 
-###### Art. 64 Obligations (art. 34 LS)
+###### Art. 64 Obligations (art. 34 LS[^57])
 
 <sup>1</sup> Les élèves fréquentent l'école aux horaires établis.
 
@@ -787,7 +787,7 @@ Arrête:
 
 <sup>6</sup> Les parents sont informés à l'avance lorsque leur enfant est retenu-e en dehors du temps scolaire.
 
-###### Art. 68 Sanctions disciplinaires (art. 39 LS)
+###### Art. 68 Sanctions disciplinaires (art. 39 LS[^58])
 
 <sup>1</sup> Sont de la compétence de la direction d'établissement les sanctions suivantes:
 
@@ -838,7 +838,7 @@ Arrête:
 
 <sup>4</sup> La direction d'établissement peut demander la collaboration de l'autorité de protection de l'enfant.
 
-## 4.2 Evaluation du travail scolaire (art. 37 et 38 LS)
+## 4.2 Evaluation du travail scolaire (art. 37 et 38 LS[^59])
 
 ###### Art. 72 Buts de l'évaluation
 
@@ -882,7 +882,7 @@ Arrête:
 
 <sup>5</sup> La signification des appréciations et des notes est précisée dans des directives de la Direction.
 
-###### Art. 76 Tests de référence (art. 37 al. 2 LS)
+###### Art. 76 Tests de référence (art. 37 al. 2 LS[^60])
 
 <sup>1</sup> Des tests de référence passés simultanément par tout ou partie des élèves ont lieu au cours de leur scolarité. Ces tests peuvent être de portée cantonale, intercantonale ou internationale.
 
@@ -918,7 +918,7 @@ Arrête:
 
 <sup>6</sup> Le bulletin scolaire est conservé à l'école, puis est remis à l'élève au terme de sa scolarité obligatoire.
 
-###### Art. 80 Passage de l'école primaire à l'école du cycle d'orientation (art. 9 al. 2 LS)
+###### Art. 80 Passage de l'école primaire à l'école du cycle d'orientation (art. 9 al. 2 LS[^61])
 
 <sup>1</sup> Une procédure de passage de l'école primaire à l'école du cycle d'orientation détermine le type de classe assurant l'encadrement pédagogique le mieux approprié aux connaissances et compétences de l'élève.
 
@@ -932,7 +932,7 @@ Arrête:
 
 <sup>6</sup> La préorientation des élèves provenant d'autres cantons, de l'étranger ou de l'enseignement privé est décidée par la direction d'établissement.
 
-###### Art. 81 Changement de type de classe (art. 9 al. 3 LS)
+###### Art. 81 Changement de type de classe (art. 9 al. 3 LS[^62])
 
 <sup>1</sup> Un changement de type de classe peut être effectué dans la mesure où le travail scolaire, les connaissances et les compétences de l'élève le justifient.
 
@@ -944,14 +944,14 @@ Arrête:
 
 <sup>5</sup> La Direction fixe les conditions d'un changement de type de classe.
 
-###### Art. 82 Orientation continue (art. 9 al. 3 LS)
+###### Art. 82 Orientation continue (art. 9 al. 3 LS[^63])
 
 <sup>1</sup> L'orientation continue des élèves est favorisée:
 
 - a) par une concertation régulière entre la direction d'établissement, le corps enseignant, les parents et l'élève; d'autres professionnel-le-s intervenant auprès de l'élève peuvent être amenés à collaborer;
 - b) par une information des élèves et des parents sur les conditions d'un changement de type de classe ainsi que sur les possibilités de formation, de leurs conditions d'accès et des débouchés qu'elles permettent.
 
-## 4.3 Mesures de soutien (art. 35 LS)
+## 4.3 Mesures de soutien (art. 35 LS[^64])
 
 ###### Art. 83 Procédure d'octroi des mesures ordinaires
 
@@ -1123,7 +1123,7 @@ Arrête:
 
 <sup>1</sup> En application de la législation sur la protection de l'enfant, le corps enseignant et le personnel socio-éducatif informent la direction d'établissement lorsque des indices concrets existent que l'intégrité physique, psychique ou sexuelle de l'élève est menacée. La direction d'établissement avise l'autorité de protection de l'enfant et en informe l'inspecteur ou l'inspectrice scolaire.
 
-## 4.4 Traitement des données personnelles des élèves (art. 43 LS)
+## 4.4 Traitement des données personnelles des élèves (art. 43 LS[^65])
 
 ###### Art. 103 Contenus des banques de données ou fichiers d'élèves
 
@@ -1177,13 +1177,13 @@ Arrête:
 - d) le rôle ou la fonction;
 - e) l'établissement scolaire, la voie de formation et le degré;
 - f) le canton de domicile;
-- g) l'identificateur technique (NAVS 13).
+- g) l'identificateur technique (NAVS13).
 
 ###### Art. 107 Communication dans un cas d'espèce
 
 <sup>1</sup> Les directions d'établissement peuvent communiquer, dans un cas d'espèce, des données personnelles d'un ou d'une élève, sans le consentement des personnes concernées, si le ou la destinataire exerce une tâche publique qui sert l'intérêt de l'enfant et que les données communiquées lui soient absolument nécessaires pour l'accomplissement de sa fonction.
 
-<sup>2</sup> Sont réservés les obligations particulières de garder le secret (art. 42 LS) ainsi que les principes régissant le traitement de données personnelles selon la législation y relative.
+<sup>2</sup> Sont réservés les obligations particulières de garder le secret (art. 42 LS[^66]) ainsi que les principes régissant le traitement de données personnelles selon la législation y relative.
 
 ###### Art. 108 Conservation, archivage et destruction des données
 
@@ -1209,7 +1209,7 @@ Arrête:
 
 # 5 Autorités scolaires
 
-## 5.1 Directions d'établissement (art. 50, 51, 54 et 55 LS)
+## 5.1 Directions d'établissement (art. 50, 51, 54 et 55 LS[^67])
 
 ###### Art. 110 Directeurs ou directrices – Statut
 
@@ -1259,7 +1259,7 @@ Arrête:
 
 <sup>1</sup> Les adjoints et adjointes de direction ne peuvent assumer la fonction de conseiller ou conseillère communal-e responsable des écoles dans leur cercle scolaire d'engagement.
 
-## 5.2 Inspecteurs et inspectrices scolaires (art. 52 à 55 LS)
+## 5.2 Inspecteurs et inspectrices scolaires (art. 52 à 55 LS[^68])
 
 ###### Art. 118 Statut
 
@@ -1281,7 +1281,7 @@ Arrête:
 
 # 6 Attributions des communes et organisation des cercles scolaires
 
-###### Art. 121 Regroupement des locaux et installations scolaires (art. 57 al. 2 let. b LS)
+###### Art. 121 Regroupement des locaux et installations scolaires (art. 57 al. 2 let. b LS[^69])
 
 <sup>1</sup> Dans la mesure du possible, les communes regroupent les locaux et installations scolaires de manière à éviter aux élèves des déplacements durant le temps consacré à l'enseignement.
 
@@ -1289,13 +1289,13 @@ Arrête:
 
 <sup>1</sup> Les communes définissent, en collaboration avec la direction d'établissement, le périmètre de chaque établissement dans le règlement scolaire communal. Ce périmètre délimite l'aire dans laquelle les élèves sont placés sous la responsabilité de l'école durant le temps scolaire.
 
-###### Art. 123 Etat des locaux et installations scolaires (art. 41 al. 3 LS)
+###### Art. 123 Etat des locaux et installations scolaires (art. 41 al. 3 LS[^70])
 
-<sup>1</sup> Les communes contrôlent régulièrement si l'état des locaux et des installations scolaires répond aux exigences de l'article 41 al. 3 de la loi scolaire et en informent la direction d'établissement.
+<sup>1</sup> Les communes contrôlent régulièrement si l'état des locaux et des installations scolaires répond aux exigences de l'article 41 al. 3 de la loi scolaire[^71] et en informent la direction d'établissement.
 
 <sup>2</sup> La direction d'établissement signale toute insuffisance aux communes et peut requérir au besoin l'intervention de la Direction.
 
-###### Art. 124 Accès aux locaux et installations scolaires (art. 94 LS)
+###### Art. 124 Accès aux locaux et installations scolaires (art. 94 LS[^72])
 
 <sup>1</sup> L'accès aux locaux et installations scolaires durant le temps scolaire est réservé aux élèves, au personnel de l'établissement et aux autres personnes dûment légitimées.
 
@@ -1317,13 +1317,13 @@ Arrête:
 
 <sup>2</sup> Cette prestation peut faire l'objet d'une participation financière des parents. Les communes indiquent, le cas échéant, dans leur règlement scolaire le montant maximal pouvant être facturé aux parents.
 
-###### Art. 128 Personnel administratif et technique (art. 57 al. 2 let. c LS)
+###### Art. 128 Personnel administratif et technique (art. 57 al. 2 let. c LS[^73])
 
 <sup>1</sup> Le personnel administratif et technique est engagé par les communes. Ces dernières fixent son cahier des charges après consultation de la direction d'établissement. La direction d'établissement et le personnel administratif et technique travaillent en étroite collaboration.
 
 # 7 Services de logopédie, psychologie et psychomotricité
 
-###### Art. 129 Reconnaissance des services de logopédie, psychologie et psychomotricité (art. 63 et 65 LS)
+###### Art. 129 Reconnaissance des services de logopédie, psychologie et psychomotricité (art. 63 et 65 LS[^74])
 
 <sup>1</sup> L'octroi de la subvention de l'Etat est subordonné à une décision de reconnaissance, par la Direction, du service de logopédie, psychologie et psychomotricité.
 
@@ -1346,13 +1346,13 @@ Arrête:
 - d) elle établit des statistiques dans les domaines de la logopédie, de la psychologie et de la psychomotricité;
 - e) elle favorise la collaboration entre les services de logopédie, psychologie et psychomotricité des communes et les services de logopédie, psychologie et psychomotricité des écoles spécialisées.
 
-###### Art. 131 Recours aux services (art. 64 LS)
+###### Art. 131 Recours aux services (art. 64 LS[^75])
 
 <sup>1</sup> Pour avoir recours aux services de logopédie, psychologie et psychomotricité, les parents, si possible en collaboration avec l'enseignant ou l'enseignante, adressent une demande à la direction desdits services. Le cas échéant, ils peuvent bénéficier des conseils des professionnel-le-s intervenant auprès de l'élève pour formuler leur demande.
 
 <sup>2</sup> La direction des services de logopédie, psychologie et psychomotricité informe la direction d'établissement de sa décision.
 
-###### Art. 132 Subvention de l'Etat (art. 65 LS)
+###### Art. 132 Subvention de l'Etat (art. 65 LS[^76])
 
 <sup>1</sup> Les services reconnus établissent le décompte, au 31 décembre, des frais de logopédie, psychologie et psychomotricité ainsi que des prestations de tiers y relatives pour l'année civile écoulée.
 
@@ -1362,7 +1362,7 @@ Arrête:
 
 # 8 Financement de l'école
 
-###### Art. 133 Frais des moyens d'enseignement et des fournitures scolaires (art. 22 al. 2, 66 al. 2 et 71 al. 2 LS)
+###### Art. 133 Frais des moyens d'enseignement et des fournitures scolaires (art. 22 al. 2, 66 al. 2 et 71 al. 2 LS[^77])
 
 <sup>1</sup> La Direction établit annuellement et par degré d'enseignement la liste des moyens d'enseignement reconnus et des fournitures scolaires.
 
@@ -1374,7 +1374,7 @@ Arrête:
 
 <sup>5</sup> Les moyens d'enseignement et les fournitures scolaires peuvent être facturés aux parents dans la mesure où leur enfant les perd ou n'en prend pas normalement soin.
 
-###### Art. 134 Frais de traitement du corps enseignant et du personnel socio-éducatif (art. 67 al. 1 let. a, b et c et 72 al. 1 let. a, b et c LS)
+###### Art. 134 Frais de traitement du corps enseignant et du personnel socio-éducatif (art. 67 al. 1 let. a, b et c et 72 al. 1 let. a, b et c LS[^78])
 
 <sup>1</sup> Les frais de traitement comprennent:
 
@@ -1394,7 +1394,7 @@ Arrête:
 - d) les allocations pour perte de gain en cas de maternité;
 - e) la part au produit de la taxe CO<sub>2</sub>.
 
-###### Art. 135 Charges relatives aux frais de traitement (art. 67 al. 1 let. a, b et c et 72 al. 1 let. a, b et c LS)
+###### Art. 135 Charges relatives aux frais de traitement (art. 67 al. 1 let. a, b et c et 72 al. 1 let. a, b et c LS[^79])
 
 <sup>1</sup> Les charges relatives aux frais de traitement comprennent:
 
@@ -1409,7 +1409,7 @@ Arrête:
 - i) les frais administratifs relatifs à l'assurance-vieillesse et survivants, à l'assurance-invalidité et aux allocations pour perte de gain;
 - j) les frais administratifs relatifs au paiement et à la récupération des frais de traitement.
 
-###### Art. 136 Indemnités de déplacement (art. 67 al. 1 let. d LS)
+###### Art. 136 Indemnités de déplacement (art. 67 al. 1 let. d LS[^80])
 
 <sup>1</sup> Le corps enseignant ou le personnel socio-éducatif itinérants est le personnel dont la fonction est instituée par la Direction comme fonction unique, obligeant toutefois à l'exercer dans plusieurs établissements.
 
@@ -1419,7 +1419,7 @@ Arrête:
 
 <sup>1</sup> Le coût moyen cantonal d'une classe est égal au total des frais de traitement et des charges y relatives du corps enseignant et du personnel socio-éducatif, divisé par le nombre de classes.
 
-###### Art. 138 Procédure (art. 68 et 69 al. 2 LS)
+###### Art. 138 Procédure (art. 68 et 69 al. 2 LS[^81])
 
 <sup>1</sup> A l'école primaire, le décompte des frais incombant à chaque commune est établi sur la base du chiffre de la population dite légale publié l'année précédant l'année de décompte.
 
@@ -1427,9 +1427,9 @@ Arrête:
 
 # 9 Enseignement privé
 
-## 9.1 Ecoles privées (art. 76 à 80 LS)
+## 9.1 Ecoles privées (art. 76 à 80 LS[^82])
 
-###### Art. 139 Autorisation (art. 76 LS)
+###### Art. 139 Autorisation (art. 76 LS[^83])
 
 <sup>1</sup> La demande d'autorisation pour l'ouverture d'une école privée doit être déposée au plus tard le 31 décembre pour l'année scolaire suivante. Elle doit comprendre notamment les éléments suivants:
 
@@ -1451,7 +1451,7 @@ Arrête:
 
 <sup>1</sup> L'école privée qui admet ou renvoie un ou une élève soumis-e à l'obligation scolaire en informe la commune de domicile ou de résidence habituelle de l'élève.
 
-###### Art. 142 Atteinte des objectifs d'apprentissage (art. 76 al. 2 let. c LS)
+###### Art. 142 Atteinte des objectifs d'apprentissage (art. 76 al. 2 let. c LS[^84])
 
 <sup>1</sup> La Direction vérifie au moins une fois par année si la formation dispensée permet l'atteinte des objectifs fixés par les plans d'études en vigueur à l'école publique.
 
@@ -1463,9 +1463,9 @@ Arrête:
 
 <sup>1</sup> Les écoles privées sont soumises à l'article 126 sur les mesures de sécurité. Les obligations qui y sont mentionnées relèvent de la responsabilité de l'école privée.
 
-## 9.2 Enseignement à domicile (art. 81 à 85 LS)
+## 9.2 Enseignement à domicile (art. 81 à 85 LS[^85])
 
-###### Art. 144 Autorisation (art. 81 LS)
+###### Art. 144 Autorisation (art. 81 LS[^86])
 
 <sup>1</sup> La demande d'autorisation d'enseignement à domicile doit notamment comprendre les éléments suivants:
 
@@ -1480,7 +1480,7 @@ Arrête:
 
 <sup>4</sup> Les parents sont responsables de l'enseignement dispensé à leurs enfants.
 
-###### Art. 145 Atteinte des objectifs d'apprentissage (art. 81 al. 4 LS)
+###### Art. 145 Atteinte des objectifs d'apprentissage (art. 81 al. 4 LS[^87])
 
 <sup>1</sup> L'article 142 s'applique par analogie.
 
@@ -1496,7 +1496,7 @@ Arrête:
 - d) le résultat d'une évaluation, y compris l'attribution de la note la plus basse, à moins qu'il ne constitue le fondement direct d'une promotion ou d'une orientation scolaire (art. 70 et 75);
 - e) l'attribution ou le changement de classe à l'intérieur d'un établissement.
 
-###### Art. 147 Procédure de réclamation (art. 86 LS)
+###### Art. 147 Procédure de réclamation (art. 86 LS[^88])
 
 <sup>1</sup> La réclamation contient un bref exposé des faits et des motifs ainsi que l'énoncé des conclusions.
 
@@ -1506,11 +1506,11 @@ Arrête:
 
 <sup>4</sup> La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
 
-###### Art. 148 Décisions prises sur délégation (art. 87 LS)
+###### Art. 148 Décisions prises sur délégation (art. 87 LS[^89])
 
-<sup>1</sup> Les décisions des adjoints et adjointes de direction qui affectent ou peuvent affecter le statut de l'élève sont susceptibles de recours à la Direction conformément à l'article 87 de la loi scolaire.
+<sup>1</sup> Les décisions des adjoints et adjointes de direction qui affectent ou peuvent affecter le statut de l'élève sont susceptibles de recours à la Direction conformément à l'article 87 de la loi scolaire[^90].
 
-###### Art. 149 Plainte des parents (art. 88 LS) – Autorités compétentes
+###### Art. 149 Plainte des parents (art. 88 LS[^91]) – Autorités compétentes
 
 <sup>1</sup> Les autorités de plainte sont:
 
@@ -1520,7 +1520,7 @@ Arrête:
 
 <sup>2</sup> La Direction est l'autorité de recours contre la décision de l'autorité scolaire qui déclare la plainte irrecevable ou mal fondée ou qui met des frais de procédure à la charge du plaignant ou de la plaignante.
 
-###### Art. 150 Plainte des parents (art. 88 LS) – Procédure
+###### Art. 150 Plainte des parents (art. 88 LS[^92]) – Procédure
 
 <sup>1</sup> La plainte est déposée par écrit, datée et signée, auprès de l'autorité compétente. Elle contient un bref exposé des faits et des motifs.
 
@@ -1528,11 +1528,11 @@ Arrête:
 
 <sup>3</sup> La décision sur plainte est rendue par écrit; elle est brièvement motivée.
 
-###### Art. 151 Plainte des parents (art. 88 LS) – Frais de procédure
+###### Art. 151 Plainte des parents (art. 88 LS[^93]) – Frais de procédure
 
 <sup>1</sup> Constituent des frais de procédure les dépenses occasionnées spécialement par l'instruction de la plainte, notamment les frais causés par l'administration de preuves, les indemnités de déplacement et les honoraires de tiers.
 
-###### Art. 152 Réclamation en matière de financement (art. 91 LS)
+###### Art. 152 Réclamation en matière de financement (art. 91 LS[^94])
 
 <sup>1</sup> La réclamation contre une décision en matière de financement contient un exposé des faits, des motifs et moyens de preuve ainsi que l'énoncé des conclusions.
 
@@ -1540,21 +1540,21 @@ Arrête:
 
 <sup>3</sup> La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
 
-###### Art. 153 Décisions concernant l'organisation et le fonctionnement des cercles scolaires (art. 92 al. 2 LS)
+###### Art. 153 Décisions concernant l'organisation et le fonctionnement des cercles scolaires (art. 92 al. 2 LS[^95])
 
 <sup>1</sup> Sont des décisions concernant l'organisation et le fonctionnement des cercles scolaires:
 
 - a) l'ouverture, la fermeture ou le maintien de classes (art. 52 à 54);
-- b) la dérogation aux conditions d'un cercle scolaire (art. 59 al. 2 LS);
-- c) l'autorisation de collaborer avec des communes d'autres cantons pour la formation d'un cercle scolaire (art. 59 al. 3 LS);
-- d) la constitution imposée d'un cercle scolaire (art. 60 al. 2 LS);
-- e) la ratification des limites géographiques des établissements d'un cercle scolaire (art. 60 al. 3 LS);
-- f) l'autorisation de conclure une entente intercommunale pour la création et la gestion d'une école du cycle d'orientation et l'approbation de la convention y relative (art. 61 al. 2 LS);
+- b) la dérogation aux conditions d'un cercle scolaire (art. 59 al. 2 LS[^96]);
+- c) l'autorisation de collaborer avec des communes d'autres cantons pour la formation d'un cercle scolaire (art. 59 al. 3 LS[^97]);
+- d) la constitution imposée d'un cercle scolaire (art. 60 al. 2 LS[^98]);
+- e) la ratification des limites géographiques des établissements d'un cercle scolaire (art. 60 al. 3 LS[^99]);
+- f) l'autorisation de conclure une entente intercommunale pour la création et la gestion d'une école du cycle d'orientation et l'approbation de la convention y relative (art. 61 al. 2 LS[^100]);
 - g) la reconnaissance des services de logopédie, psychologie et psychomotricité (art. 129).
 
 # 11 Autorités cantonales
 
-###### Art. 154 Evaluation du système scolaire (art. 96 al. 1 LS)
+###### Art. 154 Evaluation du système scolaire (art. 96 al. 1 LS[^101])
 
 <sup>1</sup> Le système scolaire fait l'objet d'une évaluation régulière qui contribue à sa qualité.
 
@@ -1785,6 +1785,7 @@ Arrête:
 | 04.07.2022 | Art. 93 | titre modifié | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 93 al. 1 | modifié | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 93 al. 5 | modifié | 01.07.2022 | 2022_087 |
+| 20.12.2022 | Art. 16 al. 1 | modifié | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
@@ -1811,6 +1812,7 @@ Arrête:
 | Art. 14 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 15 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 16 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 16 al. 1 | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 17 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 21 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 23 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
@@ -1971,3 +1973,105 @@ Arrête:
 | Art. 149 al. 1, b) | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 157 al. 1 | modifié | 18.12.2018 | 01.01.2019 | 2018_127 |
 | Art. 157 al. 1 | modifié | 14.06.2022 | 01.08.2022 | 2022_066 |
+
+[^1]: RSF 411.0.1
+[^2]: RSF 411.0.1
+[^3]: RSF 411.0.1
+[^4]: RSF 411.0.1
+[^5]: RSF 411.0.1
+[^6]: RSF 411.0.1
+[^7]: RSF 411.0.1
+[^8]: RSF 411.0.1
+[^9]: RSF 411.0.1
+[^10]: RSF 411.0.1
+[^11]: RSF 411.0.1
+[^12]: RSF 411.0.1
+[^13]: RSF 411.0.1
+[^14]: RSF 411.0.1
+[^15]: RSF 411.0.1
+[^16]: RSF 411.0.1
+[^17]: RSF 411.0.1
+[^18]: RSF 411.0.1
+[^19]: RSF 411.0.1
+[^20]: RSF 411.0.1
+[^21]: RSF 411.0.1
+[^22]: RSF 411.0.1
+[^23]: RSF 411.0.1
+[^24]: RSF 411.0.1
+[^25]: RSF 821.0.11
+[^26]: RSF 411.0.1
+[^27]: RSF 411.0.1
+[^28]: RSF 411.0.1
+[^29]: RSF 411.0.1
+[^30]: RSF 411.0.1
+[^31]: RSF 411.0.1
+[^32]: RSF 411.0.1
+[^33]: RSF 411.0.1
+[^34]: RSF 411.0.1
+[^35]: RSF 411.0.1
+[^36]: RSF 411.0.1
+[^37]: RSF 411.0.1
+[^38]: RSF 411.0.1
+[^39]: RSF 411.0.1
+[^40]: RSF 411.0.1
+[^41]: RSF 411.0.1
+[^42]: RSF 411.0.1
+[^43]: RSF 411.0.1
+[^44]: RSF 411.0.1
+[^45]: RSF 411.0.1
+[^46]: RSF 411.0.1
+[^47]: RSF 411.0.1
+[^48]: RSF 411.0.1
+[^49]: RSF 411.0.1
+[^50]: RSF 411.0.1
+[^51]: RSF 411.0.1
+[^52]: RSF 411.0.1
+[^53]: RSF 411.0.1
+[^54]: RSF 411.0.1
+[^55]: RSF 411.0.1
+[^56]: RSF 411.0.1
+[^57]: RSF 411.0.1
+[^58]: RSF 411.0.1
+[^59]: RSF 411.0.1
+[^60]: RSF 411.0.1
+[^61]: RSF 411.0.1
+[^62]: RSF 411.0.1
+[^63]: RSF 411.0.1
+[^64]: RSF 411.0.1
+[^65]: RSF 411.0.1
+[^66]: RSF 411.0.1
+[^67]: RSF 411.0.1
+[^68]: RSF 411.0.1
+[^69]: RSF 411.0.1
+[^70]: RSF 411.0.1
+[^71]: RSF 411.0.1
+[^72]: RSF 411.0.1
+[^73]: RSF 411.0.1
+[^74]: RSF 411.0.1
+[^75]: RSF 411.0.1
+[^76]: RSF 411.0.1
+[^77]: RSF 411.0.1
+[^78]: RSF 411.0.1
+[^79]: RSF 411.0.1
+[^80]: RSF 411.0.1
+[^81]: RSF 411.0.1
+[^82]: RSF 411.0.1
+[^83]: RSF 411.0.1
+[^84]: RSF 411.0.1
+[^85]: RSF 411.0.1
+[^86]: RSF 411.0.1
+[^87]: RSF 411.0.1
+[^88]: RSF 411.0.1
+[^89]: RSF 411.0.1
+[^90]: RSF 411.0.1
+[^91]: RSF 411.0.1
+[^92]: RSF 411.0.1
+[^93]: RSF 411.0.1
+[^94]: RSF 411.0.1
+[^95]: RSF 411.0.1
+[^96]: RSF 411.0.1
+[^97]: RSF 411.0.1
+[^98]: RSF 411.0.1
+[^99]: RSF 411.0.1
+[^100]: RSF 411.0.1
+[^101]: RSF 411.0.1
