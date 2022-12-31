@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/2286/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/2395/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7339"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 04.05.1986 (Stand 01.07.2022)
+Vom 04.05.1986 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -54,6 +54,12 @@ beschliesst:
 
 ###### Art. 4 \* …
 
+###### Art. 4a \* Schriftlichkeit
+
+<sup>1</sup> Wo nach diesem Gesetz Schriftlichkeit verlangt wird, ist die qualifizierte elektronische Signatur gemäss Bundesgesetz über die elektronische Signatur[^2] der eigenhändigen Unterschrift gleichgestellt.
+
+<sup>2</sup> Der Regierungsrat kann für elektronische Eingaben Erleichterungen vorsehen.
+
 ###### Art. 5 Anwendung auf Kirchen und Kirchgemeinden
 
 <sup>1</sup> Auf Verfahren der öffentlich-rechtlich anerkannten Landeskirchen und ihrer Kirchgemeinden findet dieses Gesetz nur Anwendung, wenn:
@@ -78,6 +84,12 @@ beschliesst:
 
 <sup>3</sup> Die Rechtspflegebestimmungen des Bundesrechts gehen vor.
 
+###### Art. 7a \* Plattform für die elektronische Kommunikation
+
+<sup>1</sup> Das Gesetz über die digitale Verwaltung[^3] ist auf die Verfahren nach diesem Gesetz anwendbar.
+
+<sup>2</sup> Davon ausgenommen sind die Verfahren vor dem Verwaltungsgericht, den unabhängigen Rekurskommissionen sowie den verwaltungsunabhängigen Kommissionen.
+
 # 2. Grundsätze des staatlichen Handelns
 
 ###### Art. 8 Allgemeine Grundsätze
@@ -98,6 +110,12 @@ beschliesst:
 <sup>1</sup> Die Behörde wendet das Recht von Amtes wegen an.
 
 <sup>2</sup> Der Regierungsrat und die verwaltungsgerichtlichen Behörden überprüfen von Amtes wegen oder auf Antrag vorfrageweise die Geltung und Rechtmässigkeit der im hängigen Fall anwendbaren Vorschriften. Sie wenden keine Vorschrift an, die dem Bundesrecht oder höherstehendem kantonalen Recht widerspricht.
+
+###### Art. 9a \* Führung und Weitergabe von Akten
+
+<sup>1</sup> Die Behörden führen die Akten digital und geben sie elektronisch weiter.
+
+<sup>2</sup> Ausgenommen sind Akten, die sich aus technischen oder beweisrechtlichen Gründen nicht eignen.
 
 # 3. Allgemeine Verfahrensbestimmungen und Bestimmungen für das Verfahren von Behörden, die als erste oder einzige Instanz entscheiden
 
@@ -147,7 +165,7 @@ beschliesst:
 
 <sup>2</sup> Ist der Ausstand streitig, so entscheidet darüber die vorgesetzte oder die aufsichtsführende Behörde oder, wenn es sich um den Ausstand eines Mitgliedes einer Kollegialbehörde handelt, dieses Kollegium unter Ausschluss des betroffenen Mitgliedes von der Beratung und Beschlussfassung.
 
-<sup>3</sup> Für das Verwaltungsgericht gilt Artikel 32 des Gerichtsorganisationsgesetzes[^2]. \*
+<sup>3</sup> Für das Verwaltungsgericht gilt Artikel 32 des Gerichtsorganisationsgesetzes[^4]. \*
 
 ## 3.2. Parteien und Parteistellung
 
@@ -182,6 +200,19 @@ beschliesst:
 <sup>1</sup> Eine Behörde kann den Vertreter auffordern, sich durch schriftliche Vollmacht auszuweisen. Zur Parteivertretung zugelassene Anwälte gelten als Bevollmächtigte der Parteien, für die sie handeln. \*
 
 <sup>2</sup> Solange die Partei die Vollmacht nicht widerruft, macht die Behörde ihre Mitteilungen an den Vertreter.
+
+###### Art. 18a \* Pflicht zum digitalen Verkehr
+
+<sup>1</sup> Personen, die berufsmässig handeln, und juristische Personen können den Austausch von Dokumenten mit den Behörden nur über die jeweilige Plattform für die Übermittlung elektronischer Dokumente abwickeln.
+
+<sup>2</sup> Als berufsmässig handelnde Person gilt:
+
+- a. wer nach dem kantonalen Anwaltsgesetz zur Parteivertretung vor glarnerischen Gerichten berechtigt ist;
+- b. wer bereit ist, in einer unbestimmten Vielzahl von Fällen die Vertretung zu übernehmen.
+
+<sup>3</sup> Wer zur Benutzung der jeweiligen Plattform für die Übermittlung elektronischer Dokumente verpflichtet ist und Eingaben auf Papier einreicht, dem setzt die Behörde eine angemessene Frist für die elektronische Einreichung mit der Androhung, dass die Eingabe sonst unbeachtet bleibt.
+
+<sup>4</sup> Ausgenommen sind Dokumente, die sich aus technischen oder beweisrechtlichen Gründen nicht eignen.
 
 ## 3.3. Ablauf des Verfahrens
 
@@ -258,11 +289,11 @@ beschliesst:
 
 ###### Art. 28 Form des Verfahrens und der Eingaben
 
-<sup>1</sup> Das nichtstreitige Verfahren erster Instanz kann im Rahmen dieses Gesetzes mündlich oder schriftlich durchgeführt werden.
+<sup>1</sup> Das nichtstreitige Verfahren erster Instanz kann im Rahmen dieses Gesetzes mündlich, schriftlich oder elektronisch durchgeführt werden. \*
 
 <sup>2</sup> Die übrigen Verfahren sind schriftlich, ausgenommen, wenn eine Vorschrift eine mündliche Parteiverhandlung vorschreibt oder gestattet.
 
-<sup>3</sup> Eine Eingabe ist grundsätzlich schriftlich zu machen. Ein Begehren kann bei der zuständigen Behörde aber auch zu Protokoll gegeben werden.
+<sup>3</sup> Eine Eingabe ist grundsätzlich schriftlich oder elektronisch zu machen. Ein Begehren kann bei der zuständigen Behörde aber auch zu Protokoll gegeben werden. \*
 
 <sup>4</sup> Die Behörde kann unter Fristansetzung eine Begründung, Verdeutlichung, Berichtigung oder Ergänzung der Eingabe verlangen.
 
@@ -274,7 +305,7 @@ beschliesst:
 
 ###### Art. 29 Vorladungen
 
-<sup>1</sup> Die Vorladung muss schriftlich und, dringliche Fälle ausgenommen, spätestens 14 Tage vor dem angesetzten Termin erfolgen.
+<sup>1</sup> Die Vorladung muss schriftlich oder elektronisch und, dringliche Fälle ausgenommen, spätestens 14 Tage vor dem angesetzten Termin erfolgen. \*
 
 <sup>2</sup> Die Vorladung enthält Angaben über:
 
@@ -290,7 +321,9 @@ beschliesst:
 
 <sup>2</sup> Wenn der Empfänger ausserhalb des Kantons seinen Wohnsitz, Sitz oder regelmässigen Aufenthalt hat, kann die Behörde die am Ort zuständige Instanz ersuchen, die Zustellung vorzunehmen.
 
-<sup>3</sup> Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im Ausland müssen auf Verlangen der Behörde in der Schweiz ein Zustelldomizil bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen. \*
+<sup>2a</sup> Die Parteien können überdies ein Benutzerkonto auf der jeweiligen Plattform für die Übermittlung elektronischer Dokumente angeben und verlangen, dass der Austausch von Dokumenten mit ihnen über dieses abgewickelt wird. \*
+
+<sup>3</sup> Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im Ausland müssen auf Verlangen der Behörde in der Schweiz ein Zustelldomizil oder ein Benutzerkonto auf der jeweiligen Plattform für die Übermittlung elektronischer Dokumente bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen. \*
 
 <sup>3a</sup> Sind an einem Verfahren mehrere Parteien beteiligt, die eine gemeinsame Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die Behörde sie verpflichten, ein gemeinsames Zustelldomizil oder einen gemeinsamen Vertreter zu bezeichnen. Leisten die Beteiligten dieser Aufforderung nicht Folge, kann die Verwaltungsbehörde entweder ein Zustelldomizil bezeichnen oder einen Vertreter bestimmen. \*
 
@@ -308,6 +341,8 @@ beschliesst:
 
 <sup>1</sup> Eine Frist, die durch eine Mitteilung oder Veröffentlichung oder den Eintritt eines Ereignisses ausgelöst wird, beginnt am folgenden Tag zu laufen.
 
+<sup>1a</sup> Bei der Zustellung über die jeweilige Plattform für die Übermittlung von elektronischen Dokumenten beginnt die Frist im Zeitpunkt zu laufen, der auf der Abrufquittung ausgewiesen wird, spätestens jedoch am siebten Tag nach der Übermittlung, sofern die Person mit einer Zustellung rechnen musste. \*
+
 <sup>2</sup> Fällt der letzte Tag einer Frist auf einen Samstag, Sonntag oder staatlich anerkannten Feiertag, so endigt sie am nächsten Werktag.
 
 ###### Art. 33 Erstreckung von Fristen
@@ -321,6 +356,11 @@ beschliesst:
 <sup>1</sup> Schriftliche Eingaben müssen spätestens am letzten Tag der Frist eingereicht oder der schweizerischen Post oder einer schweizerischen diplomatischen Vertretung im Ausland übergeben werden.
 
 <sup>2</sup> Die Frist gilt auch dann als gewahrt, wenn eine Eingabe rechtzeitig bei einer unzuständigen Behörde eingereicht wird.
+
+<sup>3</sup> Bei elektronischer Einreichung einer Eingabe ist für die Einhaltung der Frist der Zeitpunkt massgebend, der in der Eingangsquittung ausgewiesen ist. Die Behörde kann die Nachreichung von Dokumenten auf Papier verlangen, wenn: \*
+
+- a. aufgrund technischer Probleme die Gefahr besteht, dass die Bearbeitung innert nützlicher Frist nicht möglich ist;
+- b. die Dokumente auf Papier zur Überprüfung der Echtheit oder zur weiteren Verwendung notwendig sind.
 
 ###### Art. 35 Säumnisfolgen
 
@@ -443,13 +483,13 @@ beschliesst:
 
 ###### Art. 50
 
-<sup>1</sup> Die Behörde kann von anderen Behörden, die aufgrund ihrer amtlichen Tätigkeit Auskunft geben können, nach den Bestimmungen über die Amts- und Rechtshilfe (Art. 24 - 25) einen schriftlichen Bericht zum Nachweis von Tatsachen einholen.
+<sup>1</sup> Die Behörde kann von anderen Behörden, die aufgrund ihrer amtlichen Tätigkeit Auskunft geben können, nach den Bestimmungen über die Amts- und Rechtshilfe (Art. 24–25) einen schriftlichen oder elektronischen Bericht zum Nachweis von Tatsachen einholen. \*
 
 ### 3.5.5. Auskünfte von Drittpersonen
 
 ###### Art. 51
 
-<sup>1</sup> Wenn die Umstände es rechtfertigen, kann die Behörde von vertrauenswürdigen und zur Auskunft fähigen privaten Personen mündliche oder schriftliche Auskünfte einholen.
+<sup>1</sup> Wenn die Umstände es rechtfertigen, kann die Behörde von vertrauenswürdigen und zur Auskunft fähigen privaten Personen mündliche, schriftliche oder elektronische Auskünfte einholen. \*
 
 <sup>2</sup> Vor einer Befragung sind die Personalien festzustellen und die Beziehungen des Befragten zu den Parteien und zur Angelegenheit abzuklären; eine mündlich erteilte Auskunft muss in einem Protokoll festgehalten werden.
 
@@ -554,7 +594,7 @@ beschliesst:
 
 <sup>1</sup> Die Parteien haben Anspruch auf rechtliches Gehör.
 
-<sup>2</sup> Die Behörde muss die Parteien vor Erlass einer Verfügung oder vor einem sonstigen Entscheid zum Sachverhalt und zur Rechtslage persönlich oder schriftlich anhören.
+<sup>2</sup> Die Behörde muss die Parteien vor Erlass einer Verfügung oder vor einem sonstigen Entscheid zum Sachverhalt und zur Rechtslage persönlich, schriftlich oder elektronisch anhören. \*
 
 <sup>3</sup> Sind in einer Sache mehrere Parteien mit unterschiedlichen Interessen beteiligt, so hört die Behörde jede Partei zu den Vorbringen der andern an. Eine Anhörung entfällt, wenn die Vorbringen einer Partei unerheblich erscheinen oder aus schliesslich zugunsten einer andern Partei lauten.
 
@@ -590,7 +630,7 @@ beschliesst:
 
 ###### Art. 67 Akteneinsicht
 
-<sup>1</sup> Jede Partei hat Anspruch darauf, in ihrer Angelegenheit alle Akten einzusehen; das sind namentlich:
+<sup>1</sup> Jede Partei hat Anspruch darauf, in ihrer Angelegenheit folgende Akten in der Form einzusehen, in der sie vorliegen: \*
 
 - a. die Eingaben von Parteien und die Vernehmlassungen von Behörden;
 - b. alle als Beweismittel dienenden Akten, und
@@ -599,6 +639,8 @@ beschliesst:
 <sup>2</sup> Die Partei kann gegen Entgelt Fotokopien erhalten.
 
 <sup>3</sup> Anwälten werden die Akten auf Antrag zugestellt.
+
+<sup>3a</sup> Personen, die mit der Behörde über die jeweilige Plattform für die Übermittlung von elektronischen Dokumenten kommunizieren, wird die Akteneinsicht auf dieser Plattform gewährt. \*
 
 <sup>4</sup> Für die Einsicht in die Akten einer erledigten Sache kann eine Gebühr erhoben werden.
 
@@ -682,7 +724,7 @@ beschliesst:
 
 ###### Art. 76 Form
 
-<sup>1</sup> Die Behörde eröffnet den Parteien den Entscheid schriftlich; notfalls macht sie ihn nach Artikel 31 öffentlich bekannt.
+<sup>1</sup> Die Behörde eröffnet den Parteien den Entscheid schriftlich oder elektronisch; notfalls macht sie ihn nach Artikel 31 öffentlich bekannt. \*
 
 <sup>2</sup> Sie kann anwesenden Parteien verfahrensleitende und andere Zwischenentscheide mündlich eröffnen; sie muss diese aber schriftlich bestätigen, wenn eine Partei dies unverzüglich verlangt.
 
@@ -1197,7 +1239,7 @@ beschliesst:
 
 <sup>2</sup> Die amtlichen Kosten umfassen namentlich Auslagen für die behördliche Tätigkeit (Spruchgebühren, Kanzleiauslagen usw.) und für das Beweisverfahren (Entschädigungen an Zeugen und Sachverständige usw.).
 
-<sup>3</sup> Die Gebühren für die amtlichen Kosten der Verwaltungsbehörden und der verwaltungsgerichtlichen Behörden werden durch eine Verordnung des Landrates[^3] geregelt.
+<sup>3</sup> Die Gebühren für die amtlichen Kosten der Verwaltungsbehörden und der verwaltungsgerichtlichen Behörden werden durch eine Verordnung des Landrates[^5] geregelt.
 
 ###### Art. 133 \* Kostenvorschuss
 
@@ -1299,6 +1341,8 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen über die Zuständigkeit und den Ausstand (Art. 10-14) und über die Revision und Erläuterung (Art. 117-122) sind mit Inkrafttreten auf alle Verfahren anwendbar.
 
+<sup>3</sup> Personen, die zum digitalen Verkehr mit Behörden verpflichtet sind (Art. 18a), können Daten und Dokumente noch während zweier Jahre physisch übermitteln. Die Frist beginnt mit dem Tag zu laufen, an dem die Behörden die jeweilige Plattform für die Übermittlung bezeichnen. \*
+
 ###### Art. 140a \* Übergangsbestimmung zur Änderung vom 5. September 2021
 
 <sup>1</sup> Für Verfahren, welche beim Inkrafttreten dieser Änderungen rechtshängig sind, findet das bisherige Recht bis zum Abschluss des Verfahrens vor der betroffenen Instanz Anwendung.
@@ -1311,7 +1355,7 @@ beschliesst:
 
 ###### Art. 142 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es gestaffelt in Kraft setzen.[^4]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es gestaffelt in Kraft setzen.[^6]
 
 SBE III/1 32
 
@@ -1405,6 +1449,24 @@ SBE III/1 32
 | 05.09.2021 | 01.02.2022 | Art. 140a | eingefügt | SBE 2021 29 |
 | 05.09.2021 | 01.07.2022 | Art. 14 Abs. 3 | geändert | SBE 2022 10 |
 | 05.09.2021 | 01.07.2022 | Art. 28a | eingefügt | SBE 2022 10 |
+| 01.05.2022 | 01.01.2023 | Art. 4a | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 7a | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 9a | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 18a | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 28 Abs. 1 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 28 Abs. 3 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 29 Abs. 1 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 30 Abs. 2a | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 30 Abs. 3 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 32 Abs. 1a | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 34 Abs. 3 | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 50 Abs. 1 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 51 Abs. 1 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 63 Abs. 2 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 67 Abs. 1 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 67 Abs. 3a | eingefügt | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 76 Abs. 1 | geändert | SBE 2022 64 |
+| 01.05.2022 | 01.01.2023 | Art. 140 Abs. 3 | eingefügt | SBE 2022 64 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1412,12 +1474,16 @@ SBE III/1 32
 |---|---|---|---|---|
 | Erlass | 04.05.1986 | 01.10.1987 | Erstfassung | SBE III/1 32 |
 | Art. 4 | 04.05.2008 | 01.01.2009 | aufgehoben | SBE X/7 511 |
+| Art. 4a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
+| Art. 7a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
+| Art. 9a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
 | Art. 13 Abs. 1, b. | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 4 |
 | Art. 13 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 14 Abs. 3 | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 421 |
 | Art. 14 Abs. 3 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 17 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 234 |
 | Art. 18 Abs. 1 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 234 |
+| Art. 18a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
 | Art. 20 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 256 |
 | Art. 20 Abs. 2 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 126 |
 | Art. 20 Abs. 3 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 126 |
@@ -1428,22 +1494,35 @@ SBE III/1 32
 | Art. 26 Abs. 1, b. | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 403 |
 | Art. 26 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 27 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 40 |
+| Art. 28 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
+| Art. 28 Abs. 3 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
 | Art. 28a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
+| Art. 29 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
+| Art. 30 Abs. 2a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
 | Art. 30 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 30 Abs. 3 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
 | Art. 30 Abs. 3a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 32 Abs. 1a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
 | Art. 33 Abs. 2 | 05.09.2021 | 01.02.2022 | geändert | SBE 2021 29 |
+| Art. 34 Abs. 3 | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
 | Art. 42 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 48 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 48 Abs. 3 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 4 |
+| Art. 50 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
+| Art. 51 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
 | Art. 52 | 07.05.2006 | 07.05.2006 | Sachüberschrift geänd. | SBE X/1 40 |
 | Art. 55 Abs. 1, b. | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 4 |
 | Art. 56 Abs. 1 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 4 |
 | Art. 56 Abs. 3 | 01.05.1994 | 01.07.1994 | geändert | SBE V/7 414 |
 | Art. 56 Abs. 3 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 256 |
+| Art. 63 Abs. 2 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
 | Art. 65 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 67 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
+| Art. 67 Abs. 3a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
 | Art. 73 Abs. 2 | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 511 |
 | Art. 74 Abs. 2 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 511 |
 | Art. 74 Abs. 3 | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 511 |
+| Art. 76 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 64 |
 | Art. 81 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 88 Abs. 1, c. | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 89 Abs. 3 | 03.05.2009 | 03.05.2009 | aufgehoben | SBE XI/3 181 |
@@ -1494,10 +1573,13 @@ SBE III/1 32
 | Art. 139 a | 06.05.2001 | 06.05.2001 | eingefügt | SBE VII/9 483 |
 | Art. 139 a | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 40 |
 | Art. 139 a | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 421 |
+| Art. 140 Abs. 3 | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 64 |
 | Art. 140a | 05.09.2021 | 01.02.2022 | eingefügt | SBE 2021 29 |
 | Art. 141 Abs. 2 | 02.05.2004 | 07.05.2006 | aufgehoben | SBE IX/2 126 |
 
 [^1]: GS I A/1/1; KV vom 1. Mai 1988 Art. 113
-[^2]: GS III A/2
-[^3]: GS III G/2
-[^4]: Der Regierungsrat hat mit Beschluss vom 25. August 1987 das Verwaltungsrechtspflegegesetz auf den 1. Oktober 1987 in Kraft gesetzt.
+[^2]: SR 943.03
+[^3]: GS II H/1
+[^4]: GS III A/2
+[^5]: GS III G/2
+[^6]: Der Regierungsrat hat mit Beschluss vom 25. August 1987 das Verwaltungsrechtspflegegesetz auf den 1. Oktober 1987 in Kraft gesetzt.
