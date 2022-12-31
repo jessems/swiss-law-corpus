@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Loi fédérale du 17 juin 2016 sur l'Agence suisse pour l'encouragement de l'innovation (Loi sur Innosuisse, LASEI)"
 short: "LASEI"
 lang: "fr"
-version: "2022-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/fr/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-712-20230101-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’Agence suisse pour l’encouragement de l’innovation
 
 (Loi sur Innosuisse, LASEI)
 
-du 17 juin 2016 (Etat le 15 avril 2022)
+du 17 juin 2016 (Etat le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -52,11 +52,11 @@ arrête:
 
 <sup>1</sup> Innosuisse est l’organe de la Confédération chargé d’encourager l’innovation fondée sur la science dans toutes les disciplines représentées dans les établissements de recherche du domaine des hautes écoles selon l’art. 4, let. c, LERI[^5].
 
-<sup>2</sup> Elle accomplit les tâches prévues aux art. 18, al. 1 et 2, et 19 à 24, LERI.
+<sup>2</sup> Elle assure l’encouragement de l’innovation au sens des art. 18, al. 1 et 2, et 19 à 23, LERI.[^6]
 
 <sup>3</sup> Dans la mesure où le Conseil fédéral, le Département fédéral de l’économie, de la formation et de la recherche (DEFR) ou le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) l’y habilitent, elle représente la Confédération dans les organisations ou organes internationaux d’encouragement de l’innovation au sens de l’art. 28, al. 2, let. c, LERI et prend des mesures et des décisions dans le cadre de la participation de la Confédération à ces organisations ou organes internationaux.
 
-<sup>4</sup> Elle encourage, dans son domaine de compétence, l’information sur les programmes nationaux et internationaux ainsi que sur le dépôt des demandes.
+<sup>4</sup> Elle assure, dans son domaine de compétence, la diffusion de l’information sur les programmes nationaux et internationaux ainsi que sur le dépôt des demandes. Elle peut développer à cet effet des offres d’information conjointement avec des tiers.[^7]
 
 <sup>5</sup> Elle participe à la préparation des actes juridiques de la Confédération qui concernent l’encouragement de l’innovation, dans la mesure où ils se rapportent aux tâches visées aux al. 2 et 3.
 
@@ -64,11 +64,9 @@ arrête:
 
 <sup>7</sup> Elle coordonne ses activités avec les mesures prises au niveau régional ou cantonal, notamment avec celles qui sont destinées à soutenir la création et le développement d’entreprises fondées sur la science et à offrir des conseils en matière de transfert de savoir et de technologie.
 
-###### Art. 4 Coopération et participation à des entités juridiques
+###### Art. 4[^8] Participation à des entités juridiques
 
-<sup>1</sup> Innosuisse peut coopérer avec des organisations ou organismes d’encouragement étrangers pour soutenir des projets d’innovation transfrontières.
-
-<sup>2</sup> Dans le cadre des objectifs stratégiques du Conseil fédéral, elle peut participer à des entités juridiques de droit public ou de droit privé à but non lucratif.
+Dans le cadre des objectifs stratégiques du Conseil fédéral, Innosuisse peut participer à des entités juridiques de droit privé ou public à but non lucratif.
 
 # Section 3 Organisation
 
@@ -85,7 +83,7 @@ Les organes d’Innosuisse sont:
 
 <sup>1</sup> Le conseil d’administration est l’organe suprême d’Innosuisse. Il est composé de cinq à sept membres issus des milieux scientifiques et économiques qui connaissent bien le domaine de l’encouragement de l’innovation.
 
-<sup>2</sup> Le Conseil fédéral nomme les membres du conseil d’administration et désigne son président. Il les nomme pour une période de quatre ans. Le mandat du président est renouvelable deux fois, celui des autres membres une fois. Le Conseil fédéral peut révoquer des membres du conseil d’administration pour de justes motifs.
+<sup>2</sup> Le Conseil fédéral nomme les membres du conseil d’administration et désigne son président. Il les nomme périodiquement pour un mandat de 4 ans renouvelable. La durée de fonction est limitée à 8 ans pour les membres du conseil d’administration et à 12 ans pour le président, compte tenu de la durée de fonction écoulée en qualité de simple membre.[^9] Le Conseil fédéral peut révoquer des membres du conseil d’administration pour de justes motifs.
 
 <sup>3</sup> Les candidats au conseil d’administration doivent signaler leurs liens d’intérêt au Conseil fédéral.
 
@@ -106,12 +104,12 @@ Les organes d’Innosuisse sont:
 Le conseil d’administration accomplit les tâches suivantes:
 
 - a. il édicte le règlement d’organisation;
-- b. il approuve, sur proposition du conseil de l’innovation, le programme pluriannuel visé à l’art. 45 LERI[^6];
+- b. il approuve, sur proposition du conseil de l’innovation, le programme pluriannuel visé à l’art. 45 LERI[^10];
 - c. il veille à la réalisation des objectifs stratégiques du Conseil fédéral et lui rend compte chaque année de leur réalisation;
 - d. il édicte un règlement sur la réception et la gestion de fonds de tiers;
 - e. il édicte l’ordonnance sur les contributions visée à l’art. 23 et la soumet au Conseil fédéral pour approbation;
 - f. il édicte l’ordonnance sur le personnel et la soumet au Conseil fédéral pour approbation;
-- g. il représente Innosuisse comme partie au contrat au sens de l’art. 32*d*, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^7];
+- g. il représente Innosuisse comme partie au contrat au sens de l’art. 32*d*, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^11];
 - h. il décide de la conclusion, de la modification et de la fin du contrat de travail du directeur; il soumet au Conseil fédéral pour approbation la conclusion et la résiliation du contrat;
 - i. il décide, sur proposition du directeur, de la conclusion, de la modification et de la fin du contrat de travail des autres membres de la direction;
 - j.
@@ -137,8 +135,9 @@ Le conseil d’administration accomplit les tâches suivantes:
 Elle accomplit notamment les tâches suivantes:
 
 - a. elle dirige les affaires et gère le secrétariat;
-- b. elle prend les décisions dans le domaine visé à l’art. 3, al. 4;
-- c. elle prépare les bases de décision du conseil de l’innovation dans le domaine visé à l’art. 10, al. 1, et lui soumet des propositions en ce qui concerne les conditions formelles de l’encouragement et les fonds disponibles; si les décisions du conseil de l’innovation diffèrent de ses propositions, elle recherche un accord avec lui; si aucun accord n’est trouvé, elle soumet les divergences au conseil d’administration;
+- b.[^12] elle prend les décisions dans le domaine visé aux art. 3, al. 4, de la présente loi, et 21, al. 1, let. b et c, et 3, LERI[^13];
+- b<sup>bis</sup>.[^14] elle décide de l’entrée en matière sur les demandes d’encouragement dans les domaines visés à l’art. 3, al. 2 et 3; elle n’entre pas en matière sur les demandes qui ne satisfont pas aux exigences formelles ou qui sont manifestement lacunaires, et rend une décision;
+- c.[^15] concernant les demandes sur lesquelles il est possible d’entrer en matière, elle prépare à l’intention du conseil de l’innovation les bases nécessaires aux décisions de ce dernier au sens de l’art. 10, al. 1, et lui soumet une proposition qui tient compte des moyens disponibles; si le conseil de l’innovation ne suit pas sa proposition et si aucun accord n’est trouvé, elle soumet les divergences au conseil d’administration;
 - d. elle arrête des décisions et conclut des contrats en se fondant sur les décisions du conseil de l’innovation;
 - e. elle veille sur le budget d’Innosuisse et sur l’état des engagements pris ou prévus; elle assume la responsabilité de la gestion financière, du compte rendu et du contrôle des activités soutenues;
 - f. elle assiste le conseil d’administration et le conseil de l’innovation dans la préparation des affaires;
@@ -148,13 +147,13 @@ Elle accomplit notamment les tâches suivantes:
 
 ###### Art. 9 Conseil de l’innovation: statut, nomination, organisation et liens d’intérêt
 
-<sup>1</sup> Le conseil de l’innovation est l’organe spécialisé d’Innosuisse pour les tâches visées à l’al. 10.
+<sup>1</sup> Le conseil de l’innovation est l’organe spécialisé d’Innosuisse pour les tâches visées à l’art. 10.
 
 <sup>2</sup> Il comprend au moins 15 et au plus 25 membres.
 
 <sup>3</sup> Les candidats au conseil de l’innovation sont choisis en fonction de leurs compétences en matière d’innovation fondée sur la science et de leurs liens avec la pratique dans l’économie et la société.
 
-<sup>4</sup> Les membres sont nommés pour une période de quatre ans. Leur mandat est renouvelable une fois.
+<sup>4</sup> Les membres sont nommés pour un mandat de 4 ans renouvelable. La durée de fonction des membres du conseil de l’innovation est limitée à 8 ans.[^16]
 
 <sup>5</sup> Les candidats au conseil de l’innovation doivent signaler leurs liens d’intérêt au conseil d’administration.
 
@@ -170,9 +169,9 @@ Elle accomplit notamment les tâches suivantes:
 
 Le conseil de l’innovation accomplit les tâches suivantes:
 
-- a. il décide des demandes d’encouragement dans les domaines visés à l’art. 3, al. 2 et 3; si ses décisions s’écartent des propositions de la direction au sens de l’art. 8, al. 2, let. c, il les motive à son intention;
+- a.[^17] il décide des demandes d’encouragement dans les domaines visés à l’art. 3, al. 2 et 3, pour autant que la décision ne relève pas d’un autre organe; si ses décisions s’écartent des propositions de la direction au sens de l’art. 8, al. 2, let. c, il les motive à son intention;
 - b. il accompagne, sur les plans scientifique et de l’innovation, l’exécution des activités soutenues au sens de la let. a;
-- c. il prend les décisions dans la procédure de sélection des fournisseurs de prestations au sens de l’art. 21, al. 1, LERI[^8];
+- c.[^18] il choisit les fournisseurs de prestations au sens des art. 20, al. 3, et 21, al. 2, LERI[^19];
 - d. il élabore à l’intention du conseil d’administration des propositions concernant la stratégie et les instruments d’encouragement;
 - e. il établit les programmes pluriannuels à l’intention du conseil d’administration;
 - f. pour chaque instrument d’encouragement, il édicte les dispositions d’exécution sur les coûts imputables pour le calcul de la contribution et sur les exigences applicables au dépôt des demandes.
@@ -201,7 +200,7 @@ Le conseil de l’innovation accomplit les tâches suivantes:
 
 La direction et les autres membres du personnel sont soumis:
 
-- a. à la LPers[^9], et
+- a. à la LPers[^20], et
 - b. aux dispositions d’exécution de la LPers, sauf disposition contraire édictée par le conseil d’administration en vertu de l’al. 2.
 
 <sup>2</sup> Le conseil d’administration édicte au besoin des dispositions d’exécution supplémentaires sur les conditions d’engagement du personnel, qui doivent être approuvées par le Conseil fédéral.
@@ -210,7 +209,7 @@ La direction et les autres membres du personnel sont soumis:
 
 ###### Art. 13 Caisse de pension
 
-<sup>1</sup> Les membres de la direction et le personnel sont assurés auprès de la Caisse fédérale de pensions (PUBLICA) conformément aux art. 32*a* à 32*m* LPers[^10].
+<sup>1</sup> Les membres de la direction et le personnel sont assurés auprès de la Caisse fédérale de pensions (PUBLICA) conformément aux art. 32*a* à 32*m* LPers[^21].
 
 <sup>2</sup> Innosuisse est un employeur au sens de l’art. 32*b*, al. 2, LPers. Elle fait partie de la Caisse de prévoyance de la Confédération. L’art. 32*d*, al. 3, LPers est applicable.
 
@@ -222,7 +221,7 @@ Innosuisse finance ses activités par les moyens suivants:
 
 - a. les indemnités versées par la Confédération (art. 15);
 - b. les fonds de tiers (art. 16);
-- c. les restitutions au sens de la loi du 5 octobre 1990 sur les subventions[^11].
+- c. les restitutions au sens de la loi du 5 octobre 1990 sur les subventions[^22].
 
 ###### Art. 15 Indemnités versées par la Confédération
 
@@ -260,7 +259,9 @@ La Confédération octroie chaque année à Innosuisse des indemnités pour fina
 
 <sup>1</sup> Innosuisse peut constituer des réserves. Les fonds de tiers au sens de l’art. 16, al. 2, peuvent être affectés aux réserves.
 
-<sup>2</sup> Les réserves ne peuvent excéder 10 % du budget annuel. Les fonds de tiers ne sont pas soumis à cette limite.
+<sup>2</sup> Les réserves ne peuvent excéder 15 % du budget annuel.[^23] Les fonds de tiers ne sont pas soumis à cette limite.
+
+<sup>3</sup> Le Conseil fédéral peut exceptionnellement autoriser un dépassement temporaire du taux maximal visé à l’al. 2 si les engagements non portés au bilan d’Innosuisse au titre de contributions à l’innovation justifient une telle mesure.[^24]
 
 ###### Art. 20 Trésorerie
 
@@ -302,9 +303,9 @@ Le conseil d’administration détermine dans l’ordonnance sur les contributio
 
 - a. les instruments d’encouragement d’Innosuisse;
 - b. les conditions de l’encouragement et du soutien;
-- b<sup>bis</sup>.[^12] …
-- b<sup>ter</sup>.[^13] les critères déterminant le montant des prestations propres à fournir par les jeunes entreprises et les petites et moyennes entreprises visées à l’art. 19, al. 3<sup>bis</sup>[^14] et 3<sup>ter</sup>, LERI;
-- c. la procédure de sélection des fournisseurs de prestations au sens de l’art. 21, al. 1, LERI[^15];
+- b<sup>bis</sup>.[^25] les cas dans lesquels il est possible d’allouer des contributions à des partenaires chargés de la mise en valeur en vertu de l’art. 19, al. 1<sup>bis</sup>, LERI[^26];
+- b<sup>ter</sup>.[^27] les critères déterminant le montant des prestations propres à fournir par les jeunes entreprises et les petites et moyennes entreprises visées à l’art. 19, al. 3<sup>bis</sup>[^28] et 3<sup>ter</sup>, LERI;
+- c.[^29] la procédure de sélection des prestataires visés aux art. 20, al. 3, et 21, al. 2, LERI;
 - d. les conditions et les modalités de l’octroi de contributions à des partenaires de recherche étrangers associés à des projets d’innovation transfrontières;
 - e. le calcul des contributions et les modalités de paiement.
 
@@ -354,7 +355,7 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>5</sup> Le transfert des droits, des obligations et des valeurs et les inscriptions au registre foncier, au registre du commerce et dans d’autres registres publics suite à l’institution d’Innosuisse sont exonérés de taxes et d’émoluments.
 
-<sup>6</sup> La loi du 3 octobre 2003 sur la fusion[^16] ne s’applique pas à la création d’Innosuisse.
+<sup>6</sup> La loi du 3 octobre 2003 sur la fusion[^30] ne s’applique pas à la création d’Innosuisse.
 
 ###### Art. 28 Transfert des rapports de travail
 
@@ -387,7 +388,7 @@ Le DEFR peut mettre à jour par voie de décision, sans taxe ni émolument, les 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^17]: 1<sup>er</sup> janvier 2018
+Date de l’entrée en vigueur[^31]: 1<sup>er</sup> janvier 2018
 
 Art. 1 al. 5, 5 à 13, 18, 20 al. 3, 22 à 26, 27 al. 2 à 6, et 28: 1<sup>er</sup> janvier 2017
 
@@ -399,23 +400,37 @@ Annexe
 
 Les actes suivants sont modifiés comme suit:
 
-…[^18]
+…[^32]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2015 8661
 [^4]: RS 420.1
 [^5]: RS 420.1
-[^6]: RS 420.1
-[^7]: RS 172.220.1
-[^8]: RS 420.1
-[^9]: RS 172.220.1
-[^10]: RS 172.220.1
-[^11]: RS 616.1
-[^12]: Entre en vigueur le 1er janvier 2023 (RO 2022 221; FF 2021 480).
-[^13]: Introduite par l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 15 avr. 2022 (RO 2022 221; FF 2021 480).
-[^14]: En vigueur le 1er janvier 2023.
-[^15]: RS 420.1
-[^16]: RS 221.301
-[^17]: ACF 16 nov. 2016
-[^18]: Les mod. peuvent être consultées au RO 2016 4259.
+[^6]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^7]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^8]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^9]: Nouvelle teneur des 2e et 3e phrases selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^10]: RS 420.1
+[^11]: RS 172.220.1
+[^12]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^13]: RS 420.1
+[^14]: Introduite par l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^15]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^16]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^17]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^18]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^19]: RS 420.1
+[^20]: RS 172.220.1
+[^21]: RS 172.220.1
+[^22]: RS 616.1
+[^23]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^24]: Introduit par l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^25]: Introduite par l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^26]: RS 420.1
+[^27]: Introduite par l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 15 avr. 2022 (RO 2022 221; FF 2021 480).
+[^28]: En vigueur le 1er janvier 2023.
+[^29]: Nouvelle teneur selon l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^30]: RS 221.301
+[^31]: ACF 16 nov. 2016
+[^32]: Les mod. peuvent être consultées au RO 2016 4259.
