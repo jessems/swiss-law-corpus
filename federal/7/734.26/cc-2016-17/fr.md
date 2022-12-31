@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/17"
 title: "Ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension (OMBT)"
 short: "OMBT"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-17-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-17-20230101-fr-xml-9.xml"
 format: "akn"
 ---
 
 734.26
 
-Ordonnance<br>sur les matériels électriques à basse tension
+Ordonnance <br>sur les matériels électriques à basse tension
 
 (OMBT)
 
-du 25 novembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 novembre 2015 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -214,7 +214,8 @@ La demande d’autorisation doit comporter:
 - b. la marque de fabrique, le type et les principales caractéristiques techniques;
 - c. la preuve de sa compatibilité électromagnétique au sens des dispositions de l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^26];
 - d. le rapport d’un organisme d’essai ou l’attestation de conformité d’un organisme d’évaluation de la conformité.
-- [tab] <sup>3</sup> L’organe de contrôle peut par ailleurs demander un échantillon du matériel et les documents techniques qui s’y rapportent.
+
+<sup>3</sup> L’organe de contrôle peut par ailleurs demander un échantillon du matériel et les documents techniques qui s’y rapportent.
 
 ###### Art. 17 Laboratoires d’essai et organismes d’évaluation de la conformité
 
@@ -281,6 +282,8 @@ Les matériels à basse tension qui ne répondent pas aux exigences requises pou
 
 <sup>6</sup> Sur demande de l’organe de contrôle, les prestataires de services de la société de l’information ont l’obligation de coopérer avec lui dans la mise en œuvre de mesures destinées à éliminer ou à réduire les risques présentés par le matériel électrique à basse tension qui est ou a été proposé à la vente en ligne par l’intermédiaire de leurs services.[^30]
 
+<sup>7</sup> Le DETEC détermine, d’entente avec l’organe de contrôle, l’étendue de l’activité de surveillance du marché.[^31]
+
 ###### Art. 24 Suivi du marchépar les opérateurs économiques
 
 <sup>1</sup> Les opérateurs économiques vérifient si les matériels à basse tension qu’ils ont mis sur le marché ou mis à disposition sur le marché répondent aux prescriptions de la présente ordonnance, pour autant que cela soit nécessaire en raison des risques que lesdits matériels présentent pour la santé et la sécurité.
@@ -289,7 +292,7 @@ Les matériels à basse tension qui ne répondent pas aux exigences requises pou
 
 <sup>3</sup> Lorsqu’ils constatent que du matériel ne répond pas aux prescriptions, ils prennent les mesures qui s’imposent et informent sans tarder l’organe de contrôle des défauts constatées et des mesures prises, pour autant que les risques l’exigent.
 
-<sup>4</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le prestataire de services d’exécution des commandes informe sans tarder l’organe de contrôle des défauts constatés et des mesures prises, pour autant que les risques l’exigent.[^31]
+<sup>4</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le prestataire de services d’exécution des commandes informe sans tarder l’organe de contrôle des défauts constatés et des mesures prises, pour autant que les risques l’exigent.[^32]
 
 ###### Art. 25 Compétences de l’organe de contrôle
 
@@ -314,7 +317,7 @@ Dans le cadre de la surveillance du marché, l’organe de contrôle est habilit
 
 <sup>4</sup> Les frais occasionnés par les essais prévus à l’al. 1, let. c, sont mis à la charge de l’opérateur économique si les documents demandés ne sont pas remis dans le délai imparti, s’ils sont incomplets ou si le contrôle révèle que le matériel n’est pas conforme aux exigences requises.
 
-<sup>5</sup> Lorsqu’il n’existe pas d’autre moyen d’éliminer un risque grave, l’organe de contrôle est en outre habilité à ordonner à l’opérateur économique ou au prestataire de services de la société de l’information de retirer le contenu d’une interface en ligne qui mentionne le matériel électrique à basse tension concerné.[^32]
+<sup>5</sup> Lorsqu’il n’existe pas d’autre moyen d’éliminer un risque grave, l’organe de contrôle est en outre habilité à ordonner à l’opérateur économique ou au prestataire de services de la société de l’information de retirer le contenu d’une interface en ligne qui mentionne le matériel électrique à basse tension concerné.[^33]
 
 ###### Art. 26 Mesures
 
@@ -328,11 +331,15 @@ L’organe de contrôle peut informer la population de la non-conformité techni
 - b. l’usage auquel le matériel électrique à basse tension est destiné;
 - c. des photographies du matériel électrique à basse tension et de son emballage;
 - d. la date de la décision de non-conformité;
-- e. les mesures prises.[^33]
+- e. les mesures prises.[^34]
 
 <sup>2</sup> L’organe de contrôle est compétent pour accorder l’entraide administrative internationale dans les limites de l’art. 22 LETC.
 
-<sup>3</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 1<sup>bis</sup>.[^34]
+<sup>3</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 1<sup>bis</sup>.[^35]
+
+###### Art. 26a[^36] Financement
+
+Les frais d’exécution de la surveillance du marché exercée par l’organe de contrôle sont pris en charge par le DETEC pour autant qu’ils ne soient pas couverts par des émoluments perçus sur la base de la présente ordonnance.
 
 # Chapitre 7 Émoluments et dispositions pénales
 
@@ -355,7 +362,7 @@ Est puni conformément aux peines prévues à l’art. 55 LIE quiconque utilise 
 
 ###### Art. 29 Abrogation d’un autre acte
 
-L’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension est abrogée [^35].
+L’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension est abrogée[^37].
 
 ###### Art. 30 Disposition transitoire
 
@@ -371,7 +378,7 @@ Annexe
 
 # Équivalences terminologiques
 
-Pour interpréter correctement la directive UE basse tension[^36], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement la directive UE basse tension[^38], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 - a. Termes allemands
 
@@ -438,9 +445,11 @@ Pour interpréter correctement la directive UE basse tension[^36], à laquelle r
 [^28]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^29]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
 [^30]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
-[^31]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^31]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 822).
 [^32]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
 [^33]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
 [^34]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
-[^35]: [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2].
-[^36]: Voir la note relative à l’art. 1, al. 1.
+[^35]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^36]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 822).
+[^37]: [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2].
+[^38]: Voir la note relative à l’art. 1, al. 1.
