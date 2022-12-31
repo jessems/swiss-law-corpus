@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 40"
 title: "Loi concernant la Fondation de prévoyance en faveur du personnel des Transports publics genevois"
 lang: "fr"
-version: "2022-08-20"
-source: "https://www.lexfind.ch/tolv/220631/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224713/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31947"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 20 août 2022
+Dernières modifications au 1er janvier 2023
 
 Loi concernant la Fondation de
 prévoyance en faveur du
@@ -134,7 +134,7 @@ risques de décès et d’invalidité.(3)
 les rapports de service, pour une cause autre que l’invalidité, le décès ou la retraite ou lorsque les conditions
 d’affiliation ne sont plus remplies.(3)
 4 Durant un mois après la fin des rapports avec la Fondation et à défaut d’entrer dans une autre institution de
-prévoyance, le salarié demeure assuré pour les risques de décès et d’invalidité.(3)
+prévoyance, le salarié demeure assuré pour les risques de décès et d’invalidité. (3)
 
 Chapitre IV
 Art. 15
@@ -361,13 +361,12 @@ Chapitre VII
 
 Organisation et administration
 
-Section 1
+Section 1(4)
 
-Participation des membres salariés et pensionnés
+Participation des salariés et retraités
 
-Art. 37
-Principe
-Les membres salariés et pensionnés participent à la gestion et à l’administration de la Fondation.
+Art. 37(4) Principe
+Les salariés et retraités participent à la gestion et à l’administration de la Fondation.
 
 Section 2
 
@@ -376,7 +375,7 @@ Organisation de la Fondation
 Art. 38
 Organes de la Fondation
 Les organes de la Fondation sont :
-a) le comité;
+a) le comité, en tant qu’organe suprême;(4)
 b) l’administration.
 Art. 39
 Incompatibilité
@@ -386,15 +385,15 @@ Section 3
 
 Comité
 
-Art. 40
-Composition
-1 Le comité est composé de 12 membres. La Fondation fixe la durée du mandat de membre et les modalités de
-son remplacement en cas de démission. Le mandat des membres du comité est renouvelable.
-2 La gestion de la Fondation est paritaire. 6 membres du comité sont désignés par l’employeur, 6 par les
-membres assurés.
-3 Les représentants des membres salariés sont élus selon le système majoritaire, à la majorité absolue au
-premier tour et à la majorité relative si un deuxième tour est nécessaire, par collège électoral.
-4 Pour le surplus, la Fondation définit un règlement de représentation au sein de la Fondation.
+Art. 40(4) Composition
+1 Le comité est composé de 13 membres au maximum.
+2 Les salariés et les employeurs désignent chacun 6 représentantes ou représentants au comité.
+3 Les retraités ont la possibilité de désigner une représentante ou un représentant avec voix consultative au
+comité.
+4 Les représentantes ou représentants des salariés sont élus à la majorité simple.
+5 La Fondation fixe la durée du mandat de membre du comité et les modalités de son remplacement en cas de
+démission. Le mandat des membres du comité est renouvelable.
+6 Pour le surplus, la Fondation définit un règlement de représentation au sein de la Fondation.
 Art. 41
 Présidence et vice-présidence
 1 Le comité est présidé en alternance par un membre du comité représentant l’employeur ou par un membre
@@ -409,7 +408,7 @@ la gestion.
 2 Il remplit les tâches suivantes, qui sont intransmissibles et inaliénables :
 a) définir les objectifs en matière de prestations, les plans de prévoyance et les principes relatifs à l’affectation
 des excédents de financement;
-b) décider de l’indexation des pensions;
+b) décider de l’indexation des rentes;(4)
 c) édicter et modifier les règlements;
 d) établir et approuver les comptes annuels;
 e) définir le taux technique et les autres bases techniques;
@@ -417,10 +416,10 @@ f) définir l’organisation, en particulier l’administration;
 g) organiser la comptabilité;
 h) garantir l’information des assurés;
 i) conclure les conventions d’affiliation avec les institutions externes;
-j) nommer et révoquer l’expert en matière de prévoyance professionnelle et l’organe de révision;
 Source SILGENEVE PUBLIC, 6
 
 rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
+j) nommer et révoquer l’expert en matière de prévoyance professionnelle et l’organe de révision;
 k) engager, nommer et révoquer le directeur;
 l) fixer le statut du personnel de l’administration de la Fondation;
 m) définir les objectifs et principes en matière d’administration de la fortune, d’exécution du processus de
@@ -490,10 +489,10 @@ Art. 48
 Intégrité, loyauté et récusation
 1 Les personnes chargées de gérer ou d’administrer la Fondation ou sa fortune doivent jouir d’une bonne
 réputation et offrir toutes les garanties d’une activité irréprochable. Elles sont tenues de respecter le devoir de
-diligence fiduciaire et de servir les intérêts des assurés de la Fondation dans l’accomplissement de leurs tâches.
 Source SILGENEVE PUBLIC, 7
 
 rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
+diligence fiduciaire et de servir les intérêts des assurés de la Fondation dans l’accomplissement de leurs tâches.
 A cette fin, elles veillent à ce que leurs situations personnelle et professionnelle n’entraînent aucun conflit
 d’intérêts.(3)
 2 Les règles de récusation selon la loi sur la procédure administrative, du 12 septembre 1985, sont applicables
@@ -508,11 +507,11 @@ Secret de fonction et responsabilité
 
 Art. 49
 Secret de fonction
-1 Les membres du comité, des commissions et de l’administration, ainsi que l’organe de contrôle et l’expert en
-prévoyance professionnelle sont soumis au secret de fonction.
-2 L’autorité supérieure habilitée à lever le secret de fonction est le Conseil d’Etat, soit pour lui, soit pour le
-conseiller d’Etat chargé du département des finances et des ressources humaines (1). Demeurent réservés les
-articles 86 et suivants de la loi fédérale.
+1 Les membres du comité, des commissions et de l’administration, ainsi que l’organe de révision et l’expert en
+prévoyance professionnelle, sont soumis au secret de fonction. (4)
+2 L’autorité supérieure habilitée à lever le secret de fonction est le Conseil d’Etat, soit pour lui la conseillère ou
+le conseiller d’Etat chargé du département des finances et des ressources humaines. Demeurent réservés les
+articles 86 et suivants de la loi fédérale.(4)
 3 Les membres du comité, les personnes chargées de la gestion et de l’administration, ainsi que l’organe de
 révision et l’expert en prévoyance professionnelle répondent du dommage qu’ils causent à la Fondation
 intentionnellement ou par négligence.
@@ -578,7 +577,6 @@ vigueur
 04.09.2018
 
 04.09.2018
-
 Source SILGENEVE PUBLIC, 8
 
 rsGE B 5 40: Loi concernant la Fondation de prévoyance en faveur du personnel des Transports ...
@@ -592,6 +590,8 @@ a. : 12, 13, 21, 26, 27/2, 27/5 (d. : 27/3-4
 14/4, 15/2, 16/1, 16/2, 17/1, 17/3, 24/2,
 24/4, 25/3, 27/3, 29/2, 29/5, 30, 31/1,
 36A/2, 41/1, 48/1
+4. n.t. : section 1 du chap. VII, 37, 38/a, 40,
+42/2b, 49/1, 49/2
 
 30.08.2019
 
@@ -600,5 +600,9 @@ a. : 12, 13, 21, 26, 27/2, 27/5 (d. : 27/3-4
 20.05.2022
 
 20.08.2022
+
+20.05.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 9
