@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20210701-de-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz <br>über die Familienzulagen in der Landwirtschaft
 
-(FLG)**[^1]**
+(FLG)[^1]
 
-vom 20. Juni 1952 (Stand am 1. Juli 2021)
+vom 20. Juni 1952 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -57,7 +57,7 @@ Die Familienmitglieder des Betriebsleiters, die im Betrieb mitarbeiten, haben eb
 
 <sup>3</sup> Die Kinder- und Ausbildungszulagen entsprechen den Mindestansätzen nach Artikel 5 Absätze 1 und 2 FamZG[^16]; im Berggebiet werden die Ansätze um je 20 Franken erhöht.[^17]
 
-<sup>4</sup> ...[^18]
+<sup>4</sup> …[^18]
 
 ###### Art. 3 Haushaltungszulage
 
@@ -127,7 +127,7 @@ Die folgenden Bestimmungen des FamZG mit ihren Abweichungen vom ATSG[^31] gelten
 
 <sup>3</sup> Nebenberufliche selbstständigerwerbende Landwirte und Älpler haben nur für die Zeit der Tätigkeit im landwirtschaftlichen Betrieb oder auf der Alp Anspruch auf Familienzulagen.[^36]
 
-<sup>4</sup> Während des Mutterschaftsurlaubs nach Artikel 329*f* des Obligationenrechts (OR)[^37], des Vaterschaftsurlaubs nach Artikel 329*g* OR und des Betreuungsurlaubs nach Artikel 329*i* OR besteht weiterhin Anspruch auf die Familienzulagen.[^38]
+<sup>4</sup> Während des Mutterschaftsurlaubs nach Artikel 329*f*des Obligationenrechts (OR)[^37], des Vaterschaftsurlaubs nach Artikel 329*g* OR, des Betreuungsurlaubs nach Artikel 329*i* OR und des Adoptionsurlaubs nach Artikel 329*j*OR besteht weiterhin Anspruch auf die Familienzulagen.[^38]
 
 ###### Art. 11 und 12[^39]
 
@@ -143,7 +143,7 @@ Die Festsetzung und die Ausrichtung der Familienzulagen sowie die Erhebung des A
 
 <sup>2</sup> In Abweichung von Artikel 19 Absatz 1 ATSG[^41] sind die Familienzulagen den hauptberuflichen selbstständigerwerbenden Landwirten vierteljährlich, den nebenberuflichen selbstständigerwerbenden Landwirten und den Älplern am Ende des Jahres auszurichten.[^42]
 
-<sup>3</sup> ...[^43]
+<sup>3</sup> …[^43]
 
 ###### Art. 15 Zahlungs- und Abrechnungsverkehr
 
@@ -179,7 +179,7 @@ Die Aufwendungen für die Ausrichtung von Familienzulagen an selbstständigerwer
 
 <sup>2</sup> Die Rückstellung wird verzinst.[^54]
 
-<sup>3</sup> ...[^55]
+<sup>3</sup> …[^55]
 
 ###### Art. 21[^56] Beiträge der Kantone
 
@@ -282,7 +282,7 @@ Die Kantone können in Ergänzung zu diesem Gesetz höhere und andere Zulagen fe
 [^35]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 [^36]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 [^37]: SR 220
-[^38]: Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923). Fassung gemäss Ziff. II 5 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 (AS 2020 4525; BBl 2019 4103).
+[^38]: Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923). Fassung gemäss Anhang Ziff. 4 des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
 [^39]: Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^40]: SR 831.10
 [^41]: SR 830.1

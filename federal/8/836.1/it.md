@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20210701-it-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>sugli assegni familiari nell’agricoltura
 
-(LAF)**<sup>[^1]</sup>**
+(LAF)<sup>[^1]</sup>
 
-del 20 giugno 1952 (Stato 1° luglio 2021)
+del 20 giugno 1952 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -127,7 +127,7 @@ Le seguenti disposizioni della LAFam, con le relative deroghe alla LPGA[^30], si
 
 <sup>3</sup> Gli agricoltori indipendenti che esercitano la loro attività a titolo accessorio e gli alpigiani hanno diritto agli assegni familiari soltanto per il periodo di lavoro nel proprio podere agricolo o sull’alpe.[^35]
 
-<sup>4</sup> Il diritto agli assegni familiari sussiste anche durante il congedo di maternità secondo l’articolo 329*f* del Codice delle obbligazioni (CO)[^36], il congedo di paternità secondo l’articolo 329*g* CO e il congedo di assistenza secondo l’articolo 329*i* CO.[^37]
+<sup>4</sup> Il diritto agli assegni familiari sussiste anche durante il congedo di maternità secondo l’articolo 329*f* del Codice delle obbligazioni (CO)[^36], il congedo di paternità secondo l’articolo 329*g* CO, il congedo di assistenza secondo l’articolo 329*i* CO e il congedo di adozione secondo l’articolo 329*j* CO.[^37]
 
 ###### Art. 11 e 12[^38]
 
@@ -281,7 +281,7 @@ A complemento della presente legge, i Cantoni possono stabilire assegni più ele
 [^34]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
 [^35]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
 [^36]: RS 220
-[^37]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 (RU 2005 1429; FF 2002 6713, 2003 1014 2529). Nuovo testo giusta il n. II 5 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 (RU 2020 4525; FF 2019 3381).
+[^37]: Introdotto dall’all. n. 4 della LF del 3 ott. 2003 (RU 2005 1429; FF 2002 6713, 2003 1014 2529). Nuovo testo giusta l’all. n. 4 della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 468; FF 2019 5841, 6005).
 [^38]: Abrogati dall’all. n. 15 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 1766,1994V897).
 [^39]: RS 831.10
 [^40]: RS 830.1
