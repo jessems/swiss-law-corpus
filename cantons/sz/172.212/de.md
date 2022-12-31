@@ -3,20 +3,18 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206625/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf"
 ---
 
 172.212
-Steuerbezugsverordnung 1
-
+Steuerbezugsverordnung (BezV) 1,2
 (Vom 19. Dezember 2000)
-
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf die §§ 122 Abs. 2, 125 Abs. 1, 187 Abs. 1, 188, 199 Abs. 3 sowie
-200 des Steuergesetzes vom 9. Februar 2000 (StG)2
+200 des Steuergesetzes vom 9. Februar 2000 (StG)3
 beschliesst:
 I. Allgemeine Bestimmungen
 §1
@@ -33,12 +31,12 @@ geregelt.
 3 Der Bezug von Gerichtskosten im Festsetzungsverfahren sowie der Bussen und
 Kosten bei Steuervergehen richtet sich nach den Bestimmungen der Rechtspfle­
 geerlasse.
-§23
+§24
 
 2. Eingetragene Partnerschaft
 
 Die Stellung eingetragener Partnerinnen und Partner im Sinne des eidgenössi­
-schen Partnerschaftsgesetzes4 entspricht in dieser Verordnung derjenigen von
+schen Partnerschaftsgesetzes5 entspricht in dieser Verordnung derjenigen von
 Ehegatten.
 §3
 
@@ -59,13 +57,12 @@ b) Bezugsbehörden
 
 Die Gemeinderäte und der Regierungsrat üben die Aufsicht über den Bezug nach
 dieser Verordnung und über die Bezugsorgane aus.
-
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 1
 
 172.212
-§55
+§56
 
 c) Bezugsorgane
 
@@ -74,7 +71,7 @@ c) Bezugsorgane
 diese dem Finanzdepartement bekannt.
 2 Das Amt für Finanzen ist zuständig für die Bezugsaufgaben des Kantons.
 
-§66
+§67
 
 4. Gläubiger der Bezugsforderungen
 
@@ -84,10 +81,11 @@ a) für Steuern, Nachsteuern und Bussen bei vollendeter Hinterziehung der Kan­
 ton und die betreffenden Bezirke, Gemeinden und Kirchgemeinden im Ver­
 hältnis der Steuerfüsse;
 b) für Verfahrenskosten und übrige Bussen der Kanton.
-2 Die berechtigten Gemeinwesen werden im Bezugsverfahren durch die Bezugsorgane vertreten.
+2 Die berechtigten Gemeinwesen werden im Bezugsverfahren durch die Bezugs­
+organe vertreten.
 3 In besonderen Fällen kann das Finanzdepartement die Vertretung der zuständi­
 gen Bezugsorgane durch das Amt für Finanzen anordnen.
-§77
+§78
 
 5. Aufgaben der Bezugsorgane
 
@@ -126,7 +124,7 @@ erfolgt mittels einfacher Rechnungen.
 2
 
 172.212
-§ 10 8
+§ 10 9
 
 2. Rechnungsgrundlage
 a) Periodische Steuern
@@ -167,7 +165,7 @@ sionsangehörigen durch Allgemeinverfügung mit Publikation im Amtsblatt fest.
 3 Juristische Personen, welche konfessionelle Zwecke verfolgen, haben die Kirch­
 gemeindesteuern ausschliesslich nach dem Steuerfuss der Kirchgemeinde dieser
 Konfession zu entrichten.
-§ 14 9
+§ 14 10
 
 3. Rechnungsstellung
 a) Periodische Steuern
@@ -182,12 +180,12 @@ nach Eingang der Steuererklärung, Rechnung zu stellen.
 Entscheide auszustellen. Bei Beendigung der Steuerpflicht im Kanton hat die
 Rechnungsstellung unverzüglich zu erfolgen.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 3
 
 172.212
-§ 15 10
+§ 15 11
 
 b) Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
 
@@ -243,7 +241,6 @@ ihre inländische Betriebsstätte, ihren inländischen Grundbesitz oder ihre
 durch inländische Grundstücke gesicherten Forderungen aufgibt;
 d) bei der Konkurseröffnung über die steuerpflichtige Person;
 e) beim Tode der steuerpflichtigen Person.
-
 4
 
 172.212
@@ -254,7 +251,7 @@ e) beim Tode der steuerpflichtigen Person.
 Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nach­steuern,
 Bussen und Kosten aufgeschoben. Im Übrigen sind Forderungen auch vor ihrer
 rechtskräftigen Festsetzung zu entrichten.
-§ 21 11
+§ 21 12
 
 6. Skontoabzug
 
@@ -303,7 +300,7 @@ Amtsblatt publiziert.
 5 Bei der Vereinbarung von Zahlungserleichterungen kann auf die Einforderung
 von Verzugszinsen verzichtet werden.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 5
 
@@ -323,9 +320,9 @@ tungszinsen von nicht mehr als 30 Franken werden ohne anders lautende Mittei­
 lung der Steuerpflichtigen gutgeschrieben. Zinsen werden noch für 10 Tage nach
 Ausstellung der Schlussrechnung vergütet.
 4 Vorbehalten bleiben Verrechnungen mit anderen Forderungen.
-§ 25
+§ 25 13
 
-9. Steuerrückerstattung und Verrechnung
+9. Verrechnung und Steuerrückerstattung
 a) Allgemeines
 
 1 Mit
@@ -343,13 +340,25 @@ formieren. Im Unterlassungsfall tragen sie die Rechtsnachteile.
 
 b) Bei geschiedenen oder getrennt lebenden Eheleuten
 
-1 Die Bezugsorgane können auf Grund einer von beiden Eheleuten unterzeichne­ten
+1 Die Bezugsorgane können auf Grund einer von beiden Eheleuten unterzeichne­
 
-Vereinbarung von der hälftigen Rückerstattung nach § 193 Abs. 1 StG ab­weichen.
+ten Vereinbarung von der hälftigen Rückerstattung nach § 193 Abs. 1 StG ab­
+weichen.
 2 Steuerguthaben sind in erster Linie zu verrechnen mit provisorischen Rechnun­
-
 gen oder Schlussrechnungen zuhanden beider Eheleute, der Rest je zur Hälfte mit
 provisorischen Rechnungen oder Schlussrechnungen zuhanden jedes Ehe­teils.
+§ 26a 14
+
+c) Rückerstattung auf Antrag juristischer Personen
+
+1Juristische Personen können bei der zuständigen Bezugsbehörde einen Antrag
+
+auf Rückerstattung ihrer Steuerguthaben im Sinne von § 25 Abs. 1 und 2 stellen.
+2 Die Bezugsbehörde entscheidet über den Antrag nach pflichtgemässem Ermes­
+
+sen aufgrund des bisherigen Zahlungsverhaltens der Antragstellerin.
+3 Heisst die Bezugsbehörde den Antrag gut, verhängt sie eine Verrechnungssperre.
+Diese gilt bis zum Widerruf durch die Antragstellerin oder die Bezugsbehörde.
 § 27
 
 10. Zahlungserleichterungen
@@ -358,9 +367,13 @@ provisorischen Rechnungen oder Schlussrechnungen zuhanden jedes Ehe­teils.
 
 den Schuldnern schriftlich zu vereinbaren. Mit den Zahlungserleichterungen sind
 auch die Voraussetzungen des Wegfalls zu regeln.
+6
+
+172.212
 2 Ratenzahlungen sind in der Regel nicht über einen Zeitraum von mehr als einem
+
 Jahr vorzusehen.
-§ 27a 12
+§ 27a 15
 
 11. Gerichtlicher Nachlassvertrag
 
@@ -371,10 +384,7 @@ scheidet das Gericht.
 Art. 305 SchKG zustimmen wollen.
 3 Genehmigt das Gericht den Nachlassvertrag, gelten die Steuern, soweit Nach­
 lass gewährt wurde, als erlassen.
-6
-
-172.212
-§ 27b 13
+§ 27b 16
 
 12. Aussergerichtlicher Nachlassvertrag und einvernehmliche pri­
 vate Schuldenbereinigung
@@ -394,7 +404,7 @@ Zahlung (Dividende) angeboten wird.
 3 Einvernehmlichen privaten Schuldenbereinigungen kann unter den gleichen Vo­
 raussetzungen wie beim aussergerichtlichen Nachlassvertrag zugestimmt werden.
 4 Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
-§ 27c 14
+§ 27c 17
 
 13. Rückkauf von Verlustscheinen
 
@@ -403,6 +413,7 @@ raussetzungen wie beim aussergerichtlichen Nachlassvertrag zugestimmt werden.
 den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die
 Erlassgrundsätze finden keine Anwendung.
 2 Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
+
 III. Vollstreckungsverfahren und Steuersicherung
 § 28
 
@@ -415,7 +426,12 @@ sind die säumigen Personen innert 20 Tagen unter Ansetzung einer Frist von
 2 Wird der Mahnung keine Folge geleistet, erfolgt unverzüglich unter Betreibungs­
 androhung eine zweite Aufforderung mit gleicher Fristansetzung.
 3 Vorbehalten bleibt § 29 Abs. 3.
-§ 29 15
+SRSZ 1.2.2023
+
+7
+
+172.212
+§ 29 18
 
 2. Betreibungsverfahren
 a) Im Allgemeinen
@@ -429,12 +445,6 @@ Betreibung einzuleiten.
 sondere verzichtet werden bei Dringlichkeit oder wenn die Zahlungspflichtigen in
 der Schweiz keinen Wohnsitz haben oder ihnen gehörende Vermögenswerte mit
 Arrest belegt sind.
-
-SRSZ 1.2.2021
-
-7
-
-172.212
 § 30
 
 b) Bei nicht rechtskräftiger Zahlungsverpflichtung
@@ -478,12 +488,18 @@ a) Sicherstellungsverfügung
 
 1 Sind die Voraussetzungen einer Steuersicherung nach § 195 StG erfüllt, können
 
-die Bezugsorgane auch vor der rechtskräftigen Feststellung des Steuerbetrages unter Angabe des Grundes jederzeit die unverzügliche Sicherstellung des
-voraus­sichtlich geschuldeten Steuerbetrages anordnen.
+die Bezugsorgane auch vor der rechtskräftigen Feststellung des Steuerbetrages
+unter Angabe des Grundes jederzeit die unverzügliche Sicherstellung des voraus­
+sichtlich geschuldeten Steuerbetrages anordnen.
+
+8
+
+172.212
 2 Verpflichtet zur Sicherstellung nach § 198 StG ist die das Grundstück veräus­
 sernde Person, wenn die Vermittlung in ihrem Auftrag erfolgte, ansonsten die er­
 werbende Person. Die Sicherstellung kann jederzeit und unverzüglich verlangt
 werden.
+
 § 34
 
 b) Vollstreckung
@@ -491,10 +507,6 @@ b) Vollstreckung
 Leistet die zur Sicherstellung verpflichtete Person innert der angesetzten Frist
 keine Sicherheit, ist Betreibung auf Sicherheitsleistung einzuleiten oder Arrest
 legen zu lassen.
-
-8
-
-172.212
 § 35
 
 c) Nichtbeanspruchte Sicherstellungen
@@ -526,28 +538,31 @@ gungs-, Haftungs- oder Sicherstellungsverfügung vor, ist die Betreibung gegen d
 steuerpflichtige Person gleichzeitig mit der Aufforderung zur Arrestlegung einzu­
 leiten.
 IV. Abrechnungsverfahren unter Gemeinwesen
-§ 37 16
-§ 38 17
+§ 37 19
+§ 38 20
+
+1. Steuerabrechnung und Überweisung
+
 1 Das Amt für Finanzen stellt den Gemeinwesen die Steuerabrechnung bis spätes­
+
 tens am 15. Tag des Folgemonats zu. Diese weist die vom betreffenden Gemein­
 wesen vereinnahmten Steuern und den daraus zu überweisenden Betrag bei der
-Kantons-, Bezirks-, Gemeinde- und Kirchensteuer aus
+Kantons-, Bezirks-, Gemeinde- und Kirchensteuer aus.
+SRSZ 1.2.2023
+
+9
+
+172.212
 2 Das Amt für Finanzen überweist die eingegangenen Steuern den berechtigten
+
 Gemeinwesen monatlich und anteilmässig bis spätestens am letzten Tag des Fol­
 gemonats. Es kann zusätzliche Akontozahlungen vornehmen.
-
 § 39
 
 2. Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
 
 Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodi­
 schen Steuern sowie alle Nachsteuern, Bussen und Kosten.
-
-SRSZ 1.2.2021
-
-9
-
-172.212
 § 40
 
 3. Kosten und Vergütungen im Bezugsverfahren
@@ -565,7 +580,7 @@ terschiedlicher Konfessionszugehörigkeit besteht gegenüber jeder Kirchgemein­
 meinwesen fest.
 2 Die
 
-§ 41 18
+§ 41 21
 
 4. Kontrollrecht
 
@@ -574,74 +589,84 @@ meinwesen fest.
 nung des Amtes für Finanzen Einsicht zu nehmen.
 2 Das Kontrollrecht für den Kanton übt das Finanzdepartement aus.
 V. Schlussbestimmungen
-§ 42
+§ 42 22
 
-1. Inkrafttreten und Aufhebung bisherigen Rechts
+1. Aufhebung bisherigen Rechts
 
-1 Diese Verordnung tritt am 1. Januar 2001 in Kraft.19 Alle ihr widersprechenden
-Verordnungen20 und Weisungen werden damit aufgehoben.
-2 Der Steuerfuss bei juristischen Personen für die im Kalenderjahr 2001 endende
-Steuerperiode wird noch nach bisherigem Recht festgelegt.
-3 Die Verordnungen über den Einzug der Steuern vom 21. Oktober 1968 und über
-den Bezug der Steuern bei juristischen Personen vom 7. Februar 1995 und ge­
-stützt darauf ergangene Weisun­
-gen finden noch Anwendung auf den Bezug
-der für die Zeit bis 31. Dezember 2000 auf Grund des Steuergesetzes vom
-28. Oktober 1958 geschuldeten Steuern.
-4 Sicherstellung und Arrest erfolgen ab dem 1. Januar 2001 ausschliesslich nach
-neuem Recht.
+Die folgenden Erlasse werden aufgehoben:
+a) Verordnung über den Einzug der Steuern vom 21. Oktober 196823;
+b) Verordnung über den Bezug der Steuern bei juristischen Personen vom 7. Fe­
+bruar 199524.
+§ 42a 25
 
-§ 42a 21
-
-2. Teilrevision 2020
+2. Übergangsbestimmungen
+a) Teilrevision 2020
 
 Die neuen Bestimmungen finden erstmals Anwendung auf alle nach dem 31. De­
 zember 2020 in Rechnung gestellten Steuern.
-§ 43 22
+§ 42b 26
 
-3. Veröffentlichung
+b) Teilrevision 2022
 
-Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
-Gesetzsammlung aufgenommen.
-
+Die Bestimmung von § 26a findet Anwendung auf alle Steuerbezugsverfahren ab
+dem Jahr 2023.
 10
 
 172.212
+§ 43 27
+
+3. Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2001 in Kraft.28
+2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm­
+
+lung aufgenommen.
+
 1 GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS
-21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom
+
+21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Ok­
+tober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom
 10. Dezember 2014 (GS 24-25), vom 9. Dezember 2015 (FHV, GS 24-60e), vom 13. Dezember
 2016 (GS 24-87), vom 10. Dezember 2019 (RRB Anpassung von Ausführungsbestimmungen zum
-Steuergesetz, GS 25-66b) und vom 17. November 2020 (GS 26-28).
-2 SRSZ 172.200.
-3 Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
-4 SR 211.231.
-5 Abs. 2 in der Fassung vom 9. Dezember 2015.
-6 Abs. 3 in der Fassung vom 9. Dezember 2015.
-7 Abs. 1 in der Fassung vom 10. Dezember 2019.
-8 Abs. 3 in der Fassung vom 21. November 2006.
-9 Abs. 2 und 3 in der Fassung vom 10. Dezember 2019.
-10 Abs. 2 in der Fassung vom 10. Dezember 2013.
-11 Abs. 3 neu eingefügt am 13. Dezember 2016; Abs. 1 und 2 in der Fassung vom 17. November
+Steuergesetz, GS 25-66b), vom 17. November 2020 (GS 26-28) und vom 20. Dezember 2022
+(RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100d).
+2 Erlasstitel in der Fassung vom 20. Dezember 2022.
+3 SRSZ 172.200.
+4 Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
+5 SR 211.231.
+6 Abs. 2 in der Fassung vom 9. Dezember 2015.
+7 Abs. 3 in der Fassung vom 9. Dezember 2015.
+8 Abs. 1 in der Fassung vom 10. Dezember 2019.
+9 Abs. 3 in der Fassung vom 21. November 2006.
+10 Abs. 2 und 3 in der Fassung vom 10. Dezember 2019.
+11 Abs. 2 in der Fassung vom 10. Dezember 2013.
+12 Abs. 3 neu eingefügt am 13. Dezember 2016; Abs. 1 und 2 in der Fassung vom 17. November
 2020.
-12 Neu eingefügt am 21. November 2006.
-13 Neu eingefügt am 21. November 2006.
-14 Neu eingefügt am 21. November 2006.
-15 Abs. 4 aufgehoben am 17. November 2020.
-16 Aufgehoben am 10. Dezember 2019.
-17 Abs. 1 und 2 in der Fassung vom, Überschrift, Abs. 3 bis 5 aufgehoben am 10. Dezember 2019.
-18 Abs. 1 in der Fassung vom 10. Dezember 2019.
-19 Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November
+13 Überschrift in der Fassung vom 20. Dezember 2022.
+14 Neu eingefügt am 20. Dezember 2022.
+15 Neu eingefügt am 21. November 2006.
+16 Neu eingefügt am 21. November 2006.
+17 Neu eingefügt am 21. November 2006.
+18 Abs. 4 aufgehoben am 17. November 2020.
+19 Aufgehoben am 10. Dezember 2019.
+20 Abs. 1 und 2 in der Fassung vom, Abs. 3 bis 5 aufgehoben am 10. Dezember 2019; Überschrift
+in der Fassung vom 20. Dezember 2022.
+21 Abs. 1 in der Fassung vom 10. Dezember 2019.
+22 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 bis 4 aufgehoben am 20. Dezember 2022.
+23 GS 15-541.
+24 GS 19-27.
+25 Neu eingefügt am 17. November 2020; Überschrift in der Fassung vom 20. Dezember 2022.
+26 Neu eingefügt am 20. Dezember 2022.
+27 Überschrift, Abs. 1 und 2 in der Fassung vom 20. Dezember 2022.
+28 Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November
 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl
 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober
 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014
-2818), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 13. Dezember 2016 am
-1. Januar 2017 (Abl 2016 2871), vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001)
-und vom 17. November 2020 am 1. Januar 2021 (Abl 2020 2915) in Kraft getreten.
-20 Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung
-über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
-21 Neu eingefügt am 17. November 2020.
-22 Überschrift in der Fassung vom 17. November 2020.
+2818), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 13.Dezember 2016 am
+1. Januar 2017 (Abl 2016 2871), vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001),
+vom 17. November 2020 am 1. Januar 2021 (Abl 2020 2915) und vom 20. Dezember 2022 am
+1. Januar 2023 (Abl 2022 3168) in Kraft getreten.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 11
