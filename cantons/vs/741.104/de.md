@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3000/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3141/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr
 
-vom 15.12.2021 (Stand 01.01.2022)
+vom 15.12.2021 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -51,8 +51,8 @@ beschliesst:
 - a) Bewilligung zur Prüfung oder zu einer Kontrollfahrt
 - b) Ausstellen einer neuen Bewilligung nach Verlust, Diebstahl oder infolge anderer Umstände, die den Ersatz erforderlich machen
 - c) theoretische Basisprüfung
-- d) zusätzliche theoretische Prüfungen für die Kategorien C oder D oder die Unterkategorien C1 oder D1
-- e) Prüfung über die Zusatztheorie, welche zum Erstellen der Bewilligung für gewerbsmässige Personenbeförderung für Inhaber der Führerausweiskategorien B oder C, der Unterkategorien B1 oder C1 oder der Spezialkategorie F gefordert wird
+- d) \* zusätzliche theoretische Prüfungen für die Kategorien C oder D oder die Unterkategorien C1 oder D1
+- e) \* Prüfung über die Zusatztheorie, welche zum Erstellen der Bewilligung für gewerbsmässige Personenbeförderung für Inhaber der Führerausweiskategorien B oder C, der Unterkategorien B1 oder C1 oder der Spezialkategorie F gefordert wird
 - f) individuelle Theorieprüfung auf Gesuch hin
 - g) praktische Prüfung:
   -  Kategorie A, Unterkategorie A1
@@ -60,12 +60,12 @@ beschliesst:
   -  Kategorie C, CE, Unterkategorie C1, D1
   -  Kategorie D
   -  zusätzliche praktische Prüfung, welche zum Erstellen der Bewilligung für gewerbsmässige Transporte für Inhaber der Führerausweiskategorien B oder C, der Unterkategorien B1 oder C1 oder der Spezialkategorie F gefordert wird
-- h) Theorieprüfung CZV
+- h) \* Theorieprüfung CZV
 - i) besondere Prüfungen: für nachfolgende besondere Prüfungen, die von der Behörde angeordnet werden, wird eine Gebühr zwischen Fr. 30 und Fr. 180 je nach Umfang der Leistung erhoben, wenn die Gebühr dafür nicht in diesem Reglement vorgesehen ist: erneute theoretische und/oder praktische Prüfung, Kontrollfahrt, praktische Führerprüfung mit einem an eine Behinderung angepassten Fahrzeug, Fahreignungstest, praktische Führerprüfung der Kategorien G oder M, jede andere besondere Prüfung;
 - j) theoretische, praktische oder besondere Prüfung, für die keine Abmeldung 7 Werktage vor dem vorgesehenen Datum erfolgte: für die gewünschte oder angeordnete Prüfung vorgesehene Gebühr;
 - k) fristgerechte Annullierung einer praktischen Prüfung
 - l) Bewilligung für eine theoretische oder praktische Führerprüfung in einem anderen Kanton
-- m) Konsultation des Resultats einer Theorieprüfung
+- m) \* Konsultation des Resultats einer Theorieprüfung
 
 ###### Art. 4 Führerausweis und Bewilligungen
 
@@ -254,7 +254,7 @@ beschliesst:
 - k) jedes Mal, wenn die Kosten der Dienstleistung nach Zeitaufwand berechnet werden, kostet die Arbeitsstunde Fr. 120 pro Person;
 - l) zu nach Zeitaufwand berechneten Beträgen kommen die Reisekosten, welche eine nach Buchstabe d berechnete Stundenentschädigung und eine Kilometerentschädigung von Fr. 0,70 pro tatsächlich zurückgelegtem Kilometer umfassen. Die Reisekosten werden nicht erhoben bei Führer-prüfungen und bei Kontrollen von landwirtschaftlichen Fahrzeugen, die ausserhalb der offiziellen Kontrollhallen durchgeführt werden;
 - m) Grundausbildung zur Gewährung der Befreiung der Einzelprüfung vor der erstmaligen Inverkehrsetzung von typengenehmigten leichten Motorwagen
-- n) Verwaltungsgebühren für technische Kontrollen von landwirtschaftlichen Fahrzeugen durch Delegationsbetriebe
+- n) \* Verwaltungsgebühren für technische Kontrollen von landwirtschaftlichen Fahrzeugen durch Delegationsbetriebe
 - o) Expressversand
 - p) andere nicht in diesem Reglement vorgesehene Dienstleistungen: nach ihrer Wichtigkeit.
 
@@ -265,9 +265,29 @@ CSW RO/AGS 2021-176
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 15.12.2021 | 01.01.2022 | Erlass | Erstfassung | RO/AGS 2021-176 |
+| 21.12.2022 | 01.01.2023 | Art. 3 Abs. 1, d) | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 3 Abs. 1, e) | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 3 Abs. 1, m) | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 5 Abs. 1, a), 3. | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 5 Abs. 1, a), 4. | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 5 Abs. 1, b), 3. | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 5 Abs. 1, b), 4. | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 5 Abs. 1, d), 2. | geändert | RO/AGS 2022-105 |
+| 21.12.2022 | 01.01.2023 | Art. 13 Abs. 1, n) | geändert | RO/AGS 2022-105 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-176 |
+| Art. 3 Abs. 1, d) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 3 Abs. 1, e) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 3 Abs. 1, h) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 3 Abs. 1, m) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 5 Abs. 1, a), 3. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 5 Abs. 1, a), 4. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 5 Abs. 1, b), 3. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 5 Abs. 1, b), 4. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 5 Abs. 1, d), 2. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 13 Abs. 1, n) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
