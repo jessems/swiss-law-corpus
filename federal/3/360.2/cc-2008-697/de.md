@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung)"
 lang: "de"
-version: "2022-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220628/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220628-de-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem der Bundeskriminalpolizei
 
 (JANUS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 28. Juni 2022)
+vom 15. Oktober 2008 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -44,7 +44,7 @@ Das JANUS setzt sich aus folgenden Subsystemen zusammen:
 - a. System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes nach Artikel 10 BPI;
 - b. System Bundesdelikte nach Artikel 11 BPI;
 - c. System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer Strafverfolgungskompetenzen nach Artikel 13 BPI;
-- d. Geschäfts- und Aktenverwaltungssystem von fedpol nach Artikel 18 BPI.
+- d. Geschäfts- und Aktenverwaltungssystem des Bundesamts für Polizei (fedpol) nach Artikel 18 BPI.
 - e.[^5] System internationale und interkantonale Polizeikooperation nach Artikel 12 BPI.
 
 ###### Art. 2 Zweck des JANUS und seiner Subsysteme
@@ -90,7 +90,7 @@ Im JANUS werden Daten bearbeitet, die im Rahmen der Aufgaben der Bundeskriminalp
 
 ###### Art. 4 Verantwortliche Behörde
 
-<sup>1</sup> Das Bundesamt für Polizei (fedpol) trägt die Verantwortung für das JANUS. Es erlässt ein Bearbeitungsreglement und bestellt einen Kontrolldienst.
+<sup>1</sup> Fedpol trägt die Verantwortung für das JANUS. Es erlässt ein Bearbeitungsreglement und bestellt einen Kontrolldienst.
 
 <sup>2</sup> Der Kontrolldienst ist verantwortlich für die Einhaltung der Verordnung, ihrer Anhänge und des Bearbeitungsreglementes durch die Benutzerinnen und Benutzer sowie für die Datenpflege im Rahmen von Erfassung, Bearbeitung und Löschung der Daten.
 
@@ -215,15 +215,16 @@ Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge no
 
 - a.[^35] die Bundeskriminalpolizei, die Abteilung Einsatzzentrale und die Abteilung Operative Polizeikooperation bei der Hauptabteilung Internationale Polizeikooperation sowie die Sektion Polizeisysteme der Hauptabteilung Dienste;
 - b. die Bundesanwaltschaft;
-- c.[^36] die kriminalpolizeilichen Dienste der Kantone, die im Rahmen ihrer Zuständigkeit mit der Bundeskriminalpolizei und der Abteilung Analyse des Bundesamtes sowie der Abteilung Analyse des Nachrichtendienstes des Bundes (NDB) zusammenarbeiten (Art. 10 Abs. 4 Bst. c und 11 Abs. 5 Bst. c BPI);
-- d.[^37] die Abteilung Analyse des Bundesamtes sowie der NDB zur Erstellung von Analysen im Rahmen seiner Tätigkeit nach dem NDG;
-- e.[^38] der NDB zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach den Artikeln 67 Absatz 2 und 68 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^39] (AIG);
-- f. der Rechtsdienst des Bundesamtes für den Erlass von Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach den Artikeln 67 Absatz 2 und 68 AIG;
+- c.[^36] die kriminalpolizeilichen Dienste der Kantone, die im Rahmen ihrer Zuständigkeit mit der Bundeskriminalpolizei und der Abteilung Analyse von fedpol[^37] sowie der Abteilung Analyse des Nachrichtendienstes des Bundes (NDB) zusammenarbeiten (Art. 10 Abs. 4 Bst. c und 11 Abs. 5 Bst. c BPI);
+- d.[^38] die Abteilung Analyse von fedpol sowie der NDB zur Erstellung von Analysen im Rahmen seiner Tätigkeit nach dem NDG;
+- e.[^39] der NDB zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach den Artikeln 67 Absatz 2 und 68 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^40] (AIG);
+- f. der Rechtsdienst von fedpol für den Erlass von Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach den Artikeln 67 Absatz 2 und 68 AIG;
 - g. der Kontrolldienst;
-- h.[^40] die Datenschutzberaterin oder der Datenschutzberater des Bundesamtes und des NDB;
+- h.[^41] die Datenschutzberaterin oder der Datenschutzberater von fedpol und des NDB;
 - i. die Projektleiterin oder der Projektleiter und die Systemadministratoren;
-- j. der Direktionsbereich Internationale Rechtshilfe des Bundesamtes für Justiz ausschliesslich im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 1981[^41];
-- k.[^42] die für die Strafverfolgung, die Risikoanalyse sowie die Personenkontrolle an der Grenze und im Inland eingesetzten Mitarbeiterinnen und Mitarbeiter des Bundesamts für Zoll und Grenzsicherheit.[^43]
+- j. der Direktionsbereich Internationale Rechtshilfe des Bundesamtes für Justiz ausschliesslich im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 1981[^42];
+- k.[^43] die für die Strafverfolgung, die Risikoanalyse sowie die Personenkontrolle an der Grenze und im Inland eingesetzten Mitarbeiterinnen und Mitarbeiter des Bundesamts für Zoll und Grenzsicherheit.
+- l.[^44] die Stelle von fedpol, die für die Erfüllung der Aufgaben nach dem Vorläuferstoffgesetz vom 25. September 2020[^45] zuständig ist, zur Bearbeitung von Gesuchen um Erwerbs- und Ausnahmebewilligungen, zur Überprüfung dieser Bewilligungen und zur Bearbeitung von Verdachtsmeldungen.[^46]
 
 <sup>2</sup> Den Stellen bei fedpol, die keine Strafverfolgungsaufgaben wahrnehmen, aber für die Triage und Verwaltung der Dossiers zuständig sind, kann zur Erfüllung ihrer gesetzlichen Aufgaben ein auf ihre Bedürfnisse beschränkter Online-Zugriff auf JANUS gewährt werden.
 
@@ -249,7 +250,7 @@ Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge no
 
 <sup>1</sup> Die Bundeskriminalpolizei und die beteiligten kriminalpolizeilichen Dienste der Kantone geben die von ihnen erhobenen Daten selbst ins JANUS ein. Sie bestimmen dabei die Kategorien der Vorgänge und qualifizieren die erfassten Vorgänge als gesichert oder ungesichert anhand ihrer Herkunft, der Art der Beschaffung, ihres Inhalts und bereits vorhandener Daten.
 
-<sup>2</sup> Ausser den Daten nach Artikel 3 Absatz 5 werden bis zu ihrer Überprüfung durch den Kontrolldienst die Daten in der Unterkategorie «Personen und Vorgänge» provisorisch erfasst.[^44]
+<sup>2</sup> Ausser den Daten nach Artikel 3 Absatz 5 werden bis zu ihrer Überprüfung durch den Kontrolldienst die Daten in der Unterkategorie «Personen und Vorgänge» provisorisch erfasst.[^47]
 
 ###### Art. 14 Aktualität und Integrität der Daten
 
@@ -297,7 +298,7 @@ Er prüft insbesondere:
 Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten an die folgenden, nach Artikel 4 ZentG zur Zusammenarbeit verpflichteten Behörden weitergeben:
 
 - a. den Strafverfolgungsbehörden; insbesondere den Staatsanwaltschaften, Untersuchungsrichtern, Rechtshilfebehörden und den Organen der gerichtlichen Polizei des Bundes und der Kantone;
-- b.[^45] den Polizeistellen; insbesondere den Organen der Sicherheits- und Verwaltungspolizei des Bundes und der Kantone sowie den mit dem Vollzug des BWIS<sup>[^46]</sup> betrauten Behörden des Bundes;
+- b.[^48] den Polizeistellen; insbesondere den Organen der Sicherheits- und Verwaltungspolizei des Bundes und der Kantone sowie den mit dem Vollzug des BWIS<sup>[^49]</sup> betrauten Behörden des Bundes;
 - c. den Grenzwacht- und Zollorganen;
 - d. den Behörden des Bundes und der Kantone, die ausländerrechtliche Aufgaben wahrnehmen, für die Einreise und den Aufenthalt von Ausländern und Ausländerinnen, für die Gewährung von Asyl oder für die Anordnung der vorläufigen Aufnahme zuständig sind;
 - e. den Einwohnerkontrollen und den für die Führung des Handels‑, Zivilstands‑, Steuer‑, Strassenverkehrs- und Zivilluftfahrtsregisters sowie des Grundbuches zuständigen Behörden;
@@ -312,7 +313,7 @@ Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Personendat
 - b. den Behörden nach Absatz 1 Buchstaben b und c für deren gerichtspolizeiliche Ermittlungsverfahren sowie für die Aufgabenerfüllung nach dem BWIS;
 - c. den Behörden nach Absatz 1 Buchstabe d für die Wahrnehmung ausländerrechtlicher Aufgaben sowie zur Verhinderung oder Verfolgung von Missbräuchen der Einreise- und Aufenthaltsbestimmungen und der Asylgesetzgebung.
 
-<sup>3</sup> Die Voraussetzungen der Auskunftserteilung von Behörden nach Absatz 2 ergeben sich sinngemäss aus Artikel 4 Absätze 2–4 der Verordnung vom 30. November 2001[^47] über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt für Polizei.
+<sup>3</sup> Die Voraussetzungen der Auskunftserteilung von Behörden nach Absatz 2 ergeben sich sinngemäss aus Artikel 4 Absätze 2–4 der Verordnung vom 30. November 2001[^50] über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt für Polizei.
 
 ###### Art. 19 Weitergabe von Daten an weitere Empfänger
 
@@ -324,11 +325,11 @@ Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigte
 - b. den Internationalen Gerichten sowie den Internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich EUROPOL und INTERPOL), sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
 - c. den Finanzbehörden des Bundes und der Kantone;
 - d. der Eidgenössischen Finanzverwaltung;
-- e. der Eidgenössischen Finanzmarktaufsicht[^48];
-- f. der Eidgenössischen Finanzmarktaufsicht[^49];
+- e. der Eidgenössischen Finanzmarktaufsicht[^51];
+- f. der Eidgenössischen Finanzmarktaufsicht[^52];
 - g. der Eidgenössischen Spielbankenkommission;
 - h. dem Staatssekretariat für Wirtschaft;
-- i.[^50] Bundesbehörden, die mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS[^51] betraut sind;
+- i.[^53] Bundesbehörden, die mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS[^54] betraut sind;
 - j. dem Bundesamt für Zivilluftfahrt;
 - k. den Behörden, welche zuständig sind für den Erwerb von Grundstücken durch Personen im Ausland;
 - l. nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
@@ -342,10 +343,10 @@ Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Personendat
 - b. den Internationalen Gerichten sowie den Internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich EUROPOL und INTERPOL), für die Bearbeitung konkreter Fälle, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
 - c. den Finanzbehörden des Bundes und der Kantone für deren gerichtspolizeiliche Ermittlungen im Fiskalbereich;
 - d. der Eidgenössischen Finanzverwaltung für deren verwaltungsstrafrechtliche Verfahren;
-- e.[^52] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^53], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
-- f.[^54] …
+- e.[^55] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^56], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
+- f.[^57] …
 - g. der Eidgenössischen Spielbankenkommission zur Unterstützung derer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
-- h.[^55] den mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt.
+- h.[^58] den mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt.
 
 <sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten auf Verlangen alle Personendaten bekannt gegeben.
 
@@ -382,9 +383,9 @@ Daten aus dem JANUS dürfen in ein spezielles externes Analysesystem überführt
 
 <sup>3</sup> Die Löschung nach den Artikeln 15 und 16 bleibt vorbehalten.
 
-<sup>4</sup> Die in den Unterkategorien gespeicherten Daten, die einen Bezug aufweisen zur Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^56] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
+<sup>4</sup> Die in den Unterkategorien gespeicherten Daten, die einen Bezug aufweisen zur Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^59] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
 
-<sup>5</sup> Die in den Unterkategorien gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^57] gelöscht.
+<sup>5</sup> Die in den Unterkategorien gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^60] gelöscht.
 
 <sup>6</sup> Daten der Unterkategorien «Geschäfts- und Aktenverwaltung» und «Polizeirapportsystem», die nicht mit anderen Subsystemen oder Unterkategorien verknüpft sind, werden drei Jahre nach deren Erfassung gelöscht.
 
@@ -396,7 +397,7 @@ Werden Daten im JANUS gelöscht, ausgenommen bei Daten über Drittpersonen (Art.
 
 ###### Art. 24 Archivierung
 
-<sup>1</sup> Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^58] über den Datenschutz nach dem Archivierungsgesetz vom 26. Juni 1998[^59].
+<sup>1</sup> Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^61] über den Datenschutz nach dem Archivierungsgesetz vom 26. Juni 1998[^62].
 
 <sup>2</sup> Die Bundeskriminalpolizei bietet spätestens bei der Löschung eines ganzen Datenblocks die dazugehörigen Daten und Unterlagen dem Bundesarchiv an.
 
@@ -409,16 +410,16 @@ Werden Daten im JANUS gelöscht, ausgenommen bei Daten über Drittpersonen (Art.
 Gesuche um Auskunft betreffend JANUS richten sich:
 
 - a. nach Artikel 8 BPI bei erfassten Daten nach Artikel 3 Absatz 1;
-- b. nach Artikel 8 BPI bei erfassten Daten nach Artikel 3 Absatz 3. Die nach Artikel 7 Absatz 5 des Abkommens vom 24. September 2004[^60] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt verlangte Konsultation der übermittelnden Partei wird im Rahmen der Prüfung nach Artikel 8 Absatz 1 Buchstabe a BPI durchgeführt;
+- b. nach Artikel 8 BPI bei erfassten Daten nach Artikel 3 Absatz 3. Die nach Artikel 7 Absatz 5 des Abkommens vom 24. September 2004[^63] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt verlangte Konsultation der übermittelnden Partei wird im Rahmen der Prüfung nach Artikel 8 Absatz 1 Buchstabe a BPI durchgeführt;
 - c. nach Artikel 7 Absatz 4 BPI bei erfassten Daten nach Artikel 3 Absatz 2;
 - d. nach kantonalem Recht bei erfassten Daten nach Artikel 3 Absatz 5.
 
-###### Art. 26[^61] Datensicherheit
+###### Art. 26[^64] Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^62] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^63].
+- a. die Verordnung vom 14. Juni 1993[^65] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^66].
 
 ###### Art. 27 Protokollierung
 
@@ -443,7 +444,7 @@ Die Kantone übernehmen:
 
 <sup>2</sup> Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
-# 5a. Abschnitt:[^64] Auswertungsplattformen
+# 5a. Abschnitt:[^67] Auswertungsplattformen
 
 ###### Art. 29a Dateneinspeisung
 
@@ -477,7 +478,7 @@ Neben den Auswertungsplattformen dürfen für die Zwecke nach Artikel 29*c* kein
 
 Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge notwendig ist, einen Online-Zugriff auf die von ihnen oder in ihrem Auftrag bearbeiteten Daten der Grob- und der Feinauswertungsplattform:
 
-- a. die zuständigen Stellen von fedpol zur Erfüllung ihrer Aufgaben nach dem ZentG vom 7. Oktober 1994, nach der Strafprozessordnung (StPO)[^65], nach dem Rechtshilfegesetz vom 20. März 1981[^66] und nach der Organisationsverordnung vom 17. November 1999[^67] für das Eidgenössische Justiz- und Polizeidepartement;
+- a. die zuständigen Stellen von fedpol zur Erfüllung ihrer Aufgaben nach dem ZentG vom 7. Oktober 1994, nach der Strafprozessordnung (StPO)[^68], nach dem Rechtshilfegesetz vom 20. März 1981[^69] und nach der Organisationsverordnung vom 17. November 1999[^70] für das Eidgenössische Justiz- und Polizeidepartement;
 - b. die zuständigen Stellen des Bundesamtes für Justiz zur Erfüllung ihrer Aufgaben nach dem Rechtshilfegesetz und der Organisationsverordnung für das Eidgenössische Justiz- und Polizeidepartement;
 - c. die zuständigen Stellen der Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der Strafprozessordnung;
 - d. die mit datenschutzrechtlichen Aufgaben betrauten Stellen von fedpol zur Erfüllung ihrer Aufgaben;
@@ -513,24 +514,24 @@ Auf den Auswertungsplattformen gespeicherte Personendaten können auf Anfrage od
 Wurden die Daten zu den Akten eines Strafverfahrens genommen, so werden sie auf den Auswertungsplattformen gelöscht:
 
 - a. mit Eingang des rechtskräftigen Urteils;
-- b. mit Einstellung des Verfahrens, soweit diese nicht in Anwendung von Artikel 319 Absatz 1 Buchstabe a oder c StPO[^68] erfolgte;
+- b. mit Einstellung des Verfahrens, soweit diese nicht in Anwendung von Artikel 319 Absatz 1 Buchstabe a oder c StPO[^71] erfolgte;
 - c. mit Ablauf der Verfolgungsverjährung.
 
 <sup>3</sup> Wurden die Daten zu den Akten eines internationalen Rechtshilfeverfahrens genommen, so werden die Daten auf den Auswertungsplattformen ohne Gegenbericht der Vollzugs- oder der Aufsichtsbehörde fünf Jahre nach Eintritt der Rechtskraft einer Schlussverfügung automatisch gelöscht. Die Aufsichts- oder die Vollzugsbehörde kann nach Rücksprache mit dem um Rechtshilfe ersuchenden Staat die Löschfrist verlängern, längstens jedoch bis zur Verfolgungsverjährung.
 
 ###### Art. 29k Akteneinsicht
 
-Die Verfahrensleitung oder die Aufsichts- oder die Vollzugsbehörde erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes gemäss Artikel 10 BPI bearbeitet und aufbewahrt werden. Die Einschränkungen richten sich nach der StPO[^69].
+Die Verfahrensleitung oder die Aufsichts- oder die Vollzugsbehörde erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes gemäss Artikel 10 BPI bearbeitet und aufbewahrt werden. Die Einschränkungen richten sich nach der StPO[^72].
 
 ###### Art. 29l Auskunftsrecht
 
-<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System Bundesdelikte gemäss Artikel 11 BPI aufbereitet werden. Die Einschränkungen richten sich nach Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^70] über den Datenschutz (DSG).
+<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System Bundesdelikte gemäss Artikel 11 BPI aufbereitet werden. Die Einschränkungen richten sich nach Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^73] über den Datenschutz (DSG).
 
 <sup>2</sup> Ein Recht auf Einsicht vor Ort in die Daten der Auswertungsplattformen wird aus Gründen der Informationssicherheit nicht gewährt.
 
 ###### Art. 29m Archivierung der Daten
 
-Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden, wenn sie nicht mehr benötigt werden oder bevor sie gelöscht werden müssen, dem Bundesarchiv gemäss Archivierungsgesetz vom 26. Juni 1998[^71] zur Übernahme angeboten.
+Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden, wenn sie nicht mehr benötigt werden oder bevor sie gelöscht werden müssen, dem Bundesarchiv gemäss Archivierungsgesetz vom 26. Juni 1998[^74] zur Übernahme angeboten.
 
 ###### Art. 29n Datensicherheit
 
@@ -538,26 +539,26 @@ Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^72] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^73].[^74]
+- a. die Verordnung vom 14. Juni 1993[^75] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^76].[^77]
 
 <sup>2</sup> Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
-# 5b. Abschnitt:[^75] Datenindex Terrorismus[^76]
+# 5b. Abschnitt:[^78] Datenindex Terrorismus[^79]
 
 ###### Art. 29o Verantwortliche Behörde
 
 Fedpol ist für den technischen Betrieb, die Wartung und die Weiterentwicklung des Datenindex Terrorismus verantwortlich.
 
-###### Art. 29p[^77]
+###### Art. 29p[^80]
 
-###### Art. 29q[^78] Informationsabgleich
+###### Art. 29q[^81] Informationsabgleich
 
 Für den Informationsabgleich nach Artikel 17*a* Absatz 2 BPI setzt fedpol dem Stand der Technik entsprechende Technologien ein. Es stellt sicher, dass keine Personendaten unrechtmässig bearbeitet werden.
 
 ###### Art. 29r Verwendung und Zugriff im Einzelfall
 
-<sup>1</sup> Der Datenindex Terrorismus wird von den zuständigen Stellen von fedpol verwendet, die für die Führung des Nationalen Zentralbüros Interpol zur Erfüllung der Aufgaben nach der Verordnung vom 21. Juni 2013[^79] über das Nationale Zentralbüro Interpol Bern zuständig sind.
+<sup>1</sup> Der Datenindex Terrorismus wird von den zuständigen Stellen von fedpol verwendet, die für die Führung des Nationalen Zentralbüros Interpol zur Erfüllung der Aufgaben nach der Verordnung vom 21. Juni 2013[^82] über das Nationale Zentralbüro Interpol Bern zuständig sind.
 
 <sup>2</sup>
 
@@ -566,7 +567,7 @@ Zugriff nehmen können zudem:
 - a. die mit datenschutzrechtlichen Aufgaben betrauten Stellen von fedpol zur Erfüllung ihrer Aufgaben;
 - b. die mit technischen Aufgaben betrauten Stellen der Bundesverwaltung zur Erfüllung ihrer Aufgaben.
 
-###### Art. 29s[^80]
+###### Art. 29s[^83]
 
 ###### Art. 29t Protokollierung der Abfragen
 
@@ -580,9 +581,9 @@ Die im Datenindex Terrorismus abgelegten Daten werden bei jeder Aktualisierung �
 
 ###### Art. 29v Auskunftsrecht
 
-<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die im Datenindex Terrorismus abgeglichen werden. Die Einschränkungen richten sich nach Artikel 9 DSG[^81].
+<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die im Datenindex Terrorismus abgeglichen werden. Die Einschränkungen richten sich nach Artikel 9 DSG[^84].
 
-<sup>2</sup> Ein Recht auf Einsicht vor Ort in den Datenindex Terrorismus wird nicht gewährt.[^82]
+<sup>2</sup> Ein Recht auf Einsicht vor Ort in den Datenindex Terrorismus wird nicht gewährt.[^85]
 
 ###### Art. 29w Datensicherheit
 
@@ -590,8 +591,8 @@ Die im Datenindex Terrorismus abgelegten Daten werden bei jeder Aktualisierung �
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^83] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^84].[^85]
+- a. die Verordnung vom 14. Juni 1993[^86] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^87].[^88]
 
 <sup>2</sup> Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -599,7 +600,7 @@ Für die Gewährleistung der Datensicherheit gelten:
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die JANUS-Verordnung vom 30. November 2001[^86] wird aufgehoben.
+Die JANUS-Verordnung vom 30. November 2001[^89] wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -618,7 +619,7 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | PR | ER | GA | Intranet |  | Blüte |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Polizeirapportierung | Ereignisprotokolle Tagesjournale | Geschäftskontrolle Aktenverwaltung | Mail | Polizeiliche Informationen | Falschgeldtypen<br>und -techniken |
-| **fedpol – Bundeskriminalpolizei (BKP)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Bundeskriminalpolizei (BKP) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C BKP + FachreferentIn | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Ermittlungsoffiziere | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Abteilungschefs | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
@@ -635,7 +636,7 @@ Anhang 2
 | ProjektauftraggeberIn | D | G | D | D | G | – | A* | A* | A* | A | G | – |
 | KOBIK | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | C + MA Zeugenschutzstelle | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
-| **fedpol – Internationale Polizeikooperation (IPK)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Internationale Polizeikooperation (IPK) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C IPK | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Operative Polizeikooperation (User) | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Operative Polizeikooperation (Superuser) | D* | G | D* | D* | G | G | A* | A* | A* | A | G | – |
@@ -644,7 +645,7 @@ Anhang 2
 | Strategie (AC, FBL, MA) | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Führungsunterstützung FUR | – | – | – | – | – | – | – | – | A* | A | G | – |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -658,10 +659,11 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | PR | ER | GA | Intranet |  | Blüte |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Polizeirapportierung | Ereignisprotokolle Tagesjournale | Geschäftskontrolle Aktenverwaltung | Mail | Polizeiliche Informationen | Falschgeldtypen<br>und -techniken |
-| **fedpol – Dienste (DST)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Dienste (DST) |  |  |  |  |  |  |  |  |  |  |  |  |
 | Polizeisysteme (EDV-AnalytikerIn) | D | G | D | D | G | G | D | D | D | D | D | D |
 | Sektion Hooliganismus | G | G | G | G | G | – | A* | A* | A* | A | G | – |
-| Zentralstellen Sprengstoff, Pyrotechnik und Waffen | – | – | – | – | – | – | – | – | A* | A | G | – |
+| [tab]Zentralstelle Waffen | – | – | – | – | – | – | – | – | A* | A | G | – |
+| Zentralstelle Explosivstoffe | G | G | – | – | – | – | – | – | A* | A | G | – |
 | KILA | – | – | – | – | – | – | – | – | – | A | G | – |
 | C + MA AFIS/DNA Services | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + MA AFIS I - III | – | – | – | – | – | – | – | – | – | A | – | – |
@@ -674,16 +676,16 @@ Anhang 2
 | C + MA RIPOL Personenfahndung | – | – | – | – | – | – | – | – | G | A | – | – |
 | C + MA RIPOL Sachfahndung | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + Stv. C A Ausweise und besondere Aufgaben | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – Bundessicherheitsdient (BSD)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Bundessicherheitsdient (BSD) |  |  |  |  |  |  |  |  |  |  |  |  |
 | AC, RedaktorIn | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + MA GELA | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + MASPEVE, SIBUK, SIBEL | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + MA SIBUK | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – Stab** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Stab |  |  |  |  |  |  |  |  |  |  |  |  |
 | DatenschutzberaterIn + Stv | G | G | G | G | G | G | G | G | G | A | G | – |
 | Rechtsdienst | G | – | – | – | – | – | – | – | – | A | G | – |
 | C + MA MROS | G | – | – | – | – | – | – | – | A* | A | G | – |
-| **NDB** |  |  |  |  |  |  |  |  |  |  |  |  |
+| NDB |  |  |  |  |  |  |  |  |  |  |  |  |
 | Auswertung / Analyse | G | G | – | – | – | G | – | – | – | A | G | – |
 | Ausländerdienst | G | – | – | – | – | – | – | – | – | A | G | – |
 | Beschaffung | G | G | – | – | – | G | – | – | – | A | G | – |
@@ -692,7 +694,7 @@ Anhang 2
 | DatenschutzberaterIn NDB | G | – | – | – | – | – | – | – | – | A | – | – |
 | Bereich Sicherheit | P | – | – | – | – | – | – | – | – | A | G | – |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -706,9 +708,9 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | PR | ER | GA | Intranet |  | Blüte |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Polizeirapportierung | Ereignisprotokolle Tagesjournale | Geschäftskontrolle Aktenverwaltung | Mail | Polizeiliche<br>Informationen | Falschgeldtypen<br>und -techniken |
-| **ISC – EJPD** |  |  |  |  |  |  |  |  |  |  |  |  |
+| ISC – EJPD |  |  |  |  |  |  |  |  |  |  |  |  |
 | SystementwicklerIn | D | G | D | D | G | D | D | D | D | A | D | D |
-| **Kantonale Polizeikorps der Schweiz** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kantonale Polizeikorps der Schweiz |  |  |  |  |  |  |  |  |  |  |  |  |
 | JANUS-SuperuserIn | D* | G | D* | D* | G | G | – | – | – | A | G | – |
 | MA Polizeikorps | A* | G | A* | A* | G | – | – | – | – | A | G | – |
 | AnalystIn | A* | G | A* | A* | G | G | – | – | – | A | G | – |
@@ -716,25 +718,25 @@ Anhang 2
 | Übrige MA Polizeikorps (IT, Sekr. etc.) | – | – | – | – | – | – | – | – | – | A | G | – |
 | Log. + Admin. Unterstützung | – | – | – | – | – | – | – | – | – | A | G | – |
 | Kantonaler Webredaktor/-iIn | – | – | – | – | – | – | – | – | – | A | D* | – |
-| **Andere Behörden** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Andere Behörden |  |  |  |  |  |  |  |  |  |  |  |  |
 | UR + Stawa Bund | P | – | G | G | – | – | – | – | – | A | G | – |
 | UR + Stawa Kantone | P | – | G | G | – | – | – | – | – | A | G | – |
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Bundesamt für Zoll und Grenzsicherheit** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bundesamt für Zoll und Grenzsicherheit |  |  |  |  |  |  |  |  |  |  |  |  |
 | Fachliche Anwendungsverantwortliche (FAV) Grenzkontrollsysteme | – | – | – | – | – | – | – | – | – | A | G | – |
 | Technische Anwendungsverantwortliche (TAV) Grenzkontrollsysteme | – | – | – | – | – | – | – | – | – | A | G | – |
-| **DB Strafverfolgung** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DB Strafverfolgung |  |  |  |  |  |  |  |  |  |  |  |  |
 | Mitarbeitende Vorermittlung und Zollfahndung | G | G | – | G | G | – | – | – | – | A | G | – |
-| **DB Risikoanalyse** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DB Risikoanalyse |  |  |  |  |  |  |  |  |  |  |  |  |
 | C Direktionsbereich | G | G | – | G | G | – | – | – | – | A | G | – |
 | Abteilung Risikoanalyse (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Abteilung Information und Lage (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Sektion Nachrichtennetzwerk (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
-| **DB Operationen** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DB Operationen |  |  |  |  |  |  |  |  |  |  |  |  |
 | Einsatzzentralen (C und Mitarbeitende) | G | G | – | G | G | – | – | – | – | A | G | – |
 | Verbindungsbüros und CCPD (C und Mitarbeitende) | G | G | – | G | G | – | – | – | – | A | G | – |
-| **Bundesanwaltschaft** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bundesanwaltschaft |  |  |  |  |  |  |  |  |  |  |  |  |
 | Abteilung Staatsschutz und Spezialtatbestände / organisierte Kriminalität | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Abteilung Wirtschaftskriminalität I + II | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Kompetenzzentrum Wirtschaft und Finanzen | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
@@ -742,7 +744,7 @@ Anhang 2
 | Kompetenzzentrum Terrorismus und Völkerstrafrecht | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | die Zweigstellen Lausanne, Lugano und Zürich | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -758,16 +760,16 @@ Anhang 2
 | Stelle | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Protokollierung | Benutzer-<br>Verwaltung | Datenkontrolle | Abgabe an <br>Bundesarchiv |
-| **fedpol** |  |  |  |  |
+| fedpol |  |  |  |  |
 | JANUS ProjektleiterIn + -administratorIn | G | D | G | – |
 | C + Stv Kontrolldienst KJI | D | G | D | G |
 | MA Kontrolldienst KJI | – | – | D | – |
 | DatenschutzberaterIn + Stv | G | G | G | – |
 | ArchivarIn fedpol | – | – | – | D |
-| **ISC-EJPD** |  |  |  |  |
+| ISC-EJPD |  |  |  |  |
 | SystementwicklerIn | D | D | D | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -783,7 +785,7 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | PR | ER | GA | Intranet |  | Blüte |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Polizeirapportierung | Ereignisprotokolle Tagesjournale | Geschäftskontrolle Aktenverwaltung | Mail | Polizeiliche<br>Informationen | Falschgeldtypen <br>und -techniken |
-| **fedpol – Bundeskriminalpolizei (BKP)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Bundeskriminalpolizei (BKP) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C BKP + FachreferentIn | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Ermittlungsoffiziere | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Abteilungschefs | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
@@ -800,7 +802,7 @@ Anhang 2
 | ProjektauftraggeberIn | D | – | D | D | – | G | A* | A* | A* | A | G | – |
 | KOBIK | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | C+MA Zeugenschutzstelle | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
-| **fedpol – Internationale Polizeikooperation (IPK)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Internationale Polizeikooperation (IPK) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C IPK | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Operative Polizeikooperation (User) | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Operative Polizeikooperation (Superuser) | D* | G | D* | D* | G | G | A* | A* | A* | A | G | – |
@@ -809,7 +811,7 @@ Anhang 2
 | Strategie (AC, FBL, MA) | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Führungsunterstützung FUR | – | – | – | – | – | – | – | – | A* | A | G | – |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -823,10 +825,11 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | PR | ER | GA | Intranet |  | Blüte |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Polizeirapportierung | Ereignisprotokolle Tagesjournale | Geschäftskontrolle Aktenverwaltung | Mail | Polizeiliche Informationen | Falschgeldtypen <br>und -techniken |
-| **fedpol – Dienste (DST)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Dienste (DST) |  |  |  |  |  |  |  |  |  |  |  |  |
 | Polizeisysteme (EDV-AnalytikerIn) | D | G | D | D | G | G | D | D | D | D | D | D |
 | Sektion Hooliganismus | G | G | – | G | G | – | A* | A* | A* | A | G | – |
-| Zentralstellen Sprengstoff, Pyrotechnik und Waffen | – | – | – | – | – | – | – | – | A* | A | G | – |
+| [tab]Zentralstelle Waffen | – | – | – | – | – | – | – | – | A* | A | G | – |
+| Zentralstelle Explosivstoffe | G | G | – | – | – | – | – | – | A* | A | G | – |
 | KILA | – | – | – | – | – | – | – | – | – | A | G | – |
 | C + MA AFIS/DNA Services | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + MA AFIS I – III | – | – | – | – | – | – | – | – | – | A | – | – |
@@ -839,16 +842,16 @@ Anhang 2
 | C + MA RIPOL Personenfahndung | – | – | – | – | – | – | – | – | G | A | – | – |
 | C + MA RIPOL Sachfahndung | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + Stv. C A Ausweise und besondere Aufgaben | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – Bundessicherheitsdient (BSD)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Bundessicherheitsdient (BSD) |  |  |  |  |  |  |  |  |  |  |  |  |
 | AC, RedaktorIn | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + MA GELA | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + MA SPEVE, SIBUK, SIBEL | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + MA SIBUK | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – Stab** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Stab |  |  |  |  |  |  |  |  |  |  |  |  |
 | DatenschutzberaterIn + Stv | G | G | G | G | G | G | G | G | G | A | G | – |
 | Rechtsdienst | G | – | – | – | – | – | – | – | – | A | G | – |
 | C + MA MROS | G | – | – | – | – | – | – | – | A* | A | G | – |
-| **NDB** |  |  |  |  |  |  |  |  |  |  |  |  |
+| NDB |  |  |  |  |  |  |  |  |  |  |  |  |
 | Auswertung / Analyse | G | G | – | – | – | G | – | – | – | A | G | – |
 | Ausländerdienst | G | – | – | – | – | – | – | – | – | A | G | – |
 | Beschaffung | G | G | – | – | – | G | – | – | – | A | G | – |
@@ -857,7 +860,7 @@ Anhang 2
 | DatenschutzberaterIn NDB | G | – | – | – | – | – | – | – | – | A | – | – |
 | Bereich Sicherheit | P | – | – | – | – | – | – | – | – | A | G | – |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -871,9 +874,9 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | PR | ER | GA | Intranet |  | Blüte |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Polizeirapportierung | Ereignisprotokolle Tagesjournale | Geschäftskontrolle Aktenverwaltung | Mail | Polizeiliche <br>Informationen | Falschgeldtypen <br>und -techniken |
-| **ISC – EJPD** |  |  |  |  |  |  |  |  |  |  |  |  |
+| ISC – EJPD |  |  |  |  |  |  |  |  |  |  |  |  |
 | SystementwicklerIn | D | G | D | D | G | D | D | D | D | A | D | D |
-| **Kantonale Polizeikorps der Schweiz** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kantonale Polizeikorps der Schweiz |  |  |  |  |  |  |  |  |  |  |  |  |
 | JANUS-SuperuserIn | D* | G | D* | D* | G | G | – | – | – | A | G | – |
 | MA Polizeikorps | A* | G | A* | A* | G | – | – | – | – | A | G | – |
 | AnalystIn | A* | G | A* | A* | G | G | – | – | – | A | G | – |
@@ -881,28 +884,28 @@ Anhang 2
 | Übrige MA Polizeikorps (IT, Sekr. etc.) | – | – | – | – | – | – | – | – | – | A | G | – |
 | Log. + Admin. Unterstützung | – | – | – | – | – | – | – | – | – | A | G | – |
 | Kantonaler Webredaktor/-iIn | – | – | – | – | – | – | – | – | – | A | D* | – |
-| **Andere Behörden** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Andere Behörden |  |  |  |  |  |  |  |  |  |  |  |  |
 | UR + Stawa Bund | P | – | G | G | – | – | – | – | – | A | G | – |
 | UR + Stawa Kantone | P | – | G | G | – | – | – | – | – | A | G | – |
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Bundesamt für Zoll und Grenzsicherheit** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bundesamt für Zoll und Grenzsicherheit |  |  |  |  |  |  |  |  |  |  |  |  |
 | Fachliche Anwendungsverantwortliche (FAV) Grenzkontrollsysteme | – | – | – | – | – | – | – | – | – | A | G | – |
 | Technische Anwendungsverantwortliche (TAV) Grenzkontrollsysteme | – | – | – | – | – | – | – | – | – | A | G | – |
-| **DB Strafverfolgung** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DB Strafverfolgung |  |  |  |  |  |  |  |  |  |  |  |  |
 | Mitarbeitende Vorermittlung und Zollfahndung | G | G | – | G | G | – | – | – | – | A | G | – |
-| **DB Risikoanalyse** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DB Risikoanalyse |  |  |  |  |  |  |  |  |  |  |  |  |
 | C Direktionsbereich | G | G | – | G | G | – | – | – | – | A | G | – |
 | Abteilung Risikoanalyse (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Abteilung Information und Lage (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Sektion Nachrichtennetzwerk (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
-| **DB Operationen** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DB Operationen |  |  |  |  |  |  |  |  |  |  |  |  |
 | Einsatzzentralen (C und Mitarbeitende) | G | G | – | G | G | – | – | – | – | A | G | – |
 | Verbindungsbüros und CCPD (C und Mitarbeitende) | G | G | – | G | G | – | – | – | – | A | G | – |
-| **Kantonale Behörden** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kantonale Behörden |  |  |  |  |  |  |  |  |  |  |  |  |
 | Fremdenpolizei der Stadt Bern (FREPO Bern) | G | G | G | G | G | – | – | – | – | A | G | – |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -916,16 +919,16 @@ Anhang 2
 | Stelle | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Protokollierung | Benutzer-<br>Verwaltung | Datenkontrolle | Abgabe an <br>Bundesarchiv |
-| **fedpol** |  |  |  |  |
+| fedpol |  |  |  |  |
 | JANUS ProjektleiterIn + -administratorIn | G | D | G | – |
 | C + Stv Kontrolldienst KJI | D | G | D | G |
 | MA Kontrolldienst KJI | – | – | D | – |
 | DatenschutzberaterIn + Stv | G | G | G | – |
 | Archivar fedpol | – | – | – | D |
-| **ISC-EJPD** |  |  |  |  |
+| ISC-EJPD |  |  |  |  |
 | SystementwicklerIn | D | D | D | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -941,7 +944,7 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | Intranet |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Mail | Polizeiliche <br>Informationen |
-| **fedpol – Bundeskriminalpolizei (BKP)** |  |  |  |  |  |  |  |  |
+| fedpol – Bundeskriminalpolizei (BKP) |  |  |  |  |  |  |  |  |
 | C BKP + FachreferentIn | G | G | G | G | G | – | A | G |
 | Ermittlungsoffiziere | G | G | G | G | G | – | A | G |
 | Abteilungschefs | G | G | G | G | G | – | A | G |
@@ -958,7 +961,7 @@ Anhang 2
 | ProjektauftraggeberIn | D | – | D | D | – | G | A | G |
 | KOBIK | G | G | G | G | G | – | A | G |
 | C+MA Zeugenschutzstelle | G | G | G | G | G | – | A | G |
-| **fedpol – Internationale Polizeikooperation (IPK)** |  |  |  |  |  |  |  |  |
+| fedpol – Internationale Polizeikooperation (IPK) |  |  |  |  |  |  |  |  |
 | C IPK | – | – | – | – | – | – | A | G |
 | Operative Polizeikooperation (User) | G | G | G | G | G | – | A | G |
 | Operative Polizeikooperation (Superuser) | G | G | G | G | G | G | A | G |
@@ -967,7 +970,7 @@ Anhang 2
 | Strategie (AC, FBL, MA) | – | – | – | – | – | – | A | G |
 | Führungsunterstützung FUR | – | – | – | – | – | – | A | G |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -981,10 +984,11 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | Intranet |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Mail | Polizeiliche <br>Informationen |
-| **fedpol – Dienste (DST)** |  |  |  |  |  |  |  |  |
+| fedpol – Dienste (DST) |  |  |  |  |  |  |  |  |
 | Polizeisysteme (EDV-AnalytikerIn) | D | G | D | D | G | G | D | D |
 | Sektion Hooliganismus | G | G | – | G | G | – | A | G |
-| Zentralstellen Sprengstoff, Pyrotechnik und Waffen | – | – | – | – | – | – | A | G |
+| Zentralstelle Waffen | – | – | – | – | – | – | A | G |
+| Zentralstelle Explosivstoffe | G | G | – | – | – | – | A | G |
 | KILA | – | – | – | – | – | – | A | G |
 | C + MA AFIS/DNA Services | – | – | – | – | – | – | A | – |
 | C + MA AFIS I – III | – | – | – | – | – | – | A | – |
@@ -997,16 +1001,16 @@ Anhang 2
 | C + MA RIPOL Personenfahndung | – | – | – | – | – | – | A | – |
 | C + MA RIPOL Sachfahndung | – | – | – | – | – | – | A | – |
 | C + Stv. C A Ausweise und besondere Aufgaben | – | – | – | – | – | – | A | – |
-| **fedpol – Bundessicherheitsdienst (BSD)** |  |  |  |  |  |  |  |  |
+| fedpol – Bundessicherheitsdienst (BSD) |  |  |  |  |  |  |  |  |
 | AC, RedaktorIn | – | – | – | – | – | – | A | G |
 | C + MA GELA | – | – | – | – | – | – | A | G |
 | C + MASPEVE, SIBUK, SIBEL | – | – | – | – | – | – | A | G |
 | C + MA SIBUK | – | – | – | – | – | – | A | – |
-| **fedpol – Stab** |  |  |  |  |  |  |  |  |
+| fedpol – Stab |  |  |  |  |  |  |  |  |
 | DatenschutzberaterIn + Stv | G | G | G | G | G | G | A | G |
 | Rechtsdienst | P | – | – | – | – | – | A | G |
 | C + MA MROS | G | – | – | – | – | – | A | G |
-| **NDB** |  |  |  |  |  |  |  |  |
+| NDB |  |  |  |  |  |  |  |  |
 | Auswertung / Analyse | P | – | – | – | – | – | A | G |
 | Ausländerdienst | P | – | – | – | – | – | A | G |
 | Beschaffung | P | – | – | – | – | – | A | G |
@@ -1015,7 +1019,7 @@ Anhang 2
 | DatenschutzberaterIn NDB | P | – | – | – | – | – | A | G |
 | Bereich Sicherheit | P | – | – | – | – | – | A | G |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1029,9 +1033,9 @@ Anhang 2
 | Stelle | PV |  | JO |  |  | AN | Intranet |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Personalien <br>und Vorgänge | Auswertung PV<br>(intern) | Detail <br>Telefonkontrolle | Detail<br>Journal | Auswertung JO<br>(intern) | Analyse<br>(mit Analyse-Tool) | Mail | Polizeiliche <br>Informationen |
-| **ISC – EJPD** |  |  |  |  |  |  |  |  |
+| ISC – EJPD |  |  |  |  |  |  |  |  |
 | SystementwicklerIn | D | G | D | D | G | D | A | D |
-| **Kantonale Polizeikorps der Schweiz** |  |  |  |  |  |  |  |  |
+| Kantonale Polizeikorps der Schweiz |  |  |  |  |  |  |  |  |
 | JANUS-SuperuserIn | D* | G | D* | D* | G | G | A | G |
 | MA Polizeikorps | A* | G | A* | A* | G | – | A | G |
 | AnalystIn | A* | G | A* | A* | G | G | A | G |
@@ -1039,7 +1043,7 @@ Anhang 2
 | Übrige MA Polizeikorps (IT, Sekr. etc.) | – | – | – | – | – | – | A | G |
 | Log. + Admin. Unterstützung | P | – | – | – | – | – | A | – |
 | Kantonale/r Webredaktor/-In | – | – | – | – | – | – | A | D* |
-| **Andere Behörden** |  |  |  |  |  |  |  |  |
+| Andere Behörden |  |  |  |  |  |  |  |  |
 | UR + Stawa Bund | P | – | G | G | – | – | A | G |
 | UR + Stawa Kantone | P | – | G | G | – | – | A | G |
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | A | – |
@@ -1047,18 +1051,18 @@ Anhang 2
 | **Bundesamt für Zoll und Grenzsicherheit** |  |  |  |  |  |  |  |  |
 | Fachliche Anwendungsverantwortliche (FAV) Grenzkontrollsysteme | – | – | – | – | – | – | A | G |
 | Technische Anwendungsverantwortliche (TAV) Grenzkontrollsysteme | – | – | – | – | – | – | A | G |
-| **DB Strafverfolgung** |  |  |  |  |  |  |  |  |
+| DB Strafverfolgung |  |  |  |  |  |  |  |  |
 | Mitarbeitende Vorermittlung und Zollfahndung | G | G | – | G | G | – | A | G |
 | **DB Risikoanalyse** |  |  |  |  |  |  |  |  |
 | C Direktionsbereich | G | G | – | G | G | – | A | G |
 | Abteilung Risikoanalyse (C und Mitarbeitende) | G | G | – | G | G | G | A | G |
 | Abteilung Information und Lage (C und Mitarbeitende) | G | G | – | G | G | G | A | G |
 | Sektion Nachrichtennetzwerk (C und Mitarbeitende) | G | G | – | G | G | G | A | G |
-| **DB Operationen** |  |  |  |  |  |  |  |  |
+| DB Operationen |  |  |  |  |  |  |  |  |
 | Einsatzzentralen (C und Mitarbeitende) | G | G | – | G | G | – | A | G |
 | Verbindungsbüros und CCPD (C und Mitarbeitende) | G | G | – | G | G | – | A | G |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1072,19 +1076,19 @@ Anhang 2
 | Stelle | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Protokollierung | Benutzer-<br>Verwaltung | Datenkontrolle | Abgabe an <br>Bundesarchiv |
-| **Kantonale Polizeikorps der Schweiz** |  |  |  |  |
+| Kantonale Polizeikorps der Schweiz |  |  |  |  |
 | Kant. DatenschutzberaterIn + Stv | G* | – | G* | – |
 | Archivar Kant. Polizeikorps | – | – | – | D* |
-| **fedpol** |  |  |  |  |
+| fedpol |  |  |  |  |
 | JANUS ProjektleiterIn + -administratorIn | G | D | G | – |
 | C + Stv Kontrolldienst KJI | D | G | D | G |
 | MA Kontrolldienst KJI | – | – | D | – |
 | DatenschutzberaterIn + Stv | G | G | G | – |
 | Archivar fedpol | – | – | – | D |
-| **ISC-EJPD** |  |  |  |  |
+| ISC-EJPD |  |  |  |  |
 | SystementwicklerIn | D | D | D | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1099,14 +1103,14 @@ Anhang 2
 
 | Stelle | PROT | ADMIN | Grobauswertungsplattform |
 |---|---|---|---|
-| **fedpol** |  |  |  |
+| fedpol |  |  |  |
 | EFI (Kommissariat II + III) |  | D | D |
-| **ISC-EJPD** |  |  |  |
+| ISC-EJPD |  |  |  |
 | Stellen mit technischen Aufgaben des ISC-EJPD | D |  | D |
-| **Bundesanwaltschaft** |  |  |  |
+| Bundesanwaltschaft |  |  |  |
 | Verfahrensleitung | D | D | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1124,14 +1128,14 @@ Anhang 2
 | Stelle | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Protokollierung | Benutzer-<br>Verwaltung | Datenkontrolle | Abgabe an <br>Bundesarchiv |
-| **Fedpol** |  |  |  |  |
+| Fedpol |  |  |  |  |
 | EFI (Kommissariat II + III) |  | D |  | D |
 | DatenschutzberaterIn + Stv | D | G | G | – |
 | Archivar fedpol | – | – | – | D |
-| **ISC-EJPD** |  |  |  |  |
+| ISC-EJPD |  |  |  |  |
 | SystementwicklerIn | D | D | D | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1148,7 +1152,7 @@ Anhang 2
 
 | Stelle | PROT | ADMIN | Feinauswertungsplattform |
 |---|---|---|---|
-| **fedpol** |  |  |  |
+| fedpol |  |  |  |
 | Ermittlungsoffiziere |  |  | A |
 | ERMLA (Kommissariat I + II) |  |  | A |
 | ERMZH (Kommissariat I – III) |  |  | A |
@@ -1163,11 +1167,11 @@ Anhang 2
 | KOR (Kommissariat I – VI) |  |  | A |
 | KDOA (Kommissariat I – II) |  |  | A |
 | Sektion Polizeisysteme II |  |  | D |
-| **ISC-EJPD** |  |  |  |
+| ISC-EJPD |  |  |  |
 | Stellen mit technischen Aufgaben des ISC-EJPD | D |  | D |
-| **Bundesamt für Justiz** |  |  |  |
+| Bundesamt für Justiz |  |  |  |
 | Internationale Rechtshilfe (Auslieferung + Rechtshilfe) | D | D | D |
-| **Bundesanwaltschaft** |  |  |  |
+| Bundesanwaltschaft |  |  |  |
 | Abteilung Staatsschutz und Spezialtatbestände / organisierte Kriminalität | D | D | D |
 | Abteilung Wirtschaftskriminalität I + II | D | D | D |
 | Kompetenzzentrum Wirtschaft und Finanzen | D | D | D |
@@ -1175,7 +1179,7 @@ Anhang 2
 | Kompetenzzentrum Terrorismus und Völkerstrafrecht | D | D | D |
 | Die Zweigstellen Lausanne, Lugano und Zürich | D | D | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1191,7 +1195,7 @@ Anhang 2
 | Stelle | PROT | ADMIN | KONTR | BAR | AB |
 |---|---|---|---|---|---|
 |  | Protokollierung | Benutzer-<br>Verwaltung | Datenkontrolle | Abgabe an <br>Bundesarchiv | Abfrage |
-| **Fedpol** |  |  |  |  |  |
+| Fedpol |  |  |  |  |  |
 | EFI (IT2, IKT3) | – | D |  | D | A |
 | Sektion Polizeisysteme II | – | D | – | – | A |
 | DatenschutzberaterIn + Stv | D | G | G | – | A |
@@ -1208,10 +1212,10 @@ Anhang 2
 | Analyse (Kommissariat I – IV) |  |  |  |  | A |
 | KOR (Kommissariat I – VI) |  |  |  |  | A |
 | KDOA (Kommissariat I – II) |  |  |  |  | A |
-| **ISC-EJPD** |  |  |  |  |  |
+| ISC-EJPD |  |  |  |  |  |
 | SystementwicklerIn | D | D | D | D |  |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1228,12 +1232,12 @@ Anhang 2
 
 | Stelle | Datensammlung Terrorismus |
 |---|---|
-| **fedpol** |  |
+| fedpol |  |
 | ERMSTS (Kommissariat I – IV) | D |
 | ERMTR (Kommissariat I – III) | D |
 | Sektion Polizeisysteme II | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1247,13 +1251,13 @@ Anhang 2
 | Stelle | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Protokollierung | Benutzer-<br>Verwaltung | Datenkontrolle | Abgabe an <br>Bundesarchiv |
-| **Fedpol** |  |  |  |  |
+| Fedpol |  |  |  |  |
 | DatenschutzberaterIn + Stv | D | D | D | – |
 | Archivar fedpol | – | – | – | D |
-| **ISC-EJPD** |  |  |  |  |
+| ISC-EJPD |  |  |  |  |
 | SystementwicklerIn | D | D | D | D |
 
-| *Legende:* |  |  |  |  |  |
+| Legende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Abfrage |  |  |  |
 | A (Add) | = | Abfragen | Erfassen | Mutieren |  |
@@ -1300,53 +1304,56 @@ Anhang 2
 [^34]: SR 120
 [^35]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 [^36]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^37]: Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^38]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^39]: SR 142.20
-[^40]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^41]: SR 351.1
-[^42]: Eingefügt durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^43]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
-[^44]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^45]: Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^46]: SR 120
-[^47]: SR 360.1
-[^48]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission.
-[^49]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen. Vormals: Kontrollstelle Kontrollstelle für die Bekämpfung der Geldwäscherei.
-[^50]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^51]: SR 120
-[^52]: Fassung gemäss Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^53]: SR 956.1
-[^54]: Aufgehoben durch Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-[^55]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^56]: SR 0.362.2
-[^57]: SR 362.0
-[^58]: SR 235.1
-[^59]: SR 152.1
-[^60]: SR 0.362.2
-[^61]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^62]: SR 235.11
-[^63]: SR 120.73
-[^64]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
-[^65]: SR 312.0
-[^66]: SR 351.1
-[^67]: SR 172.213.1
+[^37]: Ausdruck gemäss Anhang 2 Ziff. 5 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353). Diese Änd. wurde in den in der AS erwähnten Bestimmungen berücksichtigt.
+[^38]: Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^39]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^40]: SR 142.20
+[^41]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^42]: SR 351.1
+[^43]: Eingefügt durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^44]: Eingefügt durch Anhang 2 Ziff. 5 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353, 454).
+[^45]: SR 941.42
+[^46]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+[^47]: Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^48]: Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^49]: SR 120
+[^50]: SR 360.1
+[^51]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission.
+[^52]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen. Vormals: Kontrollstelle Kontrollstelle für die Bekämpfung der Geldwäscherei.
+[^53]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^54]: SR 120
+[^55]: Fassung gemäss Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^56]: SR 956.1
+[^57]: Aufgehoben durch Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
+[^58]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^59]: SR 0.362.2
+[^60]: SR 362.0
+[^61]: SR 235.1
+[^62]: SR 152.1
+[^63]: SR 0.362.2
+[^64]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^65]: SR 235.11
+[^66]: SR 120.73
+[^67]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
 [^68]: SR 312.0
-[^69]: SR 312.0
-[^70]: SR 235.1
-[^71]: SR 152.1
-[^72]: SR 235.11
-[^73]: SR 120.73
-[^74]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^75]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
-[^76]: Ausdruck gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^77]: Aufgehoben durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^78]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^79]: SR 366.1
+[^69]: SR 351.1
+[^70]: SR 172.213.1
+[^71]: SR 312.0
+[^72]: SR 312.0
+[^73]: SR 235.1
+[^74]: SR 152.1
+[^75]: SR 235.11
+[^76]: SR 120.73
+[^77]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^78]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
+[^79]: Ausdruck gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^80]: Aufgehoben durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^81]: SR 235.1
-[^82]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^83]: SR 235.11
-[^84]: SR 120.73
-[^85]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^86]: [AS 2002 96; 2006 941; 2007 6707]
+[^81]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^82]: SR 366.1
+[^83]: Aufgehoben durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
+[^84]: SR 235.1
+[^85]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^86]: SR 235.11
+[^87]: SR 120.73
+[^88]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^89]: [AS 2002 96; 2006 941; 2007 6707]
