@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/212832/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -580,103 +580,171 @@ system BESA zu erfassen (LK Version 2020). Mit Zustimmung des Heimpflege
 Gesundheitsamtes können in begründeten Ausnahmefällen auch
 andere branchenübliche Systeme genutzt werden. 18)
 2 Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungs-Richtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes wie
-folgt festgesetzt (Beträge in Fr. pro Pflegetag): 17)
+folgt festgesetzt (Beträge in Fr. pro Pflegetag): 20)
 1
 
 Pflegestufe
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
 
-Pflegebedarf
-Minuten
-1 -20
-21 - 40
-41 - 60
-61 - 80
-81 - 100
-101 - 120
-121 - 140
-141 - 160
-161 - 180
-181 - 200
-201 - 220
-über 220
+Pflegebe- Abrechenbare Pflege- Beiträge
+darf
+kosten (CHF Vollkos- VersicheMinuten
+ten pro Stunde)
+rer
 
-Anrechenbare Pflegekosten
-
-12.60
-37.70
-62.50
-87.50
-112.50
-137.50
-162.50
-187.50
-212.50
-237.50
-262.50
-287.50
-
-Beiträge
-Versicherer
-9.60
-19.20
-28.80
-38.40
-48.00
-57.60
-67.20
-76.80
-86.40
-96.00
-105.60
-115.20
-
-Patientin / Patient
+Patientenbeteiligung
 
 Beitrag
 Gemeinden
 
-3.00
-18.50
-23.00
-23.00
-23.00
-23.00
-23.00
-23.00
-23.00
-23.00
-23.00
-23.00
+1
+
+1-20
+
+13.20
+
+9.60
+
+3.60
 
 0.00
+
+2
+
+21-40
+
+39.50
+
+19.20
+
+20.30
+
 0.00
-10.70
-26.10
-41.50
-56.90
-72.30
-87.70
-103.10
+
+3
+
+41-60
+
+65.80
+
+28.80
+
+23.00
+
+14.00
+
+4
+
+61-80
+
+92.20
+
+38.40
+
+23.00
+
+30.80
+
+5
+
+81-100
+
 118.50
-133.90
-149.30
+
+48.00
+
+23.00
+
+47.50
+
+6
+
+101-120
+
+144.80
+
+57.60
+
+23.00
+
+64.20
+
+7
+
+121-140
+
+171.20
+
+67.20
+
+23.00
+
+81.00
+
+8
+
+141-160
+
+197.50
+
+76.80
+
+23.00
+
+97.70
+
+9
+
+161-180
+
+223.80
+
+86.40
+
+23.00
+
+114.40
+
+10
+
+181-200
+
+250.20
+
+96.00
+
+23.00
+
+131.20
+
+11
+
+201-220
+
+276.50
+
+105.60
+
+23.00
+
+147.90
+
+12
+
+über 220
+
+302.80
+
+115.20
+
+23.00
+
+164.60
 
 Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Absatz
 2 nicht finanziert werden können, ist die Finanzierungslücke mit Zusatzbeiträgen der auftraggebenden Gemeinden zu schliessen. Die
 Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
-4 Bei Heimen mit ausserordentlich günstigen Betriebskosten können
+4
+Bei Heimen mit ausserordentlich günstigen Betriebskosten können
 die Gemeindebeiträge an die Pflegekosten durch Beschluss der
 Standortgemeinde um maximal 5 Franken pro Tag unter die Werte
 gemäss Absatz 2 gesenkt werden, wenn bei angemessenen Taxen
@@ -689,7 +757,7 @@ Abs. 1 des Gesetzes auf deren Antrag hin separat festgelegt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2023
 
 13
 
@@ -854,10 +922,11 @@ Akut- und
 1
 
 § 38 8)
-1
 Die Krankenversicherer beteiligen sich nach den für die übrigen
 Pflegeleistungen geltenden Ansätzen an den Kosten der Akut- und
 Übergangspflege, so lange dafür keine speziellen Tarifverträge bestehen.
+1
+
 Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
@@ -881,9 +950,9 @@ ohne
 Höhe von Fr. 54.00 je KLV-Stunde (Fr. 4.50 je 5-Minuten-Einheit). 19) Anbieter
 Leistungs2
 Für die Restfinanzierung ambulanter Pflegeleistungen, die durch auftrag
-Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden (§
-29b dieser Verordnung), gilt bis zum Vorliegen abweichender Beschlüsse des Regierungsrates der Satz von Fr. 13.20 je KLV-Stunde
-(Fr. 1.10 je 5-Minuten-Einheit).
+Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden
+(§ 29b dieser Verordnung), gilt bis zum Vorliegen abweichender Beschlüsse des Regierungsrates der Satz von Fr. 13.80 je KLV-Stunde
+(Fr. 1.15 je 5-Minuten-Einheit). 20)
 § 39 8)
 Die Abschreibungen von Investitionsbeiträgen der Gemeinden an
 betreute Alterswohnungen, die vom Regierungsrat vor Ende 2010
@@ -910,7 +979,7 @@ Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlun
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 17
 
@@ -935,6 +1004,7 @@ Fussnoten:
 17)
 18)
 19)
+20)
 
 18
 
@@ -965,5 +1035,7 @@ Fassung gemäss RRB vom 15. Dezember 2020, in Kraft getreten am
 1. Januar 2021 (Amtsblatt 2020, S. 2256).
 Fassung gemäss RRB vom 21. Dezember 2021, in Kraft getreten am
 1. Januar 2022 (Amtsblatt 2021, S. 2356).
+Fassung gemäss RRB vom 22. November 2022, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2022, S. 2117).
 
 Schaffhauser Rechtsbuch 1997
