@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/874"
 title: "Accordo del 28 settembre 2020 tra la Svizzera e il Liechtenstein relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con all.)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2020-874-20200101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-874-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ RU **2020** 4907
 
 Accordo<br>tra la Svizzera e il Liechtenstein relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera
 
-Concluso il 28 settembre 2020
+Concluso il 28 settembre 2020<br>Entrato retroattivamente in vigore il 1° gennaio 2020
 
-Entrato retroattivamente in vigore il 1° gennaio 2020
-
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero <br>e <br>il Governo del Principato del Liechtenstein,
 
@@ -181,6 +179,10 @@ Fatto a Berna, il 28 settembre 2020, in due esemplari originali in lingua tedesc
 | Per il<br>Consiglio federale svizzero: Christian Hofer | Per il <br>Governo del Principato del Liechtenstein: Doris Frick |
 |---|---|
 
+Appendice
+
+Atti normativi federali che costituiscono la base giuridica per includere i produttori, i trasformatori e i commercianti liechtensteinensi nelle misure della politica agricola svizzera. [^4]
+
 Allegato 1
 
 Il presente allegato elenca le misure attuate dalla Svizzera alle quali il Liechtenstein partecipa o parteciperà finanziariamente nonché le misure attuate e finanziate dal Liechtenstein stesso.
@@ -191,24 +193,24 @@ Tabella 1: Spese, partecipazione secondo il calcolo effettivo
 
 Per le spese elencate nella tabella seguente, la partecipazione finanziaria del Liechtenstein è calcolata secondo l’articolo 11. Ogni anno l’Ufficio federale dell’agricoltura comunica gli importi.
 
-| Voce di bilancio | Misura |
+| Voce di bilancio<br>(C = Conto; MI = mandato interno; <br>CC = centro di costo) | Misura |
 |---|---|
 | Allevamento del bestiame |  |
 | Allevamento del bestiame; misure |  |
-| 3632002000 | Libro genealogico <br>(tutte le razze riconosciute) |
-| 3632002020 | Esami funzionali |
-| 3632002300 | Conservazione delle razze svizzere |
+| C 3643080840 | Libro genealogico <br>(tutte le razze riconosciute) |
+| C 3643080841 | Esami funzionali |
+| C 3643080842 | Conservazione delle razze svizzere |
 | Economia lattiera |  |
 | Amministrazione latte; misure |  |
-| 3119509410 | Amministrazione Aiuti per il latte |
+| C 3119501000; MI 6200053 | Amministrazione Sostegno del prezzo del latte |
 | Sostegno del prezzo del latte; misure |  |
-| 3632003100 | Supplemento per il latte trasformato in formaggio |
-| 3632003200 | Supplemento per il foraggiamento <br>senza insilati |
+| C 3643080890; MI 6200400 fino MI 6200406 | Supplemento per il latte trasformato in formaggio |
+| C 3643080890; MI 6200407 | Supplemento per il foraggiamento senza insilati |
 | Produzione animale |  |
 | Aiuti per la produzione animale |  |
 | Produzione animale; misure |  |
-| 3632004100 | Aiuti all’interno del Paese <br>per il bestiame da macello e la carne |
-| 3632004100 | Aiuti per le uova indigene |
+| C 3643080803; MI 6200056 | Aiuti all’interno del Paese per il bestiame da macello e la carne |
+| C 3643080803; MI 6200272 | Aiuti per le uova indigene |
 
 Tabella 2: Spese, partecipazione secondo il calcolo forfettario
 
@@ -218,28 +220,24 @@ Per le spese elencate nella tabella seguente, la partecipazione finanziaria del 
 |---|---|---|
 | Produzione animale |  |  |
 | Organizzazione privata; misure |  |  |
-| 3119509600 | Classificazione neutrale della qualità; determinazione del peso di macellazione / CP Proviande | 100 |
+| C 3119501000; MI 6200055 | Compiti esecutivi in relazione all’ordinanza sul bestiame da macello OBM | 100 |
 | Consulenza |  |  |
 | Consulenza; misure |  |  |
-| 3632001100 | Consulenza | 25 |
+| C 3633180810<br>C 3643080810 | Consulenza | 25 |
 | Protezione dei vegetali |  |  |
+| Protezione dei vegetali; misure di lotta |  |  |
+| C 3632080860<br>C 3643080860; escl. MI 6200291 e 6200295 | Misure di lotta | 25 |
 | Protezione dei vegetali; prestazioni di terzi |  |  |
-| 3610001000 | Indennità a organizzazioni private per controlli e certificazioni | 100 |
-| Protezione dei vegetali; infrastruttura |  |  |
-| 3112009010 | Manutenzione dell’infrastruttura Protezione dei vegetali | 100 |
-| Protezione dei vegetali; esercizio |  |  |
-| 3112009020 | Spese d’esercizio Protezione dei vegetali | 100 |
-| Protezione dei vegetali; <br>altre spese; percentuale |  |  |
-| – Vari conti | Percentuale | 10 |
-| Protezione dei vegetali; <br>misure di lotta |  |  |
-| 3632001300 | Misure di lotta | 25 |
+| C 3643080860; MI 6200291 | Controlli sulla salute dei vegetali e certificazioni | 100 |
+| Protezione dei vegetali; uscite per beni e servizi e uscite d’esercizio Servizio fitosanitario federale |  |  |
+| Diversi C; MI 6200415<br>C 3119600010 – 3119600050; <br>CC 3115 | Uscite per beni e servizi e uscite d’esercizio Servizio fitosanitario federale | 100 |
 | Promozione dello smercio |  |  |
 | Promozione dello smercio; misure |  |  |
-| 3632003000 | Promozione della qualità e dello smercio | 25 |
+| C 3633180850<br>C 3643080850 | Promozione della qualità e dello smercio | 25 |
 | Valorizzazione della frutta |  |  |
 | Valorizzazione della frutta; misure |  |  |
-| 3632005510 | Assicurazione della qualità | 6 |
-| 3632005530 | Valorizzazione della frutta | 6 |
+| C 3643080870; MI 6200073 | Servizio Assicurazione della qualità | 6 |
+| C 3643080870; MI 6200076, 6200078, 6200079, 6200150, 6200170, 6200230; 6200284 fino 6200288 | Valorizzazione della frutta | 6 |
 
 Tabella 3: Proventi, partecipazione secondo il calcolo effettivo
 
@@ -265,7 +263,7 @@ Le misure elencate nella tabella seguente sono attuate e finanziate integralment
 
 | Voce di bilancio liechtensteinense | Misura |
 |---|---|
-| Supplementi vincolati a un prodotto**[^4]** |  |
+| Supplementi vincolati a un prodotto[^5] |  |
 | Supplemento per il latte commerciale |  |
 | 805.366.00.01 | Supplemento per il latte commerciale |
 | Supplemento per i cereali |  |
@@ -273,9 +271,7 @@ Le misure elencate nella tabella seguente sono attuate e finanziate integralment
 
 # 3. Somma forfettaria per le spese amministrative
 
-La somma forfettaria annuale che il Liechtenstein è tenuto a versare in relazione all’esecuzione del presente Accordo ammonta a CHF 40 000 a partire dall’anno civile 2020.
-
-La prossima verifica della somma forfettaria da parte delle competenti autorità svizzere e del Liechtenstein avrà luogo nell’anno civile 2022.
+La somma forfettaria annuale che il Liechtenstein è tenuto a versare in relazione all’esecuzione del presente Accordo ai sensi dell’articolo 13 paragrafo 1 è stata fissata, in virtù dell’articolo 13 paragrafo 2, a CHF 40 000 a partire dall’anno civile 2022.
 
 Allegato 2
 
@@ -285,7 +281,7 @@ L’Ufficio dell’ambiente liechtensteinense acquisisce i documenti e i dati ne
 
 # 2. Presentazione di domande dei richiedenti liechtensteinensi
 
-Le domande dei richiedenti liechtensteinensi per il versamento dei supplementi per il latte trasformato in formaggio e per il latte senza insilati devono essere presentate al servizio d’amministrazione conformemente agli articoli 3 e 4*a* OSL[^5].
+Le domande dei richiedenti liechtensteinensi per il versamento dei supplementi per il latte trasformato in formaggio e per il latte senza insilati devono essere presentate al servizio d’amministrazione conformemente agli articoli 3 e 4*a* OSL[^6].
 
 Le domande dei richiedenti liechtensteinensi per il versamento del supplemento per il latte commerciale devono essere presentate all’Ufficio dell’ambiente liechtensteinense.
 
@@ -297,11 +293,12 @@ Il pagamento di eventuali contributi ai richiedenti liechtensteinensi può esser
 
 - – l’Ufficio federale dell’agricoltura effettua il pagamento dei supplementi per il latte trasformato in formaggio e per il latte senza insilati (art. 5 OSL);
 - – l’Ufficio dell’ambiente liechtensteinense effettua il pagamento del supplemento per il latte commerciale (analogamente all’art. 5 OSL);
-- – l’Ufficio dell’ambiente liechtensteinense effettua il pagamento del supplemento per i cereali (analogamente all’art. 11 OCSC[^6] ) entro i termini di cui all’articolo 26 dell’ordinanza liechtensteinense sull’integrazione al reddito agricolo.
+- – l’Ufficio dell’ambiente liechtensteinense effettua il pagamento del supplemento per i cereali (analogamente all’art. 11 OCSC[^7] ) entro i termini di cui all’articolo 26 dell’ordinanza liechtensteinense sull’integrazione al reddito agricolo.
 
 [^1]: RS 0.631.112.514
 [^2]: LF del 29 apr. 1998 sull’agricoltura (Legge sull’agricoltura, LAgr – RS 910.1).
 [^3]: [RU 2004 905 903, 2011 6541, 2019 1041]
-[^4]: Dal 2021; nel 2020 i supplementi per il latte commerciale e per i cereali sono contabilizzati sul conto 805.367.00 «Indennità mercato agricolo comune con la Svizzera».
-[^5]: O del 25 giu. 2008 sul sostegno del prezzo del latte (RS 916.350.2).
-[^6]: O del 23 ottobre 2013 sui contributi per singole colture (RS 910.17).
+[^4]: Il contenuto della presente appendice non è pubblicato nella RU. Può essere consultata sul sito Internet www.gesetz.li: LR-Nr. 0.631.112.3.
+[^5]: Dal 2021; nel 2020 i supplementi per il latte commerciale e per i cereali sono contabilizzati sul conto 805.367.00 «Indennità mercato agricolo comune con la Svizzera».
+[^6]: O del 25 giu. 2008 sul sostegno del prezzo del latte (RS 916.350.2).
+[^7]: O del 23 ottobre 2013 sui contributi per singole colture (RS 910.17).

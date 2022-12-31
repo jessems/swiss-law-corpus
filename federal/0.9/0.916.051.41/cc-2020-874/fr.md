@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/874"
 title: "Arrangement du 28 septembre 2020 entre la Suisse et le Liechtenstein concernant les modalités de la participation du Liechtenstein aux mesures de soutien du marché et des prix prises dans le cadre de la politique agricole suisse (avec annexes)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-874-20200101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-874-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 28 septembre 2020
 
 Entré en vigueur avec effet rétroactif le 1<sup>er</sup> janvier 2020
 
-(Etat le 1<sup>er</sup> janvier 2020)
+(État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse <br>et <br>le Gouvernement de la Principauté de Liechtenstein,
 
@@ -181,65 +181,65 @@ Fait à Berne, le 28 septembre 2020, en deux exemplaires originaux rédigés en 
 | Pour le <br>Conseil fédéral suisse: Christian Hofer | Pour le Gouvernement <br>de la Principauté de Liechtenstein: Doris Frick |
 |---|---|
 
+Appendice
+
+Prescriptions fédérales, sur lesquelles se fonde l’association des producteurs, trans-formateurs et commerçants liechtensteinois aux mesures de la politique agricole suisse.[^4]
+
 Annexe 1
 
 La présente annexe recense les mesures mises en œuvre par la Suisse, auxquelles le Liechtenstein participe financièrement ou le fera à l’avenir, ainsi que les mesures que le Liechtenstein met en œuvre et finance lui-même.
 
-# 1. Mesures mises en œuvre par la Suisse
+# 1. Mesures mise en œuvre par la Suisse
 
 Tableau 1: Dépenses, participation selon le calcul effectif
 
 S’agissant des dépenses figurant dans le tableau suivant, la participation financière du Liechtenstein est calculée conformément à l’art. 11. L’Office fédéral de l’agriculture publie les chiffres chaque année.
 
-| Rubrique budgétaire | Mesure |
+| Rubrique budgétaire<br>(CS = compte spécifique; OI = ordre interne; <br>CC = centre de coûts) | Mesure |
 |---|---|
 | Sélection animale |  |
 | Sélection animale; mesures |  |
-| 3632002000 | Herd-book (toutes les races reconnues) |
-| 3632002020 | Épreuves de performance |
-| 3632002300 | Préservation de la race suisse |
+| CS 3643080840 | Herd-book (toutes les races reconnues) |
+| CS 3643080841 | Épreuves de performance |
+| CS 3643080842 | Préservation de la race suisse |
 | Économie laitière |  |
 | Administration Lait; mesures |  |
-| 3119509410 | Administration Aides accordées <br>dans le secteur laitier |
+| CS 3119501000; OI 6200053 | Administration Soutien du prix du lait |
 | Soutien du prix du lait; mesures |  |
-| 3632003100 | Supplément pour le lait transformé <br>en fromage |
-| 3632003200 | Supplément de non-ensilage |
+| CS 3643080890; OI 6200400 jusqu’à OI 6200406 | Supplément pour le lait transformé en fromage |
+| CS 3643080890; OI 6200407 | Supplément de non-ensilage |
 | Production animale |  |
 | Aides à la production animale |  |
 | Économie animale; mesures |  |
-| 3632004100 | Aides dans le pays pour le bétail <br>de boucherie et la viande |
-| 3632004100 | Aides financières pour les œufs du pays |
+| CS 3643080803; OI 6200056 | Aides dans le pays pour le bétail de boucherie et la viande |
+| CS 3643080803; OI 6200272 | Aides financières pour les œufs du pays |
 
 Tableau 2: Dépenses, participation selon le calcul forfaitaire
 
 S’agissant des dépenses figurant dans le tableau suivant, la participation financière du Liechtenstein est calculée conformément à l’art. 12.
 
-| Rubrique budgétaire | Mesure | Taux de participation en pour-cent |
+| Rubrique budgétaire | Mesure | Taux de participation en pour‑cent |
 |---|---|---|
 | Production animale |  |  |
-| Organisations privées; mesures |  |  |
-| 3119509600 | Taxation neutre de la qualité; mode de pesage des animaux abattus/IV Proviande | 100 |
+| Organisation privée; mesures |  |  |
+| CS 3119501000; OI 6200055 | Tâches d’exécution OBB Ordonnance sur le bétail de boucherie | 100 |
 | Vulgarisation |  |  |
 | Vulgarisation; mesures |  |  |
-| 3632001100 | Vulgarisation | 25 |
+| CS 3633180810<br>CS 3643080810 | Vulgarisation | 25 |
 | Protection des végétaux |  |  |
-| Protection des végétaux: prestations de tiers |  |  |
-| 3610001000 | Rétribution d’organismes privés pour des contrôles et la certification | 100 |
-| Protection des végétaux: infrastructures |  |  |
-| 3112009010 | Entretien des infrastructures dans le domaine de la protection des végétaux | 100 |
-| Protection des végétaux; exploitation |  |  |
-| 3112009020 | Dépenses d’exploitation protection des végétaux | 100 |
-| Protection des végétaux; autres dépenses de biens et services; part |  |  |
-| – Divers comptes | Part | 10 |
 | Protection des végétaux; mesures de lutte |  |  |
-| 3632001300 | Mesures de lutte | 25 |
+| CS 3632080860<br>CS 3643080860; sauf OI 6200291 et 6200295 | Mesures de lutte | 25 |
+| Protection des végétaux; prestations de tiers |  |  |
+| CS 3643080860; OI 6200291 | Contrôles de la santé des végétaux et certification | 100 |
+| Protection des végétaux; dépenses de biens et services et dépenses d’exploitation du Service phytosanitaire fédéral |  |  |
+| Divers CS; OI 6200415<br>CS 3119600010 – 3119600050;<br>CC 3115 | Dépenses de biens et services et dépenses d’exploitation du Service phytosanitaire fédéral | 100 |
 | Promotion des ventes |  |  |
 | Promotion des ventes; mesures |  |  |
-| 3632003000 | Promotion de la qualité <br>et des ventes | 25 |
+| CS 3633180850<br>CS 3643080850 | Promotion de la qualité et des ventes | 25 |
 | Mise en valeur de fruits |  |  |
 | Mise en valeur des fruits; mesures |  |  |
-| 3632005510 | Assurance qualité | 6 |
-| 3632005530 | Mise en valeur de fruits | 6 |
+| CS 3643080870; OI 6200073 | Service d’assurance qualité | 6 |
+| CS 3643080870; OI 6200076, 6200078, 6200079, 6200150, 6200170, 6200230; 6200284 jusqu’à 6200288 | Mise en valeur de fruits | 6 |
 
 Tableau 3: Recettes, participation selon le calcul effectif
 
@@ -253,7 +253,7 @@ Tableau 4: Recettes, participation selon le calcul forfaitaire
 
 S’agissant des recettes figurant dans le tableau suivant, la participation financière du Liechtenstein est calculée conformément à l’art. 12.
 
-| Rubrique budgétaire | Mesure | Taux de participation en pour-cent |
+| Rubrique budgétaire | Mesure | Taux de participation en pour‑cent |
 |---|---|---|
 | Aucune |  |  |
 
@@ -265,7 +265,7 @@ Les mesures figurant dans le tableau suivant sont mises en œuvre et entièremen
 
 | Rubrique du budget liechtensteinois | Mesure |
 |---|---|
-| Suppléments liés au produit**[^4]** |  |
+| Suppléments liés au produit[^5] |  |
 | Supplément pour le lait commercialisé |  |
 | 805.366.00.01 | Supplément pour le lait commercialisé |
 | Supplément pour les céréales |  |
@@ -273,9 +273,7 @@ Les mesures figurant dans le tableau suivant sont mises en œuvre et entièremen
 
 # 3. Forfait pour frais administratifs
 
-Le Liechtenstein versera, à partir de l’année civile 2020, un forfait annuel de 40 000 francs pour frais administratifs, en rapport avec la mise en œuvre du présent arrangement.
-
-Le prochain examen du forfait pour frais administratifs par les autorités suisses et liechtensteinoises compétentes sera effectué pour l’année civile 2022.
+Le forfait annuel pour frais administratifs à verser par le Liechtenstein en rapport avec la mise en œuvre du présent arrangement conformément à l’art. 13, al. 1, a été fixé à 40 000 francs à partir de l’année civile 2022, conformément à l’art. 13, al. 2.
 
 Annexe 2
 
@@ -285,7 +283,7 @@ L’Office liechtensteinois de l’environnement collecte les documents et des d
 
 # 2. Dépôt de demandes de contributions émanant de requérants liechtensteinois
 
-Les demandes de contributions émanant de requérants liechtensteinois en vue du versement de contributions pour du lait transformé en fromage et du supplément pour du lait sans ensilage doivent être déposées auprès du service administratif visé aux art. 3 et 4*a* OSL[^5].
+Les demandes de contributions émanant de requérants liechtensteinois en vue du versement de contributions pour du lait transformé en fromage et du supplément pour du lait sans ensilage doivent être déposées auprès du service administratif visé aux art. 3 et 4*a* OSL[^6].
 
 Les demandes de contributions émanant de requérants liechtensteinois en vue du versement de la contribution pour du lait transformé en fromage doivent être déposées auprès de l’Office liechtensteinois de l’environnement.
 
@@ -297,11 +295,12 @@ Le versement, le cas échéant, de contributions aux requérants liechtensteinoi
 
 - – Le versement du supplément versé pour le lait transformé en fromage et du supplément pour le lait de non-ensilage est effectué par l’Office fédéral de l’agriculture (art. 5 OSL).
 - – Le versement du supplément pour le lait commercialisé est effectué par l’Office liechtensteinois de l’environnement (par analogie à l’art. 5 OSL).
-- – Le versement du supplément pour les céréales est effectué par l’Office liechtensteinois de l’environnement (de manière analogue à l’art. 11 OCCP[^6]), conformément aux délais figurant à l’art. 26 du règlement liechtensteinois sur la contribution au revenu agricole.
+- – Le versement du supplément pour les céréales est effectué par l’Office liechtensteinois de l’environnement (de manière analogue à l’art. 11 OCCP[^7]), conformément aux délais figurant à l’art. 26 du règlement liechtensteinois sur la contribution au revenu agricole.
 
 [^1]: RS 0.631.112.514
 [^2]: RS 910.1
-[^3]: [RO 2004 905 903, 2011 6541, 2019 1041]
-[^4]: À partir de 2021; en 2020, le supplément pour le lait commercialisé et le supplément pour les céréales sont budgétés sous le compte 805.367.00 «Indemnisation du marché agricole commun avec la Suisse».
-[^5]: Ordonnance de la Suisse sur le soutien du prix du lait du 25 juin 2008; RS 916.350.2
-[^6]: Ordonnance de la Suisse sur les contributions à des cultures particulières du 23 octobre 2013; RS 910.17
+[^3]: [RO 2004 905, 903; 2011 6541; 2019 1041]
+[^4]: Cet appendice n’est pas publié dans le RO. Il peut être consulté sur le site Internet www.gesetze.li: LR-Nr. 0.631.112.3.
+[^5]: À partir de 2021; en 2020, le supplément pour le lait commercialisé et le supplément pour les céréales sont budgétés sous le compte 805.367.00 «Indemnisation du marché agricole commun avec la Suisse».
+[^6]: Ordonnance de la Suisse sur le soutien du prix du lait du 25 juin 2008; RS 916.350.2
+[^7]: Ordonnance de la Suisse sur les contributions à des cultures particulières du 23 octobre 2013; RS 910.17
