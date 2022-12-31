@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207784/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Rechtspflege
 (RPflG)
-vom 11.02.2009 (Stand 01.08.2021)
+vom 11.02.2009 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 122 Absatz 2 und 123 Absatz 2 der Bundesverfassung;
@@ -33,7 +33,6 @@ Vorliegendes Gesetz bezweckt die Bezeichnung:
 
 a)
 b)
-
 c)
 
 der Organisation der Gerichtsbehörden und der Staatsanwaltschaft;
@@ -44,8 +43,8 @@ Art. 2
 
 Zuständigkeiten der Gerichtsbehörden und der Staatsanwaltschaft
 
-Die Zuständigkeiten der Gerichtsbehörden und der Staatsanwaltschaft
-sind durch die Spezialgesetzgebung festgelegt, namentlich durch:
+Die Zuständigkeiten der Gerichtsbehörden und der Staatsanwaltschaft sind
+durch die Spezialgesetzgebung festgelegt, namentlich durch:
 1
 
 a)
@@ -74,8 +73,8 @@ Art. 4
 
 Gleichstellung von Mann und Frau
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts
-oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 1
 
 2 Gerichtsorganisation - Allgemeines
@@ -99,7 +98,6 @@ Vorbehalten bleiben die Befugnisse:
 a)
 
 b)
-
 c)
 
 des Arbeitsgerichtes und der kantonalen Schlichtungskommission für
@@ -190,8 +188,8 @@ wenn eine Spezialgesetzgebung dies vorsieht.
 Das Polizeigericht, sein Präsident oder ein als Einzelrichter entscheidendes Mitglied kann sich von einem Gerichtsschreiber, der Inhaber eines Universitätstitels in Rechtswissenschaft ist, mit beratender Stimme verbeiständen lassen.
 5
 
-Die Gemeinden können vereinbaren, ein interkommunales Polizeigericht
-in einer im Gemeindegesetz vorgesehenen Form zu schaffen.
+Die Gemeinden können vereinbaren, ein interkommunales Polizeigericht in
+einer im Gemeindegesetz vorgesehenen Form zu schaffen.
 6
 
 Art. 7
@@ -207,10 +205,12 @@ b)
 das Kantonsgericht;
 die besonderen Rekurskommissionen.
 
-Die Gerichtsbarkeit in sozialversicherungsrechtlichen Angelegenheiten
-wird vom Kantonsgericht ausgeübt. Wenn ein Gerichtshof des Kantonsgerichts sich erstinstanzlich mit einer Angelegenheit, welche nicht unter den
-Artikel 86 Absatz 2 des Bundesgerichtsgesetzes fällt, befasst hat, kann gemäss den Bestimmungen über das Verwaltungsverfahren Beschwerde bei
-einem anderen Gerichtshof des Kantonsgerichts geführt werden.
+Die Gerichtsbarkeit in sozialversicherungsrechtlichen Angelegenheiten wird
+vom Kantonsgericht ausgeübt. Wenn ein Gerichtshof des Kantonsgerichts
+sich erstinstanzlich mit einer Angelegenheit, welche nicht unter den Artikel
+86 Absatz 2 des Bundesgerichtsgesetzes fällt, befasst hat, kann gemäss
+den Bestimmungen über das Verwaltungsverfahren Beschwerde bei einem
+anderen Gerichtshof des Kantonsgerichts geführt werden.
 2
 
 2.2 Gerichtsbehörden
@@ -221,12 +221,11 @@ Gemeinderichter
 Jede Gemeinde hat einen Richter und einen Vizerichter. Zwei oder mehrere Gemeinden können jedoch denselben Richter und/oder Vizerichter haben.
 1
 
-Die Ernennung wird durch die Kantonsverfassung und das Gesetz über
-die politischen Rechte geregelt.
+Die Ernennung wird durch die Kantonsverfassung und das Gesetz über die
+politischen Rechte geregelt.
 2
 
-Die Richter und die Vizerichter werden vom Bezirksrichter ihres Sitzes
-vereidigt, der ihre Aufsichtsbehörde ist.
+Die Richter und die Vizerichter werden vom Bezirksrichter ihres Sitzes vereidigt, der ihre Aufsichtsbehörde ist.
 3
 
 Wenn der Gemeinderichter und der Vizerichter verhindert oder im Ausstand sind, so werden sie durch den Richter oder Vizerichter, der vom Bezirksrichter bezeichnet wird, ersetzt.
@@ -278,8 +277,7 @@ in Monthey für den Bezirk Monthey.
 An jedem Gericht gibt es einen oder mehrere Bezirksrichter.
 
 Jeder Bezirksrichter hat einen Stellvertreter, der ihn bei Verhinderung,
-Arbeitsüberlastung oder Ausstand ersetzt. Bei Gerichten mit mehreren
-Richtern vertreten sich diese von Amtes wegen.
+Arbeitsüberlastung oder Ausstand ersetzt. Bei Gerichten mit mehreren Richtern vertreten sich diese von Amtes wegen.
 3
 
 Die Bezirksrichter und ihre Stellvertreter werden vom Kantonsgericht für
@@ -319,20 +317,23 @@ Art. 12
 
 Zwangsmassnahmengericht - Straf- und Massnahmenvollzugsgericht
 
-Das Zwangsmassnahmengericht ist ein zentrales erstinstanzliches Gericht, welches aus mehreren Richtern besteht und seinen Sitz in Sitten hat.
-Es entscheidet als Einzelrichter. Der Zwangsmassnahmenrichter kann jederzeit angerufen werden. Er kann Verhandlungen an ihm geeignet erscheinenden Orten durchführen.
+Das Zwangsmassnahmengericht ist ein zentrales erstinstanzliches Gericht,
+welches aus mehreren Richtern besteht und seinen Sitz in Sitten hat. Es
+entscheidet als Einzelrichter. Der Zwangsmassnahmenrichter kann jederzeit
+angerufen werden. Er kann Verhandlungen an ihm geeignet erscheinenden
+Orten durchführen.
 1
 
 Das Straf- und Massnahmenvollzugsgericht ist ein zentrales erstinstanzliches Gericht, das aus mehreren Richtern besteht und seinen Sitz in Sitten
 hat. Bestimmt es das Gesetz nicht anders, so entscheidet es als Einzelrichter. *
 2
 
-Der Zwangsmassnahmenrichter und der Straf- und Massnahmenvollzugsrichter können einem anderen Gericht zugeteilt oder für die Behandlung
-von bestimmten anderen Fällen eingesetzt werden (Art. 15 Abs. 2).
+Der Zwangsmassnahmenrichter und der Straf- und Massnahmenvollzugsrichter können einem anderen Gericht zugeteilt oder für die Behandlung von
+bestimmten anderen Fällen eingesetzt werden (Art. 15 Abs. 2).
 3
 
-Das Zwangsmassnahmengericht und das Straf- und Massnahmenvollzugsgericht sind in einer einzigen Verwaltungsstruktur vereint. Der gleiche
-Magistrat kann beide Funktionen ausüben. Im Übrigen legt das Kantonsgericht in einem Reglement die interne Organisation fest.
+Das Zwangsmassnahmengericht und das Straf- und Massnahmenvollzugsgericht sind in einer einzigen Verwaltungsstruktur vereint. Der gleiche Magistrat kann beide Funktionen ausüben. Im Übrigen legt das Kantonsgericht in
+einem Reglement die interne Organisation fest.
 4
 
 Art. 13
@@ -343,8 +344,7 @@ Das Jugendgericht setzt sich aus Richtern, Ersatzrichtern und Beisitzern
 zusammen.
 1
 
-Die Jugendrichter, die Ersatzrichter und die Beisitzer werden vom
-Kantonsgericht für die Dauer einer Amtsperiode ernannt und vereidigt.
+Die Jugendrichter, die Ersatzrichter und die Beisitzer werden vom Kantonsgericht für die Dauer einer Amtsperiode ernannt und vereidigt.
 2
 
 Das Kantonsgericht legt den Verwaltungssitz des Jugendgerichts fest und
@@ -355,10 +355,9 @@ bezeichnet den Doyen. *
 
 173.1
 Die Bestimmungen über den Ausstand des erstinstanzlichen Strafrichters
-sind auf den Jugendrichter und den Beisitzer anwendbar. Jedoch hat der
-Jugendrichter, der die Untersuchung geführt hat, auf Antrag und unter den
-im Bundesgesetz über das Jugendstrafrecht vorgesehenen Voraussetzungen für das Urteil in den Ausstand zu treten. Die Ersatzrichter ersetzen die
-Jugendrichter bei Verhinderung, Ausstand oder Arbeitsüberlastung. Das
+sind auf den Jugendrichter und den Beisitzer anwendbar. Jedoch hat der Jugendrichter, der die Untersuchung geführt hat, auf Antrag und unter den im
+Bundesgesetz über das Jugendstrafrecht vorgesehenen Voraussetzungen
+für das Urteil in den Ausstand zu treten. Die Ersatzrichter ersetzen die Jugendrichter bei Verhinderung, Ausstand oder Arbeitsüberlastung. Das
 Kantonsgericht entscheidet, ob die letztgenannte Bedingung erfüllt ist und
 ordnet in einem Reglement die Aufgaben der Ersatzrichter. *
 4
@@ -373,12 +372,11 @@ Kantonsgericht
 
 Das Kantonsgericht übt die oberste Gerichtsbarkeit im Kanton aus.
 
-Der Grosse Rat bestimmt auf dem Beschlussweg die Zahl der Kantonsrichter und jene der Ersatzrichter unter Berücksichtigung der sprachlichen
-Ausgewogenheit.
+Der Grosse Rat bestimmt auf dem Beschlussweg die Zahl der Kantonsrichter, jene der Ersatzrichter und der Beisitzer unter Berücksichtigung der
+sprachlichen Ausgewogenheit. *
 2
 
-Er wählt und vereidigt die Kantonsrichter und die Ersatzrichter am
-Kantonsgericht für die Dauer der Amtsperiode.
+Er wählt und vereidigt die Kantonsrichter, die Ersatzrichter und die Beisitzer am Kantonsgericht für die Dauer der Amtsperiode. *
 3
 
 4
@@ -421,8 +419,9 @@ Art. 16
 Ausserordentliche Richter
 
 Im Verhinderungsfall, bei Ausstand oder aus einem anderen wichtigen
-Grund kann das Kantonsgericht zur Behandlung eines Falls einen ausserhalb der Gerichtsbehörden ausgewählten ausserordentlichen Bezirksrichter, Jugendrichter, Zwangsmassnahmenrichter oder Straf- und Massnahmenvollzugsrichter ernennen. In diesem Fall muss der ausserordentliche
-Richter die Bedingungen von Artikel 27 erfüllen.
+Grund kann das Kantonsgericht zur Behandlung eines Falls einen ausserhalb der Gerichtsbehörden ausgewählten ausserordentlichen Bezirksrichter,
+Jugendrichter, Zwangsmassnahmenrichter oder Straf- und Massnahmenvollzugsrichter ernennen. In diesem Fall muss der ausserordentliche Richter die
+Bedingungen von Artikel 27 erfüllen.
 1
 
 Art. 17
@@ -430,8 +429,8 @@ Art. 17
 Gerichtsschreiber
 
 Das Kantonsgericht ernennt die Gerichtsschreiber. Es holt die Vormeinung
-des Doyens des Bezirksgerichts, des Jugendgerichts, des Zwangsmassnahmengerichts und des Straf- und Massnahmenvollzugsgerichts für die
-diese unterstützenden Gerichtsschreiber ein.
+des Doyens des Bezirksgerichts, des Jugendgerichts, des Zwangsmassnahmengerichts und des Straf- und Massnahmenvollzugsgerichts für die diese
+unterstützenden Gerichtsschreiber ein.
 1
 
 Die Zuteilung und das Pflichtenheft der Gerichtsschreiber obliegen dem
@@ -447,9 +446,8 @@ einen Zwangsmassnahmenrichter und einen Straf- und Massnahmenvollzugsrichter ver
 
 Die Pflichten der Gerichtsschreiber werden im vorliegenden Gesetz und in
 seinen Ausführungsbestimmungen, in den Prozessordnungen sowie in den
-anderen Bestimmungen über die Rechtspflege umschrieben. Unter Vorbehalt des Bundesrechts ist die Führung des Protokolls von Instruktionssitzungen in der Regel durch das administrative Personal unter der Verantwortung des Gerichtspräsidenten wahrzunehmen. Ausnahmsweise können
-Aufnahme- und Wiedergabegeräte gemäss einem vom Kantonsgericht zu
-erlassenden Reglement verwendet werden.
+anderen Bestimmungen über die Rechtspflege umschrieben. Unter Vorbehalt des Bundesrechts ist die Führung des Protokolls von Instruktionssitzungen in der Regel durch das administrative Personal unter der Verantwortung
+des Gerichtspräsidenten wahrzunehmen. Ausnahmsweise können Aufnahme- und Wiedergabegeräte gemäss einem vom Kantonsgericht zu erlassenden Reglement verwendet werden.
 5
 
 8
@@ -465,8 +463,8 @@ Beschlussweg die Anzahl der erstinstanzlichen Richter und der Gerichtsschreiber 
 1
 
 Innerhalb der maximalen Beschränkung der juristischen Einheiten und im
-Rahmen des Budgets kann das Kantonsgericht die Anzahl der Gerichtsschreiber reduzieren und im Verhältnis dazu die Anzahl der erstinstanzlichen Richter erhöhen. Anschliessend entscheidet es über ihre Zuteilung
-entsprechend dem Artikel 15.
+Rahmen des Budgets kann das Kantonsgericht die Anzahl der Gerichtsschreiber reduzieren und im Verhältnis dazu die Anzahl der erstinstanzlichen
+Richter erhöhen. Anschliessend entscheidet es über ihre Zuteilung entsprechend dem Artikel 15.
 2
 
 3
@@ -486,13 +484,10 @@ Kammer sowie deren Befugnisse sind im Organisationsreglement der Walliser Gerich
 Alle Fälle, für die das Gesetz nicht ausdrücklich eine mündliche Verhandlung vorschreibt und sofern kein Richter eine mündliche Behandlung verlangt, können gestützt auf den Bericht und die Akten auf dem Zirkulationsweg entschieden werden. Entscheide auf dem Zirkulationsweg müssen einstimmig gefällt werden. Jeder Richter hat den Bericht zu unterzeichnen.
 2
 
-Wenn eine Abteilung von der Rechtsprechungspraxis einer anderen Abteilung oder des Gesamtgerichts abweichen will, kann sie dies nur mit der Zustimmung der anderen Abteilung oder des Gesamtgerichts tun. Dieser Entscheid wird ohne Verhandlungen und unter Ausschluss der Öffentlichkeit
-getroffen. Er bindet die Abteilung, welche über den Einzelfall zu entscheiden hat.
+Wenn eine Abteilung von der Rechtsprechungspraxis einer anderen Abteilung oder des Gesamtgerichts abweichen will, kann sie dies nur mit der Zustimmung der anderen Abteilung oder des Gesamtgerichts tun. Dieser Entscheid wird ohne Verhandlungen und unter Ausschluss der Öffentlichkeit getroffen. Er bindet die Abteilung, welche über den Einzelfall zu entscheiden
+hat.
 3
 
-9
-
-173.1
 Art. 20
 
 Gerichtsbarkeit durch den Einzelrichter
@@ -502,35 +497,38 @@ ohne Verhandlung und ohne Schriftenwechsel als Einzelrichter entscheiden:
 1
 
 a)
+
+bei Gegenstandslosigkeit einer Angelegenheit;
+9
+
+173.1
 b)
 c)
 
-bei Gegenstandslosigkeit einer Angelegenheit;
 bei offensichtlicher Unzulässigkeit;
 bei offensichtlich unbegründeten Begehren.
 
 Der Präsident eines Kollegialgerichts oder ein delegierter Richter führt die
-Instruktion der Rechtsmittel, die in die Zuständigkeit des Kantonsgerichts
-fallen.
+Instruktion der Rechtsmittel, die in die Zuständigkeit des Kantonsgerichts fallen.
 2
 
-Die Zuständigkeit eines Einzelrichters des Kantonsgerichts kann durch
-das Gesetz vorgesehen werden.
+Die Zuständigkeit eines Einzelrichters des Kantonsgerichts kann durch das
+Gesetz vorgesehen werden.
 3
 
 Art. 21
 
 Organisation im Fall von Verhinderung oder Ausstand
 
-Wenn infolge Verhinderung oder Ausstandes mehrerer Richter und
-Ersatzrichter das Kantonsgericht unvollständig ist, so vervollständigt es sich
-selbst, indem es einen oder mehrere erstinstanzliche Richter oder einen
-oder mehrere ihrer Ersatzrichter beizieht.
+Wenn infolge Verhinderung oder Ausstandes mehrerer Richter und Ersatzrichter das Kantonsgericht unvollständig ist, so vervollständigt es sich selbst,
+indem es einen oder mehrere erstinstanzliche Richter oder einen oder mehrere ihrer Ersatzrichter beizieht.
 1
 
-Wird der Ausstand von sämtlichen ordentlichen Mitgliedern des Kantonsgerichts verlangt, so befindet darüber ein ausserordentlicher Gerichtshof
-von drei Mitgliedern, die vom Staatsrat mittels Losziehung aus den Ersatzrichtern am Kantonsgericht und den erstinstanzlichen Richtern gewählt werden. Wenn nötig, zieht der Staatsrat andere Richter bei, welche die Voraussetzungen von Artikel 27 erfüllen müssen. Erweist sich das Ausstandsbegehren als begründet, entscheidet das ausserordentliche Gericht auch in
-der Sache selbst.
+Wird der Ausstand von sämtlichen ordentlichen Mitgliedern des Kantonsgerichts verlangt, so befindet darüber ein ausserordentlicher Gerichtshof von
+drei Mitgliedern, die vom Staatsrat mittels Losziehung aus den Ersatzrichtern am Kantonsgericht und den erstinstanzlichen Richtern gewählt werden.
+Wenn nötig, zieht der Staatsrat andere Richter bei, welche die Voraussetzungen von Artikel 27 erfüllen müssen. Erweist sich das Ausstandsbegehren
+als begründet, entscheidet das ausserordentliche Gericht auch in der Sache
+selbst.
 2
 
 Im Falle einer Beschwerde gegen einen Entscheid bezüglich eines Ausstandsbegehrens ist nachfolgendes Verfahren anwendbar:
@@ -540,14 +538,11 @@ a)
 
 b)
 
-10
-
-die Beschwerde ist beim Staatsrat einzureichen. Das Verfahren richtet sich entsprechend dem Rechtsgebiet nach den Bestimmungen der
-Zivil- oder Strafprozessordnung oder denjenigen des Verwaltungsverfahrens;
+die Beschwerde ist beim Staatsrat einzureichen. Das Verfahren richtet
+sich entsprechend dem Rechtsgebiet nach den Bestimmungen der Zivil- oder Strafprozessordnung oder denjenigen des Verwaltungsverfahrens;
 der Staatsrat bezeichnet in analoger Anwendung von Absatz 2 ein
 zweites ausserordentliches Gericht.
 
-173.1
 Art. 22
 
 Das Obergericht - Sonderfälle
@@ -556,9 +551,14 @@ Wenn ein Gericht als letzte kantonale Beschwerdeinstanz oder ein kantonales Geri
 1
 
 a)
-b)
+
+10
 
 ein Richter dieses Gerichts entscheidet;
+
+173.1
+b)
+
 eine Beschwerde kann bei einem anderen Richter des gleichen Gerichts entsprechend den Bestimmungen der Zivil- und Strafprozessordnung oder des Verwaltungsverfahrens eingereicht werden.
 
 5 Organisation der Staatsanwaltschaft
@@ -566,21 +566,21 @@ Art. 23
 
 Unabhängige, hierarchische und dezentrale Staatsanwaltschaft
 
-Für den gesamten Kanton wird eine in der Rechtsanwendung unabhängige Staatsanwaltschaft geschaffen.
+Für den gesamten Kanton wird eine in der Rechtsanwendung unabhängige
+Staatsanwaltschaft geschaffen.
 1
 
-Die kantonale Staatsanwaltschaft besteht aus einem zentralen Amt mit
-Sitz in Sitten und drei regionalen Ämtern mit Sitz in Brig-Glis, Sitten und StMaurice. *
+Die kantonale Staatsanwaltschaft besteht aus einem zentralen Amt mit Sitz
+in Sitten und drei regionalen Ämtern mit Sitz in Brig-Glis, Sitten und St-Maurice. *
 2
 
 Das zentrale Amt wird vom Generalstaatsanwalt, unterstützt von einem
 Generalstaatsanwalt-Stellvertreter, geleitet. Jedes regionale Amt wird, unter
-Vorbehalt der Zuständigkeiten des Generalstaatsanwaltes, von einem
-Oberstaatsanwalt geleitet.
+Vorbehalt der Zuständigkeiten des Generalstaatsanwaltes, von einem Oberstaatsanwalt geleitet.
 3
 
-Der Grosse Rat wählt und vereidigt den Generalstaatsanwalt, den Generalstaatsanwalt-Stellvertreter und die Oberstaatsanwälte, welche das Büro
-der Staatsanwaltschaft bilden. *
+Der Grosse Rat wählt und vereidigt den Generalstaatsanwalt, den Generalstaatsanwalt-Stellvertreter und die Oberstaatsanwälte, welche das Büro der
+Staatsanwaltschaft bilden. *
 4
 
 5
@@ -614,6 +614,7 @@ Der Grosse Rat übt die Oberaufsicht über die Staatsanwaltschaft aus. *
 6
 
 …*
+
 11
 
 173.1
@@ -696,8 +697,9 @@ Art. 27
 
 Wählbarkeit
 
-Als Kantonsrichter, Bezirksrichter, Jugendrichter, Zwangsmassnahmenrichter, Straf- und Massnahmenvollzugsrichter, Generalstaatsanwalt, Generalstaatsanwalt-Stellvertreter, Oberstaatsanwalt, Staatsanwalt, Substitut,
-als Stellvertreter dieser Magistraten oder als Gerichtsschreiber ist nur wählbar, wer Inhaber eines Anwaltsdiploms ist.
+Als Kantonsrichter, Bezirksrichter, Jugendrichter, Zwangsmassnahmenrichter, Straf- und Massnahmenvollzugsrichter, Generalstaatsanwalt, Generalstaatsanwalt-Stellvertreter, Oberstaatsanwalt, Staatsanwalt, Substitut, als
+Stellvertreter dieser Magistraten oder als Gerichtsschreiber ist nur wählbar,
+wer Inhaber eines Anwaltsdiploms ist.
 1
 
 Inhaber eines Lizentiats, Masters oder Doktorats der Rechte oder eines
@@ -705,24 +707,26 @@ gleichwertigen akademischen Titels sind wählbar, wenn sie den Nachweis
 einer hinreichenden praktischen Erfahrung erbringen.
 2
 
+Als Beisitzer der steuerrechtlichen Abteilung des Kantonsgerichts ist nur
+wählbar, wer über besondere berufliche Fähigkeiten in den Bereichen Steuern, Steuerrecht, Treuhandwesen oder treuhänderische Vermögensverwaltung verfügt. Es ist nicht notwendig, einen akademischen Titel in Rechtswissenschaften zu besitzen. *
+3
+
 Art. 28
 
 Wahl der Kantonsrichter und der Mitglieder des Büros der
 Staatsanwaltschaft *
 
-Die Wahl der Kantonsrichter, der Ersatzrichter am Kantonsgericht und der
-Mitglieder des Büros der Staatsanwaltschaft ist durch das Reglement des
-Grossen Rates festgelegt. *
-1
-
-Art. 28a * Ernennung und Vereidigung der Staatsanwälte und der Substituten
-Das Ernennungsverfahren und die Vereidigung der Staatsanwälte, der
-Substituten und des ausserordentlichen Staatsanwalts wird durch das Reglement der Staatsanwaltschaft des Kantons Wallis festgelegt.
+Die Wahl der Kantonsrichter, der Ersatzrichter am Kantonsgericht, der Beisitzer am Kantonsgericht und der Mitglieder des Büros der Staatsanwaltschaft ist durch das Reglement des Grossen Rates festgelegt. *
 1
 
 13
 
 173.1
+Art. 28a * Ernennung und Vereidigung der Staatsanwälte und der Substituten
+Das Ernennungsverfahren und die Vereidigung der Staatsanwälte, der
+Substituten und des ausserordentlichen Staatsanwalts wird durch das Reglement der Staatsanwaltschaft des Kantons Wallis festgelegt.
+1
+
 Art. 29
 
 Erfordernis der repräsentativen Vertretung
@@ -743,11 +747,13 @@ Staatsanwaltschaft sowie die Gerichtsschreiber müssen schwören oder feierlich 
 1
 
 Wenn sie vereidigt werden wollen, leisten sie folgenden Eid: ''Ich schwöre,
-die mir übertragenen Ämter nach bestem Gewissen auszuüben. Ich schwöre es beim Namen Gottes, so wie ich wünsche, dass er mir in meinem letzten Augenblick beistehe.''
+die mir übertragenen Ämter nach bestem Gewissen auszuüben. Ich schwöre
+es beim Namen Gottes, so wie ich wünsche, dass er mir in meinem letzten
+Augenblick beistehe.''
 2
 
-Wenn sie das feierliche Versprechen abgeben wollen, verwenden sie folgenden Wortlaut: "Ich verspreche feierlich, die mir übertragenen Ämter
-nach bestem Gewissen auszuüben."
+Wenn sie das feierliche Versprechen abgeben wollen, verwenden sie folgenden Wortlaut: "Ich verspreche feierlich, die mir übertragenen Ämter nach
+bestem Gewissen auszuüben."
 3
 
 Art. 31
@@ -760,31 +766,32 @@ Ohne anders lautende Bestimmungen ist die Gesetzgebung über das Personal des St
 Art. 31a * Allgemeine Pflichten der Richter und Staatsanwälte
 1
 
-Die Richter und Staatsanwälte:
+Die Richter, Beisitzer und Staatsanwälte: *
 
 a)
 b)
 c)
-d)
-e)
-
 14
 
 sind unabhängig und unparteiisch;
 üben ihre Aufgabe mit Gewissenhaftigkeit, Sorgfalt und Strenge aus;
 sind ans Amtsgeheimnis gebunden;
+
+173.1
+d)
+e)
+
 sind an die Verschwiegenheitspflicht gebunden;
 halten ihre Rechtskenntnisse auf dem neuesten Stand und vertiefen
 sie.
 
-173.1
 Art. 32
 
 Aufsicht
 
 Das Kantonsgericht übt die Aufsicht über die Gerichtsschreiber und das
-administrative Personal aus. Gemäss dem Organisationsreglement über
-die Walliser Gerichte ist es zuständig, disziplinarische Massnahmen in erster Instanz und als Beschwerdeinstanz auszusprechen. *
+administrative Personal aus. Gemäss dem Organisationsreglement über die
+Walliser Gerichte ist es zuständig, disziplinarische Massnahmen in erster Instanz und als Beschwerdeinstanz auszusprechen. *
 1
 
 Das Büro der Staatsanwaltschaft übt die gleiche Aufsicht über das
@@ -827,18 +834,20 @@ Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherig
 Bei leichtem Verschulden kann von einer Disziplinarstrafe abgesehen werden. *
 4
 
-Falls der betroffene Magistrat seine Kündigung einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. *
-5
-
 15
 
 173.1
+Falls der betroffene Magistrat seine Kündigung einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. *
+5
+
 Art. 34
 
-Beendigung der Tätigkeit als Richter, Staatsanwalt oder Substitut
+Beendigung der Tätigkeit als Richter, Staatsanwalt, Substitut
+oder Beisitzer *
 
-Die Richter, die Ersatzrichter, der Generalstaatsanwalt, der Generalstaatsanwalt-Stellvertreter, die Oberstaatsanwälte, die Staatsanwälte und
-die Substituten können ihren Rücktritt auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von sechs Monaten bei der Wahl- oder Ernennungsbehörde einreichen. Die Dauer der Kündigungsfrist kann mit Zustimmung der zuständigen Behörde verkürzt werden.
+Die Richter, die Ersatzrichter, die Beisitzer, der Generalstaatsanwalt, der
+Generalstaatsanwalt-Stellvertreter, die Oberstaatsanwälte, die Staatsanwälte und die Substituten können ihren Rücktritt auf Ende eines Monats unter
+Einhaltung einer Kündigungsfrist von 6 Monaten bei der Wahl- oder Ernennungsbehörde einreichen. Die Dauer der Kündigungsfrist kann mit Zustimmung der zuständigen Behörde verkürzt werden. *
 1
 
 Aus wichtigen Gründen kann die Wahl- oder Ernennungsbehörde die Tätigkeiten eines Magistraten jederzeit beenden. Vorbehalten bleibt das Disziplinarverfahren. *
@@ -849,8 +858,8 @@ Bei Amtsantritt und bei jeder Änderung zeigt jeder Magistrat der Gerichtsbehör
 1
 
 Der Generalsekretär der Walliser Gerichte erstellt ein öffentliches Register
-mit den Angaben der Magistraten der Gerichtsbehörden. Der Generalstaatsanwalt macht dasselbe mit den Angaben der Magistraten der Staatsanwaltschaft. Diese Register werden auf den offiziellen Websites der Justiz
-und der Staatsanwaltschaft veröffentlicht.
+mit den Angaben der Magistraten der Gerichtsbehörden. Der Generalstaatsanwalt macht dasselbe mit den Angaben der Magistraten der Staatsanwaltschaft. Diese Register werden auf den offiziellen Websites der Justiz und
+der Staatsanwaltschaft veröffentlicht.
 2
 
 Art. 35
@@ -859,31 +868,34 @@ Art. 35
 Für die Behandlung eines Ausstandsgesuchs ist zuständig, richtet es sich:
 
 a)
-
 b)
 
 c)
-d)
-e)
 
 16
 
 Ausstand
 
-gegen einen Gemeinderichter: der Vizegemeinderichter oder ein
-anderer Gemeinderichter, der vom Bezirksrichter ihres Sitzes bezeichnet wird;
+gegen einen Gemeinderichter: der Vizegemeinderichter oder ein anderer Gemeinderichter, der vom Bezirksrichter ihres Sitzes bezeichnet
+wird;
 gegen einen erstinstanzlichen Richter oder einen erstinstanzlichen
 Ersatzrichter: ein anderer erstinstanzlicher Richter oder ein erstinstanzlicher Ersatzrichter, der vom Präsidenten des Kantonsgerichts
 bezeichnet wird;
 gegen einen Kantonsrichter: der Präsident des Kantonsgerichts;
-gegen den Kantonsgerichtspräsidenten: der Vizepräsident des
-Kantonsgerichts;
-gegen den Präsidenten und den Vizepräsidenten des Kantonsgerichts: der amtsälteste Kantonsrichter, der nicht von einem Ausstandsgrund betroffen ist.
 
 173.1
-Der Ausstandsentscheid betreffend einen Gemeinderichter oder einen
-erstinstanzlichen Richter unterliegt der Beschwerde an den Präsidenten
-des Kantonsgerichts. Dieser entscheidet über den in Erwägung zu ziehenden Sachverhalt entsprechend den Bestimmungen des Zivil- oder Strafprozessrechts oder des Verwaltungsverfahrensrechts.
+d)
+e)
+
+gegen den Kantonsgerichtspräsidenten: der Vizepräsident des
+Kantonsgerichts;
+gegen den Präsidenten und den Vizepräsidenten des Kantonsgerichts:
+der amtsälteste Kantonsrichter, der nicht von einem Ausstandsgrund
+betroffen ist.
+
+Der Ausstandsentscheid betreffend einen Gemeinderichter oder einen erstinstanzlichen Richter unterliegt der Beschwerde an den Präsidenten des
+Kantonsgerichts. Dieser entscheidet über den in Erwägung zu ziehenden
+Sachverhalt entsprechend den Bestimmungen des Zivil- oder Strafprozessrechts oder des Verwaltungsverfahrensrechts.
 2
 
 3
@@ -900,7 +912,8 @@ Artikel 22 des vorliegenden Gesetzes, wenn Beschwerde gegen den
 Ausstandsentscheid betreffend einen Kantonsrichter, den Präsidenten
 oder den Vizepräsidenten des Kantonsgerichts geführt wird.
 
-Artikel 21 Absätze 2 und 3 werden analog angewendet, wenn der Ausstand von sämtlichen Mitgliedern des Polizeigerichts verlangt wird.
+Artikel 21 Absätze 2 und 3 werden analog angewendet, wenn der Ausstand
+von sämtlichen Mitgliedern des Polizeigerichts verlangt wird.
 4
 
 7 Verschiedene Bestimmungen, Schluss- und
@@ -921,6 +934,9 @@ seine Kompetenzen in einem Reglement fest.
 
 Die Staatsanwaltschaft verfügt über ihr eigenes Sekretariat.
 
+17
+
+173.1
 Art. 37
 
 Fristenlauf
@@ -933,14 +949,11 @@ a)
 b)
 
 die vom Bundesrecht festgesetzten Tage;
-die im kantonalen Gesetz über die Ruhe an Sonn- und Feiertagen
-und in dessen Ausführungsreglement festgesetzten Tage;
-17
-
-173.1
-c)
-
+die im kantonalen Gesetz über die Ruhe an Sonn- und Feiertagen und
+in dessen Ausführungsreglement festgesetzten Tage;
 der 2. Januar, der Ostermontag, der Pfingstmontag und der 26. Dezember.
+
+c)
 
 Art. 38
 
@@ -954,43 +967,43 @@ a) * seine Teil- und Endentscheide in der Sache;
 b) * seine Vor- und Zwischenentscheide im Grundsatz, und
 c) * die Entscheide der erstinstanzlichen Gerichtsbehörden, die für die
 Kenntnis des Rechts wichtig sind.
-Das Kantonsgericht veröffentlicht insbesondere die Grundsatzentscheide der Gerichtsbehörden in der Zeitschrift für Walliser Rechtsprechung. *
+Das Kantonsgericht veröffentlicht insbesondere die Grundsatzentscheide
+der Gerichtsbehörden in der Zeitschrift für Walliser Rechtsprechung. *
 1bis
 
 1ter
 
 Die Entscheide der Gerichtsbehörden sind auf Anfrage erhältlich. *
 
-Die Artikel 48 bis 50 und 55 des Gesetzes über die Information der Öf fentlichkeit, den Datenschutz und die Archivierung (GIDA) gelten sinngemäss für Anträge auf Zugang zu den Entscheiden der Gerichtsbehörden. *
+Die Artikel 48 bis 50 und 55 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) gelten sinngemäss für Anträge auf Zugang zu den Entscheiden der Gerichtsbehörden. *
 1quater
 
 Die Gerichtsbehörden gewähren Zugang zu ihren Entscheiden gemäss
-den Bestimmungen des Bundesrechts. Insbesondere ergreifen sie die erforderlichen Massnahmen zum Schutz der Privatsphäre von Einzelpersonen und Dritten. In Ausnahmefällen können sie: *
+den Bestimmungen des Bundesrechts. Insbesondere ergreifen sie die erforderlichen Massnahmen zum Schutz der Privatsphäre von Einzelpersonen
+und Dritten. In Ausnahmefällen können sie: *
 2
 
 a) * eine qualifizierte Anonymisierung aus Gründen des Jugendschutzes
 oder bei Sexualstraftaten durchführen;
-b) * auf eine Veröffentlichung verzichten, wenn eine Person trotz Anonymisierung erkennbar bleibt und diese dadurch einem äusserst hohen
-Risiko ausgesetzt würde.
+b) * auf eine Veröffentlichung verzichten, wenn eine Person trotz Anonymisierung erkennbar bleibt und diese dadurch einem äusserst hohen Risiko ausgesetzt würde.
 Im Rahmen der wissenschaftlichen Forschung, vorbehältlich der Unterzeichnung einer Geheimhaltungsvereinbarung und der Vernichtung der Daten mit Abschluss der Forschung, gewähren die Gerichtsbehörden Zugang
 zu nicht anonymisierten Entscheiden. *
 2bis
 
-Gegen Entscheide, die den Zugang zu den Entscheiden der erstinstanzlichen Gerichtsbehörden verweigern, kann beim Kantonsgericht Berufung
-eingelegt werden. *
+18
+
+173.1
+Gegen Entscheide, die den Zugang zu den Entscheiden der erstinstanzlichen Gerichtsbehörden verweigern, kann beim Kantonsgericht Berufung eingelegt werden. *
 2ter
 
 Das Kantonsgericht legt in einem Reglement die Beziehungen zwischen
 den Gerichten und den Medien sowie die Umsetzung dieses Artikels fest. *
 3
 
-Die Staatsanwaltschaft bestimmt in einem Reglement die Beziehungen
-mit den Medien.
+Die Staatsanwaltschaft bestimmt in einem Reglement die Beziehungen mit
+den Medien.
 4
 
-18
-
-173.1
 Art. 39
 
 Voranschlagskredite
@@ -1018,7 +1031,8 @@ Art. 41
 Administratives Personal
 
 Das administrative Personal der Gerichte wird durch das Kantonsgericht
-ernannt, dasjenige der Staatsanwaltschaft durch ihr Büro. Das administrative Personal wird der Gesetzgebung über das Personal des Staates unterworfen. Die Bezirksrichter, die Jugendrichter, die Richter des Zwangsmassnahmengerichts und des Straf- und Massnahmenvollzugsgerichts sowie die
+ernannt, dasjenige der Staatsanwaltschaft durch ihr Büro. Das administrative
+Personal wird der Gesetzgebung über das Personal des Staates unterworfen. Die Bezirksrichter, die Jugendrichter, die Richter des Zwangsmassnahmengerichts und des Straf- und Massnahmenvollzugsgerichts sowie die
 Oberstaatsanwälte schlagen das für ihren Sitz zu ernennende Personal
 vor. *
 1
@@ -1029,13 +1043,15 @@ administrativen Personal zugeteilte Stelle in eine Stelle als Staatsanwalt
 oder Substitut umwandeln. *
 2
 
+19
+
+173.1
 Art. 42
 
 Weibel
 
-Das Kantonsgericht, die Staatsanwaltschaft, die Kreisgerichte und die
-erstinstanzlichen Richter können von einem oder mehreren Weibeln unterstützt werden, die von diesen Behörden für die Legislaturperiode ernannt
-und vereidigt werden.
+Das Kantonsgericht, die Staatsanwaltschaft, die Kreisgerichte und die erstinstanzlichen Richter können von einem oder mehreren Weibeln unterstützt
+werden, die von diesen Behörden für die Legislaturperiode ernannt und vereidigt werden.
 1
 
 2
@@ -1050,14 +1066,12 @@ Ohne gegenteilige Bestimmung ist die Gesetzgebung über das Personal
 des Staates analog anwendbar. *
 4
 
-19
-
-173.1
 Art. 43
 
 Polizei
 
-Die Justizbehörden und die Staatsanwaltschaft können die Hilfe der Polizei anfordern.
+Die Justizbehörden und die Staatsanwaltschaft können die Hilfe der Polizei
+anfordern.
 1
 
 Art. 44
@@ -1092,7 +1106,11 @@ Sämtliche mit dem vorliegenden Gesetz im Widerspruch stehenden Bestimmungen sin
 Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 wird geändert.
 2
 
-Das Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten wird abgeändert.
+20
+
+173.1
+Das Gesetz über die Organisation der Räte und die Beziehungen zwischen
+den Gewalten wird abgeändert.
 3
 
 Art. 47
@@ -1106,13 +1124,10 @@ Das vorliegende Gesetz ist bei seinem Inkrafttreten unter Vorbehalt der
 Art. 48
 1
 
-20
-
 Inkrafttreten
 
 Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
 
-173.1
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
 Gesetzes.
 2
@@ -1120,7 +1135,7 @@ Gesetzes.
 T1 Übergangsbestimmungen der Änderung vom 16.02.2017 *
 Art. T1-1 *
 Die neuen Gesetzesbestimmungen zur Ernennung und Vereidigung der
-Mitglieder der Staatsanwaltschaft gelten nicht für Personen, die bei Inkraft treten der Bestimmungen bereits gewählt sind. Sie entfalten ihre Wirkung
+Mitglieder der Staatsanwaltschaft gelten nicht für Personen, die bei Inkrafttreten der Bestimmungen bereits gewählt sind. Sie entfalten ihre Wirkung
 erst nach Ablauf der laufenden Amtsperiode.
 1
 
@@ -1328,9 +1343,7 @@ eingefügt
 13.09.2019
 13.09.2019
 13.09.2019
-13.09.2019
 
-01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1338,12 +1351,10 @@ eingefügt
 Art. 13 Abs. 3
 Art. 24
 Art. 24 Abs. 1
-Art. 24 Abs. 2
 
 geändert
 Titel geändert
 geändert
-aufgehoben
 
 22
 
@@ -1399,10 +1410,10 @@ BO/Abl. 9/2017,
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
-RO/AGS 2020-054
 
 173.1
 Beschluss
+13.09.2019
 13.09.2019
 13.09.2019
 13.09.2019
@@ -1454,9 +1465,11 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
 01.08.2021
 
 Element
+Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 24 Abs. 4
 Art. 24 Abs. 5
@@ -1484,6 +1497,7 @@ Art. 34 Abs. 2
 Art. 23 Abs. 2
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1562,7 +1576,9 @@ eingefügt
 
 01.01.2021
 
-Art. 38 Abs. 1ter
+Art. 38 Abs. 1
+
+ter
 
 eingefügt
 
@@ -1571,6 +1587,8 @@ eingefügt
 01.01.2021
 
 Art. 38 Abs. 1
+
+quater
 
 eingefügt
 
@@ -1602,7 +1620,9 @@ eingefügt
 
 01.01.2021
 
-Art. 38 Abs. 2bis
+Art. 38 Abs. 2
+
+bis
 
 eingefügt
 
@@ -1610,7 +1630,9 @@ eingefügt
 
 01.01.2021
 
-Art. 38 Abs. 2ter
+Art. 38 Abs. 2
+
+ter
 
 eingefügt
 
@@ -1622,7 +1644,13 @@ Art. 38 Abs. 3
 
 geändert
 
-quater
+11.03.2022
+
+01.01.2023
+
+Art. 14 Abs. 2
+
+geändert
 
 Quelle Publikation
 RO/AGS 2020-054
@@ -1649,6 +1677,7 @@ RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
+RO/AGS 2020-054
 RO/AGS 2020-074,
 2020-075
 RO/AGS 2020-074,
@@ -1679,8 +1708,52 @@ RO/AGS 2020-074,
 2020-075
 RO/AGS 2020-074,
 2020-075
+RO/AGS 2022-102
 
 23
+
+173.1
+Beschluss
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+
+24
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+Art. 14 Abs. 3
+Art. 27 Abs. 3
+Art. 28 Abs. 1
+Art. 31a Abs. 1
+Art. 34
+Art. 34 Abs. 1
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+
+Quelle Publikation
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
 
 173.1
 
@@ -1741,12 +1814,20 @@ Art. 13 Abs. 5
 
 eingefügt
 
+Art. 14 Abs. 2
+Art. 14 Abs. 3
 Art. 23 Abs. 2
 
+11.03.2022
+11.03.2022
 12.12.2019
 
+01.01.2023
+01.01.2023
 01.08.2021
 
+geändert
+geändert
 geändert
 
 Art. 23 Abs. 4
@@ -1849,12 +1930,16 @@ Art. 26b
 
 eingefügt
 
+Art. 27 Abs. 3
 Art. 28
 
+11.03.2022
 16.02.2017
 
+01.01.2023
 01.06.2017
 
+eingefügt
 Titel geändert
 
 Art. 28 Abs. 1
@@ -1865,43 +1950,17 @@ Art. 28 Abs. 1
 
 geändert
 
+Art. 28 Abs. 1
 Art. 28a
 
+11.03.2022
 16.02.2017
 
+01.01.2023
 01.06.2017
 
-eingefügt
-
-Art. 31 Abs. 1
-
-19.11.2010
-
-01.07.2011
-
-geändert
-
-Art. 31a
-Art. 32 Abs. 1
-Art. 32 Abs. 2
-Art. 32 Abs. 3
-
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-eingefügt
-geändert
 geändert
 eingefügt
-
-24
 
 Quelle Publikation
 BO/Abl. 13/2009,
@@ -1917,6 +1976,8 @@ BO/Abl. 49/2009,
 26/2010
 BO/Abl. 49/2009,
 26/2010
+RO/AGS 2022-102
+RO/AGS 2022-102
 RO/AGS 2020-074,
 2020-075
 BO/Abl. 9/2017,
@@ -1944,21 +2005,35 @@ BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
 22/2017
+RO/AGS 2022-102
 BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
 22/2017
+RO/AGS 2022-102
 BO/Abl. 9/2017,
 22/2017
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
+
+25
 
 173.1
 Element
+Art. 31 Abs. 1
+
+Beschluss
+19.11.2010
+
+Inkrafttreten
+01.07.2011
+
+Änderung
+geändert
+
+Art. 31a
+Art. 31a Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 32 Abs. 3
 Art. 33
 Art. 33 Abs. 1
 Art. 33 Abs. 1, a)
@@ -1972,10 +2047,13 @@ Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 33 Abs. 4
 Art. 33 Abs. 5
+Art. 34
+Art. 34 Abs. 1
 Art. 34 Abs. 2
 Art. 34a
 
-Beschluss
+13.09.2019
+11.03.2022
 13.09.2019
 13.09.2019
 13.09.2019
@@ -1989,10 +2067,16 @@ Beschluss
 13.09.2019
 13.09.2019
 13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+11.03.2022
+11.03.2022
 13.09.2019
 16.02.2017
 
-Inkrafttreten
+01.01.2021
+01.01.2023
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2006,10 +2090,19 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2023
+01.01.2023
 01.01.2021
 01.06.2017
 
-Änderung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 Titel geändert
 geändert
 aufgehoben
@@ -2023,6 +2116,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+Titel geändert
+geändert
 geändert
 eingefügt
 
@@ -2066,7 +2161,7 @@ Art. 38 Abs. 1, c)
 
 eingefügt
 
-Art. 38 Abs. 1
+Art. 38 Abs. 1bis
 
 12.12.2019
 
@@ -2074,7 +2169,7 @@ Art. 38 Abs. 1
 
 eingefügt
 
-Art. 38 Abs. 1
+Art. 38 Abs. 1ter
 
 12.12.2019
 
@@ -2116,6 +2211,8 @@ eingefügt
 
 Art. 38 Abs. 2
 
+bis
+
 12.12.2019
 
 01.01.2021
@@ -2123,6 +2220,8 @@ Art. 38 Abs. 2
 eingefügt
 
 Art. 38 Abs. 2
+
+ter
 
 12.12.2019
 
@@ -2146,49 +2245,15 @@ Art. 41 Abs. 1
 
 geändert
 
-Art. 41 Abs. 2
-
-16.02.2017
-
-01.06.2017
-
-geändert
-
-Art. 42 Abs. 4
-
-19.11.2010
-
-01.07.2011
-
-geändert
-
-Titel T1
-
-16.02.2017
-
-01.06.2017
-
-eingefügt
-
-Art. T1-1
-
-16.02.2017
-
-01.06.2017
-
-eingefügt
-
-bis
-
-ter
+26
 
 quater
 
-bis
-
-ter
-
 Quelle Publikation
+BO/Abl. 48/2010,
+26/2011
+RO/AGS 2020-054
+RO/AGS 2022-102
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
@@ -2202,6 +2267,11 @@ RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2022-102
+RO/AGS 2022-102
 RO/AGS 2020-054
 BO/Abl. 9/2017,
 22/2017
@@ -2235,6 +2305,45 @@ RO/AGS 2020-074,
 2020-075
 BO/Abl. 49/2009,
 26/2010
+
+173.1
+Element
+Art. 41 Abs. 2
+
+Beschluss
+16.02.2017
+
+Inkrafttreten
+01.06.2017
+
+Änderung
+geändert
+
+Art. 42 Abs. 4
+
+19.11.2010
+
+01.07.2011
+
+geändert
+
+Titel T1
+
+16.02.2017
+
+01.06.2017
+
+eingefügt
+
+Art. T1-1
+
+16.02.2017
+
+01.06.2017
+
+eingefügt
+
+Quelle Publikation
 BO/Abl. 9/2017,
 22/2017
 BO/Abl. 48/2010,
@@ -2244,4 +2353,4 @@ BO/Abl. 9/2017,
 BO/Abl. 9/2017,
 22/2017
 
-25
+27

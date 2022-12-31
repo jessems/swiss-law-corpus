@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207784/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur l'organisation de la Justice
 (LOJ)
-du 11.02.2009 (état 01.08.2021)
+du 11.02.2009 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 vu les articles 122 alinéa 2 et 123 alinéa 2 de la Constitution fédérale;
@@ -62,8 +62,8 @@ Art. 3
 
 Compétence des autorités administratives
 
-La compétence des autorités administratives pour l'administration de la
-justice civile, de la justice pénale, de la justice administrative et des assurances sociales est réservée.
+La compétence des autorités administratives pour l'administration de la justice civile, de la justice pénale, de la justice administrative et des assurances
+sociales est réservée.
 1
 
 Art. 4
@@ -92,7 +92,6 @@ le Tribunal cantonal.
 Demeurent réservées les attributions:
 
 a)
-
 b)
 c)
 
@@ -158,11 +157,11 @@ nomme les membres du tribunal de police pour une période administrative de quat
 désigne son président;
 nomme un ou plusieurs suppléants en cas de récusation ou d'empêchement.
 
-Le président ou un membre du tribunal de police désigné par son président peut statuer comme juge unique:
+Le président ou un membre du tribunal de police désigné par son président
+peut statuer comme juge unique:
 4
 
 a)
-
 b)
 c)
 d)
@@ -180,7 +179,7 @@ unique peuvent se faire assister d'un greffier, titulaire d'un titre universitai
 en droit, qui dispose d'une voix consultative.
 5
 
-Les communes peuvent convenir de constituer un tribunal de police inter communal dans l'une des formes prévues par la loi sur les communes.
+Les communes peuvent convenir de constituer un tribunal de police intercommunal dans l'une des formes prévues par la loi sur les communes.
 6
 
 3
@@ -201,8 +200,8 @@ les commissions spéciales de recours.
 
 La justice en matière d'assurances sociales est exercée par le Tribunal
 cantonal. Si une cour du Tribunal cantonal a été saisie comme juridiction de
-première instance dans une matière qui ne relève pas de l'article 86 alinéa
-2 de la loi fédérale sur le Tribunal fédéral, un recours peut être formé, selon
+première instance dans une matière qui ne relève pas de l'article 86 alinéa 2
+de la loi fédérale sur le Tribunal fédéral, un recours peut être formé, selon
 les règles de la procédure administrative, auprès d'une autre cour du Tribunal cantonal.
 2
 
@@ -233,7 +232,8 @@ universitaire en droit requis par lui et qui dispose d'une voix consultative.
 5
 
 L'autorité de surveillance des juges de commune veille à coordonner leur
-formation, notamment par voie de circulaires et de directives ainsi que, selon les besoins, par l'aménagement de conférences.
+formation, notamment par voie de circulaires et de directives ainsi que, selon
+les besoins, par l'aménagement de conférences.
 6
 
 Art. 9 *
@@ -249,12 +249,13 @@ Tribunaux de district
 Il y a neuf tribunaux de district, dont le siège est fixé comme il suit:
 
 a)
+b)
 4
 
 à Brigue, pour les districts de Conches, Rarogne oriental et Brigue;
+à Viège, pour le district de Viège;
 
 173.1
-b)
 c)
 d)
 e)
@@ -264,7 +265,6 @@ h)
 i)
 2
 
-à Viège, pour le district de Viège;
 à Loèche-Ville, pour les districts de Loèche et de Rarogne occidental;
 à Sierre, pour le district de Sierre;
 à Sion, pour les districts d'Hérens et de Conthey;
@@ -291,12 +291,10 @@ Tribunaux d'arrondissement
 Il y a trois tribunaux d'arrondissement:
 
 a)
-
 b)
 c)
 
-le tribunal du premier arrondissement, pour les districts du Haut-Valais: Conches, Rarogne oriental et occidental, Brigue, Viège et
-Loèche;
+le tribunal du premier arrondissement, pour les districts du Haut-Valais: Conches, Rarogne oriental et occidental, Brigue, Viège et Loèche;
 le tribunal du deuxième arrondissement, pour les districts du Valais
 central: Sierre, Sion, Hérens et Conthey;
 le tribunal du troisième arrondissement, pour les districts du Bas-Valais: Martigny, Entremont, St-Maurice et Monthey.
@@ -308,9 +306,6 @@ Le tribunal d'arrondissement est formé du juge de district du for de l'infracti
 
 Il se réunit, en règle générale, au siège du président.
 
-5
-
-173.1
 Art. 12
 
 Tribunal des mesures de contrainte - Tribunal de l'application
@@ -318,13 +313,17 @@ des peines et mesures
 
 Le tribunal des mesures de contrainte est un tribunal centralisé de première instance, composé de plusieurs juges, et dont le siège est à Sion. Il
 statue dans la composition du juge unique. Le juge des mesures de
-contrainte peut être saisi en permanence; il peut tenir séance en tout lieu
-qui lui paraît opportun.
+contrainte peut être saisi en permanence; il peut tenir séance en tout lieu qui
+lui paraît opportun.
 1
 
-Le tribunal de l'application des peines et mesures est un tribunal centralisé de première instance, composé de plusieurs juges, et dont le siège est à
-Sion. Il statue dans la composition du juge unique, sauf disposition
-contraire de la loi. *
+5
+
+173.1
+Le tribunal de l'application des peines et mesures est un tribunal centralisé
+de première instance, composé de plusieurs juges, et dont le siège est à
+Sion. Il statue dans la composition du juge unique, sauf disposition contraire
+de la loi. *
 2
 
 Le juge des mesures de contrainte et le juge de l'application des peines et
@@ -334,7 +333,8 @@ affaires déterminées (art. 15 al. 2).
 
 Le tribunal des mesures de contrainte et le tribunal de l'application des
 peines et mesures sont réunis en une seule structure administrative. Un
-même magistrat peut exercer les deux fonctions. Pour le surplus, le Tribunal cantonal fixe dans un règlement l'organisation interne.
+même magistrat peut exercer les deux fonctions. Pour le surplus, le Tribunal
+cantonal fixe dans un règlement l'organisation interne.
 4
 
 Art. 13
@@ -354,20 +354,14 @@ en désigne le doyen. *
 
 La réglementation traitant de la récusation du juge pénal de première instance s'applique à la récusation d'un juge des mineurs et d'un assesseur.
 Toutefois, le juge des mineurs qui a mené l'instruction doit, sur demande et
-dans les conditions prévues par la loi fédérale sur la procédure pénale applicable aux mineurs, se récuser lors du jugement. Les juges suppléants
-remplacent les juges des mineurs en cas d'empêchement, de récusation ou
-de surcharge. Le Tribunal cantonal décide si cette dernière condition est
-remplie et fixe dans un règlement les attributions des juges suppléants. *
+dans les conditions prévues par la loi fédérale sur la procédure pénale applicable aux mineurs, se récuser lors du jugement. Les juges suppléants remplacent les juges des mineurs en cas d'empêchement, de récusation ou de
+surcharge. Le Tribunal cantonal décide si cette dernière condition est remplie et fixe dans un règlement les attributions des juges suppléants. *
 4
 
 Le tribunal siège à trois membres, soit le juge des mineurs fonctionnant
-comme président et deux assesseurs. Le président fixe la composition du
-tribunal pour chaque affaire. *
+comme président et deux assesseurs. Le président fixe la composition du tribunal pour chaque affaire. *
 5
 
-6
-
-173.1
 Art. 14
 1
 
@@ -375,10 +369,15 @@ Tribunal cantonal
 
 Le Tribunal cantonal est la juridiction suprême du canton.
 
-Le Grand Conseil arrête, par voie de décision, le nombre de juges cantonaux et de juges cantonaux suppléants, en tenant compte de l'équilibre linguistique.
+Le Grand Conseil arrête, par voie de décision, le nombre de juges cantonaux, de juges cantonaux suppléants et de juges assesseurs, en tenant
+compte de l'équilibre linguistique. *
 2
 
-Il élit et assermente les juges cantonaux et les juges cantonaux suppléants pour la durée de la législature.
+6
+
+173.1
+Il élit et assermente les juges cantonaux, les juges cantonaux suppléants
+et les juges assesseurs pour la durée de la législature. *
 3
 
 4
@@ -405,13 +404,12 @@ affecter un ou plusieurs juges dans plusieurs tribunaux;
 affecter un ou plusieurs juges, à plein temps ou à temps partiel, au
 traitement d'affaires déterminées.
 
-Les décisions du Tribunal cantonal en matière d'organisation judiciaire
-sont publiées dans le Bulletin officiel.
+Les décisions du Tribunal cantonal en matière d'organisation judiciaire sont
+publiées dans le Bulletin officiel.
 3
 
 Pour le surplus, le Tribunal cantonal fixe dans un règlement l'organisation
-interne des tribunaux de district, du tribunal des mineurs, du tribunal des
-mesures de contrainte et de l'application des peines et mesures.
+interne des tribunaux de district, du tribunal des mineurs, du tribunal des mesures de contrainte et de l'application des peines et mesures.
 4
 
 Art. 16
@@ -421,41 +419,39 @@ Juge extraordinaire
 En cas d'empêchement ou de récusation, ou s'il existe un autre motif important, le Tribunal cantonal peut nommer, pour traiter d'une cause, un juge
 de district, un juge des mineurs, un juge des mesures de contrainte ou un
 juge de l'application des peines et mesures extraordinaire choisi hors du
-corps judiciaire. Dans ce cas, le juge extraordinaire doit satisfaire aux
-conditions de l'article 27.
+corps judiciaire. Dans ce cas, le juge extraordinaire doit satisfaire aux conditions de l'article 27.
 1
 
-7
-
-173.1
 Art. 17
 
 Greffiers
 
 Le Tribunal cantonal nomme les greffiers. Il requiert le préavis du doyen
 d'un tribunal de district ou du tribunal des mineurs, du tribunal des mesures
-de contrainte et de l'application des peines et mesures, pour les greffiers
-qui les assistent.
+de contrainte et de l'application des peines et mesures, pour les greffiers qui
+les assistent.
 1
 
 L'affectation et le cahier des charges des greffiers relèvent du Tribunal
 cantonal.
 2
 
+7
+
+173.1
 Sauf en matière pénale, le tribunal peut siéger valablement sans l'assistance d'un greffier.
 3
 
 Un greffier peut suppléer un juge de district, un juge des mineurs, un juge
-des mesures de contrainte et un juge de l'application des peines et mesures. Il ne peut toutefois siéger au tribunal d'arrondissement avec le juge
-dont il est le greffier.
+des mesures de contrainte et un juge de l'application des peines et mesures.
+Il ne peut toutefois siéger au tribunal d'arrondissement avec le juge dont il
+est le greffier.
 4
 
-Les obligations des greffiers sont définies par la présente loi et ses dispositions d'exécution, dans les lois de procédure ainsi que dans les autres
-dispositions du droit judiciaire. Toutefois, et sous réserve du droit fédéral, la
-tenue du procès-verbal des séances d'instruction doit, en règle générale,
-être assumée par le personnel administratif sous la responsabilité du président du tribunal. Exceptionnellement, il peut être fait usage de moyens
-techniques d'enregistrement et de reproduction, selon règlement à édicter
-par le Tribunal cantonal.
+Les obligations des greffiers sont définies par la présente loi et ses dispositions d'exécution, dans les lois de procédure ainsi que dans les autres dispositions du droit judiciaire. Toutefois, et sous réserve du droit fédéral, la tenue du procès-verbal des séances d'instruction doit, en règle générale, être
+assumée par le personnel administratif sous la responsabilité du président
+du tribunal. Exceptionnellement, il peut être fait usage de moyens techniques d'enregistrement et de reproduction, selon règlement à édicter par le
+Tribunal cantonal.
 5
 
 Art. 18
@@ -463,8 +459,7 @@ Art. 18
 Unités juristes
 
 Sur proposition du Tribunal cantonal et rapport du Conseil d'Etat, le Grand
-Conseil fixe un nombre maximal d'unités juristes en arrêtant, par voie de
-décision, le nombre de juges de première instance et de greffiers de l'ensemble des tribunaux.
+Conseil fixe un nombre maximal d'unités juristes en arrêtant, par voie de décision, le nombre de juges de première instance et de greffiers de l'ensemble des tribunaux.
 1
 
 Dans les limites du nombre maximal d'unités juristes et du budget, le Tribunal cantonal peut réduire le nombre de greffiers et augmenter proportionnellement le nombre de juges de première instance, puis décider de leur affectation conformément à l'article 15.
@@ -472,26 +467,28 @@ Dans les limites du nombre maximal d'unités juristes et du budget, le Tribunal 
 
 3
 
-8
-
 L'article 41 alinéa 2 demeure réservé.
 
-173.1
 4 Organisation du Tribunal cantonal
 Art. 19
 
 Autorité collégiale
 
-Pour l'administration de la justice, et sous réserve de l'article 20 de la pré sente loi, le Tribunal cantonal est composé de cours civiles, pénales, de
+Pour l'administration de la justice, et sous réserve de l'article 20 de la présente loi, le Tribunal cantonal est composé de cours civiles, pénales, de
 droit public, des assurances sociales, et de sections ou chambres. Le
 nombre de juges par cour, section ou chambre ainsi que leurs attributions
 sont fixés dans le règlement d'organisation des tribunaux valaisans ou dans
 la législation spéciale.
 1
 
+8
+
+173.1
 Dans tous les cas où la loi n'exige pas expressément des délibérations
-orales, les causes peuvent être jugées par voie de circulation sur la base
-du rapport et du dossier, sauf si un juge demande la délibération. Les décisions par voie de circulation ne peuvent être prises qu'à l'unanimité. Chacun des juges doit apposer sa signature sur le rapport.
+orales, les causes peuvent être jugées par voie de circulation sur la base du
+rapport et du dossier, sauf si un juge demande la délibération. Les décisions
+par voie de circulation ne peuvent être prises qu'à l'unanimité. Chacun des
+juges doit apposer sa signature sur le rapport.
 2
 
 Lorsqu'une cour entend déroger à la jurisprudence suivie par une autre
@@ -533,33 +530,32 @@ suppléants, le Tribunal cantonal est incomplet, il se complète lui-même en
 faisant appel à un ou plusieurs juges de première instance ou à un ou plusieurs de leurs suppléants.
 1
 
+Une demande de récusation formée contre tous les membres ordinaires du
+Tribunal cantonal est examinée par un tribunal extraordinaire composé de
+trois membres tirés au sort par le Conseil d'Etat parmi les juges cantonaux
+suppléants et les juges de première instance. Au besoin, le Conseil d'Etat
+fait appel à d'autres juges; dans ce cas, ces derniers doivent satisfaire aux
+exigences de l'article 27. Si la récusation est fondée, le tribunal extraordinaire connaît de la cause.
+2
+
 9
 
 173.1
-Une demande de récusation formée contre tous les membres ordinaires
-du Tribunal cantonal est examinée par un tribunal extraordinaire composé
-de trois membres tirés au sort par le Conseil d'Etat parmi les juges cantonaux suppléants et les juges de première instance. Au besoin, le Conseil
-d'Etat fait appel à d'autres juges; dans ce cas, ces derniers doivent satisfaire aux exigences de l'article 27. Si la récusation est fondée, le tribunal
-extraordinaire connaît de la cause.
-2
-
 En cas de recours contre une décision statuant sur la demande de récusation, la procédure suivante est applicable:
 3
 
 a)
-
 b)
 
-le recours, adressé au Conseil d'Etat, est régi, selon la matière entrant en considération, par les règles de la procédure civile, pénale ou
-administrative;
+le recours, adressé au Conseil d'Etat, est régi, selon la matière entrant
+en considération, par les règles de la procédure civile, pénale ou administrative;
 le Conseil d'Etat procède à la désignation d'un second tribunal extraordinaire en appliquant l'alinéa 2 par analogie.
 
 Art. 22
 
 Tribunal supérieur - Cas particuliers
 
-Si, devant une juridiction de recours en dernière instance cantonale ou
-devant une juridiction cantonale devant statuer en unique instance, une décision incidente ou une ordonnance d'instruction doit être rendue, la procédure suivante est applicable:
+Si, devant une juridiction de recours en dernière instance cantonale ou devant une juridiction cantonale devant statuer en unique instance, une décision incidente ou une ordonnance d'instruction doit être rendue, la procédure suivante est applicable:
 1
 
 a)
@@ -586,9 +582,6 @@ général adjoint; chaque office régional est dirigé par un premier procureur
 sous réserve des compétences du procureur général.
 3
 
-10
-
-173.1
 Le Grand Conseil élit et assermente le procureur général, le procureur général adjoint et les premiers procureurs, qui forment le bureau du ministère
 public. *
 4
@@ -598,13 +591,15 @@ public. *
 …*
 
 Art. 24
+1
+
+10
 
 Haute surveillance *
 
-1
-
 Le Grand Conseil exerce la haute surveillance sur le ministère public. *
 
+173.1
 2
 
 …*
@@ -630,8 +625,8 @@ Art. 25
 Relations avec le Grand Conseil
 
 Par l'intermédiaire du Conseil d'Etat, le procureur général adresse au
-Grand Conseil chaque année un rapport sur l'activité du ministère public.
-Le rapport contient notamment des informations sur:
+Grand Conseil chaque année un rapport sur l'activité du ministère public. Le
+rapport contient notamment des informations sur:
 1
 
 a)
@@ -653,8 +648,7 @@ les instructions de portée générale;
 le nombre et le type d'affaires closes et d'affaires pendantes, et la
 charge de travail des différentes unités;
 la durée de traitement des affaires;
-l'utilisation des ressources humaines, des moyens financiers et de
-l'infrastructure;
+l'utilisation des ressources humaines, des moyens financiers et de l'infrastructure;
 le nombre et l'issue des recours déposés contre les ordonnances et
 les actes de procédure du ministère public.
 
@@ -662,14 +656,10 @@ Art. 26
 
 Organisation interne
 
-Sur proposition du procureur général et rapport du Conseil d'Etat, le
-Grand Conseil fixe, par voie de décision, le nombre de procureurs et de
-substituts.
+Sur proposition du procureur général et rapport du Conseil d'Etat, le Grand
+Conseil fixe, par voie de décision, le nombre de procureurs et de substituts.
 1
 
-11
-
-173.1
 2
 
 Le bureau du ministère public:
@@ -680,15 +670,18 @@ nomme le personnel administratif;
 c)
 décide de l'affectation des procureurs, des substituts et du personnel
 administratif dans les offices.
-Les décisions du bureau du ministère public en matière d'organisation
-sont publiées dans le Bulletin officiel.
+Les décisions du bureau du ministère public en matière d'organisation sont
+publiées dans le Bulletin officiel.
 3
 
+11
+
+173.1
 Art. 26a * Procureur extraordinaire *
-En cas d'empêchement, ou s'il existe un autre motif important, le bureau
-du ministère public peut nommer et assermenter, pour traiter d'une cause,
-un procureur extraordinaire choisi hors du corps du ministère public du canton du Valais. Dans ce cas, le procureur extraordinaire doit satisfaire aux
-conditions de l'article 27. *
+En cas d'empêchement, ou s'il existe un autre motif important, le bureau du
+ministère public peut nommer et assermenter, pour traiter d'une cause, un
+procureur extraordinaire choisi hors du corps du ministère public du canton
+du Valais. Dans ce cas, le procureur extraordinaire doit satisfaire aux conditions de l'article 27. *
 1
 
 En cas d'empêchement ou de récusation de tous les membres du bureau
@@ -711,26 +704,28 @@ Art. 27
 Conditions d'éligibilité
 
 Pour être nommé juge cantonal, juge de district, juge des mineurs, juge
-des mesures de contrainte, juge de l'application des peines et mesures,
-procureur général, procureur général adjoint, premier procureur, procureur,
-substitut, suppléant de ces magistrats ou greffier, il faut être titulaire du brevet d'avocat.
+des mesures de contrainte, juge de l'application des peines et mesures, procureur général, procureur général adjoint, premier procureur, procureur, substitut, suppléant de ces magistrats ou greffier, il faut être titulaire du brevet
+d'avocat.
 1
+
+Les titulaires d'une licence, master ou doctorat en droit, ou d'un titre universitaire équivalent sont éligibles à condition de justifier d'une formation pratique suffisante.
+2
+
+Pour être nommé juge assesseur auprès de la Cour de droit fiscal du Tribunal cantonal, il faut posséder des compétences professionnelles spécifiques dans les domaines de la fiscalité, du droit fiscal, de la fiducie ou de la
+gestion fiduciaire de patrimoine. Il n’est pas nécessaire d'être porteur d'un
+titre universitaire en droit. *
+3
 
 12
 
 173.1
-Les titulaires d'une licence, master ou doctorat en droit, ou d'un titre universitaire équivalent sont éligibles à condition de justifier d'une formation
-pratique suffisante.
-2
-
 Art. 28
 
-Election des juges cantonaux et des membres du bureau du
-ministère public *
+Election des juges cantonaux et des membres du bureau du ministère public *
 
-Le mode d'élection des juges cantonaux, des juges cantonaux suppléants
-et des membres du bureau du ministère public est fixé par le règlement du
-Grand Conseil. *
+Le mode d'élection des juges cantonaux, des juges cantonaux suppléants,
+des juges assesseurs cantonaux et des membres du Bureau du Ministère
+public est fixé par le règlement du Grand Conseil. *
 1
 
 Art. 28a * Nomination et assermentation des procureurs et des substituts
@@ -742,7 +737,9 @@ Art. 29
 
 Exigences de représentativité
 
-Les langues, les régions et les forces politiques doivent être équitablement représentées au sein des autorités judiciaires cantonales, de première et de deuxième instances, et du ministère public.
+Les langues, les régions et les forces politiques doivent être équitablement
+représentées au sein des autorités judiciaires cantonales, de première et de
+deuxième instances, et du ministère public.
 1
 
 En outre, l'autorité de nomination prend en compte le principe de l'égalité
@@ -753,25 +750,23 @@ Art. 30
 
 Assermentation - Promesse solennelle
 
-Les membres des autorités judiciaires à assermenter, les membres du ministère public ainsi que les greffiers doivent prêter serment ou promettre
-solennellement de remplir leur fonction en toute conscience.
+Les membres des autorités judiciaires à assermenter, les membres du ministère public ainsi que les greffiers doivent prêter serment ou promettre solennellement de remplir leur fonction en toute conscience.
 1
 
-S'ils entendent être assermentés, ils prêtent le serment suivant: "Je jure
-de remplir en toute conscience les fonctions qui me sont confiées, je le jure
-par le nom de Dieu comme je désire qu'il m'assiste à mon dernier jour."
+S'ils entendent être assermentés, ils prêtent le serment suivant: "Je jure de
+remplir en toute conscience les fonctions qui me sont confiées, je le jure par
+le nom de Dieu comme je désire qu'il m'assiste à mon dernier jour."
 2
 
-S'ils entendent faire la promesse solennelle, ils prononcent les paroles
-suivantes: "Je promets solennellement de remplir en toute conscience les
-fonctions qui me sont confiées."
+S'ils entendent faire la promesse solennelle, ils prononcent les paroles suivantes: "Je promets solennellement de remplir en toute conscience les fonctions qui me sont confiées."
 3
 
 Art. 31
 
 Statut des greffiers
 
-Sauf disposition contraire, la législation sur le personnel de l'Etat s'applique par analogie aux greffiers. *
+Sauf disposition contraire, la législation sur le personnel de l'Etat s'applique
+par analogie aux greffiers. *
 1
 
 13
@@ -780,7 +775,7 @@ Sauf disposition contraire, la législation sur le personnel de l'Etat s'appliqu
 Art. 31a * Devoirs généraux des juges et des procureurs
 1
 
-Les juges et les procureurs:
+Les juges, les juges assesseurs et les procureurs: *
 
 a)
 b)
@@ -800,7 +795,8 @@ Surveillance
 
 Le Tribunal cantonal exerce la surveillance sur les greffiers et le personnel
 administratif. Il est compétent pour prononcer des mesures disciplinaires en
-première instance et sur recours, conformément au règlement d'organisation des tribunaux valaisans. *
+première instance et sur recours, conformément au règlement d'organisation
+des tribunaux valaisans. *
 1
 
 Le bureau du ministère public exerce la même surveillance sur le personnel administratif. Le Tribunal cantonal connaît des recours contre les décisions en matière disciplinaire prononcées à l'endroit du personnel administratif. *
@@ -825,8 +821,8 @@ d) *
 …
 le blâme écrit;
 …
-la diminution du traitement mensuel jusqu'à concurrence du tiers,
-pour une durée maximale d'une année;
+la diminution du traitement mensuel jusqu'à concurrence du tiers, pour
+une durée maximale d'une année;
 e) * le transfert dans une autre fonction ou à un poste, équivalent ou inférieur avec traitement correspondant à la nouvelle situation;
 f) * la révocation disciplinaire.
 g) * …
@@ -844,19 +840,19 @@ antérieure du magistrat. *
 Si la faute commise est légère, il peut être renoncé à toute sanction disciplinaire. *
 4
 
-En cas de démission présentée par le magistrat concerné, l'autorité com pétente peut renoncer à une mesure disciplinaire et accepter la démission,
+En cas de démission présentée par le magistrat concerné, l'autorité compétente peut renoncer à une mesure disciplinaire et accepter la démission,
 si cette solution s'avère la plus adéquate au vu de l'ensemble des circonstances et des divers intérêts en présence. *
 5
 
 Art. 34
 
-Fin des fonctions de juge, procureur ou substitut
+Fin des fonctions de juge, procureur, substitut ou juge assesseur *
 
-Les juges, les juges suppléants, le procureur général, le procureur général
-adjoint, les premiers procureurs, les procureurs et les substituts peuvent
-présenter leur démission en tout temps auprès de l'autorité d'élection ou de
-nomination en respectant un préavis de six mois pour la fin d'un mois. La
-durée du préavis peut être abrégée avec l'accord de l'autorité compétente.
+Les juges, les juges suppléants, les juges assesseurs, le procureur général, le procureur général adjoint, les premiers procureurs, les procureurs et
+les substituts peuvent présenter leur démission en tout temps auprès de
+l'autorité d'élection ou de nomination en respectant un préavis de 6 mois
+pour la fin d'un mois. La durée du préavis peut être abrégée avec l'accord de
+l'autorité compétente. *
 1
 
 L'autorité d'élection ou de nomination peut en tout temps mettre fin aux
@@ -881,32 +877,30 @@ Est compétent pour statuer sur une demande de récusation lorsque la requête e
 1
 
 a)
-
 b)
-
-c)
 
 contre un juge de commune: le vice-juge de commune ou un autre
 juge de commune désigné par le juge de district du siège dont il relève;
 contre un juge de première instance ou un juge de première instance
 suppléant: un autre juge de première instance ou un juge de première
 instance suppléant désigné par le président du Tribunal cantonal;
-contre un juge cantonal: le président du Tribunal cantonal;
 15
 
 173.1
+c)
 d)
 e)
 
+contre un juge cantonal: le président du Tribunal cantonal;
 contre le président du Tribunal cantonal: le vice-président du Tribunal
 cantonal;
 contre le président et le vice-président du Tribunal cantonal: le juge
 cantonal doyen de fonction qui n'est pas concerné par le motif de récusation.
 
 La décision de récusation concernant un juge de commune ou un juge de
-première instance est sujette à recours auprès du président du Tribunal
-cantonal qui statue, selon la matière entrant en considération, conformément aux règles de la procédure civile, de la procédure pénale ou de la
-procédure administrative.
+première instance est sujette à recours auprès du président du Tribunal cantonal qui statue, selon la matière entrant en considération, conformément
+aux règles de la procédure civile, de la procédure pénale ou de la procédure
+administrative.
 2
 
 3
@@ -919,8 +913,7 @@ c)
 
 l'article 59 du code de procédure pénale suisse lorsque la récusation
 est dirigée contre une autorité pénale;
-l'article 21 alinéas 2 et 3 de la présente loi lorsque la récusation est
-dirigée contre tous les membres du Tribunal cantonal;
+l'article 21 alinéas 2 et 3 de la présente loi lorsque la récusation est dirigée contre tous les membres du Tribunal cantonal;
 l'article 22 de la présente loi lorsque le recours est dirigé contre la décision de récusation concernant un juge cantonal, le président ou le
 vice-président du Tribunal cantonal.
 
@@ -933,18 +926,21 @@ Art. 36
 
 Secrétariat
 
-Le Tribunal cantonal dispose d'un secrétariat général qui lui apporte un
-appui administratif général, notamment en matière de personnel, de locaux,
+Le Tribunal cantonal dispose d'un secrétariat général qui lui apporte un appui administratif général, notamment en matière de personnel, de locaux,
 d'équipements, d'informatique, de comptabilité et de préparation du budget.
 1
 
-Le Tribunal cantonal arrête dans un règlement l'organisation du secrétariat général et ses compétences.
+Le Tribunal cantonal arrête dans un règlement l'organisation du secrétariat
+général et ses compétences.
 2
 
 3
 
+16
+
 Le ministère public dispose de son propre secrétariat.
 
+173.1
 Art. 37
 
 Computation des délais
@@ -954,13 +950,9 @@ présente loi, sont considérés comme fériés:
 1
 
 a)
-16
-
-les jours fixés par le droit fédéral;
-
-173.1
 b)
 
+les jours fixés par le droit fédéral;
 les jours fixés par la loi cantonale sur le repos du dimanche et des
 jours de fête et par son règlement d'exécution;
 le 2 janvier, le lundi de Pâques, le lundi de Pentecôte et le 26 décembre.
@@ -977,20 +969,20 @@ Le Tribunal cantonal administre un site internet sur lequel il publie notamment:
 a) * ses prononcés finaux et partiels rendus sur le fond;
 b) * ses décisions préjudicielles ou incidentes de principe, et
 c) * les prononcés des autorités judiciaires de première instance importants pour la connaissance du droit.
-Le Tribunal cantonal publie notamment les prononcés de principe des
-autorités judiciaires dans la Revue valaisanne de jurisprudence. *
+Le Tribunal cantonal publie notamment les prononcés de principe des autorités judiciaires dans la Revue valaisanne de jurisprudence. *
 1bis
 
 1ter
 
 Les prononcés des autorités judiciaires sont accessibles sur demande. *
 
-Les articles 48 à 50 et 55 de la loi sur l'information du public, la protec tion des données et l'archivage (LIPDA) sont applicables par analogie aux
+Les articles 48 à 50 et 55 de la loi sur l'information du public, la protection des données et l'archivage (LIPDA) sont applicables par analogie aux
 demandes d’accès aux prononcés des autorités judiciaires. *
 1quater
 
-Les autorités judiciaires autorisent l’accès à leurs prononcés conformément aux dispositions du droit fédéral. Elles prennent notamment les dispositions nécessaires pour protéger la sphère privée des justiciables et des
-tiers. Exceptionnellement, elles peuvent: *
+Les autorités judiciaires autorisent l’accès à leurs prononcés conformément
+aux dispositions du droit fédéral. Elles prennent notamment les dispositions
+nécessaires pour protéger la sphère privée des justiciables et des tiers. Exceptionnellement, elles peuvent: *
 2
 
 a) * procéder à une anonymisation qualifiée, dans un but de protection de
@@ -998,20 +990,20 @@ la jeunesse ou en cas de délits à caractère sexuel;
 b) * renoncer à toute publication lorsque, malgré l’anonymisation, une personne resterait reconnaissable et que cela l’exposerait à un péril de la
 plus extrême gravité.
 Dans le cadre d’une recherche scientifique, sous réserve de la signature
-d’une clause de confidentialité et de la destruction des données au terme
-de la recherche, les autorités judiciaires octroient l’accès à des prononcés
-non anonymisés. *
+d’une clause de confidentialité et de la destruction des données au terme de
+la recherche, les autorités judiciaires octroient l’accès à des prononcés non
+anonymisés. *
 2bis
 
+17
+
+173.1
 Les décisions concernant les accès aux prononcés des autorités judiciaires de première instance sont susceptibles de recours au Tribunal cantonal. *
 2ter
 
 Le Tribunal cantonal arrête dans un règlement les relations entre les tribunaux et les médias ainsi que la mise en œuvre du présent article. *
 3
 
-17
-
-173.1
 Le ministère public arrête dans un règlement ses relations avec les médias.
 4
 
@@ -1019,9 +1011,7 @@ Art. 39
 
 Crédits budgétaires
 
-Le Tribunal cantonal, respectivement le ministère public disposent des
-crédits qui leur sont alloués par le Grand Conseil pour l'administration de la
-justice.
+Le Tribunal cantonal, respectivement le ministère public disposent des crédits qui leur sont alloués par le Grand Conseil pour l'administration de la justice.
 1
 
 Les comptes sont soumis au contrôle de l'inspection des finances, dans la
@@ -1047,18 +1037,21 @@ juges des mineurs, les juges du tribunal des mesures de contrainte et de
 l'application des peines et mesures ainsi que les premiers procureurs proposent le personnel à nommer pour leur siège. *
 1
 
-Dans le cadre du budget, le Tribunal cantonal peut transformer un poste
-de l'organigramme attribué au personnel administratif en un poste de gref fier ou de juge de première instance. De la même façon, le bureau du ministère public peut transformer un poste de l'organigramme attribué au personnel administratif en un poste de procureur ou de substitut. *
+Dans le cadre du budget, le Tribunal cantonal peut transformer un poste de
+l'organigramme attribué au personnel administratif en un poste de greffier ou
+de juge de première instance. De la même façon, le bureau du ministère public peut transformer un poste de l'organigramme attribué au personnel administratif en un poste de procureur ou de substitut. *
 2
 
+18
+
+173.1
 Art. 42
 
 Huissiers
 
 Le Tribunal cantonal, le ministère public, les tribunaux d'arrondissement et
 les juges de première instance peuvent être assistés par un ou plusieurs
-huissiers nommés pour la durée de la législature et assermentés par ces
-autorités.
+huissiers nommés pour la durée de la législature et assermentés par ces autorités.
 1
 
 2
@@ -1068,10 +1061,8 @@ Le procès-verbal fait mention de la nomination et de l'assermentation.
 Les nominations des huissiers sont rendues publiques par la voie du Bulletin officiel.
 3
 
-18
-
-173.1
-Sauf disposition contraire, la législation sur le personnel de l'Etat s'applique par analogie. *
+Sauf disposition contraire, la législation sur le personnel de l'Etat s'applique
+par analogie. *
 4
 
 Art. 43
@@ -1110,14 +1101,17 @@ Art. 46
 
 Abrogation et modification du droit en vigueur
 
-Toute disposition contraire à la présente loi est abrogée, en particulier la
-loi d'organisation judiciaire du 27 juin 2000.
+Toute disposition contraire à la présente loi est abrogée, en particulier la loi
+d'organisation judiciaire du 27 juin 2000.
 1
 
 La loi sur la procédure et la juridiction administratives du 6 octobre 1976
 est modifiée.
 2
 
+19
+
+173.1
 La loi sur l'organisation des Conseils et les rapports entre les pouvoirs est
 modifiée.
 3
@@ -1126,13 +1120,10 @@ Art. 47
 
 Droit transitoire
 
-La présente loi s'applique aux procédures pendantes lors de son entrée
-en vigueur, sous réserve des dispositions transitoires du droit fédéral.
+La présente loi s'applique aux procédures pendantes lors de son entrée en
+vigueur, sous réserve des dispositions transitoires du droit fédéral.
 1
 
-19
-
-173.1
 Art. 48
 
 Entrée en vigueur
@@ -1158,7 +1149,7 @@ l'échéance de la période judiciaire en cours.
 173.1
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
 Elément
 
@@ -1362,19 +1353,15 @@ introduit
 
 13.09.2019
 13.09.2019
-13.09.2019
 
-01.01.2021
 01.01.2021
 01.01.2021
 
 Art. 13 al. 3
 Art. 24
-Art. 24 al. 1
 
 modifié
 titre modifié
-modifié
 
 BO/Abl. 13/2009,
 26/2010
@@ -1426,12 +1413,11 @@ BO/Abl. 9/2017,
 22/2017
 RO/AGS 2020-054
 RO/AGS 2020-054
-RO/AGS 2020-054
 
 21
 
 173.1
-Décision
+Adoption
 
 Elément
 
@@ -1439,6 +1425,7 @@ Modification
 
 Source publication
 
+13.09.2019
 13.09.2019
 13.09.2019
 13.09.2019
@@ -1493,8 +1480,10 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
 01.08.2021
 
+Art. 24 al. 1
 Art. 24 al. 2
 Art. 24 al. 3
 Art. 24 al. 4
@@ -1522,6 +1511,7 @@ Art. 33 al. 5
 Art. 34 al. 2
 Art. 23 al. 2
 
+modifié
 abrogé
 abrogé
 abrogé
@@ -1593,7 +1583,9 @@ introduit
 
 01.01.2021
 
-Art. 38 al. 1bis
+Art. 38 al. 1
+
+bis
 
 introduit
 
@@ -1603,6 +1595,8 @@ introduit
 
 Art. 38 al. 1
 
+ter
+
 introduit
 
 12.12.2019
@@ -1610,6 +1604,8 @@ introduit
 01.01.2021
 
 Art. 38 al. 1
+
+quater
 
 introduit
 
@@ -1641,7 +1637,9 @@ introduit
 
 01.01.2021
 
-Art. 38 al. 2bis
+Art. 38 al. 2
+
+bis
 
 introduit
 
@@ -1649,18 +1647,12 @@ introduit
 
 01.01.2021
 
-Art. 38 al. 2ter
+Art. 38 al. 2
+
+ter
 
 introduit
 
-12.12.2019
-
-01.01.2021
-
-Art. 38 al. 3
-
-modifié
-
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
@@ -1686,8 +1678,7 @@ RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
-RO/AGS 2020-074,
-2020-075
+RO/AGS 2020-054
 RO/AGS 2020-074,
 2020-075
 RO/AGS 2020-074,
@@ -1719,16 +1710,75 @@ RO/AGS 2020-074,
 
 22
 
-ter
+173.1
+Adoption
 
-quater
+Elément
+
+Modification
+
+Source publication
+
+12.12.2019
+
+Entrée en
+vigueur
+01.01.2021
+
+Art. 38 al. 3
+
+modifié
+
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 27 al. 3
+Art. 28 al. 1
+Art. 31a al. 1
+Art. 34
+Art. 34 al. 1
+
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+
+23
 
 173.1
 
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
 
 Acte législatif
 
@@ -1773,12 +1823,20 @@ Art. 13 al. 5
 
 introduit
 
+Art. 14 al. 2
+Art. 14 al. 3
 Art. 23 al. 2
 
+11.03.2022
+11.03.2022
 12.12.2019
 
+01.01.2023
+01.01.2023
 01.08.2021
 
+modifié
+modifié
 modifié
 
 Art. 23 al. 4
@@ -1881,12 +1939,16 @@ Art. 26b
 
 introduit
 
+Art. 27 al. 3
 Art. 28
 
+11.03.2022
 16.02.2017
 
+01.01.2023
 01.06.2017
 
+introduit
 titre modifié
 
 Art. 28 al. 1
@@ -1897,37 +1959,17 @@ Art. 28 al. 1
 
 modifié
 
+Art. 28 al. 1
 Art. 28a
 
+11.03.2022
 16.02.2017
 
+01.01.2023
 01.06.2017
 
+modifié
 introduit
-
-Art. 31 al. 1
-
-19.11.2010
-
-01.07.2011
-
-modifié
-
-Art. 31a
-Art. 32 al. 1
-Art. 32 al. 2
-
-13.09.2019
-13.09.2019
-13.09.2019
-
-01.01.2021
-01.01.2021
-01.01.2021
-
-introduit
-modifié
-modifié
 
 BO/Abl. 13/2009,
 26/2010
@@ -1942,6 +1984,8 @@ BO/Abl. 49/2009,
 26/2010
 BO/Abl. 49/2009,
 26/2010
+RO/AGS 2022-102
+RO/AGS 2022-102
 RO/AGS 2020-074,
 2020-075
 BO/Abl. 9/2017,
@@ -1969,17 +2013,14 @@ BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
 22/2017
+RO/AGS 2022-102
 BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
 22/2017
+RO/AGS 2022-102
 BO/Abl. 9/2017,
 22/2017
-BO/Abl. 48/2010,
-26/2011
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
 
 Art. 6 al. 1, a)
 Art. 6 al. 2
@@ -1996,53 +2037,31 @@ Art. 12 al. 2
 Art. 13 al. 3
 Art. 13 al. 4
 
-23
+24
 
 173.1
 Elément
 
-Décision
+Adoption
 
 Modification
 
 Source publication
 
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-16.02.2017
+19.11.2010
 
 Entrée en
 vigueur
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.06.2017
+01.07.2011
 
+Art. 31 al. 1
+
+modifié
+
+Art. 31a
+Art. 31a al. 1
+Art. 32 al. 1
+Art. 32 al. 2
 Art. 32 al. 3
 Art. 33
 Art. 33 al. 1
@@ -2057,9 +2076,61 @@ Art. 33 al. 2
 Art. 33 al. 3
 Art. 33 al. 4
 Art. 33 al. 5
+Art. 34
+Art. 34 al. 1
 Art. 34 al. 2
 Art. 34a
 
+13.09.2019
+11.03.2022
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+11.03.2022
+11.03.2022
+13.09.2019
+16.02.2017
+
+01.01.2021
+01.01.2023
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2023
+01.01.2023
+01.01.2021
+01.06.2017
+
+introduit
+modifié
+modifié
+modifié
 introduit
 titre modifié
 modifié
@@ -2074,6 +2145,8 @@ modifié
 abrogé
 modifié
 introduit
+titre modifié
+modifié
 modifié
 introduit
 
@@ -2117,9 +2190,7 @@ Art. 38 al. 1, c)
 
 introduit
 
-Art. 38 al. 1
-
-bis
+Art. 38 al. 1bis
 
 12.12.2019
 
@@ -2140,62 +2211,6 @@ introduit
 Art. 38 al. 1
 
 quater
-
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-BO/Abl. 9/2017,
-22/2017
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-BO/Abl. 49/2009,
-26/2010
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
 
 12.12.2019
 
@@ -2263,11 +2278,80 @@ Art. 41 al. 1
 
 modifié
 
-Art. 41 al. 2
+BO/Abl. 48/2010,
+26/2011
+RO/AGS 2020-054
+RO/AGS 2022-102
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2020-054
+BO/Abl. 9/2017,
+22/2017
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+BO/Abl. 49/2009,
+26/2010
+
+25
+
+173.1
+Elément
+
+Adoption
+
+Modification
+
+Source publication
 
 16.02.2017
 
+Entrée en
+vigueur
 01.06.2017
+
+Art. 41 al. 2
 
 modifié
 
@@ -2295,8 +2379,13 @@ Art. T1-1
 
 introduit
 
-24
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 48/2010,
+26/2011
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
 
-173.1
-
-25
+26
