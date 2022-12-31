@@ -3,25 +3,29 @@ jurisdiction: "VS"
 number: "503.100"
 title: "Verordnung über die Aufsicht des Schiesswesens, die Schiessanlagen und die zuständigen Behörden, die für die Anordnung der disziplinarischen Sanktionen zuständig sind"
 lang: "fr"
-version: "1999-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/503.100/versions/2646/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/503.100/versions/3288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19056"
 format: "lexwork"
 ---
 
 503.100
 
-Ordonnance<br>sur la police des tirs, les installations de tir et les autorités compétentes pour prononcer les sanctions disciplinaires
+Ordonnance<br>sur la police des tirs, les installations de tir et les autorités compétentes pour prononcer les sanctions disciplinaires \*
 
-du 25.11.1998 (état 01.01.1999)
+(OPTSD)
+
+du 25.11.1998 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l'article 57 alinéa 2 de la Constitution cantonale;
 
+vu l'article 23 de l'ordonnance fédérale sur les installations servant au tir hors du service (ordonnance sur les installations de tir) du 15 novembre 2004;
+
 vu l'article 6 alinéa 2 de la loi d'application de la loi fédérale sur l'armée et l'administration militaire du 11 février 1998 (LALAAM);
 
-sur la proposition du Département de la sécurité et des institutions,
+sur la proposition du département en charge de la sécurité, \*
 
 ordonne:
 
@@ -33,16 +37,16 @@ ordonne:
 
 - a) de préciser et de compléter les dispositions du droit fédéral sur le tir hors du service et les installations de tir;
 - b) de poser les principes et les exigences pour la police du tir et les mesures de sécurité;
-- c) de désigner les autorités compétentes pour prononcer les sanctions disciplinaires en vertu du code pénal militaire et de l'ordonnance du Conseil fédéral sur les contrôles militaires.
+- c) \* de désigner les autorités compétentes pour prononcer les sanctions disciplinaires en vertu du code pénal militaire et de l'ordonnance fédérale sur les obligations militaires.
 
 ###### Art. 2 Champ d'application
 
 <sup>1</sup> La présente ordonnance s'applique:
 
 - a) aux exercices fédéraux, aux exercices de tir volontaires, aux cours de tir et aux exercices de tir de combat effectués hors du service avec les armes et les munitions d'ordonnance;
-- b) au tir où aucune munition d'ordonnance n'est tirée (notamment petit calibre, air comprimé, armes se chargeant par la bouche, arbalètes et tir au ball-trap).
+- b) \* au tir où aucune munition d'ordonnance n'est tirée, notamment arme de petit calibre, arme à air comprimé, arme se chargeant par la bouche, arc, arbalète, arme de chasse, arme de tir dynamique, arme de paint-ball, arme d'airsoft et tir au ball-trap (appelé ci-après: tir sportif).
 
-<sup>2</sup> Le tir avec arme de chasse, en dehors de la période de chasse, et les installations pour le tir de chasse ne tombent pas sous le coup de cette ordonnance et relèvent de la législation spéciale.
+<sup>2</sup> Le tir avec arme de chasse pour la pratique cynégétique ne tombe pas sous le coup de cette ordonnance et relève de la législation spéciale. \*
 
 <sup>3</sup> Elle s'applique aux décisions prises par les autorités militaires cantonales en matière de sanctions disciplinaires.
 
@@ -50,7 +54,7 @@ ordonne:
 
 <sup>1</sup> A défaut d'une disposition légale applicable, l'autorité agit selon les règles qu'elle établirait si elle avait à faire acte de législateur.
 
-<sup>2</sup> Elle s'inspire des solutions consacrées par la jurisprudence ainsi que des principes posés par la présente ordonnance, la législation et les directives fédérales ainsi que par les prescriptions et règles de la fédération suisse de tir et les prescriptions et directives de l'assurance-accidents des sociétés suisses de tir.
+<sup>2</sup> Elle s'inspire des solutions consacrées par la jurisprudence ainsi que des principes posés par la présente ordonnance, la législation et les directives fédérales ainsi que par les prescriptions et règles de la Fédération sportive suisse de tir et les prescriptions et directives de l'assurance-accidents des sociétés de tir suisses. \*
 
 <sup>3</sup> Les interventions de l'autorité doivent être dictées par un motif d'intérêt public et respecter le principe de proportionnalité.
 
@@ -72,9 +76,11 @@ ordonne:
 
 - a) des officiers fédéraux de tir;
 - b) des présidents et des membres des commissions cantonales de tir;
-- c) des chefs de section militaire;
+- c) \* du commandement des arrondissements militaires;
 - d) de la police cantonale;
-- e) de la collaboration des autorités communales.
+- e) \* des autorités communales;
+- f) \* du service cantonal en charge de la chasse;
+- g) \* des experts cantonaux des installations de tir sportif.
 
 <sup>3</sup> Le département exerce toutes les compétences qui lui sont attribuées par la présente ordonnance et qui ne sont pas octroyées expressément à une autre autorité.
 
@@ -102,9 +108,25 @@ ordonne:
 
 ###### Art. 9 Nomination et rétribution
 
-<sup>1</sup> Le département nomme, pour une période de quatre ans, le président et les membres des commissions cantonales de tir.
+<sup>1</sup> Le département nomme, pour une période de 4 ans, le président et les membres des commissions cantonales de tir.
 
 <sup>2</sup> Le président et les membres de la commission cantonale sont indemnisés par la Confédération.
+
+## 2.3a Expert cantonal des installations de tir sportif \*
+
+###### Art. 9a \* Expert cantonal
+
+<sup>1</sup> Le département nomme un expert cantonal des installations de tir sportif par région linguistique pour une durée de 4 ans.
+
+<sup>2</sup> L’expert cantonal des installations de tir sportif est placé sous la surveillance du département.
+
+<sup>3</sup> Ses tâches sont identiques à celles de l'officier fédéral de tir définies par l'ordonnance fédérale du DDPS sur les officiers fédéraux de tir et les commissions cantonales de tir pour les installations de tir sportif.
+
+###### Art. 9b \* Rétribution
+
+<sup>1</sup> Les tarifs applicables aux officiers fédéraux de tir fixés à l'annexe 2 de l’ordonnance fédérale du DDPS sur les officiers fédéraux de tir et les commissions cantonales de tir s'appliquent également à la rétribution des experts cantonaux des installations de tir sportif.
+
+<sup>2</sup> Les experts cantonaux des installations de tir sportif tiennent une comptabilité avec les originaux des pièces justificatives et des quittances et l’adressent au département jusqu’au 31 janvier de l’année suivante pour information.
 
 ## 2.4 Installations de tir
 
@@ -120,17 +142,17 @@ ordonne:
 
 <sup>2</sup> Il est l'autorité compétente pour attribuer des installations de tir.
 
-<sup>3</sup> Demeurent réservées les dispositions de la loi sur le régime communal.
+<sup>3</sup> Demeurent réservées les dispositions de la loi sur les communes. \*
 
-###### Art. 12 Installations de tir destinées à d'autres genres de tir
+###### Art. 12 Installations de tir destinées au tir sportif \*
 
-<sup>1</sup> L'approbation et le contrôle d'installations de tir destinées à d'autres genres de tir relèvent de la compétence du département.
+<sup>1</sup> L'approbation et le contrôle d'installations de tir sportif relèvent de la compétence du département. \*
 
-<sup>2</sup> Dans toute la mesure du possible, ces installations de tir devront correspondre à celles utilisées pour le tir avec munition d'ordonnance.
+<sup>2</sup> Dans toute la mesure du possible, ces installations de tir devront correspondre à celles utilisées pour le tir avec munition d'ordonnance. Demeurent réservées les normes techniques applicables à chaque genre de tir émises par les fédérations nationales et les associations faîtières. \*
 
-<sup>3</sup> Le département peut demander l'avis de l'officier fédéral de tir en tant qu'expert.
+<sup>3</sup> Le département peut demander l'avis de l'expert cantonal des installations de tir sportif. \*
 
-<sup>4</sup> Les prescriptions vérifiées par l'expert fédéral des installations de tir ainsi que les directives émises par l'assurance-accidents des sociétés suisses de tir sont applicables pour l'expertise de telles installations.
+<sup>4</sup> L'expert cantonal des installations de tir sportif examine les installations de tir en particulier en vertu de l'ordonnance fédérale sur les installations servant au tir hors du service, des prescriptions et directives de l'assurance-accidents des sociétés suisses de tir et de celles des fédérations nationales et des associations faîtières. \*
 
 ###### Art. 13 Droit d'exproprier
 
@@ -152,9 +174,9 @@ ordonne:
 
 <sup>1</sup> La fermeture, la fermeture partielle ou la suppression d'une installation de tir est décidée par le département. La fermeture peut être ordonnée, soit à la demande des propriétaires, soit obligatoirement lorsque les conditions légales ne sont plus remplies.
 
-<sup>2</sup> L'officier fédéral de tir peut, pour des raisons de sécurité, ordonner la fermeture provisoire d'une installation de tir jusqu'à la décision du département.
+<sup>2</sup> L'officier fédéral de tir ou l'expert cantonal des installations de tir sportif peut, pour des raisons de sécurité, ordonner la fermeture provisoire d'une installation de tir jusqu'à la décision du département. \*
 
-<sup>3</sup> Des installations de tir satisfaisant aux exigences légales ou qui peuvent être modifiées à cette fin, ne peuvent être supprimées que lorsqu'une installation de rechange est disponible et prête à fonctionner.
+<sup>3</sup> Des installations de tir destinées aux exercices fédéraux satisfaisant aux exigences légales ou qui peuvent être modifiées à cette fin, ne peuvent être supprimées que lorsqu'une installation de rechange est disponible et prête à fonctionner. \*
 
 ## 2.5 Sociétés de tir
 
@@ -170,7 +192,7 @@ ordonne:
 - d) ont au moins 15 membres, section pistolet au moins huit membres, qui participent aux exercices fédéraux; le département ne peut accorder des dérogations quant au nombre minimum de membres actifs que pour des raisons impérieuses;
 - e) autorisent les tireurs astreints aux exercices fédéraux;
 - f) sont affiliées à une fédération nationale de tireurs, reconnue par le Département fédéral compétent;
-- g) disposent d'une assurance responsabilité civile pour les dommages pouvant être provoqués par des exercices de tir dont le montant est fixé dans les conditions générales d'assurance de l'assurance-accidents des sociétés suisses de tir;
+- g) \* disposent d'une assurance responsabilité civile pour les dommages pouvant être provoqués par des exercices de tir dont le montant est fixé dans les conditions générales d'assurance de l'assurance-accidents des sociétés de tir suisses;
 - h) disposent d'une installation de tir pour les tirs hors du service.
 
 <sup>3</sup> Elles sont soumises aux dispositions du droit fédéral et de la présente ordonnance, ainsi qu'à toute directive, instruction ou ordre de service émis par le département.
@@ -179,7 +201,7 @@ ordonne:
 
 ###### Art. 17 Statuts
 
-<sup>1</sup> Les statuts types établis par la Fédération suisse des tireurs contiennent l'énumération des principales obligations des sociétés de tir et de leurs membres. Ils servent de base pour l'élaboration des statuts des sociétés.
+<sup>1</sup> Les statuts types établis par la Fédération sportive suisse de tir contiennent l'énumération des principales obligations des sociétés de tir et de leurs membres. Ils servent de base pour l'élaboration des statuts des sociétés. \*
 
 <sup>2</sup> Les statuts et leurs modifications sont soumis au département pour approbation.
 
@@ -211,7 +233,7 @@ ordonne:
 
 <sup>1</sup> Les sociétés de tir reconnues sont tenues, sous leur responsabilité, de veiller à ce que les prescriptions concernant la direction et le commandement des exercices de tir soient strictement observées et à ce que toutes les dispositions propres à prévenir les accidents, à en atténuer les conséquences éventuelles et à assurer la sécurité des tireurs, des marqueurs et du public, soient prises.
 
-<sup>2</sup> Les sociétés de tir reconnues sont tenues de respecter les règles de tir émises par la Fédération suisse des tireurs et les prescriptions de l'assurance-accidents des sociétés suisses de tir.
+<sup>2</sup> Les sociétés de tir reconnues sont tenues de respecter les règles de tir émises par la Fédération sportive suisse de tir, les prescriptions de l’assurance-accidents des sociétés de tir suisses ainsi que celles émises par leur fédération et association faîtière respective. \*
 
 ###### Art. 22 Obligations des communes
 
@@ -239,11 +261,11 @@ ordonne:
 
 <sup>1</sup> Les prescriptions relatives à la police du tir et aux mesures de sécurité s'appliquent aussi aux sociétés de tir sportif.
 
-<sup>2</sup> Les sociétés de tir sportif disposent, pour les dommages pouvant être provoqués par des exercices de tir, d'une assurance responsabilité civile dont le montant de garantie doit correspondre à celui fixé dans les conditions générales d'assurance de l'assurance-accidents des sociétés suisses de tir.
+<sup>2</sup> Les sociétés de tir sportif disposent, pour les dommages pouvant être provoqués par des exercices de tir, d'une assurance responsabilité civile dont le montant de garantie doit correspondre à celui fixé dans les conditions générales d'assurance de l'assurance-accidents des sociétés de tir suisses. \*
 
 <sup>3</sup> Un exemplaire de la police d'assurance responsabilité civile doit être déposé auprès du département avec la clause suivante: "L'assureur annoncera au département la suspension ou la cessation de l'assurance au plus tôt le jour où expire la garantie prévue par le contrat d'assurance. Lorsque l'assureur prend lui-même l'initiative de la suspension ou de la cessation du contrat, il doit attirer l'attention du preneur d'assurance sur les conséquences de l'avis qu'il s'apprête à envoyer au département."
 
-<sup>4</sup> Les tirs, sur toutes les installations destinées à d'autres genres de tir, ne peuvent avoir lieu qu'en vertu d'une autorisation du département, qui demandera préalablement, aux frais de la société concernée, l'avis de l'officier fédéral de tir en ce qui concerne la sécurité.
+<sup>4</sup> Les tirs, sur toutes les installations destinées au tir sportif, ne peuvent avoir lieu qu'en vertu d'une autorisation du département, qui demandera préalablement, aux frais de la société concernée, l'avis de l'expert cantonal des installations de tir sportif en ce qui concerne la sécurité. \*
 
 <sup>5</sup> De tels tirs sont toutefois interdits dans les stands particuliers des fêtes foraines ou autres manifestations publiques où seul est toléré le tir avec carabine à air comprimé.
 
@@ -261,25 +283,25 @@ ordonne:
 
 # 3 Autorités compétentes pour prononcer les sanctions disciplinaires
 
-###### Art. 26 Compétence du département
+###### Art. 26 Compétence du commandant d'arrondissement \*
 
-<sup>1</sup> Le département est l'autorité militaire cantonale compétente pour prononcer et faire exécuter les sanctions prévues par le Code pénal militaire en cas de fautes de discipline commises hors service.
+<sup>1</sup> Le commandant d'arrondissement est l'autorité militaire cantonale compétente pour prononcer et faire exécuter les sanctions applicables aux infractions prévues par le Code pénal militaire et l'ordonnance fédérale sur les obligations militaires en cas de fautes de discipline commises hors service. \*
 
-<sup>2</sup> La décision du département peut faire l'objet d'un recours au secrétaire général du Département fédéral compétent.
+<sup>2</sup> … \*
 
-<sup>3</sup> Celui qui fait l'objet d'arrêts peut déférer par écrit la décision sur recours à une section du tribunal militaire d'appel compétent.
+<sup>3</sup> … \*
 
-###### Art. 27 Compétence du commandant d'arrondissement
+###### Art. 27 Compétence du département \*
 
-<sup>1</sup> Le commandant d'arrondissement est l'autorité militaire cantonale compétente pour prononcer et faire exécuter les sanctions aux infractions prévues par l'ordonnance du Conseil fédéral sur les contrôles militaires.
+<sup>1</sup> Le département est l'autorité de recours compétente contre les décisions du commandant d'arrondissement. \*
 
-<sup>2</sup> La décision du commandant d'arrondissement peut faire l'objet d'un recours auprès du département.
+<sup>2</sup> La personne qui fait l'objet d'arrêts ou d'une amende disciplinaire d'un montant de 300 francs ou plus peut déférer la décision sur recours à la section du tribunal militaire d'appel compétent. \*
 
-<sup>3</sup> Celui qui fait l'objet d'arrêts peut déférer par écrit la décision sur recours auprès de la section du tribunal militaire d'appel compétent.
+<sup>3</sup> … \*
 
 ###### Art. 28 Procédure
 
-<sup>1</sup> La procédure et les voies de recours sont régies par le Code pénal militaire et l'ordonnance du Conseil fédéral sur les contrôles militaires.
+<sup>1</sup> La procédure et les voies de recours sont régies par le Code pénal militaire. \*
 
 # 4 Dispositions finales
 
@@ -306,9 +328,79 @@ RCV RO/AGS 1998 f 261 | d 287
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 25.11.1998 | 01.01.1999 | Acte législatif | première version | RO/AGS 1998 f 261 \| d 287 |
+| 25.01.2023 | 01.01.2023 | Titre de l'acte législatif | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Préambule | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 1 al. 1, c) | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 2 al. 1, b) | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 2 al. 2 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 3 al. 2 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 al. 2, c) | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 al. 2, e) | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 al. 2, f) | introduit | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 al. 2, g) | introduit | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Titre 2.3a | introduit | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 9a | introduit | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 9b | introduit | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 11 al. 3 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 | titre modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 al. 1 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 al. 2 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 al. 3 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 al. 4 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 15 al. 2 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 15 al. 3 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 16 al. 2, g) | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 17 al. 1 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 21 al. 2 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 23 al. 2 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 23 al. 4 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 | titre modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 al. 1 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 al. 2 | abrogé | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 al. 3 | abrogé | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 | titre modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 al. 1 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 al. 2 | modifié | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 al. 3 | abrogé | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 28 al. 1 | modifié | RO/AGS 2023-009 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 25.11.1998 | 01.01.1999 | première version | RO/AGS 1998 f 261 \| d 287 |
+| Titre de l'acte législatif | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Préambule | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 1 al. 1, c) | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 2 al. 1, b) | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 2 al. 2 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 3 al. 2 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 5 al. 2, c) | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 5 al. 2, e) | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 5 al. 2, f) | 25.01.2023 | 01.01.2023 | introduit | RO/AGS 2023-009 |
+| Art. 5 al. 2, g) | 25.01.2023 | 01.01.2023 | introduit | RO/AGS 2023-009 |
+| Titre 2.3a | 25.01.2023 | 01.01.2023 | introduit | RO/AGS 2023-009 |
+| Art. 9a | 25.01.2023 | 01.01.2023 | introduit | RO/AGS 2023-009 |
+| Art. 9b | 25.01.2023 | 01.01.2023 | introduit | RO/AGS 2023-009 |
+| Art. 11 al. 3 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 12 | 25.01.2023 | 01.01.2023 | titre modifié | RO/AGS 2023-009 |
+| Art. 12 al. 1 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 12 al. 2 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 12 al. 3 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 12 al. 4 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 15 al. 2 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 15 al. 3 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 16 al. 2, g) | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 17 al. 1 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 21 al. 2 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 23 al. 2 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 23 al. 4 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 26 | 25.01.2023 | 01.01.2023 | titre modifié | RO/AGS 2023-009 |
+| Art. 26 al. 1 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 26 al. 2 | 25.01.2023 | 01.01.2023 | abrogé | RO/AGS 2023-009 |
+| Art. 26 al. 3 | 25.01.2023 | 01.01.2023 | abrogé | RO/AGS 2023-009 |
+| Art. 27 | 25.01.2023 | 01.01.2023 | titre modifié | RO/AGS 2023-009 |
+| Art. 27 al. 1 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 27 al. 2 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
+| Art. 27 al. 3 | 25.01.2023 | 01.01.2023 | abrogé | RO/AGS 2023-009 |
+| Art. 28 al. 1 | 25.01.2023 | 01.01.2023 | modifié | RO/AGS 2023-009 |
