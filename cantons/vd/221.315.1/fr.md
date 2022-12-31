@@ -1,33 +1,36 @@
 ---
 jurisdiction: "VD"
 number: "221.315.1"
-title: "ARRÊTÉ sur l'obligation de l'utilisation de la formule officielle au changement de locataire pour l'année 2022"
+title: "ARRÊTÉ sur l'obligation de l'utilisation de la formule officielle au changement de locataire pour l'année 2023"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213507/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18465"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 (Actuelle)
-Document généré le : 25.01.2022
+Entrée en vigueur dès le 01.01.2023 (Actuelle)
+Document généré le : 31.01.2023
 
 ARRÊTÉ
 221.315.1
 sur l'obligation de l'utilisation de la formule officielle au
-changement de locataire pour l'année 2022
+changement de locataire pour l'année 2023
 (ALFOCL)
-du 19 janvier 2022
+du 25 janvier 2023
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 4 de la loi du 7 mars 1993 sur l'utilisation d'une formule officielle au changement de
-locataire
-vu le préavis du Département des institutions et du territoire
+locataire [A]
 arrête
+[A] Loi du 07.03.1993 sur l'utilisation d'une formule officielle au changement de locataire (BLV
+
+221.315)
+
 Art. 1
 
 Formule officielle
 
-1 Pour l'année civile 2022, l'utilisation de la formule officielle au changement de locataire dûment
+1 Pour l'année civile 2023, l'utilisation de la formule officielle au changement de locataire dûment
 
 agréée par le canton, au contenu conforme au spécimen annexé, n'est pas obligatoire dans les districts
 d'Aigle, de Broye-Vully et du Jura-Nord vaudois, à l'exclusion de la Commune d'Yverdon-les-Bains.
@@ -36,7 +39,7 @@ Art. 2
 
 Abrogation
 
-1 L'arrêté du 16 décembre 2020 sur l'obligation de l'utilisation de la formule officielle au changement de
+1 L'arrêté du 19 janvier 2022 sur l'obligation de l'utilisation de la formule officielle au changement de
 
 locataire est abrogé.
 
@@ -44,9 +47,9 @@ Art. 3
 
 Exécution
 
-1 Le Département des institutions et du territoire est chargé de l'exécution du présent arrêté qui entre
+1 Le Département des institutions, du territoire et du sport est chargé de l'exécution du présent arrêté
 
-en vigueur le 1er janvier 2022.
+qui entre en vigueur avec effet au 1er janvier 2023.
 
 Annexes
 1. Spécimen de formule officielle au changement de locataire
