@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "414.4"
 title: "Gesetz über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "de"
-version: "2011-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/414.4/versions/7195/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/414.4/versions/8520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5240"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule
 
-vom 11.10.2005 (Fassung in Kraft getreten am 01.09.2011)
+vom 11.10.2005 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -112,6 +112,10 @@ beschliesst:
 - b) bei Orientierungsschulen: durch den Staatsrat, auf Antrag der Direktion;
 - c) bei Räumen für die ausserschulische Betreuung: durch die Direktion.
 
+<sup>2</sup> In der Planung, beim Bau oder dem Ausbau einer Schule wird die Schulmobilität integriert; dabei wird soweit möglich die sanfte Mobilität gefördert.
+
+<sup>3</sup> Ein Plan für die Schulmobilität wird erstellt.
+
 ###### Art. 9 Bau von Sporthallen
 
 <sup>1</sup> Es können nur Sporthallen subventioniert werden, die gemäss der kantonalen Planung der Sporthallen einem Bedürfnis entsprechen. Diese Planung wird vom Staatsrat beschlossen und angepasst. Weiter müssen sie durch einen zu erwartenden ausreichenden Grad an schulischer Nutzung gerechtfertigt sein. Dieser Nutzungsgrad wird im Ausführungsreglement festgelegt.
@@ -202,7 +206,7 @@ beschliesst:
 
 ###### Art. 24 Rechtsmittel
 
-<sup>1</sup> Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+<sup>1</sup> Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege[^3] angefochten werden.
 
 <sup>2</sup> Ein Entscheid über die Genehmigung eines definitiven Projekts oder über die Gewährung oder die Verweigerung einer Subvention kann jedoch mit Einsprache bei der Behörde, die den Entscheid getroffen hat, angefochten werden.
 
@@ -229,7 +233,7 @@ beschliesst:
 
 ###### Art. 28 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^3]
+<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^4]
 
 2005_101
 
@@ -243,6 +247,8 @@ beschliesst:
 | 09.06.2011 | Art. 3 | geändert | 01.09.2011 | 2011_055 |
 | 09.06.2011 | Art. 8 | geändert | 01.09.2011 | 2011_055 |
 | 09.06.2011 | Art. 9 | geändert | 01.09.2011 | 2011_055 |
+| 05.11.2021 | Art. 8 Abs. 2 | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 8 Abs. 3 | eingefügt | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -252,9 +258,12 @@ beschliesst:
 | Art. 2 | geändert | 09.06.2011 | 01.09.2011 | 2011_055 |
 | Art. 3 | geändert | 09.06.2011 | 01.09.2011 | 2011_055 |
 | Art. 8 | geändert | 09.06.2011 | 01.09.2011 | 2011_055 |
+| Art. 8 Abs. 2 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 8 Abs. 3 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 9 | geändert | 09.06.2011 | 01.09.2011 | 2011_055 |
 | Art. 12 | geändert | 16.11.2009 | 01.01.2011 | 2009_123 |
 
-[^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
+[^1]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^2]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
-[^3]: Datum des Inkrafttretens: 1. Juli 2006 (StRB 29.11.2005).
+[^3]: SGF 150.1
+[^4]: Datum des Inkrafttretens: 1. Juli 2006 (StRB 29.11.2005).

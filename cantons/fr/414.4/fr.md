@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "414.4"
 title: "Gesetz über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "fr"
-version: "2011-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/414.4/versions/7195/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/414.4/versions/8520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5240"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi relative aux subventions pour les constructions d'écoles enfantines, primaires et du cycle d'orientation
 
-du 11.10.2005 (version entrée en vigueur le 01.09.2011)
+du 11.10.2005 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -112,6 +112,10 @@ Décrète:
 - b) pour les écoles du cycle d'orientation, par le Conseil d'Etat, sur le préavis de la Direction;
 - c) pour les locaux destinés aux accueils extrascolaires, par la Direction.
 
+<sup>2</sup> La planification de la construction ou du réaménagement d'un établissement scolaire intègre la mobilité scolaire, en favorisant, dans la mesure du possible, la mobilité douce.
+
+<sup>3</sup> Un plan de mobilité scolaire est établi.
+
 ###### Art. 9 Construction de salles de sport
 
 <sup>1</sup> Seules peuvent être subventionnées les salles de sport qui répondent à un besoin, selon le plan cantonal des salles de sport arrêté et actualisé par le Conseil d'Etat, et qui sont justifiées par la prévision d'un degré suffisant d'utilisation scolaire, fixé par le règlement d'exécution.
@@ -202,7 +206,7 @@ Décrète:
 
 ###### Art. 24 Voies de droit
 
-<sup>1</sup> Les décisions rendues en application de la présente loi sont sujettes à recours, conformément au code de procédure et de juridiction administrative.
+<sup>1</sup> Les décisions rendues en application de la présente loi sont sujettes à recours, conformément au code de procédure et de juridiction administrative[^3].
 
 <sup>2</sup> Toutefois, la décision relative à l'approbation d'un projet définitif ou à l'octroi ou au refus d'une subvention peut faire l'objet d'une réclamation auprès de l'autorité qui a pris la décision.
 
@@ -229,7 +233,7 @@ Décrète:
 
 ###### Art. 28 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^3]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^4]
 
 2005_101
 
@@ -243,6 +247,8 @@ Décrète:
 | 09.06.2011 | Art. 3 | modifié | 01.09.2011 | 2011_055 |
 | 09.06.2011 | Art. 8 | modifié | 01.09.2011 | 2011_055 |
 | 09.06.2011 | Art. 9 | modifié | 01.09.2011 | 2011_055 |
+| 05.11.2021 | Art. 8 al. 2 | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 8 al. 3 | introduit | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -252,9 +258,12 @@ Décrète:
 | Art. 2 | modifié | 09.06.2011 | 01.09.2011 | 2011_055 |
 | Art. 3 | modifié | 09.06.2011 | 01.09.2011 | 2011_055 |
 | Art. 8 | modifié | 09.06.2011 | 01.09.2011 | 2011_055 |
+| Art. 8 al. 2 | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 8 al. 3 | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 9 | modifié | 09.06.2011 | 01.09.2011 | 2011_055 |
 | Art. 12 | modifié | 16.11.2009 | 01.01.2011 | 2009_123 |
 
-[^1]: Actuellement: Direction de la formation et des affaires culturelles.
+[^1]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 [^2]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
-[^3]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2006 (ACE 29.11.2005).
+[^3]: RSF 150.1
+[^4]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2006 (ACE 29.11.2005).
