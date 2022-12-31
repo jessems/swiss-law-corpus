@@ -3,1007 +3,583 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/219004/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/611.2-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Finanzcontrollingverordnung (FCV)
 
-611.2
+(vom 5. März 2008)[^1]
 
-Finanzcontrollingverordnung (FCV)
-(vom 5. März 2008)1
 Der Regierungsrat,
-gestützt auf §§ 23 Abs. 3, 24 Abs. 2, 25 Abs. 4, 28 Abs. 1 und 58 Abs. 2
-des Gesetzes über Controlling und Rechnungslegung vom 9. Januar
-2006 (CRG)4,
+
+gestützt auf §§ 23 Abs. 3, 24 Abs. 2, 25 Abs. 4, 28 Abs. 1 und 58 Abs. 2 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-§ 1. Diese Verordnung regelt das Finanzcontrolling sowie die Gegenstand
-Ausgaben und ihre Bewilligung gemäss § 1 Abs. 1 lit. a und b CRG.
-§ 2. Diese Verordnung gilt für den Regierungsrat, die kantonale Geltungsbereich
-Verwaltung sowie für andere Behörden und Organisationen, soweit sie
-gemäss Spezialgesetzgebung dem CRG unterstellt sind.
-
-2. Abschnitt: Controlling
-A. Finanzcontrolling
-§ 3.14 1 Die Mittelfristigkeit gemäss § 4 Abs. 1 CRG umfasst einen Haushaltsgleichgewicht
-Zeitraum von acht Jahren.
-(§ 4 CRG)
-2 Die Finanzdirektion unterstützt den Regierungsrat bei der Entwicklung von Entlastungsprogrammen gemäss § 4 Abs. 2 CRG und
-berichtet über deren Umsetzung.
-§ 4. Das Finanzcontrolling erfolgt insbesondere unter den Aspek- Aspekte
-des Finanzten
-controllings
-a. der Einhaltung des Haushaltsgleichgewichts,
-(§ 7 lit. b CRG)
-b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
-c. des Erhalts der kantonalen Vermögenswerte,
-
-1. 1. 22 - 115
-
-1
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-d. der finanziellen Risiken gemäss § 14 der Verordnung über die
-Organisation des Regierungsrates und der kantonalen Verwaltung
-vom 18. Juli 2007 (VOG RR)3.
-
-B. Versicherung von finanziellen Risiken
-Versicherung
-von finanziellen
-Risiken (§ 7 lit. f
-CRG)
-
-§ 5. 1 Der Kanton trägt seine Risiken grundsätzlich selbst. Versicherungen werden nur in Ausnahmefällen abgeschlossen.
-2 Für die Regelung des internen Schadensausgleichs und den Abschluss von Versicherungen ist die Finanzdirektion zuständig.
-
-C. Konsolidierter Entwicklungs- und Finanzplan (KEF)
-Projekte (§ 10
-Abs. 1 lit. d
-CRG)
-
-a.
-b.
-c.
-a.
-b.
-c.
-d.
-
-§ 6. 1 Projekte werden im KEF dargestellt, wenn sie:
-mit den Legislaturzielen des Regierungsrates, einer Direktion oder
-der Staatskanzlei zusammenhängen,
-sich erheblich auf den Staatshaushalt auswirken oder
-politisch bedeutsam sind.
-2 Darzustellen sind:
-die mit dem Projekt angestrebten Wirkungen und Leistungen, einschliesslich Beurteilungskriterien,
-die wichtigsten zukünftigen Meilensteine des Projektes,
-die für die Durchführung des Projektes benötigten finanziellen
-Mittel,
-die Auswirkungen auf den Staatshaushalt nach der Projektrealisierung.
-
-Leistungsgruppen und
-Indikatoren
-(§ 12 CRG)
-
-§ 7. 1 Für die wichtigsten Aufgaben einer Leistungsgruppe werden Indikatoren bestimmt.
-2 Für jeden Indikatorenwert ist anzugeben, ob es sich um einen
-Zielwert (Höchst- oder Mindestwert) oder eine Prognose handelt.
-
-Verfahren
-für den KEF
-(§ 13 CRG)
-
-§ 8. 1 Der Regierungsrat erlässt auf Antrag der Finanzdirektion
-Richtlinien für die Erarbeitung des KEF.
-2 Die Finanzdirektion koordiniert die Erstellung des KEF.
-3 . . .18
-
-2
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
-D. Budget
-§ 9. 1 Der Budgetentwurf ist Teil des KEF.
-Budgetentwurf
-2 Der Regierungsrat unterbreitet dem Kantonsrat zusammen mit (§ 14 Abs. 2
-CRG)
-den Budgetkrediten gemäss § 15 Abs. 1 CRG Leistungsindikatoren mit
-Zielwerten.
-§ 10. Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind ins- Fehlender
-Budgetbeschluss
-besondere:
-(§ 19 Abs. 2
-a. Personalausgaben für die bestehenden Anstellungen und für die CRG)
-Wiederbesetzung vakanter Stellen, einschliesslich Ausgaben für
-den Teuerungsausgleich, den Stufenaufstieg und Beförderungen,
-b. Ausgaben, für die aufgrund von § 22 Abs. 1 lit. a–d CRG eine Kreditüberschreitung bewilligt werden könnte,
-c. Ausgaben für laufende Projekte,
-d. Ausgaben zufolge Verwendung eines Verpflichtungskredites gemäss
-§ 36 lit. a CRG,
-e. weitere Ausgaben, wenn ohne ihre Tätigung gegen den Grundsatz
-der wirtschaftlichen Haushaltsführung oder den Grundsatz von
-Treu und Glauben verstossen würde.
-§ 11. 1 Minderertrag und Mehraufwand sowie höhere Investitions- Budgetbindung
-ausgaben sind grundsätzlich innerhalb eines Budgetkredits zu kom- (§ 20 CRG)
-pensieren.
-2 Sind zur Einhaltung des Budgetkredits Leistungskürzungen nötig,
-weist der Regierungsrat diese im Zwischenbericht und im Geschäftsbericht aus. In bedeutenden Fällen informieren die Direktionen oder
-die Staatskanzlei den Regierungsrat sofort.
-§ 12. 1 Der Antrag für einen Nachtragskredit stellt dar:
-Nachtragskredite
-a. die Ursachen des erhöhten Kreditbedarfs,
-(§ 21 CRG)
-b. die geprüften und die vorgenommenen Kompensationen,
-a. Inhalt
-c. Veränderungen bei den Leistungen.
-2 Der Nachtragskredit erhöht den Budgetkredit.
-3 Ist für ein Vorhaben, für das ein Nachtragskredit beantragt wird,
-ein Verpflichtungskredit notwendig, so muss dieser spätestens mit dem
-Nachtragskredit dem Kantonsrat beantragt werden.
-4 Der Regierungsrat beschliesst Ausgaben im Zusammenhang mit
-Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
-Zeitpunkt des Nachtragskreditsantrages.
-
-1. 1. 22 - 115
-
-3
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-5 Reicht ein Budgetkredit der Erfolgsrechnung nicht aus, weil
-Erträge tiefer als budgetiert ausfallen, ist kein Nachtragskredit erforderlich.
-
-Nachtragskredite
-(§ 21 CRG)
-b. Verfahren
-
-§ 13.22 1 Der Regierungsrat beantragt dem Kantonsrat Nachtragskredite grundsätzlich mit zwei Sammelvorlagen.
-2 Die Meldungen für die Sammelvorlagen sind der Finanzdirektion
-einzureichen. Der Regierungsrat legt den Termin durch Beschluss fest.
-
-Kreditüberschreitungen,
-Bewilligung
-(§ 22 CRG)
-
-§ 14. 1 Der Antrag für die Bewilligung einer Kreditüberschreitung
-stellt dar:
-a. die Ursachen der Kreditüberschreitung,
-b. die geprüften und die vorgenommenen Kompensationen,
-c. Veränderungen bei den Leistungen.
-2 Zuständig für die Bewilligung einer Kreditüberschreitung ist die
-Direktionsvorsteherin oder der Direktionsvorsteher bzw. die Staatsschreiberin oder der Staatsschreiber.
-3 Bewilligte Kreditüberschreitungen werden im Rahmen der Zwischenberichterstattung und des Geschäftsberichts der Finanzdirektion
-gemeldet.
-4 Sie erhöhen den Budgetkredit nicht.
-5 Wenn ein Budgetkredit der Erfolgsrechnung nicht ausreicht, weil
-Erträge tiefer ausfallen als budgetiert, ist keine Kreditüberschreitung
-zu bewilligen.
-
-E. Rücklagen und Kreditübertragung
-Rücklagen
-(§§ 23 und 24
-CRG)
-a. Antrag
-
-§ 15. 1 Die Direktionen und die Staatskanzlei unterbreiten der
-Finanzdirektion Begehren auf Bildung von Rücklagen für die Leistungsgruppen ihres Zuständigkeitsbereichs.
-2 Die Finanzdirektion stellt dem Regierungsrat im Rahmen des
-Rechnungsabschlusses Antrag. Sie stellt Abweichungen von den Begehren der Direktionen und der Staatskanzlei dar und begründet sie.
-
-b. Begrenzung
-und Auflösung
-
-§ 16. 1 Die Bildung neuer Rücklagen darf jährlich 2% des Lohnaufwands gemäss Rechnung der Leistungsgruppe nicht übersteigen.
-Rücklagen dürfen bis höchstens 5% dieses Lohnaufwands gebildet werden.14
-2 Schliesst eine Leistungsgruppe schlechter ab als budgetiert, kann
-der Regierungsrat einen angemessenen Teil der bestehenden Rücklagen auflösen.
-
-4
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
-§ 17. 1 Rücklagen können für Vorhaben verwendet werden, die c. Verwendung
-mit den Leistungen der Leistungsgruppe zusammenhängen.
-2 Einmalzulagen an Mitarbeitende sind nicht zulässig.
-3 Werden Rücklagen für Vorhaben mit Investitionscharakter verwendet, ist dies der Finanzverwaltung zu melden.
-4 Werden Rücklagen verwendet, darf der Budgetkredit im betreffenden Umfang überschritten werden. Die Überschreitung wird im
-Geschäftsbericht ausgewiesen.
-§ 18. 1 Für die Verwendung von Rücklagen gelten die ordent- d. Zuständigkeiten
-lichen Ausgabenkompetenzen.
-2 Die Direktionen und die Staatskanzlei informieren den Regierungsrat über die Verwendung von Rücklagen im Rahmen der Berichterstattung für den Geschäftsbericht.
-§ 19. 1 Ausserordentliche Rücklagen können in folgenden Leis- e. Ausserordentliche Rücklagen
-tungsgruppen gebildet werden:
-a. Aufsicht und Bewilligungen im Gesundheitswesen,
-b. Somatische Akutversorgung und Rehabilitation,
-c. Psychiatrische Versorgung,
-d. Bezirksgerichte.
-2 Die §§ 15–18 gelten sinngemäss.
-§ 20. 1 Eine Kreditübertragung ist höchstens im Umfang der KreditDifferenz zwischen Budgetkredit und Rechnung der Leistungsgruppe übertragung
-(§ 25 CRG)
-zulässig.
-a. Voraus2 Kreditübertragungen unter Fr. 50 000 je Vorhaben sind nur zulässetzungen
-sig, sofern der Budgetkredit der Leistungsgruppe des Folgejahres nicht
-höher ist als Fr. 100 000.
-§ 21. 1 Die Direktionen und die Staatskanzlei unterbreiten der b. Bewilligung
-Finanzdirektion Begehren auf Übertragung nicht beanspruchter Mittel auf die neue Rechnung. Die Finanzdirektion stellt dem Regierungsrat im Rahmen des Rechnungsabschlusses Antrag.
-2 Der Antrag für die Bewilligung von Kreditübertragungen stellt
-dar:
-a. die Ursachen der Verzögerung der Vorhaben,
-b. die Höhe der beantragten Kreditübertragungen,
-c. die Differenz zwischen den Budgetkrediten gemäss Leistungsgruppenbudget und gemäss Leistungsgruppenrechnung,
-d. Abweichungen gegenüber den Begehren der Direktionen und der
-Staatskanzlei sowie die Begründung dieser Abweichungen.
-
-1. 1. 22 - 115
-
-5
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-3 Der Budgetkredit des Folgejahres einer Leistungsgruppe erhöht
-sich im Umfang der Kreditübertragung.
-4 Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut eine
-Kreditübertragung zu beantragen.
-
-F. Berichterstattung
-Zwischenbericht
-(§ 26 Abs. 1
-CRG)
-
-§ 22.22 1 Im Zwischenbericht stellt der Regierungsrat das voraussichtliche Ergebnis der konsolidierten Erfolgsrechnung und der Investitionsrechnung dar. Bedeutende Abweichungen gegenüber dem Budget
-werden begründet.
-2 Die Meldungen zum Zwischenbericht sind der Finanzdirektion einzureichen. Der Regierungsrat legt den Termin durch Beschluss fest.
-§ 23.23
-
-Geschäftsbericht
-(§ 27 CRG)
-
-§ 24. 1 Im Bericht über seine Geschäftstätigkeit gemäss § 27 Abs. 2
-lit. a CRG stellt der Regierungsrat je für den Kanton, die Direktionen
-und die Staatskanzlei sowie die Leistungsgruppen insbesondere dar:
-a. die Hauptereignisse des vergangenen Jahres,
-b. die Umsetzung der Ziele,
-c. die finanzielle Entwicklung,
-d. die Entwicklung der Indikatorenwerte der Leistungsgruppen,
-e. die wichtigsten Projekte.
-2 Zur Abrechnung der Ergebnisse der Leistungsgruppen gemäss
-§ 27 Abs. 2 lit. b CRG werden je Leistungsgruppe einander gegenübergestellt:
-a. die Budgetkredite, korrigiert um Nachtragskredite und um Kreditübertragungen aus dem Vorjahr, sowie die vom Kantonsrat beschlossenen Indikatorenwerte,
-b. die entsprechenden Rechnungswerte.
-3 Abweichungen der Werte gemäss Abs. 2 werden ausgewiesen und
-begründet.
-
-G. Kosten-Leistungs-Rechnung
-KostenLeistungsRechnung
-(§ 28 CRG)
-
-§ 25.9 1 Die Kosten-Leistungs-Rechnung wird im Sinne einer Leistungserfassung mit Aufwandausweis (LEA) als Ist-Rechnung geführt.
-Die Ergebnisse werden für das vergangene Jahr nach dem Rechnungsabschluss bereitgestellt.
-
-6
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
-2
-
-Die LEA hat folgenden Mindestanforderungen zu genügen:
-a. Den Leistungen werden jene Aufwendungen und Erträge zugeordnet, die unmittelbar im Rahmen ihrer Erbringung anfallen.
-b. Die nicht direkt den Leistungen zuordenbaren Aufwendungen und
-Erträge werden summarisch ausgewiesen.
-3 Die Anwendung von Branchenstandards ist erlaubt. Sofern sie
-den Mindestanforderungen der LEA nicht genügen, bewilligt der
-Regierungsrat auf Antrag der Finanzdirektion ihre Anwendung.
-4 Für Leistungsgruppen gemäss § 12 Abs. 2 CRG muss keine LEA
-geführt werden.
-§ 26. 1 Für Aufwand und Ertrag von Leistungen, die sich nicht Interne Verdirekt den Leistungsbezügern zuordnen lassen, legt der Regierungsrat rechnungen
-Umlagen
-mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
-(§ 29 CRG)
-2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
-Leistungserbringer und -bezüger miteinander.
-
-H. Verzinsung
-§ 27. 1 Die folgenden Bilanzpositionen werden intern verzinst:
-Interne Zinsen
-a. das Verwaltungsvermögen, einschliesslich aktivierte und passivierte Investitionsbeiträge,
-b. die Sachanlagen des Finanzvermögens, ausgenommen jene der
-Legate und Stiftungen ohne Rechtspersönlichkeit,
-c.14 Verpflichtungen und Vorschüsse der Fonds im Eigenkapital.
-2 Darlehen und Beteiligungen des Verwaltungsvermögens, die in
-der Finanzdirektion bilanziert sind, werden intern nicht verzinst.
-3 Der Regierungsrat legt den Zinssatz für die interne Verzinsung
-mit den Richtlinien für die Erarbeitung des KEF fest. Der Zinssatz
-beruht auf den Kosten des langfristigen Fremdkapitals für Neuaufnahmen und den durchschnittlichen Fremdkapitalkosten des Kantons.
-4 Die Finanzdirektion kann Fonds, die sich in Auflösung befinden,
-von der Verzinsung ausnehmen.
-5 Die selbstständigen Anstalten des Gesundheitswesens sind von der
-internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.7
-
-1. 1. 22 - 115
-
-7
-
-611.2
-Andere Zinsen
-
-Finanzcontrollingverordnung (FCV)
-
-§ 28.14 Die Verzinsung von Kontokorrenten für Dritte, Fonds im
-Fremdkapital sowie der liquiden Mittel der Bestandeskonten der Legate und Stiftungen ohne Rechtspersönlichkeit richtet sich nach der
-Weisung der Finanzdirektion. Diese bezeichnet die zu verzinsenden
-Konten.
-
-3. Abschnitt: Ausgaben
-A. Allgemeines
-Begriffe
-(§ 34 CRG)
-
-§ 29. 1 Als Ausgaben im Sinne von § 34 CRG gelten insbesondere:
-a. Umwandlungen von Finanz- in Verwaltungsvermögen,
-b. Staatsbeiträge,
-c. Darlehen,
-d. Bürgschaften und Garantieverpflichtungen,
-e. Einnahmenverzichte.
-2 Umschichtungen innerhalb des Finanzvermögens sowie Zahlungen zur Tilgung von Schulden sind keine Ausgaben.
-
-Grundsatz
-der Einheit
-
-§ 30. 1 Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch
-die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzuholen.
-2 Neue und gebundene Ausgaben für das gleiche Vorhaben werden
-getrennt bewilligt.
-3 Ist dasselbe Organ für neue und gebundene Ausgaben zuständig,
-werden die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter
-dem Vorbehalt der Zustimmung zu den übrigen Ausgaben und stellt
-gleichzeitig Antrag zur Bewilligung dieser Ausgaben.
-
-Bestimmung der
-Ausgabenhöhe
-
-§ 31. 1 In die Ausgabe werden eingerechnet:
-a. alle nach der Beschlussfassung zum geplanten Vorhaben anfallenden Aufwendungen, insbesondere:
-1. Landerwerb,
-2. Umwandlung von Finanz- in Verwaltungsvermögen,
-3. Baukosten einschliesslich Kosten für Provisorien,
-4. Rückbauten bei Mietverhältnissen,
-5. die für den sachgemässen Gebrauch erforderlichen Ausstattungen,
-
-8
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
-6. Reserven für Unvorgesehenes; diese sind besonders auszuweisen,
-7. Steuern und Abgaben.
-b. vor der Beschlussfassung anfallende Aufwendungen von Investitionsbeiträgen sowie von kantonalen Vorhaben, wenn sie aufgrund
-der Rechnungslegungsverordnung aktiviert werden müssen.
-2 Der interne Aufwand eines Vorhabens wird nicht in die Ausgabe
-eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von
-kantonalen Angestellten.
-3 Bei Darlehen ist deren Höhe massgebend.
-4 Die Ausgabenhöhe bei Bürgschaften und Garantieverpflichtungen bestimmt sich nach dem Höchstbetrag der Verpflichtung des Kantons.14
-§ 32. 1 Ausgaben für operatives Leasing werden als wiederkeh- Ausgaben
-für Leasing
-rend, jene für Finanzierungsleasing als einmalig behandelt.14
-2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
-§ 33. 1 In den Erläuterungen zur Ausgabenbewilligung werden Erläuterungen
-zur Ausgabendargestellt:
-bewilligung
-a. die Übereinstimmung mit den Richtlinien der Regierungspolitik
-und dem KEF,
-b. die beanspruchte Budgetposition,
-c. Angaben zur Nutzungsdauer,
-d. Kapitalfolgeaufwendungen und -erträge,
-e. betriebliche, personelle und indirekte Folgeaufwendungen und
--erträge.
-2 In den Erläuterungen zu einem Verpflichtungskredit des Kantonsrates wird zudem darauf hingewiesen, dass der Verpflichtungskredit
-der Zustimmung der Mehrheit aller Kantonsratsmitglieder bedarf.
-§ 34.24 1 Die Zuständigkeit für den Abschluss von Verträgen zur Vergabe
-Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
-2 Bei Bauten des Kantons bis 4 Mio. Franken ist die Baudirektion
-zuständig.
-3 Bei fondsfinanzierten Bauten bis 4 Mio. Franken ist die fondsverantwortliche Direktion zuständig.
-
-1. 1. 22 - 115
-
-9
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-Kreditkontrolle
-(§ 43 Abs. 2
-CRG)
-
-§ 35. Die zuständige Verwaltungseinheit führt für jede Ausgabenbewilligung eine Objektbuchhaltung mit den das Vorhaben betreffenden Ausgaben und Einnahmen.
-
-Kreditabrechnung (§ 43 Abs. 3
-CRG)
-
-§ 36. 1 In der Kreditabrechnung werden dargestellt:
-a. inwieweit die Ziele des Vorhabens erreicht werden konnten,
-b. die Höhe der bewilligten und der getätigten Ausgaben, einschliesslich Begründung einer Abweichung,
-c. die Massnahmen, die zur Einhaltung der Ausgabenbewilligung
-getroffen worden sind,
-d. die teuerungsbedingten Mehr- oder Minderausgaben, wenn die
-Ausgabenbewilligung eine Preisstandklausel enthält,
-e. die Verwendung der Reserven.
-2 Ausstehende Beträge von geringem Umfang können geschätzt
-werden.
-3 Für wiederkehrende Ausgaben wird mit der Ausgabenbewilligung
-der Abrechnungsrhythmus festgelegt.
-4 Für Ausgaben der Direktionen, die durch Unterzeichnung des
-Rechnungsbelegs durch die berechtigte Person bewilligt werden, ist
-keine Kreditabrechnung erforderlich.
-§ 37.15
-
-B.16 Ausgabenbewilligungen des Regierungsrates und der Direktionen
-Allgemeines
-
-§ 38.14 1 Für Ausgabenbewilligungen im Zuständigkeitsbereich des
-Regierungsrates gemäss § 36 lit. b CRG gelten §§ 38–43 CRG sinngemäss, sofern nachfolgend nichts anders geregelt wird.
-2 Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung entscheidet.17
-3 Über einen Zusatzkredit entscheidet das Organ, das für den
-Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV2, entscheidet der Kantonsrat abschliessend.
-4 Das Organ, das die Ausgabe bewilligt hat,
-a. entscheidet über ihre Kürzung oder Aufhebung, wenn die Ausgabenbewilligung nicht oder nur teilweise beansprucht wird,
-b. genehmigt die Abrechnung.
-
-10
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
-§ 39. Die Direktionen und die Staatskanzlei beschliessen über:
-Ausgabenkompetenzen
-a. neue oder gebundene einmalige Ausgaben bis 1 Mio. Franken,
-b. neue oder gebundene wiederkehrende Ausgaben bis jährlich
-Fr. 200 000,
-c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
-sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des
-kantonalen Kontenplans zu verbuchen sind,
-d. gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern
-sie aufgrund einer der im Anhang 2 aufgeführten Bestimmungen
-bewilligt werden.
-§ 40. 1 Ausgaben der Direktionen und der Staatskanzlei werden Formen der
-durch Verfügung der zuständigen Stelle oder durch Unterzeichnung Ausgabenbewilligung
-des Rechnungsbelegs durch die berechtigte Person bewilligt.
-2 Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
-
-4. Abschnitt: Zuständigkeiten
-§ 41. Die Finanzdirektion ist zuständig für
-Finanzdirektion
-a. den Erlass von Weisungen zu technischen Fragen im Zusammenhang mit dem Finanzcontrolling, den Ausgaben und ihrer Bewilligung sowie den Einnahmen,
-b. die Aufnahme von kurzfristigen Mitteln,
-c. die Aufnahme von langfristigen Mitteln im Rahmen der jährlichen
-Vorgaben des Regierungsrates.
-§ 42. Die Direktionen und die Staatskanzlei können ihre Kom- Delegation
-petenzen gemäss §§ 34, 39 und 47 im Sinne von § 66 Abs. 2 VOG RR3
-delegieren.
-§ 43. 1 Die Direktionen und die Staatskanzlei holen zu ihren An- Besondere
-trägen an den Regierungsrat mit einmaligen Ausgaben von mehr als Stellungnahme
-4 Mio. Franken oder mit wiederkehrenden Ausgaben von jährlich mehr
-als Fr. 400 000 vorgängig eine besondere Stellungnahme der Finanzdirektion ein, sofern die Ausgaben nicht im Budget oder im KEF eingestellt sind.24
-2 Die Finanzdirektion nimmt innerhalb von höchstens drei Wochen
-schriftlich Stellung. Sie kann die Stellungnahme im Einzelfall an die
-Finanzverwaltung delegieren.
-
-1. 1. 22 - 115
-
-11
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-3 Die Stellungnahme der Finanzdirektion wird den Antragsakten
-zum Geschäft beigelegt.
-4 In dringenden Fällen kann mit dem Einverständnis der Finanzdirektion auf die Einholung einer Stellungnahme verzichtet werden.
-Diese entfällt, wenn ein Mitberichtsverfahren durchgeführt wurde.
-
-Finanzvermögen
-a. Übertragung
-aus dem Verwaltungsvermögen
-(§ 58 Abs. 1 lit. c
-CRG)
-
-§ 44. 1 Die Direktionen und die Staatskanzlei beschliessen über
-die Übertragung nicht mehr benötigter Vermögenswerte des Verwaltungsvermögens bis 1 Mio. Franken ins Finanzvermögen sowie über
-deren Veräusserung.
-2 Der Vermögenswert wird zum Buchwert des Verwaltungsvermögens ins Finanzvermögen übertragen.
-
-b. Bauliche
-Massnahmen
-
-§ 45. 1 Die Zuständigkeit für die Bewilligung baulicher Massnahmen für Bauten des Finanzvermögens richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
-2 Die Bestimmungen des 3. Abschnitts über die Ausgaben gelten
-sinngemäss.
-
-c. Grundstücke
-
-§ 46. 1 Der Regierungsrat bezeichnet jährlich auf Antrag der Baudirektion die Grundstücke des Finanzvermögens, die veräussert werden können. Die Volkswirtschaftsdirektion liefert der Baudirektion
-die erforderlichen Angaben für Grundstücke des Strassenfonds.
-2 Die Baudirektion führt ein Mitberichtsverfahren durch.
-3 Für den Erwerb und die Veräusserung von Grundstücken bis 1 Mio.
-Franken ist die Baudirektion zuständig.20
-
-Prozesse und
-Vergleiche
-
-§ 47. 1 Der Regierungsrat entscheidet über14
-a. die Anhebung eines Prozesses, wenn der Streitwert mehr als 1 Mio.
-Franken beträgt,
-b. die Anerkennung einer Klage oder den Abschluss eines Vergleichs,
-wenn die Verpflichtung des Kantons mehr als 1 Mio. Franken beträgt.
-2 In den übrigen Fällen entscheiden die Direktionen oder die
-Staatskanzlei.
-
-Verträge über
-Einnahmen
-
-§ 48. 1 Sofern nicht anders geregelt, richtet sich die Zuständigkeit
-für den Abschluss von Verträgen, die zu Einnahmen führen, nach der
-Kompetenz zur Bewilligung von gebundenen Ausgaben.
-2 Bei Verträgen über die Einräumung von Baurechten wird der
-jährliche Baurechtszins als wiederkehrende Einnahme betrachtet.
-
-12
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
-§ 49. 1 Die Finanzdirektion ist zuständig für die Annahme von Erbschaften und
-Zuwendungen
-Erbschaften, wenn der Kanton gesetzlicher Erbe ist.
-Dritter
-2 Über die Annahme anderer Erbschaften und von Zuwendungen
-Dritter entscheidet der Regierungsrat auf Antrag der Finanzdirektion,
-wenn
-a.14 die Erbschaft oder Zuwendung zu Verpflichtungen des Kantons
-führt,
-b. der Verwendungszweck noch zu bestimmen oder zu präzisieren
-ist oder
-c. dem Kanton Liegenschaften zukommen.
-3 In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
-
-5. Abschnitt: Andere Behörden und Organisationen
-§ 50. 1 Bei Behörden und Organisationen, die gemäss Spezialgesetzgebung dem CRG unterstellt sind, werden die Planung im KEF
-und die Berichterstattung im Geschäftsbericht gemäss den für die
-Leistungsgruppen geltenden Vorgaben dargestellt. Die Eingaben der
-Behörden und Organisationen werden unverändert übernommen, ausgenommen die Anträge zu den Staatsbeiträgen an die Behörden und
-Organisationen.
-2 Die selbstständigen Anstalten weisen im KEF die Finanzen aller
-Geschäftsfälle gesamthaft und den Staatsbeitrag als Teil des Ertrags
-gesondert aus. Die Budgetkredite des Leistungsgruppenbudgets umfassen die Finanzen der Geschäftsfälle, die mit Staatsbeiträgen finanziert werden; in der Leistungsgruppenrechnung werden die Finanzen
-aller Geschäftsfälle abgerechnet.
-3 Die selbstständigen Anstalten legen dem Kantonsrat mit dem
-Geschäftsbericht einen Antrag zur Verwendung des Gewinns oder zur
-Deckung des Verlustes vor. Es werden keine Rücklagen gebildet.
-4 Die Ausgabenbewilligung des obersten Organs der Behörden
-und Organisationen entspricht derjenigen des Regierungsrates. Das
-oberste Organ kann seine Kompetenzen an unterstellte Einheiten delegieren.
-5 Abweichende Regelungen in der Spezialgesetzgebung bleiben vorbehalten.
-
-1. 1. 22 - 115
-
-13
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-6. Abschnitt: Übergangs- und Schlussbestimmungen
-Übergangsbestimmung
-
-§ 51. Für die Berechnung des mittelfristigen Ausgleichs der Erfolgsrechnung werden für die Jahre vor 2009 die vom Kantonsrat genehmigten Rechnungsergebnisse verwendet.
-§ 52. Diese Verordnung tritt am 1. April 2008 in Kraft.
-
-Inkrafttreten
-
-1
-
-OS 63, 115; Begründung siehe ABl 2008, 432.
-LS 101.
-3 LS 172.11.
-4 LS 611.
-5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In
-Kraft seit 1. Januar 2011.
-6 Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063).
-In Kraft seit 1. März 2011.
-7 Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In
-Kraft seit 1. Januar 2012.
-8 Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In
-Kraft seit 1. Januar 2012.
-9 Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05).
-In Kraft seit 1. Januar 2013.
-10 Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28).
-In Kraft seit 1. Januar 2013.
-11 Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In
-Kraft seit 1. Januar 2013.
-12 Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22).
-In Kraft seit 1. Januar 2014.
-13 Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22).
-In Kraft seit 1. Januar 2014.
-14 Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft
-seit 1. Januar 2017.
-15 Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In
-Kraft seit 1. Januar 2017.
-16 Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08).
-In Kraft seit 1. Januar 2017.
-17 Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In
-Kraft seit 1. August 2017.
-18 Aufgehoben durch RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In
-Kraft seit 1. August 2017.
-2
-
-14
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
-19
-
-Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In
-Kraft seit 1. April 2018.
-20 Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft
-seit 1. Januar 2019 (ABl 2019-02-01).
-21 Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft
-seit 1. April 2020.
-22 Fassung gemäss RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In Kraft
-seit 1. Januar 2021.
-23 Aufgehoben durch RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In
-Kraft seit 1. Januar 2021.
-24 Fassung gemäss RRB vom 30. Juni 2021 (OS 76, 375; ABl 2021-07-09). In Kraft
-seit 1. Januar 2022.
-25 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 654; ABl 2021-10-29). In
-Kraft seit 1. Januar 2022.
-26 Fassung gemäss RRB vom 9. März 2022 (OS 77, 238; ABl 2022-03-25). In Kraft
-seit 1. Juni 2022.
-1. 1. 22 - 115
-
-15
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-Anhang 1
-Konten des kantonalen Kontenplans gemäss § 39 lit. c14
-Kontonummer
-
-Kontobezeichnung
-
-3100
-3101
-3102
-3103
-3105
-3106
-312
-3130
-
-Büromaterial
-Betriebs-, Verbrauchsmaterial
-Drucksachen, Publikationen
-Fachliteratur, Zeitschriften
-Lebensmittel
-Medizinisches Material
-Ver- und Entsorgung
-Dienstleistungen Dritter (ohne Arbeitsleistungen
-Dritter wie Dienstleistungsaufträge, Werkaufträge
-usw.)
-Informatik-Nutzungsaufwand
-Sach- und Vermögensversicherungsprämien
-Dienstleistungsaufwand für Personen in Obhut
-Honorare privatärztlicher Tätigkeit
-Steuern und Abgaben
-Unterhalt von Anlagen
-Entschädigungen an Gemeinwesen
-Durchlaufende Beiträge
-Interne Verrechnungen
-Durchlaufende Investitionsbeiträge
-
-3133
-3134
-3135
-3136
-3137
-315
-361
-37
-39
-57
-
-16
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-Anhang 217
+# 1. Abschnitt: Allgemeine Bestimmungen
+
+###### § 1 Gegenstand
+
+Diese Verordnung regelt das Finanzcontrolling sowie die Ausgaben und ihre Bewilligung gemäss § 1 Abs. 1 lit. a und b CRG.
+
+###### § 2 Geltungsbereich
+
+Diese Verordnung gilt für den Regierungsrat, die kantonale Verwaltung sowie für andere Behörden und Organisationen, soweit sie gemäss Spezialgesetzgebung dem CRG unterstellt sind.
+
+# 2. Abschnitt: Controlling
+
+## A. Finanzcontrolling
+
+###### § 3[^3] Haushaltsgleichgewicht (§ 4 CRG)
+
+<sup>1</sup> Die Mittelfristigkeit gemäss § 4 Abs. 1 CRG umfasst einen Zeitraum von acht Jahren.
+
+<sup>2</sup> Die Finanzdirektion unterstützt den Regierungsrat bei der Entwicklung von Entlastungsprogrammen gemäss § 4 Abs. 2 CRG und berichtet über deren Umsetzung.
+
+###### § 4 Aspekte des Finanzcontrollings (§ 7 lit. b CRG)
+
+Das Finanzcontrolling erfolgt insbesondere unter den Aspekten
+
+- a. der Einhaltung des Haushaltsgleichgewichts,
+- b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
+- c. des Erhalts der kantonalen Vermögenswerte,
+- d. der finanziellen Risiken gemäss § 14 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 18. Juli 2007 (VOG RR)[^4].
+
+## B. Versicherung von finanziellen Risiken
+
+###### § 5 Versicherung von finanziellen Risiken (§ 7 lit. f CRG)
+
+<sup>1</sup> Der Kanton trägt seine Risiken grundsätzlich selbst. Versicherungen werden nur in Ausnahmefällen abgeschlossen.
+
+<sup>2</sup> Für die Regelung des internen Schadensausgleichs und den Abschluss von Versicherungen ist die Finanzdirektion zuständig.
+
+## C. Konsolidierter Entwicklungs- und Finanzplan (KEF)
+
+###### § 6 Projekte (§ 10 Abs. 1 lit. d CRG)
+
+<sup>1</sup> Projekte werden im KEF dargestellt, wenn sie:
+
+- a. mit den Legislaturzielen des Regierungsrates, einer Direktion oder der Staatskanzlei zusammenhängen,
+- b. sich erheblich auf den Staatshaushalt auswirken oder
+- c. politisch bedeutsam sind.
+
+<sup>2</sup> Darzustellen sind:
+
+- a. die mit dem Projekt angestrebten Wirkungen und Leistungen, einschliesslich Beurteilungskriterien,
+- b. die wichtigsten zukünftigen Meilensteine des Projektes,
+- c. die für die Durchführung des Projektes benötigten finanziellen Mittel,
+- d. die Auswirkungen auf den Staatshaushalt nach der Projektrealisierung.
+
+###### § 7 Leistungsgruppen und Indikatoren (§ 12 CRG)
+
+<sup>1</sup> Für die wichtigsten Aufgaben einer Leistungsgruppe werden Indikatoren bestimmt.
+
+<sup>2</sup> Für jeden Indikatorenwert ist anzugeben, ob es sich um einen Zielwert (Höchst- oder Mindestwert) oder eine Prognose handelt.
+
+###### § 8 Verfahren für den KEF (§ 13 CRG)
+
+<sup>1</sup> Der Regierungsrat erlässt auf Antrag der Finanzdirektion Richtlinien für die Erarbeitung des KEF.
+
+<sup>2</sup> Die Finanzdirektion koordiniert die Erstellung des KEF.
+
+<sup>3</sup> ...[^5]
+
+## D. Budget
+
+###### § 9 Budgetentwurf (§ 14 Abs. 2 CRG)
+
+<sup>1</sup> Der Budgetentwurf ist Teil des KEF.
+
+<sup>2</sup> Der Regierungsrat unterbreitet dem Kantonsrat zusammen mit den Budgetkrediten gemäss § 15 Abs. 1 CRG Leistungsindikatoren mit Zielwerten.
+
+###### § 10 Fehlender Budgetbeschluss (§ 19 Abs. 2 CRG)
+
+Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
+
+- a. Personalausgaben für die bestehenden Anstellungen und für die Wiederbesetzung vakanter Stellen, einschliesslich Ausgaben für den Teuerungsausgleich, den Stufenaufstieg und Beförderungen,
+- b. Ausgaben, für die aufgrund von § 22 Abs. 1 lit. a–d CRG eine Kreditüberschreitung bewilligt werden könnte,
+- c. Ausgaben für laufende Projekte,
+- d. Ausgaben zufolge Verwendung eines Verpflichtungskredites gemäss § 36 lit. a CRG,
+- e. weitere Ausgaben, wenn ohne ihre Tätigung gegen den Grundsatz der wirtschaftlichen Haushaltsführung oder den Grundsatz von Treu und Glauben verstossen würde.
+
+###### § 11 Budgetbindung (§ 20 CRG)
+
+<sup>1</sup> Minderertrag und Mehraufwand sowie höhere Investitionsausgaben sind grundsätzlich innerhalb eines Budgetkredits zu kompensieren.
+
+<sup>2</sup> Sind zur Einhaltung des Budgetkredits Leistungskürzungen nötig, weist der Regierungsrat diese im Zwischenbericht und im Geschäftsbericht aus. In bedeutenden Fällen informieren die Direktionen oder die Staatskanzlei den Regierungsrat sofort.
+
+###### § 12 Nachtragskredite (§ 21 CRG) – a. Inhalt
+
+<sup>1</sup> Der Antrag für einen Nachtragskredit stellt dar:
+
+- a. die Ursachen des erhöhten Kreditbedarfs,
+- b. die geprüften und die vorgenommenen Kompensationen,
+- c. Veränderungen bei den Leistungen.
+
+<sup>2</sup> Der Nachtragskredit erhöht den Budgetkredit.
+
+<sup>3</sup> Ist für ein Vorhaben, für das ein Nachtragskredit beantragt wird, ein Verpflichtungskredit notwendig, so muss dieser spätestens mit dem Nachtragskredit dem Kantonsrat beantragt werden.
+
+<sup>4</sup> Der Regierungsrat beschliesst Ausgaben im Zusammenhang mit Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im Zeitpunkt des Nachtragskreditsantrages.
+
+<sup>5</sup> Reicht ein Budgetkredit der Erfolgsrechnung nicht aus, weil Erträge tiefer als budgetiert ausfallen, ist kein Nachtragskredit erforderlich.
+
+###### § 13[^6] Nachtragskredite (§ 21 CRG) – b. Verfahren
+
+<sup>1</sup> Der Regierungsrat beantragt dem Kantonsrat Nachtragskredite grundsätzlich mit zwei Sammelvorlagen.
+
+<sup>2</sup> Die Meldungen für die Sammelvorlagen sind der Finanzdirektion einzureichen. Der Regierungsrat legt den Termin durch Beschluss fest.
+
+###### § 14 Kreditüberschreitungen, Bewilligung (§ 22 CRG)
+
+<sup>1</sup> Der Antrag für die Bewilligung einer Kreditüberschreitung stellt dar:
+
+- a. die Ursachen der Kreditüberschreitung,
+- b. die geprüften und die vorgenommenen Kompensationen,
+- c. Veränderungen bei den Leistungen.
+
+<sup>2</sup> Zuständig für die Bewilligung einer Kreditüberschreitung ist die Direktionsvorsteherin oder der Direktionsvorsteher bzw. die Staatsschreiberin oder der Staatsschreiber.
+
+<sup>3</sup> Bewilligte Kreditüberschreitungen werden im Rahmen der Zwischenberichterstattung und des Geschäftsberichts der Finanzdirektion gemeldet.
+
+<sup>4</sup> Sie erhöhen den Budgetkredit nicht.
+
+<sup>5</sup> Wenn ein Budgetkredit der Erfolgsrechnung nicht ausreicht, weil Erträge tiefer ausfallen als budgetiert, ist keine Kreditüberschreitung zu bewilligen.
+
+## E. Rücklagen und Kreditübertragung
+
+###### § 15 Rücklagen (§§ 23 und 24 CRG) – a. Antrag
+
+<sup>1</sup> Die Direktionen und die Staatskanzlei unterbreiten der Finanzdirektion Begehren auf Bildung von Rücklagen für die Leistungsgruppen ihres Zuständigkeitsbereichs.
+
+<sup>2</sup> Die Finanzdirektion stellt dem Regierungsrat im Rahmen des Rechnungsabschlusses Antrag. Sie stellt Abweichungen von den Begehren der Direktionen und der Staatskanzlei dar und begründet sie.
+
+###### § 16 b. Begrenzung und Auflösung
+
+<sup>1</sup> Die Bildung neuer Rücklagen darf jährlich 2% des Lohnaufwands gemäss Rechnung der Leistungsgruppe nicht übersteigen. Rücklagen dürfen bis höchstens 5% dieses Lohnaufwands gebildet werden.[^3]
+
+<sup>2</sup> Schliesst eine Leistungsgruppe schlechter ab als budgetiert, kann der Regierungsrat einen angemessenen Teil der bestehenden Rücklagen auflösen.
+
+###### § 17 c. Verwendung
+
+<sup>1</sup> Rücklagen können für Vorhaben verwendet werden, die mit den Leistungen der Leistungsgruppe zusammenhängen.
+
+<sup>2</sup> Einmalzulagen an Mitarbeitende sind nicht zulässig.
+
+<sup>3</sup> Werden Rücklagen für Vorhaben mit Investitionscharakter verwendet, ist dies der Finanzverwaltung zu melden.
+
+<sup>4</sup> Werden Rücklagen verwendet, darf der Budgetkredit im betreffenden Umfang überschritten werden. Die Überschreitung wird im Geschäftsbericht ausgewiesen.
+
+###### § 18 d. Zuständigkeiten
+
+<sup>1</sup> Für die Verwendung von Rücklagen gelten die ordentlichen Ausgabenkompetenzen.
+
+<sup>2</sup> Die Direktionen und die Staatskanzlei informieren den Regierungsrat über die Verwendung von Rücklagen im Rahmen der Berichterstattung für den Geschäftsbericht.
+
+###### § 19 e. Ausserordentliche Rücklagen
+
+<sup>1</sup> Ausserordentliche Rücklagen können in folgenden Leistungsgruppen gebildet werden:
+
+- a. Aufsicht und Bewilligungen im Gesundheitswesen,
+- b. Somatische Akutversorgung und Rehabilitation,
+- c. Psychiatrische Versorgung,
+- d. Bezirksgerichte.
+
+<sup>2</sup> Die §§ 15–18 gelten sinngemäss.
+
+###### § 20 Kreditübertragung (§ 25 CRG) – a. Voraussetzungen
+
+<sup>1</sup> Eine Kreditübertragung ist höchstens im Umfang der Differenz zwischen Budgetkredit und Rechnung der Leistungsgruppe zulässig.
+
+<sup>2</sup> Kreditübertragungen unter Fr. 50 000 je Vorhaben sind nur zulässig, sofern der Budgetkredit der Leistungsgruppe des Folgejahres nicht höher ist als Fr. 100 000.
+
+###### § 21 b. Bewilligung
+
+<sup>1</sup> Die Direktionen und die Staatskanzlei unterbreiten der Finanzdirektion Begehren auf Übertragung nicht beanspruchter Mittel auf die neue Rechnung. Die Finanzdirektion stellt dem Regierungsrat im Rahmen des Rechnungsabschlusses Antrag.
+
+<sup>2</sup> Der Antrag für die Bewilligung von Kreditübertragungen stellt dar:
+
+- a. die Ursachen der Verzögerung der Vorhaben,
+- b. die Höhe der beantragten Kreditübertragungen,
+- c. die Differenz zwischen den Budgetkrediten gemäss Leistungsgruppenbudget und gemäss Leistungsgruppenrechnung,
+- d. Abweichungen gegenüber den Begehren der Direktionen und der Staatskanzlei sowie die Begründung dieser Abweichungen.
+
+<sup>3</sup> Der Budgetkredit des Folgejahres einer Leistungsgruppe erhöht sich im Umfang der Kreditübertragung.
+
+<sup>4</sup> Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut eine Kreditübertragung zu beantragen.
+
+## F. Berichterstattung
+
+###### § 22[^6] Zwischenbericht (§ 26 Abs. 1 CRG)
+
+<sup>1</sup> Im Zwischenbericht stellt der Regierungsrat das voraussichtliche Ergebnis der konsolidierten Erfolgsrechnung und der Investitionsrechnung dar. Bedeutende Abweichungen gegenüber dem Budget werden begründet.
+
+<sup>2</sup> Die Meldungen zum Zwischenbericht sind der Finanzdirektion einzureichen. Der Regierungsrat legt den Termin durch Beschluss fest.
+
+###### § 23[^7]
+
+###### § 24 Geschäftsbericht (§ 27 CRG)
+
+<sup>1</sup> Im Bericht über seine Geschäftstätigkeit gemäss § 27 Abs. 2 lit. a CRG stellt der Regierungsrat je für den Kanton, die Direktionen und die Staatskanzlei sowie die Leistungsgruppen insbesondere dar:
+
+- a. die Hauptereignisse des vergangenen Jahres,
+- b. die Umsetzung der Ziele,
+- c. die finanzielle Entwicklung,
+- d. die Entwicklung der Indikatorenwerte der Leistungsgruppen,
+- e. die wichtigsten Projekte.
+
+<sup>2</sup> Zur Abrechnung der Ergebnisse der Leistungsgruppen gemäss § 27 Abs. 2 lit. b CRG werden je Leistungsgruppe einander gegenübergestellt:
+
+- a. die Budgetkredite, korrigiert um Nachtragskredite und um Kreditübertragungen aus dem Vorjahr, sowie die vom Kantonsrat beschlossenen Indikatorenwerte,
+- b. die entsprechenden Rechnungswerte.
+
+<sup>3</sup> Abweichungen der Werte gemäss Abs. 2 werden ausgewiesen und begründet.
+
+## G. Kosten-Leistungs-Rechnung
+
+###### § 25[^8] Kosten-Leistungs-Rechnung (§ 28 CRG)
+
+<sup>1</sup> Die Kosten-Leistungs-Rechnung wird im Sinne einer Leistungserfassung mit Aufwandausweis (LEA) als Ist-Rechnung geführt. Die Ergebnisse werden für das vergangene Jahr nach dem Rechnungsabschluss bereitgestellt.
+
+<sup>2</sup> Die LEA hat folgenden Mindestanforderungen zu genügen:
+
+- a. Den Leistungen werden jene Aufwendungen und Erträge zugeordnet, die unmittelbar im Rahmen ihrer Erbringung anfallen.
+- b. Die nicht direkt den Leistungen zuordenbaren Aufwendungen und Erträge werden summarisch ausgewiesen.
+
+<sup>3</sup> Die Anwendung von Branchenstandards ist erlaubt. Sofern sie den Mindestanforderungen der LEA nicht genügen, bewilligt der Regierungsrat auf Antrag der Finanzdirektion ihre Anwendung.
+
+<sup>4</sup> Für Leistungsgruppen gemäss § 12 Abs. 2 CRG muss keine LEA geführt werden.
+
+###### § 26 Interne Verrechnungen und Umlagen (§ 29 CRG)
+
+<sup>1</sup> Für Aufwand und Ertrag von Leistungen, die sich nicht direkt den Leistungsbezügern zuordnen lassen, legt der Regierungsrat mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest.
+
+<sup>2</sup> Die Verrechnung der übrigen intern erbrachten Leistungen regeln Leistungserbringer und -bezüger miteinander.
+
+## H. Verzinsung
+
+###### § 27 Interne Zinsen
+
+<sup>1</sup> Die folgenden Bilanzpositionen werden intern verzinst:
+
+- a. das Verwaltungsvermögen, einschliesslich aktivierte und passivierte Investitionsbeiträge,
+- b. die Sachanlagen des Finanzvermögens, ausgenommen jene der Legate und Stiftungen ohne Rechtspersönlichkeit,
+- c. [^3] Verpflichtungen und Vorschüsse der Fonds im Eigenkapital.
+
+<sup>2</sup> Darlehen und Beteiligungen des Verwaltungsvermögens, die in der Finanzdirektion bilanziert sind, werden intern nicht verzinst.
+
+<sup>3</sup> Der Regierungsrat legt den Zinssatz für die interne Verzinsung mit den Richtlinien für die Erarbeitung des KEF fest. Der Zinssatz beruht auf den Kosten des langfristigen Fremdkapitals für Neuaufnahmen und den durchschnittlichen Fremdkapitalkosten des Kantons.
+
+<sup>4</sup> Die Finanzdirektion kann Fonds, die sich in Auflösung befinden, von der Verzinsung ausnehmen.
+
+<sup>5</sup> Die selbstständigen Anstalten des Gesundheitswesens sind von der internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.[^9]
+
+###### § 28[^3] Andere Zinsen
+
+Die Verzinsung von Kontokorrenten für Dritte, Fonds im Fremdkapital sowie der liquiden Mittel der Bestandeskonten der Legate und Stiftungen ohne Rechtspersönlichkeit richtet sich nach der Weisung der Finanzdirektion. Diese bezeichnet die zu verzinsenden Konten.
+
+# 3. Abschnitt: Ausgaben
+
+## A. Allgemeines
+
+###### § 29 Begriffe (§ 34 CRG)
+
+<sup>1</sup> Als Ausgaben im Sinne von § 34 CRG gelten insbesondere:
+
+- a. Umwandlungen von Finanz- in Verwaltungsvermögen,
+- b. Staatsbeiträge,
+- c. Darlehen,
+- d. Bürgschaften und Garantieverpflichtungen,
+- e. Einnahmenverzichte.
+
+<sup>2</sup> Umschichtungen innerhalb des Finanzvermögens sowie Zahlungen zur Tilgung von Schulden sind keine Ausgaben.
+
+###### § 30 Grundsatz der Einheit
+
+<sup>1</sup> Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzuholen.
+
+<sup>2</sup> Neue und gebundene Ausgaben für das gleiche Vorhaben werden getrennt bewilligt.
+
+<sup>3</sup> Ist dasselbe Organ für neue und gebundene Ausgaben zuständig, werden die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung zu den übrigen Ausgaben und stellt gleichzeitig Antrag zur Bewilligung dieser Ausgaben.
+
+###### § 31 Bestimmung der Ausgabenhöhe
+
+<sup>1</sup> In die Ausgabe werden eingerechnet:
+
+- a. alle nach der Beschlussfassung zum geplanten Vorhaben anfallenden Aufwendungen, insbesondere:
+  - 1. Landerwerb,
+  - 2. Umwandlung von Finanz- in Verwaltungsvermögen,
+  - 3. Baukosten einschliesslich Kosten für Provisorien,
+  - 4. Rückbauten bei Mietverhältnissen,
+  - 5. die für den sachgemässen Gebrauch erforderlichen Ausstattungen,
+  - 6. Reserven für Unvorgesehenes; diese sind besonders auszuweisen,
+  - 7. Steuern und Abgaben.
+- b. vor der Beschlussfassung anfallende Aufwendungen von Investitionsbeiträgen sowie von kantonalen Vorhaben, wenn sie aufgrund der Rechnungslegungsverordnung aktiviert werden müssen.
+
+<sup>2</sup> Der interne Aufwand eines Vorhabens wird nicht in die Ausgabe eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von kantonalen Angestellten.
+
+<sup>3</sup> Bei Darlehen ist deren Höhe massgebend.
+
+<sup>4</sup> Die Ausgabenhöhe bei Bürgschaften und Garantieverpflichtungen bestimmt sich nach dem Höchstbetrag der Verpflichtung des Kantons.[^3]
+
+###### § 32 Ausgaben für Leasing
+
+<sup>1</sup> Ausgaben für operatives Leasing werden als wiederkehrend, jene für Finanzierungsleasing als einmalig behandelt.[^3]
+
+<sup>2</sup> Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
+
+###### § 33 Erläuterungen zur Ausgabenbewilligung
+
+<sup>1</sup> In den Erläuterungen zur Ausgabenbewilligung werden dargestellt:
+
+- a. die Übereinstimmung mit den Richtlinien der Regierungspolitik und dem KEF,
+- b. die beanspruchte Budgetposition,
+- c. Angaben zur Nutzungsdauer,
+- d. Kapitalfolgeaufwendungen und -erträge,
+- e. betriebliche, personelle und indirekte Folgeaufwendungen und -erträge.
+
+<sup>2</sup> In den Erläuterungen zu einem Verpflichtungskredit des Kantonsrates wird zudem darauf hingewiesen, dass der Verpflichtungskredit der Zustimmung der Mehrheit aller Kantonsratsmitglieder bedarf.
+
+###### § 34[^10] Vergabe
+
+<sup>1</sup> Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
+
+<sup>2</sup> Bei Bauten des Kantons bis 4 Mio. Franken ist die Baudirektion zuständig.
+
+<sup>3</sup> Bei fondsfinanzierten Bauten bis 4 Mio. Franken ist die fondsverantwortliche Direktion zuständig.
+
+###### § 35 Kreditkontrolle (§ 43 Abs. 2 CRG)
+
+Die zuständige Verwaltungseinheit führt für jede Ausgabenbewilligung eine Objektbuchhaltung mit den das Vorhaben betreffenden Ausgaben und Einnahmen.
+
+###### § 36 Kreditabrechnung (§ 43 Abs. 3 CRG)
+
+<sup>1</sup> In der Kreditabrechnung werden dargestellt:
+
+- a. inwieweit die Ziele des Vorhabens erreicht werden konnten,
+- b. die Höhe der bewilligten und der getätigten Ausgaben, einschliesslich Begründung einer Abweichung,
+- c. die Massnahmen, die zur Einhaltung der Ausgabenbewilligung getroffen worden sind,
+- d. die teuerungsbedingten Mehr- oder Minderausgaben, wenn die Ausgabenbewilligung eine Preisstandklausel enthält,
+- e. die Verwendung der Reserven.
+
+<sup>2</sup> Ausstehende Beträge von geringem Umfang können geschätzt werden.
+
+<sup>3</sup> Für wiederkehrende Ausgaben wird mit der Ausgabenbewilligung der Abrechnungsrhythmus festgelegt.
+
+<sup>4</sup> Für Ausgaben der Direktionen, die durch Unterzeichnung des Rechnungsbelegs durch die berechtigte Person bewilligt werden, ist keine Kreditabrechnung erforderlich.
+
+###### § 37[^11]
+
+## B.[^12] Ausgabenbewilligungen des Regierungsrates und der Direktionen
+
+###### § 38[^3] Allgemeines
+
+<sup>1</sup> Für Ausgabenbewilligungen im Zuständigkeitsbereich des Regierungsrates gemäss § 36 lit. b CRG gelten §§ 38–43 CRG sinngemäss, sofern nachfolgend nichts anders geregelt wird.
+
+<sup>2</sup> Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung entscheidet.[^13]
+
+<sup>3</sup> Über einen Zusatzkredit entscheidet das Organ, das für den Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV[^14], entscheidet der Kantonsrat abschliessend.
+
+<sup>4</sup> Das Organ, das die Ausgabe bewilligt hat,
+
+- a. entscheidet über ihre Kürzung oder Aufhebung, wenn die Ausgabenbewilligung nicht oder nur teilweise beansprucht wird,
+- b. genehmigt die Abrechnung.
+
+###### § 39 Ausgabenkompetenzen
+
+Die Direktionen und die Staatskanzlei beschliessen über:
+
+- a. neue oder gebundene einmalige Ausgaben bis 1 Mio. Franken,
+- b. neue oder gebundene wiederkehrende Ausgaben bis jährlich Fr. 200 000,
+- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
+- d. gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern sie aufgrund einer der im Anhang 2 aufgeführten Bestimmungen bewilligt werden.
+
+###### § 40 Formen der Ausgabenbewilligung
+
+<sup>1</sup> Ausgaben der Direktionen und der Staatskanzlei werden durch Verfügung der zuständigen Stelle oder durch Unterzeichnung des Rechnungsbelegs durch die berechtigte Person bewilligt.
+
+<sup>2</sup> Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
+
+# 4. Abschnitt: Zuständigkeiten
+
+###### § 41 Finanzdirektion
+
+Die Finanzdirektion ist zuständig für
+
+- a. den Erlass von Weisungen zu technischen Fragen im Zusammenhang mit dem Finanzcontrolling, den Ausgaben und ihrer Bewilligung sowie den Einnahmen,
+- b. die Aufnahme von kurzfristigen Mitteln,
+- c. die Aufnahme von langfristigen Mitteln im Rahmen der jährlichen Vorgaben des Regierungsrates.
+
+###### § 42 Delegation
+
+Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 39 und 47 im Sinne von § 66 Abs. 2 VOG RR[^4] delegieren.
+
+###### § 43 Besondere Stellungnahme
+
+<sup>1</sup> Die Direktionen und die Staatskanzlei holen zu ihren Anträgen an den Regierungsrat mit einmaligen Ausgaben von mehr als 4 Mio. Franken oder mit wiederkehrenden Ausgaben von jährlich mehr als Fr. 400 000 vorgängig eine besondere Stellungnahme der Finanzdirektion ein, sofern die Ausgaben nicht im Budget oder im KEF eingestellt sind.[^10]
+
+<sup>2</sup> Die Finanzdirektion nimmt innerhalb von höchstens drei Wochen schriftlich Stellung. Sie kann die Stellungnahme im Einzelfall an die Finanzverwaltung delegieren.
+
+<sup>3</sup> Die Stellungnahme der Finanzdirektion wird den Antragsakten zum Geschäft beigelegt.
+
+<sup>4</sup> In dringenden Fällen kann mit dem Einverständnis der Finanzdirektion auf die Einholung einer Stellungnahme verzichtet werden. Diese entfällt, wenn ein Mitberichtsverfahren durchgeführt wurde.
+
+###### § 44 Finanzvermögen – a. Übertragung aus dem Verwaltungsvermögen (§ 58 Abs. 1 lit. c CRG)
+
+<sup>1</sup> Die Direktionen und die Staatskanzlei beschliessen über die Übertragung nicht mehr benötigter Vermögenswerte des Verwaltungsvermögens bis 1 Mio. Franken ins Finanzvermögen sowie über deren Veräusserung.
+
+<sup>2</sup> Der Vermögenswert wird zum Buchwert des Verwaltungsvermögens ins Finanzvermögen übertragen.
+
+###### § 45 b. Bauliche Massnahmen
+
+<sup>1</sup> Die Zuständigkeit für die Bewilligung baulicher Massnahmen für Bauten des Finanzvermögens richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
+
+<sup>2</sup> Die Bestimmungen des 3. Abschnitts über die Ausgaben gelten sinngemäss.
+
+###### § 46 c. Grundstücke
+
+<sup>1</sup> Der Regierungsrat bezeichnet jährlich auf Antrag der Baudirektion die Grundstücke des Finanzvermögens, die veräussert werden können. Die Volkswirtschaftsdirektion liefert der Baudirektion die erforderlichen Angaben für Grundstücke des Strassenfonds.
+
+<sup>2</sup> Die Baudirektion führt ein Mitberichtsverfahren durch.
+
+<sup>3</sup> Für den Erwerb und die Veräusserung von Grundstücken bis 1 Mio. Franken ist die Baudirektion zuständig.[^15]
+
+###### § 47 Prozesse und Vergleiche
+
+<sup>1</sup> Der Regierungsrat entscheidet über[^3]
+
+- a. die Anhebung eines Prozesses, wenn der Streitwert mehr als 1 Mio. Franken beträgt,
+- b. die Anerkennung einer Klage oder den Abschluss eines Vergleichs, wenn die Verpflichtung des Kantons mehr als 1 Mio. Franken beträgt.
+
+<sup>2</sup> In den übrigen Fällen entscheiden die Direktionen oder die Staatskanzlei.
+
+###### § 48 Verträge über Einnahmen
+
+<sup>1</sup> Sofern nicht anders geregelt, richtet sich die Zuständigkeit für den Abschluss von Verträgen, die zu Einnahmen führen, nach der Kompetenz zur Bewilligung von gebundenen Ausgaben.
+
+<sup>2</sup> Bei Verträgen über die Einräumung von Baurechten wird der jährliche Baurechtszins als wiederkehrende Einnahme betrachtet.
+
+###### § 49 Erbschaften und Zuwendungen Dritter
+
+<sup>1</sup> Die Finanzdirektion ist zuständig für die Annahme von Erbschaften, wenn der Kanton gesetzlicher Erbe ist.
+
+<sup>2</sup> Über die Annahme anderer Erbschaften und von Zuwendungen Dritter entscheidet der Regierungsrat auf Antrag der Finanzdirektion, wenn
+
+- a. [^3] die Erbschaft oder Zuwendung zu Verpflichtungen des Kantons führt,
+- b. der Verwendungszweck noch zu bestimmen oder zu präzisieren ist oder
+- c. dem Kanton Liegenschaften zukommen.
+
+<sup>3</sup> In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
+
+# 5. Abschnitt: Andere Behörden und Organisationen
+
+###### § 50
+
+<sup>1</sup> Bei Behörden und Organisationen, die gemäss Spezialgesetzgebung dem CRG unterstellt sind, werden die Planung im KEF und die Berichterstattung im Geschäftsbericht gemäss den für die Leistungsgruppen geltenden Vorgaben dargestellt. Die Eingaben der Behörden und Organisationen werden unverändert übernommen, ausgenommen die Anträge zu den Staatsbeiträgen an die Behörden und Organisationen.
+
+<sup>2</sup> Die selbstständigen Anstalten weisen im KEF die Finanzen aller Geschäftsfälle gesamthaft und den Staatsbeitrag als Teil des Ertrags gesondert aus. Die Budgetkredite des Leistungsgruppenbudgets umfassen die Finanzen der Geschäftsfälle, die mit Staatsbeiträgen finanziert werden; in der Leistungsgruppenrechnung werden die Finanzen aller Geschäftsfälle abgerechnet.
+
+<sup>3</sup> Die selbstständigen Anstalten legen dem Kantonsrat mit dem Geschäftsbericht einen Antrag zur Verwendung des Gewinns oder zur Deckung des Verlustes vor. Es werden keine Rücklagen gebildet.
+
+<sup>4</sup> Die Ausgabenbewilligung des obersten Organs der Behörden und Organisationen entspricht derjenigen des Regierungsrates. Das oberste Organ kann seine Kompetenzen an unterstellte Einheiten delegieren.
+
+<sup>5</sup> Abweichende Regelungen in der Spezialgesetzgebung bleiben vorbehalten.
+
+# 6. Abschnitt: Übergangs- und Schlussbestimmungen
+
+###### § 51 Übergangsbestimmung
+
+Für die Berechnung des mittelfristigen Ausgleichs der Erfolgsrechnung werden für die Jahre vor 2009 die vom Kantonsrat genehmigten Rechnungsergebnisse verwendet.
+
+###### § 52 Inkrafttreten
+
+Diese Verordnung tritt am 1. April 2008 in Kraft.
+
+# Anhang 1
+
+Konten des kantonalen Kontenplans gemäss § 39 lit. c[^3]
+
+| Kontonummer | Kontobezeichnung |
+|---|---|
+| 3100 | Büromaterial |
+| 3101 | Betriebs-, Verbrauchsmaterial |
+| 3102 | Drucksachen, Publikationen |
+| 3103 | Fachliteratur, Zeitschriften |
+| 3105 | Lebensmittel |
+| 3106 | Medizinisches Material |
+| 312 | Ver- und Entsorgung |
+| 3130 | Dienstleistungen Dritter (ohne Arbeitsleistungen Dritter wie Dienstleistungsaufträge, Werkaufträge usw.) |
+| 3133 | Informatik-Nutzungsaufwand |
+| 3134 | Sach- und Vermögensversicherungsprämien |
+| 3135 | Dienstleistungsaufwand für Personen in Obhut |
+| 3136 | Honorare privatärztlicher Tätigkeit |
+| 3137 | Steuern und Abgaben |
+| 315 | Unterhalt von Anlagen |
+| 361 | Entschädigungen an Gemeinwesen |
+| 37 | Durchlaufende Beiträge |
+| 39 | Interne Verrechnungen |
+| 57 | Durchlaufende Investitionsbeiträge |
+
+# Anhang 2[^13]
+
 Bestimmungen gemäss § 39 lit. d
-Nr.
 
-Erlass
-19
-
-LS 131.1
-
-SR 312.0
-LS 410.3
-
-Gemeindegesetz
-– Beitrag an die Projektkosten
-(i. V. m. §§ 41 f. Gemeindeverordnung)
-– Zusammenschlussbeitrag
-(i. V. m. § 43 Gemeindeverordnung)
-– Entschuldungsbeitrag
-(i. V. m. § 44 Gemeindeverordnung)
-– Beitrag zum Ausgleich von Einbussen
-beim Finanzausgleich
-(i. V. m. § 46 Gemeindeverordnung)
-
-Bestimmungen
-§ 156
-§ 157
-§ 158
-§ 159
-
-Schweizerische Strafprozessordnung
-– Verfahrenskosten
-
-Art. 422 ff.
-
-Gesetz über den Beitritt des Kantons Zürich
-zum Konkordat über die Schulkoordination
-– Beitrag an die Kosten des Konkordats
-
-Art. 5 Abs. 3
-
-LS 412.100
-
-Volksschulgesetz
-– Staatsbeitrag an die Besoldung
-§ 61 Abs. 1
-der Volksschullehrkräfte
-– Staatsbeiträge an Schulen mit einem hohen § 62 Abs. 2
-Anteil Fremdsprachiger (i. V. m. § 15 Finanzverordnung zum Volksschulgesetz)
-– Staatsbeiträge an die Schulung von Kindern § 62 Abs. 3
-von Asylsuchenden (i. V. m. § 16 FinanzSatz 1
-verordnung zum Volksschulgesetz)
-– Staatsbeiträge an die Musikschulen
-§ 63
-(i. V. m. § 3 Musikschulverordnung)
-
-LS 413.21
-
-Mittelschulgesetz
-– Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit
-anderen Kantonen
-
-1. 1. 22 - 115
-
-§ 34
-
-17
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-Nr.
-
-Erlass
-
-LS 413.31
-
-Einführungsgesetz zum Bundesgesetz über
-die Berufsbildung
-– Staatsbeiträge an Berufsvorbereitungsjahre
-(i. V. m. § 5 e Verordnung über die
-Finanzierung von Leistungen der Berufsbildung [VFin BBG])
-– Staatsbeiträge für überbetriebliche Kurse
-und vergleichbare dritte Lernorte
-(i. V. m. § 5 a VFin BBG)
-– Staatsbeiträge an vorbereitende Kurse
-für die eidgenössischen Berufsprüfungen
-und eidgenössischen höheren Fachprüfungen (i. V. m. Übergangsbestimmung
-zur Änderung vom 2. November 2016
-VFin BBG)
-– Staatsbeiträge an die Bildungsgänge an
-höheren Fachschulen (i. V. m. § 5 b
-VFin BBG)
-– Beitragsleistungen an ausserkantonale
-Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder
-i. V. m. Art. 12 Abs. 2 lit. a Interkantonale
-Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen)
-
-LS 414.12
-
-LS 414.418
-
-LS 415.17
-
-LS 415.171
-
-18
-
-Interkantonale Fachhochschulvereinbarung
-ab 2005
-– Beiträge an die Ausbildungskosten der
-Studierenden
-Interkantonale Vereinbarung über die
-Hochschule für Heilpädagogik Zürich
-– Jährlicher Beitrag an die Hochschule
-Interkantonale Universitätsvereinbarung
-– Beitrag an die Ausbildungskosten der
-Studierenden
-Interkantonale Vereinbarung über den
-schweizerischen Hochschulbereich
-– Beitrag an die Kosten der Schweizerischen
-Hochschulkonferenz
-
-Bestimmungen
-
-§ 36 Abs. 2 lit. b
-
-§ 36 Abs. 2 lit. d
-
-§ 37 Abs. 1 lit. a
-
-§ 37 Abs. 1 lit. b
-
-§ 39 lit. d
-
-Art. 3
-
-§ 33 Ziff. 1
-Art. 3
-
-Art. 8 Abs. 1
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-Nr.
-
-Erlass
-
-LS 415.22
-
-Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität
-Zürich
-– Ruhegehälter und Freizügigkeitsleistungen
-für Professorinnen und Professoren
-
-LS 440.2
-
-SR 613.2
-
-LS 722.126
-
-SR 742.101
-
-LS 832.0121
-
-SR 836.1
-
-1. 1. 22 - 115
-
-Opernhausgesetz
-– Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur
-Bundesgesetz über den Finanz- und Lastenausgleich
-– Ressourcenausgleich (i.V. m. Anhang 8
-der Verordnung über den Finanz- und
-Lastenausgleich [FiLaV])
-– Härteausgleich (i. V. m. Anhang 18 FiLaV)
-Strassengesetz
-– Staatsbeiträge an die Städte Zürich und
-Winterthur für den Bau und Unterhalt von
-Strassen mit überkommunaler Bedeutung
-Eisenbahngesetz
-– Einlage in den Bahninfrastruktur-Fonds
-(i. V. m. Art. 23 Verordnung über die
-Konzessionierung, Planung und Finanzierung der Bahninfrastruktur)
-Einführungsgesetz zum Krankenversicherungsgesetz
-– Beiträge für die Prämienübernahme der
-Bezügerinnen und Bezüger von Ergänzungsleistungen
-– Beiträge für Prämienübernahme für
-Personen unter dem Existenzminimum
-– Entschädigung für Verlustscheine
-aufgrund unbezahlter Prämien und Kostenbeteiligungen
-Bundesgesetz über die Familienzulagen
-in der Landwirtschaft
-– Beitrag an den Bund für Familienzulagen
-in der Landwirtschaft
-
-Bestimmungen
-
-§§ 2–8
-
-§ 4 Abs. 4
-
-Art. 4
-
-Art. 19
-§§ 46 und 47
-
-Art. 57
-
-§ 14 Abs. 1
-
-§ 15 Abs. 1
-§ 27 Abs. 1
-
-Art. 21
-
-19
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-Nr.
-
-Erlass
-
-SR 837.0
-
-Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
-– Kantonsbeitrag an den Bund für Leistungen Art. 59d
-an Personen, die weder die Beitragszeit
-erfüllen noch von der Erfüllung der Beitragszeit befreit sind
-– Kantonsbeitrag an den Bund für den Vollzug Art. 92 Abs. 7bis
-
-LS 851.1
-
-Sozialhilfegesetz
-– Wirtschaftliche Hilfe (i. V. m. § 17 Sozialhilfeverordnung)
-
-LS 852.225
-
-Gesetz über die Jugendheime und die Pflegekinderfürsorge
-– Beiträge für zürcherische Kinder und
-Jugendliche in ausserkantonalen Heimen
-(i. V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen)
-
-LS 855.2
-
-Gesetz über Invalideneinrichtungen für
-erwachsene Personen und den Transport
-von mobilitätsbehinderten Personen
-– Beiträge an die Kosten der bewilligten
-Leistungen von ausserkantonalen Einrichtungen (i. V. m. Art. 19 Interkantonale
-Vereinbarung für soziale Einrichtungen)
-
-20
-
-Bestimmungen
-
-§ 44
-
-§ 16 Abs. 1 lit. b
+| Nr. | Erlass | Bestimmungen |
+|---|---|---|
+| LS 131.1<sup>[^16]</sup> | Gemeindegesetz – Beitrag an die Projektkosten (i.V. m. §§ 41f. Gemeindeverordnung) | § 156 |
+| – Zusammenschlussbeitrag (i.V. m. § 43 Gemeindeverordnung) | § 157 |  |
+| – Entschuldungsbeitrag (i.V. m. § 44 Gemeindeverordnung) | § 158 |  |
+| – Beitrag zum Ausgleich von Einbussen beim Finanzausgleich (i.V. m. § 46 Gemeindeverordnung) | § 159 |  |
+| SR 312.0 | Schweizerische Strafprozessordnung – Verfahrenskosten | Art. 422 ff. |
+| LS 410.3 | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination – Beitrag an die Kosten des Konkordats | Art. 5 Abs. 3 |
+| LS 412.100<sup>[^17]</sup> | Volksschulgesetz – Staatsbeitrag an die Besoldung der Volksschullehrkräfte | § 61 Abs. 1 |
+| – Staatsbeiträge an Schulen mit einem hohen Anteil Fremdsprachiger (i.V. m. § 15 Finanzverordnung zum Volksschulgesetz) – Staatsbeiträge an die Schulung von Kindern von Asylsuchenden (i.V. m. § 16 Finanzverordnung zum Volksschulgesetz) | § 62 Abs. 2 § 62 Abs. 3 Satz 1 |  |
+| LS 413.21 | Mittelschulgesetz – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit anderen Kantonen | § 34 |
+| LS 413.31 | Einführungsgesetz zum Bundesgesetz über die Berufsbildung – Staatsbeiträge an Berufsvorbereitungsjahre (i.V. m. § 5 e Verordnung über die Finanzierung von Leistungen der Berufsbildung [VFin BBG]) – Staatsbeiträge für überbetriebliche Kurse und vergleichbare dritte Lernorte (i.V. m. § 5 a VFin BBG) – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen (i.V. m. Übergangsbestimmung zur Änderung vom 2. November 2016 VFin BBG) – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen (i.V. m. § 5 b VFin BBG) – Beitragsleistungen an ausserkantonale Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder i.V. m. Art. 12 Abs. 2 lit. a Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen) | § 36 Abs. 2 lit. b § 36 Abs. 2 lit. d § 37 Abs. 1 lit. a § 37 Abs. 1 lit. b § 39 lit. d |
+| LS 414.12 | Interkantonale Fachhochschulvereinbarung ab 2005 – Beiträge an die Ausbildungskosten der Studierenden | Art. 3 |
+| LS 414.418 | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich – Jährlicher Beitrag an die Hochschule | § 33 Ziff. 1 |
+| LS 415.17 | Interkantonale Universitätsvereinbarung – Beitrag an die Ausbildungskosten der Studierenden | Art. 3 |
+| LS 415.171 | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich – Beitrag an die Kosten der Schweizerischen Hochschulkonferenz | Art. 8 Abs. 1 |
+| LS 415.22 | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich – Ruhegehälter und Freizügigkeitsleistungen für Professorinnen und Professoren | §§ 2–8 |
+| LS 440.2 | Opernhausgesetz – Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur | § 4 Abs. 4 |
+| SR 613.2 | Bundesgesetz über den Finanz- und Lastenausgleich – Ressourcenausgleich (i.V. m. Anhang 8 der Verordnung über den Finanz- und Lastenausgleich [FiLaV]) – Härteausgleich (i.V. m. Anhang 18 FiLaV) | Art. 4 Art. 19 |
+| LS 722.1<sup>[^18]</sup> | Strassengesetz – Staatsbeiträge an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | §§ 46 und 47 |
+| SR 742.101 | Eisenbahngesetz – Einlage in den Bahninfrastruktur-Fonds Art. (i.V. m. Art. 23 Verordnung über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur) | 57 |
+| LS 832.01<sup>[^19]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 1 § 15 Abs. 1 § 27 Abs. 1 |
+| SR 836.1 | Bundesgesetz über die Familienzulagen in der Landwirtschaft – Beitrag an den Bund für Familienzulagen in der Landwirtschaft | Art. 21 |
+| SR 837.0 | Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung – Kantonsbeitrag an den Bund für Leistungen an Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind – Kantonsbeitrag an den Bund für den Vollzug | Art. 59d Art. 92 Abs. 7<sup>bis</sup> |
+| LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe (i.V. m. § 17 Sozial-hilfeverordnung) | § 44 |
+| LS 852.2<sup>[^20]</sup> | Gesetz über die Jugendheime und die Pflegekinderfürsorge – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) |  |
+| LS 855.2 | Gesetz über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen – Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) | § 16 Abs. 1 lit. b |
+
+[^1]: OS 63, 115; Begründung siehe ABl 2008, 432.
+[^2]: LS 611.
+[^3]: Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^4]: LS 172.11.
+[^5]: Aufgehoben durch RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
+[^6]: Fassung gemäss RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In Kraft seit 1. Januar 2021.
+[^7]: Aufgehoben durch RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In Kraft seit 1. Januar 2021.
+[^8]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
+[^9]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
+[^10]: Fassung gemäss RRB vom 30. Juni 2021 (OS 76, 375; ABl 2021-07-09). In Kraft seit 1. Januar 2022.
+[^11]: Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^12]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^13]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
+[^14]: LS 101.
+[^15]: Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+[^16]: Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In Kraft seit 1. April 2018.
+[^17]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 546; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+[^18]: Fassung gemäss RRB vom 9. März 2022 (OS 77, 238; ABl 2022-03-25). In Kraft seit 1. Juni 2022.
+[^19]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft seit 1. April 2020.
+[^20]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 654; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^21]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^22]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
+[^23]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
+[^24]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^25]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^26]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^27]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
