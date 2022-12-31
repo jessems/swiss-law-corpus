@@ -4,16 +4,16 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2004-729-20211201-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2004-729-20230101-it-xml-11.xml"
 format: "akn"
 ---
 
 312.3
 
-Ordinanza<br>concernente la comunicazione di decisioni <br>penali cantonali**[^1]**
+Ordinanza<br>concernente la comunicazione di decisioni <br>penali cantonali[^1]
 
-del 10 novembre 2004 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
+del 10 novembre 2004 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -72,7 +72,7 @@ Le autorità cantonali comunicano tutte le sentenze, decisioni amministrative di
 - 24. legge del 20 giugno 1986 sulla caccia (RS *922.0*): comunicazione all’Ufficio federale dell’ambiente;
 - 25. legge federale del 21 giugno 1991 sulla pesca (RS *923.0*): comunicazione all’Ufficio federale dell’ambiente;
 - 25<sup>bis</sup>.[^22] legge del 16 dicembre 2005 sui revisori (RS *221.302*): comunicazione all’Autorità federale di sorveglianza dei revisori;
-- 26. legge federale del 9 giugno 1977[^23] sulla metrologia [RU *1977*2394]: comunicazione all'Istituto federale di metrologia (METAS)[^24];
+- 26. legge federale del 9 giugno 1977[^23] sulla metrologia [RU *1977*2394]: comunicazione all’Istituto federale di metrologia (METAS)[^24];
 - 27. legge del 20 giugno 1933 sul controllo dei metalli preziosi (RS *941.31*): comunicazione all’Amministrazione federale delle dogane;
 - 28. legge del 25 marzo 1977 sugli esplosivi (RS *941.41*): comunicazione all’Ufficio federale di polizia;
 - 28<sup>bis</sup>.[^25] legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio (RS *946.51*): comunicazione alla Segreteria di Stato dell’economia;
@@ -105,13 +105,14 @@ Allegato
 - 11. ...
 - 12. Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera, articolo 15 capoverso 3 (RS *747.30*);
 - 13. Legge federale del 3 ottobre 1951 sugli stupefacenti, articolo 28 capoverso 2[^31] (RS *812.121*);
-- [tab] 14. Legge del 6 ottobre 1995 sul servizio civile, articolo 78*a* capoverso 1 (RS *824.0*);
-- [tab] 15 a 18. ...
+- 14. Legge del 6 ottobre 1995 sul servizio civile, articolo 78*a* capoverso 1 (RS *824.0*);
+- 15. a 18. ...
 - 19. Legge del 29 aprile 1998 sull’agricoltura, articolo 166 capoverso 4 (RS *910.1*);
 - 20. Legge del 20 giugno 1986 sulla caccia, articolo 22 capoverso 1 (RS *922.0*);
 - 21. Legge federale dell’8 giugno 1923 concernente le lotterie e le scommesse professionalmente organizzate, articolo 52 capoverso 1 [CS *10* 250];
-- [tab] 21<sup>bis</sup>. Legge del 16 dicembre 2005 sui revisori, articolo 24 (RS *221.302*);
+- 21<sup>bis</sup>. Legge del 16 dicembre 2005 sui revisori, articolo 24 (RS *221.302*);
 - 22. Legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle esportazioni, articolo 16 capoverso 5 [RU *1959* 385][^32];
+- 22<sup>bis</sup>. Legge federale del 25 settembre 2020 sui precursori di sostanze esplodenti, articolo 20 (RS *941.42*);
 - 23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 2[^33] (RS *955.0*).
 
 [^1]: Tit. abbreviato abrogato dal n. II 1 dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5999).
