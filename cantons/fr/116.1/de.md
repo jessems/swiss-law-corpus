@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "116.1"
 title: "Gesetz über das Petitionsrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/116.1/versions/4987/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/116.1/versions/7656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5415"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Petitionsrecht
 
-vom 21.05.1987 (Fassung in Kraft getreten am 01.01.2007)
+vom 21.05.1987 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -55,7 +55,11 @@ beschliesst:
 
 <sup>2</sup> Die anderen Behörden und ihre Dienststellen wirken im Rahmen ihrer Kompetenzen bei der Prüfung der Petition mit.
 
-<sup>3</sup> Die an den Grossen Rat gerichtete Petition wird der betreffenden ständigen Kommission überwiesen; diese prüft sie und formuliert grundsätzlich innerhalb von fünf Monaten nach Empfang der Petition begründete Anträge. Der Grosse Rat äussert sich während der Session, für die ihm die Kommission den Bericht überwiesen hat. Wenn die Petition offensichtlich unzulässig oder unbegründet ist, hat die ständige Kommission die Befugnis, die Petition abzuschreiben; sie teilt dies dem Bittsteller mit.
+<sup>3</sup> Eine an den Grossen Rat gerichtete Petition wird der Begnadigungs-, Petitions- und Volksmotionskommission überwiesen; diese prüft sie grundsätzlich innerhalb von 5 Monaten nach Eingang und formuliert begründete Anträge. Stellt sich heraus, dass die Petition offensichtlich unzulässig oder unbegründet ist, so schreibt die Kommission sie ab, und teilt dies dem Verfasser der Petition mit.
+
+<sup>4</sup> Die Kommission überweist dem Staatsrat eine Kopie ihres Berichts an den Grossen Rat.
+
+<sup>5</sup> Der Grosse Rat äussert sich zu der an ihn gerichteten Petition während der Session, für die ihm die Kommission den Bericht überwiesen hat.
 
 ###### Art. 6 Entscheid
 
@@ -102,6 +106,9 @@ BL/AGS 1987 f 156 / d 159
 | 07.09.2006 | Art. 5 | geändert | 01.01.2007 | 2006_091 |
 | 07.09.2006 | Art. 7 | geändert | 01.01.2007 | 2006_091 |
 | 07.09.2006 | Art. 8 | geändert | 01.01.2007 | 2006_091 |
+| 13.10.2022 | Art. 5 Abs. 3 | geändert | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 5 Abs. 4 | eingefügt | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 5 Abs. 5 | eingefügt | 01.01.2023 | 2022_110 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -112,6 +119,9 @@ BL/AGS 1987 f 156 / d 159
 | Art. 5 | geändert | 15.11.1996 | 01.01.1997 | BL/AGS 1996 f 676 / d 686 |
 | Art. 5 | geändert | 15.11.2000 | 01.01.2001 | BL/AGS 2000 f 700 / d 677 |
 | Art. 5 | geändert | 07.09.2006 | 01.01.2007 | 2006_091 |
+| Art. 5 Abs. 3 | geändert | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 5 Abs. 4 | eingefügt | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 5 Abs. 5 | eingefügt | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 7 | geändert | 07.09.2006 | 01.01.2007 | 2006_091 |
 | Art. 8 | geändert | 07.09.2006 | 01.01.2007 | 2006_091 |
 

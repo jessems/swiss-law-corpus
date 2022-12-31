@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "116.1"
 title: "Gesetz über das Petitionsrecht"
 lang: "fr"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/116.1/versions/4987/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/116.1/versions/7656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5415"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi sur le droit de pétition
 
-du 21.05.1987 (version entrée en vigueur le 01.01.2007)
+du 21.05.1987 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -55,7 +55,11 @@ Décrète:
 
 <sup>2</sup> Les autres autorités ainsi que leurs services doivent apporter leur collaboration à l'étude de la pétition, dans les limites de leur compétence.
 
-<sup>3</sup> La pétition adressée au Grand Conseil est transmise à la commission permanente concernée, qui l'étudie et formule des propositions motivées en principe dans les cinq mois qui suivent la réception. Le Grand Conseil se prononce durant la session pour laquelle la commission lui a remis son rapport. S'il apparaît que la pétition est manifestement irrecevable ou mal fondée, la commission permanente est compétente pour la classer et en informe le pétitionnaire.
+<sup>3</sup> La pétition adressée au Grand Conseil est transmise à la Commission des grâces, des pétitions et des motions populaires, qui l'étudie et formule des propositions motivées en principe dans les cinq mois qui suivent la réception. S'il apparaît que la pétition est manifestement irrecevable ou mal fondée, la Commission la classe et en informe le ou la pétitionnaire.
+
+<sup>4</sup> La Commission adresse au Conseil d'Etat une copie de son rapport au Grand Conseil.
+
+<sup>5</sup> Le Grand Conseil se prononce sur la pétition qui lui est adressée durant la session pour laquelle la commission lui a remis son rapport.
 
 ###### Art. 6 Décision
 
@@ -102,6 +106,9 @@ BL/AGS 1987 f 156 / d 159
 | 07.09.2006 | Art. 5 | modifié | 01.01.2007 | 2006_091 |
 | 07.09.2006 | Art. 7 | modifié | 01.01.2007 | 2006_091 |
 | 07.09.2006 | Art. 8 | modifié | 01.01.2007 | 2006_091 |
+| 13.10.2022 | Art. 5 al. 3 | modifié | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 5 al. 4 | introduit | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 5 al. 5 | introduit | 01.01.2023 | 2022_110 |
 
 # Tableau des modifications – Par article
 
@@ -112,6 +119,9 @@ BL/AGS 1987 f 156 / d 159
 | Art. 5 | modifié | 15.11.1996 | 01.01.1997 | BL/AGS 1996 f 676 / d 686 |
 | Art. 5 | modifié | 15.11.2000 | 01.01.2001 | BL/AGS 2000 f 700 / d 677 |
 | Art. 5 | modifié | 07.09.2006 | 01.01.2007 | 2006_091 |
+| Art. 5 al. 3 | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 5 al. 4 | introduit | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 5 al. 5 | introduit | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 7 | modifié | 07.09.2006 | 01.01.2007 | 2006_091 |
 | Art. 8 | modifié | 07.09.2006 | 01.01.2007 | 2006_091 |
 
