@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/219674/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,11 +13,13 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Juni 2022)
+vom 6. April 2004 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 1, auf § 81 des Personalgesetzes vom 26. Juni 20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz
-vom 6. November 20093,
+gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4sexies Absatz 3, 4septies Absatz 4, 4octies Absatz 3,
+4novies Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die
+Luzerner Polizei vom 27. Januar 19981, auf § 81 des Personalgesetzes vom 26. Juni
+20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009 3,
 auf Antrag des Justiz- und Sicherheitsdepartementes, *
 beschliesst:
 
@@ -28,11 +30,10 @@ Zuständigkeit
 Zuständiges Departement gemäss dem Gesetz über die Luzerner Polizei vom 27. Januar 19984 ist das Justiz- und Sicherheitsdepartement.
 1
 
-2
-
 Dieses ist auch für Begehren im Rahmen von Unterstützungseinsätzen gemäss den Artikeln 4 ff. des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der
 Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 20095 zuständig.
 Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen. *
+2
 
 1
 2
@@ -64,8 +65,6 @@ zusammen mit den zuständigen Dienststellen die Aufgaben der Umweltschutz-, der
 Gewässerschutz- und der Veterinärpolizei wahr.
 1
 
-2
-
 Die Luzerner Polizei ist zuständig für *
 a. * Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren
 Sicherheit (BWIS) vom 21. März 19976; insbesondere beantragt sie beim zuständigen Bundesamt Ausreisebeschränkungen und Massnahmen zur Verhinderung
@@ -81,19 +80,21 @@ Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkor
 3
 Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19729 angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS,
 im Konkordat oder im Gesetz über die Luzerner Polizei. *
-4
+2
 
 Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung
 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von
 Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 200910 wahr, soweit diese Aufgaben
 nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz. *
+4
+
 5
 
 …*
 
+Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 11. *
 6
 
-Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 11. *
 6
 7
 8
@@ -112,10 +113,9 @@ Nr. 351
 
 3
 
-7
-
 Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend
 die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201612). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. *
+7
 
 § 2a *
 
@@ -139,10 +139,188 @@ Zusammenarbeit zwischen der Luzerner Polizei, anderen Behörden sowie Dritten be
 Gefährdungsmeldungen nach § 13b des Gesetzes über die Luzerner Polizei.
 1
 
-2
-
 Innerhalb des Departementssekretariates sind einzig die Mitarbeitenden der Anlaufstelle Kantonales Bedrohungsmanagement berechtigt, die Personendaten gemäss § 13b des
 Gesetzes über die Luzerner Polizei einzusehen und zu bearbeiten.
+2
+
+§ 3b *
+
+Betrieb von Analysesystemen im Bereich der seriellen Kriminalität
+Analysesysteme zur seriellen Kriminalität unterstützen die Luzerner Polizei dabei, Deliktserien oder Tendenzen zu solchen Serien sowie Wiederholungstäterinnen und -täter
+zu erkennen und in der Folge polizeiliche Massnahmen darauf abzustimmen. Die Ergebnisse der Analyse dürfen in Echtzeit auf verschiedenen elektronischen Geräten angezeigt
+werden.
+1
+
+In den Analysesystemen können folgende Kategorien von Daten bearbeitet werden:
+a.
+Angaben zum Ereignis und zum Ereignisort,
+b.
+Angaben zum Tatvorgehen und zu den Tatmitteln, bei Cyberdelikten insbesondere
+zur Hard-, Soft- und Malware,
+c.
+Angaben zur bekannten und unbekannten Täterschaft und zu verdächtigen Personen, insbesondere:
+1.
+Namen sowie Vor-, Alias- und Elternnamen,
+2.
+Geburtsdatum,
+3
+Identifikationsnummer in Ausweispapieren,
+4.
+Heimat- und Geburtsort sowie Nationalität,
+2
+
+12
+
+SR 780.1
+
+4
+
+Nr. 351
+
+5.
+Wohnadressen und elektronische Adressen,
+6.
+Angaben zu Kommunikationsmitteln,
+7.
+Geschlecht,
+8.
+Fotos,
+9.
+biometrische Daten, wie Fingerabdrücke und Gesichtserkennungsdaten,
+10. Haar-, Augen- und Hautfarbe sowie weitere Erkennungsmerkmale,
+d.
+Angaben zu analogen und digitalen Spuren,
+e.
+Prozesskontrollnummern gemäss Artikel 8 Absatz 3 des Bundesgesetzes über die
+Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 200313,
+f.
+Angaben zu geschädigten natürlichen und juristischen Personen, wie:
+1.
+Namen und Vornamen,
+2.
+Geburtsdatum,
+3.
+Geschlecht,
+4.
+Angaben zu Kommunikationsmitteln,
+5.
+bei juristischen Personen: Firma und Sitz,
+g.
+Angaben zum Deliktsgut,
+h.
+Angaben zu Fahrzeugen, die in einem Zusammenhang mit dem Ereignis stehen
+könnten,
+i.
+Angaben zu Fallverbindungen zwischen Ereignissen,
+j.
+Angaben zu Informationsquellen,
+k.
+Ereignisbilder,
+l.
+Informationen zu Zahlungsmitteln und zum Geldfluss,
+m. Zugangsdaten zu Datenbearbeitungssystemen,
+n.
+Verfahrensdaten.
+3
+Ausschliesslich Angehörige der Luzerner Polizei mit spezialisierter Ausbildung sind
+berechtigt, in den Analysesystemen Daten zu bearbeiten. Die übrigen Angehörigen der
+Luzerner Polizei dürfen lediglich von den Analyseergebnissen Kenntnis nehmen.
+
+§ 3c *
+
+Gemeinsamer Betrieb von Einsatzleitzentralen
+Zum gemeinsamen Betrieb von Einsatzleitzentralen dürfen Personendaten aus den folgenden Datenbearbeitungssystemen mit den Polizeikorps anderer Kantone ausgetauscht
+und bearbeitet werden:
+a.
+Einsatzleitsystem,
+b.
+Geografisches Informationssystem (GIS) mit markierten Standorten der Einsatzmittel in Echtzeit,
+c.
+Systeme zur Darstellung von Lagebildern,
+d.
+Systeme der Verkehrs- und Videoüberwachung,
+e.
+Notruftelefonie,
+f.
+Datensammlungen zur Abschätzung der Gefährlichkeit von Personen,
+g.
+Dienstpläne der Polizeikorps.
+1
+
+13
+
+SR 363
+
+Nr. 351
+
+5
+
+§ 3d *
+
+Polizeilicher Informationssystem-Verbund des Bundes und der Kantone
+Der Datenaustausch im Rahmen des polizeilichen Informationssystem-Verbundes des
+Bundes und der Kantone erfolgt in den folgenden Systemen:
+a.
+polizeiliche Abfrageplattform des Bundes und der Kantone als Informationsdrehscheibe für das Abrufen von kantonalen, nationalen und internationalen Daten
+über Personen, Fahrzeuge, Sachen und deren Vorgänge,
+b.
+Ermittlungssystem des Bundes für den Austausch von Daten über Vorermittlungen und Ermittlungen innerhalb von Strafverfahren sowie für die Koordination
+von interkantonalen oder internationalen Ermittlungsmassnahmen.
+2
+Von den kantonalen Datenbanken über Personen, Fahrzeuge, Sachen und deren Vorgänge können diejenigen Kategorien von Daten ausgetauscht werden, welche die Polizeien zur Erfüllung ihrer Aufgaben benötigen. Von den kantonalen Datenbanken über
+Vorermittlungen und Ermittlungen innerhalb von Strafverfahren können die Datenkategorien nach § 3b Absatz 2 dieser Verordnung ausgetauscht werden. Im Übrigen richtet
+sich der Inhalt der Datenbanken, deren Daten ausgetauscht werden können, nach dem
+Bundesrecht.
+1
+
+Die Angehörigen der Luzerner Polizei haben Zugriff auf die polizeiliche Abfrageplattform nach Absatz 1a, soweit sie Zugriffsberechtigung zu den einzelnen Systemen haben.
+Die Zugriffsberechtigungen auf das Ermittlungssystem des Bundes sind im Bundesrecht
+geregelt.
+3
+
+§ 3e *
+
+Systeme zur Darstellung von Lagebildern
+In einem System zur Darstellung von Lagebildern wird die Gesamtheit der Zustände
+sowie deren mögliche Entwicklungen in den Bereichen Umwelt, Gefahren, Bedrohung,
+polizeiliche Mittel und Mittel der Blaulichtorganisationen von anderen Kantonen dargestellt. Das Lagebild darf in Echtzeit auf verschiedenen elektronischen Geräten angezeigt
+werden.
+1
+
+In den Systemen zur Darstellung von Lagebildern können folgende Kategorien von
+Daten bearbeitet werden:
+a.
+Informationen zu Ereignissen, stationären Objekten und Veranstaltungen, einschliesslich Bewilligungen der Polizei oder von Dritten,
+b.
+Verkehrslage und Baustellenmanagement,
+c.
+Informationen zum Einsatz und zur Verfügbarkeit der polizeilichen Mittel,
+d.
+aktuelle Brennpunkte der Polizeiarbeit,
+e.
+statistische Zahlen, Analyseergebnisse und Handlungsempfehlungen zu Seriendelikten oder zum Eigenschutz,
+f.
+Lageberichte von Partnerorganisationen,
+g.
+Fahndungen und Angaben zu vermissten Personen,
+h.
+Wegweisungen,
+i.
+Bewachungsaufträge,
+j.
+Lagerapport für die strategische Polizeiführung.
+2
+
+6
+
+Nr. 351
+
+Die Luzerner Polizei legt die Zugriffsberechtigungen auf Inhalte des Lagebildes für die
+einzelnen Benutzerrollen in einem Informationssicherheits- und Datenschutzkonzept fest. Als intern klassifizierte Inhalte können von allen Angehörigen der Luzerner
+Polizei eingesehen werden, die Zugriff auf die Stammdatenbank der Luzerner Polizei
+haben. Die Einsicht in sensible Daten, namentlich in besonders schützenswerte Personendaten, sowie weiter gehende Datenbearbeitungsrechte sind speziell bezeichneten
+Angehörigen der Luzerner Polizei vorbehalten.
+3
 
 2 Dienstrechtliche Vorschriften
 § 4
@@ -158,14 +336,6 @@ Vollzugsmassnahmen anzuordnen oder auszuführen. Vorbehalten bleiben die Befugni
 sowie der Sicherheitsassistentinnen und -assistenten gemäss § 25a des Gesetzes über die
 Luzerner Polizei. *
 1
-
-12
-
-SR 780.1
-
-4
-
-Nr. 351
 
 § 5*
 
@@ -196,8 +366,16 @@ leihweise ab.
 
 Besoldung
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das
-Staatspersonal vom 24. September 200213.
+Staatspersonal vom 24. September 200214.
 1
+
+14
+
+SRL Nr. 73a
+
+Nr. 351
+
+7
 
 3 Organisation
 § 8*
@@ -216,14 +394,6 @@ h. * Verwaltungspolizei.
 2
 Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. *
 1
-
-13
-
-SRL Nr. 73a
-
-Nr. 351
-
-5
 
 § 8a *
 
@@ -260,12 +430,18 @@ Horw: Horw
 Kriens: Kriens
 3.
 Malters: Malters, Schwarzenberg
+1
+
+8
+
+Nr. 351
+
 e.
+
 Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
 2. * Eschenbach: Eschenbach, Inwil, Rain
 3. * Hitzkirch: Hitzkirch, Aesch, Ermensee, Schongau
-f.
 Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
@@ -277,20 +453,11 @@ Triengen: Triengen, Büron, Schlierbach
 5.
 Dagmersellen: Dagmersellen, Altishofen
 6. * Reiden: Reiden, Wikon
-g.
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * Willisau: Willisau, Hergiswil, Menznau
 2.
 Pfaffnau: Pfaffnau, Roggliswil
 3. * Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
-1
-
-6
-
-Nr. 351
-
-h.
-
 4.
 Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
 5.
@@ -305,6 +472,12 @@ Entlebuch: Entlebuch, Doppleschwand, Hasle, Romoos
 4.
 Sörenberg: Flühli
 
+f.
+
+g.
+
+h.
+
 4 Dienstgrade
 § 10
 
@@ -312,8 +485,6 @@ Grundsätze
 Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei
 ausüben, können bestimmte Dienstgrade zugewiesen werden.
 1
-
-2
 
 Bei der Luzerner Polizei gibt es folgende Grade:
 a.
@@ -336,6 +507,12 @@ i.
 Adjutant
 k.
 Leutnant
+2
+
+Nr. 351
+
+9
+
 l.
 Oberleutnant
 m. Hauptmann
@@ -365,15 +542,7 @@ Leitung Dienst- oder Fachgruppe:
 Anwärter, Polizist, Gefreiter, Korporal
 Korporal, Wachtmeister, Wachtmeister
 mbV
-
-Nr. 351
-Funktionen
-
-7
-Dienstgrade
-
 Spezialisierter Polizeidienst:
-
 Korporal, Wachtmeister, Wachtmeister
 mbV
 Leitung Teilbereich Polizei:
@@ -383,10 +552,9 @@ Oberleutnant, Hauptmann, Major, Oberstleutnant
 2
 Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige
 Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen.
-3
-
 Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
 oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
+3
 
 § 12
 
@@ -395,18 +563,21 @@ Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tie
 Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 1
 
-2
-
 Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens
 der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der
 neuen Funktion angepasst werden.
+2
+
+10
+
+Nr. 351
 
 5 Besondere Zuständigkeiten *
 § 13 *
 
 Einvernahme von Zeuginnen und Zeugen
 Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2
-Schweizerische Strafprozessordnung vom 5. Oktober 200714; StPO).
+Schweizerische Strafprozessordnung vom 5. Oktober 200715; StPO).
 1
 
 § 13a *
@@ -416,24 +587,15 @@ Soll eine Person wegen einer Übertretung länger als 3 Stunden vorläufig festg
 Abs. 5 StPO).
 1
 
-14
-
-SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8
-
-Nr. 351
-
 6 Gewerbsmässige Gefahrenabwehr
 § 14
-1
-
 Ist die Gesuchstellerin eine juristische Person, hat deren Vertreterin oder Vertreter die
 Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei zu erfüllen.
-2
+1
 
 Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei
 unaufgefordert innert zehn Tagen zu melden.
+2
 
 7 Schlussbestimmungen
 § 15
@@ -441,10 +603,10 @@ unaufgefordert innert zehn Tagen zu melden.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199815,
+Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199816,
 b.
 Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
-die Kantonspolizei vom 16. Dezember 200316.
+die Kantonspolizei vom 16. Dezember 200317.
 1
 
 § 16
@@ -452,21 +614,24 @@ die Kantonspolizei vom 16. Dezember 200316.
 
 15
 16
+17
 
 Inkrafttreten
 Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
 
+SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 G 1998 244 (SRL Nr. 351)
 G 2003 410 (SRL Nr. 352)
 
 Nr. 351
 
-9
+11
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 Erlasstitel
+Ingress
 Ingress
 Ingress
 §1
@@ -483,6 +648,10 @@ Ingress
 § 2 Abs. 7
 § 2a
 § 3a
+§ 3b
+§ 3c
+§ 3d
+§ 3e
 § 4 Abs. 1, b.
 § 4 Abs. 2
 §5
@@ -520,16 +689,13 @@ Ingress
 § 9 Abs. 1, g., 3.
 § 9 Abs. 1, g., 3.
 § 9 Abs. 1, g., 6.
-§ 9 Abs. 1, h., 3.
-Titel 5
-§ 13
-§ 13a
 
 Beschlussdatum
 06.04.2004
 14.12.2010
 21.01.2011
 04.09.2018
+06.12.2022
 20.11.2007
 21.01.2011
 11.06.2004
@@ -544,6 +710,10 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 04.09.2018
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 20.11.2007
 27.11.2018
 20.11.2007
@@ -581,16 +751,13 @@ Beschlussdatum
 04.12.2012
 20.08.2019
 13.12.2005
-04.12.2012
-14.12.2010
-14.12.2010
-14.12.2010
 
 Inkrafttreten
 01.05.2004
 01.01.2011
 01.02.2011
 01.10.2018
+01.01.2023
 01.01.2008
 01.02.2011
 01.07.2004
@@ -605,6 +772,10 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.10.2018
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2008
 01.01.2019
 01.01.2008
@@ -642,13 +813,10 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2006
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -662,6 +830,10 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -703,16 +875,13 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 Fundstelle G
 G 2004 293
 G 2010 358
 G 2011 47
 G 2018-051
+G 2022-081
 G 2007 378
 G 2011 47
 G 2004 331
@@ -727,6 +896,10 @@ G 2017-094
 G 2018-051
 G 2018-051
 G 2018-051
+G 2022-081
+G 2022-081
+G 2022-081
+G 2022-081
 G 2007 378
 G 2018-097
 G 2007 378
@@ -764,14 +937,42 @@ G 2020-099
 G 2012 349
 G 2019-036
 G 2005 501
+
+12
+Element
+§ 9 Abs. 1, h., 3.
+Titel 5
+§ 13
+§ 13a
+
+Nr. 351
+Beschlussdatum
+04.12.2012
+14.12.2010
+14.12.2010
+14.12.2010
+
+Inkrafttreten
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+Fundstelle G
 G 2012 349
 G 2010 358
 G 2010 358
 G 2010 358
 
-10
-
 Nr. 351
+
+13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -834,6 +1035,7 @@ Beschlussdatum
 09.12.2020
 28.09.2021
 05.07.2022
+06.12.2022
 
 Inkrafttreten
 01.05.2004
@@ -895,6 +1097,7 @@ Inkrafttreten
 01.01.2021
 01.11.2021
 01.06.2022
+01.01.2023
 
 Element
 Erlass
@@ -956,6 +1159,7 @@ Ingress
 § 9 Abs. 1, g., 1.
 § 5 Abs. 1, b.
 § 2 Abs. 2, a.
+Ingress
 
 Änderung
 Erstfassung
@@ -1012,6 +1216,7 @@ Titel geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1078,7 +1283,36 @@ G 2020-099
 G 2020-099
 G 2021-067
 G 2022-037
+G 2022-081
+
+14
+Beschlussdatum
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Nr. 351
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
-11
+Element
+§ 3b
+§ 3c
+§ 3d
+§ 3e
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2022-081
+G 2022-081
+G 2022-081
+G 2022-081
