@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 short: "LPP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20220101-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20230101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la prévoyance professionnelle vieillesse, survivants et i
 
 (LPP)
 
-du 25 juin 1982 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 juin 1982 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -36,7 +36,7 @@ arrête:
 
 ###### Art. 2[^5] Assurance obligatoire des salariés et des chômeurs
 
-<sup>1</sup> Sont soumis à l’assurance obligatoire les salariés qui ont plus de 17 ans et reçoivent d’un même employeur un salaire annuel supérieur à 21 510 francs[^6] (art. 7).
+<sup>1</sup> Sont soumis à l’assurance obligatoire les salariés qui ont plus de 17 ans et reçoivent d’un même employeur un salaire annuel supérieur à 22 050 francs[^6] (art. 7).
 
 <sup>2</sup> Si le salarié est occupé par un employeur pendant moins d’une année, est considéré comme salaire annuel celui qu’il obtiendrait s’il était occupé toute l’année.
 
@@ -76,17 +76,17 @@ La deuxième partie de la présente loi fixe des exigences minimales.
 
 ###### Art. 7 Salaire et âge minima
 
-<sup>1</sup> Les salariés auxquels un même employeur verse un salaire annuel supérieur à 21 510 francs[^12] sont soumis à l’assurance obligatoire pour les risques de décès et d’invalidité dès le 1<sup>er</sup> janvier qui suit la date à laquelle ils ont eu 17 ans et, pour la vieillesse, dès le 1<sup>er</sup> janvier qui suit la date à laquelle ils ont eu 24 ans.[^13]
+<sup>1</sup> Les salariés auxquels un même employeur verse un salaire annuel supérieur à 22 050 francs[^12] sont soumis à l’assurance obligatoire pour les risques de décès et d’invalidité dès le 1<sup>er</sup> janvier qui suit la date à laquelle ils ont eu 17 ans et, pour la vieillesse, dès le 1<sup>er</sup> janvier qui suit la date à laquelle ils ont eu 24 ans.[^13]
 
 <sup>2</sup> Est pris en considération le salaire déterminant au sens de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^14]. Le Conseil fédéral peut admettre des dérogations.
 
 ###### Art. 8 Salaire coordonné
 
-<sup>1</sup> La partie du salaire annuel comprise entre 25 095 et 86 040 francs[^15] doit être assurée. Cette partie du salaire est appelée «salaire coordonné».[^16]
+<sup>1</sup> La partie du salaire annuel comprise entre 25 725 et 88 200 francs[^15] doit être assurée. Cette partie du salaire est appelée «salaire coordonné».[^16]
 
-<sup>2</sup> Si le salaire coordonné n’atteint pas 3585 francs[^17] par an, il est arrondi à ce montant.[^18]
+<sup>2</sup> Si le salaire coordonné n’atteint pas 3675 francs[^17] par an, il est arrondi à ce montant.[^18]
 
-<sup>3</sup> Si le salaire annuel diminue temporairement par suite de maladie, d’accident, de chômage, de maternité, de paternité ou d’autres circonstances semblables, le salaire coordonné est maintenu au moins pour la durée de l’obligation légale de l’employeur de verser le salaire selon l’art. 324*a* du code des obligations (CO)[^19], du congé de maternité au sens de l’art. 329*f* CO, du congé de paternité au sens de l’art. 329*g* CO ou du congé de prise en charge au sens de l’art. 329*i* CO.[^20] La personne assurée peut toutefois demander la réduction du salaire coordonné.[^21]
+<sup>3</sup> Si le salaire annuel diminue temporairement par suite de maladie, d’accident, de chômage, de maternité, de paternité, d’adoption ou d’autres circonstances semblables, le salaire coordonné est maintenu au moins pour la durée de l’obligation légale de l’employeur de verser le salaire prévue à l’art. 324*a*du code des obligations (CO)[^19], du congé de maternité prévu à l’art. 329*f*CO, du congé de paternité prévu à l’art. 329*g* CO, du congé de prise en charge prévu à l’art. 329*i* CO, ou du congé d’adoption prévu à l’art. 329*j*CO.[^20] La personne assurée peut toutefois demander la réduction du salaire coordonné.[^21]
 
 ###### Art. 9 Adaptation à l’AVS
 
@@ -634,7 +634,7 @@ Lorsque l’assurance obligatoire couvre la vieillesse, le décès et l’invali
 
 ###### Art. 46 Activité lucrative au service de plusieurs employeurs
 
-<sup>1</sup> Tout salarié au service de plusieurs employeurs, dont le salaire annuel total dépasse 21 510 francs[^132], peut, s’il n’est pas déjà obligatoirement assuré, se faire assurer à titre facultatif auprès de l’institution supplétive ou de l’institution de prévoyance à laquelle est affilié l’un de ses employeurs, si les dispositions réglementaires de celle-ci le prévoient.[^133]
+<sup>1</sup> Tout salarié au service de plusieurs employeurs, dont le salaire annuel total dépasse 22 050 francs[^132], peut, s’il n’est pas déjà obligatoirement assuré, se faire assurer à titre facultatif auprès de l’institution supplétive ou de l’institution de prévoyance à laquelle est affilié l’un de ses employeurs, si les dispositions réglementaires de celle-ci le prévoient.[^133]
 
 <sup>2</sup> Lorsqu’il est déjà assuré obligatoirement auprès d’une institution de prévoyance, le salarié peut contracter auprès d’elle, si les dispositions réglementaires ne s’y opposent pas, ou auprès de l’institution supplétive, une assurance complémentaire pour le salaire versé par les autres employeurs.
 
@@ -717,13 +717,13 @@ Lorsqu’une institution de prévoyance étend la prévoyance au-delà des prest
 - 18. les réserves (art. 65*b*);
 - 19. les contrats d’assurance entre institutions de prévoyance et institutions d’assurance (art. 68, al. 3 et 4);
 - 20. la participation aux excédents résultant des contrats d’assurance (art. 68*a*);
-- 21. l’administration de la fortune (art. 71);
+- 21.[^161] l’administration de la fortune (art. 71) et l’obligation de voter en qualité d’actionnaire (art. 71*a* et 71*b*);
 - 22. le contentieux (art. 73 et 74);
 - 23. les dispositions pénales (art. 75 à 79);
 - 24. le rachat (art. 79*b*);
 - 25. le salaire et le revenu assurable (art. 79*c*);
-- [tab] 25*a*.[^161] le traitement des données en vue d’attribuer ou de vérifier le numéro AVS (art. 85*a*, let. f);
-- [tab] 25*b*.[^162] la communication de données en vue d’attribuer ou de vérifier le numéro AVS (art. 86*a*, al. 2, let. b<sup>bis</sup>);
+- [tab] 25*a*.[^162] le traitement des données en vue d’attribuer ou de vérifier le numéro AVS (art. 85*a*, let. f);
+- [tab] 25*b*.[^163] la communication de données en vue d’attribuer ou de vérifier le numéro AVS (art. 86*a*, al. 2, let. b<sup>bis</sup>);
 - 26. l’information des assurés (art. 86*b*).
 
 ###### Art. 50 Dispositions réglementaires
@@ -738,13 +738,13 @@ Les institutions de prévoyance établiront des dispositions sur:
 - d. le contrôle;
 - e. les rapports avec les employeurs, les assurés et les ayants droit.
 
-<sup>2</sup> Ces dispositions peuvent figurer dans l’acte constitutif, dans les statuts ou dans le règlement. S’il s’agit d’une institution de droit public, les dispositions concernant soit les prestations, soit le financement peuvent être édictées par la corporation de droit public concernée.[^163]
+<sup>2</sup> Ces dispositions peuvent figurer dans l’acte constitutif, dans les statuts ou dans le règlement. S’il s’agit d’une institution de droit public, les dispositions concernant soit les prestations, soit le financement peuvent être édictées par la corporation de droit public concernée.[^164]
 
 <sup>3</sup> Les dispositions de la présente loi priment les dispositions établies par l’institution de prévoyance. Si toutefois l’institution de prévoyance pouvait admettre de bonne foi qu’une de ces dispositions réglementaires était conforme à la loi, celle-ci n’est pas applicable rétroactivement.
 
 ###### Art. 51 Gestion paritaire
 
-<sup>1</sup> Salariés et employeurs ont le droit de désigner le même nombre de représentants dans l’organe suprême de l’institution de prévoyance.[^164]
+<sup>1</sup> Salariés et employeurs ont le droit de désigner le même nombre de représentants dans l’organe suprême de l’institution de prévoyance.[^165]
 
 <sup>2</sup>
 
@@ -755,15 +755,15 @@ L’institution de prévoyance doit garantir le bon fonctionnement de la gestion
 - c. la gestion paritaire de la fortune;
 - d. la procédure à suivre en cas d’égalité des voix.
 
-<sup>3</sup> Les assurés désignent leurs représentants directement ou par l’intermédiaire de délégués. Si tel ne peut être le cas en raison de la structure de l’institution de prévoyance, notamment dans les institutions collectives, l’autorité de surveillance peut admettre un autre mode de représentation. La présidence de l’organe paritaire est assurée à tour de rôle par un représentant des salariés et un représentant de l’employeur. L’organe paritaire peut toutefois prévoir un autre mode d’attribution de la présidence.[^165]
+<sup>3</sup> Les assurés désignent leurs représentants directement ou par l’intermédiaire de délégués. Si tel ne peut être le cas en raison de la structure de l’institution de prévoyance, notamment dans les institutions collectives, l’autorité de surveillance peut admettre un autre mode de représentation. La présidence de l’organe paritaire est assurée à tour de rôle par un représentant des salariés et un représentant de l’employeur. L’organe paritaire peut toutefois prévoir un autre mode d’attribution de la présidence.[^166]
 
 <sup>4</sup> Si la procédure à suivre en cas d’égalité des voix n’est pas encore réglée, le différend sera tranché par un arbitre neutre, désigné d’un commun accord. À défaut d’entente sur la personne de l’arbitre, celui-ci sera désigné par l’autorité de surveillance.
 
-<sup>5</sup> ...[^166]
+<sup>5</sup> ...[^167]
 
-<sup>6</sup> et <sup>7</sup> ...[^167]
+<sup>6</sup> et <sup>7</sup> ...[^168]
 
-###### Art. 51a[^168] Tâches de l’organe suprême de l’institution de prévoyance
+###### Art. 51a[^169] Tâches de l’organe suprême de l’institution de prévoyance
 
 <sup>1</sup> L’organe suprême de l’institution de prévoyance en assure la direction générale, veille à l’exécution de ses tâches légales et en détermine les objectifs et principes stratégiques ainsi que les moyens permettant de les mettre en œuvre. Il définit l’organisation de l’institution de prévoyance, veille à sa stabilité financière et en surveille la gestion.
 
@@ -792,17 +792,17 @@ Il remplit les tâches suivantes, qui sont intransmissibles et inaliénables:
 
 <sup>4</sup> Il fixe une indemnité appropriée destinée à ses membres pour la participation à des séances et des cours de formation.
 
-<sup>5</sup> Pour les institutions de prévoyance qui revêtent la forme d’une société coopérative, l’administration peut se charger des tâches énumérées aux al. 1 à 4, à condition que celles-ci ne fassent pas partie des tâches intransmissibles de l’assemblée générale définies à l’art. 879 CO[^169].
+<sup>5</sup> Pour les institutions de prévoyance qui revêtent la forme d’une société coopérative, l’administration peut se charger des tâches énumérées aux al. 1 à 4, à condition que celles-ci ne fassent pas partie des tâches intransmissibles de l’assemblée générale définies à l’art. 879 CO[^170].
 
 <sup>6</sup> L’art. 50, al. 2, 2<sup>e</sup> phrase, est réservé.
 
-###### Art. 51b[^170] Intégrité et loyauté des responsables
+###### Art. 51b[^171] Intégrité et loyauté des responsables
 
 <sup>1</sup> Les personnes chargées de gérer ou d’administrer l’institution de prévoyance ou sa fortune doivent jouir d’une bonne réputation et offrir toutes les garanties d’une activité irréprochable.
 
 <sup>2</sup> Elles sont tenues, dans l’accomplissement de leurs tâches, de respecter le devoir de diligence fiduciaire et de servir les intérêts des assurés de l’institution de prévoyance. À cette fin, elles veillent à ce que leur situation personnelle et professionnelle n’entraîne aucun conflit d’intérêts.
 
-###### Art. 51c[^171] Actes juridiques passés avec des personnes proches
+###### Art. 51c[^172] Actes juridiques passés avec des personnes proches
 
 <sup>1</sup> Les actes juridiques passés par les institutions de prévoyance se conforment aux conditions usuelles du marché.
 
@@ -812,27 +812,27 @@ Il remplit les tâches suivantes, qui sont intransmissibles et inaliénables:
 
 <sup>4</sup> L’institution de prévoyance fait figurer dans son rapport annuel le nom et la fonction des experts, des conseillers en placement et des gestionnaires en placement auxquels elle a fait appel.
 
-###### Art. 52[^172] Responsabilité
+###### Art. 52[^173] Responsabilité
 
-<sup>1</sup> Les personnes chargées d’administrer ou de gérer l’institution de prévoyance et les experts en matière de prévoyance professionnelle répondent du dommage qu’ils lui causent intentionnellement ou par négligence.[^173]
+<sup>1</sup> Les personnes chargées d’administrer ou de gérer l’institution de prévoyance et les experts en matière de prévoyance professionnelle répondent du dommage qu’ils lui causent intentionnellement ou par négligence.[^174]
 
-<sup>2</sup> L’action en réparation du dommage dirigée contre les organes responsables en vertu des dispositions ci-dessus se prescrit par cinq ans à compter du jour où la personne lésée a eu connaissance du dommage ainsi que de la personne tenue à réparation et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.[^174]
+<sup>2</sup> L’action en réparation du dommage dirigée contre les organes responsables en vertu des dispositions ci-dessus se prescrit par cinq ans à compter du jour où la personne lésée a eu connaissance du dommage ainsi que de la personne tenue à réparation et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.[^175]
 
 <sup>3</sup> Celui qui en tant qu’organe d’une institution de prévoyance est tenu d’effectuer un dédommagement, doit en informer les autres organes impliqués dans le recours contre le tiers responsable. Le délai de prescription de cinq ans pour l’exercice du droit de recours commence au moment où le dédommagement est effectué.
 
-<sup>4</sup> L’art. 755 CO[^175] s’applique par analogie à la responsabilité de l’organe de révision.[^176]
+<sup>4</sup> L’art. 755 CO[^176] s’applique par analogie à la responsabilité de l’organe de révision.[^177]
 
-###### Art. 52a[^177] Vérification
+###### Art. 52a[^178] Vérification
 
 <sup>1</sup> L’institution de prévoyance désigne pour la vérification un organe de révision et un expert en matière de prévoyance professionnelle.
 
 <sup>2</sup> L’organe suprême de l’institution de prévoyance remet le rapport de l’organe de révision à l’autorité de surveillance et à l’expert en matière de prévoyance professionnelle et le tient à la disposition des assurés.
 
-###### Art. 52b[^178] Agrément des organes de révision dans la prévoyance professionnelle
+###### Art. 52b[^179] Agrément des organes de révision dans la prévoyance professionnelle
 
-Peuvent exercer la fonction d’organe de révision les personnes physiques et les entreprises de révision qui sont agréées par les autorités fédérales de surveillance de la révision en tant qu’experts-réviseurs au sens de à la loi du 16 décembre 2005 sur la surveillance de la révision[^179].
+Peuvent exercer la fonction d’organe de révision les personnes physiques et les entreprises de révision qui sont agréées par les autorités fédérales de surveillance de la révision en tant qu’experts-réviseurs au sens de à la loi du 16 décembre 2005 sur la surveillance de la révision[^180].
 
-###### Art. 52c[^180] Tâches de l’organe de révision
+###### Art. 52c[^181] Tâches de l’organe de révision
 
 <sup>1</sup>
 
@@ -850,7 +850,7 @@ L’organe de révision vérifie:
 
 <sup>3</sup> L’organe de révision commente au besoin les résultats de ses vérifications à l’intention de l’organe suprême de l’institution de prévoyance.
 
-###### Art. 52d[^181] Agrément des experts en matière de prévoyance professionnelle
+###### Art. 52d[^182] Agrément des experts en matière de prévoyance professionnelle
 
 <sup>1</sup> Les experts en matière de prévoyance professionnelle doivent être agréés par la Commission de haute surveillance.
 
@@ -864,7 +864,7 @@ Les conditions d’agrément sont les suivantes:
 
 <sup>3</sup> La Commission de haute surveillance peut définir plus précisément les conditions d’agrément.
 
-###### Art. 52e[^182] Tâches de l’expert en matière de prévoyance professionnelle
+###### Art. 52e[^183] Tâches de l’expert en matière de prévoyance professionnelle
 
 <sup>1</sup>
 
@@ -877,21 +877,21 @@ L’expert en matière de prévoyance professionnelle examine périodiquement:
 
 Il soumet des recommandations à l’organe suprême de l’institution de prévoyance concernant notamment:
 
-- a.[^183] le taux d’intérêt technique et les autres bases techniques;
+- a.[^184] le taux d’intérêt technique et les autres bases techniques;
 - b. les mesures à prendre en cas de découvert.
 
 <sup>3</sup> Si l’organe suprême ne suit pas les recommandations de l’expert en matière de prévoyance professionnelle et qu’il s’avère que la sécurité de l’institution de prévoyance est compromise, l’expert en informe l’autorité de surveillance.
 
-###### Art. 53[^184]
+###### Art. 53[^185]
 
-###### Art. 53a[^185] Dispositions d’exécution
+###### Art. 53a[^186] Dispositions d’exécution
 
 Le Conseil fédéral édicte des dispositions concernant:
 
 - a. les affaires que les personnes chargées de l’administration de la fortune peuvent mener pour leur propre compte;
 - b. l’admissibilité des avantages financiers obtenus par des personnes en relation avec une activité qu’elles exercent pour une institution de prévoyance, et l’obligation de déclarer ces avantages.
 
-###### Art. 53b[^186] Liquidation partielle
+###### Art. 53b[^187] Liquidation partielle
 
 <sup>1</sup>
 
@@ -903,17 +903,17 @@ Les institutions de prévoyance fixent dans leurs règlements les conditions et 
 
 <sup>2</sup> Les prescriptions réglementaires concernant les conditions et la procédure de liquidation partielle doivent être approuvées par l’autorité de surveillance.
 
-###### Art. 53c[^187] Liquidation totale
+###### Art. 53c[^188] Liquidation totale
 
 Lors de la dissolution d’une institution de prévoyance (liquidation totale), l’autorité de surveillance décide si les conditions et la procédure sont observées et approuve le plan de répartition.
 
-###### Art. 53d[^188] Procédure en cas de liquidation partielle ou totale
+###### Art. 53d[^189] Procédure en cas de liquidation partielle ou totale
 
 <sup>1</sup> Lors de la liquidation partielle ou totale de l’institution de prévoyance, le principe de l’égalité de traitement et les principes techniques reconnus doivent être respectés. Le Conseil fédéral définit les principes.
 
 <sup>2</sup> Les fonds libres doivent être calculés en fonction de la fortune, dont les éléments sont évalués sur la base des valeurs de revente.
 
-<sup>3</sup> Les institutions de prévoyance peuvent déduire proportionnellement les découverts techniques pour autant que cela ne réduise pas l’avoir de vieillesse (art. 15).[^189]
+<sup>3</sup> Les institutions de prévoyance peuvent déduire proportionnellement les découverts techniques pour autant que cela ne réduise pas l’avoir de vieillesse (art. 15).[^190]
 
 <sup>4</sup>
 
@@ -926,11 +926,11 @@ L’organe paritaire désigné ou l’organe compétent fixe, dans le cadre des 
 
 <sup>5</sup> L’institution de prévoyance informe les assurés et les bénéficiaires de rentes sur la liquidation partielle ou totale de manière complète et en temps utile. Elle leur permet notamment de consulter le plan de répartition.
 
-<sup>6</sup> Les assurés et les bénéficiaires de rentes ont le droit de faire vérifier par l’autorité de surveillance compétente les conditions, la procédure et le plan de répartition et de leur demander de rendre une décision. Un recours contre la décision de l’autorité de surveillance n’a d’effet suspensif que si le président de la cour compétente du Tribunal administratif fédéral ou le juge instructeur le décide, d’office ou sur requête du recourant. En l’absence d’effet suspensif, la décision du Tribunal administratif fédéral n’a d’effet qu’à l’avantage ou au détriment du recourant.[^190]
+<sup>6</sup> Les assurés et les bénéficiaires de rentes ont le droit de faire vérifier par l’autorité de surveillance compétente les conditions, la procédure et le plan de répartition et de leur demander de rendre une décision. Un recours contre la décision de l’autorité de surveillance n’a d’effet suspensif que si le président de la cour compétente du Tribunal administratif fédéral ou le juge instructeur le décide, d’office ou sur requête du recourant. En l’absence d’effet suspensif, la décision du Tribunal administratif fédéral n’a d’effet qu’à l’avantage ou au détriment du recourant.[^191]
 
-###### Art. 53e[^191] Résiliation des contrats
+###### Art. 53e[^192] Résiliation des contrats
 
-<sup>1</sup> Lors de résiliations de contrats entre des institutions d’assurance et des institutions de prévoyance soumises à la LFLP[^192], il existe un droit à la réserve mathématique.
+<sup>1</sup> Lors de résiliations de contrats entre des institutions d’assurance et des institutions de prévoyance soumises à la LFLP[^193], il existe un droit à la réserve mathématique.
 
 <sup>2</sup> Le droit défini à l’al. 1 est augmenté d’une participation proportionnelle aux excédents; les coûts du rachat sont toutefois déduits. L’institution d’assurance doit fournir à l’institution de prévoyance un décompte détaillé et compréhensible.
 
@@ -938,7 +938,7 @@ L’organe paritaire désigné ou l’organe compétent fixe, dans le cadre des 
 
 <sup>4</sup> Si l’employeur résilie le contrat d’affiliation avec son institution de prévoyance, le maintien des rentiers dans l’actuelle institution de prévoyance ou leur transfert à la nouvelle institution est réglé par accord entre l’ancienne institution de prévoyance et la nouvelle, dans la mesure où ledit contrat d’adhésion ne prévoit pas de règle particulière pour ce cas. En l’absence de règle ou si aucun accord n’est conclu entre l’ancienne institution de prévoyance et la nouvelle, les rentiers restent affiliés à la première.
 
-<sup>4bis</sup> Si le contrat d’affiliation prévoit que les rentiers quittent l’ancienne institution de prévoyance lors de la résiliation du contrat d’affiliation, l’employeur peut résilier ce contrat uniquement si une nouvelle institution de prévoyance a confirmé par écrit qu’elle prend en charge ces personnes aux mêmes conditions.[^193]
+<sup>4bis</sup> Si le contrat d’affiliation prévoit que les rentiers quittent l’ancienne institution de prévoyance lors de la résiliation du contrat d’affiliation, l’employeur peut résilier ce contrat uniquement si une nouvelle institution de prévoyance a confirmé par écrit qu’elle prend en charge ces personnes aux mêmes conditions.[^194]
 
 <sup>5</sup> Si l’institution de prévoyance résilie le contrat d’affiliation avec l’employeur, le maintien des rentiers dans l’actuelle institution ou leur transfert à la nouvelle institution est réglé par accord entre l’ancienne institution de prévoyance et la nouvelle. En l’absence d’accord, les rentiers restent affiliés à l’ancienne institution de prévoyance.
 
@@ -948,7 +948,7 @@ L’organe paritaire désigné ou l’organe compétent fixe, dans le cadre des 
 
 <sup>8</sup> Le Conseil fédéral règle les détails, en particulier les exigences pour la justification des coûts et le calcul de la réserve mathématique.
 
-###### Art. 53f[^194] Droit de résiliation légal
+###### Art. 53f[^195] Droit de résiliation légal
 
 <sup>1</sup> L’institution de prévoyance ou l’institution d’assurance doivent annoncer par écrit à l’autre partie contractante toute modification substantielle d’un contrat d’affiliation ou d’un contrat d’assurance au moins 6 mois avant que la modification prenne effet.
 
@@ -967,11 +967,11 @@ Sont considérées comme des modifications substantielles du contrat d’affilia
 
 <sup>5</sup> Les modifications au sens de l’al. 4 ne sont pas considérées comme substantielles lorsqu’elles découlent de la révision d’une base légale.
 
-## Titre 2[^195] Fondations de placement
+## Titre 2[^196] Fondations de placement
 
 ###### Art. 53g But et droit applicable
 
-<sup>1</sup> Des fondations au sens des art. 80 à 89*a* CC[^196] peuvent être constituées pour la gestion et l’administration commune de la fortune.[^197]
+<sup>1</sup> Des fondations au sens des art. 80 à 89*a* CC[^197] peuvent être constituées pour la gestion et l’administration commune de la fortune.[^198]
 
 <sup>2</sup> Les fondations de placement sont des institutions qui servent à la prévoyance professionnelle. Elles sont soumises à la présente loi. Dans la mesure où la présente loi et ses ordonnances d’application ne contiennent pas de règles spéciales applicables aux fondations de placement, les dispositions générales du droit des fondations sont applicables à titre subsidiaire.
 
@@ -1013,13 +1013,13 @@ En cas de faillite de la fondation de placement, les avoirs et les droits liés 
 
 Le Conseil fédéral édicte des dispositions:
 
-- a.[^198] sur le cercle des investisseurs;
+- a.[^199] sur le cercle des investisseurs;
 - b. sur l’augmentation et l’utilisation de la fortune de base;
 - c. sur la fondation, l’organisation et la dissolution;
 - d. sur les placements, l’établissement des comptes et la révision;
 - e. sur les droits des investisseurs.
 
-## Titre 3 Fonds de garantie et institution supplétive[^199]
+## Titre 3 Fonds de garantie et institution supplétive[^200]
 
 ### Chapitre 1 Supports juridiques
 
@@ -1036,7 +1036,7 @@ Le Conseil fédéral charge ces fondations:
 
 <sup>3</sup> Si les organisations faîtières des salariés et des employeurs ne parviennent pas à instituer ensemble une fondation, le Conseil fédéral en provoquera lui-même la création.
 
-<sup>4</sup> Les fondations sont réputées autorités au sens de l’art. 1, al. 2, let. e, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^200].
+<sup>4</sup> Les fondations sont réputées autorités au sens de l’art. 1, al. 2, let. e, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^201].
 
 ###### Art. 55 Conseils de fondation
 
@@ -1050,24 +1050,24 @@ Le Conseil fédéral charge ces fondations:
 
 ### Chapitre 2 Fonds de garantie
 
-###### Art. 56[^201] Tâches
+###### Art. 56[^202] Tâches
 
 <sup>1</sup>
 
 Le fonds de garantie assume les tâches suivantes:
 
 - a. il verse des subsides aux institutions de prévoyance dont la structure d’âge est défavorable;
-- b.[^202] il garantit les prestations légales dues par des institutions de prévoyance devenues insolvables ou, lorsqu’il s’agit d’avoirs oubliés, par des institutions liquidées;
-- c. il garantit les prestations réglementaires qui vont au-delà des prestations légales et qui sont dues par des institutions de prévoyance devenues insolvables, pour autant que ces prestations reposent sur des rapports de prévoyance auxquels la LFLP[^203] est applicable;
-- d.[^204] il dédommage l’institution supplétive des frais dus aux activités exercées conformément aux art. 11, al. 3<sup>bis</sup> et 60, al. 2, de la présente loi et 4, al. 2, LFLP qui ne peuvent être répercutés sur l’auteur du dommage;
+- b.[^203] il garantit les prestations légales dues par des institutions de prévoyance devenues insolvables ou, lorsqu’il s’agit d’avoirs oubliés, par des institutions liquidées;
+- c. il garantit les prestations réglementaires qui vont au-delà des prestations légales et qui sont dues par des institutions de prévoyance devenues insolvables, pour autant que ces prestations reposent sur des rapports de prévoyance auxquels la LFLP[^204] est applicable;
+- d.[^205] il dédommage l’institution supplétive des frais dus aux activités exercées conformément aux art. 11, al. 3<sup>bis</sup> et 60, al. 2, de la présente loi et 4, al. 2, LFLP qui ne peuvent être répercutés sur l’auteur du dommage;
 - e. il couvre, en cas de liquidation totale ou partielle survenant pendant les cinq années qui suivent l’entrée en vigueur de la LFLP, le défaut de capital de couverture qui résulte de l’application de cette loi;
-- f.[^205] il fait office de Centrale du 2<sup>e</sup> pilier pour la coordination, la transmission et le stockage d’informations relatives aux avoirs de prévoyance, conformément aux art. 24*a* à 24*f* LFLP;
-- g.[^206] il est, pour l’application de l’art. 89*a*, l’organisme de liaison dans les relations avec les États membres de la Communauté européenne[^207] et de l’Association européenne de libre-échange; le Conseil fédéral édicte les dispositions d’exécution;
-- h.[^208] il dédommage la caisse de compensation de l’AVS des frais dus aux activités exercées en vertu de l’art. 11 et qui ne peuvent être répercutés sur l’em-ployeur responsable.
+- f.[^206] il fait office de Centrale du 2<sup>e</sup> pilier pour la coordination, la transmission et le stockage d’informations relatives aux avoirs de prévoyance, conformément aux art. 24*a* à 24*f* LFLP;
+- g.[^207] il est, pour l’application de l’art. 89*a*, l’organisme de liaison dans les relations avec les États membres de la Communauté européenne[^208] et de l’Association européenne de libre-échange; le Conseil fédéral édicte les dispositions d’exécution;
+- h.[^209] il dédommage la caisse de compensation de l’AVS des frais dus aux activités exercées en vertu de l’art. 11 et qui ne peuvent être répercutés sur l’em-ployeur responsable.
 
-<sup>2</sup> La garantie visée à l’al. 1, let. c, couvre au plus les prestations calculées sur la base d’un salaire déterminant au sens de la LAVS[^209] égal à une fois et demie le montant-limite supérieur prévu à l’art. 8, al. 1, de la présente loi.
+<sup>2</sup> La garantie visée à l’al. 1, let. c, couvre au plus les prestations calculées sur la base d’un salaire déterminant au sens de la LAVS[^210] égal à une fois et demie le montant-limite supérieur prévu à l’art. 8, al. 1, de la présente loi.
 
-<sup>3</sup> Lorsque plusieurs employeurs sans lien économique ou financier étroit entre eux ou plusieurs associations sont affiliés à une même institution de prévoyance, la caisse de pensions insolvable de chaque employeur ou association est traitée en règle générale de la même manière que les institutions de prévoyance insolvables. Il convient d’évaluer séparément l’insolvabilité des caisses de pensions affiliées. Le Conseil fédéral fixe les modalités d’application.[^210]
+<sup>3</sup> Lorsque plusieurs employeurs sans lien économique ou financier étroit entre eux ou plusieurs associations sont affiliés à une même institution de prévoyance, la caisse de pensions insolvable de chaque employeur ou association est traitée en règle générale de la même manière que les institutions de prévoyance insolvables. Il convient d’évaluer séparément l’insolvabilité des caisses de pensions affiliées. Le Conseil fédéral fixe les modalités d’application.[^211]
 
 <sup>4</sup> Le Conseil fédéral définit les conditions préalables auxquelles est subordonné le versement des prestations.
 
@@ -1075,17 +1075,17 @@ Le fonds de garantie assume les tâches suivantes:
 
 <sup>6</sup> Le fonds de garantie tient des comptes séparés pour chacune de ses tâches.
 
-###### Art. 56a[^211] Recours et droit au remboursement
+###### Art. 56a[^212] Recours et droit au remboursement
 
-<sup>1</sup> Le fonds de garantie peut, vis-à-vis des personnes responsables de l’insolvabilité de l’institution de prévoyance ou de la caisse de pensions affiliée, participer aux prétentions de l’institution au moment du versement des prestations garanties et jusqu’à concurrence de celles-ci.[^212]
+<sup>1</sup> Le fonds de garantie peut, vis-à-vis des personnes responsables de l’insolvabilité de l’institution de prévoyance ou de la caisse de pensions affiliée, participer aux prétentions de l’institution au moment du versement des prestations garanties et jusqu’à concurrence de celles-ci.[^213]
 
 <sup>2</sup> Les prestations indûment versées sont remboursées au fonds de garantie.
 
 <sup>3</sup> Le droit au remboursement selon l’al. 2 se prescrit par un an après que le fonds de garantie en a eu connaissance, mais au plus tard par cinq ans après le versement de la prestation. Si le droit à restitution découle d’un acte punissable pour lequel le droit pénal fixe un délai de prescription plus long, ce délai est applicable.
 
-###### Art. 57[^213] Affiliation au fonds de garantie
+###### Art. 57[^214] Affiliation au fonds de garantie
 
-Les institutions de prévoyance soumises à la LFLP[^214] sont affiliées au fonds de garantie.
+Les institutions de prévoyance soumises à la LFLP[^215] sont affiliées au fonds de garantie.
 
 ###### Art. 58 Subsides pour structure d’âge défavorable
 
@@ -1104,19 +1104,19 @@ Les indépendants ne seront pris en considération, pour le calcul des subsides,
 - a. dans l’année qui suit l’entrée en vigueur de la présente loi ou le début de leur activité indépendante, ou
 - b. sitôt après avoir été soumis à l’assurance obligatoire pendant au moins six mois.
 
-###### Art. 59[^215] Financement
+###### Art. 59[^216] Financement
 
 <sup>1</sup> Le fonds de garantie est financé par les institutions de prévoyance qui lui sont affiliées.
 
 <sup>2</sup> Le Conseil fédéral fixe les modalités d’application.
 
-<sup>3</sup> Il règle le financement des tâches assumées par le fonds de garantie conformément à l’art. 56, al. 1, let. f.[^216]
+<sup>3</sup> Il règle le financement des tâches assumées par le fonds de garantie conformément à l’art. 56, al. 1, let. f.[^217]
 
-<sup>4</sup> Pour combler des manques de liquidités en relation avec le financement des prestations d’insolvabilité au sens de l’art. 56, al. 1, let. b, c et d, la Confédération peut octroyer au fonds de garantie des prêts aux conditions du marché. L’octroi de ces prêts peut être soumis à des conditions.[^217]
+<sup>4</sup> Pour combler des manques de liquidités en relation avec le financement des prestations d’insolvabilité au sens de l’art. 56, al. 1, let. b, c et d, la Confédération peut octroyer au fonds de garantie des prêts aux conditions du marché. L’octroi de ces prêts peut être soumis à des conditions.[^218]
 
 ### Chapitre 3 Institution supplétive
 
-###### Art. 60 Tâches[^218]
+###### Art. 60 Tâches[^219]
 
 <sup>1</sup> L’institution supplétive est une institution de prévoyance.
 
@@ -1128,20 +1128,20 @@ Elle est tenue:
 - b. d’affilier les employeurs qui en font la demande;
 - c. d’admettre les personnes qui demandent à se faire assurer à titre facultatif;
 - d. de servir les prestations prévues à l’art. 12;
-- e.[^219] d’affilier l’assurance-chômage et de réaliser la couverture obligatoire des bénéficiaires d’indemnités journalières annoncés par cette assurance;
-- f.[^220] d’admettre les personnes bénéficiant d’un partage de la prévoyance professionnelle à la suite d’un divorce conformément à l’art. 60*a*.
+- e.[^220] d’affilier l’assurance-chômage et de réaliser la couverture obligatoire des bénéficiaires d’indemnités journalières annoncés par cette assurance;
+- f.[^221] d’admettre les personnes bénéficiant d’un partage de la prévoyance professionnelle à la suite d’un divorce conformément à l’art. 60*a*.
 
-<sup>2bis</sup> L’institution supplétive peut rendre des décisions afin de remplir les obligations prévues à l’al. 2, let. a et b, et à l’art. 12, al. 2. Ces décisions sont assimilables à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^221].[^222]
+<sup>2bis</sup> L’institution supplétive peut rendre des décisions afin de remplir les obligations prévues à l’al. 2, let. a et b, et à l’art. 12, al. 2. Ces décisions sont assimilables à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^222].[^223]
 
 <sup>3</sup> L’institution supplétive ne doit bénéficier d’aucun privilège pouvant entraîner des distorsions de la concurrence.
 
 <sup>4</sup> L’institution supplétive crée des agences régionales.
 
-<sup>5</sup> L’institution supplétive gère les comptes de libre passage conformément à l’art. 4, al. 2, de la LFLP[^223]. Elle tient à cet effet un compte spécial.[^224]
+<sup>5</sup> L’institution supplétive gère les comptes de libre passage conformément à l’art. 4, al. 2, de la LFLP[^224]. Elle tient à cet effet un compte spécial.[^225]
 
-<sup>6</sup> L’institution supplétive n’a pas l’obligation de reprendre les engagements liés aux rentes en cours.[^225]
+<sup>6</sup> L’institution supplétive n’a pas l’obligation de reprendre les engagements liés aux rentes en cours.[^226]
 
-###### Art. 60a[^226] Prestation de sortie ou rente viagère transférée à la suite d’un divorce
+###### Art. 60a[^227] Prestation de sortie ou rente viagère transférée à la suite d’un divorce
 
 <sup>1</sup> Lorsqu’une personne bénéficie d’une prestation de sortie ou d’une rente viagère à la suite d’un divorce mais qu’elle ne peut faire porter cette prestation ou cette rente à un compte auprès d’une institution de prévoyance, elle peut en exiger le transfert à l’institution supplétive.
 
@@ -1151,7 +1151,7 @@ Elle est tenue:
 
 <sup>4</sup> L’art. 37, al. 3, est applicable par analogie.
 
-###### Art. 60b[^227] Placement temporaire des avoirs de libre passage auprès de la Trésorerie fédérale
+###### Art. 60b[^228] Placement temporaire des avoirs de libre passage auprès de la Trésorerie fédérale
 
 <sup>1</sup> L’institution supplétive peut placer auprès de l’Administration fédérale des finances (AFF), jusqu’à un montant maximal de 10 milliards de francs, la fortune provenant des comptes de libre passage qu’elle gère, à condition que son taux de couverture soit inférieur à 105 % dans le domaine du libre passage.
 
@@ -1159,35 +1159,35 @@ Elle est tenue:
 
 <sup>3</sup> L’AFF et l’institution supplétive conviennent des modalités dans un contrat de droit public.
 
-## Titre 4 Surveillance et haute surveillance[^228]
+## Titre 4 Surveillance et haute surveillance[^229]
 
-### Chapitre 1 Surveillance[^229]
+### Chapitre 1 Surveillance[^230]
 
-###### Art. 61[^230] Autorité de surveillance
+###### Art. 61[^231] Autorité de surveillance
 
-<sup>1</sup> Les cantons désignent l’autorité chargée de surveiller les institutions de prévoyance et les institutions servant à la prévoyance qui ont leur siège sur le territoire cantonal.[^231]
+<sup>1</sup> Les cantons désignent l’autorité chargée de surveiller les institutions de prévoyance et les institutions servant à la prévoyance qui ont leur siège sur le territoire cantonal.[^232]
 
 <sup>2</sup> Les cantons peuvent se regrouper en une région de surveillance commune et désigner une autorité de surveillance pour cette région.
 
-<sup>3</sup> L’autorité de surveillance est un établissement de droit public doté de la personnalité juridique. Elle n’est soumise à aucune directive dans l’exercice de ses fonctions.[^232]
+<sup>3</sup> L’autorité de surveillance est un établissement de droit public doté de la personnalité juridique. Elle n’est soumise à aucune directive dans l’exercice de ses fonctions.[^233]
 
 ###### Art. 62 Tâches
 
 <sup>1</sup>
 
-L’autorité de surveillance s’assure que les institutions de prévoyance, les organes de révision dans la prévoyance professionnelle, les experts en matière de prévoyance professionnelle et les institutions servant à la prévoyance se conforment aux dispositions légales et que la fortune est employée conformément à sa destination; en particulier:[^233]
+L’autorité de surveillance s’assure que les institutions de prévoyance, les organes de révision dans la prévoyance professionnelle, les experts en matière de prévoyance professionnelle et les institutions servant à la prévoyance se conforment aux dispositions légales et que la fortune est employée conformément à sa destination; en particulier:[^234]
 
-- a.[^234] elle vérifie que les dispositions statutaires et réglementaires des institutions de prévoyance et des institutions servant à la prévoyance sont conformes aux dispositions légales;
-- b.[^235] elle exige de l’institution de prévoyance et de l’institution qui sert à la prévoyance un rapport annuel, notamment sur leur activité;
+- a.[^235] elle vérifie que les dispositions statutaires et réglementaires des institutions de prévoyance et des institutions servant à la prévoyance sont conformes aux dispositions légales;
+- b.[^236] elle exige de l’institution de prévoyance et de l’institution qui sert à la prévoyance un rapport annuel, notamment sur leur activité;
 - c. elle prend connaissance des rapports de l’organe de contrôle et de l’expert en matière de prévoyance professionnelle;
 - d. elle prend les mesures propres à éliminer les insuffisances constatées;
-- e.[^236] elle connaît des contestations relatives au droit de l’assuré d’être informé conformément aux art. 65*a* et 86*b*, al. 2; cette procédure est en principe gratuite pour les assurés.
+- e.[^237] elle connaît des contestations relatives au droit de l’assuré d’être informé conformément aux art. 65*a* et 86*b*, al. 2; cette procédure est en principe gratuite pour les assurés.
 
-<sup>2</sup> L’autorité de surveillance exerce aussi, pour les fondations, les attributions prévues aux art. 85 à 86*b* CC[^237].[^238]
+<sup>2</sup> L’autorité de surveillance exerce aussi, pour les fondations, les attributions prévues aux art. 85 à 86*b* CC[^238].[^239]
 
-<sup>3</sup> Le Conseil fédéral peut édicter des dispositions concernant l’approbation, par les autorités de surveillance, de fusions et de transformations ainsi que l’exercice de la surveillance lors de liquidations et de liquidations partielles d’institutions de prévoyance.[^239]
+<sup>3</sup> Le Conseil fédéral peut édicter des dispositions concernant l’approbation, par les autorités de surveillance, de fusions et de transformations ainsi que l’exercice de la surveillance lors de liquidations et de liquidations partielles d’institutions de prévoyance.[^240]
 
-###### Art. 62a[^240] Moyens de surveillance
+###### Art. 62a[^241] Moyens de surveillance
 
 <sup>1</sup> Pour remplir ses tâches, l’autorité de surveillance se fonde sur les rapports des experts en matière de prévoyance professionnelle et des organes de révision.
 
@@ -1207,13 +1207,13 @@ L’autorité de surveillance peut au besoin:
 
 <sup>3</sup> Les mesures relevant de la surveillance sont à la charge de l’institution de prévoyance ou de l’institution servant à la prévoyance qui les a occasionnées. Les coûts liés à la révocation prévue par l’al. 2, let. h, sont à la charge de l’organe de révision ou de l’expert en matière de prévoyance professionnelle concerné.
 
-###### Art. 63[^241]
+###### Art. 63[^242]
 
-###### Art. 63a[^242]
+###### Art. 63a[^243]
 
-### Chapitre 2 Haute surveillance[^243]
+### Chapitre 2 Haute surveillance[^244]
 
-###### Art. 64[^244] Commission de haute surveillance
+###### Art. 64[^245] Commission de haute surveillance
 
 <sup>1</sup> Le Conseil fédéral nomme une commission de haute surveillance composée de sept à neuf membres. Il en désigne le président et le vice-président. Les membres doivent être des spécialistes indépendants. Chacun des partenaires sociaux est représenté par un membre. La durée des mandats est de quatre ans.
 
@@ -1221,9 +1221,9 @@ L’autorité de surveillance peut au besoin:
 
 <sup>3</sup> La responsabilité de la Confédération n’est engagée pour les actes de la Commission de haute surveillance et de son secrétariat que si des devoirs de fonction essentiels ont été violés et que les dommages ne résultent pas d’une violation des obligations d’un assujetti visé à l’art. 64*a*.
 
-- [tab] <sup>4</sup> Au surplus, la loi du 14 mars 1958 sur la responsabilité[^245] est applicable.
+- [tab] <sup>4</sup> Au surplus, la loi du 14 mars 1958 sur la responsabilité[^246] est applicable.
 
-###### Art. 64a[^246] Tâches
+###### Art. 64a[^247] Tâches
 
 <sup>1</sup>
 
@@ -1241,13 +1241,13 @@ La Commission de haute surveillance exerce la haute surveillance sur les autorit
 
 <sup>3</sup> Elle présente chaque année un rapport d’activité au Conseil fédéral par l’intermédiaire du Département fédéral de l’intérieur.
 
-###### Art. 64b[^247] Secrétariat
+###### Art. 64b[^248] Secrétariat
 
 <sup>1</sup> La Commission de haute surveillance est dotée d’un secrétariat permanent rattaché administrativement à l’Office fédéral des assurances sociales.
 
 <sup>2</sup> Le secrétariat remplit les tâches qui lui incombent en vertu du règlement d’organisation et de gestion de la Commission de haute surveillance.
 
-###### Art. 64c[^248] Coûts
+###### Art. 64c[^249] Coûts
 
 <sup>1</sup>
 
@@ -1260,30 +1260,30 @@ Les coûts de la Commission de haute surveillance et du secrétariat sont couver
 
 La taxe annuelle de surveillance est perçue:
 
-- a.[^249] auprès des autorités de surveillance, en fonction du nombre d’institutions de prévoyance surveillées ainsi que du nombre d’assurés actifs et du nombre de rentes versées;
+- a.[^250] auprès des autorités de surveillance, en fonction du nombre d’institutions de prévoyance surveillées ainsi que du nombre d’assurés actifs et du nombre de rentes versées;
 - b. auprès du fonds de garantie, de l’institution supplétive et des fondations de placement, sur la base de la fortune et, le cas échéant, du nombre de compartiments d’investissement.
 
 <sup>3</sup> Le Conseil fédéral détermine les coûts de surveillance imputables, règle les modalités de calcul et fixe le tarif des émoluments.
 
-<sup>4</sup> Les autorités de surveillance transfèrent la charge de la taxe de surveillance perçue en vertu de l’al. 2, let. a, aux institutions de prévoyance qu’elles surveillent.[^250]
+<sup>4</sup> Les autorités de surveillance transfèrent la charge de la taxe de surveillance perçue en vertu de l’al. 2, let. a, aux institutions de prévoyance qu’elles surveillent.[^251]
 
 # Partie 4 Financement des institutions de prévoyance
 
-## Titre 1 Dispositions générales[^251]
+## Titre 1 Dispositions générales[^252]
 
 ###### Art. 65 Principe
 
 <sup>1</sup> Les institutions de prévoyance doivent offrir en tout temps la garantie qu’elles peuvent remplir leurs engagements.
 
-<sup>2</sup> Elles règlent leur système de cotisations et leur financement de telle manière que les prestations prévues par la présente loi puissent être fournies dès qu’elles sont exigibles. À cet égard, elles ne peuvent se fonder que sur l’effectif des assurés et des rentiers à une date donnée (bilan en caisse fermée). Les art. 72*a* à 72*g* sont réservés.[^252]
+<sup>2</sup> Elles règlent leur système de cotisations et leur financement de telle manière que les prestations prévues par la présente loi puissent être fournies dès qu’elles sont exigibles. À cet égard, elles ne peuvent se fonder que sur l’effectif des assurés et des rentiers à une date donnée (bilan en caisse fermée). Les art. 72*a* à 72*g* sont réservés.[^253]
 
-<sup>2bis</sup> La fortune de prévoyance de l’institution couvre la totalité de ses engagements (capitalisation complète). Les art. 65*c* et 72*a* à 72*g* sont réservés.[^253]
+<sup>2bis</sup> La fortune de prévoyance de l’institution couvre la totalité de ses engagements (capitalisation complète). Les art. 65*c* et 72*a* à 72*g* sont réservés.[^254]
 
-<sup>3</sup> Les frais d’administration des institutions de prévoyance sont portés au compte d’exploitation. Le Conseil fédéral édicte des dispositions relatives aux frais d’exploitation et fixe de quelle manière ils doivent être pris en compte.[^254]
+<sup>3</sup> Les frais d’administration des institutions de prévoyance sont portés au compte d’exploitation. Le Conseil fédéral édicte des dispositions relatives aux frais d’exploitation et fixe de quelle manière ils doivent être pris en compte.[^255]
 
-<sup>4</sup> Le Conseil fédéral détermine un capital de prévoyance initial et des prestations de garantie pour la création d’institutions de prévoyance collectives ou communes qui sont soumises à la LFLP[^255], quelle que soit leur forme juridique ou administrative. Les institutions de prévoyance destinées à plusieurs employeurs unis par des liens étroits de nature économique ou financière et les institutions d’associations professionnelles ne sont pas concernées par la présente disposition.[^256]
+<sup>4</sup> Le Conseil fédéral détermine un capital de prévoyance initial et des prestations de garantie pour la création d’institutions de prévoyance collectives ou communes qui sont soumises à la LFLP[^256], quelle que soit leur forme juridique ou administrative. Les institutions de prévoyance destinées à plusieurs employeurs unis par des liens étroits de nature économique ou financière et les institutions d’associations professionnelles ne sont pas concernées par la présente disposition.[^257]
 
-###### Art. 65a[^257] Transparence
+###### Art. 65a[^258] Transparence
 
 <sup>1</sup> Les institutions de prévoyance doivent respecter le principe de la transparence dans la réglementation de leur système des cotisations, de leur financement, du placement du capital et de leur comptabilité.
 
@@ -1296,13 +1296,13 @@ La transparence implique que:
 - c. l’organe paritaire de l’institution de prévoyance soit en mesure d’assumer ses tâches de gestion;
 - d. les obligations d’informations à l’égard des assurés puissent être exécutées.
 
-<sup>3</sup> Les institutions de prévoyance doivent être en mesure de fournir des informations sur le rendement du capital, l’évolution du risque actuariel, les frais d’administration, les principes du calcul du capital de couverture, les provisions supplémentaires et le degré de couverture.
+<sup>3</sup> Les institutions de prévoyance doivent être en mesure de fournir des informations sur le rendement du capital, l’évolution du risque actuariel, les frais d’administration, les principes du calcul du capital de couverture, les provisions supplémentaires, le degré de couverture et les principes régissant l’exercice du droit de vote de l’institution en sa qualité d’actionnaire (art. 71*a*).[^259]
 
 <sup>4</sup> Le Conseil fédéral édicte des dispositions sur la manière dont cette information doit être étendue, sans dépenses excessives à la caisse de pensions affiliée.
 
 <sup>5</sup> Le Conseil fédéral édicte des dispositions concernant la manière dont la transparence doit être appliquée. Il édicte à cet effet des prescriptions comptables et définit les exigences pour la transparence des coûts et des rendements.
 
-###### Art. 65b[^258] Dispositions d’exécution du Conseil fédéral
+###### Art. 65b[^260] Dispositions d’exécution du Conseil fédéral
 
 Le Conseil fédéral édicte des dispositions minimales concernant:
 
@@ -1310,7 +1310,7 @@ Le Conseil fédéral édicte des dispositions minimales concernant:
 - b. d’autres réserves visant à assurer la sécurité du financement;
 - c. les réserves de fluctuation.
 
-###### Art. 65c[^259] Découvert limité dans le temps
+###### Art. 65c[^261] Découvert limité dans le temps
 
 <sup>1</sup>
 
@@ -1321,7 +1321,7 @@ Un découvert limité dans le temps et, partant, une dérogation temporaire au p
 
 <sup>2</sup> En cas de découvert, l’institution de prévoyance doit informer l’autorité de surveillance, l’employeur, les assurés et les bénéficiaires de rente du degré et des causes du découvert ainsi que des mesures prises.
 
-###### Art. 65d[^260] Mesures en cas de découvert
+###### Art. 65d[^262] Mesures en cas de découvert
 
 <sup>1</sup> L’institution de prévoyance doit résorber elle-même le découvert. Le fonds de garantie n’intervient que lorsqu’elle est insolvable.
 
@@ -1336,7 +1336,7 @@ Si d’autres mesures ne permettent pas d’atteindre cet objectif, l’institut
 
 <sup>4</sup> Si les mesures prévues à l’al. 3 se révèlent insuffisantes, l’institution de prévoyance peut décider d’appliquer tant que dure le découvert mais au plus durant 5 ans, une rémunération inférieure au taux minimal prévu à l’art. 15, al. 2, celui-ci pouvant être réduit de 0,5 % au plus.
 
-###### Art. 65e[^261] Renonciation à l’utilisation des réserves de cotisations d’employeur en cas de découvert
+###### Art. 65e[^263] Renonciation à l’utilisation des réserves de cotisations d’employeur en cas de découvert
 
 <sup>1</sup> L’institution de prévoyance peut prévoir dans son règlement qu’en cas de découvert, l’employeur peut verser des contributions sur un compte séparé de réserves de cotisations d’employeur incluant une déclaration de renonciation à leur utilisation (RCE incluant une déclaration de renonciation) et qu’il peut également transférer sur ce compte des avoirs provenant des réserves ordinaires de cotisations d’employeur.
 
@@ -1359,7 +1359,7 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 <sup>3</sup> L’employeur déduit du salaire les cotisations que les dispositions réglementaires mettent à la charge du salarié.
 
-<sup>4</sup> Il transfère à l’institution de prévoyance sa contribution ainsi que les c1otisations des salariés au plus tard à la fin du premier mois suivant l’année civile ou l’année d’assurance pour laquelle les cotisations sont dues.[^262]
+<sup>4</sup> Il transfère à l’institution de prévoyance sa contribution ainsi que les c1otisations des salariés au plus tard à la fin du premier mois suivant l’année civile ou l’année d’assurance pour laquelle les cotisations sont dues.[^264]
 
 ###### Art. 67 Couverture des risques
 
@@ -1371,18 +1371,18 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 <sup>1</sup> Les institutions d’assurance qui veulent se charger de la couverture de risques assumés par des institutions de prévoyance enregistrées conformément à la présente loi doivent assortir leurs offres de tarifs qui ne couvrent que les risques de décès et d’invalidité légalement prescrits. Le Conseil fédéral édicte des prescriptions de détail.
 
-<sup>2</sup> ...[^263]
+<sup>2</sup> ...[^265]
 
-<sup>3</sup> Les institutions d’assurance donnent aux institutions de prévoyance les indications nécessaires pour que celles-ci soient en mesure d’appliquer la transparence exigée par l’art. 65*a*.[^264]
+<sup>3</sup> Les institutions d’assurance donnent aux institutions de prévoyance les indications nécessaires pour que celles-ci soient en mesure d’appliquer la transparence exigée par l’art. 65*a*.[^266]
 
 <sup>4</sup>
 
 Les institutions d’assurance doivent, en particulier:
 
 - a. établir un décompte annuel compréhensible concernant la participation aux excédents; de ce décompte, il doit ressortir notamment sur quelles bases la participation aux excédents a été calculée et selon quelles modalités elle a été distribuée;
-- b. élaborer une présentation des coûts administratifs; le Conseil fédéral édicte des dispositions sur la manière dont les coûts administratifs doivent être pris en compte.[^265]
+- b. élaborer une présentation des coûts administratifs; le Conseil fédéral édicte des dispositions sur la manière dont les coûts administratifs doivent être pris en compte.[^267]
 
-###### Art. 68a[^266] Participation aux excédents résultant des contrats d’assurance
+###### Art. 68a[^268] Participation aux excédents résultant des contrats d’assurance
 
 <sup>1</sup> Les excédents résultant des contrats d’assurance, une fois la décision d’adapter les rentes au renchérissement prise conformément à l’art. 36, al. 2 et 3, sont crédités au capital-épargne des assurés.
 
@@ -1393,15 +1393,37 @@ Il ne peut être dérogé à l’al. 1 que:
 - a. pour les caisses de pensions affiliées à une fondation collective, lorsque la commission de prévoyance desdites caisses a formellement pris une autre décision et qu’elle l’a communiquée à la fondation collective;
 - b. pour les institutions de prévoyance qui ne sont pas organisées sous forme de fondation collective, lorsque l’organe paritaire a formellement pris une autre décision et qu’il l’a communiquée à l’institution d’assurance.
 
-###### Art. 69[^267]
+###### Art. 69[^269]
 
-###### Art. 70[^268]
+###### Art. 70[^270]
 
 ###### Art. 71 Administration de la fortune
 
 <sup>1</sup> Les institutions de prévoyance administreront leur fortune de manière à garantir la sécurité des placements, un rendement raisonnable, une répartition appropriée des risques et la couverture des besoins prévisibles de liquidités.
 
-<sup>2</sup> Une institution de prévoyance n’a pas le droit de mettre en gage ou de grever d’un engagement ses droits découlant d’un contrat d’assurance collective sur la vie ou d’un contrat de réassurance.[^269]
+<sup>2</sup> Une institution de prévoyance n’a pas le droit de mettre en gage ou de grever d’un engagement ses droits découlant d’un contrat d’assurance collective sur la vie ou d’un contrat de réassurance.[^271]
+
+###### Art. 71a[^272] Obligation de voter en qualité d’actionnaire
+
+<sup>1</sup>
+
+Pour les propositions inscrites à l’ordre du jour concernant les points ci-après, les institutions de prévoyance exercent les droits de vote liés aux actions qu’elles détiennent dans des sociétés anonymes au sens des art. 620 à 762 du code des obligations[^273] dont les actions sont cotées en bourse:
+
+- a. élection des membres du conseil d’administration, du président du conseil d’administration, des membres du comité de rémunération et du représentant indépendant;
+- b. dispositions statutaires selon l’art. 626, al. 2, du code des obligations;
+- c. dispositions statutaires et votes conformément aux dispositions des art. 732 à 735*d* du code des obligations.
+
+<sup>2</sup> Elles votent dans l’intérêt des assurés. L’intérêt des assurés est réputé respecté lorsque le vote assure la prospérité à long terme de l’institution de prévoyance.
+
+<sup>3</sup> Elles peuvent s’abstenir à condition que ce soit dans l’intérêt des assurés.
+
+<sup>4</sup> L’organe suprême de l’institution fixe dans un règlement les principes qui précisent l’intérêt de ses assurés en relation avec l’exercice du droit de vote.
+
+###### Art. 71b[^274] Obligation de faire rapport et de communiquer sur l’exercice de l’obligation de voter en qualité d’actionnaire
+
+<sup>1</sup> Les institutions de prévoyance informent leurs assurés une fois par an au moins dans un rapport synthétique de la manière dont elles ont rempli leur obligation de voter.
+
+<sup>2</sup> Lorsqu’elles ne suivent pas les propositions du conseil d’administration de la société anonyme ou s’abstiennent, elles doivent le communiquer de manière détaillée.
 
 ###### Art. 72 Financement de l’institution supplétive
 
@@ -1409,9 +1431,9 @@ Il ne peut être dérogé à l’al. 1 que:
 
 <sup>2</sup> Les dépenses incombant à l’institution supplétive en vertu de l’art. 12 seront couvertes par le fonds de garantie selon l’art. 56, al. 1, let. b.
 
-<sup>3</sup> Le fonds de garantie assume les coûts de l’institution supplétive dus aux activités exercées conformément aux art. 60, al. 2, de la présente loi et 4, al. 2, LFLP[^270], lorsqu’ils ne peuvent être répercutés sur l’auteur du dommage.[^271]
+<sup>3</sup> Le fonds de garantie assume les coûts de l’institution supplétive dus aux activités exercées conformément aux art. 60, al. 2, de la présente loi et 4, al. 2, LFLP[^275], lorsqu’ils ne peuvent être répercutés sur l’auteur du dommage.[^276]
 
-## Titre 2[^272] Financement des institutions de prévoyance de corporations de droit public en capitalisation partielle
+## Titre 2[^277] Financement des institutions de prévoyance de corporations de droit public en capitalisation partielle
 
 ###### Art. 72a Capitalisation partielle
 
@@ -1420,8 +1442,8 @@ Il ne peut être dérogé à l’al. 1 que:
 Les institutions de prévoyance de corporations de droit public qui, au moment de l’entrée en vigueur de la modification du 17 décembre 2010, ne satisfont pas aux exigences en matière de capitalisation complète et qui bénéficient de la garantie de l’état conformément à l’art. 72*c* peuvent, avec l’accord de l’autorité de surveillance, déroger au principe de la capitalisation complète (capitalisation partielle) lorsqu’un plan de financement permet d’assurer à long terme leur équilibre financier. Ce plan de financement garantit notamment:
 
 - a. la couverture intégrale des engagements pris envers les rentiers;
-- b.[^273] le maintien des taux de couverture au moins à leur valeur initiale pour l’ensemble des engagements de l’institution de prévoyance, ainsi que pour les engagements envers les assurés actifs, jusqu’à ce que l’institution atteigne la capitalisation complète;
-- c.[^274] un taux de couverture des engagements totaux pris envers les rentiers et les assurés actifs d’au moins 80 %;
+- b.[^278] le maintien des taux de couverture au moins à leur valeur initiale pour l’ensemble des engagements de l’institution de prévoyance, ainsi que pour les engagements envers les assurés actifs, jusqu’à ce que l’institution atteigne la capitalisation complète;
+- c.[^279] un taux de couverture des engagements totaux pris envers les rentiers et les assurés actifs d’au moins 80 %;
 - d. le financement intégral de toute augmentation des prestations par la capitalisation.
 
 <sup>2</sup> L’autorité de surveillance contrôle le plan de financement et approuve la poursuite de la gestion de l’institution de prévoyance selon le système de la capitalisation partielle. Elle veille à ce que le plan de financement prévoie le maintien des taux de couverture acquis.
@@ -1472,34 +1494,34 @@ Le Conseil fédéral établit tous les dix ans un rapport à l’intention de l�
 
 ## Titre 1 Contentieux
 
-###### Art. 73 Contestations et prétentions en matière de responsabilité[^275]
+###### Art. 73 Contestations et prétentions en matière de responsabilité[^280]
 
 <sup>1</sup>
 
 Chaque canton désigne un tribunal qui connaît, en dernière instance cantonale, des contestations opposant institutions de prévoyance, employeurs et ayants droit. Ce tribunal est également compétent:
 
-- a. pour les contestations avec des institutions assurant le maintien de la prévoyance au sens des art. 4, al. 1, et 26, al. 1, LFLP[^276];
+- a. pour les contestations avec des institutions assurant le maintien de la prévoyance au sens des art. 4, al. 1, et 26, al. 1, LFLP[^281];
 - b. pour les contestations avec des institutions lorsque ces contestations résultent de l’application de l’art. 82, al. 2;
 - c. pour les prétentions en matière de responsabilité selon l’art. 52;
-- d. pour le droit de recours selon l’art. 56*a*, al. 1.[^277]
+- d. pour le droit de recours selon l’art. 56*a*, al. 1.[^282]
 
 <sup>2</sup> Les cantons doivent prévoir une procédure simple, rapide et, en principe, gratuite; le juge constatera les faits d’office.
 
 <sup>3</sup> Le for est au siège ou domicile suisse du défendeur ou au lieu de l’exploitation dans laquelle l’assuré a été engagé.
 
-<sup>4</sup> ...[^278]
+<sup>4</sup> ...[^283]
 
-###### Art. 74[^279] Particularités des voies de droit
+###### Art. 74[^284] Particularités des voies de droit
 
 <sup>1</sup> Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 
 <sup>2</sup> La procédure de recours contre les décisions fondées sur l’art. 62, al. 1, let. e, est gratuite pour les assurés sauf si la partie recourante agit de manière téméraire ou témoigne de légèreté.
 
-<sup>3</sup> Un recours contre une décision de l’autorité de surveillance n’a d’effet suspensif que si le Tribunal administratif fédéral le décide sur requête d’une partie.[^280]
+<sup>3</sup> Un recours contre une décision de l’autorité de surveillance n’a d’effet suspensif que si le Tribunal administratif fédéral le décide sur requête d’une partie.[^285]
 
-<sup>4</sup> La Commission de haute surveillance a qualité pour recourir devant le Tribunal fédéral contre des décisions du Tribunal administratif fédéral en matière de prévoyance professionnelle.[^281]
+<sup>4</sup> La Commission de haute surveillance a qualité pour recourir devant le Tribunal fédéral contre des décisions du Tribunal administratif fédéral en matière de prévoyance professionnelle.[^286]
 
-## Titre 2 Dispositions pénales[^282]
+## Titre 2 Dispositions pénales[^287]
 
 ###### Art. 75 Contraventions
 
@@ -1509,27 +1531,26 @@ celui qui s’oppose à un contrôle ordonné par l’autorité compétente ou l
 
 celui qui ne remplit pas les formules nécessaires ou ne les remplit pas de façon véridique,
 
-sera puni des arrêts ou d’une amende de 10 000 francs au plus, à moins qu’il ne s’agisse d’un délit frappé d’une peine plus lourde par le code pénal[^283].[^284]
+sera puni des arrêts ou d’une amende de 10 000 francs au plus, à moins qu’il ne s’agisse d’un délit frappé d’une peine plus lourde par le code pénal[^288].[^289]
 
 <sup>2.</sup> Dans les cas de peu de gravité, l’autorité peut renoncer à la poursuite pénale.
 
-###### Art. 76 Délits
+###### Art. 76[^290] Délits
 
-Celui qui, par des indications fausses ou incomplètes, ou de toute autre manière, aura obtenu de l’institution de prévoyance ou du fonds de garantie, pour lui-même ou pour autrui, une prestation qui ne lui revient pas,
+<sup>1</sup>
 
-celui qui, par des indications fausses ou incomplètes, ou de toute autre manière, aura éludé l’obligation de payer des cotisations ou des contributions à une institution de prévoyance ou au fonds de garantie,
+À moins qu’il ne s’agisse d’un délit ou d’un crime frappé d’une peine plus lourde par le code pénal[^291], est puni d’une peine pécuniaire de 180 jours-amende au plus, celui qui:
 
-celui qui, en sa qualité d’employeur, aura déduit des cotisations du salaire d’un travailleur sans les affecter au but auquel elles étaient destinées,[^285]
+- a. par des indications fausses ou incomplètes, ou de toute autre manière, a obtenu de l’institution de prévoyance ou du fonds de garantie, pour lui-même ou pour autrui, une prestation qui ne lui revient pas;
+- b. par des indications fausses ou incomplètes, ou de toute autre manière, a éludé l’obligation de payer des cotisations ou des contributions à une institution de prévoyance ou au fonds de garantie;
+- c. en sa qualité d’employeur, a déduit des cotisations du salaire d’un travailleur sans les affecter au but auquel elles étaient destinées;
+- d. n’a pas observé l’obligation de garder le secret ou a, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe, fonctionnaire ou employé, au détriment de tiers ou à son propre profit;
+- e. en tant que titulaire ou membre d’un organe de révision, ou en tant qu’expert agréé en matière de prévoyance professionnelle, a gravement enfreint les obligations légales qui lui incombent;
+- f. a mené des affaires non autorisées pour son propre compte, a contrevenu à l’obligation de déclarer en fournissant des indications inexactes ou incomplètes, ou a desservi grossièrement de toute autre manière les intérêts de l’institution de prévoyance;
+- g. n’a pas communiqué les avantages financiers ou les rétrocessions liés à l’administration de la fortune ou les a gardés pour lui, à moins qu’ils ne soient indiqués expressément à titre d’indemnité et chiffrés dans le contrat d’administration de la fortune, ou
+- h. en tant que membre de l’organe suprême ou chargé de la gestion d’une institution de prévoyance soumise aux art. 71*a* et 71*b*, a violé l’obligation de voter ou l’obligation de communiquer prévues par ces articles.
 
-celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe, fonctionnaire ou employé, au détriment de tiers ou à son propre profit,
-
-celui qui, en tant que titulaire ou membre d’un organe de contrôle, ou en tant qu’expert agréé en matière de prévoyance professionnelle, aura gravement enfreint les obligations qui lui incombent en vertu de l’art. 53,
-
-celui qui aura mené des affaires non autorisées pour son propre compte, aura contrevenu à l’obligation de déclarer en fournissant des indications inexactes ou incomplètes, ou desservi grossièrement de toute autre manière les intérêts de l’institution de prévoyance,[^286]
-
-celui qui n’aura pas communiqué les avantages financiers ou les rétrocessions liés à l’administration de la fortune ou les aura gardés pour lui, à moins qu’ils ne soient indiqués expressément à titre d’indemnité et chiffrés dans le contrat d’administration de la fortune,[^287]
-
-sera puni, à moins qu’il ne s’agisse d’un délit ou d’un crime frappé d’une peine plus lourde par le code pénal[^288], de l’emprisonnement pour six mois au plus ou d’une amende de 30 000 francs au plus.[^289]
+<sup>2</sup> Si l’auteur n’a fait que s’accommoder de l’éventualité de la réalisation d’une infraction selon l’al. 1, let. h, il n’est pas punissable au sens de ladite disposition.
 
 ###### Art. 77 Infractions commises dans la gestion d’une entreprise
 
@@ -1539,27 +1560,27 @@ sera puni, à moins qu’il ne s’agisse d’un délit ou d’un crime frappé 
 
 <sup>3</sup> Lorsque le chef d’entreprise, l’employeur, le mandant ou le représenté est une personne morale, une société en nom collectif ou en commandite, une entreprise individuelle ou une collectivité sans personnalité juridique, l’al. 2 s’applique aux organes et à leurs membres, aux associés gérants, dirigeants effectifs ou liquidateurs fautifs.
 
-<sup>4</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 4000 francs et que l’enquête rendrait nécessaire à l’égard des personnes punissables selon les al. 1 à 3 des mesures d’instruction hors de proportion avec la peine encourue, il est possible de renoncer à poursuivre ces personnes et de condamner à leur place au paiement de l’amende la personne morale, la société en nom collectif ou en commandite ou l’entreprise individuelle.[^290]
+<sup>4</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 4000 francs et que l’enquête rendrait nécessaire à l’égard des personnes punissables selon les al. 1 à 3 des mesures d’instruction hors de proportion avec la peine encourue, il est possible de renoncer à poursuivre ces personnes et de condamner à leur place au paiement de l’amende la personne morale, la société en nom collectif ou en commandite ou l’entreprise individuelle.[^292]
 
-###### Art. 78[^291] Poursuite et jugement
+###### Art. 78[^293] Poursuite et jugement
 
 La poursuite et le jugement des infractions incombent aux cantons.
 
 ###### Art. 79 Inobservation de prescriptions d’ordre
 
-<sup>1</sup> Celui qui, après avoir reçu une sommation attirant son attention sur les sanctions pénales prévues par la présente disposition, ne se conforme pas dans un délai convenable à une décision de l’autorité de surveillance compétente, sera puni par elle d’une amende d’ordre de 4000 francs au plus.[^292] Les inobservations de peu de gravité pourront être sanctionnées par une réprimande.
+<sup>1</sup> Celui qui, après avoir reçu une sommation attirant son attention sur les sanctions pénales prévues par la présente disposition, ne se conforme pas dans un délai convenable à une décision de l’autorité de surveillance compétente, sera puni par elle d’une amende d’ordre de 4000 francs au plus.[^294] Les inobservations de peu de gravité pourront être sanctionnées par une réprimande.
 
-<sup>2</sup> Les prononcés d’amendes peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^293]
+<sup>2</sup> Les prononcés d’amendes peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^295]
 
-# Partie 6 Étendue des prestations, dispositions d’ordre fiscal et dispositions spéciales[^294]
+# Partie 6 Étendue des prestations, dispositions d’ordre fiscal et dispositions spéciales[^296]
 
-## Titre 1 Étendue des prestations[^295]
+## Titre 1 Étendue des prestations[^297]
 
-###### Art. 79a[^296] Champ d’application
+###### Art. 79a[^298] Champ d’application
 
 Les dispositions du présent titre s’appliquent à tous les rapports de prévoyance, que l’institution de prévoyance soit inscrite dans le registre de la prévoyance professionnelle ou non.
 
-###### Art. 79b[^297] Rachat
+###### Art. 79b[^299] Rachat
 
 <sup>1</sup> L’institution de prévoyance ne peut permettre le rachat que jusqu’à hauteur des prestations réglementaires.
 
@@ -1567,13 +1588,13 @@ Les dispositions du présent titre s’appliquent à tous les rapports de prévo
 
 <sup>3</sup> Les prestations résultant d’un rachat ne peuvent être versées sous forme de capital par les institutions de prévoyance avant l’échéance d’un délai de trois ans. Lorsque des versements anticipés ont été accordés pour l’encouragement à la propriété, des rachats facultatifs ne peuvent être effectués que lorsque ces versements anticipés ont été remboursés.
 
-<sup>4</sup> Les rachats effectués en cas de divorce ou de dissolution judiciaire du partenariat enregistré en vertu de l’art. 22*c* LFLP[^298] ne sont pas soumis à limitation.[^299]
+<sup>4</sup> Les rachats effectués en cas de divorce ou de dissolution judiciaire du partenariat enregistré en vertu de l’art. 22*c* LFLP[^300] ne sont pas soumis à limitation.[^301]
 
-###### Art. 79c[^300] Salaire et revenu assurables
+###### Art. 79c[^302] Salaire et revenu assurables
 
 Le salaire assurable du salarié ou le revenu assurable de l’indépendant selon le règlement de prévoyance est limité au décuple du montant limite supérieur selon l’art. 8, al. 1.
 
-## Titre 2 Dispositions d’ordre fiscal en matière de prévoyance[^301]
+## Titre 2 Dispositions d’ordre fiscal en matière de prévoyance[^303]
 
 ###### Art. 80 Institutions de prévoyance
 
@@ -1587,27 +1608,36 @@ Le salaire assurable du salarié ou le revenu assurable de l’indépendant selo
 
 ###### Art. 81 Déduction des cotisations
 
-<sup>1</sup> Les cotisations versées par les employeurs aux institutions de prévoyance et les contributions destinées aux réserves de cotisations d’employeur de même que celles qui sont prévues à l’art. 65*e* sont considérées comme des charges d’exploitation en matière d’impôts directs perçus par la Confédération, les cantons et les communes.[^302]
+<sup>1</sup> Les cotisations versées par les employeurs aux institutions de prévoyance et les contributions destinées aux réserves de cotisations d’employeur de même que celles qui sont prévues à l’art. 65*e* sont considérées comme des charges d’exploitation en matière d’impôts directs perçus par la Confédération, les cantons et les communes.[^304]
 
 <sup>2</sup> Les cotisations que les salariés et les indépendants versent à des institutions de prévoyance, conformément à la loi ou aux dispositions réglementaires, sont déductibles en matière d’impôts directs de la Confédération, des cantons et des communes.
 
 <sup>3</sup> Les cotisations du salarié qui sont déduites du salaire doivent être indiquées dans le certificat de salaire; les autres cotisations doivent être certifiées par l’institution de prévoyance.
 
-###### Art. 81a[^303] Déduction des contributions des bénéficiaires de rente
+###### Art. 81a[^305] Déduction des contributions des bénéficiaires de rente
 
 Les contributions des bénéficiaires de rente destinées à résorber un découvert au sens de l’art. 65*d*, al. 3, let. b, sont déductibles des impôts directs perçus par la Confédération, les cantons et les communes.
 
-###### Art. 82 Traitement équivalent d’autres formes de prévoyance
+###### Art. 82[^306] Traitement équivalent d’autres formes de prévoyance
 
-<sup>1</sup> Les salariés et les indépendants peuvent également déduire les cotisations affectées exclusivement et irrévocablement à d’autres formes reconnues de prévoyance assimilées à la prévoyance professionnelle.
+<sup>1</sup>
 
-<sup>2</sup> Le Conseil fédéral détermine, avec la collaboration des cantons, quelles formes de prévoyance peuvent être prises en considération et décide dans quelle mesure de telles déductions seront admises pour les cotisations.
+Les salariés et les indépendants peuvent également déduire les cotisations affectées exclusivement et irrévocablement aux formes reconnues de prévoyance assimilées à la prévoyance professionnelle. Sont considérées comme telles:
+
+- a. la prévoyance individuelle liée auprès d’un établissement d’assurances;
+- b. la prévoyance individuelle liée auprès d’une fondation bancaire.
+
+<sup>2</sup> Le Conseil fédéral détermine, avec la collaboration des cantons, dans quelle mesure les déductions visées à l’al. 1 sont admises.
+
+<sup>3</sup> Il fixe les modalités des formes reconnues de prévoyance, en particulier le cercle et l’ordre des bénéficiaires. Il détermine dans quelle mesure le preneur de prévoyance peut modifier l’ordre des bénéficiaires et préciser leurs droits; les dispositions prises par le preneur de prévoyance doivent revêtir la forme écrite.
+
+<sup>4</sup> Les bénéficiaires d’une forme reconnue de prévoyance disposent d’un droit propre à la prestation que cette forme de prévoyance leur attribue. L’établissement d’assurances ou la fondation bancaire verse la prestation aux bénéficiaires.
 
 ###### Art. 83 Imposition des prestations
 
 Les prestations fournies par des institutions de prévoyance et selon des formes de prévoyance visées aux art. 80 et 82 sont entièrement imposables à titre de revenus en matière d’impôts directs de la Confédération, des cantons et des communes.
 
-###### Art. 83a[^304] Traitement fiscal de l’encouragement à la propriété du logement
+###### Art. 83a[^307] Traitement fiscal de l’encouragement à la propriété du logement
 
 <sup>1</sup> Le versement anticipé et le produit obtenu lors de la réalisation du gage grevant l’avoir de prévoyance doivent être assujettis à l’impôt en tant que prestation en capital provenant de la prévoyance.
 
@@ -1623,7 +1653,7 @@ Les prestations fournies par des institutions de prévoyance et selon des formes
 
 Avant d’être devenues exigibles, les prétentions envers des institutions de prévoyance et d’autres formes de prévoyance visées aux art. 80 et 82 sont exonérées des impôts directs de la Confédération, des cantons et des communes.
 
-## Titre 3 Dispositions spéciales[^305]
+## Titre 3 Dispositions spéciales[^308]
 
 ###### Art. 85 Commission fédérale de la prévoyance professionnelle
 
@@ -1631,18 +1661,18 @@ Avant d’être devenues exigibles, les prétentions envers des institutions de 
 
 <sup>2</sup> La commission donne son avis au Conseil fédéral sur l’application et le développement de la prévoyance professionnelle.
 
-###### Art. 85a[^306] Traitement de données personnelles
+###### Art. 85a[^309] Traitement de données personnelles
 
-Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que leur assigne la présente loi, notamment pour:[^307]
+Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que leur assigne la présente loi, notamment pour:[^310]
 
 - a. calculer et percevoir les cotisations;
 - b. établir le droit aux prestations, les calculer, les allouer et les coordonner avec celles d’autres assurances sociales;
 - c. faire valoir une prétention récursoire contre le tiers responsable;
 - d. surveiller l’exécution de la présente loi;
 - e. établir des statistiques;
-- f.[^308] attribuer le numéro AVS ou le vérifier.
+- f.[^311] attribuer le numéro AVS ou le vérifier.
 
-###### Art. 85b[^309] Consultation du dossier
+###### Art. 85b[^312] Consultation du dossier
 
 <sup>1</sup>
 
@@ -1656,24 +1686,24 @@ Ont le droit de consulter le dossier, dans la mesure où les intérêts privés 
 
 <sup>2</sup> S’il s’agit de données sur la santé dont la communication pourrait entraîner une atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être tenue de désigner un médecin qui les lui communiquera.
 
-###### Art. 86[^310] Obligation de garder le secret
+###### Art. 86[^313] Obligation de garder le secret
 
 Les personnes qui participent à l’application de la présente loi, ainsi qu’au contrôle ou à la surveillance de son exécution, sont tenues de garder le secret à l’égard des tiers.
 
-###### Art. 86a[^311] Communication de données
+###### Art. 86a[^314] Communication de données
 
 <sup>1</sup>
 
 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données peuvent être communiquées, dans des cas d’espèce et sur demande écrite et motivée:
 
 - a. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus;
-- a<sup>bis</sup>.[^312] à l’office spécialisé désigné par le droit cantonal (art. 40), lorsqu’elles leur sont nécessaires pour recouvrer des contributions d’entretien impayées ou pour obtenir des sûretés garantissant les contributions d’entretien futures;
+- a<sup>bis</sup>.[^315] à l’office spécialisé désigné par le droit cantonal (art. 40), lorsqu’elles leur sont nécessaires pour recouvrer des contributions d’entretien impayées ou pour obtenir des sûretés garantissant les contributions d’entretien futures;
 - b. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions;
 - c. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur sont nécessaires pour établir les faits en cas de crime ou de délit;
-- d. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^313];
+- d. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^316];
 - e. aux autorités fiscales, lorsqu’elles se rapportent au versement des prestations de la prévoyance professionnelle et qu’elles sont nécessaires à l’application des lois fiscales.
-- f.[^314] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^315];
-- [tab] g.[^316] ...
+- f.[^317] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^318];
+- [tab] g.[^319] ...
 
 <sup>2</sup>
 
@@ -1681,14 +1711,14 @@ Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des do
 
 - a. à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution, lorsqu’elles sont nécessaires à l’accomplissement des tâches que leur assigne cette loi;
 - b. aux organes d’une autre assurance sociale, lorsque l’obligation de les communiquer résulte d’une loi fédérale;
-- [tab] b<sup>bis</sup>.[^317] aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro AVS;
-- c. aux autorités compétentes en matière d’impôt à la source, conformément aux art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^318] et aux dispositions cantonales correspondantes;
-- d. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^319];
+- [tab] b<sup>bis</sup>.[^320] aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro AVS;
+- c. aux autorités compétentes en matière d’impôt à la source, conformément aux art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^321] et aux dispositions cantonales correspondantes;
+- d. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^322];
 - e. aux autorités d’instruction pénale lorsqu’il s’agit de dénoncer ou de prévenir un crime;
-- f.[^320] à l’office AI en vue de la détection précoce au sens de l’art. 3*b* LAI[^321] ou dans le cadre de la collaboration interinstitutionnelle au sens de l’art. 68<sup>bis</sup> LAI et aux institutions d’assurance privées visées à l’art. 68<sup>bis</sup>, al. 1, let. b, LAI;
-- g.[^322] au Service de renseignement de la Confédération (SRC) ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^323].
+- f.[^323] à l’office AI en vue de la détection précoce au sens de l’art. 3*b* LAI[^324] ou dans le cadre de la collaboration interinstitutionnelle au sens de l’art. 68<sup>bis</sup> LAI et aux institutions d’assurance privées visées à l’art. 68<sup>bis</sup>, al. 1, let. b, LAI;
+- g.[^325] au Service de renseignement de la Confédération (SRC) ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^326].
 
-<sup>3</sup> Des données peuvent également être communiquées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^324].
+<sup>3</sup> Des données peuvent également être communiquées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^327].
 
 <sup>4</sup> Les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.
 
@@ -1705,7 +1735,7 @@ Dans les autres cas, des données peuvent être communiquées à des tiers:
 
 <sup>8</sup> Les données sont communiquées en principe par écrit et gratuitement. Le Conseil fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux particulièrement importants.
 
-###### Art. 86b[^325] Information des assurés
+###### Art. 86b[^328] Information des assurés
 
 <sup>1</sup>
 
@@ -1713,15 +1743,16 @@ L’institution de prévoyance renseigne chaque année ses assurés de manière 
 
 - a. leurs droits aux prestations, le salaire coordonné, le taux de cotisation et l’avoir de vieillesse;
 - b. l’organisation et le financement;
-- c. les membres de l’organe paritaire selon l’art. 51.
+- c. les membres de l’organe paritaire selon l’art. 51;
+- d.[^329] l’exercice de l’obligation de voter en qualité d’actionnaire visée à l’art. 71*b*.
 
-<sup>2</sup> Les assurés peuvent demander la remise des comptes annuels et du rapport annuel. L’institution de prévoyance doit en outre informer les assurés qui le demandent sur le rendement du capital, l’évolution du risque actuariel, les frais d’administration, les principes de calcul du capital de couverture, les provisions supplémentaires et le degré de couverture.
+<sup>2</sup> Les assurés peuvent demander la remise des comptes annuels et du rapport annuel. L’institution de prévoyance doit en outre informer les assurés qui le demandent sur le rendement du capital, l’évolution du risque actuariel, les frais d’administration, les principes de calcul du capital de couverture, les provisions supplémentaires, le degré de couverture et les principes régissant l’exercice de l’obligation de voter incombant à l’institution en sa qualité d’actionnaire (art. 71*a*).[^330]
 
 <sup>3</sup> Les institutions de prévoyance collectives ou communes doivent informer l’organe paritaire, sur demande, des cotisations non transférées par l’employeur. L’institution de prévoyance doit informer d’office l’organe paritaire lorsque les cotisations réglementaires n’ont pas été transférées dans les trois mois suivant le terme d’échéance convenu.
 
 <sup>4</sup> L’art. 75 est applicable.
 
-###### Art. 87[^326] Entraide administrative
+###### Art. 87[^331] Entraide administrative
 
 <sup>1</sup>
 
@@ -1733,30 +1764,30 @@ Les autorités administratives et judiciaires de la Confédération, des cantons
 - d. fixer et percevoir les cotisations;
 - e. faire valoir une prétention récursoire contre le tiers responsable.
 
-<sup>2</sup> Si une institution de prévoyance apprend dans l’exercice de ses fonctions qu’un assuré perçoit des prestations indues, elle peut en informer les organes des assurances sociales concernées.[^327]
+<sup>2</sup> Si une institution de prévoyance apprend dans l’exercice de ses fonctions qu’un assuré perçoit des prestations indues, elle peut en informer les organes des assurances sociales concernées.[^332]
 
-###### Art. 88[^328] Annonce de prestations indûment perçues
+###### Art. 88[^333] Annonce de prestations indûment perçues
 
 Lorsque des institutions de prévoyance découvrent dans l’exercice de leurs fonctions qu’une personne a indûment perçu des prestations, alors elles sont en droit d’avertir les organes de l’assurance sociale concernée ainsi que ceux des institutions de prévoyance touchées.
 
-###### Art. 89[^329]
+###### Art. 89[^334]
 
-# Partie 7[^330] Coordination internationale[^331]
+# Partie 7[^335] Coordination internationale[^336]
 
-###### Art. 89a[^332] Champ d’application
+###### Art. 89a[^337] Champ d’application
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^333] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^338] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^334];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^335];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^336];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^337].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^339];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^340];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^341];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^342].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^338] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^343] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -1769,26 +1800,26 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 ###### Art. 89b Égalité de traitement
 
-<sup>1</sup> Les personnes qui résident en Suisse ou dans l’un des États membres de la Communauté européenne et qui sont visées par l’art. 89*a*, al. 1, ont, pour autant que l’accord sur la libre circulation des personnes[^339] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+<sup>1</sup> Les personnes qui résident en Suisse ou dans l’un des États membres de la Communauté européenne et qui sont visées par l’art. 89*a*, al. 1, ont, pour autant que l’accord sur la libre circulation des personnes[^344] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 
-<sup>2</sup> Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et qui sont visées par l’art. 89*a*, al. 2, ont, pour autant que la convention AELE révisée[^340] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+<sup>2</sup> Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et qui sont visées par l’art. 89*a*, al. 2, ont, pour autant que la convention AELE révisée[^345] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 
 ###### Art. 89c Interdiction des clauses de résidence
 
 Le droit aux prestations en espèces fondé sur la présente loi ne peut:
 
-- a. dans la mesure où l’accord sur la libre circulation des personnes[^341] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside dans un État membre de la Communauté européenne;
-- b. dans la mesure où la convention AELE révisée[^342] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside sur le territoire de l’Islande, de la Norvège ou du Liechtenstein.
+- a. dans la mesure où l’accord sur la libre circulation des personnes[^346] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside dans un État membre de la Communauté européenne;
+- b. dans la mesure où la convention AELE révisée[^347] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside sur le territoire de l’Islande, de la Norvège ou du Liechtenstein.
 
 ###### Art. 89d Calcul des prestations
 
 Les prestations dues en application de la présente loi sont calculées exclusivement selon les dispositions de celle-ci.
 
-###### Art. 89e[^343] Applicabilité de la LPGA
+###### Art. 89e[^348] Applicabilité de la LPGA
 
-Les art. 32, al. 3, et 75*a*à 75*c* LPGA[^344] s’appliquent à la prévoyance professionnelle.
+Les art. 32, al. 3, et 75*a*à 75*c* LPGA[^349] s’appliquent à la prévoyance professionnelle.
 
-# Partie 8 Dispositions finales<sup>[^345]</sup>
+# Partie 8 Dispositions finales<sup>[^350]</sup>
 
 ## Titre 1 Modification de lois fédérales
 
@@ -1802,7 +1833,7 @@ Le droit fédéral en vigueur est modifié selon les dispositions reproduites en
 
 La présente loi ne porte pas atteinte aux droits acquis par les assurés avant son entrée en vigueur.
 
-###### Art. 92 à 94[^346]
+###### Art. 92 à 94[^351]
 
 ###### Art. 95 Régime transitoire des bonifications de vieillesse
 
@@ -1816,9 +1847,9 @@ Durant les deux premières années d’application de la loi, les taux minimaux 
 | de 45 à 54 | de 42 à 51 | 11 |
 | de 55 à 65 | de 52 à 62 | 13 |
 
-###### Art. 96[^347]
+###### Art. 96[^352]
 
-###### Art. 96a[^348]
+###### Art. 96a[^353]
 
 ## Titre 3 Exécution et entrée en vigueur
 
@@ -1826,11 +1857,11 @@ Durant les deux premières années d’application de la loi, les taux minimaux 
 
 <sup>1</sup> Le Conseil fédéral surveille l’application de la présente loi et prend les mesures propres à assurer la mise en oeuvre de la prévoyance professionnelle.
 
-<sup>1bis</sup> Le Conseil fédéral édicte des prescriptions sur la mise en œuvre de relevés et sur la publication des informations servant au contrôle de l’application et à l’analyse des effets de cette loi. Ces relevés et informations portent notamment sur l’organisation et le financement des institutions de prévoyance, sur les prestations et leurs bénéficiaires ainsi que sur la contribution de la prévoyance professionnelle au maintien du niveau de vie antérieur.[^349]
+<sup>1bis</sup> Le Conseil fédéral édicte des prescriptions sur la mise en œuvre de relevés et sur la publication des informations servant au contrôle de l’application et à l’analyse des effets de cette loi. Ces relevés et informations portent notamment sur l’organisation et le financement des institutions de prévoyance, sur les prestations et leurs bénéficiaires ainsi que sur la contribution de la prévoyance professionnelle au maintien du niveau de vie antérieur.[^354]
 
-<sup>2</sup> Les cantons édicteront les dispositions d’exécution. ... [^350]
+<sup>2</sup> Les cantons édicteront les dispositions d’exécution. ... [^355]
 
-<sup>3</sup> Les dispositions cantonales d’exécution sont communiquées au Département fédéral de l’intérieur.[^351]
+<sup>3</sup> Les dispositions cantonales d’exécution sont communiquées au Département fédéral de l’intérieur.[^356]
 
 ###### Art. 98 Entrée en vigueur
 
@@ -1847,7 +1878,7 @@ L’art. 83 n’est pas applicable aux rentes et prestations en capital fournies
 - a. commencent à courir ou deviennent exigibles avant l’entrée en vigueur de l’art. 83 ou
 - b. commencent à courir ou deviennent exigibles dans un délai de quinze ans à compter de l’entrée en vigueur de l’art. 83 et résultent de mesures de prévoyance prises antérieurement à l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^352] 1<sup>er</sup> janvier 1985
+Date de l’entrée en vigueur:[^357] 1<sup>er</sup> janvier 1985
 
 Art. 54, 55, 61, 63, 64 et 97: 1<sup>er</sup> juillet 1983
 
@@ -1857,9 +1888,9 @@ Art. 60: 1<sup>er</sup> juillet 1984
 
 Art. 81, al. 2 et 3, 82 et 83: 1<sup>er</sup> janvier 1987
 
-# Dispositions transitoires de la modification du 21 juin 1996[^353]
+# Dispositions transitoires de la modification du 21 juin 1996[^358]
 
-# Dispositions transitoires de la modification du 3 octobre 2003 (1<sup>re</sup> révision LPP)[^354]
+# Dispositions transitoires de la modification du 3 octobre 2003 (1<sup>re</sup> révision LPP)[^359]
 
 ## a. Rentes de vieillesse, de survivants et d’invalidité en cours
 
@@ -1882,7 +1913,7 @@ Art. 81, al. 2 et 3, 82 et 83: 1<sup>er</sup> janvier 1987
 
 ## c. Bonifications de vieillesse
 
-Pour le calcul des bonifications de vieillesse, le taux de 18 % est applicable aux âges suivants de la retraite des femmes[^355]:
+Pour le calcul des bonifications de vieillesse, le taux de 18 % est applicable aux âges suivants de la retraite des femmes[^360]:
 
 | Années dès l’entrée en vigueur | Age de la retraite des femmes |
 |---|---|
@@ -1892,7 +1923,7 @@ Pour le calcul des bonifications de vieillesse, le taux de 18 % est applicable a
 
 ## d. Défaut de couverture
 
-Le fonds de garantie couvre, dans les cinq ans suivant l’entrée en vigueur de la présente modification, le défaut de couverture des institutions de prévoyance selon l’art. 1, al. 2, LFLP[^356] dû à l’application de la présente modification et qui ne peut être couvert d’une autre manière en raison de la structure financière particulière de l’institution de prévoyance.
+Le fonds de garantie couvre, dans les cinq ans suivant l’entrée en vigueur de la présente modification, le défaut de couverture des institutions de prévoyance selon l’art. 1, al. 2, LFLP[^361] dû à l’application de la présente modification et qui ne peut être couvert d’une autre manière en raison de la structure financière particulière de l’institution de prévoyance.
 
 ## e. Coordination avec la 11<sup>e</sup> révision de l’AVS
 
@@ -1902,27 +1933,27 @@ Le Conseil fédéral adaptera le relèvement de l’âge ordinaire de la retrait
 
 <sup>1</sup> Les rentes d’invalidité en cours avant l’entrée en vigueur de la présente modification sont régies par l’ancien droit.
 
-<sup>2</sup> Pendant une période de deux ans dès l’entrée en vigueur de la présente modification les rentes d’invalidité seront fondées sur le droit en vigueur selon l’art. 24 dans sa version du 25 juin 1982[^357].
+<sup>2</sup> Pendant une période de deux ans dès l’entrée en vigueur de la présente modification les rentes d’invalidité seront fondées sur le droit en vigueur selon l’art. 24 dans sa version du 25 juin 1982[^362].
 
 <sup>3</sup> Si le degré d’invalidité diminue lors de la révision d’une rente en cours, celle-ci est prise en considération selon l’ancien droit.
 
-<sup>4</sup> Les trois quarts de rente d’invalidité seront introduits seulement après l’entrée en vigueur de la 4<sup>e</sup> révision du 21 mars 2003 de la LAI[^358].
+<sup>4</sup> Les trois quarts de rente d’invalidité seront introduits seulement après l’entrée en vigueur de la 4<sup>e</sup> révision du 21 mars 2003 de la LAI[^363].
 
 <sup>5</sup> Les rentes nées après un délai de deux ans dès l’entrée en vigueur de cette modification et qui sont encore des rentes entières sur la base de l’al. 4 seront transformées en trois quarts de rente lors de l’entrée en vigueur de la 4<sup>e</sup> révision de la LAI, s’il y a aussi transformation en trois quarts de rente dans l’assurance-invalidité.
 
-# Dispositions transitoires de la modification du 11 décembre 2009[^359]
+# Dispositions transitoires de la modification du 11 décembre 2009[^364]
 
 Coordination de l’âge de la retraite
 
-<sup>1</sup> Si la 11<sup>e</sup> révision de l’AVS[^360] n’entre pas en vigueur avant ou en même temps que la présente modification, le Conseil fédéral procède aux adaptations nécessaires concernant l’âge de la retraite et le versement anticipé ou l’ajournement de la prestation de vieillesse.
+<sup>1</sup> Si la 11<sup>e</sup> révision de l’AVS[^365] n’entre pas en vigueur avant ou en même temps que la présente modification, le Conseil fédéral procède aux adaptations nécessaires concernant l’âge de la retraite et le versement anticipé ou l’ajournement de la prestation de vieillesse.
 
-<sup>2</sup> Si la modification du 19 décembre 2008 de la présente loi (Taux de conversion minimal)[^361] n’entre pas en vigueur avant ou en même temps que la présente modification, le Conseil fédéral procède aux adaptations nécessaires concernant l’âge de la retraite.
+<sup>2</sup> Si la modification du 19 décembre 2008 de la présente loi (Taux de conversion minimal)[^366] n’entre pas en vigueur avant ou en même temps que la présente modification, le Conseil fédéral procède aux adaptations nécessaires concernant l’âge de la retraite.
 
-# Disposition transitoire relative à la modification du 19 mars 2010 (Réforme structurelle)[^362]
+# Disposition transitoire relative à la modification du 19 mars 2010 (Réforme structurelle)[^367]
 
 Les institutions de prévoyance qui sont soumises à la surveillance de la Confédération au moment de l’entrée en vigueur de la présente modification peuvent le rester pendant trois ans au plus à compter de ladite entrée en vigueur.
 
-# Dispositions transitoires de la modification du 17 décembre 2010 (Financement des institutions de prévoyance de corporations de droit public)[^363]
+# Dispositions transitoires de la modification du 17 décembre 2010 (Financement des institutions de prévoyance de corporations de droit public)[^368]
 
 ## a. Détermination des taux de couverture initiaux
 
@@ -1930,7 +1961,7 @@ L’organe suprême de l’institution de prévoyance détermine dans le délai 
 
 ## b. Forme juridique des institutions de prévoyance
 
-Les institutions de prévoyance enregistrées ayant la forme juridique d’une coopérative au moment où la présente modification entre en vigueur peuvent poursuivre leur activité sous cette forme jusqu’à leur dissolution ou leur transformation en fondation. Les dispositions sur la société coopérative des art. 828 à 926 CO[^364] leur sont subsidiairement applicables.
+Les institutions de prévoyance enregistrées ayant la forme juridique d’une coopérative au moment où la présente modification entre en vigueur peuvent poursuivre leur activité sous cette forme jusqu’à leur dissolution ou leur transformation en fondation. Les dispositions sur la société coopérative des art. 828 à 926 CO[^369] leur sont subsidiairement applicables.
 
 ## c. Taux de couverture insuffisant
 
@@ -1938,19 +1969,19 @@ Les institutions de prévoyance enregistrées ayant la forme juridique d’une c
 
 <sup>2</sup> Si le taux de couverture est inférieur à 60 % à partir du 1<sup>er</sup> janvier 2020 et à 75 % à partir du 1<sup>er</sup> janvier 2030, les corporations de droit public versent à leurs institutions de prévoyance, sur la différence, les intérêts prévus à l’art. 15, al. 2.
 
-# Disposition finale de la modification du 18 mars 2011 (6<sup>e</sup> révision de l’AI, premier volet)[^365]
+# Disposition finale de la modification du 18 mars 2011 (6<sup>e</sup> révision de l’AI, premier volet)[^370]
 
 Réexamen des rentes octroyées en raison d’un syndrome sans pathogenèse ni étiologie claires et sans constat de déficit organique
 
-Si l’assurance-invalidité supprime ou réduit une rente d’invalidité en application des dispositions finales, let. *a*, de la modification du 18 mars 2011 de la LAI[^366], la fin du droit à des prestations d’invalidité de la prévoyance professionnelle ou la réduction de ces prestations intervient, en dérogation à l’art. 26, al. 3, de la présente loi, lorsque l’assuré n’a plus droit au versement de sa rente de l’assurance-invalidité ou que celle-ci est réduite. Cette disposition s’applique à tous les rapports de prévoyance au sens de l’art. 1, al. 2, LFLP[^367]. Au moment de la suppression ou de la réduction de ses prestations d’invalidité, l’assuré a droit à une prestation de sortie conformément à l’art. 2, al. 1<sup>ter</sup>, LFLP.
+Si l’assurance-invalidité supprime ou réduit une rente d’invalidité en application des dispositions finales, let. *a*, de la modification du 18 mars 2011 de la LAI[^371], la fin du droit à des prestations d’invalidité de la prévoyance professionnelle ou la réduction de ces prestations intervient, en dérogation à l’art. 26, al. 3, de la présente loi, lorsque l’assuré n’a plus droit au versement de sa rente de l’assurance-invalidité ou que celle-ci est réduite. Cette disposition s’applique à tous les rapports de prévoyance au sens de l’art. 1, al. 2, LFLP[^372]. Au moment de la suppression ou de la réduction de ses prestations d’invalidité, l’assuré a droit à une prestation de sortie conformément à l’art. 2, al. 1<sup>ter</sup>, LFLP.
 
-# Disposition transitoire relative à la modification du 22 mars 2019 <br>(art. 47a)[^368]
+# Disposition transitoire relative à la modification du 22 mars 2019 <br>(art. 47a)[^373]
 
-# Dispositions transitoires de la modification du 19 juin 2020<br>(Développement continu de l’AI)[^369]
+# Dispositions transitoires de la modification du 19 juin 2020<br>(Développement continu de l’AI)[^374]
 
 a. Adaptation des rentes en cours pour les bénéficiaires âgés de moins de 55 ans
 
-<sup>1</sup> Pour les bénéficiaires de rente dont le droit à la rente est né avant l’entrée en vigueur de la présente modification et qui n’avaient pas encore 55 ans à l’entrée en vigueur de cette modification, la quotité de la rente ne change pas tant que leur taux d’invalidité ne subit pas une modification au sens de l’art. 17, al. 1, LPGA[^370].
+<sup>1</sup> Pour les bénéficiaires de rente dont le droit à la rente est né avant l’entrée en vigueur de la présente modification et qui n’avaient pas encore 55 ans à l’entrée en vigueur de cette modification, la quotité de la rente ne change pas tant que leur taux d’invalidité ne subit pas une modification au sens de l’art. 17, al. 1, LPGA[^375].
 
 <sup>2</sup> La quotité de la rente reste également inchangée après une modification du taux d’invalidité au sens de l’art. 17, al. 1, LPGA, si l’application de l’art. 24*a* de la présente loi se traduit par une baisse de la rente en cas d’augmentation du taux d’invalidité ou par une augmentation de la rente en cas de réduction.
 
@@ -1966,28 +1997,28 @@ Annexe
 
 # Modification du droit fédéral
 
-...[^371]
+...[^376]
 
 [^1]: [RS 1 3; RO 1973 429]. Aux disp. mentionnées correspondent actuellement les art. 111 à 113 et 196, ch. 10 et 11, de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
 [^3]: FF 1976 I 117
 [^4]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
 [^5]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^6]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
+[^6]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
 [^7]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^8]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^9]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^10]: RS 831.42
 [^11]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619).
-[^12]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
+[^12]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
 [^13]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^14]: RS 831.10
-[^15]: Montants selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
+[^15]: Montants selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
 [^16]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^17]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
+[^17]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
 [^18]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^19]: RS 220
-[^20]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
+[^20]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
 [^21]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 [^22]: Nouvelle teneur selon l’art. 117a de la L du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er juil. 1997 (RO 1982 2184; FF 1980 III 485).
 [^23]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
@@ -2099,7 +2130,7 @@ Annexe
 [^129]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^130]: RS 220
 [^131]: RS 831.425
-[^132]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
+[^132]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
 [^133]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^134]: Nouvelle teneur selon l’art. 117a de la L du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er juil. 1997 (RO 1982 2184; FF 1980 III 485).
 [^135]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
@@ -2128,214 +2159,219 @@ Annexe
 [^158]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^159]: Abrogé par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^160]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619).
-[^161]: Introduit par l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^161]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^162]: Introduit par l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^163]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2015 (RO 2011 3385, 2013 2253; FF 2008 7619).
-[^164]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^163]: Introduit par l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^164]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2015 (RO 2011 3385, 2013 2253; FF 2008 7619).
 [^165]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^166]: Abrogé par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), avec effet au 1er janv. 2015 (RO 2011 3385, 2013 2253; FF 2008 7619).
-[^167]: Introduits par le ch. I de la LF du 3 oct. 2003 (1re révision LPP; RO 2004 1677; FF 2000 2495). Abrogés par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^168]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012, sauf l’al. 6, en vigueur depuis le 1er janv. 2015 (RO 2011 3385, 2013 2253; FF 2008 7619).
-[^169]: RS 220
-[^170]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
+[^166]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^167]: Abrogé par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), avec effet au 1er janv. 2015 (RO 2011 3385, 2013 2253; FF 2008 7619).
+[^168]: Introduits par le ch. I de la LF du 3 oct. 2003 (1re révision LPP; RO 2004 1677; FF 2000 2495). Abrogés par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^169]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012, sauf l’al. 6, en vigueur depuis le 1er janv. 2015 (RO 2011 3385, 2013 2253; FF 2008 7619).
+[^170]: RS 220
 [^171]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
-[^172]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^173]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^174]: Nouvelle teneur selon l’annexe ch. 22 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^175]: RS 220
-[^176]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^172]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
+[^173]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^174]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^175]: Nouvelle teneur selon l’annexe ch. 22 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^176]: RS 220
 [^177]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^178]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^179]: RS 221.302
-[^180]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
-[^181]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^179]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^180]: RS 221.302
+[^181]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
 [^182]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^183]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^184]: Abrogé par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^185]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP; RO 2004 1677; FF 2000 2495). Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
-[^186]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^183]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^184]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^185]: Abrogé par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^186]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP; RO 2004 1677; FF 2000 2495). Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
 [^187]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^188]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^189]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^190]: Nouvelle teneur selon le ch. I 14 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux dispositions de la L sur le TF et de la L sur le TAFl (RO 2006 5599; FF 2006 7351).
-[^191]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^192]: RS 831.42
-[^193]: Introduit par le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^189]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^190]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^191]: Nouvelle teneur selon le ch. I 14 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux dispositions de la L sur le TF et de la L sur le TAFl (RO 2006 5599; FF 2006 7351).
+[^192]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^193]: RS 831.42
 [^194]: Introduit par le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
-[^195]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^196]: RS 210
-[^197]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^198]: Rectifiée par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^199]: Anciennement tit. 2.
-[^200]: RS 172.021
-[^201]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533). Voir aussi l’al. 1 des disp. trans. de cette mod. à la fin du texte.
-[^202]: Nouvelle teneur selon le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
-[^203]: RS 831.42
-[^204]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
-[^205]: Introduite par le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
-[^206]: Introduite par le ch. I 7 de la LF du 8 oct. 1999 (Ac. sur la libre circulation des personnes; RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I 6 de la LF du 14 déc. 2001 (Ac. amendant la Conv. instituant l’AELE), en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
-[^207]: Actuellement Union européenne.
-[^208]: Introduite par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^209]: RS 831.10
-[^210]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^211]: Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
-[^212]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^213]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
-[^214]: RS 831.42
-[^215]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juil. 1998 (RO 1996 3067, 1998 1573; FF 1996 I 516 533).
-[^216]: Introduit par le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
-[^217]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^218]: Introduit par l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^219]: Introduite par l’art. 117a de la L du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er juil. 1997 (RO 1982 2184; FF 1980 III 485).
-[^220]: Introduite par l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^221]: RS 281.1
-[^222]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^223]: RS 831.42
-[^224]: Introduit par l’annexe ch. 3 de la L du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^225]: Introduit par le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
-[^226]: Introduit par l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^227]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur du 26 sept. 2020 au 25 sept. 2023 (RO 2020 3845; FF 2020 6135).
-[^228]: Anciennement tit. 3. Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^229]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^230]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^231]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^195]: Introduit par le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^196]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^197]: RS 210
+[^198]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^199]: Rectifiée par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^200]: Anciennement tit. 2.
+[^201]: RS 172.021
+[^202]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533). Voir aussi l’al. 1 des disp. trans. de cette mod. à la fin du texte.
+[^203]: Nouvelle teneur selon le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
+[^204]: RS 831.42
+[^205]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^206]: Introduite par le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
+[^207]: Introduite par le ch. I 7 de la LF du 8 oct. 1999 (Ac. sur la libre circulation des personnes; RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I 6 de la LF du 14 déc. 2001 (Ac. amendant la Conv. instituant l’AELE), en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
+[^208]: Actuellement Union européenne.
+[^209]: Introduite par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^210]: RS 831.10
+[^211]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^212]: Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
+[^213]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^214]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
+[^215]: RS 831.42
+[^216]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juil. 1998 (RO 1996 3067, 1998 1573; FF 1996 I 516 533).
+[^217]: Introduit par le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
+[^218]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^219]: Introduit par l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^220]: Introduite par l’art. 117a de la L du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er juil. 1997 (RO 1982 2184; FF 1980 III 485).
+[^221]: Introduite par l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^222]: RS 281.1
+[^223]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^224]: RS 831.42
+[^225]: Introduit par l’annexe ch. 3 de la L du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^226]: Introduit par le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^227]: Introduit par l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^228]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur du 26 sept. 2020 au 25 sept. 2023 (RO 2020 3845; FF 2020 6135).
+[^229]: Anciennement tit. 3. Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^230]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^231]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^232]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^233]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^233]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
 [^234]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^235]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^236]: Introduite par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^237]: RS 210
-[^238]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^239]: Introduit par l’annexe ch. 10 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^240]: Intoduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^241]: Abrogé par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^242]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP; RO 2004 1677; FF 2000 2495). Abrogé par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^243]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^244]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012, sauf l’al. 1, en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
-[^245]: RS 170.32
-[^246]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^235]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^236]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^237]: Introduite par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^238]: RS 210
+[^239]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^240]: Introduit par l’annexe ch. 10 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^241]: Intoduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^242]: Abrogé par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^243]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP; RO 2004 1677; FF 2000 2495). Abrogé par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^244]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^245]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012, sauf l’al. 1, en vigueur depuis le 1er août 2011 (RO 2011 3393; FF 2007 5381).
+[^246]: RS 170.32
 [^247]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^248]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^249]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6337; FF 2016 6629 7953).
-[^250]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6337; FF 2016 6629 7953).
-[^251]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^252]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^253]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^254]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^255]: RS 831.42
-[^256]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^257]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^258]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^259]: Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
-[^260]: Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^249]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^250]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6337; FF 2016 6629 7953).
+[^251]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6337; FF 2016 6629 7953).
+[^252]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^253]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^254]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^255]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^256]: RS 831.42
+[^257]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^258]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^259]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^260]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^261]: Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
-[^262]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^263]: Abrogé par l’annexe ch. II 3 de la L du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^264]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^265]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^262]: Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^263]: Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^264]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^265]: Abrogé par l’annexe ch. II 3 de la L du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 [^266]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
-[^267]: Abrogé par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), avec effet au 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^268]: Abrogé par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), avec effet au 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^269]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^270]: RS 831.42
-[^271]: Introduit par l’annexe ch. 3 de la L du 17 déc. 1993 sur le libre passage (RO 1994 2386; FF 1992 III 529). Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
-[^272]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
-[^273]: Voir aussi les disp. trans. de la mod. du 17 déc. 2010 à la fin du texte.
-[^274]: Voir aussi les disp. trans. de la mod. du 17 déc. 2010 à la fin du texte.
-[^275]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^276]: RS 831.42
-[^277]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^278]: Abrogé par l’annexe ch. 109 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^279]: Nouvelle teneur selon le ch. I 14 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux dispositions de la L sur le TF et de la L sur le TAF (RO 2006 5599; FF 2006 7351).
-[^280]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^281]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^282]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^283]: RS 311.0
-[^284]: Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^285]: Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^267]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^268]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
+[^269]: Abrogé par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), avec effet au 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^270]: Abrogé par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), avec effet au 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^271]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^272]: Introduit par l’annexe ch. 10 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^273]: RS 220
+[^274]: Introduit par l’annexe ch. 10 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^275]: RS 831.42
+[^276]: Introduit par l’annexe ch. 3 de la L du 17 déc. 1993 sur le libre passage (RO 1994 2386; FF 1992 III 529). Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
+[^277]: Introduit par le ch. I de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619)
+[^278]: Voir aussi les disp. trans. de la mod. du 17 déc. 2010 à la fin du texte.
+[^279]: Voir aussi les disp. trans. de la mod. du 17 déc. 2010 à la fin du texte.
+[^280]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^281]: RS 831.42
+[^282]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^283]: Abrogé par l’annexe ch. 109 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^284]: Nouvelle teneur selon le ch. I 14 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux dispositions de la L sur le TF et de la L sur le TAF (RO 2006 5599; FF 2006 7351).
+[^285]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^286]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^287]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^287]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 [^288]: RS 311.0
 [^289]: Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^290]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^291]: Nouvelle teneur selon l’annexe 1 ch. II 29 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^290]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^291]: RS 311.0
 [^292]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^293]: Nouvelle teneur selon l’annexe ch. 109 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^294]: Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
-[^295]: Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
-[^296]: Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998 (RO 1999 2374; FF 1999 3). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
-[^297]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
-[^298]: RS 831.42. Actuellement «art. 22d LFLP».
-[^299]: Nouvelle teneur selon l’art. 37 ch. 3 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^300]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
-[^301]: Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
-[^302]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
-[^303]: Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
-[^304]: Introduit par le ch. I de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372; FF 1992 VI 229).
-[^305]: Anciennement tit. 2
-[^306]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
-[^307]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^308]: Introduite par l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^293]: Nouvelle teneur selon l’annexe 1 ch. II 29 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^294]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^295]: Nouvelle teneur selon l’annexe ch. 109 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^296]: Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
+[^297]: Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
+[^298]: Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998 (RO 1999 2374; FF 1999 3). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
+[^299]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
+[^300]: RS 831.42. Actuellement «art. 22d LFLP».
+[^301]: Nouvelle teneur selon l’art. 37 ch. 3 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^302]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
+[^303]: Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
+[^304]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^305]: Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^306]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1er janv. 2023 (RO 2021 312; FF 2018 5865).
+[^307]: Introduit par le ch. I de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372; FF 1992 VI 229).
+[^308]: Anciennement tit. 2
 [^309]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
-[^310]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
-[^311]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
-[^312]: Introduite par l’annexe ch. 3 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2022 (RO 2015 4299 5017, 2020 5; FF 2014 511).
-[^313]: RS 281.1
-[^314]: Introduite par l’annexe ch. 27 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^315]: RS 210
-[^316]: Introduite par l’annexe ch. 10 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Abrogée par l’annexe ch. II 16 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^317]: Introduite par l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^318]: RS 642.11
-[^319]: RS 431.01
-[^320]: Introduit par l’annexe ch. 5 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^321]: RS 831.20
-[^322]: Introduite par l’annexe ch. 10 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 16 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^323]: RS 121
-[^324]: RS 642.21
-[^325]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 et depuis le 1er avr. 2004 pour l’al. 2 (RO 2004 1677; FF 2000 2495).
-[^326]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
-[^327]: Introduit par l’annexe ch. 3 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
-[^328]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
-[^329]: Abrogé par l’annexe ch. 10 de la L du 9 oct. 1992 sur la statistique fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
-[^330]: Introduite par le ch. I 7 de la LF du 8 oct. 1999 (Ac. sur la libre circulation des personnes; RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^331]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^332]: Nouvelle teneur selon l’annexe ch. 4 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
-[^333]: RS 0.142.112.681
-[^334]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^335]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^336]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^337]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 6214845) et la convention AELE révisée.
-[^338]: RS 0.632.31
-[^339]: RS 0.142.112.681
-[^340]: RS 0.632.31
-[^341]: RS 0.142.112.681
-[^342]: RS 0.632.31
-[^343]: Introduit par l’annexe ch. 4 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^344]: RS 830.1
-[^345]: Anciennement partie 7
-[^346]: Abrogés par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^347]: Abrogé par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^348]: Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, (RO 1999 2374; FF 1999 3). Abrogé par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^349]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^350]: Phrase abrogée par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^351]: Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^352]: Art. 1 de l’O du 29 juin 1983
-[^353]: RO 1996 3067. Abrogées par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^354]: RO 2004 1677; FF 2000 2495
-[^355]: Depuis le 1er janv. 2005: «entre l’âge de 55 à 64 ans pour les femmes» (art. 62a al. 2 let. b de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la modification du 18 août 2004; RO 2004 4279 4653).
-[^356]: RS 831.42
-[^357]: RO 1983 797
-[^358]: RS 831.20
-[^359]: RO 2010 4427; FF 2007 5381
-[^360]: Nouvelle version, premier message, FF 2006 1917
-[^361]: FF 2009 19
-[^362]: RO 2011 3393; FF 2007 5381
-[^363]: RO 2011 3385; FF 2008 7619
-[^364]: RS 220
-[^365]: RO 2011 5659; FF 2010 1647
-[^366]: RS 831.20
-[^367]: RS 831.42
-[^368]: RO 2020 585 3835; FF 2020 6363 (en vigueur jusqu’au 31 déc. 2021)
-[^369]: RO 2021 705; FF 2017 2363
-[^370]: RS 830.1
-[^371]: Les mod. peuvent être consultées au RO 1983 797.
+[^310]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^311]: Introduite par l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^312]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
+[^313]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
+[^314]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
+[^315]: Introduite par l’annexe ch. 3 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2022 (RO 2015 4299 5017, 2020 5; FF 2014 511).
+[^316]: RS 281.1
+[^317]: Introduite par l’annexe ch. 27 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^318]: RS 210
+[^319]: Introduite par l’annexe ch. 10 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Abrogée par l’annexe ch. II 16 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^320]: Introduite par l’annexe ch. 9 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^321]: RS 642.11
+[^322]: RS 431.01
+[^323]: Introduit par l’annexe ch. 5 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+[^324]: RS 831.20
+[^325]: Introduite par l’annexe ch. 10 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 16 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^326]: RS 121
+[^327]: RS 642.21
+[^328]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 et depuis le 1er avr. 2004 pour l’al. 2 (RO 2004 1677; FF 2000 2495).
+[^329]: Introduite par l’annexe ch. 10 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^330]: Nouvelle teneur de la phrase selon l’annexe ch. 10 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^331]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2689; FF 2000 219).
+[^332]: Introduit par l’annexe ch. 3 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^333]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^334]: Abrogé par l’annexe ch. 10 de la L du 9 oct. 1992 sur la statistique fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
+[^335]: Introduite par le ch. I 7 de la LF du 8 oct. 1999 (Ac. sur la libre circulation des personnes; RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^336]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^337]: Nouvelle teneur selon l’annexe ch. 4 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^338]: RS 0.142.112.681
+[^339]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^340]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^341]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
+[^342]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 6214845) et la convention AELE révisée.
+[^343]: RS 0.632.31
+[^344]: RS 0.142.112.681
+[^345]: RS 0.632.31
+[^346]: RS 0.142.112.681
+[^347]: RS 0.632.31
+[^348]: Introduit par l’annexe ch. 4 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^349]: RS 830.1
+[^350]: Anciennement partie 7
+[^351]: Abrogés par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^352]: Abrogé par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^353]: Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, (RO 1999 2374; FF 1999 3). Abrogé par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^354]: Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^355]: Phrase abrogée par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^356]: Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^357]: Art. 1 de l’O du 29 juin 1983
+[^358]: RO 1996 3067. Abrogées par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^359]: RO 2004 1677; FF 2000 2495
+[^360]: Depuis le 1er janv. 2005: «entre l’âge de 55 à 64 ans pour les femmes» (art. 62a al. 2 let. b de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la modification du 18 août 2004; RO 2004 4279 4653).
+[^361]: RS 831.42
+[^362]: RO 1983 797
+[^363]: RS 831.20
+[^364]: RO 2010 4427; FF 2007 5381
+[^365]: Nouvelle version, premier message, FF 2006 1917
+[^366]: FF 2009 19
+[^367]: RO 2011 3393; FF 2007 5381
+[^368]: RO 2011 3385; FF 2008 7619
+[^369]: RS 220
+[^370]: RO 2011 5659; FF 2010 1647
+[^371]: RS 831.20
+[^372]: RS 831.42
+[^373]: RO 2020 585 3835; FF 2020 6363 (en vigueur jusqu’au 31 déc. 2021)
+[^374]: RO 2021 705; FF 2017 2363
+[^375]: RS 830.1
+[^376]: Les mod. peuvent être consultées au RO 1983 797.
