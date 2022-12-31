@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.02.1"
 title: "RÈGLEMENT d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire"
 lang: "fr"
-version: "2021-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/00d33721-49bf-4e41-9b5a-e0dda4a4068d/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/88c6ae31-3603-4fb8-b5ea-5de838eff5b4/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24291"
 format: "portal-html"
 ---
@@ -845,7 +845,9 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 ###### Art. 102 Alcool, tabac, drogue (LEO art. 115)[^104]
 
-<sup>1</sup> Les élèves ne consomment ni alcool, ni stupéfiants ; ils ne fument pas.
+<sup>1</sup> Les élèves ont l'interdiction de consommer de l'alcool, des stupéfiants, des produits du tabac, ainsi que tout produit nicotinique. Les cigarettes électroniques, les produits à fumer à base de plantes ou tout autre produit comparable aux cigarettes par son contenu, son mode de consommation ou ses effets sont également interdits.
+
+<sup>1bis</sup> Ils ne détiennent ou ne mettent à disposition d'autrui aucune substance ou objet propres à une consommation interdite au sens de l'alinéa premier.
 
 <sup>2</sup> Le conseil de direction prend toute mesure utile pour que ces interdictions soient respectées par les élèves.
 
@@ -871,7 +873,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 - e. tricherie ou plagiat ;
 - f. indiscipline ;
 - g. insolence ;
-- h. consommation de tabac, alcool, stupéfiants ;
+- h. consommation, détention et mise à disposition de tabac, alcool, stupéfiants et autres produits visés à l'article 102 ;
 - i. vandalisme ;
 - j. actes de violence ;
 - k. atteinte à la dignité d'autrui.
@@ -1073,7 +1075,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 [^95]: Historique: Modif. 3 du 28.08.2013 (Modification Al. 1; entrée en vigueur au 03.08.2013) / Modif. 7 du 26.05.2021 (Modification tArt; entrée en vigueur au 01.08.2021; Modification Al. 1; entrée en vigueur au 01.08.2021; Abrogation Al. 1, a-b; entrée en vigueur au 01.08.2021; Introduction Al. 1bis; entrée en vigueur au 01.08.2021; Modification Al. 2; entrée en vigueur au 01.08.2021; Modification Al. 2, a-b; entrée en vigueur au 01.08.2021; Abrogation Al. 2, c; entrée en vigueur au 01.08.2021; Modification Al. 3; entrée en vigueur au 01.08.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.08.2021; Abrogation Al. 4; entrée en vigueur au 01.08.2021; Modification Al. 5; entrée en vigueur au 01.08.2021)
 [^96]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 7 du 26.05.2021 (Modification Al. 1; entrée en vigueur au 01.08.2021)
 [^97]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^98]: Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
+[^98]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
 [^99]: Historique: Modif. 5 du 22.03.2017 (Introduction Al. 1bis; entrée en vigueur au 01.08.2017; Modification Al. t; entrée en vigueur au 01.08.2017)
 [^100]: Loi du 14.06.2011 sur l'archivage (BLV 432.11)
 [^101]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
@@ -1081,9 +1083,9 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 [^103]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
 [^104]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013) / Modif. 8 du 21.12.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023)
 [^105]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^106]: Historique: Modif. 8 du 21.12.2022 (Introduction Art. 102, Al. 1bis; entrée en vigueur au 01.01.2023; Modification Al. 1, h; entrée en vigueur au 01.01.2023)
+[^106]: Historique: Modif. 8 du 21.12.2022 (Modification Al. 1, h; entrée en vigueur au 01.01.2023)
 [^107]: Historique: Modif. 6 du 20.03.2019 (Modification tArt; entrée en vigueur au 01.08.2019; Modification Al. 1; entrée en vigueur au 01.08.2019)
 [^108]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 6 du 20.03.2019 (Modification tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 4; entrée en vigueur au 01.08.2019)
 [^109]: Historique: Modif. 2 du 21.08.2013 (Modification Al. 1; entrée en vigueur au 02.08.2013; Introduction Al. 3; entrée en vigueur au 02.08.2013)
 [^110]: Historique: Modif. 2 du 21.08.2013 (Introduction Al. 2; entrée en vigueur au 02.08.2013)
-[^111]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+[^111]: Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
