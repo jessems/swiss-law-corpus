@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2020-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/314/versions/3906/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/314/versions/3991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Ordnungsbussenverordnung
 
 (KOBV)
 
-vom 26.11.2019 (Stand 01.09.2020)
+vom 26.11.2019 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -131,9 +131,9 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Verordnung über das Halten von Hunden vom 10. Dezember 1973[^9]) | 100 |
-| 51a | Missachtung des Leinenzwangs in öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen (§ 3 Verordnung über das Halten von Hunden) | 100 |
-| 51b | Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Verordnung über das Halten von Hunden) | 150 |
+| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Absatz 1 Verordnung über das Halten von Hunden vom 10. Dezember 1973[^9]) \* | 100 |
+| 51a | Missachtung des Leinenzwangs in öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen (§ 3 Absatz 1 Verordnung über das Halten von Hunden) \* | 100 |
+| 51b | Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Absatz 1 Verordnung über das Halten von Hunden) \* | 150 |
 
 G 2019-061
 
@@ -145,6 +145,9 @@ G 2019-061
 | § 4 Abs. 2 | 17.08.2020 | 01.09.2020 | geändert | G 2020-068 |
 | § 4 Abs. 3 | 17.08.2020 | 01.09.2020 | eingefügt | G 2020-068 |
 | § 4 Abs. 4 | 17.08.2020 | 01.09.2020 | eingefügt | G 2020-068 |
+| § A5-1 Abs. 1, Tabelle, "50" / "Übertretung" | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
+| § A5-1 Abs. 1, Tabelle, "51a" / "Übertretung" | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
+| § A5-1 Abs. 1, Tabelle, "51b" / "Übertretung" | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -154,6 +157,9 @@ G 2019-061
 | 17.08.2020 | 01.09.2020 | § 4 Abs. 2 | geändert | G 2020-068 |
 | 17.08.2020 | 01.09.2020 | § 4 Abs. 3 | eingefügt | G 2020-068 |
 | 17.08.2020 | 01.09.2020 | § 4 Abs. 4 | eingefügt | G 2020-068 |
+| 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "50" / "Übertretung" | geändert | G 2022-068 |
+| 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "51a" / "Übertretung" | geändert | G 2022-068 |
+| 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "51b" / "Übertretung" | geändert | G 2022-068 |
 
 [^1]: SRL Nr. 300
 [^2]: SR 314.11
