@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.1"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214186/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18285"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Staats- und Gemeindesteuern
 (Steuergesetz; StG)
-vom 14. September 1992 (Stand 1. Januar 2022)
+vom 14. September 1992 (Stand 1. Januar 2023)
 
 1. Teil: Staatssteuern
 1.1. Allgemeine Bestimmungen
@@ -51,17 +51,14 @@ Geschäftsbetrieb eröffnet wird sowie für neun folgende Jahre. Eine wesentlich
 1
 
 640.1
-§ 4a *
 
 StG
 
+§ 4a *
 Schaffung von Arbeitsplätzen
-
-Der Regierungsrat kann Unternehmen weitere Steuererleichterungen gewähren,
+1 Der Regierungsrat kann Unternehmen weitere Steuererleichterungen gewähren,
 wenn sie in der Regel zehn neue Arbeitsplätze schaffen. Ein Abbau von Stellen in
 den vorangegangenen fünf Jahren wird verrechnet.
-1
-
 § 4b *
 Aufhebung von Steuererleichterungen
 1 Verlegt eine Gesellschaft während der Dauer der Steuererleichterung oder innert
@@ -410,15 +407,13 @@ Erfolg aus Patenten und vergleichbaren Rechten
 
 10
 
-640.1
-
 StG
 
+640.1
+
 § 21 *
-
 Umstrukturierungen
-
-Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft)
+1 Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft)
 werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder
 Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht
 und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
@@ -434,8 +429,6 @@ Umstrukturierungen im Sinne von § 79 Abs. 1 oder von fusionsähnlichen Zusammen
 den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungs- oder Mitgliedschaftsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden
 Preis veräussert werden; die juristische Person kann in diesem Fall entsprechende,
 als Gewinn versteuerte stille Reserven geltend machen. *
-1
-
 § 22
 Einkünfte aus beweglichem Vermögen; Grundsatz *
 1 Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
@@ -491,15 +484,15 @@ Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen. *
 
 12
 
-640.1
-
 StG
 
-§ 22a *
+640.1
 
-Besondere Fälle
+Absatz 3 gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach Artikel 653s bis Artikel 653v des Obligationenrechts (OR)1) geleistet werden, nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbandes übersteigen. *
+8
 
-Als Ertrag aus beweglichem Vermögen im Sinne von § 22 Ziff. 4 gilt auch:
+§ 22a * Besondere Fälle
+1 Als Ertrag aus beweglichem Vermögen im Sinne von § 22 Ziff. 4 gilt auch:
 1.
 der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am
 Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus
@@ -518,8 +511,6 @@ und den Reserven aus Kapitaleinlagen nach § 22 Abs. 3 bis Abs. 7 übersteigt;
 dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 2 Mitwirkung im Sinne von Abs. 1 Ziff. 1 liegt vor, wenn der Verkäufer weiss oder
 wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
-1
-
 § 23
 Einkünfte aus unbeweglichem Vermögen
 1 Steuerbar sind die Erträge aus unbeweglichem Vermögen, insbesondere:
@@ -527,13 +518,9 @@ Einkünfte aus unbeweglichem Vermögen
 alle Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger
 Nutzung;
 2. * der Mietwert von Liegenschaften oder Liegenschaftsteilen, die dem Steuerpflichtigen aufgrund von Eigentum oder eines unentgeltlichen Nutzungsrechtes für den Eigengebrauch zur Verfügung stehen; die unterpreisliche Vermietung an eine nahestehende Person ist dem Eigengebrauch gleichgestellt;
-3.
-Einkünfte aus Baurecht;
-4.
-Einkünfte aus der Ausbeutung von Kies, Sand oder anderen Bestandteilen des
-Bodens.
-2 Der Mietwert von am Wohnsitz selbstgenutztem Wohneigentum ist aufgrund der
-ortsüblichen Verhältnisse und tatsächlichen Nutzung festzulegen. *
+1)
+
+SR 220
 
 13
 
@@ -541,11 +528,17 @@ ortsüblichen Verhältnisse und tatsächlichen Nutzung festzulegen. *
 
 StG
 
-Zur Bildung und Förderung von am Wohnsitz selbstgenutztem Wohneigentum und
+3.
+4.
+
+Einkünfte aus Baurecht;
+Einkünfte aus der Ausbeutung von Kies, Sand oder anderen Bestandteilen des
+Bodens.
+2 Der Mietwert von am Wohnsitz selbstgenutztem Wohneigentum ist aufgrund der
+ortsüblichen Verhältnisse und tatsächlichen Nutzung festzulegen. *
+3 Zur Bildung und Förderung von am Wohnsitz selbstgenutztem Wohneigentum und
 zur Begünstigung der Selbstvorsorge wird von dem gemäss Abs. 2 festgelegten
 Mietwert ein Abzug von 40 Prozent vorgenommen. *
-3
-
 § 24 *
 Einkünfte aus Vorsorge
 1 Steuerbar sind alle Einkünfte aus Alters-, Hinterlassenen- und Invalidenversicherung, aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der
@@ -569,22 +562,19 @@ Entschädigung für Nichtausübung eines Rechtes;
 erhält;
 6. * einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile.
 
+14
+
+StG
+
+640.1
+
 1.2.2.2. Steuerfreie Einkünfte
 § 26
 Steuerfreie Einkünfte
 1 Steuerfrei sind:
 1.
 Vermögensanfälle infolge Erbschaft, Vermächtnis, Schenkung oder güterrechtlicher Auseinandersetzung;
-
-14
-
-640.1
-
-StG
-
-2. *
-
-Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder von Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vorsorge oder zum Erwerb einer Freizügigkeitspolice verwendet;
+2. * Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder von Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vorsorge oder zum Erwerb einer Freizügigkeitspolice verwendet;
 3. * Vermögensanfälle aus rückkaufsfähiger privater Kapitalversicherung, ausgenommen aus Freizügigkeitspolicen; vorbehalten bleibt § 22 Ziff. 2;
 4. * Erlöse aus Bezugsrechten, die zum Privatvermögen des Steuerpflichtigen gehören;
 5.
@@ -602,19 +592,14 @@ Zivildienst;
 10. Genugtuungszahlungen;
 11. * die Gewinne, die in Spielbanken mit nach dem Bundesgesetz über Geldspiele
 (Geldspielgesetz; BGS)1) zugelassenen Spielbankenspielen erzielt werden, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen;
-11bis. * die einzelnen Gewinne bis zu einem Betrag von Fr. 1'000'000 aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der On line-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+11bis. * die einzelnen Gewinne bis zu einem Betrag von Fr. 1'000'000 aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
 11ter. * die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
 12. * der Sold der Milizfeuerwehrleute bis zu einem Betrag von jährlich Fr. 5'000
 für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben
 der Feuerwehr; ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt. Der Regierungsrat regelt die
 Einzelheiten;
-13. * einzelne Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung bis zu einem Betrag von Fr. 1'000, die nach Art. 1 Abs. 2 lit. d und
-lit. e BGS diesem nicht unterstehen.
-§ 27 *
 
 1)
-
-…
 
 SR 935.51
 
@@ -623,6 +608,12 @@ SR 935.51
 640.1
 
 StG
+
+13. * einzelne Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung bis zu einem Betrag von Fr. 1'000, die nach Art. 1 Abs. 2 lit. d und
+lit. e BGS diesem nicht unterstehen.
+§ 27 *
+
+…
 
 1.2.2.3. Ermittlung des Reineinkommens
 § 28
@@ -657,23 +648,23 @@ die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals,
 sofern zweckwidrige Verwendung ausgeschlossen ist;
 5. * die Rücklagen für künftige Forschungs- und Entwicklungsaufträge an Dritte
 bis zu 10 Prozent des steuerbaren Geschäftsertrages, insgesamt jedoch höchstens bis zu Fr. 1'000'000;
-6. * die Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach
+
+16
+
+StG
+
+640.1
+
+6. *
+
+die Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach
 § 20 Abs. 3 entfallen;
 7. * die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich
 Umschulungskosten, des eigenen Personals.
 8. * gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 3 Nicht abziehbar sind insbesondere: *
 1. * Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
-
-16
-
-640.1
-
-StG
-
-2. *
-
-Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für
+2. * Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für
 die Begehung von Straftaten;
 3. * Bussen und Geldstrafen;
 4. * finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck aufweisen.
@@ -702,20 +693,19 @@ konnten.
 2 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren
 Geschäftsjahren entstanden sind und noch nicht mit Einkommen verrechnet werden
 konnten.
-§ 33 *
-
-…
 
 17
 
 640.1
-§ 34
+§ 33 *
 
 StG
 
-Allgemeine Abzüge
+…
 
-Von den Einkünften werden abgezogen:
+§ 34
+Allgemeine Abzüge
+1 Von den Einkünften werden abgezogen:
 1. * bei Liegenschaften im Privatvermögen die Kosten für den Unterhalt, einschliesslich jener für Energiesparen und Umweltschutz, die Versicherungsprämien sowie die Liegenschaftensteuer, ferner die nicht durch Subventionen gedeckten Kosten denkmalpflegerischer Arbeiten, sofern der Steuerpflichtige
 solche Massnahmen aufgrund gesetzlicher Vorschriften, im Einvernehmen mit
 den Behörden oder auf deren Anordnung hin vorgenommen hat. Den Unterhaltskosten gleichgestellt sind auch die Rückbaukosten im Hinblick auf den
@@ -743,7 +733,6 @@ b. *
 Fr. 3'500 für die übrigen Steuerpflichtigen;
 c. *
 zusätzlich Fr. 1'000 für jedes minderjährige oder in Ausbildung stehende Kind, für dessen Unterhalt der Steuerpflichtige aufkommt;
-1
 
 18
 
@@ -796,49 +785,41 @@ SR 161.1
 19
 
 640.1
-§ 35
 
 StG
 
+§ 35
 Besteuerung nach dem Aufwand
-
-Kann das Reineinkommen nicht zuverlässig ermittelt werden, gilt der Aufwand der
+1 Kann das Reineinkommen nicht zuverlässig ermittelt werden, gilt der Aufwand der
 daran beteiligten Personen als Reineinkommen des Steuerpflichtigen.
 2 Vorbehalten bleibt der Nachweis, dass der Aufwand aus steuerfreien Einkünften
 oder aus dem Vermögen bestritten wurde.
-1
-
 .
 
 1.2.2.4. Sozialabzüge
 § 36
-Sozialabzüge
+Sozialabzüge1)
 1 … *
 2 Vom Reineinkommen werden abgezogen: *
 1. * für nicht selbständig besteuerte, für in Ausbildung stehende oder erwerbsunfähige Kinder, für deren Unterhalt der Steuerpflichtige aufkommt,
 a.
 je Kind
-Fr. 7'000;
+Fr. 7'300
 b.
 der Abzug erhöht sich für jedes in Ausbildung stehende Kind nach Vollendung des 16. Altersjahres auf
-Fr. 8'000;
+Fr. 8'300
 c.
 und nach Vollendung des 20. Altersjahres bis höchstens zum vollendeten 26. Altersjahr auf
-Fr. 10'000;
+Fr. 10'400
 2. * für erwerbsunfähige und unterstützungsbedürftige Personen,
 für deren Unterhalt der Steuerpflichtige zur Hauptsache aufkommt; der Abzug kann nicht beansprucht werden für den
 Ehegatten und für Kinder, für die ein Abzug nach
 Abs. 2 Ziff. 1 gewährt wird,
-Fr. 2'600;
+Fr. 2'700
 3.
-von im AHV-Alter stehenden, erwerbsunfähigen oder verwitweten Steuerpflichtigen
-a.
-je Person
-Fr. 4'000;
-b.
-beträgt das Reineinkommen mehr als Fr. 16'000, bei Steuerpflichtigen
-in ungetrennter Ehe mehr als Fr. 23'000, ermässigt sich der Abzug je
-Fr. 1'000 Mehreinkommen um Fr. 200;
+von im AHV-Alter stehenden, erwerbsunfähigen oder verwitweten Steuerpflichtigen Fr. 4'200; beträgt das Reineinkommen mehr als Fr. 16'700, bei
+Steuerpflichtigen in ungetrennter Ehe mehr als Fr. 24'000, ermässigt sich der
+Abzug je Fr. 1'000 Mehreinkommen um Fr. 200
 4.–5. *…
 3 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder
 der Steuerpflicht festgesetzt. *
@@ -846,7 +827,11 @@ der Steuerpflicht festgesetzt. *
 Sozialabzüge anteilsmässig gewährt; für die Satzbestimmung werden sie voll angerechnet. *
 5 Bei beschränkter Steuerpflicht werden die Sozialabzüge anteilsmässig gewährt.
 
+1)
+
 20
+
+Anpassung der Beträge gemäss § 40 Abs. 2 StG und § 1 der Verordnung über den Ausgleich der kalten Progression (VAKP; RB 640.13).
 
 StG
 
@@ -855,34 +840,34 @@ StG
 Im internationalen Verhältnis werden die Sozialabzüge nur dem unbeschränkt
 Steuerpflichtigen gewährt. Vorbehalten bleibt das Bundesrecht einschliesslich der
 staatsvertraglichen Bestimmungen.
-7 Erhält ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder Unter haltsbeiträge, die er gemäss § 25 Ziff. 5 zu versteuern hat, stehen die Abzüge gemäss
+7 Erhält ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder Unterhaltsbeiträge, die er gemäss § 25 Ziff. 5 zu versteuern hat, stehen die Abzüge gemäss
 Abs. 2 Ziff. 1 ihm zu. Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge regelt der Regierungsrat die Zuteilung der Abzüge. *
 6
 
 1.2.2.5. Steuerberechnung
 § 37 *
-Tarif
+Tarif 1)
 1 Die einfache Steuer vom Einkommen beträgt: *
 1.
-Fr. 0 bis Fr. 11'700 und 2 % für den Mehrbetrag
+Fr. 0 bis Fr. 12'100 und 2 % für den Mehrbetrag
 2.
-Fr. 46 bis Fr. 14'000 und 3 % für den Mehrbetrag
+Fr. 48 bis Fr. 14'500 und 3 % für den Mehrbetrag
 3.
-Fr. 106 bis Fr. 16'000 und 4 % für den Mehrbetrag
+Fr. 111 bis Fr. 16'600 und 4 % für den Mehrbetrag
 4.
-Fr. 186 bis Fr. 18'000 und 5 % für den Mehrbetrag
+Fr. 195 bis Fr. 18'700 und 5 % für den Mehrbetrag
 5.
-Fr. 286 bis Fr. 20'000 und 6 % für den Mehrbetrag
+Fr. 300 bis Fr. 20'800 und 6 % für den Mehrbetrag
 6.
-Fr. 1'186 bis Fr. 35'000 und 7% für den Mehrbetrag
+Fr. 1'236 bis Fr. 36'400 und 7 % für den Mehrbetrag
 7.
-Fr. 4'336 bis Fr. 80'000 und 7,5 % für den Mehrbetrag
+Fr. 4'519 bis Fr. 83'300 und 7.5 % für den Mehrbetrag
 8.
-Fr. 9'586 bis Fr. 150'000 und 8 % für den Mehrbetrag.
+Fr. 10'001.50 bis Fr. 156'400 und 8 % für den Mehrbetrag
 2 Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für
 verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige
 Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, wird
-der Steuersatz ermittelt, indem das steuerbare Einkommen durch den Divisor 2,0 ge teilt wird. Massgebend sind die Verhältnisse am Ende der Steuerperiode oder der
+der Steuersatz ermittelt, indem das steuerbare Einkommen durch den Divisor 2,0 geteilt wird. Massgebend sind die Verhältnisse am Ende der Steuerperiode oder der
 Steuerpflicht.
 § 38
 Kapitalabfindungen für wiederkehrende Leistungen
@@ -891,16 +876,18 @@ wird die Einkommenssteuer unter Berücksichtigung der übrigen Einkünfte und de
 zulässigen Abzüge zu dem Steuersatz berechnet, der sich ergäbe, wenn anstelle der
 einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
 
+1)
+
+Anpassung der Beträge gemäss § 40 Abs. 2 StG und § 2 der Verordnung über den Ausgleich der kalten Progression (VAKP; RB 640.13).
+
 21
 
 640.1
-§ 38a *
 
 StG
 
-Vereinfachtes Abrechnungsverfahren
-
-Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne
+§ 38a * Vereinfachtes Abrechnungsverfahren
+1 Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne
 Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge
 zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass der Arbeitgeber
 die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach Art. 2 und
@@ -914,8 +901,6 @@ Bestätigung über den Steuerabzug aus. Sie überweist der zuständigen Steuerbe
 die einkassierten Steuerzahlungen.
 5 Das Recht auf eine Bezugsprovision nach § 122 Abs. 3 wird auf die zuständige
 AHV-Ausgleichskasse übertragen.
-1
-
 § 38b * Liquidationsgewinne
 1 Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr oder
 wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, ist
@@ -978,16 +963,13 @@ Bewertung
 23
 
 640.1
-§ 44 *
 
 StG
 
+§ 44 *
 Landwirtschaftliche Grundstücke
-
-Land- oder forstwirtschaftlich genutzte Grundstücke werden nach Massgabe des
+1 Land- oder forstwirtschaftlich genutzte Grundstücke werden nach Massgabe des
 Bundesgesetzes über das bäuerliche Bodenrecht bewertet.
-1
-
 § 45 *
 Fahrnis im Geschäftsvermögen
 1 Fahrnis des Geschäftsvermögens wie Waren, Maschinen, Fahrzeuge, Instrumente,
@@ -998,7 +980,7 @@ Forderungs- oder Beteiligungsrechte, Anteilscheine an Immoblienfonds
 diese als Verkehrswert.
 2 Bei Forderungs- oder Beteiligungsrechten ohne Kurswert ist der Verkehrswert zu
 schätzen, wobei für Beteiligungsrechte der Ertrags- und der Substanzwert des Unternehmens angemessen zu berücksichtigen sind.
-3 Bei Anteilen an kollektiven Kapitalanlagen mit direktem Grundbesitz ist die Wertdifferenz zwischen den Gesamtaktiven der kollektiven Kapitalanlage und deren di rektem Grundbesitz steuerbar. *
+3 Bei Anteilen an kollektiven Kapitalanlagen mit direktem Grundbesitz ist die Wertdifferenz zwischen den Gesamtaktiven der kollektiven Kapitalanlage und deren direktem Grundbesitz steuerbar. *
 § 47
 Immaterielle Güter
 1 Immaterielle Güter sind als Vermögen steuerbar, sofern sie nicht selbst geschaffen
@@ -1081,7 +1063,7 @@ Bemessung des Vermögens
 1 Das steuerbare Vermögen bemisst sich nach dem Stand am Ende der Steuerperiode
 oder der Steuerpflicht.
 2 Für Steuerpflichtige mit selbständiger Erwerbstätigkeit, deren Geschäftsjahr nicht
-mit dem Kalenderjahr übereinstimmt, bemisst sich das steuerbare Geschäftsvermögen nach dem Eigenkapital am Ende des in der Steuerperiode abgeschlossenen Ge schäftsjahres.
+mit dem Kalenderjahr übereinstimmt, bemisst sich das steuerbare Geschäftsvermögen nach dem Eigenkapital am Ende des in der Steuerperiode abgeschlossenen Geschäftsjahres.
 § 58 *
 Besteuerung bei Begründung oder Auflösung der Ehe
 1 Bei Heirat werden die Ehegatten für die ganze Steuerperiode gemeinsam besteuert.
@@ -1133,16 +1115,13 @@ SR 951.31
 27
 
 640.1
-§ 68
 
 StG
 
+§ 68
 Persönliche Zugehörigkeit
-
-Juristische Personen sind steuerpflichtig, wenn sich ihr Sitz oder ihre tatsächliche
+1 Juristische Personen sind steuerpflichtig, wenn sich ihr Sitz oder ihre tatsächliche
 Verwaltung im Kanton befindet.
-1
-
 § 69
 Wirtschaftliche Zugehörigkeit
 1 Die Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit richtet sich sinngemäss
@@ -1190,7 +1169,7 @@ Person zu entrichten.
 § 74
 Mithaftung
 1 Endet die Steuerpflicht einer juristischen Person, haften die mit ihrer Verwaltung
-und die mit der Liquidation betrauten Personen solidarisch für die von ihr geschul deten Steuern bis zum Betrag des Reinvermögens der juristischen Person. Die Haftung entfällt, wenn der Haftende nachweist, dass er alle nach den Umständen gebotene Sorgfalt angewendet hat.
+und die mit der Liquidation betrauten Personen solidarisch für die von ihr geschuldeten Steuern bis zum Betrag des Reinvermögens der juristischen Person. Die Haftung entfällt, wenn der Haftende nachweist, dass er alle nach den Umständen gebotene Sorgfalt angewendet hat.
 2 Für die Steuern aufgrund wirtschaftlicher Zugehörigkeit haften solidarisch bis zum
 Betrag des Reinerlöses Personen, die
 1.
@@ -1476,7 +1455,7 @@ Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Ze
 die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im
 Verfahren nach § 204 bis § 206 nachträglich besteuert. Die begünstigte juristische
 Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven
-geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Lei tung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften
+geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften
 haften für die Nachsteuer solidarisch.
 5 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft
 oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, so
@@ -1486,22 +1465,18 @@ Beteiligung wird besteuert.
 35
 
 640.1
-§ 80
 
 StG
 
+§ 80
 Ersatzbeschaffung
-
-Auf die Ersatzbeschaffung ist § 31 sinngemäss anwendbar.
-Beim Ersatz von Beteiligungen im Rahmen einer Umstrukturierung können die
+1 Auf die Ersatzbeschaffung ist § 31 sinngemäss anwendbar.
+2 Beim Ersatz von Beteiligungen im Rahmen einer Umstrukturierung können die
 stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte
 Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals oder mindestens
 10 Prozent des Gewinns und der Reserven der anderen Gesellschaft ausmacht und
 diese Beteiligung während mindestens eines Jahres im Besitz der Kapitalgesellschaft
 oder Genossenschaft war. *
-1
-2
-
 § 81
 Vereine, Stiftungen, kollektive Kapitalanlagen
 1 Die statutarischen Mitgliederbeiträge an Vereine und die Einlagen in das Vermögen von Stiftungen werden nicht zu deren steuerbarem Gewinn gerechnet. *
@@ -1604,15 +1579,11 @@ Grundsatz
 StG
 
 § 93
-
 Kapitalgesellschaften, Genossenschaften
-
-Das steuerbare Eigenkapital der Kapitalgesellschaften und Genossenschaften besteht aus dem einbezahlten Grund- oder Stammkapital sowie den offenen und den
+1 Das steuerbare Eigenkapital der Kapitalgesellschaften und Genossenschaften besteht aus dem einbezahlten Grund- oder Stammkapital sowie den offenen und den
 aus versteuertem Gewinn gebildeten stillen Reserven. *
 2 Eigenkapital, das auf Beteiligungsrechte nach § 86, auf Rechte nach § 76a sowie
 auf Darlehen an Konzerngesellschaften entfällt, wird mit zehn Prozent in die Bemessung einbezogen. Massgebend sind die für die Gewinn- und Kapitalsteuer massgebenden Werte. *
-1
-
 § 94 *
 
 …
@@ -1626,7 +1597,7 @@ von Eigenkapital zukommt.
 Vereine, Stiftungen und übrige juristische Personen
 1 Als steuerbares Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen gilt das Reinvermögen; das Grund- oder Dotationskapital wird nicht als
 Schuld berücksichtigt.
-2 Die Ermittlung des Reinvermögens richtet sich nach den für die natürlichen Perso nen geltenden Vorschriften.
+2 Die Ermittlung des Reinvermögens richtet sich nach den für die natürlichen Personen geltenden Vorschriften.
 § 97
 Kantonalbank
 1 Das steuerbare Eigenkapital der Kantonalbank besteht aus den Reserven.
@@ -1645,17 +1616,14 @@ Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt
 39
 
 640.1
-§ 100
 
 StG
 
+§ 100
 Vereine, Stiftungen, übrige juristische Personen
-
-Die Kapitalsteuer der Vereine, Stiftungen und übrigen juristischen Personen beträgt
+1 Die Kapitalsteuer der Vereine, Stiftungen und übrigen juristischen Personen beträgt
 0,15 Promille. *
 2 Eigenkapital unter Fr. 100'000 wird nicht besteuert.
-1
-
 § 100a * Anrechnung Gewinnsteuer
 1 Die Gewinnsteuer wird an die Kapitalsteuer angerechnet.
 
@@ -1700,9 +1668,14 @@ In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäftsabschlu
 einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, werden die aus nicht
 versteuertem Gewinn gebildeten stillen Reserven zusammen mit dem Reingewinn
 des letzten Geschäftsjahres besteuert.
+4 Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist der steuerbare
+Reingewinn in Franken umzurechnen. Massgebend ist der durchschnittliche Devisenkurs (Verkauf) der Steuerperiode. *
 § 106 * Bemessung des Eigenkapitals
-1 Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperi ode.
+1 Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperiode.
 2 Bei unter- oder überjährigen Geschäftsabschlüssen wird eine der Dauer des Geschäftsjahres entsprechende Kapitalsteuer erhoben.
+3 Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist das steuerbare
+Eigenkapital in Franken umzurechnen. Massgebend ist der Devisenkurs (Verkauf)
+am Ende der Steuerperiode. *
 § 107 * Steuerfüsse
 1 Anwendbar sind die am Ende der Steuerperiode geltenden Tarife und Steuerfüsse.
 § 108 *
@@ -1868,7 +1841,7 @@ Mitarbeiteroptionen (§ 19b Abs. 3) im Ausland wohnhaft sind, werden für den ge
 StG
 
 § 120b * Nachträgliche ordentliche Veranlagung auf Antrag
-Personen, die nach § 114 der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+1 Personen, die nach § 114 der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
 1.
 der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
 2.
@@ -1879,8 +1852,6 @@ in einem Doppelbesteuerungsabkommen vorgesehen sind.
 2 Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
 3 Das Eidgenössische Finanzdepartement präzisiert die Voraussetzungen nach Abs. 1
 und regelt das Verfahren.
-1
-
 § 120c * Nachträgliche ordentliche Veranlagung von Amtes wegen
 1 Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz
 einberechneten Pauschalabzüge, können die zuständigen Steuerbehörden von Amtes
@@ -1943,8 +1914,7 @@ für Personen nach § 114 und § 116 bis § 120a: nach dem Recht jenes Kantons,
 in dem der Schuldner der steuerbaren Leistung bei Fälligkeit der steuerbaren
 Leistung seinen steuerrechtlichen Wohnsitz oder Aufenthalt oder seinen Sitz
 oder die Verwaltung hat; wird die steuerbare Leistung von einer Betriebsstätte
-in einem anderen Kanton oder von der Betriebsstätte eines Unternehmens
-ohne Sitz oder tatsächliche Verwaltung in der Schweiz ausgerichtet, so richten
+in einem anderen Kanton oder von der Betriebsstätte eines Unternehmens ohne Sitz oder tatsächliche Verwaltung in der Schweiz ausgerichtet, so richten
 sich die Berechnung und die Erhebung der Quellensteuer nach dem Recht des
 Kantons, in dem die Betriebsstätte liegt;
 3.
@@ -2039,13 +2009,12 @@ Einkommens- oder Gewinnsteuer;
 49
 
 640.1
-§ 129
 
 StG
 
+§ 129
 Steueraufschiebende Veräusserung
-
-Die Besteuerung wird aufgeschoben bei:
+1 Die Besteuerung wird aufgeschoben bei:
 1.
 Erbfolge, Erbteilung, Vermächtnis, Erbvorbezug oder Schenkung;
 2.
@@ -2063,8 +2032,6 @@ der Schweiz verwendet wird;
 2 Der Steueraufschub gemäss Abs. 1 Ziff. 8 und Ziff. 9 gilt nur soweit, als der in das
 Ersatzgrundstück reinvestierte Betrag die Anlagekosten des veräusserten Grundstücks übersteigt. *
 3–4 … *
-1
-
 § 130
 Steuersubjekt
 1 Steuerpflichtig ist der Veräusserer.
@@ -2080,18 +2047,14 @@ Vorbehalten bleibt § 129 Abs. 4. *
 
 50
 
-640.1
-
 StG
 
+640.1
+
 § 132
-
 Veräusserungserlös
-
-Als Erlös gilt der Verkaufspreis unter Einschluss aller weiteren Leistungen des Er werbers.
+1 Als Erlös gilt der Verkaufspreis unter Einschluss aller weiteren Leistungen des Erwerbers.
 2 Bei Tausch ist der Verkehrswert der eingetauschten Vermögensobjekte massgebend.
-1
-
 § 133
 Anlagekosten
 1 Zu den Anlagekosten gehören der Erwerbspreis mit Einschluss aller weiteren Leistungen des Erwerbers, die mit dem Erwerb und der Veräusserung unmittelbar zusammenhängenden Kosten und die wertvermehrenden Aufwendungen seit dem Erwerb. Die nach Umzonungen gemäss dem Planungs- und Baugesetz bezahlte Mehrwertabgabe wird den Anlagekosten gleichgestellt. *
@@ -2119,19 +2082,17 @@ Steuersatz
 51
 
 640.1
-§ 136
 
 StG
 
+§ 136
 Zuschläge und Abzüge
-
-War das veräusserte Grundstück während weniger als drei Jahren im Eigentum des
+1 War das veräusserte Grundstück während weniger als drei Jahren im Eigentum des
 Steuerpflichtigen, wird der Steuerbetrag für jeden Monat, den die Eigentumsdauer
 weniger ausmacht, um ein Prozent erhöht; bei Härtefällen kann der Zuschlag bis zur
 Hälfte reduziert werden.
 2 Bei einer Eigentumsdauer von sechs Jahren sowie für jedes weitere Jahr ermässigt
 sich die Steuer um vier Prozent, höchstens jedoch um 72 Prozent.
-1
 
 1.5.3. Handänderungssteuer
 § 137 * Steuertatbestand
@@ -2151,7 +2112,7 @@ Abs. 2 und Abs. 4. *
 § 31 Abs. 1 und § 80 Abs. 1 bleiben von der Handänderungssteuer befreit. Vorbehalten bleibt die Nachbesteuerung in Fällen gemäss § 31 Abs. 2. *
 § 139
 Steuerobjekt
-1 Die Steuer wird von der Gesamtsumme der Leistungen erhoben, die dem Veräusserer zufliessen oder die der Erwerber zu dessen Gunsten gegenüber Dritten über nimmt.
+1 Die Steuer wird von der Gesamtsumme der Leistungen erhoben, die dem Veräusserer zufliessen oder die der Erwerber zu dessen Gunsten gegenüber Dritten übernimmt.
 
 52
 
@@ -2159,13 +2120,8 @@ Steuerobjekt
 
 StG
 
-§ 140 *
-1
-
-Steuersatz
-
-Der Steuersatz beträgt 1 Prozent.
-
+§ 140 * Steuersatz
+1 Der Steuersatz beträgt 1 Prozent.
 § 141
 Steuersubjekt
 1 Die Steuer ist vom Erwerber zu entrichten.
@@ -2215,7 +2171,7 @@ aus den Steuerakten erteilen oder die Veranlagungsbehörden dazu ermächtigen.
 § 147a * Datenweitergabe an das Amt für Geoinformation
 1 Das Amt für Geoinformation ist berechtigt, Adressdaten zu beziehen, welche die
 Steuerverwaltung im Zusammenhang mit der Liegenschaftenschätzung und der Liegenschaftensteuer führt, soweit dies für die Ausübung des hoheitlichen Auftrags notwendig ist.
-2 Eine Weitergabe dieser Daten an Dritte, die nicht hoheitlich tätig sind, ist unter sagt.
+2 Eine Weitergabe dieser Daten an Dritte, die nicht hoheitlich tätig sind, ist untersagt.
 3 Der Regierungsrat regelt die Ausführungsbestimmungen, insbesondere betreffend
 die elektronische Datenweitergabe.
 4 Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes.
@@ -2242,9 +2198,9 @@ StG
 Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von
 einem der beiden Ehegatten unterzeichnet, wird dem nichtunterzeichnenden Ehegatten eine Nachfrist eingeräumt. Läuft diese unbenützt ab, wird Vertretung durch den
 unterzeichnenden Ehegatten angenommen.
-3 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein Ehe gatte innert Frist handelt.
+3 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein Ehegatte innert Frist handelt.
 4 Sämtliche Mitteilungen der Steuerbehörden an verheiratete Steuerpflichtige in
-rechtlich und tatsächlich ungetrennter Ehe werden an die Ehegatten gemeinsam ge richtet.
+rechtlich und tatsächlich ungetrennter Ehe werden an die Ehegatten gemeinsam gerichtet.
 2
 
 § 150
@@ -2302,6 +2258,20 @@ Jahres, in dem die Steuern rechtskräftig veranlagt worden sind.
 1 Die Steuerverwaltung regelt die Voraussetzungen für den elektronischen Austausch
 von Daten zwischen den Steuerpflichtigen und den Steuerbehörden, insbesondere
 für die elektronische Einreichung der Steuererklärung.
+2 Die Steuererklärung samt Beilagen kann elektronisch eingereicht werden. Anstelle
+der persönlichen Unterzeichnung hat die steuerpflichtige Person elektronisch zu bestätigen, dass ihre Angaben vollständig und wahrheitsgetreu sind. *
+3 Weitere Eingaben wie Einsprachen oder Gesuche können ebenfalls elektronisch
+eingereicht werden. Anstelle der persönlichen Unterzeichnung hat die steuerpflichtige Person elektronisch zu bestätigen, dass ihre Angaben vollständig und wahrheitsgetreu sind. *
+4 Die Steuerbehörden können der steuerpflichtigen Person mit deren Einverständnis
+Unterlagen und Entscheide in elektronischer Form zustellen. *
+5 Bei der Datenübermittlung sind die Authentizität und Integrität zu beachten. Der
+Regierungsrat regelt die Einzelheiten. *
+
+56
+
+StG
+
+640.1
 
 1.7.1bis Elektronische Erfassung und Aufbewahrung
 § 153b * Allgemeines
@@ -2312,17 +2282,7 @@ elektronisch erfassen und aufbewahren. Die elektronische Erfassung kann zentral 
 1 Elektronisch erfasste und aufbewahrte Daten und Informationen haben die gleiche
 Beweiskraft wie Daten und Informationen, die ohne Hilfsmittel lesbar sind, sofern
 der Nachweis des Ursprungs und der Integrität erbracht werden kann.
-
-56
-
-StG
-
-2
-
-640.1
-
-Der Regierungsrat regelt die in Abs. 1 genannten Voraussetzungen.
-
+2 Der Regierungsrat regelt die in Abs. 1 genannten Voraussetzungen.
 § 153d * Originalunterlagen
 1 Daten und Informationen, die in nicht elektronischer Form eingereicht oder weitergeleitet worden sind, werden nach der elektronischen Erfassung vernichtet.
 § 153e * Kostenbeteiligung
@@ -2337,9 +2297,17 @@ Aufgaben
 1 Die Veranlagungsbehörde stellt zusammen mit dem Steuerpflichtigen die für eine
 vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen
 Verhältnisse fest.
-2 Sie kann insbesondere Einvernahmen und Augenscheine durchführen, Sachverständige beiziehen sowie Geschäftsbücher und Belege an Ort und Stelle einsehen. Die
+
+57
+
+640.1
+
+StG
+
+Sie kann insbesondere Einvernahmen und Augenscheine durchführen, Sachverständige beiziehen sowie Geschäftsbücher und Belege an Ort und Stelle einsehen. Die
 Kosten können ganz oder zum Teil den zur Auskunft oder Mitwirkung verpflichteten Personen auferlegt werden, sofern diese solche Massnahmen durch schuldhafte
 Verletzung von Verfahrenspflichten notwendig gemacht haben.
+2
 
 1.7.2.2. Mitwirkung des Steuerpflichtigen
 § 155
@@ -2350,35 +2318,36 @@ kein Formular zugestellt wurde, haben es bei der zuständigen Behörde zu verlan
 2 Der Steuerpflichtige hat das Formular für die Steuererklärung wahrheitsgemäss
 und vollständig auszufüllen, persönlich zu unterzeichnen und samt den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde einzureichen.
 3 Der Steuerpflichtige, der die Steuererklärung nicht oder mangelhaft ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener Frist nachzuholen.
-
-57
-
-640.1
-
-StG
-
-Die Steuerdeklaration sowie das Anbringen von zusätzlichen Hinweisen haben infolge der elektronischen Erfassung gemäss § 153b Abs. 1 ausschliesslich in den dafür vorgesehenen Formularfeldern zu erfolgen. Ausserhalb dieser Formularfelder
+4 Die Steuerdeklaration sowie das Anbringen von zusätzlichen Hinweisen haben infolge der elektronischen Erfassung gemäss § 153b Abs. 1 ausschliesslich in den dafür vorgesehenen Formularfeldern zu erfolgen. Ausserhalb dieser Formularfelder
 angebrachte Hinweise und Angaben gelten als nicht erfolgt und nicht aktenkundig. *
-4
-
 § 156
 Beilagen zur Steuererklärung
-1 Natürliche Personen haben der Steuererklärung insbesondere beizulegen:
+1 Natürliche Personen müssen der Steuererklärung insbesondere beilegen: *
 1.
 Lohnausweise über alle Einkünfte aus unselbständiger Erwerbstätigkeit;
 2.
-Ausweise über Bezüge als Mitglied der Verwaltung oder eines anderen Organs einer juristischen Person;
+Ausweise über Bezüge als Mitglied der Verwaltung oder eines anderen
+Organs einer juristischen Person;
 3.
 Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden.
-2 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen haben der Steuererklärung die unterzeichneten Jahresrechnungen der
-Bemessungsperiode oder, wenn nicht buchführungspflichtig, Aufstellungen über
-Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beizulegen.
+2 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen: *
+1. * die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der
+Steuerperiode oder
+2. * bei vereinfachter Buchführung nach Artikel 957 Absatz 2 OR Aufstellungen
+über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
+
+58
+
+StG
+
+640.1
+
 § 157
 Weitere Mitwirkung
 1 Der Steuerpflichtige hat auf Verlangen der Veranlagungsbehörde mündlich oder
 schriftlich Auskunft zu erteilen. Er hat Geschäftsbücher, Belege und weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr vorzulegen.
-2 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen haben Urkunden und andere Belege, die mit ihrer Tätigkeit in Zusam menhang stehen, während zehn Jahren, bei noch hängigen Verfahren während weiteren fünf Jahren aufzubewahren. Die Art und Weise der Führung, der Aufbewahrung
-und der Edition richtet sich nach den Bestimmungen des Obligationenrechts 1) . *
+2 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen haben Urkunden und andere Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren, bei noch hängigen Verfahren während weiteren fünf Jahren aufzubewahren. Die Art und Weise der Führung, der Aufbewahrung
+und der Edition richtet sich nach den Bestimmungen des Obligationenrechts1) . *
 
 1.7.2.3. Bescheinigungs- und Mitwirkungspflicht Dritter
 § 158
@@ -2392,18 +2361,7 @@ von Forderungen;
 3.
 Versicherer über den Rückkaufswert von Versicherungen und über die aus
 dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
-1)
-
-58
-
-SR 220
-
-StG
-
-640.1
-
 4.
-
 Treuhänder, Vermögensverwalter, Pfandgläubiger und andere Personen, die
 Vermögen des Steuerpflichtigen besitzen oder verwalten, über dieses Vermögen und seine Erträgnisse;
 5.
@@ -2421,7 +2379,19 @@ Meldepflicht
 juristische Personen über die den Organen ausgerichteten Leistungen;
 2.
 Stiftungen zudem über die ihren Begünstigten erbrachten Leistungen;
+
+1)
+
+SR 220
+
+59
+
+640.1
+
+StG
+
 3.
+
 Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge
 über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 4.
@@ -2438,20 +2408,10 @@ massgeblich sind. *
 Prüfung der Steuererklärung
 1 Die Veranlagungsbehörde prüft die Steuererklärung und nimmt die erforderlichen
 Abklärungen vor.
-
-59
-
-640.1
 § 162
-
-StG
-
 Ermessensveranlagung
-
-Hat der Steuerpflichtige trotz Mahnung seine Verfahrenspflichten nicht erfüllt oder
+1 Hat der Steuerpflichtige trotz Mahnung seine Verfahrenspflichten nicht erfüllt oder
 können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, nimmt die Veranlagungsbehörde die Veranlagung nach pflichtgemässem Ermessen vor. Sie berücksichtigt dabei Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand des Steuerpflichtigen.
-1
-
 § 163
 Eröffnung
 1 Die Veranlagung ist dem Steuerpflichtigen unter Angabe von Einsprachemöglichkeit oder Rechtsmittel schriftlich mitzuteilen. Sie muss das steuerbare Einkommen
@@ -2464,31 +2424,30 @@ bei der Eröffnung des Veranlagungsentscheides bekanntgegeben.
 Voraussetzungen
 1 Gegen den Veranlagungsentscheid kann der Steuerpflichtige innert 30 Tagen nach
 Zustellung bei der zuständigen Behörde schriftlich Einsprache erheben.
-2 Eine Einschätzung nach pflichtgemässem Ermessen kann nur wegen offensichtlicher Unrichtigkeit angefochten werden. Die Einsprache ist zu begründen und muss
+
+60
+
+StG
+
+640.1
+
+Eine Einschätzung nach pflichtgemässem Ermessen kann nur wegen offensichtlicher Unrichtigkeit angefochten werden. Die Einsprache ist zu begründen und muss
 allfällige Beweismittel nennen. *
 3 Auf verspätete Einsprachen wird nur eingetreten, wenn der Steuerpflichtige nachweist, dass er durch Militär-, Schutz- oder Zivildienst, Krankheit, Landesabwesenheit oder andere erhebliche Gründe an der rechtzeitigen Einreichung verhindert war
 und dass die Einsprache innert 30 Tagen nach Wegfall der Hinderungsgründe eingereicht wurde. *
+2
+
 § 165
 Verfahren
 1 Das Einspracheverfahren ist in der Regel mündlich und kostenlos. Auf Antrag des
 Steuerpflichtigen oder der Veranlagungsbehörde wird es schriftlich durchgeführt.
 2 Im Einspracheverfahren hat die Behörde die gleichen Befugnisse wie im Veranlagungsverfahren.
 3 Ein Rückzug der Einsprache ist unbeachtlich, wenn anzunehmen ist, dass die Veranlagung unrichtig war.
-
-60
-
-640.1
-
-StG
-
 § 166
-
 Entscheid
-
-Die Behörde kann alle Steuerfaktoren neu festsetzen. Nach Anhören des Steuerpflichtigen kann sie die Veranlagung auch zu seinem Nachteil abändern.
+1 Die Behörde kann alle Steuerfaktoren neu festsetzen. Nach Anhören des Steuerpflichtigen kann sie die Veranlagung auch zu seinem Nachteil abändern.
 2 Der Entscheid ist kurz zu begründen. Der Einsprecher kann auf eine schriftliche
 Begründung verzichten.
-1
 
 1.7.3. Veranlagung der Grundsteuern
 § 167
@@ -2501,6 +2460,13 @@ Grundstückgewinnsteuer
 Grundeigentum der zuständigen Veranlagungsbehörde innert 14 Tagen schriftlich zu
 melden.
 2 … *
+
+61
+
+640.1
+
+StG
+
 § 169
 Handänderungssteuer
 1 Der Betrag der Handänderungssteuer ist vor Übertragung von Grundeigentum zu
@@ -2515,25 +2481,15 @@ Eintragung im Grundbuch erfolgt, innert 30 Tagen der Veranlagungsbehörde schrif
 Verfahrenspflichten
 1 Der Steuerpflichtige und der Schuldner der steuerbaren Leistung haben auf Verlangen über die für die Erhebung der Quellensteuern massgebenden Verhältnisse mündlich oder schriftlich Auskunft zu erteilen. Die Vorschriften von § 154 folgende sind
 sinngemäss anwendbar.
-
-61
-
-640.1
 § 172
-
-StG
-
 Verfügung über Bestand und Umfang der Steuerpflicht *
-
-Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am 31. März
+1 Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am 31. März
 des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie: *
 1. * mit dem Quellensteuerabzug gemäss Bescheinigung nach § 122 nicht einverstanden ist; oder
 2. * die Bescheinigung nach § 122 vom Arbeitgeber nicht erhalten hat.
 2 Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis
 zum 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen. *
 3 Er bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben. *
-1
-
 § 173
 Nachforderung
 1 Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, verpflichtet ihn die Veranlagungsbehörde zur Nachzahlung der
@@ -2542,6 +2498,13 @@ Steuer.
 der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte
 steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde
 und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist. *
+
+62
+
+640.1
+
+StG
+
 § 174
 Einsprache und Rechtsmittel
 1 Dem Steuerpflichtigen und dem Schuldner der steuerbaren Leistung stehen Einsprachemöglichkeit und Rechtsmittel zu.
@@ -2552,23 +2515,11 @@ Einsprache und Rechtsmittel
 1 Gegen Einspracheentscheide der Steuerverwaltung kann der Steuerpflichtige innert
 30 Tagen nach Zustellung Rekurs bei der Steuerrekurskommission erheben.
 2 § 164 Abs. 3 gilt sinngemäss. *
-
-62
-
-640.1
-
-StG
-
-§ 176 *
-
-Beschwerde
-
-Gegen Entscheide der Steuerrekurskommission kann innert 30 Tagen seit der Eröffnung Beschwerde beim Verwaltungsgericht erhoben werden. Zur Beschwerde berechtigt ist auch die Steuerverwaltung.
+§ 176 * Beschwerde
+1 Gegen Entscheide der Steuerrekurskommission kann innert 30 Tagen seit der Eröffnung Beschwerde beim Verwaltungsgericht erhoben werden. Zur Beschwerde berechtigt ist auch die Steuerverwaltung.
 2 Die Gerichtsferien gemäss § 63 des Gesetzes über die Verwaltungsrechtspflege 1)
 haben im Steuerverfahren keine Geltung.
 3 § 164 Abs. 3 gilt sinngemäss.
-1
-
 § 177
 Beweismittel
 1 Beweismittel, deren Vorlage im Veranlagungsverfahren trotz Aufforderung verweigert wurde, können im Rechtsmittelverfahren nicht mehr gewürdigt werden.
@@ -2581,6 +2532,15 @@ Beweismittel
 Berichtigung
 1 Rechnungsfehler und Schreibversehen in rechtskräftigen Entscheiden können innert fünf Jahren seit Eröffnung auf Antrag oder von Amtes wegen berichtigt werden.
 2 Gegen die Berichtigung oder deren Ablehnung können Einsprache und Rechtsmittel wie gegen den Entscheid ergriffen werden.
+1)
+
+RB 170.1
+
+63
+
+640.1
+
+StG
 
 1.8.3. Revision *
 § 179a * Revision
@@ -2592,20 +2552,7 @@ b.
 wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein mussten, ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt hat;
 c. * wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid
 beeinflusst hat;
-
-1)
-
-RB 170.1
-
-63
-
-640.1
-
-StG
-
-d. *
-
-wenn bei interkantonalen oder internationalen Doppelbesteuerungskonflikten
+d. * wenn bei interkantonalen oder internationalen Doppelbesteuerungskonflikten
 die für die Beurteilung des Revisionsgesuchs zuständige Behörde zum Schluss
 kommt, dass nach dem anwendbaren Recht zur Vermeidung der Doppelbesteuerung der Kanton Thurgau sein Besteuerungsrecht einschränken müsste.
 2 Die Revision ist ausgeschlossen, wenn der Antragssteller als Revisionsgrund vorbringt, was er bei der ihm zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend machen können.
@@ -2621,6 +2568,13 @@ aufgenommen.
 2 Die Inventaraufnahme kann unterbleiben, wenn anzunehmen ist, dass kein Vermögen vorhanden ist.
 § 181 * Inventaraufnahme
 1 Die Inventaraufnahme erfolgt durch das Notariat. Die Gemeinde und die Steuerverwaltung können an der Inventaraufnahme teilnehmen.
+
+64
+
+StG
+
+640.1
+
 § 182
 Gegenstand
 1 In das Inventar wird das am Todestag bestehende Vermögen des Erblassers, seines
@@ -2632,18 +2586,9 @@ Sicherung der Inventaraufnahme
 1 Erben und Personen, die das Nachlassvermögen verwalten oder verwahren, dürfen
 darüber vor Aufnahme des Inventars nur mit Zustimmung der Inventarbehörde verfügen.
 2 Zur Sicherung des Inventars kann die Inventarbehörde die Siegelung vornehmen.
-
-64
-
-640.1
-
-StG
-
 § 184
-
 Mitwirkungspflicht
-
-Erben, deren gesetzliche Vertreter, Erbschaftsverwalter oder Willensvollstrecker
+1 Erben, deren gesetzliche Vertreter, Erbschaftsverwalter oder Willensvollstrecker
 sind verpflichtet,
 1.
 über alle Verhältnisse, die für die Feststellung der Steuerfaktoren des Erblassers von Bedeutung sein können, Auskunft zu erteilen,
@@ -2657,8 +2602,6 @@ Inventarbehörde bekanntzugeben.
 Gemeinschaft gelebt oder Vermögensgegenstände des Erblassers verwahrt oder verwaltet haben, sind verpflichtet, Einsicht in ihre Räume und Behältnisse zu gewähren.
 4 Der Inventaraufnahme hat mindestens ein handlungsfähiger Erbe und in der Regel
 der gesetzliche Vertreter minderjähriger oder unter umfassender Beistandschaft stehender Erben beizuwohnen. *
-1
-
 § 185
 Auskunfts-, Bescheinigungspflicht
 1 Dritte, die Vermögenswerte des Erblassers verwahrt oder verwaltet haben oder die
@@ -2666,17 +2609,20 @@ gegenüber dem Erblasser geldwerte Rechte oder Ansprüche haben, sind verpflicht
 den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle sachbezüglichen Auskünfte zu erteilen.
 2 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen, können
 Dritte die verlangten Angaben direkt der Inventarbehörde machen.
-3 Im übrigen gelten § 158 und § 159 sinngemäss.
-§ 186
-Mitteilungspflicht
-1 Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die Steuerbehörde am letzten steuerrechtlichen Wohnsitz oder Aufenthalt des Verstorbenen.
-2 Ordnet die Kindes- und Erwachsenenschutzbehörde oder der Richter eine Inventaraufnahme an, ist diese der Inventarbehörde zur Verfügung zu stellen. *
 
 65
 
 640.1
+3
 
 StG
+
+Im übrigen gelten § 158 und § 159 sinngemäss.
+
+§ 186
+Mitteilungspflicht
+1 Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die Steuerbehörde am letzten steuerrechtlichen Wohnsitz oder Aufenthalt des Verstorbenen.
+2 Ordnet die Kindes- und Erwachsenenschutzbehörde oder der Richter eine Inventaraufnahme an, ist diese der Inventarbehörde zur Verfügung zu stellen. *
 
 1.10. Bezug und Sicherung der Steuer
 1.10.1. Fälligkeit der Steuer
@@ -2699,31 +2645,28 @@ Steuerbetrag entspreche nicht dem in Rechnung gestellten.
 § 188a * Schlussrechnung
 1 Die Schlussrechnung wird der steuerpflichtigen Person nach Vornahme der Veranlagung zugestellt. Sie kann zusammen mit der Veranlagung eröffnet werden. Bisher
 erfolgte Zahlungen werden an die veranlagte Steuer angerechnet. *
-2 Steuerpflichtige Personen mit Wohnsitz im Kanton erhalten für jedes minderjährige Kind, für das sie einen Abzug nach § 36 Abs. 2 Ziff. 1 geltend machen können,
+
+66
+
+StG
+
+640.1
+
+Steuerpflichtige Personen mit Wohnsitz im Kanton erhalten für jedes minderjährige Kind, für das sie einen Abzug nach § 36 Abs. 2 Ziff. 1 geltend machen können,
 mit der Schlussrechnung eine Steuergutschrift von Fr. 100. *
 3 Verbleibt nach Verrechnung der Steuergutschrift kein Steuerbetrag, erfolgt keine
 Auszahlung des Differenzbetrags. Nicht ausgeschöpfte Steuergutschriften können
 nicht auf die Folgeperioden vorgetragen werden. *
+2
 
-66
-
-640.1
-
-StG
-
-§ 189 *
-
-Ausgleichszinsen
-
-Mit der Schlussrechnung werden Ausgleichszinsen berechnet:
+§ 189 * Ausgleichszinsen
+1 Mit der Schlussrechnung werden Ausgleichszinsen berechnet:
 1.
 zugunsten des Steuerpflichtigen auf allen Zahlungen, die er aufgrund einer
 provisorischen Steuerrechnung bis zur Schlussrechnung geleistet hat;
 2.
-zulasten des Steuerpflichtigen auf dem veranlagten Steuerbetrag ab dem Ver falltag in der Steuerperiode.
+zulasten des Steuerpflichtigen auf dem veranlagten Steuerbetrag ab dem Verfalltag in der Steuerperiode.
 2 Auf Kapitalleistungen nach § 39 werden keine Ausgleichszinsen berechnet. *
-1
-
 § 190
 Verzugszins
 1 Auf dem veranlagten Steuerbetrag wird nach Ablauf der Zahlungsfrist, ungeachtet
@@ -2742,11 +2685,6 @@ wurden, erfolgt die Rückerstattung je zur Hälfte an jeden der beiden Ehegatten
 mit offenen Steuerforderungen für beide Ehegatten,
 2.
 je zur Hälfte mit offenen Steuerforderungen für jeden Ehegatten.
-3 Vorbehalten bleibt eine anderweitige Vereinbarung der Ehegatten, sofern diese der
-zuständigen Bezugsbehörde vor der Rückerstattung mitgeteilt wird.
-§ 191 * Zinsen, Limiten
-1 Der Regierungsrat bestimmt den Zinsfuss für Ausgleichs-, Verzugs- und Rückerstattungszinsen.
-2 Der Regierungsrat kann für Steuern, Ausgleichs-, Verzugs- oder Rückerstattungszinsen untere Limiten festlegen.
 
 67
 
@@ -2754,15 +2692,20 @@ zuständigen Bezugsbehörde vor der Rückerstattung mitgeteilt wird.
 
 StG
 
+Vorbehalten bleibt eine anderweitige Vereinbarung der Ehegatten, sofern diese der
+zuständigen Bezugsbehörde vor der Rückerstattung mitgeteilt wird.
+3
+
+§ 191 * Zinsen, Limiten
+1 Der Regierungsrat bestimmt den Zinsfuss für Ausgleichs-, Verzugs- und Rückerstattungszinsen.
+2 Der Regierungsrat kann für Steuern, Ausgleichs-, Verzugs- oder Rückerstattungszinsen untere Limiten festlegen.
 § 191a * Einsprache, Rekurs
-Gegen die Schlussrechnung sowie gegen Entscheide über Verzugs- oder Rückerstattungszinsen kann bei der Bezugsbehörde Einsprache erhoben werden.
+1 Gegen die Schlussrechnung sowie gegen Entscheide über Verzugs- oder Rückerstattungszinsen kann bei der Bezugsbehörde Einsprache erhoben werden.
 2 Einspracheentscheide der kommunalen und kantonalen Bezugsbehörden können
 mit Rekurs bei der Steuerrekurskommission angefochten werden; deren Entscheide
 sind endgültig. *
 3 Im Übrigen gelten die Bestimmungen über das Einsprache- und Rekursverfahren
 sinngemäss.
-1
-
 § 192
 Zwangsvollstreckung
 1 Wird der Steuerbetrag trotz Mahnung nicht bezahlt, ist Betreibung einzuleiten.
@@ -2777,28 +2720,28 @@ haben Sicherstellungsentscheide, sobald sie eröffnet sind. *
 § 193
 Stundung
 1 Ist ein Steuerpflichtiger in Zahlungsschwierigkeiten, kann ihm auf schriftlich begründetes Gesuch hin Stundung oder Ratenzahlung gewährt werden. *
-2 Gestundete Beträge sind in der Regel zu verzinsen.
-3 Über Gesuche um Stundung bis 16 Monate oder um Ratenzahlungen für das laufende Steuerjahr entscheidet die Bezugsbehörde, in den übrigen Fällen die Steuerverwaltung; deren Entscheide sind endgültig. *
-4 Die Stundung kann von einer angemessenen Sicherheitsleistung abhängig gemacht
-werden.
-5 Die Stundung ist zu widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn
-die Bedingungen, an die sie geknüpft ist, nicht erfüllt werden.
-
 1)
 
 68
 
 SR 281.1
 
-640.1
-
 StG
 
+640.1
+
+Gestundete Beträge sind in der Regel zu verzinsen.
+Über Gesuche um Stundung bis 16 Monate oder um Ratenzahlungen für das laufende Steuerjahr entscheidet die Bezugsbehörde, in den übrigen Fällen die Steuerverwaltung; deren Entscheide sind endgültig. *
+4 Die Stundung kann von einer angemessenen Sicherheitsleistung abhängig gemacht
+werden.
+5 Die Stundung ist zu widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn
+die Bedingungen, an die sie geknüpft ist, nicht erfüllt werden.
+2
+3
+
 § 194
-
 Erlass
-
-Liegen Verhältnisse vor, bei denen die Bezahlung der Steuer oder einer Steuerbusse unmöglich oder zur grossen Härte wird, kann auf schriftlich begründetes Gesuch
+1 Liegen Verhältnisse vor, bei denen die Bezahlung der Steuer oder einer Steuerbusse unmöglich oder zur grossen Härte wird, kann auf schriftlich begründetes Gesuch
 hin ganz oder teilweise Erlass gewährt werden.
 2 Als Erlassgründe gelten insbesondere Erwerbsunfähigkeit, andauernde Krankheit,
 Unglücksfälle oder Unterstützungsbedürftigkeit.
@@ -2809,10 +2752,8 @@ Unglücksfälle oder Unterstützungsbedürftigkeit.
 der Steuerrekurskommission angefochten werden; deren Entscheide sind endgültig. *
 5 Entscheide der kommunalen Bezugsbehörden können von der Steuerverwaltung
 bei der Steuerrekurskommission angefochten werden. *
-1
-
 § 195 * Rückforderung
-1 Die Rückforderung bezahlter Steuern ist innert fünf Jahren nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet worden ist, bei der zuständigen Bezugsbehörde geltend zu machen. Deren Entscheid unterliegt dem Rekurs an die Steuerre kurskommission.
+1 Die Rückforderung bezahlter Steuern ist innert fünf Jahren nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet worden ist, bei der zuständigen Bezugsbehörde geltend zu machen. Deren Entscheid unterliegt dem Rekurs an die Steuerrekurskommission.
 
 1.10.4. Steuersicherung
 § 196
@@ -2820,32 +2761,27 @@ Sicherstellung, Arrest
 1 Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder erscheint die von
 ihm geschuldete Steuer als gefährdet, kann die Steuerverwaltung auch vor der
 rechtskräftigen Feststellung des Steuerbetrages die Sicherstellung verlangen. Im Sicherstellungsentscheid ist der sicherzustellende Betrag anzugeben.
-2 Die Sicherstellung ist in Geld, durch Hinterlegung sicherer, marktgängiger Wertschriften, Grundpfand oder Bankbürgschaft zu leisten.
-3 Der Sicherstellungsentscheid kann mit Rekurs bei der Steuerrekurskommission
-angefochten werden; deren Entscheid ist endgültig. Der Rekurs hemmt die Vollstreckung des Sicherstellungsentscheides nicht. *
-4 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs1).
-
-1)
-
-SR 281.1
 
 69
 
 640.1
-§ 197
 
 StG
 
-Löschung im Handelsregister
+Die Sicherstellung ist in Geld, durch Hinterlegung sicherer, marktgängiger Wertschriften, Grundpfand oder Bankbürgschaft zu leisten.
+3 Der Sicherstellungsentscheid kann mit Rekurs bei der Steuerrekurskommission
+angefochten werden; deren Entscheid ist endgültig. Der Rekurs hemmt die Vollstreckung des Sicherstellungsentscheides nicht. *
+4 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs1).
+2
 
-Einträge im Handelsregister über juristische Personen sowie Zweigniederlassungen
+§ 197
+Löschung im Handelsregister
+1 Einträge im Handelsregister über juristische Personen sowie Zweigniederlassungen
 ausländischer Unternehmungen dürfen nur mit Zustimmung der Steuerverwaltung
 gelöscht werden.
-1
-
 § 198
 Gesetzliches Pfandrecht
-1 Die Steuern vom Grundeigentum sind gemäss § 68 EG ZGB1) grundpfandgesichert.
+1 Die Steuern vom Grundeigentum sind gemäss § 68 EG ZGB2) grundpfandgesichert.
 2 Das Grundpfand besteht für alle Steuerforderungen, die durch das Halten oder Veräussern von Liegenschaften entstehen. *
 3 Der Erwerber kann von der Steuerverwaltung Auskunft über die anfallenden Steuern verlangen.
 § 199
@@ -2863,9 +2799,11 @@ EG ZGB.
 2 ... *
 
 1)
+2)
 
 70
 
+SR 281.1
 RB 210.1
 
 StG
@@ -2876,8 +2814,7 @@ StG
 § 201
 Mitwirkungsentschädigung
 1 Für die Mithilfe bei der Veranlagung der Steuerpflichtigen sowie für den Bezug
-und die Ablieferung der Staatssteuer erhalten die Politischen Gemeinden jährlich
-eine Entschädigung von insgesamt zwei Prozent der einfachen Staatssteueranlage zu
+und die Ablieferung der Staatssteuer erhalten die Politischen Gemeinden jährlich eine Entschädigung von insgesamt zwei Prozent der einfachen Staatssteueranlage zu
 100 Prozent. Die Aufteilung auf die einzelnen Gemeinden wird durch die Steuerverwaltung aufgrund der Anzahl Steuerpflichtiger gemäss Steuerrevisionstabelle und
 der einfachen Staatssteueranlage des Vorjahres vorgenommen. *
 2 Soweit die Gemeinde bei der Veranlagung natürlicher Personen mitwirkt, wird eine
@@ -2942,7 +2879,7 @@ StG
 640.1
 
 § 206a * Vereinfachte Nachbesteuerung von Erben
-Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von Vermögen und Einkommen, wenn:
+1 Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von Vermögen und Einkommen, wenn:
 1.
 die Hinterziehung keiner Steuerbehörde bekannt ist;
 2.
@@ -2955,7 +2892,6 @@ Ausgleichszins nachgefordert.
 3 Die vereinfachte Nachbesteuerung ist ausgeschlossen, wenn die Erbschaft amtlich
 oder konkursamtlich liquidiert wird.
 4 Auch der Willensvollstrecker oder der Erbschaftsverwalter kann um eine vereinfachte Nachbesteuerung ersuchen.
-1
 
 1.11.2. Steuerstrafverfahren
 1.11.2.1. Verletzung von Verfahrenspflichten
@@ -3020,7 +2956,7 @@ nach § 208 Abs. 3 Ziff. 1 und Ziff. 2 erfüllt, so wird von einer Strafverfolgu
 
 Verheimlichen oder Beiseiteschaffen von Nachlasswerten im Inventarverfahren
 1 Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist,
-verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu ent ziehen, sowie wer dazu anstiftet, Hilfe leistet oder eine solche Tat begünstigt, wird
+verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen, sowie wer dazu anstiftet, Hilfe leistet oder eine solche Tat begünstigt, wird
 ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft. *
 2 Der Versuch ist strafbar.
 
@@ -3058,7 +2994,7 @@ hinterzogen oder Steuern zu hinterziehen versucht, wird die juristische Person g
 4 Bei Körperschaften oder Anstalten des ausländischen Rechtes und bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit sind Abs. 1 bis Abs. 3
 sinngemäss anwendbar.
 § 214a * Selbstanzeige
-1 Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbe trieb begangene Steuerhinterziehung selbst an, so wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
+1 Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, so wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
 1.
 die Hinterziehung keiner Steuerbehörde bekannt ist;
 2.
@@ -3265,22 +3201,17 @@ Kraft1).
 In Kraft gesetzt auf den 1. Januar 1993.
 In Kraft gesetzt auf den 1. Januar 1997, RB 640.11, § 64 Abs. 3.
 
-640.1
-
 StG
 
-§ 230 *
+640.1
 
-Übergang von der Wertzerlegungs zur Präponderanzmethode
-
-Wurden auf teilweise geschäftlich und teilweise privat genutzten Vermögenswerten, die nach ihrer überwiegenden Nutzung neu ausschliesslich als Privatvermögen
+§ 230 * Übergang von der Wertzerlegungs zur Präponderanzmethode
+1 Wurden auf teilweise geschäftlich und teilweise privat genutzten Vermögenswerten, die nach ihrer überwiegenden Nutzung neu ausschliesslich als Privatvermögen
 gelten, Abschreibungen vorgenommen, sind diese als Einkommen steuerbar.
 2 Geschuldet ist eine volle Jahressteuer für das erste Kalenderjahr nach Inkrafttreten
 dieser Bestimmung zu dem Satz, der sich für diese Einkünfte allein ergibt. Die Sozialabzüge gemäss § 36 werden nicht gewährt.
 3 Die Jahressteuer wird veranlagt. Die Fälligkeit tritt erst bei der Veräusserung der
 Vermögenswerte ein. Mit der Veräusserung beginnt die Bezugsverjährung.
-1
-
 § 231 * Kapitalversicherungen mit Einmalprämie
 1 Bei Kapitalversicherungen gemäss § 22 Ziff. 2, die vor dem 1. Januar 1999 abgeschlossen wurden, bleiben die Erträge steuerfrei, sofern bei Auszahlung das Vertragsverhältnis mindestens zehn Jahre gedauert oder der Versicherte das 60. Altersjahr vollendet hat.
 § 232 * Wechsel der zeitlichen Bemessung für natürliche Personen
@@ -3417,7 +3348,7 @@ von Fr. 500'001 bis Fr. 1'500'000
 von Fr. 1'500'001 bis Fr. 2'000'000
 2,4 Promille
 2 Über Fr. 2'000'000 beträgt die Steuer für das gesamte Vermögen 1,9 Promille.
-3 Die ergänzende Vermögenssteuer beträgt 1,4 Promille. Massgebend ist der Steuerfuss, der im Jahr der Veräusserung oder der Beendigung der bisherigen landwirt schaftlichen Nutzung gilt.
+3 Die ergänzende Vermögenssteuer beträgt 1,4 Promille. Massgebend ist der Steuerfuss, der im Jahr der Veräusserung oder der Beendigung der bisherigen landwirtschaftlichen Nutzung gilt.
 § 238 * Ausgleich der kalten Progression
 1 Mit der Inkraftsetzung des Gesetzes vom 30. Juni 2004 betreffend Änderung des
 Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) gilt die Teuerung gemäss § 40 als ausgeglichen.
@@ -3435,19 +3366,14 @@ in der bisherigen Fassung.
 
 84
 
-640.1
-
 StG
 
-§ 242 *
+640.1
 
-Ergänzende Vermögenssteuer
-
-Bei ergänzenden Vermögenssteuern, die nach dem bis zum Inkrafttreten des Planungs- und Baugesetzes vom 21. Dezember 2011 gültigen § 50 Abs. 3 veranlagt
+§ 242 * Ergänzende Vermögenssteuer
+1 Bei ergänzenden Vermögenssteuern, die nach dem bis zum Inkrafttreten des Planungs- und Baugesetzes vom 21. Dezember 2011 gültigen § 50 Abs. 3 veranlagt
 wurden, tritt die Fälligkeit erst bei der Veräusserung des Grundstücks ein. Mit der
 Veräusserung beginnt die Bezugsverjährung.
-1
-
 § 243 * Nachbesteuerung bei Sperrfristverletzungen
 1 Bei Übertragung eines Betriebs oder eines Teilbetriebs auf eine juristische Person
 nach § 21 des Gesetzes, die vor Inkrafttreten der Änderung vom 14. August 2013 erfolgt ist, werden die übertragenen stillen Reserven auf Grundstücken im Verfahren
@@ -3471,13 +3397,11 @@ sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 85
 
 640.1
-§ 246 *
 
 StG
 
-Wegfall Steuerstatus
-
-Wurden juristische Personen nach § 87 und § 88 in der Fassung vom 1. Januar
+§ 246 * Wegfall Steuerstatus
+1 Wurden juristische Personen nach § 87 und § 88 in der Fassung vom 1. Januar
 2011 besteuert, werden die bei Ende dieser Besteuerung bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht
 steuerbar gewesen wären, im Falle ihrer Realisation innert der nächsten fünf Jahre
 zum Satz von 0,5 Prozent gesondert besteuert.
@@ -3485,7 +3409,6 @@ zum Satz von 0,5 Prozent gesondert besteuert.
 mittels Verfügung festgesetzt. Deren Anfechtung richtet sich nach den Bestimmungen des Veranlagungsverfahrens.
 3 Abschreibungen auf stillen Reserven einschliesslich des selbstgeschaffenen Mehrwerts, die bei Ende der Besteuerung nach den § 87 und § 88 aufgedeckt wurden,
 werden in die Berechnung der Entlastungsbegrenzung nach § 86b einbezogen.
-1
 
 86
 
@@ -3746,6 +3669,7 @@ Element
 § 22 Abs. 5
 § 22 Abs. 6
 § 22 Abs. 7
+§ 22 Abs. 8
 § 22a
 § 22a Abs. 1, 2.
 § 23 Abs. 1, 2.
@@ -3773,7 +3697,6 @@ Element
 § 26 Abs. 1,
 11ter.
 § 26 Abs. 1, 12.
-§ 26 Abs. 1, 13.
 
 88
 
@@ -3798,6 +3721,7 @@ Beschluss
 11.09.2019
 11.09.2019
 11.09.2019
+27.10.2021
 15.08.2007
 11.09.2019
 24.05.2000
@@ -3841,6 +3765,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
 01.01.2008
 01.01.2020
 01.01.2001
@@ -3880,6 +3805,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3927,6 +3853,7 @@ ABl. 38/2019
 ABl. 38/2019
 ABl. 38/2019
 ABl. 38/2019
+ABl. 44/2021
 ABl. 34/2007
 ABl. 38/2019
 ABl. 22/2000
@@ -3960,22 +3887,19 @@ eingefügt
 ABl. 36/2020
 
 09.05.2012
-14.08.2013
 
 01.01.2013
-01.01.2014
 
-eingefügt
 eingefügt
 
 ABl. 20/2012
-ABl. 34/2013
 
 640.1
 
 StG
 
 Element
+§ 26 Abs. 1, 13.
 § 26 Abs. 1, 13.
 § 27
 § 29 Abs. 1, 1.
@@ -4022,9 +3946,9 @@ c.
 § 34 Abs. 1, 12.
 § 34 Abs. 1, 12.
 § 34 Abs. 1, 13.
-§ 34 Abs. 1, 13.
 
 Beschluss
+14.08.2013
 26.08.2020
 06.05.1998
 22.04.2015
@@ -4062,6 +3986,7 @@ Beschluss
 11.09.2019
 
 Inkrafttreten
+01.01.2014
 01.01.2021
 01.01.1999
 01.01.2016
@@ -4099,6 +4024,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -4136,6 +4062,7 @@ geändert
 geändert
 
 Amtsblatt
+ABl. 34/2013
 ABl. 36/2020
 ABl. 19/1998
 ABl. 18/2015
@@ -4194,7 +4121,6 @@ ABl. 38/2019
 06.05.1998
 30.06.2004
 12.09.2001
-11.09.2019
 
 01.01.1999
 01.01.2005
@@ -4202,7 +4128,6 @@ ABl. 38/2019
 01.01.1999
 01.01.2005
 01.01.2002
-01.01.2020
 
 geändert
 geändert
@@ -4210,7 +4135,6 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
 
 ABl. 19/1998
 ABl. 26/2004
@@ -4218,12 +4142,12 @@ ABl. 34/2007
 ABl. 19/1998
 ABl. 26/2004
 ABl. 38/2001
-ABl. 38/2019
 
 89
 
 640.1
 Element
+§ 34 Abs. 1, 13.
 § 34 Abs. 1, 13.,
 a.
 § 34 Abs. 1, 13.,
@@ -4270,7 +4194,6 @@ d.
 § 38b
 § 38b Abs. 1
 § 39
-§ 39 Abs. 2
 
 90
 
@@ -4278,14 +4201,18 @@ StG
 
 Beschluss
 11.09.2019
+11.09.2019
 
 Inkrafttreten
 01.01.2020
+01.01.2020
 
 Änderung
+geändert
 aufgehoben
 
 Amtsblatt
+ABl. 38/2019
 ABl. 38/2019
 
 30.06.2004
@@ -4362,7 +4289,6 @@ ABl. 38/2019
 15.08.2007
 09.06.2010
 06.05.1998
-30.06.2004
 
 01.01.2020
 01.01.2011
@@ -4398,7 +4324,6 @@ ABl. 38/2019
 01.01.2008
 01.01.2011
 01.01.1999
-01.01.2005
 
 aufgehoben
 eingefügt
@@ -4432,7 +4357,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 
@@ -4470,13 +4394,13 @@ ABl. 34/2007
 ABl. 34/2007
 ABl. 24/2010
 ABl. 19/1998
-ABl. 26/2004
 
 640.1
 
 StG
 
 Element
+§ 39 Abs. 2
 § 39 Abs. 2
 § 39 Abs. 4
 § 40
@@ -4522,9 +4446,9 @@ Titel 1.2.4.2.
 Titel 1.2.4.3.
 § 62
 § 63
-§ 64
 
 Beschluss
+30.06.2004
 15.08.2007
 30.06.2004
 09.05.2012
@@ -4570,9 +4494,9 @@ Beschluss
 06.05.1998
 06.05.1998
 06.05.1998
-06.05.1998
 
 Inkrafttreten
+01.01.2005
 01.01.2008
 01.01.2005
 01.01.2013
@@ -4618,10 +4542,10 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.01.1999
-01.01.1999
 
 Änderung
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -4661,7 +4585,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4669,6 +4592,7 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+ABl. 26/2004
 ABl. 34/2007
 ABl. 26/2004
 ABl. 20/2012
@@ -4714,12 +4638,12 @@ ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
-ABl. 19/1998
 
 91
 
 640.1
 Element
+§ 64
 Titel 1.2.4.4.
 § 65
 § 66
@@ -4765,13 +4689,13 @@ d.
 § 77a
 § 78 Abs. 1
 § 78 Abs. 1, 3.
-§ 79
 
 92
 
 StG
 
 Beschluss
+06.05.1998
 06.05.1998
 06.05.1998
 06.05.1998
@@ -4794,6 +4718,7 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.01.1999
+01.01.1999
 01.01.2011
 01.01.2011
 01.01.1999
@@ -4813,6 +4738,7 @@ Inkrafttreten
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -4829,6 +4755,7 @@ geändert
 geändert
 
 Amtsblatt
+ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
@@ -4874,7 +4801,6 @@ ABl. 19/1998
 11.09.2019
 06.05.1998
 06.05.1998
-30.06.2004
 
 01.01.2001
 01.01.2020
@@ -4903,7 +4829,6 @@ ABl. 19/1998
 01.01.2020
 01.01.1999
 01.01.2001
-01.01.2005
 
 geändert
 geändert
@@ -4932,7 +4857,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
 
 ABl. 19/1998
 ABl. 38/2019
@@ -4961,13 +4885,13 @@ ABl. 20/2012
 ABl. 38/2019
 ABl. 19/1998
 ABl. 19/1998
-ABl. 26/2004
 
 640.1
 
 StG
 
 Element
+§ 79
 § 79 Abs. 3
 § 79 Abs. 3, 1.
 § 79 Abs. 3, 2.
@@ -5013,9 +4937,9 @@ Element
 § 98
 § 98 Abs. 1
 § 98 Abs. 1
-§ 99
 
 Beschluss
+30.06.2004
 11.09.2019
 11.09.2019
 11.09.2019
@@ -5061,9 +4985,9 @@ Beschluss
 14.09.2005
 11.09.2002
 11.09.2019
-06.05.1998
 
 Inkrafttreten
+01.01.2005
 01.01.2020
 01.01.2020
 01.01.2020
@@ -5109,9 +5033,9 @@ Inkrafttreten
 01.01.2006
 01.01.2003
 01.01.2020
-01.01.1999
 
 Änderung
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -5157,9 +5081,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Amtsblatt
+ABl. 26/2004
 ABl. 38/2019
 ABl. 38/2019
 ABl. 38/2019
@@ -5205,12 +5129,12 @@ ABl. 19/1998
 ABl. 38/2005
 ABl. 37/2002
 ABl. 38/2019
-ABl. 19/1998
 
 93
 
 640.1
 Element
+§ 99
 § 99
 § 99
 § 100 Abs. 1
@@ -5222,7 +5146,9 @@ Element
 § 104 Abs. 2
 § 104 Abs. 3
 § 105
+§ 105 Abs. 4
 § 106
+§ 106 Abs. 3
 § 107
 § 108
 § 109 Abs. 1
@@ -5254,15 +5180,13 @@ Element
 § 115 Abs. 3, 1.
 § 115 Abs. 3, 2.
 § 115 Abs. 4
-§ 115 Abs. 4
-§ 116 Abs. 1
-§ 116 Abs. 1
 
 94
 
 StG
 
 Beschluss
+06.05.1998
 14.09.2005
 11.09.2019
 11.09.2002
@@ -5274,7 +5198,9 @@ Beschluss
 06.05.1998
 06.05.1998
 06.05.1998
+27.10.2021
 06.05.1998
+27.10.2021
 06.05.1998
 06.05.1998
 15.08.2007
@@ -5306,11 +5232,9 @@ Beschluss
 11.12.2018
 11.12.2018
 06.05.1998
-11.12.2018
-09.05.2012
-11.12.2018
 
 Inkrafttreten
+01.01.1999
 01.01.2006
 01.01.2020
 01.01.2003
@@ -5322,7 +5246,9 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.01.1999
+01.01.2023
 01.01.1999
+01.01.2023
 01.01.1999
 01.01.1999
 01.01.2008
@@ -5354,11 +5280,9 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.1999
-01.01.2021
-01.01.2013
-01.01.2021
 
 Änderung
+geändert
 geändert
 aufgehoben
 geändert
@@ -5370,7 +5294,9 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -5402,11 +5328,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-geändert
-geändert
 
 Amtsblatt
+ABl. 19/1998
 ABl. 38/2005
 ABl. 38/2019
 ABl. 37/2002
@@ -5418,7 +5342,9 @@ ABl. 34/2007
 ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
+ABl. 44/2021
 ABl. 19/1998
+ABl. 44/2021
 ABl. 19/1998
 ABl. 19/1998
 ABl. 34/2007
@@ -5450,15 +5376,15 @@ ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
 ABl. 19/1998
-ABl. 8/2018
-ABl. 20/2012
-ABl. 8/2018
 
 640.1
 
 StG
 
 Element
+§ 115 Abs. 4
+§ 116 Abs. 1
+§ 116 Abs. 1
 § 116 Abs. 2
 § 116 Abs. 3
 § 117 Abs. 2
@@ -5502,11 +5428,11 @@ Titel 1.4.4.
 § 129 Abs. 1, 9.
 § 129 Abs. 1, 10.
 § 129 Abs. 2
-§ 129 Abs. 2
-§ 129 Abs. 3
-§ 129 Abs. 3
 
 Beschluss
+11.12.2018
+09.05.2012
+11.12.2018
 09.05.2012
 09.06.2010
 09.06.2010
@@ -5550,11 +5476,11 @@ Beschluss
 06.05.1998
 06.05.1998
 30.06.2004
-14.08.2013
-30.06.2004
-14.08.2013
 
 Inkrafttreten
+01.01.2021
+01.01.2013
+01.01.2021
 01.01.2013
 01.01.2011
 01.01.2011
@@ -5598,11 +5524,11 @@ Inkrafttreten
 01.01.2001
 01.01.1999
 01.01.2005
-01.01.2014
-01.01.2005
-01.01.2014
 
 Änderung
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5646,11 +5572,11 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-eingefügt
-aufgehoben
 
 Amtsblatt
+ABl. 8/2018
+ABl. 20/2012
+ABl. 8/2018
 ABl. 20/2012
 ABl. 24/2010
 ABl. 24/2010
@@ -5694,14 +5620,14 @@ ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
 ABl. 26/2004
-ABl. 34/2013
-ABl. 26/2004
-ABl. 34/2013
 
 95
 
 640.1
 Element
+§ 129 Abs. 2
+§ 129 Abs. 3
+§ 129 Abs. 3
 § 129 Abs. 4
 § 129 Abs. 4
 § 129 Abs. 4
@@ -5740,20 +5666,20 @@ Element
 § 152 Abs. 1
 § 153a
 § 153a
+§ 153a Abs. 2
+§ 153a Abs. 3
+§ 153a Abs. 4
+§ 153a Abs. 5
 § 153b
-§ 153c
-§ 153d
-§ 153e
-§ 155 Abs. 4
-§ 157 Abs. 2
-§ 160 Abs. 1, 5.
-§ 160 Abs. 3
 
 96
 
 StG
 
 Beschluss
+14.08.2013
+30.06.2004
+14.08.2013
 30.06.2004
 14.08.2013
 27.10.2021
@@ -5792,16 +5718,16 @@ Beschluss
 06.05.1998
 09.05.2012
 27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
 09.05.2012
-09.05.2012
-09.05.2012
-09.05.2012
-09.05.2012
-30.06.2004
-09.05.2012
-09.06.2010
 
 Inkrafttreten
+01.01.2014
+01.01.2005
+01.01.2014
 01.01.2005
 01.01.2014
 01.01.2022
@@ -5840,16 +5766,16 @@ Inkrafttreten
 01.01.1999
 01.01.2013
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2005
-01.01.2013
-01.01.2011
 
 Änderung
+geändert
+eingefügt
+aufgehoben
 eingefügt
 geändert
 aufgehoben
@@ -5893,11 +5819,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-geändert
 
 Amtsblatt
+ABl. 34/2013
+ABl. 26/2004
+ABl. 34/2013
 ABl. 26/2004
 ABl. 34/2013
 ABl. 44/2021
@@ -5936,20 +5862,28 @@ ABl. 8/2018
 ABl. 19/1998
 ABl. 20/2012
 ABl. 44/2021
+ABl. 44/2021
+ABl. 44/2021
+ABl. 44/2021
+ABl. 44/2021
 ABl. 20/2012
-ABl. 20/2012
-ABl. 20/2012
-ABl. 20/2012
-ABl. 20/2012
-ABl. 26/2004
-ABl. 20/2012
-ABl. 24/2010
 
 640.1
 
 StG
 
 Element
+§ 153c
+§ 153d
+§ 153e
+§ 155 Abs. 4
+§ 156 Abs. 1
+§ 156 Abs. 2
+§ 156 Abs. 2, 1.
+§ 156 Abs. 2, 2.
+§ 157 Abs. 2
+§ 160 Abs. 1, 5.
+§ 160 Abs. 3
 § 163 Abs. 1
 § 164 Abs. 2
 § 164 Abs. 3
@@ -5985,19 +5919,19 @@ Titel 1.8.3.
 § 189
 § 189 Abs. 2
 § 189 Abs. 2
-§ 190 Abs. 2
-§ 190a
-§ 190b
-§ 190c
-§ 191
-§ 191a
-§ 191a Abs. 2
-§ 192 Abs. 4
-§ 192 Abs. 4
-§ 193 Abs. 1
-§ 193 Abs. 3
 
 Beschluss
+09.05.2012
+09.05.2012
+09.05.2012
+09.05.2012
+27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
+30.06.2004
+09.05.2012
+09.06.2010
 24.05.2000
 06.05.1998
 15.08.2007
@@ -6033,19 +5967,19 @@ Beschluss
 24.05.2000
 30.06.2004
 14.08.2013
-06.05.1998
-24.05.2000
-24.05.2000
-24.05.2000
-24.05.2000
-24.05.2000
-15.08.2007
-06.05.1998
-24.05.2000
-15.08.2007
-15.08.2007
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2005
+01.01.2013
+01.01.2011
 01.01.2001
 01.01.1999
 01.01.2008
@@ -6081,19 +6015,19 @@ Inkrafttreten
 01.01.2001
 01.01.2005
 01.01.2014
-01.01.1999
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.1999
-01.01.2001
-01.01.2008
-01.01.2008
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -6129,19 +6063,19 @@ geändert
 geändert
 eingefügt
 geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 Amtsblatt
+ABl. 20/2012
+ABl. 20/2012
+ABl. 20/2012
+ABl. 20/2012
+ABl. 44/2021
+ABl. 44/2021
+ABl. 44/2021
+ABl. 44/2021
+ABl. 26/2004
+ABl. 20/2012
+ABl. 24/2010
 ABl. 22/2000
 ABl. 19/1998
 ABl. 34/2007
@@ -6177,22 +6111,22 @@ ABl. 19/1998
 ABl. 22/2000
 ABl. 26/2004
 ABl. 34/2013
-ABl. 19/1998
-ABl. 22/2000
-ABl. 22/2000
-ABl. 22/2000
-ABl. 22/2000
-ABl. 22/2000
-ABl. 34/2007
-ABl. 19/1998
-ABl. 22/2000
-ABl. 34/2007
-ABl. 34/2007
 
 97
 
 640.1
 Element
+§ 190 Abs. 2
+§ 190a
+§ 190b
+§ 190c
+§ 191
+§ 191a
+§ 191a Abs. 2
+§ 192 Abs. 4
+§ 192 Abs. 4
+§ 193 Abs. 1
+§ 193 Abs. 3
 § 194 Abs. 3, 1.
 § 194 Abs. 3, 2.
 § 194 Abs. 4
@@ -6228,23 +6162,23 @@ Element
 § 214
 § 214a
 § 214b
-§ 215 Abs. 1
-§ 215 Abs. 1
-§ 215 Abs. 3
-§ 216
-§ 216 Abs. 1
-§ 217
-§ 217
-§ 217 Abs. 1
-§ 217 Abs. 2
-§ 217 Abs. 3
-§ 217a
 
 98
 
 StG
 
 Beschluss
+06.05.1998
+24.05.2000
+24.05.2000
+24.05.2000
+24.05.2000
+24.05.2000
+15.08.2007
+06.05.1998
+24.05.2000
+15.08.2007
+15.08.2007
 30.06.2004
 30.06.2004
 15.08.2007
@@ -6280,19 +6214,19 @@ Beschluss
 09.06.2010
 09.06.2010
 09.05.2012
-09.06.2010
-11.12.2018
-09.06.2010
-09.06.2010
-11.12.2018
-09.06.2010
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-09.06.2010
 
 Inkrafttreten
+01.01.1999
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.1999
+01.01.2001
+01.01.2008
+01.01.2008
 01.01.2005
 01.01.2005
 01.01.2008
@@ -6328,19 +6262,19 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
-01.01.2011
-01.01.2019
-01.01.2011
-01.01.2011
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2011
 
 Änderung
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6374,21 +6308,21 @@ eingefügt
 geändert
 aufgehoben
 Titel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
 eingefügt
 eingefügt
 
 Amtsblatt
+ABl. 19/1998
+ABl. 22/2000
+ABl. 22/2000
+ABl. 22/2000
+ABl. 22/2000
+ABl. 22/2000
+ABl. 34/2007
+ABl. 19/1998
+ABl. 22/2000
+ABl. 34/2007
+ABl. 34/2007
 ABl. 26/2004
 ABl. 26/2004
 ABl. 34/2007
@@ -6423,23 +6357,23 @@ ABl. 34/2007
 ABl. 24/2010
 ABl. 24/2010
 ABl. 20/2012
-ABl. 24/2010
-ABl. 8/2018
-ABl. 24/2010
-ABl. 24/2010
-ABl. 8/2018
-ABl. 24/2010
-ABl. 8/2018
-ABl. 8/2018
-ABl. 8/2018
-ABl. 8/2018
-ABl. 24/2010
 
 640.1
 
 StG
 
 Element
+§ 215 Abs. 1
+§ 215 Abs. 1
+§ 215 Abs. 3
+§ 216
+§ 216 Abs. 1
+§ 217
+§ 217
+§ 217 Abs. 1
+§ 217 Abs. 2
+§ 217 Abs. 3
+§ 217a
 § 217a Abs. 3
 § 219
 § 219 Abs. 1, 1.
@@ -6475,13 +6409,19 @@ b.
 § 239
 § 240
 § 241
-§ 242
-§ 243
-§ 244
-§ 245
-§ 246
 
 Beschluss
+09.06.2010
+11.12.2018
+09.06.2010
+09.06.2010
+11.12.2018
+09.06.2010
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+09.06.2010
 11.12.2018
 11.12.2018
 11.12.2018
@@ -6489,6 +6429,17 @@ Beschluss
 11.12.2018
 
 Inkrafttreten
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2011
 01.01.2019
 01.01.2019
 01.01.2019
@@ -6496,6 +6447,17 @@ Inkrafttreten
 01.01.2019
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -6503,6 +6465,17 @@ geändert
 eingefügt
 
 Amtsblatt
+ABl. 24/2010
+ABl. 8/2018
+ABl. 24/2010
+ABl. 24/2010
+ABl. 8/2018
+ABl. 24/2010
+ABl. 8/2018
+ABl. 8/2018
+ABl. 8/2018
+ABl. 8/2018
+ABl. 24/2010
 ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
@@ -6544,11 +6517,6 @@ ABl. 8/2018
 09.06.2010
 09.06.2010
 15.05.2011
-21.12.2011
-14.08.2013
-14.08.2013
-11.12.2018
-11.09.2019
 
 01.01.1999
 01.01.2022
@@ -6577,11 +6545,6 @@ ABl. 8/2018
 01.01.2011
 01.01.2011
 01.01.2012
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2019
-01.01.2020
 
 geändert
 aufgehoben
@@ -6608,11 +6571,6 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -6643,26 +6601,59 @@ ABl. 26/2004
 ABl. 24/2010
 ABl. 24/2010
 ABl. 47/2011
+
+99
+
+640.1
+Element
+§ 242
+§ 243
+§ 244
+§ 245
+§ 246
+
+100
+
+StG
+
+Beschluss
+21.12.2011
+14.08.2013
+14.08.2013
+11.12.2018
+11.09.2019
+
+Inkrafttreten
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2020
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Amtsblatt
 ABl. 1/2012
 ABl. 34/2013
 ABl. 34/2013
 ABl. 8/2018
 ABl. 38/2019
 
-99
-
 640.1
 
-Anhang: Tabelle der Einfachen Einkommenssteuer
-(Stand 2011)
+StG Tabelle Einkommenssteuer (Stand 2024)
 
+Anhang: Tabelle der Einfachen Einkommenssteuer
+Gemäss § 37 StG und § 2 der Verordnung über den Ausgleich der kalten Progression
+(VAKP)1. Massgebend sind § 37 StG und § 2 VAKP.
 Steuerbares
 Einkommen
 
-Fr. 11'600
-Fr. 11'700
-Fr. 11'800
-Fr. 11'900
 Fr. 12'000
 Fr. 12'100
 Fr. 12'200
@@ -6686,6 +6677,12 @@ Fr. 13'900
 Fr. 14'000
 Fr. 14'100
 Fr. 14'200
+Fr. 14'300
+Fr. 14'400
+Fr. 14'500
+Fr. 14'600
+
+1
 
 Alleinstehende
 Einfache Steuer zu
@@ -6716,39 +6713,39 @@ Fr. 40.00
 Fr. 42.00
 Fr. 44.00
 Fr. 46.00
-Fr. 49.00
-Fr. 52.00
+Fr. 48.00
+Fr. 51.00
 
 Steuersatz in % des
 Gesamteinkommens
 
 —
 —
-0,0169%
-0,0336%
-0,0500%
-0,0661%
-0,0820%
-0,0976%
-0,1129%
-0,1280%
-0,1429%
-0,1575%
-0,1719%
-0,1860%
-0,2000%
-0,2137%
-0,2273%
-0,2406%
-0,2537%
-0,2667%
-0,2794%
-0,2920%
-0,3043%
-0,3165%
-0,3286%
-0,3475%
-0,3662%
+0.0164%
+0.0325%
+0.0484%
+0.0640%
+0.0794%
+0.0945%
+0.1094%
+0.1240%
+0.1385%
+0.1527%
+0.1667%
+0.1805%
+0.1940%
+0.2074%
+0.2206%
+0.2336%
+0.2464%
+0.2590%
+0.2714%
+0.2837%
+0.2958%
+0.3077%
+0.3194%
+0.3310%
+0.3493%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -6812,6 +6809,8 @@ Gesamteinkommens
 —
 —
 
+RB 640.13
+
 1
 
 640.1
@@ -6819,10 +6818,6 @@ Gesamteinkommens
 Steuerbares
 Einkommen
 
-Fr. 14'300
-Fr. 14'400
-Fr. 14'500
-Fr. 14'600
 Fr. 14'700
 Fr. 14'800
 Fr. 14'900
@@ -6852,83 +6847,89 @@ Fr. 17'200
 Fr. 17'300
 Fr. 17'400
 Fr. 17'500
+Fr. 17'600
+Fr. 17'700
+Fr. 17'800
+Fr. 17'900
 
 2
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 55.00
-Fr. 58.00
-Fr. 61.00
-Fr. 64.00
-Fr. 67.00
-Fr. 70.00
-Fr. 73.00
-Fr. 76.00
-Fr. 79.00
-Fr. 82.00
-Fr. 85.00
-Fr. 88.00
-Fr. 91.00
-Fr. 94.00
-Fr. 97.00
-Fr. 100.00
-Fr. 103.00
-Fr. 106.00
-Fr. 110.00
-Fr. 114.00
-Fr. 118.00
-Fr. 122.00
-Fr. 126.00
-Fr. 130.00
-Fr. 134.00
-Fr. 138.00
-Fr. 142.00
-Fr. 146.00
-Fr. 150.00
-Fr. 154.00
-Fr. 158.00
-Fr. 162.00
-Fr. 166.00
+Fr. 54.00
+Fr. 57.00
+Fr. 60.00
+Fr. 63.00
+Fr. 66.00
+Fr. 69.00
+Fr. 72.00
+Fr. 75.00
+Fr. 78.00
+Fr. 81.00
+Fr. 84.00
+Fr. 87.00
+Fr. 90.00
+Fr. 93.00
+Fr. 96.00
+Fr. 99.00
+Fr. 102.00
+Fr. 105.00
+Fr. 108.00
+Fr. 111.00
+Fr. 115.00
+Fr. 119.00
+Fr. 123.00
+Fr. 127.00
+Fr. 131.00
+Fr. 135.00
+Fr. 139.00
+Fr. 143.00
+Fr. 147.00
+Fr. 151.00
+Fr. 155.00
+Fr. 159.00
+Fr. 163.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-0,3846%
-0,4028%
-0,4207%
-0,4384%
-0,4558%
-0,4730%
-0,4899%
-0,5067%
-0,5232%
-0,5395%
-0,5556%
-0,5714%
-0,5871%
-0,6026%
-0,6178%
-0,6329%
-0,6478%
-0,6625%
-0,6832%
-0,7037%
-0,7239%
-0,7439%
-0,7636%
-0,7831%
-0,8024%
-0,8214%
-0,8402%
-0,8588%
-0,8772%
-0,8953%
-0,9133%
-0,9310%
-0,9486%
+0.3673%
+0.3851%
+0.4027%
+0.4200%
+0.4371%
+0.4539%
+0.4706%
+0.4870%
+0.5032%
+0.5192%
+0.5350%
+0.5506%
+0.5660%
+0.5813%
+0.5963%
+0.6111%
+0.6258%
+0.6402%
+0.6545%
+0.6687%
+0.6886%
+0.7083%
+0.7278%
+0.7471%
+0.7661%
+0.7849%
+0.8035%
+0.8218%
+0.8400%
+0.8580%
+0.8757%
+0.8933%
+0.9106%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -7006,13 +7007,11 @@ Gesamteinkommens
 
 640.1
 
+StG Tabelle Einkommenssteuer (Stand 2024)
+
 Steuerbares
 Einkommen
 
-Fr. 17'600
-Fr. 17'700
-Fr. 17'800
-Fr. 17'900
 Fr. 18'000
 Fr. 18'100
 Fr. 18'200
@@ -7042,81 +7041,85 @@ Fr. 20'500
 Fr. 20'600
 Fr. 20'700
 Fr. 20'800
+Fr. 20'900
+Fr. 21'000
+Fr. 21'100
+Fr. 21'200
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 170.00
-Fr. 174.00
-Fr. 178.00
-Fr. 182.00
-Fr. 186.00
+Fr. 167.00
+Fr. 171.00
+Fr. 175.00
+Fr. 179.00
+Fr. 183.00
+Fr. 187.00
 Fr. 191.00
-Fr. 196.00
-Fr. 201.00
-Fr. 206.00
-Fr. 211.00
-Fr. 216.00
-Fr. 221.00
-Fr. 226.00
-Fr. 231.00
-Fr. 236.00
-Fr. 241.00
-Fr. 246.00
-Fr. 251.00
-Fr. 256.00
-Fr. 261.00
-Fr. 266.00
-Fr. 271.00
-Fr. 276.00
-Fr. 281.00
-Fr. 286.00
-Fr. 292.00
-Fr. 298.00
-Fr. 304.00
-Fr. 310.00
-Fr. 316.00
-Fr. 322.00
-Fr. 328.00
-Fr. 334.00
+Fr. 195.00
+Fr. 200.00
+Fr. 205.00
+Fr. 210.00
+Fr. 215.00
+Fr. 220.00
+Fr. 225.00
+Fr. 230.00
+Fr. 235.00
+Fr. 240.00
+Fr. 245.00
+Fr. 250.00
+Fr. 255.00
+Fr. 260.00
+Fr. 265.00
+Fr. 270.00
+Fr. 275.00
+Fr. 280.00
+Fr. 285.00
+Fr. 290.00
+Fr. 295.00
+Fr. 300.00
+Fr. 306.00
+Fr. 312.00
+Fr. 318.00
+Fr. 324.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-0,9659%
-0,9831%
-1,0000%
-1,0168%
-1,0333%
-1,0552%
-1,0769%
-1,0984%
-1,1196%
-1,1405%
-1,1613%
-1,1818%
-1,2021%
-1,2222%
-1,2421%
-1,2618%
-1,2813%
-1,3005%
-1,3196%
-1,3385%
-1,3571%
-1,3756%
-1,3939%
-1,4121%
-1,4300%
-1,4527%
-1,4752%
-1,4975%
-1,5196%
-1,5415%
-1,5631%
-1,5845%
-1,6058%
+0.9278%
+0.9448%
+0.9615%
+0.9781%
+0.9946%
+1.0108%
+1.0269%
+1.0428%
+1.0638%
+1.0847%
+1.1053%
+1.1257%
+1.1458%
+1.1658%
+1.1856%
+1.2051%
+1.2245%
+1.2437%
+1.2626%
+1.2814%
+1.3000%
+1.3184%
+1.3366%
+1.3547%
+1.3725%
+1.3902%
+1.4078%
+1.4251%
+1.4423%
+1.4641%
+1.4857%
+1.5071%
+1.5283%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -7199,10 +7202,6 @@ Gesamteinkommens
 Steuerbares
 Einkommen
 
-Fr. 20'900
-Fr. 21'000
-Fr. 21'100
-Fr. 21'200
 Fr. 21'300
 Fr. 21'400
 Fr. 21'500
@@ -7232,83 +7231,89 @@ Fr. 23'800
 Fr. 23'900
 Fr. 24'000
 Fr. 24'100
+Fr. 24'200
+Fr. 24'300
+Fr. 24'400
+Fr. 24'500
 
 4
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 340.00
-Fr. 346.00
-Fr. 352.00
-Fr. 358.00
-Fr. 364.00
-Fr. 370.00
-Fr. 376.00
-Fr. 382.00
-Fr. 388.00
-Fr. 394.00
-Fr. 400.00
-Fr. 406.00
-Fr. 412.00
-Fr. 418.00
-Fr. 424.00
-Fr. 430.00
-Fr. 436.00
-Fr. 442.00
-Fr. 448.00
-Fr. 454.00
-Fr. 460.00
-Fr. 466.00
-Fr. 472.00
-Fr. 478.00
-Fr. 484.00
-Fr. 490.00
-Fr. 496.00
-Fr. 502.00
-Fr. 508.00
-Fr. 514.00
-Fr. 520.00
-Fr. 526.00
-Fr. 532.00
+Fr. 330.00
+Fr. 336.00
+Fr. 342.00
+Fr. 348.00
+Fr. 354.00
+Fr. 360.00
+Fr. 366.00
+Fr. 372.00
+Fr. 378.00
+Fr. 384.00
+Fr. 390.00
+Fr. 396.00
+Fr. 402.00
+Fr. 408.00
+Fr. 414.00
+Fr. 420.00
+Fr. 426.00
+Fr. 432.00
+Fr. 438.00
+Fr. 444.00
+Fr. 450.00
+Fr. 456.00
+Fr. 462.00
+Fr. 468.00
+Fr. 474.00
+Fr. 480.00
+Fr. 486.00
+Fr. 492.00
+Fr. 498.00
+Fr. 504.00
+Fr. 510.00
+Fr. 516.00
+Fr. 522.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-1,6268%
-1,6476%
-1,6682%
-1,6887%
-1,7089%
-1,7290%
-1,7488%
-1,7685%
-1,7880%
-1,8073%
-1,8265%
-1,8455%
-1,8643%
-1,8829%
-1,9013%
-1,9196%
-1,9378%
-1,9558%
-1,9736%
-1,9912%
-2,0087%
-2,0261%
-2,0433%
-2,0603%
-2,0773%
-2,0940%
-2,1106%
-2,1271%
-2,1435%
-2,1597%
-2,1757%
-2,1917%
-2,2075%
+1.5493%
+1.5701%
+1.5907%
+1.6111%
+1.6313%
+1.6514%
+1.6712%
+1.6909%
+1.7104%
+1.7297%
+1.7489%
+1.7679%
+1.7867%
+1.8053%
+1.8238%
+1.8421%
+1.8603%
+1.8783%
+1.8961%
+1.9138%
+1.9313%
+1.9487%
+1.9660%
+1.9831%
+2.0000%
+2.0168%
+2.0335%
+2.0500%
+2.0664%
+2.0826%
+2.0988%
+2.1148%
+2.1306%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -7343,12 +7348,12 @@ Gesamteinkommens
 —
 —
 —
+—
+—
+—
+—
 Fr. 4.00
 Fr. 4.00
-Fr. 8.00
-Fr. 8.05
-Fr. 12.00
-Fr. 12.05
 
 —
 —
@@ -7377,22 +7382,20 @@ Fr. 12.05
 —
 —
 —
-0,0169%
-0,0169%
-0,0336%
-0,0336%
-0,0500%
-0,0500%
+—
+—
+—
+—
+0.0164%
+0.0164%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 24'200
-Fr. 24'300
-Fr. 24'400
-Fr. 24'500
 Fr. 24'600
 Fr. 24'700
 Fr. 24'800
@@ -7422,81 +7425,85 @@ Fr. 27'100
 Fr. 27'200
 Fr. 27'300
 Fr. 27'400
+Fr. 27'500
+Fr. 27'600
+Fr. 27'700
+Fr. 27'800
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 538.00
-Fr. 544.00
-Fr. 550.00
-Fr. 556.00
-Fr. 562.00
-Fr. 568.00
-Fr. 574.00
-Fr. 580.00
-Fr. 586.00
-Fr. 592.00
-Fr. 598.00
-Fr. 604.00
-Fr. 610.00
-Fr. 616.00
-Fr. 622.00
-Fr. 628.00
-Fr. 634.00
-Fr. 640.00
-Fr. 646.00
-Fr. 652.00
-Fr. 658.00
-Fr. 664.00
-Fr. 670.00
-Fr. 676.00
-Fr. 682.00
-Fr. 688.00
-Fr. 694.00
-Fr. 700.00
-Fr. 706.00
-Fr. 712.00
-Fr. 718.00
-Fr. 724.00
-Fr. 730.00
+Fr. 528.00
+Fr. 534.00
+Fr. 540.00
+Fr. 546.00
+Fr. 552.00
+Fr. 558.00
+Fr. 564.00
+Fr. 570.00
+Fr. 576.00
+Fr. 582.00
+Fr. 588.00
+Fr. 594.00
+Fr. 600.00
+Fr. 606.00
+Fr. 612.00
+Fr. 618.00
+Fr. 624.00
+Fr. 630.00
+Fr. 636.00
+Fr. 642.00
+Fr. 648.00
+Fr. 654.00
+Fr. 660.00
+Fr. 666.00
+Fr. 672.00
+Fr. 678.00
+Fr. 684.00
+Fr. 690.00
+Fr. 696.00
+Fr. 702.00
+Fr. 708.00
+Fr. 714.00
+Fr. 720.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-2,2231%
-2,2387%
-2,2541%
-2,2694%
-2,2846%
-2,2996%
-2,3145%
-2,3293%
-2,3440%
-2,3586%
-2,3730%
-2,3874%
-2,4016%
-2,4157%
-2,4297%
-2,4436%
-2,4574%
-2,4710%
-2,4846%
-2,4981%
-2,5115%
-2,5247%
-2,5379%
-2,5509%
-2,5639%
-2,5768%
-2,5896%
-2,6022%
-2,6148%
-2,6273%
-2,6397%
-2,6520%
-2,6642%
+2.1463%
+2.1619%
+2.1774%
+2.1928%
+2.2080%
+2.2231%
+2.2381%
+2.2530%
+2.2677%
+2.2824%
+2.2969%
+2.3113%
+2.3256%
+2.3398%
+2.3538%
+2.3678%
+2.3817%
+2.3954%
+2.4091%
+2.4226%
+2.4361%
+2.4494%
+2.4627%
+2.4758%
+2.4889%
+2.5018%
+2.5147%
+2.5275%
+2.5401%
+2.5527%
+2.5652%
+2.5776%
+2.5899%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -7504,6 +7511,10 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
+Fr. 8.00
+Fr. 8.05
+Fr. 12.00
+Fr. 12.05
 Fr. 16.00
 Fr. 16.05
 Fr. 20.00
@@ -7513,7 +7524,7 @@ Fr. 24.10
 Fr. 28.00
 Fr. 28.10
 Fr. 32.00
-Fr. 32.15
+Fr. 32.10
 Fr. 36.00
 Fr. 36.15
 Fr. 40.00
@@ -7521,56 +7532,52 @@ Fr. 40.15
 Fr. 44.00
 Fr. 44.20
 Fr. 48.00
-Fr. 48.15
+Fr. 48.20
 Fr. 52.00
 Fr. 52.20
 Fr. 56.00
 Fr. 56.20
 Fr. 60.00
-Fr. 60.25
+Fr. 60.20
 Fr. 64.00
 Fr. 64.25
 Fr. 68.00
 Fr. 68.25
 Fr. 72.00
-Fr. 72.30
-Fr. 76.00
-Fr. 76.30
-Fr. 80.00
 
-0,0661%
-0,0661%
-0,0820%
-0,0820%
-0,0976%
-0,0976%
-0,1129%
-0,1129%
-0,1280%
-0,1280%
-0,1429%
-0,1429%
-0,1575%
-0,1575%
-0,1719%
-0,1719%
-0,1860%
-0,1860%
-0,2000%
-0,2000%
-0,2137%
-0,2137%
-0,2273%
-0,2273%
-0,2406%
-0,2406%
-0,2537%
-0,2537%
-0,2667%
-0,2667%
-0,2794%
-0,2794%
-0,2920%
+0.0325%
+0.0325%
+0.0484%
+0.0484%
+0.0640%
+0.0640%
+0.0794%
+0.0794%
+0.0945%
+0.0945%
+0.1094%
+0.1094%
+0.1240%
+0.1240%
+0.1385%
+0.1385%
+0.1527%
+0.1527%
+0.1667%
+0.1667%
+0.1805%
+0.1805%
+0.1940%
+0.1940%
+0.2074%
+0.2074%
+0.2206%
+0.2206%
+0.2336%
+0.2336%
+0.2464%
+0.2464%
+0.2590%
 
 5
 
@@ -7579,10 +7586,6 @@ Fr. 80.00
 Steuerbares
 Einkommen
 
-Fr. 27'500
-Fr. 27'600
-Fr. 27'700
-Fr. 27'800
 Fr. 27'900
 Fr. 28'000
 Fr. 28'100
@@ -7612,83 +7615,89 @@ Fr. 30'400
 Fr. 30'500
 Fr. 30'600
 Fr. 30'700
+Fr. 30'800
+Fr. 30'900
+Fr. 31'000
+Fr. 31'100
 
 6
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 736.00
-Fr. 742.00
-Fr. 748.00
-Fr. 754.00
-Fr. 760.00
-Fr. 766.00
-Fr. 772.00
-Fr. 778.00
-Fr. 784.00
-Fr. 790.00
-Fr. 796.00
-Fr. 802.00
-Fr. 808.00
-Fr. 814.00
-Fr. 820.00
-Fr. 826.00
-Fr. 832.00
-Fr. 838.00
-Fr. 844.00
-Fr. 850.00
-Fr. 856.00
-Fr. 862.00
-Fr. 868.00
-Fr. 874.00
-Fr. 880.00
-Fr. 886.00
-Fr. 892.00
-Fr. 898.00
-Fr. 904.00
-Fr. 910.00
-Fr. 916.00
-Fr. 922.00
-Fr. 928.00
+Fr. 726.00
+Fr. 732.00
+Fr. 738.00
+Fr. 744.00
+Fr. 750.00
+Fr. 756.00
+Fr. 762.00
+Fr. 768.00
+Fr. 774.00
+Fr. 780.00
+Fr. 786.00
+Fr. 792.00
+Fr. 798.00
+Fr. 804.00
+Fr. 810.00
+Fr. 816.00
+Fr. 822.00
+Fr. 828.00
+Fr. 834.00
+Fr. 840.00
+Fr. 846.00
+Fr. 852.00
+Fr. 858.00
+Fr. 864.00
+Fr. 870.00
+Fr. 876.00
+Fr. 882.00
+Fr. 888.00
+Fr. 894.00
+Fr. 900.00
+Fr. 906.00
+Fr. 912.00
+Fr. 918.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-2,6764%
-2,6884%
-2,7004%
-2,7122%
-2,7240%
-2,7357%
-2,7473%
-2,7589%
-2,7703%
-2,7817%
-2,7930%
-2,8042%
-2,8153%
-2,8264%
-2,8374%
-2,8483%
-2,8591%
-2,8699%
-2,8805%
-2,8912%
-2,9017%
-2,9122%
-2,9226%
-2,9329%
-2,9431%
-2,9533%
-2,9635%
-2,9735%
-2,9835%
-2,9934%
-3,0033%
-3,0131%
-3,0228%
+2.6022%
+2.6143%
+2.6263%
+2.6383%
+2.6502%
+2.6620%
+2.6737%
+2.6853%
+2.6969%
+2.7083%
+2.7197%
+2.7310%
+2.7423%
+2.7534%
+2.7645%
+2.7755%
+2.7864%
+2.7973%
+2.8081%
+2.8188%
+2.8294%
+2.8400%
+2.8505%
+2.8609%
+2.8713%
+2.8816%
+2.8918%
+2.9020%
+2.9121%
+2.9221%
+2.9320%
+2.9419%
+2.9518%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -7696,83 +7705,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
+Fr. 72.25
+Fr. 76.00
+Fr. 76.25
+Fr. 80.00
 Fr. 80.30
 Fr. 84.00
 Fr. 84.30
 Fr. 88.00
 Fr. 88.30
 Fr. 92.00
-Fr. 92.35
-Fr. 98.00
-Fr. 98.35
-Fr. 104.00
-Fr. 104.35
-Fr. 110.00
-Fr. 110.40
-Fr. 116.00
-Fr. 116.40
-Fr. 122.00
-Fr. 122.40
-Fr. 128.00
-Fr. 128.45
-Fr. 134.00
-Fr. 134.45
-Fr. 140.00
-Fr. 140.50
-Fr. 146.00
-Fr. 146.50
-Fr. 152.00
-Fr. 152.50
-Fr. 158.00
-Fr. 158.55
-Fr. 164.00
-Fr. 164.55
-Fr. 170.00
-Fr. 170.55
+Fr. 92.30
+Fr. 96.00
+Fr. 96.30
+Fr. 102.00
+Fr. 102.35
+Fr. 108.00
+Fr. 108.35
+Fr. 114.00
+Fr. 114.35
+Fr. 120.00
+Fr. 120.40
+Fr. 126.00
+Fr. 126.40
+Fr. 132.00
+Fr. 132.45
+Fr. 138.00
+Fr. 138.45
+Fr. 144.00
+Fr. 144.45
+Fr. 150.00
+Fr. 150.50
+Fr. 156.00
+Fr. 156.50
 
-0,2920%
-0,3043%
-0,3043%
-0,3165%
-0,3165%
-0,3286%
-0,3286%
-0,3475%
-0,3475%
-0,3662%
-0,3662%
-0,3846%
-0,3846%
-0,4028%
-0,4028%
-0,4207%
-0,4207%
-0,4384%
-0,4384%
-0,4558%
-0,4558%
-0,4730%
-0,4730%
-0,4899%
-0,4899%
-0,5067%
-0,5067%
-0,5232%
-0,5232%
-0,5395%
-0,5395%
-0,5556%
-0,5556%
+0.2590%
+0.2714%
+0.2714%
+0.2837%
+0.2837%
+0.2958%
+0.2958%
+0.3077%
+0.3077%
+0.3194%
+0.3194%
+0.3310%
+0.3310%
+0.3493%
+0.3493%
+0.3673%
+0.3673%
+0.3851%
+0.3851%
+0.4027%
+0.4027%
+0.4200%
+0.4200%
+0.4371%
+0.4371%
+0.4539%
+0.4539%
+0.4706%
+0.4706%
+0.4870%
+0.4870%
+0.5032%
+0.5032%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 30'800
-Fr. 30'900
-Fr. 31'000
-Fr. 31'100
 Fr. 31'200
 Fr. 31'300
 Fr. 31'400
@@ -7802,81 +7809,85 @@ Fr. 33'700
 Fr. 33'800
 Fr. 33'900
 Fr. 34'000
+Fr. 34'100
+Fr. 34'200
+Fr. 34'300
+Fr. 34'400
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 934.00
-Fr. 940.00
-Fr. 946.00
-Fr. 952.00
-Fr. 958.00
-Fr. 964.00
-Fr. 970.00
-Fr. 976.00
-Fr. 982.00
-Fr. 988.00
-Fr. 994.00
-Fr. 1'000.00
-Fr. 1'006.00
-Fr. 1'012.00
-Fr. 1'018.00
-Fr. 1'024.00
-Fr. 1'030.00
-Fr. 1'036.00
-Fr. 1'042.00
-Fr. 1'048.00
-Fr. 1'054.00
-Fr. 1'060.00
-Fr. 1'066.00
-Fr. 1'072.00
-Fr. 1'078.00
-Fr. 1'084.00
-Fr. 1'090.00
-Fr. 1'096.00
-Fr. 1'102.00
-Fr. 1'108.00
-Fr. 1'114.00
-Fr. 1'120.00
-Fr. 1'126.00
+Fr. 924.00
+Fr. 930.00
+Fr. 936.00
+Fr. 942.00
+Fr. 948.00
+Fr. 954.00
+Fr. 960.00
+Fr. 966.00
+Fr. 972.00
+Fr. 978.00
+Fr. 984.00
+Fr. 990.00
+Fr. 996.00
+Fr. 1'002.00
+Fr. 1'008.00
+Fr. 1'014.00
+Fr. 1'020.00
+Fr. 1'026.00
+Fr. 1'032.00
+Fr. 1'038.00
+Fr. 1'044.00
+Fr. 1'050.00
+Fr. 1'056.00
+Fr. 1'062.00
+Fr. 1'068.00
+Fr. 1'074.00
+Fr. 1'080.00
+Fr. 1'086.00
+Fr. 1'092.00
+Fr. 1'098.00
+Fr. 1'104.00
+Fr. 1'110.00
+Fr. 1'116.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-3,0325%
-3,0421%
-3,0516%
-3,0611%
-3,0705%
-3,0799%
-3,0892%
-3,0984%
-3,1076%
-3,1167%
-3,1258%
-3,1348%
-3,1438%
-3,1526%
-3,1615%
-3,1703%
-3,1790%
-3,1877%
-3,1963%
-3,2049%
-3,2134%
-3,2219%
-3,2303%
-3,2387%
-3,2470%
-3,2553%
-3,2635%
-3,2716%
-3,2798%
-3,2878%
-3,2959%
-3,3038%
-3,3118%
+2.9615%
+2.9712%
+2.9809%
+2.9905%
+3.0000%
+3.0095%
+3.0189%
+3.0282%
+3.0375%
+3.0467%
+3.0559%
+3.0650%
+3.0741%
+3.0831%
+3.0920%
+3.1009%
+3.1098%
+3.1185%
+3.1273%
+3.1360%
+3.1446%
+3.1532%
+3.1617%
+3.1701%
+3.1786%
+3.1869%
+3.1953%
+3.2035%
+3.2118%
+3.2199%
+3.2281%
+3.2362%
+3.2442%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -7884,73 +7895,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 176.00
-Fr. 176.55
-Fr. 182.00
-Fr. 182.60
-Fr. 188.00
-Fr. 188.60
-Fr. 194.00
-Fr. 194.60
-Fr. 200.00
-Fr. 200.65
-Fr. 206.00
-Fr. 206.65
-Fr. 212.00
-Fr. 212.65
-Fr. 220.00
-Fr. 220.65
-Fr. 228.00
-Fr. 228.70
-Fr. 236.00
-Fr. 236.70
-Fr. 244.00
-Fr. 244.75
-Fr. 252.00
-Fr. 252.75
-Fr. 260.00
-Fr. 260.75
-Fr. 268.00
-Fr. 268.80
-Fr. 276.00
-Fr. 276.80
-Fr. 284.00
-Fr. 284.85
-Fr. 292.00
+Fr. 162.00
+Fr. 162.50
+Fr. 168.00
+Fr. 168.55
+Fr. 174.00
+Fr. 174.55
+Fr. 180.00
+Fr. 180.55
+Fr. 186.00
+Fr. 186.60
+Fr. 192.00
+Fr. 192.60
+Fr. 198.00
+Fr. 198.60
+Fr. 204.00
+Fr. 204.65
+Fr. 210.00
+Fr. 210.65
+Fr. 216.00
+Fr. 216.65
+Fr. 222.00
+Fr. 222.70
+Fr. 230.00
+Fr. 230.70
+Fr. 238.00
+Fr. 238.70
+Fr. 246.00
+Fr. 246.70
+Fr. 254.00
+Fr. 254.75
+Fr. 262.00
+Fr. 262.75
+Fr. 270.00
 
-0,5714%
-0,5714%
-0,5871%
-0,5871%
-0,6026%
-0,6026%
-0,6178%
-0,6178%
-0,6329%
-0,6329%
-0,6478%
-0,6478%
-0,6625%
-0,6625%
-0,6832%
-0,6832%
-0,7037%
-0,7037%
-0,7239%
-0,7239%
-0,7439%
-0,7439%
-0,7636%
-0,7636%
-0,7831%
-0,7831%
-0,8024%
-0,8024%
-0,8214%
-0,8214%
-0,8402%
-0,8402%
-0,8588%
+0.5192%
+0.5192%
+0.5350%
+0.5350%
+0.5506%
+0.5506%
+0.5660%
+0.5660%
+0.5813%
+0.5813%
+0.5963%
+0.5963%
+0.6111%
+0.6111%
+0.6258%
+0.6258%
+0.6402%
+0.6402%
+0.6545%
+0.6545%
+0.6687%
+0.6687%
+0.6886%
+0.6886%
+0.7083%
+0.7083%
+0.7278%
+0.7278%
+0.7471%
+0.7471%
+0.7661%
+0.7661%
+0.7849%
 
 7
 
@@ -7959,10 +7970,6 @@ Fr. 292.00
 Steuerbares
 Einkommen
 
-Fr. 34'100
-Fr. 34'200
-Fr. 34'300
-Fr. 34'400
 Fr. 34'500
 Fr. 34'600
 Fr. 34'700
@@ -7992,83 +7999,89 @@ Fr. 37'000
 Fr. 37'100
 Fr. 37'200
 Fr. 37'300
+Fr. 37'400
+Fr. 37'500
+Fr. 37'600
+Fr. 37'700
 
 8
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 1'132.00
-Fr. 1'138.00
-Fr. 1'144.00
-Fr. 1'150.00
-Fr. 1'156.00
-Fr. 1'162.00
-Fr. 1'168.00
-Fr. 1'174.00
-Fr. 1'180.00
-Fr. 1'186.00
-Fr. 1'193.00
+Fr. 1'122.00
+Fr. 1'128.00
+Fr. 1'134.00
+Fr. 1'140.00
+Fr. 1'146.00
+Fr. 1'152.00
+Fr. 1'158.00
+Fr. 1'164.00
+Fr. 1'170.00
+Fr. 1'176.00
+Fr. 1'182.00
+Fr. 1'188.00
+Fr. 1'194.00
 Fr. 1'200.00
-Fr. 1'207.00
-Fr. 1'214.00
-Fr. 1'221.00
-Fr. 1'228.00
-Fr. 1'235.00
-Fr. 1'242.00
-Fr. 1'249.00
-Fr. 1'256.00
-Fr. 1'263.00
-Fr. 1'270.00
-Fr. 1'277.00
-Fr. 1'284.00
-Fr. 1'291.00
-Fr. 1'298.00
-Fr. 1'305.00
-Fr. 1'312.00
-Fr. 1'319.00
-Fr. 1'326.00
-Fr. 1'333.00
-Fr. 1'340.00
-Fr. 1'347.00
+Fr. 1'206.00
+Fr. 1'212.00
+Fr. 1'218.00
+Fr. 1'224.00
+Fr. 1'230.00
+Fr. 1'236.00
+Fr. 1'243.00
+Fr. 1'250.00
+Fr. 1'257.00
+Fr. 1'264.00
+Fr. 1'271.00
+Fr. 1'278.00
+Fr. 1'285.00
+Fr. 1'292.00
+Fr. 1'299.00
+Fr. 1'306.00
+Fr. 1'313.00
+Fr. 1'320.00
+Fr. 1'327.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-3,3196%
-3,3275%
-3,3353%
-3,3430%
-3,3507%
-3,3584%
-3,3660%
-3,3736%
-3,3811%
-3,3886%
-3,3989%
-3,4091%
-3,4193%
-3,4294%
-3,4394%
-3,4494%
-3,4594%
-3,4693%
-3,4791%
-3,4889%
-3,4986%
-3,5083%
-3,5179%
-3,5275%
-3,5370%
-3,5464%
-3,5559%
-3,5652%
-3,5745%
-3,5838%
-3,5930%
-3,6022%
-3,6113%
+3.2522%
+3.2601%
+3.2680%
+3.2759%
+3.2837%
+3.2914%
+3.2991%
+3.3068%
+3.3144%
+3.3220%
+3.3296%
+3.3371%
+3.3445%
+3.3520%
+3.3593%
+3.3667%
+3.3740%
+3.3812%
+3.3884%
+3.3956%
+3.4055%
+3.4153%
+3.4251%
+3.4348%
+3.4444%
+3.4541%
+3.4636%
+3.4731%
+3.4826%
+3.4920%
+3.5013%
+3.5106%
+3.5199%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -8076,83 +8089,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 292.85
-Fr. 300.00
-Fr. 300.90
-Fr. 308.00
-Fr. 308.90
-Fr. 316.00
-Fr. 316.90
-Fr. 324.00
-Fr. 324.90
-Fr. 332.00
-Fr. 332.95
-Fr. 340.00
-Fr. 340.95
-Fr. 348.00
-Fr. 349.00
-Fr. 356.00
-Fr. 357.00
-Fr. 364.00
-Fr. 365.05
-Fr. 372.00
-Fr. 373.00
+Fr. 270.80
+Fr. 278.00
+Fr. 278.80
+Fr. 286.00
+Fr. 286.80
+Fr. 294.00
+Fr. 294.85
+Fr. 302.00
+Fr. 302.85
+Fr. 310.00
+Fr. 310.85
+Fr. 318.00
+Fr. 318.90
+Fr. 326.00
+Fr. 326.90
+Fr. 334.00
+Fr. 334.95
+Fr. 342.00
+Fr. 342.95
+Fr. 350.00
+Fr. 350.95
+Fr. 358.00
+Fr. 358.95
+Fr. 366.00
+Fr. 367.00
+Fr. 374.00
+Fr. 375.00
 Fr. 382.00
 Fr. 383.05
-Fr. 392.00
-Fr. 393.05
-Fr. 402.00
-Fr. 403.10
-Fr. 412.00
-Fr. 413.15
-Fr. 422.00
-Fr. 423.15
-Fr. 432.00
-Fr. 433.15
+Fr. 390.00
+Fr. 391.05
+Fr. 400.00
+Fr. 401.05
 
-0,8588%
-0,8772%
-0,8772%
-0,8953%
-0,8953%
-0,9133%
-0,9133%
-0,9310%
-0,9310%
-0,9486%
-0,9486%
-0,9659%
-0,9659%
-0,9831%
-0,9831%
-1,0000%
-1,0000%
-1,0168%
-1,0168%
-1,0333%
-1,0333%
-1,0552%
-1,0552%
-1,0769%
-1,0769%
-1,0984%
-1,0984%
-1,1196%
-1,1196%
-1,1405%
-1,1405%
-1,1613%
-1,1613%
+0.7849%
+0.8035%
+0.8035%
+0.8218%
+0.8218%
+0.8400%
+0.8400%
+0.8580%
+0.8580%
+0.8757%
+0.8757%
+0.8933%
+0.8933%
+0.9106%
+0.9106%
+0.9278%
+0.9278%
+0.9448%
+0.9448%
+0.9615%
+0.9615%
+0.9781%
+0.9781%
+0.9946%
+0.9946%
+1.0108%
+1.0108%
+1.0269%
+1.0269%
+1.0428%
+1.0428%
+1.0638%
+1.0638%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 37'400
-Fr. 37'500
-Fr. 37'600
-Fr. 37'700
 Fr. 37'800
 Fr. 37'900
 Fr. 38'000
@@ -8182,81 +8193,85 @@ Fr. 40'300
 Fr. 40'400
 Fr. 40'500
 Fr. 40'600
+Fr. 40'700
+Fr. 40'800
+Fr. 40'900
+Fr. 41'000
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 1'354.00
-Fr. 1'361.00
-Fr. 1'368.00
-Fr. 1'375.00
-Fr. 1'382.00
-Fr. 1'389.00
-Fr. 1'396.00
-Fr. 1'403.00
-Fr. 1'410.00
-Fr. 1'417.00
-Fr. 1'424.00
-Fr. 1'431.00
-Fr. 1'438.00
-Fr. 1'445.00
-Fr. 1'452.00
-Fr. 1'459.00
-Fr. 1'466.00
-Fr. 1'473.00
-Fr. 1'480.00
-Fr. 1'487.00
-Fr. 1'494.00
-Fr. 1'501.00
-Fr. 1'508.00
-Fr. 1'515.00
-Fr. 1'522.00
-Fr. 1'529.00
-Fr. 1'536.00
-Fr. 1'543.00
-Fr. 1'550.00
-Fr. 1'557.00
-Fr. 1'564.00
-Fr. 1'571.00
-Fr. 1'578.00
+Fr. 1'334.00
+Fr. 1'341.00
+Fr. 1'348.00
+Fr. 1'355.00
+Fr. 1'362.00
+Fr. 1'369.00
+Fr. 1'376.00
+Fr. 1'383.00
+Fr. 1'390.00
+Fr. 1'397.00
+Fr. 1'404.00
+Fr. 1'411.00
+Fr. 1'418.00
+Fr. 1'425.00
+Fr. 1'432.00
+Fr. 1'439.00
+Fr. 1'446.00
+Fr. 1'453.00
+Fr. 1'460.00
+Fr. 1'467.00
+Fr. 1'474.00
+Fr. 1'481.00
+Fr. 1'488.00
+Fr. 1'495.00
+Fr. 1'502.00
+Fr. 1'509.00
+Fr. 1'516.00
+Fr. 1'523.00
+Fr. 1'530.00
+Fr. 1'537.00
+Fr. 1'544.00
+Fr. 1'551.00
+Fr. 1'558.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-3,6203%
-3,6293%
-3,6383%
-3,6472%
-3,6561%
-3,6649%
-3,6737%
-3,6824%
-3,6911%
-3,6997%
-3,7083%
-3,7169%
-3,7254%
-3,7339%
-3,7423%
-3,7506%
-3,7590%
-3,7673%
-3,7755%
-3,7837%
-3,7919%
-3,8000%
-3,8081%
-3,8161%
-3,8241%
-3,8321%
-3,8400%
-3,8479%
-3,8557%
-3,8635%
-3,8713%
-3,8790%
-3,8867%
+3.5291%
+3.5383%
+3.5474%
+3.5564%
+3.5654%
+3.5744%
+3.5833%
+3.5922%
+3.6010%
+3.6098%
+3.6186%
+3.6272%
+3.6359%
+3.6445%
+3.6531%
+3.6616%
+3.6701%
+3.6785%
+3.6869%
+3.6952%
+3.7035%
+3.7118%
+3.7200%
+3.7282%
+3.7363%
+3.7444%
+3.7525%
+3.7605%
+3.7685%
+3.7764%
+3.7843%
+3.7922%
+3.8000%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -8264,73 +8279,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 442.00
-Fr. 443.20
-Fr. 452.00
-Fr. 453.20
-Fr. 462.00
-Fr. 463.20
-Fr. 472.00
-Fr. 473.25
-Fr. 482.00
-Fr. 483.25
-Fr. 492.00
-Fr. 493.30
-Fr. 502.00
-Fr. 503.30
-Fr. 512.00
-Fr. 513.30
-Fr. 522.00
-Fr. 523.35
-Fr. 532.00
-Fr. 533.35
-Fr. 542.00
-Fr. 543.35
-Fr. 552.00
-Fr. 553.40
-Fr. 562.00
-Fr. 563.45
-Fr. 572.00
-Fr. 573.45
-Fr. 584.00
-Fr. 585.45
-Fr. 596.00
-Fr. 597.45
-Fr. 608.00
+Fr. 410.00
+Fr. 411.10
+Fr. 420.00
+Fr. 421.10
+Fr. 430.00
+Fr. 431.15
+Fr. 440.00
+Fr. 441.15
+Fr. 450.00
+Fr. 451.15
+Fr. 460.00
+Fr. 461.20
+Fr. 470.00
+Fr. 471.20
+Fr. 480.00
+Fr. 481.25
+Fr. 490.00
+Fr. 491.25
+Fr. 500.00
+Fr. 501.25
+Fr. 510.00
+Fr. 511.30
+Fr. 520.00
+Fr. 521.30
+Fr. 530.00
+Fr. 531.30
+Fr. 540.00
+Fr. 541.30
+Fr. 550.00
+Fr. 551.35
+Fr. 560.00
+Fr. 561.35
+Fr. 570.00
 
-1,1818%
-1,1818%
-1,2021%
-1,2021%
-1,2222%
-1,2222%
-1,2421%
-1,2421%
-1,2618%
-1,2618%
-1,2813%
-1,2813%
-1,3005%
-1,3005%
-1,3196%
-1,3196%
-1,3385%
-1,3385%
-1,3571%
-1,3571%
-1,3756%
-1,3756%
-1,3939%
-1,3939%
-1,4121%
-1,4121%
-1,4300%
-1,4300%
-1,4527%
-1,4527%
-1,4752%
-1,4752%
-1,4975%
+1.0847%
+1.0847%
+1.1053%
+1.1053%
+1.1257%
+1.1257%
+1.1458%
+1.1458%
+1.1658%
+1.1658%
+1.1856%
+1.1856%
+1.2051%
+1.2051%
+1.2245%
+1.2245%
+1.2437%
+1.2437%
+1.2626%
+1.2626%
+1.2814%
+1.2814%
+1.3000%
+1.3000%
+1.3184%
+1.3184%
+1.3366%
+1.3366%
+1.3547%
+1.3547%
+1.3725%
+1.3725%
+1.3902%
 
 9
 
@@ -8339,10 +8354,6 @@ Fr. 608.00
 Steuerbares
 Einkommen
 
-Fr. 40'700
-Fr. 40'800
-Fr. 40'900
-Fr. 41'000
 Fr. 41'100
 Fr. 41'200
 Fr. 41'300
@@ -8372,83 +8383,89 @@ Fr. 43'600
 Fr. 43'700
 Fr. 43'800
 Fr. 43'900
+Fr. 44'000
+Fr. 44'100
+Fr. 44'200
+Fr. 44'300
 
 10
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 1'585.00
-Fr. 1'592.00
-Fr. 1'599.00
-Fr. 1'606.00
-Fr. 1'613.00
-Fr. 1'620.00
-Fr. 1'627.00
-Fr. 1'634.00
-Fr. 1'641.00
-Fr. 1'648.00
-Fr. 1'655.00
-Fr. 1'662.00
-Fr. 1'669.00
-Fr. 1'676.00
-Fr. 1'683.00
-Fr. 1'690.00
-Fr. 1'697.00
-Fr. 1'704.00
-Fr. 1'711.00
-Fr. 1'718.00
-Fr. 1'725.00
-Fr. 1'732.00
-Fr. 1'739.00
-Fr. 1'746.00
-Fr. 1'753.00
-Fr. 1'760.00
-Fr. 1'767.00
-Fr. 1'774.00
-Fr. 1'781.00
-Fr. 1'788.00
-Fr. 1'795.00
-Fr. 1'802.00
-Fr. 1'809.00
+Fr. 1'565.00
+Fr. 1'572.00
+Fr. 1'579.00
+Fr. 1'586.00
+Fr. 1'593.00
+Fr. 1'600.00
+Fr. 1'607.00
+Fr. 1'614.00
+Fr. 1'621.00
+Fr. 1'628.00
+Fr. 1'635.00
+Fr. 1'642.00
+Fr. 1'649.00
+Fr. 1'656.00
+Fr. 1'663.00
+Fr. 1'670.00
+Fr. 1'677.00
+Fr. 1'684.00
+Fr. 1'691.00
+Fr. 1'698.00
+Fr. 1'705.00
+Fr. 1'712.00
+Fr. 1'719.00
+Fr. 1'726.00
+Fr. 1'733.00
+Fr. 1'740.00
+Fr. 1'747.00
+Fr. 1'754.00
+Fr. 1'761.00
+Fr. 1'768.00
+Fr. 1'775.00
+Fr. 1'782.00
+Fr. 1'789.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-3,8943%
-3,9020%
-3,9095%
-3,9171%
-3,9246%
-3,9320%
-3,9395%
-3,9469%
-3,9542%
-3,9615%
-3,9688%
-3,9761%
-3,9833%
-3,9905%
-3,9976%
-4,0047%
-4,0118%
-4,0189%
-4,0259%
-4,0329%
-4,0398%
-4,0467%
-4,0536%
-4,0605%
-4,0673%
-4,0741%
-4,0808%
-4,0876%
-4,0943%
-4,1009%
-4,1076%
-4,1142%
-4,1207%
+3.8078%
+3.8155%
+3.8232%
+3.8309%
+3.8386%
+3.8462%
+3.8537%
+3.8612%
+3.8687%
+3.8762%
+3.8836%
+3.8910%
+3.8983%
+3.9057%
+3.9129%
+3.9202%
+3.9274%
+3.9346%
+3.9417%
+3.9488%
+3.9559%
+3.9630%
+3.9700%
+3.9770%
+3.9839%
+3.9908%
+3.9977%
+4.0046%
+4.0114%
+4.0182%
+4.0249%
+4.0317%
+4.0384%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -8456,83 +8473,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 609.50
-Fr. 620.00
-Fr. 621.50
-Fr. 632.00
-Fr. 633.55
-Fr. 644.00
-Fr. 645.55
-Fr. 656.00
-Fr. 657.55
-Fr. 668.00
-Fr. 669.60
-Fr. 680.00
-Fr. 681.65
-Fr. 692.00
-Fr. 693.65
-Fr. 704.00
-Fr. 705.65
-Fr. 716.00
-Fr. 717.70
-Fr. 728.00
-Fr. 729.70
-Fr. 740.00
-Fr. 741.75
-Fr. 752.00
-Fr. 753.75
-Fr. 764.00
-Fr. 765.75
-Fr. 776.00
-Fr. 777.80
-Fr. 788.00
-Fr. 789.80
-Fr. 800.00
-Fr. 801.85
+Fr. 571.35
+Fr. 580.00
+Fr. 581.40
+Fr. 590.00
+Fr. 591.40
+Fr. 600.00
+Fr. 601.45
+Fr. 612.00
+Fr. 613.45
+Fr. 624.00
+Fr. 625.50
+Fr. 636.00
+Fr. 637.50
+Fr. 648.00
+Fr. 649.55
+Fr. 660.00
+Fr. 661.55
+Fr. 672.00
+Fr. 673.55
+Fr. 684.00
+Fr. 685.60
+Fr. 696.00
+Fr. 697.60
+Fr. 708.00
+Fr. 709.60
+Fr. 720.00
+Fr. 721.65
+Fr. 732.00
+Fr. 733.65
+Fr. 744.00
+Fr. 745.70
+Fr. 756.00
+Fr. 757.70
 
-1,4975%
-1,5196%
-1,5196%
-1,5415%
-1,5415%
-1,5631%
-1,5631%
-1,5845%
-1,5845%
-1,6058%
-1,6058%
-1,6268%
-1,6268%
-1,6476%
-1,6476%
-1,6682%
-1,6682%
-1,6887%
-1,6887%
-1,7089%
-1,7089%
-1,7290%
-1,7290%
-1,7488%
-1,7488%
-1,7685%
-1,7685%
-1,7880%
-1,7880%
-1,8073%
-1,8073%
-1,8265%
-1,8265%
+1.3902%
+1.4078%
+1.4078%
+1.4251%
+1.4251%
+1.4423%
+1.4423%
+1.4641%
+1.4641%
+1.4857%
+1.4857%
+1.5071%
+1.5071%
+1.5283%
+1.5283%
+1.5493%
+1.5493%
+1.5701%
+1.5701%
+1.5907%
+1.5907%
+1.6111%
+1.6111%
+1.6313%
+1.6313%
+1.6514%
+1.6514%
+1.6712%
+1.6712%
+1.6909%
+1.6909%
+1.7104%
+1.7104%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 44'000
-Fr. 44'100
-Fr. 44'200
-Fr. 44'300
 Fr. 44'400
 Fr. 44'500
 Fr. 44'600
@@ -8562,81 +8577,85 @@ Fr. 46'900
 Fr. 47'000
 Fr. 47'100
 Fr. 47'200
+Fr. 47'300
+Fr. 47'400
+Fr. 47'500
+Fr. 47'600
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 1'816.00
-Fr. 1'823.00
-Fr. 1'830.00
-Fr. 1'837.00
-Fr. 1'844.00
-Fr. 1'851.00
-Fr. 1'858.00
-Fr. 1'865.00
-Fr. 1'872.00
-Fr. 1'879.00
-Fr. 1'886.00
-Fr. 1'893.00
-Fr. 1'900.00
-Fr. 1'907.00
-Fr. 1'914.00
-Fr. 1'921.00
-Fr. 1'928.00
-Fr. 1'935.00
-Fr. 1'942.00
-Fr. 1'949.00
-Fr. 1'956.00
-Fr. 1'963.00
-Fr. 1'970.00
-Fr. 1'977.00
-Fr. 1'984.00
-Fr. 1'991.00
-Fr. 1'998.00
-Fr. 2'005.00
-Fr. 2'012.00
-Fr. 2'019.00
-Fr. 2'026.00
-Fr. 2'033.00
-Fr. 2'040.00
+Fr. 1'796.00
+Fr. 1'803.00
+Fr. 1'810.00
+Fr. 1'817.00
+Fr. 1'824.00
+Fr. 1'831.00
+Fr. 1'838.00
+Fr. 1'845.00
+Fr. 1'852.00
+Fr. 1'859.00
+Fr. 1'866.00
+Fr. 1'873.00
+Fr. 1'880.00
+Fr. 1'887.00
+Fr. 1'894.00
+Fr. 1'901.00
+Fr. 1'908.00
+Fr. 1'915.00
+Fr. 1'922.00
+Fr. 1'929.00
+Fr. 1'936.00
+Fr. 1'943.00
+Fr. 1'950.00
+Fr. 1'957.00
+Fr. 1'964.00
+Fr. 1'971.00
+Fr. 1'978.00
+Fr. 1'985.00
+Fr. 1'992.00
+Fr. 1'999.00
+Fr. 2'006.00
+Fr. 2'013.00
+Fr. 2'020.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-4,1273%
-4,1338%
-4,1403%
-4,1467%
-4,1532%
-4,1596%
-4,1659%
-4,1723%
-4,1786%
-4,1849%
-4,1911%
-4,1973%
-4,2035%
-4,2097%
-4,2159%
-4,2220%
-4,2281%
-4,2341%
-4,2402%
-4,2462%
-4,2522%
-4,2581%
-4,2641%
-4,2700%
-4,2759%
-4,2817%
-4,2876%
-4,2934%
-4,2991%
-4,3049%
-4,3106%
-4,3163%
-4,3220%
+4.0450%
+4.0517%
+4.0583%
+4.0649%
+4.0714%
+4.0780%
+4.0844%
+4.0909%
+4.0973%
+4.1038%
+4.1101%
+4.1165%
+4.1228%
+4.1291%
+4.1354%
+4.1416%
+4.1478%
+4.1540%
+4.1602%
+4.1663%
+4.1724%
+4.1785%
+4.1845%
+4.1906%
+4.1966%
+4.2026%
+4.2085%
+4.2144%
+4.2203%
+4.2262%
+4.2321%
+4.2379%
+4.2437%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -8644,73 +8663,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 812.00
-Fr. 813.85
-Fr. 824.00
-Fr. 825.90
-Fr. 836.00
-Fr. 837.90
-Fr. 848.00
-Fr. 849.90
-Fr. 860.00
-Fr. 861.90
-Fr. 872.00
-Fr. 873.95
-Fr. 884.00
-Fr. 886.00
-Fr. 896.00
-Fr. 898.00
-Fr. 908.00
-Fr. 910.00
-Fr. 920.00
-Fr. 922.00
-Fr. 932.00
-Fr. 934.05
-Fr. 944.00
-Fr. 946.05
-Fr. 956.00
-Fr. 958.05
-Fr. 968.00
-Fr. 970.10
-Fr. 980.00
-Fr. 982.10
-Fr. 992.00
-Fr. 994.10
-Fr. 1'004.00
+Fr. 768.00
+Fr. 769.70
+Fr. 780.00
+Fr. 781.75
+Fr. 792.00
+Fr. 793.80
+Fr. 804.00
+Fr. 805.80
+Fr. 816.00
+Fr. 817.80
+Fr. 828.00
+Fr. 829.85
+Fr. 840.00
+Fr. 841.85
+Fr. 852.00
+Fr. 853.90
+Fr. 864.00
+Fr. 865.90
+Fr. 876.00
+Fr. 877.90
+Fr. 888.00
+Fr. 889.90
+Fr. 900.00
+Fr. 901.90
+Fr. 912.00
+Fr. 913.95
+Fr. 924.00
+Fr. 926.00
+Fr. 936.00
+Fr. 938.00
+Fr. 948.00
+Fr. 950.00
+Fr. 960.00
 
-1,8455%
-1,8455%
-1,8643%
-1,8643%
-1,8829%
-1,8829%
-1,9013%
-1,9013%
-1,9196%
-1,9196%
-1,9378%
-1,9378%
-1,9558%
-1,9558%
-1,9736%
-1,9736%
-1,9912%
-1,9912%
-2,0087%
-2,0087%
-2,0261%
-2,0261%
-2,0433%
-2,0433%
-2,0603%
-2,0603%
-2,0773%
-2,0773%
-2,0940%
-2,0940%
-2,1106%
-2,1106%
-2,1271%
+1.7297%
+1.7297%
+1.7489%
+1.7489%
+1.7679%
+1.7679%
+1.7867%
+1.7867%
+1.8053%
+1.8053%
+1.8238%
+1.8238%
+1.8421%
+1.8421%
+1.8603%
+1.8603%
+1.8783%
+1.8783%
+1.8961%
+1.8961%
+1.9138%
+1.9138%
+1.9313%
+1.9313%
+1.9487%
+1.9487%
+1.9660%
+1.9660%
+1.9831%
+1.9831%
+2.0000%
+2.0000%
+2.0168%
 
 11
 
@@ -8719,10 +8738,6 @@ Fr. 1'004.00
 Steuerbares
 Einkommen
 
-Fr. 47'300
-Fr. 47'400
-Fr. 47'500
-Fr. 47'600
 Fr. 47'700
 Fr. 47'800
 Fr. 47'900
@@ -8752,83 +8767,89 @@ Fr. 50'200
 Fr. 50'300
 Fr. 50'400
 Fr. 50'500
+Fr. 50'600
+Fr. 50'700
+Fr. 50'800
+Fr. 50'900
 
 12
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 2'047.00
-Fr. 2'054.00
-Fr. 2'061.00
-Fr. 2'068.00
-Fr. 2'075.00
-Fr. 2'082.00
-Fr. 2'089.00
-Fr. 2'096.00
-Fr. 2'103.00
-Fr. 2'110.00
-Fr. 2'117.00
-Fr. 2'124.00
-Fr. 2'131.00
-Fr. 2'138.00
-Fr. 2'145.00
-Fr. 2'152.00
-Fr. 2'159.00
-Fr. 2'166.00
-Fr. 2'173.00
-Fr. 2'180.00
-Fr. 2'187.00
-Fr. 2'194.00
-Fr. 2'201.00
-Fr. 2'208.00
-Fr. 2'215.00
-Fr. 2'222.00
-Fr. 2'229.00
-Fr. 2'236.00
-Fr. 2'243.00
-Fr. 2'250.00
-Fr. 2'257.00
-Fr. 2'264.00
-Fr. 2'271.00
+Fr. 2'027.00
+Fr. 2'034.00
+Fr. 2'041.00
+Fr. 2'048.00
+Fr. 2'055.00
+Fr. 2'062.00
+Fr. 2'069.00
+Fr. 2'076.00
+Fr. 2'083.00
+Fr. 2'090.00
+Fr. 2'097.00
+Fr. 2'104.00
+Fr. 2'111.00
+Fr. 2'118.00
+Fr. 2'125.00
+Fr. 2'132.00
+Fr. 2'139.00
+Fr. 2'146.00
+Fr. 2'153.00
+Fr. 2'160.00
+Fr. 2'167.00
+Fr. 2'174.00
+Fr. 2'181.00
+Fr. 2'188.00
+Fr. 2'195.00
+Fr. 2'202.00
+Fr. 2'209.00
+Fr. 2'216.00
+Fr. 2'223.00
+Fr. 2'230.00
+Fr. 2'237.00
+Fr. 2'244.00
+Fr. 2'251.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-4,3277%
-4,3333%
-4,3389%
-4,3445%
-4,3501%
-4,3556%
-4,3612%
-4,3667%
-4,3721%
-4,3776%
-4,3830%
-4,3884%
-4,3938%
-4,3992%
-4,4045%
-4,4098%
-4,4151%
-4,4204%
-4,4257%
-4,4309%
-4,4361%
-4,4413%
-4,4465%
-4,4516%
-4,4567%
-4,4618%
-4,4669%
-4,4720%
-4,4770%
-4,4821%
-4,4871%
-4,4921%
-4,4970%
+4.2495%
+4.2552%
+4.2610%
+4.2667%
+4.2723%
+4.2780%
+4.2836%
+4.2893%
+4.2948%
+4.3004%
+4.3060%
+4.3115%
+4.3170%
+4.3224%
+4.3279%
+4.3333%
+4.3387%
+4.3441%
+4.3495%
+4.3548%
+4.3602%
+4.3655%
+4.3707%
+4.3760%
+4.3812%
+4.3865%
+4.3917%
+4.3968%
+4.4020%
+4.4071%
+4.4122%
+4.4173%
+4.4224%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -8836,83 +8857,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 1'006.10
-Fr. 1'016.00
-Fr. 1'018.15
-Fr. 1'028.00
-Fr. 1'030.20
-Fr. 1'040.00
-Fr. 1'042.15
-Fr. 1'052.00
-Fr. 1'054.20
-Fr. 1'064.00
-Fr. 1'066.20
-Fr. 1'076.00
-Fr. 1'078.20
-Fr. 1'088.00
-Fr. 1'090.25
-Fr. 1'100.00
-Fr. 1'102.25
-Fr. 1'112.00
-Fr. 1'114.30
-Fr. 1'124.00
-Fr. 1'126.30
-Fr. 1'136.00
-Fr. 1'138.30
-Fr. 1'148.00
-Fr. 1'150.30
-Fr. 1'160.00
-Fr. 1'162.30
-Fr. 1'172.00
-Fr. 1'174.35
-Fr. 1'184.00
-Fr. 1'186.40
-Fr. 1'196.00
-Fr. 1'198.35
+Fr. 962.00
+Fr. 972.00
+Fr. 974.05
+Fr. 984.00
+Fr. 986.05
+Fr. 996.00
+Fr. 998.05
+Fr. 1'008.00
+Fr. 1'010.05
+Fr. 1'020.00
+Fr. 1'022.10
+Fr. 1'032.00
+Fr. 1'034.15
+Fr. 1'044.00
+Fr. 1'046.10
+Fr. 1'056.00
+Fr. 1'058.15
+Fr. 1'068.00
+Fr. 1'070.15
+Fr. 1'080.00
+Fr. 1'082.15
+Fr. 1'092.00
+Fr. 1'094.20
+Fr. 1'104.00
+Fr. 1'106.20
+Fr. 1'116.00
+Fr. 1'118.20
+Fr. 1'128.00
+Fr. 1'130.25
+Fr. 1'140.00
+Fr. 1'142.25
+Fr. 1'152.00
+Fr. 1'154.25
 
-2,1271%
-2,1435%
-2,1435%
-2,1597%
-2,1597%
-2,1757%
-2,1757%
-2,1917%
-2,1917%
-2,2075%
-2,2075%
-2,2231%
-2,2231%
-2,2387%
-2,2387%
-2,2541%
-2,2541%
-2,2694%
-2,2694%
-2,2846%
-2,2846%
-2,2996%
-2,2996%
-2,3145%
-2,3145%
-2,3293%
-2,3293%
-2,3440%
-2,3440%
-2,3586%
-2,3586%
-2,3730%
-2,3730%
+2.0168%
+2.0335%
+2.0335%
+2.0500%
+2.0500%
+2.0664%
+2.0664%
+2.0826%
+2.0826%
+2.0988%
+2.0988%
+2.1148%
+2.1148%
+2.1306%
+2.1306%
+2.1463%
+2.1463%
+2.1619%
+2.1619%
+2.1774%
+2.1774%
+2.1928%
+2.1928%
+2.2080%
+2.2080%
+2.2231%
+2.2231%
+2.2381%
+2.2381%
+2.2530%
+2.2530%
+2.2677%
+2.2677%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 50'600
-Fr. 50'700
-Fr. 50'800
-Fr. 50'900
 Fr. 51'000
 Fr. 51'100
 Fr. 51'200
@@ -8942,81 +8961,85 @@ Fr. 53'500
 Fr. 53'600
 Fr. 53'700
 Fr. 53'800
+Fr. 53'900
+Fr. 54'000
+Fr. 54'100
+Fr. 54'200
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 2'278.00
-Fr. 2'285.00
-Fr. 2'292.00
-Fr. 2'299.00
-Fr. 2'306.00
-Fr. 2'313.00
-Fr. 2'320.00
-Fr. 2'327.00
-Fr. 2'334.00
-Fr. 2'341.00
-Fr. 2'348.00
-Fr. 2'355.00
-Fr. 2'362.00
-Fr. 2'369.00
-Fr. 2'376.00
-Fr. 2'383.00
-Fr. 2'390.00
-Fr. 2'397.00
-Fr. 2'404.00
-Fr. 2'411.00
-Fr. 2'418.00
-Fr. 2'425.00
-Fr. 2'432.00
-Fr. 2'439.00
-Fr. 2'446.00
-Fr. 2'453.00
-Fr. 2'460.00
-Fr. 2'467.00
-Fr. 2'474.00
-Fr. 2'481.00
-Fr. 2'488.00
-Fr. 2'495.00
-Fr. 2'502.00
+Fr. 2'258.00
+Fr. 2'265.00
+Fr. 2'272.00
+Fr. 2'279.00
+Fr. 2'286.00
+Fr. 2'293.00
+Fr. 2'300.00
+Fr. 2'307.00
+Fr. 2'314.00
+Fr. 2'321.00
+Fr. 2'328.00
+Fr. 2'335.00
+Fr. 2'342.00
+Fr. 2'349.00
+Fr. 2'356.00
+Fr. 2'363.00
+Fr. 2'370.00
+Fr. 2'377.00
+Fr. 2'384.00
+Fr. 2'391.00
+Fr. 2'398.00
+Fr. 2'405.00
+Fr. 2'412.00
+Fr. 2'419.00
+Fr. 2'426.00
+Fr. 2'433.00
+Fr. 2'440.00
+Fr. 2'447.00
+Fr. 2'454.00
+Fr. 2'461.00
+Fr. 2'468.00
+Fr. 2'475.00
+Fr. 2'482.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-4,5020%
-4,5069%
-4,5118%
-4,5167%
-4,5216%
-4,5264%
-4,5313%
-4,5361%
-4,5409%
-4,5456%
-4,5504%
-4,5551%
-4,5598%
-4,5645%
-4,5692%
-4,5739%
-4,5785%
-4,5832%
-4,5878%
-4,5924%
-4,5970%
-4,6015%
-4,6061%
-4,6106%
-4,6151%
-4,6196%
-4,6241%
-4,6285%
-4,6330%
-4,6374%
-4,6418%
-4,6462%
-4,6506%
+4.4275%
+4.4325%
+4.4375%
+4.4425%
+4.4475%
+4.4524%
+4.4574%
+4.4623%
+4.4672%
+4.4721%
+4.4769%
+4.4818%
+4.4866%
+4.4914%
+4.4962%
+4.5010%
+4.5057%
+4.5104%
+4.5152%
+4.5198%
+4.5245%
+4.5292%
+4.5338%
+4.5385%
+4.5431%
+4.5477%
+4.5522%
+4.5568%
+4.5613%
+4.5659%
+4.5704%
+4.5749%
+4.5793%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -9024,73 +9047,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 1'208.00
-Fr. 1'210.40
-Fr. 1'220.00
-Fr. 1'222.40
-Fr. 1'232.00
-Fr. 1'234.40
-Fr. 1'244.00
-Fr. 1'246.45
-Fr. 1'256.00
-Fr. 1'258.45
-Fr. 1'268.00
-Fr. 1'270.50
-Fr. 1'280.00
-Fr. 1'282.45
-Fr. 1'292.00
-Fr. 1'294.50
-Fr. 1'304.00
-Fr. 1'306.50
-Fr. 1'316.05
-Fr. 1'318.55
-Fr. 1'328.00
-Fr. 1'330.50
-Fr. 1'340.00
-Fr. 1'342.55
-Fr. 1'352.00
-Fr. 1'354.55
-Fr. 1'364.00
-Fr. 1'366.55
-Fr. 1'376.00
-Fr. 1'378.60
-Fr. 1'388.05
-Fr. 1'390.60
-Fr. 1'400.00
+Fr. 1'164.00
+Fr. 1'166.30
+Fr. 1'176.00
+Fr. 1'178.30
+Fr. 1'188.00
+Fr. 1'190.30
+Fr. 1'200.00
+Fr. 1'202.35
+Fr. 1'212.00
+Fr. 1'214.35
+Fr. 1'224.00
+Fr. 1'226.35
+Fr. 1'236.00
+Fr. 1'238.35
+Fr. 1'248.00
+Fr. 1'250.40
+Fr. 1'260.00
+Fr. 1'262.40
+Fr. 1'272.00
+Fr. 1'274.40
+Fr. 1'284.00
+Fr. 1'286.40
+Fr. 1'296.00
+Fr. 1'298.45
+Fr. 1'308.00
+Fr. 1'310.45
+Fr. 1'320.00
+Fr. 1'322.45
+Fr. 1'332.00
+Fr. 1'334.45
+Fr. 1'344.00
+Fr. 1'346.50
+Fr. 1'356.00
 
-2,3874%
-2,3874%
-2,4016%
-2,4016%
-2,4157%
-2,4157%
-2,4297%
-2,4297%
-2,4436%
-2,4436%
-2,4574%
-2,4574%
-2,4710%
-2,4710%
-2,4846%
-2,4846%
-2,4981%
-2,4981%
-2,5115%
-2,5115%
-2,5247%
-2,5247%
-2,5379%
-2,5379%
-2,5509%
-2,5509%
-2,5639%
-2,5639%
-2,5768%
-2,5768%
-2,5896%
-2,5896%
-2,6022%
+2.2824%
+2.2824%
+2.2969%
+2.2969%
+2.3113%
+2.3113%
+2.3256%
+2.3256%
+2.3398%
+2.3398%
+2.3538%
+2.3538%
+2.3678%
+2.3678%
+2.3817%
+2.3817%
+2.3954%
+2.3954%
+2.4091%
+2.4091%
+2.4226%
+2.4226%
+2.4361%
+2.4361%
+2.4494%
+2.4494%
+2.4627%
+2.4627%
+2.4758%
+2.4758%
+2.4889%
+2.4889%
+2.5018%
 
 13
 
@@ -9099,10 +9122,6 @@ Fr. 1'400.00
 Steuerbares
 Einkommen
 
-Fr. 53'900
-Fr. 54'000
-Fr. 54'100
-Fr. 54'200
 Fr. 54'300
 Fr. 54'400
 Fr. 54'500
@@ -9132,83 +9151,89 @@ Fr. 56'800
 Fr. 56'900
 Fr. 57'000
 Fr. 57'100
+Fr. 57'200
+Fr. 57'300
+Fr. 57'400
+Fr. 57'500
 
 14
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 2'509.00
-Fr. 2'516.00
-Fr. 2'523.00
-Fr. 2'530.00
-Fr. 2'537.00
-Fr. 2'544.00
-Fr. 2'551.00
-Fr. 2'558.00
-Fr. 2'565.00
-Fr. 2'572.00
-Fr. 2'579.00
-Fr. 2'586.00
-Fr. 2'593.00
-Fr. 2'600.00
-Fr. 2'607.00
-Fr. 2'614.00
-Fr. 2'621.00
-Fr. 2'628.00
-Fr. 2'635.00
-Fr. 2'642.00
-Fr. 2'649.00
-Fr. 2'656.00
-Fr. 2'663.00
-Fr. 2'670.00
-Fr. 2'677.00
-Fr. 2'684.00
-Fr. 2'691.00
-Fr. 2'698.00
-Fr. 2'705.00
-Fr. 2'712.00
-Fr. 2'719.00
-Fr. 2'726.00
-Fr. 2'733.00
+Fr. 2'489.00
+Fr. 2'496.00
+Fr. 2'503.00
+Fr. 2'510.00
+Fr. 2'517.00
+Fr. 2'524.00
+Fr. 2'531.00
+Fr. 2'538.00
+Fr. 2'545.00
+Fr. 2'552.00
+Fr. 2'559.00
+Fr. 2'566.00
+Fr. 2'573.00
+Fr. 2'580.00
+Fr. 2'587.00
+Fr. 2'594.00
+Fr. 2'601.00
+Fr. 2'608.00
+Fr. 2'615.00
+Fr. 2'622.00
+Fr. 2'629.00
+Fr. 2'636.00
+Fr. 2'643.00
+Fr. 2'650.00
+Fr. 2'657.00
+Fr. 2'664.00
+Fr. 2'671.00
+Fr. 2'678.00
+Fr. 2'685.00
+Fr. 2'692.00
+Fr. 2'699.00
+Fr. 2'706.00
+Fr. 2'713.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-4,6549%
-4,6593%
-4,6636%
-4,6679%
-4,6722%
-4,6765%
-4,6807%
-4,6850%
-4,6892%
-4,6934%
-4,6976%
-4,7018%
-4,7060%
-4,7101%
-4,7143%
-4,7184%
-4,7225%
-4,7266%
-4,7307%
-4,7348%
-4,7388%
-4,7429%
-4,7469%
-4,7509%
-4,7549%
-4,7589%
-4,7628%
-4,7668%
-4,7707%
-4,7746%
-4,7786%
-4,7825%
-4,7863%
+4.5838%
+4.5882%
+4.5927%
+4.5971%
+4.6015%
+4.6058%
+4.6102%
+4.6145%
+4.6189%
+4.6232%
+4.6275%
+4.6318%
+4.6360%
+4.6403%
+4.6445%
+4.6487%
+4.6530%
+4.6571%
+4.6613%
+4.6655%
+4.6696%
+4.6738%
+4.6779%
+4.6820%
+4.6861%
+4.6901%
+4.6942%
+4.6982%
+4.7023%
+4.7063%
+4.7103%
+4.7143%
+4.7183%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -9216,83 +9241,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 1'402.60
-Fr. 1'412.00
-Fr. 1'414.60
-Fr. 1'424.00
-Fr. 1'426.60
-Fr. 1'436.00
-Fr. 1'438.65
-Fr. 1'448.00
-Fr. 1'450.65
-Fr. 1'460.00
-Fr. 1'462.65
-Fr. 1'472.00
-Fr. 1'474.70
-Fr. 1'484.00
-Fr. 1'486.70
-Fr. 1'496.00
-Fr. 1'498.70
-Fr. 1'508.00
-Fr. 1'510.70
-Fr. 1'520.00
-Fr. 1'522.70
-Fr. 1'532.00
-Fr. 1'534.75
-Fr. 1'544.00
-Fr. 1'546.75
-Fr. 1'556.00
-Fr. 1'558.80
-Fr. 1'568.00
-Fr. 1'570.75
-Fr. 1'580.00
-Fr. 1'582.80
-Fr. 1'592.00
-Fr. 1'594.80
+Fr. 1'358.50
+Fr. 1'368.00
+Fr. 1'370.50
+Fr. 1'380.00
+Fr. 1'382.55
+Fr. 1'391.95
+Fr. 1'394.50
+Fr. 1'404.00
+Fr. 1'406.55
+Fr. 1'416.00
+Fr. 1'418.55
+Fr. 1'428.00
+Fr. 1'430.55
+Fr. 1'440.00
+Fr. 1'442.55
+Fr. 1'452.05
+Fr. 1'454.65
+Fr. 1'464.00
+Fr. 1'466.60
+Fr. 1'476.00
+Fr. 1'478.60
+Fr. 1'488.00
+Fr. 1'490.65
+Fr. 1'500.00
+Fr. 1'502.65
+Fr. 1'512.00
+Fr. 1'514.70
+Fr. 1'524.00
+Fr. 1'526.70
+Fr. 1'536.00
+Fr. 1'538.70
+Fr. 1'548.00
+Fr. 1'550.70
 
-2,6022%
-2,6148%
-2,6148%
-2,6273%
-2,6273%
-2,6397%
-2,6397%
-2,6520%
-2,6520%
-2,6642%
-2,6642%
-2,6764%
-2,6764%
-2,6884%
-2,6884%
-2,7004%
-2,7004%
-2,7122%
-2,7122%
-2,7240%
-2,7240%
-2,7357%
-2,7357%
-2,7473%
-2,7473%
-2,7589%
-2,7589%
-2,7703%
-2,7703%
-2,7817%
-2,7817%
-2,7930%
-2,7930%
+2.5018%
+2.5147%
+2.5147%
+2.5275%
+2.5275%
+2.5401%
+2.5401%
+2.5527%
+2.5527%
+2.5652%
+2.5652%
+2.5776%
+2.5776%
+2.5899%
+2.5899%
+2.6022%
+2.6022%
+2.6143%
+2.6143%
+2.6263%
+2.6263%
+2.6383%
+2.6383%
+2.6502%
+2.6502%
+2.6620%
+2.6620%
+2.6737%
+2.6737%
+2.6853%
+2.6853%
+2.6969%
+2.6969%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 57'200
-Fr. 57'300
-Fr. 57'400
-Fr. 57'500
 Fr. 57'600
 Fr. 57'700
 Fr. 57'800
@@ -9322,81 +9345,85 @@ Fr. 60'100
 Fr. 60'200
 Fr. 60'300
 Fr. 60'400
+Fr. 60'500
+Fr. 60'600
+Fr. 60'700
+Fr. 60'800
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 2'740.00
-Fr. 2'747.00
-Fr. 2'754.00
-Fr. 2'761.00
-Fr. 2'768.00
-Fr. 2'775.00
-Fr. 2'782.00
-Fr. 2'789.00
-Fr. 2'796.00
-Fr. 2'803.00
-Fr. 2'810.00
-Fr. 2'817.00
-Fr. 2'824.00
-Fr. 2'831.00
-Fr. 2'838.00
-Fr. 2'845.00
-Fr. 2'852.00
-Fr. 2'859.00
-Fr. 2'866.00
-Fr. 2'873.00
-Fr. 2'880.00
-Fr. 2'887.00
-Fr. 2'894.00
-Fr. 2'901.00
-Fr. 2'908.00
-Fr. 2'915.00
-Fr. 2'922.00
-Fr. 2'929.00
-Fr. 2'936.00
-Fr. 2'943.00
-Fr. 2'950.00
-Fr. 2'957.00
-Fr. 2'964.00
+Fr. 2'720.00
+Fr. 2'727.00
+Fr. 2'734.00
+Fr. 2'741.00
+Fr. 2'748.00
+Fr. 2'755.00
+Fr. 2'762.00
+Fr. 2'769.00
+Fr. 2'776.00
+Fr. 2'783.00
+Fr. 2'790.00
+Fr. 2'797.00
+Fr. 2'804.00
+Fr. 2'811.00
+Fr. 2'818.00
+Fr. 2'825.00
+Fr. 2'832.00
+Fr. 2'839.00
+Fr. 2'846.00
+Fr. 2'853.00
+Fr. 2'860.00
+Fr. 2'867.00
+Fr. 2'874.00
+Fr. 2'881.00
+Fr. 2'888.00
+Fr. 2'895.00
+Fr. 2'902.00
+Fr. 2'909.00
+Fr. 2'916.00
+Fr. 2'923.00
+Fr. 2'930.00
+Fr. 2'937.00
+Fr. 2'944.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-4,7902%
-4,7941%
-4,7979%
-4,8017%
-4,8056%
-4,8094%
-4,8131%
-4,8169%
-4,8207%
-4,8244%
-4,8282%
-4,8319%
-4,8356%
-4,8393%
-4,8430%
-4,8467%
-4,8503%
-4,8540%
-4,8576%
-4,8613%
-4,8649%
-4,8685%
-4,8721%
-4,8756%
-4,8792%
-4,8827%
-4,8863%
-4,8898%
-4,8933%
-4,8968%
-4,9003%
-4,9038%
-4,9073%
+4.7222%
+4.7262%
+4.7301%
+4.7340%
+4.7379%
+4.7418%
+4.7457%
+4.7496%
+4.7534%
+4.7573%
+4.7611%
+4.7649%
+4.7687%
+4.7725%
+4.7763%
+4.7800%
+4.7838%
+4.7875%
+4.7912%
+4.7950%
+4.7987%
+4.8023%
+4.8060%
+4.8097%
+4.8133%
+4.8170%
+4.8206%
+4.8242%
+4.8278%
+4.8314%
+4.8350%
+4.8386%
+4.8421%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -9404,73 +9431,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 1'604.00
-Fr. 1'606.80
-Fr. 1'616.00
-Fr. 1'618.80
-Fr. 1'628.00
-Fr. 1'630.85
-Fr. 1'640.00
-Fr. 1'642.85
-Fr. 1'652.00
-Fr. 1'654.85
-Fr. 1'664.00
-Fr. 1'666.85
-Fr. 1'676.00
-Fr. 1'678.90
-Fr. 1'687.95
-Fr. 1'690.85
-Fr. 1'700.05
-Fr. 1'702.90
-Fr. 1'712.00
-Fr. 1'714.90
-Fr. 1'724.00
-Fr. 1'726.95
-Fr. 1'736.00
-Fr. 1'738.95
-Fr. 1'748.00
-Fr. 1'750.95
-Fr. 1'759.95
-Fr. 1'762.90
-Fr. 1'772.00
-Fr. 1'774.95
-Fr. 1'784.05
-Fr. 1'787.00
-Fr. 1'796.00
+Fr. 1'560.00
+Fr. 1'562.70
+Fr. 1'572.00
+Fr. 1'574.70
+Fr. 1'584.00
+Fr. 1'586.70
+Fr. 1'596.00
+Fr. 1'598.75
+Fr. 1'608.00
+Fr. 1'610.75
+Fr. 1'620.00
+Fr. 1'622.75
+Fr. 1'632.00
+Fr. 1'634.75
+Fr. 1'644.00
+Fr. 1'646.75
+Fr. 1'656.00
+Fr. 1'658.80
+Fr. 1'668.00
+Fr. 1'670.80
+Fr. 1'680.00
+Fr. 1'682.80
+Fr. 1'692.00
+Fr. 1'694.80
+Fr. 1'704.00
+Fr. 1'706.85
+Fr. 1'716.00
+Fr. 1'718.85
+Fr. 1'728.00
+Fr. 1'730.85
+Fr. 1'740.00
+Fr. 1'742.90
+Fr. 1'752.00
 
-2,8042%
-2,8042%
-2,8153%
-2,8153%
-2,8264%
-2,8264%
-2,8374%
-2,8374%
-2,8483%
-2,8483%
-2,8591%
-2,8591%
-2,8699%
-2,8699%
-2,8805%
-2,8805%
-2,8912%
-2,8912%
-2,9017%
-2,9017%
-2,9122%
-2,9122%
-2,9226%
-2,9226%
-2,9329%
-2,9329%
-2,9431%
-2,9431%
-2,9533%
-2,9533%
-2,9635%
-2,9635%
-2,9735%
+2.7083%
+2.7083%
+2.7197%
+2.7197%
+2.7310%
+2.7310%
+2.7423%
+2.7423%
+2.7534%
+2.7534%
+2.7645%
+2.7645%
+2.7755%
+2.7755%
+2.7864%
+2.7864%
+2.7973%
+2.7973%
+2.8081%
+2.8081%
+2.8188%
+2.8188%
+2.8294%
+2.8294%
+2.8400%
+2.8400%
+2.8505%
+2.8505%
+2.8609%
+2.8609%
+2.8713%
+2.8713%
+2.8816%
 
 15
 
@@ -9479,10 +9506,6 @@ Fr. 1'796.00
 Steuerbares
 Einkommen
 
-Fr. 60'500
-Fr. 60'600
-Fr. 60'700
-Fr. 60'800
 Fr. 60'900
 Fr. 61'000
 Fr. 61'100
@@ -9512,83 +9535,89 @@ Fr. 63'400
 Fr. 63'500
 Fr. 63'600
 Fr. 63'700
+Fr. 63'800
+Fr. 63'900
+Fr. 64'000
+Fr. 64'100
 
 16
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 2'971.00
-Fr. 2'978.00
-Fr. 2'985.00
-Fr. 2'992.00
-Fr. 2'999.00
-Fr. 3'006.00
-Fr. 3'013.00
-Fr. 3'020.00
-Fr. 3'027.00
-Fr. 3'034.00
-Fr. 3'041.00
-Fr. 3'048.00
-Fr. 3'055.00
-Fr. 3'062.00
-Fr. 3'069.00
-Fr. 3'076.00
-Fr. 3'083.00
-Fr. 3'090.00
-Fr. 3'097.00
-Fr. 3'104.00
-Fr. 3'111.00
-Fr. 3'118.00
-Fr. 3'125.00
-Fr. 3'132.00
-Fr. 3'139.00
-Fr. 3'146.00
-Fr. 3'153.00
-Fr. 3'160.00
-Fr. 3'167.00
-Fr. 3'174.00
-Fr. 3'181.00
-Fr. 3'188.00
-Fr. 3'195.00
+Fr. 2'951.00
+Fr. 2'958.00
+Fr. 2'965.00
+Fr. 2'972.00
+Fr. 2'979.00
+Fr. 2'986.00
+Fr. 2'993.00
+Fr. 3'000.00
+Fr. 3'007.00
+Fr. 3'014.00
+Fr. 3'021.00
+Fr. 3'028.00
+Fr. 3'035.00
+Fr. 3'042.00
+Fr. 3'049.00
+Fr. 3'056.00
+Fr. 3'063.00
+Fr. 3'070.00
+Fr. 3'077.00
+Fr. 3'084.00
+Fr. 3'091.00
+Fr. 3'098.00
+Fr. 3'105.00
+Fr. 3'112.00
+Fr. 3'119.00
+Fr. 3'126.00
+Fr. 3'133.00
+Fr. 3'140.00
+Fr. 3'147.00
+Fr. 3'154.00
+Fr. 3'161.00
+Fr. 3'168.00
+Fr. 3'175.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-4,9107%
-4,9142%
-4,9176%
-4,9211%
-4,9245%
-4,9279%
-4,9313%
-4,9346%
-4,9380%
-4,9414%
-4,9447%
-4,9481%
-4,9514%
-4,9547%
-4,9580%
-4,9613%
-4,9646%
-4,9678%
-4,9711%
-4,9744%
-4,9776%
-4,9808%
-4,9841%
-4,9873%
-4,9905%
-4,9937%
-4,9968%
-5,0000%
-5,0032%
-5,0063%
-5,0094%
-5,0126%
-5,0157%
+4.8456%
+4.8492%
+4.8527%
+4.8562%
+4.8597%
+4.8632%
+4.8667%
+4.8701%
+4.8736%
+4.8770%
+4.8805%
+4.8839%
+4.8873%
+4.8907%
+4.8941%
+4.8974%
+4.9008%
+4.9042%
+4.9075%
+4.9108%
+4.9141%
+4.9175%
+4.9208%
+4.9241%
+4.9273%
+4.9306%
+4.9339%
+4.9371%
+4.9403%
+4.9436%
+4.9468%
+4.9500%
+4.9532%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -9596,83 +9625,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 1'798.95
-Fr. 1'808.00
-Fr. 1'811.00
-Fr. 1'820.00
-Fr. 1'823.00
-Fr. 1'832.00
-Fr. 1'835.00
-Fr. 1'844.00
-Fr. 1'847.05
-Fr. 1'856.00
-Fr. 1'859.00
-Fr. 1'868.00
-Fr. 1'871.05
-Fr. 1'880.00
-Fr. 1'883.05
-Fr. 1'892.00
-Fr. 1'895.05
-Fr. 1'904.00
-Fr. 1'907.05
-Fr. 1'916.00
-Fr. 1'919.05
-Fr. 1'928.00
-Fr. 1'931.10
-Fr. 1'940.00
-Fr. 1'943.10
-Fr. 1'952.00
-Fr. 1'955.10
-Fr. 1'964.00
-Fr. 1'967.10
-Fr. 1'976.00
-Fr. 1'979.10
-Fr. 1'988.00
-Fr. 1'991.15
+Fr. 1'754.90
+Fr. 1'764.00
+Fr. 1'766.90
+Fr. 1'776.00
+Fr. 1'778.95
+Fr. 1'788.05
+Fr. 1'790.95
+Fr. 1'800.00
+Fr. 1'802.95
+Fr. 1'812.00
+Fr. 1'814.90
+Fr. 1'824.00
+Fr. 1'826.90
+Fr. 1'836.00
+Fr. 1'838.95
+Fr. 1'848.00
+Fr. 1'850.95
+Fr. 1'859.95
+Fr. 1'862.95
+Fr. 1'872.00
+Fr. 1'875.00
+Fr. 1'884.00
+Fr. 1'887.00
+Fr. 1'896.00
+Fr. 1'899.00
+Fr. 1'908.00
+Fr. 1'911.05
+Fr. 1'920.00
+Fr. 1'923.05
+Fr. 1'932.00
+Fr. 1'935.00
+Fr. 1'944.00
+Fr. 1'947.05
 
-2,9735%
-2,9835%
-2,9835%
-2,9934%
-2,9934%
-3,0033%
-3,0033%
-3,0131%
-3,0131%
-3,0228%
-3,0228%
-3,0325%
-3,0325%
-3,0421%
-3,0421%
-3,0516%
-3,0516%
-3,0611%
-3,0611%
-3,0705%
-3,0705%
-3,0799%
-3,0799%
-3,0892%
-3,0892%
-3,0984%
-3,0984%
-3,1076%
-3,1076%
-3,1167%
-3,1167%
-3,1258%
-3,1258%
+2.8816%
+2.8918%
+2.8918%
+2.9020%
+2.9020%
+2.9121%
+2.9121%
+2.9221%
+2.9221%
+2.9320%
+2.9320%
+2.9419%
+2.9419%
+2.9518%
+2.9518%
+2.9615%
+2.9615%
+2.9712%
+2.9712%
+2.9809%
+2.9809%
+2.9905%
+2.9905%
+3.0000%
+3.0000%
+3.0095%
+3.0095%
+3.0189%
+3.0189%
+3.0282%
+3.0282%
+3.0375%
+3.0375%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 63'800
-Fr. 63'900
-Fr. 64'000
-Fr. 64'100
 Fr. 64'200
 Fr. 64'300
 Fr. 64'400
@@ -9702,81 +9729,85 @@ Fr. 66'700
 Fr. 66'800
 Fr. 66'900
 Fr. 67'000
+Fr. 67'100
+Fr. 67'200
+Fr. 67'300
+Fr. 67'400
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 3'202.00
-Fr. 3'209.00
-Fr. 3'216.00
-Fr. 3'223.00
-Fr. 3'230.00
-Fr. 3'237.00
-Fr. 3'244.00
-Fr. 3'251.00
-Fr. 3'258.00
-Fr. 3'265.00
-Fr. 3'272.00
-Fr. 3'279.00
-Fr. 3'286.00
-Fr. 3'293.00
-Fr. 3'300.00
-Fr. 3'307.00
-Fr. 3'314.00
-Fr. 3'321.00
-Fr. 3'328.00
-Fr. 3'335.00
-Fr. 3'342.00
-Fr. 3'349.00
-Fr. 3'356.00
-Fr. 3'363.00
-Fr. 3'370.00
-Fr. 3'377.00
-Fr. 3'384.00
-Fr. 3'391.00
-Fr. 3'398.00
-Fr. 3'405.00
-Fr. 3'412.00
-Fr. 3'419.00
-Fr. 3'426.00
+Fr. 3'182.00
+Fr. 3'189.00
+Fr. 3'196.00
+Fr. 3'203.00
+Fr. 3'210.00
+Fr. 3'217.00
+Fr. 3'224.00
+Fr. 3'231.00
+Fr. 3'238.00
+Fr. 3'245.00
+Fr. 3'252.00
+Fr. 3'259.00
+Fr. 3'266.00
+Fr. 3'273.00
+Fr. 3'280.00
+Fr. 3'287.00
+Fr. 3'294.00
+Fr. 3'301.00
+Fr. 3'308.00
+Fr. 3'315.00
+Fr. 3'322.00
+Fr. 3'329.00
+Fr. 3'336.00
+Fr. 3'343.00
+Fr. 3'350.00
+Fr. 3'357.00
+Fr. 3'364.00
+Fr. 3'371.00
+Fr. 3'378.00
+Fr. 3'385.00
+Fr. 3'392.00
+Fr. 3'399.00
+Fr. 3'406.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,0188%
-5,0219%
-5,0250%
-5,0281%
-5,0312%
-5,0342%
-5,0373%
-5,0403%
-5,0433%
-5,0464%
-5,0494%
-5,0524%
-5,0554%
-5,0584%
-5,0613%
-5,0643%
-5,0673%
-5,0702%
-5,0732%
-5,0761%
-5,0790%
-5,0819%
-5,0848%
-5,0877%
-5,0906%
-5,0935%
-5,0964%
-5,0992%
-5,1021%
-5,1049%
-5,1078%
-5,1106%
-5,1134%
+4.9564%
+4.9596%
+4.9627%
+4.9659%
+4.9690%
+4.9722%
+4.9753%
+4.9784%
+4.9815%
+4.9846%
+4.9877%
+4.9908%
+4.9939%
+4.9969%
+5.0000%
+5.0030%
+5.0061%
+5.0091%
+5.0121%
+5.0151%
+5.0181%
+5.0211%
+5.0241%
+5.0271%
+5.0300%
+5.0330%
+5.0359%
+5.0389%
+5.0418%
+5.0447%
+5.0476%
+5.0505%
+5.0534%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -9784,73 +9815,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 2'000.00
-Fr. 2'003.15
-Fr. 2'012.05
-Fr. 2'015.20
-Fr. 2'023.95
-Fr. 2'027.10
-Fr. 2'036.00
-Fr. 2'039.15
-Fr. 2'048.00
-Fr. 2'051.20
-Fr. 2'060.00
-Fr. 2'063.15
-Fr. 2'072.00
-Fr. 2'075.20
-Fr. 2'084.00
-Fr. 2'087.20
-Fr. 2'096.00
-Fr. 2'099.20
-Fr. 2'108.00
-Fr. 2'111.20
-Fr. 2'120.00
-Fr. 2'123.25
-Fr. 2'132.00
-Fr. 2'135.25
-Fr. 2'144.00
-Fr. 2'147.25
-Fr. 2'156.00
-Fr. 2'159.25
-Fr. 2'168.05
-Fr. 2'171.30
-Fr. 2'180.00
-Fr. 2'183.30
-Fr. 2'191.95
+Fr. 1'956.00
+Fr. 1'959.05
+Fr. 1'968.00
+Fr. 1'971.05
+Fr. 1'980.00
+Fr. 1'983.05
+Fr. 1'992.00
+Fr. 1'995.10
+Fr. 2'004.00
+Fr. 2'007.10
+Fr. 2'016.00
+Fr. 2'019.10
+Fr. 2'028.00
+Fr. 2'031.10
+Fr. 2'040.05
+Fr. 2'043.15
+Fr. 2'051.95
+Fr. 2'055.10
+Fr. 2'064.00
+Fr. 2'067.15
+Fr. 2'076.05
+Fr. 2'079.15
+Fr. 2'088.00
+Fr. 2'091.15
+Fr. 2'100.05
+Fr. 2'103.20
+Fr. 2'112.00
+Fr. 2'115.20
+Fr. 2'123.95
+Fr. 2'127.15
+Fr. 2'136.00
+Fr. 2'139.20
+Fr. 2'147.95
 
-3,1348%
-3,1348%
-3,1438%
-3,1438%
-3,1526%
-3,1526%
-3,1615%
-3,1615%
-3,1703%
-3,1703%
-3,1790%
-3,1790%
-3,1877%
-3,1877%
-3,1963%
-3,1963%
-3,2049%
-3,2049%
-3,2134%
-3,2134%
-3,2219%
-3,2219%
-3,2303%
-3,2303%
-3,2387%
-3,2387%
-3,2470%
-3,2470%
-3,2553%
-3,2553%
-3,2635%
-3,2635%
-3,2716%
+3.0467%
+3.0467%
+3.0559%
+3.0559%
+3.0650%
+3.0650%
+3.0741%
+3.0741%
+3.0831%
+3.0831%
+3.0920%
+3.0920%
+3.1009%
+3.1009%
+3.1098%
+3.1098%
+3.1185%
+3.1185%
+3.1273%
+3.1273%
+3.1360%
+3.1360%
+3.1446%
+3.1446%
+3.1532%
+3.1532%
+3.1617%
+3.1617%
+3.1701%
+3.1701%
+3.1786%
+3.1786%
+3.1869%
 
 17
 
@@ -9859,10 +9890,6 @@ Fr. 2'191.95
 Steuerbares
 Einkommen
 
-Fr. 67'100
-Fr. 67'200
-Fr. 67'300
-Fr. 67'400
 Fr. 67'500
 Fr. 67'600
 Fr. 67'700
@@ -9892,83 +9919,89 @@ Fr. 70'000
 Fr. 70'100
 Fr. 70'200
 Fr. 70'300
+Fr. 70'400
+Fr. 70'500
+Fr. 70'600
+Fr. 70'700
 
 18
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 3'433.00
-Fr. 3'440.00
-Fr. 3'447.00
-Fr. 3'454.00
-Fr. 3'461.00
-Fr. 3'468.00
-Fr. 3'475.00
-Fr. 3'482.00
-Fr. 3'489.00
-Fr. 3'496.00
-Fr. 3'503.00
-Fr. 3'510.00
-Fr. 3'517.00
-Fr. 3'524.00
-Fr. 3'531.00
-Fr. 3'538.00
-Fr. 3'545.00
-Fr. 3'552.00
-Fr. 3'559.00
-Fr. 3'566.00
-Fr. 3'573.00
-Fr. 3'580.00
-Fr. 3'587.00
-Fr. 3'594.00
-Fr. 3'601.00
-Fr. 3'608.00
-Fr. 3'615.00
-Fr. 3'622.00
-Fr. 3'629.00
-Fr. 3'636.00
-Fr. 3'643.00
-Fr. 3'650.00
-Fr. 3'657.00
+Fr. 3'413.00
+Fr. 3'420.00
+Fr. 3'427.00
+Fr. 3'434.00
+Fr. 3'441.00
+Fr. 3'448.00
+Fr. 3'455.00
+Fr. 3'462.00
+Fr. 3'469.00
+Fr. 3'476.00
+Fr. 3'483.00
+Fr. 3'490.00
+Fr. 3'497.00
+Fr. 3'504.00
+Fr. 3'511.00
+Fr. 3'518.00
+Fr. 3'525.00
+Fr. 3'532.00
+Fr. 3'539.00
+Fr. 3'546.00
+Fr. 3'553.00
+Fr. 3'560.00
+Fr. 3'567.00
+Fr. 3'574.00
+Fr. 3'581.00
+Fr. 3'588.00
+Fr. 3'595.00
+Fr. 3'602.00
+Fr. 3'609.00
+Fr. 3'616.00
+Fr. 3'623.00
+Fr. 3'630.00
+Fr. 3'637.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,1162%
-5,1190%
-5,1218%
-5,1246%
-5,1274%
-5,1302%
-5,1329%
-5,1357%
-5,1384%
-5,1412%
-5,1439%
-5,1466%
-5,1493%
-5,1520%
-5,1547%
-5,1574%
-5,1601%
-5,1628%
-5,1655%
-5,1681%
-5,1708%
-5,1734%
-5,1760%
-5,1787%
-5,1813%
-5,1839%
-5,1865%
-5,1891%
-5,1917%
-5,1943%
-5,1969%
-5,1994%
-5,2020%
+5.0563%
+5.0592%
+5.0620%
+5.0649%
+5.0677%
+5.0706%
+5.0734%
+5.0762%
+5.0791%
+5.0819%
+5.0847%
+5.0875%
+5.0902%
+5.0930%
+5.0958%
+5.0986%
+5.1013%
+5.1040%
+5.1068%
+5.1095%
+5.1122%
+5.1149%
+5.1176%
+5.1203%
+5.1230%
+5.1257%
+5.1284%
+5.1311%
+5.1337%
+5.1364%
+5.1390%
+5.1416%
+5.1443%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -9976,83 +10009,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 2'195.25
-Fr. 2'204.05
-Fr. 2'207.30
-Fr. 2'216.00
-Fr. 2'219.25
-Fr. 2'228.05
-Fr. 2'231.30
-Fr. 2'240.00
-Fr. 2'243.30
-Fr. 2'252.00
-Fr. 2'255.35
-Fr. 2'263.95
-Fr. 2'267.30
-Fr. 2'276.00
-Fr. 2'279.35
-Fr. 2'288.00
-Fr. 2'291.35
-Fr. 2'300.00
-Fr. 2'303.35
-Fr. 2'312.00
-Fr. 2'315.35
-Fr. 2'324.00
-Fr. 2'327.35
-Fr. 2'336.00
-Fr. 2'339.35
-Fr. 2'348.05
-Fr. 2'351.40
-Fr. 2'360.00
-Fr. 2'363.40
-Fr. 2'372.00
-Fr. 2'375.40
-Fr. 2'386.05
-Fr. 2'389.45
+Fr. 2'151.15
+Fr. 2'160.00
+Fr. 2'163.20
+Fr. 2'171.95
+Fr. 2'175.20
+Fr. 2'184.00
+Fr. 2'187.25
+Fr. 2'195.95
+Fr. 2'199.20
+Fr. 2'208.00
+Fr. 2'211.25
+Fr. 2'220.05
+Fr. 2'223.25
+Fr. 2'232.00
+Fr. 2'235.25
+Fr. 2'244.00
+Fr. 2'247.25
+Fr. 2'256.00
+Fr. 2'259.25
+Fr. 2'268.00
+Fr. 2'271.25
+Fr. 2'280.05
+Fr. 2'283.30
+Fr. 2'292.00
+Fr. 2'295.30
+Fr. 2'304.00
+Fr. 2'307.25
+Fr. 2'315.95
+Fr. 2'319.25
+Fr. 2'328.00
+Fr. 2'331.30
+Fr. 2'339.95
+Fr. 2'343.30
 
-3,2716%
-3,2798%
-3,2798%
-3,2878%
-3,2878%
-3,2959%
-3,2959%
-3,3038%
-3,3038%
-3,3118%
-3,3118%
-3,3196%
-3,3196%
-3,3275%
-3,3275%
-3,3353%
-3,3353%
-3,3430%
-3,3430%
-3,3507%
-3,3507%
-3,3584%
-3,3584%
-3,3660%
-3,3660%
-3,3736%
-3,3736%
-3,3811%
-3,3811%
-3,3886%
-3,3886%
-3,3989%
-3,3989%
+3.1869%
+3.1953%
+3.1953%
+3.2035%
+3.2035%
+3.2118%
+3.2118%
+3.2199%
+3.2199%
+3.2281%
+3.2281%
+3.2362%
+3.2362%
+3.2442%
+3.2442%
+3.2522%
+3.2522%
+3.2601%
+3.2601%
+3.2680%
+3.2680%
+3.2759%
+3.2759%
+3.2837%
+3.2837%
+3.2914%
+3.2914%
+3.2991%
+3.2991%
+3.3068%
+3.3068%
+3.3144%
+3.3144%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 70'400
-Fr. 70'500
-Fr. 70'600
-Fr. 70'700
 Fr. 70'800
 Fr. 70'900
 Fr. 71'000
@@ -10082,81 +10113,85 @@ Fr. 73'300
 Fr. 73'400
 Fr. 73'500
 Fr. 73'600
+Fr. 73'700
+Fr. 73'800
+Fr. 73'900
+Fr. 74'000
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 3'664.00
-Fr. 3'671.00
-Fr. 3'678.00
-Fr. 3'685.00
-Fr. 3'692.00
-Fr. 3'699.00
-Fr. 3'706.00
-Fr. 3'713.00
-Fr. 3'720.00
-Fr. 3'727.00
-Fr. 3'734.00
-Fr. 3'741.00
-Fr. 3'748.00
-Fr. 3'755.00
-Fr. 3'762.00
-Fr. 3'769.00
-Fr. 3'776.00
-Fr. 3'783.00
-Fr. 3'790.00
-Fr. 3'797.00
-Fr. 3'804.00
-Fr. 3'811.00
-Fr. 3'818.00
-Fr. 3'825.00
-Fr. 3'832.00
-Fr. 3'839.00
-Fr. 3'846.00
-Fr. 3'853.00
-Fr. 3'860.00
-Fr. 3'867.00
-Fr. 3'874.00
-Fr. 3'881.00
-Fr. 3'888.00
+Fr. 3'644.00
+Fr. 3'651.00
+Fr. 3'658.00
+Fr. 3'665.00
+Fr. 3'672.00
+Fr. 3'679.00
+Fr. 3'686.00
+Fr. 3'693.00
+Fr. 3'700.00
+Fr. 3'707.00
+Fr. 3'714.00
+Fr. 3'721.00
+Fr. 3'728.00
+Fr. 3'735.00
+Fr. 3'742.00
+Fr. 3'749.00
+Fr. 3'756.00
+Fr. 3'763.00
+Fr. 3'770.00
+Fr. 3'777.00
+Fr. 3'784.00
+Fr. 3'791.00
+Fr. 3'798.00
+Fr. 3'805.00
+Fr. 3'812.00
+Fr. 3'819.00
+Fr. 3'826.00
+Fr. 3'833.00
+Fr. 3'840.00
+Fr. 3'847.00
+Fr. 3'854.00
+Fr. 3'861.00
+Fr. 3'868.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,2045%
-5,2071%
-5,2096%
-5,2122%
-5,2147%
-5,2172%
-5,2197%
-5,2222%
-5,2247%
-5,2272%
-5,2297%
-5,2322%
-5,2346%
-5,2371%
-5,2396%
-5,2420%
-5,2444%
-5,2469%
-5,2493%
-5,2517%
-5,2541%
-5,2566%
-5,2590%
-5,2613%
-5,2637%
-5,2661%
-5,2685%
-5,2709%
-5,2732%
-5,2756%
-5,2779%
-5,2803%
-5,2826%
+5.1469%
+5.1495%
+5.1521%
+5.1547%
+5.1573%
+5.1599%
+5.1625%
+5.1650%
+5.1676%
+5.1702%
+5.1727%
+5.1752%
+5.1778%
+5.1803%
+5.1828%
+5.1853%
+5.1878%
+5.1903%
+5.1928%
+5.1953%
+5.1978%
+5.2003%
+5.2027%
+5.2052%
+5.2077%
+5.2101%
+5.2125%
+5.2150%
+5.2174%
+5.2198%
+5.2222%
+5.2246%
+5.2270%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -10164,73 +10199,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 2'400.00
+Fr. 2'352.00
+Fr. 2'355.30
+Fr. 2'364.00
+Fr. 2'367.35
+Fr. 2'376.00
+Fr. 2'379.35
+Fr. 2'387.95
+Fr. 2'391.30
+Fr. 2'400.05
 Fr. 2'403.40
-Fr. 2'414.05
-Fr. 2'417.45
-Fr. 2'428.00
-Fr. 2'431.45
-Fr. 2'441.95
-Fr. 2'445.40
-Fr. 2'455.95
-Fr. 2'459.40
-Fr. 2'470.00
-Fr. 2'473.45
-Fr. 2'484.00
-Fr. 2'487.50
-Fr. 2'498.00
-Fr. 2'501.45
-Fr. 2'512.00
-Fr. 2'515.50
-Fr. 2'526.00
-Fr. 2'529.50
-Fr. 2'540.00
-Fr. 2'543.50
-Fr. 2'554.00
-Fr. 2'557.50
-Fr. 2'568.00
-Fr. 2'571.55
-Fr. 2'582.00
-Fr. 2'585.55
-Fr. 2'595.95
-Fr. 2'599.50
-Fr. 2'610.05
-Fr. 2'613.60
-Fr. 2'624.00
+Fr. 2'412.00
+Fr. 2'415.35
+Fr. 2'424.00
+Fr. 2'427.40
+Fr. 2'436.05
+Fr. 2'439.40
+Fr. 2'448.00
+Fr. 2'451.35
+Fr. 2'460.00
+Fr. 2'463.35
+Fr. 2'472.00
+Fr. 2'475.40
+Fr. 2'486.00
+Fr. 2'489.40
+Fr. 2'500.00
+Fr. 2'503.40
+Fr. 2'514.00
+Fr. 2'517.45
+Fr. 2'528.00
+Fr. 2'531.45
+Fr. 2'541.95
+Fr. 2'545.40
+Fr. 2'556.05
 
-3,4091%
-3,4091%
-3,4193%
-3,4193%
-3,4294%
-3,4294%
-3,4394%
-3,4394%
-3,4494%
-3,4494%
-3,4594%
-3,4594%
-3,4693%
-3,4693%
-3,4791%
-3,4791%
-3,4889%
-3,4889%
-3,4986%
-3,4986%
-3,5083%
-3,5083%
-3,5179%
-3,5179%
-3,5275%
-3,5275%
-3,5370%
-3,5370%
-3,5464%
-3,5464%
-3,5559%
-3,5559%
-3,5652%
+3.3220%
+3.3220%
+3.3296%
+3.3296%
+3.3371%
+3.3371%
+3.3445%
+3.3445%
+3.3520%
+3.3520%
+3.3593%
+3.3593%
+3.3667%
+3.3667%
+3.3740%
+3.3740%
+3.3812%
+3.3812%
+3.3884%
+3.3884%
+3.3956%
+3.3956%
+3.4055%
+3.4055%
+3.4153%
+3.4153%
+3.4251%
+3.4251%
+3.4348%
+3.4348%
+3.4444%
+3.4444%
+3.4541%
 
 19
 
@@ -10239,10 +10274,6 @@ Fr. 2'624.00
 Steuerbares
 Einkommen
 
-Fr. 73'700
-Fr. 73'800
-Fr. 73'900
-Fr. 74'000
 Fr. 74'100
 Fr. 74'200
 Fr. 74'300
@@ -10272,83 +10303,89 @@ Fr. 76'600
 Fr. 76'700
 Fr. 76'800
 Fr. 76'900
+Fr. 77'000
+Fr. 77'100
+Fr. 77'200
+Fr. 77'300
 
 20
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 3'895.00
-Fr. 3'902.00
-Fr. 3'909.00
-Fr. 3'916.00
-Fr. 3'923.00
-Fr. 3'930.00
-Fr. 3'937.00
-Fr. 3'944.00
-Fr. 3'951.00
-Fr. 3'958.00
-Fr. 3'965.00
-Fr. 3'972.00
-Fr. 3'979.00
-Fr. 3'986.00
-Fr. 3'993.00
-Fr. 4'000.00
-Fr. 4'007.00
-Fr. 4'014.00
-Fr. 4'021.00
-Fr. 4'028.00
-Fr. 4'035.00
-Fr. 4'042.00
-Fr. 4'049.00
-Fr. 4'056.00
-Fr. 4'063.00
-Fr. 4'070.00
-Fr. 4'077.00
-Fr. 4'084.00
-Fr. 4'091.00
-Fr. 4'098.00
-Fr. 4'105.00
-Fr. 4'112.00
-Fr. 4'119.00
+Fr. 3'875.00
+Fr. 3'882.00
+Fr. 3'889.00
+Fr. 3'896.00
+Fr. 3'903.00
+Fr. 3'910.00
+Fr. 3'917.00
+Fr. 3'924.00
+Fr. 3'931.00
+Fr. 3'938.00
+Fr. 3'945.00
+Fr. 3'952.00
+Fr. 3'959.00
+Fr. 3'966.00
+Fr. 3'973.00
+Fr. 3'980.00
+Fr. 3'987.00
+Fr. 3'994.00
+Fr. 4'001.00
+Fr. 4'008.00
+Fr. 4'015.00
+Fr. 4'022.00
+Fr. 4'029.00
+Fr. 4'036.00
+Fr. 4'043.00
+Fr. 4'050.00
+Fr. 4'057.00
+Fr. 4'064.00
+Fr. 4'071.00
+Fr. 4'078.00
+Fr. 4'085.00
+Fr. 4'092.00
+Fr. 4'099.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,2849%
-5,2873%
-5,2896%
-5,2919%
-5,2942%
-5,2965%
-5,2988%
-5,3011%
-5,3034%
-5,3056%
-5,3079%
-5,3102%
-5,3124%
-5,3147%
-5,3169%
-5,3191%
-5,3214%
-5,3236%
-5,3258%
-5,3280%
-5,3303%
-5,3325%
-5,3347%
-5,3368%
-5,3390%
-5,3412%
-5,3434%
-5,3455%
-5,3477%
-5,3499%
-5,3520%
-5,3542%
-5,3563%
+5.2294%
+5.2318%
+5.2342%
+5.2366%
+5.2389%
+5.2413%
+5.2436%
+5.2460%
+5.2483%
+5.2507%
+5.2530%
+5.2553%
+5.2576%
+5.2599%
+5.2623%
+5.2646%
+5.2668%
+5.2691%
+5.2714%
+5.2737%
+5.2760%
+5.2782%
+5.2805%
+5.2827%
+5.2850%
+5.2872%
+5.2894%
+5.2917%
+5.2939%
+5.2961%
+5.2983%
+5.3005%
+5.3027%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -10356,83 +10393,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 2'627.55
-Fr. 2'638.00
-Fr. 2'641.55
-Fr. 2'652.00
-Fr. 2'655.60
-Fr. 2'666.00
-Fr. 2'669.60
-Fr. 2'680.05
-Fr. 2'683.65
-Fr. 2'694.05
-Fr. 2'697.65
-Fr. 2'708.00
-Fr. 2'711.60
-Fr. 2'722.00
-Fr. 2'725.60
-Fr. 2'736.00
-Fr. 2'739.65
-Fr. 2'750.00
-Fr. 2'753.65
-Fr. 2'764.00
-Fr. 2'767.65
-Fr. 2'778.00
-Fr. 2'781.65
-Fr. 2'792.00
-Fr. 2'795.70
-Fr. 2'806.00
-Fr. 2'809.65
-Fr. 2'820.00
-Fr. 2'823.70
-Fr. 2'833.95
-Fr. 2'837.65
-Fr. 2'847.95
-Fr. 2'851.70
+Fr. 2'559.50
+Fr. 2'570.00
+Fr. 2'573.45
+Fr. 2'584.00
+Fr. 2'587.45
+Fr. 2'598.00
+Fr. 2'601.50
+Fr. 2'612.00
+Fr. 2'615.50
+Fr. 2'626.00
+Fr. 2'629.50
+Fr. 2'639.95
+Fr. 2'643.50
+Fr. 2'654.00
+Fr. 2'657.50
+Fr. 2'668.00
+Fr. 2'671.55
+Fr. 2'682.05
+Fr. 2'685.55
+Fr. 2'696.00
+Fr. 2'699.55
+Fr. 2'710.00
+Fr. 2'713.55
+Fr. 2'723.95
+Fr. 2'727.55
+Fr. 2'738.00
+Fr. 2'741.55
+Fr. 2'751.95
+Fr. 2'755.55
+Fr. 2'766.00
+Fr. 2'769.60
+Fr. 2'779.95
+Fr. 2'783.55
 
-3,5652%
-3,5745%
-3,5745%
-3,5838%
-3,5838%
-3,5930%
-3,5930%
-3,6022%
-3,6022%
-3,6113%
-3,6113%
-3,6203%
-3,6203%
-3,6293%
-3,6293%
-3,6383%
-3,6383%
-3,6472%
-3,6472%
-3,6561%
-3,6561%
-3,6649%
-3,6649%
-3,6737%
-3,6737%
-3,6824%
-3,6824%
-3,6911%
-3,6911%
-3,6997%
-3,6997%
-3,7083%
-3,7083%
+3.4541%
+3.4636%
+3.4636%
+3.4731%
+3.4731%
+3.4826%
+3.4826%
+3.4920%
+3.4920%
+3.5013%
+3.5013%
+3.5106%
+3.5106%
+3.5199%
+3.5199%
+3.5291%
+3.5291%
+3.5383%
+3.5383%
+3.5474%
+3.5474%
+3.5564%
+3.5564%
+3.5654%
+3.5654%
+3.5744%
+3.5744%
+3.5833%
+3.5833%
+3.5922%
+3.5922%
+3.6010%
+3.6010%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 77'000
-Fr. 77'100
-Fr. 77'200
-Fr. 77'300
 Fr. 77'400
 Fr. 77'500
 Fr. 77'600
@@ -10462,81 +10497,85 @@ Fr. 79'900
 Fr. 80'000
 Fr. 80'100
 Fr. 80'200
+Fr. 80'300
+Fr. 80'400
+Fr. 80'500
+Fr. 80'600
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 4'126.00
-Fr. 4'133.00
-Fr. 4'140.00
-Fr. 4'147.00
-Fr. 4'154.00
-Fr. 4'161.00
-Fr. 4'168.00
-Fr. 4'175.00
-Fr. 4'182.00
-Fr. 4'189.00
-Fr. 4'196.00
-Fr. 4'203.00
-Fr. 4'210.00
-Fr. 4'217.00
-Fr. 4'224.00
-Fr. 4'231.00
-Fr. 4'238.00
-Fr. 4'245.00
-Fr. 4'252.00
-Fr. 4'259.00
-Fr. 4'266.00
-Fr. 4'273.00
-Fr. 4'280.00
-Fr. 4'287.00
-Fr. 4'294.00
-Fr. 4'301.00
-Fr. 4'308.00
-Fr. 4'315.00
-Fr. 4'322.00
-Fr. 4'329.00
-Fr. 4'336.00
-Fr. 4'343.50
-Fr. 4'351.00
+Fr. 4'106.00
+Fr. 4'113.00
+Fr. 4'120.00
+Fr. 4'127.00
+Fr. 4'134.00
+Fr. 4'141.00
+Fr. 4'148.00
+Fr. 4'155.00
+Fr. 4'162.00
+Fr. 4'169.00
+Fr. 4'176.00
+Fr. 4'183.00
+Fr. 4'190.00
+Fr. 4'197.00
+Fr. 4'204.00
+Fr. 4'211.00
+Fr. 4'218.00
+Fr. 4'225.00
+Fr. 4'232.00
+Fr. 4'239.00
+Fr. 4'246.00
+Fr. 4'253.00
+Fr. 4'260.00
+Fr. 4'267.00
+Fr. 4'274.00
+Fr. 4'281.00
+Fr. 4'288.00
+Fr. 4'295.00
+Fr. 4'302.00
+Fr. 4'309.00
+Fr. 4'316.00
+Fr. 4'323.00
+Fr. 4'330.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,3584%
-5,3606%
-5,3627%
-5,3648%
-5,3669%
-5,3690%
-5,3711%
-5,3732%
-5,3753%
-5,3774%
-5,3795%
-5,3816%
-5,3836%
-5,3857%
-5,3878%
-5,3898%
-5,3919%
-5,3939%
-5,3959%
-5,3980%
-5,4000%
-5,4020%
-5,4040%
-5,4061%
-5,4081%
-5,4101%
-5,4121%
-5,4141%
-5,4160%
-5,4180%
-5,4200%
-5,4226%
-5,4252%
+5.3049%
+5.3071%
+5.3093%
+5.3115%
+5.3136%
+5.3158%
+5.3179%
+5.3201%
+5.3223%
+5.3244%
+5.3265%
+5.3287%
+5.3308%
+5.3329%
+5.3350%
+5.3371%
+5.3392%
+5.3413%
+5.3434%
+5.3455%
+5.3476%
+5.3497%
+5.3518%
+5.3538%
+5.3559%
+5.3579%
+5.3600%
+5.3620%
+5.3641%
+5.3661%
+5.3682%
+5.3702%
+5.3722%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -10544,73 +10583,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 2'862.00
-Fr. 2'865.75
-Fr. 2'876.00
-Fr. 2'879.75
-Fr. 2'890.05
-Fr. 2'893.75
-Fr. 2'904.00
-Fr. 2'907.75
-Fr. 2'917.95
-Fr. 2'921.70
-Fr. 2'932.00
-Fr. 2'935.80
-Fr. 2'946.05
-Fr. 2'949.80
-Fr. 2'960.00
-Fr. 2'963.75
-Fr. 2'974.00
-Fr. 2'977.75
-Fr. 2'988.00
-Fr. 2'991.80
-Fr. 3'002.00
-Fr. 3'005.80
-Fr. 3'016.00
-Fr. 3'019.80
-Fr. 3'030.00
-Fr. 3'033.80
-Fr. 3'044.00
-Fr. 3'047.80
-Fr. 3'058.00
-Fr. 3'061.85
-Fr. 3'072.00
-Fr. 3'075.85
-Fr. 3'086.00
+Fr. 2'794.00
+Fr. 2'797.60
+Fr. 2'808.05
+Fr. 2'811.65
+Fr. 2'821.95
+Fr. 2'825.60
+Fr. 2'836.00
+Fr. 2'839.65
+Fr. 2'850.00
+Fr. 2'853.65
+Fr. 2'864.05
+Fr. 2'867.70
+Fr. 2'878.00
+Fr. 2'881.70
+Fr. 2'892.05
+Fr. 2'895.70
+Fr. 2'906.00
+Fr. 2'909.70
+Fr. 2'920.00
+Fr. 2'923.70
+Fr. 2'934.00
+Fr. 2'937.70
+Fr. 2'948.00
+Fr. 2'951.70
+Fr. 2'962.00
+Fr. 2'965.75
+Fr. 2'976.00
+Fr. 2'979.70
+Fr. 2'990.00
+Fr. 2'993.75
+Fr. 3'004.00
+Fr. 3'007.70
+Fr. 3'018.00
 
-3,7169%
-3,7169%
-3,7254%
-3,7254%
-3,7339%
-3,7339%
-3,7423%
-3,7423%
-3,7506%
-3,7506%
-3,7590%
-3,7590%
-3,7673%
-3,7673%
-3,7755%
-3,7755%
-3,7837%
-3,7837%
-3,7919%
-3,7919%
-3,8000%
-3,8000%
-3,8081%
-3,8081%
-3,8161%
-3,8161%
-3,8241%
-3,8241%
-3,8321%
-3,8321%
-3,8400%
-3,8400%
-3,8479%
+3.6098%
+3.6098%
+3.6186%
+3.6186%
+3.6272%
+3.6272%
+3.6359%
+3.6359%
+3.6445%
+3.6445%
+3.6531%
+3.6531%
+3.6616%
+3.6616%
+3.6701%
+3.6701%
+3.6785%
+3.6785%
+3.6869%
+3.6869%
+3.6952%
+3.6952%
+3.7035%
+3.7035%
+3.7118%
+3.7118%
+3.7200%
+3.7200%
+3.7282%
+3.7282%
+3.7363%
+3.7363%
+3.7444%
 
 21
 
@@ -10619,10 +10658,6 @@ Fr. 3'086.00
 Steuerbares
 Einkommen
 
-Fr. 80'300
-Fr. 80'400
-Fr. 80'500
-Fr. 80'600
 Fr. 80'700
 Fr. 80'800
 Fr. 80'900
@@ -10652,83 +10687,89 @@ Fr. 83'200
 Fr. 83'300
 Fr. 83'400
 Fr. 83'500
+Fr. 83'600
+Fr. 83'700
+Fr. 83'800
+Fr. 83'900
 
 22
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 4'358.50
-Fr. 4'366.00
-Fr. 4'373.50
-Fr. 4'381.00
-Fr. 4'388.50
-Fr. 4'396.00
-Fr. 4'403.50
-Fr. 4'411.00
-Fr. 4'418.50
-Fr. 4'426.00
-Fr. 4'433.50
-Fr. 4'441.00
-Fr. 4'448.50
+Fr. 4'337.00
+Fr. 4'344.00
+Fr. 4'351.00
+Fr. 4'358.00
+Fr. 4'365.00
+Fr. 4'372.00
+Fr. 4'379.00
+Fr. 4'386.00
+Fr. 4'393.00
+Fr. 4'400.00
+Fr. 4'407.00
+Fr. 4'414.00
+Fr. 4'421.00
+Fr. 4'428.00
+Fr. 4'435.00
+Fr. 4'442.00
+Fr. 4'449.00
 Fr. 4'456.00
-Fr. 4'463.50
-Fr. 4'471.00
-Fr. 4'478.50
-Fr. 4'486.00
-Fr. 4'493.50
-Fr. 4'501.00
-Fr. 4'508.50
-Fr. 4'516.00
-Fr. 4'523.50
-Fr. 4'531.00
-Fr. 4'538.50
-Fr. 4'546.00
-Fr. 4'553.50
-Fr. 4'561.00
-Fr. 4'568.50
-Fr. 4'576.00
-Fr. 4'583.50
-Fr. 4'591.00
-Fr. 4'598.50
+Fr. 4'463.00
+Fr. 4'470.00
+Fr. 4'477.00
+Fr. 4'484.00
+Fr. 4'491.00
+Fr. 4'498.00
+Fr. 4'505.00
+Fr. 4'512.00
+Fr. 4'519.00
+Fr. 4'526.50
+Fr. 4'534.00
+Fr. 4'541.50
+Fr. 4'549.00
+Fr. 4'556.50
+Fr. 4'564.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,4278%
-5,4303%
-5,4329%
-5,4355%
-5,4380%
-5,4406%
-5,4431%
-5,4457%
-5,4482%
-5,4507%
-5,4533%
-5,4558%
-5,4583%
-5,4608%
-5,4633%
-5,4658%
-5,4683%
-5,4707%
-5,4732%
-5,4757%
-5,4781%
-5,4806%
-5,4830%
-5,4855%
-5,4879%
-5,4903%
-5,4928%
-5,4952%
-5,4976%
-5,5000%
-5,5024%
-5,5048%
-5,5072%
+5.3742%
+5.3762%
+5.3782%
+5.3802%
+5.3822%
+5.3842%
+5.3862%
+5.3882%
+5.3902%
+5.3922%
+5.3941%
+5.3961%
+5.3980%
+5.4000%
+5.4019%
+5.4039%
+5.4058%
+5.4078%
+5.4097%
+5.4116%
+5.4135%
+5.4155%
+5.4174%
+5.4193%
+5.4212%
+5.4231%
+5.4250%
+5.4275%
+5.4299%
+5.4324%
+5.4349%
+5.4374%
+5.4398%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -10736,83 +10777,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 3'089.85
-Fr. 3'100.00
-Fr. 3'103.85
-Fr. 3'114.00
-Fr. 3'117.85
-Fr. 3'128.00
-Fr. 3'131.90
-Fr. 3'142.00
-Fr. 3'145.85
-Fr. 3'156.00
-Fr. 3'159.90
-Fr. 3'169.95
-Fr. 3'173.85
-Fr. 3'184.05
-Fr. 3'187.95
-Fr. 3'197.95
-Fr. 3'201.90
-Fr. 3'212.00
-Fr. 3'215.95
-Fr. 3'226.00
-Fr. 3'229.95
-Fr. 3'239.95
-Fr. 3'243.90
-Fr. 3'254.05
-Fr. 3'257.95
-Fr. 3'268.05
-Fr. 3'272.00
-Fr. 3'282.00
-Fr. 3'285.95
-Fr. 3'295.95
-Fr. 3'299.95
-Fr. 3'310.00
-Fr. 3'313.95
+Fr. 3'021.75
+Fr. 3'032.00
+Fr. 3'035.75
+Fr. 3'046.00
+Fr. 3'049.75
+Fr. 3'060.00
+Fr. 3'063.80
+Fr. 3'074.00
+Fr. 3'077.75
+Fr. 3'088.00
+Fr. 3'091.75
+Fr. 3'102.00
+Fr. 3'105.80
+Fr. 3'116.00
+Fr. 3'119.80
+Fr. 3'130.00
+Fr. 3'133.80
+Fr. 3'143.95
+Fr. 3'147.80
+Fr. 3'157.95
+Fr. 3'161.80
+Fr. 3'172.00
+Fr. 3'175.80
+Fr. 3'186.05
+Fr. 3'189.90
+Fr. 3'200.05
+Fr. 3'203.90
+Fr. 3'214.00
+Fr. 3'217.85
+Fr. 3'227.95
+Fr. 3'231.80
+Fr. 3'241.95
+Fr. 3'245.85
 
-3,8479%
-3,8557%
-3,8557%
-3,8635%
-3,8635%
-3,8713%
-3,8713%
-3,8790%
-3,8790%
-3,8867%
-3,8867%
-3,8943%
-3,8943%
-3,9020%
-3,9020%
-3,9095%
-3,9095%
-3,9171%
-3,9171%
-3,9246%
-3,9246%
-3,9320%
-3,9320%
-3,9395%
-3,9395%
-3,9469%
-3,9469%
-3,9542%
-3,9542%
-3,9615%
-3,9615%
-3,9688%
-3,9688%
+3.7444%
+3.7525%
+3.7525%
+3.7605%
+3.7605%
+3.7685%
+3.7685%
+3.7764%
+3.7764%
+3.7843%
+3.7843%
+3.7922%
+3.7922%
+3.8000%
+3.8000%
+3.8078%
+3.8078%
+3.8155%
+3.8155%
+3.8232%
+3.8232%
+3.8309%
+3.8309%
+3.8386%
+3.8386%
+3.8462%
+3.8462%
+3.8537%
+3.8537%
+3.8612%
+3.8612%
+3.8687%
+3.8687%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 83'600
-Fr. 83'700
-Fr. 83'800
-Fr. 83'900
 Fr. 84'000
 Fr. 84'100
 Fr. 84'200
@@ -10842,81 +10881,85 @@ Fr. 86'500
 Fr. 86'600
 Fr. 86'700
 Fr. 86'800
+Fr. 86'900
+Fr. 87'000
+Fr. 87'100
+Fr. 87'200
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 4'606.00
-Fr. 4'613.50
-Fr. 4'621.00
-Fr. 4'628.50
-Fr. 4'636.00
-Fr. 4'643.50
-Fr. 4'651.00
-Fr. 4'658.50
-Fr. 4'666.00
-Fr. 4'673.50
-Fr. 4'681.00
-Fr. 4'688.50
-Fr. 4'696.00
-Fr. 4'703.50
-Fr. 4'711.00
-Fr. 4'718.50
-Fr. 4'726.00
-Fr. 4'733.50
-Fr. 4'741.00
-Fr. 4'748.50
-Fr. 4'756.00
-Fr. 4'763.50
-Fr. 4'771.00
-Fr. 4'778.50
-Fr. 4'786.00
-Fr. 4'793.50
-Fr. 4'801.00
-Fr. 4'808.50
-Fr. 4'816.00
-Fr. 4'823.50
-Fr. 4'831.00
-Fr. 4'838.50
-Fr. 4'846.00
+Fr. 4'571.50
+Fr. 4'579.00
+Fr. 4'586.50
+Fr. 4'594.00
+Fr. 4'601.50
+Fr. 4'609.00
+Fr. 4'616.50
+Fr. 4'624.00
+Fr. 4'631.50
+Fr. 4'639.00
+Fr. 4'646.50
+Fr. 4'654.00
+Fr. 4'661.50
+Fr. 4'669.00
+Fr. 4'676.50
+Fr. 4'684.00
+Fr. 4'691.50
+Fr. 4'699.00
+Fr. 4'706.50
+Fr. 4'714.00
+Fr. 4'721.50
+Fr. 4'729.00
+Fr. 4'736.50
+Fr. 4'744.00
+Fr. 4'751.50
+Fr. 4'759.00
+Fr. 4'766.50
+Fr. 4'774.00
+Fr. 4'781.50
+Fr. 4'789.00
+Fr. 4'796.50
+Fr. 4'804.00
+Fr. 4'811.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,5096%
-5,5119%
-5,5143%
-5,5167%
-5,5190%
-5,5214%
-5,5238%
-5,5261%
-5,5284%
-5,5308%
-5,5331%
-5,5354%
-5,5377%
-5,5400%
-5,5424%
-5,5447%
-5,5469%
-5,5492%
-5,5515%
-5,5538%
-5,5561%
-5,5583%
-5,5606%
-5,5629%
-5,5651%
-5,5674%
-5,5696%
-5,5718%
-5,5741%
-5,5763%
-5,5785%
-5,5807%
-5,5829%
+5.4423%
+5.4447%
+5.4471%
+5.4496%
+5.4520%
+5.4544%
+5.4569%
+5.4593%
+5.4617%
+5.4641%
+5.4665%
+5.4689%
+5.4712%
+5.4736%
+5.4760%
+5.4784%
+5.4807%
+5.4831%
+5.4854%
+5.4878%
+5.4901%
+5.4925%
+5.4948%
+5.4971%
+5.4994%
+5.5017%
+5.5040%
+5.5063%
+5.5086%
+5.5109%
+5.5132%
+5.5155%
+5.5178%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -10924,73 +10967,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 3'324.00
-Fr. 3'328.00
-Fr. 3'338.00
-Fr. 3'342.00
-Fr. 3'352.00
-Fr. 3'356.00
-Fr. 3'366.00
-Fr. 3'370.00
-Fr. 3'379.95
-Fr. 3'383.95
-Fr. 3'394.00
-Fr. 3'398.00
-Fr. 3'408.05
-Fr. 3'412.05
-Fr. 3'422.00
-Fr. 3'426.05
-Fr. 3'436.05
-Fr. 3'440.05
-Fr. 3'450.00
-Fr. 3'454.05
-Fr. 3'464.00
-Fr. 3'468.00
-Fr. 3'478.00
-Fr. 3'482.05
-Fr. 3'492.05
-Fr. 3'496.10
-Fr. 3'506.00
-Fr. 3'510.10
-Fr. 3'520.00
-Fr. 3'524.10
-Fr. 3'533.95
-Fr. 3'538.05
-Fr. 3'548.05
+Fr. 3'256.00
+Fr. 3'259.90
+Fr. 3'270.00
+Fr. 3'273.85
+Fr. 3'284.00
+Fr. 3'287.90
+Fr. 3'297.95
+Fr. 3'301.85
+Fr. 3'312.05
+Fr. 3'315.95
+Fr. 3'325.95
+Fr. 3'329.90
+Fr. 3'340.00
+Fr. 3'343.95
+Fr. 3'354.00
+Fr. 3'357.95
+Fr. 3'368.00
+Fr. 3'371.95
+Fr. 3'382.00
+Fr. 3'385.90
+Fr. 3'395.95
+Fr. 3'399.90
+Fr. 3'410.00
+Fr. 3'413.95
+Fr. 3'424.05
+Fr. 3'428.00
+Fr. 3'438.00
+Fr. 3'442.00
+Fr. 3'452.05
+Fr. 3'456.00
+Fr. 3'466.00
+Fr. 3'470.00
+Fr. 3'480.00
 
-3,9761%
-3,9761%
-3,9833%
-3,9833%
-3,9905%
-3,9905%
-3,9976%
-3,9976%
-4,0047%
-4,0047%
-4,0118%
-4,0118%
-4,0189%
-4,0189%
-4,0259%
-4,0259%
-4,0329%
-4,0329%
-4,0398%
-4,0398%
-4,0467%
-4,0467%
-4,0536%
-4,0536%
-4,0605%
-4,0605%
-4,0673%
-4,0673%
-4,0741%
-4,0741%
-4,0808%
-4,0808%
-4,0876%
+3.8762%
+3.8762%
+3.8836%
+3.8836%
+3.8910%
+3.8910%
+3.8983%
+3.8983%
+3.9057%
+3.9057%
+3.9129%
+3.9129%
+3.9202%
+3.9202%
+3.9274%
+3.9274%
+3.9346%
+3.9346%
+3.9417%
+3.9417%
+3.9488%
+3.9488%
+3.9559%
+3.9559%
+3.9630%
+3.9630%
+3.9700%
+3.9700%
+3.9770%
+3.9770%
+3.9839%
+3.9839%
+3.9908%
 
 23
 
@@ -10999,10 +11042,6 @@ Fr. 3'548.05
 Steuerbares
 Einkommen
 
-Fr. 86'900
-Fr. 87'000
-Fr. 87'100
-Fr. 87'200
 Fr. 87'300
 Fr. 87'400
 Fr. 87'500
@@ -11032,83 +11071,89 @@ Fr. 89'800
 Fr. 89'900
 Fr. 90'000
 Fr. 90'100
+Fr. 90'200
+Fr. 90'300
+Fr. 90'400
+Fr. 90'500
 
 24
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 4'853.50
-Fr. 4'861.00
-Fr. 4'868.50
-Fr. 4'876.00
-Fr. 4'883.50
-Fr. 4'891.00
-Fr. 4'898.50
-Fr. 4'906.00
-Fr. 4'913.50
-Fr. 4'921.00
-Fr. 4'928.50
-Fr. 4'936.00
-Fr. 4'943.50
-Fr. 4'951.00
-Fr. 4'958.50
-Fr. 4'966.00
-Fr. 4'973.50
-Fr. 4'981.00
-Fr. 4'988.50
-Fr. 4'996.00
-Fr. 5'003.50
-Fr. 5'011.00
-Fr. 5'018.50
-Fr. 5'026.00
-Fr. 5'033.50
-Fr. 5'041.00
-Fr. 5'048.50
-Fr. 5'056.00
-Fr. 5'063.50
-Fr. 5'071.00
-Fr. 5'078.50
-Fr. 5'086.00
-Fr. 5'093.50
+Fr. 4'819.00
+Fr. 4'826.50
+Fr. 4'834.00
+Fr. 4'841.50
+Fr. 4'849.00
+Fr. 4'856.50
+Fr. 4'864.00
+Fr. 4'871.50
+Fr. 4'879.00
+Fr. 4'886.50
+Fr. 4'894.00
+Fr. 4'901.50
+Fr. 4'909.00
+Fr. 4'916.50
+Fr. 4'924.00
+Fr. 4'931.50
+Fr. 4'939.00
+Fr. 4'946.50
+Fr. 4'954.00
+Fr. 4'961.50
+Fr. 4'969.00
+Fr. 4'976.50
+Fr. 4'984.00
+Fr. 4'991.50
+Fr. 4'999.00
+Fr. 5'006.50
+Fr. 5'014.00
+Fr. 5'021.50
+Fr. 5'029.00
+Fr. 5'036.50
+Fr. 5'044.00
+Fr. 5'051.50
+Fr. 5'059.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,5852%
-5,5874%
-5,5896%
-5,5917%
-5,5939%
-5,5961%
-5,5983%
-5,6005%
-5,6026%
-5,6048%
-5,6069%
-5,6091%
-5,6112%
-5,6134%
-5,6155%
-5,6176%
-5,6198%
-5,6219%
-5,6240%
-5,6261%
-5,6282%
-5,6303%
-5,6324%
-5,6345%
-5,6366%
-5,6387%
-5,6408%
-5,6429%
-5,6449%
-5,6470%
-5,6491%
-5,6511%
-5,6532%
+5.5200%
+5.5223%
+5.5246%
+5.5268%
+5.5291%
+5.5313%
+5.5336%
+5.5358%
+5.5380%
+5.5402%
+5.5425%
+5.5447%
+5.5469%
+5.5491%
+5.5513%
+5.5535%
+5.5557%
+5.5579%
+5.5600%
+5.5622%
+5.5644%
+5.5666%
+5.5687%
+5.5709%
+5.5730%
+5.5752%
+5.5773%
+5.5794%
+5.5816%
+5.5837%
+5.5858%
+5.5879%
+5.5901%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -11116,83 +11161,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 3'552.10
-Fr. 3'562.05
-Fr. 3'566.15
-Fr. 3'576.00
-Fr. 3'580.10
-Fr. 3'590.05
-Fr. 3'594.15
-Fr. 3'604.05
-Fr. 3'608.15
-Fr. 3'617.95
-Fr. 3'622.10
-Fr. 3'632.00
-Fr. 3'636.15
-Fr. 3'646.00
-Fr. 3'650.15
-Fr. 3'660.05
-Fr. 3'664.15
-Fr. 3'674.00
-Fr. 3'678.10
-Fr. 3'688.05
-Fr. 3'692.20
-Fr. 3'702.05
-Fr. 3'706.20
-Fr. 3'716.00
-Fr. 3'720.15
-Fr. 3'730.05
-Fr. 3'734.20
-Fr. 3'744.05
-Fr. 3'748.20
-Fr. 3'758.05
-Fr. 3'762.25
-Fr. 3'772.00
-Fr. 3'776.20
+Fr. 3'483.95
+Fr. 3'494.00
+Fr. 3'498.00
+Fr. 3'508.05
+Fr. 3'512.05
+Fr. 3'522.00
+Fr. 3'526.00
+Fr. 3'536.00
+Fr. 3'540.05
+Fr. 3'549.95
+Fr. 3'554.00
+Fr. 3'564.00
+Fr. 3'568.05
+Fr. 3'578.00
+Fr. 3'582.05
+Fr. 3'591.95
+Fr. 3'596.00
+Fr. 3'606.00
+Fr. 3'610.05
+Fr. 3'620.00
+Fr. 3'624.05
+Fr. 3'634.00
+Fr. 3'638.10
+Fr. 3'647.95
+Fr. 3'652.05
+Fr. 3'662.05
+Fr. 3'666.10
+Fr. 3'675.95
+Fr. 3'680.05
+Fr. 3'690.00
+Fr. 3'694.10
+Fr. 3'703.95
+Fr. 3'708.05
 
-4,0876%
-4,0943%
-4,0943%
-4,1009%
-4,1009%
-4,1076%
-4,1076%
-4,1142%
-4,1142%
-4,1207%
-4,1207%
-4,1273%
-4,1273%
-4,1338%
-4,1338%
-4,1403%
-4,1403%
-4,1467%
-4,1467%
-4,1532%
-4,1532%
-4,1596%
-4,1596%
-4,1659%
-4,1659%
-4,1723%
-4,1723%
-4,1786%
-4,1786%
-4,1849%
-4,1849%
-4,1911%
-4,1911%
+3.9908%
+3.9977%
+3.9977%
+4.0046%
+4.0046%
+4.0114%
+4.0114%
+4.0182%
+4.0182%
+4.0249%
+4.0249%
+4.0317%
+4.0317%
+4.0384%
+4.0384%
+4.0450%
+4.0450%
+4.0517%
+4.0517%
+4.0583%
+4.0583%
+4.0649%
+4.0649%
+4.0714%
+4.0714%
+4.0780%
+4.0780%
+4.0844%
+4.0844%
+4.0909%
+4.0909%
+4.0973%
+4.0973%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 90'200
-Fr. 90'300
-Fr. 90'400
-Fr. 90'500
 Fr. 90'600
 Fr. 90'700
 Fr. 90'800
@@ -11222,81 +11265,85 @@ Fr. 93'100
 Fr. 93'200
 Fr. 93'300
 Fr. 93'400
+Fr. 93'500
+Fr. 93'600
+Fr. 93'700
+Fr. 93'800
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 5'101.00
-Fr. 5'108.50
-Fr. 5'116.00
-Fr. 5'123.50
-Fr. 5'131.00
-Fr. 5'138.50
-Fr. 5'146.00
-Fr. 5'153.50
-Fr. 5'161.00
-Fr. 5'168.50
-Fr. 5'176.00
-Fr. 5'183.50
-Fr. 5'191.00
-Fr. 5'198.50
-Fr. 5'206.00
-Fr. 5'213.50
-Fr. 5'221.00
-Fr. 5'228.50
-Fr. 5'236.00
-Fr. 5'243.50
-Fr. 5'251.00
-Fr. 5'258.50
-Fr. 5'266.00
-Fr. 5'273.50
-Fr. 5'281.00
-Fr. 5'288.50
-Fr. 5'296.00
-Fr. 5'303.50
-Fr. 5'311.00
-Fr. 5'318.50
-Fr. 5'326.00
-Fr. 5'333.50
-Fr. 5'341.00
+Fr. 5'066.50
+Fr. 5'074.00
+Fr. 5'081.50
+Fr. 5'089.00
+Fr. 5'096.50
+Fr. 5'104.00
+Fr. 5'111.50
+Fr. 5'119.00
+Fr. 5'126.50
+Fr. 5'134.00
+Fr. 5'141.50
+Fr. 5'149.00
+Fr. 5'156.50
+Fr. 5'164.00
+Fr. 5'171.50
+Fr. 5'179.00
+Fr. 5'186.50
+Fr. 5'194.00
+Fr. 5'201.50
+Fr. 5'209.00
+Fr. 5'216.50
+Fr. 5'224.00
+Fr. 5'231.50
+Fr. 5'239.00
+Fr. 5'246.50
+Fr. 5'254.00
+Fr. 5'261.50
+Fr. 5'269.00
+Fr. 5'276.50
+Fr. 5'284.00
+Fr. 5'291.50
+Fr. 5'299.00
+Fr. 5'306.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,6552%
-5,6573%
-5,6593%
-5,6613%
-5,6634%
-5,6654%
-5,6674%
-5,6694%
-5,6714%
-5,6734%
-5,6754%
-5,6774%
-5,6794%
-5,6814%
-5,6834%
-5,6854%
-5,6874%
-5,6893%
-5,6913%
-5,6933%
-5,6952%
-5,6972%
-5,6991%
-5,7011%
-5,7030%
-5,7050%
-5,7069%
-5,7088%
-5,7108%
-5,7127%
-5,7146%
-5,7165%
-5,7184%
+5.5922%
+5.5943%
+5.5964%
+5.5985%
+5.6005%
+5.6026%
+5.6047%
+5.6068%
+5.6089%
+5.6109%
+5.6130%
+5.6150%
+5.6171%
+5.6192%
+5.6212%
+5.6232%
+5.6253%
+5.6273%
+5.6293%
+5.6314%
+5.6334%
+5.6354%
+5.6374%
+5.6394%
+5.6414%
+5.6434%
+5.6454%
+5.6474%
+5.6494%
+5.6513%
+5.6533%
+5.6553%
+5.6572%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -11304,73 +11351,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 3'785.95
-Fr. 3'790.15
-Fr. 3'799.95
-Fr. 3'804.15
-Fr. 3'814.00
-Fr. 3'818.20
-Fr. 3'828.05
-Fr. 3'832.25
-Fr. 3'842.00
-Fr. 3'846.25
-Fr. 3'856.05
-Fr. 3'860.25
-Fr. 3'869.95
-Fr. 3'874.20
-Fr. 3'884.00
-Fr. 3'888.25
-Fr. 3'898.00
-Fr. 3'902.25
-Fr. 3'912.00
-Fr. 3'916.30
-Fr. 3'925.95
-Fr. 3'930.25
-Fr. 3'940.05
-Fr. 3'944.30
-Fr. 3'954.00
-Fr. 3'958.30
-Fr. 3'968.05
-Fr. 3'972.30
-Fr. 3'982.00
-Fr. 3'986.25
-Fr. 3'996.05
-Fr. 4'000.35
-Fr. 4'010.05
+Fr. 3'718.05
+Fr. 3'722.15
+Fr. 3'731.95
+Fr. 3'736.10
+Fr. 3'746.00
+Fr. 3'750.15
+Fr. 3'760.00
+Fr. 3'764.10
+Fr. 3'774.00
+Fr. 3'778.15
+Fr. 3'788.05
+Fr. 3'792.15
+Fr. 3'802.00
+Fr. 3'806.15
+Fr. 3'816.00
+Fr. 3'820.10
+Fr. 3'830.00
+Fr. 3'834.15
+Fr. 3'844.00
+Fr. 3'848.20
+Fr. 3'858.00
+Fr. 3'862.15
+Fr. 3'872.00
+Fr. 3'876.15
+Fr. 3'886.00
+Fr. 3'890.20
+Fr. 3'899.95
+Fr. 3'904.15
+Fr. 3'914.00
+Fr. 3'918.20
+Fr. 3'928.00
+Fr. 3'932.20
+Fr. 3'942.05
 
-4,1973%
-4,1973%
-4,2035%
-4,2035%
-4,2097%
-4,2097%
-4,2159%
-4,2159%
-4,2220%
-4,2220%
-4,2281%
-4,2281%
-4,2341%
-4,2341%
-4,2402%
-4,2402%
-4,2462%
-4,2462%
-4,2522%
-4,2522%
-4,2581%
-4,2581%
-4,2641%
-4,2641%
-4,2700%
-4,2700%
-4,2759%
-4,2759%
-4,2817%
-4,2817%
-4,2876%
-4,2876%
-4,2934%
+4.1038%
+4.1038%
+4.1101%
+4.1101%
+4.1165%
+4.1165%
+4.1228%
+4.1228%
+4.1291%
+4.1291%
+4.1354%
+4.1354%
+4.1416%
+4.1416%
+4.1478%
+4.1478%
+4.1540%
+4.1540%
+4.1602%
+4.1602%
+4.1663%
+4.1663%
+4.1724%
+4.1724%
+4.1785%
+4.1785%
+4.1845%
+4.1845%
+4.1906%
+4.1906%
+4.1966%
+4.1966%
+4.2026%
 
 25
 
@@ -11379,10 +11426,6 @@ Fr. 4'010.05
 Steuerbares
 Einkommen
 
-Fr. 93'500
-Fr. 93'600
-Fr. 93'700
-Fr. 93'800
 Fr. 93'900
 Fr. 94'000
 Fr. 94'100
@@ -11412,83 +11455,89 @@ Fr. 96'400
 Fr. 96'500
 Fr. 96'600
 Fr. 96'700
+Fr. 96'800
+Fr. 96'900
+Fr. 97'000
+Fr. 97'100
 
 26
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 5'348.50
-Fr. 5'356.00
-Fr. 5'363.50
-Fr. 5'371.00
-Fr. 5'378.50
-Fr. 5'386.00
-Fr. 5'393.50
-Fr. 5'401.00
-Fr. 5'408.50
-Fr. 5'416.00
-Fr. 5'423.50
-Fr. 5'431.00
-Fr. 5'438.50
-Fr. 5'446.00
-Fr. 5'453.50
-Fr. 5'461.00
-Fr. 5'468.50
-Fr. 5'476.00
-Fr. 5'483.50
-Fr. 5'491.00
-Fr. 5'498.50
-Fr. 5'506.00
-Fr. 5'513.50
-Fr. 5'521.00
-Fr. 5'528.50
-Fr. 5'536.00
-Fr. 5'543.50
-Fr. 5'551.00
-Fr. 5'558.50
-Fr. 5'566.00
-Fr. 5'573.50
-Fr. 5'581.00
-Fr. 5'588.50
+Fr. 5'314.00
+Fr. 5'321.50
+Fr. 5'329.00
+Fr. 5'336.50
+Fr. 5'344.00
+Fr. 5'351.50
+Fr. 5'359.00
+Fr. 5'366.50
+Fr. 5'374.00
+Fr. 5'381.50
+Fr. 5'389.00
+Fr. 5'396.50
+Fr. 5'404.00
+Fr. 5'411.50
+Fr. 5'419.00
+Fr. 5'426.50
+Fr. 5'434.00
+Fr. 5'441.50
+Fr. 5'449.00
+Fr. 5'456.50
+Fr. 5'464.00
+Fr. 5'471.50
+Fr. 5'479.00
+Fr. 5'486.50
+Fr. 5'494.00
+Fr. 5'501.50
+Fr. 5'509.00
+Fr. 5'516.50
+Fr. 5'524.00
+Fr. 5'531.50
+Fr. 5'539.00
+Fr. 5'546.50
+Fr. 5'554.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,7203%
-5,7222%
-5,7241%
-5,7260%
-5,7279%
-5,7298%
-5,7317%
-5,7335%
-5,7354%
-5,7373%
-5,7392%
-5,7410%
-5,7429%
-5,7447%
-5,7466%
-5,7484%
-5,7503%
-5,7521%
-5,7539%
-5,7558%
-5,7576%
-5,7594%
-5,7612%
-5,7630%
-5,7649%
-5,7667%
-5,7685%
-5,7703%
-5,7721%
-5,7739%
-5,7756%
-5,7774%
-5,7792%
+5.6592%
+5.6612%
+5.6631%
+5.6651%
+5.6670%
+5.6690%
+5.6709%
+5.6728%
+5.6748%
+5.6767%
+5.6786%
+5.6805%
+5.6824%
+5.6843%
+5.6863%
+5.6882%
+5.6901%
+5.6919%
+5.6938%
+5.6957%
+5.6976%
+5.6995%
+5.7014%
+5.7032%
+5.7051%
+5.7070%
+5.7088%
+5.7107%
+5.7125%
+5.7144%
+5.7162%
+5.7180%
+5.7199%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -11496,83 +11545,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 4'014.35
-Fr. 4'023.95
-Fr. 4'028.25
-Fr. 4'038.00
-Fr. 4'042.30
-Fr. 4'051.95
-Fr. 4'056.25
-Fr. 4'065.95
-Fr. 4'070.25
-Fr. 4'079.95
-Fr. 4'084.30
-Fr. 4'094.00
-Fr. 4'098.35
-Fr. 4'107.95
-Fr. 4'112.30
-Fr. 4'121.95
-Fr. 4'126.30
-Fr. 4'135.95
-Fr. 4'140.30
-Fr. 4'150.00
-Fr. 4'154.35
-Fr. 4'163.95
-Fr. 4'168.30
-Fr. 4'178.05
-Fr. 4'182.40
-Fr. 4'192.05
-Fr. 4'196.40
-Fr. 4'205.95
-Fr. 4'210.35
-Fr. 4'220.00
-Fr. 4'224.40
-Fr. 4'234.00
-Fr. 4'238.35
+Fr. 3'946.25
+Fr. 3'956.00
+Fr. 3'960.20
+Fr. 3'969.95
+Fr. 3'974.20
+Fr. 3'983.95
+Fr. 3'988.20
+Fr. 3'998.00
+Fr. 4'002.20
+Fr. 4'012.05
+Fr. 4'016.25
+Fr. 4'026.00
+Fr. 4'030.25
+Fr. 4'040.00
+Fr. 4'044.25
+Fr. 4'054.00
+Fr. 4'058.25
+Fr. 4'067.95
+Fr. 4'072.25
+Fr. 4'082.05
+Fr. 4'086.30
+Fr. 4'096.05
+Fr. 4'100.30
+Fr. 4'109.95
+Fr. 4'114.20
+Fr. 4'124.00
+Fr. 4'128.25
+Fr. 4'137.95
+Fr. 4'142.25
+Fr. 4'152.05
+Fr. 4'156.35
+Fr. 4'165.95
+Fr. 4'170.25
 
-4,2934%
-4,2991%
-4,2991%
-4,3049%
-4,3049%
-4,3106%
-4,3106%
-4,3163%
-4,3163%
-4,3220%
-4,3220%
-4,3277%
-4,3277%
-4,3333%
-4,3333%
-4,3389%
-4,3389%
-4,3445%
-4,3445%
-4,3501%
-4,3501%
-4,3556%
-4,3556%
-4,3612%
-4,3612%
-4,3667%
-4,3667%
-4,3721%
-4,3721%
-4,3776%
-4,3776%
-4,3830%
-4,3830%
+4.2026%
+4.2085%
+4.2085%
+4.2144%
+4.2144%
+4.2203%
+4.2203%
+4.2262%
+4.2262%
+4.2321%
+4.2321%
+4.2379%
+4.2379%
+4.2437%
+4.2437%
+4.2495%
+4.2495%
+4.2552%
+4.2552%
+4.2610%
+4.2610%
+4.2667%
+4.2667%
+4.2723%
+4.2723%
+4.2780%
+4.2780%
+4.2836%
+4.2836%
+4.2893%
+4.2893%
+4.2948%
+4.2948%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 96'800
-Fr. 96'900
-Fr. 97'000
-Fr. 97'100
 Fr. 97'200
 Fr. 97'300
 Fr. 97'400
@@ -11602,81 +11649,85 @@ Fr. 99'700
 Fr. 99'800
 Fr. 99'900
 Fr. 100'000
+Fr. 100'100
+Fr. 100'200
+Fr. 100'300
+Fr. 100'400
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 5'596.00
-Fr. 5'603.50
-Fr. 5'611.00
-Fr. 5'618.50
-Fr. 5'626.00
-Fr. 5'633.50
-Fr. 5'641.00
-Fr. 5'648.50
-Fr. 5'656.00
-Fr. 5'663.50
-Fr. 5'671.00
-Fr. 5'678.50
-Fr. 5'686.00
-Fr. 5'693.50
-Fr. 5'701.00
-Fr. 5'708.50
-Fr. 5'716.00
-Fr. 5'723.50
-Fr. 5'731.00
-Fr. 5'738.50
-Fr. 5'746.00
-Fr. 5'753.50
-Fr. 5'761.00
-Fr. 5'768.50
-Fr. 5'776.00
-Fr. 5'783.50
-Fr. 5'791.00
-Fr. 5'798.50
-Fr. 5'806.00
-Fr. 5'813.50
-Fr. 5'821.00
-Fr. 5'828.50
-Fr. 5'836.00
+Fr. 5'561.50
+Fr. 5'569.00
+Fr. 5'576.50
+Fr. 5'584.00
+Fr. 5'591.50
+Fr. 5'599.00
+Fr. 5'606.50
+Fr. 5'614.00
+Fr. 5'621.50
+Fr. 5'629.00
+Fr. 5'636.50
+Fr. 5'644.00
+Fr. 5'651.50
+Fr. 5'659.00
+Fr. 5'666.50
+Fr. 5'674.00
+Fr. 5'681.50
+Fr. 5'689.00
+Fr. 5'696.50
+Fr. 5'704.00
+Fr. 5'711.50
+Fr. 5'719.00
+Fr. 5'726.50
+Fr. 5'734.00
+Fr. 5'741.50
+Fr. 5'749.00
+Fr. 5'756.50
+Fr. 5'764.00
+Fr. 5'771.50
+Fr. 5'779.00
+Fr. 5'786.50
+Fr. 5'794.00
+Fr. 5'801.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,7810%
-5,7828%
-5,7845%
-5,7863%
-5,7881%
-5,7898%
-5,7916%
-5,7933%
-5,7951%
-5,7968%
-5,7986%
-5,8003%
-5,8020%
-5,8038%
-5,8055%
-5,8072%
-5,8089%
-5,8107%
-5,8124%
-5,8141%
-5,8158%
-5,8175%
-5,8192%
-5,8209%
-5,8226%
-5,8243%
-5,8260%
-5,8276%
-5,8293%
-5,8310%
-5,8327%
-5,8343%
-5,8360%
+5.7217%
+5.7235%
+5.7254%
+5.7272%
+5.7290%
+5.7308%
+5.7326%
+5.7344%
+5.7362%
+5.7380%
+5.7398%
+5.7416%
+5.7434%
+5.7452%
+5.7470%
+5.7487%
+5.7505%
+5.7523%
+5.7540%
+5.7558%
+5.7576%
+5.7593%
+5.7611%
+5.7628%
+5.7646%
+5.7663%
+5.7680%
+5.7698%
+5.7715%
+5.7732%
+5.7750%
+5.7767%
+5.7784%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -11684,73 +11735,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 4'247.95
-Fr. 4'252.35
-Fr. 4'262.00
-Fr. 4'266.40
-Fr. 4'276.00
-Fr. 4'280.40
-Fr. 4'290.00
-Fr. 4'294.40
-Fr. 4'303.95
-Fr. 4'308.35
-Fr. 4'317.95
-Fr. 4'322.40
-Fr. 4'332.00
-Fr. 4'336.40
-Fr. 4'346.05
-Fr. 4'350.45
-Fr. 4'360.00
-Fr. 4'364.45
-Fr. 4'374.00
-Fr. 4'378.45
-Fr. 4'388.00
-Fr. 4'392.45
-Fr. 4'402.05
-Fr. 4'406.50
-Fr. 4'416.00
-Fr. 4'420.45
-Fr. 4'429.95
-Fr. 4'434.40
-Fr. 4'443.95
-Fr. 4'448.40
-Fr. 4'457.95
-Fr. 4'462.45
-Fr. 4'472.00
+Fr. 4'180.00
+Fr. 4'184.30
+Fr. 4'194.05
+Fr. 4'198.35
+Fr. 4'208.00
+Fr. 4'212.35
+Fr. 4'222.05
+Fr. 4'226.35
+Fr. 4'235.95
+Fr. 4'240.25
+Fr. 4'250.00
+Fr. 4'254.35
+Fr. 4'263.95
+Fr. 4'268.30
+Fr. 4'277.95
+Fr. 4'282.30
+Fr. 4'291.95
+Fr. 4'296.30
+Fr. 4'306.00
+Fr. 4'310.35
+Fr. 4'319.95
+Fr. 4'324.30
+Fr. 4'334.05
+Fr. 4'338.40
+Fr. 4'348.05
+Fr. 4'352.40
+Fr. 4'361.95
+Fr. 4'366.35
+Fr. 4'376.00
+Fr. 4'380.40
+Fr. 4'389.95
+Fr. 4'394.35
+Fr. 4'404.05
 
-4,3884%
-4,3884%
-4,3938%
-4,3938%
-4,3992%
-4,3992%
-4,4045%
-4,4045%
-4,4098%
-4,4098%
-4,4151%
-4,4151%
-4,4204%
-4,4204%
-4,4257%
-4,4257%
-4,4309%
-4,4309%
-4,4361%
-4,4361%
-4,4413%
-4,4413%
-4,4465%
-4,4465%
-4,4516%
-4,4516%
-4,4567%
-4,4567%
-4,4618%
-4,4618%
-4,4669%
-4,4669%
-4,4720%
+4.3004%
+4.3004%
+4.3060%
+4.3060%
+4.3115%
+4.3115%
+4.3170%
+4.3170%
+4.3224%
+4.3224%
+4.3279%
+4.3279%
+4.3333%
+4.3333%
+4.3387%
+4.3387%
+4.3441%
+4.3441%
+4.3495%
+4.3495%
+4.3548%
+4.3548%
+4.3602%
+4.3602%
+4.3655%
+4.3655%
+4.3707%
+4.3707%
+4.3760%
+4.3760%
+4.3812%
+4.3812%
+4.3865%
 
 27
 
@@ -11759,10 +11810,6 @@ Fr. 4'472.00
 Steuerbares
 Einkommen
 
-Fr. 100'100
-Fr. 100'200
-Fr. 100'300
-Fr. 100'400
 Fr. 100'500
 Fr. 100'600
 Fr. 100'700
@@ -11792,83 +11839,89 @@ Fr. 103'000
 Fr. 103'100
 Fr. 103'200
 Fr. 103'300
+Fr. 103'400
+Fr. 103'500
+Fr. 103'600
+Fr. 103'700
 
 28
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 5'843.50
-Fr. 5'851.00
-Fr. 5'858.50
-Fr. 5'866.00
-Fr. 5'873.50
-Fr. 5'881.00
-Fr. 5'888.50
-Fr. 5'896.00
-Fr. 5'903.50
-Fr. 5'911.00
-Fr. 5'918.50
-Fr. 5'926.00
-Fr. 5'933.50
-Fr. 5'941.00
-Fr. 5'948.50
-Fr. 5'956.00
-Fr. 5'963.50
-Fr. 5'971.00
-Fr. 5'978.50
-Fr. 5'986.00
-Fr. 5'993.50
-Fr. 6'001.00
-Fr. 6'008.50
-Fr. 6'016.00
-Fr. 6'023.50
-Fr. 6'031.00
-Fr. 6'038.50
-Fr. 6'046.00
-Fr. 6'053.50
-Fr. 6'061.00
-Fr. 6'068.50
-Fr. 6'076.00
-Fr. 6'083.50
+Fr. 5'809.00
+Fr. 5'816.50
+Fr. 5'824.00
+Fr. 5'831.50
+Fr. 5'839.00
+Fr. 5'846.50
+Fr. 5'854.00
+Fr. 5'861.50
+Fr. 5'869.00
+Fr. 5'876.50
+Fr. 5'884.00
+Fr. 5'891.50
+Fr. 5'899.00
+Fr. 5'906.50
+Fr. 5'914.00
+Fr. 5'921.50
+Fr. 5'929.00
+Fr. 5'936.50
+Fr. 5'944.00
+Fr. 5'951.50
+Fr. 5'959.00
+Fr. 5'966.50
+Fr. 5'974.00
+Fr. 5'981.50
+Fr. 5'989.00
+Fr. 5'996.50
+Fr. 6'004.00
+Fr. 6'011.50
+Fr. 6'019.00
+Fr. 6'026.50
+Fr. 6'034.00
+Fr. 6'041.50
+Fr. 6'049.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,8377%
-5,8393%
-5,8410%
-5,8426%
-5,8443%
-5,8459%
-5,8476%
-5,8492%
-5,8508%
-5,8525%
-5,8541%
-5,8557%
-5,8574%
-5,8590%
-5,8606%
-5,8622%
-5,8638%
-5,8654%
-5,8670%
-5,8686%
-5,8702%
-5,8718%
-5,8734%
-5,8750%
-5,8766%
-5,8782%
-5,8797%
-5,8813%
-5,8829%
-5,8845%
-5,8860%
-5,8876%
-5,8892%
+5.7801%
+5.7818%
+5.7835%
+5.7852%
+5.7869%
+5.7886%
+5.7903%
+5.7920%
+5.7937%
+5.7954%
+5.7970%
+5.7987%
+5.8004%
+5.8021%
+5.8037%
+5.8054%
+5.8071%
+5.8087%
+5.8104%
+5.8120%
+5.8137%
+5.8153%
+5.8169%
+5.8186%
+5.8202%
+5.8218%
+5.8235%
+5.8251%
+5.8267%
+5.8283%
+5.8300%
+5.8316%
+5.8332%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -11876,83 +11929,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 4'476.45
-Fr. 4'485.95
-Fr. 4'490.45
-Fr. 4'500.05
-Fr. 4'504.50
-Fr. 4'514.00
-Fr. 4'518.50
-Fr. 4'528.05
-Fr. 4'532.55
-Fr. 4'541.95
-Fr. 4'546.45
-Fr. 4'556.00
-Fr. 4'560.55
-Fr. 4'570.00
-Fr. 4'574.50
-Fr. 4'584.00
-Fr. 4'588.50
-Fr. 4'598.00
-Fr. 4'602.50
-Fr. 4'612.05
-Fr. 4'616.55
-Fr. 4'626.00
-Fr. 4'630.50
-Fr. 4'640.05
-Fr. 4'644.60
-Fr. 4'654.05
-Fr. 4'658.55
-Fr. 4'668.05
-Fr. 4'672.60
-Fr. 4'681.95
-Fr. 4'686.50
-Fr. 4'696.00
-Fr. 4'700.55
+Fr. 4'408.45
+Fr. 4'418.05
+Fr. 4'422.45
+Fr. 4'431.95
+Fr. 4'436.35
+Fr. 4'446.00
+Fr. 4'450.40
+Fr. 4'460.00
+Fr. 4'464.40
+Fr. 4'473.95
+Fr. 4'478.40
+Fr. 4'488.00
+Fr. 4'492.40
+Fr. 4'502.00
+Fr. 4'506.45
+Fr. 4'516.05
+Fr. 4'520.50
+Fr. 4'530.00
+Fr. 4'534.45
+Fr. 4'544.00
+Fr. 4'548.45
+Fr. 4'558.00
+Fr. 4'562.45
+Fr. 4'572.05
+Fr. 4'576.50
+Fr. 4'585.95
+Fr. 4'590.40
+Fr. 4'600.05
+Fr. 4'604.50
+Fr. 4'614.00
+Fr. 4'618.50
+Fr. 4'628.00
+Fr. 4'632.50
 
-4,4720%
-4,4770%
-4,4770%
-4,4821%
-4,4821%
-4,4871%
-4,4871%
-4,4921%
-4,4921%
-4,4970%
-4,4970%
-4,5020%
-4,5020%
-4,5069%
-4,5069%
-4,5118%
-4,5118%
-4,5167%
-4,5167%
-4,5216%
-4,5216%
-4,5264%
-4,5264%
-4,5313%
-4,5313%
-4,5361%
-4,5361%
-4,5409%
-4,5409%
-4,5456%
-4,5456%
-4,5504%
-4,5504%
+4.3865%
+4.3917%
+4.3917%
+4.3968%
+4.3968%
+4.4020%
+4.4020%
+4.4071%
+4.4071%
+4.4122%
+4.4122%
+4.4173%
+4.4173%
+4.4224%
+4.4224%
+4.4275%
+4.4275%
+4.4325%
+4.4325%
+4.4375%
+4.4375%
+4.4425%
+4.4425%
+4.4475%
+4.4475%
+4.4524%
+4.4524%
+4.4574%
+4.4574%
+4.4623%
+4.4623%
+4.4672%
+4.4672%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 103'400
-Fr. 103'500
-Fr. 103'600
-Fr. 103'700
 Fr. 103'800
 Fr. 103'900
 Fr. 104'000
@@ -11982,81 +12033,85 @@ Fr. 106'300
 Fr. 106'400
 Fr. 106'500
 Fr. 106'600
+Fr. 106'700
+Fr. 106'800
+Fr. 106'900
+Fr. 107'000
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 6'091.00
-Fr. 6'098.50
-Fr. 6'106.00
-Fr. 6'113.50
-Fr. 6'121.00
-Fr. 6'128.50
-Fr. 6'136.00
-Fr. 6'143.50
-Fr. 6'151.00
-Fr. 6'158.50
-Fr. 6'166.00
-Fr. 6'173.50
-Fr. 6'181.00
-Fr. 6'188.50
-Fr. 6'196.00
-Fr. 6'203.50
-Fr. 6'211.00
-Fr. 6'218.50
-Fr. 6'226.00
-Fr. 6'233.50
-Fr. 6'241.00
-Fr. 6'248.50
-Fr. 6'256.00
-Fr. 6'263.50
-Fr. 6'271.00
-Fr. 6'278.50
-Fr. 6'286.00
-Fr. 6'293.50
-Fr. 6'301.00
-Fr. 6'308.50
-Fr. 6'316.00
-Fr. 6'323.50
-Fr. 6'331.00
+Fr. 6'056.50
+Fr. 6'064.00
+Fr. 6'071.50
+Fr. 6'079.00
+Fr. 6'086.50
+Fr. 6'094.00
+Fr. 6'101.50
+Fr. 6'109.00
+Fr. 6'116.50
+Fr. 6'124.00
+Fr. 6'131.50
+Fr. 6'139.00
+Fr. 6'146.50
+Fr. 6'154.00
+Fr. 6'161.50
+Fr. 6'169.00
+Fr. 6'176.50
+Fr. 6'184.00
+Fr. 6'191.50
+Fr. 6'199.00
+Fr. 6'206.50
+Fr. 6'214.00
+Fr. 6'221.50
+Fr. 6'229.00
+Fr. 6'236.50
+Fr. 6'244.00
+Fr. 6'251.50
+Fr. 6'259.00
+Fr. 6'266.50
+Fr. 6'274.00
+Fr. 6'281.50
+Fr. 6'289.00
+Fr. 6'296.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,8907%
-5,8923%
-5,8938%
-5,8954%
-5,8969%
-5,8985%
-5,9000%
-5,9015%
-5,9031%
-5,9046%
-5,9061%
-5,9077%
-5,9092%
-5,9107%
-5,9122%
-5,9137%
-5,9152%
-5,9167%
-5,9183%
-5,9198%
-5,9213%
-5,9227%
-5,9242%
-5,9257%
-5,9272%
-5,9287%
-5,9302%
-5,9317%
-5,9331%
-5,9346%
-5,9361%
-5,9376%
-5,9390%
+5.8348%
+5.8364%
+5.8380%
+5.8396%
+5.8412%
+5.8428%
+5.8443%
+5.8459%
+5.8475%
+5.8491%
+5.8507%
+5.8522%
+5.8538%
+5.8554%
+5.8569%
+5.8585%
+5.8601%
+5.8616%
+5.8632%
+5.8647%
+5.8663%
+5.8678%
+5.8693%
+5.8709%
+5.8724%
+5.8739%
+5.8755%
+5.8770%
+5.8785%
+5.8800%
+5.8816%
+5.8831%
+5.8846%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -12064,73 +12119,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 4'709.95
-Fr. 4'714.55
-Fr. 4'723.95
-Fr. 4'728.50
-Fr. 4'737.95
-Fr. 4'742.50
-Fr. 4'751.95
-Fr. 4'756.55
-Fr. 4'766.00
-Fr. 4'770.60
-Fr. 4'779.95
-Fr. 4'784.55
-Fr. 4'794.05
-Fr. 4'798.60
-Fr. 4'808.00
-Fr. 4'812.60
-Fr. 4'822.00
-Fr. 4'826.60
-Fr. 4'836.05
-Fr. 4'840.65
-Fr. 4'850.00
-Fr. 4'854.60
-Fr. 4'864.05
-Fr. 4'868.65
-Fr. 4'878.00
-Fr. 4'882.65
-Fr. 4'892.00
-Fr. 4'896.60
-Fr. 4'906.00
-Fr. 4'910.65
-Fr. 4'920.05
-Fr. 4'924.65
-Fr. 4'934.00
+Fr. 4'642.05
+Fr. 4'646.50
+Fr. 4'656.00
+Fr. 4'660.45
+Fr. 4'670.05
+Fr. 4'674.50
+Fr. 4'684.00
+Fr. 4'688.50
+Fr. 4'698.00
+Fr. 4'702.50
+Fr. 4'712.00
+Fr. 4'716.50
+Fr. 4'726.05
+Fr. 4'730.55
+Fr. 4'740.00
+Fr. 4'744.50
+Fr. 4'753.95
+Fr. 4'758.45
+Fr. 4'768.05
+Fr. 4'772.55
+Fr. 4'781.95
+Fr. 4'786.45
+Fr. 4'795.95
+Fr. 4'800.50
+Fr. 4'810.00
+Fr. 4'814.55
+Fr. 4'823.95
+Fr. 4'828.50
+Fr. 4'838.05
+Fr. 4'842.60
+Fr. 4'852.05
+Fr. 4'856.55
+Fr. 4'866.05
 
-4,5551%
-4,5551%
-4,5598%
-4,5598%
-4,5645%
-4,5645%
-4,5692%
-4,5692%
-4,5739%
-4,5739%
-4,5785%
-4,5785%
-4,5832%
-4,5832%
-4,5878%
-4,5878%
-4,5924%
-4,5924%
-4,5970%
-4,5970%
-4,6015%
-4,6015%
-4,6061%
-4,6061%
-4,6106%
-4,6106%
-4,6151%
-4,6151%
-4,6196%
-4,6196%
-4,6241%
-4,6241%
-4,6285%
+4.4721%
+4.4721%
+4.4769%
+4.4769%
+4.4818%
+4.4818%
+4.4866%
+4.4866%
+4.4914%
+4.4914%
+4.4962%
+4.4962%
+4.5010%
+4.5010%
+4.5057%
+4.5057%
+4.5104%
+4.5104%
+4.5152%
+4.5152%
+4.5198%
+4.5198%
+4.5245%
+4.5245%
+4.5292%
+4.5292%
+4.5338%
+4.5338%
+4.5385%
+4.5385%
+4.5431%
+4.5431%
+4.5477%
 
 29
 
@@ -12139,10 +12194,6 @@ Fr. 4'934.00
 Steuerbares
 Einkommen
 
-Fr. 106'700
-Fr. 106'800
-Fr. 106'900
-Fr. 107'000
 Fr. 107'100
 Fr. 107'200
 Fr. 107'300
@@ -12172,83 +12223,89 @@ Fr. 109'600
 Fr. 109'700
 Fr. 109'800
 Fr. 109'900
+Fr. 110'000
+Fr. 110'100
+Fr. 110'200
+Fr. 110'300
 
 30
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 6'338.50
-Fr. 6'346.00
-Fr. 6'353.50
-Fr. 6'361.00
-Fr. 6'368.50
-Fr. 6'376.00
-Fr. 6'383.50
-Fr. 6'391.00
-Fr. 6'398.50
-Fr. 6'406.00
-Fr. 6'413.50
-Fr. 6'421.00
-Fr. 6'428.50
-Fr. 6'436.00
-Fr. 6'443.50
-Fr. 6'451.00
-Fr. 6'458.50
-Fr. 6'466.00
-Fr. 6'473.50
-Fr. 6'481.00
-Fr. 6'488.50
-Fr. 6'496.00
-Fr. 6'503.50
-Fr. 6'511.00
-Fr. 6'518.50
-Fr. 6'526.00
-Fr. 6'533.50
-Fr. 6'541.00
-Fr. 6'548.50
-Fr. 6'556.00
-Fr. 6'563.50
-Fr. 6'571.00
-Fr. 6'578.50
+Fr. 6'304.00
+Fr. 6'311.50
+Fr. 6'319.00
+Fr. 6'326.50
+Fr. 6'334.00
+Fr. 6'341.50
+Fr. 6'349.00
+Fr. 6'356.50
+Fr. 6'364.00
+Fr. 6'371.50
+Fr. 6'379.00
+Fr. 6'386.50
+Fr. 6'394.00
+Fr. 6'401.50
+Fr. 6'409.00
+Fr. 6'416.50
+Fr. 6'424.00
+Fr. 6'431.50
+Fr. 6'439.00
+Fr. 6'446.50
+Fr. 6'454.00
+Fr. 6'461.50
+Fr. 6'469.00
+Fr. 6'476.50
+Fr. 6'484.00
+Fr. 6'491.50
+Fr. 6'499.00
+Fr. 6'506.50
+Fr. 6'514.00
+Fr. 6'521.50
+Fr. 6'529.00
+Fr. 6'536.50
+Fr. 6'544.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,9405%
-5,9419%
-5,9434%
-5,9449%
-5,9463%
-5,9478%
-5,9492%
-5,9507%
-5,9521%
-5,9535%
-5,9550%
-5,9564%
-5,9578%
-5,9593%
-5,9607%
-5,9621%
-5,9635%
-5,9649%
-5,9664%
-5,9678%
-5,9692%
-5,9706%
-5,9720%
-5,9734%
-5,9748%
-5,9762%
-5,9776%
-5,9790%
-5,9804%
-5,9818%
-5,9831%
-5,9845%
-5,9859%
+5.8861%
+5.8876%
+5.8891%
+5.8906%
+5.8921%
+5.8936%
+5.8951%
+5.8966%
+5.8981%
+5.8995%
+5.9010%
+5.9025%
+5.9040%
+5.9054%
+5.9069%
+5.9084%
+5.9098%
+5.9113%
+5.9128%
+5.9142%
+5.9157%
+5.9171%
+5.9186%
+5.9200%
+5.9215%
+5.9229%
+5.9243%
+5.9258%
+5.9272%
+5.9286%
+5.9301%
+5.9315%
+5.9329%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -12256,83 +12313,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 4'938.60
-Fr. 4'948.05
-Fr. 4'952.70
-Fr. 4'962.00
-Fr. 4'966.65
-Fr. 4'976.00
-Fr. 4'980.65
-Fr. 4'990.00
-Fr. 4'994.65
-Fr. 5'004.05
-Fr. 5'008.70
-Fr. 5'018.00
-Fr. 5'022.65
-Fr. 5'032.05
-Fr. 5'036.70
-Fr. 5'046.00
-Fr. 5'050.70
-Fr. 5'060.00
-Fr. 5'064.65
-Fr. 5'074.00
-Fr. 5'078.70
-Fr. 5'088.05
-Fr. 5'092.70
-Fr. 5'101.95
-Fr. 5'106.65
-Fr. 5'116.00
-Fr. 5'120.70
-Fr. 5'130.00
-Fr. 5'134.65
-Fr. 5'143.95
-Fr. 5'148.65
-Fr. 5'157.95
-Fr. 5'162.65
+Fr. 4'870.60
+Fr. 4'879.95
+Fr. 4'884.50
+Fr. 4'894.00
+Fr. 4'898.55
+Fr. 4'907.95
+Fr. 4'912.50
+Fr. 4'922.05
+Fr. 4'926.60
+Fr. 4'936.05
+Fr. 4'940.60
+Fr. 4'950.05
+Fr. 4'954.60
+Fr. 4'963.95
+Fr. 4'968.55
+Fr. 4'978.00
+Fr. 4'982.60
+Fr. 4'991.95
+Fr. 4'996.55
+Fr. 5'006.05
+Fr. 5'010.65
+Fr. 5'020.05
+Fr. 5'024.65
+Fr. 5'034.05
+Fr. 5'038.65
+Fr. 5'047.95
+Fr. 5'052.55
+Fr. 5'062.00
+Fr. 5'066.60
+Fr. 5'075.95
+Fr. 5'080.55
+Fr. 5'090.05
+Fr. 5'094.65
 
-4,6285%
-4,6330%
-4,6330%
-4,6374%
-4,6374%
-4,6418%
-4,6418%
-4,6462%
-4,6462%
-4,6506%
-4,6506%
-4,6549%
-4,6549%
-4,6593%
-4,6593%
-4,6636%
-4,6636%
-4,6679%
-4,6679%
-4,6722%
-4,6722%
-4,6765%
-4,6765%
-4,6807%
-4,6807%
-4,6850%
-4,6850%
-4,6892%
-4,6892%
-4,6934%
-4,6934%
-4,6976%
-4,6976%
+4.5477%
+4.5522%
+4.5522%
+4.5568%
+4.5568%
+4.5613%
+4.5613%
+4.5659%
+4.5659%
+4.5704%
+4.5704%
+4.5749%
+4.5749%
+4.5793%
+4.5793%
+4.5838%
+4.5838%
+4.5882%
+4.5882%
+4.5927%
+4.5927%
+4.5971%
+4.5971%
+4.6015%
+4.6015%
+4.6058%
+4.6058%
+4.6102%
+4.6102%
+4.6145%
+4.6145%
+4.6189%
+4.6189%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 110'000
-Fr. 110'100
-Fr. 110'200
-Fr. 110'300
 Fr. 110'400
 Fr. 110'500
 Fr. 110'600
@@ -12362,81 +12417,85 @@ Fr. 112'900
 Fr. 113'000
 Fr. 113'100
 Fr. 113'200
+Fr. 113'300
+Fr. 113'400
+Fr. 113'500
+Fr. 113'600
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 6'586.00
-Fr. 6'593.50
-Fr. 6'601.00
-Fr. 6'608.50
-Fr. 6'616.00
-Fr. 6'623.50
-Fr. 6'631.00
-Fr. 6'638.50
-Fr. 6'646.00
-Fr. 6'653.50
-Fr. 6'661.00
-Fr. 6'668.50
-Fr. 6'676.00
-Fr. 6'683.50
-Fr. 6'691.00
-Fr. 6'698.50
-Fr. 6'706.00
-Fr. 6'713.50
-Fr. 6'721.00
-Fr. 6'728.50
-Fr. 6'736.00
-Fr. 6'743.50
-Fr. 6'751.00
-Fr. 6'758.50
-Fr. 6'766.00
-Fr. 6'773.50
-Fr. 6'781.00
-Fr. 6'788.50
-Fr. 6'796.00
-Fr. 6'803.50
-Fr. 6'811.00
-Fr. 6'818.50
-Fr. 6'826.00
+Fr. 6'551.50
+Fr. 6'559.00
+Fr. 6'566.50
+Fr. 6'574.00
+Fr. 6'581.50
+Fr. 6'589.00
+Fr. 6'596.50
+Fr. 6'604.00
+Fr. 6'611.50
+Fr. 6'619.00
+Fr. 6'626.50
+Fr. 6'634.00
+Fr. 6'641.50
+Fr. 6'649.00
+Fr. 6'656.50
+Fr. 6'664.00
+Fr. 6'671.50
+Fr. 6'679.00
+Fr. 6'686.50
+Fr. 6'694.00
+Fr. 6'701.50
+Fr. 6'709.00
+Fr. 6'716.50
+Fr. 6'724.00
+Fr. 6'731.50
+Fr. 6'739.00
+Fr. 6'746.50
+Fr. 6'754.00
+Fr. 6'761.50
+Fr. 6'769.00
+Fr. 6'776.50
+Fr. 6'784.00
+Fr. 6'791.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-5,9873%
-5,9886%
-5,9900%
-5,9914%
-5,9928%
-5,9941%
-5,9955%
-5,9968%
-5,9982%
-5,9995%
-6,0009%
-6,0023%
-6,0036%
-6,0049%
-6,0063%
-6,0076%
-6,0090%
-6,0103%
-6,0116%
-6,0130%
-6,0143%
-6,0156%
-6,0169%
-6,0183%
-6,0196%
-6,0209%
-6,0222%
-6,0235%
-6,0248%
-6,0261%
-6,0274%
-6,0287%
-6,0300%
+5.9343%
+5.9357%
+5.9372%
+5.9386%
+5.9400%
+5.9414%
+5.9428%
+5.9442%
+5.9456%
+5.9470%
+5.9484%
+5.9498%
+5.9512%
+5.9526%
+5.9539%
+5.9553%
+5.9567%
+5.9581%
+5.9594%
+5.9608%
+5.9622%
+5.9636%
+5.9649%
+5.9663%
+5.9676%
+5.9690%
+5.9704%
+5.9717%
+5.9731%
+5.9744%
+5.9757%
+5.9771%
+5.9784%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -12444,73 +12503,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 5'172.00
-Fr. 5'176.70
-Fr. 5'186.00
-Fr. 5'190.70
-Fr. 5'199.95
-Fr. 5'204.65
-Fr. 5'214.00
-Fr. 5'218.75
-Fr. 5'228.00
-Fr. 5'232.70
-Fr. 5'242.00
-Fr. 5'246.70
-Fr. 5'256.00
-Fr. 5'260.70
-Fr. 5'270.00
-Fr. 5'274.75
-Fr. 5'284.05
-Fr. 5'288.75
-Fr. 5'298.00
-Fr. 5'302.70
-Fr. 5'312.05
-Fr. 5'316.80
-Fr. 5'326.00
-Fr. 5'330.75
-Fr. 5'340.00
-Fr. 5'344.75
-Fr. 5'354.00
-Fr. 5'358.75
-Fr. 5'368.05
-Fr. 5'372.80
-Fr. 5'381.95
-Fr. 5'386.75
-Fr. 5'396.00
+Fr. 5'104.00
+Fr. 5'108.65
+Fr. 5'118.00
+Fr. 5'122.65
+Fr. 5'132.05
+Fr. 5'136.65
+Fr. 5'145.95
+Fr. 5'150.60
+Fr. 5'160.00
+Fr. 5'164.65
+Fr. 5'173.95
+Fr. 5'178.60
+Fr. 5'187.95
+Fr. 5'192.60
+Fr. 5'202.05
+Fr. 5'206.70
+Fr. 5'215.95
+Fr. 5'220.60
+Fr. 5'230.00
+Fr. 5'234.65
+Fr. 5'244.00
+Fr. 5'248.70
+Fr. 5'257.95
+Fr. 5'262.65
+Fr. 5'272.05
+Fr. 5'276.70
+Fr. 5'286.05
+Fr. 5'290.70
+Fr. 5'300.00
+Fr. 5'304.70
+Fr. 5'314.05
+Fr. 5'318.70
+Fr. 5'327.95
 
-4,7018%
-4,7018%
-4,7060%
-4,7060%
-4,7101%
-4,7101%
-4,7143%
-4,7143%
-4,7184%
-4,7184%
-4,7225%
-4,7225%
-4,7266%
-4,7266%
-4,7307%
-4,7307%
-4,7348%
-4,7348%
-4,7388%
-4,7388%
-4,7429%
-4,7429%
-4,7469%
-4,7469%
-4,7509%
-4,7509%
-4,7549%
-4,7549%
-4,7589%
-4,7589%
-4,7628%
-4,7628%
-4,7668%
+4.6232%
+4.6232%
+4.6275%
+4.6275%
+4.6318%
+4.6318%
+4.6360%
+4.6360%
+4.6403%
+4.6403%
+4.6445%
+4.6445%
+4.6487%
+4.6487%
+4.6530%
+4.6530%
+4.6571%
+4.6571%
+4.6613%
+4.6613%
+4.6655%
+4.6655%
+4.6696%
+4.6696%
+4.6738%
+4.6738%
+4.6779%
+4.6779%
+4.6820%
+4.6820%
+4.6861%
+4.6861%
+4.6901%
 
 31
 
@@ -12519,10 +12578,6 @@ Fr. 5'396.00
 Steuerbares
 Einkommen
 
-Fr. 113'300
-Fr. 113'400
-Fr. 113'500
-Fr. 113'600
 Fr. 113'700
 Fr. 113'800
 Fr. 113'900
@@ -12552,83 +12607,89 @@ Fr. 116'200
 Fr. 116'300
 Fr. 116'400
 Fr. 116'500
+Fr. 116'600
+Fr. 116'700
+Fr. 116'800
+Fr. 116'900
 
 32
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 6'833.50
-Fr. 6'841.00
-Fr. 6'848.50
-Fr. 6'856.00
-Fr. 6'863.50
-Fr. 6'871.00
-Fr. 6'878.50
-Fr. 6'886.00
-Fr. 6'893.50
-Fr. 6'901.00
-Fr. 6'908.50
-Fr. 6'916.00
-Fr. 6'923.50
-Fr. 6'931.00
-Fr. 6'938.50
-Fr. 6'946.00
-Fr. 6'953.50
-Fr. 6'961.00
-Fr. 6'968.50
-Fr. 6'976.00
-Fr. 6'983.50
-Fr. 6'991.00
-Fr. 6'998.50
-Fr. 7'006.00
-Fr. 7'013.50
-Fr. 7'021.00
-Fr. 7'028.50
-Fr. 7'036.00
-Fr. 7'043.50
-Fr. 7'051.00
-Fr. 7'058.50
-Fr. 7'066.00
-Fr. 7'073.50
+Fr. 6'799.00
+Fr. 6'806.50
+Fr. 6'814.00
+Fr. 6'821.50
+Fr. 6'829.00
+Fr. 6'836.50
+Fr. 6'844.00
+Fr. 6'851.50
+Fr. 6'859.00
+Fr. 6'866.50
+Fr. 6'874.00
+Fr. 6'881.50
+Fr. 6'889.00
+Fr. 6'896.50
+Fr. 6'904.00
+Fr. 6'911.50
+Fr. 6'919.00
+Fr. 6'926.50
+Fr. 6'934.00
+Fr. 6'941.50
+Fr. 6'949.00
+Fr. 6'956.50
+Fr. 6'964.00
+Fr. 6'971.50
+Fr. 6'979.00
+Fr. 6'986.50
+Fr. 6'994.00
+Fr. 7'001.50
+Fr. 7'009.00
+Fr. 7'016.50
+Fr. 7'024.00
+Fr. 7'031.50
+Fr. 7'039.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,0313%
-6,0326%
-6,0339%
-6,0352%
-6,0365%
-6,0378%
-6,0391%
-6,0404%
-6,0416%
-6,0429%
-6,0442%
-6,0455%
-6,0467%
-6,0480%
-6,0493%
-6,0505%
-6,0518%
-6,0530%
-6,0543%
-6,0556%
-6,0568%
-6,0581%
-6,0593%
-6,0606%
-6,0618%
-6,0630%
-6,0643%
-6,0655%
-6,0668%
-6,0680%
-6,0692%
-6,0704%
-6,0717%
+5.9798%
+5.9811%
+5.9824%
+5.9838%
+5.9851%
+5.9864%
+5.9878%
+5.9891%
+5.9904%
+5.9917%
+5.9930%
+5.9943%
+5.9956%
+5.9970%
+5.9983%
+5.9996%
+6.0009%
+6.0022%
+6.0035%
+6.0048%
+6.0061%
+6.0073%
+6.0086%
+6.0099%
+6.0112%
+6.0125%
+6.0138%
+6.0150%
+6.0163%
+6.0176%
+6.0189%
+6.0201%
+6.0214%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -12636,83 +12697,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 5'400.80
-Fr. 5'409.95
-Fr. 5'414.75
-Fr. 5'423.95
-Fr. 5'428.70
-Fr. 5'438.05
-Fr. 5'442.85
-Fr. 5'452.05
-Fr. 5'456.85
-Fr. 5'465.95
-Fr. 5'470.75
-Fr. 5'480.00
-Fr. 5'484.80
-Fr. 5'494.05
-Fr. 5'498.85
-Fr. 5'508.00
-Fr. 5'512.80
-Fr. 5'521.95
-Fr. 5'526.75
-Fr. 5'536.05
-Fr. 5'540.85
-Fr. 5'550.05
-Fr. 5'554.85
-Fr. 5'563.95
-Fr. 5'568.75
-Fr. 5'577.95
-Fr. 5'582.80
-Fr. 5'592.00
-Fr. 5'596.85
-Fr. 5'605.95
-Fr. 5'610.80
-Fr. 5'620.00
-Fr. 5'624.85
+Fr. 5'332.65
+Fr. 5'342.00
+Fr. 5'346.70
+Fr. 5'355.95
+Fr. 5'360.65
+Fr. 5'370.05
+Fr. 5'374.75
+Fr. 5'384.00
+Fr. 5'388.70
+Fr. 5'398.00
+Fr. 5'402.70
+Fr. 5'412.00
+Fr. 5'416.75
+Fr. 5'426.05
+Fr. 5'430.75
+Fr. 5'439.95
+Fr. 5'444.70
+Fr. 5'454.05
+Fr. 5'458.75
+Fr. 5'468.00
+Fr. 5'472.75
+Fr. 5'481.95
+Fr. 5'486.70
+Fr. 5'495.95
+Fr. 5'500.70
+Fr. 5'509.95
+Fr. 5'514.70
+Fr. 5'524.00
+Fr. 5'528.75
+Fr. 5'538.05
+Fr. 5'542.80
+Fr. 5'551.95
+Fr. 5'556.70
 
-4,7668%
-4,7707%
-4,7707%
-4,7746%
-4,7746%
-4,7786%
-4,7786%
-4,7825%
-4,7825%
-4,7863%
-4,7863%
-4,7902%
-4,7902%
-4,7941%
-4,7941%
-4,7979%
-4,7979%
-4,8017%
-4,8017%
-4,8056%
-4,8056%
-4,8094%
-4,8094%
-4,8131%
-4,8131%
-4,8169%
-4,8169%
-4,8207%
-4,8207%
-4,8244%
-4,8244%
-4,8282%
-4,8282%
+4.6901%
+4.6942%
+4.6942%
+4.6982%
+4.6982%
+4.7023%
+4.7023%
+4.7063%
+4.7063%
+4.7103%
+4.7103%
+4.7143%
+4.7143%
+4.7183%
+4.7183%
+4.7222%
+4.7222%
+4.7262%
+4.7262%
+4.7301%
+4.7301%
+4.7340%
+4.7340%
+4.7379%
+4.7379%
+4.7418%
+4.7418%
+4.7457%
+4.7457%
+4.7496%
+4.7496%
+4.7534%
+4.7534%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 116'600
-Fr. 116'700
-Fr. 116'800
-Fr. 116'900
 Fr. 117'000
 Fr. 117'100
 Fr. 117'200
@@ -12742,81 +12801,85 @@ Fr. 119'500
 Fr. 119'600
 Fr. 119'700
 Fr. 119'800
+Fr. 119'900
+Fr. 120'000
+Fr. 120'100
+Fr. 120'200
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 7'081.00
-Fr. 7'088.50
-Fr. 7'096.00
-Fr. 7'103.50
-Fr. 7'111.00
-Fr. 7'118.50
-Fr. 7'126.00
-Fr. 7'133.50
-Fr. 7'141.00
-Fr. 7'148.50
-Fr. 7'156.00
-Fr. 7'163.50
-Fr. 7'171.00
-Fr. 7'178.50
-Fr. 7'186.00
-Fr. 7'193.50
-Fr. 7'201.00
-Fr. 7'208.50
-Fr. 7'216.00
-Fr. 7'223.50
-Fr. 7'231.00
-Fr. 7'238.50
-Fr. 7'246.00
-Fr. 7'253.50
-Fr. 7'261.00
-Fr. 7'268.50
-Fr. 7'276.00
-Fr. 7'283.50
-Fr. 7'291.00
-Fr. 7'298.50
-Fr. 7'306.00
-Fr. 7'313.50
-Fr. 7'321.00
+Fr. 7'046.50
+Fr. 7'054.00
+Fr. 7'061.50
+Fr. 7'069.00
+Fr. 7'076.50
+Fr. 7'084.00
+Fr. 7'091.50
+Fr. 7'099.00
+Fr. 7'106.50
+Fr. 7'114.00
+Fr. 7'121.50
+Fr. 7'129.00
+Fr. 7'136.50
+Fr. 7'144.00
+Fr. 7'151.50
+Fr. 7'159.00
+Fr. 7'166.50
+Fr. 7'174.00
+Fr. 7'181.50
+Fr. 7'189.00
+Fr. 7'196.50
+Fr. 7'204.00
+Fr. 7'211.50
+Fr. 7'219.00
+Fr. 7'226.50
+Fr. 7'234.00
+Fr. 7'241.50
+Fr. 7'249.00
+Fr. 7'256.50
+Fr. 7'264.00
+Fr. 7'271.50
+Fr. 7'279.00
+Fr. 7'286.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,0729%
-6,0741%
-6,0753%
-6,0766%
-6,0778%
-6,0790%
-6,0802%
-6,0814%
-6,0826%
-6,0838%
-6,0850%
-6,0862%
-6,0874%
-6,0886%
-6,0898%
-6,0910%
-6,0922%
-6,0934%
-6,0946%
-6,0958%
-6,0970%
-6,0981%
-6,0993%
-6,1005%
-6,1017%
-6,1029%
-6,1040%
-6,1052%
-6,1064%
-6,1075%
-6,1087%
-6,1099%
-6,1110%
+6.0226%
+6.0239%
+6.0252%
+6.0264%
+6.0277%
+6.0289%
+6.0302%
+6.0314%
+6.0327%
+6.0339%
+6.0352%
+6.0364%
+6.0376%
+6.0389%
+6.0401%
+6.0414%
+6.0426%
+6.0438%
+6.0450%
+6.0463%
+6.0475%
+6.0487%
+6.0499%
+6.0511%
+6.0523%
+6.0536%
+6.0548%
+6.0560%
+6.0572%
+6.0584%
+6.0596%
+6.0608%
+6.0620%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -12824,73 +12887,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 5'634.00
-Fr. 5'638.85
-Fr. 5'648.00
-Fr. 5'652.80
-Fr. 5'662.00
-Fr. 5'666.80
-Fr. 5'676.00
-Fr. 5'680.85
-Fr. 5'690.05
-Fr. 5'694.85
-Fr. 5'703.95
-Fr. 5'708.80
-Fr. 5'718.00
-Fr. 5'722.85
-Fr. 5'731.95
-Fr. 5'736.85
-Fr. 5'746.05
-Fr. 5'750.90
-Fr. 5'760.05
-Fr. 5'764.90
-Fr. 5'774.05
-Fr. 5'778.90
-Fr. 5'788.05
-Fr. 5'792.95
-Fr. 5'801.95
-Fr. 5'806.85
-Fr. 5'816.00
-Fr. 5'820.90
-Fr. 5'829.95
-Fr. 5'834.85
-Fr. 5'844.00
-Fr. 5'848.90
-Fr. 5'858.00
+Fr. 5'566.05
+Fr. 5'570.80
+Fr. 5'580.00
+Fr. 5'584.75
+Fr. 5'594.00
+Fr. 5'598.75
+Fr. 5'608.00
+Fr. 5'612.75
+Fr. 5'622.00
+Fr. 5'626.80
+Fr. 5'636.05
+Fr. 5'640.80
+Fr. 5'649.95
+Fr. 5'654.75
+Fr. 5'664.00
+Fr. 5'668.80
+Fr. 5'678.00
+Fr. 5'682.75
+Fr. 5'691.95
+Fr. 5'696.75
+Fr. 5'706.05
+Fr. 5'710.85
+Fr. 5'720.05
+Fr. 5'724.85
+Fr. 5'733.95
+Fr. 5'738.75
+Fr. 5'748.00
+Fr. 5'752.80
+Fr. 5'762.00
+Fr. 5'766.85
+Fr. 5'775.95
+Fr. 5'780.75
+Fr. 5'790.05
 
-4,8319%
-4,8319%
-4,8356%
-4,8356%
-4,8393%
-4,8393%
-4,8430%
-4,8430%
-4,8467%
-4,8467%
-4,8503%
-4,8503%
-4,8540%
-4,8540%
-4,8576%
-4,8576%
-4,8613%
-4,8613%
-4,8649%
-4,8649%
-4,8685%
-4,8685%
-4,8721%
-4,8721%
-4,8756%
-4,8756%
-4,8792%
-4,8792%
-4,8827%
-4,8827%
-4,8863%
-4,8863%
-4,8898%
+4.7573%
+4.7573%
+4.7611%
+4.7611%
+4.7649%
+4.7649%
+4.7687%
+4.7687%
+4.7725%
+4.7725%
+4.7763%
+4.7763%
+4.7800%
+4.7800%
+4.7838%
+4.7838%
+4.7875%
+4.7875%
+4.7912%
+4.7912%
+4.7950%
+4.7950%
+4.7987%
+4.7987%
+4.8023%
+4.8023%
+4.8060%
+4.8060%
+4.8097%
+4.8097%
+4.8133%
+4.8133%
+4.8170%
 
 33
 
@@ -12899,10 +12962,6 @@ Fr. 5'858.00
 Steuerbares
 Einkommen
 
-Fr. 119'900
-Fr. 120'000
-Fr. 120'100
-Fr. 120'200
 Fr. 120'300
 Fr. 120'400
 Fr. 120'500
@@ -12932,83 +12991,89 @@ Fr. 122'800
 Fr. 122'900
 Fr. 123'000
 Fr. 123'100
+Fr. 123'200
+Fr. 123'300
+Fr. 123'400
+Fr. 123'500
 
 34
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 7'328.50
-Fr. 7'336.00
-Fr. 7'343.50
-Fr. 7'351.00
-Fr. 7'358.50
-Fr. 7'366.00
-Fr. 7'373.50
-Fr. 7'381.00
-Fr. 7'388.50
-Fr. 7'396.00
-Fr. 7'403.50
-Fr. 7'411.00
-Fr. 7'418.50
-Fr. 7'426.00
-Fr. 7'433.50
-Fr. 7'441.00
-Fr. 7'448.50
-Fr. 7'456.00
-Fr. 7'463.50
-Fr. 7'471.00
-Fr. 7'478.50
-Fr. 7'486.00
-Fr. 7'493.50
-Fr. 7'501.00
-Fr. 7'508.50
-Fr. 7'516.00
-Fr. 7'523.50
-Fr. 7'531.00
-Fr. 7'538.50
-Fr. 7'546.00
-Fr. 7'553.50
-Fr. 7'561.00
-Fr. 7'568.50
+Fr. 7'294.00
+Fr. 7'301.50
+Fr. 7'309.00
+Fr. 7'316.50
+Fr. 7'324.00
+Fr. 7'331.50
+Fr. 7'339.00
+Fr. 7'346.50
+Fr. 7'354.00
+Fr. 7'361.50
+Fr. 7'369.00
+Fr. 7'376.50
+Fr. 7'384.00
+Fr. 7'391.50
+Fr. 7'399.00
+Fr. 7'406.50
+Fr. 7'414.00
+Fr. 7'421.50
+Fr. 7'429.00
+Fr. 7'436.50
+Fr. 7'444.00
+Fr. 7'451.50
+Fr. 7'459.00
+Fr. 7'466.50
+Fr. 7'474.00
+Fr. 7'481.50
+Fr. 7'489.00
+Fr. 7'496.50
+Fr. 7'504.00
+Fr. 7'511.50
+Fr. 7'519.00
+Fr. 7'526.50
+Fr. 7'534.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,1122%
-6,1133%
-6,1145%
-6,1156%
-6,1168%
-6,1179%
-6,1191%
-6,1202%
-6,1214%
-6,1225%
-6,1237%
-6,1248%
-6,1259%
-6,1271%
-6,1282%
-6,1293%
-6,1305%
-6,1316%
-6,1327%
-6,1338%
-6,1349%
-6,1361%
-6,1372%
-6,1383%
-6,1394%
-6,1405%
-6,1416%
-6,1427%
-6,1438%
-6,1450%
-6,1461%
-6,1472%
-6,1483%
+6.0632%
+6.0644%
+6.0656%
+6.0667%
+6.0679%
+6.0691%
+6.0703%
+6.0715%
+6.0727%
+6.0738%
+6.0750%
+6.0762%
+6.0774%
+6.0785%
+6.0797%
+6.0809%
+6.0820%
+6.0832%
+6.0844%
+6.0855%
+6.0867%
+6.0878%
+6.0890%
+6.0901%
+6.0913%
+6.0924%
+6.0936%
+6.0947%
+6.0959%
+6.0970%
+6.0981%
+6.0993%
+6.1004%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -13016,83 +13081,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 5'862.85
-Fr. 5'871.95
-Fr. 5'876.85
-Fr. 5'885.95
-Fr. 5'890.85
-Fr. 5'899.95
-Fr. 5'904.85
-Fr. 5'914.00
-Fr. 5'918.90
-Fr. 5'928.00
-Fr. 5'932.95
-Fr. 5'941.95
-Fr. 5'946.85
-Fr. 5'956.00
-Fr. 5'960.90
-Fr. 5'969.95
-Fr. 5'974.90
-Fr. 5'984.05
-Fr. 5'989.00
-Fr. 5'998.05
-Fr. 6'002.95
-Fr. 6'012.05
-Fr. 6'016.95
-Fr. 6'026.05
-Fr. 6'031.00
-Fr. 6'039.95
-Fr. 6'044.90
-Fr. 6'054.00
-Fr. 6'058.95
-Fr. 6'068.05
-Fr. 6'073.00
-Fr. 6'082.00
-Fr. 6'086.95
+Fr. 5'794.85
+Fr. 5'804.00
+Fr. 5'808.80
+Fr. 5'818.00
+Fr. 5'822.80
+Fr. 5'832.00
+Fr. 5'836.80
+Fr. 5'846.00
+Fr. 5'850.85
+Fr. 5'860.00
+Fr. 5'864.85
+Fr. 5'874.05
+Fr. 5'878.90
+Fr. 5'888.00
+Fr. 5'892.85
+Fr. 5'901.95
+Fr. 5'906.80
+Fr. 5'916.00
+Fr. 5'920.85
+Fr. 5'930.00
+Fr. 5'934.85
+Fr. 5'944.00
+Fr. 5'948.85
+Fr. 5'958.00
+Fr. 5'962.85
+Fr. 5'972.00
+Fr. 5'976.85
+Fr. 5'986.05
+Fr. 5'990.90
+Fr. 5'999.95
+Fr. 6'004.85
+Fr. 6'014.00
+Fr. 6'018.90
 
-4,8898%
-4,8933%
-4,8933%
-4,8968%
-4,8968%
-4,9003%
-4,9003%
-4,9038%
-4,9038%
-4,9073%
-4,9073%
-4,9107%
-4,9107%
-4,9142%
-4,9142%
-4,9176%
-4,9176%
-4,9211%
-4,9211%
-4,9245%
-4,9245%
-4,9279%
-4,9279%
-4,9313%
-4,9313%
-4,9346%
-4,9346%
-4,9380%
-4,9380%
-4,9414%
-4,9414%
-4,9447%
-4,9447%
+4.8170%
+4.8206%
+4.8206%
+4.8242%
+4.8242%
+4.8278%
+4.8278%
+4.8314%
+4.8314%
+4.8350%
+4.8350%
+4.8386%
+4.8386%
+4.8421%
+4.8421%
+4.8456%
+4.8456%
+4.8492%
+4.8492%
+4.8527%
+4.8527%
+4.8562%
+4.8562%
+4.8597%
+4.8597%
+4.8632%
+4.8632%
+4.8667%
+4.8667%
+4.8701%
+4.8701%
+4.8736%
+4.8736%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 123'200
-Fr. 123'300
-Fr. 123'400
-Fr. 123'500
 Fr. 123'600
 Fr. 123'700
 Fr. 123'800
@@ -13122,81 +13185,85 @@ Fr. 126'100
 Fr. 126'200
 Fr. 126'300
 Fr. 126'400
+Fr. 126'500
+Fr. 126'600
+Fr. 126'700
+Fr. 126'800
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 7'576.00
-Fr. 7'583.50
-Fr. 7'591.00
-Fr. 7'598.50
-Fr. 7'606.00
-Fr. 7'613.50
-Fr. 7'621.00
-Fr. 7'628.50
-Fr. 7'636.00
-Fr. 7'643.50
-Fr. 7'651.00
-Fr. 7'658.50
-Fr. 7'666.00
-Fr. 7'673.50
-Fr. 7'681.00
-Fr. 7'688.50
-Fr. 7'696.00
-Fr. 7'703.50
-Fr. 7'711.00
-Fr. 7'718.50
-Fr. 7'726.00
-Fr. 7'733.50
-Fr. 7'741.00
-Fr. 7'748.50
-Fr. 7'756.00
-Fr. 7'763.50
-Fr. 7'771.00
-Fr. 7'778.50
-Fr. 7'786.00
-Fr. 7'793.50
-Fr. 7'801.00
-Fr. 7'808.50
-Fr. 7'816.00
+Fr. 7'541.50
+Fr. 7'549.00
+Fr. 7'556.50
+Fr. 7'564.00
+Fr. 7'571.50
+Fr. 7'579.00
+Fr. 7'586.50
+Fr. 7'594.00
+Fr. 7'601.50
+Fr. 7'609.00
+Fr. 7'616.50
+Fr. 7'624.00
+Fr. 7'631.50
+Fr. 7'639.00
+Fr. 7'646.50
+Fr. 7'654.00
+Fr. 7'661.50
+Fr. 7'669.00
+Fr. 7'676.50
+Fr. 7'684.00
+Fr. 7'691.50
+Fr. 7'699.00
+Fr. 7'706.50
+Fr. 7'714.00
+Fr. 7'721.50
+Fr. 7'729.00
+Fr. 7'736.50
+Fr. 7'744.00
+Fr. 7'751.50
+Fr. 7'759.00
+Fr. 7'766.50
+Fr. 7'774.00
+Fr. 7'781.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,1494%
-6,1504%
-6,1515%
-6,1526%
-6,1537%
-6,1548%
-6,1559%
-6,1570%
-6,1581%
-6,1591%
-6,1602%
-6,1613%
-6,1624%
-6,1635%
-6,1645%
-6,1656%
-6,1667%
-6,1677%
-6,1688%
-6,1699%
-6,1709%
-6,1720%
-6,1730%
-6,1741%
-6,1752%
-6,1762%
-6,1773%
-6,1783%
-6,1794%
-6,1804%
-6,1815%
-6,1825%
-6,1835%
+6.1015%
+6.1027%
+6.1038%
+6.1049%
+6.1060%
+6.1072%
+6.1083%
+6.1094%
+6.1105%
+6.1116%
+6.1128%
+6.1139%
+6.1150%
+6.1161%
+6.1172%
+6.1183%
+6.1194%
+6.1205%
+6.1216%
+6.1227%
+6.1238%
+6.1249%
+6.1260%
+6.1271%
+6.1282%
+6.1293%
+6.1303%
+6.1314%
+6.1325%
+6.1336%
+6.1347%
+6.1358%
+6.1368%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -13204,73 +13271,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 6'096.05
-Fr. 6'101.00
-Fr. 6'110.05
-Fr. 6'115.00
-Fr. 6'124.00
-Fr. 6'128.95
-Fr. 6'138.00
-Fr. 6'142.95
-Fr. 6'152.00
-Fr. 6'156.95
-Fr. 6'166.05
-Fr. 6'171.00
-Fr. 6'179.95
-Fr. 6'184.90
-Fr. 6'194.00
-Fr. 6'198.95
-Fr. 6'208.05
-Fr. 6'213.05
-Fr. 6'222.00
-Fr. 6'227.00
-Fr. 6'235.95
-Fr. 6'240.95
-Fr. 6'250.05
-Fr. 6'255.05
-Fr. 6'264.05
-Fr. 6'269.05
-Fr. 6'278.05
-Fr. 6'283.05
-Fr. 6'292.05
-Fr. 6'297.05
-Fr. 6'305.95
-Fr. 6'310.95
-Fr. 6'320.00
+Fr. 6'027.95
+Fr. 6'032.85
+Fr. 6'042.05
+Fr. 6'046.95
+Fr. 6'056.05
+Fr. 6'060.90
+Fr. 6'070.05
+Fr. 6'074.90
+Fr. 6'084.05
+Fr. 6'088.90
+Fr. 6'098.05
+Fr. 6'102.95
+Fr. 6'111.95
+Fr. 6'116.85
+Fr. 6'126.00
+Fr. 6'130.90
+Fr. 6'140.05
+Fr. 6'144.95
+Fr. 6'154.00
+Fr. 6'158.90
+Fr. 6'167.95
+Fr. 6'172.90
+Fr. 6'181.95
+Fr. 6'186.85
+Fr. 6'196.05
+Fr. 6'200.95
+Fr. 6'210.05
+Fr. 6'214.95
+Fr. 6'224.05
+Fr. 6'229.00
+Fr. 6'237.95
+Fr. 6'242.90
+Fr. 6'252.00
 
-4,9481%
-4,9481%
-4,9514%
-4,9514%
-4,9547%
-4,9547%
-4,9580%
-4,9580%
-4,9613%
-4,9613%
-4,9646%
-4,9646%
-4,9678%
-4,9678%
-4,9711%
-4,9711%
-4,9744%
-4,9744%
-4,9776%
-4,9776%
-4,9808%
-4,9808%
-4,9841%
-4,9841%
-4,9873%
-4,9873%
-4,9905%
-4,9905%
-4,9937%
-4,9937%
-4,9968%
-4,9968%
-5,0000%
+4.8770%
+4.8770%
+4.8805%
+4.8805%
+4.8839%
+4.8839%
+4.8873%
+4.8873%
+4.8907%
+4.8907%
+4.8941%
+4.8941%
+4.8974%
+4.8974%
+4.9008%
+4.9008%
+4.9042%
+4.9042%
+4.9075%
+4.9075%
+4.9108%
+4.9108%
+4.9141%
+4.9141%
+4.9175%
+4.9175%
+4.9208%
+4.9208%
+4.9241%
+4.9241%
+4.9273%
+4.9273%
+4.9306%
 
 35
 
@@ -13279,10 +13346,6 @@ Fr. 6'320.00
 Steuerbares
 Einkommen
 
-Fr. 126'500
-Fr. 126'600
-Fr. 126'700
-Fr. 126'800
 Fr. 126'900
 Fr. 127'000
 Fr. 127'100
@@ -13312,83 +13375,89 @@ Fr. 129'400
 Fr. 129'500
 Fr. 129'600
 Fr. 129'700
+Fr. 129'800
+Fr. 129'900
+Fr. 130'000
+Fr. 130'100
 
 36
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 7'823.50
-Fr. 7'831.00
-Fr. 7'838.50
-Fr. 7'846.00
-Fr. 7'853.50
-Fr. 7'861.00
-Fr. 7'868.50
-Fr. 7'876.00
-Fr. 7'883.50
-Fr. 7'891.00
-Fr. 7'898.50
-Fr. 7'906.00
-Fr. 7'913.50
-Fr. 7'921.00
-Fr. 7'928.50
-Fr. 7'936.00
-Fr. 7'943.50
-Fr. 7'951.00
-Fr. 7'958.50
-Fr. 7'966.00
-Fr. 7'973.50
-Fr. 7'981.00
-Fr. 7'988.50
-Fr. 7'996.00
-Fr. 8'003.50
-Fr. 8'011.00
-Fr. 8'018.50
-Fr. 8'026.00
-Fr. 8'033.50
-Fr. 8'041.00
-Fr. 8'048.50
-Fr. 8'056.00
-Fr. 8'063.50
+Fr. 7'789.00
+Fr. 7'796.50
+Fr. 7'804.00
+Fr. 7'811.50
+Fr. 7'819.00
+Fr. 7'826.50
+Fr. 7'834.00
+Fr. 7'841.50
+Fr. 7'849.00
+Fr. 7'856.50
+Fr. 7'864.00
+Fr. 7'871.50
+Fr. 7'879.00
+Fr. 7'886.50
+Fr. 7'894.00
+Fr. 7'901.50
+Fr. 7'909.00
+Fr. 7'916.50
+Fr. 7'924.00
+Fr. 7'931.50
+Fr. 7'939.00
+Fr. 7'946.50
+Fr. 7'954.00
+Fr. 7'961.50
+Fr. 7'969.00
+Fr. 7'976.50
+Fr. 7'984.00
+Fr. 7'991.50
+Fr. 7'999.00
+Fr. 8'006.50
+Fr. 8'014.00
+Fr. 8'021.50
+Fr. 8'029.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,1846%
-6,1856%
-6,1867%
-6,1877%
-6,1887%
-6,1898%
-6,1908%
-6,1918%
-6,1929%
-6,1939%
-6,1949%
-6,1959%
-6,1969%
-6,1980%
-6,1990%
-6,2000%
-6,2010%
-6,2020%
-6,2030%
-6,2040%
-6,2051%
-6,2061%
-6,2071%
-6,2081%
-6,2091%
-6,2101%
-6,2111%
-6,2121%
-6,2131%
-6,2141%
-6,2151%
-6,2160%
-6,2170%
+6.1379%
+6.1390%
+6.1400%
+6.1411%
+6.1422%
+6.1432%
+6.1443%
+6.1454%
+6.1464%
+6.1475%
+6.1486%
+6.1496%
+6.1507%
+6.1517%
+6.1528%
+6.1538%
+6.1549%
+6.1559%
+6.1570%
+6.1580%
+6.1590%
+6.1601%
+6.1611%
+6.1622%
+6.1632%
+6.1642%
+6.1653%
+6.1663%
+6.1673%
+6.1683%
+6.1694%
+6.1704%
+6.1714%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -13396,83 +13465,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 6'325.00
-Fr. 6'334.05
-Fr. 6'339.05
-Fr. 6'348.00
-Fr. 6'353.00
-Fr. 6'361.95
-Fr. 6'366.95
-Fr. 6'376.05
-Fr. 6'381.05
-Fr. 6'390.00
-Fr. 6'395.00
-Fr. 6'404.00
-Fr. 6'409.00
-Fr. 6'418.00
-Fr. 6'423.00
-Fr. 6'432.00
-Fr. 6'437.05
-Fr. 6'446.00
-Fr. 6'451.05
-Fr. 6'460.05
-Fr. 6'465.10
-Fr. 6'474.00
-Fr. 6'479.00
-Fr. 6'488.05
-Fr. 6'493.10
-Fr. 6'502.00
-Fr. 6'507.05
-Fr. 6'515.95
-Fr. 6'521.00
-Fr. 6'530.05
-Fr. 6'535.10
-Fr. 6'544.00
-Fr. 6'549.05
+Fr. 6'256.95
+Fr. 6'266.05
+Fr. 6'271.00
+Fr. 6'280.00
+Fr. 6'284.95
+Fr. 6'293.95
+Fr. 6'298.90
+Fr. 6'308.05
+Fr. 6'313.00
+Fr. 6'322.00
+Fr. 6'326.95
+Fr. 6'336.00
+Fr. 6'340.95
+Fr. 6'350.00
+Fr. 6'354.95
+Fr. 6'364.00
+Fr. 6'368.95
+Fr. 6'378.05
+Fr. 6'383.00
+Fr. 6'391.95
+Fr. 6'396.90
+Fr. 6'406.00
+Fr. 6'411.00
+Fr. 6'419.95
+Fr. 6'424.90
+Fr. 6'434.05
+Fr. 6'439.00
+Fr. 6'448.00
+Fr. 6'452.95
+Fr. 6'461.95
+Fr. 6'466.95
+Fr. 6'475.95
+Fr. 6'480.95
 
-5,0000%
-5,0032%
-5,0032%
-5,0063%
-5,0063%
-5,0094%
-5,0094%
-5,0126%
-5,0126%
-5,0157%
-5,0157%
-5,0188%
-5,0188%
-5,0219%
-5,0219%
-5,0250%
-5,0250%
-5,0281%
-5,0281%
-5,0312%
-5,0312%
-5,0342%
-5,0342%
-5,0373%
-5,0373%
-5,0403%
-5,0403%
-5,0433%
-5,0433%
-5,0464%
-5,0464%
-5,0494%
-5,0494%
+4.9306%
+4.9339%
+4.9339%
+4.9371%
+4.9371%
+4.9403%
+4.9403%
+4.9436%
+4.9436%
+4.9468%
+4.9468%
+4.9500%
+4.9500%
+4.9532%
+4.9532%
+4.9564%
+4.9564%
+4.9596%
+4.9596%
+4.9627%
+4.9627%
+4.9659%
+4.9659%
+4.9690%
+4.9690%
+4.9722%
+4.9722%
+4.9753%
+4.9753%
+4.9784%
+4.9784%
+4.9815%
+4.9815%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 129'800
-Fr. 129'900
-Fr. 130'000
-Fr. 130'100
 Fr. 130'200
 Fr. 130'300
 Fr. 130'400
@@ -13502,81 +13569,85 @@ Fr. 132'700
 Fr. 132'800
 Fr. 132'900
 Fr. 133'000
+Fr. 133'100
+Fr. 133'200
+Fr. 133'300
+Fr. 133'400
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 8'071.00
-Fr. 8'078.50
-Fr. 8'086.00
-Fr. 8'093.50
-Fr. 8'101.00
-Fr. 8'108.50
-Fr. 8'116.00
-Fr. 8'123.50
-Fr. 8'131.00
-Fr. 8'138.50
-Fr. 8'146.00
-Fr. 8'153.50
-Fr. 8'161.00
-Fr. 8'168.50
-Fr. 8'176.00
-Fr. 8'183.50
-Fr. 8'191.00
-Fr. 8'198.50
-Fr. 8'206.00
-Fr. 8'213.50
-Fr. 8'221.00
-Fr. 8'228.50
-Fr. 8'236.00
-Fr. 8'243.50
-Fr. 8'251.00
-Fr. 8'258.50
-Fr. 8'266.00
-Fr. 8'273.50
-Fr. 8'281.00
-Fr. 8'288.50
-Fr. 8'296.00
-Fr. 8'303.50
-Fr. 8'311.00
+Fr. 8'036.50
+Fr. 8'044.00
+Fr. 8'051.50
+Fr. 8'059.00
+Fr. 8'066.50
+Fr. 8'074.00
+Fr. 8'081.50
+Fr. 8'089.00
+Fr. 8'096.50
+Fr. 8'104.00
+Fr. 8'111.50
+Fr. 8'119.00
+Fr. 8'126.50
+Fr. 8'134.00
+Fr. 8'141.50
+Fr. 8'149.00
+Fr. 8'156.50
+Fr. 8'164.00
+Fr. 8'171.50
+Fr. 8'179.00
+Fr. 8'186.50
+Fr. 8'194.00
+Fr. 8'201.50
+Fr. 8'209.00
+Fr. 8'216.50
+Fr. 8'224.00
+Fr. 8'231.50
+Fr. 8'239.00
+Fr. 8'246.50
+Fr. 8'254.00
+Fr. 8'261.50
+Fr. 8'269.00
+Fr. 8'276.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,2180%
-6,2190%
-6,2200%
-6,2210%
-6,2220%
-6,2229%
-6,2239%
-6,2249%
-6,2259%
-6,2269%
-6,2278%
-6,2288%
-6,2298%
-6,2307%
-6,2317%
-6,2327%
-6,2336%
-6,2346%
-6,2356%
-6,2365%
-6,2375%
-6,2384%
-6,2394%
-6,2403%
-6,2413%
-6,2423%
-6,2432%
-6,2442%
-6,2451%
-6,2460%
-6,2470%
-6,2479%
-6,2489%
+6.1724%
+6.1734%
+6.1745%
+6.1755%
+6.1765%
+6.1775%
+6.1785%
+6.1795%
+6.1805%
+6.1815%
+6.1825%
+6.1835%
+6.1846%
+6.1856%
+6.1866%
+6.1875%
+6.1885%
+6.1895%
+6.1905%
+6.1915%
+6.1925%
+6.1935%
+6.1945%
+6.1955%
+6.1965%
+6.1974%
+6.1984%
+6.1994%
+6.2004%
+6.2014%
+6.2023%
+6.2033%
+6.2043%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -13584,73 +13655,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 6'558.00
-Fr. 6'563.05
-Fr. 6'572.00
-Fr. 6'577.10
-Fr. 6'586.05
-Fr. 6'591.10
-Fr. 6'599.95
-Fr. 6'605.00
-Fr. 6'614.00
-Fr. 6'619.05
-Fr. 6'628.05
-Fr. 6'633.10
-Fr. 6'641.95
-Fr. 6'647.05
-Fr. 6'656.05
-Fr. 6'661.10
-Fr. 6'670.00
-Fr. 6'675.05
-Fr. 6'683.95
-Fr. 6'689.05
-Fr. 6'697.95
-Fr. 6'703.05
-Fr. 6'711.95
-Fr. 6'717.00
-Fr. 6'725.95
-Fr. 6'731.05
-Fr. 6'739.95
-Fr. 6'745.05
-Fr. 6'754.00
-Fr. 6'759.05
-Fr. 6'768.00
-Fr. 6'773.10
-Fr. 6'781.95
+Fr. 6'489.95
+Fr. 6'494.95
+Fr. 6'503.95
+Fr. 6'508.95
+Fr. 6'518.00
+Fr. 6'523.00
+Fr. 6'532.00
+Fr. 6'537.00
+Fr. 6'545.95
+Fr. 6'550.95
+Fr. 6'560.00
+Fr. 6'565.00
+Fr. 6'573.95
+Fr. 6'578.95
+Fr. 6'588.05
+Fr. 6'593.05
+Fr. 6'602.00
+Fr. 6'607.00
+Fr. 6'615.95
+Fr. 6'621.00
+Fr. 6'629.95
+Fr. 6'635.00
+Fr. 6'643.95
+Fr. 6'649.00
+Fr. 6'658.00
+Fr. 6'663.00
+Fr. 6'672.00
+Fr. 6'677.05
+Fr. 6'686.05
+Fr. 6'691.05
+Fr. 6'699.95
+Fr. 6'705.00
+Fr. 6'714.00
 
-5,0524%
-5,0524%
-5,0554%
-5,0554%
-5,0584%
-5,0584%
-5,0613%
-5,0613%
-5,0643%
-5,0643%
-5,0673%
-5,0673%
-5,0702%
-5,0702%
-5,0732%
-5,0732%
-5,0761%
-5,0761%
-5,0790%
-5,0790%
-5,0819%
-5,0819%
-5,0848%
-5,0848%
-5,0877%
-5,0877%
-5,0906%
-5,0906%
-5,0935%
-5,0935%
-5,0964%
-5,0964%
-5,0992%
+4.9846%
+4.9846%
+4.9877%
+4.9877%
+4.9908%
+4.9908%
+4.9939%
+4.9939%
+4.9969%
+4.9969%
+5.0000%
+5.0000%
+5.0030%
+5.0030%
+5.0061%
+5.0061%
+5.0091%
+5.0091%
+5.0121%
+5.0121%
+5.0151%
+5.0151%
+5.0181%
+5.0181%
+5.0211%
+5.0211%
+5.0241%
+5.0241%
+5.0271%
+5.0271%
+5.0300%
+5.0300%
+5.0330%
 
 37
 
@@ -13659,10 +13730,6 @@ Fr. 6'781.95
 Steuerbares
 Einkommen
 
-Fr. 133'100
-Fr. 133'200
-Fr. 133'300
-Fr. 133'400
 Fr. 133'500
 Fr. 133'600
 Fr. 133'700
@@ -13692,83 +13759,89 @@ Fr. 136'000
 Fr. 136'100
 Fr. 136'200
 Fr. 136'300
+Fr. 136'400
+Fr. 136'500
+Fr. 136'600
+Fr. 136'700
 
 38
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 8'318.50
-Fr. 8'326.00
-Fr. 8'333.50
-Fr. 8'341.00
-Fr. 8'348.50
-Fr. 8'356.00
-Fr. 8'363.50
-Fr. 8'371.00
-Fr. 8'378.50
-Fr. 8'386.00
-Fr. 8'393.50
-Fr. 8'401.00
-Fr. 8'408.50
-Fr. 8'416.00
-Fr. 8'423.50
-Fr. 8'431.00
-Fr. 8'438.50
-Fr. 8'446.00
-Fr. 8'453.50
-Fr. 8'461.00
-Fr. 8'468.50
-Fr. 8'476.00
-Fr. 8'483.50
-Fr. 8'491.00
-Fr. 8'498.50
-Fr. 8'506.00
-Fr. 8'513.50
-Fr. 8'521.00
-Fr. 8'528.50
-Fr. 8'536.00
-Fr. 8'543.50
-Fr. 8'551.00
-Fr. 8'558.50
+Fr. 8'284.00
+Fr. 8'291.50
+Fr. 8'299.00
+Fr. 8'306.50
+Fr. 8'314.00
+Fr. 8'321.50
+Fr. 8'329.00
+Fr. 8'336.50
+Fr. 8'344.00
+Fr. 8'351.50
+Fr. 8'359.00
+Fr. 8'366.50
+Fr. 8'374.00
+Fr. 8'381.50
+Fr. 8'389.00
+Fr. 8'396.50
+Fr. 8'404.00
+Fr. 8'411.50
+Fr. 8'419.00
+Fr. 8'426.50
+Fr. 8'434.00
+Fr. 8'441.50
+Fr. 8'449.00
+Fr. 8'456.50
+Fr. 8'464.00
+Fr. 8'471.50
+Fr. 8'479.00
+Fr. 8'486.50
+Fr. 8'494.00
+Fr. 8'501.50
+Fr. 8'509.00
+Fr. 8'516.50
+Fr. 8'524.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,2498%
-6,2508%
-6,2517%
-6,2526%
-6,2536%
-6,2545%
-6,2554%
-6,2564%
-6,2573%
-6,2582%
-6,2591%
-6,2601%
-6,2610%
-6,2619%
-6,2628%
-6,2637%
-6,2647%
-6,2656%
-6,2665%
-6,2674%
-6,2683%
-6,2692%
-6,2701%
-6,2710%
-6,2720%
-6,2729%
-6,2738%
-6,2747%
-6,2756%
-6,2765%
-6,2774%
-6,2783%
-6,2792%
+6.2052%
+6.2062%
+6.2072%
+6.2081%
+6.2091%
+6.2101%
+6.2110%
+6.2120%
+6.2130%
+6.2139%
+6.2149%
+6.2158%
+6.2168%
+6.2177%
+6.2187%
+6.2196%
+6.2206%
+6.2215%
+6.2225%
+6.2234%
+6.2244%
+6.2253%
+6.2262%
+6.2272%
+6.2281%
+6.2290%
+6.2300%
+6.2309%
+6.2318%
+6.2328%
+6.2337%
+6.2346%
+6.2356%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -13776,83 +13849,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 6'787.05
-Fr. 6'796.00
-Fr. 6'801.10
-Fr. 6'809.95
-Fr. 6'815.05
-Fr. 6'824.00
-Fr. 6'829.15
-Fr. 6'838.00
-Fr. 6'843.10
-Fr. 6'851.95
-Fr. 6'857.05
-Fr. 6'865.95
-Fr. 6'871.05
-Fr. 6'879.95
-Fr. 6'885.05
-Fr. 6'893.95
-Fr. 6'899.05
-Fr. 6'907.95
-Fr. 6'913.10
-Fr. 6'922.00
-Fr. 6'927.10
-Fr. 6'936.05
-Fr. 6'941.15
-Fr. 6'949.95
-Fr. 6'955.10
-Fr. 6'964.00
-Fr. 6'969.15
-Fr. 6'977.95
-Fr. 6'983.10
-Fr. 6'992.05
-Fr. 6'997.15
-Fr. 7'006.00
-Fr. 7'011.15
+Fr. 6'719.05
+Fr. 6'727.95
+Fr. 6'733.00
+Fr. 6'742.05
+Fr. 6'747.10
+Fr. 6'756.00
+Fr. 6'761.05
+Fr. 6'770.00
+Fr. 6'775.05
+Fr. 6'783.95
+Fr. 6'789.00
+Fr. 6'797.95
+Fr. 6'803.00
+Fr. 6'812.00
+Fr. 6'817.05
+Fr. 6'826.00
+Fr. 6'831.05
+Fr. 6'840.05
+Fr. 6'845.10
+Fr. 6'853.95
+Fr. 6'859.00
+Fr. 6'868.00
+Fr. 6'873.05
+Fr. 6'881.95
+Fr. 6'887.00
+Fr. 6'896.00
+Fr. 6'901.10
+Fr. 6'909.95
+Fr. 6'915.05
+Fr. 6'923.95
+Fr. 6'929.00
+Fr. 6'938.05
+Fr. 6'943.15
 
-5,0992%
-5,1021%
-5,1021%
-5,1049%
-5,1049%
-5,1078%
-5,1078%
-5,1106%
-5,1106%
-5,1134%
-5,1134%
-5,1162%
-5,1162%
-5,1190%
-5,1190%
-5,1218%
-5,1218%
-5,1246%
-5,1246%
-5,1274%
-5,1274%
-5,1302%
-5,1302%
-5,1329%
-5,1329%
-5,1357%
-5,1357%
-5,1384%
-5,1384%
-5,1412%
-5,1412%
-5,1439%
-5,1439%
+5.0330%
+5.0359%
+5.0359%
+5.0389%
+5.0389%
+5.0418%
+5.0418%
+5.0447%
+5.0447%
+5.0476%
+5.0476%
+5.0505%
+5.0505%
+5.0534%
+5.0534%
+5.0563%
+5.0563%
+5.0592%
+5.0592%
+5.0620%
+5.0620%
+5.0649%
+5.0649%
+5.0677%
+5.0677%
+5.0706%
+5.0706%
+5.0734%
+5.0734%
+5.0762%
+5.0762%
+5.0791%
+5.0791%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 136'400
-Fr. 136'500
-Fr. 136'600
-Fr. 136'700
 Fr. 136'800
 Fr. 136'900
 Fr. 137'000
@@ -13882,81 +13953,85 @@ Fr. 139'300
 Fr. 139'400
 Fr. 139'500
 Fr. 139'600
+Fr. 139'700
+Fr. 139'800
+Fr. 139'900
+Fr. 140'000
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 8'566.00
-Fr. 8'573.50
-Fr. 8'581.00
-Fr. 8'588.50
-Fr. 8'596.00
-Fr. 8'603.50
-Fr. 8'611.00
-Fr. 8'618.50
-Fr. 8'626.00
-Fr. 8'633.50
-Fr. 8'641.00
-Fr. 8'648.50
-Fr. 8'656.00
-Fr. 8'663.50
-Fr. 8'671.00
-Fr. 8'678.50
-Fr. 8'686.00
-Fr. 8'693.50
-Fr. 8'701.00
-Fr. 8'708.50
-Fr. 8'716.00
-Fr. 8'723.50
-Fr. 8'731.00
-Fr. 8'738.50
-Fr. 8'746.00
-Fr. 8'753.50
-Fr. 8'761.00
-Fr. 8'768.50
-Fr. 8'776.00
-Fr. 8'783.50
-Fr. 8'791.00
-Fr. 8'798.50
-Fr. 8'806.00
+Fr. 8'531.50
+Fr. 8'539.00
+Fr. 8'546.50
+Fr. 8'554.00
+Fr. 8'561.50
+Fr. 8'569.00
+Fr. 8'576.50
+Fr. 8'584.00
+Fr. 8'591.50
+Fr. 8'599.00
+Fr. 8'606.50
+Fr. 8'614.00
+Fr. 8'621.50
+Fr. 8'629.00
+Fr. 8'636.50
+Fr. 8'644.00
+Fr. 8'651.50
+Fr. 8'659.00
+Fr. 8'666.50
+Fr. 8'674.00
+Fr. 8'681.50
+Fr. 8'689.00
+Fr. 8'696.50
+Fr. 8'704.00
+Fr. 8'711.50
+Fr. 8'719.00
+Fr. 8'726.50
+Fr. 8'734.00
+Fr. 8'741.50
+Fr. 8'749.00
+Fr. 8'756.50
+Fr. 8'764.00
+Fr. 8'771.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,2801%
-6,2810%
-6,2818%
-6,2827%
-6,2836%
-6,2845%
-6,2854%
-6,2863%
-6,2872%
-6,2881%
-6,2889%
-6,2898%
-6,2907%
-6,2916%
-6,2925%
-6,2933%
-6,2942%
-6,2951%
-6,2959%
-6,2968%
-6,2977%
-6,2986%
-6,2994%
-6,3003%
-6,3012%
-6,3020%
-6,3029%
-6,3037%
-6,3046%
-6,3055%
-6,3063%
-6,3072%
-6,3080%
+6.2365%
+6.2374%
+6.2383%
+6.2392%
+6.2402%
+6.2411%
+6.2420%
+6.2429%
+6.2438%
+6.2447%
+6.2456%
+6.2466%
+6.2475%
+6.2484%
+6.2493%
+6.2502%
+6.2511%
+6.2520%
+6.2529%
+6.2538%
+6.2547%
+6.2556%
+6.2565%
+6.2574%
+6.2583%
+6.2592%
+6.2600%
+6.2609%
+6.2618%
+6.2627%
+6.2636%
+6.2645%
+6.2654%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -13964,73 +14039,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 7'019.95
-Fr. 7'025.10
-Fr. 7'033.95
-Fr. 7'039.10
-Fr. 7'047.95
-Fr. 7'053.10
-Fr. 7'061.95
-Fr. 7'067.10
-Fr. 7'075.95
-Fr. 7'081.10
-Fr. 7'090.00
-Fr. 7'095.15
-Fr. 7'104.00
-Fr. 7'109.20
-Fr. 7'118.05
-Fr. 7'123.20
-Fr. 7'132.00
-Fr. 7'137.15
-Fr. 7'146.05
-Fr. 7'151.20
-Fr. 7'160.00
-Fr. 7'165.15
-Fr. 7'173.95
-Fr. 7'179.10
-Fr. 7'188.05
-Fr. 7'193.20
-Fr. 7'202.00
-Fr. 7'207.20
-Fr. 7'216.00
-Fr. 7'221.15
-Fr. 7'230.00
-Fr. 7'235.15
-Fr. 7'244.00
+Fr. 6'952.05
+Fr. 6'957.10
+Fr. 6'966.05
+Fr. 6'971.10
+Fr. 6'980.05
+Fr. 6'985.15
+Fr. 6'993.95
+Fr. 6'999.05
+Fr. 7'007.95
+Fr. 7'013.05
+Fr. 7'022.00
+Fr. 7'027.10
+Fr. 7'036.05
+Fr. 7'041.15
+Fr. 7'050.00
+Fr. 7'055.10
+Fr. 7'063.95
+Fr. 7'069.05
+Fr. 7'078.00
+Fr. 7'083.15
+Fr. 7'092.00
+Fr. 7'097.10
+Fr. 7'105.95
+Fr. 7'111.05
+Fr. 7'119.95
+Fr. 7'125.05
+Fr. 7'133.95
+Fr. 7'139.05
+Fr. 7'147.95
+Fr. 7'153.05
+Fr. 7'161.95
+Fr. 7'167.10
+Fr. 7'176.00
 
-5,1466%
-5,1466%
-5,1493%
-5,1493%
-5,1520%
-5,1520%
-5,1547%
-5,1547%
-5,1574%
-5,1574%
-5,1601%
-5,1601%
-5,1628%
-5,1628%
-5,1655%
-5,1655%
-5,1681%
-5,1681%
-5,1708%
-5,1708%
-5,1734%
-5,1734%
-5,1760%
-5,1760%
-5,1787%
-5,1787%
-5,1813%
-5,1813%
-5,1839%
-5,1839%
-5,1865%
-5,1865%
-5,1891%
+5.0819%
+5.0819%
+5.0847%
+5.0847%
+5.0875%
+5.0875%
+5.0902%
+5.0902%
+5.0930%
+5.0930%
+5.0958%
+5.0958%
+5.0986%
+5.0986%
+5.1013%
+5.1013%
+5.1040%
+5.1040%
+5.1068%
+5.1068%
+5.1095%
+5.1095%
+5.1122%
+5.1122%
+5.1149%
+5.1149%
+5.1176%
+5.1176%
+5.1203%
+5.1203%
+5.1230%
+5.1230%
+5.1257%
 
 39
 
@@ -14039,10 +14114,6 @@ Fr. 7'244.00
 Steuerbares
 Einkommen
 
-Fr. 139'700
-Fr. 139'800
-Fr. 139'900
-Fr. 140'000
 Fr. 140'100
 Fr. 140'200
 Fr. 140'300
@@ -14072,83 +14143,89 @@ Fr. 142'600
 Fr. 142'700
 Fr. 142'800
 Fr. 142'900
+Fr. 143'000
+Fr. 143'100
+Fr. 143'200
+Fr. 143'300
 
 40
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 8'813.50
-Fr. 8'821.00
-Fr. 8'828.50
-Fr. 8'836.00
-Fr. 8'843.50
-Fr. 8'851.00
-Fr. 8'858.50
-Fr. 8'866.00
-Fr. 8'873.50
-Fr. 8'881.00
-Fr. 8'888.50
-Fr. 8'896.00
-Fr. 8'903.50
-Fr. 8'911.00
-Fr. 8'918.50
-Fr. 8'926.00
-Fr. 8'933.50
-Fr. 8'941.00
-Fr. 8'948.50
-Fr. 8'956.00
-Fr. 8'963.50
-Fr. 8'971.00
-Fr. 8'978.50
-Fr. 8'986.00
-Fr. 8'993.50
-Fr. 9'001.00
-Fr. 9'008.50
-Fr. 9'016.00
-Fr. 9'023.50
-Fr. 9'031.00
-Fr. 9'038.50
-Fr. 9'046.00
-Fr. 9'053.50
+Fr. 8'779.00
+Fr. 8'786.50
+Fr. 8'794.00
+Fr. 8'801.50
+Fr. 8'809.00
+Fr. 8'816.50
+Fr. 8'824.00
+Fr. 8'831.50
+Fr. 8'839.00
+Fr. 8'846.50
+Fr. 8'854.00
+Fr. 8'861.50
+Fr. 8'869.00
+Fr. 8'876.50
+Fr. 8'884.00
+Fr. 8'891.50
+Fr. 8'899.00
+Fr. 8'906.50
+Fr. 8'914.00
+Fr. 8'921.50
+Fr. 8'929.00
+Fr. 8'936.50
+Fr. 8'944.00
+Fr. 8'951.50
+Fr. 8'959.00
+Fr. 8'966.50
+Fr. 8'974.00
+Fr. 8'981.50
+Fr. 8'989.00
+Fr. 8'996.50
+Fr. 9'004.00
+Fr. 9'011.50
+Fr. 9'019.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,3089%
-6,3097%
-6,3106%
-6,3114%
-6,3123%
-6,3131%
-6,3140%
-6,3148%
-6,3157%
-6,3165%
-6,3173%
-6,3182%
-6,3190%
-6,3199%
-6,3207%
-6,3215%
-6,3224%
-6,3232%
-6,3240%
-6,3249%
-6,3257%
-6,3265%
-6,3273%
-6,3282%
-6,3290%
-6,3298%
-6,3306%
-6,3315%
-6,3323%
-6,3331%
-6,3339%
-6,3347%
-6,3355%
+6.2662%
+6.2671%
+6.2680%
+6.2689%
+6.2698%
+6.2706%
+6.2715%
+6.2724%
+6.2732%
+6.2741%
+6.2750%
+6.2758%
+6.2767%
+6.2776%
+6.2784%
+6.2793%
+6.2802%
+6.2810%
+6.2819%
+6.2827%
+6.2836%
+6.2845%
+6.2853%
+6.2862%
+6.2870%
+6.2879%
+6.2887%
+6.2896%
+6.2904%
+6.2913%
+6.2921%
+6.2929%
+6.2938%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -14156,83 +14233,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 7'249.15
-Fr. 7'258.00
-Fr. 7'263.20
-Fr. 7'272.00
-Fr. 7'277.20
-Fr. 7'286.05
-Fr. 7'291.25
-Fr. 7'299.95
-Fr. 7'305.15
-Fr. 7'314.00
-Fr. 7'319.20
-Fr. 7'327.95
-Fr. 7'333.15
-Fr. 7'342.00
-Fr. 7'347.20
-Fr. 7'355.95
-Fr. 7'361.15
-Fr. 7'370.05
-Fr. 7'375.25
-Fr. 7'384.00
-Fr. 7'389.25
-Fr. 7'398.00
-Fr. 7'403.20
-Fr. 7'411.95
-Fr. 7'417.20
-Fr. 7'425.95
-Fr. 7'431.20
-Fr. 7'439.95
-Fr. 7'445.20
-Fr. 7'454.00
-Fr. 7'459.20
-Fr. 7'468.00
-Fr. 7'473.25
+Fr. 7'181.10
+Fr. 7'190.00
+Fr. 7'195.15
+Fr. 7'204.05
+Fr. 7'209.20
+Fr. 7'218.00
+Fr. 7'223.10
+Fr. 7'232.05
+Fr. 7'237.20
+Fr. 7'246.00
+Fr. 7'251.15
+Fr. 7'259.95
+Fr. 7'265.10
+Fr. 7'274.05
+Fr. 7'279.20
+Fr. 7'288.00
+Fr. 7'293.15
+Fr. 7'302.00
+Fr. 7'307.15
+Fr. 7'316.00
+Fr. 7'321.15
+Fr. 7'330.00
+Fr. 7'335.15
+Fr. 7'344.00
+Fr. 7'349.15
+Fr. 7'358.00
+Fr. 7'363.20
+Fr. 7'372.05
+Fr. 7'377.20
+Fr. 7'385.95
+Fr. 7'391.10
+Fr. 7'400.00
+Fr. 7'405.15
 
-5,1891%
-5,1917%
-5,1917%
-5,1943%
-5,1943%
-5,1969%
-5,1969%
-5,1994%
-5,1994%
-5,2020%
-5,2020%
-5,2045%
-5,2045%
-5,2071%
-5,2071%
-5,2096%
-5,2096%
-5,2122%
-5,2122%
-5,2147%
-5,2147%
-5,2172%
-5,2172%
-5,2197%
-5,2197%
-5,2222%
-5,2222%
-5,2247%
-5,2247%
-5,2272%
-5,2272%
-5,2297%
-5,2297%
+5.1257%
+5.1284%
+5.1284%
+5.1311%
+5.1311%
+5.1337%
+5.1337%
+5.1364%
+5.1364%
+5.1390%
+5.1390%
+5.1416%
+5.1416%
+5.1443%
+5.1443%
+5.1469%
+5.1469%
+5.1495%
+5.1495%
+5.1521%
+5.1521%
+5.1547%
+5.1547%
+5.1573%
+5.1573%
+5.1599%
+5.1599%
+5.1625%
+5.1625%
+5.1650%
+5.1650%
+5.1676%
+5.1676%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 143'000
-Fr. 143'100
-Fr. 143'200
-Fr. 143'300
 Fr. 143'400
 Fr. 143'500
 Fr. 143'600
@@ -14262,81 +14337,85 @@ Fr. 145'900
 Fr. 146'000
 Fr. 146'100
 Fr. 146'200
+Fr. 146'300
+Fr. 146'400
+Fr. 146'500
+Fr. 146'600
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 9'061.00
-Fr. 9'068.50
-Fr. 9'076.00
-Fr. 9'083.50
-Fr. 9'091.00
-Fr. 9'098.50
-Fr. 9'106.00
-Fr. 9'113.50
-Fr. 9'121.00
-Fr. 9'128.50
-Fr. 9'136.00
-Fr. 9'143.50
-Fr. 9'151.00
-Fr. 9'158.50
-Fr. 9'166.00
-Fr. 9'173.50
-Fr. 9'181.00
-Fr. 9'188.50
-Fr. 9'196.00
-Fr. 9'203.50
-Fr. 9'211.00
-Fr. 9'218.50
-Fr. 9'226.00
-Fr. 9'233.50
-Fr. 9'241.00
-Fr. 9'248.50
-Fr. 9'256.00
-Fr. 9'263.50
-Fr. 9'271.00
-Fr. 9'278.50
-Fr. 9'286.00
-Fr. 9'293.50
-Fr. 9'301.00
+Fr. 9'026.50
+Fr. 9'034.00
+Fr. 9'041.50
+Fr. 9'049.00
+Fr. 9'056.50
+Fr. 9'064.00
+Fr. 9'071.50
+Fr. 9'079.00
+Fr. 9'086.50
+Fr. 9'094.00
+Fr. 9'101.50
+Fr. 9'109.00
+Fr. 9'116.50
+Fr. 9'124.00
+Fr. 9'131.50
+Fr. 9'139.00
+Fr. 9'146.50
+Fr. 9'154.00
+Fr. 9'161.50
+Fr. 9'169.00
+Fr. 9'176.50
+Fr. 9'184.00
+Fr. 9'191.50
+Fr. 9'199.00
+Fr. 9'206.50
+Fr. 9'214.00
+Fr. 9'221.50
+Fr. 9'229.00
+Fr. 9'236.50
+Fr. 9'244.00
+Fr. 9'251.50
+Fr. 9'259.00
+Fr. 9'266.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,3364%
-6,3372%
-6,3380%
-6,3388%
-6,3396%
-6,3404%
-6,3412%
-6,3420%
-6,3428%
-6,3436%
-6,3444%
-6,3452%
-6,3460%
-6,3468%
-6,3476%
-6,3484%
-6,3492%
-6,3500%
-6,3508%
-6,3516%
-6,3524%
-6,3532%
-6,3540%
-6,3548%
-6,3556%
-6,3564%
-6,3571%
-6,3579%
-6,3587%
-6,3595%
-6,3603%
-6,3611%
-6,3618%
+6.2946%
+6.2955%
+6.2963%
+6.2971%
+6.2980%
+6.2988%
+6.2997%
+6.3005%
+6.3013%
+6.3021%
+6.3030%
+6.3038%
+6.3046%
+6.3055%
+6.3063%
+6.3071%
+6.3079%
+6.3088%
+6.3096%
+6.3104%
+6.3112%
+6.3120%
+6.3128%
+6.3137%
+6.3145%
+6.3153%
+6.3161%
+6.3169%
+6.3177%
+6.3185%
+6.3193%
+6.3201%
+6.3209%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -14344,73 +14423,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 7'482.05
-Fr. 7'487.30
-Fr. 7'495.95
-Fr. 7'501.20
-Fr. 7'510.00
-Fr. 7'515.25
-Fr. 7'524.05
-Fr. 7'529.30
-Fr. 7'538.00
-Fr. 7'543.25
-Fr. 7'551.95
-Fr. 7'557.20
-Fr. 7'566.05
-Fr. 7'571.30
-Fr. 7'580.00
-Fr. 7'585.25
-Fr. 7'593.95
-Fr. 7'599.20
-Fr. 7'607.95
-Fr. 7'613.20
-Fr. 7'622.05
-Fr. 7'627.35
-Fr. 7'636.05
-Fr. 7'641.35
-Fr. 7'649.95
-Fr. 7'655.20
-Fr. 7'663.95
-Fr. 7'669.20
-Fr. 7'677.95
-Fr. 7'683.25
-Fr. 7'692.00
-Fr. 7'697.30
-Fr. 7'706.05
+Fr. 7'414.05
+Fr. 7'419.25
+Fr. 7'428.00
+Fr. 7'433.15
+Fr. 7'441.95
+Fr. 7'447.10
+Fr. 7'456.05
+Fr. 7'461.20
+Fr. 7'470.00
+Fr. 7'475.15
+Fr. 7'483.95
+Fr. 7'489.15
+Fr. 7'497.95
+Fr. 7'503.15
+Fr. 7'511.95
+Fr. 7'517.10
+Fr. 7'525.95
+Fr. 7'531.15
+Fr. 7'539.95
+Fr. 7'545.15
+Fr. 7'553.95
+Fr. 7'559.15
+Fr. 7'568.00
+Fr. 7'573.20
+Fr. 7'582.05
+Fr. 7'587.25
+Fr. 7'595.95
+Fr. 7'601.15
+Fr. 7'610.00
+Fr. 7'615.20
+Fr. 7'624.05
+Fr. 7'629.30
+Fr. 7'638.00
 
-5,2322%
-5,2322%
-5,2346%
-5,2346%
-5,2371%
-5,2371%
-5,2396%
-5,2396%
-5,2420%
-5,2420%
-5,2444%
-5,2444%
-5,2469%
-5,2469%
-5,2493%
-5,2493%
-5,2517%
-5,2517%
-5,2541%
-5,2541%
-5,2566%
-5,2566%
-5,2590%
-5,2590%
-5,2613%
-5,2613%
-5,2637%
-5,2637%
-5,2661%
-5,2661%
-5,2685%
-5,2685%
-5,2709%
+5.1702%
+5.1702%
+5.1727%
+5.1727%
+5.1752%
+5.1752%
+5.1778%
+5.1778%
+5.1803%
+5.1803%
+5.1828%
+5.1828%
+5.1853%
+5.1853%
+5.1878%
+5.1878%
+5.1903%
+5.1903%
+5.1928%
+5.1928%
+5.1953%
+5.1953%
+5.1978%
+5.1978%
+5.2003%
+5.2003%
+5.2027%
+5.2027%
+5.2052%
+5.2052%
+5.2077%
+5.2077%
+5.2101%
 
 41
 
@@ -14419,10 +14498,6 @@ Fr. 7'706.05
 Steuerbares
 Einkommen
 
-Fr. 146'300
-Fr. 146'400
-Fr. 146'500
-Fr. 146'600
 Fr. 146'700
 Fr. 146'800
 Fr. 146'900
@@ -14452,83 +14527,89 @@ Fr. 149'200
 Fr. 149'300
 Fr. 149'400
 Fr. 149'500
+Fr. 149'600
+Fr. 149'700
+Fr. 149'800
+Fr. 149'900
 
 42
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 9'308.50
-Fr. 9'316.00
-Fr. 9'323.50
-Fr. 9'331.00
-Fr. 9'338.50
-Fr. 9'346.00
-Fr. 9'353.50
-Fr. 9'361.00
-Fr. 9'368.50
-Fr. 9'376.00
-Fr. 9'383.50
-Fr. 9'391.00
-Fr. 9'398.50
-Fr. 9'406.00
-Fr. 9'413.50
-Fr. 9'421.00
-Fr. 9'428.50
-Fr. 9'436.00
-Fr. 9'443.50
-Fr. 9'451.00
-Fr. 9'458.50
-Fr. 9'466.00
-Fr. 9'473.50
-Fr. 9'481.00
-Fr. 9'488.50
-Fr. 9'496.00
-Fr. 9'503.50
-Fr. 9'511.00
-Fr. 9'518.50
-Fr. 9'526.00
-Fr. 9'533.50
-Fr. 9'541.00
-Fr. 9'548.50
+Fr. 9'274.00
+Fr. 9'281.50
+Fr. 9'289.00
+Fr. 9'296.50
+Fr. 9'304.00
+Fr. 9'311.50
+Fr. 9'319.00
+Fr. 9'326.50
+Fr. 9'334.00
+Fr. 9'341.50
+Fr. 9'349.00
+Fr. 9'356.50
+Fr. 9'364.00
+Fr. 9'371.50
+Fr. 9'379.00
+Fr. 9'386.50
+Fr. 9'394.00
+Fr. 9'401.50
+Fr. 9'409.00
+Fr. 9'416.50
+Fr. 9'424.00
+Fr. 9'431.50
+Fr. 9'439.00
+Fr. 9'446.50
+Fr. 9'454.00
+Fr. 9'461.50
+Fr. 9'469.00
+Fr. 9'476.50
+Fr. 9'484.00
+Fr. 9'491.50
+Fr. 9'499.00
+Fr. 9'506.50
+Fr. 9'514.00
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,3626%
-6,3634%
-6,3642%
-6,3649%
-6,3657%
-6,3665%
-6,3673%
-6,3680%
-6,3688%
-6,3696%
-6,3703%
-6,3711%
-6,3719%
-6,3726%
-6,3734%
-6,3742%
-6,3749%
-6,3757%
-6,3764%
-6,3772%
-6,3780%
-6,3787%
-6,3795%
-6,3802%
-6,3810%
-6,3817%
-6,3825%
-6,3832%
-6,3840%
-6,3847%
-6,3855%
-6,3862%
-6,3870%
+6.3217%
+6.3225%
+6.3233%
+6.3241%
+6.3249%
+6.3257%
+6.3265%
+6.3273%
+6.3281%
+6.3289%
+6.3297%
+6.3305%
+6.3313%
+6.3321%
+6.3329%
+6.3337%
+6.3345%
+6.3352%
+6.3360%
+6.3368%
+6.3376%
+6.3384%
+6.3392%
+6.3399%
+6.3407%
+6.3415%
+6.3423%
+6.3430%
+6.3438%
+6.3446%
+6.3454%
+6.3461%
+6.3469%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -14536,83 +14617,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 7'711.35
-Fr. 7'719.95
-Fr. 7'725.25
-Fr. 7'734.05
-Fr. 7'739.30
-Fr. 7'747.95
-Fr. 7'753.25
-Fr. 7'762.05
-Fr. 7'767.30
-Fr. 7'776.00
-Fr. 7'781.25
-Fr. 7'789.95
-Fr. 7'795.25
-Fr. 7'804.05
-Fr. 7'809.35
-Fr. 7'818.05
-Fr. 7'823.30
-Fr. 7'832.00
-Fr. 7'837.30
-Fr. 7'846.00
-Fr. 7'851.30
-Fr. 7'860.00
-Fr. 7'865.30
-Fr. 7'874.00
-Fr. 7'879.30
-Fr. 7'888.05
-Fr. 7'893.35
-Fr. 7'902.05
-Fr. 7'907.35
-Fr. 7'915.95
-Fr. 7'921.25
-Fr. 7'930.00
-Fr. 7'935.30
+Fr. 7'643.20
+Fr. 7'651.95
+Fr. 7'657.15
+Fr. 7'666.05
+Fr. 7'671.25
+Fr. 7'680.00
+Fr. 7'685.25
+Fr. 7'694.00
+Fr. 7'699.20
+Fr. 7'707.95
+Fr. 7'713.20
+Fr. 7'721.95
+Fr. 7'727.20
+Fr. 7'735.95
+Fr. 7'741.20
+Fr. 7'749.95
+Fr. 7'755.20
+Fr. 7'764.00
+Fr. 7'769.20
+Fr. 7'778.00
+Fr. 7'783.25
+Fr. 7'792.05
+Fr. 7'797.30
+Fr. 7'805.95
+Fr. 7'811.20
+Fr. 7'820.00
+Fr. 7'825.25
+Fr. 7'833.95
+Fr. 7'839.20
+Fr. 7'848.00
+Fr. 7'853.25
+Fr. 7'861.95
+Fr. 7'867.20
 
-5,2709%
-5,2732%
-5,2732%
-5,2756%
-5,2756%
-5,2779%
-5,2779%
-5,2803%
-5,2803%
-5,2826%
-5,2826%
-5,2849%
-5,2849%
-5,2873%
-5,2873%
-5,2896%
-5,2896%
-5,2919%
-5,2919%
-5,2942%
-5,2942%
-5,2965%
-5,2965%
-5,2988%
-5,2988%
-5,3011%
-5,3011%
-5,3034%
-5,3034%
-5,3056%
-5,3056%
-5,3079%
-5,3079%
+5.2101%
+5.2125%
+5.2125%
+5.2150%
+5.2150%
+5.2174%
+5.2174%
+5.2198%
+5.2198%
+5.2222%
+5.2222%
+5.2246%
+5.2246%
+5.2270%
+5.2270%
+5.2294%
+5.2294%
+5.2318%
+5.2318%
+5.2342%
+5.2342%
+5.2366%
+5.2366%
+5.2389%
+5.2389%
+5.2413%
+5.2413%
+5.2436%
+5.2436%
+5.2460%
+5.2460%
+5.2483%
+5.2483%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 149'600
-Fr. 149'700
-Fr. 149'800
-Fr. 149'900
 Fr. 150'000
 Fr. 150'100
 Fr. 150'200
@@ -14642,81 +14721,85 @@ Fr. 152'500
 Fr. 152'600
 Fr. 152'700
 Fr. 152'800
+Fr. 152'900
+Fr. 153'000
+Fr. 153'100
+Fr. 153'200
 
 Alleinstehende
 Einfache Steuer zu
 100%
 
-Fr. 9'556.00
-Fr. 9'563.50
-Fr. 9'571.00
-Fr. 9'578.50
-Fr. 9'586.00
-Fr. 9'594.00
-Fr. 9'602.00
-Fr. 9'610.00
-Fr. 9'618.00
-Fr. 9'626.00
+Fr. 9'521.50
+Fr. 9'529.00
+Fr. 9'536.50
+Fr. 9'544.00
+Fr. 9'551.50
+Fr. 9'559.00
+Fr. 9'566.50
+Fr. 9'574.00
+Fr. 9'581.50
+Fr. 9'589.00
+Fr. 9'596.50
+Fr. 9'604.00
+Fr. 9'611.50
+Fr. 9'619.00
+Fr. 9'626.50
 Fr. 9'634.00
-Fr. 9'642.00
-Fr. 9'650.00
-Fr. 9'658.00
-Fr. 9'666.00
-Fr. 9'674.00
-Fr. 9'682.00
-Fr. 9'690.00
-Fr. 9'698.00
-Fr. 9'706.00
-Fr. 9'714.00
-Fr. 9'722.00
-Fr. 9'730.00
-Fr. 9'738.00
-Fr. 9'746.00
+Fr. 9'641.50
+Fr. 9'649.00
+Fr. 9'656.50
+Fr. 9'664.00
+Fr. 9'671.50
+Fr. 9'679.00
+Fr. 9'686.50
+Fr. 9'694.00
+Fr. 9'701.50
+Fr. 9'709.00
+Fr. 9'716.50
+Fr. 9'724.00
+Fr. 9'731.50
+Fr. 9'739.00
+Fr. 9'746.50
 Fr. 9'754.00
-Fr. 9'762.00
-Fr. 9'770.00
-Fr. 9'778.00
-Fr. 9'786.00
-Fr. 9'794.00
-Fr. 9'802.00
-Fr. 9'810.00
+Fr. 9'761.50
 
 Steuersatz in % des
 Gesamteinkommens
 
-6,3877%
-6,3884%
-6,3892%
-6,3899%
-6,3907%
-6,3917%
-6,3928%
-6,3939%
-6,3949%
-6,3960%
-6,3971%
-6,3981%
-6,3992%
-6,4003%
-6,4013%
-6,4024%
-6,4034%
-6,4045%
-6,4055%
-6,4066%
-6,4077%
-6,4087%
-6,4097%
-6,4108%
-6,4118%
-6,4129%
-6,4139%
-6,4150%
-6,4160%
-6,4170%
-6,4181%
-6,4191%
-6,4202%
+6.3477%
+6.3484%
+6.3492%
+6.3500%
+6.3507%
+6.3515%
+6.3523%
+6.3530%
+6.3538%
+6.3545%
+6.3553%
+6.3561%
+6.3568%
+6.3576%
+6.3583%
+6.3591%
+6.3598%
+6.3606%
+6.3613%
+6.3621%
+6.3628%
+6.3636%
+6.3643%
+6.3651%
+6.3658%
+6.3666%
+6.3673%
+6.3680%
+6.3688%
+6.3695%
+6.3703%
+6.3710%
+6.3717%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -14724,73 +14807,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 7'944.05
-Fr. 7'949.35
-Fr. 7'958.00
-Fr. 7'963.30
-Fr. 7'972.05
-Fr. 7'977.35
-Fr. 7'986.00
-Fr. 7'991.30
-Fr. 7'999.95
-Fr. 8'005.25
-Fr. 8'014.05
-Fr. 8'019.35
-Fr. 8'028.00
-Fr. 8'033.30
-Fr. 8'041.95
-Fr. 8'047.30
-Fr. 8'055.95
-Fr. 8'061.25
-Fr. 8'070.05
-Fr. 8'075.40
-Fr. 8'084.05
-Fr. 8'089.40
-Fr. 8'098.05
-Fr. 8'103.40
-Fr. 8'111.95
-Fr. 8'117.25
-Fr. 8'125.95
-Fr. 8'131.30
-Fr. 8'140.00
-Fr. 8'145.35
-Fr. 8'154.05
-Fr. 8'159.35
-Fr. 8'167.90
+Fr. 7'876.05
+Fr. 7'881.30
+Fr. 7'890.00
+Fr. 7'895.25
+Fr. 7'903.95
+Fr. 7'909.25
+Fr. 7'917.95
+Fr. 7'923.20
+Fr. 7'931.95
+Fr. 7'937.20
+Fr. 7'946.05
+Fr. 7'951.35
+Fr. 7'960.10
+Fr. 7'965.35
+Fr. 7'973.95
+Fr. 7'979.20
+Fr. 7'987.95
+Fr. 7'993.20
+Fr. 8'002.00
+Fr. 8'007.25
+Fr. 8'016.00
+Fr. 8'021.30
+Fr. 8'030.05
+Fr. 8'035.35
+Fr. 8'044.00
+Fr. 8'049.25
+Fr. 8'058.05
+Fr. 8'063.30
+Fr. 8'071.95
+Fr. 8'077.25
+Fr. 8'086.05
+Fr. 8'091.35
+Fr. 8'100.00
 
-5,3102%
-5,3102%
-5,3124%
-5,3124%
-5,3147%
-5,3147%
-5,3169%
-5,3169%
-5,3191%
-5,3191%
-5,3214%
-5,3214%
-5,3236%
-5,3236%
-5,3258%
-5,3258%
-5,3280%
-5,3280%
-5,3303%
-5,3303%
-5,3325%
-5,3325%
-5,3347%
-5,3347%
-5,3368%
-5,3368%
-5,3390%
-5,3390%
-5,3412%
-5,3412%
-5,3434%
-5,3434%
-5,3455%
+5.2507%
+5.2507%
+5.2530%
+5.2530%
+5.2553%
+5.2553%
+5.2576%
+5.2576%
+5.2599%
+5.2599%
+5.2623%
+5.2623%
+5.2646%
+5.2646%
+5.2668%
+5.2668%
+5.2691%
+5.2691%
+5.2714%
+5.2714%
+5.2737%
+5.2737%
+5.2760%
+5.2760%
+5.2782%
+5.2782%
+5.2805%
+5.2805%
+5.2827%
+5.2827%
+5.2850%
+5.2850%
+5.2872%
 
 43
 
@@ -14799,10 +14882,6 @@ Fr. 8'167.90
 Steuerbares
 Einkommen
 
-Fr. 152'900
-Fr. 153'000
-Fr. 153'100
-Fr. 153'200
 Fr. 153'300
 Fr. 153'400
 Fr. 153'500
@@ -14832,8 +14911,14 @@ Fr. 155'800
 Fr. 155'900
 Fr. 156'000
 Fr. 156'100
+Fr. 156'200
+Fr. 156'300
+Fr. 156'400
+Fr. 156'500
 
 44
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -14842,73 +14927,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 9'818.00
-Fr. 9'826.00
-Fr. 9'834.00
-Fr. 9'842.00
-Fr. 9'850.00
-Fr. 9'858.00
-Fr. 9'866.00
+Fr. 9'769.00
+Fr. 9'776.50
+Fr. 9'784.00
+Fr. 9'791.50
+Fr. 9'799.00
+Fr. 9'806.50
+Fr. 9'814.00
+Fr. 9'821.50
+Fr. 9'829.00
+Fr. 9'836.50
+Fr. 9'844.00
+Fr. 9'851.50
+Fr. 9'859.00
+Fr. 9'866.50
 Fr. 9'874.00
-Fr. 9'882.00
-Fr. 9'890.00
-Fr. 9'898.00
-Fr. 9'906.00
-Fr. 9'914.00
-Fr. 9'922.00
-Fr. 9'930.00
-Fr. 9'938.00
-Fr. 9'946.00
-Fr. 9'954.00
-Fr. 9'962.00
-Fr. 9'970.00
-Fr. 9'978.00
-Fr. 9'986.00
+Fr. 9'881.50
+Fr. 9'889.00
+Fr. 9'896.50
+Fr. 9'904.00
+Fr. 9'911.50
+Fr. 9'919.00
+Fr. 9'926.50
+Fr. 9'934.00
+Fr. 9'941.50
+Fr. 9'949.00
+Fr. 9'956.50
+Fr. 9'964.00
+Fr. 9'971.50
+Fr. 9'979.00
+Fr. 9'986.50
 Fr. 9'994.00
-Fr. 10'002.00
-Fr. 10'010.00
-Fr. 10'018.00
-Fr. 10'026.00
-Fr. 10'034.00
-Fr. 10'042.00
-Fr. 10'050.00
-Fr. 10'058.00
-Fr. 10'066.00
-Fr. 10'074.00
+Fr. 10'001.50
+Fr. 10'009.50
 
-6,4212%
-6,4222%
-6,4233%
-6,4243%
-6,4253%
-6,4263%
-6,4274%
-6,4284%
-6,4294%
-6,4304%
-6,4314%
-6,4325%
-6,4335%
-6,4345%
-6,4355%
-6,4365%
-6,4375%
-6,4386%
-6,4396%
-6,4406%
-6,4416%
-6,4426%
-6,4436%
-6,4446%
-6,4456%
-6,4466%
-6,4476%
-6,4486%
-6,4496%
-6,4506%
-6,4516%
-6,4526%
-6,4536%
+6.3725%
+6.3732%
+6.3739%
+6.3747%
+6.3754%
+6.3761%
+6.3769%
+6.3776%
+6.3783%
+6.3791%
+6.3798%
+6.3805%
+6.3812%
+6.3820%
+6.3827%
+6.3834%
+6.3841%
+6.3848%
+6.3856%
+6.3863%
+6.3870%
+6.3877%
+6.3884%
+6.3891%
+6.3899%
+6.3906%
+6.3913%
+6.3920%
+6.3927%
+6.3934%
+6.3941%
+6.3948%
+6.3958%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -14916,83 +15001,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 8'173.25
-Fr. 8'182.00
-Fr. 8'187.35
-Fr. 8'196.05
-Fr. 8'201.40
-Fr. 8'209.95
-Fr. 8'215.30
-Fr. 8'224.05
-Fr. 8'229.40
-Fr. 8'238.00
-Fr. 8'243.35
-Fr. 8'251.95
-Fr. 8'257.30
-Fr. 8'266.05
-Fr. 8'271.40
-Fr. 8'280.00
-Fr. 8'285.35
-Fr. 8'294.00
-Fr. 8'299.35
-Fr. 8'307.95
-Fr. 8'313.35
-Fr. 8'321.95
-Fr. 8'327.30
-Fr. 8'335.95
-Fr. 8'341.30
-Fr. 8'349.95
-Fr. 8'355.35
-Fr. 8'363.95
-Fr. 8'369.35
-Fr. 8'378.00
-Fr. 8'383.35
-Fr. 8'392.00
-Fr. 8'397.40
+Fr. 8'105.30
+Fr. 8'113.95
+Fr. 8'119.25
+Fr. 8'128.05
+Fr. 8'133.35
+Fr. 8'142.00
+Fr. 8'147.30
+Fr. 8'156.00
+Fr. 8'161.30
+Fr. 8'170.00
+Fr. 8'175.30
+Fr. 8'183.95
+Fr. 8'189.25
+Fr. 8'197.95
+Fr. 8'203.30
+Fr. 8'212.00
+Fr. 8'217.30
+Fr. 8'226.00
+Fr. 8'231.30
+Fr. 8'240.05
+Fr. 8'245.35
+Fr. 8'254.05
+Fr. 8'259.40
+Fr. 8'267.95
+Fr. 8'273.30
+Fr. 8'282.00
+Fr. 8'287.35
+Fr. 8'295.90
+Fr. 8'301.25
+Fr. 8'310.00
+Fr. 8'315.30
+Fr. 8'324.10
+Fr. 8'329.40
 
-5,3455%
-5,3477%
-5,3477%
-5,3499%
-5,3499%
-5,3520%
-5,3520%
-5,3542%
-5,3542%
-5,3563%
-5,3563%
-5,3584%
-5,3584%
-5,3606%
-5,3606%
-5,3627%
-5,3627%
-5,3648%
-5,3648%
-5,3669%
-5,3669%
-5,3690%
-5,3690%
-5,3711%
-5,3711%
-5,3732%
-5,3732%
-5,3753%
-5,3753%
-5,3774%
-5,3774%
-5,3795%
-5,3795%
+5.2872%
+5.2894%
+5.2894%
+5.2917%
+5.2917%
+5.2939%
+5.2939%
+5.2961%
+5.2961%
+5.2983%
+5.2983%
+5.3005%
+5.3005%
+5.3027%
+5.3027%
+5.3049%
+5.3049%
+5.3071%
+5.3071%
+5.3093%
+5.3093%
+5.3115%
+5.3115%
+5.3136%
+5.3136%
+5.3158%
+5.3158%
+5.3179%
+5.3179%
+5.3201%
+5.3201%
+5.3223%
+5.3223%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 156'200
-Fr. 156'300
-Fr. 156'400
-Fr. 156'500
 Fr. 156'600
 Fr. 156'700
 Fr. 156'800
@@ -15022,6 +15105,10 @@ Fr. 159'100
 Fr. 159'200
 Fr. 159'300
 Fr. 159'400
+Fr. 159'500
+Fr. 159'600
+Fr. 159'700
+Fr. 159'800
 
 Alleinstehende
 Einfache Steuer zu
@@ -15030,73 +15117,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 10'082.00
-Fr. 10'090.00
-Fr. 10'098.00
-Fr. 10'106.00
-Fr. 10'114.00
-Fr. 10'122.00
-Fr. 10'130.00
-Fr. 10'138.00
-Fr. 10'146.00
-Fr. 10'154.00
-Fr. 10'162.00
-Fr. 10'170.00
-Fr. 10'178.00
-Fr. 10'186.00
-Fr. 10'194.00
-Fr. 10'202.00
-Fr. 10'210.00
-Fr. 10'218.00
-Fr. 10'226.00
-Fr. 10'234.00
-Fr. 10'242.00
-Fr. 10'250.00
-Fr. 10'258.00
-Fr. 10'266.00
-Fr. 10'274.00
-Fr. 10'282.00
-Fr. 10'290.00
-Fr. 10'298.00
-Fr. 10'306.00
-Fr. 10'314.00
-Fr. 10'322.00
-Fr. 10'330.00
-Fr. 10'338.00
+Fr. 10'017.50
+Fr. 10'025.50
+Fr. 10'033.50
+Fr. 10'041.50
+Fr. 10'049.50
+Fr. 10'057.50
+Fr. 10'065.50
+Fr. 10'073.50
+Fr. 10'081.50
+Fr. 10'089.50
+Fr. 10'097.50
+Fr. 10'105.50
+Fr. 10'113.50
+Fr. 10'121.50
+Fr. 10'129.50
+Fr. 10'137.50
+Fr. 10'145.50
+Fr. 10'153.50
+Fr. 10'161.50
+Fr. 10'169.50
+Fr. 10'177.50
+Fr. 10'185.50
+Fr. 10'193.50
+Fr. 10'201.50
+Fr. 10'209.50
+Fr. 10'217.50
+Fr. 10'225.50
+Fr. 10'233.50
+Fr. 10'241.50
+Fr. 10'249.50
+Fr. 10'257.50
+Fr. 10'265.50
+Fr. 10'273.50
 
-6,4545%
-6,4555%
-6,4565%
-6,4575%
-6,4585%
-6,4595%
-6,4605%
-6,4614%
-6,4624%
-6,4634%
-6,4644%
-6,4654%
-6,4663%
-6,4673%
-6,4683%
-6,4692%
-6,4702%
-6,4712%
-6,4722%
-6,4731%
-6,4741%
-6,4750%
-6,4760%
-6,4770%
-6,4779%
-6,4789%
-6,4798%
-6,4808%
-6,4818%
-6,4827%
-6,4837%
-6,4846%
-6,4856%
+6.3969%
+6.3979%
+6.3989%
+6.3999%
+6.4010%
+6.4020%
+6.4030%
+6.4040%
+6.4050%
+6.4060%
+6.4070%
+6.4081%
+6.4091%
+6.4101%
+6.4111%
+6.4121%
+6.4131%
+6.4141%
+6.4151%
+6.4161%
+6.4171%
+6.4181%
+6.4191%
+6.4201%
+6.4211%
+6.4221%
+6.4231%
+6.4240%
+6.4250%
+6.4260%
+6.4270%
+6.4280%
+6.4290%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -15104,73 +15191,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 8'406.05
-Fr. 8'411.45
-Fr. 8'419.95
-Fr. 8'425.35
-Fr. 8'434.00
-Fr. 8'439.40
-Fr. 8'448.05
-Fr. 8'453.45
-Fr. 8'462.00
-Fr. 8'467.40
-Fr. 8'476.05
-Fr. 8'481.45
-Fr. 8'490.00
-Fr. 8'495.40
-Fr. 8'503.95
-Fr. 8'509.35
-Fr. 8'518.05
-Fr. 8'523.45
-Fr. 8'532.00
-Fr. 8'537.40
-Fr. 8'545.95
-Fr. 8'551.35
-Fr. 8'559.95
-Fr. 8'565.35
-Fr. 8'574.05
-Fr. 8'579.50
-Fr. 8'588.05
-Fr. 8'593.45
-Fr. 8'602.05
-Fr. 8'607.45
-Fr. 8'616.05
-Fr. 8'621.50
-Fr. 8'630.10
+Fr. 8'338.00
+Fr. 8'343.35
+Fr. 8'351.95
+Fr. 8'357.30
+Fr. 8'366.05
+Fr. 8'371.40
+Fr. 8'380.00
+Fr. 8'385.35
+Fr. 8'394.00
+Fr. 8'399.30
+Fr. 8'407.95
+Fr. 8'413.30
+Fr. 8'421.95
+Fr. 8'427.30
+Fr. 8'435.95
+Fr. 8'441.30
+Fr. 8'449.95
+Fr. 8'455.30
+Fr. 8'463.95
+Fr. 8'469.30
+Fr. 8'477.95
+Fr. 8'483.30
+Fr. 8'492.00
+Fr. 8'497.35
+Fr. 8'506.00
+Fr. 8'511.35
+Fr. 8'520.05
+Fr. 8'525.40
+Fr. 8'533.95
+Fr. 8'539.30
+Fr. 8'548.00
+Fr. 8'553.35
+Fr. 8'561.90
 
-5,3816%
-5,3816%
-5,3836%
-5,3836%
-5,3857%
-5,3857%
-5,3878%
-5,3878%
-5,3898%
-5,3898%
-5,3919%
-5,3919%
-5,3939%
-5,3939%
-5,3959%
-5,3959%
-5,3980%
-5,3980%
-5,4000%
-5,4000%
-5,4020%
-5,4020%
-5,4040%
-5,4040%
-5,4061%
-5,4061%
-5,4081%
-5,4081%
-5,4101%
-5,4101%
-5,4121%
-5,4121%
-5,4141%
+5.3244%
+5.3244%
+5.3265%
+5.3265%
+5.3287%
+5.3287%
+5.3308%
+5.3308%
+5.3329%
+5.3329%
+5.3350%
+5.3350%
+5.3371%
+5.3371%
+5.3392%
+5.3392%
+5.3413%
+5.3413%
+5.3434%
+5.3434%
+5.3455%
+5.3455%
+5.3476%
+5.3476%
+5.3497%
+5.3497%
+5.3518%
+5.3518%
+5.3538%
+5.3538%
+5.3559%
+5.3559%
+5.3579%
 
 45
 
@@ -15179,10 +15266,6 @@ Fr. 8'630.10
 Steuerbares
 Einkommen
 
-Fr. 159'500
-Fr. 159'600
-Fr. 159'700
-Fr. 159'800
 Fr. 159'900
 Fr. 160'000
 Fr. 160'100
@@ -15212,8 +15295,14 @@ Fr. 162'400
 Fr. 162'500
 Fr. 162'600
 Fr. 162'700
+Fr. 162'800
+Fr. 162'900
+Fr. 163'000
+Fr. 163'100
 
 46
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -15222,73 +15311,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 10'346.00
-Fr. 10'354.00
-Fr. 10'362.00
-Fr. 10'370.00
-Fr. 10'378.00
-Fr. 10'386.00
-Fr. 10'394.00
-Fr. 10'402.00
-Fr. 10'410.00
-Fr. 10'418.00
-Fr. 10'426.00
-Fr. 10'434.00
-Fr. 10'442.00
-Fr. 10'450.00
-Fr. 10'458.00
-Fr. 10'466.00
-Fr. 10'474.00
-Fr. 10'482.00
-Fr. 10'490.00
-Fr. 10'498.00
-Fr. 10'506.00
-Fr. 10'514.00
-Fr. 10'522.00
-Fr. 10'530.00
-Fr. 10'538.00
-Fr. 10'546.00
-Fr. 10'554.00
-Fr. 10'562.00
-Fr. 10'570.00
-Fr. 10'578.00
-Fr. 10'586.00
-Fr. 10'594.00
-Fr. 10'602.00
+Fr. 10'281.50
+Fr. 10'289.50
+Fr. 10'297.50
+Fr. 10'305.50
+Fr. 10'313.50
+Fr. 10'321.50
+Fr. 10'329.50
+Fr. 10'337.50
+Fr. 10'345.50
+Fr. 10'353.50
+Fr. 10'361.50
+Fr. 10'369.50
+Fr. 10'377.50
+Fr. 10'385.50
+Fr. 10'393.50
+Fr. 10'401.50
+Fr. 10'409.50
+Fr. 10'417.50
+Fr. 10'425.50
+Fr. 10'433.50
+Fr. 10'441.50
+Fr. 10'449.50
+Fr. 10'457.50
+Fr. 10'465.50
+Fr. 10'473.50
+Fr. 10'481.50
+Fr. 10'489.50
+Fr. 10'497.50
+Fr. 10'505.50
+Fr. 10'513.50
+Fr. 10'521.50
+Fr. 10'529.50
+Fr. 10'537.50
 
-6,4865%
-6,4875%
-6,4884%
-6,4894%
-6,4903%
-6,4913%
-6,4922%
-6,4931%
-6,4941%
-6,4950%
-6,4960%
-6,4969%
-6,4978%
-6,4988%
-6,4997%
-6,5006%
-6,5016%
-6,5025%
-6,5034%
-6,5043%
-6,5053%
-6,5062%
-6,5071%
-6,5080%
-6,5090%
-6,5099%
-6,5108%
-6,5117%
-6,5126%
-6,5135%
-6,5145%
-6,5154%
-6,5163%
+6.4300%
+6.4309%
+6.4319%
+6.4329%
+6.4339%
+6.4349%
+6.4358%
+6.4368%
+6.4378%
+6.4387%
+6.4397%
+6.4407%
+6.4417%
+6.4426%
+6.4436%
+6.4445%
+6.4455%
+6.4465%
+6.4474%
+6.4484%
+6.4494%
+6.4503%
+6.4513%
+6.4522%
+6.4532%
+6.4541%
+6.4551%
+6.4560%
+6.4570%
+6.4579%
+6.4589%
+6.4598%
+6.4608%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -15296,83 +15385,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 8'635.50
-Fr. 8'643.95
-Fr. 8'649.35
-Fr. 8'657.95
-Fr. 8'663.40
-Fr. 8'672.00
-Fr. 8'677.40
-Fr. 8'687.00
-Fr. 8'692.45
-Fr. 8'702.00
-Fr. 8'707.45
-Fr. 8'717.05
-Fr. 8'722.45
-Fr. 8'731.90
-Fr. 8'737.35
-Fr. 8'746.95
-Fr. 8'752.40
-Fr. 8'762.05
-Fr. 8'767.45
-Fr. 8'776.95
-Fr. 8'782.35
-Fr. 8'792.00
-Fr. 8'797.45
-Fr. 8'806.95
-Fr. 8'812.40
-Fr. 8'822.05
-Fr. 8'827.50
-Fr. 8'837.00
-Fr. 8'842.45
-Fr. 8'851.95
-Fr. 8'857.40
-Fr. 8'867.05
-Fr. 8'872.50
+Fr. 8'567.30
+Fr. 8'576.00
+Fr. 8'581.35
+Fr. 8'589.90
+Fr. 8'595.30
+Fr. 8'604.00
+Fr. 8'609.40
+Fr. 8'617.95
+Fr. 8'623.30
+Fr. 8'632.05
+Fr. 8'637.45
+Fr. 8'646.00
+Fr. 8'651.40
+Fr. 8'660.00
+Fr. 8'665.35
+Fr. 8'673.95
+Fr. 8'679.35
+Fr. 8'687.95
+Fr. 8'693.30
+Fr. 8'701.95
+Fr. 8'707.30
+Fr. 8'715.90
+Fr. 8'721.30
+Fr. 8'729.95
+Fr. 8'735.30
+Fr. 8'743.95
+Fr. 8'749.35
+Fr. 8'757.95
+Fr. 8'763.35
+Fr. 8'772.00
+Fr. 8'777.40
+Fr. 8'786.05
+Fr. 8'791.40
 
-5,4141%
-5,4160%
-5,4160%
-5,4180%
-5,4180%
-5,4200%
-5,4200%
-5,4226%
-5,4226%
-5,4252%
-5,4252%
-5,4278%
-5,4278%
-5,4303%
-5,4303%
-5,4329%
-5,4329%
-5,4355%
-5,4355%
-5,4380%
-5,4380%
-5,4406%
-5,4406%
-5,4431%
-5,4431%
-5,4457%
-5,4457%
-5,4482%
-5,4482%
-5,4507%
-5,4507%
-5,4533%
-5,4533%
+5.3579%
+5.3600%
+5.3600%
+5.3620%
+5.3620%
+5.3641%
+5.3641%
+5.3661%
+5.3661%
+5.3682%
+5.3682%
+5.3702%
+5.3702%
+5.3722%
+5.3722%
+5.3742%
+5.3742%
+5.3762%
+5.3762%
+5.3782%
+5.3782%
+5.3802%
+5.3802%
+5.3822%
+5.3822%
+5.3842%
+5.3842%
+5.3862%
+5.3862%
+5.3882%
+5.3882%
+5.3902%
+5.3902%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 162'800
-Fr. 162'900
-Fr. 163'000
-Fr. 163'100
 Fr. 163'200
 Fr. 163'300
 Fr. 163'400
@@ -15402,6 +15489,10 @@ Fr. 165'700
 Fr. 165'800
 Fr. 165'900
 Fr. 166'000
+Fr. 166'100
+Fr. 166'200
+Fr. 166'300
+Fr. 166'400
 
 Alleinstehende
 Einfache Steuer zu
@@ -15410,73 +15501,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 10'610.00
-Fr. 10'618.00
-Fr. 10'626.00
-Fr. 10'634.00
-Fr. 10'642.00
-Fr. 10'650.00
-Fr. 10'658.00
-Fr. 10'666.00
-Fr. 10'674.00
-Fr. 10'682.00
-Fr. 10'690.00
-Fr. 10'698.00
-Fr. 10'706.00
-Fr. 10'714.00
-Fr. 10'722.00
-Fr. 10'730.00
-Fr. 10'738.00
-Fr. 10'746.00
-Fr. 10'754.00
-Fr. 10'762.00
-Fr. 10'770.00
-Fr. 10'778.00
-Fr. 10'786.00
-Fr. 10'794.00
-Fr. 10'802.00
-Fr. 10'810.00
-Fr. 10'818.00
-Fr. 10'826.00
-Fr. 10'834.00
-Fr. 10'842.00
-Fr. 10'850.00
-Fr. 10'858.00
-Fr. 10'866.00
+Fr. 10'545.50
+Fr. 10'553.50
+Fr. 10'561.50
+Fr. 10'569.50
+Fr. 10'577.50
+Fr. 10'585.50
+Fr. 10'593.50
+Fr. 10'601.50
+Fr. 10'609.50
+Fr. 10'617.50
+Fr. 10'625.50
+Fr. 10'633.50
+Fr. 10'641.50
+Fr. 10'649.50
+Fr. 10'657.50
+Fr. 10'665.50
+Fr. 10'673.50
+Fr. 10'681.50
+Fr. 10'689.50
+Fr. 10'697.50
+Fr. 10'705.50
+Fr. 10'713.50
+Fr. 10'721.50
+Fr. 10'729.50
+Fr. 10'737.50
+Fr. 10'745.50
+Fr. 10'753.50
+Fr. 10'761.50
+Fr. 10'769.50
+Fr. 10'777.50
+Fr. 10'785.50
+Fr. 10'793.50
+Fr. 10'801.50
 
-6,5172%
-6,5181%
-6,5190%
-6,5199%
-6,5208%
-6,5217%
-6,5226%
-6,5235%
-6,5244%
-6,5254%
-6,5263%
-6,5272%
-6,5280%
-6,5289%
-6,5298%
-6,5307%
-6,5316%
-6,5325%
-6,5334%
-6,5343%
-6,5352%
-6,5361%
-6,5370%
-6,5379%
-6,5387%
-6,5396%
-6,5405%
-6,5414%
-6,5423%
-6,5432%
-6,5440%
-6,5449%
-6,5458%
+6.4617%
+6.4626%
+6.4636%
+6.4645%
+6.4655%
+6.4664%
+6.4673%
+6.4683%
+6.4692%
+6.4701%
+6.4711%
+6.4720%
+6.4729%
+6.4739%
+6.4748%
+6.4757%
+6.4766%
+6.4776%
+6.4785%
+6.4794%
+6.4803%
+6.4812%
+6.4822%
+6.4831%
+6.4840%
+6.4849%
+6.4858%
+6.4867%
+6.4877%
+6.4886%
+6.4895%
+6.4904%
+6.4913%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -15484,73 +15575,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 8'882.05
-Fr. 8'887.50
-Fr. 8'897.05
-Fr. 8'902.50
+Fr. 8'800.05
+Fr. 8'805.45
+Fr. 8'813.95
+Fr. 8'819.35
+Fr. 8'828.00
+Fr. 8'833.40
+Fr. 8'841.90
+Fr. 8'847.30
+Fr. 8'856.00
+Fr. 8'861.40
+Fr. 8'869.90
+Fr. 8'875.30
+Fr. 8'884.00
+Fr. 8'889.40
+Fr. 8'897.95
+Fr. 8'903.35
 Fr. 8'912.05
-Fr. 8'917.50
-Fr. 8'927.05
-Fr. 8'932.50
-Fr. 8'942.05
-Fr. 8'947.50
-Fr. 8'957.10
-Fr. 8'962.55
-Fr. 8'971.95
-Fr. 8'977.40
-Fr. 8'987.00
-Fr. 8'992.45
-Fr. 9'002.05
-Fr. 9'007.55
-Fr. 9'016.95
-Fr. 9'022.45
-Fr. 9'032.05
-Fr. 9'037.50
-Fr. 9'046.95
-Fr. 9'052.45
-Fr. 9'062.05
-Fr. 9'067.55
-Fr. 9'077.00
-Fr. 9'082.45
-Fr. 9'091.95
-Fr. 9'097.45
-Fr. 9'107.05
-Fr. 9'112.55
-Fr. 9'122.05
+Fr. 8'917.45
+Fr. 8'926.00
+Fr. 8'931.40
+Fr. 8'939.95
+Fr. 8'945.35
+Fr. 8'953.95
+Fr. 8'959.35
+Fr. 8'968.05
+Fr. 8'973.50
+Fr. 8'982.05
+Fr. 8'987.45
+Fr. 8'996.05
+Fr. 9'001.45
+Fr. 9'010.05
+Fr. 9'015.45
+Fr. 9'024.05
 
-5,4558%
-5,4558%
-5,4583%
-5,4583%
-5,4608%
-5,4608%
-5,4633%
-5,4633%
-5,4658%
-5,4658%
-5,4683%
-5,4683%
-5,4707%
-5,4707%
-5,4732%
-5,4732%
-5,4757%
-5,4757%
-5,4781%
-5,4781%
-5,4806%
-5,4806%
-5,4830%
-5,4830%
-5,4855%
-5,4855%
-5,4879%
-5,4879%
-5,4903%
-5,4903%
-5,4928%
-5,4928%
-5,4952%
+5.3922%
+5.3922%
+5.3941%
+5.3941%
+5.3961%
+5.3961%
+5.3980%
+5.3980%
+5.4000%
+5.4000%
+5.4019%
+5.4019%
+5.4039%
+5.4039%
+5.4058%
+5.4058%
+5.4078%
+5.4078%
+5.4097%
+5.4097%
+5.4116%
+5.4116%
+5.4135%
+5.4135%
+5.4155%
+5.4155%
+5.4174%
+5.4174%
+5.4193%
+5.4193%
+5.4212%
+5.4212%
+5.4231%
 
 47
 
@@ -15559,10 +15650,6 @@ Fr. 9'122.05
 Steuerbares
 Einkommen
 
-Fr. 166'100
-Fr. 166'200
-Fr. 166'300
-Fr. 166'400
 Fr. 166'500
 Fr. 166'600
 Fr. 166'700
@@ -15592,8 +15679,14 @@ Fr. 169'000
 Fr. 169'100
 Fr. 169'200
 Fr. 169'300
+Fr. 169'400
+Fr. 169'500
+Fr. 169'600
+Fr. 169'700
 
 48
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -15602,73 +15695,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 10'874.00
-Fr. 10'882.00
-Fr. 10'890.00
-Fr. 10'898.00
-Fr. 10'906.00
-Fr. 10'914.00
-Fr. 10'922.00
-Fr. 10'930.00
-Fr. 10'938.00
-Fr. 10'946.00
-Fr. 10'954.00
-Fr. 10'962.00
-Fr. 10'970.00
-Fr. 10'978.00
-Fr. 10'986.00
-Fr. 10'994.00
-Fr. 11'002.00
-Fr. 11'010.00
-Fr. 11'018.00
-Fr. 11'026.00
-Fr. 11'034.00
-Fr. 11'042.00
-Fr. 11'050.00
-Fr. 11'058.00
-Fr. 11'066.00
-Fr. 11'074.00
-Fr. 11'082.00
-Fr. 11'090.00
-Fr. 11'098.00
-Fr. 11'106.00
-Fr. 11'114.00
-Fr. 11'122.00
-Fr. 11'130.00
+Fr. 10'809.50
+Fr. 10'817.50
+Fr. 10'825.50
+Fr. 10'833.50
+Fr. 10'841.50
+Fr. 10'849.50
+Fr. 10'857.50
+Fr. 10'865.50
+Fr. 10'873.50
+Fr. 10'881.50
+Fr. 10'889.50
+Fr. 10'897.50
+Fr. 10'905.50
+Fr. 10'913.50
+Fr. 10'921.50
+Fr. 10'929.50
+Fr. 10'937.50
+Fr. 10'945.50
+Fr. 10'953.50
+Fr. 10'961.50
+Fr. 10'969.50
+Fr. 10'977.50
+Fr. 10'985.50
+Fr. 10'993.50
+Fr. 11'001.50
+Fr. 11'009.50
+Fr. 11'017.50
+Fr. 11'025.50
+Fr. 11'033.50
+Fr. 11'041.50
+Fr. 11'049.50
+Fr. 11'057.50
+Fr. 11'065.50
 
-6,5467%
-6,5475%
-6,5484%
-6,5493%
-6,5502%
-6,5510%
-6,5519%
-6,5528%
-6,5536%
-6,5545%
-6,5554%
-6,5562%
-6,5571%
-6,5579%
-6,5588%
-6,5597%
-6,5605%
-6,5614%
-6,5622%
-6,5631%
-6,5640%
-6,5648%
-6,5657%
-6,5665%
-6,5674%
-6,5682%
-6,5691%
-6,5699%
-6,5708%
-6,5716%
-6,5724%
-6,5733%
-6,5741%
+6.4922%
+6.4931%
+6.4940%
+6.4949%
+6.4958%
+6.4967%
+6.4976%
+6.4985%
+6.4994%
+6.5003%
+6.5012%
+6.5021%
+6.5030%
+6.5039%
+6.5048%
+6.5057%
+6.5065%
+6.5074%
+6.5083%
+6.5092%
+6.5101%
+6.5110%
+6.5119%
+6.5127%
+6.5136%
+6.5145%
+6.5154%
+6.5163%
+6.5171%
+6.5180%
+6.5189%
+6.5198%
+6.5206%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -15676,83 +15769,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 9'127.55
-Fr. 9'137.00
-Fr. 9'142.50
-Fr. 9'152.00
-Fr. 9'157.50
-Fr. 9'167.00
-Fr. 9'172.50
-Fr. 9'182.00
-Fr. 9'187.50
-Fr. 9'197.00
-Fr. 9'202.55
-Fr. 9'212.05
-Fr. 9'217.55
-Fr. 9'226.90
-Fr. 9'232.45
-Fr. 9'241.95
-Fr. 9'247.50
-Fr. 9'257.00
-Fr. 9'262.55
-Fr. 9'271.90
-Fr. 9'277.45
-Fr. 9'287.00
-Fr. 9'292.50
-Fr. 9'302.10
-Fr. 9'307.60
-Fr. 9'317.00
-Fr. 9'322.55
-Fr. 9'331.95
-Fr. 9'337.45
-Fr. 9'347.05
-Fr. 9'352.60
-Fr. 9'362.00
-Fr. 9'367.55
+Fr. 9'029.45
+Fr. 9'038.05
+Fr. 9'043.50
+Fr. 9'053.05
+Fr. 9'058.50
+Fr. 9'067.95
+Fr. 9'073.35
+Fr. 9'082.95
+Fr. 9'088.40
+Fr. 9'098.00
+Fr. 9'103.45
+Fr. 9'113.10
+Fr. 9'118.50
+Fr. 9'128.00
+Fr. 9'133.40
+Fr. 9'143.05
+Fr. 9'148.50
+Fr. 9'158.00
+Fr. 9'163.45
+Fr. 9'172.90
+Fr. 9'178.35
+Fr. 9'188.05
+Fr. 9'193.50
+Fr. 9'203.00
+Fr. 9'208.45
+Fr. 9'217.95
+Fr. 9'223.40
+Fr. 9'233.05
+Fr. 9'238.55
+Fr. 9'248.05
+Fr. 9'253.50
+Fr. 9'263.05
+Fr. 9'268.50
 
-5,4952%
-5,4976%
-5,4976%
-5,5000%
-5,5000%
-5,5024%
-5,5024%
-5,5048%
-5,5048%
-5,5072%
-5,5072%
-5,5096%
-5,5096%
-5,5119%
-5,5119%
-5,5143%
-5,5143%
-5,5167%
-5,5167%
-5,5190%
-5,5190%
-5,5214%
-5,5214%
-5,5238%
-5,5238%
-5,5261%
-5,5261%
-5,5284%
-5,5284%
-5,5308%
-5,5308%
-5,5331%
-5,5331%
+5.4231%
+5.4250%
+5.4250%
+5.4275%
+5.4275%
+5.4299%
+5.4299%
+5.4324%
+5.4324%
+5.4349%
+5.4349%
+5.4374%
+5.4374%
+5.4398%
+5.4398%
+5.4423%
+5.4423%
+5.4447%
+5.4447%
+5.4471%
+5.4471%
+5.4496%
+5.4496%
+5.4520%
+5.4520%
+5.4544%
+5.4544%
+5.4569%
+5.4569%
+5.4593%
+5.4593%
+5.4617%
+5.4617%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 169'400
-Fr. 169'500
-Fr. 169'600
-Fr. 169'700
 Fr. 169'800
 Fr. 169'900
 Fr. 170'000
@@ -15782,6 +15873,10 @@ Fr. 172'300
 Fr. 172'400
 Fr. 172'500
 Fr. 172'600
+Fr. 172'700
+Fr. 172'800
+Fr. 172'900
+Fr. 173'000
 
 Alleinstehende
 Einfache Steuer zu
@@ -15790,73 +15885,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 11'138.00
-Fr. 11'146.00
-Fr. 11'154.00
-Fr. 11'162.00
-Fr. 11'170.00
-Fr. 11'178.00
-Fr. 11'186.00
-Fr. 11'194.00
-Fr. 11'202.00
-Fr. 11'210.00
-Fr. 11'218.00
-Fr. 11'226.00
-Fr. 11'234.00
-Fr. 11'242.00
-Fr. 11'250.00
-Fr. 11'258.00
-Fr. 11'266.00
-Fr. 11'274.00
-Fr. 11'282.00
-Fr. 11'290.00
-Fr. 11'298.00
-Fr. 11'306.00
-Fr. 11'314.00
-Fr. 11'322.00
-Fr. 11'330.00
-Fr. 11'338.00
-Fr. 11'346.00
-Fr. 11'354.00
-Fr. 11'362.00
-Fr. 11'370.00
-Fr. 11'378.00
-Fr. 11'386.00
-Fr. 11'394.00
+Fr. 11'073.50
+Fr. 11'081.50
+Fr. 11'089.50
+Fr. 11'097.50
+Fr. 11'105.50
+Fr. 11'113.50
+Fr. 11'121.50
+Fr. 11'129.50
+Fr. 11'137.50
+Fr. 11'145.50
+Fr. 11'153.50
+Fr. 11'161.50
+Fr. 11'169.50
+Fr. 11'177.50
+Fr. 11'185.50
+Fr. 11'193.50
+Fr. 11'201.50
+Fr. 11'209.50
+Fr. 11'217.50
+Fr. 11'225.50
+Fr. 11'233.50
+Fr. 11'241.50
+Fr. 11'249.50
+Fr. 11'257.50
+Fr. 11'265.50
+Fr. 11'273.50
+Fr. 11'281.50
+Fr. 11'289.50
+Fr. 11'297.50
+Fr. 11'305.50
+Fr. 11'313.50
+Fr. 11'321.50
+Fr. 11'329.50
 
-6,5750%
-6,5758%
-6,5767%
-6,5775%
-6,5783%
-6,5792%
-6,5800%
-6,5808%
-6,5817%
-6,5825%
-6,5833%
-6,5842%
-6,5850%
-6,5858%
-6,5867%
-6,5875%
-6,5883%
-6,5891%
-6,5900%
-6,5908%
-6,5916%
-6,5924%
-6,5932%
-6,5941%
-6,5949%
-6,5957%
-6,5965%
-6,5973%
-6,5981%
-6,5990%
-6,5998%
-6,6006%
-6,6014%
+6.5215%
+6.5224%
+6.5232%
+6.5241%
+6.5250%
+6.5258%
+6.5267%
+6.5276%
+6.5284%
+6.5293%
+6.5302%
+6.5310%
+6.5319%
+6.5327%
+6.5336%
+6.5344%
+6.5353%
+6.5362%
+6.5370%
+6.5379%
+6.5387%
+6.5396%
+6.5404%
+6.5413%
+6.5421%
+6.5429%
+6.5438%
+6.5446%
+6.5455%
+6.5463%
+6.5472%
+6.5480%
+6.5488%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -15864,73 +15959,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 9'376.95
-Fr. 9'382.50
-Fr. 9'391.95
-Fr. 9'397.50
-Fr. 9'406.90
-Fr. 9'412.45
-Fr. 9'422.10
-Fr. 9'427.60
-Fr. 9'437.10
-Fr. 9'442.60
-Fr. 9'451.90
-Fr. 9'457.45
-Fr. 9'466.95
-Fr. 9'472.50
-Fr. 9'481.95
-Fr. 9'487.50
-Fr. 9'497.00
-Fr. 9'502.55
-Fr. 9'512.05
-Fr. 9'517.60
-Fr. 9'526.95
-Fr. 9'532.50
-Fr. 9'542.00
-Fr. 9'547.55
-Fr. 9'557.05
-Fr. 9'562.65
-Fr. 9'571.95
-Fr. 9'577.55
-Fr. 9'587.05
-Fr. 9'592.65
-Fr. 9'602.00
-Fr. 9'607.55
-Fr. 9'616.95
+Fr. 9'278.05
+Fr. 9'283.50
+Fr. 9'293.05
+Fr. 9'298.50
+Fr. 9'308.05
+Fr. 9'313.55
+Fr. 9'322.90
+Fr. 9'328.40
+Fr. 9'337.95
+Fr. 9'343.45
+Fr. 9'353.00
+Fr. 9'358.50
+Fr. 9'368.05
+Fr. 9'373.55
+Fr. 9'382.95
+Fr. 9'388.45
+Fr. 9'398.05
+Fr. 9'403.50
+Fr. 9'412.95
+Fr. 9'418.45
+Fr. 9'428.05
+Fr. 9'433.55
+Fr. 9'442.95
+Fr. 9'448.45
+Fr. 9'458.10
+Fr. 9'463.60
+Fr. 9'473.05
+Fr. 9'478.55
+Fr. 9'488.00
+Fr. 9'493.50
+Fr. 9'502.95
+Fr. 9'508.45
+Fr. 9'517.95
 
-5,5354%
-5,5354%
-5,5377%
-5,5377%
-5,5400%
-5,5400%
-5,5424%
-5,5424%
-5,5447%
-5,5447%
-5,5469%
-5,5469%
-5,5492%
-5,5492%
-5,5515%
-5,5515%
-5,5538%
-5,5538%
-5,5561%
-5,5561%
-5,5583%
-5,5583%
-5,5606%
-5,5606%
-5,5629%
-5,5629%
-5,5651%
-5,5651%
-5,5674%
-5,5674%
-5,5696%
-5,5696%
-5,5718%
+5.4641%
+5.4641%
+5.4665%
+5.4665%
+5.4689%
+5.4689%
+5.4712%
+5.4712%
+5.4736%
+5.4736%
+5.4760%
+5.4760%
+5.4784%
+5.4784%
+5.4807%
+5.4807%
+5.4831%
+5.4831%
+5.4854%
+5.4854%
+5.4878%
+5.4878%
+5.4901%
+5.4901%
+5.4925%
+5.4925%
+5.4948%
+5.4948%
+5.4971%
+5.4971%
+5.4994%
+5.4994%
+5.5017%
 
 49
 
@@ -15939,10 +16034,6 @@ Fr. 9'616.95
 Steuerbares
 Einkommen
 
-Fr. 172'700
-Fr. 172'800
-Fr. 172'900
-Fr. 173'000
 Fr. 173'100
 Fr. 173'200
 Fr. 173'300
@@ -15972,8 +16063,14 @@ Fr. 175'600
 Fr. 175'700
 Fr. 175'800
 Fr. 175'900
+Fr. 176'000
+Fr. 176'100
+Fr. 176'200
+Fr. 176'300
 
 50
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -15982,73 +16079,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 11'402.00
-Fr. 11'410.00
-Fr. 11'418.00
-Fr. 11'426.00
-Fr. 11'434.00
-Fr. 11'442.00
-Fr. 11'450.00
-Fr. 11'458.00
-Fr. 11'466.00
-Fr. 11'474.00
-Fr. 11'482.00
-Fr. 11'490.00
-Fr. 11'498.00
-Fr. 11'506.00
-Fr. 11'514.00
-Fr. 11'522.00
-Fr. 11'530.00
-Fr. 11'538.00
-Fr. 11'546.00
-Fr. 11'554.00
-Fr. 11'562.00
-Fr. 11'570.00
-Fr. 11'578.00
-Fr. 11'586.00
-Fr. 11'594.00
-Fr. 11'602.00
-Fr. 11'610.00
-Fr. 11'618.00
-Fr. 11'626.00
-Fr. 11'634.00
-Fr. 11'642.00
-Fr. 11'650.00
-Fr. 11'658.00
+Fr. 11'337.50
+Fr. 11'345.50
+Fr. 11'353.50
+Fr. 11'361.50
+Fr. 11'369.50
+Fr. 11'377.50
+Fr. 11'385.50
+Fr. 11'393.50
+Fr. 11'401.50
+Fr. 11'409.50
+Fr. 11'417.50
+Fr. 11'425.50
+Fr. 11'433.50
+Fr. 11'441.50
+Fr. 11'449.50
+Fr. 11'457.50
+Fr. 11'465.50
+Fr. 11'473.50
+Fr. 11'481.50
+Fr. 11'489.50
+Fr. 11'497.50
+Fr. 11'505.50
+Fr. 11'513.50
+Fr. 11'521.50
+Fr. 11'529.50
+Fr. 11'537.50
+Fr. 11'545.50
+Fr. 11'553.50
+Fr. 11'561.50
+Fr. 11'569.50
+Fr. 11'577.50
+Fr. 11'585.50
+Fr. 11'593.50
 
-6,6022%
-6,6030%
-6,6038%
-6,6046%
-6,6054%
-6,6062%
-6,6070%
-6,6078%
-6,6086%
-6,6094%
-6,6102%
-6,6110%
-6,6118%
-6,6126%
-6,6134%
-6,6142%
-6,6150%
-6,6158%
-6,6166%
-6,6174%
-6,6182%
-6,6190%
-6,6198%
-6,6206%
-6,6214%
-6,6221%
-6,6229%
-6,6237%
-6,6245%
-6,6253%
-6,6261%
-6,6268%
-6,6276%
+6.5497%
+6.5505%
+6.5514%
+6.5522%
+6.5530%
+6.5539%
+6.5547%
+6.5555%
+6.5564%
+6.5572%
+6.5580%
+6.5588%
+6.5597%
+6.5605%
+6.5613%
+6.5621%
+6.5630%
+6.5638%
+6.5646%
+6.5654%
+6.5662%
+6.5671%
+6.5679%
+6.5687%
+6.5695%
+6.5703%
+6.5711%
+6.5720%
+6.5728%
+6.5736%
+6.5744%
+6.5752%
+6.5760%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -16056,83 +16153,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 9'622.50
-Fr. 9'632.05
-Fr. 9'637.60
-Fr. 9'647.00
-Fr. 9'652.60
-Fr. 9'661.95
-Fr. 9'667.55
-Fr. 9'676.95
-Fr. 9'682.50
-Fr. 9'691.90
-Fr. 9'697.50
-Fr. 9'707.10
-Fr. 9'712.65
-Fr. 9'722.10
-Fr. 9'727.65
-Fr. 9'737.10
-Fr. 9'742.65
-Fr. 9'751.90
-Fr. 9'757.50
-Fr. 9'766.95
-Fr. 9'772.55
-Fr. 9'782.00
-Fr. 9'787.60
-Fr. 9'797.05
-Fr. 9'802.60
-Fr. 9'812.10
-Fr. 9'817.70
-Fr. 9'826.95
-Fr. 9'832.55
-Fr. 9'842.05
-Fr. 9'847.65
-Fr. 9'856.95
-Fr. 9'862.55
+Fr. 9'523.45
+Fr. 9'532.95
+Fr. 9'538.45
+Fr. 9'547.90
+Fr. 9'553.45
+Fr. 9'562.95
+Fr. 9'568.45
+Fr. 9'577.95
+Fr. 9'583.45
+Fr. 9'592.95
+Fr. 9'598.50
+Fr. 9'608.00
+Fr. 9'613.50
+Fr. 9'623.05
+Fr. 9'628.55
+Fr. 9'637.90
+Fr. 9'643.45
+Fr. 9'653.00
+Fr. 9'658.50
+Fr. 9'668.05
+Fr. 9'673.55
+Fr. 9'682.95
+Fr. 9'688.50
+Fr. 9'698.05
+Fr. 9'703.55
+Fr. 9'712.95
+Fr. 9'718.50
+Fr. 9'728.05
+Fr. 9'733.60
+Fr. 9'743.00
+Fr. 9'748.55
+Fr. 9'757.95
+Fr. 9'763.50
 
-5,5718%
-5,5741%
-5,5741%
-5,5763%
-5,5763%
-5,5785%
-5,5785%
-5,5807%
-5,5807%
-5,5829%
-5,5829%
-5,5852%
-5,5852%
-5,5874%
-5,5874%
-5,5896%
-5,5896%
-5,5917%
-5,5917%
-5,5939%
-5,5939%
-5,5961%
-5,5961%
-5,5983%
-5,5983%
-5,6005%
-5,6005%
-5,6026%
-5,6026%
-5,6048%
-5,6048%
-5,6069%
-5,6069%
+5.5017%
+5.5040%
+5.5040%
+5.5063%
+5.5063%
+5.5086%
+5.5086%
+5.5109%
+5.5109%
+5.5132%
+5.5132%
+5.5155%
+5.5155%
+5.5178%
+5.5178%
+5.5200%
+5.5200%
+5.5223%
+5.5223%
+5.5246%
+5.5246%
+5.5268%
+5.5268%
+5.5291%
+5.5291%
+5.5313%
+5.5313%
+5.5336%
+5.5336%
+5.5358%
+5.5358%
+5.5380%
+5.5380%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 176'000
-Fr. 176'100
-Fr. 176'200
-Fr. 176'300
 Fr. 176'400
 Fr. 176'500
 Fr. 176'600
@@ -16162,6 +16257,10 @@ Fr. 178'900
 Fr. 179'000
 Fr. 179'100
 Fr. 179'200
+Fr. 179'300
+Fr. 179'400
+Fr. 179'500
+Fr. 179'600
 
 Alleinstehende
 Einfache Steuer zu
@@ -16170,73 +16269,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 11'666.00
-Fr. 11'674.00
-Fr. 11'682.00
-Fr. 11'690.00
-Fr. 11'698.00
-Fr. 11'706.00
-Fr. 11'714.00
-Fr. 11'722.00
-Fr. 11'730.00
-Fr. 11'738.00
-Fr. 11'746.00
-Fr. 11'754.00
-Fr. 11'762.00
-Fr. 11'770.00
-Fr. 11'778.00
-Fr. 11'786.00
-Fr. 11'794.00
-Fr. 11'802.00
-Fr. 11'810.00
-Fr. 11'818.00
-Fr. 11'826.00
-Fr. 11'834.00
-Fr. 11'842.00
-Fr. 11'850.00
-Fr. 11'858.00
-Fr. 11'866.00
-Fr. 11'874.00
-Fr. 11'882.00
-Fr. 11'890.00
-Fr. 11'898.00
-Fr. 11'906.00
-Fr. 11'914.00
-Fr. 11'922.00
+Fr. 11'601.50
+Fr. 11'609.50
+Fr. 11'617.50
+Fr. 11'625.50
+Fr. 11'633.50
+Fr. 11'641.50
+Fr. 11'649.50
+Fr. 11'657.50
+Fr. 11'665.50
+Fr. 11'673.50
+Fr. 11'681.50
+Fr. 11'689.50
+Fr. 11'697.50
+Fr. 11'705.50
+Fr. 11'713.50
+Fr. 11'721.50
+Fr. 11'729.50
+Fr. 11'737.50
+Fr. 11'745.50
+Fr. 11'753.50
+Fr. 11'761.50
+Fr. 11'769.50
+Fr. 11'777.50
+Fr. 11'785.50
+Fr. 11'793.50
+Fr. 11'801.50
+Fr. 11'809.50
+Fr. 11'817.50
+Fr. 11'825.50
+Fr. 11'833.50
+Fr. 11'841.50
+Fr. 11'849.50
+Fr. 11'857.50
 
-6,6284%
-6,6292%
-6,6300%
-6,6307%
-6,6315%
-6,6323%
-6,6331%
-6,6338%
-6,6346%
-6,6354%
-6,6362%
-6,6369%
-6,6377%
-6,6385%
-6,6392%
-6,6400%
-6,6408%
-6,6415%
-6,6423%
-6,6431%
-6,6438%
-6,6446%
-6,6453%
-6,6461%
-6,6469%
-6,6476%
-6,6484%
-6,6491%
-6,6499%
-6,6506%
-6,6514%
-6,6521%
-6,6529%
+6.5768%
+6.5776%
+6.5784%
+6.5792%
+6.5800%
+6.5808%
+6.5816%
+6.5824%
+6.5832%
+6.5840%
+6.5848%
+6.5856%
+6.5864%
+6.5872%
+6.5880%
+6.5888%
+6.5896%
+6.5904%
+6.5912%
+6.5920%
+6.5928%
+6.5936%
+6.5943%
+6.5951%
+6.5959%
+6.5967%
+6.5975%
+6.5983%
+6.5991%
+6.5998%
+6.6006%
+6.6014%
+6.6022%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -16244,73 +16343,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 9'872.00
-Fr. 9'877.65
-Fr. 9'886.95
-Fr. 9'892.55
-Fr. 9'902.05
-Fr. 9'907.65
-Fr. 9'916.95
-Fr. 9'922.60
-Fr. 9'931.90
-Fr. 9'937.55
-Fr. 9'947.05
-Fr. 9'952.65
-Fr. 9'962.00
-Fr. 9'967.65
-Fr. 9'977.00
-Fr. 9'982.60
-Fr. 9'991.95
-Fr. 9'997.60
-Fr. 10'006.95
-Fr. 10'012.55
-Fr. 10'021.95
-Fr. 10'027.55
-Fr. 10'036.95
-Fr. 10'042.55
-Fr. 10'051.95
-Fr. 10'057.60
-Fr. 10'066.95
-Fr. 10'072.60
-Fr. 10'082.00
-Fr. 10'087.65
-Fr. 10'097.05
-Fr. 10'102.65
-Fr. 10'112.10
+Fr. 9'772.90
+Fr. 9'778.45
+Fr. 9'788.05
+Fr. 9'793.60
+Fr. 9'803.05
+Fr. 9'808.55
+Fr. 9'818.00
+Fr. 9'823.55
+Fr. 9'833.00
+Fr. 9'838.55
+Fr. 9'848.00
+Fr. 9'853.55
+Fr. 9'863.00
+Fr. 9'868.55
+Fr. 9'878.05
+Fr. 9'883.60
+Fr. 9'893.05
+Fr. 9'898.60
+Fr. 9'907.90
+Fr. 9'913.50
+Fr. 9'922.95
+Fr. 9'928.55
+Fr. 9'938.00
+Fr. 9'943.60
+Fr. 9'953.10
+Fr. 9'958.65
+Fr. 9'967.95
+Fr. 9'973.55
+Fr. 9'983.05
+Fr. 9'988.60
+Fr. 9'997.95
+Fr. 10'003.55
+Fr. 10'013.05
 
-5,6091%
-5,6091%
-5,6112%
-5,6112%
-5,6134%
-5,6134%
-5,6155%
-5,6155%
-5,6176%
-5,6176%
-5,6198%
-5,6198%
-5,6219%
-5,6219%
-5,6240%
-5,6240%
-5,6261%
-5,6261%
-5,6282%
-5,6282%
-5,6303%
-5,6303%
-5,6324%
-5,6324%
-5,6345%
-5,6345%
-5,6366%
-5,6366%
-5,6387%
-5,6387%
-5,6408%
-5,6408%
-5,6429%
+5.5402%
+5.5402%
+5.5425%
+5.5425%
+5.5447%
+5.5447%
+5.5469%
+5.5469%
+5.5491%
+5.5491%
+5.5513%
+5.5513%
+5.5535%
+5.5535%
+5.5557%
+5.5557%
+5.5579%
+5.5579%
+5.5600%
+5.5600%
+5.5622%
+5.5622%
+5.5644%
+5.5644%
+5.5666%
+5.5666%
+5.5687%
+5.5687%
+5.5709%
+5.5709%
+5.5730%
+5.5730%
+5.5752%
 
 51
 
@@ -16319,10 +16418,6 @@ Fr. 10'112.10
 Steuerbares
 Einkommen
 
-Fr. 179'300
-Fr. 179'400
-Fr. 179'500
-Fr. 179'600
 Fr. 179'700
 Fr. 179'800
 Fr. 179'900
@@ -16352,8 +16447,14 @@ Fr. 182'200
 Fr. 182'300
 Fr. 182'400
 Fr. 182'500
+Fr. 182'600
+Fr. 182'700
+Fr. 182'800
+Fr. 182'900
 
 52
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -16362,73 +16463,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 11'930.00
-Fr. 11'938.00
-Fr. 11'946.00
-Fr. 11'954.00
-Fr. 11'962.00
-Fr. 11'970.00
-Fr. 11'978.00
-Fr. 11'986.00
-Fr. 11'994.00
-Fr. 12'002.00
-Fr. 12'010.00
-Fr. 12'018.00
-Fr. 12'026.00
-Fr. 12'034.00
-Fr. 12'042.00
-Fr. 12'050.00
-Fr. 12'058.00
-Fr. 12'066.00
-Fr. 12'074.00
-Fr. 12'082.00
-Fr. 12'090.00
-Fr. 12'098.00
-Fr. 12'106.00
-Fr. 12'114.00
-Fr. 12'122.00
-Fr. 12'130.00
-Fr. 12'138.00
-Fr. 12'146.00
-Fr. 12'154.00
-Fr. 12'162.00
-Fr. 12'170.00
-Fr. 12'178.00
-Fr. 12'186.00
+Fr. 11'865.50
+Fr. 11'873.50
+Fr. 11'881.50
+Fr. 11'889.50
+Fr. 11'897.50
+Fr. 11'905.50
+Fr. 11'913.50
+Fr. 11'921.50
+Fr. 11'929.50
+Fr. 11'937.50
+Fr. 11'945.50
+Fr. 11'953.50
+Fr. 11'961.50
+Fr. 11'969.50
+Fr. 11'977.50
+Fr. 11'985.50
+Fr. 11'993.50
+Fr. 12'001.50
+Fr. 12'009.50
+Fr. 12'017.50
+Fr. 12'025.50
+Fr. 12'033.50
+Fr. 12'041.50
+Fr. 12'049.50
+Fr. 12'057.50
+Fr. 12'065.50
+Fr. 12'073.50
+Fr. 12'081.50
+Fr. 12'089.50
+Fr. 12'097.50
+Fr. 12'105.50
+Fr. 12'113.50
+Fr. 12'121.50
 
-6,6537%
-6,6544%
-6,6552%
-6,6559%
-6,6566%
-6,6574%
-6,6581%
-6,6589%
-6,6596%
-6,6604%
-6,6611%
-6,6619%
-6,6626%
-6,6633%
-6,6641%
-6,6648%
-6,6656%
-6,6663%
-6,6670%
-6,6678%
-6,6685%
-6,6692%
-6,6700%
-6,6707%
-6,6714%
-6,6722%
-6,6729%
-6,6736%
-6,6744%
-6,6751%
-6,6758%
-6,6765%
-6,6773%
+6.6029%
+6.6037%
+6.6045%
+6.6053%
+6.6061%
+6.6068%
+6.6076%
+6.6084%
+6.6091%
+6.6099%
+6.6107%
+6.6114%
+6.6122%
+6.6130%
+6.6137%
+6.6145%
+6.6153%
+6.6160%
+6.6168%
+6.6176%
+6.6183%
+6.6191%
+6.6198%
+6.6206%
+6.6214%
+6.6221%
+6.6229%
+6.6236%
+6.6244%
+6.6251%
+6.6259%
+6.6266%
+6.6274%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -16436,83 +16537,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 10'117.70
-Fr. 10'126.95
-Fr. 10'132.60
-Fr. 10'142.00
-Fr. 10'147.65
-Fr. 10'157.10
-Fr. 10'162.75
-Fr. 10'172.00
-Fr. 10'177.65
-Fr. 10'187.05
-Fr. 10'192.70
-Fr. 10'202.00
-Fr. 10'207.65
-Fr. 10'217.10
-Fr. 10'222.75
-Fr. 10'232.00
-Fr. 10'237.65
-Fr. 10'246.95
-Fr. 10'252.60
-Fr. 10'262.10
-Fr. 10'267.75
-Fr. 10'277.05
-Fr. 10'282.70
-Fr. 10'292.00
-Fr. 10'297.65
-Fr. 10'306.95
-Fr. 10'312.65
-Fr. 10'321.95
-Fr. 10'327.60
-Fr. 10'336.95
-Fr. 10'342.60
-Fr. 10'351.95
-Fr. 10'357.60
+Fr. 10'018.65
+Fr. 10'028.00
+Fr. 10'033.55
+Fr. 10'042.90
+Fr. 10'048.50
+Fr. 10'058.05
+Fr. 10'063.60
+Fr. 10'073.00
+Fr. 10'078.60
+Fr. 10'087.95
+Fr. 10'093.55
+Fr. 10'102.90
+Fr. 10'108.50
+Fr. 10'118.10
+Fr. 10'123.65
+Fr. 10'133.05
+Fr. 10'138.65
+Fr. 10'148.05
+Fr. 10'153.65
+Fr. 10'163.05
+Fr. 10'168.65
+Fr. 10'178.05
+Fr. 10'183.65
+Fr. 10'192.90
+Fr. 10'198.50
+Fr. 10'207.95
+Fr. 10'213.55
+Fr. 10'222.95
+Fr. 10'228.60
+Fr. 10'238.00
+Fr. 10'243.60
+Fr. 10'253.05
+Fr. 10'258.70
 
-5,6429%
-5,6449%
-5,6449%
-5,6470%
-5,6470%
-5,6491%
-5,6491%
-5,6511%
-5,6511%
-5,6532%
-5,6532%
-5,6552%
-5,6552%
-5,6573%
-5,6573%
-5,6593%
-5,6593%
-5,6613%
-5,6613%
-5,6634%
-5,6634%
-5,6654%
-5,6654%
-5,6674%
-5,6674%
-5,6694%
-5,6694%
-5,6714%
-5,6714%
-5,6734%
-5,6734%
-5,6754%
-5,6754%
+5.5752%
+5.5773%
+5.5773%
+5.5794%
+5.5794%
+5.5816%
+5.5816%
+5.5837%
+5.5837%
+5.5858%
+5.5858%
+5.5879%
+5.5879%
+5.5901%
+5.5901%
+5.5922%
+5.5922%
+5.5943%
+5.5943%
+5.5964%
+5.5964%
+5.5985%
+5.5985%
+5.6005%
+5.6005%
+5.6026%
+5.6026%
+5.6047%
+5.6047%
+5.6068%
+5.6068%
+5.6089%
+5.6089%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 182'600
-Fr. 182'700
-Fr. 182'800
-Fr. 182'900
 Fr. 183'000
 Fr. 183'100
 Fr. 183'200
@@ -16542,6 +16641,10 @@ Fr. 185'500
 Fr. 185'600
 Fr. 185'700
 Fr. 185'800
+Fr. 185'900
+Fr. 186'000
+Fr. 186'100
+Fr. 186'200
 
 Alleinstehende
 Einfache Steuer zu
@@ -16550,73 +16653,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 12'194.00
-Fr. 12'202.00
-Fr. 12'210.00
-Fr. 12'218.00
-Fr. 12'226.00
-Fr. 12'234.00
-Fr. 12'242.00
-Fr. 12'250.00
-Fr. 12'258.00
-Fr. 12'266.00
-Fr. 12'274.00
-Fr. 12'282.00
-Fr. 12'290.00
-Fr. 12'298.00
-Fr. 12'306.00
-Fr. 12'314.00
-Fr. 12'322.00
-Fr. 12'330.00
-Fr. 12'338.00
-Fr. 12'346.00
-Fr. 12'354.00
-Fr. 12'362.00
-Fr. 12'370.00
-Fr. 12'378.00
-Fr. 12'386.00
-Fr. 12'394.00
-Fr. 12'402.00
-Fr. 12'410.00
-Fr. 12'418.00
-Fr. 12'426.00
-Fr. 12'434.00
-Fr. 12'442.00
-Fr. 12'450.00
+Fr. 12'129.50
+Fr. 12'137.50
+Fr. 12'145.50
+Fr. 12'153.50
+Fr. 12'161.50
+Fr. 12'169.50
+Fr. 12'177.50
+Fr. 12'185.50
+Fr. 12'193.50
+Fr. 12'201.50
+Fr. 12'209.50
+Fr. 12'217.50
+Fr. 12'225.50
+Fr. 12'233.50
+Fr. 12'241.50
+Fr. 12'249.50
+Fr. 12'257.50
+Fr. 12'265.50
+Fr. 12'273.50
+Fr. 12'281.50
+Fr. 12'289.50
+Fr. 12'297.50
+Fr. 12'305.50
+Fr. 12'313.50
+Fr. 12'321.50
+Fr. 12'329.50
+Fr. 12'337.50
+Fr. 12'345.50
+Fr. 12'353.50
+Fr. 12'361.50
+Fr. 12'369.50
+Fr. 12'377.50
+Fr. 12'385.50
 
-6,6780%
-6,6787%
-6,6794%
-6,6802%
-6,6809%
-6,6816%
-6,6823%
-6,6830%
-6,6838%
-6,6845%
-6,6852%
-6,6859%
-6,6866%
-6,6873%
-6,6880%
-6,6888%
-6,6895%
-6,6902%
-6,6909%
-6,6916%
-6,6923%
-6,6930%
-6,6937%
-6,6944%
-6,6951%
-6,6958%
-6,6965%
-6,6972%
-6,6980%
-6,6987%
-6,6994%
-6,7001%
-6,7008%
+6.6281%
+6.6289%
+6.6296%
+6.6304%
+6.6311%
+6.6319%
+6.6326%
+6.6334%
+6.6341%
+6.6349%
+6.6356%
+6.6363%
+6.6371%
+6.6378%
+6.6386%
+6.6393%
+6.6400%
+6.6408%
+6.6415%
+6.6422%
+6.6430%
+6.6437%
+6.6444%
+6.6452%
+6.6459%
+6.6466%
+6.6474%
+6.6481%
+6.6488%
+6.6495%
+6.6503%
+6.6510%
+6.6517%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -16624,73 +16727,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 10'366.95
-Fr. 10'372.60
-Fr. 10'381.95
-Fr. 10'387.60
-Fr. 10'396.95
-Fr. 10'402.65
-Fr. 10'412.00
-Fr. 10'417.65
-Fr. 10'427.00
-Fr. 10'432.70
-Fr. 10'442.05
-Fr. 10'447.75
-Fr. 10'456.95
-Fr. 10'462.60
-Fr. 10'472.00
-Fr. 10'477.70
-Fr. 10'487.05
-Fr. 10'492.75
-Fr. 10'501.95
-Fr. 10'507.65
-Fr. 10'517.05
-Fr. 10'522.75
-Fr. 10'531.95
-Fr. 10'537.65
-Fr. 10'547.05
-Fr. 10'552.75
-Fr. 10'561.95
-Fr. 10'567.65
-Fr. 10'577.05
-Fr. 10'582.80
-Fr. 10'592.00
-Fr. 10'597.70
-Fr. 10'606.95
+Fr. 10'267.95
+Fr. 10'273.55
+Fr. 10'283.00
+Fr. 10'288.65
+Fr. 10'297.90
+Fr. 10'303.55
+Fr. 10'313.00
+Fr. 10'318.60
+Fr. 10'328.10
+Fr. 10'333.70
+Fr. 10'343.00
+Fr. 10'348.65
+Fr. 10'357.95
+Fr. 10'363.55
+Fr. 10'373.05
+Fr. 10'378.70
+Fr. 10'388.00
+Fr. 10'393.60
+Fr. 10'402.95
+Fr. 10'408.60
+Fr. 10'418.10
+Fr. 10'423.70
+Fr. 10'433.05
+Fr. 10'438.70
+Fr. 10'448.05
+Fr. 10'453.65
+Fr. 10'463.00
+Fr. 10'468.65
+Fr. 10'478.00
+Fr. 10'483.65
+Fr. 10'493.00
+Fr. 10'498.65
+Fr. 10'508.00
 
-5,6774%
-5,6774%
-5,6794%
-5,6794%
-5,6814%
-5,6814%
-5,6834%
-5,6834%
-5,6854%
-5,6854%
-5,6874%
-5,6874%
-5,6893%
-5,6893%
-5,6913%
-5,6913%
-5,6933%
-5,6933%
-5,6952%
-5,6952%
-5,6972%
-5,6972%
-5,6991%
-5,6991%
-5,7011%
-5,7011%
-5,7030%
-5,7030%
-5,7050%
-5,7050%
-5,7069%
-5,7069%
-5,7088%
+5.6109%
+5.6109%
+5.6130%
+5.6130%
+5.6150%
+5.6150%
+5.6171%
+5.6171%
+5.6192%
+5.6192%
+5.6212%
+5.6212%
+5.6232%
+5.6232%
+5.6253%
+5.6253%
+5.6273%
+5.6273%
+5.6293%
+5.6293%
+5.6314%
+5.6314%
+5.6334%
+5.6334%
+5.6354%
+5.6354%
+5.6374%
+5.6374%
+5.6394%
+5.6394%
+5.6414%
+5.6414%
+5.6434%
 
 53
 
@@ -16699,10 +16802,6 @@ Fr. 10'606.95
 Steuerbares
 Einkommen
 
-Fr. 185'900
-Fr. 186'000
-Fr. 186'100
-Fr. 186'200
 Fr. 186'300
 Fr. 186'400
 Fr. 186'500
@@ -16732,8 +16831,14 @@ Fr. 188'800
 Fr. 188'900
 Fr. 189'000
 Fr. 189'100
+Fr. 189'200
+Fr. 189'300
+Fr. 189'400
+Fr. 189'500
 
 54
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -16742,73 +16847,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 12'458.00
-Fr. 12'466.00
-Fr. 12'474.00
-Fr. 12'482.00
-Fr. 12'490.00
-Fr. 12'498.00
-Fr. 12'506.00
-Fr. 12'514.00
-Fr. 12'522.00
-Fr. 12'530.00
-Fr. 12'538.00
-Fr. 12'546.00
-Fr. 12'554.00
-Fr. 12'562.00
-Fr. 12'570.00
-Fr. 12'578.00
-Fr. 12'586.00
-Fr. 12'594.00
-Fr. 12'602.00
-Fr. 12'610.00
-Fr. 12'618.00
-Fr. 12'626.00
-Fr. 12'634.00
-Fr. 12'642.00
-Fr. 12'650.00
-Fr. 12'658.00
-Fr. 12'666.00
-Fr. 12'674.00
-Fr. 12'682.00
-Fr. 12'690.00
-Fr. 12'698.00
-Fr. 12'706.00
-Fr. 12'714.00
+Fr. 12'393.50
+Fr. 12'401.50
+Fr. 12'409.50
+Fr. 12'417.50
+Fr. 12'425.50
+Fr. 12'433.50
+Fr. 12'441.50
+Fr. 12'449.50
+Fr. 12'457.50
+Fr. 12'465.50
+Fr. 12'473.50
+Fr. 12'481.50
+Fr. 12'489.50
+Fr. 12'497.50
+Fr. 12'505.50
+Fr. 12'513.50
+Fr. 12'521.50
+Fr. 12'529.50
+Fr. 12'537.50
+Fr. 12'545.50
+Fr. 12'553.50
+Fr. 12'561.50
+Fr. 12'569.50
+Fr. 12'577.50
+Fr. 12'585.50
+Fr. 12'593.50
+Fr. 12'601.50
+Fr. 12'609.50
+Fr. 12'617.50
+Fr. 12'625.50
+Fr. 12'633.50
+Fr. 12'641.50
+Fr. 12'649.50
 
-6,7015%
-6,7022%
-6,7028%
-6,7035%
-6,7042%
-6,7049%
-6,7056%
-6,7063%
-6,7070%
-6,7077%
-6,7084%
-6,7091%
-6,7098%
-6,7105%
-6,7112%
-6,7118%
-6,7125%
-6,7132%
-6,7139%
-6,7146%
-6,7153%
-6,7160%
-6,7166%
-6,7173%
-6,7180%
-6,7187%
-6,7194%
-6,7200%
-6,7207%
-6,7214%
-6,7221%
-6,7228%
-6,7234%
+6.6524%
+6.6532%
+6.6539%
+6.6546%
+6.6553%
+6.6560%
+6.6568%
+6.6575%
+6.6582%
+6.6589%
+6.6596%
+6.6604%
+6.6611%
+6.6618%
+6.6625%
+6.6632%
+6.6639%
+6.6646%
+6.6653%
+6.6660%
+6.6668%
+6.6675%
+6.6682%
+6.6689%
+6.6696%
+6.6703%
+6.6710%
+6.6717%
+6.6724%
+6.6731%
+6.6738%
+6.6745%
+6.6752%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -16816,83 +16921,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 10'612.65
-Fr. 10'622.10
-Fr. 10'627.80
-Fr. 10'637.05
-Fr. 10'642.75
-Fr. 10'652.00
-Fr. 10'657.75
-Fr. 10'667.00
-Fr. 10'672.70
-Fr. 10'681.95
-Fr. 10'687.70
-Fr. 10'696.95
-Fr. 10'702.70
-Fr. 10'711.95
-Fr. 10'717.70
-Fr. 10'726.95
-Fr. 10'732.70
-Fr. 10'742.00
-Fr. 10'747.70
-Fr. 10'757.00
-Fr. 10'762.70
-Fr. 10'772.00
-Fr. 10'777.75
-Fr. 10'787.05
-Fr. 10'792.80
-Fr. 10'801.90
-Fr. 10'807.65
-Fr. 10'816.95
-Fr. 10'822.70
-Fr. 10'832.00
-Fr. 10'837.75
-Fr. 10'847.10
-Fr. 10'852.85
+Fr. 10'513.65
+Fr. 10'523.05
+Fr. 10'528.65
+Fr. 10'538.05
+Fr. 10'543.70
+Fr. 10'553.10
+Fr. 10'558.75
+Fr. 10'567.95
+Fr. 10'573.60
+Fr. 10'583.00
+Fr. 10'588.65
+Fr. 10'598.05
+Fr. 10'603.70
+Fr. 10'612.90
+Fr. 10'618.55
+Fr. 10'628.00
+Fr. 10'633.65
+Fr. 10'643.05
+Fr. 10'648.70
+Fr. 10'657.95
+Fr. 10'663.60
+Fr. 10'673.05
+Fr. 10'678.70
+Fr. 10'687.95
+Fr. 10'693.65
+Fr. 10'703.05
+Fr. 10'708.75
+Fr. 10'718.00
+Fr. 10'723.65
+Fr. 10'732.95
+Fr. 10'738.60
+Fr. 10'748.05
+Fr. 10'753.75
 
-5,7088%
-5,7108%
-5,7108%
-5,7127%
-5,7127%
-5,7146%
-5,7146%
-5,7165%
-5,7165%
-5,7184%
-5,7184%
-5,7203%
-5,7203%
-5,7222%
-5,7222%
-5,7241%
-5,7241%
-5,7260%
-5,7260%
-5,7279%
-5,7279%
-5,7298%
-5,7298%
-5,7317%
-5,7317%
-5,7335%
-5,7335%
-5,7354%
-5,7354%
-5,7373%
-5,7373%
-5,7392%
-5,7392%
+5.6434%
+5.6454%
+5.6454%
+5.6474%
+5.6474%
+5.6494%
+5.6494%
+5.6513%
+5.6513%
+5.6533%
+5.6533%
+5.6553%
+5.6553%
+5.6572%
+5.6572%
+5.6592%
+5.6592%
+5.6612%
+5.6612%
+5.6631%
+5.6631%
+5.6651%
+5.6651%
+5.6670%
+5.6670%
+5.6690%
+5.6690%
+5.6709%
+5.6709%
+5.6728%
+5.6728%
+5.6748%
+5.6748%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 189'200
-Fr. 189'300
-Fr. 189'400
-Fr. 189'500
 Fr. 189'600
 Fr. 189'700
 Fr. 189'800
@@ -16922,6 +17025,10 @@ Fr. 192'100
 Fr. 192'200
 Fr. 192'300
 Fr. 192'400
+Fr. 192'500
+Fr. 192'600
+Fr. 192'700
+Fr. 192'800
 
 Alleinstehende
 Einfache Steuer zu
@@ -16930,73 +17037,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 12'722.00
-Fr. 12'730.00
-Fr. 12'738.00
-Fr. 12'746.00
-Fr. 12'754.00
-Fr. 12'762.00
-Fr. 12'770.00
-Fr. 12'778.00
-Fr. 12'786.00
-Fr. 12'794.00
-Fr. 12'802.00
-Fr. 12'810.00
-Fr. 12'818.00
-Fr. 12'826.00
-Fr. 12'834.00
-Fr. 12'842.00
-Fr. 12'850.00
-Fr. 12'858.00
-Fr. 12'866.00
-Fr. 12'874.00
-Fr. 12'882.00
-Fr. 12'890.00
-Fr. 12'898.00
-Fr. 12'906.00
-Fr. 12'914.00
-Fr. 12'922.00
-Fr. 12'930.00
-Fr. 12'938.00
-Fr. 12'946.00
-Fr. 12'954.00
-Fr. 12'962.00
-Fr. 12'970.00
-Fr. 12'978.00
+Fr. 12'657.50
+Fr. 12'665.50
+Fr. 12'673.50
+Fr. 12'681.50
+Fr. 12'689.50
+Fr. 12'697.50
+Fr. 12'705.50
+Fr. 12'713.50
+Fr. 12'721.50
+Fr. 12'729.50
+Fr. 12'737.50
+Fr. 12'745.50
+Fr. 12'753.50
+Fr. 12'761.50
+Fr. 12'769.50
+Fr. 12'777.50
+Fr. 12'785.50
+Fr. 12'793.50
+Fr. 12'801.50
+Fr. 12'809.50
+Fr. 12'817.50
+Fr. 12'825.50
+Fr. 12'833.50
+Fr. 12'841.50
+Fr. 12'849.50
+Fr. 12'857.50
+Fr. 12'865.50
+Fr. 12'873.50
+Fr. 12'881.50
+Fr. 12'889.50
+Fr. 12'897.50
+Fr. 12'905.50
+Fr. 12'913.50
 
-6,7241%
-6,7248%
-6,7254%
-6,7261%
-6,7268%
-6,7275%
-6,7281%
-6,7288%
-6,7295%
-6,7301%
-6,7308%
-6,7315%
-6,7321%
-6,7328%
-6,7335%
-6,7341%
-6,7348%
-6,7355%
-6,7361%
-6,7368%
-6,7374%
-6,7381%
-6,7388%
-6,7394%
-6,7401%
-6,7407%
-6,7414%
-6,7421%
-6,7427%
-6,7434%
-6,7440%
-6,7447%
-6,7453%
+6.6759%
+6.6766%
+6.6773%
+6.6780%
+6.6787%
+6.6794%
+6.6801%
+6.6808%
+6.6815%
+6.6822%
+6.6828%
+6.6835%
+6.6842%
+6.6849%
+6.6856%
+6.6863%
+6.6870%
+6.6877%
+6.6883%
+6.6890%
+6.6897%
+6.6904%
+6.6911%
+6.6918%
+6.6924%
+6.6931%
+6.6938%
+6.6945%
+6.6952%
+6.6958%
+6.6965%
+6.6972%
+6.6979%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -17004,73 +17111,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 10'861.95
-Fr. 10'867.70
-Fr. 10'877.05
-Fr. 10'882.80
-Fr. 10'891.95
-Fr. 10'897.70
-Fr. 10'907.05
-Fr. 10'912.80
-Fr. 10'921.95
-Fr. 10'927.70
-Fr. 10'937.05
-Fr. 10'942.80
-Fr. 10'952.00
-Fr. 10'957.75
-Fr. 10'966.95
-Fr. 10'972.70
-Fr. 10'982.05
-Fr. 10'987.80
-Fr. 10'997.00
-Fr. 11'002.75
-Fr. 11'011.95
-Fr. 11'017.75
-Fr. 11'026.95
-Fr. 11'032.70
-Fr. 11'041.90
-Fr. 11'047.65
-Fr. 11'057.10
-Fr. 11'062.85
-Fr. 11'072.05
-Fr. 11'077.85
-Fr. 11'087.05
-Fr. 11'092.85
-Fr. 11'102.05
+Fr. 10'763.00
+Fr. 10'768.70
+Fr. 10'778.00
+Fr. 10'783.65
+Fr. 10'792.95
+Fr. 10'798.65
+Fr. 10'807.90
+Fr. 10'813.60
+Fr. 10'822.90
+Fr. 10'828.60
+Fr. 10'838.10
+Fr. 10'843.75
+Fr. 10'853.10
+Fr. 10'858.75
+Fr. 10'868.10
+Fr. 10'873.80
+Fr. 10'882.90
+Fr. 10'888.60
+Fr. 10'897.95
+Fr. 10'903.65
+Fr. 10'912.95
+Fr. 10'918.65
+Fr. 10'928.00
+Fr. 10'933.70
+Fr. 10'943.05
+Fr. 10'948.75
+Fr. 10'958.10
+Fr. 10'963.80
+Fr. 10'972.95
+Fr. 10'978.65
+Fr. 10'988.00
+Fr. 10'993.75
+Fr. 11'003.10
 
-5,7410%
-5,7410%
-5,7429%
-5,7429%
-5,7447%
-5,7447%
-5,7466%
-5,7466%
-5,7484%
-5,7484%
-5,7503%
-5,7503%
-5,7521%
-5,7521%
-5,7539%
-5,7539%
-5,7558%
-5,7558%
-5,7576%
-5,7576%
-5,7594%
-5,7594%
-5,7612%
-5,7612%
-5,7630%
-5,7630%
-5,7649%
-5,7649%
-5,7667%
-5,7667%
-5,7685%
-5,7685%
-5,7703%
+5.6767%
+5.6767%
+5.6786%
+5.6786%
+5.6805%
+5.6805%
+5.6824%
+5.6824%
+5.6843%
+5.6843%
+5.6863%
+5.6863%
+5.6882%
+5.6882%
+5.6901%
+5.6901%
+5.6919%
+5.6919%
+5.6938%
+5.6938%
+5.6957%
+5.6957%
+5.6976%
+5.6976%
+5.6995%
+5.6995%
+5.7014%
+5.7014%
+5.7032%
+5.7032%
+5.7051%
+5.7051%
+5.7070%
 
 55
 
@@ -17079,10 +17186,6 @@ Fr. 11'102.05
 Steuerbares
 Einkommen
 
-Fr. 192'500
-Fr. 192'600
-Fr. 192'700
-Fr. 192'800
 Fr. 192'900
 Fr. 193'000
 Fr. 193'100
@@ -17112,8 +17215,14 @@ Fr. 195'400
 Fr. 195'500
 Fr. 195'600
 Fr. 195'700
+Fr. 195'800
+Fr. 195'900
+Fr. 196'000
+Fr. 196'100
 
 56
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -17122,73 +17231,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 12'986.00
-Fr. 12'994.00
-Fr. 13'002.00
-Fr. 13'010.00
-Fr. 13'018.00
-Fr. 13'026.00
-Fr. 13'034.00
-Fr. 13'042.00
-Fr. 13'050.00
-Fr. 13'058.00
-Fr. 13'066.00
-Fr. 13'074.00
-Fr. 13'082.00
-Fr. 13'090.00
-Fr. 13'098.00
-Fr. 13'106.00
-Fr. 13'114.00
-Fr. 13'122.00
-Fr. 13'130.00
-Fr. 13'138.00
-Fr. 13'146.00
-Fr. 13'154.00
-Fr. 13'162.00
-Fr. 13'170.00
-Fr. 13'178.00
-Fr. 13'186.00
-Fr. 13'194.00
-Fr. 13'202.00
-Fr. 13'210.00
-Fr. 13'218.00
-Fr. 13'226.00
-Fr. 13'234.00
-Fr. 13'242.00
+Fr. 12'921.50
+Fr. 12'929.50
+Fr. 12'937.50
+Fr. 12'945.50
+Fr. 12'953.50
+Fr. 12'961.50
+Fr. 12'969.50
+Fr. 12'977.50
+Fr. 12'985.50
+Fr. 12'993.50
+Fr. 13'001.50
+Fr. 13'009.50
+Fr. 13'017.50
+Fr. 13'025.50
+Fr. 13'033.50
+Fr. 13'041.50
+Fr. 13'049.50
+Fr. 13'057.50
+Fr. 13'065.50
+Fr. 13'073.50
+Fr. 13'081.50
+Fr. 13'089.50
+Fr. 13'097.50
+Fr. 13'105.50
+Fr. 13'113.50
+Fr. 13'121.50
+Fr. 13'129.50
+Fr. 13'137.50
+Fr. 13'145.50
+Fr. 13'153.50
+Fr. 13'161.50
+Fr. 13'169.50
+Fr. 13'177.50
 
-6,7460%
-6,7466%
-6,7473%
-6,7479%
-6,7486%
-6,7492%
-6,7499%
-6,7505%
-6,7512%
-6,7518%
-6,7525%
-6,7531%
-6,7537%
-6,7544%
-6,7550%
-6,7557%
-6,7563%
-6,7570%
-6,7576%
-6,7582%
-6,7589%
-6,7595%
-6,7601%
-6,7608%
-6,7614%
-6,7621%
-6,7627%
-6,7633%
-6,7640%
-6,7646%
-6,7652%
-6,7658%
-6,7665%
+6.6985%
+6.6992%
+6.6999%
+6.7006%
+6.7012%
+6.7019%
+6.7026%
+6.7033%
+6.7039%
+6.7046%
+6.7053%
+6.7059%
+6.7066%
+6.7073%
+6.7079%
+6.7086%
+6.7093%
+6.7099%
+6.7106%
+6.7112%
+6.7119%
+6.7126%
+6.7132%
+6.7139%
+6.7145%
+6.7152%
+6.7159%
+6.7165%
+6.7172%
+6.7178%
+6.7185%
+6.7191%
+6.7198%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -17196,83 +17305,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 11'107.85
-Fr. 11'117.05
-Fr. 11'122.85
-Fr. 11'132.10
-Fr. 11'137.85
-Fr. 11'146.90
-Fr. 11'152.70
-Fr. 11'161.95
-Fr. 11'167.70
-Fr. 11'176.95
-Fr. 11'182.75
-Fr. 11'192.00
-Fr. 11'197.80
-Fr. 11'207.05
-Fr. 11'212.85
-Fr. 11'221.95
-Fr. 11'227.70
-Fr. 11'237.00
-Fr. 11'242.80
-Fr. 11'252.05
-Fr. 11'257.85
-Fr. 11'266.95
-Fr. 11'272.75
-Fr. 11'282.05
-Fr. 11'287.85
-Fr. 11'296.95
-Fr. 11'302.75
-Fr. 11'312.05
-Fr. 11'317.85
-Fr. 11'326.95
-Fr. 11'332.75
-Fr. 11'342.05
-Fr. 11'347.85
+Fr. 11'008.80
+Fr. 11'018.00
+Fr. 11'023.70
+Fr. 11'033.05
+Fr. 11'038.80
+Fr. 11'048.00
+Fr. 11'053.70
+Fr. 11'063.10
+Fr. 11'068.80
+Fr. 11'078.00
+Fr. 11'083.70
+Fr. 11'092.90
+Fr. 11'098.65
+Fr. 11'108.05
+Fr. 11'113.75
+Fr. 11'123.00
+Fr. 11'128.70
+Fr. 11'137.95
+Fr. 11'143.65
+Fr. 11'153.10
+Fr. 11'158.80
+Fr. 11'168.05
+Fr. 11'173.75
+Fr. 11'183.00
+Fr. 11'188.75
+Fr. 11'198.00
+Fr. 11'203.70
+Fr. 11'212.95
+Fr. 11'218.70
+Fr. 11'227.95
+Fr. 11'233.70
+Fr. 11'242.95
+Fr. 11'248.70
 
-5,7703%
-5,7721%
-5,7721%
-5,7739%
-5,7739%
-5,7756%
-5,7756%
-5,7774%
-5,7774%
-5,7792%
-5,7792%
-5,7810%
-5,7810%
-5,7828%
-5,7828%
-5,7845%
-5,7845%
-5,7863%
-5,7863%
-5,7881%
-5,7881%
-5,7898%
-5,7898%
-5,7916%
-5,7916%
-5,7933%
-5,7933%
-5,7951%
-5,7951%
-5,7968%
-5,7968%
-5,7986%
-5,7986%
+5.7070%
+5.7088%
+5.7088%
+5.7107%
+5.7107%
+5.7125%
+5.7125%
+5.7144%
+5.7144%
+5.7162%
+5.7162%
+5.7180%
+5.7180%
+5.7199%
+5.7199%
+5.7217%
+5.7217%
+5.7235%
+5.7235%
+5.7254%
+5.7254%
+5.7272%
+5.7272%
+5.7290%
+5.7290%
+5.7308%
+5.7308%
+5.7326%
+5.7326%
+5.7344%
+5.7344%
+5.7362%
+5.7362%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 195'800
-Fr. 195'900
-Fr. 196'000
-Fr. 196'100
 Fr. 196'200
 Fr. 196'300
 Fr. 196'400
@@ -17302,6 +17409,10 @@ Fr. 198'700
 Fr. 198'800
 Fr. 198'900
 Fr. 199'000
+Fr. 199'100
+Fr. 199'200
+Fr. 199'300
+Fr. 199'400
 
 Alleinstehende
 Einfache Steuer zu
@@ -17310,73 +17421,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 13'250.00
-Fr. 13'258.00
-Fr. 13'266.00
-Fr. 13'274.00
-Fr. 13'282.00
-Fr. 13'290.00
-Fr. 13'298.00
-Fr. 13'306.00
-Fr. 13'314.00
-Fr. 13'322.00
-Fr. 13'330.00
-Fr. 13'338.00
-Fr. 13'346.00
-Fr. 13'354.00
-Fr. 13'362.00
-Fr. 13'370.00
-Fr. 13'378.00
-Fr. 13'386.00
-Fr. 13'394.00
-Fr. 13'402.00
-Fr. 13'410.00
-Fr. 13'418.00
-Fr. 13'426.00
-Fr. 13'434.00
-Fr. 13'442.00
-Fr. 13'450.00
-Fr. 13'458.00
-Fr. 13'466.00
-Fr. 13'474.00
-Fr. 13'482.00
-Fr. 13'490.00
-Fr. 13'498.00
-Fr. 13'506.00
+Fr. 13'185.50
+Fr. 13'193.50
+Fr. 13'201.50
+Fr. 13'209.50
+Fr. 13'217.50
+Fr. 13'225.50
+Fr. 13'233.50
+Fr. 13'241.50
+Fr. 13'249.50
+Fr. 13'257.50
+Fr. 13'265.50
+Fr. 13'273.50
+Fr. 13'281.50
+Fr. 13'289.50
+Fr. 13'297.50
+Fr. 13'305.50
+Fr. 13'313.50
+Fr. 13'321.50
+Fr. 13'329.50
+Fr. 13'337.50
+Fr. 13'345.50
+Fr. 13'353.50
+Fr. 13'361.50
+Fr. 13'369.50
+Fr. 13'377.50
+Fr. 13'385.50
+Fr. 13'393.50
+Fr. 13'401.50
+Fr. 13'409.50
+Fr. 13'417.50
+Fr. 13'425.50
+Fr. 13'433.50
+Fr. 13'441.50
 
-6,7671%
-6,7677%
-6,7684%
-6,7690%
-6,7696%
-6,7702%
-6,7709%
-6,7715%
-6,7721%
-6,7728%
-6,7734%
-6,7740%
-6,7746%
-6,7752%
-6,7759%
-6,7765%
-6,7771%
-6,7777%
-6,7783%
-6,7790%
-6,7796%
-6,7802%
-6,7808%
-6,7814%
-6,7820%
-6,7827%
-6,7833%
-6,7839%
-6,7845%
-6,7851%
-6,7857%
-6,7863%
-6,7869%
+6.7204%
+6.7211%
+6.7217%
+6.7224%
+6.7230%
+6.7237%
+6.7243%
+6.7250%
+6.7256%
+6.7263%
+6.7269%
+6.7276%
+6.7282%
+6.7289%
+6.7295%
+6.7301%
+6.7308%
+6.7314%
+6.7321%
+6.7327%
+6.7334%
+6.7340%
+6.7346%
+6.7353%
+6.7359%
+6.7365%
+6.7372%
+6.7378%
+6.7384%
+6.7391%
+6.7397%
+6.7403%
+6.7410%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -17384,73 +17495,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 11'357.00
-Fr. 11'362.80
-Fr. 11'371.90
-Fr. 11'377.70
-Fr. 11'387.05
-Fr. 11'392.85
-Fr. 11'402.00
-Fr. 11'407.80
-Fr. 11'416.95
-Fr. 11'422.75
-Fr. 11'431.90
-Fr. 11'437.70
-Fr. 11'447.10
-Fr. 11'452.90
-Fr. 11'462.05
-Fr. 11'467.85
-Fr. 11'477.05
-Fr. 11'482.85
-Fr. 11'492.00
-Fr. 11'497.85
-Fr. 11'507.00
-Fr. 11'512.85
-Fr. 11'522.00
-Fr. 11'527.85
-Fr. 11'537.00
-Fr. 11'542.85
-Fr. 11'552.05
-Fr. 11'557.85
-Fr. 11'567.05
-Fr. 11'572.90
-Fr. 11'582.10
-Fr. 11'587.90
-Fr. 11'596.90
+Fr. 11'257.95
+Fr. 11'263.70
+Fr. 11'272.95
+Fr. 11'278.70
+Fr. 11'288.00
+Fr. 11'293.75
+Fr. 11'303.00
+Fr. 11'308.75
+Fr. 11'318.05
+Fr. 11'323.80
+Fr. 11'333.10
+Fr. 11'338.85
+Fr. 11'347.95
+Fr. 11'353.70
+Fr. 11'363.00
+Fr. 11'368.75
+Fr. 11'378.05
+Fr. 11'383.80
+Fr. 11'392.90
+Fr. 11'398.65
+Fr. 11'408.00
+Fr. 11'413.75
+Fr. 11'423.10
+Fr. 11'428.85
+Fr. 11'437.95
+Fr. 11'443.75
+Fr. 11'453.05
+Fr. 11'458.85
+Fr. 11'467.95
+Fr. 11'473.75
+Fr. 11'483.10
+Fr. 11'488.85
+Fr. 11'498.00
 
-5,8003%
-5,8003%
-5,8020%
-5,8020%
-5,8038%
-5,8038%
-5,8055%
-5,8055%
-5,8072%
-5,8072%
-5,8089%
-5,8089%
-5,8107%
-5,8107%
-5,8124%
-5,8124%
-5,8141%
-5,8141%
-5,8158%
-5,8158%
-5,8175%
-5,8175%
-5,8192%
-5,8192%
-5,8209%
-5,8209%
-5,8226%
-5,8226%
-5,8243%
-5,8243%
-5,8260%
-5,8260%
-5,8276%
+5.7380%
+5.7380%
+5.7398%
+5.7398%
+5.7416%
+5.7416%
+5.7434%
+5.7434%
+5.7452%
+5.7452%
+5.7470%
+5.7470%
+5.7487%
+5.7487%
+5.7505%
+5.7505%
+5.7523%
+5.7523%
+5.7540%
+5.7540%
+5.7558%
+5.7558%
+5.7576%
+5.7576%
+5.7593%
+5.7593%
+5.7611%
+5.7611%
+5.7628%
+5.7628%
+5.7646%
+5.7646%
+5.7663%
 
 57
 
@@ -17459,10 +17570,6 @@ Fr. 11'596.90
 Steuerbares
 Einkommen
 
-Fr. 199'100
-Fr. 199'200
-Fr. 199'300
-Fr. 199'400
 Fr. 199'500
 Fr. 199'600
 Fr. 199'700
@@ -17492,8 +17599,14 @@ Fr. 202'000
 Fr. 202'100
 Fr. 202'200
 Fr. 202'300
+Fr. 202'400
+Fr. 202'500
+Fr. 202'600
+Fr. 202'700
 
 58
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -17502,73 +17615,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 13'514.00
-Fr. 13'522.00
-Fr. 13'530.00
-Fr. 13'538.00
-Fr. 13'546.00
-Fr. 13'554.00
-Fr. 13'562.00
-Fr. 13'570.00
-Fr. 13'578.00
-Fr. 13'586.00
-Fr. 13'594.00
-Fr. 13'602.00
-Fr. 13'610.00
-Fr. 13'618.00
-Fr. 13'626.00
-Fr. 13'634.00
-Fr. 13'642.00
-Fr. 13'650.00
-Fr. 13'658.00
-Fr. 13'666.00
-Fr. 13'674.00
-Fr. 13'682.00
-Fr. 13'690.00
-Fr. 13'698.00
-Fr. 13'706.00
-Fr. 13'714.00
-Fr. 13'722.00
-Fr. 13'730.00
-Fr. 13'738.00
-Fr. 13'746.00
-Fr. 13'754.00
-Fr. 13'762.00
-Fr. 13'770.00
+Fr. 13'449.50
+Fr. 13'457.50
+Fr. 13'465.50
+Fr. 13'473.50
+Fr. 13'481.50
+Fr. 13'489.50
+Fr. 13'497.50
+Fr. 13'505.50
+Fr. 13'513.50
+Fr. 13'521.50
+Fr. 13'529.50
+Fr. 13'537.50
+Fr. 13'545.50
+Fr. 13'553.50
+Fr. 13'561.50
+Fr. 13'569.50
+Fr. 13'577.50
+Fr. 13'585.50
+Fr. 13'593.50
+Fr. 13'601.50
+Fr. 13'609.50
+Fr. 13'617.50
+Fr. 13'625.50
+Fr. 13'633.50
+Fr. 13'641.50
+Fr. 13'649.50
+Fr. 13'657.50
+Fr. 13'665.50
+Fr. 13'673.50
+Fr. 13'681.50
+Fr. 13'689.50
+Fr. 13'697.50
+Fr. 13'705.50
 
-6,7875%
-6,7882%
-6,7888%
-6,7894%
-6,7900%
-6,7906%
-6,7912%
-6,7918%
-6,7924%
-6,7930%
-6,7936%
-6,7942%
-6,7948%
-6,7954%
-6,7960%
-6,7966%
-6,7972%
-6,7978%
-6,7984%
-6,7990%
-6,7996%
-6,8002%
-6,8008%
-6,8014%
-6,8020%
-6,8026%
-6,8032%
-6,8038%
-6,8044%
-6,8050%
-6,8055%
-6,8061%
-6,8067%
+6.7416%
+6.7422%
+6.7429%
+6.7435%
+6.7441%
+6.7448%
+6.7454%
+6.7460%
+6.7466%
+6.7473%
+6.7479%
+6.7485%
+6.7491%
+6.7498%
+6.7504%
+6.7510%
+6.7516%
+6.7522%
+6.7529%
+6.7535%
+6.7541%
+6.7547%
+6.7553%
+6.7559%
+6.7566%
+6.7572%
+6.7578%
+6.7584%
+6.7590%
+6.7596%
+6.7602%
+6.7609%
+6.7615%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -17576,83 +17689,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 11'602.75
-Fr. 11'611.95
-Fr. 11'617.80
-Fr. 11'627.00
-Fr. 11'632.85
-Fr. 11'642.05
-Fr. 11'647.90
-Fr. 11'656.95
-Fr. 11'662.75
-Fr. 11'672.00
-Fr. 11'677.85
-Fr. 11'687.10
-Fr. 11'692.90
-Fr. 11'701.95
-Fr. 11'707.80
-Fr. 11'717.05
-Fr. 11'722.90
-Fr. 11'731.95
-Fr. 11'737.80
-Fr. 11'747.05
-Fr. 11'752.90
-Fr. 11'761.95
-Fr. 11'767.80
-Fr. 11'777.05
-Fr. 11'782.90
-Fr. 11'792.00
-Fr. 11'797.85
-Fr. 11'806.90
-Fr. 11'812.75
-Fr. 11'822.05
-Fr. 11'827.90
-Fr. 11'837.00
-Fr. 11'842.85
+Fr. 11'503.75
+Fr. 11'512.95
+Fr. 11'518.70
+Fr. 11'528.05
+Fr. 11'533.85
+Fr. 11'543.00
+Fr. 11'548.75
+Fr. 11'557.95
+Fr. 11'563.70
+Fr. 11'573.10
+Fr. 11'578.90
+Fr. 11'588.05
+Fr. 11'593.85
+Fr. 11'603.05
+Fr. 11'608.80
+Fr. 11'618.00
+Fr. 11'623.80
+Fr. 11'633.00
+Fr. 11'638.75
+Fr. 11'647.95
+Fr. 11'653.75
+Fr. 11'662.95
+Fr. 11'668.75
+Fr. 11'677.95
+Fr. 11'683.75
+Fr. 11'692.95
+Fr. 11'698.75
+Fr. 11'708.00
+Fr. 11'713.80
+Fr. 11'723.00
+Fr. 11'728.80
+Fr. 11'738.05
+Fr. 11'743.85
 
-5,8276%
-5,8293%
-5,8293%
-5,8310%
-5,8310%
-5,8327%
-5,8327%
-5,8343%
-5,8343%
-5,8360%
-5,8360%
-5,8377%
-5,8377%
-5,8393%
-5,8393%
-5,8410%
-5,8410%
-5,8426%
-5,8426%
-5,8443%
-5,8443%
-5,8459%
-5,8459%
-5,8476%
-5,8476%
-5,8492%
-5,8492%
-5,8508%
-5,8508%
-5,8525%
-5,8525%
-5,8541%
-5,8541%
+5.7663%
+5.7680%
+5.7680%
+5.7698%
+5.7698%
+5.7715%
+5.7715%
+5.7732%
+5.7732%
+5.7750%
+5.7750%
+5.7767%
+5.7767%
+5.7784%
+5.7784%
+5.7801%
+5.7801%
+5.7818%
+5.7818%
+5.7835%
+5.7835%
+5.7852%
+5.7852%
+5.7869%
+5.7869%
+5.7886%
+5.7886%
+5.7903%
+5.7903%
+5.7920%
+5.7920%
+5.7937%
+5.7937%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 202'400
-Fr. 202'500
-Fr. 202'600
-Fr. 202'700
 Fr. 202'800
 Fr. 202'900
 Fr. 203'000
@@ -17682,6 +17793,10 @@ Fr. 205'300
 Fr. 205'400
 Fr. 205'500
 Fr. 205'600
+Fr. 205'700
+Fr. 205'800
+Fr. 205'900
+Fr. 206'000
 
 Alleinstehende
 Einfache Steuer zu
@@ -17690,73 +17805,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 13'778.00
-Fr. 13'786.00
-Fr. 13'794.00
-Fr. 13'802.00
-Fr. 13'810.00
-Fr. 13'818.00
-Fr. 13'826.00
-Fr. 13'834.00
-Fr. 13'842.00
-Fr. 13'850.00
-Fr. 13'858.00
-Fr. 13'866.00
-Fr. 13'874.00
-Fr. 13'882.00
-Fr. 13'890.00
-Fr. 13'898.00
-Fr. 13'906.00
-Fr. 13'914.00
-Fr. 13'922.00
-Fr. 13'930.00
-Fr. 13'938.00
-Fr. 13'946.00
-Fr. 13'954.00
-Fr. 13'962.00
-Fr. 13'970.00
-Fr. 13'978.00
-Fr. 13'986.00
-Fr. 13'994.00
-Fr. 14'002.00
-Fr. 14'010.00
-Fr. 14'018.00
-Fr. 14'026.00
-Fr. 14'034.00
+Fr. 13'713.50
+Fr. 13'721.50
+Fr. 13'729.50
+Fr. 13'737.50
+Fr. 13'745.50
+Fr. 13'753.50
+Fr. 13'761.50
+Fr. 13'769.50
+Fr. 13'777.50
+Fr. 13'785.50
+Fr. 13'793.50
+Fr. 13'801.50
+Fr. 13'809.50
+Fr. 13'817.50
+Fr. 13'825.50
+Fr. 13'833.50
+Fr. 13'841.50
+Fr. 13'849.50
+Fr. 13'857.50
+Fr. 13'865.50
+Fr. 13'873.50
+Fr. 13'881.50
+Fr. 13'889.50
+Fr. 13'897.50
+Fr. 13'905.50
+Fr. 13'913.50
+Fr. 13'921.50
+Fr. 13'929.50
+Fr. 13'937.50
+Fr. 13'945.50
+Fr. 13'953.50
+Fr. 13'961.50
+Fr. 13'969.50
 
-6,8073%
-6,8079%
-6,8085%
-6,8091%
-6,8097%
-6,8103%
-6,8108%
-6,8114%
-6,8120%
-6,8126%
-6,8132%
-6,8138%
-6,8143%
-6,8149%
-6,8155%
-6,8161%
-6,8167%
-6,8172%
-6,8178%
-6,8184%
-6,8190%
-6,8196%
-6,8201%
-6,8207%
-6,8213%
-6,8219%
-6,8224%
-6,8230%
-6,8236%
-6,8242%
-6,8247%
-6,8253%
-6,8259%
+6.7621%
+6.7627%
+6.7633%
+6.7639%
+6.7645%
+6.7651%
+6.7657%
+6.7663%
+6.7669%
+6.7676%
+6.7682%
+6.7688%
+6.7694%
+6.7700%
+6.7706%
+6.7712%
+6.7718%
+6.7724%
+6.7730%
+6.7736%
+6.7742%
+6.7748%
+6.7754%
+6.7760%
+6.7766%
+6.7772%
+6.7778%
+6.7783%
+6.7789%
+6.7795%
+6.7801%
+6.7807%
+6.7813%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -17764,73 +17879,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 11'851.95
-Fr. 11'857.80
-Fr. 11'867.10
-Fr. 11'872.95
-Fr. 11'882.05
-Fr. 11'887.90
-Fr. 11'897.00
-Fr. 11'902.90
-Fr. 11'912.00
-Fr. 11'917.85
-Fr. 11'926.95
-Fr. 11'932.85
-Fr. 11'941.95
-Fr. 11'947.80
-Fr. 11'956.95
-Fr. 11'962.80
-Fr. 11'971.95
-Fr. 11'977.80
-Fr. 11'986.95
-Fr. 11'992.80
-Fr. 12'001.95
-Fr. 12'007.85
-Fr. 12'017.00
-Fr. 12'022.85
-Fr. 12'032.00
-Fr. 12'037.90
-Fr. 12'047.05
-Fr. 12'052.90
-Fr. 12'062.05
-Fr. 12'067.95
-Fr. 12'076.90
-Fr. 12'082.80
-Fr. 12'091.95
+Fr. 11'753.05
+Fr. 11'758.85
+Fr. 11'767.90
+Fr. 11'773.70
+Fr. 11'782.95
+Fr. 11'788.75
+Fr. 11'798.00
+Fr. 11'803.80
+Fr. 11'813.10
+Fr. 11'818.90
+Fr. 11'827.95
+Fr. 11'833.75
+Fr. 11'843.00
+Fr. 11'848.80
+Fr. 11'858.10
+Fr. 11'863.90
+Fr. 11'873.00
+Fr. 11'878.80
+Fr. 11'888.10
+Fr. 11'893.90
+Fr. 11'903.00
+Fr. 11'908.80
+Fr. 11'918.10
+Fr. 11'923.90
+Fr. 11'933.00
+Fr. 11'938.80
+Fr. 11'947.90
+Fr. 11'953.75
+Fr. 11'963.05
+Fr. 11'968.85
+Fr. 11'977.95
+Fr. 11'983.80
+Fr. 11'992.90
 
-5,8557%
-5,8557%
-5,8574%
-5,8574%
-5,8590%
-5,8590%
-5,8606%
-5,8606%
-5,8622%
-5,8622%
-5,8638%
-5,8638%
-5,8654%
-5,8654%
-5,8670%
-5,8670%
-5,8686%
-5,8686%
-5,8702%
-5,8702%
-5,8718%
-5,8718%
-5,8734%
-5,8734%
-5,8750%
-5,8750%
-5,8766%
-5,8766%
-5,8782%
-5,8782%
-5,8797%
-5,8797%
-5,8813%
+5.7954%
+5.7954%
+5.7970%
+5.7970%
+5.7987%
+5.7987%
+5.8004%
+5.8004%
+5.8021%
+5.8021%
+5.8037%
+5.8037%
+5.8054%
+5.8054%
+5.8071%
+5.8071%
+5.8087%
+5.8087%
+5.8104%
+5.8104%
+5.8120%
+5.8120%
+5.8137%
+5.8137%
+5.8153%
+5.8153%
+5.8169%
+5.8169%
+5.8186%
+5.8186%
+5.8202%
+5.8202%
+5.8218%
 
 59
 
@@ -17839,10 +17954,6 @@ Fr. 12'091.95
 Steuerbares
 Einkommen
 
-Fr. 205'700
-Fr. 205'800
-Fr. 205'900
-Fr. 206'000
 Fr. 206'100
 Fr. 206'200
 Fr. 206'300
@@ -17872,8 +17983,14 @@ Fr. 208'600
 Fr. 208'700
 Fr. 208'800
 Fr. 208'900
+Fr. 209'000
+Fr. 209'100
+Fr. 209'200
+Fr. 209'300
 
 60
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -17882,73 +17999,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 14'042.00
-Fr. 14'050.00
-Fr. 14'058.00
-Fr. 14'066.00
-Fr. 14'074.00
-Fr. 14'082.00
-Fr. 14'090.00
-Fr. 14'098.00
-Fr. 14'106.00
-Fr. 14'114.00
-Fr. 14'122.00
-Fr. 14'130.00
-Fr. 14'138.00
-Fr. 14'146.00
-Fr. 14'154.00
-Fr. 14'162.00
-Fr. 14'170.00
-Fr. 14'178.00
-Fr. 14'186.00
-Fr. 14'194.00
-Fr. 14'202.00
-Fr. 14'210.00
-Fr. 14'218.00
-Fr. 14'226.00
-Fr. 14'234.00
-Fr. 14'242.00
-Fr. 14'250.00
-Fr. 14'258.00
-Fr. 14'266.00
-Fr. 14'274.00
-Fr. 14'282.00
-Fr. 14'290.00
-Fr. 14'298.00
+Fr. 13'977.50
+Fr. 13'985.50
+Fr. 13'993.50
+Fr. 14'001.50
+Fr. 14'009.50
+Fr. 14'017.50
+Fr. 14'025.50
+Fr. 14'033.50
+Fr. 14'041.50
+Fr. 14'049.50
+Fr. 14'057.50
+Fr. 14'065.50
+Fr. 14'073.50
+Fr. 14'081.50
+Fr. 14'089.50
+Fr. 14'097.50
+Fr. 14'105.50
+Fr. 14'113.50
+Fr. 14'121.50
+Fr. 14'129.50
+Fr. 14'137.50
+Fr. 14'145.50
+Fr. 14'153.50
+Fr. 14'161.50
+Fr. 14'169.50
+Fr. 14'177.50
+Fr. 14'185.50
+Fr. 14'193.50
+Fr. 14'201.50
+Fr. 14'209.50
+Fr. 14'217.50
+Fr. 14'225.50
+Fr. 14'233.50
 
-6,8264%
-6,8270%
-6,8276%
-6,8282%
-6,8287%
-6,8293%
-6,8299%
-6,8304%
-6,8310%
-6,8316%
-6,8321%
-6,8327%
-6,8333%
-6,8338%
-6,8344%
-6,8349%
-6,8355%
-6,8361%
-6,8366%
-6,8372%
-6,8377%
-6,8383%
-6,8389%
-6,8394%
-6,8400%
-6,8405%
-6,8411%
-6,8417%
-6,8422%
-6,8428%
-6,8433%
-6,8439%
-6,8444%
+6.7819%
+6.7825%
+6.7831%
+6.7837%
+6.7843%
+6.7848%
+6.7854%
+6.7860%
+6.7866%
+6.7872%
+6.7878%
+6.7884%
+6.7890%
+6.7895%
+6.7901%
+6.7907%
+6.7913%
+6.7919%
+6.7924%
+6.7930%
+6.7936%
+6.7942%
+6.7948%
+6.7953%
+6.7959%
+6.7965%
+6.7971%
+6.7977%
+6.7982%
+6.7988%
+6.7994%
+6.8000%
+6.8005%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -17956,83 +18073,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 12'097.85
-Fr. 12'107.00
-Fr. 12'112.90
-Fr. 12'122.05
-Fr. 12'127.95
-Fr. 12'136.95
-Fr. 12'142.80
-Fr. 12'152.00
-Fr. 12'157.90
-Fr. 12'167.10
-Fr. 12'173.00
-Fr. 12'181.95
-Fr. 12'187.85
-Fr. 12'197.05
-Fr. 12'202.95
-Fr. 12'211.95
-Fr. 12'217.85
-Fr. 12'227.05
+Fr. 11'998.75
+Fr. 12'008.05
+Fr. 12'013.90
+Fr. 12'023.00
+Fr. 12'028.85
+Fr. 12'037.95
+Fr. 12'043.80
+Fr. 12'052.90
+Fr. 12'058.75
+Fr. 12'068.10
+Fr. 12'073.95
+Fr. 12'083.10
+Fr. 12'088.90
+Fr. 12'098.05
+Fr. 12'103.90
+Fr. 12'113.05
+Fr. 12'118.90
+Fr. 12'128.05
+Fr. 12'133.90
+Fr. 12'143.05
+Fr. 12'148.90
+Fr. 12'158.05
+Fr. 12'163.90
+Fr. 12'173.05
+Fr. 12'178.90
+Fr. 12'188.10
+Fr. 12'193.90
+Fr. 12'202.90
+Fr. 12'208.75
+Fr. 12'217.95
+Fr. 12'223.80
 Fr. 12'232.95
-Fr. 12'241.95
-Fr. 12'247.85
-Fr. 12'257.10
-Fr. 12'263.00
-Fr. 12'272.00
-Fr. 12'277.90
-Fr. 12'286.90
-Fr. 12'292.80
-Fr. 12'302.05
-Fr. 12'307.95
-Fr. 12'317.00
-Fr. 12'322.90
-Fr. 12'331.95
-Fr. 12'337.85
+Fr. 12'238.80
 
-5,8813%
-5,8829%
-5,8829%
-5,8845%
-5,8845%
-5,8860%
-5,8860%
-5,8876%
-5,8876%
-5,8892%
-5,8892%
-5,8907%
-5,8907%
-5,8923%
-5,8923%
-5,8938%
-5,8938%
-5,8954%
-5,8954%
-5,8969%
-5,8969%
-5,8985%
-5,8985%
-5,9000%
-5,9000%
-5,9015%
-5,9015%
-5,9031%
-5,9031%
-5,9046%
-5,9046%
-5,9061%
-5,9061%
+5.8218%
+5.8235%
+5.8235%
+5.8251%
+5.8251%
+5.8267%
+5.8267%
+5.8283%
+5.8283%
+5.8300%
+5.8300%
+5.8316%
+5.8316%
+5.8332%
+5.8332%
+5.8348%
+5.8348%
+5.8364%
+5.8364%
+5.8380%
+5.8380%
+5.8396%
+5.8396%
+5.8412%
+5.8412%
+5.8428%
+5.8428%
+5.8443%
+5.8443%
+5.8459%
+5.8459%
+5.8475%
+5.8475%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 209'000
-Fr. 209'100
-Fr. 209'200
-Fr. 209'300
 Fr. 209'400
 Fr. 209'500
 Fr. 209'600
@@ -18062,6 +18177,10 @@ Fr. 211'900
 Fr. 212'000
 Fr. 212'100
 Fr. 212'200
+Fr. 212'300
+Fr. 212'400
+Fr. 212'500
+Fr. 212'600
 
 Alleinstehende
 Einfache Steuer zu
@@ -18070,73 +18189,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 14'306.00
-Fr. 14'314.00
-Fr. 14'322.00
-Fr. 14'330.00
-Fr. 14'338.00
-Fr. 14'346.00
-Fr. 14'354.00
-Fr. 14'362.00
-Fr. 14'370.00
-Fr. 14'378.00
-Fr. 14'386.00
-Fr. 14'394.00
-Fr. 14'402.00
-Fr. 14'410.00
-Fr. 14'418.00
-Fr. 14'426.00
-Fr. 14'434.00
-Fr. 14'442.00
-Fr. 14'450.00
-Fr. 14'458.00
-Fr. 14'466.00
-Fr. 14'474.00
-Fr. 14'482.00
-Fr. 14'490.00
-Fr. 14'498.00
-Fr. 14'506.00
-Fr. 14'514.00
-Fr. 14'522.00
-Fr. 14'530.00
-Fr. 14'538.00
-Fr. 14'546.00
-Fr. 14'554.00
-Fr. 14'562.00
+Fr. 14'241.50
+Fr. 14'249.50
+Fr. 14'257.50
+Fr. 14'265.50
+Fr. 14'273.50
+Fr. 14'281.50
+Fr. 14'289.50
+Fr. 14'297.50
+Fr. 14'305.50
+Fr. 14'313.50
+Fr. 14'321.50
+Fr. 14'329.50
+Fr. 14'337.50
+Fr. 14'345.50
+Fr. 14'353.50
+Fr. 14'361.50
+Fr. 14'369.50
+Fr. 14'377.50
+Fr. 14'385.50
+Fr. 14'393.50
+Fr. 14'401.50
+Fr. 14'409.50
+Fr. 14'417.50
+Fr. 14'425.50
+Fr. 14'433.50
+Fr. 14'441.50
+Fr. 14'449.50
+Fr. 14'457.50
+Fr. 14'465.50
+Fr. 14'473.50
+Fr. 14'481.50
+Fr. 14'489.50
+Fr. 14'497.50
 
-6,8450%
-6,8455%
-6,8461%
-6,8466%
-6,8472%
-6,8477%
-6,8483%
-6,8488%
-6,8494%
-6,8499%
-6,8505%
-6,8510%
-6,8516%
-6,8521%
-6,8527%
-6,8532%
-6,8538%
-6,8543%
-6,8548%
-6,8554%
-6,8559%
-6,8565%
-6,8570%
-6,8575%
-6,8581%
-6,8586%
-6,8592%
-6,8597%
-6,8602%
-6,8608%
-6,8613%
-6,8619%
-6,8624%
+6.8011%
+6.8017%
+6.8022%
+6.8028%
+6.8034%
+6.8040%
+6.8045%
+6.8051%
+6.8057%
+6.8062%
+6.8068%
+6.8074%
+6.8079%
+6.8085%
+6.8091%
+6.8096%
+6.8102%
+6.8108%
+6.8113%
+6.8119%
+6.8124%
+6.8130%
+6.8136%
+6.8141%
+6.8147%
+6.8152%
+6.8158%
+6.8164%
+6.8169%
+6.8175%
+6.8180%
+6.8186%
+6.8191%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -18144,73 +18263,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 12'347.10
-Fr. 12'353.00
-Fr. 12'362.05
-Fr. 12'367.95
-Fr. 12'377.00
-Fr. 12'382.90
-Fr. 12'391.95
-Fr. 12'397.90
-Fr. 12'406.95
-Fr. 12'412.85
-Fr. 12'421.90
-Fr. 12'427.85
-Fr. 12'436.90
-Fr. 12'442.80
-Fr. 12'452.10
-Fr. 12'458.00
-Fr. 12'467.10
+Fr. 12'248.00
+Fr. 12'253.85
+Fr. 12'263.05
+Fr. 12'268.90
+Fr. 12'277.90
+Fr. 12'283.75
+Fr. 12'293.00
+Fr. 12'298.85
+Fr. 12'308.05
+Fr. 12'313.90
+Fr. 12'322.90
+Fr. 12'328.75
+Fr. 12'338.00
+Fr. 12'343.85
+Fr. 12'353.10
+Fr. 12'358.95
+Fr. 12'368.00
+Fr. 12'373.85
+Fr. 12'383.10
+Fr. 12'388.95
+Fr. 12'398.00
+Fr. 12'403.85
+Fr. 12'413.10
+Fr. 12'418.95
+Fr. 12'428.00
+Fr. 12'433.85
+Fr. 12'442.90
+Fr. 12'448.80
+Fr. 12'458.05
+Fr. 12'463.90
 Fr. 12'473.00
-Fr. 12'482.10
-Fr. 12'488.00
-Fr. 12'496.90
-Fr. 12'502.80
-Fr. 12'511.90
-Fr. 12'517.85
-Fr. 12'526.95
-Fr. 12'532.85
-Fr. 12'541.95
-Fr. 12'547.90
-Fr. 12'557.00
-Fr. 12'562.90
-Fr. 12'572.00
-Fr. 12'577.95
-Fr. 12'587.05
+Fr. 12'478.85
+Fr. 12'487.90
 
-5,9077%
-5,9077%
-5,9092%
-5,9092%
-5,9107%
-5,9107%
-5,9122%
-5,9122%
-5,9137%
-5,9137%
-5,9152%
-5,9152%
-5,9167%
-5,9167%
-5,9183%
-5,9183%
-5,9198%
-5,9198%
-5,9213%
-5,9213%
-5,9227%
-5,9227%
-5,9242%
-5,9242%
-5,9257%
-5,9257%
-5,9272%
-5,9272%
-5,9287%
-5,9287%
-5,9302%
-5,9302%
-5,9317%
+5.8491%
+5.8491%
+5.8507%
+5.8507%
+5.8522%
+5.8522%
+5.8538%
+5.8538%
+5.8554%
+5.8554%
+5.8569%
+5.8569%
+5.8585%
+5.8585%
+5.8601%
+5.8601%
+5.8616%
+5.8616%
+5.8632%
+5.8632%
+5.8647%
+5.8647%
+5.8663%
+5.8663%
+5.8678%
+5.8678%
+5.8693%
+5.8693%
+5.8709%
+5.8709%
+5.8724%
+5.8724%
+5.8739%
 
 61
 
@@ -18219,10 +18338,6 @@ Fr. 12'587.05
 Steuerbares
 Einkommen
 
-Fr. 212'300
-Fr. 212'400
-Fr. 212'500
-Fr. 212'600
 Fr. 212'700
 Fr. 212'800
 Fr. 212'900
@@ -18252,8 +18367,14 @@ Fr. 215'200
 Fr. 215'300
 Fr. 215'400
 Fr. 215'500
+Fr. 215'600
+Fr. 215'700
+Fr. 215'800
+Fr. 215'900
 
 62
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -18262,73 +18383,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 14'570.00
-Fr. 14'578.00
-Fr. 14'586.00
-Fr. 14'594.00
-Fr. 14'602.00
-Fr. 14'610.00
-Fr. 14'618.00
-Fr. 14'626.00
-Fr. 14'634.00
-Fr. 14'642.00
-Fr. 14'650.00
-Fr. 14'658.00
-Fr. 14'666.00
-Fr. 14'674.00
-Fr. 14'682.00
-Fr. 14'690.00
-Fr. 14'698.00
-Fr. 14'706.00
-Fr. 14'714.00
-Fr. 14'722.00
-Fr. 14'730.00
-Fr. 14'738.00
-Fr. 14'746.00
-Fr. 14'754.00
-Fr. 14'762.00
-Fr. 14'770.00
-Fr. 14'778.00
-Fr. 14'786.00
-Fr. 14'794.00
-Fr. 14'802.00
-Fr. 14'810.00
-Fr. 14'818.00
-Fr. 14'826.00
+Fr. 14'505.50
+Fr. 14'513.50
+Fr. 14'521.50
+Fr. 14'529.50
+Fr. 14'537.50
+Fr. 14'545.50
+Fr. 14'553.50
+Fr. 14'561.50
+Fr. 14'569.50
+Fr. 14'577.50
+Fr. 14'585.50
+Fr. 14'593.50
+Fr. 14'601.50
+Fr. 14'609.50
+Fr. 14'617.50
+Fr. 14'625.50
+Fr. 14'633.50
+Fr. 14'641.50
+Fr. 14'649.50
+Fr. 14'657.50
+Fr. 14'665.50
+Fr. 14'673.50
+Fr. 14'681.50
+Fr. 14'689.50
+Fr. 14'697.50
+Fr. 14'705.50
+Fr. 14'713.50
+Fr. 14'721.50
+Fr. 14'729.50
+Fr. 14'737.50
+Fr. 14'745.50
+Fr. 14'753.50
+Fr. 14'761.50
 
-6,8629%
-6,8635%
-6,8640%
-6,8645%
-6,8651%
-6,8656%
-6,8661%
-6,8667%
-6,8672%
-6,8677%
-6,8683%
-6,8688%
-6,8693%
-6,8699%
-6,8704%
-6,8709%
-6,8714%
-6,8720%
-6,8725%
-6,8730%
-6,8735%
-6,8741%
-6,8746%
-6,8751%
-6,8756%
-6,8762%
-6,8767%
-6,8772%
-6,8777%
-6,8783%
-6,8788%
-6,8793%
-6,8798%
+6.8197%
+6.8203%
+6.8208%
+6.8214%
+6.8219%
+6.8225%
+6.8230%
+6.8236%
+6.8241%
+6.8247%
+6.8252%
+6.8258%
+6.8263%
+6.8269%
+6.8274%
+6.8280%
+6.8285%
+6.8291%
+6.8296%
+6.8301%
+6.8307%
+6.8312%
+6.8318%
+6.8323%
+6.8329%
+6.8334%
+6.8340%
+6.8345%
+6.8350%
+6.8356%
+6.8361%
+6.8367%
+6.8372%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -18336,83 +18457,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 12'593.00
-Fr. 12'601.90
-Fr. 12'607.85
-Fr. 12'616.95
-Fr. 12'622.90
-Fr. 12'632.00
-Fr. 12'637.95
-Fr. 12'647.10
-Fr. 12'653.05
-Fr. 12'661.95
-Fr. 12'667.90
-Fr. 12'677.05
-Fr. 12'682.95
-Fr. 12'691.90
-Fr. 12'697.85
-Fr. 12'707.00
-Fr. 12'712.95
-Fr. 12'722.10
-Fr. 12'728.05
-Fr. 12'736.95
-Fr. 12'742.90
-Fr. 12'752.10
-Fr. 12'758.05
-Fr. 12'767.00
-Fr. 12'772.95
-Fr. 12'782.10
-Fr. 12'788.05
-Fr. 12'797.00
-Fr. 12'802.95
-Fr. 12'811.95
-Fr. 12'817.90
-Fr. 12'827.05
-Fr. 12'833.05
+Fr. 12'493.80
+Fr. 12'503.05
+Fr. 12'508.95
+Fr. 12'518.00
+Fr. 12'523.90
+Fr. 12'532.95
+Fr. 12'538.85
+Fr. 12'547.90
+Fr. 12'553.80
+Fr. 12'563.10
+Fr. 12'569.00
+Fr. 12'578.05
+Fr. 12'583.95
+Fr. 12'593.05
+Fr. 12'598.95
+Fr. 12'608.05
+Fr. 12'613.90
+Fr. 12'623.00
+Fr. 12'628.90
+Fr. 12'638.00
+Fr. 12'643.90
+Fr. 12'653.00
+Fr. 12'658.90
+Fr. 12'668.00
+Fr. 12'673.90
+Fr. 12'683.05
+Fr. 12'688.90
+Fr. 12'698.05
+Fr. 12'703.95
+Fr. 12'713.05
+Fr. 12'718.95
+Fr. 12'728.10
+Fr. 12'734.00
 
-5,9317%
-5,9331%
-5,9331%
-5,9346%
-5,9346%
-5,9361%
-5,9361%
-5,9376%
-5,9376%
-5,9390%
-5,9390%
-5,9405%
-5,9405%
-5,9419%
-5,9419%
-5,9434%
-5,9434%
-5,9449%
-5,9449%
-5,9463%
-5,9463%
-5,9478%
-5,9478%
-5,9492%
-5,9492%
-5,9507%
-5,9507%
-5,9521%
-5,9521%
-5,9535%
-5,9535%
-5,9550%
-5,9550%
+5.8739%
+5.8755%
+5.8755%
+5.8770%
+5.8770%
+5.8785%
+5.8785%
+5.8800%
+5.8800%
+5.8816%
+5.8816%
+5.8831%
+5.8831%
+5.8846%
+5.8846%
+5.8861%
+5.8861%
+5.8876%
+5.8876%
+5.8891%
+5.8891%
+5.8906%
+5.8906%
+5.8921%
+5.8921%
+5.8936%
+5.8936%
+5.8951%
+5.8951%
+5.8966%
+5.8966%
+5.8981%
+5.8981%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 215'600
-Fr. 215'700
-Fr. 215'800
-Fr. 215'900
 Fr. 216'000
 Fr. 216'100
 Fr. 216'200
@@ -18442,6 +18561,10 @@ Fr. 218'500
 Fr. 218'600
 Fr. 218'700
 Fr. 218'800
+Fr. 218'900
+Fr. 219'000
+Fr. 219'100
+Fr. 219'200
 
 Alleinstehende
 Einfache Steuer zu
@@ -18450,73 +18573,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 14'834.00
-Fr. 14'842.00
-Fr. 14'850.00
-Fr. 14'858.00
-Fr. 14'866.00
-Fr. 14'874.00
-Fr. 14'882.00
-Fr. 14'890.00
-Fr. 14'898.00
-Fr. 14'906.00
-Fr. 14'914.00
-Fr. 14'922.00
-Fr. 14'930.00
-Fr. 14'938.00
-Fr. 14'946.00
-Fr. 14'954.00
-Fr. 14'962.00
-Fr. 14'970.00
-Fr. 14'978.00
-Fr. 14'986.00
-Fr. 14'994.00
-Fr. 15'002.00
-Fr. 15'010.00
-Fr. 15'018.00
-Fr. 15'026.00
-Fr. 15'034.00
-Fr. 15'042.00
-Fr. 15'050.00
-Fr. 15'058.00
-Fr. 15'066.00
-Fr. 15'074.00
-Fr. 15'082.00
-Fr. 15'090.00
+Fr. 14'769.50
+Fr. 14'777.50
+Fr. 14'785.50
+Fr. 14'793.50
+Fr. 14'801.50
+Fr. 14'809.50
+Fr. 14'817.50
+Fr. 14'825.50
+Fr. 14'833.50
+Fr. 14'841.50
+Fr. 14'849.50
+Fr. 14'857.50
+Fr. 14'865.50
+Fr. 14'873.50
+Fr. 14'881.50
+Fr. 14'889.50
+Fr. 14'897.50
+Fr. 14'905.50
+Fr. 14'913.50
+Fr. 14'921.50
+Fr. 14'929.50
+Fr. 14'937.50
+Fr. 14'945.50
+Fr. 14'953.50
+Fr. 14'961.50
+Fr. 14'969.50
+Fr. 14'977.50
+Fr. 14'985.50
+Fr. 14'993.50
+Fr. 15'001.50
+Fr. 15'009.50
+Fr. 15'017.50
+Fr. 15'025.50
 
-6,8803%
-6,8809%
-6,8814%
-6,8819%
-6,8824%
-6,8829%
-6,8834%
-6,8840%
-6,8845%
-6,8850%
-6,8855%
-6,8860%
-6,8865%
-6,8870%
-6,8876%
-6,8881%
-6,8886%
-6,8891%
-6,8896%
-6,8901%
-6,8906%
-6,8911%
-6,8916%
-6,8922%
-6,8927%
-6,8932%
-6,8937%
-6,8942%
-6,8947%
-6,8952%
-6,8957%
-6,8962%
-6,8967%
+6.8377%
+6.8383%
+6.8388%
+6.8393%
+6.8399%
+6.8404%
+6.8410%
+6.8415%
+6.8420%
+6.8426%
+6.8431%
+6.8436%
+6.8442%
+6.8447%
+6.8452%
+6.8457%
+6.8463%
+6.8468%
+6.8473%
+6.8479%
+6.8484%
+6.8489%
+6.8495%
+6.8500%
+6.8505%
+6.8510%
+6.8516%
+6.8521%
+6.8526%
+6.8531%
+6.8537%
+6.8542%
+6.8547%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -18524,73 +18647,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 12'842.00
-Fr. 12'847.95
-Fr. 12'856.95
-Fr. 12'862.90
-Fr. 12'872.10
-Fr. 12'878.05
-Fr. 12'887.05
-Fr. 12'893.00
-Fr. 12'902.00
-Fr. 12'907.95
-Fr. 12'916.95
-Fr. 12'922.90
-Fr. 12'931.90
-Fr. 12'937.85
-Fr. 12'947.10
-Fr. 12'953.05
-Fr. 12'962.05
-Fr. 12'968.05
-Fr. 12'977.05
+Fr. 12'742.90
+Fr. 12'748.80
+Fr. 12'757.95
+Fr. 12'763.85
+Fr. 12'773.00
+Fr. 12'778.90
+Fr. 12'788.05
+Fr. 12'793.95
+Fr. 12'802.90
+Fr. 12'808.80
+Fr. 12'817.95
+Fr. 12'823.90
+Fr. 12'833.05
+Fr. 12'838.95
+Fr. 12'847.90
+Fr. 12'853.80
+Fr. 12'863.00
+Fr. 12'868.90
+Fr. 12'878.10
+Fr. 12'884.00
+Fr. 12'892.95
+Fr. 12'898.85
+Fr. 12'908.05
+Fr. 12'913.95
+Fr. 12'922.95
+Fr. 12'928.85
+Fr. 12'938.05
+Fr. 12'944.00
+Fr. 12'952.95
+Fr. 12'958.90
+Fr. 12'968.10
+Fr. 12'974.00
 Fr. 12'983.00
-Fr. 12'992.05
-Fr. 12'998.00
-Fr. 13'007.00
-Fr. 13'013.00
-Fr. 13'022.00
-Fr. 13'028.00
-Fr. 13'037.00
-Fr. 13'043.00
-Fr. 13'052.00
-Fr. 13'058.00
-Fr. 13'067.05
-Fr. 13'073.00
-Fr. 13'082.05
 
-5,9564%
-5,9564%
-5,9578%
-5,9578%
-5,9593%
-5,9593%
-5,9607%
-5,9607%
-5,9621%
-5,9621%
-5,9635%
-5,9635%
-5,9649%
-5,9649%
-5,9664%
-5,9664%
-5,9678%
-5,9678%
-5,9692%
-5,9692%
-5,9706%
-5,9706%
-5,9720%
-5,9720%
-5,9734%
-5,9734%
-5,9748%
-5,9748%
-5,9762%
-5,9762%
-5,9776%
-5,9776%
-5,9790%
+5.8995%
+5.8995%
+5.9010%
+5.9010%
+5.9025%
+5.9025%
+5.9040%
+5.9040%
+5.9054%
+5.9054%
+5.9069%
+5.9069%
+5.9084%
+5.9084%
+5.9098%
+5.9098%
+5.9113%
+5.9113%
+5.9128%
+5.9128%
+5.9142%
+5.9142%
+5.9157%
+5.9157%
+5.9171%
+5.9171%
+5.9186%
+5.9186%
+5.9200%
+5.9200%
+5.9215%
+5.9215%
+5.9229%
 
 63
 
@@ -18599,10 +18722,6 @@ Fr. 13'082.05
 Steuerbares
 Einkommen
 
-Fr. 218'900
-Fr. 219'000
-Fr. 219'100
-Fr. 219'200
 Fr. 219'300
 Fr. 219'400
 Fr. 219'500
@@ -18632,8 +18751,14 @@ Fr. 221'800
 Fr. 221'900
 Fr. 222'000
 Fr. 222'100
+Fr. 222'200
+Fr. 222'300
+Fr. 222'400
+Fr. 222'500
 
 64
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -18642,73 +18767,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 15'098.00
-Fr. 15'106.00
-Fr. 15'114.00
-Fr. 15'122.00
-Fr. 15'130.00
-Fr. 15'138.00
-Fr. 15'146.00
-Fr. 15'154.00
-Fr. 15'162.00
-Fr. 15'170.00
-Fr. 15'178.00
-Fr. 15'186.00
-Fr. 15'194.00
-Fr. 15'202.00
-Fr. 15'210.00
-Fr. 15'218.00
-Fr. 15'226.00
-Fr. 15'234.00
-Fr. 15'242.00
-Fr. 15'250.00
-Fr. 15'258.00
-Fr. 15'266.00
-Fr. 15'274.00
-Fr. 15'282.00
-Fr. 15'290.00
-Fr. 15'298.00
-Fr. 15'306.00
-Fr. 15'314.00
-Fr. 15'322.00
-Fr. 15'330.00
-Fr. 15'338.00
-Fr. 15'346.00
-Fr. 15'354.00
+Fr. 15'033.50
+Fr. 15'041.50
+Fr. 15'049.50
+Fr. 15'057.50
+Fr. 15'065.50
+Fr. 15'073.50
+Fr. 15'081.50
+Fr. 15'089.50
+Fr. 15'097.50
+Fr. 15'105.50
+Fr. 15'113.50
+Fr. 15'121.50
+Fr. 15'129.50
+Fr. 15'137.50
+Fr. 15'145.50
+Fr. 15'153.50
+Fr. 15'161.50
+Fr. 15'169.50
+Fr. 15'177.50
+Fr. 15'185.50
+Fr. 15'193.50
+Fr. 15'201.50
+Fr. 15'209.50
+Fr. 15'217.50
+Fr. 15'225.50
+Fr. 15'233.50
+Fr. 15'241.50
+Fr. 15'249.50
+Fr. 15'257.50
+Fr. 15'265.50
+Fr. 15'273.50
+Fr. 15'281.50
+Fr. 15'289.50
 
-6,8972%
-6,8977%
-6,8982%
-6,8987%
-6,8992%
-6,8997%
-6,9002%
-6,9007%
-6,9012%
-6,9017%
-6,9022%
-6,9027%
-6,9032%
-6,9037%
-6,9042%
-6,9047%
-6,9052%
-6,9057%
-6,9062%
-6,9067%
-6,9072%
-6,9077%
-6,9082%
-6,9087%
-6,9092%
-6,9097%
-6,9102%
-6,9106%
-6,9111%
-6,9116%
-6,9121%
-6,9126%
-6,9131%
+6.8552%
+6.8557%
+6.8563%
+6.8568%
+6.8573%
+6.8578%
+6.8583%
+6.8589%
+6.8594%
+6.8599%
+6.8604%
+6.8609%
+6.8615%
+6.8620%
+6.8625%
+6.8630%
+6.8635%
+6.8640%
+6.8645%
+6.8651%
+6.8656%
+6.8661%
+6.8666%
+6.8671%
+6.8676%
+6.8681%
+6.8686%
+6.8691%
+6.8697%
+6.8702%
+6.8707%
+6.8712%
+6.8717%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -18716,83 +18841,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 13'088.05
-Fr. 13'097.10
-Fr. 13'103.05
-Fr. 13'112.10
-Fr. 13'118.10
-Fr. 13'126.90
-Fr. 13'132.90
-Fr. 13'141.95
-Fr. 13'147.95
-Fr. 13'157.00
-Fr. 13'163.00
-Fr. 13'172.05
+Fr. 12'988.90
+Fr. 12'997.90
+Fr. 13'003.85
+Fr. 13'013.05
+Fr. 13'019.00
+Fr. 13'028.00
+Fr. 13'033.90
+Fr. 13'042.90
+Fr. 13'048.85
+Fr. 13'058.10
+Fr. 13'064.00
+Fr. 13'073.05
+Fr. 13'078.95
+Fr. 13'088.00
+Fr. 13'093.90
+Fr. 13'102.95
+Fr. 13'108.85
+Fr. 13'117.90
+Fr. 13'123.85
+Fr. 13'133.10
+Fr. 13'139.00
+Fr. 13'148.05
+Fr. 13'154.00
+Fr. 13'163.05
+Fr. 13'169.00
 Fr. 13'178.05
-Fr. 13'186.90
-Fr. 13'192.90
-Fr. 13'201.95
-Fr. 13'207.95
-Fr. 13'217.05
+Fr. 13'183.95
+Fr. 13'193.00
+Fr. 13'198.95
+Fr. 13'208.00
+Fr. 13'213.95
 Fr. 13'223.00
-Fr. 13'232.10
-Fr. 13'238.10
-Fr. 13'246.95
-Fr. 13'252.95
-Fr. 13'262.05
-Fr. 13'268.05
-Fr. 13'276.90
-Fr. 13'282.90
-Fr. 13'292.00
-Fr. 13'298.00
-Fr. 13'306.90
-Fr. 13'312.90
-Fr. 13'322.00
-Fr. 13'328.00
+Fr. 13'228.95
 
-5,9790%
-5,9804%
-5,9804%
-5,9818%
-5,9818%
-5,9831%
-5,9831%
-5,9845%
-5,9845%
-5,9859%
-5,9859%
-5,9873%
-5,9873%
-5,9886%
-5,9886%
-5,9900%
-5,9900%
-5,9914%
-5,9914%
-5,9928%
-5,9928%
-5,9941%
-5,9941%
-5,9955%
-5,9955%
-5,9968%
-5,9968%
-5,9982%
-5,9982%
-5,9995%
-5,9995%
-6,0009%
-6,0009%
+5.9229%
+5.9243%
+5.9243%
+5.9258%
+5.9258%
+5.9272%
+5.9272%
+5.9286%
+5.9286%
+5.9301%
+5.9301%
+5.9315%
+5.9315%
+5.9329%
+5.9329%
+5.9343%
+5.9343%
+5.9357%
+5.9357%
+5.9372%
+5.9372%
+5.9386%
+5.9386%
+5.9400%
+5.9400%
+5.9414%
+5.9414%
+5.9428%
+5.9428%
+5.9442%
+5.9442%
+5.9456%
+5.9456%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 222'200
-Fr. 222'300
-Fr. 222'400
-Fr. 222'500
 Fr. 222'600
 Fr. 222'700
 Fr. 222'800
@@ -18822,6 +18945,10 @@ Fr. 225'100
 Fr. 225'200
 Fr. 225'300
 Fr. 225'400
+Fr. 225'500
+Fr. 225'600
+Fr. 225'700
+Fr. 225'800
 
 Alleinstehende
 Einfache Steuer zu
@@ -18830,73 +18957,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 15'362.00
-Fr. 15'370.00
-Fr. 15'378.00
-Fr. 15'386.00
-Fr. 15'394.00
-Fr. 15'402.00
-Fr. 15'410.00
-Fr. 15'418.00
-Fr. 15'426.00
-Fr. 15'434.00
-Fr. 15'442.00
-Fr. 15'450.00
-Fr. 15'458.00
-Fr. 15'466.00
-Fr. 15'474.00
-Fr. 15'482.00
-Fr. 15'490.00
-Fr. 15'498.00
-Fr. 15'506.00
-Fr. 15'514.00
-Fr. 15'522.00
-Fr. 15'530.00
-Fr. 15'538.00
-Fr. 15'546.00
-Fr. 15'554.00
-Fr. 15'562.00
-Fr. 15'570.00
-Fr. 15'578.00
-Fr. 15'586.00
-Fr. 15'594.00
-Fr. 15'602.00
-Fr. 15'610.00
-Fr. 15'618.00
+Fr. 15'297.50
+Fr. 15'305.50
+Fr. 15'313.50
+Fr. 15'321.50
+Fr. 15'329.50
+Fr. 15'337.50
+Fr. 15'345.50
+Fr. 15'353.50
+Fr. 15'361.50
+Fr. 15'369.50
+Fr. 15'377.50
+Fr. 15'385.50
+Fr. 15'393.50
+Fr. 15'401.50
+Fr. 15'409.50
+Fr. 15'417.50
+Fr. 15'425.50
+Fr. 15'433.50
+Fr. 15'441.50
+Fr. 15'449.50
+Fr. 15'457.50
+Fr. 15'465.50
+Fr. 15'473.50
+Fr. 15'481.50
+Fr. 15'489.50
+Fr. 15'497.50
+Fr. 15'505.50
+Fr. 15'513.50
+Fr. 15'521.50
+Fr. 15'529.50
+Fr. 15'537.50
+Fr. 15'545.50
+Fr. 15'553.50
 
-6,9136%
-6,9141%
-6,9146%
-6,9151%
-6,9155%
-6,9160%
-6,9165%
-6,9170%
-6,9175%
-6,9180%
-6,9185%
-6,9189%
-6,9194%
-6,9199%
-6,9204%
-6,9209%
-6,9214%
-6,9218%
-6,9223%
-6,9228%
-6,9233%
-6,9238%
-6,9242%
-6,9247%
-6,9252%
-6,9257%
-6,9262%
-6,9266%
-6,9271%
-6,9276%
-6,9281%
-6,9285%
-6,9290%
+6.8722%
+6.8727%
+6.8732%
+6.8737%
+6.8742%
+6.8747%
+6.8752%
+6.8757%
+6.8762%
+6.8767%
+6.8772%
+6.8777%
+6.8782%
+6.8787%
+6.8792%
+6.8797%
+6.8802%
+6.8807%
+6.8812%
+6.8817%
+6.8822%
+6.8827%
+6.8832%
+6.8837%
+6.8842%
+6.8847%
+6.8852%
+6.8857%
+6.8862%
+6.8867%
+6.8872%
+6.8877%
+6.8882%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -18904,73 +19031,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 13'337.10
-Fr. 13'343.10
-Fr. 13'352.00
-Fr. 13'358.00
-Fr. 13'366.90
+Fr. 13'238.00
+Fr. 13'243.95
+Fr. 13'253.05
+Fr. 13'259.00
+Fr. 13'268.05
+Fr. 13'274.00
+Fr. 13'283.10
+Fr. 13'289.05
+Fr. 13'298.10
+Fr. 13'304.05
+Fr. 13'312.90
+Fr. 13'318.85
+Fr. 13'327.95
+Fr. 13'333.90
+Fr. 13'343.00
+Fr. 13'348.95
+Fr. 13'358.05
+Fr. 13'364.00
 Fr. 13'372.90
-Fr. 13'382.05
-Fr. 13'388.05
-Fr. 13'396.95
-Fr. 13'402.95
-Fr. 13'412.10
+Fr. 13'378.85
+Fr. 13'387.95
+Fr. 13'393.90
+Fr. 13'403.05
+Fr. 13'409.00
 Fr. 13'418.10
-Fr. 13'427.00
-Fr. 13'433.00
-Fr. 13'441.95
-Fr. 13'447.95
-Fr. 13'457.10
-Fr. 13'463.10
-Fr. 13'472.05
-Fr. 13'478.05
-Fr. 13'487.00
-Fr. 13'493.00
-Fr. 13'501.90
-Fr. 13'507.95
-Fr. 13'517.10
-Fr. 13'523.10
-Fr. 13'532.05
-Fr. 13'538.10
-Fr. 13'547.05
-Fr. 13'553.05
-Fr. 13'562.00
-Fr. 13'568.00
-Fr. 13'576.95
+Fr. 13'424.05
+Fr. 13'432.95
+Fr. 13'438.90
+Fr. 13'448.05
+Fr. 13'454.00
+Fr. 13'462.90
+Fr. 13'468.85
+Fr. 13'478.00
 
-6,0023%
-6,0023%
-6,0036%
-6,0036%
-6,0049%
-6,0049%
-6,0063%
-6,0063%
-6,0076%
-6,0076%
-6,0090%
-6,0090%
-6,0103%
-6,0103%
-6,0116%
-6,0116%
-6,0130%
-6,0130%
-6,0143%
-6,0143%
-6,0156%
-6,0156%
-6,0169%
-6,0169%
-6,0183%
-6,0183%
-6,0196%
-6,0196%
-6,0209%
-6,0209%
-6,0222%
-6,0222%
-6,0235%
+5.9470%
+5.9470%
+5.9484%
+5.9484%
+5.9498%
+5.9498%
+5.9512%
+5.9512%
+5.9526%
+5.9526%
+5.9539%
+5.9539%
+5.9553%
+5.9553%
+5.9567%
+5.9567%
+5.9581%
+5.9581%
+5.9594%
+5.9594%
+5.9608%
+5.9608%
+5.9622%
+5.9622%
+5.9636%
+5.9636%
+5.9649%
+5.9649%
+5.9663%
+5.9663%
+5.9676%
+5.9676%
+5.9690%
 
 65
 
@@ -18979,10 +19106,6 @@ Fr. 13'576.95
 Steuerbares
 Einkommen
 
-Fr. 225'500
-Fr. 225'600
-Fr. 225'700
-Fr. 225'800
 Fr. 225'900
 Fr. 226'000
 Fr. 226'100
@@ -19012,8 +19135,14 @@ Fr. 228'400
 Fr. 228'500
 Fr. 228'600
 Fr. 228'700
+Fr. 228'800
+Fr. 228'900
+Fr. 229'000
+Fr. 229'100
 
 66
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -19022,73 +19151,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 15'626.00
-Fr. 15'634.00
-Fr. 15'642.00
-Fr. 15'650.00
-Fr. 15'658.00
-Fr. 15'666.00
-Fr. 15'674.00
-Fr. 15'682.00
-Fr. 15'690.00
-Fr. 15'698.00
-Fr. 15'706.00
-Fr. 15'714.00
-Fr. 15'722.00
-Fr. 15'730.00
-Fr. 15'738.00
-Fr. 15'746.00
-Fr. 15'754.00
-Fr. 15'762.00
-Fr. 15'770.00
-Fr. 15'778.00
-Fr. 15'786.00
-Fr. 15'794.00
-Fr. 15'802.00
-Fr. 15'810.00
-Fr. 15'818.00
-Fr. 15'826.00
-Fr. 15'834.00
-Fr. 15'842.00
-Fr. 15'850.00
-Fr. 15'858.00
-Fr. 15'866.00
-Fr. 15'874.00
-Fr. 15'882.00
+Fr. 15'561.50
+Fr. 15'569.50
+Fr. 15'577.50
+Fr. 15'585.50
+Fr. 15'593.50
+Fr. 15'601.50
+Fr. 15'609.50
+Fr. 15'617.50
+Fr. 15'625.50
+Fr. 15'633.50
+Fr. 15'641.50
+Fr. 15'649.50
+Fr. 15'657.50
+Fr. 15'665.50
+Fr. 15'673.50
+Fr. 15'681.50
+Fr. 15'689.50
+Fr. 15'697.50
+Fr. 15'705.50
+Fr. 15'713.50
+Fr. 15'721.50
+Fr. 15'729.50
+Fr. 15'737.50
+Fr. 15'745.50
+Fr. 15'753.50
+Fr. 15'761.50
+Fr. 15'769.50
+Fr. 15'777.50
+Fr. 15'785.50
+Fr. 15'793.50
+Fr. 15'801.50
+Fr. 15'809.50
+Fr. 15'817.50
 
-6,9295%
-6,9300%
-6,9304%
-6,9309%
-6,9314%
-6,9319%
-6,9323%
-6,9328%
-6,9333%
-6,9337%
-6,9342%
-6,9347%
-6,9352%
-6,9356%
-6,9361%
-6,9366%
-6,9370%
-6,9375%
-6,9380%
-6,9384%
-6,9389%
-6,9394%
-6,9398%
-6,9403%
-6,9408%
-6,9412%
-6,9417%
-6,9422%
-6,9426%
-6,9431%
-6,9435%
-6,9440%
-6,9445%
+6.8887%
+6.8892%
+6.8897%
+6.8901%
+6.8906%
+6.8911%
+6.8916%
+6.8921%
+6.8926%
+6.8931%
+6.8936%
+6.8941%
+6.8945%
+6.8950%
+6.8955%
+6.8960%
+6.8965%
+6.8970%
+6.8975%
+6.8979%
+6.8984%
+6.8989%
+6.8994%
+6.8999%
+6.9004%
+6.9008%
+6.9013%
+6.9018%
+6.9023%
+6.9028%
+6.9032%
+6.9037%
+6.9042%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -19096,83 +19225,81 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 13'583.00
-Fr. 13'591.95
-Fr. 13'597.95
-Fr. 13'606.95
-Fr. 13'612.95
-Fr. 13'621.90
-Fr. 13'627.95
-Fr. 13'636.90
-Fr. 13'642.95
-Fr. 13'651.90
-Fr. 13'657.95
-Fr. 13'666.95
+Fr. 13'483.95
+Fr. 13'493.10
+Fr. 13'499.05
+Fr. 13'508.00
+Fr. 13'513.95
+Fr. 13'523.10
+Fr. 13'529.05
+Fr. 13'538.00
+Fr. 13'543.95
+Fr. 13'552.90
+Fr. 13'558.85
+Fr. 13'568.00
+Fr. 13'574.00
+Fr. 13'582.90
+Fr. 13'588.90
+Fr. 13'598.05
+Fr. 13'604.05
+Fr. 13'613.00
+Fr. 13'618.95
+Fr. 13'627.90
+Fr. 13'633.90
+Fr. 13'643.05
+Fr. 13'649.05
+Fr. 13'658.00
+Fr. 13'664.00
 Fr. 13'672.95
-Fr. 13'681.95
-Fr. 13'687.95
-Fr. 13'696.95
-Fr. 13'703.00
-Fr. 13'711.95
+Fr. 13'678.90
+Fr. 13'688.10
+Fr. 13'694.10
+Fr. 13'703.05
+Fr. 13'709.05
 Fr. 13'718.00
-Fr. 13'727.00
-Fr. 13'733.05
-Fr. 13'742.05
-Fr. 13'748.05
-Fr. 13'757.05
-Fr. 13'763.10
-Fr. 13'772.10
-Fr. 13'778.15
-Fr. 13'786.95
-Fr. 13'792.95
-Fr. 13'802.00
-Fr. 13'808.05
-Fr. 13'817.05
-Fr. 13'823.10
+Fr. 13'724.00
 
-6,0235%
-6,0248%
-6,0248%
-6,0261%
-6,0261%
-6,0274%
-6,0274%
-6,0287%
-6,0287%
-6,0300%
-6,0300%
-6,0313%
-6,0313%
-6,0326%
-6,0326%
-6,0339%
-6,0339%
-6,0352%
-6,0352%
-6,0365%
-6,0365%
-6,0378%
-6,0378%
-6,0391%
-6,0391%
-6,0404%
-6,0404%
-6,0416%
-6,0416%
-6,0429%
-6,0429%
-6,0442%
-6,0442%
+5.9690%
+5.9704%
+5.9704%
+5.9717%
+5.9717%
+5.9731%
+5.9731%
+5.9744%
+5.9744%
+5.9757%
+5.9757%
+5.9771%
+5.9771%
+5.9784%
+5.9784%
+5.9798%
+5.9798%
+5.9811%
+5.9811%
+5.9824%
+5.9824%
+5.9838%
+5.9838%
+5.9851%
+5.9851%
+5.9864%
+5.9864%
+5.9878%
+5.9878%
+5.9891%
+5.9891%
+5.9904%
+5.9904%
 
 640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Steuerbares
 Einkommen
 
-Fr. 228'800
-Fr. 228'900
-Fr. 229'000
-Fr. 229'100
 Fr. 229'200
 Fr. 229'300
 Fr. 229'400
@@ -19202,6 +19329,10 @@ Fr. 231'700
 Fr. 231'800
 Fr. 231'900
 Fr. 232'000
+Fr. 232'100
+Fr. 232'200
+Fr. 232'300
+Fr. 232'400
 
 Alleinstehende
 Einfache Steuer zu
@@ -19210,73 +19341,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 15'890.00
-Fr. 15'898.00
-Fr. 15'906.00
-Fr. 15'914.00
-Fr. 15'922.00
-Fr. 15'930.00
-Fr. 15'938.00
-Fr. 15'946.00
-Fr. 15'954.00
-Fr. 15'962.00
-Fr. 15'970.00
-Fr. 15'978.00
-Fr. 15'986.00
-Fr. 15'994.00
-Fr. 16'002.00
-Fr. 16'010.00
-Fr. 16'018.00
-Fr. 16'026.00
-Fr. 16'034.00
-Fr. 16'042.00
-Fr. 16'050.00
-Fr. 16'058.00
-Fr. 16'066.00
-Fr. 16'074.00
-Fr. 16'082.00
-Fr. 16'090.00
-Fr. 16'098.00
-Fr. 16'106.00
-Fr. 16'114.00
-Fr. 16'122.00
-Fr. 16'130.00
-Fr. 16'138.00
-Fr. 16'146.00
+Fr. 15'825.50
+Fr. 15'833.50
+Fr. 15'841.50
+Fr. 15'849.50
+Fr. 15'857.50
+Fr. 15'865.50
+Fr. 15'873.50
+Fr. 15'881.50
+Fr. 15'889.50
+Fr. 15'897.50
+Fr. 15'905.50
+Fr. 15'913.50
+Fr. 15'921.50
+Fr. 15'929.50
+Fr. 15'937.50
+Fr. 15'945.50
+Fr. 15'953.50
+Fr. 15'961.50
+Fr. 15'969.50
+Fr. 15'977.50
+Fr. 15'985.50
+Fr. 15'993.50
+Fr. 16'001.50
+Fr. 16'009.50
+Fr. 16'017.50
+Fr. 16'025.50
+Fr. 16'033.50
+Fr. 16'041.50
+Fr. 16'049.50
+Fr. 16'057.50
+Fr. 16'065.50
+Fr. 16'073.50
+Fr. 16'081.50
 
-6,9449%
-6,9454%
-6,9459%
-6,9463%
-6,9468%
-6,9472%
-6,9477%
-6,9481%
-6,9486%
-6,9491%
-6,9495%
-6,9500%
-6,9504%
-6,9509%
-6,9513%
-6,9518%
-6,9523%
-6,9527%
-6,9532%
-6,9536%
-6,9541%
-6,9545%
-6,9550%
-6,9554%
-6,9559%
-6,9563%
-6,9568%
-6,9572%
-6,9577%
-6,9581%
-6,9586%
-6,9590%
-6,9595%
+6.9047%
+6.9051%
+6.9056%
+6.9061%
+6.9066%
+6.9071%
+6.9075%
+6.9080%
+6.9085%
+6.9090%
+6.9094%
+6.9099%
+6.9104%
+6.9108%
+6.9113%
+6.9118%
+6.9123%
+6.9127%
+6.9132%
+6.9137%
+6.9141%
+6.9146%
+6.9151%
+6.9156%
+6.9160%
+6.9165%
+6.9170%
+6.9174%
+6.9179%
+6.9184%
+6.9188%
+6.9193%
+6.9198%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -19284,73 +19415,73 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 13'832.10
-Fr. 13'838.15
-Fr. 13'846.95
-Fr. 13'853.00
-Fr. 13'862.00
-Fr. 13'868.05
-Fr. 13'877.10
-Fr. 13'883.15
-Fr. 13'891.95
-Fr. 13'898.00
-Fr. 13'907.05
-Fr. 13'913.10
-Fr. 13'921.90
+Fr. 13'733.00
+Fr. 13'738.95
+Fr. 13'747.95
+Fr. 13'753.95
+Fr. 13'762.90
+Fr. 13'768.90
+Fr. 13'777.90
+Fr. 13'783.90
+Fr. 13'793.10
+Fr. 13'799.10
+Fr. 13'808.10
+Fr. 13'814.10
+Fr. 13'823.10
+Fr. 13'829.10
+Fr. 13'838.10
+Fr. 13'844.10
+Fr. 13'853.10
+Fr. 13'859.10
+Fr. 13'868.10
+Fr. 13'874.10
+Fr. 13'883.10
+Fr. 13'889.10
+Fr. 13'898.10
+Fr. 13'904.10
+Fr. 13'912.90
+Fr. 13'918.90
 Fr. 13'927.95
-Fr. 13'937.00
-Fr. 13'943.05
-Fr. 13'952.10
-Fr. 13'958.15
-Fr. 13'967.00
+Fr. 13'933.95
+Fr. 13'942.95
+Fr. 13'949.00
+Fr. 13'958.00
+Fr. 13'964.00
 Fr. 13'973.05
-Fr. 13'982.10
-Fr. 13'988.15
-Fr. 13'997.00
-Fr. 14'003.05
-Fr. 14'012.10
-Fr. 14'018.15
-Fr. 14'027.00
-Fr. 14'033.05
-Fr. 14'041.90
-Fr. 14'047.95
-Fr. 14'057.05
-Fr. 14'063.10
-Fr. 14'071.95
 
-6,0455%
-6,0455%
-6,0467%
-6,0467%
-6,0480%
-6,0480%
-6,0493%
-6,0493%
-6,0505%
-6,0505%
-6,0518%
-6,0518%
-6,0530%
-6,0530%
-6,0543%
-6,0543%
-6,0556%
-6,0556%
-6,0568%
-6,0568%
-6,0581%
-6,0581%
-6,0593%
-6,0593%
-6,0606%
-6,0606%
-6,0618%
-6,0618%
-6,0630%
-6,0630%
-6,0643%
-6,0643%
-6,0655%
+5.9917%
+5.9917%
+5.9930%
+5.9930%
+5.9943%
+5.9943%
+5.9956%
+5.9956%
+5.9970%
+5.9970%
+5.9983%
+5.9983%
+5.9996%
+5.9996%
+6.0009%
+6.0009%
+6.0022%
+6.0022%
+6.0035%
+6.0035%
+6.0048%
+6.0048%
+6.0061%
+6.0061%
+6.0073%
+6.0073%
+6.0086%
+6.0086%
+6.0099%
+6.0099%
+6.0112%
+6.0112%
+6.0125%
 
 67
 
@@ -19359,10 +19490,6 @@ Fr. 14'071.95
 Steuerbares
 Einkommen
 
-Fr. 232'100
-Fr. 232'200
-Fr. 232'300
-Fr. 232'400
 Fr. 232'500
 Fr. 232'600
 Fr. 232'700
@@ -19392,8 +19519,14 @@ Fr. 235'000
 Fr. 235'100
 Fr. 235'200
 Fr. 235'300
+Fr. 235'400
+Fr. 235'500
+Fr. 235'600
+Fr. 235'700
 
 68
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -19402,73 +19535,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 16'154.00
-Fr. 16'162.00
-Fr. 16'170.00
-Fr. 16'178.00
-Fr. 16'186.00
-Fr. 16'194.00
-Fr. 16'202.00
-Fr. 16'210.00
-Fr. 16'218.00
-Fr. 16'226.00
-Fr. 16'234.00
-Fr. 16'242.00
-Fr. 16'250.00
-Fr. 16'258.00
-Fr. 16'266.00
-Fr. 16'274.00
-Fr. 16'282.00
-Fr. 16'290.00
-Fr. 16'298.00
-Fr. 16'306.00
-Fr. 16'314.00
-Fr. 16'322.00
-Fr. 16'330.00
-Fr. 16'338.00
-Fr. 16'346.00
-Fr. 16'354.00
-Fr. 16'362.00
-Fr. 16'370.00
-Fr. 16'378.00
-Fr. 16'386.00
-Fr. 16'394.00
-Fr. 16'402.00
-Fr. 16'410.00
+Fr. 16'089.50
+Fr. 16'097.50
+Fr. 16'105.50
+Fr. 16'113.50
+Fr. 16'121.50
+Fr. 16'129.50
+Fr. 16'137.50
+Fr. 16'145.50
+Fr. 16'153.50
+Fr. 16'161.50
+Fr. 16'169.50
+Fr. 16'177.50
+Fr. 16'185.50
+Fr. 16'193.50
+Fr. 16'201.50
+Fr. 16'209.50
+Fr. 16'217.50
+Fr. 16'225.50
+Fr. 16'233.50
+Fr. 16'241.50
+Fr. 16'249.50
+Fr. 16'257.50
+Fr. 16'265.50
+Fr. 16'273.50
+Fr. 16'281.50
+Fr. 16'289.50
+Fr. 16'297.50
+Fr. 16'305.50
+Fr. 16'313.50
+Fr. 16'321.50
+Fr. 16'329.50
+Fr. 16'337.50
+Fr. 16'345.50
 
-6,9599%
-6,9604%
-6,9608%
-6,9613%
-6,9617%
-6,9622%
-6,9626%
-6,9631%
-6,9635%
-6,9639%
-6,9644%
-6,9648%
-6,9653%
-6,9657%
-6,9662%
-6,9666%
-6,9671%
-6,9675%
-6,9679%
-6,9684%
-6,9688%
-6,9693%
-6,9697%
-6,9701%
-6,9706%
-6,9710%
-6,9715%
-6,9719%
-6,9723%
-6,9728%
-6,9732%
-6,9736%
-6,9741%
+6.9202%
+6.9207%
+6.9211%
+6.9216%
+6.9221%
+6.9225%
+6.9230%
+6.9235%
+6.9239%
+6.9244%
+6.9248%
+6.9253%
+6.9258%
+6.9262%
+6.9267%
+6.9271%
+6.9276%
+6.9281%
+6.9285%
+6.9290%
+6.9294%
+6.9299%
+6.9303%
+6.9308%
+6.9312%
+6.9317%
+6.9322%
+6.9326%
+6.9331%
+6.9335%
+6.9340%
+6.9344%
+6.9349%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -19476,86 +19609,308 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
+Fr. 13'979.05
+Fr. 13'988.10
+Fr. 13'994.10
+Fr. 14'002.90
+Fr. 14'008.95
+Fr. 14'018.00
+Fr. 14'024.00
+Fr. 14'033.05
+Fr. 14'039.05
+Fr. 14'048.10
+Fr. 14'054.15
+Fr. 14'062.95
+Fr. 14'068.95
 Fr. 14'078.05
-Fr. 14'087.10
-Fr. 14'093.20
-Fr. 14'102.05
-Fr. 14'108.10
-Fr. 14'116.95
+Fr. 14'084.05
+Fr. 14'092.90
+Fr. 14'098.90
+Fr. 14'107.95
+Fr. 14'114.00
 Fr. 14'123.05
-Fr. 14'131.90
+Fr. 14'129.10
 Fr. 14'137.95
-Fr. 14'147.05
-Fr. 14'153.15
-Fr. 14'162.00
-Fr. 14'168.10
-Fr. 14'176.95
-Fr. 14'183.00
-Fr. 14'191.90
-Fr. 14'198.00
-Fr. 14'207.10
-Fr. 14'213.15
-Fr. 14'222.05
-Fr. 14'228.15
-Fr. 14'237.00
-Fr. 14'243.10
-Fr. 14'252.00
-Fr. 14'258.05
-Fr. 14'266.95
-Fr. 14'273.05
-Fr. 14'281.95
-Fr. 14'288.05
-Fr. 14'296.95
-Fr. 14'303.00
-Fr. 14'311.90
-Fr. 14'318.00
+Fr. 14'143.95
+Fr. 14'153.05
+Fr. 14'159.05
+Fr. 14'167.90
+Fr. 14'173.95
+Fr. 14'183.05
+Fr. 14'189.05
+Fr. 14'197.90
+Fr. 14'203.95
+Fr. 14'213.05
+Fr. 14'219.05
 
-6,0655%
-6,0668%
-6,0668%
-6,0680%
-6,0680%
-6,0692%
-6,0692%
-6,0704%
-6,0704%
-6,0717%
-6,0717%
-6,0729%
-6,0729%
-6,0741%
-6,0741%
-6,0753%
-6,0753%
-6,0766%
-6,0766%
-6,0778%
-6,0778%
-6,0790%
-6,0790%
-6,0802%
-6,0802%
-6,0814%
-6,0814%
-6,0826%
-6,0826%
-6,0838%
-6,0838%
-6,0850%
-6,0850%
+6.0125%
+6.0138%
+6.0138%
+6.0150%
+6.0150%
+6.0163%
+6.0163%
+6.0176%
+6.0176%
+6.0189%
+6.0189%
+6.0201%
+6.0201%
+6.0214%
+6.0214%
+6.0226%
+6.0226%
+6.0239%
+6.0239%
+6.0252%
+6.0252%
+6.0264%
+6.0264%
+6.0277%
+6.0277%
+6.0289%
+6.0289%
+6.0302%
+6.0302%
+6.0314%
+6.0314%
+6.0327%
+6.0327%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 235'800
+Fr. 235'900
+Fr. 236'000
+Fr. 236'100
+Fr. 236'200
+Fr. 236'300
+Fr. 236'400
+Fr. 236'500
+Fr. 236'600
+Fr. 236'700
+Fr. 236'800
+Fr. 236'900
+Fr. 237'000
+Fr. 237'100
+Fr. 237'200
+Fr. 237'300
+Fr. 237'400
+Fr. 237'500
+Fr. 237'600
+Fr. 237'700
+Fr. 237'800
+Fr. 237'900
+Fr. 238'000
+Fr. 238'100
+Fr. 238'200
+Fr. 238'300
+Fr. 238'400
+Fr. 238'500
+Fr. 238'600
+Fr. 238'700
+Fr. 238'800
+Fr. 238'900
+Fr. 239'000
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 16'353.50
+Fr. 16'361.50
+Fr. 16'369.50
+Fr. 16'377.50
+Fr. 16'385.50
+Fr. 16'393.50
+Fr. 16'401.50
+Fr. 16'409.50
+Fr. 16'417.50
+Fr. 16'425.50
+Fr. 16'433.50
+Fr. 16'441.50
+Fr. 16'449.50
+Fr. 16'457.50
+Fr. 16'465.50
+Fr. 16'473.50
+Fr. 16'481.50
+Fr. 16'489.50
+Fr. 16'497.50
+Fr. 16'505.50
+Fr. 16'513.50
+Fr. 16'521.50
+Fr. 16'529.50
+Fr. 16'537.50
+Fr. 16'545.50
+Fr. 16'553.50
+Fr. 16'561.50
+Fr. 16'569.50
+Fr. 16'577.50
+Fr. 16'585.50
+Fr. 16'593.50
+Fr. 16'601.50
+Fr. 16'609.50
+
+6.9353%
+6.9358%
+6.9362%
+6.9367%
+6.9371%
+6.9376%
+6.9380%
+6.9385%
+6.9389%
+6.9394%
+6.9398%
+6.9403%
+6.9407%
+6.9412%
+6.9416%
+6.9421%
+6.9425%
+6.9429%
+6.9434%
+6.9438%
+6.9443%
+6.9447%
+6.9452%
+6.9456%
+6.9461%
+6.9465%
+6.9469%
+6.9474%
+6.9478%
+6.9483%
+6.9487%
+6.9491%
+6.9496%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 14'227.95
+Fr. 14'233.95
+Fr. 14'243.05
+Fr. 14'249.10
+Fr. 14'258.00
+Fr. 14'264.00
+Fr. 14'272.90
+Fr. 14'278.90
+Fr. 14'288.05
+Fr. 14'294.10
+Fr. 14'302.95
+Fr. 14'309.00
+Fr. 14'318.10
+Fr. 14'324.15
+Fr. 14'333.05
+Fr. 14'339.10
+Fr. 14'348.00
+Fr. 14'354.05
+Fr. 14'362.90
+Fr. 14'368.95
+Fr. 14'378.10
+Fr. 14'384.15
+Fr. 14'393.05
+Fr. 14'399.10
+Fr. 14'408.00
+Fr. 14'414.05
+Fr. 14'422.95
+Fr. 14'429.00
+Fr. 14'437.90
+Fr. 14'444.00
+Fr. 14'452.90
+Fr. 14'458.95
+Fr. 14'468.10
+
+6.0339%
+6.0339%
+6.0352%
+6.0352%
+6.0364%
+6.0364%
+6.0376%
+6.0376%
+6.0389%
+6.0389%
+6.0401%
+6.0401%
+6.0414%
+6.0414%
+6.0426%
+6.0426%
+6.0438%
+6.0438%
+6.0450%
+6.0450%
+6.0463%
+6.0463%
+6.0475%
+6.0475%
+6.0487%
+6.0487%
+6.0499%
+6.0499%
+6.0511%
+6.0511%
+6.0523%
+6.0523%
+6.0536%
+
+69
 
 640.1
 
 Steuerbares
 Einkommen
 
-Fr. 235'400
-Fr. 235'500
-Fr. 235'600
-Fr. 235'700
-Fr. 235'800
-Fr. 235'900
-Fr. 236'000
+Fr. 239'100
+Fr. 239'200
+Fr. 239'300
+Fr. 239'400
+Fr. 239'500
+Fr. 239'600
+Fr. 239'700
+Fr. 239'800
+Fr. 239'900
+Fr. 240'000
+Fr. 240'100
+Fr. 240'200
+Fr. 240'300
+Fr. 240'400
+Fr. 240'500
+Fr. 240'600
+Fr. 240'700
+Fr. 240'800
+Fr. 240'900
+Fr. 241'000
+Fr. 241'100
+Fr. 241'200
+Fr. 241'300
+Fr. 241'400
+Fr. 241'500
+Fr. 241'600
+Fr. 241'700
+Fr. 241'800
+Fr. 241'900
+Fr. 242'000
+Fr. 242'100
+Fr. 242'200
+Fr. 242'300
+
+70
+
+StG Tabelle Einkommenssteuer (Stand 2024)
 
 Alleinstehende
 Einfache Steuer zu
@@ -19564,21 +19919,73 @@ Einfache Steuer zu
 Steuersatz in % des
 Gesamteinkommens
 
-Fr. 16'418.00
-Fr. 16'426.00
-Fr. 16'434.00
-Fr. 16'442.00
-Fr. 16'450.00
-Fr. 16'458.00
-Fr. 16'466.00
+Fr. 16'617.50
+Fr. 16'625.50
+Fr. 16'633.50
+Fr. 16'641.50
+Fr. 16'649.50
+Fr. 16'657.50
+Fr. 16'665.50
+Fr. 16'673.50
+Fr. 16'681.50
+Fr. 16'689.50
+Fr. 16'697.50
+Fr. 16'705.50
+Fr. 16'713.50
+Fr. 16'721.50
+Fr. 16'729.50
+Fr. 16'737.50
+Fr. 16'745.50
+Fr. 16'753.50
+Fr. 16'761.50
+Fr. 16'769.50
+Fr. 16'777.50
+Fr. 16'785.50
+Fr. 16'793.50
+Fr. 16'801.50
+Fr. 16'809.50
+Fr. 16'817.50
+Fr. 16'825.50
+Fr. 16'833.50
+Fr. 16'841.50
+Fr. 16'849.50
+Fr. 16'857.50
+Fr. 16'865.50
+Fr. 16'873.50
 
-6,9745%
-6,9749%
-6,9754%
-6,9758%
-6,9763%
-6,9767%
-6,9771%
+6.9500%
+6.9505%
+6.9509%
+6.9513%
+6.9518%
+6.9522%
+6.9526%
+6.9531%
+6.9535%
+6.9540%
+6.9544%
+6.9548%
+6.9553%
+6.9557%
+6.9561%
+6.9566%
+6.9570%
+6.9574%
+6.9579%
+6.9583%
+6.9587%
+6.9592%
+6.9596%
+6.9600%
+6.9605%
+6.9609%
+6.9613%
+6.9617%
+6.9622%
+6.9626%
+6.9630%
+6.9635%
+6.9639%
 
 Gemeinsam Besteuerte/
 Alleinerziehende
@@ -19586,54 +19993,4234 @@ Einfache Steuer zu Steuersatz in % des
 100%
 Gesamteinkommens
 
-Fr. 14'326.90
-Fr. 14'333.00
-Fr. 14'341.90
-Fr. 14'348.00
-Fr. 14'356.90
-Fr. 14'363.00
-Fr. 14'371.95
+Fr. 14'474.15
+Fr. 14'483.10
+Fr. 14'489.15
+Fr. 14'498.05
+Fr. 14'504.10
+Fr. 14'513.05
+Fr. 14'519.10
+Fr. 14'528.05
+Fr. 14'534.10
+Fr. 14'543.05
+Fr. 14'549.10
+Fr. 14'558.05
+Fr. 14'564.10
+Fr. 14'573.05
+Fr. 14'579.10
+Fr. 14'588.05
+Fr. 14'594.10
+Fr. 14'603.10
+Fr. 14'609.15
+Fr. 14'618.10
+Fr. 14'624.15
+Fr. 14'632.90
+Fr. 14'638.95
+Fr. 14'647.90
+Fr. 14'654.00
+Fr. 14'662.95
+Fr. 14'669.00
+Fr. 14'678.00
+Fr. 14'684.05
+Fr. 14'693.05
+Fr. 14'699.10
+Fr. 14'708.10
+Fr. 14'714.15
 
-6,0862%
-6,0862%
-6,0874%
-6,0874%
-6,0886%
-6,0886%
-6,0898%
+6.0536%
+6.0548%
+6.0548%
+6.0560%
+6.0560%
+6.0572%
+6.0572%
+6.0584%
+6.0584%
+6.0596%
+6.0596%
+6.0608%
+6.0608%
+6.0620%
+6.0620%
+6.0632%
+6.0632%
+6.0644%
+6.0644%
+6.0656%
+6.0656%
+6.0667%
+6.0667%
+6.0679%
+6.0679%
+6.0691%
+6.0691%
+6.0703%
+6.0703%
+6.0715%
+6.0715%
+6.0727%
+6.0727%
 
-Ermittlung einfache Steuer für steuerbares Einkommen über Fr. 236'000
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 242'400
+Fr. 242'500
+Fr. 242'600
+Fr. 242'700
+Fr. 242'800
+Fr. 242'900
+Fr. 243'000
+Fr. 243'100
+Fr. 243'200
+Fr. 243'300
+Fr. 243'400
+Fr. 243'500
+Fr. 243'600
+Fr. 243'700
+Fr. 243'800
+Fr. 243'900
+Fr. 244'000
+Fr. 244'100
+Fr. 244'200
+Fr. 244'300
+Fr. 244'400
+Fr. 244'500
+Fr. 244'600
+Fr. 244'700
+Fr. 244'800
+Fr. 244'900
+Fr. 245'000
+Fr. 245'100
+Fr. 245'200
+Fr. 245'300
+Fr. 245'400
+Fr. 245'500
+Fr. 245'600
+
 Alleinstehende
-Zur einfachen Steuer von Fr. 16'466 für ein steuerbares Einkommen von Fr. 236'000
-ist für den Mehrbetrag 8% hinzuzurechnen,
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 16'881.50
+Fr. 16'889.50
+Fr. 16'897.50
+Fr. 16'905.50
+Fr. 16'913.50
+Fr. 16'921.50
+Fr. 16'929.50
+Fr. 16'937.50
+Fr. 16'945.50
+Fr. 16'953.50
+Fr. 16'961.50
+Fr. 16'969.50
+Fr. 16'977.50
+Fr. 16'985.50
+Fr. 16'993.50
+Fr. 17'001.50
+Fr. 17'009.50
+Fr. 17'017.50
+Fr. 17'025.50
+Fr. 17'033.50
+Fr. 17'041.50
+Fr. 17'049.50
+Fr. 17'057.50
+Fr. 17'065.50
+Fr. 17'073.50
+Fr. 17'081.50
+Fr. 17'089.50
+Fr. 17'097.50
+Fr. 17'105.50
+Fr. 17'113.50
+Fr. 17'121.50
+Fr. 17'129.50
+Fr. 17'137.50
+
+6.9643%
+6.9647%
+6.9652%
+6.9656%
+6.9660%
+6.9664%
+6.9669%
+6.9673%
+6.9677%
+6.9681%
+6.9686%
+6.9690%
+6.9694%
+6.9698%
+6.9703%
+6.9707%
+6.9711%
+6.9715%
+6.9719%
+6.9724%
+6.9728%
+6.9732%
+6.9736%
+6.9740%
+6.9745%
+6.9749%
+6.9753%
+6.9757%
+6.9761%
+6.9766%
+6.9770%
+6.9774%
+6.9778%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 14'722.90
+Fr. 14'728.95
+Fr. 14'737.95
+Fr. 14'744.05
+Fr. 14'753.00
+Fr. 14'759.10
+Fr. 14'768.10
+Fr. 14'774.15
+Fr. 14'782.90
+Fr. 14'789.00
+Fr. 14'798.00
+Fr. 14'804.05
+Fr. 14'813.05
+Fr. 14'819.15
+Fr. 14'827.90
+Fr. 14'834.00
+Fr. 14'843.00
+Fr. 14'849.10
+Fr. 14'858.10
+Fr. 14'864.20
+Fr. 14'872.95
+Fr. 14'879.05
+Fr. 14'888.05
+Fr. 14'894.15
+Fr. 14'902.95
+Fr. 14'909.00
+Fr. 14'918.05
+Fr. 14'924.15
+Fr. 14'932.95
+Fr. 14'939.00
+Fr. 14'948.05
+Fr. 14'954.15
+Fr. 14'962.95
+
+6.0738%
+6.0738%
+6.0750%
+6.0750%
+6.0762%
+6.0762%
+6.0774%
+6.0774%
+6.0785%
+6.0785%
+6.0797%
+6.0797%
+6.0809%
+6.0809%
+6.0820%
+6.0820%
+6.0832%
+6.0832%
+6.0844%
+6.0844%
+6.0855%
+6.0855%
+6.0867%
+6.0867%
+6.0878%
+6.0878%
+6.0890%
+6.0890%
+6.0901%
+6.0901%
+6.0913%
+6.0913%
+6.0924%
+
+71
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 245'700
+Fr. 245'800
+Fr. 245'900
+Fr. 246'000
+Fr. 246'100
+Fr. 246'200
+Fr. 246'300
+Fr. 246'400
+Fr. 246'500
+Fr. 246'600
+Fr. 246'700
+Fr. 246'800
+Fr. 246'900
+Fr. 247'000
+Fr. 247'100
+Fr. 247'200
+Fr. 247'300
+Fr. 247'400
+Fr. 247'500
+Fr. 247'600
+Fr. 247'700
+Fr. 247'800
+Fr. 247'900
+Fr. 248'000
+Fr. 248'100
+Fr. 248'200
+Fr. 248'300
+Fr. 248'400
+Fr. 248'500
+Fr. 248'600
+Fr. 248'700
+Fr. 248'800
+Fr. 248'900
+
+72
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 17'145.50
+Fr. 17'153.50
+Fr. 17'161.50
+Fr. 17'169.50
+Fr. 17'177.50
+Fr. 17'185.50
+Fr. 17'193.50
+Fr. 17'201.50
+Fr. 17'209.50
+Fr. 17'217.50
+Fr. 17'225.50
+Fr. 17'233.50
+Fr. 17'241.50
+Fr. 17'249.50
+Fr. 17'257.50
+Fr. 17'265.50
+Fr. 17'273.50
+Fr. 17'281.50
+Fr. 17'289.50
+Fr. 17'297.50
+Fr. 17'305.50
+Fr. 17'313.50
+Fr. 17'321.50
+Fr. 17'329.50
+Fr. 17'337.50
+Fr. 17'345.50
+Fr. 17'353.50
+Fr. 17'361.50
+Fr. 17'369.50
+Fr. 17'377.50
+Fr. 17'385.50
+Fr. 17'393.50
+Fr. 17'401.50
+
+6.9782%
+6.9786%
+6.9791%
+6.9795%
+6.9799%
+6.9803%
+6.9807%
+6.9811%
+6.9815%
+6.9820%
+6.9824%
+6.9828%
+6.9832%
+6.9836%
+6.9840%
+6.9844%
+6.9848%
+6.9852%
+6.9857%
+6.9861%
+6.9865%
+6.9869%
+6.9873%
+6.9877%
+6.9881%
+6.9885%
+6.9889%
+6.9893%
+6.9897%
+6.9901%
+6.9906%
+6.9910%
+6.9914%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 14'969.05
+Fr. 14'978.05
+Fr. 14'984.15
+Fr. 14'992.95
+Fr. 14'999.05
+Fr. 15'008.10
+Fr. 15'014.20
+Fr. 15'023.00
+Fr. 15'029.10
+Fr. 15'037.90
+Fr. 15'044.00
+Fr. 15'053.05
+Fr. 15'059.15
+Fr. 15'068.00
+Fr. 15'074.10
+Fr. 15'082.90
+Fr. 15'089.00
+Fr. 15'098.10
+Fr. 15'104.20
+Fr. 15'113.00
+Fr. 15'119.10
+Fr. 15'127.95
+Fr. 15'134.05
+Fr. 15'142.90
+Fr. 15'149.00
+Fr. 15'158.05
+Fr. 15'164.20
+Fr. 15'173.00
+Fr. 15'179.15
+Fr. 15'187.95
+Fr. 15'194.10
+Fr. 15'202.90
+Fr. 15'209.05
+
+6.0924%
+6.0936%
+6.0936%
+6.0947%
+6.0947%
+6.0959%
+6.0959%
+6.0970%
+6.0970%
+6.0981%
+6.0981%
+6.0993%
+6.0993%
+6.1004%
+6.1004%
+6.1015%
+6.1015%
+6.1027%
+6.1027%
+6.1038%
+6.1038%
+6.1049%
+6.1049%
+6.1060%
+6.1060%
+6.1072%
+6.1072%
+6.1083%
+6.1083%
+6.1094%
+6.1094%
+6.1105%
+6.1105%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 249'000
+Fr. 249'100
+Fr. 249'200
+Fr. 249'300
+Fr. 249'400
+Fr. 249'500
+Fr. 249'600
+Fr. 249'700
+Fr. 249'800
+Fr. 249'900
+Fr. 250'000
+Fr. 250'100
+Fr. 250'200
+Fr. 250'300
+Fr. 250'400
+Fr. 250'500
+Fr. 250'600
+Fr. 250'700
+Fr. 250'800
+Fr. 250'900
+Fr. 251'000
+Fr. 251'100
+Fr. 251'200
+Fr. 251'300
+Fr. 251'400
+Fr. 251'500
+Fr. 251'600
+Fr. 251'700
+Fr. 251'800
+Fr. 251'900
+Fr. 252'000
+Fr. 252'100
+Fr. 252'200
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 17'409.50
+Fr. 17'417.50
+Fr. 17'425.50
+Fr. 17'433.50
+Fr. 17'441.50
+Fr. 17'449.50
+Fr. 17'457.50
+Fr. 17'465.50
+Fr. 17'473.50
+Fr. 17'481.50
+Fr. 17'489.50
+Fr. 17'497.50
+Fr. 17'505.50
+Fr. 17'513.50
+Fr. 17'521.50
+Fr. 17'529.50
+Fr. 17'537.50
+Fr. 17'545.50
+Fr. 17'553.50
+Fr. 17'561.50
+Fr. 17'569.50
+Fr. 17'577.50
+Fr. 17'585.50
+Fr. 17'593.50
+Fr. 17'601.50
+Fr. 17'609.50
+Fr. 17'617.50
+Fr. 17'625.50
+Fr. 17'633.50
+Fr. 17'641.50
+Fr. 17'649.50
+Fr. 17'657.50
+Fr. 17'665.50
+
+6.9918%
+6.9922%
+6.9926%
+6.9930%
+6.9934%
+6.9938%
+6.9942%
+6.9946%
+6.9950%
+6.9954%
+6.9958%
+6.9962%
+6.9966%
+6.9970%
+6.9974%
+6.9978%
+6.9982%
+6.9986%
+6.9990%
+6.9994%
+6.9998%
+7.0002%
+7.0006%
+7.0010%
+7.0014%
+7.0018%
+7.0022%
+7.0026%
+7.0030%
+7.0034%
+7.0038%
+7.0042%
+7.0046%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 15'217.90
+Fr. 15'224.00
+Fr. 15'233.10
+Fr. 15'239.20
+Fr. 15'248.05
+Fr. 15'254.20
+Fr. 15'263.05
+Fr. 15'269.15
+Fr. 15'278.00
+Fr. 15'284.15
+Fr. 15'293.00
+Fr. 15'299.10
+Fr. 15'308.00
+Fr. 15'314.10
+Fr. 15'323.00
+Fr. 15'329.10
+Fr. 15'337.95
+Fr. 15'344.10
+Fr. 15'352.95
+Fr. 15'359.10
+Fr. 15'368.00
+Fr. 15'374.10
+Fr. 15'383.00
+Fr. 15'389.10
+Fr. 15'398.00
+Fr. 15'404.10
+Fr. 15'413.00
+Fr. 15'419.15
+Fr. 15'428.05
+Fr. 15'434.15
+Fr. 15'443.05
+Fr. 15'449.20
+Fr. 15'458.10
+
+6.1116%
+6.1116%
+6.1128%
+6.1128%
+6.1139%
+6.1139%
+6.1150%
+6.1150%
+6.1161%
+6.1161%
+6.1172%
+6.1172%
+6.1183%
+6.1183%
+6.1194%
+6.1194%
+6.1205%
+6.1205%
+6.1216%
+6.1216%
+6.1227%
+6.1227%
+6.1238%
+6.1238%
+6.1249%
+6.1249%
+6.1260%
+6.1260%
+6.1271%
+6.1271%
+6.1282%
+6.1282%
+6.1293%
+
+73
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 252'300
+Fr. 252'400
+Fr. 252'500
+Fr. 252'600
+Fr. 252'700
+Fr. 252'800
+Fr. 252'900
+Fr. 253'000
+Fr. 253'100
+Fr. 253'200
+Fr. 253'300
+Fr. 253'400
+Fr. 253'500
+Fr. 253'600
+Fr. 253'700
+Fr. 253'800
+Fr. 253'900
+Fr. 254'000
+Fr. 254'100
+Fr. 254'200
+Fr. 254'300
+Fr. 254'400
+Fr. 254'500
+Fr. 254'600
+Fr. 254'700
+Fr. 254'800
+Fr. 254'900
+Fr. 255'000
+Fr. 255'100
+Fr. 255'200
+Fr. 255'300
+Fr. 255'400
+Fr. 255'500
+
+74
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 17'673.50
+Fr. 17'681.50
+Fr. 17'689.50
+Fr. 17'697.50
+Fr. 17'705.50
+Fr. 17'713.50
+Fr. 17'721.50
+Fr. 17'729.50
+Fr. 17'737.50
+Fr. 17'745.50
+Fr. 17'753.50
+Fr. 17'761.50
+Fr. 17'769.50
+Fr. 17'777.50
+Fr. 17'785.50
+Fr. 17'793.50
+Fr. 17'801.50
+Fr. 17'809.50
+Fr. 17'817.50
+Fr. 17'825.50
+Fr. 17'833.50
+Fr. 17'841.50
+Fr. 17'849.50
+Fr. 17'857.50
+Fr. 17'865.50
+Fr. 17'873.50
+Fr. 17'881.50
+Fr. 17'889.50
+Fr. 17'897.50
+Fr. 17'905.50
+Fr. 17'913.50
+Fr. 17'921.50
+Fr. 17'929.50
+
+7.0050%
+7.0053%
+7.0057%
+7.0061%
+7.0065%
+7.0069%
+7.0073%
+7.0077%
+7.0081%
+7.0085%
+7.0089%
+7.0093%
+7.0097%
+7.0101%
+7.0104%
+7.0108%
+7.0112%
+7.0116%
+7.0120%
+7.0124%
+7.0128%
+7.0132%
+7.0136%
+7.0139%
+7.0143%
+7.0147%
+7.0151%
+7.0155%
+7.0159%
+7.0163%
+7.0166%
+7.0170%
+7.0174%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 15'464.20
+Fr. 15'472.90
+Fr. 15'479.00
+Fr. 15'487.90
+Fr. 15'494.05
+Fr. 15'502.95
+Fr. 15'509.10
+Fr. 15'518.00
+Fr. 15'524.15
+Fr. 15'533.05
+Fr. 15'539.20
+Fr. 15'548.10
+Fr. 15'554.25
+Fr. 15'562.90
+Fr. 15'569.05
+Fr. 15'578.00
+Fr. 15'584.15
+Fr. 15'593.05
+Fr. 15'599.20
+Fr. 15'607.90
+Fr. 15'614.00
+Fr. 15'622.95
+Fr. 15'629.10
+Fr. 15'638.05
+Fr. 15'644.20
+Fr. 15'652.85
+Fr. 15'659.00
+Fr. 15'667.95
+Fr. 15'674.10
+Fr. 15'683.05
+Fr. 15'689.20
+Fr. 15'697.90
+Fr. 15'704.05
+
+6.1293%
+6.1303%
+6.1303%
+6.1314%
+6.1314%
+6.1325%
+6.1325%
+6.1336%
+6.1336%
+6.1347%
+6.1347%
+6.1358%
+6.1358%
+6.1368%
+6.1368%
+6.1379%
+6.1379%
+6.1390%
+6.1390%
+6.1400%
+6.1400%
+6.1411%
+6.1411%
+6.1422%
+6.1422%
+6.1432%
+6.1432%
+6.1443%
+6.1443%
+6.1454%
+6.1454%
+6.1464%
+6.1464%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 255'600
+Fr. 255'700
+Fr. 255'800
+Fr. 255'900
+Fr. 256'000
+Fr. 256'100
+Fr. 256'200
+Fr. 256'300
+Fr. 256'400
+Fr. 256'500
+Fr. 256'600
+Fr. 256'700
+Fr. 256'800
+Fr. 256'900
+Fr. 257'000
+Fr. 257'100
+Fr. 257'200
+Fr. 257'300
+Fr. 257'400
+Fr. 257'500
+Fr. 257'600
+Fr. 257'700
+Fr. 257'800
+Fr. 257'900
+Fr. 258'000
+Fr. 258'100
+Fr. 258'200
+Fr. 258'300
+Fr. 258'400
+Fr. 258'500
+Fr. 258'600
+Fr. 258'700
+Fr. 258'800
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 17'937.50
+Fr. 17'945.50
+Fr. 17'953.50
+Fr. 17'961.50
+Fr. 17'969.50
+Fr. 17'977.50
+Fr. 17'985.50
+Fr. 17'993.50
+Fr. 18'001.50
+Fr. 18'009.50
+Fr. 18'017.50
+Fr. 18'025.50
+Fr. 18'033.50
+Fr. 18'041.50
+Fr. 18'049.50
+Fr. 18'057.50
+Fr. 18'065.50
+Fr. 18'073.50
+Fr. 18'081.50
+Fr. 18'089.50
+Fr. 18'097.50
+Fr. 18'105.50
+Fr. 18'113.50
+Fr. 18'121.50
+Fr. 18'129.50
+Fr. 18'137.50
+Fr. 18'145.50
+Fr. 18'153.50
+Fr. 18'161.50
+Fr. 18'169.50
+Fr. 18'177.50
+Fr. 18'185.50
+Fr. 18'193.50
+
+7.0178%
+7.0182%
+7.0186%
+7.0190%
+7.0193%
+7.0197%
+7.0201%
+7.0205%
+7.0209%
+7.0212%
+7.0216%
+7.0220%
+7.0224%
+7.0228%
+7.0232%
+7.0235%
+7.0239%
+7.0243%
+7.0247%
+7.0250%
+7.0254%
+7.0258%
+7.0262%
+7.0266%
+7.0269%
+7.0273%
+7.0277%
+7.0281%
+7.0284%
+7.0288%
+7.0292%
+7.0296%
+7.0299%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 15'713.00
+Fr. 15'719.15
+Fr. 15'728.10
+Fr. 15'734.25
+Fr. 15'743.00
+Fr. 15'749.15
+Fr. 15'758.10
+Fr. 15'764.25
+Fr. 15'772.95
+Fr. 15'779.10
+Fr. 15'788.10
+Fr. 15'794.25
+Fr. 15'802.95
+Fr. 15'809.10
+Fr. 15'818.10
+Fr. 15'824.25
+Fr. 15'832.95
+Fr. 15'839.15
+Fr. 15'848.10
+Fr. 15'854.30
+Fr. 15'863.00
+Fr. 15'869.15
+Fr. 15'877.90
+Fr. 15'884.05
+Fr. 15'893.05
+Fr. 15'899.20
+Fr. 15'907.95
+Fr. 15'914.10
+Fr. 15'923.10
+Fr. 15'929.30
+Fr. 15'938.05
+Fr. 15'944.20
+Fr. 15'952.95
+
+6.1475%
+6.1475%
+6.1486%
+6.1486%
+6.1496%
+6.1496%
+6.1507%
+6.1507%
+6.1517%
+6.1517%
+6.1528%
+6.1528%
+6.1538%
+6.1538%
+6.1549%
+6.1549%
+6.1559%
+6.1559%
+6.1570%
+6.1570%
+6.1580%
+6.1580%
+6.1590%
+6.1590%
+6.1601%
+6.1601%
+6.1611%
+6.1611%
+6.1622%
+6.1622%
+6.1632%
+6.1632%
+6.1642%
+
+75
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 258'900
+Fr. 259'000
+Fr. 259'100
+Fr. 259'200
+Fr. 259'300
+Fr. 259'400
+Fr. 259'500
+Fr. 259'600
+Fr. 259'700
+Fr. 259'800
+Fr. 259'900
+Fr. 260'000
+Fr. 260'100
+Fr. 260'200
+Fr. 260'300
+Fr. 260'400
+Fr. 260'500
+Fr. 260'600
+Fr. 260'700
+Fr. 260'800
+Fr. 260'900
+Fr. 261'000
+Fr. 261'100
+Fr. 261'200
+Fr. 261'300
+Fr. 261'400
+Fr. 261'500
+Fr. 261'600
+Fr. 261'700
+Fr. 261'800
+Fr. 261'900
+Fr. 262'000
+Fr. 262'100
+
+76
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 18'201.50
+Fr. 18'209.50
+Fr. 18'217.50
+Fr. 18'225.50
+Fr. 18'233.50
+Fr. 18'241.50
+Fr. 18'249.50
+Fr. 18'257.50
+Fr. 18'265.50
+Fr. 18'273.50
+Fr. 18'281.50
+Fr. 18'289.50
+Fr. 18'297.50
+Fr. 18'305.50
+Fr. 18'313.50
+Fr. 18'321.50
+Fr. 18'329.50
+Fr. 18'337.50
+Fr. 18'345.50
+Fr. 18'353.50
+Fr. 18'361.50
+Fr. 18'369.50
+Fr. 18'377.50
+Fr. 18'385.50
+Fr. 18'393.50
+Fr. 18'401.50
+Fr. 18'409.50
+Fr. 18'417.50
+Fr. 18'425.50
+Fr. 18'433.50
+Fr. 18'441.50
+Fr. 18'449.50
+Fr. 18'457.50
+
+7.0303%
+7.0307%
+7.0311%
+7.0314%
+7.0318%
+7.0322%
+7.0326%
+7.0329%
+7.0333%
+7.0337%
+7.0341%
+7.0344%
+7.0348%
+7.0352%
+7.0355%
+7.0359%
+7.0363%
+7.0366%
+7.0370%
+7.0374%
+7.0378%
+7.0381%
+7.0385%
+7.0389%
+7.0392%
+7.0396%
+7.0400%
+7.0403%
+7.0407%
+7.0411%
+7.0414%
+7.0418%
+7.0422%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 15'959.10
+Fr. 15'968.15
+Fr. 15'974.30
+Fr. 15'983.05
+Fr. 15'989.20
+Fr. 15'998.00
+Fr. 16'004.15
+Fr. 16'012.90
+Fr. 16'019.10
+Fr. 16'028.10
+Fr. 16'034.25
+Fr. 16'043.05
+Fr. 16'049.20
+Fr. 16'058.00
+Fr. 16'064.15
+Fr. 16'072.95
+Fr. 16'079.10
+Fr. 16'087.90
+Fr. 16'094.05
+Fr. 16'103.10
+Fr. 16'109.25
+Fr. 16'118.05
+Fr. 16'124.25
+Fr. 16'133.00
+Fr. 16'139.20
+Fr. 16'148.00
+Fr. 16'154.15
+Fr. 16'162.95
+Fr. 16'169.15
+Fr. 16'177.95
+Fr. 16'184.10
+Fr. 16'192.90
+Fr. 16'199.10
+
+6.1642%
+6.1653%
+6.1653%
+6.1663%
+6.1663%
+6.1673%
+6.1673%
+6.1683%
+6.1683%
+6.1694%
+6.1694%
+6.1704%
+6.1704%
+6.1714%
+6.1714%
+6.1724%
+6.1724%
+6.1734%
+6.1734%
+6.1745%
+6.1745%
+6.1755%
+6.1755%
+6.1765%
+6.1765%
+6.1775%
+6.1775%
+6.1785%
+6.1785%
+6.1795%
+6.1795%
+6.1805%
+6.1805%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 262'200
+Fr. 262'300
+Fr. 262'400
+Fr. 262'500
+Fr. 262'600
+Fr. 262'700
+Fr. 262'800
+Fr. 262'900
+Fr. 263'000
+Fr. 263'100
+Fr. 263'200
+Fr. 263'300
+Fr. 263'400
+Fr. 263'500
+Fr. 263'600
+Fr. 263'700
+Fr. 263'800
+Fr. 263'900
+Fr. 264'000
+Fr. 264'100
+Fr. 264'200
+Fr. 264'300
+Fr. 264'400
+Fr. 264'500
+Fr. 264'600
+Fr. 264'700
+Fr. 264'800
+Fr. 264'900
+Fr. 265'000
+Fr. 265'100
+Fr. 265'200
+Fr. 265'300
+Fr. 265'400
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 18'465.50
+Fr. 18'473.50
+Fr. 18'481.50
+Fr. 18'489.50
+Fr. 18'497.50
+Fr. 18'505.50
+Fr. 18'513.50
+Fr. 18'521.50
+Fr. 18'529.50
+Fr. 18'537.50
+Fr. 18'545.50
+Fr. 18'553.50
+Fr. 18'561.50
+Fr. 18'569.50
+Fr. 18'577.50
+Fr. 18'585.50
+Fr. 18'593.50
+Fr. 18'601.50
+Fr. 18'609.50
+Fr. 18'617.50
+Fr. 18'625.50
+Fr. 18'633.50
+Fr. 18'641.50
+Fr. 18'649.50
+Fr. 18'657.50
+Fr. 18'665.50
+Fr. 18'673.50
+Fr. 18'681.50
+Fr. 18'689.50
+Fr. 18'697.50
+Fr. 18'705.50
+Fr. 18'713.50
+Fr. 18'721.50
+
+7.0425%
+7.0429%
+7.0433%
+7.0436%
+7.0440%
+7.0443%
+7.0447%
+7.0451%
+7.0454%
+7.0458%
+7.0462%
+7.0465%
+7.0469%
+7.0472%
+7.0476%
+7.0480%
+7.0483%
+7.0487%
+7.0491%
+7.0494%
+7.0498%
+7.0501%
+7.0505%
+7.0509%
+7.0512%
+7.0516%
+7.0519%
+7.0523%
+7.0526%
+7.0530%
+7.0534%
+7.0537%
+7.0541%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 16'207.90
+Fr. 16'214.05
+Fr. 16'222.90
+Fr. 16'229.05
+Fr. 16'237.85
+Fr. 16'244.05
+Fr. 16'253.15
+Fr. 16'259.30
+Fr. 16'268.15
+Fr. 16'274.30
+Fr. 16'283.15
+Fr. 16'289.30
+Fr. 16'297.90
+Fr. 16'304.05
+Fr. 16'312.90
+Fr. 16'319.05
+Fr. 16'327.90
+Fr. 16'334.10
+Fr. 16'342.90
+Fr. 16'349.10
+Fr. 16'357.95
+Fr. 16'364.15
+Fr. 16'372.95
+Fr. 16'379.15
+Fr. 16'388.00
+Fr. 16'394.20
+Fr. 16'403.05
+Fr. 16'409.25
+Fr. 16'418.10
+Fr. 16'424.25
+Fr. 16'433.10
+Fr. 16'439.30
+Fr. 16'447.90
+
+6.1815%
+6.1815%
+6.1825%
+6.1825%
+6.1835%
+6.1835%
+6.1846%
+6.1846%
+6.1856%
+6.1856%
+6.1866%
+6.1866%
+6.1875%
+6.1875%
+6.1885%
+6.1885%
+6.1895%
+6.1895%
+6.1905%
+6.1905%
+6.1915%
+6.1915%
+6.1925%
+6.1925%
+6.1935%
+6.1935%
+6.1945%
+6.1945%
+6.1955%
+6.1955%
+6.1965%
+6.1965%
+6.1974%
+
+77
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 265'500
+Fr. 265'600
+Fr. 265'700
+Fr. 265'800
+Fr. 265'900
+Fr. 266'000
+Fr. 266'100
+Fr. 266'200
+Fr. 266'300
+Fr. 266'400
+Fr. 266'500
+Fr. 266'600
+Fr. 266'700
+Fr. 266'800
+Fr. 266'900
+Fr. 267'000
+Fr. 267'100
+Fr. 267'200
+Fr. 267'300
+Fr. 267'400
+Fr. 267'500
+Fr. 267'600
+Fr. 267'700
+Fr. 267'800
+Fr. 267'900
+Fr. 268'000
+Fr. 268'100
+Fr. 268'200
+Fr. 268'300
+Fr. 268'400
+Fr. 268'500
+Fr. 268'600
+Fr. 268'700
+
+78
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 18'729.50
+Fr. 18'737.50
+Fr. 18'745.50
+Fr. 18'753.50
+Fr. 18'761.50
+Fr. 18'769.50
+Fr. 18'777.50
+Fr. 18'785.50
+Fr. 18'793.50
+Fr. 18'801.50
+Fr. 18'809.50
+Fr. 18'817.50
+Fr. 18'825.50
+Fr. 18'833.50
+Fr. 18'841.50
+Fr. 18'849.50
+Fr. 18'857.50
+Fr. 18'865.50
+Fr. 18'873.50
+Fr. 18'881.50
+Fr. 18'889.50
+Fr. 18'897.50
+Fr. 18'905.50
+Fr. 18'913.50
+Fr. 18'921.50
+Fr. 18'929.50
+Fr. 18'937.50
+Fr. 18'945.50
+Fr. 18'953.50
+Fr. 18'961.50
+Fr. 18'969.50
+Fr. 18'977.50
+Fr. 18'985.50
+
+7.0544%
+7.0548%
+7.0551%
+7.0555%
+7.0558%
+7.0562%
+7.0566%
+7.0569%
+7.0573%
+7.0576%
+7.0580%
+7.0583%
+7.0587%
+7.0590%
+7.0594%
+7.0597%
+7.0601%
+7.0604%
+7.0608%
+7.0611%
+7.0615%
+7.0618%
+7.0622%
+7.0625%
+7.0629%
+7.0632%
+7.0636%
+7.0639%
+7.0643%
+7.0646%
+7.0650%
+7.0653%
+7.0657%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 16'454.10
+Fr. 16'462.95
+Fr. 16'469.15
+Fr. 16'478.00
+Fr. 16'484.20
+Fr. 16'493.05
+Fr. 16'499.25
+Fr. 16'508.15
+Fr. 16'514.35
+Fr. 16'522.95
+Fr. 16'529.15
+Fr. 16'538.00
+Fr. 16'544.20
+Fr. 16'553.05
+Fr. 16'559.30
+Fr. 16'567.90
+Fr. 16'574.10
+Fr. 16'582.95
+Fr. 16'589.15
+Fr. 16'598.05
+Fr. 16'604.25
+Fr. 16'612.90
+Fr. 16'619.10
+Fr. 16'627.95
+Fr. 16'634.20
+Fr. 16'643.05
+Fr. 16'649.30
+Fr. 16'657.90
+Fr. 16'664.10
+Fr. 16'673.00
+Fr. 16'679.20
+Fr. 16'688.10
+Fr. 16'694.35
+
+6.1974%
+6.1984%
+6.1984%
+6.1994%
+6.1994%
+6.2004%
+6.2004%
+6.2014%
+6.2014%
+6.2023%
+6.2023%
+6.2033%
+6.2033%
+6.2043%
+6.2043%
+6.2052%
+6.2052%
+6.2062%
+6.2062%
+6.2072%
+6.2072%
+6.2081%
+6.2081%
+6.2091%
+6.2091%
+6.2101%
+6.2101%
+6.2110%
+6.2110%
+6.2120%
+6.2120%
+6.2130%
+6.2130%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 268'800
+Fr. 268'900
+Fr. 269'000
+Fr. 269'100
+Fr. 269'200
+Fr. 269'300
+Fr. 269'400
+Fr. 269'500
+Fr. 269'600
+Fr. 269'700
+Fr. 269'800
+Fr. 269'900
+Fr. 270'000
+Fr. 270'100
+Fr. 270'200
+Fr. 270'300
+Fr. 270'400
+Fr. 270'500
+Fr. 270'600
+Fr. 270'700
+Fr. 270'800
+Fr. 270'900
+Fr. 271'000
+Fr. 271'100
+Fr. 271'200
+Fr. 271'300
+Fr. 271'400
+Fr. 271'500
+Fr. 271'600
+Fr. 271'700
+Fr. 271'800
+Fr. 271'900
+Fr. 272'000
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 18'993.50
+Fr. 19'001.50
+Fr. 19'009.50
+Fr. 19'017.50
+Fr. 19'025.50
+Fr. 19'033.50
+Fr. 19'041.50
+Fr. 19'049.50
+Fr. 19'057.50
+Fr. 19'065.50
+Fr. 19'073.50
+Fr. 19'081.50
+Fr. 19'089.50
+Fr. 19'097.50
+Fr. 19'105.50
+Fr. 19'113.50
+Fr. 19'121.50
+Fr. 19'129.50
+Fr. 19'137.50
+Fr. 19'145.50
+Fr. 19'153.50
+Fr. 19'161.50
+Fr. 19'169.50
+Fr. 19'177.50
+Fr. 19'185.50
+Fr. 19'193.50
+Fr. 19'201.50
+Fr. 19'209.50
+Fr. 19'217.50
+Fr. 19'225.50
+Fr. 19'233.50
+Fr. 19'241.50
+Fr. 19'249.50
+
+7.0660%
+7.0664%
+7.0667%
+7.0671%
+7.0674%
+7.0678%
+7.0681%
+7.0685%
+7.0688%
+7.0692%
+7.0695%
+7.0698%
+7.0702%
+7.0705%
+7.0709%
+7.0712%
+7.0716%
+7.0719%
+7.0722%
+7.0726%
+7.0729%
+7.0733%
+7.0736%
+7.0740%
+7.0743%
+7.0746%
+7.0750%
+7.0753%
+7.0757%
+7.0760%
+7.0763%
+7.0767%
+7.0770%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 16'702.95
+Fr. 16'709.20
+Fr. 16'718.10
+Fr. 16'724.30
+Fr. 16'732.95
+Fr. 16'739.15
+Fr. 16'748.05
+Fr. 16'754.30
+Fr. 16'762.90
+Fr. 16'769.15
+Fr. 16'778.05
+Fr. 16'784.25
+Fr. 16'792.90
+Fr. 16'799.15
+Fr. 16'808.05
+Fr. 16'814.30
+Fr. 16'822.95
+Fr. 16'829.15
+Fr. 16'838.10
+Fr. 16'844.30
+Fr. 16'852.95
+Fr. 16'859.20
+Fr. 16'868.10
+Fr. 16'874.35
+Fr. 16'883.00
+Fr. 16'889.25
+Fr. 16'897.90
+Fr. 16'904.15
+Fr. 16'913.10
+Fr. 16'919.30
+Fr. 16'928.00
+Fr. 16'934.20
+Fr. 16'942.90
+
+6.2139%
+6.2139%
+6.2149%
+6.2149%
+6.2158%
+6.2158%
+6.2168%
+6.2168%
+6.2177%
+6.2177%
+6.2187%
+6.2187%
+6.2196%
+6.2196%
+6.2206%
+6.2206%
+6.2215%
+6.2215%
+6.2225%
+6.2225%
+6.2234%
+6.2234%
+6.2244%
+6.2244%
+6.2253%
+6.2253%
+6.2262%
+6.2262%
+6.2272%
+6.2272%
+6.2281%
+6.2281%
+6.2290%
+
+79
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 272'100
+Fr. 272'200
+Fr. 272'300
+Fr. 272'400
+Fr. 272'500
+Fr. 272'600
+Fr. 272'700
+Fr. 272'800
+Fr. 272'900
+Fr. 273'000
+Fr. 273'100
+Fr. 273'200
+Fr. 273'300
+Fr. 273'400
+Fr. 273'500
+Fr. 273'600
+Fr. 273'700
+Fr. 273'800
+Fr. 273'900
+Fr. 274'000
+Fr. 274'100
+Fr. 274'200
+Fr. 274'300
+Fr. 274'400
+Fr. 274'500
+Fr. 274'600
+Fr. 274'700
+Fr. 274'800
+Fr. 274'900
+Fr. 275'000
+Fr. 275'100
+Fr. 275'200
+Fr. 275'300
+
+80
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 19'257.50
+Fr. 19'265.50
+Fr. 19'273.50
+Fr. 19'281.50
+Fr. 19'289.50
+Fr. 19'297.50
+Fr. 19'305.50
+Fr. 19'313.50
+Fr. 19'321.50
+Fr. 19'329.50
+Fr. 19'337.50
+Fr. 19'345.50
+Fr. 19'353.50
+Fr. 19'361.50
+Fr. 19'369.50
+Fr. 19'377.50
+Fr. 19'385.50
+Fr. 19'393.50
+Fr. 19'401.50
+Fr. 19'409.50
+Fr. 19'417.50
+Fr. 19'425.50
+Fr. 19'433.50
+Fr. 19'441.50
+Fr. 19'449.50
+Fr. 19'457.50
+Fr. 19'465.50
+Fr. 19'473.50
+Fr. 19'481.50
+Fr. 19'489.50
+Fr. 19'497.50
+Fr. 19'505.50
+Fr. 19'513.50
+
+7.0774%
+7.0777%
+7.0780%
+7.0784%
+7.0787%
+7.0791%
+7.0794%
+7.0797%
+7.0801%
+7.0804%
+7.0807%
+7.0811%
+7.0814%
+7.0817%
+7.0821%
+7.0824%
+7.0828%
+7.0831%
+7.0834%
+7.0838%
+7.0841%
+7.0844%
+7.0848%
+7.0851%
+7.0854%
+7.0858%
+7.0861%
+7.0864%
+7.0868%
+7.0871%
+7.0874%
+7.0878%
+7.0881%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 16'949.10
+Fr. 16'958.05
+Fr. 16'964.30
+Fr. 16'972.95
+Fr. 16'979.20
+Fr. 16'987.90
+Fr. 16'994.10
+Fr. 17'003.10
+Fr. 17'009.30
+Fr. 17'018.00
+Fr. 17'024.25
+Fr. 17'032.95
+Fr. 17'039.15
+Fr. 17'048.15
+Fr. 17'054.35
+Fr. 17'063.05
+Fr. 17'069.30
+Fr. 17'078.00
+Fr. 17'084.25
+Fr. 17'092.95
+Fr. 17'099.20
+Fr. 17'107.90
+Fr. 17'114.15
+Fr. 17'123.10
+Fr. 17'129.35
+Fr. 17'138.05
+Fr. 17'144.30
+Fr. 17'153.00
+Fr. 17'159.25
+Fr. 17'168.00
+Fr. 17'174.20
+Fr. 17'182.95
+Fr. 17'189.20
+
+6.2290%
+6.2300%
+6.2300%
+6.2309%
+6.2309%
+6.2318%
+6.2318%
+6.2328%
+6.2328%
+6.2337%
+6.2337%
+6.2346%
+6.2346%
+6.2356%
+6.2356%
+6.2365%
+6.2365%
+6.2374%
+6.2374%
+6.2383%
+6.2383%
+6.2392%
+6.2392%
+6.2402%
+6.2402%
+6.2411%
+6.2411%
+6.2420%
+6.2420%
+6.2429%
+6.2429%
+6.2438%
+6.2438%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 275'400
+Fr. 275'500
+Fr. 275'600
+Fr. 275'700
+Fr. 275'800
+Fr. 275'900
+Fr. 276'000
+Fr. 276'100
+Fr. 276'200
+Fr. 276'300
+Fr. 276'400
+Fr. 276'500
+Fr. 276'600
+Fr. 276'700
+Fr. 276'800
+Fr. 276'900
+Fr. 277'000
+Fr. 277'100
+Fr. 277'200
+Fr. 277'300
+Fr. 277'400
+Fr. 277'500
+Fr. 277'600
+Fr. 277'700
+Fr. 277'800
+Fr. 277'900
+Fr. 278'000
+Fr. 278'100
+Fr. 278'200
+Fr. 278'300
+Fr. 278'400
+Fr. 278'500
+Fr. 278'600
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 19'521.50
+Fr. 19'529.50
+Fr. 19'537.50
+Fr. 19'545.50
+Fr. 19'553.50
+Fr. 19'561.50
+Fr. 19'569.50
+Fr. 19'577.50
+Fr. 19'585.50
+Fr. 19'593.50
+Fr. 19'601.50
+Fr. 19'609.50
+Fr. 19'617.50
+Fr. 19'625.50
+Fr. 19'633.50
+Fr. 19'641.50
+Fr. 19'649.50
+Fr. 19'657.50
+Fr. 19'665.50
+Fr. 19'673.50
+Fr. 19'681.50
+Fr. 19'689.50
+Fr. 19'697.50
+Fr. 19'705.50
+Fr. 19'713.50
+Fr. 19'721.50
+Fr. 19'729.50
+Fr. 19'737.50
+Fr. 19'745.50
+Fr. 19'753.50
+Fr. 19'761.50
+Fr. 19'769.50
+Fr. 19'777.50
+
+7.0884%
+7.0887%
+7.0891%
+7.0894%
+7.0897%
+7.0901%
+7.0904%
+7.0907%
+7.0911%
+7.0914%
+7.0917%
+7.0920%
+7.0924%
+7.0927%
+7.0930%
+7.0934%
+7.0937%
+7.0940%
+7.0943%
+7.0947%
+7.0950%
+7.0953%
+7.0956%
+7.0960%
+7.0963%
+7.0966%
+7.0969%
+7.0973%
+7.0976%
+7.0979%
+7.0982%
+7.0986%
+7.0989%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 17'197.90
+Fr. 17'204.15
+Fr. 17'212.85
+Fr. 17'219.10
+Fr. 17'228.10
+Fr. 17'234.35
+Fr. 17'243.10
+Fr. 17'249.35
+Fr. 17'258.10
+Fr. 17'264.35
+Fr. 17'273.05
+Fr. 17'279.30
+Fr. 17'288.05
+Fr. 17'294.30
+Fr. 17'303.05
+Fr. 17'309.30
+Fr. 17'318.05
+Fr. 17'324.30
+Fr. 17'333.05
+Fr. 17'339.30
+Fr. 17'348.05
+Fr. 17'354.30
+Fr. 17'363.05
+Fr. 17'369.30
+Fr. 17'378.05
+Fr. 17'384.30
+Fr. 17'393.05
+Fr. 17'399.35
+Fr. 17'408.10
+Fr. 17'414.35
+Fr. 17'423.10
+Fr. 17'429.35
+Fr. 17'438.15
+
+6.2447%
+6.2447%
+6.2456%
+6.2456%
+6.2466%
+6.2466%
+6.2475%
+6.2475%
+6.2484%
+6.2484%
+6.2493%
+6.2493%
+6.2502%
+6.2502%
+6.2511%
+6.2511%
+6.2520%
+6.2520%
+6.2529%
+6.2529%
+6.2538%
+6.2538%
+6.2547%
+6.2547%
+6.2556%
+6.2556%
+6.2565%
+6.2565%
+6.2574%
+6.2574%
+6.2583%
+6.2583%
+6.2592%
+
+81
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 278'700
+Fr. 278'800
+Fr. 278'900
+Fr. 279'000
+Fr. 279'100
+Fr. 279'200
+Fr. 279'300
+Fr. 279'400
+Fr. 279'500
+Fr. 279'600
+Fr. 279'700
+Fr. 279'800
+Fr. 279'900
+Fr. 280'000
+Fr. 280'100
+Fr. 280'200
+Fr. 280'300
+Fr. 280'400
+Fr. 280'500
+Fr. 280'600
+Fr. 280'700
+Fr. 280'800
+Fr. 280'900
+Fr. 281'000
+Fr. 281'100
+Fr. 281'200
+Fr. 281'300
+Fr. 281'400
+Fr. 281'500
+Fr. 281'600
+Fr. 281'700
+Fr. 281'800
+Fr. 281'900
+
+82
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 19'785.50
+Fr. 19'793.50
+Fr. 19'801.50
+Fr. 19'809.50
+Fr. 19'817.50
+Fr. 19'825.50
+Fr. 19'833.50
+Fr. 19'841.50
+Fr. 19'849.50
+Fr. 19'857.50
+Fr. 19'865.50
+Fr. 19'873.50
+Fr. 19'881.50
+Fr. 19'889.50
+Fr. 19'897.50
+Fr. 19'905.50
+Fr. 19'913.50
+Fr. 19'921.50
+Fr. 19'929.50
+Fr. 19'937.50
+Fr. 19'945.50
+Fr. 19'953.50
+Fr. 19'961.50
+Fr. 19'969.50
+Fr. 19'977.50
+Fr. 19'985.50
+Fr. 19'993.50
+Fr. 20'001.50
+Fr. 20'009.50
+Fr. 20'017.50
+Fr. 20'025.50
+Fr. 20'033.50
+Fr. 20'041.50
+
+7.0992%
+7.0995%
+7.0999%
+7.1002%
+7.1005%
+7.1008%
+7.1011%
+7.1015%
+7.1018%
+7.1021%
+7.1024%
+7.1028%
+7.1031%
+7.1034%
+7.1037%
+7.1040%
+7.1044%
+7.1047%
+7.1050%
+7.1053%
+7.1056%
+7.1059%
+7.1063%
+7.1066%
+7.1069%
+7.1072%
+7.1075%
+7.1079%
+7.1082%
+7.1085%
+7.1088%
+7.1091%
+7.1094%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 17'444.40
+Fr. 17'452.90
+Fr. 17'459.15
+Fr. 17'467.90
+Fr. 17'474.15
+Fr. 17'482.95
+Fr. 17'489.20
+Fr. 17'498.00
+Fr. 17'504.25
+Fr. 17'513.05
+Fr. 17'519.30
+Fr. 17'528.05
+Fr. 17'534.35
+Fr. 17'543.10
+Fr. 17'549.40
+Fr. 17'557.90
+Fr. 17'564.15
+Fr. 17'572.95
+Fr. 17'579.20
+Fr. 17'588.00
+Fr. 17'594.30
+Fr. 17'603.05
+Fr. 17'609.35
+Fr. 17'618.15
+Fr. 17'624.40
+Fr. 17'632.95
+Fr. 17'639.20
+Fr. 17'648.00
+Fr. 17'654.25
+Fr. 17'663.10
+Fr. 17'669.35
+Fr. 17'677.90
+Fr. 17'684.15
+
+6.2592%
+6.2600%
+6.2600%
+6.2609%
+6.2609%
+6.2618%
+6.2618%
+6.2627%
+6.2627%
+6.2636%
+6.2636%
+6.2645%
+6.2645%
+6.2654%
+6.2654%
+6.2662%
+6.2662%
+6.2671%
+6.2671%
+6.2680%
+6.2680%
+6.2689%
+6.2689%
+6.2698%
+6.2698%
+6.2706%
+6.2706%
+6.2715%
+6.2715%
+6.2724%
+6.2724%
+6.2732%
+6.2732%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 282'000
+Fr. 282'100
+Fr. 282'200
+Fr. 282'300
+Fr. 282'400
+Fr. 282'500
+Fr. 282'600
+Fr. 282'700
+Fr. 282'800
+Fr. 282'900
+Fr. 283'000
+Fr. 283'100
+Fr. 283'200
+Fr. 283'300
+Fr. 283'400
+Fr. 283'500
+Fr. 283'600
+Fr. 283'700
+Fr. 283'800
+Fr. 283'900
+Fr. 284'000
+Fr. 284'100
+Fr. 284'200
+Fr. 284'300
+Fr. 284'400
+Fr. 284'500
+Fr. 284'600
+Fr. 284'700
+Fr. 284'800
+Fr. 284'900
+Fr. 285'000
+Fr. 285'100
+Fr. 285'200
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 20'049.50
+Fr. 20'057.50
+Fr. 20'065.50
+Fr. 20'073.50
+Fr. 20'081.50
+Fr. 20'089.50
+Fr. 20'097.50
+Fr. 20'105.50
+Fr. 20'113.50
+Fr. 20'121.50
+Fr. 20'129.50
+Fr. 20'137.50
+Fr. 20'145.50
+Fr. 20'153.50
+Fr. 20'161.50
+Fr. 20'169.50
+Fr. 20'177.50
+Fr. 20'185.50
+Fr. 20'193.50
+Fr. 20'201.50
+Fr. 20'209.50
+Fr. 20'217.50
+Fr. 20'225.50
+Fr. 20'233.50
+Fr. 20'241.50
+Fr. 20'249.50
+Fr. 20'257.50
+Fr. 20'265.50
+Fr. 20'273.50
+Fr. 20'281.50
+Fr. 20'289.50
+Fr. 20'297.50
+Fr. 20'305.50
+
+7.1098%
+7.1101%
+7.1104%
+7.1107%
+7.1110%
+7.1113%
+7.1116%
+7.1120%
+7.1123%
+7.1126%
+7.1129%
+7.1132%
+7.1135%
+7.1138%
+7.1141%
+7.1145%
+7.1148%
+7.1151%
+7.1154%
+7.1157%
+7.1160%
+7.1163%
+7.1166%
+7.1170%
+7.1173%
+7.1176%
+7.1179%
+7.1182%
+7.1185%
+7.1188%
+7.1191%
+7.1194%
+7.1197%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 17'692.95
+Fr. 17'699.25
+Fr. 17'708.05
+Fr. 17'714.35
+Fr. 17'722.85
+Fr. 17'729.15
+Fr. 17'737.95
+Fr. 17'744.25
+Fr. 17'753.05
+Fr. 17'759.35
+Fr. 17'767.85
+Fr. 17'774.15
+Fr. 17'783.00
+Fr. 17'789.25
+Fr. 17'798.10
+Fr. 17'804.35
+Fr. 17'812.90
+Fr. 17'819.20
+Fr. 17'828.05
+Fr. 17'834.30
+Fr. 17'842.85
+Fr. 17'849.15
+Fr. 17'858.00
+Fr. 17'864.25
+Fr. 17'873.10
+Fr. 17'879.40
+Fr. 17'887.95
+Fr. 17'894.25
+Fr. 17'903.10
+Fr. 17'909.40
+Fr. 17'917.95
+Fr. 17'924.25
+Fr. 17'933.10
+
+6.2741%
+6.2741%
+6.2750%
+6.2750%
+6.2758%
+6.2758%
+6.2767%
+6.2767%
+6.2776%
+6.2776%
+6.2784%
+6.2784%
+6.2793%
+6.2793%
+6.2802%
+6.2802%
+6.2810%
+6.2810%
+6.2819%
+6.2819%
+6.2827%
+6.2827%
+6.2836%
+6.2836%
+6.2845%
+6.2845%
+6.2853%
+6.2853%
+6.2862%
+6.2862%
+6.2870%
+6.2870%
+6.2879%
+
+83
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 285'300
+Fr. 285'400
+Fr. 285'500
+Fr. 285'600
+Fr. 285'700
+Fr. 285'800
+Fr. 285'900
+Fr. 286'000
+Fr. 286'100
+Fr. 286'200
+Fr. 286'300
+Fr. 286'400
+Fr. 286'500
+Fr. 286'600
+Fr. 286'700
+Fr. 286'800
+Fr. 286'900
+Fr. 287'000
+Fr. 287'100
+Fr. 287'200
+Fr. 287'300
+Fr. 287'400
+Fr. 287'500
+Fr. 287'600
+Fr. 287'700
+Fr. 287'800
+Fr. 287'900
+Fr. 288'000
+Fr. 288'100
+Fr. 288'200
+Fr. 288'300
+Fr. 288'400
+Fr. 288'500
+
+84
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 20'313.50
+Fr. 20'321.50
+Fr. 20'329.50
+Fr. 20'337.50
+Fr. 20'345.50
+Fr. 20'353.50
+Fr. 20'361.50
+Fr. 20'369.50
+Fr. 20'377.50
+Fr. 20'385.50
+Fr. 20'393.50
+Fr. 20'401.50
+Fr. 20'409.50
+Fr. 20'417.50
+Fr. 20'425.50
+Fr. 20'433.50
+Fr. 20'441.50
+Fr. 20'449.50
+Fr. 20'457.50
+Fr. 20'465.50
+Fr. 20'473.50
+Fr. 20'481.50
+Fr. 20'489.50
+Fr. 20'497.50
+Fr. 20'505.50
+Fr. 20'513.50
+Fr. 20'521.50
+Fr. 20'529.50
+Fr. 20'537.50
+Fr. 20'545.50
+Fr. 20'553.50
+Fr. 20'561.50
+Fr. 20'569.50
+
+7.1200%
+7.1204%
+7.1207%
+7.1210%
+7.1213%
+7.1216%
+7.1219%
+7.1222%
+7.1225%
+7.1228%
+7.1231%
+7.1234%
+7.1237%
+7.1240%
+7.1243%
+7.1247%
+7.1250%
+7.1253%
+7.1256%
+7.1259%
+7.1262%
+7.1265%
+7.1268%
+7.1271%
+7.1274%
+7.1277%
+7.1280%
+7.1283%
+7.1286%
+7.1289%
+7.1292%
+7.1295%
+7.1298%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 17'939.40
+Fr. 17'947.95
+Fr. 17'954.25
+Fr. 17'963.10
+Fr. 17'969.40
+Fr. 17'977.95
+Fr. 17'984.25
+Fr. 17'993.10
+Fr. 17'999.40
+Fr. 18'008.00
+Fr. 18'014.30
+Fr. 18'022.85
+Fr. 18'029.15
+Fr. 18'038.05
+Fr. 18'044.30
+Fr. 18'052.90
+Fr. 18'059.20
+Fr. 18'068.10
+Fr. 18'074.40
+Fr. 18'082.95
+Fr. 18'089.25
+Fr. 18'097.85
+Fr. 18'104.15
+Fr. 18'113.05
+Fr. 18'119.35
+Fr. 18'127.95
+Fr. 18'134.25
+Fr. 18'143.15
+Fr. 18'149.45
+Fr. 18'158.05
+Fr. 18'164.35
+Fr. 18'172.95
+Fr. 18'179.25
+
+6.2879%
+6.2887%
+6.2887%
+6.2896%
+6.2896%
+6.2904%
+6.2904%
+6.2913%
+6.2913%
+6.2921%
+6.2921%
+6.2929%
+6.2929%
+6.2938%
+6.2938%
+6.2946%
+6.2946%
+6.2955%
+6.2955%
+6.2963%
+6.2963%
+6.2971%
+6.2971%
+6.2980%
+6.2980%
+6.2988%
+6.2988%
+6.2997%
+6.2997%
+6.3005%
+6.3005%
+6.3013%
+6.3013%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 288'600
+Fr. 288'700
+Fr. 288'800
+Fr. 288'900
+Fr. 289'000
+Fr. 289'100
+Fr. 289'200
+Fr. 289'300
+Fr. 289'400
+Fr. 289'500
+Fr. 289'600
+Fr. 289'700
+Fr. 289'800
+Fr. 289'900
+Fr. 290'000
+Fr. 290'100
+Fr. 290'200
+Fr. 290'300
+Fr. 290'400
+Fr. 290'500
+Fr. 290'600
+Fr. 290'700
+Fr. 290'800
+Fr. 290'900
+Fr. 291'000
+Fr. 291'100
+Fr. 291'200
+Fr. 291'300
+Fr. 291'400
+Fr. 291'500
+Fr. 291'600
+Fr. 291'700
+Fr. 291'800
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 20'577.50
+Fr. 20'585.50
+Fr. 20'593.50
+Fr. 20'601.50
+Fr. 20'609.50
+Fr. 20'617.50
+Fr. 20'625.50
+Fr. 20'633.50
+Fr. 20'641.50
+Fr. 20'649.50
+Fr. 20'657.50
+Fr. 20'665.50
+Fr. 20'673.50
+Fr. 20'681.50
+Fr. 20'689.50
+Fr. 20'697.50
+Fr. 20'705.50
+Fr. 20'713.50
+Fr. 20'721.50
+Fr. 20'729.50
+Fr. 20'737.50
+Fr. 20'745.50
+Fr. 20'753.50
+Fr. 20'761.50
+Fr. 20'769.50
+Fr. 20'777.50
+Fr. 20'785.50
+Fr. 20'793.50
+Fr. 20'801.50
+Fr. 20'809.50
+Fr. 20'817.50
+Fr. 20'825.50
+Fr. 20'833.50
+
+7.1301%
+7.1304%
+7.1307%
+7.1310%
+7.1313%
+7.1316%
+7.1319%
+7.1322%
+7.1325%
+7.1328%
+7.1331%
+7.1334%
+7.1337%
+7.1340%
+7.1343%
+7.1346%
+7.1349%
+7.1352%
+7.1355%
+7.1358%
+7.1361%
+7.1364%
+7.1367%
+7.1370%
+7.1373%
+7.1376%
+7.1379%
+7.1382%
+7.1385%
+7.1388%
+7.1391%
+7.1394%
+7.1397%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 18'187.85
+Fr. 18'194.15
+Fr. 18'203.05
+Fr. 18'209.35
+Fr. 18'218.00
+Fr. 18'224.30
+Fr. 18'232.90
+Fr. 18'239.20
+Fr. 18'248.10
+Fr. 18'254.40
+Fr. 18'263.05
+Fr. 18'269.35
+Fr. 18'278.00
+Fr. 18'284.30
+Fr. 18'292.90
+Fr. 18'299.20
+Fr. 18'308.15
+Fr. 18'314.45
+Fr. 18'323.10
+Fr. 18'329.40
+Fr. 18'338.00
+Fr. 18'344.35
+Fr. 18'352.95
+Fr. 18'359.30
+Fr. 18'367.90
+Fr. 18'374.25
+Fr. 18'382.85
+Fr. 18'389.20
+Fr. 18'398.10
+Fr. 18'404.45
+Fr. 18'413.10
+Fr. 18'419.40
+Fr. 18'428.05
+
+6.3021%
+6.3021%
+6.3030%
+6.3030%
+6.3038%
+6.3038%
+6.3046%
+6.3046%
+6.3055%
+6.3055%
+6.3063%
+6.3063%
+6.3071%
+6.3071%
+6.3079%
+6.3079%
+6.3088%
+6.3088%
+6.3096%
+6.3096%
+6.3104%
+6.3104%
+6.3112%
+6.3112%
+6.3120%
+6.3120%
+6.3128%
+6.3128%
+6.3137%
+6.3137%
+6.3145%
+6.3145%
+6.3153%
+
+85
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 291'900
+Fr. 292'000
+Fr. 292'100
+Fr. 292'200
+Fr. 292'300
+Fr. 292'400
+Fr. 292'500
+Fr. 292'600
+Fr. 292'700
+Fr. 292'800
+Fr. 292'900
+Fr. 293'000
+Fr. 293'100
+Fr. 293'200
+Fr. 293'300
+Fr. 293'400
+Fr. 293'500
+Fr. 293'600
+Fr. 293'700
+Fr. 293'800
+Fr. 293'900
+Fr. 294'000
+Fr. 294'100
+Fr. 294'200
+Fr. 294'300
+Fr. 294'400
+Fr. 294'500
+Fr. 294'600
+Fr. 294'700
+Fr. 294'800
+Fr. 294'900
+Fr. 295'000
+Fr. 295'100
+
+86
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 20'841.50
+Fr. 20'849.50
+Fr. 20'857.50
+Fr. 20'865.50
+Fr. 20'873.50
+Fr. 20'881.50
+Fr. 20'889.50
+Fr. 20'897.50
+Fr. 20'905.50
+Fr. 20'913.50
+Fr. 20'921.50
+Fr. 20'929.50
+Fr. 20'937.50
+Fr. 20'945.50
+Fr. 20'953.50
+Fr. 20'961.50
+Fr. 20'969.50
+Fr. 20'977.50
+Fr. 20'985.50
+Fr. 20'993.50
+Fr. 21'001.50
+Fr. 21'009.50
+Fr. 21'017.50
+Fr. 21'025.50
+Fr. 21'033.50
+Fr. 21'041.50
+Fr. 21'049.50
+Fr. 21'057.50
+Fr. 21'065.50
+Fr. 21'073.50
+Fr. 21'081.50
+Fr. 21'089.50
+Fr. 21'097.50
+
+7.1399%
+7.1402%
+7.1405%
+7.1408%
+7.1411%
+7.1414%
+7.1417%
+7.1420%
+7.1423%
+7.1426%
+7.1429%
+7.1432%
+7.1435%
+7.1438%
+7.1441%
+7.1443%
+7.1446%
+7.1449%
+7.1452%
+7.1455%
+7.1458%
+7.1461%
+7.1464%
+7.1467%
+7.1470%
+7.1472%
+7.1475%
+7.1478%
+7.1481%
+7.1484%
+7.1487%
+7.1490%
+7.1493%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 18'434.35
+Fr. 18'443.00
+Fr. 18'449.35
+Fr. 18'458.00
+Fr. 18'464.30
+Fr. 18'472.95
+Fr. 18'479.25
+Fr. 18'487.95
+Fr. 18'494.25
+Fr. 18'502.90
+Fr. 18'509.25
+Fr. 18'517.90
+Fr. 18'524.20
+Fr. 18'532.90
+Fr. 18'539.20
+Fr. 18'547.85
+Fr. 18'554.20
+Fr. 18'562.85
+Fr. 18'569.20
+Fr. 18'577.85
+Fr. 18'584.20
+Fr. 18'592.85
+Fr. 18'599.20
+Fr. 18'607.85
+Fr. 18'614.20
+Fr. 18'622.85
+Fr. 18'629.20
+Fr. 18'637.85
+Fr. 18'644.20
+Fr. 18'652.90
+Fr. 18'659.20
+Fr. 18'667.90
+Fr. 18'674.20
+
+6.3153%
+6.3161%
+6.3161%
+6.3169%
+6.3169%
+6.3177%
+6.3177%
+6.3185%
+6.3185%
+6.3193%
+6.3193%
+6.3201%
+6.3201%
+6.3209%
+6.3209%
+6.3217%
+6.3217%
+6.3225%
+6.3225%
+6.3233%
+6.3233%
+6.3241%
+6.3241%
+6.3249%
+6.3249%
+6.3257%
+6.3257%
+6.3265%
+6.3265%
+6.3273%
+6.3273%
+6.3281%
+6.3281%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 295'200
+Fr. 295'300
+Fr. 295'400
+Fr. 295'500
+Fr. 295'600
+Fr. 295'700
+Fr. 295'800
+Fr. 295'900
+Fr. 296'000
+Fr. 296'100
+Fr. 296'200
+Fr. 296'300
+Fr. 296'400
+Fr. 296'500
+Fr. 296'600
+Fr. 296'700
+Fr. 296'800
+Fr. 296'900
+Fr. 297'000
+Fr. 297'100
+Fr. 297'200
+Fr. 297'300
+Fr. 297'400
+Fr. 297'500
+Fr. 297'600
+Fr. 297'700
+Fr. 297'800
+Fr. 297'900
+Fr. 298'000
+Fr. 298'100
+Fr. 298'200
+Fr. 298'300
+Fr. 298'400
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 21'105.50
+Fr. 21'113.50
+Fr. 21'121.50
+Fr. 21'129.50
+Fr. 21'137.50
+Fr. 21'145.50
+Fr. 21'153.50
+Fr. 21'161.50
+Fr. 21'169.50
+Fr. 21'177.50
+Fr. 21'185.50
+Fr. 21'193.50
+Fr. 21'201.50
+Fr. 21'209.50
+Fr. 21'217.50
+Fr. 21'225.50
+Fr. 21'233.50
+Fr. 21'241.50
+Fr. 21'249.50
+Fr. 21'257.50
+Fr. 21'265.50
+Fr. 21'273.50
+Fr. 21'281.50
+Fr. 21'289.50
+Fr. 21'297.50
+Fr. 21'305.50
+Fr. 21'313.50
+Fr. 21'321.50
+Fr. 21'329.50
+Fr. 21'337.50
+Fr. 21'345.50
+Fr. 21'353.50
+Fr. 21'361.50
+
+7.1496%
+7.1498%
+7.1501%
+7.1504%
+7.1507%
+7.1510%
+7.1513%
+7.1516%
+7.1519%
+7.1521%
+7.1524%
+7.1527%
+7.1530%
+7.1533%
+7.1536%
+7.1539%
+7.1541%
+7.1544%
+7.1547%
+7.1550%
+7.1553%
+7.1556%
+7.1559%
+7.1561%
+7.1564%
+7.1567%
+7.1570%
+7.1573%
+7.1576%
+7.1578%
+7.1581%
+7.1584%
+7.1587%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 18'682.90
+Fr. 18'689.25
+Fr. 18'697.95
+Fr. 18'704.25
+Fr. 18'712.95
+Fr. 18'719.30
+Fr. 18'728.00
+Fr. 18'734.30
+Fr. 18'743.00
+Fr. 18'749.35
+Fr. 18'758.05
+Fr. 18'764.40
+Fr. 18'773.10
+Fr. 18'779.40
+Fr. 18'788.15
+Fr. 18'794.45
+Fr. 18'802.85
+Fr. 18'809.20
+Fr. 18'817.90
+Fr. 18'824.25
+Fr. 18'832.95
+Fr. 18'839.30
+Fr. 18'848.00
+Fr. 18'854.35
+Fr. 18'863.10
+Fr. 18'869.40
+Fr. 18'878.15
+Fr. 18'884.50
+Fr. 18'892.90
+Fr. 18'899.25
+Fr. 18'907.95
+Fr. 18'914.30
+Fr. 18'923.05
+
+6.3289%
+6.3289%
+6.3297%
+6.3297%
+6.3305%
+6.3305%
+6.3313%
+6.3313%
+6.3321%
+6.3321%
+6.3329%
+6.3329%
+6.3337%
+6.3337%
+6.3345%
+6.3345%
+6.3352%
+6.3352%
+6.3360%
+6.3360%
+6.3368%
+6.3368%
+6.3376%
+6.3376%
+6.3384%
+6.3384%
+6.3392%
+6.3392%
+6.3399%
+6.3399%
+6.3407%
+6.3407%
+6.3415%
+
+87
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 298'500
+Fr. 298'600
+Fr. 298'700
+Fr. 298'800
+Fr. 298'900
+Fr. 299'000
+Fr. 299'100
+Fr. 299'200
+Fr. 299'300
+Fr. 299'400
+Fr. 299'500
+Fr. 299'600
+Fr. 299'700
+Fr. 299'800
+Fr. 299'900
+Fr. 300'000
+Fr. 300'100
+Fr. 300'200
+Fr. 300'300
+Fr. 300'400
+Fr. 300'500
+Fr. 300'600
+Fr. 300'700
+Fr. 300'800
+Fr. 300'900
+Fr. 301'000
+Fr. 301'100
+Fr. 301'200
+Fr. 301'300
+Fr. 301'400
+Fr. 301'500
+Fr. 301'600
+Fr. 301'700
+
+88
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 21'369.50
+Fr. 21'377.50
+Fr. 21'385.50
+Fr. 21'393.50
+Fr. 21'401.50
+Fr. 21'409.50
+Fr. 21'417.50
+Fr. 21'425.50
+Fr. 21'433.50
+Fr. 21'441.50
+Fr. 21'449.50
+Fr. 21'457.50
+Fr. 21'465.50
+Fr. 21'473.50
+Fr. 21'481.50
+Fr. 21'489.50
+Fr. 21'497.50
+Fr. 21'505.50
+Fr. 21'513.50
+Fr. 21'521.50
+Fr. 21'529.50
+Fr. 21'537.50
+Fr. 21'545.50
+Fr. 21'553.50
+Fr. 21'561.50
+Fr. 21'569.50
+Fr. 21'577.50
+Fr. 21'585.50
+Fr. 21'593.50
+Fr. 21'601.50
+Fr. 21'609.50
+Fr. 21'617.50
+Fr. 21'625.50
+
+7.1590%
+7.1592%
+7.1595%
+7.1598%
+7.1601%
+7.1604%
+7.1606%
+7.1609%
+7.1612%
+7.1615%
+7.1618%
+7.1620%
+7.1623%
+7.1626%
+7.1629%
+7.1632%
+7.1634%
+7.1637%
+7.1640%
+7.1643%
+7.1646%
+7.1648%
+7.1651%
+7.1654%
+7.1657%
+7.1659%
+7.1662%
+7.1665%
+7.1668%
+7.1671%
+7.1673%
+7.1676%
+7.1679%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 18'929.40
+Fr. 18'938.10
+Fr. 18'944.45
+Fr. 18'952.90
+Fr. 18'959.25
+Fr. 18'967.95
+Fr. 18'974.30
+Fr. 18'983.05
+Fr. 18'989.40
+Fr. 18'998.15
+Fr. 19'004.45
+Fr. 19'012.90
+Fr. 19'019.25
+Fr. 19'028.00
+Fr. 19'034.35
+Fr. 19'043.10
+Fr. 19'049.45
+Fr. 19'057.90
+Fr. 19'064.25
+Fr. 19'073.00
+Fr. 19'079.35
+Fr. 19'088.10
+Fr. 19'094.45
+Fr. 19'102.90
+Fr. 19'109.25
+Fr. 19'118.00
+Fr. 19'124.35
+Fr. 19'133.15
+Fr. 19'139.50
+Fr. 19'147.95
+Fr. 19'154.30
+Fr. 19'163.05
+Fr. 19'169.40
+
+6.3415%
+6.3423%
+6.3423%
+6.3430%
+6.3430%
+6.3438%
+6.3438%
+6.3446%
+6.3446%
+6.3454%
+6.3454%
+6.3461%
+6.3461%
+6.3469%
+6.3469%
+6.3477%
+6.3477%
+6.3484%
+6.3484%
+6.3492%
+6.3492%
+6.3500%
+6.3500%
+6.3507%
+6.3507%
+6.3515%
+6.3515%
+6.3523%
+6.3523%
+6.3530%
+6.3530%
+6.3538%
+6.3538%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 301'800
+Fr. 301'900
+Fr. 302'000
+Fr. 302'100
+Fr. 302'200
+Fr. 302'300
+Fr. 302'400
+Fr. 302'500
+Fr. 302'600
+Fr. 302'700
+Fr. 302'800
+Fr. 302'900
+Fr. 303'000
+Fr. 303'100
+Fr. 303'200
+Fr. 303'300
+Fr. 303'400
+Fr. 303'500
+Fr. 303'600
+Fr. 303'700
+Fr. 303'800
+Fr. 303'900
+Fr. 304'000
+Fr. 304'100
+Fr. 304'200
+Fr. 304'300
+Fr. 304'400
+Fr. 304'500
+Fr. 304'600
+Fr. 304'700
+Fr. 304'800
+Fr. 304'900
+Fr. 305'000
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 21'633.50
+Fr. 21'641.50
+Fr. 21'649.50
+Fr. 21'657.50
+Fr. 21'665.50
+Fr. 21'673.50
+Fr. 21'681.50
+Fr. 21'689.50
+Fr. 21'697.50
+Fr. 21'705.50
+Fr. 21'713.50
+Fr. 21'721.50
+Fr. 21'729.50
+Fr. 21'737.50
+Fr. 21'745.50
+Fr. 21'753.50
+Fr. 21'761.50
+Fr. 21'769.50
+Fr. 21'777.50
+Fr. 21'785.50
+Fr. 21'793.50
+Fr. 21'801.50
+Fr. 21'809.50
+Fr. 21'817.50
+Fr. 21'825.50
+Fr. 21'833.50
+Fr. 21'841.50
+Fr. 21'849.50
+Fr. 21'857.50
+Fr. 21'865.50
+Fr. 21'873.50
+Fr. 21'881.50
+Fr. 21'889.50
+
+7.1682%
+7.1684%
+7.1687%
+7.1690%
+7.1693%
+7.1695%
+7.1698%
+7.1701%
+7.1704%
+7.1706%
+7.1709%
+7.1712%
+7.1715%
+7.1717%
+7.1720%
+7.1723%
+7.1725%
+7.1728%
+7.1731%
+7.1734%
+7.1736%
+7.1739%
+7.1742%
+7.1744%
+7.1747%
+7.1750%
+7.1753%
+7.1755%
+7.1758%
+7.1761%
+7.1763%
+7.1766%
+7.1769%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 19'177.90
+Fr. 19'184.25
+Fr. 19'193.00
+Fr. 19'199.35
+Fr. 19'208.15
+Fr. 19'214.50
+Fr. 19'222.95
+Fr. 19'229.30
+Fr. 19'238.10
+Fr. 19'244.45
+Fr. 19'252.95
+Fr. 19'259.30
+Fr. 19'268.05
+Fr. 19'274.45
+Fr. 19'282.90
+Fr. 19'289.25
+Fr. 19'298.05
+Fr. 19'304.40
+Fr. 19'312.90
+Fr. 19'319.25
+Fr. 19'328.05
+Fr. 19'334.40
+Fr. 19'342.90
+Fr. 19'349.25
+Fr. 19'358.05
+Fr. 19'364.45
+Fr. 19'372.95
+Fr. 19'379.30
+Fr. 19'388.10
+Fr. 19'394.45
+Fr. 19'402.95
+Fr. 19'409.30
+Fr. 19'418.15
+
+6.3545%
+6.3545%
+6.3553%
+6.3553%
+6.3561%
+6.3561%
+6.3568%
+6.3568%
+6.3576%
+6.3576%
+6.3583%
+6.3583%
+6.3591%
+6.3591%
+6.3598%
+6.3598%
+6.3606%
+6.3606%
+6.3613%
+6.3613%
+6.3621%
+6.3621%
+6.3628%
+6.3628%
+6.3636%
+6.3636%
+6.3643%
+6.3643%
+6.3651%
+6.3651%
+6.3658%
+6.3658%
+6.3666%
+
+89
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 305'100
+Fr. 305'200
+Fr. 305'300
+Fr. 305'400
+Fr. 305'500
+Fr. 305'600
+Fr. 305'700
+Fr. 305'800
+Fr. 305'900
+Fr. 306'000
+Fr. 306'100
+Fr. 306'200
+Fr. 306'300
+Fr. 306'400
+Fr. 306'500
+Fr. 306'600
+Fr. 306'700
+Fr. 306'800
+Fr. 306'900
+Fr. 307'000
+Fr. 307'100
+Fr. 307'200
+Fr. 307'300
+Fr. 307'400
+Fr. 307'500
+Fr. 307'600
+Fr. 307'700
+Fr. 307'800
+Fr. 307'900
+Fr. 308'000
+Fr. 308'100
+Fr. 308'200
+Fr. 308'300
+
+90
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 21'897.50
+Fr. 21'905.50
+Fr. 21'913.50
+Fr. 21'921.50
+Fr. 21'929.50
+Fr. 21'937.50
+Fr. 21'945.50
+Fr. 21'953.50
+Fr. 21'961.50
+Fr. 21'969.50
+Fr. 21'977.50
+Fr. 21'985.50
+Fr. 21'993.50
+Fr. 22'001.50
+Fr. 22'009.50
+Fr. 22'017.50
+Fr. 22'025.50
+Fr. 22'033.50
+Fr. 22'041.50
+Fr. 22'049.50
+Fr. 22'057.50
+Fr. 22'065.50
+Fr. 22'073.50
+Fr. 22'081.50
+Fr. 22'089.50
+Fr. 22'097.50
+Fr. 22'105.50
+Fr. 22'113.50
+Fr. 22'121.50
+Fr. 22'129.50
+Fr. 22'137.50
+Fr. 22'145.50
+Fr. 22'153.50
+
+7.1772%
+7.1774%
+7.1777%
+7.1780%
+7.1782%
+7.1785%
+7.1788%
+7.1790%
+7.1793%
+7.1796%
+7.1798%
+7.1801%
+7.1804%
+7.1806%
+7.1809%
+7.1812%
+7.1814%
+7.1817%
+7.1820%
+7.1822%
+7.1825%
+7.1828%
+7.1830%
+7.1833%
+7.1836%
+7.1838%
+7.1841%
+7.1844%
+7.1846%
+7.1849%
+7.1852%
+7.1854%
+7.1857%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 19'424.50
+Fr. 19'433.00
+Fr. 19'439.35
+Fr. 19'447.85
+Fr. 19'454.25
+Fr. 19'463.05
+Fr. 19'469.40
+Fr. 19'477.95
+Fr. 19'484.30
+Fr. 19'493.10
+Fr. 19'499.50
+Fr. 19'508.00
+Fr. 19'514.35
+Fr. 19'522.90
+Fr. 19'529.25
+Fr. 19'538.10
+Fr. 19'544.45
+Fr. 19'553.00
+Fr. 19'559.35
+Fr. 19'567.85
+Fr. 19'574.25
+Fr. 19'583.10
+Fr. 19'589.45
+Fr. 19'598.00
+Fr. 19'604.35
+Fr. 19'612.90
+Fr. 19'619.25
+Fr. 19'628.10
+Fr. 19'634.50
+Fr. 19'643.00
+Fr. 19'649.40
+Fr. 19'657.90
+Fr. 19'664.30
+
+6.3666%
+6.3673%
+6.3673%
+6.3680%
+6.3680%
+6.3688%
+6.3688%
+6.3695%
+6.3695%
+6.3703%
+6.3703%
+6.3710%
+6.3710%
+6.3717%
+6.3717%
+6.3725%
+6.3725%
+6.3732%
+6.3732%
+6.3739%
+6.3739%
+6.3747%
+6.3747%
+6.3754%
+6.3754%
+6.3761%
+6.3761%
+6.3769%
+6.3769%
+6.3776%
+6.3776%
+6.3783%
+6.3783%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Steuerbares
+Einkommen
+
+Fr. 308'400
+Fr. 308'500
+Fr. 308'600
+Fr. 308'700
+Fr. 308'800
+Fr. 308'900
+Fr. 309'000
+Fr. 309'100
+Fr. 309'200
+Fr. 309'300
+Fr. 309'400
+Fr. 309'500
+Fr. 309'600
+Fr. 309'700
+Fr. 309'800
+Fr. 309'900
+Fr. 310'000
+Fr. 310'100
+Fr. 310'200
+Fr. 310'300
+Fr. 310'400
+Fr. 310'500
+Fr. 310'600
+Fr. 310'700
+Fr. 310'800
+Fr. 310'900
+Fr. 311'000
+Fr. 311'100
+Fr. 311'200
+Fr. 311'300
+Fr. 311'400
+Fr. 311'500
+Fr. 311'600
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 22'161.50
+Fr. 22'169.50
+Fr. 22'177.50
+Fr. 22'185.50
+Fr. 22'193.50
+Fr. 22'201.50
+Fr. 22'209.50
+Fr. 22'217.50
+Fr. 22'225.50
+Fr. 22'233.50
+Fr. 22'241.50
+Fr. 22'249.50
+Fr. 22'257.50
+Fr. 22'265.50
+Fr. 22'273.50
+Fr. 22'281.50
+Fr. 22'289.50
+Fr. 22'297.50
+Fr. 22'305.50
+Fr. 22'313.50
+Fr. 22'321.50
+Fr. 22'329.50
+Fr. 22'337.50
+Fr. 22'345.50
+Fr. 22'353.50
+Fr. 22'361.50
+Fr. 22'369.50
+Fr. 22'377.50
+Fr. 22'385.50
+Fr. 22'393.50
+Fr. 22'401.50
+Fr. 22'409.50
+Fr. 22'417.50
+
+7.1860%
+7.1862%
+7.1865%
+7.1868%
+7.1870%
+7.1873%
+7.1875%
+7.1878%
+7.1881%
+7.1883%
+7.1886%
+7.1889%
+7.1891%
+7.1894%
+7.1896%
+7.1899%
+7.1902%
+7.1904%
+7.1907%
+7.1909%
+7.1912%
+7.1915%
+7.1917%
+7.1920%
+7.1922%
+7.1925%
+7.1928%
+7.1930%
+7.1933%
+7.1935%
+7.1938%
+7.1941%
+7.1943%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 19'673.15
+Fr. 19'679.50
+Fr. 19'688.05
+Fr. 19'694.45
+Fr. 19'703.00
+Fr. 19'709.35
+Fr. 19'717.90
+Fr. 19'724.30
+Fr. 19'733.15
+Fr. 19'739.55
+Fr. 19'748.05
+Fr. 19'754.45
+Fr. 19'763.00
+Fr. 19'769.40
+Fr. 19'777.95
+Fr. 19'784.35
+Fr. 19'792.90
+Fr. 19'799.25
+Fr. 19'808.15
+Fr. 19'814.50
+Fr. 19'823.10
+Fr. 19'829.45
+Fr. 19'838.00
+Fr. 19'844.40
+Fr. 19'852.95
+Fr. 19'859.35
+Fr. 19'867.90
+Fr. 19'874.30
+Fr. 19'882.90
+Fr. 19'889.25
+Fr. 19'898.15
+Fr. 19'904.55
+Fr. 19'913.10
+
+6.3791%
+6.3791%
+6.3798%
+6.3798%
+6.3805%
+6.3805%
+6.3812%
+6.3812%
+6.3820%
+6.3820%
+6.3827%
+6.3827%
+6.3834%
+6.3834%
+6.3841%
+6.3841%
+6.3848%
+6.3848%
+6.3856%
+6.3856%
+6.3863%
+6.3863%
+6.3870%
+6.3870%
+6.3877%
+6.3877%
+6.3884%
+6.3884%
+6.3891%
+6.3891%
+6.3899%
+6.3899%
+6.3906%
+
+91
+
+640.1
+
+Steuerbares
+Einkommen
+
+Fr. 311'700
+Fr. 311'800
+Fr. 311'900
+Fr. 312'000
+Fr. 312'100
+Fr. 312'200
+Fr. 312'300
+Fr. 312'400
+Fr. 312'500
+Fr. 312'600
+Fr. 312'700
+Fr. 312'800
+Fr. 312'900
+Fr. 313'000
+
+92
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Alleinstehende
+Einfache Steuer zu
+100%
+
+Steuersatz in % des
+Gesamteinkommens
+
+Fr. 22'425.50
+Fr. 22'433.50
+Fr. 22'441.50
+Fr. 22'449.50
+Fr. 22'457.50
+Fr. 22'465.50
+Fr. 22'473.50
+Fr. 22'481.50
+Fr. 22'489.50
+Fr. 22'497.50
+Fr. 22'505.50
+Fr. 22'513.50
+Fr. 22'521.50
+Fr. 22'529.50
+
+7.1946%
+7.1948%
+7.1951%
+7.1954%
+7.1956%
+7.1959%
+7.1961%
+7.1964%
+7.1966%
+7.1969%
+7.1972%
+7.1974%
+7.1977%
+7.1979%
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+Einfache Steuer zu Steuersatz in % des
+100%
+Gesamteinkommens
+
+Fr. 19'919.50
+Fr. 19'928.05
+Fr. 19'934.45
+Fr. 19'943.05
+Fr. 19'949.45
+Fr. 19'958.00
+Fr. 19'964.40
+Fr. 19'973.00
+Fr. 19'979.40
+Fr. 19'987.95
+Fr. 19'994.35
+Fr. 20'002.95
+Fr. 20'009.35
+Fr. 20'018.85
+
+6.3906%
+6.3913%
+6.3913%
+6.3920%
+6.3920%
+6.3927%
+6.3927%
+6.3934%
+6.3934%
+6.3941%
+6.3941%
+6.3948%
+6.3948%
+6.3958%
+
+640.1
+
+StG Tabelle Einkommenssteuer (Stand 2024)
+
+Ermittlung einfache Steuer für steuerbares Einkommen über Fr. 313'000
+Alleinstehende
+Zur einfachen Steuer von Fr. 22'529.50 für ein steuerbares Einkommen von
+Fr. 313'000 ist für den Mehrbetrag 8% hinzuzurechnen.
 Gemeinsam besteuerte Personen / Alleinerziehende
 Wie die einfache Steuer für gemeinsam besteuerte Personen (Verheiratete, Partnerinnen und Partner in eingetragener Partnerschaft) sowie Alleinerziehende mit Anspruch auf das Vollsplitting vorzunehmen ist, wird mit dem nachfolgenden Beispiel
-anhand eines steuerbaren Einkommens von Fr. 500'000 aufgezeigt:
+anhand eines steuerbaren Einkommens von Fr. 650'000 aufgezeigt:
 1. Berechnung satzbestimmendes Einkommen mit Vollsplitting-Divisor von 2:
-Satzbestimmendes Einkommen (Fr. 500'000 : 2)
+Satzbestimmendes Einkommen (Fr. 650'000: 2)
 
-Fr. 250'000
+Fr. 325'000
 
 2. Ermittlung der prozentualen Steuerbelastung eines Alleinstehenden bei einem
-steuerbaren Einkommen von Fr. 250'000:
+steuerbaren Einkommen von Fr. 325'000:
 Einfache Steuer für Einkommen von
 für den Mehrbetrag 8% von
 
-Fr. 150'000
-Fr. 100'000
+Fr. 156'400 Fr. 10'001.50
+Fr. 168'600 Fr. 13'488.00
 
-Fr. 9'586
-Fr. 8'000
+Total (7.2275% von Fr. 325'000)
 
-Total (7,0344% von Fr. 250'000)
-
-Fr. 250'000
-
-Fr. 17'586
+Fr. 325'000 Fr. 23'489.50
 
 3. Berechnung der einfachen Steuer für Verheiratete:
-Einfache Steuer (Fr. 500'000 x 7,0344%)
+Einfache Steuer (Fr. 650'000 x 7.2275%)
 
-Fr. 35'172
+Fr. 46'978.75
 
-69
+93
