@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/221980/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation und die Verwaltung der Gemeinden
 (Gemeindegesetz)
-Vom 28. Mai 1970 (Stand 1. Juli 2021)
+Vom 28. Mai 1970 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 45 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -1037,8 +1037,8 @@ Regel entsprechen CHF 100 Busse 1 Tag Ersatzfreiheitsstrafe oder 4 Stunden
 gemeinnütziger Arbeit. *
 § 46b * Publikation *
 1
-Die Gemeinden führen oder bezeichnen ein amtliches Publikationsorgan in
-Papierform. Sie publizieren darin: *
+Die Gemeinden führen oder bezeichnen ein amtliches Publikationsorgan. Sie
+publizieren darin: *
 a. * die Einladungen zu den Gemeindeversammlungen oder zu den Einwohnerratssitzungen;
 b. * die Beschlüsse der Gemeindeversammlung oder des Einwohnerrats oder
 den Hinweis, wo die Beschlüsse eingesehen werden können;
@@ -1047,6 +1047,12 @@ c. * Veröffentlichungen gemäss der Gesetzgebung über die politischen Rechte.
 Sie führen eine Internetseite. Sie publizieren darauf dauernd: *
 a. * die Gemeindeerlasse;
 b. * die Verträge mit reglementswesentlichem Inhalt.
+3
+Die Gemeinden stellen den Bezug der Publikationen gemäss Abs. 1 in gedruckter Form sicher, wenn das amtliche Publikationsorgan ausschliesslich
+elektronisch veröffentlicht wird. *
+4
+Der Gemeinderat kann Gebühren für den Bezug eines amtlichen Publikationsorgans der Gemeinde in gedruckter Form festlegen.
+*
 
 13) SR 311.1
 
@@ -9436,6 +9442,46 @@ Inhalt geändert
 
 GS 2021.043
 
+30.06.2022
+
+01.01.2023
+
+§ 46b Abs. 1
+
+geändert
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+§ 46b Abs. 3
+
+eingefügt
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+§ 46b Abs. 4
+
+eingefügt
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -11046,6 +11092,16 @@ geändert
 
 GS 2017.041
 
+§ 46b Abs. 1
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.088
+
 § 46b Abs. 1, lit. a.
 
 01.06.2017
@@ -11106,16 +11162,6 @@ eingefügt
 
 GS 2017.041
 
-§ 47 Abs. 1
-
-12.06.1995
-
-01.01.1996
-
-geändert
-
-GS 32.266
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -11132,6 +11178,36 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 46b Abs. 3
+
+30.06.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.088
+
+§ 46b Abs. 4
+
+30.06.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.088
+
+§ 47 Abs. 1
+
+12.06.1995
+
+01.01.1996
+
+geändert
+
+GS 32.266
 
 § 47 Abs. 1, lit. 2.
 
@@ -11513,6 +11589,23 @@ geändert
 
 GS 2017.041
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+86
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 49a Abs. 3
 
 01.06.2017
@@ -11542,23 +11635,6 @@ GS 2017.041
 eingefügt
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-86
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 49b
 
@@ -11940,6 +12016,23 @@ geändert
 
 GS 34.1211
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+87
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 59 Abs. 3
 
 19.06.2003
@@ -11969,23 +12062,6 @@ GS 32.266
 geändert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-87
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 61 Abs. 2
 
@@ -12367,6 +12443,23 @@ eingefügt
 
 GS 2015.038
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+88
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 71
 
 01.06.2017
@@ -12396,23 +12489,6 @@ GS 32.266
 geändert
 
 GS 2017.041
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-88
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 71 Abs. 2
 
@@ -12794,6 +12870,23 @@ eingefügt
 
 GS 2014.045
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+89
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 82 Abs. 1, lit. b.
 
 16.01.2014
@@ -12823,23 +12916,6 @@ GS 2014.045
 eingefügt
 
 GS 37.270
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-89
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 82 Abs. 2
 
@@ -13221,6 +13297,23 @@ geändert
 
 GS 37.749
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+90
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 98 Abs. 4
 
 19.06.2003
@@ -13250,23 +13343,6 @@ GS 37.749
 eingefügt
 
 wg. GS 37.893
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-90
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 99 Abs. 1bis
 
@@ -13648,6 +13724,23 @@ geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+91
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 115 Abs. 2
 
 12.06.1995
@@ -13677,23 +13770,6 @@ GS 32.266
 geändert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-91
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 118 Abs. 2
 
@@ -14065,6 +14141,23 @@ geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+92
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident
 
 12.06.1995
@@ -14094,25 +14187,6 @@ GS 32.266
 geändert
 
 GS 37.749
-
-bzw.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-92
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 145 Abs. 2
 
@@ -14484,6 +14558,25 @@ geändert
 
 GS 37.749
 
+bzw.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+93
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 160 Abs. 1, lit. c.
 
 01.06.2017
@@ -14523,23 +14616,6 @@ GS 37.749
 totalrevidiert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-93
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 161 Abs. 1
 
@@ -14911,6 +14987,23 @@ eingefügt
 
 GS 29.690
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+94
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 171a
 
 19.06.2003
@@ -14950,23 +15043,6 @@ GS 34.1211
 aufgehoben
 
 GS 34.1211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-94
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 171e
 
@@ -15338,6 +15414,23 @@ geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+95
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 185 Abs. 4
 
 12.06.1995
@@ -15369,24 +15462,6 @@ Name und Inhalt geän-
 GS 2014.045
 
 dert
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-95
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 23.10.2014
@@ -15427,9 +15502,21 @@ Inhalt geändert
 
 GS 2021.043
 
+Anhang 1
+
+30.06.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
+
+Vademecum SGS 180
 
 Erlasstitel
 
@@ -15444,12 +15531,15 @@ GS-Nr.
 
 24.293
 
-Erlassdatum 28.05.1970 (Entwurf Gemeindegesetz)
+Erlassdatum
+
+28.05.1970 (Entwurf Gemeindegesetz)
+
 In Kraft seit
 
 01.01.1972
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
 weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
 den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
@@ -15458,36 +15548,31 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
-28.01.2021
+30.06.2022 2022.088
 
-2021.043
+01.01.2023 2022/198, Publikationsgesetz für den Kanton
+Basel-Landschaft
+
+28.01.2021 2021.043
 
 01.07.2021 2020/399, div. Revisionen PolG (Ausbildung,
 Anbieter etc.)
 
-28.09.2017
-
-2017.083
+28.09.2017 2017.083
 
 01.01.2018 2017/007 LRV
 
-01.06.2017
-
-2017.041
+01.06.2017 2017.041
 
 01.01.2018 2015/068 / 2016/136 LRV
 
-23.10.2014
-
-2015.038
+23.10.2014 2015.038
 
 01.07.2015 2014/113 LRV
 
-16.01.2014
-
-2014.045
+16.01.2014 2014.045
 
 01.01.2015 2012/227 LRV
 
@@ -15544,6 +15629,9 @@ Anbieter etc.)
 35.1085
 
 01.01.2007 2004/236 LRV
+1/2
+
+Vademecum SGS 180
 
 10.06.2004
 
@@ -15663,3 +15751,5 @@ und Wahlrecht
 Neuordnung
 
 Abstimmungs-
+
+2/2
