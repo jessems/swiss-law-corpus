@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "805.130"
-title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
+title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/215667/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ contributions résiduelles des pouvoirs
 publics pour les organisations de soins à
 domicile et les infirmières et infirmiers
 indépendants
-du 01.12.2021 (état 01.03.2022)
+du 21.12.2022 (état 01.01.2023)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -38,7 +38,6 @@ Le présent arrêté fixe pour organisations de soins à domicile et les infirmi
 1
 
 a)
-
 b)
 
 les coûts facturables pour les prestations de soins au sens de l’article
@@ -57,7 +56,7 @@ longue durée.
 Art. 2
 1
 
-Coûts facturables 2022
+Coûts facturables 2023
 
 Les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
@@ -71,7 +70,7 @@ c)
 
 Art. 3
 
-Contributions résiduelles 2022
+Contributions résiduelles 2023
 
 Les contributions résiduelles des pouvoirs publics aux coûts de soins
 s’élèvent, par heure, à:
@@ -100,12 +99,12 @@ Soins de base
 15.00
 
 Pour les organisations de soins et d'aide à domicile qui emploient et rémunèrent des membres de la famille (proches aidants), aucune contribution résiduelle des pouvoirs publics n'est accordée pour les prestations effectuées
-par les membres de la famille. *
+par les membres de la famille.
 2
 
 Aucune contribution résiduelle n’est versée par les pouvoirs publics dans le
 cas particulier où un établissement médico-social (EMS) dispense des prestations dans des appartements à encadrement médico-social situés dans la
-même infrastructure que celle de l’EMS. *
+même infrastructure que celle de l’EMS.
 3
 
 Art. 4
@@ -130,7 +129,13 @@ arrêté.
 805.130
 
 Tableau des modifications par date de décision
-Décision
+Date
+d'adoption
+21.12.2022
+
+Entrée en
+vigueur
+01.01.2023
 
 Elément
 
@@ -138,32 +143,12 @@ Modification
 
 Source publication
 
-01.12.2021
-
-Entrée en
-vigueur
-01.01.2022
-
 Acte législatif
-
-RO/AGS 2021-165
-
-18.05.2022
-18.05.2022
-
-01.03.2022
-01.03.2022
-
-Art. 3 al. 2
-Art. 3 al. 3
 
 première
 version
-introduit
-introduit
 
-RO/AGS 2022-037
-RO/AGS 2022-037
+RO/AGS 2022-110
 
 3
 
@@ -171,27 +156,17 @@ RO/AGS 2022-037
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
 
-01.12.2021
+4
+
+Date
+d'adoption
+21.12.2022
 
 Entrée en
 vigueur
-01.01.2022
-
-Art. 3 al. 2
-Art. 3 al. 3
-
-18.05.2022
-18.05.2022
-
-01.03.2022
-01.03.2022
-
-4
+01.01.2023
 
 Modification
 
@@ -199,9 +174,5 @@ Source publication
 
 première
 version
-introduit
-introduit
 
-RO/AGS 2021-165
-RO/AGS 2022-037
-RO/AGS 2022-037
+RO/AGS 2022-110

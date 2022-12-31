@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "805.130"
-title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
+title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/215667/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 805.130
 
 Beschluss
-betreffend die Festsetzung der fakturierbaren
+über die Festsetzung der fakturierbaren
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Organisationen für
 Krankenpflege zu Hause und die
 selbstständigen Pflegefachpersonen
-vom 01.12.2021 (Stand 01.03.2022)
+vom 21.12.2022 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -41,7 +41,6 @@ zu Hause und die selbstständigen Pflegefachpersonen:
 1
 
 a)
-
 b)
 
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
@@ -72,9 +71,9 @@ c)
 Art. 3
 1
 
-Fakturierbare Kosten 2022
+Fakturierbare Kosten 2023
 
-Restbeitrag 2022
+Restbeitrag 2023
 
 Die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Stunde:
 
@@ -104,12 +103,12 @@ Grundpflege
 6.40
 
 Für die Organisationen für Krankenpflege zu Hause, die Familienangehörige (pflegende Angehörige) beschäftigen und entlohnen, wird kein Restbeitrag der öffentlichen Hand für die von den Familienangehörigen erbrachten
-Leistungen gewährt. *
+Leistungen gewährt.
 2
 
 Kein Restbeitrag der öffentlichen Hand wird in dem besonderen Fall
 gewährt, dass ein Alters- und Pflegeheim (APH) Leistungen in Wohnungen
-mit sozialmedizinischer Betreuung erbringt, die sich in derselben Infrastruktur wie das APH befinden. *
+mit sozialmedizinischer Betreuung erbringt, die sich in derselben Infrastruktur wie das APH befinden.
 3
 
 Art. 4
@@ -132,31 +131,23 @@ dieses Beschlusses beauftragt.
 
 805.130
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-01.12.2021
-18.05.2022
-18.05.2022
-
-Inkrafttreten
-01.01.2022
-01.03.2022
-01.03.2022
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdat Inkrafttreten
+um
+21.12.2022
+01.01.2023
 
 Element
-Erlass
-Art. 3 Abs. 2
-Art. 3 Abs. 3
 
 Änderung
-Erstfassung
-eingefügt
-eingefügt
 
 Quelle Publikation
-RO/AGS 2021-165
-RO/AGS 2022-037
-RO/AGS 2022-037
+
+Erlass
+
+Erstfassung
+
+RO/AGS 2022-110
 
 3
 
@@ -165,27 +156,18 @@ RO/AGS 2022-037
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 3 Abs. 2
-Art. 3 Abs. 3
 
 4
 
-Beschluss
-01.12.2021
-18.05.2022
-18.05.2022
-
-Inkrafttreten
-01.01.2022
-01.03.2022
-01.03.2022
+Beschlussdat Inkrafttreten
+um
+21.12.2022
+01.01.2023
 
 Änderung
-Erstfassung
-eingefügt
-eingefügt
 
 Quelle Publikation
-RO/AGS 2021-165
-RO/AGS 2022-037
-RO/AGS 2022-037
+
+Erstfassung
+
+RO/AGS 2022-110
