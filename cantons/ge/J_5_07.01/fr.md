@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218734/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224684/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
 
-rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
+rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas de maternité et ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er janvier 2023
 
 Règlement d’application de la loi
 instituant une assurance en cas
@@ -26,7 +26,7 @@ du 11 mai 2005
 (Entrée en vigueur : 1er juillet 2005)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 16h de la loi fédérale sur les allocations pour perte de gain(16), du 25 septembre 1952;
+vu l’article 16h de la loi fédérale sur les allocations pour perte de gain (16), du 25 septembre 1952;
 vu le règlement sur les allocations pour perte de gains, du 24 novembre 2004;
 vu la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005 (ci-après : la loi),
 arrête :
@@ -46,9 +46,9 @@ Art. 2
 Cotisations
 1 Les cotisations sont uniquement destinées à couvrir les prestations de l'assurance en cas de maternité et
 d'adoption et les frais d'administration.
-2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,086%. Ces cotisations
+2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,082%. Ces cotisations
 sont réparties en parts égales entre l'employeur et le salarié. Il incombe toutefois à l'employeur de payer
-l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié. (15)
+l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié. (17)
 3 Pour les personnes de condition indépendante et les salariés d'employeurs non tenus de cotiser à l'AVS, les
 cotisations sont assumées uniquement par la personne de condition indépendante ou par le salarié d'un
 employeur non tenu de cotiser. Ces cotisations sont en principe calculées sur la base du revenu d'indépendant
@@ -75,15 +75,14 @@ Les prestations sont accordées dès le jour où le père ou la mère qui adopte
 l'enfant dans son pays d'origine.
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
+rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas de maternité et ...
 
 Chapitre III
 
 Montant de l'allocation minimale
 
-Art. 6(3)
-Allocation minimale
-L'allocation minimale est de 62 francs par jour.
+Art. 6(18) Allocation minimale
+L'allocation minimale est de 69 francs par jour.
 
 Chapitre IV
 
@@ -148,7 +147,7 @@ Art. 11
 Exercice du droit à l'allocation
 Source SILGENEVE PUBLIC, 2
 
-rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
+rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas de maternité et ...
 1 La personne qui entend bénéficier des prestations doit fournir à la caisse de compensation compétente tous
 
 les documents nécessaires à établir son assujettissement à l'assurance cantonale en cas de maternité et
@@ -205,7 +204,7 @@ a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du
-recours auprès de la chambre des assurances sociales de la Cour de justice (6).
+recours auprès de la chambre des assurances sociales de la Cour de justice(6).
 
 Chapitre VII
 
@@ -219,7 +218,7 @@ Art. 20
 Entrée en vigueur
 Source SILGENEVE PUBLIC, 3
 
-rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
+rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas de maternité et ...
 Le présent règlement entre en vigueur le 1er juillet 2005.
 Art. 21(3)
 
@@ -257,6 +256,8 @@ Modifications :
 15. n.t. : 2/2
 16. n.t. : rectification selon 7C/1, B 2 05
 (1°cons.)
+17. n.t. : 2/2
+18. n.t. : 6
 
 Date
 d'adoption
@@ -305,5 +306,11 @@ vigueur
 
 01.01.2021
 31.08.2021
+
+19.10.2022
+30.11.2022
+
+01.01.2023
+01.01.2023
 
 Source SILGENEVE PUBLIC, 4
