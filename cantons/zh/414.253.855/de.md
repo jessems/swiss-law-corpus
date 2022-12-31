@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213612/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gen an den
 dits mit mindestens guten Leistungen,
 Bachelorb. gleichwertiger Hochschulabschluss aus einem verwandten Studien- abschluss
 gang von 180 ECTS-Credits7 mit mindestens guten Leistungen.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -121,8 +121,8 @@ von Modulen
 des Moduls nach Massgabe des Anhangs wiederholen.
 
 E. Studienabschluss und Masterdiplom
-§ 12. Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZFH in International Business» abgeschlossen.
+§ 12.11 Das Masterstudium wird mit dem Titel «Master of Science Titel
+ZHAW in International Business» abgeschlossen.
 § 13.7 Der Mastertitel wird vergeben, wenn
 a. alle erforderlichen Module bestanden und
 b. 90 ECTS-Credits erreicht sind.
@@ -147,7 +147,7 @@ Wahlpflichtmodule überzählig sind.
 OS 71, 120; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 2 Inkrafttreten: 1. Mai 2016.
 3 LS 414.252.3.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 3
 
@@ -171,6 +171,8 @@ Kraft seit 1. April 2020.
 1. Februar 2022.
 10 Fassung gemäss B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit
 1. Februar 2022.
+11 Fassung gemäss B vom 2. Juni 2022 (OS 77, 521; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 
 4
 
@@ -185,12 +187,12 @@ für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
 die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
