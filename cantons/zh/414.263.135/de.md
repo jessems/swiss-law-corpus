@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.135"
 title: "Besondere Studienordnung für den Master of Arts in Dance der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/134400/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24079"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ und durchzuführen, aktuelle Diskurse mitzuprägen, die eigene Arbeit
 zu organisieren sowie zu vermarkten, Förderquellen zu erschliessen
 und sich finanziell stabile Lebensbedingungen zu schaffen.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 1
 
@@ -116,7 +116,7 @@ zweitägigen Workshop und ein Aufnahmegespräch oder ein Übertrittsgespräch f�
 sowie der Aufnahmeprüfung ist Voraussetzung für die Zulassung zum
 Studium.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 3
 
@@ -205,7 +205,7 @@ oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung mit
 den Praxisfeldverantwortlichen.
 4 Es können 30 ECTS-Punkte im fachbereichsübergreifenden Angebot absolviert werden.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 5
 
@@ -288,7 +288,7 @@ gar nicht vergeben.
 5 Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss
 § 19 Abs. 2 nachgewiesen werden.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 7
 
@@ -367,7 +367,7 @@ Gast- und Austauschsemestern.
 4 Gast- und Austauschsemester an anderen Hochschulen sind in
 der Regel im Umfang von einem Semester möglich.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 9
 
@@ -442,8 +442,8 @@ Punkte erreicht sowie alle Leistungsnachweise bestanden wurden.
 3 Zum Diplom werden der Diplomzusatz und ein Notenblatt mit
 den Bewertungen der erbrachten Studienleistungen ausgestellt.
 4 Die Diplomurkunde wird am Ende des Abschlusssemesters erteilt.
-5 Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH
-in Dance mit Praxisfeld in [gewähltes Praxisfeld]» abgeschlossen.
+5 Der Masterstudiengang wird mit dem Titel «Master of Arts ZHdK
+in Dance mit Praxisfeld in [gewähltes Praxisfeld]» abgeschlossen.4
 
 H. Produktion
 § 32. 1 Produzentin und Rechteinhaberin sämtlicher im Master- Rechte
@@ -451,7 +451,7 @@ studiengang Dance hergestellten Werke ist die ZHdK.
 2 Die Studienleitung vertritt die ZHdK in ihren Funktionen als
 Produzentin.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 11
 
@@ -467,6 +467,8 @@ in Dance geregelt.
 
 OS 73, 241; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 2 Inkrafttreten: 1. August 2018.
-3 LS 414.262.
+3 Obsolet.
+4 Fassung gemäss B vom 24. August 2022 (OS 77, 576; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
 
 12
