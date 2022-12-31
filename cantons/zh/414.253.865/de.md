@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.865"
 title: "Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185643/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24015"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ werden zum Studium zugelassen:
 a. Bachelorabschluss in Business Administration im Umfang von
 180 ECTS-Credits, wovon mindestens 12 ECTS-Credits aus den
 Themenbereichen Accounting and Controlling stammen müssen,
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 1
 
@@ -114,8 +114,8 @@ Leistungsnachweise des Moduls wiederholen. Die Studiengangleitung von Modulen
 legt Termine und Modalitäten fest.
 
 E. Studienabschluss und Masterdiplom
-§ 12. Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZFH in Accounting and Controlling» abgeschlossen.
+§ 12.10 Das Masterstudium wird mit dem Titel «Master of Science Titel
+ZHAW in Accounting and Controlling» abgeschlossen.
 § 13. Der Mastertitel wird vergeben, wenn
 a.6 alle erforderlichen Pflichtmodule bestanden und
 b. 90 ECTS-Credits6 erreicht sind.
@@ -141,7 +141,7 @@ Wahlpflichtmodule überzählig sind.
 OS 71, 125; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 2 Inkrafttreten: 1. Mai 2016.
 3 LS 414.252.3.
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 3
 
@@ -163,6 +163,8 @@ seit 1. Februar 2019.
 seit 1. April 2020.
 9 Fassung gemäss B vom 22. August 2019 (OS 75, 53; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
+10 Fassung gemäss B vom 2. Juni 2022 (OS 77, 522; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 
 4
 
@@ -177,12 +179,12 @@ Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch
 in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 5
