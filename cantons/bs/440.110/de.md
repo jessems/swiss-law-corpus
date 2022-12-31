@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.110"
 title: "Statut der Universität Basel"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/5297/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/5838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut der Universität Basel
 
 (Universitätsstatut)
 
-Vom 3. Mai 2012 (Stand 1. August 2021)
+Vom 3. Mai 2012 (Stand 1. Januar 2023)
 
 Der Universitätsrat der Universität Basel,
 
@@ -147,8 +147,10 @@ beschliesst:
   -  eine Visums- und Unterschriftsregelung;
 - j) verfügt im Rahmen des Leistungsauftrags mittels der Budgetierung über die Mittel der Universität;
 - k) beschliesst über das Budget, den Jahresabschluss, den Geschäftsbericht und die Berichterstattung zum Leistungsauftrag und bringt diese den Regierungen der Vertragskantone zur Kenntnis;
-- l) entscheidet im Rahmen der strategischen Ausrichtung der Universität und der Zweckbestimmung des Immobilienfonds über die Verwendung des Fonds;
-- m) bestellt eine Fachkommission für den Immobilienfonds;
+- l) \* …
+- m) \* …
+- m<sup>bis</sup>) \* definiert in Absprache mit dem Immobiliengremium die Immobilienstrategie der Universität;
+- m<sup>ter</sup>) \* ist verantwortlich für die Bauherrenrolle bei Bauprojekten der Universität;
 - n) nimmt den Bericht der Finanzkontrollen der Vertragskantone zur Kenntnis;
 - o) genehmigt
   -  das Wahlverfahren und die Wahl des Rektors bzw. der Rektorin und der Vizerektoren bzw. Vizerektorinnen auf Antrag der Regenz;
@@ -183,8 +185,9 @@ beschliesst:
 - c) die Erarbeitung des lang- und des kurzfristigen Investitionsplans, des Finanzplans, des Budgets und der Jahresrechnung sowie des Jahresberichts zuhanden des Universitätsrates;
 - d) die Genehmigung der Organisationsreglemente der Gliederungseinheiten der Universität;
 - e) die Berufungsverhandlungen unter Beizug der Dekanin resp. des Dekans der betroffenen Fakultät;
-- f) die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie von Universitätsdozierenden auf Antrag der Fakultäten;
+- f) \* die Ernennung von Professorinnen und Professoren mit befristeter Anstellung, von Assistenzprofessorinnen und Assistenzprofessoren sowie von Universitätsdozierenden auf Antrag der Fakultäten;
 - g) die Genehmigung von Forschungs- und Weiterbildungssemestern sowie von Urlauben auf Antrag der Fakultäten; es erlässt zu diesem Zweck ein Reglement;
+- g<sup>bis</sup>) \* die Genehmigung temporärer Änderungen von Anstellungsmodalitäten von Angehörigen der Gruppierung I auf Antrag der Fakultäten;
 - h) die Regelung der Zulassung zum Studium in Zusammenarbeit mit den Fakultäten, das Lehrprogramm sowie die Grundlagen zum Erwerb bzw. Entzug von Graden und Titeln;
 - i) den Erlass von speziellen Regelungen für die Zulassung zu Weiterbildungsveranstaltungen;
 - j) die Verwendung der Mittel aus den Stiftungen und Fonds des Universitätsvermögens;
@@ -489,6 +492,12 @@ KB 20.06.2012
 | 17.12.2020 | 01.08.2021 | § 21 | Titel geändert | KB 05.06.2021 |
 | 17.12.2020 | 01.08.2021 | § 22a | eingefügt | KB 05.06.2021 |
 | 17.12.2020 | 01.08.2021 | § 23 Abs. 2 | geändert | KB 05.06.2021 |
+| 19.12.2022 | 01.01.2023 | § 9 Abs. 2, lit. l) | aufgehoben | KB 18.02.2023 |
+| 19.12.2022 | 01.01.2023 | § 9 Abs. 2, lit. m) | aufgehoben | KB 18.02.2023 |
+| 19.12.2022 | 01.01.2023 | § 9 Abs. 2, lit. m<sup>bis</sup>) | eingefügt | KB 18.02.2023 |
+| 19.12.2022 | 01.01.2023 | § 9 Abs. 2, lit. m<sup>ter</sup>) | eingefügt | KB 18.02.2023 |
+| 19.12.2022 | 01.01.2023 | § 11 Abs. 1, lit. f) | geändert | KB 18.02.2023 |
+| 19.12.2022 | 01.01.2023 | § 11 Abs. 1, lit. g<sup>bis</sup>) | eingefügt | KB 18.02.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -500,7 +509,13 @@ KB 20.06.2012
 | § 4 Abs. 5, Tabelle, "Gruppierung III:" / "" | 25.04.2013 | 16.05.2013 | geändert | - |
 | § 4 Abs. 5, Tabelle, "Gruppierung V:" / "" | 25.04.2013 | 16.05.2013 | geändert | - |
 | § 9 Abs. 2, lit. g), gb) | 17.12.2020 | 01.08.2021 | geändert | KB 05.06.2021 |
+| § 9 Abs. 2, lit. l) | 19.12.2022 | 01.01.2023 | aufgehoben | KB 18.02.2023 |
+| § 9 Abs. 2, lit. m) | 19.12.2022 | 01.01.2023 | aufgehoben | KB 18.02.2023 |
+| § 9 Abs. 2, lit. m<sup>bis</sup>) | 19.12.2022 | 01.01.2023 | eingefügt | KB 18.02.2023 |
+| § 9 Abs. 2, lit. m<sup>ter</sup>) | 19.12.2022 | 01.01.2023 | eingefügt | KB 18.02.2023 |
 | § 10 Abs. 1 | 17.12.2020 | 01.08.2021 | geändert | KB 05.06.2021 |
+| § 11 Abs. 1, lit. f) | 19.12.2022 | 01.01.2023 | geändert | KB 18.02.2023 |
+| § 11 Abs. 1, lit. g<sup>bis</sup>) | 19.12.2022 | 01.01.2023 | eingefügt | KB 18.02.2023 |
 | § 11 Abs. 1, lit. p) | 17.12.2020 | 01.08.2021 | geändert | KB 05.06.2021 |
 | § 11 Abs. 1, lit. q) | 17.12.2020 | 01.08.2021 | eingefügt | KB 05.06.2021 |
 | § 11 Abs. 2, lit. b) | 19.12.2013 | 20.02.2014 | eingefügt | - |
