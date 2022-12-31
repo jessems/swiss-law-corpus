@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213835/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -14,13 +14,12 @@ Gesetz
 über die Einführung des Schweizerischen
 Zivilgesetzbuches *
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
-vom 24. April 1988 (Stand 1. Februar 2022)
+vom 24. April 1988 (Stand 1. Januar 2023)
 
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung, in Ausführung von Art. 52
 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071),
 beschliesst:
-
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -362,6 +361,10 @@ ZGB.
 6
 
 211.1
+Der Regierungsrat kann die Erfüllung der Aufgaben gemäss Art. 45
+Abs. 2 ZGB einem anderen Kanton übertragen. *
+2
+
 Art. 18a *
 1
 
@@ -425,13 +428,13 @@ Die Verfügungen des Zivilstandsamtes können binnen 20 Tagen nach
 erfolgter Zustellung mit Beschwerde bei der Aufsichtsbehörde angefochten werden.
 1
 
+7
+
+211.1
 Verfügungen und Beschwerdeentscheide der Aufsichtsbehörde können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
 Verwaltungsgericht angefochten werden.
 2
 
-7
-
-211.1
 3.3 Juristische Personen des kantonalen Rechts
 3.3.1 Allgemeine Bestimmungen
 Art. 19
@@ -474,14 +477,7 @@ Name und Sitz;
 Zweck;
 3.
 Mitgliedschaft;
-4.
-Organe und Vertretung;
-5.
-Mittel und Haftung.
 1
-
-In den Satzungen von Alpgenossenschaften müssen zudem Bestimmungen über den Erwerb von Alptiteln enthalten sein.
-2
 
 7)
 
@@ -490,6 +486,15 @@ In den Satzungen von Alpgenossenschaften müssen zudem Bestimmungen über den Er
 NG 181.1
 
 211.1
+4.
+5.
+
+Organe und Vertretung;
+Mittel und Haftung.
+
+In den Satzungen von Alpgenossenschaften müssen zudem Bestimmungen über den Erwerb von Alptiteln enthalten sein.
+2
+
 Art. 23
 
 Organisation
@@ -544,6 +549,9 @@ Beschlüsse, die das Gesetz, die Satzungen oder Statuten verletzen
 oder ein Recht eines Genossenschafters aufheben oder beeinträchtigen, kann jeder Genossenschafter, der nicht zugestimmt hat, von Gesetzes wegen binnen 30 Tagen seit der Kenntnisnahme beim zuständigen Zivilrichter anfechten.
 1
 
+9
+
+211.1
 Art. 27
 
 Verfügung über das Grundeigentum der Alpgenossenschaften
@@ -552,9 +560,6 @@ Das Grundeigentum der Alpgenossenschaften, das der Alpwirtschaft
 dient, darf nicht veräussert werden.
 1
 
-9
-
-211.1
 Die Veräusserung eines kleinen Teils eines Grundstückes ist ausnahmsweise zulässig für öffentliche oder gesamtwirtschaftliche Zwecke,
 wenn dadurch für die Alpwirtschaft kein erheblicher Nachteil entsteht.
 2
@@ -570,13 +575,6 @@ Soweit die kantonale Gesetzgebung sowie die Satzungen und Statuten keine Vorschr
 Anwendung.
 1
 
-8)
-
-SR 220
-
-10
-
-211.1
 3.4 Kindes- und Erwachsenenschutz *
 3.4.1 Organisation
 Art. 29
@@ -600,11 +598,23 @@ Das Präsidium: *
 1. * besorgt die allgemeine Geschäftsleitung;
 2. * ist Anstellungsinstanz für das Personal im Sinne der kantonalen
 Personalgesetzgebung;
-3. * erlässt allgemeine Weisungen zu den Verfahren und Entscheiden;
-4. * vertritt die Kindes- und Erwachsenschutzbehörde nach aussen.
-5.–14. * …
 1
 
+SR 220
+SR 210
+10)
+NG 165.1
+8)
+9)
+
+10
+
+211.1
+3. *
+
+erlässt allgemeine Weisungen zu den Verfahren und Entscheiden;
+4. * vertritt die Kindes- und Erwachsenschutzbehörde nach aussen.
+5.–14. * …
 2
 3
 
@@ -627,15 +637,6 @@ Die Verfahrensleitung entscheidet, ob in Dreierbesetzung entschieden
 wird. Das Präsidium legt die Dreierbesetzung fest.
 3
 
-9)
-10)
-
-SR 210
-NG 165.1
-
-11
-
-211.1
 Art. 30b *
 
 4. Verfahrensleitung
@@ -667,50 +668,61 @@ oder Nichtgenehmigung (Art. 415 und 425 ZGB);
 7.
 die Entlassung der Vormundin oder des Vormunds beziehungsweise der Beiständin oder des Beistands aus dem Amt (Art. 422
 und 423 ZGB);
+2
+
+11
+
+211.1
 8.
+9.
+10.
+11.
+12.
+
 die Entbindung von der Pflicht zur Abgabe des Schlussberichts
 und der Schlussrechnung (Art. 425 Abs. 1 ZGB);
-9.
 die Übertragung oder die Übernahme einer bestehenden Massnahme (Art. 442 Abs. 5 und Art. 444 ZGB);
-10. die Anordnung vorsorglicher Massnahmen bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB);
-11. der Antrag auf Anordnung eines Erbschaftsinventars (Art. 553
+die Anordnung vorsorglicher Massnahmen bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB);
+der Antrag auf Anordnung eines Erbschaftsinventars (Art. 553
 Abs. 1 Ziff. 3 ZGB);
-12. der Erlass verfahrensleitender Entscheide wie insbesondere Entscheide über die unentgeltliche Rechtspflege, die Anordnung eines Gutachtens, die Gewährung des Akteneinsichtsrechts und
+der Erlass verfahrensleitender Entscheide wie insbesondere Entscheide über die unentgeltliche Rechtspflege, die Anordnung eines Gutachtens, die Gewährung des Akteneinsichtsrechts und
 ent-sprechende Einschränkung oder die Anordnung einer Vertretung für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde (Art. 314abis, 449b und 449a ZGB).
-2
 
 In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Kindesschutzes:
 1.
 der Antrag auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB);
+2.
+die Genehmigung von Unterhaltsverträgen bei Einigkeit der Eltern
+(Art. 134 Abs. 3 und Art. 287 ZGB);
+3.
+die Genehmigung der Neuregelung der elterlichen Sorge oder der
+Obhut bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB);
+4.
+der Antrag zur Anordnung einer Kindesvertretung in Zivilprozessen betreffend Kinderbelange (Art. 299 Abs. 2 lit. b der Zivilprozessordnung11));
+5.
+die Zustimmung zur Adoption des bevormundeten oder verbeiständeten Kindes (Art. 265 Abs. 2 ZGB);
+6.
+die Entgegennahme der Zustimmungserklärung von Mutter und
+Vater zur Adoption (Art. 265a Abs. 2 ZGB);
+7.
+die Zuteilung der elterlichen Sorge auf den überlebenden Elternteil (Art. 297 Abs. 2 ZGB);
+8.
+die Entgegennahme der Erklärung über die gemeinsame elterliche Sorge (Art. 298a Abs. 4 ZGB);
+9.
+der Entscheid über Massnahmen zum Schutz des Kindesvermögens (Art. 318 Abs. 2 und 3, Art. 320 Abs. 2, Art. 322 Abs. 2 und
+Art. 324 ZGB);
+10. die Anrechnung der Erziehungsgutschriften (Art. 52fbis der Verordnung über Alters- und Hinterlassenenversicherung12)).
 3
+
+11)
+12)
+
+SR 272
+SR 831.101
 
 12
 
 211.1
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-
-die Genehmigung von Unterhaltsverträgen bei Einigkeit der Eltern
-(Art. 134 Abs. 3 und Art. 287 ZGB);
-die Genehmigung der Neuregelung der elterlichen Sorge oder der
-Obhut bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB);
-der Antrag zur Anordnung einer Kindesvertretung in Zivilprozessen betreffend Kinderbelange (Art. 299 Abs. 2 lit. b der Zivilprozessordnung11));
-die Zustimmung zur Adoption des bevormundeten oder verbeiständeten Kindes (Art. 265 Abs. 2 ZGB);
-die Entgegennahme der Zustimmungserklärung von Mutter und
-Vater zur Adoption (Art. 265a Abs. 2 ZGB);
-die Zuteilung der elterlichen Sorge auf den überlebenden Elternteil (Art. 297 Abs. 2 ZGB);
-die Entgegennahme der Erklärung über die gemeinsame elterliche Sorge (Art. 298a Abs. 4 ZGB);
-der Entscheid über Massnahmen zum Schutz des Kindesvermögens (Art. 318 Abs. 2 und 3, Art. 320 Abs. 2, Art. 322 Abs. 2 und
-Art. 324 ZGB);
-die Anrechnung der Erziehungsgutschriften (Art. 52fbis der Verordnung über Alters- und Hinterlassenenversicherung12)).
-
 In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Erwachsenenschutzes:
 1.
 der Entscheid über die Gültigkeit und Wirksamkeit eines Vorsorgeauftrags, über die Eignung der beauftragten Person sowie über
@@ -728,15 +740,6 @@ die Erteilung der Befugnis, die Post zu öffnen und Wohnräume zu
 betreten (Art. 391 Abs. 3 ZGB).
 4
 
-11)
-12)
-
-SR 272
-SR 831.101
-
-13
-
-211.1
 Art. 31
 
 Berufsbeistandschaft *
@@ -772,6 +775,13 @@ richtet sich die Aufsicht über Wohn- und Pflegeeinrichtungen nach den
 Vorschriften der Sozialhilfegesetzgebung13).
 1
 
+13)
+
+NG 761.1
+
+13
+
+211.1
 3.4.2 Verfahren
 Art. 34 *
 
@@ -793,16 +803,6 @@ Die Kindes- und Erwachsenenschutzbehörde informiert die Gemeinde
 am Wohnsitz der betroffenen Person über die Anordnung und Aufhebung von Kindes- und Erwachsenenschutzmassnahmen.
 2
 
-NG 761.1
-NG 265.1
-15)
-SR 210
-13)
-14)
-
-14
-
-211.1
 Art. 36
 
 Verantwortlichkeit
@@ -830,6 +830,20 @@ Verfügungen der Kindes- und Erwachsenenschutzbehörde;
 Verfügungen des Präsidiums der Kindes- und Erwachsenenschutzbehörde.
 1
 
+NG 265.1
+SR 210
+16)
+SR 210
+17)
+NG 161.2
+18)
+SR 210
+14)
+15)
+
+14
+
+211.1
 3.4.3 Ambulante Massnahme, fürsorgerische Unterbringung
 Art. 38
 
@@ -862,18 +876,6 @@ Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der
 fürsorgerischen Unterbringung und die Entlassung zuständig.
 1
 
-SR 210
-NG 161.2
-18)
-SR 210
-19)
-SR 210
-16)
-17)
-
-15
-
-211.1
 Für die Dauer von höchstens sechs Wochen können gestützt auf
 Art. 429 Abs. 1 ZGB20) auch die zur selbständigen Berufsausübung im
 Kanton zugelassenen Ärztinnen und Ärzte sowie die Chefärztinnen und
@@ -901,6 +903,15 @@ Austritt aus der Einrichtung unter ärztlicher Aufsicht weiterhin medizinisch am
 Die Massnahme ist im Sinne von Art. 431 ZGB periodisch zu überprüfen. *
 3
 
+19)
+20)
+
+SR 210
+SR 210
+
+15
+
+211.1
 3.4.4 Kosten, Entschädigung
 Art. 41
 
@@ -919,13 +930,6 @@ Kosten des Verfahrens und der angeordneten Massnahmen wie insbesondere für: *
 5. * die Unterbringung in einer stationären Einrichtung.
 1
 
-20)
-
-SR 210
-
-16
-
-211.1
 Die Kostentragung von Erwachsenenschutzmassnahmen, die vom Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BetrG)21) erfasst sind, richtet sich nach der
 Betreuungsgesetzgebung. *
 2
@@ -950,8 +954,20 @@ angeordneten oder vereinbarten Kindesschutzmassnahmen wie insbesondere für: *
 2. * die Einsetzung von Vormundinnen und Vormunden beziehungsweise Beiständinnen oder Beiständen einschliesslich die Entschädigung für die Mandatsführung;
 3. * die Bericht- und Rechnungsabnahme;
 4. * die Durchführung ambulanter Massnahmen;
-5. * die Unterbringung in einer stationären Einrichtung.
 1
+
+21)
+22)
+
+NG 761.2
+NG 761.1
+
+16
+
+211.1
+5. *
+
+die Unterbringung in einer stationären Einrichtung.
 
 Die unterhaltspflichtigen Personen haben einen angemessenen Teil
 der Kosten ambulanter oder stationärer Massnahmen zu tragen. Der
@@ -964,18 +980,6 @@ Gemeinde beziehungsweise im Anwendungsbereich von Art. 28 SHG 24)
 beim Kanton geltend machen. *
 3
 
-NG 761.2
-NG 761.1
-23)
-NG 761.2
-24)
-NG 761.1
-21)
-22)
-
-17
-
-211.1
 Art. 43 *
 
 Unterstützungspflicht *
@@ -1016,6 +1020,16 @@ Abs. 1 ZGB25).
 Der Regierungsrat erlässt in einer Vollziehungsverordnung die Ausführungsbestimmungen gemäss Art. 404 Abs. 3 ZGB.
 2
 
+NG 761.2
+NG 761.1
+25)
+SR 210
+23)
+24)
+
+17
+
+211.1
 3.4.5 Vorsorgeauftrag *
 Art. 46
 
@@ -1040,13 +1054,6 @@ Zu hinterlegende Vorsorgeaufträge sind in einem verschlossenen und
 eindeutig bezeichneten Umschlag einzureichen.
 1
 
-25)
-
-SR 210
-
-18
-
-211.1
 2
 
 Jede Person hat einen separaten Vorsorgeauftrag zu hinterlegen.
@@ -1089,6 +1096,9 @@ Falls die Hinterlegungsstelle Kenntnis vom Wegzug einer auftraggebenden Person e
 gegen Zustellnachweis zu.
 2
 
+18
+
+211.1
 Kann eine neue Adresse nicht zweifelsfrei festgestellt werden, so ist
 der hinterlegte Vorsorgeauftrag während 10 Jahren ab dem Wegzugsdatum zu verwahren; nach Ablauf dieser Frist kann der hinterlegte Vorsorgeauftrag vernichtet werden.
 3
@@ -1107,13 +1117,6 @@ Gebühren
 
 Die Gebühren richten sich nach der Gebührengesetzgebung 26).
 
-26)
-
-NG 265.5
-
-19
-
-211.1
 Für die Errichtung eines Depots in der jeweiligen Wohnsitzgemeinde
 wird eine einmalige Gebühr erhoben.
 2
@@ -1136,6 +1139,13 @@ Gemeinderates und der Gemeindeschreiberin oder dem Gemeindeschreiber; die Aufgab
 durch Beschluss der Gemeindeversammlung einer Amtsstelle übertragen werden.
 2
 
+26)
+
+NG 265.5
+
+19
+
+211.1
 3.5.2 Erbrecht des Gemeinwesens
 Art. 66
 
@@ -1154,9 +1164,6 @@ Verfügungen von Todes wegen können bei der Wohnsitzgemeinde
 hinterlegt werden.
 1
 
-20
-
-211.1
 Die Verfahrensbestimmungen bezüglich der Hinterlegung von Vorsorgeaufträgen gemäss Art. 46 ff. sind mit folgenden Abweichungen sinngemäss anwendbar:
 1.
 mehrere verfügende Personen können Erbverträge nur gemeinsam einreichen und deren Herausgabe auch nur gemeinsam verlangen;
@@ -1194,6 +1201,13 @@ Das Kantonsgericht als Einzelgericht hat die von den Zeugen verfasste
 Urkunde der Wohnsitzgemeinde zur Aufbewahrung zu übergeben.
 2
 
+27)
+
+NG 265.5
+
+20
+
+211.1
 Benachrichtigen die beiden Zeugen das Kantonsgericht als Einzelgericht mündlich über ein Nottestament, ist darüber ein Protokoll aufzunehmen. Dieses ist der Wohnsitzgemeinde zur Aufbewahrung zu übergeben.
 3
 
@@ -1205,13 +1219,6 @@ Anzeige des Todesfalles
 Die Einwohnerkontrolle der Gemeinde leitet der kommunalen Teilungsbehörde jede Meldung eines Todesfalls ohne Verzug weiter.
 1
 
-27)
-
-NG 265.5
-
-21
-
-211.1
 Art. 70
 
 Inventaraufnahme
@@ -1255,6 +1262,9 @@ Bewilligt die Justiz- und Sicherheitsdirektion gestützt auf Art. 580 ZGB
 die Errichtung eines öffentlichen Inventars, ordnet die Abteilung für öffentliche Inventarisationen einen Rechnungsruf durch öffentliche Auskündung an. *
 1
 
+21
+
+211.1
 Der Rechnungsruf ist im Amtsblatt und nötigenfalls in weiteren Publikationsorganen zu veröffentlichen.
 2
 
@@ -1269,9 +1279,6 @@ Ist kein oder zu wenig Vermögen vorhanden, sind die Kosten von den
 Gesuchstellern solidarisch zu tragen.
 2
 
-22
-
-211.1
 3.5.6 Erbteilung
 Art. 76
 
@@ -1311,6 +1318,9 @@ Können sich die Erbinnen und Erben über den Anrechnungswert eines
 Grundstückes nicht verständigen, wird er durch das kantonale Steueramt bestimmt. *
 1
 
+22
+
+211.1
 Das Verfahren richtet sich nach den Bestimmungen der Steuerverordnung28) beziehungsweise des Bundesgesetzes über das bäuerliche Bodenrecht29). *
 2
 
@@ -1323,15 +1333,6 @@ Gegen Beschlüsse der kommunalen Teilungsbehörde kann binnen 20
 Tagen nach erfolgter Zustellung Einsprache erhoben werden.
 1
 
-28)
-29)
-
-NG 521.11
-SR 211.412.1
-
-23
-
-211.1
 3.6 Sachenrecht
 3.6.1 Bestandteil
 Art. 83
@@ -1365,6 +1366,15 @@ ausschliesslichen Verfügung zu.
 
 Privatrechte bleiben vorbehalten.
 
+28)
+29)
+
+NG 521.11
+SR 211.412.1
+
+23
+
+211.1
 Art. 83b *
 
 Übertrag auf Dritte
@@ -1392,9 +1402,6 @@ Verfahren
 Bewerberinnen und Bewerber um eine Verleihung haben bei der Direktion zuhanden des Regierungsrates ein Verleihungsgesuch einzureichen. *
 1
 
-24
-
-211.1
 Form und Inhalt des Gesuches und der Verleihungsurkunde ordnet der
 Landrat in einer Verordnung.
 2
@@ -1428,6 +1435,13 @@ einem solchen Gebiet kann binnen 20 Tagen nach erfolgter Zustellung
 beim Regierungsrat Einsprache erhoben werden. *
 2
 
+30)
+
+NG 611.1
+
+24
+
+211.1
 Die Zugehörigkeit eines Grundstückes zu einem solchen Gebiet ist im
 Grundbuch anzumerken.
 3
@@ -1454,15 +1468,6 @@ Bei Abgrabungen und Aufschüttungen gelten die Bestimmungen der
 Planungs- und Baugesetzgebung31). *
 1
 
-30)
-31)
-
-NG 611.1
-NG 611.1
-
-25
-
-211.1
 Bei der Anlage von Gruben zur Gewinnung von Steinen, Kies, Sand
 und anderen Materialien beträgt der Grenzabstand mindestens drei Meter.
 2
@@ -1499,6 +1504,13 @@ gezogen werden: 0.50 m;
 alle übrigen Bäume und Sträucher: 4 m.
 1
 
+31)
+
+NG 611.1
+
+25
+
+211.1
 2
 
 Vorbehalten bleiben die Bestimmungen gemäss Art. 95 und 96.
@@ -1521,9 +1533,6 @@ in den übrigen Fällen, namentlich gegenüber bestehendem Wald:
 1 m.
 2
 
-26
-
-211.1
 Art. 90
 
 Überragende Äste; Anries
@@ -1566,6 +1575,9 @@ Bei der Zuteilung der Einfriedungsstrecke ist nicht nur die Länge der
 Strecke, sondern auch der mit dem einen oder andern Streckenteil verbundene Aufwand zu berücksichtigen.
 2
 
+26
+
+211.1
 Ist die Einfriedung nur für einen Anstösser nötig, hat dieser sie allein
 zu erstellen und zu unterhalten.
 3
@@ -1587,13 +1599,6 @@ zu entschädigen.
 sind die Bestimmungen des Strassengesetzes32) massgebend.
 3
 
-32)
-
-NG 622.1
-
-27
-
-211.1
 Art. 94 *
 
 Grenzabstand
@@ -1626,6 +1631,15 @@ Grünhäge, die mehr als 1.50 m über das massgebende Terrain hinausragen, müss
 von der Grenze entfernt gehalten werden.
 3
 
+32)
+33)
+
+NG 622.1
+NG 611.1
+
+27
+
+211.1
 Art. 96
 
 Hecken
@@ -1648,13 +1662,6 @@ Für Einfriedungen darf entlang von öffentlichen Strassen kein Draht
 mit eisernen Spitzen, Stacheln oder dergleichen verwendet werden.
 1
 
-33)
-
-NG 611.1
-
-28
-
-211.1
 Entlang von öffentlichen Fusswegen und Kirchwegen darf eine Einfriedung nur derart angebracht werden, dass der Freiraum mindestens
 0.90 m beträgt; wird beidseits des Weges Draht mit eisernen Spitzen,
 Stacheln oder dergleichen verwendet, muss der Abstand vom Wegrand
@@ -1687,6 +1694,9 @@ Für den Schaden, der durch das Reisten verursacht wird, haftet der
 Berechtigte.
 2
 
+28
+
+211.1
 Art. 100
 
 Belasteter Grundeigentümer
@@ -1711,9 +1721,6 @@ Der Wegberechtigte kann vom Richter auch dann zu einer angemessenen Sicherheitsl
 solches nicht bestritten ist.
 3
 
-29
-
-211.1
 3.6.4.2 Die einzelnen kantonalen Wegrechte
 
 Art. 102
@@ -1741,6 +1748,9 @@ volle Entschädigung das Recht einräumen, eine Luftseilanlage oder
 eine Luftseilbahn zu errichten und zu betreiben.
 1
 
+29
+
+211.1
 Art. 104
 
 Winterweg
@@ -1779,9 +1789,6 @@ das Reistwegrecht nur bis zu dieser Strasse geltend gemacht werden;
 das Holz ist auf der Strasse abzuführen.
 4
 
-30
-
-211.1
 Art. 106
 
 2. vorübergehendes Holzablagerungsrecht
@@ -1810,6 +1817,9 @@ Viehfahrweg
 Das Recht des Viehfahrweges berechtigt, Vieh über den Weg zu treiben.
 1
 
+30
+
+211.1
 Art. 109
 
 Fussweg
@@ -1847,9 +1857,6 @@ die eine Breite von höchstens 2.50 m aufweisen, zu benutzen.
 Das öffentliche Fahrwegrecht beinhaltet auch das öffentliche Fusswegrecht sowie das Recht des Viehfahrweges gemäss Art. 110 und 108.
 2
 
-31
-
-211.1
 Art. 113
 1
 
@@ -1880,6 +1887,9 @@ Die Verpfändung von öffentlichem Grund und Boden, von Allmenden,
 Weiden und Wäldern, die sich im Eigentum von Gemeinden oder Korporationen befinden, ist nur mit Bewilligung des Regierungsrates gestattet.
 1
 
+31
+
+211.1
 Art. 117
 
 Gesetzliche Grundpfandrechte
@@ -1903,34 +1913,33 @@ Dauer von zwei Jahren seit ihrer Fälligkeit;
 6. * für die Betriebs- und Anschlussgebühren zugunsten der Inhaber
 von Wasserversorgungs- und Abwasseranlagen auf eine Dauer
 von zwei Jahren seit ihrer Fälligkeit;
-1
-
-34)
-
-NG 631.1
-
-32
-
-211.1
 7.
-8.
-
-9.
-
 für die Forderungen aus Bewilligungen und Verleihungen gemäss
 dem Bergregalgesetz35) auf eine Dauer von zwei Jahren seit ihrer
 Fälligkeit;
+8.
 für die gestützt auf die kantonale Gesetzgebung geschuldeten
 Beiträge an die Kosten der Erstellung, des Ausbaus und des
 Betriebs von Strassen, Bodenverbesserungen, Güterzusammenlegungen und Abwasserbeseitigungsanlagen auf die Dauer von
 zehn Jahren seit ihrer Fälligkeit;
+9.
 für die Kosten von im Vollstreckungsverfahren auf Anweisung der
 zuständigen Behörde des Kantons oder der Gemeinde ausgeführten Arbeiten.
+1
 
 Gelangen mehrere gesetzliche Grundpfandrechte zur Eintragung, haben sie, auch wenn sie von verschiedenem Datum sind, untereinander
 den gleichen Anspruch auf Befriedigung aus dem Pfand.
 2
 
+34)
+35)
+
+NG 631.1
+NG 852.1
+
+32
+
+211.1
 Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von
 über 1'000 Franken, die nicht binnen vier Monaten nach der Fälligkeit
 der zugrunde liegenden Forderung, spätestens jedoch binnen zweier
@@ -1961,13 +1970,6 @@ ohne Übertragung des Besitzes zu bestellen.
 
 Das Protokoll der Viehverpfändung wird vom Betreibungsamt geführt.
 
-35)
-
-NG 852.1
-
-33
-
-211.1
 Art. 122
 
 Pfandleihgewerbe
@@ -1979,6 +1981,9 @@ gemeinnützigen Gesellschaft die Bewilligung zu erteilen, das Pfandleihgewerbe z
 3.7 Heimatschutz
 Art. 123–124 * …
 
+33
+
+211.1
 4 Übergangsbestimmungen
 Art. 125
 
@@ -2015,9 +2020,6 @@ Beibehaltung der Güterverbindung gemäss Art. 9e des Schlusstitels des ZGB;
 Unterstellung unter den Güterstand der Errungenschaftsbeteiligung gemäss Art. 10b des Schlusstitels des ZGB.
 1
 
-34
-
-211.1
 Art. 128
 
 Bestehende Pflanzungen
@@ -2034,6 +2036,9 @@ Das kantonale Zivilstandsamt nimmt am 1. Oktober 2003 seinen
 Betrieb auf.
 1
 
+34
+
+211.1
 Bis zur Überführung in das kantonale Zivilstandsamt, längstens aber
 bis am 31. Dezember 2003, führen die Zivilstandsämter der Gemeinden
 ihre bisherige zivilstandsamtliche Tätigkeiten weiter.
@@ -2063,9 +2068,6 @@ vom 24. Oktober 2018
 Das kantonale Amtsnotariat übergibt die bei ihm hinterlegten Verfügungen von Todes wegen auf den Zeitpunkt des Inkrafttretens der Änderung vom 24. Oktober 2018 der jeweils zuständigen Wohnsitzgemeinde.
 1
 
-35
-
-211.1
 5 Schlussbestimmungen
 Art. 129
 
@@ -2075,6 +2077,9 @@ Art. 123 und 124 bleiben bis zu jenem Zeitpunkt in Kraft, bis neue gesetzliche B
 Bestimmungen über Reklamen in Kraft getreten sind.
 1
 
+35
+
+211.1
 Art. 130
 
 Flurgenossenschaften
@@ -2132,7 +2137,6 @@ A 1911, 129, NG 211.0; vom Bundesrat genehmigt am 26. Mai 1911 (Fassung per Ende
 36
 
 211.1
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -3866,10 +3870,19 @@ geändert
 
 A 2020, 327, 2029
 
+26.10.2022
+
+01.01.2023
+
+Art. 18 Abs. 2
+
+eingefügt
+
+2023-002
+
 41
 
 211.1
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -4254,6 +4267,16 @@ totalrevidiert
 
 A 2003, 825, 1221
 
+Art. 18 Abs. 2
+
+26.10.2022
+
+01.01.2023
+
+eingefügt
+
+2023-002
+
 Art. 18a
 
 25.06.2003
@@ -4614,16 +4637,6 @@ aufgehoben
 
 A 2020, 327, 2029
 
-Art. 30 Abs. 2, 9.
-
-12.02.2020
-
-01.02.2022
-
-aufgehoben
-
-A 2020, 327, 2029
-
 43
 
 211.1
@@ -4636,6 +4649,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 30 Abs. 2, 9.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
 
 Art. 30 Abs. 2, 10.
 
@@ -5007,16 +5030,6 @@ aufgehoben
 
 A 2020, 327, 2029
 
-Art. 43 Abs. 3
-
-12.02.2020
-
-01.02.2022
-
-aufgehoben
-
-A 2020, 327, 2029
-
 44
 
 211.1
@@ -5029,6 +5042,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 43 Abs. 3
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
 
 Titel 3.4.5
 
@@ -5400,16 +5423,6 @@ eingefügt
 
 A 1996, 550
 
-Art. 83f
-
-28.04.1996
-
-28.04.1996
-
-eingefügt
-
-A 1996, 550
-
 45
 
 211.1
@@ -5422,6 +5435,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 83f
+
+28.04.1996
+
+28.04.1996
+
+eingefügt
+
+A 1996, 550
 
 Art. 83f Abs. 2
 
