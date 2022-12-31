@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220201-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance<br>concernant les émoluments perçus <br>par l’Office fédéral de la sécurité alimentaire<br>et des affaires vétérinaires
 
-(Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)**[^1]**
+(Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)[^1]
 
-du 30 octobre 1985 (Etat le 1<sup>er</sup> février 2022)
+du 30 octobre 1985 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -169,9 +169,9 @@ Les débours ci-après sont facturés en plus des émoluments:
 - b. les débours pour matériel;
 - c. [^49] les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du 23 avril 2008 sur la protection des animaux[^50]).
 
-## Section 3a[^51] …
+## Section 3a …
 
-###### Art. 20a
+###### Art. 20a[^51]
 
 ## Section 4 …
 
@@ -179,19 +179,9 @@ Les débours ci-après sont facturés en plus des émoluments:
 
 ###### Art. 21a[^53]
 
-## Section 5[^54] Contrôle des produits immunologiques
+## Section 5 …
 
-###### Art. 22
-
-<sup>1</sup> Les émoluments pour l’examen et le contrôle des produits immunologiques au sens de la législation sur les produits thérapeutiques et de la législation sur les épizooties oscillent:
-
-|  | Fr. |
-|---|---|
-| a. dans le cas d’une demande de nouvelle autorisation d’un produit | entre 1500.– et 10 000.– |
-| b. dans le cas d’une demande de renouvellement périodique de l’autorisation ou d’une demande de modification d’une autorisation existante | entre 200.– et 3000.– |
-| c. dans le cas du contrôle d’un lot de production | entre 400.– et 3000.– |
-
-<sup>2</sup> Les débours pour l’acquisition et la détention d’animaux d’expérience sont facturés à part.
+###### Art. 22[^54]
 
 ## Section 6[^55] Laboratoires de diagnostic
 
@@ -336,7 +326,7 @@ Annexe
 [^51]: Introduite par l’annexe 3 ch. 5 de l’O du 1er mars 1995 sur l’hygiène des viandes (RO 1995 1666). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
 [^52]: Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
 [^53]: Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 1988 800). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1422).
+[^54]: Abrogé par l’annexe ch. 4 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
 [^55]: Nouvelle teneur par l’annexe ch. 3 de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4255).
 [^56]: Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
 [^57]: Introduite par l’annexe 3 ch. 5 de l’O du 1er mars 1995 sur l’hygiène des viandes, (RO 1995 1666). Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 24 janv. 2007 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er avr. 2007 (RO 2007 561).
