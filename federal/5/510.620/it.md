@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20221101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20221101-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° novembre 2022)
+del 21 maggio 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -733,7 +733,6 @@ Allegato 1
 | Catasto viticolo | RS *910.1* art. 61, 178 cpv. 5; RS *916.140* art. 4 | Cantoni [UFAG] |  |  | A | X | 151 |
 | Zone declive | RS *910.1* art. 178 cpv. 5 RS *910.13* art. 43 e 45 | UFAG |  |  | A | X | 152 |
 | Superfici agricole | RS *910.1* art. 178 cpv. 5; RS *910.13* art. 38, 45, 55, 56, 58–60, 63, 64, 113, all. 1–4; RS *910.91* art. 6, 9, 13, 14, 16, 24 | Cantoni [UFAG] |  |  | A | X | 153 |
-| Sorveglianza del territorio (organismi nocivi particolarmente pericolosi) | RS *916.20* art. 18 | Cantoni <br>[UFAG, UFAM] |  |  | A | X | 154 |
 | Margini statici della foresta | RS *921.0*art. 10 cpv. 2, 13 RS *921.01* art. 12*a* | Cantoni [UFAM] |  | X | A | X | 157 |
 | Linee di distanza dalla foresta | RS *921.0* art. 17 | Cantoni [UFAM] |  | X | A | X | 159 |
 | Riserve forestali | RS *921.0* art. 20 cpv. 4 RS *921.01* art. 41 | Cantoni [UFAM] |  | X | A | X | 160 |
@@ -800,6 +799,7 @@ Allegato 1
 | Posizione e perimetri di protezione degli impianti di trasporto in condotta nel settore delle opere militari | RS *746.12* art. 44, 45 | DDPS [UFE] |  |  | B |  | 224 |
 | Posizione e perimetri di protezione degli impianti di trasporto in condotta nel settore delle opere militari protette ai sensi della legge federale concernente la protezione delle opere militari | RS *510.518*art. 1 RS *746.12* art. 44, 45 | DDPS [UFE] |  |  | C |  | 225 |
 | Piano settoriale dei trasporti, parte Trasporto merci sotterraneo | RS *749.1* art. 7 RS *700.1* art. 14 segg. | UFT [ARE] |  |  | A | X | 226 |
+| Infrastrutture agricole | RS *913.1*art. 59 | Cantoni <br>[UFAG] |  |  | A | X | 227 |
 
 Allegato 2
 

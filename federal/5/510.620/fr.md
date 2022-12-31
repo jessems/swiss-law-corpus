@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20221101-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> novembre 2022)
+du 21 mai 2008 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -271,7 +271,7 @@ L’autorisation d’utilisation à des fins commerciales est délivrée si:
 - b. l’intéressé est enregistré;
 - c. l’intéressé a déclaré le but, l’intensité et la durée de l’utilisation;
 - d. l’émolument est fixé par une décision ou un contrat ou qu’il a été préalablement perçu;
-- e. les données de niveau B peuvent également être rendues accessibles aux tiers auxquels il est prévu des les transmettre.
+- e. les données de niveau B peuvent également être rendues accessibles aux tiers auxquels il est prévu de les transmettre.
 
 <sup>3</sup> L’autorisation peut être limitée dans le temps si l’utilisation de données ayant perdu de leur actualité fait courir des risques.
 
@@ -678,7 +678,7 @@ Annexe 1
 | Lieux des accidents de la circulation routière | RS 741.57 | OFROU |  |  | B |  | 95 |
 | Zones réservées des installations ferroviaires | RS *742.101*art. 18*n* | OFT |  | X | A | X | 96 |
 | Alignements des installations ferroviaires | RS *742.101*art. 18*q* | OFT |  | X | A | X | 97 |
-| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^30]*<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
+| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^30] *<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
 | Installations à câbles à concession fédérale | RS *743.011* art. 10 | OFT |  |  | A | X | 99 |
 | Restrictions pour la navigation intérieure | RS *747.201* art. 3 | Cantons [OFT] |  |  | A | X | 100 |
 | Plan sectoriel des transports Partie infrastructure des voies navigables | RS *747.219.1* art. 5 RS *700.1* art. 14 ss | OFT [ARE] |  |  | A | X | 101 |
@@ -729,7 +729,6 @@ Annexe 1
 | Cadastre viticole | RS *910.1*, art. 61, 178, al. 5 RS *916.140*, art. 4 | Cantons [OFAG] |  |  | A | X | 151 |
 | Terrains en pente | RS *910.1* art. 178, al. 5 RS *910.13* art. 43 et 45 | OFAG |  |  | A | X | 152 |
 | Surfaces agricoles cultivées | RS *910.1*, art. 178, al. 5 RS *910.13*, art. 38, 45, 55, 56, 58 à 60, 63, 64, 113, annexe 1 à 4 RS *910.91*, art. 6, 9, 13, 14, 16, 24 | Cantons [OFAG] |  |  | A | X | 153 |
-| Surveillance du territoire, organismes nuisibles particulièrement dangereux | RS *916.20* art. 18 | Cantons <br>[OFAG, OFEV] |  |  | A | X | 154 |
 | Limites forestières statiques | RS *921.0* art. 10, al. 2, et 13 RS *921.01*, art. 12*a* | Cantons [OFEV] |  | X | A | X | 157 |
 | Distances par rapport à la forêt | RS *921.0* art. 17 | Cantons [OFEV] |  | X | A | X | 159 |
 | Réserves forestières | RS *921.0* art. 20, al. 4 RS *921.01* art. 41 | Cantons [OFEV] |  | X | A | X | 160 |
@@ -796,6 +795,7 @@ Annexe 1
 | Emplacement et périmètres de protection des installations de transport par conduites – domaine des installations militaires | RS *746.12* art. 44, 45 | DDPS [OFEN] |  |  | B |  | 224 |
 | Emplacement et périmètres de protection des installations de transport par conduites – domaine des installations militaires protégées au sens de la loi fédérale concernant la protection des ouvrages militaires | RS *510.518*<br>art. 1 RS *746.12* <br>art. 44, 45 | DDPS [OFEN] |  |  | C |  | 225 |
 | Plan sectoriel des transports, partie Transport souterrain de marchandises | RS *749.1*, art. 7 RS *700.1*, art. 14 ss. | OFT [ARE] |  |  | A | X | 226 |
+| Infrastructures agricoles | RS *913.1**,* <br>art. 59 | Cantons [OFAG] |  |  | A | X | 227 |
 
 Annexe 2
 
