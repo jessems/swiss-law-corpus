@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219316/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den
 Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Juli 2022)
+Vom 12. Dezember 1995 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversi cherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton BaselStadt gemäss Anhang.
@@ -45,6 +45,15 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 Anhang 834.420
 
 Pflegeheimliste: RRB
+
+2)
+
+Schützengasse 60
+4125 Riehen
+
+60
+
+50
 
 Alterszentrum Alban-Breite
 
@@ -85,55 +94,46 @@ Hammerstrasse 88
 
 30
 
-11
-
 Nichttarifplätze
-
-56
-
-Entlastungsplätze
-
-66
-
-Suchtplätze
-
-Schützengasse 60
-4125 Riehen
-
-Psychiatrieplätze
 
 Adullam Pflegezentrum Riehen
 
-14
+Entlastungsplätze
+
+93
+
+Suchtplätze
 
 Plätze in Demenzabteilungen
 
-110
+133
 
-Plätze in psychogeriatrischen
-Pflegewohngruppen
-
-150
+Psychiatrieplätze
 
 psychogeriatrische Plätze
-
-allgemeine Pflegeheimplätze
 
 Mittlere Strasse 15
 4056 Basel
 
 Adresse
 
-Adullam Pflegezentrum Basel 1)
+allgemeine Pflegeheimplätze
 
-Pflegeheim
+11
 
 Plätze Total
+
+14
+
+Adullam Pflegezentrum Basel2)
+
+Pflegeheim
+1)
 
 Plätze in Pflegewohngruppen
 
 Anhang
-Liste der Pflegeheime für den Kanton Basel-Stadt 2022 (Stand 1. Juli 2022)
+Liste der Pflegeheime für den Kanton Basel-Stadt 2023 (Stand 1. Januar 2023)1
 
 15
 
@@ -143,9 +143,15 @@ Liste der Pflegeheime für den Kanton Basel-Stadt 2022 (Stand 1. Juli 2022)
 
 2
 
-1) Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
+Fassung vom 20. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
 
 1
+
+Anhang 834.420
+
+Bürgerspital Basel
+Alterszentrum am Bruderholz
 
 Bruderholzweg 21
 4053 Basel
@@ -205,14 +211,13 @@ Feierabendstrasse 1
 
 Nichttarifplätze
 
+Entlastungsplätze
+
 Suchtplätze
 
 Psychiatrieplätze
 
 Plätze in Demenzabteilungen
-
-Plätze in psychogeriatrischen
-Pflegewohngruppen
 
 psychogeriatrische Plätze
 
@@ -225,12 +230,6 @@ Plätze Total
 Adresse
 
 Pflegeheim
-Bürgerspital Basel
-Alterszentrum am Bruderholz
-
-Entlastungsplätze
-
-Anhang 834.420
 
 Pflegeheimliste: RRB
 
@@ -254,10 +253,7 @@ Pflegeheimliste: RRB
 
 2
 
-Plätze in Demenzabteilungen
-
-Plätze in psychogeriatrischen
-Pflegewohngruppen
+Anhang 834.420
 
 Stadionstrasse 17
 4052 Basel
@@ -277,7 +273,7 @@ Nonnenweg 3
 
 42
 
-3
+4
 
 Dandelion
 
@@ -296,7 +292,7 @@ Schützengasse 51
 
 10
 
-Dominikushaus
+Dominikushaus3)
 
 Albert Oeri-Strasse 7
 4125 Riehen
@@ -319,37 +315,43 @@ Psychiatrieplätze
 
 66
 
-psychogeriatrische Plätze
+Nichttarifplätze
+
+Plätze in Demenzabteilungen
 
 allgemeine Pflegeheimplätze
 
-Plätze in Pflegewohngruppen
-
-Plätze Total
 72
 
-Adresse
+psychogeriatrische Plätze
+
+Plätze Total
+
 Burgfelderstrasse 188
 4055 Basel
 
-Pflegeheim
+Adresse
+
 Casavita Kannenfeld
 
-Nichttarifplätze
+Pflegeheim
+3)
 
-Anhang 834.420
+Plätze in Pflegewohngruppen
 
 Pflegeheimliste: RRB
-
-1
 
 3
 
 4
 
+Der Umzug in den Neubau an der Immenbachstrasse 17 in Riehen erfolgt voraussichtlich im Sommer 2023.
+
 3
 
 Anhang 834.420
+
+81
 
 71
 
@@ -377,7 +379,7 @@ Rauracherstrasse 111
 
 4
 
-irides AG Pflegezentrum 2)
+irides AG Pflegezentrum4)
 
 Hohe Strasse 30
 4126 Bettingen
@@ -386,31 +388,26 @@ Hohe Strasse 30
 
 64
 
-2)
+4)
 
 Nichttarifplätze
-
-81
-
-Entlastungsplätze
 
 Brantgasse 5
 4057 Basel
 
-Suchtplätze
+Entlastungsplätze
 
 Gustav Benz-Haus
 
-Psychiatrieplätze
+Suchtplätze
 
 12
 
-Plätze in Demenzabteilungen
+Psychiatrieplätze
 
 73
 
-Plätze in psychogeriatrischen
-Pflegewohngruppen
+Plätze in Demenzabteilungen
 
 Plätze in Pflegewohngruppen
 
@@ -438,6 +435,10 @@ Pflegeheimliste: RRB
 Am eigentlichen Standort an der Kohlenbergstrasse 20 entsteht ein Neubau.
 
 4
+
+Anhang 834.420
+
+Ländli Basel
 
 St. Alban-Vorstadt 85
 4052 Basel
@@ -482,40 +483,39 @@ Erlenmattstrasse 7
 
 Nichttarifplätze
 
-Ländli Basel
+14
+
+Entlastungsplätze
+
+7
 
 Suchtplätze
 
 psychogeriatrische Plätze
-14
+
+99
 
 Psychiatrieplätze
 
 Plätze in Pflegewohngruppen
-7
+
+132
 
 Plätze in Demenzabteilungen
 
 allgemeine Pflegeheimplätze
-99
 
-Plätze in psychogeriatrischen
-Pflegewohngruppen
-
-Plätze Total
-132
-
-Adresse
 Mülhauserstrasse 35
 4056 Basel
 
-Pflegeheim
+Adresse
+
 Johanniter
 Alters- und Pflegeheim
 
-Entlastungsplätze
+Pflegeheim
 
-Anhang 834.420
+Plätze Total
 
 Pflegeheimliste: RRB
 
@@ -529,13 +529,13 @@ Pflegeheimliste: RRB
 
 24
 
-71
+72
 
 25
 
 11
 
-3
+2
 
 2
 
@@ -545,15 +545,12 @@ Anhang 834.420
 
 Plätze in Demenzabteilungen
 
-Plätze in psychogeriatrischen
-Pflegewohngruppen
-
 Chrischonarain 131
 4126 Bettingen
 
-36
+38
 
-34
+36
 
 2
 
@@ -640,16 +637,13 @@ Pflegeheimliste: RRB
 
 6
 
-Nichttarifplätze
+Entlastungsplätze
 
 Suchtplätze
 
 Psychiatrieplätze
 
 Plätze in Demenzabteilungen
-
-Plätze in psychogeriatrischen
-Pflegewohngruppen
 
 psychogeriatrische Plätze
 
@@ -663,7 +657,7 @@ Adresse
 
 Pflegeheim
 
-Entlastungsplätze
+Nichttarifplätze
 
 Anhang 834.420
 
@@ -750,13 +744,10 @@ Giornicostrasse 144
 40
 
 Total
-3014
-2214
+2993
+2193
 
-Plätze in psychogeriatrischen
-Pflegewohngruppen
 Plätze in Demenzabteilungen
-
 Psychiatrieplätze
 Suchtplätze
 Entlastungsplätze
@@ -773,12 +764,11 @@ Pflegeheim
 Pflegeheimliste: RRB
 Anhang 834.420
 
-189
-27
-169
-23
+196
+170
+43
 24
 36
-165
+164
 
 8
