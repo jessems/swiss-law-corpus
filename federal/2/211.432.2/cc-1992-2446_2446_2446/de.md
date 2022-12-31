@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446"
 title: "Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)"
 short: "VAV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20080701/de/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20080701-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die amtliche Vermessung
 
 (VAV)
 
-vom 18. November 1992 (Stand am 1. Juli 2008)
+vom 18. November 1992 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 48*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1], <br>Artikel 38 Absatz 1 des Schlusstitels des Zivilgesetzbuchs[^2] (ZGB) <br>und die Artikel 5 Absatz 2, 6 Absatz 1, 7, 9 Absatz 2, 12 Absatz 2, 14 Absatz 2, <br>29 Absatz 3, 31 Absatz 3, 32 Absatz 2, 33 Absatz 3 und 46 Absatz 4 <br>des Geoinformationsgesetzes vom 5. Oktober 2007[^3] (GeoIG),[^4]
+gestützt auf Artikel 48*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1], <br>Artikel 38 Absatz 1 des Schlusstitels des Zivilgesetzbuchs (ZGB)[^2] <br>und die Artikel 5 Absatz 2, 6 Absatz 1, 7, 9 Absatz 2, 12 Absatz 2, 14 Absatz 2, 29 Absatz 3, 31 Absatz 3, 32 Absatz 2, 33 Absatz 3, 38 Absatz 1<sup>quater</sup> und 46 Absatz 4 des Geoinformationsgesetzes vom 5. Oktober 2007[^3] (GeoIG),[^4]
 
 verordnet:
 
@@ -34,7 +34,7 @@ verordnet:
 
 ###### Art. 1a[^6] Verhältnis zum allgemeinen Geoinformationsrecht
 
-Soweit diese Verordnung keine besonderen Vorschriften enthält, gilt für die amtliche Vermessung die Geoinformationsverordnung vom 21. Mai 2008[^7].
+Soweit diese Verordnung keine besonderen Vorschriften enthält, gilt für die amtliche Vermessung die Geoinformationsverordnung vom 21. Mai 2008[^7] (GeoIV).
 
 ###### Art. 2[^8]
 
@@ -87,29 +87,29 @@ Der Objektkatalog umfasst die folgenden Informationsebenen:
 
 ###### Art. 6a[^19] Zuständigkeit des VBS
 
-<sup>1</sup> Das VBS bezeichnet den Objektkatalog und legt die zu erhebenden Daten, deren Genauigkeit und Zuverlässigkeit sowie die weiteren Anforderungen an sie fest. Es kann aus sachlich zwingenden Gründen von den Artikeln 3, 10 und 17 der Geoinformationsverordnung vom 21. Mai 2008[^20] abweichen.
+<sup>1</sup> Das VBS bezeichnet den Objektkatalog und legt die zu erhebenden Daten, deren Genauigkeit und Zuverlässigkeit sowie die weiteren Anforderungen an sie fest. Es kann aus sachlich zwingenden Gründen von den Artikeln 3, 10 und 17 GeoIV[^20] [^21] abweichen.
 
 <sup>2</sup> Es legt die amtliche Vermessungsschnittstelle (AVS) fest.
 
 <sup>3</sup> Es legt Inhalt, Nachführung und Verwaltung der aus den Daten der amtlichen Vermessung zu erstellenden Auszüge sowie der zu erstellenden technischen Dokumentation fest.
 
-###### Art. 6<sup>bis</sup>[^21]
+###### Art. 6<sup>bis</sup>[^22]
 
-###### Art. 7[^22] Plan für das Grundbuch
+###### Art. 7[^23] Plan für das Grundbuch
 
-<sup>1</sup> Der Plan für das Grundbuch ist ein aus den Daten der amtlichen Vermessung erstellter analoger oder digitaler graphischer Auszug, der als Bestandteil des Grundbuches die Liegenschaften sowie die flächenmässig ausgeschiedenen selbstständigen und dauernden Rechte und Bergwerke abgrenzt; ihm kommen die Rechtswirkungen von Eintragungen im Grundbuch zu.[^23]
+<sup>1</sup> Der Plan für das Grundbuch ist ein aus den Daten der amtlichen Vermessung erstellter analoger oder digitaler graphischer Auszug, der als Bestandteil des Grundbuches die Liegenschaften sowie die flächenmässig ausgeschiedenen selbstständigen und dauernden Rechte und Bergwerke abgrenzt; ihm kommen die Rechtswirkungen von Eintragungen im Grundbuch zu.[^24]
 
-<sup>2</sup> Im Plan für das Grundbuch dargestellt werden die Inhalte der Informationsebenen Fixpunkte, Bodenbedeckung, Einzelobjekte, Nomenklatur, Liegenschaften, Rohrleitungen, Hoheitsgrenzen, Gebäudeadressen und administrative Einteilungen.[^24]
+<sup>2</sup> Im Plan für das Grundbuch dargestellt werden die Inhalte der Informationsebenen Fixpunkte, Bodenbedeckung, Einzelobjekte, Nomenklatur, Liegenschaften, Rohrleitungen, Hoheitsgrenzen, Gebäudeadressen und administrative Einteilungen.[^25]
 
 <sup>3</sup> Die Kantone können vorschreiben, dass zusätzlich zu den Daten der amtlichen Vermessung auch Dienstbarkeitsgrenzen dargestellt werden, sofern diese lagemässig eindeutig definiert sind.
 
-<sup>4</sup> Die Eidgenössische Vermessungsdirektion definiert das Darstellungsmodell des Plans für das Grundbuch.[^25]
+<sup>4</sup> Die Eidgenössische Vermessungsdirektion definiert das Darstellungsmodell des Plans für das Grundbuch.[^26]
 
-###### Art. 8–9[^26]
+###### Art. 8–9[^27]
 
-###### Art. 10[^27] Kantonale Erweiterungen des Datenmodells des Bundes
+###### Art. 10[^28] Kantonale Erweiterungen des Datenmodells des Bundes
 
-Die Kantone können den durch das Bundesrecht vorgeschriebenen Inhalt der amtlichen Vermessung im Rahmen der vom VBS[^28] definierten Vorgaben erweitern und weitergehende Anforderungen an die Vermessung vorschreiben.
+Die Kantone können den durch das Bundesrecht vorgeschriebenen Inhalt der amtlichen Vermessung im Rahmen der vom VBS[^29] definierten Vorgaben erweitern und weitergehende Anforderungen an die Vermessung vorschreiben.
 
 # 3. Kapitel: Vermarkung
 
@@ -135,16 +135,16 @@ Die Kantone erlassen im Rahmen dieser Verordnung Vorschriften über die rechtsg�
 
 Die Kantone können bestimmen, dass die Grenzen gestützt auf Pläne, Luftbilder oder andere geeignete Grundlagen festgestellt werden:
 
-- a.[^29] in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster[^30], sowie in unproduktiven Gebieten;
+- a.[^30] in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster[^31], sowie in unproduktiven Gebieten;
 - b. bei einer Nachführung, wenn die betroffenen Grundeigentümer damit einverstanden sind.
 
-###### Art. 14[^31] Grenzverlauf
+###### Art. 14[^32] Grenzverlauf
 
 <sup>1</sup> Als Grenzlinie gilt die Gerade oder ein Kreisbogen zwischen zwei Grenzpunkten.
 
 <sup>2</sup> Bei der Ersterhebung, Erneuerung oder Nachführung der Informationsebene Liegenschaften ist ein einfacher Grenzverlauf anzustreben. Bestehende Grenzlinien sind nach Möglichkeit zu bereinigen.
 
-###### Art. 14a[^32] Behebung von Widersprüchen
+###### Art. 14a[^33] Behebung von Widersprüchen
 
 Widersprüche zwischen den Plänen der amtlichen Vermessung und der Wirklichkeit oder zwischen diesen Plänen werden von Amtes wegen behoben.
 
@@ -174,10 +174,10 @@ Die Grenzzeichen sind so anzubringen, dass die Grenzen im Feld dauernd erkennbar
 Die Kantone können weitere Ausnahmen vorsehen, so insbesondere:
 
 - a. in Gebieten, in denen Liegenschaften sowie flächenmässig ausgeschiedene selbständige und dauernde Rechte zusammengelegt werden müssten;
-- b.[^33] für Liegenschaften sowie flächenmässig ausgeschiedene selbständige und dauernde Rechte, auf denen die Grenzzeichen durch landwirtschaftliche Nutzung oder durch andere Einwirkungen dauernd gefährdet sind;
-- c.[^34] in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster, sowie in unproduktiven Gebieten.
+- b.[^34] für Liegenschaften sowie flächenmässig ausgeschiedene selbständige und dauernde Rechte, auf denen die Grenzzeichen durch landwirtschaftliche Nutzung oder durch andere Einwirkungen dauernd gefährdet sind;
+- c.[^35] in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster, sowie in unproduktiven Gebieten.
 
-# 4. Kapitel: Ersterhebung, Erneuerung und Nachführung
+# 4. Kapitel: Ersterhebung, Erneuerung, Nachführung und Pilotprojekte[^36]
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -191,13 +191,13 @@ Die Kantone können weitere Ausnahmen vorsehen, so insbesondere:
 
 ###### Art. 19 Verfahren
 
-Die Eidgenössische Vermessungsdirektion[^35] kann Weisungen über das Verfahren der Ersterhebung, Erneuerung und Nachführung erlassen.
+Die Eidgenössische Vermessungsdirektion[^37] kann Weisungen über das Verfahren der Ersterhebung, Erneuerung und Nachführung erlassen.
 
-###### Art. 20[^36] Geodätisches Bezugssystem
+###### Art. 20[^38] Geodätisches Bezugssystem
 
-Lage- und Höhenbezug der amtlichen Vermessung richten sich nach den Artikeln 4 und 5 der Geoinformationsverordnung vom 21. Mai 2008[^37].
+Lage- und Höhenbezug der amtlichen Vermessung richten sich nach den Artikeln 4 und 5 GeoIV[^39].
 
-###### Art. 21[^38] Zeitpunkt der Durchführung
+###### Art. 21[^40] Zeitpunkt der Durchführung
 
 <sup>1</sup> Die Eidgenössische Vermessungsdirektion und die zuständige Stelle des Kantons planen auf der Grundlage der Programmvereinbarung die Durchführung der amtlichen Vermessung.
 
@@ -213,7 +213,7 @@ Sämtliche Bestandteile der amtlichen Vermessung unterliegen der Nachführungspf
 
 ###### Art. 23 Laufende Nachführung
 
-<sup>1</sup> Die Bestandteile der amtlichen Vermessung, für deren Nachführung ein Meldewesen organisiert werden kann, sind innert eines Jahres nach Eintreten einer Veränderung nachzuführen.[^39]
+<sup>1</sup> Die Bestandteile der amtlichen Vermessung, für deren Nachführung ein Meldewesen organisiert werden kann, sind innert eines Jahres nach Eintreten einer Veränderung nachzuführen.[^41]
 
 <sup>2</sup> Die Kantone regeln das Meldewesen und legen die Nachführungsfristen fest.
 
@@ -223,11 +223,11 @@ Sämtliche Bestandteile der amtlichen Vermessung unterliegen der Nachführungspf
 
 <sup>2</sup> Jede periodische Nachführung hat sich jeweils über ein grösseres zusammenhängendes Gebiet zu erstrecken.
 
-<sup>3</sup> Der Nachführungszyklus richtet sich nach Möglichkeit nach jenem der Landesvermessung. Er darf zwölf Jahre nicht überschreiten.[^40]
+<sup>3</sup> Der Nachführungszyklus richtet sich nach Möglichkeit nach jenem der Landesvermessung. Er darf zwölf Jahre nicht überschreiten.[^42]
 
 ###### Art. 25 Nachführung und Grundbuch
 
-<sup>1</sup> Der Grundbuchverwalter darf die Teilung oder Vereinigung von Liegenschaften sowie flächenmässig ausgeschiedenen selbstständigen und dauernden Rechten im Grundbuch nur vornehmen, wenn die Mutationsurkunde vorgelegt wird, die von dem zuständigen im Register eingetragenen Ingenieur-Geometer oder der zuständigen im Register eingetragenen Ingenieur-Geometerin unterzeichnet ist.[^41]
+<sup>1</sup> Der Grundbuchverwalter darf die Teilung oder Vereinigung von Liegenschaften sowie flächenmässig ausgeschiedenen selbstständigen und dauernden Rechten im Grundbuch nur vornehmen, wenn die Mutationsurkunde vorgelegt wird, die von dem zuständigen im Register eingetragenen Ingenieur-Geometer oder der zuständigen im Register eingetragenen Ingenieur-Geometerin unterzeichnet ist.[^43]
 
 <sup>2</sup> Im Übrigen regeln die Kantone den Geschäftsverkehr zwischen amtlicher Vermessung und Grundbuch.
 
@@ -243,15 +243,15 @@ Sämtliche Bestandteile der amtlichen Vermessung unterliegen der Nachführungspf
 
 ###### Art. 27 Vorprüfung
 
-<sup>1</sup> Nach Abschluss der Verifikation prüft die Eidgenössische Vermessungsdirektion, ob die Anforderungen des Bundes erfüllt sind. Sie bezeichnet die einzureichenden Unterlagen.[^42]
+<sup>1</sup> Nach Abschluss der Verifikation prüft die Eidgenössische Vermessungsdirektion, ob die Anforderungen des Bundes erfüllt sind. Sie bezeichnet die einzureichenden Unterlagen.[^44]
 
 <sup>2</sup> Sie teilt das Prüfungsergebnis dem Kanton in einem Bericht mit und sichert die Abgeltung zu, falls aufgezeigte Mängel behoben werden.
 
 <sup>3</sup> Allfällige im Bericht aufgezeigte Mängel sind vor der öffentlichen Auflage zu beheben.
 
-<sup>4</sup> Auf die Vorprüfung kann im Einvernehmen zwischen Bund und Kanton verzichtet werden.[^43]
+<sup>4</sup> Auf die Vorprüfung kann im Einvernehmen zwischen Bund und Kanton verzichtet werden.[^45]
 
-###### Art. 28[^44] Öffentliche Auflage
+###### Art. 28[^46] Öffentliche Auflage
 
 <sup>1</sup> Nach Abschluss einer Ersterhebung oder Erneuerung der amtlichen Vermessung sowie nach Behebung von Widersprüchen nach Artikel 14*a*, bei denen Grundeigentümer in ihren dinglichen Rechten berührt sind, wird eine öffentliche Auflage mit Einspracheverfahren durchgeführt.
 
@@ -266,9 +266,9 @@ Die Kantone regeln das Verfahren unter Berücksichtigung der folgenden Grundsät
 - c. Grundeigentümer, deren Adresse bekannt ist, werden zusätzlich mit normaler Post über die Auflage und die ihnen zustehenden Rechtsmittel informiert.
 - d. Dem Grundeigentümer wird auf Verlangen eine Ausschnittskopie aus dem Plan für das Grundbuch zugestellt.
 - e. Gegen den Einspracheentscheid kann ein Rechtsmittel an eine kantonale Behörde erhoben werden; diese überprüft den Entscheid uneingeschränkt.
-- f. In letzter kantonaler Instanz ist ein Rechtsmittel an ein Gericht im Sinne von Artikel 75 Absatz 2 des Bundesgerichtsgesetzes vom 17. Juni 2005[^45] möglich.
+- f. In letzter kantonaler Instanz ist ein Rechtsmittel an ein Gericht im Sinne von Artikel 75 Absatz 2 des Bundesgerichtsgesetzes vom 17. Juni 2005[^47] möglich.
 
-###### Art. 29[^46] Genehmigung
+###### Art. 29[^48] Genehmigung
 
 <sup>1</sup>
 
@@ -276,20 +276,44 @@ Nach Abschluss der öffentlichen Auflage und nach erstinstanzlicher Erledigung d
 
 - a. die Daten den technischen und qualitativen Anforderungen des Bundesrechts entsprechen;
 - b. eine allfällige Vorprüfung grundsätzlich positiv ausgefallen ist; und
-- c. die bei einer Vorprüfung aufgezeigten Mängel behoben sind.[^47]
+- c. die bei einer Vorprüfung aufgezeigten Mängel behoben sind.[^49]
 
 <sup>2</sup> Mit der Genehmigung erlangt das Vermessungswerk die Beweiskraft öffentlicher Urkunden.
 
-###### Art. 30[^48] Anerkennung durch den Bund
+###### Art. 30[^50] Anerkennung durch den Bund
 
 Die Eidgenössische Vermessungsdirektion anerkennt das Vermessungswerk, wenn:
 
 - a. die Daten den technischen und qualitativen Anforderungen des Bundesrechts entsprechen; und
 - b. das Vermessungswerk vom Kanton genehmigt wurde.
 
-###### Art. 30<sup>bis</sup>[^49]
+###### Art. 30<sup>bis</sup>[^51]
 
-# 5. Kapitel:[^50] Verwaltung der amtlichen Vermessung
+## 5. Abschnitt:[^52] Pilotprojekte
+
+###### Art. 30a
+
+<sup>1</sup>
+
+Die Eidgenössische Vermessungsdirektion kann im Bereich der amtlichen Vermessung Pilotprojekte in einzelnen Kantonen oder für beschränkte geografische Gebiete bewilligen zur Erprobung und Entwicklung:
+
+- a. neuer Abläufe und Zuständigkeiten;
+- b. neuer Technologien;
+- c. neuer Inhalte, Geodaten- und Darstellungsmodelle.
+
+<sup>2</sup>
+
+Das VBS erlässt in Abstimmung mit den betroffenen Bundesstellen für das jeweilige Pilotprojekt in einer separaten Verordnung die Bestimmungen, die abweichen von:
+
+- a. dieser Verordnung;
+- b. der GeoIV[^53];
+- c. der Grundbuchverordnung vom 23. September 2011[^54];
+- d. der Verordnung vom 21. Mai 2008[^55] über die geografischen Namen;
+- e. der technischen Verordnung des EJPD und des VBS vom 28. Dezember 2012[^56] über das Grundbuch.
+
+<sup>3</sup> Pilotprojekte sind zu befristen und zu evaluieren.
+
+# 5. Kapitel:[^57] Verwaltung der amtlichen Vermessung
 
 ###### Art. 31 Unterhalt
 
@@ -297,13 +321,13 @@ Die Eidgenössische Vermessungsdirektion anerkennt das Vermessungswerk, wenn:
 
 <sup>2</sup> Das VBS regelt die technischen und organisatorischen Anforderungen an die Verwaltung, insbesondere an die Datensicherheit, Archivierung und Historisierung.
 
-###### Art. 32[^51]
+###### Art. 32[^58]
 
 ###### Art. 33
 
 Aufgehoben
 
-# 6. Kapitel:[^52] Zugang und Nutzung
+# 6. Kapitel:[^59] Zugang und Nutzung
 
 ###### Art. 34 Grundsatz
 
@@ -343,48 +367,48 @@ Bei der vertraglichen Regelung nach Artikel 14 Absatz 3 GeoIG werden für die Da
 
 ###### Art. 40 Fachstelle des Bundes
 
-<sup>1</sup> Die Eidgenössische Vermessungsdirektion ist die Fachstelle des Bundes. Sie untersteht der Leitung eines im Register eingetragenen Ingenieur-Geometers oder einer im Register eingetragenen Ingenieur-Geometerin.[^53]
+<sup>1</sup> Die Eidgenössische Vermessungsdirektion ist die Fachstelle des Bundes. Sie untersteht der Leitung eines im Register eingetragenen Ingenieur-Geometers oder einer im Register eingetragenen Ingenieur-Geometerin.[^60]
 
 <sup>2</sup> Ihr obliegen die Oberleitung und die Oberaufsicht über sämtliche Belange der amtlichen Vermessung.
 
-<sup>3</sup> Sie sorgt für die Umsetzung und den Vollzug der Vorschriften über die technischen und qualitativen Anforderungen an die amtliche Vermessung.[^54]
+<sup>3</sup> Sie sorgt für die Umsetzung und den Vollzug der Vorschriften über die technischen und qualitativen Anforderungen an die amtliche Vermessung.[^61]
 
-<sup>4</sup> Sie stellt ferner die Koordination zwischen der amtlichen Vermessung und anderen Vermessungsvorhaben des Bundes sicher, berät die Bundesstellen bei der Beschaffung der Daten der amtlichen Vermessung und vertritt dabei die Interessen des Bundes gegenüber den Kantonen und Dritten.[^55]
+<sup>4</sup> Sie stellt ferner die Koordination zwischen der amtlichen Vermessung und anderen Vermessungsvorhaben des Bundes sicher, berät die Bundesstellen bei der Beschaffung der Daten der amtlichen Vermessung und vertritt dabei die Interessen des Bundes gegenüber den Kantonen und Dritten.[^62]
 
-<sup>5</sup> In Zusammenarbeit mit den kantonalen Vermessungsaufsichten ist sie im Rahmen ihrer Aufgabe berechtigt, eine Datensammlung über die einzelnen Vermessungsarbeiten und die dafür verantwortlichen Unternehmer und Unternehmerinnen zu führen.[^56]
+<sup>5</sup> In Zusammenarbeit mit den kantonalen Vermessungsaufsichten ist sie im Rahmen ihrer Aufgabe berechtigt, eine Datensammlung über die einzelnen Vermessungsarbeiten und die dafür verantwortlichen Unternehmer und Unternehmerinnen zu führen.[^63]
 
 <sup>6</sup>
 
 Sie legt im Rahmen der Programmvereinbarungen fest:
 
 - a. welche Vermessungsarbeiten als besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse gelten;
-- b. welche Vermessungsarbeiten als periodische Nachführungen gelten.[^57]
+- b. welche Vermessungsarbeiten als periodische Nachführungen gelten.[^64]
 
-###### Art. 41[^58]
+###### Art. 41[^65]
 
 ## 2. Abschnitt: Kantonale Vermessungsaufsicht
 
 ###### Art. 42
 
-<sup>1</sup> Der Kanton bezeichnet die für die Aufsicht über die amtliche Vermessung zuständige Stelle (Vermessungsaufsicht). Sie steht unter der Leitung eines im Register eingetragenen Ingenieur-Geometers oder einer im Register eingetragenen Ingenieur-Geometerin.[^59]
+<sup>1</sup> Der Kanton bezeichnet die für die Aufsicht über die amtliche Vermessung zuständige Stelle (Vermessungsaufsicht). Sie steht unter der Leitung eines im Register eingetragenen Ingenieur-Geometers oder einer im Register eingetragenen Ingenieur-Geometerin.[^66]
 
-<sup>2</sup> Die Vermessungsaufsicht leitet, überwacht und verifiziert die Arbeiten der amtlichen Vermessung. Sie sorgt für die Koordination der amtlichen Vermessung mit anderen Vermessungsvorhaben und Geoinformationssystemen.[^60]
+<sup>2</sup> Die Vermessungsaufsicht leitet, überwacht und verifiziert die Arbeiten der amtlichen Vermessung. Sie sorgt für die Koordination der amtlichen Vermessung mit anderen Vermessungsvorhaben und Geoinformationssystemen.[^67]
 
 <sup>3</sup> Kann ein Kanton nach seinen tatsächlichen Verhältnissen die Aufgaben der Vermessungsaufsicht nicht wahrnehmen, so kann er sie gegen Ersatz der Kosten ganz oder teilweise der Eidgenössischen Vermessungsdirektion übertragen.
 
-###### Art. 42a[^61] Verwaltungsvereinbarung mit Liechtenstein
+###### Art. 42a[^68] Verwaltungsvereinbarung mit Liechtenstein
 
 Das VBS kann mit dem Fürstentum Liechtenstein einen kündbaren und befristeten völkerrechtlichen Vertrag über die vollständige oder teilweise Übertragung der liechtensteinischen Vermessungsaufsicht an die Eidgenössische Vermessungsdirektion abschliessen.
 
 ## 3. Abschnitt: Durchführung der amtlichen Vermessung
 
-###### Art. 43[^62] Zuständigkeit
+###### Art. 43[^69] Zuständigkeit
 
 <sup>1</sup> Der Kanton ist zuständig für die Durchführung der amtlichen Vermessung.
 
 <sup>2</sup> Er bezeichnet die Stelle, die für den originalen und massgeblichen Datenbestand der amtlichen Vermessung zuständig ist.
 
-###### Art. 44[^63] Berechtigung zur Ausführung der Arbeiten
+###### Art. 44[^70] Berechtigung zur Ausführung der Arbeiten
 
 <sup>1</sup> Die Kantone regeln die Ausführung der Arbeiten durch Ingenieur-Geometer und ‑Geometerinnen, die im Register eingetragen sind, und qualifizierte Vermessungsfachleute mittels Werkverträgen oder Dienstanweisungen. Vorbehalten bleibt Artikel 46.
 
@@ -395,7 +419,7 @@ Arbeiten im Bereich der Informationsebenen Fixpunkte, Liegenschaften, Nomenklatu
 - a. Gemeinden, andere öffentlich-rechtliche Körperschaften und juristische Personen des öffentlichen Rechts, wenn sie über eine eigene Dienststelle für Vermessung unter der Leitung eines Ingenieur-Geometers oder einer Ingenieur-Geometerin verfügen, der oder die im Register eingetragen ist;
 - b. Ingenieur-Geometer und -Geometerinnen, die im Register eingetragen sind.
 
-###### Art. 45[^64] Arbeitsvergabe
+###### Art. 45[^71] Arbeitsvergabe
 
 <sup>1</sup> Die Vergabe von Arbeiten wie der Vermarkung, Ersterhebung, Erneuerung, periodischen Nachführung und provisorischen Numerisierung erfolgt nach den für den Kanton massgeblichen Vorschriften über das öffentliche Beschaffungswesen.
 
@@ -403,17 +427,60 @@ Arbeiten im Bereich der Informationsebenen Fixpunkte, Liegenschaften, Nomenklatu
 
 ###### Art. 46 Arbeiten auf dem Bahngebiet
 
-<sup>1</sup> Eisenbahnunternehmungen, die dem Eisenbahngesetz vom 20. Dezember 1957[^65] unterstehen, sind berechtigt, im Einvernehmen mit der kantonalen Vermessungsaufsicht innerhalb des Bahngebietes bestimmte Arbeiten der amtlichen Vermessung selber auszuführen, sofern sie über eine eigene Dienststelle für Vermessung unter Leitung eines im Register eingetragenen Ingenieur-Geometers oder einer im Register eingetragenen Ingenieur-Geometerin verfügen.[^66]
+<sup>1</sup> Eisenbahnunternehmungen, die dem Eisenbahngesetz vom 20. Dezember 1957[^72] unterstehen, sind berechtigt, im Einvernehmen mit der kantonalen Vermessungsaufsicht innerhalb des Bahngebietes bestimmte Arbeiten der amtlichen Vermessung selber auszuführen, sofern sie über eine eigene Dienststelle für Vermessung unter Leitung eines im Register eingetragenen Ingenieur-Geometers oder einer im Register eingetragenen Ingenieur-Geometerin verfügen.[^73]
 
-<sup>2</sup> Bei der Projektierung von Ersterhebungen, Erneuerungen und Nachführungen im Bahngebiet sind die Bahnunternehmungen nach Absatz 1 anzuhören. Die von den Bahnunternehmungen nach den Grundsätzen und Anforderungen der amtlichen Vermessung erhobenen Daten der Informationsebenen Fixpunkte, Bodenbedeckung, Einzelobjekte und Höhen sind in die amtliche Vermessung aufzunehmen.[^67]
+<sup>2</sup> Bei der Projektierung von Ersterhebungen, Erneuerungen und Nachführungen im Bahngebiet sind die Bahnunternehmungen nach Absatz 1 anzuhören. Die von den Bahnunternehmungen nach den Grundsätzen und Anforderungen der amtlichen Vermessung erhobenen Daten der Informationsebenen Fixpunkte, Bodenbedeckung, Einzelobjekte und Höhen sind in die amtliche Vermessung aufzunehmen.[^74]
 
 <sup>3</sup> Die Kantone vereinbaren mit den Bahnunternehmungen die Entschädigung für Leistungen nach den Absätzen 1 und 2.
 
-# 8. Kapitel: Bundesabgeltungen und Restkosten
+# 8. Kapitel: Programmvereinbarungen, Bundesbeiträge und Restkosten[^75]
 
-## 1. Abschnitt: Bundesabgeltungen[^68]
+## 1. Abschnitt: Programmvereinbarungen[^76]
 
-###### Art. 47 Anrechenbare Kosten
+###### Art. 47[^77] Gegenstand und Dauer
+
+<sup>1</sup>
+
+Gegenstand der Programmvereinbarungen zwischen dem Bundesamt für Landestopografie und den Kantonen sind insbesondere:
+
+- a. die Leistungen des Kantons;
+- b. die Beitragsleistungen des Bundes;
+- c. das Controlling;
+- d. die Einzelheiten der Finanzaufsicht.
+
+<sup>2</sup> Die Dauer der Programmvereinbarung beträgt vier Jahre. Es können Teilziele für eine kürzere Dauer vereinbart werden.
+
+###### Art. 47a[^78] Berichterstattung und Kontrolle
+
+<sup>1</sup> Der Kanton erstattet dem Bundesamt für Landestopografie jährlich Bericht über die Verwendung der Beiträge.
+
+<sup>2</sup>
+
+Das Bundesamt für Landestopografie kontrolliert stichprobenweise:
+
+- a. die Ausführung einzelner Massnahmen gemäss den Programmzielen;
+- b. die Verwendung der ausgerichteten Beiträge.
+
+###### Art. 47b[^79] Mangelhafte Erfüllung
+
+<sup>1</sup>
+
+Das Bundesamt für Landestopografie hält die Tranchenzahlungen der Bundesbeiträge während der Programmdauer ganz oder teilweise zurück, wenn der Kanton:
+
+- a. seiner Berichterstattungspflicht (Art. 47*a* Abs. 1) nicht nachkommt;
+- b. eine erhebliche Störung seiner Leistung schuldhaft verursacht.
+
+<sup>2</sup> Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so verlangt das Bundesamt für Landestopografie vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
+
+<sup>3</sup> Bleibt die Leistung auch nach Ablauf dieser Frist mangelhaft, so fordert das Bundesamt für Landestopografie Zahlungen im Umfang des Mangels samt einem Zins von 5 Prozent zurück (Art. 28 Abs. 2 des Subventionsgesetzes vom 5. Oktober 1990[^80]).
+
+## 2. Abschnitt: Bundesbeiträge[^81]
+
+###### Art. 47c[^82] Bemessung des Bundesbeitrags
+
+Die Bemessung des Bundesbeitrags an die Finanzierung der amtlichen Vermessung richtet sich nach dem Anhang.
+
+###### Art. 47d[^83] Anrechenbare Kosten
 
 <sup>1</sup> Anrechenbar sind nur die Kosten, die bei der vorschriftsgemässen und wirtschaftlichen Erfüllung der Aufgabe entstanden sind.
 
@@ -421,32 +488,32 @@ Arbeiten im Bereich der Informationsebenen Fixpunkte, Liegenschaften, Nomenklatu
 
 Nicht anrechenbar sind namentlich:
 
-- a.[^69] die Kosten der laufenden Nachführung und der Verwaltung;
-- b.[^70] die aus kantonalen Erweiterungen entstehenden Kosten;
+- a. die Kosten der laufenden Nachführung und der Verwaltung;
+- b. die aus kantonalen Erweiterungen entstehenden Kosten;
 - c. die Kosten der kantonalen Vermessungsaufsicht;
 - d. die an kantonale und kommunale Organe für deren Mitwirkung bei der Vermarkung und Vermessung geleisteten Entschädigungen;
 - e. die Kosten der kantonalen Verifikation und der öffentlichen Auflage;
 - f. die Entschädigung für die bei Vermessungsarbeiten entstandenen Kulturschäden;
 - g. die Zinsen für Vorschüsse an Vermarkungs- und Vermessungsarbeiten;
-- h. die aus vertrags- oder vorschriftswidrigem Verhalten der Vertragsparteien entstehenden Mehrkosten.
-- i.[^71] das Festlegen der Gebäudeadressierung;
-- j.[^72] die Kosten der Behebung von Widersprüchen nach Artikel 14*a*.
+- h. die aus vertrags- oder vorschriftswidrigem Verhalten der Vertragsparteien entstehenden Mehrkosten;
+- i. das Festlegen der Gebäudeadressierung;
+- j. die Kosten der Behebung von Widersprüchen nach Artikel 14*a*.
 
-###### Art. 48 Berechnung der anrechenbaren Kosten
+###### Art. 48[^84] Berechnung der anrechenbaren Kosten
 
-<sup>1</sup> Bei Arbeiten, die im Submissionsverfahren vergeben werden, entspricht der festgelegte Preis unter Berücksichtigung von Artikel 47 den anrechenbaren Kosten.
+<sup>1</sup> Bei Arbeiten, die nach den Vorschriften des öffentlichen Beschaffungsrechts vergeben werden, entspricht der festgelegte Preis unter Berücksichtigung von Artikel 47*d* den anrechenbaren Kosten.
 
-<sup>2</sup> Für Arbeiten, die nicht im Submissionsverfahren vergeben werden, legt der Kanton die anrechenbare Entschädigung nach marktüblichen Ansätzen fest.[^73]
+<sup>2</sup> Für Arbeiten, die nicht nach den Vorschriften des öffentlichen Beschaffungsrechts vergeben werden, legt der Kanton die anrechenbare Entschädigung nach marktüblichen Ansätzen fest.
 
-<sup>3</sup> Die von den Kantonen festgelegten Entschädigungen im Sinne von Absatz 2 bedürfen der Genehmigung des Bundes.
+<sup>3</sup> Die von den Kantonen festgelegten Entschädigungen bedürfen der Genehmigung des Bundes.
 
-###### Art. 48a[^74] Pauschale Abgeltungen
+<sup>4</sup> In der Programmvereinbarung kann anstelle der anrechenbaren Kosten ein pauschaler Bundesbeitrag vereinbart werden.
 
-Bei der Vereinbarung von pauschalen Abgeltungen zwischen Bund und Kanton gelten die Grundsätze von Artikel 47 sinngemäss.
+###### Art. 48a[^85]
 
-## 2. Abschnitt: Restkosten
+## 3. Abschnitt:[^86] Restkosten
 
-###### Art. 49[^75]
+###### Art. 49[^87]
 
 Die Kantone legen fest, wer die nach Abzug der Bundesabgeltungen verbleibenden Kosten zu tragen hat.
 
@@ -458,10 +525,10 @@ Die Kantone legen fest, wer die nach Abzug der Bundesabgeltungen verbleibenden K
 
 Es werden aufgehoben:
 
-- 1. die Instruktion vom 10. Juni 1919[^76] für die Triangulation IV. Ordnung;
-- 2. die Instruktion vom 10. Juni 1919[^77] für die Vermarkung und die Parzellarvermessung;
-- 3. der Bundesratsbeschluss vom 6. Januar 1920[^78] über die Aufhebung des Bundesratsbeschlusses vom 17. November 1911 betreffend die Ausrichtung von Bundesbeiträgen an die Kosten der Versicherung von Polygonpunkten;
-- 4. die Verordnung vom 12. Mai 1971[^79] über die Grundbuchvermessung.
+- 1. die Instruktion vom 10. Juni 1919[^88] für die Triangulation IV. Ordnung;
+- 2. die Instruktion vom 10. Juni 1919[^89] für die Vermarkung und die Parzellarvermessung;
+- 3. der Bundesratsbeschluss vom 6. Januar 1920[^90] über die Aufhebung des Bundesratsbeschlusses vom 17. November 1911 betreffend die Ausrichtung von Bundesbeiträgen an die Kosten der Versicherung von Polygonpunkten;
+- 4. die Verordnung vom 12. Mai 1971[^91] über die Grundbuchvermessung.
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
@@ -473,9 +540,9 @@ Es werden aufgehoben:
 
 <sup>3</sup> Das VBS regelt, welche definitiv anerkannten Vermessungen, die nach den vor dem 10. Juni 1919 geltenden Vorschriften erstellt worden sind, durch eine Ersterhebung nach neuer Ordnung ersetzt werden müssen.
 
-<sup>4</sup> Bei definitiv anerkannten Vermessungen, deren Fixpunktnetz nicht im Landeskoordinatensystem erstellt wurde, gelten die Arbeiten zur Anpassung des Fixpunktnetzes an die neue Ordnung als Ersterhebung.[^80]
+<sup>4</sup> Bei definitiv anerkannten Vermessungen, deren Fixpunktnetz nicht im Landeskoordinatensystem erstellt wurde, gelten die Arbeiten zur Anpassung des Fixpunktnetzes an die neue Ordnung als Ersterhebung.[^92]
 
-<sup>5</sup> Die nach den Vorschriften dieser Verordnung anerkannten Vermessungen gelten als Vermessungen neuer Ordnung.[^81]
+<sup>5</sup> Die nach den Vorschriften dieser Verordnung anerkannten Vermessungen gelten als Vermessungen neuer Ordnung.[^93]
 
 ###### Art. 52 Erstvermessungen, Erneuerungen, in Ausführung stehende Vermessungen
 
@@ -489,9 +556,9 @@ Die kantonale Vermessungsaufsicht entscheidet im Einvernehmen mit der Eidgenöss
 
 ###### Art. 54 Weitergeltung alten Rechts
 
-Für Arbeiten, die aufgrund des kantonalen Entscheides gemäss den Artikeln 52 und 53 nach alter Ordnung durch- oder weitergeführt werden, gelten die Instruktion vom 10. Juni 1919[^82] für die Vermarkung und die Parzellarvermessung und die Verordnung vom 12. Mai 1971[^83] über die Grundbuchvermessung weiter.
+Für Arbeiten, die aufgrund des kantonalen Entscheides gemäss den Artikeln 52 und 53 nach alter Ordnung durch- oder weitergeführt werden, gelten die Instruktion vom 10. Juni 1919[^94] für die Vermarkung und die Parzellarvermessung und die Verordnung vom 12. Mai 1971[^95] über die Grundbuchvermessung weiter.
 
-###### Art. 55[^84] Übersichtsplan
+###### Art. 55[^96] Übersichtsplan
 
 <sup>1</sup> Die Kantone können bestimmen, dass Originalübersichtspläne oder Reproduktionen davon so lange erstellt werden dürfen, bis die für deren Ablösung erforderlichen Daten der amtlichen Vermessung zur Verfügung stehen.
 
@@ -501,7 +568,7 @@ Für Arbeiten, die aufgrund des kantonalen Entscheides gemäss den Artikeln 52 u
 
 ###### Art. 56 Besondere Massnahmen zur Erhaltung der Parzellarvermessungen
 
-<sup>1</sup> Unter besonderen Massnahmen zur Erhaltung der Parzellarvermessungen im Sinne von Artikel 5 Absatz 3 des Bundesbeschlusses vom 20. März 1992[^85] über die Abgeltung der amtlichen Vermessung wird die provisorische Numerisierung verstanden.[^86]
+<sup>1</sup> Unter besonderen Massnahmen zur Erhaltung der Parzellarvermessungen im Sinne von Artikel 5 Absatz 3 des Bundesbeschlusses vom 20. März 1992[^97] über die Abgeltung der amtlichen Vermessung wird die provisorische Numerisierung verstanden.[^98]
 
 <sup>2</sup> Als provisorische Numerisierung gilt die Überführung einer provisorisch oder definitiv anerkannten amtlichen Vermessung alter Ordnung in eine automationsgerechte Form, wenn dabei die Anforderungen an eine amtliche Vermessung neuer Ordnung nicht oder nur teilweise erfüllt werden.
 
@@ -509,7 +576,7 @@ Für Arbeiten, die aufgrund des kantonalen Entscheides gemäss den Artikeln 52 u
 
 <sup>4</sup> Das VBS legt die Anforderungen an die provisorische Numerisierung fest.
 
-###### Art. 57[^87] Übergangsbestimmungen zur Änderung vom 21. Mai 2008
+###### Art. 57[^99] Übergangsbestimmungen zur Änderung vom 21. Mai 2008
 
 <sup>1</sup> Bis zum Inkrafttreten des Vertrags nach Artikel 14 Absatz 3 GeoIG dürfen für Datenbezüge der Bundesbehörden aus der amtlichen Vermessung nur der zeitliche Aufwand und die auftragsbedingten Kosten berücksichtigt werden.
 
@@ -521,12 +588,34 @@ Für Arbeiten, die aufgrund des kantonalen Entscheides gemäss den Artikeln 52 u
 
 Diese Verordnung tritt am 1. Januar 1993 in Kraft.
 
+Anhang
+
+(Art. 47*c*)
+
+# Bemessung des Bundesbeitrags
+
+Für die Bemessung des Bundesbeitrags an die Finanzierung von Vorhaben der Kantone nach Artikel 47*c* sind die folgenden Prozentwerte massgeblich; diese bezeichnen den Anteil an den anrechenbaren Kosten nach den Artikeln 47*d* und 48:
+
+1. Ersterhebung:a. für überbaute Gebiete und Bauzonen (Zone I): 15 Prozent;b. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss landwirtschaftlichem Produktionskataster (Zone II): 30 Prozent;c. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster (Zone III): 45 Prozent.
+
+2. NeuerhebungWird eine Vermessung ersetzt, die gemäss den vor dem 10. Juni 1919 geltenden Vorschriften erstellt worden ist, so gelten die Werte nach Ziffer 1.
+
+3. Erneuerung:a. für überbaute Gebiete und Bauzonen (Zone I): 15 Prozent;b. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss landwirtschaftlichem Produktionskataster (Zone II): 20 Prozent;c. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster (Zone III): 35 Prozent;d. bei Gesamtmeliorationen und Landumlegungen in der Land- und Forstwirtschaft, sofern der Bund dafür nicht gestützt auf andere Rechtsgrundlagen Abgeltungen leistet und sofern diese Kosten nicht zulasten Dritter gehen: 25 Prozent.
+
+4. VermarkungVermarkung der Hoheits- und Eigentumsgrenzen für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster (Zone III), sofern der Kanton einen angemessenen Kostenanteil übernimmt: 25 Prozent.
+
+5. Massnahmen infolge von NaturereignissenFür Massnahmen, die infolge von Naturereignissen oder infolge dauernder Bodenverschiebungen vorgenommen werden und einer Ersterhebung gleichkommen, werden die Ansätze für die Ersterhebung und Vermarkung angewendet.
+
+6. Besondere Anpassungen und periodische Nachführung:a. für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse, sofern der Kanton nachweist, dass die Finanzierung sichergestellt ist: 60 Prozent;b. von den Kosten der periodischen Nachführung, die nicht der Verursacher trägt und deren Finanzierung laut Auskunft des Kantons nachweislich sichergestellt ist, pro Periode nach Artikel 24 Absatz 3: 60 Prozent.
+
+7. PilotprojekteInnovative Pilotprojekte zur Weiterentwicklung der amtlichen Vermessung und zur Erprobung neuer Technologien: 50–90 Prozent, bemessen nach dem Innovationsgehalt und dem Interesse des Bundes.
+
 [^1]: SR 172.010
 [^2]: SR 210
 [^3]: SR 510.62
-[^4]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^4]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
 [^5]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^6]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^6]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2745). Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
 [^7]: SR 510.620
 [^8]: SR 510.62 Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
 [^9]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
@@ -540,71 +629,83 @@ Diese Verordnung tritt am 1. Januar 1993 in Kraft.
 [^17]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^18]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^19]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^20]: SR 510.620
-[^21]: Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 507). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
-[^22]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^23]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^20]: Ausdruck gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^21]: SR 510.620
+[^22]: Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 507). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
+[^23]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
 [^24]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^25]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^26]: Aufgehoben durch Ziff. I der V vom 7. März 2003, mit Wirkung seit 1. April 2003 (AS 2003 507).
-[^27]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^28]: Ausdruck gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^29]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^30]: SR 912.1
-[^31]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^32]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^33]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^26]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^27]: Aufgehoben durch Ziff. I der V vom 7. März 2003, mit Wirkung seit 1. April 2003 (AS 2003 507).
+[^28]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^29]: Ausdruck gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^30]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^31]: SR 912.1
+[^32]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^33]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^34]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^35]: Ausdruck gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^36]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^37]: SR 510.620
+[^35]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^36]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^37]: Ausdruck gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^38]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^39]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^39]: SR 510.620
 [^40]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^41]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^42]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^43]: Eingefügt durch Ziff. I der V vom 28. Jan. 1998 (AS 1998 270). Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^44]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^45]: SR 173.110
-[^46]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^47]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^48]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^49]: Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 507). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
+[^42]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^43]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^44]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^45]: Eingefügt durch Ziff. I der V vom 28. Jan. 1998 (AS 1998 270). Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^46]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^47]: SR 173.110
+[^48]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^49]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^50]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^51]: Aufgehoben durch Ziff. I der V vom 7. März 2003, mit Wirkung seit 1. April 2003 (AS 2003 507).
-[^52]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^53]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^54]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^55]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^56]: Eingefügt durch Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^57]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^58]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
+[^51]: Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 507). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
+[^52]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^53]: SR 510.620
+[^54]: SR 211.432.1
+[^55]: SR 510.625
+[^56]: SR 211.432.11
+[^57]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^58]: Aufgehoben durch Ziff. I der V vom 7. März 2003, mit Wirkung seit 1. April 2003 (AS 2003 507).
 [^59]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^60]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^61]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^62]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^63]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^64]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^65]: SR 742.101
+[^61]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^62]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^63]: Eingefügt durch Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^64]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^65]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
 [^66]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^67]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^68]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^67]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^68]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^69]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^70]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^71]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^72]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^70]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^71]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^72]: SR 742.101
 [^73]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^74]: Ursprünglich Art. 48bis. Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 507).
-[^75]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^76]: [BS 2 568]
-[^77]: [BS 2 592; AS 1980 106]
-[^78]: [BS 2 658]
-[^79]: [AS 1971 704, 1991 370 Anhang Ziff. 2]
-[^80]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^81]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^82]: [BS 2 592; AS 1980 106]
-[^83]: [AS 1971 704, 1991 370 Anhang Ziff. 2]
-[^84]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^85]: [AS 1992 2461, 1994 1612. AS 2007 5819 Art. 6]. Siehe heute: die V der BVers vom 6. Okt. 2006 über die Finanzierung der amtlichen Vermessung (SR 211.432.27).
-[^86]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^87]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^74]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^75]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^76]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^77]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^78]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^79]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^80]: SR 616.1
+[^81]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^82]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^83]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^84]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 764).
+[^85]: Ursprünglich Art. 48bis. Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 507). Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 764).
+[^86]: Ursprünglich 2. Abschn.
+[^87]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^88]: [BS 2 568]
+[^89]: [BS 2 592; AS 1980 106]
+[^90]: [BS 2 658]
+[^91]: [AS 1971 704, 1991 370 Anhang Ziff. 2]
+[^92]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^93]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^94]: [BS 2 592; AS 1980 106]
+[^95]: [AS 1971 704; 1991 370 Anhang Ziff. 2]
+[^96]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^97]: [AS 1992 2461, 1994 1612. AS 2007 5819 Art. 6]. Siehe heute: die V der BVers vom 6. Okt. 2006 über die Finanzierung der amtlichen Vermessung (SR 211.432.27).
+[^98]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^99]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
