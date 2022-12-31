@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215422/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und
 Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)
-vom 30.06.2021 (Stand 01.05.2022)
+vom 30.06.2021 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
@@ -46,16 +46,14 @@ Heilmittel,
 Betäubungsmittel.
 2
 Sie entscheidet in allen Fällen, für die nicht der Grosse Rat, der Regierungsrat oder eine andere Behörde zuständig ist.
-3
-
 Sie besorgt in ihrem Geschäftsbereich den Verkehr mit den Bundesbehörden
 und ist verantwortlich für die interkantonale und, soweit die kantonale Zuständigkeit gegeben ist, internationale Zusammenarbeit.
-
-1)
+3
 
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 21-057
+1)
 
 152.221.121
 
@@ -91,9 +89,8 @@ Kommissionen
 1
 Der Direktion sind folgende, durch besondere Gesetzgebung eingesetzte
 ständige Kommissionen zugeordnet:
-a
-Fachkommission natürliche Heilmethoden,
-b* …
+a–b *
+…
 c
 Kantonale Kommission für den schulärztlichen Dienst,
 d
@@ -105,16 +102,13 @@ g
 Kantonale Kommission für die Integration der ausländischen Bevölkerung,
 h
 Beirat für medizinische Innovationen,
-i
-Kommission Psychiatrie,
-k
-Sanitätskollegium.
+i * Kommission Psychiatrie.
+k* …
 2
 Der Regierungsrat und die Direktion können nichtständige beratende Kommissionen einsetzen.
-3
-
 Bei der Besetzung der Kommissionen ist darauf zu achten, dass Frauen und
 Männer angemessen vertreten sind.
+3
 
 1)
 
@@ -162,9 +156,8 @@ Stellen zusammen.
 2
 
 Sie umschreiben die Organisation ihrer Organisationseinheit in einem Reglement und legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest.
-3
-
 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen, Unterabteilungen und Dienststellen.
+3
 
 152.221.121
 
@@ -497,10 +490,10 @@ BSG 152.042
 
 10
 
-2
-
 Die Kantonsärztin oder der Kantonsarzt muss über ein eidgenössisches oder
 ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)1) und einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare Weiterbildung verfügen.
+2
+
 3
 
 Die Kantonsapothekerin oder der Kantonsapotheker muss über ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Apothekerin oder Apotheker nach dem MedBG verfügen.
@@ -568,8 +561,6 @@ u
 
 v
 
-1)
-
 152.221.121
 Verordnung vom 20. August 2014 über die Kantonale Ethikkommission für
 die Forschung (KEKV)1),
@@ -616,6 +607,7 @@ BSG 820.131
 BSG 842.111.5
 13)
 BSG 860.111
+1)
 2)
 
 152.221.121
@@ -629,15 +621,15 @@ z
 Verordnung vom 18. September 1996 über die Betreuung und Pflege von
 Personen in Heimen und privaten Haushalten (Heimverordnung, HEV) 14),
 Verordnung vom 8. Februar 2006 über die kantonalen pädagogischen und
-sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion (PSIV)4),
+sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion (PSIV)8),
 Regierungsratsbeschluss vom 10. Dezember 2003 betreffend den Beitritt
-des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)5),
-Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV) 6).
+des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)9),
+Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV) 10).
 
 Art. 15
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)7) wird aufgehoben.
+Die Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)11) wird aufgehoben.
 Art. 16
 Inkrafttreten
 1
@@ -654,35 +646,33 @@ Art. T1-2 * Anwendbares Recht
 Die Änderungen von Artikel 3 Absatz 2, 4 Absatz 1 Buchstabe b, 5 Absatz 3,
 7 Absatz 1 Buchstaben b, f und p, 8 Absatz 1 Buchstabe a, 10 Absatz 3, 12 so wie 13 Absatz 1 Buchstaben e und f sind ab dem 1. Januar 2023 anwendbar.
 
-14)
-4)
-5)
-6)
-7)
-
 BSG 862.51
 BSG 862.61
+9)
 BSG 862.71
+10)
 BSG 916.51
+11)
 BSG 152.221.121
+14)
+8)
 
 13
 
 152.221.121
 
-2
-
 Die Bestimmungen der Verordnung vom 8. Februar 2006 über die kantonalen
 pädagogischen und sozialpädagogischen Institutionen der Gesundheits-,
-Sozial- und Integrationsdirektion (PSIV)4) bleiben, mit Ausnahme von Artikel 13,
+Sozial- und Integrationsdirektion (PSIV)1) bleiben, mit Ausnahme von Artikel 13,
 bis am 31. Dezember 2022 anwendbar. Die zuständigen Stellen der Gesundheits-, Sozial- und Integrationsdirektion und die Heimkommissionen holen die
 Zustimmung der zuständigen Stellen der Direktion für Inneres und Justiz bzw.
 der Bildungs- und Kulturdirektion ein für Entscheide, die über das Jahr 2022
 hinauswirken.
+2
 
 Bern, 30. Juni 2021
 
-4)
+1)
 
 BSG 862.61
 
@@ -721,6 +711,9 @@ Beschluss
 06.04.2022
 06.04.2022
 06.04.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
 Inkrafttreten
 01.08.2021
@@ -748,6 +741,9 @@ Inkrafttreten
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -775,6 +771,9 @@ Titel T1
 Art. T1-1
 Art. T1-2
 Anhang 1
+Art. 4 Abs. 1, a
+Art. 4 Abs. 1, i
+Art. 4 Abs. 1, k
 
 Änderung
 Erstfassung
@@ -802,6 +801,9 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
+aufgehoben
+geändert
+aufgehoben
 
 BAG-Fundstelle
 21-057
@@ -829,6 +831,9 @@ BAG-Fundstelle
 22-037
 22-037
 22-037
+22-105
+22-105
+22-105
 
 15
 
@@ -840,8 +845,11 @@ Erlass
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 4 Abs. 1, a
 Art. 4 Abs. 1, b
 Art. 4 Abs. 1, f
+Art. 4 Abs. 1, i
+Art. 4 Abs. 1, k
 Art. 5 Abs. 3
 Art. 7 Abs. 1, b
 Art. 7 Abs. 1, e
@@ -867,8 +875,11 @@ Beschluss
 06.04.2022
 06.04.2022
 06.04.2022
+23.11.2022
 06.04.2022
 17.11.2021
+23.11.2022
+23.11.2022
 06.04.2022
 06.04.2022
 06.04.2022
@@ -894,8 +905,11 @@ Inkrafttreten
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
 01.05.2022
 01.01.2022
+01.01.2023
+01.01.2023
 01.05.2022
 01.05.2022
 01.05.2022
@@ -922,7 +936,10 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -948,8 +965,11 @@ BAG-Fundstelle
 22-037
 22-037
 22-037
+22-105
 22-037
 21-107
+22-105
+22-105
 22-037
 22-037
 22-037
