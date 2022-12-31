@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/218383/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
 
-rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression à froid (RCEPF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Règlement relatif à la
 compensation des effets de la
@@ -34,9 +34,9 @@ Chapitre I
 
 Adaptation au renchérissement
 
-Art. 1(1)
+Art. 1(2)
 Indice de renchérissement
-L'indice de renchérissement est, pour la période fiscale 2022 (année t), de 104,1.
+L'indice de renchérissement est, pour la période fiscale 2023 (année t), de 106,2.
 Art. 2
 Adaptation des montants légaux et des barèmes
 1 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence.
@@ -76,7 +76,7 @@ a) 3 348 francs pour les époux vivant en ménage commun, respectivement 2 232 f
 célibataire, veuf, divorcé, séparé de corps ou de fait.
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression à froid (RCEPF)
 Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire,
 veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de
 prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle
@@ -126,7 +126,7 @@ l'assurance-invalidité (art. 40 de la loi)
 1 La déduction pour bénéficiaires de rentes de l'assurance-vieillesse et survivants ou de l'assurance-invalidité
 prévue à l'article 40 de la loi est adaptée selon les alinéas suivants.
 Déduction selon l'article 40, alinéa 1, de la loi
-2 Pour les époux vivant en ménage commun visés à l'article 40, alinéa 1, 1 re et 2e phrases, de la loi, le montant
+2 Pour les époux vivant en ménage commun visés à l'article 40, alinéa 1, 1re et 2e phrases, de la loi, le montant
 maximal de la déduction s'élève, respectivement, à 10 146 francs ou 11 668 francs. La déduction est octroyée
 pour autant que le revenu net avant la déduction prévue à l'article 37 de la loi n'excède pas 93 341 francs, et
 décroît comme suit :
@@ -162,7 +162,7 @@ rentiers)
 9 334 fr.
 Source SILGENEVE PUBLIC, 2
 
-rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression à froid (RCEPF)
 66 151 fr.
 
 à
@@ -263,9 +263,9 @@ artisanale ou industrielle, prévu à l'article 58, alinéa 2, de la loi s'élè
 
 Chapitre III
 
-(1)
+(2)
 
-Barèmes indexés pour l'année fiscale 2022
+Barèmes indexés pour l'année fiscale 2023
 
 Art. 16
 Taux de l'impôt sur le revenu (art. 41 de la loi)
@@ -279,143 +279,143 @@ la tranche
 
 à
 
-17 697 fr.
+18 054 fr.
 
 0,00%
 
-17 698 fr.
+18 055 fr.
 
 à
 
-21 322 fr.
+21 752 fr.
 
 8,00%
 
-21 323 fr.
+21 753 fr.
 
 à
 
-23 454 fr.
+23 928 fr.
 
 9,00%
 
-23 455 fr.
+23 929 fr.
 
 à
 
-25 586 fr.
+26 102 fr.
 
 10,00%
 
-25 587 fr.
+26 103 fr.
 
 à
 
-27 719 fr.
+28 278 fr.
 
 11,00%
 
-27 720 fr.
+28 279 fr.
 
 à
 
-33 049 fr.
+33 716 fr.
 
 12,00%
 
-33 050 fr.
+33 717 fr.
 
 à
 
-37 313 fr.
+38 066 fr.
 
 13,00%
 
-37 314 fr.
+38 067 fr.
 
 à
 
-41 578 fr.
+42 417 fr.
 
 14,00%
 
-41 579 fr.
+42 418 fr.
 
 à
 
-45 842 fr.
+46 767 fr.
 
 14,50%
 
-45 843 fr.
+46 768 fr.
 
 à
 
-73 561 fr.
+75 045 fr.
 
 15,00%
 
-73 562 fr.
+75 046 fr.
 
 à
 
-120 470 fr.
+122 900 fr.
 
 15,50%
 
-120 471 fr.
+122 901 fr.
 
 à
 
-162 047 fr.
+165 316 fr.
 
 16,00%
 Source SILGENEVE PUBLIC, 3
 
-rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
-162 048 fr.
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression à froid (RCEPF)
+165 317 fr.
 
 à
 
-183 370 fr.
+187 069 fr.
 
 16,50%
 
-183 371 fr.
+187 070 fr.
 
 à
 
-262 261 fr.
+267 552 fr.
 
 17,00%
 
-262 262 fr.
+267 553 fr.
 
 à
 
-279 319 fr.
+284 953 fr.
 
 17,50%
 
-279 320 fr.
+284 954 fr.
 
 à
 
-393 392 fr.
+401 328 fr.
 
 18,00%
 
-393 393 fr.
+401 329 fr.
 
 à
 
-616 206 fr.
+628 637 fr.
 
 18,50%
 
-Plus de 616 206 fr.
+Plus de 628 637 fr.
 
-19,00%(1)
+19,00%(2)
 
 Art. 17
 Taux de l'impôt sur la fortune (art. 59 de la loi)
@@ -434,113 +434,115 @@ Impôt total
 
 à
 
-112 354 fr.
+114 621 fr.
 
 1,75‰
 
-196,60 fr.
+200,60 fr.
 
-196,60 fr.
+200,60 fr.
 
-112 355 fr.
+114 622 fr.
 
 à
 
-224 707 fr.
+229 240 fr.
 
 2,25‰
 
-252,80 fr.
+257,90 fr.
 
-449,40 fr.
+458,50 fr.
 
-224 708 fr.
+229 241 fr.
 
 à
 
-337 061 fr.
+343 861 fr.
 
 2,75‰
 
-308,95 fr.
+315,20 fr.
 
-758,35 fr.
+773,70 fr.
 
-337 062 fr.
+343 862 fr.
 
 à
 
-449 415 fr.
+458 481 fr.
 
 3,00‰
 
-337,05 fr.
+343,85 fr.
 
-1 095,40 fr.
+1 117,55 fr.
 
-449 416 fr.
+458 482 fr.
 
 à
 
-674 123 fr.
+687 722 fr.
 
 3,25‰
 
-730,30 fr.
+745,05 fr.
 
-1 825,70 fr.
+1 862,60 fr.
 
-674 124 fr.
+687 723 fr.
 
 à
 
-898 830 fr.
+916 962 fr.
 
 3,50‰
 
-786,45 fr.
+802,35 fr.
 
-2 612,15 fr.
+2 664,95 fr.
 
-898 831 fr.
+916 963 fr.
 
 à
 
-1 123 537 fr.
+1 146 202 fr.
 
 3,75‰
 
-842,65 fr.
+859,65 fr.
 
-3 454,80 fr.
+3 524,60 fr.
 
-1 123 538 fr.
+1 146 203 fr.
 
 à
 
-1 348 245 fr.
+1 375 443 fr.
 
 4,00‰
 
-898,85 fr.
+916,95 fr.
 
-4 353,65 fr.
+4 441,55 fr.
 
-1 348 246 fr.
+1 375 444 fr.
 
 à
 
-1 685 306 fr.
+1 719 304 fr.
 
 4,25‰
 
-1 432,50 fr.
+1 461,40 fr.
 
-5 786,15 fr.
+5 902,95 fr.
 
-plus de 1 685 306 fr.
+plus de 1 719 304 fr.
 
-4,50‰(1)
+4,50‰
+
+(2)
 
 2 Le barème de l'article 59, alinéa 2, de la loi est adapté comme suit :
 
@@ -568,7 +570,7 @@ tranche
 
 à
 
-112 354 fr.
+114 621 fr.
 
 0,00 fr.
 
@@ -578,125 +580,125 @@ tranche
 
 0,0000‰
 
-112 355 fr.
+114 622 fr.
 
 à
 
-224 707 fr.
+229 240 fr.
 
-12,65 fr.
+12,90 fr.
 
-12,65 fr.
+12,90 fr.
 
 0,1125‰
 
 0,0563‰
 
-224 708 fr.
+229 241 fr.
 
 à
 
-337 061 fr.
+343 861 fr.
 
-15,45 fr.
+15,75 fr.
 
-28,10 fr.
+28,65 fr.
 
 0,1375‰
 
-0,0834‰
+0,0833‰
 
-337 062 fr.
+343 862 fr.
 
 à
 
-449 415 fr.
+458 481 fr.
 
-33,70 fr.
+34,40 fr.
 
-61,80 fr.
+63,05 fr.
 
 0,3000‰
 
 0,1375‰
 
-449 416 fr.
+458 482 fr.
 
 à
 
-674 123 fr.
+687 722 fr.
 
-73,05 fr.
+74,50 fr.
 
-134,85 fr.
+137,55 fr.
 
 0,3250‰
 
 0,2000‰
 
-674 124 fr.
+687 723 fr.
 
 à
 
-898 830 fr.
+916 962 fr.
 
-117,95 fr.
+120,35 fr.
 
-252,80 fr.
+257,90 fr.
 
 0,5250‰
 
 0,2813‰
 
-898 831 fr.
+916 963 fr.
 
 à
 
-1 123 537 fr.
+1 146 202 fr.
 
-126,40 fr.
+128,95 fr.
 
-379,20 fr.
+386,85 fr.
 
 0,5625‰
 
 0,3375‰
 
-1 123 538 fr.
+1 146 203 fr.
 
 à
 
-1 348 245 fr.
+1 375 443 fr.
 
-179,75 fr.
+183,40 fr.
 
-558,95 fr.
+570,25 fr.
 
 0,8000‰
 
 0,4146‰
 
-1 348 246 fr.
+1 375 444 fr.
 
 à
 
-1 685 306 fr.
+1 719 304 fr.
 
-286,50 fr.
+292,30 fr.
 
-845,45 fr.
+862,55 fr.
 
 0,8500‰
 
 0,5017‰
 
-1 685 307 fr.
+1 719 305 fr.
 
 à
 
-3 370 612 fr. 1 895,95 fr.
+3 438 607 fr. 1 934,20 fr.
 
-2 741,40 fr.
+2 796,75 fr.
 
 1,1250‰
 
@@ -706,9 +708,9 @@ tranche
 
 tendant
 vers
-1,3500‰(1)
+1,3500‰(2)
 
-plus de 3 370 612 fr.
+plus de 3 438 607 fr.
 
 Chapitre IV
 
@@ -741,12 +743,18 @@ vigueur
 
 Source SILGENEVE PUBLIC, 4
 
-rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression à froid (RCEPF)
 1. n.t. : 1, chap. III, 16 (tableau),
+17/1 (tableau), 17/2 (tableau)
+2. n.t. : 1, chap. III, 16 (tableau),
 17/1 (tableau), 17/2 (tableau)
 
 13.10.2021
 
 01.01.2022
+
+12.10.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 5
