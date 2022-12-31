@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2022-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20221122/de/xml/fedlex-data-admin-ch-eli-cc-2006-303-20221122-de-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-303-20230101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Zentrale Migrationsinformationssystem
 
 (ZEMIS-Verordnung)
 
-vom 12. April 2006 (Stand am 22. November 2022)
+vom 12. April 2006 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -164,8 +164,7 @@ Das Bundesverwaltungsgericht übermittelt dem SEM regelmässig in elektronischer
 Daten des Ausländerbereichs kann das SEM folgenden Behörden durch ein Abrufverfahren zugänglich machen:
 
 - a. den kantonalen und kommunalen Ausländerbehörden, den kantonalen und kommunalen Polizei-, Arbeitsmarkt- und Bürgerrechtsbehörden: für ihre Aufgaben im Ausländerbereich sowie den kantonalen und kommunalen Polizeibehörden zur Personenidentifikation;
-- a<sup>bis</sup>.[^46] den Behörden, die für den Vollzug der Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^47] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^48] zuständig sind, um sie als Ausschreibungen zum Zweck der Rückkehr oder zur Einreiseverweigerung im nationalen Teil des Schengener Informationssystems zu erfassen;
-- b.
+- a<sup>bis</sup>.[^46] den Behörden, die für den Vollzug der Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^47] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^48] zuständig sind, um sie als Ausschreibungen zum Zweck der Rückkehr oder zur Einreiseverweigerung im nationalen Teil des Schengener Informationssystems zu erfassen; b.
   folgenden Stellen im Bundesamt für Polizei (fedpol):
   - 1.[^49] Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 1997[^50] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) sowie zur Prüfung von Entfernungs- und Fernhaltemassnahmen nach dem AIG[^51],
   - 2.[^52] der für das automatisierte Polizeifahndungssystem (RIPOL) zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom 15. Oktober 2008[^53],
@@ -176,38 +175,39 @@ Daten des Ausländerbereichs kann das SEM folgenden Behörden durch ein Abrufver
     - – zur Prüfung der Eignung einer Person für ein Zeugenschutzprogramm und zur Durchführung von Gefährdungsanalysen,
   - 5. dem Dienst Ausweisschriften und Nachforschungen nach vermissten Personen: ausschliesslich für Nachforschungen im Zusammenhang mit dem Aufenthalt von Personen,
   - 6.[^56] der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich zur Personenidentifikation nach Artikel 102 Absatz 1 AIG[^57],
-  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^58];
-- c.[^59]
+  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^58],
+  - 8.[^59] der für die Erfüllung der Aufgaben nach dem Vorläuferstoffgesetz vom 25. September 2020[^60] (VSG) zuständigen Dienststelle: ausschliesslich zur Personenidentifikation bei der Bearbeitung von Gesuchen um Erwerbs- und Ausnahmebewilligungen, der Überprüfung dieser Bewilligungen und der Bearbeitung von Verdachtsmeldungen;
+- c.[^61]
   folgenden Stellen im Bundesamt für Justiz:
-  - 1. der Abteilung Internationale Rechtshilfe im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^60] über internationale Rechtshilfe in Strafsachen,
-  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem Bundesgesetz vom 21. Dezember 2007[^61] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE);
-- d.[^62] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AIG;
-- e.[^63] den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle, zur Erteilung von Ausnahmevisa und zur Ausschreibung der Ausreise von Personen, welche den Schengen-Raum verlassen müssen;
+  - 1. der Abteilung Internationale Rechtshilfe im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^62] über internationale Rechtshilfe in Strafsachen,
+  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem Bundesgesetz vom 21. Dezember 2007[^63] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE);
+- d.[^64] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AIG;
+- e.[^65] den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle, zur Erteilung von Ausnahmevisa und zur Ausschreibung der Ausreise von Personen, welche den Schengen-Raum verlassen müssen;
 - f. den schweizerischen Auslandvertretungen und Missionen: zur Prüfung der Visumgesuche und zur Erfüllung ihrer Aufgaben im Bereich des Schweizer Bürgerrechts;
-- g.[^64] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Prüfung und zum Entscheid über Visumgesuche im Zuständigkeitsbereich des Departements;
-- h. der Zentralen Ausgleichsstelle: zur Abklärung von Leistungsgesuchen sowie zur Zuteilung und Überprüfung der AHV-Nummer[^65];
+- g.[^66] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Prüfung und zum Entscheid über Visumgesuche im Zuständigkeitsbereich des Departements;
+- h. der Zentralen Ausgleichsstelle: zur Abklärung von Leistungsgesuchen sowie zur Zuteilung und Überprüfung der AHV-Nummer[^67];
 - i. den kantonalen Steuerbehörden: für ihre Aufgaben bei der Erhebung der Quellensteuer;
-- j. den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober 1999[^66] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 2003[^67] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
-- k.[^68] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^69] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^70];
-- l. den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich zur Gewährleistung der Sozialhilfe nach dem AsylG[^71];
-- m.[^72] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^73] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
-- n.[^74]
+- j. den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober 1999[^68] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 2003[^69] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
+- k.[^70] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^71] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^72];
+- l. den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich zur Gewährleistung der Sozialhilfe nach dem AsylG[^73];
+- m.[^74] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^75] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
+- n.[^76]
   dem Nachrichtendienst des Bundes (NDB):
-  - 1. zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des Nachrichtendienstgesetzes vom 25. September 2015[^75] (NDG),
-  - 2. zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^76], dem AIG und dem AsylG,
+  - 1. zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des Nachrichtendienstgesetzes vom 25. September 2015[^77] (NDG),
+  - 2. zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^78], dem AIG und dem AsylG,
   - 3. zur Prüfung von Entfernungs- und Fernhaltemassnahmen nach dem AIG;
-- o.[^77]
+- o.[^79]
   der Eidgenössischen Steuerverwaltung für ihre Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf den im Inland von steuerpflichtigen Personen gegen Entgelt erbrachten Leistungen (Inlandsteuer) und auf dem Bezug von Leistungen von Unternehmen mit Sitz im Ausland durch Empfängerinnen und Empfänger im Inland (Bezugsteuer) und bei der Durchführung der Verrechnungssteuer,
   - 2. bei der Durchführung von Strafverfahren sowie von Amts- und Rechtshilfeverfahren;
-- p.[^78]
-  dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^79] zur Erfüllung seiner Aufgaben:
+- p.[^80]
+  dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^81] zur Erfüllung seiner Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf der Einfuhr von Gegenständen (Einfuhrsteuer),
   - 2. im Bereich der Zollfahndung: zur Personenidentifikation;
-- q.[^80] …
-- r.[^81]
+- q.[^82] …
+- r.[^83]
   dem Bundesamt für Sozialversicherungen für seine Aufgaben:
-  - 1. als zuständige Behörde für Amtshilfe nach Artikel 76 Absatz 2 der Verordnung (EG) Nr. 883/2004[^82],
+  - 1. als zuständige Behörde für Amtshilfe nach Artikel 76 Absatz 2 der Verordnung (EG) Nr. 883/2004[^84],
   - 2. als Verbindungsstelle bei der Durchführung der Amtshilfe im Bereich der Familienleistungen nach den Artikeln 67–69 der Verordnung (EG) Nr. 883/2004.
 
 ###### Art. 10 Daten des Asylbereichs (Art. 9 Abs. 2 BGIAA)
@@ -217,39 +217,40 @@ Daten des Asylbereichs kann das SEM folgenden Behörden durch ein Abrufverfahren
 - a. den kantonalen und kommunalen Ausländerbehörden, den kantonalen und kommunalen Polizeibehörden, Asyl- und Flüchtlingskoordinationsstellen und Arbeitsmarktbehörden: für ihre Aufgaben im Asylbereich sowie den kantonalen und kommunalen Polizeibehörden zur Personenidentifikation;
 - b.
   folgenden Stellen von fedpol:
-  - 1.[^83] dem Rechtsdienst: ausschliesslich zum Erlass von Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem BWIS,
-  - 2.[^84] der für das RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom 15. Oktober 2008[^85],
-  - 3.[^86] den Dienststellen, welche für den Interpol-Schriftverkehr zuständig sind, der Abteilung Einsatzzentrale und dem SIRENE-Büro: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches, namentlich im Rahmen der Zusammenarbeit mit Europol,
-  - 4.[^87]
+  - 1.[^85] dem Rechtsdienst: ausschliesslich zum Erlass von Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem BWIS,
+  - 2.[^86] der für das RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOL-Verordnung vom 15. Oktober 2008[^87],
+  - 3.[^88] den Dienststellen, welche für den Interpol-Schriftverkehr zuständig sind, der Abteilung Einsatzzentrale und dem SIRENE-Büro: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches, namentlich im Rahmen der Zusammenarbeit mit Europol,
+  - 4.[^89]
     den zuständigen Dienststellen der Bundeskriminalpolizei: ausschliesslich:
     - – zur Personenidentifikation im Zusammenhang mit der Amtshilfe, bei sicherheits- und gerichtspolizeilichen Ermittlungen und im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
     - – zur Prüfung der Eignung einer Person für ein Zeugenschutzprogramm und zur Durchführung von Gefährdungsanalysen,
   - 5. dem Dienst Ausweisschriften und Nachforschungen nach vermissten Personen: ausschliesslich für Nachforschungen im Zusammenhang mit dem Aufenthalt von Personen,
-  - 6. der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich zur Personenidentifikation nach Artikel 99 AsylG[^88],
-  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^89];
-- c.[^90]
+  - 6. der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich zur Personenidentifikation nach Artikel 99 AsylG[^90],
+  - 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^91],
+  - 8.[^92] der für die Erfüllung der Aufgaben nach dem VSG[^93] zuständigen Dienststelle: ausschliesslich zur Personenidentifikation bei der Bearbeitung von Gesuchen um Erwerbs- und Ausnahmebewilligungen, der Überprüfung dieser Bewilligungen und der Bearbeitung von Verdachtsmeldungen;
+- c.[^94]
   folgenden Stellen im Bundesamt für Justiz:
-  - 1. der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^91] über internationale Rechtshilfe in Strafsachen,
-  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem BG-KKE[^92];
-- d.[^93] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AsylG;
+  - 1. der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^95] über internationale Rechtshilfe in Strafsachen,
+  - 2. dem Direktionsbereich Privatrecht im Zusammenhang mit Verfahren nach dem BG-KKE[^96];
+- d.[^97] dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach dem AsylG;
 - e. den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle und zur Erteilung von Ausnahmevisa;
 - f. der Eidgenössischen Finanzkontrolle: zur Wahrung der Finanzaufsicht;
 - g. der Zentralen Ausgleichsstelle: zur Abklärung von Leistungsgesuchen sowie zur Zuteilung und Überprüfung der AHV-Nummer;
 - h. den kantonalen Steuerbehörden: für ihre Aufgaben bei der Erhebung der Quellensteuer;
-- i.[^94] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^95] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^96];
-- j.[^97] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^98] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
-- k.[^99] dem NDB: ausschliesslich zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des NDG[^100] sowie zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^101], dem AIG[^102] und dem AsylG;
-- l.[^103]
+- i.[^98] den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 des Zivilgesetzbuches[^99] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^100];
+- j.[^101] den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^102] zuständigen Stellen: zur Harmonisierung der Register und zur Nachführung der AHV-Nummer;
+- k.[^103] dem NDB: ausschliesslich zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des NDG[^104] sowie zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach dem BüG[^105], dem AIG[^106] und dem AsylG;
+- l.[^107]
   der Eidgenössischen Steuerverwaltung für ihre Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf den im Inland von steuerpflichtigen Personen gegen Entgelt erbrachten Leistungen (Inlandsteuer) und auf dem Bezug von Leistungen von Unternehmen mit Sitz im Ausland durch Empfängerinnen und Empfänger im Inland (Bezugsteuer) und bei der Durchführung der Verrechnungssteuer,
   - 2. bei der Durchführung von Strafverfahren sowie von Amts- und Rechtshilfeverfahren;
-- m.[^104]
+- m.[^108]
   dem BAZG zur Erfüllung ihrer Aufgaben:
   - 1. bei der Erhebung der Mehrwertsteuer auf der Einfuhr von Gegenständen (Einfuhrsteuer),
   - 2. im Bereich der Zollfahndung: zur Personenidentifikation;
-- n.[^105] …
-- o.[^106] den schweizerischen Auslandvertretungen und Missionen: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat;
-- p.[^107] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat.
+- n.[^109] …
+- o.[^110] den schweizerischen Auslandvertretungen und Missionen: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat;
+- p.[^111] dem Staatssekretariat, der Politischen Direktion und der Konsularischen Direktion des EDA: zur Überprüfung, ob eine Gesuchstellerin oder ein Gesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat.
 
 ###### Art. 11 Gewährung des Zugriffs an beauftragte Dritte (Art. 11 BGIAA)
 
@@ -282,14 +283,14 @@ Das SEM kann in ZEMIS bearbeitete Personendaten den folgenden Behörden oder Org
 
 - a. den Behörden nach Artikel 9 und 10;
 - b. den beauftragten Dritten nach Artikel 11 BGIAA;
-- c. der Schweizerischen Flüchtlingshilfe zur Koordination der den zugelassenen Hilfswerken nach dem AsylG[^108] übertragenen Aufgaben;
+- c. der Schweizerischen Flüchtlingshilfe zur Koordination der den zugelassenen Hilfswerken nach dem AsylG[^112] übertragenen Aufgaben;
 - d. der Schweizerischen Ausgleichskasse und den kantonalen Ausgleichskassen für ihre Aufgaben im Bereich der Finanzierung und allfälligen Rückvergütung der AHV-Mindestbeiträge für nicht erwerbstätige Asylsuchende.
 
 <sup>2</sup> Den Behörden und Stellen nach Absatz 1 Buchstaben c und d dürfen nur die Personendaten in Anhang 2 bekannt gegeben werden.
 
-<sup>3</sup> Die Datenlieferungen im Rahmen der Verordnung vom 30. Juni 1993[^109] über die Durchführung von statistischen Erhebungen des Bundes und der Registerharmonisierungsverordnung vom 21. November 2007[^110] erfolgen über Sedex oder mittels elektronischen Datenträgers.[^111]
+<sup>3</sup> Die Datenlieferungen im Rahmen der Verordnung vom 30. Juni 1993[^113] über die Durchführung von statistischen Erhebungen des Bundes und der Registerharmonisierungsverordnung vom 21. November 2007[^114] erfolgen über Sedex oder mittels elektronischen Datenträgers.[^115]
 
-<sup>4</sup> Die Daten nach Artikel 5 Absatz 2 Buchstabe a werden dem UID-Register des Bundesamtes für Statistik laufend in Form von elektronischen Datensätzen bekannt gegeben.[^112]
+<sup>4</sup> Die Daten nach Artikel 5 Absatz 2 Buchstabe a werden dem UID-Register des Bundesamtes für Statistik laufend in Form von elektronischen Datensätzen bekannt gegeben.[^116]
 
 ###### Art. 14 Für planerische, wissenschaftliche und statistische Zwecke
 
@@ -316,7 +317,7 @@ Ausnahmsweise können diesen Stellen auch nicht anonymisierte Personendaten beka
 
 <sup>2</sup> Es kann der ausländischen Behörde, der privaten Person oder Organisation ausschliesslich die Adresse und bei Personen aus dem Ausländerbereich zusätzlich die Art der Anwesenheitsbewilligung der betroffenen Person bekannt geben, wenn die anfragende Behörde, Person oder Organisation glaubhaft macht, dass die betroffene Person die Auskunft verweigert hat, um die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen zu verwehren. Das SEM gibt der betroffenen Person vorher Gelegenheit zur Stellungnahme, sofern dies möglich und zumutbar ist.
 
-###### Art. 15a[^113]
+###### Art. 15a[^117]
 
 # 6. Abschnitt: Datenschutz und Informatiksicherheit
 
@@ -332,12 +333,12 @@ Ausnahmsweise können diesen Stellen auch nicht anonymisierte Personendaten beka
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^114] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^115].[^116]
+- a. der Verordnung vom 14. Juni 1993[^118] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^119].[^120]
 
-<sup>2</sup> Das SEM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik, die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach dem AsylG[^117] beauftragten Dritten, die Schweizerische Ausgleichskasse und die kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
+<sup>2</sup> Das SEM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik, die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach dem AsylG[^121] beauftragten Dritten, die Schweizerische Ausgleichskasse und die kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 
-###### Art. 18 Archivierung und Vernichtung[^118], Einschränkung des Zugriffs (Art. 17 Bst. c und d BGIAA)
+###### Art. 18 Archivierung und Vernichtung[^122], Einschränkung des Zugriffs (Art. 17 Bst. c und d BGIAA)
 
 <sup>1</sup> Daten, die nicht mehr benötigt werden, werden dem Bundesarchiv zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten werden vernichtet.
 
@@ -353,15 +354,15 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 - b. Sofern für ein Pflege- oder Adoptivkind keine Anwesenheitsregelung erfolgt ist, werden die Daten des Einreiseentscheids für Pflege- und Adoptivkinder nach 26 Monaten vernichtet.
 - c. Im Todesfall werden die Daten fünf Jahre nach dem Tod vernichtet.
 - d. Im Falle der Beendigung der Anwesenheit in der Schweiz werden die Daten 15 Jahre nach der Beendigung vernichtet.
-- e.[^119] Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34 der Verordnung vom 24. Oktober 2007[^120] über Zulassung, Aufenthalt und Erwerbstätigkeit werden nach zehn Jahren vernichtet.
-- f.[^121] Verpflichtungserklärungen werden nach fünf Jahren vernichtet;
-- g.[^122] Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen Erfassung oder spätestens fünf Jahre nach der Erfassung vernichtet.
+- e.[^123] Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34 der Verordnung vom 24. Oktober 2007[^124] über Zulassung, Aufenthalt und Erwerbstätigkeit werden nach zehn Jahren vernichtet.
+- f.[^125] Verpflichtungserklärungen werden nach fünf Jahren vernichtet;
+- g.[^126] Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen Erfassung oder spätestens fünf Jahre nach der Erfassung vernichtet.
 
 <sup>5</sup> Bestand in einem Fall nach Absatz 4 Buchstabe d eine Entfernungs- oder Fernhaltemassnahme, so werden die Personendaten frühestens fünf Jahre nach Ablauf dieser Massnahme vernichtet.
 
 ###### Art. 19 Rechte der Betroffenen (Art. 6 BGIAA)
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^123] über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 1968[^124] über das Verwaltungsverfahren sowie nach den Artikeln 111*e–*111*g* AIG[^125].[^126]
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^127] über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 1968[^128] über das Verwaltungsverfahren sowie nach den Artikeln 111*e–*111*g* AIG[^129].[^130]
 
 <sup>2</sup> Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim SEM einzureichen.
 
@@ -373,7 +374,7 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 
 <sup>1</sup> Das SEM erstellt, soweit es zur Erfüllung seiner gesetzlichen Aufgaben erforderlich ist, in Zusammenarbeit mit dem Bundesamt für Statistik periodisch Statistiken aufgrund der in ZEMIS erfassten Daten. Diese Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
 
-<sup>2</sup> Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken ab, die sie für die Erfüllung ihrer Aufgaben nach dem AIG[^127], AsylG[^128], BüG[^129], Freizügigkeitsabkommen[^130] und EFTA-Übereinkommen[^131] sowie nach den Schengen-Assoziierungsabkommen[^132] und den Dublin-Assoziierungsabkommen[^133] benötigen.[^134]
+<sup>2</sup> Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken ab, die sie für die Erfüllung ihrer Aufgaben nach dem AIG[^131], AsylG[^132], BüG[^133], Freizügigkeitsabkommen[^134] und EFTA-Übereinkommen[^135] sowie nach den Schengen-Assoziierungsabkommen[^136] und den Dublin-Assoziierungsabkommen[^137] benötigen.[^138]
 
 <sup>3</sup> Es veröffentlicht die wichtigsten Statistiken.
 
@@ -381,10 +382,10 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 
 <sup>5</sup>
 
-Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Statistikerhebungsverordnung vom 30. Juni 1993[^135]:
+Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Statistikerhebungsverordnung vom 30. Juni 1993[^139]:
 
 - a. regelmässig Einzeldaten über Bestand und Bewegungen der in ZEMIS aufgeführten Ausländerinnen und Ausländer;
-- b. die für die Erstellung der Sozialhilfestatistik notwendigen Daten über Asylsuchende, vorläufig Aufgenommene und Flüchtlinge.[^136]
+- b. die für die Erstellung der Sozialhilfestatistik notwendigen Daten über Asylsuchende, vorläufig Aufgenommene und Flüchtlinge.[^140]
 
 <sup>6</sup> Es kann den auf ZEMIS zugriffsberechtigten Stellen bewilligen, aufgrund ihrer eigenen Daten selbst Statistiken zu erstellen.
 
@@ -398,7 +399,7 @@ Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes
 
 ###### Art. 22
 
-<sup>1</sup> Private Personen und Organisationen schulden dem SEM für Anfragen nach Artikel 15 Absatz 2 eine Gebühr von 40 Franken.[^137]
+<sup>1</sup> Private Personen und Organisationen schulden dem SEM für Anfragen nach Artikel 15 Absatz 2 eine Gebühr von 40 Franken.[^141]
 
 <sup>2</sup>
 
@@ -409,23 +410,23 @@ Eine kostendeckende Gebühr schuldet dem SEM:
 
 <sup>3</sup> Hat eine Person die unrichtige Erfassung ihrer Daten pflichtwidrig verursacht, so können ihr die Kosten für die Berichtigung in Rechnung gestellt werden.
 
-<sup>4</sup> Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AIG vom 24. Oktober 2007[^138] anwendbar.[^139]
+<sup>4</sup> Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AIG vom 24. Oktober 2007[^142] anwendbar.[^143]
 
 # 9. Abschnitt: Schlussbestimmungen
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. November 1994[^140] über das Zentrale Ausländerregister wird aufgehoben.
+Die Verordnung vom 23. November 1994[^144] über das Zentrale Ausländerregister wird aufgehoben.
 
 ###### Art. 24 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang 3 geregelt.
 
-###### Art. 25[^141]
+###### Art. 25[^145]
 
-###### Art. 25a[^142] Übergangsbestimmungen zur Änderung vom 21. November 2007
+###### Art. 25a[^146] Übergangsbestimmungen zur Änderung vom 21. November 2007
 
-<sup>1</sup> Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buchstabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 2006[^143] in Kraft.
+<sup>1</sup> Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buchstabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 2006[^147] in Kraft.
 
 <sup>2</sup>
 
@@ -434,7 +435,7 @@ Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe 
 - a. es sich um eine Person des Ausländerbereichs handelt, welche über eine gültige Aufenthaltsbewilligung von mehr als vier Monaten verfügt;
 - b. es sich um eine Person des Asylbereichs handelt, deren Einreisegeschäft in der Schweiz noch nicht abgeschlossen ist.
 
-<sup>3</sup> Das Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Nummer an ZEMIS richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^144] über die Alters- und Hinterlassenenversicherung.
+<sup>3</sup> Das Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Nummer an ZEMIS richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^148] über die Alters- und Hinterlassenenversicherung.
 
 ###### Art. 26 Inkrafttreten
 
@@ -487,7 +488,7 @@ Organisationseinheiten
 - GREPO Grenzkontrollorgane des Bundes und der Kantone
 - KAA Kantonale und kommunale Arbeitsämter
 - KAPO Kantonale und kommunale Polizeibehörden
-- KOM Tripartite Kommissionen nach Artikel 7 Absatz 1 Buchstabe b des Entsendegesetzes vom 8. Oktober 1999[^145]
+- KOM Tripartite Kommissionen nach Artikel 7 Absatz 1 Buchstabe b des Entsendegesetzes vom 8. Oktober 1999[^149]
 - KSt Kantonale Steuerbehörden
 - MIGRA Kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörden des Fürstentums Liechtenstein
 - NDB Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport, Nachrichtendienst des Bundes
@@ -537,7 +538,7 @@ Organisationseinheiten
 | Annullierungsdatum | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
 | Archivierungsklasse | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
 | 2. Dokument-Informationen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kategorie (AIG[^146], AsylG[^147], BüG[^148]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
+| Kategorie (AIG[^150], AsylG[^151], BüG[^152]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
 | Bezeichnung des Dokuments | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
 | Datum des Dokuments | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
 | Zuständige/r Sachbearbeiter/in | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |
@@ -676,7 +677,7 @@ Organisationseinheiten
 | Einsatzort und -adresse | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |  |
 | Stand Meldeverfahren nach dem Freizügigkeitsabkommen | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
 | Geleistete Diensttage | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |
-| Negativentscheid für selbstständige Erwerbstätigkeit gemäss VEP[^149] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
+| Negativentscheid für selbstständige Erwerbstätigkeit gemäss VEP[^153] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |
 | Lohn | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |  |
 | i. Betriebsdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Betriebsnummer ZEMIS | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |  |
@@ -929,7 +930,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-…[^150]
+…[^154]
 
 Anhang 4
 
@@ -941,21 +942,21 @@ Anhang 4
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^151] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^152] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^153] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^154] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^155] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^156] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^155] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^156] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^157] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^158] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^159] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^160] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 ## 2. Dublin-Assoziierungsabkommen
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^157] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- b. Übereinkommen vom 17. Dezember 2004[^158] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^159] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^160] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^161] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- b. Übereinkommen vom 17. Dezember 2004[^162] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^163] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^164] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 [^1]: SR 142.51
 [^2]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
@@ -1015,105 +1016,109 @@ Die Dublin-Assoziierungsabkommen umfassen:
 [^56]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
 [^57]: SR 142.20
 [^58]: SR 955.0
-[^59]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^60]: SR 351.1
-[^61]: SR 211.222.32
-[^62]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^63]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
-[^64]: Fassung gemäss Anhang 4 der Visa-Informationssystem-Verordnung vom 18. Dez. 2013, in Kraft seit 20. Jan. 2014 (AS 2014 3).
-[^65]: Ausdruck gemäss Anhang Ziff. II 3 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^66]: SR 823.20
-[^67]: SR 823.201
-[^68]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^69]: SR 210
-[^70]: SR 211.231
-[^71]: SR 142.31
-[^72]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^73]: SR 431.02
-[^74]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^75]: SR 121
-[^76]: SR 141.0
-[^77]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^78]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
-[^79]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^80]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
-[^81]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^82]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1372/2013, ABl. L 346 vom 20.12.2013, S. 27.
-[^83]: Fassung gemäss Anhang Ziff. 9 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
-[^84]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^85]: SR 361.0
-[^86]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
-[^87]: Fassung gemäss Anhang Ziff. 3 der V vom 7. Nov. 2012 über den ausserprozessualen Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
-[^88]: SR 142.31
-[^89]: SR 955.0
-[^90]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^91]: SR 351.1
-[^92]: SR 211.222.32
-[^93]: Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^94]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^95]: SR 210
-[^96]: SR 211.231
-[^97]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^98]: SR 431.02
-[^99]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
-[^100]: SR 121
-[^101]: SR 141.0
-[^102]: SR 142.20
-[^103]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^104]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
-[^105]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
-[^106]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^107]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^108]: SR 142.31
-[^109]: SR 431.012.1
-[^110]: SR 431.021
-[^111]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^112]: Eingefügt durch Anhang Ziff. 1 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^113]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010 (AS 2011 99). Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 933).
-[^114]: SR 235.11
-[^115]: SR 120.73
-[^116]: Fassung gemäss Anhang Ziff. 5 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^117]: SR 142.31
-[^118]: Ausdruck gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^119]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^120]: SR 142.201
-[^121]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^122]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011 (AS 2011 99).
-[^123]: SR 235.1
-[^124]: SR 172.021
-[^125]: SR 142.20
-[^126]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^127]: SR 142.20
-[^128]: SR 142.31
-[^129]: SR 141.0
-[^130]: SR 0.142.112.681
-[^131]: SR 0.632.31
-[^132]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
-[^133]: Diese Abk. sind in Anhang 4 Ziff. 2 aufgeführt.
-[^134]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^135]: SR 431.012.1
-[^136]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^137]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^138]: SR 142.209
-[^139]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^140]: [AS 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 Art. 35 Ziff. 3; 2003 1380 Art. 18 Ziff. 1; 2004 1569 Ziff. II 3, 4813 Anhang Ziff. 4; 2005 1321]
-[^141]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. März 2022 (AS 2022 73).
-[^142]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^143]: SR 431.02
-[^144]: SR 831.101
-[^145]: SR 823.20
-[^146]: SR 142.20
-[^147]: SR 142.31
-[^148]: SR 141.0
-[^149]: Verordnung vom 22. Mai 2002 über den freien Personenverkehrs (SR 142.203)
-[^150]: Die Änderungen können unter AS 2006 1945 konsultiert werden.
-[^151]: SR 0.362.31
-[^152]: SR 0.362.1
-[^153]: SR 0.362.11
-[^154]: SR 0.362.32
-[^155]: SR 0.362.33
-[^156]: SR 0.362.311
-[^157]: SR 0.142.392.68
+[^59]: Eingefügt durch Anhang 2 Ziff. 1 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^60]: SR 941.42
+[^61]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^62]: SR 351.1
+[^63]: SR 211.222.32
+[^64]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^65]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^66]: Fassung gemäss Anhang 4 der Visa-Informationssystem-Verordnung vom 18. Dez. 2013, in Kraft seit 20. Jan. 2014 (AS 2014 3).
+[^67]: Ausdruck gemäss Anhang Ziff. II 3 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^68]: SR 823.20
+[^69]: SR 823.201
+[^70]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^71]: SR 210
+[^72]: SR 211.231
+[^73]: SR 142.31
+[^74]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^75]: SR 431.02
+[^76]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^77]: SR 121
+[^78]: SR 141.0
+[^79]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^80]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
+[^81]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^82]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
+[^83]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^84]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1372/2013, ABl. L 346 vom 20.12.2013, S. 27.
+[^85]: Fassung gemäss Anhang Ziff. 9 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+[^86]: Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^87]: SR 361.0
+[^88]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 647).
+[^89]: Fassung gemäss Anhang Ziff. 3 der V vom 7. Nov. 2012 über den ausserprozessualen Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+[^90]: SR 142.31
+[^91]: SR 955.0
+[^92]: Eingefügt durch Anhang 2 Ziff. 1 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^93]: SR 941.42
+[^94]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^95]: SR 351.1
+[^96]: SR 211.222.32
+[^97]: Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^98]: Fassung gemäss Anhang Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^99]: SR 210
+[^100]: SR 211.231
+[^101]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^102]: SR 431.02
+[^103]: Eingefügt durch Anhang Ziff. 9 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933).
+[^104]: SR 121
+[^105]: SR 141.0
+[^106]: SR 142.20
+[^107]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^108]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
+[^109]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011 (AS 2011 5197). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4569).
+[^110]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^111]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^112]: SR 142.31
+[^113]: SR 431.012.1
+[^114]: SR 431.021
+[^115]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^116]: Eingefügt durch Anhang Ziff. 1 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^117]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010 (AS 2011 99). Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 933).
+[^118]: SR 235.11
+[^119]: SR 120.73
+[^120]: Fassung gemäss Anhang Ziff. 5 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^121]: SR 142.31
+[^122]: Ausdruck gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^123]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^124]: SR 142.201
+[^125]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^126]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011 (AS 2011 99).
+[^127]: SR 235.1
+[^128]: SR 172.021
+[^129]: SR 142.20
+[^130]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^131]: SR 142.20
+[^132]: SR 142.31
+[^133]: SR 141.0
+[^134]: SR 0.142.112.681
+[^135]: SR 0.632.31
+[^136]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
+[^137]: Diese Abk. sind in Anhang 4 Ziff. 2 aufgeführt.
+[^138]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^139]: SR 431.012.1
+[^140]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^141]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^142]: SR 142.209
+[^143]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^144]: [AS 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 Art. 35 Ziff. 3; 2003 1380 Art. 18 Ziff. 1; 2004 1569 Ziff. II 3, 4813 Anhang Ziff. 4; 2005 1321]
+[^145]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. März 2022 (AS 2022 73).
+[^146]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^147]: SR 431.02
+[^148]: SR 831.101
+[^149]: SR 823.20
+[^150]: SR 142.20
+[^151]: SR 142.31
+[^152]: SR 141.0
+[^153]: Verordnung vom 22. Mai 2002 über den freien Personenverkehrs (SR 142.203)
+[^154]: Die Änderungen können unter AS 2006 1945 konsultiert werden.
+[^155]: SR 0.362.31
+[^156]: SR 0.362.1
+[^157]: SR 0.362.11
 [^158]: SR 0.362.32
-[^159]: SR 0.142.393.141
-[^160]: SR 0.142.395.141
+[^159]: SR 0.362.33
+[^160]: SR 0.362.311
+[^161]: SR 0.142.392.68
+[^162]: SR 0.362.32
+[^163]: SR 0.142.393.141
+[^164]: SR 0.142.395.141
