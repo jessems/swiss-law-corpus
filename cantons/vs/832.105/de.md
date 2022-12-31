@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2784/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/3166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die obligatorische Krankenversicherung und die individuellen
 
 (VüIPV)
 
-vom 16.11.2011 (Stand 01.01.2021)
+vom 16.11.2011 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -86,7 +86,9 @@ verordnet:
 
 <sup>4</sup> Die Durchschnittsprämien gelten auch für Versicherte, die eine Versicherung mit Franchise abgeschlossen haben.
 
-<sup>5</sup> Empfängern von AHV/IV-Ergänzungsleistungen und Sozialhilfeempfängern wird eine Prämienverbilligung gewährt, die 100 Prozent der Referenzprämie entspricht. Das Anrecht auf Prämienverbilligung beginnt ab dem ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Bei Bekanntgabe des Endes des Anrechts auf Ergänzungsleistungen oder Sozialhilfe, erlischt das Anrecht auf eine 100-prozentige Prämienverbilligung drei Monate nach Beendigung des Anrechts auf Ergänzungsleistungen oder Sozialhilfe, spätestens jedoch am Ende des laufenden Jahres. \*
+<sup>5</sup> Empfängern von AHV/IV-Ergänzungsleistungen und Sozialhilfeempfängern im Kanton Wallis wird eine Prämienverbilligung gewährt, die 100 Prozent der Referenzprämie entspricht. Das Anrecht auf Prämienverbilligung beginnt ab dem ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Bei Bekanntgabe des Endes des Anrechts auf Ergänzungsleistungen oder Sozialhilfe, erlischt das Anrecht auf eine 100-prozentige Prämienverbilligung 3 Monate nach Beendigung des Anrechts auf Ergänzungsleistungen oder Sozialhilfe im Kanton Wallis, spätestens jedoch am Ende des laufenden Jahres. \*
+
+<sup>5<sup>bis</sup></sup> Absatz 5 gilt auch für Personen, deren Einkommen von den Sozialdiensten im Kanton Wallis als unzureichend eingestuft wurde, ohne dass sie jedoch Anspruch auf eine finanzielle Unterstützung durch diese Dienste haben. \*
 
 <sup>6</sup> Die individuelle Prämienverbilligung darf die tatsächliche obligatorische Krankenversicherungsprämie nicht überschreiten.
 
@@ -155,7 +157,20 @@ verordnet:
 
 <sup>5</sup> Wenn die finanzielle Situation im Jahr vor der finanziellen Unterstützung im Sinne von Artikel 8 um 30 Prozent oder mehr vom massgebenden Einkommen wesentlich und dauernd gesunken ist, kann aus Billigkeitsgründen auf begründetes Gesuch hin das massgebende Einkommen auf der Grundlage der vom Gesuchsteller ausgefüllten Steuererklärung des Jahres vor der angestrebten individuellen Prämienverbilligung berechnet werden. \*
 
-<sup>5<sup>bis</sup></sup> Als wesentliche und dauerhafte Senkung wird angesehen: die Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit, der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die Einstellung von AHV/IV-Rentenzahlungen, das Ende des Bezugsrechts für Arbeitslosenentschädigungen, das Ende des Anrechts auf AHV/IV-Ergänzungsleistungen, das Ende des Anrechts auf Sozialhilfe, der Beginn oder die Einstellung von Alimentenzahlungen. \*
+<sup>5<sup>bis</sup></sup> Als wesentliche und dauerhafte Senkung wird angesehen: \*
+
+- a) \* die Berufsänderung;
+- b) \* der Rückgang der Erwerbsquote;
+- c) \* der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit;
+- d) \* der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt);
+- e) \* die Aufgabe einer Tätigkeit;
+- f) \* die Pensionierung;
+- g) \* der Erhalt einer IV-Rente;
+- h) \* die Einstellung von AHV/IV-Rentenzahlungen;
+- i) \* das Ende des Bezugsrechts für Arbeitslosenentschädigungen;
+- j) \* das Ende des Anrechts auf AHV/IV-Ergänzungsleistungen;
+- k) \* das Ende des Anrechts auf Sozialhilfe;
+- l) \* der Beginn oder die Einstellung von Alimentenzahlungen.
 
 <sup>6</sup> Wenn sich die finanzielle Situation während des Jahres, für das eine finanzielle Unterstützung gewährt wurde, stark verschlechtert, befindet die Gemeindebehörde über den Anspruch auf Sozialhilfe. Für diese Personen wird die finanzielle Unterstützung aufgrund dieses Entscheids gewährt.
 
@@ -362,6 +377,21 @@ CSW BO/Abl. 48/2011
 | 09.12.2020 | 01.01.2021 | Art. 6 Abs. 2 | geändert | RO/AGS 2020-128 |
 | 09.12.2020 | 01.01.2021 | Art. 8 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2020-128 |
 | 09.12.2020 | 01.01.2021 | Art. 10 Abs. 5<sup>bis</sup> | geändert | RO/AGS 2020-128 |
+| 08.02.2023 | 01.01.2023 | Art. 6 Abs. 5 | geändert | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 6 Abs. 5<sup>bis</sup> | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup> | geändert | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, a) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, b) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, c) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, d) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, e) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, f) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, g) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, h) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, i) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, j) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, k) | eingefügt | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 Abs. 5<sup>bis</sup>, l) | eingefügt | RO/AGS 2023-015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -383,6 +413,8 @@ CSW BO/Abl. 48/2011
 | Art. 6 Abs. 3 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
 | Art. 6 Abs. 5 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 6 Abs. 5 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
+| Art. 6 Abs. 5 | 08.02.2023 | 01.01.2023 | geändert | RO/AGS 2023-015 |
+| Art. 6 Abs. 5<sup>bis</sup> | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
 | Art. 8 Abs. 1 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 8 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 8 Abs. 1, a) | 18.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 39/2013 |
@@ -410,6 +442,19 @@ CSW BO/Abl. 48/2011
 | Art. 10 Abs. 5<sup>bis</sup> | 22.10.2014 | 01.01.2015 | eingefügt | BO/Abl. 44/2014 |
 | Art. 10 Abs. 5<sup>bis</sup> | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 10 Abs. 5<sup>bis</sup> | 09.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-128 |
+| Art. 10 Abs. 5<sup>bis</sup> | 08.02.2023 | 01.01.2023 | geändert | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, a) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, b) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, c) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, d) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, e) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, f) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, g) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, h) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, i) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, j) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, k) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
+| Art. 10 Abs. 5<sup>bis</sup>, l) | 08.02.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-015 |
 | Art. 11 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 14 Abs. 4, c) | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 19 Abs. 3 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |

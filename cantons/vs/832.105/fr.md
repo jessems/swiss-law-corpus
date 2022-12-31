@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2784/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/3166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l'assurance-maladie obligatoire et les réductions indi
 
 (OcRIP)
 
-du 16.11.2011 (état 01.01.2021)
+du 16.11.2011 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -86,7 +86,9 @@ ordonne:
 
 <sup>4</sup> Les primes moyennes sont également prises en considération pour les assurés ayant conclu une assurance avec franchise.
 
-<sup>5</sup> Les bénéficiaires des prestations complémentaires à l'AVS/AI et les bénéficiaires de l'aide sociale obtiennent une réduction correspondant aux 100 pour cent de la prime de référence. Le droit à la réduction de prime débute le 1<sup>er</sup> du mois lors duquel la reconnaissance du droit à la prestation complémentaire ou à l'aide sociale a été reconnue. Lorsque la fin du droit à la prestation complémentaire ou à l'aide sociale est communiquée, le droit à la réduction de prime à 100 pour cent se termine trois mois après la fin du droit à la prestation complémentaire ou à l’aide sociale, mais au plus tard à la fin de l’année en cours. \*
+<sup>5</sup> Les bénéficiaires des prestations complémentaires à l'AVS/AI et les bénéficiaires de l'aide sociale du canton du Valais obtiennent une réduction correspondant aux 100 pour cent de la prime de référence. Le droit à la réduction de prime débute le 1<sup>er</sup> du mois lors duquel la reconnaissance du droit à la prestation complémentaire ou à l'aide sociale a été reconnue. Lorsque la fin du droit à la prestation complémentaire ou à l'aide sociale est communiquée, le droit à la réduction de prime à 100 pour cent se termine 3 mois après la fin du droit à la prestation complémentaire ou à l’aide sociale du canton du Valais, mais au plus tard à la fin de l’année en cours. \*
+
+<sup>5<sup>bis</sup></sup> L’alinéa 5 s’applique également aux personnes dont les revenus ont été jugés insuffisants par les services sociaux du canton du Valais, sans pour autant pouvoir prétendre à une aide financière de la part de ces services. \*
 
 <sup>6</sup> La réduction individuelle de primes ne peut excéder le montant de la prime effective de l'assurance-maladie obligatoire des soins.
 
@@ -155,7 +157,20 @@ ordonne:
 
 <sup>5</sup> Lorsque la situation financière de l'année précédant le subside a diminué de façon essentielle et durable de 30 pour cent ou plus du revenu déterminant au sens de l'article 8, il est possible, pour des motifs d'équité, sur demande motivée, de se fonder sur cette situation en calculant le revenu déterminant sur la base de la déclaration fiscale établie par le requérant l'année précédant l'année pour laquelle une réduction individuelle des primes est envisagée. \*
 
-<sup>5<sup>bis</sup></sup> Est considéré comme diminution essentielle et durable: le changement de profession, le passage d'une activité à plein temps à une activité à temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI, la fin de droit aux indemnités de chômage, la fin de droit aux prestations complémentaires à l’AVS/AI, la fin de droit à l’aide sociale, le début ou la fin de l’obligation du versement des pensions alimentaires. \*
+<sup>5<sup>bis</sup></sup> Est considéré comme diminution essentielle et durable: \*
+
+- a) \* le changement de profession;
+- b) \* la baisse du taux d'activité;
+- c) \* le passage d'une activité à plein temps à une activité à temps partiel;
+- d) \* le passage d'une activité dépendante à une activité indépendante (ou vice versa);
+- e) \* la cessation d'activité;
+- f) \* la mise à la retraite;
+- g) \* l'obtention d'une rente AI;
+- h) \* la cessation du versement des rentes AVS/AI;
+- i) \* la fin de droit aux indemnités de chômage;
+- j) \* la fin de droit aux prestations complémentaires à l’AVS/AI;
+- k) \* la fin de droit à l’aide sociale;
+- l) \* le début ou la fin de l’obligation du versement des pensions alimentaires.
 
 <sup>6</sup> Lorsque la situation financière s’est fortement dégradée durant l’année du subside, l’autorité communale statue sur le droit à l’aide sociale. Pour ces personnes, le subside est octroyé sur la base de cette décision.
 
@@ -362,6 +377,21 @@ RCV BO/Abl. 48/2011
 | 09.12.2020 | 01.01.2021 | Art. 6 al. 2 | modifié | RO/AGS 2020-128 |
 | 09.12.2020 | 01.01.2021 | Art. 8 al. 1<sup>ter</sup> | introduit | RO/AGS 2020-128 |
 | 09.12.2020 | 01.01.2021 | Art. 10 al. 5<sup>bis</sup> | modifié | RO/AGS 2020-128 |
+| 08.02.2023 | 01.01.2023 | Art. 6 al. 5 | modifié | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 6 al. 5<sup>bis</sup> | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup> | modifié | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, a) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, b) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, c) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, d) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, e) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, f) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, g) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, h) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, i) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, j) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, k) | introduit | RO/AGS 2023-015 |
+| 08.02.2023 | 01.01.2023 | Art. 10 al. 5<sup>bis</sup>, l) | introduit | RO/AGS 2023-015 |
 
 # Tableau des modifications par disposition
 
@@ -383,6 +413,8 @@ RCV BO/Abl. 48/2011
 | Art. 6 al. 3 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
 | Art. 6 al. 5 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 6 al. 5 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
+| Art. 6 al. 5 | 08.02.2023 | 01.01.2023 | modifié | RO/AGS 2023-015 |
+| Art. 6 al. 5<sup>bis</sup> | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
 | Art. 8 al. 1 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 8 al. 1 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 8 al. 1, a) | 18.09.2013 | 01.01.2014 | introduit | BO/Abl. 39/2013 |
@@ -410,6 +442,19 @@ RCV BO/Abl. 48/2011
 | Art. 10 al. 5<sup>bis</sup> | 22.10.2014 | 01.01.2015 | introduit | BO/Abl. 44/2014 |
 | Art. 10 al. 5<sup>bis</sup> | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 10 al. 5<sup>bis</sup> | 09.12.2020 | 01.01.2021 | modifié | RO/AGS 2020-128 |
+| Art. 10 al. 5<sup>bis</sup> | 08.02.2023 | 01.01.2023 | modifié | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, a) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, b) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, c) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, d) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, e) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, f) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, g) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, h) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, i) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, j) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, k) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
+| Art. 10 al. 5<sup>bis</sup>, l) | 08.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-015 |
 | Art. 11 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 14 al. 4, c) | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 19 al. 3 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
