@@ -4,8 +4,8 @@ sr: "811.113.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/832"
 title: "Ordinanza del 26 novembre 2008 concernente gli esami federali per le professioni mediche (Ordinanza sugli esami LPMed)"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2008-832-20211101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-832-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente gli esami federali per le professioni<br>mediche
 
 (Ordinanza sugli esami LPMed)
 
-del 26 novembre 2008 (Stato 1° novembre 2021)
+del 26 novembre 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -330,7 +330,7 @@ La banca dati contiene inoltre:
 
 <sup>1</sup> La MEBEKO, sezione «Formazione», trasmette regolarmente all’Ufficio federale della sanità pubblica (UFSP) tutti i dati riguardanti i candidati che hanno superato l’esame federale conformemente all’articolo 24 capoverso 1 lettere a–g, affinché siano riportati nel registro delle professioni mediche.
 
-<sup>2</sup> Su richiesta, essa comunica al segretariato dell’incaricato del Consiglio federale per il Servizio sanitario coordinato il cognome, il nome, l’indirizzo e la data di nascita dei candidati che hanno superato l’esame federale di medicina umana, odontoiatria, chiropratica o farmacia.
+<sup>2</sup> Su richiesta, essa comunica all’Ufficio federale della protezione della popolazione, all’attenzione del Servizio sanitario coordinato, il cognome, il nome, l’indirizzo e la data di nascita dei candidati che hanno superato l’esame federale di medicina umana, odontoiatria, chiropratica o farmacia.[^35]
 
 <sup>3</sup> Su richiesta, essa comunica all’Ufficio federale della sicurezza alimentare e di veterinaria, all’attenzione del Servizio veterinario coordinato, il cognome, il nome, l’indirizzo e la data di nascita dei candidati che hanno superato l’esame federale di medicina veterinaria.
 
@@ -355,13 +355,13 @@ La banca dati contiene inoltre:
 | b. esame federale di odontoiatria: | 1000 franchi |
 | c. esame federale di chiropratica: | 1300 franchi |
 | d. esame federale di farmacia: | 1300 franchi |
-| e. esame federale di medicina veterinaria: | 1000 franchi. [^35] |
+| e. esame federale di medicina veterinaria: | 1000 franchi. [^36] |
 
 <sup>3</sup> Se il candidato deve superare o ripetere unicamente parti dell’esame federale, le tasse vengono calcolate proporzionalmente.
 
-<sup>4</sup> Gli emolumenti per il rilascio dei diplomi sono indicati nell’allegato 5 dell’ordinanza del 27 giugno 2007[^36] sui diplomi, la formazione, il perfezionamento e l’esercizio della professione nelle professioni mediche universitarie.
+<sup>4</sup> Gli emolumenti per il rilascio dei diplomi sono indicati nell’allegato 5 dell’ordinanza del 27 giugno 2007[^37] sui diplomi, la formazione, il perfezionamento e l’esercizio della professione nelle professioni mediche universitarie.
 
-###### Art. 28[^37]
+###### Art. 28[^38]
 
 ###### Art. 29 Indennità per i responsabili di sede
 
@@ -373,26 +373,26 @@ L’importo dell’indennità in funzione del numero di candidati è fissato, pe
 
 - a. 30 franchi per gli esami scritti secondo il procedimento della scelta fra più risposte o secondo il procedimento che prevede domande e risposte brevi;
 - b. 40 franchi per gli esami pratici strutturati e per gli esami pratici;
-- c. 35 franchi per gli esami orali.[^38]
+- c. 35 franchi per gli esami orali.[^39]
 
-###### Art. 30[^39]
+###### Art. 30[^40]
 
 ###### Art. 31 Indennità per gli esaminatori
 
-Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:[^40]
+Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:[^41]
 
 - a. preparare le prove dell’esame federale, assistere all’esame, correggere e valutare i risultati: 150 franchi l’ora;
 - b. i lavori di segretariato di cui è comprovata l’esecuzione in rapporto agli esami federali: 30 franchi l’ora;
 - c. le spese di viaggio per assistere agli esami federali e partecipare a sedute intese a elaborare gli esami federali: un’indennità calcolata secondo le modalità applicabili per il personale federale;
 - d. ogni pasto principale, il pernottamento e la colazione: un’indennità calcolata secondo le modalità applicabili per il personale federale.
 
-###### Art. 31a[^41] Indennità per i pazienti standardizzati
+###### Art. 31a[^42] Indennità per i pazienti standardizzati
 
 <sup>1</sup> Chi partecipa a un esame in qualità di paziente specialmente istruito (paziente standardizzato) riceve un'indennità di 50 franchi l’ora per la preparazione e la partecipazione agli esami federali.
 
 <sup>2</sup> Il rimborso delle spese legate alla preparazione e alla partecipazione agli esami federali è disciplinato dalle corrispondenti disposizioni applicabili al personale federale.
 
-###### Art. 32[^42] Altre indennità
+###### Art. 32[^43] Altre indennità
 
 <sup>1</sup> L'indennità per il personale ausiliario che predispone i locali o prepara il materiale per gli esami federali è fissata a 25 franchi l’ora.
 
@@ -404,7 +404,7 @@ Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:[^40]
 
 <sup>2</sup> Previa intesa con l’UFSP, gli stampati sono ordinati presso la Cancelleria federale e pagati dall’UFSP.
 
-<sup>3</sup> La Confederazione assume i costi per la stampa e la traduzione delle domande di tutti gli esami federali.[^43]
+<sup>3</sup> La Confederazione assume i costi per la stampa e la traduzione delle domande di tutti gli esami federali.[^44]
 
 <sup>4</sup> La Confederazione assume i costi per il materiale ausiliario consegnato ai candidati se questo materiale proviene dalla Confederazione.
 
@@ -425,7 +425,7 @@ Nel caso in cui il contenuto degli esami che i candidati devono superare conform
 - a. di non più organizzare interamente o in parte gli esami secondo il diritto anteriore; o
 - b. di imputare interamente o in parte gli esami secondo il diritto anteriore all’esame federale secondo il nuovo diritto.
 
-###### Art. 36a[^44] Disposizioni transitorie della modifica del 17 novembre 2010
+###### Art. 36a[^45] Disposizioni transitorie della modifica del 17 novembre 2010
 
 <sup>1</sup> Per le prime due sessioni dell’esame federale secondo la LPMed dopo l’entrata in vigore della modifica del 17 novembre 2010 sono previste le seguenti tasse d’esame:
 
@@ -451,38 +451,38 @@ Allegato 1
 
 I seguenti atti normativi sono abrogati:
 
-- 1. Ordinanza generale del 19 novembre 1980[^45] sugli esami federali per le professioni mediche;
-- 2. Ordinanza del 19 dicembre 1975[^46] concernente deroghe sperimentali al regolamento degli esami federali per le arti sanitarie;
-- 3. Ordinanza del 12 novembre 1984[^47] che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche;
-- 4. Ordinanza del DFI del 15 luglio 1970[^48] che stabilisce le indennità per esami scritti sostitutivi di quelli orali secondo il regolamento degli esami federali per le arti sanitarie;
-- 5. Ordinanza del 29 aprile 1943[^49] sugli esami federali professionali di medicina per gli Svizzeri in possesso di diplomi italiani;
-- 6. Decreto del Consiglio federale del 28 settembre 1945[^50] che autorizza il conferimento del diploma federale ai medici, farmacisti e veterinari ticinesi che hanno compiuto i loro studi nelle università italiane;
-- 7. Ordinanza del 18 novembre 1975[^51] concernente gli esami professionali particolari per Svizzeri dell’estero e Svizzeri naturalizzati;
-- 8. Decreto del Consiglio federale del 28 gennaio 1944[^52] concernente l’ammissione dei cittadini del Liechtenstein agli esami federali per le arti sanitarie;
-- 9. Ordinanza del 21 febbraio 1979[^53] riguardante l’ammissione di rifugiati agli esami federali per le arti sanitarie;
-- 10. Ordinanza del 30 giugno 1983[^54] che riguarda le particolarità della procedura degli esami federali per le professioni mediche;
-- 11. Regolamento del 16 ottobre 1984[^55] per la Giunta direttiva, le commissioni d’esame, i presidenti locali e gli esaminatori agli esami federali per le professioni mediche;
-- 12. Ordinanza del 19 novembre 1980[^56] sugli esami dei medici;
-- 13. Ordinanza del 18 febbraio 1983[^57] concernente le disposizioni transitorie per gli esami dei medici;
-- 14. Ordinanza del 29 maggio 1985[^58] concernente l’esame delle tecniche mediche;
-- 15. Ordinanza del 1° novembre 1999[^59] concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di Berna;
-- 16. Ordinanza del DFI del 30 agosto 2007[^60] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di biologia e di medicina dell’Università di Losanna;
-- 17. Ordinanza del DFI del 17 ottobre 2005[^61] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Zurigo;
-- 18. Ordinanza del DFI del 21 ottobre 2004[^62] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso la facoltà di medicina dell’Università di Ginevra;
-- 19. Ordinanza del DFI del 21 ottobre 2004[^63] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi due anni di studio presso il Dipartimento di medicina della facoltà di scienze dell’Università di Friburgo;
-- 20. Ordinanza del DFI del 17 ottobre 2005[^64] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Basilea;
-- 21. Ordinanza del 19 novembre 1980[^65] sugli esami dei medici dentisti;
-- 22. Ordinanza del DFI del 30 agosto 2007[^66] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso l’istituto di medicina dentaria della facoltà di medicina dell’Università di Ginevra;
-- 23. Ordinanza del 19 novembre 1980[^67] sugli esami dei veterinari;
-- 24. Ordinanza del DFI del 21 ottobre 2004[^68] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame in veterinaria;
-- 25. Ordinanza del 16 aprile 1980[^69] concernente gli esami dei farmacisti;
-- 26. Ordinanza del 4 marzo 1982[^70] concernente le disposizioni transitorie per gli esami dei farmacisti;
-- 27. Ordinanza del DFI del 21 ottobre 2004[^71] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il ciclo di studi che permette il conseguimento del diploma federale di farmacista presso l’Università di Basilea, la scuola di farmacia di Ginevra-Losanna e il Politecnico federale di Zurigo;
-- 28. Ordinanza del DFI del 3 settembre 2003[^72] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in scienze farmaceutiche presso la Facoltà di biologia e medicina dell’Università di Losanna;
-- 29. Ordinanza del 4 ottobre 2001[^73] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Berna;
-- 30. Ordinanza del 4 ottobre 2001[^74] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Friburgo;
-- 31. Ordinanza del DFI del 3 settembre 2003[^75] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il primo ciclo di studi in scienze farmaceutiche all’Università di Neuchâtel;
-- 32. Regolamento del 26 marzo 2002[^76] per il Comitato di perfezionamento per le professioni mediche.
+- 1. Ordinanza generale del 19 novembre 1980[^46] sugli esami federali per le professioni mediche;
+- 2. Ordinanza del 19 dicembre 1975[^47] concernente deroghe sperimentali al regolamento degli esami federali per le arti sanitarie;
+- 3. Ordinanza del 12 novembre 1984[^48] che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche;
+- 4. Ordinanza del DFI del 15 luglio 1970[^49] che stabilisce le indennità per esami scritti sostitutivi di quelli orali secondo il regolamento degli esami federali per le arti sanitarie;
+- 5. Ordinanza del 29 aprile 1943[^50] sugli esami federali professionali di medicina per gli Svizzeri in possesso di diplomi italiani;
+- 6. Decreto del Consiglio federale del 28 settembre 1945[^51] che autorizza il conferimento del diploma federale ai medici, farmacisti e veterinari ticinesi che hanno compiuto i loro studi nelle università italiane;
+- 7. Ordinanza del 18 novembre 1975[^52] concernente gli esami professionali particolari per Svizzeri dell’estero e Svizzeri naturalizzati;
+- 8. Decreto del Consiglio federale del 28 gennaio 1944[^53] concernente l’ammissione dei cittadini del Liechtenstein agli esami federali per le arti sanitarie;
+- 9. Ordinanza del 21 febbraio 1979[^54] riguardante l’ammissione di rifugiati agli esami federali per le arti sanitarie;
+- 10. Ordinanza del 30 giugno 1983[^55] che riguarda le particolarità della procedura degli esami federali per le professioni mediche;
+- 11. Regolamento del 16 ottobre 1984[^56] per la Giunta direttiva, le commissioni d’esame, i presidenti locali e gli esaminatori agli esami federali per le professioni mediche;
+- 12. Ordinanza del 19 novembre 1980[^57] sugli esami dei medici;
+- 13. Ordinanza del 18 febbraio 1983[^58] concernente le disposizioni transitorie per gli esami dei medici;
+- 14. Ordinanza del 29 maggio 1985[^59] concernente l’esame delle tecniche mediche;
+- 15. Ordinanza del 1° novembre 1999[^60] concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di Berna;
+- 16. Ordinanza del DFI del 30 agosto 2007[^61] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di biologia e di medicina dell’Università di Losanna;
+- 17. Ordinanza del DFI del 17 ottobre 2005[^62] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Zurigo;
+- 18. Ordinanza del DFI del 21 ottobre 2004[^63] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso la facoltà di medicina dell’Università di Ginevra;
+- 19. Ordinanza del DFI del 21 ottobre 2004[^64] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi due anni di studio presso il Dipartimento di medicina della facoltà di scienze dell’Università di Friburgo;
+- 20. Ordinanza del DFI del 17 ottobre 2005[^65] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Basilea;
+- 21. Ordinanza del 19 novembre 1980[^66] sugli esami dei medici dentisti;
+- 22. Ordinanza del DFI del 30 agosto 2007[^67] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso l’istituto di medicina dentaria della facoltà di medicina dell’Università di Ginevra;
+- 23. Ordinanza del 19 novembre 1980[^68] sugli esami dei veterinari;
+- 24. Ordinanza del DFI del 21 ottobre 2004[^69] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame in veterinaria;
+- 25. Ordinanza del 16 aprile 1980[^70] concernente gli esami dei farmacisti;
+- 26. Ordinanza del 4 marzo 1982[^71] concernente le disposizioni transitorie per gli esami dei farmacisti;
+- 27. Ordinanza del DFI del 21 ottobre 2004[^72] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il ciclo di studi che permette il conseguimento del diploma federale di farmacista presso l’Università di Basilea, la scuola di farmacia di Ginevra-Losanna e il Politecnico federale di Zurigo;
+- 28. Ordinanza del DFI del 3 settembre 2003[^73] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in scienze farmaceutiche presso la Facoltà di biologia e medicina dell’Università di Losanna;
+- 29. Ordinanza del 4 ottobre 2001[^74] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Berna;
+- 30. Ordinanza del 4 ottobre 2001[^75] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Friburgo;
+- 31. Ordinanza del DFI del 3 settembre 2003[^76] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il primo ciclo di studi in scienze farmaceutiche all’Università di Neuchâtel;
+- 32. Regolamento del 26 marzo 2002[^77] per il Comitato di perfezionamento per le professioni mediche.
 
 Allegato 2
 
@@ -492,7 +492,7 @@ Allegato 2
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^77]
+...[^78]
 
 [^1]: RS 811.11
 [^2]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
@@ -506,7 +506,7 @@ Le ordinanze qui appresso sono modificate come segue:
 [^10]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 799).
 [^11]: www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe > Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung in Veterinärmedizin
 [^12]: Abrogato dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
-[^13]: Introdotti dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^13]: Introdotti dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 al 31 ott. 2021 (RU 2020 1811).
 [^14]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^15]: Abrogato dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
 [^16]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
@@ -516,58 +516,59 @@ Le ordinanze qui appresso sono modificate come segue:
 [^20]: Abrogate dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
 [^21]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^22]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^23]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^23]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 al 31 ott. 2021 (RU 2020 1811).
 [^24]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^25]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^26]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^27]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^28]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^29]: Introdotti dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^30]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^31]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^29]: Introdotti dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 al 31 ott. 2021 (RU 2020 1811).
+[^30]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 al 31 ott. 2021 (RU 2020 1811).
+[^31]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 al 31 ott. 2021 (RU 2020 1811).
 [^32]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^33]: GLN è l’acronimo di Global Location Number.
 [^34]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^35]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^36]: RS 811.112.0
-[^37]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425). Nuovo testo giusta il n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^38]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^39]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
-[^40]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^41]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^42]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^35]: Nuovo testo giusta il n. II 2 dell’O del 23 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 570).
+[^36]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^37]: RS 811.112.0
+[^38]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425). Nuovo testo giusta il n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 al 31 ott. 2021 (RU 2020 1811).
+[^39]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+[^40]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
+[^41]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^42]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
 [^43]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^44]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^45]: [RU 1982 563, 1995 4367, 1996 208 art. 2 lett. k, 1999 2643]
-[^46]: [RU 1976 51]
-[^47]: [RU 1986 817, 2005 5255]
-[^48]: [RU 1970 975]
-[^49]: [CS 4 337; RU 1952 829, 1960 975, 1979 1184]
-[^50]: [CS 4 345]
-[^51]: [RU 1975 2331, 1980 911]
-[^52]: [CS 4 346]
-[^53]: [RU 1979 1298]
-[^54]: [RU 1983 1313]
-[^55]: [RU 1984 1302]
-[^56]: [RU 1982 575, 1999 2643 n. II]
-[^57]: [RU 1983 228]
-[^58]: [RU 1985 785]
-[^59]: [RU 1999 3590, 2002 3652 all. n. 1, 2007 4313]
-[^60]: [RU 2007 4315]
-[^61]: [RU 2005 4817, 2007 4323]
-[^62]: [RU 2004 4489, 2005 4825, 2007 4325]
-[^63]: [RU 2004 4497, 2007 4327]
-[^64]: [RU 2005 4827, 2007 4329]
-[^65]: [RU 1982 584]
-[^66]: [RU 2007 4331]
-[^67]: [RU 1982 591]
-[^68]: [RU 2004 4505, 2007 4337]
-[^69]: [RU 1980 781]
-[^70]: [RU 1982 321]
-[^71]: [RU 2004 4513, 2007 4339]
-[^72]: [RU 2003 3398]
-[^73]: [RU 2001 2569, 2003 3403 all. n. 2]
-[^74]: [RU 2001 2574, 2003 3403 all. n. 3]
-[^75]: [RU 2003 3413]
-[^76]: [RU 2002 3892, 2003 4791]
-[^77]: Le mod. possono essere consultate alla RU 2008 6007.
+[^44]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^45]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^46]: [RU 1982 563, 1995 4367, 1996 208 art. 2 lett. k, 1999 2643]
+[^47]: [RU 1976 51]
+[^48]: [RU 1986 817, 2005 5255]
+[^49]: [RU 1970 975]
+[^50]: [CS 4 337; RU 1952 829, 1960 975, 1979 1184]
+[^51]: [CS 4 345]
+[^52]: [RU 1975 2331, 1980 911]
+[^53]: [CS 4 346]
+[^54]: [RU 1979 1298]
+[^55]: [RU 1983 1313]
+[^56]: [RU 1984 1302]
+[^57]: [RU 1982 575, 1999 2643 n. II]
+[^58]: [RU 1983 228]
+[^59]: [RU 1985 785]
+[^60]: [RU 1999 3590, 2002 3652 all. n. 1, 2007 4313]
+[^61]: [RU 2007 4315]
+[^62]: [RU 2005 4817, 2007 4323]
+[^63]: [RU 2004 4489, 2005 4825, 2007 4325]
+[^64]: [RU 2004 4497, 2007 4327]
+[^65]: [RU 2005 4827, 2007 4329]
+[^66]: [RU 1982 584]
+[^67]: [RU 2007 4331]
+[^68]: [RU 1982 591]
+[^69]: [RU 2004 4505, 2007 4337]
+[^70]: [RU 1980 781]
+[^71]: [RU 1982 321]
+[^72]: [RU 2004 4513, 2007 4339]
+[^73]: [RU 2003 3398]
+[^74]: [RU 2001 2569, 2003 3403 all. n. 2]
+[^75]: [RU 2001 2574, 2003 3403 all. n. 3]
+[^76]: [RU 2003 3413]
+[^77]: [RU 2002 3892, 2003 4791]
+[^78]: Le mod. possono essere consultate alla RU 2008 6007.
