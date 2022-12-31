@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20210401-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Nationalen Polizeiindex
 
 (Polizeiindex-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. April 2021)
+vom 15. Oktober 2008 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -91,7 +91,8 @@ Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten A
 - j. das Kommando Militärische Sicherheit zur Erfüllung seiner kriminal- und sicherheitspolizeilichen Aufgaben im Armeebereich;
 - k.[^5] die Behörden, die nach Artikel 21 Absatz 1 des Bundesgesetzes vom 21. März 1997[^6] über Massnahmen zur Wahrung der inneren Sicherheit mit der Durchführung von Personensicherheitsprüfungen betraut sind;
 - l. die Datenschutzberaterin, bzw. der Datenschutzberater fedpol;
-- m die Projektleiterin, bzw. der Projektleiter und die Systemadministratoren des vom Eidgenössischen Justiz- und Polizeidepartement beauftragten Informatik-Leistungserbringers für den technischen Unterhalt des Systems.
+- m die Projektleiterin, bzw. der Projektleiter und die Systemadministratoren des vom Eidgenössischen Justiz- und Polizeidepartement beauftragten Informatik-Leistungserbringers für den technischen Unterhalt des Systems;
+- n.[^7] die Stelle von fedpol, die für die Erfüllung der Aufgaben nach dem Vorläuferstoffgesetz vom 25. September 2020[^8] zuständig ist.
 
 <sup>2</sup>
 
@@ -106,17 +107,17 @@ Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten A
 
 Die Aufbewahrungsdauer der Daten richtet sich:
 
-- a. für Daten aus dem Quellsystem IPAS nach Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^7];
-- b. für Daten aus dem Quellsystem JANUS nach Artikel 22 der JANUS-Verordnung vom 15. Oktober 2008[^8];
-- c. für Daten aus dem Quellsystem RIPOL nach Artikel 20 der RIPOL-Verordnung vom 15. Oktober 2008[^9];
-- d. für Daten aus dem Quellsystem N-SIS nach Artikel der 43–45 der N-SIS Verordnung vom 7. Mai 2008[^10];
+- a. für Daten aus dem Quellsystem IPAS nach Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^9];
+- b. für Daten aus dem Quellsystem JANUS nach Artikel 22 der JANUS-Verordnung vom 15. Oktober 2008[^10];
+- c. für Daten aus dem Quellsystem RIPOL nach Artikel 20 der RIPOL-Verordnung vom 15. Oktober 2008[^11];
+- d. für Daten aus dem Quellsystem N-SIS nach Artikel der 43–45 der N-SIS Verordnung vom 7. Mai 2008[^12];
 - e. für Daten aus den polizeilichen Informationssystemen der mitwirkenden Kantone nach dem anwendbaren kantonalen Recht.
 
 ###### Art. 7 Archivierung
 
-<sup>1</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe a–c an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^11] über den Datenschutz nach dem Archivierungsgesetz vom 26. Juni 1998[^12].
+<sup>1</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe a–c an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^13] über den Datenschutz nach dem Archivierungsgesetz vom 26. Juni 1998[^14].
 
-<sup>2</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe d an das Bundesarchiv richtet sich nach Artikel 47 der N-SIS Verordnung vom 7. Mai 2008[^13].
+<sup>2</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe d an das Bundesarchiv richtet sich nach Artikel 47 der N-SIS Verordnung vom 7. Mai 2008[^15].
 
 <sup>3</sup> Die Ablieferung von Daten zur Archivierung aus den polizeilichen Informationssystemen der mitwirkenden Kantone richtet sich nach dem anwendbaren kantonalen Recht.
 
@@ -128,10 +129,10 @@ Die Aufbewahrungsdauer der Daten richtet sich:
 
 Das Recht der im Index aufgeführten Personen auf Auskunft, Berichtigung oder Löschung von Daten richtet sich:
 
-- a. bei Einträgen aus dem Quellsystem JANUS nach Artikel 25 der JANUS-Verordnung vom 15. Oktober 2008[^14];
-- b. bei Einträgen aus dem Quellsystem IPAS nach Artikel 11 der IPAS-Verordnung vom 15. Oktober 2008[^15];
-- c. bei Einträgen aus dem Quellsystem RIPOL nach Artikel 17 der RIPOL-Verordnung 15. Oktober 2008[^16];
-- d. bei Einträgen aus dem Quellsystem N-SIS nach den Artikeln 49–50 der N‑SIS Verordnung vom 7. Mai 2008[^17];
+- a. bei Einträgen aus dem Quellsystem JANUS nach Artikel 25 der JANUS-Verordnung vom 15. Oktober 2008[^16];
+- b. bei Einträgen aus dem Quellsystem IPAS nach Artikel 11 der IPAS-Verordnung vom 15. Oktober 2008[^17];
+- c. bei Einträgen aus dem Quellsystem RIPOL nach Artikel 17 der RIPOL-Verordnung 15. Oktober 2008[^18];
+- d. bei Einträgen aus dem Quellsystem N-SIS nach den Artikeln 49–50 der N‑SIS Verordnung vom 7. Mai 2008[^19];
 - e. bei Einträgen aus den polizeilichen Informationssystemen der mitwirkenden Kantone nach dem anwendbaren kantonalen Recht.
 
 <sup>2</sup> Personen, über die in den Quellsystemen keine Daten bearbeitet wurden, informiert fedpol drei Jahre nach Eingang ihres Gesuches über diese Tatsache.
@@ -163,8 +164,8 @@ Der oder die Datenschutzbeauftragte kann die Protokollierung zu folgenden Zwecke
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^18] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^19].[^20]
+- a. die Verordnung vom 14. Juni 1993[^20] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^21].[^22]
 
 <sup>2</sup> Die angeschlossenen Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -189,7 +190,7 @@ Die Kantone übernehmen:
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. November 2006[^21] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
+Die Verordnung vom 22. November 2006[^23] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -260,7 +261,7 @@ Anhang
 |  | Personenidentifizierung | Eintragungsdatum | Eintragungsgrund | Zuständige Behörde | Informationsquelle |
 |---|---|---|---|---|---|
 | Abteilung Nationale Polizeisysteme | X | X | X | X | X |
-| Zentralstellen Waffen/Sprengstoff und Pyrotechnik | X | X | X | X | X |
+| Zentralstellen Waffen und Explosivstoffe | X | X | X | X | X |
 | Fachbereich Hooliganismus | X | X | X | X | X |
 
 ## Bundesamt für Justiz
@@ -337,18 +338,20 @@ Anhang
 [^4]: SR 351.1
 [^5]: Fassung gemäss Anhang 3 Ziff. 5 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
 [^6]: SR 120
-[^7]: SR 361.2
-[^8]: SR 360.2
-[^9]: SR 361.0
-[^10]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
-[^11]: SR 235.1
-[^12]: SR 152.1
-[^13]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
-[^14]: SR 360.2
-[^15]: SR 361.2
-[^16]: SR 361.0
-[^17]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
-[^18]: SR 235.11
-[^19]: SR 120.73
-[^20]: Fassung gemäss Anhang Ziff. 21 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^21]: [AS 2006 4875, 2008 3215]
+[^7]: Eingefügt durch Anhang 2 Ziff. 8 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^8]: SR 941.42
+[^9]: SR 361.2
+[^10]: SR 360.2
+[^11]: SR 361.0
+[^12]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
+[^13]: SR 235.1
+[^14]: SR 152.1
+[^15]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
+[^16]: SR 360.2
+[^17]: SR 361.2
+[^18]: SR 361.0
+[^19]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
+[^20]: SR 235.11
+[^21]: SR 120.73
+[^22]: Fassung gemäss Anhang Ziff. 21 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^23]: [AS 2006 4875; 2008 3215]

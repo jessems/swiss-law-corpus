@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordonnance du 15 octobre 2008 sur l'index national de police"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20210401-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur l’index national de police
 
-du 15 octobre 2008 (Etat le 1<sup>er</sup> avril 2021)
+du 15 octobre 2008 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -89,7 +89,8 @@ Les unités administratives suivantes de la Confédération disposent d’un acc
 - j. le commandement de la Sécurité militaire pour l’accomplissement de ses tâches de police judiciaire et de police de sécurité dans le domaine de l’armée;
 - k. [^7] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes en vertu de l’art. 21, al. 1, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^8];
 - l. le conseiller à la protection des données de fedpol;
-- m. le chef de projet et les administrateurs système du fournisseur de prestations informatiques mandaté par le Département fédéral de justice et police (DFJP) pour la maintenance technique du système.
+- m. le chef de projet et les administrateurs système du fournisseur de prestations informatiques mandaté par le Département fédéral de justice et police (DFJP) pour la maintenance technique du système;
+- n.[^9] le service de fedpol chargé de l’accomplissement des tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^10].
 
 <sup>2</sup>
 
@@ -104,17 +105,17 @@ L’accès en ligne aux données désignées à l’art. 4 est également accord
 
 La durée de conservation des données découle:
 
-- a. pour les données issues du système-source IPAS, de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^9];
-- b. pour les données issues du système-source JANUS, de l’art. 22 de l’ordonnance JANUS du 15 octobre 2008[^10];
-- c. pour les données issues du système-source RIPOL, de l’art. 20 de l’ordonnance RIPOL du 15 octobre 2008[^11];
-- d. pour les données issues du système-source N-SIS, des art. 43 à 45 de l’ordonnance N-SIS du 7 mai 2008[^12];
+- a. pour les données issues du système-source IPAS, de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^11];
+- b. pour les données issues du système-source JANUS, de l’art. 22 de l’ordonnance JANUS du 15 octobre 2008[^12];
+- c. pour les données issues du système-source RIPOL, de l’art. 20 de l’ordonnance RIPOL du 15 octobre 2008[^13];
+- d. pour les données issues du système-source N-SIS, des art. 43 à 45 de l’ordonnance N-SIS du 7 mai 2008[^14];
 - e. pour les données issues des systèmes d’information de police des cantons participants, du droit cantonal applicable.
 
 ###### Art. 7 Archivage
 
-<sup>1</sup> Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^13], la remise de données du système d’information aux Archives fédérales selon l’art. 2, al. 2, let. a à c est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^14].
+<sup>1</sup> Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^15], la remise de données du système d’information aux Archives fédérales selon l’art. 2, al. 2, let. a à c est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^16].
 
-<sup>2</sup> La remise aux Archives fédérales de données issues du système d’information au sens de l’art 2, al. 2, let. d, est régie par l’art. 47 de l’ordonnance N-SIS du 7 mai 2008[^15].
+<sup>2</sup> La remise aux Archives fédérales de données issues du système d’information au sens de l’art 2, al. 2, let. d, est régie par l’art. 47 de l’ordonnance N-SIS du 7 mai 2008[^17].
 
 <sup>3</sup> La remise pour archivage de données issues des systèmes d’information de police des cantons participants est régie par le droit cantonal applicable.
 
@@ -126,10 +127,10 @@ La durée de conservation des données découle:
 
 Le droit des personnes inscrites dans l’index à obtenir des informations sur des données les concernant, à les faire rectifier ou à les faire supprimer découle:
 
-- a. pour les inscriptions issues du système-source JANUS, de l’art. 25 de l’ordonnance JANUS du 15 octobre 2008[^16];
-- b. pour les inscriptions issues du système-source IPAS, de l’art. 11 de l’ordonnance IPAS du 15 octobre 2008[^17];
-- c. pour les inscriptions issues du système-source RIPOL, de l’art. 17 de l’ordonnance RIPOL du 15 octobre 2008[^18];
-- d. pour les inscriptions issues du système-source N-SIS, des art. 49 et 50 de l’ordonnance N-SIS du 7 mai 2008[^19];
+- a. pour les inscriptions issues du système-source JANUS, de l’art. 25 de l’ordonnance JANUS du 15 octobre 2008[^18];
+- b. pour les inscriptions issues du système-source IPAS, de l’art. 11 de l’ordonnance IPAS du 15 octobre 2008[^19];
+- c. pour les inscriptions issues du système-source RIPOL, de l’art. 17 de l’ordonnance RIPOL du 15 octobre 2008[^20];
+- d. pour les inscriptions issues du système-source N-SIS, des art. 49 et 50 de l’ordonnance N-SIS du 7 mai 2008[^21];
 - e. pour les inscriptions issues des systèmes d’information de police des cantons participants, du droit cantonal applicable.
 - [tab] 2 Les personnes dont les données n’ont pas été traitées dans les systèmes-sources sont informées en conséquence par fedpol trois ans après réception de leur demande.
 
@@ -160,8 +161,8 @@ Le conseiller à la protection des données peut utiliser le procès-verbal aux 
 
 La sécurité des données est garantie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^20];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^21].[^22]
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^22];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^23].[^24]
 
 <sup>2</sup> Les organes rattachés à l’index prennent les mesures nécessaires du point de vue organisationnel et technique, conformément aux dispositions de la législation sur la protection des données, pour empêcher les tiers non autorisés d’accéder aux données.
 
@@ -186,7 +187,7 @@ Les cantons assument:
 
 ###### Art. 15 Abrogation du droit en vigueur
 
-L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^23] est abrogée.
+L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^25] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -261,7 +262,7 @@ vide = pas d’accès
 |  | Identification de personnes | Date de l’inscription | Motif de l’inscription | Autorité compétente | Source des informations |
 |---|---|---|---|---|---|
 | Division nationale Systèmes de police | X | X | X | X | X |
-| Offices centraux Armes / Explosifs et Pyrotechnie | X | X | X | X | X |
+| Offices centraux des explosifs et des armes | X | X | X | X | X |
 | Domaine Hooliganisme | X | X | X | X | X |
 
 ## Office fédéral de la justice
@@ -340,18 +341,20 @@ vide = pas d’accès
 [^6]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4613).
 [^7]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
 [^8]: RS 120
-[^9]: RS 361.2
-[^10]: RS 360.2
-[^11]: RS 361.0
-[^12]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
-[^13]: RS 235.1
-[^14]: RS 152.1
-[^15]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
-[^16]: RS 360.2
-[^17]: RS 361.2
-[^18]: RS 361.0
-[^19]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
-[^20]: RS 235.11
-[^21]: RS 120.73
-[^22]: Nouvelle teneur selon l’annexe ch. 21 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^23]: [RO 2006 4875, 2008 3215]
+[^9]: Introduite par l’annexe 2 ch. 8 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^10]: RS 941.42
+[^11]: RS 361.2
+[^12]: RS 360.2
+[^13]: RS 361.0
+[^14]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
+[^15]: RS 235.1
+[^16]: RS 152.1
+[^17]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
+[^18]: RS 360.2
+[^19]: RS 361.2
+[^20]: RS 361.0
+[^21]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
+[^22]: RS 235.11
+[^23]: RS 120.73
+[^24]: Nouvelle teneur selon l’annexe ch. 21 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^25]: [RO 2006 4875, 2008 3215]
