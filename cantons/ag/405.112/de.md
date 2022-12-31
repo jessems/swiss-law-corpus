@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215400/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste (V Schuldienste)
-Vom 3. Mai 2017 (Stand 1. Januar 2022)
+Vom 3. Mai 2017 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60 Abs. 3, 60a Abs. 4, 5 und 8, 61 Abs. 5 und 6, 61a Abs. 2, 62
@@ -97,8 +97,7 @@ SAR 150.711
 405.112
 § 8
 Standorte
-1 Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden,
-Bad Zurzach 1), Rheinfelden, Wohlen und Zofingen.
+1 Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden, Bad Zurzach 1), Rheinfelden, Wohlen und Zofingen.
 2 Das BKS legt das Einzugsgebiet der Regionalstellen fest. Dabei berücksichtigt es
 die Erreichbarkeit mit öffentlichen Verkehrsmitteln.
 3 Die Regionalstellen sorgen mit Aussenstellen für die Sicherstellung eines gleichwertigen und schulnahen Angebots.
@@ -120,7 +119,7 @@ Bereitstellen von Informationen und Auskunftserteilung zum Bildungs- und
 Berufsangebot,
 b)
 Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
-bbis) * Standortbestimmungen und Potentialabklärungen für Personen ab dem vollendeten 40. Altersjahr im Rahmen des Programms viamia zur Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit, 2)
+bbis) * Standortbestimmungen und Potentialabklärungen für Personen ab dem vollendeten 40. Altersjahr im Rahmen des Programms viamia zur Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit,
 c)
 Gruppenberatungen,
 d)
@@ -128,11 +127,8 @@ Informationsveranstaltungen.
 
 1)
 
-2)
-
 Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
 Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
-Diese Bestimmung gilt vom 1. Januar 2022 bis 31. Dezember 2022.
 
 3
 
@@ -165,8 +161,8 @@ schulischen Konflikten und Krisensituationen,
 e) * Standortbestimmung, Laufbahnberatung und -entwicklung,
 f) * Beratung bei sexueller Belästigung und Mobbing am Arbeitsplatz.
 4 Das unentgeltliche Grundangebot gemäss den Absätzen 1 und 2 wird in enger Zusammenarbeit mit den Schulen und Ausbildungsbetrieben erbracht.
-5 Das unentgeltliche Grundangebot der Lehrpersonenberatung gemäss Absatz 3
-lit. c–e ist pro Person auf höchstens 270 Minuten innert drei Jahren begrenzt. *
+5 Das unentgeltliche Grundangebot der Lehrpersonenberatung gemäss Absatz 3 lit. c–
+e ist pro Person auf höchstens 270 Minuten innert drei Jahren begrenzt. *
 § 11
 Kostenpflichtige Leistungen und Preise
 1 Folgende Angebote und Leistungen sind für die Leistungsbezügerinnen und -bezüger kostenpflichtig:
@@ -436,8 +432,9 @@ ist verantwortlich für die Erstellung des Pflichtenhefts der Fachkräfte für S
 8. Schlussbestimmung
 § 37
 Inkrafttreten
-1 Die §§ 1–18 und 37 dieser Verordnung treten am 1. Januar 2018 in Kraft,
-die §§ 19–36 am 1. August 2018.
+1 Die §§ 1–18 und 37 dieser Verordnung treten am 1. Januar 2018 in Kraft, die §§ 19–
+36 am 1. August 2018.
+2 Die Geltungsdauer von § 10 Abs. 1 lit. b bis wird bis 31. Dezember 2024 verlängert. *
 
 Aarau, 3. Mai 2017
 
@@ -449,8 +446,8 @@ TRIVIGNO
 10
 
 405.112
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 25.10.2017
 27.02.2019
 27.02.2019
@@ -459,6 +456,8 @@ Beschluss
 29.04.2020
 07.04.2021
 15.09.2021
+07.09.2022
+07.09.2022
 
 Inkrafttreten
 01.08.2018
@@ -469,6 +468,8 @@ Inkrafttreten
 01.08.2020
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 
 Element
 § 5 Abs. 1, lit. a)
@@ -479,6 +480,8 @@ Element
 § 5 Abs. 1, lit. a)
 § 24 Abs. 2, lit. a)
 § 10 Abs. 1, lit. bbis)
+§ 10 Abs. 1, lit. bbis)
+§ 37 Abs. 2
 
 Änderung
 geändert
@@ -487,6 +490,8 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -499,6 +504,8 @@ AGS Fundstelle
 2020/9-07
 2021/12-18
 2021/18-11
+2022/15-07
+2022/15-07
 
 11
 
@@ -509,32 +516,38 @@ Element
 § 5 Abs. 1, lit. a)
 § 5 Abs. 1, lit. a)
 § 10 Abs. 1, lit. bbis)
+§ 10 Abs. 1, lit. bbis)
 § 10 Abs. 3, lit. e)
 § 10 Abs. 3, lit. f)
 § 10 Abs. 5
 § 24 Abs. 2, lit. a)
+§ 37 Abs. 2
 
 12
 
-Beschluss
+Beschlussdatum
 27.02.2019
 25.10.2017
 29.04.2020
 15.09.2021
+07.09.2022
 27.02.2019
 27.02.2019
 27.02.2019
 07.04.2021
+07.09.2022
 
 Inkrafttreten
 01.05.2019
 01.08.2018
 01.08.2020
 01.01.2022
+01.01.2023
 01.05.2019
 01.05.2019
 01.05.2019
 01.01.2022
+01.01.2023
 
 Änderung
 geändert
@@ -542,16 +555,20 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2019/2-03
 2018/4-03
 2020/9-07
 2021/18-11
+2022/15-07
 2019/2-03
 2019/2-03
 2019/2-03
 2021/12-18
+2022/15-07
