@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20221201-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Dezember 2022)
+vom 26. Oktober 2011 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -2518,7 +2518,7 @@ Anhang 2
 
 (Art. 4 und 28)
 
-# Zollansätze der Marktordnungen Saatgetreide, Futtermittel, Ölsaaten, Zollansätze von Waren, bei deren Verarbeitung <br>Futtermittel anfallen, sowie Zollansätze von Grobgetreide zur menschlichen Ernährung
+# Zollansätze der Marktordnungen Saatgetreide, Futtermittel, Ölsaaten, Zollansätze von Waren, bei deren Verarbeitung<br>Futtermittel anfallen, sowie Zollansätze von Grobgetreide zur menschlichen Ernährung
 
 | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2539,31 +2539,31 @@ Anhang 2
 | 0802.2210 | 0.00 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 0.00 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 0.00 |  | 0813.5021 | 0.00 |  | 0813.5081 | 0.00 |  | 0813.5092 | 0.00 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 0.00 |  | 1001.1939 | 0.00 |  |
-| 1001.1940 | 0.00 |  | 1001.9100 | 40.00 |  | 1001.9931 | 0.00 |  | 1001.9939 | 0.00 |  |
-| 1001.9940 | 0.00 |  | 1002.1000 | 55.00 |  | 1002.9031 | 0.00 |  | 1002.9039 | 0.00 |  |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 1.00 | * | 1001.1939 | 0.00 |  |
+| 1001.1940 | 0.00 |  | 1001.9100 | 40.00 |  | 1001.9931 | 1.00 | * | 1001.9939 | 0.00 |  |
+| 1001.9940 | 0.00 |  | 1002.1000 | 55.00 |  | 1002.9031 | 1.00 | * | 1002.9039 | 0.00 |  |
 | 1002.9040 | 0.00 |  | 1003.1000 | 51.50 |  | 1003.9020 | 0.00 |  | 1003.9030 | 0.00 |  |
-| 1003.9041 | 0.00 |  | 1003.9051 | 0.00 |  | 1003.9059 | 0.00 |  | 1003.9060 | 0.00 |  |
-| 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 0.00 |  | 1004.9039 | 0.00 |  |
-| 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 0.00 |  | 1005.9031 | 0.00 |  |
-| 1005.9039 | 0.00 |  | 1005.9040 | 0.00 |  | 1006.1021 | 0.00 |  | 1006.1029 | 0.00 |  |
-| 1006.2021 | 0.00 |  | 1006.2029 | 0.00 |  | 1006.3021 | 0.00 |  | 1006.3029 | 0.00 |  |
-| 1006.4021 | 0.00 |  | 1006.4029 | 0.00 |  | 1007.9031 | 0.00 |  | 1007.9039 | 0.00 |  |
-| 1007.9040 | 0.00 |  | 1008.1031 | 0.00 |  | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
-| 1008.2931 | 0.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 0.00 |  |
-| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 0.00 |  | 1008.4039 | 0.00 |  |
-| 1008.4040 | 0.00 |  | 1008.5031 | 0.00 |  | 1008.5039 | 0.00 |  | 1008.5040 | 0.00 |  |
-| 1008.6010 | 57.00 |  | 1008.6041 | 0.00 |  | 1008.6049 | 0.00 |  | 1008.6050 | 0.00 |  |
-| 1008.9035 | 0.00 |  | 1008.9037 | 0.00 |  | 1008.9040 | 0.00 |  | 1101.0051 | 5.00 | * |
-| 1101.0059 | 4.00 | * | 1102.2010 | 20.00 |  | 1102.2020 | 0.00 |  | 1102.9013 | 10.00 |  |
-| 1102.9045 | 2.00 |  | 1102.9046 | 0.00 |  | 1102.9052 | 0.00 |  | 1102.9062 | 9.00 | * |
-| 1103.1112 | 8.00 | * | 1103.1192 | 6.00 | * | 1103.1320 | 4.00 |  | 1103.1390 | 20.00 |  |
-| 1103.1912 | 5.00 |  | 1103.1922 | 14.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 0.00 |  |
-| 1103.1993 | 6.00 | * | 1103.2012 | 5.00 | * | 1103.2022 | 2.00 |  | 1103.2092 | 5.00 | * |
-| 1104.1220 | 15.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 6.00 | * | 1104.1922 | 7.00 | * |
-| 1104.1929 | 20.00 |  | 1104.1993 | 6.00 | * | 1104.2220 | 20.00 |  | 1104.2230 | 14.00 |  |
-| 1104.2320 | 0.00 |  | 1104.2390 | 20.00 |  | 1104.2912 | 6.00 | * | 1104.2923 | 1.00 |  |
-| 1104.2932 | 20.00 |  | 1104.2933 | 6.00 | * | 1104.2993 | 4.00 | * | 1104.3070 | 0.00 |  |
+| 1003.9041 | 0.00 |  | 1003.9051 | 1.00 | * | 1003.9059 | 0.00 |  | 1003.9060 | 0.00 |  |
+| 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 1.00 | * | 1004.9039 | 0.00 |  |
+| 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 0.00 |  | 1005.9031 | 1.00 | * |
+| 1005.9039 | 0.00 |  | 1005.9040 | 0.00 |  | 1006.1021 | 1.00 | * | 1006.1029 | 0.00 |  |
+| 1006.2021 | 1.00 | * | 1006.2029 | 0.00 |  | 1006.3021 | 1.00 | * | 1006.3029 | 0.00 |  |
+| 1006.4021 | 1.00 | * | 1006.4029 | 0.00 |  | 1007.9031 | 1.00 | * | 1007.9039 | 0.00 |  |
+| 1007.9040 | 0.00 |  | 1008.1031 | 1.00 | * | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
+| 1008.2931 | 1.00 | * | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 1.00 | * |
+| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 1.00 | * | 1008.4039 | 0.00 |  |
+| 1008.4040 | 0.00 |  | 1008.5031 | 1.00 | * | 1008.5039 | 0.00 |  | 1008.5040 | 0.00 |  |
+| 1008.6010 | 57.00 |  | 1008.6041 | 1.00 | * | 1008.6049 | 1.00 | * | 1008.6050 | 0.10 | * |
+| 1008.9035 | 1.00 | * | 1008.9037 | 0.00 |  | 1008.9040 | 0.00 |  | 1101.0051 | 7.00 | * |
+| 1101.0059 | 6.00 | * | 1102.2010 | 20.00 |  | 1102.2020 | 1.00 | * | 1102.9013 | 12.00 | * |
+| 1102.9045 | 4.00 | * | 1102.9046 | 2.00 | * | 1102.9052 | 0.00 |  | 1102.9062 | 11.00 | * |
+| 1103.1112 | 10.00 | * | 1103.1192 | 8.00 | * | 1103.1320 | 6.00 | * | 1103.1390 | 20.00 |  |
+| 1103.1912 | 7.00 | * | 1103.1922 | 14.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 0.00 |  |
+| 1103.1993 | 8.00 | * | 1103.2012 | 7.00 | * | 1103.2022 | 4.00 | * | 1103.2092 | 7.00 | * |
+| 1104.1220 | 15.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 8.00 | * | 1104.1922 | 8.00 | * |
+| 1104.1929 | 20.00 |  | 1104.1993 | 8.00 | * | 1104.2220 | 20.00 |  | 1104.2230 | 14.00 |  |
+| 1104.2320 | 0.00 |  | 1104.2390 | 20.00 |  | 1104.2912 | 8.00 | * | 1104.2923 | 1.00 |  |
+| 1104.2932 | 20.00 |  | 1104.2933 | 7.00 | * | 1104.2993 | 6.00 | * | 1104.3070 | 0.00 |  |
 | 1104.3081 | 0.00 |  | 1104.3093 | 0.00 |  | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
 | 1106.1010 | 0.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 12.00 |  | 1107.1013 | 0.00 |  |
 | 1107.1094 | 0.00 |  | 1107.2013 | 0.00 |  | 1107.2094 | 0.00 |  | 1108.1120 | 0.00 |  |
@@ -2626,17 +2626,17 @@ Anhang 2
 | 1702.3033 | 0.00 |  | 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  |
 | 1703.9091 | 0.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 0.00 |  | 2102.1091 | 0.00 |  |
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
-| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 11.00 | * | 2302.3020 | 0.00 | * |
-| 2302.4030 | 1.00 | * | 2302.4091 | 1.00 | * | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
+| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 11.00 |  | 2302.3020 | 0.00 |  |
+| 2302.4030 | 1.00 |  | 2302.4091 | 1.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
 | 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 0.00 |  | 2303.3010 | 0.00 |  |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
 | 2306.3010 | 0.00 |  | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
 | 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 0.00 |  | 2308.0060 | 0.00 |  |
-| 2309.9011 | 0.00 |  | 2309.9041 | 0.00 |  | 2309.9081 | 161.40 | * | 2309.9082 | 0.00 |  |
+| 2309.9011 | 0.00 |  | 2309.9041 | 0.00 |  | 2309.9081 | 161.50 | * | 2309.9082 | 0.00 |  |
 | 2309.9089 | 0.00 |  | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
-| **[1]** Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet. |  |  |  |  |  |  |  |  |  |  |  |
+| **[1]**Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet. |  |  |  |  |  |  |  |  |  |  |  |
 
 Anhang 3
 
@@ -2717,12 +2717,8 @@ Anhang 3
 |  |  | (Tonnen) |
 | 07.2 | Milchpulver | **300** |
 | 07.3 | Verschiedene Milchprodukte | 210 |
-| 07.4 | Butter und andere Fettstoffe aus der Milch | 100 |
-| 07.4.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 15. Februar bis 31. Dezember 2022 | <br>1000 |
-| 07.4.2 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. April bis 31. Dezember 2022 | <br>2000 |
-| 07.4.3 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. Juli bis 31. Dezember 2022 | **1000** |
-| 07.4.4 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 22. August bis 31. Dezember 2022 | 1000 |
-| 07.4.5 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 17. Oktober bis 31. Dezember 2022 | 1000 |
+| 07.4 | Butter und andere Fettstoffe aus der Milch | **100** |
+| 07.4.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2023: 1. Januar bis 31. Dezember 2023 | **3000** |
 | 07.5 | «Fontalkontingent» | **2624** |
 |  |  | [4] |
 | 07.6 | Übrige Milchprodukte | **[5]** |
@@ -2758,18 +2754,13 @@ Anhang 3
 | **[1]** | **[1]** | **[1]** |
 | 14 | Kartoffeln und Kartoffelprodukte, in Kartoffeläquivalenten, davon: | **23 750** |
 | 14.1 | Saatkartoffeln | **4000** |
-| 14.1.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 31. Dezember 2022 | 3000 |
 | 14.2 | Veredelungskartoffeln | **9250** |
-| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 30. Juni 2022 | 25 000 |
-| 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 30. Juni 2022 | **20 000** |
-| 14.2.3 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 17. Oktober bis 31. Dezember 2022 | **15 000** |
+| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: 1. bis 31. Januar 2023 | **5000** |
 | 14.3 | Speisekartoffeln | **6500** |
-| 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 15. Juli 2022 | **20 000** |
-| 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 15. Mai bis 31. Juli 2022 | **5000** |
 | 14.4 | Kartoffelprodukte, davon: | **4000** |
-| 14.4.1 | Warenkategorie Halbfabrikate | **1500** |
-| 14.4.2 | Warenkategorie Fertigprodukte | **2500** |
-| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
+| 14.4.1 | Warenkategorie Halbfabrikate | **1000** |
+| 14.4.2 | Warenkategorie Fertigprodukte | **3000** |
+| [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
 
 ## 8. Marktordnung Frisches Gemüse
 
@@ -2839,13 +2830,11 @@ Anhang 4
 
 | Zollkontingentsteilmenge | Periode für die Einfuhr zum KZA |
 |---|---|
-| 30 000 t brutto | 5. Januar – 31. Dezember |
-| 20 000 t brutto | 2. März – 31. Dezember |
-| 20 000 t brutto | 1. April – 31. Dezember |
-| 20 000 t brutto | 3. Mai – 31. Dezember |
-| 20 000 t brutto | 1. Juni – 31. Dezember |
-| 10 000 t brutto | 1. September – 31. Dezember |
-| 10 000 t brutto | 3. November – 31. Dezember |
+| 20 000 t brutto | 4. Januar – 31. Dezember |
+| 20 000 t brutto | 1. März – 31. Dezember |
+| 10 000 t brutto | 3. Mai – 31. Dezember |
+| 10 000 t brutto | 5. September – 31. Dezember |
+| 10 000 t brutto | 7. November – 31. Dezember |
 
 Anhang 5
 
