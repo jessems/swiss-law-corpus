@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "851.111"
 title: "Arrêté portant adaptation des limites de revenu et de fortune ainsi que du montant maximal des avances en matière d'avance et de versement provisionnel de contributions d'entretien"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200698/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8436"
 format: "pdf"
 ---
@@ -47,16 +47,17 @@ c) dès le cinquième enfant, par enfant
  limite de fortune, en général (art. 5, al. 1, OARPA)
  limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
 
-2 127 francs;
-3 229 francs5);
-855 francs5);
-570 francs5);
-285 francs5);
-744 francs;
-2 507 francs5);
-319 francs;
-31 898 francs;
-10 633 francs.
+2 261 francs;
+3 370 francs;
+876 francs;
+584 francs;
+292 francs;
+791 francs;
+2 600 francs;
+339 francs;
+33 916 francs;
+11 305 francs.
+5)7)
 
 1
 
@@ -70,10 +71,10 @@ b) pour les deux premiers enfants, par enfant
 c) pour les troisième et quatrième enfants, par enfant
 d) dès le cinquième enfant, par enfant
 
-817 francs5);
-855 francs5);
-570 francs5);
-285 francs5).
+837 francs;
+876 francs;
+584 francs;
+292 francs.5)7)
 
 3 La part des montants n'entrant pas en compte pour l'adaptation en fonction
 
@@ -96,14 +97,11 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
+
 1)
 2)
 3)
 4)
-
-5)
-
-6)
 
 RSJU 851.1
 RSJU 851.11
@@ -112,6 +110,17 @@ Nouvelle teneur du préambule selon le ch. I de l'arrêté du 16 décembre 2008,
 depuis le 1er janvier 2009. Nouvelle teneur du préambule selon le ch. I de l'arrêté du 7
 décembre 2010, en vigueur depuis le 1er janvier 2011. Nouvelle teneur du préambule
 selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1 er janvier 2013.
+
+2
+
+851.111
+
+5)
+
+6)
+
+7)
+
 Nouvelle teneur selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur depuis le
 1er janvier 2009. Nouvelle teneur selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur
 depuis le 1er janvier 2011. Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012,
@@ -121,5 +130,11 @@ l’arrêté du 29 janvier 2019, en vigueur depuis le 1er janvier 2019. Nouvelle
 ch. I de l’arrêté du 16 février 2021, en vigueur depuis le 1er janvier 2021
 Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le
 1er janvier 2013
+Nouvelle teneur selon le ch. I de l'arrêté du 10 janvier 2023, en vigueur depuis le
+1er janvier 2023
 
-2
+3
+
+851.111
+
+4
