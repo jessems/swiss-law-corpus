@@ -1,26 +1,26 @@
 ---
 jurisdiction: "NE"
 number: "152.511.21"
-title: "Arrêté concernant l’allocation de renchérissement des titulaires de fonctions publiques, ainsi que des membres de la magistrature de l’ordre judiciaire pour l’année 2022"
+title: "Arrêté concernant l’allocation de renchérissement des titulaires de fonctions publiques, ainsi que des membres de la magistrature de l’ordre judiciaire pour l’année 2023"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213431/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12399"
 format: "pdf"
 ---
 
 152.511.21
-15
+14
 décembre
-2021
+2022
 
 Arrêté
 concernant l’allocation de renchérissement des titulaires
 de fonctions publiques, ainsi que des membres de la
-magistrature de l’ordre judiciaire pour l’année 2022
+magistrature de l’ordre judiciaire pour l’année 2023
 
 État au
-1er janvier 2022
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu les articles 53 et 56 de la loi sur le statut de la fonction publique (LSt), du 28
@@ -35,32 +35,27 @@ de décembre 2010 ;
 considérant que la LSt prévoit que l'allocation de renchérissement versée
 annuellement aux titulaires de fonctions publiques se base sur la valeur de l'IPC
 du 31 mai de l'année précédente ;
-considérant qu’une réserve d’indexation négative de 1.3 point subsiste en 2021
+considérant qu’une réserve d’indexation négative de 0.2 point subsiste en 2022
 entre l’évolution de l’IPC et celle de l’allocation de renchérissement ;
-considérant qu'au 31 mai 2021, l'IPC a progressé de 0.6 point par rapport à
+considérant qu'au 31 mai 2022, l'IPC a progressé de 2.9 points par rapport à
 l’année précédente ;
 sur la proposition du conseiller d'État, chef du Département de l’économie, de la
 sécurité et de la culture, et de la conseillère d’État, cheffe du Département de la
 formation, de la digitalisation et des sports,
 arrête :
 
-Article premier Dès le 1er janvier 2022, le taux de l'allocation unique de
+Article premier Dès le 1er janvier 2023, le taux de l'allocation unique de
 renchérissement servie aux titulaires de fonctions publiques et aux membres de
-la magistrature de l'ordre judiciaire est fixée à 0,0%.
+la magistrature de l'ordre judiciaire est fixée à 1.8%.
 Art. 2 Le Département de l’économie, de la sécurité et de la culture et le
 Département de la formation, de la digitalisation et des sports sont chargés de
 l'application du présent arrêté.
-Art. 3 Le présent arrêté entre en vigueur au 1er janvier 2022. Il a effet jusqu'au
-31 décembre 2022.
+Art. 3 Le présent arrêté entre en vigueur au 1er janvier 2023. Il a effet jusqu'au
+31 décembre 2023.
 Art. 4 Le présent arrêté est publié dans la Feuille officielle et inséré au Recueil
-
-FO 2021 No 50
+systématique de la législation neuchâteloise.
+FO 2022 No 50
 1) RSN 150.6
 2) RSN 162.7
 
 1
-
-152.511.21
-systématique de la législation neuchâteloise.
-
-2
