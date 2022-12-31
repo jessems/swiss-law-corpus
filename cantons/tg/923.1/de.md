@@ -1,349 +1,299 @@
 ---
 jurisdiction: "TG"
 number: "923.1"
-title: "Gesetz über die Fischerei"
+title: "Fischereigesetz"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/214333/de"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/923.1/versions/2629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17691"
-format: "pdf"
+format: "lexwork"
 ---
 
 923.1
 
-Gesetz über die Fischerei
-vom 27. September 1976 (Stand 1. April 2002)
+Fischereigesetz \*
 
-1. Zweck und Fischereiregal
-§ 1
-Zweck
-1 Es ist Aufgabe des Kantons, die Gewässer als Lebensraum von Fischen, Krebsen
-und Amphibien zu erhalten und zu pflegen.
-§ 2
-Regal
-1 Dem Kanton steht die Hoheit an allen Gewässern zu, in denen Fische, Krebse oder
-Amphibien leben können.
-2 Diese Gewässer unterstehen der eidgenössischen Gesetzgebung.
-§ 3
-Inhalt des Regals
-1 Das Hoheitsrecht des Staates besteht in der Aufsicht über alle Regalgewässer, in
-der Befugnis, Bestimmungen über deren Erhaltung, Gestaltung und Bewirtschaftung
-zu erlassen, und in der Kompetenz, das Recht auf den Fang von Fischen, Krebsen
-oder Fischnährtieren zu verleihen.
-2 Vorbehalten bleiben die Bestimmungen von Staatsverträgen über internationale
-Gewässer.
+(FiG)
 
-2. Besondere Fischereirechte
-§ 4
-Fischenzen
-1 Von der Verleihung des Rechts auf Fischfang durch den Staat sind Gewässer ausgenommen, an denen private oder körperschaftliche Fischereirechte im Verfahren
-nach § 21 bis § 24 nachgewiesen werden.
-§ 5
-Weiherfischereirechte
-1 Private Fischereirechte an natürlichen und künstlichen Weihern werden anerkannt,
-unter Vorbehalt des Bereinigungsverfahrens gemäss § 21 bis § 24 sowie anderer gesetzlicher, namentlich gewässerschutzpolizeilicher Bestimmungen.
+vom 27.09.1976 (Stand 01.01.2023)
 
-* Änderungstabelle am Schluss des Erlasses
+# 1. Zweck und Fischereiregal
 
-1
+###### § 1 Zweck
 
-923.1
+<sup>1</sup> Es ist Aufgabe des Kantons, die Gewässer als Lebensraum von Fischen, Krebsen, Amphibien und Fischnährtieren zu erhalten und zu pflegen. \*
 
-Fischereigesetz
+<sup>2</sup> Die natürlichen Bestände der Fische, Krebse, Amphibien und Fischnährtiere sind dabei nach Möglichkeit wiederherzustellen. \*
 
-Die Neuerstellung solcher Weiher bedarf einer Bewilligung des Kantons, der auch
-das private Fischereirecht einräumen kann. *
-3 Die Bewilligung kann mit betrieblichen Auflagen verknüpft werden. *
-4 Unter Vorbehalt von § 4 haben die Berechtigten Konzessionsgebühren zu entrichten.
-2
+<sup>3</sup> Die nachhaltige Nutzung der Fischereigewässer ist zu fördern. \*
 
-§ 6
-Gemeindefischereirechte
-1 Der Staat überlässt den Munizipalgemeinden 1) die Kompetenz, das Recht auf
-Fischfang zu verpachten. Davon unberührt bleiben alle bisher vom Staat vergebenen
-Gewässer sowie die besonderen Fischereirechte gemäss § 4, § 5, § 7 und § 8.
-2 Die Erträgnisse der Gemeinden aus den Fischpachten sind zur Erhaltung und Verbesserung des Lebensraums von Fischen oder Amphibien zu verwenden.
-3 Der Regierungsrat erlässt Bestimmungen über die Verpachtung dieser Gewässer.
-4 Gegen den Zuschlag von Fischpachten durch die Gemeinde kann innert 20 Tagen
-beim zuständigen Departement des Regierungsrates Rekurs erhoben werden. Der
-Entscheid des Departementes unterliegt der Beschwerde an das Verwaltungsgericht. *
-§ 7
-Fang von Krebsen und Fischnährtieren
-1 Die Kompetenz, das Recht auf den Fang von Krebsen und Fischnährtieren zu verleihen, steht ausschliesslich dem Kanton zu.
-2 Die Bewilligung kann mit Auflagen verbunden werden.
-§ 8
-Freiangelei
-1 Soweit nicht Fischenzen gemäss § 4 entgegenstehen, ist die Uferfischerei mit festem Zapfen und einfacher Angel am Bodensee, Seerhein, Untersee und Rhein für je dermann frei.
-2 Der Regierungsrat kann die Freiangelei auch auf anderen Gewässern gestatten.
+###### § 2 Regal
 
-3. Übergang von besonderen Fischereirechten an den Staat
-§ 9
-Entzug
-1 Fischenzen können vom Regierungsrat zugunsten des Kantons entzogen werden,
-wenn die Berechtigten vom Kanton vorgeschriebene, wesentliche Bewirtschaftungsgrundsätze missachten.
+<sup>1</sup> Dem Kanton steht die Hoheit an allen Gewässern zu, in denen Fische, Krebse, Amphibien oder Fischnährtiere leben können. \*
 
-1)
+<sup>2</sup> Diese Gewässer unterstehen der eidgenössischen Gesetzgebung.
 
-2
+###### § 3 Inhalt des Regals
 
-Jetzt Politische Gemeinden.
+<sup>1</sup> Das Hoheitsrecht des Kantons besteht in der Aufsicht über alle Regalgewässer, in der Befugnis, Bestimmungen über deren Erhaltung, Gestaltung und Bewirtschaftung zu erlassen, und in der Kompetenz, das Recht auf den Fang von Fischen, Krebsen oder Fischnährtieren zu verleihen. \*
 
-Fischereigesetz
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen von Staatsverträgen über internationale Gewässer.
 
-923.1
+# 2. Besondere Fischereirechte
 
-Der Entzug erfolgt nach den Bestimmungen über die Enteignung 2). Eine allfällige
-Entschädigung richtet sich nach dem Wert der Fangergebnisse. Wenn der Wert der
-entzogenen Fischenz nur oder doch vorwiegend durch die Hege- und Bewirtschaftungsmassnahmen der direkt oder indirekt angrenzenden Fischereigewässer erreicht
-wird, erfolgt der Entzug ohne Entschädigung.
-3 Die gleiche Befugnis steht dem Regierungsrat bezüglich der konzedierten Weiherfischereirechte zu, sofern die Berechtigten Auflagen gemäss § 5 Abs. 3 missachten.
-Der Entzug erfolgt ohne Entschädigung.
-2
+###### § 4 Fischenzen
 
-§ 10
-Heimfall
-1 Das Recht der Gemeinden, Gewässer zu verpachten, fällt an den Kanton, sofern
-von diesem Recht nicht ununterbrochen sachgemässer Gebrauch gemacht wird.
-2 Besondere Fischereirechte, auf deren Ausübung die Berechtigten verzichten, fallen
-an den Staat.
-3 Der Regierungsrat kann im Interesse der Fischerei besondere Fischereirechte loskaufen.
+<sup>1</sup> Von der Verleihung des Rechts auf Fischfang durch den Kanton sind Gewässer ausgenommen, an denen private oder körperschaftliche Fischereirechte bestehen. \*
 
-4. Ausübung der Fischerei
-§ 11
-Betretungsrecht
-1 Der Fischereiberechtigte ist befugt, zur Ausübung der Fischerei Ufer, Fluss- und
-Bachbette zu betreten. Dieses Recht ist schonend auszuüben.
-2 Hofräume und fest eingefriedete Gärten dürfen nur mit Einwilligung des Grundeigentümers betreten werden.
-3 Der Grundeigentümer darf an Regalgewässern nur mit Bewilligung des Regierungsrates bauliche Veränderungen oder Umzäunungen, welche die Begehung des
-Ufers verunmöglichen oder beeinträchtigen, vornehmen oder Zutrittsverbote erlassen.
-4 Über Bau- und Verbotsgesuche der Grundeigentümer entscheidet der Kanton nach
-Abwägung der beteiligten Interessen. *
-§ 12
-Kantonale Fischereibewilligung
-1 Wer über die Freiangelei hinaus den Fang von Fischen, Krebsen oder Fischnährtieren in Gewässern betreiben will, bedarf einer kantonalen Fischereibewilligung, die
-den Kontrollorganen und den Besitzern anstossender Grundstücke auf Verlangen jederzeit vorzuweisen ist.
+<sup>2</sup> Die bestehenden Fischenzen werden in ihrem Bestand garantiert. \*
 
-2)
+###### § 5 Weiherfischereirechte
 
-RB 710
+<sup>1</sup> Private Fischereirechte an natürlichen und künstlichen Weihern werden anerkannt, unter Vorbehalt anderer gesetzlicher, namentlich gewässerschutzpolizeilicher Bestimmungen. \*
 
-3
+<sup>2</sup> Die Neuerstellung solcher Weiher bedarf einer Bewilligung des Kantons, der auch das private Fischereirecht einräumen kann. \*
 
-923.1
+<sup>3</sup> Die Bewilligung kann mit betrieblichen Auflagen verknüpft werden. \*
 
-Fischereigesetz
+<sup>4</sup> … \*
 
-Die Bewilligung wird Personen erteilt, die das 14. Altersjahr zurückgelegt haben,
-einen guten Leumund geniessen und sich auf Grund einer einfachen Prüfung über
-die nötige Fachkenntnis ausgewiesen haben.
-2
+###### § 6 Gemeindefischereirechte
 
-5. Besondere Bewirtschaftungsmassnahmen
-§ 13
-Hegemassnahmen
-1 Die Fischereiverwaltung ist ermächtigt, zur Verbesserung der Zusammensetzung
-der Fischbestände, zur Bekämpfung von Fischkrankheiten oder zu Studienzwecken
-das Befischen von Gewässern jederzeit zu verfügen oder zu verbieten.
-2 Ein allfälliger Ertrag ist für die Bewirtschaftung der gleichen Gewässer zu verwenden.
-§ 14
-Wiederherstellung zerstörter Biotope
-1 Der Kanton kann Massnahmen zur Wiederherstellung und Verbesserung von Regalgewässern unterstützen.
-2 Die Unterhaltspflicht von Gemeinden, Korporationen oder Privaten gemäss anderen Bestimmungen des kantonalen Rechts wird dadurch nicht berührt.
-§ 15
-Brut- und Aufzuchtanlagen
-1 Der Kanton fördert den Fisch- und Krebsbestand durch den Betrieb von Brut- und
-Aufzuchtanlagen. Er kann entsprechende Bestrebungen von Körperschaften und Privaten unterstützen.
-§ 16
-Laichfischerei
-1 Die Ausübung der Laichfischerei auf die einer Schonzeit unterliegenden Fischarten
-darf nur mit Bewilligung der Fischereiverwaltung erfolgen. Die Bewilligung kann
-mit Auflagen verknüpft werden.
-2 Die Fischereiverwaltung kann für die Gewinnung von Brutmaterial von Fischarten,
-die einer Schonzeit nicht unterliegen, besondere Anordnungen treffen.
-§ 17
-Fang von Fischnährtieren
-1 Zum Fang von Fischnährtieren bedarf es einer Bewilligung der Fischereiverwaltung. Die Bewilligung kann mit Auflagen verknüpft werden.
+<sup>1</sup> Der Kanton überlässt den Politischen Gemeinden die Kompetenz, das Recht auf Fischfang zu verpachten. Davon unberührt bleiben alle bisher vom Kanton beanspruchten Gewässer sowie die besonderen Fischereirechte gemäss § 4, § 5, § 7 und § 8. \*
 
-4
+<sup>2</sup> Die Erträge der Gemeinden aus den Fischpachten sind zur Erhaltung und Verbesserung des Lebensraums von Fischen, Krebsen, Amphibien oder Fischnährtieren zu verwenden. \*
 
-Fischereigesetz
+<sup>3</sup> Das zuständige Departement erlässt Bestimmungen über die Verpachtung dieser Gewässer. \*
 
-§ 18
+<sup>4</sup> Gegen den Zuschlag von Fischpachten durch die Gemeinde kann beim zuständigen Departement Rekurs erhoben werden. \*
 
-923.1
+###### § 7 Fang von Krebsen und Fischnährtieren
 
-Förderung der Berufsfischerei
+<sup>1</sup> Die Kompetenz, das Recht auf den Fang von Krebsen und Fischnährtieren zu verleihen, steht ausschliesslich dem Kanton zu.
 
-Der Regierungsrat kann die einheimische Berufsfischerei, soweit dies im Interesse
-einer sachgemässen Bewirtschaftung der Gewässer geboten ist, durch geeignete
-Massnahmen und Beiträge fördern.
-1
+<sup>2</sup> Die Bewilligung kann mit Auflagen verbunden werden.
 
-6. Fischereiberechtigung
-§ 19
-Art der Verleihung
-1 Das Recht auf Fischfang wird im Bodensee, Seerhein und Untersee im Rahmen der
-internationalen Vereinbarungen vom Kanton durch Patente erteilt.
-2 Die übrigen Gewässer werden verpachtet.
-3 Die Patentfischerei kann gebietsweise aufgeteilt werden.
-§ 20
-Aufzuchtgewässer und Reservate
-1 Der Regierungsrat kann einzelne kleinere Gewässer zum Zweck der Fisch- oder
-Krebsaufzucht oder zur Errichtung von Wassertierreservaten von der Vergebung
-ausnehmen.
-2 Der Regierungsrat kann das Begehen einzelner Reservate beschränken.
-3 Soweit die Vergebung solcher Gewässer bei den Gemeinden liegt, steht dem
-Kanton das Vorrecht zur Pacht bei angemessenem Pachtzins zu.
+###### § 8 Freiangelei
 
-7. Bereinigungsverfahren für besondere Fischereirechte
-§ 21
-Anmeldung der besonderen Fischereirechte
-1 Gemeinden, Körperschaften oder Private, die ein besonderes Fischereirecht gemäss
-Abschnitt II geltend machen wollen, haben es innert sechs Monaten nach Inkrafttreten dieses Gesetzes beim Regierungsrat mit entsprechenden Beweismitteln anzumelden. Soweit Gemeindefischereirechte nach § 6 Abs. 1 angemeldet werden, bedarf es
-lediglich einer Übersichtskarte, in der die beanspruchten Gewässer eingetragen sind.
-2 Innert sechs Monaten nach Ablauf der Anmeldefrist teilt der Regierungsrat dem
-Ansprecher mit, ob und in welchem Umfang der Staat ein besonderes Fischereirecht
-anerkennt oder bestreitet.
-§ 22
-Klage bei bestrittenen Rechten
-1 Wird ein besonderes Fischereirecht innert der in § 21 Abs. 1 festgesetzten Frist
-nicht angemeldet oder bei ganzer oder teilweiser Bestreitung nicht innert einer weiteren Frist von sechs Monaten gerichtlich geltend gemacht, ist es verwirkt.
+<sup>1</sup> Soweit nicht Fischenzen gemäss § 4 entgegenstehen, ist die Uferfischerei am Bodensee-Obersee, Untersee und Rhein für jedermann frei. \*
 
-5
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten. Er kann die Freiangelei auch auf anderen Gewässern gestatten. \*
 
-923.1
-§ 23
+# 3. Übergang von besonderen Fischereirechten an den Kanton \*
 
-Fischereigesetz
+###### § 9 Entzug
 
-Andere Streitigkeiten
+<sup>1</sup> Fischenzen können vom Regierungsrat zugunsten des Kantons entzogen werden, wenn die Berechtigten vom Kanton vorgeschriebene, wesentliche Bewirtschaftungsgrundsätze missachten.
 
-Ebenfalls gerichtlich zu beurteilen sind Streitigkeiten über Umfang, Heimfall oder
-Entzug von Fischereiberechtigungen, die zwischen Inhabern von besonderen Fischereirechten und dem Staat beziehungsweise Gemeinden oder zwischen Gemeinden
-und dem Staat entstehen.
-1
+<sup>2</sup> Der Entzug erfolgt nach den Bestimmungen über die Enteignung[^1]. Eine allfällige Entschädigung richtet sich nach dem Verkehrswert des enteigneten Rechts. \*
 
-§ 24 *
-Verfahren
-1 Streitigkeiten gemäss § 22 oder § 23 werden vom Verwaltungsgericht nach den Bestimmungen über die verwaltungsrechtliche Klage beurteilt.
+<sup>3</sup> Die gleiche Befugnis steht dem Regierungsrat bezüglich der Weiherfischereirechte zu, sofern die Berechtigten Auflagen gemäss § 5 Abs. 3 missachten. Der Entzug erfolgt ohne Entschädigung. \*
 
-8. Straf- und Vollzugsbestimmungen
-§ 25
-Strafbestimmungen
-1 Wer unbefugterweise dem Fang von Fischen, Krebsen oder Fischnährtieren obliegt, wer gestützt auf dieses Gesetz verfügte Auflagen verletzt oder wer in anderer
-Weise gegen die Vorschriften dieses Gesetzes verstösst, wird mit Haft oder Busse
-gemäss Strafgesetzbuch1) bestraft, soweit nicht Strafbestimmungen des Bundesgesetzes über die Fischerei2) anwendbar sind.
-2 Unbefugtes Fischen in Fischenzen oder privaten Fischweihern wird nur auf Antrag
-des Berechtigten bestraft. Für den Antrag gelten die Bestimmungen des Strafgesetzbuches.
-3 Der Regierungsrat kann durch Verordnung für die Verletzung von Ausführungsbestimmungen oder Vollzugsverfügungen zu diesem Gesetz Busse bis zu Fr. 5'000
-androhen.
-§ 26
-Verfahren
-1 Die Untersuchung und Beurteilung von Widerhandlungen gemäss § 25 sowie von
-Tatbeständen, die nach eidgenössischer Fischereigesetzgebung unter Strafe gestellt
-sind, erfolgt nach den Bestimmungen der Strafprozessordnung3).
-§ 27
-Administrativer Entzug der Fischereibewilligung
-1 Bei schweren oder wiederholten Verstössen gegen die Fischereigesetzgebung kann
-der Regierungsrat die kantonale Fischereibewilligung dauernd oder vorübergehend
-entziehen.
+###### § 10 Heimfall
 
-1)
-2)
-3)
+<sup>1</sup> Das Recht der Gemeinden, Gewässer zu verpachten, fällt an den Kanton, sofern von diesem Recht nicht ununterbrochen sachgemässer Gebrauch gemacht wird.
 
-6
+<sup>2</sup> Besondere Fischereirechte, auf deren Ausübung die Berechtigten ausdrücklich verzichten, fallen an den Kanton. \*
 
-SR 311.0
-SR 923.0
-SR 312.0
+<sup>3</sup> Der Regierungsrat kann im Interesse der Fischerei besondere Fischereirechte zum Verkehrswert loskaufen. \*
 
-Fischereigesetz
+# 4. Ausübung der Fischerei
 
-§ 28
+###### § 11 Betretungsrecht
 
-923.1
+<sup>1</sup> Der Fischereiberechtigte ist befugt, zur Ausübung der Fischerei Ufer, Fluss- und Bachbette zu betreten. Dieses Recht ist schonend auszuüben.
 
-Ausübung des Regals
+<sup>2</sup> Hofräume und fest eingefriedete Gärten dürfen nur mit Einwilligung des Grundeigentümers betreten werden.
 
-Der Regierungsrat übt das Fischereiregal aus und setzt die Gebühren fest. Er führt
-ein Verzeichnis der Gewässer, die diesem Gesetz unterstellt sind.
-1
+<sup>3</sup> Der Grundeigentümer darf an Regalgewässern nur mit Bewilligung des Regierungsrates bauliche Veränderungen oder Umzäunungen, welche die Begehung des Ufers verunmöglichen oder beeinträchtigen, vornehmen oder Zutrittsverbote erlassen.
 
-§ 29
-Staatsverträge und eidgenössisches Recht
-1 Wo der Bund den Kanton zum Vollzug von Staatsverträgen, zum Erlass, zur Er gänzung oder zum Vollzug von Ausnahmebestimmungen zur eidgenössischen Fischereigesetzgebung als zuständig erklärt, erlässt der Regierungsrat die nötigen Bestimmungen.
-2 Der Regierungsrat ist zuständig für die im Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 19661) in Art. 12 Abs. 2, Art. 20 Abs. 2 und Art. 22 sowie in
-der Vollziehungsverordnung des Bundesrates vom 27. Dezember 19662) in Art. 25
-den Kantonen vorbehaltenen Aufgaben.
+<sup>4</sup> Über Bau- und Verbotsgesuche der Grundeigentümer entscheidet der Kanton nach Abwägung der beteiligten Interessen. \*
 
-9. Schlussbestimmungen
-§ 30
+###### § 12 Fischereibewilligung \*
 
-...3)
+<sup>1</sup> Wer über die Freiangelei hinaus den Fang von Fischen, Krebsen oder Fischnährtieren in Gewässern betreiben will, bedarf einer Fischereibewilligung, die den Kontrollorganen auf Verlangen jederzeit vorzuweisen ist. \*
 
-§ 31
-Inkrafttreten
-1 Dieses Gesetz wird nach Annahme durch das Volk und nach Genehmigung durch
-das Eidgenössische Departement des Innern auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft gesetzt.4)
+<sup>2</sup> Die Bewilligung zur Ausübung der Angelfischerei wird Personen erteilt, die das 10. Altersjahr zurückgelegt und sich auf Grund einer Prüfung über die nötige Fachkenntnis ausgewiesen haben. \*
 
-1)
-2)
-3)
-4)
+<sup>3</sup> Die Voraussetzungen für die Bewilligung zur Ausübung der Berufsfischerei regelt der Regierungsrat. \*
 
-SR 451
-SR 451.1
-Änderung bisherigen Rechtes, ABl. 1976, Seite 1068.
-Vom Eidgenössischen Departement des Innern genehmigt am 11. Januar 1977, § 4 bis § 6
-und § 21 bis § 24 in Kraft gesetzt auf den 1. Juli 1977, vollständig in Kraft gesetzt auf den
-1. Januar 1978.
+<sup>4</sup> Das zuständige Departement kann Ausnahmen bewilligen und über die Anerkennung ausländischer Fähigkeitszeugnisse entscheiden. \*
 
-7
+# 5. Besondere Bewirtschaftungsmassnahmen
 
-923.1
+###### § 13 Hegemassnahmen
 
-Fischereigesetz
+<sup>1</sup> Die für die Fischerei zuständige Fachstelle ist ermächtigt, zur Verbesserung der Zusammensetzung der Fischbestände, zur Bekämpfung von Fischkrankheiten oder zu Studienzwecken das Befischen von Gewässern jederzeit zu verfügen oder zu verbieten. \*
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 6 Abs. 4
-§ 11 Abs. 4
-§ 24
+<sup>2</sup> Ein allfälliger Ertrag ist für die Bewirtschaftung der gleichen Gewässer zu verwenden.
 
-8
+###### § 14 Wiederherstellung und Aufwertung von Biotopen \*
 
-Beschluss
-27.09.1976
-25.08.1999
-25.08.1999
-23.02.1981
-21.11.2001
-09.06.1999
+<sup>1</sup> Der Kanton kann Massnahmen zur Wiederherstellung und Aufwertung von Regalgewässern unterstützen. \*
 
-Inkrafttreten
-01.01.1978
-01.01.2000
-01.01.2000
-01.06.1981
-01.04.2002
-01.01.2000
+<sup>2</sup> Die Unterhaltspflicht von Gemeinden, Korporationen oder Privaten gemäss anderen Bestimmungen des kantonalen Rechts wird dadurch nicht berührt.
 
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
+###### § 15 Brut- und Aufzuchtanlagen
 
-Amtsblatt
+<sup>1</sup> Der Kanton fördert den Fisch- und Krebsbestand durch den Betrieb von Brut- und Aufzuchtanlagen. Er kann entsprechende Bestrebungen von Körperschaften und Privaten unterstützen.
+
+###### § 16 Laichfischerei
+
+<sup>1</sup> Die Ausübung der Laichfischerei auf die einer Schonzeit unterliegenden Fischarten darf nur mit Bewilligung der für die Fischerei zuständigen Fachstelle erfolgen. Die Bewilligung kann mit Auflagen verknüpft werden. \*
+
+<sup>2</sup> Die für die Fischerei zuständige Fachstelle kann für die Gewinnung von Brutmaterial von Fischarten, die keiner Schonzeit unterliegen, besondere Anordnungen treffen. \*
+
+###### § 17 Fang von Fischnährtieren
+
+<sup>1</sup> Zum Fang von Fischnährtieren bedarf es einer Bewilligung der für die Fischerei zuständigen Fachstelle. Die Bewilligung kann mit Auflagen verknüpft werden. \*
+
+###### § 18 Berufsfischerei \*
+
+<sup>1</sup> Der Regierungsrat kann die einheimische Berufsfischerei, soweit dies im Interesse einer sachgemässen Bewirtschaftung der Gewässer geboten ist, durch geeignete Massnahmen und Beiträge fördern.
+
+<sup>2</sup> Die für die Fischerei zuständige Fachstelle erteilt Berufsfischerpatente an Bewerber, die mindestens 50 Prozent der Erwerbstätigkeit als Berufsfischer ausüben. Auf Bewerber, die im Zeitpunkt des Inkrafttretens dieses Gesetzes Inhaber eines Berufsfischerpatents waren, findet diese Bestimmung keine Anwendung. \*
+
+# 6. Verleihung der Fischereibewilligung, Reservate \*
+
+###### § 19 Art der Verleihung
+
+<sup>1</sup> Das Recht auf Fischfang wird im Bodensee-Obersee, Seerhein und Untersee im Rahmen der internationalen Vereinbarungen vom Kanton durch Patente erteilt. \*
+
+<sup>2</sup> Die übrigen Gewässer werden verpachtet.
+
+<sup>3</sup> … \*
+
+###### § 20 Aufzuchtgewässer und Reservate
+
+<sup>1</sup> Der Regierungsrat kann einzelne kleinere Gewässer zum Zweck der Fisch- oder Krebsaufzucht oder zur Errichtung von Wassertierreservaten von der Vergebung ausnehmen.
+
+<sup>2</sup> Der Regierungsrat kann das Begehen einzelner Reservate beschränken.
+
+<sup>3</sup> Soweit die Vergebung solcher Gewässer bei den Gemeinden liegt, steht dem Kanton das Vorrecht zur Pacht bei angemessenem Pachtzins zu.
+
+# 7. … \*
+
+###### § 21–24 \* …
+
+# 8. Straf- und Vollzugsbestimmungen
+
+###### § 25 Strafbestimmungen
+
+<sup>1</sup> Wer unbefugterweise Fische, Krebse oder Fischnährtiere fängt, wer gestützt auf dieses Gesetz verfügte Auflagen verletzt oder wer in anderer Weise gegen die Vorschriften dieses Gesetzes verstösst, wird mit Busse bestraft, soweit nicht Strafbestimmungen des Bundesgesetzes über die Fischerei[^2] anwendbar sind. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Der Regierungsrat kann durch Verordnung für die Verletzung von Ausführungsbestimmungen oder Vollzugsverfügungen zu diesem Gesetz Busse bis zu Fr. 5'000 androhen.
+
+<sup>4</sup> Versuch und Gehilfenschaft sind strafbar. \*
+
+###### § 26 Verfahren
+
+<sup>1</sup> Die Untersuchung und Beurteilung von Widerhandlungen gemäss § 25 sowie von Tatbeständen, die nach eidgenössischer Fischereigesetzgebung unter Strafe gestellt sind, erfolgt nach den Bestimmungen der Strafprozessordnung[^3].
+
+###### § 26a \* Fischereipolizei
+
+<sup>1</sup> Die Fischereipolizei wird ausgeübt durch:
+
+- 1. die Fischereiaufseher
+- 2. die für die Fischerei zuständige Fachstelle
+- 3. die Kantonspolizei
+
+<sup>2</sup> Die Ernennung der Fischereiaufseher erfolgt durch die für die Fischerei zuständige Fachstelle.
+
+###### § 26b \* Aufgaben der Fischereipolizei
+
+<sup>1</sup> Die Organe der Fischereipolizei überwachen die Einhaltung der Vorschriften über die Fischerei. Sie sind befugt, Verdächtige anzuhalten, zu Kontrollzwecken fremde Boote und Werkanlagen sowie Grundstücke zu betreten, Fänge und Geräte sowie Ausweise oder den Inhalt von Fahrzeugen oder Behältnissen zu kontrollieren.
+
+<sup>2</sup> Der Regierungsrat regelt die weiteren Befugnisse und Pflichten der Organe der Fischereipolizei sowie der privaten Ordnungshüter bei Gewässern von Inhabern besonderer Fischereirechte und verpachteten Gewässern.
+
+###### § 27 Administrativer Entzug der Fischereibewilligung
+
+<sup>1</sup> Bei schweren oder wiederholten Verstössen gegen die Fischereigesetzgebung oder bei nicht weisungsgemässer Führung der Fangstatistik kann das zuständige Departement die Erteilung der Fischereibewilligung zur Ausübung der Berufsfischerei verweigern und die Bewilligung dauernd oder vorübergehend entziehen. \*
+
+<sup>2</sup> Bei schweren oder wiederholten Verstössen gegen die Fischereigesetzgebung oder bei nicht weisungsgemässer Führung der Fangstatistik kann die für die Fischerei zuständige Fachstelle die Erteilung der Fischereibewilligung zur Ausübung der Angelfischerei in den Patentgewässern gemäss § 19 Abs. 1 verweigern oder die Bewilligung bis zu drei Jahren entziehen. \*
+
+###### § 28 Ausübung des Regals
+
+<sup>1</sup> Der Regierungsrat übt das Fischereiregal aus und setzt die Gebühren fest. Er führt ein Verzeichnis der Gewässer, die diesem Gesetz unterstellt sind.
+
+###### § 29 Staatsverträge und eidgenössisches Recht
+
+<sup>1</sup> Wo der Bund den Kanton zum Vollzug von Staatsverträgen, zum Erlass, zur Ergänzung oder zum Vollzug von Ausnahmebestimmungen zur eidgenössischen Fischereigesetzgebung als zuständig erklärt, erlässt der Regierungsrat die nötigen Bestimmungen.
+
+<sup>2</sup> Der Regierungsrat ist zuständig für die im Bundesgesetz über den Natur- und Heimatschutz[^4] sowie in der Verordnung über den Natur- und Heimatschutz[^5] den Kantonen vorbehaltenen Aufgaben. \*
+
+# 9. Schlussbestimmungen
+
+###### § 30–31 \* …
+
 25/1977
-35/1999
-35/1999
-41/1981
-48/2001
-23/1999
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 27.09.1976 | 01.01.1978 | Erstfassung | 25/1977 |
+| Erlasstitel | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 1 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 1 Abs. 2 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 1 Abs. 3 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 2 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 3 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 4 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 4 Abs. 2 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 5 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 5 Abs. 2 | 25.08.1999 | 01.01.2000 | geändert | 35/1999 |
+| § 5 Abs. 3 | 25.08.1999 | 01.01.2000 | geändert | 35/1999 |
+| § 5 Abs. 4 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 6 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 6 Abs. 2 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 6 Abs. 3 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 6 Abs. 4 | 23.02.1981 | 01.06.1981 | eingefügt | 41/1981 |
+| § 6 Abs. 4 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 8 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 8 Abs. 2 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| Titel 3. | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 9 Abs. 2 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 9 Abs. 3 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 10 Abs. 2 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 10 Abs. 3 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 11 Abs. 4 | 21.11.2001 | 01.04.2002 | geändert | 48/2001 |
+| § 12 | 24.11.2021 | 01.01.2023 | Titel geändert | 48/2021 |
+| § 12 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 12 Abs. 2 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 12 Abs. 3 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 12 Abs. 4 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 13 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 14 | 24.11.2021 | 01.01.2023 | Titel geändert | 48/2021 |
+| § 14 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 16 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 16 Abs. 2 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 17 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 18 | 24.11.2021 | 01.01.2023 | Titel geändert | 48/2021 |
+| § 18 Abs. 2 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| Titel 6. | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 19 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 19 Abs. 3 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| Titel 7. | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 21 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 22 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 23 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 24 | 09.06.1999 | 01.01.2000 | geändert | 23/1999 |
+| § 24 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 25 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 25 Abs. 2 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 25 Abs. 4 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 26a | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 26b | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 27 Abs. 1 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 27 Abs. 2 | 24.11.2021 | 01.01.2023 | eingefügt | 48/2021 |
+| § 29 Abs. 2 | 24.11.2021 | 01.01.2023 | geändert | 48/2021 |
+| § 30 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+| § 31 | 24.11.2021 | 01.01.2023 | aufgehoben | 48/2021 |
+
+[^1]: RB 710
+[^2]: SR 923.0
+[^3]: SR 312.0
+[^4]: SR 451
+[^5]: SR 451.1
