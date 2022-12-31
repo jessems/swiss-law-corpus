@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "411.661"
-title: "Verordnung des Regierungsrates über Beiträge an Musikschulen"
+title: "Musikschulverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/2108/show_as_json"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/2579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18383"
 format: "lexwork"
 ---
 
 411.661
 
-Verordnung des Regierungsrates über Beiträge an Musikschulen \*
+Musikschulverordnung \*
 
-(Musikschulverordnung)
+(MSV)
 
-vom 02.04.1991 (Stand 01.01.2015)
+vom 02.04.1991 (Stand 01.01.2023)
 
 # 1. Voraussetzungen der Anerkennung
 
@@ -33,11 +33,11 @@ vom 02.04.1991 (Stand 01.01.2015)
 
 <sup>1</sup> Die Musikschule muss für mindestens acht Instrumentenfamilien Unterricht anbieten.
 
-<sup>2</sup> Einer Instrumentenfamilie gleichgesetzt werden
+<sup>2</sup> Einer Instrumentenfamilie gleichgesetzt werden:
 
-- 1. \* Elementare Musikerziehung und Rhythmik,
-- 2. Gesang,
-- 3. Tanz beziehungsweise Ballett.
+- 1. \* Elementare Musikerziehung und Rhythmik
+- 2. Gesang
+- 3. Tanz beziehungsweise Ballett
 
 ###### § 4 \* Anforderungen an den Unterricht
 
@@ -57,7 +57,7 @@ vom 02.04.1991 (Stand 01.01.2015)
 
 ###### § 6 \* Beiträge
 
-<sup>1</sup> Für Jahreslektionen zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 1'910, sofern es sich um qualifizierten Unterricht gemäss § 2 handelt. Der Ansatz für alle anderen Lektionen beträgt Fr. 1'380. Der Regierungsrat passt die Pauschalen alle zwei Jahre der Kostenentwicklung an. \*
+<sup>1</sup> Für Jahreslektionen zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 2'000, sofern es sich um qualifizierten Unterricht gemäss § 2 handelt. Der Ansatz für alle anderen Lektionen beträgt Fr. 1'435. Der Regierungsrat passt die Pauschalen alle zwei Jahre der Kostenentwicklung an. \*
 
 <sup>2</sup> Die Pauschale wird bei abweichender Lektionendauer bis höchstens 60 Minuten verhältnismässig gekürzt beziehungsweise erhöht.
 
@@ -79,9 +79,9 @@ vom 02.04.1991 (Stand 01.01.2015)
 
 <sup>2</sup> Sie haben dazu ein Gesuch mit folgenden Unterlagen einzureichen:
 
-- 1. Statuten, Reglemente usw.,
-- 2. Liste der Musiklehrer mit Angabe ihrer Ausweise,
-- 3. Liste des Unterrichtsangebots.
+- 1. Statuten, Reglemente usw.
+- 2. Liste der Musiklehrer mit Angabe ihrer Ausweise
+- 3. Liste des Unterrichtsangebots
 
 ###### § 8 \* Festsetzung der Beiträge; Unterlagen
 
@@ -99,13 +99,9 @@ vom 02.04.1991 (Stand 01.01.2015)
 
 <sup>2</sup> Wird ein Beitragsgesuch nicht fristgerecht eingereicht, erlischt die Beitragsberechtigung für das betreffende Beitragsjahr.
 
-# 4. Übergangs- und Schlussbestimmungen
+# 4. … \*
 
-###### § 9 \* …
-
-###### § 10 Inkrafttreten
-
-<sup>1</sup> § 25a des Gesetzes über das Unterrichtswesen[^1] und diese Verordnung treten mit der Veröffentlichung im Amtsblatt in Kraft.[^2]
+###### § 9–10 \* …
 
 ABl. 14/1991
 
@@ -115,6 +111,7 @@ ABl. 14/1991
 |---|---|---|---|---|
 | Erlass | 02.04.1991 | 06.04.1991 | Erstfassung | ABl. 14/1991 |
 | Erlasstitel | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
+| Erlasstitel | 29.11.2022 | 01.01.2023 | geändert | ABl. 48/2022 |
 | § 2 | 25.11.2014 | 01.01.2015 | Titel geändert | ABl. 48/2014 |
 | § 2 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
 | § 2 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
@@ -131,6 +128,7 @@ ABl. 14/1991
 | § 6 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
 | § 6 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
 | § 6 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
+| § 6 Abs. 1 | 29.11.2022 | 01.01.2023 | geändert | ABl. 48/2022 |
 | § 6 Abs. 3 | 25.11.2014 | 01.01.2015 | geändert | ABl. 48/2014 |
 | § 6a | 28.03.2006 | 01.08.2006 | eingefügt | ABl. 14/2006 |
 | § 6a Abs. 1 | 12.12.2006 | 01.01.2007 | eingefügt | ABl. 50/2006 |
@@ -138,8 +136,7 @@ ABl. 14/1991
 | § 8 | 16.04.2002 | 01.01.2002 |  | ABl. 16/2002 |
 | § 8 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
 | § 8a | 13.12.1994 | 01.01.1995 | eingefügt | ABl. 50/1994 |
+| Titel 4. | 29.11.2022 | 01.01.2023 | aufgehoben | ABl. 48/2022 |
 | § 9 | 12.12.2006 | 01.01.2007 |  | ABl. 50/2006 |
 | § 9 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
-
-[^1]: vom 15. November 1978
-[^2]: In Kraft getreten am 6. April 1991.
+| § 10 | 29.11.2022 | 01.01.2023 | aufgehoben | ABl. 48/2022 |
