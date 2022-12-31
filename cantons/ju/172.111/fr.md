@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193560/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -194,30 +194,48 @@ SECTION 2 : Service de l'action sociale
 Attributions
 
 Art. 19 Le Service de l'action sociale a les attributions suivantes :
-a) élaboration, en collaboration avec le Service juridique, de la législation
-qui relève de ses attributions;
-b) prévoyance sociale et aide sociale dans la mesure où elle incombe à
-l'Etat;
-c) éducation et formation des handicapés, en collaboration avec le Service
-de l'enseignement;
-d) surveillance, du point de vue de l'aide sociale, des homes et autres
-foyers;
-e) surveillance du fonctionnement de l'aide sociale et de l'activité des
-institutions sociales des communes;
-f) surveillance des enfants placés;
-g) avances et recouvrements de pensions alimentaires;
-h) allocations spéciales aux personnes et aux familles de condition
-modeste;
-i) autorisations de collectes et de ventes de bienfaisance;
-j) aide sociale en faveur des détenus majeurs et des personnes libérées;
-k) encouragement de l'aide publique et privée en faveur des mineurs, en
-collaboration avec le Tribunal des mineurs;
-l) organisation et surveillance de la lutte contre l'alcoolisme et contre la
-drogue, en collaboration avec le Service de la santé publique;
-m) coordination de l'activité des institutions publiques, semi-publiques et
-privées de l'aide sociale;
-n) toute autre attribution conférée par la législation.
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
 
+m)
+mbis)19)
+n)
+
+élaboration, en collaboration avec le Service juridique, de la
+législation qui relève de ses attributions;
+prévoyance sociale et aide sociale dans la mesure où elle
+incombe à l'Etat;
+éducation et formation des handicapés, en collaboration avec le
+Service de l'enseignement;
+surveillance, du point de vue de l'aide sociale, des homes et
+autres foyers;
+surveillance du fonctionnement de l'aide sociale et de l'activité
+des institutions sociales des communes;
+surveillance des enfants placés;
+avances et recouvrements de pensions alimentaires;
+allocations spéciales aux personnes et aux familles de condition
+modeste;
+autorisations de collectes et de ventes de bienfaisance;
+aide sociale en faveur des détenus majeurs et des personnes
+libérées;
+encouragement de l'aide publique et privée en faveur des
+mineurs, en collaboration avec le Tribunal des mineurs;
+organisation et surveillance de la lutte contre l'alcoolisme et
+contre la drogue, en collaboration avec le Service de la santé
+publique;
+coordination de l'activité des institutions publiques, semipubliques et privées de l'aide sociale;
+intégration des étrangers et lutte contre le racisme;
+toute autre attribution conférée par la législation.
 4
 
 172.111
@@ -1095,8 +1113,7 @@ partie;
 f) à la demande du département auquel est rattaché le Service du registre
 foncier et du registre du commerce, surveillance administrative de ce
 dernier;
-g) tâches de l’autorité de surveillance des fondations ressortissant au
-Canton;
+g) …18);
 h) surveillance des notaires;
 i) exécution des peines;
 j) exécution des tâches relevant de l’assistance de probation;
@@ -1261,7 +1278,7 @@ de libération des liens du droit de cité;
 h) surveillance du contrôle des habitants des communes et des
 bourgeoisies;
 i) contrôle des étrangers (police des étrangers et asile);
-j) intégration des étrangers et lutte contre le racisme;
+j) …20)
 k) tenue du registre cantonal des habitants;
 l) établissement des passeports et des cartes d'identité;
 m) légalisation des actes officiels;
@@ -1573,7 +1590,7 @@ Art. 105 Les tâches que la législation confie à un département sont
 exercées par le département qui comprend l’unité administrative
 compétente à raison de la matière ou, à défaut, par celui défini par le
 Gouvernement, conformément à l'article 32, alinéa 1, de la loi
-d'organisation du Gouvernement et de l'administration cantonale 1).
+d'organisation du Gouvernement et de l'administration cantonale1).
 
 Abrogation du
 droit en vigueur
@@ -1627,6 +1644,11 @@ Article 75, lettre j : 1er janvier 2017
 1er janvier 2021
 17) Nouvelle teneur selon le ch. I du décret du 2 septembre 2020, en vigueur depuis le
 1er janvier 2021
+18) Abrogée par le ch. I du décret du 26 octobre 2022, en vigueur depuis le 1er janvier 2023
+19) Introduite par le ch. I du décret du 23 novembre 2022, en vigueur depuis le 1er janvier
+2023
+20) Abrogée par le ch. I du décret du 23 novembre 2022, en vigueur depuis le 1er janvier
+2023
 5)
 
 31
