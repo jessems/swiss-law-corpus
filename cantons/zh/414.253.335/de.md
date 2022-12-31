@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.335"
 title: "Studienordnung für den Masterstudiengang Environment and Natural Resources an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/414.253.335-096.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.335-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24040"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -124,9 +124,9 @@ Für einzelne Leistungsnachweise können Nachprüfungen in nicht bestandenen Mod
 
 # D. Studienabschluss und Masterdiplom
 
-###### § 16 Abschluss
+###### § 16[^3] Abschluss
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Environment and Natural Resources» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Environment and Natural Resources» abgeschlossen.
 
 ###### § 17 Abschlussvoraussetzungen
 
@@ -154,7 +154,7 @@ Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1.
 
 <sup>1</sup> Studierende, die ihr Studium im Masterstudiengang Life Sciences mit der Vertiefung «Natural Resource Sciences» begonnen haben, können bis zum Ende des Herbstsemesters 2017/2018 wählen, ob sie in den Masterstudiengang Environment and Natural Resources wechseln wollen. Die Studienleitung entscheidet, welche Leistungen aus dem Masterstudiengang Life Sciences mit der Vertiefung «Natural Resource Sciences» angerechnet werden.
 
-<sup>2</sup> Studierende, die weiterhin im Masterstudiengang Life Sciences mit der Vertiefung «Natural Resource Sciences» studieren und ihr Studium bis zum Ende des Frühlingssemesters 2021 nicht abgeschlossen haben, werden dieser Studienordnung unterstellt und schliessen ihr Studium mit dem Titel «Master of Science ZFH in Environment and Natural Resources» ab. Die Studienleitung entscheidet, welche Leistungen aus dem Studiengang Life Sciences mit der Vertiefung «Natural Resource Sciences» angerechnet werden.
+<sup>2</sup> Studierende, die weiterhin im Masterstudiengang Life Sciences mit der Vertiefung «Natural Resource Sciences» studieren und ihr Studium bis zum Ende des Frühlingssemesters 2021 nicht abgeschlossen haben, werden dieser Studienordnung unterstellt und schliessen ihr Studium mit dem Titel «Master of Science ZHAW in Environment and Natural Resources» ab. Die Studienleitung entscheidet, welche Leistungen aus dem Studiengang Life Sciences mit der Vertiefung «Natural Resource Sciences» angerechnet werden.[^3]
 
 # Anhang zur Studienordnung für den Masterstudiengang Environment and Natural Resources an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -162,7 +162,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang Environment and Natural
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -176,3 +176,4 @@ www.zhaw.ch ) eingesehen werden.
 
 [^1]: OS 72, 105; Begründung siehe ABl 2017-02-03. Vom Fachhochschulrat genehmigt am 13. Dezember 2016.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 501; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
