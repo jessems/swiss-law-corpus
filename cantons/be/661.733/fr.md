@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/192382/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ sur la perception des redevances et autres créances transmises à
 l'encaissement, sur les facilités de paiement, sur la remise, sur les
 éliminations de créances irrécouvrables ainsi que sur les intérêts que
 portent les créances à recouvrer * (Ordonnance sur la perception, OPER)
-du 18.10.2000 (état au 01.10.2020)
+du 18.10.2000 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 246 de la loi du 21 mai 2000 sur les impôts (LI) 1),
@@ -47,8 +47,6 @@ a
 b
 c
 
-1)
-
 la première tranche, le 20 mai,
 la deuxième tranche, le 20 août,
 la troisième tranche, le 20 novembre.
@@ -56,6 +54,7 @@ la troisième tranche, le 20 novembre.
 RSB 661.11
 * Tableaux des modifications à la fin du document
 00-101
+1)
 
 661.733
 
@@ -82,11 +81,11 @@ les plus récentes.
 
 Le bordereau provisoire peut être établi sur la base du montant probable de
 l'impôt dû si la personne contribuable manque à ses obligations de coopération.
-3
-
 Les montants facturés aux époux et payés conjointement par eux l’année de
 leur divorce ou de leur séparation sont répartis entre eux conformément à l’article 233, alinéa 3 LI1), à moins que les époux demandent conjointement une
 autre répartition dans les 30 jours qui suivent la notification du décompte final. *
+3
+
 Art. 6
 2. Impôt sur les gains immobiliers
 1
@@ -119,11 +118,11 @@ RSB 661.11
 
 661.733
 
-5
-
 Les montants facturés aux époux et payés conjointement par eux sont restitués aux époux qui ne vivent plus en ménage commun à raison de la moitié
 chacun, à moins que les époux demandent conjointement une autre répartition
 dans les 30 jours qui suivent la notification du décompte final. *
+5
+
 Art. 8
 Compensation
 1
@@ -134,18 +133,18 @@ de paiement qui résultent de créances non fiscales du canton et de ses établi
 
 La compensation se fait en priorité avec des créances de même origine.
 
+L'excédent est imputé aux créances d'impôts directs du canton, de la commune ou de la paroisse.
 3
 
-L'excédent est imputé aux créances d'impôts directs du canton, de la commune ou de la paroisse.
 4
 
 Les autres compensations se font en priorité avec des créances d'impôt fédéral direct avant toute autre créance transmise pour perception à l'autorité d'encaissement.
-5
-
 Les impôts restituables aux époux peuvent être compensés avec des obligations de paiement communes. Sont réputés obligations de paiement des
 tranches, des bordereaux provisoires, des décomptes finals et toute autre
 créance mise en recouvrement. Les obligations de paiement d’un seul des
 époux ne peuvent être compensées qu’avec la moitié au plus des impôts restituables. *
+5
+
 Art. 8a *
 Paiement anticipé
 1
@@ -155,17 +154,16 @@ par paiements anticipés.
 
 Un paiement d’impôt est anticipé s’il intervient avant l’échéance du bordereau
 de tranche.
+Tout paiement anticipé dont le montant est nettement supérieur à l’impôt probable dû pour l’année fiscale en cours est remboursé sans intérêt.
 3
 
-Tout paiement anticipé dont le montant est nettement supérieur à l’impôt probable dû pour l’année fiscale en cours est remboursé sans intérêt.
 4
 
 La compensation des paiements anticipés avec des créances conformément
 à l’article 8 est réservée.
-5
-
 Les paiements anticipés sont déduits des bordereaux de tranche à l’expiration
 du délai de paiement de chaque bordereau de tranche.
+5
 
 661.733
 
@@ -191,10 +189,10 @@ par les paiements anticipés
 La réglementation de l’assujettissement aux intérêts moratoires et aux intérêts rémunératoires, et du calcul des intérêts s’applique aux impôts cantonal,
 communal et paroissial, aux impôts retenus à la source, aux rappels d’impôts
 ainsi qu’aux amendes et frais prononcés en application du droit pénal fiscal.
-2
-
 La réglementation des intérêts que portent les paiements anticipés s’applique
 aux paiements anticipés des impôts périodiques cantonal, communal et paroissial des personnes physiques.
+2
+
 Art. 10
 2. Principes
 1
@@ -216,9 +214,8 @@ Art. 12 *
 Les taux de l’intérêt moratoire, de l’intérêt rémunératoire et de l’intérêt que
 portent les paiements anticipés sont fixés pour chaque année fiscale en fonction du niveau des taux d’intérêt au moment considéré et des prévisions en la
 matière. Ils sont indiqués en annexe à la présente ordonnance.
-2
-
 Ces taux d’intérêt restent valables pour les années fiscales suivantes sous réserve de modification.
+2
 
 5
 
@@ -256,10 +253,10 @@ Art. 17
 3. Variation du solde
 1
 Toute variation du solde en faveur de la personne contribuable prend effet immédiatement. Le délai de restitution visé à l'article 22, alinéa 3 est réservé.
-2
-
 Toute variation en sa défaveur prend effet dès le trente et unième jour suivant
 l'échéance.
+2
+
 Art. 18
 4. Seuil
 1
@@ -293,9 +290,9 @@ tranche, jusqu'à la date de la dernière décision.
 
 En cas de compensation, les intérêts rémunératoires se calculent à compter
 de sa réalisation.
+L'impôt qui n'est pas restitué dans les 30 jours suivant la notification de la décision porte intérêt à compter de la notification de la décision jusqu'à la restitution.
 3
 
-L'impôt qui n'est pas restitué dans les 30 jours suivant la notification de la décision porte intérêt à compter de la notification de la décision jusqu'à la restitution.
 4
 
 Si une décision fait état d'une dette fiscale, les intérêts rémunératoires courus
@@ -326,10 +323,10 @@ RS 642.21
 
 661.733
 
-2
-
 A l'exception de l'impôt communal obligatoire, les taxes communales dont la
 perception est confiée au canton sont facturées sans intérêt.
+2
+
 Art. 26
 4. Impôt à la source
 1
@@ -367,10 +364,9 @@ aux offices d'encaissement en édictant les directives nécessaires.
 
 Toute commune dont la part à l'impôt faisant l'objet d'une demande de facilités de paiement est supérieure à 20'000 francs par année fiscale est invitée à
 produire un préavis. La commune peut relever ce seuil.
-3
-
 Toute décision relative à des facilités de paiement des impôts cantonal et
 communal est arrêtée à titre définitif.
+3
 
 661.733
 
@@ -399,10 +395,10 @@ en fonction des possibilités.
 2
 
 Les facilités de paiement peuvent être subordonnées à l'obtention de garanties appropriées.
-3
-
 Les facilités de paiement sont révoquées lorsque les conditions d'octroi ne
 sont plus réunies ou que les obligations auxquelles elles avaient été subordonnées ne sont pas respectées.
+3
+
 4
 
 L'examen de la demande de facilités de paiement d'une créance fiscale est
@@ -433,10 +429,10 @@ RSB 661.11
 
 661.733
 
-3
-
 En cas d'imposition à la source, seule la personne imposée à la source ou la
 personne qu'elle a désignée pour la représenter a qualité pour déposer une demande de remise d'impôt. Ce droit n'est pas accordé au débiteur ou à la débitrice de la prestation imposable.
+3
+
 Art. 36
 Fondement
 1
@@ -445,10 +441,10 @@ valeur vénale. *
 2
 
 L'autorité examine en outre si la personne contribuable peut ou aurait pu restreindre son train de vie dans des conditions acceptables.
+De telles restrictions sont en principe acceptables si les dépenses d'entretien
+excèdent le minimum vital au sens du droit des poursuites (art. 93 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite; LP 2)).
 3
 
-De telles restrictions sont en principe acceptables si les dépenses d'entretien
-excèdent le minimum vital au sens du droit des poursuites (art. 93 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite; LP 1)).
 4
 
 …*
@@ -458,16 +454,16 @@ Art. 37
 Compétence
 1. Impôts cantonaux
 1
-La compétence en matière de remise des impôts cantonaux est définie à l'article 240, alinéa 3 LI2).
-2
-
+La compétence en matière de remise des impôts cantonaux est définie à l'article 240, alinéa 3 LI3).
 La compétence se détermine en fonction du montant de l'impôt cantonal dû
 par année fiscale dont la remise est demandée.
+2
+
 Art. 38
 2. Impôts communaux
 1
 La compétence en matière de remise des impôts communaux est définie à
-l'article 240, alinéa 4 LI3).
+l'article 240, alinéa 4 LI4).
 2
 
 La commune désigne l'organe compétent dans son règlement.
@@ -480,9 +476,9 @@ fiscale, indépendamment de son montant. Toute commune dont la part à la
 créance totale est supérieure à 20 000 francs par année fiscale est invitée à
 produire un préavis. *
 
-1)
 2)
 3)
+4)
 
 RS 281.1
 RSB 661.11
@@ -492,9 +488,9 @@ RSB 661.11
 
 10
 
+L'Intendance cantonale des impôts peut déléguer tout ou partie de cette compétence aux autorités de remise d'impôt.
 2
 
-L'Intendance cantonale des impôts peut déléguer tout ou partie de cette compétence aux autorités de remise d'impôt.
 Art. 40
 1
 …*
@@ -508,11 +504,11 @@ subordonné à une réserve expresse ou implicite ou s'il s'agit d'un impôt ret
 à la source. Tout paiement intervenu après le dépôt d'une demande de remise
 ou paiement de personnes recevant des prestations en vertu du décret du 16
 février 1971 concernant les allocations spéciales en faveur des personnes de
-condition modeste (décret sur les allocations, DAlloc) 1) sont considérés comme
+condition modeste (décret sur les allocations, DAlloc) 3) sont considérés comme
 ayant été subordonnés à une réserve. *
+La remise porte également sur les intérêts courus sur les montants d'impôt remis.
 3
 
-La remise porte également sur les intérêts courus sur les montants d'impôt remis.
 4
 
 …*
@@ -544,7 +540,7 @@ canton.
 La demande ne suspend la perception des impôts que sur ordre de l'office
 d'encaissement.
 Art. 42 *
-1)
+3)
 
 RSB 866.1
 
@@ -586,9 +582,9 @@ Les revenus visés aux alinéas 1 et 2 incluent les revenus non imposables. *
 
 La commune compétente examine la légitimité de la déduction et dépose une
 demande auprès de l’Intendance cantonale des impôts.
+La déduction selon l’article 41, alinéa 1 LI 2) reste acquise les années suivantes si les revenus et la fortune déclarés chaque année sont inchangés.
 5
 
-La déduction selon l’article 41, alinéa 1 LI 2) reste acquise les années suivantes si les revenus et la fortune déclarés chaque année sont inchangés.
 6
 
 En cas de refus de la déduction spéciale, l’examen des conditions de remise
@@ -634,10 +630,10 @@ Art. 47
 
 Concordat, liquidation et faillite
 
-2
-
 Un sursis au paiement des créances fiscales peut être prévu pour permettre
 un assainissement dans le cadre d'une procédure de faillite. Sa durée est limitée (art. 293 ss LP2)).
+2
+
 3
 
 Si la personne contribuable obtient un concordat judiciaire, la part non couverte du montant d'impôt est considérée comme remise.
@@ -649,10 +645,10 @@ de la majorité des autres créanciers et créancières de même rang et uniquem
 créances des autres créanciers et créancières de même rang de la troisième
 classe (art. 219 LP3)). La part non couverte du montant d'impôt est considérée
 comme remise. *
-2
-
 Un règlement amiable (art. 333 LP 4)) peut être approuvé dans les mêmes
 conditions que le concordat extrajudiciaire.
+2
+
 1)
 2)
 3)
@@ -667,9 +663,9 @@ RS 281.1
 
 661.733
 
+Le concordat extrajudiciaire doit pouvoir assainir durablement la situation économique de la personne contribuable. *
 3
 
-Le concordat extrajudiciaire doit pouvoir assainir durablement la situation économique de la personne contribuable. *
 4
 
 Le dividende concordataire est en général versé dans les 30 jours qui suivent
@@ -679,9 +675,8 @@ Rachat d'actes de défaut de biens
 1
 L'autorité de perception est compétente pour le rachat d'actes de défaut de
 biens. Les principes de la remise ne s'appliquent pas en la matière.
-2
-
 La commune est invitée à produire son préavis par analogie à l'article 30, alinéa 2 de la présente ordonnance.
+2
 
 6 Procédure de remise d'impôt
 Art. 50
@@ -692,10 +687,10 @@ Les décisions relatives aux impôts cantonal, communal et paroissial font l'obj
 
 Lorsque les décisions de remise d'impôt concordent, les motifs valent pour
 l'impôt cantonal et l'impôt communal.
-3
-
 Si seule la commune rejette la demande de remise d'impôt, la personne
 contribuable peut exiger d'elle qu'elle lui en fournisse les motifs par écrit.
+3
+
 Art. 51 *
 Réexamen de la demande de remise *
 1
@@ -768,7 +763,6 @@ Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1.
 2.
-
 1)
 
 ordonnance du 28 octobre 1981 sur le calcul de l'intérêt moratoire et de la
@@ -789,13 +783,25 @@ A1 Annexe 1 à l'article 12, alinéa 1 *
 Art. A1-1 *
 1
 Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que
-portent les paiements anticipés des années fiscales 1997 à 2021 sont indiqués
+portent les paiements anticipés des années fiscales 1997 à 2023 sont indiqués
 dans le tableau ci-dessous: *
 Année fiscale
 
 Intérêt moratoire et intérêt
 Intérêt que portent les paierémunératoire (en pour cent) ments anticipés (en pour
 cent)
+
+2023 *
+
+3,00 et 0,50
+
+0,25
+
+2022 *
+
+3,00 et 0,50
+
+0
 
 2021 *
 
@@ -869,6 +875,24 @@ cent)
 
 –
 
+1)
+2)
+3)
+
+Modification du 28.11.2012 de l'annexe de l'ordonnance sur la perception
+Modification du 08.12.2010 de l'annexe de l'ordonnance sur la perception
+Modification du 02.12.2009 de l'annexe de l'ordonnance sur la perception
+
+661.733
+
+16
+
+Année fiscale
+
+Intérêt moratoire et intérêt
+Intérêt que portent les paierémunératoire (en pour cent) ments anticipés (en pour
+cent)
+
 20094)
 
 3,50
@@ -881,27 +905,7 @@ cent)
 
 –
 
-1)
-2)
-3)
-4)
-
-Modification du 28.11.2012 de l'annexe de l'ordonnance sur la perception
-Modification du 08.12.2010 de l'annexe de l'ordonnance sur la perception
-Modification du 02.12.2009 de l'annexe de l'ordonnance sur la perception
-Modification du 17.12.2008 de l'annexe de l'ordonnance sur la perception
-
-661.733
-
-16
-
-Année fiscale
-
-Intérêt moratoire et intérêt
-Intérêt que portent les paierémunératoire (en pour cent) ments anticipés (en pour
-cent)
-
-20071)
+20076)
 
 3,50
 
@@ -919,87 +923,89 @@ cent)
 
 –
 
-20042)
+20047)
 
 3,25
 
 –
 
-20033)
+20038)
 
 3,50
 
 –
 
-20024)
+20029)
 
 3,75
 
 –
 
-20015)
+200110)
 
 4,25
 
 –
 
-20006) *
+200011) *
 
 4,00
 
 –
 
-19997)
+199912)
 
 4,00
 
 –
 
-19988)
+199813)
 
 4,00
 
 –
 
-19979)
+199714)
 
 4,50
 
 –
 
-Berne, le 18 octobre 2000
-
-5)
-1)
-2)
-3)
-
+Modification du 17.12.2008 de l'annexe de l'ordonnance sur la perception
+Modification du 12.12.2007 de l'annexe de l'ordonnance sur la perception
+6)
+Modification du 29.11.2006 de l'annexe de l'ordonnance sur la perception
+7)
+Modification du 29 octobre 2003 de l'ordonnance sur la perception
+8)
+Ordonnance du 27.11.2002 sur les intérêts moratoires et les intérêts rémunératoires en matière
+d'impôts directs (RSB 661.738.2), valable pour l'année fiscale 2003
+9)
+ACE du 19.12.2001 pour l'année fiscale 2002
+10)
+ACE du 20.12.2000 pour l'année fiscale 2001
+11)
+ACE du 14.12.1999 pour l'année fiscale 2000
+12)
+ACE du 20.12.1998 pour l'année fiscale 1999
+13)
+ACE du 22.10.1997 pour l'année fiscale 1998
+14)
+ACE du 13.11.1996 pour l'année fiscale 1997
 4)
 5)
-6)
-7)
-8)
-9)
 
+17
+Berne, le 18 octobre 2000
+
+661.733
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 
-Modification du 12.12.2007 de l'annexe de l'ordonnance sur la perception
-Modification du 29.11.2006 de l'annexe de l'ordonnance sur la perception
-Modification du 29 octobre 2003 de l'ordonnance sur la perception
-Ordonnance du 27.11.2002 sur les intérêts moratoires et les intérêts rémunératoires en matière
-d'impôts directs (RSB 661.738.2), valable pour l'année fiscale 2003
-ACE du 19.12.2001 pour l'année fiscale 2002
-ACE du 20.12.2000 pour l'année fiscale 2001
-ACE du 14.12.1999 pour l'année fiscale 2000
-ACE du 20.12.1998 pour l'année fiscale 1999
-ACE du 22.10.1997 pour l'année fiscale 1998
-ACE du 13.11.1996 pour l'année fiscale 1997
-
-17
-
 661.733
+
+18
 
 Tableau des modifications par date de décision
 Décision
@@ -1219,10 +1225,10 @@ abrogé
 10-49
 10-49
 
-661.733
+19
 Décision
 
-18
+661.733
 
 02.06.2010
 02.06.2010
@@ -1295,6 +1301,16 @@ Entrée en vigueur
 
 01.10.2020
 
+23.11.2022
+23.11.2022
+
+01.01.2023
+01.01.2023
+
+23.11.2022
+
+01.01.2023
+
 Elément
 
 Modification
@@ -1313,19 +1329,34 @@ Art. 42a al. 2
 Art. 42a al. 3
 Art. A1-1
 Art. A1-1 al. 1
-Art. A1-1 al. 1, Tableau, "2017"
-Art. A1-1 al. 1, Tableau, "2016"
-Art. A1-1 al. 1, Tableau, "2015"
-Art. A1-1 al. 1, Tableau, "2014"
-Art. A1-1 al. 1, Tableau, "2013"
+Art. A1-1 al. 1,
+Tableau, "2017"
+Art. A1-1 al. 1,
+Tableau, "2016"
+Art. A1-1 al. 1,
+Tableau, "2015"
+Art. A1-1 al. 1,
+Tableau, "2014"
+Art. A1-1 al. 1,
+Tableau, "2013"
 Art. A1-1 al. 1
-Art. A1-1 al. 1, Tableau, "2018"
+Art. A1-1 al. 1,
+Tableau, "2018"
 Titre A1
 Art. A1-1 al. 1
-Art. A1-1 al. 1, Tableau, "2021"
-Art. A1-1 al. 1, Tableau, "2020"
-Art. A1-1 al. 1, Tableau, "2019"
-Art. A1-1 al. 1, Tableau, "2000"
+Art. A1-1 al. 1,
+Tableau, "2021"
+Art. A1-1 al. 1,
+Tableau, "2020"
+Art. A1-1 al. 1,
+Tableau, "2019"
+Art. A1-1 al. 1,
+Tableau, "2000"
+Art. A1-1 al. 1
+Art. A1-1 al. 1,
+Tableau, "2023"
+Art. A1-1 al. 1,
+Tableau, "2022"
 
 abrogé
 abrogé
@@ -1397,9 +1428,19 @@ renommé
 
 20-119
 
-19
+modifié
+introduit
+
+22-106
+22-106
+
+introduit
+
+22-106
 
 661.733
+
+20
 
 Tableau des modifications par disposition
 Elément
@@ -1620,9 +1661,9 @@ modifié
 11-39
 10-49
 
-661.733
+21
 
-20
+661.733
 
 Elément
 
@@ -1647,7 +1688,8 @@ Référence ROB
 09.11.2016
 13.12.2017
 18.11.2020
-18.11.2020
+23.11.2022
+23.11.2022
 
 Entrée en vigueur
 01.01.2011
@@ -1665,7 +1707,8 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.10.2020
-01.10.2020
+01.01.2023
+01.01.2023
 
 Art. 45
 Art. 46
@@ -1682,16 +1725,31 @@ Art. A1-1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
-Art. A1-1 al. 1, Tableau, "2021"
-Art. A1-1 al. 1, Tableau, "2020"
-Art. A1-1 al. 1, Tableau, "2019"
-Art. A1-1 al. 1, Tableau, "2018"
-Art. A1-1 al. 1, Tableau, "2017"
-Art. A1-1 al. 1, Tableau, "2016"
-Art. A1-1 al. 1, Tableau, "2015"
-Art. A1-1 al. 1, Tableau, "2014"
-Art. A1-1 al. 1, Tableau, "2013"
-Art. A1-1 al. 1, Tableau, "2000"
+Art. A1-1 al. 1
+Art. A1-1 al. 1,
+Tableau, "2023"
+Art. A1-1 al. 1,
+Tableau, "2022"
+Art. A1-1 al. 1,
+Tableau, "2021"
+Art. A1-1 al. 1,
+Tableau, "2020"
+Art. A1-1 al. 1,
+Tableau, "2019"
+Art. A1-1 al. 1,
+Tableau, "2018"
+Art. A1-1 al. 1,
+Tableau, "2017"
+Art. A1-1 al. 1,
+Tableau, "2016"
+Art. A1-1 al. 1,
+Tableau, "2015"
+Art. A1-1 al. 1,
+Tableau, "2014"
+Art. A1-1 al. 1,
+Tableau, "2013"
+Art. A1-1 al. 1,
+Tableau, "2000"
 
 abrogé
 abrogé
@@ -1701,6 +1759,7 @@ modifié
 introduit
 introduit
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1725,6 +1784,23 @@ introduit
 16-075
 17-073
 20-119
+22-106
+22-106
+
+23.11.2022
+
+01.01.2023
+
+introduit
+
+22-106
+
+18.11.2020
+
+01.10.2020
+
+introduit
+
 20-119
 
 18.11.2020
