@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.2/versions/6679/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.2/versions/7578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les agglomérations
 
 (LAgg)
 
-du 21.08.2020 (version entrée en vigueur le 01.01.2021)
+du 21.08.2020 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -54,13 +54,7 @@ Décrète:
 
 <sup>2</sup> Les dispositions de l'article 27 al. 2 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions demeurent réservées.
 
-###### Art. 4 Conditions et modalités du soutien de l'Etat
-
-<sup>1</sup> L'Etat soutient financièrement les études d'élaboration des projets d'agglomération à raison de 30 % des coûts totaux, jusqu'à un montant maximal de 300'000 francs par période de planification. Les coûts totaux de référence sont déterminés après déduction des subventions fédérales et, le cas échéant, des subventions cantonales prévues par d'autres lois. Le Conseil d'Etat arrête les autres critères d'octroi de ce soutien financier.
-
-<sup>2</sup> L'Etat peut accorder un soutien financier aux organismes responsables de la mise en œuvre des mesures des projets d'agglomération pour les mesures d'infrastructures de transports et de requalification des espaces publics, après déduction, le cas échéant, des subventions fédérales et des subventions cantonales prévues par d'autres lois.
-
-<sup>3</sup> Le règlement d'exécution détermine le processus de reconnaissance des mesures ainsi que les modalités d'octroi et le taux du soutien financier. Le Conseil d'Etat fixe le montant maximal du soutien financier pour chaque génération de projet d'agglomération.
+###### Art. 4 …
 
 ###### Art. 5 Coordination
 
@@ -100,9 +94,11 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.08.2020 | Acte | acte de base | 01.01.2021 | 2020_098 |
+| 05.11.2021 | Art. 4 | abrogé | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 4 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
