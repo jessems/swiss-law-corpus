@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.211"
 title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185633/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "pdf"
 ---
@@ -195,9 +195,9 @@ Wahlpflichtmodule überzählig sind.
 
 Titel
 
-§ 22. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
-a. Bachelor of Science ZFH in Ergotherapie,
-b. Bachelor of Science ZFH in Gesundheitsförderung und Prävention,
+§ 22.4 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+a. Bachelor of Science ZHAW in Ergotherapie,
+b. Bachelor of Science ZHAW in Gesundheitsförderung und Prävention,
 
 4
 
@@ -205,9 +205,9 @@ Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
 
 414.253.211
 
-c. Bachelor of Science ZFH Hebamme,
-d. Bachelor of Science ZFH in Pflege,
-e. Bachelor of Science ZFH in Physiotherapie.
+c. Bachelor of Science ZHAW Hebamme,
+d. Bachelor of Science ZHAW in Pflege,
+e. Bachelor of Science ZHAW in Physiotherapie.
 
 F. Schluss- und Übergangsbestimmungen
 § 23. Diese Studienordnung ersetzt die Studienordnung für die Ba- Aufhebung bischelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege herigen Rechts
@@ -227,6 +227,8 @@ bereits erbrachter Leistungen.
 OS 75, 113; Begründung siehe ABl 2019-12-06. Vom Fachhochschulrat genehmigt am 12. November 2019.
 2 Inkrafttreten: 1. April 2020.
 3 LS 414.252.3.
+4 Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 1. 4. 20 - 108
 
 5
@@ -235,19 +237,19 @@ OS 75, 113; Begründung siehe ABl 2019-12-06. Vom Fachhochschulrat genehmigt am 
 
 Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
 
-Anhang
+Anhang4
 zur Studienordnung für die Bachelorstudiengänge
 Ergotherapie, Gesundheitsförderung und Prävention,
-Hebamme, Pflege sowie Physiotherapie an der
-Zürcher Hochschule für Angewandte Wissenschaften
+Hebamme, Pflege sowie Physiotherapie an der Zürcher
+Hochschule für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie
 Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
 die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
 6
