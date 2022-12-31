@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211475/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les fichiers centralisés de données personnelles (LFDP)
-du 10.03.2020 (état au 01.01.2022)
+du 10.03.2020 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 8, alinéas 2 à 4, 10, alinéa 1, 12, alinéa 1 et 21, alinéa 1 de la loi
@@ -47,14 +47,13 @@ Champ d’application
 La présente loi s’applique aux autorités au sens de l'article 2, alinéa 6 de la loi
 du 19 février 1986 sur la protection des données (LCPD)3).
 
-1)
-
 RS 431.02
 RS 831.10
 3)
 RSB 152.04
 * Tableaux des modifications à la fin du document
 21-005
+1)
 2)
 
 152.05
@@ -117,22 +116,21 @@ Le canton tient des fichiers centralisés de données personnelles dont les auto
 
 152.05
 
-2
-
 Un fichier centralisé de données personnelles contient les caractères dont
 plusieurs autorités ont besoin et qu'elles peuvent traiter pour accomplir leurs
 tâches légales conformément à la législation spéciale de la Confédération et du
 canton.
+2
+
 3
 
 Les autorités chargées d’exécuter la législation spéciale peuvent traiter, en
 procédure d’appel ou d’annonce, les données personnelles des fichiers centralisés de données personnelles dont elles ont besoin pour accomplir leurs
 tâches légales.
-4
-
 Les autorités peuvent aussi traiter des données personnelles particulièrement
 dignes de protection dans des fichiers centralisés de données personnelles,
 pour autant que celles-ci leur soient impérativement nécessaires pour l’accomplissement de leurs tâches légales. L’annexe 1 précise ces données, les catégories de données et les fonctionnalités et les relie aux lois correspondantes.
+4
 
 2 Contenu, organisation et accès
 Art. 6
@@ -250,10 +248,9 @@ LCPD).
 L'unité administrative qui est responsable d’un fichier centralisé de données
 personnelles s’assure que la gestion des comptes d'utilisateur est conforme à
 la réglementation des droits d'accès.
-3
-
 Elle publie les ordonnances des autorités au sens de la LCo et de la LEgN
 sur internet, après leur publication selon les prescriptions du droit communal.
+3
 
 3 Numéros d'identification
 Art. 12
@@ -277,10 +274,10 @@ et la mise à jour de données personnelles répond de l'exactitude et de l'exha
 
 6
 
-2
-
 Le Conseil-exécutif peut prévoir que le droit de consulter ses données au
 sens de l'article 21, alinéa 4 LCPD puisse être exercé par la personne concernée directement, par voie électronique, dans les fichiers centralisés de données personnelles.
+2
+
 Art. 14
 Sécurité de l'information et protection des données
 1
@@ -319,10 +316,9 @@ Il réglemente la facturation des frais liés à l'utilisation des moyens inform
 
 152.05
 
-3
-
 Il peut prévoir de facturer des émoluments pour la livraison de données personnelles à des autorités ne faisant pas partie de l'administration cantonale
 lorsque ces données sont utilisées dans un but commercial.
+3
 
 6 Registres
 Art. 18
@@ -367,10 +363,10 @@ Transmission des données par les communes
 Les communes transmettent au fur et à mesure les données personnelles de
 leur registre des habitants au fichier centralisé des données personnelles au
 sens de l’article 18, alinéa 1.
-2
-
 Le Conseil-exécutif désigne une plateforme sécurisée par l’intermédiaire de
 laquelle les données sont transmises.
+2
+
 1)
 2)
 
@@ -381,9 +377,9 @@ RS 312.0
 
 8
 
+Il règle les détails d'ordre technique, organisationnel et financier par voie d'ordonnance.
 3
 
-Il règle les détails d'ordre technique, organisationnel et financier par voie d'ordonnance.
 Art. 21
 Transmission des données par le canton
 1
@@ -399,10 +395,10 @@ Lorsqu’une personne fait modifier les données la concernant au contrôle des
 habitants, elle ne doit plus annoncer ce changement aux autorités cantonales
 ayant accès aux fichiers centralisés de données personnelles correspondants.
 Les obligations d’annoncer prescrites par la législation fédérale sont réservées.
-2
-
 Le contrôle des habitants informe la personne concernée des obligations
 d’annoncer qui sont remplies avec l’annonce de modification.
+2
+
 3
 
 Si les autorités compétentes ont connaissance d’un fait soumis à l’obligation
@@ -421,10 +417,9 @@ Concours de normes et dispositions transitoires
 L’article 5, alinéa 4, annexe 1 incluse, prime les dispositions contraires
 d’autres lois sur le traitement de données personnelles particulièrement dignes
 de protection dans les fichiers centralisés de données personnelles.
-2
-
 L’alinéa 1 s’applique jusqu’à ce que des lois spéciales règlent de manière exhaustive le traitement des données personnelles particulièrement dignes de
 protection dans leur champ d’application.
+2
 
 9
 
@@ -730,17 +725,15 @@ c, d, e, f
 
 21.
 
-Loi sur le pilotage des finances f
-et des prestations (LFP;
-RSB 620.0)
+... *
+
+... *
 
 22.
 
-Loi cantonale sur le Contrôle
-des finances (LCCF;
-RSB 622.1)
+... *
 
-a, b, d, e, f
+... *
 
 23.
 
@@ -768,6 +761,13 @@ RSB 732.11)
 
 f
 
+27.
+
+Loi sur l'entretien et sur l'amé- f
+nagement des eaux (Loi sur
+l'aménagement des eaux, LAE;
+RSB 751.11)
+
 d, e
 
 13
@@ -779,13 +779,6 @@ N°
 Loi
 
 Données, catégories de données et fonctionnalités (al. 1)
-
-27.
-
-Loi sur l'entretien et sur l'amé- f
-nagement des eaux (Loi sur
-l'aménagement des eaux, LAE;
-RSB 751.11)
 
 28.
 
@@ -859,6 +852,13 @@ Loi sur les chiens
 
 d, e
 
+39.
+
+Loi sur la chasse et la protection de la faune sauvage (LCh;
+RSB 922.11)
+
+f
+
 152.05
 
 14
@@ -868,13 +868,6 @@ N°
 Loi
 
 Données, catégories de données et fonctionnalités (al. 1)
-
-39.
-
-Loi sur la chasse et la protection de la faune sauvage (LCh;
-RSB 922.11)
-
-f
 
 40.
 
@@ -930,6 +923,22 @@ Entrée en vigueur
 
 01.12.2021
 
+07.03.2022
+
+01.01.2023
+
+07.03.2022
+
+01.01.2023
+
+15.06.2022
+
+01.01.2023
+
+15.06.2022
+
+01.01.2023
+
 Elément
 
 Modification
@@ -949,6 +958,18 @@ Tableau, "37." /
 Art. A1-1 al. 2,
 Tableau, "37." /
 "Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "22." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "22." /
+"Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "21." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "21." /
+"Données, catégories de données et fonctionnalités (al. 1)"
 
 première version
 modifié
@@ -967,6 +988,22 @@ modifié
 modifié
 
 21-100
+
+modifié
+
+22-086
+
+modifié
+
+22-086
+
+modifié
+
+22-098
+
+modifié
+
+22-098
 
 152.05
 
@@ -982,13 +1019,25 @@ Modification
 Référence ROB
 
 10.03.2020
-09.03.2021
+15.06.2022
 
 Entrée en vigueur
 01.03.2021
-01.01.2022
+01.01.2023
 
 Texte législatif
+Art. A1-1 al. 2,
+Tableau, "21." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "21." /
+"Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "22." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "22." /
+"Données, catégories de données et fonctionnalités (al. 1)"
 Art. A1-1 al. 2,
 Tableau, "35." /
 "Loi"
@@ -1006,6 +1055,38 @@ première version
 modifié
 
 21-005
+22-098
+
+15.06.2022
+
+01.01.2023
+
+modifié
+
+22-098
+
+07.03.2022
+
+01.01.2023
+
+modifié
+
+22-086
+
+07.03.2022
+
+01.01.2023
+
+modifié
+
+22-086
+
+09.03.2021
+
+01.01.2022
+
+modifié
+
 21-121
 
 09.03.2021
