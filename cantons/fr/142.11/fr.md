@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "142.11"
-title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2022"
+title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2023"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211677/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6138"
 format: "pdf"
 ---
 
 142.11
 Ordonnance sur la péréquation financière intercommunale
-pour l'année 2022 (OPFI 2022)
-du 06.09.2021 (version entrée en vigueur le 01.01.2022)
+pour l'année 2023 (OPFI 2023)
+du 05.09.2022 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 novembre 2009 sur la péréquation financière intercommunale
@@ -23,63 +23,63 @@ Arrête:
 Art. 1
 Indices du potentiel fiscal (art. 4 et 5 LPFI)
 1
-La liste des indices du potentiel fiscal (IPF) de chaque commune pour l'année 2022 fait l'objet de l'Annexe 1.
+La liste des indices du potentiel fiscal (IPF) de chaque commune pour l'année 2023 fait l'objet de l'Annexe 1.
 Art. 2
 Montant de la péréquation des ressources (art. 6 LPFI)
 1
 La somme à répartir au titre de la péréquation des ressources pour l'année
-2022 se monte à 33'081'965 francs.
+2023 se monte à 32'060'113 francs.
 Art. 3
 
 Montants des communes contributrices et bénéficiaires de la péréquation des ressources (art. 7 et 8 LPFI)
 1
 La liste des montants à payer par les communes contributrices et des montants à recevoir par les communes bénéficiaires au titre de la péréquation des
-ressources pour l'année 2022 fait l'objet de l'Annexe 1.
+ressources pour l'année 2023 fait l'objet de l'Annexe 1.
 2
 Les montants calculés sur la base des effectifs de la population dite légale
-au 31 décembre 2020 sont définitifs.
+au 31 décembre 2021 sont définitifs.
 Art. 4
 Indices synthétiques des besoins (art. 11 à 13 LPFI)
 1
 La liste des indices synthétiques des besoins (ISB) de chaque commune
-pour l'année 2022 fait l'objet de l'Annexe 1.
+pour l'année 2023 fait l'objet de l'Annexe 1.
 Art. 5
 Montant de la péréquation des besoins (art. 14 LPFI)
 1
-La somme à répartir au titre de la péréquation des besoins pour l'année 2022
-se monte à 16'540'983 francs.
+La somme à répartir au titre de la péréquation des besoins pour l'année 2023
+se monte à 16'030'057 francs.
 1
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 
 Art. 6
 Montants de la péréquation des besoins (art. 16 LPFI)
 1
-La liste des montants à recevoir par chaque commune au titre de la péréquation des besoins pour l'année 2022 fait l'objet de l'Annexe 1.
+La liste des montants à recevoir par chaque commune au titre de la péréquation des besoins pour l'année 2023 fait l'objet de l'Annexe 1.
 2
 Les montants calculés sur la base des effectifs de la population dite légale
-au 31 décembre 2020 sont définitifs.
+au 31 décembre 2021 sont définitifs.
 Art. 7
 
 Echéance des paiements et des versements
 (art. 18 al. 2 let. h LPFI)
 1
 Les montants dus par les communes contributrices au titre de la péréquation
-des ressources sont débités de leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2022.
+des ressources sont débités de leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2023.
 2
 Les montants versés aux communes bénéficiaires au titre de la péréquation
-des ressources et des besoins sont crédités sur leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2022.
+des ressources et des besoins sont crédités sur leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2023.
 A1
 
 ANNEXE 1 – Péréquation des ressources et des besoins pour
-l'année 2022 (art. 1, 3, 4 et 6)
+l'année 2023 (art. 1, 3, 4 et 6)
 
 Art. A1-1 DISTRICT DE LA SARINE
-1
-La péréquation des ressources et des besoins des communes du district de la
-Sarine pour l'année 2022 est la suivante:
+01
+La péréquation des ressources et des besoins entre les communes du district
+de la Sarine pour l'année 2023 est la suivante:
 Communes
 
 RESSOURCES
@@ -98,119 +98,119 @@ BESOINS
 
 Autigny
 
-74,19
+77,80
 
-218'258
+185'189
 
-90,76
+87,60
 
-25'024
+21'020
 
 Avry
 
-130,30
+139,73
 
-– 631'069
+– 820'282
 
-99,11
+98,50
 
-86'957
+81'404
 
 Belfaux
 
-81,07
+80,86
 
-684'122
+679'987
 
-107,04
+106,78
 
-206'902
+197'641
 
 Bois-d'Amont
 
-80,28
+80,98
 
-493'027
+466'120
 
-101,05
+102,15
 
-113'686
+114'183
 
 La Brillaz
 
-82,24
+82,48
 
-399'469
+391'339
 
-100,91
+97,85
 
-101'712
+87'624
 
 Chénens
 
-76,05
+76,91
 
-218'328
+204'835
 
-109,54
+114,62
 
-57'239
+65'521
 
 Corminbœuf
 
-123,74
+125,89
 
-– 722'904
+– 804'464
 
-102,19
+103,02
 
-143'692
+146'595
 
 Cottens
 
-81,32
+83,02
 
-299'365
+268'550
 
-113,94
+111,37
 
-117'795
+104'116
 
 Ferpicloz
 
-113,99
+122,18
 
-– 40'710
+– 62'130
 
-94,44
+92,05
 
-10'016
+8423
 
 Fribourg/Freiburg
 
-127,41
+130,93
 
-– 11'337'803
+– 12'562'798
 
-105,26
+105,36
 
-2'197'217
+2'096'364
 
 Gibloux
 
-86,09
+86,62
 
-1'146'495
+1'087'387
 
-101,73
+99,80
 
-384'980
+344'993
 
 2
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 Communes
 
 RESSOURCES
@@ -229,158 +229,158 @@ BESOINS
 
 Givisiez
 
-123,72
+121,05
 
-– 812'518
+– 722'144
 
-103,51
+104,38
 
-170'156
+170'568
 
 Granges-Paccot
 
-123,37
+117,63
 
-– 977'801
+– 731'615
 
-102,23
+102,67
 
-197'745
+193'135
 
 Grolley
 
-83,32
+82,97
 
-368'503
+378'231
 
-88,55
+87,25
 
-59'237
+55'076
 
 Hauterive
 
-88,65
+88,53
 
-318'746
+326'142
 
-104,07
+102,62
 
-143'664
+134'937
 
 Marly
 
-90,65
+90,20
 
-831'314
+860'971
 
-106,00
+107,05
 
-489'524
+493'706
 
 Matran
 
-126,34
+119,95
 
-– 454'721
+– 353'208
 
-100,85
+99,34
 
-77'274
+72'217
 
 Le Mouret
 
-81,43
+82,67
 
-632'154
+585'963
 
-93,36
+92,84
 
-112'785
+107'491
 
 Neyruz
 
-94,35
+95,26
 
-168'446
+140'750
 
-104,97
+105,62
 
-157'860
+158'130
 
 Pierrafortscha
 
-143,22
+145,89
 
-– 73'953
+– 77'921
 
-70,26
+70,28
 
-1'804
+1735
 
 Ponthaux
 
-71,37
+71,71
 
-241'177
+229'702
 
-108,29
+107,21
 
-50'520
+45'902
 
 Prez
 
-85,53
+85,57
 
-366'934
+368'451
 
-106,26
+106,11
 
-140'992
+138'516
 
 La Sonnaz
 
-85,91
+88,34
 
-187'867
+162'686
 
-96,28
+96,78
 
-49'967
+52'379
 
 Treyvaux
 
-73,11
+74,46
 
-426'286
+414'747
 
-101,50
+101,99
 
-73'379
+75'189
 
 Villars-surGlâne
 
-162,62
+157,99
 
-– 8'339'164
+– 7'712'425
 
-107,92
+108,67
 
-781'658
+776'844
 
 Villarsel-surMarly
 
-93,10
+102,00
 
-5'596
+– 1536
 
-60,90
+57,77
 
-487
+358
 
 Art. A1-2 DISTRICT DE LA SINGINE
 1
-La péréquation des ressources et des besoins des communes du district de la
-Singine pour l'année 2022 est la suivante:
+La péréquation des ressources et des besoins entre les communes du district
+de la Singine pour l'année 2023 est la suivante:
 Communes
 
 RESSOURCES
@@ -399,69 +399,69 @@ BESOINS
 
 Bösingen
 
-97,26
+98,40
 
-101'363
+57'555
 
-93,85
+94,00
 
-125'159
+120'180
 
 Brünisried
 
-75,09
+76,21
 
-180'478
+171'002
 
-87,17
+85,98
 
-18'244
+16'810
 
 Düdingen
 
-104,90
+103,61
 
-– 443'249
+– 334'991
 
-96,08
+96,38
 
-333'567
+335'375
 
 Giffers
 
-76,97
+77,20
 
-414'404
+406'456
 
-97,60
+99,39
 
-71'208
+74'440
 
 Heitenried
 
-74,94
+76,49
 
-378'035
+355'151
 
-99,12
+98,57
 
-63'503
+61'024
 
 Plaffeien
 
-85,79
+87,25
 
-555'186
+485'498
 
-89,24
+89,82
 
-108'064
+106'054
 
 3
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 Communes
 
 RESSOURCES
@@ -480,97 +480,97 @@ BESOINS
 
 Plasselb
 
-73,84
+73,81
 
-285'717
+284'459
 
-78,78
+80,50
 
-18'347
+19'518
 
 Rechthalten
 
-80,48
+81,90
 
-233'459
+213'260
 
-94,14
+92,96
 
-40'966
+37'651
 
 St. Silvester
 
-65,92
+65,82
 
-350'843
+357'853
 
-84,46
+84,41
 
-22'846
+22'744
 
 St. Ursen
 
-82,62
+80,91
 
-256'542
+283'733
 
-99,91
+100,28
 
-64'142
+64'316
 
 Schmitten
 
-105,13
+102,79
 
-– 232'922
+– 126'100
 
-102,02
+101,94
 
-212'831
+204'431
 
 Tafers
 
-88,44
+87,91
 
-955'428
+987'925
 
-99,33
+99,18
 
-350'880
+338'340
 
 Tentlingen
 
-83,88
+81,02
 
-234'980
+270'846
 
-89,67
+92,20
 
-41'101
+44'128
 
 Ueberstorf
 
-91,68
+91,60
 
-214'309
+213'416
 
-92,82
+91,27
 
-83'384
+75'443
 
-Wünnewil-Fla- 97,94
+Wünnewil-Fla- 95,09
 matt
 
-123'834
+290'660
 
-99,57
+100,55
 
-257'682
+258'935
 
 Art. A1-3 DISTRICT DE LA GRUYÈRE
 1
-La péréquation des ressources et des besoins des communes du district de la
-Gruyère pour l'année 2022 est la suivante:
+La péréquation des ressources et des besoins entre les communes du district
+de la Gruyère pour l'année 2023 est la suivante:
 Communes
 
 RESSOURCES
@@ -589,137 +589,137 @@ BESOINS
 
 Bas-Intyamon
 
-75,68
+76,87
 
-408'950
+390'792
 
-103,64
+104,05
 
-84'608
+84'742
 
 Botterens
 
-76,74
+78,11
 
-168'524
+164'992
 
-102,48
+100,57
 
-34'850
+32'995
 
 Broc
 
-81,54
+81,43
 
-528'399
+533'923
 
-98,19
+95,88
 
-116'037
+103'977
 
 Bulle
 
-105,29
+102,73
 
-– 1'407'449
+– 740'211
 
-103,79
+104,21
 
-1'335'976
+1'339'331
 
 Châtel-surMontsalvens
 
-92,88
+92,62
 
-24'407
+25'625
 
-78,26
+81,60
 
-5'608
+6588
 
 Corbières
 
-92,45
+93,43
 
-75'031
+68'299
 
-96,64
+96,90
 
-37'802
+39'220
 
 Crésuz
 
-292,88
+195,70
 
-– 872'387
+– 446'096
 
-86,00
+92,01
 
-10'706
+13'993
 
 Echarlens
 
-89,65
+90,47
 
-94'798
+86'963
 
-90,13
+87,48
 
-26'359
+22'869
 
 Grandvillard
 
-86,64
+86,44
 
-122'079
+124'743
 
-102,06
+103,90
 
-43'237
+45'875
 
 Gruyères
 
-91,76
+92,37
 
-196'477
+181'010
 
-98,33
+97,01
 
-97'213
+89'909
 
-Haut-Intyamon 64,96
+Haut-Intyamon 66,57
 
-601'715
+584'987
 
-102,79
+104,11
 
-83'604
+87'971
 
 Hauteville
 
-76,75
+77,83
 
-170'463
+158'653
 
-100,79
+102,08
 
-32'997
+33'251
 
 Jaun
 
-61,85
+63,27
 
-261'141
+250'405
 
-102,36
+102,80
 
-32'772
+32'580
 
 4
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 Communes
 
 RESSOURCES
@@ -738,128 +738,128 @@ BESOINS
 
 Marsens
 
-90,30
+90,57
 
-213'353
+204'745
 
-106,08
+103,64
 
-121'467
+107'194
 
 Morlon
 
-96,25
+99,64
 
-26'075
+2473
 
-87,89
+86,85
 
-18'094
+16'727
 
 Le Pâquier
 
-88,01
+90,96
 
-173'481
+130'533
 
-99,56
+99,05
 
-61'997
+59'474
 
 Pont-en-Ogoz
 
-96,08
+97,14
 
-82'703
+58'706
 
-96,21
+97,17
 
-78'834
+78'307
 
 Pont-la-Ville
 
-101,15
+105,68
 
-– 7'633
+– 38'210
 
-88,23
+89,41
 
-17'404
+18'007
 
 Riaz
 
-91,96
+91,88
 
-244'743
+246'789
 
-104,05
+104,82
 
-155'604
+157'002
 
 La Roche
 
-81,52
+82,28
 
-363'905
+337'842
 
-98,40
+101,47
 
-80'513
+86'489
 
 Sâles
 
-78,39
+77,89
 
-339'311
+337'513
 
-99,76
+100,16
 
-67'821
+65'741
 
 Sorens
 
-124,09
+116,76
 
-– 290'117
+– 200'479
 
-100,48
+101,20
 
-53'120
+52'550
 
 Val-de-Charmey
 
-103,57
+104,79
 
-– 99'138
+– 134'020
 
-93,97
+94,75
 
-93'698
+94'452
 
 Vaulruz
 
-78,93
+80,16
 
-247'213
+228'721
 
-95,68
+94,74
 
-42'883
+39'743
 
 Vuadens
 
-88,82
+88,20
 
-298'859
+310'667
 
-105,65
+104,94
 
-145'245
+136'627
 
 Art. A1-4 DISTRICT DU LAC
 1
-La péréquation des ressources et des besoins des communes du district du
-Lac pour l'année 2022 est la suivante:
+La péréquation des ressources et des besoins entre les communes du district
+du Lac pour l'année 2023 est la suivante:
 Communes
 
 RESSOURCES
@@ -878,109 +878,109 @@ BESOINS
 
 Courgevaux
 
-105,06
+106,54
 
-– 79'302
+– 99'379
 
-103,35
+103,62
 
-77'370
+73'375
 
 Courtepin
 
-77,50
+78,71
 
-1'338'931
+1'242'737
 
-107,04
+105,19
 
-340'688
+305'816
 
 Cressier
 
-141,28
+117,54
 
-– 456'646
+– 192'546
 
-103,15
+104,10
 
-54'190
+53'996
 
 Fräschels
 
-99,54
+99,69
 
-2'268
+1480
 
-88,09
+87,82
 
-12'949
+12'152
 
 Greng
 
-421,34
+440,83
 
-– 623'388
+– 637'709
 
-90,16
+89,74
 
-5'547
+5083
 
 Gurmels
 
-81,46
+82,28
 
-899'585
+842'449
 
-97,14
+98,57
 
-188'418
+192'052
 
 Kerzers
 
-95,01
+94,70
 
-271'800
+289'509
 
-91,75
+92,99
 
-168'333
+174'780
 
 Kleinbösingen
 
-112,46
+108,62
 
-– 94'922
+– 65'726
 
-91,40
+94,59
 
-23'006
+25'566
 
 Meyriez
 
-147,21
+140,81
 
-– 303'571
+– 255'113
 
-89,66
+91,61
 
-17'981
+18'441
 
 Misery-Courtion
 
-67,29
+68,44
 
-787'022
+760'407
 
-105,57
+104,25
 
-130'336
+121'779
 
 5
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 Communes
 
 RESSOURCES
@@ -999,58 +999,58 @@ BESOINS
 
 Mont-Vully
 
-135,39
+135,87
 
-– 1'590'258
+– 1'685'233
 
-92,89
+92,29
 
-144'765
+142'759
 
 Muntelier
 
-163,41
+168,96
 
-– 674'499
+– 713'753
 
-97,48
+99,02
 
-41'561
+41'677
 
 Murten/Morat
 
-109,07
+108,93
 
-– 925'048
+– 905'057
 
-103,31
+102,90
 
-502'720
+475'930
 
 Ried bei Kerzers
 
-103,28
+106,09
 
-– 43'934
+– 80'619
 
-88,01
+89,98
 
-34'774
+36'346
 
 Ulmiz
 
-85,90
+87,58
 
-65'869
+57'457
 
-88,74
+87,07
 
-12'634
+11'378
 
 Art. A1-5 DISTRICT DE LA GLÂNE
 1
-La péréquation des ressources et des besoins des communes du district de la
-Glâne pour l'année 2022 est la suivante:
+La péréquation des ressources et des besoins entre les communes du district
+de la Glâne pour l'année 2023 est la suivante:
 Communes
 
 RESSOURCES
@@ -1069,185 +1069,185 @@ BESOINS
 
 Auboranges
 
-191,60
+175,70
 
-– 292'507
+– 236'610
 
-101,29
+104,44
 
-14'545
+15'576
 
 Billens-Hennens
 
-75,63
+74,91
 
-208'453
+225'234
 
-94,19
+94,70
 
-29'361
+30'895
 
 Chapelle
 
-78,56
+78,89
 
-74'191
+75'310
 
-97,66
+100,89
 
-13'727
+15'817
 
 Le Châtelard
 
-64,76
+68,52
 
-132'996
+115'305
 
-105,07
+105,57
 
-20'059
+19'469
 
 Châtonnaye
 
-69,68
+71,16
 
-281'315
+264'393
 
-93,04
+91,16
 
-30'321
+27'091
 
 Ecublens
 
-86,22
+87,25
 
-53'049
+49'940
 
-85,43
+86,06
 
-8'943
+9194
 
 Grangettes
 
-69,74
+68,09
 
-71'335
+73'979
 
-110,38
+115,13
 
-15'261
+17'430
 
 Massonnens
 
-68,23
+72,77
 
-188'267
+164'308
 
-108,43
+108,60
 
-35'723
+35'916
 
 Mézières
 
-73,28
+75,77
 
-306'858
+275'739
 
-95,66
+95,06
 
-41'939
+39'765
 
 Montet
 
-81,33
+80,58
 
-89'640
+96'829
 
-98,98
+96,10
 
-20'098
+18'197
 
 Romont
 
-86,22
+88,05
 
-807'206
+690'459
 
-108,37
+107,05
 
-352'345
+324'695
 
 Rue
 
-77,98
+78,36
 
-365'988
+349'352
 
-99,45
+99,68
 
-70'903
+68'202
 
 Siviriez
 
-73,65
+74,14
 
-668'475
+677'548
 
-103,94
+103,21
 
-129'131
+127'221
 
 Torny
 
-73,03
+74,95
 
-288'147
+281'358
 
-110,64
+105,58
 
-69'820
+59'723
 
 Ursy
 
-80,62
+82,34
 
-691'373
+634'137
 
-111,52
+110,27
 
-240'639
+227'186
 
 Villaz
 
-78,73
+77,20
 
-531'319
+556'343
 
-105,78
+106,16
 
-136'395
+132'620
 
 Villorsonnens
 
-71,67
+73,33
 
-454'322
+433'097
 
-104,02
+104,10
 
-81'881
+81'606
 
 6
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 Communes
 
 RESSOURCES
 ♦ IPF ♦
 
-Vuisternens73,02
+Vuisternens73,86
 devant-Romont
 
 RESSOURCES
@@ -1261,16 +1261,16 @@ BESOINS
 BESOINS
 ♦ Montant à recevoir ♦
 
-682'123
+653'338
 
-103,94
+104,69
 
-128'691
+128'473
 
 Art. A1-6 DISTRICT DE LA BROYE
 1
-La péréquation des ressources et des besoins des communes du district de la
-Broye pour l'année 2022 est la suivante:
+La péréquation des ressources et des besoins entre les communes du district
+de la Broye pour l'année 2023 est la suivante:
 Communes
 
 RESSOURCES
@@ -1284,194 +1284,194 @@ RESSOURCES
 BESOINS ♦ ISB BESOINS
 ♦ Montant à recevoir ♦
 
-Belmont-Broye 88,05
+Belmont-Broye 86,26
 
-728'179
+837'374
 
-104,19
+103,58
 
-313'164
+300'190
 
 Châtillon
 
-94,81
+93,66
 
-29'184
+34'430
 
-99,83
+99,87
 
-24'357
+23'118
 
 CheyresChâbles
 
-96,50
+98,71
 
-87'808
+32'665
 
-99,64
+98,37
 
-107'844
+101'463
 
 Cugy
 
-76,27
+77,23
 
-473'959
+451'720
 
-98,82
+98,74
 
-83'065
+80'693
 
 Delley-Portalban
 
-95,51
+97,57
 
-59'333
+32'464
 
-96,11
+97,67
 
-49'172
+52'024
 
 Estavayer
 
 88,67
 
-1'223'727
+1'209'722
 
-99,28
+100,05
 
-457'614
+457'808
 
 Fétigny
 
-72,57
+72,34
 
-320'351
+335'855
 
-103,71
+101,15
 
-58'922
+54'390
 
 Gletterens
 
-88,30
+89,46
 
-138'414
+121'954
 
-105,82
+107,57
 
-64'694
+66'295
 
 Lully
 
-73,18
+72,76
 
-335'269
+346'904
 
-108,46
+108,33
 
-75'441
+75'051
 
 Ménières
 
-79,83
+78,44
 
-93'134
+99'968
 
-121,95
+122,23
 
-44'538
+44'288
 
 Montagny
 
-70,00
+71,88
 
-879'807
+852'858
 
-102,09
+100,65
 
-138'930
+133'191
 
 Les Montets
 
-74,27
+75,46
 
-427'095
+404'223
 
-103,12
+100,53
 
-81'857
+71'993
 
 Nuvilly
 
-68,65
+67,56
 
-159'674
+156'597
 
-108,78
+108,37
 
-31'102
+28'490
 
 Prévondavaux
 
-59,27
+59,78
 
-36'557
+40'023
 
-66,39
+56,97
 
-760
+449
 
 Saint-Aubin
 
-84,33
+84,56
 
-319'585
+304'670
 
-100,94
+100,45
 
-92'335
+85'969
 
 Sévaz
 
-148,27
+170,88
 
-– 167'293
+– 244'542
 
-91,45
+91,80
 
-10'489
+10'263
 
 Surpierre
 
-64,98
+67,15
 
-432'851
+419'391
 
-94,32
+94,64
 
-42'661
+43'827
 
 Vallon
 
-75,01
+76,69
 
-125'389
+120'914
 
-89,81
+88,66
 
-14'236
+13'715
 
 7
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 
 Art. A1-7 DISTRICT DE LA VEVEYSE
 1
-La péréquation des ressources et des besoins des communes du district de la
-Veveyse pour l'année 2022 est la suivante:
+La péréquation des ressources et des besoins entre les communes du district
+de la Veveyse pour l'année 2023 est la suivante:
 Communes
 
 RESSOURCES
@@ -1490,105 +1490,105 @@ BESOINS
 
 Attalens
 
-96,92
+97,59
 
-119'237
+92'126
 
-107,50
+107,16
 
-225'471
+215'702
 
 Bossonnens
 
-77,43
+80,05
 
-366'344
+328'405
 
-106,07
+104,81
 
-89'603
+85'004
 
 Châtel-SaintDenis
 
-113,39
+112,77
 
-– 1'087'057
+– 1'075'197
 
-98,14
+97,29
 
-325'878
+315'957
 
 Le Flon
 
-65,47
+67,21
 
-456'667
+424'526
 
-109,32
+106,70
 
-82'376
+71'809
 
 Granges
 
-96,01
+98,25
 
-36'847
+16'395
 
-93,59
+90,80
 
-30'899
+27'251
 
 Remaufens
 
-91,70
+93,73
 
-108'782
+83'699
 
-105,96
+101,70
 
-72'052
+61'108
 
 Saint-Martin
 
-76,85
+74,19
 
-256'847
+278'146
 
-102,94
+101,41
 
-54'332
+48'772
 
 Semsales
 
-86,31
+85,53
 
-211'105
+225'023
 
-98,15
+97,24
 
-62'410
+59'497
 
 La Verrerie
 
-67,09
+68,12
 
-463'000
+442'106
 
-103,01
+101,29
 
-69'083
+62'465
 
 8
 
 142.11
 
-Péréquation financière intercommunale pour l'année 2022 – O
+Péréquation financière intercommunale pour l'année 2023 – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-06.09.2021
+05.09.2022
 
 Acte
 
@@ -1598,17 +1598,17 @@ acte de base
 
 Entrée en
 vigueur
-01.01.2022
+01.01.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2022
+01.01.2023
 
 Source (ROF depuis 2002)
 
-2021_104
+2022_096
 
 Tableau des modifications – Par article
 Elément touché
@@ -1619,8 +1619,8 @@ modification
 acte de base
 
 Adoption
-06.09.2021
+05.09.2022
 
 9
 
-2021_104
+2022_096
