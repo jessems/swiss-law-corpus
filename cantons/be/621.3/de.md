@@ -3,142 +3,72 @@ jurisdiction: "BE"
 number: "621.3"
 title: "Gesetz über den SNB-Gewinnausschüttungsfonds"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/134467/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24101"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Gesetz über den SNB-Gewinnausschüttungsfonds (SNBFG)
 
-621.3
-
-Gesetz
-über den SNB-Gewinnausschüttungsfonds (SNBFG)
-vom 17.11.2015 (Stand 01.01.2018)
+vom 17.11.2015 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-Zweck
-1
-Der Gewinnausschüttungsfonds bezweckt die Verstetigung der Einnahmen
-aufgrund der Gewinnausschüttungen der Schweizerischen Nationalbank (SNB)
-an den Kanton.
-2
 
-Es handelt sich um eine Spezialfinanzierung im Sinne der Gesetzgebung
-über die Steuerung von Finanzen und Leistungen.
-Art. 2
-Äufnung
-1
-Einlagen werden in den Fonds getätigt, wenn gestützt auf die jeweils aktuelle
-Vereinbarung zwischen dem Eidgenössischen Finanzdepartement und der
-Schweizerischen Nationalbank (Gewinnausschüttungsvereinbarung) eine erhöhte Gewinnausschüttung erfolgt. Sie entsprechen der Differenz zwischen der
-ordentlichen und der erhöhten Gewinnausschüttung.
-2
+###### Art. 1 Zweck
 
-Der Fonds darf nur geäufnet werden, wenn im Rechnungsjahr, zulasten dessen die Äufnung erfolgt, die Vorgaben der Schuldenbremse für die Laufende
-Rechnung und der Schuldenbremse für die Investitionsrechnung eingehalten
-werden.
-3
+<sup>1</sup> Der Gewinnausschüttungsfonds bezweckt die Verstetigung der Einnahmen aufgrund der Gewinnausschüttungen der Schweizerischen Nationalbank (SNB) an den Kanton.
 
-Vorschüsse aus der Laufenden Rechnung an den Fonds sind nicht zulässig.
+<sup>2</sup> Es handelt sich um eine Spezialfinanzierung im Sinne der Gesetzgebung über die Steuerung von Finanzen und Leistungen.
 
-4
+###### Art. 2–5 \*…
 
-Das Fondsvermögen darf höchstens 250 Millionen Franken betragen.
+###### Art. 5a \* Auflösung
 
-Art. 3
-Entnahme
-1
-Aus dem Fonds werden Mittel entnommen, wenn gestützt auf die Gewinnausschüttungsvereinbarung eine gekürzte Gewinnausschüttung erfolgt. Die Entnahme erfolgt in der Höhe der Differenz zwischen der ordentlichen und der gekürzten Gewinnausschüttung.
-* Änderungstabellen am Schluss des Erlasses
-16-033
+<sup>1</sup> Der Fonds wird ab dem 1. Januar 2023 gestaffelt aufgelöst.
 
-621.3
+<sup>2</sup> Die Entnahme erfolgt jährlich im Umfang, der zur Finanzierung des zusätzlichen Investitionsbedarfs notwendig ist. Als zusätzlich gilt der Investitionsbedarf, der den ordentlichen Bedarf von 450 Millionen Franken jährlich übersteigt.
 
-2
+<sup>2a</sup> Die Entnahme löst keinen Abschreibungsbedarf im Sinne von Artikel 51 Absatz 3 des Finanzhaushaltsgesetzes vom 15. Juni 2022 (FHG)[^1] aus. \*
 
-2
+<sup>3</sup> Ist die Auflösung am 31. Dezember 2030 nicht vollständig erfolgt, werden die vorhandenen Mittel der Erfolgsrechnung 2031 gutgeschrieben.
 
-Die Entnahme erfolgt ohne Zweckbindung zugunsten der Laufenden Rechnung.
-Art. 4
-Äufnung im Rechnungsjahr 2015
-1
-Im Rechnungsjahr 2015 wird der Fonds im Umfang des von der SNB für das
-Geschäftsjahr 2014 an den Kanton ausgeschütteten Gewinnanteils geäufnet.
-Art. 5 *
+###### Art. 6 Inkrafttreten, Befristung
 
-…
+<sup>1</sup> Dieses Gesetz tritt rückwirkend am 31. Dezember 2015 in Kraft und gilt bis zum 31. Dezember 2030. \*
 
-Art. 6
-Inkrafttreten, Befristung
-1
-Dieses Gesetz tritt rückwirkend am 31. Dezember 2015 in Kraft und gilt bis
-zum 31. Dezember 2023.
+Bern, 17. November 2015 Im Namen des Grossen Rates Der Präsident: Jost Der Generalsekretär: Trees
 
-Bern, 17. November 2015
-
-Im Namen des Grossen Rates
-Der Präsident: Jost
-Der Generalsekretär: Trees
-
-Auszug aus dem Protokoll des Regierungsrates vom 27. April 2016
-Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Gesetz über
-den SNB-Gewinnausschüttungsfonds (SNBFG) innerhalb der festgesetzten
-Frist kein Gebrauch gemacht worden ist.
-Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen.
-Für getreuen Protokollauszug
-Der Staatsschreiber: Auer
-
-3
-
-621.3
+Auszug aus dem Protokoll des Regierungsrates vom 27. April 2016 Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Gesetz über den SNB-Gewinnausschüttungsfonds (SNBFG) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist. Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen. Für getreuen Protokollauszug Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-17.11.2015
-12.06.2017
 
-Inkrafttreten
-31.12.2015
-01.01.2018
-
-Element
-Erlass
-Art. 5
-
-Änderung
-Erstfassung
-aufgehoben
-
-BAG-Fundstelle
-16-033
-18-047
-
-621.3
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 17.11.2015 | 31.12.2015 | Erlass | Erstfassung | 16-033 |
+| 12.06.2017 | 01.01.2018 | Art. 5 | aufgehoben | 18-047 |
+| 08.03.2022 | 01.01.2023 | Art. 5a | eingefügt | 22-072 |
+| 08.03.2022 | 01.01.2023 | Art. 6 Abs. 1 | geändert | 22-072 |
+| 11.09.2024 | 01.01.2023 | Art. 2 | aufgehoben | 25-016 |
+| 11.09.2024 | 01.01.2023 | Art. 3 | aufgehoben | 25-016 |
+| 11.09.2024 | 01.01.2023 | Art. 4 | aufgehoben | 25-016 |
+| 11.09.2024 | 01.01.2023 | Art. 5a Abs. 2a | eingefügt | 25-016 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 5
 
-Beschluss
-17.11.2015
-12.06.2017
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.11.2015 | 31.12.2015 | Erstfassung | 16-033 |
+| Art. 2 | 11.09.2024 | 01.01.2023 | aufgehoben | 25-016 |
+| Art. 3 | 11.09.2024 | 01.01.2023 | aufgehoben | 25-016 |
+| Art. 4 | 11.09.2024 | 01.01.2023 | aufgehoben | 25-016 |
+| Art. 5 | 12.06.2017 | 01.01.2018 | aufgehoben | 18-047 |
+| Art. 5a | 08.03.2022 | 01.01.2023 | eingefügt | 22-072 |
+| Art. 5a Abs. 2a | 11.09.2024 | 01.01.2023 | eingefügt | 25-016 |
+| Art. 6 Abs. 1 | 08.03.2022 | 01.01.2023 | geändert | 22-072 |
 
-Inkrafttreten
-31.12.2015
-01.01.2018
-
-Änderung
-Erstfassung
-aufgehoben
-
-BAG-Fundstelle
-16-033
-18-047
+[^1]: BSG 620.0
