@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/162"
 title: "Ordonnance du 2 mars 2018 sur l'État-major fédéral Protection de la population (OEMFP)"
 short: "OEMFP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/162/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-162-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/162/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-162-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’État-major fédéral Protection de la population
 
 (OEMFP)
 
-du 2 mars 2018 (Etat le 1<sup>er</sup> janvier 2021)
+du 2 mars 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -107,7 +107,7 @@ Sont représentés à la conférence des directeurs:
 - b. les directeurs des offices et établissements fédéraux visés à l’annexe 1;
 - c. les chefs des organisations cantonales de conduite ou les chefs d’état-major de celles-ci;
 - d. les secrétaires généraux des conférences des gouvernements cantonaux;
-- e. le délégué au Réseau national de sécurité et le mandataire du Conseil fédéral pour le Service sanitaire coordonné.
+- e.[^5] le délégué au Réseau national de sécurité.
 
 <sup>2</sup>
 
@@ -179,7 +179,7 @@ Les organes fédéraux et les cantons concernés informent l’élément d’int
 
 <sup>3</sup> Il est l’organe de contact de l’EMFP en matière de préparation.
 
-###### Art. 12 et 13[^5]
+###### Art. 12 et 13[^6]
 
 ###### Art. 14 Information et permanence téléphonique
 
@@ -221,18 +221,17 @@ Les membres permanents de l’EMFP sont:
   les unités suivantes du Département fédéral de la défense, de la protection de la population et des sports:
   - 5.1 l’OFPP,
   - 5.2 le Commandement des opérations de l’armée,
-  - 5.3 le Service sanitaire coordonné,
+  - 5.3 …
   - 5.4 le Service de renseignement de la Confédération,
   - 5.5 l’Office fédéral de topographie;
 - 6.
   les unités suivantes du Département fédéral des finances:
-  - 6.1 l’Administration fédérale des douanes,
-  - 6.2 l’Organe de pilotage informatique de la Confédération;
+  - 6.1 l’Administration fédérale des douanes;
 - 7.
   les unités suivantes du Département fédéral de l’économie, de la formation et de la recherche:
   - 7.1 l’Office fédéral de l’agriculture,
   - 7.2 l’Office fédéral pour l’approvisionnement économique du pays,
-  - 7.3 l’Office fédéral du service civil[^6];
+  - 7.3 l’Office fédéral du service civil[^7];
 - 8.
   les unités suivantes du Département fédéral de l’environnement, des transports, de l’énergie et de la communication:
   - 8.1 l’Office fédéral des transports,
@@ -266,19 +265,20 @@ Annexe 3
 
 I
 
-L’ordonnance du 20 octobre 2010 sur les interventions ABCN[^7] est abrogée.
+L’ordonnance du 20 octobre 2010 sur les interventions ABCN[^8] est abrogée.
 
 II
 
-## Les ordonnances ci-après sont modifiées comme suit:
+Les ordonnances ci-après sont modifiées comme suit:
 
-…[^8]
+…[^9]
 
 [^1]: RS 520.1
 [^2]: RS 814.50
 [^3]: RS 818.101
 [^4]: Nouvelle teneur selon l’annexe 3 ch. II 5 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
-[^5]: Abrogés par l’annexe 3 ch. II 5 de l’O du 11 nov. 2020 sur la protection de la population, avec effet au 1er janv. 2021 (RO 2020 5087).
-[^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^7]: [RO 2010 5395, 2015 195 annexe ch. 3, 2017 4261 annexe 11 ch. 3]
-[^8]: Les mod. peuvent être consultées au RO 2018 1093.
+[^5]: Nouvelle teneur selon le ch. II 1 de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570).
+[^6]: Abrogés par l’annexe 3 ch. II 5 de l’O du 11 nov. 2020 sur la protection de la population, avec effet au 1er janv. 2021 (RO 2020 5087).
+[^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^8]: [RO 2010 5395, 2015 195 annexe ch. 3, 2017 4261 annexe 11 ch. 3]
+[^9]: Les mod. peuvent être consultées au RO 2018 1093.
