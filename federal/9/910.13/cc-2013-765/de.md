@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-765-20220101-de-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-765-20230101-de-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Direktzahlungen an die Landwirtschaft
 
 (Direktzahlungsverordnung, DZV)
 
-vom 23. Oktober 2013 (Stand am 1. Januar 2022) (Stand am 1. Januar 2022)
+vom 23. Oktober 2013 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -56,21 +56,24 @@ Die Direktzahlungen umfassen folgende Direktzahlungsarten:
   - 1. Qualitätsbeitrag,
   - 2. Vernetzungsbeitrag;
 - d. Landschaftsqualitätsbeitrag;
-- e.
+- e.[^2]
   Produktionssystembeiträge:
-  - 1. Beitrag für biologische Landwirtschaft,
-  - 2.[^2] Beitrag für extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen, Ackerbohnen, Lupinen und Raps,
-  - 3. Beitrag für graslandbasierte Milch- und Fleischproduktion,
-  - 4. Tierwohlbeiträge;
+  - 1. Beitrag für die biologische Landwirtschaft,
+  - 2. Beiträge für den Verzicht auf Pflanzenschutzmittel,
+  - 3. Beitrag für die funktionale Biodiversität,
+  - 4. Beiträge für die Verbesserung der Bodenfruchtbarkeit,
+  - 5. Beitrag für den effizienten Stickstoffeinsatz im Ackerbau,
+  - 6. Beitrag für graslandbasierte Milch- und Fleischproduktion,
+  - 7. Tierwohlbeiträge,
+  - 8.[^3] …
 - f.
   Ressourceneffizienzbeiträge:
-  - 1. Beitrag für emissionsmindernde Ausbringverfahren,
-  - 2. Beitrag für schonende Bodenbearbeitung,
+  - 1. und 2.[^4] …
   - 3. Beitrag für den Einsatz von präziser Applikationstechnik,
-  - 4.[^3] Beitrag für die Ausrüstung von Spritzen mit einem Spülsystem mit separatem Spülwasserkreislauf zur Reinigung von Geräten für das Ausbringen von Pflanzenschutzmitteln,
-  - 5.[^4] Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen,
-  - 6.[^5] Beitrag für die Reduktion von Pflanzenschutzmitteln im Obstbau, im Rebbau und im Zuckerrübenanbau,
-  - 7.[^6] Beitrag für die Reduktion von Herbiziden auf der offenen Ackerfläche;
+  - 4.[^5] …
+  - 5.[^6] Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen,
+  - 6.[^7] …
+  - 7.[^8] …
 - g. Übergangsbeitrag.
 
 ## 2. Kapitel: Voraussetzungen
@@ -100,9 +103,9 @@ Natürliche Personen und Personengesellschaften, die den Betrieb einer Aktienges
 Nicht beitragsberechtigt ist eine natürliche Person oder eine Personengesellschaft, die den Betrieb von einer juristischen Person gepachtet hat und:
 
 - a. in leitender Funktion für die juristische Person tätig ist; oder
-- b. über eine Beteiligung von mehr als einem Viertel am Aktien-, Stamm- oder Grundkapital oder an den Stimmrechten der juristischen Person verfügt.[^7]
+- b. über eine Beteiligung von mehr als einem Viertel am Aktien-, Stamm- oder Grundkapital oder an den Stimmrechten der juristischen Person verfügt.[^9]
 
-<sup>3</sup> Für Biodiversitäts- und Landschaftsqualitätsbeiträge sind auch juristische Personen mit Sitz in der Schweiz sowie Kantone und Gemeinden beitragsberechtigt, sofern sie Bewirtschafterinnen des Betriebs sind. Davon ausgenommen sind juristische Personen, bei denen davon ausgegangen werden kann, dass sie zur Umgehung der Altersgrenze oder der Ausbildungsanforderungen gegründet wurden.[^8]
+<sup>3</sup> Für Biodiversitäts- und Landschaftsqualitätsbeiträge sind auch juristische Personen mit Sitz in der Schweiz sowie Kantone und Gemeinden beitragsberechtigt, sofern sie Bewirtschafterinnen des Betriebs sind. Davon ausgenommen sind juristische Personen, bei denen davon ausgegangen werden kann, dass sie zur Umgehung der Altersgrenze oder der Ausbildungsanforderungen gegründet wurden.[^10]
 
 ###### Art. 4 Anforderungen an die Ausbildung
 
@@ -110,7 +113,7 @@ Nicht beitragsberechtigt ist eine natürliche Person oder eine Personengesellsch
 
 Bewirtschafter und Bewirtschafterinnen müssen über eine der folgenden Ausbildungen verfügen:
 
-- a. berufliche Grundbildung «Berufsfeld Landwirtschaft und deren Berufe» mit einem Eidgenössischen Berufsattest nach Artikel 37 des Berufsbildungsgesetzes vom 13. Dezember 2002[^9] (BBG) oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG;
+- a. berufliche Grundbildung «Berufsfeld Landwirtschaft und deren Berufe» mit einem Eidgenössischen Berufsattest nach Artikel 37 des Berufsbildungsgesetzes vom 13. Dezember 2002[^11] (BBG) oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG;
 - b. Bäuerin mit Fachausweis nach Artikel 43 BBG;
 - c. höhere Ausbildung in den Berufen nach Buchstabe a oder b.
 
@@ -121,15 +124,15 @@ Der beruflichen Grundbildung nach Absatz 1 Buchstabe a gleichgestellt ist eine a
 - a. einer abgeschlossenen, von den Kantonen in Zusammenarbeit mit der massgebenden Organisation der Arbeitswelt einheitlich geregelten landwirtschaftlichen Weiterbildung; oder
 - b. einer ausgewiesenen praktischen Tätigkeit während mindestens drei Jahren als Bewirtschafter, Bewirtschafterin, Mitbewirtschafter, Mitbewirtschafterin, Angestellter oder Angestellte auf einem Landwirtschaftsbetrieb.
 
-<sup>3</sup> Bewirtschafter und Bewirtschafterinnen von Betrieben im Berggebiet, deren Bewirtschaftung weniger als 0,5 Standardarbeitskräfte (SAK) nach Artikel 3 Absatz 2 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^10] (LBV) erfordert, sind von den Anforderungen nach Absatz 1 ausgenommen.
+<sup>3</sup> Bewirtschafter und Bewirtschafterinnen von Betrieben im Berggebiet, deren Bewirtschaftung weniger als 0,5 Standardarbeitskräfte (SAK) nach Artikel 3 Absatz 2 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^12] (LBV) erfordert, sind von den Anforderungen nach Absatz 1 ausgenommen.
 
 <sup>4</sup> Übernimmt die Ehepartnerin oder der Ehepartner beim Erreichen der Altersgrenze des bisherigen Bewirtschafters beziehungsweise der bisherigen Bewirtschafterin den Betrieb, so ist sie oder er von den Anforderungen nach Absatz 1 ausgenommen, wenn sie oder er vor der Übernahme während mindestens zehn Jahren auf dem Betrieb mitgearbeitet hat.
 
-<sup>5</sup> Der Erbe, die Erbin oder die Erbengemeinschaft ist während höchstens drei Jahren nach dem Tod des bisherigen beitragsberechtigten Bewirtschafters oder der bisherigen beitragsberechtigten Bewirtschafterin von den Anforderungen nach Absatz 1 ausgenommen.[^11]
+<sup>5</sup> Der Erbe, die Erbin oder die Erbengemeinschaft ist während höchstens drei Jahren nach dem Tod des bisherigen beitragsberechtigten Bewirtschafters oder der bisherigen beitragsberechtigten Bewirtschafterin von den Anforderungen nach Absatz 1 ausgenommen.[^13]
 
-<sup>6</sup> Ein Mitglied der Erbengemeinschaft muss den zivilrechtlichen Wohnsitz in der Schweiz haben und darf am 1. Januar des Beitragsjahres das 65. Altersjahr noch nicht vollendet haben. Die Erbengemeinschaft muss diese Person der verantwortlichen Behörde nach Artikel 98 Absatz 2 melden.[^12]
+<sup>6</sup> Ein Mitglied der Erbengemeinschaft muss den zivilrechtlichen Wohnsitz in der Schweiz haben und darf am 1. Januar des Beitragsjahres das 65. Altersjahr noch nicht vollendet haben. Die Erbengemeinschaft muss diese Person der verantwortlichen Behörde nach Artikel 98 Absatz 2 melden.[^14]
 
-###### Art. 5[^13] Mindestarbeitsaufkommen
+###### Art. 5[^15] Mindestarbeitsaufkommen
 
 Direktzahlungen werden nur ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf von mindestens 0,20 SAK besteht.
 
@@ -137,17 +140,13 @@ Direktzahlungen werden nur ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf 
 
 <sup>1</sup> Direktzahlungen werden nur ausgerichtet, wenn mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des Betriebs erforderlich sind, mit betriebseigenen Arbeitskräften ausgeführt werden.
 
-<sup>2</sup> Der Arbeitsaufwand berechnet sich nach dem «ART-Arbeitsvoranschlag 2009» von Agroscope, in der Version des Jahres 2013[^14].
+<sup>2</sup> Der Arbeitsaufwand berechnet sich nach dem «ART-Arbeitsvoranschlag 2009» von Agroscope, in der Version des Jahres 2013[^16].
 
 ###### Art. 7 Maximaler Tierbestand
 
-Direktzahlungen werden nur ausgerichtet, wenn der Tierbestand auf dem Betrieb die Grenzen der Höchstbestandesverordnung vom 23. Oktober 2013[^15] nicht überschreitet.
+Direktzahlungen werden nur ausgerichtet, wenn der Tierbestand auf dem Betrieb die Grenzen der Höchstbestandesverordnung vom 23. Oktober 2013[^17] nicht überschreitet.
 
-###### Art. 8 Begrenzung der Direktzahlungen pro SAK
-
-<sup>1</sup> Pro SAK werden höchstens 70 000 Franken an Direktzahlungen ausgerichtet.
-
-<sup>2</sup> Der Vernetzungsbeitrag, der Landschaftsqualitätsbeitrag, die Ressourceneffizienzbeiträge und der Übergangsbeitrag werden unabhängig von der Begrenzung nach Absatz 1 ausgerichtet.
+###### Art. 8[^18]
 
 ###### Art. 9 Reduktion der Direktzahlungen bei Personengesellschaften
 
@@ -182,7 +181,7 @@ Die für die landwirtschaftliche Produktion massgebenden Vorschriften der Tiersc
 
 <sup>2</sup> Die zulässige Phosphor- und Stickstoffmenge bemisst sich nach dem Pflanzenbedarf und dem betrieblichen Bewirtschaftungspotenzial.
 
-<sup>2bis</sup> Luftverunreinigungen, die insbesondere durch das Lagern und Ausbringen von flüssigen Hofdüngern verursacht werden, sind nach den Vorgaben der Luftreinhalte-Verordnung vom 16. Dezember 1985[^16] zu begrenzen.[^17]
+<sup>2bis</sup> Luftverunreinigungen, die insbesondere durch das Lagern und Ausbringen von flüssigen Hofdüngern verursacht werden, sind nach den Vorgaben der Luftreinhalte-Verordnung vom 16. Dezember 1985[^19] zu begrenzen.[^20]
 
 <sup>3</sup> Zur Optimierung der Düngerverteilung auf die einzelnen Parzellen müssen auf allen Parzellen mindestens alle zehn Jahre Bodenuntersuchungen nach Anhang 1 Ziffer 2.2 durchgeführt werden.
 
@@ -192,18 +191,18 @@ Die für die landwirtschaftliche Produktion massgebenden Vorschriften der Tiersc
 
 <sup>2</sup>
 
-Als Biodiversitätsförderflächen anrechenbar sind Flächen nach Artikel 55 Absatz 1 Buchstaben a–k, n, p und q und nach Anhang 1 Ziffer 3 sowie Bäume nach Artikel 55 Absatz 1<sup>bis</sup>, wenn diese Flächen und Bäume:[^18]
+Als Biodiversitätsförderflächen anrechenbar sind Flächen nach den Artikeln 55 Absatz 1 Buchstaben a–k, n und p sowie 71*b* und nach Anhang 1 Ziffer 3 sowie Bäume nach Artikel 55 Absatz 1<sup>bis</sup>*,* wenn diese Flächen und Bäume:[^21]
 
 - a. sich auf der Betriebsfläche und in einer Fahrdistanz von höchstens 15 km zum Betriebszentrum oder zu einer Produktionsstätte befinden; und
 - b. im Eigentum oder auf dem Pachtland des Bewirtschafters oder der Bewirtschafterin sind.
 
-<sup>3</sup> Pro Baum nach Absatz 2 wird eine Are angerechnet. Pro Bewirtschaftungsparzelle können höchstens 100 Bäume pro Hektare angerechnet werden. Höchstens die Hälfte des erforderlichen Anteils an Biodiversitätsförderflächen darf durch die Anrechnung von Bäumen erfüllt werden.[^19]
+<sup>3</sup> Pro Baum nach Absatz 2 wird eine Are angerechnet. Pro Bewirtschaftungsparzelle können höchstens 100 Bäume pro Hektare angerechnet werden. Höchstens die Hälfte des erforderlichen Anteils an Biodiversitätsförderflächen darf durch die Anrechnung von Bäumen erfüllt werden.[^22]
 
-<sup>4</sup> Höchstens die Hälfte des erforderlichen Anteils an Biodiversitätsförderflächen darf durch die Anrechnung von einjährigen Blühstreifen für Bestäuber und andere Nützlinge (Art. 55 Abs. 1 Bst. q) erfüllt werden.[^20]
+<sup>4</sup> Bei Nützlingsstreifen in Dauerkulturen nach Artikel 71*b* Absatz 1 Buchstabe b sind 5 Prozent der Fläche der Dauerkultur anrechenbar.[^23]
 
 ###### Art. 15 Vorschriftsgemässe Bewirtschaftung von Objekten in Inventaren von nationaler Bedeutung
 
-<sup>1</sup> Die Vorgaben zur Bewirtschaftung von Flachmooren, Trockenwiesen und -weiden und Amphibienlaichgebieten, die Biotope von nationaler Bedeutung nach Artikel 18*a* des Bundesgesetzes vom 1. Juli 1966[^21] über den Natur- und Heimatschutz (NHG) sind, sind einzuhalten, sofern die Flächen für den Bewirtschafter oder die Bewirtschafterin verbindlich ausgeschieden sind.
+<sup>1</sup> Die Vorgaben zur Bewirtschaftung von Flachmooren, Trockenwiesen und -weiden und Amphibienlaichgebieten, die Biotope von nationaler Bedeutung nach Artikel 18*a* des Bundesgesetzes vom 1. Juli 1966[^24] über den Natur- und Heimatschutz (NHG) sind, sind einzuhalten, sofern die Flächen für den Bewirtschafter oder die Bewirtschafterin verbindlich ausgeschieden sind.
 
 <sup>2</sup>
 
@@ -221,29 +220,40 @@ Verbindlich ausgeschieden sind Flächen, wenn:
 
 <sup>3</sup> Für Betriebe, welche die Anbaupausen nach Anhang 1 Ziffer 4.3 einhalten, gilt die Anforderung nach Absatz 2 nicht.
 
-<sup>4</sup> Für Betriebe, die nach den Anforderungen der Bio-Verordnung vom 22. September 1997[^22] bewirtschaftet werden, gelten für den Nachweis einer geregelten Fruchtfolge die Anforderungen der nationalen Fachorganisation nach Artikel 20 Absatz 2.
+<sup>4</sup> Für Betriebe, die nach den Anforderungen der Bio-Verordnung vom 22. September 1997[^25] bewirtschaftet werden, gelten für den Nachweis einer geregelten Fruchtfolge die Anforderungen der nationalen Fachorganisation nach Artikel 20 Absatz 2.
 
 ###### Art. 17 Geeigneter Bodenschutz
 
 <sup>1</sup> Der Bodenschutz ist durch eine optimale Bodenbedeckung und durch Massnahmen zur Verhinderung von Erosion und von chemischen und physikalischen Bodenbelastungen zu gewährleisten. Die Anforderungen sind in Anhang 1 Ziffer 5 festgelegt.
 
-<sup>2</sup> Betriebe mit mehr als 3 Hektaren offener Ackerfläche müssen auf jeder Parzelle mit Kulturen, die vor dem 31. August geerntet werden, im laufenden Jahr eine Winterkultur, Zwischenfutter oder Gründüngung ansäen.[^23]
+<sup>2</sup> Betriebe mit mehr als 3 Hektaren offener Ackerfläche müssen auf jeder Parzelle mit Kulturen, die vor dem 31. August geerntet werden, im laufenden Jahr eine Winterkultur, Zwischenfutter oder Gründüngung ansäen.[^26]
 
-<sup>3</sup> …[^24]
+<sup>3</sup> …[^27]
 
-<sup>4</sup> Für Betriebe, die nach den Anforderungen der Bio-Verordnung vom 22. September 1997[^25] bewirtschaftet werden, gelten für den Nachweis eines geeigneten Bodenschutzes die Anforderungen der nationalen Fachorganisation nach Artikel 20 Absatz 2.
+<sup>4</sup> Für Betriebe, die nach den Anforderungen der Bio-Verordnung vom 22. September 1997[^28] bewirtschaftet werden, gelten für den Nachweis eines geeigneten Bodenschutzes die Anforderungen der nationalen Fachorganisation nach Artikel 20 Absatz 2.
 
-###### Art. 18 Gezielte Auswahl und Anwendung der Pflanzenschutzmittel
+###### Art. 18[^29] Gezielte Auswahl und Anwendung der Pflanzenschutzmittel
 
 <sup>1</sup> Beim Schutz der Kulturen vor Schädlingen, Krankheiten und Verunkrautung sind primär präventive Massnahmen, natürliche Regulationsmechanismen sowie biologische und mechanische Verfahren anzuwenden.
 
-<sup>2</sup> Bei der Anwendung von Pflanzenschutzmitteln müssen die Schadschwellen sowie die Empfehlungen von Prognose- und Warndiensten berücksichtigt werden.
+<sup>2</sup> Bei der Anwendung von Pflanzenschutzmitteln müssen die Schadschwellen sowie die Empfehlungen von offiziellen Prognose- und Warndiensten berücksichtigt werden. Das Bundesamt für Landwirtschaft (BLW) veröffentlicht die Schadschwellen für die Schadorganismen[^30].
 
-<sup>3</sup> Es dürfen nur Pflanzenschutzmittel angewendet werden, die nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010[^26] in Verkehr gebracht worden sind. Die Vorschriften zur Anwendung von Pflanzenschutzmitteln sind in Anhang 1 Ziffern 6.1 und 6.2 festgelegt.
+<sup>3</sup> Es dürfen nur Pflanzenschutzmittel angewendet werden, die nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010[^31] (PSMV) in Verkehr gebracht worden sind.
 
-<sup>4</sup> Die kantonalen Fachstellen für Pflanzenschutz können für Pflanzenschutzmassnahmen, die nach Anhang 1 Ziffer 6.2 ausgeschlossen sind, Sonderbewilligungen nach Anhang 1 Ziffer 6.3 erteilen.
+<sup>4</sup> Pflanzenschutzmittel, die Wirkstoffe mit erhöhtem Risikopotenzial für Oberflächengewässer oder Grundwasser enthalten, dürfen grundsätzlich nicht angewendet werden. Die Wirkstoffe sind in Anhang 1 Ziffer 6.1.1 festgelegt.
 
-<sup>5</sup> Von den Anwendungsvorschriften nach Anhang 1 Ziffern 6.2 und 6.3 ausgenommen sind Flächen, die zu Versuchszwecken angebaut werden. Der Gesuchsteller oder Gesuchstellerin muss eine schriftliche Vereinbarung mit dem Bewirtschafter oder der Bewirtschafterin abschliessen und diese zusammen mit dem Versuchsbeschrieb der kantonalen Fachstelle für Pflanzenschutz zustellen.
+<sup>5</sup> Vom Verbot nach Absatz 4 ausgenommen sind die in Anhang 1 Ziffer 6.1.2 genannten Indikationen, bei denen kein Ersatz durch Wirkstoffe mit tieferem Risikopotenzial möglich ist und bei denen die Schaderreger in den meisten Regionen der Schweiz regelmässig auftreten und Schäden verursachen. Das BLW führt Anhang 1 Ziffer 6.1.2 nach.
+
+<sup>6</sup> Die Vorschriften zur Anwendung von Pflanzenschutzmitteln richten sich nach Anhang 1 Ziffern 6.1*a* und 6.2. Es sind primär nützlingsschonende Pflanzenschutzmittel anzuwenden.
+
+<sup>7</sup>
+
+Die zuständigen kantonalen Fachstellen können Sonderbewilligungen nach Anhang 1 Ziffer 6.3 erteilen für:
+
+- a. die Anwendung von Pflanzenschutzmitteln mit Wirkstoffen, die nach Absatz 4 nicht angewendet werden dürfen, sofern kein Ersatz durch Wirkstoffe mit tieferem Risikopotenzial möglich ist;
+- b. Massnahmen, die nach Anhang 1 Ziffer 6.2 ausgeschlossen sind.
+
+<sup>8</sup> Von den Anwendungsvorschriften nach Anhang 1 Ziffern 6.1, 6.2 und 6.3 ausgenommen sind Flächen, die zu Versuchszwecken angebaut werden. Der Gesuchsteller oder die Gesuchstellerin muss eine schriftliche Vereinbarung mit dem Bewirtschafter oder der Bewirtschafterin abschliessen und diese zusammen mit dem Versuchsbeschrieb der kantonalen Fachstelle für Pflanzenschutz zustellen.
 
 ###### Art. 19 Anforderungen an die Produktion von Saat- und Pflanzgut
 
@@ -253,7 +263,7 @@ Die Anforderungen an die Produktion von Saat- und Pflanzgut sind in Anhang 1 Zif
 
 <sup>1</sup> Die Anforderungen an Spezialkulturen sind in Anhang 1 Ziffer 8.1 festgelegt.
 
-<sup>2</sup> Das Bundesamt für Landwirtschaft (BLW) kann gleichwertige Anforderungen zur Erfüllung des ÖLN von nationalen Fachorganisationen und von zum Vollzug beauftragten Organisationen nach Anhang 1 Ziffer 8.2 genehmigen.
+<sup>2</sup> Das BLW kann gleichwertige Anforderungen zur Erfüllung des ÖLN von nationalen Fachorganisationen und von zum Vollzug beauftragten Organisationen nach Anhang 1 Ziffer 8.2 genehmigen.[^32]
 
 ###### Art. 21 Pufferstreifen
 
@@ -292,7 +302,7 @@ Nebenkulturen mit einer Gesamtfläche von weniger als 20 Aren pro Betrieb müsse
 
 Die Anforderungen an die Aufzeichnungen sind in Anhang 1 Ziffer 1 festgelegt.
 
-###### Art. 25a[^27] Projekte zur Weiterentwicklung des ÖLN
+###### Art. 25a[^33] Projekte zur Weiterentwicklung des ÖLN
 
 <sup>1</sup> Im Rahmen von Projekten, mit denen im Hinblick auf die Weiterentwicklung des ÖLN alternative Regelungen getestet werden, kann von einzelnen Anforderungen der Artikel 13 und 14 sowie von den Artikeln 16–25 abgewichen werden, sofern die Regelungen ökologisch mindestens gleichwertig sind und das Projekt wissenschaftlich begleitet wird.
 
@@ -330,13 +340,13 @@ Die Sömmerungstiere müssen überwacht werden. Der Bewirtschafter oder die Bewi
 
 <sup>4</sup> Für jede Düngerzufuhr sind der Zeitpunkt der Zufuhr sowie Art, Menge und Herkunft der Dünger in einem Journal festzuhalten.
 
-<sup>5</sup> Für Rückstände aus nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit höchstens 200 Einwohnergleichwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne Abfluss gilt Anhang 2.6 Ziffer 3.2.3 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^28].
+<sup>5</sup> Für Rückstände aus nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit höchstens 200 Einwohnergleichwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne Abfluss gilt Anhang 2.6 Ziffer 3.2.3 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^34].
 
 ###### Art. 31 Zufuhr von Futter
 
 <sup>1</sup> Zur Überbrückung witterungsbedingter Ausnahmesituationen dürfen höchstens 50 kg Dürrfutter oder 140 kg Silage pro Normalstoss (NST) und Sömmerungsperiode zugeführt werden.
 
-<sup>2</sup> Für gemolkene Kühe, Milchziegen und Milchschafe ist zusätzlich die Zufuhr von 100 kg Dürrfutter und 100 kg Kraftfutter pro NST und Sömmerungsperiode zulässig.
+<sup>2</sup> Für Milchkühe, Milchziegen und Milchschafe ist zusätzlich die Zufuhr von 100 kg Dürrfutter sowie insgesamt 100 kg Kraftfutter (ohne Mineralsalze), Trockengras oder Trockenmais pro NST und Sömmerungsperiode zulässig.[^35]
 
 <sup>3</sup> Schweinen darf Kraftfutter nur als Ergänzung der alpeigenen Milchnebenprodukte verfüttert werden.
 
@@ -366,21 +376,21 @@ Enthält ein allfälliger Bewirtschaftungsplan nach Anhang 2 Ziffer 2 weitergehe
 
 ###### Art. 35
 
-<sup>1</sup> Die zu Beiträgen berechtigende Fläche umfasst die landwirtschaftliche Nutzfläche nach den Artikeln 14, 16 Absatz 3 und 17 Absatz 2 LBV[^29].
+<sup>1</sup> Die zu Beiträgen berechtigende Fläche umfasst die landwirtschaftliche Nutzfläche nach den Artikeln 14, 16 Absatz 3 und 17 Absatz 2 LBV[^36].
 
 <sup>2</sup> Unproduktive Kleinstrukturen auf extensiv genutzten Weiden (Art. 55 Abs. 1 Bst. c) berechtigen bis zu einem Anteil von höchstens 20 Prozent an der Weidefläche zu Beiträgen.
 
-<sup>2bis</sup> Entlang von Fliessgewässern berechtigen unproduktive Kleinstrukturen auf extensiv genutzten Wiesen (Art. 55 Abs. 1 Bst. a), Streueflächen (Art. 55 Abs. 1 Bst. e) und Uferwiesen entlang von Fliessgewässern (Art. 55 Abs. 1 Bst. g) bis zu einem Anteil von höchstens 20 Prozent an der Fläche zu Beiträgen.[^30]
+<sup>2bis</sup> Entlang von Gewässern berechtigen unproduktive Kleinstrukturen auf extensiv genutzten Wiesen (Art. 55 Abs. 1 Bst. a), Streueflächen (Art. 55 Abs. 1 Bst. e) und Uferwiesen (Art. 55 Abs. 1 Bst. g) bis zu einem Anteil von höchstens 20 Prozent an der Fläche zu Beiträgen.[^37]
 
 <sup>3</sup> Rückzugsstreifen auf extensiv genutzten Wiesen (Art. 55 Abs. 1 Bst. a) berechtigen bis zu einem Anteil von höchstens 10 Prozent an der Wiesenfläche zu Beiträgen.
 
-<sup>4</sup> Flächen, für die nach dem NHG[^31] eine schriftliche Nutzungs- und Schutzvereinbarung mit der kantonalen Fachstelle besteht und die deswegen nicht jährlich genutzt werden, berechtigen in den Jahren ohne Nutzung nur zu Biodiversitätsbeiträgen (Art. 55), zum Landschaftsqualitätsbeitrag (Art. 63) und zum Basisbeitrag der Versorgungssicherheitsbeiträge (Art. 50).
+<sup>4</sup> Flächen, für die nach dem NHG[^38] eine schriftliche Nutzungs- und Schutzvereinbarung mit der kantonalen Fachstelle besteht und die deswegen nicht jährlich genutzt werden, berechtigen in den Jahren ohne Nutzung nur zu Biodiversitätsbeiträgen (Art. 55), zum Landschaftsqualitätsbeitrag (Art. 63) und zum Basisbeitrag der Versorgungssicherheitsbeiträge (Art. 50).
 
 <sup>5</sup> Angestammte Flächen in der ausländischen Grenzzone nach Artikel 17 Absatz 2 LBV berechtigen nur zum Basisbeitrag der Versorgungssicherheitsbeiträge (Art. 50) und zum Beitrag für die offene Ackerfläche und für die Dauerkulturen (Art. 53).
 
 <sup>6</sup> Artenreiche Grün- und Streueflächen im Sömmerungsgebiet (Art. 55 Abs. 1 Bst. o) berechtigen nur zu Biodiversitätsbeiträgen.
 
-<sup>7</sup> Zu keinen Beiträgen berechtigen Flächen, die mit Baumschulen, Forstpflanzen, Christbäumen, Zierpflanzen, Hanf, der nicht zur Nutzung der Fasern oder der Samen angebaut wird, oder Gewächshäusern mit festem Fundament belegt sind.[^32]
+<sup>7</sup> Zu keinen Beiträgen berechtigen Flächen, die mit Baumschulen, Forstpflanzen, Christbäumen, Zierpflanzen, Hanf, der nicht zur Nutzung der Fasern oder der Samen angebaut wird, oder Gewächshäusern mit festem Fundament belegt sind.[^39]
 
 ### 2. Abschnitt: Massgebende Tierbestände
 
@@ -388,24 +398,26 @@ Enthält ein allfälliger Bewirtschaftungsplan nach Anhang 2 Ziffer 2 weitergehe
 
 <sup>1</sup> Für die Bestimmung des Bestands an Nutztieren auf Betrieben ist die Bemessungsperiode vom 1. Januar bis zum 31. Dezember des Vorjahres massgebend.
 
+<sup>1bis</sup> Für die Bestimmung der Anzahl der geschlachteten Kühe und ihrer Abkalbungen nach Artikel 77 ist die Bemessungsperiode der drei Kalenderjahre vor dem Beitragsjahr massgebend.[^40]
+
 <sup>2</sup>
 
 Für die Bestimmung der Bestossung von Sömmerungs- und Gemeinschaftsweidebetrieben sind folgende Bemessungsperioden massgebend:
 
-- a.[^33] für Tiere der Rindergattung und Wasserbüffel sowie Tiere der Pferdegattung: das Beitragsjahr bis zum 31. Oktober;
+- a.[^41] für Tiere der Rindergattung und Wasserbüffel sowie Tiere der Pferdegattung: das Beitragsjahr bis zum 31. Oktober;
 - b. für die übrigen raufutterverzehrenden Nutztiere: das Beitragsjahr.
 
-<sup>3</sup> Der Bestand an Tieren der Rindergattung und Wasserbüffeln, Tieren der Pferdegattung sowie Bisons wird anhand der Daten der Tierverkehrsdatenbank erhoben.[^34]
+<sup>3</sup> Der Bestand an Tieren der Rindergattung und Wasserbüffeln, Tieren der Pferdegattung sowie Bisons wird anhand der Daten der Tierverkehrsdatenbank erhoben.[^42]
 
 <sup>4</sup> Der Bestand an übrigen Nutztieren muss vom Bewirtschafter oder von der Bewirtschafterin bei der Einreichung des Gesuchs um Direktzahlungen angegeben werden.
 
 ###### Art. 37 Bestimmung der Tierbestände
 
-<sup>1</sup> Für die Bestimmung des Bestands an Tieren der Rindergattung und Wasserbüffeln, Tieren der Pferdegattung sowie Bisons ist die Anzahl Tiertage in der Bemessungsperiode massgebend. Es werden nur Tiertage berücksichtigt, bei denen eine eindeutige Standortzuordnung der Tiere möglich ist. Tiere ohne gültige Geburtsmeldung werden nicht berücksichtigt.[^35]
+<sup>1</sup> Für die Bestimmung des Bestands an Tieren der Rindergattung und Wasserbüffeln, Tieren der Pferdegattung sowie Bisons ist die Anzahl Tiertage in der Bemessungsperiode massgebend. Es werden nur Tiertage berücksichtigt, bei denen eine eindeutige Standortzuordnung der Tiere möglich ist. Tiere ohne gültige Geburtsmeldung werden nicht berücksichtigt.[^43]
 
 <sup>2</sup> Für die Bestimmung des Bestands an übrigen Nutztieren ist die Anzahl der in der Bemessungsperiode durchschnittlich gehaltenen Nutztiere massgebend.
 
-<sup>3</sup> Werden raufutterverzehrende Nutztiere zur Sömmerung auf anerkannte Sömmerungs- und Gemeinschaftsweidebetriebe im Inland oder auf angestammte Sömmerungsbetriebe in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom 18. März 2005[^36] verstellt, so werden sie an den Bestand des Betriebs angerechnet. Anrechenbar sind höchstens 180 Tage.
+<sup>3</sup> Werden raufutterverzehrende Nutztiere zur Sömmerung auf anerkannte Sömmerungs- und Gemeinschaftsweidebetriebe im Inland oder auf angestammte Sömmerungsbetriebe in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom 18. März 2005[^44] verstellt, so werden sie an den Bestand des Betriebs angerechnet. Anrechenbar sind höchstens 180 Tage.
 
 <sup>4</sup> Verändert der Bewirtschafter oder die Bewirtschafterin den Bestand bis zum 1. Mai des Beitragsjahres wesentlich, so erhöht oder reduziert der Kanton den Bestand nach den Absätzen 1 und 2 auf den im Beitragsjahr effektiv gehaltenen Bestand. Eine wesentliche Veränderung liegt vor, wenn der Bestand innerhalb einer Kategorie neu aufgenommen, aufgegeben oder um mehr als 50 Prozent erhöht oder reduziert wird.
 
@@ -413,11 +425,15 @@ Für die Bestimmung der Bestossung von Sömmerungs- und Gemeinschaftsweidebetrie
 
 <sup>6</sup> Der Tierbestand für die Bestossung von Sömmerungs- und Gemeinschaftsweidebetrieben im Inland wird in Normalstössen nach Artikel 39 Absätze 2 und 3 bemessen.
 
+<sup>7</sup> Die geschlachteten Kühe und ihre Abkalbungen nach Artikel 77 werden dem Betrieb angerechnet, auf dem sie vor der Schlachtung zum letzten Mal gekalbt haben. Ist die letzte Abkalbung auf einem Sömmerungs- oder Gemeinschaftsweidebetrieb erfolgt, so wird die Kuh dem Betrieb angerechnet, auf dem sie vor der letzten Abkalbung ihren Aufenthalt hatte.[^45]
+
+<sup>8</sup> Die Verendung einer Kuh wird als Schlachtung gezählt. Eine Totgeburt wird als Abkalbung gezählt; nicht als Abkalbung gezählt wird eine Totgeburt, wenn es die letzte Geburt vor der Schlachtung ist.[^46]
+
 ### 3. Abschnitt: Besondere Bestimmungen für die Sömmerung und das Sömmerungsgebiet
 
 ###### Art. 38 Flächen im Sömmerungsgebiet
 
-<sup>1</sup> Als Nettoweidefläche gilt die mit Futterpflanzen bewachsene Fläche nach Artikel 24 LBV[^37] abzüglich der Flächen, die nach Anhang 2 Ziffer 1 nicht beweidet werden dürfen.
+<sup>1</sup> Als Nettoweidefläche gilt die mit Futterpflanzen bewachsene Fläche nach Artikel 24 LBV[^47] abzüglich der Flächen, die nach Anhang 2 Ziffer 1 nicht beweidet werden dürfen.
 
 <sup>2</sup> Der Bewirtschafter oder die Bewirtschafterin muss auf einer Karte, die beweidbaren Flächen und die Flächen, die nicht beweidet werden dürfen, eintragen.
 
@@ -429,7 +445,7 @@ Für die Bestimmung der Bestossung von Sömmerungs- und Gemeinschaftsweidebetrie
 
 <sup>3</sup> Die Sömmerung wird mit maximal 180 Tagen angerechnet.
 
-<sup>4</sup> Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 2000[^38] festgelegte Normalbesatz gilt, solange keine Anpassung nach Artikel 41 erfolgt.
+<sup>4</sup> Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 2000[^48] festgelegte Normalbesatz gilt, solange keine Anpassung nach Artikel 41 erfolgt.
 
 <sup>5</sup> Bei Sömmerungs- oder Gemeinschaftsweidebetrieben, welche die Sömmerung neu aufnehmen, setzt der Kanton den Normalbesatz aufgrund des effektiv gesömmerten Bestandes provisorisch fest. Nach drei Jahren setzt er den Normalbesatz unter Berücksichtigung der durchschnittlichen Bestossung dieser drei Jahre und der Anforderung einer nachhaltigen Nutzung definitiv fest.
 
@@ -442,7 +458,7 @@ Der Kanton setzt für jeden Sömmerungs- oder Gemeinschaftsweidebetrieb den Norm
 - a. Schafe, mit Ausnahme von Milchschafen, nach Weidesystem;
 - b. die übrigen raufutterverzehrenden Nutztiere, mit Ausnahme von Bisons und Hirschen.
 
-<sup>2</sup> …[^39]
+<sup>2</sup> …[^49]
 
 <sup>3</sup> Bei der Festlegung des Normalbesatzes für Schafe, mit Ausnahme von Milchschafen, darf der Besatz nach Anhang 2 Ziffer 3 pro Hektare Nettoweidefläche nicht überschritten werden.
 
@@ -468,7 +484,7 @@ Er setzt den Normalbesatz unter Berücksichtigung der Stellungnahmen der kantona
 
 <sup>3</sup> Er setzt den Normalbesatz neu fest, wenn die Bestossung über drei Jahre in Folge 75 Prozent des festgelegten Normalbesatzes unterschreitet. Er berücksichtigt dabei den durchschnittlichen Bestand der letzten drei Jahre und die Anforderungen an eine nachhaltige Nutzung.
 
-<sup>3bis</sup> und <sup>3ter</sup> …[^40]
+<sup>3bis und <sup>3ter</sup></sup> …[^50]
 
 <sup>4</sup> Der Bewirtschafter oder die Bewirtschafterin kann gegen die Anpassung des Normalbesatzes innerhalb von 30 Tagen Einsprache erheben und die Überprüfung des Entscheids aufgrund eines Bewirtschaftungsplanes verlangen. Er oder sie muss den Plan innerhalb eines Jahres vorlegen.
 
@@ -555,10 +571,10 @@ Er wird für folgende Kategorien festgelegt:
 - a. Schafe, mit Ausnahme von Milchschafen, bei ständiger Behirtung oder Umtriebsweiden mit Herdenschutzmassnahmen, pro NST;
 - b. Schafe, mit Ausnahme von Milchschafen, bei Umtriebsweiden, pro NST;
 - c. Schafe, mit Ausnahme von Milchschafen, bei übrigen Weiden, pro NST;
-- d.[^41] übrige raufutterverzehrende Nutztiere, pro NST;
-- e.[^42] …
+- d.[^51] übrige raufutterverzehrende Nutztiere, pro NST;
+- e.[^52] …
 
-<sup>3</sup> Für Milchkühe, Milchschafe und Milchziegen wird zum Beitrag nach Absatz 2 Buchstabe d ein Zusatzbeitrag ausgerichtet.[^43]
+<sup>3</sup> Für Milchkühe, Milchschafe und Milchziegen wird zum Beitrag nach Absatz 2 Buchstabe d ein Zusatzbeitrag ausgerichtet.[^53]
 
 ###### Art. 48 Anforderungen an die Bewirtschaftung für die verschiedenen Weidesysteme von Schafen
 
@@ -574,9 +590,9 @@ Weicht die Bestossung erheblich vom Normalbesatz ab, so wird der Sömmerungsbeit
 
 - a. Übersteigt die Bestossung den Normalbesatz in NST um 10–15 Prozent, mindestens aber um zwei NST, so wird der Beitrag um 25 Prozent reduziert.
 - b. Übersteigt die Bestossung den Normalbesatz in NST um mehr als 15 Prozent, mindestens aber um zwei NST, so wird kein Beitrag ausgerichtet.
-- c. Unterschreitet die Bestossung den Normalbesatz in NST um mehr als 25 Prozent, so wird der Beitrag nach dem tatsächlichen Besatz berechnet.[^44]
+- c. Unterschreitet die Bestossung den Normalbesatz in NST um mehr als 25 Prozent, so wird der Beitrag nach dem tatsächlichen Besatz berechnet.[^54]
 
-<sup>3</sup> Der Zusatzbeitrag nach Artikel 47 Absatz 3 wird für die effektive Bestossung in NST festgelegt.[^45]
+<sup>3</sup> Der Zusatzbeitrag nach Artikel 47 Absatz 3 wird für die effektive Bestossung in NST festgelegt.[^55]
 
 ## 2. Kapitel: Versorgungssicherheitsbeiträge
 
@@ -611,7 +627,7 @@ Der Mindesttierbesatz auf Dauergrünflächen beträgt pro Hektare:
 
 ###### Art. 52
 
-<sup>1</sup> Der Produktionserschwernisbeitrag wird pro Hektare für Flächen im Berg- und Hügelgebiet ausgerichtet und ist nach Zonen abgestuft.[^46]
+<sup>1</sup> Der Produktionserschwernisbeitrag wird pro Hektare für Flächen im Berg- und Hügelgebiet ausgerichtet und ist nach Zonen abgestuft.[^56]
 
 <sup>2</sup> Für Flächen, auf denen Kulturen angebaut werden, die nicht zur Aufrechterhaltung der Kapazität der Produktion von Nahrungsmitteln dienen, wird kein Beitrag ausgerichtet.
 
@@ -629,7 +645,7 @@ Der Mindesttierbesatz auf Dauergrünflächen beträgt pro Hektare:
 
 ###### Art. 54
 
-<sup>1</sup> Werden für angestammte Flächen in der ausländischen Grenzzone Direktzahlungen der Europäischen Union (EU) ausgerichtet, so verringern sich die Versorgungssicherheitsbeiträge entsprechend.[^47]
+<sup>1</sup> Werden für angestammte Flächen in der ausländischen Grenzzone Direktzahlungen der Europäischen Union (EU) ausgerichtet, so verringern sich die Versorgungssicherheitsbeiträge entsprechend.[^57]
 
 <sup>2</sup> Für die Berechnung des Abzugs sind die Direktzahlungen der EU massgebend, die für das Vorjahr ausgerichtet wurden.
 
@@ -641,7 +657,7 @@ Der Mindesttierbesatz auf Dauergrünflächen beträgt pro Hektare:
 
 <sup>1</sup>
 
-Biodiversitätsbeiträge werden pro Hektare für folgende eigene oder gepachtete Biodiversitätsförderflächen gewährt:[^48]
+Biodiversitätsbeiträge werden pro Hektare für folgende eigene oder gepachtete Biodiversitätsförderflächen gewährt:[^58]
 
 - a. extensiv genutzte Wiesen;
 - b. wenig intensiv genutzte Wiesen;
@@ -649,24 +665,24 @@ Biodiversitätsbeiträge werden pro Hektare für folgende eigene oder gepachtete
 - d. Waldweiden;
 - e. Streueflächen;
 - f. Hecken, Feld- und Ufergehölze;
-- g. Uferwiesen entlang von Fliessgewässern;
+- g.[^59] Uferwiesen;
 - h. Buntbrachen;
 - i. Rotationsbrachen;
 - j. Ackerschonstreifen;
 - k. Saum auf Ackerfläche;
-- l.[^49] …
-- m.[^50] …
+- l.[^60] …
+- m.[^61] …
 - n. Rebflächen mit natürlicher Artenvielfalt;
 - o. artenreiche Grün- und Streueflächen im Sömmerungsgebiet;
 - p. regionsspezifische Biodiversitätsförderflächen;
-- q.[^51] Blühstreifen für Bestäuber und andere Nützlinge.
+- q.[^62] Getreide in weiter Reihe.
 
 <sup>1bis</sup>
 
-Biodiversitätsbeiträge werden pro Baum für folgende eigene oder gepachtete Bäume gewährt:[^52]
+Biodiversitätsbeiträge werden pro Baum für folgende eigene oder gepachtete Bäume gewährt:[^63]
 
 - a. Hochstamm-Feldobstbäume;
-- b. einheimische standortgerechte Einzelbäume und Alleen.[^53]
+- b. einheimische standortgerechte Einzelbäume und Alleen.[^64]
 
 <sup>2</sup> Für Flächen nach Absatz 1 Buchstaben a, b und e werden die Beiträge nach Zonen abgestuft.
 
@@ -674,39 +690,40 @@ Biodiversitätsbeiträge werden pro Baum für folgende eigene oder gepachtete B�
 
 Für folgende Flächen werden die Beiträge nur in folgenden Zonen oder Gebieten ausgerichtet:
 
-- a.[^54] Flächen nach Absatz 1 Buchstaben h, i und q: Tal- und Hügelzone;
+- a.[^65] Flächen nach Absatz 1 Buchstaben h und i: Tal- und Hügelzone;
 - b. Flächen nach Absatz 1 Buchstabe k: Tal- und Hügelzone sowie Bergzonen I und II;
-- c.[^55] Flächen nach Absatz 1 Buchstabe o: Sömmerungsgebiet und Sömmerungsflächen im Tal- und Berggebiet.
+- c.[^66] Flächen nach Absatz 1 Buchstabe o: Sömmerungsgebiet und Sömmerungsflächen im Tal- und Berggebiet.
 
 <sup>4</sup> Beiträge können für Flächen ausgerichtet werden, auf denen Untersuchungen und Versuche durchgeführt werden, die zum Ziel haben, die Qualität von Biodiversitätsförderflächen zu verbessern.
 
-<sup>5</sup> Keine Beiträge werden für Flächen ausgerichtet, für die nach den Artikeln 18*a*, 18*b*, 23*c* und 23*d* NHG[^56] naturschützerische Auflagen bestehen und für die mit den Bewirtschaftern und Bewirtschafterinnen oder den Grundeigentümern und Grundeigentümerinnen keine Vereinbarung über die angemessene Abgeltung dieser Auflagen abgeschlossen wurde.
+<sup>5</sup> Keine Beiträge werden für Flächen ausgerichtet, für die nach den Artikeln 18*a*, 18*b*, 23*c* und 23*d* NHG[^67] naturschützerische Auflagen bestehen und für die mit den Bewirtschaftern und Bewirtschafterinnen oder den Grundeigentümern und Grundeigentümerinnen keine Vereinbarung über die angemessene Abgeltung dieser Auflagen abgeschlossen wurde.
 
 <sup>6</sup> Keine Beiträge werden für Flächen ausgerichtet, die als Wendestreifen für die Bewirtschaftung von Nachbarflächen verwendet werden.
 
-<sup>7</sup> Befinden sich auf einer Fläche nach Absatz 1 Buchstabe a Bäume, die gedüngt werden, so wird die für den Beitrag massgebende Fläche um eine Are pro gedüngten Baum reduziert. Ausgenommen davon sind Hochstamm-Feldobstbäume; deren Baumscheiben dürfen bis zum 10. Standjahr mit Mist oder Kompost gedüngt werden.[^57]
+<sup>7</sup> Befinden sich auf einer Fläche nach Absatz 1 Buchstabe a Bäume, die gedüngt werden, so wird die für den Beitrag massgebende Fläche um eine Are pro gedüngten Baum reduziert. Ausgenommen davon sind Hochstamm-Feldobstbäume; deren Baumscheiben dürfen bis zum 10. Standjahr mit Mist oder Kompost gedüngt werden.[^68]
 
-<sup>8</sup> Die Beiträge nach Absatz 1 Buchstabe o werden aufgrund der effektiven Bestossung begrenzt.[^58]
+<sup>8</sup> Die Beiträge nach Absatz 1 Buchstabe o werden aufgrund der effektiven Bestossung begrenzt.[^69]
 
 ### 2. Abschnitt: Qualitätsbeitrag für die Biodiversität
 
-###### Art. 56[^59] Qualitätsstufen
+###### Art. 56[^70] Qualitätsstufen
 
 <sup>1</sup> Für Biodiversitätsförderflächen nach Artikel 55 Absatz 1 Buchstaben a–k und q und für Bäume nach Artikel 55 Absatz 1<sup>bis</sup> Buchstabe a werden Beiträge der Qualitätsstufe I ausgerichtet.
 
 <sup>2</sup> Werden weitergehende Anforderungen an die Biodiversität erfüllt, so werden für Flächen nach Artikel 55 Absatz 1 Buchstaben a–f, n und o sowie für Bäume nach Artikel 55 Absatz 1<sup>bis</sup> Buchstabe a zusätzlich zu den Beiträgen der Qualitätsstufe I Beiträge der Qualitätsstufe II ausgerichtet.
 
-<sup>3</sup> Beiträge der Qualitätsstufe I für Flächen nach Artikel 55 Absatz 1 und Bäume nach Artikel 55 Absatz 1<sup>bis</sup> werden höchstens für die Hälfte der zu Beiträgen berechtigenden Flächen nach Artikel 35, mit Ausnahme der Flächen nach Artikel 35 Absätze 5–7, ausgerichtet. Von der Begrenzung ausgenommen sind Flächen und Bäume, für die die Beiträge der Qualitätsstufe II ausgerichtet werden.
+<sup>3</sup> …[^71]
 
-###### Art. 57[^60] Verpflichtungsdauer des Bewirtschafters oder der Bewirtschafterin
+###### Art. 57[^72] Verpflichtungsdauer des Bewirtschafters oder der Bewirtschafterin
 
 <sup>1</sup>
 
 Der Bewirtschafter oder die Bewirtschafterin ist verpflichtet, die Biodiversitätsförderflächen nach Artikel 55 Absatz 1 während folgender Dauer entsprechend zu bewirtschaften:
 
-- a. Blühstreifen für Bestäuber und andere Nützlinge: während mindestens 100 Tagen;
+- a.[^73] …
 - b. Rotationsbrachen: während mindestens eines Jahres;
 - c. Buntbrachen, Ackerschonstreifen und Saum auf Ackerland: während mindestens zwei Jahren;
+- c<sup>bis</sup>.[^74] Getreide in weiter Reihe: von der Saat bis zur Ernte;
 - d. alle anderen Flächen: während mindestens acht Jahren.
 
 <sup>1bis</sup>
@@ -718,13 +735,13 @@ Er oder sie ist verpflichtet, Bäume nach Artikel 55 Absatz 1<sup>bis</sup> wäh
 
 <sup>2</sup> Die Kantone können für einen Bewirtschafter oder eine Bewirtschafterin eine verkürzte Mindestdauer bewilligen, wenn er oder sie an einem andern Ort die gleiche Fläche oder die gleiche Anzahl Bäume anlegt und damit die Biodiversität besser gefördert oder der Ressourcenschutz verbessert wird.
 
-<sup>3</sup> Werden Ansätze für den Beitrag der Qualitätsstufe I oder der Qualitätsstufe II gesenkt, so kann der Bewirtschafter oder die Bewirtschafterin melden, dass er oder sie ab dem Jahr der Beitragssenkung auf die weitere Teilnahme verzichtet.[^61]
+<sup>3</sup> …[^75]
 
 ###### Art. 58 Voraussetzungen und Auflagen für den Beitrag der Qualitätsstufe I
 
 <sup>1</sup> Der Beitrag wird ausgerichtet, wenn die Anforderungen an die Qualitätsstufe I nach Anhang 4 erfüllt werden.
 
-<sup>2</sup> Auf Biodiversitätsförderflächen dürfen keine Dünger ausgebracht werden. Auf wenig intensiv genutzten Wiesen, extensiv genutzten Weiden, Waldweiden, Ackerschonstreifen, Rebflächen mit natürlicher Artenvielfalt und Biodiversitätsförderflächen im Sömmerungsgebiet ist eine Düngung nach Anhang 4 zulässig. Hochstamm-Feldobstbäume dürfen gedüngt werden.
+<sup>2</sup> Auf Biodiversitätsförderflächen dürfen keine Dünger ausgebracht werden. Auf wenig intensiv genutzten Wiesen, extensiv genutzten Weiden, Waldweiden, Ackerschonstreifen, Rebflächen mit natürlicher Artenvielfalt und Biodiversitätsförderflächen im Sömmerungsgebiet ist eine Düngung nach Anhang 4 zulässig. Hochstamm-Feldobstbäume und Getreide in weiter Reihe dürfen gedüngt werden.[^76]
 
 <sup>3</sup> Problempflanzen wie Blacken, Ackerkratzdisteln, Jakobskreuzkraut oder invasive Neophyten sind zu bekämpfen; insbesondere ist deren Ausbreitung zu verhindern.
 
@@ -735,25 +752,26 @@ Auf Biodiversitätsförderflächen dürfen keine Pflanzenschutzmittel ausgebrach
 - a. Einzelstock- oder Nesterbehandlungen von Problempflanzen, sofern diese nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können, mit Ausnahme von Streueflächen und Flächen, auf denen die Verwendung von Pflanzenschutzmitteln nicht zulässig ist;
 - b. Pflanzenschutzbehandlungen in Waldweiden mit Bewilligung der für die Forstwirtschaft zuständigen kantonalen Stellen und unter Einhaltung der geltenden Verwendungsverbote und -einschränkungen;
 - c. Pflanzenschutzbehandlungen in Rebflächen mit natürlicher Artenvielfalt nach Anhang 4 Ziffer 14.1.4;
-- d. Pflanzenschutzbehandlungen für Hochstamm-Feldobstbäume nach Anhang 1 Ziffer 8.1.2 Buchstabe b.[^62]
+- d. Pflanzenschutzbehandlungen für Hochstamm-Feldobstbäume nach Anhang 1 Ziffer 8.1.2 Buchstabe b;
+- e.[^77] Pflanzenschutzbehandlungen in Getreide in weiter Reihe nach Anhang 4 Ziffer 17.[^78]
 
-<sup>5</sup> Das Schnittgut von Biodiversitätsförderflächen ist abzuführen, mit Ausnahme von Schnittgut auf Säumen auf Ackerland, Bunt- und Rotationsbrachen sowie Rebflächen mit natürlicher Artenvielfalt.[^63]
+<sup>5</sup> Das Schnittgut von Biodiversitätsförderflächen ist abzuführen, mit Ausnahme von Schnittgut auf Säumen auf Ackerland, Bunt- und Rotationsbrachen sowie Rebflächen mit natürlicher Artenvielfalt.[^79]
 
-<sup>6</sup> Ast- und Streuehaufen dürfen angelegt werden, wenn es aus Gründen des Naturschutzes oder im Rahmen von Vernetzungsprojekten geboten ist.[^64]
+<sup>6</sup> Ast- und Streuehaufen dürfen angelegt werden, wenn es aus Gründen des Naturschutzes oder im Rahmen von Vernetzungsprojekten geboten ist.[^80]
 
-<sup>7</sup> Das Mulchen und der Einsatz von Steinbrechmaschinen sind nicht zulässig. Das Mulchen ist zulässig auf Säumen auf Ackerland, Bunt- und Rotationsbrachen, Rebflächen mit natürlicher Artenvielfalt und auf den Baumscheiben von auf Biodiversitätsförderflächen stehenden Bäumen.[^65]
+<sup>7</sup> Das Mulchen und der Einsatz von Steinbrechmaschinen sind nicht zulässig. Das Mulchen ist zulässig auf Säumen auf Ackerland, Bunt- und Rotationsbrachen, Rebflächen mit natürlicher Artenvielfalt und auf den Baumscheiben von auf Biodiversitätsförderflächen stehenden Bäumen.[^81]
 
-<sup>8</sup> Bei Ansaaten dürfen nur Saatmischungen verwendet werden, die vom BLW unter Anhörung des BAFU für die jeweilige Biodiversitätsförderfläche bewilligt sind. Bei Wiesen, Weiden und Streueflächen sind lokale Heugras- oder Heudruschsaaten von langjährig bestehendem Dauergrünland den standardisierten Saatgutmischungen vorzuziehen.[^66]
+<sup>8</sup> Bei Ansaaten dürfen nur Saatmischungen verwendet werden, die vom BLW unter Anhörung des BAFU für die jeweilige Biodiversitätsförderfläche bewilligt sind. Bei Wiesen, Weiden und Streueflächen sind lokale Heugras- oder Heudruschsaaten von langjährig bestehendem Dauergrünland den standardisierten Saatgutmischungen vorzuziehen.[^82]
 
-<sup>9</sup> Für Flächen, für die nach dem NHG[^67] eine schriftliche Nutzungs- und Schutzvereinbarung mit der kantonalen Fachstelle besteht, können Nutzungsauflagen festgelegt werden, welche die Bestimmungen nach den Absätzen 2–8 und nach Anhang 4 ersetzen.[^68]
+<sup>9</sup> Für Flächen, für die nach dem NHG[^83] eine schriftliche Nutzungs- und Schutzvereinbarung mit der kantonalen Fachstelle besteht, können Nutzungsauflagen festgelegt werden, welche die Bestimmungen nach den Absätzen 2–8 und nach Anhang 4 ersetzen.[^84]
 
-<sup>10</sup> Zur mechanischen Bekämpfung von Problempflanzen kann der Kanton Ausnahmen von den Bewirtschaftungsvorgaben zu Schnittzeitpunkt und Schnitthäufigkeit bewilligen.[^69]
+<sup>10</sup> Zur mechanischen Bekämpfung von Problempflanzen kann der Kanton Ausnahmen von den Bewirtschaftungsvorgaben zu Schnittzeitpunkt und Schnitthäufigkeit bewilligen.[^85]
 
 ###### Art. 59 Voraussetzungen und Auflagen für den Beitrag der Qualitätsstufe II
 
-<sup>1</sup> Der Beitrag der Qualitätsstufe II wird ausgerichtet, wenn die Flächen nach Artikel 55 Absatz 1 Buchstaben a–f, n und o sowie die Bäume nach Artikel 55 Absatz 1<sup>bis</sup> Buchstabe a botanische Qualität oder für die Biodiversität förderliche Strukturen aufweisen und die Anforderungen nach Artikel 58 und nach Anhang 4 erfüllt sind.[^70]
+<sup>1</sup> Der Beitrag der Qualitätsstufe II wird ausgerichtet, wenn die Flächen nach Artikel 55 Absatz 1 Buchstaben a–f, n und o sowie die Bäume nach Artikel 55 Absatz 1<sup>bis</sup> Buchstabe a botanische Qualität oder für die Biodiversität förderliche Strukturen aufweisen und die Anforderungen nach Artikel 58 und nach Anhang 4 erfüllt sind.[^86]
 
-<sup>1bis</sup> Handelt es sich bei den Biodiversitätsförderflächen um Flachmoore, Trockenwiesen und -weiden oder Amphibienlaichgebiete, die Biotope von nationaler Bedeutung nach Artikel 18*a* NHG[^71] sind, so wird davon ausgegangen, dass die botanische Qualität oder die für die Biodiversität förderlichen Strukturen vorhanden sind.[^72]
+<sup>1bis</sup> Handelt es sich bei den Biodiversitätsförderflächen um Flachmoore, Trockenwiesen und -weiden oder Amphibienlaichgebiete, die Biotope von nationaler Bedeutung nach Artikel 18*a* NHG[^87] sind, so wird davon ausgegangen, dass die botanische Qualität oder die für die Biodiversität förderlichen Strukturen vorhanden sind.[^88]
 
 <sup>2</sup> Das BLW kann nach Anhörung des Bundesamts für Umwelt (BAFU) Weisungen erlassen, wie die botanische Qualität und die für die Biodiversität förderlichen Strukturen überprüft werden.
 
@@ -763,15 +781,15 @@ Auf Biodiversitätsförderflächen dürfen keine Pflanzenschutzmittel ausgebrach
 
 <sup>5</sup> Der Einsatz von Mähaufbereitern ist nicht zulässig.
 
-<sup>6</sup> Werden Beiträge der Qualitätsstufe II ausgerichtet, so werden mit Ausnahme der Flächen nach Artikel 55 Absatz 1 Buchstaben n und o auf derselben Fläche beziehungsweise für denselben Baum auch die Beiträge der Qualitätsstufe I ausgerichtet.[^73]
+<sup>6</sup> Werden Beiträge der Qualitätsstufe II ausgerichtet, so werden mit Ausnahme der Flächen nach Artikel 55 Absatz 1 Buchstaben n und o auf derselben Fläche beziehungsweise für denselben Baum auch die Beiträge der Qualitätsstufe I ausgerichtet.[^89]
 
-###### Art. 60[^74]
+###### Art. 60[^90]
 
 ### 3. Abschnitt: Vernetzungsbeitrag
 
 ###### Art. 61 Beitrag
 
-<sup>1</sup> Der Bund unterstützt Projekte der Kantone zur Förderung der Vernetzung und der angepassten Bewirtschaftung von Biodiversitätsförderflächen nach Artikel 55 Absatz 1 Buchstaben a–k, n und p sowie Bäumen nach Artikel 55 Absatz 1<sup>bis</sup>.[^75]
+<sup>1</sup> Der Bund unterstützt Projekte der Kantone zur Förderung der Vernetzung und der angepassten Bewirtschaftung von Biodiversitätsförderflächen nach Artikel 55 Absatz 1 Buchstaben a–k, n und p sowie Bäumen nach Artikel 55 Absatz 1<sup>bis</sup>.[^91]
 
 <sup>2</sup> Er gewährt die Unterstützung, wenn der Kanton Bewirtschaftern und Bewirtschafterinnen Beiträge für vertraglich vereinbarte Massnahmen zur Vernetzung ausrichtet.
 
@@ -787,13 +805,13 @@ Der Vernetzungsbeitrag wird gewährt, wenn die Flächen und Bäume:
 
 - a. die Anforderungen an die Qualitätsstufe I nach Artikel 58 und Anhang 4 erfüllen;
 - b. den Anforderungen des Kantons an die Vernetzung entsprechen;
-- c. nach den Vorgaben eines vom Kanton genehmigten regionalen Vernetzungsprojekts angelegt und bewirtschaftet werden.[^76]
+- c. nach den Vorgaben eines vom Kanton genehmigten regionalen Vernetzungsprojekts angelegt und bewirtschaftet werden.[^92]
 
-<sup>2</sup> Die Anforderungen des Kantons an die Vernetzung müssen den Mindestanforderungen nach Anhang 4 Buchstabe B entsprechen. Sie müssen vom BLW nach Anhörung des BAFU genehmigt werden.[^77]
+<sup>2</sup> Die Anforderungen des Kantons an die Vernetzung müssen den Mindestanforderungen nach Anhang 4 Buchstabe B entsprechen. Sie müssen vom BLW nach Anhörung des BAFU genehmigt werden.[^93]
 
 <sup>3</sup> Ein Vernetzungsprojekt dauert jeweils acht Jahre. Der Bewirtschafter oder die Bewirtschafterin muss die Fläche bis zum Ablauf der Projektdauer entsprechend bewirtschaften.
 
-<sup>3bis</sup> Werden die Ansätze für den Vernetzungsbeitrag oder den Beitrag der Qualitätsstufe I oder der Qualitätsstufe II gesenkt, so kann der Bewirtschafter oder die Bewirtschafterin melden, dass er oder sie ab dem Jahr der Beitragssenkung auf die weitere Teilnahme verzichtet.[^78]
+<sup>3bis</sup> …[^94]
 
 <sup>4</sup> Von der Projektdauer nach Absatz 3 kann abgewichen werden, wenn dies die Koordination mit einem anderen Vernetzungsprojekt oder mit einem Landschaftsqualitätsprojekt nach Artikel 63 Absatz 1 ermöglicht.
 
@@ -805,7 +823,7 @@ Der Vernetzungsbeitrag wird gewährt, wenn die Flächen und Bäume:
 
 <sup>1</sup> Der Bund unterstützt Projekte der Kantone zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften.
 
-<sup>2</sup> Er gewährt die Unterstützung, wenn der Kanton Bewirtschaftern und Bewirtschafterinnen Beiträge für vertraglich vereinbarte Massnahmen zur Landschaftsqualität ausrichtet, die diese auf der eigenen oder einer gepachteten Betriebsfläche nach Artikel 13 LBV[^79] oder auf der eigenen oder gepachteten Sömmerungsfläche nach Artikel 24 LBV umsetzen.
+<sup>2</sup> Er gewährt die Unterstützung, wenn der Kanton Bewirtschaftern und Bewirtschafterinnen Beiträge für vertraglich vereinbarte Massnahmen zur Landschaftsqualität ausrichtet, die diese auf der eigenen oder einer gepachteten Betriebsfläche nach Artikel 13 LBV[^95] oder auf der eigenen oder gepachteten Sömmerungsfläche nach Artikel 24 LBV umsetzen.
 
 <sup>3</sup> Der Kanton legt die Beitragsansätze pro Massnahme fest.
 
@@ -837,7 +855,7 @@ Projekte der Kantone müssen folgende Mindestanforderungen erfüllen:
 
 ### 1. Abschnitt: Produktionsformen
 
-###### Art. 65
+###### Art. 65[^96]
 
 <sup>1</sup> Als Beitrag für gesamtbetriebliche Produktionsformen wird der Beitrag für die biologische Landwirtschaft ausgerichtet.
 
@@ -845,10 +863,31 @@ Projekte der Kantone müssen folgende Mindestanforderungen erfüllen:
 
 Als Beiträge für teilbetriebliche Produktionsformen werden ausgerichtet:
 
-- a. der Beitrag für die extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen, Ackerbohnen und Raps;
-- b. der Beitrag für die graslandbasierte Milch- und Fleischproduktion.
+- a.
+  die folgenden Beiträge für den Verzicht auf Pflanzenschutzmittel:
+  - 1. Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau,
+  - 2. Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau,
+  - 3. Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen,
+  - 4. Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft,
+  - 5. Beitrag für den Verzicht auf Herbizide im Ackerbau und in Spezialkulturen;
+- b. der Beitrag für die funktionale Biodiversität in Form eines Beitrags für Nützlingsstreifen;
+- c.
+  die folgenden Beiträge für die Verbesserung der Bodenfruchtbarkeit:
+  - 1. Beitrag für eine angemessene Bedeckung des Bodens,
+  - 2. Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche;
+- d. der Beitrag für Klimamassnahmen in Form eines Beitrags für den effizienten Stickstoffeinsatz im Ackerbau;
+- e. der Beitrag für die graslandbasierte Milch- und Fleischproduktion.
 
-<sup>3</sup> Als Beitrag für besonders tierfreundliche Produktionsformen werden die Tierwohlbeiträge ausgerichtet.
+<sup>3</sup>
+
+Als Beiträge für besonders tierfreundliche Produktionsformen werden ausgerichtet:
+
+- a.
+  die folgenden Tierwohlbeiträge:
+  - 1. Beitrag für besonders tierfreundliche Stallhaltungssysteme (BTS-Beitrag),
+  - 2. Beitrag für regelmässigen Auslauf im Freien (RAUS-Beitrag),
+  - 3. Beitrag für besonders hohen Auslauf- und Weideanteil für die Tierkategorien der Rindergattung und Wasserbüffel (Weidebeitrag);
+- b. der Beitrag für die längere Nutzungsdauer von Kühen.
 
 ### 2. Abschnitt: Beitrag für biologische Landwirtschaft
 
@@ -862,54 +901,322 @@ Der Beitrag für die biologische Landwirtschaft wird pro Hektare ausgerichtet un
 
 ###### Art. 67 Voraussetzungen und Auflagen
 
-<sup>1</sup> Die Anforderungen der Artikel 3, 6–16*h* und 39–39*h* der Bio-Verordnung vom 22. September 1997[^80] müssen erfüllt sein.
+<sup>1</sup> Die Anforderungen der Artikel 3, 6–16*h* und 39–39*h* der Bio-Verordnung vom 22. September 1997[^97] müssen erfüllt sein.
 
 <sup>2</sup> Bewirtschafter und Bewirtschafterinnen, die die biologische Landwirtschaft aufgeben, sind erst wieder zwei Jahre nach der Aufgabe für den Beitrag für die biologische Landwirtschaft beitragsberechtigt.
 
-### 3. Abschnitt: Beitrag für extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen, Ackerbohnen, Lupinen und Raps<sup>[^81]</sup>
+### 3. Abschnitt:<sup>[^98]</sup> Beiträge für den Verzicht auf Pflanzenschutzmittel
 
-###### Art. 68[^82] Beitrag
-
-Der Beitrag für die extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen, Ackerbohnen, Lupinen und Raps wird pro Hektare ausgerichtet. Für Ackerschonstreifen nach Artikel 55 Absatz 1 Buchstabe j wird kein Beitrag für die extensive Produktion nach diesem Artikel ausgerichtet.
-
-###### Art. 69 Voraussetzungen und Auflagen
+###### Art. 68 Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau
 
 <sup>1</sup>
 
-Der Anbau hat unter vollständigem Verzicht auf den Einsatz von folgenden Mitteln zu erfolgen:
+Der Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau wird für Hauptkulturen auf der offenen Ackerfläche pro Hektare ausgerichtet und nach folgenden Kulturen abgestuft:
 
-- a. Wachstumsregulatoren;
-- b. Fungizide;
-- c. chemisch-synthetische Stimulatoren der natürlichen Abwehrkräfte;
-- d.[^83] Insektizide, mit Ausnahme von Kaolin zur Bekämpfung des Rapsglanzkäfers.
+- a. Raps, Kartoffeln, Freiland-Konservengemüse und Zuckerrüben;
+- b.[^99] Brotweizen, Hartweizen, Futterweizen, Roggen, Dinkel, Hafer, Gerste, Triticale, Trockenreis, Emmer und Einkorn sowie Mischungen dieser Getreidearten, Lein, Sonnenblumen, Erbsen zur Körnergewinnung, Bohnen und Wicken zur Körnergewinnung, Lupinen und Kichererbsen sowie Mischungen von Erbsen zur Körnergewinnung, Bohnen und Wicken zur Körnergewinnung, Lupinen und Kichererbsen mit Getreide oder Leindotter.
 
 <sup>2</sup>
 
-Die Anforderungen nach Absatz 1 sind pro Kultur auf dem Betrieb gesamthaft zu erfüllen für:
+Kein Beitrag wird ausgerichtet für:
 
-- a.[^84] Brotweizen (einschliesslich Hartweizen), Futterweizen, Roggen, Hirse, Dinkel, Hafer, Gerste, Triticale, Emmer und Einkorn sowie Mischungen dieser Getreidearten;
-- b.[^85] …
-- c. Raps;
-- d. Sonnenblumen;
-- e.[^86] Eiweisserbsen, Ackerbohnen und Lupinen sowie Mischungen von Eiweiss-erbsen, Ackerbohnen oder Lupinen mit Getreide zur Verfütterung.
+- a. Mais;
+- b. Getreide siliert;
+- c. Spezialkulturen;
+- d. Biodiversitätsförderflächen nach Artikel 55, mit Ausnahme von Getreide in weiter Reihe;
+- e. Kulturen, für die nach Artikel 18 Absätze 1–5 Insektizide und Fungizide nicht angewendet werden dürfen.
 
-<sup>3</sup> Der Beitrag für Futterweizen wird ausgerichtet, wenn die angebaute Weizensorte in der Liste der für Futterweizen empfohlenen Sorten[^87] von Agroscope und Swiss Granum aufgeführt ist.[^88]
+<sup>3</sup>
 
-<sup>4</sup> Die Kulturen müssen in reifem Zustand zur Körnergewinnung geerntet werden.
+Der Anbau hat von der Saat bis zur Ernte der Hauptkultur unter Verzicht auf den Einsatz von Pflanzenschutzmitteln zu erfolgen, die chemische Stoffe nach Anhang 1 Teil A PSMV[^100] mit den folgenden Wirkungsarten enthalten:
 
-<sup>5</sup> Getreide für die Saatgutproduktion kann für Produzenten und Produzentinnen, die nach der Ausführungsverordnung zur Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^89] zugelassen sind, auf Gesuch hin von der Anforderung nach Absatz 1 ausgenommen werden. Die Produzenten und Produzentinnen melden der zuständigen kantonalen Amtsstelle die betreffenden Flächen und Kulturen.[^90]
+- a. Phytoregulator;
+- b. Fungizid;
+- c. Stimulator der natürlichen Abwehrkräfte;
+- d. Insektizid.
 
-### 4. Abschnitt: Beitrag für graslandbasierte Milch- und Fleischproduktion
+<sup>4</sup>
 
-###### Art. 70 Beitrag
+In Abweichung von Absatz 3 sind erlaubt:
 
-Der Beitrag für die graslandbasierte Milch- und Fleischproduktion wird pro Hektare Grünfläche ausgerichtet.
+- a. der Einsatz von chemischen Stoffen nach Anhang 1 Teil A PSMV mit der Wirkungsart «Stoff mit geringem Risiko»;
+- b. die Saatgutbeizung;
+- c. im Rapsanbau: der Einsatz von Insektiziden basierend auf Kaolin zur Bekämpfung des Rapsglanzkäfers;
+- d. im Kartoffelanbau: der Einsatz von Fungiziden;
+- e. im Anbau von Pflanzkartoffeln: der Einsatz von Paraffinöl.
 
-###### Art. 71 Voraussetzungen und Auflagen
+<sup>5</sup> Die Anforderung nach Absatz 3 ist pro Hauptkultur auf dem Betrieb gesamthaft zu erfüllen.
+
+<sup>6</sup> Für Futterweizen wird der Beitrag ausgerichtet, wenn die angebaute Weizensorte in der Liste der für Futterweizen empfohlenen Sorten[^101] von Agroscope und Swiss Granum aufgeführt ist.
+
+<sup>7</sup> Getreide für die Saatgutproduktion, das nach der Ausführungsverordnung zur Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^102] zugelassen ist, kann auf Gesuch hin von der Anforderung nach Absatz 3 ausgenommen werden. Die Bewirtschafter und Bewirtschafterinnen melden der zuständigen kantonalen Amtsstelle die betreffenden Flächen und Hauptkulturen.
+
+###### Art. 69 Beitrag für den Verzicht auf Insektizide und Akarizide <br>im Gemüse- und Beerenanbau
+
+<sup>1</sup> Der Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau wird für die einjährigen Freilandgemüse und einjährigen Beerenkulturen pro Hektare ausgerichtet.
+
+<sup>2</sup> Kein Beitrag ausgerichtet wird für Freiland-Konservengemüse.
+
+<sup>3</sup> Der Anbau hat unter Verzicht auf den Einsatz von Insektiziden und Akariziden zu erfolgen, die die chemischen Stoffe nach Anhang 1 Teil A PSMV[^103] mit den Wirkungsarten Insektizid und Akarizid enthalten.
+
+<sup>4</sup> Die Anforderung nach Absatz 3 ist pro Fläche während eines Jahres zu erfüllen.
+
+###### Art. 70 Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen
 
 <sup>1</sup>
 
-Der Beitrag wird ausgerichtet, wenn die Jahresration aller gehaltenen raufutterverzehrenden Nutztiere nach Artikel 37 Absätze 1–4 zu mindestens 90 Prozent der Trockensubstanz (TS) aus Grundfutter nach Anhang 5 Ziffer 1 besteht. Zudem muss die Jahresration zu folgenden Mindestanteilen aus frischem, siliertem oder getrocknetem Wiesen- und Weidefutter nach Anhang 5 Ziffer 1 bestehen:[^91]
+Der Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen wird pro Hektare in folgenden Bereichen ausgerichtet:
+
+- a. im Obstbau für Obstanlagen nach Artikel 22 Absatz 2 LBV[^104];
+- b. im Rebbau;
+- c. im Beerenanbau.
+
+<sup>2</sup> Der Anbau hat unter Verzicht auf den Einsatz von Insektiziden, Akariziden und Fungiziden nach der Blüte zu erfolgen. Erlaubt ist der Einsatz von Pflanzenschutzmitteln, die nach der Bio-Verordnung vom 22. September 1997[^105] erlaubt sind.
+
+<sup>3</sup>
+
+Der Kupfereinsatz darf pro Hektare und Jahr nicht überschreiten:
+
+- a. im Reb- und Kernobstbau: 1,5 kg;
+- b.[^106] im Steinobst- und im Beerenanbau sowie im Anbau von anderem Obst, ohne Kernobst: 3 kg.
+
+<sup>4</sup> Die Anforderungen nach den Absätzen 2 und 3 müssen auf einer Fläche während vier aufeinanderfolgenden Jahren erfüllt werden.
+
+<sup>5</sup>
+
+Das Stadium «nach der Blüte» ist definiert durch folgende phänologische Stadien gemäss der BBCH-Skala in der «Monografie Entwicklungsstadien mono- und dikotyler Pflanzen»[^107]:
+
+- a.[^108] im Obstbau, Code 71: beim Kernobst «Fruchtdurchmesser bis 10 mm (Nachblütefruchtfall)», beim Steinobst «Fruchtknoten vergrössert sich (Nachblütefruchtfall)», bei anderem Obst «Beginnendes Fruchtwachstum: Entwicklung erster Basisfrüchte; Abfallen der unbefruchteten Blüten»;
+- b. im Rebbau, Code 73: «Beeren sind schrotkorngross; Trauben beginnen sich abzusenken»;
+- c. im Beerenanbau, Code 71: «Beginnendes Fruchtwachstum: Entwicklung erster Basisfrüchte; Abfallen der unbefruchteten Blüten».
+
+###### Art. 71 Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft
+
+<sup>1</sup>
+
+Der Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft wird pro Hektare in folgenden Bereichen ausgerichtet:
+
+- a. im Obstbau für Obstanlagen nach Artikel 22 Absatz 2 LBV[^109];
+- b. im Rebbau;
+- c. im Beerenanbau;
+- d. für Permakultur.
+
+<sup>2</sup> Kein Beitrag wird ausgerichtet für Flächen, für die ein Beitrag nach Artikel 66 ausgerichtet wird.
+
+<sup>3</sup> Für den Anbau dürfen nur Pflanzenschutzmittel und Dünger eingesetzt werden, die nach der Bio-Verordnung vom 22. September 1997[^110] erlaubt sind.
+
+<sup>4</sup> Die Anforderung nach Absatz 3 muss auf einer Fläche während vier aufeinanderfolgenden Jahren erfüllt werden, es sei denn der Betrieb stellt auf die biologische Landwirtschaft gemäss der Bio-Verordnung um.
+
+<sup>5</sup> Der Beitrag für einen Betrieb wird höchstens für acht Jahre ausgerichtet.
+
+###### Art. 71a Beitrag für den Verzicht auf Herbizide im Ackerbau und in Spezialkulturen
+
+<sup>1</sup>
+
+Der Beitrag für den Verzicht auf Herbizide im Ackerbau und in Spezialkulturen wird pro Hektare ausgerichtet und abgestuft nach den folgenden Hauptkulturen:
+
+- a. Raps, Kartoffeln und Freiland-Konservengemüse;
+- b. Spezialkulturen ohne Tabak und ohne die Wurzeln der Treibzichorie;
+- c. Hauptkulturen der übrigen offenen Ackerfläche.
+
+<sup>2</sup>
+
+Kein Beitrag nach Absatz 1 wird ausgerichtet für:
+
+- a.[^111] Biodiversitätsförderflächen nach Artikel 55, mit Ausnahme von Getreide in weiter Reihe und Rebflächen mit natürlicher Artenvielfalt;
+- b. Nützlingsstreifen auf offener Ackerfläche nach Artikel 71*b* Absatz 1 Buchstabe a;
+- c. den Anbau von Pilzen;
+- d. Kulturen in ganzjährig geschütztem Anbau.
+
+<sup>3</sup>
+
+Auf der ganzen Fläche muss wie folgt auf den Einsatz von Herbiziden verzichtet werden:
+
+- a.
+  bei Hauptkulturen nach Absatz 1 Buchstaben a und c:
+  - 1. pro Hauptkultur auf dem Betrieb gesamthaft, und
+  - 2. von der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Kultur;
+- b.
+  bei Spezialkulturen nach Absatz 1 Buchstabe b:
+  - 1. bei Dauerkulturen: auf der Fläche während vier aufeinanderfolgenden Jahren,
+  - 2. bei einjährigen Freilandgemüse, einjährigen Beerenkulturen sowie einjährigen Gewürz- und Medizinalpflanzen: auf der Fläche während eines Jahres.
+
+<sup>4</sup>
+
+Der Herbizideinsatz ist erlaubt:
+
+- a. in Dauerkulturen: bei gezielter Behandlung mit Blattherbiziden direkt um den Stock beziehungsweise um den Stamm;
+- b.
+  in Kulturen nach Absatz 1, ohne Dauerkulturen, Zuckerrüben und Kartoffeln:
+  - 1. bei Einzelstockbehandlung, und
+  - 2. bei Behandlung in den Reihen (Bandbehandlung) ab der Saat auf maximal 50 Prozent der Fläche;
+- c.
+  bei Zuckerrüben:
+  - 1. bei Einzelstockbehandlung, und
+  - 2. bei Bandbehandlung ab der Saat auf maximal 50 Prozent der Fläche oder ab der Saat bis zum 4-Blatt-Stadium;
+- d.
+  bei Kartoffeln:
+  - 1. bei Einzelstockbehandlung,
+  - 2. bei Bandbehandlung ab der Saat auf maximal 50 Prozent der Fläche, und
+  - 3. zur Eliminierung der Stauden.
+
+### 4. Abschnitt:[^112] Beitrag für die funktionale Biodiversität in Form eines Beitrags für Nützlingsstreifen
+
+###### Art. 71b
+
+<sup>1</sup>
+
+Der Beitrag für die funktionale Biodiversität wird als Beitrag für Nützlingsstreifen pro Hektare in der Tal- und Hügelzone ausgerichtet und abgestuft nach:
+
+- a. Nützlingsstreifen auf offener Ackerfläche;
+- b.
+  Nützlingsstreifen in folgenden Dauerkulturen:
+  - 1. Reben,
+  - 2. Obstanlagen,
+  - 3. Beerenkulturen,
+  - 4. Permakultur.
+
+<sup>2</sup> Für Nützlingsstreifen in Dauerkulturen werden nur für 5 Prozent der Fläche der Dauerkultur Beiträge ausgerichtet.
+
+<sup>3</sup>
+
+Kein Beitrag wird ausgerichtet für Nützlingsstreifen nach Absatz 1 Buchstabe b in:
+
+- a. Rebflächen mit natürlicher Artenvielfalt nach Artikel 55 Absatz 1 Buchstabe n;
+- b. regionsspezifischen Biodiversitätsförderflächen nach Artikel 55 Absatz 1 Buchstabe p.
+
+<sup>4</sup> Die Nützlingsstreifen müssen vor dem 15. Mai angesät werden.
+
+<sup>5</sup> Es dürfen nur Saatmischungen verwendet werden, die vom BLW bewilligt wurden. Für Nützlingsstreifen in Dauerkulturen dürfen nur Saatmischungen für mehrjährige Nützlingsstreifen verwendet werden.
+
+<sup>6</sup>
+
+Die Nützlingsstreifen müssen wie folgt angesät werden:
+
+- a. Nützlingsstreifen auf offener Ackerfläche: auf einer Breite von mindestens 3 und höchstens 6 Metern;
+- b. Nützlingsstreifen in Dauerkulturen: zwischen den Reihen.
+
+<sup>7</sup>
+
+Sie müssen in folgender Frequenz angesät werden:
+
+- a.
+  Nützlingsstreifen auf offener Ackerfläche:
+  - 1. einjährige Nützlingsstreifen: jährlich neu,
+  - 2. mehrjährige Nützlingsstreifen: jedes vierte Jahr neu;
+- b. Nützlingsstreifen in Dauerkulturen: jedes vierte Jahr neu.
+
+<sup>8</sup>
+
+Sie müssen bedecken:
+
+- a. Nützlingsstreifen auf offener Ackerfläche: während mindestens 100 Tagen ohne Schnitt die ganze Länge der Ackerkultur;
+- b. Nützlingsstreifen in Dauerkulturen: während vier aufeinanderfolgenden Jahren am selben Ort insgesamt mindestens 5 Prozent der Fläche der Dauerkultur.
+
+<sup>9</sup>
+
+In den Nützlingsstreifen sind die Düngung und der Einsatz von Pflanzenschutzmitteln nicht erlaubt. Zulässig sind nur Einzelstock- oder Nesterbehandlungen von Problempflanzen mit:
+
+- a. Nützlingsstreifen auf offener Ackerfläche: Herbiziden, die gestützt auf die PSMV[^113] für die Anwendung auf Biodiversitätsförderflächen auf offener Ackerfläche zugelassen sind;
+- b. Nützlingsstreifen in Dauerkulturen: allen gestützt auf die PSMV im Obstbau und Weinbau zugelassenen Herbiziden.
+
+<sup>10</sup> In Dauerkulturen dürfen in den Reihen, in denen ein Nützlingsstreifen besteht, zwischen dem 15. Mai und dem 15. September nur Insektizide nach der Bio-Verordnung vom 22. September 1997[^114] mit Ausnahme von Spinosad ausgebracht werden.
+
+<sup>11</sup> Nur die Nützlingsstreifen in Dauerkulturen dürfen befahren werden.
+
+<sup>12</sup>
+
+Nützlingsstreifen dürfen wie folgt geschnitten werden:
+
+- a. mehrjähriger Nützlingsstreifen auf offener Ackerfläche: ab dem zweiten Standjahr maximal die Hälfte der Fläche zwischen dem 1. Oktober und dem 1. März;
+- b. Nützlingsstreifen in Dauerkulturen: alternierend die Hälfte der Fläche, wobei der zeitliche Abstand zwischen zwei Schnitten derselben Fläche mindestens sechs Wochen betragen muss.
+
+### 5. Abschnitt:[^115] Beiträge für die Verbesserung der Bodenfruchtbarkeit
+
+###### Art. 71c Beitrag für eine angemessene Bedeckung des Bodens
+
+<sup>1</sup>
+
+Der Beitrag für eine angemessene Bedeckung des Bodens wird pro Hektare ausgerichtet für:
+
+- a. Hauptkulturen auf offener Ackerfläche;
+- b. Reben.
+
+<sup>2</sup>
+
+Der Beitrag für Hauptkulturen auf offener Ackerfläche wird ausgerichtet:
+
+- a. bei einjährigen Freilandgemüse, mit Ausnahme von Freiland-Konservengemüse, bei einjährigen Beeren sowie bei einjährigen Gewürz- und Medizinalpflanzen: wenn gesamtbetrieblich immer mindestens 70 Prozent der entsprechenden Fläche mit einer Kultur oder einer Zwischenkultur bedeckt sind;
+- b.
+  bei den anderen Hauptkulturen auf der offenen Ackerfläche:
+  - 1. wenn nach deren Ernte auf dem gesamten Betrieb innerhalb von sieben Wochen eine weitere Kultur, eine Winterkultur, Zwischenkultur oder Gründüngung angelegt wird, wobei Untersaaten als Kulturen zählen und Flächen mit Hauptkulturen, die nach dem 30. September geerntet werden, ausgenommen sind, und
+  - 2.[^116] wenn bis zum 15. Februar des folgenden Jahres keine Bodenbearbeitung auf den Flächen erfolgt, die mit Kulturen, Zwischenkulturen und Gründüngung belegt sind, wobei Flächen, die nach Artikel 71*d* Absatz 2 Buchstabe a Ziffer 2 angemeldet sind oder auf denen noch eine Winterkultur angelegt wird, ausgenommen sind.
+
+<sup>3</sup>
+
+Der Beitrag für Reben wird ausgerichtet, wenn:
+
+- a. gesamtbetrieblich immer mindestens 70 Prozent der Rebfläche begrünt sind;
+- b. Traubentrester auf die Rebfläche des Betriebs zurückgebracht und verteilt wird.
+
+<sup>4</sup> Die Traubentrestermenge nach Absatz 3 Buchstabe b muss mindestens der Menge entsprechen, die aus dem Traubenertrag auf dem Betrieb anfällt.
+
+<sup>5</sup> …[^117]
+
+###### Art. 71d Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche
+
+<sup>1</sup> Der Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche wird pro Hektare ausgerichtet für die Bodenbearbeitung bei Direktsaat, bei Streifenfrässaat oder Streifensaat (Strip-Till) oder bei Mulchsaat.
+
+<sup>2</sup>
+
+Der Beitrag wird ausgerichtet, wenn:
+
+- a.
+  folgende Anforderungen erfüllt sind:
+  - 1. bei Direktsaat: höchstens 25 Prozent der Bodenoberfläche während der Saat bewegt,
+  - 2. bei Streifenfrässaat oder Streifensaat: höchstens 50 Prozent der Bodenoberfläche vor oder während der Saat bearbeitet,
+  - 3. bei Mulchsaat: pfluglose Bearbeitung des Bodens;
+- b. …[^118]
+- c.[^119] die zum Beitrag berechtigende Fläche mindestens 60 Prozent der offenen Ackerfläche des Betriebs ohne Flächen nach Artikel 55 Absatz 1 Buchstabe h, i und k umfasst;
+- d. von der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Kultur der Pflug nicht eingesetzt wird; und
+- e. beim Einsatz von Glyphosat die Menge von 1,5 kg Wirkstoff pro Hektare nicht überschritten wird.
+
+<sup>2bis</sup>
+
+Für die Saatbeetbereitung der Mulchsaat darf ein Pflug zur Unkrautregulierung eingesetzt werden, wenn:
+
+- a. die Bearbeitungstiefe von 10 cm nicht überschritten wird; und
+- b. ab der Ernte der vorangehenden Hauptkultur bis zur Ernte der zu Beiträgen berechtigenden Kultur auf den Einsatz von Herbiziden verzichtet wird.[^120]
+
+<sup>3</sup>
+
+Keine Beiträge werden ausgerichtet für das Anlegen von:
+
+- a. Kunstwiesen mit Mulchsaat;
+- b. Zwischenkulturen;
+- c. Weizen oder Triticale nach Mais.
+
+<sup>4</sup> …[^121]
+
+### 6. Abschnitt:[^122] Beitrag für Klimamassnahmen in Form eines Beitrags für den effizienten Stickstoffeinsatz im Ackerbau
+
+###### Art. 71e
+
+<sup>1</sup> Der Beitrag für Klimamassnahmen wird als Beitrag für den effizienten Stickstoffeinsatz auf der Ackerfläche pro Hektare ausgerichtet.
+
+<sup>2</sup> Er wird ausgerichtet, wenn gesamtbetrieblich die Zufuhr an Stickstoff 90 Prozent des Bedarfs der Kulturen nicht übersteigt. Für die Bilanzierung gilt die Methode «Suisse-Bilanz» nach der Wegleitung Suisse-Bilanz. Anwendbar sind die Versionen der «Wegleitung Suisse-Bilanz»[^123] mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will.
+
+### 7. Abschnitt:[^124] Beitrag für die graslandbasierte Milch- und Fleischproduktion
+
+###### Art. 71f[^125] Beitrag
+
+Der Beitrag für die graslandbasierte Milch- und Fleischproduktion wird pro Hektare Grünfläche ausgerichtet.
+
+###### Art. 71g[^126] Voraussetzungen und Auflagen
+
+<sup>1</sup>
+
+Der Beitrag wird ausgerichtet, wenn die Jahresration aller gehaltenen raufutterverzehrenden Nutztiere nach Artikel 37 Absätze 1–4 zu mindestens 90 Prozent der Trockensubstanz (TS) aus Grundfutter nach Anhang 5 Ziffer 1 besteht. Zudem muss die Jahresration zu folgenden Mindestanteilen aus frischem, siliertem oder getrocknetem Wiesen- und Weidefutter nach Anhang 5 Ziffer 1 bestehen:[^127]
 
 - a. im Talgebiet: 75 Prozent der TS;
 - b. im Berggebiet: 85 Prozent der TS.
@@ -920,24 +1227,19 @@ Der Beitrag wird ausgerichtet, wenn die Jahresration aller gehaltenen raufutterv
 
 <sup>4</sup> Die Anforderungen an den Betrieb, die Dokumentation und die Kontrolle sind in Anhang 5 Ziffern 2–4 festgelegt.
 
-### 5. Abschnitt: Tierwohlbeiträge
+### 8. Abschnitt:[^128] Tierwohlbeiträge
 
-###### Art. 72[^92] Beiträge
+###### Art. 72[^129] Beiträge
 
-<sup>1</sup>
+<sup>1</sup> Tierwohlbeiträge werden pro GVE und Tierkategorie ausgerichtet.
 
-Es werden folgende Arten von Tierwohlbeiträgen ausgerichtet:
+<sup>2</sup> Der Beitrag für eine Tierkategorie wird ausgerichtet, wenn alle zu ihr gehörenden Tiere nach den Anforderungen von Artikel 74, 75 oder 75*a* sowie den entsprechenden Anforderungen nach Anhang 6 gehalten werden.
 
-- a. Beitrag für besonders tierfreundliche Stallhaltungssysteme (BTS-Beitrag);
-- b. Beitrag für regelmässigen Auslauf im Freien (RAUS-Beitrag).
+<sup>3</sup> Kein RAUS-Beitrag nach Artikel 75 wird für Tierkategorien ausgerichtet, für die der Weidebeitrag nach Artikel 75*a* ausgerichtet wird.
 
-<sup>2</sup> Tierwohlbeiträge werden pro Grossvieheinheit (GVE) und Tierkategorie ausgerichtet.
+<sup>4</sup> Kann eine Anforderung nach Artikel 74, 75 oder 75*a* oder nach Anhang 6 aufgrund einer behördlichen Anordnung oder einer befristeten schriftlichen Therapieanordnung eines Tierarztes oder einer Tierärztin nicht eingehalten werden, so werden die Beiträge nicht gekürzt.
 
-<sup>3</sup> Der Beitrag für eine Tierkategorie wird ausgerichtet, wenn alle zu ihr gehörenden Tiere nach den entsprechenden Anforderungen der Artikel 74 und 75 sowie von Anhang 6 gehalten werden.
-
-<sup>4</sup> Kann eine Anforderung nach Artikel 74 oder 75 oder nach Anhang 6 aufgrund eines behördlichen Erlasses oder einer befristeten schriftlichen Therapieanordnung eines Tierarztes oder einer Tierärztin nicht eingehalten werden, so werden die Beiträge nicht gekürzt.
-
-<sup>5</sup> Kann ein Bewirtschafter oder eine Bewirtschafterin bei einer neu für einen Tierwohlbeitrag angemeldeten Tierkategorie die Anforderungen am 1. Januar des Beitragsjahres nicht erfüllen, so richtet der Kanton auf Gesuch hin 50 Prozent der Beiträge aus, wenn der Bewirtschafter oder die Bewirtschafterin die Anforderungen spätestens ab dem 1. Juli einhält.
+<sup>5</sup> Kann ein Bewirtschafter oder eine Bewirtschafterin bei einer neu für einen Tierwohlbeitrag angemeldeten Tierkategorie die Anforderungen am 1. Januar des Beitragsjahres nicht erfüllen, so richtet der Kanton auf Gesuch hin 50 Prozent der Beiträge aus, wenn der Bewirtschafter oder die Bewirtschafterin die Anforderungen spätestens ab dem 1. Juli erfüllt.
 
 ###### Art. 73 Tierkategorien
 
@@ -954,7 +1256,7 @@ Für die Tierwohlbeiträge gelten folgende Tierkategorien:
   - 7. männliche Tiere, über 365–730 Tage alt,
   - 8. männliche Tiere, über 160–365 Tage alt,
   - 9. männliche Tiere, bis 160 Tage alt;
-- b.[^93]
+- b.[^130]
   Tierkategorien der Pferdegattung:
   - 1. weibliche und kastrierte männliche Tiere, über 900 Tage alt,
   - 2. Hengste, über 900 Tage alt,
@@ -967,7 +1269,7 @@ Für die Tierwohlbeiträge gelten folgende Tierkategorien:
   Tierkategorien der Schafgattung:
   - 1. weibliche Tiere, über ein Jahr alt,
   - 2. männliche Tiere, über ein Jahr alt,
-  - 3.[^94] …
+  - 3.[^131] …
 - e.
   Tierkategorien der Schweinegattung:
   - 1. Zuchteber, über halbjährig,
@@ -986,12 +1288,12 @@ Für die Tierwohlbeiträge gelten folgende Tierkategorien:
   - 3. Junghennen, Junghähne und Küken für die Eierproduktion,
   - 4. Mastpoulets,
   - 5. Trute;
-- h.[^95]
+- h.[^132]
   Wildtiere:
   - 1. Hirsche,
   - 2. Bisons.
 
-###### Art. 74[^96] BTS-Beitrag
+###### Art. 74[^133] BTS-Beitrag
 
 <sup>1</sup>
 
@@ -1005,21 +1307,29 @@ Als besonders tierfreundliche Stallhaltungssysteme gelten ganz oder teilweise ge
 
 <sup>3</sup> Für die Tierkategorie nach Artikel 73 Buchstabe g Ziffer 4 wird der BTS-Beitrag nur ausgerichtet, wenn alle Tiere während mindestens 30 Tagen gemästet werden.
 
-###### Art. 75[^97] RAUS-Beitrag
+###### Art. 75[^134] RAUS-Beitrag
 
-<sup>1</sup> Als regelmässiger Auslauf ins Freie gilt der Zugang nach den spezifischen Regeln nach Anhang 6 zu einem Bereich unter freiem Himmel.
+<sup>1</sup> Als regelmässiger Auslauf ins Freie gilt der Zugang nach den spezifischen Regeln nach Anhang 6 Buchstabe B zu einem Bereich unter freiem Himmel.
 
-<sup>2</sup> Der RAUS-Beitrag wird ausgerichtet für die Tierkategorien nach Artikel 73 Buchstaben a–e sowie Buchstaben g und h.
+<sup>2</sup> Der RAUS-Beitrag wird ausgerichtet für die Tierkategorien nach Artikel 73 Buchstaben a–e, g und h.
 
-<sup>2bis</sup> Für die Tierkategorien nach Artikel 73 Buchstabe a Ziffern 4–9 wird ein Zusatzbeitrag ausgerichtet, wenn allen Tieren der betreffenden Kategorie der Auslauf ausschliesslich nach Anhang 6 Buchstabe B Ziffer 2.1 gewährt wird.[^98]
-
-<sup>3</sup> Die Tiere der Kategorien nach Artikel 73 Buchstaben a–d und h müssen an den Tagen, an denen ihnen nach Anhang 6 Auslauf auf einer Weide zu gewähren ist, einen wesentlichen Anteil ihres Tagesbedarfs an Trockensubstanz durch Weidefutter decken können.
+<sup>3</sup> Die Tiere der Kategorien nach Artikel 73 Buchstaben b–d und h müssen an den Tagen, an denen ihnen nach Anhang 6 Buchstabe B Auslauf auf einer Weide zu gewähren ist, einen wesentlichen Anteil ihres Tagesbedarfs an Trockensubstanz durch Weidefutter decken können.
 
 <sup>4</sup> Für die Tierkategorie nach Artikel 73 Buchstabe g Ziffer 4 wird der RAUS-Beitrag nur ausgerichtet, wenn alle Tiere während mindestens 56 Tagen gemästet werden.
 
+###### Art. 75a[^135] Weidebeitrag
+
+<sup>1</sup> Als besonders hoher Auslauf- und Weideanteil gilt der Zugang nach den spezifischen Regeln nach Anhang 6 Buchstabe C zu einem Bereich unter freiem Himmel.
+
+<sup>2</sup> Der Weidebeitrag wird ausgerichtet für die Tierkategorien nach Artikel 73 Buchstabe a.
+
+<sup>3</sup> Die Tiere müssen an den Tagen, an denen ihnen nach Anhang 6 Buchstabe C Ziffer 2.1 Buchstabe a Auslauf auf einer Weide zu gewähren ist, einen besonders hohen Anteil ihres Tagesbedarfs an Trockensubstanz durch Weidefutter decken können.
+
+<sup>4</sup> Der Beitrag wird nur ausgerichtet, wenn den Tieren aller Tierkategorien nach Artikel 73 Buchstabe a, für die kein Weidebeitrag ausgerichtet wird, Auslauf nach Artikel 75 Absatz 1 gewährt wird.
+
 ###### Art. 76 Kantonale Sonderzulassungen
 
-<sup>1</sup> Die Kantone erteilen einzelbetriebliche Sonderzulassungen nach Anhang 6 Buchstabe A Ziffer 7.10 sowie Buchstabe B Ziffern 1.7 und 2.6 schriftlich.[^99]
+<sup>1</sup> Die Kantone erteilen einzelbetriebliche Sonderzulassungen nach Anhang 6 Buchstabe A Ziffer 7.10 sowie Buchstabe B Ziffern 1.7 und 2.6 schriftlich.[^136]
 
 <sup>2</sup> Die einzelbetrieblichen Sonderzulassungen werden für höchstens fünf Jahre erteilt.
 
@@ -1035,97 +1345,21 @@ Sie enthalten:
 
 <sup>5</sup> Er führt eine Liste der von ihm erteilten Sonderzulassungen.
 
-###### Art. 76a[^100] Projekte zur Weiterentwicklung der Bestimmungen für die Tierwohlbeiträge
+###### Art. 76a[^137] Projekte zur Weiterentwicklung der Bestimmungen für die Tierwohlbeiträge
 
 <sup>1</sup> Im Rahmen von Projekten, mit denen im Hinblick auf die Weiterentwicklung der Bestimmungen für die Tierwohlbeiträge alternative Regelungen getestet werden, kann von einzelnen Anforderungen der Artikel 74 und 75 und nach Anhang 6 abgewichen werden, sofern die Regelungen in Bezug auf das Tierwohl mindestens gleichwertig sind und das Projekt wissenschaftlich begleitet wird.
 
 <sup>2</sup> Die Abweichungen bedürfen der Bewilligung des BLW.
 
-## 6. Kapitel: Ressourceneffizienzbeiträge
+### 9. Abschnitt: Beitrag für die längere Nutzungsdauer von Kühen[^138]
 
-### 1. Abschnitt: Beitrag für emissionsmindernde Ausbringverfahren
+###### Art. 77[^139]
 
-###### Art. 77 Beitrag
+###### Art. 78–81[^140]
 
-<sup>1</sup> Der Beitrag für die emissionsmindernde Ausbringung von flüssigen Hof- und Recyclingdüngern wird pro Hektare und Gabe ausgerichtet.
+## 6. Kapitel: Ressourceneffizienzbeiträge[^141]
 
-<sup>2</sup>
-
-Als emissionsmindernde Ausbringverfahren gelten:
-
-- a. der Einsatz eines Schleppschlauchs;
-- b. der Einsatz eines Schleppschuhs;
-- c. Gülledrill;
-- d. tiefe Gülleinjektion.
-
-<sup>3</sup> Die Beiträge werden bis 2021 ausgerichtet.[^101]
-
-###### Art. 78 Voraussetzungen und Auflagen
-
-<sup>1</sup> Pro Fläche berechtigen maximal vier Güllegaben pro Jahr zu Beiträgen. Berücksichtigt wird der Zeitraum vom 1. September des Vorjahres bis zum 31. August des Beitragsjahres.
-
-<sup>2</sup> Für Güllegaben zwischen dem 15. November und dem 15. Februar werden keine Beiträge gewährt.
-
-<sup>3</sup> Pro Hektare und Gabe mit emissionsmindernden Ausbringverfahren ausgebrachte flüssige Hof- und Recyclingdünger werden 3 kg verfügbarer Stickstoff in der «Suisse-Bilanz» angerechnet. Massgebend für die Anrechnung ist die Flächenanmeldung des entsprechenden Beitragsjahres sowie die «Wegleitung Suisse-Bilanz»[^102] des BLW. Anwendbar sind die Versionen der Wegleitung mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will.[^103]
-
-<sup>4</sup>
-
-Der Bewirtschafter oder die Bewirtschafterin verpflichtet sich, pro Fläche folgende Aufzeichnungen zu führen:[^104]
-
-- a. Datum der Ausbringung;
-- b. gedüngte Fläche;
-- c.[^105] …
-
-<sup>5</sup> Der Kanton bestimmt, in welcher Form die Aufzeichnungen geliefert werden müssen.
-
-### 2. Abschnitt: Beitrag für schonende Bodenbearbeitung
-
-###### Art. 79 Beitrag
-
-<sup>1</sup> Der Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche wird pro Hektare ausgerichtet.
-
-<sup>2</sup>
-
-Als schonende Bodenbearbeitung gelten die:
-
-- a. Direktsaat, wenn höchstens 25 Prozent der Bodenoberfläche während der Saat bewegt werden;
-- b. Streifenfrässaat und Strip-Till (Streifensaat), wenn höchstens 50 Prozent der Bodenoberfläche vor oder während der Saat bearbeitet werden;
-- c.[^106] Mulchsaat, wenn eine pfluglose Bearbeitung des Bodens erfolgt.
-
-<sup>3</sup>
-
-Keine Beiträge werden ausgerichtet für das Anlegen von:
-
-- a. Kunstwiesen mit Mulchsaat;
-- b. Gründüngungen und Zwischenkulturen;
-- c. Weizen oder Triticale nach Mais.
-
-<sup>4</sup> Die Beiträge werden bis 2022 ausgerichtet.[^107]
-
-###### Art. 80 Voraussetzungen und Auflagen
-
-<sup>1</sup> Zur Verminderung von Risiken durch Krankheiten, Unkräuter und Schädlinge sind vorsorgliche Massnahmen wie angepasste Fruchtfolgen, geeignete Sorten und das Mulchen von Ernterückständen auf dem Feld zu treffen.
-
-<sup>2</sup> Von der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Hauptkultur nach Artikel 79 darf der Pflug nicht eingesetzt werden und der Glyphosateinsatz darf 1,5 kg Wirkstoff pro Hektare nicht überschreiten. Wird der Zusatzbeitrag nach Artikel 81 beantragt, so darf für die Saatbeetbereitung der Mulchsaat ein Pflug zur Unkrautregulierung eingesetzt werden, sofern die Bearbeitungstiefe von 10 cm nicht überschritten wird.[^108]
-
-<sup>3</sup>
-
-Der Bewirtschafter oder die Bewirtschafterin verpflichtet sich, pro Fläche folgende Aufzeichnungen zu führen:[^109]
-
-- a. Art der schonenden Bodenbearbeitung;
-- b.[^110] Hauptkultur und vorangehende Hauptkultur;
-- c.[^111] …
-- d. Herbizideinsatz;
-- e. Fläche;
-- f.[^112] …
-
-<sup>4</sup> Der Kanton bestimmt, in welcher Form die Aufzeichnungen geliefert werden müssen.
-
-###### Art. 81 Zusatzbeitrag für den Verzicht auf Herbizid
-
-Für Flächen, für die ein Beitrag nach den Artikeln 79 und 80 ausgerichtet wird, wird ein Zusatzbeitrag pro Hektare und Jahr bezahlt, sofern ab der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Hauptkultur auf den Einsatz von Herbiziden verzichtet wird.
-
-### 3. Abschnitt: Beitrag für den Einsatz von präziser Applikationstechnik
+### 1. Abschnitt:[^142] Beitrag für den Einsatz von präziser Applikationstechnik
 
 ###### Art. 82
 
@@ -1135,7 +1369,7 @@ Für Flächen, für die ein Beitrag nach den Artikeln 79 und 80 ausgerichtet wir
 
 Als präzise Applikationstechnik gelten:
 
-- a.[^113] die Unterblattspritztechnik;
+- a.[^143] die Unterblattspritztechnik;
 - b. driftreduzierende Spritzgeräte in Dauerkulturen.
 
 <sup>3</sup> Als Unterblattspritztechnik gilt eine Zusatzvorrichtung für konventionelle Pflanzenschutzgeräte, die es erlaubt, dass mindestens 50 Prozent der Düsen für die Behandlung der unteren Pflanzenteile sowie der Blattunterseiten eingesetzt werden.
@@ -1144,119 +1378,41 @@ Als präzise Applikationstechnik gelten:
 
 Als driftreduzierende Spritzgeräte gelten:
 
-- a.[^114] Spritzgebläse mit horizontaler Luftstromlenkung;
+- a.[^144] Spritzgebläse mit horizontaler Luftstromlenkung;
 - b. Spritzgebläse mit Vegetationsdetektor und horizontaler Luftstromlenkung;
 - c. Tunnelrecyclingsprühgerät.
 
 <sup>5</sup> Driftreduzierende Spritzgeräte sind so konzipiert oder ausgerüstet, dass auch ohne den Einsatz von driftreduzierenden Düsen mindestens 50 Prozent der Drift reduziert wird.
 
-<sup>6</sup> Die Beiträge werden bis 2022 ausgerichtet.[^115]
+<sup>6</sup> Die Beiträge werden bis 2024 ausgerichtet.[^145]
 
-### 4. Abschnitt:[^116] Beitrag für die Ausrüstung von Spritzen mit einem Spülsystem mit separatem Spülwasserkreislauf zur Reinigung von Geräten für das Ausbringen von Pflanzenschutzmitteln
+###### Art 82a[^146]
 
-###### Art 82a
-
-<sup>1</sup>
-
-Für die Ausrüstung von vorhandenen und neu angeschafften Feld- und Gebläsespritzen mit einem Spülsystem mit separatem Spülwasserkreislauf wird ein einmaliger Beitrag pro Spritze ausgerichtet, sofern:
-
-- a. das Spülsystem den Spritzbrühetank inwendig mittels einer zusätzlichen Pumpe und Reinigungsdüsen spült;
-- b. von Beginn bis Ende des Spülvorgangs keine manuelle Einstellung getätigt wird und der Spülvorgang selbstständig erfolgt.
-
-<sup>2</sup> Die Beiträge werden bis 2022 ausgerichtet.
-
-### 5. Abschnitt:<sup>[^117]</sup> Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen
+### 2. Abschnitt:<sup>[^147]</sup> Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen[^148]
 
 ###### Art. 82b Beitrag
 
-<sup>1</sup> Der Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen wird pro GVE nach Ziffer 7 des Anhangs der LBV[^118] ausgerichtet.
+<sup>1</sup> Der Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen wird pro GVE nach Ziffer 7 des Anhangs der LBV[^149] ausgerichtet.
 
-<sup>2</sup> Die Beiträge werden bis 2022 ausgerichtet.[^119]
+<sup>2</sup> Die Beiträge werden bis 2026 ausgerichtet.[^150]
 
-###### Art. 82c Voraussetzungen und Auflagen
+###### Art. 82c[^151] Voraussetzungen und Auflagen
 
-<sup>1</sup> Die Futterration muss einen an den Bedarf der Tiere angepassten Nährwert aufweisen. Die gesamte Futterration aller auf dem Betrieb gehaltenen Schweine darf den durchschnittlichen Rohproteingehalt von 11 Gramm pro Megajoule verdauliche Energie Schwein (g/MJ VES) nicht überschreiten. Bei Biobetrieben darf ein durchschnittlicher Rohproteingehalt von 12,8 g/MJ VES nicht überschritten werden.[^120]
+<sup>1</sup> Die Futterration muss einen an den Bedarf der Tiere angepassten Nährwert aufweisen. Die gesamten Futterrationen aller auf dem Betrieb gehaltenen Schweine dürfen den nach Anhang 6*a* Ziffern 2 und 3 festgelegten betriebsspezifischen Grenzwert an Rohprotein in Gramm pro Megajoule verdauliche Energie Schwein (g/MJ VES) nicht überschreiten.
 
-<sup>2</sup> Der Bewirtschafter oder die Bewirtschafterin verpflichtet sich, die Aufzeichnungen gemäss den Weisungen zur Berücksichtigung von nährstoffreduziertem Futter in der Suisse-Bilanz zu führen. Anwendbar sind die Versionen der «Wegleitung Suisse-Bilanz»[^121] mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will.[^122]
+<sup>2</sup> In der Schweinemast müssen während der Mastdauer mindestens zwei Futterrationen mit unterschiedlichem Gehalt an Rohprotein in g/MJ VES eingesetzt werden. Die in der Endmastphase eingesetzte Futterration muss, bezogen auf die Trockensubstanz, mindestens 30 Prozent der während der Mastdauer eingesetzten Futtermittel ausmachen.
 
-### 6. Abschnitt:<sup>[^123]</sup> Beitrag für die Reduktion von Pflanzenschutzmitteln im Obstbau, im Rebbau und im Zuckerrübenanbau
+<sup>3</sup> Der zur Berechnung des Grenzwerts massgebende Bestand an Schweinen wird nach Anhang 6*a* Ziffer 1 ermittelt.
 
-###### Art. 82d Beitrag
+<sup>4</sup> Die Aufzeichnungen zu Fütterung und Futtermitteln und die Überprüfung der Einhaltung des Grenzwerts richten sich nach Anhang 6*a* Ziffern 4 und 5.
 
-<sup>1</sup>
+###### Art. 82d–82g<sup>[^152]</sup>
 
-Der Beitrag für die Reduktion von Pflanzenschutzmitteln wird pro Hektare ausgerichtet:
+### 6a. Kapitel:[^153] Koordination mit Ressourcenprogrammen nach den Artikeln 77a und 77b LwG
 
-- a. im Obstbau für Obstanlagen nach Artikel 22 Absatz 2 LBV[^124];
-- b. im Rebbau;
-- c. im Zuckerrübenanbau.
+###### Art. 82h
 
-<sup>2</sup> Kein Beitrag für reduzierten Herbizideinsatz nach Anhang 6*a* Ziffern 1.1, 2.1 und 3.1 wird gewährt für Flächen, für die der Beitrag für biologische Landwirtschaft nach Artikel 66 ausgerichtet wird.
-
-<sup>3</sup>
-
-Der Beitrag für die Reduktion von Pflanzenschutzmitteln im Rebbau wird ausgerichtet für:
-
-- a. den vollständigen Herbizidverzicht nach Anhang 6*a* Ziffer 2.1 Buchstabe b;
-- b. die Kombination zweier Massnahmen nach Anhang 6*a* Ziffer 2.
-
-<sup>4</sup> Die Beiträge werden bis 2022 ausgerichtet.[^125]
-
-###### Art. 82e Voraussetzungen und Auflagen
-
-<sup>1</sup> Auf den angemeldeten Flächen dürfen keine Herbizide, Insektizide und Akarizide mit besonderem Risikopotenzial eingesetzt werden, die im Aktionsplan Pflanzenschutzmittel vom 6. September 2017[^126] aufgeführt sind. Zusätzlich ist der Einsatz von Chloridazon nicht zugelassen.
-
-<sup>2</sup> Auf allen angemeldeten Flächen einer Kultur muss dieselbe Massnahme nach Anhang 6*a* oder dieselbe Kombination solcher Massnahmen umgesetzt werden.
-
-<sup>3</sup> Bewirtschafter und Bewirtschafterinnen, die sich für den Beitrag nach Artikel 82*d* für den Zuckerrübenanbau anmelden, können sich nicht gleichzeitig für den Beitrag für Herbizidverzicht nach Artikel 81 anmelden.
-
-<sup>4</sup>
-
-Der Bewirtschafter oder die Bewirtschafterin muss pro angemeldete Fläche folgende Aufzeichnungen führen:
-
-- a. eingesetzte Pflanzenschutzmittel mit Angabe der Menge;
-- b. Datum der Behandlung.
-
-<sup>5</sup> Der Kanton bestimmt, in welcher Form die Aufzeichnungen geliefert werden müssen.
-
-### 7. Abschnitt:<sup>[^127]</sup> Beitrag für die Reduktion von Herbiziden auf der offenen Ackerfläche
-
-###### Art. 82f Beitrag
-
-<sup>1</sup> Der Beitrag für die Reduktion von Herbiziden auf der offenen Ackerfläche wird pro Hektare ausgerichtet für den Vollverzicht oder den Teilverzicht auf Herbizide ab der Saat oder der Pflanzung bis zur Ernte der zu Beiträgen berechtigenden Hauptkultur.
-
-<sup>2</sup>
-
-Kein Beitrag wird gewährt für:
-
-- a. Biodiversitätsförderflächen;
-- b. Flächen mit Zuckerrüben als Hauptkultur;
-- c. Flächen, für die der Beitrag für biologische Landwirtschaft nach Artikel 66 ausgerichtet wird.
-
-<sup>3</sup> Die Beiträge werden bis 2022 ausgerichtet.[^128]
-
-###### Art. 82g Voraussetzungen und Auflagen
-
-<sup>1</sup> Beim Vollverzicht auf Herbizide dürfen auf 100 Prozent der Fläche keine Herbizide eingesetzt werden.
-
-<sup>2</sup> Beim Teilverzicht auf Herbizide dürfen zwischen den Reihen keine Herbizide eingesetzt werden. Die Bandbehandlung darf auf maximal 50 Prozent der Fläche der Parzelle oder der Kultur erfolgen und muss in den Reihen ausgebracht werden.
-
-<sup>3</sup> Der Einsatz von Napropamide ist verboten.
-
-<sup>4</sup>
-
-Der Bewirtschafter oder die Bewirtschafterin muss pro angemeldete Fläche folgende Aufzeichnungen führen:
-
-- a. eingesetzte Pflanzenschutzmittel mit Angabe der Menge;
-- b. Datum der Behandlung.
-
-<sup>5</sup> Der Kanton bestimmt, in welcher Form die Aufzeichnungen vorgenommen werden müssen.
-
-### 8. Abschnitt:[^129] Koordination mit Ressourcenprogrammen nach den Artikeln 77a und 77b LwG
-
-###### Art. 82h[^130]
-
-Solange ein Bewirtschafter oder eine Bewirtschafterin Beiträge im Rahmen eines Ressourcenprogrammes nach den Artikeln 77*a* und 77*b* LwG erhält, werden für dieselbe Massnahme keine Ressourceneffizienzbeiträge ausgerichtet.
+Solange ein Bewirtschafter oder eine Bewirtschafterin Beiträge im Rahmen eines Ressourcenprogramms nach den Artikeln 77*a* und 77*b* LwG erhält, werden für dieselbe Massnahme keine Produktionssystem- und keine Ressourceneffizienzbeiträge ausgerichtet.
 
 ## 7. Kapitel: Beitragsansätze und beitragsberechtigte Bewirtschafter und Bewirtschafterinnen
 
@@ -1292,7 +1448,7 @@ Der Übergangsbeitrag berechnet sich nach dem für den Betrieb festgelegten Basi
 
 ###### Art. 87 Faktor
 
-<sup>1</sup> Der Faktor berechnet sich aufgrund der Summe der Basiswerte aller Betriebe und der für die Direktzahlung zur Verfügung stehenden Mittel abzüglich der Ausgaben für die Beiträge nach den Artikeln 71–76, 77*a* und 77*b* LwG und nach Artikel 62*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^131].
+<sup>1</sup> Der Faktor berechnet sich aufgrund der Summe der Basiswerte aller Betriebe und der für die Direktzahlung zur Verfügung stehenden Mittel abzüglich der Ausgaben für die Beiträge nach den Artikeln 71–76, 77*a* und 77*b* LwG und nach Artikel 62*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^154].
 
 <sup>2</sup> Das BLW legt den Faktor fest.
 
@@ -1330,13 +1486,13 @@ Reduzieren sich bei einem Betrieb die SAK um 50 oder mehr Prozent, so wird der �
 
 ###### Art. 94 Begrenzung des Übergangsbeitrags aufgrund des massgebenden Einkommens
 
-<sup>1</sup> Der Übergangsbeitrag wird ab einem massgebenden Einkommen von 80 000 Franken gekürzt. Massgebend ist das steuerbare Einkommen nach dem Bundesgesetz vom 14. Dezember 1990[^132] über die direkte Bundessteuer, vermindert um 50 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.
+<sup>1</sup> Der Übergangsbeitrag wird ab einem massgebenden Einkommen von 80 000 Franken gekürzt. Massgebend ist das steuerbare Einkommen nach dem Bundesgesetz vom 14. Dezember 1990[^155] über die direkte Bundessteuer, vermindert um 50 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.
 
 <sup>2</sup> Die Kürzung beträgt 20 Prozent der Differenz zwischen dem massgebenden Einkommen des Bewirtschafters oder der Bewirtschafterin und dem Betrag von 80 000 Franken.
 
 <sup>3</sup> Ist eine Personengesellschaft beitragsberechtigt, so erfolgt die Kürzung anteilsmässig nach den einzelnen Mitbewirtschaftern oder Mitbewirtschafterinnen.
 
-<sup>4</sup> Keine Kürzung erfolgt bei Bewirtschaftern und Bewirtschafterinnen nach Artikel 4 Absätze 5 und 6.[^133]
+<sup>4</sup> Keine Kürzung erfolgt bei Bewirtschaftern und Bewirtschafterinnen nach Artikel 4 Absätze 5 und 6.[^156]
 
 ###### Art. 95 Begrenzung des Übergangsbeitrags aufgrund des massgebenden Vermögens
 
@@ -1360,16 +1516,16 @@ Massgebend sind die Werte der letzten zwei Steuerjahre, die bis zum Ende des Bei
 
 <sup>1</sup>
 
-Der Bewirtschafter oder die Bewirtschafterin muss für die koordinierte Planung der Kontrollen nach der Kontrollkoordinationsverordnung vom 31. Oktober 2018[^134] (VKKL) bis spätestens am 31. August vor dem Beitragsjahr bei der vom Wohnsitzkanton oder, bei juristischen Personen, bei der vom Sitzkanton bezeichneten Behörde die Anmeldung einreichen für:[^135]
+Der Bewirtschafter oder die Bewirtschafterin muss für die koordinierte Planung der Kontrollen nach der Kontrollkoordinationsverordnung vom 31. Oktober 2018[^157] (VKKL) bis spätestens am 31. August vor dem Beitragsjahr bei der vom Wohnsitzkanton oder, bei juristischen Personen, bei der vom Sitzkanton bezeichneten Behörde die Anmeldung einreichen für:[^158]
 
 - a. den ÖLN;
 - b. die Biodiversitätsbeiträge;
 - c. die Produktionssystembeiträge;
 - d. die Ressourceneffizienzbeiträge.
 
-<sup>2</sup> Mit der Anmeldung muss der Bewirtschafter oder die Bewirtschafterin eine Kontrollstelle nach Artikel 7 VKKL für die Kontrolle des ÖLN bestimmen.[^136]
+<sup>2</sup> Mit der Anmeldung muss der Bewirtschafter oder die Bewirtschafterin eine Kontrollstelle nach Artikel 7 VKKL für die Kontrolle des ÖLN bestimmen.[^159]
 
-<sup>3</sup> Die Kantone können für die Anmeldungen nach Absatz 1 spätere Anmeldetermine festlegen, wenn die koordinierte Planung der Kontrollen weiterhin sichergestellt ist und die Frist für die Datenübermittlung nach Artikel 4 Absatz 1 Buchstabe c der Verordnung vom 23. Oktober 2013[^137] über Informationssysteme im Bereich der Landwirtschaft (ISLV) eingehalten wird.[^138]
+<sup>3</sup> Die Kantone können für die Anmeldungen nach Absatz 1 spätere Anmeldetermine festlegen, wenn die koordinierte Planung der Kontrollen weiterhin sichergestellt ist und die Frist für die Datenübermittlung nach Artikel 4 Absatz 1 Buchstabe c der Verordnung vom 23. Oktober 2013[^160] über Informationssysteme im Bereich der Landwirtschaft (ISLV) eingehalten wird.[^161]
 
 ###### Art. 98 Gesuch
 
@@ -1379,19 +1535,21 @@ Der Bewirtschafter oder die Bewirtschafterin muss für die koordinierte Planung 
 
 Das Gesuch muss bei der vom Wohnsitzkanton oder, bei juristischen Personen, bei der vom Sitzkanton bezeichneten Behörde eingereicht werden durch:
 
-- a. den Bewirtschafter oder die Bewirtschafterin eines Betriebs nach Artikel 6 LBV[^139] oder einer Betriebsgemeinschaft nach Artikel 10 LBV, der oder die den Betrieb am 31. Januar bewirtschaftet;
+- a. den Bewirtschafter oder die Bewirtschafterin eines Betriebs nach Artikel 6 LBV[^162] oder einer Betriebsgemeinschaft nach Artikel 10 LBV, der oder die den Betrieb am 31. Januar bewirtschaftet;
 - b. den Bewirtschafter oder die Bewirtschafterin eines Sömmerungs- oder Gemeinschaftsweidebetriebs, der oder die den Betrieb am 25. Juli bewirtschaftet.
+
+<sup>2bis</sup> Liegt der Betrieb, der Sömmerungsbetrieb oder der Gemeinschaftsweidebetrieb nicht im Wohnsitzkanton oder Sitzkanton des Bewirtschafters oder der Bewirtschafterin, so können die betreffenden Kantone vereinbaren, dass das Gesuch beim Standortkanton des Betriebszentrums, des Sömmerungsbetriebs oder des Gemeinschaftsweidebetriebs einzureichen ist. Der Standortkanton muss den gesamten Vollzug übernehmen.[^163]
 
 <sup>3</sup>
 
 Das Gesuch muss insbesondere folgende Angaben enthalten:
 
 - a. die Direktzahlungsarten nach Artikel 2, für die Beiträge beantragt werden;
-- b.[^140] die voraussichtlichen Betriebs- und Strukturdaten am 1. Mai gemäss der ISLV;
+- b.[^164] die voraussichtlichen Betriebs- und Strukturdaten am 1. Mai gemäss der ISLV;
 - c. die auf einer Karte eingezeichneten Biodiversitätsförderflächen, mit Ausnahme der Hochstamm-Feldobstbäume und der einheimischen standortgerechten Einzelbäumen und Alleen; die Kantone können eine Erfassung über das geografische Informationssystem verlangen;
 - d.
   bei Beiträgen im Sömmerungsgebiet:
-  - 1.[^141] die Kategorie und die Anzahl der gesömmerten Tiere, mit Ausnahme der Tiere der Rindergattung und Wasserbüffel sowie der Tiere der Pferdegattung,
+  - 1.[^165] die Kategorie und die Anzahl der gesömmerten Tiere, mit Ausnahme der Tiere der Rindergattung und Wasserbüffel sowie der Tiere der Pferdegattung,
   - 2. das Auffuhrdatum,
   - 3. das voraussichtliche Abfahrtsdatum,
   - 4. Veränderungen bei der nutzbaren Weidefläche,
@@ -1409,32 +1567,36 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 Der Kanton bestimmt:
 
 - a. ob das Gesuch in Papierform oder elektronisch einzureichen ist;
-- b.[^142] ob Gesuche, die elektronisch eingereicht werden, mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^143] über die elektronische Signatur versehen werden können.
+- b.[^166] ob Gesuche, die elektronisch eingereicht werden, mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^167] über die elektronische Signatur versehen werden können.
 
-###### Art. 99[^144] Gesuchstermine und Fristen
+###### Art. 99[^168] Gesuchstermine und Fristen
 
-<sup>1</sup> Das Gesuch für Direktzahlungen, mit Ausnahme der Beiträge im Sömmerungsgebiet und der Beiträge nach den Artikeln 82 und 82*a*, ist bei der vom zuständigen Kanton bezeichneten Behörde zwischen dem 15. Januar und dem 15. März einzureichen. Der Kanton kann die Frist bei Anpassungen der Informatiksysteme oder in anderen besonderen Situationen bis zum 1. Mai verlängern.
+<sup>1</sup> Das Gesuch für Direktzahlungen, mit Ausnahme der Beiträge im Sömmerungsgebiet und der Beiträge nach Artikel 82, ist bei der vom zuständigen Kanton bezeichneten Behörde zwischen dem 15. Januar und dem 15. März einzureichen. Der Kanton kann die Frist bei Anpassungen der Informatiksysteme oder in anderen besonderen Situationen bis zum 1. Mai verlängern.[^169]
 
 <sup>2</sup> Das Gesuch für Beiträge im Sömmerungsgebiet ist bei der vom zuständigen Kanton bezeichneten Behörde zwischen dem 1. August und dem 30. September einzureichen.
 
 <sup>3</sup> Der Kanton kann innerhalb der Fristen nach den Absätzen 1 und 2 einen Gesuchstermin festlegen.
 
-<sup>4</sup> Für Gesuche um Beiträge nach den Artikeln 82 und 82*a* legt er einen Termin fest.
+<sup>4</sup> Für Gesuche um Beiträge nach Artikel 82 legt er einen Termin fest.[^170]
 
-<sup>5</sup> Bei Gesuchen für Beiträge nach Artikel 2 Buchstabe f Ziffern 1, 2, 6 und 7 kann er zusätzlich einen Termin für die Meldung der betreffenden Flächen festlegen. Er muss sicherstellen, dass die Durchführung der Kontrollen gewährleistet ist.[^145]
+<sup>5</sup> …[^171]
 
-###### Art. 100 Änderungen des Gesuchs[^146]
+###### Art. 100 Änderungen des Gesuchs[^172]
 
 <sup>1</sup> Der Bewirtschafter oder die Bewirtschafterin hat der vom zuständigen Kanton bezeichneten Behörde schriftlich zu melden, wenn sich nach der Gesuchseinreichung herausstellt, dass die Angaben im Gesuch geändert werden müssen. Die Meldung hat vor den Anpassungen der Bewirtschaftung zu erfolgen.
 
-<sup>2</sup> Nachträgliche Veränderungen der Tierbestände, der Flächen, der Anzahl Bäume und der Hauptkulturen sowie Bewirtschafterwechsel sind bis zum 1. Mai zu melden.[^147]
+<sup>2</sup> Nachträgliche Veränderungen der Tierbestände, der Flächen, der Anzahl Bäume und der Hauptkulturen sowie Bewirtschafterwechsel sind bis zum 1. Mai zu melden.[^173]
 
 <sup>3</sup>
 
 Kann der Bewirtschafter oder die Bewirtschafterin die Anforderungen für Direktzahlungsarten, die er oder sie im Gesuch beantragt hat, nicht erfüllen, so hat er oder sie dies umgehend der zuständigen kantonalen Stelle zu melden. Die Meldung wird berücksichtigt, wenn sie spätestens erfolgt:
 
 - a. am Tag vor Erhalt der Ankündigung einer Kontrolle;
-- b. am Tag vor der Kontrolle bei unangekündigten Kontrollen.[^148]
+- b. am Tag vor der Kontrolle bei unangekündigten Kontrollen.[^174]
+
+###### Art. 100a[^175] Abmeldung von Massnahmen mit einer bestimmten Verpflichtungsdauer
+
+Bei der Änderung von Beitragsansätzen für Massnahmen mit einer bestimmten Verpflichtungsdauer kann der Bewirtschafter oder die Bewirtschafterin bei der vom zuständigen Kanton bezeichneten Behörde bis zum 1. Mai des Beitragsjahres über das vom Kanton festgelegte Verfahren melden, dass er oder sie ab dem Jahr der Beitragssenkung auf die weitere Teilnahme verzichtet.
 
 ## 2. Kapitel: Nachweis und Kontrollen
 
@@ -1444,23 +1606,23 @@ Bewirtschafter und Bewirtschafterinnen, die ein Gesuch für bestimmte Direktzahl
 
 ###### Art. 102 Anforderungen an Kontrollen und Kontrollstellen
 
-<sup>1</sup> Sofern die Kontrollen und Kontrollstellen nicht in dieser Verordnung geregelt sind, gelten die Bestimmungen der VKKL[^149].
+<sup>1</sup> Sofern die Kontrollen und Kontrollstellen nicht in dieser Verordnung geregelt sind, gelten die Bestimmungen der VKKL[^176].
 
 <sup>2</sup> Tierschutzkontrollen im Rahmen des ÖLN sind nach den Bestimmungen der Tierschutzgesetzgebung durchzuführen.
 
-<sup>3</sup> und <sup>4 …</sup>[^150]
+<sup>3 und <sup>4 …</sup></sup> [^177]
 
 ###### Art. 103 Kontrollergebnisse
 
 <sup>1</sup> Bei der Betriebskontrolle festgestellte Mängel oder falsche Angaben muss die Kontrollperson dem Bewirtschafter oder der Bewirtschafterin unverzüglich mitteilen.
 
-<sup>2</sup> und <sup>3</sup> …[^151]
+<sup>2 und <sup>3</sup></sup> …[^178]
 
 <sup>4</sup> Die Kontrollstelle leitet die Kontrollergebnisse nach den Bestimmungen des Zusammenarbeitsvertrags nach Artikel 104 Absatz 3 weiter.
 
 <sup>5</sup> Die zuständige kantonale Vollzugsbehörde überprüft die Kontrolldaten auf Vollständigkeit und Qualität.
 
-<sup>6</sup> Sie sorgt dafür, dass die Kontrolldaten gemäss den Bestimmungen nach den Artikeln 6–9 ISLV[^152] im zentralen Informationssystem nach Artikel 165*d* LwG erfasst oder dahin übermittelt werden.[^153]
+<sup>6</sup> Sie sorgt dafür, dass die Kontrolldaten gemäss den Bestimmungen nach den Artikeln 6–9 ISLV[^179] im zentralen Informationssystem nach Artikel 165*d* LwG erfasst oder dahin übermittelt werden.[^180]
 
 ## 3. Kapitel: Zuständigkeiten
 
@@ -1470,21 +1632,21 @@ Bewirtschafter und Bewirtschafterinnen, die ein Gesuch für bestimmte Direktzahl
 
 <sup>2</sup> Für die Planung, Durchführung und Dokumentation der auf den Betrieben durchzuführenden Kontrollen nach dieser Verordnung ist derjenige Kanton verantwortlich, auf dessen Gebiet der Bewirtschafter oder die Bewirtschafterin den Wohnsitz oder eine juristische Person den Sitz hat.
 
-<sup>3</sup> Der Kanton kann die im Zusammenhang mit den Absätzen 1 und 2 erforderlichen Arbeiten delegieren. Die Vorgaben der VKKL[^154] sind einzuhalten. Der Kanton regelt die Abgeltung der delegierten Arbeiten.
+<sup>3</sup> Der Kanton kann die im Zusammenhang mit den Absätzen 1 und 2 erforderlichen Arbeiten delegieren. Die Vorgaben der VKKL[^181] sind einzuhalten. Der Kanton regelt die Abgeltung der delegierten Arbeiten.
 
 <sup>4</sup> Er kann Kontrollen über die Bewirtschaftung von Objekten in Vernetzungs- und Landschaftsqualitätsprojekten nicht an die Projektträgerschaft delegieren.
 
 <sup>5</sup> Er überwacht die Kontrolltätigkeit der Kontrollstellen in seinem Kantonsgebiet stichprobenmässig.
 
-<sup>6</sup> …[^155]
+<sup>6</sup> …[^182]
 
 ## 4. Kapitel: Verwaltungssanktionen
 
-###### Art. 105[^156] Kürzung und Verweigerung der Beiträge
+###### Art. 105[^183] Kürzung und Verweigerung der Beiträge
 
 <sup>1</sup> Die Kantone kürzen oder verweigern die Beiträge gemäss Anhang 8.
 
-<sup>2</sup> …[^157]
+<sup>2</sup> …[^184]
 
 ###### Art. 106 Höhere Gewalt
 
@@ -1512,15 +1674,32 @@ Als höhere Gewalt gelten insbesondere:
 
 <sup>2</sup> Können aufgrund seuchenpolizeilicher Vorschriften einzelne Anforderungen für Tierwohlbeiträge nicht erfüllt werden, so werden die Beiträge weder gekürzt noch verweigert.
 
+<sup>3</sup> Können aufgrund von angeordneten Massnahmen zur Verhinderung der Einschleppung und Verbreitung von Quarantäneorganismen und anderen besonders gefährlichen Schadorganismen gestützt auf die Pflanzengesundheitsverordnung vom 31. Oktober 2018[^185] Anforderungen des ÖLN sowie der Direktzahlungsarten nach Artikel 2 Buchstaben a Ziffer 6 und c–f nicht erfüllt werden, so werden die Beiträge weder gekürzt noch verweigert.[^186]
+
+###### Art. 107a[^187] Verzicht auf Anpassung des Sömmerungs-, Biodiversitäts- und Landschaftsqualitätsbeitrags bei vorzeitiger Abalpung aufgrund von Grossraubtieren
+
+<sup>1</sup>
+
+Werden Sömmerungs- und Gemeinschaftsweidebetriebe aufgrund einer Gefährdung der Nutztiere durch Grossraubtiere vorzeitig abgealpt, so kann der Kanton:
+
+- a. auf eine Anpassung des Sömmerungsbeitrags nach Artikel 49 Absatz 2 Buchstabe c verzichten;
+- b. den Biodiversitätsbeitrag nach Anhang 7 Ziffer 3.1.1 Ziffer 12 sowie den Landschaftsqualitätsbeitrag nach Anhang 7 Ziffer 4.1 Buchstabe b in der vollen Höhe der ausbezahlten Beiträge des Vorjahres ausrichten, auch wenn die Bestossung den Normalbesatz unterschreitet.
+
+<sup>2</sup> Nach der erstmaligen Bewilligung des Verzichts auf die Anpassung der Beiträge kann der Kanton in den nachfolgenden vier Jahren auf derselben Alp höchstens ein weiteres Mal auf die Anpassung der Beiträge verzichten.
+
+<sup>3</sup> Der Bewirtschafter oder die Bewirtschafterin hat das Gesuch auf Verzicht der Anpassung der Beiträge bei der vom zuständigen Kanton bezeichneten Behörde einzureichen. Diese berücksichtigt bei der Beurteilung der Gesuche die zumutbaren Schutzmassnahmen nach Artikel 10<sup>quinquies</sup> der Jagdverordnung vom 29. Februar 1988[^188] und bezieht die zuständigen kantonalen Fachpersonen für den Herdenschutz und die Jagd ein. Die Kantone regeln das Verfahren.
+
+<sup>4</sup> Die Kantone melden dem BLW jeweils Ende November die Gesuche für vorzeitige Abalpungen aufgrund von Grossraubtieren. Das BLW bestimmt Form und Inhalte der Meldung.
+
 ## 5. Kapitel: Festsetzung der Beiträge, Abrechnung und Auszahlung
 
 ###### Art. 108 Festsetzung der Beiträge
 
 <sup>1</sup> Der Kanton überprüft die Beitragsberechtigung und setzt die Beiträge aufgrund der erhobenen Daten fest.
 
-<sup>2</sup> Bei der Festsetzung der Beiträge berücksichtigt der Kanton zuerst die Reduktionen, die sich aufgrund der Begrenzung der Direktzahlungen pro SAK ergeben, und danach die Reduktionen, die sich aufgrund der Kürzungen nach Artikel 105 und aufgrund der Direktzahlungen der EU nach Artikel 54 ergeben.
+<sup>2</sup> …[^189]
 
-<sup>3</sup> Der Kanton berücksichtigt für Kürzungen nach Artikel 105 alle vom 1. Januar bis zum 31. Dezember festgestellten Mängel. Er kann die Kürzungen im folgenden Beitragsjahr vornehmen, wenn die Mängel nach dem 1. September festgestellt wurden.[^158]
+<sup>3</sup> Der Kanton berücksichtigt für Kürzungen nach Artikel 105 alle vom 1. Januar bis zum 31. Dezember festgestellten Mängel. Er kann die Kürzungen im folgenden Beitragsjahr vornehmen, wenn die Mängel nach dem 1. September festgestellt wurden.[^190]
 
 <sup>4</sup> Der Kanton erfasst die Angaben zu Betrieb, Bewirtschafter und Bewirtschafterinnen, Flächen und Tierbeständen zwischen dem 15. Januar und 28. Februar. Bei den Tierbeständen ist zusätzlich zum massgebenden Bestand der Bestand am 1. Januar zu erfassen. Die Kantone erfassen Änderungen bis zum 1. Mai.
 
@@ -1536,7 +1715,7 @@ Als höhere Gewalt gelten insbesondere:
 
 <sup>5</sup> Die Sömmerungsbeiträge, die Beiträge für artenreiche Grün- und Streueflächen im Sömmerungsgebiet und der Landschaftsqualitätsbeitrag im Sömmerungsgebiet können an die Alpkorporation oder Alpgenossenschaft ausbezahlt werden, wenn so eine wesentliche administrative Vereinfachung erreicht wird. Ist eine öffentlich-rechtliche Körperschaft, namentlich eine Gemeinde oder Bürgergemeinde, beitragsberechtigt, so muss diese den Tierhalter und den Tierhalterinnen mit den entsprechenden Sömmerungsrechten mindestens 80 Prozent des Beitrags auszahlen.
 
-###### Art. 109a[^159]
+###### Art. 109a[^191]
 
 ###### Art. 110 Überweisung der Beiträge an den Kanton
 
@@ -1575,7 +1754,7 @@ Zur Auszahlung der Akontozahlung kann der Kanton vom BLW einen Vorschuss in folg
 
 ###### Art. 113 Erfassung der Geodaten
 
-Die Kantone erfassen die Flächen und deren Nutzung sowie die übrigen notwendigen Objekte für die Berechnung der Direktzahlungen pro Betrieb ab dem Zeitpunkt der Umsetzung der Geodatenmodelle nach der Geoinformationsverordnung vom 21. Mai 2008[^160], spätestens jedoch ab dem 1. Juni 2017 in den kantonalen geografischen Informationssystemen.
+Die Kantone erfassen die Flächen und deren Nutzung sowie die übrigen notwendigen Objekte für die Berechnung der Direktzahlungen pro Betrieb ab dem Zeitpunkt der Umsetzung der Geodatenmodelle nach der Geoinformationsverordnung vom 21. Mai 2008[^192], spätestens jedoch ab dem 1. Juni 2017 in den kantonalen geografischen Informationssystemen.
 
 ###### Art. 114 Beitragsberechnungsservice
 
@@ -1585,7 +1764,7 @@ Die Kantone erfassen die Flächen und deren Nutzung sowie die übrigen notwendig
 
 ###### Art. 115 Übergangsbestimmungen
 
-<sup>1</sup> Im Jahr 2014 gelten die Bestimmungen der Direktzahlungsverordnung vom 7. Dezember 1998[^161] für die Gesuchs- und Anmeldetermine sowie für die Bemessungsperioden zur Festlegung der massgebenden Tierbestände. Für andere raufutterverzehrende Nutztiere als Tiere der Rindergattung werden die massgebenden Bestände aufgrund der in den letzten 12 Monaten vor dem 2. Mai durchschnittlich auf dem Betrieb gehaltenen Tiere festgelegt.
+<sup>1</sup> Im Jahr 2014 gelten die Bestimmungen der Direktzahlungsverordnung vom 7. Dezember 1998[^193] für die Gesuchs- und Anmeldetermine sowie für die Bemessungsperioden zur Festlegung der massgebenden Tierbestände. Für andere raufutterverzehrende Nutztiere als Tiere der Rindergattung werden die massgebenden Bestände aufgrund der in den letzten 12 Monaten vor dem 2. Mai durchschnittlich auf dem Betrieb gehaltenen Tiere festgelegt.
 
 <sup>2</sup> Für Bewirtschafter und Bewirtschafterinnen, die von 2007–2013 während mindestens drei Jahren Direktzahlungen erhalten haben, gilt die Anforderung an die landwirtschaftliche Ausbildung nach Artikel 4 als erfüllt.
 
@@ -1597,13 +1776,13 @@ Die Kantone erfassen die Flächen und deren Nutzung sowie die übrigen notwendig
 
 <sup>6</sup> Für Flächen und Bäume nach Artikel 55, die bis zum Stichtag im Jahr 2013 angemeldet wurden, und für regionale Vernetzungsprojekte nach Artikel 61, die bis Ende 2013 vom Kanton genehmigt wurden, gelten während der laufenden Projektdauer die bisherigen Anforderungen. Der Kanton kann für solche Vernetzungsprojekte eine kürzere Projektdauer festlegen. Für Nussbäume der Qualitätsstufe II werden vom Bund bis zum Ablauf der Verpflichtungsdauer 30 Franken ausgerichtet.
 
-<sup>7</sup> …[^162]
+<sup>7</sup> …[^194]
 
 <sup>8</sup> Die Kantone passen die kantonalen Anforderungen für die Vernetzung nach Artikel 62 Absatz 2 an die Bestimmungen nach dieser Verordnung an und unterbreiten diese bis spätestens 30. September 2014 dem BLW zur Genehmigung. Vernetzungsprojekte, die die Kantone 2014 genehmigen oder verlängern, müssen den bisherigen kantonalen Anforderungen entsprechen. Für die Projektdauer gelten die Bestimmungen dieser Verordnung.
 
 <sup>9</sup> Für Landschaftsqualitätsprojekte nach Artikel 64, deren Umsetzungsperiode 2014 beginnen soll, sind der Projektbericht und das Gesuch um Umsetzung dem BLW bis zum 31. Januar 2014 einzureichen.
 
-<sup>10</sup> …[^163]
+<sup>10</sup> …[^195]
 
 <sup>11</sup> Der Nachweis zur Erfüllung des ÖLN richtet sich im Jahr 2014 nach den Bestimmungen der Direktzahlungsverordnung vom 7. Dezember 1998, mit Ausnahme der Bestimmung nach Ziffer 2.1 Absatz 1 des Anhangs; statt dieser müssen die Anforderungen nach Anhang 1 Ziffern 2.1.1 und 2.1.3 der vorliegenden Verordnung erfüllt sein.
 
@@ -1619,7 +1798,7 @@ Die Kantone erfassen die Flächen und deren Nutzung sowie die übrigen notwendig
 
 <sup>17</sup> Solange ein Bewirtschafter oder eine Bewirtschafterin, Direktzahlungen im Rahmen eines Ressourcenprogrammes nach den Artikeln Artikel 77*a* und 77*b* LwG erhält, werden für dieselbe Massnahme keine Ressourceneffizienzbeiträge nach den Artikeln 77–81 ausgerichtet.
 
-###### Art. 115a[^164] Übergangsbestimmung zur Änderung vom 29. Oktober 2014
+###### Art. 115a[^196] Übergangsbestimmung zur Änderung vom 29. Oktober 2014
 
 <sup>1</sup>
 
@@ -1630,23 +1809,23 @@ Die Beiträge werden für die Jahre 2015 und 2016 nicht gekürzt für:
 
 <sup>2</sup> Bei Mängeln nach Anhang 8 Ziffer 2.7 werden 2015 und 2016 höchstens 100 Prozent der Beiträge gekürzt.
 
-###### Art. 115b[^165] Übergangsbestimmung zur Änderung vom 28. Oktober 2015
+###### Art. 115b[^197] Übergangsbestimmung zur Änderung vom 28. Oktober 2015
 
-Für die Berechnung der linearen Korrektur gemäss Zusatzmodul 6 und der Import/Export-Bilanz gemäss Zusatzmodul 7 der Suisse-Bilanz, Auflage 1.8<sup>[^166]</sup>, kann der Kanton für die Jahre 2015 und 2016 die Referenzperiode selbst festlegen. Für die Mastpoulets ist die Berechnungsperiode das Kalenderjahr.
+Für die Berechnung der linearen Korrektur gemäss Zusatzmodul 6 und der Import/Export-Bilanz gemäss Zusatzmodul 7 der Suisse-Bilanz, Auflage 1.8<sup>[^198]</sup>, kann der Kanton für die Jahre 2015 und 2016 die Referenzperiode selbst festlegen. Für die Mastpoulets ist die Berechnungsperiode das Kalenderjahr.
 
-###### Art. 115c[^167] Übergangsbestimmung zur Änderung vom 16. September 2016
+###### Art. 115c[^199] Übergangsbestimmung zur Änderung vom 16. September 2016
 
 <sup>1</sup> Für die Berechnung der linearen Korrektur gemäss Zusatzmodul 6 und der Import/Export-Bilanz gemäss Zusatzmodul 7 der Methode «Suisse-Bilanz» nach Anhang 1 Ziffer 2.1.1 kann der Kanton für die Jahre 2017 und 2018 die Referenzperiode selbst festlegen. Für die Mastpoulets ist die Berechnungsperiode das Kalenderjahr.
 
 <sup>2</sup> Bei festgestellten Mängeln nach Anhang 8 Ziffer 2.9.10 Buchstabe k werden die Beiträge für das Jahr 2017 nicht gekürzt, wenn es sich um Tiere der Rindergattung im Alter von vier Monaten bis 160 Tagen handelt.
 
-<sup>3</sup> Die Kantone können die Flächen und deren Nutzung sowie die übrigen notwendigen Elemente für die Berechnung der Direktzahlungen pro Betrieb bis und mit dem Beitragsjahr 2019 aufgrund einer anderen Methode als der nach Artikel 113 vorgesehenen erfassen, sofern das BLW dies genehmigt. Sie legen dem BLW bis zum 31. Dezember 2016 die von ihnen gewählte Methode und den Zeitplan zur Umsetzung der Geodatenmodelle nach der Geoinformationsverordnung vom 21. Mai 2008[^168] zur Genehmigung vor.
+<sup>3</sup> Die Kantone können die Flächen und deren Nutzung sowie die übrigen notwendigen Elemente für die Berechnung der Direktzahlungen pro Betrieb bis und mit dem Beitragsjahr 2019 aufgrund einer anderen Methode als der nach Artikel 113 vorgesehenen erfassen, sofern das BLW dies genehmigt. Sie legen dem BLW bis zum 31. Dezember 2016 die von ihnen gewählte Methode und den Zeitplan zur Umsetzung der Geodatenmodelle nach der Geoinformationsverordnung vom 21. Mai 2008[^200] zur Genehmigung vor.
 
 <sup>4</sup> Die Reinigung der Feld- und Gebläsespritzen mit einer automatischen Spritzeninnenreinigung nach Anhang 1 Ziffer 6.1.2 ist bis zum Ablauf der Ausrichtung des Ressourceneffizienzbeitrags nach Artikel 82*a* nicht erforderlich.
 
 <sup>5</sup> In den Jahren 2018 und 2019 kann der Bewirtschafter oder die Bewirtschafterin bei der vom zuständigen Kanton bezeichneten Stelle jeweils bis zum 1. Mai, beim Sömmerungs- oder Gemeinschaftsweidebetrieb bis zum 15. November, schriftlich oder elektronisch melden, wenn der effektiv auf dem Betrieb gehaltene massgebende Bestand an Tieren der Pferdegattung von dem nach Artikel 36 Absätze 2 Buchstabe a und 3 erhobenen Bestand abweicht. Die vom zuständigen Kanton bezeichnete Stelle korrigiert den Bestand entsprechend der Meldung oder stellt eine elektronische Korrekturmöglichkeit zur Verfügung.
 
-###### Art. 115d[^169] Übergangsbestimmung zur Änderung vom 18. Oktober 2017
+###### Art. 115d[^201] Übergangsbestimmung zur Änderung vom 18. Oktober 2017
 
 <sup>1</sup> Bewirtschafter und Bewirtschafterinnen, die für das Jahr 2018 fristgerecht ein Gesuch um Tierwohlbeiträge für Nutzgeflügel eingereicht haben, müssen die Vorgaben für die offenen Seitenflächen des Aussenklimabereichs nach Anhang 6 Buchstabe A Ziffer 7.8 erst ab 1. Januar 2019 erfüllen. Für den Aussenklimabereich gelten in diesen Fällen die Bestimmungen nach bisherigem Recht.
 
@@ -1656,7 +1835,7 @@ Für die Berechnung der linearen Korrektur gemäss Zusatzmodul 6 und der Import/
 
 <sup>4</sup> Für die Kontrolle der Nährstoffbilanz nach Anhang 1 Ziffer 2 im Jahr 2018 gilt das bisherige Recht.
 
-###### Art. 115e[^170] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+###### Art. 115e[^202] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
 
 <sup>1</sup> Kann der Zeitpunkt nach Anhang 1 Ziffer 2.1.12 für den Abschluss der linearen Korrektur gemäss Zusatzmodul 6 und der Import/Export-Bilanz gemäss Zusatzmodul 7 der Methode «Suisse-Bilanz» aufgrund der Umstellung nicht eingehalten werden, so kann der Kanton für das Jahr 2019 die Referenzperiode selbst festlegen.
 
@@ -1666,19 +1845,27 @@ Für die Berechnung der linearen Korrektur gemäss Zusatzmodul 6 und der Import/
 
 <sup>4</sup> Die Anmeldung für Beiträge nach Artikel 2 Buchstabe f Ziffern 5 (Biobetriebe) und 7 sowie für Beiträge für Tiere nach Artikel 75 Absatz 2<sup>bis</sup> kann für das Beitragsjahr 2019 innerhalb der Gesuchsfrist nach Artikel 99 Absatz 1 erfolgen.
 
-###### Art. 115f[^171] Übergangsbestimmung zur Änderung vom 11. November 2020
+###### Art. 115f[^203] Übergangsbestimmung zur Änderung vom 11. November 2020
 
 <sup>1</sup> Die für den Pflanzenschutz eingesetzten zapfwellenangetriebenen oder selbstfahrenden Geräte gemäss Anhang 1 Ziffer 6.1, die letztmals vor dem 1. Januar 2021 getestet wurden, müssen innerhalb von vier Kalenderjahren erneut getestet werden.
 
 <sup>2</sup> Bei festgestellten Mängeln nach Anhang 8 Ziffer 2.2.3 Buchstabe c werden die Direktzahlungen für das Jahr 2021 nicht gekürzt, wenn es sich um die fehlende Angabe der Zulassungsnummer von Pflanzenschutzmitteln handelt.
 
+###### Art. 115g[^204] Übergangsbestimmung zur Änderung vom 13. April 2022
+
+<sup>1</sup> Die Beiträge für den Verzicht auf Pflanzenschutzmittel (Art. 68–71*a*) und der Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche (Art. 71*d*) werden für die im Herbst 2022 auf der Ackerfläche angelegten Winterkulturen ausgerichtet, wenn die Anforderungen für die betreffenden Beiträge ab der Ernte der vorherigen Hauptkultur eingehalten werden.
+
+<sup>2</sup> Bei festgestellten Mängeln nach Anhang 8 Ziffer 2.2.9*a* Buchstaben b und c werden die Direktzahlungen für das Jahr 2023 nicht gekürzt.
+
+<sup>3</sup> In der Schweinemast dürfen Betriebe mit stickstoffreduzierter Phasenfütterung nach Artikel 82*c* Absatz 2 im Jahr 2023 noch Futterrationen einsetzen, die während der gesamten Mastdauer den gleichen Gehalt an Rohprotein in g/MJ VES aufweisen.
+
 ###### Art. 116 Aufhebung anderer Erlasse
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Direktzahlungsverordnung vom 7. Dezember 1998[^172];
-- 2. Sömmerungsbeitragsverordnung vom 14. November 2007[^173];
-- 3. Öko-Qualitätsverordnung vom 4. April 2001[^174].
+- 1. Direktzahlungsverordnung vom 7. Dezember 1998[^205];
+- 2. Sömmerungsbeitragsverordnung vom 14. November 2007[^206];
+- 3. Öko-Qualitätsverordnung vom 4. April 2001[^207].
 
 ###### Art. 117 Änderung anderer Erlasse
 
@@ -1688,13 +1875,13 @@ Die Änderung anderer Erlasse wird in Anhang 9 geregelt.
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. Januar 2014 in Kraft.
 
-<sup>2</sup> …[^175]
+<sup>2</sup> …[^208]
 
 <sup>3</sup> Artikel 43 Absatz 1 Buchstabe c sowie Anhang 7 Ziffer 1.2.1 Buchstabe c treten am 1. Januar 2017 in Kraft.
 
 Anhang 1
 
-(Art. 13 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 2 und 3, 17 Abs. 1, 18 Abs. 3–5,<br>19–21, 25, 58 Abs. 4 Bst. d, 115 Abs. 11 und 16, 115*c* Abs. 1 und 4, 115*d* Abs. 4 sowie 115*e* Abs. 1)
+(Art. 13 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 2 und 3, 17 Abs. 1, 18 Abs. 4–8, <br>19–21, 25, 58 Abs. 4 Bst. d, 68 Abs. 3 und 4, 69 Abs. 3, 115 Abs. 11 und 16, <br>115*c* Abs. 1 und 4, 115*d* Abs. 4, 115*e* Abs. 1 sowie 115*f* Abs. 1)
 
 # Ökologischer Leistungsnachweis
 
@@ -1713,12 +1900,12 @@ Anhang 1
 
 ### 2.1 Nährstoffbilanz
 
-- 2.1.1 Mittels der Nährstoffbilanz ist zu zeigen, dass kein überschüssiger Stickstoff oder Phosphor verwendet wird. Für die Bilanzierung gilt die Methode «Suisse-Bilanz» nach der Wegleitung Suisse-Bilanz[^176] des BLW. Anwendbar sind die Versionen der Wegleitung mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will. Das BLW ist für die Zulassung der Software-Programme zur Berechnung der Nährstoffbilanz zuständig.
+- 2.1.1 Mittels der Nährstoffbilanz ist zu zeigen, dass kein überschüssiger Stickstoff oder Phosphor verwendet wird. Für die Bilanzierung gilt die Methode «Suisse-Bilanz» nach der Wegleitung Suisse-Bilanz[^209] des BLW. Anwendbar sind die Versionen der Wegleitung mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will. Das BLW ist für die Zulassung der Software-Programme zur Berechnung der Nährstoffbilanz zuständig.
 - 2.1.2 Für die Berechnung der Nährstoffbilanz sind die Daten des Kalenderjahres massgebend, das dem Beitragsjahr vorausgeht. Die Nährstoffbilanz muss jährlich berechnet werden. Bei der Kontrolle ist die abgeschlossene Nährstoffbilanz des Vorjahres massgebend.
-- 2.1.3 Sämtliche Verschiebungen von Hof- und Recyclingdünger, in und aus der Landwirtschaft sowie zwischen den Betrieben müssen in der Internetapplikation HODUFLU nach Artikel 14 ISLV[^177] erfasst werden. Es werden nur die in HODUFLU erfassten Verschiebungen von Hof- und Recyclingdünger für die Erfüllung der «Suisse-Bilanz» anerkannt. Der Kanton kann nicht plausible Nährstoffgehalte zurückweisen. Auf Verlangen des Kantons muss der Abgeber oder die Abgeberin die Plausibilität der angegebenen Nährstoffgehalte zu seinen oder ihren Lasten belegen.
+- 2.1.3 Sämtliche Verschiebungen von Hof- und Recyclingdünger, in und aus der Landwirtschaft sowie zwischen den Betrieben müssen in der Internetapplikation HODUFLU nach Artikel 14 ISLV[^210] erfasst werden. Es werden nur die in HODUFLU erfassten Verschiebungen von Hof- und Recyclingdünger für die Erfüllung der «Suisse-Bilanz» anerkannt. Der Kanton kann nicht plausible Nährstoffgehalte zurückweisen. Auf Verlangen des Kantons muss der Abgeber oder die Abgeberin die Plausibilität der angegebenen Nährstoffgehalte zu seinen oder ihren Lasten belegen.
 - 2.1.4 Werden bewilligungspflichtige Bauten, die eine Ausdehnung des Nutztierbestandes pro Hektare düngbare Fläche zur Folge haben, erstellt, so muss nachgewiesen werden, dass mit dem neuen Nutztierbestand und nach Einbezug von technischen Massnahmen und der Abgabe von Hofdünger eine ausgeglichene Phosphorbilanz ohne Fehlerbereich erreicht und zur Erfüllung des ÖLN auch nach der Erstellung der Bauten beibehalten wird. Die kantonalen Fachstellen führen eine Liste der betroffenen Betriebe.
 - 2.1.5 Die Phosphorbilanz der abgeschlossenen Nährstoffbilanz darf gesamtbetrieblich einen Fehlerbereich von höchstens +10 Prozent des Bedarfs der Kulturen aufweisen. Die Kantone können für bestimmte Gebiete und Betriebe strengere Regeln verordnen. Betriebe, die mit Bodenanalysen nach einer anerkannten Methode eines anerkannten Labors den Nachweis erbringen, dass die Böden unterversorgt sind, können mit Einbezug eines gesamtbetrieblichen Düngungsplanes einen höheren Bedarf geltend machen. Wenig intensiv genutzte Wiesen dürfen dabei nicht aufgedüngt werden. Vorbehalten bleibt Ziffer 2.1.6.
-- 2.1.6 Betriebe, die sich in einem vom Kanton nach Artikel 29 Absatz 1 Buchstabe d der Gewässerschutzverordnung vom 28. Oktober 1998[^178] (GSchV) im Hinblick auf die Phosphorproblematik ausgeschiedenen Zuströmbereich (Zo) befinden und einen Phosphoreigenversorgungsgrad (Quotient aus Nährstoffanfall vor Hofdüngerabgabe und Nährstoffbedarf der Kulturen) grösser als 100 Prozent gemäss «Suisse-Bilanz» ausweisen, dürfen maximal 80 Prozent des Phosphorbedarfs ausbringen. Weist der Betrieb mittels durch die zuständige Kontrollbehörde entnommenen Bodenproben nach, dass sich keine Bewirtschaftungsparzelle in der Bodenversorgungsklasse D oder E nach Ziffer 2.2 befindet, gelten die Bestimmungen nach Ziffer 2.1.5. In diesen Gebieten legen die Kantone in Absprache mit dem BLW maximale Trockensubstanz-Erträge für die Nährstoffbilanz fest.
+- 2.1.6 Betriebe, die sich in einem vom Kanton nach Artikel 29 Absatz 1 Buchstabe d der Gewässerschutzverordnung vom 28. Oktober 1998[^211] (GSchV) im Hinblick auf die Phosphorproblematik ausgeschiedenen Zuströmbereich (Zo) befinden und einen Phosphoreigenversorgungsgrad (Quotient aus Nährstoffanfall vor Hofdüngerabgabe und Nährstoffbedarf der Kulturen) grösser als 100 Prozent gemäss «Suisse-Bilanz» ausweisen, dürfen maximal 80 Prozent des Phosphorbedarfs ausbringen. Weist der Betrieb mittels durch die zuständige Kontrollbehörde entnommenen Bodenproben nach, dass sich keine Bewirtschaftungsparzelle in der Bodenversorgungsklasse D oder E nach Ziffer 2.2 befindet, gelten die Bestimmungen nach Ziffer 2.1.5. In diesen Gebieten legen die Kantone in Absprache mit dem BLW maximale Trockensubstanz-Erträge für die Nährstoffbilanz fest.
 - 2.1.7 Die Stickstoffbilanz der abgeschlossenen Nährstoffbilanz darf gesamtbetrieblich einen Fehlerbereich von höchstens + 10 Prozent des Bedarfs der Kulturen aufweisen. Die Kantone können für bestimmte Gebiete und Betriebe strengere Regeln vorsehen.
 - 2.1.8 Der Übertrag von Nährstoffen auf die Nährstoffbilanz des Folgejahres ist grundsätzlich nicht möglich. Im Rebbau und im Obstbau ist die Verteilung phosphorhaltiger Dünger über mehrere Jahre zugelassen. In den übrigen Kulturen darf auf den Betrieb zugeführter Phosphor in Form von Kompost und Kalk auf maximal drei Jahre verteilt werden. Der mit diesen Düngern ausgebrachte Stickstoff muss jedoch vollständig in der Stickstoffbilanz des Ausbringjahres berücksichtigt werden.
 - 2.1.9
@@ -1730,14 +1917,14 @@ Anhang 1
   - e. in der Bergzone III: 0,9 DGVE/ha;
   - f. in der Bergzone IV: 0,8 DGVE/ha.
 - 2.1.10 Die Kantone können bei Spezialfällen, z.B. bei Betrieben mit Spezialkulturen und bodenunabhängiger Tierhaltung, auch beim Unterschreiten der Grenzen nach Ziffer 2.1.9 eine Nährstoffbilanz verlangen.
-- 2.1.11 Die TS-Erträge für Wiesen und Weiden gemäss Tabelle 3 der Wegleitung Suisse-Bilanz[^179] gelten als Maximalwerte für die ausgeglichene Düngerbilanz. Werden höhere Erträge geltend gemacht, so sind diese mit einer Ertragsschätzung nachzuweisen. Der Kanton kann nicht plausible Ertragsschätzungen zurückweisen. Der Gesuchsteller oder die Gesuchstellerin muss die Plausibilität der Ertragsschätzungen auf Verlangen des Kantons zu seinen oder ihren Lasten belegen.
+- 2.1.11 Die TS-Erträge für Wiesen und Weiden gemäss Tabelle 3 der Wegleitung Suisse-Bilanz[^212] gelten als Maximalwerte für die ausgeglichene Düngerbilanz. Werden höhere Erträge geltend gemacht, so sind diese mit einer Ertragsschätzung nachzuweisen. Der Kanton kann nicht plausible Ertragsschätzungen zurückweisen. Der Gesuchsteller oder die Gesuchstellerin muss die Plausibilität der Ertragsschätzungen auf Verlangen des Kantons zu seinen oder ihren Lasten belegen.
 - 2.1.12 Der Abschluss der linearen Korrektur gemäss Zusatzmodul 6 und der Import/Export-Bilanz gemäss Zusatzmodul 7 der Methode «Suisse-Bilanz» nach Ziffer 2.1.1 muss zwischen dem 1. April und dem 31. August des Beitragsjahres erfolgen. Die Berechnungsperiode umfasst dabei mindestens die zehn vorangehenden Monate. Die abgeschlossene lineare Korrektur oder die Import/Export-Bilanz muss bis zum 30. September des Beitragsjahres der kantonalen Vollzugsstelle eingereicht werden.
 - 2.1.13 Betriebe, mit Vereinbarungen über die lineare Korrektur gemäss Zusatzmodul 6 oder über die Import/Export-Bilanz gemäss Zusatzmodul 7 der Methode Suisse-Bilanz, Auflage 1.10, müssen für in HODUFLU erfasste Hofdüngerverschiebungen betriebsspezifische Nährstoffgehalte verwenden.
 
 ### 2.2 Bodenuntersuchungen
 
 - 2.2.1 Damit die Düngerverteilung auf die einzelnen Parzellen optimiert werden kann, muss die Nährstoffversorgung des Bodens (Phosphor, Kalium) bekannt sein. Deshalb müssen auf allen Parzellen Bodenuntersuchungen durchgeführt werden. Die Ergebnisse der Bodenuntersuchungen dürfen höchstens zehn Jahre alt sein. Davon ausgenommen sind alle Flächen mit Düngeverbot, wenig intensiv genutzte Wiesen nach Artikel 55 Buchstabe b sowie Dauerweiden.
-- 2.2.2 Betriebe, die keine stickstoff- oder phosphorhaltigen Dünger zuführen, sind von der Bodenuntersuchung befreit, wenn ihr Viehbesatz pro Hektare düngbare Fläche die Werte nach Ziffer 2.1.9 nicht überschreiten. Zudem darf sich aufgrund der durchgeführten Bodenuntersuchungen seit dem 1. Januar 1999 keine Parzelle in den Versorgungsklasse «Vorrat» (D) oder «angereichert» gemäss den «Grundlagen für die Düngung landwirtschaftlicher Kulturen in der Schweiz», in der Fassung vom Juni 2017[^180], Modul «2/ Bodeneigenschaften und Bodenanalysen», befinden.
+- 2.2.2 Betriebe, die keine stickstoff- oder phosphorhaltigen Dünger zuführen, sind von der Bodenuntersuchung befreit, wenn ihr Viehbesatz pro Hektare düngbare Fläche die Werte nach Ziffer 2.1.9 nicht überschreiten. Zudem darf sich aufgrund der durchgeführten Bodenuntersuchungen seit dem 1. Januar 1999 keine Parzelle in den Versorgungsklasse «Vorrat» (D) oder «angereichert» gemäss den «Grundlagen für die Düngung landwirtschaftlicher Kulturen in der Schweiz», in der Fassung vom Juni 2017[^213], Modul «2/ Bodeneigenschaften und Bodenanalysen», befinden.
 - 2.2.3 Die Analysen müssen durch ein zugelassenes Labor nach anerkannten Methoden ausgeführt werden. Beim Feldbau müssen sie mindestens die Parameter pH-Wert, Phosphor und Kalium umfassen. Um Veränderungen des Humusgehalts feststellen zu können, ist auf Ackerflächen zusätzlich die organische Substanz zu ermitteln. Bei den Spezialkulturen müssen die Richtlinien der Fachorganisationen Vorschriften über die einzuhaltenden Intervalle und den Umfang der Analysen enthalten.
 - 2.2.4 Das BLW ist für die Zulassung der Labors sowie für die Anerkennung der Analysenmethoden und Probenahmevorschriften zuständig. Es führt zu diesem Zweck regelmässig Ringanalysen durch und veröffentlicht jährlich eine Liste mit den zugelassenen Labors, anerkannten Analysenmethoden und Probenahmevorschriften.
 - 2.2.5 Die zugelassenen Labors stellen dem BLW die gewünschten Bodenuntersuchungsergebnisse zur statistischen Auswertung zur Verfügung.
@@ -1814,7 +2001,7 @@ Anhang 1
 ### 5.1 Erosionsschutz
 
 - 5.1.1 Es dürfen keine relevanten erosions- und bewirtschaftungsbedingten Bodenabträge auf der Ackerfläche auftreten.
-- 5.1.2 Ein Bodenabtrag gilt dann als relevant, wenn er mindestens den Fällen in der Rubrik «2 bis 4 t/ha» des Merkblatts «Wie viel Erde geht verloren?» von Agridea vom November 2007[^181] entspricht.
+- 5.1.2 Ein Bodenabtrag gilt dann als relevant, wenn er mindestens den Fällen in der Rubrik «2 bis 4 t/ha» des Merkblatts «Wie viel Erde geht verloren?» von Agridea vom November 2007[^214] entspricht.
 - 5.1.3 Ein Bodenabtrag gilt als bewirtschaftungsbedingt, wenn er weder auf eine primär naturbedingte noch auf eine primär infrastrukturbedingte Ursache oder auf eine Kombination dieser beiden Ursachen zurückzuführen ist.
 - 5.1.4
   Beim Auftreten von relevanten bewirtschaftungsbedingten Bodenabträgen müssen auf der betroffenen Bewirtschaftungsparzelle oder im betroffenen Perimeter:
@@ -1826,42 +2013,93 @@ Anhang 1
 
 ## 6 Auswahl und gezielte Anwendung von Pflanzenschutzmitteln
 
-### 6.1 Allgemeine Bestimmungen
+### 6.1 Verbot der Anwendung
 
-- 6.1.1 Die für den Pflanzenschutz eingesetzten zapfwellenangetriebenen oder selbstfahrenden Geräte müssen mindestens alle drei Kalenderjahre von einer anerkannten Stelle getestet werden.
-- 6.1.2 Für den Pflanzenschutz eingesetzte zapfwellenangetriebene oder selbstfahrende Geräte mit einem Behälter von mehr als 400 Liter Inhalt müssen mit einem Spülwassertank ausgerüstet sein. Die Reinigung der Geräte erfolgt mit einer automatischen Spritzeninnenreinigung. Die Spülung von Pumpe, Filter, Leitungen und Düsen muss auf dem Feld erfolgen.
+- 6.1.1
+  Folgende Wirkstoffe dürfen nicht angewendet werden:
+  - a. alpha-Cypermethrin;
+  - b. Cypermethrin;
+  - c. Deltamethrin;
+  - d. Dimethachlor;
+  - e. Etofenprox;
+  - f. lambda-Cyhalothrin;
+  - g. Metazachlor;
+  - h. Nicosulfuron;
+  - i. S-Metolachlor;
+  - j. Terbuthylazine.
+- 6.1.2 Bei folgenden Kulturen dürfen gegen folgende Schaderreger die entsprechenden Wirkstoffe gemäss Ziffer 6.1.1 eingesetzt werden:
+
+| Kultur | Schaderreger |
+|---|---|
+| Baby-Leaf Brassicaceae | Erdflöhe |
+| Baby-Leaf Chenopodiaceae | Erdflöhe |
+| Bohnen | Erdraupen |
+| Chicorée | Erdraupen |
+| Cima di Rapa | Erdflöhe, Erdraupen, Kohldrehherzgallmücke, Kohlschabe, Minierfliegen, Unkräuter |
+| Erbsen | Erbsenwickler |
+| Kardy | Erdraupen |
+| Karotten | Erdraupen, Möhrenfliege |
+| Knollensellerie | Möhrenfliege |
+| Kohlarten | Gefleckter Kohltriebrüssler, Kohlgallenrüssler, Minierfliegen, Rapsstängelrüssler, Unkräuter |
+| Mangold | Erdflöhe |
+| Meerrettich | Erdflöhe, Erdraupen |
+| Pastinake | Möhrenblattfloh, Möhrenfliege |
+| Radies | Erdflöhe, Unkräuter |
+| Rande | Erdflöhe, Erdraupen |
+| Rettich | Erdflöhe, Unkräuter |
+| Rucola | Unkräuter |
+| Spargel | Minierfliegen, Spargelfliege |
+| Speisekohlrüben | Erdflöhe, Erdraupen, Unkräuter |
+| Spinat | Erdflöhe |
+| Stangensellerie | Möhrenfliege |
+| Wurzelpetersilie | Möhrenblattfloh, Möhrenfliege |
+
+### 6.1a Allgemeine Bestimmungen zur Anwendung
+
+- 6.1a.1 Die für den Pflanzenschutz eingesetzten zapfwellenangetriebenen oder selbstfahrenden Geräte müssen mindestens alle drei Kalenderjahre von einer anerkannten Stelle getestet werden.
+- 6.1a.2
+  Die für den Pflanzenschutz eingesetzten zapfwellenangetriebenen oder selbstfahrenden Geräte mit einem Behälter von mehr als 400 Liter Inhalt müssen ausgerüstet sein mit:
+  - a. einem Spülwassertank; und
+  - b. einer automatischen Spritzeninnenreinigung.
+- 6.1a.3 Die Spülung von Pumpe, Filter, Leitungen und Düsen muss auf dem Feld erfolgen.
+- 6.1a.4
+  Bei der Anwendung von Pflanzenschutzmitteln müssen die Massnahmen zur Reduktion der Abdrift und der Abschwemmung gemäss den Weisungen der Zulassungsstelle Pflanzenschutzmittel des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen vom 23. Februar 2022[^215] betreffend die Massnahmen zur Reduktion der Risiken bei der Anwendung von Pflanzenschutzmitteln getroffen werden. Ausgenommen ist die Anwendung in geschlossenen Gewächshäusern. Folgende Punktzahl gemäss den Weisungen muss erreicht werden:
+  - a. Reduktion der Abdrift: mindestens 1 Punkt;
+  - b. Reduktion der Abschwemmung auf Flächen mit mehr als 2 Prozent Neigung, die in Richtung Gefälle an Oberflächengewässer, entwässerte Strassen oder Wege angrenzen: mindestens 1 Punkt.
 
 ### 6.2 Vorschriften für den Acker- und Futterbau
 
-- 6.2.1 Zwischen dem 1. November und dem 15. Februar sind keine Applikationen mit Pflanzenschutzmitteln erlaubt.
-- 6.2.2 Beim Einsatz von Vorauflaufherbiziden in Getreide ist pro Kultur mindestens ein unbehandeltes Kontrollfenster anzulegen. Um die Nützlinge zu schonen, ist die Verwendung von wenig spezifischen beziehungsweise in Bezug auf Nützlinge und andere Nutzorganismen wenig selektive Pflanzenschutzmittel eingeschränkt.
-- 6.2.3 Der Einsatz von Herbiziden im Vorauflauf-Verfahren oder im Grünland und der Einsatz von insektiziden Spritzmitteln ist bei den in der nachfolgenden Tabelle aufgeführten Kulturen ausschliesslich in den folgenden Fällen gestattet:
+- 6.2.1 Zwischen dem 15. November und dem 15. Februar dürfen keine Pflanzenschutzmittel angewendet werden.
+- 6.2.2
+  Der Einsatz von Herbiziden ist wie folgt geregelt:
+  - a. Im Nachauflauf-Verfahren sind alle zugelassenen Herbizide einsetzbar, sofern sie keine Wirkstoffe nach Ziffer 6.1.1 enthalten.
+  - b. Im Vorauflauf-Verfahren sind Herbizide nur in den folgenden Fällen einsetzbar, sofern sie keine Wirkstoffe nach Ziffer 6.1.1 enthalten:
 
-| Kultur | Vorauflauf-Herbizide | Insektizide Spritzmittel |
-|---|---|---|
-| a. Getreide | Teil- oder breitflächige Herbstanwendung bis zum 10. Oktober | Nach Erreichen der Schadschwelle gegen Getreidehähnchen: nur mit Produkten nach Ziffer 6.2.4. |
-| b. Raps | Teil- oder breitflächige <br>Anwendung | Nach Erreichen der Schadschwelle gegen Stängelrüssler und Glanzkäfer. |
-| c. Mais | Bandbehandlung | Nach Erreichen der Schadschwelle gegen Maiszünsler bei Körnermais: nur mit Produkten nach Ziffer 6.2.4. |
-| d. Kartoffeln / Speisekartoffeln | Bandbehandlung, teil- oder breit-<br>flächige Anwendung | Nach Erreichen der Schadschwelle gegen Kartoffelkäfer und gegen Blattläuse: nur mit Produkten nach Ziffer 6.2.4. |
-| e. Rüben (Futter- <br>und Zuckerrüben) | Bandbehandlung, oder breit-<br>flächige Anwendung nur nach Auflaufen der Unkräuter | Nach Erreichen der Schadschwelle gegen Blattläuse: nur mit Produkten nach Ziffer 6.2.4. |
-| f. Eiweisserbsen, Ackerbohnen, Soja, Sonnenblumen, Tabak | Bandbehandlung, teil- oder breit-<br>flächige Anwendung | Nach Erreichen der Schadschwelle gegen Blattläuse: nur mit Produkten nach Ziffer 6.2.4. |
-| g. Grünfläche | Einzelstockbehandlung mit Herbiziden generell erlaubt. Vor pflugloser Ansaat einer Ackerkultur: Einsatz von Totalherbiziden erlaubt. In Kunstwiesen: Flächenbehandlung mit selektiven Herbiziden erlaubt. In Dauergrünland: Flächenbehandlung mit selektiven Herbiziden bei mehr als 20 Prozent der Dauergrünfläche (pro Jahr und Betrieb; exklusiv Biodiversitätsförderflächen) nur mit Sonderbewilligung. |  |
+| Kultur | Vorauflauf-Herbizide |
+|---|---|
+| a. Getreide | Teil- oder breitflächige Anwendung<br>Beim Einsatz von Vorauflauf-Herbiziden in Getreide ist pro Kultur mindestens ein unbehandeltes Kontrollfenster anzulegen. |
+| b. Raps | Teil- oder breitflächige Anwendung |
+| c. Mais | Bandbehandlung |
+| d. Kartoffel / Speisekartoffeln | Bandbehandlung, teil- oder breitflächige Anwendung |
+| e. Rüben (Futter- <br>und Zuckerrüben) | Bandbehandlung, oder <br>breitflächige Anwendung nur nach Auflaufen der Unkräuter |
+| f. Eiweisserbsen, Ackerbohnen, Soja, Sonnenblumen, Tabak | Bandbehandlung, teil- oder breitflächige Anwendung |
+| g. Grünfläche | Einzelstockbehandlung. Vor pflugloser Ansaat einer Ackerkultur: Einsatz von Totalherbiziden. In Kunstwiesen: Flächenbehandlung mit selektiven Herbiziden. In Dauergrünland: Flächenbehandlung mit selektiven Herbiziden bei weniger als 20 Prozent der Dauergrünfläche (pro Jahr und Betrieb; exklusiv Biodiversitätsförderflächen). |
 
-- 6.2.4 Für den ÖLN sind im Acker- und Futterbau bei den Nematiziden, bei den Molluskiziden und bei den folgenden Schaderreger-Kultur-Kombinationen die folgenden Pflanzenschutzmittel in Spalte 3 frei einsetzbar, diejenigen in Spalte 4 nur mit einer Sonderbewilligung nach Ziffer 6.3:
+- 6.2.3 Bei folgenden Kulturen dürfen nach Erreichen der Schadschwelle nach Artikel 18 Absatz 2 gegen folgende Schaderreger Insektizide eingesetzt werden, die folgende Wirkstoffe enthalten:
 
-| Produktkategorie | Schaderreger/ Kultur | im ÖLN frei einsetzbare Produkte | Nur mit Sonderbewilligung nach Ziff. 6.3 im ÖLN einsetzbar |
-|---|---|---|---|
-| a. Nematizide |  | keine | sämtliche Pflanzenschutzmittel |
-| b. Molluskizide |  | Pflanzenschutzmittel auf der Basis von Metaldehyd und Eisen-III-Phosphat | sämtliche anderen bewilligten Pflanzenschutzmittel |
-| c. Insektizide | Getreidehähnchen bei Getreide | Pflanzenschutzmittel auf der Basis von Spinosad | sämtliche anderen bewilligten Pflanzenschutzmittel |
-|  | Kartoffelkäfer bei Kartoffeln | Pflanzenschutzmittel auf der Basis von Azadirachtin, Spinosad oder auf der Basis von *Bacillus thuringiensis* | sämtliche anderen bewilligten Pflanzenschutzmittel |
-|  | Blattläuse bei Speisekartoffeln, Eiweisserbsen, Ackerbohnen, Tabak, Rüben (Futter- und Zuckerrüben) und Sonnenblumen | Pflanzenschutzmittel auf der Basis von Pirimicarb, Pymetrozin, Spirotetramat und Flonicamid | sämtliche anderen bewilligten Pflanzenschutzmittel |
-|  | Maiszünsler bei Körnermais | Pflanzenschutzmittel auf der Basis von*Trichogramme spp.* | sämtliche anderen bewilligten Pflanzenschutzmittel |
+| Kultur | Wirkstoffe, die im ÖLN einsetzbar sind, pro Schädling |
+|---|---|
+| a. Getreide | Getreidehähnchen: Spinosad |
+| b. Raps | Rapsglanzkäfer: sämtliche zugelassenen Wirkstoffe, mit Ausnahme der Wirkstoffe nach Ziffer 6.1.1. |
+| c. Zuckerrüben | Blattläuse: Pirimicarb, Spirotetramat, Flonicamid. |
+| d. Kartoffeln | Kartoffelkäfer: Azadirachtin, Spinosad oder auf der Basis von *Bacillus thuringiensis**<br>*Blattläuse: Pymetrozin, Spirotetramat und Flonicamid. |
+| e. Eiweisserbsen, Ackerbohnen, Tabak, und Sonnenblumen | Blattläuse: Pirimicarb, Pymetrozin, Spirotetramat und Flonicamid |
+| f. Körnermais | Maiszünsler: *Trichogramme spp.* |
 
 ### 6.3 Sonderbewilligungen
 
-- 6.3.1 Sonderbewilligungen für Pflanzenschutzmassnahmen sind nach den vom BLW genehmigten Weisungen der Konferenz der kantonalen Pflanzenschutzdienste vom 12. Juli 2018[^182] zu erteilen. Die Sonderbewilligungen werden schriftlich und zeitlich befristet in Form von Einzelbewilligungen oder in epidemischen Fällen als Bewilligungen für räumlich begrenzte Gebiete erteilt. Sie beinhalten Angaben zur Anlage unbehandelter Kontrollfenster. Einzelbewilligungen sind mit einer Beratung der zuständigen Fachstelle zu verbinden. Die Regelung der Kosten liegt im Kompetenzbereich der Kantone.
-- 6.3.2 Die kantonalen Fachstellen für Pflanzenschutz führen eine Liste der erteilten Sonderbewilligungen, die Angaben über Betriebe, Kulturen, Flächen und Zielorganismen enthält. Sie stellen die Liste dem BLW jährlich zu.
+- 6.3.1 Die Sonderbewilligungen werden schriftlich und zeitlich befristet in Form von Einzelbewilligungen oder, in epidemischen Fällen bzw. einer Massenvermehrung von Schaderregern, als Bewilligungen für räumlich begrenzte Gebiete (regionale Sonderbewilligung) erteilt. Sie beinhalten Angaben zur Anlage unbehandelter Kontrollfenster. Einzelbewilligungen sind mit einer Beratung der zuständigen Fachstelle zu verbinden. Die Regelung der Kosten liegt im Kompetenzbereich der Kantone.
+- 6.3.2 Die zuständigen kantonalen Fachstellen führen eine Liste der erteilten Sonderbewilligungen, die Angaben über Betriebe, Kulturen, Flächen und Zielorganismen enthält. Sie stellen die Liste dem BLW jährlich zu. Zudem übermitteln sie dem BLW jährlich eine Schätzung der Flächen von Kulturen, auf denen Wirkstoffe nach 6.1.1 aufgrund der Bestimmung in Ziffer 6.1.2 oder mit einer regionalen Sonderbewilligung nach Ziffer 6.3.1 verwendet wurden.
 - 6.3.3 Der Bewirtschafter oder die Bewirtschafterin muss die Sonderbewilligung vor der Behandlung einholen.
 
 ## 7 Ausnahmen für die Produktion von Saat- und Pflanzgut
@@ -1915,8 +2153,8 @@ Anhang 1
   - a. besondere arbeitstechnische Umstände wie die geringe Feldbreite zwischen zwei Hecken dies verlangen; oder
   - b. die Hecke nicht auf der eigenen Betriebsfläche liegt.
 - 9.5 Auf den Flächen, für die der Kanton die Bewilligung nach Ziffer 9.4 erteilt, dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden.
-- 9.6 Entlang von oberirdischen Gewässern ist ein mindestens 6 m breiter Pufferstreifen anzulegen, der nicht umgebrochen wird. Einzelstockbehandlungen von Problempflanzen und Düngung sind ab dem vierten Meter zulässig. Der Streifen wird bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41*a* GSchV[^183] festgelegt wurde oder bei denen nach Artikel 41*a* Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie gemessen. Bei den übrigen Fliessgewässern und bei stehenden Gewässern wird ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und bewirtschaften», KIP/PIOCH 2016,[^184] gemessen.
-- 9.7 Entlang von Flachmooren, Trockenwiesen und ‑weiden sowie Amphibienlaichgebieten sind die Bewirtschaftungsvorschriften und Ausmasse der Pufferzonen nach den Artikeln 18*a* und 18*b* NHG[^185] einzuhalten.
+- 9.6 Entlang von oberirdischen Gewässern ist ein mindestens 6 m breiter Pufferstreifen anzulegen, der nicht umgebrochen wird. Einzelstockbehandlungen von Problempflanzen und Düngung sind ab dem vierten Meter zulässig. Der Streifen wird bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41*a* GSchV[^216] festgelegt wurde oder bei denen nach Artikel 41*a* Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie gemessen. Bei den übrigen Fliessgewässern und bei stehenden Gewässern wird ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und bewirtschaften», KIP/PIOCH 2016,[^217] gemessen.
+- 9.7 Entlang von Flachmooren, Trockenwiesen und ‑weiden sowie Amphibienlaichgebieten sind die Bewirtschaftungsvorschriften und Ausmasse der Pufferzonen nach den Artikeln 18*a* und 18*b* NHG[^218] einzuhalten.
 
 Anhang 2
 
@@ -2012,6 +2250,11 @@ Es gilt folgender Höchstbesatz:
 - 4.2.7 Die Beweidung erfolgt frühestens 20 Tage nach der Schneeschmelze.
 - 4.2.8 Für Kunststoffweidenetze gilt Ziffer 4.1.9.
 
+### 4.2a Umtriebsweide mit Herdenschutzmassnahmen
+
+- 4.2a.1 Es gelten die Bestimmungen nach Ziffer 4.2.
+- 4.2a.2 Die Herdenschutzmassnahmen richten sich nach den zumutbaren Schutzmassnahmen nach Artikel 10<sup>quinquies</sup> Absatz 1 der Jagdverordnung vom 29. Februar 1988[^219].
+
 ### 4.3 Übrige Weiden
 
 - 4.3.1 Schafweiden, welche die Anforderungen für ständige Behirtung oder Umtriebsweide nicht erfüllen, gelten als übrige Weiden.
@@ -2040,9 +2283,9 @@ Anhang 4
 
 ## A Biodiversitätsförderflächen
 
-## 1 Extensiv genutzte Wiesen
+### 1 Extensiv genutzte Wiesen
 
-### 1.1 Qualitätsstufe I
+#### 1.1 Qualitätsstufe I
 
 - 1.1.1
   Die Flächen müssen jährlich mindestens einmal gemäht werden. Der erste Schnitt darf frühestens vorgenommen werden:
@@ -2053,24 +2296,24 @@ Anhang 4
 - 1.1.3 Die Flächen dürfen nur gemäht werden. Bei günstigen Bodenverhältnissen und sofern nichts anderes vereinbart ist, können sie zwischen 1. September und 30. November beweidet werden.
 - 1.1.4 Auf Flächen mit unbefriedigender botanischer Zusammensetzung kann die kantonale Behörde nach Rücksprache mit der kantonalen Fachstelle für Naturschutz eine geeignete Bewirtschaftungsform oder die mechanische oder chemische Entfernung der Vegetation zum Zweck einer Neuansaat bewilligen.
 
-### 1.2 Qualitätsstufe II
+#### 1.2 Qualitätsstufe II
 
 - 1.2.1 Die botanische Qualität nach Artikel 59 wird anhand von Indikatorpflanzen erhoben. Diese weisen auf einen nährstoffarmen Boden und artenreichen Bestand hin und müssen regelmässig vorkommen.
 
-## 2 Wenig intensiv genutzte Wiesen
+### 2 Wenig intensiv genutzte Wiesen
 
-### 2.1 Qualitätsstufe I
+#### 2.1 Qualitätsstufe I
 
 - 2.1.1 Pro Hektare und Jahr ist eine Düngung mit maximal 30 kg verfügbarem Stickstoff zugelassen. Stickstoff darf nur in Form von Mist oder Kompost zugeführt werden. Sind auf dem gesamten Betrieb nur Vollgüllesysteme vorhanden, so ist verdünnte Vollgülle in kleiner Gabe (max. 15 kg verfügbarer Stickstoff pro ha und Gabe) zulässig, jedoch nicht vor dem ersten Schnitt.
 - 2.1.2 Im Übrigen gelten die Voraussetzungen und Auflagen nach Ziffer 1.1.
 
-### 2.2 Qualitätsstufe II
+#### 2.2 Qualitätsstufe II
 
 - 2.2.1 Die botanische Qualität nach Artikel 59 wird anhand von Indikatorpflanzen erhoben. Diese weisen auf einen nährstoffarmen Boden und artenreichen Bestand hin und müssen regelmässig vorkommen.
 
-## 3 Extensiv genutzte Weiden
+### 3 Extensiv genutzte Weiden
 
-### 3.1 Qualitätsstufe I
+#### 3.1 Qualitätsstufe I
 
 - 3.1.1 Die Düngung durch die Weidetiere ist erlaubt. Es darf keine Zufütterung auf der Weide stattfinden.
 - 3.1.2 Die Flächen müssen mindestens einmal jährlich beweidet werden. Säuberungsschnitte sind erlaubt.
@@ -2079,41 +2322,41 @@ Anhang 4
   - a. Intensive Wiesenpflanzen wie ital. Raigras, engl. Raigras, Wiesenfuchsschwanz, Knaulgras, Wiesen- und gemeines Rispengras, scharfer und kriechender Hahnenfuss und Weissklee dominieren mehr als 20 Prozent der Fläche.
   - b. Zeigerpflanzen für Übernutzung oder Lägerflächen wie Blacken, guter Heinrich, Brennnesseln oder Disteln dominieren mehr als 10 Prozent der Fläche.
 
-### 3.2 Qualitätsstufe II
+#### 3.2 Qualitätsstufe II
 
 - 3.2.1 Die botanische Qualität nach Artikel 59 wird anhand von Indikatorpflanzen oder anhand von für die Biodiversität förderliche Strukturen erhoben. Die Indikatorpflanzen weisen auf einen nährstoffarmen Boden und artenreichen Bestand hin und müssen regelmässig vorkommen. Die für die Biodiversität förderlichen Strukturen müssen regelmässig vorkommen.
 
-## 4 Waldweiden (Wytweiden)
+### 4 Waldweiden (Wytweiden)
 
-### 4.1 Qualitätsstufe I
+#### 4.1 Qualitätsstufe I
 
 - 4.1.1 Hofdünger, Kompost und nicht stickstoffhaltige Mineraldünger dürfen nur mit Bewilligung der für die Forstwirtschaft zuständigen kantonalen Stellen ausgebracht werden.
 - 4.1.2 Anrechenbar und zu Beiträgen berechtigt ist nur der Weideanteil.
 - 4.1.3 Im Übrigen gelten die Bestimmungen nach Ziffer 3.1.
 
-### 4.2 Qualitätsstufe II
+#### 4.2 Qualitätsstufe II
 
 - 4.2.1 Die botanische Qualität nach Artikel 59 wird anhand von Indikatorpflanzen oder anhand von für die Biodiversität förderliche Strukturen erhoben. Die Indikatorpflanzen weisen auf einen nährstoffarmen Boden und artenreichen Bestand hin und müssen regelmässig vorkommen. Die für die Biodiversität förderlichen Strukturen müssen regelmässig vorkommen.
 
-## 5 Streueflächen
+### 5 Streueflächen
 
-### 5.1 Qualitätsstufe I
+#### 5.1 Qualitätsstufe I
 
 - 5.1.1 Streueflächen dürfen nicht vor dem 1. September geschnitten werden.
 
-### 5.2 Qualitätsstufe II
+#### 5.2 Qualitätsstufe II
 
 - 5.2.1 Die botanische Qualität nach Artikel 59 wird anhand von Indikatorpflanzen erhoben. Diese weisen auf einen nährstoffarmen Boden und artenreichen Bestand hin und müssen regelmässig vorkommen.
 
-## 6 Hecken, Feld- und Ufergehölze
+### 6 Hecken, Feld- und Ufergehölze
 
-### 6.1 Qualitätsstufe I
+#### 6.1 Qualitätsstufe I
 
 - 6.1.1 Hecken, Feld- und Ufergehölze müssen beidseitig einen Grün- oder Streueflächenstreifen zwischen 3 m und 6 m Breite aufweisen. Ein beidseitiger Streifen wird nicht vorausgesetzt, wenn eine Seite nicht auf der eigenen oder der gepachteten landwirtschaftlichen Nutzfläche liegt oder wenn die Hecke, das Feld- oder Ufergehölz an eine Strasse, einen Weg, eine Mauer oder einen Wasserlauf grenzt.
 - 6.1.2 Der Grün- oder Streueflächenstreifen muss unter Einhaltung der Schnittzeitpunkte nach Ziffer 1.1.1 mindestens alle drei Jahre gemäht und darf zu den Terminen nach Ziffer 1.1.3 beweidet werden. Grenzt er an Weiden, so darf er nach den Schnittzeitpunkten nach Ziffer 1.1.1 beweidet werden.
 - 6.1.3 Das Gehölz muss mindestens alle acht Jahre sachgerecht gepflegt werden. Die Pflege ist während der Vegetationsruhe vorzunehmen. Sie muss abschnittsweise auf maximal einem Drittel der Fläche erfolgen.
 
-### 6.2 Qualitätsstufe II
+#### 6.2 Qualitätsstufe II
 
 - 6.2.1 Die Hecke, Feld- oder das Ufergehölz darf nur einheimische Strauch- und Baumarten aufweisen.
 - 6.2.2 Die Hecke, Feld- oder das Ufergehölz muss durchschnittlich mindestens fünf verschiedene Strauch- und Baumarten pro 10 Laufmeter aufweisen.
@@ -2121,17 +2364,17 @@ Anhang 4
 - 6.2.4 Die Breite der Hecke oder des Feld- oder Ufergehölzes muss exklusive Krautsaum mindestens 2 m betragen.
 - 6.2.5 Der Grün- und Streueflächenstreifen darf jährlich höchstens zwei Mal genutzt werden. Die erste Nutzung darf frühestens nach den in Ziffer 1.1.1 bestimmten Terminen erfolgen, die zweite frühestens sechs Wochen nach der ersten.
 
-## 7 Uferwiese entlang von Fliessgewässern
+### 7 Uferwiese
 
-### 7.1 Qualitätsstufe I
+#### 7.1 Qualitätsstufe I
 
 - 7.1.1 Die Flächen müssen jährlich mindestens einmal gemäht werden.
 - 7.1.2 Die Flächen dürfen nur gemäht werden. Bei günstigen Bodenverhältnissen und sofern nichts anderes vereinbart ist, können sie zwischen 1. September und 30. November beweidet werden.
-- 7.1.3 Die maximale Breite darf 12 m nicht überschreiten. Bei grösseren Gewässerräumen kann die maximale Breite dem Abstand vom Gewässer bis zur Grenze des nach Artikel 41*a* GSchV[^186] festgelegten Gewässerraums entsprechen.
+- 7.1.3 Die maximale Breite darf 12 m nicht überschreiten. Bei grösseren Gewässerräumen kann die maximale Breite dem Abstand vom Gewässer bis zur Grenze des nach Artikel 41*a* GSchV[^220] festgelegten Gewässerraums entsprechen.
 
-## 8 Buntbrachen
+### 8 Buntbrachen
 
-### 8.1 Qualitätsstufe I
+#### 8.1 Qualitätsstufe I
 
 - 8.1.1 Begriff: Flächen, die vor der Aussaat als Ackerflächen genutzt oder mit Dauerkulturen belegt waren.
 - 8.1.2 Die Buntbrache muss mindestens zwei Jahre und darf maximal acht Jahre am gleichen Standort bestehen bleiben. Sie muss bis mindestens zum 15. Februar des dem Beitragsjahr folgenden Jahres bestehen bleiben.
@@ -2139,31 +2382,31 @@ Anhang 4
 - 8.1.4 Die Buntbrachefläche darf ab dem zweiten Standjahr nur zwischen dem 1. Oktober und dem 15. März und nur zur Hälfte geschnitten werden. Auf der geschnittenen Fläche ist eine oberflächliche Bodenbearbeitung zulässig. Bei grossem Unkrautdruck kann im ersten Jahr ein Reinigungsschnitt vorgenommen werden.
 - 8.1.5 Auf geeigneten Flächen kann der Kanton eine Spontanbegrünung bewilligen.
 
-## 9 Rotationsbrachen
+### 9 Rotationsbrachen
 
-### 9.1 Qualitätsstufe I
+#### 9.1 Qualitätsstufe I
 
 - 9.1.1 Begriff: Flächen, die vor der Aussaat als offene Ackerflächen genutzt oder mit Dauerkulturen belegt waren.
 - 9.1.2 Die Flächen müssen zwischen dem 1. September und dem 30. April angesät werden und bis zum 15. Februar des dem Beitragsjahr folgenden Jahres bestehen bleiben (einjährige Rotationsbrache) oder bis zum 15. September des zweiten oder dritten Beitragsjahres bestehen bleiben (zwei- oder dreijährige Rotationsbrache).
-- 9.1.3 Die Rotationsbrache darf nur zwischen dem 1. Oktober und dem 15. März geschnitten werden. Bei Flächen im Zuströmbereich Z nach Artikel 29 GSchV[^187] kann der Kanton einen zusätzlichen Schnitt nach dem 1. Juli bewilligen.
+- 9.1.3 Die Rotationsbrache darf nur zwischen dem 1. Oktober und dem 15. März geschnitten werden. Bei Flächen im Zuströmbereich Z nach Artikel 29 GSchV[^221] kann der Kanton einen zusätzlichen Schnitt nach dem 1. Juli bewilligen.
 - 9.1.4 Die gleiche Parzelle darf nach einer Brache frühestens in der vierten Vegetationsperiode wieder mit einer Brache belegt werden.
 
-## 10 Ackerschonstreifen
+### 10 Ackerschonstreifen
 
-### 10.1 Qualitätsstufe I
+#### 10.1 Qualitätsstufe I
 
 - 10.1.1
   Begriff: extensiv bewirtschaftete Randstreifen von Ackerkulturen, die:
   - a. auf der gesamten Längsseite der Ackerkulturen angelegt sind; und
-  - b. mit Getreide, Raps, Sonnenblumen, Körnerleguminosen oder Lein angesät werden.
+  - b. mit Getreide, Hirse, Raps, Sonnenblumen, Körnerleguminosen oder Lein angesät werden.
 - 10.1.2 Es dürfen keine stickstoffhaltigen Dünger ausgebracht werden.
 - 10.1.3 Die breitflächige mechanische Bekämpfung von Unkräutern ist verboten.
 - 10.1.4 Der Kanton kann in begründeten Fällen eine flächige mechanische Unkrautbekämpfung bewilligen. Dabei erlischt die Beitragsberechtigung für das entsprechende Jahr.
 - 10.1.5 Ackerschonstreifen müssen auf der gleichen Fläche in mindestens zwei aufeinander folgenden Hauptkulturen angelegt werden.
 
-## 11 Saum auf Ackerfläche
+### 11 Saum auf Ackerfläche
 
-### 11.1 Qualitätsstufe I
+#### 11.1 Qualitätsstufe I
 
 - 11.1.1
   Begriff: Flächen, die:
@@ -2173,9 +2416,9 @@ Anhang 4
 - 11.1.3 Die Hälfte des Saums muss alternierend einmal jährlich geschnitten werden. Bei grossem Unkrautdruck können im ersten Jahr Reinigungsschnitte vorgenommen werden.
 - 11.1.4 Auf geeigneten Flächen kann der Kanton eine Umwandlung von Buntbrachen in einen Saum auf Ackerfläche oder eine Spontanbegrünung bewilligen.
 
-## 12 Hochstamm-Feldobstbäume
+### 12 Hochstamm-Feldobstbäume
 
-### 12.1 Qualitätsstufe I
+#### 12.1 Qualitätsstufe I
 
 - 12.1.1 Begriff: Kernobst-, Steinobst- und Nussbäume sowie Edelkastanienbäume.
 - 12.1.2 Beiträge werden erst ab 20 zu Beiträgen berechtigenden Hochstamm-Feldobstbäumen pro Betrieb ausgerichtet.
@@ -2189,9 +2432,9 @@ Anhang 4
 - 12.1.7 Es dürfen keine Herbizide eingesetzt werden, um den Stamm frei zu halten, ausgenommen bei jungen Bäumen von weniger als fünf Jahren.
 - 12.1.8 Hochstamm-Feldobstbäume mit einem Abstand von weniger als 10 m ab dem Stamm zu Waldrand, Hecken, Feld- und Ufergehölzen sowie Gewässern dürfen nicht mit Pflanzenschutzmitteln behandelt werden.
 - 12.1.9 Bis zum 10. Standjahr ab Pflanzung ist eine fachgerechte Baumpflege durchzuführen. Diese beinhaltet Formierung und Schnitt, Stamm- und Wurzelschutz sowie eine bedarfsgerechte Düngung.
-- 12.1.10 Quarantäneorganismen nach der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^188] und der gestützt darauf erlassenen Ausführungsverordnung sind gemäss den Anordnungen der kantonalen Pflanzenschutzstellen zu bekämpfen.
+- 12.1.10 Quarantäneorganismen nach der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^222] und der gestützt darauf erlassenen Ausführungsverordnung sind gemäss den Anordnungen der kantonalen Pflanzenschutzstellen zu bekämpfen.
 
-### 12.2 Qualitätsstufe II
+#### 12.2 Qualitätsstufe II
 
 - 12.2.1 Für die Biodiversität förderliche Strukturen nach Artikel 59 müssen regelmässig vorkommen.
 - 12.2.2 Die Fläche mit Hochstamm-Feldobstbäumen muss mindestens 20 Aren betragen und mindestens 10 Hochstamm-Feldobstbäume enthalten.
@@ -2224,63 +2467,64 @@ Anhang 4
 
 - 12.2.11 Die Kriterien der Qualitätsstufe II können überbetrieblich erfüllt werden. Die Kantone regeln das Verfahren.
 
-## 13 Einheimische standortgerechte Einzelbäume und Alleen
+### 13 Einheimische standortgerechte Einzelbäume und Alleen
 
-### 13.1 Qualitätsstufe I
+#### 13.1 Qualitätsstufe I
 
 - 13.1.1 Der Abstand zwischen zwei zu Beiträgen berechtigenden Bäumen beträgt mindestens 10 m.
 - 13.1.2 Unter den Bäumen darf in einem Radius von mindestens 3 m kein Dünger ausgebracht werden.
 
-## 14 Rebflächen mit natürlicher Artenvielfalt
+### 14 Rebflächen mit natürlicher Artenvielfalt
 
-### 14.1 Qualitätsstufe I
+#### 14.1 Qualitätsstufe I
 
 - 14.1.1 Die Düngung ist nur im Unterstockbereich erlaubt.
 - 14.1.2 Der Schnitt muss alternierend in jeder zweiten Fahrgasse erfolgen. Der zeitliche Abstand zwischen zwei Schnitten derselben Fläche muss mindestens sechs Wochen betragen; ein Schnitt der gesamten Fläche kurz vor der Weinernte ist erlaubt.
 - 14.1.3 Das oberflächliche Einarbeiten des organischen Materials ist jährlich in jeder zweiten Fahrgasse erlaubt.
-- 14.1.4 Als Pflanzenschutzmittel dürfen nur Blattherbizide im Unterstockbereich und für Einzelstockbehandlungen bei Problemunkräutern eingesetzt werden. Zulässig sind nur biologische und biotechnische Methoden gegen Insekten, Milben und Pilzkrankheiten oder chemisch-synthetische Produkte der Klasse N (schonend für Raubmilben, Bienen und Parasitoide).
+- 14.1.4 Als Pflanzenschutzmittel dürfen nur Blattherbizide im Unterstockbereich auf einer Breite von höchstens 50 cm und für Einzelstockbehandlungen bei Problemunkräutern eingesetzt werden. Zulässig sind nur biologische und biotechnische Methoden gegen Insekten, Milben und Pilzkrankheiten oder chemisch-synthetische Produkte der Klasse N (schonend für Raubmilben, Bienen und Parasitoiden).
 - 14.1.5 Bei Wendezonen und privaten Zufahrtswegen, Böschungen und an Rebflächen angrenzenden bewachsenen Flächen muss der Boden mit natürlicher Vegetation bedeckt sein. Es dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden, Einzelstockbehandlungen von Problempflanzen sind zulässig.
 - 14.1.6
   Rebflächen mit natürlicher Artenvielfalt, einschliesslich Wendezonen, sind nicht anrechenbar, wenn sie eines der folgenden Kriterien erfüllen:
-  - a. Der Gesamtanteil an Fettwiesengräsern (vor allem *Lolium perenne*, *Poa pratensis*, *Festuca rubra Agropyron repens*) und Löwenzahn (*Tarax**a**cum officinale*) beträgt mehr als 66 Prozent der Gesamtfläche.
+  - a. Der Gesamtanteil an Fettwiesengräsern (vor allem *Lolium perenne*, *Poa pratensis*, *Festuca rubra Agropyron repens*) und Löwenzahn (*Taraxacum officinale*) beträgt mehr als 66 Prozent der Gesamtfläche.
   - b. Der Anteil invasiver Neophyten beträgt mehr als 5 Prozent der Gesamtfläche.
 - 14.1.7 Teilflächen können ausgeschlossen werden.
 
-### 14.2 Qualitätsstufe II
+#### 14.2 Qualitätsstufe II
 
 - 14.2.1 Die botanische Qualität nach Artikel 59 wird anhand von Indikatorpflanzen und anhand von für die Biodiversität förderliche Strukturen erhoben. Die Indikatorpflanzen weisen auf einen nährstoffarmen Boden und artenreichen Bestand hin und müssen regelmässig vorkommen. Die für die Biodiversität förderlichen Strukturen müssen regelmässig vorkommen.
 - 14.2.2 Für Flächen, welche die Kriterien der Qualitätsstufe II für die Biodiversitätsbeiträge erfüllen, können im Einvernehmen mit der kantonalen Naturschutzfachstelle Ausnahmen von den Grundsätzen der Qualitätsstufe I bewilligt werden.
 
-## 15 Artenreiche Grün- und Streueflächen im Sömmerungsgebiet
+### 15 Artenreiche Grün- und Streueflächen im Sömmerungsgebiet
 
-### 15.1 Qualitätsstufe II
+#### 15.1 Qualitätsstufe II
 
-- 15.1.1 Beiträge werden ausgerichtet für alpwirtschaftlich genutzte Wiesen, Weiden und Streueflächen im Sömmerungsgebiet. Als Streueflächen gelten Flächen nach Artikel 21 LBV[^189]. Heuwiesen im Sömmerungsgebiet, die zur Dauergrünfläche gehören, berechtigen nicht zu diesen Beiträgen.
+- 15.1.1 Beiträge werden ausgerichtet für alpwirtschaftlich genutzte Wiesen, Weiden und Streueflächen im Sömmerungsgebiet. Als Streueflächen gelten Flächen nach Artikel 21 LBV[^223]. Heuwiesen im Sömmerungsgebiet, die zur Dauergrünfläche gehören, berechtigen nicht zu diesen Beiträgen.
 - 15.1.2 Indikatorpflanzen nach Artikel 59, die auf einen nährstoffarmen und artenreichen Bestand hinweisen, müssen regelmässig vorkommen.
-- 15.1.3 Für Objekte von nationaler Bedeutung aus Inventaren nach Artikel 18*a* NHG[^190] können Beiträge ausgerichtet werden, wenn sie als Biodiversitätsförderflächen im Sömmerungsgebiet angemeldet sind, der Schutz mit Vereinbarungen zwischen dem Kanton und den Bewirtschaftern und Bewirtschafterinnen sichergestellt ist und die entsprechenden Anforderungen erfüllt sind.
+- 15.1.3 Für Objekte von nationaler Bedeutung aus Inventaren nach Artikel 18*a* NHG[^224] können Beiträge ausgerichtet werden, wenn sie als Biodiversitätsförderflächen im Sömmerungsgebiet angemeldet sind, der Schutz mit Vereinbarungen zwischen dem Kanton und den Bewirtschaftern und Bewirtschafterinnen sichergestellt ist und die entsprechenden Anforderungen erfüllt sind.
 - 15.1.4 Die biologische Qualität sowie die Flächengrösse müssen während der Verpflichtungsdauer mindestens konstant bleiben.
 - 15.1.5 Eine Düngung der Fläche nach den Vorgaben von Artikel 30 ist zulässig, wenn die floristische Qualität erhalten bleibt.
 
-## 16 Regionsspezifische Biodiversitätsförderflächen
+### 16 Regionsspezifische Biodiversitätsförderflächen
 
-### 16.1 Qualitätsstufe I
+#### 16.1 Qualitätsstufe I
 
 - 16.1.1 Begriff: ökologisch wertvolle natürliche Lebensräume, die keinem der nach den Ziffern 1–15 und 17 beschriebenen Elemente entsprechen.
 - 16.1.2 Die Auflagen und Bewilligung sind von der kantonalen Naturschutzfachstelle in Absprache mit dem kantonalen Landwirtschaftsamt und dem BLW festzulegen.
 
-### 17 Blühstreifen für Bestäuber und andere Nützlinge
+### 17 Getreide in weiter Reihe
 
 #### 17.1 Qualitätsstufe I
 
-- 17.1.1 Begriff: Flächen, die vor der Aussaat als Ackerflächen genutzt oder mit Dauerkulturen belegt waren.
-- 17.1.2 Bei grossem Unkrautdruck kann ein Reinigungsschnitt vorgenommen werden.
-- 17.1.3 Die Flächen müssen vor dem 15. Mai angesät werden.
-- 17.1.4 Die Flächen mit Mischungen für einjährige Blühstreifen müssen jedes Jahr neu angesät werden.
-- 17.1.5 Die einzelnen Flächen dürfen nicht grösser sein als 50 Aren.
+- 17.1.1 Begriff: Flächen mit Sommer- oder Wintergetreide, bei denen mindestens 40 Prozent der Anzahl Reihen über die Breite der Sämaschine ungesät sind.
+- 17.1.2 Der Reihenabstand in ungesäten Bereichen muss mindestens 30 cm betragen.
+- 17.1.3 Der Einsatz von Pflanzenschutzmitteln, die gestützt auf die PSMV[^225] im Feldbau für Getreide zugelassen sind, ist unter Vorbehalt von Ziffer 17.1.4 erlaubt.
+- 17.1.4 Problempflanzen dürfen im Frühjahr entweder durch einmaliges Striegeln bis zum 15. April oder durch eine einmalige Herbizidanwendung bekämpft werden.
+- 17.1.5 Untersaaten mit Klee oder Klee-Grasmischungen sind erlaubt.
+- 17.1.6 Die Kombination von Getreide in weiter Reihe mit Ackerschonstreifen auf derselben Fläche ist nicht erlaubt.
 
-##### B Vernetzung
+## B Vernetzung
 
-## 1 Ausgangszustand
+### 1 Ausgangszustand
 
 - 1.1
   Ein abgegrenztes Gebiet muss definiert und auf einem Plan dargestellt werden. Dieser muss den Ausgangszustand der einzelnen Lebensräume aufzeigen. Im Plan müssen mindestens folgende Elemente aufgeführt werden:
@@ -2290,7 +2534,7 @@ Anhang 4
   - d. Sömmerungsgebiet, Wald, Grundwasserschutzzonen, Bauzonen.
 - 1.2 Der Ausgangszustand muss beschrieben werden.
 
-## 2 Definition der Ziele
+### 2 Definition der Ziele
 
 - 2.1 Die Ziele im Hinblick auf die Förderung der botanischen und faunistischen Vielfalt sind zu definieren. Sie müssen auf publizierten nationalen, regionalen oder lokalen Inventaren, wissenschaftlichen Grundlagen, Zielvorstellungen oder Leitbildern basieren. Sie müssen das spezifische Entwicklungspotenzial für Flora und Fauna des bezeichneten Gebietes berücksichtigen.
 - 2.2
@@ -2311,11 +2555,11 @@ Anhang 4
   - c. zur Erweiterung von Naturschutzflächen sowie zu deren Pufferung.
 - 2.4 Synergien mit Projekten in den Bereichen Ressourcennutzung, Landschaftsgestaltung und Artenförderung sind zu nutzen.
 
-## 3 Soll-Zustand
+### 3 Soll-Zustand
 
 - 3.1 Der Sollzustand der räumlichen Anordnung der Biodiversitätsförderflächen ist auf einem Plan darzustellen.
 
-## 4 Umsetzung
+### 4 Umsetzung
 
 - 4.1
   In einem Umsetzungskonzept sind aufzuzeigen:
@@ -2326,39 +2570,26 @@ Anhang 4
 - 4.2 Damit ein Betrieb Vernetzungsbeiträge beziehen kann, muss eine fachkompetente einzelbetriebliche Beratung oder eine gleichwertige Beratung in Kleingruppen stattfinden. Die Projektträgerschaft schliesst mit den Bewirtschaftern und Bewirtschafterinnen Vereinbarungen ab.
 - 4.3 Nach vier Jahren muss ein Zwischenbericht erstellt werden, der die Zielerreichung dokumentiert.
 
-## 5 Weiterführung von Vernetzungsprojekten
+### 5 Weiterführung von Vernetzungsprojekten
 
 - 5.1 Vor Ablauf der achtjährigen Projektdauer ist der Zielerreichungsgrad zu überprüfen. Die definierten Umsetzungsziele müssen für eine Weiterführung des Projektes zu 80 Prozent erreicht werden. In begründeten Fällen kann davon abgewichen werden.
 - 5.2 Die Zielsetzungen (Umsetzungsziele und Massnahmen) sind zu überprüfen und anzupassen. Der Projektbericht muss den Mindestanforderungen an die Vernetzung (Ziff. 2–4) entsprechen.
 
 Anhang 5
 
-(Art. 71 Abs. 1 und 4)
+(Art. 71*g*Abs. 1 und 4)
 
 # Spezifische Anforderungen des Programms zur graslandbasierten Milch- und Fleischproduktion (GMF)
 
 ## 1 Definition der Futtermittel und der Ration
 
-- 1.1 Zum Grundfutter zählen:
-- 1.1.1
-  Rau- und Saftfutter:
-  - a. Dauer- und Kunstwiesen/-weiden (frisch, siliert, getrocknet);
-  - b. Ganzpflanzenmais (frisch, siliert, getrocknet);
-  - c. für Rindviehmast: Mischungen aus Spindel und Körnern des Maiskolbens/Maiskolbenschrot/Maiskolbensilage (Corn-Cob-Mix); bei den übrigen Tierkategorien gelten diese Mischungen als Kraftfutter;
-  - d. Getreide-Ganzpflanzensilage;
-  - e. Futterrüben;
-  - f. Zuckerrüben;
-  - g. Zuckerrübenschnitzel frisch und siliert;
-  - h. Rübenblätter;
-  - i. Chicorée-Wurzeln;
-  - j. Kartoffeln;
-  - k. Abgang aus der Obst- und Gemüseverwertung;
-  - l. Biertreber frisch und siliert;
-  - m. verfüttertes Stroh.
-- 1.1.2
+- 1.1 Als Grundfutter für GMF zählen:
+- 1.1.1 Grundfutter nach Artikel 28 LBV[^226];
+- 1.1.2 für die Rindviehmast: Mischungen aus Spindel und Körnern des Maiskolbens/Maiskolbenschrot/Maiskolbensilage (Corn-Cob-Mix);
+- 1.1.3
   Nebenprodukte aus der Verarbeitung von Lebensmitteln:
-  - a. Zuckerrübenschnitzel getrocknet;
-  - b. Biertreber getrocknet;
+  - a. Biertreber frisch, siliert und getrocknet;
+  - b. Zuckerrübenschnitzel getrocknet;
   - c. Nebenprodukte der Trocken- und Schälmüllerei: Weizenkleie, Haferabfallmehl, Dinkel- und Haferspelzen, Dinkelspreu und Kornspreuer sowie Gemische davon.
 - 1.2 Als Wiesen- und Weidefutter gilt das auf Weideflächen geweidete Futter und das Erntegut von Dauerwiesen und Kunstwiesen sowie das Erntegut von Zwischenkulturen zu Fütterungszwecken.
 - 1.3 Weitere nicht aufgezählte Futtermittel und Futterkomponenten gelten als Ergänzungsfutter.
@@ -2372,9 +2603,9 @@ Anhang 5
 
 ## 3 Anforderungen an die Futterbilanz
 
-- 3.1 Der Bewirtschafter oder die Bewirtschafterin muss anhand einer Futterbilanz jährlich nachweisen, dass die Anforderungen auf dem Betrieb erfüllt sind. Für die Bilanzierung gilt die Methode «GMF-Futterbilanz»[^191] des BLW. Die «GMF-Futterbilanz» richtet sich nach der Wegleitung Suisse-Bilanz[^192]. Anwendbar sind die Versionen der Wegleitung Suisse-Bilanz mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will. Das BLW ist für die Zulassung der Software-Programme zur Berechnung der Futterbilanz zuständig.
-- 3.2 Die Futterbilanz wird für alle raufutterverzehrenden Tiere nach Artikel 27 Absatz 2 LBV[^193] zusammen erstellt.
-- 3.3 Die TS-Erträge für Wiesen und Weiden gemäss Tabelle 3 der Wegleitung Suisse-Bilanz[^194] gelten als Maximalwerte für die Futterbilanz. Werden höhere Erträge geltend gemacht, so sind diese mit einer Ertragsschätzung nachzuweisen. Der Kanton kann nicht plausible Ertragsschätzungen zurückweisen. Der Gesuchsteller oder die Gesuchstellerin muss die Plausibilität seiner Ertragsschätzungen auf Verlangen des Kantons zu seinen Lasten belegen.
+- 3.1 Der Bewirtschafter oder die Bewirtschafterin muss anhand einer Futterbilanz jährlich nachweisen, dass die Anforderungen auf dem Betrieb erfüllt sind. Für die Bilanzierung gilt die Methode «GMF-Futterbilanz»[^227] des BLW. Die «GMF-Futterbilanz» richtet sich nach der Wegleitung Suisse-Bilanz[^228]. Anwendbar sind die Versionen der Wegleitung Suisse-Bilanz mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will. Das BLW ist für die Zulassung der Software-Programme zur Berechnung der Futterbilanz zuständig.
+- 3.2 Die Futterbilanz wird für alle raufutterverzehrenden Tiere nach Artikel 27 Absatz 2 LBV[^229] zusammen erstellt.
+- 3.3 Die TS-Erträge für Wiesen und Weiden gemäss Tabelle 3 der Wegleitung Suisse-Bilanz[^230] gelten als Maximalwerte für die Futterbilanz. Werden höhere Erträge geltend gemacht, so sind diese mit einer Ertragsschätzung nachzuweisen. Der Kanton kann nicht plausible Ertragsschätzungen zurückweisen. Der Gesuchsteller oder die Gesuchstellerin muss die Plausibilität seiner Ertragsschätzungen auf Verlangen des Kantons zu seinen Lasten belegen.
 - 3.4 Von der Berechnung der Futterbilanz befreit sind Betriebe, die ausschliesslich betriebseigenes Wiesen- und Weidefutter nach Ziffer 1.2 verfüttern.
 
 ## 4 Anforderungen an die Dokumentation
@@ -2392,7 +2623,7 @@ Anhang 5
 
 Anhang 6
 
-(Art. 72 Abs. 3 und 4, 75 Abs. 1, 2<sup>bis</sup> und 3, 76 Abs. 1 sowie 115*d* Abs. 1)
+(Art. 72 Abs. 2 und 4, 75 Abs. 1 und 3, 75*a* Abs. 1 und 3, 76 Abs. 1 <br>sowie 115*d* Abs. 1)
 
 # Spezifische Anforderungen der Tierwohlbeiträge
 
@@ -2413,7 +2644,7 @@ Anhang 6
   - b. einem nicht eingestreuten Bereich.
 - 2.2
   In Liegeboxen installierte verformbare Liegematten gelten als gleichwertige Unterlage, wenn:
-  - a. der Bewirtschafter oder die Bewirtschafterin mittels Beleg einer Prüfstelle mit entsprechender Akkreditierung nach der Norm «SN EN ISO/<br> IEC 17025 Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^195] nachweisen kann, dass das betreffende Fabrikat den Anforderungen entspricht; das BLW legt fest, welche Vorgaben die Liegematten und das Prüfprogramm erfüllen müssen;
+  - a. der Bewirtschafter oder die Bewirtschafterin mittels Beleg einer Prüfstelle mit entsprechender Akkreditierung nach der Norm «SN EN ISO/<br> IEC 17025 Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^231] nachweisen kann, dass das betreffende Fabrikat den Anforderungen entspricht; das BLW legt fest, welche Vorgaben die Liegematten und das Prüfprogramm erfüllen müssen;
   - b. keine Liegematte defekt ist; und
   - c. sämtliche Liegematten ausschliesslich mit zerkleinertem Stroh eingestreut sind.
 - 2.3 Fress- und Tränkebereiche müssen befestigt sein; der Boden darf Perforierungen aufweisen.
@@ -2430,7 +2661,7 @@ Anhang 6
 - 2.6
   Die Fixierung auf einem BTS-konformen Liegebereich ist in folgenden Situationen zulässig:
   - a. bei brünstigen Tieren während maximal zwei Tagen;
-  - b. vor einem Transport während maximal zwei Tagen; die Identifikationsnummern der fixierten Tiere nach der TVD-Verordnung vom 26. Oktober 2011[^196] und das Datum müssen vor der Abweichung dokumentiert werden;
+  - b. vor einem Transport während maximal zwei Tagen; die Identifikationsnummern der fixierten Tiere nach der TVD-Verordnung vom 26. Oktober 2011[^232] und das Datum müssen vor der Abweichung dokumentiert werden;
   - c. bei hochträchtigen Rindern, die nach dem Kalben in einem Anbindestall gehalten werden, während zehn Tagen vor dem voraussichtlichen Geburtstermin.
 
 ### 3 Tiere der Pferdegattung
@@ -2581,8 +2812,9 @@ Anhang 6
   - d. soweit dies während der Fütterung, des Melkens oder der Reinigung der Auslauffläche notwendig ist.
 - 2.4
   Anforderungen an die Weidefläche:
-  - a. Für Tiere der Rindergattung und Wasserbüffel sowie für Tiere der Ziegen- und Schafgattung muss die Weidefläche so bemessen sein, dass die Tiere an den Tagen mit Auslauf auf einer Weide gemäss Ziffer 2.1 mindestens 25 Prozent ihres Tagesbedarfs an Trockensubstanz durch Weidefutter decken können.
+  - a. Pro GVE der Tiere der Rindergattung und Wasserbüffel muss eine Weidefläche von vier Aren zur Verfügung gestellt werden. Jedem Tier muss an Weidetagen Auslauf auf die Weide gewährt werden.
   - b. Pro Tier der Pferdegattung, das sich auf der Weide aufhält, muss eine Fläche von acht Aren zur Verfügung stehen; halten sich gleichzeitig fünf oder mehr Tiere auf derselben Fläche auf, so kann die Fläche pro Tier um maximal 20 Prozent verkleinert werden.
+  - c. Für Tiere der Ziegen- und Schafgattung muss die Weidefläche so bemessen sein, dass die Tiere an den Tagen mit Auslauf auf einer Weide nach Ziffer 2.1 Buchstabe a mindestens 25 Prozent ihres Tagesbedarfs an Trockensubstanz durch Weidefutter decken können.
 - 2.5
   Statt auf einer Weide kann den Tieren in folgenden Situationen Auslauf auf einer Auslauffläche gewährt werden:
   - a. während oder nach starkem Niederschlag;
@@ -2686,58 +2918,63 @@ Anhang 6
 - 6.1 Die Tiere müssen ganzjährig auf der Weide gehalten werden.
 - 6.2 Für Bisons muss für die ersten fünf Tiere eine Weidefläche von mindestens 2500 m<sup>2</sup> zur Verfügung stehen. Diese Fläche ist für jedes zusätzliche Tier um 240 m<sup>2</sup> zu vergrössern. Haben die Tiere dauernd Zugang zu befestigten Flächen, kann die Weidefläche entsprechend reduziert werden, höchstens jedoch um 500 m<sup>2</sup>.
 
+## C Anforderungen für Weidebeiträge
+
+### 1 Allgemeine Anforderungen und Dokumentation des Auslaufs
+
+- 1.1 Die allgemeinen Anforderungen und die Dokumentation des Auslaufs richten sich nach Buchstabe B Ziffer 1.
+
+### 2 Tiere der Rindergattung und Wasserbüffel
+
+- 2.1
+  Den Tieren ist wie folgt Auslauf zu gewähren:
+  - a. vom 1. Mai bis zum 31. Oktober: an mindestens 26 Tagen pro Monat auf einer Weide;
+  - b. vom 1. November bis zum 30. April an mindestens 22 Tagen pro Monat auf einer Auslauffläche oder einer Weide.
+- 2.2 Die Weidefläche muss so bemessen sein, dass die Tiere an den Tagen mit Auslauf auf einer Weide nach Ziffer 2.1 Buchstabe a mindestens 70 Prozent des Tagesbedarfs an Trockensubstanz durch Weidefutter decken können. Davon ausgenommen sind bis 160 Tage alte Kälber.
+- 2.3 Im Übrigen gelten die Anforderungen nach Buchstabe B Ziffern 2.3 und 2.5–2.7.
+
 Anhang 6a
 
-(Art. 82*d* Abs. 2 und 3 sowie 82*e* Abs. 2)
+(Art. 82*c*)
 
-# Anforderungen an den Beitrag für die Reduktion von Pflanzenschutzmitteln im Obstbau, im Rebbau und im Zuckerrübenanbau
+# Voraussetzungen und Auflagen für den Beitrag für die stickstoffreduzierte Phasenfütterung der Schweine
 
-## 1 Obstbau
+## 1 Ermittlung des Tierbestands je Tierkategorie für die Berechnung des betriebsspezifischen Grenzwerts
 
-### 1.1 Herbizidverzicht
+- 1.1 Bei Betrieben mit einem Anteil der säugenden Zuchtsauen von mehr als 50 oder weniger als 10 Prozent am Zuchtsauenbestand wird der Bestand nach Artikel 37 Absatz 2 an Tieren dieser beiden Tierkategorien berücksichtigt.
+- 1.2
+  Bei Betrieben mit einem Anteil der säugenden Zuchtsauen zwischen 10 und 50 Prozent am Zuchtsauenbestand wird der Bestand nach Artikel 37 Absatz 2 an Tieren dieser beiden Tierkategorien addiert und nach dem folgenden Schlüssel aufgeteilt:
+  - a. nicht säugende Zuchtsauen: 74 %;
+  - b. säugende Zuchtsauen: 26 %.
+- 1.3 Für den zu berücksichtigenden Bestand an abgesetzten Ferkeln wird der Bestand nach Artikel 37 Absatz 2 an säugenden und nicht säugenden Zuchtsauen addiert und mit dem Faktor 2,7 multipliziert.
+- 1.4 Bei Betrieben mit einem Anteil der säugenden Zuchtsauen von mehr als 50 Prozent am Zuchtsauenbestand und einem durchschnittlichen Bestand von mehr als 5 abgesetzten Ferkeln pro säugende Zuchtsau wird in Abweichung von Ziffer 1.3 mit 11,8 abgesetzten Ferkeln pro säugende Zuchtsau gerechnet.
+- 1.5 Für Remonten und Mastschweine sowie Eber wird der Bestand nach Artikel 37 Absatz 2 an Tieren dieser beiden Tierkategorien berücksichtigt.
 
--
-  Massnahmen:
-  - a. Verzicht auf den Einsatz von Herbiziden zwischen den Reihen; unter den Bäumen maximal eine Behandlung pro Jahr nur mit einem Blattherbizid;
-  - b. vollständiger Verzicht auf Herbizide.
+## 2 Grenzwert an Rohprotein in g/MJ VES pro Tierkategorie
 
-### 1.2 Verzicht auf Fungizide mit besonderem Risikopotenzial
+- 2.1 Der Grenzwert an Rohprotein in Gramm pro Megajoule verdauliche Energie Schwein (g/MJ VES) pro Tierkategorie beträgt:
 
--
-  Massnahme:
-  - a. Verzicht auf den Einsatz von Fungiziden gemäss der Liste «Pflanzenschutzmittel mit besonderem Risikopotenzial»[^197].
+| Tierkategorie | Grenzwert an Rohprotein in g/MJ VES; für: |  |
+|---|---|---|
+|  | Biobetriebe nach Art. 5 Abs. 1 Bst. a der Bio-Verordnung vom 22. September 1997[^233] | übrige Betriebe |
+| a. säugende Zuchtsauen | [tab]14,70 | [tab]12,00 |
+| b. nicht säugende Zuchtsauen | [tab]11,40 | [tab]10,80 |
+| c. Eber | [tab]11,40 | [tab]10,80 |
+| d. abgesetzte Ferkel | [tab]14,20 | [tab]11,80 |
+| e. Remonten und Mastschweine | [tab]12,70 | [tab]10,50 |
 
-## 2 Rebbau
+## 3 Berechnung des betriebsspezifischen Grenzwerts
 
-### 2.1 Herbizidverzicht
+- 3.1 Der Tierbestand je Tierkategorie nach Ziffer 1 wird mit dem GVE-Faktor der betreffenden Tierkategorie und dem Grenzwert nach Ziffer 2 multipliziert. Die Ergebnisse aller Tierkategorien werden addiert und durch das Total an Tieren der Schweinegattung nach Ziffer 1 in GVE dividiert. Dieser ermittelte betriebsspezifische Grenzwert wird auf zwei Kommastellen gerundet. Der betriebsspezifische Grenzwert gilt für das Beitragsjahr, in dem er berechnet wurde.
 
--
-  Massnahmen:
-  - a. Verzicht auf den Einsatz von Herbiziden zwischen den Reihen; unter dem Stock wird nur Blattherbizid auf einer Breite von maximal 50 cm eingesetzt;
-  - b. vollständiger Verzicht auf Herbizide.
+## 4 Aufzeichnungen zu Fütterung und Futtermitteln
 
-### 2.2 Verzicht auf Fungizide mit besonderem Risikopotenzial
+- 4.1 Der Bewirtschafter oder die Bewirtschafterin ist verpflichtet, die Aufzeichnungen zur Fütterung gemäss den Weisungen zur Berücksichtigung von nährstoffreduziertem Futter in der Suisse-Bilanz zu führen. Anwendbar sind die Versionen der «Wegleitung Suisse-Bilanz»[^234] mit Geltung ab dem 1. Januar des jeweiligen Jahres und mit Geltung ab dem 1. Januar des vorangehenden Jahres. Der Bewirtschafter oder die Bewirtschafterin kann wählen, welche der Versionen er oder sie einhalten will.
+- 4.2 Massgebend ist der Gehalt an Rohprotein in g/MJ VES der in der abgeschlossenen linearen Korrektur oder der Import/Export-Bilanz nach Anhang 1 Ziffer 2.1.12 enthaltenen Futtermittel.
 
--
-  Massnahmen:
-  - a. Verzicht auf den Einsatz von Fungiziden gemäss der Liste «Pflanzenschutzmittel mit besonderem Risikopotenzial» mit Ausnahme des Einsatzes von höchstens 1,5 kg Kupfer pro Hektar und Jahr;
-  - b. Verzicht auf den Einsatz von Fungiziden gemäss der Liste «Pflanzenschutzmittel mit besonderem Risikopotenzial».
+## 5 Überprüfung der Einhaltung des Grenzwerts
 
-## 3 Zuckerrübenanbau
-
-### 3.1 Herbizidverzicht
-
--
-  Massnahmen:
-  - a. nur mechanische Unkrautbekämpfung zwischen den Reihen ab 4-Blatt-Stadium bis zur Ernte;
-  - b. nur mechanische Unkrautbekämpfung zwischen den Reihen ab Saat bis zur Ernte;
-  - c. vollständiger Verzicht auf Herbizide ab der Ernte der vorangehenden Hauptkultur bis zur Ernte der Zuckerrüben.
-
-### 3.2 Verzicht auf Fungizide und Insektizide
-
--
-  Massnahme:
-  - a. Verzicht auf Fungizide und Insektizide ab Saat bis zur Ernte.
+- 5.1 Bei der Kontrolle sind die abgeschlossene lineare Korrektur oder die Import/Export-Bilanz und der betriebsspezifische Grenzwert des Beitragsjahres massgebend. Die Kontrolle erfolgt im Rahmen der Überprüfung der linearen Korrektur oder Import/Export-Bilanz.
 
 Anhang 7
 
@@ -2788,7 +3025,7 @@ Anhang 7
 
 - 1.6.1 Der Sömmerungsbeitrag wird aufgrund des festgelegten Normalbesatzes berechnet und beträgt pro Jahr für:
 
-| a. Schafe, mit Ausnahme von Milchschafen, bei ständiger Behirtung oder Umtriebsweide mit Herdenschutzmassnahmen | 400 Fr. pro NST |
+| a. Schafe, mit Ausnahme von Milchschafen, bei ständiger Behirtung oder Umtriebsweide mit Herdenschutzmassnahmen | 500 Fr. pro NST |
 |---|---|
 | b. Schafe, mit Ausnahme von Milchschafen, bei Umtriebsweide | 320 Fr. pro NST |
 | c. Schafe, mit Ausnahme von Milchschafen, bei übrigen Weiden | 120 Fr. pro NST |
@@ -2803,8 +3040,8 @@ Anhang 7
 
 ### 2.1 Basisbeitrag
 
-- 2.1.1 Der Basisbeitrag beträgt 900 Franken pro Hektare und Jahr.
-- 2.1.2 Für die Dauergrünflächen, die als Biodiversitätsförderflächen nach Artikel 55 Absatz 1 Buchstabe a, b, c, d oder g bewirtschaftet werden, beträgt der Basisbeitrag 450 Franken pro Hektare und Jahr.
+- 2.1.1 Der Basisbeitrag beträgt 700 Franken pro Hektare und Jahr.
+- 2.1.2 Für die Dauergrünflächen, die als Biodiversitätsförderflächen nach Artikel 55 Absatz 1 Buchstabe a, b, c, d oder g bewirtschaftet werden, beträgt der Basisbeitrag 350 Franken pro Hektare und Jahr.
 - 2.1.3 Abstufung:
 
 | Fläche | Kürzung des Beitragssatzes |
@@ -2822,12 +3059,12 @@ Anhang 7
 
 - 2.2.1 Der Produktionserschwernisbeitrag beträgt pro Hektare und Jahr:
 
-| a. in der Hügelzone | [tab]240 Fr. |
+| a. in der Hügelzone | [tab]290 Fr. |
 |---|---|
-| b. in der Bergzone I | [tab]300 Fr. |
-| c. in der Bergzone II | [tab]320 Fr. |
-| d. in der Bergzone III | [tab]340 Fr. |
-| e. in der Bergzone IV | [tab]360 Fr. |
+| b. in der Bergzone I | [tab]410 Fr. |
+| c. in der Bergzone II | [tab]450 Fr. |
+| d. in der Bergzone III | [tab]470 Fr. |
+| e. in der Bergzone IV | [tab]490 Fr. |
 
 ### 2.3 Beitrag für die offene Ackerfläche und für Dauerkulturen
 
@@ -2843,31 +3080,30 @@ Anhang 7
 |---|---|---|
 |  | I | II |
 |  | Fr./ha und Jahr | Fr./ha und Jahr |
-| *1.**Extensiv genutzte Wiesen* |  |  |
+| *1.* *Extensiv genutzte Wiesen* |  |  |
 | a. Talzone | 1080 | 1920 |
 | b. Hügelzone | 860 | 1840 |
 | c. Bergzone I und II | 500 | 1700 |
 | d. Bergzone III und IV | 450 | 1100 |
-| *2.**Streueflächen* |  |  |
+| *2.* *Streueflächen* |  |  |
 | a. Talzone | 1440 | 2060 |
 | b. Hügelzone | 1220 | 1980 |
 | c. Bergzone I und II | 860 | 1840 |
 | d. Bergzone III und IV | 680 | 1770 |
-| *3.**Wenig intensiv genutzte Wiesen* |  |  |
+| *3.* *Wenig intensiv genutzte Wiesen* |  |  |
 | a. Talzone-Bergzone II | 450 | 1200 |
 | b. Bergzone III und IV | 450 | 1000 |
-| *4.**Extensive Weiden und Waldweiden* | 450 | 700 |
-| *5.**Hecken, Feld- und Ufergehölze* | 2160 | 2840 |
-| *6.**Buntbrache* | 3800 |  |
-| *7.**Rotationsbrache* | 3300 |  |
-| *8.**Ackerschonstreifen* | 2300 |  |
-| *9.**Saum auf Ackerfläche* | 3300 |  |
-| *10.**Rebflächen mit natürlicher Artenvie**l**falt* | – | 1100 |
-| *11.**Uferwiese entlang von Fliessgewässern* | 450 |  |
-| *12.**Artenreiche Grün- und Streueflächen im Sö**m**merungsgebiet* | – | 150, max. aber 300 je NST |
-| [tab] |  |  |
-| *13.**Regionsspezifische Biodiversitätsfö**r**derflächen* | – | – |
-| *14.**Blühstreifen für Bestäuber und andere Nüt**z**linge* | 2500 |  |
+| *4.* *Extensive Weiden und Waldweiden* | 450 | 700 |
+| *5.* *Hecken, Feld- und Ufergehölze* | 2160 | 2840 |
+| *6.* *Buntbrache* | 3800 |  |
+| *7.* *Rotationsbrache* | 3300 |  |
+| *8.* *Ackerschonstreifen* | 2300 |  |
+| *9.* *Saum auf Ackerfläche* | 3300 |  |
+| *10.* *Rebflächen mit natürlicher Artenvielfalt* | – | 1100 |
+| *11.* *Uferwiese* | 450 |  |
+| *12.* *Artenreiche Grün- und Streueflächen im Sömmerungsgebiet* | – | 150, max. aber 300 je NST |
+| *13.* *Regionsspezifische Biodiversitätsförderflächen* | – | – |
+| *14.* *Getreide in weiter Reihe* | 300 |  |
 
 - 3.1.2 Die Beiträge betragen für:
 
@@ -2875,8 +3111,8 @@ Anhang 7
 |---|---|---|
 |  | I | II |
 |  | Fr./Baum und Jahr | Fr./Baum und Jahr |
-| *1.**Hochstamm-Feldobstbäume* *Nussbäume* | 13.50 13.50 | 31.50 16.50 |
-| *2.**Standortgerechte Einzelbäume und Alleen* | – | – |
+| *1.* *Hochstamm-Feldobstbäume* *Nussbäume* | 13.50 13.50 | 31.50 16.50 |
+| *2.* *Standortgerechte Einzelbäume und Alleen* | – | – |
 
 ### 3.2 Vernetzungsbeitrag
 
@@ -2908,149 +3144,126 @@ Anhang 7
 | b. für die übrige offene Ackerfläche | [tab]1200 Fr. |
 | c. für die übrige beitragsberechtigte Fläche | [tab] 200 Fr. |
 
-### 5.2 Beitrag für extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen, Ackerbohnen, Lupinen und Raps
+### 5.2 Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau
 
-- 5.2.1 Der Beitrag für extensive Produktion beträgt 400 Franken pro Hektare und Jahr.
+- 5.2.1 Der Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau beträgt pro Hektare und Jahr:
 
-### 5.3 Beitrag für graslandbasierte Milch- und Fleischproduktion
+| a. für Raps, Kartoffeln, Freiland-Konservengemüse und Zuckerrüben | 800 Fr. |
+|---|---|
+| b. für Brotweizen, Hartweizen, Futterweizen, Roggen, Dinkel, Hafer, Gerste, Triticale, Trockenreis, Emmer und Einkorn sowie Mischungen dieser Getreidearten, für Lein, Sonnenblumen, Erbsen zur Körnergewinnung, Bohnen und Wicken zur Körnergewinnung, Lupinen und Kichererbsen sowie für Mischungen von Erbsen zur Körnergewinnung, Bohnen und Wicken zur Körnergewinnung, Lupinen und Kichererbsen mit Getreide oder Leindotter. | 400 Fr. |
 
-- 5.3.1 Der Beitrag für graslandbasierte Milch- und Fleischproduktion beträgt 200 Franken pro Hektare Grünfläche des Betriebs und Jahr.
+### 5.3 Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau
 
-### 5.4 Tierwohlbeiträge
+- 5.3.1 Der Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau beträgt 1000 Franken pro Hektare und Jahr.
 
-- 5.4.1 Die Beiträge betragen pro Tierkategorie und Jahr:
+### 5.4 Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen
 
-| Tierkategorie | Beitrag (Fr. je GVE) |  |
-|---|---|---|
-|  | BTS | RAUS |
-| a. Tierkategorien der Rindergattung und Wasserbüffel: |  |  |
-| 1. Milchkühe | 90 | 190 |
-| 2. andere Kühe | 90 | 190 |
-| 3. weibliche Tiere, über 365 Tage alt, bis zur ersten Abkalbung | 90 | 190 |
-| 4. weibliche Tiere, über 160–365 Tage alt | 90 | 190 |
-| 5. weibliche Tiere, bis 160 Tage alt | – | 370 |
-| 6. männliche Tiere, über 730 Tage alt | 90 | 190 |
-| 7. männliche Tiere, über 365–730 Tage alt | 90 | 190 |
-| 8. männliche Tiere, über 160–365 Tage alt | 90 | 190 |
-| 9. männliche Tiere, bis 160 Tage alt | – | 370 |
-| b. Tierkategorien der Pferdegattung: |  |  |
-| 1. weibliche und kastrierte männliche Tiere, über 900 Tage alt | 90 | 190 |
-| 2. Hengste, über 900 Tage alt | – | 190 |
-| 3. Tiere, bis 900 Tage alt | – | 190 |
-| c. Tierkategorien der Ziegengattung: |  |  |
-| 1. weibliche Tiere, über ein Jahr alt | 90 | 190 |
-| 2. männliche Tiere, über ein Jahr alt | – | 190 |
-| d. Tierkategorien der Schafgattung: |  |  |
-| 1. weibliche Tiere, über ein Jahr alt | – | 190 |
-| 2. männliche Tiere, über ein Jahr alt | – | 190 |
-| e. Tierkategorien der Schweinegattung: |  |  |
-| 1. Zuchteber, über halbjährig | – | 165 |
-| 2. nicht säugende Zuchtsauen, über halbjährig | 155 | 370 |
-| 3. säugende Zuchtsauen | 155 | 165 |
-| 4. abgesetzte Ferkel | 155 | 165 |
-| 5. Remonten, bis halbjährig, und Mastschweine | 155 | 165 |
-| f. Kaninchen: |  |  |
-| 1. Zibben mit jährlich mindestens vier Würfen, einschliesslich Jungtiere bis zum Alter von etwa 35 Tagen | 280 | – |
-| 2. Jungtiere, etwa 35 bis 100 Tage alt | 280 | – |
-| g. Tierkategorien des Nutzgeflügels: |  |  |
-| 1. Bruteier produzierende Hennen und Hähne | 280 | 290 |
-| 2. Konsumeier produzierende Hennen | 280 | 290 |
-| 3. Junghennen, Junghähne und Küken für die Eierproduktion | 280 | 290 |
-| 4. Mastpoulets | 280 | 290 |
-| 5. Truten | 280 | 290 |
-| h. Wildtiere: |  |  |
-| 1. Hirsche | – | 80 |
-| 2. Bisons | – | 80 |
+- 5.4.1 Der Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen beträgt 1100 Franken pro Hektare und Jahr.
 
-- 5.4.2 Der Zusatzbeitrag nach Artikel 75 Absatz 2<sup>bis</sup> beträgt 120 Franken pro GVE und Jahr.
+### 5.5 Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft
+
+- 5.5.1 Der Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft beträgt 1600 Franken pro Hektare und Jahr.
+
+### 5.6 Beitrag für den Verzicht auf Herbizide im Ackerbau und in Spezialkulturen
+
+- 5.6.1 Der Beitrag für den Verzicht auf Herbizide im Ackerbau und in Spezialkulturen beträgt pro Hektare und Jahr:
+
+| a. für Raps, Kartoffeln und Freiland-Konservengemüse | 600 Fr. |
+|---|---|
+| b. für die Spezialkulturen, ohne Tabak und ohne die Wurzeln der Treibzichorie | 1000 Fr. |
+| c. für die Hauptkulturen der übrigen offenen Ackerfläche | 250 Fr. |
+
+### 5.7 Beitrag für die funktionale Biodiversität: Beitrag für Nützlingsstreifen
+
+- 5.7.1 Der Beitrag für Nützlingsstreifen beträgt pro Hektare und Jahr:
+
+| a. für Nützlingsstreifen auf offener Ackerfläche | 3300 Fr. |
+|---|---|
+| b. für Nützlingsstreifen in Dauerkulturen | 4000 Fr. |
+
+### 5.8 Beitrag für eine angemessene Bedeckung des Bodens
+
+- 5.8.1 Der Beitrag für eine angemessene Bedeckung des Bodens beträgt pro Hektare und Jahr:
+
+| a. für die Hauptkulturen auf offener Ackerfläche, mit Ausnahme von einjährigen Freilandgemüse, Beerenkulturen sowie Gewürz- und Medizinalpflanzen | 250 Fr. |
+|---|---|
+| b. für einjährige Freilandgemüse, mit Ausnahme von Freiland-Konservengemüse, und Beerenkulturen, für Gewürz- und Medizinalpflanzen auf offener Ackerfläche sowie für Reben | 1000 Fr. |
+
+### 5.9 Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche
+
+- 5.9.1 Der Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche beträgt 250 Franken pro Hektare und Jahr.
+
+### 5.10 Beitrag für Klimamassnahmen: Beitrag für den effizienten Stickstoffeinsatz
+
+- 5.10.1 Der Beitrag für den effizienten Stickstoffeinsatz beträgt 100 Franken pro Hektare und Jahr.
+
+### 5.11 Beitrag für graslandbasierte Milch- und Fleischproduktion
+
+- 5.11.1 Der Beitrag für graslandbasierte Milch- und Fleischproduktion beträgt 200 Franken pro Hektare Grünfläche des Betriebs und Jahr.
+
+### 5.12 Tierwohlbeiträge
+
+- 5.12.1 Die Tierwohlbeiträge betragen pro Tierkategorie und Jahr:
+
+| Tierkategorie | Beitrag (Fr. je GVE) |  |  |
+|---|---|---|---|
+|  | BTS | RAUS | Weide |
+| a. Tierkategorien der Rindergattung und Wasserbüffel: |  |  |  |
+| 1. Milchkühe | 90 | 190 | 350 |
+| 2. andere Kühe | 90 | 190 | 350 |
+| 3. weibliche Tiere, über 365 Tage alt, bis zur ersten Abkalbung | 90 | 190 | 350 |
+| 4. weibliche Tiere, über 160–365 Tage alt | 90 | 190 | 350 |
+| 5. weibliche Tiere, bis 160 Tage alt | – | 370 | 530 |
+| 6. männliche Tiere, über 730 Tage alt | 90 | 190 | 350 |
+| 7. männliche Tiere, über 365–730 Tage alt | 90 | 190 | 350 |
+| 8. männliche Tiere, über 160–365 Tage alt | 90 | 190 | 350 |
+| 9. männliche Tiere, bis 160 Tage alt | – | 370 | 530 |
+| b. Tierkategorien der Pferdegattung: |  |  |  |
+| 1. weibliche und kastrierte männliche Tiere, über 900 Tage alt | 90 | 190 | – |
+| 2. Hengste, über 900 Tage alt | – | 190 | – |
+| 3. Tiere, bis 900 Tage alt | – | 190 | – |
+| c. Tierkategorien der Ziegengattung: |  |  |  |
+| 1. weibliche Tiere, über ein Jahr alt | 90 | 190 | – |
+| 2. männliche Tiere, über ein Jahr alt | – | 190 | – |
+| d. Tierkategorien der Schafgattung: |  |  |  |
+| 1. weibliche Tiere, über ein Jahr alt | – | 190 | – |
+| 2. männliche Tiere, über ein Jahr alt | – | 190 | – |
+| e. Tierkategorien der Schweinegattung: |  |  |  |
+| 1. Zuchteber, über halbjährig | – | 165 | – |
+| 2. nicht säugende Zuchtsauen, über halbjährig | 155 | 370 | – |
+| 3. säugende Zuchtsauen | 155 | 165 | – |
+| 4. abgesetzte Ferkel | 155 | 165 | – |
+| 5. Remonten, bis halbjährig, und Mastschweine | 155 | 165 | – |
+| f. Kaninchen: |  |  |  |
+| 1. Zibben mit jährlich mindestens vier Würfen, einschliesslich Jungtiere bis zum Alter von etwa 35 Tagen | 280 | – | – |
+| 2. Jungtiere, etwa 35 bis 100 Tage alt | 280 | – | – |
+| g. Tierkategorien des Nutzgeflügels: |  |  |  |
+| 1. Bruteier produzierende Hennen und Hähne | 280 | 290 | – |
+| 2. Konsumeier produzierende Hennen | 280 | 290 | – |
+| 3. Junghennen, Junghähne und Küken für die Eierproduktion | 280 | 290 | – |
+| 4. Mastpoulets | 280 | 290 | – |
+| 5. Truten | 280 | 290 | – |
+| h. Wildtiere: |  |  |  |
+| 1. Hirsche | – | 80 | – |
+| 2. Bisons | – | 80 | – |
 
 ## 6 Ressourceneffizienzbeiträge
 
-### 6.1 Beitrag für emissionsmindernde Ausbringverfahren
+### 6.1 Beitrag für den Einsatz von präzisen Applikationstechniken
 
-- 6.1.1 Der Beitrag beträgt 30 Franken pro Hektare und Gabe.
+- 6.1.1 Die Beiträge betragen für die Unterblattspritztechnik: pro Spritzbalken 75 Prozent der Anschaffungskosten, jedoch maximal 170 Franken pro Spritzeinheit.
+- 6.1.2
+  Die Beiträge betragen für driftreduzierende Spritzgeräte in Dauerkulturen:
+  - a. pro Spritzgebläse mit horizontaler Luftstromlenkung 25 Prozent der Anschaffungskosten, jedoch maximal 6000 Franken;
+  - b. pro Spritzgebläse mit Vegetationsdetektor und horizontaler Luftstromlenkung sowie pro Tunnelrecyclingsprühgerät 25 Prozent der Anschaffungskosten, jedoch maximal 10 000 Franken.
 
-### 6.2 Beitrag für schonende Bodenbearbeitung
+### 6.2 Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen
 
-- 6.2.1 Die Beiträge betragen pro Hektare und Jahr:
-
-| a. für die Direktsaat | [tab] 250 Fr. |
-|---|---|
-| b. für die Streifensaat | [tab] 200 Fr. |
-| c. für die Mulchsaat | [tab] 150 Fr. |
-
-- 6.2.2 Der Zusatzbeitrag für den Verzicht auf Herbizid beträgt 200 Franken pro Hektare und Jahr.
-
-### 6.3 Beitrag für den Einsatz von präzisen Applikationstechniken
-
-- 6.3.1 Die Beiträge betragen für die Unterblattspritztechnik: pro Spritzbalken 75 Prozent der Anschaffungskosten, jedoch maximal 170 Franken pro Spritzeinheit.
-- 6.3.2 Die Beiträge betragen für driftreduzierende Spritzgeräte in Dauerkulturen:
-- a. pro Spritzgebläse mit horizontaler Luftstromlenkung 25 Prozent der Anschaffungskosten, jedoch maximal 6000 Franken.
-- b. pro Spritzgebläse mit Vegetationsdetektor und horizontaler Luftstromlenkung sowie pro Tunnelrecyclingsprühgerät 25 Prozent der Anschaffungskosten, jedoch maximal 10 000 Franken.
-
-### 6.4 Beitrag für die Ausrüstung von Spritzen mit einem Spülsystem mit separatem Spülwasserkreislauf zur Reinigung von Geräten für das Ausbringen von Pflanzenschutzmitteln
-
-- 6.4.1 Der Beitrag beträgt pro Spülsystem 50 Prozent der Anschaffungskosten, maximal jedoch 2000 Franken.
-
-### 6.5 Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen
-
-- 6.5.1 Der Beitrag beträgt 35 Franken pro GVE und Jahr.
-
-### 6.6 Beitrag für die Reduktion von Pflanzenschutzmitteln im Obstbau
-
-- 6.6.1 Die Beiträge für reduzierten Herbizideinsatz betragen:
-
-| Massnahme | Fr./ha und Jahr |
-|---|---|
-| a. Teilverzicht auf Herbizide (Anhang 6*a* Ziff. 1.1 Bst. a) | 200 |
-| b. Vollständiger Verzicht auf Herbizide (Anhang 6*a* Ziff. 1.1 Bst. b) | 600 |
-
-- 6.6.2 Der Beitrag für reduzierten Fungizideinsatz betragen:
-
-| Massnahme | Fr./ha und Jahr |
-|---|---|
-| a. Verzicht auf Fungizide (Anhang 6*a* Ziff. 1.2 Bst. a) | 200 |
-
-### 6.7 Beitrag für die Reduktion von Pflanzenschutzmitteln im Rebbau
-
-- 6.7.1 Die Beiträge für reduzierten Herbizideinsatz betragen:
-
-| Massnahme | Fr./ha und Jahr |
-|---|---|
-| a. Teilverzicht auf Herbizide (Anhang 6*a* Ziff. 2.1 Bst. a ) | 200 |
-| b. Vollständiger Verzicht auf Herbizide (Anhang 6*a* Ziff. 2.1 Bst. b) | 600 |
-
-- 6.7.2 Die Beiträge für reduzierten Fungizideinsatz betragen:
-
-| Massnahme | Fr./ha und Jahr |
-|---|---|
-| a. Teilverzicht auf Fungizide (Anhang 6*a* Ziff. 2.2 Bst. a) | 200 |
-| b. Verzicht auf Fungizide (Anhang 6*a* Ziff. 2.2 Bst. b) | 300 |
-
-### 6.8 Beitrag für die Reduktion von Pflanzenschutzmitteln im Zuckerrübenanbau
-
-- 6.8.1 Die Beiträge für reduzierten Herbizideinsatz betragen:
-
-| Massnahme | Fr./ha und Jahr |
-|---|---|
-| a. Mechanische Unkrautbekämpfung ab 4-Blatt-Stadium (Anhang 6*a* Ziff. 3.1 Bst. a) | 200 |
-| b. Mechanische Unkrautbekämpfung ab Saat (Anhang 6*a* Ziff. 3.1 Bst. b) | 400 |
-| c. Vollständiger Verzicht auf Herbizide (Anhang 6*a* Ziff. 3.1 Bst. c) | 800 |
-
-- 6.8.2 Der Beitrag für Fungizid- und Insektizidverzicht beträgt:
-
-| Massnahme | Fr./ha und Jahr |
-|---|---|
-| a. Verzicht auf Fungizide und Insektizide (Anhang 6*a* Ziff. 3.2 Bst. a) | 400 |
-
-### 6.9 Beitrag für die Reduktion von Herbiziden auf der offenen Ackerfläche
-
-- 6.9.1 Der Beitrag für die Reduktion von Herbiziden auf der offenen Ackerfläche beträgt 250 Franken pro Hektare und Jahr.
-- [tab]
+- 6.2.1 Der Beitrag beträgt 35 Franken pro GVE und Jahr.
 
 Anhang 8
 
-(Art. 105 Abs. 1, 115*a* Abs. 1 und 2 sowie 115*c* Abs. 2)
+(Art. 105 Abs. 1, 115*a* Abs. 1 und 2, 115*c* Abs. 2, 115*f* Abs. 2 und 115*g*Abs. 2)
 
 # Kürzungen der Direktzahlungen
 
@@ -3100,12 +3313,11 @@ Anhang 8
 | a. Kontrollen werden <br>erschwert; mangelhafte <br>Mitwirkung oder <br>Drohungen führen zu <br>Mehraufwand (Art. 105) | Mangelhafte Mitwirkung oder Drohungen im <br>Bereich ÖLN oder <br>Tierschutz Andere Bereiche | 10 % aller Direktzahlungen, mind. 2000 Fr., max. 10 000 Fr.<br><br> 10 % der betreffenden Beiträge, <br>mind. 200 Fr., max. 2000 Fr. |
 | b. Verweigerung der <br>Kontrolle (Art. 105) | Verweigerung im Bereich ÖLN oder Tierschutz Andere Bereiche | 100 % aller Direktzahlungen<br> 120 % der betreffenden Beiträge |
 
-- 2.1.5 Spezifische Angaben, Kulturen, Ernte und Verwertung
+- 2.1.5 Spezifische Angaben und Kulturen
 
 | Mangel beim Kontrollpunkt |  | Kürzung |
 |---|---|---|
-| a. Kulturen ohne <br>Extensobeiträge <br>(Art. 98, 100 und 105) | Deklaration Kultur oder Sorten nicht korrekt | Korrektur auf korrekte Angabe und zusätzlich 500 Fr. |
-| b. Kulturen mit Extensobeiträgen (Ernteverpflichtung) (Art. 98, 100 <br>und 105) | Vorhandene Sorten und Kulturen stimmen nicht <br>mit der Deklaration <br>überein Kultur wurde nicht oder nicht im ordentlichen <br>Reifezustand geerntet oder es fand keine ordentliche Verwertung der Ernte statt (landwirtschaftliche, technische oder industrielle Verwertung) | Korrektur auf richtige Angabe, und zusätzlich 500 Fr.<br><br> 120 % der betreffenden Beiträge |
+| Kulturen <br>(Art. 98, 100 und 105) | Deklaration Kultur oder Sorten nicht korrekt | Korrektur auf korrekte Angabe und zusätzlich 500 Fr. |
 
 - 2.1.6 Angaben zu den Flächen und Bäumen
 
@@ -3122,7 +3334,7 @@ Anhang 8
 | Mangel beim Kontrollpunkt |  | Kürzung oder Massnahme |
 |---|---|---|
 | a. Fläche wird nicht vom Betrieb bewirtschaftet. <br>Rechnung und Gefahr <br>für die Fläche liegt nicht beim Betrieb (Art. 98, <br>100 und 105; Art. 16 LBV [SR *910.91*]) | Betrieb hat Fläche einem anderen Bewirtschafter/<br>einer anderen Bewirtschafterin zur Verfügung gestellt (entgeltlich oder unentgeltlich) | Korrektur auf richtige Angabe und zusätzlich 500 Fr./ha der betroffenen Fläche |
-| b. Flächen sind nicht <br>sachgerecht bewirtschaftet (Art. 98, 100 und 105; <br>Art. 16 LBV) | Fläche ist nicht bewirtschaftet, stark verunkrautet oder vergandet | Ausschluss der Fläche aus der LN, keine Beiträge auf dieser Fläche |
+| b. Flächen sind nicht sachgerecht bewirtschaftet (Art. 98, 100 und 105; Art. 16 LBV[^235]) | Fläche ist nicht bewirtschaftet oder vergandet<br> Fläche ist stark <br>verunkrautet | Ausschluss der Fläche aus der LN, keine Beiträge auf dieser Fläche 400 Fr./ha × betroffene Fläche in ha; Ausschluss der Fläche aus der LN, wenn der Mangel nach Ablauf der gesetzten Frist zur Sanierung weiter besteht. |
 | c. Gepflegte Selven von <br>Edelkastanien sind nicht sachgerecht bewirtschaftet (Art. 105; Art. 19 Abs. 7 und 22 LBV) | ungenügender Schnitt<br> ungenügende Entfernung <br>der Kastanienigel, <br>Aufsammeln des Laubes (<50 Prozent der Fläche) ungenügende Entfernung <br>des Totholzes und der Wurzelschösslinge ungenügende Auflichtung und Saat Pläne der Fläche fehlen | 600 Fr./ha × betroffene Fläche in ha 300 Fr./ha × betroffene Fläche in ha<br><br> 300 Fr./ha × betroffene Fläche in ha<br> 100 Fr./ha × betroffene Fläche in ha 50 Fr. pro Dokument Kürzung wird erst vorgenommen, wenn der Mangel nach <br>der Nachfrist weiter besteht bzw. wenn das Dokument <br>nicht nachgereicht wurde |
 
 - 2.1.8 Deklaration der Tierbestände und Rindviehbestand
@@ -3151,8 +3363,8 @@ Anhang 8
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| a. Betriebsplan, Parzellenverzeichnis, Fruchtfolgerapport oder Formular der Kulturanteile, Hofdüngerlieferscheine bzw. Auszüge HODUFLU, Aufzeichnungen NPr-Futter, Bodenanalysen älter als 10-jährig, Spritzentest älter als 4-jährig unvollständig, fehlend, falsch, unbrauchbar oder ungültig (Anhang 1 Ziff. 1, 2.2 und 6.1) | 50 Fr. pro Dokument bzw. pro Bodenanalyse Kürzung wird erst vorgenommen, wenn der Mangel nach der Nachfrist weiter besteht bzw. wenn das Dokument nicht nachgereicht wurde |
-| b. Nährstoffbilanz, inkl. notwendige Belege,<br>unvollständig, fehlend, falsch oder unbrauchbar<br>(Anh. 1 Ziff. 1) | 200 Fr. Besteht der Mangel nach der Nachfrist immer noch: 110 Pte. |
+| a. Betriebsplan, Parzellenverzeichnis, Fruchtfolgerapport oder Formular der Kulturanteile, Hofdüngerlieferscheine bzw. Auszüge HODUFLU, Aufzeichnungen NPr-Futter, Bodenanalysen älter als 10-jährig, Spritzentest älter als 3-jährig, unvollständig, <br>fehlend, falsch, unbrauchbar oder ungültig <br>(Anh. 1 Ziff. 1, 2.2 und 6.1a.1) | 50 Fr. pro Dokument bzw. pro Bodenanalyse Kürzung wird erst vorgenommen, wenn der Mangel nach der Nachfrist weiter besteht bzw. wenn das Dokument nicht nachgereicht wurde |
+| b. Nährstoffbilanz, inkl. notwendige Belege, <br>unvollständig, fehlend, falsch oder unbrauchbar <br>(Anh. 1 Ziff. 1) | 200 Fr. Besteht der Mangel nach der Nachfrist immer noch: 110 Pte. |
 | c. Wiesenkalender oder Wiesenjournal, Feldkalender <br>oder Kulturblätter unvollständig, fehlend, falsch <br>oder unbrauchbar; Aktualisierung: bis auf <br>eine Woche vor der Kontrolle (Anh. 1 Ziff. 1) | 200 Fr. pro Dokument |
 
 - 2.2.4 Angemessener Anteil Biodiversitätsförderflächen und Inventare nationaler Bedeutung
@@ -3182,7 +3394,7 @@ Anhang 8
 | e. Bodenbedeckung nicht vorhanden (Art. 17) | [tab]fehlende Winter- oder Zwischenkultur/Gründüngung | [tab]600 Fr./ha × Fläche der Parzelle in ha |
 | f. Sichtbare bewirtschaftungsbedingte Bodenabträge <br>auf derselben Bewirtschaftungsparzelle <br>(Art. 17 und Anhang 1 Ziff. 5) |  | Keine Kürzung im ersten Fall und keine Kürzung im Wiederholungsfall, wenn ein vom Kanton anerkannter Massnahmenplan eingehalten wurde. Im Wiederholungsfall, wenn kein vom Kanton anerkannter Massnahmenplan besteht oder ein anerkannter Massnahmenplan nicht eingehalten wurde: 900 Fr./ha × Fläche der Bewirtschaftungsparzelle in ha, mind. 500 Fr., max. 5000 Fr. Bei einem Flächenabtausch wird die Kürzung bei dem oder der für die Umsetzung des Massnahmenplans oder der eigenverantwortlichen Massnahmen verantwortlichen Bewirtschafter oder Bewirtschafterin vorgenommen. |
 | g. Anforderungen an Kontrollfenster nicht eingehalten (Anh. 1 Ziff. 6.2) |  | 5 Pte. pro Kultur |
-| h. Pflanzenschutzmitteleinsatz zwischen dem 1. November und dem 15. Februar (Anhang 1 Ziff. 6.2)Einsatz nicht bewilligter Pflanzenschutzmittel und nicht korrekte Verwendung (Anhang 1 Ziff. 6.2 und 6.3)Nicht korrekter Einsatz von Herbiziden <br>(Anhang 1 Ziff. 6.2)Bekämpfung ohne Berücksichtigung bzw. ohne Überschreitung der Schadschwelle (Anhang 1 Ziff. 6.2)Anforderungen an den Einsatz von Insektiziden, Spritzmitteln und Granulaten nicht eingehalten <br>(Anhang 1 Ziff. 6.2) |  | Jeder Mangel: 600 Fr./ha × betroffene Fläche in ha |
+| h. Pflanzenschutzmitteleinsatz zwischen dem 15. November und dem 15. Februar (Anh. 1 Ziff. 6.2.1)Einsatz nicht bewilligter oder verbotener Pflanzenschutzmittel sowie nicht korrekte Anwendung (Anh. 1 Ziff. 6.1, 6.2 und 6.3)Nicht korrekter Einsatz von Herbiziden <br>(Anh. 1 Ziff. 6.2.2)Bekämpfung ohne Berücksichtigung bzw. ohne Überschreitung der Schadschwelle (Art. 18 Abs. 2, Anh. 1 Ziff. 6.2.3)Anforderungen an den Einsatz von Insektiziden, Spritzmitteln und Granulaten nicht eingehalten (Anh. 1 Ziff. 6.2.3) |  | Jeder Mangel: 600 Fr./ha × betroffene Fläche in ha |
 
 - 2.2.7 Obstbau
 
@@ -3200,7 +3412,15 @@ Anhang 8
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| a. Nicht jede 2. Reihe begrünt, ausser bei nicht <br>betroffenen Situationen (Anh. 1 Ziff. 8)b. Schnittholz im Freien verbrannt, ohne Ausnahme<br>vom Kanton (Anh. 1 Ziff. 8) c. Unbewilligt andere Pflanzenschutzmittel als in der spezifischen Liste (Pflanzenschutzmittelverzeichnis des BLW) aufgeführt eingesetzt (Anhang 1 Ziff. 8)d. Nicht begründete Behandlung (Anh. 1 Ziff. 8)e. Nicht korrekter Einsatz von Herbiziden (Anh. 1 Ziff. 8)f. Spezielle Pflanzenschutz-Vorschriften der VITISWISS nicht eingehalten (Anh. 1 Ziff. 8) | Jeder Mangel: 600 Fr./ha × betroffene Fläche der Kultur in ha |
+| a. Nicht jede 2. Reihe begrünt, ausser bei nicht <br>betroffenen Situationen (Anh. 1 Ziff. 8)b. Schnittholz im Freien verbrannt, ohne Ausnahme<br>vom Kanton (Anh. 1 Ziff. 8) c. Unbewilligt andere Pflanzenschutzmittel als in der spezifischen Liste (Pflanzenschutzmittelverzeichnis der Zulassungsstelle Pflanzenschutzmittel des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen) aufgeführt eingesetzt (Anhang 1 Ziff. 8)d. Nicht begründete Behandlung (Anh. 1 Ziff. 8)e. Nicht korrekter Einsatz von Herbiziden (Anh. 1 Ziff. 8)f. Spezielle Pflanzenschutz-Vorschriften der VITISWISS nicht eingehalten (Anh. 1 Ziff. 8) | Jeder Mangel: 600 Fr./ha × betroffene Fläche der Kultur in ha |
+
+- 2.2.9a Spritzgeräte, Abschwemmung und Abdrift
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| a. Die für den Pflanzenschutz eingesetzten zapfwellenangetriebenen oder selbstfahrenden Geräte mit einem Behälter von mehr als 400 Liter Inhalt haben keinen Spülwassertrank oder keine automatische Spritzeninnenreinigung (Anh. 1 Ziff. 6.1a.2) | 500 Fr. |
+| b. Bei der Anwendung von Pflanzenschutzmitteln wurden die Auflagen der Zulassung in Bezug auf die Abschwemmung und/oder die Abdrift nicht eingehalten (Anh. 1 Ziff. 6.1a.4) | 600 Fr./ha × betroffene Fläche in ha |
+| c. Mit den Massnahmen zur Reduktion der Abdrift wurde nicht mindestens 1 Punkt erreicht und/oder mit den Massnahmen zur Reduktion der Abschwemmung wurde nicht mindestens 1 Punkt erreicht (Anh. 1 Ziff. 6.1a.4) | 600 Fr./ha × betroffene Fläche in ha |
 
 - 2.2.10 Projekte zur Weiterentwicklung des ÖLN
 
@@ -3242,7 +3462,7 @@ Anhang 8
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
 | a. Nicht konforme Lagerung von flüssigen Hofdüngern (Art. 13 Abs. 2<sup>bis</sup>) | 300 Fr. |
-| b. …[^198] |  |
+| b. …[^236] |  |
 
 ### 2.4 Biodiversitätsbeiträge: Qualitätsbeiträge
 
@@ -3294,7 +3514,7 @@ Anhang 8
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| a. Q I: Voraussetzungen und Auflagen nicht eingehalten; Schnitt vor dem 1. September oder Schnitt nicht <br>mindestens alle 3 Jahre (Art. 57, 58, Anh. 4 Ziff. 5.1) | 200 % × QB I |
+| a. Q I: Voraussetzungen und Auflagen nicht eingehalten; Schnitt vor dem 1. September oder Schnitt nicht mindestens alle 3 Jahre (Art. 57, 58, Anh. 4 Ziff. 5.1; Art. 21 LBV) | 200 % × QB I |
 | b. Q I: Flächen wurden gedüngt oder es wurden <br>Pflanzenschutzmittel eingesetzt (Art. 58, Anh. 4 <br>Ziff. 5.1) | 300 % × QB I |
 | c. Q II: nicht genügend Indikatorpflanzen für Q II <br>vorhanden (Art. 59, Anh. 4 Ziff. 5.2) | Keine; Auszahlung QB II nur für Flächen mit genügend Indikatorpflanzen |
 | d. Q II: Mähaufbereiter eingesetzt (Art. 59 Abs. 5) | 200 % × QB II |
@@ -3308,7 +3528,7 @@ Anhang 8
 | c. Q II: nichteinheimische Strauch- und Baumarten<br>sind vorhanden; weniger als 5 verschiedene einheimische Strauch- und Baumarten pro 10 Laufmeter;<br>weniger als 20 % Dornenarten in Strauchschicht oder kein landschaftstypischer Baum pro 30 Laufmeter; Breite exkl. Krautsaum weniger als 2 m | Keine; Auszahlung QB II nur für Hecken, welche die Anforderungen erfüllen |
 | d. Q II: mehr als 2 Schnitte des Krautsaums pro Jahr, der zweite Schnitt des Krautsaums erfolgt früher als 6 Wochen nach dem ersten Schnitt, Weide vor dem 1. September (Anh. 4, Ziff. 6.2 und 6.2.5) oder Mähaufbereiter für die Mahd des Krautsaums eingesetzt (Art. 59 Abs. 5) | 200 % × QB II |
 
-- 2.4.12 Uferwiese entlang von Fliessgewässern
+- 2.4.12 Uferwiese
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3373,20 +3593,14 @@ Anhang 8
 |---|---|
 | Auflagen gemäss spezifischen Anforderungen nicht <br>eingehalten (Art. 58, Anh. 4 Ziff. 16.1) | 200 Fr. |
 
-- 2.4.21 Blühstreifen für Bestäuber und andere Nützlinge
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Q I: Voraussetzungen und Auflagen nicht eingehalten (Art. 57, 58, Anh. 4 Ziff. 17.1) | 200 % × QB I |
-| b. Q I: Flächen wurden gedüngt oder es wurden <br>Pflanzenschutzmittel eingesetzt (Art. 58, Anh. 4 <br>Ziff. 17.1) | 300 % × QB I |
-
+- 2.4.21 …
 - 2.4.22 Wassergraben, Tümpel, Teich
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
 | Voraussetzungen und Auflagen nicht eingehalten:<br>Pufferstreifen weniger als 6 m breit;<br>Es wurden Dünger oder Pflanzenschutzmittel eingesetzt;<br>gehört nicht zur Betriebsfläche; <br>(Anh. 1 Ziff. 3.1 und 3.2.1) | Jeder Mangel: 200 Fr. |
 
-- 2.4.23 Ruderalflächen, Steinhaufen und wälle
+- 2.4.23 Ruderalflächen, Steinhaufen und -wälle
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3397,6 +3611,12 @@ Anhang 8
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
 | Voraussetzungen und Auflagen nicht eingehalten;<br>Pufferstreifen weniger als 50 cm breit;<br>es wurden Dünger oder Pflanzenschutzmittel eingesetzt;<br>(Anh. 1 Ziff. 3.1 und 3.2.3) | Jeder Mangel 200 Fr. |
+
+- 2.4.25 Getreide in weiter Reihe
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Q I: Voraussetzungen und Auflagen nicht eingehalten<br>(Art. 57, 58, Anh. 4 Ziff. 17) | 200 % × QB I |
 
 ### 2.4a Biodiversitätsbeiträge: Vernetzungsbeitrag
 
@@ -3414,49 +3634,30 @@ Anhang 8
 - 2.5.3 Im Wiederholungsfall sind zusätzlich zum Beitragsausschluss für das entsprechende Beitragsjahr sämtliche im laufenden Projekt ausgerichteten Beiträge zurückzufordern. Die Kürzung gilt für die Flächen und Elemente, für welche die Voraussetzungen und Auflagen nicht vollständig eingehalten werden.
 - 2.5.4 Bei Pachtlandverlust kürzen oder verweigern die Kantone keine Beiträge aufgrund der Nichteinhaltung der Verpflichtungsdauer.
 
-### 2.6 Beiträge für extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen, Ackerbohnen, Lupinen und Raps
+### 2.5a Beiträge für die biologische Landwirtschaft
 
-- 2.6.1 Die Kürzungen erfolgen mit einem Prozentsatz bei den Beiträgen für extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen, Ackerbohnen, Lupinen und Raps auf der gesamten Fläche der betroffenen Kultur.
-- Werden mehrere Mängel bei derselben Kultur gleichzeitig festgestellt, so werden die Kürzungen nicht kumuliert.
-- Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Es wurden Wachstumsregulatoren, Fungizide, <br>chemisch-synthetische Stimulatoren der natürlichen Abwehrkräfte oder Insektizide eingesetzt (Art. 69 Abs. 1)b. Die Anforderungen wurden nicht auf allen Parzellen einer angemeldeten Kultur eingehalten (Art. 69 Abs. 2)c. Die angebaute Futterweizensorte ist nicht auf der Liste der empfohlenen Sorte von swiss granum und Agroscope aufgeführt (Art. 69 Abs. 3) | 120 % der Beiträge |
-
-### 2.7 Beiträge für graslandbasierte Milch- und Fleischproduktion
-
-- 2.7.1 Die Kürzungen erfolgen bei den Beiträgen mit einem Prozentsatz für die graslandbasierte Milch und Fleischproduktion auf der gesamten Grünfläche des Betriebs oder mit einem Pauschalbetrag.
-- Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Die als Nachweis eingesetzte Futterbilanz ist nicht vom BLW anerkannt, unvollständig, fehlend, falsch <br>oder unbrauchbar (Anhang 5 Ziff. 3.1); Tierdaten stimmen nicht überein mit den Angaben in der Suisse-Bilanz bzw. in der Futterbilanz (Art. 70 und 71, Anhang 5 Ziff. 2–4); die Dauergrünflächen, Kunstwiese und anderen Futterflächen stimmen nicht überein mit den Angaben in der Suisse-Bilanz bzw. in der Futterbilanz (Art. 70 und 71, Anhang 5 Ziff. 2–4); die eingesetzten und berechneten Flächenerträge (u.a. Wiesen und Zwischenkulturen) in der Futterbilanz sind nicht verifiziert und plausibel. Abweichende Erträge sind nicht begründet (Anhang 5 Ziff. 3.3); Futtermittel, die nicht in der Liste der Grundfuttermittel aufgeführt sind, wurden als Grundfuttermittel angerechnet (Anhang 5 Ziff. 1); die Angaben zum Einsatz von Ergänzungsfutter sind nicht plausibel (Anhang 5); die anrechenbare Grundfutter-Ration aus Zwischenkulturen wurde überschritten (Art. 71 Abs. 2); die Angaben zur Zufuhr und Wegfuhr von Futtermitteln sind nicht mit Lieferscheinen belegt (Anhang 5 Ziff. 5)b. Die Jahresration aller auf dem Betrieb gehaltenen raufutterverzehrenden Nutztiere beträgt weniger als 90 Prozent der TS aus Grundfutter (Art. 71 Abs. 1, Anhang 5 Ziff. 1) oder der Mindestanteil aus Wiesen- und Weidefutter ist nicht eingehalten (Art. 71 Abs. 1, Anhang 5 Ziff. 1) | 200 Fr. [tab]Besteht der Mangel nach der Nachfrist weiterhin, werden 120 % der Beiträge gekürzt.[tab][tab][tab][tab][tab][tab][tab][tab][tab][tab]120 % der Beiträge |
-
-### 2.8 Beiträge für die biologische Landwirtschaft
-
-- 2.8.1
+- 2.5a.1
   Die Kürzungen erfolgen:
-  - a. mit Punkten für Mängel nach den Ziffern 2.8.2–2.8.5;
-  - b. mit Pauschalbeträgen für Mängel nach den Ziffern 2.8.6–2.8.10.
-- Die Punkte für Mängel nach den Ziffern 2.8.2–2.8.5 werden folgendermassen in Kürzungen umgerechnet: Summe der Punkte minus 10 Punkte, dividiert durch 100 und dann multipliziert mit den gesamten Beiträgen für die biologische Landwirtschaft.
-- Falls bei den Kontrollpunkten nach den Ziffern 2.8.2–2.8.5 keine Mängel festgestellt wurden, wird auf die Mängel in der Tierhaltung (Ziff. 2.8.6–2.8.10) eine Toleranz angewendet: Summe der Pauschalbeträge minus 200 Franken.
-- Für Mängel in der Tierhaltung (Ziff. 2.8.6–2.8.10) werden zusätzlich zu den Pauschalbeträgen Punkte verteilt.
-- Liegt die Summe der Punkte im Biobereich (Ziff. 2.8.2–2.8.10) und für den ÖLN (Ziff. 2.2) und von 25 Prozent der Punkte im Bereich RAUS (Ziff. 2.9.10–2.9.14) bei 110 oder mehr, so werden keine Beiträge für die biologische Landwirtschaft im Beitragsjahr ausgerichtet.
+  - a. mit Punkten für Mängel nach den Ziffern 2.5a2–2.5a.5;
+  - b. mit Pauschalbeträgen für Mängel nach den Ziffern 2.5a.6–2.5a.10.
+- Die Punkte für Mängel nach den Ziffern 2.5a.2–2.5a.5 werden folgendermassen in Kürzungen umgerechnet: Summe der Punkte minus 10 Punkte, dividiert durch 100 und dann multipliziert mit den gesamten Beiträgen für die biologische Landwirtschaft.
+- Falls bei den Kontrollpunkten nach den Ziffern 2.5a.2–2.5a.5 keine Mängel festgestellt wurden, wird auf die Mängel in der Tierhaltung (Ziff. 2.5a.6–2.5a.10) eine Toleranz angewendet: Summe der Pauschalbeträge minus 200 Franken.
+- Für Mängel in der Tierhaltung (Ziff. 2.5a.6–2.5a.10) werden zusätzlich zu den Pauschalbeträgen Punkte verteilt.
+- Liegt die Summe der Punkte im Biobereich (Ziff. 2.5a.2–2.5a.10) und für den ÖLN (Ziff. 2.2) und von 25 Prozent der Punkte im Bereich RAUS (Ziff. 2.9.10–2.9.14) bei 110 oder mehr, so werden keine Beiträge für die biologische Landwirtschaft im Beitragsjahr ausgerichtet.
 - Es können in jedem Fall maximal die Beiträge für die biologische Landwirtschaft gekürzt werden.
-- Im ersten Wiederholungsfall werden die Punkte und Pauschalbeträge verdoppelt. Ab dem zweiten Wiederholungsfall werden die Punkte oder Pauschalbeträge vervierfacht. Ausgenommen davon sind die Ziffern 2.8.3 Buchstabe g und 2.8.10.
-- 2.8.2 Allgemeines
+- Im ersten Wiederholungsfall werden die Punkte und Pauschalbeträge verdoppelt. Ab dem zweiten Wiederholungsfall werden die Punkte oder Pauschalbeträge vervierfacht. Ausgenommen davon sind die Ziffern 2.5a.3 Buchstabe g und 2.5a.10.
+- 2.5a.2 Allgemeines
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| a. Nicht der gesamte Betrieb wird biologisch bewirtschaftet (Art. 6 der Verordnung vom 22. Sept. 1997 über die biologische Landwirtschaft [SR *910.18; <br>*Bio-V]) | 110 Pte. |
+| a. Nicht der gesamte Betrieb wird biologisch bewirtschaftet (Art. 6 der Verordnung vom 22. Sept. 1997 über die biologische Landwirtschaft [SR *910.18;**<br>*Bio-V]) | 110 Pte. |
 | b. Flächenabtausch mit Nicht-Biobetrieben<br>(Art. 6 Bio-V) | Betroffene Fläche in % der LN (=Punkte) × 1.5, mind. 5 Pte. |
 | c. Biobetrieb nicht anerkannt (Art. 5 Abs. 2 Bio-V) | 110 Pte. |
 | d. Keine Bewilligung für schrittweise Umstellung<br>vorhanden, Auflagen Umstellungsplan nicht erfüllt<br>(Zeitplan, Parallelproduktion) (Art. 9 Bio-V) | 110 Pte. |
 | e. Dem Kontrollverfahren unterstellte Tätigkeit von anderen Tätigkeiten nicht durch getrennten Warenfluss/separate Buchhaltung abgegrenzt<br>(Art. 5 Abs. 2, Anh. 1 Ziff. 8.6 Bio-V) | 30 Pte. |
 | f. Neue Umstellungsflächen nicht gemeldet<br>(Anh. 1 Ziff. 1.1.6 Bio-V) | Betroffene Fläche in % der LN (=Punkte) × 1.5, mind. 5 Pte. |
 
-- 2.8.3 Pflanzenbau
+- 2.5a.3 Pflanzenbau
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3475,7 +3676,7 @@ Anhang 8
 | m. Herbizide, Wachstumsregulatoren oder Welkemittel eingesetzt; durch betriebszugehörige Person ausgebracht (Art. 11 Abs. 4 Bio-V) | 110 Pte. |
 | n. Angaben zur Ausbringungsmethode der Pflanzenschutzmittel sowie Inventar zu Zukauf von Pflanzenschutzmitteln nicht vorhanden oder unvollständig <br>(Anh. 1 Ziff. 2.2 Bio-V) | 100 Fr. pro Dokument |
 
-- 2.8.4 Saat- und Pflanzgut
+- 2.5a.4 Saat- und Pflanzgut
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3486,7 +3687,7 @@ Anhang 8
 | Verwendung von nicht biologischem Pflanzgut <br>für den Erwerbsanbau (Art. 13 Bio-V) | 30 Pte. (15 Pte. bei Kleinstmengen bis 100 Setzlinge/kg Steckzwiebeln) |
 | Verwendung von Gentech-Saatgut oder transgenen Pflanzen (Art. 13 Bio-V) | 110 Pte. |
 
-- 2.8.5 Spezialkulturen, Pilze, Wildsammlung
+- 2.5a.5 Spezialkulturen, Pilze, Wildsammlung
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3495,7 +3696,7 @@ Anhang 8
 | c. Pilze: keine korrekte Rezeptur des Substrats und <br>kein nachvollziehbarer Warenfluss, nicht zugelassene Substratbestandteile eingesetzt (Art. 12 Abs. 2 Bio-V und Anh. 2 Ziff. 2 WBF-Bio-V) | 10 Pte. |
 | d. Sammeln von Wildpflanzen: Anforderungen nicht eingehalten (Art. 14 Bio-V) | 10 Pte. |
 
-- 2.8.6 Tierhaltung: Allgemein
+- 2.5a.6 Tierhaltung: Allgemein
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3522,7 +3723,7 @@ Anhang 8
 | u. Tiere sind angebunden (Art. 15*a* Bio-V) | GVE betroffene Tiere × 100 Fr., mind. 200 Fr. und 5 Pte. pro GVE, mind. 15 Pte., max. 30 Pte. |
 | v. Jungtiere sind über 1 Woche in Einzelboxen <br>(Art. 15 Abs. 2 Bio-V und Anh. 5 WBF-Bio-V) | GVE betroffene Tiere × 100 Fr., mind. 200 Fr. und 5 Pte. pro GVE, mind. 15 Pte., max. 30 Pte. |
 
-- 2.8.7 Tierhaltung: Spezifische Anforderungen Schweine
+- 2.5a.7 Tierhaltung: Spezifische Anforderungen Schweine
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3531,7 +3732,7 @@ Anhang 8
 | c. Schweine erhalten kein Raufutter <br>(Art. 15 Abs. 2 Bio-V und Anh. 5 WBF-Bio-V) | GVE betroffene Tiere × 100 Fr., mind. 200 Fr. und 5 Pte. pro GVE, mind. 15 Pte., max. 30 Pte. |
 | d. Gesamtfläche (Stall und Laufhof) nicht erfüllt <br>(Art. 15 Abs. 2 Bio-V und Anh. 6 WBF-Bio-V) | GVE betroffene Tiere × 100 Fr., mind. 200 Fr. und 5 Pte. pro GVE, mind. 15 Pte., max. 30 Pte. |
 
-- 2.8.8 Tierhaltung: Spezifische Anforderungen Geflügel
+- 2.5a.8 Tierhaltung: Spezifische Anforderungen Geflügel
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3540,7 +3741,7 @@ Anhang 8
 | c. Weidefläche nicht erfüllt <br>(Art. 15 Abs. 2 Bio-V und Anh. 5 WBF-Bio-V) | GVE betroffene Tiere × 100 Fr., mind. 200 Fr. und 5 Pte. pro GVE, mind. 15 Pte., max. 30 Pte. |
 | d. Mindestschlachtalter nicht eingehalten<br>(Art. 16*g* Bio-V) | GVE betroffene Tiere × 100 Fr., mind. 200 Fr. und 5 Pte. pro GVE, mind. 15 Pte., max. 30 Pte. |
 
-- 2.8.9 Tierhaltung: Spezifische Anforderungen übrige Tierarten
+- 2.5a.9 Tierhaltung: Spezifische Anforderungen übrige Tierarten
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3550,23 +3751,110 @@ Anhang 8
 | d. Bienen: Bio-V nicht eingehalten (Art. 16*h* Bio-V) | 100 Fr., und 5 Pte. |
 | e. Hobbytiere: Anforderungen nicht eingehalten <br>(Art. 6 Bio-V) | GVE betroffene Tiere × 100 Fr., und 5 Pte. pro GVE, max. 15 Pte. |
 
-- 2.8.10 Tierhaltung: Bio Sömmerung, Wanderschäferei
+- 2.5a.10 Tierhaltung: Bio Sömmerung, Wanderschäferei
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
 | a. Sömmerung auf einer nicht Bio-Alp (Art. 15*b* Bio-V) oder Art. 26–34 DZV nicht eingehalten | 0 Pte.; Wiederholungsfall GVE betroffene Tiere × 200 Fr. und <br>10 Pte. |
 | b. Gemeinschaftsweide: keine abgetrennte Bio-Weide <br>oder kein Vertrag Hilfsstoffeinsatz vorhanden <br>(Art. 15*b* Bio-V) | 0 Pte., Wiederholungsfall GVE betroffene Tiere × 200 Fr. und <br>10 Pte. |
 
+### 2.6 Beiträge für den Verzicht auf Pflanzenschutzmittel
+
+- 2.6.1 Die Kürzungen erfolgen mit einem Prozentsatz des Beitrags für den Verzicht auf Pflanzenschutzmittel auf der betroffenen Fläche.
+- Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
+- Werden auf derselben Fläche mehrere Mängel gleichzeitig festgestellt, so werden die Kürzungen nicht kumuliert.
+- Wird während der Verpflichtungsdauer von vier Jahren eine Fläche das erste Mal gemäss Artikel 100 Absatz 3 abgemeldet, so werden keine Beiträge im Beitragsjahr ausgerichtet. Ab der zweiten Abmeldung in der Verpflichtungsdauer wird die Abmeldung als erstmaliger Mangel gegen die Voraussetzungen und Auflagen beurteilt.
+- 2.6.2 Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 68) | 200 % der Beiträge |
+
+2.6.3 Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 69) | 200 % der Beiträge |
+
+- 2.6.4 Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 70) | 200 % der Beiträge |
+
+2.6.5 Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 71) | 200 % der Beiträge |
+
+- 2.6.6 Beitrag für den Verzicht auf Herbizide im Ackerbau und in Spezialkulturen
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 71*a*) | 200 % der Beiträge |
+
+### 2.7 Beitrag für die funktionale Biodiversität: Beitrag für Nützlingsstreifen
+
+- Die Kürzungen erfolgen mit einem Prozentsatz des Beitrags für Nützlingsstreifen auf der betroffenen Fläche.
+- Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
+- Werden auf der gleichen Fläche mehrere Mängel gleichzeitig festgestellt, so werden die Kürzungen nicht kumuliert.
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 71*b*) | 200 % der Beiträge |
+
+### 2.7a Beiträge für die Verbesserung der Bodenfruchtbarkeit
+
+- 2.7a.1 Die Kürzungen erfolgen mit Abzügen von Pauschalbeiträgen oder mit einem Prozentsatz des Beitrags für die Verbesserung der Bodenfruchtbarkeit auf der betroffenen Fläche.
+- Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
+- Werden auf der gleichen Fläche mehrere Mängel gleichzeitig festgestellt, so werden die Kürzungen nicht kumuliert.
+- Die Nichteinhaltung der Verpflichtungsdauer gilt ab der zweiten Abmeldung als Mangel.
+- 2.7a.2 Beitrag für eine angemessene Bedeckung des Bodens
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 71*c*) | 200 % der Beiträge |
+
+- 2.7a.3 Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 71*d*) | 200 % der Beiträge |
+
+### 2.7b Beitrag für Klimamassnahmen: Beitrag für den effizienten Stickstoffeinsatz
+
+- Die Kürzungen erfolgen mit einem Prozentsatz des Beitrags für den effizienten Stickstoffeinsatz auf der betroffenen Fläche.
+- Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| [tab]Voraussetzungen und Auflagen nicht eingehalten (Art. 71*e*) | 200 % der Beiträge |
+
+### 2.7c Beiträge für graslandbasierte Milch- und Fleischproduktion
+
+- Die Kürzungen erfolgen bei den Beiträgen mit einem Prozentsatz für die graslandbasierte Milch und Fleischproduktion auf der gesamten Grünfläche des Betriebs oder mit einem Pauschalbetrag.
+- Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
+
+| Mangel beim Kontrollpunkt | Kürzung |
+|---|---|
+| a. Die als Nachweis eingesetzte Futterbilanz ist nicht vom BLW anerkannt, unvollständig, fehlend, falsch oder unbrauchbar (Anh. 5 Ziff. 3.1); Tierdaten stimmen nicht überein mit den Angaben in der Suisse-Bilanz bzw. in der Futterbilanz (Art. 71*f*, 71*g*, Anh. 5 Ziff. 2–4); die Dauergrünflächen, Kunstwiese und anderen Futterflächen stimmen nicht überein mit den Angaben in der Suisse-Bilanz bzw. in der Futterbilanz (Art. 71*f,*71*g*, Anh. 5 Ziff. 2–4); die eingesetzten und berechneten Flächenerträge (u.a. Wiesen und Zwischenkulturen) in der Futterbilanz sind nicht verifiziert und plausibel. Abweichende Erträge sind nicht begründet (Anh. 5 Ziff. 3.3); Futtermittel, die nicht in der Liste der Grundfuttermittel aufgeführt sind, wurden als Grundfuttermittel angerechnet (Anh. 5 Ziff. 1.1); die Angaben zum Einsatz von Ergänzungsfutter sind nicht plausibel (Anh. 5); die anrechenbare Grundfutter-Ration aus Zwischenkulturen wurde überschritten (Art. 71*g* Abs. 2); die Angaben zur Zufuhr und Wegfuhr von Futtermitteln sind nicht mit Lieferscheinen belegt (Anh. 5 Ziff. 5) | [tab]200 Fr.[tab]Besteht der Mangel nach der Nachfrist weiterhin, werden 120 % der Beiträge gekürzt. |
+| b. Die Jahresration aller auf dem Betrieb gehaltenen raufutterverzehrenden Nutztiere beträgt weniger als 90 Prozent der TS aus Grundfutter (Art. 71*g* Abs. 1, Anh. 5 Ziff. 1) oder der Mindestanteil aus Wiesen- und Weidefutter ist nicht eingehalten (Art. 71*g* Abs. 1, Anh. 5 Ziff. 1.2) | [tab]120 % der Beiträge |
+
+### 2.8 …
+
 ### 2.9 Tierwohlbeiträge
 
-- 2.9.1 Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen und über die Vergabe von Punkten. Die Punkte werden pro Tierkategorie nach Artikel 73 sowie für BTS- und RAUS-Beiträge separat wie folgt in Beträge umgerechnet:
-- Summe der Punkte minus 10 Punkte, dividiert durch 100 und dann multipliziert mit den BTS- bzw. RAUS-Beiträgen der betreffenden Tierkategorie.
-- Liegt die Summe der Punkte bei 110 oder mehr, so werden im Beitragsjahr keine BTS- bzw. RAUS-Beiträge für die betreffende Tierkategorie ausgerichtet.
-- 2.9.2 Die Punkte bei einem Mangel werden im ersten Wiederholungsfall um 50 Punkte erhöht. Ab dem zweiten Wiederholungsfall werden die Punkte um 100 Punkte erhöht bzw. es werden keine BTS- bzw. RAUS-Beiträge für die entsprechende Tierkategorie ausgerichtet. Die Pauschalbeträge werden im ersten Wiederholungsfall verdoppelt und ab dem zweiten Wiederholungsfall vervierfacht.
+- 2.9.1 Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen und über die Vergabe von Punkten. Die Punkte werden pro Tierkategorie nach Artikel 73 sowie für die BTS- und RAUS-Beiträge sowie den Weidebeitrag je separat wie folgt in Beträge umgerechnet:
+- Summe der Punkte minus 10 Punkte, dividiert durch 100 und dann multipliziert mit den BTS- bzw. RAUS- bzw. Weidebeiträgen der betreffenden Tierkategorie.
+- Liegt die Summe der Punkte bei 110 oder mehr, so werden im Beitragsjahr keine BTS-, RAUS- bzw. Weidebeiträge für die betreffende Tierkategorie ausgerichtet.
+- 2.9.2 Im ersten Wiederholungsfall wird die Punktzahl eines Mangels um 50 Punkte erhöht. Ab dem zweiten Wiederholungsfall wird die Punktzahl eines Mangels um 100 Punkte erhöht bzw. es werden keine BTS-, RAUS- bzw. Weidebeiträge für die entsprechende Tierkategorie ausgerichtet. Die Pauschalbeträge werden im ersten Wiederholungsfall verdoppelt und ab dem zweiten Wiederholungsfall vervierfacht.
 - 2.9.2a Wenn die Dokumentation des Auslaufs nach Ziffer 2.9.4 Buchstabe d fehlt oder der Auslauf gemäss Dokumentation eingehalten, aber nicht glaubwürdig gewährt wurde, werden für die betreffende Tierkategorie 60 Punkte für die Kürzung berechnet.
 - 2.9.2b Wenn die Dokumentation des Auslaufs nach Ziffer 2.9.3 Buchstabe r fehlt oder der Auslauf gemäss Dokumentation eingehalten, aber nicht glaubwürdig gewährt wurde, werden für die betreffende Tierkategorie 60 Punkte für die Kürzung berechnet.
 - 2.9.2c Wenn der Auslauf gemäss Dokumentation nach Ziffer 2.9.4 Buchstabe d nicht eingehalten wurde, aber glaubhaft gewährt wurde, werden keine Kürzungen nach Ziffer 2.9.4 Buchstabe e vorgenommen.
 - 2.9.2d Wenn der Auslauf gemäss Dokumentation nach Ziffer 2.9.3 Buchstabe r nicht eingehalten wurde, aber glaubhaft gewährt wurde, werden keine Kürzungen nach Ziffer 2.9.3 Buchstabe p vorgenommen.
+- 2.9.2e Wenn die Dokumentation des Auslaufs nach Ziffer 2.9.5 Buchstabe d fehlt oder der Auslauf gemäss Dokumentation eingehalten, aber nicht glaubwürdig gewährt wurde, werden für die betreffende Tierkategorie 60 Punkte für die Kürzung berechnet.
+- 2.9.2f Wenn der Auslauf gemäss Dokumentation nach Ziffer 2.9.5 Buchstabe d nicht eingehalten wurde, aber glaubhaft gewährt wurde, werden keine Kürzungen nach Ziffer 2.9.5 Buchstabe e vorgenommen.
 - 2.9.3 BTS
 
 | Mangel beim Kontrollpunkt |  | Kürzung |
@@ -3598,10 +3886,10 @@ Anhang 8
 | b. Morastige Stellen sind nicht ausgezäunt oder Fress- und Tränkebereiche für Schweine nicht befestigt | Alle Tierkategorien (Anhang 6 Bst. B Ziff. 1.2) Tiere der Schweinegattung (Anhang 6 Bst. B Ziff. 3.4) | 10 Pte. |
 | c. Schattennetz zwischen 1.11. und 28.2. | Alle Tierkategorien (Anhang 6 Bst. B Ziff. 1.5) | 10 Pte. |
 | d. Dokumentation des Auslaufs entspricht nicht den Anforderungen | Alle Tierkategorien <br>(Anhang 6 Bst. A Ziff. 7.5 und 7.6 sowie Bst. B Ziff. 1.6 und 4.3) | 200 Fr. Keine Kürzung, wenn die Direktzahlungen im gleichen Jahr bei der gleichen Tierkategorie im Zusammenhang mit dem Tierschutz-Auslaufjournal gekürzt werden. |
-| e. Tiere erhalten nicht an den geforderten Tagen Auslauf | Tiere der Rindergattung und Wasserbüffel sowie Tiere der Pferde-, Ziegen- und Schafgattung (Anhang 6 Bst. B Ziff. 2.1, 2.3, 2.5 und 2.6) | 1.5.–31.10.: 4 Pte. pro fehlender Tag 1.11.–30.4.: 6 Pte. pro fehlender Tag |
-| [tab] | Tiere der Schweinegattung (Anhang 6 Bst. B Ziff. 3.1 und 3.2) Nutzgeflügel (Anhang 6 Bst. B Ziff. 4.1, 4.2 und 4.3) | 4 Pte. pro fehlender Tag |
-| f. Auslauffläche nicht dauernd zugänglich oder keine ganzjährige Haltung im Freien | Tiere der Rindergattung und Wasserbüffel, nur männliche und bis 160 Tage alte weibliche Tiere (Anhang 6 Bst. B Ziff. 2.2) Hirsche (Anhang 6 Bst. B Ziff. 5.1) Bisons (Anhang 6 Bst. B Ziff. 6.1) | 110 Pte. |
-| g. Weide kann an Weidetagen weniger als 25 Prozent des Trockensubstanz‑Verzehrs decken, minimale Weidefläche nicht eingehalten | Alle Tierkategorien ohne Nutzgeflügel und Tiere der Schweinegattung (Anhang 6 Bst. B Ziff. 2.4, 5.2, 5.3 und 6.2) | 60 Pte. |
+| e. Tiere erhalten nicht an den geforderten Tagen Auslauf | Tiere der Rindergattung und Wasserbüffel sowie Tiere der Pferde-, Ziegen- und Schafgattung (Anh. 6 Bst. B Ziff. 2.1, 2.3, 2.5 und 2.6) | 1.5.–31.10.: 4 Pte. pro fehlender Tag 1.11.–30.4.: 6 Pte. pro fehlender Tag |
+|  | Tiere der Schweinegattung (Anh. 6 Bst. B Ziff. 3.1 und 3.2) Nutzgeflügel (Anh. 6 Bst. B Ziff. 4.1, 4.2 und 4.3) | 4 Pte. pro fehlender Tag |
+| f. Auslauffläche nicht dauernd zugänglich oder keine ganzjährige <br>Haltung im Freien | Tiere der Rindergattung und Wasserbüffel, nur männliche und bis 160 Tage alte weibliche Tiere (Anhang 6 Bst. B Ziff. 2.2) Hirsche (Anhang 6 Bst. B Ziff. 5.1) Bisons (Anhang 6 Bst. B Ziff. 6.1) | 110 Pte. |
+| g. weniger als 25 Prozent des Trockensubstanz‑<br>Verzehrs an Weidetagen bei Schafen und Ziegen, minimale Weidefläche an Weidetagen nicht eingehalten bei Tieren der Rindergattung und Wasserbüffeln sowie bei Tieren der Pferdegattung | Alle Tierkategorien ohne Nutzgeflügel und Tiere der Schweinegattung (Anh. 6 Bst. B Ziff. 2.4, 5.2, 5.3 und 6.2) | 60 Pte. |
 | h. Auslauffläche ist zu klein | Tiere der Rindergattung (Anhang 6 Bst. B Ziff. 2.7) Tiere der Pferdegattung (Anhang 6 Bst. B Ziff. 2.8) Tiere der Ziegengattung (Anhang 6 Bst. B Ziff. 2.9) Tiere der Schafgattung (Anhang 6 Bst. B Ziff. 2.10) Tiere der Schweinegattung (Anhang 6 Bst. B Ziff. 3.3) | Abweichung weniger als 10 %: 60 Pte. Abweichung 10 % oder mehr: 110 Pte. |
 | i. Den Tieren stehen auf der Weide zu wenige Zufluchtsmöglichkeiten zur Verfügung | Nutzgeflügel (Anhang 6 Bst. B Ziff. 4.5) | zu wenige: 10 Pte. keine: 110 Pte. |
 | j. Die Tiere werden während weniger als 56 <br>Tagen gemästet | Nutzgeflügel, nur Mastpoulets (Art. 75 Abs. 4) | 60 Pte. |
@@ -3609,7 +3897,19 @@ Anhang 8
 | l. Bodenfläche im AKB (ganze Fläche) nicht ausreichend mit zweckmässiger Einstreu bedeckt | Nutzgeflügel (Anhang 6 Bst. A Ziff. 7.8) | zu wenig Einstreu; 10 Pte. viel zu wenig Einstreu: 40 Pte. keine Einstreu: 110 Pte. |
 | m. Die Tiere erhalten nicht während des ganzen Tages Zugang zum AKB oder die Tiere erhalten nicht die minimale Anzahl Stunden Weide pro Tag oder AKB nicht gedeckt | Nutzgeflügel (Anhang 6 Bst. B Ziff. 4.1) | 60 Pte. |
 
-- 2.9.5 Projekte zur Weiterentwicklung der Bestimmungen für die Tierwohlbeiträge
+- 2.9.5 Weidebeitrag bei Tieren der Rindergattung und Wasserbüffel
+
+| Mangel beim Kontrollpunkt |  | Kürzung |
+|---|---|---|
+| a. Eine oder mehrere der Tierkategorien der Rindergattung und Wasserbüffel, für die kein Weidebeitrag ausgerichtet wird, erfüllen die Anforderungen nach Artikel 75 Absatz 1 nicht oder erhalten im gleichen Jahr keine RAUS-Beiträge (110 Pte Kürzung) | Tiere der Rindergattung und Wasserbüffel (Art. 75*a* Abs. 4) | 60 Pte. |
+| b. Schattennetz zwischen dem 1.11 und 28.2 | Tiere der Rindergattung und Wasserbüffel (Anh. 6 Bst. B Ziff. 1.5) | 10 Pte. |
+| c. Auslauffläche entspricht nicht den allgemeinen Anforderungen | Tiere der Rindergattung und Wasserbüffel (Anh. 6 Bst. B Ziff. 1.3) | 110 Pte. |
+| d. Dokumentation des Auslaufs entspricht nicht den Anforderungen | Tiere der Rindergattung und Wasserbüffel (Anh. 6 Bst. B Ziff. 1.6) | 200 Fr. Keine Kürzung, wenn die Direktzahlungen im gleichen Jahr bei der gleichen Tierkategorie im Zusammenhang mit dem Tierschutz-Auslaufjournal gekürzt werden |
+| e. Tiere erhalten nicht an den geforderten Tagen Auslauf | Tiere der Rindergattung und Wasserbüffel (Anh. 6 Bst. B Ziff. 2.3, 2.5 und 2.6 und Bst. C Ziff. 2.1) | 1.5.–31.10.: 4 Pte. pro fehlender Tag 1.11.–30.4.: 6 Pte. pro fehlender Tag |
+| f. weniger als 70 Prozent des Trockensubstanz-Verzehrs an Weidetagen | Tiere der Rindergattung und Wasserbüffel (Anh. 6 Bst. C Ziff. 2.2) | Weniger als 70 %: <br>60 Pte. Weniger als 25 %:<br>110 Pte. |
+| g. Auslauffläche ist zu klein | Tiere der Rindergattung und Wasserbüffel (Anh. 6 Bst. B Ziff. 2.7) | Abweichung weniger als 10 %:<br>60 Pte. Abweichung 10 % oder mehr:<br>110 Pte. |
+
+- 2.9.6 Projekte zur Weiterentwicklung der Bestimmungen für die Tierwohlbeiträge
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
@@ -3617,82 +3917,30 @@ Anhang 8
 
 ### 2.10 Ressourceneffizienzbeiträge
 
-- 2.10.1 Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen oder mit einem Prozentsatz des Ressourceneffizienzbeitrags der betroffenen Fläche.
-- Werden auf der gleichen Fläche mehrere Mängel festgestellt, so werden die Kürzungen nicht kumuliert.
+- 2.10.1 Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen oder mit einem Prozentsatz des Ressourceneffizienzbeitrags.
 - Im ersten Wiederholungsfall wird die Kürzung verdoppelt. Ab dem zweiten Wiederholungsfall wird die Kürzung vervierfacht.
-- 2.10.2 Emissionsmindernde Ausbringverfahren
+- 2.10.2 Einsatz präziser Applikationstechnik
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| a. Pro Hektare und Gabe wurden nicht 3 kg verfügbarer Stickstoff in der Suisse-Bilanz angerechnet (Art. 78 Abs. 3) | Korrektur der Düngerbilanz und 200 Fr., zusätzlich allfällige Kürzungen im ÖLN (Nährstoffbilanz überschritten) |
-| b. Pro Fläche wurden mehr als vier Gaben für Beiträge angemeldet (Art. 78 Abs. 1) | Reduktion auf vier Gaben; Auszahlung von vier Gaben |
-| c. Die Aufzeichnungen (Datum der Ausbringung und gedüngte Fläche) sind nicht vorhanden, falsch oder unbrauchbar (Art. 78 Abs. 4) | 200 Fr. Besteht der Mangel nach der Nachfrist weiterhin, werden 120 % der gesamten Beiträge für die emissionsmindernden Ausbringverfahren gekürzt |
-| d. Es wurden Gaben zwischen dem 15. Nov. und 15. Febr. für Beiträge angemeldet (Art. 78 Abs. 2) | Korrektur auf beitragsberechtigte Gaben |
+| a. Weniger als 50 % der Düsen am Spritzbalken sind Unterblattspritzdüsen (Art. 82 Abs. 3) | Rückforderung des Beitrags für die Neuanschaffung oder Umrüstung und zusätzlich 500 Fr. |
+| b. Der auf der Rechnung deklarierte Gerätetyp ist auf dem Betrieb nicht vorhanden (Art. 82 Abs. 3,) | Rückforderung des Beitrags für die Neuanschaffung oder Umrüstung und zusätzlich 1000 Fr. |
 
-- 2.10.3 Schonende Bodenbearbeitung
-
-| Mangel beim Kontrollpunkt |  | Kürzung |
-|---|---|---|
-| a. Die Voraussetzungen und Auflagen für die schonende Bodenbearbeitung sind nicht eingehalten (Art. 79 und 80) | 200 % der Beiträge |  |
-| b. Die Voraussetzungen und Auflagen für den Zusatzbeitrag für den Verzicht auf Herbizid sind nicht eingehalten (Art. 81) | 200 % der Beiträge |  |
-| c. Die folgenden Aufzeichnungen pro Fläche sind nicht vollständig, fehlend, falsch oder unbrauchbar: Art der schonenden Bodenbearbeitung, Hauptkultur und vorangehende Hauptkultur, Herbizideinsatz, Fläche (Art. 80 Abs. 3) | 200 % der Beiträge Besteht der Mangel nach der Nachfrist weiterhin, werden 120 % der gesamten Beiträge für die schonende Bodenbearbeitung gekürzt |  |
-
-- 2.10.4 Einsatz präziser Applikationstechnik
+- 2.10.3 Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| a. Weniger als 50 % der Düsen am Spritzbalken sind Unterblattspritzdüsen (Art. 82 Abs. 3, Anhang 7 Ziff. 6.3.2) | Rückforderung des Beitrags für die Neuanschaffung oder Umrüstung und zusätzlich 500 Fr. |
-| b. Der auf der Rechnung deklarierte Gerätetyp ist auf dem Betrieb nicht vorhanden (Art. 82 Abs. 3, Anhang 7 Ziff. 6.3.2) | Rückforderung des Beitrags für die Neuanschaffung oder Umrüstung und zusätzlich 1000 Fr. |
+| a. Die Aufzeichnungen gemäss den Weisungen zur Berücksichtigung von nährstoffreduziertem Futter der Zusatzmodule 6 «Lineare Korrektur nach Futtergehalten» und 7 «Import/Export-Bilanz»[^237] der «Wegleitung Suisse-Bilanz», sind unvollständig, fehlend, falsch oder wurden nicht geführt (Anh. 6*a* Ziff. 4) | 200 Fr. Besteht der Mangel nach der Nachfrist weiterhin, werden 200 % der gesamten Beiträge für die stickstoffreduzierte Phasenfütterung Schweine gekürzt. |
+| b. Der betriebsspezifische Grenzwert an Rohprotein in Gramm pro Megajoule verdauliche Energie Schwein (g/MJVES) der gesamten Futterration aller gehaltenen Schweine ist überschritten (Anh. 6*a* Ziff. 3 und 5)Das Futter weist einen Nährwert auf, der nicht an den Bedarf der Tiere angepasst ist (Art. 82*c* Abs. 1).In der Schweinemast werden während der Mastdauer nicht mindestens zwei Futterrationen mit unterschiedlichem Gehalt an Rohprotein in g/MJ VES eingesetzt. Die in der Endmastphase eingesetzte Futterration macht, bezogen auf die Trockensubstanz, weniger als 30 % der in der Schweinemast eingesetzten Futtermittel aus (Art. 82*c* Abs. 2). | 200 % der Beiträge |
 
-- 2.10.5 Beitrag für die Ausrüstung von Spritzen mit einem Spülsystem mit separatem Spülwasserkreislauf zur Reinigung von Geräten für das Ausbringen von Pflanzenschutzmitteln
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| Das auf der Rechnung deklarierte Reinigungssystem ist auf dem Betrieb nicht vorhanden (Art. 82*a* und Anhang 7 Ziff. 6.4) | Rückforderung des Beitrags für die Neuanschaffung oder Umrüstung und zusätzlich 500 Fr. |
-
-- 2.10.6 Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Die Aufzeichnungen gemäss den Weisungen zur Berücksichtigung von nährstoffreduziertem Futter der <br>Zusatzmodule 6 «Lineare Korrektur nach Futtergehalten» und 7 «Import/Export-Bilanz»[^199] der <br>«Wegleitung Suisse-Bilanz», sind unvollständig, fehlend, falsch oder wurden nicht geführt (Art. 82*c* Abs. 2) | 200 Fr. Besteht der Mangel nach der Nachfrist weiterhin, werden 120 % der gesamten Beiträge für die stickstoffreduzierte Phasenfütterung Schweine gekürzt. |
-| b. Der durchschnittliche Rohproteingehalt von 11 Gramm pro Megajoule verdauliche Energie Schwein (g/MJVES) der gesamten Futterration aller gehaltenen Schweine ist überschritten (Art. 82*c* Abs. 1) | 120 % der Beiträge |
-
-- 2.10.7 Beitrag für die Reduktion von Pflanzenschutzmitteln im Obstbau und im Rebbau
-- 2.10.7.1 Beitrag für die Reduktion von Pflanzenschutzmitteln im Obstbau
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Die Voraussetzungen und Auflagen zum Einsatz der Herbizide, Insektizide und Akarizide sind nicht eingehalten. (Art. 82*e*) | 200 % der Beiträge |
-| b. Die Vorgaben zum reduzierten Herbizid und/oder Fungizideinsatz inklusive Kupfer sind nicht eingehalten (Anh. 6*a*) | 200 % der Beiträge |
-
-- 2.10.7.2 Beitrag für die Reduktion von Pflanzenschutzmitteln im Rebbau
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Die Voraussetzungen und Auflagen zum Einsatz der Herbizide, Insektizide und Akarizide sind nicht eingehalten. (Art. 82*e*) | 200 % der Beiträge |
-| b. Die Vorgaben zum reduzierten Herbizid und/oder Fungizideinsatz inklusive Kupfer sind nicht eingehalten (Anh. 6*a*) | 200 % der Beiträge |
-
-- 2.10.8 Beitrag für die Reduktion von Pflanzenschutzmitteln im Zuckerrübenanbau
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Die Voraussetzungen und Auflagen zum Einsatz der Herbizide, Insektizide und Akarizide sind nicht eingehalten. (Art. 82*e*) | 200 % der Beiträge |
-| b. Die Vorgaben zum reduzierten Herbizid und/oder zum Verzicht auf Fungizide und Insektizide sind nicht eingehalten (Anh. 6*a*) | 200 % der Beiträge |
-
-- 2.10.9 Beitrag für die Reduktion von Herbiziden auf der offenen Ackerfläche
-
-| Mangel beim Kontrollpunkt | Kürzung |
-|---|---|
-| a. Die Voraussetzungen und Auflagen zum Herbizidverzicht sind nicht eingehalten (Art. 82*f* und 82*g*) | 200 % der Beiträge |
-
-### 2.11 Landwirtschaftsrelevante Vorschriften nach Gewässer-,<br>Umwelt-, Natur- und Heimatschutzgesetzgebung
+### 2.11 Landwirtschaftsrelevante Vorschriften nach Gewässer-,<br> Umwelt-, Natur- und Heimatschutzgesetzgebung
 
 - 2.11.1 Bei Verstössen gegen die Vorschriften der Gewässer-, Umwelt-, Natur- und Heimatschutzgesetzgebung werden Beiträge gekürzt, wenn der Verstoss im Zusammenhang mit der Bewirtschaftung des Betriebs steht. Verstösse müssen mit einem rechtskräftigen Entscheid, mindestens mit einer Verfügung der zuständigen Vollzugsbehörde festgestellt worden sein. Ist der Verstoss im Bereich des ÖLN und werden die Beiträge gestützt darauf gekürzt, so gehen diese Kürzungen vor. Doppelte Kürzungen sind ausgeschlossen.
 - 2.11.2 Die Kürzungen werden unabhängig von der Höhe der strafrechtlichen Sanktion nach der Gewässer-, Umwelt-, Natur- und Heimatschutzgesetzgebung ausgesprochen. Alle rechtskräftigen Entscheide, die Kürzungen nach sich ziehen können, sind von der Entscheidbehörde gestützt auf Artikel 183 LwG dem kantonalen Landwirtschaftsamt und auf Verlangen dem BLW und dem BAFU zu melden.
 - 2.11.3 Die Kürzung beträgt beim erstmaligen Verstoss 1000 Franken Ab dem ersten Wiederholungsfall beträgt sie 25 Prozent der gesamten Direktzahlungen, jedoch maximal 6000 Franken.
 - 2.11.4 Bei besonders schwerwiegenden Verstössen kann der Kanton die Kürzung angemessen erhöhen.
 
-## 3 Kürzungen der Direktzahlungen für Sömmerungs- und<br>Gemeinschaftsweidebetriebe
+## 3 Kürzungen der Direktzahlungen für Sömmerungs- und<br> Gemeinschaftsweidebetriebe
 
 ### 3.1 Allgemeines
 
@@ -3724,6 +3972,8 @@ Anhang 8
 | b. 4–6 Tage | 20 %, <br>max. 3000 Fr. |
 | c. Über 6 Tage sowie im Wiederholungsfall | 50 %, <br>max. 6000 Fr. |
 
+- 3.2.4 Der Kanton kann die Kürzung nach Ziffer 3.2.3 angemessen reduzieren, wenn nicht der gesamte gesömmerte Tierbestand betroffen ist.
+
 ### 3.3 Erschwerung der Kontrollen
 
 - 3.3.1 Bei Erschwerung der Kontrollen oder Drohungen werden die Beiträge um 10 Prozent, mindestens um 200 Franken, maximal um 1000 Franken gekürzt.
@@ -3736,16 +3986,16 @@ Anhang 8
 
 ### 3.5 Dokumente und Aufzeichnungen
 
-Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen. Im ersten Wiederholungsfall werden die Kürzungen verdoppelt. Ab dem zweiten Wiederholungsfall ist ein Beitragsausschluss die Folge.
+Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen. Im ersten Wiederholungsfall werden die Kürzungen verdoppelt.
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| Fehlendes Journal Düngerzufuhr (Art. 30), falls Dünger zugeführt wird Fehlendes Journal Futterzufuhr (Art. 31), falls Futter zugeführt wird Fehlender Bewirtschaftungsplan (Art. 33), falls Bewirtschaftungsplan erstellt wurde Fehlende Aufzeichnung gemäss Bewirtschaftungsplan (Anhang 2, Ziff. 2), falls verlangt Fehlende Aufzeichnung gemäss kantonalen Auflagen (Art. 34), falls verlangt Fehlende Begleitdokumente oder Tierverzeichnisse (Art. 36) Fehlender Plan der Flächen (Art. 38) Fehlendes Weidejournal oder Weideplan (Anhang 2 Ziff. 4), falls Schafe bei ständiger Behirtung oder auf Umtriebsweiden | 200 Fr. pro fehlendes Dokument oder fehlende Aufzeichnung, max. 3000 Fr. Kürzung wird erst vorgenommen, wenn der Mangel nach der Nachfrist weiter besteht bzw. wenn das Dokument oder die Aufzeichnung des laufenden Jahres oder des Vorjahres nicht nachgereicht wurde |
+| Fehlendes oder mangelhaftes Journal Düngerzufuhr (Art. 30) Fehlendes oder mangelhaftes Journal Futterzufuhr <br>(Art. 31) Fehlender Bewirtschaftungsplan (Art. 33), falls Bewirtschaftungsplan erstellt wurde Fehlende oder mangelhafte Aufzeichnung gemäss Bewirtschaftungsplan (Anh. 2, Ziff. 2) Fehlende oder mangelhafte Aufzeichnung gemäss kantonalen Auflagen (Art. 34) Fehlende oder mangelhafte Begleitdokumente oder Tierverzeichnisse (Art. 36) Fehlender oder mangelhafter Plan der Flächen (Art. 38) Fehlendes oder mangelhaftes Weidejournal oder Weideplan (Anh. 2, Ziff. 4) | 200 Fr. pro fehlendes oder mangelhaftes Dokument oder pro fehlende oder mangelhafte Aufzeichnung, max. 3000 Fr. |
 
 ### 3.6 Bewirtschaftungsanforderungen
 
 - 3.6.1 Im ersten Wiederholungsfall werden die Kürzungen verdoppelt. Ab dem zweiten Wiederholungsfall ist ein Beitragsausschluss die Folge.
-- 3.6.2 Liegt die Kürzung aufgrund einer nur teilweisen Einhaltung der Bewirtschaftungsanforderungen insgesamt nicht über 10 Prozent, so wird sie nicht berücksichtigt.
+- 3.6.2 Liegt die Kürzung aufgrund einer nur teilweisen Einhaltung der Bewirtschaftungsanforderungen insgesamt nicht über 10 Prozent, so wird nur eine Kürzung von 5 Prozent vorgenommen.
 - 3.6.3 Die Kürzung der Sömmerungsbeiträge bei den nachfolgenden erstmaligen Mängeln beträgt jeweils pro Kontrollpunkt mindestens 200 Franken und maximal 3000 Franken. Das Maximum von 3000 Franken pro Kontrollpunkt entfällt im Wiederholungsfall.
 
 | Mangel beim Kontrollpunkt | Kürzung |
@@ -3759,8 +4009,8 @@ Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen. Im ersten Wiederholu
 | g. Zufuhr alpfremder Dünger ohne Bewilligung <br>(Art. 30 Abs. 1) | 15 % |
 | h. Einsatz von stickstoffhaltigen Mineraldüngern oder <br>alpfremden füssigen Düngern (Art. 30 Abs. 2) | 15 % |
 | i. Unerlaubte Zufuhr von Raufutter für witterungsbedingte Ausnahmesituationen (Art. 31 Abs. 1) | 10 % |
-| j. Unerlaubte Zufuhr von Dürrfutter auf Betrieben <br>mit gemolkenen Tieren (Art. 31 Abs. 2) | 10 % |
-| k. Unerlaubte Zufuhr von Kraftfutter auf Betrieben <br>mit gemolkenen Tieren (Art. 31 Abs. 2) | 10 % |
+| j. Unerlaubte Zufuhr von Dürrfutter auf Betriebe mit Milchkühen, Milchziegen oder Milchschafen (Art. 31 Abs. 2) | [tab]10 % |
+| k. Unerlaubte Zufuhr von Kraftfutter auf Betriebe mit Milchkühen, Milchziegen oder Milchschafen (Art. 31 Abs. 2) | [tab]10 % |
 | l. Unerlaubter Kraftfuttereinsatz bei Schweinen <br>(Art. 31 Abs. 3) | 10 % |
 | m. Hoher Besatz an Problempflanzen (Art. 32 Abs. 1) | 10 % |
 | n. Unerlaubter Herbizideinsatz (Art. 32 Abs. 2) | 15 % |
@@ -3768,10 +4018,10 @@ Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen. Im ersten Wiederholu
 | p. Zu intensive oder zu extensive Nutzung (Art. 34 Abs. 1, Anhang 2 Ziff. 4.1.3 und 4.2.2) | 10 % |
 | q. Ökologische Schäden oder unsachgemässe <br>Bewirtschaftung (Art. 34 Abs. 2) | 10 % |
 
-### 3.7 Bewirtschaftungsanforderungen für Schafweiden mit<br>ständiger Behirtung oder Umtriebsweide
+### 3.7 Bewirtschaftungsanforderungen für Schafweiden mit<br> ständiger Behirtung oder Umtriebsweide
 
 - 3.7.1 Im ersten Wiederholungsfall werden die Kürzungen verdoppelt. Ab dem zweiten Wiederholungsfall ist ein Beitragsausschluss die Folge.
-- 3.7.2 Liegt die Kürzung aufgrund einer nur teilweisen Einhaltung der Bewirtschaftungsanforderungen insgesamt nicht über 10 Prozent, so wird sie nicht berücksichtigt.
+- 3.7.2 Liegt die Kürzung aufgrund einer nur teilweisen Einhaltung der Bewirtschaftungsanforderungen insgesamt nicht über 10 Prozent, so wird nur eine Kürzung von 5 Prozent vorgenommen.
 - 3.7.3 Die Kürzung bei den nachfolgenden erstmaligen Mängeln beträgt jeweils pro Kontrollpunkt mindestens 200 Franken und maximal 3000 Franken. Das Maximum von 3000 Franken pro Kontrollpunkt entfällt im Wiederholungsfall.
 - 3.7.4 Unvollständige Erfüllung der Anforderungen für die ständige Behirtung der Schafe
 
@@ -3806,7 +4056,8 @@ Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen. Im ersten Wiederholu
 
 | Mangel beim Kontrollpunkt | Kürzung |
 |---|---|
-| a. Fehlende Herdenschutzmassnahmen falls Gesuch für Umtriebsweide mit Herdenschutzmassnahmen (Art. 47 Abs. 2 Bst. a) | Reduktion des Sömmerungsbeitrags auf den Ansatz für Umtriebsweide nach Anhang 7 Ziff. 1.6 Bst. b |
+| a. Die Anforderungen an die Umtriebsweide gemäss den Bestimmungen nach Anhang 2 Ziff. 4.2 sind nicht erfüllt (Anh. 2, Ziff. 4.2a.1) | Kürzungen nach Anhang 8 Ziff. 3.7.5 |
+| b. Die Herdenschutzmassnahmen richten sich nicht nach den zumutbaren Schutzmassnahmen in Art. 10<sup>quinquies</sup>Abs. 1 der Jagdverordnung vom 29. Februar 1988[^238] (Anh. 2, Ziff. 4.2a.2) | Reduktion des Sömmerungsbeitrags auf den Ansatz für Umtriebsweide nach Anhang 7 Ziff. 1.6.1 Bst. b |
 
 ### 3.8 Biodiversitätsbeitrag für artenreiche Grün- und Streueflächen im Sömmerungsgebiet
 
@@ -3823,13 +4074,12 @@ Die Kürzungen erfolgen mit Abzügen von Pauschalbeträgen. Im ersten Wiederholu
 
 Die Bestimmungen nach Ziffer 2.5 gelten auch für Sömmerungs- und Gemeinschaftsweidebetriebe.
 
-### 3.10 Landwirtschaftsrelevante gesetzliche Vorschriften<br>nach Gewässer-, Umwelt-, Natur- und Heimatschutz- sowie<br>Tierschutzgesetzgebung
+### 3.10 Landwirtschaftsrelevante gesetzliche Vorschriften<br> nach Gewässer-, Umwelt-, Natur- und Heimatschutz- sowie<br> Tierschutzgesetzgebung
 
 - 3.10.1 Es gelten sinngemäss die Ziffern 2.11.1 und 2.11.2.
 - 3.10.2 Die Kürzung beträgt beim erstmaligen Verstoss 200 Franken. Ab dem ersten Wiederholungsfall beträgt sie 25 Prozent aller Beiträge im Sömmerungsgebiet, jedoch maximal 2500 Franken.
 - 3.10.3 Bei besonders schwerwiegenden Verstössen kann der Kanton die Kürzung angemessen erhöhen.
 - 3.10.4 Der Kanton kann auf die Kürzung beim erstmaligen Verstoss gegen Vorschriften des baulichen Tierschutzes verzichten, wenn das kantonale Veterinäramt eine Frist zur Behebung des Mangels gesetzt hat.
-- [tab]
 
 Anhang 9
 
@@ -3839,205 +4089,244 @@ Anhang 9
 
 Die nachstehenden Verordnungen werden wie folgt geändert.
 
-…[^200]
+…[^239]
 
 [^1]: SR 910.1
-[^2]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^3]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^4]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^5]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^6]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^7]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^8]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^9]: SR 412.10
-[^10]: SR 910.91
-[^11]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^12]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^2]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^3]: Tritt am 1. Jan. 2024 in Kraft (AS 2022 264).
+[^4]: Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^5]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6033). Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^6]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^7]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6033). Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^8]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018 (AS 2018 4149). Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^9]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^10]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^11]: SR 412.10
+[^12]: SR 910.91
 [^13]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^14]: Der Arbeitsvoranschlag kann heruntergeladen werden unter www.agroscope.admin.ch/arbeitsvoranschlag
-[^15]: SR 916.344
-[^16]: SR 814.318.142.1
-[^17]: Eingefügt durch Ziff. II der V vom 12. Febr. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 793).
-[^18]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^19]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^20]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^21]: SR 451
-[^22]: SR 910.18
-[^23]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^24]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
+[^14]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^15]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^16]: Der Arbeitsvoranschlag kann heruntergeladen werden unter www.agroscope.admin.ch/arbeitsvoranschlag
+[^17]: SR 916.344
+[^18]: Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^19]: SR 814.318.142.1
+[^20]: Eingefügt durch Ziff. II der V vom 12. Febr. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 793).
+[^21]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^22]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^23]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^24]: SR 451
 [^25]: SR 910.18
-[^26]: SR 916.161
-[^27]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^28]: SR 814.81
-[^29]: SR 910.91
-[^30]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^31]: SR 451
-[^32]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 682).
-[^33]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3291).
-[^34]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^35]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3291).
-[^36]: SR 631.0
-[^37]: SR 910.91
-[^38]: [AS 2000 1105;2002 1140;2005 2695 Ziff. II 17. AS 2007 6139 Art. 29]
-[^39]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4149).
-[^40]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
-[^41]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^42]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4149).
-[^43]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^44]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^45]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^46]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^47]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^48]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^49]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
-[^50]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
-[^51]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^52]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^53]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^54]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^55]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^56]: SR 451
-[^57]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015 (AS 2015 4497). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^58]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^59]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^60]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^61]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3291).
-[^62]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^63]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^64]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^65]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^66]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^26]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
+[^27]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
+[^28]: SR 910.18
+[^29]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^30]: Die Schadschwellen sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis; weiterführende Informationen > Dokumentation.
+[^31]: SR 916.161
+[^32]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^33]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
+[^34]: SR 814.81
+[^35]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^36]: SR 910.91
+[^37]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^38]: SR 451
+[^39]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 682).
+[^40]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^41]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3291).
+[^42]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
+[^43]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3291).
+[^44]: SR 631.0
+[^45]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^46]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^47]: SR 910.91
+[^48]: [AS 2000 1105;2002 1140;2005 2695 Ziff. II 17. AS 2007 6139 Art. 29]
+[^49]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4149).
+[^50]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
+[^51]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
+[^52]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4149).
+[^53]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
+[^54]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
+[^55]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
+[^56]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^57]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
+[^58]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
+[^59]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^60]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
+[^61]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
+[^62]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^63]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
+[^64]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^65]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^66]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
 [^67]: SR 451
-[^68]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^69]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^68]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015 (AS 2015 4497). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^69]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
 [^70]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^71]: SR 451
-[^72]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^73]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^74]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
-[^75]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^76]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^77]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^78]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3291).
-[^79]: SR 910.91
-[^80]: SR 910.18
-[^81]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^82]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^83]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^84]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^85]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
-[^86]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^87]: Die Liste ist einsehbar unter www.swissgranum.ch.
-[^88]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^89]: SR 916.151
-[^90]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^91]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^92]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^93]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^94]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6033).
-[^95]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^96]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^97]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^98]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^99]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^100]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 682).
-[^101]: Fassung gemäss Ziff. II der V vom 12. Febr. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 793).
-[^102]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
-[^103]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 5449).
-[^104]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^105]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
-[^106]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^107]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^108]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^109]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^110]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^111]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
-[^112]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
-[^113]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^114]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^115]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^116]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
-[^117]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^118]: SR 910.91
-[^119]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^120]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^121]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
-[^122]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^123]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^124]: SR 910.91
-[^125]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^126]: Der Aktionsplan ist abrufbar unter www. blw.admin.ch > Nachhaltige Produktion > Pflanzenschutz > Pflanzenschutzmittel > Aktionsplan Pflanzenschutzmittel.
-[^127]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6033). Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^128]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^129]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^130]: Ursprünglich: Art. 82f
-[^131]: SR 814.20
-[^132]: SR 642.11
-[^133]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^134]: SR 910.15
-[^135]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^136]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^137]: SR 919.117.71
-[^138]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^139]: SR 910.91
-[^140]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^141]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3291).
-[^142]: Fassung gemäss Anhang Ziff. II 9 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^143]: SR 943.03
-[^144]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^145]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^146]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^147]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^148]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^149]: SR 910.15
-[^150]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4149).
-[^151]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6033).
-[^152]: SR 919.117.71
-[^153]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^154]: SR 910.15
-[^155]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5449).
-[^156]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^157]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
-[^158]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 682).
-[^159]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Aufgehoben durch Ziff. I der V vom 20. Mai 2015, mit Wirkung seit 1. Jan. 2015 (AS 2015 1743).
-[^160]: SR 510.620
-[^161]: [AS 1999 229; 2000 1105 Art. 20 Ziff. 2; 2001 232, 1310 Art. 22 Ziff. 1, 3539; 2003 1998, 5321; 2006 883, 4827; 2007 6117; 2008 3777, 5819; 2009 2575, 6091; 2010 2319, 5855; 2011 2361, 5295, 5297 Anhang 2 Ziff. 3, 5453 Anhang 2 Ziff. 3; 2013 1729]
-[^162]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
-[^163]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
-[^164]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^165]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
-[^166]: Die Zusatzmodule 6 und 7 der Suisse-Bilanz sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen > Weisungen zur Berücksichtigung von nährstoffreduziertem Futter in der Suisse-Bilanz, Auflage 1.8 (Zusatzmodule 6 und 7), Juli 2015.
-[^167]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017, Abs. 5 in Kraft seit 1. Jan. 2018 (AS 2016 3291).
-[^168]: SR 510.620
-[^169]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
-[^170]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
-[^171]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
-[^172]: [AS 1999 229; 2000 1105 Art. 20 Ziff. 2; 2001 232, 1310 Art. 22 Ziff. 1, 3539; 2003 1998, 5321; 2006 883, 4827; 2007 6117; 2008 3777, 5819; 2009 2575, 6091; 2010 2319, 5855; 2011 2361, 5295, 5297 Anhang 2 Ziff. 3, 5453 Anhang 2 Ziff. 3; 2013 1729]
-[^173]: [AS 2007 6139; 2009 2575 Ziff. II 1; 2010 2321, 5855 Ziff. II 1; 2011 5297 Anhang 2 Ziff. 4, 5453 Anhang 2 Ziff. II 4]
-[^174]: [AS 2001 1310; 2003 4871; 2007 6157; 2009 6313; 2010 5855 Ziff. II 3]
-[^175]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
-[^176]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
-[^177]: SR 919.117.71
-[^178]: SR 814.201
-[^179]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
-[^180]: Das Modul «2/ Bodeneigenschaften und Bodenanalysen» ist abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13) > Rechtliche Grundlagen.
-[^181]: Das Merkblatt ist abrufbar unter www.agridea.ch > Publikationen > Umwelt, Natur, Landschaft > Ressourcenschutz (Boden, Wasser, Luft) > Wie-viel-Erde-geht-verloren?
-[^182]: Die Weisungen sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > ökologischer Leistungsnachweis.
-[^183]: SR 814.201
-[^184]: Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
-[^185]: SR 451
-[^186]: SR 814.201
-[^187]: SR 814.201
-[^188]: SR 916.20
-[^189]: SR 910.91
-[^190]: SR 451
-[^191]: Die jeweils geltenden Versionen der GMF-Futterbilanz sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Produktionssystembeiträge > Beitrag für graslandbasierte Milch- und Fleischproduktion
-[^192]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
-[^193]: SR 910.91
-[^194]: Die Wegleitung ist abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen > Wegleitung Suisse-Bilanz, Auflage 1.13, August 2015.
-[^195]: Die Norm kann beim Bundesamt für Landwirtschaft, 3003 Bern, kostenlos eingesehen oder gegen Bezahlung bei der Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur oder unter www.snv.ch bezogen werden.
-[^196]: SR 916.404.1
-[^197]: Die Liste ist abrufbar unter www. blw.admin.ch > Nachhaltige Produktion > Pflanzenschutz > Pflanzenschutzmittel > Aktionsplan Pflanzenschutzmittel.
-[^198]: Tritt am 1. Jan. 2024 in Kraft (AS 2021 682).
-[^199]: Die jeweils geltenden Versionen der Zusatzmodule sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
-[^200]: Die Änderungen können unter AS 2013 4145 konsultiert werden.
+[^71]: Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^72]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^73]: Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^74]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^75]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016 (AS 2016 3291). Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^76]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^77]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^78]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^79]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^80]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^81]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^82]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^83]: SR 451
+[^84]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^85]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^86]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^87]: SR 451
+[^88]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^89]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^90]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
+[^91]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^92]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^93]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^94]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016 (AS 2016 3291). Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^95]: SR 910.91
+[^96]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^97]: SR 910.18
+[^98]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^99]: Fassung gemäss Ziff. III der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^100]: SR 916.161
+[^101]: Die Liste ist einsehbar unter www.swissgranum.ch.
+[^102]: SR 916.151
+[^103]: SR 916.161
+[^104]: SR 910.91
+[^105]: SR 910.18
+[^106]: Fassung gemäss Ziff. III der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^107]: Die BBCH-Skala und die phänologischen Stadien können auf Deutsch und Französisch eingesehen werden unter: https://api.agrometeo.ch/storage/uploads/bbch-skala_deutsch.pdf oder https://api.agrometeo.ch/storage/uploads/bbchshort-1.pdf.
+[^108]: Fassung gemäss Ziff. III der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^109]: SR 910.91
+[^110]: SR 910.18
+[^111]: Fassung gemäss Ziff. III der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^112]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^113]: SR 916.161
+[^114]: SR 910.18
+[^115]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^116]: Fassung gemäss Ziff. III der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^117]: Aufgehoben durch Ziff. III der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 737).
+[^118]: Tritt am 1. Jan. 2024 in Kraft (AS 2022 264, 737 Ziff. III).
+[^119]: Fassung gemäss Ziff. III der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^120]: Eingefügt durch Ziff. III der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^121]: Aufgehoben durch Ziff. III der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 737).
+[^122]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^123]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Themen > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
+[^124]: Ursprünglich: 4. Abschnitt.
+[^125]: Ursprünglich: Art. 70.
+[^126]: Ursprünglich: Art. 71.
+[^127]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^128]: Ursprünglich: 5. Abschnitt
+[^129]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^130]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^131]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6033).
+[^132]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^133]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^134]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^135]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^136]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^137]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 682).
+[^138]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^139]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 737).
+[^140]: Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^141]: Ursprünglich: vor Art 77.
+[^142]: Ursprünglich: 3. Abschnitt.
+[^143]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^144]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^145]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^146]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016 (AS 2016 3291). Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^147]: Ursprünglich: 5. Abschnitt. Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^148]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^149]: SR 910.91
+[^150]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^151]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^152]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6033). Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^153]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018 (AS 2018 4149). Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^154]: SR 814.20
+[^155]: SR 642.11
+[^156]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^157]: SR 910.15
+[^158]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
+[^159]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
+[^160]: SR 919.117.71
+[^161]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^162]: SR 910.91
+[^163]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^164]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^165]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3291).
+[^166]: Fassung gemäss Anhang Ziff. II 9 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^167]: SR 943.03
+[^168]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^169]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^170]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^171]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 737).
+[^172]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^173]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^174]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^175]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^176]: SR 910.15
+[^177]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4149).
+[^178]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6033).
+[^179]: SR 919.117.71
+[^180]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
+[^181]: SR 910.15
+[^182]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5449).
+[^183]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^184]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
+[^185]: SR 916.20
+[^186]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
+[^187]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 737).
+[^188]: SR 922.01
+[^189]: Aufgehoben durch Ziff. I der V vom 13. April 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 264).
+[^190]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 682).
+[^191]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3909). Aufgehoben durch Ziff. I der V vom 20. Mai 2015, mit Wirkung seit 1. Jan. 2015 (AS 2015 1743).
+[^192]: SR 510.620
+[^193]: [AS 1999 229; 2000 1105 Art. 20 Ziff. 2; 2001 232, 1310 Art. 22 Ziff. 1, 3539; 2003 1998, 5321; 2006 883, 4827; 2007 6117; 2008 3777, 5819; 2009 2575, 6091; 2010 2319, 5855; 2011 2361, 5295, 5297 Anhang 2 Ziff. 3, 5453 Anhang 2 Ziff. 3; 2013 1729]
+[^194]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
+[^195]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3291).
+[^196]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^197]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4497).
+[^198]: Die Zusatzmodule 6 und 7 der Suisse-Bilanz sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen > Weisungen zur Berücksichtigung von nährstoffreduziertem Futter in der Suisse-Bilanz, Auflage 1.8 (Zusatzmodule 6 und 7), Juli 2015.
+[^199]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017, Abs. 5 in Kraft seit 1. Jan. 2018 (AS 2016 3291).
+[^200]: SR 510.620
+[^201]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6033).
+[^202]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4149).
+[^203]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5449).
+[^204]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^205]: [AS 1999 229; 2000 1105 Art. 20 Ziff. 2; 2001 232, 1310 Art. 22 Ziff. 1, 3539; 2003 1998, 5321; 2006 883, 4827; 2007 6117; 2008 3777, 5819; 2009 2575, 6091; 2010 2319, 5855; 2011 2361, 5295, 5297 Anhang 2 Ziff. 3, 5453 Anhang 2 Ziff. 3; 2013 1729]
+[^206]: [AS 2007 6139; 2009 2575 Ziff. II 1; 2010 2321, 5855 Ziff. II 1; 2011 5297 Anhang 2 Ziff. 4, 5453 Anhang 2 Ziff. II 4]
+[^207]: [AS 2001 1310; 2003 4871; 2007 6157; 2009 6313; 2010 5855 Ziff. II 3]
+[^208]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4497).
+[^209]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
+[^210]: SR 919.117.71
+[^211]: SR 814.201
+[^212]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
+[^213]: Das Modul «2/ Bodeneigenschaften und Bodenanalysen» ist abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13) > Rechtliche Grundlagen.
+[^214]: Das Merkblatt ist abrufbar unter www.agridea.ch > Publikationen > Umwelt, Natur, Landschaft > Ressourcenschutz (Boden, Wasser, Luft) > Wie-viel-Erde-geht-verloren?
+[^215]: Die Weisungen sind abrufbar unter: www.blv.admin.ch > Zulassung Pflanzenschutzmittel > Weisungen und Merkblätter > Schutz der Oberflächengewässer und Biotope.
+[^216]: SR 814.201
+[^217]: Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
+[^218]: SR 451
+[^219]: SR 922.01
+[^220]: SR 814.201
+[^221]: SR 814.201
+[^222]: SR 916.20
+[^223]: SR 910.91
+[^224]: SR 451
+[^225]: SR 916.161
+[^226]: SR 910.91
+[^227]: Die jeweils geltenden Versionen der GMF-Futterbilanz sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Produktionssystembeiträge > Beitrag für graslandbasierte Milch- und Fleischproduktion
+[^228]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
+[^229]: SR 910.91
+[^230]: Die Wegleitung ist abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen > Wegleitung Suisse-Bilanz, Auflage 1.13, August 2015.
+[^231]: Die Norm kann beim Bundesamt für Landwirtschaft, 3003 Bern, kostenlos eingesehen oder gegen Bezahlung bei der Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur oder unter www.snv.ch bezogen werden.
+[^232]: [AS 2011 5453; 2012 6859 Anhang Ziff. 1; 2013 1753, 3041 Ziff. I 13, 3999; 2014 1389, 2243 Anhang Ziff. 2; 2015 4255 Anhang Ziff. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 Art. 20 Ziff. 2, 4543 Anhang Ziff. 2; 2019 3673 Ziff. I; 2020 2441 Anhang 4 Ziff. 9; 2021 219 Anhang Ziff. 1]. Siehe heute: die V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank (SR 916.404.1).
+[^233]: SR 910.18
+[^234]: Die jeweils geltenden Versionen der Wegleitung sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
+[^235]: SR 910.91
+[^236]: Tritt am 1. Jan. 2024 in Kraft (AS 2021 682).
+[^237]: Die jeweils geltenden Versionen der Zusatzmodule sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13).
+[^238]: SR 922.01
+[^239]: Die Änderungen können unter AS 2013 4145 konsultiert werden.
