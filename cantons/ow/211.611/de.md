@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.611"
 title: "Ausführungsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.611/versions/1670/show_as_json"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.611/versions/1761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>zur Verordnung betreffend die Einführung des Kindes
 
 (AB KESR)
 
-vom 12.06.2012 (Stand 01.01.2021)
+vom 12.06.2012 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -83,6 +83,10 @@ beschliesst:
 
 - a. die Abgeltung für die kantonale Behördenorganisation (Art. 23 EV KESR) durch das Finanzdepartement;
 - b. die Kosten der Massnahmen, die vom Kanton vorfinanziert wurden und nicht aus dem Vermögen der betroffenen Person bezahlt werden können (Art. 24 EV KESR), durch die Kindes- und Erwachsenenschutzbehörde.
+
+###### Art. 3a \* Staatshaftung
+
+<sup>1</sup> Über Forderungen auf Schadenersatz und Genugtuung bis zu 10 000 Franken, die von Beiständinnen und Beiständen zu verantworten sind und im Zusammenhang mit einer laufenden Massnahme stehen, entscheidet anstelle des Regierungsrats die Kindes- und Erwachsenenschutzbehörde.
 
 # 3. Entschädigungen und Spesenersatz
 
@@ -159,7 +163,8 @@ Ursprüngliche Fundstelle: OGS 2012, 48
 geändert durch:
 
 - Nachtrag vom 2. Februar 2016, in Kraft seit 15. März 2016 (OGS 2016, 11),
-- Nachtrag vom 7. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 58)
+- Nachtrag vom 7. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 58),
+- Nachtrag vom 20. Dezember 2022, in Kraft seit 1. Januar 2023 (OGS 2022, 36)
 
 OGS 2012, 48
 
@@ -181,6 +186,7 @@ OGS 2012, 48
 | 02.02.2016 | 15.03.2016 | Art. 1 Abs. 2, l1. | eingefügt | OGS 2016, 11 |
 | 07.12.2020 | 01.01.2021 | Art. 6 Abs. 1 | geändert | OGS 2020, 58 |
 | 07.12.2020 | 01.01.2021 | Art. 7a | eingefügt | OGS 2020, 58 |
+| 20.12.2022 | 01.01.2023 | Art. 3a | eingefügt | OGS 2022, 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -198,6 +204,7 @@ OGS 2012, 48
 | Art. 1 Abs. 2, k1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
 | Art. 1 Abs. 2, l. | 02.02.2016 | 15.03.2016 | geändert | OGS 2016, 11 |
 | Art. 1 Abs. 2, l1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
+| Art. 3a | 20.12.2022 | 01.01.2023 | eingefügt | OGS 2022, 36 |
 | Art. 6 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | OGS 2020, 58 |
 | Art. 7a | 07.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 58 |
 
