@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/388"
 title: "Legge federale del 5 ottobre 2007 sulla geoinformazione (Legge sulla geoinformazione, LGI)"
 short: "LGI"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20091001/it/xml/fedlex-data-admin-ch-eli-cc-2008-388-20091001-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla geoinformazione
 
 (Legge sulla geoinformazione, LGI)
 
-del 5 ottobre 2007 (Stato 1° ottobre 2009)
+del 5 ottobre 2007 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -427,13 +427,29 @@ La Confederazione assume il finanziamento dei compiti di cui all’articolo 34 c
 
 ###### Art. 38 Misurazione ufficiale
 
-<sup>1</sup> La Confederazione e i Cantoni finanziano congiuntamente la misurazione ufficiale. I dettagli sono disciplinati in un’ordinanza dell’Assemblea federale. Questa ordinanza costituisce la base per i contributi globali della Confederazione stabiliti negli accordi di programma.
+<sup>1</sup>
+
+La Confederazione e i Cantoni finanziano congiuntamente la misurazione ufficiale. La Confederazione accorda ai Cantoni, sulla base di accordi di programma, contributi per le misure e i progetti seguenti:
+
+- a. primi e nuovi rilevamenti;
+- b. rinnovamenti;
+- c. demarcazioni;
+- d. provvedimenti in seguito a eventi naturali;
+- e. tenuta a giorno periodica;
+- f. adeguamenti particolari di interesse nazionale straordinario;
+- g. progetti innovativi per l’ulteriore sviluppo della misurazione ufficiale o la sperimentazione di nuove tecnologie.[^6]
+
+<sup>1bis</sup> I contributi della Confederazione sono commisurati all’importanza delle misure e dei progetti per la copertura capillare del territorio, l’omogeneità e l’armonizzazione dei dati della misurazione ufficiale svizzera.[^7]
+
+<sup>1ter</sup> Nei casi in cui vi è un interesse nazionale straordinario all’attuazione di una misura o di un progetto, il contributo della Confederazione può coprire fino all’80 per cento dei costi complessivi. Può essere più elevato per finanziare un progetto innovativo per l’ulteriore sviluppo della misurazione ufficiale o la sperimentazione di nuove tecnologie [^8]
+
+<sup>1quater</sup> Il Consiglio federale emana prescrizioni concernenti il calcolo dei contributi della Confederazione.[^9]
 
 <sup>2</sup> I costi per l’aggiornamento della misurazione ufficiale sono assunti dalla persona fisica o giuridica che li ha causati, sempre che quest’ultima sia identificabile.
 
-<sup>3</sup> I Cantoni assumono i costi non coperti né dai contributi globali della Confederazione né dagli emolumenti. Possono stabilire chi deve partecipare a tali costi residui.
+<sup>3</sup> I Cantoni assumono i costi non coperti né dai contributi della Confederazione né dagli emolumenti. Possono stabilire chi deve partecipare a tali costi residui.[^10]
 
-<sup>4</sup> La Confederazione finanzia l’esecuzione sostitutiva (art. 34 cpv. 3). Esige dal Cantone negligente i costi rimanenti dopo la deduzione dei contributi globali convenuti.
+<sup>4</sup> La Confederazione finanzia l’esecuzione sostitutiva (art. 34 cpv. 3). Esige dal Cantone negligente i costi rimanenti dopo la deduzione dei contributi convenuti.[^11]
 
 ###### Art. 39 Catasto delle restrizioni di diritto pubblico della proprietà
 
@@ -494,7 +510,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 45 Coordinamento con la NPC
 
-Qualora la legge federale del 6 ottobre 2006[^6] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC) entri in vigore contemporaneamente o successivamente alla presente legge, la cifra II/1 NPC (art. 39 del Tit. fin. del CC[^7]) diverrà priva d’oggetto.
+Qualora la legge federale del 6 ottobre 2006[^12] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC) entri in vigore contemporaneamente o successivamente alla presente legge, la cifra II/1 NPC (art. 39 del Tit. fin. del CC[^13]) diverrà priva d’oggetto.
 
 ###### Art. 46 Disposizioni transitorie
 
@@ -517,9 +533,9 @@ I Cantoni adeguano la loro legislazione in materia di geoinformazione entro tre 
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Gli articoli 16–18, 34 capoverso 1 lettere e ed f, nonché 39 sono posti in vigore dal Consiglio federale insieme con l’ordinanza del 2 settembre 2009[^8] concernente il catasto delle restrizioni di diritto pubblico della proprietà. Il Consiglio federale determina l’entrata in vigore delle altre disposizioni.
+<sup>2</sup> Gli articoli 16–18, 34 capoverso 1 lettere e ed f, nonché 39 sono posti in vigore dal Consiglio federale insieme con l’ordinanza del 2 settembre 2009[^14] concernente il catasto delle restrizioni di diritto pubblico della proprietà. Il Consiglio federale determina l’entrata in vigore delle altre disposizioni.
 
-Data dell'entrata in vigore: 1° luglio 2008[^9]<br>Art. 16–18, 34 cpv. 1 lett. e ed f, nonché art. 39: 1° ottobre 2009[^10]
+Data dell'entrata in vigore: 1° luglio 2008[^15]<br>Art. 16–18, 34 cpv. 1 lett. e ed f, nonché art. 39: 1° ottobre 2009[^16]
 
 Allegato
 
@@ -529,31 +545,27 @@ Allegato
 
 I
 
-La legge federale del 21 giugno 1935[^11] concernente l’allestimento di nuove carte nazionali è abrogata.
+La legge federale del 21 giugno 1935[^17] concernente l’allestimento di nuove carte nazionali è abrogata.
 
 II
 
-Il Codice civile[^12] è modificato come segue:
-
-|  | Art. 950 |
-|---|---|
-|  | … |
-|  | Tit. fin. art. 38 cpv. 1 e 2 |
-|  | … |
-|  | <sup>2</sup> *Abrogato* |
-|  | Tit. fin. art. 39*[^13]*, 41 cpv. 1 e 42 |
-|  | Abrogati |
+...[^18]
 
 [^1]: RS 101
 [^2]: FF 2006 7165
 [^3]: RS 235.1
 [^4]: RS 210
 [^5]: RS 210
-[^6]: RU 2007 5779. Entrata in vigore il 1° gen. 2008.
-[^7]: RS 210
-[^8]: RS 510.622.4.
-[^9]: DCF del 21 mag. 2008 (RU 2008 2807).
-[^10]: O del 2 set. 2009 (RU 2009 4721).
-[^11]: [CS 5 637; RU 1977 2249]
-[^12]: RS 210.Le modifiche qui appresso sono inserite nel testo menzionato.
-[^13]: Vedi art. 45 della L del 5 ott. 2007 sulla geoinformazione (RS 510.62).
+[^6]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^7]: Introdotto dal n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^8]: Introdotto dal n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^9]: Introdotto dal n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^10]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^11]: Nuovo testo giusta il n. I 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 654; FF 2020 6109).
+[^12]: RU 2007 5779. Entrata in vigore il 1° gen. 2008.
+[^13]: RS 210
+[^14]: RS 510.622.4.
+[^15]: DCF del 21 mag. 2008.
+[^16]: O del 2 set. 2009 (RU 2009 4721).
+[^17]: [CS 5 637; RU 1977 2249]
+[^18]: La mod. può essere consultata alla RU 2008 2793.
