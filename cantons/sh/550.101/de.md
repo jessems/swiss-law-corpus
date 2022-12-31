@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.101"
 title: "Brandschutzverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/213295/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14599"
 format: "pdf"
 ---
@@ -1115,8 +1115,6 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-1/2016
-
 550.101
 
 und Leitungen, die ihre Lebensdauer noch nicht erreicht haben,
@@ -1150,7 +1148,7 @@ n) die Mehrwertsteuer bei mehrwertsteuerpflichtigen Wasserversorgungen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2023
 
 23
 
@@ -1201,27 +1199,27 @@ hoch
 4
 sehr hoch
 4 Die Brandschutzabgabe wird jährlich erhoben und beträgt pro
-tausend Franken Versicherungswert für ein ganzes Kalenderjahr: 15)
+tausend Franken Versicherungswert für ein ganzes Kalenderjahr: 26)
 Bauklasse
 1
 2
 24
 
 1
-Fr. 0.21
-Fr. 0.30
+Fr. 0.10
+Fr. 0.19
 
 Betriebsklasse
 2
 3
-Fr. 0.38
-Fr. 0.61
-Fr. 0.51
-Fr. 0.74
+Fr. 0.27
+Fr. 0.50
+Fr. 0.40
+Fr. 0.63
 
 4
-Fr. 1.01
-Fr. 1.14
+Fr. 0.90
+Fr. 1.03
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1363,12 +1361,12 @@ Fussnoten:
 11)
 12)
 13)
-15)
 17)
 18)
 19)
 20)
 21)
+22)
 
 SHR 700.100.
 SHR 550.100.
@@ -1381,8 +1379,6 @@ Eingefügt durch RRB vom 15. Dezember 2009, in Kraft getreten am
 1. Januar 2010 (Amtsblatt 2009, S. 1907).
 Aufgehoben durch RRB vom 15. Dezember 2009, in Kraft getreten
 am 1. Januar 2010 (Amtsblatt 2009, S. 1907).
-Fassung gemäss RRB vom 19. Oktober 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1529).
 Fassung gemäss RRB vom 8. Dezember 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1930).
 Fassung gemäss RRB vom 14. Februar 2017, in Kraft getreten am
@@ -1393,23 +1389,25 @@ Eingefügt durch RRB vom 14. Februar 2017, in Kraft getreten am
 1. Januar 2017 (Amtsblatt 2017, S. 283).
 Fassung gemäss RRB vom 14. Februar 2017, in Kraft getreten am
 1. März 2017 (Amtsblatt 2017, S. 283).
+Eingefügt durch RRB vom 14. Februar 2017, in Kraft getreten am
+1. März 2017 (Amtsblatt 2017, S. 283).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2023
 
 27
 
 550.101
 
 Brandschutzverordnung
-22) Eingefügt durch RRB vom 14. Februar 2017, in Kraft getreten am
-1. März 2017 (Amtsblatt 2017, S. 283).
 23) Aufgehoben durch RRB vom 14. Februar 2017, in Kraft getreten am
 1. März 2017 (Amtsblatt 2017, S. 283).
 24) SHR 500.100.
 25) Fassung gemäss RRB vom 11. Juni 2019, in Kraft getreten am
 1. Juli 2019 (Amtsblatt 2019, S. 964).
+26) Fassung gemäss RRB vom 14. Juni 2022, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2022, S. 1115).
 
 28
 
