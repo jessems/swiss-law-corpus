@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/132122/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ können für praxisbezogene Ausbildungseinheiten (z.B. Praxisausbildung, Praktik
 werden.
 2 Für Modulgruppen wird auf Grund der in den Modulen erzielten
 Bewertungen die Modulgruppenbewertung errechnet.
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 1
 
@@ -151,7 +151,7 @@ modulen
 andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen
 werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 3
 
@@ -235,8 +235,8 @@ für die Berechnung einer allfälligen Abschlussnote nicht berücksichtigt.
 Angerechnete Studienleistungen aus dem betreffenden Semester werden im Diplomzeugnis mit «dispensiert» ausgewiesen.12
 
 B. Bachelor
-§ 24. 1 Die ZHAW verleiht für einen erfolgreich absolvierten Bachelortitel
-Bachelorstudiengang den akademischen Grad eines Bachelor der Zürcher Fachhochschule (ZFH).
+§ 24. 1 Die ZHAW verleiht für einen erfolgreich absolvierten Ba- Bachelortitel
+chelorstudiengang den akademischen Grad eines Bachelors.15
 2 Die Studienordnungen regeln die Einzelheiten und die genauen
 Bezeichnungen.
 § 25.5 1 Die Zulassung zum Bachelorstudium erfolgt gemäss den Zulassung
@@ -249,7 +249,7 @@ endgültig abgewiesen wurden, kann die Zulassung zum Studium im gleichen Fachber
 Einzelheiten.
 4 Personen, die an der ZHAW in einem Studiengang endgültig abgewiesen wurden, werden nicht erneut zum Studium im gleichen Studiengang zugelassen.12
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 5
 
@@ -291,9 +291,7 @@ c. die Bachelorarbeit an der ZHAW abgelegt haben.
 C. Master
 Mastertitel
 
-§ 30. 1 Die ZHAW verleiht für einen erfolgreich absolvierten
-Masterstudiengang den akademischen Grad eines Master der Zürcher
-Fachhochschule (ZFH). Die Studienordnungen regeln die Einzelheiten und die genauen Bezeichnungen.
+§ 30. 1 Die ZHAW verleiht für einen erfolgreich absolvierten Masterstudiengang den akademischen Grad eines Masters. Die Studienordnungen regeln die Einzelheiten und die genauen Bezeichnungen.15
 2 Die ZHAW kann mit Partnerinstitutionen einen gemeinsamen
 Masterstudiengang vereinbaren und dafür einen gemeinsamen Mastertitel verleihen.
 
@@ -342,7 +340,7 @@ g. Standortgespräche,
 h. Bachelorarbeit,
 i. Masterarbeit.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 7
 
@@ -439,7 +437,7 @@ Leistungsnachweise innerhalb eines Kurses.
 § 43. 1 Modulnoten werden aus dem Durchschnitt der Kursnoten c. Modulnoten
 eines Moduls und einer allfälligen Modulbewertung gebildet. Modulnoten werden auf zwei Stellen nach dem Komma gerundet.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 9
 
@@ -533,7 +531,7 @@ mit der Bachelorarbeit begonnen werden kann.
 betreuende Lehrperson regelt die Einzelheiten.
 4 Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres eine neue Arbeit mit einem anderen Thema verfassen.13
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 11
 
@@ -626,7 +624,7 @@ ment) ausgestellt, der Angaben in standardisierter Form über den Studiengang en
 sich nach dem Fachhochschulgesetz3 und dem Verwaltungsrechtspflegegesetz2.
 2 Leistungsbewertungen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 13
 
@@ -667,6 +665,8 @@ Kraft seit 1. Juli 2019.
 Kraft seit 1. Juli 2019.
 14 Aufgehoben durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
 Kraft seit 1. Juli 2019.
+15 Fassung gemäss B vom 12. Juli 2022 (OS 77, 488; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 2
 
 14
