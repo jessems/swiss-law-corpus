@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/220471/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 732.1.1
 Loi sur l'assurance immobilière, la prévention et les secours
 en matière de feu et d'éléments naturels (LECAB)
-du 09.09.2016 (version entrée en vigueur le 01.07.2021)
+du 09.09.2016 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -255,29 +255,27 @@ Art. 22
 Préfet
 1
 Le préfet est, dans son district:
-a) autorité de surveillance dans le domaine de l'organisation de la défense
-contre les incendies et les éléments naturels;
-b) organe de référence en cas de sinistre;
+a) …
+b) …
+c) organe de décision en cas de problème de sécurité.
 5
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
-c) organe de décision en cas de problème de sécurité.
-2
 Le préfet transmet à l'Etablissement une copie de toutes les décisions qu'il
 rend dans le domaine de la construction des bâtiments ainsi que dans les
 autres domaines relevant de la compétence de l'Etablissement.
 3
 Le préfet est autorité de répression dans les cas de contraventions à la présente législation.
+2
+
 Art. 23
 Commune
 1
 La commune est responsable:
-a) de mettre en œuvre la surveillance, sur son territoire, des tâches qui lui
-incombent en vertu de la loi et de la réglementation d'exécution dans le
-domaine de la défense contre les incendies et les éléments naturels;
+a) de prononcer et de prendre toutes les mesures préventives propres à éviter la survenance de sinistres, notamment en veillant à l'entretien des canalisations d'évacuation des eaux, des cours d'eau et des plans d'eau;
 b) d'adopter les règlements communaux nécessaires;
 c) de procéder aux contrôles des bâtiments et autres installations selon la
 législation d'exécution;
@@ -304,21 +302,25 @@ garantie de l'Etat.
 2
 En contrepartie du monopole dont il jouit dans le domaine de l'assurance
 obligatoire des bâtiments, l'Etablissement contribue à la prévention et aux secours dans le domaine des risques liés au feu et aux éléments naturels.
-
-6
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 Art. 25
 Exemptions fiscales
 1
 L'Etablissement est exempté des impôts cantonaux et communaux, à l'exception:
-a) de la contribution immobilière pour les immeubles non affectés à son
+a)
+
+de la contribution immobilière pour les immeubles non affectés à son
 administration;
-b) des droits de mutation, sous réserve d'éventuelles exonérations prévues
+6
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+b)
+
+732.1.1
+
+des droits de mutation, sous réserve d'éventuelles exonérations prévues
 par la législation spéciale.
+
 Art. 26
 Autonomie financière
 1
@@ -347,22 +349,23 @@ Art. 30
 Comptes
 1
 Les comptes annuels sont arrêtés au 31 décembre de chaque année.
-
-7
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 Art. 31
 Affectation du résultat
 1
 Si le résultat d'un exercice est favorable et que les réserves aient atteint le
 niveau requis, l'excédent peut, en tout ou partie, être redistribué à l'Etat et aux
 assuré-e-s sous forme de réduction de primes.
+
+7
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
 3.2
 
-Prime d'assurance et contribution à la prévention
+732.1.1
+
+Prime d'assurance et contribution à la prévention, à la défense
+incendie et aux secours
 
 Art. 32
 En général
@@ -370,7 +373,7 @@ En général
 L'Etablissement perçoit des primes annuelles auprès des propriétaires de bâtiments en veillant à une solidarité convenable.
 2
 Les primes sont composées de la prime d'assurance proprement dite et d'une
-contribution à la prévention.
+contribution à la prévention, à la défense incendie et aux secours.
 3
 La prime et la contribution sont fixées de manière que l'ensemble des recettes couvre les indemnités après sinistre, les charges liées à l'assurance, la
 constitution des réserves ainsi qu'une participation équitable à la prévention
@@ -383,9 +386,10 @@ La prime d'assurance est fixée en pour-mille de la valeur assurée.
 La détermination des taux de prime et les autres règles y relatives sont
 fixées dans la section 6 «Assurance immobilière» et la législation d'exécution.
 Art. 34
-Contribution à la prévention
+Contribution à la prévention, à la défense incendie et aux secours
 1
-Le taux maximal de la contribution à la prévention à la charge des propriétaires est fixé dans le règlement d'exécution.
+Le taux maximal de la contribution à la prévention, à la défense incendie et
+aux secours à la charge des propriétaires est fixé dans le règlement d'exécution.
 Art. 35
 Délai de paiement et pénalité
 1
@@ -402,15 +406,15 @@ Le paiement des primes et contributions est garanti par une hypothèque légale 
 LACC).
 2
 Il en est de même des émoluments et autres prétentions financières de l'Etablissement.
+En cas de retard dans le paiement des primes, des contributions ou autres
+prétentions financières garanties par hypothèque légale, l'Etablissement en informe les créanciers et créancières hypothécaires.
+3
+
 8
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
-
-En cas de retard dans le paiement des primes, des contributions ou autres
-prétentions financières garanties par hypothèque légale, l'Etablissement en informe les créanciers et créancières hypothécaires.
-3
 
 Art. 37
 Titre de mainlevée et mode de poursuite
@@ -444,15 +448,8 @@ Subsides et indemnités financières
 1
 Les subsides ou indemnités octroyés par l'Etablissement s'adressent aux propriétaires pour des mesures visant à améliorer la sécurité de leurs bâtiments
 ou aux collectivités publiques pour la défense contre les incendies et les éléments naturels.
-
-9
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
 4
 4.1
-
-732.1.1
 
 Prévention
 Généralités
@@ -463,9 +460,17 @@ Organisation et rôle de l'Etablissement
 L'Etablissement s'organise de manière à être en mesure d'assumer les tâches
 de prévention qui lui sont confiées dans les domaines des risques liés au feu
 et aux éléments naturels.
-2
+
+9
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Il est dans ces domaines organe d'exécution cantonal pour les bâtiments et
 les ouvrages et installations qui leur sont liés.
+2
+
 Art. 42
 Contrôle des bâtiments
 1
@@ -496,13 +501,6 @@ Art. 44
 Dérogations
 1
 L'Etablissement est compétent pour déterminer des mesures complémentaires concernant la prévention des risques liés au feu et aux éléments naturels ou pour assouplir les mesures, dans des cas exceptionnels.
-
-10
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 Art. 45
 Devoir de diligence
 1
@@ -516,8 +514,15 @@ Chaque propriétaire a l'obligation de maintenir lui-même ou elle-même, et
 de faire maintenir par ses locataires, son bâtiment et ses abords dans un état
 d'entretien et d'ordre qui diminue au maximum les risques liés au feu et aux
 éléments naturels.
-2
+10
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 L'inobservation de cette prescription peut entraîner le paiement d'une surprime d'assurance, l'exclusion de l'assurance ou, en cas de sinistre, la réduction ou la suppression de toute indemnité.
+2
+
 Art. 47
 Interdiction de faire du feu
 1
@@ -551,12 +556,6 @@ Les bâtiments sont construits, équipés et utilisés de manière à prévenir 
 risques liés au feu.
 2
 Ils doivent être accessibles aux services de secours.
-11
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 Art. 50
 Normes applicables
 1
@@ -570,8 +569,16 @@ Obligation de contrôle et de ramonage
 1
 Le contrôle et le nettoyage périodiques des installations thermiques sont
 obligatoires sur l'ensemble du territoire du canton.
+
+11
+
+Assurance immobilière, prévention et secours en matière de feu – L
 2
+
+732.1.1
+
 Ces tâches sont du ressort exclusif d'entreprises concessionnées.
+
 Art. 52
 Organisation du ramonage
 1
@@ -598,17 +605,9 @@ Art. 53
 Compétence générale
 1
 L'Etablissement est compétent pour toutes les questions relatives aux équipements de protection incendie. Il est également compétent pour les ascenseurs, dans la mesure prévue par la législation.
-
-12
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
+2
 Les tâches et les compétences des organes chargés par la législation fédérale
 du contrôle des installations électriques et des ascenseurs sont réservées.
-2
-
 Art. 54
 Ascenseurs
 1
@@ -616,8 +615,15 @@ La mise sur le marché ainsi que la transformation et la rénovation importante 
 fédérale sur la sécurité des produits.
 2
 Le montage de ces installations doit en outre être conforme aux règles techniques précisées par l'Etablissement.
-3
+12
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 L'Etablissement exige une amélioration de la sécurité des installations existantes sous l'angle de la protection incendie.
+3
+
 4.4
 
 Prévention contre les éléments naturels
@@ -641,236 +647,102 @@ Sécurité parasismique
 L'Etablissement est le centre de compétence et l'autorité d'exécution sur le
 plan cantonal en ce qui concerne la sécurité parasismique.
 5
+5.1
 
-Défense contre le feu et les éléments naturels
+Défense incendie et secours
+…
 
-5.1 Service de défense contre l'incendie
 Art. 58
-Organisation
+Rôle et compétences de l'Etablissement
 1
-Chaque commune a l'obligation d'organiser, d'instruire et d'entretenir, à ses
-frais, un corps de sapeurs-pompiers.
+L'Etablissement met en œuvre la législation spéciale en matière de défense
+incendie et de secours.
 2
-Ce service doit pouvoir assurer, en tout temps, une intervention rapide et efficace en cas de sinistre.
+Il se dote d'un centre de compétence dans le domaine de la défense incendie
+et des secours. Ses tâches et compétences sont fixées dans la réglementation
+particulière.
+Art. 59
+
+…
+
+Art. 60
+
+…
+
+Art. 61
+
+…
+
+Art. 62
+
+…
+
 13
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
-732.1.1
-
-Art. 59
-Groupement de communes
-1
-Sur le préavis de l'Etablissement, le préfet peut, sous certaines conditions,
-autoriser ou obliger plusieurs communes à organiser en commun le service de
-défense contre l'incendie.
-Art. 60
-Centres de renfort – Tâches
-1
-Dans chaque district, un corps de sapeurs-pompiers remplit, en plus de ses
-tâches locales, les tâches d'un centre de renfort.
-2
-Ces tâches sont les suivantes:
-a) l'appui aux corps locaux, lorsqu'un sinistre dépasse leurs possibilités;
-b) l'intervention pour le sauvetage de personnes, lorsqu'elle nécessite des
-engins spéciaux;
-c) l'intervention sur les routes nationales;
-d) l'intervention lors de sinistres spéciaux, notamment en cas de pollution
-par des hydrocarbures ou d'autres produits.
-3
-Le Conseil d'Etat peut attribuer d'autres tâches aux centres de renfort ou à
-certains d'entre eux.
-Art. 61
-Centres de renfort – Organisation et fonctionnement
-1
-Le Conseil d'Etat désigne, sur le préavis de l'Etablissement, les corps de sapeurs-pompiers qui sont chargés de remplir les tâches d'un centre de renfort.
-2
-Il règle par voie d'ordonnance l'organisation, l'équipement et le fonctionnement des centres de renfort.
-3
-Il peut déléguer à l'Etablissement la compétence de régler, par des directives, l'engagement des centres de renfort ainsi que l'instruction des sapeurspompiers qui leur sont attribués.
-Art. 62
-Centres de renfort – Financement
-1
-L'Etablissement prend en charge les frais d'investissement et les frais de
-fonctionnement qui résultent, pour les communes-siège, de l'accomplissement des tâches de centre de renfort.
-2
-Les communes-siège participent à ces frais, dans la mesure où leurs corps
-de sapeurs-pompiers bénéficient des moyens du centre de renfort dans l'accomplissement de leurs tâches locales. Le Conseil d'Etat règle, par voie d'ordonnance, l'application de cette disposition.
-3
-Sont réservées les dispositions particulières prévoyant la prise en charge de
-frais par l'Etat, par les communes ou par des tiers.
-
-14
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 Art. 63
-Règlement communal
-1
-Les communes établissent un règlement sur le service de défense contre l'incendie.
-2
-Ce règlement est soumis à l'approbation du préfet qui demande le préavis de
-l'Etablissement.
+
+…
+
 Art. 64
-Equipement et matériel
-1
-Les communes fournissent l'équipement des sapeurs-pompiers, le matériel,
-les engins et les locaux nécessaires.
+
+…
+
 Art. 65
-Mesures spéciales dans les établissements à risque
-1
-Le règlement d'exécution détermine les mesures que les exploitants et exploitantes d'établissements doivent prendre sur le plan du personnel pour assurer une sécurité incendie suffisante lorsque les dangers d'incendie, le taux
-d'occupation ou les dimensions de l'exploitation l'exigent.
-2
-Le préfet est compétent, sur le préavis de l'autorité communale et de l'Etablissement, pour exiger de ces établissements la création de groupes d'extinction ou, si nécessaire, de sapeurs-pompiers d'entreprise. L'Etablissement peut
-aussi obliger les établissements dont l'exploitation présente des dangers d'incendie spéciaux à s'affilier à un service de prévention contre l'incendie.
+
+…
+
 Art. 66
-Service de garde
-1
-Le conseil communal peut organiser des services de surveillance tels que piquets en temps d'orage, lors de grandes sécheresses, lors de manifestations
-publiques ou lorsque des circonstances spéciales l'exigent.
-2
-Le préfet peut ordonner ce service de garde durant une période déterminée.
-3
-Le conseil communal met sur pied le corps de sapeurs-pompiers en cas
-d'inondations, de tremblements de terre, d'éboulements, d'avalanches, de déraillements ou autres catastrophes.
-4
-Le conseil communal et le préfet peuvent aussi réquisitionner des civil-e-s
-pour porter aide aux sapeurs-pompiers.
+
+…
+
 Art. 67
-Instruction des sapeurs-pompiers
-1
-L'instruction des sapeurs-pompiers incombe:
-a) aux commandants et commandantes et aux cadres des corps de sapeurspompiers;
-b) à l'Etablissement, avec la collaboration des instructeurs et instructrices
-sapeurs-pompiers.
 
-15
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
-Le commandant ou la commandante du corps de sapeurs-pompiers est responsable de l'instruction. Il ou elle établit le programme des exercices et fait
-suivre aux sapeurs-pompiers les cours de formation qui leur sont destinés.
-3
-L'Etablissement dirige l'instruction sur le plan cantonal. Il a pour tâches, en
-particulier:
-a) de définir les objectifs de l'instruction;
-b) de fournir une infrastructure pour la formation et les exercices;
-c) d'assurer le recrutement, la formation et l'encadrement des instructeurs
-et instructrices;
-d) d'organiser les cours cantonaux de formation et d'en fixer les conditions
-cadres.
-4
-L'Etablissement est secondé, dans l'accomplissement de ses tâches, par une
-commission dont la composition et les attributions sont fixées dans le règlement.
-2
+…
 
 Art. 68
-Frais d'extinction
-1
-Les frais de sauvetage, d'extinction et de garde en cas de sinistre sont à la
-charge des communes. Celles-ci ont le droit de réclamer le remboursement de
-leurs frais aux auteur-e-s de l'incendie par malveillance ou négligence grave
-ou à leurs instigateurs ou instigatrices.
+
+…
+
 Art. 69
-Sinistres en dehors de la commune
-1
-Les communes sont tenues de porter secours aux localités voisines s'il s'y
-déclare un incendie important et si leur aide est requise.
-2
-Les communes qui sollicitent les services particuliers d'autres communes en
-supportent les frais.
-3
-Les conventions entre communes sont réservées.
+
+…
+
 Art. 70
-Obligation de faire le service
-1
-Les hommes et les femmes domiciliés sur le territoire de la commune
-peuvent, quelle que soit leur nationalité, être astreints à coopérer au service
-de défense contre l'incendie par leur incorporation dans le corps de sapeurspompiers.
-2
-Cette obligation peut être imposée à tout homme ou à toute femme ayant
-l'âge de 20 ans révolus et n'ayant pas atteint 52 ans. En cas de nécessité, les
-limites d'âge peuvent être fixées à 18 et 60 ans.
 
-16
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
+…
 
 Art. 71
-Incorporation
-1
-Les communes déterminent les classes d'âge qui sont astreintes au service
-de défense contre l'incendie, en tenant compte des besoins.
-2
-Elles incorporent dans le corps des sapeurs-pompiers un nombre d'hommes
-et de femmes suffisant pour obtenir l'effectif nécessaire.
-3
-Nul ne peut exiger son incorporation dans le corps des sapeurs-pompiers.
+
+…
+
 Art. 72
-Taxe d'exemption
-1
-Les hommes et les femmes soumis à l'obligation de faire le service et qui ne
-sont pas incorporés dans le corps des sapeurs-pompiers peuvent être soumis
-au paiement d'une taxe annuelle d'exemption.
-2
-L'assiette et le montant de la taxe ainsi que les catégories de personnes qui
-peuvent en être exemptées sont déterminés par les communes.
-3
-Les dispositions de la loi sur les impôts communaux s'appliquent pour le
-surplus.
+
+…
+
 Art. 73
-Réquisition de véhicules
-1
-Sur réquisition de l'autorité communale, les propriétaires de véhicules de
-tout genre et de chevaux sont tenus de les mettre à la disposition des sapeurspompiers en cas de sinistre ou d'exercice. Il leur est alloué une indemnité
-équitable.
+
+…
+
 Art. 74
-Réquisition des civil-e-s
-1
-En cas de sinistre, le préfet, l'autorité communale ou le commandant ou la
-commandante des sapeurs-pompiers peuvent requérir le concours de personnes ne faisant pas partie du corps de sapeurs-pompiers pour la défense
-contre l'incendie et les éléments naturels.
+
+…
+
 Art. 75
-Assurance des sapeurs-pompiers et des civil-e-s requis
-1
-Chaque commune doit assurer auprès de la Caisse de secours de la Fédération suisse des sapeurs-pompiers tous les membres de son corps de sapeurspompiers contre les conséquences d'accidents survenus ou de maladies
-contractées lors d'exercices, de sinistres et de service de garde.
-2
-L'Etablissement assure contre les accidents les premiers intervenants et intervenantes bénévoles et les civil-e-s appelés à collaborer lors de sinistres ou
-de services de garde.
 
-17
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
-L'Etablissement couvre également la responsabilité civile des communes résultant de l'activité de leur corps de sapeurs-pompiers, des premiers intervenants et intervenantes bénévoles et des civil-e-s requis, en tant que cette responsabilité n'est pas ou n'est qu'insuffisamment couverte par la commune.
-4
-Les établissements privés assurent eux-mêmes leurs corps de sapeurs-pompiers.
-3
+…
 
 5.2
 
-Infrastructures de défense contre l'incendie
+…
 
 Art. 76
-1
-Les communes ont l'obligation de prendre les mesures infrastructurelles nécessaires pour assurer leur défense contre l'incendie sur l'ensemble de leur
-territoire, à savoir:
-a) par les infrastructures d'eau potable;
-b) par la création et l'entretien de réserves et de prises d'eau en rapport
-avec les objets à défendre.
-2
-Elles adaptent autant que possible leurs infrastructures d'eau potable existantes aux exigences en matière de défense contre l'incendie lorsque des interventions s'imposent sur ces infrastructures.
 6
+
+732.1.1
+
+…
 
 Assurance immobilière
 
@@ -886,18 +758,18 @@ Principes
 L'assurance immobilière fribourgeoise couvre l'ensemble des bâtiments,
 construits ou en construction, sis sur le territoire cantonal contre les risques
 liés au feu et aux éléments naturels.
-2
+14
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Elle est obligatoire et fondée sur le principe de solidarité entre tous les propriétaires.
 3
 Tous les bâtiments soumis à l'assurance immobilière obligatoire sont assurés exclusivement auprès de l'Etablissement.
 4
 La législation d'exécution peut prévoir des exceptions à ces principes.
-
-18
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
+2
 
 Art. 78
 Exclusion de l'assurance
@@ -936,18 +808,19 @@ Objet de l'assurance
 Art. 82
 1
 L'assurance immobilière englobe le bâtiment et ses parties intégrantes.
-2
-Elle peut s'étendre à d'autres parties ou installations liées au bâtiment. Cependant, la législation d'exécution peut prévoir, dans le cadre de l'assurance
-obligatoire, de ne pas assurer certains biens ou certaines installations liées à
-un type particulier d'exploitation.
 
-19
+15
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
-6.1.3
-
 732.1.1
+
+Elle peut s'étendre à d'autres parties ou installations liées au bâtiment. Cependant, la législation d'exécution peut prévoir, dans le cadre de l'assurance
+obligatoire, de ne pas assurer certains biens ou certaines installations liées à
+un type particulier d'exploitation.
+2
+
+6.1.3
 
 Risques assurés
 
@@ -989,8 +862,7 @@ Révision des valeurs d'estimation
 1
 Les valeurs d'estimation des bâtiments font l'objet de révisions périodiques,
 soit lorsque les conditions le justifient.
-
-20
+16
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1047,7 +919,7 @@ relatives à l'assurance immobilière fribourgeoise constituent la base de la re
 3
 Une fois la décision entrée en force, l'Etablissement établit une police
 constatant les éléments essentiels de l'assurance.
-21
+17
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1097,7 +969,7 @@ a) de l'activité exercée,
 b) des matériaux entreposés,
 c) de dérogations aux distances légales,
 
-22
+18
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1142,7 +1014,7 @@ L'estimation du dommage est effectuée par l'Etablissement.
 La procédure d'estimation est définie dans les dispositions d'exécution de la
 présente loi.
 
-23
+19
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1185,7 +1057,7 @@ Art. 111 Supplément pour prestations accessoires
 L'Etablissement ajoute à l'indemnité un supplément pour couvrir les prestations accessoires, notamment les frais de déblaiement et d'évacuation des matériaux.
 2
 Le supplément ne peut dépasser 15 % du montant des dégâts.
-24
+20
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1219,7 +1091,7 @@ lieux;
 c) l'assuré-e qui prétend bénéficier d'une double assurance pour son bâtiment;
 d) l'assuré-e qui déclare un sinistre après qu'il a été réparé.
 
-25
+21
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1257,7 +1129,7 @@ légale de la responsabilité.
 L'Etablissement peut se constituer partie plaignante et civile au sens de la
 législation sur la procédure pénale.
 
-26
+22
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1304,7 +1176,7 @@ L'indemnité est versée à la ou aux personnes propriétaires à la date du sin
 L'indemnité est versée entièrement au ou à la propriétaire dans les cas suivants:
 a) si le bâtiment est franc de gages, servitudes et charges;
 
-27
+23
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1344,7 +1216,7 @@ Art. 125 Prescription
 1
 Toute prétention à indemnité se prescrit par cinq ans dès la date du sinistre.
 
-28
+24
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1394,7 +1266,7 @@ Art. 130 Procédure
 1
 L'amende est prononcée par le préfet conformément à la loi sur la justice.
 
-29
+25
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
@@ -1429,7 +1301,7 @@ au referendum financier.
 
 Date d'entrée en vigueur: 1er juillet 2018 (ACE 07.11.2017).
 
-30
+26
 
 732.1.1
 
@@ -1448,13 +1320,75 @@ Elément touché
 26.03.2021
 26.03.2021
 26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 
 Acte
 Art. 8 al. 2, j)
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 23 al. 1, a)
+Section 3.2
+Art. 32 al. 2
+Art. 34
+Art. 34 al. 1
 Art. 42 al. 4
 Art. 52 al. 1
 Art. 52 al. 2
 Art. 52 al. 3
+Section 5
+Section 5.1
+Art. 58
+Art. 58 al. 1
+Art. 58 al. 2
+Art. 59
+Art. 60
+Art. 61
+Art. 62
+Art. 63
+Art. 64
+Art. 65
+Art. 66
+Art. 67
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+Art. 74
+Art. 75
+Section 5.2
+Art. 76
 Art. 107 al. 2
 Art. 110 al. 1
 Art. 128 al. 2
@@ -1463,10 +1397,41 @@ Type de
 modification
 acte de base
 modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
 introduit
 modifié
 introduit
 introduit
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 introduit
 modifié
 modifié
@@ -1475,10 +1440,41 @@ Entrée en
 vigueur
 01.07.2018
 01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1488,18 +1484,41 @@ Source (ROF depuis 2002)
 Entrée en
 vigueur
 01.07.2018
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 
 Source (ROF depuis 2002)
 
 2016_118
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
 2021_044
 2021_044
 2021_044
@@ -1512,29 +1531,136 @@ Source (ROF depuis 2002)
 Tableau des modifications – Par article
 Elément touché
 Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+09.09.2016
+
+27
+
+2016_118
+
+732.1.1
+
+Assurance immobilière, prévention et secours en matière de feu – L
+Elément touché
 Art. 8 al. 2, j)
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 23 al. 1, a)
+Section 3.2
+Art. 32 al. 2
+Art. 34
+Art. 34 al. 1
 Art. 42 al. 4
 Art. 52 al. 1
 Art. 52 al. 2
 Art. 52 al. 3
+Section 5
+Section 5.1
+Art. 58
+Art. 58 al. 1
+Art. 58 al. 2
+Art. 59
+Art. 60
+Art. 61
+Art. 62
+Art. 63
+Art. 64
+Art. 65
+Art. 66
+Art. 67
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+Art. 74
+Art. 75
+Section 5.2
+Art. 76
 Art. 107 al. 2
 Art. 110 al. 1
 Art. 128 al. 2
 
 Type de
 modification
-acte de base
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+titre modifié
 modifié
 introduit
 modifié
 introduit
 introduit
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 introduit
 modifié
 modifié
 
 Adoption
-09.09.2016
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 26.03.2021
 26.03.2021
 26.03.2021
@@ -1544,9 +1670,82 @@ Adoption
 26.03.2021
 26.03.2021
 
-31
+28
 
-2016_118
+Entrée en
+vigueur
+01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.2021
+01.07.2021
+01.07.2021
+
+Source (ROF depuis 2002)
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
 2021_044
 2021_044
 2021_044

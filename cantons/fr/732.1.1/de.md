@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/220471/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über die Gebäudeversicherung, die Prävention und
 die Hilfeleistungen bei Brand und Elementarschäden
 (KGVG)
-vom 09.09.2016 (Fassung in Kraft getreten am 01.07.2021)
+vom 09.09.2016 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -261,11 +261,12 @@ Art. 22
 Oberamtsperson
 1
 Die Oberamtsperson ist in ihrem Bezirk:
-a) Aufsichtsbehörde für die Bekämpfung von Bränden und Elementarschäden;
-b) zuständige Behörde im Schadenfall;
+a) …
+b) …
 c) Entscheidungsorgan bei Sicherheitsproblemen.
 2
 Die Oberamtsperson übermittelt der KGV eine Kopie sämtlicher Entscheide, die sie beim Bau von Gebäuden und in den weiteren Zuständigkeitsbereichen der KGV fällt.
+
 5
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
@@ -280,8 +281,7 @@ Art. 23
 Gemeinde
 1
 Die Gemeinde ist zuständig für:
-a) die Umsetzung und die Kontrolle der ihr laut Gesetz und Ausführungsverordnung obliegenden Aufgaben bei der Bekämpfung von Bränden
-und Elementarschäden auf Gemeindegebiet;
+a) das Beschliessen und Ergreifen aller Präventionsmassnahmen zur Vermeidung der Entstehung von Schäden, namentlich durch die Sicherstellung des Unterhalts der Kanalisationen für die Abwasserbeseitigung sowie der Fliessgewässer und der stehenden Gewässer;
 b) die Verabschiedung der notwendigen kommunalen Reglemente;
 c) die Durchführung der Kontrollen von Gebäuden und anderer Anlagen
 gemäss Ausführungsgesetzgebung;
@@ -313,7 +313,9 @@ Steuerbefreiung
 1
 Die KGV ist von kantonalen und kommunalen Steuern befreit; ausgenommen sind:
 a) die Liegenschaftssteuer für Gebäude, die nicht für ihre Verwaltung genutzt werden;
-b) die Handänderungssteuer; allfällige Steuerbefreiungen gemäss Spezialgesetzgebung bleiben vorbehalten.
+b)
+
+die Handänderungssteuer; allfällige Steuerbefreiungen gemäss Spezialgesetzgebung bleiben vorbehalten.
 
 6
 
@@ -355,28 +357,29 @@ Verwendung des Gewinns
 Wenn das Ergebnis eines Geschäftsjahrs günstig ausfällt und die Reserven
 die erforderliche Höhe erreicht haben, kann der Überschuss ganz oder teilweise an den Staat und in Form einer Prämiensenkung an die Versicherten
 weitergegeben werden.
+
+7
+
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+
 3.2
 
-Versicherungsprämie und Präventionsbeitrag
+732.1.1
+
+Versicherungsprämie und Beitrag zu Prävention,
+Brandbekämpfung und Hilfeleistungen
 
 Art. 32
 Allgemeines
 1
 Die KGV erhebt Jahresprämien bei den Hauseigentümern und achtet dabei
 auf eine angemessene Solidarität.
-7
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
-732.1.1
-
-Die Prämien setzen sich aus der eigentlichen Versicherungsprämie und einem Präventionsbeitrag zusammen.
+2
+Die Prämien setzen sich aus der eigentlichen Versicherungsprämie und einem Beitrag zur Prävention, zur Brandbekämpfung und zu den Hilfeleistungen zusammen.
 3
 Die Prämie und der Beitrag werden so festgelegt, dass die Einnahmen insgesamt Folgendes decken: Die Entschädigungen nach Schadenereignis, die
 Ausgaben im Zusammenhang mit der Versicherung, die Bildung von Reserven sowie eine angemessene Beteiligung an Prävention und Bekämpfung von
 Schäden, die von der KGV versichert werden.
-2
-
 Art. 33
 Versicherungsprämie
 1
@@ -385,10 +388,14 @@ Die Versicherungsprämie wird in Promille des Versicherungswerts berechnet.
 Die Bestimmung der Prämiensätze und die weiteren diesbezüglichen Regeln
 werden in Abschnitt 6 «Gebäudeversicherung» und in der Ausführungsgesetzgebung festgelegt.
 Art. 34
-Präventionsbeitrag
+
+Beitrag zu Prävention, Brandbekämpfung und Hilfeleistungen
+
+Die Obergrenze des Beitrags zur Prävention, zur Brandbekämpfung und zu
+den Hilfeleistungen zulasten des Eigentümers oder der Eigentümerin wird in
+der Ausführungsverordnung festgelegt.
 1
-Die Obergrenze des Präventionsbeitrags zulasten des Eigentümers oder der
-Eigentümerin wird in der Ausführungsverordnung festgelegt.
+
 Art. 35
 Zahlungsfrist und Strafzahlung
 1
@@ -406,25 +413,25 @@ Die Zahlung der Prämien und Beiträge wird durch ein gesetzliches Pfandrecht ge
 zum Schweizerischen Zivilgesetzbuch – EGZGB).
 2
 Gleiches gilt für Gebühren und weitere finanzielle Ansprüche der KGV.
-3
-Im Fall von Zahlungsverzug der Prämien, der Beiträge oder anderer durch
-das gesetzliche Pfandrecht gewährleisteten finanziellen Ansprüche informiert
-die KGV die Grundpfandgläubigerinnen und Grundpfandgläubiger.
-Art. 37
-Rechtsöffnungstitel und Art der Betreibung
-1
-Die Entscheide der KGV im Finanzbereich, insbesondere die jährlichen Prämienrechnungen, stellen definitive Rechtsöffnungstitel gemäss Artikel 80 des
-Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs dar.
 8
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
 732.1.1
 
+Im Fall von Zahlungsverzug der Prämien, der Beiträge oder anderer durch
+das gesetzliche Pfandrecht gewährleisteten finanziellen Ansprüche informiert
+die KGV die Grundpfandgläubigerinnen und Grundpfandgläubiger.
+3
+
+Art. 37
+Rechtsöffnungstitel und Art der Betreibung
+1
+Die Entscheide der KGV im Finanzbereich, insbesondere die jährlichen Prämienrechnungen, stellen definitive Rechtsöffnungstitel gemäss Artikel 80 des
+Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs dar.
+2
 Die KGV kann mit einer ordentlichen Betreibung oder mit einer Betreibung
 auf Pfandverwertung vorgehen.
-2
-
 Art. 38
 Wechsel der Eigentumsrechte
 1
@@ -449,8 +456,15 @@ Beihilfen und finanzielle Entschädigungen
 1
 Die Beihilfen oder Entschädigungen der KGV richten sich an Hauseigentümerinnen und Hauseigentümer zwecks Verbesserung der Sicherheit ihres Gebäudes oder an die öffentlichen Körperschaften für die Bekämpfung von
 Bränden und Elementarereignissen.
+
+9
+
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+
 4
 4.1
+
+732.1.1
 
 Prävention
 Allgemeines
@@ -466,12 +480,7 @@ Kontrolle der Gebäude
 1
 Die Gebäude und die dazugehörenden Anlagen werden regelmässig
 kontrolliert.
-9
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
-732.1.1
-
+2
 Für diese Aufgabe verfügt die Gemeinde über eine von der KGV anerkannte
 Brandschutzfachfrau oder einen von der KGV anerkannten Brandschutzfachmann.
 3
@@ -480,8 +489,6 @@ In der Ausführungsgesetzgebung werden die Zuständigkeiten und die Häufigkeit 
 Die Gemeinden können im Bereich der Gebäudekontrolle und weiterer Tätigkeiten für die Sicherheit im Sinne dieser Gesetzgebung Gebühren erheben;
 dazu braucht es als Grundlage ein Reglement, das gemäss der Gesetzgebung
 über die Gemeinden erlassen wird.
-2
-
 4.2
 
 Allgemeine Präventionsmassnahmen
@@ -501,6 +508,13 @@ Abweichungen
 Die KGV ist zuständig für die Festlegung zusätzlicher Massnahmen für die
 Prävention von Bränden und Elementarrisiken und für die Lockerung der
 Massnahmen in Ausnahmefällen.
+
+10
+
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+
+732.1.1
+
 Art. 45
 Sorgfaltspflicht
 1
@@ -517,13 +531,6 @@ aufgrund von Naturgefahren möglichst vermieden werden.
 Wird diese Vorschrift nicht beachtet, so kann diese die Zahlung einer Zuschlagsversicherungsprämie, den Ausschluss von der Versicherung oder, im
 Schadenfall, die Kürzung oder die Streichung jeglicher Entschädigung zur
 Folge haben.
-
-10
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
-732.1.1
-
 Art. 47
 Feuerungsverbot
 1
@@ -544,8 +551,15 @@ Eigentümers ausführen lassen; die Bezahlung der Kosten wird durch ein gesetzli
 Die Spezialgesetzgebung im Bereich Raumplanung und Bau gilt sinngemäss.
 4
 Weitere strafrechtliche oder administrative Sanktionen bleiben vorbehalten.
+
+11
+
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+
 4.3
 4.3.1
+
+732.1.1
 
 Prävention gegen Brände
 Bau, Ausstattung und Nutzung der Gebäude
@@ -568,12 +582,6 @@ Die regelmässige Kontrolle und Reinigung der Wärmeanlagen ist im gesamten Kant
 2
 Diese Aufgaben werden ausschliesslich von konzessionierten Unternehmen
 ausgeführt.
-11
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
-732.1.1
-
 Art. 52
 Organisation der Kaminreinigung
 1
@@ -589,10 +597,18 @@ b) eine Objekttaxe, deren Berechnung auf einer Zeitpauschale basiert, die
 je nach Wärmeanlage für die Arbeit erforderlich ist;
 c) besondere Fälle wie Kontrollarbeiten oder Reinigungen mit alkalischen
 Produkten.
-3
+
+12
+
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+
+732.1.1
+
 Auf der Grundlage dieses Tarifs erheben die Kaminfegerinnen und Kaminfeger bei der Eigentümerin oder beim Eigentümer der Wärmeanlage eine Gebühr für deren Kontrolle und Reinigung. Gegen diesen Entscheid kann innert
 30 Tagen bei der Kaminfegerin oder beim Kaminfeger Einsprache erhoben
 werden und dann gemäss dem Gesetz über die Verwaltungsrechtspflege Beschwerde beim Kantonsgericht eingereicht werden.
+3
+
 4.3.3
 
 Brandschutzausrüstung
@@ -616,14 +632,7 @@ Die Montage dieser Geräte muss zudem die diesbezüglichen technischen
 Vorgaben der KGV erfüllen.
 3
 Die KGV verlangt eine Verbesserung der Sicherheit der bestehenden Anlagen beim Brandschutz.
-
-12
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
 4.4
-
-732.1.1
 
 Prävention gegen Elementarschäden
 
@@ -639,240 +648,111 @@ der Gefahrenzone von Lawinen, Erdrutschen, Felssturz, Steinschlag, Überschwemmu
 2
 Die Spezialgesetzgebung in den Bereichen Raumplanung und Bauwesen ist
 vorbehalten.
-Art. 57
-Erdbebensicherheit
-1
-Die KGV ist die Fachstelle und Vollzugsbehörde auf kantonaler Ebene für
-den Bereich Erdbebensicherheit.
-5 Bekämpfung von Bränden und Elementarschäden
-5.1 Brandbekämpfungsdienst
-Art. 58
-Organisation
-1
-Jede Gemeinde muss auf ihre Kosten ein Feuerwehrkorps einrichten, ausbilden und unterhalten.
-2
-Dieses Korps muss jederzeit in der Lage sein, im Schadenfall einen raschen
-und wirksamen Einsatz zu leisten.
-Art. 59
-Zusammenschluss mehrerer Gemeinden
-1
-Nach Stellungnahme der Gebäudeversicherung kann die Oberamtsperson
-unter gewissen Bedingungen mehreren Gemeinden gestatten oder mehrere
-Gemeinden verpflichten, einen gemeinsamen Brandbekämpfungsdienst zu
-organisieren.
-Art. 60
-Stützpunkte – Aufgaben
-1
-In jedem Bezirk erfüllt ein Feuerwehrkorps zusätzlich zu seinen örtlichen
-Aufgaben die Aufgaben eines Stützpunkts.
-2
-Es sind die folgenden Aufgaben:
-a) Unterstützung der Ortsfeuerwehren, wenn deren Mittel bei einem Schadenfall nicht genügen;
+
 13
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
 732.1.1
 
-b)
-c)
-d)
+Art. 57
+Erdbebensicherheit
+1
+Die KGV ist die Fachstelle und Vollzugsbehörde auf kantonaler Ebene für
+den Bereich Erdbebensicherheit.
+5 Brandbekämpfung und Hilfeleistungen
+5.1
 
-Einsatz zur Rettung von Personen, wenn Spezialgeräte dafür nötig sind;
-Einsatz auf den Nationalstrassen;
-Einsatz bei speziellen Schadenfällen, insbesondere bei Verunreinigungen durch Kohlenwasserstoffe oder andere Stoffe.
-3
-Der Staatsrat kann einigen oder allen Stützpunkten weitere Aufgaben übertragen.
+…
+
+Art. 58
+Rolle und Zuständigkeiten der KGV
+1
+Die KGV setzt die Spezialgesetzgebung im Bereich der Brandbekämpfung
+und der Hilfeleistungen um.
+2
+Sie setzt dafür ein Kompetenzzentrum für Brandbekämpfung und Hilfeleistungen ein. Dessen Aufgaben und Zuständigkeiten werden in einem besonderen Reglement festgelegt.
+Art. 59
+
+…
+
+Art. 60
+
+…
+
 Art. 61
-Stützpunkte – Organisation und Arbeitsweise
-1
-Der Staatsrat bezeichnet nach Stellungnahme der Gebäudeversicherung die
-Feuerwehrkorps, denen die Aufgaben eines Stützpunkts übertragen werden.
-2
-Er regelt auf dem Verordnungsweg Organisation, Ausrüstung und Arbeitsweise der Stützpunkte.
-3
-Er kann der Gebäudeversicherung die Befugnis erteilen, den Einsatz der
-Stützpunkte und die Ausbildung der ihnen zugeteilten Feuerwehrleute in
-Richtlinien zu regeln.
-Art. 62
-Stützpunkte – Finanzierung
-1
-Die KGV übernimmt die Investitions- und Betriebskosten, die den Sitzgemeinden aus der Erfüllung der Stützpunktaufgaben erwachsen.
-2
-Die Sitzgemeinden beteiligen sich an diesen Kosten in dem Ausmass, in
-dem ihre Feuerwehrkorps bei der Erfüllung ihrer örtlichen Aufgaben aus den
-Mitteln des Stützpunkts Nutzen ziehen. Der Staatsrat regelt den Vollzug dieser Bestimmung auf dem Verordnungsweg.
-3
-Besondere Bestimmungen, welche die Kostenübernahme durch den Staat,
-durch die Gemeinden oder durch Dritte vorsehen, bleiben vorbehalten.
-Art. 63
-Gemeindereglement
-1
-Die Gemeinden erlassen ein Reglement über den Brandbekämpfungsdienst.
-2
-Dieses Reglement wird der Oberamtsperson zur Genehmigung unterbreitet;
-sie holt eine Stellungnahme der Gebäudeversicherung ein.
-Art. 64
-Ausrüstung und Material
-1
-Die Gemeinden besorgen die Ausrüstungen der Feuerwehr, das Material,
-die Geräte und die nötigen Räumlichkeiten.
 
+…
+
+Art. 62
+
+…
+
+Art. 63
+
+…
+
+Art. 64
+
+…
+
+Art. 65
+
+…
+
+Art. 66
+
+…
+
+Art. 67
+
+…
+
+Art. 68
+
+…
+
+Art. 69
+
+…
+
+Art. 70
+
+…
+
+Art. 71
+
+…
 14
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
-732.1.1
-
-Art. 65
-Spezialmassnahmen in Risikobetrieben
-1
-In der Ausführungsverordnung werden die Massnahmen festgelegt, die Inhaberinnen und Inhaber von Risikobetrieben beim Personal zur Gewährleistung ausreichender Brandsicherheit zu treffen haben, wenn Brandgefahren,
-Personenbelegung oder Grösse des Betriebs es erfordern.
-2
-Die Oberamtsperson kann von diesen Betrieben die Bildung von Löschgruppen oder, wenn es die Verhältnisse erfordern, von Betriebsfeuerwehren
-verlangen; sie holt vorgängig die Stellungnahmen der Gemeindebehörde und
-der KGV ein. Die KGV kann Betriebe, von denen eine besondere Brandgefahr ausgeht, ebenfalls verpflichten, sich einem Brandverhütungsdienst anzuschliessen.
-Art. 66
-Wachtdienst
-1
-Der Gemeinderat kann Wachtdienste organisieren, namentlich Pikettdienste
-bei Sturmwetter, grossen Trockenperioden, öffentlichen Veranstaltungen
-oder wenn besondere Umstände es erfordern.
-2
-Die Oberamtsperson kann diesen Wachtdienst für eine bestimmte Zeitspanne anordnen.
-3
-Der Gemeinderat bietet das Feuerwehrkorps bei Überschwemmungen, Erdbeben, Erdrutschungen, Lawinen, Entgleisungen oder anderen Katastrophen
-auf.
-4
-Der Gemeinderat und die Oberamtsperson sind ausserdem befugt, Zivilpersonen zur Unterstützung der Feuerwehr aufzubieten.
-Art. 67
-Ausbildung der Feuerwehr
-1
-Für die Ausbildung der Feuerwehrleute sind zuständig:
-a) die Kommandantinnen und Kommandanten und die Kader der Feuerwehrkorps;
-b) die KGV, in Zusammenarbeit mit den Instruktorinnen und Instruktoren
-der Feuerwehr.
-2
-Die Kommandantin oder der Kommandant des Feuerwehrkorps ist für die
-Ausbildung verantwortlich. Sie oder er erstellt das Übungsprogramm und
-sorgt dafür, dass die Feuerwehrleute die für sie vorgesehenen Ausbildungskurse absolvieren.
-3
-Die KGV leitet die Ausbildung auf kantonaler Ebene. Sie hat insbesondere
-folgende Aufgaben:
-a) Sie legt die Ziele der Ausbildung fest.
-b) Sie stellt die Infrastruktur für die Ausbildung und für die Übungen zur
-Verfügung.
-15
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
-732.1.1
-
-c)
-
-Sie sorgt für die Rekrutierung, die Ausbildung und die Betreuung der
-Instruktorinnen und Instruktoren.
-d) Sie organisiert die kantonalen Ausbildungskurse und legt deren Rahmenbedingungen fest.
-4
-Die KGV wird bei der Erfüllung ihrer Aufgaben von einer Kommission unterstützt, deren Zusammensetzung und Befugnisse im Reglement festgelegt
-werden.
-Art. 68
-Löschkosten
-1
-Die Rettungs-, Lösch- und Wachtkosten gehen bei Schadenfällen zulasten
-der Gemeinden. Diese haben das Recht, die Erstattung ihrer Kosten von der
-Urheberin oder vom Urheber eines böswillig oder grobfahrlässig verursachten Brandes oder von deren Anstifterinnen oder Anstiftern zurückzuverlangen.
-Art. 69
-Brände ausserhalb des Gemeindegebiets
-1
-Die Gemeinden sind gehalten, den Nachbarorten zu helfen, wenn dort ein
-grosser Brand ausgebrochen ist und Hilfe angefordert wird.
-2
-Die Gemeinden, welche die Dienste anderer Gemeinden nachsuchen, müssen die Kosten tragen.
-3
-Vereinbarungen unter den Gemeinden bleiben vorbehalten.
-Art. 70
-Dienstpflicht
-1
-Alle in der Gemeinde ansässigen Frauen und Männer, gleich welcher Nationalität, können durch Einteilung in das Feuerwehrkorps verpflichtet werden,
-Feuerwehrdienst zu leisten.
-2
-Diese Verpflichtung kann allen Frauen und allen Männern auferlegt werden,
-die das 20. Altersjahr vollendet haben und noch nicht 52 Jahre alt sind. Im
-Bedarfsfall können die Altersgrenzen auf 18 und 60 Jahre festgesetzt werden.
-Art. 71
-Einteilung
-1
-Die Gemeinden setzen nach ihren Bedürfnissen die Altersklassen fest, die
-zum Feuerwehrdienst eingezogen werden können.
-2
-Zur Erhaltung des notwendigen Personenbestandes teilen sie in das Korps
-regelmässig genügend Frauen und Männer ein.
-3
-Niemand hat einen Anspruch auf Einteilung in das Feuerwehrkorps.
-
-16
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
-732.1.1
-
 Art. 72
-Feuerwehr-Ersatzabgabe
-1
-Dienstpflichtige Frauen und Männer, die nicht beim Feuerwehrdienst eingeteilt sind, können verpflichtet werden, eine jährliche Feuerwehr-Ersatzabgabe
-zu entrichten.
-2
-Die Bemessungsgrundlage und die Höhe der Abgabe sowie die Kategorien
-von Personen, die von dieser Verpflichtung befreit werden können, werden
-von den Gemeinden festgesetzt.
-3
-Im Übrigen gelten die Bestimmungen des Gesetzes über die Gemeindesteuern.
+
+…
+
 Art. 73
-Aufgebot von Fahrzeugen
-1
-Auf Begehren der Gemeindebehörde sind die Eigentümerinnen und Eigentümer von Fahrzeugen jeder Art sowie von Pferden verpflichtet, diese für den
-Ernstfall oder zu Übungszwecken dem Feuerwehrkorps gegen angemessene
-Entschädigung zur Verfügung zu stellen.
+
+…
+
 Art. 74
-Aufgebot von Zivilpersonen
-1
-Die Oberamtsperson, die Gemeindebehörden oder die Kommandantin oder
-der Kommandant der Feuerwehr können im Ernstfall auch Personen, die
-nicht im Korps eingeteilt sind, für die Bekämpfung von Bränden oder Elementarschäden aufbieten.
+
+…
+
 Art. 75
 
-Versicherung der Angehörigen der Feuerwehr und der aufgebotenen Zivilpersonen
-1
-Jede Gemeinde muss die Mitglieder ihres Korps bei der Hilfskasse des
-Schweizerischen Feuerwehrverbands gegen Unfälle oder Krankheiten infolge
-von Übungen, Schadenfall- und Wachtdiensten versichern.
-2
-Die KGV versichert die freiwilligen Helferinnen und Helfer und die aufgebotenen Zivilpersonen gegen Unfall bei Schadenfall- und Wachtdiensten.
-3
-Die KGV deckt ebenfalls die Haftpflicht der Gemeinden für die Tätigkeit
-ihrer Feuerwehrkorps, der freiwilligen Helferinnen und Helfer und der erforderlichen Zivilpersonen, sofern diese Haftpflicht durch die Gemeinde nicht
-oder nur ungenügend gedeckt ist.
-4
-Die privaten Anstalten versichern ihre eigenen Feuerwehren selbst.
+…
 
-17
+5.2
 
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+…
+
+Art. 76
+6
 
 732.1.1
 
-5.2 Brandbekämpfungsinfrastrukturen
-Art. 76
-1
-Die Gemeinden sind verpflichtet, die erforderlichen infrastrukturellen Massnahmen zu ergreifen, um die Feuerbekämpfung auf dem ganzen Gemeindegebiet sicherzustellen, insbesondere:
-a) durch die Trinkwasserinfrastrukturen;
-b) durch die Bildung und den Unterhalt von Wasserreserven und -bezugsstellen entsprechend den zu schützenden Objekten.
-2
-Wenn Arbeiten an diesen Infrastrukturen nötig sind, passen sie ihre bestehenden Trinkwasserinfrastrukturen soweit möglich den Anforderungen der
-Feuerbekämpfung an.
-6
+…
 
 Gebäudeversicherung
 
@@ -906,16 +786,15 @@ Art. 79
 Verhältnis zur Privatversicherung – Doppelversicherung
 1
 Im Bereich der Gebäudeversicherung ist die Doppelversicherung untersagt.
+2
+Zudem darf das betreffende Gebäude oder Risiko nicht durch einen Dritten
+versichert werden, wenn die KGV den vollständigen oder teilweisen Ausschluss von der Versicherung gemäss Artikel 78 beschliesst.
 
-18
+15
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
 732.1.1
-
-Zudem darf das betreffende Gebäude oder Risiko nicht durch einen Dritten
-versichert werden, wenn die KGV den vollständigen oder teilweisen Ausschluss von der Versicherung gemäss Artikel 78 beschliesst.
-2
 
 Art. 80
 
@@ -956,14 +835,7 @@ Die Gebäudeversicherung deckt die Risiken in Verbindung mit Feuer und
 Naturgewalten, sofern diese ein versichertes Gebäude beschädigen.
 2
 In der Ausführungsgesetzgebung wird der Umfang dieser Deckungen, sowohl der versicherten als auch der ausgeschlossenen Risiken, festgelegt.
-
-19
-
-Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
-
 6.1.4
-
-732.1.1
 
 Versicherungswerte
 
@@ -971,6 +843,12 @@ Art. 84
 Grundsatz des Neuwerts
 1
 Die Gebäude werden grundsätzlich zum Neuwert versichert.
+16
+
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+
+732.1.1
+
 Art. 85
 Abweichungen vom Neuwert
 1
@@ -1009,7 +887,8 @@ Behörden
 1
 Die Behörden leiten der KGV die Informationen, die für sie zur Erfüllung
 ihrer Aufgaben notwendig sind, weiter.
-20
+
+17
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1063,7 +942,7 @@ Provisorische Deckung – Beginn
 1
 Die Eigentümerin oder der Eigentümer geniesst dennoch eine provisorische
 Versicherungsdeckung ab Zustellung der Baubewilligung durch die zuständige Behörde.
-21
+18
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1106,7 +985,7 @@ werden mit einer Zuschlagsprämie belastet, zusätzlich zur Grundprämie.
 Die Zahlung einer Zuschlagsprämie kann ebenfalls der Eigentümerin oder
 dem Eigentümer eines Gebäudes, das einem Fall von Ausschluss aus der obligatorischen Gebäudeversicherung entspricht (Art. 78), oder das im Aussenbereich Bauteile enthält, die gegenüber Elementarrisiken wenig widerstandsfähig sind, auferlegt werden.
 
-22
+19
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1158,7 +1037,7 @@ Wird ein Gebäude total zerstört, so berechnet sich der Schaden ausgehend
 vom Versicherungswert zum Zeitpunkt des Schadenereignisses abzüglich des
 Werts der Überreste.
 
-23
+20
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1202,7 +1081,7 @@ Die KGV fügt der Entschädigung einen Zuschlag zur Deckung der Zusatzleistungen
 2
 Der Zuschlag darf 15 % des Schadenbetrags nicht übersteigen.
 
-24
+21
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1241,7 +1120,7 @@ c) wenn die oder der Versicherte für ihr oder sein Gebäude eine Doppelversiche
 d) wenn die oder der Versicherte einen Schaden meldet, nachdem dieser
 behoben worden ist.
 
-25
+22
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1282,7 +1161,7 @@ Die Drittperson kann selbst bei einem Freispruch, einer Einstellung des Verfahre
 4
 Die KGV kann als Zivilklägerin im Sinne der Gesetzgebung über das Strafverfahren auftreten.
 
-26
+23
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1324,7 +1203,7 @@ Art. 121 Anspruchsberechtigte – Eigentümerin oder Eigentümer
 Die Entschädigung wird der oder den versicherten Person/en ausbezahlt, die
 zum Zeitpunkt des Schadenereignisses Eigentümerinnen oder Eigentümer
 sind; die Rechte der Pfandgläubigerinnen und Pfandgläubiger bleiben vorbehalten.
-27
+24
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1365,7 +1244,7 @@ zurückbehaltenen Anteil der Entschädigung, wenn die Arbeiten durch die
 Gemeinde ausgeführt wurden; der zurückbehaltene Betrag wird sodann bis
 zur Höhe der tatsächlichen Kosten der Gemeinde ausbezahlt.
 
-28
+25
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1410,7 +1289,7 @@ eine Täterin oder ein Täter strafbar.
 Art. 130 Verfahren
 1
 Die Busse wird von der Oberamtsperson nach dem Justizgesetz ausgesprochen.
-29
+26
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1445,7 +1324,7 @@ Finanzreferendum.
 
 Datum des Inkrafttretens: 1. Juli 2018 (SRB 07.11.2017).
 
-30
+27
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
 
@@ -1462,14 +1341,76 @@ Beschluss
 26.03.2021
 26.03.2021
 26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 
 Berührtes Element
 Erlass
 Art. 8 Abs. 2, j)
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 23 Abs. 1, a)
+Abschnitt 3.2
+Art. 32 Abs. 2
+Art. 34
+Art. 34 Abs. 1
 Art. 42 Abs. 4
 Art. 52 Abs. 1
 Art. 52 Abs. 2
 Art. 52 Abs. 3
+Abschnitt 5
+Abschnitt 5.1
+Art. 58
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 59
+Art. 60
+Art. 61
+Art. 62
+Art. 63
+Art. 64
+Art. 65
+Art. 66
+Art. 67
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+Art. 74
+Art. 75
+Abschnitt 5.2
+Art. 76
 Art. 107 Abs. 2
 Art. 110 Abs. 1
 Art. 128 Abs. 2
@@ -1477,10 +1418,41 @@ Art. 128 Abs. 2
 Änderungstyp
 Grunderlass
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1488,10 +1460,41 @@ geändert
 Inkrafttreten
 01.07.2018
 01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1506,26 +1509,45 @@ Quelle (ASF seit 2002)
 2021_044
 2021_044
 2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
 
 Inkrafttreten
 01.07.2018
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
+01.01.2023
 
 Quelle (ASF seit 2002)
 2016_118
-2021_044
-2021_044
-2021_044
-2021_044
-2021_044
-2021_044
 2021_044
 2021_044
 
@@ -1533,29 +1555,131 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 8 Abs. 2, j)
-Art. 42 Abs. 4
-Art. 52 Abs. 1
-Art. 52 Abs. 2
-Art. 52 Abs. 3
-Art. 107 Abs. 2
-Art. 110 Abs. 1
-Art. 128 Abs. 2
+Art. 22 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
 geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
+aufgehoben
 
 Beschluss
 09.09.2016
 26.03.2021
 26.03.2021
+
+28
+
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – G
+Berührtes Element
+Art. 22 Abs. 1, b)
+Art. 23 Abs. 1, a)
+Abschnitt 3.2
+Art. 32 Abs. 2
+Art. 34
+Art. 34 Abs. 1
+Art. 42 Abs. 4
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 3
+Abschnitt 5
+Abschnitt 5.1
+Art. 58
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 59
+Art. 60
+Art. 61
+Art. 62
+Art. 63
+Art. 64
+Art. 65
+Art. 66
+Art. 67
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+Art. 74
+Art. 75
+Abschnitt 5.2
+Art. 76
+Art. 107 Abs. 2
+Art. 110 Abs. 1
+Art. 128 Abs. 2
+
+Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+
+Beschluss
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 26.03.2021
 26.03.2021
 26.03.2021
@@ -1563,4 +1687,83 @@ Beschluss
 26.03.2021
 26.03.2021
 
-31
+29
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.2021
+01.07.2021
+01.07.2021
+
+732.1.1
+Quelle (ASF seit 2002)
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
