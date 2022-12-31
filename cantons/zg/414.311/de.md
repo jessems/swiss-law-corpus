@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.311"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.311/versions/2227/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.311/versions/2420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21567"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Zentralschweizer Fachhochschul-Verordnung
 
-Vom 14. Dezember 2012 (Stand 1. Januar 2021)
+Vom 14. Dezember 2012 (Stand 1. Januar 2023)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -90,6 +90,8 @@ beschliesst:
 
 <sup>1</sup> Mietverträge mit einer Mietzinssumme von über 200 000 Franken pro Jahr bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
 
+<sup>2</sup> Davon ausgenommen sind Mietverträge für Studierendenwohnungen, welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat abschliessen kann. \*
+
 ###### Art. 11 Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone
 
 <sup>1</sup> Die Leistungen der Standortkantone im Bereich der Infrastrukturplanung und der Liegenschaftsbewirtschaftung und deren Entschädigung werden zwischen Konkordatsrat und Standortkantonen durch Leistungsvereinbarung gergelt.
@@ -125,6 +127,7 @@ GS 2014/026
 | 14.12.2012 | 01.01.2013 | Erlass | Erstfassung | GS 2014/026 |
 | 19.03.2021 | 01.01.2021 | Art. 4 Abs. 1 | geändert | GS 2021/019 |
 | 19.03.2021 | 01.01.2021 | Art. 4 Abs. 2 | eingefügt | GS 2021/019 |
+| 22.12.2022 | 01.01.2023 | Art. 10 Abs. 2 | eingefügt | GS 2023/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -133,6 +136,7 @@ GS 2014/026
 | Erlass | 14.12.2012 | 01.01.2013 | Erstfassung | GS 2014/026 |
 | Art. 4 Abs. 1 | 19.03.2021 | 01.01.2021 | geändert | GS 2021/019 |
 | Art. 4 Abs. 2 | 19.03.2021 | 01.01.2021 | eingefügt | GS 2021/019 |
+| Art. 10 Abs. 2 | 22.12.2022 | 01.01.2023 | eingefügt | GS 2023/015 |
 
 [^1]: BGS 414.31
 [^2]: BGS 414.31
