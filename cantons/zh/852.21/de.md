@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Kinder- und Jugendheimverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/852.21-115.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/852.21-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -354,9 +354,9 @@ Als beitragsberechtigt gelten Leistungserbringende mit
 
 <sup>1</sup> Für die Leistungen gelten folgende Tarife:
 
-- a. Fr. 150 pro Stunde für sozialpädagogische Familienhilfe und Dienstleistungsangebote in der Familienpflege,
+- a. [^5] Fr. 155 pro Stunde für sozialpädagogische Familienhilfe und Dienstleistungsangebote in der Familienpflege,
 - b. Fr. 75 pro Tag und leistungsbeziehende Person für Familienpflege,
-- c. Fr. 140 pro Tag und leistungsbeziehende Person für Fachfamilienpflege.
+- c. [^5] Fr. 145 pro Tag und leistungsbeziehende Person für Fachfamilienpflege.
 
 <sup>2</sup> Bei der Heimpflege werden die anrechenbaren Kosten gemäss §§ 39 und 40 abzüglich der anrechenbaren Erlöse gemäss § 42 abgegolten.
 
@@ -376,13 +376,13 @@ Fachfamilienpflege wird gemäss § 33 Abs. 1 lit. c entschädigt, wenn
 
 ###### § 35 Reise- und Dolmetschkosten
 
-<sup>1</sup> Das Amt richtet den Leistungserbringenden mit LV im Bereich der sozialpädagogischen Familienhilfe und der Dienstleistungsangebote in der Familienpflege für die Reisezeit und die Reisekosten bis zum Aufenthaltsort der Leistungsbeziehenden oder bis zum Wohnsitz von möglichen Pflegeeltern folgende Wegpauschalen aus:
+<sup>1</sup> Das Amt richtet den Leistungserbringenden mit LV im Bereich der sozialpädagogischen Familienhilfe und der Dienstleistungsangebote in der Familienpflege für die Reisezeit und die Reisekosten bis zum Aufenthaltsort der Leistungsbeziehenden oder bis zum Wohnsitz von möglichen Pflegeeltern folgende Wegpauschalen aus:[^5]
 
-- a. Fr. 80 bei einer Reisezeit bis 60 Minuten,
-- b. Fr. 120 bei einer Reisezeit von mehr als 60 bis 120 Minuten,
-- c. Fr. 160 bei einer Reisezeit von mehr als 120 Minuten.
+- a. Fr. 85 bei einer Reisezeit bis 60 Minuten,
+- b. Fr. 125 bei einer Reisezeit von mehr als 60 bis 120 Minuten,
+- c. Fr. 165 bei einer Reisezeit von mehr als 120 Minuten.
 
-<sup>2</sup> Das Amt entschädigt die Leistungserbringenden mit LV für den Beizug von Dolmetscherinnen und Dolmetschern, soweit dieser für die Leistungserbringung notwendig ist. Die Entschädigung erfolgt gemäss der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^5], wenn die Dolmetscherinnen und Dolmetscher
+<sup>2</sup> Das Amt entschädigt die Leistungserbringenden mit LV für den Beizug von Dolmetscherinnen und Dolmetschern, soweit dieser für die Leistungserbringung notwendig ist. Die Entschädigung erfolgt gemäss der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^6], wenn die Dolmetscherinnen und Dolmetscher
 
 - a. ein von der Schweizerischen Interessengemeinschaft für interkulturelles Dolmetschen und Vermitteln (Interpret) verliehenes Zertifikat besitzen,
 - b. einen vom Staatssekretariat für Bildung, Forschung und Innovation verliehenen eidgenössischen Fachausweis für interkulturelle Übersetzerinnen und Übersetzer besitzen oder
@@ -418,7 +418,7 @@ Die Tarife gemäss §§ 33 Abs. 1 lit. a–c und 35 Abs. 1 beruhen auf dem Lande
 <sup>2</sup> Anrechenbar ist der Personalaufwand, soweit
 
 - a. er sich aus der sinngemässen Anwendung des kantonalen Personalrechts ergibt,
-- b. die Entlöhnung des Personals sinngemäss entsprechend den Lohnklassen gemäss der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^6] erfolgt.
+- b. die Entlöhnung des Personals sinngemäss entsprechend den Lohnklassen gemäss der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^7] erfolgt.
 
 <sup>3</sup> Das für die bestellte Leistung benötigte Personal wird in der Leistungsvereinbarung festgelegt. Festgelegt werden die Anzahl Stellen und die Funktionen.
 
@@ -497,7 +497,7 @@ Zu den Kosten gemäss
 
 <sup>4</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Leistungen gemäss § 9 Abs. 2, wird der Verpflegungsbeitrag von der oder dem Anbietenden erhoben, bei dem die oder der Leistungsbeziehende übernachtet.
 
-<sup>5</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. a des Volksschulgesetzes vom 7. November 2005 (VSG)[^7], erhebt die oder der Anbietende der Familien- oder Heimpflege einen Verpflegungsbeitrag von Fr. 15 pro Aufenthaltstag.
+<sup>5</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. a des Volksschulgesetzes vom 7. November 2005 (VSG)[^8], erhebt die oder der Anbietende der Familien- oder Heimpflege einen Verpflegungsbeitrag von Fr. 15 pro Aufenthaltstag.
 
 <sup>6</sup> Bei einem gleichzeitigen Leistungsbezug von Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. b VSG in einer gemeinsamen Einrichtung erhebt die oder der Anbietende des Heimpflegeangebots den Verpflegungsbeitrag.
 
@@ -562,7 +562,7 @@ Zu den Kosten gemäss
 
 ###### § 52 Anrechenbare Kosten
 
-<sup>1</sup> Das Hochbauamt berechnet die anrechenbaren Kosten des Bauvorhabens auf der Grundlage des genehmigten Raumbedarfs gestützt auf den Baukostenplan der Schweizerischen Zentralstelle für Baurationalisierung[^6] gemäss Anhang 2.
+<sup>1</sup> Das Hochbauamt berechnet die anrechenbaren Kosten des Bauvorhabens auf der Grundlage des genehmigten Raumbedarfs gestützt auf den Baukostenplan der Schweizerischen Zentralstelle für Baurationalisierung[^7] gemäss Anhang 2.
 
 <sup>2</sup> Anrechenbar sind die Kosten für einen einfachen, zweckmässigen, dauerhaften und nachhaltigen Ausbau- und Installationsstandard.
 
@@ -874,9 +874,10 @@ Rückstellungen und Reserven gemäss BKP 58
 [^2]: Bezugsquelle: sodk.ch/de/ivse/sammlung-erlasse-ivse
 [^3]: LS 852.2.
 [^4]: SR 211.222.338.
-[^5]: LS 211.17.
-[^6]: Bezugsquelle: crb.ch
-[^7]: LS 412.100.
-[^8]: OS 76, 625; Begründung siehe ABl 2021-10-29.
-[^9]: Inkrafttreten: 1. Januar 2022.
-[^10]: LS 177.111.
+[^5]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 554; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+[^6]: LS 211.17.
+[^7]: Bezugsquelle: crb.ch
+[^8]: LS 412.100.
+[^9]: OS 76, 625; Begründung siehe ABl 2021-10-29.
+[^10]: Inkrafttreten: 1. Januar 2022.
+[^11]: LS 177.111.
