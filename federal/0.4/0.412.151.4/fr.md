@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 30 octobre 2014
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2015
 
-(Etat le 1<sup>er</sup> janvier 2022)
+(État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse<br>et<br>le gouvernement de la Principauté du Liechtenstein,
 
@@ -119,7 +119,8 @@ Annexe
 |---|---|---|---|
 | 80200 | Agent d’exploitation CFC/ Agent d’exploitation CC | Agente d’exploitation CFC/ Agente d’exploitation CC |  |
 | 95004 | Agent d’exploitation CFC/<br>Agent d’exploitation CC | Agente d’exploitation CFC/<br>Agente d’exploitation CC |  |
-| 70507 | Agent en information documentaire CFC/Agent en information documentaire CC | Agente en information documentaire CFC/Agente en information documentaire CC |  |
+| 70507 | Agent en information <br>documentaire CFC/Agent en <br>information documentaire CC | Agente en information <br>documentaire CFC/Agente en <br>information documentaire CC |  |
+| 70508 | Agent en information documentaire CFC/Agent en information documentaire CC | Agente en information documentaire CFC/Agente en information documentaire CC |  |
 | 80103 | Agent de propreté AFP/<br>Agent de propreté AP | Agente de propreté AFP/<br>Agente de propreté AP |  |
 | 80102 | Agent de propreté CFC/<br>Agent de propreté CC | Agente de propreté CFC/<br>Agente de propreté CC |  |
 | 15005 | Agriculteur CFC (Champ <br>professionnel de l’agriculture)/<br>Agriculteur CC (Champ professionnel de l’agriculture) | Agricultrice CFC (Champ <br>professionnel de l’agriculture)/<br>Agricultrice CC (Champ professionnel de l’agriculture) |  |
@@ -141,6 +142,8 @@ Annexe
 | 21807 | Assistant en boucherie et <br>charcuterie AFP/Assistant en boucherie et charcuterie AP | Assistante en boucherie et <br>charcuterie AFP/Assistante en boucherie et charcuterie AP |  |
 | 68103 | Assistant de bureau AFP/Assistant de bureau AP | Assistante de bureau AFP/Assistant de bureau AP |  |
 | 71100 | Assistant du commerce <br>de détail AFP/Assistant du commerce de détail AP | Assistante du commerce <br>de détail AFP/Assistante du commerce de détail AP |  |
+| 71800– 71822 | Assistant du commerce <br>de détail AFP/Assistant du commerce de détail AP | Assistante du commerce <br>de détail AFP/Assistante du commerce de détail AP |  |
+| Assistante du commerce <br>de détail AFP/Assistante du commerce de détail AP |  |  |  |
 | 71195 | Assistant du commerce <br>de détail AFP/Assistant du commerce de détail AP | Assistante du commerce <br>de détail AFP/Assistante du commerce de détail AP | Branche: Logistique des pièces détachées |
 | 71112 | Assistant du commerce <br>de détail AFP/Assistant du commerce de détail AP | Assistante du commerce <br>de détail AFP/Assistante du commerce de détail AP | Branche: Boulangerie-patîsserie-confiserie |
 | 71105 | Assistant du commerce <br>de détail AFP/Assistant du commerce de détail AP | Assistante du commerce <br>de détail AFP/Assistante du commerce de détail AP | Branche: Consumer-Electronics |
@@ -184,6 +187,7 @@ Annexe
 | 86910 | Assistant médical CFC/<br>Assistant médical CC | Assistante médicale CFC/<br>Assistante médicale CC |  |
 | 86915 | Assistant médical CFC/ Assistant médical CC | Assistante médicale CFC/ Assistante médicale CC |  |
 | 70610 | Assistant en pharmacie CFC/<br>Assistant en pharmacie CC | Assistante en pharmacie CFC/<br>Assistante en pharmacie CC |  |
+| 70611 | Assistant en pharmacie CFC/ <br>Assistant en pharmacie CC | Assistante en pharmacie CFC/ <br>Assistante en pharmacie CC |  |
 | 82116 | Assistant en podologie CFC/<br>Assistant en podologie CC | Assistante en podologie CFC/<br>Assistante en podologie CC |  |
 | 82117 | Assistant en podologie CFC/ Assistant en podologie CC | Assistante en podologie CFC/ Assistante en podologie CC |  |
 | 82118 | Assistant en podologie CFC / <br>Assistant en podologie CC | Assistante en podologie CFC / <br>Assistante en podologie CC |  |
@@ -327,6 +331,7 @@ Annexe
 | 82112 | Esthéticien CFC/<br>Esthéticien CC | Esthéticienne CFC/<br>Esthéticienne CC |  |
 | 51914 | Étancheur CFC (champ professionnel Enveloppe des édifices)/ Étancheur CC (champ professionnel Enveloppe des édifices) | Étancheuse CFC (champ professionnel Enveloppe des édifices)/ Étancheuse CC (champ professionnel Enveloppe des édifices) |  |
 | 51916 | Façadier CFC (champ professionnel Enveloppe des édifices)/ Façadier CC (champ professionnel Enveloppe des édifices) | Façadière CFC (champ professionnel Enveloppe des édifices)/ Façadière CC (champ professionnel Enveloppe des édifices) |  |
+| 35318 | Façonneur de produits imprimés CFC/Façonneur de produits imprimés CC | Façonneuse de produits imprimés CFC/Façonneuse de produits imprimés CC |  |
 | 45404 | Ferblantier CFC/Ferblantier CC | Ferblantière CFC/Ferblantière CC |  |
 | 45405 | Ferblantier CFC / <br>Ferblantier CC | Ferblantière CFC / <br>Ferblantière CC |  |
 | 17205 | Fleuriste AFP/Fleuriste AP | Fleuriste AFP/Fleuriste AP |  |
@@ -341,6 +346,7 @@ Annexe
 | 18121 | Gardien de chevaux AFP/<br>Gardien de chevaux AP | Gardienne de chevaux AFP/<br>Gardienne de chevaux AP |  |
 | 28404 | Garnisseur de meubles CFC/<br>Garnisseur de meubles CC | Garnisseuse de meubles CFC/<br>Garnisseuse de meubles CC |  |
 | 64104 | Géomaticien CFC/<br>Géomaticien CC | Géomaticienne CFC/<br>Géomaticienne CC |  |
+| 71900– 71922 | Gestionnaire du commerce <br>de détail CFC/Gestionnaire du commerce de détail CC | Gestionnaire du commerce <br>de détail CFC/Gestionnaire du commerce de détail CC |  |
 | 71200 | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Conseil à la clientèle |
 | 71295 | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Conseil à la clientèle/<br>Branche: Logistique des pièces détachées |
 | 71212 | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Gestionnaire du commerce <br>de détail CFC/Gestionnaire <br>du commerce de détail CC | Conseil à la clientèle/<br>Branche: <br>Boulangerie-patîsserie-confiserie |
@@ -484,6 +490,7 @@ Annexe
 | 88605 | Opérateur en informatique CFC/ Opérateur en informatique CC | Opératrice en informatique CFC/ Opératrice en informatique CC |  |
 | 51005 | Opérateur de sciage <br>d’édifice CFC/Opérateur <br>de sciage d’édifice CC | Opératrice de sciage <br>d’édifice CFC/Opératrice <br>de sciage d’édifice CC |  |
 | 85504 | Opticien CFC/Opticien CC | Opticienne CFC/Opticienne CC |  |
+| 85506 | Opticien CFC/Opticien CC | Opticienne CFC/Opticienne CC |  |
 | 51410 | Paveur CFC (champ professionnel Construction de voies de communication)/Paveur CC (champ professionnel Construction de voies de communication) | Paveuse CFC (champ professionnel Construction de voies de communication)/Paveuse CC (champ professionnel Construction de voies de communication) |  |
 | 51419 | Paveur CFC (champ professionnel Construction de voies de communication)/Paveur CC (champ professionnel Construction de voies de communication) | Paveuse CFC (champ professionnel Construction de voies de communication)/Paveuse CC (champ professionnel Construction de voies de communication) |  |
 | 53002 | Peintre CFC Peintre CC | Peintre CFC Peintre CC |  |
@@ -500,6 +507,7 @@ Annexe
 | 34708 | Polygraphe CFC/<br>Polygraphe CC | Polygraphe CFC/<br>Polygraphe CC | Production de médias |
 | 34709 | Polygraphe CFC/<br>Polygraphe CC | Polygraphe CFC/<br>Polygraphe CC | Conception de médias |
 | 34710 | Polygraphe CFC/<br>Polygraphe CC | Polygraphe CFC/<br>Polygraphe CC |  |
+| 34711 | Polygraphe CFC/<br>Polygraphe CC | Polygraphe CFC/<br>Polygraphe CC |  |
 | 45705 | Polymécanicien CFC/<br>Polymécanicien CC | Polymécanicienne CFC/<br>Polymécanicienne CC |  |
 | 45706 | Polymécanicien CFC/<br>Polymécanicien CC | Polymécanicienne CFC/<br>Polymécanicienne CC | profil G |
 | 45707 | Polymécanicien CFC/<br>Polymécanicien CC | Polymécanicienne CFC/<br>Polymécanicienne CC | profil E |
@@ -536,6 +544,7 @@ Annexe
 | 80003 | Ramoneur CFC/Ramoneur CC | Ramoneuse CFC/Ramoneuse CC |  |
 | 53106 | Réalisateur publicitaire CFC/<br>Réalisateur publicitaire CC | Réalisatrice publicitaire CFC/<br>Réalisatrice publicitaire CC |  |
 | 53108 | Réalisateur publicitaire CFC/ Réalisateur publicitaire CC | Réalisatrice publicitaire CFC/ Réalisatrice publicitaire CC |  |
+| 53109 | Réalisateur publicitaire CFC/ <br>Réalisateur publicitaire CC | Réalisatrice publicitaire CFC/ <br>Réalisatrice publicitaire CC |  |
 | 95005 | Recycleur CFC/Recycleur CC | Recycleuse CFC/Recycleuse CC |  |
 | 95006 | Recycleur CFC/Recycleur CC | Recycleuse CFC/Recycleuse CC |  |
 | 36106 | Réparateur de chaussures AFP/<br>Réparateur de chaussures AP | Réparatrice de chaussures AFP/<br>Réparatrice de chaussures AP |  |
@@ -572,10 +581,11 @@ Annexe
 | 34201 | Technologue en médias CFC/ Technologue en médias CC | Technologue en médias CFC/ Technologue en médias CC | Impression |
 | 34202 | Technologue en médias CFC/ Technologue en médias CC | Technologue en médias CFC/ Technologue en médias CC | Technique printmédia |
 | 34203 | Technologue en médias CFC/ Technologue en médias CC | Technologue en médias CFC/ Technologue en médias CC | Sérigraphie |
+| 35317 | Technologue en reliure CFC/ <br>Technologue en reliure CC | Technologue en reliure CFC/ <br>Technologue en reliure CC |  |
 | 47415 | Télématicien CFC/<br>Télématicien CC | Télématicienne CFC/<br>Télématicienne CC |  |
 | 47420 | Télématicien CFC/ Télématicien CC | Télématicienne CFC/ Télématicienne CC |  |
 | 53303 | Vernisseur industriel CFC/<br>Vernisseur industriel CC | Vernisseuse industrielle CFC/<br>Vernisseuse industrielle CC |  |
 | 53304 | Vernisseur industriel CFC/ Vernisseur industriel CC | Vernisseuse industrielle CFC/ Vernisseuse industrielle CC |  |
 | 16103 | Viticulteur CFC (Champ professionnel de l’agriculture)/ Viticulteur CC (Champ professionnel de l’agriculture) | Viticultrice CFC (Champ professionnel de l’agriculture)/ Viticultrice CC (Champ professionnel de l’agriculture) |  |
 
-[^1]: Pour chaque titre professionnel, une publication sous la forme d’un renvoi à l’ordonnance relative est publiée dans le Recueil officiel du droit fédéral suisse (RO). Les ordonnances suisses qui s’appliquent à la reconnaissance mutuelle des certificats ne sont publiées ni au Recueil officiel du droit fédéral suisse (RO) ni au Recueil systématique Suisse (RS). Elles peuvent être commandées auprès de l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne, www.publicationsfederales.ch. Le texte est publié sur Internet sous: www.bvz.admin.ch. Pour chaque titre professionnel, une ordonnance est publiée dans le Liechtensteinischen Landesgesetzblatt. Les ordonnances liechtensteinoises qui s’appliquent à la reconnaissance mutuelle des certificats peuvent être consultées à l’adresse suivante: www.gesetze.li.
+[^1]: Pour chaque titre professionnel, une ordonnance est publiée dans le Recueil officiel du droit fédéral (RO) et intégrée dans le Recueil systématique (RS). Les ordonnances suisses qui s’appliquent à la reconnaissance mutuelle des certificats peuvent être consultées en ligne sur la plateforme de publication du droit fédéral à l’adresse www.fedlex.admin.ch. Pour chaque titre professionnel, une ordonnance est publiée dans le Liechtensteinischen Landesgesetzblatt. Les ordonnances liechtensteinoises qui s’appliquent à la reconnaissance mutuelle des certificats peuvent être consultées en ligne à l’adresse www.gesetze.li.
