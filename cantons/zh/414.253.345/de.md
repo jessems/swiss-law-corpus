@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.345"
 title: "Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208274/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33579"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ net.
 B. Zulassung zum Studium
 § 5. 1 Zum Masterstudium wird zugelassen, wer einen Bachelor- Vorausabschluss von 180 ECTS-Credits oder einen gleichwertigen Hochschul- setzungen
 abschluss erworben hat.
-1. 10. 21 - 114
+1. 1. 23 - 119
 
 1
 
@@ -56,14 +56,12 @@ Standortgespräch absolvieren.
 
 Eignungsabklärung
 
-§ 6. 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen
+§ 6.4 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen
 gemäss § 5 müssen eine Eignungsabklärung bestehen:
 a. Bachelorabschluss oder gleichwertiger Hochschulabschluss in einem
 Fachgebiet gemäss Anhang, dessen Abschlussnote weniger als 4,75
-beträgt,
-b. Bachelorabschluss oder gleichwertiger Hochschulabschluss ausserhalb der Fachgebiete gemäss Anhang,
-c. ausländischer Bachelorabschluss oder gleichwertiger ausländischer
-Hochschulabschluss.
+gemäss Schweizer Notensystem (6–1) beträgt,
+b. Bachelorabschluss oder gleichwertiger Hochschulabschluss ausserhalb der Fachgebiete gemäss Anhang.
 2 Details zu Inhalt, Bewertung und Ablauf der Eignungsabklärung
 sind im Anhang geregelt.
 3 Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung
@@ -71,15 +69,13 @@ durchlaufen müssen, wird bei positivem Aufnahmeentscheid während
 der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach
 Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
 
-Auflagen
-und Arbeitswelterfahrung
+Auflagen und
+Arbeitswelterfahrung
 
 § 7. 1 Für Studienanwärterinnen und -anwärter, welche die Zulassungsbedingungen nicht vollständig erfüllen, kann die Studiengangleitung zusätzliche Auflagen in der Form von abgestimmten Kompetenznachweisen oder Ergänzungsleistungen im Rahmen von höchstens
 20 ECTS-Credits vorsehen. Diese müssen spätestens im Verlauf des
 ersten Studienjahres des Masterstudiums erbracht werden.
-2 Bei fachfremden Abschlüssen gemäss § 6 Abs. 1 lit. b und c kann
-Arbeitserfahrung im Bereich Agro Food von höchstens zwölf Monaten
-verlangt werden. Die Studiengangleitung entscheidet über den Umfang.
+2 Bei fachfremden Abschlüssen gemäss § 6 Abs. 1 lit. b kann Arbeitserfahrung im Bereich Agro Food von höchstens zwölf Monaten verlangt werden. Die Studiengangleitung entscheidet über den Umfang.4
 
 C. Module
 Durchführung
@@ -122,7 +118,7 @@ werden.
 3,99 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,00 erteilt. Wurde die Master Thesis mit der Note 3,49 oder tiefer bewertet
 oder wird die nachgebesserte Master Thesis erneut als ungenügend beurteilt, muss sie wiederholt werden.
 
-1. 10. 21 - 114
+1. 1. 23 - 119
 
 3
 
@@ -185,17 +181,19 @@ Preneurship for Regenerative Food Systems – ZHAW
 
 414.253.345
 
-§ 19. Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZFH in Preneurship for Regenerative Food Systems» abgeschlossen.
+§ 19.4 Das Masterstudium wird mit dem Titel «Master of Science Titel
+ZHAW in Preneurship for Regenerative Food Systems» abgeschlossen.
 
 1
 
 OS 76, 275; Begründung siehe ABl 2021-06-25.
 Inkrafttreten: 1. September 2021.
 3 LS 414.252.3.
+4 Fassung gemäss B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 2
 
-1. 10. 21 - 114
+1. 1. 23 - 119
 
 5
 
@@ -203,7 +201,7 @@ Inkrafttreten: 1. September 2021.
 
 Preneurship for Regenerative Food Systems – ZHAW
 
-Anhang
+Anhang4
 zur Studienordnung für den Masterstudiengang
 in Preneurship for Regenerative Food Systems an der
 Zürcher Hochschule für Angewandte Wissenschaften
@@ -211,10 +209,10 @@ Der Anhang zur Studienordnung für den Masterstudiengang in Preneurship for Rege
 Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen.
 Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
 6
