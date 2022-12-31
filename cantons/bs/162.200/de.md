@@ -3,29 +3,27 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/222875/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "pdf"
 ---
 
-162.200
-
 Arbeitszeitverordnung
 
-Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des
-Kantons Basel-Stadt
-(Arbeitszeitverordnung, AZV)
-1)
+162.200
 
-Vom 6. Juli 2004 (Stand 1. Januar 2017)
+Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des
+Kantons Basel-Stadt *
+(Arbeitszeitverordnung, AZV)
+Vom 6. Juli 2004 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
 I. Geltungsbereich
 § 1
 Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung BaselStadt. Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, für deren Berufsgruppe spezielle vom
-Regierungsrat genehmigte Erlasse bestehen. 2)
+Regierungsrat genehmigte Erlasse bestehen. 1) *
 2
 Die Organisationseinheit legt nach Mitsprache der Mitarbeiterinnen und Mitarbeiter und mit der Ge nehmigung des Departements bzw. des Betriebs oder der Direktion das für die Ausführungen zum
 Arbeitszeitmodell erforderliche Reglement fest. Die Zuständigkeiten werden von den Departementen
@@ -58,24 +56,26 @@ Die wöchentliche Arbeitszeit wird in der Regel von Montag bis Freitag erbracht.
 Mitarbeiterinnen und Mitarbeiter, die im Gleitzeit- oder Jahresarbeitsmodell beschäftigt sind, können
 ihre Sollarbeitszeit auch an Samstagen erbringen, sofern es die betrieblichen Gegebenheiten zulassen.
 Samstagsarbeit innerhalb der variablen Arbeitszeit berechtigt nicht zu Zuschlägen.
-4
-Mitarbeiterinnen und Mitarbeiter dürfen nur in begründeten Ausnahmefällen länger als sieben Tage
-am Stück beschäftigt werden.
 1
 2
 
 1)
-2)
 
-Fassung vom 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-§ 1 Abs. 1: Vgl. hiezu 1. RRB vom 24. 8. 2004 i.S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschchauffeusen und -chauffeure; 2. RRB vom 20. 3. 2012 i.S. Arbeitszeitreglement Schichtdienst Berufsfeuerwehr (mit Änderungen gemäss RRB
-vom 28. 6. 2016 und 10. 12. 2019); 3. RBB vom 10. 9. 2019 i.S. Arbeitszeitreglement Schichtdienst Justiz- und Sicherheitsdepartement.
+§ 1 Abs. 1: Vgl. hiezu 1. RRB vom 24.8.2004 i. S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschauffeusen und -chauffeure; 2. RRB vom 20.3.2012 i. S. Arbeitszeitreglement Schichtdienst Berufsfeuerwehr (mit Änderungen gemäss RRB vom
+28.6.2016, in Kraft seit 1.8.2016 (KB 2.7.2016) und RRB vom 10.12.2019 in Kraft seit 1.1.2020 (KB 14.12.2019); 3. RBB vom 10.9.2019 i.S.
+Arbeitszeitreglement Schichtdienst Justiz- und Sicherheitsdepartement, in Kraft seit 15.9.2019 (KB 18.9.2019); 4. RRB vom 8.11.2022 i. S.
+Arbeitszeitreglement Schichtdienst Sanität (AZRS) in Kraft seit 1.12.2022 (KB 14.1.2023); 5. RRB vom 4.7.2023 i. S. Arbeitszeitreglement in
+der Abteilung «LIV - Leben in Vielfalt» (Arbeitszeitreglement LIV) in Kraft seit 1.7.2023 (KB 22. 7.2023)
 
 1
 
 Arbeitszeitverordnung
 
 162.200
+
+Mitarbeiterinnen und Mitarbeiter dürfen nur in begründeten Ausnahmefällen länger als sieben Tage
+am Stück beschäftigt werden.
+4
 
 § 6
 1
@@ -87,8 +87,7 @@ b)
 nach dem Gleitzeitmodell
 c)
 nach einem Jahresarbeitszeitmodell
-3)
-d)
+d) *
 nach dem Vertrauensarbeitszeitmodell
 
 Die Organisationseinheit legt unter Mitsprache der Mitarbeiterinnen und Mitarbeiter und mit der Genehmigung des Departements bzw. des Betriebs oder der Direktion die Arbeitszeitmodelle, die für sie
@@ -132,8 +131,7 @@ Direktion von der Organisationseinheit andere Blockzeiten eingeführt werden.
 
 § 9
 Der Gleitzeitsaldo kann sowohl in positiver wie auch in negativer Hinsicht achtzig Stunden betragen.
-Der über achtzig Stunden hinausgehende Teil eines positiven Gleitzeitsaldos verfällt Ende Monat
-ohne Vergütung.
+Der über achtzig Stunden hinausgehende Teil eines positiven Gleitzeitsaldos verfällt Ende Monat ohne Vergütung.
 3
 Unter Berücksichtigung der betrieblichen Verhältnisse und mit Zustimmung der Linienvorgesetzten
 können pro Jahr maximal zwanzig Tage kompensiert werden.
@@ -146,10 +144,6 @@ positiver Gleitzeitsaldo verfällt. Bei einem negativen Saldo wird das letzte Ge
 1
 2
 
-3)
-
-Eingefügt am 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-
 2
 
 Arbeitszeitverordnung
@@ -157,7 +151,7 @@ Arbeitszeitverordnung
 162.200
 
 § 10
-Mitarbeiterinnen und Mitarbeiter, die ihre Sollarbeitszeit nach dem Gleitzeitmodell absolvieren, müs sen ihre tägliche Arbeitszeit erfassen. 4)
+Mitarbeiterinnen und Mitarbeiter, die ihre Sollarbeitszeit nach dem Gleitzeitmodell absolvieren, müs sen ihre tägliche Arbeitszeit erfassen. *
 2
 Bei der Zeiterfassung sind festzuhalten:
 – jeder Arbeitsbeginn am Vor- und Nachmittag,
@@ -186,7 +180,7 @@ individuelles Jahrespensum für das entsprechende Kalenderjahr berechnet.
 Bei der Jahresarbeitszeit wird der Jahreslohn in zwölf gleichen Teilbeträgen zuzüglich eines 13. Monatslohns ausbezahlt, unabhängig vom tatsächlich geleisteten Arbeitseinsatz in den einzelnen Monaten.
 1
 
-§ 14 5)
+§ 14 *
 Der in der Regel per Ende Jahr übertragbare Arbeitszeitsaldo kann sowohl in positiver, wie auch in
 negativer Hinsicht 80 Stunden betragen.
 2
@@ -197,7 +191,7 @@ Der über 80 Stunden hinausgehende Teil eines positiven Arbeitszeitsaldos verfä
 Vergütung. Der über 80 Stunden hinausgehende negative Teil eines Arbeitszeitsaldos wird per Stichtag verrechnet.
 1
 
-§ 14bis 6)
+§ 14bis *
 
 Vertrauensarbeitszeitmodell
 
@@ -208,20 +202,14 @@ werden.
 1
 2
 
-§ 14ter 7)
-1
-
-4)
-5)
-6)
-7)
-
+§ 14ter *
 Mitarbeitende mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit befreit.
-
-Fassung vom 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-§ 14 in der Fassung des RRB vom 22. 5. 2012 (wirksam seit 1. 1. 2012, publiziert am 26. 5. 2012).
-Eingefügt am 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-Eingefügt am 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
+Zu erfassen sind insbesondere der Bezug von Ferien, Ausgleichstagen und Urlaub sowie Absenzen
+aufgrund von Weiterbildungen, Krankheit und Unfall.
+3
+Mitarbeitenden mit Vertrauensarbeitszeit werden jährlich fünf Ausgleichstage gutgeschrieben.
+1
+2
 
 3
 
@@ -229,11 +217,6 @@ Arbeitszeitverordnung
 
 162.200
 
-Zu erfassen sind insbesondere der Bezug von Ferien, Ausgleichstagen und Urlaub sowie Absenzen
-aufgrund von Weiterbildungen, Krankheit und Unfall.
-3
-Mitarbeitenden mit Vertrauensarbeitszeit werden jährlich fünf Ausgleichstage gutgeschrieben.
-4
 Die Departementsvorstehenden sind befugt, den Mitarbeitenden mit Vertrauensarbeitszeit zusätzlich
 maximal fünf Ausgleichstage zu gewähren, sofern die betroffenen Mitarbeitenden regelmässig effekti ve Pikettdiensteinsätze gemäss § 32 dieser Verordnung leisten.
 5
@@ -241,9 +224,9 @@ Die Ausgleichstage sind im laufenden Kalenderjahr unter Berücksichtigung der be
 6
 Die Bestimmungen dieser Verordnung betreffend Überstunden sowie Geld und Zeitzulagen für
 Nacht-, Sonn- und Feiertagsarbeit sind nicht anwendbar.
-2
+4
 
-§ 14a 8)
+§ 14a *
 
 Telearbeit
 
@@ -251,9 +234,9 @@ Telearbeit ermöglicht den Mitarbeiterinnen und Mitarbeitern unter Berücksichti
 Telearbeit).
 2
 Basis der Telearbeit bilden entweder das Gleitzeitarbeitszeitmodell, das Jahresarbeitszeitmodell oder
-das Vertrauensarbeitszeitmodell. 9)
+das Vertrauensarbeitszeitmodell. *
 3
-HR Basel-Stadt 10) regelt die Einzelheiten sowie allfällige Abweichungen von den Bestimmungen des
+HR Basel-Stadt 2) regelt die Einzelheiten sowie allfällige Abweichungen von den Bestimmungen des
 Gleitzeitarbeitszeit-bzw. Jahresarbeitszeitmodells in einer Richtlinie.
 1
 
@@ -290,22 +273,7 @@ Arbeitszeit angerechnet.
 1
 2
 
-8)
-9)
-10)
-
-§ 14a eingefügt durch RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
-Fassung vom 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
-
-4
-
-Arbeitszeitverordnung
-
 § 18
-
-162.200
 
 Ärztliche und zahnärztliche Konsultationen sowie Therapien
 
@@ -315,12 +283,24 @@ zu legen. Solche Konsultationen werden der Arbeitszeit nicht angerechnet.
 2
 Bei Mitarbeitenden, die nach festen Einsatzplänen arbeiten, werden Absenzen für planbare ärztliche
 und zahnärztliche Konsultationen sowie für ärztlich verordnete Therapien ausnahmsweise der Arbeitszeit angerechnet, wenn der Termin nicht ausserhalb der Arbeitszeit gelegt werden kann.
-3
+1
+
+2)
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
+2018.
+
+4
+
+Arbeitszeitverordnung
+
+162.200
+
 Notfallmässige ärztliche und zahnärztliche Konsultationen werden der Arbeitszeit bis zum Maximum
-der vereinbarten Sollarbeitszeit des jeweiligen Ganz- oder Halbtages angerechnet. 11)
+der vereinbarten Sollarbeitszeit des jeweiligen Ganz- oder Halbtages angerechnet. *
 4
 Individuell fixierte, feste Arbeitszeiten werden den Einsatzplänen gleichgestellt.
-1
+3
 
 § 19
 
@@ -334,7 +314,7 @@ Richtlinie zur Weiterbildung vom 28. Mai 2002.
 1
 
 VI. Frei- und Feiertage
-§ 20 12)
+§ 20 *
 
 Arbeitsfreie Tage und Halbtage
 
@@ -370,37 +350,27 @@ Bei der Nachtbereitschaft halten sich Mitarbeiterinnen und Mitarbeiter an Werk-,
 
 § 24
 Mitarbeiterinnen und Mitarbeiter die Nachtarbeit leisten, erhalten eine Nachtarbeitszulage von CHF
-6.95 pro Stunde. 13)
+7.35 pro Stunde. *
+2
+Mitarbeiterinnen und Mitarbeiter, die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von Fr. 5.30 pro Stunde, Mitarbeiterinnen und Mitarbeiter der Berufsfeuerwehr eine solche von Fr.
+6.40 pro Stunde. *
 1
 
-11)
-12)
-13)
+§ 25
+Die in § 24 genannten Ansätze werden um die Hälfte reduziert, wenn die Nachtarbeit bzw. die Nachtbereitschaft an einem Sonn- oder Feiertag erbracht wird und dafür eine Entschädigung gemäss den §§
+27 und 28 dieser Verordnung ausgerichtet wird.
+1
 
-§ 18 Abs. 3 in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
-§ 20 aufgehoben durch RRB vom 24. 6. 2008 (wirksam seit 1. 1. 2012).
-§ 24 Abs. 1 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 12. 1. 2008).
+§ 26 *
 
+…
 5
 
 Arbeitszeitverordnung
 
-162.200
-
-Mitarbeiterinnen und Mitarbeiter, die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von CHF 5.00 pro Stunde, Mitarbeiterinnen und Mitarbeiter der Berufsfeuerwehr eine solche von
-CHF 6.05 pro Stunde. 14)
-2
-
-§ 25
-Die in § 24 genannten Ansätze werden um die Hälfte reduziert, wenn die Nachtarbeit bzw. die Nacht bereitschaft an einem Sonn- oder Feiertag erbracht wird und dafür eine Entschädigung gemäss den §§
-27 und 28 dieser Verordnung ausgerichtet wird.
-1
-
-§ 26 15)
-
-…
-
 § 27
+
+162.200
 
 Sonn- und Feiertagsarbeit
 
@@ -410,11 +380,11 @@ Für tatsächlich erbrachte Arbeitsleistungen, die an einem öffentlichen Ruheta
 
 § 28
 
-16)
+*
 
 Die Vergütungen betragen:
-– an Sonntagen CHF 6.95 pro Stunde
-– an Feiertagen CHF13.90 pro Stunde
+– an Sonntagen Fr. 7.35 pro Stunde
+– an Feiertagen Fr. 14.70 pro Stunde *
 1
 
 § 29
@@ -427,7 +397,7 @@ geleistet wird.
 
 § 30
 
-17)
+*
 
 Pikett ausserhalb der ordentlichen Arbeitszeit kann von den durch die Departementsleitung bzw. Direktion zu bezeichnenden Führungsverantwortlichen angeordnet werden, um ausserordentliche Situationen abzudecken.
 2
@@ -453,29 +423,13 @@ Sofern es zur Sicherstellung der öffentlichen Sicherheit und Ordnung bei ausser
 Einvernehmen möglich.
 4
 
-14)
-15)
-16)
-17)
-
-§ 24 Abs. 2 in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
-§ 26 aufgehoben durch RRB vom 23. 10. 2007 (wirksam seit 1. 1. 2008).
-§ 28 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 12. 1. 2008).
-§ 30 in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
-
-6
-
-Arbeitszeitverordnung
-
 § 31
 
-162.200
-
-18)
+*
 
 Wird Pikett geleistet, betragen die Vergütungen:
-– für Pikett an Werktagen CHF 2.90 pro Stunde
-– für Pikett an geplanten Ruhetagen sowie an Sonn- und Feiertagen CHF 4.30 pro Stunde.
+– für Pikett an Werktagen Fr. 3.05 pro Stunde
+– für Pikett an geplanten Ruhetagen sowie an Sonn- und Feiertagen Fr. 4.55 pro Stunde. *
 2
 Mitarbeitende in den Lohnklassen 18–28 haben keinen Anspruch auf eine Pikettdienstzulage.
 1
@@ -488,8 +442,14 @@ Im Falle eines Piketteinsatzes wird die effektive Arbeitszeit angerechnet. Zuzü
 den Arbeitsweg, jedoch maximal 30 Minuten, angerechnet.
 1
 
+6
+
+Arbeitszeitverordnung
+
+162.200
+
 § 33
-Die in dieser Verordnung festgelegten Geldzulagen werden unter Berücksichtigung der Teuerungs entwicklung vom Regierungsrat periodisch angepasst.
+Die in dieser Verordnung festgelegten Geldzulagen werden unter Berücksichtigung der Teuerungsentwicklung vom Regierungsrat periodisch angepasst.
 1
 
 B. Zeitzulagen
@@ -528,9 +488,11 @@ den Erkenntnissen und Ergebnissen der Arbeitsbewertung nicht in Widerspruch steh
 Zulagen im Einzelfall.
 1
 
-18)
-
-§ 31 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 12. 1. 2008).
+3. Ausrichtung von Zulagen bei Krankheit, Berufs- und Nichtberufsunfall
+§ 39 *
+Die in dieser Verordnung geregelten Nacht-, Sonn-, Feiertags- undPikettdienstzulagen, die regelmässig bezogen werden, werden bei Krankheit ab dem 15. Tag und bei Berufs- und Nichtberufsunfall ab
+dem 4. Tag weiter ausgerichtet.
+1
 
 7
 
@@ -538,15 +500,9 @@ Arbeitszeitverordnung
 
 162.200
 
-3. Ausrichtung von Zulagen bei Krankheit, Berufs- und Nichtberufsunfall
-§ 39 19)
-Die in dieser Verordnung geregelten Nacht-, Sonn-, Feiertags- undPikettdienstzulagen, die regelmässig bezogen werden, werden bei Krankheit ab dem 15. Tag und bei Berufs- und Nichtberufsunfall ab
-dem 4. Tag weiter ausgerichtet.
-1
-
 4. Ausrichtung von Geldzulagen während Ferien, Schwangerschafts- und Mutterschaftsurlaub und
-obligatorischen Dienstleistungen 20)
-§ 39a 21)
+obligatorischen Dienstleistungen *
+§ 39a *
 Die gemäss § 21a Lohngesetz während den Ferien ausgerichteten Geldzulagen berechnen sich als
 prozentualer Zuschlag zu den effektiv ausgerichteten Zulagenzahlungen auf Basis des individuellen
 Ferienanspruchs.
@@ -567,8 +523,7 @@ Definition
 a)
 im Fixzeitenmodell: Die zusätzlich zur Sollarbeitszeit gemäss Einsatzplan angeordnete
 Arbeitszeit.
-22)
-b)
+b) *
 Im Gleitzeit- und Jahresarbeitszeitmodell: Die über den übertragbaren Zeitsaldo hinaus
 angeordnete Arbeitszeit sowie die an geplanten Ruhetagen und gesetzlichen Feiertagen
 und an den übrigen Tagen zwischen 20.00 Uhr und 06.00 Uhr angeordnete Arbeitszeit.
@@ -598,25 +553,9 @@ Durchführung
 Überstunden sollen möglichst auf Tagesstunden während Werktagen geleistet werden. Als Tagesarbeit gilt die Berufstätigkeit zwischen 06.00 Uhr und 20.00 Uhr.
 1
 
-19)
-20)
-21)
-22)
-
-§ 39 in der Fassung des RRB vom 22. 5. 2012 (wirksam seit 1. 6. 2012).
-4. Titel eingefügt durch RRB vom 22. 5. 2012 (wirksam seit 1. 1. 2012, publiziert am 26. 5. 2012).
-§ 39a eingefügt durch RRB vom 22. 5. 2012 (wirksam seit 1. 1. 2012, publiziert am 26. 5. 2012).
-§ 40 Abs. 1 lit. b in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
-
-8
-
-Arbeitszeitverordnung
-
 § 44
 
-162.200
-
-Zeitkompensation und finanzielle Abgeltung 23)
+Zeitkompensation und finanzielle Abgeltung *
 
 Überstunden sind in der Regel durch Freizeit zu kompensieren. Die finanzielle Abgeltung ist die
 Ausnahme.
@@ -626,9 +565,15 @@ Können Überstunden aus betrieblichen Gründen nicht innerhalb von 12 Monaten d
 Können Überstunden innerhalb von 24 Monaten nicht kompensiert werden, sind sie auszuzahlen.
 1
 
+8
+
+Arbeitszeitverordnung
+
 § 45
 
-Mehrarbeit bei Teilzeitarbeitsverhältnissen 24)
+162.200
+
+Mehrarbeit bei Teilzeitarbeitsverhältnissen *
 
 Kurzzeitige Mehrarbeit von maximal vier Monaten Dauer kann im Einverständnis mit der Mitarbeiterin bzw. dem Mitarbeiter ohne Beschäftigungsgradänderung geregelt werden.
 2
@@ -640,7 +585,7 @@ Die Departementsleitung bzw. Direktion kann auf Antrag des bzw. der Führungsver
 Mitarbeiterin bzw. des Mitarbeiters die finanzielle Abgeltung der Mehrarbeit vorsehen.
 1
 
-§ 45a 25)
+§ 45a *
 
 Minderarbeit
 
@@ -671,15 +616,18 @@ Mitarbeitende der Lohnklassen 16–28
 
 Mitarbeitende der Lohnklassen 16–28 kompensieren Überstundenarbeit im möglichen Rahmen durch
 entsprechende Ersatzfreizeit ohne Zuschlag. Eine Barauszahlung ist nicht möglich.
+2
+Sofern in besonderen Fällen regelmässig oder während längerer Zeit Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit der Kompensierung durch Ersatzfreizeit besteht, kann die Departementsleitung bzw. Direktion oder Betriebsleitung für Funktionen in den Lohnklassen 16–19 nach
+den Grundsätzen von § 44 dieser Verordnung die Auszahlung von maximal 50% der nicht kompensierbaren Überstunden veranlassen. Der Rest verfällt ohne Vergütung. *
 1
 
-23)
-24)
-25)
+§ 49
 
-§ 44 samt Titel in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
-§ 45 samt Titel in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
-§ 45a eingefügt durch RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
+Abweichende Regelungen
+
+Betriebe bzw. einzelne Bereiche der kantonalen Verwaltung, welche Mitarbeiterinnen und Mitarbeiter mit von der Norm stark abweichenden Arbeitszeiten beschäftigen, können nach Mitsprache der
+Mitarbeitenden und nach Rücksprache mit den Personalverbänden von dieser Verordnung abweichende oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung der durch den Regierungsrat. *
+1
 
 9
 
@@ -687,20 +635,8 @@ Arbeitszeitverordnung
 
 162.200
 
-Sofern in besonderen Fällen regelmässig oder während längerer Zeit Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit der Kompensierung durch Ersatzfreizeit besteht, kann die Departementsleitung bzw. Direktion oder Betriebsleitung für Funktionen in den Lohnklassen 16–19 nach
-den Grundsätzen von § 44 dieser Verordnung die Auszahlung von maximal 50% der nicht kompensierbaren Überstunden veranlassen. Der Rest verfällt ohne Vergütung. 26)
-2
-
-§ 49
-
-Abweichende Regelungen
-
-Betriebe bzw. einzelne Bereiche der kantonalen Verwaltung, welche Mitarbeiterinnen und Mitarbeiter mit von der Norm stark abweichenden Arbeitszeiten beschäftigen, können nach Mitsprache der
-Mitarbeitenden und nach Rücksprache mit den Personalverbänden von dieser Verordnung abweichen de oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung der durch den Regierungsrat. 27)
-1
-
-IX. Übergangs- und Schlussbestimmungen 28)
-§ 49a 29)
+IX. Übergangs- und Schlussbestimmungen *
+§ 49a *
 Mitarbeitenden, die ab 1. Januar 2017 obligatorisch der Vertrauensarbeitszeit unterstellt sind, werden
 die bis dahin nicht kompensierten Überstunden in Form zusätzlicher Ausgleichstage für die Jahresperiode 2017 gewährt. Diese sind bis 31. Dezember 2017 zu beziehen und verfallen bei Nichtbezug entschädigungslos.
 2
@@ -720,14 +656,702 @@ Basel-Stadt (Zulagenverordnung) vom 4. Juli 1995,
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2005 wirksam.
 
-26)
-27)
-28)
-29)
-
-§ 48 Abs. 2 in der Fassung des RRB vom 22. 5. 2012 (wirksam seit 1. 6. 2012).
-Fassung vom 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-Fassung vom 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-Eingefügt am 20. Dezember 2016, wirksam seit 1. Januar 2017 (KB 14.01.2017)
-
 10
+
+162.200
+
+Arbeitszeitverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+06.07.2004
+
+01.01.2005
+
+Erlass
+
+Erstfassung
+
+KB 10.07.2004
+
+23.10.2007
+
+01.01.2008
+
+§ 26
+
+aufgehoben
+
+-
+
+08.01.2008
+
+01.01.2008
+
+§ 24 Abs. 1
+
+geändert
+
+-
+
+08.01.2008
+
+01.01.2008
+
+§ 28
+
+Titel geändert
+
+-
+
+08.01.2008
+
+01.01.2008
+
+§ 31
+
+Titel geändert
+
+-
+
+24.06.2008
+
+01.01.2012
+
+§ 20
+
+aufgehoben
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 14a
+
+eingefügt
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 18 Abs. 3
+
+geändert
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 24 Abs. 2
+
+geändert
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 30
+
+Titel geändert
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 40 Abs. 1, lit. b)
+
+geändert
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 44
+
+Titel geändert
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 45
+
+Titel geändert
+
+-
+
+11.05.2010
+
+20.05.2010
+
+§ 45a
+
+eingefügt
+
+-
+
+22.05.2012
+
+01.01.2012
+
+§ 14
+
+totalrevidiert
+
+-
+
+22.05.2012
+
+01.06.2012
+
+§ 39
+
+totalrevidiert
+
+-
+
+22.05.2012
+
+01.01.2012
+
+Titel 4.
+
+eingefügt
+
+-
+
+22.05.2012
+
+01.01.2012
+
+§ 39a
+
+eingefügt
+
+-
+
+22.05.2012
+
+01.06.2012
+
+§ 48 Abs. 2
+
+geändert
+
+-
+
+20.12.2016
+
+01.01.2017
+
+Erlasstitel
+
+geändert
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+§ 6 Abs. 1, lit. d)
+
+eingefügt
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+§ 10 Abs. 1
+
+geändert
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+§ 14
+
+bis
+
+eingefügt
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+§ 14ter
+
+eingefügt
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+§ 14a Abs. 2
+
+geändert
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+§ 49 Abs. 1
+
+geändert
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+Titel IX.
+
+geändert
+
+KB 14.01.2017
+
+20.12.2016
+
+01.01.2017
+
+§ 49a
+
+eingefügt
+
+KB 14.01.2017
+
+06.12.2022
+
+01.01.2023
+
+§ 1 Abs. 1
+
+geändert
+
+KB 17.12.2022
+
+06.12.2022
+
+01.01.2023
+
+§ 24 Abs. 1
+
+geändert
+
+KB 17.12.2022
+
+06.12.2022
+
+01.01.2023
+
+§ 24 Abs. 2
+
+geändert
+
+KB 17.12.2022
+
+06.12.2022
+
+01.01.2023
+
+§ 28 Abs. 1
+
+geändert
+
+KB 17.12.2022
+
+06.12.2022
+
+01.01.2023
+
+§ 31 Abs. 1
+
+geändert
+
+KB 17.12.2022
+
+11
+
+162.200
+
+Arbeitszeitverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+06.07.2004
+
+01.01.2005
+
+Erstfassung
+
+KB 10.07.2004
+
+Erlasstitel
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 1 Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+KB 17.12.2022
+
+§ 6 Abs. 1, lit. d)
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+KB 14.01.2017
+
+§ 10 Abs. 1
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 14
+
+22.05.2012
+
+01.01.2012
+
+totalrevidiert
+
+-
+
+§ 14
+
+bis
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+KB 14.01.2017
+
+§ 14ter
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+KB 14.01.2017
+
+§ 14a
+
+11.05.2010
+
+20.05.2010
+
+eingefügt
+
+-
+
+§ 14a Abs. 2
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 18 Abs. 3
+
+11.05.2010
+
+20.05.2010
+
+geändert
+
+-
+
+§ 20
+
+24.06.2008
+
+01.01.2012
+
+aufgehoben
+
+-
+
+§ 24 Abs. 1
+
+08.01.2008
+
+01.01.2008
+
+geändert
+
+-
+
+§ 24 Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+KB 17.12.2022
+
+§ 24 Abs. 2
+
+11.05.2010
+
+20.05.2010
+
+geändert
+
+-
+
+§ 24 Abs. 2
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+KB 17.12.2022
+
+§ 26
+
+23.10.2007
+
+01.01.2008
+
+aufgehoben
+
+-
+
+§ 28
+
+08.01.2008
+
+01.01.2008
+
+Titel geändert
+
+-
+
+§ 28 Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+KB 17.12.2022
+
+§ 30
+
+11.05.2010
+
+20.05.2010
+
+Titel geändert
+
+-
+
+§ 31
+
+08.01.2008
+
+01.01.2008
+
+Titel geändert
+
+-
+
+§ 31 Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+KB 17.12.2022
+
+§ 39
+
+22.05.2012
+
+01.06.2012
+
+totalrevidiert
+
+-
+
+Titel 4.
+
+22.05.2012
+
+01.01.2012
+
+eingefügt
+
+-
+
+§ 39a
+
+22.05.2012
+
+01.01.2012
+
+eingefügt
+
+-
+
+§ 40 Abs. 1, lit. b)
+
+11.05.2010
+
+20.05.2010
+
+geändert
+
+-
+
+§ 44
+
+11.05.2010
+
+20.05.2010
+
+Titel geändert
+
+-
+
+§ 45
+
+11.05.2010
+
+20.05.2010
+
+Titel geändert
+
+-
+
+§ 45a
+
+11.05.2010
+
+20.05.2010
+
+eingefügt
+
+-
+
+§ 48 Abs. 2
+
+22.05.2012
+
+01.06.2012
+
+geändert
+
+-
+
+§ 49 Abs. 1
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+KB 14.01.2017
+
+Titel IX.
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+KB 14.01.2017
+
+§ 49a
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+KB 14.01.2017
+
+12
