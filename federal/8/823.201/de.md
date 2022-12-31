@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2003-232-20200401-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2003-232-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die in die Schweiz entsandten Arbeitnehmerinnen <br>und Arb
 
 (EntsV)
 
-vom 21. Mai 2003 (Stand am 1. April 2020)
+vom 21. Mai 2003 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat
 
@@ -168,7 +168,7 @@ Als Netto-Mindestlohn gilt der Mindestlohn nach Artikel 2 Absatz 1 Buchstabe a d
 
 <sup>1</sup>
 
-Der Erstunternehmer kann sich die Einhaltung der minimalen Lohnbedingungen gemäss Artikel 2 Absatz 1 Buchstabe a des Gesetzes durch den Subunternehmer insbesondere anhand der folgenden Dokumente darlegen lassen:
+Der Erstunternehmer kann sich die Einhaltung der minimalen Lohn- und Arbeitsbedingungen gemäss Artikel 2 Absatz 1 des Gesetzes durch den Subunternehmer insbesondere anhand der folgenden Dokumente darlegen lassen:[^17]
 
 - a.
   die vom Subunternehmer und der Arbeitnehmerin oder dem Arbeitnehmer unterzeichnete Entsendebestätigung mit Angaben:
@@ -180,11 +180,8 @@ Der Erstunternehmer kann sich die Einhaltung der minimalen Lohnbedingungen gemä
   - 1. der Liste der Namen der Arbeitnehmerinnen und Arbeitnehmer, die für die Ausführung der Arbeiten vorgesehen sind, oder derjenigen, die zur Stammbelegschaft in der Schweiz gehören,
   - 2. der Angaben zur Einreihung in die Lohnklasse, zu den Mindestlöhnen und Arbeitszeiten gemäss dem anwendbaren allgemeinverbindlich erklärten Gesamtarbeitsvertrag,
   - 3. der schriftlichen Bestätigung der Arbeitnehmerinnen und Arbeitnehmer, dass sie die für ihre Lohnklasse vorgeschriebene minimale Entlöhnung erhalten;
-- c. die Bestätigung der paritätischen Vollzugsorgane von allgemeinverbindlich erklärten Gesamtarbeitsverträgen, dass der Subunternehmer auf Einhaltung der Lohn- und Arbeitsbedingungen kontrolliert wurde und keine Verstösse festgestellt wurden;
-- d.
-  der Eintrag des Subunternehmers in einem von den Arbeitgebern und den Arbeitnehmerinnen und Arbeitnehmern oder von einer Behörde geführten Register (Berufsregister), welcher:
-  - 1. aufgrund einer vorangehenden Kontrolle der Einhaltung der minimalen Lohn- und Arbeitsbedingungen erfolgt ist, und
-  - 2. bestätigt, dass kein Verfahren wegen Verstosses gegen die minimalen Lohn- und Arbeitsbedingungen läuft und keine solchen Verstösse vorliegen.
+- c.[^18] eine Bescheinigung der paritätischen Vollzugsorgane von allgemeinverbindlich erklärten Gesamtarbeitsverträgen, die Auskunft darüber gibt, ob der Subunternehmer kontrolliert wurde und ob er die Lohn- und Arbeitsbedingungen gemäss Artikel 2 Absatz 1 des Gesetzes einhält;
+- d.[^19] der Eintrag des Subunternehmers in einem von den Arbeitgebern und den Arbeitnehmerinnen und Arbeitnehmern oder von einer Behörde geführten Register, der Auskunft darüber gibt, ob der Subunternehmer kontrolliert wurde und ob er die Lohn- und Arbeitsbedingungen gemäss Artikel 2 Absatz 1 des Gesetzes einhält.
 
 <sup>2</sup>
 
@@ -218,19 +215,19 @@ Zur Sorgfaltspflicht des Erstunternehmers gehören auch die vertraglichen und or
 
 # 2. Kapitel: Finanzierung der paritätischen Kommissionen
 
-###### Art. 8d[^17] Kontroll- und Vollzugskostenbeiträge
+###### Art. 8d[^20] Kontroll- und Vollzugskostenbeiträge
 
 Ausländische Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die Schweiz entsenden, schulden die Beiträge an die Kontroll- und Vollzugskosten, die ein allgemeinverbindlich erklärter Gesamtarbeitsvertrag (GAV) Arbeitgebern und Arbeitnehmern auferlegt. Sie müssen gegenüber den durch den GAV eingesetzten paritätischen Organen für die Arbeitgeber- und die Arbeitnehmerbeiträge aufkommen.
 
-###### Art. 9 Entschädigung der Sozialpartner[^18]
+###### Art. 9 Entschädigung der Sozialpartner[^21]
 
-<sup>1</sup> Die Sozialpartner, die Vertragspartei eines allgemeinverbindlich erklärten GAV sind, haben Anspruch auf eine Entschädigung der Kosten, die ihnen aus dem Vollzug des Gesetzes zusätzlich zum üblichen Vollzug des GAV entstehen.[^19]
+<sup>1</sup> Die Sozialpartner, die Vertragspartei eines allgemeinverbindlich erklärten GAV sind, haben Anspruch auf eine Entschädigung der Kosten, die ihnen aus dem Vollzug des Gesetzes zusätzlich zum üblichen Vollzug des GAV entstehen.[^22]
 
-<sup>1bis</sup> Sie haben Anspruch auf Entschädigung der nicht gedeckten Kosten, die ihnen beim Vollzug des GAV aus den Kontrollen von meldepflichtigen Stellenantritten nach Artikel 9 Absatz 1<sup>bis</sup> der Verordnung vom 22. Mai 2002[^20] über die Einführung des freien Personenverkehrs entstehen.[^21]
+<sup>1bis</sup> Sie haben Anspruch auf Entschädigung der nicht gedeckten Kosten, die ihnen beim Vollzug des GAV aus den Kontrollen von meldepflichtigen Stellenantritten nach Artikel 9 Absatz 1<sup>bis</sup> der Verordnung vom 22. Mai 2002[^23] über die Einführung des freien Personenverkehrs entstehen.[^24]
 
-<sup>2</sup> Im Falle einer Allgemeinverbindlicherklärung des Bundes kommt der Bund für die Entschädigungen nach den Absätzen 1 und 1<sup>bis</sup> auf; im Falle einer kantonalen Allgemeinverbindlicherklärung kommt derjenige Kanton für die Entschädigungen auf, der den entsprechenden Beschluss getroffen hat.[^22]
+<sup>2</sup> Im Falle einer Allgemeinverbindlicherklärung des Bundes kommt der Bund für die Entschädigungen nach den Absätzen 1 und 1<sup>bis</sup> auf; im Falle einer kantonalen Allgemeinverbindlicherklärung kommt derjenige Kanton für die Entschädigungen auf, der den entsprechenden Beschluss getroffen hat.[^25]
 
-<sup>3</sup> Höhe und Modalitäten der Entschädigungsansprüche nach den Absätzen 1 und 1<sup>bis</sup> werden von der Direktion für Arbeit des Staatssekretariates für Wirtschaft (SECO) beziehungsweise von der durch den Kanton bezeichneten Behörde festgelegt. Grundlage für die Entschädigung bilden die Kosten für diese Vollzugsaufgaben. Die Behörden können mit den Sozialpartnern Leistungsvereinbarungen abschliessen. Die Artikel 16*b* Absätze 2 und 3 und 16*c* Buchstaben c–h gelten sinngemäss.[^23]
+<sup>3</sup> Höhe und Modalitäten der Entschädigungsansprüche nach den Absätzen 1 und 1<sup>bis</sup> werden von der Direktion für Arbeit des Staatssekretariates für Wirtschaft (SECO) beziehungsweise von der durch den Kanton bezeichneten Behörde festgelegt. Grundlage für die Entschädigung bilden die Kosten für diese Vollzugsaufgaben. Die Behörden können mit den Sozialpartnern Leistungsvereinbarungen abschliessen. Die Artikel 16*b* Absätze 2 und 3 und 16*c* Buchstaben c–h gelten sinngemäss.[^26]
 
 # 3. Kapitel: Tripartite Kommissionen
 
@@ -238,7 +235,7 @@ Ausländische Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die Schweiz
 
 ###### Art. 10 Wahl
 
-Bund und Kantone bestimmen die Vertreter oder Vertreterinnen der Sozialpartner in den tripartiten Kommissionen aus dem Kreis der Personen, die von den repräsentativen Arbeitgeber- und Arbeitnehmerorganisationen vorgeschlagen werden, soweit diese von ihrem Vorschlagsrecht Gebrauch gemacht haben (Art. 360*b* Abs. 2 OR[^24]).
+Bund und Kantone bestimmen die Vertreter oder Vertreterinnen der Sozialpartner in den tripartiten Kommissionen aus dem Kreis der Personen, die von den repräsentativen Arbeitgeber- und Arbeitnehmerorganisationen vorgeschlagen werden, soweit diese von ihrem Vorschlagsrecht Gebrauch gemacht haben (Art. 360*b* Abs. 2 OR[^27]).
 
 ###### Art. 11 Aufgaben der tripartiten Kommissionen
 
@@ -248,7 +245,7 @@ Die tripartiten Kommissionen haben mindestens die folgenden Aufgaben wahrzunehme
 
 - a. Sie beurteilen die vorhandenen Unterlagen, Informationen und Statistiken über Löhne und Arbeitszeiten;
 - b. Sie wirken bei der Feststellung der orts‑, berufs- und branchenüblichen Löhne mit; dazu gehört das Einholen der nötigen Informationen und Unterlagen beim Bund und Kanton;
-- c. Sie beobachten den Arbeitsmarkt und stellen Missbräuche im Sinne von Artikel 360*a* Absatz 1 und 360*b* Absatz 3 des OR[^25] sowie von Artikel 1*a* des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^26] fest;
+- c. Sie beobachten den Arbeitsmarkt und stellen Missbräuche im Sinne von Artikel 360*a* Absatz 1 und 360*b* Absatz 3 des OR[^28] sowie von Artikel 1*a* des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^29] fest;
 - d. Sie klären Einzelfälle ab und führen das Verständigungsverfahren gemäss Artikel 360*b* Absatz 3 des OR durch;
 - e. Sie stellen Antrag an Kanton oder Bund zum Erlass von Normalarbeitsverträgen und zur Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sowie zur Aufhebung und Änderung entsprechender Erlasse;
 - f. Sie kontrollieren die Einhaltung der durch Normalarbeitsverträge erlassenen Mindestlöhne gemäss Artikel 7 Absatz 1 Buchstabe b des Gesetzes;
@@ -293,13 +290,13 @@ Die tripartite Kommission kann Experten beiziehen. Sie kann zur Abklärung von b
 
 <sup>1</sup> Der Bundesrat wählt zu Beginn jeder Legislaturperiode die Mitglieder der tripartiten Kommission des Bundes.
 
-<sup>2</sup> Die tripartite Kommission des Bundes besteht aus 18 Mitgliedern, wovon sechs die Arbeitnehmerverbände vertreten, sechs die Arbeitgeberverbände, drei den Bund und drei die Kantone.[^27]
+<sup>2</sup> Die tripartite Kommission des Bundes besteht aus 18 Mitgliedern, wovon sechs die Arbeitnehmerverbände vertreten, sechs die Arbeitgeberverbände, drei den Bund und drei die Kantone.[^30]
 
-<sup>3</sup> Die Vertretung des Bundes setzt sich zusammen aus einer Person des Staatssekretariates für Migration[^28] und zwei Personen der Direktion für Arbeit des SECO.[^29]
+<sup>3</sup> Die Vertretung des Bundes setzt sich zusammen aus einer Person des Staatssekretariates für Migration[^31] und zwei Personen der Direktion für Arbeit des SECO.[^32]
 
-<sup>4</sup> Die tripartite Kommission des Bundes wird von einem Mitglied der Direktion für Arbeit des SECO geleitet. Die Direktion für Arbeit führt auch das Sekretariat. Im Übrigen konstituiert sich die Kommission selbst. Sie erlässt ein Reglement, das die Details ihrer Organisation und namentlich ihre Kompetenzen sowie diejenigen der Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement muss vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^30] genehmigt werden.[^31]
+<sup>4</sup> Die tripartite Kommission des Bundes wird von einem Mitglied der Direktion für Arbeit des SECO geleitet. Die Direktion für Arbeit führt auch das Sekretariat. Im Übrigen konstituiert sich die Kommission selbst. Sie erlässt ein Reglement, das die Details ihrer Organisation und namentlich ihre Kompetenzen sowie diejenigen der Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement muss vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^33] genehmigt werden.[^34]
 
-## 4. Abschnitt:[^32] Inspektorinnen und Inspektoren
+## 4. Abschnitt:[^35] Inspektorinnen und Inspektoren
 
 ###### Art. 16a Umfang der Inspektionstätigkeit
 
@@ -310,7 +307,7 @@ Bei der Festlegung des Umfangs der Inspektionstätigkeit nach Artikel 7*a* des G
 - c. die Branchen, die auf dem kantonalen Arbeitsmarkt vertreten sind, und die allfällige Unterstellung dieser Branchen unter einen allgemeinverbindlich erklärten GAV;
 - d. die geografische Verteilung der Unternehmen;
 - e. grenzüberschreitende Beziehungen;
-- f. die mit dem Ziel eines gemeinsamen Vollzuges des Gesetzes bestehende Zusammenarbeit zwischen dem Kanton und den Sozialpartnern sowie Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360*b* Absatz 3 OR[^33];
+- f. die mit dem Ziel eines gemeinsamen Vollzuges des Gesetzes bestehende Zusammenarbeit zwischen dem Kanton und den Sozialpartnern sowie Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360*b* Absatz 3 OR[^36];
 - g. die im Kanton bestehende Zusammenarbeit zwischen verschiedenen Amtsstellen.
 
 ###### Art. 16b Leistungsvereinbarung
@@ -352,9 +349,9 @@ Die Inspektionstätigkeit umfasst folgende Aufgaben:
 
 <sup>2</sup> Absatz 1 ist auch anwendbar, wenn eine Zusammenarbeit zwischen den kantonalen Behörden und den Sozialpartnern festgelegt wurde.
 
-## 5. Abschnitt:[^34] Anzahl Kontrollen
+## 5. Abschnitt:[^37] Anzahl Kontrollen
 
-###### Art. 16e[^35]
+###### Art. 16e[^38]
 
 Die mit dem Vollzug von Gesamtarbeitsverträgen betrauten paritätischen Organe und die mit der Inspektionstätigkeit nach Artikel 7*a* des Gesetzes beauftragten tripartiten Kommissionen müssen insgesamt 35 000 Kontrollen pro Jahr durchführen. Die Anzahl der zu entschädigenden Kontrollen wird in den Leistungsvereinbarungen nach Artikel 9 Absatz 3 dieser Verordnung und Artikel 7*a* Absatz 3 des Gesetzes festgelegt.
 
@@ -364,9 +361,9 @@ Die mit dem Vollzug von Gesamtarbeitsverträgen betrauten paritätischen Organe 
 
 <sup>1</sup> Die zuständige Bundesbehörde nach den Artikeln 9 Absatz 3 und 14 des Gesetzes ist die Direktion für Arbeit des SECO.
 
-<sup>2</sup> Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem Vollzug durch die tripartite Kommission im Sinne von Artikel 360*b* Absatz 5 des OR[^36] ergeben, ist das WBF.[^37]
+<sup>2</sup> Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem Vollzug durch die tripartite Kommission im Sinne von Artikel 360*b* Absatz 5 des OR[^39] ergeben, ist das WBF.[^40]
 
-###### Art. 17a[^38] Liste der sanktionierten Arbeitgeber
+###### Art. 17a[^41] Liste der sanktionierten Arbeitgeber
 
 <sup>1</sup>
 
@@ -383,7 +380,7 @@ Das Staatsekretariat für Wirtschaft macht in einem Abrufverfahren eine Liste de
 
 ###### Art. 18
 
-…[^39]
+…[^42]
 
 ## 2. Abschnitt: Inkrafttreten
 
@@ -406,31 +403,34 @@ Anhang
 [^9]: Eingefügt durch Ziff. I der V vom 16. April 2013, in Kraft seit 15. Mai 2013 (AS 2013 1259).
 [^10]: SR 142.513
 [^11]: Eingefügt durch Ziff. II der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 883).
-[^12]: [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3,2003 1380 Art. 18 Ziff. 1,2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]. Siehe heute die V vom 12. April 2006 über das Zentrale Migrationsinformationssystem (SR 142.513).
+[^12]: [AS 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 Art. 35 Ziff. 3;2003 1380 Art. 18 Ziff. 1;2004 1569 Ziff. II 3, 4813 Anhang Ziff. 4; 2005 1321. AS 2006 1945 Art. 23]. Siehe heute die V vom 12. April 2006 über das Zentrale Migrationsinformationssystem (SR 142.513).
 [^13]: SR 142.513
 [^14]: Eingefügt durch Anhang 3 Ziff. 11 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
 [^15]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 15. Juli 2013 (AS 2013 2123).
 [^16]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 15. Juli 2013 (AS 2013 2123).
-[^17]: Ursprünglich Art. 8a. Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
-[^18]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
-[^19]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
-[^20]: SR 142.203
-[^21]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^22]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^23]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^24]: SR 220
-[^25]: SR 220
-[^26]: SR 221.215.311
-[^27]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^28]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
-[^29]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^31]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^32]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
-[^33]: SR 220
+[^17]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 779).
+[^18]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 779).
+[^19]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 779).
+[^20]: Ursprünglich Art. 8a. Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
+[^21]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
+[^22]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
+[^23]: SR 142.203
+[^24]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^25]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^26]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^27]: SR 220
+[^28]: SR 220
+[^29]: SR 221.215.311
+[^30]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
+[^32]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^33]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^34]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^35]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5015).
+[^35]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
 [^36]: SR 220
-[^37]: Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^38]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
-[^39]: Die Änderungen können unter AS 2003 1380 konsultiert werden.
+[^37]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^38]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5015).
+[^39]: SR 220
+[^40]: Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^41]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
+[^42]: Die Änderungen können unter AS 2003 1380 konsultiert werden.
