@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/684"
 title: "Ordinanza del 6 novembre 2019 sulla riscossione di emolumenti e tasse di vigilanza da parte del controllo dei metalli preziosi (OEm-CMP)"
 short: "OEm-CMP"
 lang: "it"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/684/20200121/it/xml/fedlex-data-admin-ch-eli-cc-2019-684-20200121-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/684/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2019-684-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
 941.319
 
-Ordinanza<br>sugli emolumenti per il controllo dei metalli preziosi
+Ordinanza <br>sulla riscossione di emolumenti e tasse di vigilanza da parte del controllo dei metalli preziosi
 
-(OEm-CMP)
+(OEm-CMP)[^1]
 
-del 6 novembre 2019 (Stato 21 gennaio 2020)
+del 6 novembre 2019 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 18 capoverso 1, 19, 34 capoverso 2 e 37 capoverso 3 della legge <br>del 20 giugno 1933[^1] sul controllo dei metalli preziosi (LCMP);<br>visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione (LOGA),
+visti gli articoli 18 capoverso 1, 19, 34 capoverso 2, 36 capoverso 3 e 37 capoverso 3 della legge del 20 giugno 1933[^2] sul controllo dei metalli preziosi (LCMP);**<br>**visto l’articolo 46*a* della legge del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione,[^4]
 
 ordina:
 
@@ -28,27 +28,36 @@ ordina:
 
 ###### Art. 1 Oggetto
 
-La presente ordinanza disciplina gli emolumenti per il controllo dei metalli preziosi, in particolare:
+La presente ordinanza disciplina gli emolumenti e le tasse di vigilanza per il controllo dei metalli preziosi, in particolare:[^5]
 
 - a. gli emolumenti per le prestazioni di servizi e le decisioni dell’Ufficio centrale di controllo dei metalli preziosi (Ufficio centrale), degli uffici di controllo federali e cantonali;
 - b. gli emolumenti per la determinazione del titolo da parte di saggiatori del commercio di cui all’articolo 41 LCMP;
-- c. le indennità per le prestazioni dell’Ufficio centrale.
+- c. le indennità per le prestazioni dell’Ufficio centrale;
+- d.[^6] le tasse di vigilanza per i costi che non sono coperti dagli emolumenti per la sorveglianza dell’acquisto a titolo professionale di materie da fondere ai sensi dell’articolo 36 capoverso 2 lettera e LCMP e per la vigilanza ai sensi dell’articolo 42<sup>ter</sup> LCMP.
 
-###### Art. 2 Assoggettamento
+###### Art. 2[^7] Assoggettamento
 
-Chiunque solleciti una prestazione di servizi o una decisione di cui all’articolo 1 lettera a deve pagare un emolumento.
+<sup>1</sup>
+
+Deve pagare un emolumento chiunque:
+
+- a. occasiona una decisione di cui all’articolo 1 lettera a;
+- b. ricorre a una prestazione di servizi di cui all’articolo 1 lettera a;
+- c. occasiona una procedura di vigilanza che si conclude senza una decisione o che viene archiviata.
+
+<sup>2</sup> Le autorità federali, cantonali e comunali non devono pagare emolumenti per le prestazioni fornite dal controllo dei metalli preziosi nell’ambito dell’assistenza amministrativa e giudiziaria.
 
 ###### Art. 3 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^3] sugli emolumenti (OgeEm).
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^8] sugli emolumenti (OgeEm).
 
-###### Art. 4 Aliquote degli emolumenti
+###### Art. 4 Calcolo[^9]
 
-<sup>1</sup> Per il calcolo degli emolumenti si applicano le aliquote di cui all’allegato.
+<sup>1</sup> Per il calcolo degli emolumenti e delle tasse di vigilanza si applicano le aliquote di cui all’allegato.[^10]
 
 <sup>2</sup> Per le prestazioni di servizi e le decisioni per le quali non è fissata alcuna aliquota nell’allegato, l’emolumento è calcolato in funzione del tempo impiegato (art. 14).
 
-<sup>3</sup> Le aliquote degli emolumenti devono essere periodicamente adeguate alle prestazioni effettivamente fornite e allo sviluppo tecnico.
+<sup>3</sup> Le aliquote degli emolumenti e le tasse sono periodicamente adeguate alle prestazioni effettivamente fornite, ai costi sostenuti e allo sviluppo tecnico.[^11]
 
 # Sezione 2: Controllo e marchiatura ufficiali
 
@@ -76,7 +85,7 @@ Gli emolumenti per la marchiatura ufficiale svizzera di casse d’orologio e di 
 Per marchio semplice si intende:
 
 - a. il marchio ufficiale svizzero; oppure
-- b. il marchio internazionale secondo la Convenzione del 15 novembre 1972[^4] concernente il controllo e la punzonatura di lavori in metallo prezioso.
+- b. il marchio internazionale secondo la Convenzione del 15 novembre 1972[^12] concernente il controllo e la punzonatura di lavori in metallo prezioso.
 
 <sup>3</sup> Per marchio doppio si intende il marchio ufficiale svizzero combinato con il marchio internazionale. Il marchio doppio è apposto in una sola operazione. L’emolumento per il marchio doppio viene applicato anche se i due marchi sono apposti separatamente e dal fabbricante stesso.
 
@@ -90,7 +99,7 @@ Per marchio semplice si intende:
 
 <sup>1</sup>
 
-Per la stipulazione di un contratto ai sensi dell’articolo 97 capoverso 2 e 117*a* capoverso 3 dell’ordinanza dell’8 maggio 1934[^5] sul controllo dei metalli preziosi (OCMP), le aliquote di cui all’allegato si applicano:
+Per la stipulazione di un contratto ai sensi dell’articolo 97 capoverso 2 e 117*a* capoverso 3 dell’ordinanza dell’8 maggio 1934[^13] sul controllo dei metalli preziosi (OCMP), le aliquote di cui all’allegato si applicano:
 
 - a. all’apertura del dossier e alla verifica della domanda;
 - b. agli audit eseguiti durante la durata del contratto ai sensi dell’articolo 97 OCMP o in vista del suo rinnovo;
@@ -136,10 +145,10 @@ Per la messa in forma analizzabile di materiali, soluzioni, sali e altre sostanz
 
 Altri emolumenti forfetari sono riscossi per:
 
-- a. le patenti e i permessi;
+- a.[^14] le patenti e le autorizzazioni;
 - b. la registrazione del marchio d’artefice;
 - c. l’ottenimento del diploma;
-- d. la sorveglianza continua dei saggiatori del commercio, dei fonditori e degli uffici di controllo cantonali;
+- d.[^15] la vigilanza continua sui saggiatori del commercio, sui fonditori, sugli acquirenti professionali di materie da fondere e sugli uffici di controllo cantonali;
 - e. i corsi per saggiatori di metalli preziosi che lavorano nell’industria o negli uffici di controllo cantonali;
 - f. le valutazioni della conformità di nuovi rivestimenti e materiali.
 
@@ -147,13 +156,74 @@ Altri emolumenti forfetari sono riscossi per:
 
 # Sezione 5: Emolumenti in funzione del tempo impiegato
 
-###### Art. 14
+###### Art. 14 Principio[^16]
 
 <sup>1</sup> Per le prestazioni di servizi, in particolare le perizie e le decisioni, per le quali non è fissata alcuna aliquota nell’allegato, è riscosso un emolumento compreso tra 90 e 135 franchi l’ora.
 
 <sup>2</sup> Nell’ambito del quadro tariffario previsto al capoverso 1, l’emolumento è fissato in funzione delle conoscenze professionali necessarie.
 
 <sup>3</sup> Le ore possono essere frazionate in quarti d’ora. Le frazioni di quarto d’ora contano come quarti d’ora interi.
+
+###### Art. 14a[^17] Emolumenti in relazione alla vigilanza sul commercio di metalli preziosi bancari
+
+<sup>1</sup> Gli emolumenti per le verifiche, le procedure di vigilanza e le decisioni in relazione alla vigilanza sul commercio di metalli preziosi bancari (art. 42<sup>ter</sup> LCMP) sono calcolati in funzione del tempo impiegato.
+
+<sup>2</sup> La tariffa oraria prevista per gli emolumenti di cui al capoverso 1 varia tra i 250 e i 350 franchi, a seconda delle conoscenze specifiche richieste e della funzione che la persona incaricata del disbrigo dell’affare ricopre in seno all’Ufficio centrale.
+
+# Sezione 5a:[^18] Tasse di vigilanza
+
+###### Art. 14b Principio, portata e base di calcolo
+
+<sup>1</sup> Gli acquirenti di materie da fondere di cui all’articolo 31*a* LCMP così come i saggiatori del commercio e le società del gruppo di cui all’articolo 42<sup>bis</sup> LCMP devono versare ogni anno una tassa di vigilanza all’Ufficio centrale.
+
+<sup>2</sup> Gli acquirenti di materie da fondere di cui all’articolo 31*a* LCMP versano la tassa sotto forma di importo forfetario per un periodo di quattro anni.
+
+<sup>3</sup> I saggiatori del commercio e le società del gruppo di cui all’articolo 42<sup>bis</sup> LCMP che dispongono di un’autorizzazione dell’Ufficio centrale per il commercio a titolo professionale di metalli preziosi bancari versano la tassa sotto forma di tassa di base e tassa complementare variabile.
+
+<sup>4</sup> La tassa complementare copre i costi che non sono coperti dalla tassa di base.
+
+###### Art. 14c Tassa di base
+
+Alla tassa di base secondo l’articolo 14*b*capoverso 3 si applica la tariffa di cui all’allegato.
+
+###### Art. 14d Tassa complementare
+
+L’importo che deve essere finanziato con la tassa complementare di cui all’articolo 14*b* capoverso 3 è coperto per un decimo dalla tassa complementare in funzione del totale di bilancio e per nove decimi dalla tassa complementare in funzione del ricavo lordo.
+
+###### Art. 14e Calcolo della tassa complementare
+
+<sup>1</sup>
+
+Per il calcolo della tassa complementare in funzione del totale di bilancio e del ricavo lordo è determinante il conto economico dell’assoggettato secondo l’articolo 959*b* del Codice delle obbligazioni[^19], così come riportato dal conto annuale approvato dell’anno che precede l’anno di assoggettamento. Per l’ambito concernente il commercio di metalli preziosi possono essere dedotti:
+
+- a. la variazione delle scorte di prodotti finiti e in corso di fabbricazione e dei costi per il materiale, in caso di applicazione di un conto economico secondo il metodo del costo complessivo;
+- b. i costi di acquisto o di produzione dei prodotti venduti, in caso di applicazione di un conto economico secondo il metodo del costo del venduto.
+
+<sup>2</sup> Per il calcolo della tassa complementare in funzione del totale di bilancio e del ricavo lordo è determinante il risultato ottenuto alla chiusura dei conti dell’anno che precede l’anno di assoggettamento.
+
+<sup>3</sup> Il calcolo della tassa complementare in funzione del ricavo lordo si basa esclusivamente sul ricavo lordo dell’attività soggetta all’obbligo di autorizzazione secondo l’articolo 42<sup>bis</sup> LCMP.
+
+###### Art. 14f Inizio e fine dell’assoggettamento
+
+<sup>1</sup> L’assoggettamento inizia con il rilascio dell’autorizzazione e termina con la revoca dell’autorizzazione o della vigilanza.
+
+<sup>2</sup> Se l’assoggettamento non inizia o non termina contemporaneamente all’anno di assoggettamento, la tassa di base e la tassa complementare sono dovute *pro rata**temporis*.
+
+<sup>3</sup> Alla fine dell’assoggettamento, un diritto al rimborso in virtù del capoverso 2 sorge solo a partire da un importo di 1000 franchi.
+
+###### Art. 14g Riscossione delle tasse
+
+<sup>1</sup> L’Ufficio centrale riscuote le tasse di vigilanza dai titolari dell’autorizzazione secondo l’articolo 42<sup>bis</sup> LCMP in base alla sua contabilità analitica per l’anno che precede l’anno di assoggettamento.
+
+<sup>2</sup> Dopo la chiusura della sua contabilità analitica, l’Ufficio centrale emette una fattura per ogni assoggettato.
+
+###### Art. 14h Fatturazione, esigibilità, differimento e prescrizione
+
+<sup>1</sup> L’Ufficio centrale emette fatture per le tasse di vigilanza.
+
+<sup>2</sup> In caso di contestazione della fattura, l’assoggettato può chiedere una decisione impugnabile.
+
+<sup>3</sup> L’esigibilità, il differimento e la prescrizione sono retti per analogia dalle disposizioni dell’OgeEm[^20].
 
 # Sezione 6: Indennità per prestazioni dell’Ufficio centrale
 
@@ -169,11 +239,11 @@ Altri emolumenti forfetari sono riscossi per:
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza del 17 agosto 2005[^6] sulla tariffa del controllo dei metalli preziosi è abrogata.
+L’ordinanza del 17 agosto 2005[^21] sulla tariffa del controllo dei metalli preziosi è abrogata.
 
 ###### Art. 17 Modifica di un altro atto normativo
 
-...[^7]
+...[^22]
 
 ###### Art. 18 Entrata in vigore
 
@@ -186,7 +256,7 @@ Allegato
 |  | Fr. |
 |---|---|
 | 1.1 Materiale certificato | 1.30 |
-| 1.2 Materiale non certificato | 1.90 |
+| 1.2 Materiale non certificato | [tab]1.90 |
 
 # 2. Apposizione del marchio (art. 7)
 
@@ -194,13 +264,13 @@ Allegato
 |---|---|---|---|---|
 |  | Meccanicamente <br>Fr. | Laser <br><br>Fr. | Meccanicamente <br>Fr. | Laser <br><br>Fr. |
 | 2.1 Da parte dell’ufficio di controllo | 1.00 | 3.00 | 1.30 | 3.80 |
-| 2.2 Da parte del fabbricante | 0.80 | 0.80 | 1.10 | 1.10 |
+| 2.2 Da parte del fabbricante | [tab]0.80 | [tab]0.80 | [tab]1.10 | [tab]1.10 |
 
 # 3. Emolumento per la presa in carico (art. 8)
 
 |  | Fr. |
 |---|---|
-| Emolumento per serie con meno di dieci oggetti | 20.– |
+| [tab]Emolumento per serie con meno di dieci oggetti | [tab]20.– |
 
 # 4. Contratti nell’ambito della marchiatura ufficiale (art. 9 cpv. 1 e 4)
 
@@ -209,24 +279,24 @@ Allegato
 | 4.1 Emolumento unico per l’apertura del dossier | 500.– |
 | 4.2 Emolumento supplementare per l’esecuzione di un audit | 2000.– |
 | 4.3 Emolumento unico per audit supplementari ai sensi dell’articolo 117*a* OCMP | 250.– |
-| 4.4 Emolumento annuale per il riconoscimento di fornitori e laboratori di analisi per il materiale certificato | 2000.– |
+| 4.4 Emolumento annuale per il riconoscimento di fornitori e laboratori di analisi per il materiale certificato | [tab]2000.– |
 
 # 5. Determinazione del titolo su campioni (art. 10)
 
 |  | Oro<br>Fr. | Argento<br>Fr. | Platino<br>Fr. | Palladio<br>Fr. |
 |---|---|---|---|---|
 | 5.1 Emolumento per la determinazione del titolo con tempi d’analisi ridotti | 80.– | 55.– | 170.– | 170.– |
-| 5.2 Emolumento per la determinazione <br>del titolo | 105.– | 80.– | 210.– | 210.– |
+| 5.2 Emolumento per la determinazione <br>del titolo | [tab]105.– | [tab]80.– | [tab]210.– | [tab]210.– |
 
 # 6. Determinazione del titolo di prodotti della fusione (art. 11)
 
 |  | Oro<br>Fr. | Argento<br>Fr. | Platino<br>Fr. | Palladio<br>Fr. |
 |---|---|---|---|---|
-| 6.1 Emolumento per la determinazione del titolo | 105.– | 80.– | 210.– | 210.– |
+| 6.1 Emolumento per la determinazione del titolo | [tab]105.– | [tab]80.– | [tab]210.– | [tab]210.– |
 
 |  | Fr. |
 |---|---|
-| 6.2 Emolumento per la campionatura e la marchiatura di prodotti <br>della fusione | 50.– |
+| 6.2 Emolumento per la campionatura e la marchiatura di prodotti <br>della fusione | [tab] 50.– |
 
 # 7. Messa in forma analizzabile (art. 12)
 
@@ -235,7 +305,7 @@ Allegato
 | 7.1 Emolumento per la fusione assemblante al piombo (o un altro metallo) di materiale già setacciato | 300.– |
 | 7.2 Emolumento per soluzioni e sali puliti | 100.– |
 | 7.3 Emolumento per soluzioni e sali contaminati, normalmente destinati alla raffinazione o al recupero | 300.– |
-| 7.4 Emolumento per la disgregazione di materiali <br>non elencati nella presente tabella | 120.– |
+| 7.4 Emolumento per la disgregazione di materiali <br>non elencati nella presente tabella | [tab]120.– |
 
 # 8. Altri emolumenti forfetari (art. 13)
 
@@ -244,25 +314,50 @@ Allegato
 | 8.1 Rilascio o rinnovo della patente di fonditore con un marchio di fonditore | 1000.– |
 | 8.2 Emolumento unico per il rilascio di un marchio di fonditore supplementare | 200.– |
 | 8.3 Rilascio o rinnovo della patente individuale di fonditore con un marchio individuale di fonditore | 200.– |
-| 8.4 Emolumento unico per il rilascio del permesso di libero esercizio quale saggiatore del commercio | 1500.– |
+| 8.4 Emolumento unico per il rilascio dell’autorizzazione di esercitare la professione di saggiatore del commercio | 1500.– |
+| 8.4*a* Rilascio dell’autorizzazione per il commercio di metalli preziosi bancari[tab]1500.– [tab] | 2500.– |
+| 8.4*a* Rilascio dell’autorizzazione per il commercio di metalli preziosi bancari | [tab]1500.– |
 | 8.5 Registrazione o rinnovo di un marchio d’artefice individuale | 800.– |
 | 8.6 Registrazione o rinnovo di un marchio d’artefice collettivo |  |
 | 1. per marchio | 800.– |
 | 2. per partecipante | 200.– |
-| 8.7 Modifica e radiazione di patenti e permessi oppure di marchi di cui ai numeri 8.1–8.6 | –.– |
+| 8.6*a* Rilascio o rinnovo della patente di acquirente | 500.– |
+| 8.7 Modificazione e radiazione di patenti e autorizzazioni oppure di marchi di cui ai numeri 8.1–8.6*a* | –.– |
 | 8.8 Emolumento d’iscrizione all’esame di diploma federale di saggiatore giurato | 150.– |
 | 8.9 Rilascio del diploma federale di saggiatore giurato | 600.– |
-| 8.10 Emolumenti annuali per la sorveglianza continua: |  |
-| 1dei saggiatori del commercio, comprese eventualmente le attività in qualità di fonditori | 5000.– |
+| 8.10 Emolumenti annuali per la vigilanza continua dei: |  |
+| dei saggiatori del commercio, comprese eventualmente le attività in qualità di fonditori | 5000.– |
 | 2 dei fonditori | 1000.– |
 | 3 degli uffici di controllo cantonali | 5000.– |
 | 8.11 Emolumento per il corso per saggiatori di metalli preziosi che lavorano nell’industria o negli uffici di controllo cantonali, per persona e giornata di corso | 500.– |
-| 8.12 Le valutazioni della conformità di nuovi rivestimenti e materiali sono calcolate in funzione del dispendio effettivo. |  |
+| 8.12 Le valutazioni della conformità di nuovi rivestimenti e materiali sono calcolate in funzione del dispendio effettivo. | [tab] |
 
-[^1]: RS 941.31
-[^2]: RS 172.010
-[^3]: RS 172.041.1
-[^4]: RS 0.941.31
-[^5]: RS 941.311
-[^6]: [RU 2005 4317, 2010 2219 n. II]
-[^7]: La mod. possono essere consultate alla RU 2019 3771.
+# 9. Altre tasse forfetarie (art. 14a cpv. 2)
+
+|  | Fr. |
+|---|---|
+| 9.1 Tassa di vigilanza per gli acquirenti di materie da fondere di cui all’articolo 31*a* capoversi 2 e 3 LCMP (importo forfetario per quattro anni) | 2000.– |
+| 9.2 Tassa di base per i titolari dell’autorizzazione secondo l’articolo 42<sup>bis</sup> LCMP | 5000.– |
+
+[^1]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^2]: RS 941.31
+[^3]: RS 172.010
+[^4]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^5]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^6]: Introdotta dall’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^7]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^8]: RS 172.041.1
+[^9]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^10]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^11]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^12]: RS 0.941.31
+[^13]: RS 941.311
+[^14]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^15]: Nuovo testo giusta l’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^16]: Introdotto dall’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^17]: Introdotto dall’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^18]: Introdotta dall’all. n. 5 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^19]: RS 220
+[^20]: RS 172.041.1
+[^21]: [RU 2005 4317, 2010 2219 n. II]
+[^22]: La mod. possono essere consultate alla RU 2019 3771.

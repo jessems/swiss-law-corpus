@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/684"
 title: "Verordnung vom 6. November 2019 über die Erhebung von Gebühren und Aufsichtsabgaben durch die Edelmetallkontrolle (GebV-EMK)"
 short: "GebV-EMK"
 lang: "de"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/684/20200121/de/xml/fedlex-data-admin-ch-eli-cc-2019-684-20200121-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/684/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2019-684-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
 941.319
 
-Verordnung<br>über die Gebühren der Edelmetallkontrolle
+Verordnung<br>über die Erhebung von Gebühren und <br>Aufsichtsabgaben durch die Edelmetallkontrolle[^1]
 
 (GebV-EMK)
 
-vom 6. November 2019 (Stand am 21. Januar 2020)
+vom 6. November 2019 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 18 Absatz 1, 19, 34 Absatz 2 und 37 Absatz 3 <br>des Edelmetallkontrollgesetzes vom 20. Juni 1933[^1] (EMKG) <br>und Artikel 46*a*des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^2],
+gestützt auf die Artikel 18 Absatz 1, 19, 34 Absatz 2, 36 Absatz 3 und 37 Absatz 3 des Edelmetallkontrollgesetzes vom 20. Juni 1933[^2] (EMKG) <br>und Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3],[^4]
 
 verordnet:
 
@@ -28,27 +28,36 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-Diese Verordnung regelt die Gebühren der Edelmetallkontrolle, namentlich:
+Diese Verordnung regelt die Gebühren und die Aufsichtsabgaben der Edelmetallkontrolle, namentlich:[^5]
 
 - a. die Gebühren für Dienstleistungen und Verfügungen des Zentralamtes für Edelmetallkontrolle, der eidgenössischen Kontrollämter sowie der kantonalen Kontrollämter;
 - b. die Gebühren für Feingehaltsbestimmungen durch die Handelsprüfer nach Artikel 41 EMKG;
-- c. Abgeltungen für Leistungen des Zentralamtes.
+- c. Abgeltungen für Leistungen des Zentralamtes;
+- d.[^6] die Aufsichtsabgaben für Kosten, die nicht über die Gebühren für die Überwachung des gewerbsmässigen Ankaufs von Schmelzgut nach Artikel 36 Absatz 2 Buchstabe e EMKG sowie für die Aufsicht nach Artikel 42<sup>ter</sup> EMKG gedeckt sind.
 
-###### Art. 2 Gebührenpflicht
+###### Art. 2[^7] Gebührenpflicht
 
-Wer eine Dienstleistung oder eine Verfügung nach Artikel 1 Buchstabe a veranlasst, hat eine Gebühr zu bezahlen.
+<sup>1</sup>
+
+Eine Gebühr bezahlen muss, wer:
+
+- a. eine Verfügung nach Artikel 1 Buchstabe a veranlasst;
+- b. eine Dienstleistung nach Artikel 1 Buchstabe a beansprucht;
+- c. ein Aufsichtsverfahren veranlasst, das nicht mit einer Verfügung endet oder das eingestellt wird.
+
+<sup>2</sup> Bundes-, Kantons- und Gemeindebehörden müssen für Leistungen der Edelmetallkontrolle im Bereich der Amts- und Rechtshilfe keine Gebühren bezahlen.
 
 ###### Art. 3 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenordnung vom 8. September 2004[^3].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenordnung vom 8. September 2004[^8].
 
-###### Art. 4 Gebührenansätze
+###### Art. 4 Bemessung[^9]
 
-<sup>1</sup> Für die Gebührenbemessung gelten die Ansätze im Anhang.
+<sup>1</sup> Für die Bemessung der Gebühren und der Aufsichtsabgaben gelten die Ansätze im Anhang.[^10]
 
 <sup>2</sup> Für Dienstleistungen und Verfügungen, für die im Anhang kein Ansatz festgelegt ist, bemisst sich die Gebühr nach dem Zeitaufwand (Art. 14).
 
-<sup>3</sup> Die Höhe der Gebührenansätze ist periodisch an die tatsächlich erbrachten Leistungen sowie die technische Entwicklung anzupassen.
+<sup>3</sup> Die Höhe der Gebührenansätze und der Abgaben ist periodisch an die tatsächlich erbrachten Leistungen, die aufgewendeten Kosten sowie die technische Entwicklung anzupassen.[^11]
 
 # 2. Abschnitt: Amtliche Prüfung und Stempelung
 
@@ -76,7 +85,7 @@ Die Gebühren für die amtliche schweizerische Stempelung von Uhrgehäusen und a
 Als einfacher Stempel gilt:
 
 - a. der amtliche schweizerische Stempel; oder
-- b. der internationale Stempel nach dem Übereinkommen vom 15. November 1972[^4] betreffend die Prüfung und Bezeichnung von Edelmetallgegenständen.
+- b. der internationale Stempel nach dem Übereinkommen vom 15. November 1972[^12] betreffend die Prüfung und Bezeichnung von Edelmetallgegenständen.
 
 <sup>3</sup> Als Doppelstempel gilt der kombinierte schweizerisch-internationale Stempel. Der Doppelstempel wird als Einheit angebracht. Die Gebühr für den Doppelstempel wird auch dann verrechnet, wenn die Stempelung einzeln und durch den Hersteller selbst erfolgt.
 
@@ -90,7 +99,7 @@ Als einfacher Stempel gilt:
 
 <sup>1</sup>
 
-Für den Abschluss einer Vereinbarung gemäss Artikel 97 Absatz 2 und 117*a* Absatz 3 der Verordnung über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren vom 8. Mai 1934[^5] (EMKV) gelten die Gebührenansätze gemäss Anhang:
+Für den Abschluss einer Vereinbarung gemäss Artikel 97 Absatz 2 und 117*a* Absatz 3 der Verordnung über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren vom 8. Mai 1934[^13] (EMKV) gelten die Gebührenansätze gemäss Anhang:
 
 - a. für die Eröffnung des Dossiers und Überprüfung des Gesuchs;
 - b. für die durchgeführten Audits während der Dauer der Vereinbarung gemäss Artikel 97 EMKV oder für deren Erneuerung;
@@ -139,7 +148,7 @@ Weitere pauschal festgelegte Gebühren werden erhoben für:
 - a. Bewilligungen;
 - b. Registrierungen der Verantwortlichkeitsmarken;
 - c. Diplomierungen;
-- d. die laufende Aufsicht über Handelsprüfer, Schmelzer sowie die kantonalen Kontrollämter;
+- d.[^14] die laufende Aufsicht über Handelsprüfer, Schmelzer, gewerbsmässige Ankäufer von Schmelzgut sowie die kantonalen Kontrollämter;
 - e. Kurse für Edelmetallprüferinnen und -prüfer aus der Industrie oder der kantonalen Kontrollämter;
 - f. Konformitätsbewertungen von neuartigen Überzügen und Materialien.
 
@@ -147,13 +156,74 @@ Weitere pauschal festgelegte Gebühren werden erhoben für:
 
 # 5. Abschnitt: Gebühren nach Zeitaufwand
 
-###### Art. 14
+###### Art. 14 Grundsatz[^15]
 
 <sup>1</sup> Für Dienstleistungen, insbesondere Expertisen und Verfügungen für die im Anhang kein Ansatz festgelegt ist, wird eine Gebühr im Rahmen von 90–135 Franken pro Stunde erhoben.
 
 <sup>2</sup> Innerhalb des Gebührenrahmens nach Absatz 1 wird die Gebühr nach der erforderlichen Fachkenntnis festgelegt.
 
 <sup>3</sup> Die Stunden können in Viertelstunden aufgeteilt werden. Der Bruchteil einer Viertelstunde zählt als Viertelstunde.
+
+###### Art. 14a[^16] Gebühren im Zusammenhang mit der Aufsicht über den Handel mit Bankedelmetallen
+
+<sup>1</sup> Die Gebühren für Prüfungen, Aufsichtsverfahren und Verfügungen im Zusammenhang mit der Aufsicht über den Handel mit Bankedelmetallen (Art. 42<sup>ter</sup> EMKG) bemessen sich nach dem Zeitaufwand.
+
+<sup>2</sup> Der Stundenansatz für die Gebühren nach Absatz 1 beträgt je nach Sachkenntnis und Funktionsstufe der ausführenden Person innerhalb des Zentralamtes 250–350 Franken.
+
+# 5a. Abschnitt:[^17] Aufsichtsabgaben
+
+###### Art. 14b Grundsatz, Umfang und Bemessungsgrundlage
+
+<sup>1</sup> Ankäufer von Schmelzgut nach Artikel 31*a* EMKG, Handelsprüfer und Gruppengesellschaften nach Artikel 42<sup>bis</sup> EMKG müssen dem Zentralamt jährlich eine Aufsichtsabgabe entrichten.
+
+<sup>2</sup> Ankäufer von Schmelzgut nach Artikel 31*a* EMKG entrichtet die Abgabe in Form einer Pauschale für einen Zeitraum von vier Jahren.
+
+<sup>3</sup> Handelsprüfer und Gruppengesellschaften nach Artikel 42<sup>bis</sup> EMKG, die über eine Bewilligung des Zentralamtes zum gewerbsmässigen Handel von Bankedelmetallen verfügen, entrichten die Abgabe in Form einer fixen Grundabgabe und einer variablen Zusatzabgabe.
+
+<sup>4</sup> Die Zusatzabgabe deckt diejenigen Kosten, die nicht durch die Grundabgabe gedeckt sind.
+
+###### Art. 14c Grundabgabe
+
+Für die Grundabgabe nach Artikel 14*b*Absatz 3 gilt der Ansatz im Anhang.
+
+###### Art. 14d Zusatzabgabe
+
+Der Betrag, der über die Zusatzabgabe nach Artikel 14*b* Absatz 3 gedeckt werden muss, wird zu einem Zehntel über die Zusatzabgabe nach Bilanzsumme und zu neun Zehnteln über die Zusatzabgabe nach Bruttoertrag gedeckt.
+
+###### Art. 14e Berechnung der Zusatzabgabe
+
+<sup>1</sup>
+
+Für die Berechnung der Zusatzabgabe nach Bilanzsumme und Bruttoertrag ist die Erfolgsrechnung des Abgabepflichtigen nach Artikel 959*b* des Obligationenrechts[^18] massgebend, wie sie die genehmigte Jahresrechnung des dem Abgabejahr vorangehenden Jahres ausweist. In Abzug gebracht werden dürfen für den Handel mit Bankedelmetallen betreffenden Bereich:
+
+- a. bei Anwendung einer Erfolgsrechnung nach dem Gesamtkostenverfahren: die Bestandsänderungen an unfertigen und fertigen Erzeugnissen sowie den Materialaufwand;
+- b. bei Anwendung einer Erfolgsrechnung nach dem Umsatzkostenverfahren: die Kosten für Anschaffung oder Herstellung der verkauften Produkte.
+
+<sup>2</sup> Massgebend für die Berechnung der Zusatzabgabe nach Bilanzsumme und Bruttoertrag ist das Ergebnis des Rechnungsabschlusses des dem Abgabejahr vorangehenden Jahres.
+
+<sup>3</sup> Grundlage für die Berechnung der Zusatzabgabe nach Bruttoertrag ist ausschliesslich der Bruttoertrag der der Bewilligungspflicht nach Artikel 42<sup>bis</sup> EMKG unterstellten Geschäftstätigkeit.
+
+###### Art. 14f Beginn und Ende der Abgabepflicht
+
+<sup>1</sup> Die Abgabepflicht beginnt mit der Erteilung der Bewilligung und endet mit deren Entzug oder mit der Entlassung aus der Aufsicht.
+
+<sup>2</sup> Beginnt oder endet die Abgabepflicht nicht mit dem Abgabejahr, so ist die Grund- und Zusatzabgabe *pro rata temporis* geschuldet.
+
+<sup>3</sup> Ein Rückerstattungsanspruch gestützt auf Absatz 2 besteht bei der Beendigung der Abgabepflicht erst ab einem Betrag von 1000 Franken.
+
+###### Art. 14g Erhebung der Abgaben
+
+<sup>1</sup> Das Zentralamt erhebt die Aufsichtsabgaben von den Bewilligungsinhabern gemäss Artikel 42<sup>bis</sup> EMKG gestützt auf seine Kosten- und Leistungsrechnung für das dem Abgabejahr vorangegangene Jahr.
+
+<sup>2</sup> Das Zentralamt erstellt nach Abschluss seiner Kosten- und Leistungsrechnung für jeden Abgabepflichtigen eine Rechnung.
+
+###### Art. 14h Rechnungsstellung, Fälligkeit, Stundung und Verjährung
+
+<sup>1</sup> Das Zentralamt stellt für die Aufsichtsabgaben Rechnung.
+
+<sup>2</sup> Sind die Abgabepflichtigen mit der Schlussrechnung nicht einverstanden, so können sie eine anfechtbare Verfügung verlangen.
+
+<sup>3</sup> Fälligkeit, Stundung und Verjährung richten sich sinngemäss nach den Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^19].
 
 # 6. Abschnitt: Abgeltungen für Leistungen des Zentralamtes
 
@@ -169,11 +239,11 @@ Weitere pauschal festgelegte Gebühren werden erhoben für:
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. August 2005[^6] über die Gebühren für die Edelmetallkontrolle wird aufgehoben.
+Die Verordnung vom 17. August 2005[^20] über die Gebühren für die Edelmetallkontrolle wird aufgehoben.
 
 ###### Art. 17 Änderung bisherigen Rechts
 
-…[^7]
+…[^21]
 
 ###### Art. 18 Inkrafttreten
 
@@ -245,11 +315,13 @@ Anhang
 | 8.2 einmalige Gebühr für die Erteilung eines zusätzlichen Schmelzerzeichens | 200.– |
 | 8.3 Erteilung oder Erneuerung individuelle Schmelzbewilligung mit einem individuellen Schmelzerzeichen | 200.– |
 | 8.4 einmalige Gebühr für die Erteilung der Berufsausübungsbewilligung als Handelsprüfer | 1500.– |
+| 8.4*a* Erteilung einer Bewilligung für den Handel mit Bankedelmetallen | 2500.– |
 | 8.5 Registrierung oder Erneuerung einer individuellen Verantwortlichkeitsmarke | 800.– |
 | 8.6 Registrierung oder Erneuerung einer Kollektiv-Verantwortlichkeitsmarke: |  |
 | 1. je Marke und | 800.– |
 | 2. je Beteiligten | 200.– |
-| 8.7 Änderungen und Löschungen von Bewilligungen oder Marken gemäss Ziffern 8.1–8.6 | –.– |
+| 8.6*a* Erteilung oder Erneuerung einer Ankaufsbewilligung | 500.– |
+| 8.7 Änderungen und Löschungen von Bewilligungen oder Marken gemäss Ziffern 8.1–8.6*a* | –.– |
 | 8.8 Anmeldegebühr für die eidgenössische Diplomprüfung für beeidigte Edelmetallprüferinnen oder Edelmetallprüfer | 150.– |
 | 8.9 Erteilung des eidgenössischen Diploms für beeidigte Edelmetallprüferinnen oder Edelmetallprüfer | 600.– |
 | 8.10 Jährliche Gebühren für die laufende Aufsicht: |  |
@@ -259,10 +331,31 @@ Anhang
 | 8.11 Kursgebühr für Edelmetallprüferinnen und Edelmetallprüfer aus der Industrie oder einem kantonalen Kontrollamt, je Person und Kurstag | 500.– |
 | 8.12 Konformitätsbewertungen von neuartigen Überzügen und Materialien werden nach effektivem Aufwand verrechnet. |  |
 
-[^1]: SR 941.31
-[^2]: SR 172.010
-[^3]: SR 172.041.1
-[^4]: SR 0.941.31
-[^5]: SR 941.311
-[^6]: [AS 2005 4317, 2010 2219 Ziff. II]
-[^7]: Die Änderungen kann unter AS 2019 3771 konsultiert werden.
+# 9. Weitere pauschal festgelegte Abgaben (Art. 14a Abs. 2)
+
+|  | Fr. |
+|---|---|
+| 9.1 Aufsichtsabgabe für Ankäufer von Schmelzgut gemäss Artikel 31*a* Absätze 2 und 3 EMKG (Pauschalbetrag für vier Jahre) | 2000.– |
+| 9.2 Grundabgabe für Bewilligungsinhaber nach Artikel 42<sup>bis</sup> EMKG | 5000.– |
+
+[^1]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^2]: SR 941.31
+[^3]: SR 172.010
+[^4]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^5]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^6]: Eingefügt durch Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^7]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^8]: SR 172.041.1
+[^9]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^10]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^11]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^12]: SR 0.941.31
+[^13]: SR 941.311
+[^14]: Fassung gemäss Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^15]: Eingefügt durch Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^16]: Eingefügt durch Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^17]: Eingefügt durch Anhang Ziff. 5 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^18]: SR 220
+[^19]: SR 172.041.1
+[^20]: [AS 2005 4317; 2010 2219 Ziff. II]
+[^21]: Die Änderungen kann unter AS 2019 3771 konsultiert werden.
