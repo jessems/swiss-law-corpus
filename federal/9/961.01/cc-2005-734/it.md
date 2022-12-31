@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Legge federale del 17 dicembre 2004 sulla sorveglianza delle imprese di assicurazione (Legge sulla sorveglianza degli assicuratori, LSA)"
 short: "LSA"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2005-734-20200101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-734-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla sorveglianza delle imprese di assicurazione
 
 (Legge sulla sorveglianza degli assicuratori, LSA)
 
-del 17 dicembre 2004 (Stato 1° gennaio 2020)
+del 17 dicembre 2004 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -554,25 +554,25 @@ La revoca, da parte della FINMA, dell’autorizzazione d’esercizio a un’impr
 
 <sup>1</sup> Ove vi sia un timore fondato che un’impresa di assicurazione sia eccessivamente indebitata o abbia seri problemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è fallito, la FINMA le revoca l’autorizzazione, dichiara il fallimento e lo rende pubblico.
 
-<sup>2</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 della LF dell’11 apr. 1889 sulla esecuzione e sul fallimento, LEF[^41]), alla moratoria del diritto della società anonima (art. 725 e 725*a* del Codice delle obbligazioni[^42]) e all’avviso al giudice (art. 728*c* cpv. 3 del Codice delle obbligazioni) non si applicano all’impresa di assicurazione.
+<sup>2</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 della legge federale dell’11 aprile 1889[^41] sulla esecuzione e sul fallimento, LEF) e all’avviso al giudice (art. 716*a* cpv. 1 n. 8, 725*a* cpv. 3, 725*b*cpv. 3 e 728*c* cpv. 3 del Codice delle obbligazioni[^42]) non si applicano alle imprese d’assicurazione.[^43]
 
 <sup>3</sup> La FINMA nomina uno o più liquidatori del fallimento. Essi sottostanno alla sua vigilanza e su richiesta le fanno rapporto.
 
-###### Art. 54[^43] Effetti e svolgimento
+###### Art. 54[^44] Effetti e svolgimento
 
-<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^44].
+<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^45].
 
 <sup>2</sup> Fatte salve le disposizioni seguenti, il fallimento deve essere liquidato conformemente agli articoli 221–270 LEF.
 
 <sup>3</sup> La FINMA può prendere decisioni e disposizioni derogatorie.
 
-###### Art. 54a[^45] Crediti derivanti da contratti di assicurazione
+###### Art. 54a[^46] Crediti derivanti da contratti di assicurazione
 
 <sup>1</sup> I crediti di assicurati che possono essere constatati mediante i libri dell’impresa di assicurazione sono considerati insinuati.
 
 <sup>2</sup> Il ricavato della realizzazione del patrimonio vincolato serve in primo luogo a coprire i crediti derivanti dai contratti d’assicurazione garantiti in virtù dell’articolo 17. L’eccedenza è versata alla massa fallimentare.
 
-###### Art. 54b[^46] Assemblea dei creditori e comitato dei creditori
+###### Art. 54b[^47] Assemblea dei creditori e comitato dei creditori
 
 <sup>1</sup>
 
@@ -583,31 +583,31 @@ Il liquidatore del fallimento può proporre alla FINMA:
 
 <sup>2</sup> La FINMA non è vincolata alle proposte del liquidatore del fallimento.
 
-###### Art. 54c[^47] Ripartizione e chiusura della procedura
+###### Art. 54c[^48] Ripartizione e chiusura della procedura
 
-<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^48] non sono considerati.[^49]
+<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^49] non sono considerati.[^50]
 
-<sup>2</sup> La decisione di approvazione, lo stato di ripartizione e il conto finale sono depositati per 30 giorni per consultazione. L’avviso del deposito è pubblicato nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA; il deposito è notificato previamente a ciascun creditore con indicazione del suo riparto e ai proprietari.[^50]
+<sup>2</sup> La decisione di approvazione, lo stato di ripartizione e il conto finale sono depositati per 30 giorni per consultazione. L’avviso del deposito è pubblicato nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA; il deposito è notificato previamente a ciascun creditore con indicazione del suo riparto e ai proprietari.[^51]
 
 <sup>3</sup> La FINMA prende le disposizioni necessarie per chiudere la procedura. Rende pubblica la chiusura.
 
-###### Art. 54d[^51] Procedura estera di insolvenza
+###### Art. 54d[^52] Procedura estera di insolvenza
 
-Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^52] sulle banche si applicano per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di insolvenza, nonché al coordinamento con la procedura estera di insolvenza.
+Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^53] sulle banche si applicano per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di insolvenza, nonché al coordinamento con la procedura estera di insolvenza.
 
-###### Art. 54e[^53] Ricorso
+###### Art. 54e[^54] Ricorso
 
-<sup>1</sup> Nella procedura di fallimento i creditori e i proprietari di un’assicurazione o di una società importante del gruppo o del conglomerato possono interporre ricorso soltanto contro gli atti di realizzazione e contro l’approvazione dello stato di ripartizione e del conto finale. È escluso il ricorso secondo l’articolo 17 LEF[^54].
+<sup>1</sup> Nella procedura di fallimento i creditori e i proprietari di un’assicurazione o di una società importante del gruppo o del conglomerato possono interporre ricorso soltanto contro gli atti di realizzazione e contro l’approvazione dello stato di ripartizione e del conto finale. È escluso il ricorso secondo l’articolo 17 LEF[^55].
 
 <sup>2</sup> Il termine per interporre ricorso contro l’approvazione dello stato di ripartizione e del conto finale decorre dal giorno successivo al loro deposito.
 
 <sup>3</sup> I ricorsi nella procedura di fallimento non hanno effetto sospensivo. Su domanda, il giudice dell’istruzione può accordare l’effetto sospensivo.
 
-## Sezione 3: Disposizioni complementari in caso di fallimento di assicurazioni sulla vita[^55]
+## Sezione 3: Disposizioni complementari in caso di fallimento di assicurazioni sulla vita[^56]
 
 ###### Art. 55 Fallimento dell’impresa di assicurazione
 
-<sup>1</sup> In deroga all’articolo 37 capoverso 1 della legge federale del 2 aprile 1908[^56] sul contratto d’assicurazione, la dichiarazione di fallimento non estingue le assicurazioni sulla vita garantite dal patrimonio vincolato.
+<sup>1</sup> In deroga all’articolo 37 capoverso 1 della legge federale del 2 aprile 1908[^57] sul contratto d’assicurazione, la dichiarazione di fallimento non estingue le assicurazioni sulla vita garantite dal patrimonio vincolato.
 
 <sup>2</sup>
 
@@ -618,11 +618,11 @@ Per quanto concerne le assicurazioni di cui al capoverso 1, la FINMA può:
 
 <sup>3</sup> Durante la moratoria per il pagamento dei premi, il contratto d’assicurazione può essere annullato o trasformato in un’assicurazione liberata soltanto se lo stipulante ne fa richiesta scritta.
 
-###### Art. 56[^57] Liquidazione fallimentare del patrimonio vincolato
+###### Art. 56[^58] Liquidazione fallimentare del patrimonio vincolato
 
 <sup>1</sup> Se non adotta provvedimenti particolari, segnatamente se non è possibile trasferire il portafoglio secondo l’articolo 51 capoverso 2 lettera d, la FINMA ordina la realizzazione del patrimonio vincolato.
 
-<sup>2</sup> L’ordine di realizzazione estingue i contratti d’assicurazione. Gli stipulanti e gli aventi diritto possono quindi far valere le pretese derivanti dall’articolo 36 capoverso 3 della legge sul contratto d’assicurazione del 2 aprile 1908[^58], nonché le pretese sulle assicurazioni scadute e sulle quote di partecipazione agli utili accreditate.
+<sup>2</sup> L’ordine di realizzazione estingue i contratti d’assicurazione. Gli stipulanti e gli aventi diritto possono quindi far valere le pretese derivanti dall’articolo 36 capoverso 3 della legge sul contratto d’assicurazione del 2 aprile 1908[^59], nonché le pretese sulle assicurazioni scadute e sulle quote di partecipazione agli utili accreditate.
 
 ## Sezione 4: Provvedimenti conservativi supplementari applicabili alle imprese di assicurazione estere
 
@@ -632,7 +632,7 @@ Per le imprese estere, gli elementi del patrimonio vincolato e delle cauzioni so
 
 ###### Art. 58 Foro dell’esecuzione e realizzazione forzata
 
-<sup>1</sup> Per i crediti derivanti dai contratti d’assicurazione del portafoglio garantito in virtù della presente legge, un’impresa di assicurazione estera è escussa in via di realizzazione del pegno (art. 151 segg. LEF[^59]) nel luogo in cui si trova la sua succursale svizzera. Se la FINMA svincola un fondo per la realizzazione, l’esecuzione è proseguita nel luogo in cui si trova il fondo.
+<sup>1</sup> Per i crediti derivanti dai contratti d’assicurazione del portafoglio garantito in virtù della presente legge, un’impresa di assicurazione estera è escussa in via di realizzazione del pegno (art. 151 segg. LEF[^60]) nel luogo in cui si trova la sua succursale svizzera. Se la FINMA svincola un fondo per la realizzazione, l’esecuzione è proseguita nel luogo in cui si trova il fondo.
 
 <sup>2</sup> Se è presentata una domanda di realizzazione del pegno, l’ufficio delle esecuzioni ne informa la FINMA entro tre giorni.
 
@@ -662,11 +662,11 @@ Il piano di liquidazione contiene indicazioni circa:
 
 <sup>5</sup> L’impresa di assicurazione che ha soddisfatto gli obblighi derivanti dal diritto in materia di sorveglianza è liberata dalla sorveglianza e riottiene le cauzioni da essa depositate.
 
-###### Art. 61[^60] Revoca dell’autorizzazione
+###### Art. 61[^61] Revoca dell’autorizzazione
 
 <sup>1</sup> La FINMA può revocare l’autorizzazione a esercitare alcuni o tutti i rami assicurativi all’impresa di assicurazione che ha cessato l’attività da più di sei mesi.
 
-<sup>2</sup> La FINMA adotta, in caso di revoca dell’autorizzazione ai sensi della presente legge o dell’articolo 37 della legge del 22 giugno 2007[^61] sulla vigilanza dei mercati finanziari, tutti i provvedimenti necessari a tutelare gli interessi degli assicurati, segnatamente i provvedimenti di cui all’articolo 51.
+<sup>2</sup> La FINMA adotta, in caso di revoca dell’autorizzazione ai sensi della presente legge o dell’articolo 37 della legge del 22 giugno 2007[^62] sulla vigilanza dei mercati finanziari, tutti i provvedimenti necessari a tutelare gli interessi degli assicurati, segnatamente i provvedimenti di cui all’articolo 51.
 
 <sup>3</sup> L’impresa di assicurazione alla quale è stata revocata l’autorizzazione non può stipulare nuovi contratti di assicurazione; i contratti in vigore non possono essere prorogati e le coperture contrattuali non possono essere estese.
 
@@ -713,7 +713,7 @@ La FINMA può assoggettare alla sorveglianza di gruppi un gruppo assicurativo di
 
 La sorveglianza di gruppi secondo la presente sezione è esercitata a titolo complementare rispetto alla sorveglianza individuale di un’impresa di assicurazione.
 
-###### Art. 67[^62] Garanzia di un’attività irreprensibile
+###### Art. 67[^63] Garanzia di un’attività irreprensibile
 
 Gli articoli 14 e 22 si applicano per analogia al gruppo assicurativo e alle persone incaricate della direzione generale, della sorveglianza, del controllo e della gestione del gruppo assicurativo nonché alla gestione dei rischi del gruppo assicurativo.
 
@@ -727,17 +727,17 @@ La FINMA può emanare prescrizioni concernenti la vigilanza su processi interni 
 
 <sup>2</sup> La FINMA stabilisce i fondi propri necessari. Nel farlo, si fonda sui principi riconosciuti nel settore assicurativo a livello internazionale e tiene conto dell’importanza degli altri campi d’attività e dei relativi rischi.
 
-###### Art. 70[^63] Società di audit
+###### Art. 70[^64] Società di audit
 
-I gruppi assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^64] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^65] sui mercati finanziari. L’articolo 28 si applica per analogia.
+I gruppi assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^65] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^66] sui mercati finanziari. L’articolo 28 si applica per analogia.
 
 ###### Art. 71 Obbligo d’informare
 
 L’obbligo d’informare secondo l’articolo 47 incombe a tutte le imprese del gruppo assicurativo.
 
-###### Art. 71<sup>bis</sup>[^66] Fallimento
+###### Art. 71<sup>bis</sup>[^67] Fallimento
 
-<sup>1</sup> Gli articoli 53–54*e* della presente legge si applicano per analogia a una società del gruppo con sede in Svizzera che svolge funzioni importanti per l’attività soggetta ad autorizzazione e che non sottostà nel quadro della vigilanza sul singolo istituto alla competenza della FINMA in materia di fallimento (società del gruppo importante) ai sensi delle leggi sui mercati finanziari secondo l’articolo 1 della legge del 22 giugno 2007[^67] sulla vigilanza dei mercati finanziari (leggi sui mercati finanziari).
+<sup>1</sup> Gli articoli 53–54*e* della presente legge si applicano per analogia a una società del gruppo con sede in Svizzera che svolge funzioni importanti per l’attività soggetta ad autorizzazione e che non sottostà nel quadro della vigilanza sul singolo istituto alla competenza della FINMA in materia di fallimento (società del gruppo importante) ai sensi delle leggi sui mercati finanziari secondo l’articolo 1 della legge del 22 giugno 2007[^68] sulla vigilanza dei mercati finanziari (leggi sui mercati finanziari).
 
 <sup>2</sup> Il Consiglio federale disciplina i criteri di valutazione dell’importanza.
 
@@ -750,7 +750,7 @@ L’obbligo d’informare secondo l’articolo 47 incombe a tutte le imprese del
 Due o più imprese formano un conglomerato assicurativo se:
 
 - a. almeno una è un’impresa di assicurazione;
-- b.[^68] almeno una è una banca o una società di intermediazione mobiliare di notevole importanza economica;
+- b.[^69] almeno una è una banca o una società di intermediazione mobiliare di notevole importanza economica;
 - c. nel loro insieme operano prevalentemente nel settore assicurativo; e
 - d. costituiscono un’unità economica o sono altrimenti collegate tra di loro per influenza o controllo.
 
@@ -763,13 +763,13 @@ La FINMA può assoggettare alla sorveglianza di conglomerati un conglomerato ass
 - a. è effettivamente diretto a partire dalla Svizzera;
 - b. è effettivamente diretto a partire dall’estero, non essendovi tuttavia sottoposto a una sorveglianza di conglomerati equivalente.
 
-<sup>2</sup> Se altre autorità estere rivendicano nel contempo la sorveglianza integrale o parziale del conglomerato assicurativo, la FINMA, salvaguardando le sue competenze e tenendo conto di un’eventuale sorveglianza di gruppi, si accorda con tali autorità sulle competenze, le modalità e l’oggetto della sorveglianza. Prima di pronunciarsi, essa consulta le imprese del conglomerato assicurativo che hanno sede in Svizzera.[^69]
+<sup>2</sup> Se altre autorità estere rivendicano nel contempo la sorveglianza integrale o parziale del conglomerato assicurativo, la FINMA, salvaguardando le sue competenze e tenendo conto di un’eventuale sorveglianza di gruppi, si accorda con tali autorità sulle competenze, le modalità e l’oggetto della sorveglianza. Prima di pronunciarsi, essa consulta le imprese del conglomerato assicurativo che hanno sede in Svizzera.[^70]
 
 ###### Art. 74 Relazione con la sorveglianza individuale e di gruppi
 
 La sorveglianza di conglomerati secondo la presente sezione è esercitata a titolo complementare rispetto alla sorveglianza individuale e di gruppi assicurativi o finanziari da parte delle autorità di sorveglianza competenti nel caso specifico.
 
-###### Art. 75[^70] Garanzia di un’attività irreprensibile
+###### Art. 75[^71] Garanzia di un’attività irreprensibile
 
 Gli articoli 14 e 22 si applicano per analogia al conglomerato assicurativo e alle persone incaricate della direzione generale, della sorveglianza, del controllo e della gestione del conglomerato assicurativo nonché alla gestione dei rischi del conglomerato assicurativo.
 
@@ -783,15 +783,15 @@ La FINMA può emanare prescrizioni concernenti la vigilanza su processi interni 
 
 <sup>2</sup> La FINMA stabilisce i fondi propri necessari. Nel farlo, si fonda sui principi riconosciuti nel settore assicurativo e finanziario a livello internazionale e tiene conto dell’importanza di questi campi d’attività e dei relativi rischi.
 
-###### Art. 78[^71] Società di audit
+###### Art. 78[^72] Società di audit
 
-I conglomerati assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^72] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^73] sui mercati finanziari. L’articolo 28 si applica per analogia.
+I conglomerati assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^73] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^74] sui mercati finanziari. L’articolo 28 si applica per analogia.
 
 ###### Art. 79 Obbligo d’informare
 
 L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese del conglomerato assicurativo.
 
-###### Art. 79<sup>bis</sup>[^74] Fallimento
+###### Art. 79<sup>bis</sup>[^75] Fallimento
 
 <sup>1</sup> Gli articoli 53–54*e* si applicano per analogia alla società di un conglomerato con sede in Svizzera che svolge funzioni importanti per l’attività soggetta ad autorizzazione e che non sottostà alla competenza della FINMA in materia di fallimento (società del conglomerato importante) ai sensi delle leggi sui mercati finanziari.
 
@@ -801,13 +801,13 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 
 # Capitolo 7: Cooperazione e procedura
 
-###### Art. 80[^75]
+###### Art. 80[^76]
 
-###### Art. 81a 83[^76]
+###### Art. 81a 83[^77]
 
 ###### Art. 84 Procedura
 
-<sup>1</sup> Nel Foglio federale sono comunicate le decisioni prese sui tariffali concernenti contratti d’assicurazioni in corso. La comunicazione descrive sommariamente l’oggetto e il contenuto della decisione e, per gli assicurati, equivale a notificazione della decisione secondo l’articolo 36 della legge federale del 20 dicembre 1968[^77] sulla procedura amministrativa.
+<sup>1</sup> Nel Foglio federale sono comunicate le decisioni prese sui tariffali concernenti contratti d’assicurazioni in corso. La comunicazione descrive sommariamente l’oggetto e il contenuto della decisione e, per gli assicurati, equivale a notificazione della decisione secondo l’articolo 36 della legge federale del 20 dicembre 1968[^78] sulla procedura amministrativa.
 
 <sup>2</sup> I ricorsi devono essere presentati entro 30 giorni dalla comunicazione della decisione.
 
@@ -817,11 +817,11 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 
 <sup>1</sup> Il giudice decide le controversie di diritto privato che sorgono fra le imprese di assicurazione o fra queste e gli assicurati.
 
-<sup>2</sup> e <sup>3</sup> …[^78]
+<sup>2</sup> e <sup>3</sup> …[^79]
 
 # Capitolo 8: Disposizioni penali
 
-###### Art. 86[^79] Contravvenzioni
+###### Art. 86[^80] Contravvenzioni
 
 <sup>1</sup>
 
@@ -832,13 +832,13 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 - c. non presenta entro il termine legale il rapporto di gestione e il rapporto di sorveglianza di cui all’articolo 25;
 - d. non costituisce le riserve tecniche prescritte dal diritto di sorveglianza o approvate nel singolo caso;
 - e. viola uno degli obblighi di informare secondo l’articolo 45;
-- f. viola le disposizioni dell’articolo 79*c* capoverso 1 della legge federale del 19 dicembre 1958[^80] sulla circolazione stradale relative alla liquidazione dei sinistri nel settore dell’assicurazione di responsabilità civile per i veicoli a motore.
+- f. viola le disposizioni dell’articolo 79*c* capoverso 1 della legge federale del 19 dicembre 1958[^81] sulla circolazione stradale relative alla liquidazione dei sinistri nel settore dell’assicurazione di responsabilità civile per i veicoli a motore.
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 150 000 franchi.
 
-<sup>3</sup> …[^81]
+<sup>3</sup> …[^82]
 
-###### Art. 87[^82] Delitti
+###### Art. 87[^83] Delitti
 
 <sup>1</sup>
 
@@ -851,13 +851,13 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-<sup>3</sup> …[^83]
+<sup>3</sup> …[^84]
 
 # Capitolo 9: Disposizioni finali
 
 ###### Art. 88 Esecuzione
 
-<sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione della presente legge.[^84]
+<sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione della presente legge.[^85]
 
 <sup>2</sup> Prima di emanare prescrizioni, il Consiglio federale consulta le organizzazioni interessate.
 
@@ -891,7 +891,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:1° gennaio 2006[^85]
+Data dell’entrata in vigore:1° gennaio 2006[^86]
 
 Allegato
 
@@ -903,17 +903,17 @@ I
 
 Le seguenti leggi federali sono abrogate:
 
-- 1. legge del 4 febbraio 1919[^86] sulle cauzioni;
-- 2. legge federale del 25 giugno 1930[^87] sulla garanzia degli obblighi derivanti da assicurazioni sulla vita;
-- 3. legge del 23 giugno 1978[^88] sulla sorveglianza degli assicuratori;
-- 4. legge del 20 marzo 1992[^89] sull’assicurazione contro i danni;
-- 5. legge del 18 giugno 1993[^90] sull’assicurazione vita.
+- 1. legge del 4 febbraio 1919[^87] sulle cauzioni;
+- 2. legge federale del 25 giugno 1930[^88] sulla garanzia degli obblighi derivanti da assicurazioni sulla vita;
+- 3. legge del 23 giugno 1978[^89] sulla sorveglianza degli assicuratori;
+- 4. legge del 20 marzo 1992[^90] sull’assicurazione contro i danni;
+- 5. legge del 18 giugno 1993[^91] sull’assicurazione vita.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^91]
+…[^92]
 
 [^1]: RS 101
 [^2]: FF 2003 3233
@@ -957,52 +957,53 @@ Le leggi federali qui appresso sono modificate come segue:
 [^40]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
 [^41]: RS 281.1
 [^42]: RS 220
-[^43]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^44]: RS 281.1
-[^45]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^43]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^44]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^45]: RS 281.1
 [^46]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
 [^47]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^48]: RS 281.1
-[^49]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^48]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^49]: RS 281.1
 [^50]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^51]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^52]: RS 952.0
-[^53]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^54]: RS 281.1
-[^55]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^56]: RS 221.229.1
-[^57]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^58]: RS 221.229.1
-[^59]: RS 281.1
-[^60]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^61]: RS 956.1
-[^62]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^63]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^64]: RS 221.302
-[^65]: RS 956.1
-[^66]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^67]: RS 956.1
-[^68]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^69]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^70]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^71]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^72]: RS 221.302
-[^73]: RS 956.1
-[^74]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^75]: Abrogato dall’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^76]: Abrogati dall’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^77]: RS 172.021
-[^78]: Abrogati dall’all. 1 n. II 31 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^79]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^80]: RS 741.01
-[^81]: Abrogato dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^82]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^83]: Abrogato dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^84]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^85]: DF del 9 nov. 2005.
-[^86]: [CS 10 290; RU 1978 1836 art. 51 e all. n. 1, 1992 2363 all. n. 3, 1993 3209, 1995 1227 all. n. 18]
-[^87]: [CS 10 297; RU 1978 1836 all. n. 2; 1992 288 all. n. 67, 2363 all. n. 4; 1993 3211; 1995 1227 all. n. 19]
-[^88]: [RU 1978 1836; 1988 414; 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 n. I 12, 5679, 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12]
-[^89]: [RU 1992 2363, 1993 3247]
-[^90]: [RU 1993 3221, 2004 1677 all. n. 6]
-[^91]: Le mod. possono essere consultate alla RU 2005 5269.
+[^51]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^52]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^53]: RS 952.0
+[^54]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^55]: RS 281.1
+[^56]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^57]: RS 221.229.1
+[^58]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^59]: RS 221.229.1
+[^60]: RS 281.1
+[^61]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^62]: RS 956.1
+[^63]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^64]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^65]: RS 221.302
+[^66]: RS 956.1
+[^67]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^68]: RS 956.1
+[^69]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^70]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^71]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^72]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^73]: RS 221.302
+[^74]: RS 956.1
+[^75]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^76]: Abrogato dall’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^77]: Abrogati dall’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^78]: RS 172.021
+[^79]: Abrogati dall’all. 1 n. II 31 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^80]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^81]: RS 741.01
+[^82]: Abrogato dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^83]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^84]: Abrogato dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^85]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^86]: DF del 9 nov. 2005.
+[^87]: [CS 10 290; RU 1978 1836 art. 51 e all. n. 1, 1992 2363 all. n. 3, 1993 3209, 1995 1227 all. n. 18]
+[^88]: [CS 10 297; RU 1978 1836 all. n. 2; 1992 288 all. n. 67, 2363 all. n. 4; 1993 3211; 1995 1227 all. n. 19]
+[^89]: [RU 1978 1836; 1988 414; 1992 288 all. n. 66, 733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 n. I 12, 5679, 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12]
+[^90]: [RU 1992 2363, 1993 3247]
+[^91]: [RU 1993 3221, 2004 1677 all. n. 6]
+[^92]: Le mod. possono essere consultate alla RU 2005 5269.
