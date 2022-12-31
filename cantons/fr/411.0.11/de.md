@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2022-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/7573/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/8485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zum Gesetz über die obligatorische Schule
 
 (SchR)
 
-vom 19.04.2016 (Fassung in Kraft getreten am 01.08.2022)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,19 +33,19 @@ beschliesst:
 
 ## 1.1 Beginn der Schulpflicht, Schulort und Unentgeltlichkeit
 
-###### Art. 1 Beginn der Schulpflicht (Art. 6 Abs. 1 SchG)
+###### Art. 1 Beginn der Schulpflicht (Art. 6 Abs. 1 SchG[^1])
 
 <sup>1</sup> Die Gemeinden erstellen jährlich die Liste der auf ihrem Gebiet wohnhaften Kinder, welche die obligatorische Schule beginnen sollen, und benachrichtigen die betroffenen Eltern bis zum 31. Januar.
 
 <sup>2</sup> Die Schuldirektion stellt zu Schuljahresbeginn sicher, dass die Schulpflicht auf der Grundlage der von den Gemeinden gelieferten Informationen erfüllt wird.
 
-###### Art. 2 Ausnahme vom Schuleintrittsalter (Art. 6 Abs. 2 SchG)
+###### Art. 2 Ausnahme vom Schuleintrittsalter (Art. 6 Abs. 2 SchG[^2])
 
 <sup>1</sup> Die Eltern können bis zum 30. März ein schriftliches Gesuch an das Schulinspektorat richten, um das Schuleintrittsalter ihres Kindes aufzuschieben.
 
 <sup>2</sup> Das Schulinspektorat bespricht sich mit den Eltern, bevor es die Ausnahme schriftlich bewilligt; eine Kopie der Bewilligung geht an die Schuldirektion und an die Gemeinde, in der das Kind seinen Wohnsitz oder ständigen Aufenthalt hat.
 
-###### Art. 3 Änderung des Wohnorts oder der Unterrichtsform (Art. 5 Abs. 1 und Art. 13 SchG)
+###### Art. 3 Änderung des Wohnorts oder der Unterrichtsform (Art. 5 Abs. 1 und Art. 13 SchG[^3])
 
 <sup>1</sup> Wechselt eine Schülerin oder ein Schüler den Wohnsitz oder ständigen Aufenthaltsort, so benachrichtigen die Eltern unverzüglich die Gemeinde des neuen Wohnsitzes oder des neuen ständigen Aufenthaltsortes.
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>5</sup> Die Schuldirektion entscheidet über die Klassenzuteilung.
 
-###### Art. 4 Ständiger Aufenthaltsort (Art. 13 Abs. 1 SchG)
+###### Art. 4 Ständiger Aufenthaltsort (Art. 13 Abs. 1 SchG[^4])
 
 <sup>1</sup> Der ständige Aufenthaltsort eines Kindes, das nicht bei seinen Eltern wohnt, befindet sich in der Gemeinde, wo sich das Kind mindestens zwischen Montag und Freitag, tagsüber und in der Nacht, üblicherweise und dauerhaft aufhält.
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>4</sup> Im Falle der gemeinsamen elterlichen Sorge nach einer Trennung bestimmen die Eltern eine ihrer Wohnsitzgemeinden als Schulort des Kindes.
 
-###### Art. 5 Schulkreiswechsel (Art. 14 SchG) – Verfahren
+###### Art. 5 Schulkreiswechsel (Art. 14 SchG[^5]) – Verfahren
 
 <sup>1</sup> Das für den Wohnsitz oder ständigen Aufenthaltsort der Schülerin oder des Schülers zuständige Schulinspektorat entscheidet auf begründetes schriftliches Gesuch der Eltern, der Schuldirektion oder der Kinderschutzbehörde hin über einen Schulkreiswechsel. Geht das Gesuch nicht von den Eltern aus, so werden diese angehört.
 
@@ -79,19 +79,19 @@ beschliesst:
 
 <sup>5</sup> Bei jedem Entscheid über einen angeordneten Schulkreiswechsel berücksichtigt das Schulinspektorat die Durchführbarkeit und die Kosten des Schülertransports unter Berücksichtigung des Verhältnismässigkeitsprinzips.
 
-###### Art. 6 Schulkreiswechsel (Art. 14 SchG) – Kosten (Art. 15 und 16 SchG)
+###### Art. 6 Schulkreiswechsel (Art. 14 SchG[^6]) – Kosten (Art. 15 und 16 SchG[^7])
 
 <sup>1</sup> Die Höchstbeträge, die unter den Gemeinden sowie den Eltern verrechnet werden dürfen, werden per Verordnung festgelegt.
 
 ###### Art. 7 Wechsel des Schulhauses innerhalb eines Schulkreises
 
-<sup>1</sup> Das Schulinspektorat kann eine Schülerin oder einen Schüler ermächtigen oder verpflichten, ein anderes Schulhaus des gleichen Schulkreises im Sinne von Artikel 50 Abs. 3 des Schulgesetzes zu besuchen, wenn dies in ihrem oder seinem Interesse oder im Interesse der Schule liegt.
+<sup>1</sup> Das Schulinspektorat kann eine Schülerin oder einen Schüler ermächtigen oder verpflichten, ein anderes Schulhaus des gleichen Schulkreises im Sinne von Artikel 50 Abs. 3 des Schulgesetzes[^8] zu besuchen, wenn dies in ihrem oder seinem Interesse oder im Interesse der Schule liegt.
 
 <sup>2</sup> Artikel 5 gilt sinngemäss.
 
 <sup>3</sup> Im Entscheid wird vermerkt, welches Schulhaus die Schülerin oder den Schüler aufnehmen muss. Die Kosten und die Organisation eines allfälligen Schülertransports übernehmen die Eltern, ausser wenn der Wechsel des Schulhauses angeordnet wird. In diesem Fall übernimmt die Gemeinde oder übernehmen die Gemeinden des Schulkreises die Kosten und die Organisation des Schülertransports.
 
-###### Art. 8 Interkantonaler Schulbesuch (Art. 13 Abs. 2 SchG)
+###### Art. 8 Interkantonaler Schulbesuch (Art. 13 Abs. 2 SchG[^9])
 
 <sup>1</sup> In Übereinstimmung mit den interkantonalen Vereinbarungen kann die Direktion, wenn stichhaltige Gründe vorliegen, den Besuch einer ausserkantonalen Schule bewilligen und eine Kostengutsprache für die verlangten Schulgeldbeiträge leisten.
 
@@ -99,11 +99,11 @@ beschliesst:
 
 <sup>3</sup> Die Schulgeldbeiträge für Schülerinnen und Schüler mit zivilrechtlichem Wohnsitz ausserhalb des Kantons richten sich nach den Tarifen der interkantonalen Vereinbarungen. Sie können auf denjenigen Betrag reduziert werden, den der Wohnsitzkanton für die Aufnahme von Freiburger Schülerinnen und Schülern verlangt.
 
-<sup>4</sup> Die Direktion verteilt innerhalb des Kantons die bezahlten und eingenommenen Schulgeldbeiträge gemäss den Artikeln 67 und 72 des Schulgesetzes.
+<sup>4</sup> Die Direktion verteilt innerhalb des Kantons die bezahlten und eingenommenen Schulgeldbeiträge gemäss den Artikeln 67 und 72 des Schulgesetzes[^10].
 
 <sup>5</sup> Die Gemeinden dürfen bei den Eltern der ausserkantonalen Schülerinnen und Schüler neben den Kosten, die üblicherweise den Eltern des Schulkreises in Rechnung gestellt werden, keine weiteren Kosten erheben.
 
-###### Art. 9 Elternbeiträge (Art. 10 Abs. 3–6 SchG)
+###### Art. 9 Elternbeiträge (Art. 10 Abs. 3–6 SchG[^11])
 
 <sup>1</sup> …
 
@@ -111,7 +111,7 @@ beschliesst:
 
 <sup>3</sup> Die Höchstbeiträge, die den Eltern in Rechnung gestellt werden dürfen, werden per Verordnung festgelegt.
 
-## 1.2 Schülertransporte (Art. 17 SchG)
+## 1.2 Schülertransporte (Art. 17 SchG[^12])
 
 ###### Art. 10 Grundsatz
 
@@ -140,11 +140,11 @@ beschliesst:
 
 ###### Art. 15 Anerkennung – Zuständigkeit
 
-<sup>1</sup> Für die Anerkennung eines unentgeltlichen Schülertransports im Sinne von Artikel 17 des Schulgesetzes sind die Gemeinden zuständig.
+<sup>1</sup> Für die Anerkennung eines unentgeltlichen Schülertransports im Sinne von Artikel 17 des Schulgesetzes[^13] sind die Gemeinden zuständig.
 
 ###### Art. 16 Modalitäten der Unentgeltlichkeit
 
-<sup>1</sup> Ist ein Schülertransport anerkannt, so hat die Schülerin oder der Schüler Anspruch auf die Rückerstattung des Fahrpreises der öffentlichen Verkehrsmittel.
+<sup>1</sup> Ist ein Schülertransport anerkannt, so hat die Schülerin oder der Schüler Anspruch auf die Rückerstattung des Fahrpreises der öffentlichen Verkehrsmittel. Ausserdem sorgen die Gemeinden bei Schülerinnen und Schülern unter 7 Jahren für eine geeignete Begleitung im Bus.
 
 <sup>2</sup> Stehen auf der betreffenden Strecke keine ausreichenden öffentlichen Verkehrsmittel zur Verfügung, so erstreckt sich der Anspruch in der Regel auf einen Gruppentransport vom Zentrum der Ortschaft des Wohnsitzes oder des ständigen Aufenthaltsortes zur Schule oder alternativ auf eine Entschädigung für die Benützung eines privaten Fahrzeuges durch die Eltern.
 
@@ -154,7 +154,7 @@ beschliesst:
 
 <sup>1</sup> Ebenfalls unentgeltlich sind für Schülerinnen und Schüler die Transporte von einem Unterrichtsort zum anderen während der Unterrichtszeit, namentlich zum Unterricht in Turnen und Sport, gestalterischen Aktivitäten und Religion.
 
-<sup>2</sup> Die Unentgeltlichkeit erstreckt sich nicht auf freiwillige Aktivitäten nach Artikel 10 Abs. 4 des Schulgesetzes, auf kostenpflichtige Aktivitäten, die im Rahmen einer Projektwoche mit frei wählbaren Angeboten nach Artikel 10 Abs. 5 des Schulgesetzes angeboten werden, und auf die ausserschulische Betreuung.
+<sup>2</sup> Die Unentgeltlichkeit erstreckt sich nicht auf freiwillige Aktivitäten nach Artikel 10 Abs. 4 des Schulgesetzes[^14], auf kostenpflichtige Aktivitäten, die im Rahmen einer Projektwoche mit frei wählbaren Angeboten nach Artikel 10 Abs. 5 des Schulgesetzes[^15] angeboten werden, und auf die ausserschulische Betreuung.
 
 <sup>3</sup> Die Bestimmungen zur Förderung der Partnersprache sowie über die Unterstützungsmassnahmen bleiben vorbehalten.
 
@@ -168,7 +168,7 @@ beschliesst:
 
 ## 1.3 Schulische Strukturen, Angebote und Unterrichtsformen
 
-###### Art. 19 Schulmediation und Schulsozialarbeit (Art. 4 Abs. 2 SchG)
+###### Art. 19 Schulmediation und Schulsozialarbeit (Art. 4 Abs. 2 SchG[^16])
 
 <sup>1</sup> Schulmediation und Schulsozialarbeit gehören zu den Angeboten, welche die Schulen zur Verbesserung und Erhaltung eines guten Schulklimas nutzen können.
 
@@ -184,7 +184,7 @@ beschliesst:
 
 <sup>7</sup> Sie können in einer oder mehreren Schulen tätig sein.
 
-###### Art. 20 Fachstelle für Gesundheit in der Schule (Art. 41 Abs. 1 SchG)
+###### Art. 20 Fachstelle für Gesundheit in der Schule (Art. 41 Abs. 1 SchG[^17])
 
 <sup>1</sup> Eine direktionsübergreifende Fachstelle «Gesundheit in der Schule» koordiniert die Gesundheitsförderung und -prävention in den Schulen. Die Fachstelle arbeitet mit Institutionen des Gesundheitswesens zusammen, die über eine entsprechende Genehmigung verfügen. Diese stehen den Schulen zur Verfügung für:
 
@@ -194,7 +194,7 @@ beschliesst:
 - d) das Einreichen und Prüfen von Genehmigungsgesuchen für schulexterne Personen;
 - e) die Koordination der Aktivitäten des Netzwerks Gesundheitsfördernder Schulen Freiburg.
 
-###### Art. 21 Erster Zyklus (Art. 8 Abs. 2 SchG)
+###### Art. 21 Erster Zyklus (Art. 8 Abs. 2 SchG[^18])
 
 <sup>1</sup> Die Gemeinde oder Gemeinden eines Schulkreises können auf Antrag der Schuldirektion beschliessen, die Schülerinnen und Schüler des ersten Zyklus (1–4H) in einer einzigen Klasse gemeinsam zu unterrichten, sofern folgende Voraussetzungen erfüllt sind:
 
@@ -210,7 +210,7 @@ beschliesst:
 
 <sup>4</sup> Die Gemeinde oder die Gemeinden des betreffenden Schulkreises tragen die Mehrkosten des Beschäftigungsgrades für eine solche Klasse im Vergleich zu den mittleren kantonalen Kosten einer regulären Klasse.
 
-###### Art. 22 Klassentypen an der Orientierungsschule (Art. 9 SchG)
+###### Art. 22 Klassentypen an der Orientierungsschule (Art. 9 SchG[^19])
 
 <sup>1</sup> Die Orientierungsschule umfasst folgende Klassentypen:
 
@@ -222,7 +222,7 @@ beschliesst:
 
 <sup>3</sup> Die Schuldirektion kann für allgemeine Fächer sowie Kunst- und Sportfächer einen gemeinsamen Unterricht organisieren, der unabhängig ist vom Klassentypus. Die Schuldirektion bestimmt die Modalitäten der Unterrichtsgruppen und legt sie dem Schulinspektorat zur Genehmigung vor.
 
-###### Art. 23 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG) – Sprachaustausche
+###### Art. 23 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG[^20]) – Sprachaustausche
 
 <sup>1</sup> Um die Kenntnisse und Fertigkeiten der Schülerinnen und Schüler in der Partnersprache zu verbessern und zu festigen, können die Lehrpersonen Sprachaustausche in unterschiedlicher Form je nach Alter der Schülerinnen und Schüler organisieren. Der Austausch kann mit einer Schule des anderssprachigen Teils des Kantons oder der Schweiz oder aber im Ausland erfolgen.
 
@@ -232,7 +232,7 @@ beschliesst:
 
 <sup>4</sup> Finden die Sprachaufenthalte in der Schweiz statt, so sind sie für die Schülerinnen und Schüler obligatorisch und unentgeltlich. Die Eltern tragen einzig die Verpflegungskosten innerhalb der vom Staatsrat gesetzten Grenzen.
 
-###### Art. 24 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG) – 12. partnersprachliches Schuljahr
+###### Art. 24 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG[^21]) – 12. partnersprachliches Schuljahr
 
 <sup>1</sup> Nach Abschluss der obligatorischen Schulzeit kann einer Schülerin oder einem Schüler ein 12. partnersprachliches Schuljahr, ausnahmsweise ein 13., in einer Schule des anderssprachigen Kantonsteils bewilligt werden.
 
@@ -244,9 +244,9 @@ beschliesst:
 
 <sup>5</sup> Die Verpflegungskosten sowie die Kosten und die Organisation des Schülertransports übernehmen die Eltern.
 
-<sup>6</sup> Vorbehalten sind die interkantonalen Vereinbarungen über den Schulbesuch ausserhalb des Wohnsitzkantons (Art. 13 Abs. 2 SchG und Art. 8 SchR).
+<sup>6</sup> Vorbehalten sind die interkantonalen Vereinbarungen über den Schulbesuch ausserhalb des Wohnsitzkantons (Art. 13 Abs. 2 SchG[^22] und Art. 8 SchR).
 
-###### Art. 25 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG) – Unterrichtsaktivitäten oder -sequenzen in der Partnersprache
+###### Art. 25 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG[^23]) – Unterrichtsaktivitäten oder -sequenzen in der Partnersprache
 
 <sup>1</sup> Aktivitäten oder Unterrichtssequenzen können nicht nur im spezifischen Fremdsprachenunterricht, sondern auch in anderen Fächern in der Partnersprache unterrichtet werden.
 
@@ -256,7 +256,7 @@ beschliesst:
 
 <sup>4</sup> Die Evaluation der Kenntnisse und Fertigkeiten der Schülerinnen und Schüler erfolgt in der Regel in der Hauptunterrichtssprache (L1), kann aber auch in der Partnersprache (L2) durchgeführt werden.
 
-###### Art. 26 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG) – Zweisprachige Klassen
+###### Art. 26 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG[^24]) – Zweisprachige Klassen
 
 <sup>1</sup> Es können zweisprachige Klassen gebildet werden, wobei die Sprachkenntnisse der Schülerinnen und Schüler und die lokalen Gegebenheiten, insbesondere die Verfügbarkeit von Lehrpersonen, berücksichtigt werden.
 
@@ -292,7 +292,7 @@ beschliesst:
 
 <sup>3</sup> Bestehen Zweifel hinsichtlich der Zweckmässigkeit oder Qualität einer Mitwirkung oder bei regelmässiger Mitwirkung, leitet die Schuldirektion das Gesuch an das Amt für obligatorischen Unterricht (das Amt) weiter.
 
-<sup>4</sup> Die gesetzlich berechtigten oder von der Direktion anerkannten Partner sind von Amtes wegen befugt, in den Schulen mitzuwirken. Vorbehalten bleibt das Genehmigungsverfahren nach Artikel 8 des Reglements vom 14. Juni 2004 über Gesundheitsförderung und Prävention.
+<sup>4</sup> Die gesetzlich berechtigten oder von der Direktion anerkannten Partner sind von Amtes wegen befugt, in den Schulen mitzuwirken. Vorbehalten bleibt das Genehmigungsverfahren nach Artikel 8 des Reglements vom 14. Juni 2004 über Gesundheitsförderung und Prävention[^25].
 
 ###### Art. 29 Zusammenarbeit mit dem privaten Sektor
 
@@ -300,7 +300,7 @@ beschliesst:
 
 <sup>2</sup> Die Direktion erlässt Richtlinien für die Mittelbeschaffung, das Sponsoring und andere Formen der Zusammenarbeit mit dem privaten Sektor.
 
-###### Art. 30 Wöchentliche Unterrichtslektionen (Art. 18 Abs. 4 SchG)
+###### Art. 30 Wöchentliche Unterrichtslektionen (Art. 18 Abs. 4 SchG[^26])
 
 <sup>1</sup> Der wöchentliche Stundenplan umfasst folgende Anzahl Unterrichtslektionen von jeweils 50 Minuten Dauer:
 
@@ -337,7 +337,7 @@ beschliesst:
 
 <sup>4</sup> Gibt es Vakanzen im Stundenplan, so bleiben die Schülerinnen und Schüler unter der Verantwortung und Aufsicht der Schule.
 
-###### Art. 33 Schulische Aktivitäten (Art. 10 Abs. 2–6 SchG)
+###### Art. 33 Schulische Aktivitäten (Art. 10 Abs. 2–6 SchG[^27])
 
 <sup>1</sup> Der Unterricht kann namentlich in Form von Schulausflügen, Schulreisen, Landschulwochen, Projektwochen, Studienreisen, Schullagern, Sport- oder Kulturtagen durchgeführt werden, jedoch pro Schuljahr höchstens während 10 Tagen. Diese Aktivitäten müssen Ziele verfolgen, die einen Bezug zu den Lehrplänen aufweisen.
 
@@ -357,7 +357,7 @@ beschliesst:
 
 <sup>2</sup> Die Schuldirektion legt die Liste der Freifächer dem Schulinspektorat zur Genehmigung vor.
 
-###### Art. 35 Schulfreie Wochenhalbtage in der Primarschule (Art. 20 Abs. 1 SchG)
+###### Art. 35 Schulfreie Wochenhalbtage in der Primarschule (Art. 20 Abs. 1 SchG[^28])
 
 <sup>1</sup> Zusätzlich zum Mittwochnachmittag beträgt die Zahl der schulfreien Wochenhalbtage:
 
@@ -370,7 +370,7 @@ beschliesst:
 
 <sup>3</sup> In Klassen mit einem niedrigen Bestand kann der alternierende Unterricht auf Entscheid des Schulinspektorats aufgehoben werden.
 
-###### Art. 36 Urlaub für eine Klasse, eine Schule oder einen Schulkreis (Art. 21 SchG)
+###### Art. 36 Urlaub für eine Klasse, eine Schule oder einen Schulkreis (Art. 21 SchG[^29])
 
 <sup>1</sup> Das Schulinspektorat kann in begründeten Ausnahmefällen einer Klasse, einer Schule oder einem Schulkreis höchstens einen Tag Urlaub pro Schuljahr gewähren.
 
@@ -380,7 +380,7 @@ beschliesst:
 
 <sup>4</sup> Den Eltern und Gemeinden wird so früh wie möglich mitgeteilt, wann die Schülerinnen und Schüler schulfrei haben.
 
-###### Art. 36a Jokertage (Art. 21 Abs. 2 SchG)
+###### Art. 36a Jokertage (Art. 21 Abs. 2 SchG[^30])
 
 <sup>1</sup> Jokertage dürfen nicht am ersten Schultag des Schuljahres, während schulischer Aktivitäten im Sinne von Artikel 33 und der Durchführung von kantonalen, interkantonalen oder internationalen Referenztests bezogen werden.
 
@@ -394,7 +394,7 @@ beschliesst:
 
 <sup>6</sup> Die Eltern tragen die Verantwortung für den Urlaub, den sie für ihre Kinder beantragen und sorgen dafür, dass ihre Kinder dem Lernprogramm folgen. Auf Verlangen der Schule holen die Schülerinnen und Schüler den Stoff und die verpassten Prüfungen nach.
 
-###### Art. 37 Urlaub für eine Schülerin oder einen Schüler (Art. 21 SchG) – Grundsätze
+###### Art. 37 Urlaub für eine Schülerin oder einen Schüler (Art. 21 SchG[^31]) – Grundsätze
 
 <sup>1</sup> Einer Schülerin oder einem Schüler kann ein Urlaub gewährt werden, wenn stichhaltige Gründe vorliegen. Berücksichtigt werden dabei nur hinreichend nachgewiesene Gründe, die in Ausnahmefällen Vorrang vor der Schulpflicht haben können, namentlich:
 
@@ -405,7 +405,7 @@ beschliesst:
 
 <sup>2</sup> …
 
-###### Art. 38 Urlaub für eine Schülerin oder einen Schüler (Art. 21 SchG) – Verfahren
+###### Art. 38 Urlaub für eine Schülerin oder einen Schüler (Art. 21 SchG[^32]) – Verfahren
 
 <sup>1</sup> Das Urlaubsgesuch muss rechtzeitig im Voraus, spätestens, wenn der Grund bekannt ist, in schriftlicher Form bei der Schuldirektion eingereicht werden. Das begründete Gesuch wird gegebenenfalls mit Unterlagen belegt und von den Eltern unterzeichnet.
 
@@ -449,7 +449,7 @@ beschliesst:
 
 <sup>2</sup> Diese Massnahme kann während der obligatorischen Schulzeit nur einmal verfügt werden.
 
-###### Art. 40 Absenzen auf Veranlassung der Eltern (Art. 32 SchG)
+###### Art. 40 Absenzen auf Veranlassung der Eltern (Art. 32 SchG[^33])
 
 <sup>1</sup> Bleibt eine Schülerin oder ein Schüler auf Veranlassung der Eltern ungerechtfertigt der Schule fern oder trifft sie oder er wiederholt verspätet zum Unterricht ein oder wurde ein Urlaub gestützt auf unwahren Angaben gewährt, so verzeigt die Schuldirektion die Eltern beim Oberamt.
 
@@ -461,7 +461,7 @@ beschliesst:
 
 <sup>1</sup> Die Lehrerinnen und Lehrer kontrollieren die Absenzen der Schülerinnen und Schüler und tragen diese entsprechend den Vorgaben der Direktion ein.
 
-###### Art. 42 Konfessioneller Religionsunterricht (Art. 23 SchG)
+###### Art. 42 Konfessioneller Religionsunterricht (Art. 23 SchG[^34])
 
 <sup>1</sup> Die Direktion setzt die Anzahl Unterrichtslektionen für den Religionsunterricht fest und holt dazu vorab die Stellungnahme der anerkannten Kirchen und Religionsgemeinschaften ein.
 
@@ -471,7 +471,7 @@ beschliesst:
 
 <sup>4</sup> Die dispensierten Schülerinnen und Schüler stehen unter der Verantwortung und Aufsicht der Schule.
 
-###### Art. 43 Projekte zur Schulentwicklung (Art. 24 SchG)
+###### Art. 43 Projekte zur Schulentwicklung (Art. 24 SchG[^35])
 
 <sup>1</sup> Als Projekt zur Schulentwicklung gilt ein Projekt, dessen Zielsetzung im Einklang steht mit den Zielen der Lehrpläne und das zu deren Erreichung beiträgt oder in organisatorischer, pädagogisch-didaktischer oder erzieherischer Hinsicht einen Beitrag zur Schulentwicklung leistet. Das Projekt kann eine Gruppe von Schülerinnen und Schülern, eine Schule, eine Region oder den gesamten Kanton betreffen.
 
@@ -481,11 +481,11 @@ beschliesst:
 
 <sup>4</sup> Berührt das Projekt die Organisation oder den Betrieb des Schulkreises, so werden die betreffenden Gemeinden vorab konsultiert.
 
-###### Art. 44 Klassenbestände (Art. 26 und 27 SchG) – Primarschule a) Klassenbestände der 1H und 2H
+###### Art. 44 Klassenbestände (Art. 26 und 27 SchG[^36]) – Primarschule a) Klassenbestände der 1H und 2H
 
 <sup>1</sup> Die Schülerinnen und Schüler der 1H und 2H werden in einer einzigen Klasse gemeinsam unterrichtet.
 
-<sup>2</sup> Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 Abs. 3 des Schulgesetzes wird auf der Grundlage der Gesamtzahl der Schülerinnen und Schüler der 1H und 2H wie folgt bestimmt:
+<sup>2</sup> Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 Abs. 3 des Schulgesetzes[^37] wird auf der Grundlage der Gesamtzahl der Schülerinnen und Schüler der 1H und 2H wie folgt bestimmt:
 
 | Anzahl Schüler/innen | Anzahl Klassen |
 |---|---|
@@ -503,9 +503,9 @@ beschliesst:
 
 <sup>3</sup> Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse integriert ist und verstärkte sonderpädagogische Massnahmen erhält, wird im Schulkreis oder in der Schule dreifach gezählt.
 
-###### Art. 45 Klassenbestände (Art. 26 und 27 SchG) – Primarschule b) Klassenbestände der 3H bis 8H
+###### Art. 45 Klassenbestände (Art. 26 und 27 SchG[^38]) – Primarschule b) Klassenbestände der 3H bis 8H
 
-<sup>1</sup> Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 Abs. 3 des Schulgesetzes wird auf der Grundlage der jeweiligen Gesamtzahl der Schülerinnen und Schüler (3H–8H) festgelegt.
+<sup>1</sup> Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 Abs. 3 des Schulgesetzes[^39] wird auf der Grundlage der jeweiligen Gesamtzahl der Schülerinnen und Schüler (3H–8H) festgelegt.
 
 <sup>2</sup> Die Anzahl Klassen wird wie folgt bestimmt:
 
@@ -565,7 +565,7 @@ beschliesst:
 | 12 bis 22 Schüler/innen | 2 Klassen |
 | ... |  |
 
-###### Art. 46 Klassenbestände (Art. 26 und 27 SchG) – Primarschule c) Kommission für Schülerbestände in der Primarschule
+###### Art. 46 Klassenbestände (Art. 26 und 27 SchG[^40]) – Primarschule c) Kommission für Schülerbestände in der Primarschule
 
 <sup>1</sup> In Anwendung von Artikel 53 Abs. 1 und 2 sowie von Artikel 54 kann von den Klassenbeständen nach den Artikeln 44 und 45 auf Grundlage von Zielsetzungen, die der Staatsrat festlegt, abgewichen werden. In diesem Fall holt die Direktion die Stellungnahme der Kommission für Schülerbestände ein.
 
@@ -575,13 +575,13 @@ beschliesst:
 
 <sup>4</sup> Können die vom Staatsrat festgelegten Ziele nicht vernünftigerweise erreicht werden, informiert die Direktion den Staatsrat darüber.
 
-###### Art. 47 Klassenbestände (Art. 26 und 27 SchG) – Primarschule d) Verteilung der Primarklassen
+###### Art. 47 Klassenbestände (Art. 26 und 27 SchG[^41]) – Primarschule d) Verteilung der Primarklassen
 
 <sup>1</sup> Die Schuldirektion organisiert die Klassen gemäss der dem Schulkreis oder der Schule zugewiesenen Anzahl Klassen. Sie verteilt ebenfalls die Schülerinnen und Schüler auf die Klassen und die Klassen auf die Schulräume. Diese Verteilung wird den Gemeinden und dem Schulinspektorat zur Genehmigung vorgelegt.
 
 <sup>2</sup> Die Schuldirektion teilt die Klassen den Lehrerinnen und Lehrern zu.
 
-###### Art. 48 Klassenbestände (Art. 26 und 27 SchG) – Orientierungsschule a) Bestände nach Klassentypus
+###### Art. 48 Klassenbestände (Art. 26 und 27 SchG[^42]) – Orientierungsschule a) Bestände nach Klassentypus
 
 <sup>1</sup> Eine Progymnasialklasse zählt mindestens 15 und höchstens 29 Schülerinnen und Schüler. Die Anzahl Klassen wird wie folgt bestimmt:
 
@@ -620,13 +620,13 @@ beschliesst:
 
 <sup>5</sup> Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse integriert ist und verstärkte sonderpädagogische Massnahmen erhält, wird im Schulkreis oder in der Schule dreifach gezählt.
 
-###### Art. 49 Klassenbestände (Art. 26 und 27 SchG) – Orientierungsschule b) Wahlfächer und Freifächer an der Orientierungsschule
+###### Art. 49 Klassenbestände (Art. 26 und 27 SchG[^43]) – Orientierungsschule b) Wahlfächer und Freifächer an der Orientierungsschule
 
 <sup>1</sup> Ein Wahl- oder Freifachkurs umfasst mindestens 8 Schülerinnen und Schüler.
 
 <sup>2</sup> Die Direktion kann von dieser Mindestzahl abweichen, wenn dies durch besondere Umstände gerechtfertigt ist.
 
-###### Art. 50 Klassenbestände (Art. 26 und 27 SchG) – Orientierungsschule c) Verteilung der Klassen an der Orientierungsschule
+###### Art. 50 Klassenbestände (Art. 26 und 27 SchG[^44]) – Orientierungsschule c) Verteilung der Klassen an der Orientierungsschule
 
 <sup>1</sup> Die Schuldirektion organisiert die Klassen gemäss der ihrer Schule zugewiesenen Anzahl Klassen. Sie verteilt ebenfalls die Schülerinnen und Schüler auf die Klassen und die Klassen auf die Schulräume. Diese Verteilung wird den Gemeinden und dem Schulinspektorat zur Genehmigung vorgelegt.
 
@@ -642,7 +642,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden führen die Schülerstatistik, verfolgen die Entwicklung der Schülerzahlen und planen in Zusammenarbeit mit der Schuldirektion entsprechende Klasseneröffnungen und Klassenschliessungen.
 
-###### Art. 53 Eröffnung und Schliessung von Klassen (Art. 27 SchG)
+###### Art. 53 Eröffnung und Schliessung von Klassen (Art. 27 SchG[^45])
 
 <sup>1</sup> Die Eröffnung oder Schliessung einer Klasse wird gemäss den Artikeln 44–51 gestützt auf die am 15. Mai festgelegten Schülerzahlen beschlossen.
 
@@ -650,7 +650,7 @@ beschliesst:
 
 <sup>3</sup> Ausnahmsweise kann die Direktion auch nach dem 15. Mai die Eröffnung einer Klasse bewilligen, vor allem bei einer starken Zuwanderung.
 
-###### Art. 54 Beibehaltung einer Klasse (Art. 27 SchG)
+###### Art. 54 Beibehaltung einer Klasse (Art. 27 SchG[^46])
 
 <sup>1</sup> Eine Klasse kann beibehalten werden, obwohl ihr Bestand den vorgesehenen Klassenbestand unterschreitet:
 
@@ -659,11 +659,11 @@ beschliesst:
 - c) an der Primarschule: wenn ihre Aufhebung die Bildung von Klassen mit mehr als zwei aufeinanderfolgenden Schuljahren zur Folge hätte;
 - d) an der Orientierungsschule: wenn sie die einzige ihres Klassentypus ist.
 
-<sup>2</sup> Überdies bleibt Artikel 27 Absatz 3 des Schulgesetzes vorbehalten.
+<sup>2</sup> Überdies bleibt Artikel 27 Absatz 3 des Schulgesetzes[^47] vorbehalten.
 
 # 3 Eltern
 
-###### Art. 55 Information der Eltern (Art. 30 SchG)
+###### Art. 55 Information der Eltern (Art. 30 SchG[^48])
 
 <sup>1</sup> Die Eltern werden in persönlichen Gesprächen und mit Hilfe des Schulzeugnisses regelmässig über die Schullaufbahn ihres Kindes informiert. Für den Kontakt zwischen Schule und Eltern können weitere Informationsmittel eingesetzt werden.
 
@@ -671,13 +671,13 @@ beschliesst:
 
 <sup>3</sup> Die Eltern sind in den Elternräten vertreten.
 
-###### Art. 56 Dolmetschen (Art. 30 SchG)
+###### Art. 56 Dolmetschen (Art. 30 SchG[^49])
 
 <sup>1</sup> Erweist sich die Verständigung mit fremdsprachigen Eltern, die in der Regel seit weniger als zwei Jahren im Kanton niedergelassen sind, oder mit gehörlosen Eltern als erheblich eingeschränkt, so können die Schulen Fachpersonen für interkulturelles Dolmetschen oder Gebärdensprachdolmetschen beiziehen.
 
 <sup>2</sup> Die Direktion bezeichnet in Zusammenarbeit mit den Gemeinden die Partner, die zum Dolmetscherdienst zugelassen werden, und legt mit den Gemeinden die Modalitäten des Leistungsvertrags fest.
 
-###### Art. 57 Zusammenarbeit von Eltern und Schule (Art. 30 SchG)
+###### Art. 57 Zusammenarbeit von Eltern und Schule (Art. 30 SchG[^50])
 
 <sup>1</sup> Die Eltern ermuntern und unterstützen ihr Kind beim Lernen, indem sie ein günstiges Lernumfeld schaffen und darauf achten, dass die ausserschulischen Aktivitäten des Kindes die Schularbeit nicht beeinträchtigen.
 
@@ -695,13 +695,13 @@ beschliesst:
 
 <sup>8</sup> Bei Schwierigkeiten in der Zusammenarbeit können die Schuldirektion oder die Eltern ein Gespräch verlangen.
 
-###### Art. 58 Elternrat (Art. 31 SchG) – Rolle
+###### Art. 58 Elternrat (Art. 31 SchG[^51]) – Rolle
 
 <sup>1</sup> Der Elternrat ermöglicht den Austausch von Informationen und die Diskussion über Vorschläge zwischen Eltern, Schule und Gemeinden. Er vertritt die Anliegen der Eltern sowie die Interessen der Schülerinnen und Schüler im Allgemeinen. Der Elternrat wird weder über Einzelfälle informiert noch befasst er sich mit solchen.
 
 <sup>2</sup> Der Elternrat kann Aufgaben übernehmen, die das Schulleben betreffen. Er kann in Absprache mit der Schuldirektion verschiedene Aktionen oder Aktivitäten organisieren, an denen er teilnimmt.
 
-###### Art. 59 Elternrat (Art. 31 SchG) – Bildung
+###### Art. 59 Elternrat (Art. 31 SchG[^52]) – Bildung
 
 <sup>1</sup> Die Gemeinden bilden in Zusammenarbeit mit der Schuldirektion den Elternrat. Das Schulreglement der Gemeinde regelt namentlich die Anzahl Mitglieder und die Ernennung der Mitglieder sowie allgemein die Organisation und die Arbeitsweise.
 
@@ -709,11 +709,11 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinden können eine Person, die der Arbeitsweise oder dem Ansehen des Elternrates oder der Schule schadet, ihres Amtes entheben. Dieser Verfügung muss, ausser in schweren Fällen, eine Verwarnung vorausgehen.
 
-###### Art. 60 Elternrat (Art. 31 SchG) – Versammlungen
+###### Art. 60 Elternrat (Art. 31 SchG[^53]) – Versammlungen
 
 <sup>1</sup> Der Elternrat versammelt sich mindestens zweimal im Schuljahr. Die Versammlungen des Elternrates sind nicht öffentlich.
 
-###### Art. 61 Elternrat (Art. 31 SchG) – Information der Öffentlichkeit
+###### Art. 61 Elternrat (Art. 31 SchG[^54]) – Information der Öffentlichkeit
 
 <sup>1</sup> Die oder der Vorsitzende ist Sprecherin oder Sprecher des Rates. Sie oder er ist dafür zuständig, die Zugangsgesuche zu den Dokumenten des Elternrates gemäss der entsprechenden kantonalen Gesetzgebung zu behandeln.
 
@@ -723,13 +723,13 @@ beschliesst:
 
 ## 4.1 Rechte und Pflichten der Schülerinnen und Schüler
 
-###### Art. 62 Rechtsgleichheit zwischen Mädchen und Knaben (Art. 33 Abs. 2 SchG)
+###### Art. 62 Rechtsgleichheit zwischen Mädchen und Knaben (Art. 33 Abs. 2 SchG[^55])
 
 <sup>1</sup> Mädchen und Knaben erhalten den gleichen Unterricht und besuchen dieselben obligatorischen Lektionen in gemischten Klassen.
 
 <sup>2</sup> Der Turn- und Sportunterricht kann Mädchen und Knaben separat erteilt werden.
 
-###### Art. 63 Rechte (Art. 33 SchG)
+###### Art. 63 Rechte (Art. 33 SchG[^56])
 
 <sup>1</sup> Die Schülerinnen und Schüler werden über das allgemeine Klassen- und Schulleben informiert und darin einbezogen; sie haben die Möglichkeit, ihre Meinung zu äussern und Vorschläge zu machen. Die Modalitäten der Mitwirkung am Schulleben werden in der Schulordnung festgelegt.
 
@@ -737,7 +737,7 @@ beschliesst:
 
 <sup>3</sup> Damit die Schülerin oder der Schüler in den Lernprozess einbezogen wird, nimmt sie oder er in der Regel an den Elterngesprächen teil.
 
-###### Art. 64 Pflichten (Art. 34 SchG)
+###### Art. 64 Pflichten (Art. 34 SchG[^57])
 
 <sup>1</sup> Die Schülerinnen und Schüler besuchen die Schule zu den festgelegten Zeiten.
 
@@ -787,7 +787,7 @@ beschliesst:
 
 <sup>6</sup> Muss die Schülerin oder der Schüler ausserhalb der Schulzeit nachsitzen, so wird dies ihren oder seinen Eltern im Voraus mitgeteilt.
 
-###### Art. 68 Disziplinarmassnahmen (Art. 39 SchG)
+###### Art. 68 Disziplinarmassnahmen (Art. 39 SchG[^58])
 
 <sup>1</sup> Die Schuldirektion ist für folgende Disziplinarmassnahmen zuständig:
 
@@ -838,7 +838,7 @@ beschliesst:
 
 <sup>4</sup> Die Schuldirektion kann die Kindesschutzbehörde zur Zusammenarbeit beiziehen.
 
-## 4.2 Beurteilung der Schularbeit (Art. 37 und 38 SchG)
+## 4.2 Beurteilung der Schularbeit (Art. 37 und 38 SchG[^59])
 
 ###### Art. 72 Ziele der Beurteilung
 
@@ -882,7 +882,7 @@ beschliesst:
 
 <sup>5</sup> Die Bedeutung der Beurteilungen und der Noten wird in Richtlinien der Direktion erläutert.
 
-###### Art. 76 Referenztests (Art. 37 Abs. 2 SchG)
+###### Art. 76 Referenztests (Art. 37 Abs. 2 SchG[^60])
 
 <sup>1</sup> Während der obligatorischen Schulzeit werden Referenztests durchgeführt, die von allen oder einem Teil der Schülerinnen und Schüler gleichzeitig abgelegt werden. Es können kantonale, interkantonale oder internationale Referenztests durchgeführt werden.
 
@@ -918,7 +918,7 @@ beschliesst:
 
 <sup>6</sup> Das Schulzeugnis wird an der Schule aufbewahrt und am Ende der obligatorischen Schulzeit der Schülerin oder dem Schüler ausgehändigt.
 
-###### Art. 80 Übertritt von der Primar- zur Orientierungsschule (Art. 9 Abs. 2 SchG)
+###### Art. 80 Übertritt von der Primar- zur Orientierungsschule (Art. 9 Abs. 2 SchG[^61])
 
 <sup>1</sup> In einem Übertrittsverfahren von der Primarschule in die Orientierungsschule wird der Klassentypus bestimmt, in dem die pädagogische Betreuung den Kenntnissen und Fähigkeiten der Schülerin oder des Schülers am besten entspricht.
 
@@ -932,7 +932,7 @@ beschliesst:
 
 <sup>6</sup> Über die Erstzuweisung von Schülerinnen und Schülern aus anderen Kantonen, aus dem Ausland oder aus dem privaten Unterricht entscheidet die Schuldirektion.
 
-###### Art. 81 Wechsel des Klassentypus (Art. 9 Abs. 3 SchG)
+###### Art. 81 Wechsel des Klassentypus (Art. 9 Abs. 3 SchG[^62])
 
 <sup>1</sup> Ein Wechsel des Klassentypus ist möglich, sofern die schulische Arbeit sowie die Kenntnisse und Fertigkeiten der Schülerin oder des Schülers einen solchen rechtfertigen.
 
@@ -944,14 +944,14 @@ beschliesst:
 
 <sup>5</sup> Die Direktion legt die Bedingungen für einen Wechsel des Klassentypus fest.
 
-###### Art. 82 Wahl des weiteren Bildungswegs (Art. 9 Abs. 3 SchG)
+###### Art. 82 Wahl des weiteren Bildungswegs (Art. 9 Abs. 3 SchG[^63])
 
 <sup>1</sup> Die Wahl des weiteren Bildungswegs der Schülerinnen und Schüler wird unterstützt:
 
 - a) durch eine regelmässige Absprache unter der Schuldirektion, den Lehrpersonen, den Eltern und der Schülerin oder dem Schüler; andere beteiligte Fachpersonen können beigezogen werden;
 - b) durch die Information der Schülerinnen und Schüler und ihrer Eltern über die Bedingungen für einen Wechsel des Klassentypus sowie über die Ausbildungsmöglichkeiten, die Zulassungsbedingungen und die Berufsaussichten, die sich dadurch eröffnen.
 
-## 4.3 Unterstützungsmassnahmen(Art. 35 SchG)
+## 4.3 Unterstützungsmassnahmen(Art. 35 SchG[^64])
 
 ###### Art. 83 Verfahren zur Gewährung von niederschwelligen Massnahmen
 
@@ -1123,7 +1123,7 @@ beschliesst:
 
 <sup>1</sup> In Anwendung der Gesetzgebung über den Kindesschutz informieren die Lehrpersonen und die sozialpädagogischen Fachpersonen die Schuldirektion, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität der Schülerin oder des Schülers gefährdet ist. Die Schuldirektion meldet den Fall der Kindesschutzbehörde und informiert das Schulinspektorat.
 
-## 4.4 Bearbeiten von Personendaten der Schülerinnen und Schüler (Art. 43 SchG)
+## 4.4 Bearbeiten von Personendaten der Schülerinnen und Schüler (Art. 43 SchG[^65])
 
 ###### Art. 103 Inhalt der Datenbanken oder Schülerdateien
 
@@ -1183,7 +1183,7 @@ beschliesst:
 
 <sup>1</sup> Die Schuldirektionen dürfen im Einzelfall Personendaten von Schülerinnen und Schülern ohne die Zustimmung der betroffenen Personen bekanntgeben, wenn der Datenempfänger eine öffentliche, dem Kindesinteresse dienende Funktion ausübt. Es werden ausschliesslich diejenigen Daten bekanntgegeben, die nötig sind, damit der Datenempfänger seine Funktion ausüben kann.
 
-<sup>2</sup> Die besonderen Schweigepflichten (Art. 42 SchG) sowie die Grundsätze der Datenschutzgesetzgebung bleiben vorbehalten.
+<sup>2</sup> Die besonderen Schweigepflichten (Art. 42 SchG[^66]) sowie die Grundsätze der Datenschutzgesetzgebung bleiben vorbehalten.
 
 ###### Art. 108 Aufbewahrung, Archivierung und Vernichtung der Daten
 
@@ -1209,7 +1209,7 @@ beschliesst:
 
 # 5 Schulbehörden
 
-## 5.1 Leitung der Schule (Art. 50, 51, 54 und 55 SchG)
+## 5.1 Leitung der Schule (Art. 50, 51, 54 und 55 SchG[^67])
 
 ###### Art. 110 Schuldirektorinnen und Schuldirektoren – Dienstverhältnis
 
@@ -1259,7 +1259,7 @@ beschliesst:
 
 <sup>1</sup> Die Stellvertreterinnen und Stellvertreter dürfen im Schulkreis, in dem sie ihre Funktion ausüben, als Gemeinderätin oder als Gemeinderat nicht das Ressort Schulen übernehmen.
 
-## 5.2 Schulinspektorinnen und Schulinspektoren (Art. 52–55 SchG)
+## 5.2 Schulinspektorinnen und Schulinspektoren (Art. 52–55 SchG[^68])
 
 ###### Art. 118 Dienstverhältnis
 
@@ -1281,7 +1281,7 @@ beschliesst:
 
 # 6 Zuständigkeitsbereich der Gemeinden und Organisation der Schulkreise
 
-###### Art. 121 Zusammenlegen von Schulräumen und Schulanlagen (Art. 57 Abs. 2 Bst. b SchG)
+###### Art. 121 Zusammenlegen von Schulräumen und Schulanlagen (Art. 57 Abs. 2 Bst. b SchG[^69])
 
 <sup>1</sup> Die Gemeinden legen nach Möglichkeit die Schulräume und Schulanlagen zusammen, um den Schülerinnen und Schülern Verschiebungen während der Unterrichtszeit zu ersparen.
 
@@ -1289,13 +1289,13 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden legen in Zusammenarbeit mit der Schuldirektion im Gemeindeschulreglement das Gelände jeder Schule fest. Das Schulgelände begrenzt den Bereich, in dem die Schülerinnen und Schüler während der Schulzeit unter der Verantwortung der Schule stehen.
 
-###### Art. 123 Zustand der Schulräume und Schulanlagen (Art. 41 Abs. 3 SchG)
+###### Art. 123 Zustand der Schulräume und Schulanlagen (Art. 41 Abs. 3 SchG[^70])
 
-<sup>1</sup> Die Gemeinden kontrollieren regelmässig, ob der Zustand der Schulräume und Schulanlagen den Anforderungen von Artikel 41 Abs. 3 des Schulgesetzes entspricht, und informieren die Schuldirektionen darüber.
+<sup>1</sup> Die Gemeinden kontrollieren regelmässig, ob der Zustand der Schulräume und Schulanlagen den Anforderungen von Artikel 41 Abs. 3 des Schulgesetzes[^71] entspricht, und informieren die Schuldirektionen darüber.
 
 <sup>2</sup> Die Schuldirektionen melden alle Mängel den Gemeinden und wenden sich nach Bedarf an die Direktion, damit diese einschreitet.
 
-###### Art. 124 Zugang zu den Schulräumen und Schulanlagen (Art. 94 SchG)
+###### Art. 124 Zugang zu den Schulräumen und Schulanlagen (Art. 94 SchG[^72])
 
 <sup>1</sup> Während der Schulzeit ist der Zugang zu den Schulräumen und Schulanlagen den Schülerinnen und Schülern, dem Personal der Schule und anderen berechtigten Personen vorbehalten.
 
@@ -1317,13 +1317,13 @@ beschliesst:
 
 <sup>2</sup> Für dieses Angebot kann von den Eltern eine finanzielle Beteiligung verlangt werden. Die Gemeinden legen gegebenenfalls im Gemeindeschulreglement den Höchstbetrag fest, der den Eltern in Rechnung gestellt werden darf.
 
-###### Art. 128 Administratives und technisches Personal (Art. 57 Abs. 2 Bst. c SchG)
+###### Art. 128 Administratives und technisches Personal (Art. 57 Abs. 2 Bst. c SchG[^73])
 
 <sup>1</sup> Das administrative und technische Personal wird von den Gemeinden angestellt. Diese legen nach Anhörung der Schuldirektion sein Pflichtenheft fest. Die Schuldirektion sowie das administrative und technische Personal arbeiten eng zusammen.
 
 # 7 Logopädische, psychologische und psychomotorische Dienste
 
-###### Art. 129 Anerkennung von logopädischen, psychologischen und psychomotorischen Diensten (Art. 63 und 65 SchG)
+###### Art. 129 Anerkennung von logopädischen, psychologischen und psychomotorischen Diensten (Art. 63 und 65 SchG[^74])
 
 <sup>1</sup> Die Gewährung eines Beitrags des Staates setzt einen Entscheid der Direktion voraus, der den logopädischen, psychologischen und psychomotorischen Dienst anerkennt.
 
@@ -1346,13 +1346,13 @@ beschliesst:
 - d) Sie erstellt Statistiken in den Bereichen der Logopädie, der Psychologie und der Psychomotorik.
 - e) Sie fördert die Zusammenarbeit zwischen den logopädischen, psychologischen und psychomotorischen Diensten der Gemeinden und den logopädischen, psychologischen und psychomotorischen Diensten der Sonderschulen.
 
-###### Art. 131 Inanspruchnahme der Dienste (Art. 64 SchG)
+###### Art. 131 Inanspruchnahme der Dienste (Art. 64 SchG[^75])
 
 <sup>1</sup> Die Inanspruchnahme der logopädischen, psychologischen und psychomotorischen Dienste wird von den Eltern, nach Möglichkeit in Zusammenarbeit mit der Lehrperson, bei der Leitung der besagten Dienste beantragt. Sie können sich gegebenenfalls von den beteiligten Fachpersonen beraten lassen, um ihren Antrag zu stellen.
 
 <sup>2</sup> Die Leitung der logopädischen, psychologischen und psychomotorischen Dienste teilt der Schuldirektion ihren Entscheid mit.
 
-###### Art. 132 Beitrag des Staates (Art. 65 SchG)
+###### Art. 132 Beitrag des Staates (Art. 65 SchG[^76])
 
 <sup>1</sup> Die anerkannten Dienste erstellen auf den 31. Dezember eine Abrechnung der Logopädie-, Psychologie- und Psychomotorikkosten sowie der diesbezüglichen Leistungen Dritter für das abgelaufene Kalenderjahr.
 
@@ -1362,7 +1362,7 @@ beschliesst:
 
 # 8 Finanzierung der Schule
 
-###### Art. 133 Kosten der Lehrmittel und des übrigen Schulmaterials (Art. 22 Abs. 2, 66 Abs. 2 und 71 Abs. 2 SchG)
+###### Art. 133 Kosten der Lehrmittel und des übrigen Schulmaterials (Art. 22 Abs. 2, 66 Abs. 2 und 71 Abs. 2 SchG[^77])
 
 <sup>1</sup> Die Direktion erstellt jährlich für die jeweilige Unterrichtsstufe die Liste der anerkannten Lehrmittel und des Schulmaterials.
 
@@ -1374,7 +1374,7 @@ beschliesst:
 
 <sup>5</sup> Die Lehrmittel und das Schulmaterial können den Eltern in Rechnung gestellt werden, wenn ihr Kind sie verliert oder nicht mit der üblichen Sorgfalt behandelt.
 
-###### Art. 134 Lohnkosten der Lehrpersonen und des sozialpädagogischen Personals (Art. 67 Abs. 1 Bst. a, b und c und 72 Abs. 1 Bst. a, b und c SchG)
+###### Art. 134 Lohnkosten der Lehrpersonen und des sozialpädagogischen Personals (Art. 67 Abs. 1 Bst. a, b und c und 72 Abs. 1 Bst. a, b und c SchG[^78])
 
 <sup>1</sup> Die Lohnkosten bestehen aus:
 
@@ -1394,7 +1394,7 @@ beschliesst:
 - d) der Erwerbsersatz bei Mutterschaft;
 - e) der Anteil am Ertrag der CO<sub>2</sub>-Abgabe.
 
-###### Art. 135 Lohnnebenkosten (Art. 67 Abs. 1 Bst. a, b und c und Art. 72 Abs. 1 Bst. a, b und c SchG)
+###### Art. 135 Lohnnebenkosten (Art. 67 Abs. 1 Bst. a, b und c und Art. 72 Abs. 1 Bst. a, b und c SchG[^79])
 
 <sup>1</sup> Die Lohnnebenkosten bestehen aus:
 
@@ -1409,7 +1409,7 @@ beschliesst:
 - i) den Verwaltungskosten für die Alters- und Hinterlassenenversicherung und die Invalidenversicherung sowie die Erwerbsausfallentschädigungen;
 - j) den Verwaltungskosten für die Bezahlung und Rückforderung der Lohnkosten.
 
-###### Art. 136 Fahrkostenentschädigungen (Art. 67 Abs. 1 Bst. d SchG)
+###### Art. 136 Fahrkostenentschädigungen (Art. 67 Abs. 1 Bst. d SchG[^80])
 
 <sup>1</sup> Zu den mobilen Lehrpersonen oder zum mobilen sozialpädagogischen Personal gehört das Personal, das von der Direktion in eigenständiger Funktion angestellt wird und an mehreren Schulen tätig ist.
 
@@ -1419,7 +1419,7 @@ beschliesst:
 
 <sup>1</sup> Die mittleren kantonalen Kosten einer Klasse entsprechen dem Total der Lohnkosten und Nebenkosten der Lehrpersonen und des sozialpädagogischen Personals geteilt durch die Anzahl Klassen.
 
-###### Art. 138 Verfahren (Art. 68 und 69 Abs. 2 SchG)
+###### Art. 138 Verfahren (Art. 68 und 69 Abs. 2 SchG[^81])
 
 <sup>1</sup> Auf Primarschulstufe wird die Kostenabrechnung für jede Gemeinde auf der Grundlage der gesetzlichen Einwohnerzahl erstellt, die in dem Jahr veröffentlicht worden ist, das dem Abrechnungsjahr vorausgegangen ist.
 
@@ -1427,9 +1427,9 @@ beschliesst:
 
 # 9 Privater Unterricht
 
-## 9.1 Privatschulen (Art. 76–80 SchG)
+## 9.1 Privatschulen (Art. 76–80 SchG[^82])
 
-###### Art. 139 Bewilligung (Art. 76 SchG)
+###### Art. 139 Bewilligung (Art. 76 SchG[^83])
 
 <sup>1</sup> Für die Erteilung der Bewilligung zur Eröffnung einer Privatschule ist bis 31. Dezember für das folgende Schuljahr ein Gesuch einzureichen. Dem Gesuch müssen namentlich folgende Unterlagen beigelegt werden:
 
@@ -1451,7 +1451,7 @@ beschliesst:
 
 <sup>1</sup> Die Privatschule, die schulpflichtige Schülerinnen und Schüler aufnimmt oder entlässt, muss dies der Gemeinde mitteilen, in der die Schülerin oder der Schüler den Wohnsitz oder ständigen Aufenthaltsort hat.
 
-###### Art. 142 Erreichen der Lernziele (Art. 76 Abs. 2 Bst. c SchG)
+###### Art. 142 Erreichen der Lernziele (Art. 76 Abs. 2 Bst. c SchG[^84])
 
 <sup>1</sup> Die Direktion überprüft mindestens einmal jährlich, ob mit der erteilten Ausbildung die in den Lehrplänen der öffentlichen Schule festgelegten Ziele erreicht werden.
 
@@ -1463,9 +1463,9 @@ beschliesst:
 
 <sup>1</sup> Für die Privatschulen gilt Artikel 126 über die Sicherheitsmassnahmen. Die darin erwähnten Verpflichtungen fallen in die Verantwortung der Privatschule.
 
-## 9.2 Unterricht zu Hause (Art. 81–85 SchG)
+## 9.2 Unterricht zu Hause (Art. 81–85 SchG[^85])
 
-###### Art. 144 Bewilligung (Art. 81 SchG)
+###### Art. 144 Bewilligung (Art. 81 SchG[^86])
 
 <sup>1</sup> Für die Erteilung der Bewilligung für den Unterricht zu Hause ist ein Gesuch mit namentlich folgenden Unterlagen einzureichen:
 
@@ -1480,7 +1480,7 @@ beschliesst:
 
 <sup>4</sup> Die Eltern tragen die Verantwortung für die Ausbildung ihres Kindes oder ihrer Kinder.
 
-###### Art. 145 Erreichen der Lernziele (Art. 81 Abs. 4 SchG)
+###### Art. 145 Erreichen der Lernziele (Art. 81 Abs. 4 SchG[^87])
 
 <sup>1</sup> Artikel 142 gilt sinngemäss.
 
@@ -1496,7 +1496,7 @@ beschliesst:
 - d) das Ergebnis einer Beurteilung, darunter auch die Benotung mit der tiefsten Note, sofern dieses nicht als direkte Grundlage für eine Promotion oder einen Schullaufbahnentscheid dient (Art. 70 und 75);
 - e) die Zuweisung in eine Klasse oder der Wechsel einer Klasse innerhalb einer Schule.
 
-###### Art. 147 Einspracheverfahren (Art. 86 SchG)
+###### Art. 147 Einspracheverfahren (Art. 86 SchG[^88])
 
 <sup>1</sup> Die Einsprache enthält eine kurze Darstellung des Sachverhalts, eine Begründung sowie ein Rechtsbegehren.
 
@@ -1506,11 +1506,11 @@ beschliesst:
 
 <sup>4</sup> Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
 
-###### Art. 148 In Vertretung getroffene Entscheide (Art. 87 SchG)
+###### Art. 148 In Vertretung getroffene Entscheide (Art. 87 SchG[^89])
 
-<sup>1</sup> Die Entscheide von Stellvertreterinnen und Stellvertretern der Schuldirektion, welche die Stellung einer Schülerin oder eines Schülers beeinträchtigen oder zu beeinträchtigen vermögen, können nach Artikel 87 des Schulgesetzes bei der Direktion angefochten werden.
+<sup>1</sup> Die Entscheide von Stellvertreterinnen und Stellvertretern der Schuldirektion, welche die Stellung einer Schülerin oder eines Schülers beeinträchtigen oder zu beeinträchtigen vermögen, können nach Artikel 87 des Schulgesetzes[^90] bei der Direktion angefochten werden.
 
-###### Art. 149 Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Zuständige Beschwerdeinstanzen
+###### Art. 149 Aufsichtsbeschwerde der Eltern (Art. 88 SchG[^91]) – Zuständige Beschwerdeinstanzen
 
 <sup>1</sup> Aufsichtsbeschwerdebehörden sind:
 
@@ -1520,7 +1520,7 @@ beschliesst:
 
 <sup>2</sup> Die Direktion ist zuständig für die Beurteilung einer Beschwerde gegen den Entscheid der Schulbehörde, mit dem die Aufsichtsbeschwerde für unzulässig oder unbegründet erklärt wird oder der Beschwerdeführerin oder dem Beschwerdeführer Verfahrenskosten auferlegt werden.
 
-###### Art. 150 Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Verfahren
+###### Art. 150 Aufsichtsbeschwerde der Eltern (Art. 88 SchG[^92]) – Verfahren
 
 <sup>1</sup> Die Aufsichtsbeschwerde wird in schriftlicher Form, mit Datum versehen und eigenhändig unterschrieben bei der zuständigen Behörde eingereicht. Sie enthält eine kurze Darlegung des Sachverhalts und der Gründe.
 
@@ -1528,11 +1528,11 @@ beschliesst:
 
 <sup>3</sup> Der Entscheid über die Aufsichtsbeschwerde erfolgt schriftlich und wird kurz begründet.
 
-###### Art. 151 Aufsichtsbeschwerde der Eltern (Art. 88 SchG) – Verfahrenskosten
+###### Art. 151 Aufsichtsbeschwerde der Eltern (Art. 88 SchG[^93]) – Verfahrenskosten
 
 <sup>1</sup> Verfahrenskosten sind die aus der Instruktion hervorgegangenen Auslagen, insbesondere die Kosten für die Beweiserhebung, die Reiseentschädigungen und die Honorare Dritter.
 
-###### Art. 152 Einsprache gegen Finanzierungsentscheide (Art. 91 SchG)
+###### Art. 152 Einsprache gegen Finanzierungsentscheide (Art. 91 SchG[^94])
 
 <sup>1</sup> Die Einsprache gegen einen Entscheid in finanziellen Angelegenheiten enthält eine Darlegung der Tatsachen, der Gründe und der Beweismittel sowie ein Rechtsbegehren.
 
@@ -1540,21 +1540,21 @@ beschliesst:
 
 <sup>3</sup> Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
 
-###### Art. 153 Entscheide zur Organisation und zum Betrieb der Schulkreise (Art. 92 Abs. 2 SchG)
+###### Art. 153 Entscheide zur Organisation und zum Betrieb der Schulkreise (Art. 92 Abs. 2 SchG[^95])
 
 <sup>1</sup> Entscheide zur Organisation und zum Betrieb der Schulkreise sind:
 
 - a) die Eröffnung, Schliessung oder Beibehaltung von Klassen (Art. 52–54);
-- b) die Abweichung von den Bedingungen eines Schulkreises (Art. 59 Abs. 2 SchG);
-- c) die Genehmigung zur Zusammenarbeit mit Gemeinden anderer Kantone für die Bildung eines Schulkreises (Art. 59 Abs. 3 SchG);
-- d) die Verfügung zur Bildung eines Schulkreises (Art. 60 Abs. 2 SchG);
-- e) die Genehmigung der geografischen Grenzen der Schulen eines Schulkreises (Art. 60 Abs. 3 SchG);
-- f) die Bewilligung einer Gemeindeübereinkunft für die Schaffung und den Betrieb einer Orientierungsschule und die Genehmigung der entsprechenden Vereinbarung (Art. 61 Abs. 2 SchG);
+- b) die Abweichung von den Bedingungen eines Schulkreises (Art. 59 Abs. 2 SchG[^96]);
+- c) die Genehmigung zur Zusammenarbeit mit Gemeinden anderer Kantone für die Bildung eines Schulkreises (Art. 59 Abs. 3 SchG[^97]);
+- d) die Verfügung zur Bildung eines Schulkreises (Art. 60 Abs. 2 SchG[^98]);
+- e) die Genehmigung der geografischen Grenzen der Schulen eines Schulkreises (Art. 60 Abs. 3 SchG[^99]);
+- f) die Bewilligung einer Gemeindeübereinkunft für die Schaffung und den Betrieb einer Orientierungsschule und die Genehmigung der entsprechenden Vereinbarung (Art. 61 Abs. 2 SchG[^100]);
 - g) die Anerkennung logopädischer, psychologischer und psychomotorischen Dienste (Art. 129).
 
 # 11 Kantonale Behörden
 
-###### Art. 154 Monitoring des Schulsystems (Art. 96 Abs. 1 SchG)
+###### Art. 154 Monitoring des Schulsystems (Art. 96 Abs. 1 SchG[^101])
 
 <sup>1</sup> Das Schulsystem wird regelmässig evaluiert, um damit zur Qualitätssicherung beizutragen.
 
@@ -1785,6 +1785,7 @@ beschliesst:
 | 04.07.2022 | Art. 93 | Titel geändert | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 93 Abs. 1 | geändert | 01.07.2022 | 2022_087 |
 | 04.07.2022 | Art. 93 Abs. 5 | geändert | 01.07.2022 | 2022_087 |
+| 20.12.2022 | Art. 16 Abs. 1 | geändert | 01.01.2023 | 2022_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1811,6 +1812,7 @@ beschliesst:
 | Art. 14 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 15 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 16 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 16 Abs. 1 | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 17 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 21 Abs. 1 | geändert | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 23 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
@@ -1971,3 +1973,105 @@ beschliesst:
 | Art. 149 Abs. 1, b) | geändert | 14.06.2022 | 01.08.2022 | 2022_066 |
 | Art. 157 Abs. 1 | geändert | 18.12.2018 | 01.01.2019 | 2018_127 |
 | Art. 157 Abs. 1 | geändert | 14.06.2022 | 01.08.2022 | 2022_066 |
+
+[^1]: SGF 411.0.1
+[^2]: SGF 411.0.1
+[^3]: SGF 411.0.1
+[^4]: SGF 411.0.1
+[^5]: SGF 411.0.1
+[^6]: SGF 411.0.1
+[^7]: SGF 411.0.1
+[^8]: SGF 411.0.1
+[^9]: SGF 411.0.1
+[^10]: SGF 411.0.1
+[^11]: SGF 411.0.1
+[^12]: SGF 411.0.1
+[^13]: SGF 411.0.1
+[^14]: SGF 411.0.1
+[^15]: SGF 411.0.1
+[^16]: SGF 411.0.1
+[^17]: SGF 411.0.1
+[^18]: SGF 411.0.1
+[^19]: SGF 411.0.1
+[^20]: SGF 411.0.1
+[^21]: SGF 411.0.1
+[^22]: SGF 411.0.1
+[^23]: SGF 411.0.1
+[^24]: SGF 411.0.1
+[^25]: SGF 821.0.11
+[^26]: SGF 411.0.1
+[^27]: SGF 411.0.1
+[^28]: SGF 411.0.1
+[^29]: SGF 411.0.1
+[^30]: SGF 411.0.1
+[^31]: SGF 411.0.1
+[^32]: SGF 411.0.1
+[^33]: SGF 411.0.1
+[^34]: SGF 411.0.1
+[^35]: SGF 411.0.1
+[^36]: SGF 411.0.1
+[^37]: SGF 411.0.1
+[^38]: SGF 411.0.1
+[^39]: SGF 411.0.1
+[^40]: SGF 411.0.1
+[^41]: SGF 411.0.1
+[^42]: SGF 411.0.1
+[^43]: SGF 411.0.1
+[^44]: SGF 411.0.1
+[^45]: SGF 411.0.1
+[^46]: SGF 411.0.1
+[^47]: SGF 411.0.1
+[^48]: SGF 411.0.1
+[^49]: SGF 411.0.1
+[^50]: SGF 411.0.1
+[^51]: SGF 411.0.1
+[^52]: SGF 411.0.1
+[^53]: SGF 411.0.1
+[^54]: SGF 411.0.1
+[^55]: SGF 411.0.1
+[^56]: SGF 411.0.1
+[^57]: SGF 411.0.1
+[^58]: SGF 411.0.1
+[^59]: SGF 411.0.1
+[^60]: SGF 411.0.1
+[^61]: SGF 411.0.1
+[^62]: SGF 411.0.1
+[^63]: SGF 411.0.1
+[^64]: SGF 411.0.1
+[^65]: SGF 411.0.1
+[^66]: SGF 411.0.1
+[^67]: SGF 411.0.1
+[^68]: SGF 411.0.1
+[^69]: SGF 411.0.1
+[^70]: SGF 411.0.1
+[^71]: SGF 411.0.1
+[^72]: SGF 411.0.1
+[^73]: SGF 411.0.1
+[^74]: SGF 411.0.1
+[^75]: SGF 411.0.1
+[^76]: SGF 411.0.1
+[^77]: SGF 411.0.1
+[^78]: SGF 411.0.1
+[^79]: SGF 411.0.1
+[^80]: SGF 411.0.1
+[^81]: SGF 411.0.1
+[^82]: SGF 411.0.1
+[^83]: SGF 411.0.1
+[^84]: SGF 411.0.1
+[^85]: SGF 411.0.1
+[^86]: SGF 411.0.1
+[^87]: SGF 411.0.1
+[^88]: SGF 411.0.1
+[^89]: SGF 411.0.1
+[^90]: SGF 411.0.1
+[^91]: SGF 411.0.1
+[^92]: SGF 411.0.1
+[^93]: SGF 411.0.1
+[^94]: SGF 411.0.1
+[^95]: SGF 411.0.1
+[^96]: SGF 411.0.1
+[^97]: SGF 411.0.1
+[^98]: SGF 411.0.1
+[^99]: SGF 411.0.1
+[^100]: SGF 411.0.1
+[^101]: SGF 411.0.1
