@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/2836/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/3097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Besoldung der Angestellten des Staates Wallis \*
 
-vom 10.07.1997 (Stand 01.07.2021)
+vom 10.07.1997 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -55,11 +55,7 @@ verordnet:
 
 <sup>1</sup> Sämtliche Lohnbegehren werden einmal jährlich im Rahmen des Voranschlages geprüft. Diese Begehren sind bis zum 31. Januar einzureichen. Sie werden durch die Klassifikationskommission zuhanden des Staatsrates behandelt. \*
 
-###### Art. 5a \* Funktionskette
-
-<sup>1</sup> In Übereinstimmung mit den Grundsätzen betreffend die Funktionsketten, wird für sämtliche Angestellte, welche neu angestellt werden, befördert oder neu eingestuft werden, eine Warteklasse direkt unter der normalen Funktionsklasse angewendet.
-
-<sup>2</sup> Die Anwendungsbestimmungen sind in den Entscheiden betreffend die Funktionsketten, die Neueinstufung, der Beförderung oder der Anstellung geregelt.
+###### Art. 5a \* …
 
 ###### Art. 6 Meldung persönlicher Veränderungen
 
@@ -268,6 +264,8 @@ verordnet:
 
 <sup>1</sup> Wird die Arbeit innerhalb von sechs Monaten nach der Niederkunft nicht wieder aufgenommen wird, besteht ein Besoldungsanspruch während acht Wochen.
 
+<sup>1<sup>bis</sup></sup> Bei Verlängerung der Mutterschaftsentschädigung gemäss Artikel 16c Absatz 3 EOG, wird der Lohn gestützt auf Artikel 6 Absatz 2 kGPers und Artikel 329f Absatz 2 OR während maximal 42 Tagen zu 100 Prozent weiterbezahlt. \*
+
 <sup>2</sup> Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, wird der Besoldungsanspruch prorata temporis gekürzt.
 
 <sup>3</sup> … \*
@@ -302,23 +300,27 @@ verordnet:
 
 <sup>2</sup> Wenn sich die Angestellte für das Stillen von ihrem Kind während dem 1. Lebensjahr vom Arbeitsort entfernt, hat sie das Recht auf einen bezahlten Urlaub, welcher 50 Prozent der Abwesenheit zum Stillen entspricht, aber maximal eine Stunde pro Stillperiode. Die Arbeitszeiten der Angestellten sind so festzulegen, dass die Abwesenheiten während der Arbeitszeit so gering wie möglich gehalten werden können.
 
-###### Art. 25e \* Urlaub zur Adoption
+###### Art. 25e \* Urlaub bei gemeinschaftlicher Adoption oder Einzeladoption \*
 
 <sup>1</sup> Der in Artikel 14 Absatz 4 des Gesetzes über die Besoldung der Angestellten des Staates Wallis vorgesehene Urlaub zur Adoption gilt gleichermassen für männliches und weibliches Personal.
 
 <sup>2</sup> Seine Dauer beträgt drei Viertel des Mutterschaftsurlaubes.
 
-<sup>3</sup> Der Adoptionsurlaub wird wirksam sobald sich das Kind am Wohnsitz in der Schweiz befindet.
+<sup>3</sup> Der Adoptionsurlaub wird zum Zeitpunkt der Aufnahme des Kindes wirksam. \*
 
 <sup>4</sup> Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um Vorkehrungen im Hinblick auf die Adoption zu treffen.
 
-<sup>5</sup> Abgesehen von den zwei Wochen, welche vorbezogen werden können, um Adoptionsvorkehrungen zu treffen, kann der Adoptionsurlaub nicht aufgeteilt werden.
+<sup>5</sup> Der Adoptionsurlaub muss zum Zeitpunkt der Aufnahme des Kindes am Stück bezogen werden. Im ersten Jahr nach der Aufnahme des Kindes können jedoch zehn Arbeitstage in Form von Tagen oder Wochen genommen werden. \*
 
-<sup>6</sup> Falls beide Adoptiveltern Anspruch auf einen Adoptionsurlaub im Sinne der Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube gesamthaft auf 16 Wochen festgelegt. Ein Minimum von vier Wochen sollte von jedem Elternteil genommen werden.
+<sup>6</sup> Falls beide Adoptiveltern Anspruch auf einen Adoptionsurlaub im Sinne der Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube gesamthaft auf 16 Wochen festgelegt. Ein Minimum von vier Wochen sollte von jedem Elternteil genommen werden. \*
 
-###### Art. 25f \* Vaterschaftsurlaub
+<sup>7</sup> Falls die Ausgleichskasse eine Entschädigung (EO) bezahlt, gehört diese dem Arbeitgeber, der weiterhin den vollen Lohn auszahlt. \*
 
-<sup>1</sup> Ein Vaterschaftsurlaub von zehn Arbeitstagen wird gewährt gegen Vorweisung der Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung, wobei der Sonderurlaub spätestens in den sechs auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. \*
+<sup>8</sup> Werden gleichzeitig mehrere Kinder aufgenommen, so entsteht nur ein Anspruch. \*
+
+###### Art. 25f \* Elternschaftsurlaub \*
+
+<sup>1</sup> Gegen Vorweisung der Kopie der Geburtsurkunde oder der Elternschaftsurkunde wird ein Elternschaftsurlaub von zehn Arbeitstagen gewährt, wobei der Urlaub spätestens in den sechs auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. \*
 
 <sup>2</sup> Diese Tage können als Wochen oder als einzelne Tage bezogen werden, wobei die Organisation der Einheit so weit wie möglich zu berücksichtigen ist. \*
 
@@ -541,7 +543,8 @@ verordnet:
 
 - a) eine Angestellte wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung verhindert ist;
 - b) eine Angestellte einen Mutterschaftsurlaub bezogen hat;
-- c) ein Angestellter einen Vaterschaftsurlaub bezogen hat, oder
+- c) \* ein Angestellter einen Elternschaftsurlaub bezogen hat;
+- c<sup>bis</sup>) \* ein Angestellter einen Adoptionsurlaub bezogen hat, oder
 - d) ein Angestellter einen Betreuungsurlaub nach Artikel 37b bezogen hat.
 
 ###### Art. 36b \* Bezug, Unterbruch und Verschiebung der Ferien
@@ -563,9 +566,10 @@ verordnet:
 - b) \* im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
   -  ein Tag: Grosskinder, Grosseltern, Urgrosseltern, Schwager oder Schwägerin, Onkel, Tante, Neffe, Nichte, Stiefsohn, Stieftochter, Schwiegersohn, Schwiegertochter,
   -  ein halber Tag: Vetter oder Base im 1. Grad, Pate, Patin, Patenkind;
-- c) \* bei Verehelichung zivilisch/eingetragende Partnerschaft:
-  -  sechs Arbeitstage welche in den folgenden zwölf Monaten nach der eigenen Heirat/eingetragenden Partnerschaft zu beziehen sind,
-  -  ein Arbeitstag: bei zivilischer Hochzeit/eingetragener Partnerschaft bis zum zweiten Grad inklusive, unter der Bedingung, dass die Feier an einem Arbeitstag stattfindet;
+- c) \* bei zivilischer Heirat:
+  -  sechs Arbeitstage, welche in den folgenden zwölf Monaten nach der eigenen zivilischen Heirat zu beziehen sind,
+  -  ein Arbeitstag: bei zivilischer Heirat bis zum zweiten Grad inklusive, unter der Bedingung, dass die Feier an einem Arbeitstag stattfindet;
+- c<sup>bis</sup>) \* Adoption des Kindes des Ehegatten oder Partners: ein Tag;
 - d) \* Umzug der Hauptwohnung im Maximum einmal pro Jahr: einen Arbeitstag;
 - e) \* bei Ausnahmen (namentlich Ereignis ins Ausland) entscheidet der Departementchef.
 
@@ -657,7 +661,7 @@ verordnet:
 
 <sup>1</sup> Der Staatsrat unterstützt die Gewährung von unbezahlten Urlauben. \*
 
-<sup>2</sup> Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die Angestellten berechtigt, nach einem Mutterschafts-, Adoptions- oder Vaterschaftsurlaub einen unbezahlten Urlaub (pro rata temporis) zu beziehen. Für diese Arten von unbezahltem Urlaub übernimmt der Arbeitgeber die Bezahlung der ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption wird die Angestellte darauf aufmerksam gemacht, dass ihr Recht auf den Lohnanspruch während dem oben erwähnten Urlaub vermindert wird, sofern sie ihre Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis mit dem Dienstchef festgelegt. \*
+<sup>2</sup> Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die Angestellten berechtigt, nach einem Mutterschafts-, Adoptions- oder Elternschaftsurlaub einen unbezahlten Urlaub (pro rata temporis) zu beziehen. Für diese Arten von unbezahltem Urlaub übernimmt der Arbeitgeber die Bezahlung der ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption wird die Angestellte darauf aufmerksam gemacht, dass ihr Recht auf den Lohnanspruch während dem oben erwähnten Urlaub vermindert wird, sofern sie ihre Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis mit dem Dienstchef festgelegt. \*
 
 <sup>3</sup> Der Dienstchef kann einem Angestellten auf begründetes Gesuch hin und nach Einholung der Vormeinung der DPM unbezahlten Urlaub von maximal sechs Monaten gewähren (prorata temporis), sofern dadurch die Tätigkeit der Dienststelle nicht merklich beeinträchtigt wird. Länger dauernde unbezahlte Urlaube fallen in die Entscheidkompetenz des Departementsvorstehers. \*
 
@@ -665,7 +669,7 @@ verordnet:
 
 <sup>5</sup> Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, ev. Berufsvorsorgeversicherung, usw.). \*
 
-###### Art. 41a \* Elternurlaub
+###### Art. 41a \* Unbezahlter Elternurlaub \*
 
 <sup>1</sup> Die Angestellten, Eltern von Kindern zwischen 0 und 12 Jahren haben einen Anspruch auf einen unbezahlten Elternurlaub von maximal zehn Tagen pro Jahr (prorata temporis).
 
@@ -750,6 +754,12 @@ verordnet:
 <sup>1</sup> Die vorliegende Verordnung wird im Amtsblatt publiziert.
 
 <sup>2</sup> Sie tritt am 1. Januar 1998 in Kraft, mit Ausnahme der Artikel 14 bis 23 betreffend das Korrektiv, die individuelle Erhöhung aufgrund der Leistung, die Leistungsprämie und die Anlaufstufen, die auf den 1. Januar 1999 in Kraft treten.
+
+###### Art. T1-1 \* Übergangsbestimmung der Änderung vom 30.11.2022
+
+<sup>1</sup> Für Personal, das vor weniger als einem Jahr neu angestellt, befördert oder neu eingestuft wurde und das gemäss seinem individuellen Entscheid einer vorgesehenen Warteklasse unterliegt, wird die Warteklasse von Amtes wegen aufgehoben und ab dem 1. Januar 2023 die normale Funktionsklasse angewendet.
+
+<sup>2</sup> In Funktionsketten, die eine Warteklasse und einen automatischen Übergang in die normale Funktionsklasse nach frühestens einem Jahr vorsehen, wird die Warteklasse ab dem 1. Januar 2023 aufgehoben.
 
 CSW RO/AGS 1997 f 166 | d 166
 
@@ -1021,6 +1031,25 @@ CSW RO/AGS 1997 f 166 | d 166
 | 23.12.2020 | 01.01.2021 | Art. 37a Abs. 2 | aufgehoben | RO/AGS 2020-129 |
 | 23.12.2020 | 01.07.2021 | Art. 37b | eingefügt | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 37c | eingefügt | RO/AGS 2020-129 |
+| 30.11.2022 | 01.01.2023 | Art. 5a | aufgehoben | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25e | Titel geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25e Abs. 3 | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25e Abs. 5 | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25e Abs. 6 | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25e Abs. 7 | eingefügt | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25e Abs. 8 | eingefügt | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25f | Titel geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 25f Abs. 1 | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 36a Abs. 6, c) | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 36a Abs. 6, c<sup>bis</sup>) | eingefügt | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 37 Abs. 1, c) | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 37 Abs. 1, c), 1. | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 37 Abs. 1, c), 2. | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 37 Abs. 1, c<sup>bis</sup>) | eingefügt | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 41 Abs. 2 | geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 41a | Titel geändert | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. T1-1 | eingefügt | RO/AGS 2022-090 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1037,6 +1066,7 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 5 Abs. 1 | 06.09.2006 | 01.01.2007 | geändert | BO/Abl. 49/2006 |
 | Art. 5a | 06.09.2006 | 01.01.2007 | eingefügt | BO/Abl. 49/2006 |
 | Art. 5a | 22.06.2011 | 01.07.2011 | totalrevidiert | BO/Abl. 26/2011 |
+| Art. 5a | 30.11.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-090 |
 | Art. 6 Abs. 1 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 7 Abs. 1 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 7 Abs. 2, b) | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
@@ -1112,6 +1142,7 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 24 Abs. 3 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 24 Abs. 5 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 24 Abs. 6 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
+| Art. 25 Abs. 1<sup>bis</sup> | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
 | Art. 25 Abs. 3 | 29.06.2005 | 01.07.2005 | geändert | BO/Abl. 28/2005 |
 | Art. 25 Abs. 3 | 22.06.2011 | 01.07.2011 | aufgehoben | BO/Abl. 26/2011 |
 | Art. 25 Abs. 5 | 29.06.2005 | 01.07.2005 | eingefügt | BO/Abl. 28/2005 |
@@ -1128,8 +1159,16 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 25c | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 25d | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 25e | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
+| Art. 25e | 30.11.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-090 |
+| Art. 25e Abs. 3 | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 25e Abs. 5 | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 25e Abs. 6 | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 25e Abs. 7 | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
+| Art. 25e Abs. 8 | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
 | Art. 25f | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
+| Art. 25f | 30.11.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-090 |
 | Art. 25f Abs. 1 | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
+| Art. 25f Abs. 1 | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
 | Art. 25f Abs. 2 | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 25f Abs. 3 | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 26 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
@@ -1223,6 +1262,8 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 36 Abs. 8 | 22.06.2011 | 01.07.2011 | aufgehoben | BO/Abl. 26/2011 |
 | Art. 36a | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 36a Abs. 6 | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
+| Art. 36a Abs. 6, c) | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 36a Abs. 6, c<sup>bis</sup>) | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
 | Art. 36b | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 36b Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 37 Abs. 1 | 24.01.2007 | 01.01.2007 | geändert | BO/Abl. 6/2007 |
@@ -1231,8 +1272,12 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 37 Abs. 1, b) | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
 | Art. 37 Abs. 1, b), 1. | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
 | Art. 37 Abs. 1, c) | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
+| Art. 37 Abs. 1, c) | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
 | Art. 37 Abs. 1, c), 1. | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
+| Art. 37 Abs. 1, c), 1. | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
 | Art. 37 Abs. 1, c), 2. | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
+| Art. 37 Abs. 1, c), 2. | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
+| Art. 37 Abs. 1, c<sup>bis</sup>) | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
 | Art. 37 Abs. 1, d) | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
 | Art. 37 Abs. 1, e) | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 37 Abs. 2 | 24.01.2007 | 01.01.2007 | geändert | BO/Abl. 6/2007 |
@@ -1274,11 +1319,13 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 41 Abs. 1 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 41 Abs. 2 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41 Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
+| Art. 41 Abs. 2 | 30.11.2022 | 01.01.2023 | geändert | RO/AGS 2022-090 |
 | Art. 41 Abs. 3 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41 Abs. 4 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41 Abs. 4 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 41 Abs. 5 | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
 | Art. 41a | 22.06.2011 | 01.07.2011 | eingefügt | BO/Abl. 26/2011 |
+| Art. 41a | 30.11.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-090 |
 | Art. 41a Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 42 | 24.08.2005 | 01.01.2005 | totalrevidiert | BO/Abl. 44/2005 |
 | Art. 42 Abs. 1 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
@@ -1290,3 +1337,4 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 42e | 18.12.2019 | 01.09.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 42d | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 43 Abs. 4 | 06.09.2006 | 01.01.2008 | aufgehoben | BO/Abl. 49/2006 |
+| Art. T1-1 | 30.11.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-090 |
