@@ -4,16 +4,16 @@ sr: "741.213.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/23"
 title: "Ordonnance du DETEC du 28 septembre 2001 sur les zones 30 et les zones de rencontre"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/23/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-23-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/23/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-23-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
 741.213.3
 
-Ordonnance du DETEC<br>sur les zones 30 et les zones de rencontre**<sup>[^1]</sup>**
+Ordonnance du DETEC<br>sur les zones 30 et les zones de rencontre<sup>[^1]</sup>
 
-du 28 septembre 2001 (Etat le 1<sup>er</sup> janvier 2021)
+du 28 septembre 2001 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication,
 
@@ -31,17 +31,7 @@ La présente ordonnance règle les détails à observer lors de l’instauration
 
 Pour toutes les mesures nécessaires aux fins de faire respecter les limitations de vitesse, il faut veiller à ce que les routes puissent être empruntées par tous les véhicules autorisés à y circuler.
 
-###### Art. 3 Expertise
-
-L’expertise requise selon l’art. 32, al. 4,[^4] LCR et décrite plus précisément dans l’art. 108, al. 4, OSR, consiste en un rapport sommaire comprenant notamment:
-
-- a. la description des objectifs que l’instauration de la zone doit permettre d’atteindre;
-- b. un plan d’ensemble montrant la hiérarchie des routes d’une localité ou de parties de celle-ci, hiérarchie définie en vertu du droit de l’aménagement du territoire;
-- c. une évaluation des déficits existants ou prévisibles en termes de sécurité ainsi que des propositions de mesures permettant de les supprimer;
-- d. des indications sur le niveau actuel des vitesses (vitesse 50 % V<sub>50</sub> et vitesse 85 % V<sub>85</sub>);
-- e. des indications sur les qualités actuelles et les qualités souhaitées du lieu en tant qu’habitat, cadre de vie et site économique, y compris les attentes en termes d’affectation;
-- f. des considérations sur les effets possibles de la mesure projetée sur l’ensemble de la localité ou sur certains de ses quartiers, ainsi que des propositions visant à éviter d’éventuels effets négatifs;
-- g. une liste et une description des mesures nécessaires pour atteindre les objectifs visés.
+###### Art. 3[^4]
 
 # Section 2 Mesures relevant du droit de la circulation routière et aménagement de l’espace routier
 
@@ -64,13 +54,9 @@ Il est admis de déroger à la règle de la priorité de droite, par l’emploi 
 
 <sup>3</sup> Au besoin, d’autres mesures doivent être prises pour que la vitesse maximale prescrite soit respectée, telles que la mise en place d’éléments d’aménagement ou de modération du trafic.
 
-# Section 3 Contrôle des mesures réalisées
+# Section 3 ...
 
-###### Art. 6
-
-<sup>1</sup> L’efficacité des mesures réalisées doit être vérifiée après une année au plus tard. Si les objectifs visés n’ont pas été atteints, il y a lieu de prendre des mesures supplémentaires.
-
-<sup>2</sup> Aucune vérification de l’efficacité n’est requise en cas de retrait de la priorité de droite conformément à l’art. 4, al. 1, let. b.[^6]
+###### Art. 6[^6]
 
 # Section 4 Dispositions finales
 
@@ -85,8 +71,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 [^1]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2163).
 [^2]: RS 741.01
 [^3]: RS 741.21
-[^4]: Actuellement «selon l’art. 32, al. 3,».
+[^4]: Abrogé par le ch. I de l’O du DETEC du 24 août 2022, avec effet au 1er janv. 2023 (RO 2022 499).
 [^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2163).
-[^6]: Introduit par le ch. I de l’O du DETEC du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2163).
+[^6]: Abrogé par le ch. I de l’O du DETEC du 24 août 2022, avec effet au 1er janv. 2023 (RO 2022 499).
 [^7]: Non publiées au RO.
 [^8]: Non publiées au RO.
