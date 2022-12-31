@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordonnance du 11 février 2004 sur la circulation militaire (OCM)"
 short: "OCM"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-108-20220401-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-108-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la circulation militaire
 
 (OCM)
 
-du 11 février 2004 (Etat le 1<sup>er</sup> avril 2022)
+du 11 février 2004 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -146,7 +146,7 @@ Le DDPS est compétent pour recourir contre les décisions cantonales relatives 
 
 <sup>1</sup> Les officiers de la circulation et du transport, les commandants de troupe ou les chefs circulation et transport des formations d’application sont habilités à prendre des mesures de circulation valables pour une durée maximale de trente jours (mesures de circulation temporaires). Ces mesures sont toutefois exclues sur les autoroutes et les semi-autoroutes; sont également exclues les dérogations aux interdictions pour les véhicules soumis au régime de l’ADR/SDR. La troupe met en place des signaux militaires pour signaler les mesures de circulation temporaires.
 
-<sup>2</sup> La formation d’application compétente, la brigade d’engagement compétente, la division territoriale compétente ou les Forces aériennes ordonnent les mesures de circulation temporaires relatives aux places de tir et d’exercice ainsi qu’aux points de franchissement de rivières.[^36]
+<sup>2</sup> La formation d’application compétente, la brigade d’engagement compétente, la division territoriale compétente, les Forces terrestres ou les Forces aériennes ordonnent les mesures de circulation temporaires relatives aux places de tir et d’exercice ainsi qu’aux points de franchissement de rivières.[^36]
 
 ###### Art. 15 Compétence pour les mesures de circulation permanentes
 
@@ -210,14 +210,25 @@ Tout membre du personnel civil du Groupement Défense qui conduit pendant un eng
 
 <sup>6</sup> Le personnel civil du Groupement Défense est habilité à transporter des personnes et des marchandises pendant un engagement militaire au sens de l’art. 65*c* LAAM, pour autant que le permis de conduire civil englobe une telle autorisation.[^47]
 
-###### Art. 19 Catégories d’autorisations de conduire militaire[^48]
+<sup>7</sup>
+
+Dans des cas exceptionnels dûment justifiés, l’OCRNA peut autoriser des militaires à conduire des véhicules militaires avec un permis de conduire civil de la catégorie de permis correspondante pendant le service militaire si:
+
+- a. lors d’une appréciation médicale de l’aptitude au service militaire, ils n’ont pas obtenu une décision d’aptitude énonçant «apte au service militaire uniquement dans des fonctions particulières, sous réserve, inapte au tir»;
+- b. ils disposent au moins d’une autorisation de conduire militaire pour la catégorie des voitures automobiles légères qui ne sont pas tout-terrain;
+- c. ils attestent d’une formation à la conduite des véhicules militaires concernés selon les directives de la FOAP log, et
+- d. un tel besoin est confirmé par le subordonné direct du chef de l’Armée.[^48]
+
+<sup>8</sup> L’autorisation visée à l’al. 7 est délivrée par écrit. Elle est limitée dans le temps et à certains types de véhicules.[^49]
+
+###### Art. 19 Catégories d’autorisations de conduire militaire[^50]
 
 <sup>1</sup> Les autorisations de conduire militaire sont délivrées pour les catégories principales suivantes:
 
 | [tab] | [tab] | Code |
 |---|---|---|
 | [tab]a. | [tab]motocycles; | [tab]910 |
-| [tab]b.[^49] | [tab]voitures automobiles légères dont le poids total n’excède pas 3500 kg ainsi que voitures automobiles au sens de l’art. 4, al. 5, let. f, ch. 2, OAC[^50]; | [tab]920 |
+| [tab]b.[^51] | [tab]voitures automobiles légères dont le poids total n’excède pas 3500 kg ainsi que voitures automobiles au sens de l’art. 4, al. 5, let. f, ch. 2, OAC[^52]; | [tab]920 |
 | [tab]c. | [tab]voitures automobiles lourdes dont le poids total excède 3500 kg; | [tab]930 |
 | [tab]d. | [tab]véhicules automobiles dont la vitesse maximale n’excède pas les 45 km/h; | [tab]940 |
 | [tab]e. | [tab]véhicules blindés à chenilles; | [tab]950 |
@@ -232,27 +243,19 @@ L’OCRNA peut:
 - a. subdiviser les catégories principales;
 - b. étendre ou limiter les autorisations de conduire à certaines catégories ou types de véhicules.
 
-###### Art. 20[^51] Contrôle de l’instruction
+###### Art. 20[^53] Contrôle de l’instruction
 
 Avant la remise d’une autorisation de conduire militaire, un contrôle de l’instruction pour conducteurs de véhicules à moteur est délivré aux conducteurs de véhicules militaires en lieu et place d’un permis d’élève conducteur.
 
-###### Art. 21[^52] Autocars, camions grue
+###### Art. 21[^54] Autocars, camions grue
 
-<sup>1</sup>
+<sup>1</sup> La catégorie d’autorisation de conduire 930 et le code d’instruction PISA correspondant confèrent le droit de conduire un autocar.[^55]
 
-La catégorie d’autorisation de conduire 930 et le code d’instruction PISA correspondant confèrent le droit de conduire un autocar si les personnes transportées:
+<sup>1bis</sup> …[^56]
 
-- a. accomplissent un service militaire, ou
-- b. exercent leurs activités professionnelles en qualité de personnel militaire ou d’enseignant spécialisé;
-- c.[^53] participent, en leur qualité de membre d’une société militaire ou d’une association faîtière militaire au sens de l’art. 6 OAAFM[^54], à des activités hors du service autorisées par le SAT;
-- d.[^55] participent, en leur qualité d’invité, à des activités hors du service autorisées par le SAT et sont véhiculées conformément à l’art. 47, al. 2, let. a ou b, ou
-- e.[^56] sont des civils qui doivent être transportés en cas d’urgence ou pour porter secours conformément à l’art. 47, al. 2, let. e.
+<sup>2</sup> Les chauffeurs de camion-grue à immatriculation militaire n’ont pas besoin d’un permis de conduire de grue de catégorie A au sens de l’ordonnance du 27 septembre 1999 sur les conditions de sécurité régissant l’utilisation des grues[^57].
 
-<sup>1bis</sup> D’autres catégories de personnes ne peuvent être transportées dans un autocar que si le conducteur remplit les conditions fixées à l’art. 18, al. 3, let. a ou b.[^57]
-
-<sup>2</sup> Les chauffeurs de camion-grue à immatriculation militaire n’ont pas besoin d’un permis de conduire de grue de catégorie A au sens de l’ordonnance du 27 septembre 1999 sur les conditions de sécurité régissant l’utilisation des grues[^58].
-
-###### Art. 22[^59]
+###### Art. 22[^58]
 
 ## Section 2 Instruction
 
@@ -265,16 +268,16 @@ Les militaires sont admis à l’instruction pour conducteurs de véhicules mili
 - a. lorsqu’un besoin militaire l’exige;
 - b. lorsqu’ils satisfont aux exigences médicales minimales;
 - c. lorsqu’ils ont réussi le test d’aptitude pour chauffeur;
-- d. lorsqu’ils sont titulaires du permis de conduire civil[^60] approprié;
-- e.[^61]
+- d. lorsqu’ils sont titulaires du permis de conduire civil[^59] approprié;
+- e.[^60]
   lorsque, au cours des deux dernières années, le permis de conduire civil de la catégorie A, A1, B, B1, C, C1, D ou D1 ne leur a jamais été retiré:
   - 1. pour une durée de plus de trois mois, ou
   - 2. pour la conduite en état d’ivresse ou sous l’effet de stupéfiants;
-- f.[^62] lorsque leur permis de conduire à l’essai n’a pas été annulé.
+- f.[^61] lorsque leur permis de conduire à l’essai n’a pas été annulé.
 
-<sup>2</sup> Les militaires qui sont aptes au service militaire uniquement dans des fonctions particulières conformément à l’annexe 1, ch. 4, OAMAS[^63], ainsi que les membres des sociétés et des associations faîtières militaires pendant leurs activités hors du service sont admis à l’instruction pour conducteurs de véhicules militaires pour autant qu’ils remplissent les conditions prévues à l’al. 1, let. b à f.[^64]
+<sup>2</sup> Les militaires qui sont aptes au service militaire uniquement dans des fonctions particulières conformément à l’annexe 1, ch. 4, OAMAS[^62], ainsi que les membres des sociétés et des associations faîtières militaires pendant leurs activités hors du service sont admis à l’instruction pour conducteurs de véhicules militaires pour autant qu’ils remplissent les conditions prévues à l’al. 1, let. b à f.[^63]
 
-###### Art. 24[^65] Examen d’aptitude
+###### Art. 24[^64] Examen d’aptitude
 
 <sup>1</sup> Un examen d’aptitude est requis pour obtenir l’autorisation de conduire militaire.
 
@@ -284,7 +287,7 @@ Les militaires sont admis à l’instruction pour conducteurs de véhicules mili
 
 ###### Art. 25 Permis de conduire civil
 
-<sup>1</sup> Toute personne désirant être instruite comme chauffeur doit en principe être titulaire du permis de conduire civil de la catégorie B.[^66]
+<sup>1</sup> Toute personne désirant être instruite comme chauffeur doit en principe être titulaire du permis de conduire civil de la catégorie B.[^65]
 
 <sup>2</sup> Le permis de conduire civil de la catégorie A ou de la sous-catégorie A1 est suffisant pour l’instruction au motocycle.
 
@@ -292,28 +295,28 @@ Les militaires sont admis à l’instruction pour conducteurs de véhicules mili
 
 <sup>4</sup>
 
-Les militaires qui sont aptes au service militaire uniquement dans des fonctions particulières conformément à l’annexe 1, ch. 4, OAMAS[^67], ainsi que les membres des sociétés et des associations faîtières militaires pendant leurs activités hors du service, peuvent recevoir une instruction seulement sur des voitures automobiles légères qui ne sont pas tout-terrain et des élévateurs à fourche. Ils doivent:[^68]
+Les militaires qui sont aptes au service militaire uniquement dans des fonctions particulières conformément à l’annexe 1, ch. 4, OAMAS[^66], ainsi que les membres des sociétés et des associations faîtières militaires pendant leurs activités hors du service, peuvent recevoir une instruction seulement sur des voitures automobiles légères qui ne sont pas tout-terrain et des élévateurs à fourche. Ils doivent:[^67]
 
 - a. être détenteurs d’un permis de conduire civil de la catégorie de permis correspondante;
-- b. pour la conduite d’élévateurs à fourche, présenter en sus une attestation d’instruction conformément à la directive CFST 6518[^69].[^70]
+- b. pour la conduite d’élévateurs à fourche, présenter en sus une attestation d’instruction conformément à la directive CFST 6518[^68].[^69]
 
-###### Art. 26[^71] Responsabilité de l’instruction
+###### Art. 26[^70] Responsabilité de l’instruction
 
 La FOAP log est responsable de l’instruction de base et du perfectionnement du personnel enseignant engagé dans le domaine de la circulation et du transport.
 
-###### Art. 27 Personnel enseignant
+###### Art. 27[^71] Personnel enseignant
 
-<sup>1</sup> Toute personne faisant de l’école de conduite individuelle avec des élèves conducteurs pour les autorisations de conduire des catégories 910, 930 ou 930E doit être titulaire de l’autorisation d’enseigner la conduite de la catégorie correspondante.[^72]
+<sup>1</sup> Toute personne faisant de l’école de conduite individuelle avec des élèves conducteurs pour les autorisations de conduire des catégories 910, 930 ou 930E doit être titulaire de l’autorisation d’enseigner la conduite de la catégorie correspondante.
 
-<sup>1bis</sup> L’OCRNA est l’autorité de surveillance des moniteurs de conduite qui sont exclusivement engagés dans l’armée et le Groupement Défense. Il règle l’exercice de leur profession et leur perfectionnement.[^73]
+<sup>1bis</sup> L’OCRNA est l’autorité de surveillance des moniteurs de conduite qui sont exclusivement engagés dans l’armée. Il règle l’exercice de leur profession et leur perfectionnement.
 
-<sup>1ter</sup> Les services du Groupement Défense chargés du l’engagement des moniteurs de conduite communiquent à l’OCRNA les données concernant lesdits moniteurs dont il a besoin pour pouvoir accomplir ses tâches de contrôle, telles que le nom, le prénom, l’adresse, le numéro AVS[^74], le taux d’occupation ou le lieu de travail.[^75]
+<sup>1ter</sup> Les services de l’armée chargés de l’engagement des moniteurs de conduite communiquent à l’OCRNA les données dont il a besoin pour accomplir ses tâches de contrôle, notamment le nom, le prénom, l’adresse, le numéro AVS, le taux d’occupation, les activités accessoires visées à l’art. 91 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^72] et le lieu de travail desdits moniteurs.
 
-<sup>2</sup> Les accompagnateurs engagés dans l’instruction à la conduite doivent être détenteurs de l’autorisation de conduire militaire ou du permis de conduire civil de la catégorie correspondante et avoir suivi une formation appropriée.
+<sup>2</sup> Le personnel enseignant engagé dans l’instruction à la conduite doit être détenteur de l’autorisation de conduire militaire ou du permis de conduire civil de la catégorie correspondante et avoir suivi une formation appropriée.
 
 ###### Art. 28 Auto-école, instruction à la conduite
 
-<sup>1</sup> Une course est considérée comme école de conduite lorsque le conducteur qui ne possède pas encore le permis de conduire civil requis est accompagné et instruit individuellement par une personne détentrice de l’autorisation d’enseigner la conduite de la catégorie correspondante. Pour ces courses, le véhicule doit être muni d’une plaque portant un L blanc sur fond bleu.[^76]
+<sup>1</sup> Une course est considérée comme école de conduite lorsque le conducteur qui ne possède pas encore le permis de conduire civil requis est accompagné et instruit individuellement par une personne détentrice de l’autorisation d’enseigner la conduite de la catégorie correspondante. Pour ces courses, le véhicule doit être muni d’une plaque portant un L blanc sur fond bleu.[^73]
 
 <sup>2</sup> Les autres courses, ordonnées militairement à des fins d’instruction ou d’entraînement, accompagnées ou non, sont considérées comme instruction à la conduite. Pour ces courses, le véhicule ne doit pas être muni d’une plaque portant un L blanc sur fond bleu.
 
@@ -335,23 +338,23 @@ L’OCRNA désigne, en accord avec l’OFROU, les véhicules d’instruction et 
 
 ###### Art. 31
 
-<sup>1</sup> L’OCRNA arrête les exigences pour les examens théoriques et pratiques, en accord avec l’OFROU et sur la base de l’OAC[^77].
+<sup>1</sup> L’OCRNA arrête les exigences pour les examens théoriques et pratiques, en accord avec l’OFROU et sur la base de l’OAC[^74].
 
-<sup>2</sup> Des experts de la circulation militaire font passer les examens de conduite. L’OCRNA nomme les experts après avoir consulté la FOAP log.[^78]
+<sup>2</sup> Des experts de la circulation militaire font passer les examens de conduite. L’OCRNA nomme les experts après avoir consulté la FOAP log.[^75]
 
-<sup>3</sup> Les responsables de la circulation et du transport sont également habilités à faire passer à des personnes qui effectuent un service militaire les examens de conduite pour les voitures automobiles légères qui ne sont pas tout-terrain, pour autant qu’elles soient titulaires du permis de conduire civil de la catégorie B.[^79]
+<sup>3</sup> Les responsables de la circulation et du transport sont également habilités à faire passer à des personnes qui effectuent un service militaire les examens de conduite pour les voitures automobiles légères qui ne sont pas tout-terrain, pour autant qu’elles soient titulaires du permis de conduire civil de la catégorie B.[^76]
 
-<sup>4</sup> Les experts désignés par le SAT sont habilités à faire passer à des personnes qui effectuent une activité militaire hors du service les examens de conduite pour les voitures automobiles légères qui ne sont pas tout-terrain, pour autant qu’elles soient titulaires du permis de conduire civil de la catégorie B. Le SAT communique à l’OCRNA le nom des experts qu’il a désignés.[^80]
+<sup>4</sup> Les experts désignés par le SAT sont habilités à faire passer à des personnes qui effectuent une activité militaire hors du service les examens de conduite pour les voitures automobiles légères qui ne sont pas tout-terrain, pour autant qu’elles soient titulaires du permis de conduire civil de la catégorie B. Le SAT communique à l’OCRNA le nom des experts qu’il a désignés.[^77]
 
 ## Section 4 Octroi de l’autorisation de conduire militaire et contrôles subséquents
 
-###### Art. 32[^81] Compétence
+###### Art. 32[^78] Compétence
 
 <sup>1</sup> L’OCRNA délivre l’autorisation de conduire militaire et ordonne les éventuelles conditions et restrictions militaires.
 
-<sup>2</sup> Il fait en sorte que les données visées à l’art. 6, let. a, de l’ordonnance du 30 novembre 2018 sur le système d’information relatif à l’admission à la circulation[^82] soient transmises au sous‑système SIAC-Personnes.
+<sup>2</sup> Il fait en sorte que les données visées à l’art. 6, let. a, de l’ordonnance du 30 novembre 2018 sur le système d’information relatif à l’admission à la circulation[^79] soient transmises au sous‑système SIAC-Personnes.
 
-###### Art. 33[^83] Validité; inscription
+###### Art. 33[^80] Validité; inscription
 
 L’autorisation de conduire militaire a une validité illimitée et est inscrite dans le permis de conduire au format de carte de crédit (PCC). Les dispositions de l’art. 34 sont réservées. L’autorisation reste valable pour les activités militaires hors du service après la libération de l’obligation de servir.
 
@@ -365,19 +368,19 @@ L’autorisation de conduire militaire a une validité illimitée et est inscrit
 
 ###### Art. 35 Contrôle médical par un médecin-conseil
 
-<sup>1</sup> Conformément aux prescriptions civiles, les détenteurs d’une autorisation de conduire militaire pour la catégorie principale 930 sont convoqués par l’autorité civile compétente à un contrôle médical par un médecin-conseil. S’ils ne sont pas ou plus assujettis à l’obligation de se soumettre à un contrôle médical civil, l’OCRNA les convoque conformément aux dispositions de l’art. 27, al. 1, OAC[^84] à un contrôle médical effectué par le médecin de troupe jusqu’à leur libération des obligations militaires.[^85]
+<sup>1</sup> Conformément aux prescriptions civiles, les détenteurs d’une autorisation de conduire militaire pour la catégorie principale 930 sont convoqués par l’autorité civile compétente à un contrôle médical par un médecin-conseil. S’ils ne sont pas ou plus assujettis à l’obligation de se soumettre à un contrôle médical civil, l’OCRNA les convoque conformément aux dispositions de l’art. 27, al. 1, OAC[^81] à un contrôle médical effectué par le médecin de troupe jusqu’à leur libération des obligations militaires.[^82]
 
-<sup>2</sup> L’OCRNA convoque les détenteurs d’une autorisation de conduire militaire pour les catégories principales 950 et 960 conformément aux dispositions de l’art. 27, al. 1, OAC à un contrôle médical effectué par le médecin de troupe jusqu’à leur libération des obligations militaires.[^86]
+<sup>2</sup> L’OCRNA convoque les détenteurs d’une autorisation de conduire militaire pour les catégories principales 950 et 960 conformément aux dispositions de l’art. 27, al. 1, OAC à un contrôle médical effectué par le médecin de troupe jusqu’à leur libération des obligations militaires.[^83]
 
-<sup>3</sup> Pour les détenteurs d’une autorisation de conduire militaire qui ne sont pas astreints au service militaire et qui conduisent des véhicules à moteur lourds dans le cadre d’activités professionnelles ou d’activités militaires hors du service, le contrôle relevant de la médecine du trafic est régi par l’art. 27, al. 1, OAC.[^87]
+<sup>3</sup> Pour les détenteurs d’une autorisation de conduire militaire qui ne sont pas astreints au service militaire et qui conduisent des véhicules à moteur lourds dans le cadre d’activités professionnelles ou d’activités militaires hors du service, le contrôle relevant de la médecine du trafic est régi par l’art. 27, al. 1, OAC.[^84]
 
-<sup>4</sup> L’OCRNA édicte, en accord avec la FOAP log, des directives concernant le contrôle médical visé à l’al. 3 pour définir en particulier le médecin compétent.[^88]
+<sup>4</sup> L’OCRNA édicte, en accord avec la FOAP log, des directives concernant le contrôle médical visé à l’al. 3 pour définir en particulier le médecin compétent.[^85]
 
 ###### Art. 36 Cours préparatoire pour conducteurs de véhicules
 
-<sup>1</sup> Au début de la période de service militaire, les conducteurs de véhicules de toutes les catégories doivent suivre un cours préparatoire adapté à leur fonction.[^89]
+<sup>1</sup> Au début de la période de service militaire, les conducteurs de véhicules de toutes les catégories doivent suivre un cours préparatoire adapté à leur fonction.[^86]
 
-<sup>2</sup> La FOAP log édicte les prescriptions et les exigences requises et fixe la durée de validité du cours préparatoire.[^90]
+<sup>2</sup> La FOAP log édicte les prescriptions et les exigences requises et fixe la durée de validité du cours préparatoire.[^87]
 
 <sup>3</sup> Les commandants de troupe sont responsables de l’exécution.
 
@@ -385,7 +388,7 @@ L’autorisation de conduire militaire a une validité illimitée et est inscrit
 
 ###### Art. 37 Retrait du permis de conduire civil
 
-<sup>1</sup> Toute personne dont le permis de conduire civil a été retiré est également privée de l’autorisation de conduire des véhicules durant le service militaire. Si le retrait du permis a lieu pendant le service militaire, les conducteurs doivent l’annoncer sans délai au commandant de troupe.[^91]
+<sup>1</sup> Toute personne dont le permis de conduire civil a été retiré est également privée de l’autorisation de conduire des véhicules durant le service militaire. Si le retrait du permis a lieu pendant le service militaire, les conducteurs doivent l’annoncer sans délai au commandant de troupe.[^88]
 
 <sup>2</sup> Lorsqu’il y a motif à retirer un permis de conduire civil pendant le service militaire, le commandant de troupe, les organes de la police militaire ou de la justice militaire en informent l’OCRNA.
 
@@ -398,12 +401,12 @@ L’autorisation de conduire militaire a une validité illimitée et est inscrit
 L’OCRNA retire au militaire l’autorisation de conduire militaire:
 
 - a. lorsque le permis de conduire civil lui a été retiré à plusieurs reprises ou définitivement;
-- b.[^92] lorsqu’il ne satisfait plus aux exigences imposées aux conducteurs de véhicules militaires;
-- c.[^93] lorsqu’il enfreint les prescriptions militaires relatives à la consommation d'alcool ou de stupéfiants;
-- d.[^94] lorsqu’il ne satisfait plus aux exigences ou aux conditions préalables d’octroi du permis de conduire civil ou de l’autorisation de conduire militaire;
-- e.[^95] lorsqu’il ne satisfait plus aux exigences médicales.
+- b.[^89] lorsqu’il ne satisfait plus aux exigences imposées aux conducteurs de véhicules militaires;
+- c.[^90] lorsqu’il enfreint les prescriptions militaires relatives à la consommation d'alcool ou de stupéfiants;
+- d.[^91] lorsqu’il ne satisfait plus aux exigences ou aux conditions préalables d’octroi du permis de conduire civil ou de l’autorisation de conduire militaire;
+- e.[^92] lorsqu’il ne satisfait plus aux exigences médicales.
 
-<sup>2</sup> L’autorisation de conduire militaire est retirée pour toutes les catégories. Pour les militaires qui sont déclarés aptes au service militaire uniquement dans des fonctions particulières conformément à l’annexe 1, ch. 4, OAMAS[^96], toutes les autorisations de conduire militaires sont retirées à l’exception des catégories visées à l’art. 25, al. 4.[^97]
+<sup>2</sup> L’autorisation de conduire militaire est retirée pour toutes les catégories. Pour les militaires qui sont déclarés aptes au service militaire uniquement dans des fonctions particulières conformément à l’annexe 1, ch. 4, OAMAS[^93], toutes les autorisations de conduire militaires sont retirées à l’exception des catégories visées à l’art. 25, al. 4.[^94]
 
 <sup>3</sup> Une plainte de service peut être déposée contre le retrait d’une autorisation de conduire militaire.
 
@@ -411,13 +414,13 @@ L’OCRNA retire au militaire l’autorisation de conduire militaire:
 
 ## Section 1 Dérogations aux exigences techniques civiles pour véhicules à routiers
 
-###### Art. 39[^98] Principe
+###### Art. 39[^95] Principe
 
-Dans certains cas justifiés, l’OCRNA peut ordonner des dérogations à l’OETV[^99] ainsi qu’aux prescriptions relatives aux dimensions et au poids des véhicules et de leur chargement.
+Dans certains cas justifiés, l’OCRNA peut ordonner des dérogations à l’OETV[^96] ainsi qu’aux prescriptions relatives aux dimensions et au poids des véhicules et de leur chargement.
 
 ###### Art. 40 Véhicules à chenilles
 
-<sup>1</sup> Il n’est pas nécessaire d’équiper les véhicules à chenilles d’enregistreurs de données ni de tachygraphes.[^100]
+<sup>1</sup> Il n’est pas nécessaire d’équiper les véhicules à chenilles d’enregistreurs de données ni de tachygraphes.[^97]
 
 <sup>2</sup> L’obligation de contrôle périodique est supprimée pour les véhicules à chenilles; le contrôle périodique est remplacé par des contrôles techniques réguliers dans le cadre de la maintenance.
 
@@ -425,13 +428,13 @@ Dans certains cas justifiés, l’OCRNA peut ordonner des dérogations à l’OE
 
 <sup>1</sup> Les prescriptions relatives aux exigences techniques pour les véhicules routiers ainsi que pour la construction, l’équipement, les dimensions et le poids des véhicules (puissance du moteur, émissions de fumée et de gaz d’échappement, niveau sonore, etc.) qui étaient en vigueur au moment de l’établissement de la réception par type du véhicule sont également applicables aux véhicules militaires du même type mis en circulation ultérieurement.
 
-<sup>1bis</sup> L’installation de sièges supplémentaires dans le compartiment de charge des véhicules à moteur lourds, notamment des camions, peut être autorisée.[^101]
+<sup>1bis</sup> L’installation de sièges supplémentaires dans le compartiment de charge des véhicules à moteur lourds, notamment des camions, peut être autorisée.[^98]
 
-<sup>2</sup> Les prescriptions de l’ADR[^102] ainsi que du SDR[^103] qui concernent la construction et l’équipement des véhicules ne sont pas applicables aux véhicules militaires pour le transport en colis, qui ont été mis en circulation avant le 1<sup>er</sup> janvier 2000 et dont l’usage est soumis aux annexes 1 et 2 de la présente ordonnance. Elles sont en revanche applicables aux véhicules équipés de citernes fixes (véhicules-citernes), de citernes démontables, de conteneurs-citernes, de caisses mobiles citernes ou de citernes mobiles ainsi qu’aux véhicules batteries et aux conteneurs à gaz à éléments multiples (CGEM). Les exceptions figurent dans l’annexe 1.[^104]
+<sup>2</sup> Les prescriptions de l’ADR[^99] ainsi que du SDR[^100] qui concernent la construction et l’équipement des véhicules ne sont pas applicables aux véhicules militaires pour le transport en colis, qui ont été mis en circulation avant le 1<sup>er</sup> janvier 2000 et dont l’usage est soumis aux annexes 1 et 2 de la présente ordonnance. Elles sont en revanche applicables aux véhicules équipés de citernes fixes (véhicules-citernes), de citernes démontables, de conteneurs-citernes, de caisses mobiles citernes ou de citernes mobiles ainsi qu’aux véhicules batteries et aux conteneurs à gaz à éléments multiples (CGEM). Les exceptions figurent dans l’annexe 1.[^101]
 
-<sup>3</sup> Les véhicules blindés à roues ou à chenilles pourvus d’un système d’extinction de bord ou d’un extincteur de 2 kg au moins sont exemptés de l’obligation d’être équipés d’extincteurs conformément à l’art. 114, al. 2, OETV[^105].[^106]
+<sup>3</sup> Les véhicules blindés à roues ou à chenilles pourvus d’un système d’extinction de bord ou d’un extincteur de 2 kg au moins sont exemptés de l’obligation d’être équipés d’extincteurs conformément à l’art. 114, al. 2, OETV[^102].[^103]
 
-<sup>3bis</sup> Les véhicules blindés à roues sont traités comme les véhicules à chenilles en ce qui concerne la mesure de la fumée, des gaz d’échappement et de l’évaporation. Les autres véhicules militaires doivent remplir les normes relatives à la fumée, aux gaz d’échappement et à l’évaporation dans la mesure admissible pour leur engagement.[^107]
+<sup>3bis</sup> Les véhicules blindés à roues sont traités comme les véhicules à chenilles en ce qui concerne la mesure de la fumée, des gaz d’échappement, de l’évaporation et des émissions sonores. Les autres véhicules militaires doivent remplir les normes relatives à la fumée, aux gaz d’échappement, à l’évaporation et aux émissions sonores dans la mesure admissible pour leur engagement.[^104]
 
 <sup>4</sup> Les intervalles des contrôles périodiques pour les véhicules militaires sont fixés par l’OCRNA.
 
@@ -445,9 +448,9 @@ La compétence pour la réception par type appartient à l’OCRNA, pour autant 
 
 <sup>1</sup> Les véhicules militaires circulent en règle générale avec des plaques de contrôle militaires. Lorsqu’ils sont utilisés par la troupe, ils doivent porter la plaque distinctive de la formation.
 
-<sup>2</sup> La remise de véhicules militaires à des tiers est régie par l’art. 8 OVCC[^108].[^109]
+<sup>2</sup> La remise de véhicules militaires à des tiers est régie par l’art. 8 OVCC[^105].[^106]
 
-###### Art. 43a[^110] Exigences formelles relatives aux plaques de contrôle militaires
+###### Art. 43a[^107] Exigences formelles relatives aux plaques de contrôle militaires
 
 <sup>1</sup> Les plaques de contrôle militaires doivent avoir une forme rectangulaire.
 
@@ -479,7 +482,7 @@ Les véhicules de location circulent avec des plaques de contrôle cantonales. L
 
 ## Section 3 Utilisation des véhicules
 
-###### Art. 46a[^111] Utilisation de véhicules militaires
+###### Art. 46a[^108] Utilisation de véhicules militaires
 
 Le chauffeur ne conduira des véhicules militaires que s’il a été habilité, expressément ou d’après les circonstances, à entreprendre une course.
 
@@ -491,21 +494,21 @@ Le chauffeur ne conduira des véhicules militaires que s’il a été habilité,
 
 Les civils ne sont pas autorisés à prendre place à bord de véhicules militaires. Font exception les personnes civiles qui:
 
-- a.[^112] participent à un exercice militaire, à une activité de service de la troupe ou à une manifestation militaire hors du service;
+- a.[^109] participent à un exercice militaire, à une activité de service de la troupe ou à une manifestation militaire hors du service;
 - b. doivent être transportées en qualité de visiteurs lors d’un exercice militaire, d’une journée de visite, d’une remise de drapeau ou d’étendard, d’une cérémonie de promotion ou d’une manifestation militaire hors du service;
-- c.[^113] assistent à des visites guidées militaires ou doivent être transportées dans le cadre d’engagements de la troupe autorisés selon l’ordonnance du 21 août 2013 concernant l’appui d’activités civiles et d’activités hors du service avec des moyens militaires[^114];
+- c.[^110] assistent à des visites guidées militaires ou doivent être transportées dans le cadre d’engagements de la troupe autorisés selon l’ordonnance du 21 août 2013 concernant l’appui d’activités civiles et d’activités hors du service avec des moyens militaires[^111];
 - d. doivent être transportées pour d’autres raisons inhérentes au service ou pour des raisons d’ordre militaire;
-- e. sont transportées en cas d’urgence ou pour porter secours.[^115]
+- e. sont transportées en cas d’urgence ou pour porter secours.[^112]
 
-<sup>3</sup> …[^116]
+<sup>3</sup> …[^113]
 
-###### Art. 48[^117] Utilisation de véhicules civils à des fins privées
+###### Art. 48[^114] Utilisation de véhicules civils à des fins privées
 
 L’utilisation de véhicules civils à des fins privées pendant le service militaire n’est autorisée que pour l’entrée au service, les congés et après le licenciement. Dans les cas justifiés, le commandant peut accorder des dérogations.
 
 ###### Art. 49 Utilisation de véhicules civils à des fins de service
 
-<sup>1</sup> Dans des cas particuliers, l’utilisation temporaire de véhicules civils à des fins de service peut être autorisée. Les art. 105 à 109 OAA[^118] sont applicables.[^119]
+<sup>1</sup> Dans des cas particuliers, l’utilisation temporaire de véhicules civils à des fins de service peut être autorisée. Les art. 105 à 109 OAA[^115] sont applicables.[^116]
 
 <sup>2</sup> Les restrictions d’utilisation pour les véhicules de travail civils et les véhicules agricoles civils ne sont pas applicables lorsque ces véhicules sont utilisés par la troupe.
 
@@ -513,19 +516,19 @@ L’utilisation de véhicules civils à des fins privées pendant le service mil
 
 <sup>1</sup> Des personnes ne peuvent être transportées sur les ponts de véhicules militaires que si ces derniers sont équipés de parois latérales suffisamment hautes. Il est interdit de rester debout, de se pencher hors du véhicule et de s’asseoir sur les parois latérales ou arrières. Une aération suffisante doit être assurée.
 
-<sup>2</sup> Le transport de personnes est interdit sur les ponts de véhicules militaires munis de plates-formes élévatrices ou de superstructures interchangeables mobiles.[^120]
+<sup>2</sup> Le transport de personnes est interdit sur les ponts de véhicules militaires munis de plates-formes élévatrices ou de superstructures interchangeables mobiles.[^117]
 
 <sup>3</sup> Les passagers ne doivent pas être mis en péril par les objets ou les marchandises transportés.
 
-<sup>4</sup> …[^121]
+<sup>4</sup> …[^118]
 
 <sup>5</sup> Il est interdit de transporter des passagers sur la superstructure de véhicules blindés à roues ou à chenilles. Sur les autres véhicules spéciaux et de travail, les passagers peuvent si nécessaire rester en dehors de la cabine pendant le déplacement. Il doivent pouvoir se tenir solidement.
 
-<sup>6</sup> …[^122]
+<sup>6</sup> …[^119]
 
 <sup>7</sup> Les militaires sont autorisés à se tenir debout sur le véhicule pour dérouler et enrouler des tuyaux de sapeurs-pompiers pour autant qu’ils puissent se tenir solidement et que le déplacement s’effectue à une vitesse n’excédant pas 30 km/h.
 
-<sup>8</sup> Les militaires ne peuvent être passagers de véhicules conduits par des personnes portant un masque de protection ou roulant avec des lucarnes fermées, avec des appareils de vision nocturnes ou des amplificateurs de lumière que si les mesures de sécurité visées à l’art. 69 ont été prises.[^123]
+<sup>8</sup> Les militaires ne peuvent être passagers de véhicules conduits par des personnes portant un masque de protection ou roulant avec des lucarnes fermées, avec des appareils de vision nocturnes ou des amplificateurs de lumière que si les mesures de sécurité visées à l’art. 69 ont été prises.[^120]
 
 ###### Art. 51 Construction de lignes de troupe
 
@@ -552,7 +555,7 @@ Les prescriptions suivantes sont applicables durant la construction de lignes à
 
 <sup>2</sup> Les luges à moteur peuvent remorquer deux skieurs traçant une piste de ski de fond.
 
-<sup>3</sup> Les skieurs se tiennent à la corde de manière à pouvoir la lâcher immédiatement. Avant le départ, le conducteur explique aux skieurs remorqués le comportement à observer.[^124]
+<sup>3</sup> Les skieurs se tiennent à la corde de manière à pouvoir la lâcher immédiatement. Avant le départ, le conducteur explique aux skieurs remorqués le comportement à observer.[^121]
 
 ## Section 4 Véhicules spéciaux et transports exceptionnels
 
@@ -560,17 +563,19 @@ Les prescriptions suivantes sont applicables durant la construction de lignes à
 
 <sup>1</sup>
 
-Les déplacements de véhicules blindés à roues et de véhicules militaires spéciaux ainsi que les transports exceptionnels en dehors des enceintes des casernes, des places d’exercice et de secteurs analogues sont possibles sans autorisation spéciale pour autant que les dimensions et poids suivants ne soient pas dépassés:[^125]
+Les déplacements de véhicules blindés à roues et de véhicules militaires spéciaux ainsi que les transports exceptionnels en dehors des enceintes des casernes, des places d’exercice et de secteurs analogues sont possibles sans autorisation spéciale pour autant que les dimensions et poids suivants ne soient pas dépassés:[^122]
 
 - a. longueur de 30 m;
 - b. chargement en porte-à-faux de 3 m vers l’avant, mesuré à partir du centre du dispositif de direction ou de 5 m vers l’arrière, mesuré à partir du centre de l’essieu arrière ou du pivot des axes arrières;
 - c. largeur de 3 m;
-- d.[^126] ...
+- d.[^123] ...
 - e. hauteur de 4 m;
-- f.[^127] poids effectif de 44 t;
-- g.[^128] charge par essieu de 12 t pour les essieux simples, de 20 t pour les essieux doubles et de 30 t pour les essieux triples.
+- f.[^124] poids effectif de 44 t;
+- g.[^125] charge par essieu de 12 t pour les essieux simples, de 20 t pour les essieux doubles et de 30 t pour les essieux triples.
 
 <sup>2</sup> Une autorisation de l’OCRNA est requise lorsque les dimensions et le poids excèdent les limites définies dans l’al. 1. L’OCRNA consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires. Les autorisations de longue durée doivent être limitées à 36 mois.
+
+<sup>3</sup> Le transport de marchandises divisibles est interdit lors des déplacements soumis à autorisation visés à l’al. 2. Sont exceptés les véhicules pour systèmes des troupes du génie et du sauvetage définis par l’OCRNA.[^126]
 
 ###### Art. 55 Transport de marchandises au moyen de véhicules de travail
 
@@ -583,37 +588,48 @@ Le transport par la troupe de marchandises et de charges au moyen de véhicules 
 
 ###### Art. 56 Courses avec des véhicules à chenilles
 
-<sup>1</sup> Les courses avec des véhicules à chenilles de la catégorie principale 950 en dehors des enceintes des casernes, des enceintes des exploitations logistiques de l’armée et des places d’exercice sont en principe soumises à une autorisation de la police militaire. Celle-ci consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires.[^129]
+<sup>1</sup> Les courses avec des véhicules à chenilles de la catégorie principale 950 en dehors des enceintes des casernes, des enceintes des exploitations logistiques de l’armée et des places d’exercice sont en principe soumises à une autorisation de la police militaire. Celle-ci consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires.[^127]
 
 <sup>2</sup>
 
 Peuvent circuler sans autorisation, hormis sur les autoroutes et les semi-autoroutes:
 
-- a.[^130] les chars de sauvetage pour porter secours;
+- a.[^128] les chars de sauvetage pour porter secours;
 - b. les chars de grenadiers de la série M-113;
 - c. les véhicules à chenilles de transport M-548;
 - d. tous les véhicules à chenilles sur les routes de la classe P1 indiquées sur les cartes routières pour chars.
 
-###### Art. 57 Mesures de sécurité pour les courses avec véhicules à roues et à chenilles blindés[^131]
+###### Art. 57 Mesures de sécurité pour les courses avec véhicules à roues et à chenilles blindés[^129]
 
 <sup>1</sup> L’itinéraire pour tous les déplacements de véhicules à chenilles en dehors des enceintes de casernes, des enceintes des exploitations logistiques de l’armée et des places d’exercice doit être reconnu immédiatement avant le mouvement.
 
-<sup>2</sup> La distance entre les véhicules à roues et à chenilles blindés doit être d’au moins 50 m durant la course, sauf dans le périmètre d’une caserne, de la Base logistique de l’armée, de places de tir ainsi que de places et de villages d’exercice.[^132]
+<sup>2</sup> La distance entre les véhicules à chenilles doit être d’au moins 50 m durant le déplacement, sauf dans le périmètre d’une caserne, de la Base logistique de l’armée, de places de tir ainsi que de places et de villages d’exercice.[^130]
 
-<sup>2bis</sup> Si le véhicule à roues ou à chenilles blindé a une largeur hors normes, il convient de le signaler avec les moyens adéquats lorsqu’il se déplace en dehors des enceintes de casernes, des enceintes des exploitations logistiques de l’armée, des places de tir, des places d’exercice et des villages d’exercice.[^133]
+<sup>2bis</sup> Si le véhicule à roues ou à chenilles blindé a une largeur hors normes, il convient de le signaler avec les moyens adéquats lorsqu’il se déplace en dehors des enceintes de casernes, des enceintes des exploitations logistiques de l’armée, des places de tir, des places d’exercice et des villages d’exercice.[^131]
 
 <sup>3</sup> L’équipage des véhicules à chenilles ne peut autoriser les autres usagers de la route à dépasser que si la manœuvre satisfait aux règles générales de la circulation. Pour autant que tout danger soit exclu, le signal de dépassement peut également être donné, à titre exceptionnel, aux endroits où des signaux ou des marquages sur la chaussée interdisent le dépassement.
 
 <sup>4</sup> Le dépassement par les autres usagers de la route doit être facilité, par l’arrêt si nécessaire.
 
-<sup>5</sup> Lors de déplacements en dehors du périmètre d’une caserne, de la Base logistique de l’armée, de places de tir ainsi que de places et de villages d’exercice, un véhicule d’accompagnement muni d’un feu orange de danger enclenché doit se trouver à l’avant de la colonne ou devant le véhicule à chenilles isolé. Sur les autoroutes et les semi-autoroutes, le véhicule d’accompagnement doit rouler derrière la colonne ou le véhicule à chenilles isolé.[^134]
+<sup>5</sup> Lors de déplacements en dehors du périmètre d’une caserne, de la Base logistique de l’armée, de places de tir ainsi que de places et de villages d’exercice, un véhicule d’accompagnement muni d’un feu orange de danger enclenché doit se trouver à l’avant de la colonne ou devant le véhicule à chenilles isolé. Sur les autoroutes et les semi-autoroutes, le véhicule d’accompagnement doit rouler derrière la colonne ou le véhicule à chenilles isolé.[^132]
 
 <sup>6</sup>
 
 Peuvent circuler sans véhicule d’accompagnement, hormis sur les autoroutes et les semi-autoroutes:
 
 - a. les chars de grenadiers de la série M-113;
-- b. les véhicules à chenilles de transport M-548.[^135]
+- b. les véhicules à chenilles de transport M-548.[^133]
+
+###### Art. 57a[^134] Comportement dans la circulation
+
+<sup>1</sup> Pour des raisons impératives et à condition d’observer des mesures de sécurité suffisantes, il est autorisé de déroger aux règles de la circulation ainsi qu’aux obligations indiquées par des signaux ou des marquages sur la chaussée avec des véhicules militaires spéciaux ou lors de transports exceptionnels. Cette règle s’applique par analogie aux véhicules d’accompagnement.
+
+<sup>2</sup>
+
+Les distances de sécurité doivent dans tous les cas être respectées pour:
+
+- a. les véhicules blindés à roues lors de déplacements en formation (art. 67, al. 1);
+- b. les véhicules à chenilles (art. 57, al. 2).
 
 # Chapitre 5 Transports de marchandises dangereuses
 
@@ -623,13 +639,13 @@ Peuvent circuler sans véhicule d’accompagnement, hormis sur les autoroutes et
 
 <sup>2</sup> Le DDPS est compétent pour modifier les annexes 1 et 2 de la présente ordonnance, en accord avec le DETEC.
 
-###### Art. 59[^136] Instruction[^137]
+###### Art. 59[^135] Instruction[^136]
 
 <sup>1</sup> Toute personne qui transporte des marchandises dangereuses doit avoir suivi une formation appropriée.
 
-<sup>2</sup> L’OCRNA définit les directives pour l’instruction et les examens sur la base des prescriptions ADR[^138].
+<sup>2</sup> L’OCRNA définit les directives pour l’instruction et les examens sur la base des prescriptions ADR[^137].
 
-<sup>3</sup> Il peut confier cette tâche à des tiers.[^139]
+<sup>3</sup> Il peut confier cette tâche à des tiers.[^138]
 
 # Chapitre 6 Règles concernant la circulation des véhicules
 
@@ -637,15 +653,15 @@ Peuvent circuler sans véhicule d’accompagnement, hormis sur les autoroutes et
 
 ###### Art. 60 Aptitude à conduire du conducteur
 
-<sup>1</sup> Toute personne qui conduit un véhicule pendant le service militaire ou lors d’activités militaires hors du service, ou en sa qualité de membre du personnel civil du Groupement Défense lors d’un engagement militaire au sens de l’art. 65*c* LAAM, doit être apte à la conduite. Elle est tenue d’informer son supérieur de tout ce qui pourrait entraver ou rendre impossible la conduite du véhicule. Le conducteur est dans tous les cas réputé inapte à la conduite lorsqu’il contrevient aux prescriptions des art. 60 à 63.[^140]
+<sup>1</sup> Toute personne qui conduit un véhicule pendant le service militaire ou lors d’activités militaires hors du service, ou en sa qualité de membre du personnel civil du Groupement Défense lors d’un engagement militaire au sens de l’art. 65*c* LAAM, doit être apte à la conduite. Elle est tenue d’informer son supérieur de tout ce qui pourrait entraver ou rendre impossible la conduite du véhicule. Le conducteur est dans tous les cas réputé inapte à la conduite lorsqu’il contrevient aux prescriptions des art. 60 à 63.[^139]
 
 <sup>2</sup> En principe, les supérieurs surveillent l’aptitude à conduire des conducteurs de véhicules.
 
-<sup>3</sup> L’aptitude à la conduite du personnel militaire et des enseignants spécialisés, qui conduisent des véhicules militaires durant leurs activités professionnelles, est régie par la législation civile sur la circulation routière. Les art. 61 à 63 ne s’appliquent pas à eux.[^141]
+<sup>3</sup> L’aptitude à la conduite du personnel militaire et des enseignants spécialisés, qui conduisent des véhicules militaires durant leurs activités professionnelles, est régie par la législation civile sur la circulation routière. Les art. 61 à 63 ne s’appliquent pas à eux.[^140]
 
-###### Art. 61[^142] Temps de repos et temps passé au volant
+###### Art. 61[^141] Temps de repos et temps passé au volant
 
-<sup>1</sup> Toute personne qui conduit un véhicule à moteur pendant le service militaire doit à tout moment de cette activité avoir eu au moins six heures de repos consécutives dans les 24 heures qui précèdent.[^143]
+<sup>1</sup> Toute personne qui conduit un véhicule à moteur pendant le service militaire doit à tout moment de cette activité avoir eu au moins six heures de repos consécutives dans les 24 heures qui précèdent.[^142]
 
 <sup>2</sup> Lors d’exercices, le temps de repos peut être réparti sur plusieurs périodes. Dans ce cas, le temps de repos doit totaliser au moins huit heures. Il peut être réparti en blocs de quatre heures plus deux fois deux heures, en une fois cinq plus une fois trois heures, ou en deux blocs de quatre heures.
 
@@ -653,34 +669,34 @@ Peuvent circuler sans véhicule d’accompagnement, hormis sur les autoroutes et
 
 Est considéré comme temps de repos:
 
-- a.[^144] le temps durant lequel le conducteur n’exerce aucune activité de service et durant lequel il a la possibilité de dormir;
+- a.[^143] le temps durant lequel le conducteur n’exerce aucune activité de service et durant lequel il a la possibilité de dormir;
 - b. les congés généraux (sans les trajets de l’aller et du retour).
 
 <sup>4</sup> Les pauses ordonnées pour les repas ne sont pas considérées comme du temps de repos.
 
 <sup>5</sup> Le temps effectif de conduite ne doit pas dépasser dix heures sur une période de 24 heures.
 
-###### Art. 62[^145] Contrôle du temps d’engagement
+###### Art. 62[^144] Contrôle du temps d’engagement
 
 Toute personne qui conduit un véhicule à moteur pendant le service militaire doit tenir un contrôle du temps d’engagement sur les 24 heures précédant la course et le porter sur elle.
 
-###### Art. 63[^146] Consommation d’alcool et de stupéfiants
+###### Art. 63[^145] Consommation d’alcool et de stupéfiants
 
-<sup>1</sup> Toute personne qui sait ou qui, compte tenu des circonstances, peut savoir qu’elle devra conduire un véhicule à moteur durant un service militaire ou une activité militaire hors du service ne doit consommer aucune boisson alcoolisée pendant les six heures qui précèdent le début de la course.[^147]
+<sup>1</sup> Toute personne qui sait ou qui, compte tenu des circonstances, peut savoir qu’elle devra conduire un véhicule à moteur durant un service militaire ou une activité militaire hors du service ne doit consommer aucune boisson alcoolisée pendant les six heures qui précèdent le début de la course.[^146]
 
-<sup>2</sup> Il ne doit en aucun cas conduire de véhicule s’il présente une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus ou un taux d’alcool dans le sang de 0,10 pour mille ou plus, ou s’il a une quantité d’alcool dans l’organisme entraînant ce taux d’alcool dans le sang.[^148]
+<sup>2</sup> Il ne doit en aucun cas conduire de véhicule s’il présente une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus ou un taux d’alcool dans le sang de 0,10 pour mille ou plus, ou s’il a une quantité d’alcool dans l’organisme entraînant ce taux d’alcool dans le sang.[^147]
 
 <sup>3</sup> Le conducteur est dans tous les cas réputé inapte à la conduite lorsqu’il a consommé des stupéfiants.
 
 <sup>4</sup> Le chauffeur doit immédiatement annoncer au médecin de troupe toute consommation de médicaments ou d’autres substances susceptibles d’entraver l’aptitude à conduire, et informer son supérieur de la diminution de son aptitude à conduire. Dans ce cas, le conducteur n’est pas autorisé à prendre le volant.
 
-###### Art. 63a[^149] Procédure
+###### Art. 63a[^148] Procédure
 
 <sup>1</sup> Les autorités militaires compétentes constatent la violation de l’interdiction de consommer de l’alcool conformément aux directives de la législation civile sur la circulation routière.
 
-<sup>2</sup> Si le contrôle de l’alcool dans l’air expiré est effectué au moyen d’un éthylotest conformément à l’art. 11 de l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière[^150], la violation de l’interdiction de consommer de l’alcool est considérée comme constatée lorsque le résultat inférieur des deux mesures correspond à une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus, mais de moins de 0,40 mg/l et que le conducteur reconnaît ce résultat par voie de signature.
+<sup>2</sup> Si le contrôle de l’alcool dans l’air expiré est effectué au moyen d’un éthylotest conformément à l’art. 11 de l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière[^149], la violation de l’interdiction de consommer de l’alcool est considérée comme constatée lorsque le résultat inférieur des deux mesures correspond à une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus, mais de moins de 0,40 mg/l et que le conducteur reconnaît ce résultat par voie de signature.
 
-###### Art. 63b et 63c[^151]
+###### Art. 63b et 63c[^150]
 
 ## Section 2 Règles de la circulation
 
@@ -690,11 +706,11 @@ Toute personne qui conduit un véhicule à moteur pendant le service militaire d
 
 <sup>2</sup> Les exceptions aux règles de la circulation civile ne peuvent être appliquées que lorsque des besoins militaires l’exigent et que les mesures nécessaires ont été prises pour garantir la sécurité et pour préserver l’intérêt des autres usagers de la route. Ces exceptions ne peuvent en aucun cas être appliquées sur les autoroutes et les semi-autoroutes.
 
-###### Art. 65[^152] Vitesses maximales
+###### Art. 65[^151] Vitesses maximales
 
 <sup>1</sup> L’OCRNA est compétent pour limiter la vitesse autorisée pour des types de véhicules et pour des trains routiers. Il inscrit ces restrictions dans le permis de circulation.
 
-<sup>2</sup> …[^153]
+<sup>2</sup> …[^152]
 
 <sup>3</sup> Sur les autoroutes et les semi-autoroutes, les véhicules à chenilles peuvent être conduits à la vitesse maximale d’exploitation en tenant compte de l’état des routes ainsi que des conditions de circulation et de visibilité.
 
@@ -705,7 +721,7 @@ Toute personne qui conduit un véhicule à moteur pendant le service militaire d
 Ne peuvent circuler sur les autoroutes et les semi-autoroutes qu’avec l’autorisation de l’OCRNA:
 
 - a. les formations de plus de 30 voitures automobiles ou des fractions de formations qui se suivent à moins d’une heure et comprennent au total plus de 30 voitures automobiles;
-- b. les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.[^154]
+- b. les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.[^153]
 
 <sup>2</sup> Les exercices de combat, le jalonnement, les défilés et la construction de lignes sont interdits sur les autoroutes et les semi-autoroutes.
 
@@ -721,25 +737,25 @@ Ne peuvent circuler sur les autoroutes et les semi-autoroutes qu’avec l’auto
 
 ###### Art. 68 Éclairage
 
-<sup>1</sup> De jour, les véhicules à moteur militaires circulent avec les feux de croisement ou les feux de circulation diurne allumés.[^155]
+<sup>1</sup> De jour, les véhicules à moteur militaires circulent avec les feux de croisement ou les feux de circulation diurne allumés.[^154]
 
-<sup>2</sup> Les véhicules militaires ne peuvent circuler sans éclairage que dans les endroits interdits à la circulation civile et pour autant que toutes les mesures de sécurité nécessaires aient été prises.[^156]
+<sup>2</sup> Les véhicules militaires ne peuvent circuler sans éclairage que dans les endroits interdits à la circulation civile et pour autant que toutes les mesures de sécurité nécessaires aient été prises.[^155]
 
-###### Art. 69[^157] Conduite de véhicules avec masque de protection, lucarnes fermées, <br>appareils de vision nocturne pour conducteurs ou lunettes à amplificateur de lumière
+###### Art. 69[^156] Conduite de véhicules avec masque de protection, lucarnes fermées, <br>appareils de vision nocturne pour conducteurs ou lunettes à amplificateur de lumière
 
 <sup>1</sup> La conduite de véhicules par des personnes portant un masque de protection, avec les lucarnes fermées, avec des appareils de vision nocturne pour conducteurs ou avec des lunettes à amplificateur de lumière n’est autorisée que sur des terrains d’exercice désignés à cet effet et barrés. La troupe s’assure par les moyens adéquats, tels que signaux, plantons ou observateurs, qu’aucun véhicule ou personne civils n’y aient accès.
 
 <sup>2</sup> En cas d’obscurité, des secteurs barrés doivent être définis pour les troupes à pied participant à l’exercice si celles-ci ne disposent pas de lunettes à amplificateur de lumière.
 
-###### Art. 70[^158] Ceintures de sécurité
+###### Art. 70[^157] Ceintures de sécurité
 
 <sup>1</sup> Le port de la ceinture de sécurité est obligatoire dans tous les véhicules qui en sont équipés.
 
-<sup>2</sup> Le commandant et l’observateur tourné vers l’arrière d’un véhicule requérant une autorisation de conduire militaire des catégories 950 et 960 sont dispensés de cette obligation.[^159]
+<sup>2</sup> Le commandant et l’observateur tourné vers l’arrière d’un véhicule requérant une autorisation de conduire militaire des catégories 950 et 960 sont dispensés de cette obligation.[^158]
 
-<sup>3</sup> Si le commandant ordonne de se préparer à sortir rapidement du véhicule, les autres occupants sont également dispensés du port de la ceinture de sécurité.[^160]
+<sup>3</sup> Si le commandant ordonne de se préparer à sortir rapidement du véhicule, les autres occupants sont également dispensés du port de la ceinture de sécurité.[^159]
 
-###### Art. 70a[^161] Casque et équipement de protection
+###### Art. 70a[^160] Casque et équipement de protection
 
 Les militaires portent:
 
@@ -762,11 +778,11 @@ Les montures et les bêtes de trait et de somme engagées par la troupe doivent 
 
 <sup>1</sup> Dans des situations dangereuses, par exemple lors de travaux sur le côté gauche de la chaussée, sur des routes à trafic à grande vitesse, de nuit ou lorsque les conditions météorologiques l’exigent, le feu d’avertissement jaune doit être allumé; si nécessaire, la circulation doit être réglée conformément à l’art. 9.
 
-<sup>2</sup> Tout membre de troupes travaillant sur la route doit au minimum porter un gilet de sécurité réfléchissant et deux jambières réfléchissantes.[^162]
+<sup>2</sup> Tout membre de troupes travaillant sur la route doit au minimum porter un gilet de sécurité réfléchissant et deux jambières réfléchissantes.[^161]
 
-<sup>3</sup> Les personnes de la troupe chargées de la régulation de la circulation doivent en outre porter des gants blancs munis de manchettes et, de nuit, s’équiper d’une lampe-torche.[^163]
+<sup>3</sup> Les personnes de la troupe chargées de la régulation de la circulation doivent en outre porter des gants blancs munis de manchettes et, de nuit, s’équiper d’une lampe-torche.[^162]
 
-###### Art. 74[^164] Pose de lignes téléphoniques et de conduites d’eau
+###### Art. 74[^163] Pose de lignes téléphoniques et de conduites d’eau
 
 Lorsque la troupe pose des lignes téléphoniques ou des conduites d’eau le long de la route ou à travers la route, elle doit prendre les mesures de sécurité et de signalisation nécessaires. Lorsque les conduites sont posées le long de la route, une signalisation n’est nécessaire que lorsque les conduites rétrécissent la route ou entravent la circulation. Une régulation de la circulation est en outre obligatoire sur les ponts de courses.
 
@@ -802,7 +818,7 @@ La police militaire veille d’une manière générale à la sécurité du trafi
 
 Lors de toute infraction aux prescriptions sur la circulation commise par des usagers militaires, les organes de police en avisent le commandant de la personne fautive.
 
-###### Art. 78[^165] Constat de l’inaptitude à conduire; prises de sang et d’urine et autres tests préliminaires
+###### Art. 78[^164] Constat de l’inaptitude à conduire; prises de sang et d’urine et autres tests préliminaires
 
 <sup>1</sup> La police militaire, les organes de la justice militaire ou le commandant de troupe sont habilités à ordonner une prise de sang ou d’urine ou tout autre test préliminaire qui peut s’avérer nécessaire.
 
@@ -814,15 +830,15 @@ Lors de toute infraction aux prescriptions sur la circulation commise par des us
 
 ## Section 1 Conservation des moyens de preuve, recours à la police et à la justice militaire
 
-###### Art. 79 Tachygraphe[^166]
+###### Art. 79 Enregistreur de données et tachygraphe[^165]
 
-<sup>1</sup> Lors de tout accident de la circulation devant être déclaré en vertu de l’art. 83, le support de données ou le feuillet du tachygraphe – si tachygraphe il y a – doit être saisi sur le lieu de l’accident avant tout enlèvement ou déplacement du véhicule.[^167]
+<sup>1</sup> Lors de tout accident de la circulation ou sinistre visé à l’art. 80, le support de données de l’enregistreur ou le feuillet du tachygraphe – si enregistreur de données ou tachygraphe il y a – doit être saisi sur le lieu de l’accident avant tout enlèvement ou déplacement du véhicule.[^166]
 
-<sup>2</sup> Ils doivent être immédiatement envoyés pour examen à la police militaire.[^168]
+<sup>2</sup> Ils doivent être immédiatement envoyés pour examen à la police militaire.[^167]
 
 <sup>3</sup> Il appartient à la troupe de monter un nouveau support de données dans le véhicule avant toute nouvelle utilisation, mais au plus tard après 48 heures.
 
-###### Art. 80[^169] Recours au juge d’instruction militaire et à la police
+###### Art. 80[^168] Recours au juge d’instruction militaire et à la police
 
 <sup>1</sup>
 
@@ -835,7 +851,7 @@ Le recours au juge d’instruction militaire et à la police militaire ou à la 
 
 <sup>2</sup> Le recours à la police militaire ou à la police civile est aussi impératif si le montant total des dommages est d’au moins 5000 francs.
 
-## Section 2[^170] Règlement des dommages
+## Section 2[^169] Règlement des dommages
 
 ###### Art. 81 Responsabilité de la Confédération, participation aux frais
 
@@ -851,33 +867,33 @@ Le recours au juge d’instruction militaire et à la police militaire ou à la 
 
 ## Section 3 Annonces et remise en état
 
-###### Art. 83[^171] Déclaration d’accident et avis de sinistre
+###### Art. 83[^170] Déclaration d’accident et avis de sinistre
 
 <sup>1</sup> Les accidents de la circulation et les sinistres doivent toujours être annoncés au supérieur.
 
-<sup>2</sup> Le supérieur transmet dans les cinq jours les déclarations concernant les accidents de la circulation et les sinistres au Centre de dommages du DDPS, au moyen du formulaire «Déclaration d’accident / Avis de sinistre».[^172]
+<sup>2</sup> Le supérieur transmet dans les cinq jours les déclarations concernant les accidents de la circulation et les sinistres au Centre de dommages du DDPS, au moyen du formulaire «Déclaration d’accident / Avis de sinistre».[^171]
 
-<sup>3</sup> Si des militaires ont été blessés ou tués, il transmet également sans délai la déclaration à l’assurance militaire.[^173]
+<sup>3</sup> Si des militaires ont été blessés ou tués, il transmet également sans délai la déclaration à l’assurance militaire.[^172]
 
 <sup>4</sup> Lorsqu’un véhicule privé est utilisé pour les besoins du service, le conducteur doit en outre informer sa propre assurance automobile.
 
-###### Art. 84[^174]
+###### Art. 84[^173]
 
 ###### Art. 85 Accidents graves; information aux proches
 
-<sup>1</sup> Lors d’accidents graves impliquant des véhicules militaires, une première annonce doit être faite immédiatement au service de piquet du DDPS puis confirmée sans délai au moyen du formulaire approprié, en sus du recours aux personnes et organes visés à l’art. 80 et aux déclarations visées à l’art. 83.[^175]
+<sup>1</sup> Lors d’accidents graves impliquant des véhicules militaires, une première annonce doit être faite immédiatement au service de piquet du DDPS puis confirmée sans délai au moyen du formulaire approprié, en sus du recours aux personnes et organes visés à l’art. 80 et aux déclarations visées à l’art. 83.[^174]
 
 <sup>2</sup> Il est de la responsabilité du commandant compétent d’informer immédiatement les proches de militaires blessés ou décédés.
 
-###### Art. 86[^176]
+###### Art. 86[^175]
 
-###### Art. 87[^177] Remise en état
+###### Art. 87[^176] Remise en état
 
 Les véhicules militaires ayant subi des dommages ne peuvent être réparés qu’après expiration d’un délai d’attente de 14 jours. Les directives d’une autre teneur édictées par les organes d’instruction, l’OCRNA ou le Centre de dommages du DDPS sont réservées.
 
 # Chapitre 9 Dispositions finales
 
-**Art. 88***[^178]* Exécution
+**Art. 88**[^177] Exécution
 
 <sup>1</sup> La BLA édicte les directives nécessaires à l’exécution de la présente ordonnance.
 
@@ -885,19 +901,19 @@ Les véhicules militaires ayant subi des dommages ne peuvent être réparés qu�
 
 ###### Art. 89 Abrogation du droit en vigueur
 
-L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)[^179] est abrogée.
+L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)[^178] est abrogée.
 
 ###### Art. 90 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit.
 
-…[^180]
+…[^179]
 
 ###### Art. 91 Dispositions transitoires
 
-<sup>1</sup> Le permis de conduire militaire de couleur rouge conserve sa validité.[^181]
+<sup>1</sup> Le permis de conduire militaire de couleur rouge conserve sa validité.[^180]
 
-<sup>2</sup> à <sup>4</sup> …[^182]
+<sup>2</sup> à <sup>4</sup> …[^181]
 
 <sup>5</sup> Les remorques militaires mises en service avant le 1<sup>er</sup> janvier 1995 ne sont pas équipées de cales.
 
@@ -905,27 +921,25 @@ Les ordonnances suivantes sont modifiées comme suit.
 
 <sup>7</sup> Il n’est pas nécessaire de se munir du permis de circulation des remorques militaires déjà en service, pour autant que les véhicules tracteurs autorisés et la vitesse maximale permise soient mentionnés sur une plaque fixée à la remorque. Le permis de circulation est déposé au lieu de remise de la remorque.
 
-###### Art. 91a[^183] Dispositions transitoires sur les modifications du 12 novembre 2008
+###### Art. 91a[^182] Dispositions transitoires sur les modifications du 12 novembre 2008
 
 <sup>1</sup> Tous les véhicules blindés à roues de l’armée, mis en circulation pour la première fois après le 1<sup>er</sup> janvier 2004, doivent être équipés d’un enregistreur de données ou d’un tachygraphe avant le 31 décembre 2010.
 
-<sup>2</sup> Les véhicules militaires mis en circulation avant le 1<sup>er</sup> janvier 2000 ne nécessitent pas de certificat d’agrément selon l’ADR[^184] pour les transports en colis de marchandises dangereuses.
+<sup>2</sup> Les véhicules militaires mis en circulation avant le 1<sup>er</sup> janvier 2000 ne nécessitent pas de certificat d’agrément selon l’ADR[^183] pour les transports en colis de marchandises dangereuses.
 
-<sup>3</sup> …[^185]
+<sup>3</sup> …[^184]
 
 <sup>4</sup> Les voitures à huit places PUCH/MBG ainsi que les véhicules militaires de la classe N2 mis en circulation avant le 1<sup>er</sup> mars 2006 et équipés de sièges disposés perpendiculairement au sens de la marche ne doivent pas être équipés de ceintures abdominales.
 
-###### Art. 91b[^186] Disposition transitoire relative à la modification du 27 mai 2015
+###### Art. 91b[^185]
 
-Sauf spécification contraire dans le permis de circulation, les véhicules militaires bâchés munis d’un moteur à allumage par compression et d’un poids total excédant 3,5 tonnes, les remorques pour superstructures interchangeables mobiles de 9,6 t à 2 essieux Lanz+Marti avec superstructure C625 bâchée ainsi que les remorques bâchées des types 85 et 87 peuvent être utilisés jusqu’au 31 décembre 2022 comme unités de transport EX/II selon l’ADR[^187].
-
-###### Art. 91c[^188] Disposition transitoire relative à la modification du 16 novembre 2016
+###### Art. 91c[^186] Disposition transitoire relative à la modification du 16 novembre 2016
 
 <sup>1</sup> Les autorisations de conduire figurant sur un document de couleur jaune peuvent être changées jusqu’au 31 décembre 2017 au plus tard en autorisations de conduire militaires relevant du nouveau droit.
 
 <sup>2</sup> Passé ce délai, elles ne sont plus valables.
 
-###### Art. 91d[^189] Disposition transitoire relative à la modification du 13 février 2019
+###### Art. 91d[^187] Disposition transitoire relative à la modification du 13 février 2019
 
 Les plaques de contrôle militaires qui ne répondent pas aux exigences fixées à l’art. 43*a* peuvent encore être utilisées jusqu’au 30 juin 2019.
 
@@ -943,10 +957,10 @@ Annexe 1
 
 ### 1100 Champ d’application et applicabilité
 
-- 1101 La classification et le transport de marchandises dangereuses sont en principe réglés dans l’ordonnance du 29 novembre 2002 relative au transport de marchandises dangereuses par route (SDR)[^190].
+- 1101 La classification et le transport de marchandises dangereuses sont en principe réglés dans l’ordonnance du 29 novembre 2002 relative au transport de marchandises dangereuses par route (SDR)[^188].
 - 1102
   Les annexes 1 et 2 de la présente ordonnance s’appliquent:
-  - a. à la troupe durant le service militaire lorsque celle-ci intervient en tant qu’expéditeur, transporteur, destinataire, chargeur, emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR[^191];
+  - a. à la troupe durant le service militaire lorsque celle-ci intervient en tant qu’expéditeur, transporteur, destinataire, chargeur, emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR[^189];
   - b. au personnel militaire et aux enseignants spécialisés qui transportent des marchandises dangereuses avec des véhicules militaires durant leurs activités professionnelles;
   - c. au personnel civil du Groupement Défense qui transporte des marchandises dangereuses avec des véhicules de la Confédération en vue de l’accomplissement de ses tâches.
 - 1103
@@ -955,7 +969,7 @@ Annexe 1
   - b. aux transports effectués par des prestataires civils;
   - c. dans le cadre des activités hors du service;
   - d. au transport de marchandises dangereuses ne figurant pas à l’annexe 2, à l’exception des munitions nouvellement acquises;
-  - e. pour les mouvements de déchets, et plus particulièrement de déchets spéciaux ou d’autres déchets soumis à contrôle, à des entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^192].
+  - e. pour les mouvements de déchets, et plus particulièrement de déchets spéciaux ou d’autres déchets soumis à contrôle, à des entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^190].
 - 1104 Les transports de marchandises dangereuses qui n’entrent pas dans le champ d’application des annexes 1 et 2 sont en principe soumis aux prescriptions de transport civiles. Celles-ci peuvent, le cas échéant, être complétées par des dispositions nationales ou internationales telles que des protocoles d’entente (MOU), des règles d’engagement et de comportement (ROE/ROB), des traités multilatéraux ou encore des décisions ou des dérogations limitées dans le temps qui sont octroyées par les autorités nationales compétentes.
 - 1105 Les véhicules militaires munis de citernes fixes (véhicules-citernes) ou démontables, de conteneurs-citernes, de caisses mobiles citernes et de citernes mobiles ainsi que les véhicules-batteries et les conteneurs à gaz à éléments multiples (CGEM) sont soumis à la SDR et à l’ADR, de même que les conducteurs de tels véhicules.
 - 1106 L’OCRNA est compétent pour accorder, avec le consentement de l’OFROU, des dérogations, en particulier aux prescriptions concernant le mode de transport des marchandises, les véhicules à employer à cet effet ainsi que le marquage des colis, des conteneurs, des véhicules et des groupes électrogènes.
@@ -963,31 +977,31 @@ Annexe 1
 ### 1200 Exemptions liées à la nature de l’opération de transport
 
 - 1201
-  Les prescriptions des annexes 1 et 2 ne s’appliquent pas:
-  - a. aux transports de machines ou de matériels qui comportent des marchandises dangereuses dans leur structure ou leur circuit de fonctionnement, à condition que des mesures soient prises pour empêcher toute fuite de contenu dans des conditions normales de transport;
-  - b. aux transports d’urgence destinés à sauver des vies humaines ou à protéger l’environnement, à condition que toutes les mesures soient prises afin que ces transports s’effectuent en toute sécurité;
-  - c. aux transports de marchandises de la classe 1 faisant partie intégrante du système d’armes d’un véhicule et servant à l’utilisation des armes de bord de celui-ci;
-  - d. aux transports de marchandises dangereuses dont sont munis l’équipage et les passagers d’un véhicule, à condition que ces marchandises soient destinées à une utilisation immédiate par les occupants dudit véhicule.
+  Les annexes 1 et 2 ne s’appliquent pas:
+  - a. au transport de machines ou de matériels qui comportent des marchandises dangereuses dans une citerne d’une contenance maximale de 450 l dans leur structure ou leur circuit de fonctionnement, à condition que des mesures soient prises pour empêcher toute fuite de contenu dans des conditions normales de transport;
+  - b. au transport d’urgence destiné à sauver des vies humaines ou à protéger l’environnement, à condition que toutes les mesures soient prises afin que ces transports s’effectuent en toute sécurité;
+  - c. au transport de marchandises de la classe 1 faisant partie intégrante du système d’armes d’un véhicule et servant à l’utilisation des armes de bord de celui-ci, à condition que les conducteurs reçoivent une formation conformément aux chapitres 1.3 et 8.2.3 SDR/ADR;
+  - d. au transport de marchandises dangereuses dont sont munis l’équipage et les passagers d’un véhicule, à condition que ces marchandises soient destinées à une utilisation immédiate par les occupants dudit véhicule.
 
 ### 1300 Exemptions liées au transport de gaz
 
 - 1301
-  Les prescriptions des annexes 1 et 2 ne s’appliquent pas au transport:
+  Les annexes 1 et 2 ne s’appliquent pas au transport:
   - a. des gaz des groupes A et O si leur pression dans le récipient ou la citerne, à une température de 20 °C, ne dépasse pas 200 kPa (2 bar) et que le gaz n’est pas liquéfié ou liquéfié réfrigéré; cela vaut pour tous les types de récipient ou de citerne, par exemple, également pour les différentes parties des machines ou de l’appareillage;
   - b. des gaz contenus dans les pièces ou la superstructure d’un véhicule;
   - c. des gaz contenus dans les réservoirs à carburant des véhicules transportés. Le robinet d’arrivée situé entre le réservoir à carburant et le moteur doit être fermé et le contact électrique doit être coupé.
 
-### 1400 Exemptions relatives au transport de carburants liquides
+### 1400 Exemptions relatives au transport de combustibles liquides
 
 - 1401
-  Les prescriptions des annexes 1 et 2 ne s’appliquent pas au transport:
-  - a. du carburant qui sert à la propulsion du véhicule ou au fonctionnement de ses équipements ainsi qu’aux récipients à carburant de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet;
-  - b. du carburant contenu dans les réservoirs de véhicules, d’engins du génie civil ou d’autres moyens de transport (par exemple des bateaux) qui sont transportés en tant que chargement, lorsqu’il est destiné à leur propulsion ou au fonctionnement de l’un de leurs équipements ainsi qu’aux récipients à carburant de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet.
+  Les annexes 1 et 2 ne s’appliquent pas au transport:
+  - a. du combustible qui sert à la propulsion du véhicule ou au fonctionnement de ses équipements ainsi qu’aux récipients à combustible de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet;
+  - b. du combustible contenu dans les réservoirs de véhicules, d’engins du génie civil ou d’autres moyens de transport (p. ex. des bateaux) qui sont transportés en tant que chargement, lorsqu’il est destiné à leur propulsion ou au fonctionnement de l’un de leurs équipements ainsi qu’aux récipients à combustible de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet.
 
 ### 1500 Exemptions liées au transport des dispositifs de stockage et de production d’énergie électrique
 
 - 1501
-  Les prescriptions des annexes 1 et 2 ne s’appliquent pas aux dispositifs de stockage et de production d’énergie électrique (p. ex. les piles au lithium, les condensateurs électriques, les condensateurs asymétriques, les dispositifs de stockage à hydrure métallique et les piles à combustible):
+  Les annexes 1 et 2 ne s’appliquent pas aux dispositifs de stockage et de production d’énergie électrique (p. ex. les piles au lithium, les condensateurs électriques, les condensateurs asymétriques, les dispositifs de stockage à hydrure métallique et les piles à combustible):
   - a. installés dans des véhicules effectuant une opération de transport et qui sont destinés à sa propulsion ou au fonctionnement d’un de ses équipements;
   - b. contenus dans un équipement pour le fonctionnement utilisé ou destiné à une utilisation durant le transport (p. ex. un ordinateur portable).
 
@@ -1009,18 +1023,18 @@ Annexe 1
 
 ### 1700 Restrictions de transport par les autorités compétentes
 
-- 1701 Dans les tunnels munis du signal «tunnel» (art. 45, al. 3, et annexe 2, ch. 4.07, de l’ordonnance du 5 septembre 1979 sur la signalisation routière, OSR[^193]), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de droite.
+- 1701 Dans les tunnels munis du signal «tunnel» (art. 45, al. 3, et annexe 2, ch. 4.07, de l’ordonnance du 5 septembre 1979 sur la signalisation routière, OSR[^191]), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de droite.
 - 1702 Sur certains tronçons signalés en conséquence (annexe 2, ch. 2.10.1 signal «Circulation interdite aux véhicules transportant des marchandises dangereuses», 2.11 signal «Circulation interdite aux véhicules dont le chargement peut altérer les eaux», et art. 19, al. 1, OSR), les véhicules transportant des marchandises dangereuses n’ont pas le droit de circuler, ou peuvent circuler avec des restrictions. Ces tronçons et les restrictions imposées figurent dans la partie 10, tableaux 10A et 10B, ainsi que dans l’annexe 2 de la présente ordonnance.
 - 1703 Dans des cas de rigueur exceptionnels et en accord avec les autorités civiles compétentes, l’OCRNA peut accorder une autorisation unique pour traverser, avec des marchandises dangereuses excédant les limites prescrites, un tunnel figurant dans la partie 10, tableau 10B. Le cas échéant, elle peut ordonner des mesures opérationnelles particulières (p. ex. traversée à des heures déterminées, traversée en convois accompagnés ou utilisation de dispositifs d’avertissement précis).
 
 ### 1800 Transport de matières radioactives
 
-- 1801 Le matériel militaire comportant des matières radioactives qui peuvent être transportées en tant que colis exceptés conformément à la SDR/ADR et les objets homologués par l’Office fédéral de la santé publique (OFSP) en vertu de l’art. 15 de l’ordonnance du 26 avril 2017 sur la radioprotection[^194] ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
+- 1801 Le matériel militaire comportant des matières radioactives qui peuvent être transportées en tant que colis exceptés conformément à la SDR/ADR et les objets homologués par l’Office fédéral de la santé publique (OFSP) en vertu de l’art. 15 de l’ordonnance du 26 avril 2017 sur la radioprotection[^192] ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
 - 1802 Dans tous les autres cas, notamment lorsque la manipulation de matériel nucléide est assujettie à une autorisation de l’OFSP, les prescriptions pour la classe 7 de la SDR/ADR doivent être scrupuleusement respectées. Les transports de ce type doivent être annoncés au minimum 10 jours à l’avance à l’OCRNA.
 
 ### 1900 Réglementation des autorisations pour les transports selon les ch. 1703 à 1802 et contrôles
 
-- 1901 Les chauffeurs doivent porter sur eux l’autorisation établie par l’OCRNA depuis le lieu de chargement jusqu’à la destination.
+- 1901 Les chauffeurs doivent porter sur eux l’autorisation établie per l’OCRNA depuis le lieu de chargement jusqu’à la destination.
 
 Autorité délivrant le visa ou l’autorisation
 
@@ -1028,11 +1042,9 @@ Office de la circulation routière et de la navigation de l’armée (OCRNA)
 
 CH-3003 Berne
 
-Pendant les heures de bureau tél. +41 (0)58 464 29 06 <br>ou +41 (0)58 464 10 43
+Pendant les heures de bureau tél. +41 (0)58 464 33 33
 
-En dehors des heures de bureau fax +41 (0)58 463 37 88<br>ou tél. portable +41 (0)79 211 69 46
-
-+41 (0)79 211 11 31
+En dehors des heures de bureau tél. portable +41 (0)79 211 11 31
 
 ## Partie 2 Classification
 
@@ -1044,7 +1056,7 @@ En dehors des heures de bureau fax +41 (0)58 463 37 88<br>ou tél. portable +41 
 
 ## Partie 4 Dispositions relatives à l’utilisation des emballages et des citernes
 
-- 4100 Les marchandises dangereuses doivent être transportées exclusivement dans les emballages homologués originaux ou d’ordonnance (bidons, fûts, caisses, bouteilles, récipients sous pression, etc.) dans lesquels elles ont été livrées ou qui sont mis à disposition à cet effet. Les sacs-poubelles et les sacs à douilles ne sont pas considérés comme des emballages homologués; ils ne peuvent notamment pas être utilisés pour la restitution de munitions non utilisées. Les emballages non étanches ou endommagés ne peuvent plus être utilisés.
+- 4100 Les marchandises dangereuses doivent être transportées exclusivement dans les emballages homologués originaux ou d’ordonnance (bidons, fûts, caisses, bouteilles, récipients sous pression, etc.) dans lesquels elles ont été livrées ou qui sont mis à disposition à cet effet. Les sacs-poubelles et les sacs à douilles ne sont pas considérés comme des emballages homologués; ils ne peuvent notamment pas être utilisés pour la restitution de munitions non utilisées. Les emballages non étanches ou endommagés ne peuvent pas être utilisés.
 - 4200
   En dérogation aux dispositions de la SDR et de l’ADR, les réservoirs de kérosène (n<sup>o</sup> ONU 1223) ou de carburéacteur (n<sup>o</sup> ONU 1863, GE III) vides et non nettoyés des aéronefs des Forces aériennes peuvent être transportés comme suit:
   - a. la capacité de chaque réservoir n’excède pas 1500 l;
@@ -1083,7 +1095,7 @@ En dehors des heures de bureau fax +41 (0)58 463 37 88<br>ou tél. portable +41 
 
 ## Partie 6 Prescriptions relatives à la construction des emballages et des citernes et aux épreuves qu’ils doivent subir
 
-- 6100 Les prescriptions de la SDR et de l’ADR relatives à la construction et au contrôle des emballages, des grands récipients pour vrac (GRV), des grands emballages et des citernes sont applicables par analogie. Armasuisse est habilitée à procéder à l’agrément des emballages. Elle peut, en accord avec l’un des organismes d’évaluation de la conformité désignés à l’art. 15 de l’ordonnance du 31 octobre 2012 sur les contenants de marchandises dangereuses[^195], autoriser des dérogations à la SDR et à l’ADR.
+- 6100 Les prescriptions de la SDR et de l’ADR relatives à la construction et au contrôle des emballages, des grands récipients pour vrac (GRV), des grands emballages et des citernes sont applicables par analogie. Armasuisse est habilitée à procéder à l’agrément des emballages. Elle peut, en accord avec l’un des organismes d’évaluation de la conformité désignés à l’art. 15 de l’ordonnance du 31 octobre 2012 sur les contenants de marchandises dangereuses[^193], autoriser des dérogations à la SDR et à l’ADR.
 
 ## Partie 7 Dispositions concernant les conditions de transport, le chargement, le déchargement et la manutention
 
@@ -1110,13 +1122,12 @@ En dehors des heures de bureau fax +41 (0)58 463 37 88<br>ou tél. portable +41 
 - **7300** **Limitations****relatives aux matières et objets explosibles**
 - 7301 La masse nette totale, en kg, de matières explosibles (ou, dans le cas d’objets explosibles, la masse nette totale de matières explosibles contenues dans l’ensemble des objets) qui peut être transportée dans une unité de transport est limitée conformément aux indications du tableau suivant:
 
-| Division | 1.1–1.3 | 1.4 | Emballages vides non nettoyés |  |  |
-|---|---|---|---|---|---|
-| Groupe de compatibilité | autre que 1.1A | autre que 1.4S | 1.4S |  |  |
-| Unités de transports conventionnelles | 1 000 kg MEN | 1 000 kg MEN | illimitée | illimitée |  |
-| Unités de transport EX/II | 5 000 kg MEN | 15 000 kg MEN | illimitée | illimitée |  |
-| Unités de transport EX/III | 16 000 kg MEN | 16 000 kg MEN | illimitée | illimitée |  |
-| Pour la description de véhicules EX/II, voir la partie 9. |  |  |  |  |  |
+| Division | 1.1–1.3 | 1.4 |  | Emballages vides non nettoyés |
+|---|---|---|---|---|
+| Groupe de comptabilité | autre que 1.1A | autre que 1.4S | 1.4S |  |
+| Unités de transports conventionnelles | 1 000 kg MEN | 1 000 kg MEN | illimitée | illimitée |
+| Unités de transport EX/II | 5 000 kg MEN | 15 000 kg MEN | illimitée | illimitée |
+| Unités de transport EX/III | 16 000 kg MEN | 16 000 kg MEN | illimitée | illimitée |
 
 - 7302 Lorsque des matières et objets de différentes divisions de la classe 1 sont chargés dans une même unité de transport, les interdictions de chargement en commun des ch. 7200 à 7202 étant respectées, le chargement doit être traité dans sa totalité comme s’il appartenait à la division la plus dangereuse (dans l’ordre 1.1, 1.2, 1.3, 1.4). Toutefois, il ne sera pas tenu compte de la masse nette de matières explosibles du groupe de compatibilité S du point de vue de la limitation des quantités transportées.
 
@@ -1154,7 +1165,8 @@ En dehors des heures de bureau fax +41 (0)58 463 37 88<br>ou tél. portable +41 
   Le certificat de formation ADR n’est pas exigé durant le service militaire pour:
   - a. les chauffeurs titulaires de l’autorisation de conduire militaire de la catégorie 930/930E ayant réussi leur examen de conduite avant le 1<sup>er</sup> janvier 2004 lorsqu’ils transportent des marchandises dangereuses en colis au-delà de la limite libre;
   - b. les conducteurs de véhicules d’un poids total inférieur à 7,5 t lorsqu’ils transportent des marchandises dangereuses en colis au-delà de la limite libre;
-  - c. les artisans de troupe lorsqu’ils effectuent des courses d’exercice et de contrôle avec des citernes vides non nettoyées ou des modules carburants légers.
+  - c. les artisans de troupe lorsqu’ils effectuent des courses d’exercice et de contrôle avec des citernes vides non nettoyées ou des modules carburants légers;
+  - d. les chauffeurs titulaires de l’autorisation de conduire militaire de la catégorie 930 qui transportent des citernes de ravitaillement en carburant vides non nettoyées sur des places d’instruction de la Confédération lors de l’instruction sur le système de charges interchangeables, pour autant que celle-ci ait lieu sous surveillance professionnelle.
 - Ces conducteurs reçoivent une instruction conformément aux chap. 1.3 et 8.2.3 SDR/ADR.
 - 8205 Les formations d'application concernées dirigent tous les cours de formation initiale ou de recyclage, tant pour la formation de base que pour la formation de spécialisation, ainsi que les examens liés à ces cours.
 - 8206 (réservé)
@@ -1180,7 +1192,7 @@ En dehors des heures de bureau fax +41 (0)58 463 37 88<br>ou tél. portable +41 
 - 8402 En cas de menaces ou de dangers imminents, l’État-major de l’armée peut édicter des prescriptions de sûreté complémentaires au sens du chap. 1.10 SDR/ADR. Par ailleurs seront appliquées les mesures de sûreté prescrites dans les plans de sûreté du domaine départemental de la Défense.
 - 8403 Pour les marchandises de la classe 1 soumises à des prescriptions de sûreté renforcées (annexe 2, colonne 3, assorties d’une étoile) en raison d’un risque de vol ou d’utilisation impropre, on appliquera les dispositions/prescriptions de sûreté fixées dans les directives du chef de l’armée.
 
-### 8500 (réservé)
+### 8500 Prescriptions supplémentaires pour les classes et les marchandises spéciales
 
 ### 8600 Restrictions au franchissement des tunnels routiers par les véhicules transportant des marchandises dangereuses
 
@@ -1209,7 +1221,6 @@ En dehors des heures de bureau fax +41 (0)58 463 37 88<br>ou tél. portable +41 
 ## Partie 9 Prescriptions relatives à la construction et à l’agrément des véhicules
 
 - 9100 Les véhicules militaires sont exemptés d’une inscription dans le permis de circulation certifiant l’existence d’une assurance responsabilité civile augmentée.
-- 9200 Sauf spécification contraire dans le permis de circulation, les véhicules militaires bâchés munis d’un moteur à allumage par compression (moteur diesel) et d’un poids total excédant 3,5 t, les remorques pour superstructures interchangeables mobiles de 9,6 t à 2 essieux Lanz+Marti avec superstructure C625 bâchée ainsi que les remorques bâchées des types 85 et 87 sont considérés comme des unités de transport EX/II et peuvent être engagés comme telles.
 
 ## Partie 10 Tronçons routiers soumis à des restrictions
 
@@ -1243,6 +1254,9 @@ Liste des tronçons routiers sur lesquels le transport de certaines marchandises
 | GE | Chemin longeant la rive gauche du Rhône, allant du barrage de Verbois en direction du Moulin-de-Vert (longueur 1,5 km)<sup>2;</sup> |
 | GE | Chemin longeant la rive droite du Rhône, allant de la route de Verbois à l’usine de Verbois et aux gravières de Russin <br>(longueur 1 km)<sup>1, 2;</sup> |
 | GE | Chemin allant de la route de Peney au lieu-dit «Maison Carrée» (longueur 1,2 km)<sup>1, 2;</sup> |
+| GR | «Voia da Brinzauls/Voia Principala», tronçon compris entre Lantsch/Lenz et Crappa Naira (longueur 6,0 km); |
+| GR | «Via Nova/Platta», Rhäzüns Holzlagerplatz jusqu’à Rothenbrunnen embranchement de la route cantonale (longueur 2,0 km); |
+| GR | «Via da Laax», embranchement Oberalpstrasse jusqu’à Ortsbeginn Sagogn embranchement «Via Teit» (longueur 1,2 km). |
 | NE | Route cantonale 414, St-Martin–scierie Debrot (longueur 1 km); |
 | NE | Route cantonale 2233, du sud de Boveresse au nord de Môtiers, place de la gare (longueur 950 m)<sup>1;</sup> |
 | SO | Granges, Granges–Romont, «route de Romont» (longueur 400 m); |
@@ -1279,22 +1293,55 @@ Signification:
 - [F0EA] Transport selon les dispositions de l’organe chargé de la sûreté et en fonction de la situation des dangers
 - **[F058]** Transport par chemin de fer interdit
 
-| Spécification de la marchandise dangereuse | Calcul de la limite libre | Tunnel | Protection des eaux |  |  |  |  |  |  |  |
+| Spécification de la marchandise dangereuse |  |  |  |  |  | Calcul de la limite libre |  |  | Tunnel | Protection des eaux |
 |---|---|---|---|---|---|---|---|---|---|---|
-| NSA | N<sup>o</sup> ONU | Nom et description | Classe | Code de classifi-cation | Étiquet-tes de danger | Limite libre marchandise isolée (kg) | Multi-plica-teur | MEN <br>par coup ou par pièce<br> en kg | Code <br>de restriction <br>en tunnels | Interdiction de circuler <br>à proximité d’eaux protégées |
+| NSA | N<sup>o</sup> ONU | Nom et description | Classe | Code de classifi-cation | Étiquet-tes de danger | Limite libre marchandise isolée (kg) | Multi-plica-teur | MEN <br>par coup ou par pièce <br>en kg | Code <br>de restriction <br>en tunnels | Interdiction de circuler <br>à proximité d’eaux protégées |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) |
 | 590-0440 | 0012 | 5,6MM MATCH TRAININGS PAT | 1 | 1.4S | 1.4 | illimité |  | 0.0016 | E |  |
 | 590-0501 | 0012 | 6MM BR NORMA | 1 | 1.4S | 1.4 | illimité |  | 0.0020 | E |  |
 | 590-0509 | 0012 | 7,5MM MATCH TRAINING 11,3G | 1 | 1.4S | 1.4 | illimité |  | 0.0033 | E |  |
 | 590-0655 | 0012 | 7,65MM PARA FMJ | 1 | 1.4S | 1.4 | illimité |  | 0.0003 | E |  |
+| 590-0710 | 0321 | BLDG (U) 1354 20MM CAN HISPANO OBUS MI | 1 | 1.2E | 1 | 20 | 50 | 0.0500 | B1000C |  |
+| 590-0711 | 0321 | BLDG U 1480 30MM CAN AV 58 OBUS MI INC | 1 | 1.2E | 1 | 20 | 50 | 0.0730 | B1000C |  |
+| 590-0712 | 0321 | BLDG U 1540 35MM CAN DCA 63 OBUS MI INC | 1 | 1.2E | 1 | 20 | 50 | 0.4550 | B1000C |  |
+| 590-0713 | 0171 | BLDG U 1570 6CM L OBUS ECLAIR 87 ZZ | 1 | 1.2G | 1 | 20 | 50 | 0.2530 | B1000C |  |
+| 590-0714 | 0171 | BLDG U 1601 7,1CM L OBUS ECLAIR 74 ZZ | 1 | 1.2G | 1 | 20 | 50 | 0.5520 | B1000C |  |
+| 590-0715 | 0321 | BLDG U 1823 8,1CM LM OBUS LANC 66 + MVZ | 1 | 1.2E | 1 | 20 | 50 | 0.5640 | B1000C |  |
+| 590-0716 | 0015 | BLDG U 1837 LM OBUS LANC NEB 68 | 1 | 1.2G | 1 | 20 | 50 | 1.4860 | B1000C |  |
+| 590-0717 | 0321 | BLDG U 1840 LM 8,1CM OBUS LANC 91 MVZ | 1 | 1.2E | 1 | 20 | 50 | 0.8760 | B1000C |  |
+| 590-0718 | 0169 | BLDG U 2020 10,5CM CAN ET OB OBUS ACIER | 1 | 1.2D | 1 | 20 | 50 | 1.9800 | B1000C |  |
+| 590-0719 | 0006 | BLDG U 2106 10,5CM CAN CHAR 60/61 OBU | 1 | 1.1E | 1 | 20 | 50 | 5.1370 | B1000C |  |
+| 590-0720 | 0171 | BLDG U 2252 12CM OBUS ECLAIR 74 ZZ | 1 | 1.2G | 1 | 20 | 50 | 2.6070 | B1000C |  |
+| 590-0721 | 0285 | BLDG U 3470 GREN MAIN 85 | 1 | 1.2D | 1 | 20 | 50 | 0.1670 | B1000C |  |
+| 590-0722 | 0034 | BLDG U 3670 300KG BB AV 79, BOMBLET | 1 | 1.1D | 1 | 20 | 50 | 1.0000 | B1000C |  |
+| 590-0723 | 0321 | BLDG U 5363 8,1CM LM OBUS EX EXP 66 + MZ | 1 | 1.2E | 1 | 20 | 50 | 0.1970 | B1000C |  |
+| 590-0724 | 0169 | BLDG U 5430 10,5CM CAN ET OB OBUS EX EXP | 1 | 1.2D | 1 | 20 | 50 | 0.3030 | B1000C |  |
+| 590-0725 | 0321 | BLDG U 5440 10,5CM CAN CHAR 60 ET 61 OB | 1 | 1.2E | 1 | 20 | 50 | 2.5410 | B1000C |  |
+| 590-0726 | 0321 | BLDG U 5458 12CM LM OBUS EX EXP 68 MVZ | 1 | 1.2E | 1 | 20 | 50 | 1.2060 | B1000C |  |
+| 590-0727 | 0285 | BLDG U 5655 GREN MAIN EX EXP 85 | 1 | 1.2D | 1 | 20 | 50 | 1.4180 | B1000C |  |
+| 590-0728 | 0321 | BLDG U 2256 12CM LM OBUS LANC 88 AMZ | 1 | 1.2E | 1 | 20 | 50 | 3.8200 | B1000C |  |
+| 590-0729 | 0409 | BLDG O 2512 MVZ 67 | 1 | 1.2D | 1 | 20 | 50 | 0.0200 | B1000C |  |
+| 590-0730 | 0169 | BLDG O 2450 15CM CAN 42 OBUS ACIER SFU | 1 | 1.2D | 1 | 20 | 50 | 5.6700 | B1000C |  |
+| 590-0731 | 0181 | BLDG U 3150 PZF CART CHG CREU | 1 | 1.1E | 1 | 20 | 50 | 1.6300 | B1000C |  |
+| 590-0732 | 0321 | BLDG U 1560 40MM F CART ECLATS 97 MZ | 1 | 1.2E | 1 | 20 | 50 | 0.0410 | B1000C |  |
+| 590-0733 | 0285 | BLDG U 5656 GREN MAIN EX EXP 11 | 1 | 1.2D | 1 | 20 | 50 | 0.0830 | B1000C |  |
+| 590-0734 | 0431 | BLDG U 6707 PET DE DIVERSION, 1 DETO | 1 | 1.4G | 1.4 | 333 | 3 | 0.0080 | E |  |
+| 590-0735 | 0303 | BLDG U 6741 C NEB 09 | 1 | 1.4G | 1.4 | 333 | 3 | 0.1160 | E |  |
+| 590-0736 | 0181 | BLDG U 3167 8,3CM TROQ ROQ PERF CHG CREU | 1 | 1.1E | 1 | 20 | 50 | 0.7110 | B1000C |  |
+| 590-0737 | 0321 | BLDG U 1400 20MM CAN AV 76 CART MI INC | 1 | 1.2E | 1 | 20 | 50 | 0.0500 | B1000C |  |
+| 590-0738 | 0168 | BLDG O 2503 15,5CM OB PROJE A SUBMUN 88 | 1 | 1.1D | 1 | 20 | 50 | 2.9600 | B1000C |  |
+| 590-0739 | 0321 | BLDG O 2504 15,5CM OB PROJE A SUBMUN 90 | 1 | 1.2E | 1 | 20 | 50 | 3.2100 | B1000C |  |
+| 590-0740 | 0137 | BLDG O 3890 MI ACH 88 | 1 | 1.1D | 1 | 20 | 50 | 3.1530 | B1000C |  |
+| 590-0741 | 0137 | BLDG U 3890 MI ACH 88 | 1 | 1.1D | 1 | 20 | 50 | 3.1530 | B1000C |  |
+| 590-0742 | 0321 | BLDG U 2258 12CM LM OBUS LANC 93 MVZ | 1 | 1.2E | 1 | 20 | 50 | 3.8250 | B1000C |  |
+| 590-0743 | 0321 | BLDG U 5459 12CM LM OBUS EX EXP 93 MVZ | 1 | 1.2E | 1 | 20 | 50 | 1.2350 | B1000C |  |
+| 590-0744 | 0168 | BLDG U 2503 15,5CM PROJE A SUBMUN 88, BO | 1 | 1.1D | 1 | 20 | 50 | 1.0000 | B1000C |  |
+| 590-0745 | 0303 | BLDG U 5355 7,6CM CART EX NEB 97 ALLU EL | 1 | 1.4G | 1.4 | 333 | 3 | 0.0900 | E |  |
 | 590-0760 | 0012 | 10,4X33MM GW PAT ZU G 150 | 1 | 1.4S | 1.4 | illimité |  | 0.0033 | E |  |
 | 590-0853 | 0475 | ASSORT D’EXPL MIL | 1 | 1.1D | 1 | 20 | 50 | 7.3404 | B1000C |  |
-| 590-0854 | 0475 | ASSORT D’EXPL CIV | 1 | 1.1D | 1 | 20 | 50 | 10.6200 | B1000C |  |
 | 590-0856 | 0475 | ASSORT CHIEN RENIF, EXPL CIV DS CAISSE | 1 | 1.1D | 1 | 20 | 50 | 3.6500 | B1000C |  |
-| 590-0863 | 0414 | LM 12CM CHARGES PARTIELLES POUR LIQUIDATION | 1 | 1.2C | 1 | 20 | 50 | 35.0000 | B1000C |  |
 | 590-0927 | 0303 | TGW 73 NB G | 1 | 1.4G | 1.4<br>+ 8 | 333 | 3 | 0.1300 | E |  |
 | 590-0948 | 0006 | LM 12CM OBUS LANC 68 MVZ 68 CHG 0-6 T AV | 1 | 1.1E | 1 | 20 | 50 | 3.7200 | B1000C |  |
-| 591-0235 | 0408 | AMZ M9327A1 (LM 8,1CM OBUS LANC 94 AMZ CHG 0-6) | 1 | 1.1D | 1 | 20 | 50 | 0.0085 | B1000C |  |
 | 591-1050 | 0012 | CART 5,6MM 90 F | 1 | 1.4S | 1.4 | illimité |  | 0.0016 | E |  |
 | 591-1051 | 0012 | CART 5,6MM 90 F (EN BANDE) | 1 | 1.4S | 1.4 | illimité |  | 0.0016 | E |  |
 | 591-1055 | 0012 | CART LUM 5,6MM 90 F | 1 | 1.4S | 1.4 | illimité |  | 0.0019 | E |  |
@@ -1304,6 +1351,7 @@ Signification:
 | 591-1108 | 0012 | CART LUM 7,5MM 11 | 1 | 1.4S | 1.4 | illimité |  | 0.0038 | E |  |
 | 591-1120 | 0012 | CART 7,62MM 12 F | 1 | 1.4S | 1.4 | illimité |  | 0.0029 | E |  |
 | 591-1125 | 0012 | CART P 7,62MM 12 | 1 | 1.4S | 1.4 | illimité |  | 0.0029 | E |  |
+| 591-1130 | 0012 | CART 7,62MM 22 F | 1 | 1.4S | 1.4 | illimité |  | 0.0029 | E |  |
 | 591-1235 | 0012 | CART 8,6MM 04 F | 1 | 1.4S | 1.4 | illimité |  | 0.0057 | E |  |
 | 591-1236 | 0012 | CART 8,6MM C P 05 F | 1 | 1.4S | 1.4 | illimité |  | 0.0058 | E |  |
 | 591-1237 | 0012 | CART 8,6MM TC 06 F | 1 | 1.4S | 1.4 | illimité |  | 0.0058 | E |  |
@@ -1337,14 +1385,13 @@ Signification:
 | 591-1823 | 0321 | LM 8,1CM OBUS LANC 66 + MVZ 55 | 1 | 1.2E | 1 | 20 | 50 | 0.5640 | B1000C |  |
 | 591-1831 | 0171 | LM 8,1CM OBUS ECLAIR 73 ZZ CHG 0-6 | 1 | 1.2G | 1 | 20 | 50 | 0.7260 | B1000C |  |
 | 591-1837 | 0015 | LM 8,1CM OBUS LANC NEB 68 CHG 0-6 | 1 | 1.2G | 1 | 20 | 50 | 2.1200 | B1000C |  |
-| 591-1842 | 0321 | LM 8,1CM OBUS LANC 94 AMZ CHG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.8760 | B1000C |  |
 | 591-1844 | 0321 | LM 8,1CM OBUS LANC 12 MVZ CHG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.8760 | B1000C |  |
+| 591-1846 | 0303 | 8,1CM MO OBUS NEB 19 ZZ CHG 1-6 | 1 | 1.4G | 1.4 | 333 | 3 | 1.1250 | E |  |
+| 591-1847 | 0254 | 8,1CM MO OBUS ECL LB 21 ZZ CHG 1-6 | 1 | 1.3G | 1 | 20 | 50 | 1.2100 | C5000D |  |
+| 591-1848 | 0254 | 8,1CM MO OBUS ECL IR 23 ZZ CHG 1-6 | 1 | 1.3G | 1 | 20 | 50 | 1.2100 | C5000D |  |
 | 591-2252 | 0171 | LM 12CM OBUS ECLAIR 74 ZZ CHG 0-7 | 1 | 1.2G | 1 | 20 | 50 | 2.6070 | B1000C |  |
 | 591-2256 | 0321 | LM 12CM OBUS LANC 88 AMZ CHG 0-7 | 1 | 1.2E | 1 | 20 | 50 | 3.8200 | B1000C |  |
 | 591-2258 | 0321 | LM 12CM OBUS LANC 93 MVZ CHG 0-7 | 1 | 1.2E | 1 | 20 | 50 | 3.8250 | B1000C |  |
-| 591-2260 | 0006 | LM 12CM OB INT 96 STRIX [F0EA]**[F058]** | 1 | 1.1E | 1 | 20 | 50 | 2.5000 | B1000C |  |
-| 591-2261 | 0279 | LM 12CM SUPP CHG 96 STRIX | 1 | 1.1C | 1 | 20 | 50 | 0.6500 | B1000C |  |
-| 591-2262 | 0281 | LM 12CM PROP ADD 96 STRIX | 1 | 1.2C | 1 | 20 | 50 | 0.9230 | B1000C |  |
 | 591-2272 | 0328 | CAN CHAR 12CM CART FLECHE 98 LUM | 1 | 1.2C | 1 | 20 | 50 | 9.5770 | B1000C |  |
 | 591-2500 | 0168 | OB 15,5CM 66 OBUS ACIER SFU | 1 | 1.1D | 1 | 20 | 50 | 6.7400 | B1000C |  |
 | 591-2501 | 0171 | OB 15,5CM 66 OBUS ECLAIR SFU | 1 | 1.2G | 1 | 20 | 50 | 2.8930 | B1000C |  |
@@ -1363,7 +1410,6 @@ Signification:
 | 591-3151 | 0181 | PZF CART CHG CREU 95 | 1 | 1.1E | 1 | 20 | 50 | 1.6420 | B1000C |  |
 | 591-3160 | 0321 | RGW 90 HH CART 16 APE | 1 | 1.2E | 1 | 20 | 50 | 0.88750 | B1000C |  |
 | 591-3170 | 0181 | M72 MK2 CART 16 APR | 1 | 1.1E | 1 | 20 | 50 | 0.4510 | B1000C |  |
-| 591-3210 | 0182 | EG DCA SA BL 84 RAPIER [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 17.5700 | B1000C |  |
 | 591-3211 | 0182 | EG DCA SA BL 01 RAPIER [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 19.2720 | B1000C |  |
 | 591-3220 | 0181 | EG DCA L SA BL 94 STINGER [F0EA]**[F058]** | 1 | 1.1E | 1 | 20 | 50 | 4.9800 | B1000C |  |
 | 591-3235 | inerte | EG AV AA LL 63 EMPENNAGE |  |  |  |  |  |  |  |  |
@@ -1372,8 +1418,6 @@ Signification:
 | 591-3242 | 0286 | EG AV AA LL 63/80 C EXP | 1 | 1.1D | 1 | 20 | 50 | 4.7500 | B1000C |  |
 | 591-3243 | 0409 | EG AV AA LL 63/80 FU PROX AZ 63/93 [F0EA]**[F058]** | 1 | 1.2D | 1 | 20 | 50 | 0.0360 | B1000C |  |
 | 591-3244 | 0281 | EG AV AA LL 63/80 PROP ROQ [F0EA]**[F058]** | 1 | 1.2C | 1 | 20 | 50 | 19.8000 | B1000C |  |
-| 591-3245 | inerte | EG AV AA LL 63/80 EMPENNAGE |  |  |  |  |  |  |  |  |
-| 591-3246 | inerte | EG AV AA LL 63/90 AILERON |  |  |  |  |  |  |  |  |
 | 591-3250 | 0182 | EG AV AA LL 97 AMRAAM [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 54.3000 | B1000C |  |
 | 591-3252 | 0182 | EG AV AA AMRAAM 120C-7 [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 61.3508 | B1000C |  |
 | 591-3255 | 0181 | MIS AA AIM-9X [F0EA]**[F058]** | 1 | 1.1E | 1 | 20 | 50 | 30.8000 | B1000C |  |
@@ -1381,7 +1425,9 @@ Signification:
 | 591-3310 | 0182 | NLAW CART 16 APE | 1 | 1.2E | 1 | 20 | 50 | 1.7300 | B1000C |  |
 | 591-3470 | 0285 | GREN MAIN 85 | 1 | 1.2D | 1 | 20 | 50 | 0.1668 | B1000C |  |
 | 591-3800 | 0137 | CHG DIR 96 L COMPL | 1 | 1.1D | 1 | 20 | 50 | 1.5000 | B1000C |  |
+| 591-3801 | 0137 | CHG DIR 96 L | 1 | 1.1D | 1 | 20 | 50 | 1.7000 | B1000C |  |
 | 591-3810 | 0137 | CHG DIR 96 LDE COMPL | 1 | 1.1D | 1 | 20 | 50 | 9.6000 | B1000C |  |
+| 591-3811 | 0137 | CHG DIR 96 LDE | 1 | 1.1D | 1 | 20 | 50 | 9.6000 | B1000C |  |
 | 591-3825 | 0463 | CHG CRAT 88 COMPL | 1 | 1.1D | 1 | 20 | 50 | 41.0000 | B1000C |  |
 | 591-4010 | 0048 | CART PRISM 200G, 3 CANAUX | 1 | 1.1D | 1 | 20 | 50 | 0.2030 | B1000C |  |
 | 591-4020 | 0084 | CART PRISM 1KG, PLASTITE | 1 | 1.1D | 1 | 50 | 20 | 1.0000 | B1000C |  |
@@ -1404,7 +1450,7 @@ Signification:
 | 591-4409 | 0255 | DETO EL 16 ESK3, 3M | 1 | 1.4B | 1.4 | 333 | 3 | 0.0024 | E |  |
 | 591-4410 | 0029 | DETO 8 | 1 | 1.1B | 1 | 20 | 50 | 0.0016 | B1000C |  |
 | 591-4411 | 0255 | DETO EL 16 ESK3, 20M | 1 | 1.4B | 1.4 | 333 | 3 | 0.0024 | E |  |
-| 591-4412 | 0255 | ALLUMEUR EL | 1 | 1.4G | 1.4 | 333 | 3 | 0.0006 | E |  |
+| 591-4412 | 0325 | ALLUMEUR EL | 1 | 1.4G | 1.4 | 333 | 3 | 0.0006 | E |  |
 | 591-4415 | 0361 | DISP ALLU 90 (TUBE EXP) | 1 | 1.4B | 1.4 | 333 | 3 | 0.0021 | E |  |
 | 591-4435 | 0350 | ASSORT ALLU (PYRO) | 1 | 1.4B | 1.4 | 333 | 3 | 0.5410 | E |  |
 | 591-4437 | 0255 | ASSORT ALLU B (EL HU) | 1 | 1.4B | 1.4 | 333 | 3 | 0.2100 | E |  |
@@ -1443,12 +1489,14 @@ Signification:
 | 591-4682 | 0288 | CHG COUP 13, 500 G/M | 1 | 1.1D | 1 | 20 | 50 | 0.5100 | B1000C |  |
 | 591-4683 | 0288 | CHG COUP 13, 1150 G/M | 1 | 1.1D | 1 | 20 | 50 | 1.1500 | B1000C |  |
 | 591-4684 | 0042 | BOOSTER ALLU 20 G | 1 | 1.1D | 1 | 20 | 50 | 0.0200 | B1000C |  |
+| 591-4685 | 0475 | ASSORT CHG COUP 20 | 1 | 1.1D | 1 | 20 | 50 | 4.8300 | B1000C |  |
 | 591-4686 | 0288 | CHG COUP 20, 10MM | 1 | 1.1D | 1 | 20 | 50 | 0.0700 | B1000C |  |
 | 591-4687 | 0288 | CHG COUP 20, 15MM | 1 | 1.1D | 1 | 20 | 50 | 0.1550 | B1000C |  |
 | 591-4688 | 0288 | CHG COUP 20, 25MM | 1 | 1.1D | 1 | 20 | 50 | 0.4300 | B1000C |  |
 | 591-4689 | 0288 | CHG COUP 20, 40MM | 1 | 1.1D | 1 | 20 | 50 | 1.1000 | B1000C |  |
 | 591-4690 | inerte | C-CABLE 16 |  |  |  |  |  |  |  |  |
 | 591-4710 | 1950 | RSG 2000 | 2 | voir n<sup>o</sup> ONU 1950 AÉROSOLS inflammables, 2.1 |  |  |  |  |  |  |
+| 591-4712 | 1950 | RSG 23 | 2 | voir n<sup>o</sup> ONU 1950 AÉROSOLS inflammables, 2.1 |  |  |  |  |  |  |
 | 591-4800 | 0500 | ACR MS NO 03 75MS, 6M | 1 | 1.4S | 1.4 | illimité |  | 0.0009 | E |  |
 | 591-4801 | 0500 | ACR MS NO 04 100MS, 6M | 1 | 1.4S | 1.4 | illimité |  | 0.0009 | E |  |
 | 591-4802 | 0500 | ACR MS NO 05 125MS, 6M | 1 | 1.4S | 1.4 | illimité |  | 0.0009 | E |  |
@@ -1480,8 +1528,6 @@ Signification:
 | 592-5355 | 0303 | CART EX NEB 7,6CM 97 ALLU EL | 1 | 1.4G | 1.4 | 333 | 3 | 0.0895 | E |  |
 | 592-5363 | 0321 | LM 8,1CM OBUS EX EXP 66 + MVZ 55 | 1 | 1.2E | 1 | 20 | 50 | 0.0197 | B1000C |  |
 | 592-5365 | 0321 | LM 8,1CM OBUS EX EXP 91 MVZ CHG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.1983 | B1000C |  |
-| 592-5366 | 0321 | LM 8,1CM OBUS EX EXP 04 MVZ CHG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.1983 | B1000C |  |
-| 592-5367 | 0321 | LM 8,1CM OBUS EX EXP 12 MVZ CHG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.1870 | B1000C |  |
 | 592-5368 | 0321 | LM 8,1CM OBUS EX EXP 16 MVZ CHG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.2020 | B1000C |  |
 | 592-5459 | 0321 | LM 12CM OBUS EX EXP 93 MVZ CHG 0-7 | 1 | 1.2E | 1 | 20 | 50 | 1.2350 | B1000C |  |
 | 592-5460 | 0328 | CAN CHAR 12CM CART CHG CREU EX 87 LUM | 1 | 1.2C | 1 | 20 | 50 | 6.2160 | B1000C |  |
@@ -1496,10 +1542,9 @@ Signification:
 | 593-6062 | 0054 | CART ECL 15 FUS 40MM (LB) | 1 | 1.3G | 1 | 20 | 50 | 0.0690 | C5000D |  |
 | 593-6063 | 0054 | CART ECL 15 FUS 40MM (IR) | 1 | 1.3G | 1 | 20 | 50 | 0.0634 | C5000D |  |
 | 593-6067 | 0016 | CART NEB 7,6CM 95 ALLU EL | 1 | 1.3G | 1<br>+ 8 | 20 | 50 | 0.3050 | C5000D |  |
+| 593-6068 | 0303 | CART NEB 7,6CM 21 ALLU EL | 1 | 1.4G | 1.4 | 333 | 3 | 0.7850 | E |  |
 | 593-6152 | 0238 | EQPT LCORD 90, 250M (4 PAQ) | 1 | 1.2G | 1 | 20 | 50 | 0.4000 | B1000C |  |
-| 593-6153 | 0238 | EQPT LCORD 90, 400M (4 PAQ) | 1 | 1.2G | 1 | 20 | 50 | 0.9840 | B1000C |  |
 | 593-6155 | 0238 | PAQ ROQ LCORD 90, CORD 250M | 1 | 1.2G | 1 | 20 | 50 | 0.1000 | B1000C |  |
-| 593-6156 | 0238 | PAQ ROQ LCORD 90, CORD 400M | 1 | 1.2G | 1 | 20 | 50 | 0.2460 | B1000C |  |
 | 593-6404 | 0430 | PLAQUE INC ALLU FROT | 1 | 1.3G | 1 | 20 | 50 | 0.2200 | C5000D |  |
 | 593-6405 | 0430 | FEUILLE INC | 1 | 1.3G | 1 | 20 | 50 | 0.0200 | C5000D |  |
 | 593-6406 | 0131 | ALLU FROT 78 SPEC | 1 | 1.4S | 1.4 | illimité |  | 0.0002 | E |  |
@@ -1509,6 +1554,8 @@ Signification:
 | 593-6421 | inerte | APPAREIL MISE A FEU EL 10 |  |  |  |  |  |  |  |  |
 | 593-6435 | 0325 | ALLU PYRO 74 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0229 | E |  |
 | 593-6440 | 0323 | 12,7MM CART EL IMPULSION (AP EOD) | 1 | 1.4S | 1.4 | illimité |  | 0.0105 | E |  |
+| 593-6445 | 0323 | 12,7MM CART TELEJET | 1 | 1.4S | 1.4 | illimité |  | 0.0170 | E |  |
+| 593-6447 | 0431 | CART 26,5MM POUR AQUASET-EAU, EOD | 1 | 1.4G | 1.4 | 333 | 3 | 0.0100 | E |  |
 | 593-6470 | 0054 | CART DETO PYRO 15MM | 1 | 1.3G | 1 | 20 | 50 | 0.0039 | C5000D |  |
 | 593-6471 | 0312 | CART HURL PYRO 15MM | 1 | 1.4G | 1.4 | 333 | 3 | 0.0035 | E |  |
 | 593-6540 | 0312 | PLF 26,5MM 78 CART SIG ROUGE | 1 | 1.4G | 1.4 | 333 | 3 | 0.0207 | E |  |
@@ -1597,7 +1644,6 @@ Signification:
 | 593-6726 | 0368 | PER CUI EJE 05 P G CS E G NB | 1 | 1.4S | 1.4 | illimité |  | 0.0019 | E |  |
 | 593-6728 | 0431 | CS HG 20 | 1 | 1.4G | 1.4 | 333 | 3 | 0.1220 | E |  |
 | 593-6741 | 0303 | C NEB 09 | 1 | 1.4G | 1.4 | 333 | 3 | 0.1160 | E |  |
-| 593-6742 | 0303 | C NEB 2KG | 1 | 1.4G | 1.4<br>+ 8 | 333 | 3 | 1.9300 | E |  |
 | 593-6750 | 0303 | GREN MAIN NEB 06 | 1 | 1.4G | 1.4 | 333 | 3 | 0.2130 | E |  |
 | 593-6755 | 0431 | GREN MAIN FB 20 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0118 | E |  |
 | 593-6760 | 0507 | C FUM 12 JAUNE | 1 | 1.4S | 1.4 | illimité |  | 0.0500 | E |  |
@@ -1666,17 +1712,18 @@ Signification:
 | 593-6914 | 1383 | CART IR 12 (1«X1» AV) | 4.2 | voir n<sup>o</sup> ONU 1383 MÉTAL PYROPHORIQUE, N.S.A. <br>ou ALLIAGE PYROPHORIQUE, N.S.A. |  |  |  |  |  |  |
 | 593-6915 | 0093 | CART IR 10 ALLU EL (1«X1» AV) | 1 | 1.3G | 1 | 20 | 50 | 0.0710 | C5000D |  |
 | 593-6917 | 0093 | CART IR 06 ALLU EL (1«X1» AV) | 1 | 1.3G | 1 | 20 | 50 | 0.1100 | C5000D |  |
-| 593-6920 | 0240 | ADS 95 EJECTION ROCKET | 1 | 1.3G | 1 | 20 | 50 | 0.0850 | C5000D |  |
-| 593-6921 | 0070 | PARACHUTE COVER CUTTER | 1 | 1.4S | 1.4 | illimité |  | 0.0001 | E |  |
+| 593-6922 | 0093 | CART IR 20 ALLU EL (1"X1" AV) | 1 | 1.3G | 1 | 20 | 50 | 0.1150 | C5000D |  |
 | 593-6923 | 0093 | CART IR 22 ALLU EL (1"x1" AV) | 1 | 1.3G | 1 | 20 | 50 | 0.1050 | C5000D |  |
 | 593-6926 | 0323 | CART EJ 12 ALLU EL (CCU-145/A) | 1 | 1.4S | 1.4 | illimité |  | 0.0003 | E |  |
 | 593-6927 | 0323 | CART EJ 16 ALLU EL (CCM 11 MK1) | 1 | 1.4S | 1.4 | illimité |  | 0.0005 | E |  |
+| 593-6930 | 0351 | ADS 15 FUS SYST SEC | 1 | 1.4C | 1.4 | 333 | 3 | 0.5300 | E |  |
+| 593-6931 | 0323 | ADS 15 ALLUM SYST SEC | 1 | 1.4S | 1.4 | illimité |  | 0.0001 | E |  |
 | 593-6951 | 0276 | CART EXTC 89 ALLU EL (861-345, ARRIERE) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0007 | E |  |
 | 593-6952 | 0276 | CART EXTC 89 ALLU EL (861-355, AVANT) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0007 | E |  |
 | 593-6953 | 0276 | CARTOUCHE PYRO AVANT, EC635 | 1 | 1.4C | 1.4 | 333 | 3 | 0.0004 | E |  |
 | 593-6954 | 0276 | CARTOUCHE PYRO DERRIERE, EC635 | 1 | 1.4C | 1.4 | 333 | 3 | 0.0004 | E |  |
 | 593-6955 | 0276 | JEU CART SIEGE EJ (MK CH11A PC9, AV ET AR) | 1 | 1.4C | 1.4 | 333 | 3 | 0.1562 | E |  |
-| 593-6956 | 0276 | JEU CART DECL SYST CDO (SS MK CHllA PC9) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0065 | E |  |
+| 593-6956 | 0276 | JEU CART DECL SYST CDO (SS MK CH11A PC9) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0065 | E |  |
 | 593-6982 | 0276 | SS F-5 E/F CART SEP HOMME/SIÈGE | 1 | 1.4C | 1.4 | 333 | 3 | 0.0030 | E |  |
 | 593-6983 | 0276 | SS F-5 E/F CART PROP (DODIC MT 84) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0020 | E |  |
 | 593-6984 | 0276 | SS F-5 E/F CART RENF (CART EXTR PCH PIL) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0001 | E |  |
@@ -1723,8 +1770,10 @@ Signification:
 | 594-7859 | 0487 | PET JAUNE | 1 | 1.3G | 1 | 20 | 50 | 0.0270 | C5000D |  |
 | 594-7875 | 0197 | CART MARQ SIK, ORANGE | 1 | 1.4G | 1.4 | 333 | 3 | 0.0105 | E |  |
 | 594-7900 | 1950 | SPRAY MARQ RSG 2000 | 2 | voir n<sup>o</sup> ONU 1950 AÉROSOLS inflammables, 2.1 |  |  |  |  |  |  |
+| 594-7902 | 1950 | BOITE ASI MARQ 23 | 2 | voir n<sup>o</sup> ONU 1950 AÉROSOLS inflammables, 2.1 |  |  |  |  |  |  |
 | 594-7910 | 1950 | MARQ RSG 2000 | 2 | voir n<sup>o</sup> ONU 1950 AÉROSOLS inflammables, 2.1 |  |  |  |  |  |  |
-| 595-8444 | 3363 | MIS AA AIM-9X CATM | 9 | voir n° ONU 3363 MARCHANDISES DANGEREUSES CONTENUES DANS DES APPAREILS |  |  |  |  |  |  |
+| 594-7912 | 1950 | MARQ RSG 23 | 2 | voir n<sup>o</sup> ONU 1950 AÉROSOLS inflammables, 2.1 |  |  |  |  |  |  |
+| 595-8444 | 3363 | MIS AA AIM-9X CATM | 9 | voir n<sup>o</sup> ONU 3363 MARCHANDISES DANGEREUSES CONTENUES DANS DES APPAREILS |  |  |  |  |  |  |
 | Civil | 0027 | POUDRE NOIRE sous forme de grains ou de pulvérin | 1 | 1.1D | 1 | 20 | 50 | divers | B1000C |  |
 | Civil | 0081 | EXPLOSIF DE MINE (DE SAUTAGE) DU TYPE A | 1 | 1.1D | 1 | 50 | 20 | divers | B1000C |  |
 | Civil | 0082 | EXPLOSIF DE MINE (DE SAUTAGE) DU TYPE B | 1 | 1.1D | 1 | 50 | 20 | divers | B1000C |  |
@@ -1735,7 +1784,7 @@ Signification:
 
 ## Autres classes
 
-| Spécification de la marchandise dangereuse | Calcul de la limite libre | Tunnel | Protection <br>des eaux |  |  |  |  |  |  |  |
+| Spécification de la marchandise dangereuse |  |  |  |  |  | Calcul de la limite libre |  |  | Tunnel | Protection <br>des eaux |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Groupe d’emballage | N<sup>o</sup> ONU | Nom et description | Classe | Code de classifi-cation | Étiquet-tes de danger | Limite libre marchandise isolée | Multi-plicateur | MEN <br>par coup ou par pièce en kg | Code <br>de restriction en tunnels | Interdiction <br>de circuler <br>à proximité d’eaux protégées |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) |
@@ -1752,6 +1801,8 @@ Signification:
 |  | 1044 | EXTINCTEURS contenant un gaz comprimé ou liquéfié | 2 | 6A | 2.2 | 1000 kg | 1 |  | E |  |
 |  | 1046 | HÉLIUM COMPRIMÉ | 2 | 1A | 2.2 | 1000 litres | 1 |  | E |  |
 |  | 1049 | HYDROGÈNE COMPRIMÉ | 2 | 1F | 2.1 | 333 litres | 3 |  | B/D |  |
+|  | 1057 | BRIQUETS ou RECHARGES POUR BRIQUETS contenant un gaz inflammable | 2 | 6F | 2.1 | 333 kg | 3 |  | D |  |
+|  | 1058 | GAZ LIQUÉFIÉS ininflammables, additionnés d’azote, de dioxyde de carbone ou d’air | 2 | 2A | 2.2 | 1000 kg | 1 |  | C/E |  |
 |  | 1066 | AZOTE COMPRIMÉ | 2 | 1A | 2.2 | 1000 litres | 1 |  | E |  |
 |  | 1070 | PROTOXYDE D’AZOTE | 2 | 2O | 2.2<br>+ 5.1 | 1000 kg | 1 |  | C/E |  |
 |  | 1072 | OXYGÈNE COMPRIMÉ | 2 | 1O | 2.2<br>+ 5.1 | 1000 litres | 1 |  | E |  |
@@ -1759,7 +1810,7 @@ Signification:
 |  | 1080 | HEXAFLUORURE DE SOUFRE | 2 | 2A | 2.2 | 1000 kg | 1 |  | C/E |  |
 | II | 1090 | ACÉTONE | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
 | III | 1104 | ACÉTATES D’AMYLE | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
-| II | 1114 | BENZÈNE | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
+| II | 1114 | BENZÈNE | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
 | I | 1131 | DISULFURE DE CARBONE | 3 | FT1 | 3 <br>+ 6.1 | 20 litres | 50 |  | C/E | 0 litre |
 | II | 1133 | ADHÉSIFS contenant un liquide inflammable <br>(pression de vapeur à 50 °C supérieure à 110 kPa) | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
 | III | 1133 | ADHÉSIFS contenant un liquide inflammable | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
@@ -1779,8 +1830,8 @@ Signification:
 | III | 1198 | FORMALDÉHYDE EN SOLUTION INFLAMMABLE | 3 | FC | 3 + 8 | 1000 litres | 1 |  | D/E | 0 litre |
 | III | 1202 | CARBURANT DIESEL ou GAZOLE ou HUILE DE CHAUFFE LÉGÈRE<br>(point d’éclair ne dépassant pas 60 °C) | 3 | F1 | 3 | 1000 litres | 1 |  | D/E | 150 litres |
 | II | 1203 | ESSENCE | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 150 litres |
-| II | 1206 | HEPTANES | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
-| II | 1208 | HEXANES | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
+| II | 1206 | HEPTANES | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
+| II | 1208 | HEXANES | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
 | III | 1210 | ENCRES D’IMPRIMERIE, inflammables ou MATIÈRES APPARENTÉES AUX ENCRES D’IMPRIMERIE (y compris solvants et diluants pour encres d’imprimerie), inflammables | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
 | II | 1219 | ISOPROPANOL (ALCOOL ISOPROPYLIQUE) | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
 | III | 1223 | KÉROSÈNE | 3 | F1 | 3 | 1000 litres | 1 |  | D/E | 0 litre |
@@ -1799,15 +1850,16 @@ Signification:
 | III | 1292 | SILICATE DE TÉTRAÉTHYLE | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
 | II | 1293 | TEINTURES MÉDICINALES | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
 | III | 1293 | TEINTURES MÉDICINALES | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
-| II | 1294 | TOLUÈNE | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
-| II | 1296 | TRIÉTHYLAMINE | 3 | FC | 3<br>+ 8 | 333 litres | 3 |  | D/E |  |
+| II | 1294 | TOLUÈNE | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
+| II | 1296 | TRIÉTHYLAMINE | 3 | FC | 3<br>+ 8 | 333 litres | 3 |  | D/E | 0 litre |
 | III | 1299 | ESSENCE DE TÉRÉBENTHINE | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
 | III | 1300 | SUCCÉDANÉ D’ESSENCE DE TÉRÉBENTHINE | 3 | F1 | 3 | 1000 litres | 1 |  | D/E | 0 litre |
-| III | 1307 | XYLÈNES | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
+| III | 1307 | XYLÈNES | 3 | F1 | 3 | 1000 litres | 1 |  | D/E | 0 litre |
 | II | 1325 | SOLIDE ORGANIQUE INFLAMMABLE, N.S.A. | 4.1 | F1 | 4.1 | 333 kg | 3 |  | E |  |
 | III | 1325 | SOLIDE ORGANIQUE INFLAMMABLE, N.S.A. | 4.1 | F1 | 4.1 | 1000 kg | 1 |  | E |  |
 | III | 1328 | HEXAMÉTHYLÈNETÉTRAMINE | 4.1 | F1 | 4.1 | 1000 kg | 1 |  | E |  |
 | III | 1332 | MÉTALDÉHYDE | 4.1 | F1 | 4.1 | 1000 kg | 1 |  | E |  |
+| I | 1344 | TRINITROPHÉNOL (ACIDE PICRIQUE) HUMIDIFIÉ avec au moins 30% (masse) d’eau | 4.1 | D | 4.1 | 20 | 50 |  | B |  |
 | III | 1350 | SOUFRE | 4.1 | F3 | 4.1 | 1000 kg | 1 |  | E |  |
 | III | 1362 | CHARBON ACTIF | 4.2 | S2 | 4.2 | illimité |  |  | E |  |
 | I | 1383 | MÉTAL PYROPHORIQUE, N.S.A. ou ALLIAGE PYROPHORIQUE, N.S.A. | 4.2 | S4 | 4.2 | 0 kg | pas appli-cable |  | B/E |  |
@@ -1817,6 +1869,7 @@ Signification:
 | III | 1436 | ZINC EN POUDRE ou ZINC EN POUSSIÈRE | 4.3 | WS | 4.3<br>+ 4.2 | 1000 kg | 1 |  | E |  |
 | II | 1446 | NITRATE DE BARYUM | 5.1 | OT2 | 5.1<br>+ 6.1 | 333 kg | 3 |  | E |  |
 | II | 1463 | TRIOXYDE DE CHROME ANHYDRE | 5.1 | OTC | 5.1 +<br>6.1 + 8 | 333 kg | 3 |  | E |  |
+| II | 1477 | NITRATES INORGANIQUES, N.S.A. | 5.1 | O2 | 5.1 | 333 kg | 3 |  | E |  |
 | III | 1479 | SOLIDE COMBURANT, N.S.A. | 5.1 | O2 | 5.1 | 1000 kg | 1 |  | E | 0 kg |
 | II | 1485 | CHLORATE DE POTASSIUM | 5.1 | O2 | 5.1 | 333 kg | 3 |  | E |  |
 | III | 1486 | NITRATE DE POTASSIUM | 5.1 | O2 | 5.1 | 1000 kg | 1 |  | E |  |
@@ -1834,7 +1887,7 @@ Signification:
 | III | 1556 | COMPOSÉ LIQUIDE DE L’ARSENIC, N.S.A., inorganique, notamment: arséniates n.s.a., arsénites n.s.a. et sulfures d’arsenic n.s.a. | 6.1 | T4 | 6.1 | 333 litres | 3 |  | E |  |
 | II | 1564 | COMPOSÉ DU BARYUM, N.S.A. | 6.1 | T5 | 6.1 | 333 kg | 3 |  | D/E |  |
 | III | 1564 | COMPOSÉ DU BARYUM, N.S.A. | 6.1 | T5 | 6.1 | 333 kg | 3 |  | E |  |
-| III | 1593 | DICHLOROMETHANE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E |  |
+| III | 1593 | DICHLOROMÉTHANE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E |  |
 | II | 1597 | DINITROBENZÈNES LIQUIDES | 6.1 | T1 | 6.1 | 333 litres | 3 |  | D/E |  |
 | III | 1597 | DINITROBENZÈNES LIQUIDES | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E |  |
 | III | 1616 | ACÉTATE DE PLOMB | 6.1 | T5 | 6.1 | 333 kg | 3 |  | E |  |
@@ -1849,17 +1902,17 @@ Signification:
 | II | 1687 | AZOTURE DE SODIUM | 6.1 | T5 | 6.1 | 333 kg | 3 |  | E |  |
 | I | 1689 | CYANURE DE SODIUM, SOLIDE | 6.1 | T5 | 6.1 | 20 kg | 50 |  | C/E |  |
 | III | 1690 | FLUORURE DE SODIUM, SOLIDE | 6.1 | T5 | 6.1 | 333 kg | 3 |  | E |  |
-| III | 1710 | TRICHLORÉTHYLÈNE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E |  |
+| III | 1710 | TRICHLORÉTHYLÈNE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E | 0 litre |
 | II | 1715 | ANHYDRIDE ACÉTIQUE | 8 | CF1 | 8 + 3 | 333 litres | 3 |  | D/E |  |
-| III | 1719 | LIQUIDE ALCALIN CAUSTIQUE, N.S.A. | 8 | C5 | 8 | 1000 litres | 1 |  | E |  |
+| III | 1719 | LIQUIDE ALCALIN CAUSTIQUE, N.S.A. | 8 | C5 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | I | 1744 | BROME ou BROME EN SOLUTION | 8 | CT1 | 8<br>+ 6.1 | 20 litres | 50 |  | C/D |  |
-| II | 1748 | HYPOCHLORITE DE CALCIUM SEC ou HYPOCHLORIDE <br>DE CALCIUM EN MÉLANGE SEC, contenant plus de 39% <br>de chlore actif (8,8% d’oxygène actif) | 5.1 | O2 | 5.1 | 333 litres | 3 |  | E |  |
+| II | 1748 | HYPOCHLORITE DE CALCIUM SEC ou HYPOCHLORITE <br>DE CALCIUM EN MÉLANGE SEC, contenant plus de 39% <br>de chlore actif (8,8% d’oxygène actif) | 5.1 | O2 | 5.1 | 333 litres | 3 |  | E |  |
 | II | 1755 | ACIDE CHROMIQUE EN SOLUTION | 8 | C1 | 8 | 333 litres | 3 |  | E |  |
 | III | 1755 | ACIDE CHROMIQUE EN SOLUTION | 8 | C1 | 8 | 1000 litres | 1 |  | E |  |
 | III | 1759 | SOLIDE CORROSIF, N.S.A. | 8 | C10 | 8 | 1000 kg | 1 |  | E |  |
-| III | 1760 | LIQUIDE CORROSIF, N.S.A. | 8 | C9 | 8 | 1000 litres | 1 |  | E |  |
+| III | 1760 | LIQUIDE CORROSIF, N.S.A. | 8 | C9 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | II | 1775 | ACIDE FLUOROBORIQUE | 8 | C1 | 8 | 333 litres | 3 |  | E |  |
-| II | 1779 | ACIDE FORMIQUE contenant plus de 85% (masse) d’acide | 8 | CF1 | 8<br>+ 3 | 333 litres | 3 |  | D/E |  |
+| II | 1779 | ACIDE FORMIQUE contenant plus de 85% (masse) d’acide | 8 | CF1 | 8<br>+ 3 | 333 litres | 3 |  | D/E | 0 litre |
 | II | 1789 | ACIDE CHLORHYDRIQUE | 8 | C1 | 8 | 333 litres | 3 |  | E |  |
 | I | 1790 | ACIDE FLUORHYDRIQUE contenant plus de 85% de fluorure d’hydrogène | 8 | CT1 | 8<br>+ 6.1 | 20 litres | 50 |  | C/D |  |
 | I | 1790 | ACIDE FLUORHYDRIQUE contenant plus de 60% de fluorure d’hydrogène mais pas plus de 85% de fluorure d’hydrogène | 8 | CT1 | 8<br>+ 6.1 | 20 litres | 50 |  | C/D |  |
@@ -1871,21 +1924,21 @@ Signification:
 | II | 1807 | ANHYDRIDE PHOSPHORIQUE (PENTOXYDE DE PHOSPHORE) | 8 | C2 | 8 | 333 kg | 3 |  | E |  |
 | II | 1811 | HYDROGÉNODIFLUORURE DE POTASSIUM, SOLIDE | 8 | CT2 | 8<br>+ 6.1 | 333 kg | 3 |  | E |  |
 | II | 1813 | HYDROXYDE DE POTASSIUM SOLIDE | 8 | C6 | 8 | 333 kg | 3 |  | E |  |
-| II | 1814 | HYDROXYDE DE POTASSIUM EN SOLUTION | 8 | C5 | 8 | 333 litres | 3 |  | E |  |
-| III | 1814 | HYDROXYDE DE POTASSIUM EN SOLUTION | 8 | C5 | 8 | 1000 litres | 1 |  | E |  |
-| II | 1823 | HYDROXYDE DE SODIUM SOLIDE | 8 | C6 | 8 | 333 kg | 3 |  | E |  |
-| II | 1824 | HYDROXYDE DE SODIUM EN SOLUTION | 8 | C5 | 8 | 333 litres | 3 |  | E |  |
-| II | 1830 | ACIDE SULFURIQUE contenant plus de 51% d’acide | 8 | C1 | 8 | 333 litres | 3 |  | E |  |
+| II | 1814 | HYDROXYDE DE POTASSIUM EN SOLUTION | 8 | C5 | 8 | 333 litres | 3 |  | E | 0 litre |
+| III | 1814 | HYDROXYDE DE POTASSIUM EN SOLUTION | 8 | C5 | 8 | 1000 litres | 1 |  | E | 0 litre |
+| II | 1823 | HYDROXYDE DE SODIUM SOLIDE | 8 | C6 | 8 | 333 kg | 3 |  | E | 0 litre |
+| II | 1824 | HYDROXYDE DE SODIUM EN SOLUTION | 8 | C5 | 8 | 333 litres | 3 |  | E | 0 litre |
+| II | 1830 | ACIDE SULFURIQUE contenant plus de 51% d’acide | 8 | C1 | 8 | 333 litres | 3 |  | E | 0 litre |
 |  | 1845 | Dioxyde de carbone solide <br>(Anhydride carbonique, Neige carbonique) | 9 | M11 | n’est pas soumis aux prescriptions de l’ADR / de l’OCM |  |  |  |  |  |
 | II | 1846 | TÉTRACHLORURE DE CARBONE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | D/E | 0 litre |
 | II | 1849 | SULFURE DE SODIUM HYDRATÉ contenant au moins <br>30% d’eau | 8 | C6 | 8 | 333 kg | 3 |  | E |  |
 | III | 1863 | CARBURÉACTEUR | 3 | F1 | 3 | 1000 litres | 1 |  | D/E | 0 litre |
 | II | 1866 | RÉSINE EN SOLUTION, inflammable (pression de vapeur à 50 °C supérieure à 110 kPa) | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
-| III | 1872 | DIOXYDE DE PLOMB | 5.1 | OT2 | 5.1<br>+ 6.1 | 1000 kg | 1 |  | E |  |
+| III | 1872 | DIOXYDE DE PLOMB | 5.1 | O2 | 5.1 | 1000 kg | 1 |  | E |  |
 | I | 1873 | ACIDE PERCHLORIQUE contenant plus de 50% (masse) <br>mais au maximum 72% (masse) d’acide | 5.1 | OC1 | 5.1<br>+ 8 | 20 litres | 50 |  | B/E |  |
 | II | 1885 | BENZIDINE | 6.1 | T2 | 6.1 | 333 kg | 3 |  | D/E |  |
 | III | 1888 | CHLOROFORME | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E | 0 litre |
-| III | 1897 | TÉTRACHLORÉTHYLÈNE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E |  |
+| III | 1897 | TÉTRACHLORÉTHYLÈNE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E | 0 litre |
 | I | 1903 | DÉSINFECTANT LIQUIDE CORROSIF, N.S.A. | 8 | C9 | 8 | 20 litres | 50 |  | E | 0 litre |
 | II | 1903 | DÉSINFECTANT LIQUIDE CORROSIF, N.S.A. | 8 | C9 | 8 | 333 litres | 3 |  | E | 0 litre |
 | III | 1903 | DÉSINFECTANT LIQUIDE CORROSIF, N.S.A. | 8 | C9 | 8 | 1000 litres | 1 |  | E | 0 litre |
@@ -1894,7 +1947,7 @@ Signification:
 | III | 1942 | NITRATE D’AMMONIUM contenant au plus 0,2% de matières combustibles, y compris les matières organiques exprimées en équivalent carbone, à l’exclusion de toute autre matière | 5.1 | O2 | 5.1 | 1000 kg | 1 |  | E |  |
 | III | 1944 | ALLUMETTES DE SÛRETÉ (à frottoir, en carnets ou pochettes) | 4.1 | F1 | 4.1 | illimité |  |  | E |  |
 |  | 1950 | AÉROSOLS asphyxiants | 2 | 5A | 2.2 | 1000 kg | 1 |  | E |  |
-|  | 1950 | AÉROSOLS corrosifs | 2 | 5C | 2.2<br>+ 8<br> | 20 kg | 50 |  | E |  |
+|  | 1950 | AÉROSOLS corrosifs | 2 | 5C | 2.2<br>+ 8 | 20 kg | 50 |  | E |  |
 |  | 1950 | AÉROSOLS corrosifs, comburants | 2 | 5CO | 2.2<br>+ 5.1<br>+ 8 | 20 kg | 50 |  | E |  |
 |  | 1950 | AÉROSOLS inflammables | 2 | 5F | 2.1 | 333 kg | 3 |  | D |  |
 |  | 1950 | AÉROSOLS inflammables, corrosifs | 2 | 5FC | 2.1<br>+ 8 | 20 kg | 50 |  | D |  |
@@ -1915,28 +1968,29 @@ Signification:
 | I | 1986 | ALCOOLS INFLAMMABLES, TOXIQUES, N.S.A. | 3 | FT1 | 3<br>+ 6.1 | 20 litres | 50 |  | C/E | 0 litre |
 | II | 1986 | ALCOOLS INFLAMMABLES, TOXIQUES, N.S.A. | 3 | FT1 | 3<br>+ 6.1 | 333 litres | 3 |  | D/E | 0 litre |
 | III | 1986 | ALCOOLS INFLAMMABLES, TOXIQUES, N.S.A. | 3 | FT1 | 3<br>+ 6.1 | 1000 litres | 1 |  | D/E | 0 litre |
-| III | 1987 | ALCOOLS, N.S.A. | 3 | F1 | 3 | 1000 litres | 1 |  | D/E |  |
+| III | 1987 | ALCOOLS, N.S.A. | 3 | F1 | 3 | 1000 litres | 1 |  | D/E | 0 litre |
 | I | 1992 | LIQUIDE INFLAMMABLE, TOXIQUE, N.S.A. | 3 | FT1 | 3<br>+ 6.1 | 20 litres | 50 |  | C/E | 0 litre |
 | II | 1992 | LIQUIDE INFLAMMABLE, TOXIQUE, N.S.A. | 3 | FT1 | 3<br>+ 6.1 | 333 litres | 3 |  | D/E | 0 litre |
 | III | 1992 | LIQUIDE INFLAMMABLE, TOXIQUE, N.S.A. | 3 | FT1 | 3<br>+ 6.1 | 1000 litres | 1 |  | D/E | 0 litre |
 | I | 1993 | LIQUIDE INFLAMMABLE, N.S.A. | 3 | F1 | 3 | 20 litres | 50 |  | D/E | 0 litre |
-| II | 1993 | LIQUIDE INFLAMMABLE, N.S.A. <br>(pression de vapeur à 50 °C supérieure à 110 kPa) | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
+| II | 1993 | LIQUIDE INFLAMMABLE, N.S.A. | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
 | III | 1993 | LIQUIDE INFLAMMABLE, N.S.A. | 3 | F1 | 3 | 1000 litres | 1 |  | D/E | 0 litre |
-| II | 2014 | PEROXYDE D’HYDROGÈNE EN SOLUTION AQUEUSE contenant au moins 20%mais au maximum 60% de peroxyde d’hydrogène (stabilisée selon les besoins) | 5.1 | OC1 | 5.1<br>+ 8 | 333 litres | 3 |  | E |  |
+| II | 2014 | PEROXYDE D’HYDROGÈNE EN SOLUTION AQUEUSE contenant au moins 20%mais au maximum 60% de peroxyde d’hydrogène (stabilisée selon les besoins) | 5.1 | OC1 | 5.1<br>+ 8 | 333 litres | 3 |  | E | 0 litre |
+| II | 2026 | COMPOSÉ PHÉNYLMERCURIQUE, N.S.A. | 6.1 | T3 | 6.1 | 333 kg | 3 |  | D/E |  |
 | I | 2031 | ACIDE NITRIQUE, à l’exclusion de l’acide nitrique fumant rouge, contenant plus de 70% d’acide nitrique | 8 | CO1 | 8<br>+ 5.1 | 20 litres | 50 |  | E | 0 litre |
-| II | 2031 | ACIDE NITRIQUE, à l’exclusion de l’acide nitrique fumant rouge, contenant au moins 65% mais au plus 70% d’acide nitrique | 8 | CO1 | 8<br>+ 5.1<br> | 333 litres | 3 |  | E |  |
+| II | 2031 | ACIDE NITRIQUE, à l’exclusion de l’acide nitrique fumant rouge, contenant au moins 65% mais au plus 70% d’acide nitrique | 8 | CO1 | 8<br>+ 5.1 | 333 litres | 3 |  | E | 0 litre |
 | II | 2031 | ACIDE NITRIQUE, à l’exclusion de l’acide nitrique fumant rouge, contenant moins de 65% d’acide nitrique | 8 | C1 | 8 | 333 litres | 3 |  | E | 0 litre |
 | I | 2032 | ACIDE NITRIQUE FUMANT ROUGE | 8 | COT | 8 + 5.1<br>+ 6.1 | 20 litres | 50 |  | C/D | 0 litre |
 |  | 2037 | RÉCIPIENTS DE FAIBLE CAPACITÉ CONTENANT DU GAZ (CARTOUCHES À GAZ) sans dispositif de détente, non rechargeables | 2 | 5F | 2.1 | 333 litres | 3 |  | D |  |
 | I | 2059 | NITROCELLULOSE EN SOLUTION INFLAMMABLE contenant au plus 12,6% (rapporté à la masse sèche) d’azote et 55% de nitrocellulose | 3 | D | 3 | 20 litres | 50 |  | B |  |
 | III | 2077 | alpha-NAPHTYLAMINE | 6.1 | T2 | 6.1 | 333 kg | 3 |  | E |  |
 | II | 2078 | DIISOCYANATE DE TOLUÈNE | 6.1 | T1 | 6.1 | 333 litres | 3 |  | D/E | 0 litre |
-| II | 2079 | DIÉTHYLÈNETRIAMINE | 8 | C7 | 8 | 333 litres | 3 |  | E |  |
+| II | 2079 | DIÉTHYLÈNETRIAMINE | 8 | C7 | 8 | 333 litres | 3 |  | E | 0 litre |
 |  | 2187 | DIOXYDE DE CARBONE LIQUIDE RÉFRIGÉRÉ | 2 | 3A | 2.2 | 1000 kg | 1 |  | C/E |  |
 | II | 2206 | ISOCYANATES TOXIQUES, N.S.A. ou ISOCYANATE <br>TOXIQUE EN SOLUTION, N.S.A. | 6.1 | T1 | 6.1 | 333 litres | 3 |  | D/E |  |
 | III | 2206 | ISOCYANATES TOXIQUES, N.S.A. ou ISOCYANATE <br>TOXIQUE EN SOLUTION, N.S.A. | 6.1 | T1 | 6.1 | 333 litres | 3 |  | E |  |
 | III | 2208 | HYPOCHLORITE DE CALCIUM EN MÉLANGE SEC, <br>contenant plus de 10% mais 39% au maximum de chlore actif | 5.1 | O2 | 5.1 | 1000 kg | 1 |  | E | 0 kg |
-| III | 2209 | FORMALDÉHYDE EN SOLUTION contenant au moins 25% <br>de formaldéhyde | 8 | C9 | 8 | 1000 litres | 1 |  | E |  |
+| III | 2209 | FORMALDÉHYDE EN SOLUTION contenant au moins 25% <br>de formaldéhyde | 8 | C9 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | III | 2254 | ALLUMETTES-TISONS | 4.1 | F1 | 4.1 | illimité |  |  | E |  |
 | II | 2259 | TRIÉTHYLÈNETÉTRAMINE | 8 | C7 | 8 | 333 litres | 3 |  | E | 0 litre |
 | III | 2289 | ISOPHORONEDIAMINE | 8 | C7 | 8 | 1000 litres | 1 |  | E | 0 litre |
@@ -1953,9 +2007,11 @@ Signification:
 | II | 2570 | COMPOSÉ DU CADMIUM | 6.1 | T5 | 6.1 | 333 kg | 3 |  | D/E |  |
 | III | 2570 | COMPOSÉ DU CADMIUM | 6.1 | T5 | 6.1 | 333 kg | 3 |  | E |  |
 | III | 2582 | CHLORURE DE FER III EN SOLUTION | 8 | C1 | 8 | 1000 litres | 1 |  | E |  |
+| II | 2587 | BENZOQUINONE | 6.1 | T2 | 6.1 | 333 kg | 3 |  | D/E |  |
 | III | 2623 | ALLUME-FEU SOLIDES imprégnés de liquide inflammable | 4.1 | F1 | 4.1 | illimité |  |  | E |  |
 | III | 2672 | AMMONIAC EN SOLUTION aqueuse de densité relative comprise entre 0,880 et 0,957 à 15 °C contenant plus de 10% mais pas plus <br>de 35% d’ammoniac | 8 | C5 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | III | 2693 | HYDROGÉNOSULFITES EN SOLUTION AQUEUSE, N.S.A. | 8 | C1 | 8 | 1000 litres | 1 |  | E |  |
+| III | 2728 | NITRATE DE ZIRCONIUM | 5.1 | O2 | 5.1 | 1000 kg | 1 |  | E |  |
 | I | 2734 | AMINES LIQUIDES CORROSIVES, INFLAMMABLES, N.S.A. ou POLYAMINES LIQUIDES CORROSIVES, INFLAMMABLES, N.S.A. | 8 | CF1 | 8<br>+ 3 | 20 litres | 50 |  | D/E |  |
 | II | 2734 | AMINES LIQUIDES CORROSIVES, INFLAMMABLES, N.S.A. ou POLYAMINES LIQUIDES CORROSIVES, INFLAMMABLES, N.S.A. | 8 | CF1 | 8<br>+ 3 | 333 litres | 3 |  | D/E |  |
 | I | 2735 | AMINES LIQUIDES CORROSIVES, N.S.A. ou POLYAMINES LIQUIDES CORROSIVES, N.S.A. | 8 | C7 | 8 | 20 litres | 50 |  | E | 0 litre |
@@ -1969,7 +2025,7 @@ Signification:
 | III | 2790 | ACIDE ACÉTIQUE EN SOLUTION contenant plus de 10% <br>et moins de 50% (masse) d’acide | 8 | C3 | 8 | 1000 litres | 1 |  | E |  |
 |  | 2794 | ACCUMULATEURS électriques REMPLIS D’ÉLECTROLYTE LIQUIDE ACIDE | 8 | C11 | 8 | 1000 kg | 1 |  | E |  |
 |  | 2795 | ACCUMULATEURS électriques REMPLIS D’ÉLECTROLYTE LIQUIDE ALCALIN | 8 | C11 | 8 | 1000 kg | 1 |  | E |  |
-| II | 2796 | ACIDE SULFURIQUE contenant au plus 51% d’acide ou ÉLECTROLYTE ACIDE POUR ACCUMULATEURS | 8 | C1 | 8 | 333 litres | 3 |  | E |  |
+| II | 2796 | ACIDE SULFURIQUE contenant au plus 51% d’acide ou ÉLECTROLYTE ACIDE POUR ACCUMULATEURS | 8 | C1 | 8 | 333 litres | 3 |  | E | 0 litre |
 |  | 2800 | ACCUMULATEURS électriques INVERSABLES REMPLIS D’ÉLECTROLYTE LIQUIDE | 8 | C11 | 8 | 1000 kg | 1 |  | E |  |
 | I | 2810 | LIQUIDE ORGANIQUE TOXIQUE, N.S.A. | 6.1 | T1 | 6.1 | 20 litres | 50 |  | C/E | 0 litre |
 | II | 2810 | LIQUIDE ORGANIQUE TOXIQUE, N.S.A. | 6.1 | T1 | 6.1 | 333 litres | 3 |  | D/E | 0 litre |
@@ -1984,9 +2040,9 @@ Signification:
 | II | 2859 | MÉTAVANADATE D’AMMONIUM | 6.1 | T5 | 6.1 | 333 kg | 3 |  | D/E |  |
 | III | 2876 | RÉSORCINOL | 6.1 | T2 | 6.1 | 333 kg | 3 |  | E |  |
 | II | 2880 | HYPOCHLORITE DE CALCIUM HYDRATÉ ou HYPOCHLORITE DE CALCIUM EN MÉLANGE HYDRATÉ <br>avec au moins 5,5% mais au plus 16% d’eau | 5.1 | O2 | 5.1 | 333 kg | 3 |  | E |  |
-|  | 2909 | MATIÈRES RADIOACTIVES, OBJETS MANUFACTURÉS <br>EN URANIUM NATUREL ou EN URANIUM APPAUVRI <br>ou EN THORIUM NATUREL, EN COLIS EXCEPTÉ | 7 |  |  | illimité |  |  | E |  |
-|  | 2910 | MATIÈRES RADIOACTIVES, QUANTITÉS LIMITÉES <br>EN COLIS EXCEPTÉ | 7 |  |  | illimité |  |  | E |  |
-|  | 2911 | MATIÈRES RADIOACTIVES, APPAREILS ou OBJETS <br>EN COLIS EXCEPTÉ | 7 |  |  | illimité |  |  | E |  |
+|  | 2909 | MATIÈRES RADIOACTIVES, OBJETS MANUFACTURÉS <br>EN URANIUM NATUREL ou EN URANIUM APPAUVRI <br>ou EN THORIUM NATUREL, EN COLIS EXCEPTÉ | 7 |  |  | illimité |  |  | (-) |  |
+|  | 2910 | MATIÈRES RADIOACTIVES, QUANTITÉS LIMITÉES <br>EN COLIS EXCEPTÉ | 7 |  |  | illimité |  |  | (-) |  |
+|  | 2911 | MATIÈRES RADIOACTIVES, APPAREILS ou OBJETS <br>EN COLIS EXCEPTÉ | 7 |  |  | illimité |  |  | (-) |  |
 | II | 2920 | LIQUIDE CORROSIF, INFLAMMABLE, N.S.A. | 8 | CF1 | 8<br>+ 3 | 333 litres | 3 |  | D/E |  |
 | I | 2922 | LIQUIDE CORROSIF, TOXIQUE, N.S.A. | 8 | CT1 | 8<br>+ 6.1 | 20 litres | 50 |  | C/D | 0 litre |
 | II | 2922 | LIQUIDE CORROSIF, TOXIQUE, N.S.A. | 8 | CT1 | 8<br>+ 6.1 | 333 litres | 3 |  | E | 0 litre |
@@ -1995,7 +2051,7 @@ Signification:
 | III | 2924 | LIQUIDE INFLAMMABLE, CORROSIF, N.S.A. | 3 | FC | 3<br>+ 8 | 1000 litres | 1 |  | D/E | 0 litre |
 | I | 2929 | LIQUIDE ORGANIQUE TOXIQUE, INFLAMMABLE, N.S.A. | 6.1 | TF1 | 6.1<br>+ 3 | 20 litres | 50 |  | C/D | 0 litre |
 | II | 2929 | LIQUIDE ORGANIQUE TOXIQUE, INFLAMMABLE, N.S.A. | 6.1 | TF1 | 6.1<br>+ 3 | 333 litres | 3 |  | D/E | 0 litre |
-| III | 2984 | PEROXYDE D’HYDROGÈNE EN SOLUTION AQUEUSE contenant au minimum 8%, mais moins de 20% de peroxyde d’hydrogène (stabilisée selon les besoins) | 5.1 | O1 | 5.1 | 1000 litres | 1 |  | E |  |
+| III | 2984 | PEROXYDE D’HYDROGÈNE EN SOLUTION AQUEUSE contenant au minimum 8%, mais moins de 20% de peroxyde d’hydrogène (stabilisée selon les besoins) | 5.1 | O1 | 5.1 | 1000 litres | 1 |  | E | 0 litre |
 |  | 2990 | ENGINS DE SAUVETAGE AUTOGONFLABLES | 9 | M5 | 9 | 1000 kg | 1 |  | E |  |
 | I | 2992 | CARBAMATE PESTICIDE LIQUIDE, TOXIQUE | 6.1 | T6 | 6.1 | 20 litres | 50 |  | C/E |  |
 | II | 2992 | CARBAMATE PESTICIDE LIQUIDE, TOXIQUE | 6.1 | T6 | 6.1 | 333 litres | 3 |  | D/E |  |
@@ -2021,9 +2077,9 @@ Signification:
 |  | 3107 | PEROXYDE ORGANIQUE DE TYPE E, LIQUIDE | 5.2 | P1 | 5.2 | 333 litres | 3 |  | D |  |
 |  | 3108 | PEROXYDE ORGANIQUE DE TYPE E, SOLIDE | 5.2 | P1 | 5.2 | 333 kg | 3 |  | D |  |
 |  | 3109 | PEROXYDE ORGANIQUE DE TYPE F, LIQUIDE | 5.2 | P1 | 5.2 | 333 litres | 3 |  | D | 0 litre |
-| I | 3134 | SOLIDE HYDRORÉACTIF, TOXIQUE, N.S.A. | 4.3 | WT2 | 4.3<br>+ 6.1 | 0 kg | pas appli-cable |  | E |  |
-| II | 3134 | SOLIDE HYDRORÉACTIF, TOXIQUE, N.S.A. | 4.3 | WT2 | 4.3<br>+ 6.1 | 0 kg | pas appli-cable |  | D/E |  |
-| III | 3134 | SOLIDE HYDRORÉACTIF, TOXIQUE, N.S.A. | 4.3 | WT2 | 4.3<br>+ 6.1 | 0 kg | pas appli-cable |  | E |  |
+| I | 3134 | SOLIDE HYDRORÉACTIF, TOXIQUE, N.S.A. | 4.3 | WT2 | 4.3<br>+ 6.1 | 0 kg | pas applicable |  | E |  |
+| II | 3134 | SOLIDE HYDRORÉACTIF, TOXIQUE, N.S.A. | 4.3 | WT2 | 4.3<br>+ 6.1 | 0 kg | pas applicable |  | D/E |  |
+| III | 3134 | SOLIDE HYDRORÉACTIF, TOXIQUE, N.S.A. | 4.3 | WT2 | 4.3<br>+ 6.1 | 0 kg | pas applicable |  | E |  |
 | I | 3139 | LIQUIDE COMBURANT, N.S.A. | 5.1 | O1 | 5.1 | 20 litres | 50 |  | E |  |
 | II | 3139 | LIQUIDE COMBURANT, N.S.A. | 5.1 | O1 | 5.1 | 333 litres | 3 |  | E |  |
 | III | 3139 | LIQUIDE COMBURANT, N.S.A. | 5.1 | O1 | 5.1 | 1000 litres | 1 |  | E |  |
@@ -2060,44 +2116,46 @@ Signification:
 | III | 3263 | SOLIDE ORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C8 | 8 | 1000 kg | 1 |  | E |  |
 | I | 3264 | LIQUIDE INORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C1 | 8 | 20 litres | 50 |  | E | 0 litre |
 | II | 3264 | LIQUIDE INORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C1 | 8 | 333 litres | 3 |  | E | 0 litre |
-| III | 3264 | LIQUIDE INORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C1 | 8 | 1000 litres | 1 |  | E |  |
+| III | 3264 | LIQUIDE INORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C1 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | I | 3265 | LIQUIDE ORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C3 | 8 | 20 litres | 50 |  | E | 0 litre |
 | II | 3265 | LIQUIDE ORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C3 | 8 | 333 litres | 3 |  | E | 0 litre |
-| III | 3265 | LIQUIDE ORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C3 | 8 | 1000 litres | 1 |  | E |  |
+| III | 3265 | LIQUIDE ORGANIQUE CORROSIF, ACIDE, N.S.A. | 8 | C3 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | I | 3266 | LIQUIDE INORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C5 | 8 | 20 litres | 50 |  | E | 0 litre |
-| II | 3266 | LIQUIDE INORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C5 | 8 | 333 litres | 3 |  | E |  |
+| II | 3266 | LIQUIDE INORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C5 | 8 | 333 litres | 3 |  | E | 0 litre |
 | III | 3266 | LIQUIDE INORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C5 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | I | 3267 | LIQUIDE ORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C7 | 8 | 20 litres | 50 |  | E | 0 litre |
 | II | 3267 | LIQUIDE ORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C7 | 8 | 333 litres | 3 |  | E | 0 litre |
-| III | 3267 | LIQUIDE ORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C7 | 8 | 1000 litres | 1 |  | E |  |
+| III | 3267 | LIQUIDE ORGANIQUE CORROSIF, BASIQUE, N.S.A. | 8 | C7 | 8 | 1000 litres | 1 |  | E | 0 litre |
 | II | 3269 | TROUSSES DE RÉSINE POLYESTER, constituant de base liquide | 3 | F3 | 3 | 333 litres | 3 |  | E |  |
 | III | 3269 | TROUSSES DE RÉSINE POLYESTER, constituant de base liquide | 3 | F3 | 3 | 1000 litres | 1 |  | E |  |
-| II | 3271 | ÉTHERS, N.S.A. | 3 | F1 | 3 | 333 litres | 3 |  | D/E |  |
+| II | 3271 | ÉTHERS, N.S.A. | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
 | I | 3278 | COMPOSÉ ORGANOPHOSPHORÉ LIQUIDE TOXIQUE, N.S.A. | 6.1 | T1 | 6.1 | 20 litres | 50 |  | C/E |  |
 | II | 3278 | COMPOSÉ ORGANOPHOSPHORÉ LIQUIDE TOXIQUE, N.S.A. | 6.1 | T1 | 6.1 | 333 litres | 3 |  | D/E |  |
 | II | 3284 | COMPOSÉ DU TELLURE, N.S.A. | 6.1 | T5 | 6.1 | 333 kg | 3 |  | D/E |  |
-| III | 3287 | LIQUIDE INORGANIQUE TOXIQUE, N.S.A. | 6.1 | T4 | 6.1 | 333 litres | 3 |  | E |  |
+| III | 3287 | LIQUIDE INORGANIQUE TOXIQUE, N.S.A. | 6.1 | T4 | 6.1 | 333 litres | 3 |  | E | 0 litre |
 | I | 3288 | SOLIDE INORGANIQUE TOXIQUE, N.S.A. | 6.1 | T5 | 6.1 | 20 kg | 50 |  | C/E | 0 kg |
 | II | 3288 | SOLIDE INORGANIQUE TOXIQUE, N.S.A. | 6.1 | T5 | 6.1 | 333 kg | 3 |  | D/E | 0 kg |
 | III | 3288 | SOLIDE INORGANIQUE TOXIQUE, N.S.A. | 6.1 | T5 | 6.1 | 333 kg | 3 |  | E | 0 kg |
 | I | 3289 | LIQUIDE INORGANIQUE TOXIQUE, CORROSIF, N.S.A. | 6.1 | TC3 | 6.1<br>+ 8 | 20 litres | 50 |  | C/E | 0 litre |
-| II | 3289 | LIQUIDE INORGANIQUE TOXIQUE, CORROSIF, N.S.A. | 6.1 | TC3 | 6.1<br>+8 | 333 litres | 3 |  | D/E | 0 litre |
+| II | 3289 | LIQUIDE INORGANIQUE TOXIQUE, CORROSIF, N.S.A. | 6.1 | TC3 | 6.1<br>+ 8 | 333 litres | 3 |  | D/E | 0 litre |
+| II | 3290 | SOLIDE INORGANIQUE TOXIQUE, CORROSIF, N.S.A. | 6.1 | TC4 | 6.1 + 8 | 333 kg | 3 |  | D/E |  |
 |  | 3291 | DÉCHET D’HÔPITAL NON SPÉCIFIÉ, N.S.A. ou DÉCHET (BIO)MÉDICAL, N.S.A. ou DÉCHET MÉDICAL RÉGLEMENTÉ, N.S.A. | 6.2 | I3 | 6.2 | 333 kg | 3 |  | (-) |  |
 | II | 3295 | HYDROCARBURES LIQUIDES, N.S.A. <br>(pression de vapeur à 50 °C supérieure à 110 kPa) | 3 | F1 | 3 | 333 litres | 3 |  | D/E | 0 litre |
 |  | 3316 | TROUSSE CHIMIQUE ou TROUSSE DE PREMIERS SECOURS | 9 | M11 | 9 | 333 kg | 3 |  | E | 0 kg |
 |  | 3334 | Matière liquide réglementée pour l’aviation n.s.a. | 9 | M11 | n’est pas soumis aux prescriptions de l’ADR / de l’OCM |  |  |  |  |  |
 |  | 3340 | GAZ RÉFRIGÉRANT R 407C (difluorométhane, pentafluoréthane et tétrafluoro-1,1,1,2 éthane, en mélange zéotropique avec environ 23 % de difluorométhane et 25 % de pentafluoréthane) | 2 | 2A | 2.2 | 1000 kg | 1 |  | C/E |  |
 |  | 3356 | GÉNÉRATEUR CHIMIQUE D’OXYGÈNE | 5.1 | O3 | 5.1 | 333 kg | 3 |  | E |  |
-|  | 3363 | MARCHANDISES DANGEREUSES CONTENUES DANS DES MACHINES ou MARCHANDISES DANGEREUSES CONTENUES DANS DES APPAREILS | 9 | M11 | EXEMPTÉES conformément au ch. 1201, let. a |  |  |  |  |  |
+|  | 3363 | MARCHANDISES DANGEREUSES CONTENUES DANS DES OBJETS ou MARCHANDISES DANGEREUSES CONTENUES DANS DES MACHINES ou MARCHANDISES DANGEREUSES CONTENUES DANS DES APPAREILS | 9 | M11 | EXEMPTÉES conformément au ch. 1201, let. a |  |  |  |  |  |
+|  | 3373 | MATIÈRE BIOLOGIQUE, CATÉGORIE B | 6.2 | I4 | 6.2 | 0 kg/L | pas appli-cable |  | (-) |  |
 | III | 3378 | CARBONATE DE SODIUM PEROXYHYDRATÉ | 5.1 | O2 | 5.1 | 1000 kg | 1 |  | E |  |
 | I | 3465 | COMPOSÉ ORGANIQUE DE L’ARSENIC, SOLIDE, N.S.A. | 6.1 | T3 | 6.1 | 20 kg | 50 |  | C/E |  |
 | II | 3465 | COMPOSÉ ORGANIQUE DE L’ARSENIC, SOLIDE, N.S.A. | 6.1 | T3 | 6.1 | 333 kg | 3 |  | D/E |  |
 | III | 3465 | COMPOSÉ ORGANIQUE DE L’ARSENIC, SOLIDE, N.S.A. | 6.1 | T3 | 6.1 | 333 kg | 3 |  | E |  |
 | I | 3469 | PEINTURES, INFLAMMABLES, CORROSIVES (y compris peintures, laques, émaux, couleurs, shellac, vernis, cirages, encaustiques, enduits d’apprêt et bases liquides pour laques) ou MATIÈRES APPARENTÉES AUX PEINTURES, INFLAMMABLES, CORROSIVES (y compris solvants et diluants pour peintures) | 3 | FC | 3<br>+ 8 | 20 litres | 50 |  | C/E |  |
-| II | 3469 | PEINTURES, INFLAMMABLES, CORROSIVES (y compris peintures, laques, émaux, couleurs, shellac, vernis, cirages, encaustiques, enduits d’apprêt et bases liquides pour laques) ou MATIÈRES APPARENTÉES AUX PEINTURES INFLAMMABLES, CORROSIVES (y compris solvants et diluants pour peintures) | 3 | FC | 3<br>+ 8 | 333 litres | 3 |  | D/E |  |
+| II | 3469 | PEINTURES, INFLAMMABLES, CORROSIVES (y compris peintures, laques, émaux, couleurs, shellac, vernis, cirages, encaustiques, enduits d’apprêt et bases liquides pour laques) ou MATIÈRES APPARENTÉES AUX PEINTURES, INFLAMMABLES, CORROSIVES (y compris solvants et diluants pour peintures) | 3 | FC | 3<br>+ 8 | 333 litres | 3 |  | D/E |  |
 | III | 3469 | PEINTURES, INFLAMMABLES, CORROSIVES (y compris peintures, laques, émaux, couleurs, shellac, vernis, cirages, encaustiques, enduits d’apprêt et bases liquides pour laques) ou MATIÈRES APPARENTÉES AUX PEINTURES, INFLAMMABLES, CORROSIVES (y compris solvants et diluants pour peintures) | 3 | FC | 3<br>+ 8 | 1000 litres | 1 |  | D/E |  |
 | II | 3470 | PEINTURES, CORROSIVES, INFLAMMABLES (y compris peintures, laques, émaux, couleurs, shellac, vernis, cirages, encaustiques, enduits d’apprêt et bases liquides pour laques) ou MATIÈRES APPARENTÉES AUX PEINTURES, CORROSIVES, INFLAMMABLES (y compris solvants et diluants pour peintures) | 8 | CF1 | 8<br>+ 3 | 333 litres | 3 |  | D/E |  |
-|  | 3473 | CARTOUCHES POUR PILE À COMBUSTIBLE ou CARTOUCHES POUR PILE À COMBUSTIBLE CONTENUES DANS UN ÉQUIPEMENT ou CARTOUCHES POUR PILE À COMBUSTILE EMBALLÉES AVEC UN ÉQUIPEMENT contenant des liquides inflammables | 3 | F3 | 3 | 1000 kg | 1 |  | E |  |
+|  | 3473 | CARTOUCHES POUR PILE À COMBUSTIBLE ou CARTOUCHES POUR PILE À COMBUSTIBLE CONTENUES DANS UN ÉQUIPEMENT ou CARTOUCHES POUR PILE À COMBUSTIBLE EMBALLÉES AVEC UN ÉQUIPEMENT contenant des liquides inflammables | 3 | F3 | 3 | 1000 kg | 1 |  | E |  |
 |  | 3480 | PILES AU LITHIUM IONIQUE (y compris les piles au lithium ionique à membrane polymère) | 9 | M4 | 9A | 333 kg | 3 |  | E |  |
 |  | 3481 | PILES AU LITHIUM IONIQUE CONTENUES DANS UN ÉQUIPEMENT ou PILES AU LITHIUM IONIQUE EMBALLÉES AVEC UN ÉQUIPEMENT (y compris les piles au lithium ionique à membrane polymère) | 9 | M4 | 9A | 333 kg | 3 |  | E |  |
 | II | 3487 | HYPOCHLORITE DE CALCIUM HYDRATÉ, CORROSIF ou HYPOCHLORITE DE CALCIUM EN MÉLANGE HYDRATÉ, CORROSIF avec au moins 5,5% mais au plus 16% d’eau | 5.1 | OC2 | 5.1<br>+ 8 | 333 kg | 3 |  | E | 0 kg |
@@ -2109,7 +2167,8 @@ Signification:
 |  | 3530 | MOTEUR À COMBUSTION INTERNE ou MACHINE À COMBUSTION INTERNE | 9 | M11 | 9 | EXEMPTÉ conformément au ch. 1201, let. A |  |  |  |  |
 |  | 3537 | OBJETS CONTENANT DU GAZ INFLAMMABLE, N.S.A. | 2 | 6F | voir<br>ADR<br>5.2.2.<br>1.12 | illimité |  |  | E |  |
 |  | 3540 | OBJETS CONTENANT DU LIQUIDE INFLAMMABLE, N.S.A. | 3 | F3 | voir<br>ADR<br>5.2.2.<br>1.12 | illimité |  |  | E |  |
-|  | 3549 | DÉCHETS MÉDICAUX INFECTIEUX POUR L’HOMME, CATÉGORIE A, solides ou DÉCHETS MÉDICAUX INFECTIEUX POUR LES ANIMAUX uniquement, CATÉGORIE A, solides | 6.2 | I3 | 6.2 | 0 kg | pas appli-cable |  | (-) |  |
+|  | 3548 | OBJETS CONTENANT DES MARCHANDISES DANGEREUSES DIVERSES, N.S.A. | 9 | M11 | voir<br>ADR<br>5.2.2.<br>1.12 | illimité |  |  | E |  |
+|  | 3549 | DÉCHETS MÉDICAUX INFECTIEUX POUR L’HOMME, CATÉGORIE A, solides ou DÉCHETS MÉDICAUX INFECTIEUX POUR LES ANIMAUX uniquement, CATÉGORIE A, solides | 6.2 | I3 | 6.2 | 0 kg | pas applicable |  | (-) |  |
 
 [^1]: RS 741.01
 [^2]: RS 510.10
@@ -2146,7 +2205,7 @@ Signification:
 [^33]: RS 511.12
 [^34]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^35]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^39]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
@@ -2158,151 +2217,149 @@ Signification:
 [^45]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
 [^46]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
 [^47]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^48]: Nouvelle expression selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801). Il a été tenu compte de cette mod. dans tout le texte.
-[^49]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er avr. 2022 (RO 2022 12).
-[^50]: RS 741.51
-[^51]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^53]: Introduite par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^54]: RS 512.30
-[^55]: Introduite par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^56]: Introduite par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^57]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^58]: RS 832.312.15
-[^59]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
-[^60]: Nouvelle expression selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801). Il a été tenu compte de cette mod. dans tout le texte.
-[^61]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^62]: Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^63]: RS 511.12
-[^64]: Introduit par le ch. I de l’O du 13 fév. 2019 (RO 2019 771). Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^48]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^49]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^50]: Nouvelle expression selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801). Il a été tenu compte de cette mod. dans tout le texte.
+[^51]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er avr. 2022 (RO 2022 12).
+[^52]: RS 741.51
+[^53]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^56]: Introduit par le ch. I de l’O du 13 fév. 2019 (RO 2019 771). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 811).
+[^57]: RS 832.312.15
+[^58]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+[^59]: Nouvelle expression selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801). Il a été tenu compte de cette mod. dans tout le texte.
+[^60]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^61]: Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^62]: RS 511.12
+[^63]: Introduit par le ch. I de l’O du 13 fév. 2019 (RO 2019 771). Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
 [^65]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^67]: RS 511.12
-[^68]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^69]: Cette directive peut être téléchargée depuis le site www.ekas.admin.ch
-[^70]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^73]: Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^74]: Nouvelle expression selon l’annexe ch. II 17 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^75]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^77]: RS 741.51
-[^78]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^82]: RS 741.58
-[^83]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^84]: RS 741.51
-[^85]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^66]: RS 511.12
+[^67]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^68]: Cette directive peut être téléchargée depuis le site www.ekas.admin.ch
+[^69]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^72]: RS 172.220.111.3
+[^73]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^74]: RS 741.51
+[^75]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^79]: RS 741.58
+[^80]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^81]: RS 741.51
+[^82]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^85]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
 [^87]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^88]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^90]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^89]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
 [^92]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^96]: RS 511.12
-[^97]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^99]: RS 741.41
-[^100]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^101]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^102]: RS 0.741.621
-[^103]: RS 741.621
-[^104]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^105]: RS 741.41
-[^106]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^107]: Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^108]: RS 514.31
-[^109]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^110]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^111]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^112]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^113]: Nouvelle teneur selon le ch. II de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^114]: RS 513.74
-[^115]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^116]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^118]: RS 510.301
-[^119]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^120]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^121]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
-[^122]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^93]: RS 511.12
+[^94]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^96]: RS 741.41
+[^97]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^98]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^99]: RS 0.741.621
+[^100]: RS 741.621
+[^101]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^102]: RS 741.41
+[^103]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^104]: Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^105]: RS 514.31
+[^106]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^107]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^108]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^109]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^110]: Nouvelle teneur selon le ch. II de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^111]: RS 513.74
+[^112]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^113]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+[^114]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^115]: RS 510.301
+[^116]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^117]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^118]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+[^119]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^122]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^123]: Abrogée par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6015).
 [^124]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^125]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^126]: Abrogée par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6015).
+[^126]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
 [^127]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^128]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^129]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^130]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^131]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^132]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^133]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^134]: Introduit par le ch. I de l’O du 14 juin 2013 (RO 2013 1801). Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^135]: Introduit par le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 467).
-[^136]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^138]: RS 0.741.621
+[^129]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^130]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^131]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^132]: Introduit par le ch. I de l’O du 14 juin 2013 (RO 2013 1801). Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^133]: Introduit par le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 467).
+[^134]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^136]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^137]: RS 0.741.621
+[^138]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
 [^139]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^141]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^142]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^143]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^144]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^145]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^146]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^148]: Nouvelle teneur selon le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^149]: Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^150]: RS 741.013
-[^151]: Introduits par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Abrogés par le ch. II de l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^153]: Abrogé par le ch. I de l’O du 13 fév. 2019, avec effet au 15 mars 2019 (RO 2019 771).
+[^140]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^145]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^147]: Nouvelle teneur selon le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^148]: Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^149]: RS 741.013
+[^150]: Introduits par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Abrogés par le ch. II de l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
+[^151]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^152]: Abrogé par le ch. I de l’O du 13 fév. 2019, avec effet au 15 mars 2019 (RO 2019 771).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^154]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^155]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^156]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^157]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^158]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^159]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^160]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^161]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^162]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^163]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^164]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^165]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^166]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^168]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^169]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^156]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^157]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^158]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^159]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^160]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^161]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^162]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^163]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^164]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^165]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^166]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 811).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^168]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^169]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 [^170]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^171]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^171]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
 [^172]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^173]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^174]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
-[^175]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^176]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
-[^177]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^179]: [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
-[^180]: Les mod. peuvent être consultées au RO 2004 945.
-[^181]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^182]: Abrogés par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5653).
-[^183]: Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
-[^184]: RS 0.741.621
-[^185]: Abrogé par le ch. I de l’O du 27 mai 2015, avec effet au 1er juil. 2015 (RO 2015 1695).
-[^186]: Introduit par le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1695).
-[^187]: RS 0.741.621
-[^188]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
-[^189]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
-[^190]: RS 741.621
-[^191]: RS 0.741.621
-[^192]: RS 814.610
-[^193]: RS 741.21
-[^194]: RS 814.501
-[^195]: RS 930.111.4
+[^173]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+[^174]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^175]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+[^176]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^178]: [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
+[^179]: Les mod. peuvent être consultées au RO 2004 945.
+[^180]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^181]: Abrogés par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5653).
+[^182]: Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5653).
+[^183]: RS 0.741.621
+[^184]: Abrogé par le ch. I de l’O du 27 mai 2015, avec effet au 1er juil. 2015 (RO 2015 1695).
+[^185]: Introduit par le ch. I de l’O du 27 mai 2015 (RO 2015 1695). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 811).
+[^186]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+[^187]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 771).
+[^188]: RS 741.621
+[^189]: RS 0.741.621
+[^190]: RS 814.610
+[^191]: RS 741.21
+[^192]: RS 814.501
+[^193]: RS 930.111.4
