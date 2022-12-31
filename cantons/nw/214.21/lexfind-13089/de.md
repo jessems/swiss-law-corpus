@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "214.21"
 title: "Vollzugsverordnung zum kantonalen Geoinformationsgesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/221401/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13089"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Geoinformationsgesetz
 (Kantonale Geoinformationsverordnung, kGeoIV)
-vom 25. September 2012 (Stand 1. Juli 2022)
+vom 25. September 2012 (Stand 1. Januar 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung der Art. 9, 10,
@@ -1503,9 +1503,10 @@ A
 
 3-NW
 
-Kirch- und Kapellgemeinden NG 111
+Kirch- und Kapellgemeinden (römisch-katholisch)
+
+NG 111
 STK
-(römisch-katholisch)
 Art. 86,
 NG 171.1
 Art. 1, 2, 5
@@ -1514,11 +1515,10 @@ A
 
 4-NW
 
-Kirchgemeinden und Kirchkreise (evangelisch-reformiert)
-
-NG 111
+Kirchgemeinden und Kirch- NG 111
 STK
-Art. 88,
+kreise (evangelisch-refor- Art. 88,
+miert)
 NG 171.1
 Art. 1, 2, 6,
 NG 191.1
@@ -1530,20 +1530,14 @@ A
 
 Korporationen
 
-NG 111
-Art. 91,
-NG 181.1
-Art. 3
-
 STK
 
 A
 
 6-NW
 
-Fischereigemeinschaft Nidwalden / Luzern
-
-NG 112.2
+Fischereigemeinschaft Nid- NG 112.2
+walden / Luzern
 §§ 2, 10
 
 Amt für
@@ -1556,19 +1550,17 @@ A
 
 Flurgenossenschaften
 
-NG 211.0
-Art. 99
-
 Gemeinde A
 [STK]
 
 8-NW
 
-Verleihungen zur Benützung NG 211.15 Amt für
-des Untergrundes für Aus§§ 6, 10
+Verleihungen zur BenütNG 211.15 Amt für
+zung des Untergrundes für §§ 6, 10
 Umwelt
-beutung, Produktion und La(AFU)
-gerung
+Ausbeutung, Produktion
+(AFU)
+und Lagerung
 
 9-NW
 
@@ -1576,7 +1568,16 @@ Fixpunkte LFP2, HFP2,
 NG 214.2
 LFP3, HFP3 (amtliche Ver- Art. 20 ff.
 messung), Erweiterungen
-und Mehranforderungen gemäss DM01.AV-UR-SZ-OWNW
+und Mehranforderungen
+gemäss DM01.AV-UR-SZOW-NW
+
+NG 111
+Art. 91,
+NG 181.1
+Art. 3
+
+NG 211.0
+Art. 99
 
 A
 
@@ -1597,9 +1598,8 @@ Bezeichnung
 10-NW
 
 Bodenbedeckung (amtliche NG 214.2
-Vermessung), ErweiterunArt. 20 ff.
-gen und Mehranforderungen
-gemäss DM.01-AV-UR-SZOW-NW
+Vermessung), Erweiterun- Art. 20 ff.
+gen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
 
 ARE
 
@@ -1609,10 +1609,11 @@ Ja
 
 11-NW
 
-Einzelobjekte (amtliche Ver- NG 214.2
-messung), Erweiterungen
+Einzelobjekte (amtliche
+Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
+
+NG 214.2
 Art. 20 ff.
-und Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
 
 ARE
 
@@ -1622,11 +1623,11 @@ Ja
 
 12-NW
 
-Höhen (amtliche VermesNG 214.2
-sung), Erweiterungen und
+Höhen (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
+
+NG 214.2
 Art. 20 ff.
-Mehranforderungen gemäss
-DM.01-AV-UR-SZ-OW-NW
 
 ARE
 
@@ -1637,9 +1638,9 @@ Ja
 13-NW
 
 Nomenklatur (amtliche Ver- NG 214.2
-messung), Erweiterungen
-Art. 20 ff.
-und Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
+messung), Erweiterungen Art. 20 ff.
+und Mehranforderungen
+gemäss DM.01-AV-UR-SZOW-NW
 
 ARE
 
@@ -1650,10 +1651,10 @@ Ja
 14-NW
 
 Liegenschaften (amtliche
+Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
+
 NG 214.2
-Vermessung), ErweiterunArt. 20 ff.
-gen und Mehranforderungen
-gemäss DM.01-AV-UR-SZOW-NW
+Art. 20 ff.
 
 ARE
 
@@ -1664,10 +1665,10 @@ Ja
 15-NW
 
 Hoheitsgrenzen (amtliche
+Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
+
 NG 214.2
-Vermessung), ErweiterunArt. 20 ff.
-gen und Mehranforderungen
-gemäss DM.01-AV-UR-SZOW-NW
+Art. 20 ff.
 
 ARE
 
@@ -1679,7 +1680,8 @@ Ja
 
 Administrative Einteilungen NG 214.2
 (amtliche Vermessung), Er- Art. 20 ff.
-weiterungen und Mehranforderungen gemäss DM.01AV-UR-SZ-OW-NW
+weiterungen und Mehranforderungen gemäss
+DM.01-AV-UR-SZ-OW-NW
 
 ARE
 
@@ -1718,56 +1720,72 @@ ZB DS
 
 18-NW
 
-Kulturgüterschutz (kantonales Inventar und kantonaler
-Massnahmenplan)
+Kulturgüterschutz (kantonales Inventar und kantonaler Massnahmenplan)
 
 NG 322.1
 Art. 4, 5
-
-Amt für
-Kultur
-(AFK) *
 
 A
 
 19-NW
 
-Kulturgüterschutz (kommunales Inventar und kommunaler Massnahmenplan)
-
-NG 322.1
-Art. 4, 6
-
-Gemeinde A
-[AFK] *
+Kulturgüterschutz (kommu- NG 322.1
+nales Inventar und kommu- Art. 4, 6
+naler Massnahmenplan)
 
 20-NW
 
-Inventar der Ortsbildschutz- NG 322.2 AFK *
-objekte nationaler und regio- Art. 4–7,
-naler Bedeutung
+Inventar der Ortsbildschut- NG 322.2 AFK *
+zobjekte nationaler und re- Art. 4–7,
+gionaler Bedeutung
 NG 322.21
 §1
 
 21-NW
 
-Inventar der Ortsbildschutzobjekte lokaler Bedeutung
+Inventar der Ortsbildschut- NG 322.2 Gemeinde A
+zobjekte lokaler Bedeutung Art. 4–7,
+[AFK]
+NG 322.21
+§1
 
 22-NW
 
-Inventar der Denkmalschutz- NG 322.2 AFK
-objekte nationaler und regio- Art. 4–7,
-naler Bedeutung
+Inventar der Denkmalschutzobjekte nationaler
+und regionaler Bedeutung
+
+NG 322.2 AFK
+Art. 4–7,
 NG 322.21
 §1
 
 23-NW
 
-Inventar der Denkmalschutz- NG 322.2 Gemeinde A
-objekte lokaler Bedeutung
+Inventar der Denkmalschutzobjekte lokaler Bedeutung
+
+NG 322.2 Gemeinde A
 Art. 4–7,
 [AFK]
 NG 322.21
 §1
+
+Amt für
+Kultur
+(AFK) *
+
+Gemeinde A
+[AFK] *
+
+23a-NW * Inventar der schutzwürdi- NG 322.2 AFK
+gen Denkmalschutzobjekte Art. 4-7,
+NG322.21
+§1
+
+A
+
+A
+
+A
 
 24-NW
 
@@ -1775,8 +1793,8 @@ Inventar der Bodenaltertümer
 
 25-NW
 
-Archäologische Bodenfunde NG 322.1 StAr
-(Fundstellenplan)
+Archäologische Bodenfun- NG 322.1 StAr
+de (Fundstellenplan)
 Art. 32, 36,
 NG 322.21
 §§ 1, 13
@@ -1787,27 +1805,9 @@ B
 
 Grabungsschutzgebiete
 
-StAr
-
 A
 
-27-NW
-
-Naturschutzobjekte nationa- NG 331.1 ARE
-ler und regionaler Bedeutung Art. 5, 6, 8,
-NG 331.11
-§ 10
-
-A
-
-A
-
-NG 322.2 Gemeinde A
-Art. 4–7,
-[AFK]
-NG 322.21
-§1
-A
+Ja
 
 NG 322.2 Staatsar- A
 Art. 4–7,
@@ -1817,6 +1817,8 @@ NG 322.21
 
 NG 322.2
 Art. 34
+
+StAr
 
 19
 
@@ -1828,29 +1830,40 @@ Bezeichnung
 RechtsStelle
 grundlage
 
-28-NW
+ZB DS
 
-Naturschutzobjekte lokaler
-Bedeutung
+27-NW
 
-NG 331.1 Gemeinde A
-Art. 5, 6, 8, [ARE]
-NG 331.11
-§ 10
-
-29-NW
-
-Landschaftsschutz von nationaler und regionaler Bedeutung
+Naturschutzobjekte nationaler und regionaler Bedeutung
 
 NG 331.1 ARE
 Art. 5, 6, 8,
 NG 331.11
 § 10
 
+A
+
+28-NW
+
+Naturschutzobjekte lokaler NG 331.1 Gemeinde A
+Bedeutung
+Art. 5, 6, 8, [ARE]
+NG 331.11
+§ 10
+
+29-NW
+
+Landschaftsschutz von na- NG 331.1 ARE
+tionaler und regionaler Be- Art. 5, 6, 8,
+deutung
+NG 331.11
+§ 10
+
 30-NW
 
-Landschaftsschutz von loka- NG 331.1 Gemeinde A
-ler Bedeutung
+Landschaftsschutz von lokaler Bedeutung
+
+NG 331.1 Gemeinde A
 Art. 5, 6, 8, [ARE]
 NG 331.11
 § 10
@@ -1877,9 +1890,8 @@ A
 
 33-NW
 
-Schutzgebiet Stansstaderried
-
-NG 332.14 ARE
+Schutzgebiet Stansstader- NG 332.14 ARE
+ried
 §§ 1, 2
 
 A
@@ -1913,17 +1925,7 @@ NG 611.1 Gemeinde A
 Art. 12, 24, [ARE]
 29–31
 
-37-NW
-
-Nutzungsplan kommunal
-NG 611.1 Gemeinde A
-(Erweiterung nach Kantons- Art. 12, 24, [ARE]
-recht)
-32–83
-
 20
-
-ZB DS
 
 A
 
@@ -1935,12 +1937,21 @@ Bezeichnung
 RechtsStelle
 grundlage
 
-ZB DS
+37-NW
+
+Nutzungsplan kommunal
+(Erweiterung nach
+Kantonsrecht)
+
+NG 611.1 Gemeinde A
+Art. 12, 24, [ARE]
+32–83
 
 38-NW
 
-Baulinien entlang von VerNG 611.1
-kehrsanlagen und Leitungen Art. 41,
+Baulinien entlang von Ver- NG 611.1
+kehrsanlagen und Leitun- Art. 41,
+gen
 NG 622.1
 Art. 28
 
@@ -1961,9 +1972,11 @@ AFU] *
 
 40-NW
 
-Baulinien bei Natur- und Kul- NG 611.1
-turobjekten, Aussichtspunk- Art. 41
-ten und Hecken
+Baulinien bei Natur- und
+Kulturobjekten, Aussichtspunkten und Hecken
+
+NG 611.1
+Art. 41
 
 Gemeinde A
 [ARE]
@@ -1999,18 +2012,19 @@ Gemeinde A
 
 44-NW
 
-Beitragsperimeter für öffentli- NG 611.1
-che Werke oder Werke in öf- Art. 126–
-fentlichem Interesse
-129
+Beitragsperimeter für öfNG 611.1
+fentliche Werke oder Wer- Art. 126–
+ke in öffentlichem Interesse 129
 
 Gemeinde A
 
 45-NW
 
 Leitungskataster Elektrizität NG 611.1
-Öffentliche Beleuchtung (Na- Art. 236,
-tional- und Kantonsstrassen) NG 622.1
+Öffentliche Beleuchtung
+Art. 236,
+(National- und KantonsNG 622.1
+strassen)
 Art. 58
 
 AMO *
@@ -2021,12 +2035,10 @@ Ja
 
 46-NW
 
-Leitungskataster Elektrizität
+Leitungskataster Elektrizität NG 611.1
 Öffentliche Beleuchtung
-(Gemeindestrassen)
-
-NG 611.1
 Art. 236,
+(Gemeindestrassen)
 NG 622.1
 Art. 58
 
@@ -2037,17 +2049,21 @@ Ja
 
 47-NW
 
-Leitungskataster Übrige Lei- NG 611.1
-tungen
-Art. 236,
-NG 642.1
-Art. 2
+Leitungskataster Übrige
+Leitungen
 
 Gemeinde B
 [AWE/
 AFU]
 
 Ja
+
+NG 611.1
+Art. 236,
+NG 642.1
+Art. 2
+
+ZB DS
 
 21
 
@@ -2056,9 +2072,14 @@ ID
 
 Bezeichnung
 
+RechtsStelle
+grundlage
+
 48-NW
 
-Leitungskataster Fernwärme NG 611.1
+Leitungskataster Fernwärme
+
+NG 611.1
 Art. 236,
 NG 642.1
 Art. 2
@@ -2070,10 +2091,8 @@ Ja
 
 49-NW
 
-Leitungskataster Elektrizität
+Leitungskataster Elektrizität NG 611.1
 Stromversorgung
-
-NG 611.1
 Art. 236,
 NG 642.1
 Art. 2
@@ -2086,8 +2105,8 @@ Ja
 50-NW
 
 Leitungskataster Abwasser NG 611.1
-(Katasterplan Siedlungsent- Art. 236,
-wässerung)
+(Katasterplan SiedlungsArt. 236,
+entwässerung)
 NG 722.1
 Art. 14
 
@@ -2110,9 +2129,8 @@ Ja
 
 52-NW
 
-Leitungskataster Telekommunikation
-
-NG 611.1
+Leitungskataster Telekom- NG 611.1
+munikation
 Art. 236
 
 Gemeinde B
@@ -2122,8 +2140,9 @@ Ja
 
 53-NW
 
-Leitungskataster Kabelkom- NG 611.1
-munikation
+Leitungskataster Kabelkommunikation
+
+NG 611.1
 Art. 236,
 NG 642.1
 Art. 2
@@ -2169,9 +2188,6 @@ Art. 35 ff.
 
 22
 
-RechtsStelle
-grundlage
-
 ZB DS
 
 A
@@ -2197,9 +2213,10 @@ A
 
 58-NW
 
-Strassenverzeichnis für Na- NG 622.1 AMO *
-tionalstrassen und Kantons- Art. 5–7,
-strassen
+Strassenverzeichnis für
+NG 622.1 AMO *
+Nationalstrassen und Kan- Art. 5–7,
+tonsstrassen
 12, NG
 622.11 §§
 4–6, NG
@@ -2210,20 +2227,31 @@ strassen
 Strassenverzeichnis für
 NG 622.1 Gemeinde A
 Gemeindestrassen, öffentli- Art. 8, 10– [AMO] *
-che Strassen privater Eigen- 12
-tümer und Privatstrassen
+che Strassen privater
+12
+Eigentümer und Privatstrassen
 
 60-NW
 
-Planung der Kantonsstrassen
+Planung der Kantonsstras- NG 622.1 AMO *
+sen
+Art. 20,
+NG 622.11
+§9
+
+A
 
 61-NW
 
-Verkehrsrichtplanung kanto- NG 622.1
-nal
+Verkehrsrichtplanung
+kantonal
+
+NG 622.1
 Art. 21
 
 ARE
+
+A
 
 62-NW
 
@@ -2237,9 +2265,7 @@ on (BD)
 
 63-NW
 
-Baulinien Kantonsstrassen
-
-NG 622.1
+Baulinien Kantonsstrassen NG 622.1
 Art. 28
 
 BD
@@ -2248,8 +2274,10 @@ A
 
 64-NW
 
-Landumlegungs- und Enteig- NG 622.1
-nungsplan Kantonsstrassen Art. 28
+Landumlegungs- und Enteignungsplan Kantonsstrassen
+
+NG 622.1
+Art. 28
 
 BD
 
@@ -2257,41 +2285,26 @@ B
 
 65-NW
 
-Planung Gemeindestrassen,
-öffentliche Strassen privater
-Eigentümer und Privatstrassen
-
-66-NW
-
-Projektierungszonen
-NG 622.1
-Gemeindestrassen, öffentli- Art. 23
-che Strassen privater Eigentümer und Privatstrassen
-
-67-NW
-
-Landumlegungs- und Enteig- NG 622.1 Gemeinde B
-nungsplan Gemeindestras- Art. 35 ff., [AMO] *
-sen und öffentliche Strassen NG 622.11
-privater Eigentümer
-§ 20
-
-NG 622.1 AMO *
-Art. 20,
-NG 622.11
-§9
-
-A
-
-A
-
-A
+Planung Gemeindestrassen, öffentliche Strassen
+privater Eigentümer und
+Privatstrassen
 
 NG 622.1 Gemeinde A
 Art. 20,
 [AMO] *
 NG 622.11
 §§ 9
+
+66-NW
+
+Projektierungszonen
+NG 622.1
+Gemeindestrassen, öffentli- Art. 23
+che Strassen privater
+Eigentümer und Privatstrassen
+
+A
+
 Gemeinde A
 [AMO] *
 
@@ -2302,27 +2315,35 @@ ID
 
 Bezeichnung
 
+RechtsStelle
+grundlage
+
+67-NW
+
+Landumlegungs- und Enteignungsplan Gemeindestrassen und öffentliche
+Strassen privater Eigentümer
+
+NG 622.1 Gemeinde B
+Art. 35 ff., [AMO] *
+NG 622.11
+§ 20
+
 68-NW
 
-Verkehrsrichtplan kommunal NG 622
+Verkehrsrichtplan kommu- NG 622
+nal
 Art. 21
 
 69-NW
 
 Gewässernetz
 
-NG 631.1 ANG *
-Art. 1–3, 5
-
-A
-
 70-NW
 
-Verzeichnis über die öffentlichen Grundwasservorkommen (Grundwasserverzeichnis)
-
-NG 631.1 AFU
-Art. 56,
-NG 631.11
+Verzeichnis über die öffent- NG 631.1 AFU
+lichen GrundwasservorArt. 56,
+kommen (Grundwasserver- NG 631.11
+zeichnis)
 §§ 30–32
 
 A
@@ -2350,7 +2371,9 @@ A
 
 73-NW
 
-Netzgebiet Stromversorgung NG 641.21 Netzbetrei- B
+Netzgebiet Stromversorgung
+
+NG 641.21 Netzbetrei- B
 §2
 ber [AWE]
 
@@ -2358,20 +2381,26 @@ ber [AWE]
 
 Parkflächen des Kantons
 
+NG
+Hochbau- A
+651.112 § amt (HBA)
+3
+
 75-NW
 
-Öffentlicher Verkehr: Tarifzo- NG 652.1 BD
-nen, Linien, Haltestellen, öV- §§ 1 ff., 15
-Güteklassen
+Öffentlicher Verkehr: Tarif- NG 652.1 BD
+zonen, Linien, Haltestellen, §§ 1 ff., 15
+öV-Güteklassen
 
 A
 
 76-NW
 
-Nicht eidgenössisch konzes- NG 653.11 AWE
-sionierte Seilbahnen und
+Nicht eidgenössisch konzessionierte Seilbahnen
+und Skilifte
+
+NG 653.11 AWE
 Art. 2
-Skilifte
 
 A
 
@@ -2381,6 +2410,31 @@ Schifffahrt: Standplätze
 
 NG 654.1
 Art. 4
+
+24
+
+ZB DS
+
+Gemeinde A
+[ARE]
+
+NG 631.1 ANG *
+Art. 1–3, 5
+
+A
+
+Verkehrs- A
+sicherheitszentrum (VSZ)
+
+214.21
+ID
+
+Bezeichnung
+
+RechtsStelle
+grundlage
+
+ZB DS
 
 78-NW
 
@@ -2396,53 +2450,23 @@ A
 79-NW
 
 Schifffahrt: Kataster der
-angebrachten Schifffahrtszeichen
-
 NG 654.11 JSD
-§ 2, 5
+angebrachten Schifffahrts- § 2, 5
+zeichen
 
 A
-
-24
-
-RechtsStelle
-grundlage
-
-ZB DS
-
-Gemeinde A
-[ARE]
-
-NG
-Hochbau- A
-651.112 § amt (HBA)
-3
-
-Verkehrs- A
-sicherheitszentrum (VSZ)
-
-214.21
-ID
-
-Bezeichnung
-
-RechtsStelle
-grundlage
-
-ZB DS
 
 80-NW
 
 Seeuferkilometrierung
-
-NG 654.11 AFU
 
 A
 
 81-NW
 
 Sammelstellen und Wasen- NG 717.1 Laboratori- A
-plätze für die Entsorgung tie- Art. 14, 16 um der Urrischer Nebenprodukte
+plätze für die Entsorgung
+Art. 14, 16 um der Urtierischer Nebenprodukte
 kantone
 (LDU)
 
@@ -2451,10 +2475,14 @@ kantone
 Abfallsammelstellen und
 Sammeltouren
 
+NG 721.1
+Art. 16
+
 83-NW
 
-Wärmenutzung (Erdsonden- NG 721.11 AFU
-kataster)
+Wärmenutzung (Erdsondenkataster)
+
+NG 721.11 AFU
 § 3, NG
 722.1 § 3
 
@@ -2471,11 +2499,10 @@ B
 
 85-NW
 
-Ökologische Ausgleichsflächen (Bewirtschaftungsverträge)
-
-NG 821.1 Amt für
-Art. 3 ff.,
-LandwirtNG 821.11 schaft
+Ökologische Ausgleichsflä- NG 821.1 Amt für
+chen (Bewirtschaftungsver- Art. 3 ff.,
+Landwirtträge)
+NG 821.11 schaft
 §§ 11 ff.
 (ALW)/
 ARE
@@ -2504,9 +2531,8 @@ A
 
 88-NW
 
-Produktionsgebiete und -lagen Weinbau
-
-NG 821.12 ALW
+Produktionsgebiete und -la- NG 821.12 ALW
+gen Weinbau
 §2
 
 A
@@ -2515,12 +2541,31 @@ A
 
 Landwirtschaftliche Pacht
 
+A
+
+NG 654.11 AFU
+
 NG 825.3
 §3
 
+Gemeinde A
+[AFU]
+
+AFU
+
 ALW
 
-A
+25
+
+214.21
+ID
+
+Bezeichnung
+
+RechtsStelle
+grundlage
+
+ZB DS
 
 90-NW
 
@@ -2535,39 +2580,17 @@ B
 
 91-NW
 
-Forstkreise und Forstreviere NG 831.1 AWE
+Forstkreise und Forstrevie- NG 831.1 AWE
+re
 Art. 47,
 NG 831.11
 § 21
 
 A
 
-NG 721.1
-Art. 16
-
-Gemeinde A
-[AFU]
-
-AFU
-
-25
-
-214.21
-ID
-
-Bezeichnung
-
-RechtsStelle
-grundlage
-
-ZB DS
-
 92-NW
 
 Wildtierkorridore
-
-NG 841.1
-Art. 25
 
 AFJ
 
@@ -2575,8 +2598,9 @@ A
 
 93-NW
 
-Jagd- und Feldschiessplätze NG
+Jagd- und Feldschiessplät- NG
 AFJ
+ze
 841.111 §
 12
 
@@ -2584,8 +2608,10 @@ A
 
 94-NW
 
-Patent- und Pachtkreise (Fi- NG 842.1 AFJ
-scherei)
+Patent- und Pachtkreise
+(Fischerei)
+
+NG 842.1 AFJ
 Art. 5, NG
 842.11 §
 7, NG
@@ -2595,8 +2621,9 @@ A
 
 95-NW
 
-Fischerei örtliche Einschrän- NG 842.21 AFJ
-kungen
+Fischerei örtliche Einschränkungen
+
+NG 842.21 AFJ
 §§ 21–23
 
 A
@@ -2605,12 +2632,16 @@ A
 
 Erdbebenmikrozonierung
 
+NG 867.1
+Art. 57
+
 A
 
 97-NW
 
-Strassensignalisationskatas- NG 911.11 AMO *
-ter
+Strassensignalisationskataster
+
+NG 911.11 AMO *
 § 14
 
 A
@@ -2636,7 +2667,9 @@ ARE
 
 A
 
-100-NW Luftbilder kantonal
+100-NW
+
+Luftbilder kantonal
 
 RRB
 
@@ -2644,22 +2677,28 @@ ARE
 
 A
 
-101-NW Historische Karten und Pläne
+101-NW
 
-Auftrag zur ARE
+Historische Karten und Plä- Auftrag zur ARE
+ne
 Beschaffung
 
 A
 
 2
 
-NG 867.1
-Art. 57
+NG 841.1
+Art. 25
 
 Legende:
 
 ID = Identifikator
 Stelle = zuständige Stelle [Fachstelle des Kantons]
+26
+
+NSV
+
+214.21
 ZB = Zugangsberechtigung
 DS = Download Service
 3
@@ -2669,29 +2708,24 @@ Zugangsberechtigung:
 A = öffentlich
 B = beschränkt öffentlich
 C = nicht öffentlich
-26
 
-NSV
+27
 
 214.21
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum Inkrafttreten Element
+Änderungstabelle - Nach Beschluss
+Beschluss Inkrafttreten
+
+Element
 
 Änderung
 
-25.09.2012
-
-01.12.2012
+25.09.2012 01.12.2012
 
 Erlass
 
 Erstfassung A 2012, 1861
 
-Fundstelle
-
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 § A1-1 Abs. 1, Tabelle, "14" / "Stelle"
 
@@ -2699,33 +2733,31 @@ geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
+§ A1-1 Abs. 1, Tabelle, "67A" / "Stelle"
 
-§ A1-1 Abs. 1, Tabelle, "67A" / "Stelle" geändert
-
-2022-023
-
-21.06.2022
-
-01.07.2022
-
-§ A1-1 Abs. 1, Tabelle, "67B" / "Stelle" geändert
+geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
+§ A1-1 Abs. 1, Tabelle, "67B" / "Stelle"
 
-§ A1-1 Abs. 1, Tabelle, "79B" / "Stelle" geändert
+geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
+§ A1-1 Abs. 1, Tabelle, "79B" / "Stelle"
+
+geändert
+
+2022-023
+
+21.06.2022 01.07.2022
 
 § A1-1 Abs. 1, Tabelle, "81" / "Stelle"
 
@@ -2733,255 +2765,205 @@ geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A1-1 Abs. 1, Tabelle, "136" / "Stelle" geändert
-
-2022-023
-
-21.06.2022
-
-01.07.2022
-
-§ A1-1 Abs. 1, Tabelle, "184" / "Stelle" geändert
-
-2022-023
-
-21.06.2022
-
-01.07.2022
-
-§ A1-1 Abs. 1, Tabelle, "190" / "Stelle" geändert
-
-2022-023
-
-21.06.2022
-
-01.07.2022
-
-§ A1-1 Abs. 1, Tabelle, "191" / "Stelle" geändert
-
-2022-023
-
-21.06.2022
-
-01.07.2022
-
-§ A1-1 Abs. 1, Tabelle, "194" / "Stelle" geändert
-
-2022-023
-
-21.06.2022
-
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "18-NW" /
-"Stelle"
+§ A1-1 Abs. 1, Tabelle, "136" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "19-NW" /
-"Stelle"
+§ A1-1 Abs. 1, Tabelle, "184" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "20-NW" /
-"Stelle"
+§ A1-1 Abs. 1, Tabelle, "190" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "34-NW" /
-"Stelle"
+§ A1-1 Abs. 1, Tabelle, "191" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "38-NW" /
-"Stelle"
+§ A1-1 Abs. 1, Tabelle, "194" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "39-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "45-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "46-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "58-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "59-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "38-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "60-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "39-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "65-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "66-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "67-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-27
+21.06.2022 01.07.2022
 
-214.21
-Beschlussdatum Inkrafttreten Element
-
-Änderung
-
-Fundstelle
-
-21.06.2022
-
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "69-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "71-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "Stelle"
 
 geändert
 
 2022-023
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
-
-§ A2-1 Abs. 1, Tabelle, "97-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "Stelle"
 
 geändert
 
 2022-023
+
+21.06.2022 01.07.2022
+
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "Stelle"
+
+geändert
+
+2022-023
+
+21.06.2022 01.07.2022
+
+§ A2-1 Abs. 1, Tabelle, "67-NW" / "Stelle"
+
+geändert
+
+2022-023
+
+21.06.2022 01.07.2022
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Stelle"
+
+geändert
+
+2022-023
+
+21.06.2022 01.07.2022
+
+§ A2-1 Abs. 1, Tabelle, "71-NW" / "Stelle"
+
+geändert
+
+2022-023
+
+21.06.2022 01.07.2022
+
+§ A2-1 Abs. 1, Tabelle, "97-NW" / "Stelle"
+
+geändert
+
+2022-023
+
+18.10.2022 01.01.2023
+
+§ A2-1 Abs. 1, Tabelle, "23a-NW"
+
+eingefügt
+
+2022-029
 
 28
+
+Fundstelle
 
 214.21
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum Inkrafttreten Änderung
+Beschluss Inkrafttreten
+
+Änderung
 
 Erlass
 
-25.09.2012
-
-01.12.2012
+25.09.2012 01.12.2012
 
 Erstfassung A 2012, 1861
 
@@ -2989,33 +2971,31 @@ Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "14" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A1-1 Abs. 1, Tabelle, "67A" / "Stelle" 21.06.2022
+§ A1-1 Abs. 1, Tabelle, "67A" / "Stelle"
 
-01.07.2022
-
-geändert
-
-2022-023
-
-§ A1-1 Abs. 1, Tabelle, "67B" / "Stelle" 21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A1-1 Abs. 1, Tabelle, "79B" / "Stelle" 21.06.2022
+§ A1-1 Abs. 1, Tabelle, "67B" / "Stelle"
 
-01.07.2022
+21.06.2022 01.07.2022
+
+geändert
+
+2022-023
+
+§ A1-1 Abs. 1, Tabelle, "79B" / "Stelle"
+
+21.06.2022 01.07.2022
 
 geändert
 
@@ -3023,248 +3003,194 @@ geändert
 
 § A1-1 Abs. 1, Tabelle, "81" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A1-1 Abs. 1, Tabelle, "136" / "Stelle" 21.06.2022
+§ A1-1 Abs. 1, Tabelle, "136" / "Stelle"
 
-01.07.2022
-
-geändert
-
-2022-023
-
-§ A1-1 Abs. 1, Tabelle, "184" / "Stelle" 21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A1-1 Abs. 1, Tabelle, "190" / "Stelle" 21.06.2022
+§ A1-1 Abs. 1, Tabelle, "184" / "Stelle"
 
-01.07.2022
-
-geändert
-
-2022-023
-
-§ A1-1 Abs. 1, Tabelle, "191" / "Stelle" 21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A1-1 Abs. 1, Tabelle, "194" / "Stelle" 21.06.2022
+§ A1-1 Abs. 1, Tabelle, "190" / "Stelle"
 
-01.07.2022
-
-geändert
-
-2022-023
-
-§ A2-1 Abs. 1, Tabelle, "18-NW" /
-"Stelle"
-
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "19-NW" /
-"Stelle"
+§ A1-1 Abs. 1, Tabelle, "191" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "20-NW" /
-"Stelle"
+§ A1-1 Abs. 1, Tabelle, "194" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "34-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "38-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "39-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "45-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "23a-NW"
 
-21.06.2022
+18.10.2022 01.01.2023
 
-01.07.2022
+eingefügt
 
-geändert
+2022-029
 
-2022-023
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "Stelle"
 
-§ A2-1 Abs. 1, Tabelle, "46-NW" /
-"Stelle"
-
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "58-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "38-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "59-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "39-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "60-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "65-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "66-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "Stelle"
 
-21.06.2022
-
-01.07.2022
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
-§ A2-1 Abs. 1, Tabelle, "67-NW" /
-"Stelle"
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "Stelle"
 
-21.06.2022
+21.06.2022 01.07.2022
 
-01.07.2022
+geändert
+
+2022-023
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "Stelle"
+
+21.06.2022 01.07.2022
+
+geändert
+
+2022-023
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "Stelle"
+
+21.06.2022 01.07.2022
+
+geändert
+
+2022-023
+
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "Stelle"
+
+21.06.2022 01.07.2022
+
+geändert
+
+2022-023
+
+§ A2-1 Abs. 1, Tabelle, "67-NW" / "Stelle"
+
+21.06.2022 01.07.2022
+
+geändert
+
+2022-023
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Stelle"
+
+21.06.2022 01.07.2022
+
+geändert
+
+2022-023
+
+§ A2-1 Abs. 1, Tabelle, "71-NW" / "Stelle"
+
+21.06.2022 01.07.2022
+
+geändert
+
+2022-023
+
+§ A2-1 Abs. 1, Tabelle, "97-NW" / "Stelle"
+
+21.06.2022 01.07.2022
 
 geändert
 
 2022-023
 
 29
-
-214.21
-Element
-
-Beschlussdatum Inkrafttreten Änderung
-
-Fundstelle
-
-§ A2-1 Abs. 1, Tabelle, "69-NW" /
-"Stelle"
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-2022-023
-
-§ A2-1 Abs. 1, Tabelle, "71-NW" /
-"Stelle"
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-2022-023
-
-§ A2-1 Abs. 1, Tabelle, "97-NW" /
-"Stelle"
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-2022-023
-
-30
