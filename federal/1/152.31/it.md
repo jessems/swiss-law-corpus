@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordinanza del 24 maggio 2006 sul principio di trasparenza dell'amministrazione (Ordinanza sulla trasparenza, OTras)"
 short: "OTras"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20140901/it/xml/fedlex-data-admin-ch-eli-cc-2006-356-20140901-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul principio di trasparenza dell’amministrazione
 
 (Ordinanza sulla trasparenza, OTras)
 
-del 24 maggio 2006 (Stato 1° settembre 2014)
+del 24 maggio 2006 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -39,6 +39,12 @@ Un documento è considerato elaborato quando:
 
 <sup>3</sup> Per documento destinato all’uso personale si intende ogni informazione a scopo di servizio, utilizzata esclusivamente dal suo autore o da un numero ristretto di persone quale mezzo ausiliario, come appunti o copie di lavoro di documenti.
 
+# Sezione 1a:[^2] Campo d’applicazione della LTras (art. 2 LTras)
+
+###### Art. 1a
+
+L’Ufficio centrale di controllo dei metalli preziosi in quanto autorità di vigilanza ai sensi dell’articolo 12 lettera b<sup>ter</sup> della legge del 10 ottobre 1997[^3] sul riciclaggio di denaro in combinato disposto con l’articolo 42<sup>ter</sup> della legge del 20 giugno 1933[^4] sul controllo dei metalli preziosi (LCMP) e dell’articolo 36 capoverso 2 lettera g LCMP è escluso dal campo d’applicazione della LTras.
+
 # Sezione 2: Diritto di accesso ai documenti ufficiali
 
 ###### Art. 2 Principio dell’uguaglianza dell’accesso per ogni persona (art. 6 cpv. 1 LTras)
@@ -59,7 +65,7 @@ L’accesso a un documento ufficiale accordato a una persona deve essere accorda
 
 <sup>2</sup> L’autorità può limitarsi ad autorizzare il richiedente a consultare una copia del documento ufficiale.
 
-<sup>3</sup> L’identità del richiedente può essere verificata all’entrata degli edifici dell'autorità in applicazione del diritto di polizia negli edifici federali esercitato dalla Confederazione secondo l’articolo 62*f* della legge federale del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>3</sup> L’identità del richiedente può essere verificata all’entrata degli edifici dell'autorità in applicazione del diritto di polizia negli edifici federali esercitato dalla Confederazione secondo l’articolo 62*f* della legge federale del 21 marzo 1997[^5] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 5 Consegna di una copia (art. 6 cpv. 2 LTras)
 
@@ -136,7 +142,7 @@ Nel trattare le domande inoltrate dai professionisti dei media, l’autorità ti
 
 <sup>3</sup> L’Incaricato constata il risultato della procedura di mediazione e lo comunica per scritto ai partecipanti.
 
-###### Art. 12a[^3] Domande di mediazione che richiedono un trattamento particolarmente dispendioso (art. 10 cpv. 4 lett. c, 13 e 14 LTras)
+###### Art. 12a[^6] Domande di mediazione che richiedono un trattamento particolarmente dispendioso (art. 10 cpv. 4 lett. c, 13 e 14 LTras)
 
 <sup>1</sup>
 
@@ -147,7 +153,7 @@ Una domanda di mediazione richiede un trattamento particolarmente dispendioso da
 
 <sup>2</sup> Se una domanda di mediazione richiede un trattamento particolarmente dispendioso da parte dellʼIncaricato, questi può concedere una proroga ragionevole per portare a termine la mediazione o per emanare la raccomandazione.
 
-###### Art. 12b[^4] Obbligo di collaborare alla procedura di mediazione (art. 13 e 20 LTras)
+###### Art. 12b[^7] Obbligo di collaborare alla procedura di mediazione (art. 13 e 20 LTras)
 
 <sup>1</sup>
 
@@ -179,7 +185,7 @@ Le parti sono tenute a:
 
 <sup>4</sup> Se la protezione di dati personali non è possibile, l’Incaricato rinuncia a pubblicare la raccomandazione.
 
-###### Art. 13a[^5] Informazione dellʼIncaricato da parte dellʼautorità (art. 15 e 16 LTras)
+###### Art. 13a[^8] Informazione dellʼIncaricato da parte dellʼautorità (art. 15 e 16 LTras)
 
 Le unità amministrative dellʼAmministrazione federale centrale trasmettono inoltre allʼIncaricato una copia della propria decisione ed eventuali decisioni delle autorità di ricorso.
 
@@ -187,7 +193,7 @@ Le unità amministrative dellʼAmministrazione federale centrale trasmettono ino
 
 ###### Art. 14 Principio
 
-Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^6], fatte salve le disposizioni speciali della presente ordinanza.
+Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^9], fatte salve le disposizioni speciali della presente ordinanza.
 
 ###### Art. 15 Condono o riduzione degli emolumenti (art. 17 cpv. 2 e 3 LTras)
 
@@ -197,7 +203,7 @@ Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8
 
 <sup>3</sup> L’autorità può condonare o ridurre gli emolumenti se rifiuta l’accesso o lo accorda solo parzialmente.
 
-<sup>4</sup> L’autorità riduce almeno del 50 per cento l’emolumento riscosso per una domanda di accesso presentata da professionisti dei media. Può rinunciare alla riduzione se la domanda richiede un trattamento particolarmente dispendioso.[^7]
+<sup>4</sup> L’autorità riduce almeno del 50 per cento l’emolumento riscosso per una domanda di accesso presentata da professionisti dei media. Può rinunciare alla riduzione se la domanda richiede un trattamento particolarmente dispendioso.[^10]
 
 ###### Art. 16 Tariffa degli emolumenti e informazione sui costi previsti (art. 17 cpv. 3 LTras)
 
@@ -209,7 +215,7 @@ Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8
 
 ###### Art. 17 Gestione dei documenti ufficiali (art. 21 lett. a LTras)
 
-La gestione dei documenti ufficiali, e in particolare la loro registrazione, è retta dall’articolo 22 dell’ordinanza del 25 novembre 1998[^8] sull’organizzazione del Governo e dell’Amministrazione e dalle disposizioni emanate dal Dipartimento competente in applicazione della legislazione sull’archiviazione.
+La gestione dei documenti ufficiali, e in particolare la loro registrazione, è retta dall’articolo 22 dell’ordinanza del 25 novembre 1998[^11] sull’organizzazione del Governo e dell’Amministrazione e dalle disposizioni emanate dal Dipartimento competente in applicazione della legislazione sull’archiviazione.
 
 ###### Art. 18 Informazione sui documenti ufficiali (art. 21 lett. b LTras)
 
@@ -251,7 +257,7 @@ Ogni autorità comunica annualmente all’Incaricato:
 
 La modifica del diritto vigente è disciplinata nell’allegato 2.
 
-###### Art. 22a[^9] Disposizione transitoria della modifica del 20 aprile 2011
+###### Art. 22a[^12] Disposizione transitoria della modifica del 20 aprile 2011
 
 Alle domande di mediazione presentate prima dellʼentrata in vigore della presente modifica si applica il diritto anteriore.
 
@@ -297,15 +303,18 @@ Allegato 2
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^10]
+...[^13]
 
 [^1]: RS 152.3
-[^2]: RS 172.010
-[^3]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^4]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^5]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^6]: RS 172.041.1
-[^7]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° set. 2014 (RU 2014 2169).
-[^8]: RS 172.010.1
-[^9]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^10]: Le mod. possono essere consultate alla RU 2006 2331.
+[^2]: Introdotta dall’all. n. 1 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^3]: RS 955.0
+[^4]: RS 941.31
+[^5]: RS 172.010
+[^6]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+[^7]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+[^8]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+[^9]: RS 172.041.1
+[^10]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° set. 2014 (RU 2014 2169).
+[^11]: RS 172.010.1
+[^12]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+[^13]: Le mod. possono essere consultate alla RU 2006 2331.

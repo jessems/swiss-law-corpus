@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordinaziun dals 24 da matg 2006 davart il princip da la transparenza da l'administraziun (Ordinaziun da transparenza, OTrans)"
 short: "OTrans"
 lang: "rm"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20140901/rm/xml/fedlex-data-admin-ch-eli-cc-2006-356-20140901-rm-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-rm-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun<br>davart il princip da la transparenza da l’administraziun
 
 (Ordinaziun da transparenza, OTrans)
 
-dals 24 da matg 2006 (versiun dal 1. da settember 2014)
+dals 24 da matg 2006 (versiun dal 1. da schaner 2023)
 
 Il Cussegl federal svizzer,
 
@@ -40,6 +40,12 @@ In document è considerà sco terminà, cur che:
 - b. el è vegnì surdà definitivamain a l’adressat tras la persuna che l’ha fatg, particularmain per prender enconuschientscha u posiziun ubain sco basa da decisiun.
 - [tab] <sup>3</sup> In document destinà al diever persunal è mintga infurmaziun che serva ad intents da servetsch, duvrada exclusivamain da ses autur u d’in circul restrenschì da persunas sco med auxiliar, sco notizias u sco copias da lavur da documents.
 
+# 1a. secziun[^2] Champ d’applicaziun da la LTrans (art. 2 LTrans)
+
+###### Art. 1a
+
+L’Uffizi central per la controlla dals metals prezius è – sco autoritad da surveglianza en il senn da artitgel 12 litera b<sup>ter</sup> da la Lescha dals 10 d’october 1997[^3] davart la lavada da daners suspectus en cumbinaziun cun l’artitgel 42<sup>ter</sup> da la Lescha dals 20 da zercladur 1933[^4] davart la controlla dals metals prezius (LCMP) e da l’artitgel 36 alinea 2 litera g LCMP – exceptà dal champ d’applicaziun da la Lescha da transparenza.
+
 # 2. secziun Dretg d’access als documents uffizials
 
 ###### Art. 2 Princip da l’egualitad d’access per mintga persuna (art. 6 al. 1 LTrans)
@@ -60,7 +66,7 @@ Sche l’access ad in document uffizial vegn concedì ad ina persuna, sto el er 
 
 <sup>2</sup> L’autoritad po sa restrenscher a conceder al petent la consultaziun d’ina copia dal document uffizial.
 
-<sup>3</sup> L’identitad dal petent po vegnir verifitgada a sia entrada en ils edifizis da l’autoritad, applitgond il dretg da domicil da la Confederaziun tenor l’artitgel 62*f* da la Lescha federala dals 21 da mars 1997[^2] davart l’organisaziun da la Regenza e da l’administraziun.
+<sup>3</sup> L’identitad dal petent po vegnir verifitgada a sia entrada en ils edifizis da l’autoritad, applitgond il dretg da domicil da la Confederaziun tenor l’artitgel 62*f* da la Lescha federala dals 21 da mars 1997[^5] davart l’organisaziun da la Regenza e da l’administraziun.
 
 ###### Art. 5 Consegna d’ina copia (art. 6 al. 2 LTrans)
 
@@ -117,9 +123,9 @@ Cun tractar las dumondas che vegnan fatgas dals collavuraturs dals meds da massa
 
 ###### Art. 11 Autoritad responsabla per prender posiziun (art. 12 LTrans)
 
-<sup>1</sup> Sch’in document è vegnì elavurà cuminaivlamain da pliras autoritads, vegn la posiziun relaschada da l’autoritad responsabla.
+<sup>1</sup> Sch’in document è vegnì elavurà cuminaivlamain da pliras autoritads, vegn la posiziun decretada da l’autoritad responsabla.
 
-<sup>2</sup> Sche la dumonda d’access resguarda plirs documents che concernan la medema fatschenta e ch’èn vegnids fatgs u retschavids da diversas autoritads suttamessas a la Lescha da transparenza, vegn la posiziun relaschada da l’autoritad responsabla.
+<sup>2</sup> Sche la dumonda d’access resguarda plirs documents che concernan la medema fatschenta e ch’èn vegnids fatgs u retschavids da diversas autoritads suttamessas a la Lescha da transparenza, vegn la posiziun decretada da l’autoritad responsabla.
 
 <sup>3</sup> Sche la responsabladad n’è betg vegnida designada ad in’autoritad, fixeschan las autoritads participadas tranter ellas l’autoritad ch’è responsabla per prender posiziun. Quella prenda posiziun en enclegientscha cun las ulteriuras autoritads participadas.
 
@@ -137,7 +143,7 @@ Cun tractar las dumondas che vegnan fatgas dals collavuraturs dals meds da massa
 
 <sup>3</sup> L’incumbensà constatescha il resultat da la procedura da mediaziun ed al communitgescha en scrit a las persunas participadas.
 
-###### Art. 12a[^3] Dumondas da mediaziun, da las qualas il tractament chaschuna spezialmain blera lavur (art. 10 al. 4 lit. c, 13 e 14 LTrans)
+###### Art. 12a[^6] Dumondas da mediaziun, da las qualas il tractament chaschuna spezialmain blera lavur (art. 10 al. 4 lit. c, 13 e 14 LTrans)
 
 <sup>1</sup>
 
@@ -146,9 +152,9 @@ Ina dumonda da mediaziun, che chaschuna spezialmain blera lavur cun la tractar t
 - a. reguarda documents spezialmain numerus u spezialmain cumplexs;
 - b. tschenta dumondas giuridicas, tecnicas u politicas spezialmain difficilas.
 
-<sup>2</sup> Sch’ina dumonda da mediaziun che chaschuna spezialmain blera lavur cun la tractar tras l’incumbensà, po quel prolungar adequatamain il termin per terminar la procedura da mediaziun u per relaschar ina recumandaziun.
+<sup>2</sup> Sch’ina dumonda da mediaziun che chaschuna spezialmain blera lavur cun la tractar tras l’incumbensà, po quel prolungar adequatamain il termin per terminar la procedura da mediaziun u per decretar ina recumandaziun.
 
-###### Art. 12b[^4] Obligaziun da collavurar a la procedura da mediaziun (art. 13 e 20 LTrans)
+###### Art. 12b[^7] Obligaziun da collavurar a la procedura da mediaziun (art. 13 e 20 LTrans)
 
 <sup>1</sup>
 
@@ -172,7 +178,7 @@ Las partidas èn obligadas:
 
 ###### Art. 13 Recumandaziun (art. 14 LTrans)
 
-<sup>1</sup> En la recumandaziun menziunescha l’incumbensà particularmain il dretg da las persunas participadas a la procedura da mediaziun da pretender che l’autoritad cumpetenta relaschia ina disposiziun tenor l’artitgel 15 LTrans e las communitgescha tge termin che las stat a disposiziun.
+<sup>1</sup> En la recumandaziun menziunescha l’incumbensà particularmain il dretg da las persunas participadas a la procedura da mediaziun da pretender che l’autoritad cumpetenta decreteschia ina disposiziun tenor l’artitgel 15 LTrans e las communitgescha tge termin che las stat a disposiziun.
 
 <sup>2</sup> La recumandaziun na dastga betg cuntegnair infurmaziuns che pudessan donnegiar in dals interess protegids tenor l’artitgel 7 alinea 1 LTrans.
 
@@ -180,7 +186,7 @@ Las partidas èn obligadas:
 
 <sup>4</sup> Sche la protecziun da las datas da persunas n’è betg pussaivla, renunzia l’incumbensà da publitgar la recumandaziun.
 
-###### Art. 13a[^5] Infurmaziun da l’incumbensà tras l’autoritad (art. 15 e 16 LTrans)
+###### Art. 13a[^8] Infurmaziun da l’incumbensà tras l’autoritad (art. 15 e 16 LTrans)
 
 Las unitads administrativas da l’Administraziun federala centrala transmettan a l’incumbensà ina copia da lur disposiziun ed eventualas decisiuns da las instanzas da recurs.
 
@@ -188,7 +194,7 @@ Las unitads administrativas da l’Administraziun federala centrala transmettan 
 
 ###### Art. 14 Princip
 
-I vegnan applitgadas las disposiziuns da l’Ordinaziun generala da taxas dals 8 da settember 2004[^6] cun resalva da las regulaziuns spezialas da l’ordinaziun qua avant maun.
+I vegnan applitgadas las disposiziuns da l’Ordinaziun generala da taxas dals 8 da settember 2004[^9] cun resalva da las regulaziuns spezialas da l’ordinaziun qua avant maun.
 
 ###### Art. 15 Relasch u reducziun da las taxas (art. 17 al. 2 e 3 LTrans)
 
@@ -198,7 +204,7 @@ I vegnan applitgadas las disposiziuns da l’Ordinaziun generala da taxas dals 8
 
 <sup>3</sup> L’autoritad po renunziar d’incassar taxas u po reducir las taxas, sch’ella refusa l’access u al conceda mo parzialmain.
 
-<sup>4</sup> Sche l’autoritad incassescha ina taxa per ina dumonda d’access fatga da collavuraturs dals meds da massa, reducescha ella questa taxa per almain 50 pertschient. Ella po desister da la reducziun, sche la dumonda d’access dovra spezialmain blera lavur per vegnir tractada.[^7]
+<sup>4</sup> Sche l’autoritad incassescha ina taxa per ina dumonda d’access fatga da collavuraturs dals meds da massa, reducescha ella questa taxa per almain 50 pertschient. Ella po desister da la reducziun, sche la dumonda d’access dovra spezialmain blera lavur per vegnir tractada.[^10]
 
 ###### Art. 16 Tariffa da taxas ed infurmaziun davart ils custs previs (art. 17 al. 3 LTrans)
 
@@ -210,7 +216,7 @@ I vegnan applitgadas las disposiziuns da l’Ordinaziun generala da taxas dals 8
 
 ###### Art. 17 Gestiun dals documents uffizials (art. 21 lit. a LTrans)
 
-La gestiun dals documents uffizials, particularmain lur registraziun, sa drizza tenor l’artitgel 22 da l’ordinaziun dals 25 da november 1998[^8] davart l’organisaziun da la Regenza e da l’administraziun sco er tenor las disposiziuns ch’il Departament cumpetent ha relaschà applitgond la legislaziun davart l’archivaziun.
+La gestiun dals documents uffizials, particularmain lur registraziun, sa drizza tenor l’artitgel 22 da l’Ordinaziun dals 25 da november 1998[^11] davart l’organisaziun da la regenza e da l’administraziun sco er tenor las disposiziuns ch’il departament cumpetent ha decretà applitgond la legislaziun davart l’archivaziun.
 
 ###### Art. 18 Infurmaziun davart ils documents uffizials (art. 21 lit. b LTrans)
 
@@ -252,7 +258,7 @@ Mintga autoritad communitgescha annualmain a l’incumbensà:
 
 La midada dal dretg vertent vegn reglada en l’agiunta 2.
 
-###### Art. 22a[^9] Disposiziun transitorica tar la midada dals 20 d’avrigl 2011
+###### Art. 22a[^12] Disposiziun transitorica da la midada dals 20 d’avrigl 2011
 
 Per dumondas da mediaziun ch’èn vegnidas inoltradas avant l’entrada en vigur da la midada dals 20 d’avrigl 2011 vala il dretg vertent.
 
@@ -298,15 +304,18 @@ Agiunta 2
 
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-…[^10]
+…[^13]
 
 [^1]: SR 152.3
-[^2]: SR 172.010
-[^3]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
-[^4]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
-[^5]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
-[^6]: SR 172.041.1
-[^7]: Integrà tras la cifra I da l’O dals 25 da zercl. 2014, en vigur dapi il 1. da sett. 2014 (AS 2014 2169).
-[^8]: SR 172.010.1
-[^9]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
-[^10]: Las midadas pon vegnir consultadas sut AS 2006 2331.
+[^2]: Integrà tras la cifra 1 da l’agiunta da l’O dals 31 d’avust 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 552).
+[^3]: SR 955.0
+[^4]: SR 941.31
+[^5]: SR 172.010
+[^6]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
+[^7]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
+[^8]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
+[^9]: SR 172.041.1
+[^10]: Integrà tras la cifra I da l’O dals 25 da zer. 2014, en vigur dapi il 1. da sett. 2014 (AS 2014 2169).
+[^11]: SR 172.010.1
+[^12]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
+[^13]: Las midadas pon vegnir consultadas en la AS 2006 2331.
