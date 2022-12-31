@@ -3,81 +3,69 @@ jurisdiction: "NE"
 number: "806.13"
 title: "Arrêté concernant les émoluments perçus pour le contrôle des viandes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/56543/fr"
+version: "2023-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/806.13.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10660"
-format: "pdf"
+format: "portal-html"
 ---
 
-806.13
-16
-novembre
-2016
+5 décembre 2022
 
-Arrêté
-concernant les émoluments perçus pour le contrôle des
-viandes
+Arrêté<br>concernant les émoluments perçus pour le contrôle des viandes
+
+[^1]
+
+État au<br>1<sup>er</sup> janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les denrées alimentaires et les objets usuels (LDAl), du 9
-octobre 19921) ;
-vu l'ordonnance concernant l'abattage d'animaux et le contrôle des viandes
-(OAbCV), du 23 novembre 20052) ;
-vu le règlement concernant la détention et l'abattage des animaux, du 3 avril
-19963) ;
-sur la proposition du conseiller d'État, chef du Département du développement
-territorial et de l’environnement,
+
+vu la loi fédérale sur les denrées alimentaires et les objets usuels (LDAl), du 20 juin 2014[^2] ;
+
+vu l'ordonnance concernant l'abattage d'animaux et le contrôle des viandes (OAbCV), du 16 décembre 2016[^3] ;
+
+vu le règlement concernant l’abattage des animaux, du 16 septembre 2020[^4] ;
+
+sur la proposition du conseiller d'état, chef du Département du développement territorial et de l’environnement,
+
 arrête :
 
-Article premier Les émoluments perçus pour le contrôle des viandes sont les
-suivants :
-Contrôle du bétail de boucherie abattu :
+###### Article premier Établissement d’abattage
 
-Fr.
+Les émoluments perçus pour le contrôle des viandes à l’abattoir sont les suivants :
 
-Taxe de base par visite de l’établissement d’abattage ………………..
-a) bovidé ……………………………………………………………………
-b) cheval ……………………………………………………………………
-c) veau de moins de 6 semaines, autre bétail de boucherie …………
-d) gibier d’élevage à onglons …………………………………………….
-e) porc ………………………………………………………………………
-f) sanglier (examen trichinoscopique exclu) …………………………...
-g) mouton, chèvre …………………………………………………………
-h) volaille domestique, lapin domestique ……………………………….
+Contrôle du bétail de boucherie abattu : *Fr.*
 
-20.–
-10.–
-10.–
-5.–
-5.50
-4.–
-7.–
-4.50
-0.15
+| Taxe de base par visite de l’établissement d’abattage ……………….. | 20.– |
+|---|---|
+| *a)* bovidé …………………………………………………………………… | 10.– |
+| *b)* cheval …………………………………………………………………… | 10.– |
+| *c)* veau de moins de 8 mois, autre bétail de boucherie ………………. | 5.– |
+| *d)* gibier d’élevage à onglons ……………………………………………. | 5.50 |
+| *e)* porc ……………………………………………………………………… | 5.– |
+| *f)* sanglier (examen trichinoscopique exclu) …………………………... | 7.– |
+| *g)* mouton, chèvre ………………………………………………………… | 4.50 |
+| *h)* volaille domestique, lapin domestique ………………………………. | 0.15 |
 
-Art. 2 L'arrêté concernant les émoluments perçus pour le contrôle des
-viandes, du 1er décembre 20144), est abrogé.
-Art. 3
+###### Art. 2 Ferme ou pré
 
-1
+Les émoluments perçus pour la surveillance des animaux mis à mort à la ferme ou au pré sont les suivants :
 
-Le présent arrêté entre en vigueur le 1er janvier 2017.
+| Tarif horaire ………………………………………………………………. | 100.– |
+|---|---|
+| Taxe de base ……………………………………………………………... | 30.– |
 
-2
+###### Art. 3 Abrogation
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+L'arrêté concernant les émoluments perçus pour le contrôle des viandes, du 16 novembre 2016[^5], est abrogé.
 
-o
+###### Art. 4 Entrée en vigueur et publication
 
-FO 2016 N 46
-1)
-RS 817.0
-2)
-RS 917.190
-3)
-RSN 806.12
-4)
-FO 2014 N° 49
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2023.
 
-1
+<sup>2</sup> Il sera publié dans la feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2022 No 49
+[^2]: RS 817.0
+[^3]: RS 817.190
+[^4]: RSN 806.12
+[^5]: FO 2016 N° 46
