@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/376"
 title: "Ordinanza dell'11 giugno 2021 sulle prestazioni transitorie per i disoccupati anziani (OPTD)"
 short: "OPTD"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-376-20210701-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-376-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulle prestazioni transitorie per i disoccupati anziani
 
 (OPTD)
 
-dell’11 giugno 2021 (Stato 1° luglio 2021)
+dell’11 giugno 2021 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -96,11 +96,11 @@ L’adeguamento al potere d’acquisto dello Stato di domicilio secondo l’arti
 
 <sup>2</sup> Il capoverso 1 si applica anche alle persone che beneficiano di un usufrutto o sono titolari di un diritto di abitazione sull’immobile da esse abitato.
 
-<sup>3</sup> L’importo forfettario ammonta a 2520 franchi all’anno.
+<sup>3</sup> L’importo forfettario ammonta a 3060 franchi all’anno.[^4]
 
 ###### Art. 12 Importo forfettario per le spese di riscaldamento (art. 11 lett. e LPTD)
 
-Oltre alle spese accessorie usuali, alle persone che vivono in locazione in un appartamento da esse stesse riscaldato e non devono pagare al locatore alcuna spesa di riscaldamento ai sensi dell’articolo 257*b* capoverso 1 del Codice delle obbligazioni[^4] è concessa, per le spese di riscaldamento, la metà dell’importo forfettario di cui all’articolo 11 capoverso 3.
+Oltre alle spese accessorie usuali, alle persone che vivono in locazione in un appartamento da esse stesse riscaldato e non devono pagare al locatore alcuna spesa di riscaldamento ai sensi dell’articolo 257*b* capoverso 1 del Codice delle obbligazioni[^5] è concessa, per le spese di riscaldamento, la metà dell’importo forfettario di cui all’articolo 11 capoverso 3.
 
 ###### Art. 13 Importo forfettario per l’assicurazione obbligatoria delle cure medico-sanitarie (art. 9 cpv. 1 lett. h LPTD)
 
@@ -108,7 +108,7 @@ Oltre alle spese accessorie usuali, alle persone che vivono in locazione in un a
 
 <sup>2</sup>
 
-Il premio effettivo è il premio che l’autorità di vigilanza di cui all’articolo 16 della legge del 26 settembre 2014[^5] sulla vigilanza sull’assicurazione malattie ha approvato per l’assicuratore-malattie, il Cantone e la regione di premi del beneficiario di prestazioni transitorie secondo:
+Il premio effettivo è il premio che l’autorità di vigilanza di cui all’articolo 16 della legge del 26 settembre 2014[^6] sulla vigilanza sull’assicurazione malattie ha approvato per l’assicuratore-malattie, il Cantone e la regione di premi del beneficiario di prestazioni transitorie secondo:
 
 - a. il suo gruppo di età;
 - b. la franchigia scelta;
@@ -165,7 +165,7 @@ Il reddito annuo di un’attività lucrativa è calcolato deducendo dal reddito 
 
 ###### Art. 18 Valutazione del reddito in natura (art. 10 cpv. 1 lett. a LPTD)
 
-Il reddito in natura è valutato secondo le prescrizioni valide per l’assicurazione per la vecchiaia e i superstiti. Per i figli che non sottostanno all’obbligo di pagare i contributi previsti dalla legge federale del 20 dicembre 1946[^6] sull’assicurazione per la vecchiaia e per i superstiti, il valore del vitto e dell’alloggio è pari alla metà degli importi previsti nell’articolo 11 dell’ordinanza del 31 ottobre 1947[^7] sull’assicurazione per la vecchiaia e per i superstiti (OAVS).
+Il reddito in natura è valutato secondo le prescrizioni valide per l’assicurazione per la vecchiaia e i superstiti. Per i figli che non sottostanno all’obbligo di pagare i contributi previsti dalla legge federale del 20 dicembre 1946[^7] sull’assicurazione per la vecchiaia e per i superstiti, il valore del vitto e dell’alloggio è pari alla metà degli importi previsti nell’articolo 11 dell’ordinanza del 31 ottobre 1947[^8] sull’assicurazione per la vecchiaia e per i superstiti (OAVS).
 
 ###### Art. 19 Determinazione del valore locativo e del reddito proveniente dal subaffitto (art. 10 cpv. 1 lett. b LPTD)
 
@@ -200,7 +200,7 @@ Dal valore di un immobile di cui il beneficiario delle prestazioni transitorie o
 
 <sup>2</sup> La sostanza immobiliare che non serve da abitazione al beneficiario o a una persona compresa nel calcolo delle prestazioni transitorie deve essere computata al valore venale.
 
-<sup>3</sup> Nei Cantoni che prevedono la possibilità di applicare il valore di ripartizione per la valutazione della sostanza secondo l’articolo 17*a* capoverso 6 dell’ordinanza del 15 gennaio 1971[^8] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, questo vale anche per il calcolo delle prestazioni transitorie.
+<sup>3</sup> Nei Cantoni che prevedono la possibilità di applicare il valore di ripartizione per la valutazione della sostanza secondo l’articolo 17*a* capoverso 6 dell’ordinanza del 15 gennaio 1971[^9] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, questo vale anche per il calcolo delle prestazioni transitorie.
 
 ###### Art. 23 Computo delle rendite vitalizie con restituzione quale sostanza (art. 10 cpv. 1 lett. c LPTD)
 
@@ -284,7 +284,7 @@ Le spese di malattia e d’invalidità per i figli di cui non va tenuto conto pe
 
 <sup>1</sup> Sono rimborsate le spese per cure dentarie economiche e appropriate.
 
-<sup>2</sup> L’ammontare del rimborso è stabilito in base alla Tariffa odontoiatrica AINF/AM/AI del 1° gennaio 2018[^9] (Tariffa AINF/AM/AI) e alla Tariffa odontotecnica AINF/AM/AI del 1° gennaio 2018[^10].
+<sup>2</sup> L’ammontare del rimborso è stabilito in base alla Tariffa odontoiatrica AINF/AM/AI del 1° gennaio 2018[^10] (Tariffa AINF/AM/AI) e alla Tariffa odontotecnica AINF/AM/AI del 1° gennaio 2018[^11].
 
 <sup>3</sup> Per le prestazioni odontotecniche di laboratori esteri commissionate da dentisti svizzeri sono rimborsati esclusivamente i costi di produzione. Il loro importo deve corrispondere al livello dei prezzi dello Stato in questione.
 
@@ -321,9 +321,9 @@ Le spese di acquisto o di noleggio di mezzi ausiliari sono rimborsate, se questi
 
 ###### Art. 36 Rimborso della partecipazione ai costi (art. 17 cpv. 1 lett. e LPTD)
 
-<sup>1</sup> L’importo della partecipazione ai costi ai sensi dell’articolo 64 della legge federale del 18 marzo 1994[^11] sull’assicurazione malattie (LAMal) è rimborsato per le prestazioni assunte dall’assicurazione obbligatoria delle cure medico-sanitarie secondo l’articolo 24 LAMal.
+<sup>1</sup> L’importo della partecipazione ai costi ai sensi dell’articolo 64 della legge federale del 18 marzo 1994[^12] sull’assicurazione malattie (LAMal) è rimborsato per le prestazioni assunte dall’assicurazione obbligatoria delle cure medico-sanitarie secondo l’articolo 24 LAMal.
 
-<sup>2</sup> Se un beneficiario sceglie un’assicurazione con una franchigia opzionale ai sensi dell’articolo 93 dell’ordinanza del 27 giugno 1995[^12] sull’assicurazione malattie, il rimborso della partecipazione ai costi ammonta a 1000 franchi al massimo all’anno.
+<sup>2</sup> Se un beneficiario sceglie un’assicurazione con una franchigia opzionale ai sensi dell’articolo 93 dell’ordinanza del 27 giugno 1995[^13] sull’assicurazione malattie, il rimborso della partecipazione ai costi ammonta a 1000 franchi al massimo all’anno.
 
 # Capitolo 4: Procedura e contenzioso
 
@@ -331,7 +331,7 @@ Le spese di acquisto o di noleggio di mezzi ausiliari sono rimborsate, se questi
 
 ###### Art. 37 Esercizio del diritto (art. 19 cpv. 1 LPTD)
 
-<sup>1</sup> Il diritto alle prestazioni transitorie va fatto valere mediante domanda scritta. L’articolo 67 capoverso 1 OAVS[^13] è applicabile per analogia.
+<sup>1</sup> Il diritto alle prestazioni transitorie va fatto valere presentando il modulo ufficiale. L’articolo 67 capoverso 1 OAVS[^14] è applicabile per analogia.[^15]
 
 <sup>2</sup> Nella domanda si devono fornire indicazioni sulle generalità e sulle condizioni di reddito e di sostanza di tutte le persone incluse nel calcolo delle prestazioni transitorie.
 
@@ -413,11 +413,11 @@ In caso di cambiamento di domicilio del beneficiario le prestazioni transitorie 
 
 ###### Art. 46 Vertenze in materia di comunicazione di dati
 
-In caso di vertenze in materia di comunicazione di dati, l’articolo 209<sup>bis</sup> OAVS[^14] è applicabile per analogia.
+In caso di vertenze in materia di comunicazione di dati, l’articolo 209<sup>bis</sup> OAVS[^16] è applicabile per analogia.
 
 ###### Art. 47 Spese di comunicazione e di pubblicazione dei dati
 
-Per quanto riguarda le spese di comunicazione e di pubblicazione dei dati, l’articolo 209<sup>ter</sup> OAVS[^15] è applicabile per analogia.
+Per quanto riguarda le spese di comunicazione e di pubblicazione dei dati, l’articolo 209<sup>ter</sup> OAVS[^17] è applicabile per analogia.
 
 ###### Art. 48 Conservazione degli atti
 
@@ -491,21 +491,23 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^16]
+...[^18]
 
 [^1]: RS 830.1
 [^2]: RS 837.2
 [^3]: RS 831.30
-[^4]: RS 220
-[^5]: RS 832.12
-[^6]: RS 831.10
-[^7]: RS 831.101
-[^8]: RS 831.301
-[^9]: La tariffa odontoiatrica SSO è è disponibile all’indirizzo: www.metk.ctm.ch > Tariffe > Tariffa dentaria SSO.
-[^10]: La tariffa odontotecnica è disponibile all’indirizzo: www.metk.ctm.ch > Tariffe > Tariffa per lavori odontotecnici.
-[^11]: RS 832.10
-[^12]: RS 832.102
-[^13]: RS 831.101
+[^4]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 611).
+[^5]: RS 220
+[^6]: RS 832.12
+[^7]: RS 831.10
+[^8]: RS 831.101
+[^9]: RS 831.301
+[^10]: La tariffa odontoiatrica SSO è è disponibile all’indirizzo: www.metk.ctm.ch > Tariffe > Tariffa dentaria SSO.
+[^11]: La tariffa odontotecnica è disponibile all’indirizzo: www.metk.ctm.ch > Tariffe > Tariffa per lavori odontotecnici.
+[^12]: RS 832.10
+[^13]: RS 832.102
 [^14]: RS 831.101
-[^15]: RS 831.101
-[^16]: Le mod. possono essere consultate alla RU 2021 376.
+[^15]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 611).
+[^16]: RS 831.101
+[^17]: RS 831.101
+[^18]: Le mod. possono essere consultate alla RU 2021 376.
