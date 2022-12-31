@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/805"
 title: "Ordinanza del 7 novembre 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM)"
 short: "ORPM"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/805/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2007-805-20160101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/805/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-805-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il sussidio della Confederazione<br>per la riduzione de
 
 (ORPM)
 
-del 7 novembre 2007 (Stato 1° gennaio 2016)
+del 7 novembre 2007 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -52,7 +52,7 @@ L’effettivo di assicurati (EA) corrisponde all’effettivo medio dei seguenti 
 - a. gli assicurati domiciliati o residenti in Svizzera; e
 - b. gli assicurati domiciliati o residenti all’estero ai sensi degli articoli 4 e 5 dell’ordinanza del 27 giugno 1995[^2] sull’assicurazione malattie.
 
-<sup>4</sup> Le persone tenute ad assicurarsi domiciliate in uno Stato membro dell’UE o dell’AELS non sono incluse nell’effettivo di cui al capoverso 3.
+<sup>4</sup> Le persone tenute ad assicurarsi domiciliate in uno Stato membro dell’Unione europea o dell’Associazione europea di libero scambio oppure nel Regno Unito non sono incluse nell’effettivo di cui al capoverso 3.[^3]
 
 <sup>5</sup> L’effettivo di assicurati per l’anno x è stimato (EAstx) estrapolando su due anni il più recente effettivo di assicurati noto con il tasso di sviluppo dei due ultimi anni secondo la formula seguente:
 
@@ -89,7 +89,7 @@ La quota di sussidio federale spettante a ciascun Cantone è calcolata in base a
 
 <sub>[Bild]</sub>[Bild]
 
-<sup>4bis</sup> In caso di una compensazione dei premi incassati in eccesso ai sensi dell’articolo 17 della legge del 26 settembre 2014[^3] sulla vigilanza sull’assicurazione malattie (LVAMal), l’UFSP deduce il 7,5 per cento dalla quota cantonale calcolata secondo il capoverso 4. Il Dipartimento federale dell’interno può stabilire come calcolare la deduzione.[^4]
+<sup>4bis</sup> In caso di una compensazione dei premi incassati in eccesso ai sensi dell’articolo 17 della legge del 26 settembre 2014[^4] sulla vigilanza sull’assicurazione malattie (LVAMal), l’UFSP deduce il 7,5 per cento dalla quota cantonale calcolata secondo il capoverso 4. Il Dipartimento federale dell’interno può stabilire come calcolare la deduzione.[^5]
 
 <sup>5</sup> Ogni anno in ottobre l’UFSP pubblica la ripartizione del sussidio tra i Cantoni per l’anno successivo.
 
@@ -109,11 +109,11 @@ Il sussidio federale è versato in tre rate durante l’anno corrente.
 
 <sup>1</sup> I Cantoni sono tenuti a presentare il conteggio corredato da un rapporto indicante la data e la portata della revisione, gli accertamenti effettuati nell’ambito della revisione e le relative conclusioni.
 
-<sup>2</sup> L’UFSP esamina, giusta l’articolo 25 della legge del 5 ottobre 1990[^5] sui sussidi (LSu), se il sussidio federale è impiegato conformemente alla legge.
+<sup>2</sup> L’UFSP esamina, giusta l’articolo 25 della legge del 5 ottobre 1990[^6] sui sussidi (LSu), se il sussidio federale è impiegato conformemente alla legge.
 
 ###### Art. 7 Rimborso, riduzione e dilazione dei versamenti dei sussidi
 
-<sup>1</sup> I sussidi indebitamente versati devono essere restituiti ai sensi degli articoli 28 e 30 LSu[^6].
+<sup>1</sup> I sussidi indebitamente versati devono essere restituiti ai sensi degli articoli 28 e 30 LSu[^7].
 
 <sup>2</sup> Se un conteggio è incompleto o inesatto, oppure se le disposizioni della LAMal, della presente ordinanza o delle corrispondenti istruzioni sono disattese, i sussidi possono essere ridotti o si può esigerne la parziale restituzione ai sensi dell’articolo 28 capoverso 2 LSu finché non sia posto rimedio all’inosservanza.
 
@@ -125,13 +125,13 @@ Il sussidio federale è versato in tre rate durante l’anno corrente.
 
 ###### Art. 9 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> L’ordinanza del 12 aprile 1995[^7] concernente i sussidi della Confederazione per la riduzione dei premi nell’assicurazione malattie è abrogata.
+<sup>1</sup> L’ordinanza del 12 aprile 1995[^8] concernente i sussidi della Confederazione per la riduzione dei premi nell’assicurazione malattie è abrogata.
 
-<sup>2</sup> ...[^8]
+<sup>2</sup> ...[^9]
 
 ###### Art. 10 Disposizioni transitorie
 
-<sup>1</sup> I Cantoni che nell’anno immediatamente precedente l’entrata in vigore della presente ordinanza hanno richiesto il massimo dei sussidi federali possono riportare all’anno successivo le differenze tra i sussidi richiesti secondo l’articolo 5 dell’ordinanza del 12 aprile 1995[^9] concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie (vecchia ORPM) e i sussidi effettivamente versati.
+<sup>1</sup> I Cantoni che nell’anno immediatamente precedente l’entrata in vigore della presente ordinanza hanno richiesto il massimo dei sussidi federali possono riportare all’anno successivo le differenze tra i sussidi richiesti secondo l’articolo 5 dell’ordinanza del 12 aprile 1995[^10] concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie (vecchia ORPM) e i sussidi effettivamente versati.
 
 <sup>2</sup> Si possono riportare soltanto differenze che risultano da un divario tra sussidi richiesti e sussidi effettivamente versati. Può essere riportato al massimo il 10 per cento dei sussidi federali richiesti. Gli importi riportati che non sono impiegati nel corso dell’anno successivo all’entrata in vigore della presente ordinanza devono essere rimborsati.
 
@@ -143,10 +143,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 [^1]: RS 832.10
 [^2]: RS 832.102
-[^3]: RS 832.12
-[^4]: Introdotto dal n. 5 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
-[^5]: RS 616.1
+[^3]: Nuovo testo giusta la cifra I 4 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^4]: RS 832.12
+[^5]: Introdotto dal n. 5 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
 [^6]: RS 616.1
-[^7]: [RU 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 all. n. 13]
-[^8]: La mod. può essere consultata alla RU 2007 6071.
-[^9]: [RU 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 all. n. 13]
+[^7]: RS 616.1
+[^8]: [RU 1995 1377; 1996 1978; 2001 141, 2314; 2002 927, 3913; 2006 1945 all. n. 13]
+[^9]: La mod. può essere consultata alla RU 2007 6071.
+[^10]: [RU 1995 1377; 1996 1978; 2001 141, 2314; 2002 927, 3913; 2006 1945 all. n. 13]
