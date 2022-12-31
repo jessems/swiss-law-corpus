@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207311/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 3
 
@@ -163,10 +163,10 @@ Existenzminimum
 
 § 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
 der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in
-der ab 1. Januar 2021 geltenden Fassung (einschliesslich der ab diesem
+der ab 1. Januar 2023 geltenden Fassung (einschliesslich der ab diesem
 Datum geltenden Teuerungsanpassung für den Grundbedarf für den
 Lebensunterhalt)*. Vorbehalten bleiben begründete Abweichungen im
-Einzelfall.22
+Einzelfall.24
 2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
 SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
@@ -221,7 +221,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 5
 
@@ -312,7 +312,7 @@ b. Erstellung und Zustellung von Kopien des Observationsmaterials.
 § 48 a Abs. 6 des Sozialhilfegesetzes getrennt vom Sozialhilfedossier Vernichtung
 auf.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 7
 
@@ -405,7 +405,7 @@ Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, erfolgt Unternach n
 anwendbares
 nicht günstiger ist.
 Recht
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 9
 
@@ -476,7 +476,7 @@ vier Monaten nach Inkrafttreten der Verordnungsänderung an.
 (OS 75, 544)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2021 an.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 11
 
@@ -488,6 +488,12 @@ Verordnung zum Sozialhilfegesetz (SHV)
 (OS 76, 60)
 Die Gemeinden wenden die Teuerungsanpassung spätestens drei
 Monate nach Inkrafttreten der Verordnungsänderung an.
+
+Übergangsbestimmung zur Änderung vom 30. November 2022
+(OS 77, 599)
+Die Gemeinden wenden die Teuerungsanpassung spätestens nach
+drei Monaten nach Inkrafttreten der Verordnungsänderung an.
+
 1
 
 OS 48, 255.
@@ -510,7 +516,17 @@ seit 1. September 2008.
 seit 1. September 2008.
 15 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
-16 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
+2
+
+12
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
+16
+
+Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
 17 Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft
 seit 1. August 2011.
@@ -526,6 +542,8 @@ Kraft seit 1. April 2013.
 Kraft seit 1. April 2021.
 23 Eingefügt durch RRB vom 14. April 2021 (OS 76, 230; ABl 2021-04-23). In
 Kraft seit 1. Juli 2021.
-2
+24 Fassung gemäss RRB vom 30. November 2022 (OS 77, 599; ABl 2022-12-09).
+In Kraft seit 1. Januar 2023.
+1. 1. 23 - 119
 
-12
+13
