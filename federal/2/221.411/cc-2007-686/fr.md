@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Ordonnance du 17 octobre 2007 sur le registre du commerce (ORC)"
 short: "ORC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-686-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-686-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le registre du commerce
 
 (ORC)
 
-du 17 octobre 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 17 octobre 2007 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 933, al. 2, 943 et 950, al. 2, du code des obligations (CO)[^1], <br>vu l’art. 102, let. a, de la loi du 3 octobre 2003 sur la fusion (LFus)[^2],[^3]
+vu les art. 621, al. 2, 933, al. 2, 943 et 950, al. 2, du code des obligations (CO)[^1], <br>vu l’art. 102, let. a, de la loi du 3 octobre 2003 sur la fusion (LFus)[^2],[^3]
 
 arrête:
 
@@ -155,9 +155,9 @@ Sur demande, les offices du registre du commerce autorisent la consultation du r
 
 <sup>2</sup> Ils ne peuvent établir des extraits d’inscriptions qui n’ont pas encore été publiées dans la Feuille officielle suisse du commerce que si elles ont déjà été approuvées par l’OFRC.
 
-<sup>3</sup> ...[^13]
+<sup>3</sup> …[^13]
 
-<sup>4</sup> ...[^14]
+<sup>4</sup> …[^14]
 
 <sup>5</sup> L’OFRC veille à l’uniformité de la structure et de la présentation des extraits en édictant une directive à ce sujet. Il y autorise les cantons à utiliser les armoiries et les symboles cantonaux. Il peut édicter des dispositions relatives à la sécurité des extraits.
 
@@ -345,7 +345,21 @@ La date de l’acte de fondation inscrite au registre du commerce est celle du j
 
 <sup>3</sup> Lorsque les statuts ou l’acte de fondation ont été modifiés ou adaptés, une nouvelle version complète doit être remise au registre du commerce.
 
-<sup>4</sup> Les statuts d’une société anonyme, d’une société en commandite par actions, d’une société à responsabilité limitée, d’une société d’investissement à capital fixe ou d’une société d’investissement à capital variable et les actes de fondation doivent être attestées conformes par un officier public. Les statuts d’une société coopérative ou d’une association doivent être signés par un membre de l’administration ou de la direction.
+<sup>4</sup>
+
+Les documents suivants doivent être attestés conformes par un officier public:
+
+- a.
+  les statuts:
+  - 1. d’une société anonyme,
+  - 2. d’une société en commandite par actions,
+  - 3. d’une société à responsabilité limitée,
+  - 4. d’une société coopérative,
+  - 5. d’une société d’investissement à capital fixe,
+  - 6. d’une société d’investissement à capital variable;
+- b. les actes de fondation.[^44]
+
+<sup>5</sup> Les statuts d’une association doivent être signés par un membre de la direction.[^45]
 
 ###### Art. 23 Procès-verbaux de décisions
 
@@ -357,11 +371,11 @@ La date de l’acte de fondation inscrite au registre du commerce est celle du j
 
 ###### Art. 24 Existence d’entités juridiques
 
-<sup>1</sup> Aucune pièce justificative ne doit être produite afin d’établir l’existence d’une entité juridique inscrite au registre du commerce suisse lors de l’inscription d’un fait. L’office du registre du commerce chargé de l’inscription procède aux vérifications relatives à l’existence d’entités juridiques en consultant la banque de données cantonale du registre du commerce.[^44]
+<sup>1</sup> Aucune pièce justificative ne doit être produite afin d’établir l’existence d’une entité juridique inscrite au registre du commerce suisse lors de l’inscription d’un fait. L’office du registre du commerce chargé de l’inscription procède aux vérifications relatives à l’existence d’entités juridiques en consultant la banque de données cantonale du registre du commerce.[^46]
 
 <sup>2</sup> L’existence d’une entité juridique qui n’est pas inscrite au registre du commerce suisse est établie par un extrait attesté conforme actuel du registre du commerce étranger ou par un document de même valeur.
 
-###### Art. 24a[^45] Identification de personnes physiques
+###### Art. 24a[^47] Identification de personnes physiques
 
 <sup>1</sup> L’identité des personnes physiques inscrites au registre du commerce doit être vérifiée au moyen d’un passeport, d’une carte d’identité ou d’un titre de séjour suisse valables ou au moyen de la copie d’un tel document. L’office du registre du commerce peut établir une copie du document présenté pour enregistrer les indications nécessaires à l’identification d’une personne selon l’art. 24*b*.
 
@@ -369,7 +383,7 @@ La date de l’acte de fondation inscrite au registre du commerce est celle du j
 
 <sup>3</sup> D’éventuelles copies de documents d’identité sont conservées avec la correspondance. Elles peuvent être détruites dès que l’inscription au registre journalier de la personne physique déploie ses effets juridiques.
 
-###### Art. 24b[^46] Indications pour l’identification
+###### Art. 24b[^48] Indications pour l’identification
 
 <sup>1</sup>
 
@@ -389,7 +403,7 @@ En outre les indications suivantes sont enregistrées:
 
 - a. les éventuels prénoms usuels, diminutifs, noms d’artiste, noms d’alliance, noms reçu dans un ordre religieux ou les noms de partenariat;
 - b. la commune politique du domicile ou, en cas de domicile à l’étranger, le lieu et le nom du pays;
-- c. le cas échéant, le numéro personnel non signifiant de la base de données centrale des personnes déjà attribué.[^47]
+- c. le cas échéant, le numéro personnel non signifiant de la base de données centrale des personnes déjà attribué.[^49]
 
 <sup>3</sup> La publicité de ces indications est régie par l’art. 119, al. 1.
 
@@ -401,18 +415,18 @@ En outre les indications suivantes sont enregistrées:
 
 ## Chapitre 2 Principes régissant l’inscription
 
-###### Art. 26[^48] Délai
+###### Art. 26[^50] Délai
 
 Si l’inscription au registre du commerce est soumise à un délai, celui-ci est réputé avoir été respecté si la réquisition et les pièces justificatives satisfont aux exigences juridiques et si:
 
 - a. elles sont remises au plus tard le dernier jour du délai soit à l’office du registre du commerce soit, à l’attention de ce dernier, à La Poste Suisse, ou que
 - b. l’expéditeur a reçu la confirmation que la réquisition électronique et que les pièces justificatives électroniques exigées ont été remises le dernier jour du délai au plus tard.
 
-###### Art. 27[^49] Rectification
+###### Art. 27[^51] Rectification
 
 L’office du registre du commerce corrige d’office ou sur demande ses propres erreurs de rédaction et ses erreurs d’écriture. La rectification doit être désignée comme telle et être reportée dans le registre journalier.
 
-###### Art. 28[^50] Complément
+###### Art. 28[^52] Complément
 
 L’office du registre du commerce inscrit, d’office ou sur demande, les faits établis dont l’inscription a été requise mais qui, par mégarde, n’ont pas été inscrits. Le complément doit être désigné comme tel et être reporté dans le registre journalier.
 
@@ -420,9 +434,9 @@ L’office du registre du commerce inscrit, d’office ou sur demande, les faits
 
 L’inscription au registre du commerce est opérée dans la langue de la réquisition selon l’art. 16, al. 4. Lorsque la réquisition est formulée en romanche, l’inscription est également opérée en allemand ou en italien.
 
-###### Art. 29a[^51] Caractères
+###### Art. 29a[^53] Caractères
 
-Les inscriptions au registre du commerce sont saisies selon le jeu de caractères ISO 8859-15[^52].
+Les inscriptions au registre du commerce sont saisies selon le jeu de caractères ISO 8859-15[^54].
 
 ###### Art. 30 Faits supplémentaires inscrits sur demande
 
@@ -461,11 +475,11 @@ Les offices cantonaux du registre du commerce transmettent leurs inscriptions pa
 
 <sup>4</sup> Lorsque l’OFRC refuse définitivement d’approuver l’inscription, il rend une décision susceptible de recours.
 
-###### Art. 34[^53] Information sur l’approbation
+###### Art. 34[^55] Information sur l’approbation
 
 L’office cantonal du registre du commerce informe, sur demande, les personnes qui ont produit la réquisition, lorsque l’OFRC a approuvé l’inscription. Il précise que l’inscription ne déploie ses effets qu’à partir de la publication électronique dans la Feuille officielle suisse du commerce.
 
-###### Art. 35[^54] Publication
+###### Art. 35[^56] Publication
 
 <sup>1</sup> Les inscriptions sont publiées sous forme électronique dans la Feuille officielle suisse du commerce.
 
@@ -475,7 +489,7 @@ L’office cantonal du registre du commerce informe, sur demande, les personnes 
 
 ## Chapitre 1 Entreprise individuelle
 
-###### Art. 36[^55]
+###### Art. 36[^57]
 
 ###### Art. 37 Réquisition et pièces justificatives
 
@@ -486,13 +500,13 @@ La réquisition d’inscription d’une entreprise individuelle est accompagnée
 - a. les faits à inscrire ne ressortent pas de la réquisition;
 - b. d’autres dispositions l’exigent.
 
-<sup>2</sup> Si l’entité juridique s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci doit être mentionné dans la réquisition.[^56]
+<sup>2</sup> Si l’entité juridique s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci doit être mentionné dans la réquisition.[^58]
 
 ###### Art. 38 Contenu de l’inscription
 
 L’inscription au registre du commerce d’une entreprise individuelle mentionne:
 
-- a. sa raison de commerce et son numéro d’identification des entreprises[^57];
+- a. sa raison de commerce et son numéro d’identification des entreprises[^59];
 - b. son siège et son domicile;
 - c. sa forme juridique;
 - d. son but;
@@ -503,11 +517,11 @@ L’inscription au registre du commerce d’une entreprise individuelle mentionn
 
 <sup>1</sup> Le titulaire de l’entreprise individuelle requiert sa radiation lorsqu’il met un terme à son activité ou la cède à une autre personne ou une autre entité juridique.
 
-<sup>2</sup> En cas de décès du titulaire de l’entreprise individuelle, un héritier doit requérir la radiation.[^58]
+<sup>2</sup> En cas de décès du titulaire de l’entreprise individuelle, un héritier doit requérir la radiation.[^60]
 
 <sup>3</sup> L’inscription de la radiation au registre du commerce en mentionne également le motif.
 
-<sup>4</sup> Lorsque l’activité se poursuit au sens des al. 1 et 2 et que les conditions de l’art. 931, al. 1, CO, sont remplies, le nouveau titulaire requiert l’inscription de l’entreprise individuelle. Celle-ci reçoit un nouveau numéro d’identification des entreprises.[^59]
+<sup>4</sup> Lorsque l’activité se poursuit au sens des al. 1 et 2 et que les conditions de l’art. 931, al. 1, CO, sont remplies, le nouveau titulaire requiert l’inscription de l’entreprise individuelle. Celle-ci reçoit un nouveau numéro d’identification des entreprises.[^61]
 
 ## Chapitre 2 Société en nom collectif et société en commandite
 
@@ -520,7 +534,7 @@ La réquisition d’inscription d’une société en nom collectif ou en command
 - a. les faits à inscrire ne ressortent pas de la réquisition;
 - b. d’autres dispositions l’exigent.
 
-<sup>2</sup> Si la société en nom collectif ou la société en commandite s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci doit être mentionné dans la réquisition.[^60]
+<sup>2</sup> Si la société en nom collectif ou la société en commandite s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci doit être mentionné dans la réquisition.[^62]
 
 ###### Art. 41 Contenu de l’inscription
 
@@ -587,17 +601,17 @@ La réquisition d’inscription au registre du commerce de la fondation d’une 
 - e. le procès-verbal de la séance constitutive du conseil d’administration mentionnant la nomination du président et l’attribution des pouvoirs de représentation;
 - f. en cas de libération en espèces, une attestation indiquant auprès de quelle banque les apports ont été déposés, à moins que la banque ne soit nommée dans l’acte authentique;
 - g. dans le cas prévu à l’art. 117, al. 3, la déclaration du domiciliataire en vertu de laquelle il octroie un domicile à la société au lieu de son siège;
-- h.[^61] ...
-- i.[^62] si la société a des actions au porteur, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)[^63].
+- h.[^63] …
+- i.[^64] si la société a des actions au porteur, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)[^65].
 
 <sup>2</sup> Les indications qui sont déjà contenues dans l’acte constitutif ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
 
 <sup>3</sup>
 
-En cas d’apport en nature, de reprise de biens, de reprise de biens envisagée, de compensation de créance ou d’avantages particuliers, les pièces justificatives suivantes doivent être produites:
+En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, les pièces justificatives suivantes doivent être produites:[^66]
 
 - a. les contrats d’apports en nature avec les annexes requises;
-- b. les contrats de reprises de biens avec les annexes requises;
+- b.[^67] …
 - c. le rapport de fondation signé par l’ensemble des fondateurs;
 - d. l’attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé.
 
@@ -611,14 +625,10 @@ L’acte constitutif en la forme authentique doit contenir les indications suiva
 - d. la déclaration de chaque fondateur relative à la souscription des actions avec l’indication du nombre, de la valeur nominale, de l’espèce, de la catégorie et du prix d’émission des actions ainsi que l’engagement inconditionnel d’effectuer un apport correspondant au prix d’émission;
 - e. la nomination des membres du conseil d’administration et les indications personnelles les concernant;
 - f. la nomination de l’organe de révision ou la mention du fait que la société renonce à une révision;
-- g.
-  la constatation des fondateurs que:
-  - 1. toutes les actions ont été valablement souscrites,
-  - 2. les apports promis correspondent au prix d’émission,
-  - 3. les apports ont été effectués conformément aux exigences légales et statutaires,
-  - 4.[^64] il n’existe pas d’autres apports en nature, reprises de biens, reprises de biens envisagées, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives;
+- g.[^68] la constatation des fondateurs visée à l’art. 629, al. 2, CO;
 - h. la mention de chacune des pièces justificatives et l’attestation de l’officier public qu’elles lui ont été soumises ainsi qu’aux fondateurs;
-- i. la signature des fondateurs.
+- i. la signature des fondateurs;
+- j.[^69] si le capital-actions est fixé dans une monnaie étrangère ou que les apports sont effectués dans une autre monnaie que celle du capital-actions, le taux de change appliqué.
 
 ###### Art. 45 Contenu de l’inscription
 
@@ -633,9 +643,9 @@ L’inscription au registre du commerce d’une société anonyme mentionne:
 - e. la date des statuts;
 - f. la durée de la société, si elle est limitée;
 - g. son but;
-- h. le montant du capital-actions et des apports effectués ainsi que le nombre, la valeur nominale et l’espèce des actions;
+- h.[^70] le montant et la monnaie du capital-actions et des apports effectués, ainsi que le nombre, la valeur nominale et l’espèce des actions;
 - i. le cas échéant, les actions à droit de vote privilégié;
-- j. en cas d’émission de bons de participation, le montant du capital-participation et des apports effectués ainsi que le nombre, la valeur nominale et l’espèce des bons de participation;
+- j.[^71] en cas d’émission de bons de participation, le montant et la monnaie du capital participation et des apports effectués, ainsi que le nombre, la valeur nominale et l’espèce des bons de participation;
 - k. s’il y a des actions ou des bons de participation privilégiés, les droits de priorité qui leur sont attachés;
 - l. si les actions ou les bons de participation sont soumis à des restrictions de transmissibilité, un renvoi aux statuts pour les détails;
 - m. en cas d’émission de bons de jouissance, leur nombre et les droits qui y sont attachés;
@@ -644,78 +654,73 @@ L’inscription au registre du commerce d’une société anonyme mentionne:
 - p. le cas échéant, le fait que la société ne procède ni à un contrôle ordinaire, ni à un contrôle restreint, avec indication de la date de la déclaration du conseil d’administration visée à l’art. 62, al. 2;
 - q. lorsque la société procède à un contrôle ordinaire ou à un contrôle restreint, l’organe de révision;
 - r. l’organe de publication légal et, le cas échéant, les autres organes de publication;
-- s. la forme des communications du conseil d’administration aux actionnaires prévue par les statuts;
-- t.[^65] si la société a des actions au porteur, le fait que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^66].
+- s.[^72] la forme des communications de la société aux actionnaires prévue par les statuts;
+- t.[^73] si la société a des actions au porteur, le fait que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^74];
+- u.[^75] le cas échéant, un renvoi à la clause d’arbitrage statutaire.
 
 <sup>2</sup>
 
-En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, les faits suivants doivent également être inscrits:
+En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, les faits suivants doivent également être inscrits:[^76]
 
 - a. l’apport en nature avec indication de la date du contrat, de l’objet de l’apport et des actions émises en échange;
-- b. la reprise de biens ou la reprise de biens envisagée avec indication de la date du contrat, de l’objet de la reprise et de la contre-prestation de la société;
+- b.[^77] …
 - c. la compensation de créance avec indication du montant de la créance et avec indication des actions émises en échange;
 - d. le contenu et la valeur des avantages particuliers, avec un renvoi aux statuts pour les détails.
 
-<sup>3</sup> Lorsqu’un actionnaire effectue un apport en nature pour un montant qui dépasse le prix d’émission des actions souscrites et que la société lui attribue une contre-prestation en plus des actions émises, une reprise de biens est inscrite au registre du commerce à concurrence du montant de cette contre-prestation (apport en nature combiné avec une reprise de biens).
+<sup>3</sup> …[^78]
 
-### Section 2 Augmentation ordinaire du capital-actions
+### Section 2[^79] Monnaie du capital-actions
 
-###### Art. 46 Réquisition et pièces justificatives
+###### Art. 45a Monnaies étrangères autorisées
 
-<sup>1</sup> L’inscription au registre du commerce d’une augmentation ordinaire du capital-actions doit être requise dans les trois mois qui suivent la décision de l’assemblée générale. Les réquisitions déposées après l’échéance de ce délai sont rejetées.
+Les monnaies étrangères autorisées pour le capital d’une société anonyme sont énumérées à l’annexe 3.
+
+###### Art. 45b Modification de la monnaie
+
+<sup>1</sup>
+
+La réquisition d’inscription au registre du commerce d’une modification de la monnaie dans laquelle le capital-actions est fixé est accompagnée des pièces justificatives suivantes:
+
+- a. l’acte authentique relatif à la décision de l’assemblée générale (art. 621, al. 3, CO);
+- b. l’acte authentique relatif aux décisions du conseil d’administration (art. 621, al. 3, CO);
+- c. les statuts modifiés.
+
+<sup>2</sup>
+
+L’inscription au registre du commerce mentionne:
+
+- a. la date de la modification des statuts;
+- b. le montant et la monnaie du capital-actions et des apports effectués, ainsi que le nombre, la valeur nominale et l’espèce des actions.
+
+### Section 3 Augmentation ordinaire du capital-actions[^80]
+
+###### Art. 46[^81] Réquisition et pièces justificatives
+
+<sup>1</sup> L’inscription au registre du commerce d’une augmentation ordinaire du capital-actions doit être requise dans les six mois qui suivent la décision de l’assemblée générale.
 
 <sup>2</sup>
 
 La réquisition est accompagnée des pièces justificatives suivantes:
 
-- a. l’acte authentique relatif à la décision de l’assemblée générale;
-- b. l’acte authentique relatif aux constatations du conseil d’administration et à la modification des statuts;
+- a. l’acte authentique relatif à la décision de l’assemblée générale (art. 650, al. 2, CO);
+- b. l’acte authentique relatif à la décision du conseil d’administration (art. 652*g*, al. 2, CO);
 - c. les statuts modifiés;
-- d. le rapport d’augmentation signé par un membre du conseil d’administration;
+- d. le rapport d’augmentation signé par un membre du conseil d’administration (art. 652*e* CO);
 - e. en cas de libération en espèces, une attestation indiquant auprès de quelle banque les apports ont été déposés, à moins que la banque ne soit nommée dans l’acte authentique;
 - f. le cas échéant, le prospectus;
-- g.[^67] ...
-- h.[^68] en cas d’émission d’actions au porteur par une société qui n’en avait pas précédemment, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^69].
+- g. en cas d’émission d’actions au porteur par une société qui n’en avait pas précédemment, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^82].
 
 <sup>3</sup>
 
-En cas d’apport en nature, de reprise de biens, de reprise de biens envisagée, de compensation de créance, d’avantages particuliers ou de libération par conversion de fonds propres, les pièces justificatives suivantes doivent également être produites:[^70]
+En cas d’apport en nature, de compensation de créance, d’avantages particuliers ou de libération par conversion de fonds propres librement disponibles, les pièces justificatives suivantes doivent être produites:
 
 - a. les contrats d’apports en nature avec les annexes requises;
-- b. s’ils sont déjà disponibles, les contrats de reprises de biens avec les annexes requises;
-- c. l’attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé.
-- d.[^71] en cas de libération par conversion de fonds propres dont la société peut librement disposer, le rapport de révision d’un réviseur agréé.
+- b. l’attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé (art. 652*f*, al. 1, CO);
+- c. en cas de libération par conversion de fonds propres librement disponibles, la preuve que le montant de l’augmentation est couvert (art. 652*d*, al. 2, CO).
 
-<sup>4</sup> Lorsque les droits de souscription préférentiels sont limités ou supprimés, une attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé doit être produite.
+<sup>4</sup> Lorsque les droits de souscription préférentiels sont limités ou supprimés, une attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé doit être produite (art. 652*f*, al. 1, CO).
 
-###### Art. 47 Actes authentiques
-
-<sup>1</sup>
-
-L’acte authentique relatif à la décision de l’assemblée générale doit contenir les indications suivantes:
-
-- a. le montant nominal ou, le cas échéant, le montant nominal maximal de l’augmentation du capital-actions ainsi que le montant des apports qui doivent être effectués;
-- b. le nombre ou, le cas échéant, le nombre maximal ainsi que la valeur nominale et l’espèce des actions nouvellement émises;
-- c. le prix d’émission ou l’autorisation donnée au conseil d’administration de le fixer;
-- d. l’époque à compter de laquelle les actions nouvelles donneront droit à des dividendes;
-- e. la nature des apports;
-- f. en cas d’apport en nature, son objet, son estimation, le nom de l’apporteur et les actions qui lui reviennent;
-- g. en cas de reprise de biens, son objet, le nom de l’aliénateur et la contre-prestation de la société;
-- h. s’il y a des avantages particuliers, leur contenu, leur valeur et le nom des bénéficiaires;
-- i. le cas échéant, les actions à droit de vote privilégié;
-- j. s’il y a des actions privilégiées, les droits de priorité qui leur sont attachés;
-- k. le cas échéant, les restrictions de la transmissibilité des actions;
-- l. le cas échéant, le sort des droits de souscription préférentiels non exercés ou supprimés ainsi que la limitation ou la suppression du droit de souscription préférentiel.
-
-<sup>2</sup>
-
-L’acte authentique relatif aux constatations du conseil d’administration et à la modification des statuts doit établir que:
-
-- a. toutes les actions ont été valablement souscrites;
-- b. les apports promis correspondent au prix total d’émission;
-- c. les apports ont été effectués conformément aux exigences de la loi, des statuts et de la décision de l’assemblée générale;
-- d. les pièces justificatives ont été soumises au conseil d’administration et à l’officier public; elles doivent être mentionnées individuellement;
-- e.[^72] il n’existe pas d’autres apports en nature, reprises de biens, reprises de biens envisagées, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
+###### Art. 47[^83]
 
 ###### Art. 48 Contenu de l’inscription
 
@@ -731,90 +736,26 @@ L’inscription au registre du commerce d’une augmentation ordinaire du capita
 - f. le cas échéant, les actions à droit de vote privilégié;
 - g. s’il y a des actions privilégiées, les droits de priorité qui leur sont attachés;
 - h. le cas échéant, les restrictions de la transmissibilité des actions;
-- i. le cas échéant, le fait que l’augmentation a été réalisée par conversion de fonds propres dont la société peut librement disposer;
-- j.[^73] en cas d’émission d’actions au porteur par une société qui n’en avait pas précédemment, le fait que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^74].
+- i.[^84] le cas échéant, le fait que l’augmentation a été réalisée par conversion de fonds propres librement disponibles;
+- j.[^85] en cas d’émission d’actions au porteur par une société qui n’en avait pas précédemment, le fait que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^86].
 
-<sup>2</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, l’art. 45, al. 2 et 3, s’applique par analogie.
+<sup>2</sup> En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, l’art. 45, al. 2, s’applique par analogie.[^87]
 
-### Section 3 Augmentation autorisée du capital
+###### Art. 49 et 50[^88]
 
-###### Art. 49 Décision d’autorisation de l’assemblée générale
-
-<sup>1</sup>
-
-La réquisition d’inscription au registre du commerce d’une décision de l’assemblée générale portant sur une augmentation autorisée du capital est accompagnée des pièces justificatives suivantes:
-
-- a. l’acte authentique relatif à la décision de l’assemblée générale concernant l’autorisation octroyée au conseil d’administration;
-- b. les statuts modifiés.
-
-<sup>2</sup>
-
-Les statuts doivent contenir les indications suivantes (art. 650, al. 2, 651, al. 2 et 3, CO):
-
-- a. le montant nominal du capital autorisé et le montant des apports qui seront effectués;
-- b. le nombre, la valeur nominale et l’espèce des actions;
-- c. le cas échéant, les actions à droit de vote privilégié;
-- d. s’il y a des actions privilégiées, les droits de priorité qui leur sont attachés;
-- e. le cas échéant, les restrictions de la transmissibilité des actions;
-- f. s’il y a des avantages particuliers, leur contenu, leur valeur et le nom des bénéficiaires;
-- g. le sort des droits de souscription préférentiels non exercés ou supprimés et, le cas échéant, la limitation ou la suppression du droit de souscription préférentiel.
-
-<sup>3</sup>
-
-L’inscription au registre du commerce mentionne:
-
-- a. l’augmentation autorisée du capital avec un renvoi aux statuts pour les détails;
-- b. la date de la décision de l’assemblée générale concernant la modification des statuts.
-
-###### Art. 50 Décision d’augmentation et constatations du conseil d’administration
-
-<sup>1</sup> La réquisition d’inscription au registre du commerce d’une décision du conseil d’administration relative à une augmentation du capital-actions est accompagnée des pièces justificatives mentionnées à l’art. 46; la décision du conseil d’administration d’augmenter le capital remplace l’acte authentique relatif à la décision de l’assemblée générale.
-
-<sup>2</sup>
-
-La décision du conseil d’administration relative à l’augmentation doit correspondre à la décision de l’assemblée générale et contenir les indications suivantes:
-
-- a. le montant nominal de l’augmentation du capital-actions;
-- b. le nombre de nouvelles actions;
-- c. le prix d’émission;
-- d. la nature des apports;
-- e. en cas d’apport en nature, son objet, son estimation, le nom de l’apporteur et les actions qui lui reviennent;
-- f. en cas de reprise de biens, son objet, le nom de l’aliénateur et la contre-prestation de la société;
-- g. en cas de compensation de créance, le montant de la créance et les actions émises en échange;
-- h. l’adaptation du montant nominal du capital autorisé, ou la suppression de la clause statutaire relative à l’augmentation autorisée du capital.
-
-<sup>3</sup> L’acte authentique relatif à la modification des statuts et aux constatations du conseil d’administration doit contenir les indications mentionnées à l’art. 47, al. 2.
-
-<sup>4</sup> Lorsque la réquisition d’inscription au registre du commerce de l’augmentation du capital-actions est déposée après l’expiration de la durée de validité de l’autorisation du conseil d’administration, l’augmentation du capital ne peut plus être inscrite au registre du commerce.
-
-<sup>5</sup> Le contenu de l’inscription est régi par l’art. 48, qui s’applique par analogie.
-
-<sup>6</sup> Si pendant la durée de validité de l’autorisation du conseil d’administration le capital n’est pas augmenté à concurrence du montant nominal, la société doit requérir l’inscription au registre du commerce de la suppression de la clause statutaire relative à l’augmentation autorisée du capital.
-
-### Section 4 Augmentation conditionnelle du capital
+### Section 4 Augmentation au moyen d’un capital conditionnel[^89]
 
 ###### Art. 51 Décision de l’assemblée générale relative à l’octroi de droits
 
 <sup>1</sup>
 
-La réquisition d’inscription au registre du commerce d’une décision de l’assemblée générale portant sur une augmentation conditionnelle du capital est accompagnée des pièces justificatives suivantes:
+La réquisition d’inscription au registre du commerce d’une décision de l’assemblée générale portant sur un capital conditionnel est accompagnée des pièces justificatives suivantes:[^90]
 
-- a. l’acte authentique relatif à la décision de l’assemblée générale relative à l’octroi de droits;
+- a.[^91] l’acte authentique relatif à la décision de l’assemblée générale relative à l’octroi de droits (art. 653, al. 1, CO);
 - b. les statuts modifiés;
-- c.[^75] si des actions au porteur peuvent être émises par une société qui n’en avait pas précédemment, la déclaration des personnes qui requièrent l’inscription en vertu de laquelle la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^76].
+- c.[^92] si des actions au porteur peuvent être émises par une société qui n’en avait pas précédemment, la déclaration des personnes qui requièrent l’inscription en vertu de laquelle la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^93].
 
-<sup>2</sup>
-
-Les statuts doivent contenir les indications suivantes (art. 653*b* CO):
-
-- a. le montant nominal de l’augmentation conditionnelle;
-- b. le nombre, la valeur nominale et l’espèce des actions;
-- c. le nombre maximal d’actions qui peuvent être émises dans le cadre de l’exercice de droits de conversion ou d’option;
-- d. le cas échéant, les actions à droit de vote privilégié;
-- e. s’il y a des actions privilégiées, les droits de priorité qui leur sont attachés;
-- f. le cas échéant, les restrictions de la transmissibilité des actions;
-- g. le cercle des bénéficiaires d’un droit de conversion ou d’option;
-- h. la limitation ou la suppression des droits de souscription préférentiels des actionnaires actuels.
+<sup>2</sup> …[^94]
 
 <sup>3</sup>
 
@@ -829,90 +770,65 @@ L’inscription au registre du commerce mentionne:
 
 La réquisition d’inscription au registre du commerce de la décision du conseil d’administration relative aux constatations quant à l’exercice des droits de conversion et d’option et de la décision relative à l’adaptation des statuts est accompagnée des pièces justificatives suivantes:
 
-- a. l’acte authentique relatif aux décisions du conseil d’administration;
+- a.[^95] l’acte authentique relatif à la décision du conseil d’administration (art. 653*g*, al. 3, CO);
 - b. les statuts modifiés;
-- c. l’attestation de vérification d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé;
-- d.[^77] en cas d’émission d’actions au porteur par une société qui n’en avait pas précédemment, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^78].
+- c.[^96] l’attestation de vérification d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé (art. 653*f*, al. 1, CO);
+- d.[^97] en cas d’émission d’actions au porteur par une société qui n’en avait pas précédemment, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^98].
 
-<sup>2</sup>
-
-L’acte authentique relatif aux décisions du conseil d’administration doit correspondre à la décision de l’assemblée générale et contenir les indications suivantes:
-
-- a.
-  les constatations du conseil d’administration concernant:
-  - 1. le nombre, la valeur nominale et l’espèce des actions nouvellement émises,
-  - 2. le cas échéant, les actions à droit de vote privilégié,
-  - 3. s’il y a des actions privilégiées, les droits de priorité qui leur sont attachés,
-  - 4. le cas échéant, les restrictions de la transmissibilité des actions,
-  - 5. le montant du capital-actions à la fin de l’exercice ou au moment de la vérification;
-- b.
-  les décisions du conseil d’administration relatives à la modification des statuts concernant:
-  - 1. le montant du capital-actions et sa libération,
-  - 2. le montant du capital conditionnel restant;
-- c. la constatation faite par l’officier public que l’attestation de vérification contient les indications exigées (art. 653*g* CO).
+<sup>2</sup> …[^99]
 
 <sup>3</sup> Le contenu de l’inscription est régi par l’art. 48, qui s’applique par analogie.
 
-###### Art. 53 Suppression de la clause statutaire relative à l’augmentation conditionnelle du capital
+###### Art. 53[^100] Épuration de la clause statutaire relative au capital conditionnel
 
-<sup>1</sup> Lorsque les droits de conversion ou d’option sont éteints, la société doit requérir l’inscription de l’adaptation des statuts au registre du commerce.
+<sup>1</sup>
 
-<sup>2</sup>
+La réquisition d’inscription au registre du commerce de la suppression ou de l’adaptation de la clause statutaire relative au capital conditionnel est accompagnée des pièces justificatives suivantes:
 
-La réquisition est accompagnée des pièces justificatives suivantes:
-
-- a. l’acte authentique relatif à la décision du conseil d’administration concernant la suppression de la clause statutaire;
-- b. le rapport d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé;
+- a. l’acte authentique relatif à la décision du conseil d’administration (art. 653*i*, al. 1, CO);
+- b. l’attestation de vérification d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé (art. 653*i*, al. 2, CO);
 - c. les statuts modifiés.
 
-<sup>3</sup>
-
-L’acte authentique doit contenir les indications suivantes:
-
-- a. la décision du conseil d’administration relative à la suppression de la clause statutaire concernant l’augmentation conditionnelle du capital;
-- b. la constatation de l’officier public selon laquelle le rapport du réviseur contient les indications nécessaires.
-
-<sup>4</sup>
+<sup>2</sup>
 
 L’inscription au registre du commerce mentionne:
 
 - a. la date de la modification des statuts;
-- b. le fait que la disposition relative à l’augmentation conditionnelle du capital est supprimée suite à l’exercice ou à l’extinction des droits de conversion ou d’option.
+- b. le fait que la clause relative au capital conditionnel est supprimée ou modifiée.
 
 ### Section 5 Libération ultérieure des apports
 
-###### Art. 54
+###### Art. 54[^101]
 
 <sup>1</sup>
 
 La réquisition d’inscription au registre du commerce d’une libération ultérieure des apports est accompagnée des pièces justificatives suivantes:
 
-- a. l’acte authentique relatif aux décisions du conseil d’administration concernant la modification des statuts et ses constatations;
+- a. l’acte authentique relatif aux décisions du conseil d’administration;
 - b. les statuts modifiés;
 - c. en cas de libération en espèces, une attestation indiquant auprès de quelle banque les apports ont été déposés, à moins que la banque ne soit nommée dans l’acte authentique;
 - d.
-  en cas de libération par conversion de fonds propres dont la société peut librement disposer:
-  - 1. les comptes annuels approuvés ou le bilan intermédiaire,
-  - 2. le rapport de révision d’un réviseur agréé,
-  - 3. l’acte authentique relatif à la décision de l’assemblée générale permettant au conseil d’administration de disposer des réserves libres en vue d’une libération ultérieure,
-  - 4. un rapport du conseil d’administration signé par un de ses membres,
-  - 5. une attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé;
+  en cas de libération par conversion de fonds propres librement disponibles:
+  - 1. la preuve que le montant de l’augmentation est couvert (art. 652*d*, al. 2, CO),
+  - 2. la décision de l’assemblée générale permettant au conseil d’administration de disposer des fonds propres librement disponibles en vue d’une libération ultérieure,
+  - 3. un rapport du conseil d’administration signé par un de ses membres,
+  - 4. une attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé;
 - e.
-  en cas d’apport en nature, de reprise de biens ou de compensation de créance:
-  - 1. un rapport du conseil d’administration qui doit être signé par un membre habilité à représenter la société,
+  en cas d’apport en nature ou de compensation de créance:
+  - 1. un rapport du conseil d’administration signé par un de ses membres,
   - 2. une attestation de vérification sans réserve d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé,
-  - 3. le cas échéant, les contrats d’apports en nature avec les annexes requises et les contrats de reprises de biens avec les annexes requises;
-- f.[^79] ...
+  - 3. le cas échéant, les contrats d’apports en nature avec les annexes requises.
 
 <sup>2</sup>
 
 L’acte authentique relatif à la libération ultérieure des apports doit contenir les indications suivantes:
 
-- a. la constatation que les apports ultérieurs ont été effectués conformément aux exigences de la loi, des statuts et de la décision du conseil d’administration;
-- b. le cas échéant, la décision du conseil d’administration relative à l’introduction des dispositions statutaires nécessaires en matière d’apport en nature et de reprise de biens;
+- a. la constatation, par le conseil d’administration, que les apports effectués répondent aux conditions fixées par la loi, par les statuts et par la décision de l’assemblée générale;
+- b. le cas échéant, la décision du conseil d’administration relative à l’introduction des dispositions statutaires nécessaires en matière d’apports en nature, de compensation de créance et de conversion de fonds propres librement disponibles;
 - c. la décision du conseil d’administration relative à la modification des statuts quant au montant des apports effectués;
-- d. la mention de chacune des pièces justificatives et l’attestation de l’officier public qu’elles lui ont été soumises ainsi qu’au conseil d’administration;
-- e.[^80] la constatation en vertu de laquelle il n’existe pas d’autres apports en nature, reprises de biens, reprises de biens envisagées, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
+- d. la mention de toutes les pièces justificatives et la confirmation, par l’officier public, qu’elles lui ont été présentées, à lui et au conseil d’administration;
+- e. la constatation qu’il n’existe pas d’autres apports en nature, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives;
+- f. si les apports sont effectués dans une autre monnaie que celle du capital-actions, le taux de change appliqué.
 
 <sup>3</sup>
 
@@ -921,7 +837,7 @@ L’inscription au registre du commerce mentionne:
 - a. la date de modification des statuts;
 - b. le nouveau montant des apports effectués.
 
-<sup>4</sup> En cas d’apport en nature, de reprise de biens ou de compensation de créance, les art. 43, al. 3, et 45, al. 2 et 3, s’appliquent par analogie. Si la libération ultérieure des apports a lieu par conversion de fonds propres dont la société peut librement disposer, l’inscription doit le mentionner.
+<sup>4</sup> En cas d’apport en nature ou de compensation de créance, les art. 43, al. 3, et 45, al. 2, s’appliquent par analogie. Si la libération ultérieure des apports a lieu par conversion de fonds propres librement disponibles, l’inscription doit le mentionner.
 
 ### Section 6 Réduction du capital-actions
 
@@ -931,20 +847,12 @@ L’inscription au registre du commerce mentionne:
 
 La réquisition d’inscription au registre du commerce d’une réduction du capital-actions est accompagnée des pièces justificatives suivantes:
 
-- a.
-  l’acte authentique relatif à la décision de l’assemblée générale concernant:
-  - 1. la constatation du résultat du rapport de révision,
-  - 2. la façon dont sera effectuée la réduction du capital-actions,
-  - 3. l’adaptation des statuts;
-- b.
-  l’acte authentique relatif à l’observation des prescriptions légales concernant (art. 734 CO):
-  - 1. les avis aux créanciers,
-  - 2. le délai pour s’annoncer,
-  - 3. le désintéressement ou la garantie des créanciers;
-- c. le rapport de révision d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé;
-- d. les statuts modifiés.
+- a. l’acte authentique relatif à la décision de l’assemblée générale (art. 653*n* CO);
+- b. l’acte authentique relatif à la décision du conseil d’administration (art. 653*o*, al. 2, CO);
+- c. le rapport de révision d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé (art. 653*m*, al. 1, CO);
+- d. les statuts modifiés.[^102]
 
-<sup>2</sup> Le rapport de révision doit constater que les créances sont encore entièrement couvertes après la réduction du capital-actions.
+<sup>2</sup> …[^103]
 
 <sup>3</sup>
 
@@ -965,22 +873,13 @@ L’inscription au registre du commerce mentionne:
 
 <sup>1</sup>
 
-La réquisition d’inscription au registre du commerce d’une réduction du capital-actions destinée à supprimer un excédent passif constaté au bilan est accompagnée des pièces justificatives suivantes:
+La réquisition d’inscription au registre du commerce d’une réduction du capital-actions destinée à réduire ou supprimer un excédent passif constaté au bilan est accompagnée des pièces justificatives suivantes:
 
-- a.
-  l’acte authentique relatif à la décision de l’assemblée générale concernant:
-  - 1. la constatation du résultat du rapport de révision,
-  - 2. la façon dont sera effectuée la réduction du capital-actions,
-  - 3. l’adaptation des statuts;
+- a. l’acte authentique relatif à la décision de l’assemblée générale (art. 653*p*, al. 2, CO);
 - b. les statuts modifiés;
-- c. le rapport de révision d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé.
+- c. le rapport de révision d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé (art. 653*p*, al. 1, CO).[^104]
 
-<sup>2</sup>
-
-Le rapport de révision doit constater que:
-
-- a. les créances sont encore entièrement couvertes après la réduction du capital-actions;
-- b. le montant de la réduction du capital-actions ne dépasse pas celui de l’excédent passif constaté au bilan et résultant de pertes (art. 735 CO).
+<sup>2</sup> …[^105]
 
 <sup>3</sup>
 
@@ -994,11 +893,11 @@ L’inscription au registre du commerce mentionne:
 - f. le montant des apports effectués après la réduction du capital-actions;
 - g. le nombre, la valeur nominale et l’espèce des actions après la réduction.
 
-###### Art. 57 Réduction et augmentation simultanée du capital-actions le portant à un montant au moins équivalent au montant antérieur
+###### Art. 57 Réduction et augmentation simultanée du capital-actions[^106]
 
 <sup>1</sup>
 
-Lorsque la réduction du capital-actions est décidée simultanément avec une augmentation du capital-actions le portant à un montant au moins équivalent au montant antérieur, la réquisition d’inscription au registre du commerce est accompagnée des pièces justificatives suivantes:
+Lorsque le capital-actions est réduit et simultanément augmenté à nouveau à concurrence d’un montant au moins équivalent et que le montant de l’apport effectué n’est pas diminué, la réquisition d’inscription au registre du commerce est accompagnée des pièces justificatives suivantes:[^107]
 
 - a. l’acte authentique relatif à la décision de l’assemblée générale;
 - b. les pièces justificatives requises pour une augmentation ordinaire du capital-actions;
@@ -1021,7 +920,7 @@ L’inscription au registre du commerce mentionne:
 
 <sup>3</sup> Lorsque le capital-actions est réduit à zéro puis augmenté à nouveau en vue d’un assainissement, la destruction des actions émises doit être inscrite au registre du commerce.
 
-<sup>4</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, les art. 43, al. 3, et 45, al. 2 et 3, s’appliquent par analogie. Si l’augmentation simultanée du capital-actions a lieu par conversion de fonds propres dont la société peut librement disposer, les art. 46, al. 3, let. d, et 48, al. 1, let. i, s’appliquent.
+<sup>4</sup> En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, les art. 43, al. 3, et 45, al. 2, s’appliquent par analogie. Si l’augmentation simultanée du capital-actions a lieu par conversion de fonds propres librement disponibles, les art. 46, al. 3, let. d, et 48, al. 1, let. i, s’appliquent.[^108]
 
 ###### Art. 58 Réduction et augmentation simultanée du capital-actions le portant à un montant inférieur au montant antérieur
 
@@ -1031,13 +930,45 @@ Lorsque la réduction du capital-actions est décidée simultanément avec une a
 
 Les dispositions de la présente ordonnance concernant la réduction du capital-actions s’appliquent par analogie à la réduction des apports effectués en libération du capital.
 
-### Section 7 Capital participation
+### Section 7[^109] Marge de fluctuation du capital
+
+###### Art. 59a Autorisation donnée au conseil d’administration
+
+<sup>1</sup>
+
+La réquisition d’inscription au registre du commerce d’une marge de fluctuation du capital (art. 653*s* CO) est accompagnée des pièces justificatives suivantes:
+
+- a. l’acte authentique relatif à la décision de l’assemblée générale;
+- b. les statuts modifiés;
+- c. la preuve que l’organe de révision prescrit par la loi a été nommé et a accepté sa nomination, si la société avait jusque-là renoncé au contrôle restreint et que le conseil d’administration est autorisé à réduire le capital.
+
+<sup>2</sup>
+
+L’inscription au registre du commerce mentionne:
+
+- a. la marge de fluctuation du capital avec un renvoi aux statuts pour les détails;
+- b. la date de la décision de l’assemblée générale relative à la modification des statuts;
+- c. le cas échéant, l’organe de révision.
+
+###### Art. 59b Augmentation du capital-actions dans les limites de la marge de fluctuation
+
+<sup>1</sup> La réquisition d’inscription au registre du commerce d’une augmentation du capital-actions dans les limites de la marge de fluctuation est accompagnée si nécessaire des pièces justificatives mentionnées à l’art. 46 ou à 52.
+
+<sup>2</sup> Le contenu de l’inscription est régi par l’art. 48, qui s’applique par analogie.
+
+###### Art. 59c Réduction du capital-actions dans les limites de la marge de fluctuation
+
+<sup>1</sup> La réquisition d’inscription au registre du commerce d’une réduction du capital-actions dans les limites de la marge de fluctuation est accompagnée si nécessaire des pièces justificatives mentionnées à l’art. 55.
+
+<sup>2</sup> Le contenu de l’inscription est régi par l’art. 55, qui s’applique par analogie.
+
+### Section 8[^110] Capital participation
 
 ###### Art. 60
 
-Les dispositions de la présente ordonnance concernant le capital-actions s’appliquent par analogie à l’augmentation et à la réduction du capital participation ainsi qu’à la libération ultérieure des apports effectués en libération du capital participation.
+Les dispositions de la présente ordonnance concernant le capital-actions s’appliquent par analogie à la monnaie dans laquelle le capital participation est fixé, à l’augmentation et à la réduction de ce dernier ainsi qu’à la libération ultérieure des apports effectués en libération du capital participation.
 
-### Section 8 Dispositions spéciales concernant la révision et l’organe de révision
+### Section 9 Dispositions spéciales concernant la révision et l’organe de révision[^111]
 
 ###### Art. 61 Inscription de l’organe de révision
 
@@ -1065,7 +996,7 @@ Toute société anonyme qui ne procède pas à un contrôle ordinaire ni à un c
 
 <sup>5</sup> Si nécessaire, le conseil d’administration adapte les statuts et requiert la radiation ou l’inscription au registre du commerce de l’organe de révision.
 
-### Section 9 Dissolution et radiation
+### Section 10 Dissolution et radiation[^112]
 
 ###### Art. 63 Dissolution
 
@@ -1140,12 +1071,12 @@ La réquisition d’inscription au registre du commerce de la fondation d’une 
 - d. une preuve que les membres de l’organe de contrôle ont accepté leur nomination;
 - e. en cas de libération en espèces, une attestation indiquant auprès de quelle banque les apports ont été déposés, à moins que la banque ne soit nommée dans l’acte authentique;
 - f. dans le cas prévu à l’art. 117, al. 3, la déclaration du domiciliataire en vertu de laquelle il octroie un domicile à la société au lieu de son siège;
-- g.[^81] ...
-- h.[^82] si la société a des actions au porteur, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^83].
+- g.[^113] …
+- h.[^114] si la société a des actions au porteur, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^115].
 
 <sup>2</sup> Les indications qui sont déjà contenues dans l’acte constitutif ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
 
-<sup>3</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, l’art. 43, al. 3, s’applique par analogie.
+<sup>3</sup> En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, l’art. 43, al. 3, s’applique par analogie.[^116]
 
 ###### Art. 67 Acte constitutif
 
@@ -1155,15 +1086,11 @@ L’acte constitutif en la forme authentique doit contenir les indications suiva
 - b. la déclaration des fondateurs en vertu de laquelle ils fondent une société en commandite par actions;
 - c. la constatation que le texte des statuts a été arrêté et que les membres de l’administration y sont nommés;
 - d. la déclaration des fondateurs assumant une responsabilité limitée relative à la souscription des actions avec l’indication du nombre, de la valeur nominale, de l’espèce, de la catégorie et du prix d’émission des actions ainsi que l’engagement inconditionnel d’effectuer un apport correspondant au prix d’émission;
-- e.
-  la constatation des fondateurs que:
-  - 1. toutes les actions ont été valablement souscrites,
-  - 2. les apports promis correspondent au prix d’émission,
-  - 3. les apports ont été effectués conformément aux exigences légales et statutaires,
-  - 4.[^84] il n’existe pas d’autres apports en nature, reprises de biens, reprises de biens envisagées, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives;
+- e.[^117] la constatation des fondateurs visée à l’art. 629, al. 2, en relation avec l’art. 764, al. 2, CO;
 - f. la désignation des membres de l’organe de contrôle;
 - g. la mention de chacune des pièces justificatives et l’attestation de l’officier public qu’elles lui ont été soumises ainsi qu’aux fondateurs;
-- h. la signature des fondateurs.
+- h. la signature des fondateurs;
+- i.[^118] si le capital-actions a été fixé dans une monnaie étrangère ou que les apports sont effectués dans une autre monnaie que celle du capital-actions, le taux de change appliqué.
 
 ###### Art. 68 Contenu de l’inscription
 
@@ -1178,9 +1105,9 @@ L’inscription au registre du commerce d’une société en commandite par acti
 - e. la date des statuts;
 - f. la durée de la société, si elle est limitée;
 - g. son but;
-- h. le montant du capital-actions, le montant des apports effectués ainsi que le nombre, la valeur nominale et l’espèce des actions;
+- h.[^119] le montant et la monnaie du capital-actions et des apports effectués, ainsi que le nombre, la valeur nominale et l’espèce des actions;
 - i. le cas échéant, les actions à droit de vote privilégié;
-- j. si la société a un capital participation, son montant, le montant des apports effectués ainsi que le nombre, la valeur nominale et l’espèce des bons de participation;
+- j.[^120] si la société a un capital participation, le montant et la monnaie du capital participation et des apports effectués, ainsi que le nombre, la valeur nominale et l’espèce des bons de participations;
 - k. s’il y a des actions ou des bons de participation privilégiés, les droits de priorité qui leur sont attachés;
 - l. si les actions ou les bons de participation sont soumis à des restrictions de transmissibilité, un renvoi aux statuts pour les détails;
 - m. en cas d’émission de bons de jouissance, leur nombre et les droits qui y sont attachés;
@@ -1190,10 +1117,11 @@ L’inscription au registre du commerce d’une société en commandite par acti
 - q. le cas échéant, le fait que la société ne procède ni à un contrôle ordinaire, ni à un contrôle restreint, avec la date de la déclaration de renonciation de l’administration prévue à l’art. 62, al. 2;
 - r. lorsque la société procède à un contrôle ordinaire ou à un contrôle restreint, l’organe de révision;
 - s. l’organe de publication légal et, le cas échéant, les autres organes de publication;
-- t. la forme des communications de l’administration aux actionnaires prévue dans les statuts;
-- u.[^85] si la société a des actions au porteur, le fait que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^86].
+- t.[^121] la forme des communications de la société aux associés prévue par les statuts;
+- u.[^122] si la société a des actions au porteur, le fait que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^123];
+- v.[^124] le cas échéant, un renvoi à la clause d’arbitrage statutaire.
 
-<sup>2</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, l’art. 45, al. 2 et 3, s’applique par analogie.
+<sup>2</sup> En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, l’art. 45, al. 2, s’applique par analogie.[^125]
 
 ###### Art. 69 Modification dans la composition de l’administration
 
@@ -1213,7 +1141,7 @@ Lorsque le pouvoir d’administrer et de représenter la société est retiré �
 - b. la personne concernée;
 - c. le fait que le retrait du pouvoir d’administrer et de représenter la société met fin à la responsabilité illimitée de la personne concernée pour les engagements de la société nés postérieurement;
 - d. la nouvelle date des statuts, s’ils ont été modifiés;
-- e.[^87] la nouvelle raison de commerce lorsque celle-ci doit être modifiée.
+- e.[^126] la nouvelle raison de commerce lorsque celle-ci doit être modifiée.
 
 ###### Art. 70 Application des dispositions régissant la société anonyme
 
@@ -1237,11 +1165,11 @@ La réquisition d’inscription au registre du commerce de la fondation d’une 
 - f. le cas échéant, la décision des fondateurs ou, si les statuts le prévoient, la décision des gérants concernant la nomination d’autres personnes habilitées à représenter la société;
 - g. en cas de libération en espèces, une attestation indiquant auprès de quelle banque les apports ont été déposés, à moins que la banque ne soit nommée dans l’acte authentique;
 - h. dans le cas prévu à l’art. 117, al. 3, la déclaration du domiciliataire en vertu de laquelle il octroie un domicile à la société au lieu de son siège;
-- i.[^88] ...
+- i.[^127] …
 
 <sup>2</sup> Les indications qui sont déjà contenues dans l’acte constitutif ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
 
-<sup>3</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, l’art. 43, al. 3, s’applique par analogie.
+<sup>3</sup> En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, l’art. 43, al. 3, s’applique par analogie.[^128]
 
 ###### Art. 72 Acte constitutif
 
@@ -1251,17 +1179,12 @@ L’acte constitutif en la forme authentique doit contenir les indications suiva
 - b. la déclaration des fondateurs en vertu de laquelle ils fondent une société à responsabilité limitée;
 - c. la constatation des fondateurs que le texte des statuts a été arrêté;
 - d. la déclaration de chaque fondateur relative à la souscription des parts sociales avec l’indication du nombre, de la valeur nominale, de la catégorie et du prix d’émission des parts sociales;
-- e.
-  la constatation des fondateurs:
-  - 1. que toutes les parts sociales ont été valablement souscrites,
-  - 2. que les apports correspondent au prix d’émission,
-  - 3. que les apports ont été effectués conformément aux exigences légales et, le cas échéant, statutaires,
-  - 4. qu’ils acceptent l’obligation statutaire d’effectuer des versements supplémentaires ou de fournir des prestations accessoires,
-  - 5.[^89] qu’il n’existe pas d’autres apports en nature, reprises de biens, reprises de biens envisagées, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
+- e.[^129] la constatation des fondateurs visée à l’art. 777, al. 2, CO;
 - f. éventuellement, la mention que les gérants ont été nommés, avec les indications personnelles les concernant;
 - g. la nomination de l’organe de révision ou la mention que la société renonce à une révision;
 - h. la mention de chacune des pièces justificatives et l’attestation de l’officier public qu’elles lui ont été soumises ainsi qu’aux fondateurs;
-- i. la signature des fondateurs.
+- i. la signature des fondateurs;
+- j.[^130] si le capital social a été fixé dans une monnaie étrangère ou que les apports sont effectués dans une autre monnaie que celle du capital social, le taux de change appliqué.
 
 ###### Art. 73 Contenu de l’inscription
 
@@ -1276,7 +1199,7 @@ L’inscription au registre du commerce d’une société à responsabilité lim
 - e. la date des statuts;
 - f. la durée de la société, si elle est limitée;
 - g. son but;
-- h. le montant du capital social;
+- h.[^131] le montant du capital social et la monnaie dans laquelle il est fixé;
 - i. les associés avec indication du nombre et de la valeur nominale de leurs parts sociales;
 - j. en cas d’obligation d’effectuer des versements supplémentaires, un renvoi aux statuts pour les détails;
 - k. en cas d’obligation statutaire de fournir des prestations accessoires y compris les droits de préférence, de préemption et d’emption, un renvoi aux statuts pour les détails;
@@ -1289,61 +1212,33 @@ L’inscription au registre du commerce d’une société à responsabilité lim
 - r. le cas échéant, le fait que la société ne procède ni à un contrôle ordinaire, ni à un contrôle restreint et la date de la déclaration des gérants prévue à l’art. 62, al. 2;
 - s. lorsque la société procède à un contrôle ordinaire ou à un contrôle restreint, l’organe de révision;
 - t. l’organe de publication légal et, le cas échéant, les autres organes de publication;
-- u. la forme des communications des gérants aux associés prévue dans les statuts.
+- u.[^132] la forme des communications de la société aux associés prévue par les statuts;
+- v.[^133] le cas échéant, un renvoi à la clause d’arbitrage statutaire.
 
-<sup>2</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, l’art. 45, al. 2 et 3, s’applique par analogie.
+<sup>2</sup> En cas d’apport en nature, de compensation de créance ou d’avantages particuliers, l’art. 45, al. 2, s’applique par analogie.[^134]
 
 ### Section 2 Augmentation du capital social
 
 ###### Art. 74 Réquisition et pièces justificatives
 
-<sup>1</sup> L’inscription au registre du commerce d’une augmentation du capital social doit être requise dans les trois mois qui suivent la décision de l’assemblée des associés. Les réquisitions déposées après l’échéance de ce délai sont rejetées.
+<sup>1</sup> L’inscription au registre du commerce d’une augmentation du capital social doit être requise dans les six mois qui suivent la décision de l’assemblée des associés.[^135]
 
 <sup>2</sup>
 
 La réquisition est accompagnée des pièces justificatives suivantes:
 
-- a. l’acte authentique relatif à la décision de l’assemblée des associés;
-- b. l’acte authentique relatif aux constatations des gérants et à la modification des statuts;
+- a.[^136] l’acte authentique relatif à la décision de l’assemblée des associés (art. 650, al. 2, en relation avec l’art. 781, al. 5, ch. 1, CO);
+- b.[^137] l’acte authentique relatif à la décision des gérants (art. 652*g*, al. 2, en relation avec l’art. 781, al. 5, ch. 5, CO);
 - c. les statuts modifiés;
-- d.[^90] le rapport d’augmentation signé par un gérant;
+- d.[^138] le rapport d’augmentation signé par un gérant (art. 652*e* en relation avec l’art. 781, al. 5, ch. 4, CO);
 - e. en cas de libération en espèces, une attestation indiquant auprès de quelle banque les apports ont été déposés, à moins que la banque ne soit nommée dans l’acte authentique;
-- f.[^91] ...
+- f.[^139] …
 
-<sup>3</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance, d’avantages particuliers ou d’augmentation du capital-actions par libération de fonds propres, l’art. 46, al. 3, s’applique par analogie.
+<sup>3</sup> En cas d’apport en nature, de compensation de créance, d’avantages particuliers ou d’augmentation du capital social par libération de fonds propres, l’art. 46, al. 3, s’applique par analogie.[^140]
 
 <sup>4</sup> Lorsque les droits de souscription préférentiels sont limités ou supprimés, l’art. 46, al. 4, s’applique par analogie.
 
-###### Art. 75 Actes authentiques
-
-<sup>1</sup>
-
-L’acte authentique relatif à la décision de l’assemblée des associés doit contenir les indications suivantes:
-
-- a. le montant nominal ou, le cas échéant, le montant nominal maximal de l’augmentation du capital social;
-- b. le nombre ou, le cas échéant, le nombre maximal ainsi que la valeur nominale des parts sociales qui seront émises;
-- c. le prix d’émission ou l’autorisation donnée aux gérants de le fixer;
-- d. l’époque à compter de laquelle les parts sociales nouvelles donneront droit à des dividendes;
-- e. la nature des apports;
-- f. en cas d’apport en nature, son objet, son estimation, le nom de l’apporteur et les parts sociales qui lui reviennent;
-- g. en cas de reprise de biens, le nom de l’aliénateur et la contre-prestation de la société;
-- h. s’il y a des avantages particuliers, leur contenu, leur valeur et le nom des bénéficiaires;
-- i. le cas échéant, les parts sociales à droit de vote privilégié;
-- j. s’il y a des parts sociales privilégiées, les droits de priorité qui leur sont attachés;
-- k. toute réglementation dérogeant à la loi concernant les exigences relatives à l’approbation du transfert de parts sociales;
-- l. l’obligation d’effectuer des versements supplémentaires ou de fournir des prestations accessoires y compris les droits de préférence, de préemption et d’emption statutaires qui sont attachés aux parts sociales nouvellement émises;
-- m. le sort des droits de souscription préférentiels non exercés ou supprimés et, le cas échéant, la limitation ou la suppression des droits de souscription préférentiels.
-
-<sup>2</sup>
-
-L’acte authentique relatif aux constatations des gérants et à la modification des statuts doit établir que:
-
-- a. toutes les parts sociales ont été valablement souscrites;
-- b. les apports correspondent au prix total d’émission;
-- c. les apports ont été effectués conformément aux exigences de la loi, des statuts et de la décision de l’assemblée des associés;
-- d.[^92] lorsque les souscripteurs ne sont pas déjà gérants, qu’ils acceptent, si les statuts en prévoient, les obligations d’effectuer des versements supplémentaires ou de fournir des prestations accessoires, les interdictions de faire concurrence, les droits de préférence, de préemption et d’emption et les peines conventionnelles;
-- e. les pièces justificatives ont été soumises aux gérants ainsi qu’à l’officier public; elles sont mentionnées individuellement;
-- f.[^93] il n’existe pas d’autres apports en nature, reprises de biens, reprises de biens envisagées, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
+###### Art. 75[^141]
 
 ###### Art. 76 Contenu de l’inscription
 
@@ -1360,9 +1255,9 @@ L’inscription au registre du commerce d’une augmentation du capital social m
 - g. en cas d’obligation d’effectuer des versements supplémentaires, un renvoi aux statuts pour les détails;
 - h. en cas d’obligation statutaire de fournir des prestations accessoires y compris les droits de préférence, de préemption et d’emption, un renvoi aux statuts pour les détails;
 - i. si la règlementation des exigences relatives à l’approbation du transfert de parts sociales déroge à la loi, un renvoi aux statuts pour les détails;
-- j. le cas échéant, le fait que l’augmentation a été réalisée par conversion de fonds propres dont la société peut librement disposer.
+- j.[^142] le cas échéant, le fait que l’augmentation a été réalisée par conversion de fonds propres librement disponibles.
 
-<sup>2</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers lors d’une augmentation de capital, l’art. 45, al. 2 et 3, s’applique par analogie.
+<sup>2</sup> En cas d’apport en nature, de compensation de créance ou d’avantages particuliers lors d’une augmentation de capital, l’art. 45, al. 2, s’applique par analogie.[^143]
 
 ### Section 3 Réduction du capital social
 
@@ -1370,72 +1265,17 @@ L’inscription au registre du commerce d’une augmentation du capital social m
 
 Sauf disposition contraire de la présente section, l’art. 55 s’applique par analogie à la réduction du capital social.
 
-###### Art. 78 Réduction du capital social en cas de bilan déficitaire
+###### Art. 78[^144] Réduction du capital social en cas de bilan déficitaire
 
-<sup>1</sup>
+<sup>1</sup> La réquisition d’inscription au registre du commerce d’une réduction du capital social destinée à supprimer complètement ou partiellement un excédent passif constaté au bilan est accompagnée des pièces justificatives mentionnées à l’art. 56, al. 1.
 
-La réquisition d’inscription au registre du commerce d’une réduction du capital social destinée à supprimer un excédent passif constaté au bilan est accompagnée des pièces justificatives suivantes:
+<sup>2</sup> Le contenu de l’inscription est régi par l’art. 56, al. 3, qui s’applique par analogie.
 
-- a.
-  l’acte authentique relatif à la décision de l’assemblée des associés concernant:
-  - 1. la constatation du résultat du rapport de révision,
-  - 2. la façon dont sera effectuée la réduction du capital social,
-  - 3. l’adaptation des statuts;
-- b. les statuts modifiés;
-- c. le rapport de révision d’une entreprise de révision soumise à la surveillance de l’État ou d’un expert-réviseur agréé.
+###### Art. 79[^145] Réduction et augmentation simultanée du capital social
 
-<sup>2</sup>
+<sup>1</sup> Lorsque le capital social est réduit et simultanément augmenté à nouveau à concurrence d’un montant au moins équivalent, la réquisition d’inscription au registre du commerce est accompagnée des pièces justificatives mentionnées à l’art. 57, al. 1.
 
-Le rapport de révision doit constater que:
-
-- a. les créances sont encore entièrement couvertes après la réduction du capital;
-- b. le montant de la réduction du capital social n’est pas supérieur à l’excédent passif résultant de pertes;
-- c. les associés se sont entièrement acquittés de leur obligation statutaire d’effectuer des versements supplémentaires.
-
-<sup>3</sup>
-
-L’inscription au registre du commerce mentionne:
-
-- a. le fait que le capital social est réduit par suite de pertes;
-- b. la date de modification des statuts;
-- c. le fait que la réduction du capital a lieu par réduction de la valeur nominale des parts sociales ou bien par destruction de parts sociales;
-- d. le montant de la réduction du capital social;
-- e. le montant du capital social après sa réduction;
-- f. le nombre et la valeur nominale des parts sociales après la réduction;
-- g. les modifications parmi les associés.
-
-###### Art. 79 Réduction et augmentation simultanée du capital social le portant à un montant au moins équivalent au montant antérieur
-
-<sup>1</sup>
-
-Lorsque la réduction du capital social est décidée simultanément avec une augmentation du capital social le portant à un montant au moins équivalent au montant antérieur, la réquisition d’inscription au registre du commerce est accompagnée des pièces justificatives suivantes:
-
-- a. l’acte authentique relatif à la décision de l’assemblée des associés;
-- b. les pièces justificatives requises pour une augmentation du capital;
-- c. le cas échéant, les statuts modifiés.
-
-<sup>2</sup> Lorsque les statuts prévoient des versements supplémentaires, le rapport de révision doit attester que les associés les ont pleinement opérés.
-
-<sup>3</sup>
-
-L’inscription au registre du commerce mentionne:
-
-- a. le fait que le capital social est réduit et augmenté simultanément;
-- b. le montant de la réduction du capital social;
-- c. le fait que la réduction du capital social a lieu par réduction de la valeur nominale des parts sociales ou bien par destruction de parts sociales;
-- d. le nouveau montant du capital social, s’il est supérieur au montant antérieur;
-- e. le nombre et la valeur nominale des parts sociales après l’augmentation du capital
-- f. les modifications parmi les associés;
-- g. le cas échéant, les parts sociales à droit de vote privilégié;
-- h. s’il y a des parts sociales privilégiées, les droits de priorité qui leur sont attachés;
-- i. en cas d’obligation d’effectuer des versements supplémentaires, un renvoi aux statuts pour les détails;
-- j. en cas d’obligation statutaire de fournir des prestations accessoires y compris les droits de préférence, de préemption et d’emption, un renvoi aux statuts pour les détails;
-- k. si la règlementation des exigences relatives à l’approbation du transfert de parts sociales déroge à la loi, un renvoi aux statuts pour les détails;
-- l. la nouvelle date des statuts, s’ils ont été modifiés.
-
-<sup>4</sup> Lorsque le capital social est réduit à zéro puis augmenté à nouveau en vue d’un assainissement, la destruction des parts sociales émises et les éventuelles modifications parmi les associés doivent être inscrites au registre du commerce.
-
-<sup>5</sup> En cas d’apport en nature, de reprise de biens, de compensation de créance ou d’avantages particuliers, l’art. 45, al. 2 et 3, s’applique par analogie. Si l’augmentation simultanée du capital social a lieu par conversion de fonds propres dont la société peut disposer librement, les art. 74, al. 3, et 76, al. 1, let. j, s’appliquent.
+<sup>2</sup> Le contenu de l’inscription est régi par l’art. 57, al. 2, qui s’applique par analogie.
 
 ###### Art. 80 Réduction et augmentation simultanée du capital social le portant à un niveau inférieur au montant antérieur
 
@@ -1460,11 +1300,11 @@ La réquisition est accompagnée:
 
 <sup>3</sup> L’acquéreur ne peut être inscrit au registre du commerce que s’il est établi sans discontinuité que la part sociale a été transférée de l’associé inscrit à l’acquéreur.
 
-### Section 5 Révision, organe de révision, dissolution et radiation
+### Section 5[^146] <br>Monnaie du capital social, révision, organe de révision, <br>dissolution et radiation
 
 ###### Art. 83
 
-La révision, l’organe de révision, la dissolution, la révocation de la dissolution et la radiation de la société à responsabilité limitée sont régies par les dispositions relatives à la société anonyme, qui s’appliquent par analogie.
+La monnaie dans laquelle le capital social est fixé, la révision, l’organe de révision, la dissolution, la révocation de la dissolution et la radiation de la société à responsabilité limitée sont régis par les dispositions relatives à la société anonyme, qui s’appliquent par analogie.
 
 ## Chapitre 6 Société coopérative
 
@@ -1474,39 +1314,39 @@ La révision, l’organe de révision, la dissolution, la révocation de la diss
 
 La réquisition d’inscription au registre du commerce de la constitution d’une société coopérative est accompagnée des pièces justificatives suivantes:
 
-- a. le procès-verbal de l’assemblée constitutive;
-- b. les statuts signés par un administrateur;
+- a.[^147] l’acte authentique relatif à la constitution de la société;
+- b.[^148] les statuts;
 - c. une preuve que les membres de l’administration ont accepté leur nomination;
 - d. le cas échéant, une preuve que l’organe de révision prévu par la loi a accepté sa nomination;
 - e. en cas de désignation d’autres personnes habilitées à représenter la société, la décision de l’assemblée constitutive ou de l’administration;
 - f. dans le cas prévu à l’art. 117, al. 3, la déclaration du domiciliataire en vertu de laquelle il octroie un domicile à la société coopérative au lieu de son siège;
-- g.[^94] ...
+- g.[^149] …
 - h. lorsque les statuts prévoient une responsabilité personnelle ou une obligation d’effectuer des versements supplémentaires, la liste des associés signée par un administrateur.
 
-<sup>2</sup> Les indications qui sont déjà contenues dans le procès-verbal de l’assemblée constitutive ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
+<sup>2</sup> Les indications qui sont déjà contenues dans l’acte authentique relatif à la constitution de la société ne doivent pas faire l’objet d’une pièce justificative supplémentaire.[^150]
 
 <sup>3</sup>
 
-En cas d’apport en nature ou de reprise de biens, les pièces justificatives suivantes doivent également être produites:
+En cas d’apport en nature, les pièces justificatives suivantes doivent également être produites:[^151]
 
 - a. le contrat d’apport en nature avec les annexes requises;
-- b. s’il est déjà disponible, le contrat de reprise de biens avec les annexes requises;
+- b.[^152] …
 - c. le rapport de fondation signé par l’ensemble des fondateurs.
 
-###### Art. 85 Procès-verbal de l’assemblée constitutive
+###### Art. 85 Acte constitutif[^153]
 
-Le procès-verbal de l’assemblée constitutive doit contenir les indications suivantes:
+L’acte authentique relatif à la constitution de la société coopérative doit contenir les indications suivantes:[^154]
 
 - a. les indications personnelles relatives aux fondateurs et à leurs représentants;
 - b. la déclaration des fondateurs en vertu de laquelle ils fondent une société coopérative;
 - c. la constatation des fondateurs que le texte des statuts a été arrêté;
-- d. le cas échéant, le fait que le rapport écrit des fondateurs concernant les apports en nature et les biens à reprendre a été transmis à l’assemblée et que cette dernière en a discuté;
+- d.[^155] le cas échéant, le fait que le rapport écrit des fondateurs concernant les apports en nature a été transmis à l’assemblée et que cette dernière en a discuté;
 - e. la nomination des administrateurs et les indications personnelles les concernant;
 - f. la nomination de l’organe de révision ou la mention que la société renonce à une révision;
 - g. la signature des fondateurs;
-- h.[^95] la constatation des fondateurs qu’il n’existe pas d’autres apports en nature, reprises de biens, reprises de biens envisagées, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
+- [tab] h.[^156] la confirmation, par les fondateurs, qu’il n’existe pas d’autres apports en nature, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
 
-###### Art. 86[^96]
+###### Art. 86[^157]
 
 ###### Art. 87 Contenu de l’inscription
 
@@ -1529,9 +1369,9 @@ L’inscription au registre du commerce d’une société coopérative mentionne
 - m. le cas échéant, le fait que la société coopérative ne procède ni à un contrôle ordinaire, ni à un contrôle restreint et la date de la déclaration de l’administration prévue par l’art. 62, al. 2;
 - n. lorsque la société coopérative procède à un contrôle ordinaire ou à un contrôle restreint, l’organe de révision;
 - o. l’organe de publication légal et, le cas échéant, les autres organes de publication;
-- p. la forme des communications de l’administration aux associés prévue dans les statuts.
+- p.[^158] la forme des communications de la société aux associés prévue dans les statuts.
 
-<sup>2</sup> En cas d’apport en nature ou de reprise de biens, l’art. 45, al. 2, let. a et b, et 3, s’applique par analogie.
+<sup>2</sup> En cas d’apport en nature, l’art. 45, al. 2, let. a, s’applique par analogie.[^159]
 
 ###### Art. 88 Liste des associés
 
@@ -1547,7 +1387,25 @@ La révision, l’organe de révision, la dissolution, la révocation de la diss
 
 ## Chapitre 7 Association
 
-###### Art. 90 Réquisition et pièces justificatives
+###### Art. 90[^160] Obligation d’inscription au registre du commerce
+
+<sup>1</sup>
+
+Conformément à l’art. 61, al. 2, CC[^161], est tenue de s’inscrire au registre du commerce toute association qui:
+
+- a. pour atteindre son but, exerce une industrie en la forme commerciale;
+- b. est soumise à l’obligation de faire réviser ses comptes, ou
+- c. à titre principal, collecte ou distribue directement ou indirectement des fonds à l’étranger à des fins caritatives, religieuses, culturelles, éducatives ou sociales et ne remplit pas les conditions d’exemption fixées à l’al. 2.
+
+<sup>2</sup>
+
+Les associations visées à l’al. 1, let. c, sont exemptées de l’obligation de s’inscrire au registre du commerce lorsque les conditions suivantes sont réunies:
+
+- a. durant les deux derniers exercices ni le montant annuel des fonds collectés ni celui des fonds distribués n’ont dépassé 100 000 francs;
+- b. les fonds sont distribués par un intermédiaire financier au sens de la loi du 10 octobre 1997 sur le blanchiment d’argent[^162];
+- c. au moins un représentant de l’association est domicilié en Suisse.
+
+###### Art. 90a[^163] Réquisition et pièces justificatives
 
 <sup>1</sup>
 
@@ -1566,7 +1424,9 @@ La réquisition d’inscription au registre du commerce d’une association est 
 
 <sup>2</sup> Les indications qui sont déjà contenues dans le procès-verbal de l’assemblée générale ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
 
-<sup>3</sup> Si l’association s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci est mentionné dans la réquisition.[^97]
+<sup>3</sup> Si l’association s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci est mentionné dans la réquisition.[^164]
+
+<sup>4</sup> Lorsqu’une association n’est pas soumise à l’obligation d’inscription au sens de l’art. 61, al. 2, CC[^165] et n’est pas représentée par une personne domiciliée en Suisse, elle produit à l’office du registre du commerce une déclaration signée par au moins un membre de la direction selon laquelle elle n’est pas soumise à l’obligation d’inscription au registre du commerce.[^166]
 
 ###### Art. 91 Condition particulière de l’inscription
 
@@ -1585,14 +1445,16 @@ L’inscription au registre du commerce d’une association mentionne:
 - g. son but;
 - h. ses ressources telles que les cotisations des membres, le rendement de la fortune de l’association ou de son activité et les dons;
 - i. en cas de responsabilité personnelle des membres ou d’obligation d’effectuer des versements supplémentaires, un renvoi aux statuts pour les détails;
-- j.[^98] ...
-- k. les membres de la direction;
-- l. les personnes habilitées à représenter l’association;
+- j.[^167] le cas échéant, le fait qu’elle n’est pas soumise à l’obligation d’inscription au sens de l’art. 61, al. 2, CC[^168] et qu’elle n’est pas représentée par une personne domiciliée en Suisse, avec indication de la date de la déclaration prévue à l’art. 90*a*, al. 4;
+- k.[^169] pour les associations visées à l’art. 90, al. 1, let. a et b, les membres de la direction et les personnes habilitées à représenter l’association; pour les autres associations, au moins un membre de la direction et au moins une personne autorisée à représenter l’association et ayant son domicile en Suisse;
+- l.[^170] …
 - m. lorsque l’association procède à un contrôle ordinaire ou à un contrôle restreint, l’organe de révision.
 
 ###### Art. 93 Dissolution, révocation de la dissolution et radiation
 
-La dissolution, la révocation de la dissolution et la radiation de l’association sont régies par les dispositions relatives à la société anonyme, qui s’appliquent par analogie.
+<sup>1</sup> La dissolution, la révocation de la dissolution et la radiation de l’association sont régies par les dispositions relatives à la société anonyme, qui s’appliquent par analogie.
+
+<sup>2</sup> Une association qui n’est pas soumise à l’obligation d’inscription peut en tout temps requérir sa radiation du registre du commerce. La réquisition de radiation doit être accompagnée de la décision de l’organe compétent et d’une déclaration de la direction signée par au moins un membre de la direction selon laquelle l’association n’est pas soumise à l’obligation d’inscription au registre du commerce. L’inscription de la radiation au registre du commerce mentionne le motif et le fait que l’association n’est pas soumise à l’obligation d’inscription, avec indication de la date de la déclaration prévue au présent alinéa.[^171]
 
 ## Chapitre 8 Fondation
 
@@ -1604,10 +1466,10 @@ La réquisition d’inscription au registre du commerce de la constitution d’u
 
 - a. l’acte de fondation ou un extrait attesté conforme de la disposition pour cause de mort;
 - b. une preuve de la nomination des membres de l’organe suprême de la fondation et des personnes habilitées à la représenter;
-- c.[^99] le cas échéant, le procès-verbal de l’organe suprême de la fondation quant à la désignation de l’organe de révision, ou la dispense octroyée par l’autorité de surveillance à cet égard;
+- c.[^172] le cas échéant, le procès-verbal de l’organe suprême de la fondation quant à la désignation de l’organe de révision, ou la dispense octroyée par l’autorité de surveillance à cet égard;
 - d. la déclaration des membres de l’organe suprême et, le cas échéant, de l’organe de révision en vertu de laquelle ils acceptent leur nomination;
 - e. dans le cas prévu à l’art. 117, al. 3, la déclaration du domiciliataire en vertu de laquelle il octroie un domicile à la fondation au lieu de son siège;
-- f.[^100] si la fondation sert à la prévoyance professionnelle: la décision de prise en charge de la surveillance émise par l’autorité de surveillance.
+- f.[^173] si la fondation sert à la prévoyance professionnelle: la décision de prise en charge de la surveillance émise par l’autorité de surveillance.
 
 <sup>2</sup> Les indications qui sont déjà contenues dans l’acte de fondation ou dans la disposition pour cause de mort ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
 
@@ -1621,23 +1483,23 @@ L’inscription au registre du commerce d’une fondation mentionne:
 - b. son nom et son numéro d’identification des entreprises;
 - c. son siège et son domicile;
 - d. sa forme juridique;
-- e.[^101]
+- e.[^174]
   l’une des dates ci-après :
   - 1. la date de l’acte de fondation,
   - 2. la date de la disposition pour cause de mort,
   - 3. pour les fondations ecclésiastiques dont la constitution ne peut plus être établie par une pièce justificative: la date de constitution qui figure sur le procès-verbal ou l’extrait de procès-verbal mentionné à l’art. 181*a*;
 - f. le but de la fondation;
 - g. en cas de réserve de modification du but par le fondateur, un renvoi à l’acte de fondation pour les détails;
-- h.[^102] ...
+- h.[^175] …
 - i. tous les membres de l’organe suprême;
 - j. les personnes habilitées à représenter la fondation;
-- k.[^103] lorsque la fondation est soumise à une surveillance, l’autorité de surveillance de la fondation, dès le début de la surveillance;
-- l.[^104] le cas échéant, le fait que la fondation ne procède ni à un contrôle ordinaire, ni à un contrôle restreint et la date d’une éventuelle dispense octroyée par l’autorité de surveillance;
+- k.[^176] lorsque la fondation est soumise à une surveillance, l’autorité de surveillance de la fondation, dès le début de la surveillance;
+- l.[^177] le cas échéant, le fait que la fondation ne procède ni à un contrôle ordinaire, ni à un contrôle restreint et la date d’une éventuelle dispense octroyée par l’autorité de surveillance;
 - m. lorsque la fondation procède à un contrôle ordinaire ou à un contrôle restreint, l’organe de révision;
-- n.[^105] si la fondation sert à la prévoyance professionnelle: l’autorité de surveillance prévue par l’art. 61 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^106];
-- o.[^107] le cas échéant, le fait qu’il s’agit d’une fondation ecclésiastique ou d’une fondation de famille.
+- n.[^178] si la fondation sert à la prévoyance professionnelle: l’autorité de surveillance prévue par l’art. 61 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^179];
+- o.[^180] le cas échéant, le fait qu’il s’agit d’une fondation ecclésiastique ou d’une fondation de famille.
 
-<sup>2</sup> ...[^108]
+<sup>2</sup> …[^181]
 
 ###### Art. 96 Échange d’informations entre l’office du registre du commerce et l’autorité de surveillance de la fondation
 
@@ -1684,8 +1546,8 @@ L’inscription au registre du commerce d’une société en commandite de place
 - i. lorsque la commandite revêt en tout ou en partie la forme d’un apport en nature, l’objet de cet apport et sa valeur;
 - j. la raison de commerce, le siège et le numéro d’identification des associés indéfiniment responsables, ainsi que les personnes physiques qui agissent en leur nom;
 - k. les personnes habilitées à représenter la société;
-- l.[^109] le fait que l’audit a lieu selon les dispositions de la LPCC[^110];
-- m.[^111] la société d’audit agréée.
+- l.[^182] le fait que l’audit a lieu selon les dispositions de la LPCC[^183];
+- m.[^184] la société d’audit agréée.
 
 ###### Art. 100 Dissolution et radiation
 
@@ -1711,8 +1573,8 @@ L’inscription au registre du commerce d’une société d’investissement à 
 - j. si les actions sont soumises à des restrictions de transmissibilité, un renvoi aux statuts pour les détails;
 - k. les membres du conseil d’administration;
 - l. les personnes habilitées à représenter la société;
-- m.[^112] le fait que l’audit a lieu selon les dispositions de la LPCC;
-- n.[^113] la société d’audit agréée;
+- m.[^185] le fait que l’audit a lieu selon les dispositions de la LPCC;
+- n.[^186] la société d’audit agréée;
 - o. l’organe de publication légal et, le cas échéant, les autres organes de publication;
 - p. la forme des communications du conseil d’administration aux actionnaires prévue dans les statuts.
 
@@ -1729,10 +1591,10 @@ La réquisition d’inscription au registre du commerce de la fondation d’une 
 - a. l’acte constitutif en la forme authentique;
 - b. les statuts;
 - c. une preuve que les membres du conseil d’administration ont accepté leur nomination;
-- d.[^114] une preuve que la société d’audit prévue par la loi a accepté sa nomination;
+- d.[^187] une preuve que la société d’audit prévue par la loi a accepté sa nomination;
 - e. le procès-verbal de la séance constitutive du conseil d’administration mentionnant la nomination du président et l’attribution des pouvoirs de représentation;
 - f. dans le cas prévu à l’art. 117, al. 3, la déclaration du domiciliataire en vertu de laquelle il octroie un domicile à la société au lieu de son siège;
-- g.[^115] si la société a des actions au porteur, une preuve que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^116].
+- g.[^188] …
 
 <sup>2</sup> Les indications qui sont déjà contenues dans l’acte constitutif ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
 
@@ -1744,7 +1606,7 @@ L’acte constitutif en la forme authentique doit contenir les indications suiva
 - b. la déclaration des fondateurs en vertu de laquelle ils fondent une société d’investissement à capital variable;
 - c. la constatation des fondateurs que le texte des statuts a été arrêté;
 - d. la nomination des membres du conseil d’administration et les indications personnelles les concernant;
-- e.[^117] le fait que la société d’audit a été nommée et les indications personnelles la concernant;
+- e.[^189] le fait que la société d’audit a été nommée et les indications personnelles la concernant;
 - f. la mention de chacune des pièces justificatives et l’attestation de l’officier public qu’elles lui ont été soumises ainsi qu’aux fondateurs;
 - g. la signature des fondateurs.
 
@@ -1764,11 +1626,11 @@ L’inscription au registre du commerce d’une société d’investissement à 
 - j. s’il y a plusieurs catégories d’actions des investisseurs, les droits qui leur sont attachés et un renvoi aux statuts pour les détails;
 - k. les membres du conseil d’administration;
 - l. les personnes habilitées à représenter la société;
-- m.[^118] le fait que l’audit a lieu selon les dispositions de la LPCC;
-- n.[^119] la société d’audit agréée;
+- m.[^190] le fait que l’audit a lieu selon les dispositions de la LPCC;
+- n.[^191] la société d’audit agréée;
 - o. l’organe de publication légal et, le cas échéant, les autres organes de publication;
-- p. la forme des communications du conseil d’administration aux actionnaires prévue dans les statuts;
-- q.[^120] si la société a des actions au porteur, le fait que la société a des titres de participation cotés en bourse ou que toutes les actions au porteur sont émises sous forme de titres intermédiés au sens de la LTI[^121].
+- p.[^192] la forme des communications de la société aux actionnaires prévue dans les statuts;
+- q.[^193] …
 
 ###### Art. 105 Dissolution et radiation
 
@@ -1790,7 +1652,7 @@ La réquisition d’inscription au registre du commerce d’un institut de droit
 
 <sup>2</sup> Les indications qui sont déjà contenues dans d’autres documents ne doivent pas faire l’objet d’une pièce justificative supplémentaire.
 
-<sup>3</sup> Si l’institut de droit public s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci est mentionné dans la réquisition.[^122]
+<sup>3</sup> Si l’institut de droit public s’est déjà vu attribuer un numéro d’identification des entreprises, celui-ci est mentionné dans la réquisition.[^194]
 
 ###### Art. 107 Contenu de l’inscription
 
@@ -1897,21 +1759,21 @@ L’inscription au registre du commerce d’une succursale d’une entité jurid
 
 # Titre 4 Dispositions concernant l’inscription applicables à toutes les formes juridiques
 
-## Chapitre 1 Numéro d’identification des entreprises, forme juridique, siège, but, indications personnelles et référence à l’inscription précédente[^123]
+## Chapitre 1 Numéro d’identification des entreprises, forme juridique, siège, but, indications personnelles et référence à l’inscription précédente[^195]
 
 ###### Art. 116 Numéro d’identification des entreprises
 
-<sup>1</sup> Si une entité juridique n’a pas de numéro d’identification des entreprises, un tel numéro lui est attribué au plus tard lors de son inscription au registre journalier.[^124]
+<sup>1</sup> Si une entité juridique n’a pas de numéro d’identification des entreprises, un tel numéro lui est attribué au plus tard lors de son inscription au registre journalier.[^196]
 
 <sup>2</sup> Le numéro d’identification des entreprises permet d’identifier les entités juridiques de manière durable. Il est inaltérable.
 
 <sup>3</sup>
 
-Le numéro d’identification des entreprises d’une entité juridique radiée ne peut pas être attribué à nouveau. Le numéro d’identification des entreprises est toutefois attribué à nouveau lorsque:[^125]
+Le numéro d’identification des entreprises d’une entité juridique radiée ne peut pas être attribué à nouveau. Le numéro d’identification des entreprises est toutefois attribué à nouveau lorsque:[^197]
 
-- a.[^126] un tribunal ordonne la réinscription au registre du commerce d’une entité juridique radiée;
+- a.[^198] un tribunal ordonne la réinscription au registre du commerce d’une entité juridique radiée;
 - b. le titulaire d’une entreprise individuelle radiée requiert à nouveau son inscription au registre du commerce;
-- c.[^127] une entreprise individuelle radiée est tenue de s’inscrire au registre du commerce dans le cadre d’une procédure d’office.[^128]
+- c.[^199] une entreprise individuelle radiée est tenue de s’inscrire au registre du commerce dans le cadre d’une procédure d’office.[^200]
 
 <sup>4</sup> En cas de fusion par absorption, l’entité juridique reprenante conserve son numéro d’identification des entreprises. En cas de fusion par combinaison, un nouveau numéro d’identification des entreprises est attribué à l’entité juridique nouvellement constituée.
 
@@ -1919,15 +1781,15 @@ Le numéro d’identification des entreprises d’une entité juridique radiée 
 
 <sup>6</sup> En cas de continuation des affaires d’une société en nom collectif ou en commandite sous la forme d’une entreprise individuelle, au sens de l’art. 579 CO, le numéro d’identification des entreprises demeure inchangé.
 
-###### Art. 116a[^129] Désignation de la forme juridique dans la raison de commerce
+###### Art. 116a[^201] Désignation de la forme juridique dans la raison de commerce
 
 <sup>1</sup> La forme juridique doit être indiquée dans la raison de commerce d’une société commerciale ou d’une société coopérative (art. 950 CO) au moyen de la désignation adéquate ou de son abréviation dans une langue nationale.
 
 <sup>2</sup> Les désignations et abréviations figurent dans l’annexe 2.
 
-<sup>3</sup> Pour les formes juridiques selon la loi du 23 juin 2006 sur les placements collectifs[^130], les désignations et abréviations prévues dans cette loi doivent être utilisées.
+<sup>3</sup> Pour les formes juridiques selon la loi du 23 juin 2006 sur les placements collectifs[^202], les désignations et abréviations prévues dans cette loi doivent être utilisées.
 
-###### Art. 117[^131] Siège, domicile et autres adresses
+###### Art. 117[^203] Siège, domicile et autres adresses
 
 <sup>1</sup> Est indiqué comme siège le nom de la commune politique.
 
@@ -1943,9 +1805,9 @@ Le numéro d’identification des entreprises d’une entité juridique radiée 
 
 <sup>1</sup> L’entité juridique doit formuler son but de telle manière que son domaine d’activité soit clairement reconnaissable par les tiers.
 
-<sup>2</sup> L’office du registre du commerce reprend la formulation du but de l’entité juridique telle qu’elle figure dans les statuts ou dans l’acte de fondation.[^132]
+<sup>2</sup> L’office du registre du commerce reprend la formulation du but de l’entité juridique telle qu’elle figure dans les statuts ou dans l’acte de fondation.[^204]
 
-###### Art. 119[^133] Indications personnelles
+###### Art. 119[^205] Indications personnelles
 
 <sup>1</sup>
 
@@ -1985,17 +1847,17 @@ Lorsqu’une entité juridique est inscrite auprès d’une autre entité juridi
 
 ###### Art. 120 Organes de direction ou d’administration
 
-Les entreprises individuelles, les personnes morales, les sociétés commerciales et les instituts de droit public ne peuvent pas être inscrits au registre du commerce en tant que membre d’un organe de direction ou d’administration ou en tant que personne habilitée à représenter l’entité juridique. L’art. 98 LPCC[^134] et l’inscription de liquidateurs, de réviseurs, d’administrateurs de la faillite et de commissaires demeurent réservés.
+Les entreprises individuelles, les personnes morales, les sociétés commerciales et les instituts de droit public ne peuvent pas être inscrits au registre du commerce en tant que membre d’un organe de direction ou d’administration ou en tant que personne habilitée à représenter l’entité juridique. L’art. 98 LPCC[^206] et l’inscription de liquidateurs, de réviseurs, d’administrateurs de la faillite et de commissaires demeurent réservés.
 
 ###### Art. 121 Organe de révision
 
 Lorsqu’une inscription mentionne un organe de révision, elle ne précise pas s’il s’agit d’une entreprise de révision soumise à la surveillance de l’État, d’un expert-réviseur agréé ou d’un réviseur agréé.
 
-###### Art. 122[^135] Référence à l’inscription précédente
+###### Art. 122[^207] Référence à l’inscription précédente
 
 Chaque inscription au registre journalier contient la référence à la publication dans la Feuille officielle suisse du commerce de la dernière inscription concernant l’entité juridique, avec la mention:
 
-- a.[^136] de la date et du numéro de l’édition;
+- a.[^208] de la date et du numéro de l’édition;
 - b. le numéro d’annonce de la publication électronique.
 
 ## Chapitre 2 Transfert de siège
@@ -2010,13 +1872,13 @@ Chaque inscription au registre journalier contient la référence à la publicat
 
 La réquisition est accompagnée des pièces justificatives suivantes:
 
-- a.[^137] ...
+- a.[^209] …
 - b. pour les personnes morales, la décision concernant la modification des statuts et un exemplaire attesté conforme des nouveaux statuts, si ceux-ci doivent être modifiés;
 - c. les signatures légalisées des personnes requérant l’inscription.
 
-<sup>3</sup> L’office du registre du commerce du nouveau siège est compétent pour la décision sur l’inscription du transfert de siège. Il informe l’office du registre du commerce de l’ancien siège qu’il va procéder à l’inscription et lui demande de procéder à la radiation de l’inscription antérieure.[^138]
+<sup>3</sup> L’office du registre du commerce du nouveau siège est compétent pour la décision sur l’inscription du transfert de siège. Il informe l’office du registre du commerce de l’ancien siège qu’il va procéder à l’inscription et lui demande de procéder à la radiation de l’inscription antérieure.[^210]
 
-<sup>4</sup> L’office du registre du commerce de l’ancien siège transmet à l’office du registre du commerce du nouveau siège les données électroniques contenues dans le registre principal en vue de l’inscription au nouveau siège. Ces données sont reprises, sans autre examen, dans le registre principal, mais elles ne sont ni inscrites au registre journalier, ni publiées dans la Feuille officielle suisse du commerce.[^139]
+<sup>4</sup> L’office du registre du commerce de l’ancien siège transmet à l’office du registre du commerce du nouveau siège les données électroniques contenues dans le registre principal en vue de l’inscription au nouveau siège. Ces données sont reprises, sans autre examen, dans le registre principal, mais elles ne sont ni inscrites au registre journalier, ni publiées dans la Feuille officielle suisse du commerce.[^211]
 
 <sup>5</sup>
 
@@ -2047,20 +1909,20 @@ L’inscription à l’ancien siège mentionne:
 
 <sup>1</sup> L’office du registre du commerce de l’ancien siège transmet à l’office du registre du commerce du nouveau siège l’ensemble des pièces justificatives liées aux inscriptions auxquelles il a procédé.
 
-<sup>2</sup> En cas de transmission électronique, la confidentialité doit être garantie.[^140]
+<sup>2</sup> En cas de transmission électronique, la confidentialité doit être garantie.[^212]
 
 ### Section 2 Transfert en Suisse du siège d’une entité juridique étrangère
 
 ###### Art. 126
 
-<sup>1</sup> Lorsqu’une entité juridique étrangère transfère son siège en Suisse selon les dispositions de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)[^141], son inscription au registre du commerce est régie par les dispositions concernant les nouvelles inscriptions.
+<sup>1</sup> Lorsqu’une entité juridique étrangère transfère son siège en Suisse selon les dispositions de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)[^213], son inscription au registre du commerce est régie par les dispositions concernant les nouvelles inscriptions.
 
 <sup>2</sup>
 
 En plus des pièces justificatives requises pour l’inscription de toute nouvelle entité juridique, le requérant doit produire les pièces justificatives suivantes:
 
 - a. un document attestant l’existence légale à l’étranger de l’entité juridique;
-- b.[^142] la preuve que le transfert de siège transfrontalier est admis au regard du droit étranger ou une autorisation du Département fédéral de justice et police au sens de l’al. 4;
+- b.[^214] la preuve que le transfert de siège transfrontalier est admis au regard du droit étranger ou une autorisation du Département fédéral de justice et police au sens de l’al. 4;
 - c. la preuve que l’entité juridique peut s’adapter à une forme juridique du droit suisse;
 - d. la preuve que l’entité juridique a transféré son centre d’affaires en Suisse;
 - e. s’il s’agit d’une société de capitaux, le rapport d’un expert-réviseur agréé attestant que le capital de la société est couvert conformément au droit suisse.
@@ -2081,12 +1943,12 @@ En plus des faits inscrits lors de la fondation de toute nouvelle entité juridi
 
 <sup>1</sup>
 
-Lorsqu’une entité juridique suisse transfère son siège à l’étranger selon les dispositions de la LDIP[^143], le requérant doit produire, en plus des pièces justificatives requises pour la radiation de l’entité juridique, les pièces justificatives suivantes:
+Lorsqu’une entité juridique suisse transfère son siège à l’étranger selon les dispositions de la LDIP[^215], le requérant doit produire, en plus des pièces justificatives requises pour la radiation de l’entité juridique, les pièces justificatives suivantes:
 
 - a. une preuve que l’entité juridique continue d’exister à l’étranger;
 - b. le rapport d’un expert-réviseur agréé attestant que les créanciers ont obtenu des garanties ou ont été désintéressés conformément à l’art. 46 LFus ou qu’ils consentent à la radiation;
-- c.[^144] la décision de l’organe compétent par laquelle l’entité juridique se soumet au droit étranger conformément aux dispositions de la LDIP;
-- d.[^145] le cas échéant, une autorisation selon la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des personnes à l’étranger[^146].
+- c.[^216] la décision de l’organe compétent par laquelle l’entité juridique se soumet au droit étranger conformément aux dispositions de la LDIP;
+- d.[^217] le cas échéant, une autorisation selon la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des personnes à l’étranger[^218].
 
 <sup>2</sup> Lorsque l’inscription du transfert à l’étranger du siège d’une entité juridique suisse est requise, l’office du registre du commerce le communique aux autorités fiscales de la Confédération et du canton. Il ne radie l’entité juridique qu’après avoir obtenu leur approbation.
 
@@ -2106,7 +1968,7 @@ L’inscription au registre du commerce du transfert du siège de l’entité ju
 
 ###### Art. 128 Moment de la réquisition
 
-L’inscription d’une fusion, d’une scission, d’une transformation ou d’un transfert de patrimoine ne peut être requise qu’une fois obtenues les approbations d’autres autorités prescrites par la loi. C’est notamment le cas lorsque la restructuration remplit les conditions d’une concentration soumise à l’obligation de notifier selon l’art. 9 de la loi du 6 octobre 1995 sur les cartels[^147] ou nécessite l’agrément de l’autorité de surveillance conformément aux art. 3 et 5 de la loi du 17 décembre 2004 sur la surveillance des assurances[^148].
+L’inscription d’une fusion, d’une scission, d’une transformation ou d’un transfert de patrimoine ne peut être requise qu’une fois obtenues les approbations d’autres autorités prescrites par la loi. C’est notamment le cas lorsque la restructuration remplit les conditions d’une concentration soumise à l’obligation de notifier selon l’art. 9 de la loi du 6 octobre 1995 sur les cartels[^219] ou nécessite l’agrément de l’autorité de surveillance conformément aux art. 3 et 5 de la loi du 17 décembre 2004 sur la surveillance des assurances[^220].
 
 ###### Art. 129 Moment de l’inscription
 
@@ -2114,7 +1976,7 @@ L’inscription d’une fusion, d’une scission, d’une transformation ou d’
 
 <sup>2</sup> Si les entités juridiques participant à la restructuration ne relèvent pas du même arrondissement de registre, les offices du registre du commerce doivent coordonner leurs inscriptions.
 
-<sup>3</sup> Le présent article s’applique également à l’inscription d’un apport en nature ou d’une reprise de biens opéré par le moyen d’un transfert de patrimoine.
+<sup>3</sup> Le présent article s’applique également à l’inscription d’un apport en nature opéré par le moyen d’un transfert de patrimoine.[^221]
 
 ### Section 2 Fusion d’entités juridiques
 
@@ -2122,7 +1984,7 @@ L’inscription d’une fusion, d’une scission, d’une transformation ou d’
 
 <sup>1</sup> Chaque entité juridique participant à la fusion doit requérir elle-même l’inscription au registre du commerce des faits la concernant (art. 21, al. 1, LFus), dans une langue officielle de l’office du registre du commerce concerné.
 
-<sup>2</sup> Si les entités juridiques participant à la fusion ne relèvent pas toutes du même arrondissement de registre, l’office du registre du commerce de l’entité juridique reprenante est compétent pour la décision sur l’inscription de la fusion. Il informe les offices du registre du commerce du siège des entités juridiques transférantes qu’il va procéder à l’inscription et leur demande de procéder à la radiation des inscriptions antérieures sans nouvel examen.[^149]
+<sup>2</sup> Si les entités juridiques participant à la fusion ne relèvent pas toutes du même arrondissement de registre, l’office du registre du commerce de l’entité juridique reprenante est compétent pour la décision sur l’inscription de la fusion. Il informe les offices du registre du commerce du siège des entités juridiques transférantes qu’il va procéder à l’inscription et leur demande de procéder à la radiation des inscriptions antérieures sans nouvel examen. Il leur transmet, à leur demande, des copies de la réquisition d’inscription et des pièces justificatives.[^222]
 
 <sup>3</sup> Après la radiation des entités juridiques transférantes, les pièces justificatives et les données électroniques liées à leurs inscriptions sont transmises à l’office du registre du commerce du siège de l’entité juridique reprenante et mises au dossier de cette dernière.
 
@@ -2133,7 +1995,7 @@ L’inscription d’une fusion, d’une scission, d’une transformation ou d’
 Les entités juridiques participant à la fusion doivent joindre les pièces justificatives suivantes à la réquisition d’inscription au registre du commerce de la fusion:
 
 - a. le contrat de fusion (art. 12 et 13 LFus);
-- b. les bilans de fusion des entités juridiques transférantes et, le cas échéant, leurs bilans intermédiaires (art. 11 LFus);
+- b.[^223] les bilans de fusion des entités juridiques transférantes ou, le cas échéant, les bilans de leurs comptes intermédiaires (art. 11 LFus);
 - c. les décisions de fusion des entités juridiques participant à la fusion, si nécessaire en la forme authentique (art. 18 et 20 LFus);
 - d. les rapports de révision des entités juridiques participant à la fusion (art. 15 LFus);
 - e. en cas de fusion par absorption, si nécessaire, les pièces justificatives requises pour une augmentation de capital (art. 9 et 21, al. 2, LFus);
@@ -2152,7 +2014,7 @@ Les entités juridiques participant à la fusion doivent joindre les pièces jus
 L’inscription au registre du commerce sous la rubrique de l’entité juridique reprenante mentionne:
 
 - a. la raison de commerce ou le nom, le siège et le numéro d’identification des entreprises des entités juridiques qui fusionnent;
-- b. la date du contrat de fusion, du bilan de fusion et, le cas échéant, du bilan intermédiaire;
+- b.[^224] la date du contrat de fusion et des bilans de fusion des entités juridiques transférantes;
 - c. la valeur totale des actifs et des passifs transférés;
 - d. le cas échéant, les parts sociales ou les droits de sociétariat attribués aux associés de l’entité juridique transférante ainsi que l’éventuelle soulte (art. 7 LFus);
 - e. le cas échéant, le dédommagement (art. 8 LFus);
@@ -2173,7 +2035,7 @@ L’inscription au registre du commerce sous la rubrique de l’entité juridiqu
 
 <sup>1</sup> Chaque société participant à la scission doit requérir elle-même l’inscription au registre du commerce des faits la concernant (art. 51, al. 1, LFus), dans une langue officielle de l’office du registre du commerce concerné.
 
-<sup>2</sup> Si les sociétés participant à la scission ne relèvent pas toutes du même arrondissement de registre, l’office du registre du commerce de la société transférante est compétent pour la décision sur l’inscription de la scission. Il informe les offices du registre du commerce du siège des entités juridiques transférantes qu’il va procéder à l’inscription et leur demande de procéder aux inscriptions correspondantes sans nouvel examen.[^150]
+<sup>2</sup> Si les sociétés participant à la scission ne relèvent pas toutes du même arrondissement de registre, l’office du registre du commerce de la société transférante est compétent pour la décision sur l’inscription de la scission. Il informe les offices du registre du commerce du siège des entités juridiques transférantes qu’il va procéder à l’inscription et leur demande de procéder aux inscriptions correspondantes sans nouvel examen. Il leur transmet, à leur demande, des copies de la réquisition d’inscription et des pièces justificatives.[^225]
 
 ###### Art. 134 Pièces justificatives
 
@@ -2227,7 +2089,7 @@ En cas de séparation, l’inscription au registre du commerce sous la rubrique 
 La réquisition d’inscription au registre du commerce d’une transformation (art. 66 LFus) est accompagnée des pièces justificatives suivantes:
 
 - a. le projet de transformation (art. 59 et 60 LFus);
-- b. le bilan de transformation et, le cas échéant, le bilan intermédiaire (art. 58 LFus);
+- b.[^226] le bilan de transformation ou, le cas échéant, les bilans de leurs comptes intermédiaires (art. 58 LFus);
 - c. la décision de transformation en la forme authentique (art. 64 et 65 LFus);
 - d. le rapport de révision (art. 62 LFus);
 - e. le cas échéant, les pièces justificatives requises pour la fondation de la société revêtant la nouvelle forme juridique (art. 57 LFus).
@@ -2240,7 +2102,7 @@ L’inscription au registre du commerce de la transformation mentionne:
 
 - a. la raison de commerce ou le nom de la société ainsi que sa forme juridique avant et après la transformation;
 - b. s’il s’agit d’une personne morale, la date des nouveaux statuts;
-- c. la date du projet de transformation, du bilan de transformation et, le cas échéant, du bilan intermédiaire;
+- c.[^227] la date du projet de transformation et du bilan de transformation;
 - d. la valeur totale des actifs et des passifs;
 - e. les parts sociales ou les droits de sociétariat attribués aux associés;
 - f. les autres indications requises pour la nouvelle forme juridique.
@@ -2273,7 +2135,7 @@ L’autorité de surveillance de la fondation transférante doit joindre les pi�
 
 - a. la décision d’approbation de la fusion (art. 83, al. 3, LFus);
 - b. le contrat de fusion, si nécessaire en la forme authentique (art. 79 LFus);
-- c. les bilans de fusion des fondations transférantes et, le cas échéant, leurs bilans intermédiaires (art. 80 LFus);
+- c.[^228] les bilans de fusion des fondations transférantes ou, le cas échéant, les bilans de leurs comptes intermédiaires (art. 80 LFus);
 - d. le rapport de révision (art. 81 LFus);
 - e. en cas de fusion par combinaison, les pièces justificatives requises pour la constitution de la nouvelle fondation.
 
@@ -2303,7 +2165,7 @@ L’autorité de surveillance de la fondation transférante doit joindre les pi�
 L’autorité de surveillance de l’institution de prévoyance transférante doit joindre les pièces justificatives suivantes à la réquisition d’inscription de la fusion (art. 95, al. 4, LFus) adressée à l’office du registre du commerce du siège de l’institution de prévoyance reprenante:
 
 - a. le contrat de fusion (art. 90 LFus);
-- b. les bilans de fusion des institutions de prévoyance transférantes et, le cas échéant, leurs bilans intermédiaires (art. 89 LFus);
+- b.[^229] les bilans de fusion des institutions de prévoyance transférantes ou, le cas échéant, les bilans de leurs comptes intermédiaires (art. 89 LFus);
 - c. les rapports de révision des institutions de prévoyance participant au transfert (art. 92 LFus);
 - d. les décisions de fusion des institutions de prévoyance participant au transfert (art. 94 LFus);
 - e. la décision d’approbation de la fusion rendue par l’autorité de surveillance (art. 95, al. 3, LFus);
@@ -2345,10 +2207,10 @@ L’institut de droit public doit joindre à la réquisition d’inscription au 
 
 <sup>1</sup>
 
-En cas de fusion de l’étranger vers la Suisse (art. 163*a* LDIP[^151]), outre les pièces justificatives énumérées à l’art. 131, la réquisition d’inscription au registre du commerce de la fusion est accompagnée des pièces justificatives suivantes:
+En cas de fusion de l’étranger vers la Suisse (art. 163*a* LDIP[^230]), outre les pièces justificatives énumérées à l’art. 131, la réquisition d’inscription au registre du commerce de la fusion est accompagnée des pièces justificatives suivantes:
 
 - a. un document attestant l’existence légale à l’étranger de l’entité juridique transférante;
-- b.[^152] la preuve que la fusion transfrontalière est admise au regard du droit étranger;
+- b.[^231] la preuve que la fusion transfrontalière est admise au regard du droit étranger;
 - c. la preuve de la compatibilité des entités juridiques qui fusionnent.
 
 <sup>2</sup>
@@ -2356,9 +2218,9 @@ En cas de fusion de l’étranger vers la Suisse (art. 163*a* LDIP[^151]), outre
 En cas de fusion de la Suisse vers l’étranger (art. 163*b* LDIP), outre les pièces justificatives énumérées à l’art. 131, la réquisition de radiation du registre du commerce de l’entité juridique transférante est accompagnée des pièces justificatives suivantes:
 
 - a. un document attestant l’existence légale à l’étranger de l’entité juridique reprenante;
-- b.[^153] la preuve que la fusion transfrontalière est admise au regard du droit étranger;
+- b.[^232] la preuve que la fusion transfrontalière est admise au regard du droit étranger;
 - c. le rapport, la preuve et l’attestation prévus à l’art. 164 LDIP;
-- d.[^154] l’approbation des autorités fiscales de la Confédération et du canton selon lesquelles l’entité juridique peut être radiée du registre du commerce.
+- d.[^233] l’approbation des autorités fiscales de la Confédération et du canton selon lesquelles l’entité juridique peut être radiée du registre du commerce.
 
 <sup>3</sup> L’inscription de la fusion au registre du commerce est régie par l’art. 132. Elle mentionne en outre qu’il s’agit d’une fusion transfrontalière conformément aux dispositions de la LDIP.
 
@@ -2385,7 +2247,7 @@ L’inscription mentionne:
 - a. les indications personnelles relatives au mandant;
 - b. les indications personnelles relatives au fondé de procuration;
 - c. le mode de représentation;
-- d.[^155] le numéro d’identification des entreprises de la procuration non commerciale.
+- d.[^234] le numéro d’identification des entreprises de la procuration non commerciale.
 
 <sup>3</sup>
 
@@ -2417,7 +2279,7 @@ L’inscription mentionne:
 - b. la date de sa constitution;
 - c. son adresse;
 - d. les indications personnelles relatives à son chef;
-- e.[^156] le numéro d’identification des entreprises de l’indivision.
+- e.[^235] le numéro d’identification des entreprises de l’indivision.
 
 <sup>4</sup> Le chef de l’indivision requiert la radiation de l’indivision.
 
@@ -2431,13 +2293,13 @@ L’inscription mentionne:
 
 ## Chapitre 1 Inscription lacunaire ou inexacte
 
-###### Art. 152[^157] Contenu de la sommation de l’office du registre du commerce
+###### Art. 152[^236] Contenu de la sommation de l’office du registre du commerce
 
-<sup>1</sup> Dans les cas visés aux art. 934, al. 2, 934*a*, al. 2, 938, al. 1, et 939, al. 1, CO, l’office du registre du commerce somme l’entité juridique de procéder à la réquisition ou de prouver qu’aucune inscription, modification ou radiation n’est nécessaire. À cet effet, il lui fixe un délai.
+<sup>1</sup> Dans les cas visés aux art. 934, al. 2, 934*a*, al. 1 et 2, 938, al. 1, et 939, al. 1, CO, l’office du registre du commerce somme l’entité juridique de procéder à la réquisition ou de prouver qu’aucune inscription, modification ou radiation n’est nécessaire. À cet effet, il lui fixe un délai.[^237]
 
 <sup>2</sup> La sommation mentionne les dispositions applicables et les conséquences juridiques en cas de non-exécution.
 
-###### Art. 152a[^158] Notification de la sommation de l’office du registre du commerce
+###### Art. 152a[^238] Notification de la sommation de l’office du registre du commerce
 
 <sup>1</sup>
 
@@ -2457,7 +2319,7 @@ La notification est effectuée par publication dans la Feuille officielle suisse
 
 <sup>4</sup> L’acte est réputé notifié le jour de la publication.
 
-###### Art. 153[^159] Décision
+###### Art. 153[^239] Décision
 
 <sup>1</sup>
 
@@ -2472,20 +2334,20 @@ Lorsque l’entité juridique n’obtempère pas à la sommation dans le délai 
 
 <sup>3</sup> L’office du registre du commerce ne rend aucune décision lorsqu’il transmet l’affaire au tribunal ou à une autorité de surveillance (art. 934 et 939 CO).
 
-###### Art. 153a à 153c[^160]
+###### Art. 153a à 153c[^240]
 
-###### Art. 154 à 156[^161]
+###### Art. 154 à 156[^241]
 
-###### Art. 157[^162] Recherche des entreprises soumises à l’obligation de s’inscrire et des modifications des faits inscrits
+###### Art. 157[^242] Recherche des entités juridiques soumises à l’obligation de s’inscrire et des modifications des faits inscrits[^243]
 
 <sup>1</sup>
 
 Les offices du registre du commerce sont tenus de rechercher périodiquement:
 
-- a. les entreprises soumises à l’obligation de s’inscrire qui ne sont pas inscrites;
+- a.[^244] les entités juridiques soumises à l’obligation de s’inscrire qui ne sont pas inscrites;
 - b. les inscriptions qui ne sont plus conformes aux faits.
 
-<sup>2</sup> À cet effet, ils peuvent exiger des tribunaux et des autorités de la Confédération, des cantons, des districts et des communes de leur indiquer gratuitement et par écrit si une entreprise pourrait être soumise à l’obligation de s’inscrire ou si un fait pourrait nécessiter une inscription, une modification ou une radiation. Ceux-ci doivent également participer à l’établissement de l’identité des personnes physiques selon les art. 24*a* et 24*b*.
+<sup>2</sup> À cet effet, ils peuvent exiger des tribunaux et des autorités de la Confédération, des cantons, des districts et des communes de leur indiquer gratuitement et par écrit si une entité juridique pourrait être soumise à l’obligation de s’inscrire ou si un fait pourrait nécessiter une inscription, une modification ou une radiation. Ceux-ci doivent également participer à l’établissement de l’identité des personnes physiques au sens des art. 24*a* et 24*b*.[^245]
 
 <sup>3</sup> Les offices du registre du commerce invitent au moins une fois tous les trois ans les autorités des communes ou des districts à leur signaler toute entreprise nouvellement fondée et toute modification de faits inscrits. Ils leur transmettent une liste des inscriptions relevant de leur circonscription.
 
@@ -2507,15 +2369,15 @@ En cas de procédure de faillite, le tribunal ou l’autorité informe l’offic
 - f. de la désignation d’une administration spéciale de la faillite;
 - g. de la suspension faute d’actif;
 - h. de la réouverture de la procédure de faillite;
-- i. de la clôture de la procédure de faillite.[^163]
+- i. de la clôture de la procédure de faillite.[^246]
 
 <sup>2</sup> L’office du registre du commerce procède à l’inscription immédiatement après avoir reçu la communication du tribunal ou de l’autorité.
 
-<sup>3</sup> La radiation d’une fondation dissoute par suite de faillite ne peut intervenir qu’une fois que l’autorité de surveillance a confirmé qu’elle n’a plus d’intérêt au maintien de l’inscription.[^164]
+<sup>3</sup> La radiation d’une fondation dissoute par suite de faillite ne peut intervenir qu’une fois que l’autorité de surveillance a confirmé qu’elle n’a plus d’intérêt au maintien de l’inscription.[^247]
 
-<sup>4</sup> ...[^165]
+<sup>4</sup> …[^248]
 
-###### Art. 159[^166] Contenu de l’inscription de la faillite
+###### Art. 159[^249] Contenu de l’inscription de la faillite
 
 L’inscription au registre du commerce mentionne:
 
@@ -2528,7 +2390,7 @@ L’inscription au registre du commerce mentionne:
   lorsque l’effet suspensif est accordé à un recours, que l’ouverture de la faillite est annulée ou que la faillite est révoquée:
   - 1. le fait que l’effet suspensif a été accordé au recours, que l’ouverture de la faillite a été annulée ou que la faillite a été révoquée,
   - 2. la date de la décision,
-  - 3. pour les sociétés de personnes et les personnes morales, la raison de commerce ou le nom complété par la mention «en liquidation» ou «en liq.»;
+  - 3.[^250] pour les sociétés de personnes et les personnes morales, la raison de commerce ou le nom sans la mention «en liquidation» ou «en liq.»;
 - c.
   lorsqu’une administration spéciale de la faillite a été désignée:
   - 1. le fait qu’une administration spéciale de la faillite a été désignée,
@@ -2548,7 +2410,7 @@ L’inscription au registre du commerce mentionne:
   - 1. le fait que la procédure de faillite a été clôturée,
   - 2. la date de la décision de clôture.
 
-###### Art. 159a[^167] Radiation d’office en cas de faillite
+###### Art. 159a[^251] Radiation d’office en cas de faillite
 
 <sup>1</sup>
 
@@ -2566,7 +2428,7 @@ L’inscription au registre du commerce mentionne:
 
 ###### Art. 160 Sursis concordataire
 
-<sup>1</sup> Le tribunal informe l’office du registre du commerce qu’il a autorisé le sursis concordataire définitif ou provisoire et lui remet le dispositif du jugement sauf dans les cas où il peut y renoncer conformément à l’art. 293*c*, al. 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^168].[^169]
+<sup>1</sup> Le tribunal informe l’office du registre du commerce qu’il a autorisé le sursis concordataire définitif ou provisoire et lui remet le dispositif du jugement sauf dans les cas où il peut y renoncer conformément à l’art. 293*c*, al. 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^252].[^253]
 
 <sup>2</sup> L’office du registre du commerce procède à l’inscription dès qu’il a reçu la communication du tribunal.
 
@@ -2578,13 +2440,13 @@ L’inscription au registre du commerce mentionne:
 - b. les indications personnelles relatives au commissaire;
 - c. le cas échéant, le fait que le tribunal du concordat a prescrit que certains actes ne pourront être valablement accomplis qu’avec le concours du commissaire ou a autorisé le commissaire à poursuivre l’activité de l’entité juridique à la place du débiteur.
 
-<sup>4</sup> Lorsque le sursis concordataire est annulé, l’inscription au registre du commerce mentionne ce fait.[^170]
+<sup>4</sup> Lorsque le sursis concordataire est annulé, l’inscription au registre du commerce mentionne ce fait.[^254]
 
 ###### Art. 161 Concordat par abandon d’actifs
 
 <sup>1</sup>
 
-Le tribunal informe l’office du registre du commerce de l’homologation du concordat par abandon d’actif (art. 308 LP[^171]) et lui remet les pièces justificatives suivantes:
+Le tribunal informe l’office du registre du commerce de l’homologation du concordat par abandon d’actif (art. 308 LP[^255]) et lui remet les pièces justificatives suivantes:
 
 - a. une copie du concordat;
 - b. le dispositif du jugement.
@@ -2604,7 +2466,7 @@ L’inscription au registre du commerce mentionne:
 
 <sup>5</sup> L’inscription au registre du commerce mentionne la radiation et son motif.
 
-# Titre 6[^172] Réinscription d’une entité juridique radiée
+# Titre 6[^256] Réinscription d’une entité juridique radiée
 
 ###### Art. 162 et 163
 
@@ -2618,7 +2480,7 @@ En cas de réinscription d’une entité juridique radiée (art. 935 CO), l’in
 
 Abrogé
 
-# Titre 7 <br>Conservation des pièces, production des pièces et qualité des données[^173]
+# Titre 7 <br>Conservation des pièces, production des pièces et qualité des données[^257]
 
 ###### Art. 166 Conservation des réquisitions, des pièces justificatives et de la correspondance
 
@@ -2632,9 +2494,9 @@ Abrogé
 
 <sup>5</sup> Lorsque la loi ou l’ordonnance prévoit que des documents doivent être produits à l’office du registre du commerce sans qu’il s’agisse de pièces justificatives, ces documents doivent être pourvus du numéro d’identification des entreprises de l’entité juridique concernée et conservés avec les pièces justificatives qui s’y rapportent.
 
-<sup>6</sup> Les réquisitions, les pièces justificatives ou les autres documents sur papier peuvent être numérisés électroniquement et être légalisés selon l’OAAE[^174], en particulier son art. 13. Les documents papier reliés peuvent être défaits pour qu’ils puissent être numérisés électroniquement. Sous réserve de dispositions contraires du droit cantonal, les originaux sur papier peuvent être détruits.[^175]
+<sup>6</sup> Les réquisitions, les pièces justificatives ou les autres documents sur papier peuvent être numérisés électroniquement et être légalisés selon l’OAAE[^258], en particulier son art. 13. Les documents papier reliés peuvent être défaits pour qu’ils puissent être numérisés électroniquement. Sous réserve de dispositions contraires du droit cantonal, les originaux sur papier peuvent être détruits.[^259]
 
-<sup>7</sup> Les réquisitions, les pièces justificatives ou les autres documents disponibles sous forme électronique ne doivent pas être supprimés. Ils doivent être conservés par l’office du registre du commerce de manière à ce que les données ne puissent plus être modifiées.[^176]
+<sup>7</sup> Les réquisitions, les pièces justificatives ou les autres documents disponibles sous forme électronique ne doivent pas être supprimés. Ils doivent être conservés par l’office du registre du commerce de manière à ce que les données ne puissent plus être modifiées.[^260]
 
 ###### Art. 167 Production de pièces sur papier
 
@@ -2648,7 +2510,7 @@ Les pièces originales sur papier sont remises sur demande écrite:
 - d. à l’autorité cantonale de surveillance;
 - e. à l’OFRC;
 - f. aux autorités de surveillance des banques et des marchés financiers;
-- g.[^177] à l’autorité fédérale de surveillance en matière de révision.
+- g.[^261] à l’autorité fédérale de surveillance en matière de révision.
 
 <sup>2</sup> Elles sont remises contre récépissé. Elles doivent être restituées au plus tard au terme de la procédure pour laquelle elles ont été requises.
 
@@ -2660,7 +2522,7 @@ Les pièces originales sur papier sont remises sur demande écrite:
 
 Seules des copies attestées conformes de pièces électroniques peuvent être produites.
 
-###### Art. 169[^178] Qualité des données
+###### Art. 169[^262] Qualité des données
 
 <sup>1</sup>
 
@@ -2700,8 +2562,8 @@ Dans le but de mettre en œuvre le nouveau droit relatif à l’organe de révis
 
 ###### Art. 171
 
-- [tab] Toutes les directives, circulaires et communications du Département fédéral de justice et police et de l’OFRC relatives à l’ordonnance du 7 juin 1937 sur le registre du commerce[^179] sont abrogées, excepté:
-- [tab] a. et b.[^180] ...
+- [tab] Toutes les directives, circulaires et communications du Département fédéral de justice et police et de l’OFRC relatives à l’ordonnance du 7 juin 1937 sur le registre du commerce[^263] sont abrogées, excepté:
+- [tab] a. et b.[^264] …
 - c. la directive de l’OFRC du 13 janvier 1998 à l’attention des préposés du registre du commerce concernant l’acquisition d’immeubles par des personnes à l’étranger;
 - d. la communication de l’OFRC du 15 août 2001 à l’attention des préposés du registre du commerce concernant les apports en nature et les reprises de biens;
 - e. la directive de l’OFRC du 12 octobre 2007 à l’attention des autorités du registre du commerce relative à l’inscription des contrôles des finances des pouvoirs publics au registre du commerce .
@@ -2724,19 +2586,19 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 ###### Art. 174 Renonciation au contrôle restreint
 
-La renonciation au contrôle restreint visée à l’art. 62 n’est inscrite au registre du commerce qu’après confirmation écrite par un membre du conseil d’administration que l’organe de révision a vérifié les comptes annuels du dernier exercice ayant commencé avant l’entrée en vigueur de la présente ordonnance (art. 7 des dispositions transitoires de la modification du 16 déc. 2005 du CO[^181], Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce).
+La renonciation au contrôle restreint visée à l’art. 62 n’est inscrite au registre du commerce qu’après confirmation écrite par un membre du conseil d’administration que l’organe de révision a vérifié les comptes annuels du dernier exercice ayant commencé avant l’entrée en vigueur de la présente ordonnance (art. 7 des dispositions transitoires de la modification du 16 déc. 2005 du CO[^265], Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce).
 
 ###### Art. 175 Réquisitions et pièces justificatives électroniques
 
 Les offices du registre du commerce doivent être en mesure d’accepter les réquisitions et les pièces justificatives électroniques au plus tard cinq ans après l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 175a[^182]
+###### Art. 175a[^266]
 
 Les offices du registre du commerce doivent enregistrer les indications nécessaires à l’identification des personnes physiques selon l’art. 24*b* à partir du 1<sup>er</sup> janvier 2013 au plus tard.
 
 ###### Art. 176 Droit des raisons de commerce
 
-Lorsque, en vertu de l’art. 2, al. 4, des dispositions transitoires de la modification du CO du 16 décembre 2005[^183] (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), l’office du registre du commerce procède d’office à l’adjonction de la forme juridique dans la raison de commerce d’une société anonyme ou d’une société coopérative sans que les statuts aient été adaptés en conséquence, il rejette toute réquisition d’inscription d’une autre modification des statuts aussi longtemps que cette adaptation n’a pas eu lieu.
+Lorsque, en vertu de l’art. 2, al. 4, des dispositions transitoires de la modification du CO du 16 décembre 2005[^267] (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), l’office du registre du commerce procède d’office à l’adjonction de la forme juridique dans la raison de commerce d’une société anonyme ou d’une société coopérative sans que les statuts aient été adaptés en conséquence, il rejette toute réquisition d’inscription d’une autre modification des statuts aussi longtemps que cette adaptation n’a pas eu lieu.
 
 ###### Art. 177 Nom commercial et enseigne
 
@@ -2744,11 +2606,11 @@ Les noms commerciaux et les enseignes inscrits au registre du commerce sont radi
 
 ###### Art. 178 Répertoire des raisons selon l’ancien droit
 
-Le droit de consulter le répertoire des raisons conformément à l’art. 14 de l’ordonnance du 7 juin 1937 sur le registre du commerce dans sa teneur du 6 mai 1970[^184] est garanti.
+Le droit de consulter le répertoire des raisons conformément à l’art. 14 de l’ordonnance du 7 juin 1937 sur le registre du commerce dans sa teneur du 6 mai 1970[^268] est garanti.
 
 ###### Art. 179 Documents sur les réviseurs particulièrement qualifiés
 
-La mention, dans le registre du commerce, des documents attestant des qualifications des réviseurs au sens de l’art. 86a, al. 2, de l’ordonnance du 7 juin 1937 sur le registre du commerce dans sa teneur du 9 juin 1992[^185] est radiée d’office du registre principal un an après l’entrée en vigueur de la présente ordonnance. Ni l’approbation de l’OFRC, ni la publication dans la Feuille officielle suisse du commerce ne sont nécessaires. Les documents doivent être conservés jusqu’au 1<sup>er</sup> janvier 2018.
+La mention, dans le registre du commerce, des documents attestant des qualifications des réviseurs au sens de l’art. 86a, al. 2, de l’ordonnance du 7 juin 1937 sur le registre du commerce dans sa teneur du 9 juin 1992[^269] est radiée d’office du registre principal un an après l’entrée en vigueur de la présente ordonnance. Ni l’approbation de l’OFRC, ni la publication dans la Feuille officielle suisse du commerce ne sont nécessaires. Les documents doivent être conservés jusqu’au 1<sup>er</sup> janvier 2018.
 
 ###### Art. 180 Procédures relatives aux inscriptions d’office
 
@@ -2758,9 +2620,9 @@ Les procédures relatives aux inscriptions d’office qui ont été engagées av
 
 Les cantons sont tenus d’adapter leurs voies de droit contre les décisions des offices du registre du commerce aux exigences de l’art. 165 dans les deux ans suivant l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 181a[^186] Dispositions transitoires de la modification du 11 novembre 2015 de l’art. 52, al. 2, CC, dans sa version du 12 décembre 2014
+###### Art. 181a[^270] Dispositions transitoires de la modification du 11 novembre 2015 de l’art. 52, al. 2, CC, dans sa version du 12 décembre 2014
 
-<sup>1</sup> Les fondations ecclésiastiques non inscrites au registre du commerce au moment de l’entrée en vigueur de la modification du 12 décembre 2014[^187] de l’art. 52, al. 2, du code civil[^188] sont inscrites même si un acte de fondation ou un extrait certifié conforme de la disposition pour cause de mort ne sont pas disponibles.
+<sup>1</sup> Les fondations ecclésiastiques non inscrites au registre du commerce au moment de l’entrée en vigueur de la modification du 12 décembre 2014[^271] de l’art. 52, al. 2, du code civil[^272] sont inscrites même si un acte de fondation ou un extrait certifié conforme de la disposition pour cause de mort ne sont pas disponibles.
 
 <sup>2</sup>
 
@@ -2774,6 +2636,10 @@ Dans ce cas, l’organe suprême de la fondation est tenu d’établir l’exist
 - f. les organes de la fondation et son mode d’administration;
 - g. les membres de l’organe suprême de la fondation;
 - h. les personnes autorisées à représenter la fondation.
+
+###### Art. 181b[^273] Disposition transitoire de la modification du 31 août 2022
+
+Les art. 90*a*, al. 4, et 92, let. j, ne s’appliquent aux associations constituées avant l’entrée en vigueur de la modification du 31 août 2022 que 18 mois après cette date.
 
 ## Chapitre 5 Entrée en vigueur
 
@@ -2789,13 +2655,13 @@ Annexe 1
 
 I.
 
-L’ordonnance du 7 juin 1937 sur le registre du commerce[^189] est abrogée.
+L’ordonnance du 7 juin 1937 sur le registre du commerce[^274] est abrogée.
 
 II.
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^190]
+…[^275]
 
 Annexe 2
 
@@ -2821,7 +2687,7 @@ Kommanditaktiengesellschaft KmAG
 
 Société anonyme SA
 
-Société coopérative SCoop
+Société coopérative SCoo
 
 Société à responsabilité limitée Sàrl
 
@@ -2835,7 +2701,7 @@ Société en commandite par actions SCmA
 
 Società anonima SA
 
-Società cooperativa SCoop
+Società cooperativa SCoo
 
 Società a garanzia limitata Sagl
 
@@ -2849,7 +2715,7 @@ Società in accomandita per azioni SAcA
 
 Societad anonima SA
 
-Societad cooperativa SCoop
+Societad cooperativa SCoo
 
 Societad cun responsabladad limitada Scrl
 
@@ -2859,9 +2725,23 @@ Societad commanditara SCm
 
 Societad acziunara en commandita SACm
 
+Annexe 3
+
+(art. 45*a*)
+
+# Monnaies étrangères autorisées pour le capital <br>d’une société anonyme
+
+Livre britannique GBP
+
+Euro EUR
+
+Dollar américain USD
+
+Yen japonais JPY
+
 [^1]: RS 220
 [^2]: RS 221.301
-[^3]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
 [^6]: Abrogé par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
@@ -2902,150 +2782,235 @@ Societad acziunara en commandita SACm
 [^41]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
 [^42]: RS 943.03
 [^43]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^45]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier (RO 2011 4659). Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^46]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^45]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^47]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier (RO 2011 4659). Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^48]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^51]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^52]: ISO/IEC 8859-15, 1999, Technologies de l´information – Jeux de caractères graphiques codés sur un seul octet - Partie 15: Alphabet latin no 9. La norme peut être consultée ou obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch. Elle peut aussi être consultée sur le site Internet de l’Organisation internationale de normalisation (www.iso.org).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^54]: Nouvelle teneur selon le ch. III de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7319).
-[^55]: Abrogé par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^56]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^57]: Nouvelle expression selon l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533). Il a été tenu compte de cette mod. dans tout le présent texte.
-[^58]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
-[^59]: Introduit par l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises (RO 2011 533). Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^60]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^61]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^62]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^63]: RS 957.1
-[^64]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^65]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^66]: RS 957.1
-[^67]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^68]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^69]: RS 957.1
-[^70]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^72]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^53]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^54]: ISO/IEC 8859-15, 1999, Technologies de l´information – Jeux de caractères graphiques codés sur un seul octet - Partie 15: Alphabet latin no 9. La norme peut être consultée ou obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch. Elle peut aussi être consultée sur le site Internet de l’Organisation internationale de normalisation (www.iso.org).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^56]: Nouvelle teneur selon le ch. III de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7319).
+[^57]: Abrogé par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^58]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^59]: Nouvelle expression selon l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533). Il a été tenu compte de cette mod. dans tout le présent texte.
+[^60]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+[^61]: Introduit par l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises (RO 2011 533). Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^62]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^63]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^64]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
+[^65]: RS 957.1
+[^66]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^67]: Abrogée par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^69]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
 [^73]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
 [^74]: RS 957.1
-[^75]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^76]: RS 957.1
-[^77]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^78]: RS 957.1
-[^79]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^80]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^81]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^82]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^83]: RS 957.1
-[^84]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^75]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^77]: Abrogée par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^78]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^79]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^82]: RS 957.1
+[^83]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
 [^85]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
 [^86]: RS 957.1
-[^87]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^88]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^89]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^90]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^91]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^93]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^94]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^95]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^96]: Abrogé par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^97]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^98]: Abrogée par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, avec effet au 1er janv. 2012 (RO 2011 4659).
-[^99]: Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^100]: Introduite par l’art. 24 de l’O des 10 et 22 juin 2011 sur la surveillance dans la prévoyance professionnelle, en vigueur depuis le 1er janv. 2012 (RO 2011 3425).
-[^101]: Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^102]: Abrogée par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, avec effet au 1er janv. 2012 (RO 2011 4659).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^105]: Introduite par l’art. 24 de l’O des 10 et 22 juin 2011 sur la surveillance dans la prévoyance professionnelle, en vigueur depuis le 1er janv. 2012 (RO 2011 3425).
-[^106]: RS 831.40
-[^107]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^108]: Abrogé par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^109]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^110]: RS 951.31
-[^111]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^112]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^113]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^114]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^115]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^116]: RS 957.1
-[^117]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^118]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^119]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^120]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
-[^121]: RS 957.1
-[^122]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1663).
-[^124]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
-[^125]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^88]: Abrogés par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^89]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^92]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
+[^93]: RS 957.1
+[^94]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^97]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
+[^98]: RS 957.1
+[^99]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^103]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^105]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^107]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^108]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^109]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^112]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^113]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^114]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
+[^115]: RS 957.1
+[^116]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^117]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^118]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^122]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
+[^123]: RS 957.1
+[^124]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^125]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
 [^126]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^127]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^128]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^129]: Introduit par le ch. I de l’O du 18 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1663).
-[^130]: RS 951.31
-[^131]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^132]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^134]: RS 951.31
-[^135]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^136]: Nouvelle teneur selon le ch. III de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7319).
-[^137]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^138]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^140]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^141]: RS 291
-[^142]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^143]: RS 291
-[^144]: Introduite par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^145]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^146]: RS 211.412.41
-[^147]: RS 251
-[^148]: RS 961.01
-[^149]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^150]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^151]: RS 291
-[^152]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^153]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^154]: Introduite par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^155]: Introduite par l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
-[^156]: Introduite par l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
-[^157]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^158]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^159]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^160]: Introduits par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier (RO 2011 4659). Abrogés par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^161]: Abrogés par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
-[^162]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^163]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^164]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^165]: RO 2011 4659
-[^166]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^167]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^168]: RS 281.1
-[^169]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^170]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^171]: RS 281.1
-[^172]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^173]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^174]: RS 211.435.1
-[^175]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier (RO 2011 4659). Nouvelle teneur selon l’annexe ch. II 4 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^176]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^177]: Introduite par l’annexe ch. 2 de l’O du 5 nov. 2014 sur les audits des marchés financier, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
-[^179]: [RO 53 573]
-[^180]: Abrogées par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, avec effet au 1er janv. 2012 (RO 2011 4659).
-[^181]: RO 2007 4791
-[^182]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
-[^183]: RO 2007 4791
-[^184]: RO 1970 733
-[^185]: RO 1992 1213
-[^186]: Introduit par l’annexe 2 ch. II 2 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^187]: RO 2015 1389
-[^188]: RS 210
-[^189]: [RO 53 573, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 ch. I 36, 1997 2230, 2004 433 annexe ch. 4 2669 4937 annexe ch. II 1, 2005 4557, 2006 4705 ch. II 22 5787 annexe 3 ch. II 1]
-[^190]: Les mod. peuvent être consultées au RO 2007 4851.
+[^127]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^128]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^129]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^130]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^131]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^133]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^136]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^139]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^141]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^145]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^149]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^151]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^152]: Abrogée par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^156]: Introduite par le ch. I de l’O du 6 mars 2020 (RO 2020 971). Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^157]: Abrogé par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^158]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^159]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^160]: Introduit par l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^161]: RS 210
+[^162]: RS 955.0
+[^163]: Anciennement art. 90
+[^164]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^165]: RS 210
+[^166]: Introduit par l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^167]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^168]: RS 210
+[^169]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^170]: Abrogée par l’annexe ch. 2 de l’O du 31 août 2022, avec effet au 1er janv. 2023 (RO 2022 552).
+[^171]: Introduit par l’annexe ch. 2 l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^172]: Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^173]: Introduite par l’art. 24 de l’O des 10 et 22 juin 2011 sur la surveillance dans la prévoyance professionnelle, en vigueur depuis le 1er janv. 2012 (RO 2011 3425).
+[^174]: Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^175]: Abrogée par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, avec effet au 1er janv. 2012 (RO 2011 4659).
+[^176]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^178]: Introduite par l’art. 24 de l’O des 10 et 22 juin 2011 sur la surveillance dans la prévoyance professionnelle, en vigueur depuis le 1er janv. 2012 (RO 2011 3425).
+[^179]: RS 831.40
+[^180]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^181]: Abrogé par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^182]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^183]: RS 951.31
+[^184]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^185]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^186]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^187]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^188]: Introduite par le ch. I de l’O du 6 mars 2020 (RO 2020 971). Abrogée par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^189]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^190]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^191]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^192]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^193]: Introduite par le ch. I de l’O du 6 mars 2020 (RO 2020 971). Abrogée par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
+[^194]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1663).
+[^196]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+[^197]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^198]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^199]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^200]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^201]: Introduit par le ch. I de l’O du 18 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1663).
+[^202]: RS 951.31
+[^203]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^204]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^205]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^206]: RS 951.31
+[^207]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^208]: Nouvelle teneur selon le ch. III de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7319).
+[^209]: Abrogée par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^210]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^211]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^212]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^213]: RS 291
+[^214]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^215]: RS 291
+[^216]: Introduite par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^217]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^218]: RS 211.412.41
+[^219]: RS 251
+[^220]: RS 961.01
+[^221]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^222]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^223]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^224]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^225]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^226]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^227]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^228]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^229]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^230]: RS 291
+[^231]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^232]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^233]: Introduite par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^234]: Introduite par l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+[^235]: Introduite par l’annexe ch. 3 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+[^236]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^237]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^238]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^239]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^240]: Introduits par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier (RO 2011 4659). Abrogés par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^241]: Abrogés par le ch. I de l’O du 6 mars 2020, avec effet au 1er janv. 2021 (RO 2020 971).
+[^242]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^243]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^244]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^245]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^246]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^247]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^248]: RO 2011 4659
+[^249]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^250]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^251]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^252]: RS 281.1
+[^253]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^254]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^255]: RS 281.1
+[^256]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^257]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^258]: RS 211.435.1
+[^259]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier (RO 2011 4659). Nouvelle teneur selon l’annexe ch. II 4 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^260]: Introduit par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^261]: Introduite par l’annexe ch. 2 de l’O du 5 nov. 2014 sur les audits des marchés financier, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+[^262]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 971).
+[^263]: [RO 53 573]
+[^264]: Abrogées par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, avec effet au 1er janv. 2012 (RO 2011 4659).
+[^265]: RO 2007 4791
+[^266]: Introduit par l’annexe ch. 1 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
+[^267]: RO 2007 4791
+[^268]: RO 1970 733
+[^269]: RO 1992 1213
+[^270]: Introduit par l’annexe 2 ch. II 2 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^271]: RO 2015 1389
+[^272]: RS 210
+[^273]: Introduit par l’annexe ch. 2 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^274]: [RO 53 573, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 ch. I 36, 1997 2230, 2004 433 annexe ch. 4 2669 4937 annexe ch. II 1, 2005 4557, 2006 4705 ch. II 22 5787 annexe 3 ch. II 1]
+[^275]: Les mod. peuvent être consultées au RO 2007 4851.
