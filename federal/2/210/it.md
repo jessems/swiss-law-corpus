@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20220701/it/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20220701-it-xml-6.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20230101/it/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20230101-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° luglio 2022)
+del 10 dicembre 1907 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -808,9 +808,24 @@ La procedura di liquidazione del patrimonio di una persona giuridica avviene con
 L’iscrizione è obbligatoria se l’associazione:
 
 - 1. per conseguire il suo fine esercita uno stabilimento d’indole commerciale;
-- 2. sottostà all’obbligo di revisione.[^78]
+- 2. sottostà all’obbligo di revisione.
+- 3.[^78] raccoglie o distribuisce prevalentemente fondi all’estero, direttamente o indirettamente, per scopi caritatevoli, religiosi, culturali, educativi o sociali.[^79]
 
-<sup>3</sup> Per ottenere l’iscrizione devono essere deposti gli statuti ed indicati i membri della direzione.
+<sup>2bis</sup> Il Consiglio federale emana le norme esecutive sull’obbligo di iscrizione nel registro di commercio.[^80]
+
+<sup>2ter</sup> Può esonerare le associazioni di cui al capoverso 2 numero 3 dall’obbligo di iscrizione segnatamente se, in base all’importo, alla provenienza, alla destinazione o all’impiego previsto dei fondi raccolti o distribuiti, esse presentano un rischio esiguo di essere sfruttate per scopi di riciclaggio di denaro o di finanziamento del terrorismo.[^81]
+
+<sup>3</sup> ...[^82]
+
+##### IIa. Elenco dei soci
+
+###### Art. 61a[^83]
+
+<sup>1</sup> Le associazioni tenute all’iscrizione nel registro di commercio tengono un elenco sul quale figurano il nome e il cognome o la ditta, nonché l’indirizzo dei soci.
+
+<sup>2</sup> Tengono l’elenco in modo che sia possibile accedervi in ogni momento in Svizzera.
+
+<sup>3</sup> Conservano le indicazioni su ciascun socio e gli eventuali documenti giustificativi per cinque anni a contare dalla cancellazione del socio dall’elenco.
 
 ##### III. Associazioni senza personalità
 
@@ -878,21 +893,23 @@ Nelle risoluzioni sociali concernenti un interesse privato od una controversia g
 
 ##### II. Direzione
 
-##### 1. Diritti e doveri in generale<sup>[^79]</sup>
+##### 1. Diritti e doveri in generale<sup>[^84]</sup>
 
 ###### Art. 69
 
-La direzione ha il diritto e il dovere di curare gli interessi dell’associazione e di rappresentarla secondo le facoltà concesse dagli statuti.
+<sup>1</sup> La direzione ha il diritto e il dovere di curare gli interessi dell’associazione e di rappresentarla secondo le facoltà concesse dagli statuti.
+
+<sup>2</sup> Le associazioni tenute all’iscrizione nel registro di commercio devono poter essere rappresentate da una persona domiciliata in Svizzera. Questa persona deve avere accesso all’elenco dei soci.[^85]
 
 ##### 2. Contabilità
 
-###### Art. 69a[^80]
+###### Art. 69a[^86]
 
-La direzione tiene i libri di commercio dell’associazione. Le disposizioni del Codice delle obbligazioni[^81] concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
+La direzione tiene i libri di commercio dell’associazione. Le disposizioni del Codice delle obbligazioni[^87] concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
 
 ##### III. Ufficio di revisione
 
-###### Art. 69b[^82]
+###### Art. 69b[^88]
 
 <sup>1</sup>
 
@@ -904,21 +921,27 @@ L’associazione deve far verificare la sua contabilità mediante revisione ordi
 
 <sup>2</sup> L’associazione deve far verificare la sua contabilità mediante revisione limitata, effettuata da un ufficio di revisione, se un socio personalmente responsabile o tenuto ad eseguire versamenti suppletivi lo chiede.
 
-<sup>3</sup> Le disposizioni del Codice delle obbligazioni[^83] sull’ufficio di revisione nell’ambito della società anonima si applicano per analogia.
+<sup>3</sup> Le disposizioni del Codice delle obbligazioni[^89] sull’ufficio di revisione nell’ambito della società anonima si applicano per analogia.
 
-<sup>4</sup> Negli altri casi, gli statuti e l’assemblea sociale[^84] possono disciplinare liberamente la revisione.
+<sup>4</sup> Negli altri casi, gli statuti e l’assemblea sociale[^90] possono disciplinare liberamente la revisione.
 
 ##### IV. Lacune nell’organizzazione
 
-###### Art. 69c[^85]
+###### Art. 69c[^91]
 
-<sup>1</sup> Se l’associazione è priva di uno degli organi prescritti o non dispone più di un domicilio legale presso la sua sede, un socio o un creditore può chiedere al giudice di prendere le misure necessarie.[^86]
+<sup>1</sup> Se l’associazione è priva di uno degli organi prescritti o dell’elenco dei soci di cui all’articolo 61*a* o non dispone più di un domicilio legale presso la sua sede, un socio o un creditore può chiedere al giudice di prendere le misure necessarie.[^92]
 
 <sup>2</sup> Il giudice può segnatamente assegnare all’associazione un termine per ripristinare la situazione legale e, se necessario, nominare un commissario.
 
 <sup>3</sup> L’associazione si assume le spese di queste misure. Il giudice può obbligarla a versare un anticipo alle persone nominate.
 
 <sup>4</sup> L’associazione può, per gravi motivi, chiedere al giudice la revoca di persone da lui nominate.
+
+#### B<sup>bis</sup>. Rischio di insolvenza ed eccedenza di debiti
+
+###### Art. 69d[^93]
+
+Alle associazioni tenute a farsi iscrivere nel registro di commercio si applicano per analogia le disposizioni del diritto della società anonima concernenti il rischio d’insolvenza e l’eccedenza di debiti, nonché la rivalutazione di fondi e partecipazioni.
 
 #### C. Diritti e doveri dei soci
 
@@ -934,7 +957,7 @@ L’associazione deve far verificare la sua contabilità mediante revisione ordi
 
 ##### II. Contributi
 
-###### Art. 71[^87]
+###### Art. 71[^94]
 
 Se gli statuti lo prevedono, i soci possono essere tenuti a versare contributi.
 
@@ -970,7 +993,7 @@ Ogni socio ha, per legge, il diritto di contestare davanti al giudice le risoluz
 
 #### C<sup>bis</sup>. Responsabilità
 
-###### Art. 75a[^88]
+###### Art. 75a[^95]
 
 Il patrimonio sociale risponde delle obbligazioni dell’associazione. Salvo disposizione contraria degli statuti, tale responsabilità è esclusiva.
 
@@ -1018,9 +1041,9 @@ Per costituire una fondazione occorre che siano destinati dei beni al conseguime
 
 <sup>1</sup> La fondazione è costituita per atto pubblico o per disposizione a causa di morte.
 
-<sup>2</sup> L’iscrizione nel registro di commercio si eseguisce secondo l’atto di fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.[^89]
+<sup>2</sup> L’iscrizione nel registro di commercio si eseguisce secondo l’atto di fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.[^96]
 
-<sup>3</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’ufficiale del registro di commercio la costituzione della fondazione.[^90]
+<sup>3</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’ufficiale del registro di commercio la costituzione della fondazione.[^97]
 
 ##### III. Contestazione
 
@@ -1032,43 +1055,43 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 ##### I. In genere
 
-###### Art. 83[^91]
+###### Art. 83[^98]
 
 Gli organi della fondazione ed il modo di amministrarla sono determinati dall’atto di fondazione.
 
 ##### II. Contabilità
 
-###### Art. 83a[^92]
+###### Art. 83a[^99]
 
-L’organo superiore della fondazione tiene i libri di commercio della fondazione. Le disposizioni del Codice delle obbligazioni[^93] concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
+L’organo superiore della fondazione tiene i libri di commercio della fondazione. Le disposizioni del Codice delle obbligazioni[^100] concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
 
 ##### III. Ufficio di revisione
 
 ##### 1. Obbligo di revisione e diritto applicabile
 
-###### Art. 83b[^94]
+###### Art. 83b[^101]
 
 <sup>1</sup> L’organo superiore della fondazione designa un ufficio di revisione.
 
 <sup>2</sup> L’autorità di vigilanza può liberare la fondazione dall’obbligo di designare un ufficio di revisione. Il Consiglio federale ne definisce le condizioni.
 
-<sup>3</sup> Salvo disposizioni particolari vigenti per le fondazioni, si applicano per analogia le disposizioni del Codice delle obbligazioni[^95] sull’ufficio di revisione nell’ambito della società anonima.
+<sup>3</sup> Salvo disposizioni particolari vigenti per le fondazioni, si applicano per analogia le disposizioni del Codice delle obbligazioni[^102] sull’ufficio di revisione nell’ambito della società anonima.
 
 <sup>4</sup> Se la fondazione è tenuta a far effettuare una revisione limitata, l’autorità di vigilanza può imporle di procedere a una revisione ordinaria se necessario per valutarne affidabilmente la situazione patrimoniale e reddituale.
 
 ##### 2. Rapporto con l’autorità di vigilanza
 
-###### Art. 83c[^96]
+###### Art. 83c[^103]
 
 L’ufficio di revisione trasmette all’autorità di vigilanza una copia della relazione di revisione e di tutte le comunicazioni importanti destinate alla fondazione.
 
 ##### IV. Lacune nell’organizzazione
 
-###### Art. 83d[^97]
+###### Art. 83d[^104]
 
 <sup>1</sup>
 
-Se l’organizzazione prevista non è sufficiente, se la fondazione è priva di uno degli organi prescritti, se uno di tali organi non è composto conformemente alle prescrizioni o se la fondazione non dispone più di un domicilio legale presso la sua sede, l’autorità di vigilanza prende le misure necessarie. Essa può in particolare:[^98]
+Se l’organizzazione prevista non è sufficiente, se la fondazione è priva di uno degli organi prescritti, se uno di tali organi non è composto conformemente alle prescrizioni o se la fondazione non dispone più di un domicilio legale presso la sua sede, l’autorità di vigilanza prende le misure necessarie. Essa può in particolare:[^105]
 
 - 1. assegnare alla fondazione un termine per ripristinare la situazione legale; o
 - 2. nominare l’organo mancante o un commissario.
@@ -1085,49 +1108,53 @@ Se l’organizzazione prevista non è sufficiente, se la fondazione è priva di 
 
 <sup>1</sup> Le fondazioni sono sottoposte alla vigilanza degli enti pubblici (Confederazione, Cantone o Comune) a cui appartengono per la loro destinazione.
 
-<sup>1bis</sup> I Cantoni possono sottoporre alla vigilanza della competente autorità cantonale le fondazioni di pertinenza comunale.[^99]
+<sup>1bis</sup> I Cantoni possono sottoporre alla vigilanza della competente autorità cantonale le fondazioni di pertinenza comunale.[^106]
 
 <sup>2</sup> L’autorità di vigilanza provvede affinché i beni siano impiegati conformemente al fine della fondazione.
 
-#### C<sup>bis</sup>. Misure in caso di eccedenza dei debiti e d’insolvenza
+#### C<sup>bis</sup>. Rischio di insolvenza ed eccedenza di debiti
 
-###### Art. 84a[^100]
+###### Art. 84a[^107]
 
-<sup>1</sup> Se esiste fondato timore che la fondazione abbia un’eccedenza di debiti o che per lungo tempo non sarà più in grado di far fronte ai propri impegni, l’organo superiore della fondazione stila un bilancio intermedio in base al valore di alienazione dei beni e lo sottopone per verifica all’ufficio di revisione. Se la fondazione non dispone di un ufficio di revisione, l’organo superiore della fondazione sottopone il bilancio intermedio all’autorità di vigilanza.
+<sup>1</sup> Se vi è rischio d’insolvenza o di eccedenza di debiti, l’organo superiore della fondazione deve avvisare senza indugio l’autorità di vigilanza.
 
-<sup>2</sup> Se constata che la fondazione ha un’eccedenza di debiti o che per lungo tempo non sarà più in grado di far fronte ai propri impegni, l’ufficio di revisione sottopone il bilancio intermedio all’autorità di vigilanza.
+<sup>2</sup> Se constata che la fondazione è insolvente o ha un’eccedenza di debiti, l’ufficio di revisione avvisa l’autorità di vigilanza.
 
-<sup>3</sup> L’autorità di vigilanza ordina al consiglio di fondazione di prendere le misure necessarie. Se il consiglio di fondazione non vi provvede, l’autorità di vigilanza prende essa stessa le misure occorrenti.
+<sup>3</sup> L’autorità di vigilanza ordina al consiglio di fondazione di prendere le misure necessarie. Se il consiglio di fondazione non vi provvede, l’autorità di vigilanza prende essa stessa le misure occorrenti o avvisa il giudice.
 
-<sup>4</sup> All’occorrenza, l’autorità di vigilanza chiede che siano prese misure di esecuzione forzata; le disposizioni del diritto della società anonima concernenti la dichiarazione o il differimento del fallimento sono applicabili per analogia.
+<sup>4</sup> Le disposizioni del diritto della società anonima sull’accertamento dell’eccedenza di debiti nonché sulla rivalutazione di fondi e partecipazioni sono applicabili per analogia.
 
-###### Art. 84b[^101]
+#### C<sup>ter</sup>. Pubblicità delle retribuzioni
+
+###### Art. 84b[^108]
+
+Ogni anno l’organo superiore della fondazione comunica separatamente all’autorità di vigilanza l’importo totale delle retribuzioni ai sensi dell’articolo 734*a* capoverso 2 del Codice delle obbligazioni[^109] direttamente o indirettamente corrisposte a lui o all’eventuale direzione.
 
 #### D. Modificazione
 
 ##### I. Dell’organizzazione
 
-###### Art. 85[^102]
+###### Art. 85[^110]
 
 L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificare l’organizzazione della fondazione quando ciò sia urgentemente richiesto per la conservazione del patrimonio o per il mantenimento del fine.
 
 ##### II. Del fine
 
-##### 1. Su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione<sup>[^103]</sup>
+##### 1. Su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione<sup>[^111]</sup>
 
 ###### Art. 86
 
-<sup>1</sup> L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione, modificare il fine della fondazione se questo ha assunto un carattere o sortito un effetto affatto diverso da quello che aveva in origine, cosicché la fondazione manifestamente più non corrisponda all’intenzione del fondatore.[^104]
+<sup>1</sup> L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione, modificare il fine della fondazione se questo ha assunto un carattere o sortito un effetto affatto diverso da quello che aveva in origine, cosicché la fondazione manifestamente più non corrisponda all’intenzione del fondatore.[^112]
 
 <sup>2</sup> Nelle stesse circostanze possono essere tolti o modificati gli oneri o le condizioni della fondazione che ne pregiudicano il fine.
 
 ##### 2. Su richiesta del fondatore o in virtù di una sua disposizione a causa di morte
 
-###### Art. 86a[^105]
+###### Art. 86a[^113]
 
 <sup>1</sup> L’autorità federale o cantonale competente modifica il fine della fondazione su richiesta del fondatore o in virtù di una sua disposizione a causa di morte se tale possibilità è stata prevista nell’atto di fondazione e sono trascorsi almeno dieci anni dalla costituzione della fondazione o dall’ultima modifica chiesta dal fondatore.
 
-<sup>2</sup> Se la fondazione persegue uno scopo pubblico o di utilità pubblica secondo l’articolo 56 lettera g della legge federale del 14 dicembre 1990[^106] sull’imposta federale diretta, anche il nuovo fine dev’essere pubblico o di utilità pubblica.
+<sup>2</sup> Se la fondazione persegue uno scopo pubblico o di utilità pubblica secondo l’articolo 56 lettera g della legge federale del 14 dicembre 1990[^114] sull’imposta federale diretta, anche il nuovo fine dev’essere pubblico o di utilità pubblica.
 
 <sup>3</sup> Il diritto di esigere la modifica del fine non si può cedere e non si trasmette per successione. Se il fondatore è una persona giuridica, esso si estingue al più tardi dopo venti anni dalla costituzione della fondazione.
 
@@ -1137,7 +1164,7 @@ L’autorità federale o cantonale competente può, su proposta dell’autorità
 
 ##### III. Modifiche accessorie dell’atto di fondazione
 
-###### Art. 86b[^107]
+###### Art. 86b[^115]
 
 L’autorità di vigilanza può, sentito l’organo superiore della fondazione, apportare modifiche accessorie all’atto di fondazione, sempreché esse siano richieste da motivi oggettivamente fondati e non pregiudichino i diritti di terzi.
 
@@ -1147,7 +1174,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 
 <sup>1</sup> Non sono soggette alle autorità di vigilanza le fondazioni di famiglia e le fondazioni ecclesiastiche riservate le prescrizioni del diritto pubblico.
 
-<sup>1bis</sup> Le fondazioni di famiglia e le fondazioni ecclesiastiche non sono tenute a designare un ufficio di revisione.[^108]
+<sup>1bis</sup> Le fondazioni di famiglia e le fondazioni ecclesiastiche non sono tenute a designare un ufficio di revisione.[^116]
 
 <sup>2</sup> Le controversie di diritto privato sono di competenza del giudice.
 
@@ -1155,7 +1182,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 
 ##### I. Soppressione da parte dell’autorità competente
 
-###### Art. 88[^109]
+###### Art. 88[^117]
 
 <sup>1</sup>
 
@@ -1168,58 +1195,58 @@ L’autorità federale o cantonale competente pronuncia la soppressione della fo
 
 ##### II. Legittimazione attiva, cancellazione dal registro
 
-###### Art. 89[^110]
+###### Art. 89[^118]
 
 <sup>1</sup> La richiesta o azione di soppressione della fondazione può essere proposta da chiunque vi abbia un interesse.
 
 <sup>2</sup> La soppressione è notificata all’ufficiale del registro di commercio affinché proceda alla cancellazione dell’iscrizione.
 
-#### G. Fondazioni di previdenza a favore del personale<sup>[^111]</sup>
+#### G. Fondazioni di previdenza a favore del personale<sup>[^119]</sup>
 
-###### Art. 89a[^112]
+###### Art. 89a[^120]
 
-<sup>1</sup> Per le istituzioni di previdenza a favore del personale, costituite in forma di fondazioni in virtù dell’articolo 331 del Codice delle obbligazioni[^113] si applicano inoltre le disposizioni seguenti.[^114]
+<sup>1</sup> Per le istituzioni di previdenza a favore del personale, costituite in forma di fondazioni in virtù dell’articolo 331 del Codice delle obbligazioni[^121] si applicano inoltre le disposizioni seguenti.[^122]
 
 <sup>2</sup> Gli organi della fondazione devono dare ai beneficiari tutte le informazioni necessarie su l’ordinamento, l’attività e lo stato finanziario della fondazione.
 
 <sup>3</sup> I lavoratori che pagano contributi alla fondazione partecipano all’amministrazione almeno in ragione dei medesimi. Essi eleggono tra sé, a misura del possibile, i loro rappresentanti.
 
-<sup>4</sup> …[^115]
+<sup>4</sup> …[^123]
 
 <sup>5</sup> I beneficiari possono esigere giudizialmente prestazioni della fondazione, se hanno pagato contributi oppure se un tale diritto è loro conferito nell’ordinamento della medesima.
 
 <sup>6</sup>
 
-Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità e soggiacciono alla legge del 17 dicembre 1993[^116] sul libero passaggio (LFLP) si applicano inoltre le seguenti disposizioni della legge federale del 25 giugno 1982[^117] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) concernenti:[^118]
+Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità e soggiacciono alla legge del 17 dicembre 1993[^124] sul libero passaggio (LFLP) si applicano inoltre le seguenti disposizioni della legge federale del 25 giugno 1982[^125] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) concernenti:[^126]
 
-- 1.[^119] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
-- 2.[^120] l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
+- 1.[^127] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
+- 2.[^128] l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
 - 3. i beneficiari di prestazioni per i superstiti (art. 20*a*),
-- 3*a*.[^121] l’adeguamento della rendita d’invalidità dopo il conguaglio della previdenza professionale (art. 24 cpv. 5),
-- 3*b*.[^122] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o sop-pressione della rendita dell’assicurazione invalidità (art. 26*a*),
-- 4.[^123] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
-- 4*a*.[^124] il consenso alla liquidazione in capitale (art. 37*a*),
-- 4*b*.[^125] le misure in caso d’inosservanza dell’obbligo di mantenimento (art. 40);
+- 3*a*.[^129] l’adeguamento della rendita d’invalidità dopo il conguaglio della previdenza professionale (art. 24 cpv. 5),
+- 3*b*.[^130] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o sop-pressione della rendita dell’assicurazione invalidità (art. 26*a*),
+- 4.[^131] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
+- 4*a*.[^132] il consenso alla liquidazione in capitale (art. 37*a*),
+- 4*b*.[^133] le misure in caso d’inosservanza dell’obbligo di mantenimento (art. 40);
 - 5. la prescrizione dei diritti e la conservazione di documenti (art. 41),
-- [tab] 5*a*.[^126] l’utilizzazione, il trattamento e la comunicazione del numero AVS dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. b<sup>bis</sup>),
+- [tab] 5*a*.[^134] l’utilizzazione, il trattamento e la comunicazione del numero AVS dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. b<sup>bis</sup>),
 - 6. la responsabilità (art. 52),
-- 7.[^127] l’abilitazione e i compiti degli organi di controllo (art. 52*a*‑52*e*),
-- 8.[^128] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
+- 7.[^135] l’abilitazione e i compiti degli organi di controllo (art. 52*a*‑52*e*),
+- 8.[^136] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
 - 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
-- 10.[^129] lo scioglimento dei contratti (art. 53*e* e 53*f*),
+- 10.[^137] lo scioglimento dei contratti (art. 53*e* e 53*f*),
 - 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
-- 12.[^130] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
-- 13.[^131] ...
-- 14.[^132] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
+- 12.[^138] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
+- 13.[^139] ...
+- 14.[^140] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
 - 15. la trasparenza (art. 65*a*),
 - 16. le riserve (art. 65*b*),
 - 17. i contratti assicurativi tra istituti di previdenza e istituti d’assicurazione (art. 68 cpv. 3 e 4),
-- 18. l’amministrazione del patrimonio (art. 71),
+- 18.[^141] l’amministrazione del patrimonio (art. 71) e l’obbligo di voto in quanto azionista (art. 71*a* e 71*b*);
 - 19. il contenzioso (art. 73 e 74),
 - 20. le disposizioni penali (art. 75–79),
 - 21. il riscatto (art. 79*b*),
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
-- 23. l’informazione degli assicurati (art. 86*b*).[^133]
+- 23. l’informazione degli assicurati (art. 86*b*).[^142]
 
 <sup>7</sup>
 
@@ -1234,7 +1261,7 @@ Per le fondazioni di previdenza a favore del personale che operano nel campo del
 - 7. la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*b*);
 - 8. il contenzioso (art. 73 e 74);
 - 9. le disposizioni penali (art. 75–79);
-- 10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).[^134]
+- 10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).[^143]
 
 <sup>8</sup>
 
@@ -1242,9 +1269,9 @@ Per le fondazioni di previdenza a favore del personale di cui al capoverso 7 si 
 
 - 1. esse amministrano il loro patrimonio in modo da garantire la sicurezza degli investimenti, la loro sufficiente redditività e le liquidità necessarie all’adempimento dei propri compiti;
 - 2. l’autorità di vigilanza decide, su richiesta del consiglio di fondazione, in merito a fatti concernenti la liquidazione parziale di fondi padronali di previdenza con prestazioni discrezionali;
-- 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^135]
+- 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^144]
 
-## Titolo secondo<sup>bis</sup>:[^136] Delle collette pubbliche
+## Titolo secondo<sup>bis</sup>:[^145] Delle collette pubbliche
 
 ### A. Difetto di amministrazione
 
@@ -1268,7 +1295,7 @@ Per le fondazioni di previdenza a favore del personale di cui al capoverso 7 si 
 
 ## Parte prima: Del diritto matrimoniale
 
-### Titolo terzo:[^137] Del matrimonio
+### Titolo terzo:[^146] Del matrimonio
 
 #### Capo primo: Del fidanzamento
 
@@ -1278,7 +1305,7 @@ Per le fondazioni di previdenza a favore del personale di cui al capoverso 7 si 
 
 <sup>1</sup> Il fidanzamento è costituito dalla promessa nuziale.
 
-<sup>2</sup> I minorenni non sono vincolati da una promessa nuziale fatta senza il consenso del loro rappresentante legale.[^138]
+<sup>2</sup> I minorenni non sono vincolati da una promessa nuziale fatta senza il consenso del loro rappresentante legale.[^147]
 
 <sup>3</sup> Il fidanzamento non dà azione per la celebrazione del matrimonio.
 
@@ -1312,21 +1339,21 @@ Le azioni derivanti dal fidanzamento si prescrivono in un anno dalla rottura del
 
 <sup>1</sup> Per contrarre matrimonio, gli sposi devono aver compiuto il diciottesimo anno d’età ed essere capaci di discernimento.
 
-<sup>2</sup> ...[^139]
+<sup>2</sup> ...[^148]
 
 ##### B. Impedimenti al matrimonio
 
-##### I. Parentela<sup>[^140]</sup>
+##### I. Parentela<sup>[^149]</sup>
 
 ###### Art. 95
 
-<sup>1</sup> È proibito contrarre matrimonio tra parenti in linea retta nonché tra fratelli o sorelle germani, consanguinei o uterini, senza distinzione di parentela per discendenza o adozione.[^141]
+<sup>1</sup> È proibito contrarre matrimonio tra parenti in linea retta nonché tra fratelli o sorelle germani, consanguinei o uterini, senza distinzione di parentela per discendenza o adozione.[^150]
 
 <sup>2</sup> L’adozione non annulla l’impedimento della parentela esistente fra l’adottato e i suoi discendenti, da un lato, e la sua famiglia del sangue dall’altro.
 
 ##### II. Matrimonio o unione domestica registrata antecedente
 
-###### Art. 96[^142]
+###### Art. 96[^151]
 
 Chi vuol contrarre matrimonio deve fornire la prova che il matrimonio antecedente o l’unione domestica registrata contratta con una terza persona sono stati sciolti o dichiarati nulli.
 
@@ -1344,9 +1371,9 @@ Chi vuol contrarre matrimonio deve fornire la prova che il matrimonio antecedent
 
 ##### A<sup>bis</sup>. Elusione del diritto in materia di stranieri
 
-###### Art. 97a[^143]
+###### Art. 97a[^152]
 
-<sup>1</sup> L’ufficiale dello stato civile si rifiuta di procedere se uno dei fidanzati manifestamente non intende creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.[^144]
+<sup>1</sup> L’ufficiale dello stato civile si rifiuta di procedere se uno dei fidanzati manifestamente non intende creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.[^153]
 
 <sup>2</sup> Egli sente i fidanzati e può sollecitare informazioni da altre autorità o terzi.
 
@@ -1362,7 +1389,7 @@ Chi vuol contrarre matrimonio deve fornire la prova che il matrimonio antecedent
 
 <sup>3</sup> I fidanzati provano la loro identità per mezzo di documenti e dichiarano personalmente all’ufficio dello stato civile di adempiere i requisiti del matrimonio; producono inoltre i necessari consensi.
 
-<sup>4</sup> I fidanzati che non hanno la cittadinanza svizzera devono provare la legalità del loro soggiorno in Svizzera durante la procedura preparatoria.[^145]
+<sup>4</sup> I fidanzati che non hanno la cittadinanza svizzera devono provare la legalità del loro soggiorno in Svizzera durante la procedura preparatoria.[^154]
 
 ##### II. Esecuzione e chiusura della procedura preparatoria
 
@@ -1374,17 +1401,17 @@ L’ufficio dello stato civile esamina se:
 
 - 1. la domanda sia stata depositata regolarmente;
 - 2. l’identità dei fidanzati sia accertata;
-- 3.[^146] siano soddisfatti i requisiti del matrimonio, in particolare se non sussistano circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati.
+- 3.[^155] siano soddisfatti i requisiti del matrimonio, in particolare se non sussistano circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati.
 
-<sup>2</sup> Se tale è il caso, l’ufficio dello stato civile comunica ai fidanzati la conclusione della procedura preparatoria nonché il termine legale per la celebrazione del matrimonio.[^147]
+<sup>2</sup> Se tale è il caso, l’ufficio dello stato civile comunica ai fidanzati la conclusione della procedura preparatoria nonché il termine legale per la celebrazione del matrimonio.[^156]
 
 <sup>3</sup> L’ufficio dello stato civile fissa d’intesa con i fidanzati, nel quadro delle disposizioni cantonali, il momento della celebrazione del matrimonio oppure, se ne è richiesto, autorizza la celebrazione in un altro circondario dello stato civile.
 
-<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei fidanzati che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^148]
+<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei fidanzati che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^157]
 
 ##### III. Termine
 
-###### Art. 100[^149]
+###### Art. 100[^158]
 
 Il matrimonio può essere celebrato al più tardi tre mesi dopo la comunicazione della chiusura della procedura preparatoria.
 
@@ -1432,18 +1459,18 @@ Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato
 
 È data una causa di nullità se:
 
-- 1.[^150] al momento della celebrazione uno degli sposi era già coniugato o vincolato da un’unione domestica registrata con una terza persona e il matrimonio antecedente o l’unione domestica registrata non erano stati sciolti;
+- 1.[^159] al momento della celebrazione uno degli sposi era già coniugato o vincolato da un’unione domestica registrata con una terza persona e il matrimonio antecedente o l’unione domestica registrata non erano stati sciolti;
 - 2. al momento della celebrazione uno degli sposi non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
-- 3.[^151] la celebrazione era vietata per parentela;
-- 4.[^152] uno degli sposi non intendeva creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri;
-- 5.[^153] uno degli sposi ha contratto matrimonio senza che ciò corrispondesse alla sua libera volontà;[^154]
-- 6.[^155] uno degli sposi è minorenne, salvo che interessi preponderanti dello stesso impongano il proseguimento del matrimonio.
+- 3.[^160] la celebrazione era vietata per parentela;
+- 4.[^161] uno degli sposi non intendeva creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri;
+- 5.[^162] uno degli sposi ha contratto matrimonio senza che ciò corrispondesse alla sua libera volontà;[^163]
+- 6.[^164] uno degli sposi è minorenne, salvo che interessi preponderanti dello stesso impongano il proseguimento del matrimonio.
 
 ##### II. Azione
 
 ###### Art. 106
 
-<sup>1</sup> L’azione è promossa d’ufficio dall’autorità cantonale competente al domicilio dei coniugi; la può inoltre proporre qualsiasi interessato. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nullo un matrimonio ne informano l’autorità competente per promuovere l’azione.[^156]
+<sup>1</sup> L’azione è promossa d’ufficio dall’autorità cantonale competente al domicilio dei coniugi; la può inoltre proporre qualsiasi interessato. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nullo un matrimonio ne informano l’autorità competente per promuovere l’azione.[^165]
 
 <sup>2</sup> Dopo lo scioglimento del matrimonio l’azione di nullità non è più proponibile d’ufficio; ogni interessato può nondimeno proporla.
 
@@ -1460,7 +1487,7 @@ Un coniuge può domandare la nullità del matrimonio se:
 - 1. al momento della celebrazione del matrimonio era, per causa transitoria, incapace di discernimento;
 - 2. aveva dichiarato per errore di acconsentire alla celebrazione, sia che non intendesse sposarsi, sia che credesse di sposare un’altra persona;
 - 3. aveva contratto matrimonio perché intenzionalmente indotto in errore su qualità personali essenziali dell’altro;
-- 4.[^157] ...
+- 4.[^166] ...
 
 ##### II. Azione
 
@@ -1478,11 +1505,11 @@ Un coniuge può domandare la nullità del matrimonio se:
 
 <sup>2</sup> Le disposizioni relative al divorzio si applicano per analogia agli effetti della sentenza di nullità sui coniugi e sui figli.
 
-<sup>3</sup> La presunzione di paternità del marito decade se il matrimonio è dichiarato nullo perché contratto allo scopo di eludere le prescrizioni relative all’ammissione e al soggiorno degli stranieri.[^158]
+<sup>3</sup> La presunzione di paternità del marito decade se il matrimonio è dichiarato nullo perché contratto allo scopo di eludere le prescrizioni relative all’ammissione e al soggiorno degli stranieri.[^167]
 
-###### Art. 110[^159]
+###### Art. 110[^168]
 
-### Titolo quarto:[^160] Del divorzio e della separazione coniugale
+### Titolo quarto:[^169] Del divorzio e della separazione coniugale
 
 #### Capo primo: Delle condizioni del divorzio
 
@@ -1490,7 +1517,7 @@ Un coniuge può domandare la nullità del matrimonio se:
 
 ##### I. Accordo completo
 
-###### Art. 111[^161]
+###### Art. 111[^170]
 
 <sup>1</sup> Se i coniugi domandano il divorzio mediante richiesta comune e producono una convenzione completa sugli effetti del divorzio, corredata dei documenti necessari e di conclusioni comuni relative ai figli, il giudice li sente separatamente e insieme. L’audizione può svolgersi in più sedute.
 
@@ -1504,25 +1531,25 @@ Un coniuge può domandare la nullità del matrimonio se:
 
 <sup>2</sup> I coniugi sono sentiti, come nel caso di accordo completo, sulla loro richiesta, sulle conseguenze del divorzio in merito alle quali sono pervenuti ad un accordo e sulla loro dichiarazione di demandare al giudice la decisione sulle altre conseguenze.
 
-<sup>3</sup> …[^162]
+<sup>3</sup> …[^171]
 
-###### Art. 113[^163]
+###### Art. 113[^172]
 
 ##### B. Divorzio su azione di un coniuge
 
 ##### I. Dopo la sospensione della vita comune
 
-###### Art. 114[^164]
+###### Art. 114[^173]
 
 Un coniuge può domandare il divorzio se al momento della litispendenza o il giorno della sostituzione della richiesta comune con un’azione unilaterale i coniugi vivono separati da almeno due anni.
 
 ##### II. Rottura del vincolo coniugale
 
-###### Art. 115[^165]
+###### Art. 115[^174]
 
 Un coniuge può domandare il divorzio prima della scadenza del termine di due anni quando per motivi gravi che non gli sono imputabili non si possa ragionevolmente esigere da lui la continuazione dell’unione coniugale.
 
-###### Art. 116[^166]
+###### Art. 116[^175]
 
 #### Capo secondo: Della separazione coniugale
 
@@ -1532,7 +1559,7 @@ Un coniuge può domandare il divorzio prima della scadenza del termine di due an
 
 <sup>1</sup> Alle stesse condizioni del divorzio, i coniugi possono chiedere la separazione.
 
-<sup>2</sup> … [^167]
+<sup>2</sup> … [^176]
 
 <sup>3</sup> Il diritto di domandare il divorzio non è toccato dalla sentenza di separazione.
 
@@ -1548,7 +1575,7 @@ Un coniuge può domandare il divorzio prima della scadenza del termine di due an
 
 ##### A. Cognome
 
-###### Art. 119[^168]
+###### Art. 119[^177]
 
 Il coniuge che ha cambiato cognome in occasione del matrimonio conserva il nuovo cognome anche dopo il divorzio; può tuttavia dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
 
@@ -1558,7 +1585,14 @@ Il coniuge che ha cambiato cognome in occasione del matrimonio conserva il nuovo
 
 <sup>1</sup> La liquidazione del regime dei beni è retta dalle disposizioni del diritto sul regime dei beni matrimoniali.
 
-<sup>2</sup> I coniugi divorziati cessano di essere eredi legittimi l’uno dell’altro e non possono avanzare pretese per disposizioni a causa di morte allestite prima della litispendenza della procedura di divorzio.
+<sup>2</sup> I coniugi divorziati cessano di essere eredi legittimi l’uno dell’altro.[^178]
+
+<sup>3</sup>
+
+Salvo clausola contraria, i coniugi non possono avanzare pretese per disposizioni a causa di morte:
+
+- 1. dopo il divorzio;
+- 2. dopo la morte di uno di essi durante una procedura di divorzio che implica la perdita della porzione legittima del coniuge superstite.[^179]
 
 ##### C. Abitazione familiare
 
@@ -1574,25 +1608,25 @@ Il coniuge che ha cambiato cognome in occasione del matrimonio conserva il nuovo
 
 ##### I. Principio
 
-###### Art. 122[^169]
+###### Art. 122[^180]
 
 Le pretese di previdenza professionale acquisite durante il matrimonio fino al promovimento della procedura di divorzio sono oggetto di conguaglio.
 
 ##### II. Conguaglio delle prestazioni d’uscita
 
-###### Art. 123[^170]
+###### Art. 123[^181]
 
 <sup>1</sup> Le prestazioni d’uscita acquisite, compresi gli averi di libero passaggio e i prelievi anticipati per la proprietà di un’abitazione, sono divisi per metà.
 
 <sup>2</sup> Il capoverso 1 non si applica ai versamenti unici di beni propri per legge.
 
-<sup>3</sup> Le prestazioni d’uscita da dividere sono calcolate conformemente agli articoli 15–17 e 22*a* o 22*b* della legge del 17 dicembre 1993[^171] sul libero passaggio.
+<sup>3</sup> Le prestazioni d’uscita da dividere sono calcolate conformemente agli articoli 15–17 e 22*a* o 22*b* della legge del 17 dicembre 1993[^182] sul libero passaggio.
 
 ##### III. Conguaglio delle rendite d’invalidità versate prima dell’età di pensionamento stabilita dal regolamento
 
-###### Art. 124[^172]
+###### Art. 124[^183]
 
-<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e non ha ancora raggiunto l’età di pensionamento stabilita dal regolamento, l’importo che gli spetterebbe conformemente all’articolo 2 capoverso 1<sup>ter</sup> della legge del 17 dicembre 1993[^173] sul libero passaggio in caso di soppressione della rendita d’invalidità vale come prestazione d’uscita.
+<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e non ha ancora raggiunto l’età di pensionamento stabilita dal regolamento, l’importo che gli spetterebbe conformemente all’articolo 2 capoverso 1<sup>ter</sup> della legge del 17 dicembre 1993[^184] sul libero passaggio in caso di soppressione della rendita d’invalidità vale come prestazione d’uscita.
 
 <sup>2</sup> Le disposizioni sul conguaglio delle prestazioni d’uscita si applicano per analogia.
 
@@ -1600,7 +1634,7 @@ Le pretese di previdenza professionale acquisite durante il matrimonio fino al p
 
 ##### IV. Conguaglio delle rendite d’invalidità versate dopo l’età di pensionamento stabilita dal regolamento o di rendite di vecchiaia
 
-###### Art. 124a[^174]
+###### Art. 124a[^185]
 
 <sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e ha già raggiunto l’età di pensionamento stabilita dal regolamento, oppure percepisce una rendita di vecchiaia, il giudice decide secondo equità sulla divisione della rendita. A tal fine, tiene conto in particolare della durata del matrimonio e dei bisogni di previdenza di entrambi i coniugi.
 
@@ -1615,7 +1649,7 @@ Il Consiglio federale disciplina:
 
 ##### V. Eccezioni
 
-###### Art. 124b[^175]
+###### Art. 124b[^186]
 
 <sup>1</sup> In una convenzione sugli effetti del divorzio i coniugi possono derogare al principio della divisione per metà o rinunciare al conguaglio della previdenza professionale, se rimane garantita un’adeguata previdenza per la vecchiaia e per l’invalidità.
 
@@ -1630,7 +1664,7 @@ Il giudice assegna al coniuge creditore meno della metà della prestazione d’u
 
 ##### VI. Compensazione di pretese reciproche
 
-###### Art. 124c[^176]
+###### Art. 124c[^187]
 
 <sup>1</sup> Le pretese reciproche dei coniugi su prestazioni d’uscita o su parti di rendite sono compensate. La compensazione delle pretese su una rendita è compiuta prima di convertire la parte di rendita assegnata al coniuge creditore in una rendita vitalizia.
 
@@ -1638,13 +1672,13 @@ Il giudice assegna al coniuge creditore meno della metà della prestazione d’u
 
 ##### VII. Conguaglio non ragionevolmente esigibile
 
-###### Art. 124d[^177]
+###### Art. 124d[^188]
 
 Se la ponderazione dei bisogni previdenziali dei due coniugi rivela che il conguaglio dei fondi della previdenza professionale non può essere ragionevolmente preteso, il coniuge debitore deve al coniuge creditore una liquidazione in capitale.
 
 ##### VIII. Conguaglio impossibile
 
-###### Art. 124e[^178]
+###### Art. 124e[^189]
 
 <sup>1</sup> Se il conguaglio dei fondi della previdenza professionale è impossibile, il coniuge debitore deve al coniuge creditore un’indennità adeguata sotto forma di liquidazione in capitale o di rendita.
 
@@ -1725,7 +1759,7 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 ##### 1. Aiuto all’incasso
 
-###### Art. 131[^179]
+###### Art. 131[^190]
 
 <sup>1</sup> Se l’obbligo di mantenimento non è adempiuto, un ufficio specializzato designato dal diritto cantonale aiuta in maniera adeguata e di regola gratuitamente l’avente diritto che ne faccia richiesta a ottenere l’esecuzione della pretesa di mantenimento.
 
@@ -1733,13 +1767,13 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 ##### 2. Anticipi
 
-###### Art. 131a[^180]
+###### Art. 131a[^191]
 
 <sup>1</sup> È fatta salva la competenza del diritto pubblico di disciplinare l’erogazione di anticipi allorché l’obbligato non adempia l’obbligo di mantenimento.
 
 <sup>2</sup> La pretesa di mantenimento passa, con i diritti ad essa connessi, all’ente pubblico nella misura in cui quest’ultimo assuma il mantenimento dell’avente diritto.
 
-##### 3. Diffida ai debitori e garanzia[^181]
+##### 3. Diffida ai debitori e garanzia[^192]
 
 ###### Art. 132
 
@@ -1751,7 +1785,7 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 ##### I. Diritti e doveri dei genitori
 
-###### Art. 133[^182]
+###### Art. 133[^193]
 
 <sup>1</sup>
 
@@ -1772,19 +1806,19 @@ Il giudice disciplina i diritti e i doveri dei genitori secondo le disposizioni 
 
 <sup>1</sup> A istanza di un genitore, del figlio o dell’autorità di protezione dei minori, il giudice modifica l’attribuzione dell’autorità parentale se fatti nuovi importanti lo esigono per il bene del figlio.
 
-<sup>2</sup> Le condizioni per la modifica degli altri diritti e doveri dei genitori sono rette dalle disposizioni sugli effetti della filiazione.[^183]
+<sup>2</sup> Le condizioni per la modifica degli altri diritti e doveri dei genitori sono rette dalle disposizioni sugli effetti della filiazione.[^194]
 
-<sup>3</sup> Se i genitori hanno raggiunto un accordo, l’autorità di protezione dei minori è competente per un nuovo disciplinamento dell’autorità parentale e della custodia nonché per l’approvazione di un contratto di mantenimento. Negli altri casi decide il giudice cui compete la modifica della sentenza di divorzio.[^184]
+<sup>3</sup> Se i genitori hanno raggiunto un accordo, l’autorità di protezione dei minori è competente per un nuovo disciplinamento dell’autorità parentale e della custodia nonché per l’approvazione di un contratto di mantenimento. Negli altri casi decide il giudice cui compete la modifica della sentenza di divorzio.[^195]
 
-<sup>4</sup> Se deve decidere sulla modifica dell’autorità parentale, della custodia o del contributo di mantenimento di un figlio minorenne, il giudice modifica se del caso anche le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio; negli altri casi l’autorità di protezione dei minori decide circa la modifica delle relazioni personali o della partecipazione alla cura del figlio.[^185]
+<sup>4</sup> Se deve decidere sulla modifica dell’autorità parentale, della custodia o del contributo di mantenimento di un figlio minorenne, il giudice modifica se del caso anche le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio; negli altri casi l’autorità di protezione dei minori decide circa la modifica delle relazioni personali o della partecipazione alla cura del figlio.[^196]
 
-###### Art. 135 a 149[^186]
+###### Art. 135 a 149[^197]
 
 ###### Art. 150 a 158
 
 Abrogati
 
-### Titolo quinto[^187]: Degli effetti del matrimonio in generale
+### Titolo quinto[^198]: Degli effetti del matrimonio in generale
 
 #### A. Unione coniugale; diritti doveri dei coniugi
 
@@ -1798,17 +1832,17 @@ Abrogati
 
 #### B. Cognome
 
-###### Art. 160[^188]
+###### Art. 160[^199]
 
 <sup>1</sup> Ciascun coniuge conserva il proprio cognome.
 
-<sup>2</sup> Gli sposi possono tuttavia dichiarare all’ufficiale dello stato civile di voler assumere un cognome coniugale; possono scegliere il cognome da nubile o celibe di uno di loro.[^189]
+<sup>2</sup> Gli sposi possono tuttavia dichiarare all’ufficiale dello stato civile di voler assumere un cognome coniugale; possono scegliere il cognome da nubile o celibe di uno di loro.[^200]
 
-<sup>3</sup> Se mantengono ciascuno il proprio cognome, gli sposi determinano il cognome dei figli, scegliendo il cognome da nubile o celibe di uno di loro. In casi motivati, l’ufficiale dello stato civile può liberarli da quest’obbligo.[^190]
+<sup>3</sup> Se mantengono ciascuno il proprio cognome, gli sposi determinano il cognome dei figli, scegliendo il cognome da nubile o celibe di uno di loro. In casi motivati, l’ufficiale dello stato civile può liberarli da quest’obbligo.[^201]
 
 #### C. Cittadinanza
 
-###### Art. 161[^191]
+###### Art. 161[^202]
 
 Ciascun coniuge conserva la propria cittadinanza cantonale e attinenza comunale.
 
@@ -1913,7 +1947,7 @@ I Cantoni provvedono affinché, in caso di difficoltà matrimoniali, i coniugi p
 
 <sup>2</sup> Il giudice richiama i coniugi ai loro doveri e cerca di conciliarli; con il loro consenso, può far capo a periti o indirizzarli a un consultorio matrimoniale o familiare.
 
-<sup>3</sup> Se necessario, il giudice, ad istanza di un coniuge, prende le misure previste dalla legge. La disposizione relativa alla protezione della personalità in caso di violenze, minacce o insidie è applicabile per analogia.[^192]
+<sup>3</sup> Se necessario, il giudice, ad istanza di un coniuge, prende le misure previste dalla legge. La disposizione relativa alla protezione della personalità in caso di violenze, minacce o insidie è applicabile per analogia.[^203]
 
 ##### 2. Durante la convivenza
 
@@ -1953,7 +1987,7 @@ Un coniuge è autorizzato a sospendere la comunione domestica sintanto che la co
 
 Ove sia giustificata la sospensione della comunione domestica, il giudice, ad istanza di uno dei coniugi:
 
-- 1.[^193] stabilisce i contributi di mantenimento destinati ai figli e al coniuge;
+- 1.[^204] stabilisce i contributi di mantenimento destinati ai figli e al coniuge;
 - 2. prende le misure riguardanti l’abitazione e le suppellettili domestiche;
 - 3. ordina la separazione dei beni se le circostanze la giustificano.
 
@@ -1965,11 +1999,11 @@ Ove sia giustificata la sospensione della comunione domestica, il giudice, ad is
 
 ##### a. Aiuto all’incasso e anticipi
 
-###### Art. 176a[^194]
+###### Art. 176a[^205]
 
 Sono applicabili le disposizioni relative all’aiuto all’incasso e agli anticipi previste in caso di divorzio e nell’ambito degli effetti della filiazione.
 
-##### b. Diffida ai debitori[^195]
+##### b. Diffida ai debitori[^206]
 
 ###### Art. 177
 
@@ -1987,15 +2021,15 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 
 ##### 6. Modificazione delle circostanze
 
-###### Art. 179[^196]
+###### Art. 179[^207]
 
-<sup>1</sup> Il giudice, ad istanza di un coniuge, adatta le misure alle nuove circostanze e se non sono più giustificate le revoca. Le disposizioni sulla modificazione delle circostanze in caso di divorzio si applicano per analogia.[^197]
+<sup>1</sup> Il giudice, ad istanza di un coniuge, adatta le misure alle nuove circostanze e se non sono più giustificate le revoca. Le disposizioni sulla modificazione delle circostanze in caso di divorzio si applicano per analogia.[^208]
 
 <sup>2</sup> Se i coniugi tornano a convivere, le misure ordinate per la vita separata decadono, eccetto la separazione dei beni e le misure di protezione del figlio.
 
-###### Art. 180[^198]
+###### Art. 180[^209]
 
-### Titolo sesto:[^199] Del regime dei beni fra i coniugi
+### Titolo sesto:[^210] Del regime dei beni fra i coniugi
 
 #### Capo primo: Disposizioni generali
 
@@ -2021,7 +2055,7 @@ I coniugi sono sottoposti al regime della partecipazione agli acquisti in quanto
 
 <sup>1</sup> Chi intende stipulare una convenzione matrimoniale dev’essere capace di discernimento.
 
-<sup>2</sup> I minorenni e i maggiorenni sotto curatela comprendente la stipulazione di una convenzione matrimoniale abbisognano del consenso del loro rappresentante legale.[^200]
+<sup>2</sup> I minorenni e i maggiorenni sotto curatela comprendente la stipulazione di una convenzione matrimoniale abbisognano del consenso del loro rappresentante legale.[^211]
 
 ##### III. Forma
 
@@ -2053,7 +2087,7 @@ Vi è grave motivo segnatamente se:
 
 ##### 2. …
 
-###### Art. 186[^201]
+###### Art. 186[^212]
 
 ##### 3. Revoca
 
@@ -2079,13 +2113,13 @@ Se i coniugi vivono in comunione di beni, il fallimento dichiarato contro uno di
 
 Se i coniugi vivono in comunione di beni ed uno di loro sia escusso per un proprio debito con pignoramento della sua quota di beni comuni, l’autorità di vigilanza in materia di esecuzione può chiedere al giudice di pronunciare la separazione dei beni.
 
-##### b.<sup>[^202]</sup> Istanza
+##### b.<sup>[^213]</sup> Istanza
 
 ###### Art. 190
 
 <sup>1</sup> L’istanza è diretta contro ambo i coniugi.
 
-<sup>2</sup> …[^203]
+<sup>2</sup> …[^214]
 
 ##### 3. Cessazione
 
@@ -2111,7 +2145,7 @@ In caso di separazione dei beni, la liquidazione fra i coniugi è retta dalle no
 
 ##### E. …
 
-###### Art. 194[^204]
+###### Art. 194[^215]
 
 ##### F. Amministrazione della sostanza di un coniuge da parte dell’altro
 
@@ -2261,7 +2295,7 @@ Sono reintegrate negli acquisti:
 - 1. le liberalità fatte da un coniuge negli ultimi cinque anni prima dello scioglimento del regime dei beni senza il consenso dell’altro, eccettuati i regali d’uso;
 - 2. le alienazioni fatte da un coniuge durante il regime dei beni con l’intenzione di sminuire la partecipazione dell’altro.
 
-<sup>2</sup> …[^205]
+<sup>2</sup> …[^216]
 
 ##### 3. Compensi tra acquisti e beni propri
 
@@ -2335,13 +2369,17 @@ In caso di liquidazione, i beni sono stimati secondo il valore venale.
 
 <sup>1</sup> Per convenzione matrimoniale può essere stabilita una diversa partecipazione all’aumento.
 
-<sup>2</sup> Tali convenzioni non devono pregiudicare i diritti alla legittima dei figli non comuni e dei loro discendenti.
+<sup>2</sup> La partecipazione all’aumento eccedente la metà non è presa in considerazione all’atto di determinare le porzioni legittime del coniuge o partner registrato superstite, nonché dei figli comuni e dei loro discendenti.[^217]
+
+<sup>3</sup> Tale convenzione non deve pregiudicare i diritti alla legittima dei figli non comuni e dei loro discendenti.[^218]
 
 ##### b. In caso di divorzio, separazione, nullità del matrimonio o separazione dei beni giudiziale
 
 ###### Art. 217
 
-In caso di divorzio, separazione, nullità del matrimonio o separazione dei beni giudiziale, le clausole che modificano la partecipazione legale all’aumento s’applicano soltanto se la convenzione matrimoniale lo prevede espressamente.
+<sup>1</sup> In caso di divorzio, separazione, nullità del matrimonio o separazione dei beni giudiziale, le clausole che modificano la partecipazione legale all’aumento s’applicano soltanto se la convenzione matrimoniale lo prevede espressamente.
+
+<sup>2</sup> Lo stesso vale in caso di morte di uno dei coniugi durante una procedura di divorzio che implica la perdita della porzione legittima del coniuge superstite. [^219]
 
 ##### VI. Pagamento del credito di partecipazione e della quota di plusvalore
 
@@ -2373,7 +2411,7 @@ In caso di divorzio, separazione, nullità del matrimonio o separazione dei beni
 
 <sup>2</sup> L’azione dev’essere proposta entro un anno dal momento in cui il coniuge creditore o i suoi eredi hanno avuto conoscenza della lesione dei loro diritti, in ogni caso però entro dieci anni dallo scioglimento del regime dei beni.
 
-<sup>3</sup> Per altro, si applicano per analogia le disposizioni sull’azione di riduzione ereditaria.[^206]
+<sup>3</sup> Per altro, si applicano per analogia le disposizioni sull’azione di riduzione ereditaria.[^220]
 
 #### Capo terzo: Della comunione dei beni
 
@@ -2465,7 +2503,7 @@ Il coniuge che, con il consenso dell’altro, eserciti da solo una professione o
 
 <sup>1</sup> Un coniuge non può, senza il consenso dell’altro, rinunciare a un’eredità che entrerebbe nei beni comuni o accettare un’eredità oberata.
 
-<sup>2</sup> Il coniuge che non può procurarsi questo consenso, o cui il consenso è negato senza valido motivo, può ricorrere al giudice.[^207]
+<sup>2</sup> Il coniuge che non può procurarsi questo consenso, o cui il consenso è negato senza valido motivo, può ricorrere al giudice.[^221]
 
 ##### 5. Responsabilità e spese dell’amministrazione
 
@@ -2562,6 +2600,8 @@ Per il valore dei beni comuni esistenti allo scioglimento del regime dei beni è
 
 <sup>3</sup> Tali convenzioni non devono pregiudicare i diritti alla legittima dei discendenti.
 
+<sup>4</sup> Salvo clausola contraria nella convenzione matrimoniale, la modifica della ripartizione legale non si applica in caso di morte di uno dei coniugi durante una procedura di divorzio che implica la perdita della porzione legittima del coniuge superstite.[^222]
+
 ##### 2. Negli altri casi
 
 ###### Art. 242
@@ -2642,33 +2682,33 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 ## Parte seconda: Della parentela
 
-### Titolo settimo: Del sorgere della filiazione[^208]
+### Titolo settimo: Del sorgere della filiazione[^223]
 
-#### Capo primo: Disposizioni generali[^209]
+#### Capo primo: Disposizioni generali[^224]
 
 ##### A. Sorgere della filiazione in genere
 
-###### Art. 252[^210]
+###### Art. 252[^225]
 
 <sup>1</sup> Il rapporto di filiazione sorge, fra la madre ed il figlio, con la nascita.
 
-<sup>2</sup> Fra l’altro genitore e il figlio, risulta dal matrimonio con la madre oppure, se previsto dalla legge, è stabilito per riconoscimento o per sentenza del giudice.[^211]
+<sup>2</sup> Fra l’altro genitore e il figlio, risulta dal matrimonio con la madre oppure, se previsto dalla legge, è stabilito per riconoscimento o per sentenza del giudice.[^226]
 
 <sup>3</sup> Inoltre, il rapporto di filiazione sorge con l’adozione.
 
 ##### B. …
 
-###### Art. 253[^212]
+###### Art. 253[^227]
 
-###### Art. 254[^213]
+###### Art. 254[^228]
 
-#### Capo secondo: Della genitorialità del marito o della moglie[^214]
+#### Capo secondo: Della genitorialità del marito o della moglie[^229]
 
 ##### A. Presunzione
 
-##### I. Della genitorialità del marito[^215]
+##### I. Della genitorialità del marito[^230]
 
-###### Art. 255[^216]
+###### Art. 255[^231]
 
 <sup>1</sup> Il marito è presunto essere il padre del figlio nato durante il matrimonio.
 
@@ -2678,17 +2718,17 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 ##### II. Della genitorialità della moglie
 
-###### Art. 255a[^217]
+###### Art. 255a[^232]
 
-<sup>1</sup> Se al momento della nascita del figlio la madre è sposata con una donna, e se il figlio è stato concepito mediante dono di spermatozoi secondo le disposizioni della legge del 18 dicembre 1998[^218] sulla medicina della procreazione, questa è considerata l*’*altro genitore.
+<sup>1</sup> Se al momento della nascita del figlio la madre è sposata con una donna, e se il figlio è stato concepito mediante dono di spermatozoi secondo le disposizioni della legge del 18 dicembre 1998[^233] sulla medicina della procreazione, questa è considerata l*’*altro genitore.
 
 <sup>2</sup> Se muore o è dichiarata scomparsa, la moglie della madre è considerata essere l’altro genitore se l’inseminazione ha avuto luogo prima del suo decesso o del pericolo di morte o dell’ultima notizia.
 
 ##### B. Contestazione della genitorialità del marito
 
-##### I. Diritto all’azione[^219]
+##### I. Diritto all’azione[^234]
 
-###### Art. 256[^220]
+###### Art. 256[^235]
 
 <sup>1</sup>
 
@@ -2699,21 +2739,21 @@ La presunzione di paternità può essere contestata giudizialmente:
 
 <sup>2</sup> L’azione del marito è diretta contro il figlio e la madre, quella del figlio contro il marito e la madre.
 
-<sup>3</sup> L’azione è improponibile per il marito che ha consentito al concepimento da parte di un terzo. Riguardo il diritto di contestazione del figlio è fatta salva la legge del 18 dicembre 1998[^221] sulla medicina della procreazione.[^222]
+<sup>3</sup> L’azione è improponibile per il marito che ha consentito al concepimento da parte di un terzo. Riguardo il diritto di contestazione del figlio è fatta salva la legge del 18 dicembre 1998[^236] sulla medicina della procreazione.[^237]
 
 ##### II. Motivo
 
 ##### 1. Concepimento nel matrimonio
 
-###### Art. 256a[^223]
+###### Art. 256a[^238]
 
 <sup>1</sup> Se il figlio è stato concepito durante il matrimonio, l’attore deve dimostrare che il marito non è il padre.
 
-<sup>2</sup> Si presume concepito durante il matrimonio il figlio nato non prima di centottanta giorni dalla celebrazione del matrimonio e non oltre trecento giorni dallo scioglimento di quest’ultimo per causa di morte.[^224]
+<sup>2</sup> Si presume concepito durante il matrimonio il figlio nato non prima di centottanta giorni dalla celebrazione del matrimonio e non oltre trecento giorni dallo scioglimento di quest’ultimo per causa di morte.[^239]
 
 ##### 2. Concepimento prima del matrimonio o durante la sospensione della comunione domestica
 
-###### Art. 256b[^225]
+###### Art. 256b[^240]
 
 <sup>1</sup> Se il figlio è stato concepito prima della celebrazione del matrimonio o in un momento in cui la comunione domestica era sospesa, la contestazione non dev’essere ulteriormente motivata.
 
@@ -2721,7 +2761,7 @@ La presunzione di paternità può essere contestata giudizialmente:
 
 ##### III. Termine
 
-###### Art. 256c[^226]
+###### Art. 256c[^241]
 
 <sup>1</sup> Il marito può proporre l’azione entro un anno dacché ebbe notizia della nascita e dell’esclusa sua paternità, o del concubito di un terzo con la madre al tempo del concepimento, in ogni caso però entro cinque anni dalla nascita.
 
@@ -2731,15 +2771,15 @@ La presunzione di paternità può essere contestata giudizialmente:
 
 ##### C. Duplice presunzione
 
-###### Art. 257[^227]
+###### Art. 257[^242]
 
-<sup>1</sup> Se il figlio è nato nei trecento giorni successivi allo scioglimento del matrimonio per causa di morte e la madre è nel frattempo passata a nuove nozze, il presunto padre è il secondo marito.[^228]
+<sup>1</sup> Se il figlio è nato nei trecento giorni successivi allo scioglimento del matrimonio per causa di morte e la madre è nel frattempo passata a nuove nozze, il presunto padre è il secondo marito.[^243]
 
 <sup>2</sup> Se questa presunzione è infirmata, si ha per padre il primo marito.
 
 ##### D. Azione dei genitori
 
-###### Art. 258[^229]
+###### Art. 258[^244]
 
 <sup>1</sup> L’azione di contestazione può essere proposta dal padre o dalla madre del marito morto o divenuto incapace di discernimento prima della scadenza del termine per proporla.
 
@@ -2749,7 +2789,7 @@ La presunzione di paternità può essere contestata giudizialmente:
 
 ##### E. Matrimonio dei genitori
 
-###### Art. 259[^230]
+###### Art. 259[^245]
 
 <sup>1</sup> Se i genitori si uniscono in matrimonio, ai figli prenati s’applicano per analogia le disposizioni sui figli nati durante il matrimonio, tosto che la paternità del marito sia stata stabilita per riconoscimento o per sentenza del giudice.
 
@@ -2764,17 +2804,17 @@ Il riconoscimento può essere contestato:
 
 <sup>3</sup> Le disposizioni sulla contestazione del riconoscimento sono applicabili per analogia.
 
-#### Capo terzo: Del riconoscimento e della sentenza di paternità[^231]
+#### Capo terzo: Del riconoscimento e della sentenza di paternità[^246]
 
 ##### A. Riconoscimento
 
 ##### I. Condizioni e forma
 
-###### Art. 260[^232]
+###### Art. 260[^247]
 
 <sup>1</sup> Se il rapporto di filiazione esiste soltanto nei confronti della madre, il padre può riconoscere il figlio.
 
-<sup>2</sup> Se l’autore del riconoscimento è minorenne o sotto curatela generale o se l’autorità di protezione degli adulti l’ha ordinato, occorre il consenso del rappresentante legale.[^233]
+<sup>2</sup> Se l’autore del riconoscimento è minorenne o sotto curatela generale o se l’autorità di protezione degli adulti l’ha ordinato, occorre il consenso del rappresentante legale.[^248]
 
 <sup>3</sup> Il riconoscimento avviene mediante dichiarazione davanti all’ufficiale di stato civile o per testamento o, se è pendente un’azione d’accertamento della paternità, davanti al giudice.
 
@@ -2782,7 +2822,7 @@ Il riconoscimento può essere contestato:
 
 ##### 1. Diritto all’azione
 
-###### Art. 260a[^234]
+###### Art. 260a[^249]
 
 <sup>1</sup> Il riconoscimento può essere contestato davanti al giudice da ogni interessato, segnatamente dalla madre, dal figlio e, dopo la sua morte, dai suoi discendenti, nonché dal Comune di origine o di domicilio dell’autore del riconoscimento.
 
@@ -2792,7 +2832,7 @@ Il riconoscimento può essere contestato:
 
 ##### 2. Motivo
 
-###### Art. 260b[^235]
+###### Art. 260b[^250]
 
 <sup>1</sup> L’attore deve dimostrare che l’autore del riconoscimento non è il padre.
 
@@ -2800,7 +2840,7 @@ Il riconoscimento può essere contestato:
 
 ##### 3. Termine
 
-###### Art. 260c[^236]
+###### Art. 260c[^251]
 
 <sup>1</sup> L’attore deve proporre l’azione entro un anno da quando ebbe conoscenza del riconoscimento e del fatto che l’autore di esso non è il padre o che un terzo ha avuto concubito con la madre al tempo del concepimento, ovvero dalla scoperta dell’errore o dalla cessazione della minaccia, in ogni caso però entro cinque anni dal riconoscimento.
 
@@ -2812,7 +2852,7 @@ Il riconoscimento può essere contestato:
 
 ##### I. Diritto all’azione
 
-###### Art. 261[^237]
+###### Art. 261[^252]
 
 <sup>1</sup> Tanto la madre quanto il figlio possono proporre l’azione d’accertamento della filiazione paterna.
 
@@ -2822,7 +2862,7 @@ Il riconoscimento può essere contestato:
 
 ##### II. Presunzione
 
-###### Art. 262[^238]
+###### Art. 262[^253]
 
 <sup>1</sup> La paternità è presunta quando il convenuto ha avuto concubito con la madre nel tempo dal trecentesimo al centottantesimo giorno prima della nascita.
 
@@ -2832,7 +2872,7 @@ Il riconoscimento può essere contestato:
 
 ##### III. Termine
 
-###### Art. 263[^239]
+###### Art. 263[^254]
 
 <sup>1</sup>
 
@@ -2845,13 +2885,13 @@ L’azione può essere proposta prima o dopo il parto, ma al più tardi:
 
 <sup>3</sup> Scaduto il termine, l’azione è ammessa se il ritardo è scusato da gravi motivi.
 
-#### Capo quarto[^240]: Dell’adozione[^241]
+#### Capo quarto[^255]: Dell’adozione[^256]
 
 ##### A. Adozione di minorenni
 
 ##### I. Condizioni generali
 
-###### Art. 264[^242]
+###### Art. 264[^257]
 
 <sup>1</sup> Il minorenne può essere adottato quando gli aspiranti all’adozione abbiano provveduto alla sua cura ed educazione durante almeno un anno e l’insieme delle circostanze consenta di prevedere che il vincolo di filiazione servirà al suo bene, senza pregiudicare, in modo non equo, altri figli degli aspiranti all’adozione.
 
@@ -2859,7 +2899,7 @@ L’azione può essere proposta prima o dopo il parto, ma al più tardi:
 
 ##### II. Adozione congiunta
 
-###### Art. 264a[^243]
+###### Art. 264a[^258]
 
 <sup>1</sup> I coniugi possono adottare congiuntamente un minorenne se vivono in comunione domestica da almeno tre anni e se entrambi hanno almeno 28 anni.
 
@@ -2867,7 +2907,7 @@ L’azione può essere proposta prima o dopo il parto, ma al più tardi:
 
 ##### III. Adozione singola
 
-###### Art. 264b[^244]
+###### Art. 264b[^259]
 
 <sup>1</sup> Una persona non coniugata e non vincolata da un’unione domestica registrata può adottare da sola un minorenne se ha almeno 28 anni.
 
@@ -2879,7 +2919,7 @@ L’azione può essere proposta prima o dopo il parto, ma al più tardi:
 
 ##### IV. Adozione del figliastro
 
-###### Art. 264c[^245]
+###### Art. 264c[^260]
 
 <sup>1</sup>
 
@@ -2895,7 +2935,7 @@ Una persona può adottare il figlio del:
 
 ##### V. Differenza d’età
 
-###### Art. 264d[^246]
+###### Art. 264d[^261]
 
 <sup>1</sup> La differenza d’età tra l’adottando e gli aspiranti all’adozione non può essere né inferiore a 16 anni né superiore a 45 anni.
 
@@ -2903,27 +2943,27 @@ Una persona può adottare il figlio del:
 
 ##### VI. Consenso dell’adottando e dell’autorità di protezione dei minori
 
-###### Art. 265[^247]
+###### Art. 265[^262]
 
 <sup>1</sup> Se l’adottando è capace di discernimento, il suo consenso è necessario perché possa essere adottato.
 
 <sup>2</sup> Se è sotto tutela o curatela, è necessario il consenso dell’autorità di protezione dei minori, quand’anche l’adottando sia capace di discernimento.
 
-##### VII. Consenso dei genitori[^248]
+##### VII. Consenso dei genitori[^263]
 
 ##### 1. Forma
 
-###### Art. 265a[^249]
+###### Art. 265a[^264]
 
 <sup>1</sup> Per l’adozione è richiesto il consenso del padre e della madre dell’adottando.
 
-<sup>2</sup> Il consenso dev’essere dato, oralmente o per scritto, all’autorità di protezione dei minori[^250] del domicilio o della dimora dei genitori o dell’adottando e registrato a verbale.
+<sup>2</sup> Il consenso dev’essere dato, oralmente o per scritto, all’autorità di protezione dei minori[^265] del domicilio o della dimora dei genitori o dell’adottando e registrato a verbale.
 
-<sup>3</sup> È valido anche ove non indicasse gli aspiranti all’adozione o questi non fossero ancora designati.[^251]
+<sup>3</sup> È valido anche ove non indicasse gli aspiranti all’adozione o questi non fossero ancora designati.[^266]
 
 ##### 2. Termini
 
-###### Art. 265b[^252]
+###### Art. 265b[^267]
 
 <sup>1</sup> Il consenso non può essere dato prima di sei settimane dalla nascita dell’adottando.
 
@@ -2935,23 +2975,23 @@ Una persona può adottare il figlio del:
 
 ##### a. Condizioni
 
-###### Art. 265c[^253]
+###### Art. 265c[^268]
 
 Si può prescindere dal consenso di un genitore se questi è sconosciuto, assente da lungo tempo con ignota dimora oppure durevolmente incapace di discernimento.
 
 ##### b. Decisione
 
-###### Art. 265d[^254]
+###### Art. 265d[^269]
 
-<sup>1</sup> Se il minorenne è affidato in vista dell’adozione agli aspiranti all’adozione e fa difetto il consenso di uno dei genitori, l’autorità di protezione dei minori del domicilio del minorenne decide, a richiesta del tutore o del curatore, di un ufficio per il collocamento oppure degli aspiranti all’adozione e, di regola, prima dell’affidamento, se si possa prescindere da tale consenso.[^255]
+<sup>1</sup> Se il minorenne è affidato in vista dell’adozione agli aspiranti all’adozione e fa difetto il consenso di uno dei genitori, l’autorità di protezione dei minori del domicilio del minorenne decide, a richiesta del tutore o del curatore, di un ufficio per il collocamento oppure degli aspiranti all’adozione e, di regola, prima dell’affidamento, se si possa prescindere da tale consenso.[^270]
 
 <sup>2</sup> Negli altri casi, la decisione è presa al momento dell’adozione.
 
-<sup>3</sup> ...[^256]
+<sup>3</sup> ...[^271]
 
 ##### B. Adozione di maggiorenni
 
-###### Art. 266[^257]
+###### Art. 266[^272]
 
 <sup>1</sup>
 
@@ -2967,7 +3007,7 @@ Una persona maggiorenne può essere adottata se:
 
 ##### I. In generale
 
-###### Art. 267[^258]
+###### Art. 267[^273]
 
 <sup>1</sup> L’adottato acquista lo stato giuridico di figlio dell’adottante.
 
@@ -2983,7 +3023,7 @@ Il vincolo di filiazione non è sciolto nei riguardi del:
 
 ##### II. Nome
 
-###### Art. 267a[^259]
+###### Art. 267a[^274]
 
 <sup>1</sup> In caso di adozione congiunta o di adozione singola può essere dato all’adottato minorenne, per motivi degni di rispetto, un nuovo prenome. Prima del cambiamento del prenome, il minorenne è sentito personalmente e appropriatamente dall’autorità competente o da un terzo incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano. Se il minorenne ha almeno 12 anni è necessario il suo consenso.
 
@@ -2995,7 +3035,7 @@ Il vincolo di filiazione non è sciolto nei riguardi del:
 
 ##### III. Cittadinanza
 
-###### Art. 267b[^260]
+###### Art. 267b[^275]
 
 La cittadinanza dell’adottato minorenne è retta dalle disposizioni sugli effetti della filiazione.
 
@@ -3003,31 +3043,31 @@ La cittadinanza dell’adottato minorenne è retta dalle disposizioni sugli effe
 
 ##### I. In generale
 
-###### Art. 268[^261]
+###### Art. 268[^276]
 
 <sup>1</sup> L’adozione è pronunciata dall’autorità cantonale competente del domicilio dei genitori adottivi.
 
-<sup>2</sup> Le condizioni di adozione devono essere adempiute già al momento della presentazione della domanda.[^262]
+<sup>2</sup> Le condizioni di adozione devono essere adempiute già al momento della presentazione della domanda.[^277]
 
-<sup>3</sup> Presentata la domanda, il sopravvenire della morte o dell’incapacità di discernimento dell’adottante non è di ostacolo all’adozione, purché siano ancora adempiute le altre condizioni.[^263]
+<sup>3</sup> Presentata la domanda, il sopravvenire della morte o dell’incapacità di discernimento dell’adottante non è di ostacolo all’adozione, purché siano ancora adempiute le altre condizioni.[^278]
 
-<sup>4</sup> Se l’adottando diventa maggiorenne dopo la presentazione della domanda, rimangono applicabili le disposizioni sull’adozione di minorenni se le pertinenti condizioni erano precedentemente adempiute.[^264]
+<sup>4</sup> Se l’adottando diventa maggiorenne dopo la presentazione della domanda, rimangono applicabili le disposizioni sull’adozione di minorenni se le pertinenti condizioni erano precedentemente adempiute.[^279]
 
-<sup>5</sup> La decisione di adozione contiene tutte le indicazioni necessarie per l’iscrizione del prenome, del cognome e della cittadinanza dell’adottato nel registro dello stato civile.[^265]
+<sup>5</sup> La decisione di adozione contiene tutte le indicazioni necessarie per l’iscrizione del prenome, del cognome e della cittadinanza dell’adottato nel registro dello stato civile.[^280]
 
 ##### II. Istruttoria
 
-###### Art. 268a[^266]
+###### Art. 268a[^281]
 
 <sup>1</sup> L’adozione può essere pronunciata solo dopo istruttoria sulle circostanze essenziali, eventualmente con la collaborazione di periti.
 
-<sup>2</sup> Occorre specialmente indagare sulla personalità e la salute degli aspiranti all’adozione e dell’adottando, la compatibilità dei soggetti, l’idoneità ad educare il figlio, la situazione economica, i motivi e le condizioni familiari degli aspiranti all’adozione, come pure sul decorso dei rapporti d’assistenza.[^267]
+<sup>2</sup> Occorre specialmente indagare sulla personalità e la salute degli aspiranti all’adozione e dell’adottando, la compatibilità dei soggetti, l’idoneità ad educare il figlio, la situazione economica, i motivi e le condizioni familiari degli aspiranti all’adozione, come pure sul decorso dei rapporti d’assistenza.[^282]
 
-<sup>3</sup> ...[^268]
+<sup>3</sup> ...[^283]
 
 ##### III. Audizione dell’adottando
 
-###### Art. 268a<sup>bis</sup> [^269]
+###### Art. 268a<sup>bis</sup> [^284]
 
 <sup>1</sup> L’adottando è personalmente e appropriatamene sentito dall’autorità cantonale cui compete la procedura d’adozione o da un terzo incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano.
 
@@ -3037,7 +3077,7 @@ La cittadinanza dell’adottato minorenne è retta dalle disposizioni sugli effe
 
 ##### IV. Rappresentanza dell’adottando
 
-###### Art. 268a<sup>ter</sup> [^270]
+###### Art. 268a<sup>ter</sup> [^285]
 
 <sup>1</sup> Se necessario, l’autorità cantonale cui compete la procedura d’adozione ordina che l’adottando sia rappresentato da un esperto in questioni assistenziali e giuridiche.
 
@@ -3047,7 +3087,7 @@ La cittadinanza dell’adottato minorenne è retta dalle disposizioni sugli effe
 
 ##### V. Considerazione dell’atteggiamento dei congiunti
 
-###### Art. 268a<sup>quater</sup>[^271]
+###### Art. 268a<sup>quater</sup>[^286]
 
 <sup>1</sup> Va tenuto conto dell’atteggiamento dei discendenti degli aspiranti all’adozione.
 
@@ -3063,7 +3103,7 @@ Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
 
 ##### D<sup>bis</sup>. Segreto dell’adozione
 
-###### Art. 268b[^272]
+###### Art. 268b[^287]
 
 <sup>1</sup> L’adottato e i genitori adottivi hanno diritto al rispetto del segreto dell’adozione.
 
@@ -3073,7 +3113,7 @@ Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
 
 ##### D<sup>ter</sup>. Informazione circa l’adozione, i genitori biologici e i loro discendenti
 
-###### Art. 268c[^273]
+###### Art. 268c[^288]
 
 <sup>1</sup> I genitori adottivi informano l’adottato circa la sua adozione tenendo conto della sua età e del suo grado di maturità.
 
@@ -3083,7 +3123,7 @@ Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
 
 ##### D<sup>quater</sup>. Servizio cantonale preposto all’informazione e servizi di ricerca
 
-###### Art. 268d [^274]
+###### Art. 268d [^289]
 
 <sup>1</sup> Le informazioni circa i genitori biologici e i loro discendenti diretti o l’adottato sono fornite dall’autorità cantonale cui compete la procedura d’adozione.
 
@@ -3095,7 +3135,7 @@ Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
 
 ##### D<sup>quinquies</sup>. Relazioni personali con i genitori biologici
 
-###### Art. 268e[^275]
+###### Art. 268e[^290]
 
 <sup>1</sup> I genitori adottivi e i genitori biologici possono convenire che ai secondi sia concesso il diritto di intrattenere adeguate relazioni personali con l’adottato minorenne. Tale convenzione e le sue eventuali modifiche sono sottoposte per approvazione all’autorità di protezione dei minori del domicilio dell’adottato. Prima di decidere, l’autorità di protezione dei minori o un terzo incaricato sente personalmente e appropriatamente l’adottato, eccetto che la sua età o altri motivi gravi vi si oppongano. Se l’adottato è capace di discernimento è necessario il suo consenso alla convenzione.
 
@@ -3109,7 +3149,7 @@ Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
 
 ##### 1. Mancanza del consenso
 
-###### Art. 269[^276]
+###### Art. 269[^291]
 
 <sup>1</sup> L’adozione può essere contestata giudizialmente da chi, senza motivo legale, non fu richiesto del consenso, purché il bene del figlio non risulti seriamente compromesso.
 
@@ -3117,7 +3157,7 @@ Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
 
 ##### 2. Altri vizi
 
-###### Art. 269a[^277]
+###### Art. 269a[^292]
 
 <sup>1</sup> L’adozione inficiata d’altri vizi gravi può essere contestata da ogni interessato, specialmente dal Comune d’origine o di domicilio.
 
@@ -3125,31 +3165,31 @@ Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
 
 ##### II. Termine
 
-###### Art. 269b[^278]
+###### Art. 269b[^293]
 
 L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto il motivo della contestazione e, in ogni caso, entro due anni dall’adozione.
 
 ##### F. Collocamento in vista d’adozione
 
-###### Art. 269c[^279]
+###### Art. 269c[^294]
 
 <sup>1</sup> La Confederazione esercita la vigilanza sul collocamento degli adottandi.
 
-<sup>2</sup> Chi si occupa di questi collocamenti a titolo professionale o in relazione alla sua professione deve avere un’autorizzazione; è fatto salvo il collocamento da parte dell’autorità di protezione dei minori.[^280]
+<sup>2</sup> Chi si occupa di questi collocamenti a titolo professionale o in relazione alla sua professione deve avere un’autorizzazione; è fatto salvo il collocamento da parte dell’autorità di protezione dei minori.[^295]
 
 <sup>3</sup> Il Consiglio federale emana le norme esecutive e disciplina il concorso dell’autorità cantonale competente in materia di collocamento in vista d’adozione, nell’accertamento delle condizioni per l’autorizzazione e nella vigilanza.
 
-<sup>4</sup> …[^281]
+<sup>4</sup> …[^296]
 
-### Titolo ottavo: Degli effetti della filiazione[^282]
+### Titolo ottavo: Degli effetti della filiazione[^297]
 
-#### Capo primo: Della comunione dei figli coi genitori[^283]
+#### Capo primo: Della comunione dei figli coi genitori[^298]
 
 ##### A. Cognome
 
 ##### I. Figlio di genitori coniugati
 
-###### Art. 270[^284]
+###### Art. 270[^299]
 
 <sup>1</sup> Se i genitori sono uniti in matrimonio e portano cognomi diversi, il figlio ne assume il cognome da celibe o nubile da essi scelto per i figli comuni in occasione del matrimonio.
 
@@ -3159,7 +3199,7 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 ##### II. Figlio di genitori non coniugati
 
-###### Art. 270a[^285]
+###### Art. 270a[^300]
 
 <sup>1</sup> Se l’autorità parentale spetta a un solo genitore, il figlio ne assume il cognome da nubile o da celibe. Se l’autorità parentale è esercitata congiuntamente, i genitori stabiliscono se il figlio porterà il cognome da nubile della madre o il cognome da celibe del padre.
 
@@ -3171,13 +3211,13 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 ##### III. Consenso del figlio
 
-###### Art. 270b[^286]
+###### Art. 270b[^301]
 
 Il cognome del figlio che ha compiuto il dodicesimo anno di età può essere cambiato soltanto con il suo consenso.
 
 ##### B. Cittadinanza
 
-###### Art. 271[^287]
+###### Art. 271[^302]
 
 <sup>1</sup> Il figlio acquista la cittadinanza cantonale e l’attinenza comunale del genitore di cui porta il cognome.
 
@@ -3185,7 +3225,7 @@ Il cognome del figlio che ha compiuto il dodicesimo anno di età può essere cam
 
 ##### C. Doveri vicendevoli
 
-###### Art. 272[^288]
+###### Art. 272[^303]
 
 I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il rispetto che il bene della comunione richiede.
 
@@ -3195,7 +3235,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### 1. Principio
 
-###### Art. 273[^289]
+###### Art. 273[^304]
 
 <sup>1</sup> I genitori che non sono detentori dell’autorità parentale o della custodia nonché il figlio minorenne hanno reciprocamente il diritto di conservare le relazioni personali indicate dalle circostanze.
 
@@ -3205,7 +3245,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### 2. Limiti
 
-###### Art. 274[^290]
+###### Art. 274[^305]
 
 <sup>1</sup> Padre e madre devono astenersi da tutto ciò che alteri i rapporti del figlio con l’altro genitore o intralci il compito dell’educatore.
 
@@ -3215,7 +3255,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### II. Terzi
 
-###### Art. 274a[^291]
+###### Art. 274a[^306]
 
 <sup>1</sup> In circostanze straordinarie, il diritto alle relazioni personali può essere conferito anche a altre persone, segnatamente a parenti, in quanto ciò serva al bene del figlio.
 
@@ -3223,17 +3263,17 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### III. Competenza
 
-###### Art. 275[^292]
+###### Art. 275[^307]
 
 <sup>1</sup> L’autorità di protezione dei minori del domicilio del figlio è competente per le misure in merito alle relazioni personali; è pure competente l’autorità di protezione dei minori del luogo di dimora del figlio se quest’ultima ha già preso o prende misure a protezione del figlio.
 
-<sup>2</sup> Se decide in merito all’autorità parentale, alla custodia o al contributo di mantenimento secondo le disposizioni sul divorzio e a tutela dell’unione coniugale, il giudice disciplina anche le relazioni personali.[^293]
+<sup>2</sup> Se decide in merito all’autorità parentale, alla custodia o al contributo di mantenimento secondo le disposizioni sul divorzio e a tutela dell’unione coniugale, il giudice disciplina anche le relazioni personali.[^308]
 
 <sup>3</sup> Se non sono state ancora prese misure circa il diritto del padre e della madre, le relazioni personali non possono essere esercitate contro la volontà della persona cui compete l’autorità parentale o la custodia.
 
 ##### E. Informazione e schiarimenti
 
-###### Art. 275a[^294]
+###### Art. 275a[^309]
 
 <sup>1</sup> I genitori senza autorità parentale devono essere informati sugli avvenimenti particolari sopraggiunti nella vita del figlio e devono essere sentiti prima di decisioni importanti per lo sviluppo del figlio.
 
@@ -3241,23 +3281,23 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>3</sup> Le disposizioni sui limiti del diritto alle relazioni personali e sulla competenza si applicano per analogia.
 
-#### Capo secondo: Del mantenimento da parte dei genitori[^295]
+#### Capo secondo: Del mantenimento da parte dei genitori[^310]
 
 ##### A. In genere
 
-##### I. Oggetto e estensione[^296]
+##### I. Oggetto e estensione[^311]
 
-###### Art. 276[^297]
+###### Art. 276[^312]
 
-<sup>1</sup> Il mantenimento consiste nella cura, nell’educazione e in prestazioni pecuniarie.[^298]
+<sup>1</sup> Il mantenimento consiste nella cura, nell’educazione e in prestazioni pecuniarie.[^313]
 
-<sup>2</sup> I genitori provvedono in comune, ciascuno nella misura delle sue forze, al debito mantenimento del figlio e assumono in particolare le spese di cura, di educazione, di formazione e delle misure prese a sua tutela.[^299]
+<sup>2</sup> I genitori provvedono in comune, ciascuno nella misura delle sue forze, al debito mantenimento del figlio e assumono in particolare le spese di cura, di educazione, di formazione e delle misure prese a sua tutela.[^314]
 
 <sup>3</sup> I genitori sono liberati dall’obbligo di mantenimento nella misura in cui si possa ragionevolmente pretendere che il figlio vi provveda da sé con il provento del suo lavoro o con altri mezzi.
 
 ##### II. Priorità dell’obbligo di mantenimento nei confronti del figlio minorenne
 
-###### Art. 276a[^300]
+###### Art. 276a[^315]
 
 <sup>1</sup> L’obbligo di mantenimento nei confronti del figlio minorenne prevale sugli altri obblighi di mantenimento del diritto di famiglia.
 
@@ -3265,39 +3305,39 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### B. Durata
 
-###### Art. 277[^301]
+###### Art. 277[^316]
 
 <sup>1</sup> L’obbligo di mantenimento dura fino alla maggiore età del figlio.
 
-<sup>2</sup> Se, raggiunta la maggiore età, il figlio non ha ancora una formazione appropriata, i genitori, per quanto si possa ragionevolmente pretendere da loro dato l’insieme delle circostanze, devono continuare a provvedere al suo mantenimento fino al momento in cui una simile formazione possa normalmente concludersi.[^302]
+<sup>2</sup> Se, raggiunta la maggiore età, il figlio non ha ancora una formazione appropriata, i genitori, per quanto si possa ragionevolmente pretendere da loro dato l’insieme delle circostanze, devono continuare a provvedere al suo mantenimento fino al momento in cui una simile formazione possa normalmente concludersi.[^317]
 
 ##### C. Genitori coniugati
 
-###### Art. 278[^303]
+###### Art. 278[^318]
 
 <sup>1</sup> Durante il matrimonio, i genitori sopportano le spese del mantenimento del figlio secondo le disposizioni del diritto matrimoniale.
 
 <sup>2</sup> I coniugi si devono vicendevolmente adeguata assistenza nell’adempimento dell’obbligo verso i figli nati prima del matrimonio.
 
-##### D.<sup>[^304]</sup> Azione
+##### D.<sup>[^319]</sup> Azione
 
 ##### I. Diritto
 
-###### Art. 279[^305]
+###### Art. 279[^320]
 
 <sup>1</sup> Il figlio può proporre azione contro il padre o la madre o contro ambedue per chiedere il mantenimento futuro e quello per l’anno precedente l’azione.
 
-<sup>2</sup> e <sup>3</sup> ...[^306]
+<sup>2</sup> e <sup>3</sup> …[^321]
 
 ##### II e III …
 
-###### Art. 280 a 284[^307]
+###### Art. 280 a 284[^322]
 
 ##### IV. Commisurazione del contributo di mantenimento
 
 ##### 1. Contributo dei genitori
 
-###### Art. 285[^308]
+###### Art. 285[^323]
 
 <sup>1</sup> Il contributo di mantenimento deve essere commisurato ai bisogni del figlio, alla situazione sociale e alle possibilità dei genitori; si tiene inoltre conto della sostanza e dei redditi del figlio.
 
@@ -3307,7 +3347,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### 2. Altre prestazioni destinate al mantenimento del figlio
 
-###### Art. 285a[^309]
+###### Art. 285a[^324]
 
 <sup>1</sup> Gli assegni familiari versati al genitore tenuto al mantenimento sono pagati in aggiunta al contributo di mantenimento.
 
@@ -3317,19 +3357,19 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### V. Modificazione delle circostanze
 
-##### 1. In genere[^310]
+##### 1. In genere[^325]
 
-###### Art. 286[^311]
+###### Art. 286[^326]
 
-<sup>1</sup> Il giudice può ordinare che il contributo di mantenimento sia senz’altro aumentato o ridotto in caso di determinate modificazioni dei bisogni del figlio, delle possibilità dei genitori o del costo della vita.[^312]
+<sup>1</sup> Il giudice può ordinare che il contributo di mantenimento sia senz’altro aumentato o ridotto in caso di determinate modificazioni dei bisogni del figlio, delle possibilità dei genitori o del costo della vita.[^327]
 
 <sup>2</sup> Se le circostanze siano notevolmente mutate, il giudice, ad istanza di un genitore o del figlio, modifica o toglie il contributo.
 
-<sup>3</sup> Il giudice può obbligare i genitori a versare un contributo speciale allorché lo richiedano bisogni straordinari e imprevisti del figlio.[^313]
+<sup>3</sup> Il giudice può obbligare i genitori a versare un contributo speciale allorché lo richiedano bisogni straordinari e imprevisti del figlio.[^328]
 
 ##### 2. Casi di ammanco
 
-###### Art. 286a[^314]
+###### Art. 286a[^329]
 
 <sup>1</sup> Se in un contratto di mantenimento approvato o in una decisione è stabilito che non è stato possibile fissare un contributo sufficiente ad assicurare il debito mantenimento del figlio e se la situazione del genitore tenuto al mantenimento è da allora migliorata in modo straordinario, il figlio ha il diritto di esigere che tale genitore versi gli importi mancanti per coprire il debito mantenimento degli ultimi cinque anni nei quali il contributo di mantenimento era dovuto.
 
@@ -3341,17 +3381,17 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ##### I. Prestazioni periodiche
 
-###### Art. 287[^315]
+###### Art. 287[^330]
 
 <sup>1</sup> I contratti circa l’obbligo di mantenimento vincolano il figlio soltanto se approvati dall’autorità di protezione dei minori.
 
-<sup>2</sup> I contributi di mantenimento contrattualmente stabiliti possono essere modificati, salvo stipulazione contraria approvata dall’autorità di protezione dei minori.[^316]
+<sup>2</sup> I contributi di mantenimento contrattualmente stabiliti possono essere modificati, salvo stipulazione contraria approvata dall’autorità di protezione dei minori.[^331]
 
 <sup>3</sup> Se il contratto è concluso in una procedura giudiziaria, l’approvazione è di competenza del giudice.
 
 ##### II. Contenuto del contratto di mantenimento
 
-###### Art. 287a[^317]
+###### Art. 287a[^332]
 
 Il contratto che fissa i contributi di mantenimento deve menzionare:
 
@@ -3360,9 +3400,9 @@ Il contratto che fissa i contributi di mantenimento deve menzionare:
 - c. quale importo manca per coprire il debito mantenimento di ciascun figlio;
 - d. se e in quale misura i contributi di mantenimento devono essere adattati alle variazioni del costo della vita.
 
-##### III. Tacitazione[^318]
+##### III. Tacitazione[^333]
 
-###### Art. 288[^319]
+###### Art. 288[^334]
 
 <sup>1</sup> La tacitazione della pretesa di mantenimento con un versamento unico può essere convenuta se l’interesse del figlio la giustifica.
 
@@ -3377,9 +3417,9 @@ Tale convenzione vincola il figlio soltanto se:
 
 ##### I. Creditore
 
-###### Art. 289[^320]
+###### Art. 289[^335]
 
-<sup>1</sup> Salvo diversa disposizione del giudice, i contributi di mantenimento spettano al figlio e, per la durata della minore età, sono versati al suo rappresentante legale oppure al detentore della custodia.[^321]
+<sup>1</sup> Salvo diversa disposizione del giudice, i contributi di mantenimento spettano al figlio e, per la durata della minore età, sono versati al suo rappresentante legale oppure al detentore della custodia.[^336]
 
 <sup>2</sup> Tuttavia, la pretesa si trasmette con tutti i diritti all’ente pubblico che provveda al mantenimento.
 
@@ -3387,7 +3427,7 @@ Tale convenzione vincola il figlio soltanto se:
 
 ##### 1. Aiuto all’incasso
 
-###### Art. 290[^322]
+###### Art. 290[^337]
 
 <sup>1</sup> Se il padre o la madre non adempie l’obbligo di mantenimento, un ufficio specializzato designato dal diritto cantonale aiuta in maniera adeguata e gratuitamente il figlio o l’altro genitore che ne faccia richiesta a ottenere l’esecuzione della pretesa di mantenimento.
 
@@ -3395,19 +3435,19 @@ Tale convenzione vincola il figlio soltanto se:
 
 ##### 2. Diffida ai debitori
 
-###### Art. 291[^323]
+###### Art. 291[^338]
 
 Se i genitori trascurano i propri doveri verso il figlio, il giudice può ordinare ai loro debitori che facciano i pagamenti del tutto o in parte nelle mani del rappresentante legale del figlio.
 
 ##### III. Garanzie
 
-###### Art. 292[^324]
+###### Art. 292[^339]
 
 Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi è motivo di credere ch’essi facciano preparativi di fuga, dissipino o dissimulino il proprio patrimonio, il giudice può obbligarli a fornire adeguate garanzie per i contributi futuri.
 
 ##### G. Diritto pubblico
 
-###### Art. 293[^325]
+###### Art. 293[^340]
 
 <sup>1</sup> Il diritto pubblico stabilisce chi debba sopportare le spese del mantenimento in quanto eccedano i mezzi dei genitori e dei figli, riservato l’obbligo di assistenza tra i parenti.
 
@@ -3415,7 +3455,7 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 ##### H. Genitori affilianti
 
-###### Art. 294[^326]
+###### Art. 294[^341]
 
 <sup>1</sup> I genitori affilianti hanno diritto a un congruo compenso per le cure prestate, salvo deroghe convenute o risultanti con chiarezza dalle circostanze.
 
@@ -3423,11 +3463,11 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 ##### J. Azione della donna nubile
 
-###### Art. 295[^327]
+###### Art. 295[^342]
 
 <sup>1</sup>
 
-La madre può, entro un anno dalla nascita del figlio, convenirne il padre o i suoi eredi chiedendo la rifusione:[^328]
+La madre può, entro un anno dalla nascita del figlio, convenirne il padre o i suoi eredi chiedendo la rifusione:[^343]
 
 - 1. delle spese di parto;
 - 2. delle spese di mantenimento per almeno quattro settimane prima e per almeno otto settimane dopo la nascita;
@@ -3437,11 +3477,11 @@ La madre può, entro un anno dalla nascita del figlio, convenirne il padre o i s
 
 <sup>3</sup> Prestazioni di terzi, spettanti alla madre per legge o per contratto, sono da imputare in quanto le circostanze lo giustifichino.
 
-#### Capo terzo: Dell’autorità parentale[^329]
+#### Capo terzo: Dell’autorità parentale[^344]
 
 ##### A. Principi
 
-###### Art. 296[^330]
+###### Art. 296[^345]
 
 <sup>1</sup> L’autorità parentale è volta a garantire il bene del figlio.
 
@@ -3451,7 +3491,7 @@ La madre può, entro un anno dalla nascita del figlio, convenirne il padre o i s
 
 ##### A<sup>bis</sup>. Morte di un genitore
 
-###### Art. 297[^331]
+###### Art. 297[^346]
 
 <sup>1</sup> Se era esercitata congiuntamente, alla morte di un genitore l’autorità parentale spetta al genitore superstite.
 
@@ -3459,15 +3499,15 @@ La madre può, entro un anno dalla nascita del figlio, convenirne il padre o i s
 
 ##### A<sup>ter</sup>. Divorzio e altre procedure matrimoniali
 
-###### Art. 298[^332]
+###### Art. 298[^347]
 
 <sup>1</sup> Nell’ambito di una procedura di divorzio o di una procedura a tutela dell’unione coniugale il giudice attribuisce l’autorità parentale esclusiva a uno dei genitori se è necessario per tutelare il bene del figlio.
 
 <sup>2</sup> Può anche limitarsi a disciplinare la custodia, le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio, se non vi sono prospettive di un accordo in merito tra i genitori.
 
-<sup>2bis</sup> Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, il giudice tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.[^333]
+<sup>2bis</sup> Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, il giudice tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.[^348]
 
-<sup>2ter</sup> In caso di esercizio congiunto dell’autorità parentale, ad istanza di uno dei genitori o del figlio il giudice valuta se, per il bene del figlio, sia opportuno disporre la custodia alternata.[^334]
+<sup>2ter</sup> In caso di esercizio congiunto dell’autorità parentale, ad istanza di uno dei genitori o del figlio il giudice valuta se, per il bene del figlio, sia opportuno disporre la custodia alternata.[^349]
 
 <sup>3</sup> Invita l’autorità di protezione dei minori a nominare un tutore se né la madre né il padre sono idonei ad assumere l’autorità parentale.
 
@@ -3475,7 +3515,7 @@ La madre può, entro un anno dalla nascita del figlio, convenirne il padre o i s
 
 ##### I. Dichiarazione comune dei genitori
 
-###### Art. 298a[^335]
+###### Art. 298a[^350]
 
 <sup>1</sup> Se i genitori non sono uniti in matrimonio e il padre riconosce il figlio o se il rapporto di filiazione è stabilito per sentenza e al momento della pronuncia l’autorità parentale congiunta non è stata ancora disposta, l’autorità parentale congiunta viene istituita sulla base di una dichiarazione comune dei genitori.
 
@@ -3494,51 +3534,51 @@ In tale dichiarazione i genitori confermano di:
 
 ##### II. Decisione dell’autorità di protezione dei minori
 
-###### Art. 298b[^336]
+###### Art. 298b[^351]
 
 <sup>1</sup> Se uno dei genitori si rifiuta di rilasciare la dichiarazione comune, l’altro può rivolgersi all’autorità di protezione dei minori del domicilio del figlio.
 
 <sup>2</sup> L’autorità di protezione dei minori dispone l’autorità parentale congiunta sempreché, per tutelare il bene del figlio, non si imponga di mantenere l’autorità parentale esclusiva della madre o di trasferirla al padre.
 
-<sup>3</sup> Contestualmente alla decisione sull’autorità parentale, l’autorità di protezione dei minori disciplina anche le altre questioni litigiose. È fatta salva l’azione di mantenimento dinanzi al giudice competente; in tal caso il giudice decide anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.[^337]
+<sup>3</sup> Contestualmente alla decisione sull’autorità parentale, l’autorità di protezione dei minori disciplina anche le altre questioni litigiose. È fatta salva l’azione di mantenimento dinanzi al giudice competente; in tal caso il giudice decide anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.[^352]
 
-<sup>3bis</sup> Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, l’autorità di protezione dei minori tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.[^338]
+<sup>3bis</sup> Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, l’autorità di protezione dei minori tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.[^353]
 
-<sup>3ter</sup> In caso di esercizio congiunto dell’autorità parentale, ad istanza di uno dei genitori o del figlio l’autorità di protezione dei minori valuta se, per il bene del figlio, sia opportuno disporre la custodia alternata.[^339]
+<sup>3ter</sup> In caso di esercizio congiunto dell’autorità parentale, ad istanza di uno dei genitori o del figlio l’autorità di protezione dei minori valuta se, per il bene del figlio, sia opportuno disporre la custodia alternata.[^354]
 
 <sup>4</sup> Se la madre è minorenne o sotto curatela generale, l’autorità di protezione dei minori trasferisce l’autorità parentale al padre o nomina un tutore, scegliendo la soluzione più adatta a tutelare il bene del figlio.
 
 ##### III. Azione di paternità
 
-###### Art. 298c[^340]
+###### Art. 298c[^355]
 
 Se accoglie un’azione di paternità, il giudice dispone l’autorità parentale congiunta sempreché, per tutelare il bene del figlio, non si imponga di mantenere l’autorità parentale esclusiva della madre o di trasferirla al padre.
 
 ##### IV. Modificazione delle circostanze
 
-###### Art. 298d[^341]
+###### Art. 298d[^356]
 
 <sup>1</sup> A istanza di un genitore, del figlio o d’ufficio, l’autorità di protezione dei minori modifica l’attribuzione dell’autorità parentale se fatti nuovi importanti lo esigono per tutelare il bene del figlio.
 
 <sup>2</sup> Può anche limitarsi a disciplinare la custodia, le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio.
 
-<sup>3</sup> È fatta salva l’azione di modifica del contributo di mantenimento dinanzi al giudice competente; in tal caso il giudice decide se necessario anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.[^342]
+<sup>3</sup> È fatta salva l’azione di modifica del contributo di mantenimento dinanzi al giudice competente; in tal caso il giudice decide se necessario anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.[^357]
 
 ##### A<sup>quinquies</sup>. Modificazione delle circostanze dopo l’adozione del figliastro del convivente di fatto
 
-###### Art. 298e[^343]
+###### Art. 298e[^358]
 
 Se una persona ha adottato il figlio del convivente di fatto e si verificano fatti nuovi importanti, si applica per analogia la disposizione sulla modificazione delle circostanze in caso di riconoscimento e sentenza di paternità.
 
-##### A<sup>sexies</sup>. Patrigno e matrigna[^344]
+##### A<sup>sexies</sup>. Patrigno e matrigna[^359]
 
-###### Art. 299[^345]
+###### Art. 299[^360]
 
 Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autorità parentale verso i di lui figli e rappresentarlo ove le circostanze lo richiedano.
 
-##### A<sup>septies</sup>. Genitori affilianti[^346]
+##### A<sup>septies</sup>. Genitori affilianti[^361]
 
-###### Art. 300[^347]
+###### Art. 300[^362]
 
 <sup>1</sup> I terzi cui è affidata la cura di un figlio rappresentano i genitori nell’esercizio dell’autorità parentale, per quanto ciò sia indicato per il debito adempimento del loro compito e riservate misure diverse.
 
@@ -3548,7 +3588,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ##### I. In genere
 
-###### Art. 301[^348]
+###### Art. 301[^363]
 
 <sup>1</sup> I genitori, in considerazione del bene del figlio, ne dirigono le cure e l’educazione e, riservata la sua capacità, prendono le decisioni necessarie.
 
@@ -3557,7 +3597,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 Il genitore che ha la cura del figlio può decidere autonomamente se:
 
 - 1. si tratta di affari quotidiani o urgenti;
-- 2. il dispendio richiesto per raggiungere l’altro genitore non risulta ragionevole.[^349]
+- 2. il dispendio richiesto per raggiungere l’altro genitore non risulta ragionevole.[^364]
 
 <sup>2</sup> Il figlio deve obbedienza ai genitori; i genitori consentono al figlio, corrispondentemente alla sua maturità, di organizzare liberamente la sua vita e, in affari importanti, tengono quanto possibile conto della sua opinione.
 
@@ -3567,7 +3607,7 @@ Il genitore che ha la cura del figlio può decidere autonomamente se:
 
 ##### II. Determinazione del luogo di dimora
 
-###### Art. 301a[^350]
+###### Art. 301a[^365]
 
 <sup>1</sup> L’autorità parentale include il diritto di determinare il luogo di dimora del figlio.
 
@@ -3584,9 +3624,9 @@ Se i genitori esercitano l’autorità parentale congiuntamente, un genitore pu�
 
 <sup>5</sup> Se necessario, i genitori si accordano, conformemente al bene del figlio, in merito a una modifica dell’autorità parentale, della custodia, delle relazioni personali e del contributo di mantenimento. Se non raggiungono un accordo, decide il giudice o l’autorità di protezione dei minori.
 
-##### III. Educazione[^351]
+##### III. Educazione[^366]
 
-###### Art. 302[^352]
+###### Art. 302[^367]
 
 <sup>1</sup> I genitori devono educare il figlio secondo la loro condizione, promuovendone e proteggendone lo sviluppo fisico, intellettuale e morale.
 
@@ -3594,9 +3634,9 @@ Se i genitori esercitano l’autorità parentale congiuntamente, un genitore pu�
 
 <sup>3</sup> A tal fine, essi devono cooperare appropriatamente con la scuola e, ove le circostanze lo richiedano, con le istituzioni pubbliche e d’utilità pubblica per l’aiuto alla gioventù.
 
-##### IV. Educazione religiosa[^353]
+##### IV. Educazione religiosa[^368]
 
-###### Art. 303[^354]
+###### Art. 303[^369]
 
 <sup>1</sup> I genitori dispongono dell’educazione religiosa.
 
@@ -3608,39 +3648,39 @@ Se i genitori esercitano l’autorità parentale congiuntamente, un genitore pu�
 
 ##### 1. Verso i terzi
 
-##### a. In genere[^355]
+##### a. In genere[^370]
 
-###### Art. 304[^356]
+###### Art. 304[^371]
 
 <sup>1</sup> I genitori rappresentano per legge il figlio verso i terzi, nella misura dell’autorità parentale che loro compete.
 
-<sup>2</sup> Se ambedue i genitori sono detentori dell’autorità parentale, i terzi di buona fede possono presumere che ciascun genitore agisca con il consenso dell’altro.[^357]
+<sup>2</sup> Se ambedue i genitori sono detentori dell’autorità parentale, i terzi di buona fede possono presumere che ciascun genitore agisca con il consenso dell’altro.[^372]
 
-<sup>3</sup> I genitori non possono, in rappresentanza del figlio, contrarre fideiussioni, costituire fondazioni né fare donazioni, fatti salvi i regali d’uso.[^358]
+<sup>3</sup> I genitori non possono, in rappresentanza del figlio, contrarre fideiussioni, costituire fondazioni né fare donazioni, fatti salvi i regali d’uso.[^373]
 
-##### b. Stato giuridico del figlio[^359]
+##### b. Stato giuridico del figlio[^374]
 
-###### Art. 305[^360]
+###### Art. 305[^375]
 
-<sup>1</sup> Il figlio capace di discernimento e sotto autorità parentale può, nei limiti posti dal diritto delle persone, acquistare diritti e contrarre obbligazioni con atti propri, nonché esercitare diritti strettamente personali.[^361]
+<sup>1</sup> Il figlio capace di discernimento e sotto autorità parentale può, nei limiti posti dal diritto delle persone, acquistare diritti e contrarre obbligazioni con atti propri, nonché esercitare diritti strettamente personali.[^376]
 
 <sup>2</sup> La sostanza del figlio risponde per le costui obbligazioni senza riguardo ai diritti dei genitori sulla medesima.
 
 ##### 2. Nei rapporti interni della comunione
 
-###### Art. 306[^362]
+###### Art. 306[^377]
 
 <sup>1</sup> Il figlio sotto l’autorità parentale e capace di discernimento può agire per la comunione domestica col consenso dei genitori, e in tal caso non obbliga se stesso, ma i genitori.
 
-<sup>2</sup> Se i genitori sono impediti di agire o i loro interessi in un affare sono in collisione con quelli del figlio, l’autorità di protezione dei minori nomina un curatore o provvede essa stessa all’affare.[^363]
+<sup>2</sup> Se i genitori sono impediti di agire o i loro interessi in un affare sono in collisione con quelli del figlio, l’autorità di protezione dei minori nomina un curatore o provvede essa stessa all’affare.[^378]
 
-<sup>3</sup> In caso di collisione di interessi, i poteri dei genitori decadono per legge nell’affare di cui si tratta.[^364]
+<sup>3</sup> In caso di collisione di interessi, i poteri dei genitori decadono per legge nell’affare di cui si tratta.[^379]
 
 ##### C. Protezione del figlio
 
 ##### I. Misure opportune
 
-###### Art. 307[^365]
+###### Art. 307[^380]
 
 <sup>1</sup> Se il bene del figlio è minacciato e i genitori non vi rimediano o non sono in grado di rimediarvi, l’autorità di protezione dei minori ordina le misure opportune per la protezione del figlio.
 
@@ -3648,21 +3688,21 @@ Se i genitori esercitano l’autorità parentale congiuntamente, un genitore pu�
 
 <sup>3</sup> L’autorità di protezione dei minori può segnatamente ammonire i genitori, gli affilianti od il figlio, impartire loro istruzioni per la cura, l’educazione o l’istruzione e designare una persona o un ufficio idoneo che abbia diritto di controllo e informazione.
 
-##### II. Curatela[^366]
+##### II. Curatela[^381]
 
-###### Art. 308[^367]
+###### Art. 308[^382]
 
 <sup>1</sup> Se le circostanze lo richiedono, l’autorità di protezione dei minori nomina al figlio un curatore, perché consigli ed aiuti i genitori nella cura del figlio.
 
-<sup>2</sup> L’autorità di protezione dei minori può conferire al curatore speciali poteri, segnatamente la rappresentanza del figlio per l’accertamento della paternità, per salvaguardarne il diritto al mantenimento o diritti d’altra natura e la vigilanza delle relazioni personali.[^368]
+<sup>2</sup> L’autorità di protezione dei minori può conferire al curatore speciali poteri, segnatamente la rappresentanza del figlio per l’accertamento della paternità, per salvaguardarne il diritto al mantenimento o diritti d’altra natura e la vigilanza delle relazioni personali.[^383]
 
 <sup>3</sup> L’autorità parentale può essere corrispondentemente limitata.
 
-###### Art. 309[^369]
+###### Art. 309[^384]
 
-##### III. Privazione del diritto di determinare il luogo di dimora[^370]
+##### III. Privazione del diritto di determinare il luogo di dimora[^385]
 
-###### Art. 310[^371]
+###### Art. 310[^386]
 
 <sup>1</sup> Quando il figlio non possa essere altrimenti sottratto al pericolo, l’autorità di protezione dei minori deve toglierlo alla custodia dei genitori, o dei terzi presso cui egli si trova, e ricoverarlo convenientemente.
 
@@ -3672,43 +3712,43 @@ Se i genitori esercitano l’autorità parentale congiuntamente, un genitore pu�
 
 ##### IV. Privazione dell’autorità parentale
 
-##### 1. D’ufficio[^372]
+##### 1. D’ufficio[^387]
 
-###### Art. 311[^373]
+###### Art. 311[^388]
 
 <sup>1</sup>
 
-Se altre misure per la protezione del figlio sono rimaste infruttuose o sembrano a priori insufficienti, l’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^374]
+Se altre misure per la protezione del figlio sono rimaste infruttuose o sembrano a priori insufficienti, l’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^389]
 
-- 1.[^375] quando per inesperienza, malattia, infermità, assenza, violenza o analoghi motivi non sono in grado di esercitarla debitamente;
+- 1.[^390] quando per inesperienza, malattia, infermità, assenza, violenza o analoghi motivi non sono in grado di esercitarla debitamente;
 - 2. quando non si sono curati seriamente del figlio o hanno violato gravemente i loro doveri nei suoi confronti.
 
 <sup>2</sup> Quando l’autorità parentale sia tolta ad entrambi i genitori, si procede alla nomina di un tutore.
 
 <sup>3</sup> Salvo esplicita disposizione contraria, la privazione dell’autorità parentale vale anche riguardo ai figli nascituri.
 
-##### 2. Col consenso dei genitori[^376]
+##### 2. Col consenso dei genitori[^391]
 
-###### Art. 312[^377]
+###### Art. 312[^392]
 
-L’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^378]
+L’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^393]
 
 - 1. quando ne facciano richiesta per motivi gravi;
 - 2. quando abbiano dato il consenso ad un’adozione futura del figlio da parte di terzi non designati.
 
 ##### V. Modificazione delle circostanze
 
-###### Art. 313[^379]
+###### Art. 313[^394]
 
 <sup>1</sup> In caso di modificazione delle circostanze, le misure prese per proteggere il figlio sono adattate alla nuova situazione.
 
-<sup>2</sup> In nessun caso può farsi luogo al ripristino dell’autorità parentale prima d’un anno dalla privazione.[^380]
+<sup>2</sup> In nessun caso può farsi luogo al ripristino dell’autorità parentale prima d’un anno dalla privazione.[^395]
 
 ##### VI. Procedura
 
 ##### 1. In genere
 
-###### Art. 314[^381]
+###### Art. 314[^396]
 
 <sup>1</sup> Le disposizioni sulla procedura davanti all’autorità di protezione degli adulti si applicano per analogia.
 
@@ -3718,7 +3758,7 @@ L’autorità di protezione dei minori priva i genitori dell’autorità parenta
 
 ##### 2. Audizione del figlio
 
-###### Art. 314a[^382]
+###### Art. 314a[^397]
 
 <sup>1</sup> Il figlio è sentito personalmente e in maniera adeguata dall’autorità di protezione dei minori o da un terzo incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano.
 
@@ -3728,7 +3768,7 @@ L’autorità di protezione dei minori priva i genitori dell’autorità parenta
 
 ##### 3. Rappresentanza del figlio
 
-###### Art. 314a<sup>bis</sup>[^383]
+###### Art. 314a<sup>bis</sup>[^398]
 
 <sup>1</sup> Se necessario, l’autorità di protezione dei minori ordina che il figlio sia rappresentato da un curatore, esperto in questioni assistenziali e giuridiche.
 
@@ -3742,7 +3782,7 @@ L’autorità di protezione dei minori esamina se occorra disporre una rappresen
 
 ##### 4. Ricovero in un istituto chiuso o in una clinica psichiatrica
 
-###### Art. 314b[^384]
+###### Art. 314b[^399]
 
 <sup>1</sup> Nel caso in cui il figlio debba essere ricoverato in un istituto chiuso o in una clinica psichiatrica, si applicano per analogia le disposizioni sulla protezione degli adulti relative al ricovero a scopo di assistenza.
 
@@ -3750,19 +3790,19 @@ L’autorità di protezione dei minori esamina se occorra disporre una rappresen
 
 ##### 5. Diritti di avviso
 
-###### Art. 314c[^385]
+###### Art. 314c[^400]
 
 <sup>1</sup> Quando l’integrità fisica, psichica o sessuale di un minorenne pare minacciata, chiunque può avvisarne l’autorità di protezione dei minori.
 
-<sup>2</sup> Se l’avviso è nell’interesse del minorenne, anche le persone vincolate dal segreto professionale secondo il Codice penale[^386] possono avvisare l’autorità di protezione dei minori. La presente disposizione non si applica agli ausiliari vincolati dal segreto professionale secondo il Codice penale.
+<sup>2</sup> Se l’avviso è nell’interesse del minorenne, anche le persone vincolate dal segreto professionale secondo il Codice penale[^401] possono avvisare l’autorità di protezione dei minori. La presente disposizione non si applica agli ausiliari vincolati dal segreto professionale secondo il Codice penale.
 
 ##### 6. Obblighi di avviso
 
-###### Art. 314d[^387]
+###### Art. 314d[^402]
 
 <sup>1</sup>
 
-Salvo che siano vincolate dal segreto professionale secondo il Codice penale[^388], le seguenti persone sono tenute ad avvisare l’autorità di protezione dei minori se vi sono indizi concreti che l’integrità fisica, psichica o sessuale di un minorenne è minacciata ed esse non possono rimediarvi nell’ambito della loro attività:
+Salvo che siano vincolate dal segreto professionale secondo il Codice penale[^403], le seguenti persone sono tenute ad avvisare l’autorità di protezione dei minori se vi sono indizi concreti che l’integrità fisica, psichica o sessuale di un minorenne è minacciata ed esse non possono rimediarvi nell’ambito della loro attività:
 
 - 1. i professionisti dei settori della medicina, della psicologia, delle cure, dell’accudimento, dell’educazione, della formazione, della consulenza sociale, della religione e dello sport che nella loro attività professionale sono regolarmente in contatto con minorenni;
 - 2. le persone che apprendono nello svolgimento di un’attività ufficiale che un minorenne versa in tali condizioni.
@@ -3773,23 +3813,23 @@ Salvo che siano vincolate dal segreto professionale secondo il Codice penale[^38
 
 ##### 7. Collaborazione e assistenza amministrativa
 
-###### Art. 314e[^389]
+###### Art. 314e[^404]
 
 <sup>1</sup> Le persone che partecipano al procedimento e i terzi sono tenuti a collaborare all’accertamento dei fatti. L’autorità di protezione dei minori prende le disposizioni necessarie per la salvaguardia di interessi degni di protezione. Se necessario, ordina l’esecuzione coattiva dell’obbligo di collaborare.
 
-<sup>2</sup> Le persone vincolate dal segreto professionale secondo il Codice penale[^390] possono collaborare senza farsi previamente liberare dal segreto professionale. La presente disposizione non si applica agli ausiliari vincolati dal segreto professionale secondo il Codice penale.
+<sup>2</sup> Le persone vincolate dal segreto professionale secondo il Codice penale[^405] possono collaborare senza farsi previamente liberare dal segreto professionale. La presente disposizione non si applica agli ausiliari vincolati dal segreto professionale secondo il Codice penale.
 
-<sup>3</sup> Le persone vincolate dal segreto professionale secondo il Codice penale sono tenute a collaborare se sono state autorizzate a farlo dal titolare del segreto o se, su richiesta dell’autorità di protezione dei minori, l’autorità superiore o l’autorità di vigilanza le ha liberate dal segreto professionale. È fatto salvo l’articolo 13 della legge del 23 giugno 2000[^391] sugli avvocati.
+<sup>3</sup> Le persone vincolate dal segreto professionale secondo il Codice penale sono tenute a collaborare se sono state autorizzate a farlo dal titolare del segreto o se, su richiesta dell’autorità di protezione dei minori, l’autorità superiore o l’autorità di vigilanza le ha liberate dal segreto professionale. È fatto salvo l’articolo 13 della legge del 23 giugno 2000[^406] sugli avvocati.
 
 <sup>4</sup> Le autorità amministrative e giudiziarie consegnano gli atti necessari, fanno rapporto e forniscono informazioni, sempre che non vi si oppongano interessi degni di protezione.
 
 ##### VII. Competenza
 
-##### 1. In genere[^392]
+##### 1. In genere[^407]
 
-###### Art. 315[^393]
+###### Art. 315[^408]
 
-<sup>1</sup> Le misure per la protezione del figlio sono ordinate dall’autorità di protezione dei minori del domicilio del figlio.[^394]
+<sup>1</sup> Le misure per la protezione del figlio sono ordinate dall’autorità di protezione dei minori del domicilio del figlio.[^409]
 
 <sup>2</sup> Se il figlio vive presso genitori affilianti o altrimenti fuori dalla comunione domestica dei genitori, ovvero se vi è pericolo nel ritardo, sono pure competenti le autorità del luogo di dimora del figlio.
 
@@ -3799,22 +3839,22 @@ Salvo che siano vincolate dal segreto professionale secondo il Codice penale[^38
 
 ##### a. Competenza del giudice
 
-###### Art. 315a[^395]
+###### Art. 315a[^410]
 
-<sup>1</sup> Se è chiamato a decidere sulle relazioni personali dei genitori con i figli, il giudice competente per il divorzio o la tutela dell’unione coniugale prende anche le misure necessarie per proteggere il figlio e ne affida l’esecuzione all’autorità di protezione dei minori.[^396]
+<sup>1</sup> Se è chiamato a decidere sulle relazioni personali dei genitori con i figli, il giudice competente per il divorzio o la tutela dell’unione coniugale prende anche le misure necessarie per proteggere il figlio e ne affida l’esecuzione all’autorità di protezione dei minori.[^411]
 
 <sup>2</sup> Il giudice può anche adeguare alle nuove circostanze le misure di protezione del figlio che sono già state prese.
 
 <sup>3</sup>
 
-Spetta tuttavia all’autorità di protezione dei minori:[^397]
+Spetta tuttavia all’autorità di protezione dei minori:[^412]
 
 - 1. continuare una procedura di protezione del figlio introdotta prima della procedura giudiziaria;
 - 2. ordinare le misure immediatamente necessarie alla protezione del figlio, quando sia prevedibile che il giudice non possa prenderle tempestivamente.
 
 ##### b. Modifica di misure giudiziarie
 
-###### Art. 315b[^398]
+###### Art. 315b[^413]
 
 <sup>1</sup>
 
@@ -3824,39 +3864,39 @@ Il giudice è competente a modificare le misure giudiziarie relative all’attri
 - 2. nella procedura di modifica della sentenza di divorzio, secondo le norme disciplinanti il divorzio;
 - 3. nella procedura di modifica delle misure a tutela dell’unione coniugale; le disposizioni sul divorzio sono applicabili per analogia.
 
-<sup>2</sup> Negli altri casi è competente l’autorità di protezione dei minori.[^399]
+<sup>2</sup> Negli altri casi è competente l’autorità di protezione dei minori.[^414]
 
 ##### VIII. Vigilanza sugli affiliati
 
-###### Art. 316[^400]
+###### Art. 316[^415]
 
 <sup>1</sup> L’affiliante abbisogna di un’autorizzazione dell’autorità di protezione dei minori o di un altro ufficio del suo domicilio designato dal diritto cantonale e soggiace alla loro vigilanza.
 
-<sup>1bis</sup> Se un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.[^401]
+<sup>1bis</sup> Se un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.[^416]
 
 <sup>2</sup> Il Consiglio federale emana norme esecutive.
 
 ##### IX. Cooperazione dell’aiuto alla gioventù
 
-###### Art. 317[^402]
+###### Art. 317[^417]
 
 I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra autorità ed uffici nel campo della protezione dell’infanzia secondo il diritto civile, in quello del diritto penale per gli adolescenti ed in genere dell’aiuto alla gioventù.
 
-#### Capo quarto: Della sostanza del figlio[^403]
+#### Capo quarto: Della sostanza del figlio[^418]
 
 ##### A. Amministrazione
 
-###### Art. 318[^404]
+###### Art. 318[^419]
 
 <sup>1</sup> I genitori hanno il diritto e il dovere di amministrare la sostanza del figlio finché è soggetto alla loro autorità.
 
-<sup>2</sup> Se muore uno dei genitori, il genitore superstite deve consegnare all’autorità di protezione dei minori un inventario della sostanza del figlio.[^405]
+<sup>2</sup> Se muore uno dei genitori, il genitore superstite deve consegnare all’autorità di protezione dei minori un inventario della sostanza del figlio.[^420]
 
-<sup>3</sup> L’autorità di protezione dei minori, se lo ritiene opportuno visti il genere e l’importanza della sostanza del figlio e le condizioni personali dei genitori, ordina la compilazione di un inventario o la consegna periodica di conti e rapporti.[^406]
+<sup>3</sup> L’autorità di protezione dei minori, se lo ritiene opportuno visti il genere e l’importanza della sostanza del figlio e le condizioni personali dei genitori, ordina la compilazione di un inventario o la consegna periodica di conti e rapporti.[^421]
 
 ##### B. Impiego dei redditi
 
-###### Art. 319[^407]
+###### Art. 319[^422]
 
 <sup>1</sup> I genitori possono impiegare i redditi della sostanza del figlio per il suo mantenimento, la sua educazione e istruzione e, in quanto l’equità lo richieda, anche per i bisogni dell’economia domestica.
 
@@ -3864,7 +3904,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ##### C. Prelevamento sulla sostanza del figlio
 
-###### Art. 320[^408]
+###### Art. 320[^423]
 
 <sup>1</sup> Versamenti a tacitazione, risarcimenti e analoghe prestazioni possono essere adoperati per il mantenimento del figlio, in rate corrispondenti ai bisogni correnti.
 
@@ -3874,7 +3914,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ##### I. Liberalità
 
-###### Art. 321[^409]
+###### Art. 321[^424]
 
 <sup>1</sup> I genitori non possono adoperare i redditi della sostanza che il figlio ha ricevuto sotto questa espressa condizione o che gli fu data perché frutti interesse a suo favore, o come libretto di risparmio.
 
@@ -3882,7 +3922,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ##### II. Porzione legittima
 
-###### Art. 322[^410]
+###### Art. 322[^425]
 
 <sup>1</sup> Per disposizione a causa di morte, anche la porzione legittima del figlio può essere esclusa dall’amministrazione parentale.
 
@@ -3890,7 +3930,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ##### III. Provento del lavoro, assegno professionale
 
-###### Art. 323[^411]
+###### Art. 323[^426]
 
 <sup>1</sup> Il figlio ha l’amministrazione e il godimento di ciò che guadagna col proprio lavoro e di quanto gli anticipano i genitori sulla sua sostanza per l’esercizio del mestiere o della professione.
 
@@ -3900,7 +3940,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ##### I. Misure opportune
 
-###### Art. 324[^412]
+###### Art. 324[^427]
 
 <sup>1</sup> Se la diligente amministrazione non è sufficientemente garantita, l’autorità di protezione dei minori ordina le misure opportune per la protezione della sostanza del figlio.
 
@@ -3910,7 +3950,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ##### II. Privazione dell’amministrazione
 
-###### Art. 325[^413]
+###### Art. 325[^428]
 
 <sup>1</sup> Quando la sostanza del figlio non possa essere altrimenti sottratta al pericolo, l’autorità di protezione dei minori ne affida l’amministrazione a un curatore.
 
@@ -3922,13 +3962,13 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ##### I. Restituzione
 
-###### Art. 326[^414]
+###### Art. 326[^429]
 
 Cessando l’autorità o l’amministrazione parentale, i genitori devono consegnare la sostanza al figlio divenuto maggiorenne o al suo rappresentante legale sulla scorta di un rendiconto.
 
 ##### II. Responsabilità
 
-###### Art. 327[^415]
+###### Art. 327[^430]
 
 <sup>1</sup> I genitori sono responsabili per la restituzione come un mandatario.
 
@@ -3936,7 +3976,7 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 
 <sup>3</sup> Non devono alcun risarcimento per ciò che avessero consumato per il figlio o l’economia domestica nei limiti dei loro diritti.
 
-#### Capo quinto:[^416] Dei minorenni sotto tutela
+#### Capo quinto:[^431] Dei minorenni sotto tutela
 
 ##### A. Principio
 
@@ -3968,23 +4008,23 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 ##### A. Persone obbligate
 
-###### Art. 328[^417]
+###### Art. 328[^432]
 
 <sup>1</sup> Chi vive in condizioni agiate è tenuto a soccorrere i parenti in linea ascendente e discendente quando senza di ciò essi cadessero nel bisogno.
 
-<sup>2</sup> È fatto salvo l’obbligo di mantenimento dei genitori e del coniuge o del partner registrato.[^418]
+<sup>2</sup> È fatto salvo l’obbligo di mantenimento dei genitori e del coniuge o del partner registrato.[^433]
 
-##### B. Oggetto e modo dell’azione<sup>[^419]</sup>
+##### B. Oggetto e modo dell’azione<sup>[^434]</sup>
 
 ###### Art. 329
 
 <sup>1</sup> L’azione di assistenza è proposta contro gli obbligati, secondo l’ordine dei loro diritti ereditari, ed ha per oggetto le prestazioni necessarie al mantenimento dell’istante, compatibilmente con le condizioni dell’obbligato.
 
-<sup>1bis</sup> L’azione di assistenza non può essere proposta se la situazione di bisogno è dovuta a una limitazione dell’attività lucrativa al fine di prendersi cura dei propri figli.[^420]
+<sup>1bis</sup> L’azione di assistenza non può essere proposta se la situazione di bisogno è dovuta a una limitazione dell’attività lucrativa al fine di prendersi cura dei propri figli.[^435]
 
-<sup>2</sup> Se, per circostanze speciali, appaia iniquo esigere le prestazioni dall’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.[^421]
+<sup>2</sup> Se, per circostanze speciali, appaia iniquo esigere le prestazioni dall’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.[^436]
 
-<sup>3</sup> Le disposizioni sull’azione di mantenimento del figlio e sulla trasmissione del suo diritto all’ente pubblico si applicano per analogia.[^422]
+<sup>3</sup> Le disposizioni sull’azione di mantenimento del figlio e sulla trasmissione del suo diritto all’ente pubblico si applicano per analogia.[^437]
 
 ##### C. Assistenza di trovatelli
 
@@ -4002,7 +4042,7 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 <sup>1</sup> Quando le persone che in virtù di legge o di contratto o di consuetudine vivono in comunione domestica abbiano un capo, questo esercita la potestà domestica.
 
-<sup>2</sup> La potestà domestica si estende su tutte le persone che prendono parte all’economia comune quali parenti od affini, oppure in virtù di un rapporto di lavoro quali lavoratori od in qualità analoga[^423].[^424]
+<sup>2</sup> La potestà domestica si estende su tutte le persone che prendono parte all’economia comune quali parenti od affini, oppure in virtù di un rapporto di lavoro quali lavoratori od in qualità analoga[^438].[^439]
 
 ##### B. Effetti
 
@@ -4020,9 +4060,9 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 ###### Art. 333
 
-<sup>1</sup> Il capo di famiglia è responsabile del danno cagionato da un membro della comunione minorenne o affetto da disabilità mentale o turba psichica o sotto curatela generale, in quanto non possa dimostrare di avere adoperato nella vigilanza la diligenza ordinaria e richiesta dalle circostanze.[^425]
+<sup>1</sup> Il capo di famiglia è responsabile del danno cagionato da un membro della comunione minorenne o affetto da disabilità mentale o turba psichica o sotto curatela generale, in quanto non possa dimostrare di avere adoperato nella vigilanza la diligenza ordinaria e richiesta dalle circostanze.[^440]
 
-<sup>2</sup> Il capo di famiglia deve provvedere affinché un membro della comunione affetto da disabilità mentale o da turba psichica non esponga sé stesso o altri a pericolo o danno.[^426]
+<sup>2</sup> Il capo di famiglia deve provvedere affinché un membro della comunione affetto da disabilità mentale o da turba psichica non esponga sé stesso o altri a pericolo o danno.[^441]
 
 <sup>3</sup> Ove occorra, si rivolgerà all’autorità competente per i provvedimenti necessari.
 
@@ -4030,7 +4070,7 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 ##### 1. Condizioni
 
-###### Art. 334[^427]
+###### Art. 334[^442]
 
 <sup>1</sup> I figli maggiorenni o gli abiatici che, convivendo coi genitori o con gli avi, hanno conferito alla comunione il loro lavoro od i loro guadagni, possono chiedere un’equa indennità.
 
@@ -4038,7 +4078,7 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 ##### 2. Procedura
 
-###### Art. 334<sup>bis</sup>[^428]
+###### Art. 334<sup>bis</sup>[^443]
 
 <sup>1</sup> L’indennità spettante ai figli o agli abiatici può essere fatta valere alla morte del debitore.
 
@@ -4182,11 +4222,11 @@ L’indivisione si scioglie:
 
 <sup>3</sup> Del resto la compartecipazione è soggetta alle regole generali della indivisione.
 
-###### Art. 349 a 358[^429]
+###### Art. 349 a 358[^444]
 
-###### Art. 359[^430]
+###### Art. 359[^445]
 
-## Parte terza:[^431] Della protezione degli adulti
+## Parte terza:[^446] Della protezione degli adulti
 
 ### Titolo decimo: Delle misure precauzionali personali e delle misure applicabili per legge
 
@@ -4226,6 +4266,8 @@ L’indivisione si scioglie:
 
 <sup>3</sup> Un nuovo mandato sostituisce il precedente, anche senza revoca espressa, eccetto che se ne riveli un indubbio complemento.
 
+**<br>**
+
 ##### C. Convalida e accettazione
 
 ###### Art. 363
@@ -4241,7 +4283,7 @@ Qualora il mandato sussista, l’autorità di protezione degli adulti verifica s
 - 3. il mandatario è idoneo ai suoi compiti; e
 - 4. sono necessarie ulteriori misure di protezione degli adulti.
 
-<sup>3</sup> Se il mandatario accetta il mandato, l’autorità lo rende attento agli obblighi derivanti dalle disposizioni del Codice delle obbligazioni[^432] sul mandato e gli consegna un documento che attesta i poteri conferitigli.
+<sup>3</sup> Se il mandatario accetta il mandato, l’autorità lo rende attento agli obblighi derivanti dalle disposizioni del Codice delle obbligazioni[^447] sul mandato e gli consegna un documento che attesta i poteri conferitigli.
 
 ##### D. Interpretazione e completamento
 
@@ -4253,7 +4295,7 @@ Il mandatario può chiedere all’autorità di protezione degli adulti di interp
 
 ###### Art. 365
 
-<sup>1</sup> Il mandatario rappresenta il mandante nei limiti del mandato conferitogli e adempie i suoi compiti con diligenza e conformemente alle disposizioni del Codice delle obbligazioni[^433] sul mandato.
+<sup>1</sup> Il mandatario rappresenta il mandante nei limiti del mandato conferitogli e adempie i suoi compiti con diligenza e conformemente alle disposizioni del Codice delle obbligazioni[^448] sul mandato.
 
 <sup>2</sup> Se devono essere compiuti atti o negozi non contemplati dal mandato o se in un determinato affare gli interessi del mandatario sono in collisione con quelli del mandante, il mandatario ne informa senza indugio l’autorità di protezione degli adulti.
 
@@ -4304,6 +4346,8 @@ Il mandatario può chiedere all’autorità di protezione degli adulti di interp
 <sup>2</sup> Egli può anche designare una persona fisica che discuta i provvedimenti medici con il medico curante e decida in suo nome nel caso in cui divenga incapace di discernimento. Può impartire istruzioni alla persona designata.
 
 <sup>3</sup> Può prendere disposizioni alternative per il caso in cui la persona designata non sia idonea a svolgere il compito, non accetti il mandato o lo disdica.
+
+**<br>**
 
 ##### B. Costituzione e revoca
 
@@ -4363,7 +4407,7 @@ Il diritto di rappresentanza comprende:
 
 ###### Art. 375
 
-Le disposizioni del Codice delle obbligazioni[^434] sul mandato si applicano per analogia all’esercizio del diritto di rappresentanza.
+Le disposizioni del Codice delle obbligazioni[^449] sul mandato si applicano per analogia all’esercizio del diritto di rappresentanza.
 
 ##### C. Intervento dell’autorità di protezione degli adulti
 
@@ -4483,6 +4527,8 @@ L’istituto di accoglienza o di cura può restringere la libertà di movimento 
 <sup>2</sup> Se constata che la misura restrittiva non soddisfa le condizioni legali, l’autorità di protezione degli adulti la modifica o la revoca oppure ordina una misura ufficiale di protezione degli adulti. Se necessario informa l’autorità preposta alla vigilanza sull’istituto.
 
 <sup>3</sup> Ogni domanda che solleciti una decisione dell’autorità di protezione degli adulti deve esserle trasmessa senza indugio.
+
+**<br>**
 
 ##### C. Protezione della personalità
 
@@ -4640,7 +4686,7 @@ L’amministrazione di sostegno e le curatele di rappresentanza e di cooperazion
 
 <sup>1</sup> L’autorità di protezione degli adulti nomina quale curatore una persona fisica che sia idonea, dal profilo personale e delle competenze, ad adempiere i compiti previsti, disponga del tempo necessario e svolga personalmente i suoi compiti. In circostanze particolari possono essere nominati più curatori.
 
-<sup>2</sup> Può essere nominato curatore soltanto chi vi abbia acconsentito.[^435]
+<sup>2</sup> Può essere nominato curatore soltanto chi vi abbia acconsentito.[^450]
 
 <sup>3</sup> L’autorità di protezione degli adulti si adopera affinché siano forniti al curatore l’istruzione, la consulenza e il sostegno necessari.
 
@@ -4760,7 +4806,7 @@ Il curatore mette a libera disposizione dell’interessato importi adeguati prel
 
 ###### Art. 413
 
-<sup>1</sup> Il curatore adempie i suoi compiti con la stessa diligenza cui è tenuto il mandatario secondo le disposizioni del Codice delle obbligazioni[^436].
+<sup>1</sup> Il curatore adempie i suoi compiti con la stessa diligenza cui è tenuto il mandatario secondo le disposizioni del Codice delle obbligazioni[^451].
 
 <sup>2</sup> Il curatore è tenuto alla discrezione, eccetto che interessi preponderanti vi si oppongano.
 
@@ -5098,9 +5144,9 @@ L’interessato o una persona a lui vicina può, per scritto, adire il giudice c
 
 <sup>1</sup> Quando una persona pare bisognosa d’aiuto, chiunque può avvisarne l’autorità di protezione degli adulti. Sono fatte salve le disposizioni sul segreto professionale.
 
-<sup>2</sup> Chiunque, nello svolgimento di un’attività ufficiale, apprende che una persona versa in tali condizioni è tenuto ad avvisarne l’autorità di protezione degli adulti se non può rimediarvi nell’ambito della sua attività. Sono fatte salve le disposizioni sul segreto professionale.[^437]
+<sup>2</sup> Chiunque, nello svolgimento di un’attività ufficiale, apprende che una persona versa in tali condizioni è tenuto ad avvisarne l’autorità di protezione degli adulti se non può rimediarvi nell’ambito della sua attività. Sono fatte salve le disposizioni sul segreto professionale.[^452]
 
-<sup>3</sup> I Cantoni possono prevedere ulteriori obblighi di avviso.[^438]
+<sup>3</sup> I Cantoni possono prevedere ulteriori obblighi di avviso.[^453]
 
 ##### B. Esame della competenza
 
@@ -5150,7 +5196,7 @@ L’interessato o una persona a lui vicina può, per scritto, adire il giudice c
 
 <sup>1</sup> Le persone che partecipano al procedimento e i terzi sono tenuti a collaborare all’accertamento dei fatti. L’autorità di protezione degli adulti prende le disposizioni necessarie per la salvaguardia di interessi degni di protezione. Se necessario, ordina l’esecuzione coattiva dell’obbligo di collaborare.
 
-<sup>2</sup> I medici, i dentisti, i farmacisti, le levatrici, i chiropratici e gli psicologi, nonché i loro ausiliari, sono tenuti a collaborare soltanto se sono stati autorizzati a farlo dal titolare del segreto o se, su loro richiesta o su richiesta dell’autorità di protezione degli adulti, l’autorità superiore o l’autorità di vigilanza li ha liberati dal segreto professionale.[^439]
+<sup>2</sup> I medici, i dentisti, i farmacisti, le levatrici, i chiropratici e gli psicologi, nonché i loro ausiliari, sono tenuti a collaborare soltanto se sono stati autorizzati a farlo dal titolare del segreto o se, su loro richiesta o su richiesta dell’autorità di protezione degli adulti, l’autorità superiore o l’autorità di vigilanza li ha liberati dal segreto professionale.[^454]
 
 <sup>3</sup> Non sono tenuti a collaborare gli ecclesiastici, gli avvocati, i difensori e i mediatori, nonché gli ex curatori che avevano patrocinato l’interessato nel procedimento.
 
@@ -5319,9 +5365,9 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 ###### Art. 455
 
-<sup>1</sup> Il diritto al risarcimento del danno o alla riparazione morale si prescrive secondo le disposizioni del Codice delle obbligazioni[^440] sugli atti illeciti.[^441]
+<sup>1</sup> Il diritto al risarcimento del danno o alla riparazione morale si prescrive secondo le disposizioni del Codice delle obbligazioni[^455] sugli atti illeciti.[^456]
 
-<sup>2</sup> Se il fatto commesso dalla persona che ha cagionato il danno costituisce un fatto punibile, il diritto al risarcimento del danno o alla riparazione morale si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^442]
+<sup>2</sup> Se il fatto commesso dalla persona che ha cagionato il danno costituisce un fatto punibile, il diritto al risarcimento del danno o alla riparazione morale si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^457]
 
 <sup>3</sup> Se la lesione risulta dall’emanazione o dall’esecuzione di una misura permanente, la prescrizione del diritto nei confronti del Cantone non comincia prima che la misura stessa decada o sia continuata da un altro Cantone.
 
@@ -5329,13 +5375,13 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 ###### Art. 456
 
-La responsabilità del mandatario designato con mandato precauzionale, nonché quella del coniuge o del partner registrato di una persona incapace di discernimento ovvero quella del rappresentante in caso di provvedimenti medici è retta dalle disposizioni del Codice delle obbligazioni[^443] sul mandato, sempre che gli stessi non siano investiti di una curatela.
+La responsabilità del mandatario designato con mandato precauzionale, nonché quella del coniuge o del partner registrato di una persona incapace di discernimento ovvero quella del rappresentante in caso di provvedimenti medici è retta dalle disposizioni del Codice delle obbligazioni[^458] sul mandato, sempre che gli stessi non siano investiti di una curatela.
 
 # Libro terzo: Del diritto successorio
 
 ## Parte prima: Degli eredi
 
-### Titolo tredicesimo: Degli eredi legittimi[^444]
+### Titolo tredicesimo: Degli eredi legittimi[^459]
 
 #### A. Eredi parenti
 
@@ -5377,31 +5423,31 @@ La responsabilità del mandatario designato con mandato precauzionale, nonché q
 
 ##### IV. Estensione del diritto di successione
 
-###### Art. 460[^445]
+###### Art. 460[^460]
 
 Il diritto di successione dei parenti cessa con la stirpe degli avi.
 
-###### Art. 461[^446]
+###### Art. 461[^461]
 
-#### B. Coniuge superstite e partner registrato superstite<sup>[^447]</sup>
+#### B. Coniuge superstite e partner registrato superstite<sup>[^462]</sup>
 
-###### Art. 462[^448]
+###### Art. 462[^463]
 
-Il coniuge superstite o il partner registrato superstite riceve:[^449]
+Il coniuge superstite o il partner registrato superstite riceve:[^464]
 
 - 1. in concorso con i discendenti, la metà della successione;
 - 2. in concorso con eredi della stirpe dei genitori, tre quarti della successione;
 - 3. se non vi sono né discendenti né eredi della stirpe dei genitori, l’intera successione.
 
-###### Art. 463 e 464[^450]
+###### Art. 463 e 464[^465]
 
 #### C. ...
 
-###### Art. 465[^451]
+###### Art. 465[^466]
 
 #### D. Enti pubblici
 
-###### Art. 466[^452]
+###### Art. 466[^467]
 
 Se il defunto non lascia eredi, la successione è devoluta al Cantone in cui egli ha avuto l’ultimo domicilio od al Comune designato dal diritto di questo Cantone.
 
@@ -5417,7 +5463,7 @@ Chi è capace di discernimento ed ha compito gli anni diciotto può, nei limiti 
 
 ##### B. Per contratto successorio
 
-###### Art. 468[^453]
+###### Art. 468[^468]
 
 <sup>1</sup> Chi è capace di discernimento ed ha compiuto gli anni diciotto può concludere un contratto successorio in qualità di disponente.
 
@@ -5441,33 +5487,40 @@ Chi è capace di discernimento ed ha compito gli anni diciotto può, nei limiti 
 
 ###### Art. 470
 
-<sup>1</sup> Chi muore lasciando discendenti, genitori, il coniuge o il partner registrato può disporre per causa di morte della parte dei suoi beni eccedente la loro porzione legittima.[^454]
+<sup>1</sup> Chi muore lasciando discendenti, il coniuge o il partner registrato può disporre per causa di morte della parte dei suoi beni eccedente la loro porzione legittima.[^469]
 
 <sup>2</sup> Chi non lascia eredi in questi gradi può disporre per causa di morte di tutti i suoi beni.
 
 ##### II. Porzione legittima
 
-###### Art. 471[^455]
+###### Art. 471[^470]
 
-La porzione legittima è:
+La porzione legittima è della metà della quota ereditaria.
 
-- 1. di tre quarti della quota ereditaria per i discendenti;
-- 2. della metà per ciascuno dei genitori;
-- 3.[^456] della metà per il coniuge superstite o il partner registrato superstite.
+##### III. Perdita della porzione legittima durante la procedura di divorzio
 
-##### III. …
+###### Art. 472[^471]
 
-###### Art. 472[^457]
+<sup>1</sup>
 
-##### IV. Liberalità al coniuge superstite
+In caso di morte del disponente durante una procedura di divorzio, il coniuge superstite perde la porzione legittima se:
 
-###### Art. 473
+- 1. la procedura è stata introdotta su richiesta comune o continuata conformemente alle disposizioni sul divorzio su richiesta comune; o
+- 2. i coniugi hanno vissuto separati per due anni almeno.
 
-<sup>1</sup> Mediante disposizione a causa di morte, il disponente può lasciare al coniuge superstite, in concorso con i discendenti comuni, l’usufrutto di tutta la porzione che competerebbe a questi.[^458]
+<sup>2</sup> In tal caso le porzioni legittime sono calcolate come se il disponente non fosse stato sposato.
 
-<sup>2</sup> Questo usufrutto tien luogo della legittima del coniuge in concorso con questi discendenti. Oltre a tale usufrutto, la porzione disponibile è di un quarto della successione.[^459]
+<sup>3</sup> I capoversi 1 e 2 si applicano per analogia allo scioglimento dell’unione domestica registrata.
 
-<sup>3</sup> Passando ad altre nozze, il coniuge superstite perde l’usufrutto di quella parte della successione che, al momento dell’aperta successione, non avrebbe potuto essere gravata di usufrutto secondo le disposizioni ordinarie sulla legittima dei discendenti.[^460]
+##### IV. Usufrutto
+
+###### Art. 473[^472]
+
+<sup>1</sup> A prescindere dall’uso che fa della quota disponibile, il disponente può, mediante disposizione a causa di morte, lasciare al coniuge o al partner registrato superstite, in concorso con i discendenti comuni, l’usufrutto di tutta la porzione che competerebbe a questi ultimi.
+
+<sup>2</sup> Questo usufrutto tien luogo della quota ereditaria legale del coniuge o del partner registrato in concorso con questi discendenti. Oltre a tale usufrutto, la porzione disponibile è della metà della successione.
+
+<sup>3</sup> Passando ad altre nozze o costituendo un’unione domestica registrata, il coniuge superstite perde l’usufrutto di quella parte della successione che, al momento dell’aperta successione, non avrebbe potuto essere gravata di usufrutto secondo le disposizioni ordinarie sulla legittima dei discendenti. La presente disposizione si applica per analogia se il partner registrato superstite costituisce una nuova unione domestica registrata o si sposa.
 
 ##### V. Computo della porzione disponibile
 
@@ -5485,11 +5538,13 @@ La porzione legittima è:
 
 Le liberalità fra vivi sono computate nella sostanza in quanto sono soggette all’azione di riduzione.
 
-##### 3. Polizze di assicurazione
+##### 3. Polizze di assicurazione e previdenza individuale vincolata
 
-###### Art. 476
+###### Art. 476[^473]
 
-Le polizze di assicurazione sulla vita del disponente, costituite a favore di un terzo con atto tra i vivi o con disposizione a causa di morte, e quelle che vivendo il disponente furono trasferite a titolo gratuito ad un terzo, sono computate nella successione per il valore di riscatto al momento della morte del disponente stesso.
+<sup>1</sup> Le polizze di assicurazione sulla vita del disponente, comprese quelle sottoscritte nell’ambito della previdenza individuale vincolata, costituite a favore di un terzo con atto tra i vivi o con disposizione a causa di morte, e quelle che vivendo il disponente furono trasferite a titolo gratuito ad un terzo, sono computate nella successione per il valore di riscatto al momento della morte del disponente stesso.
+
+<sup>2</sup> Sono computate nella successione anche le pretese dei beneficiari derivanti dalla previdenza individuale vincolata del defunto presso una fondazione bancaria.
 
 ##### B. Diseredazione
 
@@ -5550,7 +5605,7 @@ Mediante disposizione a causa di morte, l’erede può essere privato della legi
 
 <sup>3</sup> Gli oneri e le condizioni senza senso o meramente vessatorie per i terzi si hanno per non apposti.
 
-<sup>4</sup> La liberalità per disposizione a causa di morte fatta a un animale equivale all’onere di prendersi cura dell’animale in maniera appropriata.[^461]
+<sup>4</sup> La liberalità per disposizione a causa di morte fatta a un animale equivale all’onere di prendersi cura dell’animale in maniera appropriata.[^474]
 
 ##### C. Istituzione d’erede
 
@@ -5650,7 +5705,7 @@ Il disponente può designare una o più persone, a cui debbano essere devoluti l
 
 ##### V. Discendenti incapaci di discernimento
 
-###### Art. 492a[^462]
+###### Art. 492a[^475]
 
 <sup>1</sup> Se un discendente durevolmente incapace di discernimento non lascia discendenti né coniuge, il disponente può prevedere la sostituzione fedecommissaria sulla rimanenza.
 
@@ -5674,7 +5729,12 @@ Il disponente può designare una o più persone, a cui debbano essere devoluti l
 
 <sup>2</sup> Egli conserva la libera disposizione del suo patrimonio.
 
-<sup>3</sup> Le disposizioni a causa di morte e le donazioni incompatibili con le sue obbligazioni derivanti dal contratto successorio possono essere contestate.
+<sup>3</sup>
+
+Le disposizioni a causa di morte e le liberalità tra vivi, eccettuati i regali d’uso, possono tuttavia essere contestate nella misura in cui:
+
+- 1. siano incompatibili con le obbligazioni derivanti dal contratto successorio, segnatamente se riducono i benefici che ne derivano; e
+- 2. non siano state fatte salve in tale contratto.[^476]
 
 ##### II. Rinuncia d’eredità
 
@@ -5754,7 +5814,7 @@ Il testamento pubblico si fa, con l’intervento di due testimoni, davanti un fu
 
 ###### Art. 503
 
-<sup>1</sup> Non possono cooperare alla confezione del testamento, né come funzionari, né come testimoni, le persone che non hanno l’esercizio della capacità civile, o che sono private dell’esercizio dei diritti civici a seguito di sentenza penale[^463], o che non sanno leggere o scrivere, nonché i parenti in linea retta, i fratelli e le sorelle del testatore ed i loro coniugi, ed il coniuge del testatore stesso.[^464]
+<sup>1</sup> Non possono cooperare alla confezione del testamento, né come funzionari, né come testimoni, le persone che non hanno l’esercizio della capacità civile, o che sono private dell’esercizio dei diritti civici a seguito di sentenza penale[^477], o che non sanno leggere o scrivere, nonché i parenti in linea retta, i fratelli e le sorelle del testatore ed i loro coniugi, ed il coniuge del testatore stesso.[^478]
 
 <sup>2</sup> Il testamento non può contenere alcuna disposizione a favore del funzionario che lo redige, né dei testimoni, né dei parenti consanguinei in linea retta o dei fratelli, sorelle o coniugi dei medesimi.
 
@@ -5768,7 +5828,7 @@ I Cantoni devono provvedere affinché i funzionari incaricati della confezione d
 
 ###### Art. 505
 
-<sup>1</sup> Il testamento olografo dev’essere scritto e firmato a mano dal testatore stesso, dal principio alla fine, compresa l’indicazione dell’anno, del mese e del giorno in cui fu scritto.[^465]
+<sup>1</sup> Il testamento olografo dev’essere scritto e firmato a mano dal testatore stesso, dal principio alla fine, compresa l’indicazione dell’anno, del mese e del giorno in cui fu scritto.[^479]
 
 <sup>2</sup> I Cantoni devono provvedere a che tali disposizioni possano essere consegnate, aperte o chiuse, in custodia ad un pubblico ufficio.
 
@@ -5912,7 +5972,7 @@ La disposizione a causa di morte può essere giudizialmente annullata:
 
 ##### II. Vizi di forma
 
-##### 1. In genere<sup>[^466]</sup>
+##### 1. In genere<sup>[^480]</sup>
 
 ###### Art. 520
 
@@ -5924,7 +5984,7 @@ La disposizione a causa di morte può essere giudizialmente annullata:
 
 ##### 2. In caso di testamento olografo
 
-###### Art. 520a[^467]
+###### Art. 520a[^481]
 
 Se l’indicazione dell’anno, del mese e del giorno della confezione di un testamento olografo manca o è inesatta, il testamento può essere annullato soltanto se i dati temporali necessari non possono essere determinati in altro modo e se la data è necessaria per determinare la capacità di disporre l’ordine cronologico di più testamenti o un’altra questione relativa alla validità del testamento.
 
@@ -5944,17 +6004,23 @@ Se l’indicazione dell’anno, del mese e del giorno della confezione di un tes
 
 ##### 1. In genere
 
-###### Art. 522
+###### Art. 522[^482]
 
-<sup>1</sup> Gli eredi che non ottengono l’importo della loro legittima possono pretendere che le disposizioni eccedenti la porzione disponibile sieno ridotte alla giusta misura.
+<sup>1</sup>
 
-<sup>2</sup> Se la disposizione contiene delle prescrizioni circa le quote dei singoli eredi legittimi, queste si devono considerare come semplici prescrizioni relative alla divisione, eccettoché una diversa intenzione non risulti dalla disposizione stessa.
+Gli eredi che ottengono un importo inferiore alla loro legittima possono proporre l’azione di riduzione, finché sia reintegrata la legittima, contro:
 
-##### 2. Per gli eredi legittimari
+- 1. gli acquisti a causa di morte risultanti dalla legge;
+- 2. le liberalità a causa di morte; e
+- 3. le liberalità fra vivi.
 
-###### Art. 523
+<sup>2</sup> Se una disposizione a causa di morte contiene prescrizioni circa le quote dei singoli eredi legittimi, queste si devono considerare come semplici prescrizioni relative alla divisione, eccettoché una diversa intenzione non risulti dalla disposizione stessa.
 
-Se la disposizione a causa di morte contiene liberalità a favore di più eredi legittimari, la riduzione in caso di sorpasso della porzione disponibile avviene tra i coeredi in proporzione degli importi attribuiti a ciascun d’essi in più della sua legittima.
+##### 2. Eredi legittimari
+
+###### Art. 523[^483]
+
+Gli acquisti a causa di morte risultanti dalla legge e le liberalità a causa di morte di cui beneficiano gli eredi legittimari possono essere ridotti in proporzione all’importo eccedente la loro legittima.
 
 ##### 3. Diritti dei creditori
 
@@ -6001,11 +6067,13 @@ Soggiacciono alla riduzione come le disposizioni a causa di morte:
 
 <sup>2</sup> Se la riduzione dev’essere sopportata dal beneficato di un contratto successorio, egli può ripetere una corrispondente parte della controprestazione fatta al disponente.
 
-##### 4. Polizze di assicurazione
+##### 4. Polizze di assicurazione e previdenza individuale vincolata
 
-###### Art. 529
+###### Art. 529[^484]
 
-Le polizze d’assicurazione sulla vita del disponente, costituite a favore di un terzo per atto tra i vivi o per disposizione a causa di morte e quelle che vivendo il disponente furono trasferite a titolo gratuito ad un terzo, sono soggette all’azione di riduzione per il loro valore di riscatto.
+<sup>1</sup> Le polizze di assicurazione sulla vita del disponente, comprese quelle sottoscritte nell’ambito della previdenza individuale vincolata, costituite a favore di un terzo con atto tra i vivi o con disposizione a causa di morte e quelle che vivendo il disponente furono trasferite a titolo gratuito ad un terzo, sono soggette all’azione di riduzione per il loro valore di riscatto.
+
+<sup>2</sup> Sono soggette a riduzione anche le pretese dei beneficiari derivanti dalla previdenza individuale vincolata del defunto presso una fondazione bancaria.
 
 ##### 5. Usufrutti e rendite
 
@@ -6015,15 +6083,29 @@ Ove il disponente abbia gravato la sua successione di usufrutti o di rendite in 
 
 ##### 6. Sostituzione di eredi
 
-###### Art. 531[^468]
+###### Art. 531[^485]
 
 La sostituzione fedecommissaria è nulla riguardo all’erede legittimario in quanto sia lesiva della legittima; è fatta salva la disposizione sui discendenti incapaci di discernimento.
 
 ##### III. Ordine della riduzione
 
-###### Art. 532
+###### Art. 532[^486]
 
-Soggiacciono alla riduzione anzitutto le disposizioni a causa di morte, poscia le liberalità tra i vivi, procedendo dalla più recente alla più remota, finché sia reintegrata la legittima.
+<sup>1</sup>
+
+Soggiacciono alla riduzione, nel seguente ordine, finché sia reintegrata la legittima:
+
+- 1. gli acquisti a causa di morte risultanti dalla legge;
+- 2. le liberalità a causa di morte;
+- 3. le liberalità fra vivi.
+
+<sup>2</sup>
+
+Le liberalità fra vivi sono ridotte nell’ordine seguente:
+
+- 1. le liberalità concesse mediante convenzione matrimoniale o convenzione patrimoniale di cui è tenuto conto per il calcolo delle porzioni legittime;
+- 2. le liberalità liberamente revocabili e le prestazioni della previdenza individuale vincolata, nella stessa proporzione;
+- 3. le altre liberalità, procedendo dalla più recente alla più remota.
 
 ##### IV. Prescrizione dell’azione
 
@@ -6077,13 +6159,13 @@ Il rinunciante che per effetto della riduzione sia obbligato a fare una restituz
 
 <sup>2</sup> Le liberalità e le divisioni effettuate in vita del defunto, in quanto interessano il diritto di successione, sono considerate secondo lo stato in cui l’eredità si trova al momento della morte.
 
-#### B.<sup>[^469]</sup> Luogo della apertura
+#### B.<sup>[^487]</sup> Luogo della apertura
 
 ###### Art. 538
 
 <sup>1</sup> La successione si apre per l’intiero patrimonio nel luogo di ultimo domicilio del defunto.
 
-<sup>2</sup> …[^470]
+<sup>2</sup> …[^488]
 
 #### C. Erede
 
@@ -6146,9 +6228,9 @@ Il rinunciante che per effetto della riduzione sia obbligato a fare una restituz
 
 <sup>1</sup> L’infante è capace di succedere fin dal momento del concepimento, a condizione che nasca vivo.
 
-<sup>1bis</sup> Se necessario per la tutela degli interessi dell’infante concepito, l’autorità di protezione dei minori istituisce una curatela.[^471]
+<sup>1bis</sup> Se necessario per la tutela degli interessi dell’infante concepito, l’autorità di protezione dei minori istituisce una curatela.[^489]
 
-<sup>2</sup> Se nasce morto, l’infante non è considerato erede.[^472]
+<sup>2</sup> Se nasce morto, l’infante non è considerato erede.[^490]
 
 ##### 4. Eredi sostituiti
 
@@ -6216,11 +6298,11 @@ Il rinunciante che per effetto della riduzione sia obbligato a fare una restituz
 
 ###### Art. 551
 
-<sup>1</sup> L’autorità competente deve prendere le misure necessarie a salvaguardia della devoluzione dell’eredità.[^473]
+<sup>1</sup> L’autorità competente deve prendere le misure necessarie a salvaguardia della devoluzione dell’eredità.[^491]
 
 <sup>2</sup> Queste misure sono particolarmente, nei casi previsti dalla legge, l’apposizione dei sigilli, l’inventario, la nomina di un amministratore e la pubblicazione dei testamenti.
 
-<sup>3</sup> …[^474]
+<sup>3</sup> …[^492]
 
 ##### B. Apposizione dei sigilli
 
@@ -6239,7 +6321,7 @@ La compilazione dell’inventario è ordinata se:
 - 1. un erede minorenne è sotto tutela o deve esservi sottoposto;
 - 2. un erede è durevolmente assente senza rappresentante;
 - 3. uno degli eredi o l’autorità di protezione degli adulti la richiede;
-- 4. un erede maggiorenne è sotto curatela generale o deve esservi sottoposto.[^475]
+- 4. un erede maggiorenne è sotto curatela generale o deve esservi sottoposto.[^493]
 
 <sup>2</sup> Essa si eseguisce secondo le prescrizioni del diritto cantonale e deve esser compiuta, di regola, entro due mesi dalla morte del defunto.
 
@@ -6262,7 +6344,7 @@ L’amministrazione dell’eredità è ordinata:
 
 <sup>2</sup> Se il defunto ha nominato un esecutore testamentario l’amministrazione dell’eredità è affidata ad esso.
 
-<sup>3</sup> Se il defunto era sotto curatela comprendente l’amministrazione dei beni, il curatore assume anche l’amministrazione dell’eredità, salvo che sia disposto altrimenti.[^476]
+<sup>3</sup> Se il defunto era sotto curatela comprendente l’amministrazione dei beni, il curatore assume anche l’amministrazione dell’eredità, salvo che sia disposto altrimenti.[^494]
 
 ##### II. Eredi ignoti
 
@@ -6326,7 +6408,7 @@ L’amministrazione dell’eredità è ordinata:
 
 ##### II. …
 
-###### Art. 561[^477]
+###### Art. 561[^495]
 
 ##### III. Legatari
 
@@ -6550,7 +6632,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 <sup>1</sup> Durante la procedura d’inventario è sospesa ogni esecuzione per i debiti del defunto.
 
-<sup>2</sup> ...[^478]
+<sup>2</sup> ...[^496]
 
 <sup>3</sup> Le cause in corso sono sospese e non se ne possono proporre di nuove, riservati i casi d’urgenza.
 
@@ -6664,7 +6746,7 @@ La liquidazione delle eredità oberate è fatta dall’ufficio dei fallimenti a 
 
 <sup>1</sup> Chiunque creda di avere, quale erede legittimo od istituito, un diritto prevalente a quello del possessore sopra una successione, o sopra oggetti alla medesima appartenenti, può far valere il suo diritto mediante la petizione d’eredità.
 
-<sup>2</sup> …[^479]
+<sup>2</sup> …[^497]
 
 ##### B. Effetti
 
@@ -6710,7 +6792,7 @@ L’azione del legatario si prescrive in dieci anni dal giorno della comunicazio
 
 <sup>1</sup> Gli eredi sono solidalmente responsabili per i debiti della successione.
 
-<sup>2</sup> L’equa indennità dovuta ai figli o agli abiatici per prestazioni conferite alla comunione domestica del defunto è computata nei debiti della successione, sempreché non ne derivi l’insolvenza di questa.[^480]
+<sup>2</sup> L’equa indennità dovuta ai figli o agli abiatici per prestazioni conferite alla comunione domestica del defunto è computata nei debiti della successione, sempreché non ne derivi l’insolvenza di questa.[^498]
 
 ##### B. Azione di divisione
 
@@ -6802,7 +6884,7 @@ Gli eredi, che al tempo dell’aperta successione ricevevano il loro manteniment
 
 ##### IV. Attribuzione dell’abitazione e delle suppellettili domestiche al coniuge superstite
 
-###### Art. 612a[^481]
+###### Art. 612a[^499]
 
 <sup>1</sup> Se la casa o l’appartamento, in cui vivevano i coniugi, o suppellettili domestiche rientrano nell’eredità, il coniuge superstite può chiedere che gliene sia attribuita la proprietà imputandoli sulla sua quota.
 
@@ -6810,7 +6892,7 @@ Gli eredi, che al tempo dell’aperta successione ricevevano il loro manteniment
 
 <sup>3</sup> Questi diritti del coniuge superstite non si estendono ai locali di cui un discendente ha bisogno per continuare la professione od impresa esercitatavi dal defunto; sono salve le disposizioni del diritto successorio rurale.
 
-<sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^482]
+<sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^500]
 
 ##### D. Oggetti particolari
 
@@ -6826,7 +6908,7 @@ Gli eredi, che al tempo dell’aperta successione ricevevano il loro manteniment
 
 ##### I.<sup>bis</sup> Pertinenze agricole
 
-###### Art. 613a[^483]
+###### Art. 613a[^501]
 
 Alla morte dell’affittuario di un’azienda agricola, l’erede che prosegue da solo l’affitto può chiedere che tutte le pertinenze (bestiame, utensili, scorte, ecc.) gli siano attribuite in imputazione sulla sua quota, per il valore ch’esse rappresentano per l’azienda.
 
@@ -6842,7 +6924,7 @@ I crediti del defunto verso uno degli eredi sono imputati nella sua quota.
 
 Se ad un erede è attribuito un bene ereditario gravato di pegno per debiti del defunto, gli è pure accollato il debito relativo.
 
-###### Art. 616[^484]
+###### Art. 616[^502]
 
 ##### IV. Fondi
 
@@ -6850,7 +6932,7 @@ Se ad un erede è attribuito un bene ereditario gravato di pegno per debiti del 
 
 ##### a. Valore d’imputazione
 
-###### Art. 617[^485]
+###### Art. 617[^503]
 
 I fondi sono imputati agli eredi per il valore venale che hanno al momento della divisione.
 
@@ -6858,17 +6940,17 @@ I fondi sono imputati agli eredi per il valore venale che hanno al momento della
 
 ###### Art. 618
 
-<sup>1</sup> Quando gli eredi non siano d’accordo circa il valore di attribuzione, questo viene stimato da periti scelti dall’autorità.[^486]
+<sup>1</sup> Quando gli eredi non siano d’accordo circa il valore di attribuzione, questo viene stimato da periti scelti dall’autorità.[^504]
 
-<sup>2</sup> …[^487]
+<sup>2</sup> …[^505]
 
 ##### V. Aziende e fondi agricoli
 
-###### Art. 619[^488]
+###### Art. 619[^506]
 
-La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge federale del 4 ottobre 1991[^489] sul diritto fondiario rurale.
+La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge federale del 4 ottobre 1991[^507] sul diritto fondiario rurale.
 
-###### Art. 620 a 625[^490]
+###### Art. 620 a 625[^508]
 
 #### Capo terzo: Della collazione
 
@@ -6928,7 +7010,7 @@ La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge 
 
 I consueti regali d’occasione non devono essere conferiti.
 
-###### Art. 633[^491]
+###### Art. 633[^509]
 
 #### Capo quarto: Della Chiusura e degli effetti della divisione
 
@@ -6946,7 +7028,7 @@ I consueti regali d’occasione non devono essere conferiti.
 
 ###### Art. 635
 
-<sup>1</sup> I contratti di cessione delle ragioni ereditarie fra coeredi richiedono per la loro validità la forma scritta.[^492]
+<sup>1</sup> I contratti di cessione delle ragioni ereditarie fra coeredi richiedono per la loro validità la forma scritta.[^510]
 
 <sup>2</sup> Se tali contratti sono stipulati da uno degli eredi con un terzo, essi non danno a questo il diritto d’intervenire nella divisione, ma solo di pretendere la parte che nella divisione sarà attribuita al cedente.
 
@@ -7004,7 +7086,7 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 #### A. Caratteri della proprietà
 
-##### I.<sup>[^493]</sup> In generale
+##### I.<sup>[^511]</sup> In generale
 
 ###### Art. 641
 
@@ -7014,7 +7096,7 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 ##### II. Animali
 
-###### Art. 641a[^494]
+###### Art. 641a[^512]
 
 <sup>1</sup> Gli animali non sono cose.
 
@@ -7074,11 +7156,11 @@ Non possono mai reputarsi accessori quelle cose mobili che servono solo all’us
 
 ##### 2. Regolamento per l’uso e l’amministrazione
 
-###### Art. 647[^495]
+###### Art. 647[^513]
 
-<sup>1</sup> I comproprietari possono convenire un regolamento per l’uso e l’amministrazione derogante alle disposizioni legali e prevedervi la facoltà di modificarlo a maggioranza di tutti i comproprietari.[^496]
+<sup>1</sup> I comproprietari possono convenire un regolamento per l’uso e l’amministrazione derogante alle disposizioni legali e prevedervi la facoltà di modificarlo a maggioranza di tutti i comproprietari.[^514]
 
-<sup>1bis</sup> La modifica delle disposizioni del regolamento concernenti l’attribuzione di diritti d’uso preclusivi richiede inoltre il consenso dei comproprietari direttamente interessati.[^497]
+<sup>1bis</sup> La modifica delle disposizioni del regolamento concernenti l’attribuzione di diritti d’uso preclusivi richiede inoltre il consenso dei comproprietari direttamente interessati.[^515]
 
 <sup>2</sup>
 
@@ -7089,7 +7171,7 @@ Il regolamento non può escludere né restringere la facoltà di ogni comproprie
 
 ##### 3. Atti dell’ordinaria amministrazione
 
-###### Art. 647a[^498]
+###### Art. 647a[^516]
 
 <sup>1</sup> Ogni comproprietario può fare gli atti dell’ordinaria amministrazione, come i lavori di miglioramento, coltivazione, raccolta, di custodia e vigilanza di breve durata, stipulare a tale fine contratti ed esercitare le facoltà che derivano dagli stessi o dai contratti di locazione o d’appalto, comprese quelle di pagare e riscuotere somme di denaro per tutti i comproprietari.
 
@@ -7097,7 +7179,7 @@ Il regolamento non può escludere né restringere la facoltà di ogni comproprie
 
 ##### 4. Atti di amministrazione più importanti
 
-###### Art. 647b[^499]
+###### Art. 647b[^517]
 
 <sup>1</sup> Gli atti di amministrazione più importanti, in particolare i cambiamenti di cultura o d’utilizzazione, la stipulazione o lo scioglimento di contratti di locazione, la partecipazione al miglioramento del suolo e la nomina d’un amministratore con facoltà eccedenti l’ordinaria amministrazione sono decisi a una maggioranza di tutti i comproprietari che rappresenti in pari tempo la maggior parte della cosa.
 
@@ -7107,13 +7189,13 @@ Il regolamento non può escludere né restringere la facoltà di ogni comproprie
 
 ##### a. Necessari
 
-###### Art. 647c[^500]
+###### Art. 647c[^518]
 
 I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservare il valore della cosa e a mantenerla idonea all’uso sono decisi a maggioranza di tutti i comproprietari, sempreché non siano atti d’ordinaria amministrazione che ognuno di essi può fare.
 
 ##### b. Utili
 
-###### Art. 647d[^501]
+###### Art. 647d[^519]
 
 <sup>1</sup> I lavori di rinnovamento e di trasformazione diretti ad aumentare il valore della cosa oppure a migliorare il rendimento o l’idoneità all’uso sono deliberati a una maggioranza di tutti i comproprietari che rappresenti in pari tempo la maggior parte della cosa.
 
@@ -7123,7 +7205,7 @@ I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservar
 
 ##### c. Diretti all’abbellimento e alla comodità
 
-###### Art. 647e[^502]
+###### Art. 647e[^520]
 
 <sup>1</sup> I lavori di costruzione diretti esclusivamente ad abbellire la cosa, a migliorarne l’aspetto o a renderne più comodo l’uso, possono essere fatti soltanto con il consenso di tutti i comproprietari.
 
@@ -7131,7 +7213,7 @@ I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservar
 
 ##### 6. Disposizione
 
-###### Art. 648[^503]
+###### Art. 648[^521]
 
 <sup>1</sup> Ogni comproprietario è autorizzato a rappresentare la cosa, ad usarne e goderne nella misura compatibile con i diritti degli altri.
 
@@ -7141,25 +7223,25 @@ I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservar
 
 ##### 7. Contribuzione alle spese ed oneri
 
-###### Art. 649[^504]
+###### Art. 649[^522]
 
 <sup>1</sup> Le spese d’amministrazione, le imposte ed altri aggravi derivanti dalla comproprietà, o che incombono alla cosa comune, sono sopportati dai comproprietari in proporzione delle loro quote, salvo patto contrario.
 
 <sup>2</sup> Il comproprietario che ha sopportato più della sua parte di tali spese può chiederne compenso agli altri nella stessa proporzione.
 
-##### 8. Vincolatività di norme e decisioni e menzione nel registro fondiario[^505]
+##### 8. Vincolatività di norme e decisioni e menzione nel registro fondiario[^523]
 
-###### Art. 649a[^506]
+###### Art. 649a[^524]
 
 <sup>1</sup> Il regolamento per l’uso e l’amministrazione convenuto dai comproprietari, le misure amministrative da essi decise, le sentenze e gli ordini del giudice sono vincolanti anche per il successore d’un comproprietario e per l’acquirente d’un diritto reale su una quota di comproprietà.
 
-<sup>2</sup> Se concernono quote di comproprietà d’un fondo, possono essere menzionati nel registro fondiario.[^507]
+<sup>2</sup> Se concernono quote di comproprietà d’un fondo, possono essere menzionati nel registro fondiario.[^525]
 
 ##### 9. Esclusione dalla comunione
 
 ##### a. Comproprietari
 
-###### Art. 649b[^508]
+###### Art. 649b[^526]
 
 <sup>1</sup> Il comproprietario può essere escluso per sentenza del giudice dalla comunione, se il contegno suo ovvero delle persone cui ha ceduto l’uso della cosa o delle quali è responsabile, violi così gravemente gli obblighi verso tutti gli altri comproprietari o taluni di essi, da non potersi ragionevolmente pretendere che continuino la comunione.
 
@@ -7169,7 +7251,7 @@ I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservar
 
 ##### b. Titolari di altri diritti
 
-###### Art. 649c[^509]
+###### Art. 649c[^527]
 
 Le disposizioni concernenti l’esclusione d’un comproprietario si applicano per analogia all’usufruttuario della quota di comproprietà e al titolare di altri diritti di godimento reali oppure personali annotati nel registro fondiario.
 
@@ -7177,11 +7259,11 @@ Le disposizioni concernenti l’esclusione d’un comproprietario si applicano p
 
 ##### a. Azione di divisione
 
-###### Art. 650[^510]
+###### Art. 650[^528]
 
 <sup>1</sup> Ogni comproprietario ha il diritto di chiedere la cessazione della comproprietà, a meno che ciò non sia escluso dal negozio giuridico, dalla suddivisione in proprietà per piani o dal fine a cui la cosa è durevolmente destinata.
 
-<sup>2</sup> La divisione può essere differita fino a 50 anni mediante convenzione; se concerne un fondo, la convenzione richiede per la sua validità l’atto pubblico e può essere annotata nel registro fondiario.[^511]
+<sup>2</sup> La divisione può essere differita fino a 50 anni mediante convenzione; se concerne un fondo, la convenzione richiede per la sua validità l’atto pubblico e può essere annotata nel registro fondiario.[^529]
 
 <sup>3</sup> Lo scioglimento non può essere chiesto intempestivamente.
 
@@ -7197,7 +7279,7 @@ Le disposizioni concernenti l’esclusione d’un comproprietario si applicano p
 
 ##### c. Animali domestici
 
-###### Art. 651a[^512]
+###### Art. 651a[^530]
 
 <sup>1</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla parte in grado di garantire loro la sistemazione migliore dal profilo della protezione degli animali.
 
@@ -7233,9 +7315,9 @@ Se più persone, vincolate ad una comunione per disposizione di legge o per cont
 
 ##### III. Proprietà collettiva di aziende e fondi agricoli
 
-###### Art. 654a[^513]
+###### Art. 654a[^531]
 
-Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è inoltre retta dalla legge federale del 4 ottobre 1991[^514] sul diritto fondiario rurale.
+Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è inoltre retta dalla legge federale del 4 ottobre 1991[^532] sul diritto fondiario rurale.
 
 ### Titolo diciannovesimo: Della proprietà fondiaria
 
@@ -7243,9 +7325,9 @@ Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è inolt
 
 ##### A. Oggetto
 
-##### I. Fondi[^515]
+##### I. Fondi[^533]
 
-###### Art. 655[^516]
+###### Art. 655[^534]
 
 <sup>1</sup> La proprietà fondiaria ha per oggetto i fondi.
 
@@ -7263,11 +7345,11 @@ Sono fondi nel senso di questa legge:
 La servitù su un fondo può essere intavolata nel registro fondiario come diritto per sé stante e permanente se:
 
 - 1. non è costituita né a favore di un fondo dominante né esclusivamente a favore di una determinata persona; e
-- 2. è costituita per almeno 30 anni o per un tempo indeterminato.[^517]
+- 2. è costituita per almeno 30 anni o per un tempo indeterminato.[^535]
 
 ##### II. Proprietà dipendente
 
-###### Art. 655a[^518]
+###### Art. 655a[^536]
 
 <sup>1</sup> Un fondo può essere connesso a un altro fondo in modo che il proprietario del fondo principale sia anche proprietario del fondo ad esso connesso. Quest’ultimo segue la sorte del fondo principale e non può essere alienato, costituito in pegno o gravato di un altro diritto reale separatamente.
 
@@ -7313,7 +7395,7 @@ La servitù su un fondo può essere intavolata nel registro fondiario come dirit
 
 ##### 4. Spostamenti di terreno
 
-##### a. In genere<sup>[^519]</sup>
+##### a. In genere<sup>[^537]</sup>
 
 ###### Art. 660
 
@@ -7323,7 +7405,7 @@ La servitù su un fondo può essere intavolata nel registro fondiario come dirit
 
 ##### b. Permanenti
 
-###### Art. 660a[^520]
+###### Art. 660a[^538]
 
 <sup>1</sup> Il principio secondo il quale gli spostamenti di terreno non producono alcuna modificazione dei confini non si applica ai territori interessati da spostamenti di terreno permanenti designati tali dai Cantoni.
 
@@ -7333,7 +7415,7 @@ La servitù su un fondo può essere intavolata nel registro fondiario come dirit
 
 ##### c. Nuova determinazione del confine
 
-###### Art. 660b[^521]
+###### Art. 660b[^539]
 
 <sup>1</sup> Se in seguito a uno spostamento di terreno un confine non è più appropriato, ogni proprietario fondiario interessato può esigere che esso sia fissato di nuovo.
 
@@ -7381,7 +7463,7 @@ Per il computo dei termini, per l’interruzione e la sospensione della prescriz
 
 <sup>2</sup> Nei casi di occupazione, successione, espropriazione, esecuzione forzata e sentenza del giudice, l’acquirente può ottenere direttamente la iscrizione.
 
-<sup>3</sup> Le modificazioni della proprietà fondiaria derivanti per legge dalla comunione dei beni o dal suo scioglimento sono iscritte nel registro fondiario su notificazione di un coniuge.[^522]
+<sup>3</sup> Le modificazioni della proprietà fondiaria derivanti per legge dalla comunione dei beni o dal suo scioglimento sono iscritte nel registro fondiario su notificazione di un coniuge.[^540]
 
 ##### C. Perdita
 
@@ -7395,7 +7477,7 @@ Per il computo dei termini, per l’interruzione e la sospensione della prescriz
 
 ##### I. Proprietario irreperibile
 
-###### Art. 666a[^523]
+###### Art. 666a[^541]
 
 <sup>1</sup> Se la persona iscritta nel registro fondiario quale proprietario non è identificabile o se il suo domicilio o il nome o il domicilio di uno o più dei suoi eredi è sconosciuto, il giudice può, su richiesta, ordinare le misure necessarie.
 
@@ -7412,7 +7494,7 @@ Le misure possono essere chieste:
 
 ##### II. Soggetti giuridici privi degli organi prescritti
 
-###### Art. 666b[^524]
+###### Art. 666b[^542]
 
 Se una persona giuridica o un altro soggetto giuridico iscritti nel registro fondiario quali proprietari non dispongono più degli organi prescritti, chiunque abbia un interesse degno di protezione o l’ufficio del registro fondiario del luogo di situazione del fondo può chiedere al giudice di ordinare le misure necessarie riguardo al fondo.
 
@@ -7438,7 +7520,7 @@ Se una persona giuridica o un altro soggetto giuridico iscritti nel registro fon
 
 <sup>2</sup> In caso di disaccordo fra la mappa ed i termini, si presumono esatti i confini della mappa.
 
-<sup>3</sup> La presunzione non si applica ai territori con spostamenti di terreno permanenti designati tali dai Cantoni.[^525]
+<sup>3</sup> La presunzione non si applica ai territori con spostamenti di terreno permanenti designati tali dai Cantoni.[^543]
 
 ##### 2. Obbligo di porre i termini
 
@@ -7504,11 +7586,11 @@ Nei casi in cui il valore della costruzione superi manifestamente quello del suo
 
 ###### Art. 676
 
-<sup>1</sup> Le condotte di allacciamento che si trovano fuori del fondo a cui servono fanno parte dell’impianto da cui provengono o a cui conducono e appartengono al proprietario di questo, salvo disposizione contraria.[^526]
+<sup>1</sup> Le condotte di allacciamento che si trovano fuori del fondo a cui servono fanno parte dell’impianto da cui provengono o a cui conducono e appartengono al proprietario di questo, salvo disposizione contraria.[^544]
 
 <sup>2</sup> La costituzione di tali diritti reali sui fondi altrui ha luogo a titolo di servitù, in quanto non siano applicabili le norme sui rapporti di vicinato.
 
-<sup>3</sup> La servitù nasce con la costruzione della condotta se questa è riconoscibile esteriormente. In caso contrario essa nasce con l’iscrizione nel registro fondiario.[^527]
+<sup>3</sup> La servitù nasce con la costruzione della condotta se questa è riconoscibile esteriormente. In caso contrario essa nasce con l’iscrizione nel registro fondiario.[^545]
 
 ##### 5. Costruzioni mobiliari
 
@@ -7524,23 +7606,23 @@ Nei casi in cui il valore della costruzione superi manifestamente quello del suo
 
 <sup>1</sup> Ove alcuno collochi piante di altrui proprietà nel proprio fondo o piante proprie nel fondo altrui, ne derivano gli stessi diritti ed obblighi come se si trattasse dell’impiego di materiale di costruzione o di costruzioni mobiliari.
 
-<sup>2</sup> Una servitù analoga al diritto di superficie su singole piante e piantagioni può essere costituita per un minimo di dieci e un massimo di 100 anni.[^528]
+<sup>2</sup> Una servitù analoga al diritto di superficie su singole piante e piantagioni può essere costituita per un minimo di dieci e un massimo di 100 anni.[^546]
 
-<sup>3</sup> Il proprietario gravato può, prima della scadenza della durata pattuita, esigere il riscatto della servitù se ha concluso un contratto d’affitto sull’utilizzazione del suolo con il titolare della servitù e se tale contratto viene sciolto. Il giudice determina le conseguenze patrimoniali apprezzando tutte le circostanze.[^529]
+<sup>3</sup> Il proprietario gravato può, prima della scadenza della durata pattuita, esigere il riscatto della servitù se ha concluso un contratto d’affitto sull’utilizzazione del suolo con il titolare della servitù e se tale contratto viene sciolto. Il giudice determina le conseguenze patrimoniali apprezzando tutte le circostanze.[^547]
 
 ##### V. Responsabilità del proprietario
 
-##### 1. In caso di eccesso nell’esercizio del diritto di proprietà[^530]
+##### 1. In caso di eccesso nell’esercizio del diritto di proprietà[^548]
 
 ###### Art. 679
 
 <sup>1</sup> Chiunque sia danneggiato o minacciato di danno per il fatto che un proprietario trascende nell’esercizio del suo diritto di proprietà, può chiedere la cessazione della molestia o un provvedimento contro il danno temuto e il risarcimento del danno.
 
-<sup>2</sup> Qualora una costruzione o un’istallazione privi un fondo vicino di determinate qualità, le pretese di cui al capoverso 1 sussistono soltanto se all’atto dell’edificazione della costruzione o dell’installazione non sono state osservate le norme allora vigenti.[^531]
+<sup>2</sup> Qualora una costruzione o un’istallazione privi un fondo vicino di determinate qualità, le pretese di cui al capoverso 1 sussistono soltanto se all’atto dell’edificazione della costruzione o dell’installazione non sono state osservate le norme allora vigenti.[^549]
 
 ##### 2. In caso di gestione legittima del fondo
 
-###### Art. 679a[^532]
+###### Art. 679a[^550]
 
 Se, nell’ambito della gestione legittima di un fondo, segnatamente procedendo a una costruzione, il proprietario causa temporaneamente a un vicino inconvenienti eccessivi e inevitabili che gli arrecano un danno, il vicino può esigere dal proprietario soltanto il risarcimento del danno.
 
@@ -7560,7 +7642,7 @@ Se, nell’ambito della gestione legittima di un fondo, segnatamente procedendo 
 
 ##### 1. Principi
 
-###### Art. 681[^533]
+###### Art. 681[^551]
 
 <sup>1</sup> I diritti di prelazione legali possono essere esercitati anche in caso di incanto forzato, ma soltanto in occasione dell’asta stessa e alle condizioni dell’aggiudicazione; per il resto, i diritti di prelazione legali possono essere fatti valere alle condizioni applicabili ai diritti di prelazione convenzionali.
 
@@ -7570,7 +7652,7 @@ Se, nell’ambito della gestione legittima di un fondo, segnatamente procedendo 
 
 ##### 2. Esercizio
 
-###### Art. 681a[^534]
+###### Art. 681a[^552]
 
 <sup>1</sup> Il venditore ha l’obbligo di notificare ai titolari del diritto di prelazione la conclusione del contratto di vendita e il contenuto dello stesso.
 
@@ -7580,39 +7662,39 @@ Se, nell’ambito della gestione legittima di un fondo, segnatamente procedendo 
 
 ##### 3. Modificazione, rinuncia
 
-###### Art. 681b[^535]
+###### Art. 681b[^553]
 
 <sup>1</sup> La convenzione che esclude o modifica un diritto di prelazione legale richiede per la sua validità l’atto pubblico. Essa può essere annotata nel registro fondiario se il diritto di prelazione spetta al proprietario attuale di un altro fondo.
 
 <sup>2</sup> Sopravvenuto il caso di prelazione, l’avente diritto può rinunciare per scritto ad esercitare un diritto di prelazione legale.
 
-##### 4. In caso di comproprietà e di diritto di superficie<sup>[^536]</sup>
+##### 4. In caso di comproprietà e di diritto di superficie<sup>[^554]</sup>
 
-###### Art. 682[^537]
+###### Art. 682[^555]
 
-<sup>1</sup> I comproprietari hanno un diritto di prelazione verso qualunque terzo non comproprietario che acquisti una parte del fondo. Se più comproprietari fanno valere il diritto di prelazione, la parte è attribuita loro in proporzione alle rispettive quote di comproprietà.[^538]
+<sup>1</sup> I comproprietari hanno un diritto di prelazione verso qualunque terzo non comproprietario che acquisti una parte del fondo. Se più comproprietari fanno valere il diritto di prelazione, la parte è attribuita loro in proporzione alle rispettive quote di comproprietà.[^556]
 
 <sup>2</sup> Il diritto di prelazione spetta anche al proprietario di un fondo gravato da un diritto di superficie per sé stante e permanente verso chiunque acquisti tale diritto, e al superficiario, nella misura in cui il fondo serva all’esercizio del suo diritto, verso chiunque acquisti il fondo.
 
-<sup>3</sup> …[^539]
+<sup>3</sup> …[^557]
 
 ##### 5. Diritto di prelazione su aziende e fondi agricoli
 
-###### Art. 682a[^540]
+###### Art. 682a[^558]
 
-I diritti di prelazione su aziende e fondi agricoli sono inoltre retti dalla legge federale del 4 ottobre 1991[^541] sul diritto fondiario rurale.
+I diritti di prelazione su aziende e fondi agricoli sono inoltre retti dalla legge federale del 4 ottobre 1991[^559] sul diritto fondiario rurale.
 
-###### Art. 683[^542]
+###### Art. 683[^560]
 
 ##### III. Rapporti di vicinato
 
-##### 1. Eccessi pregiudizievoli[^543]
+##### 1. Eccessi pregiudizievoli[^561]
 
 ###### Art. 684
 
 <sup>1</sup> Usando del diritto di proprietà, e specialmente esercitando sul suo fondo un’industria, ognuno è obbligato di astenersi da ogni eccesso pregiudicevole alla proprietà del vicino.
 
-<sup>2</sup> Sono vietati in particolare l’inquinamento dell’aria, i cattivi odori, i rumori, i suoni, gli scotimenti, le radiazioni e la privazione di insolazione o di luce diurna che sono di danno ai vicini e non sono giustificati dalla situazione e destinazione dei fondi o dall’uso locale.[^544]
+<sup>2</sup> Sono vietati in particolare l’inquinamento dell’aria, i cattivi odori, i rumori, i suoni, gli scotimenti, le radiazioni e la privazione di insolazione o di luce diurna che sono di danno ai vicini e non sono giustificati dalla situazione e destinazione dei fondi o dall’uso locale.[^562]
 
 ##### 2. Scavi e costruzioni
 
@@ -7674,11 +7756,11 @@ Il diritto cantonale può prescrivere determinate distanze dal fondo del vicino 
 
 ###### Art. 691
 
-<sup>1</sup> Ogni proprietario è tenuto, dietro piena indennità, a tollerare nel suo fondo le linee e condutture destinate all’allacciamento di un altro fondo, se l’allacciamento non può essere eseguito altrimenti o può esserlo solo con spese eccessive.[^545]
+<sup>1</sup> Ogni proprietario è tenuto, dietro piena indennità, a tollerare nel suo fondo le linee e condutture destinate all’allacciamento di un altro fondo, se l’allacciamento non può essere eseguito altrimenti o può esserlo solo con spese eccessive.[^563]
 
 <sup>2</sup> Queste prestazioni non possono essere richieste in virtù dei rapporti di vicinato nei casi per i quali il diritto federale o cantonale concede l’espropriazione.
 
-<sup>3</sup> Su richiesta dell’avente diritto o del proprietario gravato, tali condotte sono iscritte come servitù nel registro fondiario a spese dell’avente diritto. Il diritto di condotta è opponibile all’acquirente di buona fede anche senza iscrizione.[^546]
+<sup>3</sup> Su richiesta dell’avente diritto o del proprietario gravato, tali condotte sono iscritte come servitù nel registro fondiario a spese dell’avente diritto. Il diritto di condotta è opponibile all’acquirente di buona fede anche senza iscrizione.[^564]
 
 ##### b. Tutela degli interessi dei gravati
 
@@ -7774,13 +7856,13 @@ Rimane riservata alla Confederazione, ai Cantoni ed ai Comuni la facoltà di ema
 
 ##### 2. Miglioramenti del suolo
 
-###### Art. 703[^547]
+###### Art. 703[^565]
 
 <sup>1</sup> Quando le opere di miglioramento del suolo, come correzioni di corsi d’acqua, prosciugamenti, irrigazioni, rimboschimenti, strade, raggruppamenti di terreni e simili lavori, non possono essere compiute se non da una comunione di proprietari e siano consentite dalla maggioranza dei medesimi, rappresentanti più della metà del terreno, gli altri proprietari sono obbligati a prendervi parte. I proprietari interessati che non prendono parte alla decisione sono considerati consenzienti. L’adesione è menzionata nel registro fondiario.
 
 <sup>2</sup> I Cantoni stabiliscono la procedura. Essi devono, segnatamente per i raggruppamenti, emanare prescrizioni particolareggiate.
 
-<sup>3</sup> La legislazione cantonale può facilitare maggiormente l’esecuzione di tali miglioramenti del suolo ed estendere le stesse prescrizioni anche alle zone edificabili e ai territori interessati da spostamenti di terreno permanenti.[^548]
+<sup>3</sup> La legislazione cantonale può facilitare maggiormente l’esecuzione di tali miglioramenti del suolo ed estendere le stesse prescrizioni anche alle zone edificabili e ai territori interessati da spostamenti di terreno permanenti.[^566]
 
 ##### C. Sorgenti e fontane
 
@@ -7862,7 +7944,7 @@ Rimane riservata alla Confederazione, ai Cantoni ed ai Comuni la facoltà di ema
 
 I proprietari di servizi d’acqua potabile possono domandare in via di espropriazione i terreni circostanti alle loro sorgenti, necessari ad impedire che sieno inquinate.
 
-#### Capo terzo:[^549] Della proprietà per piani
+#### Capo terzo:[^567] Della proprietà per piani
 
 ##### A. Elementi e oggetto
 
@@ -7900,7 +7982,7 @@ Non possono essere oggetto del diritto esclusivo:
 
 <sup>2</sup> Nello stesso modo può essere stabilito che l’alienazione d’un piano o d’una porzione di piano, la costituzione d’usufrutto o d’un diritto d’abitazione sullo stesso e la sua locazione siano valide solo se gli altri comproprietari, con decisione della maggioranza, non facciano opposizione entro quattordici giorni dal ricevimento della comunicazione.
 
-<sup>3</sup> L’opposizione dev’essere giustificata da gravi motivi.[^550]
+<sup>3</sup> L’opposizione dev’essere giustificata da gravi motivi.[^568]
 
 ##### B. Costituzione e cessazione
 
@@ -7919,11 +8001,11 @@ L’iscrizione può essere chiesta sul fondamento di:
 
 <sup>3</sup> Il negozio richiede per la sua validità l’atto pubblico e, se è un testamento o una convenzione di divisione ereditaria, la forma prescritta dal diritto successorio.
 
-##### II. Delimitazione e quote di valore[^551]
+##### II. Delimitazione e quote di valore[^569]
 
 ###### Art. 712e
 
-<sup>1</sup> L’atto costitutivo deve determinare i piani o le porzioni di piano e indicare, in frazioni aventi un denominatore comune, il valore di ciascuno di essi come quota del valore dell’immobile o del diritto di superficie.[^552]
+<sup>1</sup> L’atto costitutivo deve determinare i piani o le porzioni di piano e indicare, in frazioni aventi un denominatore comune, il valore di ciascuno di essi come quota del valore dell’immobile o del diritto di superficie.[^570]
 
 <sup>2</sup> La modificazione delle quote di valore richiede per la sua validità il consenso di tutti gli interessati diretti e l’approvazione dell’assemblea dei comproprietari; ogni comproprietario può tuttavia domandare la rettificazione della sua quota, se sia stata determinata erroneamente o sia divenuta inesatta per le mutate condizioni dell’edificio o delle sue adiacenze.
 
@@ -7940,9 +8022,9 @@ L’iscrizione può essere chiesta sul fondamento di:
 Ogni comproprietario può chiedere lo scioglimento se l’edificio:
 
 - 1. perisce per più della metà del suo valore e la ricostruzione comporterebbe per lui un onere difficilmente sopportabile; o
-- 2. è suddiviso in proprietà per piani da oltre 50 anni e, a causa del cattivo stato della costruzione, non può più essere utilizzato conformemente alla sua destinazione.[^553]
+- 2. è suddiviso in proprietà per piani da oltre 50 anni e, a causa del cattivo stato della costruzione, non può più essere utilizzato conformemente alla sua destinazione.[^571]
 
-<sup>4</sup> I comproprietari che intendono continuare la comunione possono evitare lo scioglimento tacitando gli altri.[^554]
+<sup>4</sup> I comproprietari che intendono continuare la comunione possono evitare lo scioglimento tacitando gli altri.[^572]
 
 ##### C. Amministrazione e uso
 
@@ -7956,7 +8038,7 @@ Ogni comproprietario può chiedere lo scioglimento se l’edificio:
 
 <sup>3</sup> Del rimanente, ogni comproprietario può chiedere che sia stabilito e menzionato nel registro fondiario un regolamento per l’amministrazione e l’uso, il quale dev’essere approvato da una maggioranza dei comproprietari che rappresenti in pari tempo la maggior parte del valore della cosa; con la medesima maggioranza può essere modificato il regolamento, anche se esso sia stabilito nell’atto costitutivo.
 
-<sup>4</sup> La modifica dell’attribuzione per regolamento di diritti d’uso preclusivi richiede inoltre il consenso dei comproprietari direttamente interessati.[^555]
+<sup>4</sup> La modifica dell’attribuzione per regolamento di diritti d’uso preclusivi richiede inoltre il consenso dei comproprietari direttamente interessati.[^573]
 
 ##### II. Spese ed oneri comuni
 
@@ -8001,7 +8083,7 @@ Per i crediti da contributi decorsi negli ultimi tre anni, la comunione ha, come
 
 <sup>1</sup> La comunione acquista in proprio nome i beni risultanti dalla sua amministrazione, in particolare i contributi dei comproprietari e le disponibilità che ne risultano, come il fondo di rinnovazione.
 
-<sup>2</sup> Essa può, in proprio nome, stare in giudizio come attrice o convenuta, escutere o essere escussa.[^556]
+<sup>2</sup> Essa può, in proprio nome, stare in giudizio come attrice o convenuta, escutere o essere escussa.[^574]
 
 ##### D. Ordinamento
 
@@ -8158,7 +8240,7 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 ##### 1. Pubblicazione ed indagine
 
-##### a.<sup>[^557]</sup> In generale
+##### a.[^575] In generale
 
 ###### Art. 720
 
@@ -8170,7 +8252,7 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 ##### b. Nel caso di animali
 
-###### Art. 720a[^558]
+###### Art. 720a[^576]
 
 <sup>1</sup> Chi trova un animale smarrito è tenuto, fatto salvo l’articolo 720 capoverso 3, a darne avviso al proprietario e, non conoscendolo, a darne avviso agli oggetti smarriti.
 
@@ -8192,9 +8274,9 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 <sup>1</sup> Chi ha trovato la cosa ed ha adempiuto agli obblighi che gli incombevano, l’acquista in sua proprietà, qualora non se ne scopra il proprietario, entro cinque anni dalla pubblicazione o dall’avviso dato.
 
-<sup>1bis</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.[^559]
+<sup>1bis</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.[^577]
 
-<sup>1ter</sup> Qualora la persona che trova l’animale affida quest’ultimo a un rifugio con il proposito di rinunciare definitivamente al suo possesso, il rifugio può, trascorsi due mesi dal momento in cui gli è stato affidato l’animale, disporne liberamente.[^560]
+<sup>1ter</sup> Qualora la persona che trova l’animale affida quest’ultimo a un rifugio con il proposito di rinunciare definitivamente al suo possesso, il rifugio può, trascorsi due mesi dal momento in cui gli è stato affidato l’animale, disporne liberamente.[^578]
 
 <sup>2</sup> Se la cosa può essere riconsegnata, egli ha diritto al rimborso di tutte le spese e ad un’equa mercede.
 
@@ -8214,9 +8296,9 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 ###### Art. 724
 
-<sup>1</sup> Le rarità naturali e le antichità senza padrone e di pregio scientifico sono proprietà del Cantone nel cui territorio sono state scoperte.[^561]
+<sup>1</sup> Le rarità naturali e le antichità senza padrone e di pregio scientifico sono proprietà del Cantone nel cui territorio sono state scoperte.[^579]
 
-<sup>1bis</sup> Tali cose non possono essere alienate senza il consenso delle autorità cantonali competenti. Esse non possono essere acquistate né per usucapione né in buona fede. Il diritto alla riconsegna è imprescrittibile.[^562]
+<sup>1bis</sup> Tali cose non possono essere alienate senza il consenso delle autorità cantonali competenti. Esse non possono essere acquistate né per usucapione né in buona fede. Il diritto alla riconsegna è imprescrittibile.[^580]
 
 <sup>2</sup> Il proprietario nel cui fondo sono scoperti è tenuto a permetterne gli scavi, mediante il risarcimento dei danni che gliene derivano.
 
@@ -8256,9 +8338,9 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 <sup>1</sup> Chi per cinque anni possiede un’altrui cosa mobile, in buona fede, pacificamente, senza interruzione ed a titolo di proprietà, ne diventa proprietario per prescrizione acquisitiva.
 
-<sup>1bis</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.[^563]
+<sup>1bis</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.[^581]
 
-<sup>1ter</sup> Fatte salve le eccezioni stabilite dalla legge, il termine di prescrizione acquisitiva per beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^564] sul trasferimento dei beni culturali è di 30 anni.[^565]
+<sup>1ter</sup> Fatte salve le eccezioni stabilite dalla legge, il termine di prescrizione acquisitiva per beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^582] sul trasferimento dei beni culturali è di 30 anni.[^583]
 
 <sup>2</sup> La perdita involontaria del possesso non interrompe questa prescrizione, se il possessore ricupera la cosa nel termine di un anno o mediante azione proposta nel medesimo termine.
 
@@ -8282,7 +8364,7 @@ La proprietà mobiliare non si estingue con la perdita del possesso, finché il 
 
 <sup>1</sup> I fondi possono essere gravati da servitù l’uno a favore dell’altro nel senso che il proprietario del fondo serviente debba sopportare determinati atti del proprietario del fondo dominante, od astenersi a favore del medesimo dall’usare di qualche diritto inerente alla sua proprietà immobiliare.
 
-<sup>2</sup> Un obbligo di fare può essere connesso a una servitù prediale soltanto a titolo accessorio. Vincola l’acquirente del fondo dominante o del fondo serviente soltanto se risulta dall’iscrizione nel registro fondiario.[^566]
+<sup>2</sup> Un obbligo di fare può essere connesso a una servitù prediale soltanto a titolo accessorio. Vincola l’acquirente del fondo dominante o del fondo serviente soltanto se risulta dall’iscrizione nel registro fondiario.[^584]
 
 ##### B. Costituzione e cessazione
 
@@ -8300,7 +8382,7 @@ La proprietà mobiliare non si estingue con la perdita del possesso, finché il 
 
 ##### 2. Negozio giuridico
 
-###### Art. 732[^567]
+###### Art. 732[^585]
 
 <sup>1</sup> Il negozio giuridico di costituzione di una servitù prediale richiede per la sua validità l’atto pubblico.
 
@@ -8372,7 +8454,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 ##### 5. Più aventi diritto
 
-###### Art. 740a[^568]
+###### Art. 740a[^586]
 
 <sup>1</sup> Se più aventi diritto sono partecipi di un’installazione comune in virtù della medesima servitù, sono applicabili per analogia le norme concernenti la comproprietà, salvo diversa convenzione.
 
@@ -8384,9 +8466,9 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>1</sup> Se per l’esercizio della servitù sono necessarie delle opere, spetta all’avente diritto il mantenerle.
 
-<sup>2</sup> Se le opere servono anche gli interessi del fondo serviente, la manutenzione è fatta in comune, in proporzione dei rispettivi vantaggi. Una diversa convenzione vincola l’acquirente del fondo dominante o del fondo serviente se risulta dai documenti giustificativi del registro fondiario.[^569]
+<sup>2</sup> Se le opere servono anche gli interessi del fondo serviente, la manutenzione è fatta in comune, in proporzione dei rispettivi vantaggi. Una diversa convenzione vincola l’acquirente del fondo dominante o del fondo serviente se risulta dai documenti giustificativi del registro fondiario.[^587]
 
-##### III. Spostamento della servitù[^570]
+##### III. Spostamento della servitù[^588]
 
 ###### Art. 742
 
@@ -8394,11 +8476,11 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Ciò può avvenire anche se il posto della servitù è determinato nel registro fondiario.
 
-<sup>3</sup> ...[^571]
+<sup>3</sup> ...[^589]
 
 ##### IV. Divisione del fondo
 
-###### Art. 743[^572]
+###### Art. 743[^590]
 
 <sup>1</sup> Se il fondo dominante o serviente è diviso, la servitù sussiste su tutte le sue parti.
 
@@ -8406,7 +8488,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>3</sup> La procedura di aggiornamento è retta dalle disposizioni concernenti la cancellazione e la modifica delle iscrizioni nel registro fondiario.
 
-###### Art. 744[^573]
+###### Art. 744[^591]
 
 #### Capo secondo: Dell’usufrutto e delle altre servitù
 
@@ -8420,7 +8502,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Esso attribuisce all’usufruttuario il pieno godimento della cosa, salvo contraria disposizione.
 
-<sup>3</sup> L’esercizio dell’usufrutto su un fondo può anche essere limitato a una determinata parte di un edificio o del fondo.[^574]
+<sup>3</sup> L’esercizio dell’usufrutto su un fondo può anche essere limitato a una determinata parte di un edificio o del fondo.[^592]
 
 ##### II. Costituzione
 
@@ -8434,7 +8516,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 ##### 2. …
 
-###### Art. 747[^575]
+###### Art. 747[^593]
 
 ##### III. Cessazione
 
@@ -8722,7 +8804,7 @@ Le disposizioni circa l’usufrutto delle selve sono applicabili per analogia ag
 
 ##### C. Diritto di superficie
 
-##### I. Oggetto e intavolazione nel registro fondiario[^576]
+##### I. Oggetto e intavolazione nel registro fondiario[^594]
 
 ###### Art. 779
 
@@ -8730,35 +8812,35 @@ Le disposizioni circa l’usufrutto delle selve sono applicabili per analogia ag
 
 <sup>2</sup> Questo diritto si può cedere e si trasmette per successione, salvo patto contrario.
 
-<sup>3</sup> Trattandosi di un diritto di costruzione per sé stante e permanente, può essere iscritto[^577] nel registro come fondo.
+<sup>3</sup> Trattandosi di un diritto di costruzione per sé stante e permanente, può essere iscritto[^595] nel registro come fondo.
 
 ##### II. Negozio giuridico
 
-###### Art. 779a[^578]
+###### Art. 779a[^596]
 
 <sup>1</sup> Il negozio giuridico di costituzione di un diritto di superficie richiede per la sua validità l’atto pubblico.
 
 <sup>2</sup> Se devono essere annotati nel registro fondiario, anche il canone del diritto di superficie e le eventuali altre disposizioni contrattuali richiedono per la loro validità l’atto pubblico.
 
-##### III. Effetti, estensione e annotazione[^579]
+##### III. Effetti, estensione e annotazione[^597]
 
-###### Art. 779b[^580]
+###### Art. 779b[^598]
 
 <sup>1</sup> Le disposizioni contrattuali sugli effetti e l’estensione del diritto di superficie, segnatamente circa la situazione, la struttura, il volume e la destinazione delle costruzioni, come anche l’uso delle superficie non costruite necessarie per l’esercizio del diritto sono vincolanti per qualsiasi acquirente del diritto di superficie e del fondo gravato.
 
-<sup>2</sup> Se le parti lo convengono, altre disposizioni contrattuali possono essere annotate nel registro fondiario.[^581]
+<sup>2</sup> Se le parti lo convengono, altre disposizioni contrattuali possono essere annotate nel registro fondiario.[^599]
 
 ##### IV. Conseguenze della scadenza
 
 ##### 1. Riversione
 
-###### Art. 779c[^582]
+###### Art. 779c[^600]
 
 All’estinzione del diritto di superficie, le costruzioni sono devolute al proprietario del fondo, di cui diventano parti costitutive.
 
 ##### 2. Indennità
 
-###### Art. 779d[^583]
+###### Art. 779d[^601]
 
 <sup>1</sup> Il proprietario del fondo deve al superficiario una equa indennità per le costruzioni devolute; tuttavia, l’indennità garantisce i creditori, in favore dei quali il diritto di superficie era costituito in pegno, per il saldo dei loro crediti e non può essere pagata al superficiario senza il loro consenso.
 
@@ -8766,19 +8848,19 @@ All’estinzione del diritto di superficie, le costruzioni sono devolute al prop
 
 <sup>3</sup> L’iscrizione deve essere effettuata entro tre mesi dalla estinzione del diritto di superficie.
 
-###### Art. 779e[^584]
+###### Art. 779e[^602]
 
 ##### V. Riversione anticipata
 
 ##### 1. Condizioni
 
-###### Art. 779f[^585]
+###### Art. 779f[^603]
 
 Se il superficiario eccede gravemente nel suo diritto reale o viola gli obblighi contrattuali, il proprietario del fondo può provocare la riversione anticipata, domandando il trasferimento a sè del diritto di superficie, con tutti i diritti e gli oneri.
 
 ##### 2. Esercizio
 
-###### Art. 779g[^586]
+###### Art. 779g[^604]
 
 <sup>1</sup> Il diritto di riversione può essere esercitato solo se una equa indennità è pagata per le costruzioni devolute al proprietario del fondo; per il calcolo dell’indennità, la colpa del superficiario può essere considerata motivo di riduzione.
 
@@ -8786,7 +8868,7 @@ Se il superficiario eccede gravemente nel suo diritto reale o viola gli obblighi
 
 ##### 3. Altri casi di applicazione
 
-###### Art. 779h[^587]
+###### Art. 779h[^605]
 
 Le disposizioni sull’esercizio del diritto di riversione sono applicabili a ogni diritto, che il proprietario del fondo si è riservato per lo scioglimento anticipato o la restituzione del diritto di superficie in caso di violazione di obblighi da parte del superficiario.
 
@@ -8794,7 +8876,7 @@ Le disposizioni sull’esercizio del diritto di riversione sono applicabili a og
 
 ##### 1. Diritto alla costituzione di un’ipoteca
 
-###### Art. 779i[^588]
+###### Art. 779i[^606]
 
 <sup>1</sup> Il proprietario del fondo può domandare a qualunque superficiario di garantire il canone del diritto di superficie mediante una ipoteca dell’importo massimo di tre prestazioni annue costituita sul diritto di superficie intavolato nel registro fondiario.
 
@@ -8802,7 +8884,7 @@ Le disposizioni sull’esercizio del diritto di riversione sono applicabili a og
 
 ##### 2. Iscrizione
 
-###### Art. 779k[^589]
+###### Art. 779k[^607]
 
 <sup>1</sup> L’ipoteca può essere iscritta in ogni tempo durante l’esistenza del diritto di superficie e non è cancellata nel caso di realizzazione forzata.
 
@@ -8810,7 +8892,7 @@ Le disposizioni sull’esercizio del diritto di riversione sono applicabili a og
 
 ##### VII. Durata massima
 
-###### Art. 779l[^590]
+###### Art. 779l[^608]
 
 <sup>1</sup> Il diritto di superficie, come diritto per sé stante, può essere costituito per cento anni al massimo.
 
@@ -8824,7 +8906,7 @@ Le disposizioni sull’esercizio del diritto di riversione sono applicabili a og
 
 <sup>2</sup> Esso è cedibile e passa in eredità, salvo patto contrario.
 
-<sup>3</sup> Trattandosi di un diritto per sé stante e permanente, può essere iscritto[^591] nel registro come fondo.
+<sup>3</sup> Trattandosi di un diritto per sé stante e permanente, può essere iscritto[^609] nel registro come fondo.
 
 ##### E. Altre servitù
 
@@ -8838,7 +8920,7 @@ Le disposizioni sull’esercizio del diritto di riversione sono applicabili a og
 
 ##### F. Misure giudiziarie
 
-###### Art. 781a[^592]
+###### Art. 781a[^610]
 
 Ai titolari di una servitù iscritti nel registro fondiario si applicano per analogia le disposizioni concernenti le misure giudiziarie in caso di proprietario irreperibile o in caso di persona giuridica o altro soggetto giuridico privi degli organi prescritti.
 
@@ -8852,7 +8934,7 @@ Ai titolari di una servitù iscritti nel registro fondiario si applicano per ana
 
 <sup>2</sup> Quale avente diritto può essere designato il proprietario di un altro fondo.
 
-<sup>3</sup> Fatti salvi gli oneri di diritto pubblico, l’onere fondiario può consistere solo in una prestazione dipendente dalla natura economica del fondo gravato o destinata ai bisogni economici del fondo a favore del quale è costituito.[^593]
+<sup>3</sup> Fatti salvi gli oneri di diritto pubblico, l’onere fondiario può consistere solo in una prestazione dipendente dalla natura economica del fondo gravato o destinata ai bisogni economici del fondo a favore del quale è costituito.[^611]
 
 ##### B. Costituzione ed estinzione
 
@@ -8870,11 +8952,11 @@ Ai titolari di una servitù iscritti nel registro fondiario si applicano per ana
 
 ##### 2. Oneri di diritto pubblico
 
-###### Art. 784[^594]
+###### Art. 784[^612]
 
 Le disposizioni concernenti le ipoteche legali di diritto cantonale sono applicabili per analogia alla costituzione degli oneri fondiari di diritto pubblico e ai loro effetti nei confronti dei terzi di buona fede.
 
-###### Art. 785[^595]
+###### Art. 785[^613]
 
 ##### II. Estinzione
 
@@ -8884,7 +8966,7 @@ Le disposizioni concernenti le ipoteche legali di diritto cantonale sono applica
 
 <sup>1</sup> L’onere fondiario si estingue con la cancellazione dell’iscrizione o con la perdita totale del fondo gravato.
 
-<sup>2</sup> La rinuncia, il riscatto e le altre cause di estinzione danno un’azione al proprietario del fondo gravato per chiedere dal debitore[^596] che l’iscrizione sia cancellata.
+<sup>2</sup> La rinuncia, il riscatto e le altre cause di estinzione danno un’azione al proprietario del fondo gravato per chiedere dal debitore[^614] che l’iscrizione sia cancellata.
 
 ##### 2. Riscatto
 
@@ -8894,13 +8976,13 @@ Le disposizioni concernenti le ipoteche legali di diritto cantonale sono applica
 
 <sup>1</sup>
 
-Il creditore può chiedere il riscatto dell’onere fondiario a norma del contratto e inoltre:[^597]
+Il creditore può chiedere il riscatto dell’onere fondiario a norma del contratto e inoltre:[^615]
 
-- 1.[^598] se il fondo gravato è diviso ed egli non accetta il trasferimento del debito sulle singole parti;
+- 1.[^616] se il fondo gravato è diviso ed egli non accetta il trasferimento del debito sulle singole parti;
 - 2. se il proprietario diminuisce il valore del fondo e non offre altre garanzie in sostituzione;
 - 3. se il debitore è in arretrato delle prestazioni di tre anni.
 
-<sup>2</sup> Se chiede il riscatto a causa della divisione del fondo, il creditore deve disdire l’onere fondiario, con preavviso di un anno, entro un mese dal giorno in cui il trasferimento del debito è divenuto definitivo.[^599]
+<sup>2</sup> Se chiede il riscatto a causa della divisione del fondo, il creditore deve disdire l’onere fondiario, con preavviso di un anno, entro un mese dal giorno in cui il trasferimento del debito è divenuto definitivo.[^617]
 
 ##### b. Da parte del debitore
 
@@ -8947,7 +9029,7 @@ Il riscatto si fa per la somma iscritta nel registro come valore totale dell’o
 
 <sup>1</sup> Se il fondo cambia di proprietario, l’acquirente diventa senz’altro debitore dell’onere.
 
-<sup>2</sup> Se il fondo è diviso, i proprietari delle singole parti diventano debitori dell’onere. Il debito è trasferito sulle singole parti secondo le disposizioni concernenti la divisione dei fondi gravati da ipoteca.[^600]
+<sup>2</sup> Se il fondo è diviso, i proprietari delle singole parti diventano debitori dell’onere. Il debito è trasferito sulle singole parti secondo le disposizioni concernenti la divisione dei fondi gravati da ipoteca.[^618]
 
 ### Titolo ventesimosecondo: Del pegno immobiliare
 
@@ -8959,7 +9041,7 @@ Il riscatto si fa per la somma iscritta nel registro come valore totale dell’o
 
 ###### Art. 793
 
-<sup>1</sup> Il pegno immobiliare può essere costituito come ipoteca o come cartella ipotecaria.[^601]
+<sup>1</sup> Il pegno immobiliare può essere costituito come ipoteca o come cartella ipotecaria.[^619]
 
 <sup>2</sup> Non è ammessa la costituzione di pegno immobiliare sotto altra forma.
 
@@ -9013,9 +9095,9 @@ Il riscatto si fa per la somma iscritta nel registro come valore totale dell’o
 
 ##### 3. Fondi agricoli
 
-###### Art. 798a[^602]
+###### Art. 798a[^620]
 
-La costituzione in pegno dei fondi agricoli è inoltre retta dalla legge federale del 4 ottobre 1991[^603] sul diritto fondiario rurale.
+La costituzione in pegno dei fondi agricoli è inoltre retta dalla legge federale del 4 ottobre 1991[^621] sul diritto fondiario rurale.
 
 ##### B. Costituzione ed estinzione
 
@@ -9027,7 +9109,7 @@ La costituzione in pegno dei fondi agricoli è inoltre retta dalla legge federal
 
 <sup>1</sup> Il pegno immobiliare nasce coll’iscrizione nel registro fondiario, riservate le eccezioni stabilite dalla legge.
 
-<sup>2</sup> Il negozio giuridico di costituzione del pegno immobiliare richiede per la sua validità l’atto pubblico.[^604]
+<sup>2</sup> Il negozio giuridico di costituzione del pegno immobiliare richiede per la sua validità l’atto pubblico.[^622]
 
 ##### 2. Proprietà collettiva
 
@@ -9109,9 +9191,9 @@ I crediti garantiti da pegno immobiliare iscritto non sono soggetti a prescrizio
 
 <sup>2</sup> Il creditore può farsi autorizzare dal giudice a prendere egli medesimo le misure opportune e, se c’è pericolo nel ritardo, può agire anche senza autorizzazione.
 
-<sup>3</sup> Il creditore può pretendere dal proprietario il rimborso delle relative spese e ha per esse un diritto di pegno sul fondo. Tale diritto nasce senza iscrizione nel registro fondiario e prevale su ogni altro onere iscritto.[^605]
+<sup>3</sup> Il creditore può pretendere dal proprietario il rimborso delle relative spese e ha per esse un diritto di pegno sul fondo. Tale diritto nasce senza iscrizione nel registro fondiario e prevale su ogni altro onere iscritto.[^623]
 
-<sup>4</sup> Se supera l’importo di 1000 franchi e non è stato iscritto entro quattro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai terzi che si riferiscono in buona fede al registro fondiario.[^606]
+<sup>4</sup> Se supera l’importo di 1000 franchi e non è stato iscritto entro quattro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai terzi che si riferiscono in buona fede al registro fondiario.[^624]
 
 ##### b. Garanzia, ripristino dello stato anteriore, pagamento di acconti
 
@@ -9129,9 +9211,9 @@ I crediti garantiti da pegno immobiliare iscritto non sono soggetti a prescrizio
 
 <sup>1</sup> I deprezzamenti che si verificano senza colpa del proprietario conferiscono al creditore il diritto alle garanzie od al pagamento parziale, solo in quanto il proprietario sia risarcito del danno.
 
-<sup>2</sup> Tuttavia il creditore può prendere le misure opportune per togliere o evitare il deprezzamento. Per le spese incorse a tal fine ha un diritto di pegno sul fondo, senza responsabilità personale del proprietario. Tale diritto nasce senza iscrizione nel registro fondiario e prevale su ogni altro onere iscritto.[^607]
+<sup>2</sup> Tuttavia il creditore può prendere le misure opportune per togliere o evitare il deprezzamento. Per le spese incorse a tal fine ha un diritto di pegno sul fondo, senza responsabilità personale del proprietario. Tale diritto nasce senza iscrizione nel registro fondiario e prevale su ogni altro onere iscritto.[^625]
 
-<sup>3</sup> Se supera l’importo di 1000 franchi e non è stato iscritto entro quattro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai terzi che si riferiscono in buona fede al registro fondiario.[^608]
+<sup>3</sup> Se supera l’importo di 1000 franchi e non è stato iscritto entro quattro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai terzi che si riferiscono in buona fede al registro fondiario.[^626]
 
 ##### 3. Alienazione di parcelle
 
@@ -9205,13 +9287,13 @@ Il pegno immobiliare garantisce il creditore:
 
 - 1. per il credito capitale;
 - 2. per le spese dell’esecuzione e per gli interessi di mora;
-- 3.[^609] per tre interessi annuali scaduti all’epoca della dichiarazione di fallimento o della domanda di realizzazione e per gli interessi decorsi dall’ultima scadenza; la cartella ipotecaria garantisce il creditore soltanto per gli interessi effettivamente dovuti.
+- 3.[^627] per tre interessi annuali scaduti all’epoca della dichiarazione di fallimento o della domanda di realizzazione e per gli interessi decorsi dall’ultima scadenza; la cartella ipotecaria garantisce il creditore soltanto per gli interessi effettivamente dovuti.
 
 <sup>2</sup> L’interesse originariamente convenuto non può essere elevato oltre il cinque per cento a pregiudizio dei creditori pignoratizi posteriori.
 
 ##### 4. Garanzia per le spese di conservazione
 
-###### Art. 819[^610]
+###### Art. 819[^628]
 
 <sup>1</sup> Se ha sostenuto spese necessarie per la conservazione del fondo costituito in pegno, segnatamente pagando i premi di assicurazione dovuti dal proprietario, il creditore pignoratizio ha per esse un diritto di pegno sul fondo. Tale diritto nasce senza iscrizione nel registro fondiario e prevale su ogni altro onere iscritto.
 
@@ -9247,7 +9329,7 @@ Il pegno immobiliare garantisce il creditore:
 
 ##### X. Creditore irreperibile
 
-###### Art. 823[^611]
+###### Art. 823[^629]
 
 Se un creditore pignoratizio non è identificabile o se il suo domicilio è sconosciuto, il giudice, ad istanza del debitore o di altri interessati, può ordinare le misure necessarie nei casi in cui la legge preveda l’intervento personale del creditore e occorra decidere d’urgenza.
 
@@ -9363,7 +9445,7 @@ La cessione del credito ipotecario non richiede per la sua validità l’iscrizi
 
 ##### I. Di diritto cantonale
 
-###### Art. 836[^612]
+###### Art. 836[^630]
 
 <sup>1</sup> Se il diritto cantonale accorda al creditore il diritto alla costituzione di un pegno immobiliare per crediti direttamente connessi con il fondo gravato, tale pegno nasce con l’iscrizione nel registro fondiario.
 
@@ -9375,7 +9457,7 @@ La cessione del credito ipotecario non richiede per la sua validità l’iscrizi
 
 ##### 1. Casi
 
-###### Art. 837[^613]
+###### Art. 837[^631]
 
 <sup>1</sup>
 
@@ -9399,7 +9481,7 @@ L’iscrizione dell’ipoteca del venditore, dei coeredi o dei membri di un’in
 
 ##### a. Iscrizione
 
-###### Art. 839[^614]
+###### Art. 839[^632]
 
 <sup>1</sup> L’ipoteca degli artigiani e imprenditori può essere iscritta nel registro fondiario dal momento in cui si sono assunti il lavoro.
 
@@ -9429,7 +9511,7 @@ Essendo iscritte più ipoteche legali di artigiani ed imprenditori esse danno eg
 
 <sup>3</sup> Dal momento in cui il principiare dei lavori è menzionato nel registro fondiario ad istanza di un interessato, non si possono inscrivere, fino a decorrenza del termine, altri pegni immobiliari fuorché le ipoteche.
 
-#### Capo terzo:[^615] Della cartella ipotecaria
+#### Capo terzo:[^633] Della cartella ipotecaria
 
 ##### A. Disposizioni generali
 
@@ -9666,7 +9748,7 @@ Le obbligazioni di un prestito, nominative od al portatore, possono essere garan
 - 1. mediante costituzione di un’ipoteca o di una cartella ipotecaria per l’intiero prestito, con designazione di un rappresentante dei creditori e del debitore;
 - 2. mediante costituzione di un pegno immobiliare per l’intiero prestito a favore dell’istituto o della persona incaricata dell’emissione e la costituzione, a favore dei creditori delle obbligazioni, di un diritto di pegno sul titolo ipotecario complessivo.
 
-###### Art. 876 a 883[^616]
+###### Art. 876 a 883[^634]
 
 ### Titolo ventesimoterzo: Del pegno mobiliare
 
@@ -9692,9 +9774,9 @@ Le obbligazioni di un prestito, nominative od al portatore, possono essere garan
 
 <sup>1</sup> La costituzione di pegno sul bestiame senza trasferimento del possesso può essere fatta soltanto a garanzia di crediti di istituti di prestito e società cooperative autorizzati a far tali operazioni dall’autorità competente del Cantone di domicilio e mediante iscrizione in un registro pubblico, notificata all’ufficio delle esecuzioni.
 
-<sup>2</sup> La tenuta del registro è regolata dal Consiglio federale.[^617]
+<sup>2</sup> La tenuta del registro è regolata dal Consiglio federale.[^635]
 
-<sup>3</sup> I Cantoni possono riscuotere tasse per le iscrizioni nel registro e per le operazioni connesse; essi designano i circondari e i funzionari incaricati della tenuta del registro.[^618]
+<sup>3</sup> I Cantoni possono riscuotere tasse per le iscrizioni nel registro e per le operazioni connesse; essi designano i circondari e i funzionari incaricati della tenuta del registro.[^636]
 
 ##### 3. Pegno posteriore
 
@@ -9834,7 +9916,7 @@ Il creditore pignoratizio non può senza il consenso del pignorante dare in pegn
 
 <sup>2</sup> Per quella di altre cartevalori occorre la consegna del documento con la girata o la dichiarazione di cessione.
 
-<sup>3</sup> La costituzione in pegno di titoli contabili è retta esclusivamente dalla legge del 3 ottobre 2008[^619] sui titoli contabili.[^620]
+<sup>3</sup> La costituzione in pegno di titoli contabili è retta esclusivamente dalla legge del 3 ottobre 2008[^637] sui titoli contabili.[^638]
 
 ##### III. Per titoli rappresentanti merci
 
@@ -9860,13 +9942,13 @@ Il pegno posteriore di un credito richiede per la sua validità l’avviso scrit
 
 <sup>2</sup> Se però tali redditi accessori risultano da titoli speciali si ritengono compresi nel pegno in quanto siano formalmente impegnati essi medesimi e salvo patto contrario.
 
-##### II. Rappresentanza di azioni e di quote sociali di una società a garanzia limitata costituite in pegno<sup>[^621]</sup>
+##### II. Rappresentanza di azioni e di quote sociali di una società a garanzia limitata costituite in pegno<sup>[^639]</sup>
 
 ###### Art. 905
 
 <sup>1</sup> Nelle assemblee generali, le azioni costituite in pegno sono rappresentate dall’azionista e non dal creditore pignoratizio.
 
-<sup>2</sup> Nelle assemblee dei soci, le quote sociali di una società a garanzia limitata costituite in pegno sono rappresentate dal socio e non dal creditore pignoratizio.[^622]
+<sup>2</sup> Nelle assemblee dei soci, le quote sociali di una società a garanzia limitata costituite in pegno sono rappresentate dal socio e non dal creditore pignoratizio.[^640]
 
 ##### III. Amministrazione e riscossione
 
@@ -9960,11 +10042,11 @@ La compera a patto di ricupera, professionalmente esercitata, è parificata al p
 
 <sup>1</sup> I Cantoni possono emanare ulteriori disposizioni circa l’esercizio del prestito a pegno.
 
-<sup>2</sup> …[^623]
+<sup>2</sup> …[^641]
 
 #### Capo quarto: …
 
-###### Art. 916 a 918[^624]
+###### Art. 916 a 918[^642]
 
 ## Parte terza: Del possesso e del registro fondiario
 
@@ -10104,9 +10186,9 @@ Chi in buona fede ha ricevuto una cosa mobile a titolo di proprietà o di un dir
 
 ###### Art. 934
 
-<sup>1</sup> Il possessore, a cui fu rubata una cosa mobile, o che l’ha smarrita, o che ne fu altrimenti privato contro la sua volontà, la può rivendicare entro cinque anni da qualsiasi acquirente. È fatto salvo l’articolo 722.[^625]
+<sup>1</sup> Il possessore, a cui fu rubata una cosa mobile, o che l’ha smarrita, o che ne fu altrimenti privato contro la sua volontà, la può rivendicare entro cinque anni da qualsiasi acquirente. È fatto salvo l’articolo 722.[^643]
 
-<sup>1bis</sup> Il diritto di rivendicazione per beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^626] sul trasferimento dei beni culturali, andati persi contro la volontà del proprietario, si prescrive in un anno dopo che il proprietario è venuto a conoscenza dell’ubicazione e del detentore dei beni, ma al più tardi in 30 anni dopo la perdita dei beni.[^627]
+<sup>1bis</sup> Il diritto di rivendicazione per beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^644] sul trasferimento dei beni culturali, andati persi contro la volontà del proprietario, si prescrive in un anno dopo che il proprietario è venuto a conoscenza dell’ubicazione e del detentore dei beni, ma al più tardi in 30 anni dopo la perdita dei beni.[^645]
 
 <sup>2</sup> Se la cosa è stata acquistata all’asta pubblica, in un mercato, o da un negoziante di cose della medesima specie, essa può del pari essere rivendicata contro il primo od ogni successivo acquirente di buona fede, ma solo dietro compenso del prezzo sborsato.
 
@@ -10130,7 +10212,7 @@ Il denaro ed i titoli al portatore non possono essere rivendicati contro il dete
 
 ###### Art. 937
 
-<sup>1</sup> Per i fondi iscritti[^628] nel registro fondiario, la presunzione del diritto e le azioni possessorie stanno solo a favore della persona iscritta.
+<sup>1</sup> Per i fondi iscritti[^646] nel registro fondiario, la presunzione del diritto e le azioni possessorie stanno solo a favore della persona iscritta.
 
 <sup>2</sup> Chi però esercita sul fondo un effettivo potere, può proporre le azioni possessorie di spoglio e di turbativa contro ogni illecita violenza.
 
@@ -10186,15 +10268,15 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 <sup>2</sup> Il registro fondiario consiste nel libro mastro cogli atti che lo completano, mappa catastale, sommarione, documenti giustificativi, descrizioni degli immobili, e nel libro giornale.
 
-<sup>3</sup> Il registro fondiario può essere tenuto su carta o su supporti informatici.[^629]
+<sup>3</sup> Il registro fondiario può essere tenuto su carta o su supporti informatici.[^647]
 
-<sup>4</sup> In caso di tenuta informatizzata del registro fondiario, i dati iscritti sono giuridicamente efficaci se sono correttamente registrati nel sistema e se gli apparecchi dell’ufficio del registro fondiario ne permettono la lettura sotto forma di cifre e di lettere mediante procedimenti tecnici o la loro presentazione sotto forma di piani.[^630]
+<sup>4</sup> In caso di tenuta informatizzata del registro fondiario, i dati iscritti sono giuridicamente efficaci se sono correttamente registrati nel sistema e se gli apparecchi dell’ufficio del registro fondiario ne permettono la lettura sotto forma di cifre e di lettere mediante procedimenti tecnici o la loro presentazione sotto forma di piani.[^648]
 
 ##### 2. Intavolazione
 
 ##### a. Oggetto
 
-###### Art. 943[^631]
+###### Art. 943[^649]
 
 <sup>1</sup>
 
@@ -10215,7 +10297,7 @@ Nel registro fondiario sono intavolati come fondi:
 
 <sup>2</sup> Ove un fondo intavolato sia convertito in uno non soggetto all’intavolazione, viene eliminato dal registro.
 
-<sup>3</sup> …[^632]
+<sup>3</sup> …[^650]
 
 ##### 3. Registri
 
@@ -10263,7 +10345,7 @@ Ogni foglio è diviso in rubriche speciali dove sono iscritti:
 
 ##### 4. Regolamenti
 
-##### a. In genere<sup>[^633]</sup>
+##### a. In genere<sup>[^651]</sup>
 
 ###### Art. 949
 
@@ -10273,7 +10355,7 @@ Ogni foglio è diviso in rubriche speciali dove sono iscritti:
 
 ##### b. Tenuta informatizzata del registro fondiario
 
-###### Art. 949a[^634]
+###### Art. 949a[^652]
 
 <sup>1</sup> Il Cantone che intenda tenere il registro fondiario su supporti informatici dev’esserne autorizzato dal Dipartimento federale di giustizia e polizia.
 
@@ -10291,17 +10373,23 @@ Il Consiglio federale disciplina:
 
 <sup>3</sup> Il Dipartimento federale di giustizia e polizia e il Dipartimento federale della difesa, della protezione della popolazione e dello sport definiscono modelli di dati e interfaccia uniformi per il registro fondiario e per la misurazione catastale.
 
-##### 4a. ...
+##### 4a. Identificatore per le persone fisiche nel registro fondiario
 
-###### Art. 949b[^635]
+###### Art. 949b[^653]
 
-##### 4b. ...
+<sup>1</sup> Per identificare le persone, gli uffici del registro fondiario utilizzano sistematicamente il numero AVS.
 
-###### Art. 949c[^636]
+<sup>2</sup> Comunicano il numero AVS soltanto ad altri servizi e istituzioni che ne hanno bisogno per adempiere i loro compiti legali in relazione al registro fondiario e che sono autorizzati a utilizzare sistematicamente tale numero.
+
+##### 4b. Ricerca di fondi su scala nazionale
+
+###### Art. 949c[^654]
+
+Il Consiglio federale disciplina la ricerca su scala nazionale, da parte delle autorità abilitate, dei fondi sui quali una persona identificata in base al numero AVS vanta diritti.
 
 ##### 4c. Ricorso a privati per l’uso del registro fondiario informatizzato
 
-###### Art. 949d[^637]
+###### Art. 949d[^655]
 
 <sup>1</sup>
 
@@ -10315,11 +10403,11 @@ I Cantoni che tengono il registro fondiario su supporti informatici possono inca
 
 ##### 5. Misurazione ufficiale
 
-###### Art. 950[^638]
+###### Art. 950[^656]
 
 <sup>1</sup> L’iscrizione e la descrizione dei singoli fondi nel registro fondiario ha luogo sulla base della misurazione ufficiale, segnatamente sulla base di un piano per il registro fondiario.
 
-<sup>2</sup> La legge del 5 ottobre 2007[^639] sulla geoinformazione disciplina i requisiti qualitativi e tecnici della misurazione ufficiale.
+<sup>2</sup> La legge del 5 ottobre 2007[^657] sulla geoinformazione disciplina i requisiti qualitativi e tecnici della misurazione ufficiale.
 
 ##### II. Tenuta del registro
 
@@ -10349,7 +10437,7 @@ I Cantoni che tengono il registro fondiario su supporti informatici possono inca
 
 <sup>1</sup> L’organizzazione degli uffici di registro fondiario, la delimitazione dei circondari, la nomina e la retribuzione dei funzionari nonché l’ordinamento della vigilanza spettano ai Cantoni.
 
-<sup>2</sup> Le prescrizioni cantonali, eccettuate quelle sulla nomina e lo stipendio dei funzionari, richiedono l’approvazione della Confederazione.[^640]
+<sup>2</sup> Le prescrizioni cantonali, eccettuate quelle sulla nomina e lo stipendio dei funzionari, richiedono l’approvazione della Confederazione.[^658]
 
 ##### 3. Tariffe
 
@@ -10359,7 +10447,7 @@ I Cantoni che tengono il registro fondiario su supporti informatici possono inca
 
 <sup>2</sup> Sono dispensate da ogni tassa le iscrizioni dipendenti da lavori di miglioramento del suolo o da permute a scopo di arrotondare una tenuta agricola.
 
-##### III. Responsabilità[^641]
+##### III. Responsabilità[^659]
 
 ###### Art. 955
 
@@ -10371,7 +10459,7 @@ I Cantoni che tengono il registro fondiario su supporti informatici possono inca
 
 ##### IV. Vigilanza amministrativa
 
-###### Art. 956[^642]
+###### Art. 956[^660]
 
 <sup>1</sup> La gestione degli uffici del registro fondiario sottostà alla vigilanza amministrativa dei Cantoni.
 
@@ -10381,7 +10469,7 @@ I Cantoni che tengono il registro fondiario su supporti informatici possono inca
 
 ##### 1. Diritto di ricorso
 
-###### Art. 956a[^643]
+###### Art. 956a[^661]
 
 <sup>1</sup> Le decisioni dell’ufficio del registro fondiario sono impugnabili con ricorso all’autorità designata dal Cantone; è considerato decisione anche l’indebito diniego o ritardo nel compimento di un’operazione ufficiale.
 
@@ -10397,13 +10485,13 @@ Ha diritto di interporre ricorso:
 
 ##### 2. Procedura di ricorso
 
-###### Art. 956b[^644]
+###### Art. 956b[^662]
 
 <sup>1</sup> Il termine di ricorso alle autorità cantonali è di 30 giorni.
 
 <sup>2</sup> Contro l’indebito diniego o ritardo nel compimento di un’operazione ufficiale può essere interposto ricorso in ogni tempo.
 
-###### Art. 957[^645]
+###### Art. 957[^663]
 
 #### B. Iscrizione
 
@@ -10438,8 +10526,8 @@ Nel registro fondiario sono iscritti i seguenti diritti fondiari:
 Le restrizioni della facoltà di disporre possono essere annotate per singoli fondi:
 
 - 1. in virtù di un ordine dell’autorità a garanzia di pretese contestate od esecutive;
-- 2.[^646] per effetto di un pignoramento;
-- 3.[^647] in virtù di un negozio giuridico per il quale l’annotazione è prevista dalla legge, come nel caso di sostituzioni fedecommissarie.
+- 2.[^664] per effetto di un pignoramento;
+- 3.[^665] in virtù di un negozio giuridico per il quale l’annotazione è prevista dalla legge, come nel caso di sostituzioni fedecommissarie.
 
 <sup>2</sup> Mediante l’annotazione, le limitazioni della facoltà di disporre diventano efficaci, in confronto ai diritti posteriormente acquisiti.
 
@@ -10456,11 +10544,11 @@ Possono essere fatte iscrizioni provvisorie:
 
 <sup>2</sup> Esse hanno luogo per consenso di tutti gli interessati o per ordine del giudice e fanno sì che il diritto diventi efficace dal momento dell’iscrizione, per il caso in cui venga posteriormente confermato.
 
-<sup>3</sup> Il giudice decide queste domande, accorda l’iscrizione provvisoria dietro giustificazione di un interesse da parte del richiedente, ne stabilisce esattamente la durata e gli effetti e fissa, se occorre, un termine per far valere giudizialmente la pretesa.[^648]
+<sup>3</sup> Il giudice decide queste domande, accorda l’iscrizione provvisoria dietro giustificazione di un interesse da parte del richiedente, ne stabilisce esattamente la durata e gli effetti e fissa, se occorre, un termine per far valere giudizialmente la pretesa.[^666]
 
 ##### d. Iscrizione di diritti di grado posteriore
 
-###### Art. 961a[^649]
+###### Art. 961a[^667]
 
 Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 
@@ -10468,7 +10556,7 @@ Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 
 ##### 1. Di restrizioni di diritto pubblico della proprietà
 
-###### Art. 962[^650]
+###### Art. 962[^668]
 
 <sup>1</sup> L’ente pubblico o un altro titolare di un compito pubblico deve far menzionare nel registro fondiario la restrizione di diritto pubblico di cui ha gravato un determinato fondo con decisione che limita durevolmente l’uso del fondo o la facoltà di disporne o che impone durevolmente al proprietario un obbligo inerente al fondo.
 
@@ -10478,7 +10566,7 @@ Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 
 ##### 2. Di rappresentanti
 
-###### Art. 962a[^651]
+###### Art. 962a[^669]
 
 Nel registro fondiario può essere menzionata l’identità:
 
@@ -10552,7 +10640,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 ###### Art. 969
 
-<sup>1</sup> L’ufficiale del registro deve notificare agli interessati le operazioni che avvengono a loro insaputa; in particolare, comunica l’acquisto della proprietà da parte di un terzo alle persone il cui diritto di prelazione è annotato nel registro fondiario o è dato per legge e risulta dal registro fondiario.[^652]
+<sup>1</sup> L’ufficiale del registro deve notificare agli interessati le operazioni che avvengono a loro insaputa; in particolare, comunica l’acquisto della proprietà da parte di un terzo alle persone il cui diritto di prelazione è annotato nel registro fondiario o è dato per legge e risulta dal registro fondiario.[^670]
 
 <sup>2</sup> I termini stabiliti per contestarle decorrono dalla notificazione.
 
@@ -10560,7 +10648,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 ##### I. Comunicazione di informazioni e consultazione
 
-###### Art. 970[^653]
+###### Art. 970[^671]
 
 <sup>1</sup> Chi rende verosimile un interesse ha diritto di consultare il registro fondiario o di farsene rilasciare estratti.
 
@@ -10578,7 +10666,7 @@ Anche senza far valere un interesse, ognuno ha diritto di essere informato sui d
 
 ##### II. Pubblicazioni
 
-###### Art. 970a[^654]
+###### Art. 970a[^672]
 
 <sup>1</sup> I Cantoni possono prevedere la pubblicazione degli acquisti di proprietà fondiaria.
 
@@ -10612,7 +10700,7 @@ Anche senza far valere un interesse, ognuno ha diritto di essere informato sui d
 
 <sup>1</sup> Chi in buona fede, riferendosi ad un’iscrizione nel registro, ha acquistato una proprietà od altri diritti reali, dev’essere protetto nel suo acquisto.
 
-<sup>2</sup> La presente disposizione non si applica ai confini dei fondi compresi nei territori interessati da spostamenti di terreno permanenti designati tali dai Cantoni.[^655]
+<sup>2</sup> La presente disposizione non si applica ai confini dei fondi compresi nei territori interessati da spostamenti di terreno permanenti designati tali dai Cantoni.[^673]
 
 ##### 3. Terzi di mala fede
 
@@ -10630,7 +10718,7 @@ Anche senza far valere un interesse, ognuno ha diritto di essere informato sui d
 
 ##### 1. In caso di divisione del fondo
 
-###### Art. 974a[^656]
+###### Art. 974a[^674]
 
 <sup>1</sup> Se un fondo è diviso, le iscrizioni relative alle servitù, alle annotazioni e alle menzioni sono aggiornate per ogni sua parte.
 
@@ -10640,7 +10728,7 @@ Anche senza far valere un interesse, ognuno ha diritto di essere informato sui d
 
 ##### 2. In caso di riunione di fondi
 
-###### Art. 974b[^657]
+###### Art. 974b[^675]
 
 <sup>1</sup> Più fondi appartenenti allo stesso proprietario possono essere riuniti soltanto se nessun pegno immobiliare od onere fondiario dev’essere trasferito sul nuovo fondo o se i creditori vi acconsentono.
 
@@ -10650,7 +10738,7 @@ Anche senza far valere un interesse, ognuno ha diritto di essere informato sui d
 
 <sup>4</sup> Le disposizioni concernenti l’aggiornamento in caso di divisione del fondo sono applicabili per analogia.
 
-##### II. In caso di iscrizione indebita[^658]
+##### II. In caso di iscrizione indebita[^676]
 
 ###### Art. 975
 
@@ -10662,7 +10750,7 @@ Anche senza far valere un interesse, ognuno ha diritto di essere informato sui d
 
 ##### 1. Di iscrizioni manifestamente irrilevanti
 
-###### Art. 976[^659]
+###### Art. 976[^677]
 
 L’ufficio del registro fondiario può cancellare d’ufficio un’iscrizione se:
 
@@ -10675,7 +10763,7 @@ L’ufficio del registro fondiario può cancellare d’ufficio un’iscrizione s
 
 ##### a. In genere
 
-###### Art. 976a[^660]
+###### Art. 976a[^678]
 
 <sup>1</sup> Se un’iscrizione non ha con ogni probabilità valore giuridico, in particolare poiché risulta dai documenti giustificativi o dalle circostanze che essa non concerne il fondo in questione, chiunque ne sia gravato può chiederne la cancellazione.
 
@@ -10683,7 +10771,7 @@ L’ufficio del registro fondiario può cancellare d’ufficio un’iscrizione s
 
 ##### b. In caso di opposizione
 
-###### Art. 976b[^661]
+###### Art. 976b[^679]
 
 <sup>1</sup> Se l’avente diritto fa opposizione, l’ufficio del registro fondiario, ad istanza del gravato, riesamina la richiesta di cancellazione.
 
@@ -10691,7 +10779,7 @@ L’ufficio del registro fondiario può cancellare d’ufficio un’iscrizione s
 
 ##### 3. Procedura di aggiornamento pubblica
 
-###### Art. 976c[^662]
+###### Art. 976c[^680]
 
 <sup>1</sup> Se in una determinata area le circostanze giuridiche o di fatto sono mutate, sicché un gran numero di servitù, annotazioni o menzioni è divenuto totalmente o in gran parte privo di oggetto o l’ubicazione non è più determinabile, l’autorità designata dal Cantone può ordinare il relativo aggiornamento.
 
@@ -10699,7 +10787,7 @@ L’ufficio del registro fondiario può cancellare d’ufficio un’iscrizione s
 
 <sup>3</sup> I Cantoni disciplinano i dettagli e la procedura. Possono facilitare ulteriormente l’aggiornamento o emanare disposizioni deroganti al diritto federale.
 
-##### IV. Rettificazioni[^663]
+##### IV. Rettificazioni[^681]
 
 ###### Art. 977
 
@@ -10769,7 +10857,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 #### IIa. Banca dati centrale dello stato civile
 
-###### Art. 6a[^664]
+###### Art. 6a[^682]
 
 <sup>1</sup> Il Consiglio federale disciplina il passaggio alla gestione elettronica dei registri.
 
@@ -10777,27 +10865,33 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 #### III. Persone giuridiche
 
-##### 1. In genere[^665]
+##### 1. In genere[^683]
 
-###### Art. 6b[^666]
+###### Art. 6b[^684]
 
 <sup>1</sup> Le organizzazioni corporative, gli istituti e le fondazioni che hanno acquisito la personalità giuridica sotto la legge precedente, la conservano sotto questo codice, anche se non potessero acquistarla secondo le sue disposizioni.
 
 <sup>2</sup> Le persone giuridiche già esistenti, per la cui costituzione, secondo le prescrizioni della nuova legge sarebbe necessaria l’iscrizione in un registro pubblico, devono, entro il termine di cinque anni dall’entrata in vigore della medesima, ottenere questa iscrizione, anche se non era prescritta dal diritto anteriore; decorso questo termine senza essere iscritte, la loro personalità non è più riconosciuta.
 
-<sup>2bis</sup> Le fondazioni ecclesiastiche e le fondazioni di famiglia che al momento dell’entrata in vigore della modifica del 12 dicembre 2014 (art. 52 cpv. 2) non sono iscritte nel registro di commercio conservano la personalità giuridica. Devono tuttavia farsi iscrivere nel registro di commercio entro cinque anni. Nello stabilire i requisiti dell’iscrizione, il Consiglio federale tiene conto della situazione particolare delle fondazioni ecclesiastiche.[^667]
+<sup>2bis</sup> Le fondazioni ecclesiastiche e le fondazioni di famiglia che al momento dell’entrata in vigore della modifica del 12 dicembre 2014 (art. 52 cpv. 2) non sono iscritte nel registro di commercio conservano la personalità giuridica. Devono tuttavia farsi iscrivere nel registro di commercio entro cinque anni. Nello stabilire i requisiti dell’iscrizione, il Consiglio federale tiene conto della situazione particolare delle fondazioni ecclesiastiche.[^685]
 
 <sup>3</sup> I diritti inerenti alla personalità sono determinati per tutte le persone giuridiche da questo codice, dal momento della sua entrata in vigore.
 
+#### 1a. Associazioni tenute all’iscrizione nel registro di commercio
+
+###### Art. 6b<sup>bis</sup>[^686]
+
+Le associazioni già esistenti di cui all’articolo 61 capoverso 2 devono adempiere gli obblighi secondo gli articoli 61*a* e 69 capoverso 2 entro 18 mesi dall’entrata in vigore della modifica del 19 marzo 2021. Le associazioni già esistenti di cui all’articolo 61 capoverso 2 numero 3 devono inoltre, entro tale termine, farsi iscrivere nel registro di commercio.
+
 ##### 2. Contabilità e ufficio di revisione
 
-###### Art. 6c[^668]
+###### Art. 6c[^687]
 
-Le disposizioni della modifica del 16 dicembre 2005[^669] concernenti la contabilità e l’ufficio di revisione si applicano dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
+Le disposizioni della modifica del 16 dicembre 2005[^688] concernenti la contabilità e l’ufficio di revisione si applicano dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
 #### IV. Protezione della personalità da violenze, minacce e insidie
 
-###### Art. 6d[^670]
+###### Art. 6d[^689]
 
 Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2018 si applica la legge nuova.
 
@@ -10805,9 +10899,9 @@ Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 
 
 #### I. Celebrazione del matrimonio
 
-###### Art. 7[^671]
+###### Art. 7[^690]
 
-<sup>1</sup> Il matrimonio è retto dalla legge nuova dopo l’entrata in vigore della modifica del presente Codice del 26 giugno 1998[^672].
+<sup>1</sup> Il matrimonio è retto dalla legge nuova dopo l’entrata in vigore della modifica del presente Codice del 26 giugno 1998[^691].
 
 <sup>2</sup> Dall’entrata in vigore della legge nuova, i matrimoni per cui il diritto anteriore prevede una causa di nullità possono essere annullati solo secondo le disposizioni della nuova legge, computando tuttavia nei termini il tempo decorso anteriormente.
 
@@ -10815,9 +10909,9 @@ Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 
 
 ##### 1. Principio
 
-###### Art. 7a[^673]
+###### Art. 7a[^692]
 
-<sup>1</sup> Il divorzio è retto dalla legge nuova dopo l’entrata in vigore della modifica del presente Codice del 26 giugno 1998[^674].
+<sup>1</sup> Il divorzio è retto dalla legge nuova dopo l’entrata in vigore della modifica del presente Codice del 26 giugno 1998[^693].
 
 <sup>2</sup> I divorzi passati in giudicato secondo il diritto anteriore conservano i loro effetti; le nuove disposizioni sull’esecuzione sono applicabili alle rendite o alle liquidazioni in capitale statuite per sopperire alla perdita del diritto al mantenimento o a titolo di contributi di mantenimento.
 
@@ -10825,9 +10919,9 @@ Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 
 
 ##### 2. Processi di divorzio pendenti
 
-###### Art. 7b[^675]
+###### Art. 7b[^694]
 
-<sup>1</sup> Ai processi di divorzio pendenti al momento dell’entrata in vigore della modifica del presente Codice del 26 giugno 1998[^676] e che devono essere giudicati da un’istanza cantonale, si applica la legge nuova.
+<sup>1</sup> Ai processi di divorzio pendenti al momento dell’entrata in vigore della modifica del presente Codice del 26 giugno 1998[^695] e che devono essere giudicati da un’istanza cantonale, si applica la legge nuova.
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della sentenza che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificarsi una decisione complessiva.
 
@@ -10835,13 +10929,13 @@ Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 
 
 ##### 3. Termine di separazione nei processi di divorzio pendenti
 
-###### Art. 7c[^677]
+###### Art. 7c[^696]
 
-Nei processi di divorzio pendenti al momento dell’entrata in vigore della modifica del presente Codice del 19 dicembre 2003[^678] e che devono essere giudicati da un’istanza cantonale si applica il termine di separazione previsto dalla legge nuova.
+Nei processi di divorzio pendenti al momento dell’entrata in vigore della modifica del presente Codice del 19 dicembre 2003[^697] e che devono essere giudicati da un’istanza cantonale si applica il termine di separazione previsto dalla legge nuova.
 
 ##### 4. Previdenza professionale
 
-###### Art. 7d[^679]
+###### Art. 7d[^698]
 
 <sup>1</sup> La previdenza professionale in caso di divorzio è retta dalla legge nuova dopo l’entrata in vigore della modifica del presente Codice del 19 giugno 2015.
 
@@ -10851,11 +10945,11 @@ Nei processi di divorzio pendenti al momento dell’entrata in vigore della modi
 
 ##### 5. Conversione di rendite in corso
 
-###### Art. 7e[^680]
+###### Art. 7e[^699]
 
 <sup>1</sup> Se, in un divorzio pronunciato dopo che sia sopraggiunto un caso di previdenza, il giudice ha assegnato al coniuge creditore, secondo la legge anteriore, un’indennità sotto forma di rendita che si estingue soltanto con la morte del coniuge debitore o del coniuge creditore, quest’ultimo può chiedere al giudice, entro un anno dall’entrata in vigore della modifica del presente Codice del 19 giugno 2015, di assegnargli invece una rendita vitalizia secondo l’articolo 124*a*, sempre che il coniuge debitore percepisca una rendita d’invalidità e abbia già raggiunto l’età di pensionamento stabilita dal regolamento oppure percepisca una rendita di vecchiaia.
 
-<sup>2</sup> Per quanto concerne le decisioni straniere, la competenza è regolata secondo l’articolo 64 della legge federale del 18 dicembre 1987[^681] sul diritto internazionale privato.
+<sup>2</sup> Per quanto concerne le decisioni straniere, la competenza è regolata secondo l’articolo 64 della legge federale del 18 dicembre 1987[^700] sul diritto internazionale privato.
 
 <sup>3</sup> La rendita secondo la legge anteriore vale come parte di rendita assegnata.
 
@@ -10863,33 +10957,33 @@ Nei processi di divorzio pendenti al momento dell’entrata in vigore della modi
 
 ##### 1. Principio
 
-###### Art. 8[^682]
+###### Art. 8[^701]
 
 Gli effetti del matrimonio in generale sono retti dalla legge nuova dopo l’entrata in vigore della legge federale del 5 ottobre 1984.
 
 ##### 2. Cognome
 
-###### Art. 8a[^683]
+###### Art. 8a[^702]
 
 Il coniuge che ha cambiato cognome in occasione del matrimonio prima dell’entrata in vigore della modifica del presente Codice del 30 settembre 2011 può in ogni tempo dichiarare all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
 
 ##### 3. Cittadinanza
 
-###### Art. 8b[^684]
+###### Art. 8b[^703]
 
 La svizzera maritatasi sotto la legge anteriore può entro un anno dall’entrata in vigore della legge nuova, dichiarare all’autorità competente del suo vecchio Cantone d’origine di voler riprendere la cittadinanza che aveva da nubile.
 
 #### II. Regime dei beni nei matrimoni celebrati prima del 1° gennaio 1912
 
-###### Art. 9[^685]
+###### Art. 9[^704]
 
-Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono retti dalle disposizioni del presente codice sull’applicazione del vecchio e del nuovo diritto, entrate in vigore a quella data.[^686]
+Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono retti dalle disposizioni del presente codice sull’applicazione del vecchio e del nuovo diritto, entrate in vigore a quella data.[^705]
 
 #### II.<sup>bis</sup> Regime dei beni nei matrimoni celebrati dopo il 1<sup>o</sup> gennaio 1912
 
 ##### 1. In genere
 
-###### Art. 9a[^687]
+###### Art. 9a[^706]
 
 <sup>1</sup> Salvo diversa disposizione, i matrimoni esistenti al momento dell’entrata in vigore della legge federale del 5 ottobre 1984 sono sottoposti alla legge nuova.
 
@@ -10899,7 +10993,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 ##### a. Modificazione delle masse patrimoniali
 
-###### Art. 9b[^688]
+###### Art. 9b[^707]
 
 <sup>1</sup> I coniugi che vivevano nel regime dell’unione dei beni sotto la legge anteriore sottostanno, nei loro rapporti reciproci e verso i terzi, alle nuove norme sulla partecipazione agli acquisti.
 
@@ -10909,13 +11003,13 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 ##### b. Privilegio
 
-###### Art. 9c[^689]
+###### Art. 9c[^708]
 
 Le disposizioni della legge anteriore sui crediti della moglie per gli apporti che più non si rinvenissero in caso di fallimento del marito o di pignoramento dei beni del medesimo rimangono applicabili per dieci anni dopo l’entrata in vigore della legge nuova.
 
 ##### c. Liquidazione del regime dei beni sotto la legge nuova
 
-###### Art. 9d[^690]
+###### Art. 9d[^709]
 
 <sup>1</sup> Dopo l’entrata in vigore della legge nuova, la liquidazione fra i coniugi del regime dei beni è retta, per tutta la durata del precedente regime comune e del nuovo regime ordinario, dalle norme sulla partecipazione agli acquisti, salvo che i coniugi, al momento di questa entrata in vigore, abbiano già terminato la liquidazione secondo le disposizioni sull’unione dei beni.
 
@@ -10925,7 +11019,7 @@ Le disposizioni della legge anteriore sui crediti della moglie per gli apporti c
 
 ##### 3. Mantenimento dell’unione dei beni
 
-###### Art. 9e[^691]
+###### Art. 9e[^710]
 
 <sup>1</sup> I coniugi che vivevano nel regime comune dell’unione dei beni sotto la legge anteriore possono, entro un anno dall’entrata in vigore della legge nuova, dichiarare per scritto e congiuntamente all’ufficio del registro dei beni matrimoniali del loro domicilio di voler mantenere questo regime purché non l’abbiano modificato per convenzione matrimoniale; l’ufficio del registro dei beni matrimoniali tiene un elenco pubblico di queste dichiarazioni.
 
@@ -10935,17 +11029,17 @@ Le disposizioni della legge anteriore sui crediti della moglie per gli apporti c
 
 ##### 4. Mantenimento della separazione dei beni legale o giudiziale
 
-###### Art. 9f[^692]
+###### Art. 9f[^711]
 
 I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale sotto la legge anteriore sottostanno alle nuove norme sulla separazione dei beni.
 
 ##### 4a. Regime dei beni in caso di matrimonio fra persone dello stesso sesso celebrato all’estero prima dell’entrata in vigore integrale della modifica del 18 dicembre 2020
 
-###### Art. 9g[^693]
+###### Art. 9g[^712]
 
 <sup>1</sup> Alle coppie di persone dello stesso sesso che hanno contratto matrimonio all’estero prima dell’entrata in vigore integrale della modifica del presente Codice del 18 dicembre 2020 si applica retroattivamente, dalla data della celebrazione del matrimonio, il regime ordinario della partecipazione agli acquisti, in quanto esse non abbiano altrimenti disposto per convenzione matrimoniale o patrimoniale.
 
-<sup>2</sup> Prima dell’entrata in vigore integrale delle disposizioni della modifica del presente Codice del 18 dicembre 2020, ogni coniuge può comunicare per scritto all’altro che il regime dei beni di cui all’articolo 18 della legge del 18 giugno 2004[^694] sull’unione domestica registrata (LUD) è mantenuto fino al momento di detta entrata in vigore*.*
+<sup>2</sup> Prima dell’entrata in vigore integrale delle disposizioni della modifica del presente Codice del 18 dicembre 2020, ogni coniuge può comunicare per scritto all’altro che il regime dei beni di cui all’articolo 18 della legge del 18 giugno 2004[^713] sull’unione domestica registrata (LUD) è mantenuto fino al momento di detta entrata in vigore*.*
 
 <sup>3</sup> Il regime dei beni di cui all’articolo 18 LUD è mantenuto anche quando all’entrata in vigore integrale della modifica del presente Codice del 18 dicembre 2020 è in corso un’azione per lo scioglimento del regime patrimoniale secondo il diritto svizzero.
 
@@ -10955,7 +11049,7 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 ##### a. In genere
 
-###### Art. 10[^695]
+###### Art. 10[^714]
 
 <sup>1</sup> Se i coniugi hanno conchiuso una convenzione matrimoniale giusta le disposizioni del Codice civile svizzero del 10 dicembre 1907, tale convenzione conserva la sua validità e, salve le disposizioni del presente titolo concernenti i beni riservati, l’efficacia verso i terzi e la separazione convenzionale dei beni, il loro intero regime dei beni rimane sottoposto alle norme della legge anteriore.
 
@@ -10965,7 +11059,7 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 ##### b. Efficacia verso i terzi
 
-###### Art. 10a[^696]
+###### Art. 10a[^715]
 
 <sup>1</sup> Il regime dei beni è opponibile ai terzi soltanto se ne sono o ne dovevano essere a conoscenza.
 
@@ -10973,7 +11067,7 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 ##### c. Sottoposizione alla legge nuova
 
-###### Art. 10b[^697]
+###### Art. 10b[^716]
 
 <sup>1</sup> I coniugi che vivevano nel regime comune dell’unione dei beni sotto la legge anteriore, ma lo avevano modificato per convenzione matrimoniale, possono, entro un anno dall’entrata in vigore della legge nuova, dichiarare per scritto e congiuntamente all’ufficio del registro dei beni matrimoniali del loro domicilio di voler sottoporre i loro rapporti giuridici al nuovo regime ordinario della partecipazione agli acquisti.
 
@@ -10981,19 +11075,19 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 ##### d. Separazione convenzionale dei beni secondo la legge anteriore
 
-###### Art. 10c[^698]
+###### Art. 10c[^717]
 
 I coniugi che avevano adottato la separazione dei beni sotto la legge anteriore sono sottoposti alle nuove norme sulla separazione dei beni.
 
 ##### e. Convenzioni matrimoniali concluse in vista dell’entrata in vigore della legge nuova
 
-###### Art. 10d[^699]
+###### Art. 10d[^718]
 
 Le convenzioni matrimoniali concluse prima dell’entrata in vigore della legge federale del 5 ottobre 1984 ma efficaci soltanto sotto la legge nuova non sottostanno all’approvazione dell’autorità tutoria.
 
 ##### f. Registro dei beni matrimoniali
 
-###### Art. 10e[^700]
+###### Art. 10e[^719]
 
 <sup>1</sup> Con l’entrata in vigore della legge federale del 5 ottobre 1984 non saranno più fatte nuove iscrizioni nel registro dei beni matrimoniali.
 
@@ -11001,19 +11095,19 @@ Le convenzioni matrimoniali concluse prima dell’entrata in vigore della legge 
 
 ##### 6. Estinzione di debiti in caso di liquidazione del regime dei beni
 
-###### Art. 11[^701]
+###### Art. 11[^720]
 
 Il coniuge che, in una liquidazione connessa con l’entrata in vigore della legge nuova, deve pagare debiti pecuniari o restituire cose può, qualora dovesse per ciò incorrere in serie difficoltà, chiedere dilazioni; se le circostanze lo giustificano, dovrà fornire garanzie.
 
 ##### 7. Protezione dei creditori
 
-###### Art. 11a[^702]
+###### Art. 11a[^721]
 
 Le norme sulla protezione dei creditori in caso di modificazione del regime dei beni s’applicano, quanto alla responsabilità, anche alle modificazioni determinate dall’entrata in vigore della legge federale del 5 ottobre 1984.
 
 #### III. Filiazione in genere
 
-###### Art. 12[^703]
+###### Art. 12[^722]
 
 <sup>1</sup> Il sorgere e gli effetti della filiazione sono soggetti alla legge nuova dall’entrata in vigore di questo codice; è riservato l’acquisto del cognome e della cittadinanza verificatosi sotto la legge anteriore.
 
@@ -11021,37 +11115,37 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 <sup>3</sup> Il trasferimento o la privazione dell’autorità parentale deciso dall’autorità secondo la legge anteriore rimane efficace anche dopo l’entrata in vigore della legge nuova.
 
-<sup>4</sup> Se all’entrata in vigore della modifica del 21 giugno 2013 l’autorità parentale spetta a un solo genitore, l’altro genitore può, entro un anno dall’entrata in vigore del nuovo diritto, chiedere all’autorità competente di disporre l’autorità parentale congiunta. L’articolo 298*b* si applica per analogia.[^704]
+<sup>4</sup> Se all’entrata in vigore della modifica del 21 giugno 2013 l’autorità parentale spetta a un solo genitore, l’altro genitore può, entro un anno dall’entrata in vigore del nuovo diritto, chiedere all’autorità competente di disporre l’autorità parentale congiunta. L’articolo 298*b* si applica per analogia.[^723]
 
-<sup>5</sup> Il genitore che in occasione del divorzio è stato privato dell’autorità parentale può rivolgersi individualmente al giudice competente soltanto se il divorzio non risale a più di cinque anni dall’entrata in vigore della modifica del 21 giugno 2013.[^705]
+<sup>5</sup> Il genitore che in occasione del divorzio è stato privato dell’autorità parentale può rivolgersi individualmente al giudice competente soltanto se il divorzio non risale a più di cinque anni dall’entrata in vigore della modifica del 21 giugno 2013.[^724]
 
 #### III<sup>bis</sup>. Adozione
 
 ##### 1. Mantenimento del diritto anteriore
 
-###### Art. 12a[^706]
+###### Art. 12a[^725]
 
-<sup>1</sup> L’adozione pronunciata prima dell’entrata in vigore delle nuove norme della legge federale del 30 giugno 1972 che modifica il Codice civile svizzero rimane sottoposta al diritto entrato in vigore il lo gennaio 1912[^707]; i consensi dati validamente secondo tale diritto rimangono in ogni caso efficaci.
+<sup>1</sup> L’adozione pronunciata prima dell’entrata in vigore delle nuove norme della legge federale del 30 giugno 1972 che modifica il Codice civile svizzero rimane sottoposta al diritto entrato in vigore il lo gennaio 1912[^726]; i consensi dati validamente secondo tale diritto rimangono in ogni caso efficaci.
 
-<sup>2</sup>Le persone che non hanno ancora compiuto venti anni al momento dell’entrata in vigore della legge federale del 7 ottobre 1994, anche se sono maggiorenni, possono ancora essere adottate secondo le disposizioni applicabili ai minorenni nella misura in cui la domanda sia presentata prima del compimento del ventesimo anno d’età e nei due anni successivi all’entrata in vigore della legge suddetta.[^708]
+<sup>2</sup>Le persone che non hanno ancora compiuto venti anni al momento dell’entrata in vigore della legge federale del 7 ottobre 1994, anche se sono maggiorenni, possono ancora essere adottate secondo le disposizioni applicabili ai minorenni nella misura in cui la domanda sia presentata prima del compimento del ventesimo anno d’età e nei due anni successivi all’entrata in vigore della legge suddetta.[^727]
 
 ##### 2. Procedure pendenti
 
-###### Art. 12b[^709]
+###### Art. 12b[^728]
 
 Alle procedure di adozione pendenti all’entrata in vigore della modifica del 17 giugno 2016 si applica il nuovo diritto.
 
 ##### 3. Soggezione al nuovo diritto
 
-###### Art. 12c[^710]
+###### Art. 12c[^729]
 
 Le disposizioni della modifica del 17 giugno 2016 relative al segreto dell’adozione, all’informazione circa i genitori biologici e i loro discendenti nonché alla possibile convenzione sulle relazioni personali tra i genitori biologici e l’adottato si applicano anche alle adozioni pronunciate prima dell’entrata in vigore o pendenti al momento dell’entrata in vigore di dette disposizioni.
 
-###### Art. 12c<sup>bis</sup>[^711]
+###### Art. 12c<sup>bis</sup>[^730]
 
 #### III<sup>ter</sup>. Contestazione della legittimazione
 
-###### Art. 12d[^712]
+###### Art. 12d[^731]
 
 Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il matrimonio dei genitori si applicano per analogia alla contestazione della legittimazione avvenuta sotto la legge anteriore.
 
@@ -11059,7 +11153,7 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 ##### 1. Azioni pendenti
 
-###### Art. 13[^713]
+###### Art. 13[^732]
 
 <sup>1</sup> Le azioni pendenti al momento dell’entrata in vigore della legge nuova sono giudicate secondo questa.
 
@@ -11067,7 +11161,7 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 ##### 2. Nuove azioni
 
-###### Art. 13a[^714]
+###### Art. 13a[^733]
 
 <sup>1</sup> Se l’obbligo del padre di fornire prestazioni pecuniarie è stato costituito mediante decisione giudiziale o contratto prima dell’entrata in vigore della legge nuova, il figlio che al momento dell’entrata in vigore della legge nuova non ha ancora compiuto il decimo anno di età può, entro due anni, proporre l’azione di accertamento della filiazione paterna secondo le nuove disposizioni.
 
@@ -11075,7 +11169,7 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 #### IV<sup>bis</sup>. Termine per l’accertamento e la contestazione del rapporto di filiazione
 
-###### Art. 13b[^715]
+###### Art. 13b[^734]
 
 Chi raggiunge la maggiore età in virtù dell’entrata in vigore della legge federale del 7 ottobre 1994 può in ogni caso proporre ancora entro un anno azione di accertamento o contestazione del rapporto di filiazione.
 
@@ -11083,13 +11177,13 @@ Chi raggiunge la maggiore età in virtù dell’entrata in vigore della legge fe
 
 ##### 1. Titoli di mantenimento esistenti
 
-###### Art. 13c[^716]
+###### Art. 13c[^735]
 
 I contributi di mantenimento del figlio fissati prima dell’entrata in vigore della modifica del 20 marzo 2015 in un contratto di mantenimento approvato o in una decisione sono ridefiniti ad istanza del figlio. Se sono stati fissati unitamente ai contributi di mantenimento per il genitore, possono essere modificati soltanto se le circostanze sono notevolmente mutate.
 
 ##### 2. Procedimenti pendenti
 
-###### Art. 13c<sup>bis</sup>[^717]
+###### Art. 13c<sup>bis</sup>[^736]
 
 <sup>1</sup> Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 20 marzo 2015 si applica il nuovo diritto.
 
@@ -11097,7 +11191,7 @@ I contributi di mantenimento del figlio fissati prima dell’entrata in vigore d
 
 #### IV<sup>quater</sup>. Cognome del figlio
 
-###### Art. 13d[^718]
+###### Art. 13d[^737]
 
 <sup>1</sup> Se dopo l’entrata in vigore della modifica del presente Codice del 30 settembre 2011 non portano più un cognome coniugale in virtù di una dichiarazione secondo l’articolo 8*a* del presente titolo, i genitori possono, entro un anno dall’entrata in vigore della legge nuova, dichiarare che il figlio assume il cognome da celibe o nubile del genitore che ha fatto la dichiarazione suddetta.
 
@@ -11109,21 +11203,21 @@ I contributi di mantenimento del figlio fissati prima dell’entrata in vigore d
 
 ##### 1. Misure sussistenti
 
-###### Art. 14[^719]
+###### Art. 14[^738]
 
-<sup>1</sup> La protezione degli adulti è retta dal nuovo diritto non appena la modifica del 19 dicembre 2008[^720] entra in vigore.
+<sup>1</sup> La protezione degli adulti è retta dal nuovo diritto non appena la modifica del 19 dicembre 2008[^739] entra in vigore.
 
 <sup>2</sup> Con l’entrata in vigore della legge nuova, le persone interdette secondo il diritto anteriore sono sottoposte a curatela generale. Non appena possibile, l’autorità di protezione degli adulti provvede d’ufficio ai necessari adeguamenti al nuovo diritto. In caso di autorità parentale protratta, i genitori sono dispensati dagli obblighi di compilare un inventario, di presentare periodicamente un rapporto e i conti e di ottenere il consenso per determinati atti o negozi, finché l’autorità di protezione degli adulti non decida altrimenti.
 
 <sup>3</sup> Le altre misure ordinate secondo il diritto anteriore decadono al più tardi tre anni dopo l’entrata in vigore della modifica del 19 dicembre 2008, eccetto che l’autorità di protezione degli adulti le abbia convertite in una misura prevista dal nuovo diritto.
 
-<sup>4</sup> Sono mantenute le misure di privazione della libertà a scopo d’assistenza che un medico ha ordinato per una durata illimitata, in virtù dell’articolo 397*b* capoverso 2 nel tenore del 1° gennaio 1981[^721], per una persona affetta da malattia psichica. Al più tardi sei mesi dopo l’entrata in vigore della legge nuova, l’istituto comunica all’autorità di protezione degli adulti se considera che permangono adempite le condizioni del ricovero. L’autorità di protezione degli adulti procede agli accertamenti necessari secondo le disposizioni sulla verifica periodica e, se del caso, conferma la decisione di ricovero.
+<sup>4</sup> Sono mantenute le misure di privazione della libertà a scopo d’assistenza che un medico ha ordinato per una durata illimitata, in virtù dell’articolo 397*b* capoverso 2 nel tenore del 1° gennaio 1981[^740], per una persona affetta da malattia psichica. Al più tardi sei mesi dopo l’entrata in vigore della legge nuova, l’istituto comunica all’autorità di protezione degli adulti se considera che permangono adempite le condizioni del ricovero. L’autorità di protezione degli adulti procede agli accertamenti necessari secondo le disposizioni sulla verifica periodica e, se del caso, conferma la decisione di ricovero.
 
 ##### 2. Procedimenti pendenti
 
-###### Art. 14a[^722]
+###### Art. 14a[^741]
 
-<sup>1</sup> Con l’entrata in vigore della modifica del 19 dicembre 2008[^723], i procedimenti pendenti sono continuati dalla nuova autorità competente.
+<sup>1</sup> Con l’entrata in vigore della modifica del 19 dicembre 2008[^742], i procedimenti pendenti sono continuati dalla nuova autorità competente.
 
 <sup>2</sup> Si applica il nuovo diritto di procedura.
 
@@ -11183,7 +11277,7 @@ I contributi di mantenimento del figlio fissati prima dell’entrata in vigore d
 
 ##### 1. Alberi nell’altrui fondo
 
-###### Art. 20[^724]
+###### Art. 20[^743]
 
 <sup>1</sup> I preesistenti diritti di proprietà sopra gli alberi nel fondo altrui sono ancora riconosciuti secondo il diritto cantonale.
 
@@ -11193,13 +11287,13 @@ I contributi di mantenimento del figlio fissati prima dell’entrata in vigore d
 
 ##### a. Originaria
 
-###### Art. 20<sup>bis</sup>[^725]
+###### Art. 20<sup>bis</sup>[^744]
 
 La proprietà per piani secondo il vecchio diritto cantonale è assoggettata alle nuove disposizioni, anche se i piani o le porzioni di piano non siano appartamenti o locali commerciali costituenti un tutto.
 
 ##### b. Trasformata
 
-###### Art. 20<sup>ter</sup>[^726]
+###### Art. 20<sup>ter</sup>[^745]
 
 <sup>1</sup> Cantoni possono assoggettare alle nuove prescrizioni anche la proprietà per piani iscritta nel registro fondiario nelle forme previste dalla legge entrata in vigore il 1° gennaio 1912.
 
@@ -11207,7 +11301,7 @@ La proprietà per piani secondo il vecchio diritto cantonale è assoggettata all
 
 ##### c. Epurazione dei registri fondiari
 
-###### Art. 20<sup>quater</sup>[^727]
+###### Art. 20<sup>quater</sup>[^746]
 
 Per assoggettare alla nuova legge la proprietà per piani trasformata e iscrivere quella vecchia originaria, i Cantoni possono ordinare l’epurazione dei registri fondiari ed emanare a questo scopo disposizioni speciali di procedura.
 
@@ -11217,7 +11311,7 @@ Per assoggettare alla nuova legge la proprietà per piani trasformata e iscriver
 
 <sup>1</sup> Le servitù costituite prima dell’entrata in vigore di questo codice rimangono in vigore senza iscrizione anche dopo l’introduzione del registro fondiario, ma finché non sono iscritte non sono opponibili ai terzi di buona fede.
 
-<sup>2</sup> Gli obblighi connessi a titolo accessorio a una servitù costituiti prima dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009[^728] e risultanti soltanto dai documenti giustificativi del registro fondiario rimangono opponibili ai terzi che si riferiscono in buona fede al registro fondiario.[^729]
+<sup>2</sup> Gli obblighi connessi a titolo accessorio a una servitù costituiti prima dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009[^747] e risultanti soltanto dai documenti giustificativi del registro fondiario rimangono opponibili ai terzi che si riferiscono in buona fede al registro fondiario.[^748]
 
 #### VI. Pegno immobiliare
 
@@ -11281,7 +11375,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 ###### Art. 29
 
-<sup>1</sup> Il grado dei diritti di pegno è determinato dal diritto anteriore fino alla iscrizione[^730] dei fondi nel registro fondiario.
+<sup>1</sup> Il grado dei diritti di pegno è determinato dal diritto anteriore fino alla iscrizione[^749] dei fondi nel registro fondiario.
 
 <sup>2</sup> Dopo l’introduzione del registro il grado dei crediti sarà determinato dalle disposizioni di questo codice.
 
@@ -11291,11 +11385,11 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 <sup>1</sup> Il diritto ad un posto di pegno fisso od il diritto del creditore di subentrare in un altro posto sarà regolato dalla legge nuova, dopo cinque anni dall’entrata in vigore del nuovo codice, o prima d’allora con l’introduzione del registro, sotto riserva dei diritti particolari garantiti al creditore.
 
-<sup>2</sup> I Cantoni possono emanare disposizioni transitorie complementari.[^731]
+<sup>2</sup> I Cantoni possono emanare disposizioni transitorie complementari.[^750]
 
 ##### 8. …
 
-###### Art. 31 e 32[^732]
+###### Art. 31 e 32[^751]
 
 ##### 9. Parificazione di forme precedenti con forme nuove
 
@@ -11305,11 +11399,11 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 <sup>2</sup> In questo caso le disposizioni della nuova legge diventano applicabili, con la sua entrata in vigore, anche a tali diritti di pegno delle leggi cantonali.
 
-<sup>3</sup> …[^733]
+<sup>3</sup> …[^752]
 
 ##### 10. Applicazione della legge anteriore alle forme di pegno da essa previste
 
-###### Art. 33a[^734]
+###### Art. 33a[^753]
 
 <sup>1</sup> Le rendite fondiarie nonché le cartelle ipotecarie emesse per serie rimangono iscritte nel registro fondiario.
 
@@ -11319,9 +11413,9 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 ##### 11. Trasformazione del tipo di cartella ipotecaria
 
-###### Art. 33b[^735]
+###### Art. 33b[^754]
 
-Il proprietario del fondo e gli aventi diritto sulla cartella possono, di comune accordo, chiedere per scritto che una cartella ipotecaria documentale iscritta prima dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009[^736] sia trasformata in cartella ipotecaria registrale.
+Il proprietario del fondo e gli aventi diritto sulla cartella possono, di comune accordo, chiedere per scritto che una cartella ipotecaria documentale iscritta prima dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009[^755] sia trasformata in cartella ipotecaria registrale.
 
 #### VII. Pegno mobiliare
 
@@ -11363,15 +11457,15 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 ###### Art. 38
 
-<sup>1</sup> Il Consiglio federale stabilisce, sentito il parere dei Cantoni, il calendario d’introduzione del registro fondiario. Può delegare tale competenza al dipartimento o all’ufficio competente.[^737]
+<sup>1</sup> Il Consiglio federale stabilisce, sentito il parere dei Cantoni, il calendario d’introduzione del registro fondiario. Può delegare tale competenza al dipartimento o all’ufficio competente.[^756]
 
-<sup>2</sup> …[^738]
+<sup>2</sup> …[^757]
 
 ##### 2. Misurazione ufficiale
 
 ##### a. …
 
-###### Art. 39[^739]
+###### Art. 39[^758]
 
 ##### b. Relazione col registro fondiario
 
@@ -11385,11 +11479,11 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 ###### Art. 41
 
-<sup>1</sup> …[^740]
+<sup>1</sup> …[^759]
 
 <sup>2</sup> La misurazione e l’introduzione del registro fondiario possono avvenire successivamente per i singoli distretti di un medesimo Cantone.
 
-###### Art. 42[^741]
+###### Art. 42[^760]
 
 ##### 3. Iscrizione dei diritti reali
 
@@ -11411,11 +11505,11 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 <sup>2</sup> Rimane riservato alla futura legislazione della Confederazione e dei Cantoni il dichiarare perenti, dopo una certa epoca ed a seguito di un bando, tutti i diritti reali non ancora iscritti nel registro.
 
-<sup>3</sup> Gli oneri fondiari di diritto pubblico e le ipoteche legali di diritto cantonale non iscritti ma costituiti prima dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009[^742] rimangono opponibili, nei dieci anni successivi all’entrata in vigore di tale modifica, ai terzi di buona fede che si affidano al registro fondiario.[^743]
+<sup>3</sup> Gli oneri fondiari di diritto pubblico e le ipoteche legali di diritto cantonale non iscritti ma costituiti prima dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009[^761] rimangono opponibili, nei dieci anni successivi all’entrata in vigore di tale modifica, ai terzi di buona fede che si affidano al registro fondiario.[^762]
 
 ##### 4. Diritti reali soppressi
 
-###### Art. 45[^744]
+###### Art. 45[^763]
 
 <sup>1</sup> I diritti reali che non potrebbero più essere costituiti secondo le disposizioni sul registro fondiario, come le piante nel fondo altrui, i diritti di anticresi e simili non vi possono essere iscritti, ma vi devono essere menzionati in modo opportuno.
 
@@ -11447,7 +11541,7 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 ### F. Prescrizione
 
-###### Art. 49[^745]
+###### Art. 49[^764]
 
 <sup>1</sup> Se il nuovo diritto stabilisce un termine più lungo rispetto al diritto anteriore, si applica il nuovo diritto, purché secondo il diritto anteriore non sia ancora sopravvenuta la prescrizione.
 
@@ -11477,13 +11571,13 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 ###### Art. 52
 
-<sup>1</sup> I Cantoni emanano le disposizioni di complemento di questo codice, in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela[^746] e di registro fondiario.
+<sup>1</sup> I Cantoni emanano le disposizioni di complemento di questo codice, in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela[^765] e di registro fondiario.
 
-<sup>2</sup> In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e possono farlo provvisoriamente in via di regolamento.[^747]
+<sup>2</sup> In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e possono farlo provvisoriamente in via di regolamento.[^766]
 
-<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di registri sottostanno all’approvazione della Confederazione.[^748]
+<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di registri sottostanno all’approvazione della Confederazione.[^767]
 
-<sup>4</sup> Le altre disposizioni di complemento dei Cantoni devono essere comunicate all’Ufficio federale di giustizia.[^749]
+<sup>4</sup> Le altre disposizioni di complemento dei Cantoni devono essere comunicate all’Ufficio federale di giustizia.[^768]
 
 #### II. Disposizioni della Confederazione in luogo dei Cantoni
 
@@ -11501,11 +11595,11 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>2</sup> Se non parla espressamente del giudice o dell’autorità amministrativa, i Cantoni possono dichiarare competente una autorità dell’ordine amministrativo o giudiziario.
 
-<sup>3</sup> Per quanto non sia applicabile il Codice di procedura civile del 19 dicembre 2008[^750], la procedura è stabilita dai Cantoni.[^751]
+<sup>3</sup> Per quanto non sia applicabile il Codice di procedura civile del 19 dicembre 2008[^769], la procedura è stabilita dai Cantoni.[^770]
 
 ### D. Atti pubblici
 
-#### I. In genere[^752]
+#### I. In genere[^771]
 
 ###### Art. 55
 
@@ -11515,19 +11609,19 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 #### II. Copie e certificazioni elettroniche
 
-###### Art. 55a[^753]
+###### Art. 55a[^772]
 
 <sup>1</sup> I Cantoni possono autorizzare i pubblici ufficiali rogatori a realizzare copie elettroniche degli atti pubblici da loro redatti.
 
 <sup>2</sup> Possono inoltre autorizzare i pubblici ufficiali rogatori a certificare elettronicamente la conformità agli originali cartacei di copie da loro realizzate in forma elettronica nonché l’autenticità di firme.
 
-<sup>3</sup> Il pubblico ufficiale rogatore deve utilizzare una firma elettronica qualificata fondata su un certificato qualificato di un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 18 marzo 2016[^754] sulla firma elettronica.[^755]
+<sup>3</sup> Il pubblico ufficiale rogatore deve utilizzare una firma elettronica qualificata fondata su un certificato qualificato di un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 18 marzo 2016[^773] sulla firma elettronica.[^774]
 
 <sup>4</sup> Il Consiglio federale emana disposizioni di esecuzione atte a garantire l’interoperabilità dei sistemi informatici nonché l’integrità, l’autenticità e la sicurezza dei dati.
 
 ### E. Concessioni idrauliche
 
-###### Art. 56[^756]
+###### Art. 56[^775]
 
 Fino all’emanazione di una legge federale sulle concessioni di diritti d’acqua vale la disposizione seguente:
 
@@ -11535,53 +11629,53 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 ### F. a H. …
 
-###### Art. 57[^757]
+###### Art. 57[^776]
 
 ### J. Modificazioni della legge sull’esecuzione e sul fallimento
 
-###### Art. 58[^758]
+###### Art. 58[^777]
 
-La legge federale dell’11 aprile 1889[^759] sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
+La legge federale dell’11 aprile 1889[^778] sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
 
-…[^760]
+…[^779]
 
 ### K. Applicazione del diritto svizzero e straniero
 
-###### Art. 59[^761]
+###### Art. 59[^780]
 
-<sup>1</sup> La legge federale del 25 giugno 1891[^762] sui rapporti di diritto civile dei domiciliati e dei dimoranti rimane in vigore per ciò che riguarda i rapporti giuridici degli svizzeri all’estero e degli stranieri nella Svizzera e per i casi di conflitto di leggi cantonali.
+<sup>1</sup> La legge federale del 25 giugno 1891[^781] sui rapporti di diritto civile dei domiciliati e dei dimoranti rimane in vigore per ciò che riguarda i rapporti giuridici degli svizzeri all’estero e degli stranieri nella Svizzera e per i casi di conflitto di leggi cantonali.
 
-<sup>2</sup> …[^763]
+<sup>2</sup> …[^782]
 
 <sup>3</sup> La stessa legge è completata come segue:
 
-…[^764]
+…[^783]
 
 ### L. Abrogazione di leggi federali
 
-###### Art. 60[^765]
+###### Art. 60[^784]
 
 <sup>1</sup> Colla entrata in vigore di questa legge rimangono abrogate le disposizioni di diritto civile federale incompatibili colla medesima.
 
 <sup>2</sup> Sono abrogate in particolare:
 
-La legge federale del 24 dicembre 1874[^766] sugli atti dello stato civile e sul matrimonio.
+La legge federale del 24 dicembre 1874[^785] sugli atti dello stato civile e sul matrimonio.
 
-La legge federale del 22 giugno 1881[^767] sulla capacità civile.
+La legge federale del 22 giugno 1881[^786] sulla capacità civile.
 
-Il Codice federale delle obbligazioni del 14 giugno 1881[^768].
+Il Codice federale delle obbligazioni del 14 giugno 1881[^787].
 
 <sup>3</sup> Rimangono in vigore le leggi speciali sul diritto delle strade ferrate, dei battelli a vapore, delle poste, dei telefoni e dei telegrafi, sulla costituzione d’ipoteca e la liquidazione forzata delle ferrovie, quelle relative al lavoro delle fabbriche e alla responsabilità civile dei padroni di fabbrica e di altre imprese, nonché tutte le leggi federali sopra materie del diritto delle obbligazioni, che furono emanate allato della legge federale sul diritto delle obbligazioni.
 
 ### M. Disposizioni finali
 
-###### Art. 61[^769]
+###### Art. 61[^788]
 
 <sup>1</sup> La presente legge entrerà in vigore col 1° gennaio 1912.
 
 <sup>2</sup> Il Consiglio federale potrà, con l’autorizzazione dell’Assemblea federale, anticipare l’entrata in vigore di singole disposizioni.
 
-# Testo delle disposizioni previgenti del titolo sesto[^770]
+# Testo delle disposizioni previgenti del titolo sesto[^789]
 
 ## Titolo sesto: Del regime dei beni fra i coniugi
 
@@ -11849,7 +11943,7 @@ La moglie dispone della sostanza coniugale nella misura in cui rappresenta l’u
 
 <sup>2</sup> La moglie può chiedere in ogni tempo che questi siano garantiti.
 
-<sup>3</sup> È riservata l’azione rivocatoria secondo la legge federale dell’11 aprile 1889[^771] sulla esecuzione e sul fallimento.
+<sup>3</sup> È riservata l’azione rivocatoria secondo la legge federale dell’11 aprile 1889[^790] sulla esecuzione e sul fallimento.
 
 #### D. Responsabilità
 
@@ -11917,7 +12011,7 @@ Il marito è responsabile:
 
 ###### Art. 211
 
-<sup>1</sup> Se colla restituzione della sua proprietà, o colle garanzie date per i suoi apporti, la moglie consegue meno della metà degli apporti stessi, il di lei credito per il complemento di questa metà è privilegiato a norma della legge federale dell’11 aprile 1889[^772] sulla esecuzione e sul fallimento.
+<sup>1</sup> Se colla restituzione della sua proprietà, o colle garanzie date per i suoi apporti, la moglie consegue meno della metà degli apporti stessi, il di lei credito per il complemento di questa metà è privilegiato a norma della legge federale dell’11 aprile 1889[^791] sulla esecuzione e sul fallimento.
 
 <sup>2</sup> La cessione di questo privilegio nonché la rinuncia del medesimo a favore di singoli creditori sono nulle.
 
@@ -12053,7 +12147,7 @@ Durante la comunione le procedure di esecuzione per debiti a carico dei beni com
 
 ###### Art. 224
 
-<sup>1</sup> In caso di fallimento del marito o di pignoramento dei beni della comunione, la moglie può far valere il credito per i suoi apporti e gode per la metà dello stesso il privilegio previsto dalla legge federale dell’11 aprile 1889[^773] sulla esecuzione e sul fallimento.
+<sup>1</sup> In caso di fallimento del marito o di pignoramento dei beni della comunione, la moglie può far valere il credito per i suoi apporti e gode per la metà dello stesso il privilegio previsto dalla legge federale dell’11 aprile 1889[^792] sulla esecuzione e sul fallimento.
 
 <sup>2</sup> La cessione del privilegio nonché la rinuncia dello stesso a favore di singoli creditori sono nulle.
 
@@ -12399,699 +12493,718 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 [^75]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 [^76]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
 [^77]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^78]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^78]: Introdotto dall’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^79]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^80]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali (RU 2007 4791; FF 2002 2841, 2004 3545). Nuovo testo giusta l’all. n. 1 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
-[^81]: RS 220
-[^82]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^83]: RS 220
-[^84]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; RS 171.10).
-[^85]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^86]: Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^87]: Nuovo testo giusta il n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
-[^88]: Introdotto dal n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
-[^89]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^90]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^91]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^92]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta l’all. n. 1 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
-[^93]: RS 220
-[^94]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^95]: RS 220
-[^96]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^97]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^98]: Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^99]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^100]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^101]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545; FF 2003 7053 7093). Abrogato dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^102]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^103]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^104]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^105]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^106]: RS 642.11
-[^107]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^108]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^109]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^110]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-[^111]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^112]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 (RU 2011 725): art. 89bis.
-[^113]: RS 220
-[^114]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^115]: Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
-[^116]: RS 831.42
-[^117]: RS 831.40
-[^118]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
-[^119]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
-[^120]: Nuovo testo giusta il n. I della LF del 25 set. 2016 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
-[^121]: Introdotta dall’all. n. 2 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure) (RU 2011 5659; FF 2010 1603). Nuovo testo giusta il n. 1 della LF del 19 giugno 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^122]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^123]: Nuovo testo giusta l’all. n. 1 della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^124]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^125]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 (RU 2015 4299, 2020 5; FF 2014 529).
-[^126]: Introdotto dall’all. n. 1 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^127]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^128]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^129]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
-[^130]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^131]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^132]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^133]: Introdotto dall’all. n. I della LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta l’all. n. 1 della LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2416).
-[^134]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
-[^135]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2015 (RU 2016 935; FF 2014 5295 5673).
-[^136]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; RS 171.10). Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^137]: Nuovo testo giusta il n. I 2 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^138]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^139]: Abrogato dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^140]: Nuovo testo giusta l’all. n. 8 della LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
-[^141]: Nuovo testo giusta l’all. n. 8 della LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
-[^142]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^143]: Introdotto dall’all. n. II 4 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-[^144]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^145]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
-[^146]: Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^147]: Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3813; FF 2017 5777).
-[^148]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
-[^149]: Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3813; FF 2017 5777).
-[^150]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^151]: Nuovo testo giusta l’all. n. 8 della LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
+[^80]: Introdotto dall’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^81]: Introdotto dall’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^82]: Abrogato dall’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 (RU 2020 4005, 2022 109; FF 2017 325).
+[^83]: Introdotto dall’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^84]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^85]: Introdotto dall’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^86]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali (RU 2007 4791; FF 2002 2841, 2004 3545). Nuovo testo giusta l’all. n. 1 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+[^87]: RS 220
+[^88]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^89]: RS 220
+[^90]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; RS 171.10).
+[^91]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^92]: Nuovo testo giusta l’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^93]: Introdotto dall’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005, 2022 109; FF 2017 325).
+[^94]: Nuovo testo giusta il n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
+[^95]: Introdotto dal n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
+[^96]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^97]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^98]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^99]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta l’all. n. 1 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+[^100]: RS 220
+[^101]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^102]: RS 220
+[^103]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^104]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^105]: Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^106]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^107]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta l’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005, 2022 109; FF 2017 325).
+[^108]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta l’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005, 2022 109; FF 2017 325).
+[^109]: RS 220
+[^110]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^111]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^112]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^113]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^114]: RS 642.11
+[^115]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^116]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^117]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^118]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+[^119]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+[^120]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 (RU 2011 725): art. 89bis.
+[^121]: RS 220
+[^122]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+[^123]: Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
+[^124]: RS 831.42
+[^125]: RS 831.40
+[^126]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^127]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
+[^128]: Nuovo testo giusta il n. I della LF del 25 set. 2016 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^129]: Introdotta dall’all. n. 2 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure) (RU 2011 5659; FF 2010 1603). Nuovo testo giusta il n. 1 della LF del 19 giugno 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^130]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^131]: Nuovo testo giusta l’all. n. 1 della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^132]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^133]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 (RU 2015 4299, 2020 5; FF 2014 529).
+[^134]: Introdotto dall’all. n. 1 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^135]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^136]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^137]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^138]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^139]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^140]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^141]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005, 2022 109; FF 2017 325).
+[^142]: Introdotto dall’all. n. I della LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta l’all. n. 1 della LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2416).
+[^143]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^144]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2015 (RU 2016 935; FF 2014 5295 5673).
+[^145]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; RS 171.10). Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^146]: Nuovo testo giusta il n. I 2 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^147]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^148]: Abrogato dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^149]: Nuovo testo giusta l’all. n. 8 della LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
+[^150]: Nuovo testo giusta l’all. n. 8 della LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
+[^151]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
 [^152]: Introdotto dall’all. n. II 4 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-[^153]: Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^154]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^155]: Introdotto dal n. I 3 della LF del 15 mag. 2013 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035 FF 2011 1987; FF 2011 1987).
-[^156]: Per. introdotto dal n. I 3 della LF del 15 mag. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^157]: Abrogato dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, con effetto dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^158]: Introdotto dall’all. n. II 4 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-[^159]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^160]: Nuovo testo giusta il n. I 3 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^161]: Nuovo testo giusta il n. I della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° feb. 2010 (RU 2010 281; FF 2008 16671683).
-[^162]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^163]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^164]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161; FF 2003 7101 5066).
-[^165]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161; FF 2003 7101 5066).
-[^166]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^167]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^168]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^169]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^170]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^171]: RS 831.42
-[^172]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^173]: RS 831.42
-[^174]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^175]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^176]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^177]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^178]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^179]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^180]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^181]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^182]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^183]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^184]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^185]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^186]: Abrogati dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^187]: Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8b del titolo finale, qui di seguito.
-[^188]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^189]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^190]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^191]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^192]: Per. introdotto dal n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137; FF 2005 6127 6151).
-[^193]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^194]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^195]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^196]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^197]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^198]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^199]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11a del titolo finale, qui di seguito.
-[^200]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^201]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^202]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^203]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^204]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^205]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^206]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^207]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^208]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^209]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^210]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^211]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^153]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^154]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^155]: Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^156]: Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3813; FF 2017 5777).
+[^157]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^158]: Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3813; FF 2017 5777).
+[^159]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^160]: Nuovo testo giusta l’all. n. 8 della LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
+[^161]: Introdotto dall’all. n. II 4 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^162]: Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^163]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^164]: Introdotto dal n. I 3 della LF del 15 mag. 2013 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035 FF 2011 1987; FF 2011 1987).
+[^165]: Per. introdotto dal n. I 3 della LF del 15 mag. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^166]: Abrogato dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, con effetto dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^167]: Introdotto dall’all. n. II 4 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^168]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^169]: Nuovo testo giusta il n. I 3 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^170]: Nuovo testo giusta il n. I della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° feb. 2010 (RU 2010 281; FF 2008 16671683).
+[^171]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^172]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^173]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161; FF 2003 7101 5066).
+[^174]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161; FF 2003 7101 5066).
+[^175]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^176]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^177]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^178]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^179]: Introdotto dal n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^180]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^181]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^182]: RS 831.42
+[^183]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^184]: RS 831.42
+[^185]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^186]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^187]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^188]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^189]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^190]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^191]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^192]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^193]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^194]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^195]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^196]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^197]: Abrogati dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^198]: Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8b del titolo finale, qui di seguito.
+[^199]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^200]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^201]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^202]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^203]: Per. introdotto dal n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137; FF 2005 6127 6151).
+[^204]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^205]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^206]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^207]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^208]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^209]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^210]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11a del titolo finale, qui di seguito.
+[^211]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^212]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^213]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^214]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^215]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^216]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^217]: Introdotto dal n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^218]: RS 810.11
-[^219]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^220]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^221]: RS 810.11
-[^222]: Nuovo testo giusta l’art. 39 della LF del 18 dic. 1998 sulla medicina della procreazione, in vigore dal 1° gen. 2001 (RU 2000 3055; FF 1996 III 189).
-[^223]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^224]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^225]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^226]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^227]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^228]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^229]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^230]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^231]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^232]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^233]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^234]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^235]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^236]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^237]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^238]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^239]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^240]: Originario capo terzo.
-[^241]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^242]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^243]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 11 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^244]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^245]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^246]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^247]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^248]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^249]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^250]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. é tenuto conto in tutto il presente testo.
-[^251]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^252]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973(RU 1972 2653; FF 1971 II 85).
-[^253]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^254]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^255]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^256]: Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^213]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^214]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^215]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^216]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^217]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^218]: Introdotto dal n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^219]: Introdotto dal n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^220]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^221]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^222]: Introdotto dal n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^223]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^224]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^225]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^226]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^227]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^228]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^229]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^230]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^231]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^232]: Introdotto dal n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^233]: RS 810.11
+[^234]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^235]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^236]: RS 810.11
+[^237]: Nuovo testo giusta l’art. 39 della LF del 18 dic. 1998 sulla medicina della procreazione, in vigore dal 1° gen. 2001 (RU 2000 3055; FF 1996 III 189).
+[^238]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^239]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^240]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^241]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^242]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^243]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^244]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^245]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^246]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^247]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^248]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^249]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^250]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^251]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^252]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^253]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^254]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^255]: Originario capo terzo.
+[^256]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^257]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^258]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^258]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 11 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^259]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^260]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^261]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^261]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^262]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^263]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^264]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^265]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^266]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^267]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^268]: Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^269]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^270]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^271]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^272]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^273]: Introdotto dall’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali (RU 2002 3988; FF 1999 4799). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^274]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^264]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^265]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. é tenuto conto in tutto il presente testo.
+[^266]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^267]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973(RU 1972 2653; FF 1971 II 85).
+[^268]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^269]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^270]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^271]: Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^272]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^273]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^274]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^275]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^276]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^277]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^278]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^279]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (FF 1971 II 85). Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
-[^280]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^281]: Abrogato dall’all. n. 15 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^282]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^283]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^284]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^285]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza) (RU 2012 2569; FF 2009 6577 6585). Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^286]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^287]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^288]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^289]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^290]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^291]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^292]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^293]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^294]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^295]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^296]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^277]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^278]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^279]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^280]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^281]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^282]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^283]: Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^284]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^285]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^286]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^287]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^288]: Introdotto dall’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali (RU 2002 3988; FF 1999 4799). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^289]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^290]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^291]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^292]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^293]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^294]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (FF 1971 II 85). Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
+[^295]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^296]: Abrogato dall’all. n. 15 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^297]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^298]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^299]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^300]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^301]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^302]: Nuovo testo giusta il n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
+[^298]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^299]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^300]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza) (RU 2012 2569; FF 2009 6577 6585). Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^301]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^302]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 [^303]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^304]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^305]: Nuovo testo il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^306]: Abrogati dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^307]: Abrogati dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^308]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^309]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^310]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^311]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^312]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^313]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^314]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^315]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^316]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^317]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^318]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^319]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^320]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^321]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^322]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^323]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^324]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^325]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^304]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^305]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^306]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^307]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^308]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^309]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^310]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^311]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^312]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^313]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^314]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^315]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^316]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^317]: Nuovo testo giusta il n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
+[^318]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^319]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^320]: Nuovo testo il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^321]: Abrogati dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^322]: Abrogati dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^323]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^324]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^325]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 [^326]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^327]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^328]: Nuovo testo giusta l’all.1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^329]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^330]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^331]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^332]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^333]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^334]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^335]: Introdotto dal n. I 4 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^336]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^337]: Nuovo testo del secondo per. giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^338]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^339]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^340]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^341]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^342]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^343]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^344]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^345]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^346]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^347]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^348]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^349]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^350]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^351]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^352]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^353]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^354]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^355]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^356]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^357]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^358]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^359]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^327]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^328]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^329]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^330]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^331]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^332]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^333]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^334]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^335]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^336]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^337]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^338]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^339]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^340]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^341]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^342]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^343]: Nuovo testo giusta l’all.1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^344]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^345]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^346]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^347]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^348]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^349]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^350]: Introdotto dal n. I 4 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^351]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^352]: Nuovo testo del secondo per. giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^353]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^354]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^355]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^356]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^357]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^358]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^359]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^360]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^361]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^361]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^362]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^363]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^364]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^365]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^363]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^364]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^365]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 [^366]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 [^367]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^368]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^369]: Abrogato dal n. I della LF del 21 giu. 2013 (Autorità parentale), con effetto dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^369]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^370]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 [^371]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^372]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^373]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^374]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^375]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^376]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto elle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^372]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^373]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^374]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^375]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^376]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^377]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^378]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^379]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^380]: Nuovo testo giusta il n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-[^381]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^382]: Introdotto dal n. II della LF del 6 ott. 1978 (RU 1980 31; FF 1977 III 1). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^383]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^384]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^385]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
-[^386]: RS 311.0
-[^387]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
-[^388]: RS 311.0
-[^389]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
-[^390]: RS 311.0
-[^391]: RS 935.61
-[^392]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^393]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^394]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^395]: Introdotto dal n. I 1 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1). Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^379]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^380]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^381]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^382]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^383]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^384]: Abrogato dal n. I della LF del 21 giu. 2013 (Autorità parentale), con effetto dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^385]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^386]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^387]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^388]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^389]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^390]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^391]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto elle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^392]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^393]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^394]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^395]: Nuovo testo giusta il n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
 [^396]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^397]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^398]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^399]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^400]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^401]: Introdotto dall’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
-[^402]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^403]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^404]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^405]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^406]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^407]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^397]: Introdotto dal n. II della LF del 6 ott. 1978 (RU 1980 31; FF 1977 III 1). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^398]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^399]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^400]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^401]: RS 311.0
+[^402]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^403]: RS 311.0
+[^404]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^405]: RS 311.0
+[^406]: RS 935.61
+[^407]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 [^408]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^409]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^410]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^411]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^412]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^413]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^409]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^410]: Introdotto dal n. I 1 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1). Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^411]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^412]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^413]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 [^414]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^415]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^416]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^417]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^418]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^419]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^420]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^421]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^422]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^423]: RU 1973 642
-[^424]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^425]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^426]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^427]: Nuovo testo giusta il n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
-[^428]: Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
-[^429]: Abrogati dal n. I 4 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^430]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^431]: Nuovo testo giusta il n. I 1 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^432]: RS 220
-[^433]: RS 220
-[^434]: RS 220
-[^435]: Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° gen. 2019 (RU 2018 2801; FF 2017 1565 2815).
-[^436]: RS 220
-[^437]: Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
-[^438]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
-[^439]: Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
-[^440]: RS 220
-[^441]: Nuovo testo giusta l’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^442]: Nuovo testo giusta l’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^443]: RS 220
-[^444]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^445]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^446]: Abrogato dal n. I 2 della LF del 25 giu. 1976, con effetto dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^447]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^448]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^449]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^450]: Abrogati dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
-[^451]: Abrogato dal n. I 3 della LF del 30 giu. 1972, con effetto dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85). Vedi nondimeno l’art. 12a del titolo finale.
-[^452]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^453]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^454]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^455]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^456]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^457]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
-[^458]: Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002 (RU 2002 269; FF 2001 985 1764 1855).
-[^459]: Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002 (RU 2002 269; FF 2001 985 1764 1855).
+[^416]: Introdotto dall’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
+[^417]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^418]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^419]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^420]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^421]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^422]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^423]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^424]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^425]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^426]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^427]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^428]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^429]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^430]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^431]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^432]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^433]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^434]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^435]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^436]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^437]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^438]: RU 1973 642
+[^439]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^440]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^441]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^442]: Nuovo testo giusta il n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
+[^443]: Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
+[^444]: Abrogati dal n. I 4 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^445]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^446]: Nuovo testo giusta il n. I 1 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^447]: RS 220
+[^448]: RS 220
+[^449]: RS 220
+[^450]: Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° gen. 2019 (RU 2018 2801; FF 2017 1565 2815).
+[^451]: RS 220
+[^452]: Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^453]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^454]: Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^455]: RS 220
+[^456]: Nuovo testo giusta l’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^457]: Nuovo testo giusta l’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^458]: RS 220
+[^459]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^460]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^461]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^462]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^463]: La privazione dei diritti civici pronunciata secondo il diritto penale è abolita (vedi RU 1971 777; FF 1965 I 474 e RU 1975 55; FF 1974 I 1385).
-[^464]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^465]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882; FF 1994 III 472, V 558).
-[^466]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882; FF 1994 III 472, V 558).
-[^467]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882; FF 1994 III 472, V 558).
+[^461]: Abrogato dal n. I 2 della LF del 25 giu. 1976, con effetto dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^462]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^463]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^464]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^465]: Abrogati dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
+[^466]: Abrogato dal n. I 3 della LF del 30 giu. 1972, con effetto dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85). Vedi nondimeno l’art. 12a del titolo finale.
+[^467]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^468]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^469]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^470]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^471]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^472]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^473]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^474]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^475]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^476]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^477]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
-[^478]: Abrogato dall’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^479]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^480]: Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
-[^481]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. l; FF 1979 II 1119).
-[^482]: Introdotto dall’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^483]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^484]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^485]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^486]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^487]: Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
-[^488]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^489]: RS 211.412.11
-[^490]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^491]: Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
-[^492]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. l; FF 1979 II 1119).
-[^493]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^494]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^495]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^496]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^497]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^498]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^499]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^500]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^501]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^502]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^503]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^504]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^505]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^506]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^507]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^508]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^509]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^510]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^511]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^469]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^470]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^471]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^472]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^473]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^474]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+[^475]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^476]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^477]: La privazione dei diritti civici pronunciata secondo il diritto penale è abolita (vedi RU 1971 777; FF 1965 I 474 e RU 1975 55; FF 1974 I 1385).
+[^478]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^479]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882; FF 1994 III 472, V 558).
+[^480]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882; FF 1994 III 472, V 558).
+[^481]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882; FF 1994 III 472, V 558).
+[^482]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^483]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^484]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^485]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^486]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^487]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^488]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^489]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^490]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^491]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^492]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^493]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^494]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^495]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
+[^496]: Abrogato dall’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^497]: Abrogato dall’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^498]: Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
+[^499]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. l; FF 1979 II 1119).
+[^500]: Introdotto dall’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^501]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^502]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^503]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^504]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^505]: Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
+[^506]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^507]: RS 211.412.11
+[^508]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^509]: Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
+[^510]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. l; FF 1979 II 1119).
+[^511]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
 [^512]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^513]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^514]: RS 211.412.11
-[^515]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^516]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^517]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^518]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^519]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^520]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^521]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^522]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^523]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^524]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^525]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^526]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^527]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^528]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121; FF 2002 4208).
-[^529]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121; FF 2002 4208).
-[^530]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^531]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^532]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^533]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^534]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^535]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^536]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^537]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^538]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^539]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^540]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^541]: RS 211.412.11
-[^542]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^543]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^513]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^514]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^515]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^516]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^517]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^518]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^519]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^520]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^521]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^522]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^523]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^524]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^525]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^526]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^527]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^528]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^529]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^530]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+[^531]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^532]: RS 211.412.11
+[^533]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^534]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^535]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^536]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^537]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^538]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^539]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^540]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^541]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^542]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^543]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
 [^544]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^545]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^546]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^547]: Nuovo testo giusta l’art. 121 della L del 3 ott. 1951 sull’agricoltura, in vigore dal 1° gen. 1954 (RU 1953 1133; FF 1951 II 141 ediz. franc.).
-[^548]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^549]: Introdotto dal n. II della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^550]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^551]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^552]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^553]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^554]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^555]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^556]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^557]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^558]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207). Il cpv. 2 entra in vigore il 1° apr. 2004.
-[^559]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^560]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^561]: Nuovo testo giusta l’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-[^562]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-[^563]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^564]: RS 444.1
-[^565]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-[^566]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^567]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^568]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^546]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121; FF 2002 4208).
+[^547]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121; FF 2002 4208).
+[^548]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^549]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^550]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^551]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^552]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^553]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^554]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^555]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^556]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^557]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^558]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^559]: RS 211.412.11
+[^560]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^561]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^562]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^563]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^564]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^565]: Nuovo testo giusta l’art. 121 della L del 3 ott. 1951 sull’agricoltura, in vigore dal 1° gen. 1954 (RU 1953 1133; FF 1951 II 141 ediz. franc.).
+[^566]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^567]: Introdotto dal n. II della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^568]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^569]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^570]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^571]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^572]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^573]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^574]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121; FF 2002 4208).
-[^575]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
-[^576]: Nuovo testo giusta il n. 1 della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^577]: Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
-[^578]: Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537).Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^579]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^580]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^581]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^582]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^583]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^584]: Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537). Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^585]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^586]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^587]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^588]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^589]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^590]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
-[^591]: Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
-[^592]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^593]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^594]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^595]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^596]: Nel testo tedesco «Berechtigte» e in quello francese «créancier», ossia «creditore».
+[^571]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^572]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^573]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^574]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^575]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+[^576]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207). Il cpv. 2 entra in vigore il 1° apr. 2004.
+[^577]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+[^578]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+[^579]: Nuovo testo giusta l’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+[^580]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+[^581]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+[^582]: RS 444.1
+[^583]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+[^584]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^585]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^586]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^587]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^588]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^589]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^590]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^591]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^592]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121; FF 2002 4208).
+[^593]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
+[^594]: Nuovo testo giusta il n. 1 della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^595]: Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
+[^596]: Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537).Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^597]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^598]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^598]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
 [^599]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^600]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^601]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^602]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-[^603]: RS 211.412.11
-[^604]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^605]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^606]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^607]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^608]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^609]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^610]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^600]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^601]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^602]: Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537). Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^603]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^604]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^605]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^606]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^607]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^608]: Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443; FF 1963 537).
+[^609]: Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
+[^610]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^611]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^612]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^613]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^614]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^613]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^614]: Nel testo tedesco «Berechtigte» e in quello francese «créancier», ossia «creditore».
 [^615]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^616]: Abrogati dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^617]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^618]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^619]: RS 957.1
-[^620]: Introdotto dall’all. n. 1 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-[^621]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^622]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^623]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^624]: Abrogati dall’art. 52 cpv. 2 della L del 25 giu. 1930 sulle obbligazioni fondiarie, con effetto dal 1° feb. 1931 (CS 2 732; BBl 1925 III 527, FF 1925 III 547).
-[^625]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-[^626]: RS 444.1
-[^627]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-[^628]: Nel testo tedesco «aufgenommen» e in quello francese «immatriculés», ossia «intavolati».
-[^629]: Introdotto dall’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^630]: Introdotto dall’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^631]: Nuovo testo giusta il n. III della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^632]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^633]: Nuovo testo giusta l’all. n. 3 della L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^634]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^635]: Non ancora in vigore (RU 2018 4017).
-[^636]: Non ancora in vigore (RU 2018 4017).
-[^637]: Introdotto dal n. I 2 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
-[^638]: Nuovo testo giusta l’all. n. II della L del 5 ott. 2007 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-[^639]: RS 510.62
-[^640]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^641]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^642]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^643]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^644]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^645]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^646]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^647]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^648]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^649]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^650]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^651]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^652]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^653]: Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^654]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^655]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^656]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^657]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^658]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^616]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^617]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^618]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^619]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^620]: Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^621]: RS 211.412.11
+[^622]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^623]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^624]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^625]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^626]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^627]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^628]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^629]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^630]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^631]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^632]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^633]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^634]: Abrogati dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^635]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^636]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^637]: RS 957.1
+[^638]: Introdotto dall’all. n. 1 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^639]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^640]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^641]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^642]: Abrogati dall’art. 52 cpv. 2 della L del 25 giu. 1930 sulle obbligazioni fondiarie, con effetto dal 1° feb. 1931 (CS 2 732; BBl 1925 III 527, FF 1925 III 547).
+[^643]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+[^644]: RS 444.1
+[^645]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+[^646]: Nel testo tedesco «aufgenommen» e in quello francese «immatriculés», ossia «intavolati».
+[^647]: Introdotto dall’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^648]: Introdotto dall’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^649]: Nuovo testo giusta il n. III della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^650]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^651]: Nuovo testo giusta l’all. n. 3 della L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^652]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^653]: Introdotto dal n. I 2 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2023 (RU 2018 4017, 2021 917; FF 2014 3059).
+[^654]: Introdotto dal n. I 2 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2023 (RU 2018 4017, 2021 917; FF 2014 3059).
+[^655]: Introdotto dal n. I 2 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+[^656]: Nuovo testo giusta l’all. n. II della L del 5 ott. 2007 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
+[^657]: RS 510.62
+[^658]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 [^659]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^660]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^660]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^661]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^662]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^663]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^664]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
-[^665]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^666]: Originario art. 7 e art. 6a.
-[^667]: Introdotto dal n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^668]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^669]: RU 2007 4791; FF 2002 2841, 2004 3545
-[^670]: Introdotto dal n. I 1 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^671]: Introdotto dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^672]: RU 1999 1118; FF 1996 I 1
-[^673]: Introdotto dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^674]: RU 1999 1118; FF 1996 I 1
-[^675]: Introdotto dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^676]: RU 1999 1118; FF 1996 I 1
-[^677]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161; FF 2003 7101 5066).
-[^678]: RU 2004 2161
-[^679]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^680]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^681]: RS 291
-[^682]: Nuovo testo giusta dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^683]: Introdotto dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122 153 art. 1; FF 1979 II 1119). Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^684]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^685]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^686]: Per l’applicazione del diritto transitorio vedi anche le previgenti disposizioni del titolo sesto, alla fine del Codice civile.
-[^687]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^688]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^689]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^690]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^691]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^692]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^693]: Introdotto dal n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° gen. 2022, cpv. 1, 3 e 4 dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
-[^694]: RS 211.231
-[^695]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^696]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^697]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^698]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^699]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^700]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^701]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^702]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-[^703]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^704]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^705]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-[^706]: Introdotto dal n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^707]: Art. 465 CC nel testo del 1° gen. 1912: 1 Il figlio adottivo ed i suoi discendenti hanno, verso l’adottante, i medesimi diritti ereditari dei discendenti legittimi. 2 L’adottante ed i suoi parenti consanguinei non hanno diritto all’eredità dell’adottato.
-[^708]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
-[^709]: Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^710]: Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^711]: Introdotto dall’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, (RU 2002 3988; FF 1999 4799). Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^712]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^713]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^714]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^715]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
-[^716]: Introdotto dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^717]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^718]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^719]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^720]: RU 2011 725
-[^721]: RU 1980 31
-[^722]: Introdotto dal n. II della LF del 6 ott. 1978 (RU 1980 3l; FF 1977 III 1). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^723]: RU 2011 725
-[^724]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^725]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^726]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^727]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^728]: RU 2011 4637
-[^729]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^730]: Nel testo tedesco «Aufnahme» e in quello francese «immatriculation», ossia «intavolazione».
-[^731]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^732]: Abrogati dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^733]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^734]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^735]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^736]: RU 2011 4637
-[^737]: Nuovo testo giusta l’all. n. II della L del 5 ott. 2007 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-[^738]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-[^739]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-[^740]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-[^741]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-[^742]: RU 2011 4637
-[^743]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^744]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
-[^745]: Nuovo testo giusta l’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^746]: Ora: le autorità di vigilanza (vedi art. 440).
-[^747]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^748]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^749]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^750]: RS 272
-[^751]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^752]: Nuovo testo giusta il n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^663]: Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^664]: Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^665]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^666]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^667]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^668]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^669]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^670]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^671]: Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^672]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^673]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
+[^674]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^675]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^676]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^677]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^678]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^679]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^680]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^681]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^682]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+[^683]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^684]: Originario art. 7 e art. 6a.
+[^685]: Introdotto dal n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^686]: Introdotto dall’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^687]: Introdotto dall’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^688]: RU 2007 4791; FF 2002 2841, 2004 3545
+[^689]: Introdotto dal n. I 1 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^690]: Introdotto dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^691]: RU 1999 1118; FF 1996 I 1
+[^692]: Introdotto dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^693]: RU 1999 1118; FF 1996 I 1
+[^694]: Introdotto dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^695]: RU 1999 1118; FF 1996 I 1
+[^696]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161; FF 2003 7101 5066).
+[^697]: RU 2004 2161
+[^698]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^699]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^700]: RS 291
+[^701]: Nuovo testo giusta dall’all. n. 4 della LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^702]: Introdotto dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122 153 art. 1; FF 1979 II 1119). Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^703]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^704]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^705]: Per l’applicazione del diritto transitorio vedi anche le previgenti disposizioni del titolo sesto, alla fine del Codice civile.
+[^706]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^707]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^708]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^709]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^710]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^711]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^712]: Introdotto dal n. I della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° gen. 2022, cpv. 1, 3 e 4 dal 1° lug. 2022 (RU 2021 747; FF 2019 7151, 2020 1135).
+[^713]: RS 211.231
+[^714]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^715]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^716]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^717]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^718]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^719]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^720]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^721]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^722]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^723]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^724]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^725]: Introdotto dal n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^726]: Art. 465 CC nel testo del 1° gen. 1912: 1 Il figlio adottivo ed i suoi discendenti hanno, verso l’adottante, i medesimi diritti ereditari dei discendenti legittimi. 2 L’adottante ed i suoi parenti consanguinei non hanno diritto all’eredità dell’adottato.
+[^727]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
+[^728]: Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^729]: Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^730]: Introdotto dall’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, (RU 2002 3988; FF 1999 4799). Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^731]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^732]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^733]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^734]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
+[^735]: Introdotto dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^736]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^737]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^738]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^739]: RU 2011 725
+[^740]: RU 1980 31
+[^741]: Introdotto dal n. II della LF del 6 ott. 1978 (RU 1980 3l; FF 1977 III 1). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^742]: RU 2011 725
+[^743]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^744]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^745]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^746]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^747]: RU 2011 4637
+[^748]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^749]: Nel testo tedesco «Aufnahme» e in quello francese «immatriculation», ossia «intavolazione».
+[^750]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^751]: Abrogati dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^752]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 [^753]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^754]: RS 943.03
-[^755]: Nuovo testo giusta l’all. 1 n. II 3 del L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
-[^756]: Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche (RS 721.80).
-[^757]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio, con effetto dal 1° mar. 1935 (RU 51 129 e CS 10 331; ediz. ted. BBl 1934 I 171, ediz. franc. FF 1934 I 172).
-[^758]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^759]: RS 281.1
-[^760]: Le mod. possono essere consultate alla RU 24 233. Per il testo degli art. 132bis, 141 cpv. 3 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
-[^761]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^762]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776 all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato (RS 291).
-[^763]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
-[^764]: Le mod. possono essere consultate alla RU 24 233
-[^765]: Nuovo testo giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^766]: [RU 1 508]
-[^767]: [RU 5 556]
-[^768]: [RU 5 577, 11 490; RS 221.229.1 art. 103 cpv. 1]
-[^769]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^770]: CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9a e segg. del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
-[^771]: RS 281.1
-[^772]: RS 281.1
-[^773]: RS 281.1
+[^754]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^755]: RU 2011 4637
+[^756]: Nuovo testo giusta l’all. n. II della L del 5 ott. 2007 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
+[^757]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
+[^758]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
+[^759]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
+[^760]: Abrogato dall’all. n. II della L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
+[^761]: RU 2011 4637
+[^762]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^763]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^764]: Nuovo testo giusta l’all. n. 3 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^765]: Ora: le autorità di vigilanza (vedi art. 440).
+[^766]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^767]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^768]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^769]: RS 272
+[^770]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^771]: Nuovo testo giusta il n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^772]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^773]: RS 943.03
+[^774]: Nuovo testo giusta l’all. 1 n. II 3 del L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^775]: Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche (RS 721.80).
+[^776]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio, con effetto dal 1° mar. 1935 (RU 51 129 e CS 10 331; ediz. ted. BBl 1934 I 171, ediz. franc. FF 1934 I 172).
+[^777]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^778]: RS 281.1
+[^779]: Le mod. possono essere consultate alla RU 24 233. Per il testo degli art. 132bis, 141 cpv. 3 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
+[^780]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^781]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776 all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato (RS 291).
+[^782]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
+[^783]: Le mod. possono essere consultate alla RU 24 233
+[^784]: Nuovo testo giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^785]: [RU 1 508]
+[^786]: [RU 5 556]
+[^787]: [RU 5 577, 11 490; RS 221.229.1 art. 103 cpv. 1]
+[^788]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^789]: CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9a e segg. del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
+[^790]: RS 281.1
+[^791]: RS 281.1
+[^792]: RS 281.1
