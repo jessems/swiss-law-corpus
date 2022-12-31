@@ -3,169 +3,165 @@ jurisdiction: "ZH"
 number: "921.11"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/221540/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/921.11-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21773"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Kantonale Waldverordnung (KWaV)
+Kantonale Waldverordnung (KWaV)[^1]
 
-921.11
+(vom 28. Oktober 1998)[^2]
 
-Kantonale Waldverordnung (KWaV)7
-(vom 28. Oktober 1998)1
 Der Regierungsrat beschliesst:
 
-1. Schutz des Waldes vor Eingriffen
-§ 1. 1 Bewilligungspflichtig sind Veranstaltungen, bei denen
-Veranstaltuna. in erheblichem Masse technische Hilfsmittel wie Licht- oder Ver- gen im Wald
-stärkeranlagen verwendet werden oder
-b. voraussichtlich mehr als 500 Personen teilnehmen.
-2 Die Bewilligung kann verweigert oder mit Bedingungen und Auflagen versehen werden, wenn die Walderhaltung oder andere öffentliche Interessen wie der Schutz des Wildes, insbesondere in der Zeit
-zwischen 15. April und 15. Juni, oder der Naturschutz dies verlangen.
-3 Veranstaltungen mit voraussichtlich mehr als 100 teilnehmenden
-Personen sind meldepflichtig. Die Gemeinde sorgt dafür, dass die
-Veranstalter die Interessen im Sinne von Abs. 2 berücksichtigen.
-4 Bewilligungsgesuche sind mindestens zwei, Meldungen einen Monat im Voraus bei der Gemeinde einzureichen. Die Gesuche enthalten
-alle notwendigen Angaben, insbesondere über die voraussichtliche
-Zahl der Teilnehmenden, die räumliche und zeitliche Beanspruchung
-des Waldes und die Infrastruktur.
-§ 2. Rückegassen und Trampelpfade gelten nicht als Strassen Reiten und
-Radfahren
-oder Wege gemäss § 6 des Waldgesetzes3.
-§ 3.5 Bauten und Anlagen innerhalb der Waldabstandslinie oder Waldabstand
-bei deren Fehlen innerhalb eines Waldabstandes von 15 m sind bewilligungspflichtig.
+# 1. Schutz des Waldes vor Eingriffen
 
-2. Pflege und Nutzung des Waldes
-§ 4.7 Die Baudirektion setzt die Waldentwicklungspläne fest. Diese Waldentwicklungsplan
-a. erfassen und gewichten die an den Wald gestellten Ansprüche,
-a. Festsetzung
-b. legen die langfristigen Ziele der Waldentwicklung fest,
-und Inhalt
-c. bezeichnen die Flächen, für die besondere Ziele festgelegt werden,
+###### § 1 Veranstaltungen im Wald
 
-1. 4. 13 - 80
+<sup>1</sup> Bewilligungspflichtig sind Veranstaltungen, bei denen
 
-1
+- a. in erheblichem Masse technische Hilfsmittel wie Licht- oder Verstärkeranlagen verwendet werden oder
+- b. voraussichtlich mehr als 500 Personen teilnehmen.
 
-921.11
+<sup>2</sup> Die Bewilligung kann verweigert oder mit Bedingungen und Auflagen versehen werden, wenn die Walderhaltung oder andere öffentliche Interessen wie der Schutz des Wildes, insbesondere in der Zeit zwischen 15. April und 15. Juni, oder der Naturschutz dies verlangen.
 
-Kantonale Waldverordnung (KWaV)
+<sup>3</sup> Veranstaltungen mit voraussichtlich mehr als 100 teilnehmenden Personen sind meldepflichtig. Die Gemeinde sorgt dafür, dass die Veranstalter die Interessen im Sinne von Abs. 2 berücksichtigen.
 
-d. bezeichnen die Flächen, bei denen Interessenkonflikte bestehen,
-e. setzen Prioritäten für den Vollzug und machen Aussagen über das
-weitere Vorgehen.
-b. Durchführung
+<sup>4</sup> Bewilligungsgesuche sind mindestens zwei, Meldungen einen Monat im Voraus bei der Gemeinde einzureichen. Die Gesuche enthalten alle notwendigen Angaben, insbesondere über die voraussichtliche Zahl der Teilnehmenden, die räumliche und zeitliche Beanspruchung des Waldes und die Infrastruktur.
 
-§ 5.5 1 Der kantonale Forstdienst legt in Zusammenarbeit mit den
-Gemeinden fest:
-a. den Perimeter,
-b. den Zeitpunkt, an dem die Planung durchgeführt wird,
-c. das Mitwirkungsverfahren.
-2 Die regionalen Planungsverbände und die interessierten kantonalen Amtsstellen werden rechtzeitig in die Planung einbezogen.
+###### § 2 Reiten und Radfahren
 
-c. Revision
+Rückegassen und Trampelpfade gelten nicht als Strassen oder Wege gemäss § 6 des Waldgesetzes[^3].
 
-§ 6.5 Die Waldentwicklungspläne werden in der Regel alle 15 Jahre
-überprüft und nötigenfalls angepasst.
+###### § 3[^4] Waldabstand
 
-Ausführungsplanung
-a. Allgemein
+Bauten und Anlagen innerhalb der Waldabstandslinie oder bei deren Fehlen innerhalb eines Waldabstandes von 15 m sind bewilligungspflichtig.
 
-§ 7.5 1 Die Ausführungsplanung setzt die überbetrieblichen Vorgaben um.
-2 Sie bezeichnet
-a. die Ziele,
-b. die erforderlichen Massnahmen,
-c. die Organisation und Finanzierung des Vollzugs.
+# 2. Pflege und Nutzung des Waldes
 
-b. Betriebsplan
+###### § 4[^1] Waldentwicklungsplan – a. Festsetzung und Inhalt
 
-§ 8.5 1 Ab 50 ha Waldeigentum wird ein Betriebsplan ausgearbeitet. In begründeten Fällen kann der Waldentwicklungsplan von dieser
-Pflicht entbinden. Im Einvernehmen mit der Genehmigungsbehörde
-kann ein Betriebsplan für kleinere Waldflächen erstellt werden.
-2 Nebst den Inhalten gemäss § 7 Abs. 2 beschreibt der Betriebsplan
-die Bewirtschaftungsabsichten, nennt die waldbaulichen Massnahmen
-und die voraussichtlichen Nutzungsmengen.
-3 Der Betriebsplan wird nach den Bedürfnissen der Waldeigentümerinnen und Waldeigentümer oder auf Anordnung des Forstdienstes überprüft und nötigenfalls angepasst. Die Anordnung erfolgt bei
-wesentlich veränderten Wald- oder Planungsverhältnissen oder wenn
-die langfristige Erfüllung der Waldfunktionen nicht mehr gewährleistet ist.
+Die Baudirektion setzt die Waldentwicklungspläne fest. Diese
 
-Planungsgrundlagen
+- a. erfassen und gewichten die an den Wald gestellten Ansprüche,
+- b. legen die langfristigen Ziele der Waldentwicklung fest,
+- c. bezeichnen die Flächen, für die besondere Ziele festgelegt werden,
+- d. bezeichnen die Flächen, bei denen Interessenkonflikte bestehen,
+- e. setzen Prioritäten für den Vollzug und machen Aussagen über das weitere Vorgehen.
 
-§ 9.5 1 Soweit erforderlich erhebt der kantonale Forstdienst Planungsgrundlagen, die insbesondere Auskunft geben über
-a. die Standortverhältnisse und Wuchsbedingungen,
-b. den Waldaufbau,
-c. den Gesundheitszustand des Waldes,
-d. die Eigentumsverhältnisse,
-e. die aktuelle Nutzung des Waldes.
-2
+###### § 5[^4] b. Durchführung
 
-Kantonale Waldverordnung (KWaV)
+<sup>1</sup> Der kantonale Forstdienst legt in Zusammenarbeit mit den Gemeinden fest:
 
-921.11
+- a. den Perimeter,
+- b. den Zeitpunkt, an dem die Planung durchgeführt wird,
+- c. das Mitwirkungsverfahren.
 
-2 Er ermittelt die Waldflächen, die besondere Funktionen auszuüben vermögen, wie etwa als Schutzwald, Reservatsflächen oder naturkundlich bedeutende Waldstandorte.
+<sup>2</sup> Die regionalen Planungsverbände und die interessierten kantonalen Amtsstellen werden rechtzeitig in die Planung einbezogen.
 
-§ 10.5 Zur Schonung von Boden, Flora und Fauna darf für die BewirtWaldbewirtschaftung in der Regel nur auf Strassen, Maschinenwegen schaftungsvorschriften
-und Rückegassen gefahren werden.
-§ 11. 1 Kahlschläge und Formen der Holznutzung, die in ihren Kahlschlag
-Auswirkungen Kahlschlägen nahe kommen, können ausnahmsweise
-bewilligt werden, insbesondere für:
-a. Baum- und Altholzbestände, welche nicht natürlich oder durch
-Unterpflanzung vorverjüngt werden können,
-b. Nachzucht von standortgerechten Baumarten, sofern die Verjüngung nicht im Schirm- oder Saumschlagverfahren möglich ist,
-c. Naturschutzmassnahmen, die im Waldentwicklungsplan oder der
-Ausführungsplanung festgelegt sind.
-2 Kahlschläge, durch welche benachbarte Waldbestände erheblich
-gefährdet werden können, werden nur im Einvernehmen mit den
-betroffenen Nachbarn bewilligt.
-§ 12. 1 Die Teilung von Waldgrundstücken von weniger als 2 ha Teilung
-wird in der Regel nicht bewilligt.
-2 Die Fläche neu entstehender Grundstücke muss in der Regel mindestens 1 ha betragen.
-3 Die Teilungsbeschränkungen der Landwirtschaftsgesetzgebung2
-bleiben vorbehalten.
-§ 13. Wildschadenverhütungskonzepte werden unter Leitung des Wildschadenkantonalen Forstdienstes in Zusammenarbeit mit den betroffenen verhütung
-kantonalen Amtsstellen, der Gemeinde, den Waldbesitzerinnen und
-Waldbesitzern sowie der Jagdgesellschaft ausgearbeitet. Der Kanton7
-übernimmt die Konzeptkosten.
+###### § 6[^4] c. Revision
 
-3. Finanzierung
-§ 14. Beitragsberechtigt sind die anrechenbaren Kosten für die Kosten für die
-Mischungsregulierung und die Auslese in den Entwicklungsstufen Jungwaldpflege
-Dickung und Stangenholz. Die Massnahmen sind gemäss den Weisungen des kantonalen Forstdienstes auszuführen.
-§ 15.6
+Die Waldentwicklungspläne werden in der Regel alle 15 Jahre überprüft und nötigenfalls angepasst.
 
-1. 4. 13 - 80
+###### § 7[^4] Ausführungsplanung – a. Allgemein
 
-3
+<sup>1</sup> Die Ausführungsplanung setzt die überbetrieblichen Vorgaben um.
 
-921.11
+<sup>2</sup> Sie bezeichnet
 
-Kantonale Waldverordnung (KWaV)
+- a. die Ziele,
+- b. die erforderlichen Massnahmen,
+- c. die Organisation und Finanzierung des Vollzugs.
 
-4. Schluss- und Übergangsbestimmungen
-Vollzug
+###### § 8[^4] b. Betriebsplan
 
-§ 16.7 Soweit nichts anderes bestimmt ist, obliegt der Vollzug der
-Waldgesetzgebung dem Amt für Landschaft und Natur.
+<sup>1</sup> Ab 50 ha Waldeigentum wird ein Betriebsplan ausgearbeitet. In begründeten Fällen kann der Waldentwicklungsplan von dieser Pflicht entbinden. Im Einvernehmen mit der Genehmigungsbehörde kann ein Betriebsplan für kleinere Waldflächen erstellt werden.
 
-Übergangsbestimmung
+<sup>2</sup> Nebst den Inhalten gemäss § 7 Abs. 2 beschreibt der Betriebsplan die Bewirtschaftungsabsichten, nennt die waldbaulichen Massnahmen und die voraussichtlichen Nutzungsmengen.
 
-§ 17. Gemeinden und Korporationen, die den Forstreservefonds
-auflösen, verwenden die vorhandenen Mittel für forstbetriebliche Aufwendungen.
+<sup>3</sup> Der Betriebsplan wird nach den Bedürfnissen der Waldeigentümerinnen und Waldeigentümer oder auf Anordnung des Forstdienstes überprüft und nötigenfalls angepasst. Die Anordnung erfolgt bei wesentlich veränderten Wald- oder Planungsverhältnissen oder wenn die langfristige Erfüllung der Waldfunktionen nicht mehr gewährleistet ist.
 
-1
+###### § 9[^4] Planungsgrundlagen
 
-OS 55, 155.
-LS 910.1.
-3 LS 921.1.
-4 Text siehe OS 55, 158.
-5 Vom UVEK genehmigt am 22. Januar 1999.
-6 Aufgehoben durch RRB vom 8. Dezember 2004 (OS 60, 131). In Kraft seit
-1. Januar 2005.
-7 Fassung gemäss RRB vom 11. Juli 2012 (OS 68, 129; ABl 2012-07-20). In Kraft
-seit 1. April 2013.
-2
+<sup>1</sup> Soweit erforderlich erhebt der kantonale Forstdienst Planungsgrundlagen, die insbesondere Auskunft geben über
 
-4
+- a. die Standortverhältnisse und Wuchsbedingungen,
+- b. den Waldaufbau,
+- c. den Gesundheitszustand des Waldes,
+- d. die Eigentumsverhältnisse,
+- e. die aktuelle Nutzung des Waldes.
+
+<sup>2</sup> Er ermittelt die Waldflächen, die besondere Funktionen auszuüben vermögen, wie etwa als Schutzwald, Reservatsflächen oder naturkundlich bedeutende Waldstandorte.
+
+###### § 10[^4] Bewirtschaftungsvorschriften
+
+Zur Schonung von Boden, Flora und Fauna darf für die Waldbewirtschaftung in der Regel nur auf Strassen, Maschinenwegen und Rückegassen gefahren werden.
+
+###### § 11 Kahlschlag
+
+<sup>1</sup> Kahlschläge und Formen der Holznutzung, die in ihren Auswirkungen Kahlschlägen nahe kommen, können ausnahmsweise bewilligt werden, insbesondere für:
+
+- a. Baum- und Altholzbestände, welche nicht natürlich oder durch Unterpflanzung vorverjüngt werden können,
+- b. Nachzucht von standortgerechten Baumarten, sofern die Verjüngung nicht im Schirm- oder Saumschlagverfahren möglich ist,
+- c. Naturschutzmassnahmen, die im Waldentwicklungsplan oder der Ausführungsplanung festgelegt sind.
+
+<sup>2</sup> Kahlschläge, durch welche benachbarte Waldbestände erheblich gefährdet werden können, werden nur im Einvernehmen mit den betroffenen Nachbarn bewilligt.
+
+###### § 12 Teilung
+
+<sup>1</sup> Die Teilung von Waldgrundstücken von weniger als 2 ha wird in der Regel nicht bewilligt.
+
+<sup>2</sup> Die Fläche neu entstehender Grundstücke muss in der Regel mindestens 1 ha betragen.
+
+<sup>3</sup> Die Teilungsbeschränkungen der Landwirtschaftsgesetzgebung[^5] bleiben vorbehalten.
+
+###### § 13 Wildschadenverhütung
+
+Wildschadenverhütungskonzepte werden unter Leitung des kantonalen Forstdienstes in Zusammenarbeit mit den betroffenen kantonalen Amtsstellen, der Gemeinde, den Waldbesitzerinnen und Waldbesitzern sowie der Jagdgesellschaft ausgearbeitet. Der Kanton[^1] übernimmt die Konzeptkosten.
+
+###### § 13a[^6] Beiträge an Massnahmen zur Wildschadenverhütung
+
+<sup>1</sup> Das Amt für Landschaft und Natur (ALN) richtet Beiträge an Massnahmen im Rahmen des naturnahen Waldbaus aus.
+
+<sup>2</sup> Massnahmen in Ersatz- und in freiwilligen Neuaufforstungen sind nicht beitragsberechtigt.
+
+<sup>3</sup> Das ALN erlässt Richtlinien.
+
+###### § 13b[^6] Beseitigung von Schutzeinrichtungen
+
+<sup>1</sup> Schutzeinrichtungen für Jungwald werden beseitigt, wenn
+
+- a. der Jungwald nicht mehr gefährdet ist oder
+- b. die Schutzeinrichtungen den Schutz nicht mehr gewährleisten, weil sie nicht mehr unterhalten werden.
+
+<sup>2</sup> Auf Antrag kann das ALN auf Kosten der Verursacherin oder des Verursachers den Abbruch verfügen. Antragsberechtigt sind die Jagdgesellschaft und der Forstdienst.
+
+# 3. Finanzierung
+
+###### § 14 Kosten für die Jungwaldpflege
+
+Beitragsberechtigt sind die anrechenbaren Kosten für die Mischungsregulierung und die Auslese in den Entwicklungsstufen Dickung und Stangenholz. Die Massnahmen sind gemäss den Weisungen des kantonalen Forstdienstes auszuführen.
+
+###### § 15[^7]
+
+# 4. Schluss- und Übergangsbestimmungen
+
+###### § 16[^8] Vollzug
+
+Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Waldgesetzgebung dem ALN.
+
+###### § 17 Übergangsbestimmung
+
+Gemeinden und Korporationen, die den Forstreservefonds auflösen, verwenden die vorhandenen Mittel für forstbetriebliche Aufwendungen.
+
+[^1]: Fassung gemäss RRB vom 11. Juli 2012 (OS 68, 129; ABl 2012-07-20). In Kraft seit 1. April 2013.
+[^2]: OS 55, 155.
+[^3]: LS 921.1.
+[^4]: Vom UVEK genehmigt am 22. Januar 1999.
+[^5]: LS 910.1.
+[^6]: Eingefügt durch RRB vom 5. Oktober 2022 (OS 77, 636; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
+[^7]: Aufgehoben durch RRB vom 8. Dezember 2004 (OS 60, 131). In Kraft seit 1. Januar 2005.
+[^8]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 636; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
+[^9]: Text siehe OS 55, 158.
