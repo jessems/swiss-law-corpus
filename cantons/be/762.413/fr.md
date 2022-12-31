@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211434/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales des transports (OCRT)
-du 24.10.2007 (état au 01.01.2022)
+du 24.10.2007 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes
@@ -56,12 +56,11 @@ Conférence régionale des transports de l’Oberland oriental (CRT 6).
 Le rattachement de communes aux différentes CRT est défini dans l’annexe
 de la présente ordonnance.
 
-1)
-
 RSB 170.11
 RSB 762.4
 * Tableaux des modifications à la fin du document
 07-118
+1)
 2)
 
 762.413
@@ -101,10 +100,10 @@ Art. 5
 1
 Lorsqu’une conférence régionale est créée, elle remplace la CRT existante
 dans le périmètre concerné et reprend ses tâches, ses droits et ses obligations.
-2
-
 Les communes figurant sur la liste en annexe font partie de la conférence régionale dès que celle-ci est créée. Les délais de transition ne s’appliquent pas
 dans ce cas.
+2
+
 3
 
 Sur demande d’une commune, le Conseil-exécutif décide si elle peut continuer à bénéficier d’une double affiliation.
@@ -122,10 +121,10 @@ concerné, une conférence régionale est mise en place (art. 7).
 
 762.413
 
-2
-
 L’annexe définit les communes concernées et le délai de transition pour le
 changement.
+2
+
 3
 
 Les communes concernées peuvent, avec l’approbation des CRT intéressées, passer de la CRT dont elles faisaient partie jusqu’ici à la CRT fixée dans
@@ -138,10 +137,10 @@ Réglementation transitoire lors de la création d’une conférence régionale
 Une commune qui, au moment de la création d’une conférence régionale, est
 rattachée à un autre périmètre, passe à ce moment dans le périmètre de la
 Conférence régionale à laquelle elle est rattachée selon l’annexe.
-2
-
 Les CRT concernées par le transfert de communes adaptent leurs statuts en
 conséquence.
+2
+
 Art. 8
 Abrogation d’un arrêté du Conseil-exécutif
 1
@@ -236,24 +235,21 @@ Allmendingen, Arni (BE) (au plus tard dès le 1.1.2010) 1), Bangerten (au plus
 tard jusqu'au 31.12.2009), Bäriswil, Bätterkinden (au plus tard jusqu'au
 31.12.2009), Belp, Bern, Biglen (au plus tard dès le 1.1.2010) 2), Bolligen, Bowil
 (au plus tard dès le 1.1.2010)3), Bremgarten bei Bern, Brenzikofen (au plus tard
-dès le 1.1.2010)4), Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm,
-Fraubrunnen, Frauenkappelen, Freimettigen (au plus tard dès le 1.1.2010) 5),
-Gerzensee, Grosshöchstetten (au plus tard dès le 1.1.2010) 6), Guggisberg,
-Gurbrü, Häutligen (au plus tard dès le 1.1.2010)7), Herbligen (au plus tard dès
-le 1.1.2010)8), Hindelbank (au plus tard jusqu'au 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (au plus tard jusqu'au
-31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen (au plus
-tard jusqu'au 31.12.2009), Krauchthal (au plus tard jusqu'au 31.12.2009), Kriechenwil, Landiswil (au plus tard dès le 1.1.2010) 9), Laupen, Linden (au plus tard
-dès le 1.1.2010)10), Mattstetten, Meikirch, Mirchel (au plus tard dès le
-1.1.2010)11), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard dès le
-1.1.2010)12), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès le
-1.1.2010)13), Oberhünigen (au plus tard dès le 1.1.2010) 14), Oberthal (au plus
-tard dès le 1.1.2010)15), Oppligen, Ostermundigen, Rapperswil (BE) (au plus
-tard jusqu'au 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rüschegg,
-Schüpfen (au plus tard jusqu'au 31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (au plus
-tard dès le 1.1.2010)16), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern,
-Worb, Zäziwil (au plus tard dès le 1.1.2010)17), Zollikofen, Zuzwil (BE). *
-1)
-
+dès le 1.1.2010)4), Deisswil bei Münchenbuchsee, Ferenbalm, Fraubrunnen,
+Frauenkappelen, Freimettigen (au plus tard dès le 1.1.2010) 5), Gerzensee,
+Grosshöchstetten (au plus tard dès le 1.1.2010) 6), Guggisberg, Gurbrü, Häutligen (au plus tard dès le 1.1.2010) 7), Herbligen (au plus tard dès le 1.1.2010) 8),
+Hindelbank (au plus tard jusqu'au 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (au plus tard jusqu'au 31.12.2009), Kiesen,
+Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen (au plus tard jusqu'au
+31.12.2009), Krauchthal (au plus tard jusqu'au 31.12.2009), Kriechenwil, Landiswil (au plus tard dès le 1.1.2010)9), Laupen, Linden (au plus tard dès le
+1.1.2010)10), Mattstetten, Meikirch, Mirchel (au plus tard dès le 1.1.2010) 11),
+Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri
+bei Bern, Neuenegg, Niederhünigen (au plus tard dès le 1.1.2010) 12), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès le 1.1.2010) 13), Oberhünigen (au plus tard dès le 1.1.2010) 14), Oberthal (au plus tard dès le 1.1.2010) 15),
+Oppligen, Ostermundigen, Rapperswil (BE) (au plus tard jusqu'au 31.12.2009),
+Riggisberg, Rubigen, Rüeggisberg, Rüschegg, Schüpfen (au plus tard jusqu'au
+31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl,
+Vechigen, Wald (BE), Walkringen (au plus tard dès le 1.1.2010) 16), Wichtrach,
+Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (au plus tard dès le
+1.1.2010)17), Zollikofen, Zuzwil (BE). *
 auparavant: CRT Emmental
 auparavant: CRT Emmental
 3)
@@ -286,6 +282,7 @@ auparavant: CRT Emmental
 auparavant: CRT Emmental
 17)
 auparavant: CRT Emmental
+1)
 2)
 
 7
@@ -352,6 +349,7 @@ Décision
 14.10.2020
 16.12.2020
 20.10.2021
+23.11.2022
 
 Entrée en vigueur
 01.01.2008
@@ -384,6 +382,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2023
 
 Elément
 
@@ -421,8 +420,10 @@ Art. A1-2 al. 1
 Art. A1-3 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
+Art. A1-4 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -483,6 +484,7 @@ modifié
 20-104
 20-141
 21-089
+22-108
 
 9
 
@@ -510,6 +512,7 @@ Art. A1-3 al. 1
 Art. A1-3 al. 1
 Art. A1-3 al. 1
 Art. A1-4
+Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
@@ -551,6 +554,7 @@ Art. A1-6
 06.11.2019
 16.12.2020
 20.10.2021
+23.11.2022
 06.11.2013
 06.11.2019
 06.11.2013
@@ -583,6 +587,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2014
 01.01.2020
 01.01.2014
@@ -592,6 +597,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -649,6 +655,7 @@ modifié
 19-068
 20-141
 21-089
+22-108
 13-98
 19-068
 13-98

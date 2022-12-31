@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211434/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die regionalen Verkehrskonferenzen (RVKV)
-vom 24.10.2007 (Stand 01.01.2022)
+vom 24.10.2007 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März
@@ -54,12 +54,11 @@ Regionale Verkehrskonferenz Oberland Ost (RVK 6).
 Die Zugehörigkeit der Gemeinden zu einer RVK ergibt sich aus dem Anhang
 zu dieser Verordnung.
 
-1)
-
 BSG 170.11
 BSG 762.4
 * Änderungstabellen am Schluss des Erlasses
 07-118
+1)
 2)
 
 762.413
@@ -99,10 +98,9 @@ und Pflichten.
 2
 
 Einer Regionalkonferenz gehören ab ihrer Einführung die im Anhang aufgeführten Gemeinden an. Die Übergangsfristen gelten nicht.
-3
-
 Der Regierungsrat entscheidet auf Gesuch der betroffenen Gemeinden hin,
 ob bestehende Doppelmitgliedschaften weitergeführt werden.
+3
 
 3 Übergangs- und Schlussbestimmungen
 Art. 6
@@ -122,11 +120,11 @@ für den Wechsel.
 
 762.413
 
-3
-
 Die betroffenen Gemeinden können mit Zustimmung der beteiligten RVKs vor
 Ablauf der Übergangsfrist gemäss Absatz 1 von einer bisherigen zu der im Anhang festgelegten RVK wechseln. Die bisherige und die neue RVK passen ihre
 Statuten entsprechend an.
+3
+
 Art. 7
 Übergangsregelung bei Einführung einer Regionalkonferenz
 1
@@ -226,20 +224,17 @@ Allmendingen, Arni (BE) (spätestens ab 1.1.2010) 1), Bangerten (bis spätestens
 31.12.2009), Bäriswil, Bätterkinden (bis spätestens 31.12.2009), Belp, Bern,
 Biglen (spätestens ab 1.1.2010)2), Bolligen, Bowil (spätestens ab 1.1.2010) 3),
 Bremgarten bei Bern, Brenzikofen (spätestens ab 1.1.2010) 4), Deisswil bei
-Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen,
-Freimettigen (spätestens ab 1.1.2010)5), Gerzensee, Grosshöchstetten (spätestens ab 1.1.2010)6), Guggisberg, Gurbrü, Häutligen (spätestens ab 1.1.2010) 7),
-Herbligen (spätestens ab 1.1.2010)8), Hindelbank (bis spätestens 31.12.2009),
-Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (bis spätestens 31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen
-(spätestens ab 1.1.2010)9), Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab 1.1.2010) 10), Laupen, Linden (spätestens ab
-1.1.2010)11), Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010) 12), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei
-Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010) 13), Niedermuhlern,
-Oberbalm, Oberdiessbach (spätestens ab 1.1.2010) 14), Oberhünigen (spätestens ab 1.1.2010)15), Oberthal (spätestens ab 1.1.2010)16), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen,
-Rüeggisberg, Rüschegg, Schüpfen (bis spätestens 31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE),
-Walkringen (spätestens ab 1.1.2010)17), Wichtrach, Wiggiswil, Wileroltigen,
-Wohlen bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010) 18), Zollikofen, Zuzwil
-(BE). *
-
-1)
+Münchenbuchsee, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen
+(spätestens ab 1.1.2010)5), Gerzensee, Grosshöchstetten (spätestens ab
+1.1.2010)6), Guggisberg, Gurbrü, Häutligen (spätestens ab 1.1.2010) 7), Herbligen (spätestens ab 1.1.2010)8), Hindelbank (bis spätestens 31.12.2009), Iffwil,
+Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (bis spätestens
+31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010)9), Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab 1.1.2010)10), Laupen, Linden (spätestens ab 1.1.2010)11),
+Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010)12), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg,
+Niederhünigen (spätestens ab 1.1.2010) 13), Niedermuhlern, Oberbalm, Oberdiessbach (spätestens ab 1.1.2010)14), Oberhünigen (spätestens ab
+1.1.2010)15), Oberthal (spätestens ab 1.1.2010)16), Oppligen, Ostermundigen,
+Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rüschegg, Schüpfen (bis spätestens 31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen
+(spätestens ab 1.1.2010)17), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei
+Bern, Worb, Zäziwil (spätestens ab 1.1.2010) 18), Zollikofen, Zuzwil (BE). *
 
 bisher: RVK Emmental
 bisher: RVK Emmental
@@ -275,6 +270,7 @@ bisher: RVK Emmental
 bisher: RVK Emmental
 18)
 bisher: RVK Emmental
+1)
 2)
 
 7
@@ -339,6 +335,7 @@ Beschluss
 14.10.2020
 16.12.2020
 20.10.2021
+23.11.2022
 
 Inkrafttreten
 01.01.2008
@@ -371,6 +368,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2023
 
 Element
 Erlass
@@ -403,9 +401,11 @@ Art. A1-2 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -467,6 +467,7 @@ BAG-Fundstelle
 20-104
 20-141
 21-089
+22-108
 
 9
 
@@ -491,6 +492,7 @@ Art. A1-3 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4
+Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
@@ -533,6 +535,7 @@ Beschluss
 06.11.2019
 16.12.2020
 20.10.2021
+23.11.2022
 06.11.2013
 06.11.2019
 06.11.2013
@@ -565,12 +568,14 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2014
 01.01.2020
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -629,6 +634,7 @@ BAG-Fundstelle
 19-068
 20-141
 21-089
+22-108
 13-98
 19-068
 13-98
