@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215537/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -453,58 +453,60 @@ Schaffhauser Rechtsbuch 1997
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 Durchführung der Prämienverbilligung
-im Jahre 2021 38)
+im Jahre 2023 41)
 
 832.111
 
 Anhang
 
 1. Berechnungsgrundlagen, ordentliches Verfahren
-1 Die anrechenbaren Prämien gemäss § 11 des Dekretes (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und
+Die anrechenbaren Prämien gemäss § 11 des Dekretes (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und
 Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1996 und älter
-Fr. 4'906
-b) Personen der Jahrgänge 1997 - 2003
-Fr. 3'240
-c) Kinder (Jahrgänge 2004 und jünger)
-Fr. 1'132
-2
-Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1996 und älter
-Fr. 4'539
-b) Personen der Jahrgänge 1997 - 2003
-Fr. 2'970
-c) Kinder (Jahrgänge 2004 und jünger)
-Fr. 1'040
-3
-Zur Bestimmung des anrechenbaren Einkommens im Sinne von
-§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen
-des Vollzugs festzulegenden Datum im Januar 2022 verfügbar sind.
+a) Personen der Jahrgänge 1997 und älter
+Fr. 5'192
+b) Personen der Jahrgänge 1998 - 2004
+Fr. 3'429
+c) Kinder (Jahrgänge 2005 und jünger)
+Fr. 1'204
+2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1997 und älter
+Fr. 4'814
+b) Personen der Jahrgänge 1998 - 2004
+Fr. 3'168
+c) Kinder (Jahrgänge 2005 und jünger)
+Fr. 1'112
+3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von §
+12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem
+von den Steuerbehörden nach den technischen Erfordernissen des
+Vollzugs festzulegenden Datum im Januar 2023 verfügbar sind.
+1
 
 2. Versand Antragsformulare
-1
-Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des
+1 Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des
 Dekrets über den Vollzug des Krankenversicherungsgesetzes die
 folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1996 und älter
-Fr. 32'040
-b) Alleinstehende Jahrgang 1997 bis 2001
-Fr. 20'930
+a) Alleinstehende Jahrgang 1997 und älter
+Fr. 33’950
+b) Alleinstehende Jahrgang 1998 bis 2002
+Fr. 22'190
 c) Verheiratete (gemeinsam besteuert)
-Fr. 64'740
-d) Zuschlag pro Kind Jahrgang 2004 und jünger Fr. 7’540
-e) Zuschlag pro Kind Jahrgang 2002 / 2003
-Fr. 21’600
-2 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1996 und älter
-Fr. 29’590
-b) Alleinstehende Jahrgang 1997 bis 2001
-Fr. 19’130
+Fr. 68'550
+d) Zuschlag pro Kind Jahrgang 2005 und jünger
+Fr. 8'020
+e) Zuschlag pro Kind Jahrgang 2003 / 2004
+Fr. 22'860
+2
+Für die Prämienregion 2 gelten folgende Grenzwerte:
+a) Alleinstehende Jahrgang 1997 und älter
+Fr. 31’430
+b) Alleinstehende Jahrgang 1998 bis 2002
+Fr. 20'450
 c) Verheiratete (gemeinsam besteuert)
-Fr. 59’850
-d) Zuschlag pro Kind Jahrgang 2004 und jünger Fr. 6’930
-e) Zuschlag pro Kind Jahrgang 2002 / 2003
-Fr. 19'800
+Fr. 63'520
+d) Zuschlag pro Kind Jahrgang 2005 und jünger
+Fr. 7'410
+e) Zuschlag pro Kind Jahrgang 2003 / 2004
+Fr. 21'120
 
 Schaffhauser Rechtsbuch 1997
 
@@ -518,10 +520,10 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 3. Fristen
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2022;
-b) ordentliche Frist zur Einreichung der Anträge: 30. April 2022;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2023;
+b) ordentliche Frist zur Einreichung der Anträge: 30. April 2023;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. Juni 2022.
+15. Juni 2023.
 
 Fussnoten:
 
@@ -581,12 +583,12 @@ getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 37) Aufgehoben durch RRB vom 10. Dezember 2013, in Kraft getreten am
 1. Januar 2014 (Amtsblatt 2013, S. 1866).
-38) Fassung gemäss RRB vom 16. November 2021, in Kraft getreten am
-1. Januar 2022 (Amtsblatt 2021, S. 2085).
 39) Aufgehoben durch RRB vom 29. März 2022, in Kraft getreten am
 1. Mai 2022 (Amtsblatt 2021, S. 614).
 40) Fassung gemäss RRB vom 29. März 2022, in Kraft getreten am
 1. Mai 2022 (Amtsblatt 2021, S. 614).
+41) Fassung gemäss RRB vom 8. November 2022, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2022, S. 2010).
 
 Schaffhauser Rechtsbuch 1997
 
