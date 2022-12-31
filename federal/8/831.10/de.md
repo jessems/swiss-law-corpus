@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)"
 short: "AHVG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20220101/de/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20220101-de-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20230101/de/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20230101-de-xml-15.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz <br>über die Alters- und <br>Hinterlassenenversicherung
 
-(AHVG)**[^1]**
+(AHVG)[^1]
 
-vom 20. Dezember 1946 (Stand am 1. Januar 2022)
+vom 20. Dezember 1946 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -85,9 +85,9 @@ Der Versicherung können beitreten:
 
 <sup>3</sup> Versicherte, welche die nötigen Auskünfte nicht erteilen oder ihre Beiträge nicht fristgerecht bezahlen, werden aus der freiwilligen Versicherung ausgeschlossen.
 
-<sup>4</sup> Die Beiträge der erwerbstätigen Versicherten betragen 8,7 Prozent des massgebenden Einkommens. Die Versicherten müssen aber in jedem Fall den Mindestbeitrag von 826 Franken[^25] im Jahr entrichten.[^26]
+<sup>4</sup> Die Beiträge der erwerbstätigen Versicherten betragen 8,7 Prozent des massgebenden Einkommens. Die Versicherten müssen aber in jedem Fall den Mindestbeitrag von 844 Franken[^25] im Jahr entrichten.[^26]
 
-<sup>5</sup> Nichterwerbstätige bezahlen einen Beitrag nach ihren sozialen Verhältnissen. Der Mindestbeitrag liegt bei 826 Franken[^27] pro Jahr. Der Höchstbeitrag entspricht dem 25‑fachen Mindestbeitrag.[^28]
+<sup>5</sup> Nichterwerbstätige bezahlen einen Beitrag nach ihren sozialen Verhältnissen. Der Mindestbeitrag liegt bei 844 Franken[^27] pro Jahr. Der Höchstbeitrag entspricht dem 25‑fachen Mindestbeitrag.[^28]
 
 <sup>6</sup> Der Bundesrat erlässt ergänzende Vorschriften über die freiwillige Versicherung; er bestimmt insbesondere die Frist und die Modalitäten des Beitritts, des Rücktritts und des Ausschlusses. Ferner regelt er die Festsetzung und Erhebung der Beiträge sowie die Gewährung von Leistungen. Er kann die Bestimmungen betreffend die Dauer der Beitragspflicht, die Berechnung der Beiträge sowie den Beitragsbezug den Besonderheiten der freiwilligen Versicherung anpassen.
 
@@ -166,9 +166,9 @@ Der Bundesrat kann für mitarbeitende Familienmitglieder in der Landwirtschaft G
 
 ###### Art. 8[^43] Beiträge von Einkommen aus selbstständiger Erwerbstätigkeit<br>1. Grundsatz
 
-<sup>1</sup> Vom Einkommen aus selbstständiger Erwerbstätigkeit wird ein Beitrag von 8,1 Prozent erhoben. Das Einkommen wird für die Berechnung des Beitrages auf die nächsten 100 Franken abgerundet. Beträgt es weniger als 57 400 Franken[^44], aber mindestens 9600 Franken[^45] im Jahr, so vermindert sich der Beitragssatz nach einer vom Bundesrat aufzustellenden sinkenden Skala bis auf 4,35 Prozent.
+<sup>1</sup> Vom Einkommen aus selbstständiger Erwerbstätigkeit wird ein Beitrag von 8,1 Prozent erhoben. Das Einkommen wird für die Berechnung des Beitrages auf die nächsten 100 Franken abgerundet. Beträgt es weniger als 58 800[^44], aber mindestens 9 800 Franken[^45] im Jahr, so vermindert sich der Beitragssatz nach einer vom Bundesrat aufzustellenden sinkenden Skala bis auf 4,35 Prozent.
 
-<sup>2</sup> Beträgt das Einkommen aus selbstständiger Erwerbstätigkeit 9500 Franken[^46] oder weniger im Jahr, so hat der Versicherte den Mindestbeitrag von 413 Franken[^47] im Jahr zu entrichten, es sei denn, dieser Betrag sei bereits auf seinem massgebenden Lohn entrichtet worden. In diesem Fall kann er verlangen, dass der Beitrag für die selbstständige Erwerbstätigkeit zum untersten Satz der sinkenden Skala erhoben wird.
+<sup>2</sup> Beträgt das Einkommen aus selbstständiger Erwerbstätigkeit 9 700 Franken[^46] oder weniger im Jahr, so hat der Versicherte den Mindestbeitrag von 422 Franken[^47] im Jahr zu entrichten, es sei denn, dieser Betrag sei bereits auf seinem massgebenden Lohn entrichtet worden. In diesem Fall kann er verlangen, dass der Beitrag für die selbstständige Erwerbstätigkeit zum untersten Satz der sinkenden Skala erhoben wird.
 
 ###### Art. 9 2. Begriff und Ermittlung
 
@@ -199,7 +199,7 @@ Der Bundesrat kann die Grenzen der sinkenden Beitragsskala nach Artikel 8 sowie 
 
 ###### Art. 10[^56]
 
-<sup>1</sup> Nichterwerbstätige bezahlen einen Beitrag nach ihren sozialen Verhältnissen. Der Mindestbeitrag beträgt 413 Franken[^57], der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Erwerbstätige, die im Kalenderjahr, gegebenenfalls mit Einschluss des Arbeitgeberbeitrages, weniger als 413 Franken entrichten, gelten als Nichterwerbstätige. Der Bundesrat kann den Grenzbetrag nach den sozialen Verhältnissen des Versicherten erhöhen, wenn dieser nicht dauernd voll erwerbstätig ist.[^58]
+<sup>1</sup> Nichterwerbstätige bezahlen einen Beitrag nach ihren sozialen Verhältnissen. Der Mindestbeitrag beträgt 422 Franken[^57], der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Erwerbstätige, die im Kalenderjahr, gegebenenfalls mit Einschluss des Arbeitgeberbeitrages, weniger als 422 Franken entrichten, gelten als Nichterwerbstätige. Der Bundesrat kann den Grenzbetrag nach den sozialen Verhältnissen des Versicherten erhöhen, wenn dieser nicht dauernd voll erwerbstätig ist.[^58]
 
 <sup>2</sup>
 
@@ -209,7 +209,7 @@ Den Mindestbeitrag bezahlen:
 - b. Nichterwerbstätige, die ein Mindesteinkommen oder andere Leistungen der öffentlichen Sozialhilfe erhalten;
 - c. Nichterwerbstätige, die von Drittpersonen finanziell unterstützt werden.[^59]
 
-<sup>2b</sup> <sup>is</sup> Der Bundesrat kann den Mindestbeitrag für weitere Nichterwerbstätige vorsehen, denen höhere Beiträge nicht zuzumuten sind.[^60]
+<sup>2bis</sup> Der Bundesrat kann den Mindestbeitrag für weitere Nichterwerbstätige vorsehen, denen höhere Beiträge nicht zuzumuten sind.[^60]
 
 <sup>3</sup> Der Bundesrat erlässt nähere Vorschriften über den Kreis der Personen, die als Nichterwerbstätige gelten, und über die Bemessung der Beiträge. Er kann bestimmen, dass vom Erwerbseinkommen bezahlte Beiträge auf Verlangen des Versicherten an die Beiträge angerechnet werden, die dieser als Nichterwerbstätiger schuldet.
 
@@ -615,7 +615,7 @@ Es gelten folgende Bestimmungen:
 
 <sup>4</sup> Der Mindestbetrag wird gewährt, wenn das massgebende durchschnittliche Jahreseinkommen höchstens zwölfmal grösser ist, und der Höchstbetrag, wenn das massgebende durchschnittliche Jahreseinkommen wenigstens zweiundsiebzigmal grösser ist als der Mindestbetrag.
 
-<sup>5</sup> Der Mindestbetrag der vollen Altersrente von 1195 Franken entspricht dem Rentenindex von 217,3 Punkten.[^173]
+<sup>5</sup> Der Mindestbetrag der vollen Altersrente von 1225 Franken entspricht dem Rentenindex von 222,7 Punkten.[^173]
 
 ###### Art. 35[^174] 2. Summe der beiden Renten für Ehepaare
 
@@ -916,7 +916,7 @@ Befugt zur Errichtung von Verbandsausgleichskassen sind ein oder mehrere schweiz
 
 <sup>2</sup> Machen Arbeitnehmerverbände von dem ihnen gemäss Absatz 1 zustehenden Recht Gebrauch, so haben die beteiligten Arbeitgeber- und Arbeitnehmerverbände gemeinsam ein Kassenreglement aufzustellen, in welchem alle für die Kassenführung bedeutsamen Fragen abschliessend geregelt sind.
 
-<sup>3</sup> Für die Beurteilung von Streitigkeiten, die bei der Aufstellung des Kassenreglementes entstehen, ist ein von der Eidgenössischen Kommission für die Alters‑, Hinterlassenen- und Invalidenversicherung[^290] aus ihrer Mitte zu bestellendes Schiedsgericht, in welchem Arbeitgeber und Arbeitnehmer in gleicher Zahl vertreten sein müssen, zuständig. Dieses Schiedsgericht hat in seinem Entscheid alle aus der Kassenführung erwachsenden Rechte und Pflichten zu gleichen Teilen auf die Arbeitgeber- und auf die Arbeitnehmerverbände zu verteilen.[^291] Gegen den Entscheid des <br><br><br><br>Schiedsgerichts kann beim Bundesverwaltungsgericht Beschwerde geführt werden.[^292] Der Bundesrat ordnet das Schiedsverfahren.[^293]
+<sup>3</sup> Für die Beurteilung von Streitigkeiten, die bei der Aufstellung des Kassenreglementes entstehen, ist ein von der Eidgenössischen Kommission für die Alters‑, Hinterlassenen- und Invalidenversicherung[^290] aus ihrer Mitte zu bestellendes Schiedsgericht, in welchem Arbeitgeber und Arbeitnehmer in gleicher Zahl vertreten sein müssen, zuständig. Dieses Schiedsgericht hat in seinem Entscheid alle aus der Kassenführung erwachsenden Rechte und Pflichten zu gleichen Teilen auf die Arbeitgeber- und auf die Arbeitnehmerverbände zu verteilen.[^291] Gegen den Entscheid des Schiedsgerichts kann beim Bundesverwaltungsgericht Beschwerde geführt werden.[^292] Der Bundesrat ordnet das Schiedsverfahren.[^293]
 
 <sup>4</sup> Arbeitnehmerverbände, welche dem Entscheid des Schiedsgerichtes nicht zustimmen, verwirken das Recht auf paritätische Mitwirkung an der Kassenverwaltung; Arbeitgeberverbände, welche dem Entscheid des Schiedsgerichtes nicht zustimmen, verwirken das Recht auf Errichtung einer Verbandsausgleichskasse.
 
@@ -1592,7 +1592,7 @@ Die Übergangsgutschrift darf jedoch höchstens für die Anzahl der Jahre angere
 
 ## e. Aufhebung der Zusatzrente für die Ehefrau in der AHV
 
-<sup>1</sup> Die untere Altersgrenze der Ehefrau für den Anspruch auf die Zusatzrente gemäss dem bisherigen Artikel 22<sup>bis</sup> Absatz 1 wird wie folgt angepasst: Für jedes Kalenderjahr nach Inkrafttreten des neuen Artikels 22<sup>b</sup><sup>is</sup> Absatz 1 wird die bisherige Grenze von 55 Jahren um ein Jahr erhöht.
+<sup>1</sup> Die untere Altersgrenze der Ehefrau für den Anspruch auf die Zusatzrente gemäss dem bisherigen Artikel 22<sup>bis</sup> Absatz 1 wird wie folgt angepasst: Für jedes Kalenderjahr nach Inkrafttreten des neuen Artikels 22<sup>bis</sup> Absatz 1 wird die bisherige Grenze von 55 Jahren um ein Jahr erhöht.
 
 <sup>2</sup> Hat ein Versicherter, der seine Altersrente vorbezieht, Anspruch auf eine Zusatzrente für seine Ehefrau, so ist die Zusatzrente nach Artikel 40 Absatz 3 zu kürzen.
 
@@ -1706,10 +1706,10 @@ Anhang
 [^22]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2677; BBl 1999 4983).
 [^23]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2677; BBl 1999 4983).
 [^24]: Fassung gemäss Ziff. I 3 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-[^25]: Betrag gemäss Art. 2 Abs. 2 der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
-[^26]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
-[^27]: Betrag gemäss Art. 2 Abs. 2 der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
-[^28]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^25]: Betrag gemäss Art. 2 Abs. 2 der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
+[^26]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+[^27]: Betrag gemäss Art. 2 Abs. 2 der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
+[^28]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^29]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^30]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1956, in Kraft seit 1. Jan. 1957 (AS 1957 262; BBl 1956 I 1429).
 [^31]: Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
@@ -1719,16 +1719,16 @@ Anhang
 [^35]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 [^36]: Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
 [^37]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^38]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^38]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^39]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^40]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1956 (AS 1957 262; BBl 1956 I 1429). Aufgehoben durch Anhang Ziff. 6 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, mit Wirkung seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
-[^41]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^41]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^42]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-[^43]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
-[^44]: Betrag gemäss Art. 1 Bst. a der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
-[^45]: Betrag gemäss Art. 1 Bst. b der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
-[^46]: Betrag gemäss Art. 2 Abs. 1 der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
-[^47]: Betrag gemäss Art. 2 Abs. 2 der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
+[^43]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+[^44]: Betrag gemäss Art. 1 Bst. a der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
+[^45]: Betrag gemäss Art. 1 Bst. b der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
+[^46]: Betrag gemäss Art. 2 Abs. 1 der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
+[^47]: Betrag gemäss Art. 2 Abs. 2 der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
 [^48]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 [^49]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^50]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision) (AS 1996 2466; BBl 1990 II 1). Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
@@ -1738,15 +1738,15 @@ Anhang
 [^54]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^55]: Eingefügt durch Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391; BBl 1976 III 1). Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 [^56]: Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^57]: Betrag gemäss Art. 2 Abs. 2 der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
-[^58]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^57]: Betrag gemäss Art. 2 Abs. 2 der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
+[^58]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^59]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 [^60]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 [^61]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^62]: Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
 [^63]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^64]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-[^65]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^65]: Fassung gemäss Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^66]: Fassung gemäss Ziff. I des BG vom 30. Sept. 1953, in Kraft seit 1. Jan. 1954 (AS 1954 211; BBl 1953 II 81).
 [^67]: SR 831.20
 [^68]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 4817; BBl 2002 6845).
@@ -1854,7 +1854,7 @@ Anhang
 [^170]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 2004 4937) angepasst.
 [^171]: Fassung gemäss Ziff. I des BG vom 13. Dez. 1991 (AS 1992 1286; BBl 1991 I 217).
 [^172]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^173]: Betrag und Indexstand gemäss Art. 3 und 4 der V 21 vom 14. Okt. 2020 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2021 (AS 2020 4609).
+[^173]: Betrag und Indexstand gemäss Art. 3 und 4 der V 23 vom 12. Okt. 2022 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2023 (AS 2022 604).
 [^174]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^175]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517). Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^176]: Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
@@ -2085,10 +2085,10 @@ Anhang
 [^401]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1968 (AS 1969 111; BBl 1968 I 602). Fassung gemäss Ziff. II 24 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^402]: Fassung gemäss Ziff. II 24 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
 [^403]: Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2007 über den Übergang zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
-[^404]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
-[^405]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^404]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+[^405]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^406]: AS 2019 2395
-[^407]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^407]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^408]: Fassung gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 (AS 1985 2002; BBl 1981 III 737).
 [^409]: Aufgehoben durch Ziff. I 1 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1986 (AS 1985 2002; BBl 1981 III 737).
 [^410]: SR 830.1
