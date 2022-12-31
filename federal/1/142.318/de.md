@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Verordnung vom 1. April 2020 über Massnahmen im Asylbereich im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Asyl)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-205-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2020-205-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen im Asylbereich im Zusammenhang <br>mit dem Corona
 
 (Covid-19-Verordnung Asyl)[^1]
 
-vom 1. April 2020 (Stand am 1. Januar 2022)
+vom 1. April 2020 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -122,6 +122,8 @@ Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artike
 
 <sup>8</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2022 verlängert.[^16]
 
+<sup>9</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2024 verlängert.[^17]
+
 [^1]: Ausdruck gemäss Ziff. I 1 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
 [^3]: Fassung gemäss Ziff. I 1 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
@@ -138,3 +140,4 @@ Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artike
 [^14]: Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 2. Okt. 2020 (AS 2020 3715).
 [^15]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 381).
 [^16]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 897).
+[^17]: Eingefügt durch Ziff. I der V vom 16. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 830).
