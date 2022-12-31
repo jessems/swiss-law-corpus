@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "930.002"
 title: "Spitalliste für den Kanton Basel-Landschaft"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222433/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33506"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Spitalliste für den Kanton Basel-Landschaft
-Vom 25. Mai 2021 (Stand 1. Januar 2022)
+Vom 25. Mai 2021 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 39 des Bundesgesetzes über die Krankenversicherung vom
 18. März 19941), § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft
@@ -79,6 +79,16 @@ Inhalt geändert
 
 GS 2022.031
 
+13.12.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.103
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.047
@@ -118,11 +128,21 @@ Inhalt geändert
 
 GS 2022.031
 
+Anhang 1
+
+13.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.103
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.047
 
-Anhang 1 zur Spitalliste 2021 des Kantons Basel-Landschaft (Akutsomatik, Rehabilitation und Psychiatrie) per 1. Januar 2022
+Anhang 1 zur Spitalliste 2021 des Kantons Basel-Landschaft (Akutsomatik, Rehabilitation und Psychiatrie) per 1. Januar 2023
 1.
 
 Grundsätze
@@ -806,27 +826,22 @@ Diagnostik)
 Interventionen und Gefässchirurgie intraabdominale Gefässe
 
 Herz
-
-Ohne Eingriffe an der Aorta, ohne Gefässmissbildungen; inklusive die Anlage
-und Revision eines TIPSS (Transjugulärer intrahepatischer portosystemischer
-Stent-Shunt) bei palliativer, onkologischer Indikation
-
 KAR1
 
 Kardiologie (inkl. Schrittmacher)
 
-mengengesteuert
+KAR2
 
-KAR1.1
+Elektrophysiologie und CRT
+
+KAR3
 
 Interventionelle Kardiologie (Koronareingriffe)
 
+Ohne Eingriffe an der Aorta, ohne Gefässmissbildungen; inklusive die Anlage
+und Revision eines TIPSS (Transjugulärer intrahepatischer portosystemischer
+Stent-Shunt) bei palliativer, onkologischer Indikation
 mengengesteuert
-
-KAR1.3
-
-Implantierbarer Cardioverter Defibrillator /
-Biventrikuläre Schrittmacher (CRT)
 
 Nephrologie
 NEP1
@@ -1159,33 +1174,31 @@ Gefässchirurgie Carotis
 GEF3
 ANG3
 RAD1
-Herz
+RAD2
 
 Interventionen Carotis und extrakranielle Gefässe
 Interventionelle Radiologie (bei Gefässen nur
 Diagnostik)
+Komplexe interventionelle Radiologie
 
+Herz
 KAR1
 
 Kardiologie (inkl. Schrittmacher)
 
-KAR1.1.1
+KAR2
 
-Interventionelle Kardiologie (Spezialeingriffe)
+Elektrophysiologie und CRT
 
-KAR1.2
+KAR3.1
 
-Elektrophysiologie (Ablationen)
-
-KAR1.3
-
-Implantierbarer Cardioverter Defibrillator /
-Biventrikuläre Schrittmacher (CRT)
+Interventionelle Kardiologie (strukturelle Eingriffe)
 
 Eingeschränkt auf die Vor- und Nachsorge, ohne Eingriffe
 
 Seite 10/29
 
+KAR3.1.1
 Nephrologie
 NEP1
 Urologie
@@ -1197,6 +1210,10 @@ URO1.1.4
 URO1.1.7
 URO1.1.8
 Pneumologie
+
+Komplexe interventionelle Kardiologie (strukturelle Eingriffe)
+
+Eingeschränkt auf die Vor- und Nachsorge, ohne Eingriffe
 
 Nephrologie (akute Nierenversagen wie auch
 chronisch terminales Nierenversagen)
@@ -1293,6 +1310,10 @@ BEW8.1
 
 Spezialisierte Wirbelsäulenchirurgie
 
+BEW8.1.1
+
+Komplexe Wirbelsäulenchirurgie
+
 BEW9
 
 Knochentumore
@@ -1310,11 +1331,11 @@ RHE1
 
 Rheumatologie
 
+Seite 11/29
+
 RHE2
 
 Interdisziplinäre Rheumatologie
-
-Seite 11/29
 
 Gynäkologie
 GYN1
@@ -1429,15 +1450,19 @@ Spezialangebote
 
 Schwere Essstörungen
 
-Spezialangebote
-
-Elektro-Krampf-Therapie (EKT)
-
 Ab BMI 14.5
 
 Seite 12/29
 
 Spezialangebote
+
+Elektro-Krampf-Therapie (EKT)
+
+Spezialangebote
+
+Krisenintervention psychiatrischer Störungen
+bei Intelligenzminderung
+
 Psychische und
 Verhaltensstörungen infolge Abhängigkeiten
 Psychische und
@@ -1445,8 +1470,6 @@ Verhaltensstörungen infolge Abhängigkeiten
 Psychische und
 Verhaltensstörungen infolge Abhängigkeiten
 
-Krisenintervention psychiatrischer Störungen
-bei Intelligenzminderung
 Grundversorgung (vor allem Entzug, Krisenintervention)
 
 Entwöhnungstherapie
@@ -1516,21 +1539,17 @@ Wundpatienten
 
 HNO1
 HNO1.1
-HNO1.1.1
 
 Hals-Nasen-Ohren (HNO-Chirurgie)
 Hals- und Gesichtschirurgie
-Komplexe Halseingriffe (Interdisziplinäre Tumorchirurgie)
-Erweiterte Nasenchirurgie mit Nebenhöhlen
 
-HNO1.2
-
-mengengesteuert
 mengengesteuert
 mengengesteuert
 
 Seite 13/29
 
+HNO1.1.1
+HNO1.2
 HNO1.2.1
 HNO1.3
 HNO1.3.1
@@ -1543,6 +1562,8 @@ NCH1.1
 NCH1.1.1
 NCH1.1.1.1
 
+Komplexe Halseingriffe (Interdisziplinäre Tumorchirurgie)
+Erweiterte Nasenchirurgie mit Nebenhöhlen
 Erweiterte Nasenchirurgie, Nebenhöhlen mit
 Duraeröffnung (interdisziplinäre Schädelbasischirurgie)
 Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie, Osikuloplastik inkl. Stapesoperationen)
@@ -1591,6 +1612,8 @@ Zerebrovaskuläre Störungen
 NEU2.1
 NEU3
 NEU3.1
+
+mengengesteuert
 
 IVHSM Erwachsene und Kinder
 
@@ -1672,6 +1695,8 @@ END1
 
 Endokrinologie
 
+Seite 14/29
+
 Gastroenterologie
 GAE1
 
@@ -1682,8 +1707,6 @@ GAE1.1
 Spezialisierte Gastroenterologie
 
 mengengesteuert
-
-Seite 14/29
 
 Viszeralchirurgie
 VIS1
@@ -1759,24 +1782,28 @@ Gefässchirurgie Carotis
 
 GEF3
 ANG3
-RAD1
-Herz
+
+RAD2
 
 Interventionen Carotis und extrakranielle Gefässe
 Interventionelle Radiologie (bei Gefässen nur
 Diagnostik)
+Komplexe interventionelle Radiologie
 
+Herz
 HER1
 
 Einfache Herzchirurgie
 
+RAD1
+
 HER1.1
+HER1.1.1
+HER1.1.3
 
 Herzchirurgie und Gefässeingriffe mit Herzlungenmaschine (ohne Koronarchirurgie)
 Koronarchirurgie (CABG)
 
-HER1.1.1
-HER1.1.3
 HER1.1.4
 
 Chirurgie und Interventionen an der thorakalen
@@ -1791,45 +1818,38 @@ KAR1
 
 Kardiologie (inkl. Schrittmacher)
 
-mengengesteuert
+KAR2
 
-KAR1.1
+Elektrophysiologie und CRT
+
+KAR3
 
 Interventionelle Kardiologie (Koronareingriffe)
 
-mengengesteuert
+KAR3.1
 
-KAR1.1.1
+Interventionelle Kardiologie (strukturelle Eingriffe)
+Komplexe interventionelle Kardiologie (strukturelle Eingriffe)
 
-Interventionelle Kardiologie (Spezialeingriffe)
-
-KAR1.2
-
-Elektrophysiologie (Ablationen)
-
-KAR1.3
-
-Implantierbarer Cardioverter Defibrillator /
-Biventrikuläre Schrittmacher (CRT)
-
-Nephrologie
-NEP1
-Urologie
-URO1
-URO1.1
-
-Nephrologie (akute Nierenversagen wie auch
-chronisch terminales Nierenversagen)
-Urologie ohne Schwerpunktstitel „Operative
-Urologie“
-Urologie mit Schwerpunktstitel „Operative Urologie“
+KAR3.1.1
 
 mengengesteuert
 
 Seite 15/29
 
+Nephrologie
+NEP1
+Urologie
+URO1
+
+Nephrologie (akute Nierenversagen wie auch
+chronisch terminales Nierenversagen)
+
 URO1.1.1
 
+Urologie ohne Schwerpunktstitel „Operative
+Urologie“
+Urologie mit Schwerpunktstitel „Operative Urologie“
 Radikale Prostatektomie
 
 URO1.1.2
@@ -1841,10 +1861,14 @@ URO1.1.3
 Komplexe Chirurgie der Niere (Tumornephrektomie und Nierenteilsektion)
 Isolierte Adrenalektomie
 
+URO1.1
+
 URO1.1.4
 URO1.1.7
 URO1.1.8
 Pneumologie
+
+mengengesteuert
 
 Implantation eines künstlichen Harnblasensphinkters
 Perkutane Nephrostomie mit Desintegration
@@ -1901,14 +1925,6 @@ BEW4
 
 Arthroskopie der Schulter und des Ellbogens
 
-BEW5
-
-Arthroskopie des Knies
-
-BEW6
-
-Rekonstruktion obere Extremität
-
 IVHSM bei Erwachsenen. Bei älteren
 Kindern kann eine Nieren-Lebendspende durchgeführt werden mit Zustimmung vom Inselspital Bern
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
@@ -1921,14 +1937,16 @@ mengengesteuert
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
 of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
-Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
-of Anesthesiologists)-Risikoklassifikation
-von ≥ 3
-Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
-of Anesthesiologists)-Risikoklassifikation
-von ≥ 3
 
 Seite 16/29
+
+BEW5
+
+Arthroskopie des Knies
+
+BEW6
+
+Rekonstruktion obere Extremität
 
 BEW7
 
@@ -1958,6 +1976,10 @@ BEW8.1
 
 Spezialisierte Wirbelsäulenchirurgie
 
+BEW8.1.1
+
+Komplexe Wirbelsäulenchirurgie
+
 BEW9
 
 Knochentumore
@@ -1970,6 +1992,12 @@ BEW11
 
 Replantationen
 
+Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
+of Anesthesiologists)-Risikoklassifikation
+von ≥ 3
+Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
+of Anesthesiologists)-Risikoklassifikation
+von ≥ 3
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
 of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
@@ -2016,17 +2044,26 @@ Eingriffe im Zusammenhang mit Transsexualität
 
 Geburtshilfe
 GEB1
+
+Grundversorgung Geburtshilfe (ab 34. SSW
+und >= 2000g)
+
+Seite 17/29
+
 GEB1.1
+
+Geburtshilfe (ab 32. SSW und >= 1250g)
+
 GEB1.1.1
+
+Gynäkologie und Geburtshilfe inkl. Schwerpunkte - Geburtshilfe und feto-maternale Medizin
+
 Neugeborene
 NEO1
 NEO1.1
 NEO1.1.1
+(Radio-) Onkologie
 
-Grundversorgung Geburtshilfe (ab 34. SSW
-und >= 2000g)
-Geburtshilfe (ab 32. SSW und >= 1250g)
-Gynäkologie und Geburtshilfe inkl. Schwerpunkte - Geburtshilfe und feto-maternale Medizin
 Grundversorgung Neugeborene (ab GA 34 0/7
 SSW und GG 2000g)
 Neonatologie (ab GA 32 0/7 SSW und GG
@@ -2034,9 +2071,6 @@ Neonatologie (ab GA 32 0/7 SSW und GG
 Spezialisierte Neonatologie (ab GA 28 0/7 SSW
 und GG 1000g)
 
-Seite 17/29
-
-(Radio-) Onkologie
 ONK1
 
 Onkologie
@@ -2162,6 +2196,8 @@ Wechseloperationen Knieprothese
 
 mengengesteuert
 
+Seite 18/29
+
 17. ZURZACH Care Rehaklinik Basel – Standort St. Claraspital, 4058 Basel
 Rehabilitation
 Leistungsbereich
@@ -2169,8 +2205,6 @@ Leistungsbereich
 Bemerkungen
 
 Internistisch-onkologische Rehabilitation
-
-Seite 18/29
 
 18. Ergolz-Klinik, 4410 Liestal
 Kürzel
@@ -2254,6 +2288,8 @@ NEOG
 Grundversorgung Neugeborene Geburtshaus
 (ab 37 SSW und GG 2000g)
 
+Seite 19/29
+
 21. Geburtshaus Tagmond, 4133 Pratteln
 Kürzel
 
@@ -2271,8 +2307,6 @@ NEOG
 
 Grundversorgung Neugeborene Geburtshaus
 (ab 37 SSW und GG 2000g)
-
-Seite 19/29
 
 22. Hirslanden Klinik Birshof, 4142 Münchenstein
 Kürzel
@@ -2400,6 +2434,8 @@ DER2
 
 Wundpatienten
 
+Seite 20/29
+
 Hals-Nasen-Ohren
 HNO1
 
@@ -2428,8 +2464,6 @@ Schild- und Nebenschilddrüsenchirurgie
 KIE1
 
 Kieferchirurgie
-
-Seite 20/29
 
 Neurologie
 NEU1
@@ -2540,23 +2574,23 @@ ANG1
 
 Interventionen periphere Gefässe (arteriell)
 
+IVHSM
+Provisorischer Leistungsauftrag bis zum
+Entscheid des IVHSM-Beschlussorgans
+IVHSM
+Provisorischer Leistungsauftrag bis zum
+Entscheid des IVHSM-Beschlussorgans
+
+Seite 21/29
+
 GEFA
-
-Interventionen und Gefässchirurgie intraabdominale Gefässe
-Gefässchirurgie Carotis
-
 GEF3
 ANG3
 RAD1
 Herz
 
-IVHSM
-Provisorischer Leistungsauftrag bis zum
-Entscheid des IVHSM-Beschlussorgans
-IVHSM
-Provisorischer Leistungsauftrag bis zum
-Entscheid des IVHSM-Beschlussorgans
-
+Interventionen und Gefässchirurgie intraabdominale Gefässe
+Gefässchirurgie Carotis
 Interventionen Carotis und extrakranielle Gefässe
 Interventionelle Radiologie (bei Gefässen nur
 Diagnostik)
@@ -2565,24 +2599,21 @@ KAR1
 
 Kardiologie (inkl. Schrittmacher)
 
-mengengesteuert
+KAR2
 
-KAR1.1
+Elektrophysiologie und CRT
+
+KAR3
 
 Interventionelle Kardiologie (Koronareingriffe)
 
 mengengesteuert
 
-Seite 21/29
-
-KAR1.3
 Nephrologie
 NEP1
 Urologie
 URO1
 
-Implantierbarer Cardioverter Defibrillator /
-Biventrikuläre Schrittmacher (CRT)
 Nephrologie (akute Nierenversagen wie auch
 chronisch terminales Nierenversagen)
 
@@ -2654,6 +2685,21 @@ BEW2
 
 Orthopädie
 
+Befristet und mengengesteuert bis
+31.12.22
+Ab 1.1.23 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
+Tumororthopädie und/oder Patientinnen
+und Patienten mit einer ASA (American
+Society of Anesthesiologists)-Risikoklassifikation von ≥ 3
+Befristet und mengengesteuert bis
+31.12.22
+Ab 1.1.23 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
+Tumororthopädie und/oder Patientinnen
+und Patienten mit einer ASA (American
+Society of Anesthesiologists)-Risikoklassifikation von ≥ 3
+
+Seite 22/29
+
 BEW3
 
 Handchirurgie
@@ -2661,27 +2707,6 @@ Handchirurgie
 BEW4
 
 Arthroskopie der Schulter und des Ellbogens
-
-Befristet und mengengesteuert bis
-31.12.22
-Ab 1.1.23 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
-Tumororthopädie und/oder Patientinnen
-und Patienten mit einer ASA (American
-Society of Anesthesiologists)-Risikoklassifikation von ≥ 3
-Befristet und mengengesteuert bis
-31.12.22
-Ab 1.1.23 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
-Tumororthopädie und/oder Patientinnen
-und Patienten mit einer ASA (American
-Society of Anesthesiologists)-Risikoklassifikation von ≥ 3
-Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
-of Anesthesiologists)-Risikoklassifikation
-von ≥ 3
-Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
-of Anesthesiologists)-Risikoklassifikation
-von ≥ 3
-
-Seite 22/29
 
 BEW5
 
@@ -2715,19 +2740,12 @@ BEW8
 
 Wirbelsäulenchirurgie
 
-BEW8.1
-
-Spezialisierte Wirbelsäulenchirurgie
-
-Rheumatologie
-RHE1
-
-Rheumatologie
-
-RHE2
-
-Interdisziplinäre Rheumatologie
-
+Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
+of Anesthesiologists)-Risikoklassifikation
+von ≥ 3
+Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
+of Anesthesiologists)-Risikoklassifikation
+von ≥ 3
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
 of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
@@ -2755,10 +2773,28 @@ von ≥ 3
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
 of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
+
+Seite 23/29
+
+BEW8.1
+
+Spezialisierte Wirbelsäulenchirurgie
+
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
 of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
+
+RHE1
+
+Rheumatologie
+
 mengengesteuert
+
+RHE2
+
+Interdisziplinäre Rheumatologie
+
+Rheumatologie
 
 Gynäkologie
 GYN1
@@ -2772,8 +2808,6 @@ Gynäkologische Tumoren
 GYN2
 
 Maligne Neoplasien der Mamma
-
-Seite 23/29
 
 Geburtshilfe
 GEB1
@@ -2873,12 +2907,14 @@ NEU1
 
 Neurologie
 
+Seite 24/29
+
 NEU2
+NEU3
 
 Sekundäre Bösartige Neubildung des Nervensystems
 Zerebrovaskuläre Störungen
 
-NEU3
 Endokrinologie
 END1
 
@@ -2903,8 +2939,6 @@ Viszeralchirurgie
 VIS1.4
 
 Bariatrische Chirurgie
-
-Seite 24/29
 
 Hämatologie
 HAE2
@@ -3038,6 +3072,8 @@ ONK1
 
 Onkologie
 
+Seite 25/29
+
 RAO1
 
 Radio-Onkologie
@@ -3057,9 +3093,6 @@ Rehabilitation
 Muskuloskelettale Rehabilitation, inkl. Frührehabilitation von orthopädischen Patienten
 Neurologische Rehabilitation, inkl. Frührehabilitation
 Internistisch-onkologische Rehabilitation
-
-Seite 25/29
-
 Geriatrische Rehabilitation
 Psychosomatisch-sozialmedizinische Rehabilitation
 Allgemeine pädiatrische Rehabilitation (Kinder und Jugendliche)
@@ -3123,12 +3156,15 @@ Spezialangebote
 Spezialangebote
 Psychische und
 Verhaltensstörungen infolge Abhängigkeiten
-Psychische und
-Verhaltensstörungen infolge Abhängigkeiten
 
 Stationäre Psychotherapie inkl. somato-psychischer Behandlungen
 Schwere Essstörungen
 Grundversorgung (vor allem Entzug, Krisenintervention)
+
+Seite 26/29
+
+Psychische und
+Verhaltensstörungen infolge Abhängigkeiten
 
 Entwöhnungstherapie
 
@@ -3137,11 +3173,11 @@ Kürzel
 
 Leistungsgruppe
 
+Bemerkungen
+
 BPE
 
 Basispaket elektiv Chirurgie und Innere Medizin mengengesteuert
-
-Bemerkungen
 
 Bewegungsapparat chirurgisch
 BEW1
@@ -3159,8 +3195,6 @@ mengengesteuert
 BEW4
 
 Arthroskopie der Schulter und des Ellbogens
-
-Seite 26/29
 
 BEW5
 
@@ -3235,15 +3269,17 @@ Verhaltenssüchte
 
 Allgemeine KinderGrundversorgung
 psychiatrie
-Allgemeine Jugendpsychiatrie
-Kinder und Jugendliche Spezialangebote
-Kinder und Jugendliche Spezialangebote
-Kinder und Jugendliche Spezialangebote
+Allgemeine JuGrundversorgung
+gendpsychiatrie
+Kinder und Jugendliche Spezial- Schwere Essstörungen
+angebote
 
-Grundversorgung
-Schwere Essstörungen
-Suchtbehandlungen
-Behandlung psychiatrischer Störungen bei kognitiver oder körperlicher Behinderung
+Seite 27/29
+
+Kinder und Jugendliche Spezial- Suchtbehandlungen
+angebote
+Kinder und JuBehandlung psychiatrischer Störungen bei koggendliche Spezialnitiver oder körperlicher Behinderung
+angebote
 
 29. VISTA Klinik, 4102 Binningen
 Kürzel
@@ -3263,15 +3299,11 @@ Strabologie
 
 AUG1.2
 AUG1.3
-
-Orbita, Lider, Tränenwege
-Spezialisierte Vordersegmentchirurgie
-
-Seite 27/29
-
 AUG1.4
 AUG1.5
 
+Orbita, Lider, Tränenwege
+Spezialisierte Vordersegmentchirurgie
 Katarakt
 Glaskörper/Netzhautprobleme
 
@@ -3317,6 +3349,8 @@ Bemerkungen
 Kardiovaskuläre Rehabilitation
 Pulmonale Rehabilitation
 
+Seite 28/29
+
 34. Reha Rheinfelden, 4310 Rheinfelden
 Rehabilitation
 Leistungsbereich
@@ -3333,8 +3367,6 @@ Leistungsbereich
 Bemerkungen
 
 Muskuloskelettale Rehabilitation
-
-Seite 28/29
 
 36. Solothurner Spitäler – Spital Dornach, 4143 Dornach
 Kürzel
