@@ -3,23 +3,22 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206631/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf"
 ---
 
 172.311
 Quellensteuerverordnung (KQStV) 1
-
 (Vom 24. November 2020)
-
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 122 Abs. 2, 125 Abs. 1, 132 Abs. 3, 160, 187 Abs. 1, 188, 199
 Abs. 3, 200 Abs. 2 und 231 des Steuergesetzes vom 9. Februar 2000 (StG)2
 sowie Art. 139 Abs. 2 des Bundesgesetzes über die direkte Bundessteuer vom
 14. Dezember 1990 (DBG)3,
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -54,7 +53,8 @@ f) Tarif H für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebe
 und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen
 Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur
 Hauptsache bestreiten;
-SRSZ 1.2.2021
+
+SRSZ 1.2.2023
 
 1
 
@@ -122,8 +122,7 @@ b) eine falsche Tarifanwendung.
 2 Mit der Neuberechnung der Quellensteuer können keine zusätzlichen Abzüge
 geltend gemacht werden.
 3 Der Antrag für eine Neuberechnung der Quellensteuer ist bis zum 31. März des
-auf die Fälligkeit der steuerbaren Leistung folgenden Steuerjahres bei der
-kantonalen Steuerverwaltung zu stellen.
+auf die Fälligkeit der steuerbaren Leistung folgenden Steuerjahres bei der kantonalen Steuerverwaltung zu stellen.
 §7
 
 b) Entscheid
@@ -132,7 +131,8 @@ b) Entscheid
 
 rechnung der Quellensteuer eine nachträgliche ordentliche Veranlagung durchgeführt wird. Sie kann auch von Amtes wegen eine Neuberechnung durchführen.
 2 Allfällige Differenzen zum bisherigen Quellensteuerbetrag werden nicht verzinst.
-II. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton
+
+II. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton
 §8
 
 Nachträgliche ordentliche Veranlagung von Amtes wegen
@@ -155,7 +155,7 @@ b) Dauer
 Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten, unabhängig davon, ob das Bruttoeinkommen vorübergehend
 oder dauernd unter den Mindestbetrag von 120 000 Franken fällt, Ehepaare sich
 scheiden lassen oder sich tatsächlich oder rechtlich trennen.
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 3
 
@@ -168,7 +168,7 @@ Nachträgliche ordentliche Veranlagung auf Antrag
 
 zum 31. März des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um
 Durchführung einer nachträglichen ordentlichen Veranlagung einreichen.
-2 Bei Fristversäumnis gilt das Antragrecht als verwirkt. Ein gestellter Antrag kann
+2 Bei Fristversäumnis gilt das Antragsrecht als verwirkt. Ein gestellter Antrag kann
 nicht zurückgezogen werden.
 3 Bei Scheidung sowie tatsächlicher oder rechtlicher Trennung werden Ehepaare,
 die auf Antrag nachträglich ordentlich veranlagt wurden, bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
@@ -209,7 +209,7 @@ der Quelle abgezogene Steuern sind anzurechnen.
 4
 
 172.311
-III. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt sowie
+III. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt sowie
 juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz
 § 14
 
@@ -235,14 +235,15 @@ Verdacht ergibt, dass stossende Verhältnisse zugunsten oder zuungunsten der
 steuerpflichtigen Person vorliegen.
 2 Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes
 wegen gilt § 139 StG über die Veranlagungsverjährung.
-§ 16
+§ 16 8
 
 Künstler, Sportler und Referenten
 
 1 Als Tageseinkünfte von im Ausland wohnhaften Künstlern, Sportlern und Refe-
 
 renten gelten die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen und alle vom Veranstalter übernommenen Spesen,
-Kosten und Quellensteuern, geteilt durch die Anzahl der Auftritts- und Probetage.
+Kosten und Quellensteuern nach Abzug der Gewinnungskosten, geteilt durch die
+Anzahl Auftritts- und Probetage.
 2 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu
 ermitteln, wird für dessen Bestimmung das durchschnittliche Tageseinkommen
 pro Kopf berechnet.
@@ -255,7 +256,7 @@ Bezugsgrenze
 den für die direkte Bundessteuer festgelegten Grenzbetrag nicht erreichen.
 2 Für Kapitalleistungen aus Vorsorge beträgt der Grenzbetrag 2000 Franken.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 5
 
@@ -299,9 +300,9 @@ zurückzubehalten.
 
 b) Meldepflichten des Arbeitgebers und Arbeitnehmers
 
-1 Der Arbeitgeber meldet die Beschäftigung von Personen, die nach §§ 87 oder
-
-94 StG quellensteuerpflichtig sind, innert acht Tagen ab Stellenantritt der kantonalen Steuerverwaltung auf dem hierfür vorgesehenen Formular.
+1 Der Arbeitgeber meldet die Beschäftigung von Personen, die nach §§ 87 oder 94
+StG quellensteuerpflichtig sind, innert acht Tagen ab Stellenantritt der kantonalen
+Steuerverwaltung auf dem hierfür vorgesehenen Formular.
 2 Übermittelt der Arbeitgeber die Quellensteuerabrechnung elektronisch, so kann
 er diese Meldung mittels monatlicher Abrechnung vornehmen.
 3 Der Arbeitnehmer meldet dem Arbeitgeber unverzüglich Änderungen von Sachverhalten, die für die Erhebung der Quellensteuer massgebend sind. Der Arbeitgeber leitet die Änderungen innerhalb der Fristen nach Abs. 1 und 2 der kantonalen Steuerverwaltung weiter.
@@ -309,9 +310,9 @@ er diese Meldung mittels monatlicher Abrechnung vornehmen.
 6
 
 172.311
-§ 23
+§ 23 9
 
-c) Quellensteuerabzug bei Vorsorgeleistungen
+c) Quellensteuerabzug bei Doppelbesteuerungsabkommen
 
 1 Kapitalleistungen an Empfänger mit Wohnsitz im Ausland gemäss § 98 StG sind
 
@@ -353,7 +354,7 @@ Abrechnungsperiode gemäss § 24 der kantonalen Steuerverwaltung eine Abrechnung
 2 Nach Rechnungsstellung durch die kantonale Steuerverwaltung ist der Steuerbetrag innert 30 Tagen zu bezahlen.
 3 Die kantonale Steuerverwaltung kann von Abs. 1 und 2 abweichende Vereinbarungen treffen.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 7
 
@@ -387,7 +388,7 @@ zurück, soweit diese Personen betrifft, die in einem anderen Kanton quellensteu
 
 Vollstreckung und Steuersicherung
 
-Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 20008 über
+Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 200010 über
 das Vollstreckungsverfahren und die Steuersicherung gelten sinngemäss.
 § 30
 
@@ -420,6 +421,7 @@ auszugleichen sind. Die Bussen verbleiben dem Kanton.
 2 Die kantonale Steuerverwaltung erstellt auf Ende Jahr eine Abrechnung und
 überweist den berechtigten Gemeinwesen ihre Anteile.
 3 Die Gemeinwesen erhalten von den bis Mitte Jahr eingegangenen Quellensteuern angemessene Akontozahlungen.
+
 V. Schlussbestimmungen
 § 32
 
@@ -432,27 +434,31 @@ Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Quellensteuerverordnung vom
-13. Februar 20019 aufgehoben.
+13. Februar 200111 aufgehoben.
 § 34
 
 Veröffentlichung, Inkrafttreten
 
-1 Diese Verordnung tritt am 1. Januar 2021 in Kraft.10
+1 Diese Verordnung tritt am 1. Januar 2021 in Kraft.12
 2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
 
 lung aufgenommen.
 
-1 GS 26-33.
+1 GS 26-33 mit Änderungen vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungs­
+bestimmungen zum Steuergesetz, GS 26-100f).
 2 SRSZ 172.200.
 3 SR 642.11.
 4 SR 822.41.
 5 SR 642.118.3.
 6 SR 0.672.913.62.
 7 SR 823.11.
-8 SRSZ 172.212.
-9 GS 20-56.
-10 Abl 2020 3005.
+8 Abs. 1 in der Fassung vom 20. Dezember 2022.
+9 Überschrift in der Fassung vom 20. Dezember 2022.
+10 SRSZ 172.212.
+11 GS 20-56.
+12 Abl 2020 3005; Änderungen vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) in
+Kraft getreten.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 9
