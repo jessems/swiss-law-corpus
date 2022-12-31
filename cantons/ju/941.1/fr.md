@@ -1,184 +1,194 @@
 ---
 jurisdiction: "JU"
 number: "941.1"
-title: "Ordonnance portant exécution de la loi fédérale sur la métrologie"
+title: "Ordonnance portant exécution de la législation fédérale sur la métrologie"
 lang: "fr"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/45715/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8535"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-941.1
+Ordonnance portant exécution de la législation fédérale sur la métrologie
 
-Ordonnance
-portant exécution de la loi fédérale sur la métrologie1)
-du 6 décembre 1978
+du 29 novembre 2022
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu les articles 13, 14, 15 et 24 de la loi fédérale du 9 juin 1977 sur la
-métrologie2),
-vu l'ordonnance fédérale du 12 mars 1973 définissant la compétence et
-les tâches des autorités cantonales en matière de poids et mesures 3),
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
+Le Gouvernement de la République et Canton du Jura,
+
+vu l’article 17 de la loi fédérale du 17 juin 2011 sur la métrologie[^1],
+
+vu l’article 34, alinéa 1, de l’ordonnance fédérale du 5 septembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages[^2],
+
+vu l’article 2 de l’ordonnance fédérale du 7 décembre 2012 sur les compétences en matière de métrologie[^3],
+
+vu l’article 6, alinéa 3, de l’ordonnance fédérale du 23 novembre 2005 sur les émoluments de vérification et de contrôle en métrologie[^4],
+
+vu l’article 22 de l’ordonnance fédérale du 11 décembre 1978 sur l’indication des prix[^5],
+
+vu l’article 90, alinéa 2, de la Constitution cantonale[^6],
+
 arrête :
 
-Article premier La surveillance du service des poids et mesures est
-exercée dans le Canton par le Département de l'Economie publique
-(dénommé ci-après : "Département"), sous les ordres du Gouvernement.
-Art. 2 Le Département dispose d'un inspecteur des poids et mesures
-préposé au service pour l'ensemble du Canton.
-Art. 3 L'inspecteur est chargé de la partie technique et de la surveillance
-générale du service. Il est responsable envers l'administration de la
-conservation et de l'entretien des appareils, instruments, mesures, poids,
-balances et autres ustensiles qui lui ont été remis selon inventaire.
-Art. 4 1 L'inspecteur vérifie et étalonne les mesures de longueur, les
-mesures de capacité pour matières sèches et pour liquides, les poids et
-les balances au moyen des étalons et en se conformant strictement aux
-dispositions de l'ordonnance fédérale du 12 janvier 1912 concernant les
-mesures de longueur et de capacité, les poids et les balances en usage
-dans le commerce4), ainsi qu'à toutes les règles édictées en la matière. Il
-doit en outre constamment s'assurer si les mesures, poids et balances
-employés dans le commerce et assujettis au contrôle sont en bon état et
-ont été dûment étalonnés.
-2 L'inspecteur est garant envers l'administration de la conservation et de
+###### Article premier Champ d’application
 
-l'entretien des étalons et autres instruments qui lui ont été remis selon
-inventaire, ainsi que du bon ordre qui doit régner dans le bureau.
+<sup>1</sup> La présente ordonnance édicte les règles d’exécution de la législation fédérale sur la métrologie.
 
-1
+<sup>2</sup> Elle édicte également les règles d’exécution en matière d’indication des prix selon l’ordonnance fédérale sur l’indication des prix[^5] dans les commerces et entreprises offrant des marchandises en vrac et préemballées ou utilisant un instrument de mesure au sens de la loi fédérale sur la métrologie[^1].
 
-941.1
+###### Art. 2 Terminologie
 
-Art. 5 1 Pour la vérification et l'étalonnage des mesures, poids, balances
-et instruments de mesurage présentés, l'inspecteur perçoit les
-émoluments et indemnités fixés dans l'ordonnance fédérale du 13
-décembre 1971 concernant les taxes et indemnités dues pour la
-vérification des poids et mesures5).
-2
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Demeurent réservées les dispositions particulières relatives aux
-balances d'inclinaison, aux ponts à bascule publics et aux appareils de
-mesure pour les liquides.
-Art. 6 Les poids dont l'étalonnage est devenu illisible seront étalonnés à
-nouveau, et on percevra l'émolument tarifaire.
-Art. 7 L'inspecteur procède, conformément aux dispositions de la
-législation fédérale en la matière, au mesurage et à l'étalonnage des
-tonneaux, gerles, brantes et vases en bois sans bec d'écoulement en
-métal d'une contenance de cinq litres et plus.
-Art. 8 1 L'inspecteur peut aussi être chargé par les autorités et les
-particuliers, moyennant un émolument prévu à l'article 9 ci-après et fixé
-dans la législation sur les émoluments, des travaux suivants :
-a) de déterminer le contenu d'un vase dans une liquidation ou un
-inventaire;
-b) de déterminer un manque pour faire preuve contre un expéditeur, un
-voiturier, une administration de chemin de fer ou autre entreprise de
-transport;
-c) de vérifier, dans le cas de contestation ou de saisie, le nombre de
-bouteilles et cruchons en chantier ou contenus dans des caisses ou
-paniers fermés.
-2
+###### Art. 3 Autorité de surveillance
 
-Dans tous les cas, l'inspecteur se fera préalablement présenter les
-pièces justificatives voulues et s'assurera que les objets dont on lui
-demande de déterminer le contenu ou le nombre sont bien ceux qui
-figurent sur ces pièces.
-3 Si les boissons sont en tonneaux, l'inspecteur mesurera le contenu en
+Le département auquel est rattaché le Service de l’économie et de l’emploi (ci-après : "le Département") est l’autorité cantonale de surveillance en matière d’exécution de la législation fédérale sur la métrologie.
 
-vidant le tonneau; s'il s'agit de boissons en bouteilles ou cruchons
-renfermés dans des caisses ou des paniers, il commencera par s'assurer
-que ceux-ci n'ont pas encore été ouverts.
-4 Dans le bulletin qu'il délivrera, daté et signé, l'inspecteur mentionnera
+###### Art. 4 Exécution
 
-tous ces faits ainsi que la nature de la boisson. Il inscrira dans son
-registre toutes les mesures qu'il effectue.
+<sup>1</sup> L’exécution de la législation fédérale sur la métrologie est confiée à un office de vérification.
 
-2
+<sup>2</sup> L’office de vérification procède aux contrôles et notifie les restrictions d’utilisation et les demandes de rétablissement de la conformité, selon une procédure simplifiée.
 
-941.1
+<sup>3</sup> La personne contrôlée peut exiger par écrit qu’une décision soit rendue.
 
-Art. 9 1 L'inspecteur perçoit pour le mesurage et l'étalonnage des
-tonneaux et des vases en bois les émoluments fixés dans l'ordonnance
-fédérale du 13 décembre 1971 concernant les taxes et indemnités dues
-pour la vérification des poids et mesures5). Les clous d'étalonnage
-peuvent être comptés à un centime la pièce. Le tarif du jaugeage de
-boissons conformément à l'article 8 ci-dessus est fixé dans la législation
-sur les émoluments.
-2
+<sup>4</sup> Lorsque l’exécution nécessite la prise d’une décision ou la dénonciation d’une infraction aux autorités de poursuite pénale, le Service de l’économie et de l’emploi est compétent.
 
-Si l'inspecteur doit se rendre, pour exercer son ministère, à trois
-kilomètres ou plus de son domicile, il a droit à une indemnité de
-déplacement de 50 centimes par kilomètre aller et retour, y compris les
-frais du transport des instruments nécessaires à ses opérations et ceux
-des aides dont il peut avoir besoin.
-3
+###### Art. 5 Office de vérification
 
-La délivrance des bulletins de jauge et des comptes détaillés est
-comprise dans l'émolument perçu selon les taux fixés dans la législation
-sur les émoluments.
-Art. 10 1 Indépendamment de l'inspecteur des poids et mesures, le
-Service des arts et métiers et du travail et les autorités de police sont
-aussi tenus de veiller et de faire veiller par les agents de la police de
-l'Etat et des communes à ce que dans tous les locaux de vente, dans les
-auberges, dans les moulins, sur les marchés et dans le commerce en
-général, on n'emploie que des mesures, poids et balances étalonnés
-conformément à la loi.
-2 Les agents de la police de l'Etat et des communes dénonceront sur-le-
+<sup>1</sup> L’office de vérification est un organisme privé.
 
-champ les infractions à la loi fédérale, à l'ordonnance fédérale et à la
-présente ordonnance qu'ils viendront à constater.8)
-3 A la réquisition de l'inspecteur des poids et mesures ou du Service des
+<sup>2</sup> Sous réserve des alinéas 3 à 6, l’office de vérification s’organise librement.
 
-arts et métiers et du travail, les autorités communales sont tenues de
-faire visiter tous les poids, mesures et balances employés dans le
-commerce et en particulier sur les marchés. Elles feront rapport au
-Service des arts et métiers et du travail, par l'intermédiaire de
-l'inspecteur, sur le résultat des inspections ainsi ordonnées.
-4 Les
+<sup>3</sup> Le Département règle, au moyen d’un contrat de service, les modalités de la délégation des tâches d’exécution à l’office de vérification ainsi que son indemnisation.
 
-conseils communaux peuvent demander au Service des arts et
-métiers et du travail de faire procéder à des inspections spéciales par
-l'inspecteur des poids et mesures.
-Art. 11 Les infractions au tarif (ordonnances fédérales et art. 9 de la
-présente ordonnance) seront punies d'une amende de 5 à 200 francs.
+<sup>4</sup> Le contrat de service est conclu pour une durée indéterminée. Il peut être résilié par les deux parties pour la fin d’une année civile, moyennant un préavis de six mois.
 
-3
+<sup>5</sup> La personne qui dirige l’office de vérification peut engager du personnel assistant par contrat de droit privé, moyennant l’accord préalable du Département.
 
-941.1
+<sup>6</sup> Le Département règle la suppléance.
 
-Art. 12 Les infractions aux prescriptions sur les poids et mesures
-tombent sous le coup des dispositions pénales fédérales en la matière
-(art. 248 et 249 du Code pénal suisse6) et art. 21 à 24 de la loi fédérale
-sur la métrologie).
-Art. 13 Le Gouvernement fixe la date de l'entrée en vigueur 7) de la
-présente ordonnance.
-Delémont, le 6 décembre 1978
+###### Art. 6 Autres tâches de l’office de vérification
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+Le Département peut, au moyen du contrat de service prévu à l’article 5, alinéa 3, déléguer à l’office de vérification des tâches de vérification ou de contrôle qui ne relèvent pas de la législation fédérale sur la métrologie.
 
-1)
+###### Art. 7 Obligation de garder le secret
 
-2)
-3)
-4)
-5)
-6)
-7)
-8)
+<sup>1</sup> Il est interdit à la personne qui dirige l’office de vérification ainsi qu’à son personnel de divulguer des faits dont ils ont eu connaissance dans l’accomplissement de leurs tâches et qui doivent rester secrets en raison de leur nature, des circonstances ou d’instructions spéciales.
 
-Ordonnance du 28 août 1912 portant exécution de la loi fédérale sur les poids et
-mesures (RSB 941.1)
-RS 941.20
-RS 941.292
-RS 941.201
-RS 941.292.1
-RS 311.0
-1er janvier 1979
-Nouvelle teneur selon le ch. I de l'ordonnance du 17 mars 2015, en vigueur depuis
-le 1er mai 2015
+<sup>2</sup> Dans les mêmes limites, il leur est interdit de communiquer à des tiers ou de conserver par-devers eux, au-delà des besoins de l’office, des documents professionnels en original ou en copie.
 
-4
+<sup>3</sup> Ces obligations subsistent après la fin du contrat service pour la personne qui dirige l’office et après la fin des rapports de service pour son personnel.
+
+###### Art. 8 Concours de la force publique
+
+L’office de vérification a accès aux instruments et à la marchandise afin d’effectuer les contrôles. Lorsque l’assujetti s’oppose à cet accès, le concours de la force publique peut être requis, par l’intermédiaire du Service de l’économie et de l’emploi.
+
+###### Art. 9 Emoluments
+
+<sup>1</sup> L’office de vérification perçoit les émoluments prévus par l’ordonnance fédérale sur les émoluments de vérification et de contrôle en métrologie[^4].
+
+<sup>2</sup> L’office de vérification rétrocède à l’Etat 5 % du montant des émoluments perçus.
+
+###### Art. 10 Débours
+
+<sup>1</sup> Les débours sont intégralement perçus par l’office de vérification.
+
+<sup>2</sup> Le tarif des débours figure dans l’annexe à la présente ordonnance.
+
+<sup>3</sup> En principe, les indemnités pour les débours sont fixées de manière forfaitaire. Il s’agit de tarifs minimaux. Si les frais effectifs sont supérieurs ou si les frais calculés selon le taux horaire sont supérieurs, le montant du remboursement des débours tient compte des frais effectifs, respectivement des frais calculés selon le taux horaire.
+
+<sup>4</sup> Lorsqu’aucun forfait n’est prévu, le tarif des débours est fixé en fonction de la durée du travail (tarif horaire), au taux horaire fixé dans l’annexe à l’ordonnance fédérale sur les émoluments de vérification et de contrôle en métrologie[^4].
+
+<sup>5</sup> Pour le calcul de la durée du travail, les quarts d’heure entamés sont facturés dans leur totalité.
+
+<sup>6</sup> Les débours sont fixés en points. La valeur du point est définie conformément à l’article 3 du décret fixant les émoluments de l’administration cantonale[^7].
+
+###### Art. 11 Voies de droit
+
+<sup>1</sup> Les décisions rendues en application de la présente ordonnance sont sujettes à opposition puis à recours devant la Cour administrative.
+
+<sup>2</sup> La procédure est régie par le Code de procédure administrative[^8].
+
+###### Art. 12 Dispositions pénales
+
+<sup>1</sup> L’office de vérification est tenu de signaler au Service de l’économie et de l’emploi toutes les infractions dans les domaines relevant du champ d’application de la présente ordonnance, en vue d’une dénonciation à l’autorité de poursuite pénale compétente.
+
+<sup>2</sup> La personne qui dirige l’office de vérification et son personnel assistant sont réputés "contrôleur officiel en matière d’indication des prix" au sens de l’annexe 1 de l’ordonnance d’exécution de la loi portant introduction de la loi fédérale sur les amendes d’ordre[^9].
+
+<sup>3</sup> Le produit des amendes est acquis à l’Etat.
+
+<sup>4</sup> Les autorités pénales communiquent au Service de l’économie et de l’emploi les prononcés et jugements qu’elles rendent en application de la législation fédérale sur la métrologie. Le Service de l’économie et de l’emploi communique ensuite les prononcés et jugements en question à l’office de vérification.
+
+###### Art. 13 Abrogation du droit en vigueur
+
+Sont abrogées :
+
+- 1. l’ordonnance du 6 décembre 1978 portant exécution de la loi fédérale sur la métrologie;
+- 2. l’ordonnance du 6 décembre 1978 sur les ponts-bascules publics.
+
+###### Art. 14 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2023.
+
+Delémont, le 29 novembre 2022
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : David Eray Le chancelier : Jean-Baptiste Maître
+
+|  | Annexe |  |  |  |
+|---|---|---|---|---|
+|  | Les indemnités forfaitaires sont fixées en points selon les barèmes suivants : |  |  |  |
+|  | Manutention | Déplacement | Autres |  |
+| 1. Instruments de pesage |  |  |  |  |
+| 1.1. | Déplacement et transport du matériel lors de contrôles d’instruments de pesage (la balance ayant la plus grande capacité faisant référence pour l’application du barème) : |  |  |  |
+|  | Portée maximale |  |  |  |
+|  |  jusqu’à 20 kg | 5 | 12 |  |
+|  |  plus de 20 kg jusqu’à 50 kg | 15 | 19 |  |
+|  |  plus de 50 kg jusqu’à 100 kg | 20 | 25 |  |
+|  |  plus de 100 kg jusqu’à 200 kg | 25 | 35 |  |
+|  |  plus de 200 kg jusqu’à 500 kg | 30 | 40 |  |
+|  |  plus de 500 kg jusqu’à 1 000 kg | 30 | 51 |  |
+| 1.2. | Pont-bascule routier et/ou ferroviaire | 100 | 56 |  |
+| 1.3. | Pour le transport et la manutention de poids au-delà de 200 kg, un camion spécial peut être loué et utilisé |  |  | Selon taux horaire et frais effectifs |
+| 2. Stations à carburant |  |  |  |  |
+| 2.1. | Déplacement et transport du matériel lors du contrôle des stations essence : |  |  |  |
+|  |  par station | 15 | 35 |  |
+|  |  distributeur deux temps | 5 | 12 |  |
+
+|  | Manutention | Déplacement | Autres |  |
+|---|---|---|---|---|
+| 2.2. | Particularités : |  |  |  |
+|  |  difficultés d’accès aux citernes |  |  | Selon taux horaire |
+|  |  télécommande de paiement à la caisse |  |  | Selon taux horaire |
+|  |  réglages |  |  | Selon taux horaire |
+| 3. Testeurs antipollution |  |  |  |  |
+| Pour le déplacement, le transport du matériel, l’emploi des gaz de référence et d’étalonnage, ainsi que l’utilisation du matériel de référence lors du contrôle des appareils mesureurs des gaz d’échappement : |  |  |  |  |
+| 3.1. | Analyseur de gaz ACG (essence) |  | 35 |  |
+|  |  gaz de référence |  |  | 45 |
+| 3.2. | Analyseur de fumée AFD (diesel) |  | 35 |  |
+|  |  mise à disposition du matériel |  |  | 35 |
+| 3.3. | Analyseur ACG + AFD (deux appareils ou un appareil combiné) |  | 50 |  |
+|  |  gaz de référence |  |  | 45 |
+|  |  mise à disposition du matériel diesel |  |  | 35 |
+| 3.4. | Etalonnage avec gaz quaternaire |  |  | 80 |
+| 4. Autres |  |  |  |  |
+| 4.1. | Camion-citerne (lait, huiles, carburants) |  | 56 |  |
+| 4.2. | Camion-poubelle |  | 56 |  |
+
+|  | Manutention | Déplacement | Autres |  |
+|---|---|---|---|---|
+| 4.3. | Pour tous les autres travaux, instruments, transports et matériels nécessaires à la vérification : |  |  |  |
+|  |  travaux |  |  | Selon taux horaire |
+|  |  frais de déplacement |  | 70 centimes / km |  |
+| 4.4. | Certificat de vérification ou de contrôle : |  |  |  |
+|  |  par certificat |  |  | 40 |
+|  | 1) RS 941.20<br>2) RS 941.204<br>3) RS 941.206<br>4) RS 941.298.1<br>5) RS 942.211<br>6) RSJU 101<br>7) RSJU 176.21<br>8) RSJU 175.1<br>9) RSJU 324.111 |  |  |  |
+
+[^1]:
+[^2]:
+[^3]:
+[^4]:
+[^5]:
+[^6]:
+[^7]:
+[^8]:
+[^9]:
