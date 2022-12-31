@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.28.56"
 title: "Verordnung über die Gebühren des Tiefbauamts"
 lang: "fr"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.28.56/versions/5012/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.28.56/versions/7690/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4478"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les émoluments du Service des ponts et chaussées
 
-du 16.12.2003 (version entrée en vigueur le 01.05.2016)
+du 16.12.2003 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -30,7 +30,7 @@ Arrête:
 <sup>1</sup> La présente ordonnance fixe les émoluments du Service des ponts et chaussées (SPC) pour les activités suivantes:
 
 - a) demande de permis de construire, plan d'aménagement local, plan d'aménagement de détail, remaniements parcellaires, plans généraux d'évacuation des eaux;
-- b) plan de route (aménagement de routes communales, trottoirs, etc.);
+- b) plan d'infrastructure de mobilité
 - c) signalisation routière;
 - d) réclames routières;
 - e) autorisation d'utilisation du domaine public des routes ou de ses dépendances;
@@ -60,7 +60,7 @@ Arrête:
 
 <sup>2</sup> L'émolument de base est fixé comme il suit (par cas):
 
-- a) plan d'aménagement local, plan d'aménagement de détail, remaniements parcellaires, plans généraux d'évacuation des eaux, plan de route (aménagement de routes communales, trottoirs, etc.): Fr. 300
+- a) plan d'aménagement local, plan d'aménagement de détail, remaniements parcellaires, plans généraux d'évacuation des eaux, plan d'infrastructure de mobilité: Fr. 300
 - b) demande de permis de construire, pour un dossier supérieur à 20'000 francs: Fr. 300
 - c) demande de permis de construire, pour un dossier inférieur à 20'000 francs: Fr. 100
 - d) signalisation routière: Fr. 100
@@ -109,6 +109,8 @@ Arrête:
 | 16.12.2003 | Acte | acte de base | 01.01.2004 | 2003_192 |
 | 12.09.2016 | Art. 1 | modifié | 01.05.2016 | 2016_111 |
 | 12.09.2016 | Art. 4 | modifié | 01.05.2016 | 2016_111 |
+| 20.12.2022 | Art. 1 al. 1, b) | modifié | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 4 al. 2, a) | modifié | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
@@ -116,4 +118,6 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 16.12.2003 | 01.01.2004 | 2003_192 |
 | Art. 1 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 1 al. 1, b) | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 4 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 4 al. 2, a) | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
