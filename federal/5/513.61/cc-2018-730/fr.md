@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Ordonnance du 21 novembre 2018 sur la sécurité militaire (OSM)"
 short: "OSM"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-730-20190101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la sécurité militaire
 
 (OSM)
 
-du 21 novembre 2018 (Etat le 1<sup>er</sup> janvier 2019)
+du 21 novembre 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -91,7 +91,7 @@ Ses tâches sont les suivantes:
 - e. elle exécute un *controlling* spécialisé au sein de l’armée, du DDPS et de l’industrie et réglemente l’obligation de s’annoncer;
 - f. elle dispose d’un droit de contrôle au sein de l’armée, du DDPS et de l’industrie;
 - g. elle instruit les cas de violation des prescriptions de protection et de sécurité par des employés de la Confédération;
-- h. elle veille à l’élaboration et à l’application des conventions en matière de protection des informations conclues avec des Etats étrangers;
+- h. elle veille à l’élaboration et à l’application des conventions en matière de protection des informations conclues avec des États étrangers;
 - i. elle délivre des attestations de sécurité aux dépositaires de secrets.
 
 ###### Art. 7 Organisation
@@ -150,6 +150,8 @@ Ses tâches sont les suivantes:
 - b. il coordonne l’échange d’informations à ce sujet au sein de l’armée et avec les autorités civiles;
 - c. il conseille et appuie les services et unités internes à l’armée en matière de protection.
 
+<sup>3</sup> Il peut, pour l’exécution de son mandat légal dans le cadre d’engagements à l’étranger, recourir à une collaboration bilatérale ou multilatérale avec des autorités ou des commandements étrangers. Des contacts réguliers requièrent, chaque année, l’approbation du Conseil fédéral.[^6]
+
 ###### Art. 12 Organisation
 
 Le SPPA se compose de personnel militaire.
@@ -162,7 +164,7 @@ Le secrétaire général du DDPS et le chef de l’Armée exécutent la présent
 
 ###### Art. 14 Abrogation d’un autre acte
 
-L’ordonnance du 14 décembre 1998 sur la sécurité militaire<sup>[^6]</sup> est abrogée.
+L’ordonnance du 14 décembre 1998 sur la sécurité militaire<sup>[^7]</sup> est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -173,4 +175,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^3]: RS 322.1
 [^4]: RS 235.1
 [^5]: RS 235.1
-[^6]: [RO 1999 887, 2003 5011 ch. II 2, 2008 6405 ch. III, 2016 1785 annexe ch. 3]
+[^6]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 774).
+[^7]: [RO 1999 887; 2003 5011 ch. II 2; 2008 6405 ch. III; 2016 1785 annexe ch. 3]

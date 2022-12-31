@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Ordinanza del 21 novembre 2018 sulla sicurezza militare (OSM)"
 short: "OSM"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-730-20190101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla sicurezza militare
 
 (OSM)
 
-del 21 novembre 2018 (Stato 1° gennaio 2019)
+del 21 novembre 2018 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -150,6 +150,8 @@ Il SPPEs adempie i compiti seguenti:
 - b. coordina il relativo scambio di informazioni in seno all’esercito e con le autorità civili;
 - c. fornisce consulenza e sostegno agli organi interni all’esercito nell’ambito dell’autoprotezione.
 
+<sup>3</sup> Per adempiere i suoi compiti stabiliti dalla legge, nel quadro di impieghi all’estero può collaborare con autorità e posti di comando stranieri a livello bilaterale e multilaterale. In caso di contatti regolari è necessaria un’autorizzazione annuale da parte del Consiglio federale.[^6]
+
 ###### Art. 12 Organizzazione
 
 Il SPPEs è composto da personale militare.
@@ -162,7 +164,7 @@ Il segretario generale del DDPS e il capo dell’esercito sono incaricati dell�
 
 ###### Art. 14 Abrogazione di un altro atto normativo
 
-L’ordinanza del 14 dicembre 1998[^6] sulla sicurezza militare è abrogata.
+L’ordinanza del 14 dicembre 1998[^7] sulla sicurezza militare è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -173,4 +175,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^3]: RS 322.1
 [^4]: RS 235.1
 [^5]: RS 235.1
-[^6]: [RU 1999 887, 2003 5011 n. II 2, 2008 6405 n. III, 2016 1785 all. n. 3]
+[^6]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 774).
+[^7]: [RU 1999 887, 2003 5011 n. II 2, 2008 6405 n. III, 2016 1785 all. n. 3]
