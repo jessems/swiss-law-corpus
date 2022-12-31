@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.36"
 title: "Arrêté fixant la liste et les tarifs des prestations pour les établissements médico-sociaux (EMS) et pensions au bénéfice d’un contrat de prestations au sens de la LFinEMS"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/225215/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12543"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ bénéfice d’un contrat de prestations au sens de la
 LFinEMS
 
 État au
-1er janvier 2022
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
@@ -37,7 +37,7 @@ arrête :
 
 Tarifs
 
-Article premier Les prestations et tarifs applicables pour les établissements
+Article premier5) Les prestations et tarifs applicables pour les établissements
 médico-sociaux (EMS) et pensions au bénéfice d'un contrat de prestations au
 sens de la LFinEMS sont les suivants :
 a) Prestations individuelles
@@ -57,7 +57,7 @@ supplément majoration CGT selon RRCGT .............
 supplément pour chambre individuelle ....................
 prestation journalière loyer ......................................
 
-107.20
+107.90
 10.40
 3.60
 15.––
@@ -68,10 +68,9 @@ prestation journalière loyer ......................................
 facturable une fois à l'entrée) .................................. max. 300.–
  autres prestations facturables .................................. selon annexe
 b) Prestations d'intérêt public
- formation d'apprenti-e (par apprenti-e et par an) ......
+ abrogée
  autres prestations et missions particulières ..............
 
-2’000.–
 1*
 
 FO 2021 No 51
@@ -79,6 +78,7 @@ FO 2021 No 51
 2) RSN 800.1
 3) RSN 832.300
 4) RSN 832.35
+5) Teneur selon A du 1er février 2023 (FO 2023 N° 5) avec effet rétroactif au 1er janvier 2023
 
 1
 
@@ -93,7 +93,7 @@ Abrogation
 
 Art. 3 Le présent arrêté abroge et remplace l’arrêté fixant la liste et les tarifs
 des prestations pour les établissements médico-sociaux (EMS) et pensions au
-bénéfice d’un contrat de prestations au sens de la LFinEMS, du 19 juin 20195),
+bénéfice d’un contrat de prestations au sens de la LFinEMS, du 19 juin 20196),
 ainsi que l’arrêté portant modification à l’arrêté fixant la liste et les tarifs des
 prestations pour les établissements médico-sociaux (EMS) et pensions au
 bénéfice d’un contrat de prestations au sens de la LFinEMS, du 29 mars 2021.
@@ -107,7 +107,7 @@ Publication
 Art. 5 Il sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-5)
+6)
 
 2
 
