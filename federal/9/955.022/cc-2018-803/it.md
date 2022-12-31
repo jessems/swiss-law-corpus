@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/803"
 title: "Ordinanza del DFGP del 7 novembre 2018 concernenti gli obblighi di diligenza degli organizzatori di giochi di grande estensione relativi alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Ordinanza del DFGP sul riciclaggio di denaro, ORD-DFGP)"
 short: "ORD-DFGP"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/803/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-803-20190101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/803/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-803-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>concernenti gli obblighi di diligenza degli organizzatori<
 
 (Ordinanza del DFGP sul riciclaggio di denaro, ORD-DFGP)
 
-del 7 novembre 2018 (Stato 1° gennaio 2019)
+del 7 novembre 2018 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -322,7 +322,8 @@ Nelle direttive interne l’organizzatore disciplina in particolare:
 - h. le modalità con le quali l’organizzatore registra, limita e sorveglia i rischi elevati;
 - i. gli importi massimi secondo gli articoli 12 capoverso 2 lettere d ed e nonché 14 capoverso 2 lettere a e b, sempre che non siano fissati nella presente ordinanza;
 - j. i termini di cui all’articolo 17 lettera c;
-- k. la ripartizione dei compiti e delle competenze tra il servizio di lotta contro il riciclaggio di denaro e le altre unità organizzative incaricate dell’applicazione degli obblighi di diligenza.
+- k. la ripartizione dei compiti e delle competenze tra il servizio di lotta contro il riciclaggio di denaro e le altre unità organizzative incaricate dell’applicazione degli obblighi di diligenza;
+- l.[^8] le condizioni quadro per l’aggiornamento dei documenti relativi ai clienti.
 
 <sup>3</sup> L’organizzatore inoltra le direttive interne all’Autorità intercantonale di vigilanza e d’esecuzione per approvazione.
 
@@ -348,53 +349,25 @@ Il servizio di lotta contro il riciclaggio di denaro ha i seguenti compiti:
 
 L’organizzatore provvede alla selezione accurata del personale e alla formazione e formazione continua regolare di tutti i collaboratori incaricati di svolgere compiti inerenti ad aspetti rilevanti della lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
-# Sezione 6: Comunicazioni, mantenimento o interruzione della relazione d’affari
+# Sezione 6:[^9] Documentazione, rifiuto o interruzione della relazione d’affari (art. 3–7 LRD)
 
-(art. 9–11*a* LRD)
+###### Art. 27 Documentazione
 
-###### Art. 27 Comunicazioni
+Se l’organizzatore non effettua alcuna comunicazione perché è riuscito a dissipare il sospetto mediante chiarimenti complementari secondo l’articolo 6 LRD, ne documenta i motivi.
 
-<sup>1</sup> L’organizzatore esegue le comunicazioni secondo l’articolo 9 LRD conformemente alle prescrizioni dell’Ufficio di comunicazione in materia di riciclaggio di denaro.
+###### Art. 28
 
-<sup>2</sup> Se, in caso di relazioni d’affari dubbie, non esercita il suo diritto di comunicazione ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP[^8], ne documenta i motivi.
-
-###### Art. 28 Obbligo di mantenere la relazione d’affari
-
-<sup>1</sup>
-
-L’organizzatore non può interrompere la relazione d’affari se:
-
-- a. sono adempiute le condizioni per una comunicazione secondo l’articolo 9 LRD all’Ufficio di comunicazione in materia di riciclaggio di denaro;
-- b. si avvale del diritto di comunicazione ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP[^9].
-
-<sup>2</sup> L’organizzatore non può interrompere una relazione d’affari dubbia né permettere il prelievo di importanti valori patrimoniali se sussistono indizi concreti dell’adozione di imminenti misure di sicurezza da parte di un’autorità.
+Abrogato
 
 ###### Art. 29 Rifiuto o interruzione della relazione d’affari
 
-<sup>1</sup>
-
-L’organizzatore rifiuta di avviare una relazione d’affari o interrompe una relazione d’affari già avviata se:
+L’organizzatore rifiuta di avviare una relazione d’affari oppure, fatto salvo l’articolo 12*a* dell’ordinanza dell’11 novembre 2015[^10] sul riciclaggio di denaro, interrompe una relazione d’affari già avviata se:
 
 - a. non è in grado di identificare un giocatore che è tenuto a identificare;
 - b. non è in grado di determinare l’avente economicamente diritto in una relazione d’affari in cui è tenuto a determinare l’avente economicamente diritto;
 - c. non è in grado di chiarire le circostanze economiche relative al giocatore in una relazione d’affari in cui è tenuto a chiarire tali circostanze;
 - d. anche dopo la procedura di cui all’articolo 5 capoverso 1 LRD permangono dubbi in merito all’identità del giocatore o dell’avente economicamente diritto;
 - e. ha il sospetto che gli siano state fornite intenzionalmente indicazioni false sull’identità del giocatore o sulle sue circostanze economiche oppure sull’avente economicamente diritto.
-
-<sup>2</sup>
-
-L’organizzatore decide a sua discrezione in merito al proseguimento della relazione d’affari se:
-
-- a.
-  entro 20 giorni lavorativi dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera a LRD, l’Ufficio di comunicazione in materia di riciclaggio di denaro:
-  - 1. non lo informa,
-  - 2. lo informa che la comunicazione non viene trasmessa alle autorità di perseguimento penale,
-  - 3. lo informa che la comunicazione è trasmessa a un’autorità di perseguimento penale e, a partire da quel momento, l’organizzatore non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni lavorativi;
-- b. dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera c LRD non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni lavorativi;
-- c. dopo una comunicazione ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP[^10], l’Ufficio di comunicazione in materia di riciclaggio di denaro lo informa che la sua comunicazione non è trasmessa a un’autorità di perseguimento penale; o
-- d. dopo il blocco disposto dall’autorità di perseguimento penale in base a una comunicazione ai sensi dell’articolo 9 LRD o dell’articolo 305<sup>ter</sup> capoverso 2 CP viene informato della sua revoca, con riserva di altre comunicazioni delle autorità di perseguimento penale.
-
-<sup>3</sup> L’organizzatore che intende interrompere la relazione d’affari può concedere il prelievo di importanti valori patrimoniali da parte del giocatore soltanto in una forma tale da permettere alle autorità di perseguimento penale di tracciare le transazioni.
 
 # Capitolo 3: Entrata in vigore
 
@@ -411,6 +384,6 @@ L’organizzatore decide a sua discrezione in merito al proseguimento della rela
 [^5]: RS 935.511
 [^6]: RS 935.511
 [^7]: RS 311.0
-[^8]: RS 311.0
-[^9]: RS 311.0
-[^10]: RS 311.0
+[^8]: Introdotta dal n. I dell’O del DFGP del 14 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 707).
+[^9]: Nuovo testo giusta il n. I dell’O del DFGP del 14 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 707).
+[^10]: RS 955.01

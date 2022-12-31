@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/803"
 title: "Verordnung des EJPD vom 7. November 2018 über die Sorgfaltspflichten der Veranstalterinnen von Grossspielen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereiverordnung EJPD, GwV-EJPD)"
 short: "GwV-EJPD"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/803/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-803-20190101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/803/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-803-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Sorgfaltspflichten der Veranstalterinnen<br>von
 
 (Geldwäschereiverordnung EJPD, GwV-EJPD)
 
-vom 7. November 2018 (Stand am 1. Januar 2019)
+vom 7. November 2018 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -322,7 +322,8 @@ Darin legt die Veranstalterin insbesondere fest:
 - h. die Modalitäten, nach denen die Veranstalterin die erhöhten Risiken erfasst, begrenzt und überwacht;
 - i. die Betragsgrenzen nach den Artikeln 12 Absatz 2 Buchstaben d und e sowie 14 Absatz 2 Buchstaben a und b, sofern sie nicht in dieser Verordnung festgelegt sind;
 - j. die Fristen nach Artikel 17 Buchstabe c;
-- k. die Verteilung der Aufgaben und Kompetenzen zwischen der Geldwäschereifachstelle und den anderen mit der Wahrnehmung der Sorgfaltspflichten beauftragten Organisationseinheiten.
+- k. die Verteilung der Aufgaben und Kompetenzen zwischen der Geldwäschereifachstelle und den anderen mit der Wahrnehmung der Sorgfaltspflichten beauftragten Organisationseinheiten;
+- l.[^8] die Rahmenbedingungen für die Aktualisierung von Kundenbelegen.
 
 <sup>3</sup> Die Veranstalterin reicht die internen Richtlinien der interkantonalen Aufsichts- und Vollzugsbehörde zur Genehmigung ein.
 
@@ -348,51 +349,25 @@ Die Geldwäschereifachstelle hat folgende Aufgaben:
 
 Die Veranstalterin sorgt für die sorgfältige Auswahl des Personals und die Ausbildung sowie die regelmässige Weiterbildung aller mit entsprechenden Aufgaben betrauten Mitarbeiterinnen und Mitarbeiter hinsichtlich der für sie wesentlichen Aspekte der Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung.
 
-## 6. Abschnitt: Meldungen, Aufrechterhaltung oder Abbruch der Geschäftsbeziehung (Art. 9–11a GwG)
+## 6. Abschnitt:[^9] Dokumentationspflicht, Ablehnung oder Abbruch der Geschäftsbeziehung (Art. 3–7 GwG)
 
-###### Art. 27 Meldungen
+###### Art. 27 Dokumentation
 
-<sup>1</sup> Die Veranstalterin muss die Meldungen nach Artikel 9 GwG gemäss den Vorgaben der Meldestelle für Geldwäscherei erstatten.
+Erstattet die Veranstalterin keine Verdachtsmeldung, weil sie den Verdacht aufgrund zusätzlicher Abklärungen gemäss Artikel 6 GwG ausräumen konnte, so dokumentiert sie die zugrundeliegenden Gründe.
 
-<sup>2</sup> Übt sie bei zweifelhaften Geschäftsbeziehungen ihr Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^8] nicht aus, so dokumentiert sie die Gründe.
+###### Art. 28
 
-###### Art. 28 Pflicht zur Aufrechterhaltung der Geschäftsbeziehung
-
-<sup>1</sup>
-
-Die Veranstalterin darf die Geschäftsbeziehung nicht abbrechen, wenn:
-
-- a. die Voraussetzungen für eine Meldung nach Artikel 9 GwG an die Meldestelle für Geldwäscherei erfüllt sind;
-- b. sie das Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^9] in Anspruch nimmt.
-
-<sup>2</sup> Sie darf weder eine zweifelhafte Geschäftsbeziehung abbrechen noch den Abzug bedeutender Vermögenswerte zulassen, wenn konkrete Anzeichen dafür bestehen, dass behördliche Sicherstellungsmassnahmen unmittelbar bevorstehen.
+Aufgehoben
 
 ###### Art. 29 Ablehnungoder Abbruch der Geschäftsbeziehung
 
-<sup>1</sup>
-
-Die Veranstalterin lehnt die Aufnahme einer Geschäftsbeziehung ab oder bricht eine bereits eingegangene Geschäftsbeziehung ab, wenn sie:
+Die Veranstalterin lehnt die Aufnahme einer Geschäftsbeziehung ab oder bricht eine bereits eingegangene Geschäftsbeziehung unter Vorbehalt von Artikel 12*a* der Geldwäschereiverordnung vom 11. November 2015[^10] ab, wenn sie:
 
 - a. eine zu identifizierende Spielerin oder einen zu identifizierenden Spieler nicht identifizieren kann;
 - b. in einer Geschäftsbeziehung, in der sie zur Feststellung der wirtschaftlich berechtigten Person verpflichtet ist, die wirtschaftlich berechtigte Person nicht feststellen kann;
 - c. in einer Geschäftsbeziehung, in der sie zur Abklärung der wirtschaftlichen Hintergründe der Spielerin oder des Spielers verpflichtet ist, diese wirtschaftlichen Hintergründe nicht abklären kann;
 - d. auch nach der Durchführung des Verfahrens nach Artikel 5 Absatz 1 GwG noch Zweifel betreffend die Identität der Spielerin oder des Spielers oder die wirtschaftliche Berechtigung hat;
 - e. den Verdacht hat, dass ihr gegenüber wissentlich falsche Angaben über die Identität der Spielerin oder des Spielers oder über ihren oder seinen wirtschaftlichen Hintergrund oder über die wirtschaftlich berechtigte Person gemacht wurden.
-
-<sup>2</sup>
-
-Sie entscheidet über die Weiterführung der Geschäftsbeziehung nach eigenem Ermessen, wenn:
-
-- a.
-  die Meldestelle für Geldwäscherei ihr nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe a GwG innerhalb von zwanzig Arbeitstagen:
-  - 1. keine Mitteilung macht,
-  - 2. mitteilt, dass sie die Meldung nicht an die Strafverfolgungsbehörden weiterleitet,
-  - 3. mitteilt, dass sie die Meldung an eine Strafverfolgungsbehörde weiterleitet, und die Veranstalterin ab dem Zeitpunkt dieser Mitteilung innerhalb von fünf Arbeitstagen keine Verfügung der Strafverfolgungsbehörde erhält;
-- b. sie nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe c GwG nicht innerhalb von fünf Arbeitstagen eine Verfügung von der Strafverfolgungsbehörde erhält;
-- c. sie nach einer Meldung nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^10] eine Mitteilung der Meldestelle für Geldwäscherei erhält, wonach die Meldung nicht an eine Strafverfolgungsbehörde weitergeleitet wird; oder
-- d. sie nach einer durch die Strafverfolgungsbehörde gestützt auf eine Meldung nach Artikel 9 GwG oder Artikel 305<sup>ter</sup> Absatz 2 StGB angeordneten Sperre über deren Aufhebung informiert wird, vorbehalten anderer Mitteilungen der Strafverfolgungsbehörden.
-
-<sup>3</sup> Die Veranstalterin, welche die Geschäftsbeziehung abbrechen will, darf den Rückzug bedeutender Vermögenswerte durch die Spielerin oder den Spieler nur in einer Form gestatten, die es den Strafverfolgungsbehörden erlaubt, deren Spur weiterzuverfolgen.
 
 # 3. Kapitel: Inkrafttreten
 
@@ -409,6 +384,6 @@ Sie entscheidet über die Weiterführung der Geschäftsbeziehung nach eigenem Er
 [^5]: SR 935.511
 [^6]: SR 935.511
 [^7]: SR 311.0
-[^8]: SR 311.0
-[^9]: SR 311.0
-[^10]: SR 311.0
+[^8]: Eingefügt durch Ziff. I der V des EJPD vom 14. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 707).
+[^9]: Fassung gemäss Ziff. I der V des EJPD vom 14. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 707).
+[^10]: SR 955.01
