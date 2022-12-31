@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/7186/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/7586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Raumplanungs- und Baugesetz
 
 (RPBG)
 
-vom 02.12.2008 (Fassung in Kraft getreten am 01.01.2019)
+vom 02.12.2008 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -151,6 +151,8 @@ beschliesst:
 <sup>3</sup> Er wird von einem erläuternden Bericht begleitet.
 
 <sup>4</sup> Er legt insbesondere fest, wie die Lage und die Grösse der Bauzonen auf überkommunaler Ebene koordiniert werden.
+
+<sup>5</sup> Die kantonale Mobilitätsstrategie im Sinne des Mobilitätsgesetzes wird darin integriert.
 
 ###### Art. 15 Kantonales Planungsprogramm
 
@@ -372,7 +374,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderichtplan legt die Ziele mindestens in den Bereichen der Bodennutzung, der Bodenressourcen, der Mobilität, der Landschaften und Geotope und der Energie fest.
 
-<sup>2</sup> Insbesondere legt dieser Plan das Verkehrsnetz fest, wobei er die bestehenden Verkehrsbelastungen, die von der Gemeinde vorgesehene Entwicklung der Mobilität und die entstehenden Umwelteinflüsse berücksichtigt.
+<sup>2</sup> Insbesondere beinhaltet dieser Plan die kommunalen Planungen im Sinne der Mobilitätsgesetzgebung.
 
 ###### Art. 42 Erschliessungsprogramm
 
@@ -380,7 +382,7 @@ beschliesst:
 
 <sup>2</sup> Das Erschliessungsprogramm:
 
-- a) wird auf der Grundlage des Zonennutzungsplans, der Übersicht über den Stand der Erschliessung sowie der Konzepte oder der Pläne über die Erschliessung ausgearbeitet;
+- a) wird auf der Grundlage des Zonennutzungsplans, der kommunalen Planungen im Sinne des Mobilitätsgesetzes, der Übersicht über den Stand der Erschliessung sowie der Konzepte oder der Pläne über die Erschliessung ausgearbeitet;
 - b) muss mit dem Finanzplan der Gemeinde abgestimmt werden;
 - c) berücksichtigt die bauliche Entwicklung auf dem Gemeindegebiet.
 
@@ -635,6 +637,8 @@ beschliesst:
 
 <sup>4</sup> Die Eigentümerschaft muss sich an den Planungs- und Genehmigungskosten beteiligen. Die Artikel 100 ff. sind sinngemäss anwendbar.
 
+<sup>5</sup> Das für die Mobilität zuständige Amt kann eine Verkehrsstudie verlangen, wenn aufgrund des Detailbebauungsplans ein Verkehrsanstieg zu erwarten ist.
+
 ###### Art. 68 Überprüfung
 
 <sup>1</sup> Anlässlich der Gesamtrevision des Ortsplans prüft die Gemeinde, ob es zweckmässig ist, in Kraft stehende Detailbebauungspläne auf ihrem Gebiet beizubehalten. Die beibehaltenen Detailbebauungspläne müssen dem geltenden Recht angepasst werden.
@@ -871,7 +875,7 @@ beschliesst:
 
 ###### Art. 97 Feinerschliessung
 
-<sup>1</sup> In der Regel wird die Feinerschliessung von der betroffenen Grundeigentümerschaft oder von einer Baulandumlegungsgenossenschaft verwirklicht.
+<sup>1</sup> In der Regel wird die Feinerschliessung, mit Ausnahme der Mobilitätsinfrastrukturen, von der betroffenen Grundeigentümerschaft oder von einer Baulandumlegungsgenossenschaft verwirklicht.
 
 <sup>2</sup> Zahlt die Gemeinde einen Beitrag, so werden der Ansatz und die Bedingungen in den Gemeindevorschriften festgelegt.
 
@@ -887,7 +891,7 @@ beschliesst:
 
 ###### Art. 99 Erschliessungsausführung
 
-<sup>1</sup> Die Ausführung der Erschliessung untersteht dem Baubewilligungsverfahren. Die Bestimmungen der Spezialgesetzgebung bleiben vorbehalten.
+<sup>1</sup> Die Ausführung der Erschliessung, mit Ausnahme der Mobilitätsinfrastrukturen, untersteht dem Baubewilligungsverfahren. Die Bestimmungen der Spezialgesetzgebung bleiben vorbehalten.
 
 ### 2.5.2 Finanzielle Beteiligung der Grundeigentümerschaft und Erschliessungsanspruch
 
@@ -1121,7 +1125,7 @@ beschliesst:
 - 1. Schulen, Spitäler, Institutionen des sozial-medizinischen Bereichs, Verwaltungsgebäude, Friedhöfe;
 - 2 …
 - 3. Anlagen für die Wasser- und Energieversorgung sowie für das Fernmeldewesen;
-- 4. Verbindungswege und dazugehörige Plätze, Radwege, Fuss- und Wanderwege, Spazierwege, Parks, öffentliche Plätze und Brunnen;
+- 4. Mobilitätsinfrastrukturen, Parks, öffentliche Plätze und Brunnen;
 - 5. öffentliche Anlagen für kulturelle Zwecke, Sport- und Erholungsanlagen, Skipisten und Bergbahnen;
 - 6. Schiffs- und Bootshäfen;
 - 7. unter Schutz gestellte Naturgüter;
@@ -1769,6 +1773,13 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 21.06.2018 | Art. 113c Abs. 2, b) | geändert | 01.01.2019 | 2018_045 |
 | 21.06.2018 | Art. 178b | eingefügt | 01.01.2019 | 2018_045 |
 | 21.06.2018 | Art. 178c | eingefügt | 01.01.2019 | 2018_045 |
+| 05.11.2021 | Art. 14 Abs. 5 | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 41 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 42 Abs. 2, a) | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 67 Abs. 5 | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 97 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 99 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 116 Abs. 1, 4. | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1778,10 +1789,13 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 9 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 10 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 14 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 14 Abs. 5 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 21 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 22a | eingefügt | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 25 Abs. 1 | geändert | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 41 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
+| Art. 41 Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 42 Abs. 2, a) | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Abschnitt 2.4.2.3.1 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 44 | aufgehoben | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 45 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
@@ -1796,9 +1810,12 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 59 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 63a | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 64 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 67 Abs. 5 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 72 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 75 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 83 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 97 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 99 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 103 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 103 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 108 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
@@ -1817,6 +1834,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 113h | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Abschnitt 2.7.2 | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 116 | geändert | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 116 Abs. 1, 4. | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 129 | geändert | 09.09.2011 | 01.01.2012 | 2011_085 |
 | Art. 131 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 135a | eingefügt | 08.02.2017 | 01.07.2017 | 2017_010 |

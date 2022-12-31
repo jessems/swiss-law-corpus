@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/7186/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/7586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'aménagement du territoire et les constructions
 
 (LATeC)
 
-du 02.12.2008 (version entrée en vigueur le 01.01.2019)
+du 02.12.2008 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -151,6 +151,8 @@ Décrète:
 <sup>3</sup> Il est accompagné d'un rapport explicatif.
 
 <sup>4</sup> En particulier, le plan directeur cantonal définit la manière de coordonner l'emplacement et le dimensionnement des zones à bâtir à l'échelle supracommunale.
+
+<sup>5</sup> La stratégie cantonale de mobilité au sens de la législation sur la mobilité y est intégrée.
 
 ###### Art. 15 Programme d'aménagement cantonal
 
@@ -372,7 +374,7 @@ Décrète:
 
 <sup>1</sup> Le plan directeur communal fixe les objectifs de la commune au minimum en matière d'utilisation du sol, de ressources du sous-sol, de mobilité, de sites, paysages et géotopes et d'énergie.
 
-<sup>2</sup> En particulier, ce plan détermine le réseau des transports, en tenant compte des charges existantes, de la mobilité liée au développement prévu par la commune et des impacts sur l'environnement qui en résultent.
+<sup>2</sup> En particulier, ce plan inclut les planifications communales au sens de la législation sur la mobilité.
 
 ###### Art. 42 Programme d'équipement
 
@@ -380,7 +382,7 @@ Décrète:
 
 <sup>2</sup> Le programme d'équipement:
 
-- a) est établi sur la base du plan d'affectation des zones, de l'aperçu de l'état de l'équipement ainsi que des conceptions ou des plans relatifs à l'équipement;
+- a) est établi sur la base du plan d'affectation des zones, des planifications communales au sens de la législation sur la mobilité, de l'aperçu de l'état de l'équipement ainsi que des conceptions ou des plans relatifs à l'équipement;
 - b) doit être coordonné avec le plan financier de la commune;
 - c) tient compte du développement de la construction sur le territoire communal.
 
@@ -635,6 +637,8 @@ Décrète:
 
 <sup>4</sup> Les propriétaires sont tenus de contribuer aux frais de planification et d'approbation. Les articles 100 et suivants sont applicables par analogie.
 
+<sup>5</sup> Le Service en charge de la mobilité peut exiger une étude de trafic lorsqu'une augmentation de trafic en raison du plan d'aménagement de détail est vraisemblable.
+
 ###### Art. 68 Réexamen
 
 <sup>1</sup> Lors de la révision générale de son plan d'aménagement local, la commune réexamine l'opportunité de maintenir les plans d'aménagement de détail en vigueur. Les plans d'aménagement de détail maintenus doivent être adaptés au droit en vigueur.
@@ -871,7 +875,7 @@ Décrète:
 
 ###### Art. 97 Equipement de détail
 
-<sup>1</sup> En règle générale, l'équipement de détail est réalisé par les propriétaires des terrains concernés ou par un syndicat de remaniement de terrains à bâtir.
+<sup>1</sup> En règle générale, l'équipement de détail, à l'exception des infrastructures de mobilité, est réalisé par les propriétaires des terrains concernés ou par un syndicat de remaniement de terrains à bâtir.
 
 <sup>2</sup> En cas de subvention par la commune, le taux et les modalités en sont fixés par la réglementation communale.
 
@@ -887,7 +891,7 @@ Décrète:
 
 ###### Art. 99 Exécution de l'équipement
 
-<sup>1</sup> L'exécution de l'équipement est soumise à la procédure de permis de construire. Les dispositions de la législation spéciale sont réservées.
+<sup>1</sup> L'exécution de l'équipement, à l'exception des infrastructures de mobilité, est soumise à la procédure de permis de construire. Les dispositions de la législation spéciale sont réservées.
 
 ### 2.5.2 Participation financière des propriétaires fonciers et droit à l'équipement
 
@@ -1121,7 +1125,7 @@ Décrète:
 - 1. écoles, hôpitaux, établissements médico-sociaux, bâtiments administratifs, cimetières;
 - 2 …
 - 3. installations servant à l'approvisionnement en eau et en énergie et aux télécommunications;
-- 4. voies de communication et places y relatives, voies cyclables, chemins piétons et de randonnée pédestre, promenades, parcs, places publiques et fontaines;
+- 4. infrastructures de mobilité, parcs, places publiques et fontaines;
 - 5. installations publiques culturelles, de sport et de détente, pistes de ski et installations de remontée mécanique;
 - 6. ports et ports de petite batellerie;
 - 7. objets naturels mis sous protection;
@@ -1769,6 +1773,13 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 21.06.2018 | Art. 113c al. 2, b) | modifié | 01.01.2019 | 2018_045 |
 | 21.06.2018 | Art. 178b | introduit | 01.01.2019 | 2018_045 |
 | 21.06.2018 | Art. 178c | introduit | 01.01.2019 | 2018_045 |
+| 05.11.2021 | Art. 14 al. 5 | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 41 al. 2 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 42 al. 2, a) | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 67 al. 5 | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 97 al. 1 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 99 al. 1 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 116 al. 1, 4. | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -1778,10 +1789,13 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 9 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 10 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 14 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 14 al. 5 | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 21 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 22a | introduit | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 25 al. 1 | modifié | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 41 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
+| Art. 41 al. 2 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 42 al. 2, a) | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Section 2.4.2.3.1 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 44 | abrogé | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 45 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
@@ -1796,9 +1810,12 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 59 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 63a | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 64 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 67 al. 5 | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 72 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 75 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 83 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 97 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 99 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 103 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 103 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 108 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
@@ -1817,6 +1834,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 113h | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Section 2.7.2 | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 116 | modifié | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 116 al. 1, 4. | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 129 | modifié | 09.09.2011 | 01.01.2012 | 2011_085 |
 | Art. 131 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 135a | introduit | 08.02.2017 | 01.07.2017 | 2017_010 |
