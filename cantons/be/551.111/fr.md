@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.111"
 title: "Polizeiverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200849/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/236299/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23291"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Ordonnance
 sur la police (OPol)
-du 20.11.2019 (état au 01.04.2021)
+du 20.11.2019 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 16, alinéa 5, 38, 48, alinéa 3, 52, alinéa 2, 75, alinéa 1, 76, ali néa 2, 103, alinéa 3, 128, 138, alinéa 2, 155, alinéa 2, 169, alinéas 4 et 5, 176,
-alinéas 1 et 2, et 183 de la loi du 10 février 2019 sur la police (LPol) 1),
+vu les articles 16, alinéa 5, 38, 48, alinéa 3, 52, alinéa 2, 75, alinéa 1, 76, alinéa 2, 103, alinéa 3, 128, 138, alinéa 2, 155, alinéa 2, 169, alinéas 4 et 5, 176,
+alinéas 1 et 2, et 183 de la loi du 10 février 2019 sur la police (LPol)1),
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
@@ -72,7 +72,7 @@ Art. 4
 1
 La Police cantonale définit la formation en vue des services de circulation en
 application de l'article 67, alinéa 3 de l'ordonnance fédérale du 5 septembre
-1979 sur la signalisation routière (OSR) 1) et propose à cet effet des cours
+1979 sur la signalisation routière (OSR)1) et propose à cet effet des cours
 payants à ses collaborateurs et collaboratrices.
 2
 
@@ -90,7 +90,7 @@ la personne concernée exerce depuis longtemps l'activité sans donner lieu à
 réclamation.
 5
 
-La Police cantonale arrête les frais de la formation conformément aux dispositions de l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur les émoluments; OEmo) 2).
+La Police cantonale arrête les frais de la formation conformément aux dispositions de l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur les émoluments; OEmo)2).
 
 1.3 Prévention de la violence domestique
 Art. 5
@@ -781,7 +781,7 @@ Art. 42
 1
 La Police cantonale dispose d'un service d'identification des personnes au
 sens de l'article 4, alinéa 1, lettre g de l'ordonnance fédérale du 6 décembre
-2013 sur le traitement des données signalétiques biométriques 1).
+2013 sur le traitement des données signalétiques biométriques1).
 
 3.3 Réalisation consécutive à une mise en sûreté
 Art. 43
@@ -801,7 +801,7 @@ RS 361.3
 3.4 Enquête préliminaire secrète et identité d'emprunt
 Art. 44
 1
-L'ordonnance du 27 octobre 2010 sur le statut des agents et agentes infiltrés 1)
+L'ordonnance du 27 octobre 2010 sur le statut des agents et agentes infiltrés 2)
 règle la situation sur le plan du droit du personnel des personnes effectuant
 des enquêtes préliminaires.
 
@@ -841,7 +841,7 @@ Les enregistrements vidéo et audio permettant d'identifier des personnes ne
 peuvent être utilisés que dans les buts suivants:
 a
 
-1)
+2)
 
 identification des auteurs d'actes punissables,
 
@@ -885,7 +885,7 @@ Le conseil communal doit demander l'accord de la Police cantonale avant
 d'ordonner une vidéosurveillance en application de l'article 123 LPol.
 2
 
-La demande doit parvenir par écrit à la Police cantonale. Elle doit en particu lier
+La demande doit parvenir par écrit à la Police cantonale. Elle doit en particulier
 a
 b
 c
@@ -925,7 +925,9 @@ cantonale. En cas de changements importants, une nouvelle approbation est
 nécessaire.
 5
 
-Le conseil communal ordonne la vidéosurveillance après avoir obtenu l'approbation de la Police cantonale. La décision est publiée dans la feuille d'avis officielle avec les indications principales et les voies de droit.
+Le conseil communal ordonne la vidéosurveillance après avoir obtenu l'approbation de la Police cantonale. La décision est communiquée dans l'organe de
+publication officiel de la commune avec les indications principales et les voies
+de droit. *
 6
 
 Le conseil communal informe la Police cantonale de l'identité de ses interlocuteurs afin que ceux-ci puissent lui remettre les enregistrements sans tarder
@@ -934,7 +936,7 @@ Art. 50
 Vidéosurveillance pour protéger les bâtiments publics
 1
 Les personnes responsables des locaux doivent, dans des situations relevant
-de l'article 124, alinéa 1 LPol, communiquer à la Police cantonale les informations au sens de l'article 49, alinéa 2, lettres a à h et expliquer dans quelle me sure une protection accrue est requise et la vidéosurveillance, nécessaire à la
+de l'article 124, alinéa 1 LPol, communiquer à la Police cantonale les informations au sens de l'article 49, alinéa 2, lettres a à h et expliquer dans quelle mesure une protection accrue est requise et la vidéosurveillance, nécessaire à la
 protection du bâtiment et des personnes qui l'utilisent. Au besoin, elles doivent
 fournir des informations supplémentaires à la Police cantonale.
 2
@@ -959,7 +961,7 @@ Art. 52
 Signalisation
 1
 La vidéosurveillance dans les lieux publics au sens de l'article 123 LPol doit
-être signalée de manière bien visible sur les voies d'accès principales à l'exté rieur et à proximité du lieu surveillé, au moyen de pictogrammes assortis d'indications dans les deux langues officielles et avec mention de la commune compétente.
+être signalée de manière bien visible sur les voies d'accès principales à l'extérieur et à proximité du lieu surveillé, au moyen de pictogrammes assortis d'indications dans les deux langues officielles et avec mention de la commune compétente.
 2
 
 La vidéosurveillance au sens de l'article 124 LPol est signalée de manière
@@ -1179,7 +1181,7 @@ RSB 152.221.141.1
 
 2
 
-Le commandant ou la commandante de la Police cantonale statue sur l'admission d'une personne à l'école de police et à la formation d'assistant de sé curité. Il ou elle définit les critères d'aptitude et les examens appropriés.
+Le commandant ou la commandante de la Police cantonale statue sur l'admission d'une personne à l'école de police et à la formation d'assistant de sécurité. Il ou elle définit les critères d'aptitude et les examens appropriés.
 Art. 62
 Fin de la formation
 1
@@ -1242,8 +1244,7 @@ le montant à rembourser diminue de 1/36 à chaque mois de service complet effec
 Art. 67
 Renonciation au remboursement
 1
-Il est possible, d'entente avec l'Office du personnel, de renoncer à exiger le
-remboursement du montant dû si
+Il est possible de renoncer à exiger le remboursement du montant dû si *
 a
 b
 c
@@ -1267,10 +1268,6 @@ de la législation sur le personnel.
 Le commandant ou la commandante de la Police cantonale peut dispenser de
 l'école de police les candidats et candidates démontrant avoir réussi une formation de base équivalente.
 
-551.111
-
-24
-
 5.6 Indemnisation de prestations spéciales
 5.6.1 Service de piquet
 Art. 69
@@ -1278,6 +1275,11 @@ Compétence
 1
 Le service de piquet est ordonné par le commandant ou la commandante de
 la Police cantonale.
+
+551.111
+
+24
+
 Art. 70
 Allocation
 1
@@ -1324,11 +1326,6 @@ Principe
 1
 L'exercice de fonctions annexes est rétribué au moyen d'une allocation de
 fonction mensuelle assurée, selon les conditions prévues à l'alinéa 2.
-
-25
-
-551.111
-
 2
 
 Les fonctions annexes peuvent être exercées pour une durée déterminée ou
@@ -1341,6 +1338,10 @@ doivent se distinguer clairement de la fonction de base d'un collaborateur
 ou d'une collaboratrice de la Police cantonale;
 ne peuvent, en relation avec la fonction principale, être de portée insignifiante et
 ne sauraient être rétribuées d'une autre manière.
+
+25
+
+551.111
 
 Art. 73
 Genres et montants
@@ -1381,11 +1382,6 @@ Le commandant ou la commandante de la Police cantonale peut verser aux
 collaborateurs et collaboratrices effectuant des services d'ordre mettant en
 danger leur vie ou leur intégrité corporelle une allocation forfaitaire de 150
 francs par intervention.
-
-551.111
-
-26
-
 Art. 76
 
 Exercice de fonctions particulières dans le cadre du service
@@ -1402,6 +1398,10 @@ L'allocation est versée par engagement, sous forme de montant forfaitaire:
 50 francs pour les cadres SO de niveau 1,
 80 francs pour les cadres SO de niveau 2,
 110 francs pour les cadres SO des niveaux 3 et 4.
+
+551.111
+
+26
 
 Art. 77
 
@@ -1443,10 +1443,6 @@ lors d'événements non planifiables survenant alors qu'ils ne sont pas en servi
 
 L'allocation s'élève à un montant forfaitaire de 100 francs par engagement.
 
-27
-
-551.111
-
 Art. 80
 Repas
 1
@@ -1455,10 +1451,18 @@ aux articles 103 et 105 de l'ordonnance du 18 mai 2005 sur le personnel
 (OPers)1), si
 a
 b
+1)
 
 la période de service est d'au moins neuf heures et
 que le repas doive impérativement être pris durant l'exécution du service.
+RSB 153.011.1
+
+27
+
+551.111
+
 2
+
 Le commandant ou la commandante de la Police cantonale réglemente les
 services d'équipe et de nuit autorisant l'indemnisation d'un repas selon les besoins opérationnels de la Police cantonale.
 3
@@ -1475,8 +1479,7 @@ Art. 82
 Champ d'application
 1
 Les réglementations de la présente section et le bonus temps pour le travail
-de nuit selon l'article 119 OPers sont applicables jusqu'à la classe de traitement
-23.
+de nuit selon l'article 119 OPers sont applicables jusqu'à la classe de traitement 23.
 
 5.6.5 Équipement
 Art. 83
@@ -1493,26 +1496,27 @@ de points par catégorie.
 
 Les points non utilisés au terme de l'année civile ne font pas l'objet d'un versement.
 
-1)
-
-RSB 153.011.1
-
-551.111
-
-28
-
 6 Dispositions finales
 Art. 84
 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
-b
+
+1)
 
 ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments; OEmo) 1), annexe 5C,
+cantonale (ordonnance sur les émoluments; OEmo)1), annexe 5C,
+
+RSB 154.21
+
+551.111
+b
+
+28
+
 ordonnance du 15 décembre 2004 sur l'exécution du droit fédéral sur les
-armes (ordonnance cantonale sur les armes, OCArm) 2).
+armes (ordonnance cantonale sur les armes, OCArm)2).
 
 Art. 85
 Abrogation d'actes législatifs
@@ -1545,8 +1549,11 @@ b
 c
 d
 e
-
-1)
+f
+g
+h
+i
+k
 2)
 
 Coordinateurs et coordinatrices d'engagement par hélicoptère
@@ -1559,18 +1566,6 @@ Accompagnateurs et accompagnatrices de vol
 CHF 100
 Formateurs et formatrices de milice de CHF 100 à CHF 250, en fonction
 du travail effectué
-
-RSB 154.21
-RSB 943.511.1
-
-29
-f
-g
-h
-i
-k
-
-551.111
 Spécialistes de montagne exécutant des missions de recherche en haute
 montagne ou dans des zones d'accès difficile
 CHF 150
@@ -1583,9 +1578,12 @@ traces numériques
 CHF 150
 Policiers et policières en engagement point fort particulier de CHF 150 à
 CHF 250
+RSB 943.511.1
 
+29
 Berne, le 20 novembre 2019
 
+551.111
 Au nom du Conseil-exécutif,
 le président: Ammann
 le chancelier: Auer
@@ -1598,10 +1596,14 @@ Tableau des modifications par date de décision
 Décision
 20.11.2019
 24.02.2021
+19.10.2022
+23.11.2022
 
 Entrée en vigueur
 01.01.2020
 01.04.2021
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -1611,12 +1613,18 @@ Référence ROB
 
 Texte législatif
 Art. 60 al. 1
+Art. 49 al. 5
+Art. 67 al. 1
 
 première version
+modifié
+modifié
 modifié
 
 19-078
 21-020
+22-088
+22-110
 
 31
 
@@ -1628,14 +1636,20 @@ Elément
 Décision
 
 Texte législatif
+Art. 49 al. 5
 Art. 60 al. 1
+Art. 67 al. 1
 
 20.11.2019
+19.10.2022
 24.02.2021
+23.11.2022
 
 Entrée en vigueur
 01.01.2020
+01.01.2023
 01.04.2021
+01.01.2023
 
 Modification
 
@@ -1643,6 +1657,10 @@ Référence ROB
 
 première version
 modifié
+modifié
+modifié
 
 19-078
+22-088
 21-020
+22-110
