@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "704.1"
 title: "Gesetz über die Wege des Freizeitverkehrs"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/704.1/versions/1955/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/704.1/versions/3198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19335"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les itinéraires de mobilité de loisirs
 
 (LIML)
 
-du 14.09.2011 (état 01.01.2012)
+du 14.09.2011 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -37,17 +37,17 @@ ordonne:
 
 ###### Art. 2 Définition et champ d'application
 
-<sup>1</sup> On entend par itinéraire de mobilité de loisirs tout itinéraire permettant un déplacement non motorisé, dont la vocation principale est liée aux activités de loisirs ou de détente. La mobilité de loisirs est distincte de la mobilité liée aux activités professionnelles et scolaires et au pendularisme qui se concentrent principalement dans les zones urbaines et les agglomérations.
+<sup>1</sup> On entend par itinéraire de mobilité de loisirs tout itinéraire permettant un déplacement non motorisé ou avec assistance électrique, dont la vocation principale est liée aux activités de loisirs ou de détente. La mobilité de loisirs est distincte de la mobilité douce quotidienne qui fait l’objet d’une législation spéciale. \*
 
 <sup>2</sup> La présente loi s’applique aux itinéraires approuvés de mobilité de loisirs.
 
 <sup>3</sup> Les itinéraires de mobilité de loisirs se distinguent notamment entre:
 
-- a) les itinéraires de chemins pédestres qui correspondent aux réseaux réglés par la loi fédérale sur les chemins pour piétons et de chemins de randonnée pédestre. Au niveau cantonal, les réseaux de chemins de randonnée pédestre se subdivisent en:
+- a) \* les itinéraires de chemins pédestres qui correspondent aux réseaux réglés par la loi fédérale sur les chemins pour piétons et de chemins de randonnée pédestre. Au niveau cantonal, les réseaux de chemins de randonnée pédestre se subdivisent en:
   -  un réseau principal qui dessert notamment les liaisons internationales et intercantonales, les itinéraires nationaux et cantonaux, les tours pédestres de massifs montagneux, les zones de valeur reconnues, les lieux historiques et culturels, les cols, les bisses et rives importants, les installations touristiques et les arrêts de transports publics,
-  -  des itinéraires pédestres cantonaux,
+  -  …
   -  un réseau secondaire correspondant aux liaisons d'importance régionale ou locale;
-- b) les itinéraires de voies cyclables, qui comprennent notamment des bandes cyclables et des pistes cyclables;
+- b) \* les itinéraires de voies cyclables;
 - c) les itinéraires de pistes pour vélo tout terrain (VTT), y compris les pistes de descente VTT;
 - d) les itinéraires de chemins de randonnée hivernale à pied et à raquette ainsi que les pistes de ski de fond.
 
@@ -57,9 +57,11 @@ ordonne:
 
 <sup>2</sup> Les communes sont compétentes pour l’établissement des plans, l'aménagement, la signalisation, l’entretien et la conservation de ces itinéraires et ouvrages qui y sont liés, sous réserve de l’axe cyclable cantonal Oberwald - St-Gingolph. Il en va de même des mesures de police, sous réserve des compétences spécifiques d’autres autorités.
 
-<sup>3</sup> Le canton est en charge de l’aménagement de l’axe cyclable cantonal Oberwald - St-Gingolph et des liaisons avec les principales gares ferroviaires. L’aménagement, la signalisation, l’entretien et la conservation de cet axe sont gérés par le canton, avec la collaboration des communes en particulier lorsque des voies publiques communales sont concernées. Est réservée la délégation de l’entretien de cet axe conformément aux principes fixés par la législation cantonale sur l’aménagement des cours d’eau.
+<sup>2<sup>bis</sup></sup> Les communes ont l’obligation de réexaminer intégralement et, au besoin, de remanier tous les 10 ans les plans des itinéraires et ouvrages qui y sont liés, sis sur leurs territoires. \*
 
-<sup>4</sup> Dans le cadre de l'accomplissement de leurs tâches, les communes collaborent selon les modalités prévues par la législation en la matière.
+<sup>3</sup> Le canton est en charge de l’aménagement de l’axe cyclable cantonal Oberwald – St-Gingolph et des liaisons avec les principales gares ferroviaires. L’aménagement, la signalisation, l’entretien et la conservation de cet axe sont gérés par le canton, en concertation et avec la collaboration des communes, en particulier lorsque des voies publiques communales sont concernées. Le département peut déléguer aux communes ou à des tiers certaines tâches d'entretien. La délégation fait l'objet d'une publication dans le Bulletin officiel. \*
+
+<sup>4</sup> Dans le cadre de l'accomplissement de leurs tâches, les communes mènent des réflexions globales et collaborent avec les communes voisines selon les modalités prévues par la législation en la matière. \*
 
 ###### Art. 4 Coordination et collaboration
 
@@ -75,7 +77,7 @@ ordonne:
 
 ###### Art. 5 Procédure d'enquête publique
 
-<sup>1</sup> Les plans sont déposés publiquement pendant trente jours par les soins de la commune de situation au bureau communal. La mise à l’enquête est portée à la connaissance du public par insertion dans le Bulletin officiel.
+<sup>1</sup> Les plans sont déposés publiquement pendant 30 jours par les soins de la commune de situation au bureau communal. La mise à l’enquête est portée à la connaissance du public par insertion dans le Bulletin officiel. \*
 
 <sup>2</sup> Le règlement d’exécution détermine la forme et le contenu des plans et des documents les accompagnant en vue d’une mise à l’enquête publique.
 
@@ -87,11 +89,13 @@ ordonne:
 
 <sup>1</sup> Dès le dépôt des plans, les immeubles touchés ne peuvent subir aucune modification qui entrave l’exécution du projet déposé.
 
-###### Art. 7 Oppositions
+###### Art. 7 Oppositions et transmission du dossier \*
 
 <sup>1</sup> Les oppositions doivent être motivées et adressées par écrit à la commune de situation dans le délai de trente jours dès la publication dans le Bulletin officiel.
 
-<sup>2</sup> Après l'échéance du délai d'opposition, la commune transmet les plans mis à l'enquête accompagnés des oppositions éventuelles et de son préavis au service cantonal en charge de la coordination des procédures.
+<sup>2</sup> Dans les 3 mois après l'échéance du délai d'opposition, la commune transmet les plans mis à l'enquête accompagnés des oppositions éventuelles et de son préavis au service cantonal en charge de la coordination des procédures. \*
+
+<sup>3</sup> Une prolongation de délai peut être demandée auprès du service cantonal en charge de la coordination des procédures et, cas échéant, doit être dûment motivée. Ledit service est compétent pour évaluer la nécessité d’une nouvelle mise à l’enquête publique. \*
 
 ###### Art. 8 Traitement des oppositions - Approbation des plans - Effets juridiques
 
@@ -113,13 +117,13 @@ ordonne:
 
 ###### Art. 10 Libre circulation et mesures de police
 
-<sup>1</sup> La commune garantit dans le cadre de la législation en vigueur une libre circulation si possible sans danger sur les itinéraires de mobilité de loisirs et prend les mesures juridiques propres à en assurer l'accès au public.
+<sup>1</sup> La commune garantit dans le cadre de la législation en vigueur une libre circulation sans danger majeur sur les itinéraires de mobilité de loisirs et prend les mesures juridiques propres à en assurer l'accès au public. \*
 
 <sup>2</sup> Elle ordonne l’arrêt des travaux contraires à la présente loi ainsi que le rétablissement de l’état antérieur.
 
 ###### Art. 11 Superposition et croisement d'itinéraires de types différents
 
-<sup>1</sup> Les itinéraires doivent être établis de manière à ce que, dans la mesure du possible, les itinéraires de types différents ne se superposent pas. Dans tous les cas, des mesures particulières telles que l’interdiction d’accès ou la fixation de priorité, doivent être prises en cas de croisement ou de superposition de voies.
+<sup>1</sup> Les itinéraires doivent être établis de manière à ce que la cohabitation entre les utilisateurs soit possible. Si nécessaire, il conviendra de séparer les itinéraires de types différents, en particulier pour des raisons sécuritaires. Dans tous les cas, des mesures organisationnelles et/ou constructives adaptées doivent être prises en cas de croisement ou de superposition de voies. \*
 
 ###### Art. 12 Règles de priorité sur les itinéraires de chemins pédestres
 
@@ -127,9 +131,13 @@ ordonne:
 
 ###### Art. 13 Remplacement
 
-<sup>1</sup> Si des voies de mobilité de loisirs contenus dans les plans en force doivent être supprimées totalement ou partiellement, de manière provisoire ou définitive, l’auteur de la suppression doit pourvoir à un remplacement convenable par des voies de mobilité de loisirs existantes ou à créer, en tenant compte des conditions locales, et ceci tout particulièrement dans les cas prévus par la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre. Toutefois, les pistes de descente VTT ne doivent pas faire l’objet d’un remplacement.
+<sup>1</sup> Si des voies de mobilité de loisirs contenues dans les plans en force doivent être supprimées totalement ou partiellement, l’auteur de la suppression doit pourvoir à un remplacement convenable et équivalent par des voies de mobilité de loisirs existantes ou à créer, en tenant compte des conditions locales, et ceci tout particulièrement dans les cas prévus par la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre. Toutefois, les pistes de descente VTT ne doivent pas faire l’objet d’un remplacement. \*
 
-<sup>2</sup> Les articles 5 et suivants de la présente loi sont applicables à la suppression et au remplacement.
+<sup>1<sup>bis</sup></sup> L’auteur de la suppression prend en charge les frais de remplacement convenable et équivalent. \*
+
+<sup>2</sup> Les articles 3 et suivants de la présente loi sont applicables à la suppression et au remplacement. \*
+
+<sup>2<sup>bis</sup></sup> Si l’auteur de la suppression n’est pas l’autorité compétente en vertu de l’article 3 de la présente loi, cette dernière doit être consultée. Elle approuve ou refuse la proposition de remplacement. Elle reste compétente pour engager la procédure d’approbation au sens de la présente loi. \*
 
 ## 2.3 Financement
 
@@ -139,9 +147,9 @@ ordonne:
 
 <sup>2</sup> Pour l’axe cyclable cantonal Oberwald - St-Gingolph, le canton assume tous les frais concernant sa construction s’il est situé sur propriété communale et à hauteur de 70 pour cent s’il est sur propriété cantonale, le solde étant financé par l’ensemble des communes du canton. L’entretien sur propriété cantonale et les coûts supplémentaires d’entretien sur propriété communale sont assumés à raison de 70 pour cent par le canton et de 30 pour cent par l’ensemble des communes du canton. Pour la signalisation, le canton finance 70 pour cent des frais et l’ensemble des communes du canton 30 pour cent.
 
-<sup>3</sup> Le canton alloue des subventions aux communes pour les travaux relatifs à l’établissement de plans, à l’aménagement, à la réfection, à l’amélioration et à la signalisation. L’entretien courant ne fait pas l’objet d’un subventionnement.
+<sup>3</sup> Le canton peut octroyer des subventions aux communes pour les travaux relatifs à l’établissement de plans, à l’aménagement, à la réfection, à l’amélioration et à la signalisation reconnue comme officielle des itinéraires de mobilité de loisirs au sens de la présente loi, à l’exception des pistes de descente VTT. L’entretien courant ne fait pas l’objet d’un subventionnement. \*
 
-<sup>4</sup> Le taux de subvention est de 50 pour cent pour les itinéraires de chemins de randonnée pédestre faisant partie du réseau principal ainsi que pour les itinéraires pédestres cantonaux. Les pistes de descente VTT ne sont pas subventionnées. De plus, seules des signalisations officielles peuvent faire l’objet d’un subventionnement.
+<sup>4</sup> Le montant de la subvention peut s’élever jusqu’à 50 pour cent du montant des coûts à la charge de la commune. L’octroi de la subvention dépend notamment de l’intérêt cantonal, de l’importance de l’itinéraire, en particulier selon son classement dans le cadre des itinéraires de chemins pédestres, et du montant de l’investissement. \*
 
 <sup>5</sup> Le canton peut allouer des subventions à des organisations privées spécialisées, notamment à l’association faîtière valaisanne de la randonnée, pour leurs activités dans le cadre de la présente loi.
 
@@ -155,6 +163,14 @@ ordonne:
 
 <sup>1</sup> Sauf disposition contraire de la présente loi, la loi sur la procédure et la juridiction administratives s’applique.
 
+###### Art. 16a \* Surveillance
+
+<sup>1</sup> Le département en charge de la mobilité (ci-après: département), sous la haute surveillance du Conseil d’Etat, est l’autorité de surveillance de la mobilité de loisirs au sens de la présente loi.
+
+###### Art. 16b \* Exécution par substitution
+
+<sup>1</sup> Si une tâche légale, notamment lors de l'établissement des plans, la mise en place de la signalisation, la construction d'ouvrages, le remplacement ou la conservation, n’est pas exécutée ou est exécutée partiellement, le département peut, après sommation demeurée sans effet, décider et exécuter les mesures nécessaires à l’accomplissement de ladite tâche aux frais du responsable.
+
 ###### Art. 17 Dispositions pénales
 
 <sup>1</sup> Est puni d'une amende celui qui, intentionnellement ou par négligence:
@@ -163,7 +179,7 @@ ordonne:
 - b) a contrevenu aux ordres prononcés en application de la présente loi et signifiés avec indication de la sanction prévue au présent alinéa;
 - c) contrevient de toute autre manière aux dispositions de la loi ou de ses dispositions d'exécution.
 
-<sup>2</sup> Les communes respectivement le canton pour l’axe cyclable cantonal sont compétents pour réprimer les infractions.
+<sup>2</sup> Les communes sont compétentes pour réprimer les infractions, à l’exception des cas en lien avec l’axe cyclable cantonal et des cas où le contrevenant serait une commune, pour lesquels la compétence relève du département. \*
 
 # 4 Dispositions finales
 
@@ -197,9 +213,53 @@ RCV BO/Abl. 38/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 14.09.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 38/2011 |
+| 15.09.2022 | 01.01.2023 | Art. 2 al. 1 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 2 al. 3, a) | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 2 al. 3, a), 2. | abrogé | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 2 al. 3, b) | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 3 al. 2<sup>bis</sup> | introduit | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 3 al. 3 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 3 al. 4 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 5 al. 1 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 7 | titre modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 7 al. 2 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 7 al. 3 | introduit | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 10 al. 1 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 11 al. 1 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 al. 1 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 al. 2 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 al. 2<sup>bis</sup> | introduit | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 14 al. 3 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 14 al. 4 | modifié | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 16a | introduit | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 16b | introduit | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 17 al. 2 | modifié | RO/AGS 2023-034 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 14.09.2011 | 01.01.2012 | première version | BO/Abl. 38/2011 |
+| Art. 2 al. 1 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 2 al. 3, a) | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 2 al. 3, a), 2. | 15.09.2022 | 01.01.2023 | abrogé | RO/AGS 2023-034 |
+| Art. 2 al. 3, b) | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 3 al. 2<sup>bis</sup> | 15.09.2022 | 01.01.2023 | introduit | RO/AGS 2023-034 |
+| Art. 3 al. 3 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 3 al. 4 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 5 al. 1 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 7 | 15.09.2022 | 01.01.2023 | titre modifié | RO/AGS 2023-034 |
+| Art. 7 al. 2 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 7 al. 3 | 15.09.2022 | 01.01.2023 | introduit | RO/AGS 2023-034 |
+| Art. 10 al. 1 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 11 al. 1 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 13 al. 1 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 13 al. 1<sup>bis</sup> | 15.09.2022 | 01.01.2023 | introduit | RO/AGS 2023-034 |
+| Art. 13 al. 2 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 13 al. 2<sup>bis</sup> | 15.09.2022 | 01.01.2023 | introduit | RO/AGS 2023-034 |
+| Art. 14 al. 3 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 14 al. 4 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
+| Art. 16a | 15.09.2022 | 01.01.2023 | introduit | RO/AGS 2023-034 |
+| Art. 16b | 15.09.2022 | 01.01.2023 | introduit | RO/AGS 2023-034 |
+| Art. 17 al. 2 | 15.09.2022 | 01.01.2023 | modifié | RO/AGS 2023-034 |
