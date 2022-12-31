@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200882/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/236334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 551.1
 
 Polizeigesetz (PolG)
-vom 10.02.2019 (Stand 01.04.2021)
+vom 10.02.2019 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 37 der Kantonsverfassung1),
@@ -48,7 +48,7 @@ andere kantonale Behörden sowie die Gemeinden im Rahmen der ihnen
 nach diesem Gesetz übertragenen Aufgaben oder Befugnisse.
 2
 Im Bereich der Strafverfolgung sind die besonderen Bestimmungen von Bund
-und Kanton massgebend, insbesondere die Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) 2).
+und Kanton massgebend, insbesondere die Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)2).
 
 2 Grundsätze der polizeilichen Aufgabenerfüllung
 Art. 3
@@ -77,13 +77,13 @@ Rechte und die Menschenwürde.
 Erfüllen die Mitarbeiterinnen und Mitarbeiter der Behörden gemäss Artikel 2
 Absatz 1 ihre Amts- und Berufspflicht, wie es das Gesetz gebietet oder erlaubt,
 verhalten sie sich rechtmässig, auch wenn die Tat nach dem Schweizerischen
-Strafgesetzbuch vom 21. Dezember 1937 (StGB) 1) oder einem anderen Gesetz
+Strafgesetzbuch vom 21. Dezember 1937 (StGB)2) oder einem anderen Gesetz
 mit Strafe bedroht ist.
 Art. 4
 Polizeiliche Generalklausel
 1
-Die Behörden gemäss Artikel 2 Absatz 1 treffen auch ohne besondere gesetzliche Grundlage unaufschiebbare Massnahmen, um unmittelbar drohende oder
-eingetretene schwere Störungen der öffentlichen Sicherheit und Ordnung
+Die Behörden gemäss Artikel 2 Absatz 1 treffen auch ohne besondere gesetzliche Grundlage unaufschiebbare Massnahmen, um unmittelbar drohende
+oder eingetretene schwere Störungen der öffentlichen Sicherheit und Ordnung
 abzuwehren oder zu beseitigen.
 Art. 5
 Verhältnismässigkeit
@@ -92,9 +92,8 @@ Polizeiliches Handeln muss geeignet, notwendig und zumutbar sein.
 2
 
 Von mehreren geeigneten Massnahmen haben die Behörden gemäss Artikel
-2 Absatz 1 diejenige zu treffen, welche die Einzelnen und die Allgemeinheit voraussichtlich am wenigsten beeinträchtigt. Eine Massnahme darf nicht zu einem
-Nachteil führen, der in einem erkennbaren Missverhältnis zum angestrebten
-Erfolg steht.
+2 Absatz 1 diejenige zu treffen, welche die Einzelnen und die Allgemeinheit
+voraussichtlich am wenigsten beeinträchtigt. Eine Massnahme darf nicht zu einem Nachteil führen, der in einem erkennbaren Missverhältnis zum angestrebten Erfolg steht.
 3
 
 Eine Massnahme ist aufzuheben, wenn ihr Zweck erreicht ist oder sich zeigt,
@@ -112,7 +111,7 @@ Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar die
 öffentliche Sicherheit und Ordnung stört oder gefährdet oder für das Verhalten
 einer dritten Person verantwortlich ist, das zu einer solchen Störung oder Gefährdung führt.
 
-1)
+2)
 
 SR 311.0
 
@@ -218,9 +217,8 @@ Sie erfüllt überdies die Aufgaben, die ihr das Bundesrecht, interkantonales
 Recht oder kantonale Erlasse übertragen.
 3
 
-Die Aufgaben, Zuständigkeiten und Verantwortlichkeiten nach der besonderen
-Gesetzgebung der Sicherheits- und Rettungsorganisationen bleiben von der
-Regelung gemäss Absatz 1 Buchstabe d unberührt.
+Die Aufgaben, Zuständigkeiten und Verantwortlichkeiten nach der besonderen Gesetzgebung der Sicherheits- und Rettungsorganisationen bleiben von
+der Regelung gemäss Absatz 1 Buchstabe d unberührt.
 
 5
 
@@ -289,7 +287,8 @@ Die Regierungsstatthalterinnen und Regierungsstatthalter können den Einsatz
 der Kantonspolizei und der Gemeinden anfordern und besondere Aufträge erteilen, soweit es für die Erfüllung ihrer sicherheitspolizeilichen Aufgaben gemäss Artikel 11 des Gesetzes vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)1) erforderlich ist.
 2
 
-Die Kantonspolizei und die Gemeinden haben im Rahmen dieses Auftrags sowie ihrer Möglichkeiten die Pflicht zum Handeln.
+Die Kantonspolizei und die Gemeinden haben im Rahmen dieses Auftrags
+sowie ihrer Möglichkeiten die Pflicht zum Handeln.
 Art. 15
 Kantonale Fachstelle zur Bekämpfung häuslicher Gewalt
 1
@@ -306,7 +305,7 @@ häuslicher Gewalt durchführt.
 2
 Die Mitarbeiterinnen und Mitarbeiter der Stelle gemäss Absatz 1 sowie die
 von dieser beauftragten Fachpersonen sind von den Anzeigepflichten gemäss
-Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 2)
+Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)2)
 befreit, sofern es sich um eine strafbare Handlung zum Nachteil einer Person
 handelt, die als gefährdende Person ein Angebot zur Verhinderung häuslicher
 Gewalt in Anspruch nimmt, und die Aufgabenerfüllung durch die Stelle gemäss
@@ -491,7 +490,7 @@ Die Kündigungsfrist beträgt zwei Jahre, Kündigungstermin ist jeweils der 30.
 April oder der 30. September.
 3
 
-Wird der Umfang der in einem Ressourcenvertrag vereinbarten Leistung dauerhaft über- oder unterschritten, so ist der Vertrag anzupassen.
+Wird der Umfang der in einem Ressourcenvertrag vereinbarten Leistung dauerhaft über- oder unterschritten, so ist der Vertrag anzupassen.
 Art. 27
 Jahresplanung und Steuerung
 1
@@ -572,8 +571,8 @@ Art. 34
 Ruhender Verkehr
 1
 Die Sicherheitsdirektion überträgt die Überwachung des ruhenden Verkehrs
-mit Bussenerhebung und entsprechender Anzeige an die Gemeinden, wenn sie
-dies beantragen und die Voraussetzungen gemäss Artikel 38 erfüllt sind. *
+mit Bussenerhebung und entsprechender Anzeige an die Gemeinden, wenn
+sie dies beantragen und die Voraussetzungen gemäss Artikel 38 erfüllt sind. *
 
 551.1
 
@@ -677,7 +676,7 @@ Sicherheitsdirektion auf Gesuch hin eine Verfügung. *
 
 Die Verfügungen der Sicherheitsdirektion gemäss Absatz 3 und 4 können
 beim Verwaltungsgericht angefochten werden. Das Verfahren richtet sich nach
-dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1). *
+dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
 Art. 43
 Zuständigkeitskonflikte
 1
@@ -763,7 +762,7 @@ Der Regierungsrat hört die Gemeindeverbände vorgängig an.
 3
 
 Die massgebende Wohnbevölkerung richtet sich nach Artikel 7 des Gesetzes
-vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) 1).
+vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)1).
 
 4.3.4 Kostentragung bei Veranstaltungen im Allgemeinen
 Art. 50
@@ -941,7 +940,7 @@ Art. 65
 Kostentragung
 1
 Der ausserkantonale Einsatz bernischer Polizeikräfte darf in der Regel erst
-angeordnet werden, wenn der ersuchende Kanton den Ersatz der Kosten zu gesichert hat, einschliesslich der Verpflichtungen, die sich aus der Haftung für
+angeordnet werden, wenn der ersuchende Kanton den Ersatz der Kosten zugesichert hat, einschliesslich der Verpflichtungen, die sich aus der Haftung für
 Schaden und den Leistungen bei Krankheit, Unfall, Invalidität oder Tod von Mitarbeiterinnen und Mitarbeitern der Kantonspolizei ergeben.
 2
 
@@ -986,8 +985,7 @@ Privatdetektivinnen, Privatdetektive und private Sicherheitsunternehmen haben al
 Gemeindeorganen führen könnte.
 3
 
-Die Verletzung einer Verhaltenspflicht gemäss Absatz 1 oder 2 wird mit Busse
-bestraft.
+Die Verletzung einer Verhaltenspflicht gemäss Absatz 1 oder 2 wird mit Busse bestraft.
 
 6 Vollzugshilfe
 Art. 68
@@ -1122,7 +1120,7 @@ Wer dazu aufgefordert wird, ist verpflichtet, seine Personalien bekannt zu geben
 3
 
 Die Verweigerung der Bekanntgabe der Personalien ist gemäss Artikel 15 des
-Gesetzes vom 9. April 2009 über das kantonale Strafrecht (KStrG) 1) strafbar.
+Gesetzes vom 9. April 2009 über das kantonale Strafrecht (KStrG)1) strafbar.
 
 7.2.3 Vorladung, Vorführung und Zuführung
 Art. 79
@@ -1164,8 +1162,7 @@ a
 
 an Personen, deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt,
 b
-an Personen, die zu einer Freiheitsstrafe verurteilt sind oder gegen die
-eine freiheitsentziehende Massnahme gemäss StGB verhängt worden ist,
+an Personen, die zu einer Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende Massnahme gemäss StGB verhängt worden ist,
 c
 an Personen, gegen die eine freiheitsentziehende Massnahme nicht strafrechtlicher Art verhängt worden ist,
 d
@@ -1174,7 +1171,8 @@ e
 an ausländerrechtlich weggewiesenen oder in ausländerrechtliche Haft
 genommenen Personen.
 2
-Vorbehältlich besonderer gesetzlicher Regelung sind erkennungsdienstlich erhobene Daten zu vernichten, sobald die Identität der Person festgestellt worden oder der Grund für die Erhebung der Daten weggefallen ist.
+Vorbehältlich besonderer gesetzlicher Regelung sind erkennungsdienstlich
+erhobene Daten zu vernichten, sobald die Identität der Person festgestellt worden oder der Grund für die Erhebung der Daten weggefallen ist.
 
 7.2.5 Befragung
 Art. 82
@@ -1265,7 +1263,8 @@ Art. 86
 2. Massnahmen
 1
 In Fällen häuslicher Gewalt können die Wegweisung und die Fernhaltung die
-gemeinsame Wohnung, den Arbeitsort und weitere regelmässige Aufenthaltsorte sowie die unmittelbare Umgebung der gefährdeten Personen und diesen nahestehenden Personen umfassen.
+gemeinsame Wohnung, den Arbeitsort und weitere regelmässige Aufenthaltsorte sowie die unmittelbare Umgebung der gefährdeten Personen und diesen
+nahestehenden Personen umfassen.
 Art. 87
 3. Beratung
 1
@@ -1282,9 +1281,10 @@ Die Wegweisung und die Fernhaltung aus der gemeinsamen Wohnung dürfen
 für längstens 20 Tage angeordnet werden.
 2
 
-Hat die gefährdete Person innert 14 Tagen um die gerichtliche Anordnung von
-Schutzmassnahmen ersucht, verlängern sich die Wegweisung oder die Fernhaltung und allfällige in diesem Zusammenhang weitere verfügte Massnahmen
-bis zum Entscheid des Zivilgerichts, längstens aber um 14 Tage, falls das Zivilgericht nicht etwas anderes bestimmt.
+Hat die gefährdete Person innert 14 Tagen um die gerichtliche Anordnung
+von Schutzmassnahmen ersucht, verlängern sich die Wegweisung oder die
+Fernhaltung und allfällige in diesem Zusammenhang weitere verfügte Massnahmen bis zum Entscheid des Zivilgerichts, längstens aber um 14 Tage, falls
+das Zivilgericht nicht etwas anderes bestimmt.
 3
 
 Das Zivilgericht informiert die Kantonspolizei über den Eingang des Gesuchs
@@ -1311,8 +1311,7 @@ a
 b
 
 vorschriftswidrig auf öffentlichem Grund abgestellt sind,
-öffentliche Arbeiten oder die bestimmungsgemässe Nutzung des öffentlich
-zugänglichen Raums behindern oder gefährden oder
+öffentliche Arbeiten oder die bestimmungsgemässe Nutzung des öffentlich zugänglichen Raums behindern oder gefährden oder
 c
 eine erhebliche Gefährdung für Personen, Tiere oder Sachen von namhaftem Wert darstellen.
 2
@@ -1507,7 +1506,8 @@ eine andere Person beizuziehen. Es wird ein Protokoll erstellt und ausgehändigt
 3
 
 Wenn in den Fällen von Absatz 1 Buchstabe a bis d die Einwilligung der berechtigten Person nicht vorliegt, hat die Kantonspolizei einen schriftlichen Auftrag der örtlich zuständigen Regierungsstatthalterin oder des örtlich zuständigen Regierungsstatthalters einzuholen, es sei denn, es liege Gefahr in Verzug.
-Beim Handeln ohne schriftlichen Auftrag ist über das Vorgehen und dessen Begründung ein besonderes Protokoll zu erstellen.
+Beim Handeln ohne schriftlichen Auftrag ist über das Vorgehen und dessen
+Begründung ein besonderes Protokoll zu erstellen.
 
 7.2.11 Sicherstellung
 Art. 101
@@ -1646,8 +1646,7 @@ sie vermisst wird,
 e
 sie entlaufen oder entwichen ist oder
 f
-die Voraussetzungen für eine Vorladung gegeben sind und sie eine solche
-wiederholt nicht befolgt hat.
+die Voraussetzungen für eine Vorladung gegeben sind und sie eine solche wiederholt nicht befolgt hat.
 2
 Die Ausschreibung wird widerrufen, sobald der Grund weggefallen ist.
 Art. 107
@@ -1659,8 +1658,7 @@ a
 eine Person gemäss Artikel 106 Absatz 1 Buchstabe d und e ausschreiben,
 b
 die Überwachung des Fernmeldeverkehrs ausserhalb des Strafverfahrens
-nach den Vorschriften des Bundesgesetzes vom 18. März 2016 betreffend
-die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)1) anordnen,2)
+nach den Vorschriften des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)1) anordnen,2)
 c
 eine öffentliche Fahndung mit Bild und Angaben zur Person durchführen,
 d
@@ -1682,19 +1680,23 @@ Art. 108
 Die Kantonspolizei kann eine öffentliche Fahndung mit Bild und Angaben zur
 Person anordnen, wenn
 a
-b
-1)
-2)
 
 der begründete Verdacht besteht, dass die gesuchte Person sich selber
 oder Dritte in erheblichem Mass gefährden könnte, und
-andere Ermittlungsmethoden erfolglos waren oder aussichtslos sind.
+
+1)
+
 SR 780.1
 Durch die Redaktionskommission am 17. Mai 2019 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
 
+2)
+
 551.1
+b
 
 34
+
+andere Ermittlungsmethoden erfolglos waren oder aussichtslos sind.
 
 Art. 109
 Automatisierte Fahrzeugfahndung
@@ -1728,12 +1730,11 @@ Art. 110
 Daten über Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container können zur verdeckten Registrierung oder gezielten Kontrolle in Fahndungssysteme aufgenommen werden.
 2
 
-Eine Ausschreibung dieser Art ist zulässig zur Strafverfolgung und zur Abwehr
-von Gefahren für die öffentliche Sicherheit oder zur Wahrung der inneren Sicherheit, wenn
+Eine Ausschreibung dieser Art ist zulässig zur Strafverfolgung und zur Abwehr von Gefahren für die öffentliche Sicherheit oder zur Wahrung der inneren
+Sicherheit, wenn
 a
 
-tatsächliche Anhaltspunkte dafür vorliegen, dass die betroffene Person
-eine schwere Straftat plant oder begeht,
+tatsächliche Anhaltspunkte dafür vorliegen, dass die betroffene Person eine schwere Straftat plant oder begeht,
 b
 die Gesamtbeurteilung einer Person, insbesondere aufgrund der bisher
 von ihr begangenen Straftaten, erwarten lässt, dass sie auch künftig
@@ -1758,8 +1759,8 @@ wenn
 a
 b
 
-ernsthafte Anzeichen dafür bestehen, dass Verbrechen oder Vergehen vor
-der Ausführung stehen, und
+ernsthafte Anzeichen dafür bestehen, dass Verbrechen oder Vergehen
+vor der Ausführung stehen, und
 andere Massnahmen zur Informationsbeschaffung aussichtslos wären
 oder unverhältnismässig erschwert würden.
 
@@ -1806,8 +1807,7 @@ Zum Aufbau oder zur Aufrechterhaltung der Legende können Urkunden hergestellt o
 
 3
 
-Von der Legende darf erst Gebrauch gemacht werden, wenn die Genehmigung für eine verdeckte Vorermittlung gemäss Artikel 116 Absatz 1 oder für
-eine verdeckte Ermittlung gemäss StPO vorliegt.
+Von der Legende darf erst Gebrauch gemacht werden, wenn die Genehmigung für eine verdeckte Vorermittlung gemäss Artikel 116 Absatz 1 oder für eine verdeckte Ermittlung gemäss StPO vorliegt.
 Art. 116
 Genehmigung
 1
@@ -1834,14 +1834,14 @@ zugänglichen Orten verdeckt beobachten und dabei Bild- und Tonaufnahmen
 machen, wenn
 a
 
-ernsthafte Anzeichen dafür bestehen, dass Verbrechen oder Vergehen vor
-der Ausführung stehen, und
+ernsthafte Anzeichen dafür bestehen, dass Verbrechen oder Vergehen
+vor der Ausführung stehen, und
 b
 andere Massnahmen zur Informationsbeschaffung aussichtslos wären
 oder unverhältnismässig erschwert würden.
 2
 Sie kann zu diesem Zweck technische Überwachungsgeräte einsetzen, um
-den Standort von Personen oder Sachen festzustellen. 1)
+den Standort von Personen oder Sachen festzustellen.1)
 Art. 119
 Genehmigung
 1
@@ -1928,8 +1928,7 @@ Die Auswertung der Videoaufzeichnungen erfolgt durch die Kantonspolizei.
 
 3
 
-Ergeben sich bei der Auswertung konkrete Verdachtsgründe auf andere Straftaten, die mit der abzuklärenden Tat in keinem Zusammenhang stehen, werden
-die entsprechenden Videoaufzeichnungen ebenfalls ausgewertet.
+Ergeben sich bei der Auswertung konkrete Verdachtsgründe auf andere Straftaten, die mit der abzuklärenden Tat in keinem Zusammenhang stehen, werden die entsprechenden Videoaufzeichnungen ebenfalls ausgewertet.
 4
 
 Nach der Auswertung unterliegen die Videoaufzeichnungen den Bestimmungen der StPO.
@@ -2002,8 +2001,7 @@ Absatz 1 StPO und den dafür notwendigen Urkunden ausstatten. Diese Massnahme be
 3
 
 Ist die Schutzbedürftigkeit nicht mehr gegeben oder hält sich die gefährdete
-Person nicht an die ihr erteilten Auflagen, hebt die Kantonspolizei die Massnahmen auf. Sie teilt dem kantonalen Zwangsmassnahmengericht die Aufhebung
-einer Massnahme gemäss Absatz 2 mit.
+Person nicht an die ihr erteilten Auflagen, hebt die Kantonspolizei die Massnahmen auf. Sie teilt dem kantonalen Zwangsmassnahmengericht die Aufhebung einer Massnahme gemäss Absatz 2 mit.
 
 551.1
 
@@ -2118,14 +2116,12 @@ Sie kann die Kosten für Leistungen beigezogener oder beauftragter Dritter,
 die ihr im Zusammenhang mit der eigenen Leistungserbringung entstehen, weiterverrechnen.
 3
 
-Soweit sie ihre Leistungen im Rahmen von Interventionen nach diesem Artikel
-entschädigt erhält, reduziert sich eine Kostenbeteiligung der Gemeinden nach
-Unterabschnitt 4.3.3.
+Soweit sie ihre Leistungen im Rahmen von Interventionen nach diesem Artikel entschädigt erhält, reduziert sich eine Kostenbeteiligung der Gemeinden
+nach Unterabschnitt 4.3.3.
 Art. 138
 An Organisationseinheiten des Kantons
 1
-Die Kantonspolizei kann einzelne Leistungen im Sinne von Artikel 41 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen
-(FLG)1) verrechnen.
+Die Kantonspolizei kann einzelne Leistungen im Sinne von Artikel 14 des Finanzhaushaltsgesetzes vom 15. Juni 2022 (FHG)1) verrechnen. *
 2
 
 Der Regierungsrat bezeichnet die verrechenbaren Leistungen sowie die Bemessungsgrundlagen oder die Gebührenhöhe durch Verordnung.
@@ -2142,21 +2138,23 @@ Ergänzendes Recht
 1
 Im Übrigen gelten die Bestimmungen des FLG.
 
+9 Datenschutz und Datenbearbeitung
+Art. 141
+Datenbearbeitung
+1
+Die Datenbearbeitung richtet sich nach den Bestimmungen des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)2), soweit dieses Gesetz nicht etwas
+anderes bestimmt. Das Bundesrecht und spezialgesetzliche Bestimmungen
+bleiben vorbehalten.
 1)
+2)
 
 BSG 620.0
+BSG 152.04
 
 43
 
 551.1
 
-9 Datenschutz und Datenbearbeitung
-Art. 141
-Datenbearbeitung
-1
-Die Datenbearbeitung richtet sich nach den Bestimmungen des Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 1), soweit dieses Gesetz nicht etwas
-anderes bestimmt. Das Bundesrecht und spezialgesetzliche Bestimmungen
-bleiben vorbehalten.
 2
 
 Die Behörden gemäss Artikel 2 Absatz 1 sind befugt, Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten, soweit
@@ -2187,15 +2185,6 @@ ein verbesserter Schutz erreicht wird.
 3
 
 Bearbeitet sie Personendaten in einem Datenbearbeitungssystem des Bundes, sind die Vorgaben des Bundesrechts massgebend.
-
-1)
-
-BSG 152.04
-
-551.1
-
-44
-
 Art. 144
 
 Übermittlung von Personendaten
@@ -2208,6 +2197,14 @@ durch die empfangende Behörde erforderlich ist.
 
 Vorbehalten bleiben im internationalen Verkehr die besonderen Rechtshilfebestimmungen des Bundesrechts, insbesondere der StPO und des Bundesgesetzes vom 20. März 1981 über internationale Rechtshilfe in Strafsachen
 (Rechtshilfegesetz, IRSG)1).
+1)
+
+SR 351.1
+
+551.1
+
+44
+
 3
 
 Der direkte Informationsaustausch auf Ersuchen oder ohne Ersuchen mit Polizei- und Strafverfolgungsbehörden anderer Staaten, die mit der Schweiz über
@@ -2229,16 +2226,6 @@ Gemeinden zu melden.
 
 Besteht oder droht eine ernsthafte Gefahr für hochwertige Rechtsgüter wie
 namentlich Leib und Leben, sind die Behörden des Kantons und der Gemeinden ohne Rücksicht auf Geheimhaltungspflichten verpflichtet, der Kantonspolizei sofort Meldung zu erstatten.
-1)
-2)
-
-SR 351.1
-SR 362.2
-
-45
-
-551.1
-
 Art. 147
 4. Elektronischer Datenaustausch
 1
@@ -2246,18 +2233,24 @@ Die Kantonspolizei kann mit den Polizeibehörden des Bundes und der Kantone bei 
 zur Erkennung oder Bekämpfung von Verbrechen und Vergehen oder zur Suche nach vermissten oder entwichenen Personen auf elektronischem Weg zusammenarbeiten.
 2
 
-Sie kann soweit zur Aufgabenerfüllung erforderlich
-
 a
-
-Schnittstellen zwischen eigenen polizeilichen Datenbearbeitungssystemen und jenen des Bundes und anderer Kantone einrichten und
 b
+
+2)
+
+Sie kann soweit zur Aufgabenerfüllung erforderlich
+Schnittstellen zwischen eigenen polizeilichen Datenbearbeitungssystemen und jenen des Bundes und anderer Kantone einrichten und
 mit den Polizeibehörden des Bundes und anderer Kantone gemeinsame
 Datenbearbeitungssysteme betreiben.
+SR 362.2
+
+45
+
+551.1
+
 3
-Sie kann einzelne ihrer Datenbearbeitungssysteme anderen Polizei-, Strafverfolgungs- und Gerichtsbehörden, den Gemeinden, Organisationen gemäss Artikel 66 Absatz 1, dem Strassenverkehrs- und Schifffahrtsamt sowie dem Institut
-für Rechtsmedizin der Universität Bern im Abrufverfahren zugänglich machen,
-soweit dies zur Erfüllung derer Aufgaben erforderlich ist.
+
+Sie kann einzelne ihrer Datenbearbeitungssysteme anderen Polizei-, Strafverfolgungs- und Gerichtsbehörden, den Gemeinden, Organisationen gemäss Artikel 66 Absatz 1, dem Strassenverkehrs- und Schifffahrtsamt sowie dem Institut für Rechtsmedizin der Universität Bern im Abrufverfahren zugänglich machen, soweit dies zur Erfüllung derer Aufgaben erforderlich ist.
 4
 
 Zugriffsberechtigung, Beschränkungen und Einzelheiten unterstehen den
@@ -2281,11 +2274,6 @@ es zur Erfüllung der gesetzlichen Aufgaben der Kantonspolizei erforderlich
 ist.
 2
 Für Behörden gemäss Artikel 2 Absatz 1 Buchstabe b gelten die Bestimmungen von Absatz 1 sinngemäss.
-
-551.1
-
-46
-
 Art. 149
 Datensicherheit
 1
@@ -2302,6 +2290,11 @@ der durch sie bearbeiteten Personendaten nach Massgabe von Absatz 1 und 2.
 Die Kantonspolizei kann Private, die im Rahmen der ihnen übertragenen Aufgaben oder Leistungen zum direkten Zugriff, zur selbstständigen Bearbeitung
 oder Einsichtnahme auf die von der Kantonspolizei bearbeiteten Daten berechtigt sind, einer Personensicherheitsprüfung unterziehen. Das Verfahren richtet
 sich sinngemäss nach Artikel 160 ff.
+
+551.1
+
+46
+
 Art. 150
 Überwachung
 1
@@ -2335,11 +2328,6 @@ zivilrechtliche Handlungsfähigkeit.
 3
 In den vom Gesetz vorgesehenen Fällen stellen die Gemeinden ein Leumundszeugnis mit den gesetzlich umschriebenen zusätzlichen Informationen
 aus.
-
-47
-
-551.1
-
 Art. 152
 Polizeilicher Informationsbericht
 1
@@ -2357,6 +2345,10 @@ Informationsberichts. *
 
 Sofern das rechtliche Gehör nicht von der ersuchenden Behörde gewährt
 wird, hat die Kantonspolizei der betroffenen Person Gelegenheit zu einer Stellungnahme zu geben.
+
+47
+
+551.1
 
 10 Organisations- und Personalrecht der Kantonspolizei
 10.1 Allgemeine Bestimmungen
@@ -2393,17 +2385,11 @@ Personalkategorien
 Die Kantonspolizei setzt sich zusammen aus
 a
 b
-
-Polizistinnen und Polizisten,
-polizeilichen Sicherheitsassistentinnen und -assistenten,
-
-551.1
-
-48
-
 c
 d
 
+Polizistinnen und Polizisten,
+polizeilichen Sicherheitsassistentinnen und -assistenten,
 Aspirantinnen und Aspiranten sowie
 Mitarbeiterinnen und Mitarbeitern ohne Polizeiausbildung.
 2
@@ -2412,6 +2398,11 @@ Der Regierungsrat kann weitere Kategorien durch Verordnung festlegen.
 
 Polizistinnen und Polizisten verfügen über einen eidgenössischen Fachausweis oder ein mindestens gleichwertiges Diplom einer höheren Fachprüfung.
 Polizeiliche Sicherheitsassistentinnen und -assistenten besitzen einen Fachausweis. Ausnahmen davon bestimmt die Polizeikommandantin oder der Polizeikommandant.
+
+551.1
+
+48
+
 Art. 156
 Polizeistatus und Polizeiplan
 1
@@ -2442,10 +2433,6 @@ Art. 158
 1
 Für Mitarbeiterinnen und Mitarbeiter der Kantonspolizei gilt die kantonale Personalgesetzgebung, soweit die Polizeigesetzgebung keine abweichenden Bestimmungen vorsieht.
 
-49
-
-551.1
-
 10.2.2 Allgemeine Anstellungsvoraussetzungen
 Art. 159
 1
@@ -2453,9 +2440,13 @@ Das Anstellungsverhältnis bei der Kantonspolizei setzt einen guten Leumund
 voraus.
 2
 
-Polizistinnen und Polizisten sowie polizeiliche Sicherheitsassistentinnen und
--assistenten müssen neben der Anforderung gemäss Absatz 1 die Polizeischule oder den Sicherheitsassistentenlehrgang bestanden haben (polizeiliche
-Grundschulung).
+Polizistinnen und Polizisten sowie polizeiliche Sicherheitsassistentinnen und assistenten müssen neben der Anforderung gemäss Absatz 1 die Polizeischule
+oder den Sicherheitsassistentenlehrgang bestanden haben (polizeiliche Grundschulung).
+
+49
+
+551.1
+
 3
 
 In die Polizeischule oder den Sicherheitsassistentenlehrgang gemäss Absatz
@@ -2464,9 +2455,7 @@ die erforderlichen geistigen, charakterlichen, kommunikativen und körperlichen
 Voraussetzungen verfügt.
 4
 
-Polizistinnen und Polizisten sowie polizeiliche Sicherheitsassistentinnen und
--assistenten sind während der ganzen Dauer der Polizeischule oder des Sicherheitsassistentenlehrgangs und sechs Monate nach Aufnahme als Mitarbeiterinnen und Mitarbeiter für den Polizeidienst auf Probe angestellt. Das Probezeitverhältnis kann in Ausnahmefällen um weitere sechs Monate verlängert
-werden.
+Polizistinnen und Polizisten sowie polizeiliche Sicherheitsassistentinnen und assistenten sind während der ganzen Dauer der Polizeischule oder des Sicherheitsassistentenlehrgangs und sechs Monate nach Aufnahme als Mitarbeiterinnen und Mitarbeiter für den Polizeidienst auf Probe angestellt. Das Probezeitverhältnis kann in Ausnahmefällen um weitere sechs Monate verlängert werden.
 
 10.2.3 Personensicherheitsprüfung
 Art. 160
@@ -2483,11 +2472,6 @@ und darauf Einfluss nehmen können.
 2
 Die zu prüfende Person muss der Durchführung der Prüfung zustimmen und
 ist verpflichtet, an der Feststellung des Sachverhalts mitzuwirken.
-
-551.1
-
-50
-
 Art. 161
 Gegenstand
 1
@@ -2499,7 +2483,6 @@ allfällige Straffälligkeit sowie ihre finanzielle Lage.
 a
 b
 c
-d
 
 Die Daten können erhoben werden
 aus den Datenbearbeitungssystemen gemäss Artikel 143, welche die
@@ -2508,7 +2491,14 @@ aus den Datenbearbeitungssystemen des Bundes oder der Kantone, soweit die Kanton
 ist,
 aus den Registern der Betreibungs- und Konkursbehörden der Kantone
 und der Einwohnerkontrollen oder
-durch Befragung von Drittpersonen und der betroffenen Person, wenn diese zustimmt.
+
+551.1
+d
+
+50
+
+durch Befragung von Drittpersonen und der betroffenen Person, wenn
+diese zustimmt.
 
 Art. 162
 Rechtsschutz und Folgen
@@ -2539,11 +2529,6 @@ Stellvertretung werden vom Regierungsrat angestellt. Für die Anstellung der
 Mitarbeiterinnen und Mitarbeiter der Kantonspolizei mit Polizeistatus werden
 von der Sicherheitsdirektorin bzw. vom Sicherheitsdirektor vereidigt. Die Polizeikommandantin oder der Polizeikommandant kann weitere Dienstzweige
 oder einzelne Mitarbeiterinnen und Mitarbeiter zur Vereidigung bestimmen. *
-
-51
-
-551.1
-
 3
 
 Im Rahmen der Vereidigung wird wie folgt ein Eid oder ein Gelübde abgelegt:
@@ -2555,6 +2540,10 @@ Art. 164
 Vor Stellenantritt kann das Arbeitsverhältnis unter Einhaltung einer Frist von
 sieben Tagen nach Eröffnung der Verfügung gekündigt werden, wenn die Aufnahme- oder Anstellungsvoraussetzungen nicht mehr gegeben sind oder die
 betroffene Person die Stelle aus triftigen Gründen nicht antreten kann.
+
+51
+
+551.1
 
 10.2.6 Besondere Bestimmungen
 Art. 165
@@ -2570,8 +2559,7 @@ leihweise und auf Kosten des Kantons abgegeben.
 Art. 166
 Legitimation
 1
-Polizistinnen und Polizisten sowie polizeiliche Sicherheitsassistentinnen und
--assistenten belegen ihre Berechtigung zum polizeilichen Handeln durch das
+Polizistinnen und Polizisten sowie polizeiliche Sicherheitsassistentinnen und assistenten belegen ihre Berechtigung zum polizeilichen Handeln durch das
 Tragen der Uniform oder durch das Vorweisen des Polizeiausweises.
 2
 
@@ -2584,11 +2572,6 @@ Dienstort
 1
 Die Polizeikommandantin oder der Polizeikommandant kann einen Dienstort
 anordnen, soweit es der zweckmässige und wirtschaftliche Personaleinsatz erfordert. Dabei ist nach Möglichkeit auf die persönlichen Verhältnisse der Betroffenen Rücksicht zu nehmen.
-
-551.1
-
-52
-
 Art. 168
 Wohnsitzpflicht
 1
@@ -2607,6 +2590,11 @@ Bereitschaft und besondere Leistungen
 1
 Die Polizeikommandantin oder der Polizeikommandant kann bei ausserordentlichen Ereignissen die gesamte Kantonspolizei oder Teile davon in erhöhte
 Bereitschaft setzen.
+
+551.1
+
+52
+
 2
 
 Die Mitarbeiterinnen und Mitarbeiter können bei besonderen Ereignissen
@@ -2634,6 +2622,7 @@ e
 f
 g
 h
+i
 
 befristete oder unbefristete Übernahme von zusätzlichen Aufgaben sowie
 besondere Tätigkeiten und Funktionen,
@@ -2644,11 +2633,6 @@ polizeiliche Sondereinsätze mit Gefährdungspotenzial,
 Übernahme von besonderen Funktionen im Ordnungsdienst,
 Bereithaltung und Garagierung von privaten Fahrzeugen für den polizeilichen Einsatz,
 Erreichbarkeit ausserhalb von Dienst- und Pikettzeiten,
-
-53
-i
-
-551.1
 spontanes Einrücken aus den Ferien oder der übrigen Freizeit bei ausserordentlichen, nicht planbaren Ereignissen.
 
 Art. 170
@@ -2659,11 +2643,15 @@ Zeit zu polizeilichem Handeln im Kantonsgebiet berechtigt, wenn Verbrechen
 oder Vergehen oder Gefährdungen Anlass dazu geben und im Dienst befindliche Mitarbeiterinnen und Mitarbeiter nicht innert nützlicher Frist verfügbar sind.
 Art. 171
 
-Mitteilung von dienstlichen Wahrnehmungen über Mitarbeiterinnen
-und Mitarbeiter
+Mitteilung von dienstlichen Wahrnehmungen über Mitarbeiterinnen und Mitarbeiter
 1
 Wahrnehmungen aus der polizeilichen Ermittlungstätigkeit über eine Mitarbeiterin oder einen Mitarbeiter der Kantonspolizei sind der Anstellungsbehörde
 mitzuteilen.
+
+53
+
+551.1
+
 2
 
 Die Ermittlungstätigkeit gemäss Absatz 1 muss sich auf ein Verbrechen oder
@@ -2690,11 +2678,6 @@ Art. 174
 Grundsätze
 1
 Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei sind gehalten, jederzeit die dienstlichen Pflichten zu befolgen sowie die Disziplin und das gute Ansehen der Kantonspolizei zu wahren.
-
-551.1
-
-54
-
 2
 
 Gegen Mitarbeiterinnen und Mitarbeiter der Kantonspolizei, die vorsätzlich
@@ -2718,13 +2701,17 @@ und Bedingungen verbunden werden.
 
 Die Anstellungsbehörde ist zuständig zum Erlass der Massnahmen.
 
+551.1
+
+54
+
 4
 
 Während der Dauer eines Verfahrens kann ein anstehender Funktionswechsel oder eine anstehende Beförderung aufgeschoben werden.
 5
 
-Vorbehalten bleibt die Beendigung des Arbeitsverhältnisses gemäss Artikel 22
-und 25 f. des Personalgesetzes vom 16. September 2004 (PG) 1).
+Vorbehalten bleibt die Beendigung des Arbeitsverhältnisses gemäss Artikel
+22 und 25 f. des Personalgesetzes vom 16. September 2004 (PG)1).
 
 10.2.8 Ausführungsbestimmungen
 Art. 176
@@ -2745,18 +2732,10 @@ Grundsätze
 1
 Die Haftung des Kantons und das Verfahren richten sich grundsätzlich nach
 den Bestimmungen des PG.
-1)
-
-BSG 153.01
-
-55
-
-551.1
-
 2
 
 Die Haftung der Gemeinden und das Verfahren richten sich grundsätzlich
-nach den Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG) 2).
+nach den Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG)2).
 3
 
 Die persönliche Haftung von Organen des Kantons und der Gemeinden ist
@@ -2768,6 +2747,17 @@ Besondere Haftungsregeln
 1
 Die Haftung und die Leistung einer Genugtuung für rechtmässige Handlungen
 der Polizeiorgane des Kantons oder der Ordnungsorgane der Gemeinden gegen Personen im Sinne von Artikel 6 sind ausgeschlossen.
+
+1)
+2)
+
+BSG 153.01
+BSG 170.11
+
+55
+
+551.1
+
 2
 
 Der Kanton oder die Gemeinde kann aus Billigkeit für den Schaden einstehen, den seine Polizeiorgane bzw. ihre Ordnungsorgane rechtmässig gegenüber Personen verursacht haben, wenn diesen nicht zugemutet werden kann,
@@ -2793,15 +2783,6 @@ Personen- und Sachschäden von Mitarbeiterinnen und Mitarbeitern der Kantonspoli
 1
 Für Personen- und Sachschäden von Mitarbeiterinnen und Mitarbeitern der
 Kantonspolizei gilt Artikel 54 PG.
-
-2)
-
-BSG 170.11
-
-551.1
-
-56
-
 2
 
 Liegen besondere Umstände vor, kann die Kantonspolizei auf Gesuch hin ergänzende Leistungen an die Geschädigte oder den Geschädigten oder die Hinterbliebenen erbringen, sofern der erlittene Schaden nicht anderweitig ersetzt
@@ -2815,7 +2796,11 @@ Art. 182
 Rechtsschutz für Mitarbeiterinnen und Mitarbeiter der Kantonspolizei
 1
 Werden Mitarbeiterinnen und Mitarbeiter der Kantonspolizei infolge der Ausübung ihres Amts in ein Verfahren gezogen oder veranlasst, ihre Rechtsansprüche geltend zu machen, übernimmt der Kanton auf Gesuch hin die Verfahrens- und Anwaltskosten.
+
+551.1
 2
+
+56
 
 Das Rechtsschutzgesuch kann abgelehnt werden,
 
@@ -2824,8 +2809,8 @@ a
 wenn die Kantonspolizei die Mitarbeiterin oder den Mitarbeiter angezeigt
 hat oder der Kanton Gegenpartei ist,
 b
-wenn die Anstellungsbehörde ein personalrechtliches Verfahren gegen die
-Mitarbeiterin oder den Mitarbeiter eingeleitet hat oder
+wenn die Anstellungsbehörde ein personalrechtliches Verfahren gegen
+die Mitarbeiterin oder den Mitarbeiter eingeleitet hat oder
 c
 wenn der Fall von geringfügiger Bedeutung ist.
 3
@@ -2850,10 +2835,6 @@ Artikel 111 ff., der verdeckten Vorermittlung gemäss Artikel 114 ff. sowie der
 Observation gemäss Artikel 118 ff. kann Beschwerde beim Verwaltungsgericht
 geführt werden.
 
-57
-
-551.1
-
 13 Übergangs- und Schlussbestimmungen
 Art. 185
 Auswirkungen auf bestehende Ressourcenverträge
@@ -2868,6 +2849,11 @@ Ressourcenvertrags in Abzug zu bringen.
 Einzelne Anpassungen oder Ergänzungen von Ressourcenverträgen gemäss
 Absatz 1 können durch Zusatzvertrag vereinbart werden und richten sich nach
 neuem Recht.
+
+57
+
+551.1
+
 Art. 186
 Auswirkungen auf übrige bestehende Verträge
 1
@@ -2887,9 +2873,9 @@ Folgende Erlasse werden geändert:
 2.
 3.
 
-Gesetz vom 9. April 2009 über das kantonale Strafrecht (KStrG) 1),
+Gesetz vom 9. April 2009 über das kantonale Strafrecht (KStrG)1),
 Strassengesetz vom 4. Juni 2008 (SG)2),
-Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG) 3).
+Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG)3).
 
 Art. 188
 Aufhebung von Erlassen
@@ -2905,17 +2891,6 @@ Art. 189
 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-1)
-2)
-3)
-
-BSG 311.1
-BSG 732.11
-BSG 871.11
-
-551.1
-
-58
 
 A1 Anhang 1 zu Artikel 48
 Art. A1-1 Pauschale für Interventionskosten
@@ -2928,7 +2903,9 @@ d
 e
 f
 g
-h
+1)
+2)
+3)
 
 bei Gemeinden mit bis zu 1000 Einwohnern: 0.60 Franken,
 bei Gemeinden mit zwischen 1001 bis 2000 Einwohnern: 1 Franken,
@@ -2937,6 +2914,15 @@ bei Gemeinden mit zwischen 4001 bis 10'000 Einwohnern: 4 Franken,
 bei Gemeinden ab 10'001 Einwohnern: 5 Franken,
 bei der Stadt Thun: 7.80 Franken,
 bei der Stadt Biel: 17 Franken,
+BSG 311.1
+BSG 732.11
+BSG 871.11
+
+551.1
+h
+
+58
+
 bei der Stadt Bern: 17.30 Franken.
 
 Bern, 27. März 2018
@@ -2944,10 +2930,6 @@ Bern, 27. März 2018
 Im Namen des Grossen Rates
 Die Präsidentin: Zybach
 Der Generalsekretär: Trees
-
-59
-
-551.1
 
 Auszug aus dem Protokoll des Regierungsrates vom 6. März 2019
 Der Regierungsrat, nach Zusammenstellung der Protokolle über die Volksabstimmung vom 10. Februar 2019, beurkundet, dass das Polizeigesetz (PolG)
@@ -2958,7 +2940,7 @@ RRB Nr. 1272 vom 20. November 2019:
 1. Das Polizeigesetz vom 10. Februar 2019 tritt am 1. Januar 2020 in Kraft.
 2. Artikel 54 bis 57, Artikel 83 Absatz 1 Buchstabe h, Artikel 84 Absatz 4 sowie
 Artikel 118 bis 120 werden erst ab einem späteren vom Regierungsrat festzulegenden Zeitpunkt anwendbar.1)
-3. Artikel 35a des Polizeigesetzes vom 8. Juni 1997 bleibt bis zu einem späteren vom Regierungsrat festzulegenden Zeitpunkt anwendbar. 2)
+3. Artikel 35a des Polizeigesetzes vom 8. Juni 1997 bleibt bis zu einem späteren vom Regierungsrat festzulegenden Zeitpunkt anwendbar.2)
 
 1)
 2)
@@ -2966,9 +2948,9 @@ Artikel 118 bis 120 werden erst ab einem späteren vom Regierungsrat festzulegen
 RRB Nr. 542 vom 13. Mai 2020, BAG 20-048
 Anwendbar bis zum 31. Mai 2020, BAG 20-048
 
-551.1
+59
 
-60
+551.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -3000,6 +2982,7 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+15.06.2022
 
 Inkrafttreten
 01.01.2020
@@ -3030,6 +3013,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
 
 Element
 Erlass
@@ -3060,9 +3044,11 @@ Art. 163 Abs. 1
 Art. 163 Abs. 2
 Art. 169 Abs. 4
 Art. 176 Abs. 3
+Art. 138 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -3120,10 +3106,11 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
-
-61
+22-098
 
 551.1
+
+60
 
 Änderungstabelle - nach Artikel
 Element
@@ -3150,6 +3137,7 @@ Art. 59 Abs. 2
 Art. 60 Abs. 2
 Art. 60 Abs. 3
 Art. 125 Abs. 2
+Art. 138 Abs. 1
 Art. 152 Abs. 3
 Art. 163 Abs. 1
 Art. 163 Abs. 2
@@ -3180,6 +3168,7 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+15.06.2022
 24.02.2021
 24.02.2021
 24.02.2021
@@ -3210,6 +3199,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
 01.04.2021
 01.04.2021
 01.04.2021
@@ -3218,6 +3208,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -3270,6 +3261,7 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+22-098
 21-020
 21-020
 21-020
