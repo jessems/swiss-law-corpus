@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC)"
 short: "LPC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-804-20220101-fr-xml-9.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-804-20230101-fr-xml-11.xml"
 format: "akn"
 ---
 
 831.30
 
-Loi fédérale <br>sur les prestations complémentaires à l’AVS et à l’AI**<sup>[^1]∗</sup>**
+Loi fédérale <br>sur les prestations complémentaires à l’AVS et à l’AI<sup>[^1]</sup>
 
 (Loi sur les prestations complémentaires, LPC)
 
-du 6 octobre 2006[^2] (Etat le 1<sup>er</sup> janvier 2022)
+du 6 octobre 2006[^2] (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -178,19 +178,19 @@ Pour les personnes qui ne vivent pas en permanence ni pour une période de plus 
 
 - a.[^32]
   les montants destinés à la couverture des besoins vitaux, soit, par année:
-  - 1. 19 610 francs pour les personnes seules,
-  - 2. 29 415 francs pour les couples,
-  - 3.[^33] 10 260 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI et âgés de 11 ans et plus; la totalité du montant déterminant étant prise en compte pour les deux premiers enfants, les deux tiers pour deux autres enfants et un tiers pour chacun des enfants suivants,
-  - 4.[^34] 7 200 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI et âgés de moins de 11 ans; ce montant est applicable au premier enfant; le montant applicable à chaque enfant supplémentaire est obtenu par réduction d’un sixième du montant applicable à l’enfant qui précède; le montant pour le cinquième enfant s’applique aussi aux enfants suivants;
+  - 1. 20 100 francs pour les personnes seules,
+  - 2. 30 150 francs pour les couples,
+  - 3.[^33] 10 515 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI et âgés de 11 ans et plus; la totalité du montant déterminant étant prise en compte pour les deux premiers enfants, les deux tiers pour deux autres enfants et un tiers pour chacun des enfants suivants,
+  - 4.[^34] 7380 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI et âgés de moins de 11 ans; ce montant est applicable au premier enfant; le montant applicable à chaque enfant supplémentaire est obtenu par réduction d’un sixième du montant applicable à l’enfant qui précède; le montant pour le cinquième enfant s’applique aussi aux enfants suivants;
 - b.[^35]
   le loyer d’un appartement et les frais accessoires y relatifs; en cas de présentation d’un décompte final des frais accessoires, ni demande de restitution, ni paiement rétroactif ne peuvent être pris en considération; le montant annuel maximal reconnu est de:
-  - 1. pour une personne vivant seule: 16 440 francs dans la région 1, 15 900 francs dans la région 2 et 14 520 francs dans la région 3,
+  - 1. pour une personne vivant seule: 17 580 francs dans la région 1, 17 040 francs dans la région 2 et 15 540 francs dans la région 3,
   - 2.
     si plusieurs personnes vivent dans le même ménage:
-    - – pour la deuxième personne: un supplément de 3000 francs dans chacune des trois régions
-    - – pour la troisième personne: un supplément de 2160 francs dans la région 1 et de 1800 francs dans les régions 2 et 3
-    - – pour la quatrième personne: un supplément de 1920 francs dans la région 1, 1800 francs dans la région 2 et 1560 francs dans la région 3,
-  - 3. 6000 francs supplémentaires si la location d’un appartement permettant la circulation d’une chaise roulante est nécessaire;
+    - – pour la deuxième personne: un supplément de 3240 francs dans la région 1, 3180 francs dans la région 2 et 3240 francs dans la région 3
+    - – pour la troisième personne: un supplément de 2280 francs dans la région 1 et de 1920 francs dans les régions 2 et 3
+    - – pour la quatrième personne: un supplément de 2100 francs dans la région 1, 1980 francs dans la région 2 et 1680 francs dans la région 3,
+  - 3. 6420 francs supplémentaires si la location d’un appartement permettant la circulation d’une chaise roulante est nécessaire;
 - c.[^36] la valeur locative, en lieu et place du loyer, pour les personnes qui habitent dans un immeuble sur lequel elles ou une autre personne comprise dans le calcul de la prestation complémentaire ont un droit de propriété, un usufruit ou un droit d’habitation; la let. b est applicable par analogie.
 
 <sup>1bis</sup> Si plusieurs personnes vivent dans le même ménage, le montant maximal reconnu au titre du loyer est calculé individuellement pour chaque ayant droit ou pour chaque personne comprise dans le calcul commun des prestations complémentaires en vertu de l’art. 9, al. 2, puis la somme des montants pris en compte est divisée par le nombre de personnes vivant dans le ménage. Les suppléments ne sont accordés que pour les deuxième, troisième et quatrième personnes.[^37]
@@ -240,7 +240,7 @@ Les revenus déterminants comprennent:
 - d. les rentes, pensions et autres prestations périodiques, y compris les rentes de l’AVS et de l’AI;
 - e. les prestations touchées en vertu d’un contrat d’entretien viager ou de toute autre convention analogue;
 - f. les allocations familiales;
-- g.[^50] ...
+- g.[^50] …
 - h. les pensions alimentaires prévues par le droit de la famille;
 - i.[^51] la réduction des primes accordée pour une période pour laquelle des prestations complémentaires sont attribuées avec effet rétroactif.
 
@@ -629,10 +629,10 @@ Les personnes qui percevaient déjà une prestation complémentaire annuelle au 
 [^29]: RS 832.10
 [^30]: Introduit par le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
 [^31]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
-[^32]: Montants adaptés selon l’art. 1 de l’O 21 du 14 oct. 2020 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI, en vigueur depuis le 1er janv. 2021 (RO 2020 4619).
+[^32]: Montants adaptés selon l’art. 1 de l’O 23 du 12 oct. 2022 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI et dans celui des prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er janv. 2023 (RO 2022 608).
 [^33]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
 [^34]: Introduit par le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
-[^35]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249). Montants adaptés selon l’art. 2 de l’O 23 du 12 oct. 2022 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI et dans celui des prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er janv. 2023 (RO 2022 608).
 [^36]: Introduite par le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
 [^37]: Introduit par le ch. I de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
 [^38]: Introduit par le ch. I de la LF du 22 mars 2019 (Réforme des PC) (RO 2020 585; FF 2016 7249). Nouvelle teneur selon le ch. III de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4525; FF 2019 3941). Voir aussi les disp. trans. de cette mod. à la fin du texte.

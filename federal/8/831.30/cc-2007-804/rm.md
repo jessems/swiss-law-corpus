@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Lescha federala dals 6 d’october 2006 davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (LPS)"
 short: "LPS"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2007-804-20220101-rm-xml-9.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-2007-804-20230101-rm-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart las prestaziuns supplementaras tar l’assicuranza per
 
 (LPS)
 
-dals 6 d’october 2006 (versiun dal 1. da schaner 2022)
+dals 6 d’october 2006 (versiun dal 1. da schaner 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -180,26 +180,26 @@ Tar persunas che na vivan betg permanentamain u betg pli ditg che 3 mais en ina 
 
 - a.[^30]
   sco import per ils bains generals necessaris per viver, per onn:
-  - 1. per persunas che vivan sulettas: 19 610 francs,
-  - 2. per conjugals: 29 415 francs,
-  - 3.[^31] per orfens che han il dretg d’ina renta, e per uffants che han il dretg d’ina renta per uffants da la AVS u da la AI e che han cumplenì il 11. onn da vegliadetgna: 10 260 francs; en quest connex vala l’import cumplain per ils emprims dus uffants, mintgamai dus terzs da quest import per dus ulteriurs uffants e mintgamai in terz da quest import per ils ulteriurs uffants,
-  - 4.[^32] per orfens che han il dretg d’ina renta, e per uffants che han il dretg d’ina renta per uffants da la AVS u da la AI e che n’han betg anc cumplenì il 11. onn da vegliadetgna: 7200 francs; en quest connex vala l’import cumplain per l’emprim uffant; per mintga ulteriur uffant sa reducescha quest import per in sisavel da l’import precedent; l’import per il tschintgavel uffant vala er per ils ulteriurs uffants;
+  - 1. per persunas che vivan sulettas: 20 100 francs,
+  - 2. per conjugals: 30 150 francs,
+  - 3.[^31] per orfens che han il dretg d’ina renta, e per uffants che han il dretg d’ina renta per uffants da la AVS u da la AI e che han cumplenì il 11. onn da vegliadetgna: 10 515 francs; en quest connex vala l’import cumplain per ils emprims dus uffants, mintgamai dus terzs da quest import per dus ulteriurs uffants e mintgamai in terz da quest import per ils ulteriurs uffants,
+  - 4.[^32] per orfens che han il dretg d’ina renta, e per uffants che han il dretg d’ina renta per uffants da la AVS u da la AI e che n’han betg anc cumplenì il 11. onn da vegliadetgna: 7380 francs; en quest connex vala l’import cumplain per l’emprim uffant; per mintga ulteriur uffant sa reducescha quest import per in sisavel da l’import precedent; l’import per il tschintgavel uffant vala er per ils ulteriurs uffants;
 - b.[^33]
   il tschains da locaziun d’ina abitaziun ed ils custs accessorics respectivs; sch’i vegn emess in rendaquint final per ils custs accessorics, na vegn resguardà ni in pajament posteriur ni in rembursament; sco import maximal annual vegnan renconuschids:
-  - 1. per ina persuna che viva suletta: 16 440 francs en la regiun 1, 15 900 francs en la regiun 2 e 14 520 francs en la regiun 3,
+  - 1. per ina persuna che viva suletta: 17 580 francs en la regiun 1, 17 040 francs en la regiun 2 e 15 540 francs en la regiun 3,
   - 2.
     sche pliras persunas vivan en la medema chasada:
-    - – per la segunda persuna supplementarmain: 3000 francs en tut las trais regiuns
-    - – per la terza persuna supplementarmain: 2160 francs en la regiun 1 e 1800 francs en las regiuns 2 e 3
-    - – per la quarta persuna supplementarmain: 1920 francs en la regiun 1, 1800 francs en la regiun 2 e 1560 francs en la regiun 3,
-  - 3. sch’igl è necessari da prender en locaziun in’abitaziun accessibla en sutga cun rodas: supplementarmain 6000 francs;
+    - – per la segunda persuna supplementarmain: 3240 francs en la regiun 1, 3180 francs en la regiun 2 e 3240 francs en la regiun 3
+    - – per la terza persuna supplementarmain: 2280 francs en la regiun 1 e 1920 francs en las regiuns 2 e 3
+    - – per la quarta persuna supplementarmain: 2100 francs en la regiun 1, 1980 francs en la regiun 2 e 1680 francs en la regiun 3,
+  - 3. sch’igl è necessari da prender en locaziun in’abitaziun accessibla en sutga cun rodas: supplementarmain 6420 francs;
 - c.[^34] empè dal tschains da locaziun: la valur da locaziun da l’immobiglia per persunas che abitan en ina immobiglia, sin la quala ellas u in’autra persuna ch’è inclusa en la calculaziun da la prestaziun supplementara, han in dretg da proprietad, da giudida u d’abitar; la litera b vala tenor il senn.
 
 <sup>1bis</sup> Sche pliras persunas vivan en la medema chasada, vegn l’import maximal dals custs da locaziun renconuschids fixà individualmain per mintga persuna che ha il dretg da prestaziuns supplementaras u che vegn inclusa en la calculaziun cuminaivla da las prestaziuns supplementaras tenor l’artitgel 9 alinea 2, e la summa dals imports renconuschids vegn dividida tras il dumber da tut las persunas che vivan en la chasada. Imports supplementars vegnan concedids mo per la segunda fin quarta persuna.[^35]
 
-<sup>1te</sup>
+<sup>1ter</sup>
 
-<sup>r</sup> Per persunas che vivan en furmas d’abitar cuminaivlas e per las qualas i na vegn fatga nagina calculaziun cuminaivla tenor l’artitgel 9 alinea 2, correspunda l’import maximal annual dals custs da locaziun renconuschids a l’import per ina persuna che viva en ina chasada da duas persunas. Il Cussegl federal fixescha, co che l’import maximal vegn calculà per:
+Per persunas che vivan en furmas d’abitar cuminaivlas e per las qualas i na vegn fatga nagina calculaziun cuminaivla tenor l’artitgel 9 alinea 2, correspunda l’import maximal annual dals custs da locaziun renconuschids a l’import per ina persuna che viva en ina chasada da duas persunas. Il Cussegl federal fixescha, co che l’import maximal vegn calculà per:
 
 - a. conjugals che vivan omadus ensemen en ina furma d’abitar cuminaivla;
 - b. persunas che vivan en ina furma d’abitar cuminaivla ensemen cun orfens che han il dretg d’ina renta, u cun uffants che han il dretg d’ina renta per uffants da la AVS u da la AI.[^36]
@@ -293,7 +293,7 @@ Betg quintà na vegn il suandant:
 
 <sup>1</sup> Las prestaziuns supplementaras annualas vegnan finanziadas per tschintg otgavels da la Confederaziun e per trais otgavels dals chantuns.
 
-<sup>2</sup> En cas da persunas che vivan en ina chasa da dimora u en in ospital surpiglia la Confederaziun tschintg otgavels da las prestaziuns supplementaras annualas, uschènavant che la summa da l’import per ils bains necessaris per viver generals tenor l’artitgel 10 alinea 1 litera a cifra 1, da l’import da 13 200 francs per il tschains da locaziun e dals imports per las expensas renconuschidas tenor l’artitgel 10 alinea 3 n’è betg cuvrida tras las entradas imputablas; las entradas che han in connex direct cun la dimora en la chasa da dimora u en l’ospital na vegnan betg resguardadas en quest connex. Il rest vegn finanzià dals chantuns.[^57]
+<sup>2</sup> En cas da persunas che vivan en ina chasa da dimora u en in ospital surpiglia la Confederaziun tschintg otgavels da las prestaziuns supplementaras annualas, uschenavant che la summa da l’import per ils bains necessaris per viver generals tenor l’artitgel 10 alinea 1 litera a cifra 1, da l’import da 13 200 francs per il tschains da locaziun e dals imports per las expensas renconuschidas tenor l’artitgel 10 alinea 3 n’è betg cuvrida tras las entradas imputablas; las entradas che han in connex direct cun la dimora en la chasa da dimora u en l’ospital na vegnan betg resguardadas en quest connex. Il rest vegn finanzià dals chantuns.[^57]
 
 <sup>3</sup> Las contribuziuns da la Confederaziun vegnan finanziadas cun meds generals, uschenavant ch’ellas na pon betg vegnir retratgas da la retenziun tenor l’artitgel 111 LAVS[^58].
 
@@ -630,10 +630,10 @@ Per persunas che retiran prestaziuns supplementaras e che han gia retratg ina pr
 [^27]: SR 832.10
 [^28]: Integrà tras la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
 [^29]: Versiun tenor la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
-[^30]: Imports adattads tenor l’art. 1 da l’O 21 dals 14 d’oct. 2020 davart adattaziuns da las prestaziuns supplementaras tar la AVS/AI, en vigur dapi il 1. da schan. 2021 (AS 2020 4619).
+[^30]: Imports adattads tenor l’art. 1 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns da las prestaziuns supplementaras tar la AVS/AI e da las prestaziuns transitoricas per ils dischoccupads pli attempads, en vigur dapi il 1. da schan. 2023 (AS 2022 608).
 [^31]: Versiun tenor la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
 [^32]: Integrà tras la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
-[^33]: Versiun tenor la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
+[^33]: Versiun tenor la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465). Imports adattads tenor l’art. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns da las prestaziuns supplementaras tar la AVS/AI e da las prestaziuns transitoricas per ils dischoccupads pli attempads, en vigur dapi il 1. da schan. 2023 (AS 2022 608).
 [^34]: Integrà tras la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
 [^35]: Integrà tras la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
 [^36]: Integrà tras la cifra I da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras) (AS 2020 585; BBl 2016 7465). Versiun tenor la cifra III da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da schan. 2021 (AS 2020 4525; BBl 2019 4103). Guardar er disp. trans. da questa midada a la fin dal text.
