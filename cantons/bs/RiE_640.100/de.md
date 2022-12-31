@@ -3,25 +3,22 @@ jurisdiction: "BS"
 number: "RiE 640.100"
 title: "Steuerordnung der Gemeinde Riehen"
 lang: "de"
-version: "2019-06-20"
-source: "https://www.lexfind.ch/tolv/213953/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4815"
 format: "pdf"
 ---
 
 RiE 640.100
 
-Steuerordnung
+Steuern
 
-Steuerordnung der Gemeinde Riehen
-
-1)
-
-Vom 26. März 2003 (Stand 20. Juni 2019)
+Steuerordnung der Gemeinde Riehen *
+Vom 26. März 2003 (Stand 1. Januar 2023)
 Der Einwohnerrat Riehen,
 beschliesst auf Antrag des Gemeinderats und gestützt auf § 2 Abs. 1 und 2 des Gesetzes über die
-direkten Steuern (Steuergesetz) vom 12. April 2000 2), § 9 Abs. 1 Ziff. 5 des Gemeindegesetzes vom
-17. Oktober 1984 3) sowie § 21 Abs. 3 lit. b und § 34 Abs. 1 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 4) folgende Ordnung:
+direkten Steuern (Steuergesetz) vom 12. April 2000 1), § 9 Abs. 1 Ziff. 5 des Gemeindegesetzes vom
+17. Oktober 1984 2) sowie § 21 Abs. 3 lit. b und § 34 Abs. 1 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 3) folgende Ordnung:
 
 A. Allgemeine Bestimmungen
 § 1
@@ -31,7 +28,7 @@ Gegenstand
 
 Diese Ordnung regelt die Steuererhebung der Einwohnergemeinde Riehen.
 
-§ 2 5)
+§ 2*
 
 Steuerarten
 
@@ -55,7 +52,7 @@ Steuerhoheit die Gemeindeverwaltung zuständig, soweit diese Ordnung und die dar
 1
 
 B. Die einzelnen Steuern
-I. Die Einkommens- und Vermögenssteuer 6)
+I. Die Einkommens- und Vermögenssteuer *
 1. Steuerpflicht
 § 4
 
@@ -68,30 +65,23 @@ Natürliche Personen mit persönlicher Zugehörigkeit zu einer anderen Einwohner
 Kantons Basel-Stadt sind aufgrund wirtschaftlicher Zugehörigkeit in Riehen nur steuerpflichtig, wenn
 sie an hier gelegenen Grundstücken Eigentum, dingliche oder diesen wirtschaftlich gleichkommende
 persönliche Nutzungsrechte haben.
+3
+Im Übrigen gelten für die Steuerpflicht die §§ 3–13 des Steuergesetzes sinngemäss.
 1
 
 1)
 2)
 3)
-4)
-5)
-6)
 
-Vom Regierungsrat genehmigt am 29. 4. 2003.
 SG 640.100.
 SG 170.100.
 RiE 111.100.
-§ 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-Titel I. in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008), bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 
 1
 
 RiE 640.100
 
-Steuerordnung
-3
-
-Im Übrigen gelten für die Steuerpflicht die §§ 3–13 des Steuergesetzes sinngemäss.
+Steuern
 
 § 5
 
@@ -116,13 +106,13 @@ Gegen den Entscheid des Gemeinderats kann Rekurs an den Regierungsrat erhoben we
 1
 
 2. Steuerbare Einkünfte
-§ 7 7)
+§ 7*
 Die Ermittlung des steuerbaren Einkommens und Vermögens richtet sich nach den §§ 17–35 bzw.
 den §§ 45–48 des Steuergesetzes.
 1
 
 3. Steuerberechnung
-§ 8 8)
+§ 8*
 
 Grundsatz
 
@@ -136,41 +126,19 @@ Für die Bemessung der kommunalen Steuern ist die rechtskräftige Veranlagung de
 
 Steuerfuss
 
-Der Steuerfuss der Einkommenssteuer und der Steuerfuss der Vermögenssteuer bestimmen sich gemäss § 2 Abs. 2 des Steuergesetzes. 9)
+Der Steuerfuss der Einkommenssteuer und der Steuerfuss der Vermögenssteuer bestimmen sich gemäss § 2 Abs. 2 des Steuergesetzes. *
 2
-Der Einwohnerrat beschliesst den Steuerfuss jeweils vor Beginn der neuen Steuerperiode. Dieser Beschluss unterliegt dem Referendum. 10)
+Der Einwohnerrat beschliesst den Steuerfuss jeweils vor Beginn der neuen Steuerperiode. Dieser Beschluss unterliegt dem Referendum. *
 3
 Wird der Steuerfussbeschluss des Einwohnerrats vom Volk verworfen, so fasst der Einwohnerrat
-einen neuen Beschluss. Wird auch dieser vom Volk abgelehnt, so gelten für die betreffende Steuerperiode Steuerfüsse, die ein ausgeglichenes Produktsummenbudget bewirken. Der Gemeinderat legt die
-entsprechenden Steuerfüsse fest. 11)
+einen neuen Beschluss. *
 1
 
 4. Zeitliche Grundlagen
-§ 10 12)
+§ 10 *
 1
 
 Die zeitlichen Grundlagen richten sich nach den §§ 40–44 bzw. den §§ 53–57 des Steuergesetzes.
-
-7)
-8)
-9)
-10)
-11)
-12)
-
-§ 7 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 8 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 9 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 9 Abs. 2 in der Fassung des ERB vom 27. 8. 2008 (wirksam seit 3. 11. 2008); bezüglich Übergangsbestimmung und Steuerfuss siehe Anhang,
-Ziff. 2. und 3.
-§ 9 Abs. 3 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 10 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-
-2
-
-RiE 640.100
-
-Steuerordnung
 
 II. Die Grundstückgewinnsteuer
 § 11
@@ -179,16 +147,22 @@ Grundsatz
 
 Die Besteuerung der Grundstückgewinne richtet sich nach den §§ 102–110 des Steuergesetzes.
 Für die Bemessung der kommunalen Steuer ist die rechtskräftige Veranlagung der kantonalen Steuer
-massgebend. 13)
+massgebend. *
 1
 2
+
+2
+
+RiE 640.100
+
+Steuern
 
 § 12
 
 Steuersatz
 
 Der Steuerfuss der Grundstückgewinnsteuer bestimmt sich gemäss § 2 Abs. 2 des Steuergesetzes. Er
-beträgt 50%. 14)
+beträgt 50%. *
 1
 
 C. Organisation, Verfahren und Steuerbezug
@@ -213,7 +187,7 @@ Einspracheverfahren
 Über Einsprachen gegen die Steuerberechnung oder sonstige Verfügungen der Gemeindeverwaltung,
 die im Zusammenhang mit dem Vollzug dieser Ordnung erfolgen, entscheidet die Gemeindeverwaltung.
 2
-Die Bemessungsgrundlage (§§ 7 und 11) ist im Rahmen des kantonalen Veranlagungsverfahrens an zufechten.
+Die Bemessungsgrundlage (§§ 7 und 11) ist im Rahmen des kantonalen Veranlagungsverfahrens anzufechten.
 3
 Im Übrigen gelten für das Einspracheverfahren die §§ 160–163 des Steuergesetzes sinngemäss.
 1
@@ -241,27 +215,13 @@ Erhebung von Nachsteuern
 Die Erhebung von Nachsteuern erfolgt in sinngemässer Anwendung der §§ 177–179 des Steuergesetzes.
 2
 Ein für die Kantonssteuer eingeleitetes Nachsteuerverfahren gilt auch für die kommunalen Steuern
-als eingeleitet. 15)
+als eingeleitet. *
 3
 Die Gemeindeverwaltung erhebt die Nachsteuern aufgrund der Ergebnisse des kantonalen Verfahrens.
 1
 
-13)
-14)
-15)
-
-§ 11 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-Fassung vom 27. März 2019, in Kraft seit 20. Juni 2019 (KB 30.03.2019)
-§ 18 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-
-3
-
-RiE 640.100
-
-Steuerordnung
-
 (C.)3. Steuerbezug
-§ 19 16)
+§ 19 *
 
 Grundsatz
 
@@ -269,6 +229,12 @@ Die kommunalen Steuern werden durch die Gemeindeverwaltung in Rechnung gestellt 
 Bezug und Sicherung der kommunalen Steuern erfolgen gemäss den §§ 194 und 196–206 des Steuergesetzes.
 1
 2
+
+3
+
+RiE 640.100
+
+Steuern
 
 § 20
 
@@ -297,11 +263,11 @@ Der Gemeinderat regelt die Einzelheiten.
 
 Zinssätze
 
-Der Gemeinderat legt den Vergütungs- und den Belastungszinssatz 17) jeweils für ein Kalenderjahr
+Der Gemeinderat legt den Vergütungs- und den Belastungszinssatz 4) jeweils für ein Kalenderjahr
 fest.
 1
 
-§ 24 18)
+§ 24 *
 
 Vorauszahlungen
 
@@ -312,7 +278,7 @@ Die Gemeindeverwaltung lädt zu Vorauszahlungen an die Einkommenssteuer und die 
 
 Stundung und Erlass
 
-Über Stundung und Erlass der kommunalen Steuern sowie der Belastungszinsen, Gebühren und Bussen entscheidet der Gemeinderat. 19)
+Über Stundung und Erlass der kommunalen Steuern sowie der Belastungszinsen, Gebühren und Bussen entscheidet der Gemeinderat. *
 2
 Er kann diese Aufgaben an das für den Politikbereich Finanzen und Steuern zuständige Mitglied des
 Gemeinderats oder an die Gemeindeverwaltung delegieren.
@@ -331,28 +297,10 @@ Die Steuerrückerstattung richtet sich nach § 202 des Steuergesetzes.
 
 Übrige Verfahrensbestimmungen
 
-Die §§ 198 und 199 des Steuergesetzes betreffend die Zwangsvollstreckung und die Bezugsverjährung sowie die §§ 203–206 des Steuergesetzes betreffend die Steuersicherung, den Arrest, das Steuerpfandrecht und das Bezugsverfahren gelten auch für die kommunalen Steuern. 20)
+Die §§ 198 und 199 des Steuergesetzes betreffend die Zwangsvollstreckung und die Bezugsverjährung sowie die §§ 203–206 des Steuergesetzes betreffend die Steuersicherung, den Arrest, das Steuerpfandrecht und das Bezugsverfahren gelten auch für die kommunalen Steuern. *
 2
 Die Sicherungsmassnahmen werden durch die Gemeindeverwaltung, gegebenenfalls in Zusammenarbeit mit der Steuerverwaltung, vollzogen.
 1
-
-16)
-17)
-18)
-19)
-20)
-
-§ 19 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-Für die Zinssätze siehe Anhang, Ziff. 4.
-§ 24 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 25 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 27 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-
-4
-
-RiE 640.100
-
-Steuerordnung
 
 D. Steuerstrafrecht
 § 28
@@ -371,9 +319,19 @@ Verfahren und Bezug
 
 Für das Verfahren kommen die §§ 216–222 des Steuergesetzes sinngemäss zur Anwendung.
 Ein für die Kantonssteuer eingeleitetes Steuerstrafverfahren gilt auch für die kommunalen Steuern als
-eingeleitet. 21)
+eingeleitet. *
 1
 2
+
+4)
+
+Für die Zinssätze siehe Anhang, Ziff. 4.
+
+4
+
+RiE 640.100
+
+Steuern
 
 E. Schlussbestimmungen
 § 30
@@ -404,9 +362,10 @@ Die Berechnung der Steuern für die Steuerperiode 2003 erfolgt unter Berücksich
 des Steuergesetzes.
 3
 Einsprachen gegen Verfügungen der Gemeindeverwaltung im Zusammenhang mit der Berechnung
-der Steuern der Steuerperioden 2002 und früher sind unter Vorbehalt von § 15 Abs. 2 an die Gemeindeverwaltung zu richten.
+der Steuern der Steuerperioden 2002 und früher sind unter Vorbehalt von § 15 Abs. 2 an die
+Gemeindeverwaltung zu richten.
 4
-In Fällen, in denen altes Recht anzuwenden ist, werden die nach altem Recht formulierten, steuer rechtlich relevanten Aufgaben und Befugnisse der Steuerkommission durch die Gemeindeverwaltung
+In Fällen, in denen altes Recht anzuwenden ist, werden die nach altem Recht formulierten, steuerrechtlich relevanten Aufgaben und Befugnisse der Steuerkommission durch die Gemeindeverwaltung
 wahrgenommen.
 5
 Die Beurteilung von Steuerstraftaten, die vor Inkrafttreten dieser Ordnung begangen wurden, erfolgt
@@ -423,16 +382,428 @@ Wirksamkeit
 Diese Ordnung wird publiziert; sie unterliegt der Genehmigung durch den Regierungsrat und dem
 Referendum.
 2
-Sie wird rückwirkend am 1. Januar 2003 wirksam. 22)
+Sie wird rückwirkend am 1. Januar 2003 wirksam. 5)
 1
 
-21)
-22)
+5)
 
-§ 29 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 Publiziert am 10. 5. 2003.
 
 5
+
+RiE 640.100
+
+Steuern
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+26.03.2003
+
+01.01.2003
+
+Erlass
+
+Erstfassung
+
+KB 10.05.2003
+
+29.04.2003
+
+keine Angabe
+
+Erlasstitel
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§2
+
+totalrevidiert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+Titel I.
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§7
+
+totalrevidiert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§8
+
+totalrevidiert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 9 Abs. 1
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 9 Abs. 3
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 10
+
+totalrevidiert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 11 Abs. 2
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 18 Abs. 2
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 19
+
+totalrevidiert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 24
+
+totalrevidiert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 25 Abs. 1
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 27 Abs. 1
+
+geändert
+
+-
+
+28.11.2007
+
+01.01.2008
+
+§ 29 Abs. 2
+
+geändert
+
+-
+
+27.08.2008
+
+03.11.2008
+
+§ 9 Abs. 2
+
+geändert
+
+-
+
+27.03.2019
+
+20.06.2019
+
+§ 12 Abs. 1
+
+geändert
+
+KB 30.03.2019
+
+15.12.2021
+
+01.01.2023
+
+§ 9 Abs. 3
+
+geändert
+
+KB 18.12.2021
+
+6
+
+RiE 640.100
+
+Steuern
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+26.03.2003
+
+01.01.2003
+
+Erstfassung
+
+KB 10.05.2003
+
+Erlasstitel
+
+29.04.2003
+
+keine Angabe
+
+geändert
+
+-
+
+§2
+
+28.11.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+Titel I.
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§7
+
+28.11.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+§8
+
+28.11.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+§ 9 Abs. 1
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 9 Abs. 2
+
+27.08.2008
+
+03.11.2008
+
+geändert
+
+-
+
+§ 9 Abs. 3
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 9 Abs. 3
+
+15.12.2021
+
+01.01.2023
+
+geändert
+
+KB 18.12.2021
+
+§ 10
+
+28.11.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+§ 11 Abs. 2
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 12 Abs. 1
+
+27.03.2019
+
+20.06.2019
+
+geändert
+
+KB 30.03.2019
+
+§ 18 Abs. 2
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 19
+
+28.11.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+§ 24
+
+28.11.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+§ 25 Abs. 1
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 27 Abs. 1
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 29 Abs. 2
+
+28.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+7
 
 Steuerordnung
 
@@ -454,32 +825,46 @@ Den definitiven Steuerfuss für die periodischen Steuern der Steuerperiode 2008 
 vor Ablauf der Steuerperiode fest.
 3. Fussnote zu § 9 Abs. 2, Steuerfuss
 § 9 Abs. 2: Der Steuerfuss der Einkommenssteuer wurde wie folgt festgelegt:
-- für das Fälligkeits- und Veranlagungsjahr 2019 (= Steuerperiode 2018) für die Einkommenssteuer
-auf 40 % und für die Vermögenssteuer auf 47 % der vollen Kantonssteuer (ERB vom 20. 12. 2017,
-KtBl 2017 II 2479).
-- für das Fälligkeits- und Veranlagungsjahr 2020 (= Steuerperiode 2019) für die Einkommenssteuer
-auf 40 % und für die Vermögenssteuer auf 47 % der vollen Kantonssteuer (ERB vom 12. 12. 2018,
-KtBl 2018 II 2223).
 - für das Fälligkeits- und Veranlagungsjahr 2021 (= Steuerperiode 2020) für die Einkommenssteuer
 auf 40 % und für die Vermögenssteuer auf 46 % der vollen Kantonssteuer (ERB vom 18. 12. 2019,
 KB 21.12.2019).
 - für das Fälligkeits- und Veranlagungsjahr 2022 (= Steuerperiode 2021) für die Einkommenssteuer
 auf 40 % und für die Vermögenssteuer auf 46 % der vollen Kantonssteuer (ERB vom 16. 12. 2020,
 KB 19.12.2020).
-- für die Steuerperiode 2022 für die Einkommenssteuer auf 40 % und für die Vermögenssteuer auf
-46 % der vollen Kantonssteuer (ERB vom 15. 12. 2021, KB 18.12.2021).
-
+- für das Fälligkeits- und Veranlagungsjahr 2023 (= Steuerperiode 2022) für die Einkommenssteuer
+auf 40 % und für die Vermögenssteuer auf 46 % der vollen Kantonssteuer (ERB vom 15. 12. 2021,
+KB 18.12.2021).
+- für das Fälligkeits- und Veranlagungsjahr 2024 (= Steuerperiode 2023) für die Einkommenssteuer
+auf 40 % und für die Vermögenssteuer auf 46 % der vollen Kantonssteuer (ERB vom 14. 12. 2022,
+KB 17.12.2022).
+- für das Fälligkeits- und Veranlagungsjahr 2025 (= Steuerperiode 2024) für die Einkommenssteuer
+auf 40 % und für die Vermögenssteuer auf 46 % der vollen Kantonssteuer (ERB vom 13. 12. 2023,
+KB 16.12.2023).
+- für das Fälligkeits- und Veranlagungsjahr 2026 (= Steuerperiode 2025) für die Einkommenssteuer
+auf 40 % und für die Vermögenssteuer auf 46 % der vollen Kantonssteuer (ERB vom 29.01.2025,
+KB 01.02.2025).
+- für das Fälligkeits- und Veranlagungsjahr 2027 (= Steuerperiode 2026) für die Einkommenssteuer
+auf 40 % und für die Vermögenssteuer auf 46 % der vollen Kantonssteuer (ERB vom 17.12.2025,
+KB 20.12.2025).
 4. Fussnote zu § 23, Vergütungs- und Belastungszinssatz
 § 23: Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-- für 2018 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 5. 12. 2017,
-KtBl 2017 II 2324).
-- für 2019 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 11. 12. 2018, KtBl 2018 II
-2223).
 - für 2020 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 10. 12. 2019,
 KB 14.12.2019).
 - für 2021 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 8. 12. 2020,
 KB 12.12.2020).
 - für 2022 auf 1,0 % Vergütungszins, auf 3,0 % Belastungszins (GB vom 14. 12. 2021,
 KB 18.12.2021).
-
 1
+
+- für 2023 auf 1,5 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 22.11.2022,
+KB 21.12.2022).
+- für 2024 auf 2,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 28.11.2023,
+KB 02.12.2023).
+- für 2025 auf 1,5 % Vergütungszins, auf 3.5 % Belastungszins (GB vom 26.11.2024,
+KB 30.11.2024).
+- für 2026 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 25.11.2025,
+KB 29.11.2025).
+- für 2027 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom 10.11.2026,
+KB 14.11.2026).
+
+2
