@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Verordnung vom 12. November 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsverordnung, ZAV)"
 short: "ZAV"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20170301/de/xml/fedlex-data-admin-ch-eli-cc-2008-760-20170301-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-760-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Anwendung polizeilichen Zwangs <br>und polizeilicher Ma
 
 (Zwangsanwendungsverordnung, ZAV)
 
-vom 12. November 2008 (Stand am 1. März 2017)
+vom 12. November 2008 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 14, 16, 17 Absatz 1, 26 und 29 <br>des Zwangsanwendungsgesetzes vom 20. März 2008[^1],
+gestützt auf die Artikel 14, 16, 17 Absatz 1, 26 und 29 des Zwangsanwendungsgesetzes vom 20. März 2008[^1] <br>und auf Artikel 92 Absatz 4 Buchstabe b des Militärgesetzes vom 3. Februar 1995[^2],[^3]
 
 verordnet:
 
@@ -62,6 +62,40 @@ Werden Personen, die Freiheitsbeschränkungen unterstehen, auf dem Luftweg trans
 - a. Fesselungsmittel, mit Ausnahme metallischer Fesselungsmittel;
 - b. Schlag- und Abwehrstöcke.
 
+###### Art. 5a[^4] Bewaffnung von Angestellten der Militärverwaltung des Bundes
+
+<sup>1</sup> Zum Tragen einer Dienstwaffe berechtigt sind zivile Angestellte der Gruppe Verteidigung, soweit und solange sie im Rahmen ihrer dienstlichen Aufgaben besonderen Gefährdungen ausgesetzt sind und sofern bei ihnen keine Hinderungsgründe zum Tragen einer Dienstwaffe vorliegen.
+
+<sup>2</sup>
+
+Eine besondere Gefährdung liegt insbesondere vor:
+
+- a. bei der Transportbegleitung oder der Umlagerung von Armeematerial mit besonderem Schutzbedarf;
+- b. wenn militärische Anlagen der Schutzzone 2 oder 3 betreten werden;
+- c. wenn Interventionskräfte bei ausgelösten Alarmen begleitet werden müssen.
+
+<sup>3</sup> Als Hinderungsgründe gelten insbesondere Anhaltspunkte, die auf eine mögliche Selbst- oder Drittgefährdung schliessen lassen.
+
+<sup>4</sup>
+
+Als Dienstwaffen gelten:
+
+- a. Reizstoffe;
+- b. Feuerwaffen.
+
+<sup>5</sup> Über die Zugehörigkeit zur Personengruppe nach Absatz 1 entscheidet im Einzelfall die zuständige Direktorin oder der zuständige Direktor innerhalb der Gruppe Verteidigung.
+
+<sup>6</sup>
+
+Wer zum Tragen einer Dienstwaffe berechtigt ist, muss:
+
+- a. die Grundausbildung gemäss Vorgaben der Gruppe Verteidigung absolvieren; und
+- b. jährlich an mehreren Ausbildungskursen teilnehmen.
+
+<sup>7</sup> Das zuständige Bundesamt sorgt für die sichere Aufbewahrung der Dienstwaffen und der Munition.
+
+<sup>8</sup> Werden bei einer Person Hinderungsgründe zum Tragen einer Dienstwaffe festgestellt, so wird diese durch die vorgesetzte Stelle unverzüglich eingezogen. Die zuständige Direktorin oder der zuständige Direktor entscheidet, nach Rücksprache mit der Chefin oder dem Chef Sicherheit Verteidigung, abschliessend, ob die betreffende Person weiterhin zum Tragen einer Dienstwaffe berechtigt ist.
+
 ## 2. Abschnitt: Hilfsmittel
 
 ###### Art. 6
@@ -81,7 +115,7 @@ Bei der Anwendung polizeilichen Zwangs dürfen nur Schlag- und Abwehrstöcke ein
 
 ###### Art. 8 Reizstoffe
 
-Gegen Ansammlungen von Personen und bei Spezialeinsätzen dürfen Reizstoffe nach Anhang 2 der Waffenverordnung vom 2. Juli 2008[^2] eingesetzt werden.
+Gegen Ansammlungen von Personen und bei Spezialeinsätzen dürfen Reizstoffe nach Anhang 2 der Waffenverordnung vom 2. Juli 2008[^5] eingesetzt werden.
 
 ###### Art. 9 Destabilisierungsgeräte
 
@@ -236,9 +270,9 @@ Eine Person darf ohne formellen Auftrag, ohne Transportformular und falls nötig
 
 <sup>3</sup> Die Flughafenpolizei sorgt für die Vorbereitung des Transports auf dem Areal des Flughafens.
 
-<sup>4</sup> Der Kanton informiert das Staatssekretariat für Migration (SEM)[^3] über die Anzahl der rückzuführenden Personen und über die Anzahl der Begleitpersonen, die er zur Verfügung stellen kann.
+<sup>4</sup> Der Kanton informiert das Staatssekretariat für Migration (SEM)[^6] über die Anzahl der rückzuführenden Personen und über die Anzahl der Begleitpersonen, die er zur Verfügung stellen kann.
 
-<sup>5</sup> Die vom SEM zu leistende Vollzugsunterstützung, insbesondere die Organisation der Rückführung auf dem Luftweg, richtet sich nach der Verordnung vom 11. August 1999[^4] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.[^5]
+<sup>5</sup> Die vom SEM zu leistende Vollzugsunterstützung, insbesondere die Organisation der Rückführung auf dem Luftweg, richtet sich nach der Verordnung vom 11. August 1999[^7] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.[^8]
 
 ###### Art. 28 Vollzugsstufen für die Rückführungen
 
@@ -308,9 +342,9 @@ Die Ausbildung umfasst insbesondere folgende Bereiche:
 
 Der Bund vergütet den Kantonen für die Ausbildung von Polizeibegleiterinnen und ‑begleitern sowie von Equipenleiterinnen und -leitern im Bereich der Rückführungen auf dem Luftweg einen Pauschalbetrag von 180 Franken pro Kursteilnehmerin oder Kursteilnehmer und Ausbildungstag.
 
-###### Art. 35 Anforderungen an die Ausbildung des Personals<br>privater Sicherheitsunternehmen[^6]
+###### Art. 35 Anforderungen an die Ausbildung des Personals<br>privater Sicherheitsunternehmen[^9]
 
-<sup>1</sup> Werden bei der Ausführung von Polizeiaufgaben im Rahmen der entsprechenden Spezialgesetzgebung private Sicherheitsunternehmen beigezogen, so muss die Ausbildung der eingesetzten Personen den Vorschriften der Verordnung vom 24. Juni 2015[^7] über den Einsatz von Sicherheitsunternehmen entsprechen.[^8]
+<sup>1</sup> Werden bei der Ausführung von Polizeiaufgaben im Rahmen der entsprechenden Spezialgesetzgebung private Sicherheitsunternehmen beigezogen, so muss die Ausbildung der eingesetzten Personen den Vorschriften der Verordnung vom 24. Juni 2015[^10] über den Einsatz von Sicherheitsunternehmen entsprechen.[^11]
 
 <sup>2</sup> Die für das Sicherheitspersonal der Transportunternehmungen geltenden Bestimmungen bleiben vorbehalten.
 
@@ -346,14 +380,17 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^9]
+…[^12]
 
 [^1]: SR 364
-[^2]: SR 514.541
-[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^4]: SR 142.281
-[^5]: Fassung gemäss Ziff. I 14 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^6]: Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
-[^7]: SR 124
-[^8]: Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
-[^9]: Die Änd. können unter AS 2008 5475 konsultiert werden.
+[^2]: SR 510.10
+[^3]: Fassung gemäss Ziff. II 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^4]: Eingefügt durch Ziff. II 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^5]: SR 514.541
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^7]: SR 142.281
+[^8]: Fassung gemäss Ziff. I 14 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^9]: Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
+[^10]: SR 124
+[^11]: Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
+[^12]: Die Änd. können unter AS 2008 5475 konsultiert werden.
