@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2008-226-20221001-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’approvvigionamento elettrico
 
 (OAEl)
 
-del 14 marzo 2008 (Stato 1° ottobre 2022) (Stato 1° ottobre 2022)
+del 14 marzo 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -104,7 +104,10 @@ Se l’elettricità fornita ai sensi dell’articolo 6 capoverso 5<sup>bis</sup>
   rimunerazioni uniche per gli impianti fotovoltaici:
   - 1. se la rimunerazione unica è stata determinata in via definitiva prima dell’acquisto, il relativo importo viene dedotto,
   - 2. se la rimunerazione unica non è ancora stata determinata in via definitiva, la deduzione è effettuata non appena il progetto è incluso nella lista d’attesa; l’ammontare della deduzione è determinato secondo gli articoli 7 e 38 OPEn[^14],
-  - 3. se vengono computati i costi di acquisto (art. 4 cpv. 3), viene operata una deduzione forfettaria del 20 per cento del rispettivo tasso di rimunerazione determinante, indipendentemente dal fatto che sia stata accordata o no una rimunerazione unica;
+  - 3.[^15]
+    se vengono computati i costi di acquisto (art. 4 cpv. 3), indipendentemente dal fatto che sia stata accordata o meno una rimunerazione unica si deduce:
+    - – per gli impianti che sono entrati in esercizio a partire dal 1° gennaio 2023 e che immettono in rete tutta l’elettricità prodotta: il 40 per cento del tasso di rimunerazione determinante,
+    - – per i restanti impianti: il 20 per cento del tasso di rimunerazione determinante;
 - b.
   contributi d’investimento per gli impianti idroelettrici e a biomassa:
   - 1. se il contributo d’investimento è stato determinato in via definitiva prima dell’acquisto, il relativo importo viene dedotto,
@@ -114,17 +117,30 @@ Se l’elettricità fornita ai sensi dell’articolo 6 capoverso 5<sup>bis</sup>
 
 <sup>3</sup> Altre misure di sostegno paragonabili, comprese le misure di sostegno cantonali o comunali, sono considerate per analogia.
 
-###### Art. 4b[^15] Comunicazione delle modifiche delle tariffe dell’energia elettrica
+###### Art. 4b[^16] Comunicazione delle modifiche delle tariffe dell’energia elettrica
 
 <sup>1</sup> Il gestore della rete di distribuzione è tenuto a motivare ai consumatori finali con servizio universale ogni aumento o diminuzione delle tariffe dell’energia elettrica. Nella motivazione devono essere specificate le variazioni dei costi che comportano l’aumento o la riduzione delle tariffe.
 
 <sup>2</sup> Il gestore della rete di distribuzione è tenuto a notificare alla ElCom al più tardi entro il 31 agosto gli aumenti delle tariffe dell’energia elettrica con la motivazione comunicata ai consumatori finali.
 
-###### Art. 4c[^16] Obbligo della prova e obbligo di notifica in relazione alla fornitura di elettricità ai sensi dell’articolo 6 capoverso 5<sup>bis</sup> LAEl
+###### Art. 4c[^17] Obbligo della prova e obbligo di notifica in relazione alla fornitura di elettricità ai sensi dell’articolo 6 capoverso 5<sup>bis</sup> LAEl
 
 <sup>1</sup> Su richiesta della ElCom il gestore della rete di distribuzione prova che nella fornitura di elettricità ai sensi dell’articolo 6 capoverso 5<sup>bis</sup> LAEl, per ogni impianto di produzione, sia proprio che di terzi, nella quota tariffaria per la fornitura di energia sono stati computati al massimo i costi di cui all’articolo 4 capoverso 2 o 3.
 
 <sup>2</sup> Se l’elettricità fornita non proviene dai suoi impianti di produzione, il gestore della rete di distribuzione, per la verifica della plausibilità, notifica annualmente alla ElCom, per ogni tecnologia di produzione, la quantità fornita e il prezzo medio computato nella tariffa. Per i grandi impianti idroelettrici con una potenza superiore a 10 MW, esso notifica questi dati singolarmente per ogni impianto di produzione.
+
+###### Art. 4d[^18] Differenze di copertura nel servizio universale
+
+<sup>1</sup> Se la somma del corrispettivo che il gestore della rete di distribuzione ha riscosso per il servizio universale nel corso di un anno tariffario non corrisponde ai costi energetici computabili (differenza di copertura), il gestore della rete di distribuzione deve compensare tale differenza entro i tre anni tariffari successivi. In caso di copertura insufficiente, può rinunciare alla compensazione.
+
+<sup>2</sup> In casi giustificati, la ElCom può estendere il periodo entro il quale compensare una differenza di copertura.
+
+<sup>3</sup>
+
+Il tasso di interesse che il gestore della rete di distribuzione deve applicare al consumatore finale corrisponde:
+
+- a. in caso di copertura insufficiente: al massimo al costo del capitale di terzi conformemente all’allegato 1;
+- b. in caso di copertura in eccesso: almeno al costo del capitale di terzi conformemente all’allegato 1.
 
 ###### Art. 5 Garanzia di una rete sicura, performante ed efficiente
 
@@ -133,7 +149,7 @@ Se l’elettricità fornita ai sensi dell’articolo 6 capoverso 5<sup>bis</sup>
 La società nazionale di rete, i gestori di rete, i produttori e gli altri partecipanti adottano provvedimenti preliminari per garantire una gestione sicura della rete. A tal fine, tengono conto, oltre che delle direttive vincolanti:
 
 - a. di regolamenti, norme e raccomandazioni di organizzazioni specializzate riconosciute, in particolare della «European Network of Transmission System Operators for Electricity (ENTSO-E)»;
-- b. delle raccomandazioni dell’Ispettorato federale della sicurezza nucleare.[^17]
+- b. delle raccomandazioni dell’Ispettorato federale della sicurezza nucleare.[^19]
 
 <sup>2</sup> La società nazionale di rete concorda con i gestori di rete, i produttori e gli altri partecipanti, in modo unitario, i provvedimenti da adottare per garantire la sicurezza dell’approvvigionamento, in particolare un regolamento per la riduzione automatica del carico e per l’adeguamento della produzione nelle centrali elettriche in caso di minaccia per l’esercizio stabile della rete.
 
@@ -143,27 +159,27 @@ La società nazionale di rete, i gestori di rete, i produttori e gli altri parte
 
 <sup>5</sup> Gli obblighi derivanti da accordi ai sensi dei capoversi 2 e 3 e l’imputazione delle spese di cui al capoverso 4 sono fatti valere al foro civile.
 
-<sup>6</sup> L’Ufficio federale dell’energia (UFE) può fissare requisiti tecnici e amministrativi minimi per garantire una rete sicura, performante ed efficiente, nonché dichiarare vincolanti disposizioni tecniche e amministrative, norme e raccomandazioni internazionali di organizzazioni specializzate riconosciute.[^18]
+<sup>6</sup> L’Ufficio federale dell’energia (UFE) può fissare requisiti tecnici e amministrativi minimi per garantire una rete sicura, performante ed efficiente, nonché dichiarare vincolanti disposizioni tecniche e amministrative, norme e raccomandazioni internazionali di organizzazioni specializzate riconosciute.[^20]
 
-###### Art. 5a[^19] Scenario di riferimento
+###### Art. 5a[^21] Scenario di riferimento
 
 Dopo la sua approvazione, lo scenario di riferimento (art. 9*a* LAEl) è riesaminato ed eventualmente aggiornato ogni quattro anni.
 
-###### Art. 5b[^20] Principi di pianificazione della rete
+###### Art. 5b[^22] Principi di pianificazione della rete
 
 I principi di pianificazione della rete descrivono in particolare il metodo da applicare per il dimensionamento delle reti elettriche e i criteri di valutazione.
 
-###### Art. 5c[^21] Coordinamento della pianificazione della rete
+###### Art. 5c[^23] Coordinamento della pianificazione della rete
 
 Le informazioni necessarie per il coordinamento della pianificazione della rete comprendono*,* in particolare*,* informazioni sulla rete esistente, sui progetti di rete pianificati e previsioni sulla produzione e sul consumo.
 
-###### Art. 6 Informazione della ElCom[^22]
+###### Art. 6 Informazione della ElCom[^24]
 
-<sup>1</sup> I gestori delle reti di distribuzione con tensione nominale pari o inferiore a 36 kV sono esentati dall’obbligo di informare la ElCom ai sensi dell’articolo 8 capoverso 3 LAEl.[^23]
+<sup>1</sup> I gestori delle reti di distribuzione con tensione nominale pari o inferiore a 36 kV sono esentati dall’obbligo di informare la ElCom ai sensi dell’articolo 8 capoverso 3 LAEl.[^25]
 
 <sup>2</sup> Tutti i gestori di reti sono tenuti a presentare ogni anno alla ElCom gli usuali indicatori internazionali relativi alla qualità dell’approvvigionamento, come la durata media di interruzione («Customer Average Interruption Duration Index», CAIDI), la non disponibilità media del sistema («System Average Interruption Duration Index», SAIDI) e la frequenza media di interruzione («System Average Interruption Frequency Index», SAIFI).
 
-###### Art. 6a[^24] Piani pluriennali
+###### Art. 6a[^26] Piani pluriennali
 
 <sup>1</sup>
 
@@ -178,7 +194,7 @@ Nel piano pluriennale la società nazionale di rete riporta i suoi progetti di r
 
 <sup>2</sup> I piani pluriennali delle reti di distribuzione con una tensione nominale superiore a 36 kV sono redatti dai gestori di rete entro nove mesi dall’approvazione dell’ultimo scenario di riferimento da parte del Consiglio federale.
 
-###### Art. 6b[^25] Informazione dell’opinione pubblica da parte dei Cantoni
+###### Art. 6b[^27] Informazione dell’opinione pubblica da parte dei Cantoni
 
 Nell’accordo di prestazioni di cui all’articolo 9*e* capoverso 2 LAEl è possibile stabilire un indennizzo a favore di un Cantone unicamente per i compiti di informazione dell’opinione pubblica che assume oltre il proprio mandato di base e per l’informazione dell’opinione pubblica che fornisce in adempimento di un mandato della Confederazione.
 
@@ -201,18 +217,18 @@ Nel conto dei costi devono essere esposte separatamente tutte le voci necessarie
 - c. costi d’esercizio delle reti;
 - d. costi delle reti di livello superiore;
 - e. costi delle prestazioni di servizio relative al sistema;
-- e<sup>bis</sup>.[^26] i costi in relazione alla riserva di energia idroelettrica secondo l’ordinanza del 7 settembre 2022[^27] sulla costituzione di una riserva di energia idroelettrica (OREI);
+- e<sup>bis</sup>.[^28] i costi in relazione alla riserva di energia idroelettrica secondo l’ordinanza del 7 settembre 2022[^29] sulla costituzione di una riserva di energia idroelettrica (OREI);
 - f. costi per la metrologia e l’informazione;
-- f<sup>bis</sup>.[^28] costi per sistemi di misurazione intelligenti;
+- f<sup>bis</sup>.[^30] costi per sistemi di misurazione intelligenti;
 - g. costi amministrativi;
-- h.[^29] costi per i potenziamenti della rete necessari all’immissione di energia elettrica proveniente dagli impianti secondo gli articoli 15 e 19 della legge del 30 settembre 2016[^30] sull’energia (LEne);
+- h.[^31] costi per i potenziamenti della rete necessari all’immissione di energia elettrica proveniente dagli impianti secondo gli articoli 15 e 19 della legge del 30 settembre 2016[^32] sull’energia (LEne);
 - i. costi per gli allacciamenti alla rete e i contributi per i costi di rete;
 - j. altri costi fatturati individualmente;
 - k. tributi e prestazioni agli enti pubblici;
 - l. imposte dirette;
-- m.[^31] costi per sistemi di controllo e di regolazione intelligenti, rimunerazioni incluse;
-- n.[^32] costi per misure innovative; e
-- o.[^33] costi di sensibilizzazione nell’ambito della riduzione del consumo.
+- m.[^33] costi per sistemi di controllo e di regolazione intelligenti, rimunerazioni incluse;
+- n.[^34] costi per misure innovative; e
+- o.[^35] costi di sensibilizzazione nell’ambito della riduzione del consumo.
 
 <sup>4</sup> Ogni gestore e ogni proprietario di rete specifica le regole per l’attivazione degli investimenti.
 
@@ -220,7 +236,7 @@ Nel conto dei costi devono essere esposte separatamente tutte le voci necessarie
 
 <sup>6</sup> I proprietari di rete forniscono al gestore di rete le indicazioni necessarie all’allestimento del conto dei costi.
 
-<sup>7</sup> I gestori di rete presentano alla ElCom il conto dei costi al più tardi entro il 31 agosto.[^34]
+<sup>7</sup> I gestori di rete presentano alla ElCom il conto dei costi al più tardi entro il 31 agosto.[^36]
 
 ###### Art. 8 Metrologia e processi informativi
 
@@ -237,32 +253,32 @@ I gestori di rete mettono tempestivamente a disposizione dei partecipanti, in mo
 - c. alla fornitura di energia;
 - d. all’imputazione dei costi;
 - e. al calcolo dei corrispettivi per l’utilizzazione della rete;
-- f. alle procedure di conteggio nell’ambito della LEne[^35] e dell’ordinanza del 1° novembre 2017[^36] sull’energia (OEn);
+- f. alle procedure di conteggio nell’ambito della LEne[^37] e dell’ordinanza del 1° novembre 2017[^38] sull’energia (OEn);
 - g. la commercializzazione diretta; e
-- h. l’impiego di sistemi di controllo e di regolazione intelligenti.[^37]
+- h. l’impiego di sistemi di controllo e di regolazione intelligenti.[^39]
 
-<sup>3bis</sup> Le prestazioni di cui al capoverso 3 non possono essere fatturate ai beneficiari in aggiunta al corrispettivo per l’utilizzazione della rete. Se le prestazioni di cui al capoverso 3 sono fornite da terzi, i gestori di rete sono tenuti ad indennizzarle adeguatamente.[^38]
+<sup>3bis</sup> Le prestazioni di cui al capoverso 3 non possono essere fatturate ai beneficiari in aggiunta al corrispettivo per l’utilizzazione della rete. Se le prestazioni di cui al capoverso 3 sono fornite da terzi, i gestori di rete sono tenuti ad indennizzarle adeguatamente.[^40]
 
 <sup>4</sup> D’intesa con i consumatori finali o i produttori interessati, i gestori di rete forniscono ai responsabili dei gruppi di bilancio e agli altri partecipanti, su richiesta e dietro indennizzo a copertura dei costi, dati e informazioni supplementari. Devono essere forniti tutti i dati rilevati negli ultimi cinque anni.
 
-<sup>5</sup> ...[^39]
+<sup>5</sup> ...[^41]
 
-###### Art. 8a[^40] Sistemi di misurazione intelligenti
+###### Art. 8a[^42] Sistemi di misurazione intelligenti
 
 <sup>1</sup>
 
-Per la metrologia e i processi informativi devono essere impiegati sistemi di misurazione intelligenti presso i consumatori finali, gli impianti di produzione e gli impianti di stoccaggio. Tali sistemi sono costituiti dai seguenti elementi:[^41]
+Per la metrologia e i processi informativi devono essere impiegati sistemi di misurazione intelligenti presso i consumatori finali, gli impianti di produzione e gli impianti di stoccaggio. Tali sistemi sono costituiti dai seguenti elementi:[^43]
 
 - a.
-  un contatore di elettricità elettronico installato presso il consumatore finale, l’impianto di produzione o l’impianto di stoccaggio che:[^42]
+  un contatore di elettricità elettronico installato presso il consumatore finale, l’impianto di produzione o l’impianto di stoccaggio che:[^44]
   - 1. rileva energia attiva ed energia reattiva,
   - 2. determina i profili di carico con periodi di misurazione di 15 minuti e li memorizza per almeno 60 giorni,
-  - 3.[^43] dispone di interfacce, segnatamente una riservata alla comunicazione bidirezionale con un sistema di trattamento dei dati e un’altra che consenta al consumatore finale, al produttore o al gestore dell’impianto di stoccaggio interessato perlomeno di consultare i propri dati di misurazione al momento del rilevamento e, se disponibili, i dati dei profili di carico con periodi di misurazione di 15 minuti, in un formato di dati usuale a livello internazionale, e
+  - 3.[^45] dispone di interfacce, segnatamente una riservata alla comunicazione bidirezionale con un sistema di trattamento dei dati e un’altra che consenta al consumatore finale, al produttore o al gestore dell’impianto di stoccaggio interessato perlomeno di consultare i propri dati di misurazione al momento del rilevamento e, se disponibili, i dati dei profili di carico con periodi di misurazione di 15 minuti, in un formato di dati usuale a livello internazionale, e
   - 4. rileva e registra le interruzioni dell’approvvigionamento elettrico;
 - b. un sistema di comunicazione digitale che garantisce la trasmissione automatizzata dei dati tra il contatore elettrico e il sistema di trattamento dei dati del gestore di rete; e
 - c. un sistema di trattamento dei dati che permette di consultare i dati.
 
-<sup>1bis</sup> Il gestore di rete deve comunicare ai consumatori finali, ai produttori o ai gestori di impianti di stoccaggio che ne facciano richiesta le specifiche tecniche dell’interfaccia del suo contatore.[^44]
+<sup>1bis</sup> Il gestore di rete deve comunicare ai consumatori finali, ai produttori o ai gestori di impianti di stoccaggio che ne facciano richiesta le specifiche tecniche dell’interfaccia del suo contatore.[^46]
 
 <sup>2</sup>
 
@@ -270,31 +286,31 @@ L’interazione fra gli elementi di tali sistemi di misurazione intelligenti per
 
 - a. identificare e gestire diversi tipi di contatori di elettricità ai fini dell’interoperabilità;
 - b. aggiornare la parte del software dei contatori di elettricità di cui al capoverso 1 lettera a che non ha nessuna ripercussione sulle caratteristiche metrologiche;
-- c.[^45] far sì che i consumatori finali, i produttori o i gestori di impianti di stoccaggio possano consultare i propri dati dei profili di carico con periodi di misurazione di 15 minuti, rilevati negli ultimi cinque anni, in una forma comprensibile e scaricarli in un formato di dati usuale a livello internazionale;
+- c.[^47] fornire al consumatore finale, al produttore o al gestore dell’impianto di stoccaggio interessato una rappresentazione comprensibile dei propri dati di misurazione, segnatamente dei profili di carico;
 - d. integrare altri strumenti di misurazione digitali, nonché altri sistemi di controllo e di regolazione intelligenti; e
 - e. individuare, registrare e segnalare manipolazioni e altri effetti esterni sui contatori di elettricità.
 
-<sup>2bis</sup> I costi del capitale e d’esercizio che il gestore di rete sostiene per garantire il diritto alla consultazione e allo scaricamento dei dati di misurazione sono considerati costi di rete computabili.[^46]
+<sup>2bis</sup> I costi del capitale e d’esercizio che il gestore di rete sostiene per garantire il diritto alla consultazione e allo scaricamento dei dati di misurazione sono considerati costi di rete computabili.[^48]
 
 <sup>3</sup>
 
 Non devono essere impiegati sistemi di misurazione intelligenti nei seguenti casi:
 
-- a. in costruzioni o impianti che sottostanno alla legge federale del 23 giugno 1950[^47] concernente la protezione delle opere militari;
-- b. per gli allacciamenti alla rete di trasporto.[^48]
+- a. in costruzioni o impianti che sottostanno alla legge federale del 23 giugno 1950[^49] concernente la protezione delle opere militari;
+- b. per gli allacciamenti alla rete di trasporto.[^50]
 
 <sup>3bis</sup>
 
 La ElCom può concedere deroghe di durata determinata o indeterminata all’obbligo di impiego di sistemi di misurazione intelligenti, se tale impiego sarebbe sproporzionato rispetto all’onere oppure inadeguato allo scopo considerati i requisiti metrologici concreti. La deroga può, in una situazione specifica, riguardare:
 
 - a. singoli consumatori finali, produttori o gestori di impianti di stoccaggio oppure gruppi di essi;
-- b. l’intero sistema di misurazione o singoli elementi o caratteristiche dello stesso.[^49]
+- b. l’intero sistema di misurazione o singoli elementi o caratteristiche dello stesso.[^51]
 
-<sup>3ter</sup> Se un sistema di misurazione intelligente non può essere installato perché il consumatore finale, il produttore o il gestore dell’impianto di stoccaggio rifiutano il suo impiego, il gestore di rete può fatturare individualmente i maggiori costi di misurazione intervenuti a partire dal momento del rifiuto.[^50]
+<sup>3ter</sup> Se un sistema di misurazione intelligente non può essere installato perché il consumatore finale, il produttore o il gestore dell’impianto di stoccaggio rifiutano il suo impiego, il gestore di rete può fatturare individualmente i maggiori costi di misurazione intervenuti a partire dal momento del rifiuto.[^52]
 
-<sup>4</sup> I contatori elettronici di elettricità di cui al capoverso 1 lettera a sottostanno all’ordinanza del 15 febbraio 2006[^51] sugli strumenti di misurazione e alle relative disposizioni d’esecuzione del Dipartimento federale di giustizia e polizia, a condizione che rientrino nel loro campo di applicazione.
+<sup>4</sup> I contatori elettronici di elettricità di cui al capoverso 1 lettera a sottostanno all’ordinanza del 15 febbraio 2006[^53] sugli strumenti di misurazione e alle relative disposizioni d’esecuzione del Dipartimento federale di giustizia e polizia, a condizione che rientrino nel loro campo di applicazione.
 
-###### Art. 8b[^52] Verifica della sicurezza dei dati
+###### Art. 8b[^54] Verifica della sicurezza dei dati
 
 <sup>1</sup> Possono essere impiegati solo sistemi di misurazione intelligenti i cui elementi hanno superato una verifica della sicurezza dei dati.
 
@@ -302,11 +318,11 @@ La ElCom può concedere deroghe di durata determinata o indeterminata all’obbl
 
 <sup>3</sup> La verifica è effettuata dall’Istituto federale di metrologia. Esso può affidare tale compito o parti dello stesso a terzi.
 
-###### Art. 8c[^53] Sistemi di controllo e regolazione intelligenti per l’esercizio della rete
+###### Art. 8c[^55] Sistemi di controllo e regolazione intelligenti per l’esercizio della rete
 
 <sup>1</sup>
 
-Quando dà il consenso affinché venga impiegato un sistema di controllo e di regolazione intelligente ai fini di un esercizio sicuro, performante ed efficiente della rete, il consumatore finale, il produttore o il gestore di un impianto di stoccaggio concorda con il gestore di rete in particolare:[^54]
+Quando dà il consenso affinché venga impiegato un sistema di controllo e di regolazione intelligente ai fini di un esercizio sicuro, performante ed efficiente della rete, il consumatore finale, il produttore o il gestore di un impianto di stoccaggio concorda con il gestore di rete in particolare:[^56]
 
 - a. l’installazione del sistema;
 - b. l’impiego del sistema;
@@ -316,13 +332,13 @@ Quando dà il consenso affinché venga impiegato un sistema di controllo e di re
 
 <sup>3</sup> Il gestore di rete rende accessibili al pubblico le informazioni rilevanti per la conclusione di un contratto sul controllo e la regolazione, in particolare i tassi di rimunerazione.
 
-<sup>4</sup> ...[^55]
+<sup>4</sup> ...[^57]
 
-<sup>5</sup> Per evitare un grave e imminente pericolo per l’esercizio sicuro della rete, il gestore di rete può installare un sistema di controllo e di regolazione intelligente anche senza il consenso del consumatore finale, del produttore o del gestore dell’impianto di stoccaggio interessato.[^56]
+<sup>5</sup> Per evitare un grave e imminente pericolo per l’esercizio sicuro della rete, il gestore di rete può installare un sistema di controllo e di regolazione intelligente anche senza il consenso del consumatore finale, del produttore o del gestore dell’impianto di stoccaggio interessato.[^58]
 
-<sup>6</sup> In presenza di un tale pericolo, può impiegare tale sistema anche senza il consenso del consumatore finale, del produttore o del gestore dell’impianto di stoccaggio interessato. Tale impiego ha la priorità sui controlli da parte di terzi. Il gestore di rete informa gli interessati almeno una volta all’anno e su richiesta in merito agli impieghi ai sensi del presente capoverso.[^57]
+<sup>6</sup> In presenza di un tale pericolo, può impiegare tale sistema anche senza il consenso del consumatore finale, del produttore o del gestore dell’impianto di stoccaggio interessato. Tale impiego ha la priorità sui controlli da parte di terzi. Il gestore di rete informa gli interessati almeno una volta all’anno e su richiesta in merito agli impieghi ai sensi del presente capoverso.[^59]
 
-###### Art. 8d[^58] Gestione dei dati provenienti da sistemi di misurazione, di controllo e di regolazione intelligenti
+###### Art. 8d[^60] Gestione dei dati provenienti da sistemi di misurazione, di controllo e di regolazione intelligenti
 
 <sup>1</sup>
 
@@ -342,7 +358,7 @@ Senza il consenso delle persone interessate, i gestori di rete possono trasmette
 
 <sup>4</sup> Il gestore di rete consulta i dati provenienti dai sistemi di misurazione intelligenti al massimo una volta al giorno, sempre che l’esercizio della rete non richieda una lettura più frequente.
 
-<sup>5</sup> Garantisce la sicurezza dei dati provenienti dai sistemi di misurazione, di controllo e di regolazione. A tale fine tiene conto in particolare degli articoli 8–10 dell’ordinanza del 14 giugno 1993[^59] relativa alla legge federale sulla protezione dei dati, nonché di eventuali norme e raccomandazioni internazionali emanate da organizzazioni specializzate riconosciute.
+<sup>5</sup> Garantisce la sicurezza dei dati provenienti dai sistemi di misurazione, di controllo e di regolazione. A tale fine tiene conto in particolare degli articoli 8–10 dell’ordinanza del 14 giugno 1993[^61] relativa alla legge federale sulla protezione dei dati, nonché di eventuali norme e raccomandazioni internazionali emanate da organizzazioni specializzate riconosciute.
 
 ###### Art. 9 Fatturazione
 
@@ -360,13 +376,15 @@ I gestori di rete pubblicano, tra l’altro anche attraverso un unico indirizzo 
 
 <sup>2</sup> I consumatori finali con un consumo annuo di almeno 100 MWh che ancora non ricevono energia elettrica in base ad un contratto di fornitura scritto negoziato individualmente possono, entro il 31 ottobre, comunicare al gestore della rete di distribuzione nel loro comprensorio che, a partire dal 1° gennaio dell’anno successivo, eserciteranno il loro diritto d’accesso alla rete. In tal caso l’obbligo di fornitura del gestore della rete di distribuzione ai sensi dell’articolo 6 LAEl decade definitivamente.
 
+<sup>2bis</sup> Se un centro di consumo, per cui in passato si era già esercitato il diritto di accesso alla rete, partecipa a un raggruppamento ai fini del consumo proprio già esistente o di nuova costituzione, ciò non esime il gestore della rete di distribuzione dall’obbligo di fornire il raggruppamento. Qualora quest’ultimo rivendichi detto obbligo di fornitura, il diritto di accesso alla rete del centro di consumo in questione può essere nuovamente esercitato non prima che siano trascorsi sette anni dalla sua partecipazione al raggruppamento.[^62]
+
 <sup>3</sup> Il consumatore finale con un consumo annuo stimato di almeno 100 MWh che viene allacciato alla rete di distribuzione comunica al gestore di rete, due mesi prima della messa in esercizio del suo allacciamento, se esercita il suo diritto di accesso alla rete.
 
 <sup>4</sup> Hanno diritto di accesso alla rete anche i consumatori finali allacciati alle linee elettriche di piccola portata territoriale utilizzate per la distribuzione capillare ai sensi dell’articolo 4 capoverso 1 lettera a LAEl, purché abbiano un consumo annuo di almeno 100 MWh. Le parti interessate concordano le modalità di utilizzazione di queste linee elettriche.
 
 ###### Art. 12 Costi d’esercizio computabili
 
-<sup>1</sup> ...[^60]
+<sup>1</sup> ...[^63]
 
 <sup>2</sup> I gestori di rete fissano direttive trasparenti, unitarie e non discriminatorie per la determinazione dei costi d’esercizio.
 
@@ -378,26 +396,26 @@ I gestori di rete pubblicano, tra l’altro anche attraverso un unico indirizzo 
 
 <sup>3</sup>
 
-Per il calcolo degli interessi calcolatori annui sui beni patrimoniali necessari all’esercizio delle reti sono applicabili le regole seguenti:[^61]
+Per il calcolo degli interessi calcolatori annui sui beni patrimoniali necessari all’esercizio delle reti sono applicabili le regole seguenti:[^64]
 
 - a.
   sono computabili quali beni patrimoniali necessari all’esercizio della rete, al massimo:
   - 1. i valori residui contabili di acquisto e di costruzione degli impianti esistenti risultanti alla fine dell’anno contabile in base agli ammortamenti ai sensi del capoverso 2, e
   - 2. il capitale netto d’esercizio necessario all’esercizio della rete;
-- b.[^62] il tasso d’interesse calcolatorio corrisponde al tasso dei costi medi del capitale investito (costo medio ponderato del capitale, «Weighted Average Cost of Capital», WACC).
+- b.[^65] il tasso d’interesse calcolatorio corrisponde al tasso dei costi medi del capitale investito (costo medio ponderato del capitale, «Weighted Average Cost of Capital», WACC).
 
-<sup>3bis</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) fissa annualmente il WACC conformemente all’allegato 1.[^63]
+<sup>3bis</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) fissa annualmente il WACC conformemente all’allegato 1.[^66]
 
-<sup>4</sup> Nel caso in cui eccezionalmente non fosse più possibile determinare i costi iniziali di acquisto e di costruzione degli impianti esistenti, occorre calcolarli nel modo seguente: i prezzi di sostituzione sono calcolati in modo trasparente con adeguati indici di prezzo ufficiali, in funzione del momento dell’acquisto e della costruzione. Devono essere detratti i costi d’esercizio e i costi del capitale già fatturati per i beni patrimoniali necessari all’esercizio della rete. In ogni caso è computabile al massimo il valore di un impianto paragonabile. Dal valore così ottenuto deve essere detratto il 20 per cento.[^64]
+<sup>4</sup> Nel caso in cui eccezionalmente non fosse più possibile determinare i costi iniziali di acquisto e di costruzione degli impianti esistenti, occorre calcolarli nel modo seguente: i prezzi di sostituzione sono calcolati in modo trasparente con adeguati indici di prezzo ufficiali, in funzione del momento dell’acquisto e della costruzione. Devono essere detratti i costi d’esercizio e i costi del capitale già fatturati per i beni patrimoniali necessari all’esercizio della rete. In ogni caso è computabile al massimo il valore di un impianto paragonabile. Dal valore così ottenuto deve essere detratto il 20 per cento.[^67]
 
-###### Art. 13a[^65] Costi computabili dei sistemi di misurazione, di controllo e di regolazione
+###### Art. 13a[^68] Costi computabili dei sistemi di misurazione, di controllo e di regolazione
 
 Per costi computabili si intendono:
 
 - a. i costi del capitale e i costi d’esercizio dei sistemi di misurazione secondo la presente ordinanza;
-- b.[^66] i costi del capitale e i costi d’esercizio dei sistemi di controllo e regolazione impiegati ai sensi dell’articolo 8*c*, compresa la rimunerazione versata (art. 8*c* cpv. 1 lett. c).
+- b.[^69] i costi del capitale e i costi d’esercizio dei sistemi di controllo e regolazione impiegati ai sensi dell’articolo 8*c*, compresa la rimunerazione versata (art. 8*c* cpv. 1 lett. c).
 
-###### Art. 13b[^67] Costi computabili delle misure innovative per reti intelligenti
+###### Art. 13b[^70] Costi computabili delle misure innovative per reti intelligenti
 
 <sup>1</sup> Una misura innovativa per reti intelligenti è tale se consente di sperimentare e utilizzare metodi e prodotti innovativi del settore ricerca e sviluppo al fine di rendere in futuro la rete più sicura, performante o efficiente.
 
@@ -410,13 +428,13 @@ I costi di tali misure sono computabili fino a un importo massimo dell’1 per c
 
 <sup>3</sup> I gestori di rete documentano le proprie misure innovative e pubblicano la documentazione. Essi descrivono segnatamente il progetto, il metodo da applicare, i vantaggi previsti e ottenuti nonché le spese. La ElCom può stabilire requisiti minimi.
 
-###### Art. 13c[^68] Costi computabili delle misure di sensibilizzazione nell’ambito della riduzione del consumo
+###### Art. 13c[^71] Costi computabili delle misure di sensibilizzazione nell’ambito della riduzione del consumo
 
 <sup>1</sup> Sono computabili come costi per misure di sensibilizzazione nell’ambito della riduzione del consumo i costi che il gestore di rete deve sostenere per trattare i dati di misurazione dei consumatori finali del suo comprensorio in modo che questi ultimi possano confrontare il proprio consumo di elettricità individuale durante diversi periodi con quello di altri consumatori finali dalle caratteristiche di consumo analoghe.
 
 <sup>2</sup> I costi di dette misure sono computabili come costi d’esercizio fino a un importo massimo dello 0,5 per cento dei costi d’esercizio del gestore di rete computabili nel rispettivo anno, al massimo tuttavia fino a un importo di 250 000 franchi all’anno.
 
-###### Art. 13d[^69] Costi computabili delle misure di informazione e dell’informazione dell’opinione pubblica
+###### Art. 13d[^72] Costi computabili delle misure di informazione e dell’informazione dell’opinione pubblica
 
 <sup>1</sup> Sono considerati costi computabili delle misure di informazione i costi sostenuti dal gestore di rete per la messa a disposizione di informazioni nel quadro di un progetto secondo l’articolo 15 capoverso 3<sup>bis</sup> lettera b LAEl, precisamente circa l’entità, la necessità e i tempi di attuazione del progetto nonché le previste ripercussioni sull’ambiente, sul territorio e sulle persone interessate dal progetto, sempre che queste informazioni siano necessarie per consentire a tali persone di crearsi un’opinione ed eventualmente partecipare alla procedura.
 
@@ -439,17 +457,17 @@ I costi di tali misure sono computabili fino a un importo massimo dell’1 per c
 La società nazionale di rete fattura individualmente:
 
 - a. ai gestori di rete e ai consumatori finali direttamente allacciati alla rete di trasporto i costi per la compensazione delle perdite di energia e la fornitura di energia reattiva da essi generati;
-- b.[^70] ai gruppi di bilancio i costi per l’energia di compensazione, comprese le quote della potenza messa in riserva per la regolazione secondaria e terziaria, per la gestione del programma previsionale e per la riserva di energia idroelettrica secondo l’OREI[^71] da essi generati;
+- b.[^73] ai gruppi di bilancio i costi per l’energia di compensazione, comprese le quote della potenza messa in riserva per la regolazione secondaria e terziaria, per la gestione del programma previsionale e per la riserva di energia idroelettrica secondo l’OREI[^74] da essi generati;
 - c. a chi ha generato ricavi minori per l’utilizzazione transfrontaliera della rete il corrispondente importo. Il DATEC può prevedere regole derogatorie per la concessione di eccezioni di cui all’articolo 17 capoverso 6 LAEl.
 
 <sup>2</sup>
 
 Ai gestori di rete e ai consumatori finali direttamente allacciati alla rete di trasporto la società nazionale di rete fattura, proporzionalmente all’energia elettrica ricevuta dai consumatori finali, i seguenti costi:
 
-- a.[^72] i costi per la gestione del sistema e dei dati di misurazione, la capacità di partenza senza alimentazione di rete e la capacità di servizio isolato dei generatori di energia elettrica, il mantenimento della tensione, la regolazione primaria e le quote della potenza messa in riserva per la regolazione secondaria e terziaria, che non possono essere attribuiti ad un gruppo di bilancio. La ElCom fissa ogni anno l’importo massimo;
-- a<sup>bis</sup>.[^73] i costi in relazione alla riserva di energia idroelettrica secondo l’OREI;
-- b.[^74] i costi per i potenziamenti della rete necessari all’immissione di energia elettrica proveniente dagli impianti secondo gli articoli 15 e 19 LEne[^75];
-- c.[^76] ...
+- a.[^75] i costi per la gestione del sistema e dei dati di misurazione, la capacità di partenza senza alimentazione di rete e la capacità di servizio isolato dei generatori di energia elettrica, il mantenimento della tensione, la regolazione primaria e le quote della potenza messa in riserva per la regolazione secondaria e terziaria, che non possono essere attribuiti ad un gruppo di bilancio. La ElCom fissa ogni anno l’importo massimo;
+- a<sup>bis</sup>.[^76] i costi in relazione alla riserva di energia idroelettrica secondo l’OREI;
+- b.[^77] i costi per i potenziamenti della rete necessari all’immissione di energia elettrica proveniente dagli impianti secondo gli articoli 15 e 19 LEne[^78];
+- c.[^79] ...
 
 <sup>3</sup>
 
@@ -476,7 +494,7 @@ I costi computabili, i tributi e le prestazioni agli enti pubblici non fatturati
 
 I gestori di rete emanano direttive trasparenti e non discriminatorie per l’imputazione dei costi tra reti dello stesso livello direttamente collegate tra di loro e per la determinazione uniforme della media annua della potenza massima mensile effettiva.
 
-###### Art. 18[^77] Tariffe per l’utilizzazione della rete
+###### Art. 18[^80] Tariffe per l’utilizzazione della rete
 
 <sup>1</sup> I gestori di rete sono responsabili della determinazione delle tariffe per l’utilizzazione della rete.
 
@@ -486,6 +504,19 @@ I gestori di rete emanano direttive trasparenti e non discriminatorie per l’im
 
 <sup>4</sup> I gestori di rete possono proporre loro altre tariffe per l’utilizzazione della rete; ai consumatori finali con misurazione della potenza possono offrire anche tariffe con una componente di lavoro non decrescente (ct./kWh) inferiore al 70 per cento.
 
+###### Art. 18a[^81] Differenze di copertura nell’ambito dei costi di rete
+
+<sup>1</sup> Se la somma del corrispettivo per l’utilizzazione della rete che il gestore della rete ha riscosso nel corso di un anno tariffario non corrisponde ai costi di rete computabili (differenza di copertura), il gestore della rete deve compensare tale differenza entro i tre anni tariffari successivi. In caso di copertura insufficiente, può rinunciare alla compensazione.
+
+<sup>2</sup> In casi giustificati, la ElCom può estendere il periodo entro il quale compensare una differenza di copertura.
+
+<sup>3</sup>
+
+Il tasso di interesse che il gestore di rete deve applicare al consumatore finale corrisponde:
+
+- a. in caso di copertura insufficiente: al massimo al costo del capitale di terzi conformemente all’allegato 1;
+- b. in caso di copertura in eccesso: almeno al costo del capitale di terzi conformemente all’allegato 1.
+
 ###### Art. 19 Studi comparativi di efficienza, verifica delle tariffe per l’utilizzazione della rete e per l’elettricità
 
 <sup>1</sup> Per verificare i tariffari e i corrispettivi per l’utilizzazione della rete nonché le tariffe dell’elettricità, la ElCom effettua studi comparativi di efficienza fra i gestori di rete. A tal fine, collabora con le cerchie interessate. Tiene conto di condizioni strutturali su cui le imprese non possono influire, nonché della qualità dell’approvvigionamento. Nel confrontare i costi computabili tiene altresì conto del grado di ammortamento. Nella verifica fa riferimento ai valori comparativi internazionali.
@@ -494,7 +525,7 @@ I gestori di rete emanano direttive trasparenti e non discriminatorie per l’im
 
 ## Sezione 3: Congestioni nelle forniture transfrontaliere, eccezioni all’accesso alla rete e al calcolo dei costi di rete computabili
 
-###### Art. 20[^78] Trattamento della regola delle precedenze per le forniture transfrontaliere
+###### Art. 20[^82] Trattamento della regola delle precedenze per le forniture transfrontaliere
 
 La società nazionale di rete riferisce alla ElCom sull’applicazione della regola delle precedenze secondo l’articolo 17 capoverso 2 LAEl e le sottopone una proposta per l’impiego delle entrate secondo l’articolo 17 capoverso 5 LAEl.
 
@@ -512,7 +543,7 @@ La società nazionale di rete riferisce alla ElCom sull’applicazione della reg
 
 <sup>2</sup> Fissa i prezzi relativi alle prestazioni di servizio in modo da coprirne i costi. Se dalla vendita di prestazioni di servizio risulta un guadagno o una perdita, il relativo importo deve essere preso in considerazione nel calcolo dei costi di cui all’articolo 15 capoverso 2 lettera a.
 
-<sup>3</sup> I potenziamenti della rete che si rendono necessari per l’immissione dell’energia elettrica proveniente da impianti conformemente agli articoli 15 e 19 LEne[^79] fanno parte delle prestazioni di servizio relative al sistema della società nazionale di rete.[^80]
+<sup>3</sup> I potenziamenti della rete che si rendono necessari per l’immissione dell’energia elettrica proveniente da impianti conformemente agli articoli 15 e 19 LEne[^83] fanno parte delle prestazioni di servizio relative al sistema della società nazionale di rete.[^84]
 
 <sup>4</sup> Le rimunerazioni per i potenziamenti necessari della rete di cui al capoverso 3 necessitano dell’approvazione della ElCom.
 
@@ -530,25 +561,25 @@ La società nazionale di rete riferisce alla ElCom sull’applicazione della reg
 
 <sup>4</sup> Ogni gruppo di bilancio designa un partecipante che rappresenti il gruppo di bilancio dinanzi alla società nazionale di rete e a terzi (responsabile del gruppo di bilancio).
 
-<sup>5</sup> ...[^81]
+<sup>5</sup> ...[^85]
 
-###### Art. 24[^82] Gruppo di bilancio per le energie rinnovabili
+###### Art. 24[^86] Gruppo di bilancio per le energie rinnovabili
 
 <sup>1</sup> L’UFE designa il responsabile del gruppo di bilancio per le energie rinnovabili dopo aver consultato la società nazionale di rete.
 
-<sup>2</sup> Il responsabile del gruppo di bilancio per le energie rinnovabili fissa in direttive regole trasparenti e non discriminatorie per l’immissione di elettricità al prezzo di mercato di riferimento ai sensi degli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^83].[^84]Tali direttive necessitano dell’approvazione dell’UFE.
+<sup>2</sup> Il responsabile del gruppo di bilancio per le energie rinnovabili fissa in direttive regole trasparenti e non discriminatorie per l’immissione di elettricità al prezzo di mercato di riferimento ai sensi degli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^87].[^88] Tali direttive necessitano dell’approvazione dell’UFE.
 
 <sup>3</sup> Il responsabile del gruppo di bilancio elabora i piani previsionali e li consegna alla società nazionale di rete.
 
 <sup>4</sup> Il responsabile del gruppo di bilancio per le energie rinnovabili esige dall’UFE il pagamento, mediante il Fondo per il supplemento rete, dei costi per l’energia di compensazione inevitabile del suo gruppo di bilancio e dei costi di esecuzione.
 
-###### Art. 24a e 24b[^85]
+###### Art. 24a e 24b[^89]
 
-###### Art. 25[^86] Attribuzione dei punti d’immissione
+###### Art. 25[^90] Attribuzione dei punti d’immissione
 
-<sup>1</sup> I punti di immissione con una potenza di allacciamento di non oltre 30 kVA, mediante i quali viene ritirata l’elettricità al prezzo di mercato di riferimento ai sensi degli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^87] e che non sono dotati di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati o di un sistema di misurazione intelligente, nonché i punti di immissione mediante i quali viene ritirata elettricità ai sensi dell’articolo 73 capoverso 4 LEne[^88], sono attribuiti al gruppo di bilancio che rifornisce i consumatori finali fissi in tale comprensorio sulla base della quantità di elettricità ritirata.
+<sup>1</sup> I punti di immissione con una potenza di allacciamento di non oltre 30 kVA, mediante i quali viene ritirata l’elettricità al prezzo di mercato di riferimento ai sensi degli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^91] e che non sono dotati di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati o di un sistema di misurazione intelligente, nonché i punti di immissione mediante i quali viene ritirata elettricità ai sensi dell’articolo 73 capoverso 4 LEne[^92], sono attribuiti al gruppo di bilancio che rifornisce i consumatori finali fissi in tale comprensorio sulla base della quantità di elettricità ritirata.
 
-<sup>2</sup> I punti di immissione mediante i quali l’elettricità da impianti con una potenza inferiore a 100 kW (art. 14 cpv. 1 OPEn) o da impianti con una potenza compresa tra 100 kW e meno di 500 kW, già beneficiari di una rimunerazione secondo il diritto anteriore, viene ritirata al prezzo di mercato di riferimento e che sono dotati di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati o di un sistema di misurazione intelligente sono attribuiti al gruppo di bilancio per le energie rinnovabili sulla base della quantità di elettricità ritirata.[^89]
+<sup>2</sup> I punti di immissione mediante i quali l’elettricità da impianti con una potenza inferiore a 100 kW (art. 14 cpv. 1 OPEn) o da impianti con una potenza compresa tra 100 kW e meno di 500 kW, già beneficiari di una rimunerazione secondo il diritto anteriore, viene ritirata al prezzo di mercato di riferimento e che sono dotati di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati o di un sistema di misurazione intelligente sono attribuiti al gruppo di bilancio per le energie rinnovabili sulla base della quantità di elettricità ritirata.[^93]
 
 ###### Art. 26 Energia di regolazione e di compensazione
 
@@ -556,13 +587,37 @@ La società nazionale di rete riferisce alla ElCom sull’applicazione della reg
 
 <sup>2</sup> L’energia di regolazione può, per quanto tecnicamente possibile, essere acquisita anche oltre confine.
 
-<sup>3</sup> I produttori i cui impianti immettono in rete l’elettricità secondo l’articolo 15 LEne[^90] o al prezzo di mercato di riferimento secondo l’articolo 14 capoverso 1 o 105 capoverso 1 OPEn[^91] e che vendono alla società nazionale di rete la fornitura fisica di elettricità o parte di essa come energia di regolazione non ricevono per questa elettricità né una rimunerazione supplementare secondo l’articolo 15 LEne né il prezzo di mercato di riferimento secondo l’articolo 25 capoverso 1 lettera b OPEnV.[^92]
+<sup>3</sup> I produttori i cui impianti immettono in rete l’elettricità secondo l’articolo 15 LEne[^94] o al prezzo di mercato di riferimento secondo l’articolo 14 capoverso 1 o 105 capoverso 1 OPEn[^95] e che vendono alla società nazionale di rete la fornitura fisica di elettricità o parte di essa come energia di regolazione non ricevono per questa elettricità né una rimunerazione supplementare secondo l’articolo 15 LEne né il prezzo di mercato di riferimento secondo l’articolo 25 capoverso 1 lettera b OPEnV.[^96]
 
-# Capitolo 4a:[^93] Informazioni sul mercato all’ingrosso dell’energia elettrica
+# Capitolo 4a:[^97] Progetti pilota
 
-###### Art. 26a Obbligo d’informazione
+###### Art. 26a
 
-<sup>1</sup> Chi ha sede o domicilio in Svizzera, opera in un mercato all’ingrosso dell’energia elettrica dell’UE ed è tenuto a rilasciare informazioni alle autorità dell’UE o degli Stati membri ai sensi del Regolamento (UE) n. 1227/2011 (Regolamento UE REMIT)[^94] deve fornire contemporaneamente le medesime informazioni, nella stessa forma, anche alla ElCom.
+<sup>1</sup>
+
+La domanda per un progetto pilota deve essere presentata al DATEC. Essa deve contenere tutte le indicazioni necessarie per la verifica dei requisiti di cui all’articolo 23*a* LAEl, segnatamente:
+
+- a. l’oggetto e l’obiettivo del progetto;
+- b. l’organizzazione di progetto;
+- c. le modalità di partecipazione al progetto;
+- d. il luogo e la durata del progetto;
+- e. le disposizioni della LAEl alle quali si intende derogare.
+
+<sup>2</sup> Se dall’esame della domanda risulta che essa può essere autorizzata, il DATEC emana un’ordinanza con cui disciplina le condizioni quadro del progetto (art. 23*a* cpv. 3 LAEl). Il DATEC può consultare esperti per valutare le domande. In merito alla domanda emana una decisione.
+
+<sup>3</sup> Sulla base di un’ordinanza di cui al capoverso 2 possono essere approvate ulteriori domande per progetti pilota corrispondenti.
+
+<sup>4</sup> Eventuali rimunerazioni per costi di rete non coperti ai sensi dell’articolo 23*a* capoverso 4 LAEl necessitano dell’autorizzazione del DATEC. Sulla base di quest’ultima la società nazionale di rete rimborsa al gestore i costi di rete non coperti.
+
+<sup>5</sup> I risultati del progetto devono essere valutati dal titolare dell’autorizzazione in un rapporto finale. Il rapporto finale e i dati e le indicazioni necessari per la valutazione devono essere messi a disposizione del DATEC.
+
+<sup>6</sup> Al termine del progetto e in vista dell’adozione di un’eventuale modifica legislativa, l’UFE esegue una valutazione all’attenzione del DATEC. Informa il pubblico in merito ai progetti e alle informazioni acquisite.
+
+# Capitolo 4b:[^98] Informazioni sul mercato all’ingrosso dell’elettricità
+
+###### Art. 26a<sup>bis</sup>[^99] Obbligo d’informazione
+
+<sup>1</sup> Chi ha sede o domicilio in Svizzera, opera in un mercato all’ingrosso dell’energia elettrica dell’UE ed è tenuto a rilasciare informazioni alle autorità dell’UE o degli Stati membri ai sensi del Regolamento (UE) n. 1227/2011 (Regolamento UE REMIT)[^100] deve fornire contemporaneamente le medesime informazioni, nella stessa forma, anche alla ElCom.
 
 <sup>2</sup>
 
@@ -610,9 +665,9 @@ Sono considerati prodotti energetici all’ingrosso i seguenti contratti e deriv
 
 <sup>3</sup> Ad intervalli regolari, la prima volta al più tardi quattro anni dopo l’entrata in vigore della presente ordinanza, riferisce al Consiglio federale sull’adeguatezza, efficacia e efficienza dei provvedimenti previsti nella LAEl e nella presente ordinanza.
 
-<sup>4</sup> Prima di emanare le direttive di cui agli articoli 3 capoversi 1 e 2, 7 capoverso 2, 8 capoverso 2, 8*b*, 12 capoverso 2, 13 capoverso 1, 17 e 23 capoverso 2, i gestori di rete consultano in particolare i rappresentanti dei consumatori finali e dei produttori. Pubblicano le direttive su un unico sito Internet liberamente accessibile. Se non riescono ad accordarsi su queste direttive in tempo utile o se queste non sono adeguate, l’UFE può emanare disposizioni di esecuzione in questi settori.[^95]
+<sup>4</sup> Prima di emanare le direttive di cui agli articoli 3 capoversi 1 e 2, 7 capoverso 2, 8 capoverso 2, 8*b*, 12 capoverso 2, 13 capoverso 1, 17 e 23 capoverso 2, i gestori di rete consultano in particolare i rappresentanti dei consumatori finali e dei produttori. Pubblicano le direttive su un unico sito Internet liberamente accessibile. Se non riescono ad accordarsi su queste direttive in tempo utile o se queste non sono adeguate, l’UFE può emanare disposizioni di esecuzione in questi settori.[^101]
 
-<sup>5</sup> Per il ricorso a organizzazioni private si applica per analogia l’articolo 67 LEne[^96].[^97]
+<sup>5</sup> Per il ricorso a organizzazioni private si applica per analogia l’articolo 67 LEne[^102].[^103]
 
 ## Sezione 2: Modifica del diritto vigente
 
@@ -622,7 +677,7 @@ Le modifiche del diritto vigente sono disciplinate nell’allegato.
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 29[^98]
+###### Art. 29[^104]
 
 ###### Art. 30 Adeguamento dei contratti esistenti
 
@@ -634,7 +689,7 @@ Le modifiche del diritto vigente sono disciplinate nell’allegato.
 
 L’impiego delle entrate risultanti dalle procedure di attribuzione orientate al mercato di cui all’articolo 32 LAEl deve essere approvato dalla ELCom. La proposta alla ElCom secondo l’articolo 20 capoverso 1 deve riportare gli altri costi nella rete di trasporto e illustrare in che modo questi non sono coperti dal corrispettivo per l’utilizzazione della rete.
 
-## Sezione 4:[^99] Disposizioni transitorie della modifica del 12 dicembre 2008
+## Sezione 4:[^105] Disposizioni transitorie della modifica del 12 dicembre 2008
 
 ###### Art. 31a Tasso d’interesse per i beni patrimoniali necessari all’esercizio e fattore di correzione
 
@@ -644,7 +699,7 @@ L’impiego delle entrate risultanti dalle procedure di attribuzione orientate a
 
 <sup>3</sup> Se il corrispettivo per l’utilizzazione della rete per il 2009 è inferiore a quello dichiarato per il 2008, la ElCom può approvare per il 2009 l’applicazione del corrispettivo del 2008.
 
-###### Art. 31b[^100]
+###### Art. 31b[^106]
 
 ###### Art. 31c Applicazione delle nuove tariffe, pubblicazione e rimborso
 
@@ -660,7 +715,7 @@ L’impiego delle entrate risultanti dalle procedure di attribuzione orientate a
 
 <sup>2</sup> Su domanda o d’ufficio, le decisioni di autorità che non sono state impugnate possono essere adeguate agli articoli 13 capoverso 4, 15 capoverso 2 lettera a, 31*a–*31*c*, se l’interesse pubblico per l’applicazione di queste disposizioni prevale sull’interesse privato per l’attuazione della decisione.
 
-## Sezione 4a:[^101] Disposizione transitoria della modifica del 1° novembre 2017
+## Sezione 4a:[^107] Disposizione transitoria della modifica del 1° novembre 2017
 
 ###### Art. 31e Introduzione di sistemi di misurazione intelligenti
 
@@ -673,7 +728,7 @@ Durante il periodo transitorio di cui al capoverso 1, il gestore di rete decide 
 - a. i consumatori finali che esercitano il loro diritto di accesso alla rete;
 - b. i produttori che allacciano alla rete un nuovo impianto di produzione.
 
-<sup>3</sup> e <sup>4</sup> ...[^102]
+<sup>3</sup> e <sup>4</sup> ...[^108]
 
 <sup>5</sup> Gli ammortamenti straordinari necessari per lo smontaggio dei dispositivi di misurazione del gestore di rete non ancora totalmente ammortizzati sono anch’essi costi computabili.
 
@@ -687,9 +742,9 @@ Le tariffe per l’utilizzazione della rete dell’anno tariffario 2018 sono dis
 
 ###### Art. 31h Ritiro e rimunerazione dell’elettricità proveniente da impianti che immettono in rete elettricità al prezzo di mercato di riferimento
 
-Fino al 31 dicembre 2018, il gruppo di bilancio per le energie rinnovabili, gli altri gruppi di bilancio e il gestore di rete devono ritirare e rimunerare secondo il diritto previgente l’elettricità proveniente da impianti che immettono in rete elettricità al prezzo di mercato di riferimento secondo gli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^103].
+Fino al 31 dicembre 2018, il gruppo di bilancio per le energie rinnovabili, gli altri gruppi di bilancio e il gestore di rete devono ritirare e rimunerare secondo il diritto previgente l’elettricità proveniente da impianti che immettono in rete elettricità al prezzo di mercato di riferimento secondo gli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^109].
 
-## Sezione 4b:[^104] Disposizioni transitorie della modifica del 3 aprile 2019
+## Sezione 4b:[^110] Disposizioni transitorie della modifica del 3 aprile 2019
 
 ###### Art. 31i Trasferimento di quadri di comando
 
@@ -697,13 +752,13 @@ Fino al 31 dicembre 2018, il gruppo di bilancio per le energie rinnovabili, gli 
 
 <sup>2</sup> Se l’esercizio produttivo di una centrale nucleare viene definitivamente interrotto entro il termine transitorio di cui al capoverso 1, il quadro di comando nel passaggio a questa centrale non deve essere più trasferito.
 
-###### Art. 31j[^105]
+###### Art. 31j[^111]
 
-###### Art. 31k Fornitura di elettricità secondo l’articolo 6 capoverso 5<sup>bis</sup> LAEl
+###### Art. 31k[^112] Fornitura di elettricità ai sensi dell’articolo 6 capoverso 5<sup>bis</sup> LAEl
 
-I gestori della rete di distribuzione possono avvalersi del diritto di rifornire di elettricità i consumatori finali con servizio universale alle condizioni di cui all’articolo 6 capoverso 5<sup>bis</sup> LAEl per la prima volta nell’anno tariffario 2019 e per l’ultima volta nell’anno tariffario 2022.
+Il diritto di fornire elettricità ai consumatori finali in regime di servizio universale secondo le condizioni dell’articolo 6 capoverso 5<sup>bis</sup> LAEl può essere esercitato dai gestori della rete di distribuzione la prima volta per l’anno tariffario 2019 e l’ultima volta per l’anno tariffario 2030.
 
-## Sezione 4c:[^106] Disposizioni transitorie della modifica del 25 novembre 2020
+## Sezione 4c:[^113] Disposizioni transitorie della modifica del 25 novembre 2020
 
 **Art. 31**l
 
@@ -722,9 +777,15 @@ I gestori della rete di distribuzione possono avvalersi del diritto di rifornire
 
 <sup>6</sup>I sistemi di misurazione intelligenti che non consentono ai consumatori finali, ai produttori o ai gestori di impianti di stoccaggio di consultare e scaricare i propri dati di misurazione nel modo prescritto dall’articolo 8*a* capoverso 1 lettera a numero 3 e capoverso 2 lettera c devono essere riequipaggiati quanto prima, al più tardi entro il 30 giugno 2021. Sono fatte salve le deroghe di cui ai capoversi 1 e 2.
 
-## Sezione 5: Entrata in vigore[^107]
+## Sezione 4d:[^114] Disposizione transitoria della modifica del 23 novembre 2022
 
-###### Art. 32 …[^108]
+###### Art. 31m
+
+Le nuove disposizioni sulla gestione delle differenze di copertura si applicano la prima volta alle differenze di copertura dell’anno contabile successivo all’entrata in vigore.
+
+## Sezione 5: Entrata in vigore[^115]
+
+###### Art. 32 …[^116]
 
 <sup>1</sup> Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° aprile 2008.
 
@@ -732,7 +793,7 @@ I gestori della rete di distribuzione possono avvalersi del diritto di rifornire
 
 <sup>3</sup> L’articolo 2 capoverso 2 lettera d entra in vigore il 1° gennaio 2010.
 
-<sup>4</sup> ...[^109]
+<sup>4</sup> ...[^117]
 
 Allegato 1
 
@@ -848,7 +909,7 @@ Allegato 2
 
 # Modifica del diritto vigente
 
-…[^110]
+…[^118]
 
 [^1]: RS 734.7
 [^2]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
@@ -858,105 +919,113 @@ Allegato 2
 [^6]: Abrogata dal n. I dell’O dell’11 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4789).
 [^7]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
 [^8]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^9]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2022 (RU 2019 1381).
+[^9]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2030 (RU 2019 1381; 2022 722).
 [^10]: RS 730.03
 [^11]: RU 1999 207, 2016 4617
 [^12]: Nuovo testo giusta il n. III dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3479).
-[^13]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2022 (RU 2019 1381).
+[^13]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2030 (RU 2019 1381; 2022 772).
 [^14]: RS 730.03
-[^15]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2022 (RU 2019 1381).
-[^16]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2022 (RU 2019 1381).
-[^17]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
-[^18]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
-[^19]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^20]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^15]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2030 (RU 2022 772).
+[^16]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2030 (RU 2019 1381; 2022 772).
+[^17]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2030 (RU 2019 1381; 2022 772).
+[^18]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2030 (RU 2022 772).
+[^19]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
+[^20]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
 [^21]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^22]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
-[^23]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
-[^24]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
-[^25]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^26]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
-[^27]: RS 734.722
-[^28]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^29]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^30]: RS 730.0
-[^31]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^32]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^33]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^34]: Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-[^35]: RS 730.0
-[^36]: RS 730.01
-[^37]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^38]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^39]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^22]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^23]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^24]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
+[^25]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
+[^26]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
+[^27]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^28]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
+[^29]: RS 734.722
+[^30]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^31]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^32]: RS 730.0
+[^33]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^34]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^35]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^36]: Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+[^37]: RS 730.0
+[^38]: RS 730.01
+[^39]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
 [^40]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^41]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^42]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
-[^43]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
-[^44]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
+[^41]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^42]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^43]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^44]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
 [^45]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
 [^46]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
-[^47]: RS 510.518
-[^48]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^49]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^50]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^51]: RS 941.210
-[^52]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^53]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^54]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^55]: Abrogato dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
+[^47]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^48]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
+[^49]: RS 510.518
+[^50]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^51]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^52]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^53]: RS 941.210
+[^54]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^55]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
 [^56]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^57]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^58]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^59]: RS 235.11
-[^60]: Abrogato dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
-[^61]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
-[^62]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
-[^63]: Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
-[^64]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-[^65]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^66]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^67]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^68]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^69]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^70]: Nuovo testo giusta l’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
-[^71]: RS 734.722
-[^72]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-[^73]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
-[^74]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^75]: RS 730.0
-[^76]: Abrogata dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
-[^77]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^78]: Nuovo testo giusta il n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5001).
-[^79]: RS 730.0
-[^80]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^81]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4629).
-[^82]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^83]: RS 730.03
-[^84]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2022 (RU 2019 1381).
-[^85]: Introdotti dal n. I dell’O del 2 dic. 2016 (RU 2016 4629). Abrogati dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^57]: Abrogato dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
+[^58]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^59]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^60]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^61]: RS 235.11
+[^62]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
+[^63]: Abrogato dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
+[^64]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
+[^65]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
+[^66]: Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
+[^67]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+[^68]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^69]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^70]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^71]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^72]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^73]: Nuovo testo giusta l’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
+[^74]: RS 734.722
+[^75]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+[^76]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
+[^77]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^78]: RS 730.0
+[^79]: Abrogata dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^80]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^81]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
+[^82]: Nuovo testo giusta il n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5001).
+[^83]: RS 730.0
+[^84]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^85]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4629).
 [^86]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
 [^87]: RS 730.03
-[^88]: RS 730.0
-[^89]: Nuovo testo giusta il n. III dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3479).
-[^90]: RS 730.0
+[^88]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 al 31 dic. 2030 (RU 2019 1381; 2022 772).
+[^89]: Introdotti dal n. I dell’O del 2 dic. 2016 (RU 2016 4629). Abrogati dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^90]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
 [^91]: RS 730.03
-[^92]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^93]: Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° lug. 2013 (RU 2013 559).
-[^94]: R (UE) n. 1227/2011 del Parlamento europeo e del Consiglio del 25 ott. 2011 concernente l’integrità e la trasparenza del mercato dell’energia all’ingrosso, testo conformemente a GU L 326 dell’8.12.2011, pag. 1.
-[^95]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^96]: RS 730.0
-[^97]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^98]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
-[^99]: Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-[^100]: Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
-[^101]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^102]: Abrogati dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
-[^103]: RS 730.03
-[^104]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^105]: Abrogato dal n. I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6141).
-[^106]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
-[^107]: Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-[^108]: Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
-[^109]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
-[^110]: Le mod. possono essere consultate alla RU 2008 1223.
+[^92]: RS 730.0
+[^93]: Nuovo testo giusta il n. III dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3479).
+[^94]: RS 730.0
+[^95]: RS 730.03
+[^96]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^97]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
+[^98]: Originario capitolo 4a. Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° lug. 2013 (RU 2013 559).
+[^99]: Originario art. 26a.
+[^100]: R (UE) n. 1227/2011 del Parlamento europeo e del Consiglio del 25 ott. 2011 concernente l’integrità e la trasparenza del mercato dell’energia all’ingrosso, testo conformemente a GU L 326 dell’8.12.2011, pag. 1.
+[^101]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^102]: RS 730.0
+[^103]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^104]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^105]: Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+[^106]: Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
+[^107]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
+[^108]: Abrogati dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
+[^109]: RS 730.03
+[^110]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^111]: Abrogato dal n. I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6141).
+[^112]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
+[^113]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
+[^114]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
+[^115]: Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+[^116]: Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
+[^117]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^118]: Le mod. possono essere consultate alla RU 2008 1223.
