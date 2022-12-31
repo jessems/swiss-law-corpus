@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/7162/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/7579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 10.02.2012 (Fassung in Kraft getreten am 01.01.2022)
+vom 10.02.2012 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -300,7 +300,11 @@ beschliesst:
 
 ###### Art. 34 Herrenlose Sachen (ZGB 658, 664)
 
-<sup>1</sup> Die als herrenlos im Grundbuch eingetragenen Sachen und diejenigen, an denen das Eigentum aufgegeben wurde, werden Eigentum des Staates.
+<sup>1</sup> Die als herrenlos im Grundbuch eingetragenen Sachen und diejenigen, an denen das Eigentum aufgegeben wurde, werden Eigentum der Gemeinde, auf deren Gebiet sie sich befinden.
+
+<sup>2</sup> Nach der Mitteilung entscheidet die Gemeinde, ob sie das Grundstück ihrem Verwaltungs- oder Finanzvermögen zuordnet.
+
+<sup>3</sup> Die letzte Eigentümerin oder der letzte Eigentümer des Grundstücks vor der Aufgabe des Eigentums bleibt für Schäden haftbar, die durch einen Baumangel oder mangelnde Wartung vor der Aufgabe des Eigentums entstanden sind.
 
 ###### Art. 35 Grabungen – ZGB 686
 
@@ -428,9 +432,9 @@ beschliesst:
 
 <sup>2</sup> Ihre Benutzung steht den Eigentümerinnen und Eigentümern dieser Grundstücke oder durch sie berechtigten Personen zu. Kann ein Grundstück nur über einen Feldweg bequem bewirtschaftet werden, dessen Benutzung der Eigentümerin oder dem Eigentümer dieses Grundstücks nicht zusteht, so kann auch sie oder er gegen Entschädigung an die Berechtigten den Weg benutzen.
 
-###### Art. 55 Öffentliche Wege (ZGB 695, 740)
+###### Art. 55 Öffentliche Durchgänge (ZGB 695, 740)
 
-<sup>1</sup> Die öffentlichen Flurwege und Fusswege werden in der Gesetzgebung über die Strassen geregelt.
+<sup>1</sup> Die öffentlichen Durchgänge werden in der Gesetzgebung über die Mobilität geregelt.
 
 ###### Art. 56 Privatfussweg (ZGB 695, 740)
 
@@ -452,7 +456,7 @@ beschliesst:
 
 <sup>3</sup> Die Nachbarin oder der Nachbar hat stets das Recht, die Äste des Lebhags, die auf ihr oder sein Grundstück herüberhängen, zu kappen.
 
-<sup>4</sup> Für Lebhäge entlang öffentlicher Strassen bleibt die Strassengesetzgebung vorbehalten.
+<sup>4</sup> Für Hecken entlang öffentlicher Strassen bleibt die Mobilitätsgesetzgebung vorbehalten.
 
 ###### Art. 59 Einfriedungen (ZGB 697) – Auf der Grenzlinie
 
@@ -827,6 +831,12 @@ beschliesst:
 | 24.06.2020 | Art. 6 Abs. 6 | eingefügt | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 6a | eingefügt | 01.01.2022 | 2020_085 |
 | 24.06.2020 | Art. 6b | eingefügt | 01.07.2020 | 2020_085 |
+| 05.11.2021 | Art. 34 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 34 Abs. 2 | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 34 Abs. 3 | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 55 | Titel geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 55 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 58 Abs. 4 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -842,6 +852,12 @@ beschliesst:
 | Art. 9a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 14 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 28 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 34 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 34 Abs. 2 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 34 Abs. 3 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 55 | Titel geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 55 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 58 Abs. 4 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 
 [^1]: Heute: Amt für Justizvollzug und Bewährungshilfe.
 [^2]: Heute: Direktion für Gesundheit und Soziales.
