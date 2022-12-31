@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2022-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/3296/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/3452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrats
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 01.04.2022)
+Vom 21.11.1994 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -601,21 +601,17 @@ beschliesst[^2]:
 
 ###### § 59 Publikationspflichtige Landratsbeschlüsse
 
-<sup>1</sup> In die chronologische Gesetzessammlung (GS) und in die systematische Gesetzessammlung (SGS) sind aufzunehmen:
+<sup>1</sup> … \*
 
-- a. die Verfassung und die Verfassungsänderungen;
-- b. die Gesetze und die Gesetzesänderungen;
-- c. die Staatsverträge und die Staatsvertragsänderungen;
-- d. die Dekrete und die Dekretsänderungen.
-
-<sup>2</sup> Folgende Beschlüsse des Landrates sind im kantonalen Amtsblatt zu publizieren:
+<sup>2</sup> Folgende Beschlüsse des Landrats sind im kantonalen Amtsblatt zu publizieren: \*
 
 - a. Wahlen;
 - b. Ausgabenbeschlüsse und Planungsbeschlüsse, soweit sie der fakultativen Volksabstimmung unterstellt sind (§ 31 Abs. 1 KV);
 - c. Resolutionen;
-- d. Beschlüsse über die Gültigkeit oder Ungültigkeit von Volksinitiativen.
+- d. \* Beschlüsse über die Gültigkeit oder Ungültigkeit von Volksinitiativen;
+- e. \* Erlasse und Erlassänderungen.
 
-<sup>3</sup> Der Landrat kann die Publikation weiterer Beschlüsse von grosser Tragweite im kantonalen Amtsblatt anordnen.
+<sup>3</sup> Der Landrat kann die Publikation weiterer Beschlüsse von öffentlichem Interesse im kantonalen Amtsblatt veranlassen. \*
 
 # 7 Parlamentarische Oberaufsicht
 
@@ -784,7 +780,7 @@ GS 32.58
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12424)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13514)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -953,6 +949,12 @@ GS 32.58
 | 13.01.2022 | 01.04.2022 | § 65 | Titel geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | § 65 Abs. 2, Bst. c. | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
+| 30.06.2022 | 01.01.2023 | § 59 Abs. 1 | aufgehoben | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | § 59 Abs. 2 | geändert | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | § 59 Abs. 2, Bst. d. | geändert | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | § 59 Abs. 2, Bst. e. | eingefügt | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | § 59 Abs. 3 | geändert | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1079,6 +1081,11 @@ GS 32.58
 | § 58 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 58 Abs. 3, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 58 Abs. 3, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 59 Abs. 1 | 30.06.2022 | 01.01.2023 | aufgehoben | GS 2022.088 |
+| § 59 Abs. 2 | 30.06.2022 | 01.01.2023 | geändert | GS 2022.088 |
+| § 59 Abs. 2, Bst. d. | 30.06.2022 | 01.01.2023 | geändert | GS 2022.088 |
+| § 59 Abs. 2, Bst. e. | 30.06.2022 | 01.01.2023 | eingefügt | GS 2022.088 |
+| § 59 Abs. 3 | 30.06.2022 | 01.01.2023 | geändert | GS 2022.088 |
 | § 60 Abs. 1, Bst. a<sup>bis</sup>. | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | Titel 7.2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 61 Abs. 1, Bst. a. | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
@@ -1121,6 +1128,7 @@ GS 32.58
 | Anhang 1 | 22.10.2020 | 01.01.2021 | Inhalt geändert | GS 2021.001 |
 | Anhang 1 | 20.05.2021 | 23.07.2021 | Inhalt geändert | GS 2021.067 |
 | Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
+| Anhang 1 | 30.06.2022 | 01.01.2023 | Inhalt geändert | GS 2022.088 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 12. März 1995 angenommen.
