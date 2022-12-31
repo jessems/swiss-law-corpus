@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211697/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245010/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sull'assistenza *
 (DELCAss)
-del 8 novembre 2005 (stato 1 gennaio 2022)
+del 8 novembre 2005 (stato 1 gennaio 2023)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
@@ -67,27 +67,27 @@ Forfait per mese
 
 1 persona
 
-fr. 1006.– *
+fr. 1031.– *
 
 2 persone
 
-fr. 1539.– *
+fr. 1577.– *
 
 3 persone
 
-fr. 1871.– *
+fr. 1918.– *
 
 4 persone
 
-fr. 2153.– *
+fr. 2206.– *
 
 5 persone *
 
-fr. 2435.– *
+fr. 2495.– *
 
 per ogni persona supplementare *
 
-fr. 204.– *
+fr. 209.– *
 
 Art. 4
 Parte non computabile del reddito
@@ -121,7 +121,7 @@ fr. 500.–
 2
 
 Nel calcolo del bisogno di assistenza la parte non computabile del reddito deve essere dedotta dal reddito lavorativo per altri sei mesi dopo che la persona assistita è in
-grado di provvedere con i propri mezzi al proprio mantenimento e a quello dei pro pri familiari.
+grado di provvedere con i propri mezzi al proprio mantenimento e a quello dei propri familiari.
 Art. 5
 Quota di sostanza lasciata a libera disposizione
 1
@@ -139,13 +139,11 @@ fr. 2000.–
 d)
 massimo per famiglia
 fr. 10 000.–
-
+2
+Il mobilio e gli effetti personali non devono essere considerati nel calcolo della sostanza.
 2
 
 546.270
-2
-
-Il mobilio e gli effetti personali non devono essere considerati nel calcolo della sostanza.
 Art. 6
 Assegno integrativo
 1
@@ -155,8 +153,7 @@ a) * …
 b) * …
 2
 A seconda della prestazione fornita e della sua importanza, l'assegno integrativo
-ammonta di norma a un importo compreso tra 100 e 300 franchi per persona e
-mese. *
+ammonta di norma a un importo compreso tra 100 e 300 franchi per persona e mese. *
 3
 …*
 Art. 7
@@ -169,13 +166,12 @@ Affitto
 1
 Nel calcolo del minimo vitale deve essere considerato l'affitto medio sul mercato
 locale di un appartamento economicamente vantaggioso per la rispettiva grandezza
-del nucleo familiare, più le spese accessorie. Spese di alloggio giudicate eccessiva mente elevate devono essere finanziate soltanto fino al prossimo termine di disdetta. *
+del nucleo familiare, più le spese accessorie. Spese di alloggio giudicate eccessivamente elevate devono essere finanziate soltanto fino al prossimo termine di disdetta. *
 Art. 9
 Assicurazioni complementari
 1
 I premi di assicurazioni complementari devono di regola essere considerati soltanto
-fino al prossimo termine di disdetta possibile. Deve essere dedotta una franchigia
-fino a 30 franchi al mese.
+fino al prossimo termine di disdetta possibile. Deve essere dedotta una franchigia fino a 30 franchi al mese.
 Art. 9a *
 Veicolo a motore
 1
@@ -191,11 +187,9 @@ fissate condizioni relative all'utilizzo del veicolo a motore. *
 Art. 10
 Adolescenti e giovani adulti
 1
-Per il calcolo del diritto all'assistenza di adolescenti e giovani adulti fino al
-25° anno di età sono determinanti le condizioni finanziarie dei genitori e il minimo
-vitale del nucleo familiare. Nel calcolo del minimo vitale dei genitori non devono
-essere considerate, ad eccezione dei casi indicati nell'articolo 2 lettere g e h, spese di
-alloggio separate per adolescenti e giovani adulti.
+Per il calcolo del diritto all'assistenza di adolescenti e giovani adulti fino al 25° anno di età sono determinanti le condizioni finanziarie dei genitori e il minimo vitale
+del nucleo familiare. Nel calcolo del minimo vitale dei genitori non devono essere
+considerate, ad eccezione dei casi indicati nell'articolo 2 lettere g e h, spese di alloggio separate per adolescenti e giovani adulti.
 2
 Gli adolescenti e i giovani adulti hanno un proprio diritto all'assistenza se sono sposati o se non si può pretendere che vivano con i genitori. Per il calcolo del diritto
 all'assistenza di adolescenti e giovani adulti con un proprio diritto all'assistenza devono essere considerate le spese effettive, al massimo però le quote per un nucleo familiare composto di due persone calcolate per una persona.
@@ -226,7 +220,7 @@ Persone con permesso di breve durata
 Il comune concede alle persone in possesso di un permesso di soggiorno di breve
 durata esclusivamente l'aiuto d'urgenza conformemente all'articolo 12 della Costituzione federale. Oltre a ciò non esiste alcun diritto ad aiuto sociale.
 2
-Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limita al sostegno per il rientro nel Paese di domicilio, di residenza o di origine.
+Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limita al so stegno per il rientro nel Paese di domicilio, di residenza o di origine.
 
 4
 
@@ -235,8 +229,8 @@ Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limit
 
 La presente disposizione vale anche per persone alla ricerca di impiego secondo
 l'articolo 2 capoverso 1 allegato I all'Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
-dall'altra, sulla libera circolazione delle persone 1) e l'articolo 2 capoverso 1 allegato K appendice 1 della Convenzione del 4 gennaio 1960 istitutiva dell'Associazione
-europea di libero scambio2).
+dall'altra, sulla libera circolazione delle persone3) e l'articolo 2 capoverso 1 allegato K appendice 1 della Convenzione del 4 gennaio 1960 istitutiva dell'Associazione
+europea di libero scambio4).
 Art. 11
 Riduzione delle prestazioni assistenziali
 1
@@ -262,7 +256,7 @@ Utilizzazione delle somme forfettarie globali
 1
 Le somme forfettarie globali versate dalla Confederazione al Cantone per rifugiati
 riconosciuti e ammessi provvisoriamente conformemente all'ordinanza 2 sull'asilo
-relativa alle questioni finanziarie3) vengono utilizzate per:
+relativa alle questioni finanziarie5) vengono utilizzate per:
 a)
 le spese di aiuto sociale dei comuni per rifugiati riconosciuti e ammessi provvisoriamente;
 b)
@@ -272,9 +266,9 @@ Utilizzazione per le spese di aiuto sociale dei comuni
 1
 Facendo capo alle somme forfettarie globali, il Cantone versa ai comuni contributi
 per le spese di aiuto sociale per rifugiati riconosciuti e ammessi provvisoriamente.
-1)
-2)
 3)
+4)
+5)
 
 RS 0.142.112.681
 RS 0.632.31
@@ -664,6 +658,30 @@ Entrata in vigore
 
 01.01.2022
 
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
 Elemento
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare" / "Forfait
@@ -672,6 +690,24 @@ Art. 1 cpv. 1
 Art. 2 cpv. 1, h)
 Art. 2 cpv. 1, i)
 Art. 8 cpv. 1
+Art. 3 cpv. 1, tabella, "1
+persona" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "2
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "4
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
 Art. 3 cpv. 1, tabella, "1
 persona" / "Forfait per
 mese"
@@ -729,6 +765,30 @@ modifica
 
 2021-012
 
+modifica
+
+2022-045
+
+modifica
+
+2022-045
+
+modifica
+
+2022-045
+
+modifica
+
+2022-045
+
+modifica
+
+2022-045
+
+modifica
+
+2022-045
+
 9
 
 546.270
@@ -749,6 +809,12 @@ mese"
 Art. 3 cpv. 1, tabella, "1
 persona" / "Forfait per
 mese"
+Art. 3 cpv. 1, tabella, "1
+persona" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "2
+persone" / "Forfait per
+mese"
 Art. 3 cpv. 1, tabella, "2
 persone" / "Forfait per
 mese"
@@ -759,6 +825,12 @@ Art. 3 cpv. 1, tabella, "3
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "4
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella, "4
@@ -778,24 +850,11 @@ mese"
 Art. 3 cpv. 1, tabella, "5
 persone" / "Forfait per
 mese"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare"
-Art. 3 cpv. 1, tabella,
-"per ogni persona supplementare" / "Forfait
-per mese"
-Art. 3 cpv. 1, tabella,
-"per ogni persona supplementare" / "Forfait
-per mese"
-Art. 4 cpv. 1
-Art. 6 cpv. 1
-Art. 6 cpv. 1, a)
-Art. 6 cpv. 1, b)
-Art. 6 cpv. 1, b)
-Art. 6 cpv. 2
-Art. 6 cpv. 3
-Art. 6 cpv. 3
-Art. 8 cpv. 1
-Art. 9a
 
 10
 
@@ -849,6 +908,14 @@ modifica
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+modifica
+
+2022-045
+
 25.06.2019
 
 01.01.2020
@@ -865,6 +932,14 @@ modifica
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+modifica
+
+2022-045
+
 25.06.2019
 
 01.01.2020
@@ -881,6 +956,14 @@ modifica
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+modifica
+
+2022-045
+
 25.06.2019
 
 01.01.2020
@@ -896,6 +979,14 @@ modifica
 modifica
 
 2021-012
+
+13.12.2022
+
+01.01.2023
+
+modifica
+
+2022-045
 
 15.12.2015
 
@@ -929,6 +1020,14 @@ modifica
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+modifica
+
+2022-045
+
 15.12.2015
 
 01.01.2016
@@ -936,66 +1035,28 @@ modifica
 introduzione
 
 2015-048
-
-25.06.2019
-
-01.01.2020
-
-modifica
-
-2019-008
-
-16.03.2021
-
-01.01.2022
-
-modifica
-
-2021-012
-
-12.12.2006
-15.12.2015
-15.12.2015
-12.12.2006
-15.12.2015
-15.12.2015
-12.12.2006
-15.12.2015
-10.11.2020
-24.01.2012
-
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2021
-01.02.2012
-
-modifica
-modifica
-abrogazione
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-modifica
-introduzione
-
-2015-048
-2015-048
-2015-048
-2015-048
-2015-048
-2020-053
--
 
 546.270
 Elemento
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
+Art. 4 cpv. 1
+Art. 6 cpv. 1
+Art. 6 cpv. 1, a)
+Art. 6 cpv. 1, b)
+Art. 6 cpv. 1, b)
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 6 cpv. 3
+Art. 8 cpv. 1
+Art. 9a
 Art. 9a cpv. 1
 Art. 9a cpv. 2
 Art. 10a
@@ -1021,6 +1082,43 @@ Art. 13
 Art. 13 cpv. 2
 
 Decisione
+25.06.2019
+
+Entrata in vigore
+01.01.2020
+
+Cambiamento
+modifica
+
+Rimando AGS
+2019-008
+
+16.03.2021
+
+01.01.2022
+
+modifica
+
+2021-012
+
+13.12.2022
+
+01.01.2023
+
+modifica
+
+2022-045
+
+12.12.2006
+15.12.2015
+15.12.2015
+12.12.2006
+15.12.2015
+15.12.2015
+12.12.2006
+15.12.2015
+10.11.2020
+24.01.2012
 18.06.2013
 18.06.2013
 11.12.2007
@@ -1045,7 +1143,16 @@ Decisione
 15.12.2015
 15.12.2015
 
-Entrata in vigore
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2021
+01.02.2012
 01.08.2013
 01.08.2013
 01.01.2008
@@ -1070,7 +1177,16 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 
-Cambiamento
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+introduzione
 modifica
 introduzione
 revisione totale
@@ -1095,7 +1211,12 @@ introduzione
 modifica titolo
 modifica
 
-Rimando AGS
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2020-053
 2015-016
 2015-048
 2015-048
