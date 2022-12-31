@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)"
 short: "OPP 2"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la prévoyance professionnelle vieillesse, survivants et inval
 
 (OPP 2)
 
-du 18 avril 1984 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 avril 1984 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -171,7 +171,7 @@ L’institution de prévoyance peut, dans son règlement, s’écarter comme il 
 
 ###### Art. 3a[^20] Montant minimal du salaire assuré (art. 8 LPP)
 
-<sup>1</sup> Pour les personnes qui sont assurées obligatoirement selon l’art. 2 LPP et qui perçoivent d’un même employeur un salaire AVS supérieur à 21 510 francs, un montant de 3585 francs au moins doit être assuré.[^21]
+<sup>1</sup> Pour les personnes qui sont assurées obligatoirement selon l’art. 2 LPP et qui perçoivent d’un même employeur un salaire AVS supérieur à 22 050 francs, un montant de 3675 francs au moins doit être assuré.[^21]
 
 <sup>2</sup> Le salaire assuré minimal prévu à l’al. 1 est aussi valable pour l’assurance obligatoire des personnes pour lesquelles les montants-limites ont été réduits conformément à l’art. 4.
 
@@ -185,10 +185,10 @@ Les montants-limites fixés aux art. 2, 7, 8 et 46 LPP sont adaptés comme suit:
 
 | Anciens montants<br>Francs | Nouveaux montants<br>Francs |
 |---|---|
-| 21 330 | 21 510 |
-| 24 885 | 25 095 |
-| 85 320 | 86 040 |
-| 3 555 | 3 585 |
+| 21 510 | 22 050 |
+| 25 095 | 25 725 |
+| 86 040 | 88 200 |
+| 3 585 | 3 675 |
 
 ###### Art. 6[^25] Début de l’assurance (art. 10, al. 1, LPP)
 
@@ -259,7 +259,7 @@ L’avoir de vieillesse sera crédité d’un intérêt:
 - c.[^37] pour la période à partir du 1<sup>er</sup> janvier 2004 jusqu’au 31 décembre 2004: d’au moins 2,25 %;
 - d.[^38] pour la période à partir du 1<sup>er</sup> janvier 2005 jusqu’au 31 décembre 2007: d’au moins 2,5 %;
 - e.[^39] pour la période à partir du 1<sup>er</sup> janvier 2008 jusqu’au 31 décembre 2008: d’au moins 2,75 %;
-- f.[^40] pour la période à partir du 1<sup>er</sup> janvier 2009 jusqu’au 31 décembre 2011: d’au moins 2 %;
+- f.[^40] pour la période à partir du 1er janvier 2009 jusqu’au 31 décembre 2011: d’au moins 2 %;
 - g.[^41] pour la période à partir du 1<sup>er</sup> janvier 2012 jusqu’au 31 décembre 2013: d’au moins 1,5 %;
 - h.[^42] pour la période à partir du 1<sup>er</sup> janvier 2014 jusqu’au 31 décembre 2015: d’au moins 1,75 %;
 - i.[^43] pour la période à partir du 1<sup>er</sup> janvier 2016 jusqu’au 31 décembre 2016: d’au moins 1,25 %;
@@ -518,7 +518,7 @@ Les assureurs participant au recours désignent parmi eux celui qui les représe
 
 <sup>1</sup> Lors d’une liquidation partielle ou totale, il existe un droit individuel à une part des fonds libres en cas de sortie individuelle; en cas de sortie collective, ce droit peut être individuel ou collectif.[^93]
 
-<sup>1bis</sup> Les institutions de prévoyance qui satisfont aux exigences en matière de capitalisation complète constituent fonds libres lorsque leurs réserves de fluctuation de valeur ont atteint leur valeur cible. Pour les calculer, elles se fondent sur un bilan commercial et technique assorti de commentaires décrivant clairement leur situation financière effective.[^94]
+<sup>1bis</sup> Les institutions de prévoyance qui satisfont aux exigences en matière de capitalisation complète constituent des fonds libres lorsque leurs réserves de fluctuation de valeur ont atteint leur valeur cible. Pour les calculer, elles se fondent sur un bilan commercial et technique assorti de commentaires décrivant clairement leur situation financière effective.[^94]
 
 <sup>2</sup> En cas de modifications importantes des actifs ou des passifs entre le jour déterminant pour la liquidation partielle ou totale et celui du transfert des fonds, les fonds libres à transférer sont adaptés en conséquence.[^95]
 
@@ -769,7 +769,7 @@ Toute institution de prévoyance gérée selon le système de la capitalisation 
 
 <sup>1</sup>
 
-Les institutions collectives ou communes soumises à la loi du LFLP peuvent accorder une amélioration des prestations lorsque leurs réserves de fluctuation de valeur n’ont pas été entièrement constituées si:
+Les institutions collectives ou communes soumises à la LFLP peuvent accorder une amélioration des prestations lorsque leurs réserves de fluctuation de valeur n’ont pas été entièrement constituées si:
 
 - a. 50 % au plus de l’excédent des produits avant constitution des réserves de fluctuation de valeur y est affecté, et que
 - b. les réserves de fluctuation de valeur atteignent au moins 75 % de la valeur cible du moment.
@@ -1364,10 +1364,10 @@ Annexe
 [^18]: Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4279 4653).
 [^19]: RS 823.11
 [^20]: Introduit parle ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4279 4653).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
 [^22]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^23]: RS 831.20
-[^24]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 609).
 [^25]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^26]: RS 837.0
 [^27]: Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4279 4653).
