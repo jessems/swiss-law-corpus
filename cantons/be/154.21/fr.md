@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221420/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.10.2022)
+du 22.02.1995 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1296,8 +1296,8 @@ Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2002
-01.08.2001
 01.01.2001
+01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1610,8 +1610,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-abrogé
 Contenu modifié
+abrogé
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2968,10 +2968,18 @@ modifiés
 154.21
 Décision
 24.08.2022
+16.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
 28
 Entrée en vigueur
 01.10.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -2980,10 +2988,22 @@ Modification
 Référence ROB
 
 Annexe 02I
+Annexe 01
+Annexe 03A
+Annexe 05A
+Annexe 05C
 
 introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 
 22-074
+22-099
+22-105
+22-109
+22-109
 
 29
 
@@ -3395,6 +3415,7 @@ Annexe 01
 Annexe 01
 Annexe 01
 Annexe 01
+Annexe 01
 Annexe 02A
 
 modifié
@@ -3463,6 +3484,7 @@ modifié
 27.05.2009
 22.09.2010
 09.11.2011
+16.11.2022
 23.10.2019
 
 01.08.1996
@@ -3487,6 +3509,7 @@ modifié
 01.08.2009
 01.01.2011
 01.01.2012
+01.01.2023
 01.01.2020
 
 96-49
@@ -3511,13 +3534,12 @@ modifié
 09-57
 10-71
 11-134
+22-099
 19-062
 
 23.10.1996
 23.10.1996
-11.12.1996
 
-01.01.1997
 01.01.1997
 01.01.1997
 
@@ -3537,6 +3559,7 @@ introduit
 introduit
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3547,15 +3570,12 @@ Titre et contenu
 modifiés
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
-Annexe 02B
 Annexe 02B
 Annexe 02B
 
 96-96
 96-97
-97-10
 
 154.21
 
@@ -3597,7 +3617,7 @@ Annexe 02B
 Annexe 02B
 Annexe 02B
 Annexe 02B
-Annexe 02C
+Annexe 02B
 Annexe 02C
 Annexe 02C
 Annexe 02C
@@ -3610,6 +3630,7 @@ Annexe 02C
 Annexe 02C
 Annexe 02C
 
+11.12.1996
 26.11.1997
 21.10.1998
 19.05.1999
@@ -3653,9 +3674,9 @@ Annexe 02C
 09.11.2011
 16.10.2013
 16.10.2013
-21.10.2015
 
 Entrée en vigueur
+01.01.1997
 01.02.1998
 01.04.1999
 01.08.1999
@@ -3699,7 +3720,6 @@ Entrée en vigueur
 01.01.2012
 01.01.2014
 01.01.2014
-01.01.2016
 
 Modification
 
@@ -3750,6 +3770,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+97-10
 98-2
 98-75
 99-53
@@ -3793,7 +3814,6 @@ Contenu modifié
 11-134
 13-83
 13-83
-15-81
 
 33
 
@@ -3805,11 +3825,14 @@ Décision
 
 Annexe 02C
 Annexe 02C
+Annexe 02C
 
+21.10.2015
 21.10.2015
 23.10.2019
 
 Entrée en vigueur
+01.01.2016
 01.01.2016
 01.01.2020
 
@@ -3919,7 +3942,6 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
-Annexe 03
 
 24.08.2022
 29.10.1997
@@ -3928,7 +3950,6 @@ Annexe 03
 18.11.1998
 24.01.2001
 24.10.2001
-19.06.2002
 
 01.10.2022
 01.01.1998
@@ -3937,12 +3958,12 @@ Annexe 03
 01.02.1999
 01.02.2001
 01.01.2002
-01.09.2002
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
@@ -3986,8 +4007,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+15-81
 15-82
 19-062
 98-2
@@ -4028,7 +4049,6 @@ Contenu modifié
 99-1
 01-16
 01-79
-02-40
 
 154.21
 
@@ -4053,7 +4073,9 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
+Annexe 03
 
+19.06.2002
 11.12.2002
 18.12.2002
 20.10.2004
@@ -4071,6 +4093,7 @@ Annexe 03
 23.10.2019
 
 Entrée en vigueur
+01.09.2002
 01.01.2003
 01.01.2003
 01.01.2005
@@ -4088,6 +4111,7 @@ Entrée en vigueur
 01.01.2020
 
 Annexe 03
+Annexe 03A
 Annexe 03A
 Annexe 03A
 Annexe 04A
@@ -4108,6 +4132,7 @@ Annexe 04A
 30.06.2021
 30.06.2021
 24.11.2021
+23.11.2022
 25.10.1995
 20.10.1999
 25.10.2000
@@ -4126,6 +4151,7 @@ Annexe 04A
 01.08.2021
 01.08.2021
 01.01.2022
+01.01.2023
 01.01.1996
 01.01.2000
 01.01.2001
@@ -4149,8 +4175,6 @@ Annexe 04B
 Annexe 04B
 Annexe 04B
 Annexe 04B
-Annexe 05A
-Annexe 05A
 
 23.06.2021
 29.08.2007
@@ -4160,8 +4184,6 @@ Annexe 05A
 03.09.2014
 03.09.2014
 24.06.2020
-20.12.1995
-29.05.1996
 
 01.01.2022
 01.11.2007
@@ -4171,13 +4193,12 @@ Annexe 05A
 01.01.2015
 01.01.2015
 01.08.2020
-01.03.1996
-01.08.1996
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4210,6 +4231,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
@@ -4220,9 +4242,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+02-40
 03-9
 03-11
 04-80
@@ -4241,6 +4262,7 @@ Contenu modifié
 21-057
 21-057
 21-123
+22-105
 95-102
 99-90
 00-110
@@ -4263,8 +4285,6 @@ Contenu modifié
 14-77
 14-77
 20-066
-96-11
-96-41
 
 35
 
@@ -4290,7 +4310,11 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
+Annexe 05A
+Annexe 05A
 
+20.12.1995
+29.05.1996
 28.04.1999
 12.05.1999
 27.10.1999
@@ -4309,6 +4333,8 @@ Annexe 05A
 23.10.2019
 
 Entrée en vigueur
+01.03.1996
+01.08.1996
 01.07.1999
 01.08.1999
 01.01.2000
@@ -4347,6 +4373,7 @@ Annexe 05A
 
 01.01.2022
 
+Annexe 05A
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -4364,10 +4391,8 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05C
 
+23.11.2022
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4385,10 +4410,8 @@ Annexe 05C
 03.12.2014
 10.02.2016
 25.04.2018
-20.11.2019
-01.12.2021
-26.02.1997
 
+01.01.2023
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4406,9 +4429,6 @@ Annexe 05C
 01.02.2015
 01.04.2016
 01.06.2018
-01.01.2020
-01.01.2022
-01.05.1997
 
 Modification
 
@@ -4429,6 +4449,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 Titre et contenu
@@ -4456,9 +4478,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Titre modifié
 
+96-11
+96-41
 99-42
 99-51
 99-94
@@ -4479,6 +4501,7 @@ Titre modifié
 19-084
 20-133
 21-127
+22-109
 96-10
 96-35
 97-1
@@ -4496,9 +4519,6 @@ Titre modifié
 15-4
 16-016
 18-036
-19-076
-21-127
-97-28
 
 154.21
 
@@ -4508,6 +4528,8 @@ Elément
 
 Décision
 
+Annexe 05B
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -4519,6 +4541,8 @@ Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
+Annexe 05C
+Annexe 05C
 Annexe 06
 Annexe 06
 Annexe 06
@@ -4532,9 +4556,6 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
-Annexe 07
-Annexe 07
-Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4552,6 +4573,9 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+20.11.2019
+01.12.2021
+26.02.1997
 17.09.2003
 23.03.2005
 17.10.2007
@@ -4563,6 +4587,7 @@ Annexe 07
 20.11.2019
 20.11.2019
 01.12.2021
+23.11.2022
 18.10.1995
 27.11.2002
 20.10.2004
@@ -4592,11 +4617,11 @@ Annexe 07
 21.05.2014
 26.10.2016
 08.02.2017
-20.09.2017
-22.08.2018
-23.10.2019
 
 Entrée en vigueur
+01.01.2020
+01.01.2022
+01.05.1997
 01.01.2004
 01.06.2005
 01.01.2008
@@ -4608,6 +4633,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2022
+01.01.2023
 01.01.1996
 01.01.2003
 01.01.2005
@@ -4637,9 +4663,6 @@ Entrée en vigueur
 01.08.2014
 01.01.2017
 01.04.2017
-01.02.2018
-01.10.2018
-01.01.2020
 
 Modification
 
@@ -4647,6 +4670,7 @@ Référence ROB
 
 Contenu modifié
 Contenu modifié
+Titre modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4687,9 +4711,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Titre et contenu
-modifiés
+Contenu modifié
 
+19-076
+21-127
+97-28
 03-88
 05-25
 07-108
@@ -4701,6 +4727,7 @@ modifiés
 19-078
 19-084
 21-127
+22-109
 95-86
 03-4
 04-86
@@ -4730,9 +4757,6 @@ modifiés
 14-52
 16-069
 17-006
-17-044
-18-059
-19-062
 
 37
 
@@ -4741,6 +4765,19 @@ modifiés
 Elément
 
 Décision
+
+Annexe 07
+Annexe 07
+Annexe 07
+
+20.09.2017
+22.08.2018
+23.10.2019
+
+Entrée en vigueur
+01.02.2018
+01.10.2018
+01.01.2020
 
 Annexe 07
 Annexe 08
@@ -4773,10 +4810,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 09
-Annexe 09
-Annexe 09
-Annexe 09
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4827,12 +4860,7 @@ Annexe 09
 14.10.2009
 24.10.2012
 05.12.2012
-05.12.2012
-08.02.2017
-14.11.2018
-27.04.2022
 
-Entrée en vigueur
 01.01.2022
 01.01.1998
 01.04.1998
@@ -4873,15 +4901,15 @@ Entrée en vigueur
 01.01.2010
 01.01.2013
 01.04.2013
-01.04.2013
-01.04.2017
-01.01.2019
-01.06.2022
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4922,11 +4950,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+17-044
+18-059
+19-062
 21-116
 97-75
 98-7
@@ -4967,10 +4994,6 @@ Contenu modifié
 09-119
 12-97
 13-7
-13-7
-17-006
-18-078
-22-040
 
 154.21
 
@@ -4980,13 +5003,25 @@ Elément
 
 Décision
 
+Annexe 09
+Annexe 09
+Annexe 09
+Annexe 09
 Annexe 10
 Annexe 10
 
+05.12.2012
+08.02.2017
+14.11.2018
+27.04.2022
 24.10.2012
 15.02.2017
 
 Entrée en vigueur
+01.04.2013
+01.04.2017
+01.01.2019
+01.06.2022
 01.01.2013
 01.04.2017
 
@@ -4994,9 +5029,17 @@ Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 introduit
 Contenu modifié
 
+13-7
+17-006
+18-078
+22-040
 12-97
 17-011
 
@@ -5004,13 +5047,13 @@ Contenu modifié
 
 154.21-A1
 
-Annexe 1: Emoluments de la Chancellerie d'Etat
-(état au 01.01.2012)
+Annexe 1: Émoluments de la Chancellerie d'Etat
+(état au 01.01.2023)
 
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
+par l'article 8 de la partie générale.
 Points
 1.
 1.1
@@ -5036,7 +5079,7 @@ Points
 2.5.3
 3.
 
-...
+Droits politiques et Grand Conseil
 ...
 ...
 Imprimés
@@ -5051,8 +5094,8 @@ b complément annuel, par feuillet
 mais au plus
 Les prix sont calculés proportionnellement au nombre de pages lorsque l'achat ne porte
 que sur une partie de l'édition.
-Les membres du Grand Conseil et les membres bernois des Chambres fédérales paient
-20 pour cent des prix de vente indiqués ci-dessus.
+Les membres du Grand Conseil et les membres bernois des Chambres fédérales
+paient 20 pour cent des prix de vente indiqués ci-dessus.
 Budget, plan intégré «mission-financement» et rapport de gestion
 Budget/plan intégré «mission-financement»
 a...
@@ -5087,7 +5130,6 @@ Hôtel du Gouvernement
 
 154.21-A1
 Points
-
 3.1
 3.1.1
 3.1.2
@@ -5113,7 +5155,6 @@ Points
 3.5.2
 3.5.3
 3.6
-
 3.7
 3.7.1
 3.7.2
@@ -5159,10 +5200,12 @@ L'émolument perçu pour l'engagement de personnel de maison est déterminé en 
 Visite suivie d'un apéritif
 Visite de l'Hôtel du gouvernement, par groupe (max. 30 personnes)
 Location de la cave de l'Hôtel du gouvernement pour un apéritif
-(jusqu'à 50 personnes et uniquement en combinaison avec une visite de l'Hôtel du
-gouvernement ou avec une location de salle de séance à l'Hôtel du gouvernement ou à
-la Chancellerie d'Etat)
+(jusqu'à 50 personnes et uniquement en combinaison avec une visite de l'Hôtel du gouvernement ou avec une location de salle de séance à l'Hôtel du gouvernement ou à la
+Chancellerie d'Etat)
 Location du Grand hall de l'Hôtel du gouvernement pour un apéritif
+(jusqu'à 100 personnes et uniquement en combinaison avec une visite de l'Hôtel du
+gouvernement ou une location de salle de séance à l'Hôtel du gouvernement ou à la
+Chancellerie d'Etat)
 
 1700
 1200
@@ -5187,27 +5230,26 @@ Location du Grand hall de l'Hôtel du gouvernement pour un apéritif
 100
 
 100
-
 100
+
+250
 
 3
 
 154.21-A1
 Points
+3.8
+3.8.1
 
 4.4.1
 
-(jusqu'à 100 personnes et uniquement en combinaison avec une visite de l'Hôtel du
-gouvernement ou une location de salle de séance à l'Hôtel du gouvernement ou à la
-Chancellerie d'Etat)
 Tarifs spéciaux
 L'occupation de l'Hôtel du gouvernement est gratuite pour les organisations suivantes:
 a le Synode,
 b l'Association du personnel de l'Etat de Berne,
 c les écoles militaires du canton de Berne,
 d les associations fédérales de parlementaires, les parlements et les groupes parlementaires.
-Sur demande, il peut être renoncé totalement ou partiellement à la perception des
-émoluments
+Sur demande, il peut être renoncé totalement ou partiellement à la perception des émoluments
 a en faveur de manifestations d'utilité publique;
 b en faveur de manifestations mises sur pied par des organisations qui sont en grande
 partie subventionnées par le canton.
@@ -5230,9 +5272,6 @@ un émolument de base, par page reproduite
 
 un émolument de traitement
 
-3.8
-3.8.1
-
 3.8.2
 
 3.8.3
@@ -5251,9 +5290,7 @@ un émolument de traitement
 Photos, microfilms, supports électroniques de données
 Emolument de traitement pour la réalisation, par des entreprises externes, de photos,
 de microfilms ou de données électroniques
-...
-
-250
+Communication …
 
 40 à 200
 10 à 20
@@ -7032,9 +7069,10 @@ gratuit
 
 Annexe 3A: Emoluments de la Direction de la santé, des affaires sociales
 et de l’intégration
-(état au 01.01.2022)
+(état au 01.01.2023)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
-obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
+obtenu en multipliant le nombre de points par la valeur du point indiquée à
+l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
 Points
 1.
@@ -7042,24 +7080,26 @@ Office de la santé
 1.1
 Autorisations d’exercer
 1.1.1 Autorisations d’exercer
-Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
+Autorisations d'exercer en qualité de remplaçante ou de remplaçant d’une personne
 1.1.2
-autorisation d'exercer
-Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
-1.1.3
-dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI)1
+titulaire d’une autorisation d’exercer
+Reconnaissance d’autorisations d’exercer la profession délivrées par d’autres
+1.1.3 cantons selon les dispositions de la loi fédérale du 6 octobre 1995 sur le marché
+intérieur (LMI)1
 1.2. Autorisations d’exploiter
-1.2.1 Autorisations d’exploiter pour les établissements médico-sociaux
-Autorisation d'exploiter délivrée aux fournisseurs de soins hospitaliers et aux four1.2.2
-nisseurs de prestations de sauvetage
-1.2.3 Autorisation d'exploiter délivrée aux services d'aide et de soins à domicile
-1.2.4 Autorisation d'exploiter délivrée aux pharmacies et aux drogueries
+1.2.1 Autorisations d’exploiter délivrées aux établissements médico-sociaux
+Autorisations d’exploiter délivrées aux fournisseurs de soins hospitaliers et aux
+1.2.2
+fournisseurs de prestations de sauvetage
+1.2.3 Autorisations d’exploiter délivrées aux services d’aide et de soins à domicile
+1.2.4 Autorisations d’exploiter délivrées aux pharmacies et aux drogueries
 1.3. Autres autorisations
-1.3.1 Autorisation de pratiquer à la charge de l'assurance-maladie obligatoire
-Autorisation délivrée pour la prescription, la dispensation et l'administration de stu1.3.2
-péfiants entrant dans le traitement des personnes dépendantes
-1.3.3 Autorisation délivrée dans le domaine des médicaments
-1.3.4 Autorisation délivrée dans le domaine des stupéfiants
+1.3.1 Admissions à pratiquer à la charge de l’assurance obligatoire des soins
+Autorisations délivrées pour la prescription, la dispensation et l’administration de
+1.3.2
+stupéfiants entrant dans le traitement de personnes présentant une addiction
+1.3.3 Autorisations délivrées dans le domaine des médicaments
+1.3.4 Autorisations délivrées dans le domaine des stupéfiants
 1.4. Mesures de surveillance et inspections
 1.4.1 Mesures de surveillance applicables aux activités non soumises à autorisation
 1.4.2 Inspections ordinaires de pharmacies publiques
@@ -7071,7 +7111,7 @@ sang
 1.4.6 Inspections extraordinaires
 1.5. Divers
 1.5.1 Déliement du secret professionnel
-1.5.2 Etablissement de laissez-passer pour cadavres
+1.5.2 Etablissement de laissez-passer mortuaires
 
 1
 
@@ -7091,10 +7131,12 @@ gratuit
 300 à 600
 200 à 12'000
 300 à 700
-selon le temps requis
+selon le temps
+requis
 300 à 500
 200 à 500
-selon le temps requis
+selon le temps
+requis
 gratuit
 30
 
@@ -7110,32 +7152,36 @@ Carnet à souches pour la prescription de stupéfiants, par pièce (anciennement
 OPHC)
 Carnet à souches pour la prescription de stupéfiants, par envoi (anciennement
 OPHC)
-Contrôle des médicaments annoncés et fabriqués selon une formule propre, par
-médicament
-Analyse des échantillons contestés conformément à l’article 65, alinéa 4 de l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire (ordonnance sur la santé publique, OSP)]1)
-Corapports et expertises du Collège de santé ou des commissions spécialisées
-Autorisations, mesures de contrôle et autres dispositions de la Commission cantonale d'éthique de la recherche
+Contrôle des médicaments fabriqués selon une formule propre, par médicament
+annoncé
+Analyse d’échantillons contestés conformément à l’article 65, alinéa 4 de
+l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur
+sanitaire (ordonnance sur la santé publique, OSP)1
+…
+Autorisations, mesures de contrôle et autres dispositions de la Commission
+cantonale d’éthique de la recherche
 Office de l’intégration et de l’action sociale
 Renseignements fournis aux autorités sociales, aux institutions sociales publiques
-et privées et aux particuliers dans les domaines relevant de la législation sur l'aide
+et privées et aux particuliers dans les domaines relevant de la législation sur l’aide
 sociale
-Procédures en vue de l’octroi de l'aide à plus long terme, de l’indemnisation et de
-la réparation morale au sens de l'article 30, alinéa 1 de la loi fédérale du 23 mars
-2007 sur l'aide aux victimes d'infractions (LAVI)2
-Décompte des dépenses de l'aide sociale admises à la compensation des charges
+Procédures en vue de l’octroi d’une aide à plus long terme, d’une indemnisation ou
+d’une réparation morale au sens de l’article 30, alinéa 1 de la loi fédérale du
+23 mars 2007 sur l'aide aux victimes d'infractions (LAVI)2
+Décompte des dépenses de l’aide sociale admises à la compensation des charges
 Admission des frais de traitement à la compensation des charges
-Autorisation d'exploiter délivrée aux foyers
-Autorisation délivrée aux ménages privés prenant en charge et soignant des personnes présentant une addiction
-Autorisation délivrée aux crèches
+Autorisations d’exploiter délivrées aux foyers
+Autorisations délivrées aux ménages privés accueillant des personnes ayant besoin
+de soutien en raison d’une addiction
+Autorisations délivrées aux crèches
 Dispositions communes
 
 3.1
 
-Emoluments perçus pour le renouvellement ou la modification d'autorisations
+Renouvellement ou modification d’autorisations
 
 3.2
 
-Révocation et retrait d'autorisations
+Révocation et retrait d’autorisations
 
 1.5.3
 1.5.4
@@ -7153,6 +7199,7 @@ Révocation et retrait d'autorisations
 2.6
 
 3.3
+
 3.4
 4.
 4.1
@@ -7161,22 +7208,25 @@ Révocation et retrait d'autorisations
 2
 3
 
-Autorisation pour la mise sur pied de prestations relevant de l'aide sociale institutionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc]3)
-Emoluments perçus pour les inspections prescrites par la législation spéciale, mis à
-la charge de la personne ou de l’établissement inspecté (en fonction du temps et
-du travail requis, mais peuvent être forfaitaires)
+Autorisations pour la mise en place de programmes d’action sociale selon l’article
+15, alinéa 2, lettre d de la loi du 9 mars 2021 sur les programmes d’action sociale
+(LPASoc)3
+Inspections prescrites par la législation spéciale, à la charge de la personne ou de
+l’établissement inspecté (en principe en fonction du travail et du temps requis, mais
+possibilité de forfait)
 Secrétariat général
-Attestation d'entrée en force délivrée aux personnes privées qui rendent des décisions dans l'exécution des tâches cantonales qui leur sont confiées
+Attestations d’entrée en force délivrées aux personnes privées qui rendent des
+décisions dans l’exécution des tâches cantonales qui leur sont confiées
 
 RSB 811.111
 RS 312.5
-RSB 860.1
+RSB 860.2
 
 5
 20
 20
 200
-100 à 10'000
+
 200 à 10'000
 
 gratuit
@@ -7187,9 +7237,10 @@ gratuit
 200 à 2000
 100 à 300
 300 à 700
-mêmes limites que
-celles de l’octroi
-selon le temps requis
+même barème que
+pour l’octroi
+selon le temps
+requis
 gratuit
 selon la charge de
 travail et le temps
@@ -7976,7 +8027,7 @@ RSB 215.326.2
 
 Annexe 5A: Émoluments de la Direction de la sécurité (sans l'OCRN et la
 Police cantonale)
-(état au 01.01.2022)
+(état au 01.01.2023)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
@@ -8134,7 +8185,7 @@ jusqu'à 50 places
 ...
 de 51 à 200 places
 ...
-201 places et plus
+…
 Étude de demandes de permis de construire des abris, conformément aux
 «Instructions techniques abris privés spéciaux, ITAS 1982», par abri
 ...
@@ -8165,7 +8216,7 @@ gratuit
 
 240
 360
-480
+
 480
 
 3
@@ -8209,7 +8260,7 @@ jusqu'à 50 places
 ...
 de 51 à 200 places
 ...
-201 places et plus
+…
 Réception d'abris construits et équipés, conformément aux «Instructions techniques pour abris spéciaux, ITAS 1982», par abri
 ...
 ...
@@ -8241,7 +8292,7 @@ Bloc de feuilles d'annonce, par unité, frais de port inclus
 
 180
 240
-300
+
 300
 
 90
@@ -9312,12 +9363,12 @@ effectifs
 154.21-A5C
 
 Annexe 5C: Emoluments de la Police cantonale (POCA)
-(état au 01.01.20202022)
+(état au 01.01.2023)
 
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4, alinéa 2 de la partie générale. Les émoluments fixés en fonction du
-temps requis sont régis par l'article 8 de la partie générale.
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4, alinéa 2 de la partie générale. Les émoluments fixés en fonction du temps
+requis sont régis par l'article 8 de la partie générale.
 Points
 1.
 1.1
@@ -9329,6 +9380,7 @@ Points
 1.7
 1.8
 1.9
+1.10
 2.
 2.1
 2.1.1
@@ -9339,7 +9391,6 @@ Points
 2.2.2
 2.2.3
 2.2.4
-2.2.5
 
 1
 2
@@ -9347,8 +9398,7 @@ Points
 Travail du personnel
 Instruction et travaux y relatifs avant ou après l'instruction, travail sur les
 lieux
-Constats, expertises, évaluations et enquêtes préliminaires (dans la
-mesure imputable), mesures spécifiques (acoustique du bruit)
+Constats, expertises, évaluations et enquêtes préliminaires (dans la mesure imputable), mesures spécifiques (acoustique du bruit)
 Transfert de personnes en établissement et transport de personnes pour
 les établissements
 Recherches et expertises dans des domaines spécifiques, participation à
@@ -9358,9 +9408,10 @@ Travail pour des tiers, sur mandat
 Service d'ordre dépassant le service ordinaire de la police, avec service
 de piquet lors de manifestations, dans la mesure où aucune autre collectivité ne s'en charge
 Actions de recherche, par cas
-Décisions prononcées sur la base de la loi du 8 juin 1997 sur la police
+Décisions prononcées sur la base de la loi du 10 février 2019 sur la police
 (LPol)1 ou du concordat du 15 novembre 2007 instituant des mesures
 contre la violence lors de manifestations sportives. 2
+Vérifications et recommandations en lien avec la vérification des antécédents conformément à la législation sur l'aviation
 Moyens, matériel et appareils
 Moyens d'engagement
 Moyens généraux (test d'haleine, test d'urine rapide, etc.)
@@ -9372,7 +9423,6 @@ matériel de tiers, etc.)
 Matériel d'engagement
 ...
 Plans établis par des services spécialisés
-Matériel de signalisation en prêt par pièce et par jour
 
 selon le temps requis
 selon le temps requis
@@ -9383,6 +9433,7 @@ selon le temps requis
 selon le temps requis
 selon le temps requis
 50 à 1000
+55
 
 frais effectifs
 300
@@ -9391,15 +9442,17 @@ frais effectifs
 frais effectifs
 frais effectifs
 frais effectifs
-20
 
 RSB 551.1
-Annexe 1 à l'arrêté du Grand Conseil portant adhésion au concordat instituant des mesures
-contre la violence lors de manifestations sportives (RSB 559.14)
+Annexe 1 à l'arrêté du Grand Conseil portant adhésion au concordat instituant des mesures contre
+la violence lors de manifestations sportives (RSB 559.14)
 
 2
 
 154.21-A5C
+2.2.5
+
+Matériel de signalisation en prêt par pièce et par jour
 
 2.2.6
 
@@ -9413,7 +9466,7 @@ Appareils
 Forfait pour utilisation d'appareil, entretien compris (en supplément à un
 émolument prévu au chiffre 1)
 Appareils d'une valeur inférieure ou égale à CHF 5000.Appareils d'une valeur supérieure à CHF 5000.- et inférieure ou égale à
-10'000.Appareils d'une valeur supérieure à CHF 10'000.Grue à bateauBateau-grue «Mars-Uto»
+10'000.Appareils d'une valeur supérieure à CHF 10'000.Grue à bateau
 Par intervention, avec croisillon et câbles
 Par intervention, sans croisillon et câbles
 Suspension d'un bateau à la grue, par jour
@@ -9444,7 +9497,6 @@ Remorquage de véhicules
 Émolument de traitement, motocycles
 Émolument de traitement, voitures
 Frais de dépannage par une entreprise privée
-Remise de carburant lors de pannes
 
 2.3.1
 2.3.1.1
@@ -9481,9 +9533,9 @@ Remise de carburant lors de pannes
 3.4.2
 3.4.3
 3.4.4
-3.5
 
 Points
+20
 25 par m2 ou 35 par
 m3 (par mois)
 frais effectifs
@@ -9520,6 +9572,10 @@ frais effectifs
 frais effectifs
 
 3
+
+154.21-A5C
+Points
+3.5
 3.5.1
 3.5.2
 3.6
@@ -9554,9 +9610,8 @@ frais effectifs
 5.2
 5.2.1
 5.2.2
-5.2.3
 
-154.21-A5C
+Remise de carburant lors de pannes
 Essence, 5 l
 Diesel, 20 l
 Dépôt
@@ -9577,9 +9632,8 @@ Les installations d'alarme des édifices servant des buts purement idéels
 Emolument pour fausse alarme (sauf alarme incendie) dans le cas d'une
 installation avec ou sans raccordement direct à la police, si un engagement policier est déclenché; facturation à partir de la deuxième fausse
 alarme survenue la même année civile
-pour les installations d'alarme avec raccordement à la police ou les
-installations où l'alarme est transmise à la Police cantonale par une
-centrale d'alarme privée via Alarmlink
+pour les installations d'alarme avec raccordement à la police ou les installations où l'alarme est transmise à la Police cantonale par une centrale
+d'alarme privée via Alarmlink
 pour les installations d'alarme où l'alarme est transmise à la Police cantonale par une centrale d'alarme privée au moyen du téléphone ou par un
 autre moyen (sans utilisation du système Alarmlink)
 pour les installations d'alarme où l'alarme est directement transmise à la
@@ -9598,9 +9652,7 @@ Absence sans excuse en cas de convocation à une expertise
 Cas OTR
 Décision d'exemption, par personne
 Forfait pour accompagnement de transports
-Rappel pour renouvellement d'autorisation
 
-Points
 70
 100
 
@@ -9630,10 +9682,11 @@ selon le temps requis
 50
 80
 130
-50
 
 4
 
+154.21-A5C
+5.2.3
 5.3
 5.3.1
 5.3.2
@@ -9649,8 +9702,9 @@ selon le temps requis
 6.1.3
 6.2
 
-154.21-A5C
 Points
+Rappel pour renouvellement d'autorisation
+50
 Exécution de la législation sur les prestations de sécurité par des entreprises de sécurité privées
 Procédure de demande d'une autorisation d'exploitation (octroi ou rejet)
 500 à 1000
