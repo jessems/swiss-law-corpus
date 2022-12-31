@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520a"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/520a/versions/4038/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/520a/versions/4061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9960"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Zentralschweizer Fachhochschul-Verordnung
 
 (ZFHVo)
 
-vom 14.12.2012 (Stand 01.01.2021)
+vom 14.12.2012 (Stand 01.01.2023)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -92,6 +92,8 @@ beschliesst:
 
 <sup>1</sup> Mietverträge mit einer Mietzinssumme von über 200 000 Franken pro Jahr bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
 
+<sup>2</sup> Davon ausgenommen sind Mietverträge für Studierendenwohnungen, welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat abschliessen kann. \*
+
 ###### Art. 11 Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone
 
 <sup>1</sup> Die Leistungen der Standortkantone im Bereich der Infrastrukturplanung und der Liegenschaftsbewirtschaftung und deren Entschädigung werden zwischen Konkordatsrat und Standortkantonen durch Leistungsvereinbarung geregelt.
@@ -108,6 +110,7 @@ G 2012 406
 |---|---|---|---|---|
 | Erlass | 14.12.2012 | 01.01.2013 | Erstfassung | G 2012 406 |
 | Art. 4 | 19.03.2021 | 01.01.2021 | geändert | G 2021-031 |
+| Art. 10 Abs. 2 | 22.12.2022 | 01.01.2023 | eingefügt | G 2023-022 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -115,6 +118,7 @@ G 2012 406
 |---|---|---|---|---|
 | 14.12.2012 | 01.01.2013 | Erlass | Erstfassung | G 2012 406 |
 | 19.03.2021 | 01.01.2021 | Art. 4 | geändert | G 2021-031 |
+| 22.12.2022 | 01.01.2023 | Art. 10 Abs. 2 | eingefügt | G 2023-022 |
 
 [^1]: SRL Nr. 520
 [^2]: SRL Nr. 520. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
