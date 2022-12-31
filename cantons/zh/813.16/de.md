@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.16"
 title: "Gesetz über das Kantonsspital Winterthur"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/813.16-104.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/813.16-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23367"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -149,13 +149,23 @@ Der Regierungsrat
 
 <sup>2</sup> Für das öffentlich-rechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
-###### § 13[^7] Ärztliche Zusatzhonorare
+<sup>3</sup> Für das ärztliche Personal ab Stufe Oberärztin und Oberarzt (ärztliches Kader) kann das Personalreglement[^8] zudem abweichende Regelungen betreffend Vergütung und Beendigung des Arbeitsverhältnisses vorsehen.[^9]
 
-Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare[^8].
+###### § 13[^10] Vergütung des ärztlichen Kaders
+
+<sup>1</sup> Das Personalreglement[^8] legt die höchstens zulässige Gesamtvergütung der Angehörigen des ärztlichen Kaders fest. Die Gesamtvergütung darf 1 Mio. Franken pro Jahr nicht übersteigen.
+
+<sup>2</sup> Die Vergütung kann einen variablen Bestandteil enthalten. Dieser beträgt höchstens 30% der Gesamtvergütung.
+
+<sup>3</sup> Der variable Bestandteil wird durch folgende Faktoren bestimmt, die höchstens zum genannten Anteil berücksichtigt werden können:
+
+- a. Qualität des Spitals und der Klinik bis zu 60%,
+- b. wirtschaftlicher Erfolg des Spitals und der Klinik bis zu 60%,
+- c. individuelle Leistung der oder des Angestellten bis zu 60%.
 
 ###### § 14 Berufliche Vorsorge
 
-<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^9]
+<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^11]
 
 <sup>2</sup> Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
@@ -165,9 +175,13 @@ Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten s
 
 <sup>1</sup> Der Kanton stellt dem Kantonsspital Winterthur ein Dotationskapital zur Verfügung.
 
-<sup>2</sup> Der Kanton kann dem Kantonsspital Winterthur für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^10].
+<sup>2</sup> Der Kanton kann dem Kantonsspital Winterthur für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^12].
 
-###### § 16[^5]
+###### § 16[^5][^9] Erträge aus ärztlichen Zusatzleistungen
+
+<sup>1</sup> Erträge aus ärztlichen Zusatzleistungen für Patientinnen und Patienten fliessen in die Betriebsrechnung des Spitals.
+
+<sup>2</sup> 5% bis 10% dieser Erträge werden für Einmalzulagen des nichtärztlichen und des nicht zum ärztlichen Kader gehörenden Personals eingesetzt.
 
 ###### § 17 Finanzierung weiterer Leistungen
 
@@ -187,7 +201,7 @@ Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Kantonsspi
 
 <sup>5</sup> Die Vermietung von Bauten an Dritte ist in der Investitions- und Immobilienplanung auszuweisen.
 
-###### § 22[^5][^11] Strategische Koordination
+###### § 22[^5][^13] Strategische Koordination
 
 Das Kantonsspital Winterthur koordiniert die Planung seiner Immobilien mit jener des Regierungsrates.
 
@@ -233,7 +247,7 @@ Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angef
 
 <sup>2</sup> Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine aufschiebende Wirkung zu.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^12], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^13].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^14], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^15].
 
 # G. Schluss- und Übergangsbestimmungen
 
@@ -276,6 +290,12 @@ Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglement
 
 <sup>2</sup> Die jährliche Amortisation des Darlehens hat mindestens dem Wertverlust der Bauten und Anlagen bei Anwendung branchenüblicher Abschreibungssätze zu entsprechen. Darüber hinausgehende Amortisationen sind unter Einhaltung einer Kündigungsfrist von 30 Tagen auf Ende eines Monats möglich.
 
+# Übergangsbestimmung zur Änderung vom 5. Juli 2021
+
+(OS 76, 612)
+
+Das Kantonsspital Winterthur führt das neue Anstellungs- und Vergütungssystem gemäss §§ 12 Abs. 3, 13 und 16 kostenneutral ein.
+
 [^1]: OS 61, 436. Inkrafttreten: 1. Januar 2007.
 [^2]: ABl 2003, 185.
 [^3]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
@@ -283,11 +303,13 @@ Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglement
 [^5]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^6]: Fassung gemäss G vom 29. Oktober 2018 (OS 74, 75; ABl 2017-10-06). In Kraft seit 1. Januar 2019.
 [^7]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 201; ABl 2007, 1607). In Kraft seit 1. Januar 2008.
-[^8]: LS 813.14.
-[^9]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
-[^10]: LS 611.
-[^11]: Eingefügt durch G vom 29. Oktober 2018 (OS 74, 75; ABl 2017-10-06). In Kraft seit 1. Januar 2019.
-[^12]: LS 175.2.
-[^13]: LS 813.13.
-[^14]: LS 172.1.
-[^15]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
+[^8]: LS 813.162.
+[^9]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^10]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^11]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
+[^12]: LS 611.
+[^13]: Eingefügt durch G vom 29. Oktober 2018 (OS 74, 75; ABl 2017-10-06). In Kraft seit 1. Januar 2019.
+[^14]: LS 175.2.
+[^15]: LS 813.13.
+[^16]: LS 172.1.
+[^17]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
