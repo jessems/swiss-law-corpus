@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211704/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. Januar 2022)
+Vom 24. Oktober 2006 (Stand 1. Januar 2023)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -24,20 +24,17 @@ Sitzungsort und Sitzungstag
 1
 Die Sitzungen finden in der Regel am Dienstag im Regierungsgebäude in Chur
 statt.
+Art. 1a *
+Telefon- und Videokonferenzen
+1
+Erfordern es die Umstände, können Regierungssitzungen via Telefon- oder Videokonferenz durchgeführt werden.
+2
+In begründeten Ausnahmefällen können verhinderte Regierungsmitglieder und die
+Kanzleidirektorin oder der Kanzleidirektor an Regierungssitzungen via Telefonoder Videoschaltung teilnehmen.
 Art. 2
 Eintritt während der Amtsdauer
 1
 Die Regierung setzt den Amtsantritt für ein in einer Ersatzwahl neu gewähltes Mitglied fest.
-Art. 3
-Zustellung der Anträge
-1
-Beschlussanträge sind von den Departementen bis spätestens zwei Arbeitstage vor
-der Sitzung schriftlich bei der Standeskanzlei einzureichen. Sie sind in jener Form
-abzufassen, in welcher sie nach der Beschlussfassung durch die Regierung ausgefertigt werden.
-2
-Anträge und Berichte grösseren Umfanges oder grösserer Tragweite, insbesondere
-Entwürfe von Botschaften an den Grossen Rat und von Regierungsverordnungen,
-sind spätestens eine Woche vor der Sitzung je in einer Ausfertigung den Regierungsmitgliedern und der Kanzleidirektorin oder dem Kanzleidirektor zuzustellen.
 
 1)
 2)
@@ -50,6 +47,16 @@ BR 170.300
 1
 
 170.310
+Art. 3
+Zustellung der Anträge
+1
+Beschlussanträge sind von den Departementen bis spätestens zwei Arbeitstage vor
+der Sitzung schriftlich bei der Standeskanzlei einzureichen. Sie sind in jener Form
+abzufassen, in welcher sie nach der Beschlussfassung durch die Regierung ausgefertigt werden.
+2
+Anträge und Berichte grösseren Umfanges oder grösserer Tragweite, insbesondere
+Entwürfe von Botschaften an den Grossen Rat und von Regierungsverordnungen,
+sind spätestens eine Woche vor der Sitzung je in einer Ausfertigung den Regierungsmitgliedern und der Kanzleidirektorin oder dem Kanzleidirektor zuzustellen.
 Art. 4
 Traktandenliste
 1
@@ -87,15 +94,15 @@ Die Beschlüsse werden von der Standeskanzlei ausgefertigt.
 2
 Die für das Protokoll bestimmte Beschlussausfertigung wird gestempelt und von
 der Regierungspräsidentin oder vom Regierungspräsidenten und von der Kanzleidirektorin oder dem Kanzleidirektor handschriftlich unterzeichnet.
-3
+2
+
+170.310
 Für die elektronische oder mechanische Wiedergabe der Beschlussausfertigung
 kann die Unterzeichnung mit elektronischer Vorlage oder mittels Faksimile-Stempel
 erfolgen, sofern die handschriftliche Unterzeichnung nicht zwingend vorgeschrieben
 ist.
+3
 
-2
-
-170.310
 2. Kantonale Verwaltung
 Art. 9
 Gliederung und Benennung
@@ -134,6 +141,10 @@ Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen fest
 3
 Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes Mitglied der
 Regierung.
+
+3
+
+170.310
 Art. 13
 2. In den Ämtern
 1
@@ -141,10 +152,6 @@ Die Leiterinnen und Leiter sind für den Aufgabenbereich eines Amtes oder einer
 gleichgestellten Organisationseinheit zeichnungsberechtigt.
 2
 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
-
-3
-
-170.310
 Art. 14
 3. Form der Unterschriftsdelegation, Öffentlichkeit
 1
@@ -180,23 +187,29 @@ Art. 18
 Änderung bisherigen Rechts
 1
 Die Änderung von Verordnungen wird in Anhang 23) geregelt.
-Art. 19
-Inkrafttreten
-1
-Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz4) in Kraft5).
 1)
 2)
 3)
-4)
-5)
 
 4
 
 AGS 1986, 1740 und Änderungen gemäss Register AGS; BR 170.325
 AGS 1995, 3274; BR 170.600
 Im BR nicht publiziert; AGS 2006, KA 4280
+
+170.310
+Art. 19
+Inkrafttreten
+1
+Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz3) in Kraft4).
+
+3)
+4)
+
 BR 170.300
 1. Januar 2007
+
+5
 
 170.310
 
@@ -210,6 +223,9 @@ Beschluss
 20.01.2020
 20.01.2020
 21.12.2021
+22.11.2022
+
+6
 
 Inkrafttreten
 01.01.2007
@@ -220,6 +236,7 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.01.2022
+01.01.2023
 
 Element
 Erlass
@@ -230,6 +247,7 @@ Anhang 1
 Art. 9 Abs. 1, e)
 Anhang 1
 Anhang 1
+Art. 1a
 
 Änderung
 Erstfassung
@@ -240,6 +258,7 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 2015-021
@@ -249,14 +268,14 @@ AGS Fundstelle
 2020-001
 2020-001
 2021-048
-
-5
+2022-039
 
 170.310
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1a
 Art. 9 Abs. 1, e)
 Anhang 1
 Anhang 1
@@ -265,10 +284,9 @@ Anhang 1
 Anhang 1
 Anhang 1
 
-6
-
 Beschluss
 24.10.2006
+22.11.2022
 20.01.2020
 30.06.2015
 26.09.2017
@@ -279,6 +297,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2007
+01.01.2023
 01.04.2020
 01.01.2016
 01.01.2018
@@ -289,6 +308,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 Inhalt geändert
 Inhalt geändert
@@ -298,6 +318,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2022-039
 2020-001
 2015-021
 2017-035
@@ -305,6 +326,8 @@ AGS Fundstelle
 2019-021
 2020-001
 2021-048
+
+7
 
 170.310-A1
 

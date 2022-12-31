@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211704/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227428/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 gennaio 2022)
+del 24 ottobre 2006 (stato 1 gennaio 2023)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -24,6 +24,14 @@ Art. 1
 Luogo e giorno di seduta
 1
 Di regola le sedute si tengono il martedì nella Residenza governativa a Coira.
+Art. 1a *
+Conferenze telefoniche e videoconferenze
+1
+Se le circostanze lo richiedono, le sedute del Governo possono essere tenute in
+conferenza telefonica o in videoconferenza.
+2
+In casi eccezionali motivati, i membri del Governo e il cancelliere che hanno un
+impedimento possono partecipare alle sedute del Governo in collegamento telefonico o video.
 Art. 2
 Insediamento durante il periodo di carica
 1
@@ -33,11 +41,6 @@ Art. 3
 Invio delle proposte
 1
 I Dipartimenti devono inoltrare per iscritto alla Cancelleria dello Stato le loro proposte di decreto al più tardi due giorni lavorativi prima della seduta. Esse devono essere redatte nella forma nella quale verranno compilate dopo la decisione del Governo.
-2
-Le proposte e i rapporti voluminosi o di grande portata, specialmente i disegni di
-messaggi a destinazione del Gran Consiglio e i disegni di ordinanze governative, devono essere inoltrati almeno una settimana prima della seduta in singoli esemplari ai
-consiglieri di Stato e al cancelliere.
-
 1)
 2)
 
@@ -49,6 +52,11 @@ CSC 170.300
 1
 
 170.310
+Le proposte e i rapporti voluminosi o di grande portata, specialmente i disegni di
+messaggi a destinazione del Gran Consiglio e i disegni di ordinanze governative, devono essere inoltrati almeno una settimana prima della seduta in singoli esemplari ai
+consiglieri di Stato e al cancelliere.
+2
+
 Art. 4
 Ordine del giorno
 1
@@ -92,6 +100,9 @@ Per la riproduzione elettronica o meccanica della compilazione, la firma può es
 apposta con un modello elettronico o un timbro fac-simile, se non è imperativamente
 prescritta la firma autografa.
 
+2
+
+170.310
 2. Amministrazione cantonale
 Art. 9
 Articolazione e denominazione
@@ -103,9 +114,6 @@ b)
 Dipartimento di giustizia, sicurezza e sanità
 c)
 Dipartimento dell'educazione, cultura e protezione dell'ambiente
-2
-
-170.310
 d)
 Dipartimento delle finanze e dei comuni
 e) * Dipartimento infrastrutture, energia e mobilità
@@ -147,21 +155,20 @@ Art. 14
 3. Forma di delega della firma, presa in visione pubblica
 1
 La delega del diritto di firma deve avvenire sotto forma di una descrizione generale.
-2
+3
+
+170.310
 Su richiesta, agli esterni deve essere consentita la presa in visione dei documenti
 relativi alla delega di firma.
+2
+
 Art. 15
 
 Forme di firma
 1. Decisioni singole e decisioni su ricorso
 1
 Decisioni singole e decisioni su ricorso devono di regola recare una firma autografa.
-
-3
-
-170.310
 2
-
 In casi particolari, segnatamente in caso di urgenza o se decisioni singole vengono
 emanate in gran numero, la firma può essere apposta con timbro fac-simile o con
 modello elettronico.
@@ -218,6 +225,7 @@ Decisione
 20.01.2020
 20.01.2020
 21.12.2021
+22.11.2022
 
 Entrata in vigore
 01.01.2007
@@ -228,6 +236,7 @@ Entrata in vigore
 01.04.2020
 01.04.2020
 01.01.2022
+01.01.2023
 
 Elemento
 atto normativo
@@ -238,6 +247,7 @@ Allegato 1
 Art. 9 cpv. 1, e)
 Allegato 1
 Allegato 1
+Art. 1a
 
 Cambiamento
 prima versione
@@ -248,6 +258,7 @@ contenuto modificato
 modifica
 contenuto modificato
 contenuto modificato
+introduzione
 
 Rimando AGS
 2015-021
@@ -257,6 +268,7 @@ Rimando AGS
 2020-001
 2020-001
 2021-048
+2022-039
 
 5
 
@@ -265,6 +277,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1a
 Art. 9 cpv. 1, e)
 Allegato 1
 Allegato 1
@@ -277,6 +290,7 @@ Allegato 1
 
 Decisione
 24.10.2006
+22.11.2022
 20.01.2020
 30.06.2015
 26.09.2017
@@ -287,6 +301,7 @@ Decisione
 
 Entrata in vigore
 01.01.2007
+01.01.2023
 01.04.2020
 01.01.2016
 01.01.2018
@@ -297,6 +312,7 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+introduzione
 modifica
 contenuto modificato
 contenuto modificato
@@ -306,6 +322,7 @@ contenuto modificato
 contenuto modificato
 
 Rimando AGS
+2022-039
 2020-001
 2015-021
 2017-035
