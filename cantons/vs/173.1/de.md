@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2908/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/3121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Rechtspflege
 
 (RPflG)
 
-vom 11.02.2009 (Stand 01.08.2021)
+vom 11.02.2009 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -196,9 +196,9 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>1</sup> Das Kantonsgericht übt die oberste Gerichtsbarkeit im Kanton aus.
 
-<sup>2</sup> Der Grosse Rat bestimmt auf dem Beschlussweg die Zahl der Kantonsrichter und jene der Ersatzrichter unter Berücksichtigung der sprachlichen Ausgewogenheit.
+<sup>2</sup> Der Grosse Rat bestimmt auf dem Beschlussweg die Zahl der Kantonsrichter, jene der Ersatzrichter und der Beisitzer unter Berücksichtigung der sprachlichen Ausgewogenheit. \*
 
-<sup>3</sup> Er wählt und vereidigt die Kantonsrichter und die Ersatzrichter am Kantonsgericht für die Dauer der Amtsperiode.
+<sup>3</sup> Er wählt und vereidigt die Kantonsrichter, die Ersatzrichter und die Beisitzer am Kantonsgericht für die Dauer der Amtsperiode. \*
 
 <sup>4</sup> Das Kantonsgericht hat seinen Sitz in Sitten.
 
@@ -356,9 +356,11 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>2</sup> Inhaber eines Lizentiats, Masters oder Doktorats der Rechte oder eines gleichwertigen akademischen Titels sind wählbar, wenn sie den Nachweis einer hinreichenden praktischen Erfahrung erbringen.
 
+<sup>3</sup> Als Beisitzer der steuerrechtlichen Abteilung des Kantonsgerichts ist nur wählbar, wer über besondere berufliche Fähigkeiten in den Bereichen Steuern, Steuerrecht, Treuhandwesen oder treuhänderische Vermögensverwaltung verfügt. Es ist nicht notwendig, einen akademischen Titel in Rechtswissenschaften zu besitzen. \*
+
 ###### Art. 28 Wahl der Kantonsrichter und der Mitglieder des Büros der Staatsanwaltschaft \*
 
-<sup>1</sup> Die Wahl der Kantonsrichter, der Ersatzrichter am Kantonsgericht und der Mitglieder des Büros der Staatsanwaltschaft ist durch das Reglement des Grossen Rates festgelegt. \*
+<sup>1</sup> Die Wahl der Kantonsrichter, der Ersatzrichter am Kantonsgericht, der Beisitzer am Kantonsgericht und der Mitglieder des Büros der Staatsanwaltschaft ist durch das Reglement des Grossen Rates festgelegt. \*
 
 ###### Art. 28a \* Ernennung und Vereidigung der Staatsanwälte und der Substituten
 
@@ -384,7 +386,7 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 ###### Art. 31a \* Allgemeine Pflichten der Richter und Staatsanwälte
 
-<sup>1</sup> Die Richter und Staatsanwälte:
+<sup>1</sup> Die Richter, Beisitzer und Staatsanwälte: \*
 
 - a) sind unabhängig und unparteiisch;
 - b) üben ihre Aufgabe mit Gewissenhaftigkeit, Sorgfalt und Strenge aus;
@@ -420,9 +422,9 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>5</sup> Falls der betroffene Magistrat seine Kündigung einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. \*
 
-###### Art. 34 Beendigung der Tätigkeit als Richter, Staatsanwalt oder Substitut
+###### Art. 34 Beendigung der Tätigkeit als Richter, Staatsanwalt, Substitut oder Beisitzer \*
 
-<sup>1</sup> Die Richter, die Ersatzrichter, der Generalstaatsanwalt, der Generalstaatsanwalt-Stellvertreter, die Oberstaatsanwälte, die Staatsanwälte und die Substituten können ihren Rücktritt auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von sechs Monaten bei der Wahl- oder Ernennungsbehörde einreichen. Die Dauer der Kündigungsfrist kann mit Zustimmung der zuständigen Behörde verkürzt werden.
+<sup>1</sup> Die Richter, die Ersatzrichter, die Beisitzer, der Generalstaatsanwalt, der Generalstaatsanwalt-Stellvertreter, die Oberstaatsanwälte, die Staatsanwälte und die Substituten können ihren Rücktritt auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von 6 Monaten bei der Wahl- oder Ernennungsbehörde einreichen. Die Dauer der Kündigungsfrist kann mit Zustimmung der zuständigen Behörde verkürzt werden. \*
 
 <sup>2</sup> Aus wichtigen Gründen kann die Wahl- oder Ernennungsbehörde die Tätigkeiten eines Magistraten jederzeit beenden. Vorbehalten bleibt das Disziplinarverfahren. \*
 
@@ -638,6 +640,13 @@ CSW BO/Abl. 13/2009, 26/2010
 | 12.12.2019 | 01.01.2021 | Art. 38 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 Abs. 2<sup>ter</sup> | eingefügt | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 Abs. 3 | geändert | RO/AGS 2020-074, 2020-075 |
+| 11.03.2022 | 01.01.2023 | Art. 14 Abs. 2 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 14 Abs. 3 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 27 Abs. 3 | eingefügt | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 28 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 31a Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 34 | Titel geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 34 Abs. 1 | geändert | RO/AGS 2022-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -652,6 +661,8 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 13 Abs. 3 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 13 Abs. 4 | 12.11.2009 | 01.01.2011 | geändert | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 Abs. 5 | 12.11.2009 | 01.01.2011 | eingefügt | BO/Abl. 49/2009, 26/2010 |
+| Art. 14 Abs. 2 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
+| Art. 14 Abs. 3 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 | Art. 23 Abs. 2 | 12.12.2019 | 01.08.2021 | geändert | RO/AGS 2020-074, 2020-075 |
 | Art. 23 Abs. 4 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 23 Abs. 5 | 16.02.2017 | 01.06.2017 | aufgehoben | BO/Abl. 9/2017, 22/2017 |
@@ -670,11 +681,14 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 26a Abs. 1 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 26a Abs. 2 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 26b | 16.02.2017 | 01.06.2017 | eingefügt | BO/Abl. 9/2017, 22/2017 |
+| Art. 27 Abs. 3 | 11.03.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-102 |
 | Art. 28 | 16.02.2017 | 01.06.2017 | Titel geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 28 Abs. 1 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
+| Art. 28 Abs. 1 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 | Art. 28a | 16.02.2017 | 01.06.2017 | eingefügt | BO/Abl. 9/2017, 22/2017 |
 | Art. 31 Abs. 1 | 19.11.2010 | 01.07.2011 | geändert | BO/Abl. 48/2010, 26/2011 |
 | Art. 31a | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
+| Art. 31a Abs. 1 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 | Art. 32 Abs. 1 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 32 Abs. 2 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 32 Abs. 3 | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
@@ -691,6 +705,8 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 33 Abs. 3 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
 | Art. 33 Abs. 4 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 33 Abs. 5 | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
+| Art. 34 | 11.03.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-102 |
+| Art. 34 Abs. 1 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 | Art. 34 Abs. 2 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 34a | 16.02.2017 | 01.06.2017 | eingefügt | BO/Abl. 9/2017, 22/2017 |
 | Art. 38 | 12.12.2019 | 01.01.2021 | Titel geändert | RO/AGS 2020-074, 2020-075 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2908/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/3121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation de la Justice
 
 (LOJ)
 
-du 11.02.2009 (état 01.08.2021)
+du 11.02.2009 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -196,9 +196,9 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>1</sup> Le Tribunal cantonal est la juridiction suprême du canton.
 
-<sup>2</sup> Le Grand Conseil arrête, par voie de décision, le nombre de juges cantonaux et de juges cantonaux suppléants, en tenant compte de l'équilibre linguistique.
+<sup>2</sup> Le Grand Conseil arrête, par voie de décision, le nombre de juges cantonaux, de juges cantonaux suppléants et de juges assesseurs, en tenant compte de l'équilibre linguistique. \*
 
-<sup>3</sup> Il élit et assermente les juges cantonaux et les juges cantonaux suppléants pour la durée de la législature.
+<sup>3</sup> Il élit et assermente les juges cantonaux, les juges cantonaux suppléants et les juges assesseurs pour la durée de la législature. \*
 
 <sup>4</sup> Le Tribunal cantonal a son siège à Sion.
 
@@ -356,9 +356,11 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>2</sup> Les titulaires d'une licence, master ou doctorat en droit, ou d'un titre universitaire équivalent sont éligibles à condition de justifier d'une formation pratique suffisante.
 
+<sup>3</sup> Pour être nommé juge assesseur auprès de la Cour de droit fiscal du Tribunal cantonal, il faut posséder des compétences professionnelles spécifiques dans les domaines de la fiscalité, du droit fiscal, de la fiducie ou de la gestion fiduciaire de patrimoine. Il n’est pas nécessaire d'être porteur d'un titre universitaire en droit. \*
+
 ###### Art. 28 Election des juges cantonaux et des membres du bureau du ministère public \*
 
-<sup>1</sup> Le mode d'élection des juges cantonaux, des juges cantonaux suppléants et des membres du bureau du ministère public est fixé par le règlement du Grand Conseil. \*
+<sup>1</sup> Le mode d'élection des juges cantonaux, des juges cantonaux suppléants, des juges assesseurs cantonaux et des membres du Bureau du Ministère public est fixé par le règlement du Grand Conseil. \*
 
 ###### Art. 28a \* Nomination et assermentation des procureurs et des substituts
 
@@ -384,7 +386,7 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 ###### Art. 31a \* Devoirs généraux des juges et des procureurs
 
-<sup>1</sup> Les juges et les procureurs:
+<sup>1</sup> Les juges, les juges assesseurs et les procureurs: \*
 
 - a) sont indépendants et impartiaux;
 - b) exercent leur charge avec assiduité, diligence et rigueur;
@@ -420,9 +422,9 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>5</sup> En cas de démission présentée par le magistrat concerné, l'autorité compétente peut renoncer à une mesure disciplinaire et accepter la démission, si cette solution s'avère la plus adéquate au vu de l'ensemble des circonstances et des divers intérêts en présence. \*
 
-###### Art. 34 Fin des fonctions de juge, procureur ou substitut
+###### Art. 34 Fin des fonctions de juge, procureur, substitut ou juge assesseur \*
 
-<sup>1</sup> Les juges, les juges suppléants, le procureur général, le procureur général adjoint, les premiers procureurs, les procureurs et les substituts peuvent présenter leur démission en tout temps auprès de l'autorité d'élection ou de nomination en respectant un préavis de six mois pour la fin d'un mois. La durée du préavis peut être abrégée avec l'accord de l'autorité compétente.
+<sup>1</sup> Les juges, les juges suppléants, les juges assesseurs, le procureur général, le procureur général adjoint, les premiers procureurs, les procureurs et les substituts peuvent présenter leur démission en tout temps auprès de l'autorité d'élection ou de nomination en respectant un préavis de 6 mois pour la fin d'un mois. La durée du préavis peut être abrégée avec l'accord de l'autorité compétente. \*
 
 <sup>2</sup> L'autorité d'élection ou de nomination peut en tout temps mettre fin aux fonctions d'un magistrat pour de justes motifs. Demeure réservée la procédure disciplinaire. \*
 
@@ -638,6 +640,13 @@ RCV BO/Abl. 13/2009, 26/2010
 | 12.12.2019 | 01.01.2021 | Art. 38 al. 2<sup>bis</sup> | introduit | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 al. 2<sup>ter</sup> | introduit | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 al. 3 | modifié | RO/AGS 2020-074, 2020-075 |
+| 11.03.2022 | 01.01.2023 | Art. 14 al. 2 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 14 al. 3 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 27 al. 3 | introduit | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 28 al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 31a al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 34 | titre modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 34 al. 1 | modifié | RO/AGS 2022-102 |
 
 # Tableau des modifications par disposition
 
@@ -652,6 +661,8 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 13 al. 3 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 13 al. 4 | 12.11.2009 | 01.01.2011 | modifié | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 al. 5 | 12.11.2009 | 01.01.2011 | introduit | BO/Abl. 49/2009, 26/2010 |
+| Art. 14 al. 2 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
+| Art. 14 al. 3 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 | Art. 23 al. 2 | 12.12.2019 | 01.08.2021 | modifié | RO/AGS 2020-074, 2020-075 |
 | Art. 23 al. 4 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 23 al. 5 | 16.02.2017 | 01.06.2017 | abrogé | BO/Abl. 9/2017, 22/2017 |
@@ -670,11 +681,14 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 26a al. 1 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 26a al. 2 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 26b | 16.02.2017 | 01.06.2017 | introduit | BO/Abl. 9/2017, 22/2017 |
+| Art. 27 al. 3 | 11.03.2022 | 01.01.2023 | introduit | RO/AGS 2022-102 |
 | Art. 28 | 16.02.2017 | 01.06.2017 | titre modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 28 al. 1 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
+| Art. 28 al. 1 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 | Art. 28a | 16.02.2017 | 01.06.2017 | introduit | BO/Abl. 9/2017, 22/2017 |
 | Art. 31 al. 1 | 19.11.2010 | 01.07.2011 | modifié | BO/Abl. 48/2010, 26/2011 |
 | Art. 31a | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
+| Art. 31a al. 1 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 | Art. 32 al. 1 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 32 al. 2 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 32 al. 3 | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
@@ -691,6 +705,8 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 33 al. 3 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
 | Art. 33 al. 4 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 33 al. 5 | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
+| Art. 34 | 11.03.2022 | 01.01.2023 | titre modifié | RO/AGS 2022-102 |
+| Art. 34 al. 1 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 | Art. 34 al. 2 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 34a | 16.02.2017 | 01.06.2017 | introduit | BO/Abl. 9/2017, 22/2017 |
 | Art. 38 | 12.12.2019 | 01.01.2021 | titre modifié | RO/AGS 2020-074, 2020-075 |
