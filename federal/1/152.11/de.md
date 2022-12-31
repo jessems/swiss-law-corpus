@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-371-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über die Archivierung
 
 (Archivierungsverordnung, VBGA)
 
-vom 8. September 1999 (Stand am 1. Januar 2022)
+vom 8. September 1999 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -46,7 +46,7 @@ verordnet:
 
 <sup>1</sup> Die anbietepflichtigen Stellen sorgen für die Nachvollziehbarkeit und Nachweisbarkeit ihrer Geschäftstätigkeit in ihren Unterlagen. Sie treffen die organisatorischen, administrativen und technischen Massnahmen, die für die Bildung und Führung von archivfähigen Unterlagen erforderlich sind.
 
-<sup>2</sup> ...[^2]
+<sup>2</sup> …[^2]
 
 # 2. Kapitel: Sicherung der Unterlagen
 
@@ -287,7 +287,7 @@ Archivgut darf nicht veräussert werden, ausser wenn das Archivgut in zwei oder 
 
 ###### Art. 27 Änderungen bisherigen Rechts
 
-...[^10]
+…[^10]
 
 ###### Art. 28 Inkrafttreten
 
@@ -326,7 +326,7 @@ Eidgenössisches Finanzdepartement
 - – Eidgenössische Finanzkontrolle
 - – Eidgenössische Finanzmarktaufsicht[^13]
 
-Eidgenössische Departement für Wirtschaft, Bildung und Forschung*[^14]*
+Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^14]
 
 - – Wettbewerbskommission
 
@@ -397,14 +397,15 @@ Anhang 3
 
 | Signatur | Titel | Bemerkungen |
 |---|---|---|
+| E1010D | Bundeskanzlei: <br>Zentrale Ablage (2010–) | 100 Jahre; gilt nur für Unterlagen unter Position 173.1 und 173.2 |
 | E1030.2 | Bundeskanzlei: <br>Handakten Karl Huber, Bundeskanzler (1968–1981) | 50 Jahre |
-| E1030.3 | Bundeskanzlei: <br>Handakten Walter Buser, Bundeskanzler (1981–1991) | 50 Jahre |
-| E1030.4 | Bundeskanzlei: <br>Handakten François Couchepin, <br>Bundeskanzler (1991–1999) | 50 Jahre |
-| E1030.5 | Bundeskanzlei:<br>Handakten Hanna Muralt-Müller, <br>Vizekanzlerin (1991–2005) | 50 Jahre |
+| E1030.3 | Bundeskanzlei:<br>Handakten Walter Buser, Bundeskanzler (1981–1991) | 50 Jahre |
+| E1030.4 | Bundeskanzlei: <br>Handakten François Couchepin, Bundeskanzler (1991–1999) | 50 Jahre |
+| E1030.5 | Bundeskanzlei:<br>Handakten Hanna Muralt Müller, Vizekanzlerin (1991–2005) | 50 Jahre |
 | E1030.6 | Bundeskanzlei:<br>Handakten Achille Casanova, Vizekanzler (1981–2005) | 50 Jahre |
-| E1030.7 | Bundeskanzlei: <br>Handakten Annemarie Huber-Hotz, <br>Bundeskanzlerin (2000–2007) | 50 Jahre |
-| E1030.8 | Bundeskanzlei: <br>Handakten Oswald Sigg, Vizekanzler <br>(2005–2009) | 50 Jahre |
-| E1030.9 | Bundeskanzlei: <br>Handakten Corina Casanova, <br>Bundeskanzlerin (2008–2016) | 50 Jahre |
+| E1030.7 | Bundeskanzlei: <br>Handakten Annemarie Huber-Hotz, Bundeskanzlerin (2000–2007) | 50 Jahre |
+| E1030.8 | Bundeskanzlei: <br>Handakten Oswald Sigg, <br>Vizekanzler (2005–2009) | 50 Jahre |
+| E1030.9 | Bundeskanzlei: <br>Handakten Corina Casanova, Bundeskanzlerin (2008–2016) | 50 Jahre |
 | E1030.10 | Bundeskanzlei: <br>Handakten Thomas Helbling, Vizekanzler (2008–2016) | 50 Jahre |
 | E1030.11 | Bundeskanzlei: <br>Handakten André Simonazzi, Vizekanzler (2009–) | 50 Jahre |
 | E1050.3B | Bundesversammlung: <br>Finanzkommissionen und Finanzdelegation (1993–2000) | 50 Jahre; gilt nur für Ablieferung 2002/114 |
@@ -414,10 +415,10 @@ Anhang 3
 | E1050.8 | Bundesversammlung: <br>Militärkommissionen (1946–1991)[^15] | 50 Jahre; gilt nur, soweit die entsprechenden Unterlagen in den Beständen des VBS der verlängerten Schutzfrist unterstehen |
 | E1050.31-01A | Nationalrat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 Jahre |
 | E1050.32-01A | Ständerat: <br>Sicherheitspolitische Kommission <br>(1996–2001) | 50 Jahre |
-| E1060.1 | Parlamentarische Untersuchungskommission des Eidgenössischen Justiz- <br>und Polizeidepartements: <br>Zentrale Ablage (1989–1990) | 50 Jahre |
-| E1060.1-01 | Parlamentarische Untersuchungskommission des Eidgenössischen Justiz- <br>und Polizeidepartements: <br>Tonaufnahmen und Schlussbericht <br>(1989–1990) | 50 Jahre |
-| E1060.2 | Parlamentarische Untersuchungskommission des Eidgenössischen <br>Militärdepartements: <br>Zentrale Ablage (1990–1991) | 50 Jahre |
-| E1060.3 | Parlamentarische Untersuchungskommission der Eidgenössischen <br>Versicherungskasse: <br>Zentrale Ablage (1995–1996) | 50 Jahre |
+| E1060.1 | Parlamentarische Untersuchungskommission des Eidgenössischen Justiz- und Polizeidepartements: <br>Zentrale Ablage (1989–1990) | 50 Jahre |
+| E1060.1-01 | Parlamentarische Untersuchungskommission des Eidgenössischen Justiz- und Polizeidepartements: <br>Tonaufnahmen und Schlussbericht <br>(1989–1990) | 50 Jahre |
+| E1060.2 | Parlamentarische Untersuchungskommission des Eidgenössischen Militärdepartements: <br>Zentrale Ablage (1990–1991) | 50 Jahre |
+| E1060.3 | Parlamentarische Untersuchungskommission der Eidgenössischen Versicherungskasse: <br>Zentrale Ablage (1995–1996) | 50 Jahre |
 | E1070 | Bundesversammlung: <br>Geschäftsdossiers (1848–2001) | 50 Jahre; gilt nur für Geschäfte betreffend die Aufhebung der Immunität von Mitgliedern der eidgenössischen Räte und des Bundesrates |
 | E1070-03 | Bundesversammlung: <br>Sicherheitspolitische Kommissionen <br>(1991–2001) | 50 Jahre |
 | E1070-04 | Bundesversammlung: <br>Parlamentarische Geschäfte, <br>Räte und Ratsorgane (2001–) | 50 Jahre; Unterlagen der Ratspräsidien; gilt nur für Az. 104 |
@@ -437,37 +438,38 @@ Anhang 3
 | E2001E-01 | Politische Direktion: <br>Zentrale Ablage (1973–1981) | 50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (Az. B.24), mit Ausnahme jener Mandate, die vor 1966 abgeschlossen worden sind |
 | E2003-01A | Abteilung für internationale <br>Organisationen: <br>Fremde Interessen (1950–1972) | 50 Jahre; mit Ausnahme der Unterlagen aus Mandaten, die vor 1966 abgeschlossen worden sind |
 | E2003-06 | Politische Direktion: <br>Fremde Interessen (1973–1984) | 50 Jahre; mit Ausnahme der Unterlagen aus Mandaten, die vor 1966 abgeschlossen worden sind |
-| E2006A | Eidgenössisches Departement für <br>auswärtige Angelegenheiten: <br>Zentrale Ablage des Einheitsregistraturplans EDA (1997–) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 252.0, 252.1, 252.2, 252.3, 252.4, 262.0, 262.1 (nur Ablieferungen 2009/188 und 2018/275), 262.2 (nur Ablieferungen 2009/188, 2011/253 und 2018/275) |
+| E2006A | Eidgenössisches Departement für auswärtige Angelegenheiten: <br>Zentrale Ablage des Einheitsregistraturplans EDA (1997–) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 252.0, 252.1, 252.2, 252.3, 252.4, 262.0, 262.1 (nur Ablieferungen 2009/188 und 2018/275), 262.2 (nur Ablieferungen 2009/188, 2011/253 und 2018/275) |
 | E2007-01A | Direktion für Ressourcen und Aussennetz: Immatrikulationsdaten über Auslandschweizer- und -schweizerinnen (IMMAPRO) (2002–2003) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Datensammlung) |
-| E2008-01 | Konsularische Direktion: <br>Vernetzte Verwaltung <br>der Auslandschweizerinnen und Auslandschweizer (VERA/eVERA) (2001–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Daten) |
+| E2008-01 | Konsularische Direktion: <br>Vernetzte Verwaltung der Auslandschweizerinnen und Auslandschweizer (VERA/eVERA) (2001–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Daten) |
 | E2010A | Politische Direktion: <br>Zentrale Ablage (1982–2000) | 50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (Az. B24) |
 | E2010-03A | Politische Direktion: <br>Registraturfindmittel (1973–) | 50 Jahre; gilt nur für Ablieferung 2004/444, 2018/54 und 2018/203 |
-| E2012 | Eidgenössisches Departement für <br>auswärtige Angelegenheiten: <br>Taskforce Libyen-Affäre | 50 Jahre |
+| E2012 | Eidgenössisches Departement für auswärtige Angelegenheiten: <br>Taskforce Libyen-Affäre | 50 Jahre |
 | E2023-01A | Politische Direktion: <br>Fremde Interessen (1985–) | 50 Jahre |
-| E2026-20 | Direktion für Entwicklung und <br>Zusammenarbeit: <br>Koordinationsbüro Bamako (1970–) | 50 Jahre; gilt nur für Ablieferung 2013/262 |
-| E2200.[...] | Schweizerische Vertretung, [Ort]: <br>Zentrale Ablage | 120 Jahre; gilt nur für Unterlagen betreffend Adoptionen, insbesondere unter Az. 123.32 und Az. 141.2 50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (seit 1966, unter Az. 82 und weiteren Az.), mit Ausnahme jener Mandate, die vor 1966 abgeschlossen worden sind |
-| E2210.[...] | Ständige Vertretungen / Mission bei <br>[Name der Organisation]: <br>Zentrale Ablage | 50 Jahre, gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (seit 1966), mit Ausnahme jener Mandate, die vor 1966 abgeschlossen worden sind |
+| E2026-20 | Direktion für Entwicklung und Zusammenarbeit: <br>Koordinationsbüro Bamako (1970–) | 50 Jahre; gilt nur für Ablieferung 2013/262 |
+| E2200.[…] | Schweizerische Vertretung, [Ort]: <br>Zentrale Ablage | 120 Jahre; gilt nur für Unterlagen betreffend Adoptionen, insbesondere unter Az. 123.32 und Az. 141.2 50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (seit 1966, unter Az. 82 und weiteren Az.), mit Ausnahme jener Mandate, die vor 1966 abgeschlossen worden sind |
+| E2210.[…] | Ständige Vertretungen / Mission bei [Name der Organisation]: <br>Zentrale Ablage | 50 Jahre, gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (seit 1966), mit Ausnahme jener Mandate, die vor 1966 abgeschlossen worden sind |
 | E2210.7-05 | Ständige Mission der Schweiz bei den internationalen Organisationen, Genf: <br>Zentrale Ablage (1977–1992) | 50 Jahre; gilt nur für Unterlagen der Hauptgruppe 1 (Organisations Internationales, Missions Permanentes) |
 | E2210.7-06 | Ständige Mission der Schweiz bei den internationalen Organisationen, Genf: <br>Zentrale Ablage (1993–) | 50 Jahre; gilt nur für Unterlagen der Hauptgruppe 1 (Questions État-hôte avec les missions et les organisations internationales) |
 | E2600-02 | Direktion für Völkerrecht: <br>Unterlagen zur Libyen-Affäre | 50 Jahre |
-| E3240A | Direktion der eidgenössischen Bauten: Zentrale Ablage (1848–1995) | 50 Jahre; gilt nur für Unterlagen, die noch in Betrieb stehende Gebäude und Anlagen betreffen |
+| E3240A | Direktion der eidgenössischen Bauten: <br>Zentrale Ablage (1848–1995) | 50 Jahre; gilt nur für Unterlagen, die noch in Betrieb stehende Gebäude und Anlagen betreffen |
 | E3240B | Amt für Bundesbauten: <br>Zentrale Ablage (1996–1998) | 80 Jahre |
 | E3240C-04 | Bundesamt für Bauten und Logistik: <br>Bauprojektakten (1999–) | 50 Jahre; gilt nur für Unterlagen unter Planpositionen zu Vertretungen der Schweiz im Ausland |
 | E3241 | Direktion der eidgenössischen Bauten: <br>Liegenschaftsverträge (1848–1998) | 50 Jahre; gilt nur für Unterlagen, die noch in Betrieb stehende Gebäude und Anlagen betreffen |
 | E3242 | Direktion der eidgenössischen Bauten: <br>Ingenieurbau (Tiefbau) (1848–1998) | 80 Jahre |
 | E3322A | Bundesamt für Statistik: <br>Zentrale Ablage (1999–) | 50 Jahre, gilt nur für Ablieferung 2011/296 |
-| E4001D | Departementssekretariat <br>des Eidgenössischen Justiz- und Polizeidepartements: <br>Zentrale Ablage (1952–1979) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 006 (Bundesanwaltschaft) |
-| E4001E | Generalsekretariat des Eidgenössischen <br>Justiz- und Polizeidepartements: <br>Zentrale Ablage (1979–1984) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 0006 (Bundesanwaltschaft) |
+| E4001D | Departementssekretariat des Eidgenössischen Justiz- und Polizeidepartements: <br>Zentrale Ablage (1952–1979) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 006 (Bundesanwaltschaft) |
+| E4001E | Generalsekretariat des Eidgenössischen Justiz- und Polizeidepartements: <br>Zentrale Ablage (1979–1984) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 0006 (Bundesanwaltschaft) |
 | E4002-01 | Stab Bundesrat Abteilung Presse und Funkspruch: <br>Zentrale Ablage (1997–2004) | 50 Jahre; gilt nur für Ablieferungen 2005/385 und 2006/59 |
 | E4002-02 | Stab Bundesrat Abteilung Presse und Funkspruch: <br>Info Regiment 1 (1997–2004) | 50 Jahre; gilt nur für Ablieferungen 2005/80 und 2008/166 |
-| E4005 | Sonderbeauftragter für Staatsschutzakten: Zentrale Ablage (1991–1996) | 50 Jahre; gilt nur für Ablieferungen 1994/79, 1995/1, 1995/41, 1995/44, 1995/304 und 1995/305 |
-| E4005-01 | Sonderbeauftragter für Staatsschutzakten: Datenbank zur Geschäftskontrolle (SOBE) (1991–1996) | 50 Jahre |
+| E4005 | Sonderbeauftragter für Staatsschutzakten: <br>Zentrale Ablage (1991–1996) | 50 Jahre; gilt nur für Ablieferungen 1994/79, 1995/1, 1995/41, 1995/44, 1995/304 und 1995/305 |
+| E4005-01 | Sonderbeauftragter für Staatsschutzakten: <br>Datenbank zur Geschäftskontrolle (SOBE) (1991–1996) | 50 Jahre |
 | E4006 | Arbeitsgruppe Kreis zur Aufarbeitung des Staatsschutzes in der Schweiz: <br>Zentrale Ablage (1990–1993) | 50 Jahre |
-| E4007D | Eidgenössischer Datenschutz und <br>Öffentlichkeitsbeauftragter: <br>Zentrale Ablage (2006–) | 50 Jahre; gilt nur für <br>Ablieferung 2014/195 und 2018/274 für Unterlagen unter der Planposition 1-04 |
-| E4010A | Generalsekretariat des Eidgenössischen <br>Justiz- und Polizeidepartements: <br>Zentrale Ablage (1983-1996) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 405 (Bundesanwaltschaft) |
-| E4010-01 | Generalsekretariat des eidgenössischen <br>Justiz- und Polizeidepartements: <br>Projektorganisation BASIS (1993–1998) | 50 Jahre; gilt nur für die Dossiers <br>E4010-01#1999/261#182, E4010-01#1999/261#183 und E4010-01#1999/261#185 <br>(Sonderbeauftragter für Staatsschutzakten: Vollzug der Fichen- und Dossiereinsicht) |
-| E4010-02 | Generalsekretariat des Eidgenössischen <br>Justiz- und Polizeidepartements: <br>Programmorganisation Schengen / Dublin (2007–2009) | 50 Jahre |
+| E4007D | Eidgenössischer Datenschutz und Öffentlichkeitsbeauftragter: <br>Zentrale Ablage (2006–) | 50 Jahre; gilt nur für Ablieferung 2014/195 und 2018/274 für Unterlagen unter der Planposition 1-04 |
+| E4010A | Generalsekretariat des Eidgenössischen Justiz- und Polizeidepartements: <br>Zentrale Ablage (1983–1996) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 405 (Bundesanwaltschaft) |
+| E4010-01 | Generalsekretariat des eidgenössischen Justiz- und Polizeidepartements: <br>Projektorganisation BASIS (1993–1998) | 50 Jahre; gilt nur für die Dossiers <br>E4010-01#1999/261#182, E4010-01#1999/261#183 und E4010-01#1999/261#185 <br>(Sonderbeauftragter für Staatsschutzakten: Vollzug der Fichen- und Dossiereinsicht) |
+| E4010-02 | Generalsekretariat des Eidgenössischen Justiz- und Polizeidepartements: <br>Programmorganisation Schengen / Dublin (2007–2009) | 50 Jahre |
 | E4110-03 | Bundesamt für Justiz: <br>Teilablage Abteilung für internationale Angelegenheiten | 120 Jahre; gilt nur für Adoptionsunterlagen unter Planposition J.016 der Ablieferung 2008/300 |
+| E4111-01 | Bundesamt für Justiz: <br>Eidg. Amt für Grundbuch- und Bodenrecht – elektron. Grundstücksinformationssystem eGRIS | 50 Jahre |
 | E4113A | Dienst für kriegsnotrechtliche Sonderfragen: <br>Zentrale Ablage (1963–1983) | 50 Jahre |
 | E4114A | Bundesamt für Justiz: <br>Zentrale Ablage (1984–) | 120 Jahre; gilt nur für Adoptionsunterlagen unter Az. 74 |
 | E4114C | Bundesamt für Justiz: <br>Zentrale Ablage (1999–) | 120 Jahre; gilt nur für Adoptionsunterlagen unter Az. 6.6.6.1 (Internationale Adoption) |
@@ -475,88 +477,86 @@ Anhang 3
 | E4160B | Eidgenössisches Amt für das Zivilstandswesen: <br>Zentrale Ablage (1935–1947) | 120 Jahre; gilt nur für die Unterlagen unter den Planpositionen J (Kindschaftsrecht) und P (Adoptionen) |
 | E4160D | Eidgenössisches Amt für das Zivilstandswesen: <br>Zentrale Ablage (1964–) | 120 Jahre; gilt nur für Adoptionsunterlagen unter der Planposition D 12 der Ablieferungen 1998/170 und 2002/57 |
 | E4161 | Eidgenössisches Amt für das Zivilstandswesen: <br>Parallelakten (1923–) | 120 Jahre; gilt nur für Ablieferung 1994/184 (Kartei zu Adoptionsmitteilungen) |
+| E4260D | Polizeiabteilung: <br>Zentrale Ablage (1957–1979) | 50 Jahre, gilt nur für Az. 400.5 (Tagesdossiers Personen) in Ablieferung 2021/272 |
+| E4260E-05 | Bundesamt für Polizeiwesen: <br>Zentrale Ablage (1979–1999) | 50 Jahre, gilt nur für Ablieferung 2021/133 |
+| E4264-03 | Bundesamt für Polizeiwesen: <br>Polizeifahndungssystem RIPOL – Système de recherche informatisée de la police <br>(1980–1999) | 50 Jahre, gilt nur für Planposition 1 (Tagesdossiers Personen) |
 | E4268-01 | Bundesamt für Polizei: <br>Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) (2000–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Datensammlung) |
 | E4268-02 | Bundesamt für Polizei: <br>Informatisiertes Staatsschutz-Informations-System (ISIS) (1994–) | 50 Jahre |
 | E4268-03 | Bundesamt für Polizei: <br>Informationssystem der Bundeskriminalpolizei JANUS (2000–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 2 (Daten) |
 | E4268-05 | Bundesamt für Polizei: <br>Dienst für Analyse und Prävention <br>(2000–) | 50 Jahre |
-| E4268-06 | Bundesamt für Polizei: <br>Ablage Registratur (2000–) | 80 Jahre, gilt nur für Ablieferung 2014/25 50 Jahre; gilt nur für Unterlagen der Hauptgruppe 1 (Vorgangskategorien) |
-| E4268-07 | Bundesamt für Polizei: <br>Meldestelle für Geldwäscherei, <br>Datenverarbeitungs-<br>system zur Bekämpfung der Geld-<br>wäscherei (GEWA) | 50 Jahre, gilt nur für Unterlagen der Planposition 2 (Daten) |
+| E4268-06 | Bundesamt für Polizei: <br>Ablage Registratur (2000–) | 80 Jahre, gilt nur für Ablieferung 2014/25 50 Jahre; gilt nur für Unterlagen der Hauptgruppe 1<br>(Vorgangskategorien) |
+| E4268-07 | Bundesamt für Polizei: <br>Meldestelle für Geldwäscherei, Datenverarbeitungssystem zur Bekämpfung der Geldwäscherei (GEWA) | 50 Jahre, gilt nur für Unterlagen der Planposition 2 (Daten) |
 | E4268-08 | Bundesamt für Polizei: <br>Datenbank Betäubungsmittel-Statistik <br>(1987–2008) | 50 Jahre, gilt nur für Unterlagen der Planposition 2 (Löschdaten) |
-| E4267-02 | Bundesamt für Polizei: <br>Polizeifahndungssystem RIPOL - Système <br>de recherche informatisée de la police | 50 Jahre |
+| E4268-12 | Bundesamt für Polizei: <br>Zentrale Ablage (2000–) | 50 Jahre, gilt nur für die Ablieferungen 2021/134 und 2021/175 (Handakten Direktor Vez) |
+| E4267-02 | Bundesamt für Polizei: <br>Polizeifahndungssystem RIPOL – Système de recherche informatisée de la police<br>(2000–) | 50 Jahre |
 | E4268-09 | Bundesamt für Polizei: <br>Informatisiertes Staatsschutz-Informationssystem Neue Technologie (ISIS-NT) | 50 Jahre |
-| E4270-01 | Eidgenössische Spielbankenkommission: <br>Zentrale Ablage (2000–2010) | 50 Jahre; gilt nur für Ablieferung 2011/105 |
+| E4270-01 | Eidgenössische Spielbankenkommission: Zentrale Ablage (2000–2010) | 50 Jahre; gilt nur für Ablieferung 2011/105 |
 | E4320B | Bundesanwaltschaft: <br>Polizeidienst (1931–1959) | 50 Jahre |
-| E4320C | Bundesanwaltschaft: <br>Polizeidienst (1960–1999) | 80 Jahre; gilt nur für Ablieferungen 1992/171, 1996/104, 1997/83, 2001/55 und 2006/130 |
-|  |  | 50 Jahre |
-| E4320-01C | Bundesanwaltschaft: <br>Fichen, Karteien und Sammlungen <br>des Polizeidienstes (1960–1992) | 50 Jahre |
+| E4320C | Bundesanwaltschaft: <br>Polizeidienst (1960–1999) | 80 Jahre; gilt nur für Ablieferungen 1992/171, 1996/104, 1997/83, 2001/55 und 2006/130 50 Jahre |
+| E4320-01C | Bundesanwaltschaft: <br>Fichen, Karteien und Sammlungen des Polizeidienstes (1960–1992) | 50 Jahre |
 | E4320-02C | Bundesanwaltschaft: <br>Jura-Konflikt (1960–1992) | 50 Jahre |
 | E4320-03C | Bundesanwaltschaft: <br>Divine Light Zentrum (1960–1992) | 50 Jahre |
-| E4320-04C | Bundesanwaltschaft: <br>Ablage Gegenoperationen <br>des Polizeidienstes (1960–1992) | 50 Jahre |
-| E4320-05C | Bundesanwaltschaft: <br>Ablage Internationales <br>des Polizeidienstes (1960–1992) | 50 Jahre |
+| E4320-04C | Bundesanwaltschaft: <br>Ablage Gegenoperationen des Polizeidienstes (1960–1992) | 50 Jahre |
+| E4320-05C | Bundesanwaltschaft: <br>Ablage Internationales des Polizeidienstes (1960–1992) | 50 Jahre |
 | E4320-06C | Bundesanwaltschaft: <br>Ablage Ungarn des Polizeidienstes <br>(1960–1992) | 50 Jahre |
 | E4320-07C | Bundesanwaltschaft: <br>Verbindungsbüro des Polizeidienstes <br>(1960–1992) | 50 Jahre |
-| E4321-00 | Bundesanwaltschaft: Registraturfindmittel des Rechtsdienstes (1931–2003) | 50 Jahre |
+| E4321-00 | Bundesanwaltschaft: <br>Registraturfindmittel des Rechtsdienstes <br>(1931–2003) | 50 Jahre |
 | E4321A | Bundesanwaltschaft: <br>Rechtsdienst (1931–2003) | 50 Jahre |
 | E4321-01 | Bundesanwaltschaft: <br>Aktenverwaltungs- und Geschäftskontrollsystem des Rechtsdienstes (REGIRED) (1989–2002) | 50 Jahre |
 | E4322 | Schweizerisches Zentralpolizeibüro: <br>Datensammlungen und Dokumentationen (1848–1992) | 50 Jahre |
 | E4323A | Schweizerisches Zentralpolizeibüro: <br>Falschgeld (1848–1992) | 50 Jahre |
 | E4324A | Schweizerisches Zentralpolizeibüro: <br>Betäubungsmittel (1848–1992) | 50 Jahre |
 | E4326A | Schweizerisches Zentralpolizeibüro: <br>Interpol-Dienst (1848–1992) | 50 Jahre |
-| E4327 | Bundesanwaltschaft: <br>Registraturfindmittel und diverse <br>Unterlagen des Polizeidienstes (1935–1992) | 50 Jahre; gilt nur für Staatsschutzakten (Ablieferung 1994/197) |
+| E4327 | Bundesanwaltschaft: <br>Registraturfindmittel und diverse Unterlagen des Polizeidienstes (1935–1992) | 50 Jahre; gilt nur für Staatsschutzakten (Ablieferung 1994/197) |
 | E4333-02 | Bundesanwaltschaft: <br>Diverses Polizei- und Rechtsdienst <br>(1944–2001) | 50 Jahre |
 | E4333-03 | Bundesanwaltschaft: <br>Geschäftsdossiers und Verfahrensakten (1889–2008) | 50 Jahre; gilt nur für Ablieferung 2019/54 |
 | E4333-04 | Bundesanwaltschaft: <br>Zentrale Ablage (2009–) | 50 Jahre; gilt nur Unterlagen unter den Planpositionen 034.2 (Ausschusssitzungen (operativer Ausschuss)), 23 (Strafverfahren führen), 41 (Passive Rechtshilfe) und für Ablieferung 2019/464 |
-| E4380A | Eidgenössisches Amt <br>für geistiges Eigentum: <br>Zentrale Ablage (1888–1979) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 162 |
-| E4380B | Bundesamt für geistiges Eigentum: <br>Zentrale Ablage (1979–1995) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 226.1 (Wiedereinsetzung – <br>einzelne Fälle) |
+| E4380A | Eidgenössisches Amt für geistiges Eigentum: <br>Zentrale Ablage (1888–1979) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 162 |
+| E4380B | Bundesamt für geistiges Eigentum: <br>Zentrale Ablage (1979–1995) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 226.1 (Wiedereinsetzung – einzelne Fälle) |
 | E4390C | Bundesamt für Zivilschutz: <br>Zentrale Ablage (1976–2002) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 100.8 (Beziehungen zu anderen Staaten) |
 | E4390D | Bundesamt für Zivilschutz: <br>Zentrale Ablage (1997–2005) | 50 Jahre; gilt nur für die Ablieferung 2016/202 |
 | E4390-02 | Bundesamt für Bevölkerungsschutz: <br>Zentrale Ablage (2006–) | 50 Jahre; ausser Personaldossiers unter <br>Az. 111.12 |
-| E4800.3 | Bundesanwaltschaft: <br>Handakten Rudolf Gerber, <br>Bundesanwalt (1974–1989) | 50 Jahre |
-| E4800.3-01 | Bundesanwaltschaft: <br>Handakten Rudolf Gerber, <br>Bundesanwalt (1974–1993) | 50 Jahre |
-| E4800.7 | Bundesanwaltschaft: <br>Handakten Adrian Florian, <br>Adjunkt (1931–2000) | 50 Jahre |
-| E4800-01 | Bundesanwaltschaft: <br>Handakten Carla del Ponte, <br>Bundesanwältin (1994–1998) | 50 Jahre |
-| E5001F | Direktion der eidgenössischen <br>Militärverwaltung: <br>Zentrale Ablage (1959–1971) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5001G | Direktion der eidgenössischen <br>Militärverwaltung. <br>Zentrale Ablage (1959–1991) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E4800.3 | Bundesanwaltschaft: <br>Handakten Rudolf Gerber, Bundesanwalt (1974–1989) | 50 Jahre |
+| E4800.3-01 | Bundesanwaltschaft: <br>Handakten Rudolf Gerber, Bundesanwalt (1974–1993) | 50 Jahre |
+| E4800.7 | Bundesanwaltschaft: <br>Handakten Adrian Florian, Adjunkt <br>(1931–2000) | 50 Jahre |
+| E4800-01 | Bundesanwaltschaft: <br>Handakten Carla del Ponte, Bundesanwältin (1994–1998) | 50 Jahre |
+| E5001F | Direktion der eidgenössischen Militärverwaltung: <br>Zentrale Ablage (1959–1971) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E5001G | Direktion der eidgenössischen Militärverwaltung: <br>Zentrale Ablage (1959–1991) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5003-01 | Eidgenössische Militärbibliothek: <br>Dokumentation zu Fragen der Atombewaffnung (1945–1996) | 85 Jahre |
 | E5003-02 | Eidgenössische Militärbibliothek:<br>Diverse Provenienzen Eidgenössisches Militärdepartement (1848–1997) | 50 Jahre; gilt nur für Ablieferung 2009/193 |
-| E5004A | Generalsekretariat des Eidgenössischen Militärdepartements: <br>Zentrale Ablage (1992–1997) | 80 Jahre; gilt nur für Ablieferung 2015/10 |
-|  |  | 50 Jahre; gilt nur für Ablieferung 2014/244 |
-| E5007-01 | Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport: <br>Zentrale Ablage (1998–2004) | 80 Jahre; gilt nur für Ablieferungen 2014/115 und 2016/181 |
-|  |  | 50 Jahre; gilt nur für Ablieferungen 2010/306, 2015/11 und 2016/180 |
-| E5150A | Kriegstechnische Abteilung: <br>Zentrale Ablage (1908–1967) | 80 Jahre; gilt nur für Bände 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 der Ablieferung 1968/9 |
-|  |  | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518)* |
+| E5004A | Generalsekretariat des Eidgenössischen Militärdepartements: <br>Zentrale Ablage (1992–1997) | 80 Jahre; gilt nur für Ablieferung 2015/10 50 Jahre; gilt nur für Ablieferung 2014/244 |
+| E5007-01 | Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport: <br>Zentrale Ablage (1998–2004) | 80 Jahre; gilt nur für Ablieferungen 2014/115 und 2016/181 50 Jahre; gilt nur für Ablieferungen 2010/306, 2015/11 und 2016/180 |
+| E5150A | Kriegstechnische Abteilung: <br>Zentrale Ablage (1908–1967) | 80 Jahre; gilt nur für Bände 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 der Ablieferung 1968/9 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5150C-01 | Kriegstechnische Abteilung: <br>Zentrale Ablage (1930–1968) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5156B | Gruppe für Rüstungsdienste: <br>Schiessversuche (1968–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5157-01 | Laboratorium Wimmis: <br>Fachbereichsthemen (1925–1981) | 80 Jahre; gilt nur für Ablieferung 2015/107 für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Ablieferung 2013/343 |
+| E5157-01 | Laboratorium Wimmis: <br>Fachbereichsthemen (1925–1981) | 80 Jahre; gilt nur für Ablieferung 2015/107 für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Ablieferung 2013/343 |
 | E5159-01 | Labor Spiez: <br>Zentrale Ablage (2004–) | 50 Jahre; gilt nur für Ablieferung 2005/207 |
 | E5162-01 | Bundesamt für Rüstung armasuisse: <br>Zentrale Ablage (2003–2010) | 50 Jahre |
+| E5162-02 | Bundesamt für Rüstung armasuisse: <br>Zentrale Ablage (2021–) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) unter Position 441.5 Areale |
 | E5205-01 | Eidgenössische Konstruktionswerkstätte, Thun: <br>Handakten der Direktion (1863–1995) | 80 Jahre; gilt nur für Hauptgruppen 3 (Panzerspezifische Akten / Unterlagen) und 5 (Festungsartillerie) |
 | E5205-02 | Eidgenössische Waffenfabrik Bern: <br>Handakten der Geschäftsleitung <br>(1875–1995) | 80 Jahre; gilt nur für Hauptgruppe 3 (Panzerspezifische Akten / Unterlagen) |
 | E5206 | Eidgenössische Konstruktionswerkstätte, Thun: <br>Datensammlungen und Dokumentationen (1861–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5230-01 | Schweizerische Unternehmung <br>für Waffensysteme: <br>Geschäftsleitung (1996–1999) | 80 Jahre; gilt nur für Hauptgruppen 3 (Panzerspezifische Akten / Unterlagen) und 5 (Festungsartillerie) |
+| E5230-01 | Schweizerische Unternehmung für Waffensysteme: <br>Geschäftsleitung (1996–1999) | 80 Jahre; gilt nur für Hauptgruppen 3 (Panzerspezifische Akten / Unterlagen) und 5 (Festungsartillerie) |
 | E5301-05 | Untergruppe Personelles der Armee: <br>Personalinformationssystem der Armee (PISA) (1996–2001) | 50 Jahre |
-| E5301-06 | Personelles der Armee: <br>Personalinformationssystem <br>der Armee PISA 2000 (2002–) | 50 Jahre |
-| E5301-08 | Führungsstab der Armee/<br>Personelles der Armee: <br>Armeeorganisation & Personalsteuerung | 50 Jahre |
+| E5301-06 | Personelles der Armee: <br>Personalinformationssystem der Armee PISA2000 (2002–) | 50 Jahre |
+| E5301-08 | Führungsstab der Armee/Personelles der Armee: <br>Armeeorganisation & Personalsteuerung (1996–2003) | 50 Jahre |
 | E5301-09 | Personelles der Armee: <br>Zentrale Datenbank für die Armeeführung (ZDA 1) | 50 Jahre |
 | E5303 | Bundesamt für Adjutantur: <br>Personalinformationssystem der Armee (PISA) (1984–1995) | 50 Jahre |
 | E5307-02 | Militärakademie an der ETH Zürich: <br>Handakten A. Stahel, Dozent an der militärischen Führungsschule <br>(2002–2005) | 50 Jahre |
 | E5360A | Stab der Gruppe für Ausbildung: <br>Zentrale Ablage (1945–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5460A | Abteilung für Flugwesen <br>und Fliegerabwehr: <br>Zentrale Ablage (1950–1975) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5460B | Bundesamt für Militärflugwesen <br>und Fliegerabwehr: <br>Zentrale Ablage (1976–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Unterlagen unter Planposition 446.12 |
-| <br>E5460-01 | Bundesamt für Militärflugwesen <br>und Fliegerabwehr: <br>Elektronische Kriegsführung <br>(1979–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5461A | Kommando der Flieger- <br>und Fliegerabwehrtruppen: <br>Führung und Einsatz (1968–1976) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5461B | Kommando der Flieger- <br>und Fliegerabwehrtruppen: <br>Führung und Einsatz (1977–1995) | 50 Jahre; gilt nur für speziell bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung vom 1. Mai 1990, Art. 15 Abs. 2 |
-| E5462A | Kommando der Flieger- <br>und Fliegerabwehrtruppen: <br>Flieger- und Fliegerabwehrnachrichtendienst (1968–1989) | 50 Jahre; gilt nur für speziell bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung vom 1. Mai 1990, Art. 15 Abs. 2 |
+| E5460A | Abteilung für Flugwesen und Fliegerabwehr: <br>Zentrale Ablage (1950–1975) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E5460B | Bundesamt für Militärflugwesen und Fliegerabwehr: <br>Zentrale Ablage (1976–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Unterlagen unter Planposition 446.12 |
+| E5460-01 | Bundesamt für Militärflugwesen und Fliegerabwehr: <br>Elektronische Kriegsführung <br>(1979–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E5461A | Kommando der Flieger- und Fliegerabwehrtruppen: <br>Führung und Einsatz (1968–1976) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E5461B | Kommando der Flieger- und Fliegerabwehrtruppen: <br>Führung und Einsatz (1977–1995) | 50 Jahre; gilt nur für speziell bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung vom 1. Mai 1990, Art. 15 Abs. 2 |
+| E5462A | Kommando der Flieger- und Fliegerabwehrtruppen: <br>Flieger- und Fliegerabwehrnachrichtendienst (1968–1989) | 50 Jahre; gilt nur für speziell bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung vom 1. Mai 1990, Art. 15 Abs. 2 |
 | E5465A | Direktion der Militärflugplätze: <br>Zentrale Ablage (1942–1952) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5465B | Abteilung für Militärflugplätze: <br>Zentrale Ablage (1968–1971) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5465B-01 | Direktion der Militärflugplätze: <br>Zentrale Ablage (1936–1968) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5465C | Abteilung für Militärflugplätze: <br>Zentrale Ablage (1972–1979) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5465C-01 | Bundesamt für Militärflugplätze: <br>Diverses (1979–1980) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5465D | Bundesamt für Militärflugplätze: <br>Zentrale Ablage (1979–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*). |
-| E5471-02 | Luftwaffe: <br>Zentrale Ablage (1996–) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Ablieferungen 2004/582 und 2020/16 |
+| E5471-02 | Luftwaffe: <br>Zentrale Ablage (1996–) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Ablieferungen 2004/582, 2020/16, 2020/391 und 2021/61 |
 | E5480A | Abteilung und Waffenchef für Genie: <br>Zentrale Ablage (1910–1950) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5480A-01 | Abteilung für Genie: <br>Teilregistratur Genie und Altablagen <br>(1895–1950) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5480B | Abteilung für Genie und Festungen: <br>Zentrale Ablage (1968–1979) | 80 Jahre |
@@ -568,31 +568,35 @@ Anhang 3
 | E5520A | Abteilung für Uebermittlungstruppen: <br>Zentrale Ablage (1951–1954) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5522-01 | Untergruppe Führungsunterstützung: <br>Registraturfindmittel (1996–2003) | 50 Jahre |
 | E5522-02 | Untergruppe Führungsunterstützung: <br>Zentrale Ablage (1996) | 50 Jahre; gilt nur für Ablieferung 2004/445 |
-| E5522-03 | Untergruppe Führungsunterstützung: <br>Zentrale Ablage (1996–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Ablieferungen 2004/383, 2004/447 und 2008/221 |
+| E5522-03 | Untergruppe Führungsunterstützung: <br>Zentrale Ablage (1996–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Ablieferungen 2004/383, 2004/447 und 2008/221 |
 | E5523-01 | Bundesamt für Unterstützungstruppen <br>(1996–2003): <br>Altablagen des Bundesamts für Unterstützungstruppen und Vorgänger <br>(1943–2003) | 50 Jahre; gilt nur für Ablieferung 2005/261 |
-| E5560C | Generalstabsabteilung: <br>Zentrale Ablage (1946–1968) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 80 Jahre; gilt nur für Planposition 6 (Festungswesen) |
-| E5560D | Stab der Gruppe für Generalstabsdienste: Zentrale Ablage (1964–1995) | 80 Jahre; ausser Ablieferung 2020/346 |
-| E5560D-01 | Untergruppe Ausbildungsführung: <br>Teilregistratur Kommando <br>Generalstabsschulen (1996) | 50 Jahre |
+| E5560C | Generalstabsabteilung: <br>Zentrale Ablage (1946–1968) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 80 Jahre; gilt nur für Planposition 6 (Festungswesen) |
+| E5560D | Stab der Gruppe für Generalstabsdienste:<br>Zentrale Ablage (1964–1995) | 80 Jahre; ausser Ablieferung 2020/346 und 2020/405 |
+| E5560D-01 | Untergruppe Ausbildungsführung: <br>Teilregistratur Kommando Generalstabsschulen (1996) | 50 Jahre |
+| E5560D-02 | Stab der Gruppe für Generalstabsdienste: <br>Abteilung Mobilmachung (1964–1995) | 80 Jahre |
 | E5560D-03 | Untergruppe Planung: <br>Zentrale Ablage (1996–2003) | 50 Jahre; gilt nur für Ablieferungen 2007/106 und 2007/171 |
 | E5560-01 | Generalstab: <br>Rechtsdienst (1996–2003) | 50 Jahre; gilt nur für Ablieferung 2005/258 |
 | E5560-03 | Untergruppe Logistik: <br>Altablagen diverser Vorläuferorganisationen (1996–2001) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5562 | Militärische Sicherheitsdienste: <br>Zentrale Ablage (1972–1991) | 50 Jahre |
-| E5563 | Stab der Gruppe für Generalstabsdienste: Projekt 26 (1968–1995) | 50 Jahre |
-| E5563-01 | Stab der Gruppe Generalstabsdienste: <br>Projekt 26 (P-26) - Dokumentation | 50 Jahre |
+| E5563 | Stab der Gruppe für Generalstabsdienste: <br>Projekt 26 (1968–1995) | 50 Jahre |
+| E5563-01 | Stab der Gruppe Generalstabsdienste: <br>Projekt 26 (P-26) – Dokumentation | 50 Jahre |
 | E5564 | Untergruppe Nachrichtendienst und Abwehr: <br>Verschiedene Unterlagen (1969–1991) | 50 Jahre |
-| E5565-01 | Nachrichtendienst des Bundes: <br>Informatisiertes Staatsschutz-<br>Informations-System Neue Technologie (ISIS-NT) (2005–) | 50 Jahre |
+| E5565-01 | Nachrichtendienst des Bundes: <br>Informatisiertes Staatsschutz-Informations-System Neue Technologie (ISIS-NT) <br>(2005–) | 50 Jahre |
+| E5565-02 | Nachrichtendienst des Bundes: <br>Ablage Nachrichtendienst und Vorgänger, insbesondere Strategischer Nachrichtendienst und Untergruppe Nachrichtendienst (1941–2009) | 80 Jahre; gilt für Ablieferungen 2020/243, 2020/276 und 2021/245 50 Jahre; gilt für Ablieferungen 2020/242 und 2020/275 |
 | E5565-03 | Nachrichtendienst des Bundes: <br>Ablage Vorgängerbehörden, insbesondere Bundespolizei und Dienst für Analyse und Prävention (1951–2012) | 80 Jahre, gilt nur für Abl. 2020/245 50 Jahre, gilt nur für Abl. 2020/244 |
-| E5571A | Generalstab: <br>Bau und Liegenschaftswesen <br>(1996–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Ablieferung 2003/351 |
-| E5571-02 | Generalstab: <br>Zentrale Ablage Generalstabchef, Stab des Generalstabchefs, Militärprotokoll, Verteidigungsattachés und Zentrale Dienste (1996–2003) | 80 Jahre; gilt nur für Ablieferungen 2010/107, 2010/144, 2017/352 und 2018/320 |
-|  |  | 50 Jahre; gilt nur für Ablieferungen 2017/351, 2018/120,2019/332 und 2019/418 |
+| E5565-04 | Nachrichtendienst des Bundes: <br>Dokumentation der Organisationsgeschichte des mit dem Ausland betrauten Nachrichtendienstes und seiner Vorgängerorganisationen (1968–2009) | 50 Jahre |
+| E5571A | Generalstab: <br>Bau und Liegenschaftswesen <br>(1996–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Ablieferung 2003/351 |
+| E5571-02 | Generalstab: <br>Zentrale Ablage Generalstabchef, Stab des Generalstabchefs, Militärprotokoll, Verteidigungsattachés und Zentrale Dienste (1996–2003) | 80 Jahre; gilt nur für Ablieferungen 2010/107, 2010/144, 2017/352, 2018/320 und 2019/468 50 Jahre; gilt nur für Ablieferungen 2017/351, 2018/120,2019/332, 2019/418, 2020/373 und 2021/109 |
 | E5571-03 | Untergruppe Planung: <br>Registraturgemeinschaft mit Generalstab (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2007/166 |
+| E5571-05 | Generalstab: <br>Mobilmachung (1996–2003) | 80 Jahre |
+| E5571-06 | Generalstab: <br>Abteilung Mobilmachung (1997–2003) | 80 Jahre |
 | E5572-01 | Untergruppe Friedensförderung und Sicherheitskooperation des Generalstabs: <br>Zentrale Ablage (1998–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5610B | Oberkriegskommissariat: <br>Verwaltung der Waffen- <br>und Schiessplätze <br>(1964–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5671B | Direktion der Armeemotorfahrzeugparks: Zentrale Ablage (1968–) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E5610B | Oberkriegskommissariat: <br>Verwaltung der Waffen- und Schiessplätze (1964–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E5630A-03 | Bundesamt für Transporttruppen:<br>Zentrale Ablage (1979–1995) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 440.4 (Technische Experten für das Unfallwesen) |
+| E5631-01 | Untergruppe Logistik: <br>Zentrale Ablage (1996–2003) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 094 (Eidgenössische Fahrzeugkontrolle) |
+| E5671B | Direktion der Armeemotorfahrzeugparks:<br>Zentrale Ablage (1968–) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5676 | Kriegsmaterialverwaltung: <br>Zentrale Ablage (1875–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
+| E5679 | Logistikbasis der Armee: <br>Zentrale Ablage (2004–) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 450 (Transportmittel, Bewirtschaftung, Liquidation; Allgemeines) |
 | E5680C | Zentralstelle für Gesamtverteidigung: <br>Zentrale Ablage <br>(1994–1998) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
 | E5715-01 | Grenzbrigade 1: <br>Zentrale Ablage (1938–1995) | 50 Jahre |
 | E5716-01 | Grenzbrigade 3: <br>Zentrale Ablage (1938–1995) | 50 Jahre |
@@ -602,7 +606,9 @@ Anhang 3
 | E5725 | Flugwaffenbrigade 31: <br>Zentrale Ablage (1968–1995) | 50 Jahre |
 | E5725-01 | Flugwaffenbrigade 31: <br>Büro und Kommando (1968–1981) | 50 Jahre |
 | E5725-02 | Flugwaffenbrigade 31: <br>Büro und Kommando (1969–1995) | 50 Jahre |
+| E5726-03 | Flugplatzbrigade 32: <br>Zentrale Ablage (1969–2001) | 50 Jahre; gilt nur für Unterlagen unter Position 04-04-04 (Fl Kp 21 (Fliegerkompanie 21)) |
 | E5726-05 | Flugplatzbrigade 32: <br>Büro (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/189 |
+| E5727-03 | Fliegerabwehrbrigade 33: <br>Zentrale Ablage (1969–1997) | 50 Jahre; gilt nur für Unterlagen unter Position 05 (Waffensysteme) |
 | E5727-05 | Fliegerabwehrbrigade 33: <br>Büro (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/192 |
 | E5728-01 | Grenzbrigade 2: <br>Zentrale Ablage (1938–1995) | 50 Jahre |
 | E5729-01 | Territorialzone 1: <br>Zentrale Ablage (1970–1995) | 50 Jahre |
@@ -619,16 +625,12 @@ Anhang 3
 | E5737-02 | Festungsbrigade 13: <br>Zentrale Ablage (1951–1997) | 50 Jahre |
 | E5737-04 | Festungsbrigade 13: <br>Büro (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/310 |
 | E5738 | Festungsbrigade 23: <br>Zentrale Ablage (1951–1995) | 50 Jahre; gilt nur für Ablieferung 1999/384 |
-| E5738-01 | Festungsbrigade 23: <br>Zentrale Ablage (1995–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Ablieferungen 2004/8 und 2004/308 |
+| E5738-01 | Festungsbrigade 23: <br>Zentrale Ablage (1995–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Ablieferungen 2004/8 und 2004/308 |
 | E5738-02 | Festungsbrigade 23: <br>Kommando (1951–1995) | 50 Jahre |
-| E5738-03 | Festungsbrigade 23: <br>Büro und Stab (1995–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Ablieferung 2004/306 |
+| E5738-03 | Festungsbrigade 23: <br>Büro und Stab (1995–2003) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Ablieferung 2004/306 |
 | E5739 | Reduitbrigade 21: <br>Zentrale Ablage (1948–1995) | 50 Jahre; gilt nur für Ablieferung 1999/377 |
-| E5741 | Reduitbrigade 22: <br>Zentrale Ablage (1948–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre |
-| E5742 | Reduitbrigade 24: <br>Zentrale Ablage (1948–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-|  |  | 50 Jahre; gilt nur für Ablieferung 1999/386 |
+| E5741 | Reduitbrigade 22: <br>Zentrale Ablage (1948–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre |
+| E5742 | Reduitbrigade 24: <br>Zentrale Ablage (1948–1995) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) 50 Jahre; gilt nur für Ablieferung 1999/386 |
 | E5743 | Territorialzone 10: <br>Zentrale Ablage (1970–1995) | 50 Jahre |
 | E5744 | Territorialzone 12: <br>Zentrale Ablage (1970–1995) | 50 Jahre |
 | E5744-01 | Territorialzone 12: <br>Kommando (1970–1995) | 50 Jahre; gilt nur für die Ablieferung 2015/205 |
@@ -636,11 +638,11 @@ Anhang 3
 | E5748 | Grenzbrigade 12: <br>Zentrale Ablage (1951–1995) | 50 Jahre; gilt nur für Ablieferung 1999/385 |
 | E5750-01 | Panzerbrigade 1: <br>Büro (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/322 |
 | E5751-01 | Panzerbrigade 2: <br>Büro (1996–2003) | 50 Jahre; gilt nur für Ablieferung 2004/352 |
-| E5755 | Telecombrigade 40: <br>Zentrale Ablage (1996–2003) | 50 Jahre; gilt nur für Az. 01 (Befehle Kommando Feldtelegrafen- und Telefondienst, Befehlssammlung Telecombrigade 40, Unbrauchbarmachung) |
+| E5755 | Telecombrigade 40: <br>Zentrale Ablage (1996–2003) | 50 Jahre; gilt nur für Az. 01 (Befehle Kommando Feld-telegrafen- und Telefondienst, Befehlssammlung Telecombrigade 40, Unbrauchbarmachung) |
 | E5756 | Übermittlungsbrigade 41: <br>Zentrale Ablage (1996–2003) | 50 Jahre; gilt nur für Az. 03-01 (Truppeninformationsdienst), Az. 04-01 (Vorbereitung und Durchführung von Ausbildungsdiensten), Az. 04-06 (Übungen) und Az. 05-01 (Vorbereitung und Durchführung von Ausbildungsdiensten, Teil 1 und 2) in Ablieferung 2004/25 |
 | E5757-05 | Armeetruppen: <br>Zentrale Ablage (1995–2003) | 50 Jahre; gilt nur für Az. 01-03-03-01 (Vorbereitung und Durchführung von Ausbildungsdiensten, Teile 1 und 2) in Ablieferung 2004/24 und für Ablieferung 2004/183 |
 | E5757-06 | Armeetruppen: <br>Militärischer Sicherheitsdienst <br>(1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/20 |
-| E5757-07 | Armeetruppen: <br>Büro Flughafenregiment 4 <br>(1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/180 |
+| E5757-07 | Armeetruppen: <br>Büro Flughafenregiment 4 (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/180 |
 | E5758-02 | Festungsbrigade 10: <br>Zentrale Ablage (1951–1997) | 50 Jahre; gilt nur für Ablieferung 2003/171 |
 | E5758-04 | Festungsbrigade 10: <br>Büro (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2003/476 |
 | E5759-01 | Mechanisierte Division 1: <br>Zentrale Ablage (1961–1995) | 50 Jahre; gilt nur für Ablieferungen 2003/163 und 2004/339 |
@@ -677,20 +679,20 @@ Anhang 3
 | E5782-06 | Feldarmeekorps 4: <br>Zentrale Ablage (1961–1998) | 50 Jahre |
 | E5782-07 | Feldarmeekorps 4: <br>Büro (1995–2003) | 50 Jahre; gilt nur für Ablieferung 2004/132 |
 | E5795 | Persönlicher Stab des Generals Guisan: <br>Zentrale Ablage (1939–1945) | 80 Jahre; gilt nur für Unterlagen zu speziell geschützter militärischer Infrastruktur gem. dem Bundesgesetz vom 23. Juni 1950 über den Schutz militärischer Anlagen, Art. 1 Abs. 1 (SR *510.518*) |
-| E5850.3 | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport: <br>Handakten Samuel Schmid, Bundesrat <br>(2001–2008) | 50 Jahre |
-| E5900-01 | Gruppe Verteidigung: <br>Zentrale Ablage (2004–) | 80 Jahre; gilt nur für die Ablieferungen 2015/82 2015/121 und 2018/44 50 Jahre; gilt nur für die Ablieferungen 2015/62, 2015/63, 2015/89, 2015/90, 2015/104, 2015/128, 2015/173, 2015/212, 2015/223, 2016/274, 2018/43, 2018/173, 2018/209, 2018/318, 2019/124, 2019/128, 2019/131, 2019/287, 2020/24, 2020/53, 2020/246 und 2020/330 |
-| E5900-02 | Diverse Unterlagen verschiedener <br>Teilbereiche Gruppe V (2004–) | 80 Jahre; gilt nur für Ablieferung 2015/126 |
+| E5850.3 | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport:<br>Handakten Samuel Schmid, Bundesrat <br>(2001–2008) | 80 Jahre; gilt nur für Ablieferung 2022/69 50 Jahre |
+| E5900-01 | Gruppe Verteidigung: <br>Zentrale Ablage (2004–) | 100 Jahre; gilt nur für Unterlagen unter Position 071.1 (Personensicherheitsprüfung) 80 Jahre; gilt nur für die Ablieferungen 2015/82 2015/121 und 2018/44 50 Jahre; gilt nur für die Ablieferungen 2015/62, 2015/63, 2015/89, 2015/90, 2015/104, 2015/128, 2015/173, 2015/212, 2015/223, 2016/274, 2018/43, 2018/173, 2018/209, 2018/318, 2019/124, 2019/128, 2019/131, 2019/287, 2019/288, 2020/24, 2020/53, 2020/246, 2020/330, 2021/2 und 2021/45 |
+| E5900-02 | Diverse Unterlagen verschiedener Teilbereiche Gruppe V (2004–) | 80 Jahre; gilt nur für Ablieferung 2015/126 |
 | E5901-01 | Gruppe Verteidigung: <br>Handakten Chef der Armee, <br>André Blattmann (2009–2016) | 50 Jahre |
-| E6104 | Kontrollstelle für die Bekämpfung <br>der Geldwäscherei:<br>Zentrale Ablage (1995–2008) | 50 Jahre; gilt nur für Ablieferung 2008/287 und 2014/91 |
+| E6104 | Kontrollstelle für die Bekämpfung der Geldwäscherei:<br>Zentrale Ablage (1995–2008) | 50 Jahre; gilt nur für Ablieferung 2008/287 und 2014/91 |
 | E6270C-02 | Eidgenössisches Personalamt: <br>Zentrale Ablage (1987–2002) | 50 Jahre, gilt nur für die Unterlagen unter der Planposition 682.62 (Mitarbeiter- und Lohndaten) |
-| E6275-01 | Eidgenössisches Personalamt: <br>Zentrale Ablage (2011–) | 80 Jahre, gilt für Unterlagen unter der Planposition 316 <br>(Beratungen) |
+| E6275-01 | Eidgenössisches Personalamt: <br>Zentrale Ablage (2011–) | 80 Jahre, gilt für Unterlagen unter der Planposition 316 (Beratungen) |
 | E6292-01 | Medical Service AeD: <br>Ärztlicher Dienst der allgemeinen Bundesverwaltung und der Post-, Telefon- und Telegrafenbetriebe (1971–1998) | 80 Jahre, gilt nur für die Unterlagen unter der Planposition 2 (Medizinische Dossiers) |
 | E6301B | Eidgenössische Steuerverwaltung: <br>Handakten Direktor Urs Ursprung <br>(2000–2012) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 1 und 2 |
-| E6302A | Eidgenössische Steuerverwaltung: <br>Wehropfer und Wehrsteuer <br>(1918–1994) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 1, 61 und 63 |
+| E6302A | Eidgenössische Steuerverwaltung: <br>Wehropfer und Wehrsteuer (1918–1994) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 1, 61 und 63 |
 | E6302B | Eidgenössische Steuerverwaltung: <br>Direkte Bundessteuer (1995–) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 61, 62, 63, 64, 65 und 66 |
-| E6304 | Eidgenössische Steuerverwaltung: <br>Amtshilfe USA (AHUSA I) (2008–2009) | 80 Jahre |
+| E6304 | Eidgenössische Steuerverwaltung: <br>Amtshilfe USA (AHUSA I) <br>(2008–2009) | 80 Jahre |
 | E6306 | Eidgenössische Steuerverwaltung: <br>Abteilung für internationales Steuerrecht und Doppelbesteuerungssachen <br>(1918–2011) | 50 Jahre; gilt nur für Planpositionen D3 (Doppelbesteuerungsabkommen), D4 (Vereinbarungen für Sonderfälle), D5 (Besteuerung des diplomatischen und konsularischen Personals), D6 (Internationale Organisationen und ihre Beamten) und D7 (Bestrebungen internationaler Organisationen und Verbände zur Regelung des internationalen Steuerrechts) |
-| E6310 | Eidgenössische Steuerverwaltung: <br>Warenumsatzsteuer, Ausgleichssteuer, Luxussteuer (1918–1994) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen <br>1-11, 1-12, 2-2 und 3-2 |
+| E6310 | Eidgenössische Steuerverwaltung: <br>Warenumsatzsteuer, Ausgleichssteuer, Luxussteuer (1918–1994) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 1-11, 1-12, 2-2 und 3-2 |
 | E6310-01 | Eidgenössische Steuerverwaltung: <br>Mehrwertsteuer (1994–) | 100 Jahre |
 | E6351G | Oberzolldirektion: <br>Zentrale Ablage (1960–2000) | 50 Jahre; gilt nur für Unterlagen zu den Planpositionen 3, 3.00, 3.00-501 bis 3.00-600 und 3.01-601 bis 3.01-615 |
 | E6351H-01 | Oberzolldirektion: <br>Zentrale Ablage (1996–) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 3 (Zollerhebung), 441 (Lenkungsabgaben) und 442 (Automobilsteuer) sowie für Unterlagen unter der Position 62 (Fahndung (SISI)) |
@@ -702,23 +704,23 @@ Anhang 3
 | E6520C | Eidgenössische Bankenkommission: <br>Zentrale Ablage (1987–2004) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen |
 | E6520-01 | Eidgenössische Bankenkommission: <br>Altablage (1986–2001) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen in Abl. 2014/100 |
 | E6520-02 | Eidgenössische Bankenkommission: <br>Zentrale Ablage (2002–2004) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen in Abl. 2014/99, 2014/106, 2014/122 & 2014/149 |
-| E6520-03 | Eidgenössische Bankenkommission: <br>Zentrale Ablage (2004–2008) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen in Abl. 2020/56 |
+| E6520-03 | Eidgenössische Bankenkommission: <br>Zentrale Ablage (2004–2008) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen in Abl. 2020/56 und 2021/159 |
 | E6521A | Eidgenössische Bankenkommission: <br>Banken und Sparkassen (1935–1978) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen |
 | E6521B | Eidgenössische Bankenkommission: <br>Banken und Sparkassen (1979–1996) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen |
 | E6521C | Eidgenössische Bankenkommission: <br>Banken und Sparkassen (1997–2008) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen |
 | E6522A | Eidgenössische Bankenkommission: <br>Anlagefonds (1935–1978) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen |
 | E6522B | Eidgenössische Bankenkommission: <br>Anlagefonds (1935–1978) | 50 Jahre; gilt für Unterlagen zur Aufsichtstätigkeit über Finanzinstitutionen |
-| E6600-01 | Staatssekretariat für internationale <br>Finanzfragen: <br>Zentrale Ablage (2012–) | 50 Jahre; gilt nur für Unterlagen der Hauptgruppe 4 (Bilaterale Interessenvertretung) |
-| E7259-01 | Eidgenössisches Forschungszentrum<br>Conthey: <br>Zentrale Ablage (1944–2005) | 50 Jahre; gilt nur für Ablieferung 2017/187 |
-| E7310B | Delegierter für wirtschaftliche <br>Kriegsvorsorge: <br>Zentrale Ablage (1969–1979) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 159.2 (Sitzverlegungen) |
+| E6600-01 | Staatssekretariat für internationale Finanzfragen: <br>Zentrale Ablage (2012–) | 50 Jahre; gilt nur für Unterlagen der Hauptgruppe 4 (Bilaterale Interessenvertretung) |
+| E7259-01 | Eidgenössisches Forschungszentrum Conthey: <br>Zentrale Ablage (1944–2005) | 50 Jahre; gilt nur für Ablieferung 2017/187 |
+| E7310B | Delegierter für wirtschaftliche Kriegsvorsorge: <br>Zentrale Ablage (1969–1979) | 50 Jahre; gilt nur für Unterlagen unter der Planposition 159.2 (Sitzverlegungen) |
 | E8003 | Büro für Flugunfalluntersuchungen: <br>Zentrale Ablage (1960–) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 2 (Flugunfälle), 3 (Flugunfälle mit Schlussbericht) und 5 (Grosse Flugunfälle) |
 | E8003-01 | Schweizerische Sicherheitsuntersuchungsstelle SUST: <br>Zentrale Ablage (2011–) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 21 (Untersuchungen im Bereich Aviatik), 22 (Abgeschlossene Ereignisse ohne Bericht nach Immatrikulation), 23 (Ereignisse schweizerischer Luftfahrzeuge im Ausland nach Immatrikulation), 31 (Untersuchungen im Bereich öffentlicher Verkehr) und 32 (Abgeschlossene Ereignisse ohne Bericht) |
-| E8003-02 | Unfalluntersuchungsstelle für Bahnen und Schiffe: <br>Zentrale Ablage (2000–2011) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 31 (Untersuchungen im Bereich öffentlicher Verkehr) und 32 (Abgeschlossene Ereignisse ohne Bericht) |
+| E8003-02 | Unfalluntersuchungsstelle für Bahnen und Schiffe:<br>Zentrale Ablage (2000–2011) | 50 Jahre; gilt nur für Unterlagen unter den Planpositionen 31 (Untersuchungen im Bereich öffentlicher Verkehr) und 32 (Abgeschlossene Ereignisse ohne Bericht) |
 | E8170D | Eidgenössisches Amt für <br>Wasserwirtschaft: <br>Zentrale Ablage (1938–1979) | 50 Jahre; gilt nur für Az. 33 (Staumauern, kriegswirtschaftliche Massnahmen) |
 | E8171 | Eidgenössisches Amt für <br>Wasserwirtschaft: <br>Teilregistratur Flussbau und Talsperren (1930–1979) | 80 Jahre |
 | E9020 | Bundesstrafgericht: <br>Zentrale Ablage (2000–) | 50 Jahre; gilt nur für die Ablieferungen 2019/292 und 2019/293 |
-| E9500.52 | Kommission für militärische <br>Landesverteidigung: <br>Zentrale Ablage (1968–1995) | 80 Jahre |
-| E9500.222 | Aktenkommission und Fondskommission Kinder der Landstrasse: <br>Zentrale Ablage (1928–1993) | 100 Jahre; ausser für die allgemeinen Akten in den Bänden <br>1–6 der Ablieferung 1993/116 |
+| E9500.52 | Kommission für militärische Landesverteidigung: <br>Zentrale Ablage (1968–1995) | 80 Jahre |
+| E9500.222 | Aktenkommission und Fondskommission Kinder der Landstrasse: <br>Zentrale Ablage (1928–1993) | 100 Jahre; ausser für die allgemeinen Akten in den Bänden 1-6 der Ablieferung 1993/116 |
 | E9500.233-01 | Wettbewerbskommission: <br>Zentrale Ablage (1997–) | 50 Jahre, gilt nur für Unterlagen unter der Planposition 25 (Selbstanzeige Bonusregelung (Art. 49*a* Abs. 2 KG)) |
 
 [^1]: SR 152.1
@@ -728,11 +730,11 @@ Anhang 3
 [^5]: AS 1999 2858
 [^6]: SR 172.021
 [^7]: SR 172.021
-[^8]: [AS 1966 916, 1973 1591]
+[^8]: [AS 1966 916; 1973 1591]
 [^9]: SR 235.11
 [^10]: Die Änderungen können unter AS 1999 2424 konsultiert werden.
 [^11]: SR 172.010.1
 [^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 [^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 [^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^15]: Vorbehältlich Art. 7 Abs. 1 der Parlamentsverwaltungsverordnung vom 3. Oktober 2003 (SR 171.115), d. h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder der Volksabstimmung, für wissenschaftliche Zwecke und für die Rechtsanwendung zur Verfügung stehen.
+[^15]: Vorbehältlich Art. 7 Abs. 1 der Parlamentsverwaltungsverordnung vom 3. Oktober 2003 (SR 171.115), d.h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder der Volksabstimmung, für wissenschaftliche Zwecke und für die Rechtsanwendung zur Verfügung stehen.
