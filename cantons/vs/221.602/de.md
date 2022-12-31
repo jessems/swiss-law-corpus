@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.602"
 title: "Beschluss betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206331/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33460"
 format: "pdf"
 ---
@@ -13,16 +13,16 @@ format: "pdf"
 
 Beschluss
 betreffend den Erlass eines
-Normalarbeitsvertrags für hauswirtschaftliche
-Arbeitnehmer
-vom 14.04.2021 (Stand 01.05.2021)
+Normalarbeitsvertrags für
+hauswirtschaftliche Arbeitnehmer
+vom 14.04.2021 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 359 bis 360 des Obligationenrechts (OR);
 eingesehen den Artikel 31 des Kantonalen Arbeitsgesetzes vom 12 Mai
 2016 (kArG);
-eingesehen die Veröffentlichung des Entwurfs eines Normalarbeitsvertrages für hauswirtschaftliche Arbeitnehmer im Amtsblatt des Kantons Wallis
-Nummer 10 vom 12. März 2021;
+eingesehen die Veröffentlichung des Entwurfs eines Normalarbeitsvertrages
+für hauswirtschaftliche Arbeitnehmer im Amtsblatt des Kantons Wallis Nummer 10 vom 12. März 2021;
 auf Antrag des für das Soziale zuständigen Departements,
 beschliesst:
 
@@ -40,8 +40,8 @@ allen Arbeitnehmern die eine Vollzeitarbeit oder eine Teilzeitarbeit im hauswirt
 
 Im Sinne dieses Normalarbeitsvertrages gelten alle Personen, mit oder
 ohne Unterkunft die in einem privatem Haushalt angestellt sind namentlich:
-Hausangestellte, Haushaltshilfen, Küchenhilfen, Koch-Köchin, Gouvernante, Personenbetreuung, Kinderbetreuung, Gärtner-Gärtnerin, Chauffeur,
-Tierbetreuer-betreuerin.
+Hausangestellte, Haushaltshilfen, Küchenhilfen, Koch-Köchin, Gouvernante,
+Personenbetreuung, Kinderbetreuung, Gärtner-Gärtnerin, Chauffeur, Tierbetreuer-betreuerin.
 3
 
 * Änderungstabellen am Schluss des Erlasses
@@ -49,8 +49,9 @@ Tierbetreuer-betreuerin.
 1
 
 221.602
-Arbeitnehmer im hauswirtschaftlichen Bereich, die in einem landwirtschaftlichem Haushalt arbeiten, sind diesem Normalarbeitsvertrag unterstellt, wenn sie im Jahresdurchschnitt mehr als zwei Drittel ihrer Arbeitszeit
-im Haushalt tätig sind; ansonsten sind die Arbeitsbedingungen des Normalarbeitsvertrages für landwirtschaftliche Arbeitnehmer anwendbar.
+Arbeitnehmer im hauswirtschaftlichen Bereich, die in einem landwirtschaftlichem Haushalt arbeiten, sind diesem Normalarbeitsvertrag unterstellt,
+wenn sie im Jahresdurchschnitt mehr als zwei Drittel ihrer Arbeitszeit im
+Haushalt tätig sind; ansonsten sind die Arbeitsbedingungen des Normalarbeitsvertrages für landwirtschaftliche Arbeitnehmer anwendbar.
 4
 
 Vom Geltungsbereich dieses Normalarbeitsvertrages ausgeschlossen sind
@@ -86,9 +87,9 @@ Der Arbeitgeber schützt und achtet im Arbeitsverhältnis auf die Persönlichkei
 1
 
 Er hat zum Schutz von Leben und Gesundheit des Arbeitnehmers die
-Massnahmen zu treffen, die nach der Erfahrung notwendig, nach dem
-Stand der Technik anwendbar und den Verhältnissen Haushaltes angemessen sind, soweit es mit Rücksicht auf das einzelne Arbeitsverhältnis und die
-Natur der Arbeitsleistung ihm billigerweise zugemutet werden kann.
+Massnahmen zu treffen, die nach der Erfahrung notwendig, nach dem Stand
+der Technik anwendbar und den Verhältnissen Haushaltes angemessen
+sind, soweit es mit Rücksicht auf das einzelne Arbeitsverhältnis und die Natur der Arbeitsleistung ihm billigerweise zugemutet werden kann.
 2
 
 2
@@ -115,14 +116,14 @@ b)
 c)
 d)
 
-während der Probezeit, jederzeit unter Einhaltung einer Frist von 7
-Tagen;
-nach Ablauf der Probezeit und bis am Ende des 1. Dienstjahres, 1
-Monat im Voraus auf Ende eines Monats;
+während der Probezeit, jederzeit unter Einhaltung einer Frist von 7 Tagen;
+nach Ablauf der Probezeit und bis am Ende des 1. Dienstjahres, 1 Monat im Voraus auf Ende eines Monats;
 ab dem 2. Dienstjahr, 2 Monate im Voraus auf Ende eines Monats;
 ab dem 10. Dienstjahr, 3 Monate im Voraus auf Ende eines Monats.
 
-Nach erfolgter Kündigung, ist der Arbeitnehmer die für das Aufsuchen einer anderen Arbeitsstelle und gegebenenfalls anderen Unterkunft erforderliche freie Zeit zu gewähren.
+Nach erfolgter Kündigung, ist der Arbeitnehmer die für das Aufsuchen einer
+anderen Arbeitsstelle und gegebenenfalls anderen Unterkunft erforderliche
+freie Zeit zu gewähren.
 2
 
 Vorbehalten bleiben die Bestimmungen von Art. 337 bis 337d OR betreffend die fristlose Auflösung des Arbeitsvertrages aus wichtigem Grund.
@@ -132,8 +133,9 @@ Art. 7
 
 Kündigung zur Unzeit
 
-Während des militärischen oder zivilischem Dienstes, einer Arbeitsunfähigkeit aufgrund von Krankheit, Unfall, Schwangerschaft oder Niederkunft,
-kann der Arbeitgeber den Arbeitsvertrag nur im erlaubtem Rahmen des Artikels 336c OR kündigen.
+Während des militärischen oder zivilischem Dienstes, einer Arbeitsunfähigkeit aufgrund von Krankheit, Unfall, Schwangerschaft oder Niederkunft, kann
+der Arbeitgeber den Arbeitsvertrag nur im erlaubtem Rahmen des Artikels
+336c OR kündigen.
 1
 
 4 Dauer der Arbeit und Ruhezeit
@@ -144,8 +146,7 @@ Dauer der Arbeit
 
 Die durchschnittliche wöchentliche Arbeitszeit beträgt 44 Stunden.
 
-Die maximale tägliche Arbeitszeit beträgt 12 Stunden und 30 Minuten,
-Pausen am Morgen und am Nachmittag von je 15 Minuten inbegriffen.
+Die maximale tägliche Arbeitszeit beträgt 12 Stunden und 30 Minuten, Pausen am Morgen und am Nachmittag von je 15 Minuten inbegriffen.
 2
 
 3
@@ -161,7 +162,8 @@ unter 18 Jahren und 11 Stunden für die anderen Arbeitnehmern.
 Die Arbeitnehmer, die ausserhalb der effektivenTätigkeiten beim Arbeitgeber anwesend sein müssen, erhalten eine Pikettentschädigung von fünf
 Franken pro Stunde welche detailliert auf der Lohnabrechnung aufgeführt
 sein muss. Jeder Einsatz während dieser Zeit zählt als Arbeitszeit und ist
-gemäss des vereinbarten Lohnes des Artikels 16 des Normalarbeitsvertrags zu bezahlen.
+gemäss des vereinbarten Lohnes des Artikels 16 des Normalarbeitsvertrags
+zu bezahlen.
 5
 
 Der Arbeitgeber führt ein schriftliches Verzeichnis der geleisteten Stunden
@@ -178,9 +180,8 @@ Auf Verlangen des Arbeitgebers, muss der Arbeitnehmer, Überstunden
 ausführen, sofern er sie zu leisten vermag und sie ihm nach Treu und Glauben zugemutet werden können.
 1
 
-Im Einverständnis mit dem Arbeitnehmer, kann der Arbeitgeber die Überstundenarbeit innert 4 Monaten durch Freizeit von mindestens gleicher
-Dauer ausgleichen. Die nicht ausgeglichene Überstundenarbeit gibt Anrecht
-auf den Normallohn samt einem Zuschlag von 25 Prozent.
+Im Einverständnis mit dem Arbeitnehmer, kann der Arbeitgeber die Überstundenarbeit innert 4 Monaten durch Freizeit von mindestens gleicher Dauer ausgleichen. Die nicht ausgeglichene Überstundenarbeit gibt Anrecht auf
+den Normallohn samt einem Zuschlag von 25 Prozent.
 2
 
 Art. 10
@@ -192,7 +193,8 @@ Schwangere dürfen jederzeit auf blosse Anzeige hin von der Arbeit wegbleiben.
 
 Sie dürfen erst acht Wochen nach ihrer Niederkunft die Arbeit aufnehmen.
 Stillende Mütter dürfen nach Ablauf von acht Wochen seit ihrer Niederkunft
-nur mit ihrem Einverständnis beschäftigt werden. Der Arbeitgeber wird ihnen die erforderliche Zeit zum Stillen geben.
+nur mit ihrem Einverständnis beschäftigt werden. Der Arbeitgeber wird ihnen
+die erforderliche Zeit zum Stillen geben.
 2
 
 Art. 11
@@ -277,8 +279,8 @@ Feiertage
 
 Die folgenden gesetzlichen Feiertage sind bezahlt (ausgenommen wenn
 sie auf einen Sonntag fallen): Neujahr (1. Januar), Sankt-Josef (19. März),
-Auffahrt, Fronleichnam, Nationalfeiertag (1. August), Maria-Himmelfahrt
-(15. August ), Allerheiligen (1. November), Unbefleckte Empfängnis (8. Dezember) und Weihnachten (25. Dezember).
+Auffahrt, Fronleichnam, Nationalfeiertag (1. August), Maria-Himmelfahrt (15.
+August ), Allerheiligen (1. November), Unbefleckte Empfängnis (8. Dezember) und Weihnachten (25. Dezember).
 1
 
 Art. 15
@@ -324,8 +326,8 @@ Der Lohn soll der beruflichen Ausbildung, der beruflichen Erfahrung und
 den Fähigkeiten des Arbeitnehmers entsprechen.
 1
 
-Der Lohn ist monatlich, bis späterstens am 5. des folgenden Monats zu
-bezahlen. Dem Arbeitnehmer ist eine schriftliche Abrechnung auszuhändigen, auf der alle detaillierten Abzüge ersichtlich sind.
+Der Lohn ist monatlich, bis späterstens am 5. des folgenden Monats zu bezahlen. Dem Arbeitnehmer ist eine schriftliche Abrechnung auszuhändigen,
+auf der alle detaillierten Abzüge ersichtlich sind.
 2
 
 6
@@ -338,26 +340,17 @@ Versicherung (AHV) berechnet.
 Die minimalen brutto Stundenlöhne, ohne Zuschläge, sind folgendermassen festgelegt:
 4
 
-a)
-b)
-
-unqualifizierter Arbeitnehmer
-unqualifizierter Arbeitnehmer mit mindestens 4
+a) * unqualifizierter Arbeitnehmer
+b) * unqualifizierter Arbeitnehmer mit mindestens 4
 Jahren Berufserfahrung in der Hauswirtschaft
-
-c)
-d)
-
-qualifizierter Arbeitnehmer mit EBA
-qualifizierter Arbeitnehmer mit EFZ
-
+c) * qualifizierter Arbeitnehmer mit EBA
+d) * qualifizierter Arbeitnehmer mit EFZ
 5
 
-Fr. 19.20
-
-Fr. 21.10
-Fr. 21.10
-Fr. 23.20
+Fr. 19.50
+Fr. 21.40
+Fr. 21.40
+Fr. 23.55
 
 Als gelernte gelten Arbeitnehmer:
 
@@ -367,8 +360,8 @@ b)
 
 die über einem eidgenössischen, Berufsattest (EBA) als Hauswirtschaftspraktiker-in oder mit einer abgeschlossenen 2-jährigen beruflichen Grundausbildung, die für die auszuübende hauswirtschaftliche
 Tätigkeit geeignet ist verfügen;
-die über einem eidgenössischen Fähigkeitszeugnis (EFZ) als Fachfrau oder Fachmann Hauswirtschaft oder mit einer abgeschlossenen
-mindestens 3-jährigen beruflichen Grundausbildung, die für die auszuübende hauswirtschaftliche Tätigkeit geeignet ist verfügen.
+die über einem eidgenössischen Fähigkeitszeugnis (EFZ) als Fachfrau
+oder Fachmann Hauswirtschaft oder mit einer abgeschlossenen mindestens 3-jährigen beruflichen Grundausbildung, die für die auszuübende hauswirtschaftliche Tätigkeit geeignet ist verfügen.
 
 Der Monatslohn berechnet sich in dem man die im Normalarbeitsvertrag
 vorgesehen Stundenzahl mit dem Minimallohn gemäss Alinea 4 multipliziert.
@@ -401,17 +394,17 @@ Art. 18
 Unfallversicherung
 
 Die Arbeitnehmer sind gemäss Bundesgesetz über die Unfallversicherung
-(UVG) zu versichern. Die entsprechenden Versicherungsprämien für die
-obligatorische Versicherung der Berufsunfälle und Berufskrankheiten gehen
-zu Lasten des Arbeitgebers, diejenigen für die Nichtberufsunfälle zu Lasten
-des Arbeitnehmers (Art. 91 UVG).
+(UVG) zu versichern. Die entsprechenden Versicherungsprämien für die obligatorische Versicherung der Berufsunfälle und Berufskrankheiten gehen zu
+Lasten des Arbeitgebers, diejenigen für die Nichtberufsunfälle zu Lasten des
+Arbeitnehmers (Art. 91 UVG).
 1
 
 Art. 19
 
 Berufliche Vorsorge
 
-Die Arbeitnehmer sind gemäss Bundesgesetz über die berufliche Vorsorge (BVG) zu versichern.
+Die Arbeitnehmer sind gemäss Bundesgesetz über die berufliche Vorsorge
+(BVG) zu versichern.
 1
 
 9 Diverses
@@ -455,21 +448,46 @@ günstigeren Bedingungen für den Arbeitnehmer.
 
 221.602
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdat
+um
 14.04.2021
+08.03.2023
+08.03.2023
+08.03.2023
+08.03.2023
 
 Inkrafttreten
-01.05.2021
 
 Element
-Erlass
 
 Änderung
-Erstfassung
 
 Quelle Publikation
+
+01.05.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Erlass
+Art. 16 Abs. 4, a)
+Art. 16 Abs. 4, b)
+Art. 16 Abs. 4, c)
+Art. 16 Abs. 4, d)
+
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+
 RO/AGS 2021-041
+RO/AGS 2023-031
+RO/AGS 2023-031
+RO/AGS 2023-031
+RO/AGS 2023-031
 
 9
 
@@ -478,17 +496,41 @@ RO/AGS 2021-041
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 16 Abs. 4, a)
+Art. 16 Abs. 4, b)
+Art. 16 Abs. 4, c)
+Art. 16 Abs. 4, d)
 
 10
 
-Beschluss
+Beschlussdat
+um
 14.04.2021
+08.03.2023
+08.03.2023
+08.03.2023
+08.03.2023
 
 Inkrafttreten
-01.05.2021
 
 Änderung
-Erstfassung
 
 Quelle Publikation
+
+01.05.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+
 RO/AGS 2021-041
+RO/AGS 2023-031
+RO/AGS 2023-031
+RO/AGS 2023-031
+RO/AGS 2023-031
