@@ -4,8 +4,8 @@ sr: "814.018.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/149"
 title: "Verordnung des UVEK vom 15. Februar 2000 über die Abgeltung der Kantone für die Unterstützung des Vollzugs der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2000-149-20150101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2000-149-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des UVEK <br>über die Abgeltung der Kantone für die Unterstützung <br>des Vollzugs der Verordnung über die Lenkungsabgabe <br>auf flüchtigen organischen Verbindungen[^1]
 
-vom 15. Februar 2000 (Stand am 1. Januar 2015)
+vom 15. Februar 2000 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
 
@@ -58,33 +58,33 @@ Anhang
 
 | Kanton | Jährliche Abgeltung <br>in Franken |
 |---|---|
-| AG | 262 000 |
-| AI | 2 000 |
+| AG | 231 000 |
+| AI | 0 |
 | AR | 12 000 |
-| BE | 170 000 |
-| BL | 187 000 |
-| BS | 92 000 |
+| BE | 194 000 |
+| BL | 266 000 |
+| BS | 74 000 |
 | FL | 6 000 |
-| FR | 39 000 |
-| GE | 47 000 |
-| GL | 27 000 |
-| GR | 8 000 |
-| JU | 29 000 |
-| LU | 79 000 |
-| NE | 83 000 |
-| NW | 5 000 |
+| FR | 50 000 |
+| GE | 50 000 |
+| GL | 29 000 |
+| GR | 10 000 |
+| JU | 51 000 |
+| LU | 65 000 |
+| NE | 55 000 |
+| NW | 6 000 |
 | OW | 13 000 |
-| SG | 176 000 |
-| SH | 36 000 |
-| SO | 81 000 |
-| SZ | 20 000 |
-| TG | 61 000 |
-| TI | 95 000 |
-| UR | 8 000 |
-| VD | 73 000 |
-| VS | 127 000 |
-| ZG | 30 000 |
-| ZH | 158 000 |
+| SG | 133 000 |
+| SH | 30 000 |
+| SO | 83 000 |
+| SZ | 22 000 |
+| TG | 63 000 |
+| TI | 91 000 |
+| UR | 7 000 |
+| VD | 68 000 |
+| VS | 155 000 |
+| ZG | 29 000 |
+| ZH | 133 000 |
 
 [^1]: Fassung gemäss Ziff. I der V des UVEK vom 18. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 1027).
 [^2]: SR 814.018
