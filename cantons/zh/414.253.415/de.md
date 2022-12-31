@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219390/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "pdf"
 ---
@@ -29,26 +29,29 @@ der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang Angewandte Linguistik 
 § 2. Einzelheiten zum Studiengang, insbesondere zu den zu absol- Anhang
 vierenden Modulen und zur Gewichtung der Modulnoten, werden in
 einem Anhang geregelt.
-§ 3.5 Der Masterstudiengang kann in den folgenden Vertiefungen Vertiefungen
-durchgeführt werden:
-a. Konferenzdolmetschen,
-b. Fachübersetzen,
-c. Organisationskommunikation.
+§ 3. Der Masterstudiengang kann in den folgenden Vertiefungen Vertiefungen
+durchgeführt werden:10
+a. Fachübersetzen,
+b. Konferenzdolmetschen,
+c. Linguistic Diversity Management,
+d. Organisationskommunikation.
 § 4. 1 Der Studiengang wird als Vollzeitstudium geführt. Er kann Studienform
 auch im Teilzeitstudium besucht werden.
 2 Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist jeweils auf Semesterbeginn gemäss den im Anhang festgelegten Bedingungen möglich. Über Ausnahmen entscheidet die Studiengangleitung.5
-§ 5. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-von Credits
-während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.5
-2 Die Studiengangleitung entscheidet über Ausnahmen.
 
-1. 7. 22 - 117
+1. 1. 23 - 119
 
 1
 
 414.253.415
+Anrechnung
+von Credits
 
 Masterstudiengang Angewandte Linguistik an der ZHAW
+
+§ 5. 1 An der ZHAW oder andernorts erworbene Credits werden
+während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.5
+2 Die Studiengangleitung entscheidet über Ausnahmen.
 
 B. Zulassung zum Studium
 Voraussetzungen
@@ -68,24 +71,19 @@ Aufnahmeprüfung
 fachliche
 Eignung
 
-§ 7.5 1 Die ZHAW führt für sämtliche Bewerberinnen und Bewerber eine Aufnahmeprüfung fachliche Eignung für die gewählte Vertiefung durch. Die Prüfung besteht aus folgenden Teilen:
-a. Konferenzdolmetschen: Prüfung über translatorische Fähigkeiten
-und Potenzial für Studium und Beruf;
-b. Fachübersetzen: Prüfung über translatorische Fähigkeiten und
+§ 7. 1 Die ZHAW führt für sämtliche Bewerberinnen und Bewerber eine Aufnahmeprüfung fachliche Eignung für die gewählte Vertiefung durch. Die Prüfung besteht aus folgenden Teilen:10
+a. Fachübersetzen: Prüfung über translatorische Fähigkeiten und
 Potenzial für Studium und Beruf;
-c. Organisationskommunikation: Prüfung über Kompetenzen im Bereich der Organisationskommunikation sowie Potenzial für Studium
+b. Konferenzdolmetschen: Prüfung über translatorische Fähigkeiten
+und Potenzial für Studium und Beruf;
+c. Linguistic Diversity Management: Prüfung über Kompetenzen im
+Bereich der Sprachbildung sowie Potenzial für Studium und Beruf;
+Nachweis über relevante berufliche Erfahrung sowie über Sprachkenntnisse;
+d. Organisationskommunikation: Prüfung über Kompetenzen im Bereich der Organisationskommunikation sowie Potenzial für Studium
 und Beruf; Nachweis über relevante berufliche Erfahrung sowie
 über Sprachkenntnisse.
 2 Die Einzelheiten werden im Anhang geregelt.
 3 . . .7
-
-Endgültige
-Abweisung an
-einer anderen
-Hochschule
-
-§ 7 a.8 Bewerberinnen und Bewerber, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig
-abgewiesen wurden, wird die Zulassung zum Studium in der entsprechenden Vertiefung verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 
 2
 
@@ -93,6 +91,12 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
+§ 7 a.8 Bewerberinnen und Bewerber, die an einer anderen Hoch- Endgültige
+schule in einem inhaltlich entsprechenden Masterstudiengang endgültig Abweisung an
+anderen
+abgewiesen wurden, wird die Zulassung zum Studium in der entspre- einer
+Hochschule
+chenden Vertiefung verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 § 8. 1 Ein Wechsel der Vertiefung muss schriftlich bei der Studien- Wechsel der
 Vertiefung
 gangleitung beantragt werden.
@@ -121,16 +125,18 @@ b. 90 Credits erreicht sind.
 § 13. 1 Die Abschlussnote setzt sich aus allen Modulnoten zusam- Abschlussnote
 men.
 2 Die Modulnoten werden nach Credits gewichtet.
-§ 14.5 Der Masterstudiengang wird mit dem Titel «Master of Arts Titel
-ZFH in Angewandter Linguistik mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
-1. 7. 22 - 117
+1. 1. 23 - 119
 
 3
 
 414.253.415
+Titel
 
 Masterstudiengang Angewandte Linguistik an der ZHAW
+
+§ 14.9 Der Masterstudiengang wird mit dem Titel «Master of Arts
+ZHAW in Angewandter Linguistik mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
 E. Schlussbestimmung
 Genehmigung
@@ -155,6 +161,10 @@ seit 1. Januar 2019.
 seit 1. Januar 2019.
 8 Eingefügt durch B vom 21. Januar 2022 (OS 77, 286; ABl 2022-03-25). In Kraft
 seit 1. Juli 2022.
+9 Fassung gemäss B vom 2. Juni 2022 (OS 77, 505; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+10 Fassung gemäss B vom 7. Juli 2022 (OS 77, 567; ABl 2022-10-28). In Kraft seit
+1. Januar 2023.
 2
 
 4
@@ -163,19 +173,19 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
-Anhang4
+Anhang10
 zur Studienordnung für den Masterstudiengang
 Angewandte Linguistik an der Zürcher Hochschule
 für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
 die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 7. 22 - 117
+1. 1. 23 - 119
 
 5
