@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/219128/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16544"
 format: "pdf-layout"
 ---
@@ -35,13 +35,9 @@ beschliesst:
 
 <sup>3</sup> Die Ausgleichskasse Schwyz verfügt daraufhin die Zuweisung der nicht versicherten Person an einen anerkannten Krankenversicherer oder gegebenenfalls die Befreiung von der Versicherungspflicht.
 
-###### § 3 Verfahren
+###### § 3[^4]
 
-Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG),[^4] sofern die vorliegende Verordnung oder das Gesetz nichts anderes bestimmen.
-
-###### § 4 Sprachliche Gleichbehandlung
-
-Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Männer.
+###### § 4[^5]
 
 # II. Prämienverbilligung
 
@@ -53,13 +49,15 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>3</sup> Die Einkommen und Vermögen der Ehegatten und eingetragener Partner werden zusammengezählt.
 
-###### § 6[^5] b) Empfänger von Ergänzungsleistungen und Sozialhilfeempfänger
+###### § 6[^6] b) Empfänger von Ergänzungsleistungen und Sozialhilfeempfänger
 
-<sup>1</sup> Sozialhilfeempfänger haben Anspruch auf die tatsächlich geschuldete Prämie, jedoch höchstens auf die ganze Richtprämie.
+<sup>1</sup> Während des Bezuges von Ergänzungsleistungen zur AHV/IV wird die Prämienverbilligung von Amtes wegen ausgerichtet.
 
-<sup>2</sup> Während des Bezuges von Ergänzungsleistungen zur AHV/IV wird die Prämienverbilligung von Amtes wegen ausgerichtet.
+<sup>2</sup> Bei Wegfall von Ergänzungsleistungen während des Anspruchsjahres prüft die Ausgleichskasse Schwyz von Amtes wegen den Leistungsanspruch für den Rest des Anspruchsjahres.
 
-<sup>3</sup> Bei Wegfall von Ergänzungsleistungen oder von Sozialhilfe während des Anspruchsjahres prüft die Ausgleichskasse Schwyz von Amtes wegen den Leistungsanspruch für den Rest des Anspruchsjahres.
+<sup>3</sup> Sozialhilfeempfänger haben Anspruch auf die tatsächlich geschuldete Prämie, jedoch höchstens auf die ganze Richtprämie.
+
+<sup>4</sup> Bei Wegfall von Sozialhilfe wird für den Rest des Anspruchsjahres weiter Prämienverbilligung gemäss Abs. 3 ausgerichtet.
 
 ###### § 7 c) Bilaterale Verträge mit der EU/EFTA
 
@@ -69,23 +67,23 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>3</sup> Kann das Reineinkommen nicht eruiert werden oder unterliegen die Einkommen der Quellensteuer, so bemisst sich das anrechenbare Einkommen nach § 8 Abs. 2 des Gesetzes.
 
-###### § 7a[^6] d) Kinder und junge Erwachsene
+###### § 7a[^7] d) Kinder und junge Erwachsene
 
 <sup>1</sup> Für untere und mittlere Einkommen werden die Richtprämien für Kinder gemäss § 6 Abs. 2 des Gesetzes um mindestens 80 Prozent verbilligt.
 
 <sup>2</sup> Für untere und mittlere Einkommen werden die Richtprämien für junge Erwachsene in Ausbildung gemäss § 6 Abs. 2 des Gesetzes um mindestens 50 Prozent verbilligt.
 
-###### § 8 Gemeinsamer Anspruch
+###### § 8[^8] Gemeinsamer Anspruch
 
-<sup>1</sup> Der Begriff Ausbildung richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006 (FamZG).[^7]
+<sup>1</sup> Der Begriff Ausbildung richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006 (FamZG).[^9]
 
-<sup>2</sup> Der Nachweis der Ausbildung ist zusammen mit dem Gesuch einzureichen.
+<sup>2</sup> Beginn und Ende der Ausbildung sind zu belegen.
 
 <sup>3</sup> Keine gemeinsame Berechnung gemäss § 11 Abs. 2 des Gesetzes erfolgt, wenn die jungen Erwachsenen in Ausbildung oder die Eltern die Prämienverbilligung als Bezüger von Ergänzungsleistungen zur AHV/IV oder als Sozialhilfeempfänger beziehen.
 
-###### § 9[^8] Wirtschaftliche Verhältnisse
+###### § 9[^10] Wirtschaftliche Verhältnisse
 
-<sup>1</sup> Für die Bestimmung der zeitlich massgebenden Verhältnisse wird abgestellt auf die jüngste rechtskräftige Steuerveranlagung, die eine maximal drei Jahre vor dem Beginn des Anspruchsjahres zurückliegende Steuerperiode gemäss § 50 Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG)[^9] betrifft.
+<sup>1</sup> Für die Bestimmung der zeitlich massgebenden Verhältnisse wird abgestellt auf die jüngste rechtskräftige Steuerveranlagung, die eine maximal drei Jahre vor dem Beginn des Anspruchsjahres zurückliegende Steuerperiode gemäss § 50 Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG)[^11] betrifft.
 
 <sup>1a</sup> Beruht die jüngste rechtskräftige Steuerveranlagung auf einer Ermessensveranlagung, ist der Ausgleichskasse Schwyz für das Jahr der ermessensweisen Veranlagung die vollständig ausgefüllte und mit den notwendigen Beilagen versehene Steuererklärung einzureichen. Besteht Anlass für die Durchführung eines Nachsteuerverfahrens gemäss §§ 175 ff. StG, wird die Steuererklärung der dafür zuständigen Behörde weitergeleitet und die Anmeldung in der Regel sistiert. Andernfalls wird auf die Ermessensveranlagung abgestellt.
 
@@ -93,52 +91,39 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>3</sup> Werden die erforderlichen Bemessungsgrundlagen vom Antragsteller nicht erhältlich gemacht, verwirkt der Anspruch auf Prämienverbilligung für das Anspruchsjahr.
 
-###### § 10 Änderungen der wirtschaftlichen Verhältnisse
+###### § 10[^12] Änderungen der wirtschaftlichen Verhältnisse
 
 <sup>1</sup> Wesentliche Änderungen der wirtschaftlichen Verhältnisse zwischen der letzten rechtskräftigen Steuerveranlagung und dem 31. Dezember des Anspruchsjahres werden auf Antrag berücksichtigt.
 
-<sup>2</sup> Als wesentlich gelten Änderungen des anrechenbaren Einkommens gemäss § 7 des Gesetzes, wenn dieses sich gegenüber den ursprünglichen Grundlagen um mindestens 10 Prozent verändert hat.
+<sup>2</sup> Der Antrag ist spätestens bis 31. März des dem Anspruchsjahr folgenden Jahres einzureichen.
 
-###### § 11 Änderungen der familiären Verhältnisse
+<sup>3</sup> Als wesentlich gelten Änderungen des anrechenbaren Einkommens gemäss § 7 des Gesetzes, wenn dieses sich gegenüber den ursprünglichen Grundlagen um mindestens 10 Prozent verändert hat.
 
-Bei der Geburt eines Kindes bis Ende des Anspruchsjahres wird der Anspruch ab Geburtsmonat auf Antrag neu berechnet.
+###### § 11[^13] Änderungen der familiären Verhältnisse
 
-###### § 11a[^10] Neuberechnung der Prämienverbilligung
+<sup>1</sup> Bei der Geburt eines Kindes bis Ende des Anspruchsjahres wird der Anspruch ab Geburtsmonat auf Antrag neu berechnet.
+
+<sup>2</sup> Der Antrag ist spätestens bis 31. März des dem Anspruchsjahr folgenden Jahres einzureichen.
+
+###### § 11a[^14] Neuberechnung der Prämienverbilligung
 
 <sup>1</sup> Liegt in den Fällen gemäss § 9 Abs. 1a eine rechtskräftig verfügte Nachsteuer vor, kann die Ausgleichskasse Schwyz gestützt darauf eine Neuberechnung durchführen.
 
-<sup>2</sup> In den übrigen Fällen gemäss §§ 9 bis 11 kann die Ausgleichskasse Schwyz nach Rechtskraft der massgeblichen Steuerveranlagung eine Neuberechnung durchführen.
+<sup>2</sup> In den übrigen Fällen gemäss §§ 9 bis 11 kann die Ausgleichskasse Schwyz nach Rechtskraft der massgeblichen Steuerveranlagung oder bei Kenntnis von wesentlichen Änderungen der wirtschaftlichen oder familiären Verhältnisse von Amtes wegen eine Neuberechnung durchführen.
 
-###### § 12 Anmeldung
+###### § 12[^15] Anmeldung
 
-<sup>1</sup> Die Ausgleichskasse Schwyz stellt den mutmasslich berechtigten Personen ein Anmeldeformular zu.
+<sup>1</sup> Die Ausgleichskasse Schwyz stellt den mutmasslich berechtigten Personen, die im Vorjahr des Anspruchsjahres im Kanton Schwyz keine Prämienverbilligung erhalten haben, ein Anmeldeformular zu.
 
 <sup>2</sup> Weitere Personen, welche kein Anmeldeformular erhalten haben und einen Anspruch auf Prämienverbilligung erheben wollen, beziehen das Anmeldeformular bei der AHV-Zweigstelle ihrer Wohngemeinde oder bei der Ausgleichskasse Schwyz.
 
 <sup>3</sup> Das vollständig ausgefüllte Anmeldeformular ist mit allen erforderlichen Unterlagen bei der Ausgleichskasse Schwyz einzureichen.
 
-###### § 13 Anmeldeberechtigung
+###### § 13[^16]
 
-<sup>1</sup> Zur Anmeldung sind die versicherte Person oder ihr Vertreter ermächtigt.
+###### § 14[^17]
 
-<sup>2</sup> Für Sozialhilfeempfänger und Fahrende sind die zuständigen Fürsorgebehörden nach den Weisungen der Ausgleichskasse Schwyz zur Anmeldung berechtigt.
-
-###### § 14[^11] Anmeldefrist
-
-<sup>1</sup> Die Anmeldung ist bis spätestens am 30. September des Jahres, welches dem Anspruchsjahr vorausgeht, einzureichen. Wer nach dem 30. Juni in den Kanton Schwyz zuzieht, hat die Anmeldung innert drei Monaten nach dem Zuzug einzureichen.
-
-<sup>2</sup> Wesentliche Änderungen der wirtschaftlichen, persönlichen oder familiären Verhältnisse werden nach Ablauf der Einreichefrist auf Antrag wie folgt berücksichtigt:
-
-- a) Änderungen zwischen der letzten rechtskräftigen Steuerveranlagung und dem 31. Dezember des Anspruchsjahres, sofern das Gesuch spätestens bis Endes des Anspruchsjahres gestellt wird;
-- b) Bei der Geburt eines Kindes vor Ende des Anspruchsjahres wird der Anspruch ab Geburtsmonat neu berechnet, sofern das Gesuch innert sechs Monaten nach der Geburt des Kindes gestellt wird.
-
-<sup>3</sup> Personen, die der Quellensteuer unterliegen, müssen die Anmeldung innerhalb des Anspruchsjahres einreichen.
-
-###### § 15 Entscheid
-
-<sup>1</sup> Die Ausgleichskasse Schwyz prüft die Anspruchsvoraussetzungen und setzt die Prämienverbilligung im Einzelfall fest.
-
-<sup>2</sup> Sie teilt ihren Entscheid mit dem Hinweis mit, dass innert 30 Tagen seit der Zustellung eine beschwerdefähige Verfügung verlangt werden kann.
+###### § 15[^18]
 
 ###### § 16 Datenaustausch mit den Krankenkassen
 
@@ -146,7 +131,7 @@ Bei der Geburt eines Kindes bis Ende des Anspruchsjahres wird der Anspruch ab Ge
 
 <sup>2</sup> Ansprüche, die erst später ermittelt werden, werden periodisch nachgemeldet.
 
-<sup>3</sup> Die Krankenversicherer stellen die Jahresrechnung gemäss Art. 106c Abs. 3 der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)[^12] der Ausgleichskasse Schwyz jeweils bis zum 31. März des dem Anspruchsjahr folgenden Jahres zu.
+<sup>3</sup> Die Krankenversicherer stellen die Jahresrechnung gemäss Art. 106c Abs. 3 der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)[^19] der Ausgleichskasse Schwyz jeweils bis zum 31. März des dem Anspruchsjahr folgenden Jahres zu.
 
 ###### § 17 Überweisung der Prämienverbilligung
 
@@ -162,11 +147,11 @@ Für die Berechnung der Beiträge der einzelnen Gemeinden gemäss § 13 Abs. 2 d
 
 ###### § 19 Gleichwertige Verfügungen und Rechtstitel
 
-<sup>1</sup> Ergänzend zu Art. 105i KVV sind Verfügungen der Fürsorgebehörden über die Ausrichtung von wirtschaftlicher Sozialhilfe einem Verlustschein im Sinne von Art. 64a Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^13] gleichgesetzt.
+<sup>1</sup> Ergänzend zu Art. 105i KVV sind Verfügungen der Fürsorgebehörden über die Ausrichtung von wirtschaftlicher Sozialhilfe einem Verlustschein im Sinne von Art. 64a Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^20] gleichgesetzt.
 
 <sup>2</sup> Weiter gelten als Rechtstitel:
 
-- a) definitive Verlustscheine nach den Art. 127, 149 und 265 SchKG;[^14]
+- a) definitive Verlustscheine nach den Art. 127, 149 und 265 SchKG;[^21]
 - b) die Pfändungsurkunde nach Art. 115 Abs. 1 SchKG, wenn kein pfändbares Vermögen vorhanden ist;
 - c) ein Auszug aus dem Handelsregister nach einer konkursamtlichen Liquidation (Art. 193 SchKG);
 - d) Pfändungsurkunden gemäss Art. 115 Abs. 2 SchKG (prov. Verlustschein);
@@ -193,37 +178,42 @@ Als Revisionsstelle im Sinne von Art. 64a Abs. 3 KVG gelten die externen Revisio
 
 ###### § 22 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007[^15] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007[^22] aufgehoben.
 
-###### § 23[^16] Anmeldefristen für die Anspruchsjahre 2022 und 2023
+###### § 23[^23] Übergangsbestimmung zur Änderung vom 2. November 2022
 
-<sup>1</sup> Die Anmeldung für die Anspruchsjahre 2022 bzw. 2023 ist bis spätestens 31. Dezember des jeweiligen Anspruchsjahres einzureichen.
+Die Regelung gemäss § 11 kommt erstmals für das Anspruchsjahr 2024 zur Anwendung.
 
-<sup>2</sup> Bei Personen, über deren Gesuch für das Anspruchsjahr 2022 bzw. 2023 bereits rechtskräftig entschieden wurde, werden wesentliche Änderungen der wirtschaftlichen Verhältnisse nach § 14 Abs. 2 berücksichtigt.
-
-###### § 23a[^17]
+###### § 23a[^24]
 
 ###### § 24 Inkrafttreten, Publikation
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^18]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^25]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51), vom 25. September 2018 (GS 25-29), vom 7. April 2020 (GS 26-2), vom 15. September 2020 (GS 26-19), vom 23. Februar 2021 (GS 26-42) und vom 22. Februar 2022 (GS 26-70).
+[^1]: GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51), vom 25. September 2018 (GS 25-29), vom 7. April 2020 (GS 26-2), vom 15. September 2020 (GS 26-19), vom 23. Februar 2021 (GS 26-42), vom 22. Februar 2022 (GS 26-70) und vom 2. November 2022 (GS 26-90).
 [^2]: SRSZ 361.000.
 [^3]: Ingress in der Fassung vom 25. September 2018.
-[^4]: SR 830.1.
-[^5]: Abs. 1 in der Fassung vom 8. September 2015.
-[^6]: Neu eingefügt am 25. September 2018.
-[^7]: SR 836.2.
-[^8]: Abs. 1 und 2 in der Fassung vom, Abs. 1a neu eingefügt am 25. September 2018.
-[^9]: SRSZ 172.200.
-[^10]: Neu eingefügt am 25. September 2018.
-[^11]: Abs. 1 in der Fassung vom 25. September 2018.
-[^12]: SR 832.102.
-[^13]: SR 832.10.
-[^14]: SR 281.1.
-[^15]: GS 21-158.
-[^16]: Überschrift, Abs. 1 und 2 in der Fassung vom 22. Februar 2022.
-[^17]: Aufgehoben am 23. Februar 2021.
-[^18]: Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015 2066), vom 25. September 2018 am 1. Januar 2019 (Abl 2018 2323), vom 7. April 2020 am 14. April 2020 (Abl 2020 916), vom 15. September 2020 am 29. September 2020 (Abl 2020 2372), vom 23. Februar 2021 am 1. März 2021 (Abl 2021 530) und vom 22. Februar 2022 am 1. März 2022 (Abl 2022 546) in Kraft getreten.
+[^4]: Aufgehoben am 2. November 2022.
+[^5]: Aufgehoben am 2. November 2022.
+[^6]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 2. November 2022.
+[^7]: Neu eingefügt am 25. September 2018.
+[^8]: Abs. 2 in der Fassung vom 2. November 2022.
+[^9]: SR 836.2.
+[^10]: Abs. 1 und 2 in der Fassung vom, Abs. 1a neu eingefügt am 25. September 2018.
+[^11]: SRSZ 172.200.
+[^12]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 2. November 2022.
+[^13]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 2. November 2022.
+[^14]: Neu eingefügt am 25. September 2018; Abs. 2 in der Fassung vom 2. November 2022.
+[^15]: Abs. 1 in der Fassung vom 2. November 2022.
+[^16]: Aufgehoben am 2. November 2022.
+[^17]: Aufgehoben am 2. November 2022.
+[^18]: Aufgehoben am 2. November 2022.
+[^19]: SR 832.102.
+[^20]: SR 832.10.
+[^21]: SR 281.1.
+[^22]: GS 21-158.
+[^23]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 2. November 2022.
+[^24]: Aufgehoben am 23. Februar 2021.
+[^25]: Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015 2066), vom 25. September 2018 am 1. Januar 2019 (Abl 2018 2323), vom 7. April 2020 am 14. April 2020 (Abl 2020 916), vom 15. September 2020 am 29. September 2020 (Abl 2020 2372), vom 23. Februar 2021 am 1. März 2021 (Abl 2021 530) vom 22. Februar 2022 am 1. März 2022 (Abl 2022 546) und vom 2. November 2022 am 1. Januar 2023 (Abl 2022 2788) in Kraft getreten.
