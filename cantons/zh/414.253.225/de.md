@@ -3,216 +3,172 @@ jurisdiction: "ZH"
 number: "414.253.225"
 title: "Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/133344/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.225-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23762"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Masterstudiengang in Physiotherapie – ZHAW
+Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.225
+(vom 25. März 2010)[^1]
 
-Studienordnung
-für den Masterstudiengang in Physiotherapie an der
-Zürcher Hochschule für Angewandte Wissenschaften
-(vom 25. März 2010)1
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
-der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in
-Physiotherapie des Departements Gesundheit.
-2 . . .5
-§ 2. Einzelheiten zum Studiengang, insbesondere zum Zulassungs- Anhang
-verfahren, zur Aufnahmeprüfung zur fachlichen Eignung, zu den zu
-belegenden Modulen und den zu erreichenden Credits sowie zur Masterarbeit werden in einem Anhang geregelt.
-§ 3. 1 Der Masterstudiengang in Physiotherapie kann als Vollzeit Studienform
-und
-und Teilzeitstudium angeboten werden.
-Studiendauer
-2 Der Studiengang umfasst Studienleistungen von 90 Credits.
-3 Studierende im Teilzeitstudium sollen in der Regel Module im
-Umfang von durchschnittlich 15 Credits pro Semester belegen.
-§ 4. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-von Credits
-während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
-2 Die Studiengangleitung entscheidet über Ausnahmen.
+# A. Allgemeine Bestimmungen
 
-1. 4. 19 - 104
+###### § 1 Gegenstand
 
-1
+<sup>1</sup> Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang in Physiotherapie des Departements Gesundheit.
 
-414.253.225
+<sup>2</sup> ...[^3]
 
-Masterstudiengang in Physiotherapie – ZHAW
+###### § 2 Anhang
 
-B. Zulassung zum Studium
-Zulassungsbedingungen
-a. Allgemein
+Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren, zur Aufnahmeprüfung zur fachlichen Eignung, zu den zu belegenden Modulen und den zu erreichenden Credits sowie zur Masterarbeit werden in einem Anhang geregelt.
 
-§ 5. 1 Zugelassen werden können Bewerberinnen und Bewerber
-a. mit einem an einer Schweizer Hochschule erworbenen Bachelorabschluss in Physiotherapie mit einer Note von mindestens 5 gemäss Schweizer Notensystem (6–1); über Ausnahmen entscheidet
-die Studiengangleitung.
-b. Studierende eines Bachelorstudiengangs in Physiotherapie an einer
-Schweizer Hochschule, die zur Zeit der Aufnahmeprüfung zur fachlichen Eignung das Modul B (an der BFH) bzw. das Modul C (an
-der ZHAW) absolvieren.
-2 Bewerberinnen und Bewerber, die keine dieser Voraussetzungen
-erfüllen, können in einem Äquivalenzverfahren geprüft werden.
+###### § 3 Studienform und Studiendauer
 
-b. Besondere
-Zulassung
+<sup>1</sup> Der Masterstudiengang in Physiotherapie kann als Vollzeit und Teilzeitstudium angeboten werden.
 
-§ 6. 1 Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen im Besitz eines anerkannten berufsbefähigenden Abschlusses als dipl. Physiotherapeutin/Physiotherapeut sein
-und zusätzlich einen nachträglichen Erwerb des Fachhochschultitels
-(NTE) durch das Bundesamt für Berufsbildung und Technologie BBT
-vorweisen.
-2 Bewerberinnen und Bewerber mit einem NTE müssen bei der
-Anmeldung für die Aufnahmeprüfung zur fachlichen Eignung zusätzlich Kenntnisse im Umfang von 5 Credits in «Wissenschaftlichem Arbeiten», erworben an einer Hochschule, nachweisen.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
 
-c. Ausländische
-Bewerberinnen
-und Bewerber
+<sup>3</sup> Studierende im Teilzeitstudium sollen in der Regel Module im Umfang von durchschnittlich 15 Credits pro Semester belegen.
 
-§ 7. Die Zulassung von Personen mit einem dem Bachelor in
-Physiotherapie entsprechenden ausländischen Abschluss wird einzeln
-geprüft. Kriterien für die Äquivalenzprüfung werden im Anhang geregelt. Die Studiengangleitung entscheidet über die Zulassung.
+###### § 4 Anrechnung von Credits
 
-d. Aufnahmeprüfung fachliche Eignung
+<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
 
-§ 8.4 1 Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
-2 Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung
-fachliche Eignung werden im Anhang festgelegt.
-3 Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
+<sup>2</sup> Die Studiengangleitung entscheidet über Ausnahmen.
 
-Endgültige
-Abweisung an
-einer anderen
-Hochschule
+# B. Zulassung zum Studium
 
-§ 9.4 Personen, die an einer anderen Fachhochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, werden nicht zum Studium zugelassen.
+###### § 5 Zulassungsbedingungen – a. Allgemein
 
-2
+<sup>1</sup> Zugelassen werden können Bewerberinnen und Bewerber
 
-Masterstudiengang in Physiotherapie – ZHAW
+- a. mit einem an einer Schweizer Hochschule erworbenen Bachelorabschluss in Physiotherapie mit einer Note von mindestens 5 gemäss Schweizer Notensystem (6–1); über Ausnahmen entscheidet die Studiengangleitung.
+- b. Studierende eines Bachelorstudiengangs in Physiotherapie an einer Schweizer Hochschule, die zur Zeit der Aufnahmeprüfung zur fachlichen Eignung das Modul B (an der BFH) bzw. das Modul C (an der ZHAW) absolvieren.
 
-414.253.225
+<sup>2</sup> Bewerberinnen und Bewerber, die keine dieser Voraussetzungen erfüllen, können in einem Äquivalenzverfahren geprüft werden.
 
-C. Studium
-§ 10. Die zu besuchenden Module für den Masterstudiengang wer- Module
-den im Anhang geregelt.
-§ 11. 1 Überzählige Module bzw. Credits werden nicht berücksich- Überzählige
-Credits aus
-tigt. Massgebend sind die zuerst absolvierten Module.
-Wahl- oder
-2 Bei Modulen, die im gleichen Semester abgelegt wurden, fallen
-Wahlpflichtmodulen
-jene mit den schlechteren Noten als überzählig weg.
+###### § 6 b. Besondere Zulassung
 
-D. Prüfungen und andere Leistungsnachweise
-§ 12. 1 Für einzelne Leistungsnachweise können Nachbesserungen Nachbesserungen und Nachoder Nachprüfungen angeboten werden.
-prüfungen
-2 Die Studiengangleitung entscheidet über Art und Zeitpunkt der
-Nachbesserung oder Nachprüfung.
-3 Die Noten der bestandenen Nachbesserungen oder Nachprüfung
-oder der bestandenen Modulwiederholung werden für die Beurteilung
-des Moduls übernommen.
-§ 13. 1 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
-Leistungsnachweise des Moduls wiederholen.
-2 Nachprüfungen finden unter der Leitung der Modulleitenden statt.
-§ 14. 1 Mündliche und praktische Nachprüfungen finden unter Bei- Expertinnen
-und Experten
-zug von Expertinnen und Experten statt.
-2 Die Expertinnen und Experten führen Protokoll. Die Benotung
-erfolgt einvernehmlich mit den prüfenden Dozierenden.
-3 Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
+<sup>1</sup> Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen im Besitz eines anerkannten berufsbefähigenden Abschlusses als dipl. Physiotherapeutin/Physiotherapeut sein und zusätzlich einen nachträglichen Erwerb des Fachhochschultitels (NTE) durch das Bundesamt für Berufsbildung und Technologie BBT vorweisen.
 
-E. Masterarbeit
-§ 15. 1 Mit der Masterarbeit kann frühestens nach Abschluss von Masterarbeit
-Lernleistungen im Umfang von 30 Credits begonnen werden.
-2 Kriterien für die Zulassung zur Masterarbeit werden von der Studiengangleitung im Anhang geregelt.
-3 Die Masterarbeit wird von einem unabhängigen Gutachtenden
-und der die Masterarbeit betreuenden Person beurteilt. Der Durchschnitt beider Beurteilungen muss genügend sein.
+<sup>2</sup> Bewerberinnen und Bewerber mit einem NTE müssen bei der Anmeldung für die Aufnahmeprüfung zur fachlichen Eignung zusätzlich Kenntnisse im Umfang von 5 Credits in «Wissenschaftlichem Arbeiten», erworben an einer Hochschule, nachweisen.
 
-1. 4. 19 - 104
+###### § 7 c. Ausländische Bewerberinnen und Bewerber
 
-3
+Die Zulassung von Personen mit einem dem Bachelor in Physiotherapie entsprechenden ausländischen Abschluss wird einzeln geprüft. Kriterien für die Äquivalenzprüfung werden im Anhang geregelt. Die Studiengangleitung entscheidet über die Zulassung.
 
-414.253.225
+###### § 8[^4] d. Aufnahmeprüfung fachliche Eignung
 
-Masterstudiengang in Physiotherapie – ZHAW
+<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
 
-4 Die Masterarbeit darf sich über zwei Semester erstrecken. Über
-Ausnahmen entscheidet die Studiengangleitung.
-5 Bei Nichtbestehen des Moduls Masterarbeit mit einer Note nicht
-unter 3,5, kann der schriftliche Teil innert sechs Wochen nachgebessert
-und ein zweites Mal zur Beurteilung einreicht werden. Wird die nachgebesserte Masterarbeit erneut als ungenügend beurteilt oder wurde
-der Leistungsnachweis des Moduls Masterarbeit mit einer Note unter
-3,5 bewertet, kann eine neue Arbeit frühestens zum darauf folgenden
-Semesterende, spätestens jedoch nach einem Jahr, an die zuständige
-Studiengangleitung eingereicht werden.
+<sup>2</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung fachliche Eignung werden im Anhang festgelegt.
 
-F. Studienabschluss und Masterdiplom
-Abschluss
+<sup>3</sup> Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
 
-§ 16. Das Studium gilt als bestanden, wenn
-a. alle im Anhang vorgeschriebenen Module bestanden sind,
-b. 90 Credits erreicht sind.
+###### § 9[^4] Endgültige Abweisung an einer anderen Hochschule
 
-Titel
+Personen, die an einer anderen Fachhochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, werden nicht zum Studium zugelassen.
 
-§ 17. Der Masterstudiengang in Physiotherapie wird mit dem
-Titel «Master of Science ZFH in Physiotherapie» abgeschlossen.
+# C. Studium
 
-Abschlussnote
+###### § 10 Module
 
-§ 18. 1 Die Abschlussnote setzt sich aus den Bewertungen aller
-Module zusammen.
-2 Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach der Anzahl Credits
-eines Moduls gewichtet.
+Die zu besuchenden Module für den Masterstudiengang werden im Anhang geregelt.
 
-G. Schlussbestimmung
-Genehmigung
-und
-Inkrafttreten
+###### § 11 Überzählige Credits aus Wahl- oder Wahlpflichtmodulen
 
-§ 19. Diese Studienordnung tritt nach der Genehmigung durch
-den Fachhochschulrat am 1. Juni 2010 in Kraft.
+<sup>1</sup> Überzählige Module bzw. Credits werden nicht berücksichtigt. Massgebend sind die zuerst absolvierten Module.
 
-1
+<sup>2</sup> Bei Modulen, die im gleichen Semester abgelegt wurden, fallen jene mit den schlechteren Noten als überzählig weg.
 
-OS 65, 237. Vom Fachhochschulrat genehmigt am 20. April 2010.
-LS 414.252.3.
-3 Eingefügt durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft
-seit 1. Februar 2019.
-4 Fassung gemäss B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft
-seit 1. Februar 2019.
-5 Aufgehoben durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In
-Kraft seit 1. Februar 2019.
-2
+# D. Prüfungen und andere Leistungsnachweise
 
-4
+###### § 12 Nachbesserungen und Nachprüfungen
 
-Masterstudiengang in Physiotherapie – ZHAW
+<sup>1</sup> Für einzelne Leistungsnachweise können Nachbesserungen oder Nachprüfungen angeboten werden.
 
-414.253.225
+<sup>2</sup> Die Studiengangleitung entscheidet über Art und Zeitpunkt der Nachbesserung oder Nachprüfung.
 
-Anhang3
-zur Studienordnung für den Masterstudiengang
-in Physiotherapie an der Zürcher Hochschule
-für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
-wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+<sup>3</sup> Die Noten der bestandenen Nachbesserungen oder Nachprüfung oder der bestandenen Modulwiederholung werden für die Beurteilung des Moduls übernommen.
+
+###### § 13 Wiederholung
+
+<sup>1</sup> Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen.
+
+<sup>2</sup> Nachprüfungen finden unter der Leitung der Modulleitenden statt.
+
+###### § 14 Expertinnen und Experten
+
+<sup>1</sup> Mündliche und praktische Nachprüfungen finden unter Beizug von Expertinnen und Experten statt.
+
+<sup>2</sup> Die Expertinnen und Experten führen Protokoll. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
+
+<sup>3</sup> Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
+
+# E. Masterarbeit
+
+###### § 15 Masterarbeit
+
+<sup>1</sup> Mit der Masterarbeit kann frühestens nach Abschluss von Lernleistungen im Umfang von 30 Credits begonnen werden.
+
+<sup>2</sup> Kriterien für die Zulassung zur Masterarbeit werden von der Studiengangleitung im Anhang geregelt.
+
+<sup>3</sup> Die Masterarbeit wird von einem unabhängigen Gutachtenden und der die Masterarbeit betreuenden Person beurteilt. Der Durchschnitt beider Beurteilungen muss genügend sein.
+
+<sup>4</sup> Die Masterarbeit darf sich über zwei Semester erstrecken. Über Ausnahmen entscheidet die Studiengangleitung.
+
+<sup>5</sup> Bei Nichtbestehen des Moduls Masterarbeit mit einer Note nicht unter 3,5, kann der schriftliche Teil innert sechs Wochen nachgebessert und ein zweites Mal zur Beurteilung einreicht werden. Wird die nachgebesserte Masterarbeit erneut als ungenügend beurteilt oder wurde der Leistungsnachweis des Moduls Masterarbeit mit einer Note unter 3,5 bewertet, kann eine neue Arbeit frühestens zum darauf folgenden Semesterende, spätestens jedoch nach einem Jahr, an die zuständige Studiengangleitung eingereicht werden.
+
+# F. Studienabschluss und Masterdiplom
+
+###### § 16 Abschluss
+
+Das Studium gilt als bestanden, wenn
+
+- a. alle im Anhang vorgeschriebenen Module bestanden sind,
+- b. 90 Credits erreicht sind.
+
+###### § 17[^5] Titel
+
+Der Masterstudiengang in Physiotherapie wird mit dem Titel «Master of Science ZHAW in Physiotherapie» abgeschlossen.
+
+# G. Schlussbestimmung
+
+###### § 19 Genehmigung und Inkrafttreten
+
+Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft.
+
+# Anhang[^6] zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+
+Ressort Bildung
+
 Gertrudstrasse 15
+
 Postfach
+
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 19 - 104
+bezogen oder unter (
 
-5
+www.zhaw.ch ) eingesehen werden.
+
+[^1]: OS 65, 237. Vom Fachhochschulrat genehmigt am 20. April 2010.
+[^2]: LS 414.252.3.
+[^3]: Aufgehoben durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^4]: Fassung gemäss B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 494; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^6]: Eingefügt durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
