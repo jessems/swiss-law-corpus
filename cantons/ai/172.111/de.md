@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221232/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 Departemente, Amtsstellen und
 Kommissionen *
 (StKB Dep)
-vom 3. April 2001 (Stand 1. Januar 2022)
+vom 3. April 2001 (Stand 1. Januar 2023)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -326,8 +326,8 @@ Departementssekretariat
 Kanton Appenzell Innerrhoden
 b)
 c)
-d)
-e)
+d) *
+e) *
 f) *
 g)
 h) *
@@ -337,6 +337,13 @@ k) *
 l)
 2
 
+Amt für Militär und Bevölkerungsschutz
+Zivilstandsamt
+...
+…
+Gerichtskanzlei
+…
+Staatsanwaltschaft
 Signalisationskommission
 Kantonale Schiesskommission
 Verkehrserziehungskommission
@@ -352,15 +359,7 @@ b)
 
 Strassenverkehrsamt
 Kantonspolizei
-Verwaltungspolizei
-Amt für Ausländerfragen
-Amt für Militär und Bevölkerungsschutz
-Zivilstandsamt
-...
-…
-Gerichtskanzlei
-…
-Staatsanwaltschaft
+Amt für Inneres
 
 Kommissionen: *
 
@@ -553,8 +552,8 @@ Kraft.
 
 Kanton Appenzell Innerrhoden
 
-Änderungstabelle – Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle – Nach Beschluss
+Beschluss
 
 Inkrafttreten
 
@@ -879,7 +878,7 @@ geändert
 172.111
 
 Kanton Appenzell Innerrhoden
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -1235,7 +1234,7 @@ geändert
 
 Kanton Appenzell Innerrhoden
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -1365,6 +1364,26 @@ eingefügt
 
 2021-29
 
+06.12.2022
+
+01.01.2023
+
+Art. 6 Abs. 1, d)
+
+geändert
+
+2022-42
+
+06.12.2022
+
+01.01.2023
+
+Art. 6 Abs. 1, e)
+
+geändert
+
+2022-42
+
 10
 
 172.111
@@ -1374,7 +1393,7 @@ Kanton Appenzell Innerrhoden
 Änderungstabelle – Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -1700,7 +1719,7 @@ Kanton Appenzell Innerrhoden
 
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -1857,6 +1876,26 @@ Art. 6
 geändert
 
 -
+
+Art. 6 Abs. 1, d)
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-42
+
+Art. 6 Abs. 1, e)
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-42
 
 Art. 6 Abs. 1, f)
 
@@ -2028,6 +2067,21 @@ aufgehoben
 
 2020-17
 
+12
+
+172.111
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 8
 
 03.05.2011
@@ -2047,21 +2101,6 @@ Art. 8 Abs. 1, h)
 geändert
 
 2021-7
-
-12
-
-172.111
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschlussdatum
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 8 Abs. 1, i)
 
