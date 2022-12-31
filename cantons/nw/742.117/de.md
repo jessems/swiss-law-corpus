@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.117"
-title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2022 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
+title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2023 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211753/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32152"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 742.117
 Regierungsratsbeschluss
 betreffend die Festlegung der Höhe der Pflegetaxen
-2022 für Pflegeleistungen von Organisationen der
+2023 für Pflegeleistungen von Organisationen der
 Krankenpflege und Hilfe zu Hause sowie
 Pflegefachpersonen
-vom 28. September 2021 (Stand 1. Januar 2022)
+vom 27. September 2022 (Stand 1. Januar 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 28i Abs. 2 des Einführungsgesetzes vom 25. Oktober
@@ -25,7 +25,7 @@ Ziff. 1
 Die Pflegetaxen für Pflegeleistungen der zugelassenen Organisationen
 der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28f Abs. 3 Ziff. 2 kKVG 2) betragen
 für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab
-1. Januar 2022 je Stunde:
+1. Januar 2023 je Stunde:
 a)
 für Massnahmen der Abklärung und der Beratung
 (Art. 7 Abs. 2 lit. a der Krankenpflege-Leistungsverordnung, KLV3)):
@@ -54,7 +54,7 @@ SR 832.112.31
 Ziff. 2
 Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die
 gemäss Art. 28f Abs. 3 Ziff. 3 kKVG 4) als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und
-Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2022 je
+Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2023 je
 Stunde:
 a)
 für Massnahmen der Abklärung und der Beratung
@@ -91,8 +91,8 @@ Fr. 18.–
 1
 
 Ziff. 5
-Der Regierungsratsbeschluss vom 22. September 2020 betreffend die
-Festlegung der Höhe der Pflegetaxen 2021 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen8) wird aufgehoben.
+Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Publikation beim Regierungsrat Einsprache erhoben werden (Art. 29 Abs. 1
+kKVG8)).
 1
 
 NG 742.1
@@ -102,26 +102,13 @@ SR 832.112.31
 7)
 SR 831.20
 8)
-A 2020, 1935
+NG 742.1
 4)
 5)
 
 2
 
 742.117
-Ziff. 6
-Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Publikation beim Regierungsrat Einsprache erhoben werden (Art. 29 Abs. 1
-kKVG9)).
-1
-
-9)
-
-NG 742.1
-
-3
-
-742.117
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -133,20 +120,19 @@ Element
 
 Fundstelle
 
-28.09.2021
+27.09.2022
 
-01.01.2022
+01.01.2023
 
 Erlass
 
 Erstfassung
 
-A 2021, 1794
+2022-026
 
-4
+3
 
 742.117
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -160,12 +146,12 @@ Fundstelle
 
 Erlass
 
-28.09.2021
+27.09.2022
 
-01.01.2022
+01.01.2023
 
 Erstfassung
 
-A 2021, 1794
+2022-026
 
-5
+4
