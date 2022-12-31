@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Ordinanza del 4 settembre 2013 sulla circolazione delle specie di fauna e di flora protette (O-CITES)"
 short: "O-CITES"
 lang: "it"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20220301/it/xml/fedlex-data-admin-ch-eli-cc-2013-601-20220301-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla circolazione delle specie di fauna e di flora protette
 
 (O-CITES)
 
-del 4 settembre 2013 (Stato 1° marzo 2022)
+del 4 settembre 2013 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -528,7 +528,7 @@ Gli organi di controllo sono:
 
 ###### Art. 42[^53] Commissione tecnica
 
-<sup>1</sup> La commissione tecnica di cui all’articolo 19 LF-CITES è la Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie.
+<sup>1</sup> La commissione tecnica di cui all’articolo 19 LF-CITES è la Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES.[^54]
 
 <sup>2</sup>
 
@@ -546,7 +546,7 @@ La Commissione è formata da nove membri al massimo ed è composta da esperti in
 
 ###### Art. 43 Tasse
 
-Le tasse sono stabilite secondo l’ordinanza del 30 ottobre 1985[^54] sulle tasse dell’USAV.
+Le tasse sono stabilite secondo l’ordinanza del 30 ottobre 1985[^55] sulle tasse dell’USAV.
 
 ###### Art. 44 Costi delle misure adottate in presenza di irregolarità
 
@@ -594,7 +594,7 @@ La registrazione di dati nel sistema d’informazione compete:
 - a. all’USAV;
 - b. al Servizio fitosanitario federale;
 - c. alle organizzazioni e alle persone di diritto privato o pubblico incaricati di compiti esecutivi;
-- d. alle persone e alle imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^55] che vengono riesportati;
+- d. alle persone e alle imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^56] che vengono riesportati;
 - e. alle persone e alle imprese che presentano domande di autorizzazione alla riesportazione mediante il sistema d’informazione.
 
 ###### Art. 49 Dati concernenti l’importazione e il transito
@@ -619,7 +619,7 @@ Il sistema d’informazione contiene i seguenti dati concernenti l’importazion
 
 <sup>3</sup> I collaboratori del Servizio fitosanitario federale incaricati dell’esecuzione della LF-CITES e le organizzazioni e persone di diritto privato o pubblico a cui sono affidati compiti esecutivi possono consultare mediante procedura di richiamo i dati di cui al capoverso 1 lettera b di cui necessitano per lo svolgimento dei loro compiti. Possono registrare nel sistema d’informazione le decisioni emesse nel quadro del controllo delle partite destinate all'importazione o al transito e consultarle mediante procedura di richiamo.
 
-<sup>4</sup> Le persone e le imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^56] che sono riesportati possono consultare mediante procedura di richiamo i dati di cui al capoverso 1 lettera e da esse registrati.
+<sup>4</sup> Le persone e le imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^57] che sono riesportati possono consultare mediante procedura di richiamo i dati di cui al capoverso 1 lettera e da esse registrati.
 
 ###### Art. 50 Dati concernenti l’esportazione e la riesportazione
 
@@ -678,7 +678,7 @@ L’USAV provvede affinché siano rispettate le disposizioni in materia di prote
 
 ###### Art. 54 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione, in particolare i diritti d’accesso, di rettifica e di cancellazione dei dati, sono retti dalla legge federale del 19 giugno 1992[^57] sulla protezione dei dati.
+<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione, in particolare i diritti d’accesso, di rettifica e di cancellazione dei dati, sono retti dalla legge federale del 19 giugno 1992[^58] sulla protezione dei dati.
 
 <sup>2</sup> Se le persone interessate vogliono far valere i loro diritti, devono comprovare la loro identità e presentare una domanda scritta all’USAV.
 
@@ -688,17 +688,17 @@ La rettifica dei dati inesatti spetta a chi ha inserito i dati nel sistema d’i
 
 ###### Art. 56 Sicurezza informatica
 
-Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 9 dicembre 2011[^58] sull’informatica nell’Amministrazione federale.
+Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 9 dicembre 2011[^59] sull’informatica nell’Amministrazione federale.
 
 ###### Art. 57 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati avviene secondo le disposizioni della legge del 26 giugno 1998[^59] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati avviene secondo le disposizioni della legge del 26 giugno 1998[^60] sull’archiviazione.
 
 <sup>2</sup> I dati relativi alle autorizzazioni rilasciate e agli esemplari confiscati non sono cancellati. I dati concernenti domande respinte e decisioni relative a misure amministrative sono cancellati dopo 30 anni
 
 # Capitolo 8: Disposizioni penali
 
-###### Art. 58[^60]
+###### Art. 58[^61]
 
 Infrazioni degli articoli 3 capoverso 1, 7*a* e 30 capoverso 2 sono punibili secondo l’articolo 26 capoverso 5 LF-CITES.
 
@@ -720,13 +720,13 @@ Allegato
 
 I
 
-L’ordinanza del 18 aprile 2007[^61] sulla conservazione delle specie è abrogata.
+L’ordinanza del 18 aprile 2007[^62] sulla conservazione delle specie è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^62]
+…[^63]
 
 [^1]: RS 453
 [^2]: RS 922.0
@@ -781,12 +781,13 @@ Le ordinanze qui appresso sono modificate come segue:
 [^51]: Nuovo testo giusta l’all. 8 n. 1 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
 [^52]: Nuovo testo giusta il n. I dell’O del 26 gen.2022, in vigore dal 1° mar. 2022 (RU 2022 129).
 [^53]: Nuovo testo giusta il n. I dell’O del 26 gen.2022, in vigore dal 1° mar. 2022 (RU 2022 129).
-[^54]: RS 916.472
-[^55]: RS 0.453
+[^54]: Nuovo testo giusta il n. I 3 dell’O del 9 dic. 2022 sull’adeguamento di ordinanze in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2023 (RU 2022 842).
+[^55]: RS 916.472
 [^56]: RS 0.453
-[^57]: RS 235.1
-[^58]: RS 172.010.58
-[^59]: RS 152.1
-[^60]: Nuovo testo giusta il n. I dell’O del 26 gen.2022, in vigore dal 1° mar. 2022 (RU 2022 129).
-[^61]: [RU 2007 2661, 2008 4619, 2011 553]
-[^62]: Le mod. possono essere consultate alla RU 2013 3111.
+[^57]: RS 0.453
+[^58]: RS 235.1
+[^59]: RS 172.010.58
+[^60]: RS 152.1
+[^61]: Nuovo testo giusta il n. I dell’O del 26 gen.2022, in vigore dal 1° mar. 2022 (RU 2022 129).
+[^62]: [RU 2007 2661, 2008 4619, 2011 553]
+[^63]: Le mod. possono essere consultate alla RU 2013 3111.

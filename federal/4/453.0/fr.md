@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées (OCITES)"
 short: "OCITES"
 lang: "fr"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-2013-601-20220301-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la circulation des espèces de faune et de flore protégées
 
 (OCITES)
 
-du 4 septembre 2013 (Etat le 1<sup>er</sup> mars 2022)
+du 4 septembre 2013 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -122,7 +122,7 @@ Quiconque propose publiquement à la vente des spécimens d’espèces protégé
 
 <sup>2</sup> Les conditions d’octroi des autorisations applicables aux spécimens d’une espèce animale inscrite à l’annexe I CITES qui sont élevés en captivité à des fins commerciales et aux spécimens d’une espèce végétale inscrite à l’annexe I CITES qui sont reproduits artificiellement à des fins commerciales, sont fixées à l’art. IV CITES et s’appliquent en vertu de l’art. VII, al. 4, CITES.
 
-<sup>3</sup> ...[^15]
+<sup>3</sup> …[^15]
 
 <sup>4</sup> Pour les espèces inscrites aux annexes I à III CITES qui sont particulièrement menacées ou qui font fréquemment l’objet d’un commerce illégal, l’OSAV peut exiger la présentation de documents et d’informations supplémentaires prouvant la légalité de la circulation des spécimens.
 
@@ -273,7 +273,7 @@ La dérogation prévue à l’al. 1 n’est pas applicable:
 
 <sup>5</sup> L’al. 4 n’est pas applicable aux spécimens pré-convention.
 
-<sup>6</sup> ...[^28]
+<sup>6</sup> …[^28]
 
 ###### Art. 22a[^29] Souvenirs
 
@@ -528,7 +528,7 @@ Les organes de contrôle sont:
 
 ###### Art. 42[^52] Comité d’experts
 
-<sup>1</sup> Le comité d’experts visé à l’art. 19 LCITES est la Commission fédérale pour les affaires relatives à la convention sur la conservation des espèces.
+<sup>1</sup> Le comité d’experts visé à l’art. 19 LCITES est la Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces CITES.[^53]
 
 <sup>2</sup>
 
@@ -546,7 +546,7 @@ La commission comprend neuf membres au maximum et se compose d’experts dans le
 
 ###### Art. 43 Émoluments
 
-Les émoluments sont fixés dans l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’OSAV[^53].
+Les émoluments sont fixés dans l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’OSAV[^54].
 
 ###### Art. 44 Coûts liés aux mesures prises suite à une contestation
 
@@ -594,7 +594,7 @@ Les données contenues dans le système d’information sont saisies:
 - a. par l’OSAV;
 - b. par le Service phytosanitaire fédéral;
 - c. par les organisations et les personnes de droit public ou de droit privé auxquelles des tâches d’exécution ont été confiées;
-- d. par les personnes et les entreprises qui importent à titre professionnel des spécimens d’espèces inscrites aux annexes I à III CITES[^54] qui seront réexportés;
+- d. par les personnes et les entreprises qui importent à titre professionnel des spécimens d’espèces inscrites aux annexes I à III CITES[^55] qui seront réexportés;
 - e. par les personnes et les entreprises qui déposent des demandes d’autorisation de réexportation par l’intermédiaire du système d’information.
 
 ###### Art. 49 Données relatives à l’importation et au transit
@@ -619,7 +619,7 @@ Le système d’information contient les données suivantes relatives à l’imp
 
 <sup>3</sup> Les collaborateurs du Service phytosanitaire fédéral chargés de l’exécution de la LCITES ainsi que les organisations et les personnes de droit public ou de droit privé auxquelles des tâches d’exécution de la LCITES ont été confiées peuvent consulter en ligne les données visées à l’al. 1, let. b, dans la mesure où ils en ont besoin pour accomplir leurs tâches. Ils peuvent saisir dans le système d’information les décisions émises dans le cadre du contrôle des lots destinés à l’importation ou au transit et consulter ces décisions en ligne.
 
-<sup>4</sup> Les personnes et les entreprises qui importent à titre professionnel des spécimens inscrits aux annexes I à III CITES[^55] qui seront réexportés peuvent consulter en ligne les données visées à l’al. 1, let. e, qu’elles ont elles-mêmes saisies.
+<sup>4</sup> Les personnes et les entreprises qui importent à titre professionnel des spécimens inscrits aux annexes I à III CITES[^56] qui seront réexportés peuvent consulter en ligne les données visées à l’al. 1, let. e, qu’elles ont elles-mêmes saisies.
 
 ###### Art. 50 Données relatives aux exportations et aux réexportations
 
@@ -677,7 +677,7 @@ L’OSAV veille à ce que les dispositions relatives à la protection des donné
 
 ###### Art. 54 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information, notamment les droits d’accès, de rectification et de suppression, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^56].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information, notamment les droits d’accès, de rectification et de suppression, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^57].
 
 <sup>2</sup> Si la personne concernée veut faire valoir ses droits, elle doit produire une pièce d’identité et adresser une demande écrite à l’OSAV.
 
@@ -687,17 +687,17 @@ La rectification des données erronées incombe à la personne qui les a saisies
 
 ###### Art. 56 Sécurité informatique
 
-Les mesures destinées à garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^57].
+Les mesures destinées à garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^58].
 
 ###### Art. 57 Archivage et suppression des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^58].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^59].
 
 <sup>2</sup> Les données relatives aux autorisations délivrées et aux spécimens confisqués ne sont pas supprimées. Les données relatives aux demandes d’autorisation rejetées et aux décisions administratives sont conservées 30 ans avant d’être supprimées.
 
 # Chapitre 8 Dispositions pénales
 
-###### Art. 58[^59]
+###### Art. 58[^60]
 
 Les infractions aux art. 3, al. 1, 7*a* et 30, al. 2, sont punissables conformément à l’art. 26, al. 5, LCITES.
 
@@ -719,13 +719,13 @@ Annexe
 
 I
 
-L’ordonnance du 18 avril 2007 sur la conservation des espèces[^60] est abrogée.
+L’ordonnance du 18 avril 2007 sur la conservation des espèces[^61] est abrogée.
 
 II
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^61]
+…[^62]
 
 [^1]: RS 453
 [^2]: RS 922.0
@@ -779,12 +779,13 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^50]: Nouvelle teneur selon l’annexe 8 ch. 1 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
-[^53]: RS 916.472
-[^54]: RS 0.453
+[^53]: Nouvelle teneur selon le ch. I 3 de l’O du 9 déc. 2022 portant adaptation d’ordonnances à la suite du réexamen de 2022 des commissions extraparlementaires, en vigueur depuis le 1er janv. 2023 (RO 2022 842).
+[^54]: RS 916.472
 [^55]: RS 0.453
-[^56]: RS 235.1
-[^57]: RS 172.010.58
-[^58]: RS 152.1
-[^59]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
-[^60]: [RO 2007 2661, 2008 4619, 2011 553]
-[^61]: Les mod. peuvent être consultées au RO 2013 3111.
+[^56]: RS 0.453
+[^57]: RS 235.1
+[^58]: RS 172.010.58
+[^59]: RS 152.1
+[^60]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^61]: [RO 2007 2661, 2008 4619, 2011 553]
+[^62]: Les mod. peuvent être consultées au RO 2013 3111.
