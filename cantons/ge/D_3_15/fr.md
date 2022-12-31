@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/218389/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31293"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 1er janvier 2023
 
 Loi sur l’imposition des
 personnes morales
@@ -188,7 +188,7 @@ h) les Etats étrangers, sur leurs immeubles suisses affectés exclusivement à 
 représentations diplomatiques et consulaires, ainsi que les bénéficiaires institutionnels d’exemptions
 fiscales visés à l’article 2, alinéa 1, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi
 que sur les aides financières accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007, pour les
-immeubles dont ils sont propriétaires et qui sont occupés par leurs services; (12)
+immeubles dont ils sont propriétaires et qui sont occupés par leurs services;(12)
 i) les placements collectifs qui possèdent des immeubles en propriété directe, dans la mesure où les
 investisseurs sont exclusivement des institutions de prévoyance professionnelle au sens de la lettre e ou
 des caisses indigènes d’assurance sociale et de compensation au sens de la lettre d, exonérées de
@@ -296,24 +296,32 @@ façon réduite, les dépenses de recherche et de développement qui ont déjà 
 périodes fiscales antérieures, ainsi qu’une éventuelle déduction au sens de l’article 13A, sont ajoutées au
 bénéfice net imposable. Une réserve latente imposée doit être constituée dans la mesure du montant ajouté.
 4 Le Conseil d’Etat édicte les dispositions complémentaires nécessaires.
-Art. 13
-Charges justifiées par l’usage commercial
+Art. 13(18) Charges justifiées par l’usage commercial
 1 Les charges justifiées par l’usage commercial comprennent notamment :
-a) les impôts fédéraux, cantonaux et communaux, mais non les amendes fiscales;
+a) les impôts fédéraux, cantonaux et communaux;
 b) les versements à des institutions de prévoyance en faveur du personnel de l’entreprise, à condition que
 toute utilisation contraire à leur but soit exclue;
 c) les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont
 leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité
 publique, jusqu’à concurrence de 20% du bénéfice net. Les dons en faveur de la Confédération, des
-cantons, des communes et de leurs établissements sont déductibles dans la même mesure; (12)
+cantons, des communes et de leurs établissements sont déductibles dans la même mesure;
 d) les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de
 prestations ainsi que les parts de bénéfice des compagnies d’assurances destinées à être réparties entre
 les assurés;
-e) (12)
-f) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise,
-frais de reconversion compris.(16)
-2 Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers,
-ne font pas partie des charges justifiées par l’usage commercial. (12)
+e) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise,
+frais de reconversion compris;
+f) les sanctions visant à réduire le bénéfice, dans la mesure où elles n’ont pas de caractère pénal.
+2 Ne font notamment pas partie des charges justifiées par l’usage commercial :
+a) les versements de commissions occultes au sens du droit pénal suisse;
+b) les dépenses qui permettent la commission d’infractions ou qui constituent la contrepartie à la commission
+d’infractions;
+c) les amendes;
+d) les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+3 Si des sanctions au sens de l’alinéa 2, lettres c et d, ont été prononcées par une autorité pénale ou
+administrative étrangère, elles sont déductibles si :
+a) la sanction est contraire à l’ordre public suisse; ou si
+b) le contribuable peut démontrer de manière crédible qu’il a entrepris tout ce qui est raisonnablement exigible
+pour se comporter conformément au droit.
 Art. 13A(14) Déduction supplémentaire des dépenses de recherche et de développement
 1 Sur demande, le département chargé des finances autorise la déduction des dépenses de recherche et de
 développement que le contribuable a engagées en Suisse, directement ou par l’intermédiaire de tiers, à raison
@@ -333,7 +341,11 @@ Art. 13B(14) Limites de la réduction fiscale
 1 La réduction fiscale totale fondée sur les articles 12B, alinéas 1 et 2, et 13A ne doit pas dépasser 9% du
 bénéfice imposable avant compensation des pertes, à l’exclusion du rendement net des participations au sens
 de l’article 21, alinéas 1, 2 et 5, et avant déduction des réductions effectuées.
+Source SILGENEVE PUBLIC, 5
+
+rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 2 Ni les diverses réductions ni la réduction fiscale totale ne doivent entraîner de reports de pertes.
+
 Art. 14(12) Eléments sans influence sur le résultat
 Ne constituent pas un bénéfice imposable :
 a) les apports des membres de sociétés de capitaux et de sociétés coopératives (y compris l’agio et les
@@ -341,10 +353,6 @@ prestations à fonds perdu);
 b) les augmentations de fortune provenant d’une succession, d’un legs ou d’une donation;
 c) le transfert du siège, de l’administration, d’une entreprise ou d’un établissement stable dans un autre
 canton, à condition qu’il n’y ait ni aliénation ni réévaluation comptable.
-Source SILGENEVE PUBLIC, 5
-
-rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
-
 Art. 15(12)
 Art. 16(12) Restructurations
 1 Les réserves latentes d’une personne morale ne sont pas imposées lors de restructurations, notamment lors
@@ -393,19 +401,19 @@ Art. 16B(12) Provisions
 1 Des provisions peuvent être constituées à la charge du compte de résultats pour :
 a) les engagements de l’exercice dont le montant est encore indéterminé;
 b) les risques de pertes sur des actifs circulants, notamment sur les marchandises et les débiteurs;
+Source SILGENEVE PUBLIC, 6
+
+rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 c) les autres risques de pertes imminentes durant l’exercice.
 2 Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
+
 Art. 16C(14) Déclaration des réserves latentes au début de l’assujettissement
 1 Si le contribuable déclare des réserves latentes, au début de l’assujettissement, y compris la plus-value qu’il
 a créée lui-même, ces réserves ne sont pas soumises à l’impôt sur le bénéfice. Ne peuvent pas être déclarées
 les réserves latentes d’une société de capitaux ou d’une société coopérative provenant de la possession de
 10% au moins du capital-actions ou du capital social d’une autre société, ou d’une participation de 10% au
 moins au bénéfice et aux réserves d’une autre société.
-Source SILGENEVE PUBLIC, 6
-
-rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 2 Sont considérés comme le début de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations,
-
 de parties distinctes d’exploitation ou de fonctions de l’étranger à une entreprise ou un établissement stable
 situé en Suisse, la fin d’une exonération prévue à l’article 9, alinéa 1, ainsi que le transfert en Suisse du siège
 ou du lieu de l’administration effective.
@@ -430,12 +438,12 @@ participation si la participation aliénée était égale à 10% au moins du cap
 a détenu cette participation pendant un an au moins.
 3 Lorsque le remploi n’intervient pas pendant le même exercice, une provision correspondant aux réserves
 latentes peut être constituée. Cette provision doit être dissoute et utilisée pour l’amortissement de l’élément
-acquis en remploi ou portée au crédit du compte de résultats, dans un délai raisonnable.(12)
+acquis en remploi ou portée au crédit du compte de résultats, dans un délai raisonnable. (12)
 4 Seuls les biens immobilisés qui servent directement à l’exploitation sont considérés comme nécessaires à
 celle-ci; n’en font pas partie, notamment, les biens qui ne sont utiles à l’entreprise que par leur valeur de
 placement ou leur rendement.(12)
 Art. 18
-Règles particulières pour les associations, fondations et placements collectifs(12)
+Règles particulières pour les associations, fondations et placements collectifs (12)
 1 Les cotisations versées aux associations par leurs membres et les apports à la fortune des fondations ne font
 pas partie du bénéfice imposable.
 2 Les dépenses liées à l’acquisition des recettes imposables des associations peuvent être entièrement
@@ -452,7 +460,11 @@ Déduction des pertes
 1 Les pertes des 7 exercices précédant la période fiscale peuvent être déduites du bénéfice net de cette période,
 à condition qu’elles n’aient pas pu être prises en considération lors du calcul du bénéfice net imposable de ces
 années.
+Source SILGENEVE PUBLIC, 7
+
+rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 2 Les pertes des exercices antérieurs qui n’ont pas encore pu être déduites du bénéfice peuvent également être
+
 défalquées des prestations qui sont destinées à équilibrer un bilan déficitaire dans le cadre d’un assainissement,
 à condition que celles-ci ne constituent pas des apports selon l’article 14, lettre a.
 3 Les alinéas 1 et 2 sont aussi applicables en cas de transfert du siège ou de l’administration effective à l’intérieur
@@ -464,11 +476,7 @@ Calcul de l’impôt
 
 Art. 20(14) Sociétés de capitaux et coopératives
 1 Le taux de l’impôt sur le bénéfice net est fixé à 3,33%.
-Source SILGENEVE PUBLIC, 7
-
-rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 2 Ce taux peut être majoré dans des cas particuliers en lien avec les relations internationales.
-
 Art. 21
 Réduction pour participations ayant une influence déterminante
 1 Lorsqu’une société de capitaux ou une société coopérative possède 10% au moins du capital-actions ou du
@@ -486,7 +494,7 @@ ainsi que le produit de la vente de droits de souscription y relatifs. L’artic
 a) (5)
 b) les recettes qui représentent des charges justifiées par l’usage commercial pour la société de capitaux ou
 la société coopérative qui les verse;
-c) les bénéfices de réévaluation provenant de participations.(5)
+c) les bénéfices de réévaluation provenant de participations. (5)
 4 Le rendement d’une participation n’entre dans le calcul de la réduction que dans la mesure où cette
 participation ne fait pas l’objet d’un amortissement qui est lié à la distribution du bénéfice et porté en diminution
 du bénéfice net imposable.
@@ -497,7 +505,7 @@ société ou si elle avait un droit fondé sur 10% au moins du bénéfice et des
 que la société de capitaux ou la société coopérative l’a détenue pendant un an au moins; si la participation
 tombe au-dessous de 10% à la suite d’une aliénation partielle, la réduction ne peut être accordée sur
 chaque bénéfice d’aliénation ultérieur que si la valeur vénale des droits de participation à la fin de l’année
-fiscale précédant l’aliénation s’élevait à un million de francs au moins. (9)
+fiscale précédant l’aliénation s’élevait à un million de francs au moins.(9)
 6 Les corrections de valeur et les amortissements effectués sur le coût d’investissement des participations qui
 remplissent les conditions prévues à l'alinéa 5, lettre b, sont ajoutés au bénéfice imposable dans la mesure où
 ils ne sont plus justifiés.(9)
@@ -515,7 +523,11 @@ Art. 25(14) Associations, fondations, placements collectifs de capitaux(12) et a
 L’impôt dû par les associations, fondations, placements collectifs de capitaux et autres personnes morales est
 fixé à 5,144%.
 Art. 26
+
 Imputation de l’impôt sur les bénéfices et gains immobiliers
+Source SILGENEVE PUBLIC, 8
+
+rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 Lorsque le bénéfice réalisé lors de l’aliénation d’immeubles est soumis à un impôt annuel entier sur le bénéfice
 net ou le revenu net, l’impôt sur les bénéfices et gains immobiliers perçus en application des articles 80 à 87
 de la loi générale sur les contributions publiques, du 9 novembre 1887, est imputé sur l’impôt annuel ou
@@ -532,15 +544,12 @@ Objet de l’impôt
 Art. 27
 Principe
 L’impôt sur le capital a pour objet le capital propre.
-Source SILGENEVE PUBLIC, 8
-
-rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 Art. 28
 Sociétés de capitaux et coopératives
 1 Le capital propre imposable des sociétés de capitaux et des sociétés coopératives comprend le capital-actions
 et le capital-participation ou le capital social libéré, les réserves issues d’apports de capital au sens de
 l’article 22, alinéas 3 à 7, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, portées au
-bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés. (14)
+bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés.(14)
 2 Est imposable au moins le capital-actions et le capital-participation.
 Art. 29(14)
 Art. 30(1) Capital propre dissimulé
@@ -553,15 +562,15 @@ fin d’une période fiscale correspond à leur fortune nette.
 2 La fortune nette est déterminée conformément aux dispositions applicables aux personnes physiques.
 Art. 32
 Associations, fondations, placements collectifs de capitaux(12) et autres personnes morales
-1 Le capital propre imposable des associations, fondations, placements collectifs de capitaux (12) et autres
+1 Le capital propre imposable des associations, fondations, placements collectifs de capitaux(12) et autres
 personnes morales correspond à leur fortune nette, déterminée conformément aux dispositions applicables aux
 personnes physiques.
-2 La fortune nette des placements collectifs de capitaux (12) correspond à la valeur nette de leurs immeubles en
+2 La fortune nette des placements collectifs de capitaux(12) correspond à la valeur nette de leurs immeubles en
 propriété directe.
 
-Calcul de l’impôt
-
 Section 2
+
+Calcul de l’impôt
 
 Art. 33(14) Sociétés de capitaux et coopératives
 L’impôt sur le capital propre est de 1,8‰.
@@ -571,8 +580,8 @@ de participations visés à l’article 21, aux droits visés à l’article 12A
 du groupe.
 Art. 35(14)
 Art. 36
-Associations, fondations, placements collectifs de capitaux (12) et autres personnes morales
-Le capital propre des associations, fondations, placements collectifs de capitaux(12) et autres personnes morales
+Associations, fondations, placements collectifs de capitaux(12) et autres personnes morales
+Le capital propre des associations, fondations, placements collectifs de capitaux (12) et autres personnes morales
 est divisé en tranches taxées selon le tableau suivant :
 Tranches
 
@@ -581,26 +590,19 @@ Tranches
 150 001
 300 001
 500 001
-750 001
-1 050 001
-1 450 001
-audessus
 
 francs
 à
+à
+à
+à
+à
+
 50 000
-à
 150 000
-à
 300 000
-à
 500 000
-à
 750 000
-à 1 050 000
-à 1 450 000
-à 2 000 000
-de 2 000 000
 
 Taux de la
 tranche
@@ -617,10 +619,6 @@ Impôt total
 1,25
 1,5
 1,75
-2,25
-2,75
-3,25
-4,25
 
 francs
 37,50
@@ -628,9 +626,6 @@ francs
 187,50
 300,00
 437,50
-675,00
-1 100,00
-1 787,50
 
 francs
 37,50
@@ -638,6 +633,33 @@ francs
 325,00
 625,00
 1 062,50
+Source SILGENEVE PUBLIC, 9
+
+rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
+750 001
+1 050 001
+1 450 001
+audessus
+
+à
+à
+à
+de
+
+1 050 000
+1 450 000
+2 000 000
+2 000 000
+
+2,25
+2,75
+3,25
+4,25
+
+675,00
+1 100,00
+1 787,50
+
 1 737,50
 2 837,50
 4 625,00
@@ -648,9 +670,6 @@ bénéfice calculé selon les articles 20, 21 et 25 à hauteur de :
 – 8 500 francs la première année;
 – 25% pour la deuxième année;
 – 50% pour la troisième année;
-Source SILGENEVE PUBLIC, 9
-
-rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 – 75% pour la quatrième année;
 – Puis à 100%.
 L’année de référence correspond à l’année d’entrée en vigueur de la loi 12006 du 19 mai 2019.
@@ -704,7 +723,11 @@ n’est pas réduit.(4)
 le 31 décembre 2003.(4)
 4 La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le
 département peut, dans les 60 jours, déterminer une autre valeur.(6)
+Source SILGENEVE PUBLIC, 10
+
+rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 5 Lorsque l’actionnaire acquiert d’une société immobilière d’actionnaires-locataires, en propriété par étage et
+
 contre cession de ses droits de participation, la part de l’immeuble dont l’usage est lié aux droits cédés, l’impôt
 sur le bénéfice en capital réalisé par la société est réduit de 75% si la société a été fondée avant le 1 er janvier
 1995. En outre, le transfert de l’immeuble à l’actionnaire doit être inscrit au Registre foncier au plus tard le 31
@@ -716,9 +739,6 @@ Art. 43
 Sociétés auxiliaires et de participations financières
 Les sociétés taxées avant le 1er janvier 1995 conformément à l’article 65 (ancienne teneur) de la loi générale
 sur les contributions publiques, du 9 novembre 1887, restent soumises aux règles de détermination du bénéfice
-Source SILGENEVE PUBLIC, 10
-
-rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 net imposable et aux taux d’imposition résultant de cette disposition jusqu’au 31 décembre 2000; elles peuvent
 toutefois y renoncer et demander l’application du nouveau droit.
 Art. 44
@@ -738,7 +758,7 @@ Art. 45A(5) Disposition transitoire relative à l’extension de la réduction p
 bénéfices en capital – harmonisation avec la LIFD
 1 Les bénéfices en capital provenant de participations ainsi que le produit de la vente de droits de souscription
 y relatifs n’entrent pas dans le calcul du rendement net au sens de l’article 21, alinéa 2, si la société de capitaux
-ou la société coopérative détenait les participations concernées avant le 1er janvier 1997 et réalise ces bénéfices
+ou la société coopérative détenait les participations concernées avant le 1 er janvier 1997 et réalise ces bénéfices
 avant le 1er janvier 2007.
 2 Pour les participations détenues avant le 1 er janvier 1997, les valeurs déterminantes pour l’impôt sur le
 bénéfice, au début de l’exercice commercial qui a été clos pendant l’année civile 1997 sont considérées comme
@@ -765,11 +785,16 @@ est fixé par une décision du département chargé des finances.
 3 Les amortissements de réserves latentes, y compris la plus-value créée par le contribuable lui-même, qui ont
 été déclarés à la fin de l’imposition fondée sur les articles 22 et 23 de l’ancien droit sont pris en compte dans le
 calcul de la limitation de la réduction fiscale visée à l’article 13B.
+Source SILGENEVE PUBLIC, 11
+
+rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
+
 Art. 46
 Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 1995.
 
 RSG
+D 3 15
 
 Intitulé
 
@@ -777,24 +802,6 @@ L sur l’imposition des personnes
 morales
 Modifications :
 1. n. : 7/3; n.t. : 30, 45
-D 3 15
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-23.09.1994
-
-01.01.1995
-
-10.11.1995
-
-01.01.1996
-Source SILGENEVE PUBLIC, 11
-
-rsGE D 3 15: Loi sur l’imposition des personnes morales (LIPM)
 2. n.t. : 20, 33
 3. n. : 9/3, (d. : 10/2 >> 10/3) 10/2
 4. n. : 42/5; n.t. : 42/2-3
@@ -824,12 +831,25 @@ a. : 22, 23, 24, 29, 35, 38/3
 15. n. : 21/7
 16. n. : 3/1d; n.t. : 3/1 phr. 1, 3/2b, 13/1f
 17. n. : 18A
+18. n.t. : 13
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+23.09.1994
+
+01.01.1995
+
+10.11.1995
 18.12.1998
 11.06.1999
 03.12.1999
 28.11.2004
 
+01.01.1996
 20.02.1999
 01.01.2000
 01.01.2000
@@ -860,9 +880,11 @@ a. : 22, 23, 24, 29, 35, 38/3
 28.02.2020
 30.10.2020
 30.10.2020
+23.09.2022
 
 01.01.2021
 19.12.2020
 01.01.2021
+01.01.2023
 
 Source SILGENEVE PUBLIC, 12
