@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.210"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86144/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17522"
 format: "pdf-layout"
 ---
@@ -42,15 +42,13 @@ beschliesst:
 
 <sup>4</sup> Sie verkehrt direkt mit denjenigen Stellen, die ihrer Finanzaufsicht unterliegen, insbesondere auch mit dem Regierungsrat, den kantonalen Gerichten sowie mit den Organen des Kantonsrates.
 
-###### § 3 Personal
+###### § 3[^3] Personal
 
-<sup>1</sup> Die Leitung der Finanzkontrolle wird einer in Finanzaufsichtsfragen ausgewiesenen Fachperson übertragen. Der Regierungsrat wählt den Leiter der Finanzkontrolle als Beamten auf eine Amtsdauer von vier Jahren.
+<sup>1</sup> Die Leitung der Finanzkontrolle wird einer in Finanzaufsichtsfragen ausgewiesenen Fachperson übertragen. Der Regierungsrat wählt den Leiter der Finanzkontrolle auf eine Amtsdauer von vier Jahren.
 
-<sup>2</sup> Der Regierungsrat kann das Arbeitsverhältnis des Leiters der Finanzkontrolle vor Ablauf der Amtsdauer auflösen, wenn wichtige Gründe vorliegen.
+<sup>2</sup> Die Wahl, Wiederwahl und Nichtwiederwahl sowie die vorzeitige Auflösung bedürfen der Bestätigung durch die Staatswirtschaftskommission.
 
-<sup>3</sup> Die Wahl und die Wiederwahl sowie die vorzeitige Auflösung bedürfen der Bestätigung durch die Staatswirtschaftskommission.
-
-<sup>4</sup> Anstellungsbehörde für alle anderen Mitarbeitenden der Finanzkontrolle ist der Leiter der Finanzkontrolle.
+<sup>3</sup> Anstellungsbehörde für alle anderen Mitarbeitenden der Finanzkontrolle ist der Leiter der Finanzkontrolle.
 
 ###### § 4 Finanzen
 
@@ -153,27 +151,28 @@ beschliesst:
 
 ###### § 14 Änderungen bisherigen Rechts
 
-- 1. Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986[^3] wird wie folgt geändert:
+- 1. Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986[^4] wird wie folgt geändert:
 
 § 1 Abs. 1 Diese Verordnung regelt die Haushaltführung, insbesondere die Finanzplanung, den Voranschlag, die Jahresrechnung und die Kreditarten.
 
-Gliederungstitel VI. Finanzkontrolle und §§ 32–37 werden aufgehoben.
+Gliederungstitel VI. Finanzkontrolle und §§ 32 bis 37 werden aufgehoben.
 
-- 2. Die Verordnung über die wirkungsorientierte Verwaltungsführung vom 17. März 1999[^4] wird wie folgt geändert:
+- 2. Die Verordnung über die wirkungsorientierte Verwaltungsführung vom 17. März 1999[^5] wird wie folgt geändert:
 
 § 13 Abs. 2 und 3 werden aufgehoben, bisheriger Abs. 4 wird zu Abs. 2.
 
-###### § 15[^5] Referendum, Publikation, Inkrafttreten
+###### § 15[^6] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^7]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-34 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-34 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Mai 2022 (PG, GS 26-79a).
 [^2]: SRSZ 100.100.
-[^3]: GS 17-599; SRSZ 144.110.
-[^4]: GS 19-384; SRSZ 143.210.
-[^5]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^6]: 1. Juli 2012 (Abl 2012 1539); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: Abs. 1 bis 3 in der Fassung vom, Abs. 4 aufgehoben am 25. Mai 2022, bisheriger Abs. 4 wird zu Abs. 3.
+[^4]: GS 17-599; SRSZ 144.110.
+[^5]: GS 19-384; SRSZ 143.210.
+[^6]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^7]: 1. Juli 2012 (Abl 2012 1539); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Mai 2022 am 1. Januar 2023 (Abl 2022 3081) in Kraft getreten.
