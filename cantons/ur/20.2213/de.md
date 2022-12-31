@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2213"
 title: "REGLEMENT über die Prämienverbilligung für die Krankenpflege-Grundversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193471/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/241240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18173"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Prämienverbilligung für die Krankenpflege-Grundversicherung
 (Prämienverbilligungsreglement; PVR)
-(vom 3. Dezember 20131; Stand am 1. Januar 2021)
+(vom 3. Dezember 20131; Stand am 1. Januar 2023)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)2 und Artikel 11 der Verordnung vom 15. November 1995
@@ -48,6 +48,7 @@ Amt für Gesundheit
 Das Amt für Gesundheit vollzieht die Vorschriften über die Prämienverbilligung für die Krankenpflege-Grundversicherung, soweit der Kanton hierfür
 zuständig ist und dieses Reglement die Aufgabe nicht einer anderen
 Behörde überträgt.
+
 AB vom 20. Dezember 2013
 SR 832.10
 3
@@ -198,11 +199,14 @@ c) abzüglich: Liegenschaftsunterhalt, Schuldzinsen, Berufskosten, berufsorienti
 Rentenleistungen, Krankheits- und Unfallkosten, behinde-rungsbedingte
 Kosten. Der Liegenschaftsunterhalt und die Schuldzinsen dürfen
 zusammen das Total der Einkünfte aus Liegenschaften nicht übersteigen.9
-3 Grundlage bildet die vorletzte rechtskräftige Steuerveranlagung im Sinne
+3 Grundlage bildet die letzte rechtskräftige, maximal drei Jahre zurücklie-
 
-der kantonalen Steuergesetzgebung.10 Ausnahmsweise gilt die letzte Steuerperiode, wenn die versicherte Person das innerhalb des Anspruch begründenden Jahres beantragt und sich die massgebenden Nettoeinkünfte um
-mindestens 25 Prozent verändert haben. Für Neuzuzüger oder neu in die
-Steuerpflicht Eintretende ist die Steuerperiode des Zuzugs- oder Eintrittsjahres massgebend.
+gende Steuerveranlagung im Sinne der kantonalen Steuergesetzgebung.
+Wesentliche Änderungen der wirtschaftlichen Verhältnisse zwischen der
+verwendeten Steuerveranlagung und dem 31. Dezember vor dem
+Anspruchsjahr werden auf Antrag berücksichtigt. Als wesentlich gelten
+Änderungen der massgebenden Nettoeinkünfte um mindestens 25 Prozent.
+
 Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
 (AB vom 8. Januar 2021).
 8
@@ -211,14 +215,12 @@ Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 20
 9
 Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 7. Dezember 2018).
-10
-Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 7. Dezember 2018).
 7
 
 4
 
 20.2213
+Für Neuzuziehende oder neu in die Steuerpflicht Eintretende ist die Steuerperiode des Zuzugs- oder Eintrittsjahrs massgebend.10
 4 Bei Personen, die der Quellensteuer unterliegen, ergibt sich das PV-
 
 Einkommen aus der Anrechnung von 75 Prozent des der Quellensteuer zu
@@ -230,8 +232,8 @@ Sonderfälle
 1 Liegen genügend zuverlässige Grundlagen vor, kann das Amt für Gesund-
 
 heit die Prämienverbilligung auch ohne rechtskräftige Steuerveranlagung
-definitiv festlegen. Andernfalls kann es das Verfahren sistieren, bis die
-rechtskräftige Steuerveranlagung vorliegt.
+definitiv festlegen. Andernfalls kann es das Verfahren sistieren, bis eine
+rechtskräftige Steuerveranlagung vorliegt.11
 
 2 Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen Leis-
 
@@ -267,6 +269,16 @@ Personen, die der Quellensteuer unterliegen, haben das ausgefüllte
 Antragsformular zusammen mit den erforderlichen Unterlagen bis zum
 30. April des Anspruchsjahrs beim Amt für Gesundheit einzureichen.
 
+Fassung gemäss RRB vom 29. November 2022, in Kraft gesetzt auf den 1. Januar 2023
+(AB vom 16. Dezember 2022).
+11
+Fassung gemäss RRB vom 29. November 2022, in Kraft gesetzt auf den 1. Januar 2023
+(AB vom 16. Dezember 2022).
+10
+
+5
+
+20.2213
 2 Für Personen mit einer Kurzaufenthaltsbewilligung gilt ein Eingabetermin
 
 bis zum 30. Juni des Anspruchsjahrs. Sie haben zudem eine Kopie der
@@ -276,9 +288,6 @@ Aufenthaltsbewilligung beizulegen.
 
 dienste der Einwohnergemeinden die Antragsformulare bis spätestens
 31. Dezember des Anspruchsjahrs beim Amt für Gesundheit einzureichen.
-5
-
-20.2213
 Artikel 16
 
 Prüfung des Antrags
@@ -327,7 +336,9 @@ Grundsatz
 1 Ist der Entscheid des Amts für Gesundheit rechtskräftig, veranlasst dieses
 
 die Auszahlung der Prämienverbilligung.
+6
 
+20.2213
 2 Die Auszahlung erfolgt an die Krankenversicherer.
 3 Muss die Prämienverbilligung an verschiedene Versicherer ausbezahlt
 
@@ -335,9 +346,6 @@ werden, wird die Prämienverbilligung im Verhältnis der für die Berechnung
 anrechenbaren Richtprämien auf die Versicherer aufgeteilt. Der garantierte
 Mindestanspruch für Kinder und junge Erwachsene in Ausbildung ist immer
 an den Versicherer auszuzahlen, bei dem diese versichert sind.
-6
-
-20.2213
 4 Die monatliche Prämienverbilligung ist je berechtigte Person auf fünf
 
 Rappen zu runden.
@@ -368,7 +376,7 @@ sich nach dem Bundesrecht.
 
 15. Februar den gesamten Versichertenbestand per 1. Januar. Die Meldung
 hat die Personendaten gemäss Artikel 105g der Verordnung über die
-Krankenversicherung11 zu enthalten. Die Daten dürfen nur zur Anspruchsprüfung und zur Auszahlung der Prämienverbilligung verwendet werden.
+Krankenversicherung12 zu enthalten. Die Daten dürfen nur zur Anspruchsprüfung und zur Auszahlung der Prämienverbilligung verwendet werden.
 3 Zum Zweck des Datenabgleichs können die Versicherer beim Amt für
 
 Gesundheit jährlich alle erlassenen Prämienverbilligungsentscheide (Verfügungsbestand) per 31. Dezember einfordern.
@@ -376,9 +384,17 @@ Gesundheit jährlich alle erlassenen Prämienverbilligungsentscheide (Verfügung
 
 Auskunft zu geben, ob eine bestimmte Person obligatorisch gemäss
 Bundesgesetz über die Krankenversicherung versichert war oder ist.
+
+12
+
+SR 832.102
+
+7
+
+20.2213
 5 Die Versicherer erstellen die Jahresrechnung gemäss Artikel 106c
 
-Absatz 3 der Verordnung über die Krankenversicherung 12 jeweils bis zum
+Absatz 3 der Verordnung über die Krankenversicherung 13 jeweils bis zum
 31. März des darauffolgenden Jahres.
 Artikel 21
 
@@ -387,26 +403,18 @@ Datenaustausch innerhalb des Kantons
 1 Die gewährte Prämienverbilligung sowie die Daten, die zu deren Berech-
 
 nung erforderlich sind, werden dem Amt für Steuern bekannt gegeben.
-11
-12
 
-SR 832.102
-SR 832.102
-
-7
-
-20.2213
 2 Das Amt für Gesundheit stellt der Sozialversicherungsstelle Uri diejenigen
 
-Daten zur Verfügung, die für den Vollzug des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 13
-notwendig sind.14
+Daten zur Verfügung, die für den Vollzug des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 14
+notwendig sind.15
 3 Die Sozialversicherungsstelle Uri meldet dem Amt für Gesundheit in der
 
 ersten Arbeitswoche des Kalenderjahrs alle Personen, die Ergänzungsleistungen zur AHV/IV beziehen mit dem entsprechenden Betrag für die obligatorische Krankenpflegeversicherung. Jeweils am ersten Arbeitstag eines
 Monats meldet die Sozialversicherungsstelle Uri alle Zu- und Abgänge
 sowie weitere Mutationen des vergangenen Monats. Die Meldungen haben
 die Personendaten der versicherten Personen gemäss Artikel 105g der
-Verordnung über die Krankenversicherung15 zu enthalten.16
+Verordnung über die Krankenversicherung16 zu enthalten.17
 7. Abschnitt:
 
 Weitere Bestimmungen
@@ -427,6 +435,23 @@ spätestens aber mit dem Ablauf von fünf Jahren nach Auszahlung der Leistung.
 
 verursacht, für welche eine längere strafrechtliche Verjährungsfrist gilt, so ist
 diese Frist massgebend.
+
+SR 832.102
+SR 831.30
+15
+Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 8. Januar 2021).
+16
+SR 832.102
+17
+Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 8. Januar 2021).
+13
+14
+
+8
+
+20.2213
 4 Wird die Krankenversicherung infolge Militär- oder Zivildienst sistiert, so
 
 besteht für diese Zeit kein Anspruch auf Prämienverbilligung. Allfällig bereits
@@ -439,27 +464,13 @@ Rechtspflege
 
 bei der Gesundheits-, Sozial- und Umweltdirektion angefochten werden.
 
-SR 831.30
-Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
-(AB vom 8. Januar 2021).
-15
-SR 832.102
-16
-Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
-(AB vom 8. Januar 2021).
-13
-14
-
-8
-
-20.2213
 2 Der Entscheid der Gesundheits-, Sozial- und Umweltdirektion unterliegt
 
 der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
 3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungs-
 
-rechtspflege17.
+rechtspflege18.
 8. Abschnitt:
 
 Schlussbestimmungen
@@ -469,18 +480,19 @@ Artikel 24
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 26. September 2006 über die Prämienverbilligung für
-die Krankenpflege-Grundversicherung18 wird aufgehoben.
+die Krankenpflege-Grundversicherung19 wird aufgehoben.
 Artikel 25
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2014 in Kraft.
+
 Im Namen des Regierungsrats
 Der Landammann: Josef Dittli
 Der Kanzleidirektor: Roman Balli
 
-17
 18
+19
 
 RB 2.2345
 RB 20.2213
