@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 3 18.01"
 title: "Règlement relatif à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218393/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31810"
 format: "pdf"
 ---
 
-rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des ...
+rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des personnes ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 1er janvier 2023
 
 Règlement relatif à la perception
 et aux garanties des impôts des
@@ -26,7 +26,7 @@ D 3 18.01
 du 1er décembre 2008
 (Entrée en vigueur : 1er janvier 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I
@@ -73,15 +73,14 @@ En cas de recalcul des acomptes, conformément à l'article 10 de la loi relativ
 des impôts des personnes physiques et des personnes morales, du 26 juin 2008, la différence est répartie sur
 les dix acomptes de façon égale.
 Art. 4
-
 Fixation des acomptes pour le nouveau contribuable
+1 Dès que les conditions à son assujettissement sont remplies, le nouveau contribuable fournit au département,
+en remplissant la formule officielle, les éléments lui permettant de calculer les acomptes.
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des ...
-1 Dès que les conditions à son assujettissement sont remplies, le nouveau contribuable fournit au département,
-
-en remplissant la formule officielle, les éléments lui permettant de calculer les acomptes.
+rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des personnes ...
 2 A défaut d'éléments suffisants communiqués par le nouveau contribuable pour le calcul des acomptes, le
+
 département peut procéder d'office à une estimation du montant de ceux-ci en évaluant l'impôt probable.
 Art. 5
 Modification des acomptes
@@ -109,9 +108,9 @@ A des époux vivant en ménage commun
 commun.
 A des époux séparés ou divorcés
 4 En cas de divorce ou de séparation durable, les acomptes qui ont été perçus auprès d'époux vivant en ménage
-commun sont crédités par moitié au compte de chaque époux ou ex-époux. Les époux ou ex-époux peuvent
-toutefois présenter au département, dans le délai fixé par celui-ci, une convention signée par chacun d'eux
-prévoyant une clé de répartition différente.
+commun sont crédités selon la part respective de chacun des époux dans le montant de l'impôt global,
+conformément aux critères qui s'appliquent à la responsabilité pour le paiement de l'impôt. Les époux ou exépoux peuvent toutefois présenter au département, dans le délai fixé par celui-ci, une convention signée par
+chacun d'eux prévoyant une clé de répartition différente.(2)
 5 Les acomptes qui ne concernent qu'un ex-époux ne peuvent être restitués qu'à cet ex-époux.
 En cas de transfert du domicile en Suisse
 6 En cas de transfert du domicile au regard du droit fiscal à l'intérieur de la Suisse, en cours de période fiscale,
@@ -142,11 +141,12 @@ personnes morales, du 26 juin 2008, en ce qui concerne le montant qui a servi de
 intermédiaire.
 3 Le choix de l'escompte n'exclut pas des versements volontaires qui peuvent porter intérêts rémunératoires, à
 compter de la date ou du jour mentionnés à l'article 11, alinéa 1, du présent règlement, dans les limites de
-Source SILGENEVE PUBLIC, 2
-
-rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des ...
 l'article 8, alinéa 3, de la loi relative à la perception et aux garanties des impôts des personnes physiques et
 des personnes morales, du 26 juin 2008.
+Source SILGENEVE PUBLIC, 2
+
+rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des personnes ...
+
 Art. 10
 
 Restitution ou imputation de montants ayant fait l'objet d'un escompte
@@ -161,9 +161,9 @@ A des époux vivant en ménage commun
 3 Les montants à restituer peuvent être remboursés à l'un ou l'autre des époux vivant en ménage commun.
 A des époux séparés ou divorcés
 4 En cas de divorce ou de séparation durable, les montants qui ont été perçus auprès d'époux vivant en ménage
-commun sont crédités par moitié au compte de chaque époux ou ex-époux. Les époux ou ex-époux peuvent
-toutefois présenter au département, dans le délai fixé par celui-ci, une convention signée par chacun d'eux
-prévoyant une clé de répartition différente.
+commun sont crédités selon la part respective de chacun des époux dans le montant de l'impôt global,
+conformément aux critères qui s'appliquent à la responsabilité pour le paiement de l'impôt. Les époux ou exépoux peuvent toutefois présenter au département, dans le délai fixé par celui-ci, une convention signée par
+chacun d'eux prévoyant une clé de répartition différente.(2)
 5 Les montants qui ne concernent qu'un ex-époux ne peuvent être remboursés qu'à cet ex-époux.
 En cas de transfert du domicile en Suisse
 6 En cas de transfert du domicile au regard du droit fiscal à l'intérieur de la Suisse, en cours de période fiscale,
@@ -212,8 +212,7 @@ Chapitre II
 Dispositions générales relatives à la perception
 Source SILGENEVE PUBLIC, 3
 
-rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des ...
-
+rsGE D 3 18.01: Règlement relatif à la perception et aux garanties des impôts des personnes ...
 Art. 16
 Imputation des paiements
 1 Le contribuable déclare, lors du paiement, quelle dette il entend acquitter en utilisant les BVR qui lui sont remis
@@ -273,8 +272,9 @@ D 3 18.01 R relatif à la perception et aux
 garanties des impôts des
 personnes physiques et des
 personnes morales
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+2. n.t. : 7/4, 10/4
 
 Date
 d'adoption
@@ -287,7 +287,9 @@ vigueur
 01.01.2009
 
 04.09.2018
+04.05.2022
 
 04.09.2018
+01.01.2023
 
 Source SILGENEVE PUBLIC, 4
