@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/6642/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/8653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gemeindesteuern
 
 (GStG)
 
-vom 10.05.1963 (Fassung in Kraft getreten am 01.01.2021)
+vom 10.05.1963 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>3</sup> Es gibt ordentliche und besondere Steuern.
 
-<sup>4</sup> Die allgemeinen Vorschriften des Gesetzes über die direkten Kantonssteuern sind sinngemäss anwendbar; vorbehalten bleiben die Bussenverfügungen und die besonderen Bestimmungen dieses Gesetzes.
+<sup>4</sup> Die allgemeinen Vorschriften des Gesetzes über die direkten Kantonssteuern[^1] sind sinngemäss anwendbar; vorbehalten bleiben die Bussenverfügungen und die besonderen Bestimmungen dieses Gesetzes.
 
 ###### Art. 2 Steuerbefreiung
 
@@ -132,7 +132,7 @@ beschliesst:
 
 ###### Art. 15 Erbschafts- und Schenkungssteuer
 
-<sup>1</sup> Die Gemeinden können auf der Erbschafts- und Schenkungssteuer für unentgeltliche Zuwendungen unter Lebenden oder von Todes wegen eine Zusatzabgabe erheben bis zur Höhe des Satzes nach dem Gesetz über die Erbschafts- und Schenkungssteuer.
+<sup>1</sup> Die Gemeinden können auf der Erbschafts- und Schenkungssteuer für unentgeltliche Zuwendungen unter Lebenden oder von Todes wegen eine Zusatzabgabe erheben bis zur Höhe des Satzes nach dem Gesetz über die Erbschafts- und Schenkungssteuer[^2].
 
 <sup>2</sup> Eine Zuweisung als Stiftungsgründungskapital wird einer unentgeltlichen Zuwendung gleichgesetzt.
 
@@ -142,7 +142,7 @@ beschliesst:
 
 ###### Art. 16 Handänderungsgebühren
 
-<sup>1</sup> Die Gemeinden können Zusatzabgaben auf den Handänderungssteuern für Übertragungen von in ihrem Gebiet gelegenen Grundstücken erheben, und zwar bis zur Höhe des Satzes, der im Gesetz über die Handänderungs- und Grundpfandrechtssteuern festgesetzt ist.
+<sup>1</sup> Die Gemeinden können Zusatzabgaben auf den Handänderungssteuern für Übertragungen von in ihrem Gebiet gelegenen Grundstücken erheben, und zwar bis zur Höhe des Satzes, der im Gesetz über die Handänderungs- und Grundpfandrechtssteuern[^3] festgesetzt ist.
 
 ###### Art. 17 …
 
@@ -154,11 +154,7 @@ beschliesst:
 
 ###### Art. 20 …
 
-###### Art. 21 Feuerwehrpflichtersatz
-
-<sup>1</sup> Die Gemeinden können eine jährliche Feuerwehrpflichtersatzabgabe nach Massgabe der Bestimmungen des Gesetzes über die Feuerpolizei erheben.
-
-<sup>2</sup> Diese Abgabe kann so lange erhoben werden, als die Feuerwehrpflicht besteht.
+###### Art. 21 …
 
 ###### Art. 22 …
 
@@ -176,11 +172,11 @@ beschliesst:
 
 ###### Art. 24 Gemeindereglemente
 
-<sup>1</sup> Die in Artikel 23 vorgesehenen Steuern und Taxen bilden Gegenstand eines Gemeindereglements, das der für die Gemeinden zuständigen Direktion[^1] zur Genehmigung unterbreitet werden muss.
+<sup>1</sup> Die in Artikel 23 vorgesehenen Steuern und Taxen bilden Gegenstand eines Gemeindereglements, das der für die Gemeinden zuständigen Direktion[^4] zur Genehmigung unterbreitet werden muss.
 
 ###### Art. 25 Zeitweilige Abgaben
 
-<sup>1</sup> Zur Deckung der Kosten von Arbeiten für Verkehrswege, Gewässerverbauungen, Sanierungen, Wasserversorgungen können die Gemeinden eine zeitweilige Abgabe erheben.
+<sup>1</sup> Zur Deckung der Kosten von Arbeiten für Gewässerverbauungen, Sanierungen, Wasserversorgungen und von Bau und Erneuerung von Mobilitätsinfrastrukturen können die Gemeinden eine zeitweilige Abgabe erheben.
 
 <sup>2</sup> Diese Abgabe trifft die Grundeigentümer im Verhältnis zu dem von jedem einzelnen aus den ausgeführten Arbeiten erzielten Nutzen.
 
@@ -234,7 +230,7 @@ beschliesst:
 
 ###### Art. 41 Einschätzung und Bezug
 
-<sup>1</sup> Die Gemeinden können die Einschätzung für ihre besonderen Steuern selbst vornehmen . Die Gemeinden bestimmen den Steuerwert von Liegenschaften, die in Anwendung des Gesetzes über die Kantonssteuern von den Steuern befreit, jedoch aufgrund des vorliegenden Gesetzes der Steuerpflicht unterstellt sind.
+<sup>1</sup> Die Gemeinden können die Einschätzung für ihre besonderen Steuern selbst vornehmen . Die Gemeinden bestimmen den Steuerwert von Liegenschaften, die in Anwendung des Gesetzes über die Kantonssteuern[^5] von den Steuern befreit, jedoch aufgrund des vorliegenden Gesetzes der Steuerpflicht unterstellt sind.
 
 <sup>2</sup> Sie erstellen alljährlich das Bezugsrodel und stellen den Steuerpflichtigen die Steuerrechnung zu.
 
@@ -250,7 +246,7 @@ beschliesst:
 
 <sup>2</sup> Der Einspracheentscheid ist durch Beschwerde an das Kantonsgericht anfechtbar.
 
-<sup>3</sup> Das Verfahren bestimmt sich durch die sinngemässe Anwendung der Rechtsmittelbestimmungen des Gesetzes über die Kantonssteuern und im übrigen nach dem Gesetz über die Verwaltungsrechtspflege.
+<sup>3</sup> Das Verfahren bestimmt sich durch die sinngemässe Anwendung der Rechtsmittelbestimmungen des Gesetzes über die Kantonssteuern[^6] und im übrigen nach dem Gesetz über die Verwaltungsrechtspflege[^7].
 
 <sup>4</sup> Entscheide über Einregistrierungsgebühren sind nach dem Gesetz betreffend die Einregistrierungsgebühren anfechtbar.
 
@@ -300,7 +296,7 @@ beschliesst:
 
 ###### Art. 49
 
-<sup>1</sup> Der Staatsrat ist mit der Veröffentlichung und der Promulgierung dieses Gesetzes beauftragt.[^2]
+<sup>1</sup> Der Staatsrat ist mit der Veröffentlichung und der Promulgierung dieses Gesetzes beauftragt.[^8]
 
 <sup>2</sup> Das Gesetz kann rückwirkend in Kraft gesetzt werden.
 
@@ -446,6 +442,8 @@ BL/AGS 1963 f 46 / d 46
 | 22.03.2018 | Art. 41 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
 | 22.03.2018 | Art. 43 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
 | 17.09.2020 | Art. 23 Abs. 1, b) | geändert | 01.01.2021 | 2020_120 |
+| 26.03.2021 | Art. 21 | aufgehoben | 01.01.2023 | 2021_044 |
+| 05.11.2021 | Art. 25 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -509,6 +507,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 18 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 19 | aufgehoben | 07.07.1972 | 01.01.1973 | BL/AGS 1972 f 160 / d 161 |
 | Art. 20 | aufgehoben | 07.07.1972 | 01.01.1973 | BL/AGS 1972 f 160 / d 161 |
+| Art. 21 | aufgehoben | 26.03.2021 | 01.01.2023 | 2021_044 |
 | Art. 22 | aufgehoben | 14.12.1967 | 01.01.1968 | BL/AGS 1967 f 114 / d 117 |
 | Art. 23 | geändert | 25.09.1997 | 01.01.1999 | BL/AGS 1997 f 450 / d 457 |
 | Art. 23 Abs. 1, b) | geändert | 17.09.2020 | 01.01.2021 | 2020_120 |
@@ -517,6 +516,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 24 | geändert | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 08.10.2008 | 01.01.2009 | 2008_115 |
+| Art. 25 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 27 | aufgehoben | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 27 | geändert | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
 | Art. 28 | aufgehoben | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
@@ -584,5 +584,11 @@ BL/AGS 1963 f 46 / d 46
 | Art. 47b | eingefügt | 17.10.2001 | 01.01.2001 | BL/AGS 2001 f 505 / d 513 |
 | Art. 49 | eingefügt | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 
-[^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^2]: Datum des Inkrafttretens: 1. Januar 1964; ausgenommen sind die Artikel 1 bis 11 und 34 bis 37, die am 1. Januar 1963 in Kraft getreten sind (StRB 26.7.1963). Für den Artikel 4 Abs. 3, Datum auf den 1.1.1964 verschoben (StRB 18.10.1963).
+[^1]: SGF 631.1
+[^2]: SGF 635.2.1
+[^3]: SGF 635.1.1
+[^4]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^5]: SGF 631.1
+[^6]: SGF 631.1
+[^7]: SGF 150.1
+[^8]: Datum des Inkrafttretens: 1. Januar 1964; ausgenommen sind die Artikel 1 bis 11 und 34 bis 37, die am 1. Januar 1963 in Kraft getreten sind (StRB 26.7.1963). Für den Artikel 4 Abs. 3, Datum auf den 1.1.1964 verschoben (StRB 18.10.1963).
