@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/1/versions/2324/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/1/versions/2325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7476"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV G/1/1
 
 Gesetz über den Natur- und Heimatschutz
 
-Vom 02.05.1971 (Stand 01.07.2022)
+Vom 02.05.1971 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
@@ -119,7 +119,7 @@ Vom 02.05.1971 (Stand 01.07.2022)
 
 <sup>2</sup> Zu Unrecht bezogene Beiträge müssen zurückgefordert werden. Ebenso können Beiträge ganz oder teilweise zurückgefordert werden für Objekte, die dem Zweck der Subvention entfremdet werden oder deren Schutzwürdigkeit dahingefallen ist.
 
-<sup>3</sup> Die nach dem Finanzhaushaltgesetz[^3] zuständige Behörde entscheidet über Beitragsgewährungen im Einzelfall; über Beitragsrückforderungen entscheidet die zuständige kantonale Verwaltungsbehörde. \*
+<sup>3</sup> Das zuständige Departement entscheidet über Beitragsgewährungen im Einzelfall bis 25 000 Franken, über höhere Beiträge beschliesst der Regierungsrat; über Beitragsrückforderungen entscheidet die zuständige kantonale Verwaltungsbehörde. \*
 
 <sup>4</sup> Der Landrat erlässt in der Verordnung die für die Festsetzung der Beiträge notwendigen Bestimmungen.
 
@@ -137,7 +137,9 @@ Vom 02.05.1971 (Stand 01.07.2022)
 
 ###### Art. 17 \* Beiträge an Vereinigungen für Natur- und Heimatschutz
 
-<sup>1</sup> Die nach dem Finanzhaushaltsgesetz zuständige Behörde kann den Vereinigungen von kantonaler Bedeutung, die sich vorwiegend dem Natur- und Heimatschutz widmen, an die Kosten ihrer im öffentlichen Interesse liegenden Tätigkeit Beiträge gewähren.
+<sup>1</sup> Der Regierungsrat kann den Vereinigungen von kantonaler Bedeutung, die sich vorwiegend dem Natur- und Heimatschutz widmen, an die Kosten ihrer im öffentlichen Interesse liegenden Tätigkeit Beiträge gewähren. Vorbehalten bleibt Absatz 2. \*
+
+<sup>2</sup> Über Beiträge gemäss Absatz 1 bis 25 000 Franken entscheidet das zuständige Departement. \*
 
 ###### Art. 18 \* Verwaltung bzw. Beaufsichtigung geschützter Objekte
 
@@ -163,7 +165,7 @@ Vom 02.05.1971 (Stand 01.07.2022)
 
 ###### Art. 22 \* Wiederherstellung; Vollstreckung
 
-<sup>1</sup> Die zuständigen Behörden können, unabhängig von der Bestrafung, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^4] insbesondere die Einstellung widerrechtlich begonnener Arbeiten verfügen, die Wiederherstellung des rechtmässigen Zustandes verlangen oder diese auf Kosten des Verursachers vornehmen lassen oder Schadenersatz bei nicht möglicher Wiederherstellung verlangen. Überdies kann der Einzug der widerrechtlich in Besitz genommenen Tiere, Pflanzen und Gegenstände angeordnet werden.
+<sup>1</sup> Die zuständigen Behörden können, unabhängig von der Bestrafung, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^3] insbesondere die Einstellung widerrechtlich begonnener Arbeiten verfügen, die Wiederherstellung des rechtmässigen Zustandes verlangen oder diese auf Kosten des Verursachers vornehmen lassen oder Schadenersatz bei nicht möglicher Wiederherstellung verlangen. Überdies kann der Einzug der widerrechtlich in Besitz genommenen Tiere, Pflanzen und Gegenstände angeordnet werden.
 
 # 4. Schlussbestimmungen
 
@@ -171,7 +173,7 @@ Vom 02.05.1971 (Stand 01.07.2022)
 
 ###### Art. 24 \* Verfahrenskoordination
 
-<sup>1</sup> Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung[^5].
+<sup>1</sup> Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung[^4].
 
 ###### Art. 25 \* Rechtsschutz
 
@@ -237,6 +239,9 @@ N 35 2504
 | 04.05.2014 | 01.09.2014 | Art. 25a | aufgehoben | SBE 2014 38 |
 | 04.05.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, a. | geändert | SBE 2014 39 |
+| 01.05.2022 | 01.01.2023 | Art. 15 Abs. 3 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.01.2023 | Art. 17 Abs. 1 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.01.2023 | Art. 17 Abs. 2 | eingefügt | SBE 2022 30 |
 | 01.05.2022 | 01.07.2022 | Art. 1 | Sachüberschrift geänd. | SBE 2022 32 |
 | 01.05.2022 | 01.07.2022 | Art. 1 Abs. 1 | geändert | SBE 2022 32 |
 | 01.05.2022 | 01.07.2022 | Art. 8a | eingefügt | SBE 2022 32 |
@@ -257,12 +262,15 @@ N 35 2504
 | Art. 13 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
 | Art. 14 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
 | Art. 15 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
+| Art. 15 Abs. 3 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 30 |
 | Art. 16 Abs. 1, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 16 Abs. 1, c. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 323 |
 | Art. 16 Abs. 1, d. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 323 |
 | Art. 16 Abs. 1, e. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 323 |
 | Art. 16 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
 | Art. 17 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 42 |
+| Art. 17 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 30 |
+| Art. 17 Abs. 2 | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 30 |
 | Art. 18 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 42 |
 | Art. 19 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
 | Art. 22 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 42 |
@@ -275,6 +283,5 @@ N 35 2504
 
 [^1]: GS IV G/1/2
 [^2]: Bestimmungen über den Arten- und Biotopschutz (GS IV G/3)
-[^3]: GS VI A/1/2
-[^4]: GS III G/1
-[^5]: GS VII B
+[^3]: GS III G/1
+[^4]: GS VII B
