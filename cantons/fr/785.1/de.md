@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/7208/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/7594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4954"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt
 
 (AGBSG)
 
-vom 07.02.1991 (Fassung in Kraft getreten am 01.01.2022)
+vom 07.02.1991 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -68,7 +68,7 @@ beschliesst:
 <sup>1</sup> Das Amt für Umwelt hat folgende Befugnisse:
 
 - a) Es sorgt dafür, dass die öffentlichen Gewässer schiffbar bleiben (Art. 5 Abs. 1 BSG).
-- b) Es lässt die erforderlichen Signale, einschliesslich der Sturmwarnsignale, anbringen und unterhält sie (Art. 5 Abs. 1 BSG, Art. 36 Abs. 2 BSV).
+- b) …
 - c) Es erteilt die Bewilligungen für den Betrieb von Hafen-, Umschlags- und Landungsanlagen (Art. 8 Abs. 1 BSG).
 
 ###### Art. 5 Amt für Strassenverkehr und Schifffahrt
@@ -198,6 +198,7 @@ BL/AGS 1991 f 57 / d 57
 | 31.05.2010 | Art. 16 | geändert | 01.01.2011 | 2010_066 |
 | 12.09.2016 | Art. 4 | geändert | 01.05.2016 | 2016_111 |
 | 06.10.2021 | Art. 15 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 05.11.2021 | Art. 4 Abs. 1, b) | aufgehoben | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -207,6 +208,7 @@ BL/AGS 1991 f 57 / d 57
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 4 Abs. 1, b) | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 14 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
