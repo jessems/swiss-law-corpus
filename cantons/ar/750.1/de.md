@@ -3,1407 +3,633 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/191409/de"
+version: "2023-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/750.1/versions/1443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
-format: "pdf"
+format: "lexwork"
 ---
 
 750.1
 
 Energiegesetz
+
 (kEnG)
-vom 24. September 2001 (Stand 1. November 2019)
+
+vom 24.09.2001 (Stand 01.01.2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
-gestützt auf das eidgenössische Energiegesetz vom 26. Juni 1998 1) sowie
-Art. 34 der Verfassung des Kantons Appenzell A.Rh.2) vom 30. April 1995,
+
+gestützt auf das eidgenössische Energiegesetz vom 26. Juni 1998[^1] sowie Art. 34 der Verfassung des Kantons Appenzell A.Rh.[^2] vom 30. April 1995,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# (1.) I. Allgemeine Bestimmungen
 
-(1.)
+###### Art. 1 Zweck und Gegenstand \*
 
-Zweck und Geltungsbereich
+<sup>1</sup> Dieses Gesetz soll dazu beitragen, eine sichere und umweltschonende Energieversorgung langfristig zu gewährleisten und eine sparsame, rationelle und nachhaltige Energienutzung zu fördern. \*
 
-1
+<sup>2</sup> Es ordnet die kantonale Energiepolitik und schafft die erforderlichen Grundlagen für die Umsetzung der Energie- und Klimaziele des Bundes. \*
 
-Dieses Gesetz ordnet die kantonale Energiepolitik und dient dem Vollzug
-der übergeordneten Energiegesetzgebung.
-2
+<sup>3</sup> Es dient dem Vollzug des übergeordneten Energierechts. \*
 
-Es soll zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen.
-Art. 2
-1
+###### Art. 2 Grundsätze und Ziele
 
-Grundsätze und Ziele
+<sup>1</sup> Jede Energie ist sparsam, rationell und nachhaltig zu verwenden. Der Energieverbrauch ist nach dem jeweiligen Stand der Technik durch wirtschaftlich tragbare Effizienzmassnahmen zu reduzieren. \*
 
-Jede Energie ist sparsam und rationell zu verwenden.
+<sup>2</sup> Kanton und Gemeinden fördern die Loslösung von fossilen Energieträgern. Sie schaffen im Rahmen ihrer Zuständigkeiten die erforderlichen Grundlagen für den Ausbau der erneuerbaren Energien und leisten einen wesentlichen Beitrag zur Erreichung der Klimaneutralität. \*
 
-2
+<sup>3</sup> Bis ins Jahr 2035 sollen mindestens 40 % des kantonalen Stromverbrauchs durch erneuerbare Energien aus dem Kanton gedeckt werden, namentlich durch die Nutzung von Sonne, Wind und Wasser. \*
 
-Die Ressourcen sind durch den Einsatz erneuerbarer Energien möglichst
-zu schonen. Einheimische Energien sind verstärkt zu nutzen. Eine einseitige
-Abhängigkeit von einzelnen Energieträgern ist zu vermeiden.
-3
+###### Art. 3 Energiepolitik a) Kanton \*
 
-Die Energie ist wirtschaftlich und umweltverträglich bereitzustellen und zuverteilen.
+<sup>1</sup> Der Regierungsrat plant eine mit dem Bund und anderen Kantonen koordinierte Energiepolitik und sorgt für ihre Berücksichtigung in den übrigen Planungen des Kantons. \*
 
-1)
+<sup>2</sup> Er erarbeitet dafür ein kantonales Energiekonzept, welches insbesondere Angaben enthält über: \*
 
-SR 730.0
-KV (bGS 111.1)
-* vgl. Änderungstabelle am Schluss des Erlasses
+- a) \* die Ziele und Prioritäten der kantonalen Energiepolitik;
+- b) \* die geplanten Massnahmen zur Zielerreichung der Energiepolitik;
+- c) \* die Zusammenarbeit mit dem Bund und anderen Kantonen;
+- d) \* den sinnvollen Einsatz der verschiedenen Energieträger.
+
+<sup>3</sup> Das Energiekonzept wird zur Beratung und Genehmigung dem Kantonsrat vorgelegt. \*
+
+<sup>4</sup> Der Regierungsrat überwacht die Zielerreichung und sorgt für die Weiterentwicklung des Energiekonzepts. Er erstattet dem Kantonsrat alle vier Jahre Bericht. \*
+
+<sup>5</sup> Der Kanton wirkt bei Energieversorgungsunternehmen, bei denen er beteiligt ist, darauf hin, dass die Ziele der Energiepolitik erreicht werden und die Einspeisung erneuerbarer Energie ins öffentliche Netz angemessen vergütet wird. \*
+
+<sup>6</sup> Die Gemeinden und die in der Energieversorgung tätigen Unternehmen sind zur Mitwirkung verpflichtet. Sie sind anzuhören. \*
+
+###### Art. 3a \* b) Gemeinden
+
+<sup>1</sup> Die Gemeinden können für ihr Gebiet ein Energiekonzept erstellen.
+
+<sup>2</sup> Die Gemeinden berücksichtigen das kantonale Energiekonzept sowie Energiekonzepte und -planungen der Nachbargemeinden. Sie koordinieren ihre Planungen im Energiebereich.
+
+<sup>3</sup> Das Energiekonzept enthält insbesondere Angaben über:
+
+- a) den gegenwärtigen und künftigen Wärmebedarf;
+- b) die vorhandenen und erschliessbaren Wärmequellen;
+- c) die angestrebte Wärmeversorgung;
+- d) die notwendigen Massnahmen.
+
+<sup>4</sup> Das Energiekonzept kann für das Angebot der Wärmeversorgung mit leitungsgebundenen Energieträgern Gebietsausscheidungen enthalten, die insbesondere bei Massnahmen der Raumplanung als Entscheidungsgrundlage dienen.
+
+<sup>5</sup> Das Energiekonzept ist behördenverbindlich und bei einer Revision der kommunalen Richt- und Nutzungsplanung in diese aufzunehmen.
+
+<sup>6</sup> Wenn eine im öffentlichen Interesse liegende Fernwärmeversorgung lokale Abwärme oder erneuerbare Energien nutzt, die Wärme zu technisch und wirtschaftlich zumutbaren Bedingungen anbietet und gemäss Abs. 4 ausgeschiedene Gebiete versorgt, kann die Gemeinde Grundeigentümerinnen und Grundeigentümer verpflichten, ihre Gebäude innert angemessener Frist an das Leitungsnetz anzuschliessen; ausgenommen sind bereits sanierte Wärmeanlagen und Anlagen, die mit erneuerbarer Energie betrieben werden.
+
+<sup>7</sup> Grundeigentümerinnen und Grundeigentümer können durch die Gemeinde verpflichtet werden, für das Leitungsnetz für Fernwärmeversorgungen im Sinne von Abs. 6 Durchleitungsrechte zu gewähren.
+
+###### Art. 3b \* …
+
+###### Art. 4 Aufsicht
+
+<sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht und dem Departement Bau und Volkswirtschaft die Aufsicht über den Vollzug der bundesrechtlichen und kantonalen Energiegesetzgebung. \*
+
+<sup>2</sup> Das Departement Bau und Volkswirtschaft kann Weisungen erlassen. \*
+
+###### Art. 5 Vollzug
+
+<sup>1</sup> Die Gemeinden vollziehen die Vorschriften dieses Gesetzes und der Ausführungsbestimmungen, sofern nicht ausdrücklich der Kanton als zuständig bezeichnet wird. \*
+
+<sup>2</sup> Das Amt für Umwelt
+
+- a) vollzieht die übrigen bundesrechtlichen und kantonalen Vorschriften, soweit nichts anderes bestimmt ist;
+- b) unterstützt die Gemeinden beim Vollzug;
+- c) ist Kontaktstelle zum zuständigen Bundesamt.
+
+###### Art. 6 Übertragung und gemeinsame Erfüllung von Vollzugsaufgaben \*
+
+<sup>1</sup> Für den Vollzug können die zuständigen Behörden öffentlich-rechtliche Körperschaften, Private oder private Organisationen beiziehen und diesen namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Die zuständige Behörde erteilt den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüft periodisch deren Tätigkeit.
+
+<sup>2</sup> Der Beizug von öffentlich-rechtlichen Körperschaften, Privaten oder privaten Organisationen durch das Amt für Umwelt bedarf der Genehmigung durch das Departement Bau und Volkswirtschaft. \*
+
+<sup>3</sup> Der Regierungsrat kann ein System der privaten Kontrolle einrichten, durch welches Dritte befugt werden, durch ihre Unterschrift auf dem Nachweis oder durch einen Bericht zu bestätigen, dass die massgebenden Bestimmungen beim Projekt (Projektkontrolle) und bei der Ausführung (Ausführungskontrolle) eingehalten wurden.
+
+<sup>4</sup> Der Regierungsrat kann mit anderen Kantonen die gemeinsame Erfüllung oder die Übertragung von Vollzugsaufgaben vereinbaren. \*
+
+###### Art. 7 Ausnahmen
+
+<sup>1</sup> Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Vorschriften dieses Gesetzes oder der Ausführungsbestimmungen eine unverhältnismässige Härte, so kann die zuständige Behörde Ausnahmen von einzelnen Vorschriften gewähren, wenn dadurch keine überwiegenden öffentlichen Interessen verletzt werden.
+
+<sup>2</sup> Wer eine Ausnahmebewilligung beanspruchen will, hat dafür ein Gesuch einzureichen. Von der Gesuchstellerin oder vom Gesuchsteller können spezifischeNachweise verlangt werden.
+
+<sup>3</sup> Die Ausnahmebewilligung kann mit Bedingungen oder Auflagen verknüpft oder befristet werden.
+
+###### Art. 8 Nachweis
+
+<sup>1</sup> Ist nach diesem Gesetz oder den Ausführungsbestimmungen ein Nachweis erforderlich, so ist dieser vor Baubeginn einzureichen. Die zuständige Behörde kann weitere Unterlagen verlangen, soweit sie für die Beurteilung des Nachweises notwendig sind.
+
+<sup>2</sup> Mit dem Nachweis ist zu belegen, dass die energierelevanten Vorschriften von Bund und Kanton eingehalten sind. Der Nachweis ist von den Bauenden zu unterzeichnen.
+
+<sup>3</sup> Die zuständige Behörde überprüft den Nachweis. Mit den entsprechenden Arbeiten darf erst begonnen werden, wenn die zuständige Behörde den Nachweis genehmigt hat.
+
+###### Art. 8a \* Systematische Verwendung des eidgenössischen Gebäudeidentifikators
+
+<sup>1</sup> Der Regierungsrat kann Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut sind, ermächtigen, den eidgenössischen Gebäudeidentifikator (EGID) zum Vollzug gesetzlicher Aufgaben systematisch zu verwenden.
+
+<sup>2</sup> Die systematische Verwendung ist an den Zweck der zu erfüllenden Aufgaben gebunden.
+
+# (2.) II. Grundsatz \*
+
+###### Art. 9 \*
+
+<sup>1</sup> Bauten, Anlagen oder Teile davon sowie damit zusammenhängende Ausstattungen und Ausrüstungen (Haustechnik) sind derart zu erstellen, zu betreiben und zu unterhalten, dass eine sparsame und rationelle Energieverwendung gewährleistet ist. Sofern nicht anders bestimmt, sind bestehende Bauten und Anlagen an die Minimalanforderungen anzupassen, wenn sie umgebaut oder umgenutzt werden. \*
+
+<sup>2</sup> Der Regierungsrat regelt die Anforderungen und deren Nachweis. Er orientiert sich dabei am Stand der Technik und der Wirtschaftlichkeit. Er kann insbesondere Energiekennzahlen vorschreiben sowie Normen, Empfehlungen und Richtlinien von Fachorganisationen verbindlich erklären. \*
+
+<sup>3</sup> Soweit nichts anderes bestimmt ist, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen, Empfehlungen und Richtlinien der Fachorganisationen. \*
+
+<sup>4</sup> In Sondernutzungsplänen können für Neubauten weitergehende energetische Anforderungen verbindlich erklärt werden. \*
+
+# (2a.) IIa. Bauten \*
+
+###### Art. 10 Deckung des Energiebedarfs \*
+
+<sup>1</sup> Neubauten sowie einem Neubau gleichzustellende Umbauten und Anbauten sind so zu erstellen und auszurüsten, dass ihr Energiebedarf für Heizung, Warmwasser, Lüftung und Klimatisierung dem Stand der Technik entspricht. \*
+
+<sup>2</sup> Der Regierungsrat regelt Art und Umfang der Anforderungen an den Energieeinsatz. Er berücksichtigt dabei insbesondere die Wirtschaftlichkeit sowie besondere Verhältnisse wie Klima, Verschattung oder Quartiersituationen. \*
+
+<sup>3</sup> … \*
+
+###### Art. 10a \* Eigenstromerzeugung
+
+<sup>1</sup> Neubauten sowie einem Neubau gleichzustellende Umbauten und Anbauten sind so zu erstellen und auszurüsten, dass ein Teil des Strombedarfs durch Eigenstromerzeugung in, auf oder an der Baute gedeckt wird.
+
+<sup>2</sup> Die Vorgabe zur Eigenstromerzeugung entfällt bei Beteiligung an einer Gemeinschaftsanlage auf dem Kantonsgebiet, die mindestens 50 % mehr Strom aus erneuerbaren Energien produziert.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere.
+
+###### Art. 10b \* Erneuerbare Wärme beim Ersatz des Wärmeerzeugers
+
+<sup>1</sup> Beim Ersatz des Wärmeerzeugers sind bestehende Bauten mit Wohnnutzung so auszurüsten, dass der Anteil an nichterneuerbarer Energie 80 % des massgebenden Bedarfs nicht überschreitet. Für die Festlegung der Standardlösung gilt ein massgebender Energiebedarf für die Heizung und das Warmwasser von 100 kWh/m²a.
+
+<sup>2</sup> Der Regierungsrat regelt die Berechnungsweise, die Standardlösungen sowie die Ausnahmen, insbesondere für Bauten mit einer guten Gesamtenergieeffizienz.
+
+###### Art. 11 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+
+<sup>1</sup> Neubauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit Geräten auszurüsten, die den individuellen Wärmeverbrauch für das Warmwasser pro Nutzeinheit erfassen. \*
+
+<sup>1<sup>bis</sup></sup> Neubauten, die Wärme von einer zentralen Wärmeversorgung für eine Gebäudegruppe beziehen, sind mit Geräten auszurüsten, die ihren individuellen Wärmeverbrauch für die Heizung erfassen. \*
+
+<sup>1<sup>ter</sup></sup> Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- und/oder des Warmwassersystems mit Geräten auszurüsten, die den individuellen Wärmeverbrauch pro Nutzeinheit im erneuerten System erfassen. \*
+
+<sup>2</sup> Bestehende Bauten, die Wärme von einer zentralen Wärmeversorgung für eine Gebäudegruppe beziehen, sind mit Geräten zur Erfassung ihres individuellen Wärmeverbrauchs für die Heizung auszurüsten, wenn an einer oder mehreren Bauten der Gruppe die Gebäudehülle zu über 75 % saniert wird. \*
+
+<sup>3</sup> In Bauten und Gebäudegruppen, für die eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und/oder Warmwasser) zum überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen. \*
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten und die Ausnahmen von der Ausrüstungs- und Abrechnungspflicht für Bauten und Gebäudegruppen mit geringer installierter Wärmeerzeugerleistung. \*
+
+###### Art. 11a \* Gebäudeautomation
+
+<sup>1</sup> Neubauten der Kategorien III bis XII (SIA 380/1) sind im Hinblick auf einen möglichst tiefen Energieverbrauch mit Einrichtungen zur Gebäudeautomation auszurüsten, soweit es technisch möglich und wirtschaftlich tragbar ist.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+
+# (2b.) IIb. Anlagen \*
+
+###### Art. 12 \* …
+
+###### Art. 12a \* Bewilligungspflicht
+
+<sup>1</sup> Bewilligungspflichtig nach diesem Gesetz sind die Erstellung, die Änderung sowie der Ersatz von:
+
+- a) thermischen Elektrizitätserzeugungsanlagen;
+- b) ortsfesten elektrischen Widerstandsheizungen;
+- b<sup>bis</sup>) \* direkt-elektrischen zentralen Wassererwärmern in bestehenden Bauten mit Wohnnutzung;
+- b<sup>ter</sup>) \* mit fossilen Brennstoffen betriebenen Heizungen in bestehenden Bauten mit Wohnnutzung;
+- c) ortsfesten Heizungen im Freien;
+- d) beheizten Freiluftbädern mit mehr als 8 m³ Inhalt.
+
+<sup>2</sup> Der Regierungsrat regelt die Ausnahmen, insbesondere für Anlagen mit geringer Betriebsdauer.
+
+###### Art. 12b \* Thermische Elektrizitätserzeugungsanlagen
+
+<sup>1</sup> Mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen werden bewilligt, wenn die im Betrieb entstehende Wärme fachgerecht und vollständig genutzt wird.
+
+<sup>2</sup> Mit erneuerbaren Brennstoffen betriebene Elektrizitätserzeugungsanlagen werden bewilligt, wenn die Wärme fachgerecht und weitgehend genutzt wird.
+
+<sup>3</sup> Der Regierungsrat regelt die Ausnahmen, insbesondere für Anlagen mit geringer Betriebsdauer und für Anlagen, die nicht durch das öffentliche Verteilnetz erschlossen sind.
+
+###### Art. 12c \* Ortsfeste elektrische Widerstandsheizungen
+
+<sup>1</sup> Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung sind grundsätzlich verboten. Dies gilt namentlich für:
+
+- a) die Neuinstallation ortsfester elektrischer Widerstandsheizungen;
+- b) den Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch eine ortsfeste elektrische Widerstandsheizung;
+- c) den Einsatz einer ortsfesten elektrischen Widerstandsheizung als Zusatzheizung.
+
+<sup>2</sup> Der Regierungsrat regelt die Ausnahmen, insbesondere für elektrische Widerstandsheizungen ohne Wasserverteilsystem und Notheizungen.
+
+###### Art. 12c<sup>bis</sup> \* Direkt-elektrische Wassererwärmer
+
+<sup>1</sup> Ausschliesslich direkt-elektrische Wassererwärmer in Wohnbauten sind grundsätzlich verboten. Dies gilt namentlich für:
+
+- a) die Neuinstallation von ausschliesslich direkt-elektrischen Wassererwärmern;
+- b) den Ersatz von zentralen, ausschliesslich direkt-elektrischen Wassererwärmern.
+
+<sup>2</sup> Der Regierungsrat regelt die Ausnahmen, insbesondere wenn das Warmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird.
+
+###### Art. 12d \* Ortsfeste Heizungen im Freien
+
+<sup>1</sup> Heizungen im Freien werden bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
+
+<sup>2</sup> Mit nicht erneuerbarer Energie betriebene Heizungen im Freien werden bewilligt, wenn
+
+- a) die Sicherheit von Personen und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Heizung im Freien erfordert,
+- b) bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind, und
+- c) die Heizungen mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet sind.
+
+###### Art. 12e \* Beheizte Freiluftbäder
+
+<sup>1</sup> Beheizte Freiluftbäder werden bewilligt, wenn sie ausschliesslich mit erneuerbaren Energien oder mit nicht anderweitig nutzbarer Abwärme betrieben werden.
+
+<sup>2</sup> Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
+
+# (2c.) IIc. Besondere Bestimmungen \*
+
+###### Art. 12f \* Grossverbraucher
+
+<sup>1</sup> Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0.5 GWh können vom Departement Bau und Volkswirtschaft verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren. \*
+
+<sup>2</sup> Abs. 1 gilt nicht für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe Verbrauchsziele einzuhalten, welche das Departement Bau und Volkswirtschaft für die Entwicklung des Energieverbrauchs vorgibt. In diesem Fall können Grossverbraucher von der Einhaltung von Vorschriften nach diesem Gesetz entbunden werden. Der Regierungsrat regelt die Einzelheiten. \*
+
+<sup>3</sup> Das Departement Bau und Volkswirtschaft schliesst Vereinbarungen nach Abs. 2 ab. Es kann Vereinbarungen aufheben, wenn die Verbrauchsziele nicht eingehalten werden. \*
+
+###### Art. 12g \* Gebäudeenergieausweis
+
+<sup>1</sup> Der Kanton führt den «Gebäudeenergieausweis der Kantone (GEAK)» ein. \*
+
+###### Art. 13 \* …
+
+###### Art. 14 Vorbild der öffentlichen Hand
+
+<sup>1</sup> Kanton, Gemeinden und selbständige öffentlich-rechtliche Anstalten des Kantons sehen im eigenen Bereich soweit möglich weitergehende Massnahmen für eine sparsame und rationelle Verwendung von Energie sowie den Einsatz erneuerbarer Energieträger vor. \*
+
+<sup>1<sup>bis</sup></sup> Sie verzichten bis 2050 vollständig auf fossile Brennstoffe und senken ihren Stromverbrauch bis 2030 im Vergleich zu 1990 um 20 %. Soweit sie das Senkungsziel nicht erreichen, decken sie ihren Stromverbrauch im gleichen Umfang mit zugebauten erneuerbaren Energien. \*
+
+<sup>1<sup>ter</sup></sup> Der Kanton installiert keine mit fossilen Brennstoffen betriebenen Heizungen mehr. \*
+
+<sup>2</sup> Der Regierungsrat kann für den kantonalen Bereich Weisungen und für den kommunalen Bereich Empfehlungen erlassen.
+
+# (3.) III. Energieversorgung
+
+###### Art. 15–16 \* …
+
+# (4.) IV. Förderung
+
+###### Art. 17 Information und Beratung
+
+<sup>1</sup> Das Amt für Umwelt informiert und berät die Öffentlichkeit sowie die Behörden über die Sicherstellung einer wirtschaftlichen und umweltverträglichen Energieversorgung, die Möglichkeiten einer sparsamen und rationellen Energieverwendung sowie über die Nutzung erneuerbarer Energien.
+
+<sup>2</sup> Es kann gemäss den Weisungen des Departements Bau und Volkswirtschaft private Fachleute oder Organisationen zur Mitarbeit beiziehen. \*
+
+###### Art. 18 Förderprogramme
+
+<sup>1</sup> Der Kanton fördert im Rahmen seiner Möglichkeiten mittels Förderprogrammen oder einzelfallweise: \*
+
+- a) \* Massnahmen zur sparsamen und rationellen Energienutzung;
+- b) \* Massnahmen zur Nutzung von erneuerbaren Energien;
+- c) \* Massnahmen zur Abwärmenutzung;
+- d) \* energiebezogene Aus- und Weiterbildung, Information, Beratung und Marketing;
+- e) \* Forschung, Entwicklung und Demonstration neuer Energietechnologien, insbesondere im Bereich der sparsamen und rationellen Energienutzung sowie der Nutzung erneuerbarer Energien.
+
+Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektive nach der absetzbaren Energiemenge. Die Beitragshöhe kann zur Vereinfachung aufgrund von Flächen oder der installierten Leistung bestimmt werden.
+
+<sup>2</sup> Der Regierungsrat erlässt die Förderprogramme und entscheidet über Förderleistungen im Einzelfall. Die Förderprogramme bedürfen der Genehmigung durch den Kantonsrat. \*
+
+<sup>3</sup> Auf Förderleistungen besteht kein Anspruch.
+
+###### Art. 18a \* Energiefonds
+
+<sup>1</sup> Der Kanton errichtet einen Fonds zur Finanzierung von Massnahmen nach Art. 18 Abs. 1.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Der Kantonsrat legt den Beitrag des Kantons im Voranschlag fest. \*
+
+<sup>4</sup> Der Fonds ist Bestandteil der Staatsrechnung.
+
+# (5.) V. Schlussbestimmungen
+
+###### Art. 19 Auskunfts- und Informationspflicht
+
+<sup>1</sup> Der Kanton und die Gemeinden sind ermächtigt, zum Zwecke der Statistik, Planung und Wirkungskontrolle Daten über den Energieverbrauch von Bauten und Anlagen zu erheben und zu bearbeiten. \*
+
+<sup>2</sup> Alle natürlichen und juristischen Personen, insbesondere die Energieversorgungsunternehmen, sind verpflichtet, den Behörden die für den Vollzug erforderlichen Auskünfte zu erteilen und nötigenfalls Abklärungen durchzuführen oder zu dulden. \*
+
+<sup>3</sup> Die Gemeinden informieren das Amt für Umwelt auf Anfrage über ihre Vollzugsmassnahmen und leisten ihm Vollzugshilfe. \*
+
+###### Art. 20 Rechtsschutz
+
+<sup>1</sup> Gegen Verfügungen des Amtes für Umwelt und der Bewilligungsbehörden in der Gemeinde kann an das Departement Bau und Volkswirtschaft rekurriert werden. Gegen Rechtsmittelentscheide des Departements Bau und Volkswirtschaft kann Beschwerde an das Obergericht erhoben werden. \*
+
+<sup>2</sup> Gegen erstinstanzliche Verfügungen des Departements Bau und Volkswirtschaft kann an den Regierungsrat rekurriert werden. \*
+
+###### Art. 21 Gebühren
+
+<sup>1</sup> Kantonale Behörden erheben Gebühren nach dem Gesetz über die Gebühren in Verwaltungssachen[^3].
+
+<sup>2</sup> Die Gemeinden erheben Gebühren nach dem Gesetz über die Gebühren der Gemeinden[^4].
+
+###### Art. 22 Übergangsbestimmung
+
+<sup>1</sup> Dieses Gesetz wird auf alle laufenden Verfahren angewendet.
+
+###### Art. 22a \* Übergangsbestimmungen zur Teilrevision vom 28. März 2022
+
+<sup>1</sup> Bestehende ortsfeste elektrische Widerstandsheizungen sind innerhalb von 15 Jahren nach Inkrafttreten der Teilrevision durch Heizungen zu ersetzen, die den Anforderungen dieses Gesetzes entsprechen. Der Regierungsrat kann Ausnahmen vorsehen, insbesondere bei Bauten mit einer geringen elektrisch beheizten Fläche.
+
+<sup>2</sup> Bestehende zentrale, ausschliesslich direkt-elektrische Wassererwärmer in Wohnbauten sind innerhalb von 15 Jahren nach Inkrafttreten der Teilrevision zu ersetzen. Der Regierungsrat kann Ausnahmen vorsehen, insbesondere wenn für die Warmwasseraufbereitung zusätzlich erneuerbare Energie genutzt wird.
+
+###### Art. 23 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die vorläufige Einführung der Energiegesetzgebung[^5] wird aufgehoben. \*
+
+###### Art. 24 Vollzugsvorschriften
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug notwendigen Bestimmungen.
+
+###### Art. 25 Strafbestimmungen
+
+<sup>1</sup> Wer den Bestimmungen dieses Gesetzes und seiner Ausführungserlasse fahrlässig oder vorsätzlich zuwiderhandelt, wird mit Busse bis zu Fr. 40 000.– bestraft.
+
+<sup>2</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^6]. \*
+
+###### Art. 26 Referendum und Inkrafttreten
+
+<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum[^7].
+
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^8].
+
 Lf. Nr. / Abl. 761
-2)
 
-1
-
-750.1
-Art. 3
-
-Ausserrhodische Gesetzessammlung
-
-Energiepolitik
-a) Kanton *
-
-1
-
-Der Regierungsrat plant die kantonale Energiepolitik, koordiniert sie mit der
-Energiepolitik des Bundes sowie anderer Kantone und berücksichtigt die
-Entwicklung und Anstrengungen der Wirtschaft.
-2
-
-Er erarbeitet dafür ein kantonales Energiekonzept und überprüft es periodisch.
-3
-
-Das Energiekonzept enthält insbesondere Angaben über:
-
-a)
-b)
-c)
-d)
-
-die Ziele und Prioritäten der kantonalen Energiepolitik;
-die Zusammenarbeit mit dem Bund und anderen Kantonen;
-den sinnvollen Einsatz der verschiedenen Energieträger;
-die energiepolitischen Massnahmen.
-
-4
-
-Die Gemeinden und die in der Energieversorgung tätigen Unternehmen
-sind zur Mitwirkung verpflichtet. Sie sind anzuhören.
-5
-
-Das Energiekonzept bedarf der Genehmigung durch den Kantonsrat.
-
-Art. 3a *
-1
-
-b) Gemeinden
-
-Die Gemeinden können für ihr Gebiet ein Energiekonzept erstellen.
-
-2
-
-Die Gemeinden berücksichtigen das kantonale Energiekonzept sowie
-Energiekonzepte und -planungen der Nachbargemeinden. Sie koordinieren
-ihre Planungen im Energiebereich.
-3
-
-Das Energiekonzept enthält insbesondere Angaben über:
-
-a)
-b)
-c)
-d)
-
-den gegenwärtigen und künftigen Wärmebedarf;
-die vorhandenen und erschliessbaren Wärmequellen;
-die angestrebte Wärmeversorgung;
-die notwendigen Massnahmen.
-
-4
-
-Das Energiekonzept kann für das Angebot der Wärmeversorgung mit leitungsgebundenen Energieträgern Gebietsausscheidungen enthalten, die
-insbesondere bei Massnahmen der Raumplanung als Entscheidungsgrundlage dienen.
-5
-
-Das Energiekonzept ist behördenverbindlich und bei einer Revision der
-kommunalen Richt- und Nutzungsplanung in diese aufzunehmen.
-
-2
-
-Ausserrhodische Gesetzessammlung
-
-750.1
-
-6
-
-Wenn eine im öffentlichen Interesse liegende Fernwärmeversorgung lokale
-Abwärme oder erneuerbare Energien nutzt, die Wärme zu technisch und
-wirtschaftlich zumutbaren Bedingungen anbietet und gemäss Abs. 4 ausgeschiedene Gebiete versorgt, kann die Gemeinde Grundeigentümerinnen und
-Grundeigentümer verpflichten, ihre Gebäude innert angemessener Frist an
-das Leitungsnetz anzuschliessen; ausgenommen sind bereits sanierte Wärmeanlagen und Anlagen, die mit erneuerbarer Energie betrieben werden.
-7
-
-Grundeigentümerinnen und Grundeigentümer können durch die Gemeinde
-verpflichtet werden, für das Leitungsnetz für Fernwärmeversorgungen im
-Sinne von Abs. 6 Durchleitungsrechte zu gewähren.
-Art. 3b *
-
-c) Auskunftspflicht
-
-1
-
-Energieversorgungsunternehmen erteilen Kanton und Gemeinden die für
-den Vollzug dieses Gesetzes erforderlichen Auskünfte.
-Art. 4
-
-Aufsicht
-
-1
-
-Dem Regierungsrat obliegt die Oberaufsicht und dem Departement Bau
-und Volkswirtschaft die Aufsicht über den Vollzug der bundesrechtlichen und
-kantonalen Energiegesetzgebung. *
-2
-
-Das Departement Bau und Volkswirtschaft kann Weisungen erlassen. *
-
-Art. 5
-1
-
-Die Gemeinden vollziehen die Vorschriften über: *
-
-a) *
-b) *
-c) *
-d) *
-e) *
-f) *
-g) *
-2
-
-Vollzug
-den Wärme- und Kälteschutz von Bauten;
-den Höchstanteil an nicht erneuerbaren Energien;
-die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung;
-den Elektrizitätsbedarf für Beleuchtung und Belüftung;
-haustechnische Anlagen;
-ortsfeste elektrische Widerstandsheizungen;
-Heizungen im Freien und beheizte Freiluftbäder.
-
-Das Amt für Umwelt
-
-a)
-b)
-
-vollzieht die übrigen bundesrechtlichen und kantonalen Vorschriften,
-soweit nichts anderes bestimmt ist;
-unterstützt die Gemeinden beim Vollzug;
-3
-
-750.1
-c)
-Art. 6
-
-Ausserrhodische Gesetzessammlung
-
-ist Kontaktstelle zum zuständigen Bundesamt.
-Übertragung und gemeinsame Erfüllung von Vollzugsaufgaben *
-
-1
-
-Für den Vollzug können die zuständigen Behörden öffentlich-rechtliche
-Körperschaften, Private oder private Organisationen beiziehen und diesen
-namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Die zuständige Behörde erteilt den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüft periodisch deren Tätigkeit.
-2
-
-Der Beizug von öffentlich-rechtlichen Körperschaften, Privaten oder privaten Organisationen durch das Amt für Umwelt bedarf der Genehmigung
-durch das Departement Bau und Volkswirtschaft. *
-3
-
-Der Regierungsrat kann ein System der privaten Kontrolle einrichten, durch
-welches Dritte befugt werden, durch ihre Unterschrift auf dem Nachweis
-oder durch einen Bericht zu bestätigen, dass die massgebenden Bestimmungen beim Projekt (Projektkontrolle) und bei der Ausführung (Ausführungskontrolle) eingehalten wurden.
-4
-
-Der Regierungsrat kann mit anderen Kantonen die gemeinsame Erfüllung
-oder die Übertragung von Vollzugsaufgaben vereinbaren. *
-Art. 7
-
-Ausnahmen
-
-1
-
-Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der
-Vorschriften dieses Gesetzes oder der Ausführungsbestimmungen eine unverhältnismässige Härte, so kann die zuständige Behörde Ausnahmen von
-einzelnen Vorschriften gewähren, wenn dadurch keine überwiegenden öffentlichen Interessen verletzt werden.
-2
-
-Wer eine Ausnahmebewilligung beanspruchen will, hat dafür ein Gesuch
-einzureichen. Von der Gesuchstellerin oder vom Gesuchsteller können
-spezifischeNachweise verlangt werden.
-3
-
-Die Ausnahmebewilligung kann mit Bedingungen oder Auflagen verknüpft
-oder befristet werden.
-Art. 8
-1
-
-Nachweis
-
-Ist nach diesem Gesetz oder den Ausführungsbestimmungen ein Nachweis
-erforderlich, so ist dieser vor Baubeginn einzureichen. Die zuständige Behörde kann weitere Unterlagen verlangen, soweit sie für die Beurteilung des
-Nachweises notwendig sind.
-4
-
-Ausserrhodische Gesetzessammlung
-
-750.1
-
-2
-
-Mit dem Nachweis ist zu belegen, dass die energierelevanten Vorschriften
-von Bund und Kanton eingehalten sind. Der Nachweis ist von den Bauenden
-zu unterzeichnen.
-3
-
-Die zuständige Behörde überprüft den Nachweis. Mit den entsprechenden
-Arbeiten darf erst begonnen werden, wenn die zuständige Behörde den
-Nachweis genehmigt hat.
-Art. 8a *
-
-Systematische Verwendung des eidgenössischen Gebäudeidentifikators
-
-1
-
-Der Regierungsrat kann Stellen und Institutionen, die mit dem Vollzug von
-kantonalem Recht betraut sind, ermächtigen, den eidgenössischen Gebäudeidentifikator (EGID) zum Vollzug gesetzlicher Aufgaben systematisch zu
-verwenden.
-2
-
-Die systematische Verwendung ist an den Zweck der zu erfüllenden Aufgaben gebunden.
-
-II. Grundsatz *
-Art. 9
-
-(2.)
-
-*
-
-1
-
-Bauten, Anlagen oder Teile davon sowie damit zusammenhängende Ausstattungen und Ausrüstungen (Haustechnik) sind derart zu erstellen, zu betreiben und zu unterhalten, dass eine sparsame und rationelle Energieverwendung gewährleistet ist.
-2
-
-Der Regierungsrat regelt die Anforderungen und deren Nachweis. Er orientiert sich dabei am Stand der Technik und der Wirtschaftlichkeit. Er kann insbesondere Energiekennzahlen vorschreiben sowie Normen, Empfehlungen
-und Richtlinien von Fachorganisationen verbindlich erklären. *
-3
-
-Soweit nichts anderes bestimmt ist, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen, Empfehlungen und
-Richtlinien der Fachorganisationen. *
-4
-
-In Sondernutzungsplänen können für Neubauten weitergehende energetische Anforderungen verbindlich erklärt werden. *
-
-5
-
-750.1
-
-Ausserrhodische Gesetzessammlung
-
-IIa. Bauten *
-Art. 10
-
-(2a.)
-
-Höchstanteil an nicht erneuerbaren Energien *
-
-1
-
-Neubauten sowie einem Neubau gleichzustellende Umbauten und Anbauten sind so zu erstellen und auszurüsten, dass höchstens 80 Prozent des
-zulässigen Wärmebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt werden. *
-2
-
-Der Regierungsrat regelt die Einzelheiten und die Ausnahmen, insbesondere für Um- und Anbauten mit geringer neu geschaffener Energiebezugsfläche. *
-3
-
-…*
-
-Art. 11
-
-Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-
-1
-
-Mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs
-für Heizung und Warmwasser sind auszurüsten: *
-a) *
-b) *
-
-neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung
-für fünf oder mehr Nutzeinheiten;
-bestehende Bauten mit zentraler Wärmeversorgung für fünf oder
-mehr Nutzeinheiten bei der Gesamterneuerung des Heizungsund/oder Warmwassersystems.
-
-2
-
-Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit den
-nötigen Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu über 75 Prozent saniert wird. *
-3
-
-In Bauten und Gebäudegruppen, für die eine Ausrüstungspflicht besteht,
-sind die Kosten für den Wärmeverbrauch (Heizenergie und evtl. Warmwasser) zum überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen. *
-4
-
-Der Regierungsrat regelt die Einzelheiten und die Ausnahmen von der Ausrüstungs- und Abrechnungspflicht für Bauten und Gebäudegruppen mit besonders tiefem Energieverbrauch oder geringer installierter Wärmeerzeugerleistung. *
-
-6
-
-Ausserrhodische Gesetzessammlung
-
-IIb. Anlagen *
-Art. 12 *
-
-750.1
-(2b.)
-
-…
-
-Art. 12a * Bewilligungspflicht
-1
-
-Bewilligungspflichtig nach diesem Gesetz sind die Erstellung, die Änderung
-sowie der Ersatz von:
-a)
-b)
-c)
-d)
-
-thermischen Elektrizitätserzeugungsanlagen;
-ortsfesten elektrischen Widerstandsheizungen;
-ortsfesten Heizungen im Freien;
-beheizten Freiluftbädern mit mehr als 8 m³ Inhalt.
-
-2
-
-Der Regierungsrat regelt die Ausnahmen, insbesondere für Anlagen mit geringer Betriebsdauer.
-Art. 12b * Thermische Elektrizitätserzeugungsanlagen
-1
-
-Mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen werden bewilligt, wenn die im Betrieb entstehende Wärme fachgerecht und vollständig genutzt wird.
-2
-
-Mit erneuerbaren Brennstoffen betriebene Elektrizitätserzeugungsanlagen
-werden bewilligt, wenn die Wärme fachgerecht und weitgehend genutzt wird.
-3
-
-Der Regierungsrat regelt die Ausnahmen, insbesondere für Anlagen mit geringer Betriebsdauer und für Anlagen, die nicht durch das öffentliche Verteilnetz erschlossen sind.
-Art. 12c * Ortsfeste elektrische Widerstandsheizungen
-1
-
-Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung sind
-grundsätzlich verboten. Dies gilt namentlich für:
-a)
-b)
-
-c)
-
-die Neuinstallation ortsfester elektrischer Widerstandsheizungen;
-den Ersatz von ortsfesten elektrischen Widerstandsheizungen mit
-Wasserverteilsystem durch eine ortsfeste elektrische Widerstandsheizung;
-den Einsatz einer ortsfesten elektrischen Widerstandsheizung als Zusatzheizung.
-
-7
-
-750.1
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Der Regierungsrat regelt die Ausnahmen, insbesondere für elektrische Widerstandsheizungen ohne Wasserverteilsystem und Notheizungen.
-Art. 12d * Ortsfeste Heizungen im Freien
-1
-
-Heizungen im Freien werden bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
-2
-
-Mit nicht erneuerbarer Energie betriebene Heizungen im Freien werden bewilligt, wenn
-a)
-b)
-c)
-
-die Sicherheit von Personen und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Heizung im Freien erfordert,
-bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind, und
-die Heizungen mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet sind.
-
-Art. 12e * Beheizte Freiluftbäder
-1
-
-Beheizte Freiluftbäder werden bewilligt, wenn sie ausschliesslich mit erneuerbaren Energien oder mit nicht anderweitig nutzbarer Abwärme betrieben werden.
-2
-
-Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
-
-IIc. Besondere Bestimmungen *
-Art. 12f *
-1
-
-(2c.)
-
-Grossverbraucher
-
-Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5
-GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0.5 GWh
-können vom Departement Bau und Volkswirtschaft verpflichtet werden, ihren
-Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren. *
-
-8
-
-Ausserrhodische Gesetzessammlung
-
-750.1
-
-2
-
-Abs. 1 gilt nicht für Grossverbraucher, die sich verpflichten, individuell oder
-in einer Gruppe Verbrauchsziele einzuhalten, welche das Departement Bau
-und Volkswirtschaft für die Entwicklung des Energieverbrauchs vorgibt. In
-diesem Fall können Grossverbraucher von der Einhaltung von Vorschriften
-nach diesem Gesetz entbunden werden. Der Regierungsrat regelt die Einzelheiten. *
-3
-
-Das Departement Bau und Volkswirtschaft schliesst Vereinbarungen nach
-Abs. 2 ab. Es kann Vereinbarungen aufheben, wenn die Verbrauchsziele
-nicht eingehalten werden. *
-Art. 12g * Gebäudeenergieausweis
-1
-
-Der Kanton führt einen freiwilligen Gebäudeenergieausweis ein.
-
-Art. 13 *
-
-…
-
-Art. 14
-
-Vorbild der öffentlichen Hand
-
-1
-
-Kanton und Gemeinden sehen im eigenen Bereich soweit möglich weitergehende Massnahmen für eine sparsame und rationelle Verwendung von
-Energie sowie den Einsatz erneuerbarer Energieträger vor.
-2
-
-Der Regierungsrat kann für den kantonalen Bereich Weisungen und für
-den kommunalen Bereich Empfehlungen erlassen.
-
-III. Energieversorgung
-Art. 15–16 *
-
-…
-
-IV. Förderung
-Art. 17
-
-(3.)
-
-(4.)
-
-Information und Beratung
-
-1
-
-Das Amt für Umwelt informiert und berät die Öffentlichkeit sowie die Behörden über die Sicherstellung einer wirtschaftlichen und umweltverträglichen
-Energieversorgung, die Möglichkeiten einer sparsamen und rationellen
-Energieverwendung sowie über die Nutzung erneuerbarer Energien.
-
-9
-
-750.1
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Es kann gemäss den Weisungen des Departements Bau und Volkswirtschaft private Fachleute oder Organisationen zur Mitarbeit beiziehen. *
-Art. 18
-
-Förderprogramme
-
-1
-
-Der Kanton fördert im Rahmen seiner Möglichkeiten mittels Förderprogrammen oder einzelfallweise: *
-a) *
-b) *
-c) *
-d) *
-e) *
-
-Massnahmen zur sparsamen und rationellen Energienutzung;
-Massnahmen zur Nutzung von erneuerbaren Energien;
-Massnahmen zur Abwärmenutzung;
-energiebezogene Aus- und Weiterbildung, Information, Beratung und
-Marketing;
-Forschung, Entwicklung und Demonstration neuer Energietechnologien, insbesondere im Bereich der sparsamen und rationellen Energienutzung sowie der Nutzung erneuerbarer Energien.
-
-Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektive nach der absetzbaren Energiemenge. Die Beitragshöhe kann zur
-Vereinfachung aufgrund von Flächen oder der installierten Leistung bestimmt werden.
-2
-
-Das Departement Bau und Volkswirtschaft erarbeitet die Förderprogramme. Der Regierungsrat beschliesst die Förderprogramme und entscheidet
-über Förderleistungen im Einzelfall. *
-3
-
-Auf Förderleistungen besteht kein Anspruch.
-
-Art. 18a * Energiefonds
-1
-
-Der Kanton errichtet einen Fonds zur Finanzierung von Massnahmen nach
-Art. 18 Abs. 1.
-2
-
-Der Fonds wird im Rahmen der verfügbaren Mittel geäufnet bis zu einer
-maximalen Höhe von 4,5 Millionen Franken. *
-3
-
-Der Kantonsrat legt den Beitrag des Kantons im Voranschlag fest. *
-
-4
-
-Der Fonds ist Bestandteil der Staatsrechnung.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-V. Schlussbestimmungen
-Art. 19
-
-750.1
-(5.)
-
-Auskunfts- und Informationspflicht
-
-1
-
-Der Kanton und die Gemeinden sind ermächtigt, zu statistischen Zwecken
-Erhebungen über den Energieverbrauch anzustellen.
-2
-
-Jede Person ist verpflichtet, den Behörden die für den Vollzug erforderlichen Auskünfte zu erteilen und nötigenfalls Abklärungen durchzuführen oder
-zu dulden.
-3
-
-Die Gemeinden informieren das Amt für Umwelt auf Anfrage über ihre
-Vollzugsmassnahmen.
-Art. 20
-
-Rechtsschutz
-
-1
-
-Gegen Verfügungen des Amtes für Umwelt und der Gemeinderäte kann an
-das Departement Bau und Volkswirtschaft rekurriert werden. Gegen Rechtsmittelentscheide des Departements Bau und Volkswirtschaft kann Beschwerde an das Obergericht erhoben werden. *
-2
-
-Gegen erstinstanzliche Verfügungen des Departements Bau und Volkswirtschaft kann an den Regierungsrat rekurriert werden. *
-Art. 21
-
-Gebühren
-
-1
-
-Kantonale Behörden erheben Gebühren nach dem Gesetz über die Gebühren in Verwaltungssachen1).
-2
-
-Die Gemeinden erheben Gebühren nach dem Gesetz über die Gebühren
-der Gemeinden2).
-Art. 22
-1
-
-Übergangsbestimmung
-
-Dieses Gesetz wird auf alle laufenden Verfahren angewendet.
-
-Art. 23
-
-Aufhebung bisherigen Rechts
-
-1
-
-Die Verordnung über die vorläufige Einführung der Energiegesetzgebung3)
-wird aufgehoben. *
-1)
-2)
-3)
-
-bGS 233.2
-bGS 153.2
-bGS 750.1
-
-11
-
-750.1
-Art. 24
-1
-
-Ausserrhodische Gesetzessammlung
-
-Vollzugsvorschriften
-
-Der Regierungsrat erlässt die zum Vollzug notwendigen Bestimmungen.
-
-Art. 25
-
-Strafbestimmungen
-
-1
-
-Wer den Bestimmungen dieses Gesetzes und seiner Ausführungserlasse
-fahrlässig oder vorsätzlich zuwiderhandelt, wird mit Busse bis zu
-Fr. 40 000.– bestraft.
-2
-
-Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung2). *
-Art. 26
-
-Referendum und Inkrafttreten
-
-1
-
-Das Gesetz untersteht dem fakultativen Referendum3).
-
-2
-
-Der Regierungsrat bestimmt das Inkrafttreten4).
-
-2)
-
-Strafprozessordnung (StPO; SR 312.0)
-Die Referendumsfrist ist am 27. November 2001 unbenützt abgelaufen (vgl. RRB
-vom18. Dezember 2001)
-4)
-1. Januar 2002 (RRB vom 18. Dezember 2001)
-3)
-
-12
-
-Ausserrhodische Gesetzessammlung
-
-750.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-26.06.2006
-26.06.2006
-13.09.2010
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-
-Inkrafttreten
-01.10.2006
-01.10.2006
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Element
-Art. 6
-Art. 6 Abs. 4
-Art. 25 Abs. 2
-Art. 3
-Art. 3a
-Art. 3b
-Art. 5 Abs. 1
-Art. 5 Abs. 1, a)
-Art. 5 Abs. 1, b)
-Art. 5 Abs. 1, c)
-Art. 5 Abs. 1, d)
-Art. 5 Abs. 1, e)
-Art. 5 Abs. 1, f)
-Art. 5 Abs. 1, g)
-Titel 2.
-Art. 9
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Titel 2a.
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a)
-Art. 11 Abs. 1, b)
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Titel 2b.
-Art. 12
-Art. 12a
-Art. 12b
-Art. 12c
-Art. 12d
-Art. 12e
-Titel 2c.
-Art. 12f
-Art. 12g
-Art. 13
-Art. 15
-Art. 16
-Art. 18 Abs. 1
-Art. 18 Abs. 1, a)
-Art. 18 Abs. 1, b)
-Art. 18 Abs. 1, c)
-Art. 18 Abs. 1, d)
-Art. 18 Abs. 1, e)
-
-Änderung
-Titel geändert
-eingefügt
-geändert
-Titel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-Lf. Nr. / Abl.
-943 / 2006, S. 122
-943 / 2006, S. 122
-1173 / 2010, S. 1124
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-
-13
-
-750.1
-Beschluss
-21.02.2011
-21.02.2011
-21.02.2011
-16.06.2014
-16.06.2014
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-29.10.2018
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.11.2019
-
-Element
-Art. 18 Abs. 2
-Art. 18a
-Art. 23 Abs. 1
-Art. 18a Abs. 2
-Art. 18a Abs. 3
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 6 Abs. 2
-Art. 12f Abs. 1
-Art. 12f Abs. 2
-Art. 12f Abs. 3
-Art. 17 Abs. 2
-Art. 18 Abs. 2
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 8a
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Lf. Nr. / Abl.
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1266 / 2014, S. 688
-1266 / 2014, S. 688
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1369 / 2018, S. 1503
-
-Ausserrhodische Gesetzessammlung
-
-750.1
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 3
-Art. 3a
-Art. 3b
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 5 Abs. 1
-Art. 5 Abs. 1, a)
-Art. 5 Abs. 1, b)
-Art. 5 Abs. 1, c)
-Art. 5 Abs. 1, d)
-Art. 5 Abs. 1, e)
-Art. 5 Abs. 1, f)
-Art. 5 Abs. 1, g)
-Art. 6
-Art. 6 Abs. 2
-Art. 6 Abs. 4
-Art. 8a
-Titel 2.
-Art. 9
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Titel 2a.
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a)
-Art. 11 Abs. 1, b)
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Titel 2b.
-Art. 12
-Art. 12a
-Art. 12b
-Art. 12c
-Art. 12d
-Art. 12e
-Titel 2c.
-Art. 12f
-Art. 12f Abs. 1
-Art. 12f Abs. 2
-Art. 12f Abs. 3
-Art. 12g
-Art. 13
-Art. 15
-Art. 16
-
-Beschluss
-21.02.2011
-21.02.2011
-21.02.2011
-11.05.2015
-11.05.2015
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-26.06.2006
-11.05.2015
-26.06.2006
-29.10.2018
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-11.05.2015
-11.05.2015
-11.05.2015
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.10.2006
-01.01.2016
-01.10.2006
-01.11.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Änderung
-Titel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-
-Lf. Nr. / Abl.
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-943 / 2006, S. 122
-1287 / 2015, S. 588
-943 / 2006, S. 122
-1369 / 2018, S. 1503
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-
-15
-
-750.1
-Element
-Art. 17 Abs. 2
-Art. 18 Abs. 1
-Art. 18 Abs. 1, a)
-Art. 18 Abs. 1, b)
-Art. 18 Abs. 1, c)
-Art. 18 Abs. 1, d)
-Art. 18 Abs. 1, e)
-Art. 18 Abs. 2
-Art. 18 Abs. 2
-Art. 18a
-Art. 18a Abs. 2
-Art. 18a Abs. 3
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 23 Abs. 1
-Art. 25 Abs. 2
-
-16
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-11.05.2015
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-11.05.2015
-21.02.2011
-16.06.2014
-16.06.2014
-11.05.2015
-11.05.2015
-21.02.2011
-13.09.2010
-
-Inkrafttreten
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2012
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2012
-01.01.2011
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1287 / 2015, S. 588
-1196 / 2011, S. 248
-1266 / 2014, S. 688
-1266 / 2014, S. 688
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1196 / 2011, S. 248
-1173 / 2010, S. 1124
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 24.09.2001 | 01.01.2002 | Erlass | Erstfassung | 761 |
+| 26.06.2006 | 01.10.2006 | Art. 6 | Titel geändert | 943 / 2006, S. 122 |
+| 26.06.2006 | 01.10.2006 | Art. 6 Abs. 4 | eingefügt | 943 / 2006, S. 122 |
+| 13.09.2010 | 01.01.2011 | Art. 25 Abs. 2 | geändert | 1173 / 2010, S. 1124 |
+| 21.02.2011 | 01.01.2012 | Art. 3 | Titel geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 3a | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 3b | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1, a) | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1, b) | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1, c) | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1, d) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1, e) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1, f) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 5 Abs. 1, g) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Titel 2. | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 9 | Titel geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 9 Abs. 2 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 9 Abs. 3 | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 9 Abs. 4 | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Titel 2a. | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 10 | Titel geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 10 Abs. 1 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 10 Abs. 2 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 10 Abs. 3 | aufgehoben | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 11 Abs. 1 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 11 Abs. 1, a) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 11 Abs. 1, b) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 11 Abs. 2 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 11 Abs. 3 | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 11 Abs. 4 | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Titel 2b. | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12 | aufgehoben | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12a | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12b | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12c | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12d | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12e | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Titel 2c. | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12f | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 12g | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 13 | aufgehoben | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 15 | aufgehoben | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 16 | aufgehoben | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18 Abs. 1 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18 Abs. 1, a) | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18 Abs. 1, b) | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18 Abs. 1, c) | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18 Abs. 1, d) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18 Abs. 1, e) | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18 Abs. 2 | geändert | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 18a | eingefügt | 1196 / 2011, S. 248 |
+| 21.02.2011 | 01.01.2012 | Art. 23 Abs. 1 | geändert | 1196 / 2011, S. 248 |
+| 16.06.2014 | 01.01.2015 | Art. 18a Abs. 2 | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 18a Abs. 3 | geändert | 1266 / 2014, S. 688 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12f Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12f Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12f Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 20 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 20 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 29.10.2018 | 01.11.2019 | Art. 8a | eingefügt | 1369 / 2018, S. 1503 |
+| 28.03.2022 | 01.01.2023 | Art. 1 | Titel geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 1 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 1 Abs. 2 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 1 Abs. 3 | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 2 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 2 Abs. 2 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 2 Abs. 3 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 2 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 2, a) | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 2, b) | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 2, c) | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 2, d) | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 3 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 3, a) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 3, b) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 3, c) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 3, d) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 4 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 5 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3 Abs. 6 | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 3b | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1, a) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1, b) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1, c) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1, d) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1, e) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1, f) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 5 Abs. 1, g) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 9 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 10 | Titel geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 10 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 10 Abs. 2 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 10a | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 10b | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 1, a) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 1, b) | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 1<sup>bis</sup> | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 1<sup>ter</sup> | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 2 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 3 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11 Abs. 4 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 11a | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 12a Abs. 1, b<sup>bis</sup>) | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 12a Abs. 1, b<sup>ter</sup>) | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 12c<sup>bis</sup> | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 12g Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 14 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 14 Abs. 1<sup>bis</sup> | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 14 Abs. 1<sup>ter</sup> | eingefügt | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 18 Abs. 2 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 18a Abs. 2 | aufgehoben | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 19 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 19 Abs. 2 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 19 Abs. 3 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 20 Abs. 1 | geändert | 1460 / 01.04.2022 |
+| 28.03.2022 | 01.01.2023 | Art. 22a | eingefügt | 1460 / 01.04.2022 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 24.09.2001 | 01.01.2002 | Erstfassung | 761 |
+| Art. 1 | 28.03.2022 | 01.01.2023 | Titel geändert | 1460 / 01.04.2022 |
+| Art. 1 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 1 Abs. 2 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 1 Abs. 3 | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 2 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 2 Abs. 2 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 2 Abs. 3 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 3 | 21.02.2011 | 01.01.2012 | Titel geändert | 1196 / 2011, S. 248 |
+| Art. 3 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 3 Abs. 2 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 3 Abs. 2, a) | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 3 Abs. 2, b) | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 3 Abs. 2, c) | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 3 Abs. 2, d) | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 3 Abs. 3 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 3 Abs. 3, a) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 3 Abs. 3, b) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 3 Abs. 3, c) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 3 Abs. 3, d) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 3 Abs. 4 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 3 Abs. 5 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 3 Abs. 6 | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 3a | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 3b | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 3b | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 5 Abs. 1, a) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1, a) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 5 Abs. 1, b) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1, b) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 5 Abs. 1, c) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1, c) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 5 Abs. 1, d) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1, d) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 5 Abs. 1, e) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1, e) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 5 Abs. 1, f) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1, f) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 5 Abs. 1, g) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 5 Abs. 1, g) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 6 | 26.06.2006 | 01.10.2006 | Titel geändert | 943 / 2006, S. 122 |
+| Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 4 | 26.06.2006 | 01.10.2006 | eingefügt | 943 / 2006, S. 122 |
+| Art. 8a | 29.10.2018 | 01.11.2019 | eingefügt | 1369 / 2018, S. 1503 |
+| Titel 2. | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 9 | 21.02.2011 | 01.01.2012 | Titel geändert | 1196 / 2011, S. 248 |
+| Art. 9 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 9 Abs. 2 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 9 Abs. 3 | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 9 Abs. 4 | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Titel 2a. | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 10 | 21.02.2011 | 01.01.2012 | Titel geändert | 1196 / 2011, S. 248 |
+| Art. 10 | 28.03.2022 | 01.01.2023 | Titel geändert | 1460 / 01.04.2022 |
+| Art. 10 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 10 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 10 Abs. 2 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 10 Abs. 2 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 10 Abs. 3 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
+| Art. 10a | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 10b | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 11 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 11 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 11 Abs. 1, a) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 11 Abs. 1, a) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 11 Abs. 1, b) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 11 Abs. 1, b) | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 11 Abs. 1<sup>bis</sup> | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 11 Abs. 1<sup>ter</sup> | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 11 Abs. 2 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 11 Abs. 2 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 11 Abs. 3 | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 11 Abs. 3 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 11 Abs. 4 | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 11 Abs. 4 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 11a | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Titel 2b. | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
+| Art. 12a | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12a Abs. 1, b<sup>bis</sup>) | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 12a Abs. 1, b<sup>ter</sup>) | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 12b | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12c | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12c<sup>bis</sup> | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 12d | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12e | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Titel 2c. | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12f | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12f Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12f Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12f Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12g | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12g Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 13 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
+| Art. 14 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 14 Abs. 1<sup>bis</sup> | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 14 Abs. 1<sup>ter</sup> | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 15 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
+| Art. 16 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
+| Art. 17 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 1, a) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 1, b) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 1, c) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 1, d) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 1, e) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 2 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 2 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 18a | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 18a Abs. 2 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 18a Abs. 2 | 28.03.2022 | 01.01.2023 | aufgehoben | 1460 / 01.04.2022 |
+| Art. 18a Abs. 3 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 19 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 19 Abs. 2 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 19 Abs. 3 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 20 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 20 Abs. 1 | 28.03.2022 | 01.01.2023 | geändert | 1460 / 01.04.2022 |
+| Art. 20 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22a | 28.03.2022 | 01.01.2023 | eingefügt | 1460 / 01.04.2022 |
+| Art. 23 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 25 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+
+[^1]: SR 730.0
+[^2]: KV (bGS 111.1)
+[^3]: bGS 233.2
+[^4]: bGS 153.2
+[^5]: bGS 750.1
+[^6]: Strafprozessordnung (StPO; SR 312.0)
+[^7]: Die Referendumsfrist ist am 27. November 2001 unbenützt abgelaufen (vgl. RRB vom18. Dezember 2001)
+[^8]: 1. Januar 2002 (RRB vom 18. Dezember 2001)
