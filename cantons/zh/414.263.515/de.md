@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.515"
 title: "Besondere Studienordnung für den Master of Arts in Music Performance, den Master of Arts in Specialized Music Performance, den Master of Arts in Music Pedagogy und den Master of Arts in Composition and Theory der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/132896/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23675"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ d. Master of Arts in Composition and Theory (mit den Vertiefungen
 3 Soweit die BSO keine Regelung enthält, gelten die Bestimmungen der ASO.
 4 Die Ausbildungskonzepte regeln die inhaltlichen Ziele und Grundlagen.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 1
 
@@ -115,7 +115,7 @@ der Zulassung zur fachlichen Eignungsabklärung,
 der fachlichen Eignungsabklärung,
 dem Entscheid über die Zulassung zum Studium.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 Aufnahmeverfahren
 
@@ -197,7 +197,7 @@ fordernisse ergeben.
 2 Die Tages- und Wochenstrukturen orientieren sich am Curriculum, wie es im Studienführer ausgewiesen ist. Ausnahmen können
 sich durch projekt- oder produktionsspezifische Erfordernisse ergeben.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 5
 
@@ -279,7 +279,7 @@ ECTS-Punkte
 2 Sind die Module jenen des Studiengangs gleichwertig, erfolgt eine
 vollständige Anrechnung.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 7
 
@@ -364,7 +364,7 @@ gangs, Wechsel
 gemäss.
 an die ZHdK
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 9
 
@@ -426,14 +426,13 @@ das Transcript of Records sowie ein Zeugnisblatt mit Diplomnote und
 Bewertungen der einzelnen Studienleistungen.
 5 Die Diplomurkunde wird nach Ende des Abschlusssemesters
 erteilt.
-6 Der Masterstudiengang wird je nach gewähltem Master mit folgendem Titel abgeschlossen:
-a. «Master of Arts ZFH in Music Performance mit Vertiefung in
+6 Der Masterstudiengang wird je nach gewähltem Master mit folgendem Titel abgeschlossen:5
+a. «Master of Arts ZHdK in Music Performance mit Vertiefung in
 [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
-b. «Master of Arts ZFH in Specialized Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
-c. «Master of Arts ZFH in Music Pedagogy mit Vertiefung in
-[gewählte Vertiefung] ([gewählter Schwerpunkt])»,
-d. «Master of Arts ZFH in Composition and Theory mit Vertiefung in
-[gewählte Vertiefung] ([gewählter Schwerpunkt])».
+b. «Master of Arts ZHdK in Specialized Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+c. «Master of Arts ZHdK in Music Pedagogy mit Vertiefung in gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+d. «Master of Arts ZHdK in Composition and Theory mit Vertiefung
+in [gewählte Vertiefung] ([gewählter Schwerpunkt])».
 
 H. Schlussbestimmungen
 § 29. Diese Studienordnung ersetzt die Besondere Studienord- Aufhebung bisnung für die Masterstudiengänge Musik der Zürcher Hochschule der herigen Rechts
@@ -442,7 +441,7 @@ Künste vom 1. April 2009.
 tretens für alle Studierenden der Masterstudiengänge Musik.
 2 Bisherige Studienleistungen werden angerechnet.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 11
 
@@ -459,6 +458,8 @@ mit einer zu erbringenden Studienleistung im Umfang von 90 ECTSPunkten gemäss a
 OS 73, 266; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 2 Inkrafttreten: 1. August 2018.
 3 LS 410.411.
-4 LS 414.262.
+4 Obsolet.
+5 Fassung gemäss B vom 24. August 2022 (OS 77, 581; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
 
 12
