@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2323/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7326"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I A/1/1
 
 Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.07.2022)
+Vom 01.05.1988 (Stand 01.01.2023)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -247,9 +247,9 @@ Verfassung:
 
 <sup>1</sup> Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus (Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform. \*
 
-<sup>2</sup> Die Gemeinden sorgen für die stationäre Altersbetreuung. \*
+<sup>2</sup> Der Kanton gewährleistet die ambulante und stationäre Gesundheitsversorgung. \*
 
-<sup>3</sup> Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte übertragen. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Das Gesetz regelt die Aufsicht. \*
 
@@ -1442,6 +1442,8 @@ SBE III/5 372
 | 05.09.2021 | 01.07.2022 | Art. 114 Abs. 1 | geändert | SBE 2022 09 |
 | 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2 | aufgehoben | SBE 2022 09 |
 | 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.01.2023 | Art. 33 Abs. 2 | geändert | SBE 2022 52 |
+| 05.09.2021 | 01.01.2023 | Art. 33 Abs. 3 | aufgehoben | SBE 2022 52 |
 | 01.05.2022 | 01.07.2022 | Art. 62 Abs. 3 | aufgehoben | SBE 2022 29 |
 | 01.05.2022 | 01.07.2022 | Art. 90 Abs. 1, a. | geändert | SBE 2022 29 |
 | 01.05.2022 | 01.07.2022 | Titel 2.1. | geändert | SBE 2022 31 |
@@ -1472,8 +1474,10 @@ SBE III/5 372
 | Art. 33 Abs. 1 | 03.05.2009 | 03.05.2009 | geändert | SBE XI/3 184 |
 | Art. 33 Abs. 2 | 07.05.2006 | 01.01.2011 | geändert | SBE X/2 111 |
 | Art. 33 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 329 |
+| Art. 33 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 52 |
 | Art. 33 Abs. 3 | 07.05.2006 | 01.01.2011 | geändert | SBE X/2 111 |
 | Art. 33 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 329 |
+| Art. 33 Abs. 3 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 52 |
 | Art. 33 Abs. 4 | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 329 |
 | Art. 37 Abs. 3, c. | 03.05.2009 | 01.01.2011 | geändert | SBE XI/2 144 |
 | Art. 38 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
