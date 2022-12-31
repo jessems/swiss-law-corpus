@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.215"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213306/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1596"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.215
 
 Pflegeverordnung (PflV)
-Vom 21. November 2012 (Stand 1. Januar 2022)
+Vom 21. November 2012 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4, 14a Abs. 5,
@@ -289,8 +289,7 @@ nicht der anspruchsberechtigten Person in Rechnung gestellt werden.
 Rechnungsstellung
 1 Die stationären Pflegeeinrichtungen stellen detaillierte, nach Zeitraum, Pflegestufe
 und Positionen (Pflegetarif, Pensionstaxe, Betreuungstaxe, weitere Leistungen) gegliederte, verständliche Rechnungen aus. Die Pflegekosten sind nach den Kostenträgern Krankenversicherer, Gemeinde und anspruchsberechtigte Person aufzuteilen.
-2
-Der Pflegetarif deckt die Pflegeleistungen gemäss Art. 7 der Verordnung des EDI
+2 Der Pflegetarif deckt die Pflegeleistungen gemäss Art. 7 der Verordnung des EDI
 über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) vom 29. September 1995 1) ab. An den Pflegekosten beteiligten sich gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) die Krankenversicherer im Rahmen von Art. 7a
 KLV, die anspruchsberechtigte Person mit der Patientenbeteiligung (§ 14a Abs. 1
 PflG) und die zuständige Gemeinde im Rahmen der Restkosten.
@@ -610,8 +609,7 @@ b)
 die Kostenrechnungen gemäss den Vorgaben des Departements. Es sorgt für
 eine standardisierte Auswertung der Kostenrechnungen. Es kann Dritte damit
 beauftragen.
-2
-Die stationären Leistungserbringer sind zudem verpflichtet, dem Departement
+2 Die stationären Leistungserbringer sind zudem verpflichtet, dem Departement
 a) * bis Ende November die Betreuungs- und Pensionstaxen, die Taxen der Nebenleistung und die Anzahl Ferienbetten bekannt zu geben, die für das folgende
 Jahr gelten sollen,
 b)
@@ -632,7 +630,8 @@ Weise zugänglich machen. *
 2 Es sorgt für die Veröffentlichung von Tarifen und Taxen und stellt diese so dar, dass
 ein Vergleich zwischen den Leistungserbringern möglich ist. Es kann gegenüber den
 Leistungserbringern Standards, Indikatoren und Kriterien für die Benchmark-Vergleiche vorgeben.
-3 Das Departement teilt den betroffenen Leistungserbringern Vorgaben und Richtlinien sowie allfällige Änderungen rechtzeitig in geeigneter Form mit. *
+3
+Das Departement teilt den betroffenen Leistungserbringern Vorgaben und Richtlinien sowie allfällige Änderungen rechtzeitig in geeigneter Form mit. *
 4 Es stellt den Gemeinden die für deren Aufgabenerfüllung erforderlichen Daten in
 geeigneter Form zur Verfügung. Vorbehalten bleiben die in Leistungsvereinbarungen
 getroffenen Abmachungen über die Auskunftspflicht der Leistungserbringer gegenüber den Gemeinden.
@@ -766,8 +765,8 @@ GRÜNENFELDER
 18
 
 301.215
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 06.11.2013
 06.11.2013
 06.11.2013
@@ -1085,8 +1084,8 @@ AGS Fundstelle
 2017/9-24
 2017/9-24
 2018/1-08
-2018/1-08
 2017/9-24
+2018/1-08
 2018/6-02
 2018/6-02
 2018/6-02
@@ -1098,7 +1097,7 @@ AGS Fundstelle
 19
 
 301.215
-Beschluss
+Beschlussdatum
 02.07.2019
 02.07.2019
 02.07.2019
@@ -1110,6 +1109,8 @@ Beschluss
 15.12.2021
 15.12.2021
 15.12.2021
+21.12.2022
+21.12.2022
 
 20
 
@@ -1125,6 +1126,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 
 Element
 § 43 Abs. 1, lit. h)
@@ -1136,6 +1139,8 @@ Anhang 2
 Anhang 3
 § 20 Abs. 1
 § 33 Abs. 1
+Anhang 2
+Anhang 3
 Anhang 2
 Anhang 3
 
@@ -1151,6 +1156,8 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2019/7-04
@@ -1164,6 +1171,8 @@ AGS Fundstelle
 2022/02-01
 2022/02-01
 2022/02-01
+2023/01-01
+2023/01-01
 
 301.215
 Änderungstabelle - Nach Paragraph
@@ -1226,7 +1235,7 @@ Titel 6.
 § 45c
 Anhang 1
 
-Beschluss
+Beschlussdatum
 28.10.2015
 28.10.2015
 04.11.2015
@@ -1501,6 +1510,8 @@ AGS Fundstelle
 Element
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1513,9 +1524,10 @@ Anhang 3
 
 22
 
-Beschluss
+Beschlussdatum
 16.10.2019
 15.12.2021
+21.12.2022
 06.11.2013
 12.08.2015
 10.08.2016
@@ -1525,10 +1537,12 @@ Beschluss
 02.07.2019
 16.10.2019
 15.12.2021
+21.12.2022
 
 Inkrafttreten
 01.01.2020
 01.01.2022
+01.01.2023
 01.01.2014
 01.01.2016
 01.01.2017
@@ -1538,8 +1552,11 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2022
+01.01.2023
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1555,6 +1572,7 @@ Inhalt geändert
 AGS Fundstelle
 2019/7-10
 2022/02-01
+2023/01-01
 2013/7-24
 2015/5-03
 2016/6-06
@@ -1564,6 +1582,7 @@ AGS Fundstelle
 2019/7-04
 2019/7-10
 2022/02-01
+2023/01-01
 
 301.215
 
@@ -1815,9 +1834,9 @@ abgeschlossenen Leistungsvertrags festgelegt (§ 4 Abs. 4 PflG in Verbindung mit
 
 301.215
 
-ANHANG 2 1
+ANHANG 2 1 (Stand 1. Januar 2023)
 Kantonale Tarifordnung für stationäre Pflegeeinrichtungen und Einrichtungen mit dem Angebot Tages- oder Nachtstrukturen
-Gültig ab 1. Januar 2022
+Gültig ab 1. Januar 2023
 Pflegebedarfsstufe
 
 Zeitwert
@@ -1892,8 +1911,8 @@ Restkosten Gemeinde
 Preis pro Stufe*
 (in Franken)
 
-1.80
-15.10
+2.10
+15.90
 23.00
 23.00
 23.00
@@ -1907,29 +1926,29 @@ Preis pro Stufe*
 
 0.00
 0.00
-5.30
-18.50
-31.80
-45.00
-58.20
-71.50
-84.70
-97.90
-111.20
-124.40
-
-11.40
+6.70
+20.50
 34.30
-57.10
-79.90
-102.80
-125.60
-148.40
-171.30
-194.10
-216.90
-239.80
-262.60
+48.10
+61.90
+75.70
+89.50
+103.30
+117.10
+130.90
+
+11.70
+35.10
+58.50
+81.90
+105.30
+128.70
+152.10
+175.50
+198.90
+222.30
+245.70
+269.10
 
 115.20
 115.20
@@ -1943,16 +1962,16 @@ Preis pro Stufe*
 23.00
 23.00
 
-147.20
-170.10
-192.90
-215.70
+154.30
+177.70
+201.10
+224.50
 nach Aufwand
 
-285.40
-308.30
-331.10
-353.90
+292.50
+315.90
+339.30
+362.70
 **
 
 115.20
@@ -1961,14 +1980,14 @@ nach Aufwand
 23.00
 23.00
 
-148.40
-205.40
+155.50
+214.00
 
-286.60
-343.60
+293.70
+352.20
 
-* Stundensatz von Fr. 68.50
-** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 68.50
+* Stundensatz von Fr. 70.20
+** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 70.20
 
 1 Anhang 2 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
 
@@ -1982,45 +2001,45 @@ Seite 2 von 2
 
 301.215
 
-ANHANG 3 1
-Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2022)
+ANHANG 3 1 (Stand 1. Januar 2023)
+Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2023)
 
 Dezentrale Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause
 Leistungsart gemäss
 
-Differenz 2, 3
+Differenz 1
 
 Normkosten /
 
 Versichererbeitrag /
 
-Stunden in Franken 1
+Stunden in Franken
 
 Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-105.10
+107.70
 
 76.90
 
-28.20
+30.80
 
 Art. 7 Abs. 2 lit. b
 
-96.70
+99.10
 
 63.00
 
-33.70
+36.10
 
 Art. 7 Abs. 2 lit. c
 
-84.60
+86.70
 
 52.60
 
-32.00
+34.10
 
 KLV
 
@@ -2028,88 +2047,82 @@ Räumlich begrenzte Leistungserbringung durch Organisationen der Krankenpflege u
 Hause
 Leistungsart gemäss
 
-Differenz 2, 3
+Differenz 1
 
 Normkosten /
 
 Versichererbeitrag /
 
-Stunden in Franken 1
+Stunden in Franken
 
 Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-103.10
+105.70
 
 76.90
 
-26.20
+28.80
 
 Art. 7 Abs. 2 lit. b
 
-90.50
+92.80
 
 63.00
 
-27.50
+29.80
 
 Art. 7 Abs. 2 lit. c
 
-82.30
+84.40
 
 52.60
 
-29.70
+31.80
 
 KLV
 
 Leistungserbringung durch selbständig tätige Pflegefachpersonen
 Leistungsart gemäss
 
-Differenz 2, 3
+Differenz 1
 
 Normkosten /
 
 Versichererbeitrag /
 
-Stunden in Franken 1
+Stunden in Franken
 
 Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-106.00
+108.70
 
 76.90
 
-29.10
+31.80
 
 Art. 7 Abs. 2 lit. b
 
-100.10
+102.60
 
 63.00
 
-37.10
+39.60
 
 Art. 7 Abs. 2 lit. c
 
-96.80
+99.20
 
 52.60
 
-44.20
+46.60
 
 KLV
 
-1 Ohne Kosten für Mittel und Gegenstände.
-2 Ohne Kosten für Mittel und Gegenstände. Während der Übergangsphase bis 30. September 2022 sind die Mittel und
-
-Gegenstände der Liste C von den Gemeinden anhand von Einzelleistungsverrechnungen zusätzlich zu den Restkosten zu
-übernehmen. Die Mittel und Gegenstände der Liste B sind direkt den Versicherern in Rechnung zu stellen.
-3 Die Differenz zwischen den Normkosten und dem Beitrag der Versicherer wird durch die anspruchsberechtigte Person und
-
+1 Die Differenz zwischen den Normkosten und dem Beitrag der Versicherer wird durch die anspruchsberechtigte Person und
 die Wohnsitzgemeinde getragen. Die Patientenbeteiligung beträgt 20 % des Beitrags des Versicherers, jedoch höchstens den
 Differenzbetrag. Zusätzlich wird die Patientenbeteiligung gemäss § 32 Abs. 1 der Pflegeverordnung auf Fr. 15.35 pro Tag
 limitiert.
