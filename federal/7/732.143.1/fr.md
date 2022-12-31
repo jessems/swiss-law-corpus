@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/377"
 title: "Ordonnance du 9 juin 2006 sur les qualifications du personnel des installations nucléaires (OQPN)"
 short: "OQPN"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-377-20090101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-377-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les qualifications du personnel <br>des installations nucléa
 
 (OQPN)
 
-du 9 juin 2006 (Etat le 1<sup>er</sup> janvier 2009)
+du 9 juin 2006 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -306,7 +306,7 @@ Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, OENu
 
 <sup>2</sup> Une formation spécifique à l’installation doit lui être dispensée en vue de l’accomplissement de ses tâches.
 
-# Chapitre 4 Evaluation des aptitudes personnelles et de l’état de santé
+# Chapitre 4 Évaluation des aptitudes personnelles et de l’état de santé
 
 ###### Art. 23 Aptitudes personnelles
 
@@ -320,15 +320,17 @@ Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, OENu
 
 <sup>5</sup> L’IFSN peut consulter lesdits documents.[^37]
 
-###### Art. 24 Etat de santé
+###### Art. 24[^38] État de santé
 
-<sup>1</sup> L’examen de santé vise à vérifier que les exigences spécifiques à la fonction, requises pour une exploitation sûre des installations nucléaires, telles qu’une faculté de perception suffisante, la capacité de travailler en horaire continu et l’absence de dépendance envers des substances psychotropes, sont remplies.
+<sup>1</sup> L’examen de santé vise à vérifier que les exigences spécifiques à la fonction, requises pour une exploitation sûre des installations nucléaires, telles qu’une faculté de perception suffisante, la capacité à travailler en horaire continu et l’absence de dépendance envers des substances psychotropes, sont remplies.
 
-<sup>2</sup> Un médecin–conseil de la CNA examine chaque année l’état de santé du personnel des installations nucléaires dans le cadre d’un examen préventif de médecine du travail. Il transmet le résultat de l’examen à la CNA.
+<sup>2</sup> Un médecin examine chaque année l’état de santé du personnel des installations nucléaires. S’il n’est pas médecin du travail, il transmet le résultat des examens à un tel spécialiste.
 
-<sup>3</sup> La CNA juge de l’état de santé du personnel et notifie par écrit le résultat de sa décision au titulaire de l’autorisation. Celui-ci intègre la notification dans ses documents au sens de l’art. 37.
+<sup>3</sup> Le médecin du travail évalue l’état de santé du personnel sur la base des examens réalisés. Il transmet l’évaluation au titulaire de l’autorisation.
 
-<sup>4</sup> L’IFSN peut consulter lesdits documents.[^38]
+<sup>4</sup> Le titulaire de l’autorisation intègre l’évaluation médicale dans ses documents, conformément à l’art. 37. Il juge sur cette base de l’état de santé du personnel et consigne le résultat dans ses documents.
+
+<sup>5</sup> L’IFSN peut consulter lesdits documents.
 
 # Chapitre 5 Agrément du personnel d’exploitation
 
@@ -618,53 +620,53 @@ Les exigences relatives à la formation préalable et à l’expérience ne s’
 [^1]: RS 732.1
 [^2]: RS 814.50
 [^3]: RS 732.11
-[^4]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^4]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^5]: RS 732.11
-[^6]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^7]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^8]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^9]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^6]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^7]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^8]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^9]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^10]: RS 412.10
-[^11]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^12]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^13]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^14]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^15]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^16]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^17]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^18]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^11]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^12]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^13]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^14]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^15]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^16]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^17]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^18]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^19]: RS 412.10
-[^20]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^21]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^22]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^23]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^24]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^20]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^21]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^22]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^23]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^24]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^25]: RS 732.11
-[^26]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^26]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^27]: RS 412.10
-[^28]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^29]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^28]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^29]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^30]: RS 412.10
-[^31]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^32]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^31]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^32]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^33]: RS 732.11
 [^34]: RS 732.11
-[^35]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^36]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^37]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^38]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^39]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^40]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^41]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^42]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^43]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^35]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^36]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^37]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 799).
+[^39]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^40]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^41]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^42]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^43]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^44]: RS 732.143.3
-[^45]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^46]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^47]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^48]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^49]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^50]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^45]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^46]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^47]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^48]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^49]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^50]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^51]: RS 732.143.3
 [^52]: RS 235.1
-[^53]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^53]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).

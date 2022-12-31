@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/377"
 title: "Verordnung vom 9. Juni 2006 über die Anforderungen an das Personal von Kernanlagen (VAPK)"
 short: "VAPK"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2006-377-20090101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-377-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Anforderungen an das Personal von Kernanlagen
 
 (VAPK)
 
-vom 9. Juni 2006 (Stand am 1. Januar 2009)
+vom 9. Juni 2006 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -320,15 +320,17 @@ Der Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Arti
 
 <sup>5</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^37]
 
-###### Art. 24 Gesundheitliche Eignung
+###### Art. 24[^38] Gesundheitliche Eignung
 
 <sup>1</sup> Die Überprüfung der gesundheitlichen Eignung dient dem Nachweis, dass die für den sicheren Betrieb einer Kernanlage nötigen funktionsspezifischen gesundheitlichen Voraussetzungen erfüllt sind, wie ausreichendes Wahrnehmungsvermögen, Schichtdiensttauglichkeit und keine Abhängigkeit von psychotropen Substanzen.
 
-<sup>2</sup> Ein Vertrauensarzt oder eine Vertrauensärztin der Suva untersucht jährlich im Rahmen der arbeitsmedizinischen Vorsorgeuntersuchungen die gesundheitliche Eignung des Personals von Kernanlagen. Er oder sie leitet das Ergebnis der Untersuchungen an die Suva weiter.
+<sup>2</sup> Ein Arzt oder eine Ärztin untersucht jährlich die gesundheitliche Eignung des Personals von Kernanlagen. Ist er oder sie nicht Facharzt oder Fachärztin für Arbeitsmedizin, so leitet er oder sie das Ergebnis der Untersuchungen an einen Facharzt oder eine Fachärztin für Arbeitsmedizin weiter
 
-<sup>3</sup> Die Suva entscheidet über die gesundheitliche Eignung und teilt das Ergebnis ihres Entscheides dem Bewilligungsinhaber schriftlich mit. Dieser nimmt die Mitteilung in seine Dokumentation nach Artikel 37 auf.
+<sup>3</sup> Der Facharzt oder die Fachärztin für Arbeitsmedizin beurteilt aufgrund der durchgeführten Untersuchungen die gesundheitliche Eignung des Personals. Er oder sie leitet die Beurteilung dem Bewilligungsinhaber weiter.
 
-<sup>4</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^38]
+<sup>4</sup> Der Bewilligungsinhaber nimmt die arbeitsmedizinische Beurteilung in seine Dokumentation nach Artikel 37 auf. Er entscheidet gestützt darauf über die gesundheitliche Eignung des Personals und hält das Ergebnis in seiner Dokumentation fest.
+
+<sup>5</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.
 
 # 5. Kapitel: Zulassung des Betriebspersonals
 
@@ -618,53 +620,53 @@ Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 [^1]: SR 732.1
 [^2]: SR 814.50
 [^3]: SR 732.11
-[^4]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^4]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^5]: SR 732.11
-[^6]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^7]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^8]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^9]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^6]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^7]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^8]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^9]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^10]: SR 412.10
-[^11]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^12]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^13]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^14]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^15]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^16]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^17]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^18]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^11]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^12]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^13]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^14]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^15]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^16]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^17]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^18]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^19]: SR 412.10
-[^20]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^21]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^22]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^23]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^24]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^20]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^21]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^22]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^23]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^24]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^25]: SR 732.11
-[^26]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^26]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^27]: SR 412.10
-[^28]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^29]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^28]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^29]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^30]: SR 412.10
-[^31]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^32]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^31]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^32]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^33]: SR 732.11
 [^34]: SR 732.11
-[^35]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^36]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^37]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^38]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^39]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^40]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^41]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^42]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^43]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^35]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^36]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^37]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^38]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 799).
+[^39]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^40]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^41]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^42]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^43]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^44]: SR 732.143.3
-[^45]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^46]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^47]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^48]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^49]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^50]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^45]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^46]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^47]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^48]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^49]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^50]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^51]: SR 732.143.3
 [^52]: SR 235.1
-[^53]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^53]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
