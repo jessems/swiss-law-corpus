@@ -1,80 +1,57 @@
 ---
 jurisdiction: "NE"
 number: "822.312"
-title: "Arrêté fixant le taux de cotisation de la Caisse cantonale de compensation pour allocations familiales"
+title: "Arrêté fixant le taux de cotisation de la Caisse cantonale de compensation pour allocation familiales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/222571/fr"
+version: "2023-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/822.312.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10937"
-format: "pdf"
+format: "portal-html"
 ---
 
-822.312
-28
-septembre
-2009
+18 novembre 2022
 
-Arrêté
-fixant le taux de cotisation de la Caisse cantonale de
-compensation pour allocations familiales
+Arrêté fixant le taux de cotisation de la Caisse cantonale de compensation pour allocation familiales
 
-Etat au
-1er janvier 2013
+[^1]
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
-vu l'ordonnance fédérale sur les allocations familiales (OAFam), du 31 octobre
-20072);
-vu la loi d’introduction de la loi fédérale sur les allocations familiales (LILAFam),
-du 3 septembre 20083);
-vu le règlement d’exécution de la loi d’introduction de la loi fédérale sur les
-allocations familiales (RELILAFam), du 15 décembre 20084);
-sur la proposition du conseiller d'Etat, chef du Département de l’économie,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Financement
+vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 2006[^2] ;
 
-Article premier5) Le taux de cotisation au sens de l'article 23 LILAFam pour la
-Caisse cantonale de compensation pour allocations familiales est de 2.2% pour
-l'année 2009 et de 2.1% dès le 1er janvier 2010.
-2
+vu l'ordonnance fédérale sur les allocations familiales (OAFam), du 31 octobre 2007[^3] ;
 
-Les affiliés de la Caisse cantonale de compensation pour allocations familiales
-présentant une masse salariale annuelle supérieure à 10.000.000 francs (10
-millions de francs) et dont le ratio entre les prestations versées et les
-contributions encaissées est inférieur à 50% (cinquante pourcent) bénéficient
-d'une réduction du taux de cotisation de 0,4 points de pourcentage.
-Abrogation
+vu la loi d'introduction de la loi fédérale sur les allocations familiales (LILAFam), du 3 septembre 2008[^4] ;
 
-Art. 2 L’arrêté fixant le taux des contributions des membres de la Caisse
-cantonale de compensation pour allocations familiales, du 2 octobre 19796), est
-abrogé.
+vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales (RELILAFam), du 15 décembre 2008[^5] ;
 
-Exécution
+sur la proposition de la conseillère d'État, cheffe du Département de l'emploi et de la cohésion sociale,
 
-Art. 3 La Caisse cantonale de compensation pour allocations familiales est
-chargée de l’application du présent arrêté.
+arrête :
 
-Entrée en vigueur
-et publication
+###### Article premier Financement
 
-Art. 4
+<sup>1</sup> Le taux de cotisation en sens de l'article 23 LILAFam pour la Caisse cantonale de compensation pour allocations familiales est de 1.9% dès le 1<sup>er</sup> janvier 2023.
 
-1
+<sup>2</sup> Les affiliés de la Caisse cantonale de compensation pour allocations familiales présentant une masse salariale annuelle supérieure à 10.000.000 francs (10 millions de francs) et dont le ratio entre les prestations versées et les contributions encaissées est inférieur à 50% (cinquante pourcent) bénéficient d'une réduction du taux de cotisation de 0.4 point de pourcentage.
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2009.
+###### Art. 2 Abrogation
 
-2
+L'arrêté fixant le taux de cotisation de la Caisse cantonale de compensation pour allocations familiales, du 26 septembre 2022[^6], est abrogé.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 3 Exécution
 
-FO 2009 No 39
-1) RS 836.2
-2) RS 836.21
-3) RSN 822.10
-4) RSN 822.101
-5) Introduit selon A du 15 août 2012 (FO 2012 N° 33) avec effet au 1 er janvier 2013
-6) RLN VII 451
+La Caisse cantonale de compensation pour allocations familiales est chargée de l'application du présent arrêté.
 
-1
+###### Art. 4 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent arrêté entre en vigueur au 1<sup>er</sup> janvier 2023.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2022 No 47
+[^2]: RS 836.2
+[^3]: RS 836.21
+[^4]: RSN 822.10
+[^5]: RSN 822.101
+[^6]: FO 2022 N° 39
