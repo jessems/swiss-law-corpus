@@ -3,294 +3,147 @@ jurisdiction: "ZG"
 number: "414.192"
 title: "Promotionsordnung für die Fachmittelschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189582/de"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.192/versions/2379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20927"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Zug
 
 414.192
 
 Promotionsordnung für die Fachmittelschule
-Vom 16. März 2005 (Stand 1. August 2020)
+
+Vom 16. März 2005 (Stand 1. Januar 2023)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
-gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
-27. September 19901), *
+
+gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom 27. September 1990[^1], \*
+
 beschliesst:
-§ 1*
-Zeugnis
-1
-Die Leistungsbeurteilungen erfolgen auf einer Notenskala von 1 bis 6. *
-2
-Die Fachnoten ergeben sich aus dem arithmetischen Mittel der einzelnen
-Beurteilungen und werden auf halbe Noten gerundet. *
-3
-Die Lernenden erhalten am Ende des ersten Semesters jedes Schuljahres
-ein Notenzeugnis mit informativem Charakter; es ist nicht promotionswirksam. Das Zeugnis enthält Angaben über die Leistungen in den einzelnen Fächern für das abgelaufene Semester und bestätigt den Besuch des Unterrichts in weiteren Fächern.
-4
-Ergibt das Zeugnis eine für den weiteren Ausbildungsverlauf ungünstige
-Prognose, so wird dies der betreffenden Schülerin bzw. dem betreffenden
-Schüler von der Schulleitung schriftlich mitgeteilt. Zudem führt die zuständige Klassenlehrperson mit der Schülerin bzw. dem Schüler ein Gespräch
-zur Klärung der Gründe und über die allenfalls zu treffenden Massnahmen.
-5
-Am Ende des zweiten Semesters jedes Schuljahres erhalten die Lernenden
-das promotionswirksame Jahreszeugnis. Es enthält auch den Promotionsentscheid. Die Jahresnote in den einzelnen Fächern entspricht dem arithmetischen Mittel aus allen erteilten Prüfungsnoten und wird auf halbe Noten gerundet. *
-§ 2 a.F. * …
 
-1)
+###### § 1 \* Zeugnis
 
-BGS 414.11
+<sup>1</sup> Die Leistungsbeurteilungen erfolgen auf einer Notenskala von 1 bis 6. \*
+
+<sup>2</sup> Die Fachnoten ergeben sich aus dem arithmetischen Mittel der einzelnen Beurteilungen und werden auf halbe Noten gerundet. \*
+
+<sup>2a</sup> Der Durchschnitt der Fachnoten wird auf die Dezimalstelle gerundet. \*
+
+<sup>3</sup> Die Lernenden erhalten am Ende des ersten Semesters jedes Schuljahres ein Notenzeugnis mit informativem Charakter; es ist nicht promotionswirksam. Das Zeugnis enthält Angaben über die Leistungen in den einzelnen Fächern für das abgelaufene Semester und bestätigt den Besuch des Unterrichts in weiteren Fächern.
+
+<sup>4</sup> Ergibt das Zeugnis eine für den weiteren Ausbildungsverlauf ungünstige Prognose, so wird dies der betreffenden Schülerin bzw. dem betreffenden Schüler von der Schulleitung schriftlich mitgeteilt. Zudem führt die zuständige Klassenlehrperson mit der Schülerin bzw. dem Schüler ein Gespräch zur Klärung der Gründe und über die allenfalls zu treffenden Massnahmen.
+
+<sup>5</sup> Am Ende des zweiten Semesters jedes Schuljahres erhalten die Lernenden das promotionswirksame Jahreszeugnis. Es enthält auch den Promotionsentscheid. Die Jahresnote in den einzelnen Fächern entspricht dem arithmetischen Mittel aus allen erteilten Prüfungsnoten und wird auf halbe Noten gerundet. \*
+
+###### § 2 a.F. \* …
+
+###### § 2 Promotionsentscheide
+
+<sup>1</sup> Die Promotionskonferenz entscheidet am Ende des ersten und zweiten Schuljahres über die Promotion.
+
+<sup>2</sup> Promotionsentscheide sind die Beförderung, die Nichtbeförderung und die Entlassung aus der Schule.
+
+<sup>3</sup> Die Entscheide basieren auf den Beurteilungen gemäss § 1. Beurteilungsperiode ist das jeweils vorangegangene Schuljahr.
+
+###### § 3 \* Promotionsfächer
+
+<sup>1</sup> Promotionsfächer in der 1. Klasse sind Deutsch, zwei Fremdsprachen (aus Englisch, Französisch und Italienisch), Mathematik, Biologie, Physik, das Mittel der Einzelwertungen aus Informatik und Medienkunde, das Mittel der Einzelwertungen aus Geschichte, Geographie sowie Staat und Gesellschaft, Sozialwissenschaften (Psychologie), das Mittel der Einzelwertungen aus Bildnerischem Gestalten/Kunstgeschichte/Musik und Sport. \*
+
+<sup>2</sup> Promotionsfächer in der 2. Klasse im Berufsfeld Gesundheit sind Deutsch, zwei Fremdsprachen (aus Englisch, Französisch und Italienisch), Mathematik, das Mittel der Einzelwertungen aus Biologie und Gesundheitslehre, Chemie, das Mittel der Einzelwertungen aus Geschichte und Geographie, das Mittel der Einzelwertungen aus Psychologie und Philosophie, das Mittel der Einzelwertungen aus Wirtschaft und Recht sowie Staat und Gesellschaft, das Mittel der Einzelwertungen aus Bildnerischem Gestalten/Musik/Kunstgeschichte und Sport. \*
+
+<sup>3</sup> Promotionsfächer in der 2. Klasse im Berufsfeld Pädagogik und Soziale Arbeit sind Deutsch, zwei Fremdsprachen (aus Englisch, Französisch und Italienisch), Mathematik, Biologie, Chemie, das Mittel der Einzelwertungen aus Geschichte und Geografie, das Mittel der Einzelwertungen aus Psychologie und Philosophie, das Mittel der Einzelwertungen aus Wirtschaft und Recht sowie Staat und Gesellschaft, das Mittel der Einzelwertungen aus Bildnerischem Gestalten/Musik/Kunstgeschichte und Sport. \*
+
+###### § 4 Promotionsbedingungen
+
+<sup>1</sup> Schülerinnen und Schüler werden am Ende des Schuljahres in die nächst höhere Klasse befördert, wenn
+
+- a) der Durchschnitt der Fachnoten mindestens 4,0 beträgt;
+- b) höchstens drei Fachnoten ungenügend sind;
+- c) das Zeugnis nicht mehr als zwei Mangelpunkte aufweist. Die Mangelpunkte ergeben sich aus der Differenz zwischen der Note 4 und tieferen Werten.
+
+<sup>2</sup> Liegen gewichtige Gründe vor, kann die Promotionskonferenz Schülerinnen und Schüler, welche die Voraussetzungen von Absatz 1 nicht erfüllen, befördern, wenn ihnen für das Erreichen der Lernziele der entsprechenden Klasse eine günstige Prognose gestellt werden kann.
+
+###### § 5 Repetition
+
+<sup>1</sup> Schülerinnen und Schüler, die nicht befördert werden, haben die Möglichkeit, die 2. und 3. Klasse zu repetieren.
+
+<sup>2</sup> Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Die Promotionskonferenz kann aber auf Antrag und in Einzelfällen eine Wiederholung bewilligen.
+
+<sup>3</sup> Die freiwillige Repetition gilt als Nichtpromotion. \*
+
+###### § 6 Wegweisung
+
+<sup>1</sup> Wer das 1. Jahr repetiert, muss im Zeugnis des Wintersemesters die Promotionsbedingungen erfüllen. Andernfalls muss sie oder er die Schule verlassen. Auf Antrag der Schülerin bzw. des Schülers kann der Lehrerkonvent unter bestimmten Bedingungen während des Sommersemesters eine Hospitation bewilligen.
+
+<sup>2</sup> Schülerinnen und Schüler, die nach bereits einmal erfolgter Nichtbeförderung die Voraussetzungen von § 4 wiederum nicht erfüllen, müssen die Schule verlassen. Dies gilt auch bei freiwilliger Repetition.
+
+<sup>3</sup> Bei Nichtbestehen der Abschlussprüfung kann das 3. Jahr einmal wiederholt werden, auch wenn früher bereits einmal eine Repetition stattgefunden hat.
+
+###### § 7 Promotionskonferenz
+
+<sup>1</sup> Die Promotionskonferenz entscheidet über die Promotion vom einen Schuljahr ins nächste, über die Repetition und über die Entlassung aus der Schule aufgrund der Bestimmungen dieses Reglementes.
+
+<sup>2</sup> Stimmrecht in der Promotionskonferenz haben die Schulleitung und jene Lehrpersonen, die die betroffene Schülerin bzw. den betroffenen Schüler in den Promotionsfächern unterrichten. Für Entscheide gilt das einfache Mehr der Anwesenden. Bei Stimmengleichheit wird zugunsten der Schülerin bzw. des Schülers entschieden.
+
+<sup>3</sup> Die Promotionskonferenzen werden von einem Mitglied der Schulleitung geleitet.
+
+###### § 8 \* …
+
+###### § 8a \* Rechtsmittel
+
+<sup>1</sup> Der Rechtsschutz gegen Entscheide gestützt auf die vorliegende Promotionsordnung richtet sich nach den Bestimmungen der Rechtspflege des Schulgesetzes vom 27. September 1990[^2].
+
+###### § 9 \* …
 
 GS 28, 401
 
-1
+# Änderungstabelle - Nach Beschluss
 
-414.192
-§ 2
-Promotionsentscheide
-1
-Die Promotionskonferenz entscheidet am Ende des ersten und zweiten
-Schuljahres über die Promotion.
-2
-Promotionsentscheide sind die Beförderung, die Nichtbeförderung und die
-Entlassung aus der Schule.
-3
-Die Entscheide basieren auf den Beurteilungen gemäss § 1. Beurteilungsperiode ist das jeweils vorangegangene Schuljahr.
-§ 3*
-Promotionsfächer
-1
-Promotionsfächer in der 1. Klasse sind Deutsch, zwei Fremdsprachen (aus
-Englisch, Italienisch, Französisch), das Mittel der Einzelwertungen aus Informatik/Medienkunde, Mathematik, Integrierte Naturwissenschaften, Physik, Geschichte, Gesellschaftskunde, Psychologie, Sport sowie das Mittel
-der Einzelwertungen aus Gestalten/Musik/Kunstgeschichte. *
-2
-Promotionsfächer in der 2. Klasse im Berufsfeld Gesundheit sind Deutsch,
-zwei Fremdsprachen (aus Englisch, Italienisch, Französisch), Mathematik,
-Integrierte Naturwissenschaften, Geschichte, Volkswirtschaft/Betriebswirtschaft/Recht, Philosophie, das Mittel der Einzelwertungen aus
-Gestalten/Musik/Kunstgeschichte, Sport, sowie die folgenden berufsfeldbezogenen Fächer: Chemie, Gesellschaftskunde und Psychologie. *
-3
-Promotionsfächer in der 2. Klasse im Berufsfeld Pädagogik und Soziale
-Arbeit sind Deutsch, zwei Fremdsprachen (aus Englisch, Italienisch, Französisch), Mathematik, Integrierte Naturwissenschaften, Geschichte, Volkswirtschaft/Betriebswirtschaft/Recht, Philosophie, Sport, sowie die folgenden berufsfeldbezogenen Fächer: das Mittel der Einzelwertungen
-Gestalten/Musik/Kunstgeschichte, Gesellschaftskunde, Psychologie, Chemie. *
-§ 4
-Promotionsbedingungen
-1
-Schülerinnen und Schüler werden am Ende des Schuljahres in die nächst
-höhere Klasse befördert, wenn
-a) der Durchschnitt der Fachnoten mindestens 4,0 beträgt;
-b) höchstens drei Fachnoten ungenügend sind;
-c) das Zeugnis nicht mehr als zwei Mangelpunkte aufweist. Die Mangelpunkte ergeben sich aus der Differenz zwischen der Note 4 und tieferen Werten.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 16.03.2005 | 01.08.2005 | Erlass | Erstfassung | GS 28, 401 |
+| 26.09.2007 | 06.10.2007 | § 1 | totalrevidiert | GS 29, 347 |
+| 26.09.2007 | 06.10.2007 | § 2 a.F. | aufgehoben | GS 29, 347 |
+| 22.12.2008 | 01.01.2009 | § 8 | aufgehoben | GS 29, 1065 |
+| 17.09.2010 | 01.08.2010 | § 3 | totalrevidiert | GS 30, 611 |
+| 10.04.2020 | 01.08.2020 | Ingress | geändert | GS 2020/039 |
+| 10.04.2020 | 01.08.2020 | § 1 Abs. 1 | geändert | GS 2020/039 |
+| 10.04.2020 | 01.08.2020 | § 1 Abs. 2 | geändert | GS 2020/039 |
+| 10.04.2020 | 01.08.2020 | § 1 Abs. 5 | geändert | GS 2020/039 |
+| 10.04.2020 | 01.08.2020 | § 3 Abs. 1 | geändert | GS 2020/039 |
+| 10.04.2020 | 01.08.2020 | § 3 Abs. 2 | geändert | GS 2020/039 |
+| 10.04.2020 | 01.08.2020 | § 3 Abs. 3 | geändert | GS 2020/039 |
+| 07.11.2022 | 01.01.2023 | § 1 Abs. 2a | eingefügt | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 3 Abs. 1 | geändert | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 3 Abs. 2 | geändert | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 3 Abs. 3 | geändert | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 5 Abs. 3 | eingefügt | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 8a | eingefügt | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 9 | aufgehoben | GS 2022/053 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-414.192
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.2005 | 01.08.2005 | Erstfassung | GS 28, 401 |
+| Ingress | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 1 | 26.09.2007 | 06.10.2007 | totalrevidiert | GS 29, 347 |
+| § 1 Abs. 1 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 1 Abs. 2 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 1 Abs. 2a | 07.11.2022 | 01.01.2023 | eingefügt | GS 2022/053 |
+| § 1 Abs. 5 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 2 a.F. | 26.09.2007 | 06.10.2007 | aufgehoben | GS 29, 347 |
+| § 3 | 17.09.2010 | 01.08.2010 | totalrevidiert | GS 30, 611 |
+| § 3 Abs. 1 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 3 Abs. 1 | 07.11.2022 | 01.01.2023 | geändert | GS 2022/053 |
+| § 3 Abs. 2 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 3 Abs. 2 | 07.11.2022 | 01.01.2023 | geändert | GS 2022/053 |
+| § 3 Abs. 3 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 3 Abs. 3 | 07.11.2022 | 01.01.2023 | geändert | GS 2022/053 |
+| § 5 Abs. 3 | 07.11.2022 | 01.01.2023 | eingefügt | GS 2022/053 |
+| § 8 | 22.12.2008 | 01.01.2009 | aufgehoben | GS 29, 1065 |
+| § 8a | 07.11.2022 | 01.01.2023 | eingefügt | GS 2022/053 |
+| § 9 | 07.11.2022 | 01.01.2023 | aufgehoben | GS 2022/053 |
 
-Liegen gewichtige Gründe vor, kann die Promotionskonferenz Schülerinnen und Schüler, welche die Voraussetzungen von Absatz 1 nicht erfüllen,
-befördern, wenn ihnen für das Erreichen der Lernziele der entsprechenden
-Klasse eine günstige Prognose gestellt werden kann.
-§ 5
-Repetition
-1
-Schülerinnen und Schüler, die nicht befördert werden, haben die Möglichkeit, die 2. und 3. Klasse zu repetieren.
-2
-Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich.
-Die Promotionskonferenz kann aber auf Antrag und in Einzelfällen eine
-Wiederholung bewilligen.
-§ 6
-Wegweisung
-1
-Wer das 1. Jahr repetiert, muss im Zeugnis des Wintersemesters die Promotionsbedingungen erfüllen. Andernfalls muss sie oder er die Schule verlassen. Auf Antrag der Schülerin bzw. des Schülers kann der Lehrerkonvent
-unter bestimmten Bedingungen während des Sommersemesters eine Hospitation bewilligen.
-2
-Schülerinnen und Schüler, die nach bereits einmal erfolgter Nichtbeförderung die Voraussetzungen von § 4 wiederum nicht erfüllen, müssen die
-Schule verlassen. Dies gilt auch bei freiwilliger Repetition.
-3
-Bei Nichtbestehen der Abschlussprüfung kann das 3. Jahr einmal wiederholt werden, auch wenn früher bereits einmal eine Repetition stattgefunden
-hat.
-§ 7
-Promotionskonferenz
-1
-Die Promotionskonferenz entscheidet über die Promotion vom einen
-Schuljahr ins nächste, über die Repetition und über die Entlassung aus der
-Schule aufgrund der Bestimmungen dieses Reglementes.
-2
-Stimmrecht in der Promotionskonferenz haben die Schulleitung und jene
-Lehrpersonen, die die betroffene Schülerin bzw. den betroffenen Schüler in
-den Promotionsfächern unterrichten. Für Entscheide gilt das einfache Mehr
-der Anwesenden. Bei Stimmengleichheit wird zugunsten der Schülerin bzw.
-des Schülers entschieden.
-3
-Die Promotionskonferenzen werden von einem Mitglied der Schulleitung
-geleitet.
-§ 8*
-
-…
-3
-
-414.192
-§ 9
-Inkrafttreten
-1
-Diese Promotionsordnung tritt auf den 1. August 2005 in Kraft.
-2
-Die Promotionsordnung für die Diplommittelschule vom 28. Januar 20021)
-wird auf den 31. Juli 2005 aufgehoben.
-
-1)
-
-4
-
-GS 27, 505
-
-414.192
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.03.2005
-26.09.2007
-26.09.2007
-22.12.2008
-17.09.2010
-10.04.2020
-10.04.2020
-10.04.2020
-10.04.2020
-10.04.2020
-10.04.2020
-10.04.2020
-
-Inkrafttreten
-01.08.2005
-06.10.2007
-06.10.2007
-01.01.2009
-01.08.2010
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Element
-Erlass
-§1
-§ 2 a.F.
-§8
-§3
-Ingress
-§ 1 Abs. 1
-§ 1 Abs. 2
-§ 1 Abs. 5
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-
-Änderung
-Erstfassung
-totalrevidiert
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 28, 401
-GS 29, 347
-GS 29, 347
-GS 29, 1065
-GS 30, 611
-GS 2020/039
-GS 2020/039
-GS 2020/039
-GS 2020/039
-GS 2020/039
-GS 2020/039
-GS 2020/039
-
-5
-
-414.192
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-§1
-§ 1 Abs. 1
-§ 1 Abs. 2
-§ 1 Abs. 5
-§ 2 a.F.
-§3
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-§8
-
-6
-
-Beschluss
-16.03.2005
-10.04.2020
-26.09.2007
-10.04.2020
-10.04.2020
-10.04.2020
-26.09.2007
-17.09.2010
-10.04.2020
-10.04.2020
-10.04.2020
-22.12.2008
-
-Inkrafttreten
-01.08.2005
-01.08.2020
-06.10.2007
-01.08.2020
-01.08.2020
-01.08.2020
-06.10.2007
-01.08.2010
-01.08.2020
-01.08.2020
-01.08.2020
-01.01.2009
-
-Änderung
-Erstfassung
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-
-GS Fundstelle
-GS 28, 401
-GS 2020/039
-GS 29, 347
-GS 2020/039
-GS 2020/039
-GS 2020/039
-GS 29, 347
-GS 30, 611
-GS 2020/039
-GS 2020/039
-GS 2020/039
-GS 29, 1065
+[^1]: BGS 414.11
+[^2]: BGS 412.11
