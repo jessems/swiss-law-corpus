@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.421"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/227803/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12972"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 415.421
 Zentralschweizer Fachhochschul-Verordnung
 (ZFHVo)
-vom 14. Dezember 2012 (Stand 1. Januar 2021)
+vom 14. Dezember 2012 (Stand 1. Januar 2023)
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 19 Absatz 1b der Zentralschweizer FachhochschulVereinbarung vom 15. September 20111),
 beschliesst:
@@ -158,6 +158,11 @@ Jahr bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
 3
 
 415.421
+Davon ausgenommen sind Mietverträge für Studierendenwohnungen,
+welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat
+abschliessen kann. *
+2
+
 Art. 11
 
 Infrastrukturplanung und Liegenschaftenbewirtschaftung
@@ -185,6 +190,14 @@ Inkrafttreten
 Die Verordnung tritt am 1. Januar 2013 in Kraft. Sie ist zu veröffentlichen.
 1
 
+Informationen zum Erlass:
+Ursprüngliche Fundstelle: OGS 2012, 85
+geändert durch
+- Nachtrag vom 19. März 2021, in Kraft rückwirkend seit 1. Januar 2021
+(OGS 2021, 16),
+- Nachtrag vom 22. Dezember 2022, in Kraft seit 1. Januar 2023 (OGS
+2023, 9)
+
 4
 
 415.421
@@ -203,22 +216,27 @@ Fundstelle
 14.12.2012
 19.03.2021
 19.03.2021
+22.12.2022
 
 01.01.2013
 01.01.2021
 01.01.2021
+01.01.2023
 
 Erlass
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 10 Abs. 2
 
 Erstfassung
 geändert
+eingefügt
 eingefügt
 
 OGS 2012, 85
 OGS 2021, 16
 OGS 2021, 16
+OGS 2023, 9
 
 5
 
@@ -238,21 +256,26 @@ Fundstelle
 Erlass
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 10 Abs. 2
 
 14.12.2012
 19.03.2021
 19.03.2021
+22.12.2022
 
 01.01.2013
 01.01.2021
 01.01.2021
+01.01.2023
 
 Erstfassung
 geändert
+eingefügt
 eingefügt
 
 OGS 2012, 85
 OGS 2021, 16
 OGS 2021, 16
+OGS 2023, 9
 
 6
