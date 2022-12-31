@@ -3,239 +3,200 @@ jurisdiction: "ZH"
 number: "414.253.515"
 title: "Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207770/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.515-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23588"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Masterstudiengang in Angewandter Psychologie – ZHAW
+Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.515
+(vom 8. August 2008)[^1]
 
-Studienordnung
-für den Masterstudiengang in Angewandter
-Psychologie an der Zürcher Hochschule
-für Angewandte Wissenschaften
-(vom 8. August 2008)1
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
-ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in Angewandter Psychologie des Departements Angewandte Psychologie.
-§ 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
-genden Modulen, werden in einem Anhang geregelt.
-§ 2 a.8
-§ 3. 1 Der Masterstudiengang in Angewandter Psychologie kann Vollzeit- und
-Teilzeitstudium
-als Vollzeit- oder Teilzeitstudium geführt werden.4
-2 Der Regelstudienverlauf entspricht dem Vollzeitstudium. Die Studierenden legen im Teilzeitstudium die Belegung pro Semester und die
-Abfolge der Module im Rahmen des Angebots fest.
-3 . . .8
-§ 4. 1 An der ZHAW oder andernorts erworbene ECTS-Credits7 Anrechnung
-werden während zehn Jahren ab dem Semester ihres Erwerbs ange- von ECTSCredits7
-rechnet.
-2 Die Studiengangleitung entscheidet über Ausnahmen.7
+# A. Allgemeine Bestimmungen
 
-1. 7. 21 - 113
+###### § 1 Gegenstand
 
-1
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang in Angewandter Psychologie des Departements Angewandte Psychologie.
 
-414.253.515
+###### § 2 Anhang
 
-Masterstudiengang in Angewandter Psychologie – ZHAW
+Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
 
-B. Zulassung zum Studium
-Allgemeine
-Voraussetzungen
+###### § 2a[^3]
 
-§ 5.7 1 Bewerberinnen und Bewerber mit folgendem Abschluss
-werden zum Studium zugelassen:
-a. Bachelorabschluss in Psychologie mit 180 ECTS-Credits,
-b. gleichwertiger Hochschulabschluss gemäss Konkordanzliste von
-swissuniversities.
-2 Alle Bewerberinnen und Bewerber müssen den Nachweis einer
-mindestens einjährigen Arbeitstätigkeit erbringen.
-3 Die Studiengangleitung entscheidet aufgrund des Abschlusses, ob
-im Verlauf des Masterstudiums zusätzliche Module zu belegen sind.
+###### § 3 Vollzeit- und Teilzeitstudium
 
-Eignungsabklärung
+<sup>1</sup> Der Masterstudiengang in Angewandter Psychologie kann als Vollzeit- oder Teilzeitstudium geführt werden.[^4]
 
-§ 6. 1 Alle Bewerberinnen und Bewerber mit einem schweizerischen Bachelorabschluss in Psychologie (Hauptfach), deren Abschlussnote weniger als 5,00 beträgt, sowie alle zugelassenen Bewerberinnen
-und Bewerber mit einem nichtpsychologischen Bachelorabschluss oder
-einem ausländischen Psychologieabschluss müssen eine Eignungsabklärung durchlaufen.4
-2 Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung
-durchlaufen müssen, wird bei positivem Aufnahmeentscheid während
-der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach
-Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu
-durchlaufen.
+<sup>2</sup> Der Regelstudienverlauf entspricht dem Vollzeitstudium. Die Studierenden legen im Teilzeitstudium die Belegung pro Semester und die Abfolge der Module im Rahmen des Angebots fest.
 
-Endgültige
-Abweisung an
-einer anderen
-Hochschule
+<sup>3</sup> ...[^3]
 
-§ 6 a.7 Personen, die an einer anderen Hochschule im selben Fachbereich endgültig abgewiesen wurden, werden nicht zum Masterstudium
-zugelassen.
+###### § 4 Anrechnung von ECTS-Credits
 
-C. Module
-Angebot
+<sup>1</sup> An der ZHAW oder andernorts erworbene ECTS-Credits[^5] werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 
-§ 7. Das Angebot des Studiengangs setzt sich zusammen aus
-Pflichtmodulen sowie Wahlpflicht- und Wahlmodulen.
-§ 8.8
+<sup>2</sup> Die Studiengangleitung entscheidet über Ausnahmen.[^5]
 
-D. Prüfungen und andere Leistungsnachweise
-Zeitpunkt
-der Leistungsnachweise
+# B. Zulassung zum Studium
 
-§ 9. 1 Leistungsnachweise werden laufend erbracht.
-2 In den Modulbeschreibungen können für bestimmte Module zeitlich abgesetzte Prüfungen vorgesehen werden.
+###### § 5[^5] Allgemeine Voraussetzungen
 
-2
+<sup>1</sup> Bewerberinnen und Bewerber mit folgendem Abschluss werden zum Studium zugelassen:
 
-Masterstudiengang in Angewandter Psychologie – ZHAW
+- a. Bachelorabschluss in Psychologie mit 180 ECTS-Credits,
+- b. gleichwertiger Hochschulabschluss gemäss Konkordanzliste von swissuniversities.
 
-414.253.515
+<sup>2</sup> Alle Bewerberinnen und Bewerber müssen den Nachweis einer mindestens einjährigen Arbeitstätigkeit erbringen.
 
-§ 10.7 1 Mündliche Prüfungen finden unter Beizug einer Expertin Expertinnen
-und Experten
-oder eines Experten statt.
-2 Expertinnen und Experten haben Beisitzfunktion. Sie achten auf
-die korrekte Durchführung der Prüfung.
-3 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder
-dem prüfenden Dozierenden zu.
-§ 11.7 1 Das Praktikum dient der Umsetzung und Vertiefung der Praktikum
-im Verlauf des Studiums erworbenen Kenntnisse und Kompetenzen.
-2 Mit dem Praktikum kann nach Erreichen von 60 ECTS-Credits
-begonnen werden. Die Praktikumsrichtlinien regeln die Einzelheiten.
-3 Die Studiengangleitung kann in begründeten Fällen Ausnahmen
-von Abs. 2 zulassen.
-§ 12.4 1 Für die als ungenügend bewerteten Leistungsnachweise Nachbesserung
-eines Moduls kann eine Nachbesserung erbracht werden, wenn
-a. Allgemein
-a. die Gesamtbewertung des Moduls zwischen 3,50 und 3,99 liegt oder
-b. mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» versehen wird.
-2 Für eine erfolgreiche Nachbesserung wird die Note 4,00 oder das
-Prädikat «bestanden» erteilt.
-3 . . .8
-§ 13. 1 Anschlussmodule dürfen unter Vorbehalt der Nachbesse- b. Besuch von
-Anschlussrung des vorangehenden Moduls besucht werden.
-modulen
-2 Wird auf eine Nachbesserung verzichtet, ist der Besuch eines Anschlussmoduls erst nach erfolgreicher Wiederholung des vorangehenden Moduls möglich.
-§ 14. 1 Am nächsten regulären Termin müssen wiederholt werden: Wiederholung
-a. Module mit einer Bewertung unter 3,50,
-b. Module mit dem Prädikat «nicht bestanden»,
-c. Module nach einer erfolglosen Nachbesserung,
-d. Module, bei denen auf eine Nachbesserung verzichtet wurde.
-2 Es sind sämtliche ungenügenden Leistungsnachweise des Moduls
-zu wiederholen.
-4
+<sup>3</sup> Die Studiengangleitung entscheidet aufgrund des Abschlusses, ob im Verlauf des Masterstudiums zusätzliche Module zu belegen sind.
 
-§ 15. 1 Mit der Masterarbeit kann begonnen werden, wenn sämt- Masterarbeit
-liche ECTS-Credits7 aus der Modulkategorie Forschungsmethoden des
-1. und 2. Semesters Vollzeit erreicht sind.4
-2 Die Masterarbeit kann einzeln oder zu zweit geschrieben werden.
+###### § 6 Eignungsabklärung
 
-1. 7. 21 - 113
+<sup>1</sup> Alle Bewerberinnen und Bewerber mit einem schweizerischen Bachelorabschluss in Psychologie (Hauptfach), deren Abschlussnote weniger als 5,00 beträgt, sowie alle zugelassenen Bewerberinnen und Bewerber mit einem nichtpsychologischen Bachelorabschluss oder einem ausländischen Psychologieabschluss müssen eine Eignungsabklärung durchlaufen.[^4]
 
-3
+<sup>2</sup> Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung durchlaufen müssen, wird bei positivem Aufnahmeentscheid während der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
 
-414.253.515
+###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
 
-Masterstudiengang in Angewandter Psychologie – ZHAW
+Personen, die an einer anderen Hochschule im selben Fachbereich endgültig abgewiesen wurden, werden nicht zum Masterstudium zugelassen.
 
-E. Studienabschluss und Masterdiplom
-Titel
+# C. Module
 
-§ 16.7 Das Masterstudium wird mit dem Titel «Master of Science
-ZFH in Angewandter Psychologie» abgeschlossen.
+###### § 7 Angebot
 
-Abschluss des
-Studiums
+Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpflicht- und Wahlmodulen.
 
-§ 17. Das Masterstudium ist abgeschlossen, wenn 120 ECTS-Credits7 in den vorgeschriebenen Pflicht- und Wahlpflichtmodulen erworben wurden.
+###### § 8[^3]
 
-Abschlussnote
+# D. Prüfungen und andere Leistungsnachweise
 
-§ 18.7 Die Abschlussnote errechnet sich aus dem Durchschnitt der
-Noten der promotionsrelevanten Module. Die Note der Masterarbeit
-wird doppelt gewichtet.
+###### § 9 Zeitpunkt der Leistungsnachweise
 
-Überzählige
-ECTS-Credits
-aus Wahlpflichtmodulen
+<sup>1</sup> Leistungsnachweise werden laufend erbracht.
 
-§ 19.5, 6 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
-2 Die Studiengangleitung regelt,
-a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-b. wie die Studierenden bei der Wahl der Module bestimmen, welche
-Wahlpflichtmodule überzählig sind.
-3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+<sup>2</sup> In den Modulbeschreibungen können für bestimmte Module zeitlich abgesetzte Prüfungen vorgesehen werden.
 
-F. Schlussbestimmung
-Genehmigung
-und
-Inkrafttreten
+###### § 10[^5] Expertinnen und Experten
 
-§ 20. Diese Studienordnung tritt nach der Genehmigung durch
-den Fachhochschulrat am 1. Oktober 2008 in Kraft.
+<sup>1</sup> Mündliche Prüfungen finden unter Beizug einer Expertin oder eines Experten statt.
 
-G. Übergangsbestimmung zur Änderung vom 30. April 20206
-§ 21.6 1 Studierende, die vor dem Herbstsemester 2021/2022 ihr
-Studium aufgenommen haben, schliessen dieses mit den Vertiefungstiteln gemäss der vor der Änderung vom 30. April 2020 geltenden Regelung ab.
+<sup>2</sup> Expertinnen und Experten haben Beisitzfunktion. Sie achten auf die korrekte Durchführung der Prüfung.
 
-4
+<sup>3</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
 
-Masterstudiengang in Angewandter Psychologie – ZHAW
+###### § 11[^5] Praktikum
 
-414.253.515
+<sup>1</sup> Das Praktikum dient der Umsetzung und Vertiefung der im Verlauf des Studiums erworbenen Kenntnisse und Kompetenzen.
 
-2 Ausgenommen sind Studierende, die ihr Studium nicht bis Ende
-des Herbstsemesters 2023/2024 abgeschlossen haben, sowie Studierende,
-die durch Verzögerungen in den Studiengang ohne Vertiefungen übertreten. Diese schliessen ihr Studium mit dem Titel «Master of Science
-ZFH in Angewandter Psychologie» ab.
+<sup>2</sup> Mit dem Praktikum kann nach Erreichen von 60 ECTS-Credits begonnen werden. Die Praktikumsrichtlinien regeln die Einzelheiten.
 
-1
+<sup>3</sup> Die Studiengangleitung kann in begründeten Fällen Ausnahmen von Abs. 2 zulassen.
 
-OS 63, 503. Vom Fachhochschulrat genehmigt am 26. August 2008.
-LS 414.252.3.
-3 Eingefügt durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft
-seit 1. Juni 2017.
-4 Fassung gemäss B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft
-seit 1. Juni 2017.
-5 Aufgehoben durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In
-Kraft seit 1. Juni 2017.
-6 Eingefügt durch B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft
-seit 1. August 2021.
-7 Fassung gemäss B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft
-seit 1. August 2021.
-8 Aufgehoben durch B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft
-seit 1. August 2021.
-2
+###### § 12[^4] Nachbesserung – a. Allgemein
 
-1. 7. 21 - 113
+<sup>1</sup> Für die als ungenügend bewerteten Leistungsnachweise eines Moduls kann eine Nachbesserung erbracht werden, wenn
 
-5
+- a. die Gesamtbewertung des Moduls zwischen 3,50 und 3,99 liegt oder
+- b. mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» versehen wird.
 
-414.253.515
+<sup>2</sup> Für eine erfolgreiche Nachbesserung wird die Note 4,00 oder das Prädikat «bestanden» erteilt.
 
-Masterstudiengang in Angewandter Psychologie – ZHAW
+<sup>3</sup> ...[^3]
 
-Anhang4
-zur Studienordnung für den Masterstudiengang
-in Angewandter Psychologie an der Zürcher Hochschule
-für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch
-in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+###### § 13 b. Besuch von Anschlussmodulen
+
+<sup>1</sup> Anschlussmodule dürfen unter Vorbehalt der Nachbesserung des vorangehenden Moduls besucht werden.
+
+<sup>2</sup> Wird auf eine Nachbesserung verzichtet, ist der Besuch eines Anschlussmoduls erst nach erfolgreicher Wiederholung des vorangehenden Moduls möglich.
+
+###### § 14 Wiederholung
+
+<sup>1</sup> Am nächsten regulären Termin müssen wiederholt werden: a.[^4] Module mit einer Bewertung unter 3,50,
+
+- b. Module mit dem Prädikat «nicht bestanden»,
+- c. Module nach einer erfolglosen Nachbesserung,
+- d. Module, bei denen auf eine Nachbesserung verzichtet wurde.
+
+<sup>2</sup> Es sind sämtliche ungenügenden Leistungsnachweise des Moduls zu wiederholen.
+
+###### § 15 Masterarbeit
+
+<sup>1</sup> Mit der Masterarbeit kann begonnen werden, wenn sämtliche ECTS-Credits[^5] aus der Modulkategorie Forschungsmethoden des 1. und 2. Semesters Vollzeit erreicht sind.[^4]
+
+<sup>2</sup> Die Masterarbeit kann einzeln oder zu zweit geschrieben werden.
+
+# E. Studienabschluss und Masterdiplom
+
+###### § 16[^6] Titel
+
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Angewandter Psychologie» abgeschlossen.
+
+###### § 17 Abschluss des Studiums
+
+Das Masterstudium ist abgeschlossen, wenn 120 ECTS-Credits[^5] in den vorgeschriebenen Pflicht- und Wahlpflichtmodulen erworben wurden.
+
+###### § 18[^5] Abschlussnote
+
+Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Note der Masterarbeit wird doppelt gewichtet.
+
+###### § 19[^7][^8] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+
+<sup>2</sup> Die Studiengangleitung regelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+
+# F. Schlussbestimmung
+
+###### § 20 Genehmigung und Inkrafttreten
+
+Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Oktober 2008 in Kraft.
+
+# G. Übergangsbestimmung zur Änderung vom 30. April 2020[^8]
+
+###### § 21[^8]
+
+<sup>1</sup> Studierende, die vor dem Herbstsemester 2021/2022 ihr Studium aufgenommen haben, schliessen dieses mit den Vertiefungstiteln gemäss der vor der Änderung vom 30. April 2020 geltenden Regelung ab.
+
+<sup>2</sup> Ausgenommen sind Studierende, die ihr Studium nicht bis Ende des Herbstsemesters 2023/2024 abgeschlossen haben, sowie Studierende, die durch Verzögerungen in den Studiengang ohne Vertiefungen übertreten. Diese schliessen ihr Studium mit dem Titel «Master of Science ZHAW in Angewandter Psychologie» ab.[^6]
+
+# Anhang[^4] zur Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
-Gertrudstrasse 15
-Postfach
-8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-6
+Ressort Bildung
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
+
+[^1]: OS 63, 503. Vom Fachhochschulrat genehmigt am 26. August 2008.
+[^2]: LS 414.252.3.
+[^3]: Aufgehoben durch B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft seit 1. August 2021.
+[^4]: Fassung gemäss B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^5]: Fassung gemäss B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft seit 1. August 2021.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 507; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^7]: Aufgehoben durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^8]: Eingefügt durch B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft seit 1. August 2021.
+[^9]: Eingefügt durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
