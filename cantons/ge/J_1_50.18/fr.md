@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "J 1 50.18"
-title: "Contrat-type de travail avec salaires minimaux impératifs pour le transport de choses pour compte de tiers"
+title: "Contrat-type de travail avec salaires minimaux impératifs pour le transport professionnel de choses"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/218676/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31942"
 format: "pdf"
 ---
 
-rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le ...
+rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le transport ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Contrat-type de travail avec
 salaires minimaux impératifs
-pour le transport de choses pour
-compte de tiers
-(CTT-TCCT)
+pour le transport professionnel
+de choses
+(CTT-TPC)
 
 J 1 50.18
 
-(1)
+(6)
 
 du 26 novembre 2013(a)
 (Entrée en vigueur : 1er janvier 2014)
@@ -39,11 +39,11 @@ Dispositions générales
 
 Art. 1(4)
 Champ d’application
-1 Sont soumis au présent contrat-type les rapports de travail des travailleuses et travailleurs, y compris ceux
-dont les services ont été loués, occupés dans des entreprises actives dans le secteur du transport professionnel
-de choses dans le canton de Genève, soit notamment les entreprises de fret et services de déménagement
-(NOGA 494), de livraison, de transport de déchets et de matériel de recyclage ainsi que les autres activités de
-poste et de courrier (NOGA 5320).
+1 Sont soumis au présent contrat-type les rapports de travail du personnel, y compris celui dont les services ont
+été loués, occupé dans des entreprises actives dans le secteur du transport professionnel de choses dans le
+canton de Genève, soit notamment les entreprises de fret et services de déménagement (NOGA 494), de
+transport de déchets et de matériel recyclable, de livraison ainsi que les autres activités de poste et de courrier
+(NOGA 5320).(6)
 2 Le présent contrat-type ne s'applique pas :
 a) au transport interne à une entreprise;
 b) aux travailleurs soumis à une convention collective de travail étendue, sous réserve de la convention
@@ -61,157 +61,80 @@ Art. 2
 Salaires (art. 322 et 360a CO)
 1 Les salaires minimaux bruts du personnel d’exploitation, pour une durée de travail hebdomadaire de 45 h 00,
 sont les suivants :
-Employés porteurs d’un CFC de conducteur de véhicules lourds ou titre jugé équivalent
+Personnel qualifié porteur d’un CFC de conductrice ou de conducteur de véhicules lourds
+ou d'un titre équivalent
 Catégories salariales
 fr. x 12
 fr. x 13
 fr./h.
 A l’engagement
 
-4 537,65
+4 797,00
 
-4 188,60
+4 428,00
 
-23,27
-
-Après 1 an dans l’entreprise
-
-4 537,65
-
-4 188,60
-
-23,27
+24,60
 
 Après 4 ans d’expérience
 dans le domaine des
 transports
 
-4 724,85
+4 857,45
 
-4 361,40
+4 483,80
 
-24,23
+24,91
 
-Conducteurs de véhicules lourds
+Personnel qualifié porteur d’une AFP de conductrice ou de conducteur de véhicules légers,
+d'un titre équivalent ou conducteur des véhicules lourds
 Catégories salariales
 fr. x 12
 fr. x 13
-
 fr./h.
-
 A l’engagement
 
-23,27
+4 740,45
 
-4 537,65
+4 375,80
 
-4 188,60
-
+24,31
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le ...
-Après 1 an dans l’entreprise
-
-4 537,65
-
-4 188,60
-
-23,27
-
+rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le transport ...
 Après 4 ans d’expérience
 dans le domaine des
 transports
 
-4 537,65
+4 797,00
 
-4 188,60
+4 428,00
 
-23,27
+24,60
 
-Conducteurs de véhicules légers, emballeurs et magasiniers
+Personnel non qualifié, conducteurs de véhicules légers, coursiers et autres livreurs, y
+compris à vélo et autre moyen de transport, emballeurs, magasiniers, déménageurs et
+manœuvres
 Catégories salariales
 fr. x 12
 fr. x 13
 fr./h.
 A l’engagement
 
-4 537,65
+4 680,00
 
-4 188,60
+4 320,00
 
-23,27
-
-Après 1 an dans l’entreprise
-ou employés porteurs d’un
-AFP
-
-4 537,65
-
-4 188,60
-
-23,27
+24,00
 
 Après 4 ans d’expérience
 dans le domaine des
 transports
 
-4 537,65
+4 740,45
 
-4 188,60
+4 375,80
 
-23,27
-
-Déménageurs et manœuvres sans permis de conduire de véhicule léger
-Catégories salariales
-fr. x 12
-fr. x 13
-fr./h.
-A l’engagement
-
-4 537,65
-
-4 188,60
-
-23,27
-
-Après 1 an dans l’entreprise
-
-4 537,65
-
-4 188,60
-
-23,27
-
-Après 4 ans d’expérience
-dans le domaine des
-transports
-
-4 537,65
-
-4 188,60
-
-23,27
-
-Coursiers et autres livreurs, y compris à vélo et autre moyen de transport
-Catégories salariales
-fr. x 12
-fr. x 13
-fr./h.
-A l'engagement
-
-4 537,65
-
-4 188,60
-
-23,27
-
-Après 1 an dans l'entreprise
-
-4 537,65
-
-4 188,60
-
-23,27
+24,31
 
 Apprentis conducteurs de véhicules lourds CFC
 Catégories salariales
@@ -249,31 +172,23 @@ fr. x 13
 
 1 200
 
-1 107,69(5)
+1 107,69(6)
 
 2 Les salaires minimaux bruts du personnel administratif, pour une durée de travail hebdomadaire de 42 h 30,
 
 sont les suivants :
-Employés porteurs d’un CFC d’employé de commerce
+Personnel qualifié porteur d’un CFC d’employé de commerce, ou d'un titre équivalent
 Catégories salariales
 fr. x 12
 fr. x 13
 fr./h.
 A l’engagement
 
-4 285,56
+4 506,56
 
-3 955,90
+4 159,90
 
-23,27
-
-Après 1 an dans l’entreprise
-
-4 285,56
-
-3 955,90
-
-23,27
+24,47
 
 Après 4 ans d’expérience
 dans le domaine des
@@ -295,19 +210,11 @@ fr./h.
 
 A l’engagement
 
-4 285,56
+4 420,00
 
-3 955,90
+4 080,00
 
-23,27
-
-Après 1 an dans l’entreprise
-
-4 285,56
-
-3 955,90
-
-23,27
+24,00
 
 Après 4 ans d’expérience
 dans le domaine des
@@ -317,10 +224,8 @@ transports
 
 4 256,80
 
-25,04(5)
-Source SILGENEVE PUBLIC, 2
+25,04(6)
 
-rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 3 Les salaires minimaux prévus aux alinéas 1 et 2 ont un caractère impératif au sens de l'article 360a CO.
 4 Le caractère impératif des salaires minimaux est prorogé pour une durée de 3 ans, soit jusqu’au 31 décembre
 
@@ -329,7 +234,7 @@ Art. 2bis(2) Registre des heures
 1 L’employeur tient un registre des heures de travail et des jours de repos effectifs. Le travailleur peut s’informer
 en tout temps sur ses heures de travail, jours de repos, jours fériés et vacances qui lui restent à prendre.
 2 Si l'employeur faillit à son obligation de tenir un registre, l'enregistrement de la durée du travail fait par le
-travailleur vaut moyen de preuve en cas de litige. Sont réservés les relevés du tachygraphe.(4)
+travailleur vaut moyen de preuve en cas de litige. Sont réservés les relevés du tachygraphe. (4)
 
 Chapitre III
 
@@ -342,6 +247,9 @@ instituée à l'article 2A de la loi sur l'inspection et les relations du travai
 surveillance.
 2 Ils sont chargés notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes
 gens et des personnes en formation ainsi que la sécurité des installations.
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le transport ...
 Art. 4
 Juridiction
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent
@@ -357,18 +265,14 @@ Le présent contrat-type de travail entre en vigueur le 1er janvier 2014.
 Certifié conforme
 Le président de la Chambre :
 Laurent MOUTINOT
-Annexe(1)
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante :
-https://silgeneve.ch/legis
 
 RSG
 
 Intitulé
 
 J 1 50.18 CTT avec salaires minimaux
-impératifs pour le transport de
-choses pour compte de tiers
+impératifs pour le transport
+professionnel de choses
 a. contrat-type édicté par la Chambre des
 relations collectives de travail
 Modifications :
@@ -382,6 +286,7 @@ a. : annexe (paragraphe 3)
 n.t. : 1, 2/1a, 2/1b, 2/1c, 2/1d, 2/2, 2/4,
 2bis/2, 3, annexe (paragraphe 2)
 5. n.t. : 2/1, 2/2; a. : annexe (paragraphe 2)
+6. n.t. : intitulé du CTT, 1/1, 2/1, 2/2
 
 Date
 d'adoption
@@ -408,7 +313,9 @@ vigueur
 01.01.2021
 
 17.12.2021
+15.12.2022
 
 01.01.2022
+01.01.2023
 
 Source SILGENEVE PUBLIC, 3
