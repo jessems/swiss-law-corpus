@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215422/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation et les tâches de la Direction de la santé, des affaires
 sociales et de l’intégration (Ordonnance d’organisation DSSI, OO DSSI)
-du 30.06.2021 (état au 01.05.2022)
+du 30.06.2021 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre b
@@ -52,11 +52,10 @@ Conseil, ni du Conseil-exécutif, ni d'une autre autorité.
 Elle est chargée dans son champ d'activité des relations avec les autorités fédérales ainsi que de la collaboration intercantonale et, lorsque la compétence
 est cantonale, de la collaboration internationale.
 
-1)
-
 RSB 152.01
 * Tableaux des modifications à la fin du document
 21-057
+1)
 
 152.221.121
 
@@ -91,14 +90,11 @@ Commissions
 1
 Les commissions permanentes suivantes instituées par la législation spéciale
 sont rattachées à la Direction:
-a
-b*
-c
-d
-
-Commission spécialisée pour les médecines douces,
+a–b *
 …
+c
 Commission cantonale pour le service médical scolaire,
+d
 Commission cantonale de promotion de la santé et de lutte contre les dépendances,
 e
 Commission pour la politique sociale, la politique de couverture du minimum vital et la politique de la famille,
@@ -107,17 +103,15 @@ g
 Commission cantonale pour l’intégration de la population étrangère,
 h
 Comité consultatif sur les innovations médicales,
-i
-Commission des soins psychiatriques,
-k
-Collège de santé.
+i * Commission des soins psychiatriques.
+k* …
 2
 Le Conseil-exécutif et la Direction peuvent constituer des commissions
 consultatives non permanentes.
-3
-
 Il convient de veiller à une répartition équitable des hommes et des femmes
 au sein des commissions.
+3
+
 1)
 
 RSB 811.05
@@ -165,10 +159,9 @@ dernière.
 
 Ils définissent l'organisation de leur unité administrative dans un règlement et
 fixent par écrit les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices.
-3
-
 Les présentes dispositions s'appliquent par analogie aux chefs et cheffes
 d'état-major, de division, de section et de service.
+3
 
 152.221.121
 
@@ -506,11 +499,11 @@ RSB 152.042
 
 10
 
-2
-
 Le médecin cantonal ou la médecin cantonale doit disposer d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la loi fédérale du 23
 juin 2006 sur les professions médicales universitaires (loi sur les professions
 médicales, LPMéd)1) et d’un titre postgrade fédéral, d’un titre postgrade étranger reconnu selon la LPMéd ou d’une formation postgrade équivalente.
+2
+
 3
 
 Le pharmacien cantonal ou la pharmacienne cantonale doit être titulaire d’un
@@ -581,8 +574,6 @@ u
 v
 w
 
-1)
-
 152.221.121
 ordonnance du 20 août 2014 sur la Commission cantonale d’éthique de la
 recherche (OCCER)1),
@@ -632,6 +623,7 @@ RSB 842.111.5
 RSB 860.111
 14)
 RSB 862.51
+1)
 2)
 
 152.221.121
@@ -668,21 +660,18 @@ Les modifications des articles 3, alinéa 2, 4, alinéa 1, lettre b, 5, alinéa 
 alinéa 1, lettres b, f et p, 8, alinéa 1, lettre a, 10, alinéa 3, 12 et 13, alinéa 1,
 lettres e et f s'appliquent à partir du 1er janvier 2023.
 
-7)
-
 RSB 862.61
 RSB 862.71
 9)
 RSB 916.51
 10)
 RSB 152.221.121
+7)
 8)
 
 13
 
 152.221.121
-
-2
 
 Les dispositions de l'ordonnance du 8 février 2006 sur les institutions pédagogiques et socio-pédagogiques cantonales de la Direction de la santé, des affaires sociales et de l'intégration (ordonnance sur les institutions pédagogiques,
 OIPS)1) restent applicables, à l'exception de l'article 13, jusqu'au 31 décembre
@@ -690,6 +679,7 @@ OIPS)1) restent applicables, à l'exception de l'article 13, jusqu'au 31 décemb
 services compétents de la Direction de l'intérieur et de la justice et de ceux de
 la Direction de l'instruction publique et de la culture pour les décisions dont les
 effets se prolongent au-delà de l'année 2022.
+2
 
 Berne, le 30 juin 2021
 
@@ -732,6 +722,9 @@ Décision
 06.04.2022
 06.04.2022
 06.04.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
 Entrée en vigueur
 01.08.2021
@@ -759,6 +752,9 @@ Entrée en vigueur
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -791,6 +787,9 @@ Titre T1
 Art. T1-1
 Art. T1-2
 Annexe 1
+Art. 4 al. 1, a
+Art. 4 al. 1, i
+Art. 4 al. 1, k
 
 première version
 modifié
@@ -817,6 +816,9 @@ introduit
 introduit
 introduit
 Contenu modifié
+abrogé
+modifié
+abrogé
 
 21-057
 21-107
@@ -843,6 +845,9 @@ Contenu modifié
 22-037
 22-037
 22-037
+22-105
+22-105
+22-105
 
 15
 
@@ -857,8 +862,11 @@ Texte législatif
 Art. 3
 Art. 3 al. 1
 Art. 3 al. 2
+Art. 4 al. 1, a
 Art. 4 al. 1, b
 Art. 4 al. 1, f
+Art. 4 al. 1, i
+Art. 4 al. 1, k
 Art. 5 al. 3
 Art. 7 al. 1, b
 Art. 7 al. 1, e
@@ -883,8 +891,11 @@ Annexe 1
 06.04.2022
 06.04.2022
 06.04.2022
+23.11.2022
 06.04.2022
 17.11.2021
+23.11.2022
+23.11.2022
 06.04.2022
 06.04.2022
 06.04.2022
@@ -910,8 +921,11 @@ Entrée en vigueur
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
 01.05.2022
 01.01.2022
+01.01.2023
+01.01.2023
 01.05.2022
 01.05.2022
 01.05.2022
@@ -941,7 +955,10 @@ titre modifié
 modifié
 abrogé
 abrogé
+abrogé
 modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -966,8 +983,11 @@ Contenu modifié
 22-037
 22-037
 22-037
+22-105
 22-037
 21-107
+22-105
+22-105
 22-037
 22-037
 22-037
