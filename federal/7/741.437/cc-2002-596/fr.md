@@ -4,8 +4,8 @@ sr: "741.437"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/596"
 title: "Ordonnance du DETEC du 21 août 2002 relative à l'entretien et au contrôle subséquent des voitures automobiles en ce qui concerne les émissions de gaz d'échappement et de fumées"
 lang: "fr"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/596/20190201/fr/xml/fedlex-data-admin-ch-eli-cc-2002-596-20190201-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/596/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-596-20230101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DETEC<br>relative à l’entretien et au contrôle subséquent <br>des voitures automobiles en ce qui concerne <br>les émissions de gaz d’échappement et de fumées
 
-du 21 août 2002 (Etat le 1<sup>er</sup> février 2019)
+du 21 août 2002 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et<br>de la communication (DETEC),
 
@@ -25,20 +25,20 @@ arrête:
 
 ## 1.1 Appareils mesureurs
 
-- 1.1.1 Seuls peuvent être utilisés les appareils mesureurs décrits aux ch. 2.4 et 3.2.
+- 1.1.1[^3] Seuls peuvent être utilisés les appareils mesureurs décrits aux ch. 2.4, 3.2 et 3*a*.
 - 1.1.2 L’entreprise qui effectue le service antipollution ne doit pas posséder son propre appareil mesureur. Elle doit toutefois pouvoir prouver qu’elle peut en disposer.
-- 1.1.3[^3] …
+- 1.1.3[^4] …
 
 ## 1.2 Fiche d’entretien du système antipollution
 
-- *1.2.1*[^4] *Contenu et présentation*
+- *1.2.1*[^5] *Contenu et présentation*
 - Sur la fiche d’entretien du système antipollution (fiche d’entretien) doivent figurer, dans les trois langues officielles, au moins les rubriques et indications énoncées dans l’annexe. En ce qui concerne la forme et la présentation, les éditeurs sont libres; la fiche d’entretien peut être intégrée au livret d’entretien pour constituer un document unique.
 - Les dispositions particulières concernant les véhicules munis d’un catalyseur ne s’appliquent que si l’attestation appropriée figure sur la fiche d’entretien du système antipollution.
 - *1.2.2* *Acquisition*
 - 1.2.2.1 Pour les véhicules déjà en circulation, le détenteur se procurera la fiche d’entretien auprès du représentant de la marque en Suisse et y fera<br> inscrire les indications de contrôle, les conditions de mesure et les valeurs de référence.
 - 1.2.2.2 Les constructeurs et les titulaires des réceptions suisses par type sont tenus de remettre en temps utile aux représentants des marques les fiches d’entretien appropriées, en leur indiquant les données à inscrire.
 - *1.2.3* *Remise de la fiche d’entretien en cas d’absence du titulaire de la réception par type ou du représentant de la marque; véhicules dispensés de la réception par type*
-- 1.2.3.1[^5] Lorsqu’il s’agit de véhicules pour lesquels il n’existe pas de titulaire de la réception par type ou de représentant de la marque en Suisse, il est possible d’obtenir la fiche d’entretien requise pour la catégorie de véhicules concernée par exemple auprès des organisations mentionnées ci-après. Il y a lieu de remplir la fiche d’entretien du système antipollution conformément aux documents techniques disponibles. En l’absence de tels documents, les valeurs indicatives selon le ch. 2.3 sont inscrites comme valeurs de référence pour les voitures automobiles légères équipées d’un moteur à allumage commandé; pour les voitures automobiles équipées d’un moteur à allumage par compression, on détermine les valeurs de référence conformément au ch. 3.3.
+- 1.2.3.1[^6] Lorsqu’il s’agit de véhicules pour lesquels il n’existe pas de titulaire de la réception par type ou de représentant de la marque en Suisse, il est possible d’obtenir la fiche d’entretien requise pour la catégorie de véhicules concernée par exemple auprès des organisations mentionnées ci-après. Il y a lieu de remplir la fiche d’entretien du système antipollution conformément aux documents techniques disponibles. En l’absence de tels documents, les valeurs indicatives selon le ch. 2.3 sont inscrites comme valeurs de référence pour les voitures automobiles légères équipées d’un moteur à allumage commandé; pour les voitures automobiles équipées d’un moteur à allumage par compression, on détermine les valeurs de référence conformément au ch. 3.3.
 
 |  | Voitures automobiles <br>de transport: |  | *auto-suisse* Association des importateurs suisses d’automobiles, case postale 7, 3000 Berne 22 |
 |---|---|---|---|
@@ -61,7 +61,7 @@ arrête:
 - 1.2.8.1 Un véhicule à catalyseur au sens de la présente ordonnance est équipé d’un catalyseur à trois voies, à deux voies ou monté après coup.
 - 1.2.8.2 Lorsqu’il s’agit de véhicules déjà en circulation, le titulaire de la réception suisse par type ou le représentant de la marque confirmera, en apposant un sceau, une signature et l’inscription «Véhicule à catalyseur» sur la fiche d’entretien du système antipollution, que le véhicule en question est équipé d’un catalyseur.
 - 1.2.8.3 Lorsqu’il s’agit de véhicules pour lesquels il n’existe pas de titulaire d’une réception par type ni de représentant de la marque en Suisse, la personne responsable du service antipollution au sein de l’entreprise dans laquelle le service antipollution est habituellement effectué pourra établir l’attestation selon le ch. 1.2.8.2.
-- *1.2.9*[^6] *…*
+- *1.2.9*[^7] *…*
 
 ## 1.3 Marque autocollante
 
@@ -81,17 +81,18 @@ arrête:
 - Lorsqu’il s’agit de véhicules munis d’un système OBD, il y a lieu de contrôler l’indicateur de dysfonctionnement et la mémoire pour déceler le cas échéant les codes d’erreurs qui y sont enregistrés.
 - *1.5.1* *Contrôle subséquent des gaz d’échappement avant la première mise en circulation*
 - Avant la première mise en circulation, il y a lieu d’effectuer un contrôle subséquent des gaz d’échappement conformément à l’art. 36 OETV. Si les valeurs de référence ne peuvent être respectées à cette occasion il y a lieu d’effectuer ce contrôle subséquent en l’espace de 3000 km, ou de 100 heures d’exploitation lorsqu’il s’agit de véhicules sans compteur kilométrique, mais au plus tard une année après la première immatriculation. Ces valeurs mesurées seront inscrites sur la fiche d’entretien du système antipollution, sous la rubrique «0 à 3000 km» ou «0 à 100 h».
-- *1.5.2*[^7] *Contrôles subséquents des gaz d’échappement par les autorités d’immatriculation et la police*
-- Si les valeurs de référence (tolérances comprises) ou les conditions énoncées ci-dessous ne sont pas respectées lors des contrôles subséquents des gaz d’échappement effectués par les autorités d’immatriculation et par la police, on ordonnera un nouveau service antipollution et un nouveau contrôle subséquent, conformément à l’art. 36, al. 3, OETV. Le détenteur du véhicule ne sera menacé d’aucune sanction si le véhicule a subi le service antipollution dans les délais. On ordonnera aussi un nouveau service antipollution et un nouveau contrôle subséquent des gaz d’échappement lorsque les travaux d’entretien n’ont pas été effectués convenablement ou que l’équipement qui influe sur les émissions de gaz d’échappement présente des défauts ou des insuffisances.
+- *1.5.2*[^8] *Contrôles subséquents des gaz d’échappement par les autorités d’immatriculation et la police*
+- Si les valeurs de référence (tolérances comprises) ou les conditions énoncées ci-dessous ne sont pas respectées lors des contrôles subséquents des gaz d’échappement effectués par les autorités d’immatriculation et par la police, on ordonnera un nouveau service antipollution ou un nouveau contrôle subséquent, conformément à l’art. 36, al. 3, let. c, OETV. Le détenteur du véhicule ne sera menacé d’aucune sanction si le véhicule a subi le service antipollution dans les délais. On ordonnera aussi un nouveau service antipollution ou un nouveau contrôle subséquent des gaz d’échappement lorsque les travaux d’entretien n’ont pas été effectués convenablement ou que l’équipement qui influe sur les émissions de gaz d’échappement présente des défauts ou des insuffisances.
 - Si les valeurs mesurées sont largement inférieures ou supérieures aux valeurs déterminantes, on pourra appliquer une procédure simplifiée pour établir une appréciation.
-- Lorsqu’il s’agit de véhicules équipés d’un moteur à allumage commandé et d’un système OBD, il y a lieu d’effectuer, en plus du contrôle de l’indicateur de dysfonctionnement et de la mémoire, une mesure des émissions de gaz d’échappement conformément au ch. 2.1.2. A défaut d’indications, la valeur mesurée pour l’émission de CO ne doit pas excéder 0,2 % du volume.
-- Lorsqu’il s’agit de véhicules équipés d’un moteur à allumage par compression et d’un système OBD, il y a lieu d’effectuer, en plus du contrôle de l’indicateur de dysfonctionnement et de la mémoire, une mesure des émissions de fumées conformément au ch. 3.2.2. Le coefficient d’opacité ne doit pas dépasser la valeur inscrite sur la plaquette de réception apposée au moteur, sur la réception par type ou dans le permis de circulation.
+- Lorsqu’il s’agit de véhicules équipés d’un moteur à allumage commandé et d’un système OBD, il y a lieu d’effectuer, en plus du contrôle de l’indicateur de dysfonctionnement et de la mémoire, une mesure des émissions de gaz d’échappement conformément au ch. 2.1.2. À défaut d’indications, la valeur mesurée pour l’émission de CO ne doit pas excéder 0,2 % du volume.
+- Lorsqu’il s’agit de véhicules équipés d’un moteur à allumage par compression et d’un système OBD, il y a lieu d’effectuer, en plus du contrôle de l’indicateur de dysfonctionnement et de la mémoire, une mesure des émissions de fumées conformément au ch. 3.2.2. Le coefficient d’opacité ne doit pas dépasser la valeur inscrite sur la plaquette de réception apposée au moteur, sur la réception par type ou dans le permis de circulation
+- Lorsqu’il s’agit de véhicules équipés d’un filtre à particules prescrit, il y a lieu d’effectuer au moins une mesure de la concentration numérique de particules conformément au ch. 3*a.* Sont réputés véhicules équipés d’un filtre à particules prescrit les véhicules pour lesquels une valeur limite de particules a été fixée dans les prescriptions sur les gaz d’échappement visées à l’art. 52, al. 5, OETV.
 
 # 2 Dispositions applicables aux véhicules équipés d’un moteur <br>à allumage commandé
 
 ## 2.1 Parties du véhicule qui doivent faire l’objet d’un service antipollution
 
-- 2.1.1[^8]
+- 2.1.1[^9]
   Lors du service antipollution, il faut contrôler, régler et, au besoin, remettre en état ou remplacer, conformément aux indications du constructeur, au moins les parties suivantes:
   - – le filtre à air;
   - – le système de préparation du mélange;
@@ -103,9 +104,9 @@ arrête:
 - En outre, il faut contrôler, régler et mesurer le régime du ralenti.
 - Ensuite, les valeurs d’émissions (CO, CO<sub>2</sub> et HC) au ralenti seront mesurées conformément aux conditions de mesure établies par le constructeur. Les valeurs de référence inscrites sur la fiche d’entretien doivent être respectées.
 - 2.1.2 Lorsqu’il s’agit de véhicules équipés d’un catalyseur réglé, à trois voies, on procédera en outre à une mesure des émissions de gaz d’échappement à un régime accéléré, sans charge, conformément aux indications du constructeur (min. 2000 min<sup>–1</sup>). Lorsqu’aucune autre indication quant à cette mesure ne figure sur la fiche d’entretien, on fera tourner le moteur pendant 20 à 30 secondes au régime accéléré, sans charge. Lorsque le constructeur n’indique pas d’autres valeurs, la mesure doit être effectuée à un régime de 2500 min<sup>–1</sup> ± 100 min<sup>–1</sup>; pour le CO et les HC, les valeurs de référence à respecter sont les mêmes qu’au ralenti. Il n’est pas nécessaire d’inscrire les résultats de cette mesure sur la fiche d’entretien si aucune rubrique n’y est prévue à cet effet. Lorsque la mesure est effectuée au régime accéléré, sans charge, immédiatement après la mesure au ralenti, il n’est pas nécessaire de procéder à un ajustage électrique de l’appareil mesureur des gaz d’échappement.
-- 2.1.3[^9] …
+- 2.1.3[^10] …
 
-## 2.2[^10] Valeurs de référence
+## 2.2[^11] Valeurs de référence
 
 Les valeurs de référence indiquées par le constructeur du véhicule seront mesurées à la sortie du tuyau d’échappement du véhicule en état de marche, puis inscrites sur la fiche d’entretien. Les conditions de mesures particulières (p. ex. interruption de la réaspiration des gaz du carter, etc.) seront inscrites sur la fiche d’entretien.
 
@@ -123,23 +124,23 @@ Les valeurs de référence indiquées par le constructeur du véhicule seront me
 |  | 1<sup>er</sup> octobre 1980 au 30 septembre 1982 | ≤3,0 | ≤400 | ≥12,0 |
 |  | 1<sup>er</sup> octobre 1982 au 30 septembre 1986 | ≤2,5<sup>a</sup> | ≤300<sup>b</sup> | ≥12,0<sup>a</sup> |
 |  | 1<sup>er</sup> octobre 1986 au 30 septembre 1987/88 | ≤1,0 | ≤200 | ≥12,0<sup>c</sup> |
-|  | à partir du 1<sup>er</sup> octobre 1987 (les véhicules du <br>groupe I selon l’O du 22 oct. 1986 sur les<br>émissions de gaz d’échappement des voitures automobiles légères (OEV 1)[^11] ainsi que les véhicules de la catégorie M<sub>1</sub> dont le poids total n’excède pas 2500 kg, les véhicules de la<br>catégorie N<sub>1</sub> dont le poids à vide n’excède pas 1225 kg et les véhicules de la catégorie M<sub>2</sub>) | <br><br><br><br><br>≤0,5 | <br><br><br><br><br>≤100 | <br><br><br><br><br>≥12,0<sup>c</sup> |
+|  | à partir du 1<sup>er</sup> octobre 1987 (les véhicules du <br>groupe I selon l’O du 22 oct. 1986 sur les<br>émissions de gaz d’échappement des voitures automobiles légères (OEV 1)[^12] ainsi que les véhicules de la catégorie M<sub>1</sub> dont le poids total n’excède pas 2500 kg, les véhicules de la<br>catégorie N<sub>1</sub> dont le poids à vide n’excède pas 1225 kg et les véhicules de la catégorie M<sub>2</sub>) | <br><br><br><br><br>≤0,5 | <br><br><br><br><br>≤100 | <br><br><br><br><br>≥12,0<sup>c</sup> |
 |  | à partir du 1<sup>er</sup> octobre 1988 (les véhicules <br>du groupe II selon l’OEV 1 ainsi que <br>les autres véhicules) | <br><br>≤1,0 | <br><br>≤200 | <br><br>≥12,0<sup>c</sup> |
-|  | <sup>a</sup>Véhicules munis d’un dispositif secondaire d’injection d’air (p. ex. d’une pompe à air, d’un «pulsair»): CO ≤1,5 % du vol., CO<sub>2</sub>= 4 à 12 % du vol. |  |  |  |
-|  | <sup>b</sup>Véhicules dont la cylindrée dépasse 2500 cm<sup>3</sup>: HC ≤400 ppm. |  |  |  |
-|  | <sup>c</sup>Véhicules munis d’un dispositif secondaire d’injection d’air: CO<sub>2</sub>= 4 à 12 % du vol. |  |  |  |
+|  | <sup>a</sup> Véhicules munis d’un dispositif secondaire d’injection d’air (p. ex. d’une pompe à air, d’un «pulsair»): CO ≤1,5 % du vol., CO<sub>2</sub>= 4 à 12 % du vol. |  |  |  |
+|  | <sup>b</sup> Véhicules dont la cylindrée dépasse 2500 cm<sup>3</sup>: HC ≤400 ppm. |  |  |  |
+|  | <sup>c</sup> Véhicules munis d’un dispositif secondaire d’injection d’air: CO<sub>2</sub>= 4 à 12 % du vol. |  |  |  |
 
 - 2.3.2 Dans certains cas particuliers, des valeurs de référence plus élevées peuvent être inscrites selon le ch. 1.2.3.1 par l’*auto-suisse* (p. ex. lorsqu’il s’agit de véhicules bénéficiant d’une dispense de la preuve de conformité aux prescriptions sur les gaz d’échappement, ou lorsqu’il est prouvé que les prescriptions déterminantes sur les gaz d’échappement sont tout de même respectées).
 
 ## 2.4 Appareils mesureurs des gaz d’échappement
 
-- 2.4.1[^12] Seuls peuvent être utilisés des appareils immatriculés et étalonnés conformément à l’ordonnance du DFJP du 19 mars 2006 sur les appareils mesureurs des gaz d’échappement des moteurs à combustion[^13].
-- 2.4.2[^14] Les appareils réparés seront annoncés à l’autorité de vérification compétente pour qu’elle procède à une vérification subséquente au lieu d’intervention conformément à l’ordonnance du 15 février 2006 sur les instruments de mesure[^15].
-- 2.4.3[^16] …
+- 2.4.1[^13] Seuls peuvent être utilisés des appareils immatriculés et étalonnés conformément à l’ordonnance du DFJP du 19 mars 2006 sur les appareils mesureurs des gaz d’échappement des moteurs à combustion[^14].
+- 2.4.2[^15] Les appareils réparés seront annoncés à l’autorité de vérification compétente pour qu’elle procède à une vérification subséquente au lieu d’intervention conformément à l’ordonnance du 15 février 2006 sur les instruments de mesure[^16].
+- 2.4.3[^17] …
 
 ## 2.5 Véhicules équipés d’un moteur à deux temps
 
-- 2.5.1 Pour les véhicules équipés d’un moteur à deux temps qui ne sont pas<br> soumis aux dispositions de l’OEV 1[^17] ni à des prescriptions ultérieures sur les émissions de gaz d’échappement, on pourra renoncer à mesurer les valeurs d’émissions (CO, CO<sub>2</sub> et HC) au ralenti. Sont aussi habilitées<br> à effectuer les services antipollution des véhicules de ce genre les<br> personnes et les entreprises qui ne possèdent pas d’appareils mesureurs des gaz d’échappement, pour autant que les autres exigences soient<br> observées.
+- 2.5.1 Pour les véhicules équipés d’un moteur à deux temps qui ne sont pas<br> soumis aux dispositions de l’OEV 1[^18] ni à des prescriptions ultérieures sur les émissions de gaz d’échappement, on pourra renoncer à mesurer les valeurs d’émissions (CO, CO<sub>2</sub> et HC) au ralenti. Sont aussi habilitées<br> à effectuer les services antipollution des véhicules de ce genre les<br> personnes et les entreprises qui ne possèdent pas d’appareils mesureurs des gaz d’échappement, pour autant que les autres exigences soient<br> observées.
 - 2.5.2 Il n’est pas nécessaire d’inscrire sur la fiche d’entretien de ces véhicules des conditions de mesure et des valeurs de référence; l’indication «Moteur à 2 temps; pas de mesure» suffit. Les valeurs indicatives et les conditions de mesure selon le ch. 2.3 de la présente ordonnance ne sont pas applicables aux véhicules équipés d’un moteur à deux temps.
 
 ## 2.6 Véhicules équipés d’un moteur multicarburant (véhicules bivalents)
@@ -149,7 +150,7 @@ Les valeurs de référence indiquées par le constructeur du véhicule seront me
 
 # 3 Dispositions applicables aux véhicules équipés d’un moteur<br>à allumage par compression
 
-## 3.1[^18] Etendue du service antipollution
+## 3.1[^19] Étendue du service antipollution
 
 Lors du service antipollution, il y a lieu d’effectuer, conformément aux indications du constructeur, au moins les travaux suivants:
 
@@ -167,21 +168,21 @@ Lors du service antipollution, il y a lieu d’effectuer, conformément aux indi
 - *3.2.1* *Conditions générales de mesure*
 - 3.2.1.1 Le moteur doit être réglé selon les instructions du constructeur et avoir une température normale de fonctionnement.
 - 3.2.1.2 Le véhicule sera à l’arrêt et le levier de vitesse en position neutre; on emploiera un carburant ordinaire sans additifs réduisant la fumée.
-- 3.2.1.3 Le dispositif d’échappement doit être étanche. Lorsqu’un véhicule est équipé de plusieurs tubulures arrière d’échappement, on procédera à une série de mesures sur chacune d’elles. La série de mesures dont le résultat est le plus élevé est déterminante.
+- 3.2.1.3[^20] Le dispositif d’échappement ne doit comporter aucun orifice ni aucun système susceptible d’entraîner une dilution des gaz d’échappement. Lorsqu’un véhicule dispose de plusieurs tubulures arrière d’échappement, on procédera à une série de mesures sur chacune d’elles. La série de mesures dont le résultat est le plus élevé est déterminante.
 - 3.2.1.4 Sur les moteurs munis d’un dispositif de suralimentation pouvant être enclenché à volonté, le prélèvement de la fumée sera effectué avec et sans suralimentation. Le résultat à prendre en considération est celui des deux séries de mesures qui est le plus élevé.
 - *3.2.2* *Mesure selon la méthode d’opacité*
-- Lorsque les émissions de fumées en accélération libre sont mesurées selon un coefficient d’opacité k (m–1), on procédera conformément aux exigences équivalentes de l’annexe 5 du règlement ECE n<sup>o</sup> 24[^19], de l’annexe 4 de la directive n<sup>o</sup> 72/306 du Conseil, du 2 août 1972, concernant le rapprochement des législations des Etats membres relatives aux mesures à prendre contre les émissions de polluants provenant des moteurs Diesel destinés à la propulsion des véhicules ou à celles de l’annexe 4 de la directive n<sup>o</sup> 77/537 du Conseil, du 28 juin 1977, concernant le rapprochement des législations des Etats membres relatives aux mesures à prendre contre les émissions de polluants provenant des moteurs Diesel destinés à la propulsion des tracteurs agricoles ou forestiers à roues.
+- Lorsque les émissions de fumées en accélération libre sont mesurées selon un coefficient d’opacité k (m–1), on procédera conformément aux exigences équivalentes de l’annexe 5 du règlement ECE n<sup>o</sup> 24[^21], de l’annexe 4 de la directive n<sup>o</sup> 72/306 du Conseil, du 2 août 1972, concernant le rapprochement des législations des États membres relatives aux mesures à prendre contre les émissions de polluants provenant des moteurs Diesel destinés à la propulsion des véhicules ou à celles de l’annexe 4 de la directive n<sup>o</sup> 77/537 du Conseil, du 28 juin 1977, concernant le rapprochement des législations des États membres relatives aux mesures à prendre contre les émissions de polluants provenant des moteurs Diesel destinés à la propulsion des tracteurs agricoles ou forestiers à roues.
 - 3.2.2.1 Appareils mesureurs
-- 3.2.2.1.1[^20] Seuls peuvent être utilisés les appareils mesureurs immatriculés et étalonnés conformément à l’ordonnance du DFJP du 19 mars 2006 sur les appareils mesureurs des gaz d’échappement des moteurs à combustion[^21].
-- 3.2.2.1.2[^22] Les appareils réparés seront annoncés à l’autorité de vérification compétente pour qu’elle procède à une vérification subséquente au lieu d’intervention conformément à l’ordonnance du 15 février 2006 sur les instruments de mesure[^23].
-- 3.2.2.1.3[^24] ...
+- 3.2.2.1.1[^22] Seuls peuvent être utilisés les appareils mesureurs immatriculés et étalonnés conformément à l’ordonnance du DFJP du 19 mars 2006 sur les appareils mesureurs des gaz d’échappement des moteurs à combustion[^23].
+- 3.2.2.1.2[^24] Les appareils réparés seront annoncés à l’autorité de vérification compétente pour qu’elle procède à une vérification subséquente au lieu d’intervention conformément à l’ordonnance du 15 février 2006 sur les instruments de mesure[^25].
+- 3.2.2.1.3[^26] ...
 - 3.2.2.2 Exécution de la mesure
 - 3.2.2.2.1 L’appareil mesureur sera utilisé conformément aux instructions du<br> constructeur de l’appareil.
 - 3.2.2.2.2 Le moteur tournant au ralenti, on actionnera à fond l’accélérateur en<br> appuyant rapidement et sans à coup sur la pédale. Dès que le moteur a<br> atteint le régime maximal à vide (régime de coupure), on relâchera la<br> pédale de l’accélérateur jusqu’à ce que le moteur soit ramené en position de ralenti et que l’appareil mesureur soit de nouveau prêt à l’emploi.<br> Il n’y a pas lieu de tenir compte des valeurs affichées lorsque le moteur tourne au ralenti.
 - *3.2.3* *Mesure selon la méthode par filtration (Bacharach)*
 - 3.2.3.1 Appareils mesureurs
 - 3.2.3.1.1 On utilisera une pompe à filtre intégrante Bosch EFAW 65 B, contenu de la pompe 330 cm<sup>3</sup>, surface du filtre 1,1 cm<sup>2</sup> (diamètre 12 mm), durée du sondage 6 à 8 secondes, reliée à une sonde Bosch avec tuyau, diamètre intérieur 4 mm, longueur 6 m. Les résultats seront déterminés au moyen d’un tableau de comparaison Bacharach ou de l’appareil d’analyse Bosch ETD 020.51.
-- 3.2.3.1.2 L’entretien et le contrôle de l’appareil sont effectués selon le mode d’emploi du constructeur et conformément aux prescriptions de l’Institut de métrologie (METAS)[^25].
+- 3.2.3.1.2 L’entretien et le contrôle de l’appareil sont effectués selon le mode d’emploi du constructeur et conformément aux prescriptions de l’Institut de métrologie (METAS)[^27].
 - 3.2.3.1.3 L’Office fédéral des routes (OFROU) pourra reconnaître d’autres appareils, de concert avec le METAS, s’ils donnent des résultats équivalents.
 - 3.2.3.2 Exécution de la mesure
 - 3.2.3.2.1 L’appareil mesureur sera utilisé conformément aux instructions du constructeur de l’appareil.
@@ -191,14 +192,14 @@ Lors du service antipollution, il y a lieu d’effectuer, conformément aux indi
 
 ## 3.3 Valeurs de référence
 
-- 3.3.1[^26] Il y a lieu d’inscrire sur la fiche d’entretien la valeur de référence indiquée sur la fiche de réception par type (dans le permis de circulation s’il s’agit de véhicules non réceptionnés) plus une tolérance, comme valeur de référence pour l’émission de fumées en accélération libre.
+- 3.3.1[^28] Il y a lieu d’inscrire sur la fiche d’entretien la valeur de référence indiquée sur la fiche de réception par type (dans le permis de circulation s’il s’agit de véhicules non réceptionnés) plus une tolérance, comme valeur de référence pour l’émission de fumées en accélération libre.
   - Coefficient d’opacité k ≤1 m<sup>–1</sup>; tolérance = 0,3 m<sup>–1</sup>
   - Coefficient d’opacité k >1 m<sup>–1</sup>; tolérance = k × 0,3
   - Degré de noircissement; tolérance = 1 Bacharach
-- 3.3.2 Lorsqu’il s’agit de véhicules neufs, non réceptionnés, pour lesquels les organisations mentionnées au ch. 1.2.3 établissent la fiche d’entretien, les valeurs de référence sont inscrites par l’autorité cantonale lors de la première mise en circulation. A cette occasion, on inscrira, pour l’accélération libre, la valeur (avec la tolérance correspondante) qui a été enregistrée simultanément avec la mesure à pleine charge, déterminante pour l’admission à la circulation.
+- 3.3.2 Lorsqu’il s’agit de véhicules neufs, non réceptionnés, pour lesquels les organisations mentionnées au ch. 1.2.3 établissent la fiche d’entretien, les valeurs de référence sont inscrites par l’autorité cantonale lors de la première mise en circulation. À cette occasion, on inscrira, pour l’accélération libre, la valeur (avec la tolérance correspondante) qui a été enregistrée simultanément avec la mesure à pleine charge, déterminante pour l’admission à la circulation.
 - 3.3.3 Lorsque le degré de noircissement (Bacharach) a été déterminé lors de la réception par type, le constructeur ou le titulaire de la réception suisse par type peut indiquer, en plus, comme valeur de référence, le coefficient d’opacité pour l’accélération libre, conformément aux exigences énoncées dans le règlement ECE n<sup>o</sup> 24 ou dans la directive n<sup>o</sup> 72/306 du Conseil, du 2 août 1972, ou – pour les tracteurs, les chariots de travail et les chariots à moteur – dans la directive n<sup>o</sup> 77/537 du Conseil, du 28 juin 1977. Lorsqu’il n’existe pas de titulaire d’une réception suisse par type, ou plus de constructeur, ou encore si ces derniers ne peuvent indiquer les valeurs, on pourra inscrire sur la fiche d’entretien, comme valeur de référence supplémentaire, après un service antipollution comprenant une mesure du degré de noircissement Bacharach,– où la valeur mesurée est inférieure de 1 Bacharach, au minimum, à la valeur de référence inscrite sur la fiche d’entretien – le coefficient d’opacité mesuré, plus une tolérance selon le ch. 3.3.1.
 - 3.3.4 Si les deux valeurs figurent sur la fiche d’entretien, on pourra effectuer la mesure selon l’une ou l’autre méthode, au choix, à l’occasion d’un service d’entretien ou d’un contrôle subséquent; la valeur de référence correspondante doit être respectée.
-- 3.3.5[^27] Si aucune valeur de référence n’a pu être déterminée en appliquant la méthode de l’accélération libre, il convient d’inscrire une valeur de référence de 0,3 m<sup>–1</sup> dans la fiche d’entretien.
+- 3.3.5[^29] Si aucune valeur de référence n’a pu être déterminée en appliquant la méthode de l’accélération libre, il convient d’inscrire une valeur de référence de 0,3 m<sup>–1</sup> dans la fiche d’entretien.
 
 ## 3.4 Influence de l’altitude
 
@@ -206,9 +207,40 @@ Lors du service antipollution, il y a lieu d’effectuer, conformément aux indi
 - 3.4.2 Lorsque les mesures sont effectuées à des altitudes plus élevées, on déduira du résultat obtenu selon le ch. 3.2, pour tenir compte de l’influence de l’altitude sur les véhicules sans correction de pression, respectivement 0,25 m<sup>–1</sup> ou 0,5 indice de noircissement Bacharach, pour chaque 400 m au-dessus.
 - 3.4.3 Il y a lieu d’inscrire la valeur corrigée sur la fiche d’entretien.
 
+# 3a[^30] Dispositions applicables aux véhicules équipés d’un filtre à particules prescrit
+
+## 3 a.1Appareils mesureurs
+
+- 3*a*.1.1 Seuls peuvent être utilisés pour la mesure de la concentration numérique de particules les instruments mesureurs admis et soumis à vérification conformément à l’ordonnance du DFJP du 19 mars 2006 sur les instruments mesureurs des gaz d’échappement des moteurs à combustion[^31].
+- 3*a*.1.2 Les instruments mesureurs réparés seront transmis à l’autorité de vérification compétente pour qu’elle procède à une vérification subséquente conformément à l’ordonnance du 15 février 2006 sur les instruments de mesure[^32].
+
+## 3 a.2Mesure de la concentration numérique de particules
+
+- *3a.2.1* *Conditions générales de mesure*
+- 3*a*.2.1.1 Le moteur doit être entretenu et réglé selon les instructions du constructeur, et être à la température de fonctionnement indiquée par celui-ci.
+- 3*a*.2.1.2 La mesure est effectuée sur le véhicule à l’arrêt, boîte de vitesses au point mort. Un carburant ordinaire sans additifs doit être utilisé.
+- 3*a*.2.1.3 Le dispositif d’échappement ne doit comporter aucun orifice ni aucun système susceptible d’entraîner une dilution des gaz d’échappement. Lorsqu’un véhicule dispose de plusieurs tubulures arrière d’échappement, on procédera à une série de mesures sur chacune d’elles. La série de mesures dont le résultat est le plus élevé est déterminante.
+- 3*a*.2.1.4
+  En règle générale, la mesure est effectuée à la sortie du dispositif d’échappement. Si elle y est impossible, elle doit être faite à un endroit où les critères ci-après sont remplis:
+  - – la composition des gaz d’échappement est représentative des émissions;
+  - – la répartition des polluants est homogène au sein de la section de mesure;
+  - – la sonde est tenue dans le prolongement du flux de courant, au centre du tuyau d’échappement.
+- 3*a*.2.1.5 En règle générale, la sonde doit être introduite dans le tuyau d’échappement à une profondeur d’environ 50 mm. Son positionnement ne doit pas être susceptible d’entraîner une dilution des gaz d’échappement.
+- *3a.2.2* *Exécution de la mesure*
+- 3*a*.2.2.1 La concentration numérique de particules est mesurée à 2000 tours/min. pour les véhicules des catégories M et N. Pour tous les autres véhicules routiers, la mesure est effectuée au régime maximal à vide (régime de coupure; point de fonctionnement déterminant). Si le régime de coupure ne peut pas être atteint quand le véhicule est à l’arrêt, il faut effectuer la mesure à un régime à vide répétable, entre le régime du ralenti et le régime de coupure. S’il n’est possible d’atteindre ni le régime de coupure, ni un régime à vide répétable, il est permis de procéder à une mesure en charge, par exemple d’exercer une puissance hydraulique, pour autant que le point de fonctionnement réglé soit répétable et reproductible. Le régime choisi et la charge éventuelle doivent être notés en conséquence.
+- 3*a*.2.2.2 La mesure de la concentration numérique de particules doit être effectuée dès que le point de fonctionnement réglé est constant. Trois mesures déclenchées de manière autonome par l’instrument mesureur sont requises.
+- *3a.2.3* *Résultat de la mesure*
+- 3*a*.2.2.3 La moyenne arithmétique de la mesure officielle au sens de l’annexe 4, ch. 7.2, de l’ordonnance du DFJP du 19 mars 2006 sur les instruments mesureurs des gaz d’échappement des moteurs à combustion[^33] est considérée comme résultat de la mesure. Aucune déduction de la valeur mesurée n’est autorisée.
+
+## 3 a.3Valeur de référence
+
+- 3*a*.3.1 Le résultat de la mesure ne doit pas dépasser la valeur de référence de 2,5 × 10<sup>5</sup> particules/cm<sup>3</sup> (250 000 particules/cm<sup>3</sup>).
+- *3a.3.2* *Procédure simplifiée*
+- La valeur de référence visée au ch. 3*a*.3.1 est réputée respectée lorsque le résultat d’une mesure simplifiée au régime minimum à vide ne dépasse pas 1 × 10<sup>5</sup> particules/cm<sup>3</sup> (100 000 particules/cm<sup>3</sup>).
+
 # 4 Abrogation de la législation en vigueur
 
-L’ordonnance du 22 décembre 1993 relative à l’entretien et au contrôle subséquent des voitures automobiles en ce qui concerne les émissions de gaz d’échappement et de fumées[^28] est abrogée.
+L’ordonnance du 22 décembre 1993 relative à l’entretien et au contrôle subséquent des voitures automobiles en ce qui concerne les émissions de gaz d’échappement et de fumées[^34] est abrogée.
 
 # 5 Entrée en vigueur
 
@@ -338,33 +370,39 @@ Pour des voitures automobiles équipées d’un moteur à allumage par compressi
 
 Attestation
 
-Le soussigné/La soussignée atteste avoir effectué le service d’entretien du système antipollution conformément aux indications du constructeur et en utilisant les appareils de contrôle prescrits.
+Le soussigné/La soussignée atteste avoir effectué le service d’entretien du système antipollution conformément aux indications du constructeur et en utilisant les appareils de contrôle prescrits
 
 [^1]: RS 741.41
 [^2]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^3]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
-[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 319).
-[^6]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DETEC du 22 août 2005, en vigueur depuis le 1er oct. 2005 (RO 2005 4621).
-[^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^9]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^11]: [RO 1986 1836, 1987 1168, 1990 1488, 1993 3127, 1994 167, 1995 4425, 1998 1796. RO 2007 4477 ch. I 76]
-[^12]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^13]: RS 941.242
-[^14]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^15]: RS 941.210
-[^16]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
-[^17]: [RO 1986 1836, 1987 1168, 1990 1488, 1993 3127, 1994 167, 1995 4425, 1998 1796. RO 2007 4477 ch. I 76]
-[^18]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^19]: RS 741.41, annexe 2
-[^20]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^21]: RS 941.242
+[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 10 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 159).
+[^4]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 319).
+[^7]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 10 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 159).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^10]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^12]: [RO 1986 1836, 1987 1168, 1990 1488, 1993 3127, 1994 167, 1995 4425, 1998 1796. RO 2007 4477 ch. I 76]
+[^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^14]: RS 941.242
+[^15]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^16]: RS 941.210
+[^17]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
+[^18]: [RO 1986 1836, 1987 1168, 1990 1488, 1993 3127, 1994 167, 1995 4425, 1998 1796. RO 2007 4477 ch. I 76]
+[^19]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DETEC du 10 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 159).
+[^21]: RS 741.41, annexe 2
 [^22]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^23]: RS 941.210
-[^24]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
-[^25]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^26]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
-[^27]: Introduit par le ch. I de l’O du DETEC du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 319).
-[^28]: [RO 1994 176, 1998 1788, 1999 3138]
+[^23]: RS 941.242
+[^24]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^25]: RS 941.210
+[^26]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 7141).
+[^27]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^28]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7141).
+[^29]: Introduit par le ch. I de l’O du DETEC du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 319).
+[^30]: Introduit par le ch. I de l’O du DETEC du 10 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 159).
+[^31]: RS 941.242
+[^32]: RS 941.210
+[^33]: RS 941.242
+[^34]: [RO 1994 176, 1998 1788, 1999 3138]
