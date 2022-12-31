@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordonnance du 7 novembre 2007 sur la péréquation financière et la compensation des charges (OPFCC)"
 short: "OPFCC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-792-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-792-20230101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la péréquation financière et la compensation des charges
 
 (OPFCC)
 
-du 7 novembre 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 7 novembre 2007 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral,
 
@@ -593,9 +593,11 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 <sup>2</sup> En ce qui concerne le bénéfice de ces personnes morales, la part des bénéfices selon l’art. 57*b*, al. 1, qui sera multipliée par le facteur bêta correspondant est calculée sur la base de la moyenne pondérée des parts des bénéfices des trois dernières années en tant que personne morale jouissant d’un statut fiscal spécial.
 
+<sup>2bis</sup> Pour les sociétés qui n’ont pas fait l’objet d’une taxation définitive, la part des bénéfices calculée selon l’al. 2 est réputée, durant les années de calcul 2020 à 2024, de qualité équivalente à celle des données définitives après taxation visées à l’art. 19, al. 5 et 6, dans la version du 1<sup>er</sup> janvier 2016[^65].[^66]
+
 <sup>3</sup> Lorsqu’une personne morale au bénéfice d’un statut fiscal spécial fait l’objet d’une restructuration, la pondération selon l’art. 57*b*est prise en compte proportionnellement.
 
-###### Art. 57d[^65]
+###### Art. 57d[^67]
 
 # Titre 7 Dispositions finales
 
@@ -603,8 +605,8 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons[^66];
-- 2. ordonnance du 27 novembre 1989 réglant la péréquation financière au moyen de la quote-part cantonale au produit de l’impôt fédéral direct[^67].
+- 1. ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons[^68];
+- 2. ordonnance du 27 novembre 1989 réglant la péréquation financière au moyen de la quote-part cantonale au produit de l’impôt fédéral direct[^69].
 
 ###### Art. 59 Entrée en vigueur
 
@@ -618,37 +620,37 @@ Annexe 1
 
 ## 1. Potentiel de ressources
 
-Valeurs cantonales pour l’année de référence 2022
+Valeurs cantonales pour l’année de référence 2023
 
-| Canton | Potentiel de ressources <br>(en milliers de francs) | Population<br>résidante permanente et non permanente moyenne (moyenne 2016 à 2018) | Potentiel de <br>ressources par<br>habitant<br>(en francs) | Indice des ressources |
+| Canton | Potentiel de ressources (en milliers de francs) | Population résidante permanente et non permanente moyenne (moyenne 2017 à 2019) | Potentiel de ressources par habitant<br>(en francs) | Indice des ressources |
 |---|---|---|---|---|
-| Zurich | 66 637 068 | 1 508 364 | 44 178 | 123.3 |
-| Berne | 29 477 880 | 1 034 573 | 28 493 | 79.5 |
-| Lucerne | 13 341 047 | 407 830 | 32 712 | 91.3 |
-| Uri | 941 896 | 36 627 | 25 716 | 71.8 |
-| Schwyz | 10 050 768 | 157 730 | 63 721 | 177.9 |
-| Obwald | 1 386 884 | 37 792 | 36 698 | 102.4 |
-| Nidwald | 2 400 687 | 43 083 | 55 722 | 155.5 |
-| Glaris | 1 057 535 | 40 599 | 26 048 | 72.7 |
-| Zoug | 11 561 954 | 126 362 | 91 499 | 255.4 |
-| Fribourg | 8 129 776 | 315 241 | 25 789 | 72.0 |
-| Soleure | 6 943 789 | 272 546 | 25 478 | 71.1 |
-| Bâle-Ville | 9 987 533 | 196 446 | 50 841 | 141.9 |
-| Bâle-Campagne | 10 026 418 | 287 667 | 34 854 | 97.3 |
-| Schaffhouse | 2 795 011 | 81 879 | 34 136 | 95.3 |
-| Appenzell Rh.-Ext. | 1 686 171 | 55 188 | 30 553 | 85.3 |
-| Appenzell Rh.-Int. | 556 731 | 16 145 | 34 483 | 96.3 |
-| Saint-Gall | 15 059 617 | 506 737 | 29 719 | 83.0 |
-| Grisons | 6 093 307 | 205 224 | 29 691 | 82.9 |
-| Argovie | 19 639 516 | 672 044 | 29 224 | 81.6 |
-| Thurgovie | 7 784 005 | 274 007 | 28 408 | 79.3 |
-| Tessin | 12 253 302 | 356 336 | 34 387 | 96.0 |
-| Vaud | 28 445 252 | 797 472 | 35 669 | 99.6 |
-| Valais | 8 059 429 | 347 870 | 23 168 | 64.7 |
-| Neuchâtel | 5 144 640 | 179 255 | 28 700 | 80.1 |
-| Genève | 24 272 455 | 496 070 | 48 929 | 136.6 |
-| Jura | 1 726 161 | 73 452 | 23 500 | 65.6 |
-| Tous les cantons | 305 458 831 | 8 526 539 | 35 824 | 100.0 |
+| Zurich | 69 182 707 | 1 525 010 | 45 365 | 123.1 |
+| Berne | 29 768 654 | 1 039 193 | 28 646 | 77.7 |
+| Lucerne | 14 016 079 | 411 013 | 34 101 | 92.5 |
+| Uri | 961 307 | 36 759 | 26 152 | 70.9 |
+| Schwyz | 10 158 921 | 159 089 | 63 857 | 173.2 |
+| Obwald | 1 500 687 | 38 005 | 39 486 | 107.1 |
+| Nidwald | 2 522 194 | 43 266 | 58 295 | 158.1 |
+| Glaris | 1 093 947 | 40 701 | 26 878 | 72.9 |
+| Zoug | 12 527 255 | 127 783 | 98 035 | 265.9 |
+| Fribourg | 8 251 171 | 318 643 | 25 895 | 70.2 |
+| Soleure | 7 168 242 | 274 582 | 26 106 | 70.8 |
+| Bâle-Ville | 11 145 764 | 197 452 | 56 448 | 153.1 |
+| Bâle-Campagne | 10 387 196 | 289 116 | 35 927 | 97.5 |
+| Schaffhouse | 3 004 225 | 82 402 | 36 458 | 98.9 |
+| Appenzell Rh.-Ext. | 1 738 787 | 55 338 | 31 421 | 85.2 |
+| Appenzell Rh.-Int. | 603 622 | 16 184 | 37 297 | 101.2 |
+| Saint-Gall | 15 704 348 | 509 307 | 30 835 | 83.6 |
+| Grisons | 6 303 254 | 205 542 | 30 667 | 83.2 |
+| Argovie | 20 303 296 | 679 361 | 29 886 | 81.1 |
+| Thurgovie | 8 179 394 | 276 932 | 29 536 | 80.1 |
+| Tessin | 12 264 236 | 356 063 | 34 444 | 93.4 |
+| Vaud | 29 365 257 | 804 975 | 36 480 | 99.0 |
+| Valais | 8 238 757 | 350 426 | 23 511 | 63.8 |
+| Neuchâtel | 5 101 221 | 178 639 | 28 556 | 77.5 |
+| Genève | 25 372 555 | 500 784 | 50 666 | 137.4 |
+| Jura | 1 810 473 | 73 589 | 24 602 | 66.7 |
+| Tous les cantons | 316 673 548 | 8 590 152 | 36 865 | 100.0 |
 
 ## 2. Recettes fiscales standardisées
 
@@ -658,9 +660,9 @@ Les recettes fiscales standardisées de la Suisse se rapportent aux recettes fis
 
 Le taux fiscal standardisé est identique pour tous les cantons et se base sur le potentiel de ressources et les recettes fiscales de l’ensemble des cantons.
 
-Valeur du taux fiscal standardisé pour l’année de référence 2022
+Valeur du taux fiscal standardisé pour l’année de référence 2023
 
-Taux fiscal standardisé pour l’année de référence 2022 = 25,8 %
+Taux fiscal standardisé pour l’année de référence 2023 = 25,5 %
 
 Annexe 2
 
@@ -668,37 +670,37 @@ Annexe 2
 
 # Revenu déterminant des personnes physiques
 
-Valeurs cantonales pour l’année de référence 2022
+## Valeurs cantonales pour l’année de référence 2023
 
 | Canton | Revenu déterminant des personnes physiques (en milliers de francs) |
 |---|---|
-| Zurich | 40 524 317 |
-| Berne | 18 280 684 |
-| Lucerne | 7 939 257 |
-| Uri | 581 303 |
-| Schwyz | 6 009 034 |
-| Obwald | 844 504 |
-| Nidwald | 1 284 115 |
-| Glaris | 634 189 |
-| Zoug | 5 485 073 |
-| Fribourg | 5 482 316 |
-| Soleure | 5 136 435 |
-| Bâle-Ville | 5 220 318 |
-| Bâle-Campagne | 7 310 099 |
-| Schaffhouse | 1 457 283 |
-| Appenzell Rh.-Ext. | 1 065 511 |
-| Appenzell Rh.-Int. | 335 479 |
-| Saint-Gall | 8 674 392 |
-| Grisons | 3 652 876 |
-| Argovie | 13 615 370 |
-| Thurgovie | 5 149 128 |
-| Tessin | 7 091 046 |
-| Vaud | 18 263 012 |
-| Valais | 5 462 917 |
-| Neuchâtel | 2 971 163 |
-| Genève | 13 226 673 |
-| Jura | 1 026 464 |
-| Tous les cantons | 186 722 956 |
+| Zurich | 41 879 649 |
+| Berne | 18 652 985 |
+| Lucerne | 8 316 781 |
+| Uri | 606 134 |
+| Schwyz | 6 289 793 |
+| Obwald | 934 750 |
+| Nidwald | 1 360 070 |
+| Glaris | 659 908 |
+| Zoug | 5 839 667 |
+| Fribourg | 5 679 614 |
+| Soleure | 5 251 403 |
+| Bâle-Ville | 5 382 247 |
+| Bâle-Campagne | 7 445 778 |
+| Schaffhouse | 1 504 128 |
+| Appenzell Rh.-Ext. | 1 100 122 |
+| Appenzell Rh.-Int. | 360 810 |
+| Saint-Gall | 9 010 956 |
+| Grisons | 3 768 523 |
+| Argovie | 14 018 312 |
+| Thurgovie | 5 325 537 |
+| Tessin | 7 172 369 |
+| Vaud | 18 638 884 |
+| Valais | 5 580 338 |
+| Neuchâtel | 3 052 640 |
+| Genève | 13 553 044 |
+| Jura | 1 061 266 |
+| Tous les cantons | 192 445 705 |
 
 Annexe 3
 
@@ -750,17 +752,17 @@ Annexe 3
 
 [Bild]
 
-## 3. Valeur des paramètres pour l’année de référence 2022
+## 3. Valeur des paramètres pour l’année de référence 2023
 
 | Paramètre | Valeur |
 |---|---|
-| γ<sub>2016</sub> | 0.372 |
 | γ<sub>2017</sub> | 0.379 |
 | γ<sub>2018</sub> | 0.381 |
+| γ<sub>2019</sub> | 0.385 |
 | δ | 0.750 |
-| SST<sub>2019</sub> | 0.261 |
 | SST<sub>2020</sub> | 0.261 |
 | SST<sub>2021</sub> | 0.259 |
+| SST<sub>2022</sub> | 0.258 |
 | TC | 0.125 |
 | TD | 0.045 |
 | TE | 0.035 |
@@ -780,37 +782,37 @@ Annexe 3
 - 4.4.4 *Formule (6), frontaliers français (sans les frontaliers français à Genève):*l’imposition est effectuée par la France, la Suisse recevant au maximum 4,5 % du revenu brut. La part du revenu exploitée fiscalement en Suisse s’obtient en divisant les recettes fiscales, TF ⋅ δ **<sup>.</sup>** BQF, par le taux fiscal standardisé correspondant, <sub>[Bild]</sub>.
 - 4.4.5 *Formule (7), frontaliers italiens:*rétrocession de 40 % des recettes fiscales à l’Italie. Le revenu imposable déterminant, γ ⋅ δ **<sup>.</sup>** BQG, est corrigé à hauteur de la part revenant à l’Italie, soit TG.
 
-## 5. Valeurs cantonales pour l’année de référence 2022
+## 5. Valeurs cantonales pour l’année de référence 2023
 
 | Canton | Revenu déterminant pour l’imposition à la source (en milliers de francs) |
 |---|---|
-| Zurich | 2 296 180 |
-| Berne | 628 644 |
-| Lucerne | 312 157 |
-| Uri | 31 252 |
-| Schwyz | 163 087 |
-| Obwald | 39 487 |
-| Nidwald | 42 953 |
-| Glaris | 45 847 |
-| Zoug | 252 261 |
-| Fribourg | 262 836 |
-| Soleure | 216 920 |
-| Bâle-Ville | 788 129 |
-| Bâle-Campagne | 425 739 |
-| Schaffhouse | 162 710 |
-| Appenzell Rh.-Ext. | 16 970 |
-| Appenzell Rh.-Int. | 9 902 |
-| St-Gall | 481 384 |
-| Grisons | 417 509 |
-| Argovie | 740 183 |
-| Thurgovie | 308 325 |
-| Tessin | 1 158 978 |
-| Vaud | 1 369 536 |
-| Valais | 444 932 |
-| Neuchâtel | 282 209 |
-| Genève | 2 562 799 |
-| Jura | 108 906 |
-| Tous les cantons | 13 569 836 |
+| Zurich | 2 240 150 |
+| Berne | 648 672 |
+| Lucerne | 325 679 |
+| Uri | 32 605 |
+| Schwyz | 166 161 |
+| Obwald | 41 015 |
+| Nidwald | 44 873 |
+| Glaris | 46 987 |
+| Zoug | 255 480 |
+| Fribourg | 264 683 |
+| Soleure | 230 905 |
+| Bâle-Ville | 811 957 |
+| Bâle-Campagne | 431 747 |
+| Schaffhouse | 162 691 |
+| Appenzell Rh.-Ext. | 18 554 |
+| Appenzell Rh.-Int. | 9 831 |
+| St-Gall | 503 958 |
+| Grisons | 432 239 |
+| Argovie | 764 852 |
+| Thurgovie | 324 755 |
+| Tessin | 1 173 651 |
+| Vaud | 1 377 616 |
+| Valais | 435 256 |
+| Neuchâtel | 284 132 |
+| Genève | 2 676 292 |
+| Jura | 111 223 |
+| Tous les cantons | 13 815 964 |
 
 Annexe 4
 
@@ -824,7 +826,7 @@ Annexe 4
 - <sub>[Bild]</sub> Fortune nette
 - <sub>[Bild]</sub> Recettes de l’impôt sur le revenu des cantons et des communes
 - <sub>[Bild]</sub> Recettes de l’impôt à la source des cantons et des communes
-- <sub>[Bild]</sub> Part cantonale à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD[^68]
+- <sub>[Bild]</sub> Part cantonale à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD[^70]
 
 <sub>[Bild]</sub> Recettes de l’impôt fédéral direct sur le revenu
 
@@ -840,47 +842,47 @@ Annexe 4
 
 - 2.2 Le facteur alpha est calculé annuellement et se fonde sur les six dernières années de calcul disponibles.
 
-## 3. Facteur alpha pour les années de calcul 2016 à 2018
+## 3. Facteur alpha pour les années de calcul 2017 à 2019
 
-|  | 2016 | 2017 | 2018 |
+|  | 2017 | 2018 | 2019 |
 |---|---|---|---|
-| Facteur alpha | 0.014 | 0.014 | 0.015 |
+| Facteur alpha | 0.014 | 0.015 | 0.015 |
 
 ## 4. Commentaire du calcul du facteur alpha
 
 Le facteur alpha se calcule en divisant l’exploitation fiscale de la fortune par l’exploitation fiscale des revenus. L’exploitation fiscale de la fortune correspond aux recettes totales de l’impôt sur la fortune des cantons et des communes divisées par la totalité des fortunes nettes en Suisse. L’exploitation fiscale des revenus se détermine quant à elle en divisant les recettes totales de l’impôt sur le revenu et de l’impôt à la source perçues par les cantons et les communes, y compris la part cantonale à l’impôt fédéral direct sur le revenu, par les revenus déterminants des personnes physiques selon l’annexe 2 et par les revenus déterminants imposés à la source selon l’annexe 3.
 
-## 5. Valeurs cantonales pour l’année de référence 2022
+## 5. Valeurs cantonales pour l’année de référence 2023
 
 | Canton | Fortune déterminante des personnes physiques (en milliers de francs) |
 |---|---|
-| Zurich | 6 067 788 |
-| Berne | 2 543 378 |
-| Lucerne | 1 344 698 |
-| Uri | 101 926 |
-| Schwyz | 1 726 839 |
-| Obwald | 196 017 |
-| Nidwald | 505 884 |
-| Glaris | 115 639 |
-| Zoug | 1 031 130 |
-| Fribourg | 451 115 |
-| Soleure | 404 547 |
-| Bâle-Ville | 882 968 |
-| Bâle-Campagne | 657 637 |
-| Schaffhouse | 209 428 |
-| Appenzell Rh.-Ext. | 217 711 |
-| Appenzell Rh.-Int. | 84 324 |
-| St-Gall | 1 625 145 |
-| Grisons | 930 399 |
-| Argovie | 1 772 452 |
-| Thurgovie | 861 194 |
-| Tessin | 1 053 574 |
-| Vaud | 2 190 622 |
-| Valais | 806 118 |
-| Neuchâtel | 282 250 |
-| Genève | 1 913 579 |
-| Jura | 107 877 |
-| Total des cantons | 28 084 237 |
+| Zurich | 6 459 471 |
+| Berne | 2 698 759 |
+| Lucerne | 1 473 459 |
+| Uri | 110 961 |
+| Schwyz | 1 871 038 |
+| Obwald | 216 994 |
+| Nidwald | 557 012 |
+| Glaris | 121 629 |
+| Zoug | 1 155 943 |
+| Fribourg | 480 726 |
+| Soleure | 424 631 |
+| Bâle-Ville | 955 042 |
+| Bâle-Campagne | 703 753 |
+| Schaffhouse | 225 049 |
+| Appenzell Rh.-Ext. | 225 759 |
+| Appenzell Rh.-Int. | 95 375 |
+| St-Gall | 1 745 420 |
+| Grisons | 994 345 |
+| Argovie | 1 885 740 |
+| Thurgovie | 929 357 |
+| Tessin | 1 149 468 |
+| Vaud | 2 307 878 |
+| Valais | 856 490 |
+| Neuchâtel | 294 011 |
+| Genève | 2 104 537 |
+| Jura | 111 698 |
+| Total des cantons | 30 154 544 |
 
 Annexe 5
 
@@ -888,49 +890,49 @@ Annexe 5
 
 # Bénéfices déterminants des personnes morales sans statut fiscal spécial
 
-## Valeurs cantonales pour l’année de référence 2022
+## Valeurs cantonales pour l’année de référence 2023
 
-| Canton | Bénéfices déterminants des personnes <br>morales sans statut fiscal spécial <br>(en milliers de francs) |
+| Canton | Bénéfices déterminants des personnes morales sans statut fiscal spécial (en milliers de francs) |
 |---|---|
-| Zurich | 16 829 069 |
-| Berne | 7 506 769 |
-| Lucerne | 3 576 666 |
-| Uri | 219 376 |
-| Schwyz | 1 969 091 |
-| Obwald | 290 671 |
-| Nidwald | 528 508 |
-| Glaris | 221 336 |
-| Zoug | 3 327 779 |
-| Fribourg | 1 640 110 |
-| Soleure | 1 120 095 |
-| Bâle-Ville | 2 757 889 |
-| Bâle-Campagne | 1 321 501 |
-| Schaffhouse | 432 612 |
-| Appenzell Rh.-Ext. | 372 183 |
-| Appenzell Rh.-Int. | 124 296 |
-| Saint-Gall | 3 947 171 |
-| Grisons | 874 611 |
-| Argovie | 3 326 077 |
-| Thurgovie | 1 443 928 |
-| Tessin | 2 679 719 |
-| Vaud | 4 079 170 |
-| Valais | 1 243 545 |
-| Neuchâtel | 950 720 |
-| Genève | 4 930 192 |
-| Jura | 441 466 |
-| Tous les cantons | 66 154 552 |
+| Zurich | 17 400 346 |
+| Berne | 7 304 781 |
+| Lucerne | 3 542 833 |
+| Uri | 207 465 |
+| Schwyz | 1 643 385 |
+| Obwald | 285 955 |
+| Nidwald | 516 748 |
+| Glaris | 218 145 |
+| Zoug | 3 447 976 |
+| Fribourg | 1 547 695 |
+| Soleure | 1 183 877 |
+| Bâle-Ville | 3 449 679 |
+| Bâle-Campagne | 1 362 684 |
+| Schaffhouse | 467 739 |
+| Appenzell Rh.-Ext. | 376 731 |
+| Appenzell Rh.-Int. | 136 039 |
+| Saint-Gall | 4 086 815 |
+| Grisons | 892 055 |
+| Argovie | 3 387 100 |
+| Thurgovie | 1 577 950 |
+| Tessin | 2 558 404 |
+| Vaud | 4 399 493 |
+| Valais | 1 253 414 |
+| Neuchâtel | 1 040 130 |
+| Genève | 5 030 796 |
+| Jura | 487 548 |
+| Tous les cantons | 67 805 781 |
 
 Annexe 6
 
 (art. 18 à 20)
 
-# Revenu déterminant des personnes morales jouissant d’un statut fiscal spécial
+# Bénéfices déterminants des personnes morales jouissant d’un statut fiscal spécial
 
 ## Facteurs de majoration pour le calcul des facteurs bêta
 
 ## 1. Définition des variables et des paramètres
 
-- π Part cantonale à l’impôt fédéral direct selon l’art. 196, al. 1, LIFD[^69]
+- π Part cantonale à l’impôt fédéral direct selon l’art. 196, al. 1, LIFD[^71]
 - TDBG Taux de l’impôt fédéral direct prélevé sur le bénéfice selon l’art. 68 LIFD
 - β* Facteur de base selon l’art. 20, al. 1
 - ω Facteur de réduction (indemnisation des cantons chargés de percevoir l’impôt fédéral direct)
@@ -963,37 +965,37 @@ Les facteurs de majoration selon l’art. 20, al. 2, sont calculés selon la for
 
 Les facteurs bêta sont calculés à partir d’un facteur de base β* et d’un facteur de majoration. Le facteur de majoration est calculé de la façon suivante. Dans un premier temps, le taux de l’impôt fédéral direct prélevé sur le bénéfice, TDBG, est multiplié par la part cantonale, π (TDBG π). Une correction est ensuite effectuée à hauteur de la part déjà contenue dans le facteur de base (1–β*). Une nouvelle correction (1–ϖ) tient compte du fait que la part cantonale à l’impôt fédéral direct équivaut, du moins en partie, à une commission de perception accordée aux cantons. Dans une dernière étape, ce taux fiscal corrigé est divisé par le taux fiscal standardisé de l’année 2019, SST<sub>2019</sub>, pour obtenir par extrapolation un facteur applicable aux bénéfices.
 
-## 6. Valeurs cantonales pour l’année de référence 2022
+## 6. Valeurs cantonales pour l’année de référence 2023
 
-| Canton | Bénéfices déterminants des personnes <br>morales jouissant d’un statut spécial <br>(en milliers de francs) |
+| Canton | Bénéfices déterminants des personnes morales jouissant d’un statut spécial (en milliers de francs) |
 |---|---|
-| Zurich | 997 590 |
-| Berne | 747 541 |
-| Lucerne | 236 872 |
-| Uri | 896 |
-| Schwyz | 186 795 |
-| Obwald | 15 449 |
-| Nidwald | 39 020 |
-| Glaris | 32 513 |
-| Zoug | 1 495 177 |
-| Fribourg | 438 189 |
-| Soleure | 25 013 |
-| Bâle-Ville | 454 269 |
-| Bâle-Campagne | 317 545 |
-| Schaffhouse | 519 358 |
-| Appenzell Rh.-Ext. | 18 104 |
-| Appenzell Rh.-Int. | 1 183 |
-| Saint-Gall | 330 029 |
-| Grisons | 125 493 |
-| Argovie | 59 056 |
-| Thurgovie | 11 596 |
-| Tessin | 195 760 |
-| Vaud | 2 531 846 |
-| Valais | 7 202 |
-| Neuchâtel | 568 853 |
-| Genève | 1 542 603 |
-| Jura | 20 831 |
-| Tous les cantons | 10 918 782 |
+| Zurich | 1 263 060 |
+| Berne | 792 505 |
+| Lucerne | 426 943 |
+| Uri | 874 |
+| Schwyz | 199 861 |
+| Obwald | 19 455 |
+| Nidwald | 44 441 |
+| Glaris | 40 247 |
+| Zoug | 1 863 924 |
+| Fribourg | 388 577 |
+| Soleure | 30 110 |
+| Bâle-Ville | 683 283 |
+| Bâle-Campagne | 445 667 |
+| Schaffhouse | 626 788 |
+| Appenzell Rh.-Ext. | 22 603 |
+| Appenzell Rh.-Int. | 785 |
+| Saint-Gall | 347 162 |
+| Grisons | 109 601 |
+| Argovie | 63 311 |
+| Thurgovie | 14 320 |
+| Tessin | 138 213 |
+| Vaud | 2 592 476 |
+| Valais | 7 314 |
+| Neuchâtel | 363 272 |
+| Genève | 1 921 417 |
+| Jura | 20 108 |
+| Tous les cantons | 12 426 318 |
 
 Annexe 7
 
@@ -1001,37 +1003,37 @@ Annexe 7
 
 # Répartition fiscale déterminante de l’impôt fédéral direct
 
-## Valeurs cantonales pour l’année de référence 2022
+## Valeurs cantonales pour l’année de référence 2023
 
-| Canton | Répartition fiscale déterminante de l’impôt<br>fédéral direct (en milliers de francs) |
+| Canton | Répartition fiscale déterminante de l’impôt fédéral direct (en milliers de francs) |
 |---|---|
-| Zurich | –77 877 |
-| Berne | –229 135 |
-| Lucerne | –68 603 |
-| Uri | 7 143 |
-| Schwyz | –4 076 |
-| Obwald | 755 |
-| Nidwald | 208 |
-| Glaris | 8 011 |
-| Zoug | –29 466 |
-| Fribourg | –144 791 |
-| Soleure | 40 779 |
-| Bâle-Ville | –116 041 |
-| Bâle-Campagne | –6 104 |
-| Schaffhouse | 13 621 |
-| Appenzell Rh.-Ext. | –4 308 |
-| Appenzell Rh.-Int. | 1 548 |
-| Saint-Gall | 1 496 |
-| Grisons | 92 420 |
-| Argovie | 126 378 |
-| Thurgovie | 9 834 |
-| Tessin | 74 224 |
-| Vaud | 11 065 |
-| Valais | 94 714 |
-| Neuchâtel | 89 445 |
-| Genève | 96 609 |
-| Jura | 20 616 |
-| Tous les cantons | 8 467 |
+| Zurich | –59 968 |
+| Berne | –329 048 |
+| Lucerne | –69 616 |
+| Uri | 3 268 |
+| Schwyz | –11 317 |
+| Obwald | 2 519 |
+| Nidwald | –950 |
+| Glaris | 7 031 |
+| Zoug | –35 735 |
+| Fribourg | –110 125 |
+| Soleure | 47 315 |
+| Bâle-Ville | –136 444 |
+| Bâle-Campagne | –2 432 |
+| Schaffhouse | 17 829 |
+| Appenzell Rh.-Ext. | –4 982 |
+| Appenzell Rh.-Int. | 783 |
+| Saint-Gall | 10 037 |
+| Grisons | 106 491 |
+| Argovie | 183 981 |
+| Thurgovie | 7 475 |
+| Tessin | 72 131 |
+| Vaud | 48 911 |
+| Valais | 105 946 |
+| Neuchâtel | 67 036 |
+| Genève | 86 469 |
+| Jura | 18 631 |
+| Tous les cantons | 25 236 |
 
 Annexe 7a
 
@@ -1059,11 +1061,11 @@ Annexe 7a
 
 [Bild]
 
-## 3. Valeur des paramètres pour l’année de référence 2022
+## 3. Valeur des paramètres pour l’année de référence 2023
 
 | Paramètre | Valeur |
 |---|---|
-| [Bild] | 9 239 |
+| <sub>[Bild]</sub> | 9 418 |
 | [Bild] | 86.5 |
 
 ## 4. Commentaire du calcul
@@ -1072,38 +1074,38 @@ Annexe 7a
 
 4.2 Lorsque l’indice de ressources est supérieur ou égal à 70 points, l’indice résultant après la péréquation affiche une croissance progressive. Lorsque l’indice de ressources vaut exactement 70 points, une hausse d’une unité des recettes fiscales standardisées doit réduire le montant de la compensation à raison de 90 % de cette unité (taux d’écrêtage marginal). Le taux de progressivité est défini par les paramètres p et t, qui dépendent de la hauteur de la dotation minimale garantie <sub>[Bild]</sub>, de la limite de 70 points au-delà de laquelle la progressivité prend effet et du taux d’écrêtage marginal de 90 %.
 
-## 5. Montants reçus pour l’année 2022
+## 5. Montants reçus pour l’année 2023
 
-| Canton | Indice des <br>ressources |  | Péréquation des ressources en francs |  |
+| Canton | Indice des ressources |  | Péréquation des ressources en francs |  |
 |---|---|---|---|---|
 |  |  | horizontale | verticale | Total |
-| Zurich | 123.3 | 0 | 0 | 0 |
-| Berne | 79.5 | 337 404 050 | 506 106 075 | 843 510 125 |
-| Lucerne | 91.3 | 32 728 476 | 49 092 714 | 81 821 190 |
-| Uri | 71.8 | 20 204 219 | 30 306 329 | 50 510 548 |
-| Schwyz | 177.9 | 0 | 0 | 0 |
-| Obwald | 102.4 | 0 | 0 | 0 |
-| Nidwald | 155.5 | 0 | 0 | 0 |
-| Glaris | 72.7 | 21 203 692 | 31 805 538 | 53 009 230 |
-| Zoug | 255.4 | 0 | 0 | 0 |
-| Fribourg | 72.0 | 171 837 213 | 257 755 819 | 429 593 032 |
-| Soleure | 71.1 | 156 186 139 | 234 279 209 | 390 465 348 |
-| Bâle-Ville | 141.9 | 0 | 0 | 0 |
-| Bâle-Campagne | 97.3 | 3 427 905 | 5 141 857 | 8 569 762 |
-| Schaffhouse | 95.3 | 2 415 637 | 3 623 455 | 6 039 092 |
-| Appenzell Rh.-Ext. | 85.3 | 10 489 660 | 15 734 490 | 26 224 150 |
-| Appenzell Rh.-Int. | 96.3 | 326 973 | 490 460 | 817 433 |
-| St-Gall | 83.0 | 122 497 882 | 183 746 823 | 306 244 705 |
-| Grisons | 82.9 | 49 980 457 | 74 970 685 | 124 951 142 |
-| Argovie | 81.6 | 184 573 360 | 276 860 040 | 461 433 400 |
-| Thurgovie | 79.3 | 91 057 499 | 136 586 249 | 227 643 748 |
-| Tessin | 96.0 | 8 079 888 | 12 119 832 | 20 199 720 |
-| Vaud | 99.6 | 473 584 | 710 376 | 1 183 960 |
-| Valais | 64.7 | 280 645 962 | 420 968 943 | 701 614 905 |
-| Neuchâtel | 80.1 | 55 779 487 | 83 669 230 | 139 448 717 |
-| Genève | 136.6 | 0 | 0 | 0 |
-| Jura | 65.6 | 56 738 456 | 85 107 684 | 141 846 140 |
-| Total des cantons | 100.0 | 1 606 050 539 | 2 409 075 808 | 4 015 126 347 |
+| Zurich | 123.1 | 0 | 0 | 0 |
+| Berne | 77.7 | 397 383 676 | 596 075 515 | 993 459 191 |
+| Lucerne | 92.5 | 26 410 462 | 39 615 692 | 66 026 154 |
+| Uri | 70.9 | 21 687 429 | 32 531 144 | 54 218 573 |
+| Schwyz | 173.2 | 0 | 0 | 0 |
+| Obwald | 107.1 | 0 | 0 | 0 |
+| Nidwald | 158.1 | 0 | 0 | 0 |
+| Glaris | 72.9 | 21 409 496 | 32 114 245 | 53 523 741 |
+| Zoug | 265.9 | 0 | 0 | 0 |
+| Fribourg | 70.2 | 195 440 993 | 293 161 490 | 488 602 483 |
+| Soleure | 70.8 | 163 140 263 | 244 710 394 | 407 850 657 |
+| Bâle-Ville | 153.1 | 0 | 0 | 0 |
+| Bâle-Campagne | 97.5 | 3 166 662 | 4 749 993 | 7 916 655 |
+| Schaffhouse | 98.9 | 230 019 | 345 029 | 575 048 |
+| Appenzell Rh.-Ext. | 85.2 | 10 782 157 | 16 173 235 | 26 955 392 |
+| Appenzell Rh.-Int. | 101.2 | 0 | 0 | 0 |
+| St-Gall | 83.6 | 117 331 224 | 175 996 836 | 293 328 060 |
+| Grisons | 83.2 | 49 532 238 | 74 298 356 | 123 830 594 |
+| Argovie | 81.1 | 198 788 930 | 298 183 396 | 496 972 326 |
+| Thurgovie | 80.1 | 87 792 071 | 131 688 106 | 219 480 177 |
+| Tessin | 93.4 | 18 423 191 | 27 634 786 | 46 057 977 |
+| Vaud | 99.0 | 2 055 893 | 3 083 839 | 5 139 732 |
+| Valais | 63.8 | 299 977 880 | 449 966 820 | 749 944 700 |
+| Neuchâtel | 77.5 | 69 538 978 | 104 308 467 | 173 847 445 |
+| Genève | 137.4 | 0 | 0 | 0 |
+| Jura | 66.7 | 54 785 220 | 82 177 830 | 136 963 050 |
+| Total des cantons | 100.0 | 1 737 876 782 | 2 606 815 173 | 4 344 691 955 |
 
 Annexe 8
 
@@ -1133,37 +1135,37 @@ Pour fixer la contribution de *q*, canton à fort potentiel de ressources, la pa
 
 Ainsi s’obtient sa part à A, la contribution totale des cantons à fort potentiel de ressources.
 
-## 4. Montants versés pour l’année 2022
+## 4. Montants versés pour l’année 2023
 
-| Canton | Indice des <br>ressources | Contributions <br>en francs |
+| Canton | Indice des ressources | Contributions <br>en francs |
 |---|---|---|
-| Zurich | 123.3 | 588 685 510 |
-| Berne | 79.5 | 0 |
-| Lucerne | 91.3 | 0 |
-| Uri | 71.8 | 0 |
-| Schwyz | 177.9 | 205 569 658 |
-| Obwald | 102.4 | 1 542 497 |
-| Nidwald | 155.5 | 40 049 604 |
-| Glaris | 72.7 | 0 |
-| Zoug | 255.4 | 328 668 752 |
-| Fribourg | 72.0 | 0 |
-| Soleure | 71.1 | 0 |
-| Bâle-Ville | 141.9 | 137 818 140 |
-| Bâle-Campagne | 97.3 | 0 |
-| Schaffhouse | 95.3 | 0 |
-| Appenzell Rh.-Ext. | 85.3 | 0 |
-| Appenzell Rh.-Int. | 96.3 | 0 |
-| Saint-Gall | 83.0 | 0 |
-| Grisons | 82.9 | 0 |
-| Argovie | 81.6 | 0 |
-| Thurgovie | 79.3 | 0 |
-| Tessin | 96.0 | 0 |
-| Vaud | 99.6 | 0 |
-| Valais | 64.7 | 0 |
-| Neuchâtel | 80.1 | 0 |
-| Genève | 136.6 | 303 716 378 |
-| Jura | 65.6 | 0 |
-| Tous les cantons | 100.0 | 1 606 050 539 |
+| Zurich | 123.1 | 610 776 298 |
+| Berne | 77.7 | 0 |
+| Lucerne | 92.5 | 0 |
+| Uri | 70.9 | 0 |
+| Schwyz | 173.2 | 202 316 780 |
+| Obwald | 107.1 | 4 694 363 |
+| Nidwald | 158.1 | 43 684 545 |
+| Glaris | 72.9 | 0 |
+| Zoug | 265.9 | 368 273 367 |
+| Fribourg | 70.2 | 0 |
+| Soleure | 70.8 | 0 |
+| Bâle-Ville | 153.1 | 182 180 409 |
+| Bâle-Campagne | 97.5 | 0 |
+| Schaffhouse | 98.9 | 0 |
+| Appenzell Rh.-Ext. | 85.2 | 0 |
+| Appenzell Rh.-Int. | 101.2 | 329 363 |
+| Saint-Gall | 83.6 | 0 |
+| Grisons | 83.2 | 0 |
+| Argovie | 81.1 | 0 |
+| Thurgovie | 80.1 | 0 |
+| Tessin | 93.4 | 0 |
+| Vaud | 99.0 | 0 |
+| Valais | 63.8 | 0 |
+| Neuchâtel | 77.5 | 0 |
+| Genève | 137.4 | 325 621 657 |
+| Jura | 66.7 | 0 |
+| Tous les cantons | 100.0 | 1 737 876 782 |
 
 Annexe 9
 
@@ -1183,38 +1185,38 @@ Annexe 12
 
 (art. 33)
 
-# Compensation des charges dues à des facteurs géo‑topographiques: paiements effectués au titre de la péréquation pour 2022
+# Compensation des charges dues à des facteurs géo‑topographiques: paiements effectués au titre de la péréquation pour 2023
 
 | Canton |  |  | Paiements péréquatifs en francs |  |  |
 |---|---|---|---|---|---|
-|  | Altitude | Déclivité <br>du terrain | Structure <br>de l’habitat | Faible densité démographique | Total |
+|  | Altitude | Déclivité du terrain | Structure de l’habitat | Faible densité démographique | Total |
 | Zurich | 0 | 0 | 0 | 0 | 0 |
-| Berne | 1 924 941 | 1 339 050 | 20 800 683 | 4 059 003 | 28 123 677 |
-| Lucerne | 0 | 0 | 6 007 519 | 0 | 6 007 519 |
-| Uri | 519 856 | 5 677 824 | 1 540 700 | 3 757 928 | 11 496 309 |
-| Schwyz | 2 548 391 | 2 101 354 | 1 703 350 | 575 235 | 6 928 330 |
-| Obwald | 494 703 | 2 842 374 | 1 489 558 | 1 288 190 | 6 114 824 |
-| Nidwald | 0 | 527 563 | 584 480 | 288 180 | 1 400 223 |
-| Glaris | 0 | 3 285 902 | 5 831 | 2 047 474 | 5 339 206 |
+| Berne | 1 984 196 | 1 168 953 | 21 615 176 | 4 242 346 | 29 010 670 |
+| Lucerne | 0 | 0 | 5 739 963 | 0 | 5 739 963 |
+| Uri | 556 565 | 5 803 205 | 1 533 667 | 3 848 326 | 11 741 764 |
+| Schwyz | 2 614 151 | 2 127 118 | 1 559 489 | 580 344 | 6 881 102 |
+| Obwald | 511 710 | 2 896 288 | 1 470 776 | 1 319 677 | 6 198 452 |
+| Nidwald | 0 | 532 859 | 587 764 | 292 923 | 1 413 547 |
+| Glaris | 0 | 3 349 311 | 0 | 2 095 833 | 5 445 144 |
 | Zoug | 0 | 0 | 0 | 0 | 0 |
-| Fribourg | 2 031 933 | 0 | 6 298 692 | 534 826 | 8 865 451 |
+| Fribourg | 2 142 545 | 0 | 6 817 046 | 516 270 | 9 475 862 |
 | Soleure | 0 | 0 | 0 | 0 | 0 |
 | Bâle-Ville | 0 | 0 | 0 | 0 | 0 |
 | Bâle-Campagne | 0 | 0 | 0 | 0 | 0 |
 | Schaffhouse | 0 | 0 | 0 | 0 | 0 |
-| Appenzell Rh.-Ext. | 17 762 089 | 192 343 | 2 291 458 | 0 | 20 245 890 |
-| Appenzell Rh.-Int. | 5 236 667 | 372 179 | 2 672 513 | 396 920 | 8 678 279 |
-| Saint-Gall | 0 | 0 | 1 867 763 | 0 | 1 867 763 |
-| Grisons | 39 083 297 | 62 557 194 | 9 774 415 | 25 669 849 | 137 084 756 |
+| Appenzell Rh.-Ext. | 18 262 879 | 190 744 | 2 287 107 | 0 | 20 740 730 |
+| Appenzell Rh.-Int. | 5 301 325 | 377 692 | 3 066 082 | 405 195 | 9 150 295 |
+| Saint-Gall | 0 | 0 | 1 867 261 | 0 | 1 867 261 |
+| Grisons | 40 025 227 | 64 609 966 | 9 667 858 | 26 268 709 | 140 571 760 |
 | Argovie | 0 | 0 | 0 | 0 | 0 |
-| Thurgovie | 0 | 0 | 3 159 577 | 0 | 3 159 577 |
-| Tessin | 0 | 10 015 219 | 0 | 4 701 774 | 14 716 994 |
-| Vaud | 107 042 | 0 | 0 | 0 | 107 042 |
-| Valais | 29 115 153 | 29 480 324 | 488 017 | 14 889 937 | 73 973 431 |
-| Neuchâtel | 20 694 614 | 2 079 472 | 38 216 | 0 | 22 812 303 |
+| Thurgovie | 0 | 0 | 3 295 617 | 0 | 3 295 617 |
+| Tessin | 0 | 10 173 334 | 0 | 4 867 556 | 15 040 890 |
+| Vaud | 142 156 | 0 | 0 | 0 | 142 156 |
+| Valais | 30 158 663 | 30 137 509 | 586 631 | 15 222 206 | 76 105 009 |
+| Neuchâtel | 20 803 475 | 2 115 588 | 75 371 | 0 | 22 994 434 |
 | Genève | 0 | 0 | 0 | 0 | 0 |
-| Jura | 952 111 | 0 | 1 512 626 | 2 026 083 | 4 490 819 |
-| Tous les cantons | 120 470 798 | 120 470 798 | 60 235 399 | 60 235 399 | 361 412 393 |
+| Jura | 979 675 | 0 | 1 571 474 | 2 081 899 | 4 633 047 |
+| Tous les cantons | 123 482 568 | 123 482 568 | 61 741 284 | 61 741 284 | 370 447 703 |
 
 Annexe 13
 
@@ -1222,7 +1224,7 @@ Annexe 13
 
 # Charges excessives déterminantes liées à la structure de la population
 
-Calcul de l’indice des charges
+## Calcul de l’indice des charges
 
 a) Variables et paramètres:
 
@@ -1268,12 +1270,12 @@ où
 - λ<sub>ZS</sub> valeur propre maximale de la matrice de corrélation des indicateurs standardisés
 - x<sub>ZS</sub> vecteur propre de la valeur propre λ<sub>ZS</sub>
 
-e) Pondérations pour l’année 2022:
+e) Pondérations pour l’année 2023:
 
 | μ<sub>ZSA</sub> | 0.56 |
 |---|---|
-| μ<sub>ZSS</sub> | 0.12 |
-| μ<sub>ZSI</sub> | 0.51 |
+| μ<sub>ZSS</sub> | 0.04 |
+| μ<sub>ZSI</sub> | 0.54 |
 
 Annexe 14
 
@@ -1327,11 +1329,11 @@ où
 - λ<sub>ZF</sub> valeur propre maximale de la matrice de corrélation des indicateurs standardisés
 - x<sub>ZF</sub> vecteur propre de la valeur propre λ<sub>ZF</sub>
 
-e) Pondérations pour l’année 2022:
+e) Pondérations pour l’année 2023:
 
-| μ<sub>ZFG</sub> | 0.47 |
+| μ<sub>ZFG</sub> | 0.48 |
 |---|---|
-| μ<sub>ZFS</sub> | 0.49 |
+| μ<sub>ZFS</sub> | 0.50 |
 | μ<sub>ZFB</sub> | 0.33 |
 
 ## 2. Calcul de l’indice des charges des cantons
@@ -1354,12 +1356,12 @@ Annexe 15
 
 (art. 40)
 
-# Compensation des charges dues à des facteurs socio‑démographiques: paiements effectués au titre de la péréquation pour l’année 2022
+# Compensation des charges dues à des facteurs socio‑démographiques: paiements effectués au titre de la péréquation pour l’année 2023
 
 | Canton |  | Paiements péréquatifs en francs |  |
 |---|---|---|---|
 |  | Charges excessives liées à la structure de la population | Charges excessives liées aux villes-centres | Total |
-| Zurich | 15 494 524 | 93 506 943 | 109 001 467 |
+| Zurich | 29 963 948 | 95 479 434 | 125 443 382 |
 | Berne | 0 | 0 | 0 |
 | Lucerne | 0 | 0 | 0 |
 | Uri | 0 | 0 | 0 |
@@ -1367,25 +1369,25 @@ Annexe 15
 | Obwald | 0 | 0 | 0 |
 | Nidwald | 0 | 0 | 0 |
 | Glaris | 0 | 0 | 0 |
-| Zoug | 1 939 001 | 0 | 1 939 001 |
-| Fribourg | 0 | 0 | 0 |
-| Soleure | 8 315 748 | 0 | 8 315 748 |
-| Bâle-Ville | 45 924 973 | 24 011 773 | 69 936 746 |
+| Zoug | 3 279 987 | 0 | 3 279 987 |
+| Fribourg | 1 044 649 | 0 | 1 044 649 |
+| Soleure | 9 249 877 | 0 | 9 249 877 |
+| Bâle-Ville | 41 972 247 | 24 352 435 | 66 324 682 |
 | Bâle-Campagne | 0 | 0 | 0 |
-| Schaffhouse | 683 401 | 0 | 683 401 |
+| Schaffhouse | 0 | 0 | 0 |
 | Appenzell Rh.-Ext. | 0 | 0 | 0 |
 | Appenzell Rh.-Int. | 0 | 0 | 0 |
 | Saint-Gall | 0 | 0 | 0 |
 | Grisons | 0 | 0 | 0 |
 | Argovie | 0 | 0 | 0 |
 | Thurgovie | 0 | 0 | 0 |
-| Tessin | 6 364 370 | 0 | 6 364 370 |
-| Vaud | 115 023 986 | 4 868 870 | 119 892 856 |
-| Valais | 12 789 809 | 0 | 12 789 809 |
-| Neuchâtel | 15 001 183 | 0 | 15 001 183 |
-| Genève | 112 737 934 | 44 749 878 | 157 487 812 |
+| Tessin | 383 863 | 0 | 383 863 |
+| Vaud | 119 420 906 | 5 019 327 | 124 440 233 |
+| Valais | 9 671 626 | 0 | 9 671 626 |
+| Neuchâtel | 13 515 156 | 0 | 13 515 156 |
+| Genève | 111 796 210 | 45 298 038 | 157 094 248 |
 | Jura | 0 | 0 | 0 |
-| Tous les cantons | 334 274 929 | 167 137 464 | 501 412 393 |
+| Tous les cantons | 340 298 469 | 170 149 234 | 510 447 703 |
 
 Annexe 16
 
@@ -1465,10 +1467,10 @@ Annexe 17
 - – Recettes, dépenses et dettes des cantons
 - – Différences en matière de charge fiscale
 - – Quote-part de l’État et quote-part fiscale des cantons et des communes, à l’échelle nationale et internationale
-- – Allégements fiscaux au sens de la loi fédérale du 6 octobre 1995 en faveur des zones économiques en redéploiement («Lex Bonny»)[^70]
+- – Allégements fiscaux au sens de la loi fédérale du 6 octobre 1995 en faveur des zones économiques en redéploiement («Lex Bonny»)[^72]
 - – Arrivées et départs de personnes assujetties à l’échelle nationale et internationale
 - – Charge fiscale marginale effective et charge fiscale moyenne effective des cantons, en comparaison nationale et internationale
-- – Nombre de sociétés soumises à l’imposition réduite des bénéfices générés par des brevets ou des droits analogues au sens de l’art. 24*b*, al. 1, LHID[^71]
+- – Nombre de sociétés soumises à l’imposition réduite des bénéfices générés par des brevets ou des droits analogues au sens de l’art. 24*b*, al. 1, LHID[^73]
 - – Interdépendance entre la charge fiscale d’un canton et son marché immobilier
 - – Effets de décisions importantes relatives à la politique fiscale sur d’autres cantons
 - – Effets de la compensation des cas de rigueur sur les recettes fiscales standardisées des cantons
@@ -1584,40 +1586,40 @@ Le facteur ε est déterminé à l’aide d’une procédure d’itération.
 | Jura | 66.5 | –2.4 % | 3.7 % | 6.1 % | 19 387 554 |
 | Tous les cantons | 100.0 |  |  |  | 430 454 285 |
 
-## 7. Contributions pour l’année 2022: actualisation du droit à l’octroi sur la base de l’indice des ressources pour 2022
+## 7. Contributions pour l’année 2023: actualisation du droit à l’octroi sur la base de l’indice des ressources pour 2023
 
 + = charge pour le canton; – = allégement pour le canton
 
 | Canton | Indice des ressources |  | Compensation actualisée des cas de rigueur en francs |  |
 |---|---|---|---|---|
 |  |  | Montants reçus | Montants versés | Solde |
-| Zurich | 123.3 | 0 | 12 816 983 | 12 816 983 |
-| Berne | 79.5 | –33 887 529 | 10 000 475 | –23 887 054 |
-| Lucerne | 91.3 | –15 399 845 | 3 625 940 | –11 773 905 |
-| Uri | 71.8 | 0 | 363 473 | 363 473 |
-| Schwyz | 177.9 | 0 | 1 341 842 | 1 341 842 |
-| Obwald | 102.4 | 0 | 337 683 | 337 683 |
-| Nidwald | 155.5 | 0 | 387 310 | 387 310 |
-| Glaris | 72.7 | –5 309 692 | 402 336 | –4 907 356 |
-| Zoug | 255.4 | 0 | 1 030 318 | 1 030 318 |
-| Fribourg | 72.0 | –89 232 020 | 2 489 726 | –86 742 294 |
-| Soleure | 71.1 | 0 | 2 546 825 | 2 546 825 |
-| Bâle-Ville | 141.9 | 0 | 2 020 491 | 2 020 491 |
-| Bâle-Campagne | 97.3 | 0 | 2 698 859 | 2 698 859 |
-| Schaffhouse | 95.3 | 0 | 769 293 | 769 293 |
-| Appenzell Rh.-Ext. | 85.3 | 0 | 560 509 | 560 509 |
-| Appenzell Rh.-Int. | 96.3 | 0 | 153 623 | 153 623 |
-| Saint-Gall | 83.0 | 0 | 4 707 539 | 4 707 539 |
-| Grisons | 82.9 | 0 | 1 979 719 | 1 979 719 |
-| Argovie | 81.6 | 0 | 5 675 197 | 5 675 197 |
-| Thurgovie | 79.3 | 0 | 2 387 782 | 2 387 782 |
-| Tessin | 96.0 | 0 | 3 222 980 | 3 222 980 |
-| Vaud | 99.6 | 0 | 6 594 873 | 6 594 873 |
-| Valais | 64.7 | 0 | 2 866 357 | 2 866 357 |
-| Neuchâtel | 80.1 | –70 741 272 | 1 749 358 | –68 991 914 |
-| Genève | 136.6 | 0 | 4 285 788 | 4 285 788 |
-| Jura | 65.6 | –12 601 910 | 708 810 | –11 893 100 |
-| Tous les cantons | 100.0 | –227 172 268 | 75 724 089 | –151 448 179 |
+| Zurich | 123.1 | 0 | 11 831 061 | 11 831 061 |
+| Berne | 77.7 | –31 280 796 | 9 231 208 | –22 049 588 |
+| Lucerne | 92.5 | –14 215 241 | 3 347 022 | –10 868 219 |
+| Uri | 70.9 | 0 | 335 513 | 335 513 |
+| Schwyz | 173.2 | 0 | 1 238 623 | 1 238 623 |
+| Obwald | 107.1 | 0 | 311 708 | 311 708 |
+| Nidwald | 158.1 | 0 | 357 517 | 357 517 |
+| Glaris | 72.9 | –4 901 254 | 371 387 | –4 529 867 |
+| Zoug | 265.9 | 0 | 951 063 | 951 063 |
+| Fribourg | 70.2 | –82 368 018 | 2 298 209 | –80 069 809 |
+| Soleure | 70.8 | 0 | 2 350 916 | 2 350 916 |
+| Bâle-Ville | 153.1 | 0 | 1 865 068 | 1 865 068 |
+| Bâle-Campagne | 97.5 | 0 | 2 491 254 | 2 491 254 |
+| Schaffhouse | 98.9 | 0 | 710 116 | 710 116 |
+| Appenzell Rh.-Ext. | 85.2 | 0 | 517 393 | 517 393 |
+| Appenzell Rh.-Int. | 101.2 | 0 | 141 805 | 141 805 |
+| Saint-Gall | 83.6 | 0 | 4 345 421 | 4 345 421 |
+| Grisons | 83.2 | 0 | 1 827 433 | 1 827 433 |
+| Argovie | 81.1 | 0 | 5 238 644 | 5 238 644 |
+| Thurgovie | 80.1 | 0 | 2 204 107 | 2 204 107 |
+| Tessin | 93.4 | 0 | 2 975 058 | 2 975 058 |
+| Vaud | 99.0 | 0 | 6 087 575 | 6 087 575 |
+| Valais | 63.8 | 0 | 2 645 868 | 2 645 868 |
+| Neuchâtel | 77.5 | –65 299 636 | 1 614 792 | –63 684 844 |
+| Genève | 137.4 | 0 | 3 956 112 | 3 956 112 |
+| Jura | 66.7 | –11 632 533 | 654 286 | –10 978 247 |
+| Tous les cantons | 100.0 | –209 697 478 | 69 899 159 | –139 798 319 |
 
 Annexe 19
 
@@ -1630,37 +1632,37 @@ Annexe 19
 - 1.1 Ont droit aux paiements compensatoires tous les cantons dont l’indice de ressources n’a jamais atteint ≥ 100 points entre 2021 et l’année de référence actuelle.
 - 1.2 Durant les années 2021 à 2025, tous les cantons ayant droit à ces paiements recevront une contribution uniforme en fonction de leur nombre d’habitants. Cette contribution est calculée de sorte que sa somme totale corresponde aux montants définis à l’art. 19*c*, al. 2, PFCC.
 
-## 2. Contributions pour l’année 2022
+## 2. Contributions pour l’année 2023
 
-| Canton | Population <br>déterminante | Montant de la mesure d’atténuation en francs |
+| Canton | Population déterminante | Montant de la mesure d’atténuation en francs |
 |---|---|---|
 | Zurich | 0 | 0 |
-| Berne | 1 034 573 | 40 074 723 |
-| Lucerne | 407 830 | 15 797 518 |
-| Uri | 36 627 | 1 418 766 |
+| Berne | 1 039 193 | 32 113 468 |
+| Lucerne | 411 013 | 12 701 254 |
+| Uri | 36 759 | 1 135 923 |
 | Schwyz | 0 | 0 |
 | Obwald | 0 | 0 |
 | Nidwald | 0 | 0 |
-| Glaris | 40 599 | 1 572 636 |
+| Glaris | 40 701 | 1 257 756 |
 | Zoug | 0 | 0 |
-| Fribourg | 315 241 | 12 211 016 |
-| Soleure | 272 546 | 10 557 196 |
+| Fribourg | 318 643 | 9 846 800 |
+| Soleure | 274 582 | 8 485 213 |
 | Bâle-Ville | 0 | 0 |
-| Bâle-Campagne | 287 667 | 11 142 936 |
-| Schaffhouse | 81 879 | 3 171 612 |
-| Appenzell Rh.-Ext. | 55 188 | 2 137 735 |
-| Appenzell Rh.-Int. | 16 145 | 625 391 |
-| St-Gall | 506 737 | 19 628 712 |
-| Grisons | 205 224 | 7 949 451 |
-| Argovie | 672 044 | 26 031 963 |
-| Thurgovie | 274 007 | 10 613 795 |
-| Tessin | 356 336 | 13 802 871 |
+| Bâle-Campagne | 289 116 | 8 934 358 |
+| Schaffhouse | 82 402 | 2 546 408 |
+| Appenzell Rh.-Ext. | 55 338 | 1 710 058 |
+| Appenzell Rh.-Int. | 0 | 0 |
+| St-Gall | 509 307 | 15 738 757 |
+| Grisons | 205 542 | 6 351 716 |
+| Argovie | 679 361 | 20 993 821 |
+| Thurgovie | 276 932 | 8 557 844 |
+| Tessin | 356 063 | 11 003 186 |
 | Vaud | 0 | 0 |
-| Valais | 347 870 | 13 474 930 |
-| Neuchâtel | 179 255 | 6 943 535 |
+| Valais | 350 426 | 10 828 990 |
+| Neuchâtel | 178 639 | 5 520 371 |
 | Genève | 0 | 0 |
-| Jura | 73 452 | 2 845 214 |
-| Total des cantons | 5 163 221 | 200 000 000 |
+| Jura | 73 589 | 2 274 077 |
+| Total des cantons | 5 177 603 | 160 000 000 |
 
 [^1]: RS 613.2
 [^2]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
@@ -1726,10 +1728,12 @@ Annexe 19
 [^62]: Entre en vigueur le 1er janv. 2024 (RO 2019 3823).
 [^63]: RS 642.14
 [^64]: Entrent en vigueur le 1er janv. 2024 (RO 2019 3823).
-[^65]: Entre en vigueur le 1er janv. 2024 (RO 2019 3823).
-[^66]: [RO 1974 146]
-[^67]: [RO 1989 2470, 2002 3069]
-[^68]: RS 642.11
-[^69]: RS 642.11
-[^70]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301, 2007 681 annexe ch. I 4]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale (RS 901.0).
-[^71]: RS 642.14
+[^65]: RO 2015 4753
+[^66]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 761).
+[^67]: Entre en vigueur le 1er janv. 2024 (RO 2019 3823).
+[^68]: [RO 1974 146]
+[^69]: [RO 1989 2470, 2002 3069]
+[^70]: RS 642.11
+[^71]: RS 642.11
+[^72]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301, 2007 681 annexe ch. I 4]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale (RS 901.0).
+[^73]: RS 642.14
