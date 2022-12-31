@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219355/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über den Rechtsschutz in
 Verwaltungssachen
 (Verwaltungsrechtspflegegesetz)
-Vom 15. November 1970 (Stand 1. Juli 2022)
+Vom 15. November 1970 (Stand 1. Januar 2023)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 37 Absatz 6, 40 und 41 der Kantonsverfassung vom
@@ -40,7 +40,7 @@ Behörden im Sinne des § 2 sind:
 a)
 die Verwaltungsbehörden des Kantons und der Gemeinden;
 b)* die kantonale Schätzungskommission, das Verwaltungsgericht, das
-Versicherungsgericht, das Kantonale Steuergericht 1) und weitere
+Versicherungsgericht, das Kantonale Steuergericht1) und weitere
 durch die Gesetzgebung bezeichnete Verwaltungsgerichtsbehörden.
 2
 Sind einzelne Beamte, Angestellte oder Amtsstellen verfügungsberechtigt, so gelten sie als Behörde.*
@@ -290,9 +290,9 @@ Bei Dringlichkeit kann die Eröffnung mündlich erfolgen; sie ist ohne Verzug sc
 Die Behörde kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustellungsdomizil in der Schweiz zu bezeichnen.*
 3
 Ist die Zustellung der Verfügung oder des Entscheids nicht möglich oder
-hat eine Partei entgegen der Anweisung der Behörde gemäss Absatz 2 bis
+hat eine Partei entgegen der Anweisung der Behörde gemäss Absatz 2bis
 kein Zustellungsdomizil in der Schweiz bezeichnet, so kann die Verfügung
-oder der Entscheid amtlich publiziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung (ZPO) 1) ist sinngemäss anwendbar.*
+oder der Entscheid amtlich publiziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung (ZPO)1) ist sinngemäss anwendbar.*
 § 21bis* 3bis. Verzicht auf eine Begründung
 1
 Auf die Begründung von Verfügungen und Entscheiden kann verzichtet
@@ -328,7 +328,7 @@ SR 272.
 
 124.11
 Vorbehalten bleiben Verfügungen und Entscheide, die nach besonderen
-Vorschriften oder der Natur der Sache nach nicht oder nur unter erschwer ten Voraussetzungen widerrufen werden können.
+Vorschriften oder der Natur der Sache nach nicht oder nur unter erschwerten Voraussetzungen widerrufen werden können.
 3
 Entsteht dem aus einer Verfügung oder einem Entscheid Berechtigten zufolge des Widerrufes ein Schaden, so hat er Anspruch auf Entschädigung,
 sofern er im Hinblick auf die Verfügung oder den Entscheid gutgläubig
@@ -455,7 +455,7 @@ Beschwerden in Verwaltungssachen jeder Art sind innert 10 Tagen seit
 Zustellung der angefochtenen Verfügung oder des Entscheides bei der
 oberen Instanz einzureichen. Die besonderen Beschwerdefristen der Steuergesetzgebung bleiben vorbehalten.
 2
-Sind Verfügungen oder Entscheide nicht eröffnet worden, so läuft die Be schwerdefrist vom Zeitpunkt an, in welcher die Partei davon Kenntnis erhielt.
+Sind Verfügungen oder Entscheide nicht eröffnet worden, so läuft die Beschwerdefrist vom Zeitpunkt an, in welcher die Partei davon Kenntnis erhielt.
 3
 Wird der Erlass einer Verfügung oder eines Entscheides verweigert oder
 ungebührlich verzögert, so kann jederzeit wegen Rechtsverweigerung
@@ -564,7 +564,7 @@ III. Parteientschädigung
 1
 Im Beschwerdeverfahren vor den Gemeinderäten, den Departementen
 und dem Regierungsrat können Parteientschädigungen zugesprochen werden, wofür § 76bis Absatz 3 dieses Gesetzes sowie § 161 des Gebührentarifs
-(GT) vom 8. März 2016 1) sinngemäss anwendbar sind. Den am Verfahren
+(GT) vom 8. März 20161) sinngemäss anwendbar sind. Den am Verfahren
 beteiligten Behörden werden in der Regel keine Parteientschädigungen
 zugesprochen oder auferlegt.*
 § 39bis* IV. Solidarische Haftbarkeit
@@ -650,7 +650,7 @@ Verwaltungsgerichtsbehörden
 § 48
 I. Öffentlichkeit
 1
-Die Verhandlungen vor den Verwaltungsgerichtsbehörden, ausgenommen vor dem Kantonalen Steuergericht, sind öffentlich 1); die Urteilsberatungen sind geheim.
+Die Verhandlungen vor den Verwaltungsgerichtsbehörden, ausgenommen vor dem Kantonalen Steuergericht, sind öffentlich1); die Urteilsberatungen sind geheim.
 2
 Die Verwaltungsgerichtsbehörden können anordnen, dass die Verhandlungen unter Ausschluss der Öffentlichkeit stattfinden, falls dies aus Gründen der öffentlichen Ordnung oder der Sittlichkeit oder des Schutzes der
 Persönlichkeitsrechte als notwendig erscheint.
@@ -665,8 +665,7 @@ III. Klageeinreichung und Rechtsmittel
 1
 Die zulässigen Klagen und Rechtsmittel sind bei der zuständigen Verwaltungsgerichtsbehörde einzureichen.
 2
-Bei der Eröffnung von Verfügungen, Entscheiden und Urteilen, die an
-eine Verwaltungsgerichtsbehörde weitergezogen werden können, ist auf
+Bei der Eröffnung von Verfügungen, Entscheiden und Urteilen, die an eine Verwaltungsgerichtsbehörde weitergezogen werden können, ist auf
 das Rechtsmittel, die Rechtsmittelfrist und die zuständige Behörde hinzuweisen.
 § 51
 IV. Instruktionsverfahren
@@ -682,7 +681,7 @@ Die Verwaltungsgerichtsbehörden sind nicht an die Beweisanträge der
 Parteien gebunden. Sie können von Amtes wegen Beweiserhebungen anordnen.
 2
 Neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel sind, wenn sie mit dem Streitgegenstand zusammenhängen, bis zum
-Schluss des Beweisverfahrens erlaubt. § 31 bis Absatz 2 ist sinngemäss anwendbar.*
+Schluss des Beweisverfahrens erlaubt. § 31bis Absatz 2 ist sinngemäss anwendbar.*
 § 53* 2. Beweismittel
 1
 Der Beweis wird durch Zeugen, Urkunden, Augenschein, Sachverständige,
@@ -793,7 +792,7 @@ Das Urteil muss enthalten: Ort und Zeit der Verhandlung, Namen der anwesenden Pe
 § 65
 VI. Wiedereinsetzung
 1
-War eine Partei in entschuldbarer Weise verhindert, an der Hauptverhandlung teilzunehmen, so kann sie innert 10 Tagen seit Wegfall des Hin dernisses ein Begehren um Wiedereinsetzung einreichen.
+War eine Partei in entschuldbarer Weise verhindert, an der Hauptverhandlung teilzunehmen, so kann sie innert 10 Tagen seit Wegfall des Hindernisses ein Begehren um Wiedereinsetzung einreichen.
 2
 Dem Begehren ist stattzugeben, sofern anzunehmen ist, dass das Wegbleiben der Partei das Urteil beeinflusst hat.
 
@@ -825,14 +824,16 @@ unrichtige oder unvollständige Feststellung des rechtserheblichen
 Sachverhaltes.
 2
 Richtet sich die Verwaltungsgerichtsbeschwerde gegen Verfügungen und
-Entscheide von Beamten oder Behörden, die in der Sache als erste und ein zige Instanz verfügt oder entschieden haben, kann überdies Unangemessenheit geltend gemacht werden, unter Vorbehalt der Grundsätze der
+Entscheide von Beamten oder Behörden, die in der Sache als erste und einzige Instanz verfügt oder entschieden haben, kann überdies Unangemessenheit geltend gemacht werden, unter Vorbehalt der Grundsätze der
 Gemeindeautonomie.
 3
-Mit Beschwerden gegen Nichtwiederwahlen (§ 200 Gemeindegesetz),
-Entlassungen aus wichtigen Gründen (§ 200 Gemeindegesetz), Kündigungen definitiver Anstellungsverhältnisse (§ 200 Gemeindegesetz), Kündigungen eines Dienstverhältnisses während und nach Ablauf der Probezeit
-(§ 18bis Absatz 4 und § 27 Gesetz über das Staatspersonal), fristlose Kündigungen eines Dienstverhältnisses aus wichtigen Gründen (§ 28 Gesetz über
-das Staatspersonal) sowie gegen Entscheide des Kantonsrates und der juristischen Prüfungskommission kann Unangemessenheit nicht geltend gemacht werden. Beschwerden gegen Disziplinarmassnahmen, ausser vom
-Kantonsrat beschlossene, können auch Unangemessenheit rügen.
+Mit Beschwerden gegen kommunale Nichtwiederwahlen, kommunale
+Entlassungen aus wichtigen Gründen, kommunale Kündigungen definitiver Anstellungsverhältnisse, Kündigungen eines Dienstverhältnisses während und nach Ablauf der Probezeit (§ 18bis Absatz 4 und § 27 Gesetz über
+das Staatspersonal), fristlose Kündigungen eines Dienstverhältnisses aus
+wichtigen Gründen (§ 28 Gesetz über das Staatspersonal) sowie gegen Entscheide des Kantonsrates und der juristischen Prüfungskommission kann
+Unangemessenheit nicht geltend gemacht werden. Beschwerden gegen
+Disziplinarmassnahmen, ausser vom Kantonsrat beschlossene, können auch
+Unangemessenheit rügen.*
 4
 Besondere Bestimmungen in der Spezialgesetzgebung bleiben vorbehalten.
 § 68
@@ -844,7 +845,7 @@ Genügt die Beschwerdeschrift den Anforderungen nicht, so ist eine angemessene F
 3
 Mit der Beschwerde dürfen keine neuen Begehren vorgebracht werden.
 Hingegen sind neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel, wenn sie mit dem Streitgegenstand zusammenhängen, bis
-zum Schluss des Beweisverfahrens erlaubt. § 31 bis Absatz 2 ist sinngemäss
+zum Schluss des Beweisverfahrens erlaubt. § 31bis Absatz 2 ist sinngemäss
 anwendbar.*
 
 16
@@ -1041,7 +1042,7 @@ Parteien, mit Ausnahme der hoheitlich handelnden Verwaltungen von
 Kanton und Gemeinden, die Bevorschussung oder Sicherstellung der
 Kosten des Vollstreckungsverfahrens verlangen. Wird die verlangte Bevorschussung oder Sicherstellung nicht geleistet, wird das Vollstreckungsverfahren eingestellt.
 3
-Die unterlegene Partei trägt in der Regel die Kosten des Vollstreckungs verfahrens.
+Die unterlegene Partei trägt in der Regel die Kosten des Vollstreckungsverfahrens.
 § 87
 V. Fristansetzung
 1
@@ -1613,6 +1614,7 @@ Beschluss
 05.07.2017
 06.07.2021
 31.08.2021
+28.06.2022
 
 Inkrafttreten
 01.01.2018
@@ -1622,6 +1624,7 @@ Inkrafttreten
 01.01.2018
 01.07.2022
 01.07.2022
+01.01.2023
 
 Element
 § 21 Abs. 2bis
@@ -1631,6 +1634,7 @@ Element
 § 57bis
 § 21ter
 § 67 Abs. 1
+§ 67bis Abs. 3
 
 Änderung
 eingefügt
@@ -1639,6 +1643,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 GS Fundstelle
@@ -1649,6 +1654,7 @@ GS 2017, 36
 GS 2017, 36
 GS 2021, 27
 GS 2021, 38
+GS 2022, 22
 
 25
 
@@ -1901,6 +1907,7 @@ Titel 3.5.
 § 63bis
 § 67 Abs. 1
 § 67bis
+§ 67bis Abs. 3
 § 68
 
 Beschluss
@@ -1935,6 +1942,7 @@ Beschluss
 12.06.1994
 31.08.2021
 29.10.2008
+28.06.2022
 05.12.2007
 
 Inkrafttreten
@@ -1969,6 +1977,7 @@ Inkrafttreten
 01.08.1994
 01.07.2022
 01.01.2009
+01.01.2023
 01.04.2008
 
 § 68 Abs. 2
@@ -2017,7 +2026,6 @@ Titel 4.7.
 § 78bis
 § 79
 § 80
-§ 81
 
 05.12.2007
 10.03.2010
@@ -2026,7 +2034,6 @@ Titel 4.7.
 10.03.2010
 10.03.2010
 28.06.1987
-28.06.1987
 
 01.04.2008
 01.01.2011
@@ -2034,7 +2041,6 @@ Titel 4.7.
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.1988
 01.01.1988
 
 Änderung
@@ -2069,6 +2075,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 Sachüberschrift
 geändert
 geändert
@@ -2091,12 +2098,12 @@ totalrevidiert
 eingefügt
 totalrevidiert
 totalrevidiert
-aufgehoben
 
 GS Fundstelle
 GS 2017, 36
 GS 2017, 36
 GS 2021, 38
+GS 2022, 22
 GS 2012, 8
 GS 2012, 52
 -
@@ -2105,6 +2112,7 @@ GS 2012, 52
 
 124.11
 Element
+§ 81
 § 82
 § 84
 § 86
@@ -2117,6 +2125,7 @@ Titel 6.5.
 
 Beschluss
 28.06.1987
+28.06.1987
 05.12.2007
 05.12.2007
 05.12.2007
@@ -2126,6 +2135,7 @@ Beschluss
 
 Inkrafttreten
 01.01.1988
+01.01.1988
 01.04.2008
 01.04.2008
 01.04.2008
@@ -2134,6 +2144,7 @@ Inkrafttreten
 01.04.2008
 
 Änderung
+aufgehoben
 aufgehoben
 totalrevidiert
 totalrevidiert
