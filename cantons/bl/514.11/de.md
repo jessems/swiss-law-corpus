@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "514.11"
 title: "Verordnung über die Investitionshilfen in der Landwirtschaft"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/221700/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/248291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2297"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Investitionshilfen in der Landwirtschaft
-Vom 26. Januar 1999 (Stand 1. Mai 2021)
+Vom 26. Januar 1999 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 46 des Landwirtschaftsgesetzes vom 8. Januar 19981),
 beschliesst:
@@ -32,7 +32,9 @@ b.
 Investitionskredite;
 c.
 Betriebshilfedarlehen;
-d. * Beiträge an Projekte zur Regionalentwicklung, Vermarktung und Verarbeitung;
+*
+d.
+Beiträge an Projekte zur Regionalentwicklung, Vermarktung und Verarbeitung;
 *
 e.
 Beiträge an Bauten gewerblicher Kleinbetriebe im Berggebiet.
@@ -45,11 +47,10 @@ Kommission gemäss § 3 liegen. *
 Gesuche um Unterstützung nach § 1 sind schriftlich an den Ebenrain zu richten. *
 3
 Der Ebenrain bereitet die Entscheide der Kommission vor. *
-§ 3
-Investitionshilfekommission
-1
-Der Regierungsrat wählt eine Investitionshilfekommission und bestimmt die
-Präsidentin oder den Präsidenten.
+4
+Der Ebenrain führt die Landwirtschaftliche Kreditkasse mit eigenständiger
+Rechnung gemäss § 10. Er weist diese integral in der Rechnung des Ebenrain
+aus. *
 
 1) SGS 510
 
@@ -61,6 +62,12 @@ GS 33.0578
 
 514.11
 
+§ 3
+Investitionshilfekommission
+1
+Der Regierungsrat wählt eine Investitionshilfekommission und bestimmt die
+Präsidentin oder den Präsidenten.
+2
 Die Kommission besteht aus 7 Mitgliedern und setzt sich zusammen aus mindestens je:
 a.
 2 Vertreterinnen oder Vertretern der Landwirtschaft,
@@ -73,8 +80,6 @@ Die Kommission ist beschlussfähig, wenn mindestens 4 Mitglieder anwesend
 sind.
 4
 Mitglieder treten in den Ausstand, wenn Gesuche von Personen oder Betrieben behandelt werden, mit denen sie persönlich oder wirtschaftlich direkt verbunden sind.
-2
-
 § 4
 Zuständigkeit der Kommission
 1
@@ -103,10 +108,6 @@ Bedürfnisse und der finanziellen Möglichkeiten des Kantons festgelegt. *
 3
 Gebäude, welche die Bedingungen für besonders tierfreundliche Stallhaltungssysteme erfüllen, werden mit einem kantonalen Zusatzbeitrag in Höhe
 von 10 % des entsprechenden Investitionskredites gefördert. *
-4
-Bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer
-Ziele im Bereich der Minderung von Ammoniakemissionen werden mit einem
-kantonalen Zusatzbeitrag in Höhe von 25 % des entsprechenden Bundesbeitrags gefördert. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -115,6 +116,11 @@ GS 33.0578
 3
 
 514.11
+
+Bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer
+Ziele im Bereich der Minderung von Ammoniakemissionen werden mit einem
+kantonalen Zusatzbeitrag in Höhe von 25 % des entsprechenden Bundesbeitrags gefördert. *
+4
 
 § 7
 Publikation
@@ -255,8 +261,8 @@ GS 33.0578
 
 6
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -290,7 +296,7 @@ GS 35.704
 
 01.08.2010
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 geändert
 
@@ -300,7 +306,7 @@ GS 37.162
 
 01.08.2010
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -586,6 +592,16 @@ geändert
 
 GS 2021.031
 
+06.12.2022
+
+01.01.2023
+
+§ 2 Abs. 4
+
+eingefügt
+
+GS 2022.100
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0578
@@ -597,7 +613,7 @@ GS 33.0578
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -615,7 +631,7 @@ Erstfassung
 
 GS 33.0578
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 15.06.2010
 
@@ -625,7 +641,7 @@ geändert
 
 GS 37.162
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 15.06.2010
 
@@ -664,6 +680,16 @@ GS 2021.031
 geändert
 
 GS 2021.031
+
+§ 2 Abs. 4
+
+06.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.100
 
 § 4 Abs. 1
 
