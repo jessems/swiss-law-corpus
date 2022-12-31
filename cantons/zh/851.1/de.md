@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207315/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ tion der Hilfeempfänger in die Gesellschaft dienen.
 Sozialhilfeleistungen in besonderen Vereinbarungen fest.
 3 Bei der Bemessung und Ausgestaltung der Sozialhilfe berücksichtigen sie die Arbeits- und weiteren Gegenleistungen angemessen.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 1
 
@@ -141,7 +141,7 @@ a. Gewährleistung der persönlichen Hilfe,
 b. Durchführung der wirtschaftlichen Hilfe,
 c. Berichterstattung an die Oberbehörden,
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 b. Aufgaben
 
@@ -231,8 +231,8 @@ Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende
 persönliche Förderung und Ausbildung zu ermöglichen.
 4 Während einer Ausbildung auf Tertiärstufe werden nur in Ausnahmefällen wirtschaftliche Hilfe gewährt und ausbildungsbedingte Kosten übernommen.32
 § 15 a.34 1 Bei der Berechnung des sozialen Existenzminimums wer- b. Krankenden die Prämien für die obligatorische Krankenpflegeversicherung ab- versicherungszüglich der Prämienverbilligung nach Art. 65 Abs. 1 des Bundesgesetzes prämien
-vom 18. März 1994 über die Krankenversicherung6 als Auslagen eingesetzt.
-1. 7. 21 - 113
+vom 18. März 1994 über die Krankenversicherung als Auslagen eingesetzt.
+1. 1. 23 - 119
 
 5
 
@@ -316,7 +316,7 @@ vermögensrechtliche Ansprüche gegenüber Dritten bis zur Höhe der
 empfangenen Leistungen an die Fürsorgebehörde abtritt, soweit eine
 Abtretung zulässig ist.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 7
 
@@ -413,7 +413,7 @@ oder teilweise zurückgefordert werden, wenn
 a. der Hilfeempfänger rückwirkend Leistungen von Sozial- oder Privatversicherungen oder von haftpflichtigen oder anderen Dritten
 erhält, entsprechend der Höhe der in der gleichen Zeitspanne ausgerichteten wirtschaftlichen Hilfe,
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 9
 
@@ -510,7 +510,7 @@ d. an seinem Aufenthaltsort in den übrigen Fällen.
 4 Erhält das minderjährige Kind einen eigenen Wohnsitz, so wird
 ihm für die Regelung der Kostenersatzpflicht des Kantons die bisherige Wohnsitzdauer angerechnet.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 11
 
@@ -611,7 +611,7 @@ Ausländerbehörde wesentlich sind.
 2 Die Sozialhilfeorgane können andere Tatsachen, die für das ausländerrechtliche Bewilligungsverfahren bedeutsam sein können, der
 zuständigen Ausländerbehörde unaufgefordert melden.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 13
 
@@ -628,7 +628,7 @@ auf unrechtmässige Erwirkung von Sozialhilfeleistungen besteht. Die
 Gerichte und Notariate sowie die Ombudsstellen und Datenschutzbeauftragten von Kanton und Gemeinden sind unter den gleichen
 Voraussetzungen ermächtigt, den Sozialhilfeorganen von sich aus Mitteilung zu machen.
 2 Die für das Fürsorgewesen zuständige Direktion leitet bei ihr eingegangene Informationen an die Fürsorgebehörde oder an die nach
-Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 19777 zuständige kantonale Amtsstelle
+Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 zuständige kantonale Amtsstelle
 weiter.
 3 Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
@@ -703,7 +703,7 @@ a. an einem allgemein zugänglichen Ort befindet oder
 b. an einem Ort befindet, der von einem allgemein zugänglichen Ort
 aus frei einsehbar ist.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 15
 
@@ -725,7 +725,7 @@ erfolgten Observation.
 betroffenen Person in das Observationsmaterial und die Aufbewahrung
 und Vernichtung des Observationsmaterials.
 
-H. Strafbestimmungen17
+H. Strafbestimmungen und Parteirechte40
 Strafbestimmung
 
 § 48 b.17, 38 1 Wer für sich oder andere durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen
@@ -733,6 +733,12 @@ oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig
 erwirkt, wird mit Busse bestraft.
 2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt
 den Statthalterämtern.16
+
+Parteirechte in
+Strafverfahren
+
+§ 48 c.39 Die Sozialhilfeorgane haben in Strafverfahren wegen Verletzung von § 48 b, Art. 146 oder 148 a StGB6 volle Parteirechte im Sinne
+von Art. 104 Abs. 2 StPO7.
 
 I. Schlussbestimmungen18
 § 49. Die nachstehenden Gesetze werden wie folgt geändert: . . .11
@@ -775,7 +781,7 @@ Inkrafttreten
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens10.
 3 Auf den gleichen Zeitpunkt wird das Gesetz über die Armenfürsorge vom 23. Oktober 1927 aufgehoben.
 
-1. 7. 21 - 113
+1. 1. 23 - 119
 
 17
 
@@ -794,8 +800,8 @@ LS 232.3.
 3 LS 855.2.
 4 SR 101.
 5 SR 210.
-6 SR 832.10.
-7 SR 851.1.
+6 SR 311.0.
+7 SR 312.0.
 8 SR 0.142.112.681.
 9 SR 0.632.31.
 10 In Kraft seit 1. Januar 1982 (OS 48, 264).
@@ -862,6 +868,10 @@ seit 1. Juli 2021.
 seit 1. Juli 2021.
 38 Nummerierung gemäss G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In
 Kraft seit 1. Juli 2021.
-1. 7. 21 - 113
+39 Eingefügt durch G vom 30. Mai 2022 (OS 77, 551; ABl 2022-01-28). In Kraft
+seit 1. Januar 2023.
+40 Fassung gemäss G vom 30. Mai 2022 (OS 77, 551; ABl 2022-01-28). In Kraft
+seit 1. Januar 2023.
+1. 1. 23 - 119
 
 19
