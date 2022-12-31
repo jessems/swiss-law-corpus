@@ -4,8 +4,8 @@ sr: "811.113.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/832"
 title: "Ordonnance du 26 novembre 2008 concernant les examens fédéraux des professions médicales universitaires (Ordonnance concernant les examens LPMéd)"
 lang: "fr"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-832-20211101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-832-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant les examens fédéraux des professions médicales unive
 
 (Ordonnance concernant les examens LPMéd)
 
-du 26 novembre 2008 (Etat le 1<sup>er</sup> novembre 2021)
+du 26 novembre 2008 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -329,7 +329,7 @@ La banque de données contient en outre:
 ###### Art. 25[^34] Communication des données
 
 - [tab] <sup>1</sup> La section «formation universitaire» de la MEBEKO transmet au fur et à mesure à l’Office fédéral de la santé publique (OFSP) toutes les données visées à l’art. 24, al. 1, let. a à g, concernant les candidats ayant réussi l’examen fédéral pour le registre des professions médicales.
-- [tab] <sup>2</sup> Elle communique sur demande au secrétariat du mandataire du Conseil fédéral pour le Service sanitaire coordonné les nom, prénom, adresse et date de naissance des candidats ayant réussi l’examen fédéral de médecine humaine, de médecine dentaire, de chiropratique ou de pharmacie.
+- [tab] <sup>2</sup> Elle communique au Service sanitaire coordonné, à la demande de l’Office fédéral de la protection de la population, les nom, prénom, adresse et date de naissance des candidats ayant réussi l’examen fédéral de médecine humaine, de médecine dentaire, de chiropratique ou de pharmacie.[^35]
 - [tab] <sup>3</sup> Elle communique sur demande à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires, à l’attention du Service vétérinaire coordonné, les nom, prénom, adresse et date de naissance des candidats ayant réussi l’examen fédéral de médecine vétérinaire.
 
 ###### Art. 26 Droit à l’information
@@ -353,13 +353,13 @@ La banque de données contient en outre:
 | b. examen fédéral de médecine dentaire: | 1000 francs |
 | c. examen fédéral de chiropratique: | 1300 francs |
 | d. examen fédéral de pharmacie: | 1300 francs |
-| e. examen fédéral de médecine vétérinaire: | 1000 francs.[^35] |
+| e. examen fédéral de médecine vétérinaire: | 1000 francs.[^36] |
 
 <sup>3</sup> Si le candidat ne doit passer ou répéter que des parties de l’examen fédéral, les taxes sont calculées proportionnellement.
 
-<sup>4</sup> Les taxes liées à la délivrance du diplôme se trouvent à l’annexe 5 de l’ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires[^36].
+<sup>4</sup> Les taxes liées à la délivrance du diplôme se trouvent à l’annexe 5 de l’ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires[^37].
 
-###### Art. 28[^37]
+###### Art. 28[^38]
 
 ###### Art. 29 Indemnité des responsables de site
 
@@ -371,26 +371,26 @@ Le taux pour l’indemnité selon le nombre de candidats est fixé, par candidat
 
 - a. examens écrits de type questionnaire à choix multiples ou questionnaire à réponses courtes: 30 francs;
 - b. examens pratiques structurés et examens pratiques: 40 francs;
-- c. examens oraux: 35 francs.[^38]
+- c. examens oraux: 35 francs.[^39]
 
-###### Art. 30[^39]
+###### Art. 30[^40]
 
 ###### Art. 31 Indemnités pour les examinateurs
 
-Les taux applicables aux indemnités pour les examinateurs sont les suivants:[^40]
+Les taux applicables aux indemnités pour les examinateurs sont les suivants:[^41]
 
 - a. préparation des épreuves de l’examen fédéral, participation à l’examen, corrections et évaluation: 150 francs de l’heure;
 - b. travaux de secrétariat en relation avec l’examen fédéral: 30 francs de l’heure;
 - c. indemnité de déplacement pour faire passer des examens et participer à des séances visant à élaborer les épreuves de l’examen fédéral, calculée selon les modalités applicables pour le personnel fédéral;
 - d. indemnité pour chacun des repas principaux, pour l’hébergement et le petit-déjeuner, calculée selon les modalités applicables pour le personnel fédéral.
 
-###### Art. 31a[^41] Indemnités pour les patients standardisés
+###### Art. 31a[^42] Indemnités pour les patients standardisés
 
 <sup>1</sup> Quiconque prend part à un examen en tant que patient spécifiquement formé (patient standardisé) reçoit 50 francs de l’heure pour la préparation des examens fédéraux et la participation auxdits examens.
 
 <sup>2</sup> Le remboursement des frais liés à la préparation des examens fédéraux et à la participation auxdits examens est régi par les dispositions applicables au personnel de la Confédération.
 
-###### Art. 32[^42] Autres indemnités
+###### Art. 32[^43] Autres indemnités
 
 <sup>1</sup> Le taux de l’indemnité pour les auxiliaires qui préparent des locaux ou du matériel pour l’examen fédéral est fixé à 25 francs de l’heure.
 
@@ -402,7 +402,7 @@ Les taux applicables aux indemnités pour les examinateurs sont les suivants:[^4
 
 <sup>2</sup> Après entente avec l’OFSP, les imprimés sont commandés à la Chancellerie fédérale et payés par l’OFSP.
 
-<sup>3</sup> La Confédération prend à sa charge les coûts de l’impression et de la traduction des questions pour toutes les épreuves de l’examen fédéral. [^43]
+<sup>3</sup> La Confédération prend à sa charge les coûts de l’impression et de la traduction des questions pour toutes les épreuves de l’examen fédéral. [^44]
 
 <sup>4</sup> La Confédération prend à sa charge le coût du matériel d’aide remis aux candidats si ce matériel provient de la Confédération.
 
@@ -423,7 +423,7 @@ Si le contenu des examens que les candidats doivent passer conformément au droi
 - a. de ne plus organiser tout ou partie des examens selon le droit en vigueur, ou
 - b. d’imputer tout ou partie des examens selon le droit en vigueur à l’examen fédéral selon le nouveau droit.
 
-###### Art. 36a[^44] Dispositions transitoires relatives à la modification du 17 novembre 2010
+###### Art. 36a[^45] Dispositions transitoires relatives à la modification du 17 novembre 2010
 
 <sup>1</sup> Les taxes d’examen ci-après sont dues pour les deux premières sessions d’épreuves de l’examen fédéral au sens de la LPMéd après l’entrée en vigueur de la modification du 17 novembre 2010 de la présente ordonnance:
 
@@ -449,38 +449,38 @@ Annexe 1
 
 Les textes de loi suivants sont abrogés:
 
-- 1. ordonnance générale du 19 novembre 1980 concernant les examens fédéraux des professions médicales[^45];
-- 2. ordonnance du 19 décembre 1975 concernant des dérogations apportées à titre expérimental au règlement des examens fédéraux pour les professions médicales[^46];
-- 3. ordonnance du 12 novembre 1984 fixant les taxes et indemnités relatives aux examens fédéraux des professions médicales[^47];
-- 4. ordonnance du DFI du 15 juillet 1970 fixant les indemnités pour les examens écrits qui remplacent des examens oraux selon le règlement des examens fédéraux pour les professions médicales[^48];
-- 5. ordonnance du 29 avril 1943 concernant les examens fédéraux de médecine ouverts à des Suisses porteurs de diplômes italiens[^49];
-- 6. arrêté du Conseil fédéral du 28 septembre 1945 autorisant la délivrance du diplôme fédéral aux médecins, pharmaciens et médecins-vétérinaires tessinois qui ont fait leurs études dans les universités italiennes[^50];
-- 7. ordonnance du 18 novembre 1975 concernant les examens professionnels particuliers pour Suisses de l’étranger et Suisses naturalisés[^51];
-- 8. arrêté du Conseil fédéral du 28 janvier 1944 concernant l’admission des ressortissants du Liechtenstein aux examens fédéraux de médecine[^52];
-- 9. ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens fédéraux des professions médicales[^53];
-- 10. ordonnance du 30 juin 1983 réglant les modalités du procédé des examens fédéraux des professions médicales[^54];
-- 11. règlement du 16 octobre 1984 du Comité directeur, des commissions d’examen, des présidents locaux et des examinateurs des examens fédéraux des professions médicales[^55];
-- 12. ordonnance du 19 novembre 1980 concernant les examens de médecin[^56];
-- 13. ordonnance du 18 février 1983 concernant les dispositions transitoires relatives aux examens de médecin[^57];
-- 14. ordonnance du 29 mai 1985 sur le contrôle des techniques médicales[^58];
-- 15. ordonnance du 1<sup>er</sup> novembre 1999 concernant l’expérimentation d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de Berne[^59];
-- 16. ordonnance du DFI du 30 août 2007 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les quatre premières années d’études à la Faculté de biologie et de médecine de l’Université de Lausanne[^60];
-- 17. ordonnance du DFI du 17 octobre 2005 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les quatre premières années d’études à la Faculté de médecine de l’Université de Zurich[^61];
-- 18. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de Genève[^62];
-- 19. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les deux premières années d’études au Département de médecine de la Faculté des sciences de l’Université de Fribourg[^63];
-- 20. ordonnance du DFI du 17 octobre 2005 concernant l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les quatre premières années d’études à la Faculté de médecine de l’Université de Bâle[^64];
-- 21. ordonnance du 19 novembre 1980 concernant les examens de médecin-dentiste[^65];
-- 22. ordonnance du DFI du 30 août 2007 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens en médecine dentaire[^66];
-- 23. ordonnance du 19 novembre 1980 concernant les examens de médecin-vétérinaire[^67];
-- 24. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens en médecine vétérinaire[^68];
-- 25. ordonnance du 16 avril 1980 concernant les examens de pharmacien[^69];
-- 26. ordonnance du 4 mars 1982 concernant les dispositions transitoires relatives aux examens de pharmacien[^70];
-- 27. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au diplôme fédéral de pharmacien à l’Université de Bâle, à l’École de pharmacie de Genève-Lausanne et à l’École polytechnique fédérale de Zurich[^71];
-- 28. ordonnance du DFI du 3 septembre 2003 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au premier cycle du cursus en sciences pharmaceutiques de la Faculté de biologie et médecine de l’Université de Lausanne[^72];
-- 29. ordonnance du 4 octobre 2001 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour le premier cycle d’études en sciences pharmaceutiques à l’Université de Berne[^73];
-- 30. ordonnance du 4 octobre 2001 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour le premier cycle d’études en sciences pharmaceutiques à l’Université de Fribourg[^74];
-- 31. ordonnance du DFI du 3 septembre 2003 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au premier cycle du cursus en sciences pharmaceutiques de l’Université de Neuchâtel[^75];
-- 32. règlement du 26 mars 2002 du Comité de la formation postgrade pour les professions médicales[^76].
+- 1. ordonnance générale du 19 novembre 1980 concernant les examens fédéraux des professions médicales[^46];
+- 2. ordonnance du 19 décembre 1975 concernant des dérogations apportées à titre expérimental au règlement des examens fédéraux pour les professions médicales[^47];
+- 3. ordonnance du 12 novembre 1984 fixant les taxes et indemnités relatives aux examens fédéraux des professions médicales[^48];
+- 4. ordonnance du DFI du 15 juillet 1970 fixant les indemnités pour les examens écrits qui remplacent des examens oraux selon le règlement des examens fédéraux pour les professions médicales[^49];
+- 5. ordonnance du 29 avril 1943 concernant les examens fédéraux de médecine ouverts à des Suisses porteurs de diplômes italiens[^50];
+- 6. arrêté du Conseil fédéral du 28 septembre 1945 autorisant la délivrance du diplôme fédéral aux médecins, pharmaciens et médecins-vétérinaires tessinois qui ont fait leurs études dans les universités italiennes[^51];
+- 7. ordonnance du 18 novembre 1975 concernant les examens professionnels particuliers pour Suisses de l’étranger et Suisses naturalisés[^52];
+- 8. arrêté du Conseil fédéral du 28 janvier 1944 concernant l’admission des ressortissants du Liechtenstein aux examens fédéraux de médecine[^53];
+- 9. ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens fédéraux des professions médicales[^54];
+- 10. ordonnance du 30 juin 1983 réglant les modalités du procédé des examens fédéraux des professions médicales[^55];
+- 11. règlement du 16 octobre 1984 du Comité directeur, des commissions d’examen, des présidents locaux et des examinateurs des examens fédéraux des professions médicales[^56];
+- 12. ordonnance du 19 novembre 1980 concernant les examens de médecin[^57];
+- 13. ordonnance du 18 février 1983 concernant les dispositions transitoires relatives aux examens de médecin[^58];
+- 14. ordonnance du 29 mai 1985 sur le contrôle des techniques médicales[^59];
+- 15. ordonnance du 1<sup>er</sup> novembre 1999 concernant l’expérimentation d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de Berne[^60];
+- 16. ordonnance du DFI du 30 août 2007 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les quatre premières années d’études à la Faculté de biologie et de médecine de l’Université de Lausanne[^61];
+- 17. ordonnance du DFI du 17 octobre 2005 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les quatre premières années d’études à la Faculté de médecine de l’Université de Zurich[^62];
+- 18. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de Genève[^63];
+- 19. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les deux premières années d’études au Département de médecine de la Faculté des sciences de l’Université de Fribourg[^64];
+- 20. ordonnance du DFI du 17 octobre 2005 concernant l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les quatre premières années d’études à la Faculté de médecine de l’Université de Bâle[^65];
+- 21. ordonnance du 19 novembre 1980 concernant les examens de médecin-dentiste[^66];
+- 22. ordonnance du DFI du 30 août 2007 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens en médecine dentaire[^67];
+- 23. ordonnance du 19 novembre 1980 concernant les examens de médecin-vétérinaire[^68];
+- 24. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens en médecine vétérinaire[^69];
+- 25. ordonnance du 16 avril 1980 concernant les examens de pharmacien[^70];
+- 26. ordonnance du 4 mars 1982 concernant les dispositions transitoires relatives aux examens de pharmacien[^71];
+- 27. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au diplôme fédéral de pharmacien à l’Université de Bâle, à l’École de pharmacie de Genève-Lausanne et à l’École polytechnique fédérale de Zurich[^72];
+- 28. ordonnance du DFI du 3 septembre 2003 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au premier cycle du cursus en sciences pharmaceutiques de la Faculté de biologie et médecine de l’Université de Lausanne[^73];
+- 29. ordonnance du 4 octobre 2001 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour le premier cycle d’études en sciences pharmaceutiques à l’Université de Berne[^74];
+- 30. ordonnance du 4 octobre 2001 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour le premier cycle d’études en sciences pharmaceutiques à l’Université de Fribourg[^75];
+- 31. ordonnance du DFI du 3 septembre 2003 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au premier cycle du cursus en sciences pharmaceutiques de l’Université de Neuchâtel[^76];
+- 32. règlement du 26 mars 2002 du Comité de la formation postgrade pour les professions médicales[^77].
 
 Annexe 2
 
@@ -490,7 +490,7 @@ Annexe 2
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^77]
+...[^78]
 
 [^1]: RS 811.11
 [^2]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2717).
@@ -526,46 +526,47 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^32]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2717).
 [^33]: GLN est l’abréviation de Global Location Number.
 [^34]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2717).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
-[^36]: RS 811.112.0
-[^37]: Abrogé par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5425). Nouvelle teneur selon le ch. I 2 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2717).
-[^39]: Abrogé par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5425).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
-[^41]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
+[^35]: Nouvelle teneur selon le ch. II 2 de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
+[^37]: RS 811.112.0
+[^38]: Abrogé par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5425). Nouvelle teneur selon le ch. I 2 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2717).
+[^40]: Abrogé par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5425).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
+[^42]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
-[^44]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
-[^45]: [RO 1982 563, 1995 4367, 1999 2643]
-[^46]: [RO 1976 51]
-[^47]: [RO 1986 817, 2005 5255]
-[^48]: [RO 1970 975]
-[^49]: [RS 4 347; RO 1952 834, 1960 981, 1979 1184]
-[^50]: [RS 4 355]
-[^51]: [RO 1975 2331, 1980 911]
-[^52]: [RS 4 356]
-[^53]: [RO 1979 1298]
-[^54]: [RO 1983 1313]
-[^55]: [RO 1984 1302]
-[^56]: [RO 1982 575, 1999 2643 ch. II]
-[^57]: [RO 1983 228]
-[^58]: [RO 1985 785]
-[^59]: [RO 1999 3590, 2002 3652 annexe ch. 1, 2007 4313]
-[^60]: [RO 2007 4315]
-[^61]: [RO 2005 4817, 2007 4323]
-[^62]: [RO 2004 4489, 2005 4825, 2007 4325]
-[^63]: [RO 2004 4497, 2007 4327]
-[^64]: [RO 2005 4827, 2007 4329]
-[^65]: [RO 1982 584]
-[^66]: [RO 2007 4331]
-[^67]: [RO 1982 591]
-[^68]: [RO 2004 4505, 2007 4337]
-[^69]: [RO 1980 781]
-[^70]: [RO 1982 321]
-[^71]: [RO 2004 4513, 2007 4339]
-[^72]: [RO 2003 3398]
-[^73]: [RO 2001 2569, 2003 3403 annexe ch. 2]
-[^74]: [RO 2001 2574, 2003 3403 annexe ch. 3]
-[^75]: [RO 2003 3413]
-[^76]: [RO 2002 3892, 2003 4791]
-[^77]: Les mod. peuvent être consultées au RO 2008 6007.
+[^44]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
+[^45]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5425).
+[^46]: [RO 1982 563, 1995 4367, 1999 2643]
+[^47]: [RO 1976 51]
+[^48]: [RO 1986 817, 2005 5255]
+[^49]: [RO 1970 975]
+[^50]: [RS 4 347; RO 1952 834, 1960 981, 1979 1184]
+[^51]: [RS 4 355]
+[^52]: [RO 1975 2331, 1980 911]
+[^53]: [RS 4 356]
+[^54]: [RO 1979 1298]
+[^55]: [RO 1983 1313]
+[^56]: [RO 1984 1302]
+[^57]: [RO 1982 575, 1999 2643 ch. II]
+[^58]: [RO 1983 228]
+[^59]: [RO 1985 785]
+[^60]: [RO 1999 3590, 2002 3652 annexe ch. 1, 2007 4313]
+[^61]: [RO 2007 4315]
+[^62]: [RO 2005 4817, 2007 4323]
+[^63]: [RO 2004 4489, 2005 4825, 2007 4325]
+[^64]: [RO 2004 4497, 2007 4327]
+[^65]: [RO 2005 4827, 2007 4329]
+[^66]: [RO 1982 584]
+[^67]: [RO 2007 4331]
+[^68]: [RO 1982 591]
+[^69]: [RO 2004 4505, 2007 4337]
+[^70]: [RO 1980 781]
+[^71]: [RO 1982 321]
+[^72]: [RO 2004 4513, 2007 4339]
+[^73]: [RO 2003 3398]
+[^74]: [RO 2001 2569, 2003 3403 annexe ch. 2]
+[^75]: [RO 2001 2574, 2003 3403 annexe ch. 3]
+[^76]: [RO 2003 3413]
+[^77]: [RO 2002 3892, 2003 4791]
+[^78]: Les mod. peuvent être consultées au RO 2008 6007.
