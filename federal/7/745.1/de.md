@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)"
 short: "PBG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-680-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Personenbeförderung
 
 (Personenbeförderungsgesetz, PBG)
 
-vom 20. März 2009[^1] (Stand am 1. Januar 2022)
+vom 20. März 2009[^1] (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -440,11 +440,11 @@ Die absendende Person muss:
 
 <sup>1</sup> Bund und Kantone (Besteller) gelten den Unternehmen die laut Planrechnung ungedeckten Kosten des von ihnen gemeinsam bestellten Angebotes des regionalen Personenverkehrs ab.[^31]
 
-<sup>1bis</sup> Zudem gelten sie den Unternehmen für die Jahre 2020 und 2021 die nach Auflösung der Spezialreserve nach Artikel 36 Absatz 2 verbleibenden Verluste im Verhältnis ihrer nach Artikel 30 festgelegten Anteile ab. Die anderen Reserven der Unternehmen werden nicht angerechnet. Die Abgeltung erfolgt aufgrund der Linienerfolgsrechnungen der Unternehmen.[^32]
+<sup>1bis</sup> …[^32]
 
 <sup>2</sup> Angebote des Ortsverkehrs sowie Angebote ohne Erschliessungsfunktion sind von Bundesleistungen ausgeschlossen.
 
-<sup>2bis</sup> Für die Jahre 2020 und 2021 richtet der Bund in Abweichung von Absatz 2 Abgeltungen in Höhe eines Drittels der Covid-19-bedingten finanziellen Verluste an den Ortsverkehr aus. Die Abgeltung erfolgt aufgrund der Linienerfolgsrechnungen der Unternehmen.[^33]
+<sup>2bis</sup> …[^33]
 
 <sup>3</sup> Der Bund trägt allein die laut Planrechnung ungedeckten Kosten der von ihm bestellten Verkehrsangebote von nationaler Bedeutung. Er kann die Kosten von Leistungen im Zusammenhang mit dem Verkehrsangebot abgelten, wenn diese allen Unternehmen dienen oder offenstehen.[^34]
 
@@ -452,18 +452,7 @@ Die absendende Person muss:
 
 <sup>5</sup> …[^35]
 
-###### Art. 28a[^36] Touristische Angebote
-
-<sup>1</sup> Unterstützt ein Kanton touristische Angebote mit einer Personenbeförderungskonzession oder einer kantonalen Bewilligung zum Betrieb von Seilbahnen, so kann der Bund sich an der Finanzierung beteiligen.
-
-<sup>2</sup>
-
-Finanzhilfen des Bundes setzen voraus, dass:
-
-- a. die Covid-19-bedingten finanziellen Verluste in der Zeit vom 1. März 2020 bis 31. Dezember 2021 grösser sind als ein Drittel der Reserven, die in den Geschäftsjahren 2017–2019 gebildet wurden;
-- b. das Unternehmen für die Geschäftsjahre 2020, 2021 und 2022 keine Dividenden ausschüttet.
-
-<sup>3</sup> Die Finanzhilfe des Bundes beträgt 80 Prozent des Beitrags des Kantons.
+###### Art. 28a[^36]
 
 ###### Art. 28b[^37]
 
@@ -720,7 +709,7 @@ Das BAV kann nach Anhörung der Kantone Massnahmen zur Zielerreichung anordnen o
 
 <sup>2</sup> Übersteigen die Erträge und die von Bund und Kantonen erbrachten finanziellen Leistungen die Gesamtaufwendungen einer abgeltungsberechtigten Verkehrssparte, so weist das Unternehmen mindestens zwei Drittel dieses Überschusses der Spezialreserve zur Deckung künftiger Fehlbeträge abgeltungsberechtigter Verkehrssparten zu. Erreicht die Spezialreserve der Verkehrssparten 25 Prozent des Jahresumsatzes der abgeltungsberechtigten Verkehrssparten oder beträgt sie 12 Millionen Franken, so steht der Gewinn dem Unternehmen zur freien Verfügung.
 
-<sup>2bis</sup> In Abweichung von Absatz 2 ist in den Jahren 2020 und 2021 der gesamte Überschuss der Spezialreserve zuzuweisen. Unternehmen, die für die Jahre 2020 und 2021 eine zusätzliche Abgeltung nach Artikel 28 Absatz 1<sup>bis</sup>oder 2<sup>bis</sup> erhalten, dürfen für die Geschäftsjahre 2020, 2021 und 2022 keine Dividenden ausschütten.[^67]
+<sup>2bis</sup> …[^67]
 
 <sup>3</sup> Beendet das Unternehmen seine Tätigkeit in abgeltungsberechtigten Verkehrssparten, so muss es die Spezialreserve auflösen.
 
@@ -1091,7 +1080,7 @@ Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. J
 [^88]: SR 313.0
 [^89]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
 [^90]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^91]: [AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2, 2006 5753 Anhang Ziff. 2]
+[^91]: [AS 1993 3128; 1997 2452 Anhang Ziff. 6; 1998 2859; 2000 2877 Ziff. I 2; 2006 5753 Anhang Ziff. 2]
 [^92]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
 [^93]: Eingefügt durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 [^94]: BRB vom 4. Nov. 2009 (AS 2009 5597)

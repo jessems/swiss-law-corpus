@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Legge federale del 20 marzo 2009 sul trasporto di viaggiatori (Legge sul trasporto di viaggiatori, LTV)"
 short: "LTV"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-680-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul trasporto di viaggiatori
 
 (Legge sul trasporto di viaggiatori, LTV)
 
-del 20 marzo 2009[^1] (Stato 1° gennaio 2022)
+del 20 marzo 2009[^1] (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -440,11 +440,11 @@ Il mittente è tenuto a:
 
 <sup>1</sup> La Confederazione e i Cantoni (i committenti) indennizzano le imprese di trasporto per i costi non coperti, pianificati in quanto tali, dell’offerta di trasporto da essi ordinata congiuntamente nell’ambito del traffico regionale viaggiatori.[^37]
 
-<sup>1bis</sup> Per il 2020 e il 2021 la Confederazione e i Cantoni indennizzano inoltre le imprese per le perdite rimanenti dopo lo scioglimento della riserva speciale di cui all’articolo 36 capoverso 2, secondo le rispettive quote stabilite all’articolo 30. Le altre riserve delle imprese non sono considerate. L’indennità è versata in base ai conti economici delle singole linee delle imprese.[^38]
+<sup>1bis</sup> ...[^38]
 
 <sup>2</sup> Le offerte del traffico locale e quelle senza funzione di collegamento sono escluse dalle prestazioni federali.
 
-<sup>2bis</sup> In deroga al capoverso 2, per il 2020 e il 2021 la Confederazione versa per il traffico locale indennità pari a un terzo delle perdite finanziarie dovute alla COVID-19. L’indennità è versata in base ai conti economici delle singole linee delle imprese.[^39]
+<sup>2bis</sup> ...[^39]
 
 <sup>3</sup> La Confederazione assume integralmente l’onere dei costi non coperti, pianificati in quanto tali, delle offerte di trasporto d’importanza nazionale da essa ordinate. Può inoltre assumere i costi di prestazioni legate all’offerta di trasporto quando esse giovano o sono accessibili a tutte le imprese.[^40]
 
@@ -452,18 +452,7 @@ Il mittente è tenuto a:
 
 <sup>5</sup> ...[^42]
 
-###### Art. 28a[^43] Offerte turistiche
-
-<sup>1</sup> Se un Cantone sostiene finanziariamente offerte turistiche che dispongono di una concessione per il trasporto di viaggiatori o di un’autorizzazione cantonale per l’esercizio di un impianto a fune, la Confederazione può partecipare al finanziamento.
-
-<sup>2</sup>
-
-Gli aiuti finanziari della Confederazione sono versati soltanto se:
-
-- a. le perdite finanziarie dovute alla COVID-19 nel periodo compreso tra il 1° marzo 2020 e il 31 dicembre 2021 sono superiori a un terzo delle riserve costituite negli esercizi 2017–2019; e
-- b. l’impresa non distribuisce dividendi per gli esercizi 2020, 2021 e 2022.
-
-<sup>3</sup> Gli aiuti finanziari della Confederazione ammontano all’80 per cento del sostegno del Cantone.
+###### Art. 28a[^43]
 
 ###### Art. 28b[^44]
 
@@ -720,7 +709,7 @@ Sentiti i Cantoni, l’UFT può disporre misure per raggiungere gli obiettivi o 
 
 <sup>2</sup> Se i ricavi[^76] e le prestazioni finanziarie della Confederazione e dei Cantoni superano i costi globali di un settore di trasporto che dà diritto all’indennità, l’impresa attribuisce almeno due terzi di tale eccedenza alla riserva speciale per la copertura di disavanzi futuri dei settori di trasporto che danno diritto all’indennità. Se la riserva speciale dei settori di trasporto raggiunge il 25 per cento della cifra d’affari annuale dei settori che danno diritto all’indennità o 12 milioni di franchi, l’impresa può disporre liberamente dell’utile.
 
-<sup>2bis</sup> In deroga al capoverso 2, negli anni 2020 e 2021 l’intera eccedenza va attribuita alla riserva speciale. Le imprese che per il 2020 e il 2021 ricevono un’indennità supplementare secondo l’articolo 28 capoverso 1<sup>bis</sup> o 2<sup>bis</sup> non possono distribuire dividendi per gli esercizi degli anni 2020, 2021 e 2022.[^77]
+<sup>2bis</sup> ...[^77]
 
 <sup>3</sup> Se l’impresa cessa la sua attività nel settore di trasporto che dà diritto all’indennità, la riserva speciale deve essere sciolta.
 
