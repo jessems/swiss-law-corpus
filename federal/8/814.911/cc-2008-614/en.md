@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordinance of 10 September 2008 on the Handling of Organisms in the Environment (Release Ordinance, RO)"
 short: "RO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2008-614-20220101-en-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2008-614-20230101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Handling of Organisms in the Environment
 
 (Release Ordinance, RO)
 
-of 10 September 2008 (Status as of 1 January 2022)
+of 10 September 2008 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -527,18 +527,18 @@ The licence in accordance with Article 25 shall be issued by one of the followin
 | [tab]e.[^39]plant protection products | FSVO | Plant Protection Products Ordinance of 12 May 2010[^40] |
 | f.fertilisers | FOAG | Fertilisers Ordinance of 10 January 2001[^41] |
 | g.animal feedstuffs | FOAG | Feedstuffs Ordinance of 26 May 1999[^42] |
-| h.immunological products for veterinary use | FSVO | Therapeutic Products Ordinance of 17 October 2001 |
-| [tab]i.[^43]... |  |  |
-| j. biocidal products | FOPH | Biocidal Products Ordinance of 18 May 2005[^44] |
+| [tab]h.[^43]... |  |  |
+| [tab]i.[^44]... |  |  |
+| j. biocidal products | FOPH | Biocidal Products Ordinance of 18 May 2005[^45] |
 | k.all other uses | FOEN | Release Ordinance of 10 September 2008 |
 
 ###### Art. 27 Exceptions from the licensing requirement
 
 A licence is not required for marketing:
 
-- a. plant reproductive material in accordance with Article 14*a* of the Seeds Ordinance of 7 December 1998[^45];
-- b. animal feedstuffs in accordance with Article 21*b* Feedstuffs Ordinance of 26 May 1999[^46];
-- c. foodstuffs, if the requirements of Article 23 of the Foodstuffs and Utility Articles Ordinance of 23 November 2005[^47] have been fulfilled.
+- a. plant reproductive material in accordance with Article 14*a* of the Seeds Ordinance of 7 December 1998[^46];
+- b. animal feedstuffs in accordance with Article 21*b* Feedstuffs Ordinance of 26 May 1999[^47];
+- c. foodstuffs, if the requirements of Article 23 of the Foodstuffs and Utility Articles Ordinance of 23 November 2005[^48] have been fulfilled.
 
 ###### Art. 28 Licence applications for marketing genetically modified organisms
 
@@ -548,7 +548,7 @@ A licence is not required for marketing:
 
 The application must contain the following documents, in particular:
 
-- a. a technical dossier with the information in accordance with Annexes IIIA or IIIB and IV of the Directive 2001/18/EC of the European Parliament and of the Council of 12 March 2001[^48] on the deliberate release into the environment of genetically modified organisms and repealing Council Directive 90/220/EEC;
+- a. a technical dossier with the information in accordance with Annexes IIIA or IIIB and IV of the Directive 2001/18/EC of the European Parliament and of the Council of 12 March 2001[^49] on the deliberate release into the environment of genetically modified organisms and repealing Council Directive 90/220/EEC;
 - b. the results of previous experiments using the same organisms concerning hazards to human beings or the environment, or impairments caused to the same, in particular, experiments in contained systems or, possibly, field trials;
 - c. if available, any licences and evaluations from Swiss and foreign authorities for experimental releases and marketing of the same organisms;
 - d. a risk determination and assessment in accordance with Annex 4;
@@ -559,7 +559,7 @@ The application must contain the following documents, in particular:
 - f. an evaluation of interests in accordance with Article 8 GTA that shows that the genetic modification of the genetic material of animals or plants has not failed to respect the dignity of living beings;
 - g. a proposal for the labelling (Art. 10), informing the recipients (Art. 5), and for any packaging of the organisms;
 - h. proof that the liability guarantee has been fulfilled;
-- i.[^49] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015[^50].
+- i.[^50] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015[^51].
 
 <sup>3</sup> The documentation of the results of previous experiments in accordance with paragraph 2 letter b may refer to data or results from another applicant, if this person has given written permission.
 
@@ -581,7 +581,7 @@ The application must contain the following documents, in particular:
   - 2. the duration and frequency of the monitoring;
 - f. a proposal for informing the recipients (Art. 5), and for any packaging of the organisms;
 - g. proof that the liability guarantee has been fulfilled;
-- h.[^51] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^52]</sup>.
+- h.[^52] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^53]</sup>.
 
 <sup>3</sup> The documentation of the results of previous experiments in accordance with paragraph 2 letter b may refer to data or results from another applicant, if this person has given written permission.
 
@@ -602,7 +602,7 @@ The application must contain the following documents, in particular:
   - 1. the type, specificity, sensitivity and reliability of the methods,
   - 2. the duration and frequency of the monitoring;
 - f. a proposal for informing the recipients (Art. 5), and for any packaging of the organisms;
-- g.[^53] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^54]</sup>.
+- g.[^54] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^55]</sup>.
 
 <sup>3</sup> <sup></sup>The documentation of the results of previous experiments in accordance with paragraph 2 letter b may refer to data or results from another applicant, if this person has given written permission.
 
@@ -621,7 +621,7 @@ The application must contain the following documents, in particular:
 Any person who releases directly in the environment genetically modified organisms that are authorised for marketing must notify the FOEN by two weeks after the release at the latest of:
 
 - a. his or her name and address;
-- b. the unique identifier of the genetically modified organisms, in accordance with the Annex to the Commission Regulation (EC) No 65/2004 of 14 January 2004[^55] establishing a system for the development and assignment of unique identifiers for genetically modified organisms, or, if this is lacking, the identity of the organisms, giving the essential characteristics;
+- b. the unique identifier of the genetically modified organisms, in accordance with the Annex to the Commission Regulation (EC) No 65/2004 of 14 January 2004[^56] establishing a system for the development and assignment of unique identifiers for genetically modified organisms, or, if this is lacking, the identity of the organisms, giving the essential characteristics;
 - c. the sites on which the organisms are being released;
 - d. the timeframe, in particular the beginning and end of the release of the organisms;
 - e. the type of use and release of the organisms.
@@ -663,7 +663,7 @@ It shall give notice of receipt of the application in the Federal Gazette, when 
 - a. at the FOEN;
 - b. in the local commune where the experimental release will take place.
 
-<sup>3</sup> Any person who claims party rights in accordance with the the Federal Act of 20 December 1968[^56] on Administrative Procedure must object in writing during the display period, giving details of their party status.
+<sup>3</sup> Any person who claims party rights in accordance with the the Federal Act of 20 December 1968[^57] on Administrative Procedure must object in writing during the display period, giving details of their party status.
 
 <sup>4</sup> During the display period all further persons may submit a written statement on the files.
 
@@ -796,7 +796,7 @@ The licensing authority shall authorise marketing, taking into consideration the
   - 1. production that does not use genetically modified organisms (Art. 9) and consumers’ freedom of choice are not impaired,
   - 2. the assessment of the application, in particular based on the evaluation of interests in accordance with Article 8 GTA, leads to the conclusion that the genetic modification has not failed to respect the dignity of living beings in the animals or plants used;
 - d. marketing is permissible under the laws enforced by the FOPH and FOEN, and if applicable the FSVO and FOAG, and these offices therefore approve marketing;
-- e.[^57] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the duty to register in terms of Article 4 or 8 paragraph 3 of the Nagoya Ordinance of 11 December 2015<sup>[^58]</sup> has been complied with.
+- e.[^58] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the duty to register in terms of Article 4 or 8 paragraph 3 of the Nagoya Ordinance of 11 December 2015<sup>[^59]</sup> has been complied with.
 
 <sup>2</sup>
 
@@ -843,16 +843,16 @@ The FOEN may:
 
 Subsequent monitoring (supervising the market) shall be carried out:
 
-- a. for therapeutic products in accordance with the Therapeutic Products Act of 15 December 2000[^59];
-- b. for foodstuffs and utensils in accordance with the Foodstuffs Act of 9 October 1992[^60];
-- c. for plant propagation materials exclusively for use in forests in accordance with the Forests Ordinance of 30 November 1992[^61];
-- d. for plant propagation materials for all other uses in accordance with the Seeds Ordinance of 7 December 1998[^62];
-- e. for plant protection products in accordance with the Plant Protection Products Ordinance of 18 May 2005[^63];
-- f. for fertilisers in accordance with the Fertilisers Ordinance of 10 January 2001[^64];
-- g. for animal feedstuffs in accordance with the Feedstuffs Ordinance of 26 May 1999[^65];
+- a. for therapeutic products in accordance with the Therapeutic Products Act of 15 December 2000[^60];
+- b. for foodstuffs and utensils in accordance with the Foodstuffs Act of 9 October 1992[^61];
+- c. for plant propagation materials exclusively for use in forests in accordance with the Forests Ordinance of 30 November 1992[^62];
+- d. for plant propagation materials for all other uses in accordance with the Seeds Ordinance of 7 December 1998[^63];
+- e. for plant protection products in accordance with the Plant Protection Products Ordinance of 18 May 2005[^64];
+- f. for fertilisers in accordance with the Fertilisers Ordinance of 10 January 2001[^65];
+- g. for animal feedstuffs in accordance with the Feedstuffs Ordinance of 26 May 1999[^66];
 - h. for immunological products for veterinary use in accordance with the Therapeutic Products Act of 15 December 2000;
-- i.[^66] …
-- j. for biocidal products in accordance with the Biocidal Products Ordinance of 18 May 2005[^67].
+- i.[^67] …
+- j. for biocidal products in accordance with the Biocidal Products Ordinance of 18 May 2005[^68].
 
 <sup>2</sup> The responsible authority shall inform the FOEN and FOPH about orders it has issued, if the requirements of this Ordinance are affected.
 
@@ -912,7 +912,7 @@ For this purpose it shall ensure, as required:
 
 <sup>3</sup> For the monitoring, it shall use, as far as possible, data from existing monitoring systems in the environmental and agricultural sector, and shall also examine particular observations of third parties.
 
-<sup>4</sup> The federal and cantonal authorities responsible for enforcing this Ordinance shall provide the FOEN with the necessary information on request; in particular the FOAG shall supply the data on the basis of the Ordinance of 23 October 2013[^68] on Information Systems in the Agriculture Sector, the Direct Subsidies Ordinance of 23 October 2013[^69], the Organic Farming Ordinance of 22 September 1997[^70] and the Ordinance of 7 December 1998[^71] on the Evaluation of Sustainability in Agriculture.[^72]
+<sup>4</sup> The federal and cantonal authorities responsible for enforcing this Ordinance shall provide the FOEN with the necessary information on request; in particular the FOAG shall supply the data on the basis of the Ordinance of 23 October 2013[^69] on Information Systems in the Agriculture Sector, the Direct Subsidies Ordinance of 23 October 2013[^70], the Organic Farming Ordinance of 22 September 1997[^71] and the Ordinance of 7 December 1998[^72] on the Evaluation of Sustainability in Agriculture.[^73]
 
 <sup>5</sup>
 
@@ -992,9 +992,9 @@ Any person submitting documents to the authorities must:
 
 ###### Art. 57
 
-<sup>1</sup> Fees shall be charged for orders and services provided by the FOEN in accordance with the Ordinance of 3 June 2005[^73] on the Fees charged by the FOEN.
+<sup>1</sup> Fees shall be charged for orders and services provided by the FOEN in accordance with the Ordinance of 3 June 2005[^74] on the Fees charged by the FOEN.
 
-<sup>2</sup> A fee shall be charged for statements from federal agencies that submit a statement as part of the issuing of orders and the provision of services by the FOEN in accordance with Article 8 of the General Ordinance on Charges of 8 September 2004[^74].
+<sup>2</sup> A fee shall be charged for statements from federal agencies that submit a statement as part of the issuing of orders and the provision of services by the FOEN in accordance with Article 8 of the General Ordinance on Charges of 8 September 2004[^75].
 
 ## Section 7 Further Duties of the FOEN and of DETEC
 
@@ -1012,7 +1012,7 @@ DETEC shall modify the lists in Annex 2 after consulting the federal agencies co
 
 ###### Art. 60 Repeal of current legislation
 
-The Release Ordinance of 25 August 1999[^75] is repealed.
+The Release Ordinance of 25 August 1999[^76] is repealed.
 
 ###### Art. 61 Amendment of current legislation
 
@@ -1549,7 +1549,7 @@ in the case of genetically modified organisms, the long-term preservation of pro
 
 <sup>2</sup> To protect human beings, animals and the environment, as well as biological diversity and the sustainable use thereof, the following damage scenarios, at least, must be examined:
 
-- a. *Endangerment to human health caused by the organisms or their gene pro**d**ucts*: the type (allergenicity, pathogenicity, toxicity etc.) and the severity of possible effects must be indicated;
+- a. *Endangerment to human health caused by the organisms or their gene products*: the type (allergenicity, pathogenicity, toxicity etc.) and the severity of possible effects must be indicated;
 - b. *Establishment and spread of the organisms*: the paths of escape from the site of use, the conditions for establishment in the environment, the development of population density, the extent of displacement of other organisms (single individuals, whole populations, whole species) and the species affected (cultivated or wild organisms, endangered or useful species) must be indicated;
 - c. *Gene transfer:* the paths for a transmission of genetic material, the mechanisms of crossing out or recombination and the possible crossing partners, the fertility of the offspring and their selective advantages must be indicated;
 - d. *Impairment of other organisms (non-target organisms):* the type of direct effects (e.g. through toxic gene products) or indirect effects (e.g. through an alteration of soil cultivation) and the duration (acute, chronic) and severity of the effects must be indicated;
@@ -1596,16 +1596,16 @@ Annex 5
 
 # Amendments to existing Ordinances
 
-…[^76]
+…[^77]
 
 [^1]: SR 814.01
 [^2]: SR 814.91
-[^3]: [AS 1974 1071, 1985 1992 No I 2, 1991 362 No II 405, 1997 1155 Annex No 5, 2000 1891 No III 2, 2001 2790 Annex No 6, 2003 4803 Annex No 7, 2004 4763 Annex No II 3, 2005 2293, 2006 2197 Annex No 95 4137, 2008 3437 No II 34, 2012 7281. AS 2015 1435 Art. 85 No 1]. See now the EpidA of 28 Sept. 2012 (SR 818.101).
+[^3]: [AS 1974 1071; 1985 1992 No I 2; 1991 362 No II 405; 1997 1155 Annex No 5; 2000 1891 No III 2; 2001 2790 Annex No 6; 2003 4803 Annex No 7; 2004 4763 Annex No II 3; 2005 2293; 2006 2197 Annex No 95 4137; 2008 3437 No II 34; 2012 7281. AS 2015 1435 Art. 85 No 1]. See now the EpidA of 28 Sept. 2012 (SR 818.101).
 [^4]: SR 0.451.43
 [^5]: SR 814.912
 [^6]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^7]: SR 832.321
-[^8]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 No III, 1469 Annex 4 No 54, 1843 4541, 6291; 2008 2155, 4377 Annex 5 No 11, 5271; 2009 401 Annex No 3, 2845; 2010 2101, 3845. AS 2010 2331 Art. 84]. See now: Ordinance of 12 May 2010 (SR 916.161).
+[^8]: [AS 2005 3035; 4097; 5211; 2006 4851; 2007 821 No III; 1469 Annex 4 No 54; 1843 4541; 6291; 2008 2155; 4377 Annex 5 No 11; 5271; 2009 401 Annex No 3; 2845; 2010 2101; 3845. AS 2010 2331 Art. 84]. See now: Ordinance of 12 May 2010 (SR 916.161).
 [^9]: SR 813.12
 [^10]: Amended by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
 [^11]: SR 916.20
@@ -1633,44 +1633,45 @@ Annex 5
 [^33]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^34]: SR 812.212.21.The reference as been modified as of 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The change has been made throughout the text.
 [^35]: The name of this administrative unit was changed in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2014. The change has been made throughout the text.
-[^36]: [AS 2005 5451, 2006 4909, 2007 1469 Annex 4 No 47, 2008 789 4377 Annex 5 No 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Annex 2 No II 3, 2012 4713 6809, 2013 3041 No I 7 3669, 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3, 2015 5201 Annex No II 2, 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dec. 2016 (SR 817.02).
+[^36]: [AS 2005 5451; 2006 4909; 2007 1469 Annex 4 No 47; 2008 789 4377 Annex 5 No 8 5167 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37 5803 Annex 2 No II 3; 2012 4713 6809; 2013 3041 No I 7 3669; 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3; 2015 5201 Annex No II 2; 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dec. 2016 (SR 817.02).
 [^37]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^38]: SR 916.151
 [^39]: Amended by Annex No 2 of the O of 17 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 760).
 [^40]: SR 916.161
 [^41]: SR 916.171
 [^42]: [AS 1999 1780 2748 Annex 5 No 6, 2001 3294 No II 14, 2002 4065, 2003 4927, 2005 973 2695 No II 19 5555, 2007 4477 No IV 70, 2008 3655 4377 Annex 5 Ziff. 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. See now: Ordinance of 26 October 2011 (SR 916.307).
-[^43]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect since 1 Jan. 2020 (AS 2018 4209).
-[^44]: SR 813.12
-[^45]: SR 916.151
-[^46]: [AS 1999 1780, 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973, 2695 No II 19, 5555; 2007 4477 No IV 70; 2008 3655, 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: Ordinance of 26 October 2011 (SR 916.307).
-[^47]: [AS 2005 5451, 2006 4909, 2007 1469 Annex 4 No 47, 2008 789 4377 Annex 5 No 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Annex 2 No II 3, 2012 4713 6809, 2013 3041 No I 7 3669, 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3, 2015 5201 Annex No II 2, 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dez. 2016 (SR 817.02).
-[^48]: OJ. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN, 3003 Bern.
-[^49]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
-[^50]: SR 451.61
-[^51]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
-[^52]: SR 451.61
-[^53]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
-[^54]: SR 451.61
-[^55]: OJ. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from the FOEN, 3003 Bern.
-[^56]: SR 172.021
-[^57]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
-[^58]: SR 451.61
-[^59]: SR 812.21
-[^60]: [AS 1995 1469, 1996 1725 Annex No 3, 1998 3033 Annex No 5, 2001 2790 Annex No 5, 2002 775, 2003 4803 Annex No 6, 2005 971, 2006 2197 Annex No 94 2363 No II, 2008 785, 2011 5227 No I 2.8, 2013 3095 Annex 1 No 3. AS 2017 249 Annex No I]. See now: the FA of 20 June 2014 (SR 817.0).
-[^61]: SR 921.01
-[^62]: SR 916.151
-[^63]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 No III, 1469 Annex 4 No 54, 1843 4541, 6291; 2008 2155, 4377 Annex 5 No 11, 5271; 2009 401 Annex No 3, 2845; 2010 2101, 3845. AS 2010 2331 Art. 84]. See now: Ordinance of 12 May 2010 (SR 916.161).
-[^64]: SR 916.171
-[^65]: [AS 1999 1780, 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973, 2695 No II 19, 5555; 2007 4477 No IV 70; 2008 3655, 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: Ordinance of 26 October 2011 (SR 916.307).
-[^66]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect from 1 Jan. 2020 (AS 2018 4209).
-[^67]: SR 813.12
-[^68]: SR 919.117.71
-[^69]: SR 910.13
-[^70]: SR 910.18
-[^71]: SR 919.118
-[^72]: Amended by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
-[^73]: SR 814.014
-[^74]: SR 172.041.1
-[^75]: [AS 1999 2748, 2001 522 Annex No 4 1191 Art. 51 No 2 3294 No II 9, 2003 4793 No I 2, 2004 4801 Art. 14, 2005 973 No II 2603 Art. 8 No 1 2695 No II 14 3035 Art. 69 No 2, 2006 4705 No II 81]
-[^76]: The amendments may be consulted under AS 2008 4377.
+[^43]: Repealed by Annex No 3 of the O of 23 Nov. 2022, with effect from 1 Jan. 2023 (AS 2022 723).
+[^44]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect since 1 Jan. 2020 (AS 2018 4209).
+[^45]: SR 813.12
+[^46]: SR 916.151
+[^47]: [AS 1999 1780; 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973; 2695 No II 19; 5555; 2007 4477 No IV 70; 2008 3655; 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: Ordinance of 26 October 2011 (SR 916.307).
+[^48]: [AS 2005 5451; 2006 4909; 2007 1469 Annex 4 No 47; 2008 789 4377 Annex 5 No 8 5167 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37 5803 Annex 2 No II 3; 2012 4713 6809; 2013 3041 No I 7 3669; 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3; 2015 5201 Annex No II 2; 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dez. 2016 (SR 817.02).
+[^49]: OJ. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN, 3003 Bern.
+[^50]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
+[^51]: SR 451.61
+[^52]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
+[^53]: SR 451.61
+[^54]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
+[^55]: SR 451.61
+[^56]: OJ. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from the FOEN, 3003 Bern.
+[^57]: SR 172.021
+[^58]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
+[^59]: SR 451.61
+[^60]: SR 812.21
+[^61]: [AS 1995 1469; 1996 1725 Annex No 3; 1998 3033 Annex No 5; 2001 2790 Annex No 5; 2002 775; 2003 4803 Annex No 6; 2005 971; 2006 2197 Annex No 94 2363 No II; 2008 785; 2011 5227 No I 2.8; 2013 3095 Annex 1 No 3. AS 2017 249 Annex No I]. See now: the FA of 20 June 2014 (SR 817.0).
+[^62]: SR 921.01
+[^63]: SR 916.151
+[^64]: [AS 2005 3035; 4097; 5211; 2006 4851; 2007 821 No III; 1469 Annex 4 No 54; 1843 4541; 6291; 2008 2155; 4377 Annex 5 No 11; 5271; 2009 401 Annex No 3; 2845; 2010 2101; 3845. AS 2010 2331 Art. 84]. See now: Ordinance of 12 May 2010 (SR 916.161).
+[^65]: SR 916.171
+[^66]: [AS 1999 1780; 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973; 2695 No II 19; 5555; 2007 4477 No IV 70; 2008 3655; 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: Ordinance of 26 October 2011 (SR 916.307).
+[^67]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect from 1 Jan. 2020 (AS 2018 4209).
+[^68]: SR 813.12
+[^69]: SR 919.117.71
+[^70]: SR 910.13
+[^71]: SR 910.18
+[^72]: SR 919.118
+[^73]: Amended by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
+[^74]: SR 814.014
+[^75]: SR 172.041.1
+[^76]: [AS 1999 2748; 2001 522 Annex No 4 1191 Art. 51 No 2 3294 No II 9; 2003 4793 No I 2; 2004 4801 Art. 14; 2005 973 No II 2603 Art. 8 No 1 2695 No II 14 3035 Art. 69 No 2; 2006 4705 No II 81]
+[^77]: The amendments may be consulted under AS 2008 4377.
