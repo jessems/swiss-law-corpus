@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione delle acque
 
 (OPAc)
 
-del 28 ottobre 1998 (Stato 1° gennaio 2021)
+del 28 ottobre 1998 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -662,7 +662,7 @@ Nello spazio riservato alle acque è consentito realizzare esclusivamente impian
 
 <sup>3</sup> Nello spazio riservato alle acque non si possono utilizzare concimi né prodotti fitosanitari. Al di fuori di una fascia larga 3 metri lungo la riva sono ammessi trattamenti pianta per pianta in caso di piante problematiche, sempre che queste non possano essere rimosse meccanicamente con un aggravio ragionevole.
 
-<sup>4</sup> Lo spazio riservato alle acque può essere utilizzato a fini agricoli se, conformemente alle esigenze definite nell’ordinanza del 23 ottobre 2013[^56] sui pagamenti diretti, è utilizzato sotto forma di terreno da strame, siepe, boschetto campestre e rivierasco, prato rivierasco lungo i corsi d’acqua, prato sfruttato in modo estensivo, pascolo sfruttato in modo estensivo o pascolo boschivo. Queste esigenze si applicano anche alla corrispondente utilizzazione di superfici al di fuori della superficie agricola utile.[^57]
+<sup>4</sup> Lo spazio riservato alle acque può essere utilizzato a fini agricoli se, conformemente alle esigenze definite nell’ordinanza del 23 ottobre 2013[^56] sui pagamenti diretti, è utilizzato sotto forma di terreno da strame, siepe, boschetto campestre e rivierasco, prato rivierasco, prato sfruttato in modo estensivo, pascolo sfruttato in modo estensivo o pascolo boschivo. Queste esigenze si applicano anche alla corrispondente utilizzazione di superfici al di fuori della superficie agricola utile.[^57]
 
 <sup>4bis</sup> Se, sul lato opposto al corso d’acqua, lo spazio riservato alle acque comprende una porzione che si estende solo per pochi metri al di là di una strada o di una via con strato portante o di una linea ferroviaria, l’autorità può concedere deroghe alle limitazioni di utilizzazione previste ai capoversi 3 e 4 per questa parte di spazio riservato alle acque, a condizione che nessun concime o prodotto fitosanitario possa finire nelle acque.[^58]
 
@@ -1351,7 +1351,7 @@ Tabella delle esigenze per le acque sotterranee, espresse in valori numerici
 | N. | Parametro | Esigenze |
 |---|---|---|
 | 1 | Carbonio organico disciolto *(DOC)* | 2 mg/l C |
-| 2 | Ammonio<br>*(Somma di NH**<sub>4</sub>**<sup>+</sup>* – *N e NH**<sub>3</sub>* – *N)* | In condizioni ossidanti:<br>0.08 mg/l N *(corrisponde a 0.1 mg/l ammonio)<br>*In condizioni non ossidanti:<br>0.4 mg/l N *(corrisponde a 0.5 mg/l<br>am**monio)* |
+| 2 | Ammonio<br>*(Somma di NH**<sub>4</sub>**<sup>+</sup>* – *N e NH**<sub>3</sub>* – *N)* | In condizioni ossidanti:<br>0.08 mg/l N *(corrisponde a 0.1 mg/l ammonio)**<br>*In condizioni non ossidanti:<br>0.4 mg/l N *(corrisponde a 0.5 mg/l**<br>am**monio)* |
 | 3 | Nitrato *(NO**<sub>3</sub>**<sup>–</sup>* -*N)* | 5.6 mg/l N *(corrisponde a 25 mg/l di nitrato*) |
 | 4 | Solfato *(SO**<sub>4</sub>**<sup>2</sup>**<sup>–</sup>**)* | 40 mg/l SO<sub>4</sub><sup>2</sup><sup>–</sup> |
 | 5 | Cloruro *(Cl**<sup>–</sup>**)* | 40 mg/l Cl*<sup>–</sup>* |
@@ -1398,13 +1398,13 @@ Allegato
 |  |  | [Bild] |
 |  |  | Se il valore non è rispettato, l’autorità valuta la sostanza, ne determina l’origine e stabilisce se del caso le misure necessarie secondo gli allegati 3.2 e 3.3. |
 | 4 | Trasparenza<br>*(secondo Snellen)* | 30 cm |
-| 5 | Ammonio<br>*(Somma di NH**<sub>4</sub>**<sup>+</sup>* – *N e<br>NH**<sub>3</sub>* – *N)* | Se le concentrazioni di ammonio nelle acque di scarico possono avere effetti pregiudizievoli sulla qualità di un corso d’acqua, per una temperatura dell’acqua superiore ai 10 °C valgono i seguenti valori:– concentrazione in uscita: 2 mg/l N ed – efficienza depurativa: 90 %, espressa come segue: |
+| 5 | Ammonio<br>*(Somma di NH**<sub>4</sub>**<sup>+</sup>* – *N e**<br>NH**<sub>3</sub>* – *N)* | Se le concentrazioni di ammonio nelle acque di scarico possono avere effetti pregiudizievoli sulla qualità di un corso d’acqua, per una temperatura dell’acqua superiore ai 10 °C valgono i seguenti valori:– concentrazione in uscita: 2 mg/l N ed – efficienza depurativa: 90 %, espressa come segue: |
 |  |  | [Bild] |
 |  |  | In questi casi si deve eseguire una nitrificazione durante tutto l’anno. *Nota:*il valore dell’azoto ottenuto con il metodo di Kjeldahl corrisponde alla somma dell’azoto contenuto nei sali di ammonio, nell’ammoniaca e nei composti organici azotati. |
 | 6 | Nitrito *(NO**<sub>2</sub>*<sup>–</sup> -*N)* | 0.3 mg/l N (valore indicativo) |
 | 7 | Composti organici alogenati adsorbibili *(AOX)* | 0.08 mg/l X<br>Se il valore non è rispettato, l’autorità valuta la sostanza, ne determina l’origine e stabilisce se del caso le misure necessarie secondo gli allegati 3.2 e 3.3. |
 | 8 | Sostanze organiche che già a basse concentrazioni sono suscettibili di inquinare le acque *(sostanze organiche in tracce)* | L’efficienza depurativa, riferita alle acque di scarico non trattate e misurata in base a determinate sostanze, deve essere dell’80 % per le acque di scarico di:– impianti con più di 80 000 abitanti allacciati;– impianti con più di 24 000 abitanti allacciati nel bacino imbrifero di laghi; il Cantone può autorizzare deroghe se il beneficio di una depurazione è esiguo per l’ambiente e per l’approvvigionamento di acqua potabile;– impianti con più di 8000 abitanti allacciati che immettono acque di scarico inquinate in un corso d’acqua con una quota di oltre il 10 % di acque di scarico che non sono state trattate per eliminare le sostanze organiche in tracce; il Cantone designa gli impianti, che devono adottare misure, nel quadro di una pianificazione nel bacino imbrifero;– altri impianti con più di 8000 abitanti allacciati se la depurazione è necessaria a causa di particolari condizioni idrogeologiche;–[^117] ... Il Dipartimento stabilisce in un’ordinanza le sostanze sulla base delle quali misurare l’efficienza depurativa e le modalità di calcolo. |
-| 9 | Richiesta di ossigeno biochimica *(**BOD**<sub>5</sub>**con inibizione della nitrific**a**zione)* | Per acque di scarico da impianti di meno di 10 000 AE, le cui concentrazioni di BOD<sub>5</sub> nelle acque di scarico hanno effetti pregiudizievoli sulla qualità di un corso d’acqua:– concentrazione in uscita: 20 mg/l O<sub>2</sub> ed – efficienza depurativa, riferita alle acque di scarico non trattate: 90 % Per acque di scarico da impianti di 10 000 AE e più, le cui concentrazioni di BOD<sub>5</sub> nelle acque di scarico hanno effetti pregiudizievoli sulla qualità di un corso d’acqua:– concentrazione in uscita: 15 mg/l O<sub>2</sub> ed – efficienza depurativa, riferita alle acque di scarico non trattate: 90 % |
+| 9 | Richiesta di ossigeno biochimica *(**BOD**<sub>5</sub>**con inibizione della nitrificazione)* | Per acque di scarico da impianti di meno di 10 000 AE, le cui concentrazioni di BOD<sub>5</sub> nelle acque di scarico hanno effetti pregiudizievoli sulla qualità di un corso d’acqua:– concentrazione in uscita: 20 mg/l O<sub>2</sub> ed – efficienza depurativa, riferita alle acque di scarico non trattate: 90 % Per acque di scarico da impianti di 10 000 AE e più, le cui concentrazioni di BOD<sub>5</sub> nelle acque di scarico hanno effetti pregiudizievoli sulla qualità di un corso d’acqua:– concentrazione in uscita: 15 mg/l O<sub>2</sub> ed – efficienza depurativa, riferita alle acque di scarico non trattate: 90 % |
 
 ## 3 Esigenze supplementari relative all’immissione di acque di scarico in acque sensibili
 
@@ -1486,7 +1486,7 @@ Allegato 3.2
 |---|---|---|---|
 | 1 | Valore pH | da 6.5 a 9.0 | da 6.5 a 9.0; sono ammesse deroghe se la miscelazione nella canalizzazione è<br>sufficiente. |
 | 2 | Temperatura | Al massimo 30°C. In estate l’autorità può autorizzare superamenti minimi e di breve durata. | Al massimo 60°C. Dopo la miscelazione, la temperatura dell’acqua nella canalizzazione non deve superare i 40°C. |
-| 3 | Trasparenza *(secondo<br>Snel**len)* | 30 cm | –– |
+| 3 | Trasparenza *(secondo**<br>Snel**len)* | 30 cm | –– |
 | 4 | Sostanze totali non<br>disciolte | 20 mg/l | –– |
 | 5 | Arsenico *(As)* | 0.1 mg/l As (totale) | 0.1 mg/l As (totale) |
 | 6 | Piombo*(Pb)* | 0.5 mg/l Pb (totale) | 0.5 mg/l Pb (totale) |
@@ -1770,7 +1770,7 @@ Le aree di protezione delle acque sotterranee devono essere delimitate in modo d
 
 Se la coltivazione del suolo nei settori di alimentazione Z<sub>u</sub> e Z<sub>o</sub> può inquinare le acque a causa del ruscellamento o del dilavamento di sostanze come i prodotti fitosanitari o i concimi, i Cantoni stabiliscono le misure necessarie alla protezione delle acque. Sono per esempio considerate tali:
 
-- a. l’introduzione di limitazioni d’impiego per prodotti fitosanitari e concimi secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ORRPChim[^119];
+- a. l’introduzione di limitazioni d’impiego per prodotti fitosanitari e concimi secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ordinanza del 18 maggio 2005[^119] sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim);
 - b. la limitazione delle superfici destinate alla produzione agricola e orticola;
 - c. la limitazione nella scelta delle colture, della loro rotazione e dei metodi di coltivazione;
 - d. la rinuncia a rivoltare i prati in autunno;
@@ -1804,11 +1804,11 @@ Se la coltivazione del suolo nei settori di alimentazione Z<sub>u</sub> e Z<sub>
 - b. interventi di costruzione che hanno effetti pregiudizievoli sull’idrodinamica dell’acqua sotterranea;
 - c. infiltrazione di acque di scarico, ad eccezione dell’infiltrazione di acque di scarico non inquinate (art. 3 cpv. 3) attraverso uno strato del suolo biologicamente attivo nonché di acque di scarico comunali inquinate provenienti da piccoli impianti di depurazione, nel rispetto delle esigenze di cui all’articolo 8 capoverso 2, se l’onere per l’evacuazione delle acque di scarico comunali provenienti dalla zona di protezione è sproporzionato e una minaccia allo sfruttamento dell’acqua potabile può essere esclusa;
 - d. riduzioni pregiudizievoli della funzione protettiva del rivestimento (suolo e strato di copertura);
-- e. condotte che sottostanno alla legge del 4 ottobre 1963[^123] sugli impianti di trasporto in condotta; fanno eccezione le condotte per il gas;
+- e. condotte che sottostanno alla legge del 4 ottobre 1963 sugli impianti di trasporto in condotta; fanno eccezione le condotte per il gas;
 - f. circuiti che sottraggono o restituiscono calore al sottosuolo;
 - g. contenitori e condotte interrati contenenti liquidi nocivi alle acque;
 - h. contenitori per il deposito per liquidi nocivi alle acque, aventi un volume utile di oltre 450 l per opera di protezione; sono esclusi i contenitori accessibili da ogni parte adibiti al deposito di olio da riscaldamento o diesel per l’approvvigionamento energetico di edifici o di aziende per una durata massima di due anni; il volume utile complessivo può corrispondere a un massimo di 30 m<sup>3</sup> per opera di protezione;
-- i. impianti d’esercizio contenenti liquidi nocivi alle acque, aventi un volume utile di oltre 2000 l; fanno eccezione gli impianti autorizzati nella zona S3 conformemente all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994[^124] sulla corrente debole o all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994[^125] sulla corrente forte.
+- i. impianti d’esercizio contenenti liquidi nocivi alle acque, aventi un volume utile di oltre 2000 l; fanno eccezione gli impianti autorizzati nella zona S3 conformemente all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994 sulla corrente debole o all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994 sulla corrente forte.
 
 <sup>2</sup> Per l’impiego di prodotti per la protezione del legno, prodotti fitosanitari e concimi si applicano gli allegati 2.4 numero 1, 2.5 e 2.6 ORRPChim.
 
@@ -1896,12 +1896,12 @@ Allegato 5
 
 Sono abrogati:
 
-- a. l’ordinanza generale del 19 giugno 1972[^126] sulla protezione delle acque;
-- b. l’ordinanza dell’8 dicembre 1975[^127] sull’immissione delle acque di rifiuto;
-- c. l’ordinanza del 22 ottobre 1981[^128] concernente le carte d’azzonamento per la protezione delle acque;
-- d. il regolamento del 9 agosto 1972[^129] per la Commissione federale della protezione delle acque.
+- a. l’ordinanza generale del 19 giugno 1972[^123] sulla protezione delle acque;
+- b. l’ordinanza dell’8 dicembre 1975[^124] sull’immissione delle acque di rifiuto;
+- c. l’ordinanza del 22 ottobre 1981[^125] concernente le carte d’azzonamento per la protezione delle acque;
+- d. il regolamento del 9 agosto 1972[^126] per la Commissione federale della protezione delle acque.
 
-## 2.–5. …[^130]
+## 2.–5. …[^127]
 
 [^1]: RS 814.20
 [^2]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
@@ -1913,7 +1913,7 @@ Sono abrogati:
 [^8]: Abrogata dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
 [^9]: RS 814.12
 [^10]: RS 814.012
-[^11]: RS 531.32
+[^11]: [RU 1991 2517; 2017 3179 n. I 2: RU 2020 3671 art. 15]. Vedi ora l’O del 19 ago. 2020 sulla garanzia dell’approvvigionamento di acqua potabile in situazioni di grave penuria (RS 531.32).
 [^12]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
 [^13]: Nuovo testo giusta l’all. n. 1 dell’O del 9 giu. 1986, in vigore dal 1° ott. 2006 (RU 2003 940).
 [^14]: Abrogato dall’all. n. 1 dell’O del 9 giu. 1986, con effetto dal 1° ott. 2006 (RU 2003 940).
@@ -1959,7 +1959,7 @@ Sono abrogati:
 [^54]: RS 910.91
 [^55]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
 [^56]: RS 910.13
-[^57]: Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^57]: Nuovo testo giusta il n. IV dell’O del 3 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
 [^58]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
 [^59]: Introdotto dal n. I dell’O del 4 nov. 2015 (RU 2015 4791). Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
 [^60]: RS 700.1
@@ -2025,11 +2025,8 @@ Sono abrogati:
 [^120]: RS 746.1
 [^121]: RS 734.1
 [^122]: RS 734.2
-[^123]: RS 746.1
-[^124]: RS 734.1
-[^125]: RS 734.2
-[^126]: [RU 1972 967, 1980 48, 1986 1254 n. II 2, 1991 370 all. n. 6, 1993 3022 n. I, II]
-[^127]: [RU 1975 2403, 1989 2048, 1993 3022 n. IV 5]
-[^128]: [RU 1981 1738]
-[^129]: [RU 1972 1708]
-[^130]: Le mod. possono essere consultate alla RU 1998 2863.
+[^123]: [RU 1972 967, 1980 48, 1986 1254 n. II 2, 1991 370 all. n. 6, 1993 3022 n. I, II]
+[^124]: [RU 1975 2403, 1989 2048, 1993 3022 n. IV 5]
+[^125]: [RU 1981 1738]
+[^126]: [RU 1972 1708]
+[^127]: Le mod. possono essere consultate alla RU 1998 2863.
