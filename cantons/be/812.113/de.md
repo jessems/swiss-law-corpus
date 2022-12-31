@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.113"
 title: "Direktionsverordnung über die Spitalversorgung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215371/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33706"
 format: "pdf"
 ---
@@ -15,11 +15,13 @@ format: "pdf"
 
 Direktionsverordnung
 über die Spitalversorgung (SpVDV)
-vom 23.11.2021 (Stand 01.01.2022)
+vom 23.11.2021 (Stand 01.01.2023)
 
 Der Direktor der Gesundheits-, Sozial- und Integrationsdirektion des Kantons
 Bern
-gestützt auf Artikel 27b Absatz 1, Artikel 32 Absatz 1, Artikel 33 Absatz 3, Artikel 34 Absatz 2, Artikel 35 Absatz 3 und Artikel 48 Absatz 1 der Spitalversorgungsverordnung vom 23. Oktober 2013 (SpVV)1),
+gestützt auf Artikel 27b Absatz 1, Artikel 31c Absatz 3, Artikel 31e Absatz 2, Artikel 32 Absatz 1, Artikel 33 Absatz 3, Artikel 34 Absatz 2, Artikel 35 Absatz 3
+und Artikel 48 Absatz 1 der Spitalversorgungsverordnung vom 23. Oktober
+2013 (SpVV)1), *
 beschliesst:
 Art. 1
 Gegenstand
@@ -27,16 +29,15 @@ Gegenstand
 Diese Direktionsverordnung regelt
 a
 b
-c
 
 die Höhe des genormten Betriebsaufwands im Rettungswesen,
 die Parameter zur Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen,
-die Art, den Umfang und den Zeitpunkt der Datenlieferung der Leistungserbringer.
-
+c * die Art, den Umfang und den Zeitpunkt der Datenlieferung der Leistungserbringer,
+d * die unterversorgten Fachrichtungen im Rahmen der ärztlichen Weiterbildung.
 Art. 2
 Genormter Betriebsaufwand im Rettungswesen
 1
-Der genormte Betriebsaufwand beträgt 1'707'617 Franken pro Jahr und Rettungsteam.
+Der genormte Betriebsaufwand beträgt 1'714'969 Franken pro Jahr und Rettungsteam. *
 2
 
 Allfällige Abgeltungen für Leistungen im Rahmen des kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG) 2) sind im Betrag nach Absatz 1 nicht enthalten.
@@ -45,9 +46,6 @@ Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen
 1
 Anhang 1 regelt, bei welchen nichtuniversitären Gesundheitsberufen sich die
 Leistungserbringer an der Aus- und Weiterbildung beteiligen.
-2
-
-Anhang 2 regelt die Standards für die einzelnen nichtuniversitären Gesundheitsberufe.
 
 1)
 
@@ -61,6 +59,9 @@ BSG 521.1
 
 2
 
+2
+
+Anhang 2 regelt die Standards für die einzelnen nichtuniversitären Gesundheitsberufe.
 3
 
 Anhang 3 regelt die Gewichtung der Aus- und Weiterbildungen in nichtuniversitären Gesundheitsberufen.
@@ -80,6 +81,28 @@ nach Anhang 6.
 
 Die Leistungserbringer übermitteln dem Gesundheitsamt die Daten nach den
 Ziffern 1 sowie 5 bis 9 des Anhangs 5 auf der elektronischen Plattform, die ihnen das Gesundheitsamt zur Verfügung stellt.
+Art. 4a *
+
+Unterversorgte Fachrichtungen im Rahmen der ärztlichen Weiterbildung
+1
+Als unterversorgte Fachrichtungen im Rahmen der Abgeltung von Weiterbildungsleistungen nach Artikel 31c SpVV gelten
+a
+b
+
+die Kinder- und Jugendmedizin,
+die Kinder- und Jugendpsychiatrie und -psychotherapie.
+2
+Als unterversorgte Fachrichtungen im Rahmen der Förderung von Weiterbildungsstellen nach Artikel 31e SpVV gelten
+a
+b
+c
+d
+
+die Allgemeine Innere Medizin,
+die Psychiatrie und Psychotherapie,
+die Kinder- und Jugendmedizin,
+die Kinder- und Jugendpsychiatrie und -psychotherapie.
+
 Art. 5
 Inkrafttreten
 1
@@ -96,18 +119,48 @@ Der Gesundheits-, Sozial- und Integrationsdirektor: Schnegg
 Änderungstabelle - nach Beschluss
 Beschluss
 23.11.2021
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1, c
+Art. 1 Abs. 1, d
+Art. 2 Abs. 1
+Art. 4a
+Anhang 5
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
 21-126
+22-116
+22-116
+22-116
+22-116
+22-116
+22-116
 
 812.113
 
@@ -116,18 +169,48 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1, c
+Art. 1 Abs. 1, d
+Art. 2 Abs. 1
+Art. 4a
+Anhang 5
 
 Beschluss
 23.11.2021
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
 21-126
+22-116
+22-116
+22-116
+22-116
+22-116
+22-116
 
 1
 
@@ -477,7 +560,7 @@ in CHF
 812.113-A5
 
 Anhang 5 zu Artikel 4 Absatz 1
-(Stand 01.01.2022)
+(Stand 01.01.2023)
 Die Erbringer von Spitalleistungen und die Geburtshäuser liefern dem Gesundheitsamt
 insbesondere folgende Daten:
 Leistungserbringer
@@ -496,6 +579,9 @@ jährlich, drei Mo- elektronisch über
 nate nach Ende SDEP1
 des Kalenderjahres
 
+Art. 84a Abs. 1
+Bst. f KVG2
+
 2 Erbringer von
 Geschäftsbericht bestejährlich, sechs
 Spitalleistungen hend aus
@@ -512,19 +598,18 @@ schäftsjahres
 
 elektronisch
 
-Art. 84a Abs. 1
-Bst. f KVG2
-
 Art. 127
 SpVG3
 
 3 Erbringer von
 Leistungsdaten gemäss
-vierteljährlich, ei- elektronisch
-Spitalleistungen Vorgabe des Gesundheits- nen Monat nach
+vierteljährlich,
+Spitalleistungen Vorgabe des Gesundheits- ein Monat nach
 und Geburtsamts
 Quartalsende
 häuser
+
+elektronisch
 
 Art. 127 SpVG
 
@@ -532,32 +617,34 @@ Art. 127 SpVG
 Sammelrechnungen geSpitalleistungen mäss Vorgabe des Geund Geburtssundheitsamts
 häuser
 
-Art. 127 SpVG
-
 jährlich, gemäss elektronisch
 Auftrag
 
+Art. 127 SpVG
+
 5 Erbringer von
-Medizinische Statistik der halbjährlich, drei elektronisch über
-Spitalleistungen Krankenhäuser nach Vor- Monate nach
-SDEP
-und Geburtsgaben der GSI
-Semesterende
+Medizinische Statistik der
+Spitalleistungen Krankenhäuser nach Vorund Geburtsgaben der GSI
 häuser
+
+jährlich, drei Mo- elektronisch über
+nate nach Ende SDEP
+des Kalenderjahres
 
 Art. 84a Abs. 1
 Bst. f KVG
 
 6 Erbringer von
-Medizinische Statistik der halbjährlich, drei elektronisch über
+Medizinische Statistik der
 ambulanten Spi- Krankenhäuser nach
-Monate nach
-SDEP
-talleistungen in Standort sowie Zusatzda- Semesterende
-der Psychiatrie tensatz für ambulante und
+talleistungen in Standort sowie Zusatzdader Psychiatrie tensatz für ambulante und
 ambulant-tagesklinische
 Fälle nach Vorgaben der
 GSI
+
+jährlich, drei Mo- elektronisch über
+nate nach Ende SDEP
+des Kalenderjahres
 
 Art. 127 SpVG
 
@@ -583,8 +670,8 @@ lage
 7 Erbringer von
 Kostenträgerrechnung mit jährlich, drei Mo- elektronisch über
 Spitalleistungen fallbezogenen und fallun- nate nach Ende SDEP
-und Geburtsabhängigen Kosten- und des Kalenderhäuser
-Erlösdaten nach Vorgaben jahres
+und Geburtsabhängigen Kosten- und des Kalenderjahhäuser
+Erlösdaten nach Vorgaben res
 der GSI
 
 Art. 127 SpVG
@@ -592,7 +679,7 @@ Art. 127 SpVG
 8 Erbringer von
 Kostenträgerrechnung mit jährlich, drei Mo- elektronisch über
 ambulanten Spi- fallbezogenen und fallun- nate nach Ende SDEP
-talleistungen in abhängigen Kosten- und des Kalenderder Psychiatrie Erlösdaten nach Vorgaben jahres
+talleistungen in abhängigen Kosten- und des Kalenderjahder Psychiatrie Erlösdaten nach Vorgaben res
 der GSI
 
 Art. 127 SpVG
@@ -608,13 +695,11 @@ nate nach Ende SDEP
 des Kalenderjahres
 
 10 Erbringer von
-Daten zur Qualitätssiche- gemäss Auftrag
+Daten zur Qualitätssiche- gemäss Auftrag elektronisch
 Spitalleistungen rung (Qualitätsindikatoren,
 und GeburtsAngaben zur Struktur-,
 häuser
 Prozess- und Ergebnisqualität)
-
-elektronisch
 
 Art. 127 SpVG
 
@@ -626,19 +711,17 @@ ITAR_K-Modell
 Kostenträgerrechnung
 nach Rekole®)
 
-jährlich, vier Mo- elektronisch
-nate nach Ende
-des Kalenderjahres
-
 Art. 15 VKL1,
 Art. 127 SpVG
 
 12 Listenspitäler
 und Listengeburtshäuser
 
-Daten zur Ausübung des vierteljährlich, ei- elektronisch
-Rückgriffrechts des Kan- nen Monat nach
+Daten zur Ausübung des vierteljährlich,
+Rückgriffrechts des Kan- ein Monat nach
 tons nach Artikel 79a KVG Quartalsende
+
+elektronisch
 
 Art. 127 SpVG
 und Art. 79a
@@ -676,10 +759,14 @@ häuser
 
 1
 
-jährlich am 1.
-Oktober
+jährlich, vier Mo- elektronisch
+nate nach Ende
+des Kalenderjahres
 
-Verordnung des Bundesrates vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (SR 832.104)
+jährlich am 31.
+März
+
+Verordnung des Bundesrates vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL; SR 832.104)
 
 3
 
