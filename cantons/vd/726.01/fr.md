@@ -3,523 +3,171 @@ jurisdiction: "VD"
 number: "726.01"
 title: "LOI sur les marchés publics"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/183721/fr"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/726.01?id=99589881-b4e9-44a9-b9a9-bf92dfc78f74"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21509"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.04.2018 (Actuelle)
-Document généré le : 22.02.2020
-
 LOI
-sur les marchés publics
-(LMP-VD)
 
-726.01
+sur les marchés publics (LMP-VD)
 
-du 24 juin 1996
+du 14 juin 2022
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
 
 décrète
 
-Titre I
-Art. 1
+# Chapitre I Champ d'application
 
-Dispositions générales
-But 1
+###### Art. 1 Objet
 
-1 La présente loi régit les marchés publics :
+<sup>1</sup> La présente loi régit la passation de marchés publics en application de l'Accord intercantonal du 15 novembre 2019 sur les marchés publics[^1] (ci-après : AIMP).
 
-a.
+<sup>2</sup> Les dispositions des accords internationaux auxquels la Confédération a adhéré et du droit fédéral demeurent réservées.
 
-du canton, des communes et des associations intercommunales;
+###### Art. 2 Entité non assujettie
 
-b.
+<sup>1</sup> La Banque Cantonale Vaudoise n'est pas soumise à la législation sur les marchés publics.
 
-des autres collectivités, notamment les caisses de pension, assumant des tâches cantonales ou
-communales dans la mesure où elles n'ont pas de caractère commercial ou industriel;
+# Chapitre II Dispositions particulières
 
-c.
+###### Art. 3 Procédure sur invitation (art. 20 AIMP)
 
-subventionnés à plus de 50 % du coût total par des fonds des entités définies sous lettres a et b.
+<sup>1</sup> Les règles régissant la procédure ouverte sont applicables par analogie à la procédure sur invitation, à l'exception des règles en matière de publication.
 
-2 Les dispositions du droit fédéral, des accords internationaux auxquels la Confédération a adhéré et
+###### Art. 4 Voies de droit et procédure (art. 52 et 58 AIMP)
 
-des accords intercantonaux conclus par le canton demeurent réservées.
+<sup>1</sup> Les décisions énoncées à l'article 53, alinéa 1 AIMP[^1] peuvent faire l'objet d'un recours auprès du Tribunal cantonal dans les procédures suivantes indépendamment de la valeur du marché :
 
-3 Elle vise à l'harmonisation des règles à l'intérieur du canton et à leur cohérence avec celles de la
+- a. procédure ouverte ;
+- b. procédure sélective ;
+- c. procédure sur invitation ;
+- d. procédure de gré à gré au sens de l'article 21, alinéa 2 AIMP[^1].
 
-Confédération, des accords internationaux et intercantonaux, en vue de créer un marché cantonal
-homogène pour les marchés publics.
+<sup>2</sup> En dérogation à l'article 94, alinéa 2 de la loi du 28 octobre 2008 sur la procédure administrative[^2] (LPA-VD; BLV 173.36), les décisions du magistrat instructeur relatives à l'effet suspensif et aux mesures provisionnelles ne peuvent pas faire l'objet d'un recours.
 
-Art. 2
+<sup>3</sup> Toute demande en dommages-intérêts au sens de l'article 58, alinéas 3 et 4 AIMP[^1] est soumise à la procédure de l'action de droit administratif, réglementée par les articles 106 et suivants LPA-VD[^2].
 
-…1
+###### Art. 5 Sous-traitants (art. 12 AIMP)
 
-Art. 3
+<sup>1</sup> Le soumissionnaire indique dans son offre :
 
-Objectifs 1
+- a. l'objet et la part des prestations qui seront sous-traitées ;
+- b. la raison sociale et le siège ou l'établissement des sous-traitants.
 
-1 La loi tend à:
+<sup>2</sup> Tout changement de sous-traitant intervenant en cours d'exécution du marché doit reposer sur de justes motifs. Le nouveau sous-traitant doit disposer des mêmes compétences et qualifications que le précédent sous-traitant proposé et répondre aux conditions de l'appel d'offres. Il doit être annoncé par écrit à l'adjudicateur pour contrôle et approbation avant de débuter l'exécution de ses prestations.
 
-1
+<sup>3</sup> Le recours à la sous sous-traitance est interdit.
 
-a.
+<sup>4</sup> A titre exceptionnel, l'adjudicateur peut autoriser le recours à la sous sous-traitance lorsqu'elle se justifie pour des raisons techniques, organisationnelles ou de compétences notamment. Dans ce cas, seul le recours à un deuxième niveau de sous-traitance est admis.
 
-assurer une concurrence efficace entre les soumissionnaires;
+<sup>5</sup> ​Le non-respect de l'une des exigences énoncées aux alinéas qui précèdent représente un motif d'exclusion du soumissionnaire ou de révocation de l'adjudication.
 
-b.
+###### Art. 6 Location de personnel (art. 12 AIMP)
 
-garantir l'égalité de traitement à tous les soumissionnaires et l'impartialité de l'adjudication;
+<sup>1</sup> Tout recours à la location de personnel par le soumissionnaire retenu ou ses sous-traitants doit être préalablement annoncé à l'adjudicateur pour contrôle et approbation.
 
-c.
+<sup>2</sup> En cas d'urgence, l'annonce, le contrôle et l'approbation peuvent exceptionnellement être différés. Dans ce cas, l'annonce doit s'effectuer dans les plus brefs délais après l'entrée en fonction du personnel mis à disposition.
 
-assurer la transparence des procédures de passation des marchés;
+###### Art. 7 Peines conventionnelles (art. 12 AIMP)
 
-d.
+<sup>1</sup> Pour assurer le respect des obligations du soumissionnaire et de ses sous-traitants au sens de l'article 12 AIMP[^1], l'adjudicateur inclut des peines conventionnelles dans le contrat qu'il conclut avec le soumissionnaire retenu.
 
-permettre une utilisation parcimonieuse des deniers publics;
+<sup>2</sup> L'adjudicateur peut exiger des garanties de la part du soumissionnaire retenu afin d'assurer le paiement des peines conventionnelles.
 
-Modifié par la loi du 10.02.2004 entrée en vigueur le 01.09.2004
+###### Art. 8 Respect des conditions de travail (art. 12 AIMP)
 
-1
+<sup>1</sup> Les conditions de travail fixées dans une convention collective de travail dont le champ d'application est étendu au canton de Vaud et dont les termes ne connaissent pas leur équivalent au siège ou à l'établissement en Suisse du soumissionnaire ou de ses sous-traitants leur sont applicables lorsqu'ils fournissent des prestations dans le canton de Vaud et que l'application de ces conditions de travail répond à un intérêt public prépondérant, tel que la protection contre le dumping social.
 
-e.
+<sup>2</sup> Les organes paritaires institués par les conventions collectives de travail contrôlent l'application des conditions de travail par le soumissionnaire et ses sous-traitants. Ils informent, d'office ou sur demande, l'adjudicateur de l'ouverture des procédures de contrôle, de leur résultat et des éventuelles mesures prises.
 
-...
+<sup>3</sup> Lorsque le marché s'y prête, l'adjudicateur peut exiger du soumissionnaire retenu et de ses sous-traitants la mise en place d'un système de contrôle du personnel occupé afin d'assurer, en particulier, le respect des conditions de travail applicables et le paiement des charges sociales durant l'exécution du marché.
 
-Art. 3a
+###### Art. 9 Développement durable
 
-Champs d'application - Délimitation 1
+<sup>1</sup> L'adjudicateur encourage la prise en considération du développement durable par les soumissionnaires dans ses marchés.
 
-1 Il y a lieu de faire une distinction entre les marchés publics soumis aux traités internationaux et les
+<sup>2</sup> Il peut prévoir, à cette fin, des critères correspondants ou des spécifications techniques se fondant sur des labels environnementaux ou sociaux, pour autant que ces critères et spécifications soient appropriés pour définir les caractéristiques des prestations faisant l'objet du marché et n'impliquent pas une restriction excessive de la concurrence.
 
-marchés publics non soumis aux traités internationaux.
+<sup>3</sup> Dans les marchés non soumis aux accords internationaux relatifs à la construction ou à la rénovation en bois d'un ouvrage, le Label Bois Suisse ou son équivalent peut notamment être exigé.
 
-2 Les dispositions des marchés publics soumis aux traités internationaux transposent les accords
+# Chapitre III Autorités compétentes
 
-internationaux dans le droit cantonal.
+###### Art. 10 Conseil d'Etat
 
-3 Les dispositions des marchés publics non soumis aux traités internationaux harmonisent les règles
+<sup>1</sup> Le Conseil d'Etat est compétent pour :
 
-cantonales.
+- a. conclure des accords avec des régions frontalières et des Etats voisins au sens de l'article 6, alinéa 4 AIMP[^1] ;
+- b. adresser à l'Autorité intercantonale pour les marchés publics (AiMp) les déclarations prévues à l'article 63, alinéas 1 et 2 AIMP[^1].
 
-Art. 4
+###### Art. 11 Autorité de surveillance (art. 45 et 62 AIMP)
 
-Types de marchés 1
+<sup>1</sup> Le département en charge des infrastructures (ci-après : le département) est l'autorité cantonale de surveillance.
 
-1 La loi régit les marchés suivants :
+<sup>2</sup> L'autorité cantonale de surveillance assume notamment les tâches suivantes :
 
-a.
+- a. elle veille au respect de l'AIMP et de la législation vaudoise sur les marchés publics par les adjudicateurs, les soumissionnaires et leurs sous-traitants ;
+- b. elle prononce les sanctions et édicte les instructions prévues par l'article 45 AIMP[^1].
 
-marchés de construction (réalisation de travaux de construction de bâtiments ou de génie civil);
+<sup>3</sup> L'autorité cantonale de surveillance agit d'office ou sur dénonciation. Elle peut notamment :
 
-b.
+- a. accéder aux données en lien avec toute procédure de marchés publics et requérir des adjudicateurs, des soumissionnaires et de leurs sous-traitants, toutes les informations nécessaires à l'accomplissement de ses tâches ;
+- b. procéder à des auditions ;
+- c. faire appel à des experts.
 
-marchés de fournitures (acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail
-ou leasing, de bail à loyer, de bail à ferme ou de location-vente);
+<sup>4</sup> Les adjudicateurs, les soumissionnaires et leurs sous-traitants sont tenus de collaborer avec l'autorité cantonale de surveillance. Le secret de fonction et les secrets d'affaires ne peuvent être opposés à l'autorité cantonale de surveillance.
 
-c.
+###### Art. 12 Travail au noir
 
-marchés de service.
+<sup>1</sup> Le département est l'autorité compétente pour prononcer l'exclusion des futurs marchés publics au sens de l'article 13 de la loi fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir[^3] (LTN; RS 822.41).
 
-Art. 5
+###### Art. 13 Listes de soumissionnaires (art. 28 AIMP)
 
-Seuils 1
+<sup>1</sup> Le département est l'autorité compétente au sens de l'article 28, alinéa 1 AIMP[^1]. Il décide de la création de listes de soumissionnaires qui ont l'aptitude requise pour obtenir des marchés publics.
 
-1 Les seuils des marchés publics sont mentionnés aux annexes 1a), 1b) et 2 de l'accord intercantonal
+<sup>2</sup> Il peut déléguer la gestion des listes de soumissionnaires aux associations professionnelles intéressées, avec la compétence de rendre des décisions en la matière.
 
-sur les marchés publics (AIMP) [A] .
+###### Art. 14 Centre de compétences sur les marchés publics
 
-2 La taxe sur la valeur ajoutée n'est pas prise en considération pour l'estimation de la valeur du marché.
-3 Si un adjudicateur adjuge plusieurs marchés de construction pour la réalisation d'un ouvrage, la
+<sup>1</sup> Le Centre de compétences sur les marchés publics du canton de Vaud (CCMP-VD) conseille et informe les adjudicateurs en matière de marchés publics. Dans ce cadre, il assume notamment les tâches suivantes :
 
-valeur totale des travaux de bâtiment et de génie civil est déterminante quant à la soumission aux
-traités internationaux.
-4 Les marchés de construction soumis aux traités internationaux qui n'atteignent pas séparément la
+- a. proposer des formations destinées au personnel des administrations publiques ;
+- b. édicter des recommandations à l'attention des adjudicateurs ;
+- c. répondre à des questions juridiques ponctuelles d'ordre général concernant l'application de la législation sur les marchés publics.
 
-valeur de deux millions de francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur
-totale de l'ouvrage, sont passés selon les dispositions applicables aux marchés publics non soumis
-aux traités internationaux (clause de minimis).
-5 Le Département des infrastructures publie chaque année une liste des seuils applicables aux
+<sup>2</sup> Le CCMP-VD est rattaché au Secrétariat général du département.
 
-différents types de marché.
+# Chapitre IV Dispositions finales
 
-[A] Voir Régime tarifaire GATT/OMC (RS 632.2)
+###### Art. 15 Dispositions d'exécution
 
-1
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions d'exécution de l'AIMP et de la présente loi. Elles concernent notamment :
 
-Modifié par la loi du 10.02.2004 entrée en vigueur le 01.09.2004
+- a. les types de procédures et les exigences applicables en matière de concours et de mandats d'étude parallèles (art. 22 AIMP) ;
+- b. la tenue et la gestion des listes de soumissionnaires, les modalités de la délégation de cette gestion aux associations professionnelles intéressées ainsi que les critères d'inscription (art. 28 AIMP) ;
+- c. la langue de la procédure, des publications, des communications des soumissionnaires et des documents d'appel d'offres (art. 35, let. m et 48 AIMP) ;
+- d. la réduction des délais pour les marchés non soumis aux accords internationaux (art. 47 AIMP) ;
+- e. la publication des adjudications de gré à gré au sens de l'article 21, alinéa 2 AIMP[^1] pour les marchés non soumis aux accords internationaux (art. 48, al. 1 AIMP) ;
+- f. la désignation d'un organe de publication supplémentaire (art. 48, al. 7 AIMP) ;
+- g. la collecte, la transmission et la publication de données sur les marchés publics à des fins statistiques (art. 50 AIMP) ;
+- h. la notification des décisions sujettes à recours (art. 51, al. 1 AIMP).
 
-2
+###### Art. 16 Disposition transitoire
 
-Titre II
-Art. 6
+<sup>1</sup> La présente loi s'applique aux procédures d'adjudication qui sont lancées après son entrée en vigueur.
 
-Procédure d'adjudication
-Principes généraux 1
+###### Art. 17 Abrogation
 
-1 Lors de la passation de marchés, les principes suivants doivent être respectés:
+<sup>1</sup> La loi du 24 juin 1996 sur les marchés publics est abrogée.
 
-a.
+###### Art. 18 Exécution
 
-non-discrimination et égalité de traitement de chaque soumissionnaire;
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-b.
-
-...
-
-c.
-
-renonciation à des rounds de négociation;
-
-d.
-
-respect des conditions de récusation des personnes concernées;
-
-e.
-
-respect des dispositions relatives à la protection des travailleurs et aux conditions de travail;
-
-f.
-
-égalité de traitement entre hommes et femmes;
-
-fbis.respect des principes du développement durable;
-fter. adjudication au soumissionnaire ayant présenté l'offre économiquement la plus avantageuse;
-g.
-
-traitement confidentiel des informations.
-
-h.
-
-transparence de la procédure.
-
-Art. 7
-
-Types de procédure 1, 6
-
-1 Sont applicables les procédures de mise en concurrence suivantes:
-
-a.
-
-la procédure ouverte : l'adjudicateur lance un appel d'offres public pour le marché prévu. Chaque
-soumissionnaire peut présenter une offre ;
-
-b.
-
-la procédure sélective : l'adjudicateur lance un appel d'offres public pour le marché prévu. Chaque
-candidat peut présenter une demande de participation. L'adjudicateur détermine, en fonction de
-critères d'aptitude, les candidats qui peuvent présenter une offre. Il peut limiter le nombre de
-candidats invités à présenter une offre si cela n'est pas compatible avec un fonctionnement
-efficace du mécanisme d'adjudication des marchés. Une concurrence réelle doit cependant être
-garantie ;
-
-bbis La procédure sur invitation : l'adjudicateur invite des soumissionnaires à présenter une offre dans
-.
-un délai donné, sans publication. L'adjudicateur doit demander au moins trois offres. Un
-soumissionnaire au moins doit être extérieur à la commune du lieu d'exécution ;
-c.
-
-1
-6
-
-la procédure de gré à gré : l'adjudicateur adjuge le marché directement à un soumissionnaire,
-sans procéder à un appel d'offres. Il peut demander des offres à des fins de comparaison et
-procéder à des négociations.
-
-Modifié par la loi du 10.02.2004 entrée en vigueur le 01.09.2004
-Modifié par la loi du 28.03.2017 entrée en vigueur le 01.07.2017
-
-3
-
-2…
-3 Pour les concours d'études ou les concours portant sur les études et la réalisation, le règlement peut
-
-se référer à des règles établies par des organisations professionnelles concernées.
-
-Art. 7a
-
-Choix de la procédure 1
-
-1 Les marchés soumis aux traités internationaux peuvent être passés selon les procédures ouverte ou
-
-sélective selon l'annexe 1 de l'AIMP [B] . Dans des cas particuliers déterminés par les traités euxmêmes, ils peuvent être passés selon la procédure de gré à gré, aux conditions définies dans un
-règlement du Conseil d'Etat [C] .
-
-2 Les marchés publics non soumis aux traités internationaux peuvent être passés selon les procédures
-
-ouverte, sélective, sur invitation ou de gré à gré selon les seuils définis dans l'annexe 2 de l'AIMP.
-
-3 Au surplus, les conditions de choix de la procédure sont fixées dans un règlement du Conseil d'Etat.
-
-[B] Accord intercantonal du 25.11.1994 sur les marchés publics (BLV 726.91)
-
-[C] Règlement du 07.07.2004 d'application de la loi du 24.06.1996 sur les marchés publics (
-
-BLV 726.01.1)
-
-Art. 8
-
-Dispositions d'exécution 1, 2
-
-1 Le Conseil d'Etat fixe par voie de règlement [D] les dispositions cantonales d'exécution, des accords
-
-intercantonaux et de la présente loi.
-2 Elles régleront notamment :
-
-a.
-
-la forme des publications obligatoires en matière de marchés publics ;
-
-b.
-
-le recours à des spécifications techniques non discriminatoires ;
-
-c.
-
-les délais minima pour la remise des offres ;
-
-d.
-
-la procédure d'examen des aptitudes des soumissionnaires ;
-
-e.
-
-les critères d'inscription sur des listes permanentes des soumissionnaires qualifiés ;
-
-f.
-
-les critères d'attribution propres à adjuger le marché à l'offre économiquement la plus avantageuse ;
-
-g.
-
-la forme et la motivation sommaire des décisions d'adjudication ;
-
-h.
-
-la possibilité d'interrompre, ou le cas échéant de répéter ou renouveler, la procédure de passation en
-cas de justes motifs uniquement ;
-
-i.
-
-l'archivage ;
-
-j.
-
-la surveillance et l'information des adjudicateurs soumis à la présente loi.
-[D] Voir art. 11 ss règlement du 07.07.2004 d'application de la loi du 24.06.1996 sur les marchés
-
-publics (BLV 726.01.1)
-1
-2
-
-Modifié par la loi du 10.02.2004 entrée en vigueur le 01.09.2004
-Modifié par la loi du 01.11.2005 entrée en vigueur le 01.07.2012
-
-4
-
-Art. 9
-
-Conclusion du contrat
-
-1 Le contrat ne peut être conclu avec l'adjudicataire qu'après l'écoulement du délai de recours et, en cas
-
-de recours, que si l'autorité juridictionnelle cantonale n'a pas accordé au recours un effet suspensif.
-
-2 Si une procédure de recours est en cours sans que l'effet suspensif ait été prononcé, l'adjudicateur
-
-informe immédiatement l'autorité juridictionnelle de la conclusion du contrat.
-
-Titre III
-Art. 10
-
-Protection juridique
-Droit et délai de recours 1, 3, 5
-
-1 Les décisions suivantes peuvent faire l'objet d'un recours dans les dix jours dès leur notification ou
-
-leur publication :
-a.
-
-l'appel d'offres ;
-
-b.
-
-la décision concernant le choix des participants à la procédure sélective ;
-
-c.
-
-l'exclusion de la procédure ;
-
-d.
-
-l'adjudication ou l'interruption d'une procédure d'adjudication ;
-
-e.
-
-la révocation ;
-
-f.
-
-les sanctions ;
-
-g.
-
-le refus ou la radiation de l'inscription sur une liste permanente de soumissionnaires qualifiés.
-
-2 Les féries judiciaires ne s'appliquent pas.
-3 La loi sur la procédure administrative [E] est applicable pour le surplus.
-
-[E] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 11
-
-… 1, 5
-
-Art. 12
-
-Effet suspensif 1, 7
-
-1 Le recours n'a pas d'effet suspensif.
-2 Toutefois, l'autorité de recours peut, d'office ou sur demande, accorder l'effet suspensif à un recours
-
-pour autant que celui-ci paraisse suffisamment fondé et qu'aucun intérêt public ou privé prépondérant
-ne s'y oppose.
-2bis La décision accordant l'effet suspensif devient caduque si l'autorité de recours n'a pas statué dans
-
-un délai de trois mois dès la clôture de l'instruction.
-
-1
-3
-5
-7
-
-Modifié par la loi du 10.02.2004 entrée en vigueur le 01.09.2004
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
-
-5
-
-2ter Si le marché porte sur un objet présentant un intérêt public majeur pour le canton ou résultant d'une
-
-obligation constitutionnelle ou légale, l'autorité de recours réexamine d'office la décision accordant
-l'effet suspensif à la clôture de l'instruction. Dans ce cadre, elle tient compte en particulier de l'intérêt
-public à la réalisation rapide de l'équipement concerné.
-3 Si l'effet suspensif est octroyé sur demande du recourant et s'il est de nature à causer un préjudice
-
-important, le recourant peut être astreint à fournir, dans un délai convenable, des sûretés pour les frais
-de procédure, une éventuelle indemnité de dépens, ainsi que pour la réparation du préjudice. A défaut
-de versement dans le délai fixé par le juge, la décision accordant l'effet suspensif devient caduque.
-3bis Lorsqu'il ordonne la fourniture de sûretés en garantie du préjudice, le Tribunal cantonal fixe un délai
-
-aux parties intimées pour ouvrir une action devant la juridiction civile. Si celle-ci n'est pas ouverte à
-l'échéance du délai, les sûretés sont libérées.
-
-4 Le recourant est tenu de réparer le préjudice causé par l'effet suspensif s'il a agi de manière téméraire
-
-ou par légèreté.
-
-Art. 12a
-
-Délai pour statuer
-
-1 L'autorité de recours statue dans les six mois dès le dépôt du recours lorsque le marché porte sur un
-
-objet présentant un intérêt public majeur pour l'adjudicateur.
-
-Art. 13
-
-Décision sur recours 8
-
-1 Si le contrat n'est pas encore conclu, l'autorité de recours peut, soit statuer au fond, soit renvoyer la
-
-cause au pouvoir adjudicateur dont elle annule la décision, au besoin avec des instructions
-impératives.
-
-2 Si le contrat est déjà conclu et que le recours soit jugé bien fondé, l'autorité de recours constate le
-
-caractère illicite de la décision.
-
-3 Lorsque le recours est dirigé contre l'adjudication, celle-ci n'est annulée que si les irrégularités
-
-constatées ont une incidence sur le résultat de la procédure.
-
-Titre IV
-Art. 14
-
-Surveillance
-Autorité cantonale et intercantonale de surveillance 1
-
-1 Les autorités déléguées dans l'accord intercantonal [B] assurent la surveillance de la bonne exécution
-
-de l'accord.
-
-2 Le Département des infrastructures est l'autorité cantonale de surveillance pour l'application de la
-
-présente loi.
-
-[B] Accord intercantonal du 25.11.1994 sur les marchés publics (BLV 726.91)
-
-8
-1
-
-Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
-Modifié par la loi du 10.02.2004 entrée en vigueur le 01.09.2004
-
-6
-
-Art. 14a
-
-Sanctions 1, 4
-
-1 Les violations, intentionnelles ou par négligence, des règles régissant les marchés publics par un
-
-soumissionnaire pendant la procédure d'adjudication ou l'exécution du contrat peuvent selon leur
-gravité être sanctionnées par l'adjudicateur par l'avertissement ou la révocation de l'adjudication.
-
-2 Le Département des infrastructures, sur dénonciation, peut prononcer une amende allant jusqu'à 10%
-
-du prix final de l'offre et/ou l'exclusion de tout nouveau marché pour une durée maximale de cinq ans
-et l'exclusion de la liste permanente des soumissionnaires qualifiés. Il est également l'autorité
-compétente pour prononcer l'exclusion des futurs marchés publics au sens de l'article 13 de la loi
-fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir (LTN) [F] .
-3 Les sanctions n'excluent pas d'autres poursuites judiciaires à l'encontre du soumissionnaire fautif.
-
-[F] Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
-
-noir (RS 822.41)
-
-Art. 15
-
-Titre V
-Art. 16
-
-…1
-
-Dispositions finales
-Disposition transitoire 1
-
-1 La présente loi s'applique à la passation de marchés qui sont mis en soumission après son entrée en
-
-vigueur.
-
-Art. 17
-
-Exécution
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-
-1
-4
-
-Modifié par la loi du 10.02.2004 entrée en vigueur le 01.09.2004
-Modifié par la loi du 01.07.2008 entrée en vigueur le 01.11.2008
-
-7
+[^1]: Accord intercantonal du 25.11.1994 sur les marchés publics (BLV 726.91)
+[^2]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^3]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir, RS 822.41
