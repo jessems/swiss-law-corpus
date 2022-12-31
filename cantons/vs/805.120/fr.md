@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "805.120"
-title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
+title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211852/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ fixant les coûts facturables et les
 contributions résiduelles des pouvoirs
 publics pour les structures de soins de jour
 ou de nuit
-du 01.12.2021 (état 01.01.2022)
+du 21.12.2022 (état 01.01.2023)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -37,7 +37,6 @@ Dispositions générales
 Le présent arrêté fixe pour les structures de soins de jour ou de nuit:
 
 a)
-
 b)
 
 les coûts facturables pour les prestations de soins au sens de l’article
@@ -55,7 +54,7 @@ longue durée.
 805.120
 Art. 2
 
-Coûts facturables 2022
+Coûts facturables 2023
 
 Pour les structures de soins de jour ou de nuit, les coûts facturables pour
 les prestations de soins s’élèvent, par jour, à:
@@ -63,16 +62,16 @@ les prestations de soins s’élèvent, par jour, à:
 
 a)
 b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+c) *
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
+j) *
+k) *
+l) *
 
 jusqu’à 20 minutes de soins requis:
 de 21 à 40 minutes de soins requis:
@@ -90,19 +89,19 @@ plus de 220 minutes de soins requis:
 Art. 3
 
 Fr. 16.00
-Fr. 30.00
-Fr. 49.00
-Fr. 67.50
-Fr. 87.50
-Fr. 103.50
-Fr. 123.00
-Fr. 142.00
-Fr. 162.50
-Fr. 182.00
-Fr. 200.00
-Fr. 232.00
+Fr. 31.00
+Fr. 49.50
+Fr. 68.50
+Fr. 90.00
+Fr. 106.50
+Fr. 126.50
+Fr. 146.00
+Fr. 167.50
+Fr. 187.50
+Fr. 205.50
+Fr. 239.00
 
-Contributions résiduelles 2022
+Contributions résiduelles 2023
 
 Pour les structures de soins de jour ou de nuit, les contributions résiduelles
 des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
@@ -110,16 +109,16 @@ des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 
 a)
 b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+c) *
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
+j) *
+k) *
+l) *
 
 2
 
@@ -137,17 +136,17 @@ de 201 à 220 minutes de soins requis:
 plus de 220 minutes de soins requis:
 
 Fr. 6.40
-Fr. 10.80
-Fr. 20.20
-Fr. 29.10
-Fr. 39.50
-Fr. 45.90
-Fr. 55.80
-Fr. 65.20
-Fr. 76.10
-Fr. 86.00
-Fr. 94.40
-Fr. 116.80
+Fr. 11.80
+Fr. 20.70
+Fr. 30.10
+Fr. 42.00
+Fr. 48.90
+Fr. 59.30
+Fr. 69.20
+Fr. 81.10
+Fr. 91.50
+Fr. 99.90
+Fr. 123.80
 
 805.120
 Art. 4
@@ -163,14 +162,13 @@ arrêté.
 805.120
 
 Tableau des modifications par date de décision
-Décision
-01.12.2021
-
-4
+Date
+d'adoption
+21.12.2022
 
 Entrée en
 vigueur
-01.01.2022
+01.01.2023
 
 Elément
 
@@ -180,25 +178,193 @@ Source publication
 
 Acte législatif
 
+RO/AGS 2022-109
+
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Art. 2 al. 1, c)
+Art. 2 al. 1, d)
+Art. 2 al. 1, e)
+Art. 2 al. 1, f)
+Art. 2 al. 1, g)
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
+Art. 2 al. 1, j)
+Art. 2 al. 1, k)
+Art. 2 al. 1, l)
+Art. 3 al. 1, c)
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
+Art. 3 al. 1, f)
+Art. 3 al. 1, g)
+Art. 3 al. 1, h)
+Art. 3 al. 1, i)
+Art. 3 al. 1, j)
+Art. 3 al. 1, k)
+Art. 3 al. 1, l)
+
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
-RO/AGS 2021-166
+4
+
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
 
 805.120
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
 
-01.12.2021
+Date
+d'adoption
+21.12.2022
 
 Entrée en
 vigueur
-01.01.2022
+01.01.2023
+
+Art. 2 al. 1, c)
+Art. 2 al. 1, d)
+Art. 2 al. 1, e)
+Art. 2 al. 1, f)
+Art. 2 al. 1, g)
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
+Art. 2 al. 1, j)
+Art. 2 al. 1, k)
+Art. 2 al. 1, l)
+Art. 3 al. 1, c)
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
+Art. 3 al. 1, f)
+Art. 3 al. 1, g)
+Art. 3 al. 1, h)
+Art. 3 al. 1, i)
+Art. 3 al. 1, j)
+Art. 3 al. 1, k)
+Art. 3 al. 1, l)
+
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Modification
 
@@ -206,7 +372,47 @@ Source publication
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
-RO/AGS 2021-166
+RO/AGS 2022-109
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
 
 5

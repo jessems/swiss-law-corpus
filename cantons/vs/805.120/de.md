@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "805.120"
-title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
+title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211852/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 805.120
 
 Beschluss
-betreffend die Festsetzung der fakturierbaren
+über die Festsetzung der fakturierbaren
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Tages- oder
 Nachtpflegestrukturen
-vom 01.12.2021 (Stand 01.01.2022)
+vom 21.12.2022 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -39,7 +39,6 @@ Der vorliegende Beschluss regelt für die Tages- oder Nachtpflegestrukturen:
 1
 
 a)
-
 b)
 
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
@@ -56,7 +55,7 @@ Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 805.120
 Art. 2
 
-Fakturierbare Kosten 2022
+Fakturierbare Kosten 2023
 
 Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren
 Kosten für die Pflegeleistungen pro Tag:
@@ -64,16 +63,16 @@ Kosten für die Pflegeleistungen pro Tag:
 
 a)
 b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+c) *
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
+j) *
+k) *
+l) *
 
 bei einem Pflegebedarf bis 20 Minuten:
 bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -91,19 +90,19 @@ bei einem Pflegebedarf von mehr als 220 Minuten:
 Art. 3
 
 Fr. 16.00
-Fr. 30.00
-Fr. 49.00
-Fr. 67.50
-Fr. 87.50
-Fr. 103.50
-Fr. 123.00
-Fr. 142.00
-Fr. 162.50
-Fr. 182.00
-Fr. 200.00
-Fr. 232.00
+Fr. 31.00
+Fr. 49.50
+Fr. 68.50
+Fr. 90.00
+Fr. 106.50
+Fr. 126.50
+Fr. 146.00
+Fr. 167.50
+Fr. 187.50
+Fr. 205.50
+Fr. 239.00
 
-Restbeitrag 2022
+Restbeitrag 2023
 
 Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge
 der öffentlichen Hand an den Pflegekosten pro Tag:
@@ -111,16 +110,16 @@ der öffentlichen Hand an den Pflegekosten pro Tag:
 
 a)
 b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+c) *
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
+j) *
+k) *
+l) *
 
 2
 
@@ -138,17 +137,17 @@ bei einem Pflegebedarf von 201 bis 220 Minuten:
 bei einem Pflegebedarf von mehr als 220 Minuten:
 
 Fr. 6.40
-Fr. 10.80
-Fr. 20.20
-Fr. 29.10
-Fr. 39.50
-Fr. 45.90
-Fr. 55.80
-Fr. 65.20
-Fr. 76.10
-Fr. 86.00
-Fr. 94.40
-Fr. 116.80
+Fr. 11.80
+Fr. 20.70
+Fr. 30.10
+Fr. 42.00
+Fr. 48.90
+Fr. 59.30
+Fr. 69.20
+Fr. 81.10
+Fr. 91.50
+Fr. 99.90
+Fr. 123.80
 
 805.120
 Art. 4
@@ -163,40 +162,249 @@ dieses Beschlusses beauftragt.
 
 805.120
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-01.12.2021
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdat
+um
+21.12.2022
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 4
 
 Inkrafttreten
-01.01.2022
 
 Element
-Erlass
 
 Änderung
-Erstfassung
 
 Quelle Publikation
-RO/AGS 2021-166
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Erlass
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
+Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
+Art. 2 Abs. 1, j)
+Art. 2 Abs. 1, k)
+Art. 2 Abs. 1, l)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, i)
+Art. 3 Abs. 1, j)
+Art. 3 Abs. 1, k)
+Art. 3 Abs. 1, l)
+
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+RO/AGS 2022-109
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
 
 805.120
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
+Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
+Art. 2 Abs. 1, j)
+Art. 2 Abs. 1, k)
+Art. 2 Abs. 1, l)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, i)
+Art. 3 Abs. 1, j)
+Art. 3 Abs. 1, k)
+Art. 3 Abs. 1, l)
 
-Beschluss
-01.12.2021
+Beschlussdat
+um
+21.12.2022
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Inkrafttreten
-01.01.2022
 
 Änderung
-Erstfassung
 
 Quelle Publikation
-RO/AGS 2021-166
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+RO/AGS 2022-109
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
+RO/AGS 2023-028
 
 5
