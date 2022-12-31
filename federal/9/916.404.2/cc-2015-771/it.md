@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Ordinanza del 28 ottobre 2015 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-771-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-771-20230101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti per il traffico di animali
 
 (OEm-BDTA)
 
-del 28 ottobre 2015 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 28 ottobre 2015 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -74,8 +74,8 @@ Allegato
 | 1.1.2 per animali delle specie ovina e caprina: |  |
 | 1.1.2.1 marca auricolare doppia senza microchip | –.75 |
 | 1.1.2.2 marca auricolare doppia con microchip | 1.75 |
-| 1.1.2.3 marca auricolare singola per la marchiatura a posteriori <br>senza microchip | –.25 |
-| 1.1.2.4 marca auricolare singola per la marchiatura a posteriori con microchip | 1.25 |
+| 1.1.2.3 ... |  |
+| 1.1.2.4 ... |  |
 | 1.1.2.5 marca auricolare doppia per animali di piccola taglia senza microchip | 2.10 |
 | 1.1.3 per animali della specie suina: |  |
 | 1.1.3.1 marca auricolare singola senza microchip | –.25 |

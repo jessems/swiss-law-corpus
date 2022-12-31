@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-771-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-771-20230101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative aux émoluments liés au trafic des animaux
 
 (OEmol-TA)
 
-du 28 octobre 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 28 octobre 2015 (Etat le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -74,8 +74,8 @@ Annexe
 | 1.1.2 pour les animaux des espèces ovine et caprine |  |
 | 1.1.2.1 double marque auriculaire sans puce électronique | –.75 |
 | 1.1.2.2 double marque auriculaire avec puce électronique | 1.75 |
-| 1.1.2.3 marque auriculaire simple pour identification complémentaire, sans puce électronique | –.25 |
-| 1.1.2.4 marque auriculaire simple pour identification complémentaire avec puce électronique | 1.25 |
+| 1.1.2.3 ... |  |
+| 1.1.2.4 ... |  |
 | 1.1.2.5 double marque auriculaire pour les races de petite taille, sans puce électronique | 2.10 |
 | 1.1.3 pour les animaux de l’espèce porcine |  |
 | [tab]1.1.3.1 marque auriculaire simple, sans puce électronique | –.25 |
