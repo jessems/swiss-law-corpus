@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211435/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches * (EG
 ZGB)
-vom 28.05.1911 (Stand 01.01.2022)
+vom 28.05.1911 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetzbuches1),
@@ -215,7 +215,7 @@ Veröffentlichung
 1 Im allgemeinen
 1
 Die durch das Bundeszivilrecht und die kantonalen Ausführungsbestimmungen vorgeschriebenen Veröffentlichungen und die amtlichen Mitteilungen der
-Behörden erfolgen in den amtlichen Anzeigern. *
+Behörden erfolgen in den amtlichen Publikationsorganen der Gemeinden. *
 
 2)
 
@@ -2639,8 +2639,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2652,8 +2652,8 @@ geändert
 eingefügt
 geändert
 Titel geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 eingefügt
 geändert
@@ -2900,8 +2900,8 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 
 BAG-Fundstelle
 95-64
@@ -3107,8 +3107,8 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 Titel geändert
 eingefügt
@@ -3372,8 +3372,8 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 eingefügt
 
@@ -3822,8 +3822,8 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3836,8 +3836,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4049,10 +4049,10 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
-geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -4437,8 +4437,10 @@ Inkrafttreten
 01.01.2022
 
 09.03.2021
+08.12.2021
 
 01.01.2022
+01.01.2023
 
 Element
 Art. 122 Abs. 4
@@ -4470,6 +4472,7 @@ Art. 109d Abs. 1
 Art. 109d Abs. 1,
 a
 Art. 109d Abs. 2
+Art. 13 Abs. 1
 
 Änderung
 geändert
@@ -4530,8 +4533,10 @@ geändert
 21-121
 
 geändert
+geändert
 
 21-121
+22-062
 
 49
 
@@ -4788,6 +4793,7 @@ Art. 11 Abs. 2
 Art. 12
 Art. 13 Abs. 1
 Art. 13 Abs. 1
+Art. 13 Abs. 1
 Art. 14
 Art. 14
 Art. 14 Abs. 1
@@ -4802,7 +4808,6 @@ Art. 17
 Art. 17
 Art. 17 Abs. 2
 Art. 17 Abs. 3
-Art. 17 Abs. 4
 Art. 17 Abs. 4
 Art. 17 Abs. 4
 
@@ -4836,6 +4841,7 @@ Beschluss
 08.02.1978
 14.03.1995
 24.03.2010
+08.12.2021
 01.02.2012
 08.03.2021
 08.02.1978
@@ -4852,7 +4858,6 @@ Beschluss
 02.09.2020
 10.04.2008
 11.06.2009
-02.09.2020
 
 Inkrafttreten
 01.01.2011
@@ -4883,6 +4888,7 @@ Inkrafttreten
 01.01.1979
 01.01.1997
 01.11.2010
+01.01.2023
 01.01.2013
 01.12.2021
 01.01.1979
@@ -4899,7 +4905,6 @@ Inkrafttreten
 01.11.2020
 01.01.2009
 01.01.2011
-01.11.2020
 
 Änderung
 aufgehoben
@@ -4930,6 +4935,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
@@ -4945,7 +4951,6 @@ Titel geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 
 BAG-Fundstelle
@@ -4977,6 +4982,7 @@ BAG-Fundstelle
 1978 d 47 | f 47
 95-64
 10-75
+22-062
 12-47
 21-094
 1978 d 47 | f 47
@@ -4993,10 +4999,10 @@ BAG-Fundstelle
 20-088
 08-109
 09-148 | 10-44
-20-088
 
 51
 Element
+Art. 17 Abs. 4
 Art. 18
 Art. 18
 Art. 18a
@@ -5041,10 +5047,10 @@ Art. 25
 Art. 26
 Art. 26
 Art. 26
-Art. 26
 
 211.1
 Beschluss
+02.09.2020
 26.11.1998
 26.11.1998
 28.11.2006
@@ -5089,9 +5095,9 @@ Beschluss
 03.12.1961
 22.11.1989
 22.11.1989
-14.03.1995
 
 Inkrafttreten
+01.11.2020
 01.01.2000
 01.01.2000
 01.07.2007
@@ -5136,20 +5142,20 @@ Inkrafttreten
 01.07.1962
 01.01.1991
 01.01.1991
-01.01.1997
 
 Änderung
 geändert
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
 geändert
 Titel geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -5157,16 +5163,16 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 aufgehoben
@@ -5182,10 +5188,10 @@ geändert
 aufgehoben
 geändert
 geändert
-Titel geändert
 Titel geändert
 
 BAG-Fundstelle
+20-088
 99-60
 99-60
 07-50
@@ -5230,10 +5236,10 @@ BAG-Fundstelle
 1961 d 293 | f 331
 1990 d 38 | f 40
 1990 d 38 | f 40
-95-64
 
 211.1
 Element
+Art. 26
 Art. 26
 Art. 26
 Art. 26 Abs. 1
@@ -5278,10 +5284,10 @@ Art. 26e Abs. 1
 Art. 26e Abs. 2
 Art. 26e Abs. 3
 Art. 26f
-Art. 26f
 
 52
 Beschluss
+14.03.1995
 01.02.2012
 03.12.2020
 01.02.2012
@@ -5326,9 +5332,9 @@ Beschluss
 01.02.2012
 01.02.2012
 19.02.2004
-11.06.2009
 
 Inkrafttreten
+01.01.1997
 01.01.2013
 01.01.2022
 01.01.2013
@@ -5373,29 +5379,29 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2005
-01.01.2011
 
 Änderung
 Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-Titel geändert
 Titel geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -5407,22 +5413,22 @@ Titel geändert
 aufgehoben
 geändert
 eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-Titel geändert
-Titel geändert
 geändert
 geändert
 geändert
 aufgehoben
 eingefügt
 geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
+95-64
 12-47
 21-066
 12-47
@@ -5467,10 +5473,10 @@ BAG-Fundstelle
 12-47
 12-47
 04-70
-09-148 | 10-44
 
 53
 Element
+Art. 26f
 Art. 26f
 Art. 27
 Art. 27
@@ -5515,10 +5521,10 @@ Art. 40a
 Art. 40a
 Art. 40b
 Art. 40b
-Art. 40b
 
 211.1
 Beschluss
+11.06.2009
 01.02.2012
 07.06.1970
 22.11.1989
@@ -5563,9 +5569,9 @@ Beschluss
 01.02.2012
 19.02.2004
 29.10.2008
-11.06.2009
 
 Inkrafttreten
+01.01.2011
 01.01.2013
 01.01.1971
 01.01.1991
@@ -5610,28 +5616,12 @@ Inkrafttreten
 01.01.2013
 01.01.2005
 01.01.2009
-01.01.2011
 
 Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -5640,6 +5630,18 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -5648,18 +5650,22 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-eingefügt
 geändert
+aufgehoben
 aufgehoben
 eingefügt
 geändert
+aufgehoben
+eingefügt
 geändert
 
 BAG-Fundstelle
+09-148 | 10-44
 12-47
 1970 d 207 | f 218
 1990 d 38 | f 40
@@ -5704,10 +5710,10 @@ BAG-Fundstelle
 12-47
 04-70
 08-123
-09-148 | 10-44
 
 211.1
 Element
+Art. 40b
 Art. 40b
 Art. 41
 Art. 41
@@ -5752,10 +5758,10 @@ Art. 59 Abs. 3
 Art. 61 Abs. 1
 Art. 61 Abs. 1
 Art. 61 Abs. 2
-Art. 62 Abs. 2
 
 54
 Beschluss
+11.06.2009
 01.02.2012
 22.11.1989
 14.03.1995
@@ -5800,9 +5806,9 @@ Beschluss
 21.05.2000
 22.11.2005
 21.05.2000
-22.11.2005
 
 Inkrafttreten
+01.01.2011
 01.01.2013
 01.01.1991
 01.01.1997
@@ -5847,9 +5853,9 @@ Inkrafttreten
 01.01.2001
 01.07.2006
 01.01.2001
-01.07.2006
 
 Änderung
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -5894,9 +5900,9 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+09-148 | 10-44
 12-47
 1990 d 38 | f 40
 95-64
@@ -5941,10 +5947,10 @@ BAG-Fundstelle
 00-124
 06-40
 00-124
-06-40
 
 55
 Element
+Art. 62 Abs. 2
 Art. 63 Abs. 1
 Art. 65 Abs. 2
 Art. 70
@@ -5989,10 +5995,10 @@ Art. 86
 Art. 87
 Art. 88
 Art. 89
-Art. 90
 
 211.1
 Beschluss
+22.11.2005
 28.03.2006
 21.05.2000
 24.03.1994
@@ -6037,9 +6043,9 @@ Beschluss
 26.05.1963
 26.05.1963
 26.05.1963
-26.05.1963
 
 Inkrafttreten
+01.07.2006
 01.01.2010
 01.01.2001
 01.01.1995
@@ -6084,12 +6090,12 @@ Inkrafttreten
 01.10.1963
 01.10.1963
 01.10.1963
-01.10.1963
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -6125,7 +6131,6 @@ geändert
 Titel geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6134,6 +6139,7 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+06-40
 08-134 | 09-90
 00-124
 94-89
@@ -6178,10 +6184,10 @@ BAG-Fundstelle
 1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
-1963 d 73 | f 81
 
 211.1
 Element
+Art. 90
 Art. 91
 Art. 92
 Art. 93
@@ -6226,10 +6232,10 @@ Art. 110 Abs. 1
 Art. 111
 Art. 111
 Art. 112
-Art. 113
 
 56
 Beschluss
+26.05.1963
 26.05.1963
 26.05.1963
 26.05.1963
@@ -6270,6 +6276,7 @@ Inkrafttreten
 01.10.1963
 01.10.1963
 01.10.1963
+01.10.1963
 01.01.2010
 01.01.1996
 01.11.2020
@@ -6300,6 +6307,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -6320,6 +6328,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
@@ -6388,7 +6397,6 @@ geändert
 28.03.2006
 16.06.2011
 14.03.1995
-21.06.1995
 
 01.01.2022
 01.01.2012
@@ -6397,7 +6405,6 @@ geändert
 01.01.2010
 01.01.2012
 01.01.1997
-01.01.1996
 
 geändert
 eingefügt
@@ -6406,7 +6413,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-Titel geändert
 
 21-121
 11-116
@@ -6415,10 +6421,10 @@ Titel geändert
 08-134 | 09-90
 11-116
 95-64
-95-109
 
 57
 Element
+Art. 113
 Art. 113
 Art. 113 Abs. 1
 Art. 113 Abs. 2
@@ -6463,10 +6469,10 @@ Art. 124 Abs. 1
 Art. 124 Abs. 1
 Art. 124 Abs. 1
 Art. 124 Abs. 2
-Art. 124 Abs. 2
 
 211.1
 Beschluss
+21.06.1995
 21.06.1995
 16.06.2011
 16.06.2011
@@ -6511,9 +6517,9 @@ Beschluss
 11.06.2009
 02.09.2020
 14.03.1995
-10.04.2008
 
 Inkrafttreten
+01.01.1996
 01.01.1996
 01.01.2012
 01.01.2012
@@ -6558,9 +6564,9 @@ Inkrafttreten
 01.01.2010
 01.11.2020
 01.01.1997
-01.01.2009
 
 Änderung
+Titel geändert
 geändert
 geändert
 geändert
@@ -6605,9 +6611,9 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 
 BAG-Fundstelle
+95-109
 95-109
 11-116
 11-116
@@ -6652,10 +6658,10 @@ BAG-Fundstelle
 09-148 | 10-5
 20-088
 95-64
-08-109
 
 211.1
 Element
+Art. 124 Abs. 2
 Art. 124 Abs. 2
 Art. 124 Abs. 2
 Art. 124 Abs. 3
@@ -6700,10 +6706,10 @@ Art. 137
 Art. 137
 Art. 137
 Art. 137a
-Art. 137b
 
 58
 Beschluss
+10.04.2008
 11.06.2009
 02.09.2020
 07.06.1970
@@ -6748,9 +6754,9 @@ Beschluss
 06.09.1972
 22.11.1989
 05.09.2017
-05.09.2017
 
 Inkrafttreten
+01.01.2009
 01.01.2010
 01.11.2020
 01.01.1971
@@ -6795,9 +6801,9 @@ Inkrafttreten
 01.01.1973
 01.01.1991
 01.01.2019
-01.01.2019
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -6841,10 +6847,10 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 eingefügt
 
 BAG-Fundstelle
+08-109
 09-148 | 10-5
 20-088
 1970 d 207 | f 218
@@ -6889,10 +6895,10 @@ BAG-Fundstelle
 1972 d 300 | f 301
 1990 d 38 | f 40
 18-015
-18-015
 
 59
 Element
+Art. 137b
 Art. 137c
 Art. 137d
 Art. 137e
@@ -6937,10 +6943,10 @@ Art. 140
 Art. 140a
 Art. 140a Abs. 1
 Art. 141
-Art. 142
 
 211.1
 Beschluss
+05.09.2017
 05.09.2017
 05.09.2017
 05.09.2017
@@ -6985,9 +6991,9 @@ Beschluss
 22.11.1989
 08.03.2021
 22.11.1989
-22.11.1989
 
 Inkrafttreten
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -7032,7 +7038,6 @@ Inkrafttreten
 01.01.1991
 01.12.2021
 01.01.1991
-01.01.1991
 
 Änderung
 eingefügt
@@ -7040,6 +7045,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -7078,10 +7084,10 @@ geändert
 aufgehoben
 eingefügt
 geändert
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+18-015
 18-015
 18-015
 18-015
@@ -7126,10 +7132,10 @@ BAG-Fundstelle
 1990 d 38 | f 40
 21-094
 1990 d 38 | f 40
-1990 d 38 | f 40
 
 211.1
 Element
+Art. 142
 Art. 143
 Art. 144
 Art. 145
@@ -7176,6 +7182,7 @@ Beschluss
 22.11.1989
 22.11.1989
 22.11.1989
+22.11.1989
 14.03.1995
 11.06.2009
 14.03.1995
@@ -7193,6 +7200,7 @@ Beschluss
 21.06.1978
 
 Inkrafttreten
+01.01.1991
 01.01.1991
 01.01.1991
 01.01.1991
@@ -7226,6 +7234,7 @@ Inkrafttreten
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -7255,6 +7264,7 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
