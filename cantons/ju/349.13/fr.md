@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.13"
 title: "Arrêté approuvant le règlement du 30 mars 2017 sur l’exécution des peines privatives de liberté sous surveillance électronique"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/51273/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9724"
 format: "pdf"
 ---
@@ -81,6 +81,52 @@ La chancelière : Gladys Winkler Docourt
 
 349.13
 
+Arrêté
+approuvant la modification du règlement du 30 mars 2017
+sur l’exécution des peines privatives de liberté sous
+surveillance électronique
+du 10 janvier 2023
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat du 10 avril 2006 sur l’exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins,
+vu l'article 45 de la loi du 2 octobre 2013 sur l’exécution des peines et
+mesures2),
+arrête :
+
+Article premier 1 La modification du 3 novembre 2022 du règlement du 30
+mars 2017 sur l’exécution des peines privatives de liberté sous surveillance
+électronique, adoptée par la Conférence latine des autorités cantonales
+compétentes en matière d’exécution des peines et des mesures, est
+approuvée.
+2 L'article 5, lettres d et e, du règlement est modifié comme il suit :
+
+…8)
+3 L'article 12, alinéa 1, du règlement est modifié comme il suit :
+
+…8)
+
+3
+
+349.13
+
+Art. 2 Le présent arrêté prend effet le 1er janvier 2023.
+Delémont, le 10 janvier 2023
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Jacques Gerber
+Le chancelier : Jean-Baptiste Maître
+
+4
+
+349.13
+
 Annexe
 Règlement sur l’exécution des peines privatives de liberté
 sous surveillance électronique
@@ -120,7 +166,7 @@ Art. 2 1 La surveillance électronique est admissible à condition que la peine
 prononcée ou la durée totale des peines exécutables simultanément soit
 comprise entre 20 jours au minimum et 12 mois au maximum.
 
-3
+5
 
 349.13
 
@@ -172,7 +218,7 @@ préalable, pendant la durée de la surveillance électronique;
 i) le logement fixe est équipé d’un réseau de téléphonie fixe ou mobile pour
 la transmission électronique des données;
 
-4
+6
 
 349.13
 j) le consentement des personnes adultes vivant sous le même toit et leur
@@ -193,14 +239,18 @@ l’autorité
 
 Procédure
 
-Art. 5 L’autorité d’exécution :
+Art. 510) L’autorité d’exécution :
 a) informe la personne condamnée des modalités de cette forme
 d’exécution, en particulier des contrôles prévus à l'article 10 du présent
 règlement;
 b) impartit à la personne condamnée un délai pour le dépôt d’une demande
 relative à cette forme particulière d’exécution;
 c) examine la demande de la personne condamnée et les pièces jointes;
-d) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de
+d) contacte, si nécessaire, toutes les autorités compétentes, notamment en
+matière de droit des étrangers, en vue de s'assurer de la compatibilité de
+cette forme d'exécution avec la situation personnelle de la personne
+condamnée;
+e) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de
 l’exécution, ainsi que les conditions auxquelles elle est soumise, et le
 type de surveillance électronique.
 
@@ -218,13 +268,13 @@ Travailleur indépendant :
 un document attestant de l’activité indépendante (p. ex. décompte AVS,
 attestation d’assurance sociale) avec indication du lieu de travail et des
 heures de travail;
+
+7
+
+349.13
 Personne en formation :
 une attestation de formation avec indication du lieu de formation et des
 heures de cours;
-
-5
-
-349.13
 Personne de nationalité étrangère :
 la personne condamnée de nationalité étrangère remet en plus une
 attestation de son droit de séjour en Suisse, ainsi qu’une attestation de
@@ -268,8 +318,7 @@ a) travail, occupation, formation et loisirs (y inclus activités sportives et
 autres);
 b) achats, visites médicales, démarches administratives;
 c) participation à des thérapies individuelles ou de groupe.
-
-6
+8
 
 349.13
 
@@ -294,9 +343,9 @@ Contrôles
 
 Art. 10 1 Durant l'exécution, l'autorité veille à ce que la personne
 condamnée exécute effectivement son activité.
-2 A
+2
 
-ce titre, elle prend toutes les mesures qui lui apparaissent utiles. En
+A ce titre, elle prend toutes les mesures qui lui apparaissent utiles. En
 particulier, elle peut, en tout temps et selon la technique utilisée :
 a) informer l'organisme employant le condamné ou dispensant la formation
 de ce que ce dernier exécute une peine sous le régime de la surveillance
@@ -332,7 +381,7 @@ dès le 7e mois
 
 sur décision de l'autorité, jusqu'à un maximum de 24 heures entre les 3 e et
 6e mois, et de 36 heures, dès le 7e mois. Le solde d'heures reste acquis.
-7
+9
 
 349.13
 
@@ -348,7 +397,7 @@ octroi
 de
 
 Art. 12 1 Si la personne condamnée ne remplit plus les conditions fixées
-aux articles 2 et 3, il est mis fin à la surveillance électronique.
+aux articles 2, 3 et 4, il est mis fin à la surveillance électronique.11)
 2 Si la personne condamnée perd son travail, sa formation ou son activité,
 
 entièrement ou en partie, sans faute de sa part, l’autorité compétente peut
@@ -393,7 +442,7 @@ en régime ordinaire ou, s’il en remplit les conditions, en semi-détention.
 
 préalable.
 
-8
+10
 
 349.13
 
@@ -441,7 +490,7 @@ sa situation difficile, notamment si l’obligation de participer aux frais
 l’empêche d’honorer ses devoirs d’entretien et de soutien.
 5
 
-9
+11
 
 349.13
 
@@ -498,7 +547,7 @@ régime de la surveillance électronique lorsqu’elle a donné satisfaction
 pendant au moins 6 mois en régime ouvert et si elle a réussi plusieurs
 congés.
 
-10
+12
 
 349.13
 2
@@ -549,7 +598,7 @@ Renvoi
 Art. 29 Pour le surplus, la protection des données est réglée par le droit
 cantonal.
 
-11
+13
 
 349.13
 
@@ -564,35 +613,31 @@ peines privatives de liberté sous surveillance électronique.
 qui ont été prononcées avant son entrée en vigueur, mais dont l'exécution
 n'a pas encore débuté.
 4 Le titre 2 du présent règlement est régi par l'article 388, alinéa 3, CP3).
-5 Il est publié sur le site internet de la Conférence et par chaque canton
+5 Il est publié
 
+sur le site internet de la Conférence et par chaque canton
 selon la procédure qui lui est propre.
 Suivent les signatures
 
 1)
-2)
-3)
-4)
-5)
-
-6)
-7)
-
-8)
-9)
 
 RSJU 349.1
 RSJU 341.1
-RS 311.0
-RS 311.01
-Le principe brut signifie que l’examen des conditions temporelles se fonde sur la durée
+3) RS 311.0
+4) RS 311.01
+5) Le principe brut signifie que l’examen des conditions temporelles se fonde sur la durée
 de la peine prononcée, sans imputation de la détention déjà effectuée. Le principe net
 signifie que l’examen des conditions temporelles se fonde sur la durée de la peine
 prononcée, avec imputation de la détention déjà effectuée.
-La notion de travail est définie à l’article 4, lettre f, du présent règlement.
-Par temps libre au sens de l’article 79b, alinéa 3, CP, on entend le temps dont la
+6) La notion de travail est définie à l’article 4, lettre f, du présent règlement.
+7) Par temps libre au sens de l’article 79b, alinéa 3, CP, on entend le temps dont la
 personne condamnée peut disposer librement hors du logement.
-Texte inséré dans le règlement en annexe
-Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
+8) Texte inséré dans le règlement en annexe
+9) Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
+10) Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 10 janvier 2023, en vigueur
+depuis le 1er janvier 2023
+11) Nouvelle teneur selon l'article premier, alinéa 3, de l'arrêté du 10 janvier 2023, en vigueur
+depuis le 1er janvier 2023
+2)
 
-12
+14
