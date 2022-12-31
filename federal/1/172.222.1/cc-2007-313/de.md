@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "172.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
-title: "Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (PUBLICA-Gesetz)"
+title: "Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (Publica-Gesetz)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2007-313-20120101-de-xml-6.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-313-20230101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die Pensionskasse des Bundes
 
 (PUBLICA-Gesetz)
 
-vom 20. Dezember 2006 (Stand am 1. Januar 2012)
+vom 20. Dezember 2006 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -281,9 +281,15 @@ Zur Finanzierung der betrieblich notwendigen Erstaufwendungen für die Errichtun
 
 <sup>2</sup> Die Auflösung eines Vorsorgewerks eines geschlossenen Rentnerbestandes richtet sich nach den Grundsätzen der Gesamtliquidation. Ein allfälliger Vermögensüberschuss wird auf die verbleibenden Vorsorgewerke der geschlossenen Rentnerbestände anteilsmässig zu ihren Deckungskapitalien verteilt*.*
 
-<sup>3</sup> Hat das letzte Vorsorgewerk der geschlossenen Rentnerbestände keine Rentnerinnen und Rentner mehr und verbleiben nach seiner Auflösung freie Mittel, so werden diese dem Vorsorgewerk Bund zugewiesen.
+<sup>3</sup> Hat das letzte Vorsorgewerk der geschlossenen Rentnerbestände keine Rentnerinnen und Rentner mehr und verbleiben nach seiner Auflösung freie Mittel, so werden diese dem Vorsorgewerk Bund zugewiesen. Hat der Bund zuvor Sanierungsbeiträge nach Artikel 24*a* geleistet, so fliessen die verbleibenden Mittel zurück in den Bundeshaushalt.[^18]
 
 <sup>4</sup> Der Bundesrat kann die geschlossenen Rentnerbestände vorzeitig auflösen lassen und die verbleibenden Rentnerinnen und Rentner zusammen mit dem vorhandenen Vorsorgevermögen in sein Vorsorgewerk überführen. Die ehemaligen Arbeitgeber bleiben auch in diesem Fall zur Finanzierung einer allfälligen ausserordentlichen Teuerungsanpassung zuständig.
+
+###### Art. 24a[^19] Sanierung der Vorsorgewerke der geschlossenen Rentnerbestände
+
+<sup>1</sup> Ergibt die versicherungstechnische Überprüfung eines Vorsorgewerks mit einem geschlossenen Rentnerbestand (geschlossenes Vorsorgewerk) eine Unterdeckung im Sinne des BVG[^20] von 5 oder mehr Prozent, so richtet der Bund dem Vorsorgewerk Sanierungsbeiträge aus, bis die Unterdeckung beseitigt ist.
+
+<sup>2</sup> Die Sanierungsbeiträge werden nach Vorliegen der Jahresabschlüsse der einzelnen geschlossenen Vorsorgewerke mit dem darauffolgenden Voranschlag des Bundes beantragt.
 
 ###### Art. 25 Garantie der Altersrenten für die Übergangsgeneration
 
@@ -295,13 +301,13 @@ Alle aktiven Versicherten, die im Zeitpunkt des Inkrafttretens dieses Gesetzes d
 
 <sup>2</sup> Das nach Absatz 1 bestellte paritätische Organ trifft die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
 
-<sup>3</sup> Die bisherige Kassenkommission nach PKB-Gesetz vom 23. Juni 2000[^18] trifft vor dem Inkrafttreten dieses Gesetzes die notwendigen Entscheide. Die Kassenkommission nach diesem Gesetz ist innert eines Jahres nach Inkrafttreten dieses Gesetzes zu bestellen. Bis sie bestellt ist, nimmt die bisherige Kassenkommission die Aufgaben nach Artikel 11 dieses Gesetzes wahr.
+<sup>3</sup> Die bisherige Kassenkommission nach PKB-Gesetz vom 23. Juni 2000[^21] trifft vor dem Inkrafttreten dieses Gesetzes die notwendigen Entscheide. Die Kassenkommission nach diesem Gesetz ist innert eines Jahres nach Inkrafttreten dieses Gesetzes zu bestellen. Bis sie bestellt ist, nimmt die bisherige Kassenkommission die Aufgaben nach Artikel 11 dieses Gesetzes wahr.
 
 # 6. Abschnitt: Schlussbestimmungen
 
 ###### Art. 27 Aufhebung des PKB-Gesetzes
 
-Das PKB-Gesetz vom 23. Juni 2000[^19] wird aufgehoben.
+Das PKB-Gesetz vom 23. Juni 2000[^22] wird aufgehoben.
 
 ###### Art. 28 Änderung bisherigen Rechts
 
@@ -313,7 +319,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2008[^20] <br>Artikel 26 sowie Anhang (Art. 32*e* Abs. 3 und 41*a* Abs. 1 BPG): 1. Mai 2007[^21]
+Datum des Inkrafttretens: 1. Juli 2008[^23] <br>Artikel 26 sowie Anhang (Art. 32*e* Abs. 3 und 41*a* Abs. 1 BPG): 1. Mai 2007[^24]
 
 Anhang
 
@@ -321,7 +327,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-…[^22]
+…[^25]
 
 [^1]: SR 101
 [^2]: BBl 2005 5829
@@ -329,7 +335,7 @@ Anhang
 [^4]: SR 831.42
 [^5]: SR 172.220.1
 [^6]: SR 830.1
-[^7]: SR 831.40
+[^7]: SR 831.40. Dieser Art. ist heute aufgehoben. Siehe seit dem 1. Jan. 2012: Art. 52a Abs. 1 BVG.
 [^8]: SR 172.220.1
 [^9]: Fassung gemäss Ziff. I 2 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5583; BBl 2010 7059).
 [^10]: SR 172.220.1
@@ -337,11 +343,14 @@ Anhang
 [^12]: Fassung gemäss Ziff. I 2 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5583; BBl 2010 7059).
 [^13]: SR 831.42
 [^14]: [AS 1995 533]
-[^15]: [AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+[^15]: [AS 1995 533, 3705; 1999 2451. AS 2004 301 Art. 1]
 [^16]: SR 172.222.034.1
 [^17]: SR 172.220.1
-[^18]: [AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
-[^19]: [AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
-[^20]: V vom 7. Dez. 2007 (AS 2008 577)
-[^21]: BRB vom 2. Mai 2007
-[^22]: Die Änderung kann unter AS 2007 2239 konsultiert werden.
+[^18]: Zweiter Satz eingefügt durch Ziff. I des BG vom 18. März 2022 (Sanierung der Vorsorgewerke der geschlossenen Rentnerbestände), in Kraft seit 1. Jan. 2023 (AS 2022 524; BBl 2021 1582).
+[^19]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Sanierung der Vorsorgewerke der geschlossenen Rentnerbestände), in Kraft seit 1. Jan. 2023 (AS 2022 524; BBl 2021 1582).
+[^20]: SR 831.40
+[^21]: [AS 2001 707; 2004 5265; 2006 2197 Anhang Ziff. 13; 2007 2821]
+[^22]: [AS 2001 707; 2004 5265; 2006 2197 Anhang Ziff. 13; 2007 2821]
+[^23]: V vom 7. Dez. 2007 (AS 2008 577)
+[^24]: BRB vom 2. Mai 2007
+[^25]: Die Änderung kann unter AS 2007 2239 konsultiert werden.

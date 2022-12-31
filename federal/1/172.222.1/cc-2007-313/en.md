@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "172.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
-title: "Federal Act of 20 December 2006 on the Federal Pension Fund (PUBLICA Act)"
+title: "Federal Act of 20 December 2006 on the Federal Pension Fund (Publica Act)"
 lang: "en"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20120101/en/xml/fedlex-data-admin-ch-eli-cc-2007-313-20120101-en-xml-6.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2007-313-20230101-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act<br>on the Federal Pension Fund
 
 (PUBLICA Act)
 
-of 20 December 2006 (Status as of 1 January 2012)
+of 20 December 2006 (Status as of 1 January 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -283,9 +283,15 @@ The Confederation pays PUBLICA a lump sum of 10 million Swiss francs to finance 
 
 <sup>2</sup> The dissolution of an employee pension fund of a closed portfolio of pensioners is governed by the same principles applying to total liquidation. Any surplus of assets is distributed among the remaining employee pension funds *pro rata* to their policy reserves*.*
 
-<sup>3</sup> If the last remaining employee pension fund of closed portfolios of pensioners no longer has any pensioners, and funds remain available after its dissolution, these are allocated to the Confederation’s employee pension fund.
+<sup>3</sup> If the last remaining employee pension fund of closed portfolios of pensioners no longer has any pensioners, and funds remain available after its dissolution, these are allocated to the Confederation’s employee pension fund. If the Confederation has already paid restructuring contributions in accordance with Article 24*a*, the remaining funds shall be reallocated to the federal budget.[^18]
 
 <sup>4</sup> The Federal Council may have the closed portfolios of pensions dissolved prematurely and transfer the remaining pensioners and their pension assets available to its own employee pension fund. Even in this case, the former employers remain responsible for financing any extraordinary cost-of-living adjustments.
+
+###### Art. 24a[^19] Restructuring of the employee pension funds of closed portfolios of pensioners
+
+<sup>1</sup> If the actuarial review of an employee pension fund of a closed portfolio of pensioners (closed employee pension fund) discloses a shortfall as defined in the OPA[^20] of 5 or more per cent, the Confederation shall pay restructuring contributions into the employee pension fund sufficient to eliminate the shortfall.
+
+<sup>2</sup> The restructuring contributions shall be requested as part of the subsequent federal budget process following presentation of the annual financial statements for the individual closed employee pension funds.
 
 ###### Art. 25 Guarantee of retirement benefits for the transition generation
 
@@ -297,13 +303,13 @@ All insured persons in employment who have reached the age of 55 but are not yet
 
 <sup>2</sup> The joint body set up in accordance with paragraph 1 takes the necessary measures to ensure that the contract of affiliation and the pension plan regulations can come into force on the day this Act becomes effective.
 
-<sup>3</sup> The former Fund Commission under the Federal Pension Fund Act of 23 June 2000[^18] takes all necessary decisions before this Act comes into force. The Fund Commission under this Act must be formed within a period of one year after the effective date of this law. Until the new Fund Commission is formed, the former Fund Commission will assume the tasks provided for under Article 11 of this Act.
+<sup>3</sup> The former Fund Commission under the Federal Pension Fund Act of 23 June 2000[^21] takes all necessary decisions before this Act comes into force. The Fund Commission under this Act must be formed within a period of one year after the effective date of this law. Until the new Fund Commission is formed, the former Fund Commission will assume the tasks provided for under Article 11 of this Act.
 
 # Section 6 Final Provisions
 
 ###### Art. 27 Repeal of the Federal Pension Fund Act
 
-The Federal Pension Fund Act of 23 June 2000[^19] is repealed.
+The Federal Pension Fund Act of 23 June 2000[^22] is repealed.
 
 ###### Art. 28 Amendment of current legislation
 
@@ -315,7 +321,7 @@ The amendments to current legislation are set forth in the Annex.
 
 <sup>2</sup> The commencement date is set by the Federal Council.
 
-Date of commencement: 1 July 2008[^20]<br>Article 26 and Annex (Art. 32*e* (3) and Art. 41*a* para. 1 Federal Personnel Act): 1 May 2007[^21].
+Date of commencement: 1 July 2008[^23]<br>Article 26 and Annex (Art. 32*e* (3) and Art. 41*a* para. 1 Federal Personnel Act): 1 May 2007[^24].
 
 Annex
 
@@ -323,7 +329,7 @@ Annex
 
 # Amendment of Current Legislation
 
-…[^22]
+…[^25]
 
 [^1]: SR 101
 [^2]: BBl 2005 5829
@@ -339,11 +345,14 @@ Annex
 [^12]: Amended by No I 2 of the FA of 17 June 2011, in force since 1 Jan. 2012 (AS 2011 5583; BBl 2010 7059).
 [^13]: SR 831.42
 [^14]: [AS 1995 533]
-[^15]: [AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+[^15]: [AS 1995 533, 3705; 1999 2451. AS 2004 301 Art. 1]
 [^16]: SR 172.222.034.1
 [^17]: SR 172.220.1
-[^18]: [AS 2001 707, 2004 5265, 2006 2197 Annex No 13, 2007 2821]
-[^19]: [AS 2001 707, 2004 5265, 2006 2197 Annex No 13, 2007 2821]
-[^20]: O of 7 Dec. 2007 (AS 2008 577).
-[^21]: FCD of 2 May 2007 (AS 2007 2249).
-[^22]: The amendment may be consulted under AS 2007 2239.
+[^18]: Second sentence inserted by No I of the FA of 18 March 2022 (Restructuring of the Employee Pension Funds of Closed Portfolios of Pensioners), in force since 1 Jan. 2023 (AS 2022 524; BBl 2021 1582).
+[^19]: Inserted by No I of the FA of 18 March 2022 (Restructuring of the Employee Pension Funds of Closed Portfolios of Pensioners), in force since 1 Jan. 2023 (AS 2022 524; BBl 2021 1582).
+[^20]: SR 831.40
+[^21]: [AS 2001 707, 2004 5265, 2006 2197 Annex No 13, 2007 2821]
+[^22]: [AS 2001 707, 2004 5265, 2006 2197 Annex No 13, 2007 2821]
+[^23]: O of 7 Dec. 2007 (AS 2008 577).
+[^24]: FCD of 2 May 2007.
+[^25]: The amendment may be consulted under AS 2007 2239.
