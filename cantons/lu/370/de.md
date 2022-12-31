@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "370"
 title: "Gesetz über den Bevölkerungsschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/370/versions/2302/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/370/versions/3971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10207"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Gesetz<br>über den Bevölkerungsschutz
 
 (BSG)
 
-vom 19.06.2007 (Stand 01.01.2008)
+vom 19.06.2007 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die Artikel 6 und 9 Absatz 1 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002[^1],
+gestützt auf die Artikel 14 und 87 Absatz 1 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 20. Dezember 2019[^1],
 
-nach Einsicht in die Botschaft des Regierungsrates vom 26. Januar 2007[^2],
+nach Einsicht in die Botschaft des Regierungsrates vom 26. Januar 2007[^2], \*
 
 beschliesst:
 
@@ -29,15 +29,9 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Das Gesetz regelt den Bevölkerungsschutz bei Katastrophen und Notlagen sowie im Fall bewaffneter Konflikte. Es regelt die Rechte und Pflichten von Kanton, Gemeinden und Privaten, insbesondere den Einsatz der Partnerorganisationen, die zeit- und lagegerechte Führung und die gemeinsame Ausbildung.
+<sup>1</sup> Das Gesetz regelt die Rechte und Pflichten von Kanton, Gemeinden und Privaten im Bevölkerungsschutz, insbesondere den Einsatz der Partnerorganisationen, die zeit- und lagegerechte Führung und die gemeinsame Ausbildung. \*
 
-###### § 2 Begriffe
-
-<sup>1</sup> Der Bevölkerungsschutz ist eine modular aufgebaute Struktur für Führung, Schutz und Hilfe, welche das Leben, die Lebensgrundlagen und die Kulturgüter der Bevölkerung bei natur- und zivilisationsbedingten Katastrophen und Notlagen sowie bei machtpolitischen Bedrohungen schützt.
-
-<sup>2</sup> Als Katastrophen gelten natur- oder zivilisationsbedingte Schadenereignisse und schwere Unglücksfälle, die so viele Schäden und Ausfälle verursachen, dass die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordert sind.
-
-<sup>3</sup> Als Notlagen gelten Situationen, die aus einer gesellschaftlichen Entwicklung oder einem technischen Ereignis entstehen und mit den ordentlichen Abläufen nicht bewältigt werden können, weil sie die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordern.
+###### § 2 \* …
 
 # 2 Verantwortlichkeiten und Alarmierung
 
@@ -83,11 +77,13 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinde trägt die Kosten für ihren Führungsstab.
 
+<sup>4</sup> Die Gemeinden können sich zu regionalen Führungsstäben zusammenschliessen. Die Regelungen für die Führungsstäbe der Gemeinden gelten sinngemäss auch für die regionalen Führungsstäbe. \*
+
 ###### § 8 Partnerorganisationen
 
-<sup>1</sup> Partnerorganisationen im Bereich Bevölkerungsschutz sind: Polizei, Feuerwehr, Gesundheitswesen, technische Betriebe und Zivilschutz. Der Regierungsrat regelt die Abgrenzungen zwischen den Partnerorganisationen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Partnerorganisationen stimmen die Organisation, die Ausbildung und deren Leistungsziele, die Bereitschaft sowie die Materialbeschaffung aufeinander ab. Sie können insbesondere über die gemeinsame Ausbildung Zusammenarbeitsverträge abschliessen.
+<sup>2</sup> Die Partnerorganisationen im Bevölkerungsschutz stimmen die Organisation, die Ausbildung und deren Leistungsziele, die Bereitschaft sowie die Materialbeschaffung aufeinander ab. Sie können insbesondere über die gemeinsame Ausbildung Zusammenarbeitsverträge abschliessen. \*
 
 <sup>3</sup> Die Partnerorganisationen unterstützen sich gegenseitig, insbesondere im Einsatz und bei der Ausbildung.
 
@@ -99,9 +95,9 @@ beschliesst:
 
 <sup>3</sup> Das Gesundheitswesen, einschliesslich des sanitätsdienstlichen Rettungswesens, ist insbesondere verantwortlich für die medizinische und psychologische Versorgung der Bevölkerung sowie der Einsatzkräfte.
 
-<sup>4</sup> Die technischen Betriebe sind verantwortlich für das Funktionieren der technischen Infrastruktur, insbesondere der Elektrizitäts-, Wasser- und Gasversorgung, der Entsorgung sowie der Verkehrsverbindungen und der Telematik.
+<sup>4</sup> Die technischen Betriebe sind insbesondere verantwortlich für die Gewährleistung der Verfügbarkeit von unverzichtbaren Gütern und Dienstleistungen für die Bevölkerung. \*
 
-<sup>5</sup> Der Zivilschutz übernimmt insbesondere Aufgaben in der Betreuung und der Instandstellung und unterstützt die anderen Partnerorganisationen in Logistik, Führung und Kulturgüterschutz.
+<sup>5</sup> Der Zivilschutz ist insbesondere verantwortlich für den Schutz und die Rettung der Bevölkerung, für die Betreuung schutzsuchender Personen, für die Führungsunterstützung und die Unterstützung der anderen Partnerorganisationen sowie für den Schutz der Kulturgüter. \*
 
 ###### § 10 Koordinierter Sanitätsdienst
 
@@ -122,6 +118,20 @@ beschliesst:
 <sup>2</sup> Der Regierungsrat kann mit andern Kantonen und dem Bund Vereinbarungen über die Zusammenarbeit abschliessen.
 
 <sup>3</sup> Er entscheidet über den Einsatz der Mittel und die Kostentragung.
+
+###### § 12a \* Schutz kritischer Infrastrukturen
+
+<sup>1</sup> Die zuständige kantonale Behörde erstellt ein Inventar kritischer Infrastrukturen von kantonaler Bedeutung und aktualisiert dieses periodisch.
+
+<sup>2</sup> Sie arbeitet mit den Betreiberinnen und Betreibern von kritischen Infrastrukturen zusammen und berät diese bei den Planungs- und Schutzmassnahmen.
+
+<sup>3</sup> Die Betreiberinnen und Betreiber von kritischen Infrastrukturen geben der zuständigen kantonalen Behörde die für die Erstellung des Inventars erforderlichen Informationen bekannt.
+
+<sup>4</sup> Der Regierungsrat regelt das Nähere.
+
+###### § 12b \* Gemeinsame Kommunikationssysteme
+
+<sup>1</sup> Der Regierungsrat regelt in der Verordnung die kantonalen Zuständigkeiten für die gemeinsamen Kommunikationssysteme von Bund, Kantonen und Dritten.
 
 ###### § 13 Alarmierung
 
@@ -164,12 +174,32 @@ K 2007 1747 | G 2007 271
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 19.06.2007 | 01.01.2008 | Erstfassung | K 2007 1747 \| G 2007 271 |
+| Ingress | 20.06.2022 | 01.01.2023 | geändert | G 2022-046 |
+| § 1 Abs. 1 | 20.06.2022 | 01.01.2023 | geändert | G 2022-046 |
+| § 2 | 20.06.2022 | 01.01.2023 | aufgehoben | G 2022-046 |
+| § 7 Abs. 4 | 20.06.2022 | 01.01.2023 | eingefügt | G 2022-046 |
+| § 8 Abs. 1 | 20.06.2022 | 01.01.2023 | aufgehoben | G 2022-046 |
+| § 8 Abs. 2 | 20.06.2022 | 01.01.2023 | geändert | G 2022-046 |
+| § 9 Abs. 4 | 20.06.2022 | 01.01.2023 | geändert | G 2022-046 |
+| § 9 Abs. 5 | 20.06.2022 | 01.01.2023 | geändert | G 2022-046 |
+| § 12a | 20.06.2022 | 01.01.2023 | eingefügt | G 2022-046 |
+| § 12b | 20.06.2022 | 01.01.2023 | eingefügt | G 2022-046 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 19.06.2007 | 01.01.2008 | Erlass | Erstfassung | K 2007 1747 \| G 2007 271 |
+| 20.06.2022 | 01.01.2023 | Ingress | geändert | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 1 Abs. 1 | geändert | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 2 | aufgehoben | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 7 Abs. 4 | eingefügt | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 8 Abs. 1 | aufgehoben | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 8 Abs. 2 | geändert | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 9 Abs. 4 | geändert | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 9 Abs. 5 | geändert | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 12a | eingefügt | G 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 12b | eingefügt | G 2022-046 |
 
 [^1]: SR 520.1
 [^2]: GR 2007 863
