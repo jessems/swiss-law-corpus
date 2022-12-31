@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2015-854-20221001-de-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-854-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Finanzmarktinfrastrukturen und das Marktverhalten im Eff
 
 (Finanzmarktinfrastrukturverordnung, FinfraV)
 
-vom 25. November 2015 (Stand am 1. Oktober 2022)
+vom 25. November 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1845,7 +1845,7 @@ Die Pflicht zur Meldung an ein Transaktionsregister nach Artikel 104 FinfraG mus
 
 - a. nach 6 Monaten, gerechnet ab der ersten Bewilligung oder Anerkennung eines Transaktionsregisters durch die FINMA: für zu diesem Zeitpunkt offene Derivatgeschäfte, wenn die zur Meldung verpflichtete Person keine kleine Finanzielle Gegenpartei oder eine zentrale Gegenpartei ist;
 - b. nach 9 Monaten, gerechnet ab der ersten Bewilligung oder Anerkennung eines Transaktionsregisters durch die FINMA: für zu diesem Zeitpunkt offene Derivatgeschäfte, wenn die zur Meldung verpflichtete Person eine kleine Finanzielle Gegenpartei oder eine Nichtfinanzielle Gegenpartei ist, die nicht klein ist;
-- c. ab dem 1. Januar 2024: für zu diesem Zeitpunkt offene Derivatgeschäfte in allen übrigen Fällen.[^56]
+- c.[^56] ab dem 1. Januar 2028: für zu diesem Zeitpunkt offene Derivatgeschäfte in allen übrigen Fällen.[^57]
 
 <sup>2</sup> Für die Meldung von Derivatgeschäften, die über Handelsplätze oder den Betreiber eines organisierten Handelssystems gehandelt wurden, verlängern sich die Fristen nach Absatz 1 um jeweils 6 Monate.
 
@@ -1862,7 +1862,7 @@ Die Pflichten zur rechtzeitigen Bestätigung, Portfolioabstimmung, Streitbeilegu
 
 <sup>2</sup> Die Pflicht zur Bewertung offener Derivatgeschäfte nach Artikel 109 FinfraG gilt gerechnet ab Inkrafttreten dieser Verordnung nach 12 Monaten für zu diesem Zeitpunkt offene Derivatgeschäfte.
 
-<sup>3</sup> Die Pflicht zum Austausch von Sicherheiten nach Artikel 110 FinfraG gilt nur für Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5<sup>bis</sup> abgeschlossen werden.[^57]
+<sup>3</sup> Die Pflicht zum Austausch von Sicherheiten nach Artikel 110 FinfraG gilt nur für Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5<sup>bis</sup> abgeschlossen werden.[^58]
 
 <sup>4</sup>
 
@@ -1879,10 +1879,10 @@ Die Pflicht zum Austausch der Ersteinschusszahlung gilt für Gegenparteien, dere
 - b. für die Monate März, April und Mai 2017 jeweils grösser ist als 2250 Milliarden Franken: ab dem 1. September 2017;
 - c. für die Monate März, April und Mai 2018 jeweils grösser ist als 1500 Milliarden Franken: ab dem 1. September 2018;
 - d. für die Monate März, April und Mai 2019 jeweils grösser ist als 750 Milliarden Franken: ab dem 1. September 2019;
-- d<sup>bis</sup>.[^58] für die Monate März, April und Mai 2020 jeweils grösser ist als 50 Milliarden Franken: ab dem 1. September 2020;
-- e.[^59] für die Monate März, April und Mai 2021 jeweils grösser ist als 8 Milliarden Franken: ab dem 1. September 2021.[^60]
+- d<sup>bis</sup>.[^59] für die Monate März, April und Mai 2020 jeweils grösser ist als 50 Milliarden Franken: ab dem 1. September 2020;
+- e.[^60] für die Monate März, April und Mai 2021 jeweils grösser ist als 8 Milliarden Franken: ab dem 1. September 2021.[^61]
 
-<sup>5bis</sup> Die Pflicht zum Austausch von Sicherheiten für nicht zentral abgerechnete OTC-Derivatgeschäfte, bei denen es sich um Optionen auf einzelne Aktien, Indexoptionen oder ähnliche Aktienderivate wie Derivate auf Aktienkörbe handelt, gilt ab dem 1. Januar 2024.[^61]
+<sup>5bis</sup> Die Pflicht zum Austausch von Sicherheiten für nicht zentral abgerechnete OTC-Derivatgeschäfte, bei denen es sich um Optionen auf einzelne Aktien, Indexoptionen oder ähnliche Aktienderivate wie Derivate auf Aktienkörbe handelt, gilt ab dem 1. Januar 2024.[^62]
 
 <sup>6</sup> Die FINMA kann die Fristen nach diesem Artikel erstrecken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
 
@@ -1890,13 +1890,13 @@ Die Pflicht zum Austausch der Ersteinschusszahlung gilt für Gegenparteien, dere
 
 Die Pflicht nach Artikel 114 zur Prüfung durch die Revisionsstellen gilt nach 12 Monaten gerechnet ab dem Inkrafttreten dieser Verordnung.
 
-###### Art. 133[^62] Vorsorgeeinrichtungen und Anlagestiftungen
+###### Art. 133[^63] Vorsorgeeinrichtungen und Anlagestiftungen
 
-<sup>1</sup> Für Vorsorgeeinrichtungen und Anlagestiftungen nach den Artikeln 48–60*a*des Bundesgesetzes vom 25. Juni 1982[^63] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum 30. September 2021 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur Reduzierung von Risiken eingehen.[^64]
+<sup>1</sup> Für Vorsorgeeinrichtungen und Anlagestiftungen nach den Artikeln 48–60*a*des Bundesgesetzes vom 25. Juni 1982[^64] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum 30. September 2021 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur Reduzierung von Risiken eingehen.[^65]
 
-<sup>1bis</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 30. September 2022 verlängert.[^65]
+<sup>1bis</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 30. September 2022 verlängert.[^66]
 
-<sup>1ter</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 30. September 2023 verlängert.[^66]
+<sup>1ter</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 30. September 2023 verlängert.[^67]
 
 <sup>2</sup> Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstrecken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
 
@@ -1916,7 +1916,7 @@ Anhang 1
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^67]
+…[^68]
 
 Anhang 2
 
@@ -1926,8 +1926,8 @@ Anhang 2
 
 Legende für Kolonne «Validierung für T / P / B»:
 
-- T: Meldung einer einzelnen Transaktion<sup>[^68]</sup> Z: Zwingend
-- P: Meldung einer Position<sup>[^69]</sup> U: Unter Vorbehalt
+- T: Meldung einer einzelnen Transaktion<sup>[^69]</sup> Z: Zwingend
+- P: Meldung einer Position<sup>[^70]</sup> U: Unter Vorbehalt
 - B: Meldung einer Bewertung O: Optional
 - N: Nicht anwendbar
 
@@ -1938,7 +1938,7 @@ Legende für Kolonne «Validierung für T / P / B»:
 | 2 ID der nicht-meldepflichtigen Gegenpartei | Kennziffer zur Identifizierung der nicht-meldepflichtigen Gegenpartei | Z | Z | O | Legal Entity Identifier (LEI) bestehend aus 20 Zeichen, kann bereits verfallen sein Wenn LEI nicht verfügbar: Business Identifier Code (BIC) nach ISO Norm 9362:2014 bestehend aus 11 Zeichen Wenn weder LEI noch BIC verfügbar: Interne Kennziffer bestehend aus maximal 50 Zeichen |  |
 | 3 Name der meldepflichtigen Gegenpartei | Firma oder Name der meldepflichtigen Gegenpartei | Z | Z | N | Text bestehend aus maximal 100 Zeichen |  |
 | 4 Sitz der meldepflichtigen Gegenpartei | Angaben zum eingetragenen Geschäftssitz, einschliesslich vollständiger Anschrift, Ort und Land der meldepflichtigen Gegenpartei | Z | Z | N | Text bestehend aus maximal 500 Zeichen |  |
-| 5 Unternehmenssparte der meldepflichtigen Gegenpartei | Art der Unternehmenstätigkeiten der meldepflichtigen Gegenpartei | Z | Z | N | Für Finanzielle Gegenparteien:– A = Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^70] – B = Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^71] (FINIG)– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^72] – D = Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats– E = Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 24 und 32 FINIG – F = kollektive Kapitalanlagen nach dem Kollektivanlagengesetz– G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 1982[^73] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Für Nichtfinanzielle Gegenparteien:– H = Erdöl & Erdgas– I = Grundstoffe (Chemie, Rohstoffe)– J = Industrieunternehmen (Bau, Elektronik, Produktionstechnik, Transport etc.)– K = Verbrauchsgüter (Nahrungsmittel, Haushaltsgeräte etc.)– L = Gesundheitswesen– M = Verbraucherservice (Reisen, Medien etc.)– N = Telekommunikation– O = Versorger (Elektrizität, Wasser etc.)– P = Technologie (Soft- und Hardware) Für zentrale Gegenparteien:– Q = Zentrale Gegenpartei |  |
+| 5 Unternehmenssparte der meldepflichtigen Gegenpartei | Art der Unternehmenstätigkeiten der meldepflichtigen Gegenpartei | Z | Z | N | Für Finanzielle Gegenparteien:– A = Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^71] – B = Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^72] (FINIG)– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^73] – D = Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats– E = Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 24 und 32 FINIG – F = kollektive Kapitalanlagen nach dem Kollektivanlagengesetz– G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 1982[^74] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Für Nichtfinanzielle Gegenparteien:– H = Erdöl & Erdgas– I = Grundstoffe (Chemie, Rohstoffe)– J = Industrieunternehmen (Bau, Elektronik, Produktionstechnik, Transport etc.)– K = Verbrauchsgüter (Nahrungsmittel, Haushaltsgeräte etc.)– L = Gesundheitswesen– M = Verbraucherservice (Reisen, Medien etc.)– N = Telekommunikation– O = Versorger (Elektrizität, Wasser etc.)– P = Technologie (Soft- und Hardware) Für zentrale Gegenparteien:– Q = Zentrale Gegenpartei |  |
 | 6 Status der meldepflichtigen Gegenpartei | Angabe, ob es sich bei der meldepflichtigen Gegenpartei um eine Finanzielle oder Nichtfinanzielle Gegenpartei handelt und ob die Gegenpartei nach den Artikeln 98 und 99 FinfraG als klein gilt | Z | Z | N | FP = Finanzielle Gegenpartei, die nicht als kleine Finanzielle Gegenpartei nach Artikel 99 FinfraG gilt FM = kleine Finanzielle Gegenpartei nach Artikel 99 FinfraG NP = Nichtfinanzielle Gegenpartei nach Artikel 93 Absatz 3 FinfraG, die nicht als kleine Nichtfinanzielle Gegenpartei nach Artikel 98 FinfraG gilt NM = Nichtfinanzielle Gegenpartei nach Artikel 93 Absatz 3 FinfraG Q = Zentrale Gegenpartei |  |
 | 7 ID der meldenden Stelle | Kennziffer zur Identifizierung der meldenden Unternehmung | Z | Z | Z | Gültiger Legal Entity Identifier (LEI) bestehend aus 20 Zeichen |  |
 | 8 ID des Clearing-mitglieds der meldepflichtigen Gegenpartei | Kennziffer zur Identifizierung des Clearingmitglieds der meldepflichtigen Gegenpartei | U | U | N | Legal Entity Identifier (LEI) bestehend aus 20 Zeichen, kann bereits verfallen sein Falls LEI nicht verfügbar: Business Identifier Code (BIC) nach ISO Norm 9362:2014 bestehend aus 11 Zeichen | Ist zwingend anzugeben, falls die meldepflichtige Gegenpartei nicht Clearingmitglied ist und es sich um eine zentral abgerechnete Transaktion handelt |
@@ -2053,7 +2053,7 @@ Anhang 4
 
 # Wertabschläge auf Sicherheiten
 
-| Ratingklasse gemäss Anhängen 2–4 ERV[^74] | Restlaufzeit | Wertabschlag in % auf Sicherheiten in Bareinlagen | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. b | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. c und d | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst e und f | Wertabschläge für Effektenfonds |
+| Ratingklasse gemäss Anhängen 2–4 ERV[^75] | Restlaufzeit | Wertabschlag in % auf Sicherheiten in Bareinlagen | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. b | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. c und d | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst e und f | Wertabschläge für Effektenfonds |
 |---|---|---|---|---|---|---|
 | n.a. | n.a. | 0 | n.a. | n.a. | 15 | Wertabschlag, der auf die investierten Vermögenswerte anwendbar ist (gewichteter Durchschnitt) |
 | 1 oder 2 bzw. 1 für kurzfristige Schuldverschrei-bungen | ≤ 1 Jahr | n.a. | 0,5 | 1 | n.a. |  |
@@ -2159,22 +2159,23 @@ Anhang 5
 [^53]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
 [^54]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
 [^55]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^56]: Fassung gemäss Ziff. I der V vom 14. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3377).
-[^57]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^58]: Eingefügt durch Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^59]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^60]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^61]: Eingefügt durch Ziff. I der V vom 5. Juli 2017 (AS 2017 3715). Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^62]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^63]: SR 831.40
-[^64]: Fassung gemäss Ziff. I der V des EDI vom 4. Sept. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3801).
-[^65]: Eingefügt durch Ziff. I der V des EDI vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 539).
-[^66]: Eingefügt durch Ziff. I der V des EDI vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 489).
-[^67]: Die Änderungen können unter AS 2015 5413 konsultiert werden.
-[^68]: Feld «Ebene der Meldung» weist den Wert «T» auf
-[^69]: Feld «Ebene der Meldung» weist den Wert «P» auf
-[^70]: SR 952.0
-[^71]: SR 954.1
-[^72]: SR 961.01
-[^73]: SR 831.10
-[^74]: SR 952.03
+[^56]: Fassung gemäss Ziff. I der V vom 30. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 576).
+[^57]: Fassung gemäss Ziff. I der V vom 14. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3377).
+[^58]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^59]: Eingefügt durch Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^60]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^61]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^62]: Eingefügt durch Ziff. I der V vom 5. Juli 2017 (AS 2017 3715). Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^63]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^64]: SR 831.40
+[^65]: Fassung gemäss Ziff. I der V des EDI vom 4. Sept. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3801).
+[^66]: Eingefügt durch Ziff. I der V des EDI vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 539).
+[^67]: Eingefügt durch Ziff. I der V des EDI vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 489).
+[^68]: Die Änderungen können unter AS 2015 5413 konsultiert werden.
+[^69]: Feld «Ebene der Meldung» weist den Wert «T» auf
+[^70]: Feld «Ebene der Meldung» weist den Wert «P» auf
+[^71]: SR 952.0
+[^72]: SR 954.1
+[^73]: SR 961.01
+[^74]: SR 831.10
+[^75]: SR 952.03
