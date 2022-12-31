@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140"
 title: "Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140/versions/3899/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140/versions/3906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3204"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrats und der Verwaltung des Kanto
 
 (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL)
 
-Vom 28.09.2017 (Stand 01.01.2022)
+Vom 28.09.2017 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -124,7 +124,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Verordnungen, wichtige Beschlüsse und Wahlen, die der Regierungsrat vornimmt, sind im Amtsblatt zu veröffentlichen.
 
-<sup>2</sup> Die Verordnungen sind überdies in die chronologische Gesetzessammlung (GS) aufzunehmen.
+<sup>2</sup> … \*
 
 ###### § 11 Geschäftsordnung
 
@@ -271,7 +271,7 @@ GS 2017.083
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11519)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20959)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -280,14 +280,18 @@ GS 2017.083
 | 28.09.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.083 |
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 1 | geändert | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.115 |
+| 30.06.2022 | 01.01.2023 | § 10 Abs. 2 | aufgehoben | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 28.09.2017 | 01.01.2018 | Erstfassung | GS 2017.083 |
+| § 10 Abs. 2 | 30.06.2022 | 01.01.2023 | aufgehoben | GS 2022.088 |
 | § 19 Abs. 1 | 10.09.2020 | 01.01.2022 | geändert | GS 2021.115 |
 | Anhang 1 | 10.09.2020 | 01.01.2022 | Inhalt geändert | GS 2021.115 |
+| Anhang 1 | 30.06.2022 | 01.01.2023 | Inhalt geändert | GS 2022.088 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 30. November 2017. Mit Verfügung der Landeskanzlei vom 1. Dezember 2017 für rechtskräftig erklärt.
