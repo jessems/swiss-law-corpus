@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Ordonnance du 20 octobre 2010 sur le contrat-type de travail pour les travailleurs de l'économie domestique (CTT économie domestique)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-724-20200101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-724-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le contrat-type de travail pour les travailleurs de l’écono
 
 (CTT économie domestique)
 
-du 20 octobre 2010 (Etat le 1<sup>er</sup> janvier 2020)
+du 20 octobre 2010 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -94,10 +94,10 @@ Sont considérés comme employés qualifiés les travailleurs:
 
 |  | Francs par heure |
 |---|---|
-| a. employé non qualifié | 19,20 |
-| b. employé non qualifié avec au moins quatre ans d’expérience professionnelle dans l’économie domestique | 21,10 |
-| c. employé qualifié avec CFC | 23,20 |
-| d. employé qualifié avec AFP | 21,10 [^3] |
+| a. employé non qualifié | 19,50 |
+| b. employé non qualifié avec au moins quatre ans d’expérience professionnelle dans l’économie domestique | 21,40 |
+| c. employé qualifié avec CFC | 23,55 |
+| d. employé qualifié avec AFP | 21,40 .[^3] |
 
 <sup>2</sup> Le Secrétariat d’État à l’économie publie les salaires mensuels calculés sur la base de ces salaires horaires en fonction du nombre d’heures de travail par semaine. Le calcul des salaires mensuels repose sur le versement de douze salaires mensuels par an.
 
@@ -125,10 +125,13 @@ La présente ordonnance est applicable aux rapports de travail existants dès so
 
 <sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2022.[^7]
 
+<sup>5</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2025.[^8]
+
 [^1]: RS 220
 [^2]: RS 192.12
-[^3]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4107).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 809).
 [^4]: RS 831.101
 [^5]: Introduit par le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4109).
 [^6]: Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4825).
 [^7]: Introduit par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4107).
+[^8]: Introduit par le ch. I de l’O du 9 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 809).

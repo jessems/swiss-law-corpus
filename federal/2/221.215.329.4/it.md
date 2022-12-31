@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Ordinanza del 20 ottobre 2010 sul contratto normale di lavoro per il personale domestico (CNL personale domestico)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2010-724-20200101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2010-724-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul contratto normale di lavoro per il personale domestico
 
 (CNL personale domestico)
 
-del 20 ottobre 2010 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 20 ottobre 2010 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -94,10 +94,10 @@ Sono considerati qualificati i lavoratori in possesso di:
 
 |  | Franchi all’ora |
 |---|---|
-| a. per lavoratori non qualificati | 19.20 |
-| b. per lavoratori non qualificati con almeno quattro anni di esperienza professionale nell’economia domestica | 21.10 |
-| c. per lavoratori qualificati con AFC | 23.20 |
-| d. per lavoratori qualificati con CFP | 21.10 .[^3] |
+| a. per lavoratori non qualificati | 19.50 |
+| b. per lavoratori non qualificati con almeno quattro anni di esperienza professionale nell’economia domestica | 21.40 |
+| c. per lavoratori qualificati con AFC | 23.55 |
+| d. per lavoratori qualificati con CFP | 21.40 .[^3] |
 
 <sup>2</sup> La Segreteria di Stato dell’economia pubblica i salari mensili calcolati in base a questi salari orari, graduati secondo le ore di lavoro settimanali. Il calcolo dei salari mensili si basa sul versamento di 12 salari mensili all’anno.
 
@@ -125,10 +125,13 @@ La presente ordinanza è applicabile fin dalla sua entrata in vigore ai rapporti
 
 <sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2022.[^7]
 
+<sup>5</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2025.[^8]
+
 [^1]: RS 220
 [^2]: RS 192.12
-[^3]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4107).
+[^3]: Nuovo testo giusta il n. I dell’O del 9 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 809).
 [^4]: RS 831.101
 [^5]: Introdotto dal n. I dell’O del 13 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4109).
 [^6]: Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4825).
 [^7]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4107).
+[^8]: Introdotto dal n. I dell’O del 9 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 809).
