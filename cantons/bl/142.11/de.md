@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2022-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3334/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dienstordnung<br>der Finanz- und Kirchendirektion
 
 (Do FKD)
 
-Vom 10.05.2022 (Stand 01.06.2022)
+Vom 10.05.2022 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -242,7 +242,8 @@ beschliesst:
 - a. Stabsaufgaben;
 - b. Statistik;
 - c. Aufsicht über die Gemeindefinanzen und Finanzausgleich;
-- d. Fachstelle Register.
+- d. \* Fachstelle Register;
+- e. \* Fach- und Koordinationsstelle Open Government Data (OGD).
 
 ###### § 19 Aufgaben
 
@@ -253,7 +254,8 @@ beschliesst:
 - c. Aufsicht über die Gemeindefinanzen, insbesondere über die Budgets und die Jahresrechnungen;
 - d. Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden;
 - e. Vollzug des Ausgleichsfonds;
-- f. Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 2008[^7] sowie dazugehörigen Verordnungen.
+- f. \* Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 2008[^7] sowie dazugehörigen Verordnungen;
+- g. \* fachliche Beratung der kantonalen Dienststellen und Behörden bei der Aufbereitung und Publikation ihrer Behördendaten als Open Government Data (OGD).
 
 ## 2.7 Kantonales Sozialamt
 
@@ -297,12 +299,20 @@ GS 2022.051
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.05.2022 | 01.06.2022 | Erlass | Erstfassung | GS 2022.051 |
+| 13.12.2022 | 01.01.2023 | § 18 Abs. 1, Bst. d. | geändert | GS 2022.102 |
+| 13.12.2022 | 01.01.2023 | § 18 Abs. 1, Bst. e. | eingefügt | GS 2022.102 |
+| 13.12.2022 | 01.01.2023 | § 19 Abs. 1, Bst. f. | geändert | GS 2022.102 |
+| 13.12.2022 | 01.01.2023 | § 19 Abs. 1, Bst. g. | eingefügt | GS 2022.102 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.05.2022 | 01.06.2022 | Erstfassung | GS 2022.051 |
+| § 18 Abs. 1, Bst. d. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.102 |
+| § 18 Abs. 1, Bst. e. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.102 |
+| § 19 Abs. 1, Bst. f. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.102 |
+| § 19 Abs. 1, Bst. g. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.102 |
 
 [^1]: SGS 100
 [^2]: SGS 140
