@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3053/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3264/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung, BeV)
 
-Vom 08.11.2006 (Stand 01.01.2022)
+Vom 08.11.2006 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien mit Kindern und Jugendlichen mit schweren Behinderungen übernehmen stunden- oder tageweise die Betreuung und Pflege im familiären Umfeld, um Aufenthalte in einer stationären Einrichtung oder einer Pflegefamilie zu vermeiden und den Eltern die notwendige Erholung zu ermöglichen.
 
-<sup>2</sup> Eine schwere Behinderung liegt vor, wenn der behinderungsbedingte Aufwand in der Betreuung und Pflege mindestens 42.5 Stunden pro Woche beträgt.
+<sup>2</sup> Eine schwere Behinderung liegt vor bei Kindern und Jugendlichen, die gemäss Art. 42<sup>ter</sup> Abs. 3 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^7] Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mindestens 6 Stunden pro Tag aufweisen. \*
 
 ###### § 2 Sonderschulen
 
@@ -61,17 +61,19 @@ beschliesst:
 
 <sup>1</sup> Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten, wenn diese aufgrund gravierender familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären sozialpädagogischen Betreuung bedürfen. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. \*
 
-<sup>1<sup>bis</sup></sup> Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. \*
+<sup>1<sup>bis</sup></sup> Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. \*
 
-<sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7]. \*
+<sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^8]. \*
 
-<sup>3</sup> Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. \*
+<sup>3</sup> Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. \*
 
 ###### § 3a \* Dienstleistungsanbieter in der Familienpflege
 
-<sup>1</sup> Dienstleistungsanbieter in der Familienpflege vermitteln Kinder und Jugendliche in inner- und ausserkantonale Pflegefamilien, die ihnen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. Die Vermittlung umfasst die Eignungsabklärung der Pflegeeltern und die Passung zwischen dem Kind oder Jugendlichen und der Pflegefamilie. Zudem stellen Dienstleistungsanbieter in der Familienpflege die Qualität des Pflegeverhältnisses sicher, begleiten und unterstützen die Pflegefamilien und entrichten den Pflegeeltern ein angemessenes Pflegegeld.
+<sup>1</sup> Dienstleistungsanbieter in der Familienpflege vermitteln Kinder, Jugendliche und junge Erwachsene in inner- und ausserkantonale Pflegefamilien, die ihnen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. Die Vermittlung umfasst die Eignungsabklärung der Pflegeeltern und die Passung zwischen dem Kind, der oder dem Jugendlichen oder der jungen erwachsenen Person und der Pflegefamilie. Zudem stellen Dienstleistungsanbieter in der Familienpflege die Qualität des Pflegeverhältnisses sicher, begleiten und unterstützen die Pflegefamilien und entrichten den Pflegeeltern ein angemessenes Pflegegeld. \*
 
-<sup>2</sup> Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist.
+<sup>2</sup> Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. \*
+
+<sup>3</sup> Als junge Erwachsene gelten volljährige Personen gemäss § 3 Abs. 3 Satz 1. \*
 
 ###### § 3b \* Kinder oder Jugendliche mit Behinderungen
 
@@ -87,7 +89,10 @@ beschliesst:
 
 ###### § 4a \* Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens
 
-<sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens unterstützen und begleiten erwachsene Menschen mit Behinderungen, die selbstbestimmt in einer selbständigen Wohnform leben und die Voraussetzungen für den Bezug eines Assistenzbeitrags gemäss Art. 42<sup>quater</sup> des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^8] nicht erfüllen oder nicht in der Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
+<sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens unterstützen und begleiten erwachsene Menschen mit Behinderungen, die selbstbestimmt in einer selbständigen Wohnform leben und die \*
+
+- a) \* in der Regel einen Invaliditätsgrad von mindestens 40 % aufweisen, und
+- b) \* die Voraussetzungen für den Bezug eines Assistenzbeitrags gemäss Art. 42<sup>quater</sup> IVG nicht erfüllen oder nicht in der Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
 
 <sup>2</sup> Als selbständige Wohnformen gelten Wohnverhältnisse, welche die Voraussetzungen gemäss Art. 35<sup>ter</sup> Abs. 4 der Verordnung über die Invalidenversicherung (IVV) vom 17. Januar 1961[^9] erfüllen.
 
@@ -107,7 +112,7 @@ beschliesst:
 
 ###### § 7a \* Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt
 
-<sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt beraten, unterstützen und begleiten erwachsene Menschen mit Behinderungen, die in der Regel mindestens einen Invaliditätsgrad von 70 % aufweisen müssen, sowie deren Arbeitgebende an inner- oder ausserkantonalen Arbeitsplätzen. Die begleitenden Leistungen können gegen Entschädigung teilweise an die Arbeitgebenden delegiert werden.
+<sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt beraten, unterstützen und begleiten erwachsene Menschen mit Behinderungen, die in der Regel einen Invaliditätsgrad von mindestens 70 % aufweisen müssen, sowie deren Arbeitgebende an inner- oder ausserkantonalen Arbeitsplätzen. Die begleitenden Leistungen können gegen Entschädigung teilweise an die Arbeitgebenden delegiert werden. \*
 
 <sup>2</sup> Die Angebote umfassen auch die Prüfung des beruflichen Potenzials und die Unterstützung bei der Suche einer geeigneten Arbeitsstelle.
 
@@ -216,7 +221,7 @@ beschliesst:
 
 ###### § 20 Rechnungsführung und Jahresrechnung
 
-<sup>1</sup> Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE[^11] von CURAVIVA[^12]. Für die Rechnungsführung und Jahresrechnung gelten folgende Grundsätze: \*
+<sup>1</sup> Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE[^11] von ARTISET[^12]. Für die Rechnungsführung und Jahresrechnung gelten folgende Grundsätze: \*
 
 - a) Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der Vermögens- und Ertragslage,
 - b) Fortführung der Tätigkeit,
@@ -351,7 +356,7 @@ beschliesst:
 
 ###### § 35 Anrechenbare Aufwendungen
 
-<sup>1</sup> Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von CURAVIVA.
+<sup>1</sup> Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von ARTISET. \*
 
 <sup>1<sup>bis</sup></sup> Auf ausstehende Forderungen kann höchstens ein Delkredere von 5 %, auf solche gegenüber dem Kanton kein Delkredere vorgenommen werden. \*
 
@@ -369,6 +374,8 @@ beschliesst:
 - a) \* 3 % auf immobilen Sachanlagen,
 - b) \* 20 % auf Mobilien, Maschinen und Fahrzeugen,
 - c) 33 ⅓ % auf Informatik- und Kommunikationssystemen.
+
+<sup>2<sup>bis</sup></sup> Das BKS kann in begründeten Fällen Ausnahmen vom maximalen Abschreibungssatz gemäss Absatz 2 lit. a bewilligen. \*
 
 <sup>3</sup> Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sowie immobile Sachanlagen und Instandsetzungen mit einem Anschaffungswert von Fr. 50'000.– oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist der gesamte Anschaffungswert für die Aktivierung massgebend. \*
 
@@ -453,6 +460,8 @@ beschliesst:
 <sup>4</sup> Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds, unter Berücksichtigung der Grundsätze gemäss § 20 und wenn kein Negativsaldo besteht, pro Jahr bis 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für Angebote oder Vorhaben im Rahmen des Vertragszwecks verwenden. Für darüber hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich. \*
 
 <sup>4<sup>bis</sup></sup> Besteht beim Rücklagenfonds am Ende des Rechnungsjahrs ein Negativsaldo, der 20 % der jährlichen Leistungsabgeltung überschreitet, sind die notwendigen Sanierungsmassnahmen im Leistungsvertrag zu vereinbaren. Kommt keine Einigung zustande, werden sie vom BKS angeordnet. \*
+
+<sup>4<sup>ter</sup></sup> Ein Negativsaldo des Rücklagenfonds wird bei Wegfall der Anerkennung vom BKS weder übernommen noch durch Zahlung ausgeglichen. \*
 
 <sup>5</sup> … \*
 
@@ -701,7 +710,9 @@ beschliesst:
 <sup>1</sup> Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton mit Beiträgen unterstützt werden: \*
 
 - a) \* kantonsweite Entlastung, Erwachsenenbildung sowie Rechts- und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
-- b) \* das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau.
+- b) \* das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
+- c) \* Selbstvertretung der Interessen von Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
+- d) \* Angebotsplattformen für Menschen mit besonderen Betreuungsbedürfnissen mit zivilrechtlichem Wohnsitz im Kanton Aargau.
 
 # 7. Schluss- und Übergangsbestimmungen
 
@@ -1092,6 +1103,23 @@ Dr. Grünenfelder
 | 31.03.2021 | 01.01.2022 | § 60 Abs. 1, lit. b) | geändert | 2021/12-16 |
 | 31.03.2021 | 01.01.2022 | § 60 Abs. 3 | geändert | 2021/12-16 |
 | 31.03.2021 | 01.01.2022 | § 63c Abs. 1 | geändert | 2021/12-16 |
+| 26.10.2022 | 01.01.2023 | § 1b Abs. 2 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3 Abs. 1<sup>bis</sup> | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3 Abs. 3 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3a Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3a Abs. 2 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3a Abs. 3 | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 4a Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 4a Abs. 1, lit. a) | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 4a Abs. 1, lit. b) | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 7a Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 20 Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 35 Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 35 Abs. 2<sup>bis</sup> | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 39 Abs. 4<sup>ter</sup> | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. b) | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. c) | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. d) | eingefügt | 2022/18-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1116,20 +1144,29 @@ Dr. Grünenfelder
 | § 1 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 1b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 1b Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 2 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 2 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 3 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 3 Abs. 1<sup>bis</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 3 Abs. 1<sup>bis</sup> | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 3 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 3 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-22 |
+| § 3 Abs. 3 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 3a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 3a Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 3a Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 3a Abs. 3 | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
 | § 3b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 4 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 4 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 4a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 4a Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 4a Abs. 1, lit. a) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 4a Abs. 1, lit. b) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
 | § 5 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
 | § 5 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 5 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
@@ -1137,6 +1174,7 @@ Dr. Grünenfelder
 | § 6 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
 | § 7 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
 | § 7a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 7a Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 8 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 8 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 8 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
@@ -1183,6 +1221,7 @@ Dr. Grünenfelder
 | § 19 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 19 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 20 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 20 Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
 | § 20 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
@@ -1241,6 +1280,7 @@ Dr. Grünenfelder
 | § 34 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
 | § 34 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 34 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 35 Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 35 Abs. 1<sup>bis</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
 | § 35 Abs. 1<sup>ter</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
 | § 35 Abs. 1<sup>ter</sup> | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
@@ -1250,6 +1290,7 @@ Dr. Grünenfelder
 | § 35 Abs. 1<sup>quinquies</sup> | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 35 Abs. 2, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 35 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 35 Abs. 2<sup>bis</sup> | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
 | § 35 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 35 Abs. 3 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 35 Abs. 4 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
@@ -1314,6 +1355,7 @@ Dr. Grünenfelder
 | § 39 Abs. 4 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 39 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 39 Abs. 4<sup>bis</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 39 Abs. 4<sup>ter</sup> | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
 | § 39 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 39 Abs. 5 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
 | § 39 Abs. 6 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
@@ -1441,6 +1483,9 @@ Dr. Grünenfelder
 | § 61 Abs. 1, lit. a) | 22.10.2014 | 01.01.2015 | geändert | 2014/6-08 |
 | § 61 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 61 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 61 Abs. 1, lit. b) | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 61 Abs. 1, lit. c) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 61 Abs. 1, lit. d) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
 | § 62 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
 | § 63 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
 | § 63a | 17.12.2014 | 01.01.2015 | eingefügt | 2014/6-22 |
@@ -1455,12 +1500,12 @@ Dr. Grünenfelder
 [^4]: SAR 831.100
 [^5]: SAR 661.110
 [^6]: SAR 428.513
-[^7]: SR 211.222.338
-[^8]: SR 831.20
+[^7]: SR 831.20
+[^8]: SR 211.222.338
 [^9]: SR 831.201
 [^10]: SR 830.1
 [^11]: Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002 (SAR 428.030)
-[^12]: Verband Heime und Institutionen Schweiz
+[^12]: Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
 [^13]: IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
 [^14]: Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
 [^15]: Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim BKS.
