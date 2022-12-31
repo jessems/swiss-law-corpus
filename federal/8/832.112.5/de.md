@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Verordnung vom 3. Juli 2001 über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen (VPVKEU)"
 short: "VPVKEU"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-164-20220101-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-164-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
 832.112.5
 
-Verordnung<br>über die Prämienverbilligung in der Krankenversicherung <br>für Rentner und Rentnerinnen, die in einem Mitgliedstaat <br>der Europäischen Union, in Island oder Norwegen wohnen[^1]
+Verordnung<br>über die Prämienverbilligung in der Krankenversicherung <br>für Rentner und Rentnerinnen, die in einem Mitgliedstaat <br>der Europäischen Union, in Island, in Norwegen oder <br>im Vereinigten Königreich wohnen[^1]
 
 (VPVKEU)
 
-vom 3. Juli 2001 (Stand am 1. Januar 2022)
+vom 3. Juli 2001 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -28,7 +28,7 @@ verordnet:
 
 Diese Verordnung regelt:
 
-- a.[^3] die Prämienverbilligung in der obligatorischen Krankenpflegeversicherung für Versicherte in bescheidenen wirtschaftlichen Verhältnissen, die in einem Mitgliedstaat der Europäischen Union[^4], in Island oder Norwegen wohnen und eine schweizerische Rente beziehen sowie für ihre versicherten Familienangehörigen;
+- a.[^3] die Prämienverbilligung in der obligatorischen Krankenpflegeversicherung für Versicherte in bescheidenen wirtschaftlichen Verhältnissen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen und eine schweizerische Rente beziehen sowie für ihre versicherten Familienangehörigen;
 - b. die Auszahlung der Bundesbeiträge für die Finanzierung der Prämienverbilligung nach Buchstabe a.
 
 ###### Art. 2 Durchführungsstelle
@@ -39,9 +39,9 @@ Die gemeinsame Einrichtung führt die Prämienverbilligung nach Artikel 1 Buchst
 
 <sup>1</sup> Anspruch auf Prämienverbilligungen haben versicherte Rentner und Rentnerinnen sowie ihre versicherten Familienangehörigen, wenn die Durchschnittsprämien nach Artikel 7 6 Prozent des massgebenden Einkommens nach Artikel 6 übersteigen.
 
-<sup>2</sup> Als Prämienverbilligungen wird der Betrag ausgerichtet, um den die Durchschnittsprämien den Betrag von 6 Prozent des massgebenden Einkommens übersteigen, höchstens aber der Betrag der tatsächlich für den Rentner oder die Rentnerin geltenden Prämie.[^5]
+<sup>2</sup> Als Prämienverbilligungen wird der Betrag ausgerichtet, um den die Durchschnittsprämien den Betrag von 6 Prozent des massgebenden Einkommens übersteigen, höchstens aber der Betrag der tatsächlich für den Rentner oder die Rentnerin geltenden Prämie.[^4]
 
-<sup>3</sup> Kein Anspruch auf Prämienverbilligungen besteht, wenn das Reinvermögen des Rentners oder der Rentnerin den Wert von 100 000 Franken beziehungsweise 150 000 Franken für Haushalte mit Kindern übersteigt. Dabei sind vom anrechenbaren Vermögen die Kapitalabfindungen der Pensionskassen und anderer Vorsorgeeinrichtungen in Abzug zu bringen und gemäss Artikel 4 Absatz 2 zum Einkommen zu zählen. Bei Familien werden sämtliche Reinvermögen derjenigen Familienangehörigen berücksichtigt, die unter den Geltungsbereich dieser Verordnung fallen.[^6]
+<sup>3</sup> Kein Anspruch auf Prämienverbilligungen besteht, wenn das Reinvermögen des Rentners oder der Rentnerin den Wert von 100 000 Franken beziehungsweise 150 000 Franken für Haushalte mit Kindern übersteigt. Dabei sind vom anrechenbaren Vermögen die Kapitalabfindungen der Pensionskassen und anderer Vorsorgeeinrichtungen in Abzug zu bringen und gemäss Artikel 4 Absatz 2 zum Einkommen zu zählen. Bei Familien werden sämtliche Reinvermögen derjenigen Familienangehörigen berücksichtigt, die unter den Geltungsbereich dieser Verordnung fallen.[^5]
 
 <sup>4</sup> Massgebend für das Reinvermögen, die familiären Verhältnisse und das Wohnland sind die Verhältnisse am 1. Januar des Jahres, für welches Prämienverbilligungen beansprucht werden. Wird der Antrag im Verlaufe eines Jahres gestellt, sind das Reinvermögen, die familiären Verhältnisse und das Wohnland bei Beginn des Anspruchs auf Prämienverbilligungen massgebend.
 
@@ -53,31 +53,31 @@ Die gemeinsame Einrichtung führt die Prämienverbilligung nach Artikel 1 Buchst
 
 Als anrechenbares Einkommen gelten die folgenden Einkünfte:
 
-- a.[^7] sämtliche Renteneinkommen;
+- a.[^6] sämtliche Renteneinkommen;
 - b. Unterhaltsbeiträge;
 - c. Vermögenserträge zugunsten des Rentners oder der Rentnerin;
-- d.[^8]
+- d.[^7]
   Erwerbseinkommen abzüglich:
   - 1. der Schuldzinsen mit Ausnahme der Hypothekarzinsen,
   - 2. der geschuldeten Unterhaltsbeiträge.
 
-<sup>2</sup> Wird anstelle einer Rente eine Kapitalabfindung aus beruflicher Vorsorge ausgerichtet, ist die dieser Kapitalabfindung entsprechende Rente beim Renteneinkommen anzurechnen. Diese Rente wird in Prozenten der Kapitalabfindung berechnet, wobei der Bruttokapitalbetrag massgebend ist. Die Prozentsätze werden gemäss der im Anhang festgelegten Formel nach dem Alter der Versicherten beim Kapitalbezug und dem nach Artikel 14 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^9] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge anwendbaren Umwandlungssatz berechnet. Die Erträge, welche die Kapitalabfindung einbringt, werden nicht den Vermögenserträgen nach Absatz 1 Buchstabe c angerechnet. Die Kapitalabfindung wird nur soweit angerechnet, wie sie noch in Vermögensform vorhanden ist.[^10]
+<sup>2</sup> Wird anstelle einer Rente eine Kapitalabfindung aus beruflicher Vorsorge ausgerichtet, ist die dieser Kapitalabfindung entsprechende Rente beim Renteneinkommen anzurechnen. Diese Rente wird in Prozenten der Kapitalabfindung berechnet, wobei der Bruttokapitalbetrag massgebend ist. Die Prozentsätze werden gemäss der im Anhang festgelegten Formel nach dem Alter der Versicherten beim Kapitalbezug und dem nach Artikel 14 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^8] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge anwendbaren Umwandlungssatz berechnet. Die Erträge, welche die Kapitalabfindung einbringt, werden nicht den Vermögenserträgen nach Absatz 1 Buchstabe c angerechnet. Die Kapitalabfindung wird nur soweit angerechnet, wie sie noch in Vermögensform vorhanden ist.[^9]
 
 <sup>3</sup> Bei Familien werden für die Bestimmung des anrechenbaren Einkommens sämtliche Einkünfte derjenigen Familienangehörigen berücksichtigt, die unter den Geltungsbereich dieser Verordnung fallen.
 
-###### Art. 5[^11] Umrechnungskurse
+###### Art. 5[^10] Umrechnungskurse
 
-Das Reinvermögen gemäss Artikel 3 Absatz 3 und das anrechenbare Einkommen gemäss Artikel 4 werden zum Umrechnungskurs des Bundesamts für Zoll und Grenzsicherheit[^12], der zum Zeitpunkt der Antragstellung gilt, in Schweizer Franken umgerechnet.
+Das Reinvermögen gemäss Artikel 3 Absatz 3 und das anrechenbare Einkommen gemäss Artikel 4 werden zum Umrechnungskurs des Bundesamts für Zoll und Grenzsicherheit[^11], der zum Zeitpunkt der Antragstellung gilt, in Schweizer Franken umgerechnet.
 
 ###### Art. 6 Massgebendes Einkommen
 
 <sup>1</sup> Für die Festsetzung des massgebenden Einkommens wird das anrechenbare Einkommen nach Artikel 4 im Verhältnis des Kaufkraftunterschiedes zwischen der Schweiz und dem Wohnland des Rentners oder der Rentnerin auf die Kaufkraft im Wohnland umgerechnet.
 
-<sup>2</sup> Das Eidgenössische Departement des Innern (Departement) bestimmt jährlich den Umrechnungsfaktor pro Mitgliedstaat der Europäischen Union sowie für Island und Norwegen gestützt auf die entsprechenden Statistiken von internationalen Organisationen.[^13]
+<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) bestimmt jährlich den Umrechnungsfaktor pro Mitgliedstaat der Europäischen Union sowie für Island, Norwegen und das Vereinigte Königreich gestützt auf die entsprechenden Statistiken von internationalen Organisationen.[^12]
 
-###### Art. 7[^14] Durchschnittsprämien
+###### Art. 7[^13] Durchschnittsprämien
 
-Massgebend für die Ermittlung des Anspruchs auf Prämienverbilligungen sind die vom Departement jährlich festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung, welche für Rentner und Rentnerinnen sowie für ihre versicherten Familienangehörigen pro Mitgliedstaat der Europäischen Union sowie in Bezug auf Island und Norwegen gelten.
+Massgebend für die Ermittlung des Anspruchs auf Prämienverbilligungen sind die vom EDI jährlich festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung, welche für Rentner und Rentnerinnen sowie für ihre versicherten Familienangehörigen pro Mitgliedstaat der Europäischen Union sowie in Bezug auf Island, Norwegen und das Vereinigte Königreich gelten.
 
 ###### Art. 8 Antragstellung
 
@@ -85,7 +85,7 @@ Massgebend für die Ermittlung des Anspruchs auf Prämienverbilligungen sind die
 
 <sup>2</sup> Das Formular für die Antragstellung ist bei der gemeinsamen Einrichtung oder bei den zuständigen Auslandsvertretungen zu beziehen.
 
-###### Art. 9[^15] Beginn und Erneuerung des Anspruchs
+###### Art. 9[^14] Beginn und Erneuerung des Anspruchs
 
 <sup>1</sup> Prämienverbilligungsanträge können nur für das laufende Jahr und höchstens für drei Monate rückwirkend gestellt werden. Massgebend für den Zeitpunkt der Antragstellung ist das Datum der Postaufgabe des Formulars.
 
@@ -111,7 +111,7 @@ Massgebend für die Ermittlung des Anspruchs auf Prämienverbilligungen sind die
 
 Die gemeinsame Einrichtung beurteilt den Anspruch auf Prämienverbilligungen während des Jahres neu, wenn sich die familiären Verhältnisse oder das Wohnland des Rentners oder der Rentnerin geändert oder die finanziellen Verhältnisse dauerhaft verändert haben.
 
-###### Art. 13[^16] Erlöschen des Anspruchs auf Prämienverbilligungen
+###### Art. 13[^15] Erlöschen des Anspruchs auf Prämienverbilligungen
 
 Der Anspruch auf Prämienverbilligungen endet am Tag, an dem die Voraussetzungen für den Anspruch auf Prämienverbilligungen nicht mehr erfüllt sind. Die gemeinsame Einrichtung berechnet den Betrag der Prämienverbilligung bis zu diesem Tag und teilt ihn dem Versicherer und der versicherten Person mit.
 
@@ -119,31 +119,31 @@ Der Anspruch auf Prämienverbilligungen endet am Tag, an dem die Voraussetzungen
 
 <sup>1</sup> Die gemeinsame Einrichtung zahlt den jährlichen Betrag der Prämienverbilligungen für jeden Rentner und jede Rentnerin an den Versicherer aus.
 
-<sup>2</sup> Auf die Auszahlung der Prämienverbilligungen sind die Artikel 106*b*–106*e* der Verordnung vom 27. Juni 1995[^17] über die Krankenversicherung sinngemäss anwendbar.[^18]
+<sup>2</sup> Auf die Auszahlung der Prämienverbilligungen sind die Artikel 106*b*–106*e* der Verordnung vom 27. Juni 1995[^16] über die Krankenversicherung sinngemäss anwendbar.[^17]
 
 <sup>3</sup> Beträge unter 50 Franken pro Familie und pro Kalenderjahr werden nicht ausgerichtet.
 
-<sup>4</sup> …[^19]
+<sup>4</sup> …[^18]
 
-###### Art. 15[^20] Rückerstattung
+###### Art. 15[^19] Rückerstattung
 
 Erlöscht der Anspruch auf Prämienverbilligungen, so erhebt der Versicherer den Prämienunterschied bei der versicherten Person. Er erstattet der gemeinsamen Einrichtung die Prämienverbilligung, welche die versicherte Person unrechtmässig bezogen hat.
 
 ###### Art. 16 Auszahlung der Bundesbeiträge
 
-<sup>1</sup> Auf Antrag der gemeinsamen Einrichtung werden die für die Prämienverbilligung benötigten Bundesbeiträge im Rahmen der bewilligten Kredite durch das BAG[^21] ausbezahlt.
+<sup>1</sup> Auf Antrag der gemeinsamen Einrichtung werden die für die Prämienverbilligung benötigten Bundesbeiträge im Rahmen der bewilligten Kredite durch das BAG[^20] ausbezahlt.
 
 <sup>2</sup> Im laufenden Jahr nicht benötigte Bundesbeiträge sind mit den Bundesbeiträgen des Folgejahres zu verrechnen.
 
 ###### Art. 17 Abrechnung und Kontrolle der Verwendung der Bundesbeiträge
 
-<sup>1</sup> Artikel 5 Absätze 1 und 2 sowie Artikel 6 der Verordnung vom 7. November 2007[^22] über den Beitrag des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK) sind in Bezug auf die Abrechnung und Kontrolle der Verwendung der Bundesbeiträge sinngemäss anwendbar.[^23]
+<sup>1</sup> Artikel 5 Absätze 1 und 2 sowie Artikel 6 der Verordnung vom 7. November 2007[^21] über den Beitrag des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK) sind in Bezug auf die Abrechnung und Kontrolle der Verwendung der Bundesbeiträge sinngemäss anwendbar.[^22]
 
-<sup>2</sup> Die Angaben auf dem Formular, welches für die Abrechnung benötigt wird, sind nach den Mitgliedstaaten der Europäischen Union, nach Island und Norwegen und nach den Versicherern zu differenzieren.[^24]
+<sup>2</sup> Die Angaben auf dem Formular, das für die Abrechnung benötigt wird, sind nach den Mitgliedstaaten der Europäischen Union, nach Island, nach Norwegen, nach dem Vereinigten Königreich und nach den Versicherern zu differenzieren.[^23]
 
-###### Art. 18 Vollzug
+###### Art. 18[^24] Vollzug
 
-Das Departement kann zum Vollzug dieser Verordnung nähere Bestimmungen erlassen.
+Das EDI kann zum Vollzug dieser Verordnung nähere Bestimmungen erlassen.
 
 ###### Art. 19[^25]
 
@@ -167,30 +167,30 @@ v = u * r(a) / r(p)
 - u = Mindestumwandlungssatz nach Artikel 14 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^28] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 - r = Jahresrente gemäss dem Rentenalter nach der «Tabelle zur Umrechnung von Kapitalleistungen in lebenslängliche Renten» vom Februar 2006 der Eidgenössischen Steuerverwaltung.[^29]
 
-[^1]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
+[^1]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
 [^2]: SR 832.10
-[^3]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
-[^4]: Ausdruck gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^3]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^4]: Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 6645).
 [^5]: Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 6645).
 [^6]: Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 6645).
-[^7]: Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 6645).
-[^8]: Eingefügt durch Ziff. I der V vom 9. Nov. 2005 (AS 2005 6645). Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^9]: SR 831.40
+[^7]: Eingefügt durch Ziff. I der V vom 9. Nov. 2005 (AS 2005 6645). Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
+[^8]: SR 831.40
+[^9]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
 [^10]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^11]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^13]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
-[^14]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^12]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^13]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^14]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
 [^15]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^16]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^17]: SR 832.102
-[^18]: Fassung gemäss Ziff. II 2 der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^19]: Aufgehoben durch Ziff. II 2 der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3527).
-[^20]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^21]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^22]: SR 832.112.4
-[^23]: Fassung gemäss Art. 9 Abs. 2 der V vom 7. Nov. 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2008 (AS 2007 6071).
-[^24]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
+[^16]: SR 832.102
+[^17]: Fassung gemäss Ziff. II 2 der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^18]: Aufgehoben durch Ziff. II 2 der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3527).
+[^19]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
+[^20]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^21]: SR 832.112.4
+[^22]: Fassung gemäss Art. 9 Abs. 2 der V vom 7. Nov. 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2008 (AS 2007 6071).
+[^23]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^24]: Fassung gemäss Ziff. I 5 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
 [^25]: Aufgehoben durch Ziff. IV 53 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [^26]: AS 2005 6645. Aufgehoben durch Ziff. I der V vom 20. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3901).
 [^27]: SR 831.10
