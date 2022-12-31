@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213461/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/232849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la taxe des véhicules automobiles, des remorques et
 des bateaux (LTVRB)1)
 
 Etat au
-1er janvier 2022
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -618,11 +618,7 @@ Poids total
 (kg)
 
 CO2 * 4 – Age * 15 –
-303
-
-33)
-
-8
+291
 
 10. Voiture automobile légère
 
@@ -723,19 +719,24 @@ Poids total * 0.01
 Poids total
 (kg)
 
-43. Tracteur agricole
-
 124.00
 
 Aucune
 
 Aucun
 
-Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1 er janvier 2020, A du 9
-décembre 2020 (FO 2020 N° 50) avec effet au 1er janvier 2021 et A du 1er novembre 2021 (FO
-2021 N° 44) avec effet au 1er janvier 2022
+Tracteur agricole
+
+33)
+
+8
+
+Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1 er janvier 2021, A du 1er
+novembre 2021 (FO 2021 N° 44) avec effet au 1er janvier 2022 et A du 5 décembre 2022 (FO
+2022 N° 49) avec effet au 1er janvier 2023
 
 761.20
+43.
 50. Machine de travail
 
 173.00
@@ -889,18 +890,17 @@ Aucune
 
 Aucun
 
+9
+
+761.20
+
+86. Remorque motocycle
+
 30.00
 
 Aucune
 
 Aucun
-
-Remorque motocycle
-
-9
-
-761.20
-86.
 
 87. Remorque de travail agricole
 
@@ -942,26 +942,14 @@ Poids total * 0.01
 Poids total
 (kg)
 
+92. Caravane
+
 138.00
 
 Poids total * 0.01
 
 Poids total
 (kg)
-
-90. Remorque
-chose
-
-transport
-
-91. Remorque
-personne
-
-de
-
-transport
-
-92. Caravane
 
 93. Remorque engins de sport
 
@@ -1011,6 +999,8 @@ Aucune
 
 Aucun
 
+99. Remorque
+
 138.00
 
 Poids total * 0.01
@@ -1024,6 +1014,16 @@ Aucune
 
 Aucun
 
+90. Remorque
+chose
+
+transport
+
+91. Remorque
+personne
+
+transport
+
 95 Semi-remorque
 choses
 
@@ -1034,10 +1034,11 @@ de personnes
 
 transports
 
-99. Remorque
 Cyclomoteurs
 
 10
+
+de
 
 761.20
 Les plaques professionnelles sont taxées avec les forfaits suivants:
