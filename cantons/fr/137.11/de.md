@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7383/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/8405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Anwaltsberuf
 
 (AnwV)
 
-vom 01.07.2003 (Fassung in Kraft getreten am 01.02.2022)
+vom 01.07.2003 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des Gesetzes über den Anwaltsberuf.
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Gesetzes über den Anwaltsberuf[^1].
 
 <sup>2</sup> Sie regelt im Besonderen:
 
@@ -42,7 +42,7 @@ beschliesst:
 
 <sup>3</sup> …
 
-###### Art. 2 Anwaltskommission (Art. 3, 4 und 5 AnwG) – Organisation
+###### Art. 2 Anwaltskommission (Art. 3, 4 und 5 AnwG[^2]) – Organisation
 
 <sup>1</sup> Die Anwaltskommission bezeichnet aus ihren Mitgliedern zwei Vizepräsidentinnen oder Vizepräsidenten; die eine Person muss französischer, die andere deutscher Sprache sein.
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>5</sup> Die Anwaltskommission hat ihre Adresse beim Amt für Justiz.
 
-###### Art. 3 Anwaltskommission (Art. 3, 4 und 5 AnwG) – Tätigkeit
+###### Art. 3 Anwaltskommission (Art. 3, 4 und 5 AnwG[^3]) – Tätigkeit
 
 <sup>1</sup> Die Anwaltskommission wird von ihrer Präsidentin oder ihrem Präsidenten nach Bedarf einberufen, jedoch mindestens einmal im Halbjahr oder wenn drei ihrer Mitglieder es verlangen.
 
@@ -68,7 +68,7 @@ beschliesst:
 - d) Erteilung von Praktikumsbewilligungen und Bewilligungen für eine verkürzte Praktikumsdauer;
 - e) Entscheide über die Zweckmässigkeit der Veröffentlichung eines durch die Aufsichtsbehörde eines anderen Kantons mitgeteilten vorsorglich angeordneten oder befristeten Berufsausübungsverbotes.
 
-###### Art. 4 Anwaltskommission (Art. 3, 4 und 5 AnwG) – Beratendes Organ
+###### Art. 4 Anwaltskommission (Art. 3, 4 und 5 AnwG[^4]) – Beratendes Organ
 
 <sup>1</sup> Die Anwaltskommission wird von der Sicherheits-, Justiz- und Sportdirektion und vom Staatsrat in allen Belangen in Zusammenhang mit dem Anwaltsberuf zu Rate gezogen. Sie kann in den Bereichen ihrer Zuständigkeit Vorschläge unterbreiten.
 
@@ -88,7 +88,7 @@ beschliesst:
 
 # 2 Register und Liste
 
-###### Art. 5 Allgemeines (Art. 9 und 10 AnwG)
+###### Art. 5 Allgemeines (Art. 9 und 10 AnwG[^5])
 
 <sup>1</sup> Das Register und die Liste werden in Form von Aktenheften geführt; sie enthalten die mitgeteilten Daten sowie die eingereichten Bescheinigungen und Dokumente. Die darin enthaltenen Daten haben Beweiskraft.
 
@@ -110,7 +110,7 @@ beschliesst:
 
 <sup>3</sup> Das Amt für Justiz überprüft von Amtes wegen, ob alle notwendigen Dokumente und Informationen eingereicht wurden.
 
-###### Art. 7 Berufshaftpflichtversicherung (Art. 12 Bst. f BGFA)
+###### Art. 7 Berufshaftpflichtversicherung (Art. 12 Bst. f BGFA[^6])
 
 <sup>1</sup> Die im Register eingetragenen Personen haben den Nachweis zu erbringen, dass sie eine Berufshaftpflichtversicherung in der Höhe von mindestens 1 Million Franken abgeschlossen haben. Dem Amt für Justiz ist eine entsprechende Bescheinigung zu übermitteln.
 
@@ -124,7 +124,7 @@ beschliesst:
 
 <sup>3</sup> Artikel 7 gilt sinngemäss für die Berufshaftpflichtversicherung.
 
-###### Art. 9 Informationspflicht (Art. 12 Bst. j BGFA)
+###### Art. 9 Informationspflicht (Art. 12 Bst. j BGFA[^7])
 
 <sup>1</sup> Die im Register oder in der Liste eingetragenen Personen teilen dem Amt für Justiz schriftlich und unverzüglich jede Änderung der verzeichneten Daten mit.
 
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>2</sup> Die Eintragungen in der Liste werden der zuständigen Stelle des Herkunftstaates der eingetragenen Person mitgeteilt.
 
-###### Art. 11 Streichung (Art. 14 AnwG)
+###### Art. 11 Streichung (Art. 14 AnwG[^8])
 
 <sup>1</sup> Die im Register oder in der Liste eingetragene Person kann jederzeit die Streichung ihrer Eintragung verlangen; die Streichung wird gemäss Artikel 13 des Gesetzes veröffentlicht.
 
@@ -144,7 +144,7 @@ beschliesst:
 
 # 3 Anwaltspraktikum
 
-###### Art. 12 Einzureichende Dokumente (Art. 18 AnwG)
+###### Art. 12 Einzureichende Dokumente (Art. 18 AnwG[^9])
 
 <sup>1</sup> Die betreffende Person richtet ihr Gesuch um Erteilung einer Bewilligung schriftlich an die Anwaltskommission. Folgende Dokumente sind beizulegen:
 
@@ -153,7 +153,7 @@ beschliesst:
 - c) ein Strafregisterauszug oder eine entsprechende Bescheinigung;
 - d) eine Bescheinigung des Betreibungsamtes und des Konkursamtes.
 
-###### Art. 13 Praktikantenregister (Art. 19 AnwG)
+###### Art. 13 Praktikantenregister (Art. 19 AnwG[^10])
 
 <sup>1</sup> Das Praktikantenregister enthält zusätzlich zu den Dokumenten nach Artikel 12 folgende Daten:
 
@@ -166,7 +166,7 @@ beschliesst:
 
 <sup>3</sup> Das Amt für Justiz veröffentlicht im Internet den Namen und Vornamen der Anwaltspraktikantinnen und -praktikanten, den Namen des Anwaltsbüros, in dem das Praktikum absolviert wird, sowie das Datum des Ablaufs der Praktikumsbewilligung.
 
-###### Art. 14 Teilzeit und Praktikumsunterbrüche (Art. 20 und 21 AnwG)
+###### Art. 14 Teilzeit und Praktikumsunterbrüche (Art. 20 und 21 AnwG[^11])
 
 <sup>1</sup> Die Anwaltskommission kann ausnahmsweise bewilligen, dass ein Praktikum in Teilzeit absolviert wird. Bei Teilzeit verlängert sich die Praktikumsdauer entsprechend.
 
@@ -180,13 +180,13 @@ beschliesst:
 
 # 4 Disziplinarverfahren
 
-###### Art. 16 Anzeige (Art. 32 und 33 AnwG)
+###### Art. 16 Anzeige (Art. 32 und 33 AnwG[^12])
 
 <sup>1</sup> Jede Person, die sich über eine Verletzung der Berufspflichten oder der Bestimmungen des Anwaltsgesetzes durch eine Anwältin oder einen Anwalt beschweren will, kann sich an die Anwaltskommission wenden.
 
 <sup>2</sup> Erscheint die Anzeige nicht von vornherein unbegründet, so informiert die Anwaltskommission die Anwältin oder den Anwalt über die Vorwürfe und fordert sie oder ihn auf, sich dazu zu äussern.
 
-<sup>3</sup> Der summarische Entscheid über die Nichtweiterverfolgung nach Artikel 33 AnwG muss innert drei Monaten getroffen werden.
+<sup>3</sup> Der summarische Entscheid über die Nichtweiterverfolgung nach Artikel 33 AnwG[^13] muss innert drei Monaten getroffen werden.
 
 <sup>4</sup> Der anzeigenden Person wird mitgeteilt, ob ihrer Anzeige Folge gegeben wurde oder nicht.
 
@@ -198,7 +198,7 @@ beschliesst:
 
 <sup>1</sup> Wenn wichtige Gründe vorliegen und ein Berufsausübungsverbot wahrscheinlich erscheint, kann die Anwaltskommission ein vorsorgliches Berufsausübungsverbot aussprechen.
 
-###### Art. 19 Entscheid (Art. 33 und 36 AnwG)
+###### Art. 19 Entscheid (Art. 33 und 36 AnwG[^14])
 
 <sup>1</sup> Die von der Anwaltskommission getroffenen Entscheide werden begründet und den betroffenen Anwältinnen oder Anwälten mitgeteilt.
 
@@ -328,6 +328,17 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 
 <sup>1</sup> Die Frist, in der gemäss dem Gesetz über die Verwaltungsrechtspflege Beschwerde eingereicht werden kann, beginnt mit der Zustellung des Protokollauszugs zu laufen, der den Misserfolg festhält.
 
+###### Art. 19n Prüfungsbetrug
+
+<sup>1</sup> Einen Prüfungsbetrug begeht, wer die Prüfungsresultate in unzulässiger Weise beeinflusst oder zu beeinflussen versucht, namentlich wer:
+
+- a) während der schriftlichen oder mündlichen Prüfung nicht erlaubte Mittel verwendet oder zu verwenden versucht;
+- b) während der schriftlichen oder mündlichen Prüfung die Hilfe Dritter oder anderer Kandidatinnen oder Kandidaten in Anspruch nimmt oder solche Handlungen versucht.
+
+<sup>2</sup> Prüfungsbetrug wird mit dem Ausschluss von der Examenssession und einem Misserfolg bei den Prüfungen bestraft.
+
+<sup>3</sup> Der Misserfolg und der Ausschluss von der Examenssession wegen Betrug werden in einem Entscheid der Prüfungskommission festgehalten.
+
 # 5 Gebühren
 
 ###### Art. 20
@@ -411,6 +422,7 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 | 14.12.2021 | Art. 19h Abs. 2 | geändert | 01.01.2022 | 2021_182 |
 | 14.12.2021 | Art. 19k Abs. 5 | aufgehoben | 01.01.2022 | 2021_182 |
 | 18.02.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
+| 02.11.2022 | Art. 19n | eingefügt | 01.01.2023 | 2022_112 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -449,4 +461,20 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 | Art. 19l | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Abschnitt 4a.4 | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19m | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19n | eingefügt | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 20 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+
+[^1]: SGF 137.1
+[^2]: SGF 137.1
+[^3]: SGF 137.1
+[^4]: SGF 137.1
+[^5]: SGF 137.1
+[^6]: SR 935.61
+[^7]: SR 935.61
+[^8]: SGF 137.1
+[^9]: SGF 137.1
+[^10]: SGF 137.1
+[^11]: SGF 137.1
+[^12]: SGF 137.1
+[^13]: SGF 137.1
+[^14]: SGF 137.1
