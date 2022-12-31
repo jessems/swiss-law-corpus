@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.14"
 title: "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215581/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/238300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17262"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über Berichterstattung, Rechnung und Eigenkapital der
 Universität St.Gallen
-vom 8. Dezember 2015 (Stand 1. Januar 2022)
+vom 8. Dezember 2015 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -68,7 +68,7 @@ Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3823 ff.; in Vollzu
 nGS 2016-005
 
 217.14
-Sie wird nach Massgabe des Obligationenrechts 3 und den Vorgaben der Schweizerischen Hochschulkonferenz geführt.*
+Sie wird nach Massgabe des Obligationenrechts3 und den Vorgaben der Schweizerischen Hochschulkonferenz geführt.*
 2
 
 3
@@ -82,7 +82,7 @@ Art. 4
 
 Anhang zur Jahresrechnung
 
-Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht 4,
+Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht4,
 einen Rückstellungsspiegel sowie Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Universität.*
 1
 
@@ -96,6 +96,19 @@ Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden der Regierung 
 Die Regierung nimmt den Geschäftsbericht und die Jahresrechnung zur Kenntnis.
 2
 
+Art. 5a*
+
+Kostenrechnung
+
+Die Universität führt eine Kostenrechnung. Diese erfüllt wenigstens die Anforderungen der Schweizerischen Hochschulkonferenz.5
+1
+
+Für Teilbereiche, in denen aus Mitteln unternehmerischer Tätigkeit funktions-,
+erfolgs- oder leistungsabhängige Zusatzauszahlungen zur Grundbesoldung oder
+andere monetäre Anreize vorgesehen sind, erfolgt die Verrechnung von Kosten zu
+Vollkosten.
+2
+
 2. Bericht zur Leistungsperiode
 Art. 6
 
@@ -105,13 +118,27 @@ Inhalt
 
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des
 Staatsbeitrags informiert über die Leistungserbringung und Mittelverwendung in
-der gesamten Leistungsperiode. 5
+der gesamten Leistungsperiode.6
 1
 
 2
 
-Er enthält zumindest die Kennzahlen nach Anhang 2 dieses Erlasses.
+3
+4
+5
+6
 
+2
+
+Er enthält zumindest die Kennzahlen nach Anhang 2 dieses Erlasses.
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Kostenrechnungsmodell für universitäre Hochschulen.
+Art. 46sexies Abs. 2 Bst. b UG.
+
+217.14
 Art. 7
 
 Frist zur Einreichung
@@ -119,20 +146,6 @@ Frist zur Einreichung
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des
 Staatsbeitrags wird der Regierung bis Ende Juni des letzten Jahres der Leistungsperiode vorgelegt.
 1
-
-3
-4
-5
-
-2
-
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Art. 46sexies Abs. 2 Bst. b UG.
-
-217.14
 
 II. Eigenkapital
 Art. 8
@@ -175,7 +188,7 @@ Ist das Grundkapital zu Beginn der Leistungsperiode tiefer als der Zielwert nach
 Abs. 2 dieser Bestimmung, kann der Leistungsauftrag:*
 a) eine Erhöhung des Staatsbeitrags zur Aufstockung des Grundkapitals vorsehen;
 b) die Unterdeckung bei der Festlegung von Kriterien für das Eintreten unvorhersehbarer Entwicklungen oder ausserordentlicher Umstände nach Art.
-46quinquies Abs. 3 des Gesetzes über die Universität St.Gallen vom 26. Mai 19886
+46quinquies Abs. 3 des Gesetzes über die Universität St.Gallen vom 26. Mai 19887
 berücksichtigen.
 3
 
@@ -184,21 +197,21 @@ Abs. 2 dieser Bestimmung, wird der übersteigende Teil dem Entwicklungskapital
 nach Art. 12 Abs. 1bis Bst. a dieses Erlasses zugewiesen.*
 4
 
-Art. 11
-1
-
-6
-
-Fondskapital
-a) Zweck und Gliederung*
-
-Das Fondskapital dient der Finanzierung besonderer Aufgaben.
+7
 
 sGS 217.11.
 
 3
 
 217.14
+Art. 11
+1
+
+Fondskapital
+a) Zweck und Gliederung*
+
+Das Fondskapital dient der Finanzierung besonderer Aufgaben.
+
 Es umfasst:
 a)* das Eigenkapital aus Zuwendungen von Dritten mit einer unabänderlichen
 Zweckbestimmung;
@@ -210,6 +223,23 @@ d)* das Eigenkapital, soweit es durch Beschluss des Universitätsrates einem kla
 Zweck zugeordnet wurde und die Zuweisung von der Regierung genehmigt
 wurde.
 2
+
+Art. 11a*
+
+b) besondere Bestimmungen für das Eigenkapital der Institute, Forschungsstellen und der Executive School
+
+Die Summe des Eigenkapitals nach Art. 11 Abs. 2 Bst. b und c dieses Erlasses darf
+am Ende der Leistungsperiode 120 Prozent des selbsterwirtschafteten Umsatzes aller darin konsolidierten Teilbereiche nicht übersteigen.
+1
+
+Berechnet wird die Obergrenze nach Abs. 1 dieser Bestimmung als Durchschnitt
+der selbsterwirtschafteten Umsätze der vier Jahre, die dem letzten Jahresabschluss
+der Leistungsperiode vorangehen.
+2
+
+Soweit dieser Erlass nichts anderes vorsieht, regelt der Universitätsrat die Einzelheiten zum Eigenkapital der Institute, Forschungsstellen und der Executive School
+und stellt deren Einhaltung sicher.
+3
 
 Art. 11b*
 
@@ -226,8 +256,11 @@ Art. 11a Abs. 1 dieses Erlasses übersteigen.
 
 3
 
+4
+
 Der Universitätsrat regelt die Einzelheiten.
 
+217.14
 Art. 12
 
 Freies Kapital
@@ -258,9 +291,6 @@ a) innerhalb der Leistungsperiode
 Der Jahreserfolg (Ertrags- oder Aufwandüberschuss) wird innerhalb der Leistungsperiode vorgetragen.
 1
 
-4
-
-217.14
 Art. 14*
 
 b) am Ende der Leistungsperiode
@@ -295,6 +325,7 @@ Art. 3, Abs. 1
 Art. 3, Abs. 2
 Art. 4, Abs. 1
 Art. 5, Abs. 1
+Art. 5a
 Art. 9, Abs. 1, bbis)
 Art. 10, Abs. 2
 Art. 10, Abs. 3
@@ -302,6 +333,7 @@ Art. 10, Abs. 4
 Art. 11
 Art. 11, Abs. 2, a)
 Art. 11, Abs. 2, d)
+Art. 11a
 Art. 11b
 Art. 12, Abs. 1
 Art. 12, Abs. 1bis
@@ -320,12 +352,14 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
 Artikeltitel geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -348,9 +382,11 @@ nGS-Fundstelle
 2022-023
 2022-023
 2022-023
+2022-023
 
 Erlassdatum
 08.12.2015
+05.04.2022
 05.04.2022
 05.04.2022
 05.04.2022
@@ -367,6 +403,7 @@ Vollzugsbeginn
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -385,7 +422,9 @@ Vollzugsbeginn
 2022-023
 2022-023
 2022-023
+2022-023
 
+05.04.2022
 05.04.2022
 05.04.2022
 05.04.2022
@@ -401,6 +440,7 @@ Vollzugsbeginn
 
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -425,13 +465,15 @@ Erlassdatum
 05.04.2022
 05.04.2022
 
+6
+
 Vollzugsbeginn
 01.01.2016
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -443,22 +485,11 @@ Art. 3, Abs. 1
 Art. 3, Abs. 2
 Art. 4, Abs. 1
 Art. 5, Abs. 1
+Art. 5a
 Art. 9, Abs. 1, bbis)
 Art. 10, Abs. 2
 Art. 10, Abs. 3
 Art. 10, Abs. 4
-Art. 11
-
-05.04.2022
-05.04.2022
-
-01.01.2022
-01.01.2022
-
-Art. 11, Abs. 2, a)
-Art. 11, Abs. 2, d)
-
-6
 
 Änderungstyp
 Grunderlass
@@ -467,12 +498,10 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
-Artikeltitel geändert
-geändert
-geändert
 
 nGS-Fundstelle
 2016-005
@@ -485,11 +514,15 @@ nGS-Fundstelle
 2022-023
 2022-023
 2022-023
-2022-023
-2022-023
 
 217.14
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+05.04.2022
+01.01.2022
+Art. 11
+05.04.2022
+05.04.2022
+05.04.2022
 05.04.2022
 05.04.2022
 05.04.2022
@@ -501,7 +534,9 @@ Erlassdatum
 05.04.2022
 05.04.2022
 
-Vollzugsbeginn
+01.01.2022
+01.01.2022
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -513,7 +548,9 @@ Vollzugsbeginn
 01.01.2022
 01.01.2022
 
-Bestimmung
+Art. 11, Abs. 2, a)
+Art. 11, Abs. 2, d)
+Art. 11a
 Art. 11b
 Art. 12, Abs. 1
 Art. 12, Abs. 1bis
@@ -526,6 +563,10 @@ Anhang 2
 Anhang 3
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -538,6 +579,10 @@ Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
+2022-023
+2022-023
+2022-023
+2022-023
 2022-023
 2022-023
 2022-023
