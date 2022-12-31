@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.15"
 title: "Gesetz über das Universitätsspital Zürich"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/131507/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23396"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ dadurch die Erfüllung der kantonalen Leistungsaufträge und die dafür
 zur Verfügung gestellten Mittel nicht beeinträchtigt werden.
 §§ 4 und 5.13
 
-1. 1. 18 - 99
+1. 1. 23 - 119
 
 1
 
@@ -126,7 +126,7 @@ II. Organe des Universitätsspitals
 Regierungsrat bestimmt die Mitgliederzahl.
 a.16 Zusammensetzung
 
-1. 1. 18 - 99
+1. 1. 23 - 119
 
 3
 
@@ -197,22 +197,35 @@ können in Einzelfällen Arbeitsverträge nach Privatrecht abgeschlossen werden.
 2 Für das öffentlich-rechtlich angestellte Personal gelten die für das
 Staatspersonal anwendbaren Bestimmungen. Das Personalreglement
 kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
-§ 14.11 Die Erwirtschaftung und die Verwendung von ärztlichen Ärztliche
-Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare
-Zusatzhonorare8.
-§ 15. 1 Das Personal wird bei der BVK Personalvorsorge des Berufliche
-Vorsorge
-Kantons Zürich versichert.14
-2 Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband
-Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
+3 Für das ärztliche Personal ab Stufe Oberärztin und Oberarzt (ärztliches Kader) kann das Personalreglement8 zudem abweichende Regelungen betreffend Vergütung und Beendigung des Arbeitsverhältnisses
+vorsehen.17
+§ 14.18 1 Das Personalreglement8 legt die höchstens zulässige Ge- Vergütung
+samtvergütung der Angehörigen des ärztlichen Kaders fest. Die Gesamt- des ärztlichen
+Kaders
+vergütung darf 1 Mio. Franken pro Jahr nicht übersteigen.
+2 Die Vergütung kann einen variablen Bestandteil enthalten. Dieser beträgt höchstens 30% der Gesamtvergütung.
 
-1. 1. 18 - 99
+1. 1. 23 - 119
 
 5
 
 813.15
 
 Gesetz über das Universitätsspital Zürich (USZG)
+
+3 Der variable Bestandteil wird durch folgende Faktoren bestimmt,
+die höchstens zum genannten Anteil berücksichtigt werden können:
+a. Qualität des Spitals und der Klinik bis zu 60%,
+b. wirtschaftlicher Erfolg des Spitals und der Klinik bis zu 60%,
+c. individuelle Leistung der oder des Angestellten bis zu 60%.
+
+Berufliche
+Vorsorge
+
+§ 15. 1 Das Personal wird bei der BVK Personalvorsorge des
+Kantons Zürich versichert.14
+2 Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband
+Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
 D. Mittel
 Dotationskapital und
@@ -222,7 +235,13 @@ weitere Mittel
 2 Der Kanton kann dem Universitätsspital für bestimmte Zwecke
 weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung
 vom 9. Januar 20065.
-§ 17.13
+
+Erträge aus
+ärztlichen
+Zusatzleistungen
+
+§ 17.13, 17 1 Erträge aus ärztlichen Zusatzleistungen für Patientinnen und Patienten fliessen in die Betriebsrechnung des Spitals.
+2 5% bis 10% dieser Erträge werden für Einmalzulagen des nichtärztlichen und des nicht zum ärztlichen Kader gehörenden Personals eingesetzt.
 
 Finanzierung
 weiterer
@@ -241,26 +260,6 @@ regelt die Einzelheiten der Baurechte vertraglich.
 3 Das Baurecht endet an denjenigen Grundstücken vorzeitig, die
 für die Erfüllung des gesetzlichen Auftrags und des Leistungsauftrags
 des Universitätsspitals nicht mehr benötigt werden.
-4 Die Übertragung eines Baurechts auf Dritte ist nur in Ausnahmefällen zulässig. Sie unterliegt der Genehmigung durch den Regierungsrat und den Kantonsrat.
-5 Die Vermietung von Bauten an Dritte ist in der Investitions- und
-Immobilienplanung auszuweisen.
-
-Strategische
-Koordination
-
-§ 22 a.15 Das Universitätsspital koordiniert die Planung seiner Immobilien mit jener des Regierungsrates.
-§ 23.13
-
-Fremdmittel
-
-§ 24.16 Das Universitätsspital darf in dem in der Eigentümerstrategie festgelegten Rahmen Fremdmittel aufnehmen.
-
-E. Rechnungslegung und Rechnungsführung16
-Rechnungslegung
-
-§ 25.16 Das Universitätsspital führt seine Rechnung nach einem
-anerkannten Rechnungslegungsstandard. Der Regierungsrat legt den
-Standard fest.
 
 6
 
@@ -268,6 +267,20 @@ Gesetz über das Universitätsspital Zürich (USZG)
 
 813.15
 
+4 Die Übertragung eines Baurechts auf Dritte ist nur in Ausnahmefällen zulässig. Sie unterliegt der Genehmigung durch den Regierungsrat und den Kantonsrat.
+5 Die Vermietung von Bauten an Dritte ist in der Investitions- und
+Immobilienplanung auszuweisen.
+
+§ 22 a.15 Das Universitätsspital koordiniert die Planung seiner Im- Strategische
+Koordination
+mobilien mit jener des Regierungsrates.
+§ 23.13
+§ 24.16 Das Universitätsspital darf in dem in der Eigentümerstra- Fremdmittel
+tegie festgelegten Rahmen Fremdmittel aufnehmen.
+
+E. Rechnungslegung und Rechnungsführung16
+§ 25.16 Das Universitätsspital führt seine Rechnung nach einem Rechnungsanerkannten Rechnungslegungsstandard. Der Regierungsrat legt den legung
+Standard fest.
 § 26.16 Das Universitätsspital erstellt jährlich eine mittelfristige Finanzplanung
 Planerfolgsrechnung und eine mittelfristige Planbilanz und informiert
 den Regierungsrat darüber.
@@ -286,23 +299,7 @@ der SpitalSpitalrat angefochten werden.
 direktion
 2 Gegen Rekursentscheide der Spitaldirektion ist der Rekurs an
 den Spitalrat nur zulässig, wenn der Weiterzug an das Verwaltungsgericht ausgeschlossen ist.
-§ 30. Anordnungen des Spitalrates können mit Beschwerde beim Anordnungen
-Verwaltungsgericht angefochten werden. Der Rekurs an den Regie- des Spitalrates
-rungsrat ist in jedem Fall ausgeschlossen.
-§ 31. 1 Der Spitalrat regelt im Spitalstatut die erstinstanzliche Verfahren und
-Entscheidbefugnis der Organe und Organisationseinheiten des Uni- Zuständigkeiten
-versitätsspitals.
-2 Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine
-aufschiebende Wirkung zu.
-3 Im Übrigen richtet sich das Verfahren nach den Vorschriften des
-Verwaltungsrechtspflegegesetzes3, unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung7.
-
-G. Schluss- und Übergangsbestimmungen
-§ 32. 1 Mit Inkrafttreten dieses Gesetzes
-Betriebs1. führt die selbstständige öffentlich-rechtliche Anstalt den Betrieb übernahme
-des heutigen Universitätsspitals weiter,
-
-1. 1. 18 - 99
+1. 1. 23 - 119
 
 7
 
@@ -310,15 +307,46 @@ des heutigen Universitätsspitals weiter,
 
 Gesetz über das Universitätsspital Zürich (USZG)
 
-2. gehen die Rechte und Pflichten des heutigen Universitätsspitals,
+Anordnungen
+des Spitalrates
+
+§ 30. Anordnungen des Spitalrates können mit Beschwerde beim
+Verwaltungsgericht angefochten werden. Der Rekurs an den Regierungsrat ist in jedem Fall ausgeschlossen.
+
+Verfahren und
+Zuständigkeiten
+
+§ 31. 1 Der Spitalrat regelt im Spitalstatut die erstinstanzliche
+Entscheidbefugnis der Organe und Organisationseinheiten des Universitätsspitals.
+2 Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine
+aufschiebende Wirkung zu.
+3 Im Übrigen richtet sich das Verfahren nach den Vorschriften des
+Verwaltungsrechtspflegegesetzes3, unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung7.
+
+G. Schluss- und Übergangsbestimmungen
+Betriebsübernahme
+
+1.
+2.
+
+3.
+
+1.
+2.
+
+§ 32. 1 Mit Inkrafttreten dieses Gesetzes
+führt die selbstständige öffentlich-rechtliche Anstalt den Betrieb
+des heutigen Universitätsspitals weiter,
+gehen die Rechte und Pflichten des heutigen Universitätsspitals,
 insbesondere das Eigentum an den Betriebseinrichtungen, auf die
 selbstständige öffentlich-rechtliche Anstalt über, vorbehalten bleibt
 das Eigentum an den Liegenschaften,
-3. gehen die Rechtsverhältnisse des heutigen Universitätsspitals, insbesondere die Anstellungsverhältnisse, auf die selbstständige öffentlich-rechtliche Anstalt über.
+gehen die Rechtsverhältnisse des heutigen Universitätsspitals, insbesondere die Anstellungsverhältnisse, auf die selbstständige öffentlich-rechtliche Anstalt über.
 2 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
-1. legt der Regierungsrat die Eröffnungsbilanz fest,
-2. wählt der Regierungsrat den Spitalrat, dessen erste Amtsperiode
+legt der Regierungsrat die Eröffnungsbilanz fest,
+wählt der Regierungsrat den Spitalrat, dessen erste Amtsperiode
 am 30. Juni 2011 endet.
+
 Weitergeltendes Recht
 
 § 33. Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente.
@@ -329,30 +357,24 @@ Weitergeltendes Recht
 a. Das Gesundheitsgesetz vom 4. November 19626: . . .10
 b. Das Universitätsgesetz vom 15. März 19984: . . .10
 
-Übergangsbestimmungen zur Änderung vom 12. Juni 2017
-(OS 72, 549)
-Bewertung der
-Immobilien
-
-I. Die zum Zeitpunkt der Einräumung der Baurechte gemäss
-§ 22 auf den betroffenen Grundstücken stehenden Bauten und Anlagen werden zu Buchwerten in das Eigentum des Universitätsspitals
-übertragen.
-
-Eröffnungsbilanz
-
-II. 1 Auf den Zeitpunkt der Übertragung der Bauten und Anlagen
-auf das Universitätsspital legt der Regierungsrat für dieses eine Eröffnungsbilanz mit einer Eigenkapitalquote von höchstens 60% fest.
-2 Die auf das Universitätsspital übergehenden Werte werden bis
-zum Erreichen dieser Eigenkapitalquote, höchstens aber bis zum Buchwert, als Dotationskapital eingebracht oder der Reserve zugewiesen.
-Im Übrigen werden sie gegen eine Darlehensforderung des Kantons
-übertragen.
-
 8
 
 Gesetz über das Universitätsspital Zürich (USZG)
 
 813.15
 
+Übergangsbestimmungen zur Änderung vom 12. Juni 2017
+(OS 72, 549)
+I. Die zum Zeitpunkt der Einräumung der Baurechte gemäss Bewertung der
+§ 22 auf den betroffenen Grundstücken stehenden Bauten und Anla- Immobilien
+gen werden zu Buchwerten in das Eigentum des Universitätsspitals
+übertragen.
+II. 1 Auf den Zeitpunkt der Übertragung der Bauten und Anlagen Eröffnungsauf das Universitätsspital legt der Regierungsrat für dieses eine Eröff- bilanz
+nungsbilanz mit einer Eigenkapitalquote von höchstens 60% fest.
+2 Die auf das Universitätsspital übergehenden Werte werden bis
+zum Erreichen dieser Eigenkapitalquote, höchstens aber bis zum Buchwert, als Dotationskapital eingebracht oder der Reserve zugewiesen.
+Im Übrigen werden sie gegen eine Darlehensforderung des Kantons
+übertragen.
 III. 1 Das Darlehen gemäss Ziff. II Abs. 2 wird zum internen Zins- Verzinsung und
 Amortisation
 satz des Kantons verzinst.
@@ -360,6 +382,9 @@ satz des Kantons verzinst.
 Wertverlust der Bauten und Anlagen bei Anwendung branchenüblicher
 Abschreibungssätze zu entsprechen. Darüber hinausgehende Amortisationen sind unter Einhaltung einer Kündigungsfrist von 30 Tagen auf
 Ende eines Monats möglich.
+
+Übergangsbestimmung zur Änderung vom 5. Juli 2021 (OS 76, 612)
+Das Universitätsspital führt das neue Anstellungs- und Vergütungssystem gemäss §§ 13 Abs. 3, 14 und 17 kostenneutral ein.
 
 1
 
@@ -370,9 +395,21 @@ ABl 2003, 126.
 5 LS 611.
 6 LS 810.1.
 7 LS 813.13.
-8 LS 813.14.
-9 LS 813.20.
-10 Text siehe OS 61, 426.
+8 LS 813.152.
+2
+
+1. 1. 23 - 119
+
+9
+
+813.15
+
+9
+
+Gesetz über das Universitätsspital Zürich (USZG)
+
+LS 813.20.
+Text siehe OS 61, 426.
 11 Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft
 seit 1. Januar 2008.
 12 Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
@@ -386,8 +423,10 @@ die Verselbstständigung der Versicherungskasse für das Staatspersonal vom
 seit 1. Januar 2018.
 16 Fassung gemäss G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft
 seit 1. Januar 2018.
-2
+17 Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS
+76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+18 Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS
+76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+10
 
-1. 1. 18 - 99
-
-9
+10
