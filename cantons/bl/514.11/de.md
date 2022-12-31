@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "514.11"
 title: "Verordnung über die Investitionshilfen in der Landwirtschaft"
 lang: "de"
-version: "2021-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/514.11/versions/3271/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/514.11/versions/3470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2297"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Investitionshilfen in der Landwirtschaft
 
-Vom 26.01.1999 (Stand 01.05.2021)
+Vom 26.01.1999 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -40,6 +40,8 @@ beschliesst:
 <sup>2</sup> Gesuche um Unterstützung nach § 1 sind schriftlich an den Ebenrain zu richten. \*
 
 <sup>3</sup> Der Ebenrain bereitet die Entscheide der Kommission vor. \*
+
+<sup>4</sup> Der Ebenrain führt die Landwirtschaftliche Kreditkasse mit eigenständiger Rechnung gemäss § 10. Er weist diese integral in der Rechnung des Ebenrain aus. \*
 
 ###### § 3 Investitionshilfekommission
 
@@ -209,6 +211,7 @@ GS 33.0578
 | 16.03.2021 | 01.05.2021 | § 11 Abs. 2 | geändert | GS 2021.031 |
 | 16.03.2021 | 01.05.2021 | § 12 Abs. 2 | geändert | GS 2021.031 |
 | 16.03.2021 | 01.05.2021 | § 12 Abs. 3 | geändert | GS 2021.031 |
+| 06.12.2022 | 01.01.2023 | § 2 Abs. 4 | eingefügt | GS 2022.100 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -220,6 +223,7 @@ GS 33.0578
 | § 2 Abs. 1 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 2 Abs. 2 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 2 Abs. 3 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
+| § 2 Abs. 4 | 06.12.2022 | 01.01.2023 | eingefügt | GS 2022.100 |
 | § 4 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | GS 38.347 |
 | § 4 Abs. 3 | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
 | § 6 Abs. 1 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
