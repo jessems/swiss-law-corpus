@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/223532/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/234694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das öffentliche Baurecht1)
 (Planungs- und Baugesetz, PBG)
-vom 21. Mai 2014 (Stand 1. November 2020)
+vom 21. Mai 2014 (Stand 1. Januar 2023)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 21, 22, 60 der Kantonsverfassung, in Ausführung des
@@ -132,7 +132,7 @@ Als vorspringender Gebäudeteil gilt ein Gebäudeteil, der: *
 höchstens 1.3 m über die Fassadenflucht hinausragt;
 2.
 höchstens eine Ausdehnung von 40 Prozent des zugehörigen
-Fas-sadenabschnitts aufweist; und
+Fassadenabschnitts aufweist; und
 3.
 nicht in den minimalen Grenzabstand von 3 m gemäss Art. 110
 Abs. 2 beziehungsweise in die speziellen Grenzabstände gemäss
@@ -1448,9 +1448,8 @@ Art. 60
 
 ►Verkehrszone◄
 
-Öffentliche Strassen gemäss Art. 4 des Strassengesetzes13), die im
-Strassenverzeichnis aufgeführt sind, sowie Plätze, öffentliche Abstellplätze, Bushaltestellen, Bahnanlagen, Bahnstationen ohne Fremdnutzungen und dergleichen, sind nach ihrer Fertigstellung im Nutzungsplan
-einer Verkehrszone zuzuweisen.
+Flächen der Grund-, Grob- und Feinerschliessung einschliesslich Plätze, öffentliche Abstellplätze, Bushaltestellen, Bahnanlagen, Bahnstationen ohne Fremdnutzungen und dergleichen sind nach ihrer Fertigstellung im Rahmen der nächsten, ordentlichen Revision der Zonenplanung
+der Verkehrszone zuzuweisen. *
 1
 
 Bauten und Anlagen sind zulässig, soweit sie der Verkehrsraumgestaltung oder -nutzung dienen.
@@ -1465,7 +1464,7 @@ Art. 62
 
 ►Landwirtschaftszone◄
 
-Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung14) aufgeführten Zielen.
+Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung13) aufgeführten Zielen.
 1
 
 Art. 63
@@ -1473,7 +1472,7 @@ Art. 63
 ►Speziallandwirtschaftszone◄
 
 Die Gemeinden können im Zonenplan unter Beachtung der Ziele und
-Grundsätze der Raumplanungsgesetzgebung15) Speziallandwirtschaftszonen festlegen, in denen zusätzlich auch Bauten, Anlagen und Nutzungen zulässig sind, die über die innere Aufstockung eines landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebes hinausgehen.
+Grundsätze der Raumplanungsgesetzgebung14) Speziallandwirtschaftszonen festlegen, in denen zusätzlich auch Bauten, Anlagen und Nutzungen zulässig sind, die über die innere Aufstockung eines landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebes hinausgehen.
 1
 
 Der Regierungsrat:
@@ -1485,12 +1484,11 @@ regelt die Anforderungen an Erschliessungsanlagen, die infolge
 der Ausscheidung der Speziallandwirtschaftszonen neu zu erstellen oder auszubauen sind; und
 2
 
-NG 622.1
-SR 700
-15)
-SR 700
 13)
 14)
+
+SR 700
+SR 700
 
 25
 
@@ -1529,7 +1527,7 @@ Art. 65
 ►Schutzzone◄
 1. Grundsatz
 
-Schutzzonen umfassen Gebiete, die aus Gründen des öffentlichen Interesses eines besonderen Schutzes bedürfen und für die keine kantonalen oder kommunalen Schutzmassnahmen gemäss der Gesetzgebung über den Denkmalschutz16) sowie den Natur- und Landschaftsschutz17) bestehen.
+Schutzzonen umfassen Gebiete, die aus Gründen des öffentlichen Interesses eines besonderen Schutzes bedürfen und für die keine kantonalen oder kommunalen Schutzmassnahmen gemäss der Gesetzgebung über den Denkmalschutz15) sowie den Natur- und Landschaftsschutz16) bestehen.
 1
 
 Als Schutzzonen können insbesondere bestimmt werden:
@@ -1554,8 +1552,8 @@ einzelner schutzwürdiger Objekte;
 Lebensräume für schutzwürdige Tiere und Pflanzen.
 2
 
+15)
 16)
-17)
 
 NG 322.2
 NG 331.1
@@ -1584,7 +1582,7 @@ Bei Bauvorhaben in diesem Gebiet ist die Stellungnahme der kantonalen Fachbehör
 3
 
 Solaranlagen sind in diesem Gebiet gestützt auf Art. 18a Abs. 2 lit. b
-RPG18) bewilligungspflichtig. *
+RPG17) bewilligungspflichtig. *
 4
 
 Art. 67
@@ -1596,7 +1594,7 @@ Farbgebung der bestehenden Bebauung anzupassen.
 1
 
 Solaranlagen sind in der Ortsbildschutzzone gestützt auf Art. 18a
-Abs. 2 lit. b RPG19) bewilligungspflichtig. *
+Abs. 2 lit. b RPG18) bewilligungspflichtig. *
 2
 
 Art. 68
@@ -1616,24 +1614,24 @@ Gewässerraumzone
 
 Die Gewässerraumzone dient zur Sicherstellung des Raumbedarfs,
 der für die Gewährleistung der Funktionen gemäss Art. 36a des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz,
-GSchG)20) erforderlich ist.
+GSchG)19) erforderlich ist.
 1
 
 SR 700
 SR 700
-20)
-SR 814.20
-18)
 19)
+SR 814.20
+17)
+18)
 
 27
 
 611.1
 Die Ausscheidung der Gewässerraumzone und die in ihr zulässige
-Nutzung richten sich nach den Vorschriften zum Gewässerraum 21).
+Nutzung richten sich nach den Vorschriften zum Gewässerraum 20).
 2
 
-Bei Verbauung oder Korrektion eines Gewässers kann der Gewässerraum unter Beachtung der Wasserrechtsgesetzgebung 22) mit Zustimmung der Direktion abweichend von der Gewässerraumzone festgelegt
+Bei Verbauung oder Korrektion eines Gewässers kann der Gewässerraum unter Beachtung der Wasserrechtsgesetzgebung 21) mit Zustimmung der Direktion abweichend von der Gewässerraumzone festgelegt
 werden.
 3
 
@@ -1651,7 +1649,7 @@ Zone unter Vorbehalt der Genehmigung durch die Direktion:
 1.
 die Breite der Gewässerräume im Rahmen eines Verfahrens zur
 Bewilligung von Bauten und Anlagen gestützt auf Art. 41a Abs. 4
-oder Art. 41b Abs. 3 der eidgenössischen Gewässerschutzverordnung (GSchV)23) reduziert werden;
+oder Art. 41b Abs. 3 der eidgenössischen Gewässerschutzverordnung (GSchV)22) reduziert werden;
 2.
 Ausnahmebewilligungen gemäss Art. 41c Abs. 1 lit. a GSchV erteilt werden.
 2
@@ -1676,10 +1674,10 @@ Runsen und Geländemulden ausgeschieden, bei denen keine Gewässerraumzone festg
 
 SR 814.20, NG 631.1
 NG 631.1
-23)
-SR 814.201
-21)
 22)
+SR 814.201
+20)
+21)
 
 28
 
@@ -1704,7 +1702,7 @@ Die Bestimmungen zur Abflusswegzone schränken die zulässige landwirtschaftlich
 3
 
 In Sondernutzungsplanungsverfahren, Wasserbauverfahren gemäss
-der Wasserrechtsgesetzgebung24) und Baubewilligungsverfahren können die Abflusswege mit Zustimmung der Direktion abweichend von der
+der Wasserrechtsgesetzgebung23) und Baubewilligungsverfahren können die Abflusswege mit Zustimmung der Direktion abweichend von der
 Abflusswegzone festgelegt werden.
 4
 
@@ -1750,7 +1748,7 @@ die Gewährleistung des Objektschutzes; und
 der Schutz der Umwelt und der Nachbarn.
 2
 
-24)
+23)
 
 NG 631.1
 
@@ -1960,7 +1958,7 @@ werden.
 Diese Flächen sind den Eigentümerinnen und Eigentümern zu Gesamteigentum zuzuweisen, soweit sie nicht ins Eigentum eines Gemeinwesens übergehen.
 2
 
-Für die Abtretung von Rechten zu öffentlichen Zwecken ist die Entschädigung nach den Bestimmungen der Enteignungsgesetzgebung 25)
+Für die Abtretung von Rechten zu öffentlichen Zwecken ist die Entschädigung nach den Bestimmungen der Enteignungsgesetzgebung 24)
 festzusetzen, wenn eine gütliche Einigung nicht zustande kommt.
 3
 
@@ -1978,7 +1976,7 @@ Durch Land nicht ausgleichbare Mehr- oder Minderwerte sind finanziell
 auszugleichen. Durch Dienstbarkeiten Betroffene haben einen angemessenen Vorteilbeitrag zu leisten oder sind zu entschädigen.
 2
 
-25)
+24)
 
 NG 266.1
 
@@ -2118,7 +2116,7 @@ Art. 90
 Anmerkung von Entschädigungen im Grundbuch
 
 Die Auszahlung von Entschädigungen für Eigentumsbeschränkungen
-gemäss Art. 5 RPG26) ist im Grundbuch anzumerken.
+gemäss Art. 5 RPG25) ist im Grundbuch anzumerken.
 1
 
 Art. 91
@@ -2149,7 +2147,7 @@ Die Träger von Werken im Sinne von Art. 91 Abs. 1 haben die Beiträge
 der interessierten Grundeigentümerinnen und Grundeigentümer in einem Reglement zu ordnen, bei Strassen unter sinngemässer Berücksichtigung der Vorschriften der Perimeterverordnung.
 2
 
-26)
+25)
 
 SR 700
 
@@ -2170,7 +2168,7 @@ Art. 93
 
 Gemeinden, Gemeindeverbände, Genossenschaften des kantonalen
 Rechts und Versorgungsunternehmen haben für ihre Beitragsforderungen ein gesetzliches, allen eingetragenen Belastungen vorgehendes
-Pfandrecht ohne Eintrag im Grundbuch im Sinne von Art. 117 des Einführungsgesetzes zum Zivilgesetzbuch27), und zwar für Baukosten auf
+Pfandrecht ohne Eintrag im Grundbuch im Sinne von Art. 117 des Einführungsgesetzes zum Zivilgesetzbuch26), und zwar für Baukosten auf
 zehn und für Betriebs- und Unterhaltskosten auf zwei Jahre.
 1
 
@@ -2196,10 +2194,10 @@ für kommunales Eigentum durch den Gemeinderat in einem Reglement.
 
 4
 
-Die Bestimmungen des Strassengesetzes28) bleiben vorbehalten.
+Die Bestimmungen des Strassengesetzes27) bleiben vorbehalten.
 
+26)
 27)
-28)
 
 NG 211.1
 NG 622.1
@@ -2221,14 +2219,14 @@ Art. 96
 ►Strassenbenennung, Häusernummerierung◄
 
 Die Benennung von Strassen gemäss Art. 3 lit. f der eidgenössischen
-Verordnung über die geografischen Namen (GeoNV) 29) und die Häusernummerierung ist Sache des Gemeinderates.
+Verordnung über die geografischen Namen (GeoNV) 28) und die Häusernummerierung ist Sache des Gemeinderates.
 1
 
 Er berücksichtigt nach Möglichkeit begründete Wünsche; wo möglich
 sind geografische Namen der amtlichen Vermessung zu übernehmen.
 2
 
-Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der amtlichen Vermessung übernommen werden, entscheidet die Direktion nach den Vorschriften der Geoinformationsgesetzgebung30).
+Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der amtlichen Vermessung übernommen werden, entscheidet die Direktion nach den Vorschriften der Geoinformationsgesetzgebung29).
 3
 
 Art. 97
@@ -2236,7 +2234,7 @@ Art. 97
 ►Reklamen◄
 
 Die Zulässigkeit, die Bewilligung und die Gestaltung von Reklamen im
-Freien richtet sich nach der Reklamengesetzgebung31).
+Freien richtet sich nach der Reklamengesetzgebung30).
 1
 
 Art. 98
@@ -2257,10 +2255,10 @@ der Baute oder Anlage fertig zu erstellen.
 
 SR 510.625
 SR 510.62
-31)
-NG 611.12
-29)
 30)
+NG 611.12
+28)
+29)
 
 38
 
@@ -2573,7 +2571,7 @@ ihre Mehrhöhe von der Grenze zurückzusetzen. Sie dürfen die Höhe
 von 3 m nicht überschreiten.
 2
 
-Für Grünhäge und Hecken gelten die Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch32).
+Für Grünhäge und Hecken gelten die Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch31).
 3
 
 Art. 113
@@ -2599,7 +2597,7 @@ Bei Bauten und Anlagen am Bauzonenrand gelten die Grenzabstandsvorschriften gem�
 Der Abstand zum Bauzonenrand beträgt mindestens 2 m, für unterirdische Bauten mindestens 1 m.
 2
 
-32)
+31)
 
 NG 211.1
 
@@ -2695,7 +2693,7 @@ Die Vereinbarung ist im Grundbuch als Grunddienstbarkeit einzutragen.
 6.4.5 Andere Abstände
 Art. 118
 
-►Messweise33)◄
+►Messweise32)◄
 
 Die anderen Abstände bemessen sich aufgrund der jeweiligen Entfernung zwischen der projizierten Fassadenlinie des äussersten, für den
 Grenzabstand massgebenden Gebäude- beziehungsweise Anlageteils
@@ -2721,7 +2719,7 @@ bei Kantonsstrassen:
 bei allen übrigen Strassen:
 1
 
-33)
+32)
 
 Abs. 1 Ziff. 3 bereits in Kraft
 
@@ -2733,12 +2731,12 @@ Abs. 1 Ziff. 3 bereits in Kraft
 611.1
 Für unterirdische Bauten und unterirdische Gebäudeteile beträgt der
 Strassenabstand 3 m; die Strassenaufsichtsbehörde gemäss Art. 16
-des Strassengesetzes34) kann in begründeten Fällen einen grösseren
+des Strassengesetzes33) kann in begründeten Fällen einen grösseren
 Abstand oder Auflagen verfügen.
 2
 
 Die Herabsetzung oder Aufhebung von Strassenabständen richtet sich
-nach Art. 28 Abs. 3 des Strassengesetzes35).
+nach Art. 28 Abs. 3 des Strassengesetzes34).
 3
 
 Art. 120
@@ -2788,8 +2786,8 @@ Erschliessungsanlagen, insbesondere Strassen, Wege und Abstellplätze, wenn der 
 Hochwasserschutz nicht eingeschränkt wird.
 2
 
+33)
 34)
-35)
 
 NG 622.1
 NG 622.1
@@ -3060,7 +3058,7 @@ Art. 135
 ►Behindertengerechtes Bauen◄
 1. Geltungsbereich, Anforderungen
 
-Neue öffentlich zugängliche Bauten und Anlagen im Sinne der Behindertengleichstellungsgesetzgebung36) sind so zu gestalten, dass sie
+Neue öffentlich zugängliche Bauten und Anlagen im Sinne der Behindertengleichstellungsgesetzgebung35) sind so zu gestalten, dass sie
 auch für Menschen mit Behinderungen zugänglich und benützbar sind.
 Bestehende öffentlich zugängliche Bauten und Anlagen sind bei Erneuerungen den Bedürfnissen der Menschen mit Behinderungen anzupassen.
 1
@@ -3079,7 +3077,7 @@ Art. 136
 ►2. Verhältnismässigkeit, Vollzug◄
 
 Für die Prüfung der Verhältnismässigkeit gelten die Vorschriften der
-Behindertengleichstellungsgesetzgebung37), insbesondere der Art. 11
+Behindertengleichstellungsgesetzgebung36), insbesondere der Art. 11
 und 12 BehiG.
 1
 
@@ -3087,8 +3085,8 @@ Der Regierungsrat legt in der Verordnung die Detailvorschriften über
 das behindertengerechte Bauen fest.
 2
 
+35)
 36)
-37)
 
 SR 151.3
 SR 151.3
@@ -3164,7 +3162,7 @@ Art. 140
 
 ►Ausserhalb der Bauzone◄
 
-Die Besitzstandsgarantie für bestehende Bauten und Anlagen ausserhalb der Bauzonen richtet sich nach der Raumplanungsgesetzgebung 38).
+Die Besitzstandsgarantie für bestehende Bauten und Anlagen ausserhalb der Bauzonen richtet sich nach der Raumplanungsgesetzgebung 37).
 1
 
 7 Baubewilligung und Baukontrolle
@@ -3205,7 +3203,7 @@ Der Regierungsrat regelt in der Verordnung die Anforderungen an das
 Baugesuch.
 1
 
-38)
+37)
 
 SR 700
 
@@ -3600,7 +3598,7 @@ oder den genehmigten Plänen entspricht.
 1
 
 Mit dem Erlass der Verfügung sind die Straffolgen gemäss Art. 292
-des Schweizerischen Strafgesetzbuches39) anzudrohen.
+des Schweizerischen Strafgesetzbuches38) anzudrohen.
 2
 
 Beschwerden gegen Einstellungsverfügungen haben keine aufschiebende Wirkung.
@@ -3610,9 +3608,9 @@ Art. 166
 
 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
 
-Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung 40), dieses
+Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung 39), dieses
 Gesetzes oder der sich darauf stützenden Bestimmungen hat die Behörde oder Amtsstelle ihre Massnahmen, Auflagen und Bedingungen
-mit längerdauernder Wirkung als öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des Gesetzes über das Grundbuch41) auf Kosten der Gesuchstellerin oder des Gesuchstellers im
+mit längerdauernder Wirkung als öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des Gesetzes über das Grundbuch40) auf Kosten der Gesuchstellerin oder des Gesuchstellers im
 Grundbuch des Baugrundstücks anmerken zu lassen. *
 1
 
@@ -3624,32 +3622,32 @@ Art. 167
 
 Wiederherstellung des gesetzmässigen Zustandes
 
-Wer einer gestützt auf die Raumplanungsgesetzgebung 42) oder dieses
+Wer einer gestützt auf die Raumplanungsgesetzgebung 41) oder dieses
 Gesetz erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder
 Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand
 zu beseitigen.
 1
 
-Der Gemeinderat hat nach den Bestimmungen der Verwaltungsrechtspflegegesetzgebung43) für die Wiederherstellung des gesetzmässigen
+Der Gemeinderat hat nach den Bestimmungen der Verwaltungsrechtspflegegesetzgebung42) für die Wiederherstellung des gesetzmässigen
 Zustandes zu sorgen.
 2
 
 SR 311.0
 SR 700
-41)
-NG 214.1
-42)
-SR 700
-43)
-NG 265.1
-39)
 40)
+NG 214.1
+41)
+SR 700
+42)
+NG 265.1
+38)
+39)
 
 61
 
 611.1
 Für die entstehenden Kosten steht der Gemeinde an der Liegenschaft
-ein gesetzliches, allen eingetragenen Belastungen vorgehendes Pfandrecht ohne Eintrag im Grundbuch im Sinne von Art. 117 des Einführungsgesetzes zum Zivilgesetzbuch44) zu, welches fünf Jahre nach der
+ein gesetzliches, allen eingetragenen Belastungen vorgehendes Pfandrecht ohne Eintrag im Grundbuch im Sinne von Art. 117 des Einführungsgesetzes zum Zivilgesetzbuch43) zu, welches fünf Jahre nach der
 rechtskräftigen Festsetzung erlischt.
 3
 
@@ -3686,13 +3684,13 @@ erfolgter Zustellung beim Regierungsrat Beschwerde erhoben werden. *
 2
 
 Bei der Koordination baurechtlicher Verfahren und für die übrigen
-Rechtsmittelbestimmungen gilt das Verwaltungsrechtspflegegesetz 45). *
+Rechtsmittelbestimmungen gilt das Verwaltungsrechtspflegegesetz 44). *
 3
 
 Art. 169a * …
 
+43)
 44)
-45)
 
 NG 211.1
 NG 265.1
@@ -3705,7 +3703,7 @@ Art. 170
 Legitimation, Behördenbeschwerde
 
 Die Befugnis zur Einreichung von Einwendungen und Beschwerden
-richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege 46).
+richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege 45).
 1
 
 2
@@ -3755,7 +3753,7 @@ der Tat, spätestens aber nach fünf Jahren seit der letzten strafbaren
 Handlung.
 5
 
-46)
+45)
 
 NG 265.1
 
@@ -3782,8 +3780,8 @@ Art. 174
 Übergangsbestimmungen
 1. hängige Verfahren
 
-In Verfahren, die beim Inkrafttreten dieses Gesetzes hängig sind, ist
-das bisherige Recht anwendbar.
+In Verfahren, die beim Inkrafttreten von Bestimmungen dieses Gesetzes hängig sind, ist das bisherige Recht anwendbar; vorbehalten bleibt
+Art. 177 Abs. 5. *
 1
 
 Art. 175
@@ -3823,18 +3821,27 @@ Art. 177 *
 
 4. Anpassung von Zonenplänen, sowie Bau- und Zonenreglementen
 
-Die Gemeinden haben ihre Zonenpläne sowie die Bau- und Zonenreglemente bis am 1. Januar 2023 an die Bestimmungen dieses Gesetzes
-anzupassen.
+Die Gemeinden haben ihre Zonenpläne sowie die Bau- und Zonenreglemente bis am 1. Januar 2025 an die Bestimmungen dieses Gesetzes
+anzupassen. *
 1
 
-Art. 18 ist nicht anwendbar, wenn Zonenpläne sowie Bau- und Zonenreglemente zur Anpassung an dieses Gesetz öffentlich aufgelegt werden.
+Der Regierungsrat kann die Frist gemeindeweise um höchstens zwei
+Jahre verlängern, wenn Einwendungs- und Beschwerdeverfahren die
+rechtzeitige, rechtskräftige Genehmigung verunmöglichen. *
 2
 
-Nach Ablauf der Frist für die Anpassung der Zonenpläne sowie Bauund Zonenreglemente beschliesst der Regierungsrat anstelle und auf
-Kosten der Gemeinden die nötigen Änderungen. Die Bestimmungen
-über das Verfahren für den Erlass kommunaler Nutzungspläne sind
-sinngemäss anwendbar.
+Nach Ablauf der Frist kann der Regierungsrat anstelle und auf Kosten
+der Gemeinden die nötigen Änderungen beschliessen. Er legt die Nutzungsplanung sinngemäss nach Art. 17-19 auf und entscheidet mit der
+Verabschiedung der Nutzungsplanung über Einwendungen. *
 3
+
+Nach Ablauf der Frist darf die Baubewilligungsbehörde Baubewilligungen nur auf Grundstücken erteilen, bei denen die Nutzungsplanung
+rechtskräftig ist. Ausgenommen sind Baugesuche, für welche das bisherige Recht anwendbar ist. *
+4
+
+Art. 18 ist für Baugesuche, die vor dem 1. Januar 2025 bei der Baubewilligungsbehörde eingereicht wurden, nicht anwendbar, wenn die öffentliche Auflage des Zonenplans sowie des Bau- und Zonenreglements
+die Anpassung an dieses Gesetz betrifft. *
+5
 
 Art. 177a * ►5. bestehende Sondernutzungspläne◄
 Vor der Erteilung einer Baubewilligung in Gebieten mit einem Sondernutzungsplan ist dieser an das neue Recht anzupassen, wenn dessen
@@ -3846,6 +3853,9 @@ Anpassung eines Gestaltungsplanes nicht verständigen, sind Art. 41
 Abs. 1 und 2 anwendbar.
 2
 
+65
+
+611.1
 Bauvorhaben in Gebieten mit einem Sondernutzungsplan können nach
 bisherigem Recht bewilligt werden, wenn:
 1.
@@ -3857,9 +3867,6 @@ die öffentliche Auflage im Sondernutzungsplanungsverfahren vor
 dem gemeindeweisen Inkrafttreten begonnen hat und das Baugesuch binnen zehn Jahren nach Rechtskraft des Sondernutzungsplans eingereicht wird.
 3
 
-65
-
-611.1
 Art. 177b * ►6. bestehende Sondernutzungszonen◄
 Bestehende Sondernutzungszonen können vorübergehend nach den
 bisherigen Bestimmungen gemäss Bau- und Zonenreglement weitergeführt werden, wenn:
@@ -3878,13 +3885,20 @@ Recht beurteilt.
 
 Art. 177c * ►7. Bauzonen im Seegebiet◄
 Gebiete, die im Zeitpunkt des gemeindeweisen Inkrafttretens gemäss
-Art. 207 Abs. 2 PBG47) im Zonenplan einer Bauzone zugewiesen sind
+Art. 207 Abs. 2 PBG46) im Zonenplan einer Bauzone zugewiesen sind
 und seeseitig der Uferlinie liegen, gelten von Gesetzes wegen als Nichtbauzonen.
 1
 
 Die Gemeinde hat den Zonenplan im Rahmen der nächsten ordentlichen Nutzungsplanungsrevision an die tatsächlichen Verhältnisse anzupassen.
 2
 
+46)
+
+NG 611.1
+
+66
+
+611.1
 Art. 178
 
 Aufhebung bisherigen Rechts
@@ -3893,37 +3907,27 @@ Mit dem gemeindeweisen Inkrafttreten dieses Gesetzes gemäss
 Art. 207 Abs. 2 werden für die entsprechende Gemeinde jeweils aufgehoben:
 1.
 das Gesetz vom 24. April 1988 über die Raumplanung und das
-öffentliche Baurecht (Baugesetz; BauG)48);
+öffentliche Baurecht (Baugesetz; BauG)47);
 2.
 die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über
 die Raumplanung und das öffentliche Baurecht (Bauverordnung;
-BauV)49).
+BauV)48).
 1
 
-NG 611.1
-A 1988, 909
-49)
-A 1996, 1395, 1930
-47)
-48)
-
-66
-
-611.1
 Art. 179
 
 Änderung bisherigen Rechts
 1. Bürgerrechtsgesetz
 
 Das Gesetz vom 27. April 1969 über Erwerb und Verlust des Kantonsund des Gemeindebürgerrechts (Kantonales Bürgerrechtsgesetz,
-kBüG)50) wird wie folgt geändert: …
+kBüG)49) wird wie folgt geändert: …
 1
 
 Art. 180
 
 2. Bürgerrechtsverordnung
 
-Die Vollziehungsverordnung vom 14. Juni 1969 zum Gesetz Über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonale Bürgerrechtsverordnung, kBüV)51) wird wie folgt geändert: …
+Die Vollziehungsverordnung vom 14. Juni 1969 zum Gesetz Über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonale Bürgerrechtsverordnung, kBüV)50) wird wie folgt geändert: …
 1
 
 Art. 181
@@ -3931,7 +3935,7 @@ Art. 181
 3. Proporzgesetz
 
 Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates
-(Proporzgesetz; PropG)52) wird wie folgt geändert: …
+(Proporzgesetz; PropG)51) wird wie folgt geändert: …
 1
 
 Art. 182
@@ -3939,7 +3943,7 @@ Art. 182
 4. Wahl- und Abstimmungsgesetz
 
 Das Gesetz vom 26. März 1997 über die politischen Rechte im Kanton
-(Wahl- und Abstimmungsgesetz, WAG)53) wird wie folgt geändert: …
+(Wahl- und Abstimmungsgesetz, WAG)52) wird wie folgt geändert: …
 1
 
 Art. 183
@@ -3947,39 +3951,41 @@ Art. 183
 5. Gemeindegesetz
 
 Das Gesetz vom 28. April 1974 über die Organisation und Verwaltung
-der Gemeinden (Gemeindegesetz, GemG)54) wird wie folgt geändert: …
+der Gemeinden (Gemeindegesetz, GemG)53) wird wie folgt geändert: …
 1
 
+A 1988, 909
+A 1996, 1395, 1930
+49)
+NG 121.1
+50)
+NG 121.11
+51)
+NG 132.1
+52)
+NG 132.2
+53)
+NG 171.1
+47)
+48)
+
+67
+
+611.1
 Art. 184
 
 6. Einführungsgesetz zum Zivilgesetzbuch
 
 Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG
-ZGB)55) wird wie folgt geändert: …
+ZGB)54) wird wie folgt geändert: …
 1
 
-NG 121.1
-NG 121.11
-52)
-NG 132.1
-53)
-NG 132.2
-54)
-NG 171.1
-55)
-NG 211.1
-50)
-51)
-
-67
-
-611.1
 Art. 185
 
 7. Vollziehungsverordnung 2 zum EGZGB
 
 Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die
-Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund (Vollziehungsverordnung 2 zum EGZGB)56) wird wie folgt geändert: …
+Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund (Vollziehungsverordnung 2 zum EGZGB)55) wird wie folgt geändert: …
 1
 
 Art. 186
@@ -3987,7 +3993,7 @@ Art. 186
 8. Flurgenossenschaftsgesetz
 
 Das Gesetz vom 19. Dezember 2012 über die Flurgenossenschaften
-(Flurgenossenschaftsgesetz, FlurG)57) wird wie folgt geändert: …
+(Flurgenossenschaftsgesetz, FlurG)56) wird wie folgt geändert: …
 1
 
 Art. 187
@@ -3995,14 +4001,14 @@ Art. 187
 9. Verwaltungsrechtspflegeverordnung
 
 Die Verordnung vom 8. Februar 1985 über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)58) wird wie folgt geändert: …
+und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)57) wird wie folgt geändert: …
 1
 
 Art. 188
 
 10. Enteignungsgesetz
 
-Das Gesetz vom 27. April 1975 über die Enteignung 59) wird wie folgt
+Das Gesetz vom 27. April 1975 über die Enteignung 58) wird wie folgt
 geändert: …
 1
 
@@ -4011,46 +4017,46 @@ Art. 189
 11. Enteignungsverordnung
 
 Die Vollzugsverordnung vom 24. Oktober 1975 zum Gesetz über die
-Enteignung60) wird wie folgt geändert: …
+Enteignung59) wird wie folgt geändert: …
 1
 
 Art. 190
 
 12. Denkmalschutzgesetz
 
-Das Gesetz vom 4. Februar 2004 über den Schutz der Kulturdenkmäler (Denkmalschutzgesetz)61) wird wie folgt geändert: …
+Das Gesetz vom 4. Februar 2004 über den Schutz der Kulturdenkmäler (Denkmalschutzgesetz)60) wird wie folgt geändert: …
 1
 
-Art. 191
-
-13. Naturschutzgesetz
-
-Das Gesetz vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz, NSchG)62) wird wie folgt geändert: …
-1
-
+NG 211.1
 NG 211.15
-NG 211.4
-58)
-NG 265.1
-59)
-NG 266.1
-60)
-NG 266.11
-61)
-NG 322.2
-62)
-NG 331.1
 56)
+NG 211.4
 57)
+NG 265.1
+58)
+NG 266.1
+59)
+NG 266.11
+60)
+NG 322.2
+54)
+55)
 
 68
 
 611.1
+Art. 191
+
+13. Naturschutzgesetz
+
+Das Gesetz vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz, NSchG)61) wird wie folgt geändert: …
+1
+
 Art. 192
 
 14. Zivilschutzgesetz
 
-Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz)63) wird wie folgt geändert:
+Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz)62) wird wie folgt geändert:
 …
 1
 
@@ -4059,7 +4065,7 @@ Art. 193
 15. Feuerschutzverordnung
 
 Vollziehungsverordnung vom 14. Oktober 1978 zum Gesetz über den
-Feuerschutz (Feuerschutzverordnung, FSV)64) wird wie folgt geändert:
+Feuerschutz (Feuerschutzverordnung, FSV)63) wird wie folgt geändert:
 …
 1
 
@@ -4068,7 +4074,7 @@ Art. 194
 16. Fuss- und Wanderweggesetz
 
 Das Einführungsgesetz vom 29. April 1990 zur Bundesgesetzgebung
-über Fuss- und Wanderwege (Fuss- und Wanderweggesetz) 65) wird wie
+über Fuss- und Wanderwege (Fuss- und Wanderweggesetz) 64) wird wie
 folgt geändert: …
 1
 
@@ -4077,7 +4083,7 @@ Art. 195
 17. Strassengesetz
 
 Das Gesetz vom 24. April 1966 über den Bau und Unterhalt der
-Strassen (Strassengesetz)66) wird wie folgt geändert: …
+Strassen (Strassengesetz)65) wird wie folgt geändert: …
 1
 
 Art. 196
@@ -4085,7 +4091,7 @@ Art. 196
 18. Strassenverordnung
 
 Die Vollziehungsverordnung vom 9. Juli 1966 zum Gesetz über den
-Bau und Unterhalt der Strassen (Strassenverordnung) 67) wird wie folgt
+Bau und Unterhalt der Strassen (Strassenverordnung) 66) wird wie folgt
 geändert: …
 1
 
@@ -4093,41 +4099,41 @@ Art. 197
 
 19. Wasserrechtsgesetz
 
-Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)68) wird wie folgt geändert: …
+Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)67) wird wie folgt geändert: …
 1
 
+NG 331.1
+NG 421.1
+63)
+NG 613.11
+64)
+NG 614.1
+65)
+NG 622.1
+66)
+NG 622.11
+67)
+NG 631.1
+61)
+62)
+
+69
+
+611.1
 Art. 198
 
 20. Wasserrechtsverordnung
 
 Die Vollziehungsverordnung vom 6. Juli 1968 zum Gesetz über die
-Rechte am Wasser (Wasserrechtsverordnung) 69) wird wie folgt geändert:
+Rechte am Wasser (Wasserrechtsverordnung) 68) wird wie folgt geändert:
 …
 1
 
-NG 421.1
-NG 613.11
-65)
-NG 614.1
-66)
-NG 622.1
-67)
-NG 622.11
-68)
-NG 631.1
-69)
-NG 631.11
-63)
-64)
-
-69
-
-611.1
 Art. 199
 
 21. kantonales Energiegesetz
 
-Das Gesetz vom 16. Dezember 2009 über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonales Energiegesetz, kEnG)70) wird wie folgt geändert: …
+Das Gesetz vom 16. Dezember 2009 über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonales Energiegesetz, kEnG)69) wird wie folgt geändert: …
 1
 
 Art. 200
@@ -4135,7 +4141,7 @@ Art. 200
 15. kantonales Gewässerschutzgesetz
 
 Das Einführungsgesetz vom 1. April 2009 zum Bundesgesetz über den
-Schutz der Gewässer (Kantonales Gewässerschutzgesetz, kGSchG)71)
+Schutz der Gewässer (Kantonales Gewässerschutzgesetz, kGSchG)70)
 wird wie folgt geändert: …
 1
 
@@ -4144,7 +4150,7 @@ Art. 201
 23. Sozialhilfeverordnung 2
 
 Die Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz
-betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)72) wird wie folgt geändert: …
+betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)71) wird wie folgt geändert: …
 1
 
 Art. 202
@@ -4152,7 +4158,7 @@ Art. 202
 17. kantonales Waldgesetz
 
 Das Einführungsgesetz vom 11. März 1998 zum Bundesgesetz über
-den Wald (Kantonales Waldgesetz)73) wird wie folgt geändert: …
+den Wald (Kantonales Waldgesetz)72) wird wie folgt geändert: …
 1
 
 Art. 203
@@ -4160,7 +4166,7 @@ Art. 203
 25. Bergregalgesetz
 
 Das Gesetz vom 29. April 1979 über die Gewinnung mineralischer
-Rohstoffe (Bergregalgesetz)74) wird wie folgt geändert: …
+Rohstoffe (Bergregalgesetz)73) wird wie folgt geändert: …
 1
 
 Art. 204
@@ -4168,41 +4174,41 @@ Art. 204
 26. Bergregalverordnung
 
 Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die
-Gewinnung mineralischer Rohstoffe (Bergregalverordnung) 75) wird wie
+Gewinnung mineralischer Rohstoffe (Bergregalverordnung) 74) wird wie
 folgt geändert: …
 1
 
+NG 631.11
+NG 641.1
+70)
+NG 722.1
+71)
+NG 761.12
+72)
+NG 831.1
+73)
+NG 852.1
+74)
+NG 852.11
+68)
+69)
+
+70
+
+611.1
 Art. 205
 
 27. Gastgewerbeverordnung
 
 Die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über das
-Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbeverordnung)76) wird wie folgt geändert: …
+Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbeverordnung)75) wird wie folgt geändert: …
 1
 
-NG 641.1
-NG 722.1
-72)
-NG 761.12
-73)
-NG 831.1
-74)
-NG 852.1
-75)
-NG 852.11
-76)
-NG 854.11
-70)
-71)
-
-70
-
-611.1
 Art. 206
 
 28. Markt- und Reisendengesetz
 
-Das Gesetz vom 1. Juni 2005 über die Märkte und das Reisendengewerbe (Markt- und Reisendengesetz)77) wird wie folgt geändert: …
+Das Gesetz vom 1. Juni 2005 über die Märkte und das Reisendengewerbe (Markt- und Reisendengesetz)76) wird wie folgt geändert: …
 1
 
 Art. 207
@@ -4212,29 +4218,30 @@ Inkrafttreten
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Es tritt gemeindeweise mit dem Inkrafttreten der neurechtlichen kommunalen Zonenpläne sowie Bau- und Zonenreglemente, spätestens am
-1. Januar 2023 in Kraft. *
+Es tritt gemeindeweise mit dem Inkrafttreten der neurechtlichen kommunalen Zonenpläne sowie Bau- und Zonenreglemente, spätestens
+nach Ablauf der Frist gemäss Art. 177 Abs. 1 und 2 in Kraft. *
 2
 
 Art. 177 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes
-(WAG)78) in Kraft. *
+(WAG)77) in Kraft. *
 3
 
 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens für Art. 150
 und 151 sowie die Art. 179–206 fest; er kann bei Bedarf weitere Bestimmungen vorzeitig in Kraft setzen und die entsprechenden Bestimmungen des bisherigen Rechts aufheben.
 4
 
-77)
-78)
-
+NG 854.11
 NG 863.1
+77)
 NG 331.1
+75)
+76)
 
 71
 
 611.1
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkrafttreten
 
@@ -4597,7 +4604,7 @@ A 2018, 1109, 1623
 72
 
 611.1
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -4990,7 +4997,7 @@ A 2018, 1109, 1623
 73
 
 611.1
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -5200,13 +5207,93 @@ aufgehoben
 
 A 2020, 327, 2029
 
+28.09.2022
+
+01.01.2023
+
+Art. 60 Abs. 1
+
+geändert
+
+2022-030
+
+28.09.2022
+
+01.01.2023
+
+Art. 174 Abs. 1
+
+geändert
+
+2022-030
+
+28.09.2022
+
+01.01.2023
+
+Art. 177 Abs. 1
+
+geändert
+
+2022-030
+
+28.09.2022
+
+01.01.2023
+
+Art. 177 Abs. 2
+
+geändert
+
+2022-030
+
+28.09.2022
+
+01.01.2023
+
+Art. 177 Abs. 3
+
+geändert
+
+2022-030
+
+28.09.2022
+
+01.01.2023
+
+Art. 177 Abs. 4
+
+eingefügt
+
+2022-030
+
+28.09.2022
+
+01.01.2023
+
+Art. 177 Abs. 5
+
+eingefügt
+
+2022-030
+
+28.09.2022
+
+01.01.2023
+
+Art. 207 Abs. 2
+
+geändert
+
+2022-030
+
 74
 
 611.1
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -5569,7 +5656,7 @@ A 2017, 580, 1263
 611.1
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -5606,6 +5693,16 @@ Art. 57f
 eingefügt
 
 A 2017, 580, 1263
+
+Art. 60 Abs. 1
+
+28.09.2022
+
+01.01.2023
+
+geändert
+
+2022-030
 
 Art. 61
 
@@ -5947,6 +6044,19 @@ totalrevidiert
 
 A 2018, 1109, 1623
 
+76
+
+611.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Titel 7.2.1
 
 13.06.2018
@@ -5956,19 +6066,6 @@ Titel 7.2.1
 geändert
 
 A 2018, 1109, 1623
-
-76
-
-611.1
-Element
-
-Beschlussdatum
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 142
 
@@ -6090,6 +6187,16 @@ eingefügt
 
 A 2017, 580, 1263
 
+Art. 174 Abs. 1
+
+28.09.2022
+
+01.01.2023
+
+geändert
+
+2022-030
+
 Art. 175 Abs. 1
 
 13.06.2018
@@ -6119,6 +6226,56 @@ Art. 177
 totalrevidiert
 
 A 2018, 1109, 1620
+
+Art. 177 Abs. 1
+
+28.09.2022
+
+01.01.2023
+
+geändert
+
+2022-030
+
+Art. 177 Abs. 2
+
+28.09.2022
+
+01.01.2023
+
+geändert
+
+2022-030
+
+Art. 177 Abs. 3
+
+28.09.2022
+
+01.01.2023
+
+geändert
+
+2022-030
+
+Art. 177 Abs. 4
+
+28.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-030
+
+Art. 177 Abs. 5
+
+28.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-030
 
 Art. 177a
 
@@ -6159,6 +6316,16 @@ Art. 207 Abs. 2
 geändert
 
 A 2018, 1109, 1623
+
+Art. 207 Abs. 2
+
+28.09.2022
+
+01.01.2023
+
+geändert
+
+2022-030
 
 Art. 207 Abs. 3
 
