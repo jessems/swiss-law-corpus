@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/212398/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über das Arbeitsverhältnis der Mitarbeitenden des
 Kantons Graubünden (Personalgesetz, PG)
-Vom 14. Juni 2006 (Stand 1. Januar 2022)
+Vom 14. Juni 2006 (Stand 1. Januar 2023)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 50 der Kantonsverfassung2),
@@ -24,7 +24,7 @@ beschliesst:
 Art. 1
 Personalpolitik
 1
-Der Kanton und die dem Gesetz unterstellten Anstalten gestalten ihre Personalpolitik so, dass ihre Aufgaben jederzeit wirtschaftlich, zeitgerecht und in der erforderlichen Qualität erfüllt werden können.
+Der Kanton und die dem Gesetz unterstellten Anstalten gestalten ihre Personalpolitik so, dass ihre Aufgaben jederzeit wirtschaftlich, zeitgerecht und in der erforderlichen Qualität sowie unter Berücksichtigung der Verantwortung in Familie und Gesellschaft und der Chancengleichheit erfüllt werden können. *
 2
 Zu diesem Zweck werden die Mitarbeitenden auf sachgerechte, wirtschaftlich und
 sozial verantwortbare Weise eingesetzt und die dazu nötigen und geeigneten Massnahmen getroffen.
@@ -33,10 +33,7 @@ Legaldefinition zur Bezeichnung Kanton
 1
 Die Bezeichnung Kanton in diesem Gesetz bezieht sich auf alle weiteren Arbeitgeberinnen und Arbeitgeber gemäss Artikel 3 Absatz 2 Litera a und b, sofern sich aus
 dem Sinn des Gesetzes nicht etwas anderes ergibt.
-Art. 3
-Gegenstand und Geltungsbereich
-1
-Dieses Gesetz regelt das Arbeitsverhältnis der Mitarbeitenden der kantonalen Verwaltung. *
+
 1)
 2)
 3)
@@ -50,8 +47,11 @@ Seite 1989
 1
 
 170.400
+Art. 3
+Gegenstand und Geltungsbereich
+1
+Dieses Gesetz regelt das Arbeitsverhältnis der Mitarbeitenden der kantonalen Verwaltung. *
 2
-
 Es gilt ferner für die Mitarbeitenden
 a)
 der selbstständigen kantonalen Anstalten;
@@ -77,39 +77,45 @@ Zu besetzende Stellen sind in der Regel auszuschreiben.
 Die Regierung bestimmt, in welchen Fällen auf eine öffentliche Ausschreibung
 verzichtet werden kann.
 Art. 6
-Rechtsnatur und Anstellungsart
+Arbeitsvertrag und Befristung *
 1
-Die Arbeitsverhältnisse werden mit öffentlich-rechtlichem Vertrag begründet.
+Arbeitsverhältnisse werden mit einem schriftlichen öffentlich-rechtlichen Arbeitsvertrag begründet. *
+2
+Bei Vorliegen sachlich zureichender Gründe, insbesondere für ein zeitlich begrenztes Projekt, können befristete Arbeitsverhältnisse vereinbart werden. *
 Art. 7
 Probezeit
 1
-Die Probezeit beträgt in der Regel sechs Monate. Sie kann je nach Anforderungen
-auf drei Monate herab- oder auf zwölf Monate hinaufgesetzt werden.
+Die Probezeit dauert drei Monate. Die Regierung kann für bestimmte Funktionen
+Probezeiten von bis zu sechs Monaten festlegen. *
 2
-Überzeugen die Leistungen oder das Verhalten nicht, kann die Probezeit bis auf
-höchstens zwölf Monate verlängert werden.
+Insbesondere wenn die Leistungen oder das Verhalten nicht überzeugen, kann eine
+einmalige Verlängerung der Probezeit bis zur doppelten Dauer vereinbart werden. *
 3
-Ist für die Ausübung einer bestimmten Tätigkeit eine Ausbildung erforderlich,
-kann die Probezeit bis zu deren Abschluss verlängert werden.
+…*
 4
-Bei Arbeitsverhältnissen, die nicht auf Dauer ausgerichtet sind oder einen kleinen
-Arbeitsumfang aufweisen, können kürzere Probezeiten festgelegt werden.
-Art. 8
-Kündigungsfristen
-1
-Die Frist für die Kündigung des Arbeitsverhältnisses nach der Probezeit beträgt für
-beide Vertragsparteien in der Regel vier Monate.
-2
-Während der Probezeit beträgt die Kündigungsfrist in der Regel einen Monat.
+Für Arbeitsverhältnisse, die auf weniger als ein Jahr befristet sind, kann eine kürzere Probezeit vereinbart oder auf eine solche verzichtet werden. *
 
 2
 
 170.400
+Art. 8
+Kündigungsfristen und -termin *
+1
+Das Arbeitsverhältnis kann mit folgenden Fristen auf das Ende eines Monats gekündigt werden: *
+a) * drei Monate, nach der Probezeit;
+b) * vier Monate, ab dem 10. Dienstjahr;
+c) * sechs Monate, bei oberen Kadern.
+2
+Während der Probezeit kann das Arbeitsverhältnis mit einer Frist von sieben Tagen
+jederzeit gekündigt werden. *
+2bis
+Für Lehrpersonen an kantonalen Schulen und für Schulinspektorinnen und inspektoren können in den Ausführungsbestimmungen andere Kündigungsfristen
+und -termine festgelegt werden. *
 3
-
-Bei Kaderpositionen oder bei Arbeitsverhältnissen, die nicht auf Dauer ausgerichtet sind oder einen kleinen Arbeitsumfang aufweisen, können andere Kündigungsfristen festgelegt werden.
+Für Arbeitsverhältnisse, die auf weniger als ein Jahr befristet sind, kann eine kürzere Kündigungsfrist vereinbart werden. *
 4
-Von der vertraglich festgelegten Kündigungsfrist kann in beidseitigem Einvernehmen abgewichen werden.
+Die andere Vertragspartei kann eine Kündigung, welche die Frist oder den Termin
+nicht einhält, akzeptieren. *
 Art. 9
 Ordentliche Kündigung durch den Kanton
 1
@@ -128,7 +134,7 @@ Aufhebung einer Stelle aus betrieblichen oder wirtschaftlichen Gründen.
 Art. 10
 Fristlose Kündigung
 1
-Aus wichtigem Grund kann das Arbeitsverhältnis jederzeit von beiden Vertragsparteien fristlos aufgelöst werden.
+Aus wichtigem Grund kann das Arbeitsverhältnis jederzeit von beiden Vertragsparteien fristlos gekündigt werden. *
 2
 Wichtig ist jeder Grund, der die Fortsetzung des Arbeitsverhältnisses für die kündigende Vertragspartei unzumutbar macht.
 Art. 11
@@ -137,24 +143,20 @@ Umgestaltung des Arbeitsverhältnisses
 Akzeptiert eine Vertragspartei eine von der Gegenpartei offerierte zumutbare und
 sachlich gerechtfertigte Umgestaltung der Anstellungsbedingungen nicht, kann die
 Gegenpartei das Arbeitsverhältnis unter Einhaltung der Fristen und Termine kündigen. Bis zur Beendigung des Arbeitsverhältnisses gelten in diesem Falle die bisherigen Anstellungsbedingungen.
-Art. 12
-Folgen bei missbräuchlicher oder ungerechtfertigter Kündigung
-1
-Bei missbräuchlicher oder ungerechtfertigter Kündigung im Sinne des Obligationenrechts1) oder von Artikel 9 Absatz 2 beträgt die Entschädigung maximal zwölf
-Monatslöhne.
-Art. 13
-Aufhebungsvertrag
-1
-Die Vertragsparteien können das Arbeitsverhältnis im beidseitigen Einverständnis
-jederzeit aufheben.
-
-1)
-
-SR 220
 
 3
 
 170.400
+Art. 12
+Folgen bei missbräuchlicher oder ungerechtfertigter Kündigung
+1
+Bei missbräuchlicher oder ungerechtfertigter Kündigung im Sinne des Obligationenrechts4) oder von Artikel 9 Absatz 2 beträgt die Entschädigung maximal zwölf
+Monatslöhne.
+Art. 13
+Aufhebungsvertrag
+1
+Arbeitsverhältnisse können mit einem schriftlichen Aufhebungsvertrag jederzeit
+aufgehoben werden. *
 Art. 14
 Freistellung von der Arbeitsleistung
 1
@@ -163,26 +165,47 @@ Bei Auflösung des Arbeitsverhältnisses nach den Bestimmungen von Artikel 9 und
 über eine Freistellung von der Arbeitsleistung und über die volle oder teilweise
 Lohnzahlung.
 Art. 15
-Erreichen der Altersgrenze, administrative Alterspensionierung
+Alterspensionierung *
 1
-Das Arbeitsverhältnis endet mit Erreichen des 65. Altersjahres.
+Das Arbeitsverhältnis endet am letzten Tag des Monats, in dem die Mitarbeiterin
+oder der Mitarbeiter 65 Jahre alt wird. Arbeitsverhältnisse von Lehrpersonen an
+kantonalen Schulen und von Schulinspektorinnen und -inspektoren enden am letzten
+Tag des letzten Monats des Schulsemesters, in dem sie 65 Jahre alt werden. *
 2
 Die Regierung kann eine vorverschobene Pensionierung anordnen, wenn die Neubesetzung einer Stelle im öffentlichen Interesse liegt. Sie legt die Abfindung nach
 den Bestimmungen von Artikel 17 fest.
 3
 Mitarbeitende können sich frühestens auf Ende des Monats, in dem sie 60 Jahre alt
-werden, ganz oder teilweise vorzeitig pensionieren lassen. Eine vorzeitige Pensionierung ab Alter 62 kann mit einem Beitrag an eine AHV-Überbrückungsrente fi nanziell unterstützt werden. Die Regierung regelt die Einzelheiten, insbesondere
-eine allfällige Anspruchsberechtigung und die Höhe des Beitrags. Die Übergangsregelung bestimmt sich nach Artikel 72a dieses Gesetzes. *
+werden, ganz oder teilweise vorzeitig pensionieren lassen. Eine vorzeitige Pensionierung ab Alter 62 kann mit einem Beitrag an eine AHV-Überbrückungsrente finanziell unterstützt werden. Die Regierung regelt die Einzelheiten, insbesondere eine allfällige Anspruchsberechtigung und die Höhe des Beitrags. Die Übergangsregelung bestimmt sich nach Artikel 72a dieses Gesetzes. *
 4
-Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahres ist nur in Ausnahmefällen möglich und sofern eine solche im besonderen Interesse des Kantons liegt.
+Das Arbeitsverhältnis kann nach dem Zeitpunkt gemäss Absatz 1 befristet fortgeführt werden. *
 Art. 16
-
-Vorzeitige Versetzung in den Ruhestand aus gesundheitlichen Gründen
+Anpassung oder Beendigung aus gesundheitlichen Gründen *
 1
-Die Mitarbeiterin, der Mitarbeiter oder die Dienststelle können die Versetzung in
-den Ruhestand aus gesundheitlichen Gründen beantragen.
+Auf Antrag der Mitarbeiterin oder des Mitarbeiters wird nach Massgabe der
+Arbeitsunfähigkeit, die in einem Verfahren der zuständigen IV-Stelle festgestellt
+wurde, der Umfang oder der Inhalt der Arbeit angepasst oder das Arbeitsverhältnis
+ganz oder teilweise beendet. *
+
+4)
+
+4
+
+SR 220
+
+170.400
 2
-Die Regierung entscheidet nach Kenntnisnahme vom Entscheid der kantonalen IVStelle.
+
+Bei Mitarbeitenden, die aus gesundheitlichen Gründen während mindestens zwölf
+Monaten ganz oder teilweise an der Arbeitsleistung verhindert sind und voraussichtlich während mindestens sechs weiteren Monaten arbeitsunfähig sind, kann der Umfang oder der Inhalt der Arbeit entsprechend angepasst oder das Arbeitsverhältnis
+gekündigt werden. *
+3
+Die Regierung regelt die Einzelheiten, insbesondere: *
+a)
+den Zeitpunkt, auf den der Umfang oder der Inhalt der Arbeit angepasst oder
+das Arbeitsverhältnis nach Absatz 1 beendet wird;
+b)
+die Zuständigkeiten, die Form und das Verfahren für Anpassungen und Kündigungen nach Absatz 1 und Absatz 2.
 Art. 17
 Aufhebung einer Stelle
 1
@@ -201,9 +224,7 @@ Die Regierung regelt die Höhe der Abfindung.
 3
 Die Abfindung beträgt in der Regel höchstens zwölf Monatslöhne einschliesslich
 der Funktionszulagen gemäss Artikel 26. Bei Mitarbeitenden mit wechselndem Pensum ist der durchschnittliche Lohn der letzten fünf Jahre massgebend.
-4
 
-170.400
 3. Rechte der Mitarbeitenden
 3.1. ENTLÖHNUNG
 Art. 18
@@ -217,7 +238,12 @@ von Gehaltsklasse zu Gehaltsklasse beträgt fünf bis sechs Prozent. *
 3
 In jeder Gehaltsklasse besteht zwischen dem Minimum und dem Maximum eine
 Differenz von 42 Prozent.
+
+5
+
+170.400
 4
+
 Die Ansätze gemäss Absatz 2 entsprechen dem Stand des Landesindexes der Konsumentenpreise von 102,4 Punkten (Basisindex Dezember 2005) und bilden den
 Grundlohn. *
 5
@@ -250,9 +276,6 @@ Kantonsfinanzen kann vom vollen Teuerungsausgleich abgewichen werden. Bei verän
 2
 Die Regierung legt jährlich das Minimum und das Maximum jeder Gehaltsklasse
 fest. Diese bestehen aus den Lohnansätzen gemäss den Bestimmungen von Artikel 18 und 19 sowie dem eingebauten Teuerungsausgleich.
-5
-
-170.400
 Art. 21
 Einreihungsplan und Grundsätze der Lohnfestlegung
 1
@@ -261,6 +284,10 @@ kantonalen Anstalten und die Gerichte und Schlichtungsbehörden gelten. *
 2
 Für die Arbeitsplatzbewertung werden insbesondere die Grundanforderungen, die
 geistigen, charakterlichen und körperlichen Anforderungen sowie die Beanspruchungen und Arbeitsbedingungen berücksichtigt.
+
+6
+
+170.400
 Art. 22
 Individuelle Lohnfestlegung
 1
@@ -305,10 +332,6 @@ dem Grossen Rat mit dem Budget einen entsprechenden Kredit.
 4
 Die Spontanprämie kann auch für die Finanzierung gemeinsamer Veranstaltungen
 oder Anlässe verwendet werden.
-
-6
-
-170.400
 Art. 25
 13. Monatslohn
 1
@@ -321,6 +344,10 @@ betreffenden Kalenderjahr einschliesslich der Funktionszulagen gemäss Artikel 2
 3
 Die Regierung kann den 13. Monatslohn kürzen, streichen oder sistieren, wenn die
 Leistungen ungenügend sind oder wenn das Verhalten nicht befriedigt.
+
+7
+
+170.400
 Art. 26
 Funktionszulagen
 1
@@ -340,6 +367,18 @@ Art. 28
 Kinderzulage
 1
 Die Kinderzulage richtet sich nach dem kantonalen Gesetz über die Familienzulagen.
+Art. 28a *
+Unterstützung für Drittbetreuung von Kindern
+1
+Mitarbeitenden, die als Erziehungsberechtigte Kinder durch Dritte betreuen lassen,
+kann ein Beitrag von bis zu einem Drittel der Betreuungskosten ausgerichtet werden.
+Die Regierung regelt die Einzelheiten, insbesondere:
+a)
+die Anspruchsberechtigung;
+b)
+die Höhe des Beitrags;
+c)
+die Zuständigkeit und das Verfahren.
 Art. 29
 Besondere Sozialzulage
 1
@@ -354,7 +393,7 @@ Die Kinder- und Haushaltungszulagen für landwirtschaftliche Arbeitnehmende
 richten sich nach dem Recht des Bundes. Sind diese beiden Zulagen insgesamt
 tiefer, werden sie bis zur Höhe der Ansätze gemäss Artikel 28 und 29 ergänzt.
 
-7
+8
 
 170.400
 Art. 31
@@ -362,11 +401,17 @@ Personalfürsorgefonds
 1
 Der Kanton führt einen Personalfürsorgefonds.
 2
-In Notfällen können Mitarbeitende zu Lasten des Fonds finanziell unterstützt werden. In begründeten Fällen können auch verzinsliche oder unverzinsliche Darlehen
-gewährt werden.
+In Notfällen können Mitarbeitende zu Lasten des Fonds finanziell unterstützt werden. *
 3
-Prämienüberschüsse und allfällige Rückvergütungen der Unfallversicherung des
-Personals fliessen in den Personalfürsorgefonds.
+Rückvergütungen der Unfallversicherung des Personals fliessen in den Personalfürsorgefonds. *
+4
+Die Regierung regelt die Einzelheiten, insbesondere: *
+a)
+die Zins- und Rückzahlungsmodalitäten;
+b)
+die Verwaltung des Fonds;
+c)
+die Zuständigkeit und das Verfahren.
 
 3.3. BESONDERE ZULAGEN UND SPESEN
 Art. 32
@@ -401,13 +446,13 @@ Lohn ausgerichtet. Vorbehalten bleiben besondere Bestimmungen für den Aktivdien
 2
 Der Lohn während der Beförderungsdienste kann teilweise zurückverlangt werden,
 wenn das Arbeitsverhältnis gekündigt wird.
-3
-Ist eine Mitarbeiterin oder ein Mitarbeiter wegen der Verbüssung einer Strafe ausserhalb des ordentlichen Militär-, Zivil- oder Zivilschutzdienstes an der Arbeitsleistung verhindert, entfällt die Lohnzahlung für diese Zeit.
-8
+9
 
 170.400
-4
+3
 
+Ist eine Mitarbeiterin oder ein Mitarbeiter wegen der Verbüssung einer Strafe ausserhalb des ordentlichen Militär-, Zivil- oder Zivilschutzdienstes an der Arbeitsleistung verhindert, entfällt die Lohnzahlung für diese Zeit.
+4
 Die Regierung regelt die Lohnzahlung während freiwilliger Dienste und den Anspruch auf die Erwerbsausfall-Entschädigung.
 Art. 36
 Lohnzahlung während Krankheit
@@ -446,6 +491,15 @@ Während nachgewiesener Arbeitsunfähigkeit infolge Schwangerschaft wird der
 volle Lohn ausgerichtet. *
 2
 …*
+Art. 38a *
+Lohnzahlung während eines Verzichts auf die Arbeitsleistung
+1
+Die Dienststelle kann bei voller Lohnzahlung jederzeit vollständig oder teilweise
+auf die Arbeitsleistung verzichten.
+
+10
+
+170.400
 Art. 39
 Berufliche Vorsorge
 1
@@ -456,10 +510,6 @@ Die Mitarbeitenden sind verpflichtet, der Kantonalen Pensionskasse beizutreten, 
 Die Pensionskassenbeiträge werden zwischen den Mitarbeitenden und dem Kanton
 aufgeteilt. Bis zum 40. Altersjahr übernimmt der Kanton mindestens die Hälfte, ab
 dem 40. Altersjahr ansteigend mehr als die Hälfte der Beiträge.
-
-9
-
-170.400
 Art. 40
 Abgangsentschädigung
 1
@@ -470,24 +520,19 @@ zwei und höchstens acht Monatslöhne.
 Art. 41
 Ferien
 1
-Der Ferienanspruch beträgt jährlich
-a)
-bis zum 49. Altersjahr: vier Wochen
-b)
-vom 50. bis zum 59. Altersjahr: fünf Wochen
-c)
-ab dem 60. Altersjahr: sechs Wochen
+Der jährliche Ferienanspruch beträgt bis und mit dem Kalenderjahr, in dem die
+Mitarbeitenden: *
+a) * 49 Jahre alt werden: fünf Wochen;
+b) * 59 Jahre alt werden: fünfeinhalb Wochen;
+c) * altershalber pensioniert werden: sechs Wochen.
 2
-Massgebend ist das Kalenderjahr, in dem das Altersjahr erfüllt wird.
+Die Mitarbeitenden können jährlich bis zu zwei Wochen zusätzliche Ferien erwerben, sofern keine betrieblichen Gründe dagegensprechen. *
 3
-Der Ferienanspruch der Lehrpersonen an den Schulen, welche diesem Recht unterstellt sind, richtet sich nach der Schulzeit und den betrieblichen Bedürfnissen.
+…*
 4
-Die jugendlichen Mitarbeitenden haben einen jährlichen Ferienanspruch von fünf
-Wochen bis und mit dem Kalenderjahr, in welchem das 20. Altersjahr vollendet
-wird.
+…*
 5
-Das Lernpersonal hat einen jährlichen Ferienanspruch von fünf Wochen bis zur
-Beendigung der Ausbildungszeit.
+…*
 Art. 42
 Dienstaltersurlaub, Ehrung, Abschiedsgeschenk
 1
@@ -500,24 +545,27 @@ ganz oder teilweise in Form einer Zulage bezogen werden. Dabei entspricht ein ni
 bezogener Urlaubstag einem Zwanzigstel des monatlichen Grundgehalts einschliesslich der Funktionszulagen gemäss Artikel 26.
 3
 Langjährige Mitarbeitende erhalten eine Ehrung und beim Austritt ein Abschiedsgeschenk.
+
+11
+
+170.400
 Art. 43
 Urlaube
 1
 Die Departemente können auf Antrag der Dienststelle und nach Anhören des Personalamtes bezahlte Urlaube bis zu einer Woche gewähren. Für längere bezahlte Urlaube ist die Regierung zuständig.
 2
-Für Ereignisse wie Geburten eigener Kinder, Adoptionen, Familienfeste, Todesfälle, Wohnungswechsel, sportliche und kulturelle Anlässe werden bezahlte Kurzurlaube gewährt. *
-
-10
-
-170.400
+Die Dienststellen gewähren bezahlte Kurzurlaube für Ereignisse wie Vaterschaft,
+Adoptionen, Familienfeste, Betreuung von Angehörigen, Todesfälle, Wohnungswechsel, sportliche und kulturelle Anlässe. *
 3
-
 Über die Gewährung von unbezahlten Urlauben entscheiden die Dienststellen unter
 Berücksichtigung der betrieblichen und individuellen Bedürfnisse.
 Art. 43a *
 Mutterschaftsurlaub
 1
 Nach der Niederkunft wird der Mitarbeiterin während 16 Wochen ein bezahlter Urlaub gewährt.
+2
+Bei Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub auf
+die verlängerte Dauer der Ausrichtung der Mutterschaftsentschädigung. *
 Art. 44
 Arbeitszeugnis
 1
@@ -540,7 +588,12 @@ Gesundheitsschutz bei Schwangerschaft und Mutterschaft
 1
 Während der Schwangerschaft darf die Mitarbeiterin auf blosse Anzeige hin der
 Arbeit fern bleiben oder diese verlassen.
+
+12
+
+170.400
 2
+
 Nach der Niederkunft darf die Mitarbeiterin während der ersten acht Wochen nicht
 und während der nächsten acht Wochen nur mit ihrem Einverständnis beschäftigt
 werden. Die Regierung kann vorsehen, dass für Arbeitseinsätze von geringem Umfang ausnahmsweise vom beidseitigen Beschäftigungsverbot abgewichen werden
@@ -551,8 +604,35 @@ Rechtsbeistand
 Der Kanton schützt die Mitarbeitenden vor ungerechtfertigten Angriffen und Ansprüchen, welche im Zusammenhang mit ihren dienstlichen Tätigkeiten stehen.
 2
 Die Regierung regelt die Übernahme der daraus erwachsenden Kosten.
+Art. 47a *
+Meldung von Missständen
+1
+Die Mitarbeitenden können in gutem Glauben und guten Treuen Missstände anonym einer Meldestelle melden.
+2
+Mitarbeitende, die nach Absatz 1 Meldung erstatten, verstossen damit nicht gegen
+ihre dienstlichen Pflichten und dürfen deshalb nicht benachteiligt werden.
+3
+Die Regierung bezeichnet eine Meldestelle ausserhalb der Verwaltungsorganisation, welche die Aufgaben nach dieser Bestimmung fachlich kompetent, selbständig,
+unabhängig und weisungsungebunden sowie unter Wahrung des Datenschutzes und
+der Geheimhaltung erfüllt.
+4
+Die Meldestelle:
+a)
+nimmt den Sachverhalt auf;
+b)
+trifft geeignete Massnahmen zum Schutz der Anonymität und der Persönlichkeit der meldenden Mitarbeitenden und allfälliger weiterer Personen;
+c)
+informiert die Regierung, das Departement, die Standeskanzlei, die Finanzkontrolle, das Gericht oder die selbständige kantonale Anstalt, wenn sie eine
+Massnahme als dringlich geboten erachtet;
+d)
+informiert die meldenden Mitarbeitenden über das Verfahren, ihre Rechte und
+Pflichten sowie, wenn keine überwiegenden privaten oder öffentlichen Interessen entgegenstehen, über die Erledigung des Verfahrens;
+e)
+erstattet der Regierung jährlich Bericht über ihre Tätigkeit und die empfohlenen Massnahmen;
+f)
+unterstützt die Regierung, das Departement, die Standeskanzlei, die Finanzkontrolle, das Gericht oder die selbständige kantonale Anstalt bei der Abklärung der Sachverhalte und der Umsetzung von Massnahmen.
 
-11
+13
 
 170.400
 4. Pflichten der Mitarbeitenden
@@ -578,17 +658,24 @@ Die Arbeitszeit und Lektionenzahl in den kantonalen Schulen wird in den entsprec
 5
 Die Regierung regelt die Formen der Arbeitszeit und setzt die Feiertage sowie die
 arbeitsfreien Tage fest.
+6
+Nach der Geburt eigener Kinder oder nach einer Adoption kann eine Reduktion
+und spätere Wiedererhöhung des Arbeitsumfangs gewährt werden. Die Regierung
+regelt die Einzelheiten, insbesondere eine allfällige Anspruchsberechtigung. *
 Art. 50
 
 Geheimhaltungspflicht, Aktenedition, Aussage vor Gericht, Information der Medien *
 1
 Die Mitarbeitenden sind gegenüber Dritten zur Verschwiegenheit über dienstliche
-Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn
-eine besondere gesetzliche Bestimmung dies vorsieht. *
+Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn eine besondere gesetzliche Bestimmung dies vorsieht. *
 2
 Die Geheimhaltungspflicht gilt auch nach der Beendigung des Arbeitsverhältnisses.
 3
 Die Regierung regelt die Zuständigkeit für die Entbindung von der Geheimhaltungspflicht für die Aktenedition, für die Aussage vor Gericht und für die Information der Medien. *
+
+14
+
+170.400
 Art. 51
 Ausstand
 1
@@ -597,9 +684,6 @@ a)
 sie selbst;
 b)
 ihre Ehegattin oder ihr Ehegatte;
-12
-
-170.400
 c)
 die eingetragene Partnerin oder der eingetragene Partner;
 d)
@@ -610,15 +694,18 @@ ein unmittelbares persönliches Interesse an einer Sache haben.
 2
 Die Anstellungsinstanz kann die Ausstandspflicht in begründeten Fällen erweitern.
 3
-Im Bereich der Rechtspflege richtet sich der Ausstand im Übrigen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes1). *
+Im Bereich der Rechtspflege richtet sich der Ausstand im Übrigen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes5). *
 Art. 52
 Verbot der Annahme von Geschenken
 1
 Die Mitarbeitenden dürfen keine Geschenke oder andere Vorteile für sich oder
-andere fordern, annehmen oder sich versprechen lassen, wenn dies im Zusammenhang mit ihrer dienstlichen Tätigkeit geschieht. Ausgenommen ist die Annahme
-von Geschenken von geringem Wert.
+andere fordern, annehmen oder sich versprechen lassen, wenn dies im Zusammenhang mit ihrer dienstlichen Tätigkeit geschieht. Die Regierung regelt die Einzelheiten und kann Ausnahmen vorsehen, insbesondere für Geschenke von geringem
+Wert. *
 2
 Vorzugsbedingungen, welche Berufsorganisationen für ihre Mitglieder vereinbaren, gelten nicht als Geschenke oder andere Vorteile im Sinne von Absatz 1.
+3
+Die Mitarbeitenden müssen der Dienststelle melden, wenn ihnen Geschenke oder
+Vorteile angeboten werden, die sie gemäss Absatz 1 nicht annehmen dürfen. *
 Art. 53
 Wohnsitz, Dienstwohnung
 1
@@ -638,20 +725,19 @@ Private Motorfahrzeuge für Dienstfahrten
 1
 Die Mitarbeitenden können verpflichtet werden, ihre privaten Motorfahrzeuge gegen Entschädigung für Dienstfahrten einzusetzen.
 
+5)
+
+BR 370.100
+
+15
+
+170.400
 5. Verschiedene Bestimmungen
 Art. 56
 Naturalleistungen
 1
 Die Regierung regelt die Verrechnung von Naturalleistungen, wie Verpflegungs-,
 Unterkunfts- und Wäschekosten.
-
-1)
-
-BR 370.100
-
-13
-
-170.400
 Art. 57
 Öffentliche Nebenämter und Nebenbeschäftigungen
 1
@@ -689,17 +775,16 @@ Wird eine Mitarbeiterin oder ein Mitarbeiter mit einem höheren Arbeitsumfang in
 eine dieser Behörden gewählt, ist der Arbeitsumfang entsprechend herabzusetzen. Ist
 dies aus betrieblichen Gründen nicht möglich, ist das Arbeitsverhältnis innert sechs
 Monaten nach der Wahl zu beenden.
+
+16
+
+170.400
 Art. 59
 Fach- und Beratungsstelle
 1
 Das Personalamt ist Fach- und Beratungsstelle für Personal- und Organisationsfragen. Es unterstützt die Regierung und die Verwaltung in der Umsetzung der Personalpolitik und in der einheitlichen Anwendung des Personalrechts.
-
-14
-
-170.400
 2
-
-Das Personalamt arbeitet mit allen Verwaltungszweigen direkt zusammen. Es bereitet die Verträge, Verfügungen und Beschlüsse personalrechtlicher Natur vor, sofern die Regierung nichts anderes bestimmt. Es prüft, ob die beabsichtigten Ent scheide den personalrechtlichen Erlassen und der Praxis entsprechen, und kann in
+Das Personalamt arbeitet mit allen Verwaltungszweigen direkt zusammen. Es bereitet die Verträge, Verfügungen und Beschlüsse personalrechtlicher Natur vor, sofern die Regierung nichts anderes bestimmt. Es prüft, ob die beabsichtigten Entscheide den personalrechtlichen Erlassen und der Praxis entsprechen, und kann in
 seinem Aufgabengebiet fachtechnische Weisungen erlassen.
 Art. 60
 
@@ -737,20 +822,19 @@ Personalkommission
 Die Personalkommission ist Gesprächspartnerin und beratendes Organ der Regierung in Personalangelegenheiten.
 2
 Ihr werden wichtige Personalgeschäfte unterbreitet, wie Änderungen des Personalgesetzes und der Personalverordnung sowie die Festsetzung des Teuerungsausgleichs.
+
+17
+
+170.400
 Art. 62
 2. Zusammensetzung und Wahl
 1
 Die Personalkommission besteht aus elf Mitgliedern und zehn Stellvertretenden.
-
-15
-
-170.400
 2
-
 Die Vorsteherin oder der Vorsteher des Finanzdepartements übt das Präsidium aus.
 Die Regierung wählt die übrigen Mitglieder, die Stellvertretenden und das Aktuariat.
 3
-Für die Wahl von sechs Mitgliedern und sechs Stellvertretenden haben die Perso nalverbände ein verbindliches Vorschlagsrecht. Wird für die Verteilung der Sitze
+Für die Wahl von sechs Mitgliedern und sechs Stellvertretenden haben die Personalverbände ein verbindliches Vorschlagsrecht. Wird für die Verteilung der Sitze
 keine Einigung erzielt, entscheidet abschliessend die Regierung.
 4
 Die Personalverbände können als Beobachtende zu den Sitzungen eingeladen werden.
@@ -758,18 +842,17 @@ Die Personalverbände können als Beobachtende zu den Sitzungen eingeladen werde
 6. Zuständigkeiten, Rechtsschutz und Verfahren
 6.1. ZUSTÄNDIGKEITEN
 Art. 63
-Anstellungs- und Kündigungskompetenzen
+Arbeits- und Aufhebungsverträge sowie Kündigungen *
 1
-Unter Vorbehalt anderer Bestimmungen sind für die Anstellungen und die Kündigungen zuständig
+Ist im Gesetz oder in den Ausführungserlassen nichts anderes festgelegt, sind für
+die Arbeits- und Aufhebungsverträge sowie für die Kündigungen zuständig: *
 a)
 die Regierung für die Dienststellenleitenden, deren Stellvertretende und die
 Generalsekretärinnen und -sekretäre;
-b)
-die Departemente und die Standeskanzlei für die übrigen Mitarbeitenden ab
-der Gehaltsklasse 16;
-c) * die Dienststellen für ihre Mitarbeitenden in den Gehaltsklassen 1 bis 15;
-d) * die oder der Vorsitzende der Schulleitung für die Lehrpersonen der kantonalen
-Schulen.
+b) * die Departemente und die Standeskanzlei für die übrigen Mitarbeitenden ab
+der Funktionsklasse 20;
+c) * die Dienststellen für ihre Mitarbeitenden in den Funktionsklassen 1 bis 19.
+d) * …
 2
 Die selbstständigen kantonalen Anstalten können die Anstellungs- und Kündigungskompetenzen nach anderen Kriterien festlegen.
 Art. 64
@@ -780,20 +863,27 @@ Art. 64
 Ist in diesem Gesetz oder in den zugehörigen Ausführungserlassen nichts anderes
 festgelegt, gelten für alle personalrechtlichen Entscheide die Departemente, die
 Standeskanzlei oder die Finanzkontrolle als zuständige Instanz. *
+1bis
+Liegt die Zuständigkeit nach dem Gesetz oder den Ausführungserlassen bei der
+Dienststelle, sind für personalrechtliche Entscheide zuständig: *
+a)
+die Regierungspräsidentin oder der Regierungspräsident für die Kanzleidirektorin oder den Kanzleidirektor;
+b)
+die Departemente für die Dienststellenleitenden.
 2
 Wird zwischen der zuständigen Instanz und dem Personalamt keine Einigung erzielt, entscheidet abschliessend die Regierung.
+
+18
+
+170.400
 Art. 65
 
 2. Für die selbstständigen kantonalen Anstalten sowie Gerichte und
 Schlichtungsbehörden *
 1
-Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht haben die gleichen Befugnisse wie die Regierung. Davon ausgenommen sind die Bestimmungen von Artikel 20, Artikel 29 Absatz 2, Artikel 35 Absatz 4, Artikel 36 Absatz 2, Artikel 37 Absatz 2 und Artikel 73 Absatz 2. *
-
-16
-
-170.400
+Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht haben die gleichen Befugnisse wie die Regierung. Davon ausgenommen sind die Bestimmungen von Artikel 20, Artikel 29 Absatz 2, Artikel 35 Absatz 4, Artikel 36 Absatz 2, Artikel 37 Absatz 2, Artikel 47a Absatz 3 und Absatz 4
+und Artikel 73 Absatz 2. *
 2
-
 Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht bestimmen die zuständigen Instanzen. Vorbehalten bleiben besondere
 Bestimmungen in den Organisationsgesetzen. *
 3
@@ -829,7 +919,12 @@ Personalrechtliche Entscheide der selbstständigen kantonalen Anstalten können 
 das Verwaltungsgericht weitergezogen werden. *
 5bis
 Personalrechtliche Entscheide der Regionalgerichte können an das Kantonsgericht weitergezogen werden. *
+
+19
+
+170.400
 6
+
 Personalrechtliche Entscheide des Kantonsgerichts, die dessen Mitarbeitende
 betreffen, können an das Verwaltungsgericht und personalrechtliche Entscheide des
 Verwaltungsgerichts, die dessen Mitarbeitende betreffen, an das Kantonsgericht
@@ -839,9 +934,6 @@ Gerichtsentscheide
 1
 Hält ein Gericht eine Kündigung durch den Kanton für ungerechtfertigt, erlässt es
 einen entsprechenden Feststellungsentscheid. *
-17
-
-170.400
 Art. 68
 Verfahren bei sofortigem Entscheid
 1
@@ -889,6 +981,13 @@ Franken
 
 220
 
+20
+
+170.400
+Klasse
+
+Franken
+
 3
 
 190
@@ -909,50 +1008,46 @@ Ausnahmesituationen kann die Regierung von diesen Ansätzen abweichen.
 3
 Die Regierung kann diese Ansätze periodisch der Teuerung anpassen.
 
-18
-
-170.400
 8. Schlussbestimmungen
 Art. 71
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts6)
 
 Art. 72
 Übergangsbestimmungen
 1
 Dieses Gesetz gilt auch für hängige Verfahren. Soweit die Behörde oder Dienststelle mit einer Angelegenheit bereits befasst ist, bleibt ihre Zuständigkeit bestehen.
 2
-Die Mittel für den Teuerungsausgleich sowie für die individuellen Lohnentwicklungen und für die Stellenbewirtschaftung werden erstmals mit den Budgets für das
-Jahr 2018 nach Artikel 19 festgelegt. *
+…*
 3
-Mitarbeitende, die vor dem In-Kraft-Treten dieses Gesetzes in eine Behörde
-gewählt worden sind, deren Mandat mit der Anstellung beim Kanton gemäss Artikel 58 unvereinbar ist, dürfen das Mandat bis zum Ablauf der Amtsperiode ausüben.
+…*
 Art. 72a *
 Übergangsbestimmung zu Artikel 15 Absatz 3
 1
 Mitarbeitende, die am 1. Januar 2022 60 Jahre alt oder älter sind, können eine vorzeitige Pensionierung ab dem 63. Altersjahr nach dem Reglement über die vorzeitige
 Alterspensionierung vom 19. März 2013 (Stand 1. April 2013) beantragen.
+2
+Die Regierung regelt insbesondere die Zuständigkeiten und das Verfahren sowie
+die Modalitäten und die Höhe der Beitragszahlungen so, dass ein abgestufter und
+praktikabler Übergang zur neuen Regelung gemäss Artikel 15 Absatz 3 gewährleistet ist und die bewilligten Budgetmittel eingehalten werden. Sie sieht dazu angemessen reduzierte Beiträge vor und entscheidet jeweils gesamthaft über Gesuche für das
+Folgejahr. *
 Art. 73
 Referendum und In-Kraft-Treten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 2).
+Dieses Gesetz untersteht dem fakultativen Referendum7).
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 3) dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens8) dieses Gesetzes.
 3
-Artikel 65 Absatz 5 tritt nur in Kraft, wenn die Teilrevision von Artikel 50 der
-Kantonsverfassung angenommen wird4).
-
-1)
-2)
-3)
-4)
+…*
+6)
+7)
+8)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 27. Dezember 2006 unbenutzt abgelaufen.
 Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-Die Teilrevision wurde am 24. September 2006 vom Volke angenommen.
 
-19
+21
 
 170.400
 
@@ -1020,7 +1115,7 @@ Beschluss
 31.08.2016
 31.08.2016
 
-20
+22
 
 Inkrafttreten
 01.01.2007
@@ -1276,6 +1371,62 @@ Beschluss
 31.08.2016
 26.08.2021
 26.08.2021
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
 
 Inkrafttreten
 01.01.2017
@@ -1285,6 +1436,62 @@ Inkrafttreten
 01.01.2017
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Art. 66 Abs. 5
@@ -1294,6 +1501,62 @@ Art. 67 Abs. 1
 Art. 72 Abs. 2
 Art. 15 Abs. 3
 Art. 72a
+Art. 1 Abs. 1
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 8 Abs. 1, c)
+Art. 8 Abs. 2
+Art. 8 Abs. 2bis
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 10 Abs. 1
+Art. 13 Abs. 1
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 4
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 28a
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 38a
+Art. 41 Abs. 1
+Art. 41 Abs. 1, a)
+Art. 41 Abs. 1, b)
+Art. 41 Abs. 1, c)
+Art. 41 Abs. 2
+Art. 41 Abs. 3
+Art. 41 Abs. 4
+Art. 41 Abs. 5
+Art. 43 Abs. 2
+Art. 43a Abs. 2
+Art. 47a
+Art. 49 Abs. 6
+Art. 52 Abs. 1
+Art. 52 Abs. 3
+Art. 63
+Art. 63 Abs. 1
+Art. 63 Abs. 1, b)
+Art. 63 Abs. 1, c)
+Art. 63 Abs. 1, d)
+Art. 64 Abs. 1bis
+Art. 65 Abs. 1
+Art. 72 Abs. 2
+Art. 72 Abs. 3
+Art. 72a Abs. 2
+Art. 73 Abs. 3
 
 Änderung
 geändert
@@ -1303,6 +1566,62 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 2016-031
@@ -1312,20 +1631,102 @@ AGS Fundstelle
 2016-031
 2021-045
 2021-045
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
 
-21
+23
 
 170.400
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 2, b)
 Art. 3 Abs. 4
 Art. 4 Abs. 2
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 8 Abs. 1, c)
+Art. 8 Abs. 2
+Art. 8 Abs. 2bis
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 10 Abs. 1
+Art. 13 Abs. 1
+Art. 15
+Art. 15 Abs. 1
 Art. 15 Abs. 3
 Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
 Art. 18 Abs. 2
 Art. 18 Abs. 4
 Art. 19
@@ -1333,16 +1734,288 @@ Art. 19 Abs. 1
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 21 Abs. 1
+Art. 28a
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 4
 Art. 38
 Art. 38 Abs. 1
 Art. 38 Abs. 2
+Art. 38a
+Art. 41 Abs. 1
+Art. 41 Abs. 1, a)
+Art. 41 Abs. 1, b)
+Art. 41 Abs. 1, c)
+Art. 41 Abs. 2
+Art. 41 Abs. 3
+Art. 41 Abs. 4
+Art. 41 Abs. 5
+Art. 43 Abs. 2
 Art. 43 Abs. 2
 Art. 43a
+Art. 43a Abs. 2
 Art. 46a
+
+24
+
+Beschluss
+14.06.2006
+01.09.2022
+20.10.2015
+20.10.2015
+20.10.2015
+17.10.2006
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+31.08.2016
+26.08.2021
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+09.12.2008
+09.12.2008
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+20.10.2015
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+31.08.2016
+31.08.2016
+31.08.2016
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2022
+31.08.2016
+01.09.2022
+31.08.2016
+01.09.2022
+31.08.2016
+
+Inkrafttreten
+01.01.2007
+01.01.2023
+01.01.2017
+01.01.2017
+01.01.2017
+01.05.2007
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2017
+01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.04.2009
+01.04.2009
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2017
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2022-042
+2016-001
+2016-001
+2016-001
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2016-031
+2021-045
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2016-031
+2016-031
+2016-031
+2016-031
+2016-001
+2022-042
+2022-042
+2022-042
+2022-042
+2016-031
+2016-031
+2016-031
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2022-042
+2016-031
+2022-042
+2016-031
+2022-042
+2016-031
+
+170.400
+Element
+Art. 47a
+Art. 49 Abs. 6
 Art. 50
 Art. 50 Abs. 1
 Art. 50 Abs. 3
 Art. 51 Abs. 3
+Art. 52 Abs. 1
+Art. 52 Abs. 3
 Art. 57 Abs. 1
 Art. 57 Abs. 2
 Art. 57 Abs. 2, a)
@@ -1360,10 +2033,17 @@ Art. 60 Abs. 1
 Art. 60 Abs. 2
 Art. 60 Abs. 3
 Art. 60a
+Art. 63
+Art. 63 Abs. 1
+Art. 63 Abs. 1, b)
+Art. 63 Abs. 1, c)
 Art. 63 Abs. 1, c)
 Art. 63 Abs. 1, d)
+Art. 63 Abs. 1, d)
 Art. 64 Abs. 1
+Art. 64 Abs. 1bis
 Art. 65
+Art. 65 Abs. 1
 Art. 65 Abs. 1
 Art. 65 Abs. 2
 Art. 65 Abs. 3
@@ -1380,298 +2060,273 @@ Art. 66 Abs. 4, a)
 Art. 66 Abs. 4, b)
 Art. 66 Abs. 4, c)
 Art. 66 Abs. 5
-
-22
-
-Beschluss
-14.06.2006
-20.10.2015
-20.10.2015
-20.10.2015
-17.10.2006
-31.08.2016
-26.08.2021
-09.12.2008
-09.12.2008
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-20.10.2015
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-20.10.2015
-19.04.2016
-20.10.2015
-16.06.2010
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-20.10.2015
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-19.10.2011
-20.10.2015
-20.10.2015
-20.10.2015
-20.10.2015
-20.10.2015
-20.10.2015
-31.08.2016
-19.10.2011
-31.08.2016
-19.10.2011
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-31.08.2016
-
-Inkrafttreten
-01.01.2007
-01.01.2017
-01.01.2017
-01.01.2017
-01.05.2007
-01.01.2017
-01.01.2022
-01.04.2009
-01.04.2009
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.11.2016
-01.01.2017
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.03.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.03.2012
-01.01.2017
-01.03.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-AGS Fundstelle
-2016-001
-2016-001
-2016-001
-2016-031
-2021-045
-2016-031
-2016-031
-2016-031
-2016-031
-2016-001
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-001
-2016-019
-2016-001
-2010, 2550
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-001
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-2016-031
-
-170.400
-Element
 Art. 66 Abs. 5bis
 Art. 66 Abs. 5bis
 Art. 66 Abs. 6
 Art. 66 Abs. 6
 Art. 67 Abs. 1
 Art. 72 Abs. 2
+Art. 72 Abs. 2
+Art. 72 Abs. 3
 Art. 72a
+Art. 72a Abs. 2
+Art. 73 Abs. 3
 
 Beschluss
+01.09.2022
+01.09.2022
+20.10.2015
+19.04.2016
+20.10.2015
+16.06.2010
+01.09.2022
+01.09.2022
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+20.10.2015
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+01.09.2022
+01.09.2022
+01.09.2022
+31.08.2016
+01.09.2022
+31.08.2016
+01.09.2022
+19.10.2011
+01.09.2022
+20.10.2015
+20.10.2015
+01.09.2022
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+31.08.2016
+19.10.2011
+31.08.2016
+19.10.2011
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
 20.10.2015
 31.08.2016
 20.10.2015
 31.08.2016
 31.08.2016
 31.08.2016
+01.09.2022
+01.09.2022
 26.08.2021
+01.09.2022
+01.09.2022
 
 Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2017
+01.11.2016
+01.01.2017
+01.01.2011
+01.01.2023
+01.01.2023
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2017
+01.01.2023
+01.03.2012
+01.01.2023
+01.01.2017
+01.01.2017
+01.01.2023
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.03.2012
+01.01.2017
+01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2023
+01.01.2023
 01.01.2022
+01.01.2023
+01.01.2023
 
 Änderung
 eingefügt
+eingefügt
+Titel geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 
 AGS Fundstelle
+2022-042
+2022-042
+2016-001
+2016-019
+2016-001
+2010, 2550
+2022-042
+2022-042
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-001
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2022-042
+2022-042
+2022-042
+2016-031
+2022-042
+2016-031
+2022-042
+2022-042
+2016-001
+2016-001
+2022-042
+2016-001
+2016-001
+2016-001
+2016-001
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
 2016-001
 2016-031
 2016-001
 2016-031
 2016-031
 2016-031
+2022-042
+2022-042
 2021-045
+2022-042
+2022-042
 
-23
+25
