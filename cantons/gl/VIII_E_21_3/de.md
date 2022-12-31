@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/194215/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7309"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII E/21/3
 Gesetz über die öffentliche Sozialhilfe
 (Sozialhilfegesetz)
-Vom 7. Mai 1995 (Stand 1. Januar 2016)
+Vom 7. Mai 1995 (Stand 1. Januar 2023)
 
 Die Landsgemeinde,
 gestützt auf Artikel 29 der Kantonsverfassung1),
@@ -89,18 +89,18 @@ Sie fördern die Selbsthilfe und Eigenständigkeit der Hilfesuchenden.
 4
 Sie haben private und andere öffentliche Hilfe zu vermitteln.
 5
-Die Ursachen der Notlage sind abzuklären und nach Möglichkeit zu beseiti gen oder zu vermindern.
+Die Ursachen der Notlage sind abzuklären und nach Möglichkeit zu beseitigen oder zu vermindern.
 1
 
 Art. 5
 
-Amtsgeheimnis; Auskunftsrecht
+Schweigepflicht; Auskunftsrecht *
 
 Das im Sozialwesen tätige Personal ist zur Verschwiegenheit über amtliche
-Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer
-Vorschrift geheim zu halten sind. *
+Angelegenheiten verpflichtet. Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen2) finden
+keine Anwendung. *
 2
-Keine Schweigepflicht im Einzelfall besteht gegenüber den Sozialhilfestellen des Bundes im Rahmen des gegenseitigen Geschäftsverkehrs. Im Weiteren bleiben die Vorschriften über Amts- und Rechtshilfe sowie über Auskünfte von Behörden gemäss den Artikeln 24, 25 und 50 des Verwaltungsrechtspflegegesetzes1) vorbehalten. In jedem Fall dürfen aber nur jene Daten und
+Keine Schweigepflicht im Einzelfall besteht gegenüber den Sozialhilfestellen des Bundes im Rahmen des gegenseitigen Geschäftsverkehrs. Im Weiteren bleiben die Vorschriften über Amts- und Rechtshilfe sowie über Auskünfte von Behörden gemäss den Artikeln 24, 25 und 50 des Verwaltungsrechtspflegegesetzes3) vorbehalten. In jedem Fall dürfen aber nur jene Daten und
 Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle erforderlich ist. *
 2a
 Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für
@@ -114,6 +114,23 @@ den Sozialhilfeakten zu erteilen oder eine nachgeordnete Vollzugsbehörde
 dazu zu ermächtigen, soweit ein überwiegendes öffentliches Interesse besteht. *
 1
 
+2)
+3)
+
+2
+
+GS I F/1
+GS III G/1
+
+VIII E/21/3
+Art. 5a *
+
+Datenbearbeitung
+
+Das im Sozialwesen tägige Personal ist berechtigt, die für die Erfüllung seiner Aufgaben erforderlichen Personendaten, einschliesslich besonders
+schützenswerter Personendaten, zu bearbeiten und Profiling zu betreiben.
+1
+
 Art. 6 *
 1
 
@@ -121,25 +138,16 @@ Zuständigkeit
 
 Die öffentliche Sozialhilfe ist Aufgabe des Kantons.
 
-1)
-
-2
-
-GS III G/1
-
-VIII E/21/3
 Art. 6a *
 
 Kostentragung bei stationärer Betreuung in Alters- und Pflegeheimen *
 
-Die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen trägt diejenige Gemeinde, in der die unterstützte Person ihren Unterstützungswohnsitz im Sinne des Bundesgesetzes über die Zuständigkeit für
-die Unterstützung Bedürftiger hat, sofern eine aktuelle Ergänzungsleistungsverfügung vorliegt. Soweit der unterstützten Person dort fiktive Einnahmen
-angerechnet wurden, trägt die pflichtige Gemeinde diese Kosten nach
-Massgabe dieses Gesetzes. *
+Die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen trägt der Kanton nach Massgabe dieses Gesetzes. Liegt eine aktuelle Ergänzungsleistungsverfügung ohne Anrechnung fiktiver Einnahmen vor,
+trägt er diese Kosten voraussetzungslos. *
 2
 Als Kosten der stationären Betreuung in Alters- und Pflegeheimen gelten
-die Pensions- und Betreuungskosten unter Ausschluss der Pflegekostenbeteiligung der unterstützten Person nach Artikel 33b des Einführungsgesetzes
-zum Bundesgesetz über die Krankenversicherung 1). *
+die Pensions- und Betreuungskosten unter Ausschluss der Pflegekostenbeteiligung der unterstützten Person nach Artikel 22 des Einführungsgesetzes
+zum Bundesgesetz über die Krankenversicherung4). *
 1
 
 Art. 6b *
@@ -149,7 +157,7 @@ Verwendung der Einnahmen
 Unterstützte Personen haben Forderungen in folgender Reihenfolge zu tilgen, für:
 1. *
 persönliche Auslagen, bis zum Höchstbetrag nach Artikel 4 des
-Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 2);
+Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung5);
 1a. *
 die Pflegekostenbeteiligung der versicherten Person (Art. 25a Abs.
 5 KVG);
@@ -169,13 +177,10 @@ Stehen der unterstützten Person Ansprüche gegenüber Dritten zu, so gelten die
 abgetreten. Artikel 26 Absätze 2–4 gelten sinngemäss.
 1
 
-Art. 7–8 * ……
+Art. 7–8 * …
 
-2. Organisation
-2.1. …… *
-Art. 9–10 * ……
-1)
-2)
+4)
+5)
 
 GS VIII D/21/1
 GS VIII D/13/1
@@ -183,6 +188,10 @@ GS VIII D/13/1
 3
 
 VIII E/21/3
+2. Organisation
+2.1. … *
+Art. 9–10 * …
+
 2.2. Kanton
 Art. 11 *
 
@@ -206,7 +215,7 @@ und in den Stützpunkten.
 
 Art. 13 *
 
-……
+…
 
 Art. 14 *
 
@@ -229,6 +238,9 @@ Der Kanton kann Organisationen im Sinne von Absatz 1 mit Beiträgen unterstütze
 Kantons. *
 1
 
+4
+
+VIII E/21/3
 Art. 16
 
 Beitragsleistungen
@@ -239,14 +251,10 @@ des Kantons ungenügend ist.
 Die Beitragsleistungen können mit Auflagen und Bedingungen verbunden
 werden. Sie können ebenfalls vertraglich zwischen Kanton und anderen öffentlichen bzw. privaten Organisationen geregelt werden.
 3
-…… *
-1
-
+…*
 4
-
-VIII E/21/3
 Bei unzweckmässiger Verwendung der Beiträge können diese gekürzt werden. Zu Unrecht bezogene Beiträge sind zurückzuerstatten.
-4
+1
 
 3. Sozialhilfeleistungen
 3.1. Vorbeugende Massnahmen
@@ -266,7 +274,7 @@ Organisationen.
 
 Art. 18 *
 
-……
+…
 
 3.2. Persönliche Hilfe
 Art. 19
@@ -293,7 +301,11 @@ a.
 die Sozialberatung und die Betreuung;
 b.
 die Vermittlung von Spezialberatung und -betreuung;
-c.
+1
+
+5
+
+VIII E/21/3
 die Erstellung eines Hilfeplans zur Verbesserung der sozialen Situation;
 d.
 die Vermittlung geeigneter Dienstleistungen und zwischenmenschlicher Kontakte;
@@ -301,14 +313,10 @@ e.
 die Budgetberatung oder die Einkommensverwaltung;
 f.
 die Durchführung von Schuldensanierungen.
-1
-
-5
-
-VIII E/21/3
+2
 Im Rahmen der persönlichen Hilfe kann der Kanton für die Hilfesuchenden
 jene Beiträge und Leistungen geltend machen, auf die sie einen Rechtsanspruch haben. *
-2
+c.
 
 Art. 21
 
@@ -357,17 +365,19 @@ b.
 die Abgabe oder die Überweisung von Geldbeträgen;
 c.
 die Begleichung von Rechnungen;
-d.
-die Geltendmachung von Forderungen gegenüber Dritten;
-e.
-das Ausstellen von Kostengutsprachen;
-f.
-die Gewährung zinsloser Darlehen in Ausnahmefällen.
 1
 
 6
 
 VIII E/21/3
+d.
+e.
+f.
+
+die Geltendmachung von Forderungen gegenüber Dritten;
+das Ausstellen von Kostengutsprachen;
+die Gewährung zinsloser Darlehen in Ausnahmefällen.
+
 Art. 24a * Sozialhilfe im Asylbereich und Nothilfe
 Die Höhe und Art der Sozialhilfe für Asylsuchende (inkl. vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung) und der Nothilfe
 für Personen ohne ausländerrechtliche Bewilligung werden vom Status und
@@ -420,18 +430,19 @@ Art. 27
 
 Materielle Hilfe wird in der Regel nur für die laufenden Bedürfnisse
 gewährt.
-2
+1
+
+7
+
+VIII E/21/3
 Verbindlichkeiten, die ohne Zustimmung der zuständigen Sozialhilfestelle
 eingegangen werden, können nur dann ganz oder teilweise übernommen
 werden, wenn damit eine noch höhere Verschuldung oder höhere Kosten
 verhindert werden können oder bei Kenntnis aller Umstände Kostengutsprache erteilt worden wäre. *
 3
 Dritte können aus dieser Bestimmung keinen Rechtsanspruch ableiten.
-1
+2
 
-7
-
-VIII E/21/3
 Art. 28
 
 Auflagen
@@ -478,20 +489,20 @@ ihre Steuerakten, zu gewähren.
 2
 Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung
 auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich mitzuteilen.
-3
-Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert bzw. eingestellt werden. *
 1
+
+8
+
+VIII E/21/3
+Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert bzw. eingestellt werden. *
+3
 
 Art. 30a * Sozialinspektion
 Der Kanton kann Sozialinspektionen durchführen oder durchführen lassen,
 wenn begründeter Verdacht auf unrechtmässigen Sozialhilfebezug besteht
 und die betreffenden Abklärungen mit den Mitteln der Vollzugsorgane nicht
 getätigt werden können.
-1
-
-8
-
-VIII E/21/3
+2
 Das zuständige Departement kann entsprechende Leistungsvereinbarungen mit Dritten abschliessen.
 3
 Sozialinspektionen sind Abklärungen namentlich durch Überwachung der
@@ -517,7 +528,7 @@ angemessene Verwendung der Sozialhilfeleistungen.
 Über die Ergebnisse der Abklärung sind die betroffene Person und allfällige
 Mitbetroffene zu orientieren. Das Verfahren beim Erlass von Verfügungen
 gestützt auf solche Abklärungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
-2
+1
 
 Art. 31
 
@@ -529,9 +540,13 @@ sich nach den Bestimmungen des ZGB.
 Der Kanton kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen steht diese Befugnis der pflichtigen
 Gemeinde (Art. 6a) zu; die Gemeinden können dem Kanton entsprechende
 Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen. *
-3
-In Streitfällen ist Klage beim nach Artikel 329 ZGB zuständigen Gericht einzureichen. *
 1
+
+9
+
+VIII E/21/3
+In Streitfällen ist Klage beim nach Artikel 329 ZGB zuständigen Gericht einzureichen. *
+3
 
 Art. 32
 
@@ -543,18 +558,14 @@ Rechtmässig bezogene wirtschaftliche Hilfe ist zurückzuerstatten, wenn
 sich die finanziellen Verhältnisse der Empfänger so gebessert haben, dass
 ihnen Rückerstattung zugemutet werden kann, oder wenn sie beim Tode
 Vermögen hinterlassen.
-1
-
-9
-
-VIII E/21/3
+3
 Wirtschaftliche Hilfe, die jemand für sich selbst während der Unmündigkeit
 oder bis zum Abschluss einer ordentlichen Erstausbildung bezogen hat, unterliegt keiner Rückerstattungspflicht.
 4
 Stirbt eine unterstützte Person, entsteht ein Anspruch auf Rückerstattung
 gegenüber dem Nachlass. Dieser Anspruch richtet sich gegen die Erben, unabhängig davon, ob diese gleichzeitig der Verwandtenunterstützungspflicht
 nach Artikel 328 ZGB unterliegen oder nicht. Die Erben haften solidarisch. *
-3
+1
 
 Art. 33
 
@@ -566,7 +577,7 @@ Rückerstattungsforderungen unterliegen keiner Zinspflicht, ausgenommen
 bei unrechtmässigem Bezug.
 3
 Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person
-innert 15 Jahren, gegenüber den Erben innert 20 Jahren seit dem letzten Be zug der Hilfe.
+innert 15 Jahren, gegenüber den Erben innert 20 Jahren seit dem letzten Bezug der Hilfe.
 4
 Pfandrechtlich gesicherte Rückerstattungsansprüche unterliegen keiner
 Verjährung.
@@ -584,6 +595,9 @@ noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedü
 Er fördert und koordiniert die weitere Jugend- und Familienhilfe. *
 1
 
+10
+
+VIII E/21/3
 Art. 35 *
 
 Leistungen, Zusammenarbeit *
@@ -598,9 +612,6 @@ Die zuständigen Sozialhilfestellen sind berechtigt und verpflichtet, bei
 Feststellung von Gefährdungen des Kindswohles bei der zuständigen Amtsstelle Anzeige zu erstatten. *
 1
 
-10
-
-VIII E/21/3
 Art. 36 *
 
 Inkassohilfe; Bevorschussung
@@ -613,7 +624,7 @@ Sie richtet auf begründetes Gesuch hin der erziehungsberechtigten Person
 Vorschüsse für den Unterhalt des Kindes aus, wenn Vater oder Mutter oder
 beide ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2 ZGB). *
 4
-Der Landrat erlässt eine Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen 1). Er regelt insbesondere Gegenstand, Umfang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
+Der Landrat erlässt eine Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen6). Er regelt insbesondere Gegenstand, Umfang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
 1
 
 Art. 37
@@ -623,45 +634,38 @@ Art. 37
 Offene Jugendarbeit *
 
 Offene Jugendarbeit ist Aufgabe der Gemeinden. *
-…… *
+…*
 
-4.2. Betagten- und Behindertenhilfe
-Art. 38
+4.2. Behindertenhilfe *
+Art. 38 *
 
-Aufgaben der Gemeinden
-
-Die Gemeinden sorgen für ein genügendes Angebot an Einrichtungen der
-ambulanten und stationären Betagtenhilfe mit dem Ziel, die Selbstständigkeit und Eigenverantwortung so lange als möglich zu erhalten. Sie koordinieren die Angebote innerhalb der Gemeinde. Sie können mit anderen Gemein den zur Erfüllung dieser Aufgaben zusammenarbeiten und Aufgaben der Betagtenhilfe anderen öffentlichen oder privaten gemeinnützigen Institutionen
-übertragen.
-2
-Sie können Baubeiträge an die Einrichtungen der Betagtenhilfe gewähren.
-1
+…
 
 Art. 39 *
 
 Aufgaben des Kantons; Kantonsbeiträge an Behinderteneinrichtungen
 
-Der Kanton koordiniert die kommunale Aufgabenerfüllung in der Betagtenund in der Behindertenhilfe.
-2
+Der Kanton koordiniert die Aufgabenerfüllung in der Behindertenhilfe. *
 Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen Beiträge oder
 zinslose Darlehen. Sie betragen 55 Prozent der anerkannten Kosten, die
 nach Abzug allfälliger Drittleistungen verbleiben. *
-3
-Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Um bauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge
-von 20 Prozent der anerkannten Kosten. *
 1
+2
 
-1)
+6)
 
 GS VIII E/21/10
 
 11
 
 VIII E/21/3
+Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Umbauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge
+von 20 Prozent der anerkannten Kosten. *
+4
 Der Regierungsrat kann Beiträge gemäss den Absätzen 2 und 3 auch ausserkantonalen gemeinnützigen Institutionen gewähren. *
 5
 Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Die Einzelheiten regelt eine regierungsrätliche Verordnung.
-4
+3
 
 Art. 39a * Konzept zur Förderung der Eingliederung von erwachsenen
 Menschen mit Behinderung
@@ -693,15 +697,20 @@ und namentlich Vorschriften über die Rechnungslegung erlassen.
 1
 
 Art. 39d * Haftung
-Von Kanton oder Gemeinde mit stationärer Betagten- oder Behindertenhilfe beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) bei der medizinischen Untersuchung,
-Behandlung und Pflege ausgeschlossen.
-2
-Der Regierungsrat regelt das Verfahren betreffend Haftung von beauftrag ten Organisationen des Privatrechts.
+Vom Kanton mit stationärer Behindertenhilfe beauftragte Organisationen
+des Privatrechts haften wie das Gemeinwesen. Eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz7)) bei der medizinischen Untersuchung, Behandlung und Pflege ist ausgeschlossen. *
 1
+
+7)
+
+GS II F/2
 
 12
 
 VIII E/21/3
+Der Regierungsrat regelt das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
+2
+
 4.3. Suchthilfe
 Art. 40 *
 
@@ -745,16 +754,18 @@ Art. 43
 
 Grundsatz
 
-Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche
-und weitere stationäre Einrichtungen für Erwachsene zuständig.
-2
-Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
-Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
+Der Kanton ist für die Aufsicht über anerkannte Behinderteneinrichtungen,
+über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen
+für Erwachsene zuständig. *
 1
 
 13
 
 VIII E/21/3
+Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
+Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
+2
+
 Art. 44
 
 Betriebsbewilligung
@@ -785,7 +796,7 @@ Mahnung und Fristansetzung befugt, gegenüber der Trägerschaft des Heimes oder 
 7. Finanzielles
 Art. 46 *
 
-……
+…
 
 Art. 47
 
@@ -794,12 +805,12 @@ Gemeindeeigene Heime
 Gemeindeeigene Heime sind als wirtschaftlich selbstständige Institutionen
 mit separater Rechnung zu führen.
 2
-…… *
+…*
 1
 
 Art. 48 *
 
-……
+…
 
 Art. 49
 
@@ -810,15 +821,10 @@ Staatsangehörigen ohne Niederlassungsbewilligung. Vorbehalten bleiben
 die speziellen Bestimmungen des Bundes für die Unterstützung von Asylsuchenden und Flüchtlingen.
 1
 
-Art. 50–51 *
-
-……
-
-Art. 51a * Tarifgenehmigung
-Die Tarife innerkantonaler Alters- und Pflegeheime bedürfen der Genehmigung des zuständigen Departements.
-1
-
+Art. 50–51a *
 14
+
+…
 
 VIII E/21/3
 8. Verfahren und Rechtsschutz *
@@ -870,14 +876,14 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle damit im
 Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben,
 insbesondere das Gesetz vom 1. Mai 1966 über die öffentliche Fürsorge.
 2
-Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch1) werden aufgehoben: Artikel 50 Absatz 3, Artikel 50a und Artikel 53b.
+Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch8) werden aufgehoben: Artikel 50 Absatz 3, Artikel 50a und Artikel 53b.
 1
 
 Art. 57–58 *
 
-1)
+8)
 
-……
+…
 
 GS III B/1/1
 
@@ -898,7 +904,7 @@ Eine Betriebsbewilligung gemäss Artikel 44 Absatz 1 wird ohne formelles
 Bewilligungsverfahren allen Heimen erteilt, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestehen, unter den Geltungsbereich der Heimaufsicht
 fallen und noch über keine Bewilligung verfügen.
 4
-…… *
+…*
 5
 Der Kanton richtet die bisherigen Leistungen gemäss Artikel 101bis AHVG
 an die Hilfe und Pflege zu Hause für Betagte und Behinderte weiter aus, bis
@@ -917,14 +923,14 @@ alle Rechte und Pflichten ein, soweit diese nicht einem Dritten zustehen
 oder von einem Dritten zu erfüllen sind. Insbesondere bleiben die Verpflichtungen der Orts- und Schulgemeinden aus der gegenseitigen Unterstützungspflicht und aus der Pflicht zur teilweisen Übernahme eines Defizits der
 Fürsorgegemeinde für das Amtsjahr 2007 vorbehalten.
 3
-Die Bestimmungen des Gemeindegesetzes 2) über die Vereinigung von
+Die Bestimmungen des Gemeindegesetzes9) über die Vereinigung von
 Gemeinden sind sinngemäss anwendbar.
 1
 
 Art. 61–64 *
 Art. 65 *
 
-……
+…
 
 Aufgaben und Zuständigkeiten der Ortsgemeinden
 
@@ -933,11 +939,11 @@ genommen wurden, aber nicht zur öffentlichen Sozialhilfe gehören und somit gem
 nicht auf den Kanton übergehen, sind von den Ortsgemeinden zu übernehmen.
 1
 
-2)
-
-16
+9)
 
 GS II E/2
+
+16
 
 VIII E/21/3
 Aufgaben und Zuständigkeiten gemäss Absatz 1 sind namentlich die Trägerschaft von Heimen wie Alters- und Pflegeheimen, Beiträge an Jugendtreffs, das Eigentum an unselbstständigen Fonds, welche durch Zuwendungen von Drittpersonen geäufnet worden sind, sowie die Verwaltung von Grabfonds. Die zuständigen Stellen der Orts- und der Fürsorgegemeinden regeln diesen Übergang frühzeitig. Er kann vor dem 31. Dezember 2007 erfolgen.
@@ -949,7 +955,7 @@ an den Kanton.
 
 Art. 66–67 *
 
-……
+…
 
 17
 
@@ -2255,6 +2261,116 @@ eingefügt
 
 SBE 2015 21
 
+05.09.2021
+
+01.01.2023
+
+Art. 5
+
+Sachüberschrift geänd.
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 5a
+
+eingefügt
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 6a Abs. 1
+
+geändert
+
+SBE 2022 53
+
+05.09.2021
+
+01.01.2023
+
+Art. 6a Abs. 2
+
+geändert
+
+SBE 2022 53
+
+05.09.2021
+
+01.01.2023
+
+Titel 4.2.
+
+geändert
+
+SBE 2022 53
+
+05.09.2021
+
+01.01.2023
+
+Art. 38
+
+aufgehoben
+
+SBE 2022 53
+
+05.09.2021
+
+01.01.2023
+
+Art. 39 Abs. 1
+
+geändert
+
+SBE 2022 53
+
+05.09.2021
+
+01.01.2023
+
+Art. 39d Abs. 1
+
+geändert
+
+SBE 2022 53
+
+05.09.2021
+
+01.01.2023
+
+Art. 43 Abs. 1
+
+geändert
+
+SBE 2022 53
+
+05.09.2021
+
+01.01.2023
+
+Art. 51a
+
+aufgehoben
+
+SBE 2022 53
+
 21
 
 VIII E/21/3
@@ -2270,6 +2386,16 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 5
+
+05.09.2021
+
+01.01.2023
+
+Sachüberschrift geänd.
+
+SBE 2022 47
+
 Art. 5 Abs. 1
 
 06.05.2012
@@ -2279,6 +2405,16 @@ Art. 5 Abs. 1
 geändert
 
 SBE XII/4 283
+
+Art. 5 Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
 
 Art. 5 Abs. 2
 
@@ -2330,6 +2466,16 @@ geändert
 
 SBE XII/4 283
 
+Art. 5a
+
+05.09.2021
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 47
+
 Art. 6
 
 06.05.2007
@@ -2380,6 +2526,16 @@ geändert
 
 SBE 2015 21
 
+Art. 6a Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 53
+
 Art. 6a Abs. 2
 
 03.05.2015
@@ -2389,6 +2545,16 @@ Art. 6a Abs. 2
 geändert
 
 SBE 2015 21
+
+Art. 6a Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 53
 
 Art. 6b
 
@@ -2590,6 +2756,19 @@ totalrevidiert
 
 SBE XII/4 283
 
+22
+
+VIII E/21/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 15 Abs. 2
 
 06.05.2007
@@ -2639,19 +2818,6 @@ Art. 19 Abs. 1
 geändert
 
 SBE XII/4 283
-
-22
-
-VIII E/21/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 19 Abs. 2
 
@@ -3013,6 +3179,39 @@ aufgehoben
 
 SBE XII/4 287
 
+23
+
+VIII E/21/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Titel 4.2.
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 53
+
+Art. 38
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 53
+
 Art. 39
 
 06.05.2007
@@ -3032,6 +3231,16 @@ Art. 39
 totalrevidiert
 
 SBE X/5 332
+
+Art. 39 Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 53
 
 Art. 39 Abs. 2
 
@@ -3062,19 +3271,6 @@ Art. 39 Abs. 3
 geändert
 
 SBE IX/2 90
-
-23
-
-VIII E/21/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 39 Abs. 4
 
@@ -3156,6 +3352,16 @@ eingefügt
 
 SBE 2014 29
 
+Art. 39d Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 53
+
 Art. 40
 
 06.05.2007
@@ -3195,6 +3401,16 @@ Art. 41 Abs. 3
 geändert
 
 SBE X/5 294
+
+Art. 43 Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 53
 
 Art. 44 Abs. 1
 
@@ -3296,6 +3512,16 @@ eingefügt
 
 SBE 2015 21
 
+Art. 51a
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 53
+
 Titel 8.
 
 06.05.2007
@@ -3375,6 +3601,19 @@ Art. 58
 aufgehoben
 
 SBE XII/4 283
+
+24
+
+VIII E/21/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 59 Abs. 4
 
@@ -3485,19 +3724,6 @@ Art. 64
 eingefügt
 
 SBE X/5 294
-
-24
-
-VIII E/21/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 64
 
