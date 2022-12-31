@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Ordonnance du 12 novembre 2008 relative à l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Ordonnance sur l'usage de la contrainte, OLUsC)"
 short: "OLUsC"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20170301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-760-20170301-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-760-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>relative à l’usage de la contrainte et <br>de mesures policièr
 
 (Ordonnance sur l’usage de la contrainte, OLUsC)
 
-du 12 novembre 2008 (Etat le 1<sup>er</sup> mars 2017)
+du 12 novembre 2008 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 14, 16, 17, al. 1, 26 et 29 de la loi du 20 mars 2008 sur l’usage <br>de la contrainte[^1],
+vu les art. 14, 16, 17, al. 1, 26 et 29 de la loi du 20 mars 2008 sur l’usage de la contrainte[^1],<br>vu l’art. 92, al. 4, let. b, de la loi fédérale du 3 février 1995 sur l’armée[^2],[^3]
 
 arrête:
 
@@ -62,6 +62,40 @@ Lors du transport par voie aérienne de personnes soumises à une mesure restrei
 - a. les liens, à l’exception des liens métalliques;
 - b. les matraques et les bâtons de défense.
 
+###### Art. 5a[^4] Armement des employés de l’administration militaire de la Confédération
+
+<sup>1</sup> Sont autorisés à porter une arme de service les employés civils du Groupement Défense dans la mesure où et aussi longtemps qu’ils encourent un danger particulier dans l’exercice de leurs tâches, à condition qu’il n’existe aucun motif les empêchant de porter une arme de service.
+
+<sup>2</sup>
+
+Il existe un danger particulier notamment:
+
+- a. lors du transport escorté et du transfert de matériel de l’armée requérant une protection particulière;
+- b. lors de l’accès aux ouvrages militaires des zones de protection 2 ou 3;
+- c. lors de l’escorte des forces d’intervention en cas de déclenchement d’alarmes.
+
+<sup>3</sup> Il y a notamment des motifs empêchant le port d’une arme de service lorsque des indices laissent présumer que l’employé présente une menace pour lui-même ou des tiers.
+
+<sup>4</sup>
+
+Sont réputées armes de service:
+
+- a. les substances irritantes;
+- b. les armes à feu.
+
+<sup>5</sup> Le directeur compétent au sein du Groupement Défense se prononce au cas par cas sur l’appartenance au groupe de personnes visé à l’al. 1.
+
+<sup>6</sup>
+
+Quiconque est autorisé à porter une arme de service doit:
+
+- a. accomplir l’instruction de base conformément aux directives du Groupement Défense, et
+- b. participer chaque année à plusieurs cours d’instruction.
+
+<sup>7</sup> L’office fédéral compétent veille à ce que les armes de service et les munitions soient conservées en lieu sûr.
+
+<sup>8</sup> Si des motifs empêchant le port d’une arme de service sont constatés chez une personne, le supérieur hiérarchique lui retire l’arme immédiatement. Le directeur compétent décide ensuite, en accord avec le chef de la sécurité à la Défense, si la personne concernée peut rester autorisée à porter une arme de service.
+
 ## Section 2 Moyens auxiliaires
 
 ###### Art. 6
@@ -81,7 +115,7 @@ En cas de contrainte policière, seuls peuvent être utilisés des matraques et 
 
 ###### Art. 8 Substances irritantes
 
-Les substances irritantes mentionnées à l’annexe 2 de l’ordonnance du 2 juillet 2008 sur les armes[^2] peuvent être utilisées en cas d’émeute ou de missions spéciales.
+Les substances irritantes mentionnées à l’annexe 2 de l’ordonnance du 2 juillet 2008 sur les armes[^5] peuvent être utilisées en cas d’émeute ou de missions spéciales.
 
 ###### Art. 9 Dispositifs incapacitants
 
@@ -236,9 +270,9 @@ Le transport peut être effectué sans mandat formel et, si nécessaire, en dér
 
 <sup>3</sup> La police de l’aéroport exécute les préparatifs du transport sur l’aire de l’aéroport.
 
-<sup>4</sup> Le canton informe le Secrétariat d’Etat aux migrations (SEM)[^3] du nombre de personnes à rapatrier et d’agents d’escorte qu’il peut fournir.
+<sup>4</sup> Le canton informe le Secrétariat d’État aux migrations (SEM)[^6] du nombre de personnes à rapatrier et d’agents d’escorte qu’il peut fournir.
 
-<sup>5</sup> L’assistance à l’exécution fournie par le SEM, en particulier l’organisation des rapatriements par voie aérienne, est régie par l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers[^4].[^5]
+<sup>5</sup> L’assistance à l’exécution fournie par le SEM, en particulier l’organisation des rapatriements par voie aérienne, est régie par l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers[^7].[^8]
 
 ###### Art. 28 Niveaux d’exécution des rapatriements
 
@@ -259,13 +293,13 @@ L’autorité ordonne les modalités du rapatriement en fonction du comportement
 
 <sup>2</sup> Si des indices laissent supposer que la personne concernée opposera une résistance physique au rapatriement, les conséquences d’un tel comportement lui sont expliquées, notamment l’usage de moyens de contrainte à son encontre.
 
-<sup>3</sup> A titre exceptionnel, l’organe d’exécution peut renoncer à l’entretien préparatoire, en particulier si un tel entretien a déjà eu lieu mais que le rapatriement a échoué.
+<sup>3</sup> À titre exceptionnel, l’organe d’exécution peut renoncer à l’entretien préparatoire, en particulier si un tel entretien a déjà eu lieu mais que le rapatriement a échoué.
 
 <sup>4</sup> L’entretien préparatoire fait l’objet d’un court procès-verbal.
 
 ###### Art. 30 Besoins personnels
 
-<sup>1</sup> A titre exceptionnel, l’accès aux toilettes peut être remplacé par d’autres moyens. L’utilisation de langes est subordonnée au consentement de la personne concernée.
+<sup>1</sup> À titre exceptionnel, l’accès aux toilettes peut être remplacé par d’autres moyens. L’utilisation de langes est subordonnée au consentement de la personne concernée.
 
 <sup>2</sup> Les organes d’exécution veillent à ce que la personne à transporter dispose de vêtements de rechange si nécessaire.
 
@@ -310,7 +344,7 @@ La Confédération verse aux cantons un forfait journalier de 180 francs par par
 
 ###### Art. 35 Formation du personnel des entreprises de sécurité privées
 
-<sup>1</sup> Si la législation prévoit que des entreprises de sécurité privées peuvent être chargées de tâches en matière de protection, la formation de leur personnel doit respecter les dispositions de l’ordonnance du 24 juin 2015 sur l’engagement d’entreprises de sécurité[^6].[^7]
+<sup>1</sup> Si la législation prévoit que des entreprises de sécurité privées peuvent être chargées de tâches en matière de protection, la formation de leur personnel doit respecter les dispositions de l’ordonnance du 24 juin 2015 sur l’engagement d’entreprises de sécurité[^9].[^10]
 
 <sup>2</sup> Les dispositions applicables au personnel de sécurité des entreprises de transport sont réservées.
 
@@ -344,13 +378,16 @@ Annexe
 
 # Modifications du droit en vigueur
 
-…[^8]
+…[^11]
 
 [^1]: RS 364
-[^2]: RS 514.541
-[^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^4]: RS 142.281
-[^5]: La nouvelle teneur selon le ch. I 14 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017, ne concerne que le texte allemand (RO 2017 563).
-[^6]: RS 124
-[^7]: Nouvelle teneur selon l’art. 14 al. 2 de l’O du 24 juin 2015 sur l’engagement d’entreprises de sécurité, en vigueur depuis le 1er sept. 2015 (RO 2015 2333).
-[^8]: Les mod. peuvent être consultées au RO 2008 5475.
+[^2]: RS 510.10
+[^3]: Nouvelle teneur selon le ch. II 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 791).
+[^4]: Introduit par le ch. II 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 791).
+[^5]: RS 514.541
+[^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: RS 142.281
+[^8]: La nouvelle teneur selon le ch. I 14 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017, ne concerne que le texte allemand (RO 2017 563).
+[^9]: RS 124
+[^10]: Nouvelle teneur selon l’art. 14 al. 2 de l’O du 24 juin 2015 sur l’engagement d’entreprises de sécurité, en vigueur depuis le 1er sept. 2015 (RO 2015 2333).
+[^11]: Les mod. peuvent être consultées au RO 2008 5475.

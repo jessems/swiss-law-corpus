@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Ordinanza del 12 novembre 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Ordinanza sulla coercizione, OCoe)"
 short: "OCoe"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20170301/it/xml/fedlex-data-admin-ch-eli-cc-2008-760-20170301-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-760-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla coercizione di polizia e le misure di polizia<br>negli ambiti
 
 (Ordinanza sulla coercizione, OCoe)
 
-del 12 novembre 2008 (Stato 1° marzo 2017)
+del 12 novembre 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 14, 16, 17 capoverso 1, 26 e 29 della legge del 20 marzo 2008<sup>[^1]</sup><br>sulla coercizione,
+visti gli articoli 14, 16, 17 capoverso 1, 26 e 29 della legge del 20 marzo 2008[^1] sulla coercizione;<br>visto l’articolo 92 capoverso 4 lettera b della legge militare del 3 febbraio 1995[^2],[^3]
 
 ordina:
 
@@ -62,6 +62,40 @@ Nei trasporti per via aerea di persone sottoposte a restrizioni della libertà s
 - a. mezzi d’immobilizzazione, ad eccezione di quelli in metallo;
 - b. manganelli e bastoni di difesa.
 
+###### Art. 5a[^4] Armamento di impiegati dell’amministrazione militare della Confederazione
+
+<sup>1</sup> Gli impiegati civili dell’Aggruppamento Difesa sono autorizzati al porto di un’arma di servizio, sempreché e finché sono esposti a pericoli particolari nell’ambito dei loro compiti di servizio e nella misura in cui non vi siano motivi d’impedimento per il porto di un’arma di servizio.
+
+<sup>2</sup>
+
+Vi è un pericolo particolare segnatamente quando:
+
+- a. si scorta il trasporto o si procede al trasferimento di materiale dell’esercito con particolari esigenze di protezione;
+- b. si accede a impianti militari della zona di protezione 2 e 3;
+- c. si devono accompagnare le forze d’intervento dopo l’azionamento di allarmi.
+
+<sup>3</sup> Sono considerati motivi d’impedimento segnatamente gli indizi che lasciano supporre una possibile esposizione di se stesso o terzi a pericolo.
+
+<sup>4</sup>
+
+Sono considerate armi di servizio:
+
+- a. sostanze irritanti;
+- b. armi da fuoco.
+
+<sup>5</sup> Il direttore competente all’interno dell’Aggruppamento Difesa decide caso per caso sull’appartenenza al gruppo di persone secondo il capoverso 1.
+
+<sup>6</sup>
+
+Chi è autorizzato al porto di un’arma di servizio deve:
+
+- a. assolvere l’istruzione di base secondo le direttive dell’Aggruppamento Difesa; e
+- b. partecipare ogni anno a vari corsi d’istruzione.
+
+<sup>7</sup> L’Ufficio federale competente provvede alla custodia sicura delle armi di servizio e delle munizioni.
+
+<sup>8</sup> Se riguardo a una persona si constatano motivi d’impedimento per il porto di un’arma di servizio, questa è ritirata immediatamente dall’organo superiore. Il direttore competente, d’intesa con il capo Sicurezza Difesa, decide definitivamente se la persona interessata è ulteriormente autorizzata al porto di un’arma di servizio.
+
 ## Sezione 2: Mezzi ausiliari
 
 ###### Art. 6
@@ -81,7 +115,7 @@ Per la coercizione di polizia è ammesso l’uso di manganelli e bastoni di dife
 
 ###### Art. 8 Sostanze irritanti
 
-Le sostanze irritanti elencate nell’allegato 2 dell’ordinanza del 2 luglio 2008[^2] sulle armi, gli accessori di armi e le munizioni possono essere impiegate in caso di disordini o di missioni speciali.
+Le sostanze irritanti elencate nell’allegato 2 dell’ordinanza del 2 luglio 2008[^5] sulle armi, gli accessori di armi e le munizioni possono essere impiegate in caso di disordini o di missioni speciali.
 
 ###### Art. 9 Dispositivi inabilitanti
 
@@ -147,8 +181,6 @@ Gli organi speciali seguenti valutano l’idoneità dei mezzi coercitivi per l�
 <sup>2</sup> L’ordine è trasmesso per scritto mediante un apposito modulo.
 
 ###### Art. 16 Modulo di trasporto
-
-<sup>1</sup>
 
 Il DFGP prepara un modello di modulo contenente le rubriche seguenti:
 
@@ -238,9 +270,9 @@ Una persona può essere trasportata senza ordine formale e, se necessario, in de
 
 <sup>3</sup> La polizia aeroportuale prepara il trasporto sull’area dell’aeroporto.
 
-<sup>4</sup> Il Cantone comunica alla Segreteria di Stato della migrazione (SEM)[^3] il numero di persone da rimpatriare e il numero di agenti di scorta che può mettere a disposizione.
+<sup>4</sup> Il Cantone comunica alla Segreteria di Stato della migrazione (SEM)[^6] il numero di persone da rimpatriare e il numero di agenti di scorta che può mettere a disposizione.
 
-<sup>5</sup> L’aiuto all’esecuzione fornito dalla SEM, in particolare l’organizzazione del rinvio per via aerea, si fonda sull’ordinanza dell’11 agosto 1999[^4] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.[^5]
+<sup>5</sup> L’aiuto all’esecuzione fornito dalla SEM, in particolare l’organizzazione del rinvio per via aerea, si fonda sull’ordinanza dell’11 agosto 1999[^7] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.[^8]
 
 ###### Art. 28 Livelli d’esecuzione dei rinvii
 
@@ -310,9 +342,9 @@ La formazione comprende segnatamente gli ambiti seguenti:
 
 Per la formazione di agenti di scorta e capisquadra nell’ambito dei rinvii per via aerea, la Confederazione versa ai Cantoni un importo forfettario giornaliero di 180 franchi per partecipante.
 
-###### Art. 35 Formazione del personale delle imprese di sicurezza private[^6]
+###### Art. 35 Formazione del personale delle imprese di sicurezza private[^9]
 
-<sup>1</sup> Se la legislazione prevede la possibilità di affidare compiti di polizia a imprese di sicurezza private, la formazione dei loro agenti di sicurezza deve rispettare le disposizioni dell’ordinanza del 24 giugno 2015[^7] sull’impiego di imprese di sicurezza.[^8]
+<sup>1</sup> Se la legislazione prevede la possibilità di affidare compiti di polizia a imprese di sicurezza private, la formazione dei loro agenti di sicurezza deve rispettare le disposizioni dell’ordinanza del 24 giugno 2015[^10] sull’impiego di imprese di sicurezza.[^11]
 
 <sup>2</sup> Sono fatte salve le disposizioni applicabili al personale addetto alla sicurezza delle imprese di trasporto.
 
@@ -346,14 +378,17 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^9]
+...[^12]
 
 [^1]: RS 364
-[^2]: RS 514.541
-[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^4]: RS 142.281
-[^5]: La mod. giusta il n. I 14 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017, concerne soltanto il testo tedesco (RU 2017 563).
-[^6]: Nuovo testo giusta l’art. 14 cpv. 2 dell’O del 24 giu. 2015 sull’impiego di imprese di sicurezza, in vigore dal 1° set. 2015 (RU 2015 2333).
-[^7]: RS 124
-[^8]: Nuovo testo giusta l’art. 14 cpv. 2 dell’O del 24 giu. 2015 sull’impiego di imprese di sicurezza, in vigore dal 1° set. 2015 (RU 2015 2333).
-[^9]: Le mod. possono essere consultate alla RU 2008 5475.
+[^2]: RS 510.10
+[^3]: Nuovo testo giusta il n. II 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 791).
+[^4]: Introdotto dal n. II 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 791).
+[^5]: RS 514.541
+[^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: RS 142.281
+[^8]: La mod. giusta il n. I 14 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017, concerne soltanto il testo tedesco (RU 2017 563).
+[^9]: Nuovo testo giusta l’art. 14 cpv. 2 dell’O del 24 giu. 2015 sull’impiego di imprese di sicurezza, in vigore dal 1° set. 2015 (RU 2015 2333).
+[^10]: RS 124
+[^11]: Nuovo testo giusta l’art. 14 cpv. 2 dell’O del 24 giu. 2015 sull’impiego di imprese di sicurezza, in vigore dal 1° set. 2015 (RU 2015 2333).
+[^12]: Le mod. possono essere consultate alla RU 2008 5475.
