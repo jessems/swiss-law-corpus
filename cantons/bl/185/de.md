@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/3092/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/3501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsgesetz
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2022)
+Vom 25.06.2009 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -64,11 +64,11 @@ beschliesst:[^2]
 
 ###### § 5 \* Horizontaler Ausgleich
 
-<sup>1</sup> Einwohnergemeinden, deren Steuerkraft über einem bestimmten Ausgleichsniveau liegt (kurz: Gebergemeinden), leisten Beiträge in den horizontalen Ausgleich an Einwohnergemeinden, deren Steuerkraft darunter liegt (kurz: Empfängergemeinden).
+<sup>1</sup> Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau liegt («Gebergemeinden»), leisten Beiträge an Einwohnergemeinden, deren Steuerkraft darunterliegt («Empfängergemeinden»). \*
 
-<sup>2</sup> Der Regierungsrat legt in der Verordnung die Höhe des Ausgleichsniveaus fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission. \*
+<sup>2</sup> Der Regierungsrat legt das Ausgleichsniveau für das Folgejahr mittels Verfügung («Finanzausgleichsverfügung») fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission. \*
 
-<sup>3</sup> Das Ausgleichsniveau gilt jeweils für 3 Jahre, erstmals für die Jahre 2016–2018.
+<sup>3</sup> … \*
 
 ###### § 6 \* Gebergemeinden
 
@@ -80,15 +80,17 @@ beschliesst:[^2]
 
 ###### § 6a \* Empfängergemeinden
 
-<sup>1</sup> Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Abs. 2.
+<sup>1</sup> Die Empfängergemeinden erhalten die Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl. \*
 
-<sup>2</sup> Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl, erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten Beitrag.
+<sup>2</sup> … \*
 
-###### § 6b \* Zusatz, Reduktion, Ausgleichsfonds
+###### § 6b \* Ausgleichsfonds und Anpassung des Ausgleichsniveaus \*
 
-<sup>1</sup> Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem Abschöpfungssatz von 17 % entsprechen würde. Er wird einem Fonds («Ausgleichsfonds») entnommen. \*
+<sup>1</sup> Leisten die Gebergemeinden höhere Beiträge als dass die Empfängergemeinden erhalten, wird die Differenz in den Ausgleichsfonds eingelegt. \*
 
-<sup>2</sup> Die Reduktion des Beitrags pro Einwohner entspricht der Differenz bis zum Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
+<sup>2</sup> Leisten die Gebergemeinden geringere Beiträge als dass die Empfängergemeinden erhalten, wird die Differenz dem Ausgleichsfonds entnommen. \*
+
+<sup>3</sup> Das Ausgleichsniveau wird im Finanzausgleichsjahr angepasst, wenn der Ausgleichsfonds ansonsten eine gewisse Grenze unter- oder überschreiten würde. Der Regierungsrat regelt die Einzelheiten in der Verordnung. \*
 
 ###### § 7 \* …
 
@@ -169,15 +171,25 @@ beschliesst:[^2]
 
 # 4 Kompensationsleistungen \*
 
-###### § 15a \* Leistung der Einwohnergemeinden
+###### § 15a \* Leistung der Einwohnergemeinden, vergangene Aufgabenverschiebungen \*
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme», «Kindes- und Erwachsenenschutzbehörde» und «Ambulante Kinder- und Jugendhilfe» leisten die Einwohnergemeinden dem Kanton jährlich CHF 8'550'000.–. \*
+<sup>1</sup> Zur Kompensation vergangener Aufgabenverschiebungen leisten die Einwohnergemeinden dem Kanton: \*
 
 - a. \* …
 - b. \* …
 - c. \* …
+- d. \* im Jahr 2023 CHF 6'650'000.–,
+- e. \* im Jahr 2024 CHF 4'750'000.–,
+- f. \* im Jahr 2025 CHF 2'850'000.–,
+- g. \* im Jahr 2026 CHF 950'000.–.
 
 <sup>1<sup>bis</sup></sup> … \*
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
+###### § 15a<sup>bis</sup> \* Leistung des Kantons, vergangene Aufgabenverschiebungen
+
+<sup>1</sup> Zur Kompensation vergangener Aufgabenverschiebungen leistet der Kanton den Einwohnergemeinden ab dem Jahr 2027 jährlich CHF 950'000.–.
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
@@ -220,6 +232,8 @@ beschliesst:[^2]
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
 
+# 6 Übergangsbestimmungen \*
+
 ###### § 21 \* Übergangsbeiträge
 
 <sup>1</sup> Zur Abfederung des Übergangs zum neuen Recht erhalten Einwohnergemeinden, die durch die neuen Regelungen schlechter gestellt sind als durch die vormaligen, abgestufte Beiträge aus dem Ausgleichsfonds (kurz: Übergangsbeiträge).
@@ -233,15 +247,30 @@ beschliesst:[^2]
 
 <sup>4</sup> In der Verordnung werden die Differenzbeträge gemäss Abs. 2 für die betroffenen Einwohnergemeinden festgeschrieben.
 
+###### § 21a \* Übergangsregelung Vermögenssteuerreform I
+
+<sup>1</sup> Zur Abfederung der Auswirkungen der Vermögenssteuerreform I leistet der Kanton den Einwohnergemeinden in Ergänzung zur reduzierten Kompensationsleistung gemäss § 15a und § 15a<sup>bis</sup>:
+
+- a. im Jahr 2023 CHF 7'600'000.–,
+- b. im Jahr 2024 CHF 5'700'000.–,
+- c. im Jahr 2025 CHF 3'800'000.–,
+- d. im Jahr 2026 CHF 1'900'000.–.
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach den Vermögenssteuererträgen von natürlichen Personen der Rechnungsjahre 2018–2020.
+
 ###### § 22 \* Übertragung Fondsvermögen
 
 <sup>1</sup> Auf den 1. Januar 2019 hin werden aus dem Ausgleichsfonds CHF 4 Mio. in den Härtefonds übertragen.
+
+###### § 23 \* Übergangsbestimmungen zur Teilrevision vom 30. Juni 2022
+
+<sup>1</sup> Der Regierungsrat legt das Ausgleichsniveau für das Jahr 2023 in der Finanzausgleichsverfügung 2023 fest.
 
 GS 36.1176
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10581)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14730)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -306,6 +335,27 @@ GS 36.1176
 | 27.09.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.014 |
 | 16.12.2020 | 01.01.2022 | § 15a Abs. 1 | geändert | GS 2021.077 |
 | 16.12.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.077 |
+| 30.06.2022 | 01.01.2023 | § 5 Abs. 1 | geändert | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 5 Abs. 2 | geändert | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 5 Abs. 3 | aufgehoben | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 6a Abs. 1 | geändert | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 6a Abs. 2 | aufgehoben | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 6b | Titel geändert | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 6b Abs. 1 | geändert | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 6b Abs. 2 | geändert | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 6b Abs. 3 | eingefügt | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | Titel 6 | eingefügt | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | § 23 | eingefügt | GS 2022.075 |
+| 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.075 |
+| 15.09.2022 | 01.01.2023 | § 15a | Titel geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 15a Abs. 1 | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 15a Abs. 1, Bst. d. | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 15a Abs. 1, Bst. e. | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 15a Abs. 1, Bst. f. | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 15a Abs. 1, Bst. g. | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 15a<sup>bis</sup> | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 21a | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.115 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -322,12 +372,21 @@ GS 36.1176
 | Titel 2 | 24.09.2015 | 01.01.2016 | geändert | GS 2015.081 |
 | § 4 Abs. 4 | 24.09.2015 | 01.01.2016 | aufgehoben | GS 2015.081 |
 | § 5 | 24.09.2015 | 01.01.2016 | totalrevidiert | GS 2015.081 |
+| § 5 Abs. 1 | 30.06.2022 | 01.01.2023 | geändert | GS 2022.075 |
 | § 5 Abs. 2 | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.816 |
+| § 5 Abs. 2 | 30.06.2022 | 01.01.2023 | geändert | GS 2022.075 |
+| § 5 Abs. 3 | 30.06.2022 | 01.01.2023 | aufgehoben | GS 2022.075 |
 | § 6 | 24.09.2015 | 01.01.2016 | totalrevidiert | GS 2015.081 |
 | § 6 Abs. 3 | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.816 |
 | § 6a | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
+| § 6a Abs. 1 | 30.06.2022 | 01.01.2023 | geändert | GS 2022.075 |
+| § 6a Abs. 2 | 30.06.2022 | 01.01.2023 | aufgehoben | GS 2022.075 |
 | § 6b | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
+| § 6b | 30.06.2022 | 01.01.2023 | Titel geändert | GS 2022.075 |
 | § 6b Abs. 1 | 27.09.2018 | 01.01.2019 | geändert | GS 2019.014 |
+| § 6b Abs. 1 | 30.06.2022 | 01.01.2023 | geändert | GS 2022.075 |
+| § 6b Abs. 2 | 30.06.2022 | 01.01.2023 | geändert | GS 2022.075 |
+| § 6b Abs. 3 | 30.06.2022 | 01.01.2023 | eingefügt | GS 2022.075 |
 | § 7 | 24.09.2015 | 01.01.2016 | aufgehoben | GS 2015.081 |
 | Titel 2a | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
 | § 7a | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
@@ -348,21 +407,31 @@ GS 36.1176
 | Titel 4 | 10.02.2011 | 01.08.2011 | eingefügt | GS 37.509 |
 | Titel 4 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.119 |
 | § 15a | 10.02.2011 | 01.08.2011 | eingefügt | GS 37.509 |
+| § 15a | 15.09.2022 | 01.01.2023 | Titel geändert | GS 2022.115 |
 | § 15a Abs. 1 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.119 |
 | § 15a Abs. 1 | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
+| § 15a Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
 | § 15a Abs. 1, Bst. a. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
 | § 15a Abs. 1, Bst. b. | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
 | § 15a Abs. 1, Bst. b. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
 | § 15a Abs. 1, Bst. c. | 30.05.2013 | 01.01.2013 | geändert | GS 38.228 |
 | § 15a Abs. 1, Bst. c. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
+| § 15a Abs. 1, Bst. d. | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
+| § 15a Abs. 1, Bst. e. | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
+| § 15a Abs. 1, Bst. f. | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
+| § 15a Abs. 1, Bst. g. | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
 | § 15a Abs. 1<sup>bis</sup> | 30.05.2013 | 01.01.2013 | eingefügt | GS 38.228 |
 | § 15a Abs. 1<sup>bis</sup> | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
+| § 15a<sup>bis</sup> | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
 | § 15b | 18.09.2014 | 01.01.2015 | eingefügt | GS 2014.119 |
 | § 15c | 28.01.2016 | 01.01.2016 | eingefügt | GS 2016.003 |
 | § 15c Abs. 1<sup>bis</sup> | 04.03.2018 | 05.03.2018 | eingefügt | GS 2018.057 |
 | § 15c Abs. 2 | 15.06.2017 | 01.01.2018 | geändert | GS 2017.046 |
+| Titel 6 | 30.06.2022 | 01.01.2023 | eingefügt | GS 2022.075 |
 | § 21 | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
+| § 21a | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
 | § 22 | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
+| § 23 | 30.06.2022 | 01.01.2023 | eingefügt | GS 2022.075 |
 | Anhang 1 | 18.09.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.119 |
 | Anhang 1 | 24.09.2015 | 01.01.2016 | Inhalt geändert | GS 2015.081 |
 | Anhang 1 | 28.01.2016 | 01.01.2016 | Inhalt geändert | GS 2016.003 |
@@ -370,6 +439,8 @@ GS 36.1176
 | Anhang 1 | 04.03.2018 | 05.03.2018 | Inhalt geändert | GS 2018.057 |
 | Anhang 1 | 27.09.2018 | 01.01.2019 | Inhalt geändert | GS 2019.014 |
 | Anhang 1 | 16.12.2020 | 01.01.2022 | Inhalt geändert | GS 2021.077 |
+| Anhang 1 | 30.06.2022 | 01.01.2023 | Inhalt geändert | GS 2022.075 |
+| Anhang 1 | 15.09.2022 | 01.01.2023 | Inhalt geändert | GS 2022.115 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
