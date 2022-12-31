@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.11"
 title: "Loi sur le personnel de l'Etat"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/208945/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9343"
 format: "pdf"
 ---
@@ -364,23 +364,50 @@ intérêts de l'Etat
 et devoir de
 signaler
 
-Art. 24 1 Les supérieurs hiérarchiques sont tenus de signaler à l'autorité
+Art. 2419) 1 Les supérieurs hiérarchiques sont tenus de signaler à l'autorité
 d'engagement dont relèvent leurs subordonnés les faits punissables ou
 préjudiciables aux intérêts de l'Etat commis par ceux-ci dans
-l'accomplissement de leurs fonctions.15)
-2 L'employé qui acquiert dans l'exercice de son activité la connaissance d'une
+l'accomplissement de leurs fonctions.
+2 L'employé qui fait l'objet d'une poursuite pénale pour un crime ou un délit
 
-infraction en informe sa hiérarchie qui décide de la suite à donner.
-3 Les dispositions du Code de procédure pénale1) demeurent réservées.
+susceptible de porter préjudice à l'activité ou à l'image de l'Etat en informe sa
+hiérarchie.
 
 7
 
 173.11
 
-4 L'employé qui fait l'objet d'une poursuite pénale pour un crime ou un délit
+3 Lorsque, dans l'exercice de sa fonction, l'employé a connaissance de faits
 
-susceptible de porter préjudice à l'activité ou à l'image de l'Etat en informe sa
-hiérarchie.15)
+constituant des crimes et délits poursuivis d'office, il les signale à son
+supérieur hiérarchique ou à son chef de département. Lorsque les faits
+portent sur des aspects financiers, il peut également s'adresser au Contrôle
+des finances.
+4 Lorsque, dans l'exercice de sa fonction, l'employé a connaissance d'autres
+
+faits lui paraissant suspects ou irréguliers, il a le droit de les signaler à son
+supérieur hiérarchique ou à son chef de département. Lorsque les faits
+portent sur des aspects financiers, il peut également s'adresser au Contrôle
+des finances.
+5 Nul ne doit subir un désavantage sur le plan professionnel pour avoir, de
+
+bonne foi, dénoncé une infraction ou annoncé une irrégularité ou pour avoir
+déposé comme témoin ou personne appelée à donner des renseignements.
+6
+
+Lorsque l'affaire relève d'une autre autorité sur le plan administratif, le
+supérieur hiérarchique, le chef de département ou le Contrôle des finances
+informe celle-ci si un intérêt suffisant le justifie. En cas de lésion grave des
+intérêts de la collectivité, il y est tenu.
+7 Les dispositions du Code de procédure pénale 1), celles fondant un secret de
+
+fonction qualifié ainsi que le secret professionnel au sens de l'article 321 du
+Code pénal suisse20) demeurent réservées. Il en va de même d'autres
+dispositions spéciales en matière de communication de données.
+8
+
+La présente disposition ne s'applique pas aux affaires qui relèvent des
+tâches courantes de l'unité administrative. L'article 95 est également réservé.
 Secret de
 fonction
 
@@ -393,6 +420,10 @@ spéciales.
 conserver par-devers lui, au-delà des besoins du service, des documents
 professionnels en original ou en copie.15)
 3 Ces obligations subsistent après la fin des rapports de service.
+
+8
+
+173.11
 
 Levée du secret
 de fonction et
@@ -428,10 +459,6 @@ Désistement
 Art. 27 L'employé doit s'abstenir de tout acte dans les cas de récusation
 prévus par le Code de procédure administrative2).
 
-8
-
-173.11
-
 Instruments de
 travail
 
@@ -456,6 +483,9 @@ Art. 29 1 Le supérieur hiérarchique détermine l'organisation du travail en
 définissant ses attentes en termes de missions, de tâches et d’objectifs et en
 donnant à ses subordonnés les instructions nécessaires pour que ceux-ci
 puissent planifier et organiser leur activité.
+9
+
+173.11
 2 Le supérieur hiérarchique assure un suivi régulier du personnel qui lui est
 
 subordonné et contrôle la bonne exécution du travail.
@@ -485,11 +515,6 @@ Art. 31 1 L'employé ne peut se livrer à une occupation accessoire
 incompatible avec l'exercice de sa fonction ou qui porte préjudice à l'image de
 l'Etat.15)
 2 Toute activité accessoire rétribuée est soumise à autorisation.
-
-9
-
-173.11
-
 3 Le Gouvernement règle, par voie d'ordonnance, les conditions de l'exercice
 
 d'une occupation accessoire. Il peut déléguer la compétence d'octroyer
@@ -512,6 +537,10 @@ professionnelle, ainsi que du comportement au travail.15)
 objectifs pour la période à
 venir, ainsi que les mesures d’accompagnement nécessaires, notamment la
 formation.
+
+10
+
+173.11
 4 L’employé a accès à son dossier individuel.
 5 Dans l'enseignement, les responsables hiérarchiques chargés de mener cet
 
@@ -540,11 +569,6 @@ Art. 34 1 En collaboration avec les partenaires sociaux, le Gouvernement
 2 La charte a pour objectif de préciser les droits et devoirs des employés de
 
 l'Etat prévus dans la présente loi.
-
-10
-
-173.11
-
 Promesse
 solennelle
 
@@ -568,6 +592,11 @@ Il détermine de même les modalités de ce droit en cas de maladie, de
 grossesse, d'accident, d'invalidité, de congé, de service militaire ou lors de
 toute autre circonstance entraînant une incapacité temporaire de l'employé à
 assumer sa tâche.
+
+11
+
+173.11
+
 Compensation
 
 Art. 37 Le traitement ne peut être compensé avec une somme due à l'Etat en
@@ -600,11 +629,6 @@ indemnités journalières sont acquises à l'employeur, sous réserve de
 cessation des rapports de service. En cas de cessation des rapports de
 service, les indemnités journalières sont directement versées à l’assuré par
 l’assurance perte de gains.15)
-
-11
-
-173.11
-
 3 En cas d’auto-assurance, l’Etat continue à verser directement les prestations
 
 jusqu’au 730e jour d’incapacité, indépendamment de la cessation éventuelle
@@ -629,6 +653,11 @@ Art. 41 1 Tout employé incapable de travailler doit déposer valablement une
 demande de prestations à l'Office de l'assurance invalidité et à la Caisse de
 pensions de la République et Canton du Jura, au plus tard six mois après le
 début de son incapacité de travail.
+
+12
+
+173.11
+
 2
 
 Le Service des ressources humaines communique, en tout temps, les
@@ -667,10 +696,6 @@ Le Parlement règle l'assurance contre les conséquences
 économiques du décès, de l'âge et de l'invalidité, en coordination avec les
 autres institutions de prévoyance en faveur du personnel.
 
-12
-
-173.11
-
 Aménagement
 du temps de
 travail
@@ -694,6 +719,11 @@ celles-ci;
 c) il est mis sur pied d’entente avec les partenaires sociaux;
 d) les employés concernés y consentent;
 e) une convention écrite formalise les modalités applicables. 16)
+
+13
+
+173.11
+
 b) lié à l'âge
 
 Art. 47 1 Le Gouvernement édicte un programme de baisse progressive
@@ -707,9 +737,7 @@ a)
 le taux de réduction d'activité pour chaque année d'anticipation;
 b)15) les critères donnant droit aux différents paliers de programme, tels que
 les années de service et le taux d'occupation minimum;
-15)
-c)
-la répartition individualisée du financement du programme entre
+c)15) la répartition individualisée du financement du programme entre
 l'employeur et les employés.
 Durée du travail
 
@@ -720,11 +748,6 @@ l'administration cantonale est de 40 heures.
 inférieure, en accord avec les associations du personnel et les syndicats,
 dans les limites prévues à l'article 96, alinéa 3. Le contenu de l'accord doit
 être approuvé par le Parlement.
-
-13
-
-173.11
-
 3 Le temps de travail d'un enseignant à plein temps correspond à celui d'un
 
 employé de l'administration cantonale engagé à plein temps. 15)
@@ -748,6 +771,11 @@ Art. 4915) 1 Le personnel de l'administration cantonale est tenu d’accomplir l
 heures valorisées que peut exiger le service, soit celles effectuées entre
 20h00 et 6h00 du matin, les dimanches, les jours de pont ainsi que les jours
 fériés; il peut être soumis à un horaire spécial.
+
+14
+
+173.11
+
 2 Le Gouvernement règle, par voie d'ordonnance, le mode de compensation
 
 des heures valorisées.
@@ -776,9 +804,6 @@ particulières
 
 Art. 51 Le Gouvernement peut prévoir des dispositions particulières en
 matière d'horaire et de vacances pour les employés âgés de plus de 50 ans.
-14
-
-173.11
 
 Exercice de
 charges
@@ -801,6 +826,11 @@ publique.15)
 
 de charges publiques, notamment en ce qui concerne la prise en charge des
 frais occasionnés par l’exercice de ce droit.
+
+15
+
+173.11
+
 Congé non payé
 
 Art. 53 1 L'employé peut solliciter un congé non payé pour accomplir une
@@ -829,11 +859,6 @@ employé à suivre des cours de perfectionnement.
 
 charge. Pour les enseignants, ces cours se déroulent en principe par moitié
 sur le temps scolaire.
-
-15
-
-173.11
-
 Protection de la
 personnalité et
 de la santé
@@ -855,6 +880,11 @@ professionnelles, ainsi que de protection de la santé.
 
 Il prend en outre les mesures assurant la protection des données
 personnelles.
+
+16
+
+173.11
+
 b) Groupe de
 confiance
 
@@ -883,11 +913,6 @@ et à la législation cantonale en matière de protection des données.
 confiance peuvent communiquer au Service des ressources humaine les
 médiations qui ont échoué et les situations qui, selon eux, nécessitent une
 intervention.
-
-16
-
-173.11
-
 Protection contre
 les menaces
 
@@ -914,6 +939,10 @@ conformément à la Constitution de la République et Canton du Jura4).
 
 En cas de grève, aucune rémunération n'est versée pour les heures de
 travail non effectuées.
+
+17
+
+173.11
 4 La participation licite d'un employé à une grève ne peut entraîner de mesure
 
 à son encontre, ni constituer un motif de licenciement.
@@ -942,10 +971,6 @@ son travail mais en dehors de son cahier des charges.
 
 informe par écrit le Gouvernement; celui-ci lui fait savoir par écrit dans les six
 mois s’il entend acquérir ou lui laisser l’invention ou le design.
-
-17
-
-173.11
 4 Si l’invention ou le design n’est pas laissé à l'employé, l'employeur peut lui
 
 verser une rétribution spéciale équitable, compte tenu de toutes les
@@ -962,18 +987,20 @@ travail
 a) Principe
 
 Art. 6215) L’employé peut demander en tout temps :
-
-b) Requête
-
-Art. 62a16) 1 L’employé de l'administration cantonale adresse sa requête au
-Service des ressources humaines.
-
 a) un certificat de travail portant sur la nature et la durée des rapports de
 service, ainsi que sur la qualité de ses prestations, sur son comportement
 et sur ses aptitudes;
 b) une attestation de travail portant uniquement sur la nature et la durée des
 rapports de service.
 
+18
+
+173.11
+
+b) Requête
+
+Art. 62a16) 1 L’employé de l'administration cantonale adresse sa requête au
+Service des ressources humaines.
 L’enseignant adresse sa demande de certificat à la direction du cercle
 scolaire ou de la division du Service de la formation postobligatoire
 concernée. Lorsqu'il requiert une attestation, il peut présenter sa demande
@@ -994,11 +1021,6 @@ de la formation postobligatoire à fin de validation et de cosignature par le ch
 de l'unité administrative concernée. L’attestation est préparée et signée par le
 Service de l'enseignement, respectivement par le Service de la formation
 postobligatoire.
-
-18
-
-173.11
-
 3 Le Service de l'enseignement et le Service de la formation postobligatoire
 
 établissent, en collaboration avec le Service des ressources humaines, les
@@ -1014,6 +1036,11 @@ tiers
 Art. 63 1 L'Etat répond du dommage causé sans droit à un tiers par un
 employé dans l'exercice de sa charge.
 2 Le lésé n'a aucune action contre l'employé.
+
+19
+
+173.11
+
 3 L'action en dommages-intérêts se prescrit par trois ans à compter du jour où
 
 le lésé a eu connaissance du dommage et, dans tous les cas, par dix ans dès
@@ -1049,10 +1076,6 @@ réparation
 
 Art. 65 1 Lorsque plusieurs employés ont causé ensemble un dommage, ils
 répondent envers l'Etat proportionnellement à leur faute.
-
-19
-
-173.11
 2 Font
 
 règle pour le surplus les dispositions des articles 41 et suivants du
@@ -1067,6 +1090,11 @@ violation des devoirs de sa charge.
 
 l’objet de poursuites pénales pour violation des devoirs de leur charge
 qu’avec l’autorisation du Parlement.
+
+20
+
+173.11
+
 SECTION 6BIS : Traitement des données personnelles liées à
 l'utilisation des ressources informatiques et de
 télécommunication16)
@@ -1108,9 +1136,6 @@ télécommunication dans les buts suivants :
 a) toutes les données personnelles, y compris celles se rapportant au
 contenu de la messagerie électronique, pour garantir leur sécurité (copies
 de sauvegarde);
-20
-
-173.11
 b) les données résultant de l’utilisation des ressources informatiques et de
 télécommunication :
 – pour maintenir la sécurité de l’information et des services;
@@ -1121,6 +1146,10 @@ télécommunication;
 – pour facturer les coûts à chaque unité d’imputation;
 c) les données concernant le temps de travail des employés, pour gérer le
 temps de travail du personnel;
+
+21
+
+173.11
 d) les données concernant la présence de personnes dans les locaux de
 l'Etat ainsi que les entrées et les sorties, pour garantir la sécurité.
 Analyse ne se
@@ -1175,9 +1204,6 @@ Gouvernement, le chancelier ou s’il n’est pas possible d’identifier l’un
 administrative;
 2. le chef de département, s’il s’agit de contrôler les données d’un ou
 plusieurs employés dans une unité administrative déterminée;
-21
-
-173.11
 3. le Conseil de surveillance de la magistrature, si elles concernent un
 magistrat au sens de la loi d'organisation judiciaire3);
 4. le Bureau du Parlement, si elles concernent un autre magistrat;
@@ -1185,6 +1211,11 @@ magistrat au sens de la loi d'organisation judiciaire3);
 temps de travail d'un employé;
 b) elle suit une information écrite à la personne concernée, si celle-ci a pu
 être identifiée.
+
+22
+
+173.11
+
 3
 
 Selon les circonstances, l'autorité au sens de l'alinéa 2, lettre a, peut
@@ -1232,11 +1263,6 @@ c) lorsque ses aptitudes ne correspondent plus aux exigences de sa fonction.
 
 Le Gouvernement détermine, par voie d'ordonnance, la procédure
 applicable en matière de mobilité interne.
-
-22
-
-173.11
-
 a) A la demande
 de l'employé
 
@@ -1246,6 +1272,10 @@ occupe.
 2 L’employé transféré acquiert le statut afférant à son nouveau poste. Il est
 
 rémunéré conformément à la classification valable pour ce dernier.
+23
+
+173.11
+
 b) Lorsque
 l’organisation ou
 la rationalisation
@@ -1297,16 +1327,15 @@ L’employé muté acquiert le statut afférant à son nouveau poste. Il est
 rémunéré conformément à la classification valable pour ce dernier.
 3
 
-23
-
-173.11
-
 SECTION 8 : Cessation des rapports de service
 Causes
 
 Art. 7115) Les rapports de service prennent fin par :
 a) le décès;
 b) la retraite;
+24
+
+173.11
 c) l’invalidité ou l’échéance de 730 jours d’incapacité de travail, pour le degré
 d’incapacité encore subi;
 d) le défaut d’obtention du titre exigé;
@@ -1317,7 +1346,6 @@ h) l’échéance du contrat, uniquement en cas d’engagement de durée
 déterminée;
 i) le licenciement ordinaire;
 j) le licenciement extraordinaire.
-
 Décès
 
 Art. 72 Les rapports de service cessent de plein droit le jour du décès.
@@ -1359,10 +1387,6 @@ l’employé
 Art. 75 L'employé peut prendre une retraite anticipée aux conditions de la loi
 sur la Caisse de pensions de la République et Canton du Jura7).
 
-24
-
-173.11
-
 Retraite
 anticipée à
 l'initiative de
@@ -1372,7 +1396,11 @@ Art. 76 1 En lieu et place d'un licenciement ordinaire, pour suppression
 d'emploi ou suite à une réorganisation de l'unité administrative, l’autorité
 d'engagement peut proposer à l'employé une retraite anticipée, totale ou
 partielle, pour autant que celle-ci intervienne aux conditions de la législation
-concernant la Caisse de pensions de la République et Canton du Jura.15)
+concernant la Caisse de pensions de la République et Canton du Jura. 15)
+
+25
+
+173.11
 2
 
 Dans ce cas, l'autorité alloue une indemnité sous forme de capital, qui
@@ -1425,16 +1453,15 @@ année, puis de trois mois dès la deuxième année de service. 15)
 
 l'administration cantonale et pour la fin d'un semestre scolaire pour les
 enseignants des écoles publiques.
-
-25
-
-173.11
-
 Résiliation d’un
 commun accord
 
 Art. 80 Les rapports de service peuvent être résiliés d’un commun accord
 pour un terme choisi et selon des modalités convenues entre les parties.
+
+26
+
+173.11
 
 Démission
 
@@ -1472,11 +1499,6 @@ d'aide à l'étranger ordonné par l'autorité fédérale.
 nul; si le congé a été donné avant l'une de ces périodes et si le délai de congé
 n'a pas expiré avant cette période, ce délai est suspendu et ne continue à
 courir qu'après la fin de la période.
-
-26
-
-173.11
-
 3 Lorsque les rapports de travail doivent cesser à un terme, tel que la fin d'un
 
 mois ou d'une semaine de travail, et que ce terme ne coïncide pas avec la fin
@@ -1490,6 +1512,10 @@ Art. 8315) 1 Lorsque son emploi est supprimé et qu'il n'est pas possible de lui
 trouver, dans l'administration ou dans une école publique, un emploi analogue
 correspondant à son profil ou qu’il le refuse, l’employé peut être licencié,
 moyennant un délai de congé de six mois.
+
+27
+
+173.11
 En cas d’engagement de durée déterminée, un licenciement pour
 suppression d’emploi est possible uniquement en cas de circonstances
 exceptionnelles et si cette possibilité a été réservée dans le contrat, lequel
@@ -1529,9 +1555,6 @@ moins et s’il est âgé de 45 ans révolus.
 loi sur la Caisse de pensions7), le montant de l'indemnité équivaut à :
 a) 3 mois de traitement si l'employé est âgé de 61 ans révolus;
 b) 4 mois de traitement si l'employé est âgé de 60 ans révolus;
-27
-
-173.11
 c) 5 mois de traitement si l'employé est âgé de 59 ans révolus;
 d) 6 mois de traitement si l'employé est âgé de 58 ans révolus.
 4 Le Gouvernement peut augmenter le montant de l'indemnité pour les cas de
@@ -1543,6 +1566,10 @@ L'indemnité ne peut en aucun cas excéder 12 mois.
 où les rapports de service prennent fin ou au moment où la diminution du taux
 d’occupation devient effective. Dans cette dernière hypothèse, le montant est
 versé au pro rata du taux d'occupation supprimé.
+28
+
+173.11
+
 Échéance de
 l’engagement de
 durée
@@ -1589,9 +1616,6 @@ réservée.
 
 voie de droit, après avoir permis à l’employé d’exercer son droit d’être
 entendu.
-28
-
-173.11
 5 Lorsqu’un licenciement est déclaré dépourvu de motifs fondés par l’autorité
 
 de recours, l'employé est en principe maintenu dans son poste. Toutefois, s’il
@@ -1601,6 +1625,11 @@ versement d’une indemnité de six à douze mois de salaire, en lieu et place
 d’une réintégration. En outre, aux mêmes conditions, l'autorité d’engagement
 peut d'office prononcer la non-réintégration et allouer une indemnité de six à
 douze mois de salaire.
+
+29
+
+173.11
+
 6
 
 Les droits envers les assurances et institutions de prévoyance sont
@@ -1617,7 +1646,7 @@ travailler
 
 Art. 89 1 Durant le délai de congé, l’autorité d’engagement peut libérer
 l'employé de l’obligation de travailler, notamment lorsque l’exercice de
-l’activité jusqu’à la fin des rapports de service n’est pas opportun. 15)
+l’activité jusqu’à la fin des rapports de service n’est pas opportun.15)
 2 Le salaire est dû jusqu'à la fin du contrat. Les soldes éventuels d'heures et
 
 de vacances sont réputés compensés durant le temps de résiliation et ne
@@ -1642,11 +1671,6 @@ décision de licenciement extraordinaire n’ont pas d’effet suspensif. 16)
 3 Lorsqu’un licenciement extraordinaire est déclaré dépourvu de justes motifs
 
 par l’autorité de recours, l'article 87, alinéa 5, s'applique par analogie.15)
-
-29
-
-173.11
-
 Lien entre les
 procédures de
 licenciement
@@ -1661,6 +1685,11 @@ Suspension
 
 Art. 92 1 L’autorité d’engagement peut suspendre provisoirement l'employé
 qui compromet la bonne marche de l'administration ou de l'école.15)
+
+30
+
+173.11
+
 1bis En cas de suspension, le supérieur hiérarchique, en collaboration avec le
 
 Service des ressources humaines, le Service de l’informatique ou le Service
@@ -1694,19 +1723,21 @@ sociaux, de trois représentants désignés par le Gouvernement et d'un
 président désigné par les six membres en dehors de ceux-ci.
 2 Le président de l'autorité de conciliation doit être au bénéfice d'une formation
 
-ou d'une expérience juridique ou en matière de ressources humaines. 15)
+ou d'une expérience juridique ou en matière de ressources humaines.15)
 3 Il ne peut être choisi parmi les personnes soumises au statut du personnel
 
 de l'Etat, ni parmi les députés et députés suppléants du Parlement. 15)
-30
-
-173.11
 4 à 9 …17)
 
 b) Fonctionnement
 
 Art. 93a16) 1 L'autorité de conciliation fonctionne dans une composition
 paritaire de deux membres plus le président.
+
+31
+
+173.11
+
 2 Le président désigne pour chaque cause les deux autres membres appelés
 
 à siéger.
@@ -1750,17 +1781,17 @@ défaut
 Art. 93d16) 1 La partie requérante doit comparaître personnellement devant
 l'autorité de conciliation. Elle peut se faire assister d'une personne de son
 choix.
-
-31
-
-173.11
-
 2 En cas de défaut de la partie requérante, la requête sera considérée comme
 
 retirée, la procédure deviendra sans objet et l'affaire sera rayée du rôle.
 3 En cas de défaut de la partie requise, l'échec de la conciliation sera constaté
 
 et l'autorité de conciliation délivrera l'autorisation de procéder.
+
+32
+
+173.11
+
 4
 
 En cas de défaut des deux parties, la procédure devient sans objet et
@@ -1803,16 +1834,16 @@ cas où la procédure de conciliation est exclue.
 
 qu’une décision susceptible de recours soit rendue. Les dispositions de la loi
 fédérale sur l’égalité entre femmes et hommes18) sont réservées.
-
-32
-
-173.11
-
 Plainte
 
 Art. 95 1 Tout employé qui s'estime victime d'un traitement illégal ou incorrect
 de la part de ses supérieurs, de ses subordonnés ou de collègues peut
 adresser une plainte, par écrit, auprès de son chef de département.
+
+33
+
+173.11
+
 2 Le chef de département traite les plaintes déposées. Le dépôt d'une plainte
 
 ne donne pas droit à une décision, sauf dans les cas où est invoquée une
@@ -1857,12 +1888,13 @@ la CDS
 Art. 97 1 L’employé engagé par l’Etat pour une durée d’au moins une année
 à un taux supérieur à 50 % est appelé à verser facultativement une
 contribution annuelle de soutien en faveur de la CDS.
-33
-
-173.11
 2 La contribution sert à financer une partie des frais administratifs de la CDS
 
 en tant que partenaire reconnu au sens de l’article 96.
+
+34
+
+173.11
 3
 
 La contribution est prélevée automatiquement sur le traitement. Elle est
@@ -1898,19 +1930,20 @@ Abrogation du
 droit en vigueur
 
 Art. 101 Sont abrogés :
-1. la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et
+la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et
 employés de la République et Canton du Jura;
-2. le décret du 6 décembre 1978 portant application de la loi sur le statut des
+le décret du 6 décembre 1978 portant application de la loi sur le statut des
 magistrats, fonctionnaires et employés de la République et Canton du
 Jura;
+le décret du 19 juin 1980 fixant la cessation de plein droit des rapports de
+service;
+l'arrêté du 25 octobre 1990 dressant la liste des emplois dont les titulaires
+ont qualité de fonctionnaire.
 
-34
+35
 
 173.11
-3. le décret du 19 juin 1980 fixant la cessation de plein droit des rapports de
-service;
-4. l'arrêté du 25 octobre 1990 dressant la liste des emplois dont les titulaires
-ont qualité de fonctionnaire.
+
 Référendum
 
 Art. 102 La présente loi est soumise au référendum facultatif.
@@ -1928,9 +1961,8 @@ Le secrétaire : Jean-Baptiste Maître
 
 1)
 
-RSJU 321.1. Le Code de procédure pénale a été remplacé par la loi d'introduction du
-Code de procédure pénale suisse (LiCPP), en vigueur depuis le 1er janvier 2011
-2) RSJU 175.1
+RS 312.0
+RSJU 175.1
 3) RSJU 181.1
 4) RSJU 101
 5) RS 220
@@ -1940,21 +1972,21 @@ Code de procédure pénale suisse (LiCPP), en vigueur depuis le 1er janvier 2011
 9) RSJU 410.11
 10) RSJU 170.41
 11) RSJU 555.1
-12) Nouvelle teneur selon ch. I de la loi du 18 décembre 2013, en vigueur depuis le 1er janvier
+12) Nouvelle teneur selon ch. I de la loi du 18 décembre 2013, en vigueur depuis le 1 er janvier
 2015
 13) Abrogée par le ch. IV de la loi du 30 septembre 2015 portant suppression du statut de
 magistrat accordé aux préposés des Offices des poursuites et faillites, en vigueur depuis le
 8 décembre 2015
 14) Nouvelle teneur du titre selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le
 1er mars 2021
-15) Nouvelle teneur selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars
+15) Nouvelle teneur selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1er mars
 2021
-16) Introduit(e) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1er mars 2021
+16) Introduit(e) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars 2021
 17) Abrogé(s) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars 2021
 18) RS 151.1
-
-35
-
-173.11
+19) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1 er janvier
+2023
+20) RS 311.0
+2)
 
 36
