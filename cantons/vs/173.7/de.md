@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "de"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/2872/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Justizrat
 
 (GJR)
 
-vom 13.09.2019 (Stand 01.09.2020)
+vom 13.09.2019 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -298,7 +298,7 @@ beschliesst:[^1]
 
 <sup>2</sup> Nicht gewählt werden können:
 
-- a) im Kanton amtierende Richter und Staatsanwälte;
+- a) \* im Kanton amtierende Richter, Beisitzer und Staatsanwälte;
 - b) Angestellte der Gerichte und der Staatsanwaltschaft des Kantons;
 - c) amtierende Mitglieder des Staatsrates und des Grossen Rates des Kantons Wallis.
 
@@ -378,7 +378,7 @@ beschliesst:[^1]
 
 ###### Art. 46 Grundsatz
 
-<sup>1</sup> Die Kantonsrichter und die Staatsanwälte, die Mitglied des Büros der Staatsanwaltschaft sind, werden auf Vorschlag Justizkommission und aufgrund eines Berichts des Justizrates vom Grossen Rat gewählt. Vom Grossen Rat wählbar sind alle form- und fristgerecht beim Justizrat eingereichten Kandidaturen.
+<sup>1</sup> Die Kantonsrichter, Beisitzer und Staatsanwälte, die Mitglied des Büros der Staatsanwaltschaft sind, werden auf Vorschlag der Justizkommission und aufgrund eines Berichts des Justizrates vom Grossen Rat gewählt. Vom Grossen Rat wählbar sind alle form- und fristgerecht beim Justizrat eingereichten Kandidaturen. \*
 
 ###### Art. 47 Verfahren
 
@@ -403,11 +403,15 @@ CSW RO/AGS 2020-054
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 13.09.2019 | 01.09.2020 | Erlass | Erstfassung | RO/AGS 2020-054 |
+| 11.03.2022 | 01.01.2023 | Art. 33 Abs. 2, a) | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 46 Abs. 1 | geändert | RO/AGS 2022-102 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.09.2019 | 01.09.2020 | Erstfassung | RO/AGS 2020-054 |
+| Art. 33 Abs. 2, a) | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
+| Art. 46 Abs. 1 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
