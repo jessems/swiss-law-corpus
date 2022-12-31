@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/220349/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
 
 115.1
 Loi sur l'exercice des droits politiques (LEDP)
-du 06.04.2001 (version entrée en vigueur le 01.12.2021)
+du 06.04.2001 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -2001,9 +2001,11 @@ et citoyennes inscrits au registre électoral de la commune indiquée sur la lis
 115.1
 
 Droits politiques – L
-5
 
 L'inobservation de ces formalités entraîne la nullité des signatures.
+Les alinéas 2 let. c, 3 let. a, et 4 ne sont pas applicables aux demandes de referendum parlementaire financier facultatif.
+5
+6
 
 Art. 107 Dépôt des listes
 1
@@ -2035,6 +2037,20 @@ et biffe les signatures multiples d'une personne en faveur du même objet.
 L'attestation doit être datée, indiquer le nombre de signatures valables pour
 l'objet concerné et porter la signature de la personne responsable du registre
 électoral. Elle ne peut faire l'objet d'aucun émolument.
+Art. 109a Vérification des signatures – Referendum parlementaire financier
+facultatif
+1
+Dans les cinq jours dès le dépôt d'une demande de referendum parlementaire financier facultatif, la Chancellerie transmet les listes de signatures au
+Secrétariat du Grand Conseil pour vérification.
+2
+Le Secrétariat du Grand Conseil dispose d'un délai de cinq jours pour vérifier et attester les listes de signatures et les renvoyer à la Chancellerie en vue
+de leur dénombrement.
+41
+
+115.1
+
+Droits politiques – L
+
 Art. 110 Dénombrement des signatures
 1
 La Chancellerie d'Etat arrête le nombre de signatures valables.
@@ -2042,37 +2058,25 @@ La Chancellerie d'Etat arrête le nombre de signatures valables.
 Sont nulles et n'entrent pas en ligne de compte dans le dénombrement des
 signatures valables:
 a) les signatures figurant sur une liste non conforme à l'article 106;
-b) les signatures qui n'ont pas été attestées par la personne responsable du
-registre électoral;
+b) les signatures qui n'ont pas été attestées conformément à l'article 109 ou
+109a;
 c) les signatures qui n'ont pas été déposées dans le délai légal;
-
-41
-
-115.1
-
-Droits politiques – L
-
-d)
-e)
-f)
-g)
-h)
-i)
-
-les signatures qui n'ont pas été écrites entièrement de la main de la personne signataire;
-les signatures qui ne sont pas accompagnées des indications relatives à
+d) les signatures qui n'ont pas été écrites entièrement de la main de la personne signataire;
+e) les signatures qui ne sont pas accompagnées des indications relatives à
 la personne signataire;
+f)
 les signatures accompagnées d'indications illisibles ne permettant pas
 d'identifier la personne signataire;
-les signatures de noms différents qui visiblement ont été apposées par
+g) les signatures de noms différents qui visiblement ont été apposées par
 une même personne;
-les signatures de personnes qui ne sont pas habiles à voter en matière
+h) les signatures de personnes qui ne sont pas habiles à voter en matière
 cantonale ou qui ne sont pas inscrites au registre électoral de la commune dont le nom figure en tête de la liste;
+i)
 les signatures en surnombre de la même personne.
-
 Art. 110a Publicité des listes de signatures
 1
-Les listes de signatures ne sont pas publiques.
+Les listes de signatures ne sont pas publiques. Font exception les listes de
+signatures à l'appui d'une demande de referendum parlementaire financier facultatif.
 Art. 111 Publication du résultat du dénombrement
 1
 Dans les nonante jours dès le dépôt des listes, la Chancellerie d'Etat publie
@@ -2085,6 +2089,13 @@ Lorsqu'une initiative ou une demande de referendum n'a pas abouti en raison de l
 3
 En outre, la Chancellerie d'Etat informe la ou les personnes dont la signature
 a été déclarée nulle et leur indique les voies de droit.
+
+42
+
+115.1
+
+Droits politiques – L
+
 4.3
 
 Mise en œuvre des droits populaires en matière cantonale
@@ -2098,21 +2109,13 @@ Dispositions communes
 Art. 112 Dépôt de la demande d'initiative
 1
 La demande d'initiative populaire est déposée à la Chancellerie d'Etat, munie de la signature d'au moins cent personnes ayant l'exercice des droits politiques en matière cantonale.
-
-42
-
-115.1
-
-Droits politiques – L
-
+2
 Elle indique, en français et en allemand, le titre et le texte de l'initiative ainsi
 que les autres éléments devant figurer sur les listes de signatures.
 3
 Elle indique en outre, de manière à les identifier, les nom, prénom et adresse
 des personnes chargées des rapports avec les autorités et habilitées à retirer
 l'initiative (comité d'initiative).
-2
-
 Art. 113 Clause de retrait
 1
 La clause de retrait consiste dans l'autorisation donnée à trois signataires au
@@ -2136,9 +2139,17 @@ La Chancellerie d'Etat publie dans la Feuille officielle, au plus tard vingt et
 un jours après le dépôt de la demande:
 a) le texte de l'initiative;
 b) les dates de départ et d'expiration du délai prévu pour la récolte des signatures.
-2
+
+43
+
+115.1
+
+Droits politiques – L
+
 Les signatures doivent être recueillies dans un délai de nonante jours dès la
 publication dans la Feuille officielle du texte de l'initiative.
+2
+
 Art. 116 Transmission au Grand Conseil
 1
 Lorsque l'initiative a abouti, le Conseil d'Etat, dans les trois mois suivant la
@@ -2148,13 +2159,6 @@ l'initiative, transmet au Grand Conseil, en session ordinaire, le résultat du d
 Si le délai de trois mois prévu pour la transmission de l'initiative ne peut
 être respecté, celle-ci est transmise au Grand Conseil à la session ordinaire
 suivante.
-
-43
-
-115.1
-
-Droits politiques – L
-
 Art. 117 Décision sur la validité et votation
 1
 Le Grand Conseil statue sur la validité matérielle et formelle de l'initiative.
@@ -2188,8 +2192,15 @@ La consultation populaire porte sur les points suivants:
 a) le principe de la révision totale de la Constitution;
 b) la question de savoir si la révision doit être conduite par une Constituante ou par le Grand Conseil; pour y répondre, les personnes qui
 votent doivent cocher une des deux propositions.
-3
+44
+
+115.1
+
+Droits politiques – L
+
 Le cas échéant, le Grand Conseil décrète, lors de la session ordinaire suivante, la constitution d'une Constituante.
+3
+
 Art. 120 Révision totale – Constituante
 1
 L'élection de la Constituante a lieu dans le délai d'une année dès la date
@@ -2201,20 +2212,13 @@ du Grand Conseil et comprend un nombre de membres égal à celui du Grand
 Conseil.
 3
 La Constituante s'organise elle-même et se donne son propre règlement.
-44
-
-115.1
-
-Droits politiques – L
-
+4
 La votation sur le texte adopté par la Constituante doit avoir lieu dans le dé lai de cinq ans dès l'élection de celle-ci.
 5
 Si le texte adopté par la Constituante est rejeté par le peuple, un second projet est élaboré, qui doit être mis en votation populaire dans le délai de deux
 ans dès le rejet du premier projet.
 6
 …
-4
-
 Art. 121 Révision totale – Grand Conseil
 1
 Lorsque le Grand Conseil a été chargé de conduire la révision de la Constitution, il dispose, pour ce faire, d'un délai de cinq ans dès la votation populaire lui confiant ce mandat.
@@ -2237,6 +2241,12 @@ L'initiative ne peut comprendre qu'un objet déterminé précisément.
 2
 L'unité de la matière est respectée s'il existe un rapport intrinsèque entre les
 divers points d'une initiative.
+45
+
+115.1
+
+Droits politiques – L
+
 Art. 124 Révision partielle – Initiative formulée en termes généraux
 1
 Lorsque le Grand Conseil se rallie à une initiative formulée en termes généraux, il élabore un texte dans le délai d'un an dès la date d'adoption du décret
@@ -2250,12 +2260,6 @@ d'adoption du décret constatant sa validité.
 Lorsque le peuple accepte le principe d'une révision partielle, le Grand
 Conseil élabore un texte dans le délai d'un an. Le projet est soumis au peuple
 dans le délai de cent huitante jours dès son adoption par le Grand Conseil.
-45
-
-115.1
-
-Droits politiques – L
-
 Art. 125 Révision partielle – Initiative entièrement rédigée
 1
 Lorsque le Grand Conseil se rallie à une initiative entièrement rédigée,
@@ -2285,6 +2289,13 @@ cocher une des deux propositions.
 7
 Lorsque l'initiative et le contre-projet sont acceptés, c'est le résultat donné
 par la réponse à la troisième question qui emporte la décision.
+
+46
+
+115.1
+
+Droits politiques – L
+
 4.3.1.3
 
 Initiative législative
@@ -2299,13 +2310,6 @@ au peuple dans le délai d'un an dès la date d'adoption du décret constatant s
 validité.
 3
 Lorsque le peuple accepte l'initiative, le Grand Conseil élabore, dans un délai de deux ans, une loi qui lui est conforme.
-
-46
-
-115.1
-
-Droits politiques – L
-
 Art. 127 Initiative entièrement rédigée
 1
 Lorsque le Grand Conseil se rallie à une initiative entièrement rédigée,
@@ -2333,10 +2337,19 @@ cocher une des deux propositions.
 7
 Lorsque l'initiative et le contre-projet sont acceptés, c'est le résultat donné
 par la réponse à la troisième question qui emporte la décision.
+
+47
+
+115.1
+
+Droits politiques – L
+
 4.3.2
-4.3.2.1
 
 Referendum
+
+4.3.2.1
+
 ...
 
 Art. 128 Publication des actes du Grand Conseil
@@ -2347,25 +2360,19 @@ Art. 129 Actes urgents
 1
 Les actes déclarés urgents par le Grand Conseil sont soumis au referendum
 si leur durée de validité dépasse une année. Le droit de referendum n'empêche cependant pas l'entrée en vigueur de ces actes.
+2
 Si une loi déclarée urgente est acceptée par le peuple, le Conseil d'Etat
 constate qu'elle continue à déployer ses effets jusqu'au terme fixé par elle.
-2
-
-47
-
-115.1
-
-Droits politiques – L
-
+3
 Si une loi déclarée urgente est refusée par le peuple, elle reste en vigueur
 jusqu'à la date fixée par le Conseil d'Etat, mais au plus tard un an après son
 adoption par le Grand Conseil.
 4
 La durée de validité d'une loi urgente doit être limitée à cinq ans au maximum. Une telle loi ne peut être prorogée que par un acte soumis au referendum ordinaire.
-3
+Art. 130
 
-Art. 130 Demande de referendum populaire
-1
+Demande de referendum populaire
+
 La demande de referendum doit être annoncée dans les trente jours dès la
 publication de la loi ou du décret. L'annonce est faite par une déclaration
 écrite déposée à la Chancellerie d'Etat et accompagnée de la signature de cinquante personnes ayant l'exercice des droits politiques en matière cantonale.
@@ -2377,9 +2384,17 @@ Les signatures à l'appui de la demande doivent être déposées à la Chancelle
 3
 Des signatures dirigées contre le même objet, mais déposées séparément,
 sont attribuées à la même demande ou à la même annonce.
+1
+
 Art. 131
 
 …
+
+48
+
+115.1
+
+Droits politiques – L
 
 Art. 132 Votation populaire
 1
@@ -2401,13 +2416,6 @@ Art. 134a Referendum financier – Comptes déterminants
 Les comptes à prendre en considération sont les derniers qui ont été adoptés
 par le Grand Conseil avant l'adoption du projet de loi ou de décret par le
 Conseil d'Etat.
-
-48
-
-115.1
-
-Droits politiques – L
-
 Art. 134b Referendum financier – Crédits d'étude
 1
 Sont réputés crédits d'étude d'importance régionale ou cantonale au sens de
@@ -2434,11 +2442,19 @@ Referendum parlementaire financier facultatif – Votation populaire et conséqu
 1
 Lorsque la demande de referendum a été valablement déposée, le Conseil
 d'Etat soumet la loi ou le décret à consultation populaire.
-2
+
+49
+
+115.1
+
+Droits politiques – L
+
 La votation doit avoir lieu au plus tard dans le délai de cent huitante jours
 dès la publication dans la Feuille officielle de la constatation de l'aboutissement de la demande de referendum.
 3
 Pour le surplus, les articles 134 et 136h sont applicables.
+2
+
 4.3.3
 
 Motion populaire
@@ -2451,19 +2467,11 @@ Grand Conseil.
 2
 Elle a le même objet qu'une motion parlementaire.
 Art. 136b Texte
+1
 Le texte de la motion populaire comprend une proposition accompagnée
 d'une brève motivation.
-1
-
-49
-
-115.1
-
-Droits politiques – L
-
-La formulation du texte doit permettre de déterminer avec une clarté suffisante les règles dont l'adoption, la modification ou l'abrogation est proposée.
 2
-
+La formulation du texte doit permettre de déterminer avec une clarté suffisante les règles dont l'adoption, la modification ou l'abrogation est proposée.
 Art. 136c Liste de signatures
 1
 La motion populaire est présentée sur un document comprenant les éléments
@@ -2485,6 +2493,12 @@ Art. 136d Signatures
 1
 L'apposition des signatures est soumise aux règles des articles 105 et 106 al.
 4.
+50
+
+115.1
+
+Droits politiques – L
+
 Art. 136e Dépôt et aboutissement
 1
 Les listes signées sont déposées en une fois auprès du Secrétariat du Grand
@@ -2497,13 +2511,6 @@ Le Secrétariat du Grand Conseil constate si la motion populaire est appuyée
 par un nombre suffisant de signatures valables et le communique au comité.
 Si la motion n'a pas abouti en raison de la nullité d'une ou de plusieurs signa tures, le Secrétariat du Grand Conseil en informe en outre chaque personne
 concernée et lui indique les voies de droit (art. 156).
-
-50
-
-115.1
-
-Droits politiques – L
-
 Art. 136f Retrait
 1
 Si le comité décide de retirer une motion déposée, il en avertit immédiatement le Secrétariat du Grand Conseil. Un retrait n'est plus possible après l'ouverture de la session au cours de laquelle il est prévu de discuter la prise en
@@ -2533,9 +2540,17 @@ Les décisions sujettes au referendum facultatif sont publiées par le conseil
 communal dans la Feuille officielle, dans le délai de trente jours dès leur
 adoption, avec l'indication du nombre de signatures requis. Ce nombre est
 fixé sur la base de celui des personnes qui avaient l'exercice des droits politiques en matière communale le jour où ces décisions ont été prises.
-3
+
+51
+
+115.1
+
+Droits politiques – L
+
 Les articles 105, 106, 110 al. 2 et 110a, relatifs aux listes de signatures en
 matière cantonale, sont applicables par analogie.
+3
+
 Art. 138 Initiative – Dépôt de la demande
 1
 Dans les communes disposant d'un conseil général, la demande d'initiative
@@ -2547,15 +2562,8 @@ avec l'autorité et habilitées à retirer l'initiative (comité d'initiative).
 Dès réception de la demande d'initiative, le conseil communal procède au
 contrôle préliminaire du titre et du texte de l'initiative ainsi que des listes de
 signatures.
-51
-
-115.1
-
-Droits politiques – L
-
-Au besoin, l'initiative est corrigée, en collaboration avec le comité d'initiative. En cas de désaccord, le préfet statue.
 4
-
+Au besoin, l'initiative est corrigée, en collaboration avec le comité d'initiative. En cas de désaccord, le préfet statue.
 Art. 139 Initiative – Publication et délai de récolte des signatures
 1
 Le conseil communal publie dans la Feuille officielle, au plus tard trente
@@ -2576,6 +2584,13 @@ Lorsque l'initiative n'a pas abouti en raison de la nullité d'une ou plusieurs
 signatures, le conseil communal mentionne ce fait et en informe la ou les personnes dont la signature a été déclarée nulle en leur indiquant les voies de
 droit. La validation, par voie de recours au Tribunal cantonal, des signatures
 déclarées nulles (art. 156) est réservée.
+
+52
+
+115.1
+
+Droits politiques – L
+
 Art. 141 Initiative – Examen de l'initiative par le conseil général et délais
 1
 Lorsque l'initiative a abouti, le conseil communal transmet au conseil général le résultat du dénombrement des signatures et le texte de l'initiative.
@@ -2591,12 +2606,6 @@ dans la Feuille officielle.
 Art. 142
 
 …
-
-52
-
-115.1
-
-Droits politiques – L
 
 Art. 143 Referendum – Mise en œuvre
 1
@@ -2620,6 +2629,13 @@ dès la publication de la décision constatant l'aboutissement de la demande de
 referendum.
 3
 Le conseil communal publie le résultat de la votation dans la Feuille officielle.
+
+53
+
+115.1
+
+Droits politiques – L
+
 5
 
 Voies de droit et dispositions pénales
@@ -2634,13 +2650,6 @@ Art. 145
 1
 Les recours en matière de votations et d'élections fédérales sont régis par le
 droit fédéral.
-
-53
-
-115.1
-
-Droits politiques – L
-
 5.1.2 Contestations relatives au registre électoral, au bureau électoral, au
 dépouillement à l'aide de lecteurs optiques et au registre des partis
 politiques
@@ -2671,9 +2680,16 @@ La décision sur réclamation est immédiatement notifiée aux personnes intére
 Art. 148 Réclamation contre le registre électoral – Recours
 1
 Les personnes intéressées peuvent recourir auprès du préfet contre la décision sur réclamation. Les dispositions fédérales régissant les recours concernant le registre des électeurs et électrices en matière fédérale sont réservées.
-2
+54
+
+115.1
+
+Droits politiques – L
+
 Pour le reste, la procédure de recours est régie par le code de procédure et
 de juridiction administrative.
+2
+
 Art. 149 Contestations contre la composition du bureau électoral
 1
 Toute personne ayant l'exercice des droits politiques ainsi que tout parti ou
@@ -2682,15 +2698,7 @@ composition d'un bureau électoral.
 2
 Est compétent pour statuer:
 a) le préfet, dans le cas de la contestation contre un bureau électoral communal;
-54
-
-115.1
-
-Droits politiques – L
-
-b)
-
-le Conseil d'Etat, dans le cas de la contestation contre un bureau électoral de cercle.
+b) le Conseil d'Etat, dans le cas de la contestation contre un bureau électoral de cercle.
 3
 La contestation doit être faite dans le délai de cinq jours dès la nomination
 du bureau électoral. Il n'y a pas de féries.
@@ -2713,6 +2721,13 @@ Les partis politiques peuvent recourir auprès du Conseil d'Etat contre la déci
 partis politiques.
 2
 Pour le surplus, le code de procédure et de juridiction administrative est applicable.
+
+55
+
+115.1
+
+Droits politiques – L
+
 5.1.3
 
 Votations et élections cantonales et communales
@@ -2728,13 +2743,6 @@ Art. 151 Règles de procédure – Principe
 1
 La procédure de recours est régie par le code de procédure et de juridiction
 administrative, sous réserve des dispositions suivantes.
-
-55
-
-115.1
-
-Droits politiques – L
-
 Art. 152 Règles de procédure – Qualité pour recourir
 1
 Toute personne ayant l'exercice des droits politiques ainsi que tout parti ou
@@ -2760,18 +2768,6 @@ Si le recours est admis, l'autorité de recours rectifie les résultats du scrut
 ou les annule en ordonnant de procéder à un nouveau scrutin. Dans le cas des
 contestations relatives aux actes préparatoires, elle peut, au besoin, ordonner
 le report du scrutin.
-3
-La décision sur recours est notifiée à la personne ayant recouru, à la commune concernée et au Conseil d'Etat, dans le délai de dix jours dès le prononcé du dispositif.
-4
-L'autorité compétente ordonne, au besoin, les mesures commandées par le
-sort réservé au recours.
-5.1.4 Contestations en matière de droits populaires
-Art. 155 Dépôt tardif
-1
-Les décisions constatant le non-aboutissement, en raison d'un dépôt tardif,
-d'une initiative ou d'une demande de referendum, en matière cantonale ou
-communale, sont sujettes à recours au Tribunal cantonal, dans le délai de dix
-jours dès la publication de ce fait dans la Feuille officielle.
 
 56
 
@@ -2779,6 +2775,19 @@ jours dès la publication de ce fait dans la Feuille officielle.
 
 Droits politiques – L
 
+La décision sur recours est notifiée à la personne ayant recouru, à la commune concernée et au Conseil d'Etat, dans le délai de dix jours dès le prononcé du dispositif.
+4
+L'autorité compétente ordonne, au besoin, les mesures commandées par le
+sort réservé au recours.
+3
+
+5.1.4 Contestations en matière de droits populaires
+Art. 155 Dépôt tardif
+1
+Les décisions constatant le non-aboutissement, en raison d'un dépôt tardif,
+d'une initiative ou d'une demande de referendum, en matière cantonale ou
+communale, sont sujettes à recours au Tribunal cantonal, dans le délai de dix
+jours dès la publication de ce fait dans la Feuille officielle.
 Art. 156 Validation de signatures déclarées nulles
 1
 Lorsqu'une initiative ou une demande de referendum, en matière cantonale
@@ -2804,10 +2813,21 @@ a) la personne désignée en qualité de membre ou de suppléant ou suppléante 
 juste motif, ne donne pas suite à une convocation, se présente en retard
 ou quitte son poste;
 b) la personne qui trouble les opérations du scrutin;
-c) la personne qui, dans le local de vote ou à ses accès immédiats, cherche
+c)
+
+la personne qui, dans le local de vote ou à ses accès immédiats, cherche
 à influencer le vote d'autrui;
-d) la personne qui utilise des données du registre électoral dans un autre
+57
+
+115.1
+
+Droits politiques – L
+
+d)
+
+la personne qui utilise des données du registre électoral dans un autre
 but que celui qui est fixé à l'article 5 al. 4 LEDP.
+
 Art. 159 Obligation de dénoncer
 1
 Les membres des autorités cantonales et communales, des administrations
@@ -2820,13 +2840,6 @@ Art. 160 Poursuite et jugement
 1
 La poursuite et le jugement des infractions ont lieu conformément à la loi
 sur la justice.
-
-57
-
-115.1
-
-Droits politiques – L
-
 6
 
 Dispositions transitoires et finales
@@ -2854,6 +2867,13 @@ Art. 165 Modifications – Loi sur les communes
 La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
 comme il suit:
 ...
+
+58
+
+115.1
+
+Droits politiques – L
+
 Art. 166 Modifications – Loi sur les agglomérations
 1
 La loi du 19 septembre 1995 sur les agglomérations (RSF 140.2) est modifiée comme il suit:
@@ -2868,12 +2888,6 @@ Art. 168 Modifications – Loi sur le statut du personnel de l'Etat
 La loi du 22 mai 1975 sur le statut du personnel de l'Etat (RSF 122.70.1) est
 modifiée comme il suit:
 ...
-58
-
-115.1
-
-Droits politiques – L
-
 Art. 169 Modifications – Loi d'application du code civil suisse
 1
 La loi du 22 novembre 1911 d'application du code civil suisse pour le canton de Fribourg (RSF 210.1) est modifiée comme il suit:
@@ -3732,6 +3746,10 @@ Elément touché
 21.08.2020
 16.12.2020
 07.09.2021
+13.10.2022
+13.10.2022
+13.10.2022
+13.10.2022
 
 Art. 119
 Art. 120
@@ -3750,6 +3768,10 @@ Art. 1 al. 2
 Art. 10 al. 3
 Art. 1 al. 3
 Art. 94 al. 5
+Art. 106 al. 6
+Art. 109a
+Art. 110 al. 2, b)
+Art. 110a al. 1
 
 Type de
 modification
@@ -3769,6 +3791,10 @@ modifié
 modifié
 modifié
 introduit
+modifié
+introduit
+introduit
+modifié
 modifié
 
 Entrée en
@@ -3790,6 +3816,10 @@ vigueur
 01.01.2021
 01.01.2021
 01.12.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -3817,10 +3847,6 @@ vigueur
 01.07.2015
 01.04.2015
 01.01.2007
-01.07.2015
-01.01.2021
-01.07.2015
-01.07.2015
 
 Source (ROF depuis 2002)
 
@@ -3841,6 +3867,10 @@ Source (ROF depuis 2002)
 2020_098
 2020_193
 2021_107
+2022_110
+2022_110
+2022_110
+2022_110
 
 Tableau des modifications – Par article
 Elément touché
@@ -3866,10 +3896,6 @@ Art. 8
 Art. 8
 Art. 8
 Art. 9
-Art. 9
-Art. 10 al. 3
-Art. 11
-Art. 18
 
 Type de
 modification
@@ -3883,10 +3909,6 @@ introduit
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3923,10 +3945,6 @@ Adoption
 07.10.2014
 16.03.2015
 26.06.2006
-07.10.2014
-21.08.2020
-07.10.2014
-07.10.2014
 
 63
 
@@ -3952,15 +3970,15 @@ BL/AGS 2001 f 138 / d 141
 2014_077
 2015_025
 2006_058
-2014_077
-2020_098
-2014_077
-2014_077
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 9
+Art. 10 al. 3
+Art. 11
+Art. 18
 Art. 18
 Art. 22
 Art. 22a
@@ -4008,26 +4026,17 @@ Art. 75c
 Art. 75d
 Art. 77
 Art. 77
-Art. 79
-Art. 82
-Art. 84
-Art. 85
 
 Type de
 modification
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
 modifié
 modifié
@@ -4037,6 +4046,15 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -4060,14 +4078,14 @@ introduit
 introduit
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
 Adoption
+07.10.2014
+21.08.2020
+07.10.2014
+07.10.2014
 15.12.2015
 11.02.2009
 11.02.2009
@@ -4115,15 +4133,15 @@ Adoption
 11.09.2014
 16.03.2006
 07.10.2014
-11.02.2009
-07.10.2014
-11.02.2009
-11.02.2009
 
 64
 
 Entrée en
 vigueur
+01.07.2015
+01.01.2021
+01.07.2015
+01.07.2015
 01.04.2016
 01.07.2009
 01.07.2009
@@ -4171,12 +4189,12 @@ vigueur
 01.01.2015
 01.10.2006
 01.07.2015
-01.07.2009
-01.07.2015
-01.07.2009
-01.07.2009
 
 Source (ROF depuis 2002)
+2014_077
+2020_098
+2014_077
+2014_077
 2015_144
 2009_018
 2009_018
@@ -4224,15 +4242,15 @@ Source (ROF depuis 2002)
 2014_071
 2006_021
 2014_077
-2009_018
-2014_077
-2009_018
-2009_018
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 79
+Art. 82
+Art. 84
+Art. 85
 Art. 85
 Art. 87
 Art. 89
@@ -4251,10 +4269,14 @@ Art. 103
 Art. 104
 Section 4.2
 Art. 106
+Art. 106 al. 6
 Art. 109
 Art. 109
+Art. 109a
 Art. 110
+Art. 110 al. 2, b)
 Art. 110a
+Art. 110a al. 1
 Art. 111
 Art. 112
 Art. 117
@@ -4276,14 +4298,6 @@ Art. 130
 Art. 131
 Art. 133
 Art. 134
-Art. 134a
-Art. 134b
-Section 4.3.2.2
-Art. 135
-Art. 135
-Art. 135
-Art. 135
-Art. 136
 
 Type de
 modification
@@ -4308,6 +4322,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -4320,26 +4341,23 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
-introduit
-introduit
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
+11.02.2009
+07.10.2014
+11.02.2009
+11.02.2009
 07.10.2014
 07.10.2014
 16.03.2006
@@ -4358,10 +4376,14 @@ Adoption
 11.02.2009
 07.09.2006
 07.09.2006
+13.10.2022
 07.09.2006
 11.02.2009
+13.10.2022
 07.09.2006
+13.10.2022
 07.10.2014
+13.10.2022
 08.01.2008
 07.10.2014
 11.02.2009
@@ -4383,19 +4405,15 @@ Adoption
 07.09.2006
 07.09.2006
 07.10.2014
-11.02.2009
-11.02.2009
-11.02.2009
-16.10.2001
-07.09.2006
-11.02.2009
-07.10.2014
-07.09.2006
 
 65
 
 Entrée en
 vigueur
+01.07.2009
+01.07.2015
+01.07.2009
+01.07.2009
 01.07.2015
 01.07.2015
 01.10.2006
@@ -4414,10 +4432,14 @@ vigueur
 01.07.2009
 01.01.2007
 01.01.2007
+01.01.2023
 01.01.2007
 01.07.2009
+01.01.2023
 01.01.2007
+01.01.2023
 01.07.2015
+01.01.2023
 01.01.2008
 01.07.2015
 01.07.2009
@@ -4439,16 +4461,12 @@ vigueur
 01.01.2007
 01.01.2007
 01.07.2015
-01.07.2009
-01.07.2009
-01.07.2009
-01.01.2002
-01.01.2007
-01.07.2009
-01.07.2015
-01.01.2007
 
 Source (ROF depuis 2002)
+2009_018
+2014_077
+2009_018
+2009_018
 2014_077
 2014_077
 2006_021
@@ -4467,10 +4485,14 @@ ABl 2001/29 (d)
 2009_018
 2006_085
 2006_087
+2022_110
 2006_087
 2009_018
+2022_110
 2006_087
+2022_110
 2014_077
+2022_110
 2008_001
 2014_077
 2009_018
@@ -4492,19 +4514,19 @@ BL/AGS 2001 f 461 / d 468
 2006_086
 2006_086
 2014_077
-2009_018
-2009_018
-2009_018
-BL/AGS 2001 f 461 / d 468
-2006_086
-2009_018
-2014_077
-2006_086
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 134a
+Art. 134b
+Section 4.3.2.2
+Art. 135
+Art. 135
+Art. 135
+Art. 135
+Art. 136
 Art. 136
 Section 4.3.3
 Art. 136a
@@ -4548,6 +4570,14 @@ Art. 160
 
 Type de
 modification
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -4590,6 +4620,14 @@ modifié
 modifié
 
 Adoption
+11.02.2009
+11.02.2009
+11.02.2009
+16.10.2001
+07.09.2006
+11.02.2009
+07.10.2014
+07.09.2006
 11.02.2009
 07.09.2006
 07.09.2006
@@ -4636,6 +4674,14 @@ Adoption
 Entrée en
 vigueur
 01.07.2009
+01.07.2009
+01.07.2009
+01.01.2002
+01.01.2007
+01.07.2009
+01.07.2015
+01.01.2007
+01.07.2009
 01.01.2007
 01.01.2007
 01.01.2007
@@ -4677,6 +4723,14 @@ vigueur
 01.01.2011
 
 Source (ROF depuis 2002)
+2009_018
+2009_018
+2009_018
+BL/AGS 2001 f 461 / d 468
+2006_086
+2009_018
+2014_077
+2006_086
 2009_018
 2006_085
 2006_085

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/220349/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
 
 115.1
 Gesetz über die Ausübung der politischen Rechte (PRG)
-vom 06.04.2001 (Fassung in Kraft getreten am 01.12.2021)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -1949,6 +1949,8 @@ Gemeinde eingetragen sind.
 5
 Werden diese Formvorschriften nicht eingehalten, so sind die Unterschriften
 ungültig.
+6
+Die Absätze 2 Bst. c, 3 Bst. a und 4 gelten nicht für fakultative parlamentarische Finanzreferendumsbegehren.
 Art. 107 Einreichung der Bogen
 1
 Die Unterschriftenbogen müssen vor Ablauf der für die Unterschriftensammlung vorgesehenen Frist bei der Staatskanzlei eintreffen.
@@ -1965,17 +1967,19 @@ und sie der Staatskanzlei zur Auszählung zurückzuschicken.
 3
 Bei der Prüfung der mit der Ankündigung eines Referendumsbegehrens eingereichten Unterschriften betragen die Fristen nach den Absätzen 1 und 2
 fünf Tage.
-Art. 109 Prüfung der Unterschriften – Bestätigung
-1
-Die für das Stimmregister verantwortliche Person bestätigt am Schluss jedes
-Unterschriftenbogens oder gesamthaft für mehrere Bogen, dass die Unterzeichnerinnen und Unterzeichner am Tag, an dem die Gemeinde die Listen
-erhalten hat, im Stimmregister eingetragen und in kantonalen Angelegenheiten stimmberechtigt sind.
+
 41
 
 115.1
 
 Politische Rechte – G
 
+Art. 109 Prüfung der Unterschriften – Bestätigung
+1
+Die für das Stimmregister verantwortliche Person bestätigt am Schluss jedes
+Unterschriftenbogens oder gesamthaft für mehrere Bogen, dass die Unterzeichnerinnen und Unterzeichner am Tag, an dem die Gemeinde die Listen
+erhalten hat, im Stimmregister eingetragen und in kantonalen Angelegenheiten stimmberechtigt sind.
+2
 Sie gibt die Personen an, die diese Bedingungen nicht erfüllen, und streicht
 die überzähligen Unterschriften einer stimmberechtigten Person für denselben Gegenstand.
 3
@@ -1983,8 +1987,12 @@ Die Bestätigung muss datiert sein, die Zahl der gültigen Unterschriften für
 den betreffenden Gegenstand enthalten und von der für das Stimmregister
 verantwortlichen Person unterzeichnet sein. Es darf keine Gebühr erhoben
 werden.
+Art. 109a Prüfung der Unterschriften - Fakultatives parlamentarisches Finanzreferendum
+1
+Innerhalb von 5 Tagen nach der Einreichung eines fakultativen parlamentarischen Finanzreferendumsbegehrens leitet die Staatskanzlei die Unterschriftenbogen zur Prüfung an das Sekretariat des Grossen Rates weiter.
 2
-
+Das Sekretariat des Grossen Rates hat 5 Tage Zeit, um die Unterschriftenbogen zu prüfen und zu bestätigen und sie der Staatskanzlei zur Auszählung
+zurückzusenden.
 Art. 110 Auszählung der Unterschriften
 1
 Die Staatskanzlei stellt die Zahl der gültigen Unterschriften fest.
@@ -1992,7 +2000,8 @@ Die Staatskanzlei stellt die Zahl der gültigen Unterschriften fest.
 Folgende Unterschriften sind ungültig und werden bei der Auszählung nicht
 berücksichtigt:
 a) die Unterschriften eines Bogens, der dem Artikel 106 nicht entspricht;
-b) die Unterschriften, die nicht von der für das Stimmregister verantwortlichen Person bestätigt wurden;
+b) die Unterschriften, die nicht gemäss Artikel 109 oder 109a bestätigt
+wurden;
 c) die Unterschriften, die nicht innerhalb der gesetzlichen Frist eingereicht
 wurden;
 d) die Unterschriften, die von den Unterzeichnerinnen und Unterzeichnern
@@ -2001,22 +2010,26 @@ e) die Unterschriften, die nicht von den erforderlichen Angaben zur Person der U
 f)
 die Unterschriften, die von derart unleserlichen Angaben begleitet sind,
 dass die Unterzeichnerin oder der Unterzeichner nicht identifiziert werden kann;
-g) die Unterschriften verschiedener Namen, die offensichtlich von ein und
-derselben Hand stammen;
-h) die Unterschriften von Personen, die in kantonalen Angelegenheiten
-nicht stimmberechtigt sind oder die nicht im Stimmregister der Gemeinde, deren Name am Kopf des Bogens angegeben ist, eingetragen sind;
-i)
-die überzähligen Unterschriften derselben Person.
-Art. 110a Öffentlichkeit der Unterschriftenbogen
-1
-Die Unterschriftenbogen sind nicht öffentlich.
-
 42
 
 115.1
 
 Politische Rechte – G
 
+g)
+h)
+i)
+
+die Unterschriften verschiedener Namen, die offensichtlich von ein und
+derselben Hand stammen;
+die Unterschriften von Personen, die in kantonalen Angelegenheiten
+nicht stimmberechtigt sind oder die nicht im Stimmregister der Gemeinde, deren Name am Kopf des Bogens angegeben ist, eingetragen sind;
+die überzähligen Unterschriften derselben Person.
+
+Art. 110a Öffentlichkeit der Unterschriftenbogen
+1
+Die Unterschriftenbogen sind nicht öffentlich. Eine Ausnahme bilden die
+Bogen mit Unterschriften zur Unterstützung eines fakultativen parlamentarischen Finanzreferendumsbegehrens.
 Art. 111 Veröffentlichung des Auszählungsergebnisses
 1
 Die Staatskanzlei veröffentlicht das Ergebnis der Auszählung der gültigen
@@ -2049,9 +2062,17 @@ kantonalen Angelegenheiten stimmberechtigten Personen bei der Staatskanzlei eing
 Es enthält den Titel und den Text der Initiative sowie die übrigen Angaben,
 die auf einem Unterschriftenbogen figurieren müssen, in französischer und
 deutscher Sprache.
-3
+
+43
+
+115.1
+
+Politische Rechte – G
+
 Es enthält zudem die Namen, Vornamen und Adressen der zum Verkehr mit
 den Behörden und zum Rückzug der Initiative berechtigten Personen (Initiativkomitee), so dass sie identifiziert werden können.
+3
+
 Art. 113 Rückzugsklausel
 1
 Die Rückzugsklausel besteht darin, dass mindestens 3 und höchstens 15 Unterzeichnerinnen oder Unterzeichner ermächtigt werden, die Initiative ersatzlos oder zugunsten eines Gegenvorschlags des Grossen Rates zurückzuziehen.
@@ -2060,12 +2081,6 @@ Der Entscheid, die Initiative zurückzuziehen, muss mit der Mehrheit der
 zum Rückzug der Initiative berechtigten Unterzeichnerinnen und Unterzeichner gefasst werden.
 3
 Die Rückzugsklausel muss auf jedem Unterschriftenbogen figurieren.
-43
-
-115.1
-
-Politische Rechte – G
-
 Art. 114 Vorprüfung der Initiative
 1
 Nach dem Eingang des Initiativbegehrens nimmt die Staatskanzlei die Vorprüfung des Titels und des Texts der Initiative sowie der Unterschriftenbogen
@@ -2086,6 +2101,13 @@ Ist die Initiative zustande gekommen, so übermittelt der Staatsrat das Auszähl
 Kann die für die Übermittlung an den Grossen Rat vorgesehene Frist von
 drei Monaten nicht eingehalten werden, so wird die Initiative dem Grossen
 Rat in der nächsten ordentlichen Session unterbreitet.
+
+44
+
+115.1
+
+Politische Rechte – G
+
 Art. 117 Entscheid über die Gültigkeit der Initiative und Abstimmung
 1
 Der Grosse Rat befindet über die materielle und formelle Gültigkeit der
@@ -2103,17 +2125,10 @@ Art. 118 Rückzug
 1
 Eine Initiative, der sich der Grosse Rat angeschlossen hat, kann nicht mehr
 zurückgezogen werden.
-44
-
-115.1
-
-Politische Rechte – G
-
+2
 Eine Initiative, der sich der Grosse Rat nicht angeschlossen hat, kann innert
 30 Tagen, nachdem das Dekret, das die Initiative dem Volk zur Abstimmung
 unterbreitet, in der Amtlichen Sammlung des Kantons Freiburg (ASF) veröffentlicht wurde, zurückgezogen werden.
-2
-
 4.3.1.2
 
 Verfassungsinitiative
@@ -2134,7 +2149,13 @@ Session die Wahl eines Verfassungsrats.
 Art. 120 Totalrevision – Verfassungsrat
 1
 Die Wahl des Verfassungsrats findet innert einem Jahr nach der Verabschiedung des Dekrets statt, mit dem der Grosse Rat die Einsetzung eines Verfassungsrats bestimmt hat.
-2
+
+45
+
+115.1
+
+Politische Rechte – G
+
 Der Verfassungsrat wird gemäss den Bestimmungen über die Gesamterneuerung des Grossen Rates gewählt und zählt gleich viele Mitglieder wie
 der Grosse Rat.
 3
@@ -2148,21 +2169,16 @@ Entwurf ausgearbeitet, der dem Volk innert zwei Jahren seit der Ablehnung
 des ersten Entwurfs zur Abstimmung unterbreitet werden muss.
 6
 …
+2
+
 Art. 121 Totalrevision – Grosser Rat
 1
 Wurde der Grosse Rat mit der Verfassungsrevision beauftragt, so verfügt er
 dazu über eine Frist von fünf Jahren seit der Volksabstimmung, durch die
 ihm diese Aufgabe übertragen wurde.
-45
-
-115.1
-
-Politische Rechte – G
-
+2
 Lehnt das Volk den Entwurf des Grossen Rates ab, so wird ein neuer Entwurf ausgearbeitet, der dem Volk innert drei Jahren seit der Ablehnung des
 ersten Entwurfs zur Abstimmung unterbreitet werden muss.
-2
-
 Art. 122 Totalrevision – Variantenabstimmung
 1
 Der Entwurf der neuen Verfassung darf mit Varianten zu höchstens drei
@@ -2180,6 +2196,13 @@ Die Initiative darf nur einen einzigen, genau umschriebenen Gegenstand haben.
 2
 Die Einheit der Materie ist gewahrt, wenn zwischen den verschiedenen
 Punkten der Initiative ein sachlicher Zusammenhang besteht.
+
+46
+
+115.1
+
+Politische Rechte – G
+
 Art. 124 Teilrevision – Initiative in der Form einer allgemeinen Anregung
 1
 Schliesst sich der Grosse Rat einer in der Form einer allgemeinen Anregung
@@ -2200,13 +2223,7 @@ Teilrevision – Initiative in der Form eines ausgearbeiteten Entwurfs
 Schliesst sich der Grosse Rat einer in der Form eines ausgearbeiteten Entwurfs eingereichten Initiative an, so wird diese dem Volk innert einem Jahr
 seit der Verabschiedung des Dekrets über ihre Gültigkeit zur Abstimmung
 unterbreitet.
-
-46
-
-115.1
-
-Politische Rechte – G
-
+2
 Schliesst sich der Grosse Rat der Initiative nicht an und arbeitet er keinen
 Gegenvorschlag aus, so findet die Volksabstimmung innert einem Jahr seit
 der Verabschiedung des Dekrets über die Gültigkeit der Initiative statt.
@@ -2226,10 +2243,16 @@ c) welche der beiden Vorlagen in Kraft treten soll, falls sowohl die Initiative 
 6
 Die Stimmenden müssen die ersten beiden Fragen mit Ja oder Nein beantworten. Zur Beantwortung der dritten Frage kreuzen sie einen der beiden
 Vorschläge an.
-7
+
+47
+
+115.1
+
+Politische Rechte – G
+
 Werden sowohl die Initiative als auch der Gegenvorschlag angenommen, so
 ist das Ergebnis der dritten Frage massgebend.
-2
+7
 
 4.3.1.3
 
@@ -2248,13 +2271,7 @@ Jahren ein entsprechendes Gesetz aus.
 Art. 127 Initiative in der Form eines ausgearbeiteten Entwurf
 1
 Schliesst sich der Grosse Rat einer in der Form eines ausgearbeiteten Entwurfs eingereichten Initiative an, so wird diese zu einem Gesetz, das dem Referendum unterstellt ist.
-
-47
-
-115.1
-
-Politische Rechte – G
-
+2
 Schliesst sich der Grosse Rat der Initiative nicht an und arbeitet er keinen
 Gegenvorschlag aus, so findet die Volksabstimmung innert einem Jahr seit
 der Verabschiedung des Dekrets über die Gültigkeit der Initiative statt.
@@ -2277,7 +2294,11 @@ Vorschläge an.
 7
 Werden sowohl die Initiative als auch der Gegenvorschlag angenommen, so
 ist das Ergebnis der dritten Frage massgebend.
-2
+48
+
+115.1
+
+Politische Rechte – G
 
 4.3.2
 
@@ -2299,19 +2320,14 @@ Staatsrat fest, dass es bis zu dem im Gesetz festgelegten Zeitpunkt weiter gilt.
 Wird ein dringlich erklärtes Gesetz vom Volk abgelehnt, bleibt es bis zu
 dem vom Staatsrat festgelegten Datum, längstens jedoch ein Jahr nach der
 Verabschiedung durch den Grossen Rat in Kraft.
-48
-
-115.1
-
-Politische Rechte – G
-
+4
 Die Geltungsdauer eines dringlichen Gesetzes beträgt höchstens 5 Jahre.
 Ein solches Gesetz kann nur durch einen Erlass verlängert werden, der dem
 ordentlichen Referendum untersteht.
-4
+Art. 130
 
-Art. 130 Volksreferendumsbegehren
-1
+Volksreferendumsbegehren
+
 Das Referendumsbegehren muss innert 30 Tagen seit der Veröffentlichung
 des Gesetzes oder Dekrets angekündigt werden. Die Ankündigung erfolgt
 durch eine bei der Staatskanzlei eingereichte schriftliche und von 50 in
@@ -2324,9 +2340,17 @@ Die Unterschriften zur Unterstützung des Begehrens müssen innert 90 Tagen seit
 eingereichten Unterschriften werden berücksichtigt.
 3
 Gesondert eingereichte Unterschriften, die sich gegen dieselbe Vorlage richten, werden demselben Begehren oder derselben Ankündigung zugerechnet.
+1
+
 Art. 131
 
 …
+
+49
+
+115.1
+
+Politische Rechte – G
 
 Art. 132 Volksabstimmung
 1
@@ -2347,13 +2371,6 @@ Art. 134a Finanzreferendum – Massgebliche Staatsrechnung
 1
 Die massgebliche Staatsrechnung ist die letzte, die vor der Verabschiedung
 des Gesetzes- oder Dekretsentwurfs durch den Staatsrat vom Grossen Rat genehmigt worden ist.
-
-49
-
-115.1
-
-Politische Rechte – G
-
 Art. 134b Finanzreferendum – Studienkredite
 1
 Als Studienkredite von regionaler oder kantonaler Bedeutung im Sinne von
@@ -2380,11 +2397,19 @@ Fakultatives parlamentarisches Finanzreferendum – Volksabstimmung und Konseque
 1
 Wurde das Referendumsbegehren gültig eingereicht, so unterbreitet der
 Staatsrat das Gesetz oder Dekret dem Volk zur Abstimmung.
-2
+
+50
+
+115.1
+
+Politische Rechte – G
+
 Die Volksabstimmung muss innert 180 Tagen seit der Veröffentlichung der
 Feststellung über das Zustandekommen des Referendumsbegehrens im Amtsblatt stattfinden.
 3
 Im Übrigen gelten die Artikel 134 und 136h.
+2
+
 4.3.3
 
 Volksmotion
@@ -2397,19 +2422,10 @@ der mindestens 300 in kantonalen Angelegenheiten stimmberechtigte Personen eine 
 Sie hat den gleichen Gegenstand wie eine parlamentarische Motion.
 Art. 136b Text
 1
-
 Die Volksmotion enthält einen Antrag und eine kurze Begründung.
-
-50
-
-115.1
-
-Politische Rechte – G
-
+2
 Der Text muss so formuliert sein, dass ausreichend klar daraus hervorgeht,
 welche Bestimmungen erlassen, geändert oder aufgehoben werden sollen.
-2
-
 Art. 136c Unterschriftenbogen
 1
 Die Volksmotion wird auf einem Dokument eingereicht, das die folgenden
@@ -2430,6 +2446,13 @@ Werden die Formvorschriften des vorstehenden Absatzes und von Artikel
 3
 Das Sekretariat des Grossen Rates stellt einen Musterunterschriftenbogen
 zur Verfügung.
+
+51
+
+115.1
+
+Politische Rechte – G
+
 Art. 136d Unterschriften
 1
 Die Unterschriften müssen nach den Vorschriften der Artikel 105 und 106
@@ -2443,13 +2466,6 @@ und zählt sie aus; die Artikel 108–110 gelten sinngemäss.
 3
 Das Sekretariat des Grossen Rates stellt fest, ob die Volksmotion von genügend gültigen Unterschriften unterstützt wird und teilt dies dem Komitee mit.
 Kommt die Motion aufgrund von einer oder mehreren ungültigen Unterschriften nicht zustande, so informiert das Sekretariat des Grossen Rates ausserdem alle betreffenden Personen; die Mitteilung enthält eine Rechtsmittelbelehrung (Art. 156).
-
-51
-
-115.1
-
-Politische Rechte – G
-
 Art. 136f Rückzug
 1
 Beschliesst das Komitee, eine eingereichte Motion zurückzuziehen, so informiert es unverzüglich das Sekretariat des Grossen Rates. Nach Eröffnung
@@ -2475,7 +2491,13 @@ Art. 137 Grundsatz
 1
 Das Gesetz über die Gemeinden bestimmt, welche Fragen Gegenstand einer
 Initiative sein können und welche Beschlüsse dem Referendum unterliegen.
-2
+
+52
+
+115.1
+
+Politische Rechte – G
+
 Die dem fakultativen Referendum unterstellten Beschlüsse werden vom
 Gemeinderat unter Angabe der erforderlichen Unterschriftenzahl innert 30
 Tagen im Amtsblatt veröffentlicht. Die Unterschriftenzahl wird aufgrund der
@@ -2484,6 +2506,8 @@ wurden, in Gemeindeangelegenheiten stimmberechtigt waren.
 3
 Die Artikel 105, 106, 110 Abs. 2 und 110a über die Unterschriftenbogen in
 kantonalen Angelegenheiten gelten sinngemäss.
+2
+
 Art. 138 Initiative – Einreichung des Begehrens
 1
 In den Gemeinden mit einem Generalrat wird das mit den Unterschriften
@@ -2491,20 +2515,12 @@ von 20 in der Gemeinde stimmberechtigten Personen versehene Initiativbegehren be
 2
 Das Initiativbegehren enthält die Namen der zum Verkehr mit der Behörde
 und zum Rückzug des Initiativbegehrens berechtigten Personen (Initiativkomitee).
-
-52
-
-115.1
-
-Politische Rechte – G
-
+3
 Nach dem Eingang des Initiativbegehrens nimmt der Gemeinderat die Vorprüfung des Titels und des Texts der Initiative sowie der Unterschriftenbogen
 vor.
 4
 Wenn nötig wird die Initiative in Zusammenarbeit mit dem Initiativkomitee
 berichtigt. Bei Uneinigkeit entscheidet der Oberamtmann.
-3
-
 Art. 139 Initiative – Veröffentlichung und Unterschriftensammlung
 1
 Spätestens 30 Tage nach der Einreichung des Begehrens veröffentlicht der
@@ -2519,11 +2535,19 @@ Art. 140 Initiative – Prüfung und Auszählung der Unterschriften
 Nach der Einreichung der Unterschriftenbogen überprüft und zählt die
 Gemeindeschreiberei innert 20 Tagen die Unterschriften, und der Gemeinderat veröffentlicht seinen Beschluss über das Zustandekommen oder Scheitern
 der Initiative im Amtsblatt.
-2
+
+53
+
+115.1
+
+Politische Rechte – G
+
 Kommt die Initiative nicht zustande, weil eine oder mehrere Unterschriften
 ungültig sind, so hält der Gemeinderat dies fest und informiert die Person
 oder die Personen, deren Unterschrift für ungültig erklärt wurde; die Mitteilung enthält eine Rechtsmittelbelehrung. Die Validierung der für ungültig erklärten Unterschriften infolge einer Beschwerde an das Kantonsgericht bleibt
 vorbehalten (Art. 156).
+2
+
 Art. 141
 
 Initiative – Überprüfung der Initiative durch den Generalrat und
@@ -2537,17 +2561,9 @@ Der Generalrat befindet über die Gültigkeit der Initiative.
 3
 Die Artikel 126 und 127 gelten sinngemäss. Die Frist nach Artikel 126 Abs.
 2 und Artikel 127 Abs. 2 für die Abstimmung beträgt jedoch 180 Tage.
-
-53
-
-115.1
-
-Politische Rechte – G
-
+4
 Der Artikel 118 über den Rückzug der Initiative auf Kantonsebene gilt sinngemäss. Die Veröffentlichung gemäss diesem Artikel erfolgt jedoch im
 Amtsblatt.
-4
-
 Art. 142
 
 …
@@ -2571,10 +2587,17 @@ Art. 144 Referendum – Abstimmung
 1
 Ist das Referendumsbegehren zustande gekommen, so unterbreitet der
 Gemeinderat den betreffenden Beschluss dem Volk zur Abstimmung.
-2
+54
+
+115.1
+
+Politische Rechte – G
+
 Die Abstimmung findet innert 180 Tagen seit der Veröffentlichung des Beschlusses über das Zustandekommen des Referendumsbegehrens statt.
 3
 Der Gemeinderat veröffentlicht das Abstimmungsergebnis im Amtsblatt.
+2
+
 5
 
 Rechtsmittel und Strafbestimmungen
@@ -2589,13 +2612,6 @@ Art. 145
 1
 Die Beschwerden im Zusammenhang mit eidgenössischen Abstimmungen
 und Wahlen richten sich nach dem Bundesrecht.
-
-54
-
-115.1
-
-Politische Rechte – G
-
 5.1.2
 
 Streitigkeiten in Bezug auf das Stimmregister, das Wahlbüro, die
@@ -2625,6 +2641,13 @@ Sofern er nicht verpflichtet ist, vor dem Urnengang darüber zu befinden,
 entscheidet der Gemeinderat innert 30 Tagen über die Einsprache.
 4
 Der Einspracheentscheid wird den Betroffenen unverzüglich eröffnet.
+
+55
+
+115.1
+
+Politische Rechte – G
+
 Art. 148 Einsprache gegen das Stimmregister – Beschwerde
 1
 Die betroffenen Personen können den Einspracheentscheid mit Beschwerde
@@ -2638,19 +2661,8 @@ Jede stimmberechtigte Person und jede körperschaftlich organisierte Partei
 oder Wählergruppe kann die Zusammensetzung eines Wahlbüros bestreiten.
 2
 Zum Entscheid ist befugt:
-a)
-
-der Oberamtmann bei Streitigkeiten im Zusammenhang mit dem Wahlbüro einer Gemeinde;
-
-55
-
-115.1
-
-Politische Rechte – G
-
-b)
-
-der Staatsrat bei Streitigkeiten im Zusammenhang mit dem Wahlbüro
+a) der Oberamtmann bei Streitigkeiten im Zusammenhang mit dem Wahlbüro einer Gemeinde;
+b) der Staatsrat bei Streitigkeiten im Zusammenhang mit dem Wahlbüro
 eines Kreises.
 3
 Die Streitigkeit muss innert fünf Tagen seit der Ernennung des Wahlbüros
@@ -2673,6 +2685,13 @@ Die politischen Parteien können einen Entscheid der Staatskanzlei, sie nicht
 im Parteienregister einzutragen, beim Staatsrat mit Beschwerde anfechten.
 2
 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+
+56
+
+115.1
+
+Politische Rechte – G
+
 5.1.3 Kantonale und kommunale Abstimmungen und Wahlen
 Art. 150 Zuständige Behörde
 1
@@ -2691,19 +2710,12 @@ Verfahrensbestimmungen – Beschwerdelegitimation und Beschwerdefrist
 1
 Jede stimmberechtigte Person und jede körperschaftlich organisierte Partei
 oder Wählergruppe ist beschwerdeberechtigt.
-56
-
-115.1
-
-Politische Rechte – G
-
+2
 Die Beschwerde muss innert zehn Tagen seit der Veröffentlichung der Ergebnisse im Amtsblatt oder, bei kommunalen Abstimmungen und Wahlen,
 seit dem öffentlichen Anschlag der Ergebnisse eingelegt werden.
 3
 Die Beschwerde gegen Vorbereitungshandlungen, einschliesslich der Bezeichnung einer Wahlliste (Art. 37) und ihrer Bereinigung (Art. 56), muss innert fünf Tagen ab Kenntnis des Beschwerdegrundes, jedoch spätestens innert zehn Tagen seit der Veröffentlichung oder dem öffentlichen Anschlag
 der Ergebnisse des Urnengangs eingelegt werden. Es gibt keinen Fristenstillstand.
-2
-
 Art. 153 Verfahrensbestimmungen – Instruktion
 1
 Die Beschwerdeinstanz führt die Instruktion der Beschwerde von Amtes
@@ -2716,11 +2728,19 @@ oder des Beschwerdeführers noch an die vorgebrachten Gründe gebunden.
 Wird die Beschwerde gutgeheissen, so berichtigt die Beschwerdeinstanz die
 Ergebnisse des Urnengangs oder erklärt sie für ungültig und ordnet einen
 neuen Urnengang an. Bei Streitigkeiten in Bezug auf Vorbereitungshandlungen kann sie gegebenenfalls die Aufschiebung des Urnengangs anordnen.
-3
+
+57
+
+115.1
+
+Politische Rechte – G
+
 Der Beschwerdeentscheid wird der Beschwerdeführerin oder dem Beschwerdeführer, der betreffenden Gemeinde und dem Staatsrat innert zehn
 Tagen, seit er gefällt wurde, eröffnet.
 4
 Die zuständige Behörde trifft gegebenenfalls die Anordnungen, die der Ausgang des Verfahrens verlangt.
+3
+
 5.1.4
 
 Streitigkeiten in Bezug auf die Volksrechte
@@ -2729,13 +2749,6 @@ Art. 155 Verspätete Einreichung
 1
 Die Entscheide über das Scheitern einer Initiative oder eines Referendumsbegehrens auf Kantons- oder Gemeindeebene infolge der verspäteten Einreichung können innert zehn Tagen seit der Veröffentlichung des Scheiterns im
 Amtsblatt mit Beschwerde an das Kantonsgericht angefochten werden.
-
-57
-
-115.1
-
-Politische Rechte – G
-
 Art. 156 Validierung der für ungültig erklärten Unterschriften
 1
 Ist eine Initiative, ein Referendumsbegehren auf Kantons- oder Gemeindeebene oder eine Volksmotion nicht zustande gekommen, weil eine oder mehrere Unterschriften ungültig sind, so können die betreffenden Personen innert
@@ -2755,10 +2768,21 @@ Mit einer Busse bis zu 400 Franken, im Wiederholungsfall bis zu 1000
 Franken wird bestraft, wer:
 a) als Mitglied oder Ersatzmitglied des Wahlbüros oder als Stimmenzählerin oder Stimmenzähler einem Aufgebot ohne triftigen Grund nicht Folge leistet, zu spät erscheint oder seinen oder ihren Posten verlässt;
 b) den Urnengang stört;
-c) im Wahllokal oder bei dessen unmittelbaren Zugängen andere bei der
+c)
+
+im Wahllokal oder bei dessen unmittelbaren Zugängen andere bei der
 Ausübung des Stimmrechts zu beeinflussen versucht;
-d) Daten des Stimmregisters für einen anderen Zweck als den in Artikel 5
+58
+
+115.1
+
+Politische Rechte – G
+
+d)
+
+Daten des Stimmregisters für einen anderen Zweck als den in Artikel 5
 Abs. 4 festgelegten verwendet.
+
 Art. 159 Anzeigepflicht
 1
 Die Mitglieder der Kantons- und Gemeindebehörden, der Kantons- und
@@ -2768,13 +2792,6 @@ Gemeindeverwaltungen und der Wahlbüros müssen die Vergehen und Übertretungen 
 Art. 160 Verfolgung und Beurteilung
 1
 Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-
-58
-
-115.1
-
-Politische Rechte – G
-
 6
 
 Übergangs- und Schlussbestimmungen
@@ -2801,6 +2818,12 @@ Art. 165 Änderung bisherigen Rechts – Gesetz über die Gemeinden
 Das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1) wird
 wie folgt geändert:
 ...
+59
+
+115.1
+
+Politische Rechte – G
+
 Art. 166 Änderung bisherigen Rechts – Gesetz über die Agglomerationen
 1
 Das Gesetz vom 19. September 1995 über die Agglomerationen (SGF
@@ -2811,13 +2834,6 @@ Art. 167 Änderung bisherigen Rechts – Gesetz über die Oberamtmänner
 Das Gesetz vom 20. November 1975 über die Oberamtmänner (SGF
 122.3.1) wird wie folgt geändert:
 ...
-
-59
-
-115.1
-
-Politische Rechte – G
-
 Art. 168
 
 Änderung bisherigen Rechts – Gesetz über das Dienstverhältnis
@@ -3681,6 +3697,10 @@ Beschluss
 21.08.2020
 16.12.2020
 07.09.2021
+13.10.2022
+13.10.2022
+13.10.2022
+13.10.2022
 
 Berührtes Element
 Art. 134
@@ -3697,6 +3717,10 @@ Art. 1 Abs. 2
 Art. 10 Abs. 3
 Art. 1 Abs. 3
 Art. 94 Abs. 5
+Art. 106 Abs. 6
+Art. 109a
+Art. 110 Abs. 2, b)
+Art. 110a Abs. 1
 
 Änderungstyp
 aufgehoben
@@ -3712,6 +3736,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 
 Inkrafttreten
@@ -3729,6 +3757,10 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.12.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2014_077
@@ -3745,6 +3777,10 @@ Quelle (ASF seit 2002)
 2020_098
 2020_193
 2021_107
+2022_110
+2022_110
+2022_110
+2022_110
 
 Inkrafttreten
 01.08.2001
@@ -3774,10 +3810,6 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.04.2016
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 138 / d 141
@@ -3807,10 +3839,6 @@ BL/AGS 2001 f 138 / d 141
 2014_077
 2014_077
 2015_144
-2009_018
-2009_018
-2009_018
-2009_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3841,10 +3869,6 @@ Art. 10 Abs. 3
 Art. 11
 Art. 18
 Art. 18
-Art. 22
-Art. 22a
-Art. 22b
-Art. 22c
 
 Änderungstyp
 Grunderlass
@@ -3874,10 +3898,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 Beschluss
 06.04.2001
@@ -3907,10 +3927,6 @@ Beschluss
 07.10.2014
 07.10.2014
 15.12.2015
-11.02.2009
-11.02.2009
-11.02.2009
-11.02.2009
 
 64
 
@@ -3918,6 +3934,10 @@ Beschluss
 
 Politische Rechte – G
 Berührtes Element
+Art. 22
+Art. 22a
+Art. 22b
+Art. 22c
 Art. 23
 Art. 24
 Art. 27
@@ -3966,13 +3986,13 @@ Art. 84
 Art. 85
 Art. 85
 Art. 87
-Art. 89
-Art. 89
-Art. 90
-Art. 90
 
 Änderungstyp
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4012,10 +4032,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4026,6 +4042,10 @@ geändert
 geändert
 
 Beschluss
+11.02.2009
+11.02.2009
+11.02.2009
+11.02.2009
 07.10.2014
 07.10.2014
 07.10.2014
@@ -4074,14 +4094,14 @@ Beschluss
 11.02.2009
 07.10.2014
 07.10.2014
-16.03.2006
-11.02.2009
-07.09.2006
-11.02.2009
 
 65
 
 Inkrafttreten
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
 01.07.2015
 01.07.2015
 01.07.2015
@@ -4130,12 +4150,12 @@ Inkrafttreten
 01.07.2009
 01.07.2015
 01.07.2015
-01.10.2006
-01.07.2009
-01.10.2006
-01.07.2009
 
 Quelle (ASF seit 2002)
+2009_018
+2009_018
+2009_018
+2009_018
 2014_077
 2014_077
 2014_077
@@ -4184,15 +4204,15 @@ Quelle (ASF seit 2002)
 2009_018
 2014_077
 2014_077
-2006_021
-2009_018
-2006_090
-2009_018
 
 115.1
 
 Politische Rechte – G
 Berührtes Element
+Art. 89
+Art. 89
+Art. 90
+Art. 90
 Art. 91
 Art. 93
 Art. 94 Abs. 5
@@ -4205,10 +4225,14 @@ Art. 103
 Art. 104
 Abschnitt 4.2
 Art. 106
+Art. 106 Abs. 6
 Art. 109
 Art. 109
+Art. 109a
 Art. 110
+Art. 110 Abs. 2, b)
 Art. 110a
+Art. 110a Abs. 1
 Art. 111
 Art. 112
 Art. 117
@@ -4237,14 +4261,6 @@ Art. 135
 Art. 135
 Art. 135
 Art. 135
-Art. 136
-Art. 136
-Abschnitt 4.3.3
-Art. 136a
-Art. 136b
-Art. 136c
-Art. 136c
-Art. 136d
 
 Änderungstyp
 geändert
@@ -4262,7 +4278,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4291,16 +4315,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 Beschluss
+16.03.2006
+11.02.2009
+07.09.2006
+11.02.2009
 07.09.2006
 07.10.2014
 07.09.2021
@@ -4313,10 +4333,14 @@ Beschluss
 11.02.2009
 07.09.2006
 07.09.2006
+13.10.2022
 07.09.2006
 11.02.2009
+13.10.2022
 07.09.2006
+13.10.2022
 07.10.2014
+13.10.2022
 08.01.2008
 07.10.2014
 11.02.2009
@@ -4345,18 +4369,14 @@ Beschluss
 07.09.2006
 11.02.2009
 07.10.2014
-07.09.2006
-11.02.2009
-07.09.2006
-07.09.2006
-07.09.2006
-07.09.2006
-11.02.2009
-07.09.2006
 
 66
 
 Inkrafttreten
+01.10.2006
+01.07.2009
+01.10.2006
+01.07.2009
 01.10.2006
 01.07.2015
 01.12.2021
@@ -4369,10 +4389,14 @@ Inkrafttreten
 01.07.2009
 01.01.2007
 01.01.2007
+01.01.2023
 01.01.2007
 01.07.2009
+01.01.2023
 01.01.2007
+01.01.2023
 01.07.2015
+01.01.2023
 01.01.2008
 01.07.2015
 01.07.2009
@@ -4401,16 +4425,12 @@ Inkrafttreten
 01.01.2007
 01.07.2009
 01.07.2015
-01.01.2007
-01.07.2009
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.07.2009
-01.01.2007
 
 Quelle (ASF seit 2002)
+2006_021
+2009_018
+2006_090
+2009_018
 2006_090
 2014_077
 2021_107
@@ -4423,10 +4443,14 @@ ABl 2001/29 (d)
 2009_018
 2006_085
 2006_087
+2022_110
 2006_087
 2009_018
+2022_110
 2006_087
+2022_110
 2014_077
+2022_110
 2008_001
 2014_077
 2009_018
@@ -4455,19 +4479,19 @@ BL/AGS 2001 f 461 / d 468
 2006_086
 2009_018
 2014_077
-2006_086
-2009_018
-2006_085
-2006_085
-2006_085
-2006_085
-2009_018
-2006_085
 
 115.1
 
 Politische Rechte – G
 Berührtes Element
+Art. 136
+Art. 136
+Abschnitt 4.3.3
+Art. 136a
+Art. 136b
+Art. 136c
+Art. 136c
+Art. 136d
 Art. 136d
 Art. 136e
 Art. 136f
@@ -4504,6 +4528,14 @@ Art. 160
 
 Änderungstyp
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4538,6 +4570,14 @@ geändert
 geändert
 
 Beschluss
+07.09.2006
+11.02.2009
+07.09.2006
+07.09.2006
+07.09.2006
+07.09.2006
+11.02.2009
+07.09.2006
 11.02.2009
 07.09.2006
 07.09.2006
@@ -4575,6 +4615,14 @@ Beschluss
 67
 
 Inkrafttreten
+01.01.2007
+01.07.2009
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.07.2009
+01.01.2007
 01.07.2009
 01.01.2007
 01.01.2007
@@ -4610,6 +4658,14 @@ Inkrafttreten
 01.01.2011
 
 Quelle (ASF seit 2002)
+2006_086
+2009_018
+2006_085
+2006_085
+2006_085
+2006_085
+2009_018
+2006_085
 2009_018
 2006_085
 2006_085
