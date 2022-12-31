@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Geschäftsreglement des Regierungsrates"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218982/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Geschäftsreglement des Regierungsrates * (GRR)
-vom 19. Dezember 1989 (Stand 1. Juni 2022)
+vom 19. Dezember 1989 (Stand 1. Januar 2023)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -137,9 +137,9 @@ Traktanden
 
 Unter der Leitung der Präsidentin oder des Präsidenten behandelt der Rat seine Geschäfte wie folgt:
 1.
-Protokoll der letzten Sitzung,
-2. * Anträge,
-3. * Korrespondenzen.
+Protokoll der letzten Sitzung
+2. * Anträge
+3. * Korrespondenzen
 2 Am Schluss eröffnet die Präsidentin oder der Präsident die Umfrage unter den Mitgliedern. Diese dient der Orientierung des Rates über Geschäfte von allgemeinem
 Interesse und zur Vorbereitung zukünftiger Entscheide. *
 1
@@ -478,6 +478,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 
 8
 
@@ -509,6 +510,7 @@ Beschluss
 08.12.2015
 23.03.2016
 12.12.2017
+20.12.2022
 
 Inkrafttreten
 01.07.2020
@@ -536,6 +538,7 @@ Inkrafttreten
 01.01.2016
 01.06.2016
 01.01.2018
+01.01.2023
 
 Änderung
 geändert
@@ -553,6 +556,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -590,6 +594,7 @@ ABl. 19/2014
 ABl. 50/2015
 ABl. 13/2016
 ABl. 50/2017
+ABl. 51/2022
 
 172.1
 
@@ -641,24 +646,24 @@ GRR
 Anhang 2
 Gliederung der Staatskanzlei und der Departemente
 Staatskanzlei (SK)
-Rechtsdienst; Dienststelle für Aussenbeziehungen; Informationsdienst; Parlamentsdienste; Regierungskanzlei; Dienststelle für Statistik; Büromaterial-, Lehrmittel- und
-Drucksachenzentrale, Aufsichtsstelle Datenschutz.
+Rechtsdienst; Aufsichtsstelle Datenschutz und Öffentlichkeitsprinzip; Dienststelle für
+Kommunikation; Parlamentsdienste; Regierungskanzlei; Dienststelle für Aussenbeziehungen; Dienststelle für Statistik; Büromaterial-, Lehrmittel- und Drucksachenzentrale.
 Die Staatskanzlei amtet auch als kantonales Wahl- und Abstimmungsbüro, führt das
-Protokoll des Grossen Rates, koordiniert und überwacht innerhalb der Verwaltung
-die Rechtsetzung und instruiert im Beschwerdeverfahren des Regierungsrates.
+Protokoll des Grossen Rates, koordiniert und überwacht innerhalb der Verwaltung die
+Rechtsetzung und instruiert im Beschwerdeverfahren des Regierungsrates.
 
 Departement für Inneres und Volkswirtschaft (DIV)
-Generalsekretariat;
+Generalsekretariat
 Inneres: Staatsarchiv; Amt für Informatik; Amt für Geoinformation.
-Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt inklusive Betrieb Bildungs- und Beratungszentrum Arenenberg; Veterinäramt.
+Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt, inkl. Bildungsund Beratungszentrum Arenenberg; Amt für Energie; Veterinäramt.
 Das Departement verkehrt auch mit den Landeskirchen, übt die allgemeine Aufsicht
 über die Gemeinden aus, ist zuständig für die Rechtsetzung in Wahl- und Abstimmungsangelegenheiten, die Wirtschaftsförderung, den Öffentlichen Verkehr und den
-Tourismus, das Flurwesen sowie Energiefragen. Es verkehrt mit der EKT AG.
+Tourismus sowie das Flurwesen. Es verkehrt mit der EKT AG.
 
 Departement für Erziehung und Kultur (DEK)
-Generalsekretariat;
-Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen; Amt für Berufsbildung und Berufsberatung; Sportamt;
-Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
+Generalsekretariat
+Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen, inkl. Mittelschulen; Amt für Berufsbildung und Berufsberatung, inkl. Berufsfachschulen; Sportamt.
+Kultur: Kantonsbibliothek; Kulturamt, inkl. Museen; Amt für Archäologie.
 Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie
 für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädagogischen Hochschule Thurgau.
 
@@ -669,30 +674,27 @@ für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädag
 GRR
 
 Departement für Justiz und Sicherheit (DJS)
-Generalsekretariat;
-Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsverwaltung; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Amt für
-Justizvollzug; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung;
+Generalsekretariat
+Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsverwaltung; Amt für Betreibungs- und Konkurswesen; Staatsanwaltschaft; Amt für Justizvollzug; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung.
 Sicherheit: Kantonspolizei; Amt für Bevölkerungsschutz und Armee; Feuerschutzamt.
 Das Departement ist auch zuständig für die Justizverwaltung, das Bürgerrechts- und
-Pflegekinderwesen; Fragen betreffend Aufenthalt und Niederlassung, die Gewerbepolizei sowie den Straf- und Massnahmenvollzug. Es verkehrt mit der kantonalen
-Gebäudeversicherung.
+Pflegekinderwesen, Fragen betreffend Aufenthalt und Niederlassung, die Gewerbepolizei sowie den Straf- und Massnahmenvollzug. Es verkehrt mit der kantonalen Gebäudeversicherung.
 
 Departement für Bau und Umwelt (DBU)
-Generalsekretariat;
-Bau: Amt für Raumentwicklung; Hochbauamt; Tiefbauamt; Amt für Denkmalpflege;
-Umwelt: Amt für Umwelt, Forstamt.
-Das Departement ist auch zuständig für Fragen der Wohnbauförderung und das
-öffentliche Beschaffungswesen.
+Generalsekretariat
+Bau: Amt für Raumentwicklung; Hochbauamt; Tiefbauamt; Amt für Denkmalpflege.
+Umwelt: Amt für Umwelt; Forstamt.
+Das Departement ist auch zuständig für Fragen der Wohnbauförderung und das öffentliche Beschaffungswesen.
 
 Departement für Finanzen und Soziales (DFS)
-Generalsekretariat;
-Finanzen: Personalamt; Finanzkontrolle; Finanzverwaltung; Steuerverwaltung;
-Soziales: Sozialamt des Kantons Thurgau; Sozialversicherungszentrum Thurgau;
-Amt für Gesundheit; Kantonales Laboratorium.
-Der Kantonsärztliche Dienst, der Kantonszahnarzt, die Kantonsapothekerin und die
-Sanitätsnotrufzentrale 144 sind Teil des Amtes für Gesundheit.
+Generalsekretariat
+Finanzen: Personalamt; Finanzkontrolle; Finanzverwaltung; Steuerverwaltung.
+Soziales: Sozialamt des Kantons Thurgau; Amt für Gesundheit; Kantonales Laboratorium; Sozialversicherungszentrum Thurgau.
+Der Kantonsärztliche Dienst, der Kantonszahnarzt oder die Kantonszahnärztin, der
+Kantonsapotheker oder die Kantonsapothekerin und die Sanitätsnotrufzentrale 144
+sind Teil des Amtes für Gesundheit.
 Das Departement verkehrt mit der Thurgauer Kantonalbank, der Spital Thurgau AG
-und der Pensionskasse Thurgau. Es ist für das Salzregal sowie für die Medienpolitik
+und der Pensionskasse Thurgau. Es ist für das Salzregal und für die Medienpolitik
 zuständig.
 
 2
