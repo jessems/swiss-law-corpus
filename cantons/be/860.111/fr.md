@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213818/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/232322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'aide sociale (OASoc)
-du 24.10.2001 (état au 01.01.2022)
+du 24.10.2001 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 13, lettre d, l’article 18, alinéa 2, l’article 20, alinéa 3, l’article 31, alinéa 1, l’article 47, alinéa 3, l’article 48, alinéa 3, l’article 74, alinéa 3, l’article
@@ -49,7 +49,6 @@ La forme d'organisation choisie doit garantir que
 a
 b
 c*
-1)
 
 les fonds engagés sont gérés de manière efficiente;
 les prestations prévues par la loi peuvent être fournies conformément aux
@@ -60,6 +59,7 @@ RSB 860.1
 RS 851.1
 * Tableaux des modifications à la fin du document
 01-77
+1)
 2)
 
 860.111
@@ -73,10 +73,10 @@ Art. 3
 1
 Le service social dispose d'au moins 150 pour cent de postes de personnel
 spécialisé.
-2
-
 Un service social peut, à titre exceptionnel, disposer d'un pourcentage de
 postes inférieur, si l'organisme responsable prouve que *
+2
+
 a
 
 la création d'un service social plus important ne serait pas raisonnable
@@ -104,9 +104,9 @@ Les travailleurs sociaux et travailleuses sociales disposent d’une formation
 complète reconnue en travail social ou en éducation sociale, accomplie dans
 une université, une haute école spécialisée, une école supérieure ou une école
 professionnelle ou, à défaut, suivent une telle formation en cours d’emploi. *
+Les personnes au bénéfice d’une formation équivalente présentant un lien intrinsèque avec le travail social satisfont aux exigences requises. *
 2
 
-Les personnes au bénéfice d’une formation équivalente présentant un lien intrinsèque avec le travail social satisfont aux exigences requises. *
 3
 
 …*
@@ -115,18 +115,18 @@ Les personnes au bénéfice d’une formation équivalente présentant un lien i
 
 860.111
 
-4
-
 Parmi les critères d’appréciation pris en compte pour la reconnaissance d’une
 telle formation figurent en particulier *
+4
+
 a * la connaissance de la méthodologie du travail social, du droit de l’aide sociale, du droit des assurances sociales et du droit de la protection de l’en fant et de l’adulte,
 b * les stages effectués.
 5
 …*
-6
-
 Satisfont également aux exigences posées les personnes ne bénéficiant pas
 de la formation requise qui *
+6
+
 a
 b
 
@@ -222,10 +222,10 @@ d * huit représentants et représentantes des organisations professionnelles,
 e * deux représentants et représentantes des partenaires sociaux.
 2
 Les représentants et représentantes de l’administration cantonale ne disposent pas du droit de vote. *
-3
-
 La commission peut faire appel à des experts et expertes pour débattre de
 questions spécifiques. *
+3
+
 Art. 7
 
 4 Nomination, durée de fonction, organisation et marche des affaires *
@@ -236,10 +236,10 @@ peuvent se faire remplacer. *
 
 Le Jura bernois et les Francophones de l’arrondissement administratif de
 Biel/Bienne doivent être équitablement représentés. *
-2
-
 Leur durée de fonction est de quatre ans et ils peuvent être reconduits dans
 cette fonction. *
+2
+
 3
 
 La commission est convoquée au moins deux fois par année par le président
@@ -267,8 +267,7 @@ suisse des institutions d'action sociale (normes CSIAS) 1), dans leur version du
 ordonnance. *
 2
 
-Le forfait pour l’entretien est fixé par mois, selon la taille du ménage, comme
-suit, sous réserve des alinéas 3 à 5: *
+Le forfait pour l’entretien est fixé comme suit par mois, selon la taille du mé nage, sous réserve des alinéas 3 à 5: *
 a * une personne
 CHF 977
 b * deux personnes
@@ -282,28 +281,22 @@ CHF 2364
 f * par personne supplémentaire
 + CHF 200
 3
-Le forfait pour l’entretien en faveur des jeunes adultes est calculé par mois en
-fonction du type de résidence: *
+Le forfait pour l’entretien en faveur des jeunes adultes est calculé comme suit
+par mois, en fonction du type de ménage: *
 a * quote-part du forfait pour l’entretien pour les jeunes adultes vivant chez
 leurs parents ou dans une autre communauté de type familial, le montant
-total pour le ménage étant divisé par le nombre de personnes qui y vivent;
-b
-forfait de 748 francs pour les jeunes adultes vivant dans une communauté
-de résidence d’intérêts;
-c
-forfait de 782 francs pour les jeunes adultes qui, pour de justes motifs,
-tiennent leur propre ménage;
-d
-ou qui, selon l’alinéa 2, vivent dans leur propre ménage à condition qu’ils
-1
-suivent une formation ou une mesure visant l’insertion sur le marché
-de l’emploi;
-2
-exercent une activité lucrative adéquate ou
-3
-aient des enfants à charge;
-e
-forfait de 748 francs pour les jeunes adultes qui tiennent leur propre ménage mais ne remplissent pas les conditions énoncées aux lettres c et d.
+total pour le ménage étant divisé par le nombre de personnes qui y cohabitent;
+b * forfait de 748 francs pour les jeunes adultes vivant en colocation;
+c * forfait de 782 francs pour les jeunes adultes tenant leur propre ménage
+pour de justes motifs;
+d * forfait selon l’alinéa 2 pour les jeunes adultes tenant leur propre ménage
+lorsque ces personnes
+1 * suivent une formation ou participent à une mesure visant l’insertion
+sur le marché du travail,
+2 * exercent une activité lucrative appropriée ou
+3 * s’occupent de leurs enfants;
+e * forfait de 748 francs pour les jeunes adultes tenant leur propre ménage
+mais ne remplissant pas les conditions énoncées aux lettres c et d.
 
 1)
 
@@ -313,10 +306,11 @@ https://rl.skos.ch/
 
 860.111
 
+Le forfait pour l’entretien en faveur des personnes visées à l’article 46a, alinéa 1, lettre c LASoc (personnes admises à titre provisoire) est fixé comme suit
+par mois, sous réserve de l’alinéa 4c, selon la taille du ménage, avant
+l’échéance de la période de dix ans suivant la décision d’admission provisoire: *
 4
 
-Le forfait pour l'entretien en faveur des personnes visées à l'article 46a, alinéa
-1, lettre c LASoc (personnes admises à titre provisoire) est fixé par mois, indépendamment de l'âge, selon la taille du ménage, comme suit: *
 a
 b
 c
@@ -339,10 +333,74 @@ six personnes
 CHF 1825
 par personne supplémentaire
 + CHF 141
+4a
+Le forfait pour l’entretien en faveur des personnes visées à l’article 46a, alinéa 1, lettre c LASoc (personnes admises à titre provisoire) est fixé comme suit
+par mois, sous réserve de l’alinéa 4b, selon la taille du ménage, après
+l'échéance de la période de dix ans suivant la décision d’admission provisoire: *
+a
+b
+c
+d
+e
+f
+g
+
+une personne
+CHF 830
+deux personnes
+CHF 1271
+trois personnes
+CHF 1545
+quatre personnes
+CHF 1777
+cinq personnes
+CHF 2009
+six personnes
+CHF 2179
+par personne supplémentaire
++ CHF 170
+4b
+Le forfait pour l’entretien en faveur des jeunes adultes faisant partie des personnes visées à l’alinéa 4a est calculé comme suit par mois, en fonction du
+type de ménage: *
+a
+
+b
+c
+d
+
+quote-part du forfait pour l’entretien selon l’alinéa 4a pour les jeunes
+adultes vivant chez leurs parents ou dans une autre communauté de type
+familial, le montant total pour le ménage étant divisé par le nombre de
+personnes qui y cohabitent;
+forfait de 730 francs pour les jeunes adultes vivant en colocation;
+forfait de 770 francs pour les jeunes adultes tenant leur propre ménage
+pour de justes motifs;
+forfait selon l’alinéa 4a pour les jeunes adultes tenant leur propre ménage
+lorsque ces personnes
+1
+suivent une formation ou participent à une mesure visant l’insertion
+sur le marché du travail,
+
+860.111
+
+8
+
+2
+exercent une activité lucrative appropriée ou
+3
+s’occupent de leurs enfants;
+e
+forfait de 730 francs pour les jeunes adultes tenant leur propre ménage
+mais ne remplissant pas les conditions énoncées aux lettres c et d.
+4c
+Le forfait pour l’entretien en faveur des personnes mineures admises à titre
+provisoire est régi par l’alinéa 4a, indépendamment de la durée écoulée depuis
+la décision d’admission provisoire. Il est régi par l’alinéa 4b si ces personnes
+atteignent la majorité pendant qu’elles bénéficient du forfait pour l’entretien selon l’alinéa 4a. *
 5
+
 Le forfait pour l’entretien en faveur des personnes visées à l’article 46a, alinéa 1, lettre a LASoc (personnes apatrides reconnues ou réfugiées) qui vivent
-dans un centre d’hébergement collectif est fixé par mois, indépendamment de
-l’âge, selon la taille de l’unité d’assistance, comme suit: *
+dans un centre d’hébergement collectif est fixé comme suit par mois, indépendamment de l’âge, selon la taille de l’unité d’assistance: *
 a
 b
 c
@@ -373,10 +431,10 @@ CHF 1526
 
 Supplément d’intégration des personnes sans activité lucrative *
 
-2
-
 Les personnes dans le besoin sans activité lucrative ont droit à un supplément d’intégration de 100 francs par mois si de manière adéquate elles font
 des efforts manifestes en vue de leur insertion sociale et professionnelle. *
+2
+
 3–4
 
 …*
@@ -395,14 +453,14 @@ Examen des conditions
 Les conditions d’octroi du supplément d’intégration doivent être examinées
 sur demande ou d’office, tous les six mois au moins.
 
+9
+
 860.111
-
-8
-
-2
 
 Le service social prend une nouvelle décision à chaque fois que le résultat de
 l’évaluation des efforts fournis diffère du précédent.
+2
+
 Art. 8d *
 Franchise sur le revenu pour les personnes exerçant un emploi *
 1
@@ -458,9 +516,9 @@ Les suppléments d’intégration et franchises cumulés ne doivent pas dépasse
 850 francs par mois pour un ménage comptant jusqu’à cinq personnes et
 1000 francs par mois pour un ménage de six personnes et plus. *
 
-9
-
 860.111
+
+10
 
 Art. 8g *
 Travail convenable
@@ -495,18 +553,16 @@ l’aide matérielle. *
 Les bénéficiaires de l’aide sociale venant d’un autre canton qui, jusqu’à la fin
 de l’année civile, ne touchent pas de leur canton de domicile précédent de réduction de leurs primes ou reçoivent à ce titre un montant inférieur à la réduction ordinaire selon l’article 11 OCAMal se voient accorder, en plus de la
 somme octroyée conformément à l’alinéa 1, la différence par rapport au montant de la réduction ordinaire. *
+Les services sociaux s’acquittent auprès des assureurs-maladie des montants correspondant à l’intégralité des primes, sans réduction. *
 3
-
-La part de la prime dépassant le montant de la réduction ordinaire est versée
-directement à l’assureur-maladie par le service social. *
 
 1)
 
 RSB 842.111.1
 
-860.111
+11
 
-10
+860.111
 
 Art. 8h1 *
 
@@ -526,10 +582,10 @@ d’origine.
 Art. 8h2 * 2. Demande de garantie de participation aux frais
 1
 Le fournisseur de prestations doit déposer auprès du service social compétent une demande de garantie de participation aux frais en utilisant les formulaires officiels mis à disposition par l’OIAS.
-2
-
 Sont à joindre à la demande tous les documents nécessaires à son examen,
 en particulier
+2
+
 a
 b
 c
@@ -551,10 +607,10 @@ peuvent se voir octroyer des prestations circonstancielles.
 
 Le montant des prestations circonstancielles doit toujours être proportionné
 aux moyens dont disposent les personnes à revenu modeste vivant dans l’entourage du ou de la bénéficiaire.
-3
-
 Si plusieurs offres équivalentes et appropriées sont proposées pour une
 même prestation circonstancielle, il convient d’opter pour la meilleur marché.
+3
+
 4
 
 La DSSI édicte une ordonnance sur le calcul des prestations circonstancielles. *
@@ -562,9 +618,9 @@ La DSSI édicte une ordonnance sur le calcul des prestations circonstancielles. 
 
 RS 832.104
 
-11
-
 860.111
+
+12
 
 Art. 8i1 * 1a Prise en compte des prestations circonstancielles prévisibles
 1
@@ -609,9 +665,9 @@ d * sans droit de séjour;
 RS 0.142.112.681
 RS 0.632.31
 
-860.111
+13
 
-12
+860.111
 
 e * visées à l’article 61a, alinéas 1 et 2 de la loi fédérale du 16 décembre
 2005 sur les étrangers et l’intégration (LEI) 3), à moins qu’elles remplissent
@@ -642,10 +698,10 @@ Art. 8n *
 Franchises sur la fortune
 1
 Toute personne dans le besoin a droit à une franchise sur sa fortune.
-2
-
 Les franchises sur la fortune sont régies par les normes CSIAS, sous réserve
 de l'alinéa 3.
+2
+
 3
 
 Les franchises suivantes sont accordées sur les prestations de réparation
@@ -671,9 +727,9 @@ CHF 40'000
 CHF 15'000
 CHF 55'000
 
-13
-
 860.111
+
+14
 
 Art. 8o *
 Taux hypothécaire de référence en cas de location
@@ -694,10 +750,10 @@ Art. 10
 Règlement de dettes
 1
 En principe, aucune aide matérielle n'est allouée pour le règlement de dettes.
-2
-
 Si le règlement de dettes permet de pallier ou d'éviter une situation de dénue ment existante ou imminente, il peut, exceptionnellement, être pris en compte
 dans le calcul de l'aide matérielle.
+2
+
 Art. 10a * Renonciation à la constitution d’un gage immobilier *
 1
 Il est possible de renoncer à la conclusion d’un contrat prévoyant la constitu tion d’un gage immobilier *
@@ -723,14 +779,14 @@ défini à l’article 10d.
 
 RS 210
 
+15
+
 860.111
-
-14
-
-3
 
 Si aucun accord ne peut être négocié avec les parents qui ont bénéficié des
 libéralités quant à une contribution d’entretien, il convient de faire valoir le devoir d’assistance devant un tribunal.
+3
+
 Art. 10c * 2. Calcul du revenu déterminant
 1
 Le revenu déterminant comprend le revenu imposable calculé selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD) 2) et une part
@@ -790,9 +846,9 @@ b
 et 10’000 francs par enfant mineur ou en formation.
 RS 642.11
 
-15
-
 860.111
+
+16
 
 Art. 11 *
 Personnes relevant du domaine de l’asile *
@@ -820,10 +876,10 @@ Art. 11b * 2 Situation économique
 1
 Les conditions économiques sont considérées comme sensiblement améliorées au sens de l’article 40, alinéa 1 LASoc dès lors que les prérequis définis à
 l'alinéa 2 ou 3 sont remplis. *
-2
-
 Le revenu est supposé sensiblement amélioré lorsqu'il dépasse les besoins,
 qui se composent des postes suivants: *
+2
+
 a
 b
 c
@@ -852,12 +908,12 @@ couple marié ou vivant en partenariat enregistré
 CHF 25'000
 CHF 40'000
 
-860.111
+17
 c
 
+860.111
 enfant mineur
 
-16
 CHF 15'000
 
 Art. 11c * 3 Cas de rigueur
@@ -878,11 +934,11 @@ paraît disproportionné compte tenu de la situation financière et personnelle.
 Art. 11c1 *
 1
 Lorsqu’une personne dans le besoin doit verser une garantie de loyer, le service social peut lui avancer un montant approprié.
-2
-
 Il convient avec la personne dans le besoin de tranches de remboursement
 qu’il déduit de l’aide matérielle en tenant compte du principe de la couverture
 des besoins.
+2
+
 3
 
 Si la personne qui a bénéficié de l’avance n’est plus dans le besoin avant la
@@ -906,15 +962,15 @@ Commune de séjour
 Est réputée commune de séjour au sens de l’article 46, alinéa 2 LASoc la
 commune dans laquelle la personne s’est trouvée en situation de dénuement. *
 
-17
-
 860.111
 
-2
+18
 
 La commune de séjour reste compétente jusqu’à ce que la personne ait fondé
 un domicile d’assistance ou un nouveau lieu de séjour ou jusqu’à ce que la
 commune du domicile d’assistance soit en mesure de prendre le relais. Le placement dans un établissement, un foyer ou un hôpital ne constitue pas un nouveau lieu de séjour. *
+2
+
 3
 
 La commune où est sis un établissement d'exécution n'est pas considérée
@@ -964,14 +1020,14 @@ corporation bourgeoise compétente.
 RSB 860.1
 RSB 860.1
 
+19
+
 860.111
-
-18
-
-2
 
 Les collectivités concernées ont l'obligation de se renseigner mutuellement si
 cela s'avère nécessaire pour faire valoir le remboursement et en fixer le montant.
+2
+
 Art. 18
 3 Renonciation
 1
@@ -1002,10 +1058,10 @@ Contributions des biens de bourgeoisie
 1
 L’OIAS fixe le montant des contributions des biens de bourgeoisie pour une
 période de quatre ans. *
-2
-
 Le calcul se fonde sur les données de la période comprise entre la troisième
 et la sixième année précédant le début de la période de contribution. *
+2
+
 Art. 21
 2 Montant des contributions *
 1
@@ -1023,15 +1079,15 @@ Art. 22
 Les contributions sont fixées sur la base des taxations fiscales de la période
 de calcul entrées en force. *
 
-19
-
 860.111
 
-2
+20
 
 Si ces données ne sont pas disponibles, le calcul se fonde sur les chiffres
 provisoires. L’OIAS adapte le montant de la contribution après réception des
 données entrées en force. *
+2
+
 Art. 23
 3 Perception *
 1
@@ -1040,13 +1096,13 @@ L’OIAS facture les contributions à fin juin avec un délai de paiement de
 2
 
 Un intérêt moratoire est perçu en cas de retard de paiement. Un intérêt rémunératoire est versé pour les montants facturés et payés en trop. *
-3
-
 Le calcul et le taux des intérêts moratoires et des intérêts rémunératoires sont
 régis par l’ordonnance du 18 octobre 2000 sur la perception des redevances et
 autres créances transmises à l’encaissement, sur les facilités de paiement, sur
 la remise, sur les éliminations de créances irrécouvrables ainsi que sur les intérêts que portent les créances à recouvrer (ordonnance sur la perception,
 OPER)1). *
+3
+
 4
 
 En cas de rigueur particulière, l’OIAS peut libérer des communes et corporations bourgeoises de leur obligation de contribuer pour une année. *
@@ -1081,9 +1137,9 @@ une description du soupçon et des indices qui le fondent;
 les résultats des enquêtes effectuées;
 RSB 661.733
 
-860.111
+21
 
-20
+860.111
 
 d
 
@@ -1101,10 +1157,10 @@ Il convient de veiller à ce que les inspecteurs sociaux et les inspectrices so 
 Art. 23c * Autorisation d’administrer des preuves
 1
 L’administration des preuves par les inspecteurs sociaux et inspectrices sociales est soumise à autorisation.
-2
-
 Les inspecteurs sociaux et les inspectrices sociales mandatés pour effectuer
 une enquête sont autorisés à administrer des preuves.
+2
+
 Art. 23d * Rapport
 1
 Les organismes responsables des services sociaux rendent compte à la fin
@@ -1127,14 +1183,14 @@ Les prestations institutionnelles convenues avec les fournisseurs dans le
 cadre d'un contrat ou d'un mandat de prestations sont rétribuées par le canton
 ou les communes sous forme de contributions.
 
-21
-
 860.111
 
-2
+22
 
 L'octroi de ces contributions est régi par les dispositions de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu) 1) et par l'ordonnance du 23
 mars 1994 sur les subventions cantonales (OCSu)2).
+2
+
 Art. 25a–25d *
 
 …
@@ -1143,19 +1199,19 @@ Art. 26
 Autorisations de dépenses
 1
 Les subventions cantonales de construction et d’investissement sont autorisées par le Conseil-exécutif. *
-2
-
 La DSSI est habilitée à autoriser des subventions cantonales de construction
 et d’investissement dans les limites des compétences en matière d’autorisation
 de dépenses qui lui sont déléguées en vertu de l’article 152 de l’ordonnance du
 3 décembre 2003 sur le pilotage des finances et des prestations (OFP) 3). *
+2
+
 3
 
 Les subventions cantonales d’exploitation sont autorisées par la DSSI. *
 
+Les contributions communales sont autorisées par l’organe communal compétent en matière d’autorisation de dépenses. *
 4
 
-Les contributions communales sont autorisées par l’organe communal compétent en matière d’autorisation de dépenses. *
 Art. 27
 Montant des contributions
 1
@@ -1164,10 +1220,10 @@ Les contributions allouées aux fournisseurs de prestations sont essentiellement
 
 En l'absence de coûts normatifs, le montant des contributions peut être fixé
 sur la base des coûts d'exploitation et de construction effectifs.
-3
-
 La DSSI est habilitée à limiter uniformément les coûts imputables pour la fixation du montant des contributions et à déterminer des coûts plafonds d'entente
 avec la Direction des finances. *
+3
+
 Art. 28
 Subsidiarité
 1
@@ -1188,9 +1244,9 @@ RSB 641.1
 RSB 641.111
 RSB 621.1
 
-860.111
+23
 
-22
+860.111
 
 b
 c
@@ -1236,26 +1292,26 @@ Les contributions cantonales allouées aux fournisseurs de prestations dans le
 domaine de l'aide sociale institutionnelle sont admises à la compensation des
 charges dans les limites des dispositions sur la rétribution des prestations de la
 présente ordonnance (art. 25ss).
-2
-
 Sont considérées comme dépenses admises à la compensation des charges
 pour d'autres mesures les dépenses consenties pour les organes de médiation
 au sens de l'article 21 LASoc 1) et pour des mesures particulières au sens de
 l'article 73 LASoc.
+2
+
 1)
 
 RSB 860.1
 
-23
-
 860.111
 
-3
+24
 
 Sont considérées comme dépenses admises à la compensation des charges
 découlant de la législation spéciale les dépenses engagées dans le cadre de la
 compétence cantonale en matière d'aide sociale au sens de l'article 46b, alinéa
 3 LASoc, à l'exception des éventuels remboursements de tiers, et les dépenses au sens de la législation sur l'exécution judiciaire. *
+3
+
 4
 
 …*
@@ -1308,9 +1364,9 @@ L’OIAS porte à la compensation des charges les dépenses engagées au sens
 des articles 32a et 32b ainsi que les rémunérations versées aux tiers mandatés
 pour effectuer des inspections sociales. *
 
-860.111
+25
 
-24
+860.111
 
 4.2 Charges des communes
 4.2.1 Aide matérielle *
@@ -1342,20 +1398,19 @@ Lorsqu'une commune est déchue du droit de remboursement au sens de la
 LAS pour n'avoir pas présenté un avis d'assistance ou un décompte ou pour ne
 l'avoir pas fait dans les délais fixés ou lorsqu'elle omet de faire valoir le remboursement au sens de l'article 47, alinéa 2 LASoc auprès de la commune ou
 corporation bourgeoise compétente, les prestations d'aide matérielle correspondantes sont exclues de la compensation des charges.
-5
-
 La DSSI peut édicter des directives sur l'admission à la compensation des
 charges de prestations d'aide matérielle octroyées au titre de remboursement
 de frais découlant de prestations de l'aide sociale institutionnelle (art. 32, al. 1,
 lit. d LASoc). *
+5
 
 1)
 
 RSB 860.1
 
-25
-
 860.111
+
+26
 
 4.2.2 Frais d'enterrement *
 Art. 33a * *
@@ -1380,12 +1435,12 @@ Art. 34c * Forfaits
 Les communes peuvent porter les frais de traitement et de perfectionnement
 du personnel employé par les services sociaux dans le domaine de l'aide sociale individuelle à la compensation des charges sous la forme de forfaits par
 cas.
-2
-
 Les communes peuvent porter à la compensation des charges les frais de
 traitement et de perfectionnement du personnel chargé de l’exécution de l’aide
 au recouvrement et des avances de contributions d’entretien sous la forme de
 forfaits par cas, dès lors que
+2
+
 a
 b
 
@@ -1395,21 +1450,21 @@ le personnel remplit les exigences selon l'article 3d dès le 1 er janvier 2018.
 
 Art. 34d * Forfait d'aide matérielle
 1
-Le forfait par cas d'aide matérielle s'élève à 2358 francs. *
+Le forfait par cas d'aide matérielle s'élève à 2386 francs. *
 2
 
 Est considérée comme cas d'aide matérielle l'unité d'assistance à laquelle est
 versée l'aide matérielle au cours de l'année civile.
 
+27
+
 860.111
-
-26
-
-3
 
 Sont considérés comme une unité d'assistance les personnes et groupes de
 personnes qui vivent dans le même ménage et qui se doivent mutuellement
 entretien et assistance:
+3
+
 a
 b
 c
@@ -1422,17 +1477,17 @@ les couples mariés ou vivant en partenariat enregistré avec enfants mineurs.
 4
 Les personnes en placement résidentiel sont considérées comme une unité
 d'assistance propre.
-5
-
 Est aussi considérée comme un cas au sens de l’alinéa 1 la situation dans laquelle des prestations résidentielles ou ambulatoires conformément à l’article
 2, alinéa 1 de la loi du 3 décembre 2020 sur les prestations particulières d’encouragement et de protection destinées aux enfants (LPEP) 1) sont attribuées
 sans qu’il n’existe encore d’unité d’assistance selon les alinéas 3 ou 4, lorsque
 la prestation donne lieu à un préfinancement de la part du service compétent
 de la DIJ et que les coûts ne sont pas intégralement pris en charge par les personnes tenues de participer à ceux-ci conformément aux articles 34 et 35
 LPEP. *
+5
+
 Art. 34e * Forfait de consultation préventive
 1
-Le forfait par cas de consultation préventive s'élève à 1179 francs. *
+Le forfait par cas de consultation préventive s'élève à 1193 francs. *
 2
 
 Est considérée comme cas de consultation préventive l'assistance à une personne nécessitant de l'aide ou à une unité d'assistance dans un cas au moins,
@@ -1456,25 +1511,25 @@ Le nombre maximal de forfaits de consultation préventive admis à la compensati
 
 RSB 213.319
 
-27
-
 860.111
+
+28
 
 Art. 34f * Forfait de recouvrement des contributions d'entretien
 1
-Le forfait par cas de recouvrement s'élève à 382 francs. *
+Le forfait par cas de recouvrement s'élève à 387 francs. *
 2
 
 Est considérée comme cas de recouvrement l'activité au sens de l'article 1 ou
 1a de la loi du 6 février 1980 sur l’aide au recouvrement et les avances de
 contributions d’entretien2) ou de l'article 37 LASoc.
-3
-
 Sont également considérés comme cas de recouvrement les dossiers de gestion des actes de défaut de biens qui requièrent au minimum trois heures de
 travail au cours de l'année civile.
+3
+
 Art. 34g * Forfait d'avance de contributions d'entretien
 1
-Le forfait par cas d'avance de contribution d'entretien s'élève à 496 francs. *
+Le forfait par cas d'avance de contribution d'entretien s'élève à 502 francs. *
 2
 
 Est considérée comme cas d'avance de contribution d'entretien l'avance faite
@@ -1510,9 +1565,9 @@ RSB 213.22
 
 …*
 
-860.111
+29
 
-28
+860.111
 
 4.2.5 Autres charges *
 Art. 41 *
@@ -1545,20 +1600,20 @@ de la législation spéciale pour toutes les communes affiliées. Si la commune
 siège ou l’organisme responsable du service social est déclaré seul compétent
 pour procéder au décompte de dépenses déterminées, les dépenses concernées sont exclusivement décomptées par la commune siège ou l’organisme
 responsable. *
-3
-
 Les communes offrant conjointement des prestations institutionnelles à
 l'échelle de leur région doivent indiquer dans leur demande d'admission à la
 compensation des charges un seul bureau désigné pour procéder au décompte. Cette tâche est généralement assurée par la commune-siège de l'organe responsable de l'institution. Si les communes sont affiliées à un service
 social conjoint, le décompte peut être confié à son organe responsable à condition que les compétences des différents organes soient clairement réglées. *
+3
+
 4
 
 Si les communes sont affiliées à un service social dont l'organe responsable
 est une association, elles assument la responsabilité solidaire pour les engagements de cette dernière envers la DSSI découlant du décompte de compensation des charges. *
 
-29
-
 860.111
+
+30
 
 Art. 43
 Comptabilité
@@ -1577,21 +1632,21 @@ de chaque année les données statistiques et les dépenses d'aide sociale de
 l'année civile précédente qui sont nécessaires pour procéder au décompte de
 compensation des charges et pour rédiger les rapports à remettre aux services
 fédéraux sur l'utilisation des subventions fédérales. *
+L'OIAS peut exiger que les communes lui soumettent le budget de leurs dépenses d'aide sociale ainsi qu'un relevé de leurs bouclements semestriels. *
 2
 
-L'OIAS peut exiger que les communes lui soumettent le budget de leurs dépenses d'aide sociale ainsi qu'un relevé de leurs bouclements semestriels. *
 2a
 
 Il peut exiger qu'elles lui soumettent les qualifications et les dépenses effectives de traitement du personnel des services sociaux. *
+Il peut exiger qu'elles lui remettent la liste des cas traités de consultation préventive, d'avance de contribution d'entretien et de recouvrement. *
 2b
 
-Il peut exiger qu'elles lui remettent la liste des cas traités de consultation préventive, d'avance de contribution d'entretien et de recouvrement. *
 3
 
 Il met gratuitement à la disposition des communes les questionnaires nécessaires. *
+Les dépenses d'aide sociale engagées par les communes qui ne communiquent pas leurs données statistiques en dépit de rappels peuvent être exclues de la compensation des charges.
 4
 
-Les dépenses d'aide sociale engagées par les communes qui ne communiquent pas leurs données statistiques en dépit de rappels peuvent être exclues de la compensation des charges.
 5
 
 Si la commune a délégué les tâches relevant de l'aide au recouvrement et de
@@ -1607,24 +1662,24 @@ Délais d'introduction
 Les communes doivent adapter leur organisation stratégique et opérationnelle
 (autorité sociale et service social) aux dispositions de la LASoc d'ici le 31 décembre 2004 au plus tard.
 
+31
+
 860.111
-
-30
-
-2
 
 Elles doivent introduire un système de controlling de l'aide sociale individuelle
 d'ici le 31 décembre 2004 au plus tard en se fondant sur les prescriptions de la
 SAP.
+2
+
 3
 
 Les prestations de l'aide sociale institutionnelle au sens des dispositions de la
 LASoc doivent être mises sur pied d'ici le 31 décembre 2005 au plus tard. *
-4
-
 La somme admise à la compensation des charges pour les prestations fournies en 2005 dans les structures d'accueil extrafamilial pour enfants et les
 centres de puériculture est limitée au montant autorisé pour 2004 majoré d'un
 taux de renchérissement de un pour cent et seules les dépenses supplémentaires ayant fait l'objet d'une autorisation d'admission peuvent y être imputées. *
+4
+
 Art. 46
 Compensation des charges
 1
@@ -1657,9 +1712,9 @@ Ne concerne que le texte allemand.
 
 Abrogée par O du 24.10.2001 sur l'aide sociale (OASoc); RSB 860.111
 
-31
-
 860.111
+
+32
 
 Art. 49
 Abrogation d'actes législatifs
@@ -1697,11 +1752,11 @@ Les services sociaux examinent le droit aux prestations des personnes qui
 touchaient une aide matérielle avant le 1 er janvier 2006 et redéfinissent les
 prestations dues sur la base des nouvelles dispositions jusqu'au 30 juin 2006
 au plus tard.
-2
-
 Les contributions des biens de bourgeoisie seront calculées la première fois
 selon le nouveau droit pour la période 2007 à 2010, sur la base des données
 de la période de calcul 2001 à 2004.
+2
+
 3
 
 En 2006, les contributions des biens de bourgeoisie seront encore facturées
@@ -1711,9 +1766,9 @@ conformément aux dispositions actuelles de l'article 22, sur la base des montan
 
 Abrogée par L du 19.6.2003 sur la Haute école spécialisée bernoise (LHESB); RSB 435.411
 
-860.111
+33
 
-32
+860.111
 
 T2 Disposition transitoire de la modification du 04.06.2008 *
 Art. T2-1 *
@@ -1749,9 +1804,9 @@ Art. T5-1 *
 Les services sociaux déterminent les prestations sur la base des nouvelles
 prescriptions d’ici le 30 juin 2016 au plus tard.
 
-33
-
 860.111
+
+34
 
 T6 Dispositions transitoires de la modification du 19.10.2016 *
 Art. T6-1 *
@@ -1776,15 +1831,23 @@ Art. T7-2 * Franchise sur les revenus
 Les services sociaux redéfinissent d’ici le 31 décembre 2020 au plus tard les
 prestations à verser selon les articles 8d et 8e.
 
+T8 Disposition transitoire de la modification du 07.12.2020 *
+Art. T8-1 *
+1
+Les services sociaux redéfinissent d’ici le 1 er avril 2023 au plus tard les prestations à verser selon les nouvelles dispositions de l’article 8, alinéas 4a et 4b
+aux personnes visées à l’article 46a, alinéa 1, lettre c LASoc qui, avant l’entrée
+en vigueur de la modification du 7 décembre 2022, percevaient déjà une aide
+matérielle en vertu de la LASoc.
+
 Berne, le 24 octobre 2001
 
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-860.111
+35
 
-34
+860.111
 
 Tableau des modifications par date de décision
 Décision
@@ -2005,7 +2068,7 @@ titre modifié
 05-110
 05-110
 
-35
+860.111
 Décision
 21.09.2005
 21.09.2005
@@ -2052,7 +2115,7 @@ Décision
 27.10.2010
 27.10.2010
 
-860.111
+36
 Entrée en vigueur
 01.01.2006
 01.01.2006
@@ -2240,7 +2303,7 @@ titre modifié
 10-100
 10-100
 
-860.111
+37
 Décision
 27.10.2010
 27.10.2010
@@ -2287,7 +2350,7 @@ Décision
 02.11.2011
 02.11.2011
 
-36
+860.111
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -2405,8 +2468,8 @@ introduit
 titre modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 introduit
@@ -2475,7 +2538,7 @@ introduit
 11-132
 11-132
 
-37
+860.111
 Décision
 02.11.2011
 02.11.2011
@@ -2522,7 +2585,7 @@ Décision
 19.09.2012
 19.09.2012
 
-860.111
+38
 Entrée en vigueur
 01.01.2012
 01.01.2012
@@ -2644,8 +2707,8 @@ modifié
 titre modifié
 modifié
 introduit
-modifié
 titre modifié
+modifié
 modifié
 modifié
 abrogé
@@ -2710,7 +2773,7 @@ modifié
 12-78
 12-78
 
-860.111
+39
 Décision
 19.09.2012
 19.09.2012
@@ -2757,7 +2820,7 @@ Décision
 23.10.2013
 23.10.2013
 
-38
+860.111
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -2945,7 +3008,7 @@ modifié
 13-92
 13-92
 
-39
+860.111
 Décision
 23.10.2013
 23.10.2013
@@ -2992,7 +3055,7 @@ Décision
 04.12.2013
 04.12.2013
 
-860.111
+40
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -3180,7 +3243,7 @@ modifié
 14-10
 14-10
 
-860.111
+41
 Décision
 04.12.2013
 04.12.2013
@@ -3227,7 +3290,7 @@ Décision
 16.09.2015
 16.09.2015
 
-40
+860.111
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3415,7 +3478,7 @@ modifié
 15-79
 15-79
 
-41
+860.111
 Décision
 16.09.2015
 16.09.2015
@@ -3462,7 +3525,7 @@ Décision
 19.10.2016
 19.10.2016
 
-860.111
+42
 Entrée en vigueur
 01.01.2016
 01.01.2016
@@ -3650,7 +3713,7 @@ modifié
 16-063
 16-063
 
-860.111
+43
 Décision
 19.10.2016
 19.10.2016
@@ -3697,7 +3760,7 @@ Décision
 19.10.2016
 19.10.2016
 
-42
+860.111
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -3885,7 +3948,7 @@ titre modifié
 16-063
 16-063
 
-43
+860.111
 Décision
 19.10.2016
 19.10.2016
@@ -3932,7 +3995,7 @@ Décision
 23.05.2018
 23.05.2018
 
-860.111
+44
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -4120,7 +4183,7 @@ introduit
 18-043
 18-043
 
-860.111
+45
 Décision
 20.06.2018
 20.06.2018
@@ -4167,7 +4230,7 @@ Décision
 03.02.2020
 03.02.2020
 
-44
+860.111
 Entrée en vigueur
 01.08.2018
 01.08.2018
@@ -4355,7 +4418,7 @@ modifié
 20-016
 20-016
 
-45
+860.111
 Décision
 20.05.2020
 20.05.2020
@@ -4402,7 +4465,7 @@ Décision
 16.12.2020
 16.12.2020
 
-860.111
+46
 Entrée en vigueur
 01.07.2020
 01.07.2020
@@ -4590,7 +4653,7 @@ modifié
 21-001
 21-001
 
-860.111
+47
 Décision
 16.12.2020
 16.12.2020
@@ -4637,7 +4700,7 @@ Décision
 24.03.2021
 24.03.2021
 
-46
+860.111
 Entrée en vigueur
 01.03.2021
 01.03.2021
@@ -4825,7 +4888,7 @@ modifié
 21-029
 21-029
 
-47
+860.111
 Décision
 24.03.2021
 24.03.2021
@@ -4872,7 +4935,7 @@ Décision
 24.11.2021
 24.11.2021
 
-860.111
+48
 Entrée en vigueur
 01.05.2021
 01.05.2021
@@ -5060,7 +5123,7 @@ abrogé
 21-122
 21-122
 
-860.111
+49
 Décision
 24.11.2021
 24.11.2021
@@ -5107,7 +5170,7 @@ Décision
 01.02.2022
 01.02.2022
 
-48
+860.111
 Entrée en vigueur
 01.01.2022
 01.01.2022
@@ -5295,15 +5358,63 @@ modifié
 22-009
 22-009
 
-49
+860.111
 Décision
 01.02.2022
 01.02.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+31.01.2023
+31.01.2023
+31.01.2023
+31.01.2023
+26.04.2023
+26.04.2023
+26.04.2023
+23.08.2023
 
-860.111
+50
 Entrée en vigueur
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -5313,16 +5424,88 @@ Référence ROB
 
 Art. 34f al. 1
 Art. 34g al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 3, a
+Art. 8 al. 3, b
+Art. 8 al. 3, c
+Art. 8 al. 3, d
+Art. 8 al. 3, d, 1
+Art. 8 al. 3, d, 2
+Art. 8 al. 3, d, 3
+Art. 8 al. 3, e
+Art. 8 al. 4
+Art. 8 al. 4a
+Art. 8 al. 4b
+Art. 8 al. 5
+Titre T8
+Art. T8-1
+Art. 34d al. 1
+Art. 34e al. 1
+Art. 34f al. 1
+Art. 34g al. 1
+Art. 8 al. 3, e
+Art. 8 al. 4
+Art. 8 al. 4c
+Art. 8h al. 3
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 
 22-009
 22-009
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+23-009
+23-009
+23-009
+23-009
+23-024
+23-024
+23-024
+23-049
+
+51
 
 860.111
-
-50
 
 Tableau des modifications par disposition
 Elément
@@ -5544,9 +5727,9 @@ titre modifié
 11-132
 14-107
 
-51
-
 860.111
+
+52
 
 Elément
 
@@ -5590,12 +5773,12 @@ Art. 8 al. 1
 Art. 8 al. 2
 Art. 8 al. 2
 Art. 8 al. 2
+Art. 8 al. 2
 Art. 8 al. 2, a
 Art. 8 al. 2, b
 Art. 8 al. 2, b
 Art. 8 al. 2, c
 Art. 8 al. 2, c
-Art. 8 al. 2, d
 
 02.11.2011
 29.10.2014
@@ -5635,12 +5818,12 @@ Art. 8 al. 2, d
 29.10.2014
 27.04.2016
 20.05.2020
+07.12.2022
 27.04.2016
 27.04.2016
 24.03.2021
 27.04.2016
 24.03.2021
-27.04.2016
 
 Entrée en vigueur
 01.01.2012
@@ -5681,12 +5864,12 @@ Entrée en vigueur
 01.01.2015
 01.05.2016
 01.07.2020
+01.01.2023
 01.05.2016
 01.05.2016
 01.05.2021
 01.05.2016
 01.05.2021
-01.05.2016
 
 Modification
 
@@ -5695,15 +5878,15 @@ Référence ROB
 modifié
 modifié
 modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 titre modifié
 modifié
 modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -5730,12 +5913,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
 introduit
 modifié
-introduit
 
 11-132
 14-107
@@ -5775,29 +5958,46 @@ introduit
 14-107
 16-036
 20-052
+22-113
 16-036
 16-036
 21-029
 16-036
 21-029
-16-036
+
+53
 
 860.111
-
-52
 
 Elément
 
 Décision
 
 Art. 8 al. 2, d
+Art. 8 al. 2, d
 Art. 8 al. 2, e
 Art. 8 al. 2, e
 Art. 8 al. 2, f
 Art. 8 al. 3
+Art. 8 al. 3
 Art. 8 al. 3, a
+Art. 8 al. 3, a
+Art. 8 al. 3, b
+Art. 8 al. 3, c
+Art. 8 al. 3, d
+Art. 8 al. 3, d, 1
+Art. 8 al. 3, d, 2
+Art. 8 al. 3, d, 3
+Art. 8 al. 3, e
+Art. 8 al. 3, e
 Art. 8 al. 4
 Art. 8 al. 4
+Art. 8 al. 4
+Art. 8 al. 4
+Art. 8 al. 4a
+Art. 8 al. 4b
+Art. 8 al. 4c
+Art. 8 al. 5
 Art. 8 al. 5
 Art. 8 al. 5
 Art. 8a
@@ -5817,34 +6017,34 @@ Art. 8a al. 2, b
 Art. 8a al. 2, b
 Art. 8a al. 2, b
 Art. 8a al. 2, c
-Art. 8a al. 3
-Art. 8a al. 3
-Art. 8a al. 4
-Art. 8a al. 4
-Art. 8b
-Art. 8b
-Art. 8b
-Art. 8b al. 1
-Art. 8b al. 1
-Art. 8b al. 2
-Art. 8b al. 2
-Art. 8b al. 3
-Art. 8c
-Art. 8d
-Art. 8d
-Art. 8d
-Art. 8d al. 1
 
-24.03.2021
 27.04.2016
 24.03.2021
 27.04.2016
-27.04.2016
 24.03.2021
+27.04.2016
+27.04.2016
+07.12.2022
+24.03.2021
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+26.04.2023
 20.05.2020
 24.03.2021
+07.12.2022
+26.04.2023
+07.12.2022
+07.12.2022
+26.04.2023
 20.05.2020
 24.03.2021
+07.12.2022
 21.09.2005
 27.04.2016
 17.01.2007
@@ -5862,35 +6062,35 @@ Art. 8d al. 1
 29.10.2014
 27.04.2016
 04.12.2013
-27.10.2010
-04.12.2013
-27.10.2010
-04.12.2013
-21.09.2005
-27.10.2010
-27.04.2016
-27.10.2010
-27.04.2016
-27.10.2010
-27.04.2016
-27.10.2010
-21.09.2005
-21.09.2005
-20.05.2020
-24.03.2021
-17.01.2007
 
 Entrée en vigueur
-01.05.2021
 01.05.2016
 01.05.2021
 01.05.2016
-01.05.2016
 01.05.2021
+01.05.2016
+01.05.2016
+01.01.2023
+01.05.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2020
 01.05.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2020
 01.05.2021
+01.01.2023
 01.01.2006
 01.05.2016
 01.04.2007
@@ -5908,83 +6108,83 @@ Entrée en vigueur
 01.01.2015
 01.05.2016
 01.01.2014
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2014
-01.01.2006
-01.01.2011
-01.05.2016
-01.01.2011
-01.05.2016
-01.01.2011
-01.05.2016
-01.01.2011
-01.01.2006
-01.01.2006
-01.07.2020
-01.05.2021
-01.04.2007
 
 Modification
 
 Référence ROB
 
-modifié
-introduit
-modifié
-introduit
 introduit
 modifié
 introduit
 modifié
 introduit
-modifié
-introduit
-titre modifié
-modifié
-modifié
-abrogé
 introduit
 modifié
 modifié
 modifié
-introduit
-modifié
-abrogé
-introduit
 modifié
 modifié
-abrogé
-abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
-abrogé
+modifié
+modifié
+modifié
 introduit
-abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
 introduit
 titre modifié
-titre modifié
 modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+introduit
 modifié
 modifié
 abrogé
 abrogé
-introduit
-introduit
-titre modifié
-titre modifié
-modifié
 
-21-029
 16-036
 21-029
 16-036
-16-036
 21-029
+16-036
+16-036
+22-113
+21-029
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+22-113
+23-024
 20-052
 21-029
+22-113
+23-024
+22-113
+22-113
+23-024
 20-052
 21-029
+22-113
 05-110
 16-036
 07-26
@@ -6002,32 +6202,32 @@ modifié
 14-107
 16-036
 14-10
-10-100
-14-10
-10-100
-14-10
-05-110
-10-100
-16-036
-10-100
-16-036
-10-100
-16-036
-10-100
-05-110
-05-110
-20-052
-21-029
-07-26
-
-53
 
 860.111
+
+54
 
 Elément
 
 Décision
 
+Art. 8a al. 3
+Art. 8a al. 3
+Art. 8a al. 4
+Art. 8a al. 4
+Art. 8b
+Art. 8b
+Art. 8b
+Art. 8b al. 1
+Art. 8b al. 1
+Art. 8b al. 2
+Art. 8b al. 2
+Art. 8b al. 3
+Art. 8c
+Art. 8d
+Art. 8d
+Art. 8d
+Art. 8d al. 1
 Art. 8d al. 1
 Art. 8d al. 1
 Art. 8d al. 2
@@ -6055,24 +6255,24 @@ Art. 8e al. 2
 Art. 8e al. 2, a
 Art. 8e al. 2, b
 Art. 8e al. 3
-Art. 8e al. 4
-Art. 8e1
-Art. 8f
-Art. 8f al. 1
-Art. 8g
-Art. 8h
-Art. 8h
-Art. 8h al. 1
-Art. 8h al. 1
-Art. 8h al. 1, a
-Art. 8h al. 1, a
-Art. 8h al. 1, b
-Art. 8h al. 1, b
-Art. 8h al. 1, b
-Art. 8h al. 2
-Art. 8h al. 2a
-Art. 8h al. 3
 
+27.10.2010
+04.12.2013
+27.10.2010
+04.12.2013
+21.09.2005
+27.10.2010
+27.04.2016
+27.10.2010
+27.04.2016
+27.10.2010
+27.04.2016
+27.10.2010
+21.09.2005
+21.09.2005
+20.05.2020
+24.03.2021
+17.01.2007
 20.05.2020
 24.03.2021
 27.10.2010
@@ -6100,25 +6300,25 @@ Art. 8h al. 3
 27.10.2010
 27.10.2010
 20.05.2020
-20.05.2020
-24.03.2021
-21.09.2005
-24.03.2021
-21.09.2005
-17.10.2007
-04.12.2013
-02.11.2011
-20.06.2018
-02.11.2011
-04.12.2013
-02.11.2011
-04.12.2013
-20.06.2018
-02.11.2011
-24.11.2021
-02.11.2011
 
 Entrée en vigueur
+01.01.2011
+01.01.2014
+01.01.2011
+01.01.2014
+01.01.2006
+01.01.2011
+01.05.2016
+01.01.2011
+01.05.2016
+01.01.2011
+01.05.2016
+01.01.2011
+01.01.2006
+01.01.2006
+01.07.2020
+01.05.2021
+01.04.2007
 01.07.2020
 01.05.2021
 01.01.2011
@@ -6146,28 +6346,28 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.07.2020
-01.07.2020
-01.05.2021
-01.01.2006
-01.05.2021
-01.01.2006
-01.01.2008
-01.01.2014
-01.01.2012
-01.08.2018
-01.01.2012
-01.01.2014
-01.01.2012
-01.01.2014
-01.08.2018
-01.01.2012
-01.01.2022
-01.01.2012
 
 Modification
 
 Référence ROB
 
+introduit
+abrogé
+introduit
+abrogé
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+introduit
+titre modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -6195,24 +6395,24 @@ abrogé
 introduit
 introduit
 abrogé
-abrogé
-introduit
-introduit
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
 
+10-100
+14-10
+10-100
+14-10
+05-110
+10-100
+16-036
+10-100
+16-036
+10-100
+16-036
+10-100
+05-110
+05-110
+20-052
+21-029
+07-26
 20-052
 21-029
 10-100
@@ -6240,32 +6440,33 @@ introduit
 10-100
 10-100
 20-052
-20-052
-21-029
-05-110
-21-029
-05-110
-07-106
-14-10
-11-132
-18-050
-11-132
-14-10
-11-132
-14-10
-18-050
-11-132
-21-122
-11-132
+
+55
 
 860.111
-
-54
 
 Elément
 
 Décision
 
+Art. 8e al. 4
+Art. 8e1
+Art. 8f
+Art. 8f al. 1
+Art. 8g
+Art. 8h
+Art. 8h
+Art. 8h al. 1
+Art. 8h al. 1
+Art. 8h al. 1, a
+Art. 8h al. 1, a
+Art. 8h al. 1, b
+Art. 8h al. 1, b
+Art. 8h al. 1, b
+Art. 8h al. 2
+Art. 8h al. 2a
+Art. 8h al. 3
+Art. 8h al. 3
 Art. 8h1
 Art. 8h2
 Art. 8i
@@ -6292,25 +6493,25 @@ Art. 10a
 Art. 10a
 Art. 10a al. 1
 Art. 10a al. 1, a
-Art. 10a al. 1, b
-Art. 10a al. 1, c
-Art. 10b
-Art. 10c
-Art. 10d
-Art. 11
-Art. 11
-Art. 11
-Art. 11
-Art. 11
-Art. 11 al. 1
-Art. 11a
-Art. 11a
-Art. 11b
-Art. 11b al. 1
-Art. 11b al. 1, a
-Art. 11b al. 1, b
-Art. 11b al. 2
 
+20.05.2020
+24.03.2021
+21.09.2005
+24.03.2021
+21.09.2005
+17.10.2007
+04.12.2013
+02.11.2011
+20.06.2018
+02.11.2011
+04.12.2013
+02.11.2011
+04.12.2013
+20.06.2018
+02.11.2011
+24.11.2021
+02.11.2011
+23.08.2023
 24.11.2021
 24.11.2021
 23.10.2013
@@ -6337,26 +6538,26 @@ Art. 11b al. 2
 24.11.2021
 24.11.2021
 24.11.2021
-24.11.2021
-24.11.2021
-24.11.2021
-24.11.2021
-24.11.2021
-17.09.2003
-20.10.2004
-20.10.2004
-04.06.2008
-14.10.2009
-24.03.2021
-20.10.2004
-02.11.2011
-02.11.2011
-24.03.2021
-24.03.2021
-24.03.2021
-24.03.2021
 
 Entrée en vigueur
+01.07.2020
+01.05.2021
+01.01.2006
+01.05.2021
+01.01.2006
+01.01.2008
+01.01.2014
+01.01.2012
+01.08.2018
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2014
+01.08.2018
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2014
@@ -6383,29 +6584,29 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2004
-01.01.2005
-01.01.2005
-01.07.2008
-01.01.2010
-01.05.2021
-01.01.2005
-01.01.2012
-01.01.2012
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 introduit
 introduit
 introduit
@@ -6432,25 +6633,25 @@ introduit
 titre modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-introduit
-modifié
-abrogé
-abrogé
-introduit
 
+20-052
+21-029
+05-110
+21-029
+05-110
+07-106
+14-10
+11-132
+18-050
+11-132
+14-10
+11-132
+14-10
+18-050
+11-132
+21-122
+11-132
+23-049
 21-122
 21-122
 13-92
@@ -6477,33 +6678,33 @@ introduit
 21-122
 21-122
 21-122
-21-122
-21-122
-21-122
-21-122
-21-122
-03-88
-04-82
-04-82
-08-68
-09-123
-21-029
-04-82
-11-132
-11-132
-21-029
-21-029
-21-029
-21-029
-
-55
 
 860.111
+
+56
 
 Elément
 
 Décision
 
+Art. 10a al. 1, b
+Art. 10a al. 1, c
+Art. 10b
+Art. 10c
+Art. 10d
+Art. 11
+Art. 11
+Art. 11
+Art. 11
+Art. 11
+Art. 11 al. 1
+Art. 11a
+Art. 11a
+Art. 11b
+Art. 11b al. 1
+Art. 11b al. 1, a
+Art. 11b al. 1, b
+Art. 11b al. 2
 Art. 11b al. 3
 Art. 11c
 Titre 2.1a
@@ -6530,25 +6731,25 @@ Art. 20
 Art. 20 al. 1
 Art. 20 al. 1
 Art. 20 al. 2
-Art. 21
-Art. 21 al. 1
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 22 al. 2
-Art. 23
-Art. 23 al. 1
-Art. 23 al. 1
-Art. 23 al. 2
-Art. 23 al. 3
-Art. 23 al. 3
-Art. 23 al. 4
-Art. 23 al. 4
-Titre 2.3
-Art. 23a
-Art. 23b
 
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+17.09.2003
+20.10.2004
+20.10.2004
+04.06.2008
+14.10.2009
+24.03.2021
+20.10.2004
+02.11.2011
+02.11.2011
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 24.03.2021
 02.11.2011
 24.11.2021
@@ -6575,26 +6776,26 @@ Art. 23b
 21.09.2005
 16.12.2020
 21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-16.12.2020
-21.09.2005
-21.09.2005
-16.12.2020
-21.09.2005
-21.09.2005
-16.12.2020
-21.09.2005
-16.12.2020
-02.11.2011
-02.11.2011
-02.11.2011
 
 Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2004
+01.01.2005
+01.01.2005
+01.07.2008
+01.01.2010
+01.05.2021
+01.01.2005
+01.01.2012
+01.01.2012
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 01.05.2021
 01.01.2012
 01.01.2022
@@ -6621,29 +6822,29 @@ Entrée en vigueur
 01.01.2006
 01.03.2021
 01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.03.2021
-01.01.2006
-01.01.2006
-01.03.2021
-01.01.2006
-01.01.2006
-01.03.2021
-01.01.2006
-01.03.2021
-01.01.2012
-01.01.2012
-01.01.2012
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+introduit
+modifié
+abrogé
+abrogé
+introduit
 introduit
 introduit
 introduit
@@ -6670,25 +6871,25 @@ titre modifié
 modifié
 modifié
 modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
 
+21-122
+21-122
+21-122
+21-122
+21-122
+03-88
+04-82
+04-82
+08-68
+09-123
+21-029
+04-82
+11-132
+11-132
+21-029
+21-029
+21-029
+21-029
 21-029
 11-132
 21-122
@@ -6715,33 +6916,33 @@ introduit
 05-110
 21-001
 05-110
-05-110
-05-110
-05-110
-05-110
-05-110
-05-110
-21-001
-05-110
-05-110
-21-001
-05-110
-05-110
-21-001
-05-110
-21-001
-11-132
-11-132
-11-132
+
+57
 
 860.111
-
-56
 
 Elément
 
 Décision
 
+Art. 21
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 22 al. 2
+Art. 23
+Art. 23 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 23 al. 3
+Art. 23 al. 4
+Art. 23 al. 4
+Titre 2.3
+Art. 23a
+Art. 23b
 Art. 23c
 Art. 23d
 Art. 23d al. 1
@@ -6768,25 +6969,25 @@ Art. 25a al. 1, d
 Art. 25a al. 1, d
 Art. 25a al. 1, d
 Art. 25a al. 1, d
-Art. 25a al. 1, d
-Art. 25a al. 1, d
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, e
-Art. 25a al. 1, f
-Art. 25a al. 1, f
-Art. 25a al. 1, f
-Art. 25a al. 1, f
-Art. 25a al. 1, f
-Art. 25a al. 1, f
-Art. 25a al. 1, f
 
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+16.12.2020
+02.11.2011
+02.11.2011
+02.11.2011
 02.11.2011
 02.11.2011
 19.10.2016
@@ -6813,26 +7014,26 @@ Art. 25a al. 1, f
 19.10.2016
 13.12.2017
 14.11.2018
-30.10.2019
-09.12.2020
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-19.10.2016
-13.12.2017
-14.11.2018
-30.10.2019
-09.12.2020
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-19.10.2016
-13.12.2017
-14.11.2018
 
 Entrée en vigueur
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.03.2021
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2017
@@ -6859,29 +7060,29 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2019
-01.01.2020
-01.01.2021
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -6890,24 +7091,6 @@ modifié
 abrogé
 introduit
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -6927,6 +7110,24 @@ modifié
 modifié
 modifié
 
+05-110
+05-110
+05-110
+05-110
+05-110
+05-110
+21-001
+05-110
+05-110
+21-001
+05-110
+05-110
+21-001
+05-110
+21-001
+11-132
+11-132
+11-132
 11-132
 11-132
 16-063
@@ -6953,35 +7154,35 @@ modifié
 16-065
 17-068
 18-080
-19-064
-20-135
-13-44
-14-10
-14-85
-15-79
-16-065
-17-068
-18-080
-19-064
-20-135
-13-44
-14-10
-14-85
-15-79
-16-065
-17-068
-18-080
-
-57
 
 860.111
+
+58
 
 Elément
 
 Décision
 
+Art. 25a al. 1, d
+Art. 25a al. 1, d
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
 Art. 25a al. 1, f
 Art. 25a al. 1, f
+Art. 25a al. 1, f
+Art. 25a al. 1, f
+Art. 25a al. 1, f
+Art. 25a al. 1, f
+Art. 25a al. 1, f
+Art. 25a al. 1, f
+Art. 25a al. 1, f
 Art. 25a al. 1, g
 Art. 25a al. 1, g
 Art. 25a al. 1, g
@@ -7006,24 +7207,6 @@ Art. 25a al. 1, i
 Art. 25a al. 1, i
 Art. 25a al. 1, i
 Art. 25a al. 1, i
-Art. 25a al. 1, i
-Art. 25a al. 1, i
-Art. 25a al. 1, i
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, k
-Art. 25a al. 1, l
-Art. 25a al. 1, l
-Art. 25a al. 1, l
-Art. 25a al. 1, l
-Art. 25a al. 1, l
-Art. 25a al. 1, l
 
 30.10.2019
 09.12.2020
@@ -7210,14 +7393,32 @@ modifié
 16-065
 17-068
 
-860.111
+59
 
-58
+860.111
 
 Elément
 
 Décision
 
+Art. 25a al. 1, i
+Art. 25a al. 1, i
+Art. 25a al. 1, i
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, k
+Art. 25a al. 1, l
+Art. 25a al. 1, l
+Art. 25a al. 1, l
+Art. 25a al. 1, l
+Art. 25a al. 1, l
+Art. 25a al. 1, l
 Art. 25a al. 1, l
 Art. 25a al. 1, l
 Art. 25a al. 1, l
@@ -7244,25 +7445,25 @@ Art. 25c al. 2, c
 Art. 25c al. 3
 Art. 25c al. 3
 Art. 25d
-Art. 25d
-Art. 25d al. 1
-Art. 25d al. 2
-Art. 25d al. 3
-Art. 25d al. 4
-Art. 25d al. 5
-Art. 25d al. 6
-Art. 26 al. 1
-Art. 26 al. 2
-Art. 26 al. 2
-Art. 26 al. 3
-Art. 26 al. 3
-Art. 26 al. 4
-Art. 27 al. 3
-Art. 28 al. 3
-Art. 29 al. 2
-Art. 30 al. 2
-Art. 31 al. 1
 
+14.11.2018
+30.10.2019
+09.12.2020
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+19.10.2016
+13.12.2017
+14.11.2018
+30.10.2019
+09.12.2020
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+19.10.2016
+13.12.2017
 14.11.2018
 30.10.2019
 09.12.2020
@@ -7289,26 +7490,26 @@ Art. 31 al. 1
 14.11.2018
 30.06.2021
 02.11.2011
-24.11.2021
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-21.09.2005
-21.09.2005
-16.12.2020
-21.09.2005
-16.12.2020
-21.09.2005
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
 
 Entrée en vigueur
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
@@ -7335,24 +7536,6 @@ Entrée en vigueur
 01.01.2019
 01.08.2021
 01.04.2012
-01.01.2022
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.01.2006
-01.01.2006
-01.03.2021
-01.01.2006
-01.03.2021
-01.01.2006
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
 
 Modification
 
@@ -7370,27 +7553,19 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
 modifié
 modifié
 modifié
 modifié
-introduit
 modifié
-introduit
-abrogé
 modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -7398,11 +7573,37 @@ modifié
 modifié
 introduit
 modifié
+introduit
+abrogé
+modifié
+introduit
+abrogé
 modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+introduit
 
+18-080
+19-064
+20-135
+13-44
+14-10
+14-85
+15-79
+16-065
+17-068
+18-080
+19-064
+20-135
+13-44
+14-10
+14-85
+15-79
+16-065
+17-068
 18-080
 19-064
 20-135
@@ -7429,33 +7630,33 @@ modifié
 18-080
 21-057
 11-132 | 12-9
-21-122
-17-071
-17-071
-17-071
-17-071
-17-071
-17-071
-05-110
-05-110
-21-001
-05-110
-21-001
-05-110
-21-001
-21-001
-21-001
-21-001
-21-001
-
-59
 
 860.111
+
+60
 
 Elément
 
 Décision
 
+Art. 25d
+Art. 25d al. 1
+Art. 25d al. 2
+Art. 25d al. 3
+Art. 25d al. 4
+Art. 25d al. 5
+Art. 25d al. 6
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 27 al. 3
+Art. 28 al. 3
+Art. 29 al. 2
+Art. 30 al. 2
+Art. 31 al. 1
 Titre 3a
 Titre 3a
 Art. 31a
@@ -7482,6 +7683,200 @@ Art. 31h al. 3
 Art. 31i
 Art. 31i
 Art. 31i al. 1
+
+24.11.2021
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+16.12.2020
+21.09.2005
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+29.10.2014
+30.06.2021
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+30.06.2021
+30.06.2021
+30.06.2021
+23.10.2013
+24.11.2021
+16.12.2020
+
+Entrée en vigueur
+01.01.2022
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.03.2021
+01.01.2006
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2015
+01.08.2021
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2014
+01.01.2022
+01.03.2021
+
+Modification
+
+Référence ROB
+
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+modifié
+modifié
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+
+21-122
+17-071
+17-071
+17-071
+17-071
+17-071
+17-071
+05-110
+05-110
+21-001
+05-110
+21-001
+05-110
+21-001
+21-001
+21-001
+21-001
+21-001
+13-91
+21-122
+13-91
+21-122
+13-91
+21-122
+13-91
+21-122
+13-91
+21-122
+13-91
+21-122
+14-107
+21-057
+13-91
+21-122
+13-91
+21-122
+13-91
+21-122
+21-057
+21-057
+21-057
+13-91
+21-122
+21-001
+
+61
+
+860.111
+
+Elément
+
+Décision
+
 Art. 31i al. 4
 Art. 31i al. 4
 Art. 32 al. 3
@@ -7500,200 +7895,6 @@ Art. 32b
 Art. 32b al. 1
 Art. 32b al. 2
 Art. 32b al. 3
-
-23.10.2013
-24.11.2021
-23.10.2013
-24.11.2021
-23.10.2013
-24.11.2021
-23.10.2013
-24.11.2021
-23.10.2013
-24.11.2021
-23.10.2013
-24.11.2021
-29.10.2014
-30.06.2021
-23.10.2013
-24.11.2021
-23.10.2013
-24.11.2021
-23.10.2013
-24.11.2021
-30.06.2021
-30.06.2021
-30.06.2021
-23.10.2013
-24.11.2021
-16.12.2020
-29.10.2014
-30.06.2021
-23.10.2013
-22.08.2018
-02.11.2011
-20.06.2018
-02.11.2011
-19.10.2016
-16.12.2020
-19.10.2016
-19.10.2016
-19.10.2016
-16.12.2020
-19.10.2016
-02.11.2011
-16.12.2020
-16.12.2020
-16.12.2020
-
-Entrée en vigueur
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2015
-01.08.2021
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.08.2021
-01.08.2021
-01.08.2021
-01.01.2014
-01.01.2022
-01.03.2021
-01.01.2015
-01.08.2021
-01.01.2014
-01.12.2018
-01.01.2012
-01.08.2018
-01.01.2012
-01.01.2017
-01.03.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.03.2021
-01.01.2017
-01.01.2012
-01.03.2021
-01.03.2021
-01.03.2021
-
-Modification
-
-Référence ROB
-
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-modifié
-modifié
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-introduit
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-
-13-91
-21-122
-13-91
-21-122
-13-91
-21-122
-13-91
-21-122
-13-91
-21-122
-13-91
-21-122
-14-107
-21-057
-13-91
-21-122
-13-91
-21-122
-13-91
-21-122
-21-057
-21-057
-21-057
-13-91
-21-122
-21-001
-14-107
-21-057
-13-92
-18-060
-11-132
-18-050
-11-132
-16-063
-21-001
-16-063
-16-063
-16-063
-21-001
-16-063
-11-132
-21-001
-21-001
-21-001
-
-860.111
-
-60
-
-Elément
-
-Décision
-
 Art. 32c
 Art. 32c al. 1
 Titre 4.2.1
@@ -7720,25 +7921,25 @@ Titre 4.2.4
 Titre 4.2.4
 Art. 34
 Art. 34 al. 1
-Art. 34 al. 1
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2
-Art. 34 al. 2, a
-Art. 34 al. 2, a
-Art. 34 al. 2, a
-Art. 34 al. 2, a
-Art. 34 al. 2, b
-Art. 34 al. 2, b
 
+29.10.2014
+30.06.2021
+23.10.2013
+22.08.2018
+02.11.2011
+20.06.2018
+02.11.2011
+19.10.2016
+16.12.2020
+19.10.2016
+19.10.2016
+19.10.2016
+16.12.2020
+19.10.2016
+02.11.2011
+16.12.2020
+16.12.2020
+16.12.2020
 02.11.2011
 16.12.2020
 19.10.2016
@@ -7765,26 +7966,26 @@ Art. 34 al. 2, b
 24.11.2021
 19.10.2016
 19.09.2012
-04.12.2013
-21.09.2005
-15.01.2007
-09.01.2008
-04.03.2009
-18.01.2010
-27.04.2010
-01.03.2011
-02.11.2011
-27.03.2012
-02.04.2013
-04.12.2013
-02.04.2013
-06.03.2014
-04.05.2015
-25.01.2016
-02.04.2013
-06.03.2014
 
 Entrée en vigueur
+01.01.2015
+01.08.2021
+01.01.2014
+01.12.2018
+01.01.2012
+01.08.2018
+01.01.2012
+01.01.2017
+01.03.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.03.2021
+01.01.2017
+01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2012
 01.03.2021
 01.01.2017
@@ -7811,29 +8012,29 @@ Entrée en vigueur
 01.01.2022
 01.01.2017
 01.01.2013
-01.01.2015
-01.01.2006
-01.01.2007
-01.01.2008
-01.01.2009
-01.01.2010
-01.01.2010
-01.01.2011
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2015
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
 introduit
 modifié
 introduit
@@ -7859,26 +8060,26 @@ titre modifié
 introduit
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
 modifié
 
+14-107
+21-057
+13-92
+18-060
+11-132
+18-050
+11-132
+16-063
+21-001
+16-063
+16-063
+16-063
+21-001
+16-063
+11-132
+21-001
+21-001
+21-001
 11-132
 21-001
 16-063
@@ -7905,33 +8106,33 @@ modifié
 21-122
 16-063
 12-78
-14-10
-05-110
-07-25
-08-16
-09-31
-10-18
-10-37
-11-26
-11-132
-12-31
-13-35
-14-10
-13-35
-14-34
-15-40
-16-009
-13-35
-14-34
-
-61
 
 860.111
+
+62
 
 Elément
 
 Décision
 
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2, a
+Art. 34 al. 2, a
+Art. 34 al. 2, a
+Art. 34 al. 2, a
+Art. 34 al. 2, b
+Art. 34 al. 2, b
 Art. 34 al. 2, b
 Art. 34 al. 2, b
 Art. 34 al. 3
@@ -7958,25 +8159,25 @@ Art. 34b
 Art. 34c
 Art. 34d
 Art. 34d al. 1
-Art. 34d al. 1
-Art. 34d al. 1
-Art. 34d al. 1
-Art. 34d al. 1
-Art. 34d al. 5
-Art. 34e
-Art. 34e al. 1
-Art. 34e al. 1
-Art. 34e al. 1
-Art. 34e al. 1
-Art. 34e al. 1
-Art. 34f
-Art. 34f al. 1
-Art. 34f al. 1
-Art. 34f al. 1
-Art. 34f al. 1
-Art. 34f al. 1
-Art. 34g
 
+04.12.2013
+21.09.2005
+15.01.2007
+09.01.2008
+04.03.2009
+18.01.2010
+27.04.2010
+01.03.2011
+02.11.2011
+27.03.2012
+02.04.2013
+04.12.2013
+02.04.2013
+06.03.2014
+04.05.2015
+25.01.2016
+02.04.2013
+06.03.2014
 04.05.2015
 25.01.2016
 21.09.2005
@@ -8003,26 +8204,26 @@ Art. 34g
 19.10.2016
 19.10.2016
 09.02.2018
-08.02.2019
-03.02.2020
-29.01.2021
-01.02.2022
-30.06.2021
-19.10.2016
-09.02.2018
-08.02.2019
-03.02.2020
-29.01.2021
-01.02.2022
-19.10.2016
-09.02.2018
-08.02.2019
-03.02.2020
-29.01.2021
-01.02.2022
-19.10.2016
 
 Entrée en vigueur
+01.01.2015
+01.01.2006
+01.01.2007
+01.01.2008
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2015
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
 01.01.2015
 01.01.2016
 01.01.2006
@@ -8049,24 +8250,6 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2022
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2017
 
 Modification
 
@@ -8085,6 +8268,24 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 abrogé
 modifié
 introduit
@@ -8098,25 +8299,25 @@ abrogé
 introduit
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 
+14-10
+05-110
+07-25
+08-16
+09-31
+10-18
+10-37
+11-26
+11-132
+12-31
+13-35
+14-10
+13-35
+14-34
+15-40
+16-009
+13-35
+14-34
 15-40
 16-009
 05-110
@@ -8143,33 +8344,37 @@ introduit
 16-063
 16-063
 18-016
-19-006
-20-016
-21-013
-22-009
-21-061
-16-063
-18-016
-19-006
-20-016
-21-013
-22-009
-16-063
-18-016
-19-006
-20-016
-21-013
-22-009
-16-063
+
+63
 
 860.111
-
-62
 
 Elément
 
 Décision
 
+Art. 34d al. 1
+Art. 34d al. 1
+Art. 34d al. 1
+Art. 34d al. 1
+Art. 34d al. 1
+Art. 34d al. 5
+Art. 34e
+Art. 34e al. 1
+Art. 34e al. 1
+Art. 34e al. 1
+Art. 34e al. 1
+Art. 34e al. 1
+Art. 34e al. 1
+Art. 34f
+Art. 34f al. 1
+Art. 34f al. 1
+Art. 34f al. 1
+Art. 34f al. 1
+Art. 34f al. 1
+Art. 34f al. 1
+Art. 34g
+Art. 34g al. 1
 Art. 34g al. 1
 Art. 34g al. 1
 Art. 34g al. 1
@@ -8192,6 +8397,200 @@ Art. 37
 Art. 37
 Art. 38
 Art. 38 al. 1
+
+08.02.2019
+03.02.2020
+29.01.2021
+01.02.2022
+31.01.2023
+30.06.2021
+19.10.2016
+09.02.2018
+08.02.2019
+03.02.2020
+29.01.2021
+01.02.2022
+31.01.2023
+19.10.2016
+09.02.2018
+08.02.2019
+03.02.2020
+29.01.2021
+01.02.2022
+31.01.2023
+19.10.2016
+09.02.2018
+08.02.2019
+03.02.2020
+29.01.2021
+01.02.2022
+31.01.2023
+27.10.2010
+02.11.2011
+02.11.2011
+04.12.2013
+19.10.2016
+16.12.2020
+02.11.2011
+19.10.2016
+23.10.2013
+23.10.2013
+19.10.2016
+16.12.2020
+02.11.2011
+02.11.2011
+19.10.2016
+19.10.2016
+20.10.2004
+
+Entrée en vigueur
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2017
+01.03.2021
+01.01.2013
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2017
+01.03.2021
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2017
+01.01.2005
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+abrogé
+abrogé
+modifié
+
+19-006
+20-016
+21-013
+22-009
+23-009
+21-061
+16-063
+18-016
+19-006
+20-016
+21-013
+22-009
+23-009
+16-063
+18-016
+19-006
+20-016
+21-013
+22-009
+23-009
+16-063
+18-016
+19-006
+20-016
+21-013
+22-009
+23-009
+10-100
+11-132
+11-132
+14-10
+16-063
+21-001
+11-132
+16-063
+13-92
+13-92
+16-063
+21-001
+11-132
+11-132
+16-063
+16-063
+04-82
+
+860.111
+
+64
+
+Elément
+
+Décision
+
 Art. 38 al. 1
 Art. 38 al. 1
 Art. 38 al. 1
@@ -8214,200 +8613,6 @@ Art. 38a al. 1, b
 Art. 38a al. 1, c
 Art. 38a al. 1, c
 Art. 38a al. 1, d
-
-09.02.2018
-08.02.2019
-03.02.2020
-29.01.2021
-01.02.2022
-27.10.2010
-02.11.2011
-02.11.2011
-04.12.2013
-19.10.2016
-16.12.2020
-02.11.2011
-19.10.2016
-23.10.2013
-23.10.2013
-19.10.2016
-16.12.2020
-02.11.2011
-02.11.2011
-19.10.2016
-19.10.2016
-20.10.2004
-02.11.2011
-19.09.2012
-04.12.2013
-20.10.2004
-02.11.2011
-04.12.2013
-20.10.2004
-19.09.2012
-04.12.2013
-20.10.2004
-02.11.2011
-04.12.2013
-04.03.2009
-02.11.2011
-02.11.2011
-19.10.2016
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-21.10.2015
-21.10.2015
-
-Entrée en vigueur
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2017
-01.03.2021
-01.01.2013
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2017
-01.03.2021
-01.01.2013
-01.01.2013
-01.01.2017
-01.01.2017
-01.01.2005
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2005
-01.01.2013
-01.01.2014
-01.01.2005
-01.01.2013
-01.01.2015
-01.01.2005
-01.01.2013
-01.01.2015
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-introduit
-modifié
-modifié
-titre modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-
-18-016
-19-006
-20-016
-21-013
-22-009
-10-100
-11-132
-11-132
-14-10
-16-063
-21-001
-11-132
-16-063
-13-92
-13-92
-16-063
-21-001
-11-132
-11-132
-16-063
-16-063
-04-82
-11-132
-12-78
-14-10
-04-82
-11-132
-14-10
-04-82
-12-78
-14-10
-04-82
-11-132
-14-10
-09-31
-11-132
-11-132
-16-063
-14-10
-14-10
-14-10
-14-10
-15-83
-15-83
-
-63
-
-860.111
-
-Elément
-
-Décision
-
 Art. 38a al. 2
 Art. 38a al. 3
 Art. 39
@@ -8430,29 +8635,29 @@ Art. 41a
 Art. 41a
 Art. 41a
 Art. 41a al. 1
-Art. 41a al. 1
-Art. 41a al. 1
-Titre 4.2.6
-Titre 4.2.6
-Art. 41b
-Art. 41b
-Art. 41b
-Art. 41b
-Art. 41b al. 1, c
-Art. 41b al. 1, d
-Art. 41b al. 2, c
-Art. 41b al. 2, d
-Art. 41c
-Art. 41c
-Art. 41c
-Art. 42
-Art. 42
-Art. 42 al. 1
-Art. 42 al. 1
-Art. 42 al. 2
-Art. 42 al. 2
-Art. 42 al. 2
 
+02.11.2011
+19.09.2012
+04.12.2013
+20.10.2004
+02.11.2011
+04.12.2013
+20.10.2004
+19.09.2012
+04.12.2013
+20.10.2004
+02.11.2011
+04.12.2013
+04.03.2009
+02.11.2011
+02.11.2011
+19.10.2016
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+21.10.2015
+21.10.2015
 19.09.2012
 04.12.2013
 20.10.2004
@@ -8475,30 +8680,30 @@ Art. 42 al. 2
 19.10.2016
 24.11.2021
 19.09.2012
-23.10.2013
-22.08.2018
-19.10.2016
-20.06.2018
-02.11.2011
-30.10.2013
-19.10.2016
-20.06.2018
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-19.10.2016
-20.06.2018
-20.10.2004
-16.12.2020
-20.10.2004
-16.12.2020
-20.10.2004
-27.10.2010
-16.12.2020
 
 Entrée en vigueur
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2005
+01.01.2013
+01.01.2014
+01.01.2005
+01.01.2013
+01.01.2015
+01.01.2005
+01.01.2013
+01.01.2015
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
 01.01.2013
 01.01.2015
 01.01.2005
@@ -8521,33 +8726,33 @@ Entrée en vigueur
 01.01.2017
 01.01.2022
 01.01.2013
-01.01.2014
-01.12.2018
-01.01.2017
-01.08.2018
-01.01.2012
-01.01.2014
-01.01.2017
-01.08.2018
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2017
-01.08.2018
-01.01.2005
-01.03.2021
-01.01.2005
-01.03.2021
-01.01.2005
-01.01.2011
-01.03.2021
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+abrogé
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
 abrogé
 modifié
 abrogé
@@ -8569,30 +8774,30 @@ modifié
 introduit
 titre modifié
 titre modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-introduit
-titre modifié
-titre modifié
-abrogé
-modifié
-introduit
-modifié
-introduit
-introduit
-titre modifié
-abrogé
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 
+11-132
+12-78
+14-10
+04-82
+11-132
+14-10
+04-82
+12-78
+14-10
+04-82
+11-132
+14-10
+09-31
+11-132
+11-132
+16-063
+14-10
+14-10
+14-10
+14-10
+15-83
+15-83
 12-78
 14-10
 04-82
@@ -8615,37 +8820,37 @@ modifié
 16-063
 21-122
 12-78
-13-92
-18-060
-16-063
-18-050
-11-132
-13-92
-16-063
-18-050
-13-92
-13-92
-13-92
-13-92
-13-92
-16-063
-18-050
-04-82
-21-001
-04-82
-21-001
-04-82
-10-100
-21-001
+
+65
 
 860.111
-
-64
 
 Elément
 
 Décision
 
+Art. 41a al. 1
+Art. 41a al. 1
+Titre 4.2.6
+Titre 4.2.6
+Art. 41b
+Art. 41b
+Art. 41b
+Art. 41b
+Art. 41b al. 1, c
+Art. 41b al. 1, d
+Art. 41b al. 2, c
+Art. 41b al. 2, d
+Art. 41c
+Art. 41c
+Art. 41c
+Art. 42
+Art. 42
+Art. 42 al. 1
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 42 al. 2
+Art. 42 al. 2
 Art. 42 al. 3
 Art. 42 al. 4
 Art. 42 al. 4
@@ -8668,12 +8873,208 @@ Art. T3-1
 Titre T4
 Art. T4-1
 Titre T5
+
+23.10.2013
+22.08.2018
+19.10.2016
+20.06.2018
+02.11.2011
+30.10.2013
+19.10.2016
+20.06.2018
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+19.10.2016
+20.06.2018
+20.10.2004
+16.12.2020
+20.10.2004
+16.12.2020
+20.10.2004
+27.10.2010
+16.12.2020
+20.10.2004
+20.10.2004
+16.12.2020
+16.12.2020
+19.10.2016
+16.12.2020
+16.12.2020
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+20.10.2004
+20.10.2004
+21.09.2005
+21.09.2005
+04.06.2008
+04.06.2008
+02.11.2011
+02.11.2011
+23.10.2013
+23.10.2013
+27.04.2016
+
+Entrée en vigueur
+01.01.2014
+01.12.2018
+01.01.2017
+01.08.2018
+01.01.2012
+01.01.2014
+01.01.2017
+01.08.2018
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+01.08.2018
+01.01.2005
+01.03.2021
+01.01.2005
+01.03.2021
+01.01.2005
+01.01.2011
+01.03.2021
+01.01.2005
+01.01.2005
+01.03.2021
+01.03.2021
+01.01.2017
+01.03.2021
+01.03.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2005
+01.01.2005
+01.01.2006
+01.01.2006
+01.07.2008
+01.07.2008
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2014
+01.05.2016
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+abrogé
+introduit
+titre modifié
+titre modifié
+abrogé
+modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+abrogé
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+13-92
+18-060
+16-063
+18-050
+11-132
+13-92
+16-063
+18-050
+13-92
+13-92
+13-92
+13-92
+13-92
+16-063
+18-050
+04-82
+21-001
+04-82
+21-001
+04-82
+10-100
+21-001
+04-82
+04-82
+21-001
+21-001
+16-063
+21-001
+21-001
+16-063
+16-063
+16-063
+16-063
+04-82
+04-82
+05-110
+05-110
+08-68
+08-68
+11-132
+11-132
+13-91
+13-91
+16-036
+
+860.111
+
+66
+
+Elément
+
+Décision
+
 Art. T5-1
 Titre T6
 Art. T6-1
 Titre T7
 Art. T7-1
 Art. T7-2
+Titre T8
+Art. T8-1
 Annexe 1
 Annexe 1
 Annexe 2
@@ -8690,35 +9091,17 @@ Annexe 4
 Annexe 5
 Annexe 5
 Annexe 5
+Annexe 6
+Annexe 6
 
-20.10.2004
-20.10.2004
-16.12.2020
-16.12.2020
-19.10.2016
-16.12.2020
-16.12.2020
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-20.10.2004
-20.10.2004
-21.09.2005
-21.09.2005
-04.06.2008
-04.06.2008
-02.11.2011
-02.11.2011
-23.10.2013
-23.10.2013
-27.04.2016
 27.04.2016
 19.10.2016
 19.10.2016
 20.05.2020
 20.05.2020
 20.05.2020
+07.12.2022
+07.12.2022
 02.11.2011
 13.12.2017
 02.11.2011
@@ -8735,36 +9118,18 @@ Annexe 5
 23.10.2013
 09.11.2016
 24.11.2021
+23.10.2013
+20.06.2018
 
 Entrée en vigueur
-01.01.2005
-01.01.2005
-01.03.2021
-01.03.2021
-01.01.2017
-01.03.2021
-01.03.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2005
-01.01.2005
-01.01.2006
-01.01.2006
-01.07.2008
-01.07.2008
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.05.2016
 01.05.2016
 01.01.2017
 01.01.2017
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2023
+01.01.2023
 01.01.2012
 01.04.2018
 01.01.2012
@@ -8781,6 +9146,8 @@ Entrée en vigueur
 01.01.2014
 01.01.2017
 01.01.2022
+01.01.2014
+01.08.2018
 
 Modification
 
@@ -8788,26 +9155,6 @@ Référence ROB
 
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -8828,37 +9175,19 @@ introduit
 Contenu modifié
 abrogé
 introduit
+Contenu modifié
+abrogé
 Contenu modifié
 abrogé
 
-04-82
-04-82
-21-001
-21-001
-16-063
-21-001
-21-001
-16-063
-16-063
-16-063
-16-063
-04-82
-04-82
-05-110
-05-110
-08-68
-08-68
-11-132
-11-132
-13-91
-13-91
-16-036
 16-036
 16-063
 16-063
 20-052
 20-052
 20-052
+22-113
+22-113
 11-132
 17-071
 11-132
@@ -8875,31 +9204,5 @@ abrogé
 13-91
 16-077
 21-122
-
-65
-
-860.111
-
-Elément
-
-Décision
-
-Annexe 6
-Annexe 6
-
-23.10.2013
-20.06.2018
-
-Entrée en vigueur
-01.01.2014
-01.08.2018
-
-Modification
-
-Référence ROB
-
-Contenu modifié
-abrogé
-
 13-92
 18-050
