@@ -1,1335 +1,262 @@
 ---
 jurisdiction: "FR"
 number: "122.72.21"
-title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
+title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/221574/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
 
 122.72.21
-Beschluss über die Einreihung der Funktionen des
+Verordnung über die Einreihung der Funktionen des
 Staatspersonals
-vom 19.11.1990 (Fassung in Kraft getreten am 01.09.2022)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987 über
-die Besoldungen des Staatspersonals (GBStP);
-gestützt auf die sektoriellen Beschlüsse über die Einreihung der Funktionen;
+gestützt auf das Reglement vom 17. Dezember 2002 über das Staatspersonal
+(StPR);
+gestützt auf das Reglement vom 11. Juni 1991 über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals (BEFR);
 in Erwägung:
-In Übereinstimmung mit Artikel 13 Abs. 3 GBStP wird die geltende Einreihung der Funktionen veröffentlicht.
+In Anbetracht der zahlreichen Änderungen, die seit dem Inkrafttreten des Beschlusses vom 19. November 1990 über die Einreihung der Funktionen des
+Staatspersonals am 1. Januar 1991 im Anhang vorgenommen wurden, ist eine
+vollständige Überarbeitung des Anhangs dieses Beschlusses, der künftig die
+Form einer Verordnung hat, erforderlich.
+Die geltende Einreihung der Funktionen muss daher publiziert werden.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
 Geltungsbereich
 1
-Dieser Beschluss legt die Einreihung der Funktionen in die Gehaltsskala gemäss Artikel 4 GBStP fest.
+Diese Verordnung legt die Einreihung der Funktionen des Staatspersonals in
+die allgemeine Gehaltsskala fest.
 2
-Die Einreihung der Funktionen in die Skala der Besoldungen ausser Klasse
-wird in einem besonderen Beschluss geregelt.
+Die Einreihung der Funktionen in die Sondergehaltsskala wird in einer besonderen Verordnung geregelt.
 Art. 2
 Einreihungsverzeichnis
 1
-Die Funktionen des Staatspersonals werden nach dem Verzeichnis im Anhang 1 eingereiht.
+Die Funktionen des Staatspersonals werden nach dem Verzeichnis im Anhang 2 eingereiht.
 Art. 3
-Referenzfunktion
+Referenzfunktionen
 1
 Die im Einreihungsverzeichnis aufgeführten Funktionen sind Referenzfunktionen.
-Art. 4
-Zuweisung der Anfangsklassen und der Selektionsklassen
-1
-Die den Referenzfunktionen im Einreihungsverzeichnis zugewiesenen Klassen sind Funktionsklassen (Art. 14 Bst. b GBStP).
 
 1
+
+Personnel de l'Etat, classification des fonctions – O
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-
-Die den Referenzfunktionen zugewiesenen Anfangsklassen (Art. 14 Bst. a
-GBStP) sind unmittelbar unter den im Einreihungsverzeichnis festgesetzten
-Funktionsklassen angesetzt.
-2bis
-Für die nach dem 1. März 1994 angestellten Mitarbeiter werden die den
-Referenzfunktionen zugewiesenen Anfangsklassen (Art. 14 Bst. a GBStP)
-zwei Klassen unter den im Einreihungsverzeichnis festgesetzten Funktionsklassen angesetzt.
-3
-Die den Referenzfunktionen zugewiesenen Selektionsklassen (Art. 14 Bst. c
-GBStP) sind unmittelbar über den im Einreihungsverzeichnis festgesetzten
-Funktionsklassen angesetzt. Der Staatsrat kann jedoch gewisse Funktionen
-Selektionsklassen zuweisen, die nicht an die Funktionsklassen angrenzen.
-Die Aufstellung dieser Funktionen ist Gegenstand eines besonderen Beschlusses.
-2
-
+Art. 4
+Zuweisung der Funktionsklassen
+1
+Die den Referenzfunktionen im Einreihungsverzeichnis zugewiesenen Klassen sind Funktionsklassen.
 Art. 5
 Einreihung innerhalb der Bandbreiten
 1
 Werden einer Referenzfunktion mehrere Funktionsklassen zugewiesen, so
 wird die Einreihung innerhalb der Bandbreite vom Staatsrat vorgenommen.
 2
-Diese Einreihung wird in Richtlinien festgehalten, die vom Staatsrat genehmigt und den Anstellungsbehörden sowie dem Amt für Personal und Organisation zugestellt werden.
+Diese Einreihung wird in Richtlinien festgehalten, die vom Staatsrat genehmigt und den Anstellungsbehörden und dem Amt für Personal und Organisation zugestellt werden.
 Art. 6
 Zuordnung der Arbeitsstellen
 1
 Jede Arbeitsstelle wird einer Referenzfunktion und einer Funktionsklasse in
 Übereinstimmung mit dem Einreihungsverzeichnis und den vom Staatsrat genehmigten Richtlinien nach Artikel 5 Abs. 2 zugeordnet.
 Art. 7
-Mitteilung
-1
-Nach Inkrafttreten dieses Beschlusses erhält der Mitarbeiter eine Mitteilung
-über seine Referenzfunktion.
-Art. 8
 Änderung der Einreihung
 1
 Für Änderungen der Einreihung gemäss Einreihungsverzeichnis und den
-vom Staatsrat genehmigten Richtlinien ist das Verfahren anwendbar, das im
-Reglement vom 11. Juni 1991 über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals vorgesehen ist.
-Art. 9
-Aufhebung bisherigen Rechts
-1
-Die sektoriellen und individuellen Beschlüsse über die Einreihung der
-Funktionen werden aufgehoben.
+vom Staatsrat genehmigten Richtlinien ist das Verfahren gemäss BEFR anwendbar.
+A1
+A1-1
 
+ANHANG 1 – Einreihung der Funktionen: Erläuterungen
+INHALTSVERZEICHNIS
+
+Art. A1-1
+1
+Gliederung des Funktionsverzeichnisses in Anhang 2:
+1 00 VERWALTUNG
+1 10 Allgemeine Verwaltung
+1 20 Übersetzung
+1 30 Buchhaltung – Kasse – Finanzkontrolle
+1 40 Einschätzung – Kontrolle – Revision
+1 50 Staatsarchiv – Bibliotheken - Mediatheken
+1 55 Regionale Arbeitsvermittlungszentren (RAV)
+1 60 Kantonale Sozialversicherungsanstalt (KSVA)
+2 00 SICHERHEIT – JUSTIZ
+2 10 Justiz
 2
+
+Personnel de l'Etat, classification des fonctions – O
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-
-Art. 10
-Inkrafttreten und Veröffentlichung
-1
-Dieser Beschluss tritt am 1. Januar 1991 in Kraft.
-2
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
-aufzunehmen und im Sonderdruck herauszugeben.
-
-ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
-Anhang 1:
-
-Einreihung der Funktionen des Personals des Staates Freiburg
-(Art. 2)
+2 20 Gendarmerie
+2 30 Kriminalpolizei
+2 35 Abteilungen (Kommando, Logistik & Informatik, HR & Ausbildung)
+2 40 Freiburger Strafanstalt (FRSA)
+2 50 Zivile und militärische Sicherheit (ZMS)
+3 00 UNTERRICHTSWESEN
+3 10 Primarschulen
+3 20 Orientierungsschulen (OS)
+3 30 Schulen für berufliche Grundbildung
+3 35 Höhere Fachschulen (HF)
+3 40 Fachhochschulen (HSW-FR, HSA-FR, HTA-FR, HfG-FR)
+3 45 Pädagogische Hochschule Freiburg (HEP-PH FR)
+3 50 Mittelschulen
+3 60 Berater/innen – Schulinspektorat
+3 70 Konservatorium Freiburg (KF)
+3 80 Universität (Uni)
+4 00 HANDWERK UND BETRIEB
+4 10 Handwerk
+4 15 Lagerpersonal
+4 20 Hauswirtschaftspersonal
+4 25 Gebäudeunterhalt
+4 30 Strassenunterhalt
+4 40 Aufsicht
+4 45 Forstwesen
+4 50 Küchenpersonal
+5 00 TECHNISCH–WISSENSCHAFTLICHER BEREICH
+5 10 Allgemeiner technisch–wissenschaftlicher Bereich
+5 15 Amt für Strassenverkehr und Schifffahrt (ASS)
+5 20 Museum – Denkmalpflege
+5 25 Archäologie (AAFR)
+5 30 Forstwesen
 
 3
 
+Personnel de l'Etat, classification des fonctions – O
+
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-19.11.1990
-11.06.1991
-29.10.1991
-16.11.1992
-03.05.1993
-16.07.1993
-15.03.1994
-14.07.1995
-21.01.1997
-09.06.1998
-09.12.1998
-29.06.1999
-07.02.2000
-20.03.2000
-03.10.2000
-24.04.2001
-01.05.2001
-29.05.2001
-04.02.2002
-14.11.2002
-14.11.2002
-17.12.2002
-18.02.2003
-25.02.2003
-24.03.2003
-23.06.2003
-06.10.2003
-03.11.2003
-16.12.2003
-16.12.2003
-03.05.2004
-06.07.2004
-17.08.2005
-20.12.2005
-20.12.2005
-12.12.2006
-11.06.2007
-08.01.2008
-09.12.2008
-03.02.2009
-07.04.2009
-15.09.2009
-22.12.2009
-04.05.2010
-30.11.2010
-01.03.2011
-03.10.2011
-11.10.2011
-13.12.2011
-30.04.2013
+5 35 Laboratorium
+5 37 Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW)
+5 50 Grangeneuve
+5 60 Informatik
+6 00 SPITAL– UND SOZIALWESEN
+6 10 Spitalexternes Personal
+6 20 Schulzahnpflege
+6 30 Spitalpersonal
+6 31 Ärztinnen/Ärzte
+6 32 Apotheker/innen – Chemiker/innen
+6 33 Pflegepersonal
+6 34 Medizinisch–technisches und therapeutisches Personal
+6 35 Betriebs– und Hauswirtschaftspersonal
+A1-2
 
-Berührtes Element
-Erlass
-Art. 8
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Art. 4
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Art. 5
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
+ABKÜRZUNGEN
 
-Änderungstyp
-Grunderlass
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
+Art. A1-2
+1
+In den Anhängen werden folgende Abkürzungen verwendet:
+AAFR Amt für Archäologie
+ASS Amt für Strassenverkehr und Schifffahrt
+BS Berufsfachschule
+ETH/HS Eidgenössische Technische Hochschule/Hochschule
+FA Fähigkeitsausweis
+FH Fachhochschulen
+FRSA Freiburger Strafanstalt
+H Harmonisierung der obligatorischen Schule (HarmoS)
+HEP-PH FR Pädagogische Hochschule Freiburg
+HES-SO//FR Fachhochschule Westschweiz//Freiburg
+HF Höhere Fachschulen
+HfG-FR Hochschule für Gesundheit Freiburg
+HSA-FR Hochschule für Soziale Arbeit Freiburg
+HSW-FR Hochschule für Wirtschaft Freiburg
+HTA-FR Hochschule für Technik und Architektur Freiburg
 4
 
-Inkrafttreten
-01.01.1991
-01.01.1992
-01.01.1992
-01.01.1993
-03.05.1993
-01.09.1993
-01.03.1994
-14.07.1995
-01.01.1997
-01.07.1998
-01.01.1999
-01.01.1999
-01.03.2000
-01.04.2000
-01.10.2000
-01.07.2001
-01.06.2001
-01.09.2001
-01.01.2002
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
-01.07.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.03.2004
-01.09.2004
-01.09.2005
-01.01.2006
-01.01.2006
-01.01.2007
-01.07.2007
-01.01.2008
-01.08.2009
-01.03.2009
-01.05.2009
-01.10.2009
-01.01.2010
-01.01.2010
-01.01.2011
-01.03.2011
-01.01.2012
-01.09.2011
-01.01.2012
-01.06.2013
-
-Quelle (ASF seit 2002)
-BL/AGS 1990 f 502 / d 510
-BL/AGS 1991 f 302 / d 308
-BL/AGS 1991 f 591 / d 603
-BL/AGS 1992 f 490 / d 492
-BL/AGS 1993 f 242 / d 241
-BL/AGS 1993 f 370 / d 374
-BL/AGS 1994 f 200 / d 204
-BL/AGS 1995 f 377 / d 379
-BL/AGS 1997 f 38 / d 38
-BL/AGS 1998 f 317 / d 319
-BL/AGS 1998 f 630 / d 639
-BL/AGS 1999 f 239 / d 242
-BL/AGS 2000 f 33 / d 36
-BL/AGS 2000 f 89 / d 93
-BL/AGS 2000 f 630 / d 606
-BL/AGS 2001 f 207 / d 212
-BL/AGS 2001 f 223 / d 226
-BL/AGS 2001 f 245 / d 248
-2002_018
-2002_120
-2002_120
-2003_024
-2003_041
-2003_045
-2003_053
-2003_092
-2003_123
-2003_149
-2003_188
-2004_008
-2004_058
-2004_087
-2005_078
-2005_148
-2005_149
-2007_022
-2007_065
-2008_001
-2008_146
-2009_009
-2009_039
-2009_103
-2009_149
-2010_056
-2010_153
-2011_021
-2011_096
-2011_098
-2011_144
-2013_030
+Personnel de l'Etat, classification des fonctions – O
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Beschluss
-23.06.2014
-23.06.2014
-30.06.2014
-15.12.2014
-15.12.2014
-23.12.2014
-05.05.2015
-16.02.2016
-12.04.2016
-04.07.2016
-02.05.2017
-03.07.2017
-03.07.2017
-29.08.2017
-05.12.2017
-19.12.2017
-25.09.2018
-20.11.2018
-30.04.2019
-04.07.2019
-16.06.2020
-29.06.2020
-26.05.2021
-07.12.2021
-14.12.2021
-23.08.2022
-04.10.2022
+ICT Informations- und Kommunikationstechnologien
+ITA Amt für Informatik und Telekommunikation
+IV-Stelle Invalidenversicherungsstelle
+KF Konservatorium Freiburg
+KSTV Kantonale Steuerverwaltung
+KSVA Kantonale Sozialversicherungsanstalt
+LSVW Amt für Lebensmittelsicherheit und Veterinärwesen
+NDS Nachdiplomstudium
+OS Orientierungsschule
+PH Pädagogische Hochschule
+Pol SiAss Polizeiliche/r Sicherheitsassistent/in
+RAV Regionale Arbeitsvermittlungszentren
+SRK Schweizerisches Rotes Kreuz
+StPR Reglement über das Staatspersonal
+Uni Universität
+ZMS Zivile und militärische Sicherheit
+ZS Zivilschutz
+A1-3
 
-Berührtes Element
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
+FUNKTIONSBEWERTUNG NACH DEM
+FUNKTIONSBEWERTUNGSSYSTEM EVALFRI
 
-Änderungstyp
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Inkrafttreten
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2015
-01.01.2015
-01.07.2015
-01.01.2015
-01.01.2016
-01.05.2016
-01.08.2016
-01.01.2017
-01.08.2017
-01.08.2017
-01.07.2017
-01.01.2018
-01.01.2018
-01.03.2019
-01.12.2018
-01.03.2019
-01.07.2019
-01.08.2020
-01.08.2020
-01.08.2021
-01.01.2022
-01.01.2022
-01.09.2022
-01.09.2022
-
-Quelle (ASF seit 2002)
-2014_058
-2014_061
-2014_056
-2014_108
-2014_109
-2014_115
-2015_042
-2016_028
-2016_057
-2016_096
-2017_036
-2017_065
-2017_066
-2017_073
-2017_107
-2017_124
-2018_081
-2018_109
-2019_028
-2019_063
-2020_078
-2020_084
-2021_056
-2021_171
-2021_186
-2022_090
-2022_104
-
-Inkrafttreten
-01.01.1991
-01.03.1994
-01.01.2003
-01.01.1992
-01.01.1992
-01.01.1993
-03.05.1993
-01.09.1993
-14.07.1995
-01.01.1997
-01.07.1998
-01.01.1999
-01.01.1999
-01.03.2000
-01.04.2000
-01.10.2000
-01.07.2001
-01.06.2001
-
-Quelle (ASF seit 2002)
-BL/AGS 1990 f 502 / d 510
-BL/AGS 1994 f 200 / d 204
-2002_120
-BL/AGS 1991 f 302 / d 308
-BL/AGS 1991 f 591 / d 603
-BL/AGS 1992 f 490 / d 492
-BL/AGS 1993 f 242 / d 241
-BL/AGS 1993 f 370 / d 374
-BL/AGS 1995 f 377 / d 379
-BL/AGS 1997 f 38 / d 38
-BL/AGS 1998 f 317 / d 319
-BL/AGS 1998 f 630 / d 639
-BL/AGS 1999 f 239 / d 242
-BL/AGS 2000 f 33 / d 36
-BL/AGS 2000 f 89 / d 93
-BL/AGS 2000 f 630 / d 606
-BL/AGS 2001 f 207 / d 212
-BL/AGS 2001 f 223 / d 226
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 4
-Art. 5
-Art. 8
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Beschluss
-19.11.1990
-15.03.1994
-14.11.2002
-11.06.1991
-29.10.1991
-16.11.1992
-03.05.1993
-16.07.1993
-14.07.1995
-21.01.1997
-09.06.1998
-09.12.1998
-29.06.1999
-07.02.2000
-20.03.2000
-03.10.2000
-24.04.2001
-01.05.2001
+Art. A1-3
+1
+Die mit dem Buchstaben «a» bezeichneten Funktionen wurden nach dem
+Funktionsbewertungssystem Evalfri bewertet, und der Staatsrat hat die zum
+Zeitpunkt der Bewertung bestehende Einreihung geändert.
+2
+Die mit dem Buchstaben «b» bezeichneten Funktionen wurden nach dem
+Funktionsbewertungssystem Evalfri bewertet, und der Staatsrat hat die zum
+Zeitpunkt der Bewertung bestehende Einreihung bestätigt.
 
 5
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Berührtes Element
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
+Personnel de l'Etat, classification des fonctions – O
 
-Änderungstyp
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+A2
 
-Beschluss
-29.05.2001
-04.02.2002
-14.11.2002
-17.12.2002
-18.02.2003
-25.02.2003
-24.03.2003
-23.06.2003
-06.10.2003
-03.11.2003
-16.12.2003
-16.12.2003
-03.05.2004
-06.07.2004
-17.08.2005
-20.12.2005
-20.12.2005
-12.12.2006
-11.06.2007
-08.01.2008
-09.12.2008
-03.02.2009
-07.04.2009
-15.09.2009
-22.12.2009
-04.05.2010
-30.11.2010
-01.03.2011
-03.10.2011
-11.10.2011
-13.12.2011
-30.04.2013
-23.06.2014
-23.06.2014
-30.06.2014
-15.12.2014
-15.12.2014
-23.12.2014
-05.05.2015
-16.02.2016
-12.04.2016
-04.07.2016
-02.05.2017
-03.07.2017
-03.07.2017
-29.08.2017
-05.12.2017
-19.12.2017
-25.09.2018
-20.11.2018
-30.04.2019
-04.07.2019
+ANHANG 2 – Einreihung der Funktionen: Einreihungsverzeichnis
+(Art. 2)
 
-6
-
-Inkrafttreten
-01.09.2001
-01.01.2002
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
-01.07.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.03.2004
-01.09.2004
-01.09.2005
-01.01.2006
-01.01.2006
-01.01.2007
-01.07.2007
-01.01.2008
-01.08.2009
-01.03.2009
-01.05.2009
-01.10.2009
-01.01.2010
-01.01.2010
-01.01.2011
-01.03.2011
-01.01.2012
-01.09.2011
-01.01.2012
-01.06.2013
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2015
-01.01.2015
-01.07.2015
-01.01.2015
-01.01.2016
-01.05.2016
-01.08.2016
-01.01.2017
-01.08.2017
-01.08.2017
-01.07.2017
-01.01.2018
-01.01.2018
-01.03.2019
-01.12.2018
-01.03.2019
-01.07.2019
-
-Quelle (ASF seit 2002)
-BL/AGS 2001 f 245 / d 248
-2002_018
-2002_120
-2003_024
-2003_041
-2003_045
-2003_053
-2003_092
-2003_123
-2003_149
-2003_188
-2004_008
-2004_058
-2004_087
-2005_078
-2005_148
-2005_149
-2007_022
-2007_065
-2008_001
-2008_146
-2009_009
-2009_039
-2009_103
-2009_149
-2010_056
-2010_153
-2011_021
-2011_096
-2011_098
-2011_144
-2013_030
-2014_058
-2014_061
-2014_056
-2014_108
-2014_109
-2014_115
-2015_042
-2016_028
-2016_057
-2016_096
-2017_036
-2017_065
-2017_066
-2017_073
-2017_107
-2017_124
-2018_081
-2018_109
-2019_028
-2019_063
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Berührtes Element
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-
-Änderungstyp
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Beschluss
-16.06.2020
-29.06.2020
-26.05.2021
-07.12.2021
-14.12.2021
-23.08.2022
-04.10.2022
-
-7
-
-Inkrafttreten
-01.08.2020
-01.08.2020
-01.08.2021
-01.01.2022
-01.01.2022
-01.09.2022
-01.09.2022
-
-Quelle (ASF seit 2002)
-2020_078
-2020_084
-2021_056
-2021_171
-2021_186
-2022_090
-2022_104
-
-Staatspersonal, Einreihung der Funktionen – B
-
-122.72.21
-
-ANHANG 1
-Einreihung der Funktionen des Personals des Staates Freiburg (Art. 2)
-
-INHALTSVERZEICHNIS
 1 00
+
+VERWALTUNG
+
 1 10
-1 20
-1 30
 
-Verwaltung
 Allgemeine Verwaltung
-Übersetzung
-Buchhaltung – Kasse – Finanzkontrolle
 
-1 40
-
-Einschätzung – Kontrolle – Revision
-
-1 45
-1 50
-
-Grundbuch (GB)
-Staatsarchiv – Bibliotheken – Mediatheken
-
-1 55
-1 60
-
-Regionale Arbeitsvermittlungszentren
-Kantonale Sozialversicherungsanstalt (KSVA)
-
-2 00
-2 10
-
-Justiz – Polizei – Gefängnis
-Justiz
-
-2 20
-2 30
-
-Gendarmerie
-Kriminalpolizei
-
-2 35
-
-Stabsdienste
-
-2 40
-…
-
-Freiburger Strafanstalt (FRSA)
-
-3 00
-3 10
-3 20
-
-Unterrichtswesen
-Kindergärten und Primarschulen
-Orientierungsschulen (OS)
-
-3 30
-
-Schulen für berufliche Grundbildung
-
-3 35
-3 40
-
-Höhere Fachschulen HF
-Fachhochschulen (HSW-FR, HSA-FR, HTA-FR, HfG-FR)
-
-3 45
-3 47
-
-Pädagogische Hochschule Freiburg (HEP-PH FR)
-…
+Art. A2-1
 1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich «Allgemeine Verwaltung»:
+Kodierungen Funktionen
 
-Staatspersonal, Einreihung der Funktionen – B
+Klassen Status
 
-3 50
-3 60
+1 10 010
 
-Mittelschulen
-Berater – Schulinspektoren – Schuldirektoren
+Bürogehilfin/Bürogehilfe
 
-3 70
-3 80
+03–05
 
-Konservatorium
-Universität (Uni)
-
-4 00
-4 10
-4 15
-
-Handwerk und Betrieb
-Handwerk
-Magaziner
-
-4 20
-
-Hauswirtschaftspersonal
-
-4 25
-4 30
-
-Gebäudeunterhalt
-Strassenunterhalt
-
-4 35
-4 40
-
-Archäologie
-Aufsicht
-
-4 45
-4 50
-
-Forstwesen
-Küchenpersonal
-
-4 55
-
-Fahrzeugprüfung
-
-4 60
-
-Zeughaus (ZGH)
-
-5 00
-5 10
-5 20
-5 25
-
-Technisch-wissenschaftlicher Bereich
-Allgemeiner technisch-wissenschaftlicher Bereich
-Museum – Denkmalpflege
-Archäologie
-
-5 30
-
-Forstwesen
-
-5 35
-5 37
-
-Laboratorium
-Veterinäramt
-
-5 40
-5 50
-
-Zivilschutz (ZS)
-Grangeneuve
-
-5 55
-
-Kantonale Gebäudeversicherung (KGV)
-
-5 60
-
-Informatik
-
-6 00
-6 10
-
-Spital- und Sozialwesen
-Spitalexternes Personal
-2
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-
-6 20
-6 30
-
-Schulzahnpflege
-Spitalpersonal
-
-6 31
-6 32
-
-Ärzte
-Apotheker – Chemiker
-
-6 33
-6 34
-6 35
-
-Pflegepersonal
-Medizinisch-technisches und therapeutisches Personal
-Betriebs- und Hauswirtschaftspersonal
-
-122.72.21
-
-
-Abkürzungen
-AAFR
-Amt für Archäologie
-ASS
-Amt für Strassenverkehr und Schifffahrt
-BBT
-
-Bundesamt für Berufsbildung und Technologie
-
-BS
-
-Berufsschule
-
-DI
-
-Unterklasse gemäss Artikel 5 GBStP
-
-EHI
-
-Elektrische Hausinstallationen
-
-ETH
-
-Eidgenössische Technische Hochschule
-
-FA SDK
-
-Fähigkeitsausweis der Sanitätsdirektorenkonferenz
-
-FA SRK
-
-Fähigkeitsausweis des Schweizerischen Roten Kreuzes
-
-FH
-
-Fachhochschulen
-
-FHF-TW
-
-Fachhochschule Freiburg für Technik und Wirtschaft
-
-FRSA
-
-Freiburger Strafanstalt
-
-GBStP
-
-Gesetz über die Besoldungen des Staatspersonals
-
-HF
-
-Höhere Fachschulen
-
-HS
-
-Hochschulausbildung
-
-HTA
-
-Hochschule für Technik und Architektur
-
-HTL
-
-Höhere Technische Lehranstalt
-
-ITA
-
-Amt für Informatik und Telekommunikation
-
-KGV
-
-Kantonale Gebäudeversicherung
-
-KL
-
-Klasse gemäss Gehaltsskala des Staatspersonals
-
-KSTV
-KSVA
-
-Kantonale Steuerverwaltung
-Kantonale Sozialversicherungsanstalt
-3
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-
-KUB
-LW
-
-Kantons- und Universitätsbibliothek
-Lehrwerkstätten
-
-OS
-
-Orientierungsschule
-
-PH
-
-Pädagogische Hochschule
-
-RAV
-
-Regionale Arbeitsvermittlungszentren
-
-SRK
-
-Schweizerisches Rotes Kreuz
-
-StPR
-
-Reglement für das Staatspersonal
-
-TS
-
-Technische Schule
-
-Uni
-
-Universität
-
-VSB
-
-Vereinigung Schweizerischer Bibliothekare
-
-ZGH
-ZS
-
-Kantonales Zeughaus
-Zivilschutz
-
-
-Einreihung der Funktionen des Personals des Staates Freiburg
-Die mit dem Buchstaben « a » bezeichneten Funktionen wurden nach dem
-Funktionsbewertungssystem Evalfri bewertet, und der Staatsrat hat die zum
-Zeitpunkt der Bewertung bestehende Einreihung geändert.
-Die mit dem Buchstaben « b » bezeichneten Funktionen wurden nach dem
-Funktionsbewertungssystem Evalfri bewertet, und der Staatsrat hat die zum
-Zeitpunkt der Bewertung bestehende Einreihung bestätigt.
-Funktionen :
-
-KL
-
-1 00
-1 10
-
-Verwaltung
-Allgemeine Verwaltung
-
-010
-
-Bürogehilfe/in
-
-030
+1 10 030
 
 Büroangestellte/r
 
 06–08
 
-050
+1 10 050
 
 Telefonist/in-Mitarbeiter/in beim Empfang
 
 06–08
 
-070
+1 10 070
 
 Weibel/in
 
 10–14
 
-090
+1 10 090
 
 Sekretär/in
 
@@ -1337,7 +264,7 @@ Sekretär/in
 
 a
 
-110
+1 10 110
 
 Direktionssekretär/in
 
@@ -1345,7 +272,7 @@ Direktionssekretär/in
 
 a
 
-130
+1 10 130
 
 Direktionsassistent/in
 
@@ -1353,64 +280,61 @@ Direktionsassistent/in
 
 b
 
-150
-170
+1 10 150
 
 Verwaltungsangestellte/r
-Verwaltungssachbearbeiter/in
 
 08–10
+
+a
+
+1 10 160
+
+Verwaltungssachbearbeiter/in Grundbuchamt
+
+10–12
+
+1 10 170
+
+Verwaltungssachbearbeiter/in
+
 12–14
 
 a
-a
 
-03–05
+1 10 180
 
-4
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
+Höhere Verwaltungssachbearbeiterin/ Höherer Verwaltungssachbearbeiter
 
 16–18
 
-190
+b
 
-Höhere Verwaltungssachbearbeiterin/
-Höherer Verwaltungssachbearbeiter
+1 10 190
+
 Dipl. Verwaltungssachbearbeiter/in
 
 18–20
 
-210
+1 10 210
 
 Bürochef/in
 
 13–15
 
-230
+1 10 230
 
-Adjunkt/in des Sektionschefs
-
-14–18
-
-250
-
-Adjunkt/in des Sektorchefs
+Adjunkt/in der Sektionschefin/des Sektionschefs
 
 14–18
 
-270
+1 10 250
 
-Adjunkt/in des Amtsvorstehers
+Adjunkt/in der Sektorchefin/des Sektorchefs
 
 14–18
 
-280
+1 10 280
 
 Zivilstandsbeamtin/Zivilstandsbeamter
 
@@ -1418,7 +342,7 @@ Zivilstandsbeamtin/Zivilstandsbeamter
 
 a
 
-290
+1 10 290
 
 Leiter/in des regionalen Zivilstandsamts
 
@@ -1426,53 +350,42 @@ Leiter/in des regionalen Zivilstandsamts
 
 b
 
-310
-
-Oberamtsschreiber/in
-
-18
-
-330
+1 10 330
 
 Verwaltungsadjunkt/in
 
 16–22
 
-350
+1 10 350
 
 Sektionschef/in
 
 18–24
 
-370
+1 10 370
 
 Sektorchef/in
 
 18–24
 
-390
+1 10 410
 
-Amtsvorsteher/in
-
-18–24
-
-410
+Wissenschaftliche Mitarbeiterin/Wissenschaftlicher
+Mitarbeiter
 
 20–24
 
 b
 
-430
+1 10 430
 
-Wissenschaftliche
-Mitarbeiterin/Wissenschaftlicher Mitarbeiter
 Jurist/in
 
 20–24
 
 b
 
-450
+1 10 450
 
 Wirtschaftswissenschaftler/in
 
@@ -1480,194 +393,207 @@ Wirtschaftswissenschaftler/in
 
 b
 
-490
-
-Adjunkt/in des Dienstchefs
-
-16–26
-
-180
-
-510
-530
-550
-570
-590
-
-Adjunkt/in des Direktors*
-
-b
-
-23–26
-
-Adjunkt/in des Verwalters*
-
-23–26
-
-...
-Stellvertretende Dienstchefin/
-Stellvertretender Dienstchef
-
-25–32
-
-Stellvertretende/r Direktor/in*
-
-27–30
-
-610
-630
-
-Stellvertretende/r Verwalter/in*
-Grundbuchverwalter/in
-
-650
-
-Wissenschaftliche/r Berater/in
-
-26–30
-
-670
-
-Juristische/r Berater/in
-
-26–30
-
-690
-
-Wirtschaftswissenschaftliche/r
-
-710
-720
-
-Dienstchef/in
-Direktor/in einer kulturellen Institution
-5
-
-Berater/in
-
-a
-
-27–30
-24–30
-
-26–30
-24–36
-28–30
-
-a
+6
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
 
-KL
+Klassen Status
 
-25–28
+1 10 490
 
-730
+Adjunkt/in der Amtsvorsteherin/des Amtsvorstehers
 
-Stellvertretende/r Direktor/in einer kulturellen
-Institution
+16–26
+
+1 10 510
+
+Adjunkt/in der Direktorin/des Direktors (für die Anstalten gemäss Artikel 2 StPR)
+
+23–26
+
+1 10 570
+
+Stellvertretende Amtsvorsteherin/Stellvertretender
+Amtsvorsteher
+
+25–32
+
+1 10 590
+
+Stellvertretende Direktorin/Stellvertretender Direktor 27–30
+(für die Anstalten gemäss Artikel 2 StPR)
+
+1 10 630
+
+Grundbuchverwalter/in
+
+24–30
+
+1 10 650
+
+Wissenschaftliche Beraterin/Wissenschaftlicher Berater
+
+26–30
+
+1 10 670
+
+Juristische Beraterin/Juristischer Berater
+
+26–30
+
+1 10 690
+
+Wirtschaftswissenschaftliche Beraterin/Wirtschaftswissenschaftlicher Berater
+
+26–30
+
+1 10 710
+
+Amtsvorsteher/in
+
+24–36
+
+1 10 720
+
+Direktor/in einer kulturellen Institution
+
+28–30
+
+1 10 725
+
+Stellvertretende Direktorin/Stellvertretender Direktor 25–28
+einer kulturellen Institution
+
+1 10 730
+
 Generalsekretär/in
 
 34
 
 a
 
-750
+1 10 750
 
-Direktor/in *
+Direktor/in (für die Anstalten nach Artikel 2 StPR)
 
 28–36
 
 a
 
-770
-790
-810
+1 10 770
 
-Verwalter/in*
-Vizeoberamtmann
-…
+Verwalter/in (für die Anstalten nach Artikel 2 StPR)
 
 30–34
+
+1 10 790
+
+Vizeoberamtfrau /Vizeoberamtmann
+
 25–28
+
+1 20
 
 a
 
-1 20
-010
+a
+
+a
 
 Übersetzung
+
+Art. A2-2
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich «Übersetzung»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+1 20 010
+
 Dolmetscher/in
 
 18
 
-030
+1 20 030
 
 Übersetzer/in
 
 22
 
-050
+1 20 050
 
 Chefübersetzer/in
 
 26–28
 
+7
+
+Status
+
+a
+
+Personnel de l'Etat, classification des fonctions – O
+
 1 30
-010
+
+122.72.21
 
 Buchhaltung – Kasse – Finanzkontrolle
+
+Art. A2-3
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich «Buchhaltung – Kasse – Finanzkontrolle»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+1 30 010
+
 Buchhaltungsangestellte/r
 
 08–10
 
-020
+a
+
+1 30 020
 
 Sachbearbeiter/in Buchhaltung
 
 12–14
 
-030
+1 30 090
 
-…
-
-050
-
-Kassier/in
-
-12–14
-
-070
-
-Chef/in des Bezirksfinanzdienstes
-
-18
-
-090
+Finanzinspektor/in
 
 18–22
 
 a
 
-110
+1 30 110
 
-Finanzinspektor/in
-Fachfrau/Fachmann im Finanzund Rechnungswesen
+Buchhaltungsfachfrau/Buchhaltungsfachmann
 
 16–18
 
 a
 
-130
+1 30 130
 
 Chefbuchhalter/in
 
 18–22
 
-150
+1 30 150
 
 Chef/in der Staatsbuchhaltung
 
@@ -1677,7 +603,18 @@ Chef/in der Staatsbuchhaltung
 
 Einschätzung – Kontrolle – Revision
 
-010
+Art. A2-4
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich «Einschätzung – Kontrolle – Revision»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+1 40 010
 
 Einschätzer/in Arbeitslosenversicherung
 
@@ -1685,7 +622,7 @@ Einschätzer/in Arbeitslosenversicherung
 
 a
 
-030
+1 40 030
 
 Steuereinschätzer/in
 
@@ -1693,114 +630,73 @@ Steuereinschätzer/in
 
 a
 
-050
-
-Steuerkontrolleur/in
-
-11–15
-
-070
+1 40 070
 
 Hauptsteuereinschätzer/in
 
 16–17
 
-090
+1 40 130
 
-Hauptsteuerkontrolleur/in
-
-16–17
-
-110
-130
-
-Hilfsrevisor/in
 Revisor/in
 
-14–16
 19–23
 
-725
+1 40 170
 
-* Für die Anstalten gemäss Artikel 2 StPR.
-
-6
-
-a
-
-a
-
-b
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-150
-
-…
-
-170
-190
-
-Sektorchef–Adjunkt/in KSTV
-Sektorchef/in KSTV
+Sektorchef/in–Adjunkt/in KSTV
 
 20–25
+
+1 40 190
+
+Sektorchef/in KSTV
+
 24–27
 
-210
+1 40 210
 
 Sektionschef/in KSTV
 
 28–29
 
-1 45
-
-Grundbuch (GB)
-
-010
-
-Verwaltungssachbearbeiter/in Grundbuchamt
-
 1 50
 
-Staatsarchiv – Bibliotheken
+b
 
-010
+Staatsarchiv – Bibliotheken - Mediatheken
+
+Art. A2-5
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich: «Staatsarchiv – Bibliotheken – Mediatheken»:
+Kodierungen Funktionen
+
+Klassen Status
+
+1 50 010
 
 Hilfsbibliothekar/in
 
 04–06
 
-030
+a
 
-Buchbindergehilfe/in
+1 50 070
 
-09–10
-
-050
-
-Archivgehilfe/in
-
-08–11
-
-070
-
-08–10
+Fachfrau/Fachmann Information und Dokumentation 08–10
 
 a
 
-090
+8
 
-Fachfrau/Fachmann Information
-und Dokumentation
-…
+122.72.21
 
-110
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
+
+Klassen Status
+
+1 50 110
 
 Bibliothekar/in-Mediathekar/in
 
@@ -1808,24 +704,16 @@ Bibliothekar/in-Mediathekar/in
 
 a
 
-130
+1 50 150
 
-…
-
-150
-
-Wissenschaftliche BibliothekarinMediathekarin/Wissenschaftlicher
-Bibliothekar-Mediathekar
+Wissenschaftliche Bibliothekarin-Mediathekarin/
+Wissenschaftlicher Bibliothekar-Mediathekar
 
 18–20
 
 b
 
-170
-
-…
-
-190
+1 50 190
 
 Chef/in eines Sektors/einer Einheit
 
@@ -1835,9 +723,20 @@ b
 
 1 55
 
-Regionale Arbeitsvermittlungszentren RAV
+Regionale Arbeitsvermittlungszentren (RAV)
 
-010
+Art. A2-6
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich: «Regionale Arbeitsvermittlungszentren (RAV)»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+1 55 010
 
 Personalberater/in RAV
 
@@ -1845,108 +744,103 @@ Personalberater/in RAV
 
 a
 
-050
+1 55 050
 
 Gruppenleiter/in RAV
 
 20–22
 
-1 60
+1 60 Kantonale Sozialversicherungsanstalt (KSVA)
+Art. A2-7
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich: «Kantonale Sozialversicherungsanstalt
+(KSVA)»:
+Kodierungen
 
-Kantonale Sozialversicherungsanstalt (KSVA)
+Funktionen
 
-010
+Klassen
+
+Status
+
+1 60 010
 
 KSVA-Sachbearbeiter/in
 
 10–12
 
-020
+a
+
+1 60 020
 
 Personalberater/in IV-Stelle
 
 16–18
 
-030
-
-Gruppenchef/in KSVA
-
-14
-
-a
-
-050
+1 60 050
 
 Sektorchef/in KSVA
 
 16
 
-a
-
-060
+1 60 060
 
 Berufs- und Eingliederungsberater/in
 
 22
 
-2 00
+a
 
-Justiz – Polizei – Gefängnis
-
+2 00 SICHERHEIT – JUSTIZ
 2 10
-010
 
 Justiz
-Substitut/in beim Betreibungsamt
-7
 
-10–12
+Art. A2-8
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
+– Justiz» für den Unterbereich «Justiz»:
 
-16–20
-
-a
-
-a
+9
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
 
-KL
+Klassen Status
 
-020
+2 10 010
+
+Substitut/in beim Betreibungsamt
+
+16–20
+
+2 10 020
 
 Weibel/in beim Betreibungsamt
 
 14
 
-030
-040
+2 10 040
 
-Substitut/in beim Handelsregisteramt
 Weibel/in-Sektorchef/in beim Betreibungsamt
 
-12–16
 15
 
-050
-
-…
-
-060
+2 10 060
 
 Weibel/in beim Konkursamt
 
 11
 
-070
+2 10 070
 
 Substitut/in beim Konkursamt
 
 20
 
-090
+2 10 090
 
 Vorsteher/in des Betreibungsamtes
 
@@ -1954,136 +848,93 @@ Vorsteher/in des Betreibungsamtes
 
 a
 
-110
+2 10 110
 
-21–24
+Gerichtsschreiber/in erstinstanzlicher Gerichtsbehör- 21–24
+den
 
 a
 
-130
+2 10 120
 
-Gerichtsschreiber/in
-erstinstanzlicher
-Gerichtsbehörden
-Chefgerichtsschreiber/in
-erstinstanzlicher
-Gerichtsbehörden
+Chefgerichtsschreiber/in erstinstanzlicher Gerichtsbehörden
+
+25–27
+
+2 10 130
+
 Gerichtsschreiber/in beim Kantonsgericht
 
-150
+23–24
 
-…
+2 10 220
 
-170
-
-…
-
-180
-
-…
-
-210
-220
-
-…
-Gerichtsschreiber/in-Berichterstatter/in
+Gerichtsschreiber/in-Berichterstatter/in beim
 Kantonsgericht
 
-230
+26–29
 
-…
+2 10 320
 
-240
+Erstinstanzliche Richterin/Erstinstanzlicher Richter
 
-…
-
-280
-
-…
-
-290
-
-…
-
-310
-
-…
-
-320
-
-Erstinstanzliche
-Richter
-
-330
-
-...
+33
 
 2 20
 
 Gendarmerie
 
-010
-020
+Art. A2-9
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
+– Justiz» für den Unterbereich «Gendarmerie»:
+Kodierungen Funktionen
 
-Gefangenenbegleiter/in
-Chef/in Gefangenenbegleiter/in
+Klassen Status
+
+2 20 010
+
+Pol SiAss Gefangenenbegleiter/in
 
 10–12
+
+2 20 020
+
+Pol SiAss Chef/in Gefangenenbegleiter/in
+
 15
 
-a
+2 20 030
 
-030
-050
-
-Polizeihostess
-Polizist/in
+Assistent/in für öffentliche Sicherheit
 
 10–12
+
+a
+
+2 20 050
+
+Polizist/in
+
 16
 
 a
-a
 
-120
+2 20 070
 
-23–24
-
-28–29
-beim 26–29
-
-Richterin/erstinstanzlicher
-
-8
-
-25–27
-
-33
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-
-070
-090
-210
-230
-290
-410
-430
-
-Funktionen :
-
-KL
-
-Spezialisierter Polizeibeamter/
-Spezialisierte Polizeibeamtin
-Postenchef/in
+Spezialisierte Polizeibeamtin/Spezialisierter Polizeibeamter
 
 17
+
+2 20 090
+
+Postenchef/in
+
 16
 
 a
+
+2 20 210
 
 Gruppenchef/in
 
@@ -2091,214 +942,342 @@ Gruppenchef/in
 
 a
 
-Spezialisierter Polizei-Unteroffizier/
-Spezialisierte Polizei-Unteroffizierin
-Stellvertretender Sektionschef/
-Stellvertretende Sektionschefin
+2 20 230
+
+Spezialisierte Polizei-Unteroffizierin/Spezialisierter
+Polizei-Unteroffizier
 
 20–22
+
+2 20 290
+
+Stellvertretende Sektionschefin/Stellvertretender
+Sektionschef
+
 21
+
+2 20 410
 
 Sektionschef/in
 
 23–24
 
-440
+10
 
-Spezialisierter Polizei-Offizier/
-Spezialisierte Polizei-Offizierin
-Stv. Chef/in der Verkehrspolizei
+a
+
+a
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
+
+Klassen Status
+
+2 20 430
+
+Spezialisierte Polizei-Offizierin/Spezialisierter Polizei-Offizier
 
 24–26
+
+2 20 440
+
+Stv. Chef/in Verkehrssicherheit
+
 24–25
 
-450
+2 20 450
 
-Chef/in der Verkehrspolizei
+Chef/in Verkehrssicherheit
 
 26–28
 
-460
+2 20 460
 
 Stv. Chef/in Regionalzentrum
 
 24–25
 
-470
-490
+2 20 470
 
 Chef/in Regionalzentrum
 
 26–28
 
-510
+2 20 490
 
-Stellvertretender Korps-Chef/
-Stellvertretende Korps-Chefin
-Korps-Chef/in
+Stellvertretende Korps-Chefin/Stellvertretender
+Korps-Chef
 
 29
+
+2 20 510
+
+Korps-Chef/in
+
 30–32
 
-2 30
+a
 
-Kriminalpolizei
+2 30 Kriminalpolizei
+Art. A2-10
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
+– Justiz» für den Unterbereich «Kriminalpolizei»:
+Kodierungen Funktionen
 
-010
-070
+Klassen Status
+
+2 30 010
 
 Inspektor/in
-Spezialisierter Polizeibeamter/
-Spezialisierte Polizeibeamtin
-Gruppenchef/in
 
 17
+
+2 30 070
+
+Spezialisierte Polizeibeamtin/Spezialisierter Polizeibeamter
+
+17
+
+2 30 210
+
+Gruppenchef/in
+
 18–20
 
-Spezialisierter Polizei-Unteroffizier/
-Spezialisierte Polizei-Unteroffizierin
+2 30 230
+
+Spezialisierte Polizei-Unteroffizierin/Spezialisierter
+Polizei-Unteroffizier
 
 20–22
 
-210
-230
-290
-410
-430
-470
-490
-510
+2 30 290
 
-Stellvertretender Brigadenchef/
-Stellvertretende Brigadenchefin
-Brigadenchef/in
-Spezialisierter Polizei-Offizier/
-Spezialisierte Polizei-Offizierin
-Sektorchef/in
-Stellvertretender Korps-Chef/
-Stellvertretende Korps-Chefin
-Korps-Chef/in
-9
-
-17
+Stellvertretende Brigadenchefin/Stellvertretender
+Brigadenchef
 
 21
+
+2 30 410
+
+Brigadenchef/in
+
 23–24
+
+2 30 430
+
+Spezialisierte Polizei-Offizierin/Spezialisierter Polizei-Offizier
+
 24–26
+
+2 30 470
+
+Chef/in des Kommissariats
+
 26–28
+
+2 30 490
+
+Stellvertretende Korps-Chefin/Stellvertretender
+Korps-Chef
+
 29
+
+2 30 510
+
+Korps-Chef/in
+
 30–32
 
-a
-
-a
+11
 
 a
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
+Personnel de l'Etat, classification des fonctions – O
 
 2 35
-070
-210
-230
-290
-410
-430
 
-KL
+Abteilungen (Kommando, Logistik & Informatik, HR & Ausbildung)
 
-Stabsdienste
-Spezialisierter Polizeibeamter/
-Spezialisierte Polizeibeamtin
-Gruppenchef/in
-Spezialisierter Polizei-Unteroffizier/
-Spezialisierte Polizei-Unteroffizierin
-Stellvertretender Sektionschef/
-Stellvertretende Sektionschefin
+Art. A2-11
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
+– Justiz» für den Unterbereich «Abteilungen» (Kommando, Logistik & Informatik, HR & Ausbildung):
+Kodierungen Funktionen
+
+Klassen Status
+
+2 35 030
+
+Assistent/in für öffentliche Sicherheit
+
+10–12
+
+a
+
+2 35 050
+
+Polizist/in
+
+16
+
+a
+
+2 35 060
+
+Inspektor/in
 
 17
+
+a
+
+2 35 070
+
+Spezialisierte Polizeibeamtin/Spezialisierter Polizeibeamter
+
+17
+
+2 35 210
+
+Gruppenchef/in
+
 18–20
+
+2 35 230
+
+Spezialisierte Polizei-Unteroffizierin/Spezialisierter
+Polizei-Unteroffizier
+
 20–22
+
+2 35 290
+
+Stellvertretende Sektionschefin/Stellvertretender
+Sektionschef
+
 21
+
+2 35 410
 
 Sektionschef/in
 
 22–23
 
-Spezialisierter Polizei-Offizier/
-Spezialisierte Polizei-Offizierin
+2 35 430
+
+Spezialisierte Polizei-Offizierin/Spezialisierter Polizei-Offizier
+
+24–26
+
+2 35 470
+
 Sektorchef/in
 
 24–26
-24–26
 
-510
+2 35 490
 
-Stellvertretender Chef Stabsdienste
-Stellvertretende Chefin Stabsdienste
-Chef/in Stabsdienste
+Stellvertretende Abteilungschefin/Stellvertretender
+Abteilungschef
 
 27
+
+2 35 510
+
+Abteilungschef/in
+
 29–31
 
 2 40
 
 Freiburger Strafanstalt (FRSA)
 
-010
+Art. A2-12
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
+– Justiz» für den Unterbereich «Freiburger Strafanstalt (FRSA)»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+2 40 010
 
 Fachfrau/Fachmann für Justizvollzug
 
 15
 
-020
+a
+
+2 40 020
 
 Sektorchef/in
 
-17-18
+17–18
 
-030
-
-…
-
-040
+2 40 040
 
 Sektionschef/in
 
-050
+19–21
 
-…
-
-060
+2 40 060
 
 Abteilungsleiter/in
 
-2 50
+26
 
-…
+12
 
-010
-030
+122.72.21
 
-…
-…
+Personnel de l'Etat, classification des fonctions – O
 
-050
+2 50 Zivile und militärische Sicherheit (ZMS)
+Art. A2-13
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
+– Justiz» für den Unterbereich «Zivile und militärische Sicherheit (ZMS)»:
+Kodierungen
 
-…
+Funktionen
+
+Klassen
+
+Status
+
+2 50 010
+
+Instruktor/in ZS
+
+14–16
+
+b
 
 3 00
 
-Unterrichtswesen
+UNTERRICHTSWESEN
 
 3 10
 
 Primarschulen
 
-010
+Art. A2-14
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Primarschulen»:
+Kodierungen Funktionen
+
+Klassen Status
+
+3 10 010
 
 Primarlehrer/in 1H–2H
 
@@ -2306,7 +1285,7 @@ Primarlehrer/in 1H–2H
 
 a
 
-030
+3 10 030
 
 Lehrer/in für technisches Gestalten
 
@@ -2314,64 +1293,59 @@ Lehrer/in für technisches Gestalten
 
 a
 
-050
-070
+3 10 050
 
 Primarlehrer/in 3H–8H
-Sonder- und Förderklassenlehrer/in
 
 18
+
+a
+
+3 10 070
+
+Sonder- und Förderklassenlehrer/in
+
 22
 
-a
 b
 
-470
-490
+3 10 110
 
-a
-
-19-21
-26
-
-10
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-110
-
-KL
-
-120
-
-Stellvertretende
-Schulleiter
-Schulleiter/in
-
-Schulleiterin/Stellvertretender
+Stellvertretende Schuldirektorin der Primarschule/
+Stellvertretender Schuldirektor der Primarschule
 
 20
+
+3 10 120
+
+Schuldirektor/in der Primarschule
+
+24
 
 3 20
 
 Orientierungsschulen (OS)
 
-050
+Art. A2-15
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Orientierungsschulen (OS)»:
+Kodierungen Funktionen
+
+Klassen Status
+
+3 20 050
 
 Lehrer/in für besondere Fächer OS
 
 18–22
 
-060
+3 20 060
 
 Sozialpädagogin/Sozialpädagoge
 
 18
 
-070
+3 20 070
 
 Förderklassenlehrer/in OS
 
@@ -2379,7 +1353,7 @@ Förderklassenlehrer/in OS
 
 b
 
-110
+3 20 110
 
 Lehrer/in OS
 
@@ -2387,34 +1361,43 @@ Lehrer/in OS
 
 b
 
-150
+13
 
-24
-
-160
-
-Stellvertretende
-Orientierungsschuldirektorin/
-Stellvertretender Orientierungsschuldirektor
-Orientierungsschuldirektor/in
-
-3 30
-
-Schulen für berufliche Grundbildung
-
-010
-
-…
-
-030
-070
-
-24
 a
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
+
+Klassen Status
+
+3 20 150
+
+Stellvertretende Schuldirektorin der Orientierungsschule/ Stellvertretender Direktor der Orientierungsschule
+
+24
+
+3 20 160
+
+Schuldirektor/in der Orientierungsschule
 
 28
 
+3 30
+
 a
+
+Schulen für berufliche Grundbildung
+
+Art. A2-16
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Schulen für berufliche Grundbildung»:
+Kodierungen Funktionen
+
+Klassen Status
+
+3 30 030
 
 Berufsfachschullehrer/in
 
@@ -2422,9 +1405,17 @@ Berufsfachschullehrer/in
 
 b
 
+3 30 070
+
+Abteilungsvorsteher/in BS
+
 25–27
 
 a
+
+3 30 110
+
+Direktor/in einer Schule der beruflichen Grundbildung
 
 30
 
@@ -2432,180 +1423,166 @@ a
 
 3 35
 
-Abteilungsvorsteher/in BS
-Direktor /in einer Schule der beruflichen
-Grundbildung
 Höhere Fachschulen (HF)
 
-030
+Art. A2-17
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Höhere Fachschulen (HF)»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+3 35 030
 
 Lehrer/in HF
 
 22–25
 
-050
-
-…
-
-110
-
-090
-
-Abteilungsvorsteher/in LW
-
 3 40
 
-Fachhochschulen (HSW-FR, HSA-FR, HTA-FR,
-HfG-FR)
+Status
 
-26
+Fachhochschulen (HSW-FR, HSA-FR, HTA-FR, HfG-FR)
 
-010
+Art. A2-18
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Fachhochschulen (HSW-FR, HSA-FR,
+HTA-FR, HfG-FR)»:
+Kodierungen Funktionen
 
-Technische
-Mitarbeiter HTA
+Klassen
 
-030
+3 40 010
 
-Sektorchef/in HTA
+Technische Mitarbeiterin/Technischer
+Mitarbeiter FH
+
+17–20
+
+3 40 030
+
+Sektorchef/in FH
 
 22–24
 
-050
+14
+
+Status
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
+
+Klassen
+
+3 40 050
 
 Praxisausbildner/in FH
 
-Entlöhnung
-durch
+Entlöhnung durch
 Entschädigung
 
-070
-
-…
-
-110
+3 40 110
 
 Lehrbeauftragte/r FH
 
 25
 
-130
-150
+3 40 130
 
 Dozent/in FH
+
+25
+
+3 40 150
+
 Assistenzprofessor/in FH
 
 25
-25
 
-Mitarbeiterin/Technischer
+3 40 170
 
-11
+Assoziierte Professorin/Assoziierter Pro- 26–27
+fessor FH
 
-17–20
+3 40 190
 
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-170
-
-Assoziierte Professorin/Assoziierter Professor
-FH
-
-26–27
-
-190
-
-Ordentliche Professorin/Ordentlicher Professor
-FH
-
-28
+Ordentliche Professorin/Ordentlicher
+Professor FH
 
 3 45
 
-*) s. Reglement der HES-SO//FR über den Zugang
-zur
-Funktion
-Ordentliche
-Professorin/Ordentlicher Professor FH für den
-Lehrkörper der Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
-Pädagogische Hochschule Freiburg (HEP-PH
-FR))
+Status
 
-+ Entschädigung *)
+28 + Entschädigung 1)
 
-040
+Pädagogische Hochschule Freiburg (HEP-PH FR)
 
-…
+Art. A2-19
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Pädagogische Hochschule Freiburg
+(HEP-PH-FR)»:
+Kodierungen
 
-060
+Funktionen
 
-…
+Klassen Status
 
-080
+3 45 080
 
 Abteilungsleiter/in PH
 
-090
+28–29
 
-…
-
-110
+3 45 110
 
 Lehrbeauftragte/r PH
 
 23–25
 
-130
+3 45 130
 
 Dozent/in PH
 
 25
 
-150
+3 45 150
 
 Assistenzprofessor/in PH
 
 25
 
-170
+3 45 170
 
-Assoziierte Professorin/Assoziierter Professor
-PH
+Assoziierte Professorin/Assoziierter Professor PH
 
 26–27
 
-190
+3 45 190
+
+Ordentliche Professorin/Ordentlicher Professor PH
 
 28
-
-3 47
-
-Ordentliche Professorin/Ordentlicher Professor
-PH
-…
-
-080
-
-…
-
-120
-
-…
-
-160
-
-…
 
 3 50
 
 Mittelschulen
 
-090
+Art. A2-20
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Mittelschulen»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+3 50 090
 
 Mittelschullehrer/in
 
@@ -2613,7 +1590,7 @@ Mittelschullehrer/in
 
 a
 
-110
+3 50 110
 
 Kollegiumsvorsteher/in
 
@@ -2621,9 +1598,28 @@ Kollegiumsvorsteher/in
 
 a
 
-120
+1)
 
-Mittelschuldirektor/in
+Siehe Reglement der HES-SO//FR über den Zugang zur Funktion Ordentliche Professorin/
+Ordentlicher Professor FH für den Lehrkörper der Fachhochschule Westschweiz//Freiburg
+(HES-SO//FR).
+
+15
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+3 50 120
+
+Schuldirektor/in der Mittelschule
 
 30
 
@@ -2631,244 +1627,239 @@ a
 
 3 60
 
-Berater – Schulinspektoren
-Pädagogische Mitarbeiterin/
-Pädagogischer Mitarbeiter
+Berater/innen – Schulinspektorat
 
-19–25
+Art. A2-21
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Berater/innen – Schulinspektorat»:
+Kodierungen Funktionen
 
-a
+Klassen Status
 
-010
+3 60 010
 
-28–29
+Pädagogische Mitarbeiterin/Pädagogischer Mitarbei- 19–25
+ter
 
-12
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-020
-
-Pädagogische Beraterin/Pädagogischer Berater
-
-21
-
-030
-050
-
-…
-…
-
-070
+3 60 070
 
 Berufs-, Studien- und Laufbahnberater/in
 
 22
 
-090
+3 60 090
 
 Schulverwalter/in
 
 19–24
 
-110
+3 60 110
 
 Schulinspektor/in
 
 26–29
 
-130
+a
 
-Orientierungsschuldirektor/in
+a
 
-26–27
+3 70 Konservatorium Freiburg (KF)
+Art. A2-22
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Konservatorium Freiburg (KF)»:
+Kodierungen
 
-150
+Funktionen
 
-Berufsschuldirektor/in
+Klassen
 
-25–28
+Status
 
-170
-
-Mittelschuldirektor/in
-
-28–29
-
-3 70
-
-Konservatorium
-
-010
-
-Instrumentallehrer/in, nicht diplomiert
-
-11–16
-
-030
+3 70 030
 
 Lehrer/in am Konservatorium
 
 17–20
 
-070
-
-…
-
-090
-
-Musikalische Beraterin/Musikalischer Berater
+a
 
 3 80
 
 Universität (Uni)
 
-010
+Art. A2-23
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Universität (Uni)»:
+Kodierungen Funktionen
+
+Klassen Status
+
+3 80 010
 
 Sportlehrer/in Uni
 
 23–25
 
-030
+3 80 030
 
 Oberassistent/in Uni
 
 25
 
-040
+3 80 040
 
-Lehr– und Forschungsrat/rätin Uni
+Lehr– und Forschungsrätin/Lehr- und Forschungsrat
+Uni
 
 28
 
-050
+3 80 050
 
 Lektor/in
 
 23–27
 
-070
+16
 
-Wissenschaftliche/r Institutsmitarbeiter/in
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
+
+Klassen Status
+
+3 80 070
+
+Wissenschaftliche Institutsmitarbeiterin/Wissenschaftlicher Institutsmitarbeiter
 
 19–23
 
-080
+3 80 080
 
 Fakultätsverwalter/in
 
 22–24
 
-090
-
-Adjunkt/in des Institutsdirektors Uni
-
-25–26
-
-110
+3 80 110
 
 Institutsdirektor/in Uni
 
 31
 
-130
+3 80 130
 
-Professeur associé/e
+Assoziierte Professorin/Assoziierter Professor
 
 31
 
-140
+3 80 140
 
-Ausserordentliche/r Professor/in
+Ausserordentliche Professorin/Ausserordentlicher
+Professor
 
 35
 
-150
+3 80 150
 
-Ordentliche/r Professor/in
+Ordentliche Professorin/Ordentlicher Professor
 
 36
 
 4 00
 
-Handwerk und Betrieb
+HANDWERK UND BETRIEB
 
 4 10
 
 Handwerk
 
-010
+Art. A2-24
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Handwerk»:
+Kodierungen Funktionen
 
-…
+Klassen Status
 
-030
-050
+4 10 030
 
 Spezialhandwerker/in
-Qualifizierte/r Handwerker/in
-13
-
-a
-
-a
-
-25
 
 04–06
+
+a
+
+4 10 050
+
+Qualifizierte Handwerkerin/Qualifizierter Handwerker
+
 08–10
 
 a
-a
 
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-070
+4 10 070
 
 Vorarbeiter/in
 
 13–15
 
-090
-4 15
+4 10 090
 
 Werkstattchef/in
-Magaziner
 
 13–15
 
-010
+4 15 Lagerpersonal
+Art. A2-25
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Lagerpersonal»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+4 15 010
 
 Materialverwalter/in
 
 07–09
 
-030
+4 15 030
 
 Magaziner/in
 
 07–09
 
-050
+4 15 050
 
 Chefmagaziner/in
 
 10–12
 
+17
+
+Status
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
 4 20
 
 Hauswirtschaftspersonal
 
-010
+Art. A2-26
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Hauswirtschaftspersonal»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+4 20 010
 
 Hausangestellte/r
 
@@ -2876,7 +1867,7 @@ Hausangestellte/r
 
 a
 
-030
+4 20 030
 
 Lingerieangestellte/r
 
@@ -2884,7 +1875,7 @@ Lingerieangestellte/r
 
 a
 
-050
+4 20 050
 
 Cafeteriaangestellte/r
 
@@ -2892,41 +1883,44 @@ Cafeteriaangestellte/r
 
 a
 
-070
+4 20 070
 
-Gouvernante
+Gouvernante/Housekeeper
 
 08–12
-
-090
-
-Hausbeamtin
-
-17–19
 
 4 25
 
 Gebäudeunterhalt
 
-010
+Art. A2-27
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Gebäudeunterhalt»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+4 25 010
 
 Reinigungspersonal
 
 03–05
 
-030
+4 25 030
 
 Hilfshauswart/in
 
 04–06
 
-050
+4 25 050
 
 Hauswart/in
 
 11
 
-070
+4 25 070
 
 Chefhauswart/in
 
@@ -2934,116 +1928,112 @@ Chefhauswart/in
 
 4 30
 
-Strassenunterhalt
-
-010
-
-Strassenwärter/in
-
-030
-
-...
-
-050
-070
+Status
 
 a
+
+Strassenunterhalt
+
+Art. A2-28
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Strassenunterhalt»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+4 30 010
+
+Strassenwärter/in
 
 06–08
 
 a
 
-Chauffeur–Strassenwärter/in
+4 30 050
+
+Chauffeur/in–Strassenwärter/in
 
 09
 
 a
 
-Chauffeur–Maschinist/in
+4 30 070
+
+Chauffeur/in-Maschinist/in
 
 09
 
 a
 
-090
-
-Stellvertretende/r Equipenchef/in
-
-08–10
-
-110
+4 30 110
 
 Equipenchef/in
 
 12
 
-130
-
-Betriebschef/in
-
-13–15
-
-4 35
-
-Archäologie (AAFR)
-
-010
-
-Ausgrabungsarbeiter/in
-
-05–07
-
 a
 
-030
+18
 
-Restaurator/in AAFR
+122.72.21
 
-08–10
-
-a
+Personnel de l'Etat, classification des fonctions – O
 
 4 40
 
 Aufsicht
 
-010
-020
+Art. A2-29
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Aufsicht»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+4 40 010
 
 Wildhüter/in-Fischereiaufseher/in
-Aufseher/in in den Naturschutzgebieten
 
 14–15
+
+a
+
+4 40 020
+
+Aufseher/in in den Naturschutzgebieten
+
 13–14
 
-a
-
-14
-
-a
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-030
+4 40 030
 
 Museumsaufseher/in
 
 08–10
 
-a
-
-050
 4 45
 
-…
+a
+
 Forstwesen
 
-010
+Art. A2-30
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Forstwesen»:
+Kodierungen
+
+Funktionen
+
+Klassen Status
+
+4 45 010
 
 Forstarbeiter/in
 
@@ -3051,41 +2041,49 @@ Forstarbeiter/in
 
 a
 
-030
+4 45 030
+
+Qualifizierte Forstwartin/Qualifizierter Forstwart
 
 10
 
 a
 
+4 45 050
+
+Spezialisierte Forstwartin/Spezialisierter Forstwart
+
 11
 
 a
 
-070
+4 45 070
 
-Qualifizierte
-Forstwartin/Qualifizierter
-Forstwart
-Spezialisierte
-Forstwartin/Spezialisierter
-Forstwart
 Equipenchef/in (Forstwart/in)
 
 12
 
 a
 
-090
+4 45 090
 
-Forstwart-Vorarbeiter/in
+Forstwart/in-Vorarbeiter/in
 
 14
 
-4 50
+4 50 Küchenpersonal
+Art. A2-31
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Küchenpersonal»:
+Kodierungen
 
-Küchenpersonal
+Funktionen
 
-010
+Klassen
+
+Status
+
+4 50 010
 
 Küchenangestellte/r
 
@@ -3093,23 +2091,23 @@ Küchenangestellte/r
 
 a
 
-030
+4 50 030
 
-Koch/Köchin
+Köchin/Koch
 
 08–12
 
 b
 
-050
+4 50 050
 
-Koch/Köchin sous–chef
+Köchin Sous–Cheffe/Koch Sous-Chef
 
 13
 
 a
 
-070
+4 50 070
 
 Küchenchef/in
 
@@ -3117,195 +2115,175 @@ Küchenchef/in
 
 a
 
-4 60
+19
 
-Zeughaus (ZGH)
+122.72.21
 
-010
+Personnel de l'Etat, classification des fonctions – O
 
-Betriebsangestellte/r ZGH
-
-04–05
-
-030
-
-Spezialisierte/r Betriebsangestellte/r ZGH
-
-06–09
-
-050
-
-Qualifizierte/r Handwerker/in ZGH
-
-08–12
-
-070
-
-Stellvertretende/r Betriebsvorarbeiter/in ZGH
-
-11–13
-
-090
-
-Betriebsvorarbeiter/in ZGH
-
-12–15
-
-5 00
+5 00 TECHNISCH–WISSENSCHAFTLICHER BEREICH
 5 10
 
-Technisch–wissenschaftlicher Bereich
-Allgemeiner
-technisch–wissenschaftlicher
-Bereich
+Allgemeiner technisch–wissenschaftlicher Bereich
 
-010
+Art. A2-32
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Allgemein technisch-wissenschaftlicher Bereich»:
+Kodierungen Funktionen
+
+Klassen Status
+
+5 10 010
 
 Technische/r Angestellte/r
 
 06–08
 
-030
+5 10 030
 
 Qualifizierte/r technische/r Angestellte/r
 
 08–10
 
-050
+5 10 050
 
 Zeichner/in
 
 08–12
 
-070
+5 10 070
 
-Naturwissenschaftliche
-Präparatorin/Naturwissenschaftlicher Präparator
+Naturwissenschaftliche Präparatorin/Naturwissenschaftlicher Präparator
 
 10–11
 
-080
+5 10 080
 
 Human Präparator/in
 
 10–13
 
-090
-110
+5 10 090
 
-Technische/r Assistent/in
-Technische/r Sachbearbeiter/in
+Technische Assistentin/Technischer Assistent
 
 12–14
+
+5 10 110
+
+Technische Sachbearbeiterin/Technischer Sachbearbeiter
+
 12–14
-
-050
-
-15
 
 a
 
-a
+5 10 130
 
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-130
-
-Höhere/r technische/r Sachbearbeiter/in
+Höhere technische Sachbearbeiterin/Höherer technischer Sachbearbeiter
 
 16–18
 
-150
-170
+b
 
-Dipl. Bauführer/in
-Technische/r Chef/in
+5 10 170
+
+Technische Chefin/Technischer Chef
 
 16–18
-16–18
 
-190
+5 10 190
 
 Techniker/in
 
 12–14
 
-210
-
-Techniker/in TS
-
-16–18
-
-220
+5 10 220
 
 Arbeitsinspektor/in
 
 17–21
 
-230
+5 10 230
 
-Dipl. technische/r Sachbearbeiter/in B
+Dipl. technische Sachbearbeiterin B/Dipl. technischer Sachbearbeiter B
 
 16–18
 
 a
 
-240
+5 10 240
 
-Dipl. technische/r Sachbearbeiter/in A
+Dipl. technische Sachbearbeiterin A/Dipl. technischer Sachbearbeiter A
 
 18–20
 
 a
 
-250
-270
+5 10 250
 
-Adjunkt/in des Leiters eines technischen 16–22
+Adjunkt/in der Leiterin/des Leiters eines technischen 16–22
 Dienstes
+
+5 10 270
+
 Leiter/in eines technischen Dienstes
+
 18–24
 
-290
+5 10 290
 
 Sektionschef/in FH – Sektorchef/in FH
 
-310
+20–24
 
-…
+5 10 330
 
-330
+Sektionschef/in ETH/HS – Sektorchef/in ETH/HS
+
+24–28
+
+20
+
+a
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
 5 15
 
-Sektionschef/in
-ETH/HS –
-ETH/HS
-Fahrzeug- und Führerprüfungen
+Amt für Strassenverkehr und Schifffahrt (ASS)
 
-010
+Art. A2-33
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Amt für Strassenverkehr und Schifffahrt (ASS)»:
+Kodierungen
 
-Verkehrsexpertin/experte
+Funktionen
+
+Klassen
+
+Status
+
+5 15 010
+
+Verkehrsexpertin/Verkehrsexperte
 
 12–13
 
 b
 
-030
+5 15 030
 
-Verkehrshauptexpertin/hauptexperte
+Verkehrshauptexpertin/Verkehrshauptexperte
 
 14–15
 
 b
 
-050
+5 15 050
 
-Verkehrschefexpertin/chefexperte
+Verkehrschefexpertin/Verkehrschefexperte
 
 16–18
 
@@ -3313,110 +2291,109 @@ Verkehrschefexpertin/chefexperte
 
 Museum – Denkmalpflege
 
-010
+Art. A2-34
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Museum – Denkmalpflege»:
+Kodierungen
 
-Redaktor/in des Inventars
+Funktionen
 
-20
+Klassen
 
-030
+5 20 030
 
 Inventarleiter/in – Redaktor/in
 
 22–24
 
-050
+5 20 050
 
 Kunstrestaurator/in
 
 18–20
 
-070
-
-…
-
 5 25
+
+Status
 
 Archäologie (AAFR)
 
-010
+Art. A2-35
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Archäologie
+(AAFR)»:
+Kodierungen Funktionen
 
-Ausgrabungstechniker/in
-Spezialisierte Ausgrabungstechnikerin/
-Spezialisierter Ausgrabungstechniker
+Klassen Status
 
-13
+5 25 020
 
-030
+Spezialisierte Ausgrabungstechnikerin/Spezialisierter 16
+Ausgrabungstechniker
 
-Wissenschaftliche Assistentin/
-Wissenschaftlicher Assistent AAFR
+5 25 030
+
+Wissenschaftliche Assistentin/Wissenschaftlicher
+Assistent AAFR
 
 18–20
 
-050
-5 30
+5 25 050
 
 Sektorchef/in AAFR
-Forstwesen
 
 22–24
 
-020
+21
 
-16
-
-b
-
-20–24
-
-Sektorchef/in 24–28
-
-a
-
-16
 a
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
+Personnel de l'Etat, classification des fonctions – O
 
-KL
+5 30
 
-010
+Forstwesen
+
+Art. A2-36
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Forstwesen»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+5 30 010
 
 Förster/in
 
 15–16
 
-030
-5 35
+a
+
+5 30 030
 
 Kreisforstingenieur/in
-Laboratorium
 
 28
 
-010
+5 35 Laboratorium
+Art. A2-37
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Laboratorium»:
+Kodierungen
 
-Laborgehilfe/in
+Funktionen
 
-03–05
+Klassen
 
-030
+Status
 
-Hilfslaborant/in
-
-06–08
-
-050
-
-Laborist/in
-
-10–12
-
-070
+5 35 070
 
 Laborant/in
 
@@ -3424,7 +2401,7 @@ Laborant/in
 
 a
 
-090
+5 35 090
 
 Fachlaborant/in
 
@@ -3432,7 +2409,7 @@ Fachlaborant/in
 
 a
 
-110
+5 35 110
 
 Cheflaborant/in
 
@@ -3440,29 +2417,7 @@ Cheflaborant/in
 
 a
 
-130
-
-Lebensmittelkontrolleur/in
-
-16–18
-
-a
-
-140
-
-18–20
-
-a
-
-150
-
-Kantonale Lebensmittelinspektorin/
-Kantonaler Lebensmittelinspektor
-Laborchef/in HTL
-
-20–24
-
-170
+5 35 170
 
 Laborchef/in ETH/HS
 
@@ -3470,454 +2425,303 @@ Laborchef/in ETH/HS
 
 5 37
 
-Veterinäramt
+Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW)
 
-020
-030
+Art. A2-38
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW)»:
+Kodierungen Funktionen
 
-Amtliche
-Fachassistentin/Amtlicher
-Fachassistent Fleischuntersuchung
+Klassen Status
+
+5 37 020
+
+Amtliche Fachassistentin/Amtlicher Fachassistent
+Fleischuntersuchung
+
+12–14
+
+5 37 040
+
+Lebensmittelkontrolleur/in
+
+16–18
+
+a
+
+5 37 060
+
+Kantonale Lebensmittelinspektorin/Kantonaler
+Lebensmittelinspektor
+
+18–20
+
+a
+
+5 37 110
+
 Amtliche Tierärztin/Amtlicher Tierarzt
 
 22–24
 
-050
+5 37 120
 
 Cheftierärztin/Cheftierarzt eines Standorts
 
 26–27
 
-5 40
+22
 
-Zivilschutz (ZS)
+122.72.21
 
-010
-
-Instruktor/in ZS
-
-030
-
-…
-
-050
-
-…
-
-070
-
-…
-
-090
-
-…
+Personnel de l'Etat, classification des fonctions – O
 
 5 50
 
 Grangeneuve
 
-010
+Art. A2-39
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Grangeneuve»:
+Kodierungen Funktionen
 
-Werklehrer/in Grangeneuve
-Hauswirtschaftliche Beraterin/
-Hauswirtschaftlicher Berater
+Klassen Status
 
-030
-050
-070
+5 50 030
 
-Vorsteher/in
-der
-Hauswirtschaftsschule
-...
+Hauswirtschaftliche Beraterin/Hauswirtschaftlicher
+Berater
 
-12–14
-
-14–16
-
-landwirtschaftlichen
-
-17
-
-a
-
-b
-
-09–15
 16–18
-19
 
-a
+5 50 150
 
-122.72.21
+Stellvertretende Betriebsleiterin /Stellvertretender
+Betriebsleiter Grangeneuve
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
+15–19
 
-KL
+5 50 170
 
-090
-
-Käsereiinspektor/in
-
-16–20
-
-110
-130
-
-Werkstattmeister/in Grangeneuve
-Chef/in des Gemüsebaus Grangeneuve
-
-19
-20
-
-150
-170
-
-Stellvertretende
-Betriebsleiterin
-Stellvertretender Betriebsleiter Grangeneuve
 Betriebsleiter/in Grangeneuve
 
-190
+17–21
 
-Techniker/in Grangeneuve
+5 50 210
 
-10–12
-
-210
-
-Höhere technische Mitarbeiterin / Höherer
-technischer Mitarbeiter Grangeneuve
-Ingenieur/in Grangeneuve
-Wissenschaftliche
-Mitarbeiterin/Wissenschaftlicher Mitarbeiter
-Grangeneuve
+Höhere technische Sachbearbeiterin / Höherer technischer Sachbearbeiter Grangeneuve
 
 15–18
 
-230
-250
+5 50 230
 
-/ 15–19
-17–21
+Ingenieur/in Grangeneuve
 
 18–23
 
 a
+
+5 50 250
+
+Wissenschaftliche Mitarbeiterin/Wissenschaftlicher
+Mitarbeiter Grangeneuve
 
 20–25
 
 a
 
-270
+5 50 270
 
-Adjunkt/in des Stationschefs Grangeneuve
+Adjunkt/in der Stationschefin/des Stationschefs
+Grangeneuve
 
 28
 
-290
+5 50 290
 
 Stationschef/in Grangeneuve
 
 29
 
-310
+5 50 310
 
-Stellvertretende Direktorin / Stellvertretender
-Direktor Grangeneuve
+Stellvertretende Direktorin / Stellvertretender Direktor Grangeneuve
 
 31
 
-5 55
-
-Kantonale Gebäudeversicherung (KGV)
-
-010
-
-Inspektor/in EHI
-
-17–20
-
-030
-
-Kreis–Feuerinspektor/in
-
-17–20
-
-050
-
-Adjunkt/in des Kantonsinspektors KGV
-
-20–22
-
-070
-
-Schadeninspektor/in
-
-22–24
-
-090
-
-Technische/r Feuerwehrinspektor/in
-
-22–24
-
-110
-
-Kantonsinspektor/in EHI
-
-23–25
-
-130
-
-Kantonale/r Feuerinspektor/in
-
-24–26
-
 5 60
+
+a
 
 Informatik
 
-010
+Art. A2-40
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Informatik»:
+Kodierungen Funktionen
 
-ICT-Helpdesk-Mitarbeiter/in
+Klassen Status
+
+5 60 010
+
+ICT Helpdesk Mitarbeiter/in
 
 10–12
 
-020
+5 60 020
 
-ICT-Techniker/in
+ICT Techniker/in
 
 10–16
 
-030
+5 60 030
 
-ICT System Controller
+ICT System Controller/in
 
 14–17
 
-040
+5 60 040
 
-ICT-System-Administrator/in
+ICT System Administrator/in
 
 12–17
 
-050
-060
+5 60 050
 
-Applikations-Manager/in
-ICT-Service-Manager/in
+ICT Applikationsmanager/in
 
 16–21
+
+5 60 060
+
+ICT Servicemanager/in
+
 19–21
-18
 
-122.72.21
+5 60 110
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-070
-
-…
-
-090
-110
-
-…
-ICT-Test-Analytiker/in
+ICT Testanalytiker/in
 
 14–18
 
-120
+5 60 120
 
 Wirtschaftsinformatiker/in
 
 16–20
 
-130
-
-ICT-Testmanager/in
-
-16–20
-
-140
-
-Software-Ingenieur/in
-
-17–23
-
-150
-
-ICT-System-Ingenieur/in
-
-18–23
-
-160
-
-Data scientist
-
-17–23
-
-170
-
-…
-
-190
-
-…
-
-210
-
-…
-
-220
-
-Projektleiter/in
-
-230
-
-…
-
-250
-
-…
-
-270
-
-…
-
-290
-
-…
-
-20–24
-
-310
-
-ICT-Qualitätsmanager/in
-
-18–20
-
-320
-
-ICT-Sicherheitsbeauftragte/r
-
-21–25
-
-330
-
-…
-
-340
-
-ICT-Architekt/in
-
-350
-
-...
-
-370
-
-...
-
-390
-
-…
-
-410
-
-…
-
-430
-
-...
-
-440
-
-Sektorchef/in ITA
-
-450
-
-...
-
-470
-
-...
-
-21–25
-
-18–24
-
-490
-
-Adjunkt/in des Sektionschefs ITA
-
-24–26
-
-510
-510
-
-Sektionschef/in ITA
-Sektionschef/in ITA
-
-27–28
-27–28
-19
+23
 
 122.72.21
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
 
-KL
+Klassen Status
 
-6 00
+5 60 130
 
-Spital– und Sozialwesen
+ICT Testmanager/in
 
+16–20
+
+5 60 140
+
+Software Ingenieur/in
+
+17–23
+
+5 60 150
+
+ICT System Ingenieur/in
+
+18–23
+
+5 60 160
+
+Data Scientist
+
+17–23
+
+5 60 220
+
+ICT Projektleiter/in
+
+20–24
+
+5 60 310
+
+ICT Qualitätsmanager/in
+
+18–20
+
+5 60 320
+
+ICT Sicherheitsbeauftragte/r
+
+21–25
+
+5 60 340
+
+ICT Architekt/in
+
+21–25
+
+5 60 440
+
+Sektorchef/in ITA
+
+18–24
+
+5 60 490
+
+Adjunkt/in der Sektionschefin/des Sektionschefs ITA 24–26
+
+5 60 510
+
+Sektionschef/in ITA
+
+27–28
+
+6 00 SPITAL– UND SOZIALWESEN
 6 10
-010
 
 Spitalexternes Personal
-Studentenheimbetreuer/in
 
-10
+Art. A2-41
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozialwesen» für den Unterbereich «Spitalexternes Personal»:
+Kodierungen Funktionen
 
-020
+Klassen Status
+
+6 10 020
 
 Fachfrau/Fachmann Betreuung
 
 10
 
-030
-
-…
-
-040
+6 10 040
 
 Kindererzieher/in
 
 14
 
-050
+6 10 050
 
-Dipl. Krankenschwester/pfleger SRK
+Dipl. Krankenschwester/Krankenpfleger SRK
 
 14
 
-070
+6 10 070
 
-Gesundheitsschwester/pfleger
+Gesundheitsschwester/Gesundheitspfleger
 
 18
 
 a
 
-090
+6 10 090
 
 Schwangerschafts- und Sexualberater/in
 
@@ -3925,7 +2729,7 @@ Schwangerschafts- und Sexualberater/in
 
 a
 
-110
+6 10 110
 
 Sexualpädagogin/Sexualpädagoge
 
@@ -3933,29 +2737,21 @@ Sexualpädagogin/Sexualpädagoge
 
 a
 
-130
+6 10 130
 
-Sozialarbeiter/in
+Sozialmitarbeiter/in
 
 13
 
-150
-
-…
-
-160
+6 10 160
 
 Sozialarbeiter/in
-
-170
-
-...
-
-190
 
 18–20
 
 a
+
+6 10 190
 
 Logopädin/Logopäde
 
@@ -3963,7 +2759,7 @@ Logopädin/Logopäde
 
 a
 
-210
+6 10 210
 
 Psychomotoriktherapeut/in
 
@@ -3971,15 +2767,15 @@ Psychomotoriktherapeut/in
 
 b
 
-230
+6 10 230
 
-Psychologe/in
+Psychologin/Psychologe
 
 21–22
 
 a
 
-250
+6 10 250
 
 Fachpsychologin/Fachpsychologe
 
@@ -3987,27 +2783,41 @@ Fachpsychologin/Fachpsychologe
 
 a
 
-270
+6 10 270
 
-Arzt/Ärztin im Vollamt
+Ärztin/Arzt im Vollamt
 
 27–31
 
-290
+24
 
-Stellvertretende/r Chefarzt/ärztin
+122.72.21
 
-30–33
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
 
-310
-
-...
+6 10 290
 
 6 20
 
+Klassen Status
+
+Stellvertretende Chefärztin/Stellvertretender Chefarzt 30–33
+
 Schulzahnpflege
 
-010
+Art. A2-42
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozialwesen» für den Unterbereich «Schulzahnpflege»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
+
+6 20 010
 
 Dentalassistent/in
 
@@ -4015,7 +2825,7 @@ Dentalassistent/in
 
 a
 
-020
+6 20 020
 
 Schulzahnpflegeassistent/in
 
@@ -4023,19 +2833,19 @@ Schulzahnpflegeassistent/in
 
 a
 
-030
+6 20 030
 
-Zahnarzt/ärztin
+Zahnärztin/Zahnarzt
 
 30
 
-040
+6 20 040
 
-Kieferorthopäde/in
+Kieferorthopädin/Kieferorthopäde
 
 31–33
 
-050
+6 20 050
 
 Dentalhygieniker/in
 
@@ -4046,83 +2856,104 @@ Dentalhygieniker/in
 Spitalpersonal
 
 6 31
-010
 
-Ärzte
-Arzt/Ärztin im Vollamt
+Ärztinnen/Ärzte
+
+Art. A2-43
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozialwesen» für den Unterbereich «Ärztinnen/Ärzte»:
+1
+
+Kodierungen
+
+Funktionen
+
+Klassen
+
+6 31 010
+
+Ärztin/Arzt im Vollamt
 
 27–31
 
-20
+6 31 040
 
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
+Chefärztin-Vizedirektorin/Chefarzt-Vizedirektor
 
 34–35
 
 6 32
 
-Chefarzt-Vizedirektor/
-Chefärztin-Vizedirektorin
-Apotheker – Chemiker
+Status
 
-010
+Apotheker/innen – Chemiker/innen
+
+Art. A2-44
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozialwesen» für den Unterbereich «Apotheker/innen – Chemiker/innen»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+6 32 010
 
 Apotheker/in
 
 20–21
 
-030
+6 32 030
 
 Chefapotheker/in
 
 30–33
 
-050
+25
 
-Biochemiker/in
+Status
 
-30–33
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
 
 6 33
 
 Pflegepersonal
 
-010
+Art. A2-45
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozialwesen» für den Unterbereich «Pflegepersonal»:
+Kodierungen Funktionen
 
-…
+Klassen Status
 
-020
+6 33 020
 
 Pflegehelfer/in
 
 06
 
-030
+6 33 030
 
 Pflegeassistent/in
 
 07
 
-040
+6 33 040
 
 Fachfrau/Fachmann Hauswirtschaft
 
 08
 
-050
+6 33 050
 
-Nurse
+Kinderpfleger/in
 
 08
 
 a
 
-060
+6 33 060
 
 Fachfrau/Fachmann Gesundheit
 
@@ -4130,7 +2961,7 @@ Fachfrau/Fachmann Gesundheit
 
 a
 
-070
+6 33 070
 
 Krankenpfleger/in FA SRK
 
@@ -4138,74 +2969,68 @@ Krankenpfleger/in FA SRK
 
 a
 
-080
+6 33 080
 
 Assistent/in Gesundheit und Soziales
 
 07
 
-090
+6 33 110
 
-11
-
-a
-
-110
-
-Krankenpfleger/in FA SRK
-mit Sonderausbildung
 Hebamme/Entbindungspfleger
 
 17
 
 a
 
-130
+6 33 130
 
-Dipl. Pflegefachfrau/fachmann I
+Dipl. Pflegefachfrau/Pflegefachmann I
 
 12–14
 
 a
 
-150
+6 33 150
 
-Pflegefachfrau/fachmann
+Pflegefachfrau/Pflegefachmann
 
 17
 
 a
 
-170
-180
+6 33 170
+
+Pflegefachfrau/Pflegefachmann mit Fachausbildung
 
 18–19
+
+a
+
+6 33 180
+
+Dipl. Pflegeexpertin/dipl. Pflegeexperte NDS HF
+
 20
 
 a
+
+6 33 210
+
+Stellvertretende Stationsleiterin/Stellvertretender Sta- 19–21
+tionsleiter
+
 a
 
-19–21
+6 33 230
 
-a
-
-230
-
-Pflegefachfrau/fachmann mit Fachausbildung
-Dipl. Pflegeexpertin/dipl. Pflegeexperte NDS HF
-Stellvertretende Stationsleiterin/
-Stellvertretender Stationsleiter
 Stationsleiter/in
 
 21–23
 
 a
 
-250
-
-...
-
-260
+6 33 260
 
 Lehrer/in für Krankenpflege
 
@@ -4213,7 +3038,7 @@ Lehrer/in für Krankenpflege
 
 a
 
-270
+6 33 270
 
 Ausbildungsverantwortliche/r
 
@@ -4221,141 +3046,106 @@ Ausbildungsverantwortliche/r
 
 a
 
-290
+6 33 310
 
-Leiter/in Spitalhygiene
-Stellvertretende
-Pflege/Stellvertretender
+Stellvertretende Leiterin Pflege/Stellvertretender
 Leiter Pflege einer Klinik/Abteilung
 
-17–18
-
-040
-
-210
-
-310
-
-21
-
-Leiterin 21–22
+21–22
 
 a
 
-122.72.21
+6 33 330
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
+Leiter/in Pflege einer Klinik/Abteilung
 
 23–25
 
-380
+a
 
-Leiterin Pflege/Leiter Pflege
-einer Klinik/Abteilung
+6 33 380
+
 Leiter/in Pflegedienst eines FSN-Standorts
 
 25–29
 
-390
-
-Leiter/in des Pflegedienstes
-
-27–29
+a
 
 6 34
-010
 
-Medizinisch–technisches und therapeutisches
-Personal
-Beschäftigungshilfe
+Medizinisch–technisches und therapeutisches Personal
 
-06–07
+Art. A2-46
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozialwesen» für den Unterbereich «Medizinisch-technisches und therapeutische Personal»:
 
-030
+26
 
-Hilfsbetreuer/in
+122.72.21
 
-06–07
+Personnel de l'Etat, classification des fonctions – O
+Kodierungen Funktionen
 
-040
+Klassen Status
 
-Sterilisationsfachfrau/-fachmann
+6 34 040
+
+Sterilisationsfachfrau/Sterilisationsfachmann
 
 05–06
 
 a
 
-050
+6 34 050
+
+Fachfrau/Fachmann Apotheke
 
 11
 
 a
 
-06–07
+6 34 060
 
-a
+Technische Assistentin/Technischer Assistent im OP 06–07
 
-070
-
-Pharmaassistent/in
-Technische Assistentin/Technischer Assistent
-im OP
-Pathologiegehilfe/in
-
-090
-
-Werkstattbetreuer/in
-
-10–12
-
-110
-
-Sozialbetreuer/in
-
-10–12
-
-130
+6 34 130
 
 Beschäftigungstherapeut/in
 
 10–12
 
-150
+6 34 160
 
-Laborangestellte/r
-
-06–08
-
-160
-
-Medizinische Praxisassistentin/
-Medizinischer Praxisassistent
+Medizinische Praxisassistentin/Medizinischer Praxisassistent
 
 11–12
 
-170
+6 34 170
+
+Medizinische Laborantin/Medizinischer Laborant
 
 13–14
 
-190
+6 34 180
 
-Medizinische
-Laborantin/Medizinischer
-Laborant
-Biomedizinische Analytikerin/
-Biomedizinischer Analytiker
-Masseur/euse
+Biomedizinische Analytikerin/Biomedizinischer
+Analytiker
 
-210
+15–16
+
+6 34 190
+
+Masseurin/Masseur
+
+12
+
+6 34 210
 
 Ernährungsberater/in
 
 16
 
-230
+6 34 230
 
 Ergotherapeut/in
 
@@ -4363,7 +3153,7 @@ Ergotherapeut/in
 
 a
 
-250
+6 34 250
 
 Physiotherapeut/in
 
@@ -4371,108 +3161,112 @@ Physiotherapeut/in
 
 a
 
-260
+6 34 260
 
-Technische Operationsfachfrau/
-Technischer Operationsfachmann
-Röntgentechniker/in
-
-16
+Technische Operationsfachfrau/Technischer Operati- 16
+onsfachmann
 
 a
+
+6 34 270
+
+Röntgentechniker/in
 
 17
 
 a
 
-330
-
-060
-
-180
-
-270
-310
-330
-
-a
-
-06–09
-
-a
-
-15–16
-12
+6 34 310
 
 Techniker/in-Therapeut/in mit Fachausbildung
+
 18–19
-Adjunkt/in
-der Chefin/des Chefs eines 18–21
-medizinisch-technischen Sektors
-22
+
+6 34 330
+
+Adjunkt/in der Chefin/des Chefs eines medizinischtechnischen Sektors
+
+18–21
 
 a
 
-a
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-350
+6 34 350
 
 Chef/in eines medizinisch-technischen Sektors
 
 20–23
 
-370
+a
+
 6 35
 
-…
+a
+
+a
+
 Betriebs– und Hauswirtschaftspersonal
 
-010
+Art. A2-47
+1
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozialwesen» für den Unterbereich «Betriebs- und Hauswirtschaftspersonal»:
+Kodierungen
+
+Funktionen
+
+Klassen
+
+6 35 010
 
 Verkäufer/in
 
 06–08
 
-030
+6 35 090
 
-Briefträger/in
+Hauswirtschafter/in
 
-08–12
+17–20
 
-050
-
-Nachtportier
-
-08–12
-
-070
-
-Stellvertretende Hausbeamtin
-
-14–15
-
-090
-
-Hausbeamtin
-
-19–20
-
-110
-130
+6 35 110
 
 Betriebsleiter/in
-Technische/r Vizedirektor/in
 
 16–20
-27–29
 
-23
+27
 
-a
+Status
+
+Personnel de l'Etat, classification des fonctions – O
+
+122.72.21
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+29.11.2022
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2023
+2022_122
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+29.11.2022
+
+28
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2023
+2022_122
