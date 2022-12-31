@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.115"
 title: "Besondere Studienordnung für den Master of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/132605/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23620"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ den Berufsfeldern Film und Audiovision ermöglichen.
 2 Angestrebt werden ein individuelles künstlerisches und gestalterisches Vermögen im Umgang mit filmischen Inhalten und Formen
 sowie die Fähigkeit zu professionellem Handeln in einem der Praxisfelder der Filmgestaltung.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 1
 
@@ -140,7 +140,7 @@ Antrag der Prüfungskommission.
 3 Die Studienleitung bestimmt den Termin der fachlichen Eignungsabklärung. In der Regel wird dieser im vorangehenden Semester
 angesetzt.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 3
 
@@ -230,7 +230,7 @@ des anbietenden Studiengangs bewertet.
 sich nach der jeweiligen BSO des Studiengangs, in dem die oder der
 Studierende eingeschrieben ist.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 5
 
@@ -307,7 +307,7 @@ zusammen.
 und des Diplomkolloquiums werden mit der Ausschreibung bekannt
 gegeben.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 7
 
@@ -398,7 +398,7 @@ Dauer des Praktikums vor Praktikumsbeginn.
 2 Der Inhalt und die Anforderungen des Praktikums werden in
 individuellen Vereinbarungen geregelt.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 9
 
@@ -465,7 +465,7 @@ G. Diplom
 ECTS-Punkte nachgewiesen werden können und die Diplomarbeit
 sowie das Diplomkolloquium mit mindestens dem Buchstaben E bewertet wurden.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 11
 
@@ -474,8 +474,8 @@ sowie das Diplomkolloquium mit mindestens dem Buchstaben E bewertet wurden.
 Besondere Studienordnung für den Master of Arts in Film
 
 2 Zuständig für die Erteilung des Diploms ist die Departementsleitung auf Antrag der Studienleitung.
-3 Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH
-in Film, Praxisfeld [gewähltes Praxisfeld]» abgeschlossen.
+3 Der Masterstudiengang wird mit dem Titel «Master of Arts ZHdK
+in Film, Praxisfeld [gewähltes Praxisfeld]» abgeschlossen.4
 
 H. Produktion
 Rechte
@@ -521,7 +521,9 @@ dem Herbstsemester 2021/22 beginnen.
 
 OS 73, 216; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 2 Inkrafttreten: 1. August 2018.
-3 LS 414.262.
-1. 7. 18 - 101
+3 Obsolet.
+4 Fassung gemäss B vom 24. August 2022 (OS 77, 574; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
+1. 1. 23 - 119
 
 13
