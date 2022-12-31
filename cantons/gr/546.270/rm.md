@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211697/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245010/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala da
 sustegn * (DEtLS)
-dals 08-11-2005 (versiun dals 01-01-2022)
+dals 08-11-2005 (versiun dals 01-01-2023)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
@@ -76,27 +76,27 @@ pauschala per mais
 
 1 persuna
 
-fr. 1006.– *
+fr. 1031.– *
 
 2 persunas
 
-fr. 1539.– *
+fr. 1577.– *
 
 3 persunas
 
-fr. 1871.– *
+fr. 1918.– *
 
 4 persunas
 
-fr. 2153.– *
+fr. 2206.– *
 
 5 persunas *
 
-fr. 2435.– *
+fr. 2495.– *
 
 per mintga ulteriura persuna *
 
-fr. 204.– *
+fr. 209.– *
 
 Art. 4
 Import d'entrada liber da taglia
@@ -268,8 +268,8 @@ d'urgenza al sustegn tar il return en il stadi da domicil, da segiurn u d'origin
 Questa disposiziun vala er per persunas che tschertgan lavur tenor l'artitgel 2 alinea
 1 agiunta I tar la cunvegna dals 21 da zercladur 1999 tranter la confederaziun svizra
 e la communitad europeica cun ses stadis commembers davart la libra circulaziun da
-persunas1) e tenor l'artitgel 2 alinea 1 agiunta K supplement 1 tar la convenziun dals
-4 da schaner 1960 per la fundaziun da l'associaziun europeica da commerzi liber 2).
+persunas3) e tenor l'artitgel 2 alinea 1 agiunta K supplement 1 tar la convenziun dals
+4 da schaner 1960 per la fundaziun da l'associaziun europeica da commerzi liber4).
 Art. 11
 Reducziun da prestaziuns da sustegn
 1
@@ -289,14 +289,14 @@ Ils servetschs socials èn obligads d'annunziar directamain a la vischnanca
 cumpetenta las infurmaziuns che pudessan chaschunar ina reducziun da la
 contribuziun da sustegn da las persunas sustegnidas.
 
-2. Pauschalas globalas da la confederaziun per fugitivas e fugitivs
-renconuschids ed admess provisoricamain *
+2. Pauschalas globalas da la confederaziun per fugitivas e
+fugitivs renconuschids ed admess provisoricamain *
 Art. 12a *
 Utilisaziun da las pauschalas globalas
 1
 Las pauschalas globalas che la confederaziun paja al chantun per fugitivas e
 fugitivs renconuschids ed admess provisoricamain tenor l'ordinaziun d'asil 2
-concernent dumondas da finanziaziun3) vegnan utilisadas per:
+concernent dumondas da finanziaziun5) vegnan utilisadas per:
 a)
 ils custs da l'agid social da las vischnancas per fugitivas e fugitivs
 renconuschids ed admess provisoricamain;
@@ -304,9 +304,9 @@ b)
 incumbensas surordinadas da las vischnancas en il sectur da las fugitivas e
 dals fugitivs, che vegnan exequidas tras il chantun.
 
-1)
-2)
 3)
+4)
+5)
 
 CS 0.142.112.681
 CS 0.632.31
@@ -707,6 +707,30 @@ Entrada en vigur
 
 01-01-2022
 
+13-12-2022
+
+01-01-2023
+
+13-12-2022
+
+01-01-2023
+
+13-12-2022
+
+01-01-2023
+
+13-12-2022
+
+01-01-2023
+
+13-12-2022
+
+01-01-2023
+
+13-12-2022
+
+01-01-2023
+
 Element
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
@@ -715,6 +739,24 @@ Art. 1 al. 1
 Art. 2 al. 1, h)
 Art. 2 al. 1, i)
 Art. 8 al. 1
+Art. 3 al. 1, tabella, "1
+persuna" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "2
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "4
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
 Art. 3 al. 1, tabella, "1
 persuna" / "pauschala
 per mais"
@@ -772,6 +814,30 @@ midada
 
 2021-012
 
+midada
+
+2022-045
+
+midada
+
+2022-045
+
+midada
+
+2022-045
+
+midada
+
+2022-045
+
+midada
+
+2022-045
+
+midada
+
+2022-045
+
 9
 
 546.270
@@ -792,6 +858,12 @@ per mais"
 Art. 3 al. 1, tabella, "1
 persuna" / "pauschala
 per mais"
+Art. 3 al. 1, tabella, "1
+persuna" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "2
+persunas" / "pauschala
+per mais"
 Art. 3 al. 1, tabella, "2
 persunas" / "pauschala
 per mais"
@@ -802,6 +874,12 @@ Art. 3 al. 1, tabella, "3
 persunas" / "pauschala
 per mais"
 Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "4
 persunas" / "pauschala
 per mais"
 Art. 3 al. 1, tabella, "4
@@ -821,27 +899,15 @@ per mais"
 Art. 3 al. 1, tabella, "5
 persunas" / "pauschala
 per mais"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
 persuna"
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
 persuna" / ""
-Art. 3 al. 1, tabella, "per
-mintga ulteriura
-persuna" / ""
-Art. 4 al. 1
-Art. 6 al. 1
-Art. 6 al. 1, a)
-Art. 6 al. 1, b)
-Art. 6 al. 1, b)
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 6 al. 3
-Art. 8 al. 1
-Art. 9a
-Art. 9a al. 1
-Art. 9a al. 2
 
 10
 
@@ -895,6 +961,14 @@ midada
 
 2021-012
 
+13-12-2022
+
+01-01-2023
+
+midada
+
+2022-045
+
 25-06-2019
 
 01-01-2020
@@ -911,6 +985,14 @@ midada
 
 2021-012
 
+13-12-2022
+
+01-01-2023
+
+midada
+
+2022-045
+
 25-06-2019
 
 01-01-2020
@@ -927,6 +1009,14 @@ midada
 
 2021-012
 
+13-12-2022
+
+01-01-2023
+
+midada
+
+2022-045
+
 25-06-2019
 
 01-01-2020
@@ -942,6 +1032,14 @@ midada
 midada
 
 2021-012
+
+13-12-2022
+
+01-01-2023
+
+midada
+
+2022-045
 
 15-12-2015
 
@@ -975,6 +1073,14 @@ midada
 
 2021-012
 
+13-12-2022
+
+01-01-2023
+
+midada
+
+2022-045
+
 15-12-2015
 
 01-01-2016
@@ -991,63 +1097,26 @@ midada
 
 2019-008
 
-16-03-2021
-
-01-01-2022
-
-midada
-
-2021-012
-
-12-12-2006
-15-12-2015
-15-12-2015
-12-12-2006
-15-12-2015
-15-12-2015
-12-12-2006
-15-12-2015
-10-11-2020
-24-01-2012
-18-06-2013
-18-06-2013
-
-01-01-2007
-01-01-2016
-01-01-2016
-01-01-2007
-01-01-2016
-01-01-2016
-01-01-2007
-01-01-2016
-01-01-2021
-01-02-2012
-01-08-2013
-01-08-2013
-
-midada
-midada
-aboliziun
-midada
-aboliziun
-midada
-midada
-aboliziun
-midada
-integraziun
-midada
-integraziun
-
-2015-048
-2015-048
-2015-048
-2015-048
-2015-048
-2020-053
--
-
 546.270
 Element
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
+Art. 4 al. 1
+Art. 6 al. 1
+Art. 6 al. 1, a)
+Art. 6 al. 1, b)
+Art. 6 al. 1, b)
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 6 al. 3
+Art. 8 al. 1
+Art. 9a
+Art. 9a al. 1
+Art. 9a al. 2
 Art. 10a
 Art. 10a al. 1
 Art. 10a al. 2
@@ -1071,6 +1140,37 @@ Art. 13
 Art. 13 al. 2
 
 Conclus
+16-03-2021
+
+Entrada en vigur
+01-01-2022
+
+Modificaziun
+midada
+
+Publicaziun en la CUL
+2021-012
+
+13-12-2022
+
+01-01-2023
+
+midada
+
+2022-045
+
+12-12-2006
+15-12-2015
+15-12-2015
+12-12-2006
+15-12-2015
+15-12-2015
+12-12-2006
+15-12-2015
+10-11-2020
+24-01-2012
+18-06-2013
+18-06-2013
 11-12-2007
 25-09-2012
 11-12-2007
@@ -1093,7 +1193,18 @@ Conclus
 15-12-2015
 15-12-2015
 
-Entrada en vigur
+01-01-2007
+01-01-2016
+01-01-2016
+01-01-2007
+01-01-2016
+01-01-2016
+01-01-2007
+01-01-2016
+01-01-2021
+01-02-2012
+01-08-2013
+01-08-2013
 01-01-2008
 01-11-2012
 01-01-2008
@@ -1116,7 +1227,18 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 
-Modificaziun
+midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+integraziun
+midada
+integraziun
 revisiun totala
 midada
 integraziun
@@ -1139,7 +1261,12 @@ integraziun
 midada dal titel
 midada
 
-Publicaziun en la CUL
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2020-053
 2015-016
 2015-048
 2015-048
