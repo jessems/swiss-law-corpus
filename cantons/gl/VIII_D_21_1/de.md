@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/1/versions/1931/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/1/versions/2376/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7063"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 03.05.2015 (Stand 01.01.2016)
+Vom 03.05.2015 (Stand 01.01.2023)
 
 # 1. Allgemeine Bestimmungen
 
@@ -161,7 +161,7 @@ Vom 03.05.2015 (Stand 01.01.2016)
 
 <sup>2</sup> Für quellenbesteuerte Personen mit fremdenpolizeilicher Bewilligung zum Jahresaufenthalt gilt als anrechenbares Einkommen das definitive Bruttoeinkommen des vorletzten Jahres. Liegen diese Angaben nicht vor, kann auf das Bruttoeinkommen des Vorjahres abgestellt werden.
 
-<sup>3</sup> Kinder sowie junge Erwachsene in Ausbildung gemäss Artikel 65 Absatz 1bis KVG haben Anrecht auf die jeweilige halbe Richtprämie, sofern die Berechnung gemäss Artikel 14 Absatz 1 einen tieferen Anspruch auf Prämienverbilligung ergibt und das anrechenbare Einkommen einen vom Landrat festgelegten Grenzbetrag nicht übersteigt. Der Landrat kann den Grenzbetrag abstufen.
+<sup>3</sup> Der Kanton verbilligt die Prämien der Kinder um 80 Prozent und die Prämien der jungen Erwachsenen in Ausbildung um 50 Prozent der jeweiligen Richtprämie, sofern die Berechnung gemäss Artikel 14 Absatz 1 einen tieferen Anspruch auf Prämienverbilligung ergibt und das anrechenbare Einkommen einen vom Landrat festgelegten Grenzbetrag nicht übersteigt. Der Landrat kann den Grenzbetrag abstufen. \*
 
 ## 5.3. Verfahren
 
@@ -197,19 +197,19 @@ Vom 03.05.2015 (Stand 01.01.2016)
 
 ###### Art. 22 Kostenbeteiligung der versicherten Person
 
-<sup>1</sup> Die versicherte Person übernimmt die nicht vom Versicherer gedeckten Pflegekosten, maximal aber 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages. Absatz 2 bleibt vorbehalten.
+<sup>1</sup> Die versicherte Person übernimmt die vom Versicherer nicht gedeckten Pflegekosten, maximal aber 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages. Für Personen bis zum vollendeten 18. Altersjahr wird keine Kostenbeteiligung erhoben. \*
 
-<sup>2</sup> Die Wohngemeinde kann eine tiefere Kostenbeteiligung festlegen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die versicherte Person schuldet die Kostenbeteiligung direkt dem Leistungserbringer.
 
 ###### Art. 23 Restfinanzierung
 
-<sup>1</sup> Die Wohngemeinde übernimmt die nicht vom Versicherer und nicht durch die Kostenbeteiligung der versicherten Person gedeckten Pflegekosten.
+<sup>1</sup> Der Kanton übernimmt die vom Versicherer und durch die Kostenbeteiligung der versicherten Person nicht gedeckten Pflegekosten. \*
 
-<sup>2</sup> Bei stationärer Pflege in einer Einrichtung gemäss Artikel 39 Absatz 3 KVG ausserhalb der Wohngemeinde sind grundsätzlich die Tarif- respektive Finanzierungsvorgaben der Standortgemeinde massgebend. Verbleibt die versicherte Person auf eigenen Wunsch in der Einrichtung, obwohl ihr ein geeigneter Platz in einer Institution in der Wohngemeinde angeboten wurde, kann die Wohngemeinde den Beitrag an die nicht gedeckten Pflegekosten auf den für ihr Gemeindegebiet geltenden Ansatz begrenzen.
+<sup>1a</sup> Der Regierungsrat kann zur Sicherstellung einer angemessenen Vergütung von spezialisierten Pflegeleistungen Zuschläge vorsehen. \*
 
-<sup>3</sup> Der Kanton übernimmt in Abweichung der Absätze 1 und 2 die nicht vom Versicherer und nicht durch die Kostenbeteiligung der versicherten Person gedeckten Pflegekosten von auf der Pflegeheimliste geführten Einrichtungen für Menschen mit Behinderungen.
+<sup>2–3</sup> … \*
 
 ## 6.2. Akut- und Übergangspflege
 
@@ -217,9 +217,23 @@ Vom 03.05.2015 (Stand 01.01.2016)
 
 <sup>1</sup> Der kantonale Anteil an die Leistungen der Akut- und Übergangspflege (Art. 25a Abs. 2 KVG) beträgt 55 Prozent.
 
+<sup>1a</sup> Der Kanton übernimmt über die bundesrechtliche Höchstdauer hinaus die Kosten für Leistungen der Akut- und Übergangspflege für maximal sechs Wochen. \*
+
+<sup>1b</sup> Der Kanton übernimmt in Zusammenhang mit Leistungen der stationären Akut- und Übergangspflege während maximal acht Wochen 50 Prozent der Kosten für Betreuung und Unterkunft. \*
+
 <sup>2</sup> Der Regierungsrat erteilt bei nachgewiesenem Bedarf Leistungsaufträge für die Akut- und Übergangspflege. Beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz[^1]) bei der medizinischen Untersuchung, Behandlung und Pflege ausgeschlossen.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten, namentlich die Ermittlung von Kosten und Leistungen, das Vergütungsverfahren und das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
+
+## 6.3. Rechnungslegung \*
+
+###### Art. 24a \* Rechnungslegung
+
+<sup>1</sup> Die Leistungserbringer führen eine Kosten- und Leistungsrechnung. Sie weisen die angebotenen Leistungen separat aus.
+
+<sup>2</sup> Der Regierungsrat kann Vorschriften zur einheitlichen Rechnungslegung erlassen und Verbandsrichtlinien verbindlich erklären.
+
+<sup>3</sup> Er kann für Leistungserbringer, welche den Anforderungen an die Rechnungslegung nicht oder nur ungenügend nachkommen, Normkosten auf Basis der Kosten einer wirtschaftlichen Leistungserbringung festlegen.
 
 # 7. Spitalplanung und -finanzierung
 
@@ -229,7 +243,7 @@ Vom 03.05.2015 (Stand 01.01.2016)
 
 <sup>2</sup> Ein Leistungserbringer kann für einzelne Leistungen seines stationären Angebotes auf die Spitalliste aufgenommen werden.
 
-<sup>3</sup> Über die Planung sowie Anpassungen der Spital- und Pflegeheimlisten erstattet der Regierungsrat dem Landrat Bericht.
+<sup>3</sup> Über die Spitalplanungen erstattet der Regierungsrat dem Landrat Bericht. \*
 
 ###### Art. 26 Leistungsaufträge
 
@@ -255,7 +269,7 @@ Vom 03.05.2015 (Stand 01.01.2016)
 
 ###### Art. 29 Datenschutz
 
-<sup>1</sup> Die zuständigen Verwaltungsbehörden sind berechtigt, für die Erfüllung der sich aus diesem Gesetz sowie der Bundesgesetzgebung ergebenden Aufgaben, Personendaten einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder durch beauftragte Dritte bearbeiten zu lassen.
+<sup>1</sup> Die zuständigen Verwaltungsbehörden sind berechtigt, für die Erfüllung der sich aus diesem Gesetz sowie der Bundesgesetzgebung ergebenden Aufgaben Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder durch beauftragte Dritte bearbeiten zu lassen und Profiling zu betreiben. \*
 
 <sup>2</sup> Sie können dafür insbesondere die notwendigen Personendaten gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^2] nutzen.
 
@@ -298,12 +312,38 @@ SBE 2015 35
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.05.2015 | 01.01.2016 | Erlass | Erstfassung | SBE 2015 35 |
+| 05.09.2021 | 01.01.2023 | Art. 29 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 16 Abs. 3 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 22 Abs. 1 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 22 Abs. 2 | aufgehoben | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 23 Abs. 1 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 23 Abs. 1a | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 23 Abs. 2 | aufgehoben | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 23 Abs. 3 | aufgehoben | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 24 Abs. 1a | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 24 Abs. 1b | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Titel 6.3. | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 24a | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 25 Abs. 3 | geändert | SBE 2022 53 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2015 | 01.01.2016 | Erstfassung | SBE 2015 35 |
+| Art. 16 Abs. 3 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
+| Art. 22 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
+| Art. 22 Abs. 2 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
+| Art. 23 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
+| Art. 23 Abs. 1a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 23 Abs. 2 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
+| Art. 23 Abs. 3 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
+| Art. 24 Abs. 1a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 24 Abs. 1b | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Titel 6.3. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 24a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 25 Abs. 3 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
+| Art. 29 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 
 [^1]: GS II F/2
 [^2]: GS I C/21/2
