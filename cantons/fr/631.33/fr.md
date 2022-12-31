@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "631.33"
 title: "Beschluss über die Besteuerung der nichtlandwirtschaftlichen Liegenschaften"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220442/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/259221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4818"
 format: "pdf"
 ---
 
 631.33
 Arrêté concernant l'imposition des immeubles non agricoles
-du 09.04.1992 (version entrée en vigueur le 01.01.2022)
+du 09.04.1992 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 22 al. 2 et 53 al. 3 de la loi du 6 juin 2000 sur les impôts can tonaux directs (LICD);
@@ -20,7 +20,10 @@ Considérant:
 Sur la proposition de la Direction des finances,
 
 Arrête:
-1 Estimation de la valeur locative
+1
+
+Estimation de la valeur locative
+
 Art. 1
 1
 La valeur locative d'un immeuble non agricole ou d'un appartement occupé
@@ -52,6 +55,7 @@ jusqu'à 2 m²
 4,1 à 6 m²
 
 0,3 unité
+
 1
 
 631.33
@@ -220,6 +224,7 @@ g) ensoleillement (exposition):
 0 – 6 points
 h) nuisances: le bruit:
 0 – 12 points
+
 3
 
 631.33
@@ -443,7 +448,10 @@ La valeur locative des locaux professionnels et commerciaux doit être estimée 
 
 Imposition des immeubles non agricoles – A
 
-2 Estimation de la valeur fiscale
+2
+
+Estimation de la valeur fiscale
+
 Art. 13
 1
 En règle générale, la valeur fiscale des immeubles non agricoles est déterminée par la moyenne arithmétique entre la valeur vénale (marchande) et le
@@ -506,7 +514,7 @@ Art. 18
 Cet arrêté entre en vigueur le 1er janvier 1993 et est applicable dès la période
 de taxation 1993-1994.
 2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et im primé en livrets.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -533,6 +541,7 @@ Elément touché
 28.03.2006
 11.11.2013
 14.12.2021
+10.01.2023
 
 Acte
 Annexe 1
@@ -543,6 +552,7 @@ Annexe 1
 Art. 2
 Art. 13
 Art. 11
+Annexe 1
 Annexe 1
 
 Type de
@@ -557,6 +567,7 @@ modifié
 modifié
 modifié
 contenu modifié
+contenu modifié
 
 Entrée en
 vigueur
@@ -570,6 +581,7 @@ vigueur
 01.01.2005
 01.01.2014
 01.01.2022
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -585,6 +597,7 @@ vigueur
 01.01.1993
 01.01.2001
 01.01.2022
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -598,6 +611,7 @@ BL/AGS 2001 f 96 / d 97
 2006_027
 2013_114
 2021_179
+2023_003
 
 Tableau des modifications – Par article
 Elément touché
@@ -611,6 +625,7 @@ Art. 13
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 Type de
 modification
@@ -621,6 +636,7 @@ modifié
 modifié
 modifié
 modifié
+contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
@@ -636,6 +652,7 @@ Adoption
 02.03.1993
 20.03.2001
 14.12.2021
+10.01.2023
 
 8
 
@@ -649,6 +666,7 @@ BL/AGS 2001 f 96 / d 97
 BL/AGS 1993 f 181 / d 179
 BL/AGS 2001 f 96 / d 97
 2021_179
+2023_003
 
 631.33
 
@@ -658,7 +676,7 @@ ANNEXE 1
 Quotients attribués aux communes (art. 10)
 Classification des communes pour l’application des normes relatives à
 l’évaluation des valeurs des immeubles non agricoles – Etat au 1er
-janvier 2001
+janvier 2023
 Districts
 Communes
 
@@ -667,61 +685,57 @@ déterminants
 
 SARINE
 Quotient de base 100
-Arconciel
-Autafond
 Autigny
 Avry
 Avry-sur-Matran
 Corjolens
 Belfaux
-Bonnefontaine
+Autafond
+Belfaux
+Bois-d’Amont
+Arconciel
+Ependes
+Senèdes
 La Brillaz
 Chénens
-Chésopelloz
-La Corbaz
-Cormagens
 Corminbœuf
-Corpataux-Magnedens
-Corserey
+Chésopelloz
+Corminboeuf
 Cottens
-Ependes
-Essert
-Estavayer-le-Gibloux
-Farvagny
-Farvagny
-Grenilles
-Posat
 Ferpicloz
 Fribourg
 Givisiez
+Givisiez
 La Faye
+Gibloux
+Corpataux-Magnedens
+Estavayer-le-Gibloux
+Farvagny
+Grenilles
+Posat
 
-85
-80
 80
 90
-80
-95
-85
-85
-85
-80
 80
 80
 95
 85
 85
-90
+80
+85
 85
 80
-75
-85
-75
-75
+95
+90
 85
 100
 100
 95
+85
+75
+85
+75
+75
 1
 
 631.33
@@ -733,86 +747,83 @@ Communes
 Quotients
 déterminants
 
+Rossens
+Rueyres-Saint-Laurent
+Villarlod
+Villarsel-le Gibloux
+Vuisternens-en-Ogoz
 Granges-Paccot
 Grolley
 Corsalettes
 Grolley
 Hauterive (FR)
-Lossy-Formangueires
 Marly
 Matran
+Le Mouret
+Bonnefontaine
+Essert
 Montévraz
-Neyruz
-Noréaz
 Oberried
+Praroman – Le Mouret
+Zénauva
+Neyruz
 Pierrafortscha
 Ponthaux
-Praroman–Le Mouret
+Prez
+Corserey
+Noréaz
 Prez-vers-Noréaz
-Rossens
-Rueyres-Saint-Laurent
-Senèdes
+La Sonnaz
+La Corbaz
+Cormagens
+Lossy-Formangueires
 Treyvaux
-Villarlod
 Villars-sur-Glâne
-Villarsel-le-Gibloux
 Villarsel-sur-Marly
-Vuisternens-en-Ogoz
-Zénauva
 
+90
+80
+80
+75
+80
 95
 70
 85
 85
-85
 100
 90
+85
+80
+75
 75
 90
-85
-75
-80
-85
-90
-85
-90
-80
-80
-80
-80
-100
-75
-80
-80
 70
+90
+80
+85
+85
+85
+85
+80
+80
+85
+80
+100
+80
 
 SINGINE
 Quotient de base 100
-Alterswil
 Bösingen
 Brünisried
 Düdingen
 Giffers
 Heitenried
-Oberschrot
-Plaffeien–Schwarzsee
-Plasselb
-Rechthalten
-St. Antoni
-St. Silvester
 
-80
 85
 75
 95
 85
 80
-85
-85
-80
-80
-80
-75
 2
 
 631.33
@@ -824,86 +835,81 @@ Communes
 Quotients
 déterminants
 
+Plaffeien
+Oberschrot
+Plaffeien
+Schwarzsee
+Zumholz
+Plasselb
+Rechthalten
+St. Silvester
 St. Ursen
 Schmitten
 Tafers
-Klein-Schönberg
+Alterswil
+Kleinschönberg
+St. Antoni
+Tafers
 Tentlingen
 Ueberstorf
 Wünnewil-Flamatt
-Zumholz
 
+85
+85
+85
+75
+80
+80
+75
 80
 90
-90
+80
 100
+80
+90
 85
 80
 90
-75
 
 GRUYÈRE
 Quotient de base 100
-Albeuve
-Les Sciernes
-Avry-devant-Pont
-Botterens
-Broc
-Le Bry
-Bulle
-Cerniat
-Charmey
-Châtel-sur-Montsalvens
-Corbières
-Crésuz
-Echarlens
+Bas-Intyamon
 Enney
 Estavannens
+Villars-sous-Mont
+Botterens
+Botterens
+Villarbeney
+Broc
+Bulle
+Châtel-sur-Montsalvens
+Corbières
+Corbières
+Villarvolard
+Crésuz
+Echarlens
 Grandvillard
-Gruyères–Moléson
-Gumefens
-Hauteville
-Jaun
-Lessoc
-Marsens
-Marsens
-Vuippens
-Montbovon
-Morlon
-Neirivue
-Le Pâquier
-Pont-la-Ville
-Riaz
+Gruyères
+Haut-Intyamon
+Albeuve
+Les Sciernes
 
 80
 75
+75
 80
-80
+75
 95
-80
 100
-75
-90
-80
-80
-80
 80
 80
 75
 80
+80
+80
 85
 80
-80
-70
-70
-85
-80
-70
-90
-80
-90
-80
-95
+75
 3
 
 631.33
@@ -915,6 +921,19 @@ Communes
 Quotients
 déterminants
 
+Lessoc
+Montbovon
+Neirivue
+Hauteville
+Jaun
+Marsens
+Marsens
+Vuippens
+Morlon
+Le Pâquier
+Pont-en-Ogoz
+Pont-la-Ville
+Riaz
 La Roche
 Sâles
 Maules
@@ -922,78 +941,62 @@ Romanens
 Rueyres-Treyfayes
 Sâles
 Sorens
-La Tour-de-Trême
+Val-de-Charmey
+Cerniat
+Charmey
 Vaulruz
-Villarbeney
-Villars-sous-Mont
-Villarvolard
 Vuadens
 
-80
-70
 70
 70
 80
 80
-100
+70
 85
+80
+90
+90
+80
+80
+95
+80
+70
+70
+70
+80
+80
 75
-75
-75
+90
+85
 90
 
 LAC
 Quotient de base 100
-Agriswil
-Barberêche–Pensier
-Bas-Vully
-Büchslen
-Cordast
 Courgevaux
-Courlevon
+Courtepin
+Barberêche-Pensier
+Chandossel
 Courtaman
 Courtepin
+Villarepos
+Wallenried
 Cressier
 Fräschels
-Galmiz
-Gempenach
 Greng
 Gurmels
-Gurmels
-Kleingurmels
-Monterschu
-Guschelmuth
-Haut-Vully
-Jeuss
-Kerzers
-Kleinbösingen
-Liebistorf
-Lurtigen
+Cordast
 
-75
-80
-85
-80
-80
 90
-75
-85
-90
-85
 80
-85
-80
-95
-85
-80
-75
-75
-85
-75
-95
-75
-75
 70
+85
+90
+80
+80
+85
+80
+95
+80
 4
 
 631.33
@@ -1005,83 +1008,82 @@ Communes
 Quotients
 déterminants
 
+Gurmels
+Guschelmuth
+Kleingurmels
+Liebistorf
+Monterschu
+Wallenbuch
+Kerzers
+Kleinbösingen
 Meyriez
 Misery-Courtion
 Cormérod
 Cournillens
 Courtion
 Misery
-Muntelier
+Mont-Vully
+Bas-Vully
+Haut-Vully
 Morat
 Altavilla
+Büchslen
 Clavaleyres
+Courlevon
+Galmiz
+Gempenach
+Jeuss
+Lurtigen
 Morat
-Ried bei Kerzers
 Salvenach
+Muntelier
+Ried bei Kerzers
+Agriswil
+Ried bei Kerzers
 Ulmiz
-Villarepos
-Chandossel
-Villarepos
-Wallenbuch
-Wallenried
 
+85
+75
+80
+75
+75
+70
+95
+75
 95
 75
 80
 80
 85
-95
+85
+85
+75
+80
+70
+75
+85
+80
 75
 70
 100
 80
+95
+75
 80
-80
-70
-80
-70
 80
 
 GLÂNE
 Quotient de base 100
 Auboranges
-Berlens
 Billens-Hennens
 Billens
 Hennens
 Chapelle
-Le Châtelard
-Châtonnaye
-Chavannes-les-Forts
-Les Ecasseys
-Ecublens
-Esmonts
-Estévenens
-Grangettes
-La Joux
-Lieffrens
-Lussy
-La Magne
-Massonnens
 
 75
-80
 90
 80
 75
-70
-80
-80
-70
-75
-75
-75
-75
-75
-70
-85
-75
-80
 5
 
 631.33
@@ -1093,81 +1095,81 @@ Communes
 Quotients
 déterminants
 
+Le Châtelard
+Châtonnaye
+Ecublens
+Grangettes
+Massonnens
 Mézières
-Middes
+Berlens
+Mézières
 Montet
-La Neirigue
-Prez-vers-Siviriez
 Romont
 Les Glânes
+Romont
 Rue
 Blessens
 Gillarens
 Promasens
 Rue
 Siviriez
+Chavannes-les-Forts
+Prez-vers-Siviriez
 Le Saulgy
 Siviriez
+Villaraboud
 Villaranon
-Sommentier
-Torny-le-Grand
+Torny
 Ursy
 Bionnens
+Esmonts
+Morlens
 Mossel
 Ursy
 Vauderens
-Villaraboud
-Villariaz
+Vuarmarens
+Villaz
+Fuyens
+Lussy
 Villarimboud
 Villaz-Saint-Pierre
-Fuyens
-Villaz-Saint-Pierre
 Villorsonnens
-Vuarmarens
-Morlens
-Vuarmarens
 Vuisternens-devant-Romont
+Les Ecasseys
 
-90
+70
 80
 75
-70
 75
+80
+80
+90
+75
+80
 100
-80
 75
 75
 80
 80
+80
+75
 80
 90
 80
-75
+80
 80
 75
+75
+70
 70
 85
 85
+75
 80
-80
-80
+85
 80
 90
 80
-70
-75
-85
-
-BROYE
-Quotient de base 100
-Aumont
-Autavaux
-Bollion
-Bussy
-
-75
-70
-75
 70
 6
 
@@ -1180,85 +1182,81 @@ Communes
 Quotients
 déterminants
 
-Châbles
-Chapelle
-Châtillon
-Cheiry
-Cheyres
-Cugy
-Delley
+Estévenens
+La Joux
+Lieffrens
+La Magne
+La Neirigue
+Sommentier
+Villariaz
+Vuisternens-devant-Romont
+
+75
+75
+70
+75
+70
+75
+80
+85
+
+BROYE
+Quotient de base 100
+Belmont-Broye
+Chandon
 Domdidier
 Dompierre
+Léchelles
+Russy
+Châtillon
+Cheyres-Châbles
+Châbles
+Cheyres
+Cugy
+Cugy
+Vesin
+Delley-Portalban
+Estavayer
+Autavaux
+Bussy
 Estavayer-le-Lac
-Fétigny
 Font
 Forel
-Frasses
-Gletterens
-Granges-de-Vesin
-Léchelles
-Chandon
-Léchelles
-Lully
-Mannens-Grandsivaz
-Ménières
-Montagny
-Montagny-la-Ville
-Montagny-les-Monts
-Cousset
-Montbrelloz
-Montet
+Franey
 Morens
+Montbrelloz
 Murist
-Franex
-Murist
-Nuvilly
-Portalban
-Praratoud
-Prévondavaux
 Rueyres-les-Prés
-Russy
-Saint-Aubin
-Les Friques
-Saint-Aubin
+Vuissens
+Fétigny
+Gletterens
+Lully
 
-85
 70
-85
-70
-90
-90
-85
 95
 85
+85
+75
+85
+85
+90
+90
+80
+85
+70
+70
 100
-80
 90
 70
-80
-80
-75
 70
-85
-90
-80
-80
-85
-80
-85
-80
-80
 65
-70
-75
-75
-85
-70
-70
-70
-75
 80
-90
+75
+70
+70
+80
+80
+
 7
 
 631.33
@@ -1270,60 +1268,111 @@ Communes
 Quotients
 déterminants
 
+Bollion
+Lully
 Seiry
+Ménières
+Montagny
+Mannens-Grandsivaz
+Montagny-la-Ville
+Montagny-les-Monts
+Cousset
+Les Montets
+Aumont
+Frasses
+Granges-de-Vesin
+Montet
+Nuvilly
+Prévondavaux
+Saint-Aubin
+Les Friques
+Saint-Aubin
 Sévaz
 Surpierre
-Vallon
-Vesin
+Cheiry, Chapelle
+Praratoud
+Surpierre
 Villeneuve
-Vuissens
+Vallon
 
+75
+90
 75
 80
 80
+85
 80
+85
+75
 80
+75
+80
+75
+70
+80
+90
 80
 70
+70
+80
+80
+80
 
 VEVEYSE
 Quotient de base 100
 Attalens
+Attalens
 Tatroz
 Vuarat
-Besencens
 Bossonnens
-Bouloz
+Châtel-Saint-Denis
 Châtel-Saint-Denis
 Les Paccots/La Frasse
-Le Crêt
-Fiaugères
-Granges
-Grattavache
+Le Flon
+Bouloz
 Pont
 Porsel
-Progens
-Remaufens
-Saint-Martin
-Semsales
 
 95
 85
 85
-70
 90
-70
 100
 90
 70
-70
-90
-70
 75
 75
-75
-85
-75
-85
-
 8
+
+631.33
+
+Imposition des immeubles non agricoles – A
+Districts
+Communes
+
+Quotients
+déterminants
+
+Granges
+Remaufens
+Saint-Martin
+Besencens
+Fiaugères
+Saint-Martin
+Semsales
+La Verrerie
+Le Crêt
+Grattavache
+Progens
+
+90
+85
+70
+70
+75
+85
+70
+70
+75
+
+9
