@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20220101-it-xml-9.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20230101-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle prestazioni complementari all’assicurazione <br>per la
 
 (LPC)
 
-del 6 ottobre 2006 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 6 ottobre 2006 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -175,19 +175,19 @@ Per le persone che non vivono durevolmente o per oltre tre mesi in un istituto o
 
 - a.[^30]
   importo destinato alla copertura del fabbisogno generale vitale, per anno:
-  - 1. 19 610 franchi per le persone sole,
-  - 2. 29 415 franchi per i coniugi,
-  - 3.[^31] 10 260 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e hanno compiuto gli 11 anni di età; per i due primi figli si prende in considerazione la totalità dell’importo determinante, per i due figli successivi due terzi ciascuno e per ogni altro figlio un terzo,
-  - 4.[^32] 7200 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e non hanno ancora compiuto gli 11 anni di età; per il primo figlio si prende in considerazione la totalità dell’importo determinante; per ogni altro figlio l’importo si riduce di un sesto dell’importo applicabile al figlio precedente; l’importo per il quinto figlio si applica anche ai figli successivi;
+  - 1. 20 100 franchi per le persone sole,
+  - 2. 30 150 franchi per i coniugi,
+  - 3.[^31] 10 515 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e hanno compiuto gli 11 anni di età; per i due primi figli si prende in considerazione la totalità dell’importo determinante, per i due figli successivi due terzi ciascuno e per ogni altro figlio un terzo,
+  - 4.[^32] 7380 franchi per gli orfani che hanno diritto a una rendita e per i figli che danno diritto a una rendita per figli dell’AVS o dell’AI e non hanno ancora compiuto gli 11 anni di età; per il primo figlio si prende in considerazione la totalità dell’importo determinante; per ogni altro figlio l’importo si riduce di un sesto dell’importo applicabile al figlio precedente; l’importo per il quinto figlio si applica anche ai figli successivi;
 - b.[^33]
   la pigione di un appartamento e le relative spese accessorie; in caso di conguaglio per le spese accessorie, non si tiene conto né del saldo attivo né di quello passivo; l’importo massimo annuo riconosciuto è il seguente:
-  - 1. 16 440 franchi nella regione 1, 15 900 franchi nella regione 2 e 14 520 franchi nella regione 3 per le persone che vivono sole,
+  - 1. 17 580 franchi nella regione 1, 17 040 franchi nella regione 2 e 15 540 franchi nella regione 3 per le persone che vivono sole,
   - 2.
     se più persone vivono nella stessa economia domestica:
-    - – un supplemento di 3000 franchi in tutte e tre le regioni per la seconda persona
-    - – un supplemento di 2160 franchi nella regione 1 e di 1800 franchi nelle regioni 2 e 3 per la terza persona
-    - – un supplemento di 1920 franchi nella regione 1, di 1800 franchi nella regione 2 e di 1560 franchi nella regione 3 per la quarta persona,
-  - 3. 6000 franchi in più se è necessaria la locazione di un appartamento in cui è possibile spostarsi con una carrozzella;
+    - – un supplemento di 3240 franchi nella regione 1, 3180 franchi nella regione 2 e 3240 franchi nella regione 3 per la seconda persona
+    - – un supplemento di 2280 franchi nella regione 1 e 1920 franchi nelle regioni 2 e 3 per la terza persona
+    - – un supplemento di 2100 franchi nella regione 1, 1980 franchi nella regione 2 e 1680 franchi nella regione 3 per la quarta persona.
+  - 3. 6420 franchi in più se è necessaria la locazione di un appartamento in cui è possibile spostarsi con una carrozzella;
 - c.[^34] in luogo della pigione, il valore locativo dell’immobile nel caso di persone che abitano un immobile di cui esse stesse o un’altra persona compresa nel calcolo delle prestazioni complementari sono proprietarie, usufruttuarie o usuarie; la lettera b si applica per analogia.
 
 <sup>1bis</sup> Se più persone vivono nella stessa economia domestica l’importo massimo riconosciuto per la pigione è fissato individualmente per ogni avente diritto o per ogni persona compresa nel calcolo comune della prestazione transitoria secondo l’articolo 9 capoverso 2, dividendo la somma degli importi riconosciuti per il numero di persone che vivono nell’economia domestica. I supplementi sono concessi soltanto per la seconda, la terza e la quarta persona.[^35]
@@ -624,10 +624,10 @@ Ai beneficiari di prestazioni complementari che al momento dell’entrata in vig
 [^27]: RS 832.10
 [^28]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^29]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^30]: Nuovi importi giusta l’art. 1 dell’O 21 del 14 ott. 2020 sull’adeguamento delle prestazioni complementari all’AVS/AI, in vigore dal 1° gen. 2021 (RU 2020 4619).
+[^30]: Importi adeguati dall’art. 1 dell’O 23 del 12 ott. 2022 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° gen. 2023 (RU 2022 608).
 [^31]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^32]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^33]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^33]: Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Importi adeguati dall’art. 2 dell’O 23 del 12 ott. 2022 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° gen. 2023 (RU 2022 608).
 [^34]: Introdotta dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^35]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Correzione della Commissione di redazione dell’AF del 30 giu. 2020, pubblicata il 7 lug. 2020 (RU 2020 2827).
 [^36]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC) (RU 2020 585; FF 2016 6705). Nuovo testo giusta il n. III della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
