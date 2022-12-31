@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordinanza del 27 novembre 2009 concernente l'imposta sul valore aggiunto (Ordinanza sull'IVA, OIVA)"
 short: "OIVA"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-it-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2009-828-20230101-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’imposta sul valore aggiunto
 
 (Ordinanza sull’IVA, OIVA)
 
-del 27 novembre 2009 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
+del 27 novembre 2009 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1767,9 +1767,9 @@ Se vengono forniti dall’estero in territorio svizzero beni che in ragione dell
 [^29]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
 [^30]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
 [^31]: Introdotta dal n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3839).
-[^32]: Introdotta dal n. II dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 891).
+[^32]: Introdotta dal n. II dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 al 31 dic. 2022, prorogata sino al 30 giu. 2024 (RU 2021 891; 2022 838 n. III).
 [^33]: RS 818.101.24
-[^34]: Introdotta dal n. II dell’O del 27 gen. 2021 (RU 2021 53). Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 825).
+[^34]: Introdotta dal n. II dell’O del 27 gen. 2021 (RU 2021 53). Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 al 31 dic. 2022, prorogato sino al 31 dic. 2023 (RU 2021 825; 2022 835 n. II).
 [^35]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
 [^36]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
 [^37]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
@@ -1777,7 +1777,7 @@ Se vengono forniti dall’estero in territorio svizzero beni che in ragione dell
 [^39]: RS 101
 [^40]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^41]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^42]: RS 632.10, All.
+[^42]: RS 632.10, allegato. Ora: 7118.9010, 9705.3100 e 9705.3900.
 [^43]: Nuovo testo giusta il n. I dell’O del 30 ott. 2014, in vigore dal 1° gen. 2013 (RU 2013 3839).
 [^44]: Nuovo testo giusta il n. I dell’O del 30 ott. 2014, in vigore dal 1° gen. 2013 (RU 2013 3839).
 [^45]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
