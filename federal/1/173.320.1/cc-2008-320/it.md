@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20220701-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>del Tribunale amministrativo federale
 
 (RTAF)
 
-del 17 aprile 2008 (Stato 1° luglio 2022)
+del 17 aprile 2008 (Stato 1° gennaio 2023)
 
 Il Tribunale amministrativo federale,
 
@@ -387,6 +387,8 @@ I presidenti di camera sono competenti per:
 
 <sup>3</sup> L’autorizzazione può essere rilasciata soltanto se l’attività, conto tenuto del tempo necessario al suo adempimento, non impedisce al giudice di dedicarsi pienamente ai suoi doveri d’ufficio. In ogni caso, devono essere rispettate le regole sull’incompatibilità (art. 6 LTAF).
 
+<sup>4</sup> Se un giudice a tempo pieno percepisce un’indennità per le attività al di fuori del Tribunale il cui totale, rimborso spese incluso, supera 10 000 franchi per anno civile, deve versare alla cassa del Tribunale l’importo che supera tale soglia.[^27]
+
 ## Sezione 4: Cancellieri
 
 ###### Art. 29 Compiti
@@ -433,7 +435,7 @@ Il collegio giudicante di cinque giudici consta:
 - b. del presidente di camera competente, se non fa già parte del collegio giudicante ordinario;
 - c. di uno o, se necessario, altri due membri della corte. Questi sono designati conformemente all’articolo 31 capoverso 3, sempre che il presidente della corte non partecipi come ulteriore membro in virtù del regolamento della corte.
 
-<sup>3bis</sup> Il collegio giudicante può comprendere membri di corti diverse, in particolare se si tratta di statuire su quesiti concernenti ambiti giuridici comuni.[^27]
+<sup>3bis</sup> Il collegio giudicante può comprendere membri di corti diverse, in particolare se si tratta di statuire su quesiti concernenti ambiti giuridici comuni.[^28]
 
 <sup>4</sup> Le corti stabiliscono se e in che forma la composizione del collegio giudicante è resa nota alle parti.
 
@@ -475,13 +477,13 @@ I giudici, i cancellieri e i rappresentanti delle parti assistono alle udienze p
 
 ###### Art. 38 Diritto previgente: abrogazione e modifica
 
-<sup>1</sup> Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^28] è abrogato.
+<sup>1</sup> Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^29] è abrogato.
 
-<sup>2</sup> …[^29]
+<sup>2</sup> ...[^30]
 
 ###### Art. 39 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 2002[^30] sul Parlamento (disposizione transitoria dell’art. 40*a*) è vincolante fino al 31 dicembre 2008. Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 2002[^31] sul Parlamento (disposizione transitoria dell’art. 40*a*) è vincolante fino al 31 dicembre 2008. Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
 
 ###### Art. 40 Disposizione transitoria dell’articolo 31
 
@@ -491,7 +493,7 @@ L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria c
 
 <sup>1</sup> Ai procedimenti pendenti si applica il nuovo diritto.
 
-<sup>2</sup> I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento dell’11 dicembre 2006[^31] del Tribunale amministrativo federale prima dell’entrata in vigore del presente regolamento rimangono intatti.
+<sup>2</sup> I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento dell’11 dicembre 2006[^32] del Tribunale amministrativo federale prima dell’entrata in vigore del presente regolamento rimangono intatti.
 
 ###### Art. 42 Entrata in vigore
 
@@ -620,9 +622,9 @@ La terza corte giudica le cause in materia di:
 - – collocamento in vista d’adozione;
 - – prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure;
 - – aiuto finanziario ai cittadini svizzeri che soggiornano temporaneamente all’estero;
-- – aiuto sociale giusta la legge federale del 26 settembre 2014[^32] concernente persone e istituzioni svizzere all’estero;
+- – aiuto sociale giusta la legge federale del 26 settembre 2014[^33] concernente persone e istituzioni svizzere all’estero;
 - – rifiuto provvisorio dell’entrata in Svizzera e assegnazione di un luogo di soggiorno all’aeroporto (diritto degli stranieri);
-- – divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 1997[^33] sulle misure per la salvaguardia della sicurezza interna;
+- – divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 1997[^34] sulle misure per la salvaguardia della sicurezza interna;
 - – ripartizione dei valori patrimoniali confiscati;
 - – legislazione sulle armi;
 - – assistenza amministrativa o giudiziaria (in quanto sia di competenza della sesta corte);
@@ -656,10 +658,11 @@ La terza corte giudica le cause in materia di:
 [^24]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
 [^25]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
 [^26]: Introdotto dal n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
-[^27]: Introdotto dal n. I della Dec. del TAF del 19 set. 2017, in vigore dal 1° dic. 2017 (RU 2017 5767).
-[^28]: [RU 2006 5287]
-[^29]: La mod. può essere consultata alla RU 2008 2189.
-[^30]: RS 171.10
-[^31]: [RU 2006 5287]
-[^32]: RS 195.1
-[^33]: RS 120
+[^27]: Introdotto dal n. I della Dec. del TAF del 30 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 501).
+[^28]: Introdotto dal n. I della Dec. del TAF del 19 set. 2017, in vigore dal 1° dic. 2017 (RU 2017 5767).
+[^29]: [RU 2006 5287]
+[^30]: La mod. può essere consultata alla RU 2008 2189.
+[^31]: RS 171.10
+[^32]: [RU 2006 5287]
+[^33]: RS 195.1
+[^34]: RS 120

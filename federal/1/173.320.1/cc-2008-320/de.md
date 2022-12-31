@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20220701-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement<br>für das Bundesverwaltungsgericht
 
 (VGR)
 
-Vom 17. April 2008 (Stand am 1. Juli 2022)
+Vom 17. April 2008 (Stand am 1. Januar 2023)
 
 Das Bundesverwaltungsgericht (BVGer),
 
@@ -387,6 +387,8 @@ Die Kammerpräsidenten und Kammerpräsidentinnen sind zuständig für:
 
 <sup>3</sup> Die Bewilligung kann nur erteilt werden, wenn der Richter oder die Richterin in zeitlicher Hinsicht nicht an der uneingeschränkten Erfüllung der Amtspflicht gehindert wird. Die Regeln über die Unvereinbarkeit (Art. 6 VGG) sind in jedem Fall zu beachten.
 
+<sup>4</sup> Erhält ein Richter oder eine Richterin mit einem Vollpensum für Beschäftigungen ausserhalb des Gerichts Entschädigungen und übersteigt die Gesamtheit dieser Entschädigungen, den Ersatz von Auslagen eingeschlossen, 10 000 Franken pro Kalenderjahr, so ist er oder sie verpflichtet, den überschiessenden Betrag der Gerichtskasse abzuliefern.[^27]
+
 ## 4. Abschnitt: Gerichtsschreiber und Gerichtsschreiberinnen
 
 ###### Art. 29 Aufgaben
@@ -433,7 +435,7 @@ Die Fünferbesetzung besteht aus:
 - b. dem Präsidenten oder der Präsidentin der zuständigen Kammer, falls er oder sie nicht bereits zum ordentlichen Spruchkörper gehört;
 - c. soweit notwendig einem oder zwei weiteren Mitgliedern der Abteilung. Diese sind gemäss Artikel 31 Absatz 3 zu bestimmen, sofern nicht der Abteilungspräsident oder die Abteilungspräsidentin gemäss Abteilungsreglement als weiteres Mitglied mitwirkt.
 
-<sup>3bis</sup> Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.[^27]
+<sup>3bis</sup> Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.[^28]
 
 <sup>4</sup> Die Abteilungen regeln, ob und in welcher Form den Parteien die Zusammensetzung des Spruchkörpers bekannt gegeben wird.
 
@@ -475,13 +477,13 @@ Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richter und Richterin
 
 ###### Art. 38 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Geschäftsreglement vom 11. Dezember 2006[^28] für das Bundesverwaltungsgericht wird aufgehoben.
+<sup>1</sup> Das Geschäftsreglement vom 11. Dezember 2006[^29] für das Bundesverwaltungsgericht wird aufgehoben.
 
-<sup>2</sup> …[^29]
+<sup>2</sup> …[^30]
 
 ###### Art. 39 Übergangsbestimmung zu Artikel 19
 
-Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember 2002[^30] (Übergangsbestimmung zu Art. 40*a*) ist bis 31. Dezember 2008 verbindlich. Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
+Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember 2002[^31] (Übergangsbestimmung zu Art. 40*a*) ist bis 31. Dezember 2008 verbindlich. Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
 
 ###### Art. 40 Übergangsbestimmung zu Artikel 31
 
@@ -491,7 +493,7 @@ Bei der Zuteilung der Geschäfte, die das Bundesverwaltungsgericht gemäss Artik
 
 <sup>1</sup> Auf hängige Verfahren ist das neue Recht anwendbar.
 
-<sup>2</sup> Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 1−3 des Geschäftsreglements vom 11. Dezember 2006[^31] für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+<sup>2</sup> Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 1−3 des Geschäftsreglements vom 11. Dezember 2006[^32] für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
 
 ###### Art. 42 Inkrafttreten
 
@@ -620,9 +622,9 @@ Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 - – Adoptionsvermittlung;
 - – Leistungen des Bundes für den Straf- und Massnahmenvollzug;
 - – finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehörige;
-- – Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 2014[^32];
+- – Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 2014[^33];
 - – vorläufige Verweigerung der Einreise und Zuweisung eines Aufenthaltsortes am Flughafen (Ausländerrecht);
-- – Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 1997[^33] über Massnahmen zur Wahrung der inneren Sicherheit;
+- – Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 1997[^34] über Massnahmen zur Wahrung der inneren Sicherheit;
 - – Teilung eingezogener Vermögenswerte;
 - – Waffenrecht;
 - – Amts- oder Rechtshilfe, soweit sie Geschäfte der sechsten Abteilung betrifft;
@@ -656,10 +658,11 @@ Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 [^24]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
 [^25]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
 [^26]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^27]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5767).
-[^28]: [AS 2006 5287]
-[^29]: Die Änderung kann unter AS 2008 2189 konsultiert werden.
-[^30]: SR 171.10
-[^31]: [AS 2006 5287]
-[^32]: SR 195.1
-[^33]: SR 120
+[^27]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 30. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 501).
+[^28]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5767).
+[^29]: [AS 2006 5287]
+[^30]: Die Änderung kann unter AS 2008 2189 konsultiert werden.
+[^31]: SR 171.10
+[^32]: [AS 2006 5287]
+[^33]: SR 195.1
+[^34]: SR 120
