@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220901-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 1. September 2022)
+vom 29. April 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -676,8 +676,7 @@ Der Bund übernimmt die Kosten von Covid-19-Impfungen, die von Apothekerinnen un
 - c.
   Personen, die weder nach Artikel 3 KVG noch nach dem MVG gegen Krankheit versichert sind, die aber einer der folgenden Personenkategorien angehören:
   - 1. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben,
-  - 2. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind,
-  - 3. Auslandschweizerinnen und Auslandschweizer sowie deren enge Familienangehörige ohne Schweizer Bürgerrecht, die im gleichen Haushalt leben.
+  - 2. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
 
 <sup>2</sup>
 
@@ -728,8 +727,7 @@ Die Apothekerinnen und Apotheker senden der zuständigen kantonalen Behörde jew
 Der Bund übernimmt die Kosten von Covid-19-Impfungen, die bei den folgenden Personen durchgeführt werden:
 
 - a. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben;
-- b. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind;
-- c. Auslandschweizerinnen und Auslandschweizer sowie deren enge Familienangehörige ohne Schweizer Bürgerrecht, die im gleichen Haushalt leben.
+- b. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
 
 <sup>2</sup> Er übernimmt die Kosten nur, wenn die Personen nach Absatz 1 weder nach Artikel 3 KVG[^18] noch nach dem MVG[^19] gegen Krankheit versichert sind.
 
@@ -770,17 +768,17 @@ Mit dem Betrag nach Absatz 4 sind sämtliche Leistungen im Zusammenhang mit der 
 
 ###### Art. 64d<sup>bis</sup>[^21] Selbstzahlersystem bei Covid-19-Impfungen
 
-<sup>1</sup> Erfolgt die Abgabe von nach Artikel 44 Absatz 1 EpG beschafften Impfstoffen für Covid-19-Impfungen, einschliesslich Auffrischimpfungen, ohne behördliche Empfehlung und dient sie nicht der Bekämpfung übertragbarer Krankheiten, so kann der Bund der Bevölkerung die Impfstoffe gegen Bezahlung zur Verfügung stellen.
+<sup>1</sup> Der Bund kann die nach Artikel 44 Absatz 1 EpG beschafften Impfstoffe für Covid-19-Impfungen, einschliesslich Auffrischimpfungen, für die Impfung von Personen nach Artikel 64*a* Absatz 1 gegen Bezahlung zur Verfügung stellen, wenn die Abgabe ohne behördliche Empfehlung erfolgt und nicht der Bekämpfung übertragbarer Krankheiten dient. Ist eine ausreichende Verfügbarkeit für die Impfung der Personen nach Artikel 64*a* Absatz 1 sichergestellt, so kann der Bund die Impfstoffe gegen Bezahlung für die Impfung weiterer Personen zur Verfügung stellen.
 
-<sup>2</sup> Die Impfstellen entrichten dem Bund eine Pauschale für Impfstoff, Logistik, Impfmaterial und zusätzliche administrative Kosten. Die Pauschale beträgt 26 Franken pro Impfung.
+<sup>2</sup> Die Impfstellen entrichten dem Bund eine Pauschale für Impfstoff, Logistik, Impfmaterial und zusätzliche administrative Kosten. Die Pauschale beträgt 30 Franken pro Impfung.
 
-<sup>3</sup> Die Impfstellen senden der zuständigen kantonalen Behörde jeweils per Ende Juni, Ende September und Ende Dezember eine Aufstellung über die nach Absatz 1 durchgeführten Impfungen.
+<sup>3</sup> Die Impfstellen senden der zuständigen kantonalen Behörde jeweils per Ende März, Juni, September und Dezember eine Aufstellung über die nach Absatz 1 durchgeführten Impfungen.
 
 <sup>4</sup> Die zuständige kantonale Behörde plausibilisiert die Aufstellung aufgrund der an die Impfstelle gelieferten Dosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung.
 
 <sup>5</sup> Die gemeinsame Einrichtung stellt den Impfstellen für jede Abrechnungsperiode bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Rechnung für die Pauschale nach Absatz 2 zu.
 
-<sup>6</sup> Sie überweist dem BAG nach Eingang der Zahlungen der Impfstellen quartalsweise den Gesamtbetrag.
+<sup>6</sup> Sie überweist dem Bund nach Eingang der Zahlungen der Impfstellen quartalsweise den Gesamtbetrag.
 
 <sup>7</sup> Das BAG vergütet der gemeinsamen Einrichtung deren Verwaltungskosten gemäss Artikel 64*b* Absatz 6.
 
@@ -1201,7 +1199,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 - a. Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
 - b. im Abrufverfahren: Kantonsärztinnen und Kantonsärzte sowie Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste;
-- c. im Abrufverfahren: die oder der Beauftragte des Bundesrates für den Koordinierten Sanitätsdienst, Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
+- c.[^42] im Abrufverfahren: die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im Modul «Kontaktmanagement» lesen, erfassen, mutieren und löschen.
 
@@ -1215,7 +1213,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 ###### Art. 96 Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^42] zum Bundesgesetz über den Datenschutz.
+Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^43] zum Bundesgesetz über den Datenschutz.
 
 ###### Art. 97 Protokollierung
 
@@ -1287,7 +1285,7 @@ Die Kantone überwachen die Einhaltung:
 
 <sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^43] erfüllt werden.
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^44] erfüllt werden.
 
 ###### Art. 104 Berichterstattung
 
@@ -1326,15 +1324,15 @@ Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusam
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 20. November 2002[^44] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-- 2. Influenza-Pandemieverordnung vom 27. April 2005[^45];
-- 3. Verordnung vom 17. Juni 1974[^46] über den Grenzsanitätsdienst;
-- 4. Verordnung des EDI vom 9. Dezember 2005[^47] über grenzsanitätsdienstliche Massnahmen;
-- 5. Verordnung des EDI vom 15. Dezember 2003[^48] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-- 6. Verordnung vom 22. Dezember 1976[^49] über die kostenlosen Impfungen;
-- 7. Melde-Verordnung vom 13. Januar 1999[^50];
-- 8. Verordnung vom 2. Dezember 1985[^51] über Beiträge an die Bekämpfung von Krankheiten;
-- 9. Verordnung vom 17. Juni 1974[^52] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+- 1. Verordnung vom 20. November 2002[^45] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^46];
+- 3. Verordnung vom 17. Juni 1974[^47] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^48] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^49] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^50] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^51];
+- 8. Verordnung vom 2. Dezember 1985[^52] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^53] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
 ###### Art. 108 Übergangsbestimmungen
 
@@ -1342,7 +1340,7 @@ Folgende Verordnungen werden aufgehoben:
 
 <sup>2</sup> Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten dieser Verordnung gültig.
 
-###### Art. 108a[^53] Übergangsbestimmung zur Änderung vom 24. August 2022
+###### Art. 108a[^54] Übergangsbestimmung zur Änderung vom 24. August 2022
 
 Die Sammelrechnungen nach den Artikeln 64*h* Absatz 1 und 64*j* Absatz 1 sind der zuständigen kantonalen Behörde erstmals per Ende Dezember 2022 zu senden.
 
@@ -1370,7 +1368,7 @@ Anhang 1
     - 1. innerhalb der zugelassenen Indikation, oder
     - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten zu den aktuellen besorgniserregenden Sars-CoV-2-Varianten («Variant of Concern», VOC).
 - 3.
-  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^54]:
+  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^55]:
   - a.
     verordnet werden:
     - 1. Ärztinnen und Ärzte,
@@ -1411,17 +1409,17 @@ Anhang 2
 [^8]: SR 0.818.103
 [^9]: SR 0.818.103
 [^10]: SR 0.818.103
-[^11]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 825).
+[^11]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
 [^12]: SR 832.10
 [^13]: SR 833.1
-[^14]: Abrufbar unter: www.fphch.org/impfen-und-blutentnahme.
-[^15]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 825).
+[^14]: Abrufbar unter: www.fphch.org/impfen-und-blutentnahme
+[^15]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
 [^16]: SR 832.10
-[^17]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021 (AS 2021 66). Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 825).
+[^17]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021 (AS 2021 66). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
 [^18]: SR 832.10
 [^19]: SR 833.1
-[^20]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 648). Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 825).
-[^21]: Eingefügt durch Ziff. I der V vom 10. Juni 2022, in Kraft vom 11. Juni 2022 bis zum 31. Dez. 2022 (AS 2022 345).
+[^20]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 648). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
+[^21]: Eingefügt durch Ziff. I der V vom 10. Juni 2022 (AS 2022 345). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
 [^22]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
 [^23]: SR 832.10
 [^24]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
@@ -1442,16 +1440,17 @@ Anhang 2
 [^39]: SR 811.11
 [^40]: SR 510.911
 [^41]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
-[^42]: SR 235.11
-[^43]: SR 0.818.103
-[^44]: [AS 2002 3902]
-[^45]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
-[^46]: [AS 1974 1102; 2003 4837]
-[^47]: [AS 2005 6643]
-[^48]: [AS 2003 4839; 2009 2805]
-[^49]: [AS 1976 2820]
-[^50]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
-[^51]: [AS 1985 1997; 2006 4705 Ziff. II 83]
-[^52]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
-[^53]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^54]: SR 832.10
+[^42]: Fassung gemäss Ziff. II 3 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^43]: SR 235.11
+[^44]: SR 0.818.103
+[^45]: [AS 2002 3902]
+[^46]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
+[^47]: [AS 1974 1102; 2003 4837]
+[^48]: [AS 2005 6643]
+[^49]: [AS 2003 4839; 2009 2805]
+[^50]: [AS 1976 2820]
+[^51]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
+[^52]: [AS 1985 1997; 2006 4705 Ziff. II 83]
+[^53]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
+[^54]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^55]: SR 832.10
