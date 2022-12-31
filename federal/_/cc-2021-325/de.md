@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221201-de-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 1. Dezember 2022)
+vom 4. Juni 2021 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -560,7 +560,9 @@ Folgende Zertifikate behalten ihre bisherige Gültigkeitsdauer:
 
 ###### Art. 35 Inkrafttreten
 
-Diese Verordnung tritt am 7. Juni 2021 um 00.00 Uhr in Kraft und gilt bis zum 31. Dezember 2022.
+<sup>1</sup> Diese Verordnung tritt am 7. Juni 2021 um 00.00 Uhr in Kraft und gilt bis zum 31. Dezember 2022.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. August 2023 verlängert.[^77]
 
 Anhang 1
 
@@ -623,7 +625,7 @@ Anhang 2
   - a.
     Der Nachweis der Ansteckung muss sich auf eine der folgenden Untersuchungen stützen:
     - 1. positives Ergebnis einer molekularbiologischen Analyse auf Sars-CoV‑2;
-    - 2. positives Ergebnis eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^77];
+    - 2. positives Ergebnis eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^78];
     - 3. positive Analyse auf Sars-CoV-2-Antikörper.
   - b. Zwischen der Probeentnahme und der Impfung müssen in den Fällen von Buchstabe a Ziffern 1 und 2 mindestens 28 Tage vergangen sein.
 - 3.1.3 Impfdosen zählen auch als Auffrischimpfung, wenn sie immunsupprimierten Personen über die Impfprogramme nach dieser Verordnung hinaus zur Erzielung einer wirksamen Grundimmunisierung verabreicht wurden.
@@ -685,7 +687,7 @@ Anhang 2
 - 3.4.2 Angabe der Vollständigkeit für die Ergänzung mit einem in der Schweiz zugelassenen Impfstoff: «1/1».
 - 3.4.3 Angabe der Vollständigkeit bei einer weiteren Dosis nach einer Ergänzung nach Ziffer 3.4.2: «2/1» (für weitere: «[2+X]/1»).
 - 3.5 Kombinationen von Impfstoffen (heterologe Impfungen)
-- 3.5.1 Impfstoffe, die über eine Zulassung in der Schweiz oder über eine Zulassung der Europäischen Arzneimittelagentur für die EU gemäss der Verordnung (EG) Nr. 726/2004<sup>[^78]</sup> verfügen, können im Rahmen der Grundimmunisierung frei miteinander kombiniert werden.
+- 3.5.1 Impfstoffe, die über eine Zulassung in der Schweiz oder über eine Zulassung der Europäischen Arzneimittelagentur für die EU gemäss der Verordnung (EG) Nr. 726/2004<sup>[^79]</sup> verfügen, können im Rahmen der Grundimmunisierung frei miteinander kombiniert werden.
 - 3.5.2 Die Impfstoffe nach den Ziffern 3.2 und 3.3 können als Auffrischimpfung mit jeder Grundimmunisierung kombiniert werden. Dies gilt auch für die Kombinationen mit einer nach Ziffer 3.4 ergänzten Impfung.
 - 3.6 Anerkannte Lizenzprodukte
 
@@ -752,7 +754,7 @@ Anhang 5
 
 ## 1 Anerkannte Zertifikate, die von einem Mitgliedstaat der EU oder der EFTA ausgestellt wurden
 
-- 1.1. Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die von einem Mitgliedstaat der EU oder der EFTA nach der Verordnung (EU) 2021/953[^79] sowie den gestützt darauf erlassenen EU-Rechtsakten ausgestellt wurden.
+- 1.1. Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die von einem Mitgliedstaat der EU oder der EFTA nach der Verordnung (EU) 2021/953[^80] sowie den gestützt darauf erlassenen EU-Rechtsakten ausgestellt wurden.
 - 1.2
   Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der:
   - a. über eine Zulassung der Europäischen Arzneimittelagentur für die EU verfügt;
@@ -821,15 +823,15 @@ Anhang 6
 
 # Zugangskategorien
 
-- 1. «3G»: Zugang für Personen mit einem Impf-, Genesungs- oder Testzertifikat oder mit einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^80].
-- 2. «2G»: Zugang für Personen mit einem Impf- oder Genesungszertifikat oder mit einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^81].
+- 1. «3G»: Zugang für Personen mit einem Impf-, Genesungs- oder Testzertifikat oder mit einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^81].
+- 2. «2G»: Zugang für Personen mit einem Impf- oder Genesungszertifikat oder mit einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^82].
 - 3.
   «2G+»: Zugang für Personen mit:
   - a. sowohl einem Impf- oder Genesungs- als auch einem Testzertifikat;
   - b. einem Impfzertifikat, bei dem der Beginn der Gültigkeitsdauer noch nicht länger als 120 Tage zurückliegt;
-  - c. einem Genesungszertifikat, bei dem der Beginn der Gültigkeitsdauer noch nicht länger als 120 Tage zurückliegt und das nicht aufgrund eines Antikörpertests nach Artikel 16 Absatz 3 in der Fassung vom 3. November 2021[^82] ausgestellt wurde; oder
-  - d. einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^83].
-- 4. «Testzertifikat»: Zugang für Personen mit einem Testzertifikat oder mit einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^84].
+  - c. einem Genesungszertifikat, bei dem der Beginn der Gültigkeitsdauer noch nicht länger als 120 Tage zurückliegt und das nicht aufgrund eines Antikörpertests nach Artikel 16 Absatz 3 in der Fassung vom 3. November 2021[^83] ausgestellt wurde; oder
+  - d. einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^84].
+- 4. «Testzertifikat»: Zugang für Personen mit einem Testzertifikat oder mit einem Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 in der Fassung vom 3. November 2021[^85].
 
 [^1]: SR 818.102
 [^2]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 653). Aufgehoben durch Ziff. I der V vom 16. Febr. 2022 (Auslaufen der nur in der Schweiz gültigen Covid-19-Zertifikate), mit Wirkung seit 17. Febr. 2022 (AS 2022 99).
@@ -907,11 +909,12 @@ Anhang 6
 [^74]: AS 2022 20
 [^75]: AS 2021 653
 [^76]: AS 2021 653, 813
-[^77]: SR 818.101.24
-[^78]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2019, S. 24.
-[^79]: Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie, Fassung gemäss ABl. L 211 vom 15.6.2021, S. 1; geändert durch Verordnung (EU) 2022/1034, ABl. L 173 vom 30.6.2022, S. 37.
-[^80]: AS 2021 653, 813
+[^77]: Eingefügt durch Ziff. I der V vom 21. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 837).
+[^78]: SR 818.101.24
+[^79]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2019, S. 24.
+[^80]: Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie, Fassung gemäss ABl. L 211 vom 15.6.2021, S. 1; geändert durch Verordnung (EU) 2022/1034, ABl. L 173 vom 30.6.2022, S. 37.
 [^81]: AS 2021 653, 813
-[^82]: AS 2021 653
-[^83]: AS 2021 653, 813
+[^82]: AS 2021 653, 813
+[^83]: AS 2021 653
 [^84]: AS 2021 653, 813
+[^85]: AS 2021 653, 813
