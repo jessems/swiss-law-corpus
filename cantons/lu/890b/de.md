@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890b"
 title: "Geschäftsreglement der tripartiten Kommission"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/890b/versions/3373/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/890b/versions/4059/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10966"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement<br>der tripartiten Kommission
 
-vom 05.11.2002 (Stand 01.01.2019)
+vom 05.11.2002 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Vorschlagsrecht
 
-<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag des Geschäftsfeldes Wirtschaft und Arbeit des Sozialversicherungszentrums, die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt. \*
+<sup>1</sup> Die Vertreterinnen und Vertreter der kantonalen Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag des Geschäftsfeldes Wirtschaft und Arbeit des Sozialversicherungszentrums gewählt. Die Vertreterinnen und Vertreter der Gemeinden werden auf Vorschlag des Verbandes Luzerner Gemeinden, die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt. \*
 
 ###### § 2 Beratung der regionalen Arbeitsvermittlungszentren
 
@@ -111,6 +111,7 @@ G 2002 512
 |---|---|---|---|---|
 | Erlass | 05.11.2002 | 01.12.2002 | Erstfassung | G 2002 512 |
 | § 1 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
+| § 1 Abs. 1 | 28.02.2023 | 01.01.2023 | geändert | G 2023-028 |
 | § 4 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
 | § 6 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
 | § 10 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
@@ -126,6 +127,7 @@ G 2002 512
 | 20.11.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | G 2018-092 |
 | 20.11.2018 | 01.01.2019 | § 10 Abs. 1 | geändert | G 2018-092 |
 | 20.11.2018 | 01.01.2019 | § 14 Abs. 2 | geändert | G 2018-092 |
+| 28.02.2023 | 01.01.2023 | § 1 Abs. 1 | geändert | G 2023-028 |
 
 [^1]: SRL Nr. 890
 [^2]: SR 837.0
