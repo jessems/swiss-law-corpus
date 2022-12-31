@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "fr"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/2872/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur le Conseil de la magistrature
 
 (LCDM)
 
-du 13.09.2019 (état 01.09.2020)
+du 13.09.2019 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -298,7 +298,7 @@ ordonne:[^1]
 
 <sup>2</sup> Ne peuvent être élus:
 
-- a) les juges et les procureurs en fonction dans le canton;
+- a) \* les juges, les juges assesseurs et les procureurs en fonction dans le canton;
 - b) les employés des tribunaux et du ministère public en fonction dans le canton;
 - c) les membres en fonction du Conseil d'Etat et du Grand Conseil du canton du Valais.
 
@@ -378,7 +378,7 @@ ordonne:[^1]
 
 ###### Art. 46 Principe
 
-<sup>1</sup> Les juges cantonaux et les procureurs membres du Bureau du ministère public sont élus par le Grand Conseil sur proposition de la commission de justice après rapport du Conseil de la magistrature. Sont éligibles par le Grand Conseil toutes les candidatures déposées en bonne et due forme et en temps voulu auprès du Conseil de la magistrature.
+<sup>1</sup> Les juges cantonaux, les juges assesseurs et les procureurs membres du Bureau du Ministère public sont élus par le Grand Conseil sur proposition de la commission de justice après rapport du Conseil de la magistrature. Sont éligibles par le Grand Conseil toutes les candidatures déposées en bonne et due forme et en temps voulu auprès du Conseil de la magistrature. \*
 
 ###### Art. 47 Procédure
 
@@ -403,11 +403,15 @@ RCV RO/AGS 2020-054
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 13.09.2019 | 01.09.2020 | Acte législatif | première version | RO/AGS 2020-054 |
+| 11.03.2022 | 01.01.2023 | Art. 33 al. 2, a) | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 46 al. 1 | modifié | RO/AGS 2022-102 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.09.2019 | 01.09.2020 | première version | RO/AGS 2020-054 |
+| Art. 33 al. 2, a) | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
+| Art. 46 al. 1 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
