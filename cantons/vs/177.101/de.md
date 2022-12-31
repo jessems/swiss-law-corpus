@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211866/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 Reglement
 betreffend das Gesetz über den Anwaltsberuf
 (RAnwG)
-vom 20.02.2002 (Stand 01.01.2022)
+vom 20.02.2002 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 4 Absatz 2, 9, 13 Absatz 7, 15 und 23 Absatz 2 des
-Gesetzes über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden vom 6. Februar 2001 (Gesetz über den Anwaltsberuf,
-AnwG);
+Gesetzes über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden vom 6. Februar 2001 (Gesetz über den Anwaltsberuf, AnwG);
 auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit,
 beschliesst:
 
@@ -236,8 +235,8 @@ b) Entschädigung
 
 Die Mitglieder der Prüfungskommission werden wie folgt entschädigt: *
 
-a) * 300 Franken für die Vorbereitung der Themen;
-b) * 150 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
+a) * 600 Franken für die Vorbereitung der Themen;
+b) * 300 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
 c) * 450 Franken pro Kandidat, für die mündlichen Prüfungen;
 d) * 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar. *
@@ -616,6 +615,8 @@ Beschluss
 01.12.2021
 01.12.2021
 01.12.2021
+21.12.2022
+21.12.2022
 
 12
 
@@ -669,6 +670,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -720,6 +723,8 @@ Art. 4 Abs. 2
 Art. 10 Abs. 4
 Titel T3
 Art. T3-1
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
 
 Änderung
 Erstfassung
@@ -771,6 +776,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 19/2002
@@ -822,6 +829,8 @@ RO/AGS 2021-163
 RO/AGS 2021-163
 RO/AGS 2021-163
 RO/AGS 2021-163
+RO/AGS 2022-107
+RO/AGS 2022-107
 
 177.101
 
@@ -851,6 +860,8 @@ Art. 10 Abs. 4
 Art. 10 Abs. 4
 Art. 12 Abs. 1
 Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
 Art. 12 Abs. 1, b)
 Art. 12 Abs. 1, c)
 Art. 12 Abs. 1, c)
@@ -902,7 +913,9 @@ Beschluss
 01.12.2021
 07.09.2005
 07.09.2005
+21.12.2022
 07.09.2005
+21.12.2022
 07.09.2005
 18.12.2019
 07.09.2005
@@ -953,7 +966,9 @@ Inkrafttreten
 01.01.2022
 01.01.2006
 01.01.2006
+01.01.2023
 01.01.2006
+01.01.2023
 01.01.2006
 01.01.2020
 01.01.2006
@@ -1008,6 +1023,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1055,7 +1072,9 @@ BO/Abl. 26/2014
 RO/AGS 2021-163
 BO/Abl. 46/2005
 BO/Abl. 46/2005
+RO/AGS 2022-107
 BO/Abl. 46/2005
+RO/AGS 2022-107
 BO/Abl. 46/2005
 RO/AGS 2020-005
 BO/Abl. 46/2005
@@ -1082,3 +1101,7 @@ RO/AGS 2021-163
 RO/AGS 2021-163
 
 13
+
+177.101
+
+14

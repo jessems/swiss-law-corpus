@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211866/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Règlement
 concernant la loi sur la profession d'avocat
 (RLPAv)
-du 20.02.2002 (état 01.01.2022)
+du 20.02.2002 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
-vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la profession d'avocat pratiquant la représentation en justice du 6 février 2001 (Loi
+vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la pro fession d'avocat pratiquant la représentation en justice du 6 février 2001 (Loi
 sur la profession d'avocat, LPAv);
 sur la proposition du Département de l'économie, des institutions et de la sécurité,
 arrête:
@@ -231,8 +231,8 @@ b) Rémunération
 Les membres de la commission d'examen perçoivent les indemnités suivantes: *
 1
 
-a) * 300 francs pour la préparation des thèmes;
-b) * 150 francs par candidat, pour la correction des épreuves écrites;
+a) * 600 francs pour la préparation des thèmes;
+b) * 300 francs par candidat, pour la correction des épreuves écrites;
 c) * 450 francs par candidat, pour les épreuves orales;
 4
 
@@ -566,24 +566,8 @@ condition prévue par l'article 4 alinéa 2 relative à la durée de pratique.
 177.101
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
+Adoption
 20.02.2002
-
-Entrée en
-vigueur
-01.06.2002
-
-Acte législatif
-
-BO/Abl. 19/2002
-
 07.09.2005
 07.09.2005
 07.09.2005
@@ -595,37 +579,7 @@ BO/Abl. 19/2002
 15.11.2006
 15.11.2006
 18.04.2012
-
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2012
-
-Art. 10 al. 3
-Art. 12 al. 1
-Art. 12 al. 1, a)
-Art. 12 al. 1, b)
-Art. 12 al. 1, c)
-Art. 12 al. 1, d)
-Art. 12 al. 2
-Art. 2 al. 1
-Art. 2 al. 2, a)
-Art. 10 al. 1bis
-Art. 25
-
 04.12.2013
-
-01.03.2014
-
-Art. 2 al. 2, a)
-
 04.12.2013
 04.12.2013
 04.12.2013
@@ -660,7 +614,25 @@ Art. 2 al. 2, a)
 13.10.2021
 01.12.2021
 01.12.2021
+01.12.2021
+01.12.2021
+21.12.2022
+21.12.2022
 
+Entrée en vigueur
+01.06.2002
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2012
+01.03.2014
 01.03.2014
 01.03.2014
 01.03.2014
@@ -695,7 +667,25 @@ Art. 2 al. 2, a)
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+01.01.2023
 
+Elément
+Acte législatif
+Art. 10 al. 3
+Art. 12 al. 1
+Art. 12 al. 1, a)
+Art. 12 al. 1, b)
+Art. 12 al. 1, c)
+Art. 12 al. 1, d)
+Art. 12 al. 2
+Art. 2 al. 1
+Art. 2 al. 2, a)
+Art. 10 al. 1bis
+Art. 25
+Art. 2 al. 2, a)
 Art. 2 al. 2, b)
 Art. 2 al. 2, c)
 Art. 2 al. 2, d)
@@ -730,9 +720,13 @@ Art. 10 al. 3, a)
 Art. 10 al. 3, b)
 Art. 4 al. 2
 Art. 10 al. 4
+Titre T3
+Art. T3-1
+Art. 12 al. 1, a)
+Art. 12 al. 1, b)
 
-première
-version
+Modification
+première version
 modifié
 modifié
 modifié
@@ -743,10 +737,8 @@ introduit
 modifié
 abrogé
 introduit
-révisé
-totalement
-remis en
-vigueur
+révisé totalement
+remis en vigueur
 modifié
 modifié
 abrogé
@@ -779,9 +771,15 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
 modifié
 modifié
 
+Source publication
+BO/Abl. 19/2002
 BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
@@ -828,63 +826,21 @@ RO/AGS 2021-130
 RO/AGS 2021-130
 RO/AGS 2021-163
 RO/AGS 2021-163
+RO/AGS 2021-163
+RO/AGS 2021-163
+RO/AGS 2022-107
+RO/AGS 2022-107
 
 11
-
-177.101
-Décision
-01.12.2021
-01.12.2021
-
-12
-
-Entrée en
-vigueur
-01.01.2022
-01.01.2022
-
-Elément
-
-Modification
-
-Source publication
-
-Titre T3
-Art. T3-1
-
-introduit
-introduit
-
-RO/AGS 2021-163
-RO/AGS 2021-163
 
 177.101
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-20.02.2002
-
-Entrée en
-vigueur
-01.06.2002
-
 Art. 2 al. 1
 Art. 2 al. 2, a)
 Art. 2 al. 2, a)
-
-15.11.2006
-15.11.2006
-04.12.2013
-
-01.01.2007
-01.01.2007
-01.03.2014
-
 Art. 2 al. 2, b)
 Art. 2 al. 2, c)
 Art. 2 al. 2, d)
@@ -905,6 +861,8 @@ Art. 10 al. 4
 Art. 10 al. 4
 Art. 12 al. 1
 Art. 12 al. 1, a)
+Art. 12 al. 1, a)
+Art. 12 al. 1, b)
 Art. 12 al. 1, b)
 Art. 12 al. 1, c)
 Art. 12 al. 1, c)
@@ -923,7 +881,21 @@ Art. 23 al. 2, d)
 Art. 23 al. 3
 Art. 23 al. 3
 Art. 25
+Art. 25 al. 1, a)
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+Titre T3
+Art. T3-1
 
+12
+
+Adoption
+20.02.2002
+15.11.2006
+15.11.2006
+04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
@@ -944,7 +916,9 @@ Art. 25
 01.12.2021
 07.09.2005
 07.09.2005
+21.12.2022
 07.09.2005
+21.12.2022
 07.09.2005
 18.12.2019
 07.09.2005
@@ -962,7 +936,19 @@ Art. 25
 19.02.2020
 13.01.2021
 18.04.2012
+13.04.2016
+16.10.2019
+16.10.2019
+18.12.2019
+18.12.2019
+01.12.2021
+01.12.2021
 
+Entrée en vigueur
+01.06.2002
+01.01.2007
+01.01.2007
+01.03.2014
 01.03.2014
 01.03.2014
 01.03.2014
@@ -983,7 +969,9 @@ Art. 25
 01.01.2022
 01.01.2006
 01.01.2006
+01.01.2023
 01.01.2006
+01.01.2023
 01.01.2006
 01.01.2020
 01.01.2006
@@ -1001,80 +989,68 @@ Art. 25
 01.03.2020
 01.02.2021
 01.01.2012
-
-Art. 25 al. 1, a)
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-
-13.04.2016
-16.10.2019
-16.10.2019
-18.12.2019
-18.12.2019
-
 01.01.2017
 01.12.2019
 01.12.2019
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
 
 Modification
+première version
+modifié
+abrogé
+remis en vigueur
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+révisé totalement
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Source publication
-
-première
-version
-modifié
-abrogé
-remis en
-vigueur
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-révisé
-totalement
-modifié
-introduit
-introduit
-introduit
-introduit
-
 BO/Abl. 19/2002
 BO/Abl. 47/2006
 BO/Abl. 47/2006
@@ -1099,7 +1075,9 @@ BO/Abl. 26/2014
 RO/AGS 2021-163
 BO/Abl. 46/2005
 BO/Abl. 46/2005
+RO/AGS 2022-107
 BO/Abl. 46/2005
+RO/AGS 2022-107
 BO/Abl. 46/2005
 RO/AGS 2020-005
 BO/Abl. 46/2005
@@ -1122,33 +1100,9 @@ RO/AGS 2019-089
 RO/AGS 2019-089
 RO/AGS 2020-005
 RO/AGS 2020-005
-
-13
+RO/AGS 2021-163
+RO/AGS 2021-163
 
 177.101
-Elément
 
-Décision
-
-Titre T3
-Art. T3-1
-
-01.12.2021
-01.12.2021
-
-14
-
-Entrée en
-vigueur
-01.01.2022
-01.01.2022
-
-Modification
-
-Source publication
-
-introduit
-introduit
-
-RO/AGS 2021-163
-RO/AGS 2021-163
+13
