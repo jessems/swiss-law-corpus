@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Ordonnance du 21 novembre 2018 concernant l'équipement personnel des militaires (OEPM)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-732-20220101-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-732-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l’équipement personnel des militaires
 
 (OEPM)
 
-du 21 novembre 2018 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 novembre 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -324,7 +324,7 @@ Les militaires ne reçoivent aucun effet d’équipement en toute propriété:
 - b. s’ils ont été exclus de l’armée en vertu de l’art. 48 ou 49 CPM; en cas de procédure d’exclusion ouverte à leur encontre au moment de leur libération des obligations militaires, le commandement de l’Instruction tranche la question de la cession en toute propriété de leurs effets d’équipement, ou
 - c. s’ils sont admis au service civil conformément à l’art. 1 de la loi fédérale du 6 octobre 1995 sur le service civil[^9].
 
-<sup>2</sup> Les personnes qui ont été déclarées inaptes au service, en vertu des ch. NM IV (R) ou NM 2460 à 2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902, 2940 à 2970, 3060 à 3074, 3910, 3920 et 3930 de la *N**o**sologia Militaris* (NM), documentation 59.10, ne peuvent pas devenir propriétaires d’une arme personnelle.
+<sup>2</sup> Les personnes qui ont été déclarées inaptes au service, en vertu des ch. NM IV (R) ou NM 2460 à 2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902, 2940 à 2970, 3060 à 3074, 3910, 3920 et 3930 de la *Nosologia Militaris* (NM), documentation 59.10, ne peuvent pas devenir propriétaires d’une arme personnelle.
 
 ###### Art. 29 Cession du fusil d’assaut
 
@@ -333,14 +333,14 @@ Les militaires ne reçoivent aucun effet d’équipement en toute propriété:
 Les militaires qui quittent l’armée reçoivent le fusil d’assaut en toute propriété:
 
 - a. s’ils ont droit à tout ou partie de l’équipement conformément aux art. 26 et 28;
-- b. s’ils ont accompli, au cours des trois dernières années, deux programmes de tir obligatoire à 300 m et deux tirs en campagne à 300 m inscrits dans le livret de tir ou dans le livret de performances militaires, et
-- c. s’ils présentent un permis d’acquisition valable pour le fusil d’assaut selon l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes (LArm)[^10].
+- b.[^10] s’ils ont accompli, avec une arme similaire, quatre exercices fédéraux attestés dans le livret de tir ou de performances militaires au cours des trois dernières années civiles, et
+- c. s’ils présentent un permis d’acquisition valable pour le fusil d’assaut selon l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes (LArm)[^11].
 
 <sup>2</sup> Le fusil d’assaut est remis au militaire contre le versement d’une indemnité de 100 francs.
 
 <sup>3</sup> Avant d’être cédé, le fusil d’assaut est transformé par la BLA en arme à feu semi-automatique au tir coup par coup.
 
-<sup>4</sup> Les types d’armes cédées en toute propriété dépendent des stocks d’armes de l’armée, de l’instruction des militaires et des stocks des différents types d’armes.
+<sup>4</sup> En principe, l’arme remise en toute propriété est celle qui a été attribuée. En fonction du stock disponible et à titre exceptionnel, une arme d’un autre type peut être remise.[^12]
 
 ###### Art. 30 Cession du pistolet
 
@@ -349,11 +349,11 @@ Les militaires qui quittent l’armée reçoivent le fusil d’assaut en toute p
 Les militaires qui quittent l’armée reçoivent le pistolet en toute propriété sans fournir d’attestation de tir:
 
 - a. s’ils ont droit à tout ou partie de l’équipement personnel conformément aux art. 26 et 28, et
-- b. s’ils présentent un permis d’acquisition valable pour le pistolet conformément à l’art. 8, al. 1, LArm[^11].
+- b. s’ils présentent un permis d’acquisition valable pour le pistolet conformément à l’art. 8, al. 1, LArm[^13].
 
 <sup>2</sup> Le pistolet est remis en toute propriété au militaire contre le versement d’une indemnité de 30 francs.
 
-<sup>3</sup> Les types d’armes cédées en toute propriété dépendent des stocks d’armes de l’armée, de l’instruction des militaires et des stocks des différents types d’armes.
+<sup>3</sup> En principe, l’arme remise en toute propriété est celle qui a été attribuée. En fonction du stock disponible et à titre exceptionnel, une arme d’un autre type peut être remise.[^14]
 
 ###### Art. 31 Enregistrement
 
@@ -362,7 +362,7 @@ Les militaires qui quittent l’armée reçoivent le pistolet en toute propriét
 Lors de la cession en toute propriété du fusil d’assaut ou du pistolet, la BLA enregistre:
 
 - a. le nom et le prénom de l’ayant droit;
-- b. son numéro AVS[^12];
+- b. son numéro AVS[^15];
 - c. son adresse;
 - d. le numéro de l’arme, et
 - e. l’année de la cession.
@@ -406,8 +406,8 @@ Les personnes astreintes au service de protection civile peuvent recevoir de l�
 
 Sont abrogées:
 
-- 1. l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires[^13];
-- 2. l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires[^14].
+- 1. l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires[^16];
+- 2. l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires[^17].
 
 ###### Art. 38 Disposition transitoire
 
@@ -426,8 +426,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^7]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6075).
 [^8]: RS 321.0
 [^9]: RS 824.0
-[^10]: RS 514.54
+[^10]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
 [^11]: RS 514.54
-[^12]: Nouvelle expression selon l’annexe ch. II 20 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^13]: [RO 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 ch. I 12; 2014 4493; 2017 7405 annexe 7 ch. II 5]
-[^14]: [RO 2004 69; 2005 1479; 2006 4795; 2007 6801 art. 36; 2008 69; 2009 6735; 2014 4495]
+[^12]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
+[^13]: RS 514.54
+[^14]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
+[^15]: Nouvelle expression selon l’annexe ch. II 20 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^16]: [RO 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 ch. I 12; 2014 4493; 2017 7405 annexe 7 ch. II 5]
+[^17]: [RO 2004 69; 2005 1479; 2006 4795; 2007 6801 art. 36; 2008 69; 2009 6735; 2014 4495]
