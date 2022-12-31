@@ -1,19 +1,19 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2020"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2023"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/741.011/versions/2128/show_as_json"
+version: "2023-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/741.011/versions/2180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "lexwork"
 ---
 
 741.011
 
-Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2020
+Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2023
 
-vom 03.12.2019 (Stand 01.01.2020)
+vom 20.12.2022 (Stand 01.01.2023)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>4</sup> Für steuerbefreite Fahrzeuge des Kantons und der Bezirke werden keine Gebühren erhoben.
 
-<sup>5</sup> Die Gebühr für ein Duplikat der Sonderbewilligung beträgt Fr. 40.—.
+<sup>5</sup> Die Gebühr für ein Duplikat der Sonderbewilligung beträgt Fr. 40.--.
 
 <sup>6</sup> Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderbewilligungsgebühren nicht enthalten.
 
@@ -50,24 +50,24 @@ beschliesst:
 | Motorschlitten | 50.-- | Saison 80.-- |
 | Pistenfahrzeuge | 50.-- | Saison 120.-- |
 | B. Übergewicht |  |  |
-| Gesamtzuggewicht bis 50 t | 105.-- | 500.-- |
-| je weitere 10 t | + 20.-- | nicht möglich |
-| Achslastzuschlag über 12 t - 13 t | + 50% | + 50% |
+| Gesamtzuggewicht bis 50t | 105.-- | 500.-- |
+| je weitere 10t | + 20.-- | nicht möglich |
+| Achslastzuschlag über 12t - 13t | + 50% | + 50% |
 | je weitere t | + 50% | + 50% |
 | C. Übermass |  |  |
 | Länge bis 30m | 70.-- | 200.-- |
 | Länge über 30m | 150.-- | nicht möglich |
-| Überhang vorne 3 - 5m | 70.-- | 200.-- |
+| Überhang vorne 3m - 5m | 70.-- | 200.-- |
 | über 5m | 70.-- | nicht möglich |
-| Überhang hinten 5 - 8m | 70.-- | 200.-- |
+| Überhang hinten 5m - 8m | 70.-- | 200.-- |
 | über 8m | 70.-- | nicht möglich |
 | Breite bis 3m | 70.-- | 200.-- |
-| Breite 3 - 3.5m | 100.-- | nicht möglich |
+| Breite 3m - 3.5m | 100.-- | nicht möglich |
 | Breite über 3.5m | 150.-- | nicht möglich |
 | Höhe bis 4.8m | 70.-- | nicht möglich |
 | Höhe über 4.8m | 100.-- | nicht möglich |
 | D. Diverse |  |  |
-| Führen eines Mofa vor Erreichen des 14. Altersjahres | --- | 50.-- |
+| Führen eines Mofa vor Erreichen des 14. Altersjahrs | --- | 50.-- |
 | Nachtfahrbewilligung | 50.-- | 200.-- |
 | Sonntagsfahrbewilligung | 50.-- | 200.-- |
 | Werkinterner Verkehr | 50.-- | 200.-- |
@@ -99,8 +99,8 @@ beschliesst:
   -  Änderung von Daten
   -  Motorfahrrad - Fahrzeugausweis
   -  Eintrag Leasingfahrzeuge (inkl. Löschung)
-  -  Tagesausweis 24 h (inkl. Fahrzeugsteuer, exkl. Versicherung)
-  -  Tagesausweis je weitere 24 h (exkl. Versicherung)
+  -  Tagesausweis 24h (inkl. Fahrzeugsteuer, exkl. Versicherung)
+  -  Tagesausweis je weitere 24h (exkl. Versicherung)
 - 4. Kontrollschilder
   -  Kontrollschilder (Paar)
   -  Kontrollschild (Einzelschild)
@@ -150,12 +150,12 @@ beschliesst:
 - 6.6 Traktoren, Motorkarren
 - 6.7 Motoreinachser
 - 6.8 Arbeitskarren, Arbeitsmaschinen
-  -  < 3.5 t
-  -  > 3.5 t
+  -  < 3.5t
+  -  > 3.5t
 - 6.9 Anhänger
-  -  < 0.75 t
-  -  < 3.5 t
-  -  > 3.5 t
+  -  < 0.75t
+  -  < 3.5t
+  -  > 3.5t
 - 6.10 Technische Änderungen
 - 6.11 Zuschlag für Eiltermine
 - 6.12 Zuschlag für aufwändige Prüfungen
@@ -163,13 +163,13 @@ beschliesst:
 - 6.14 Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
 - 6.15 Ausserordentliche Terminzuteilung resp. -verschiebung
 - 7. Verschiedene Gebühren
-- 7.1 Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
-- 7.2 Mahngebühr
+  -  Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
+  -  Mahngebühr
 - 8. Spruchgebühren
-- 8.1 Anordnung von Administrativmassnahmen
-- 8.2 Schilderentzugsverfügung
-- 8.3 Verfügung polizeilicher Einzug der Kontrollschilder
-- 8.4 Entscheid des Justiz-, Polizei- und Militärdepartements oder Standeskommission
+  -  Anordnung von Administrativmassnahmen
+  -  Schilderentzugsverfügung
+  -  Verfügung polizeilicher Einzug der Kontrollschilder
+  -  Entscheid des Justiz-, Polizei- und Militärdepartements oder Standeskommission
 - 9. Übrige Bewilligungen
 - 9.1 Jahresabgabe zur Selbstabnahme von typgeprüften Fahrzeugen
   -  leichte Motorwagen
@@ -182,18 +182,18 @@ beschliesst:
 
 ###### Art. 3 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt auf den 1. Januar 2020 in Kraft.
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2023 in Kraft.
 
-cGS 2019-54
+cGS 2022-43
 
 # Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| 03.12.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-54 |
+| 20.12.2022 | 01.01.2023 | Erlass | Erstfassung | 2022-43 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| Erlass | 03.12.2019 | 01.01.2020 | Erstfassung | 2019-54 |
+| Erlass | 20.12.2022 | 01.01.2023 | Erstfassung | 2022-43 |
