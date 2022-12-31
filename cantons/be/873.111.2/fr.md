@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.111.2"
 title: "Prämientarif der Gebäudeversicherung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220626/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19766"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 873.111.2
 
 Tarif des primes de l'assurance immobilière
-du 20.11.2014 (état au 01.01.2022)
+du 20.11.2014 (état au 01.01.2023)
 
-L’Assurance immobilière du canton de Berne (AIB),
-vu l’article 15 de la loi du 9 juin 2010 sur l’assurance immobilière (LAIm) 1),
+L’Assurance immobilière Berne (AIB),
+vu l’article 15 de la loi du 9 juin 2010 sur l’assurance immobilière (LAIm)1), *
 arrête:
 
 1 Dispositions générales
@@ -31,19 +31,19 @@ I'AlB.
 Lʼaffectation, le genre de construction et la grandeur des bâtiments, ainsi que
 leurs risques particuliers d'incendies et leur exposition aux dommages dus aux
 éléments naturels sont notamment déterminants pour le calcul des primes.
-Le calcul concret de la prime pour un bâtiment résulte des positions tarifaires
-ci-après. Les bâtiments dont l'affectation ne figure pas dans le présent Tarif seront tarifés sur la base d'affectations comparables, compte tenu de l'alinéa 2 ciavant.
 3
 
+Le calcul concret de la prime pour un bâtiment résulte des positions tarifaires
+ci-après. Les bâtiments dont l'affectation ne figure pas dans le présent Tarif seront tarifés sur la base d'affectations comparables, compte tenu de l'alinéa 2 ciavant.
 4
 
 Le droit de timbre fédéral est dû sur la prime d'assurance. Aucun droit de
 timbre n'est perçu sur le prélèvement pour la prévention des sinistres dus au
 feu et aux éléments naturels. Le conseil d'administration fixe annuellement le
 montant du prélèvement pour la prévention.
-Les usages atypiques d'un bâtiment sont pris en considération lors de la tarification uniquement s'ils représentent plus de 20 pour cent du volume total.
 5
 
+Les usages atypiques d'un bâtiment sont pris en considération lors de la tarification uniquement s'ils représentent plus de 20 pour cent du volume total.
 Art. 2
 Prime de base et surprime
 1
@@ -55,10 +55,11 @@ Si un bâtiment est exposé à un risque de dommage aggravé, un supplément
 de prime est en outre perçu. Au cas où le risque de dommage aggravé a une
 incidence sur des bâtiments voisins, le supplément de prime doit aussi être
 perçu pour ceux-ci.
+1)
+
 RSB 873.11
 * Tableaux des modifications à la fin du document
 15-24
-1)
 
 873.111.2
 
@@ -72,10 +73,10 @@ Les primes de base sont perçues selon l'annexe 1.
 
 Sont réputés en dur les bâtiments dont au moins les quatre cinquièmes de
 I'ensemble et de la surface des façades, des toitures, des constructions porteuses et des plafonds sont réalisés en matériaux incombustibles ou en éléments de construction coupe-feu (REI 30). *
-Tous les bâtiments qui ne tombent pas sous le coup de I'alinéa 2 ciavant sont
-considérés comme n'étant pas en dur.
 3
 
+Tous les bâtiments qui ne tombent pas sous le coup de I'alinéa 2 ciavant sont
+considérés comme n'étant pas en dur.
 4
 
 Pour de justes motifs, notamment en raison d'un changement important dans
@@ -85,30 +86,30 @@ Art. 4
 Surprime
 1
 Les suppléments de primes sont perçus comme suit.
+2
+
 Pour les bâtiments d'une valeur d'assurance jusqu'à dix millions de francs, la
 tarification simplifiée des suppléments s'applique (annexe 2). Le supplément de
 prime est fonction du genre de construction, de I'affectation et du niveau de
 protection contre les incendies du bâtiment concerné. Pour des risques spéciaux (RS) jusqu'à dix millions de francs de valeur d'assurance, l'annexe 3 est
 applicable.
-2
-
 3
 
 Pour les bâtiments d'une valeur d'assurance de plus de dix millions de francs,
 le Grand Tarif est applicable (annexe 4). Le supplément de prime est fonction
 de I'affectation, de la grandeur et du paramètre de risque d'incendie r (annexe
 5) du bâtiment concerné.
+4
+
 Pour de justes motifs, notamment en raison d'un changement important dans
 l'évolution des dommages, I'AlB peut augmenter ou réduire les suppléments de
 primes.
-4
-
 Art. 5
-Assurance des travaux en cours
+Assurance des travaux en cours *
 1
 Le taux de prime pour l'assurance des travaux en cours s'élève à 2/3 du taux
 ordinaire. La somme investie sert de base pour le calcul de la prime (annexe
-6).
+6). *
 
 3
 
@@ -126,10 +127,10 @@ dommages causés par le feu.
 
 Dans la mesure où des franchises plus élevées sont souhaitées, un rabais
 sur la prime brute du bâtiment sera accordé selon l'annexe 7.
-Pour de justes motifs, notamment suite à une sinistralité ou une fréquence de
-sinistres élevée, l'AIB peut décider d'appliquer des franchises plus élevées.
 3
 
+Pour de justes motifs, notamment suite à une sinistralité ou une fréquence de
+sinistres élevée, l'AIB peut décider d'appliquer des franchises plus élevées.
 Art. 7
 Participation au bénéfice
 1
@@ -186,11 +187,11 @@ Le calcul concret de ces suppléments est fonction des risques de dommages.
 
 L'AIB peut accorder, aussi bien pour les primes de base que pour les suppléments de primes, des rabais individuels si ceux-ci s'imposent pour de justes
 motifs, notamment en raison de I'appréciation du risque.
+3
+
 Des suppléments de primes pour des prestations de services et des produits
 qui ne sont pas expressément mentionnés dans le présent Tarif seront calculés
 sur la base des coûts et des risques qui en découlent.
-3
-
 Art. 9
 Adaptations des primes
 1
@@ -220,11 +221,11 @@ Les primes sont perçues sur les valeurs d'assurance conformément aux articles 
 
 Les primes doivent être payées dans les 30 jours après leur échéance.
 
+3
+
 Si la prime n'est pas payée dans le délai, il convient d'envoyer un rappel au
 ou à la propriétaire. Dans des cas particuliers, il est possible de renoncer à un
 rappel.
-3
-
 4
 
 L'AlB facture des intérêts moratoires aux taux usuels sur le marché, après expiration du délai de sommation.
@@ -236,8 +237,8 @@ L'AlB facture des intérêts moratoires aux taux usuels sur le marché, après e
 Art. 11
 lndice des coûts de construction
 1
-Le présent Tarif se base sur un indice des coûts de construction de 194
-points.
+Le présent Tarif se base sur un indice des coûts de construction de
+214 points. *
 2
 
 L'AIB peut adapter le présent Tarif en fonction de la modification de I'indice
@@ -246,9 +247,9 @@ Art. 12
 Entrée en vigueur
 1
 Le présent Tarif entre en vigueur le 1er avril 2015.
-ll remplace le Tarif du 18 février 2011 et toutes les adaptations décidées depuis lors.
 2
 
+ll remplace le Tarif du 18 février 2011 et toutes les adaptations décidées depuis lors.
 Art. 13
 Droit transitoire
 1
@@ -276,11 +277,23 @@ Décision
 20.11.2014
 03.06.2021
 03.06.2021
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
 
 Entrée en vigueur
 01.01.2011
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -291,14 +304,32 @@ Référence ROB
 Texte législatif
 Art. 3 al. 2
 Annexe 07
+Préambule
+Art. 5
+Art. 5 al. 1
+Art. 11 al. 1
+Annexe 06
+Annexe 09
 
 première version
 modifié
+Contenu modifié
+modifié
+titre modifié
+modifié
+modifié
+Contenu modifié
 Contenu modifié
 
 15-24
 22-068
 22-068
+22-118
+22-118
+22-118
+22-118
+22-118
+22-118
 
 7
 
@@ -310,17 +341,35 @@ Elément
 Décision
 
 Texte législatif
+Préambule
 Art. 3 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 11 al. 1
+Annexe 06
 Annexe 07
+Annexe 09
 
 20.11.2014
+02.11.2022
 03.06.2021
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
 03.06.2021
+02.11.2022
 
 Entrée en vigueur
 01.01.2011
+01.01.2023
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
+01.01.2023
 
 Modification
 
@@ -328,11 +377,23 @@ Référence ROB
 
 première version
 modifié
+modifié
+titre modifié
+modifié
+modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 
 15-24
+22-118
 22-068
+22-118
+22-118
+22-118
+22-118
 22-068
+22-118
 
 1
 
@@ -1243,16 +1304,17 @@ sur la base d’un questionnaire normalisé, et converti par le souscripteur.
 873.111.2-A6
 
 Annexe 6 à l’article 5
-(Etat au 01.04.2015)
+(état au 01.01.2023)
 
 Assurance des travaux en cours
+
 Somme investie
 
 2/3 du taux de la prime de base
 
 L’assurance des travaux en cours doit être conclue avant le début des travaux par
-le propriétaire de bâtiment ou par un tiers mandaté. La prime pour l’assurance des
-travaux en cours est due dès le commencement des travaux. La couverture
+la ou le propriétaire de bâtiment ou par un tiers mandaté. La prime pour l’assurance
+des travaux en cours est due dès le commencement des travaux. La couverture
 d’assurance débute au plus tôt au moment de la demande d’assurance.
 
 1
@@ -1368,7 +1430,7 @@ L’application des suppléments a lieu selon une directive interne.
 873.111.2-A9
 
 Annexe 9
-(Etat au 01.04.2015)
+(état au 01.01.2023)
 
 Registre de tarifications
 
@@ -1378,50 +1440,50 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Abattoir/entreprise d’abattage (voir Industrie de la viande)
+Abattoir / entreprise d'abattage (voir Industrie de la viande)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Aciéries et travail de l’argile (voir Travail de la pierre)
+Aciéries et travail de l'argile (voir Travail de la pierre)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Adductions d’eau (voir STEP)
+Adductions d'eau (voir STEP)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Affinage de métal (voir Traitement de métal brut)
+Affinage de métal (voir Transformation de métal brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Alimentation en gaz (voir Production de gaz)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Aménagement luxueux (30% par rapport à la Ø du prix
-au m3)
+Aménagement luxueux (30 % par rapport à la Ø du prix au m3)
 
 RS
 
@@ -1429,45 +1491,54 @@ R
 
 R
 
-Annexes (de maisons d’habitation)
+(Annexes de maisons d'habitation) Bâtiments annexes
+> 100 000 CHF appartenant à des bâtiments d'habitation
 
 2.1
 
-–
+-
 
-–
+-
 
-Appareils de radio (fabrication/ateliers de réparations)
-(voir Industrie des machines)
+(Annexes) Petits immeubles < 100 000 CHF appartenant à des
+immeubles d'habitation)
 
-–
+2.1
 
-–
+-
 
-–
+-
 
-Appareils électriques (fabrication/atelier de réparations)
-(voir Industrie des machines)
+Appareils de radio (fabrication/ateliers de réparations) (voir Industrie des machines)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Appareils et instruments de musique (artisanat + commerce) (voir Industrie des machines)
+Appareils électriques (fabrication/atelier de réparations) (voir Industrie des machines)
 
-–
+-
 
-–
+-
 
-–
+-
+
+Appareils et instruments de musique (artisanat + commerce) (voir
+Industrie des machines)
+
+-
+
+-
+
+-
 
 Arsenaux
 
 1.2
 
-–
+-
 
 2
 
@@ -1475,7 +1546,7 @@ Artisanat du bâtiment (sans travail du bois)
 
 4.2
 
-–
+-
 
 2
 
@@ -1483,7 +1554,7 @@ Arts graphiques
 
 4.2
 
-–
+-
 
 2
 
@@ -1495,30 +1566,6 @@ Z
 
 Z
 
-Atelier de gravure pour l’Industrie horlogère (voir Industrie horlogère)
-
-–
-
-–
-
-–
-
-Atelier de laquage (voir Installation de peinture au pistolet)
-
-–
-
-–
-
-–
-
-Atelier de peinture (voir Artisanat du bâtiment)
-
-–
-
-–
-
-–
-
 2
 
 873.111.2-A9
@@ -1529,138 +1576,160 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
+
+Atelier de gravure pour l'Industrie horlogère (voir Industrie horlogère)
+
+-
+
+-
+
+-
+
+Atelier de laquage (voir Installation de peinture au pistolet)
+
+-
+
+-
+
+-
+
+Atelier de peinture (voir Artisanat du bâtiment)
+
+-
+
+-
+
+-
 
 Atelier de reliure (voir Arts graphiques)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Atelier de tapissier
 
 4.2
 
-–
+-
 
 2
 
 Atelier de tissage (voir Textiles)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Atelier de tourneur (voir Travail du bois)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Atelier de zaponnage (voir Installation de peinture
 au pistolet)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Atelier pour autos
 
 4.7
 
-–
+-
 
 8
 
-Ateliers de galvanisation ou zingage (voir Traitement de
-métal brut)
+Ateliers de galvanisation ou zingage (voir Transformation de métal brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Ateliers de réparation avec feu nu (voir Traitement de
-métal brut)
+Ateliers de réparation avec feu nu (voir Transformation de métal
+brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Ateliers de réparations de bateaux (voir Construction de
-bateaux)
+Ateliers de réparations de bateaux (voir Construction de bateaux)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Ateliers de réparations de vélos
 
 4.3
 
-–
+-
 
 3
 
-Ateliers de construction de bateaux
+Ateliers de réparations et de construction de bateaux
 
 1.4
 
-–
+-
 
 4
 
-Ateliers de réparations sans feu nu (voir Industrie des
-machines)
+Ateliers de réparations sans feu nu (voir Industrie des machines)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Ateliers mécaniques (voir Traitement de métal brut)
+Ateliers mécaniques (voir Transformation de métal brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Auberge < 15 lits d’hôtes
+Auberge < 19 lits d'hôtes
 
 4.5
 
-–
+-
 
 5
 
-Auberge  15 lits d’hôtes (voir Hôtel)
+Auberge  19 lits d'hôtes (voir Hôtel)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Auberge de jeunesse
 
 4.5
 
-–
+-
 
 5
 
@@ -1668,17 +1737,30 @@ Banque
 
 1.1
 
-–
+-
 
 E
 
+3
+
+873.111.2-A9
+
+Annexe 2
+
+Annexe 3
+
+Annexe 4
+
+Degrés
+tarifaires
+
 Bar (voir Restaurant)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Baraques
 
@@ -1690,30 +1772,138 @@ Y
 
 Bassins de retenue de pluie (voir STEP)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Bâtiments administratifs (voir Immeubles de bureaux)
+Bâtiments administratifs (voir Immeubles de bureaux (publics))
 
-–
+-
 
-–
+-
 
-–
+-
 
-Bâtiments agricoles avec bureau et VA < fr. 54 000 (voir
-Dépendances agricoles avec VA < fr. 54 000)
+Bâtiments agricoles avec bureau avec VA < fr. 60 000 (voir Dépendances agricoles avec VA < fr. 60 000)
 
-–
+-
 
-–
+-
 
-–
+-
+
+Bâtiments agricoles avec bureau VA ≥ fr. 60 000 (voir Ferme)
+
+-
+
+-
+
+-
+
+Bâtiments artisanaux et entreprises industrielles pas
+particulièrement classés, ainsi qu'entreprises mixtes
+(sans travail du bois, moulin, entrepôt)
+
+4.3
+
+-
 
 3
+
+Bâtiments d'aérodromes
+
+1.1
+
+-
+
+E
+
+Bâtiments de la police (voir Immeubles de bureaux (publics))
+
+-
+
+-
+
+-
+
+Bâtiments de la poste
+
+1.1
+
+-
+
+E
+
+Bâtiments de l'armée (à l'excl. des ateliers)
+
+1.2
+
+-
+
+2
+
+Bâtiments d'habitation agricoles avec partie d'exploitation agricole
+(voir Ferme)
+
+-
+
+-
+
+-
+
+Bâtiments historiques (VA 2'930’000 bâtis avant 1850)
+
+RS
+
+-
+
+Y
+
+Bâtiments historiques (« antiques » récents)
+
+RS
+
+-
+
+Y
+
+Bâtiments pour le service autos (sans les ateliers
+de réparation) (voir Points de vente d'essence)
+
+-
+
+-
+
+-
+
+Bâtiments publics (pas particulièrement classés)
+
+1.1
+
+-
+
+E
+
+Bâtiments servant au trafic ferroviaire, à l'incl. de halles
+à marchandises (voir Gare)
+
+-
+
+-
+
+-
+
+Bâtiments sacrés
+
+1.1
+
+-
+
+E
+
+4
 
 873.111.2-A9
 
@@ -1723,158 +1913,46 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Bâtiments agricoles avec bureau et VA  fr. 54 000 (voir
-Ferme)
+Belvédères (voir Bâtiments publics, pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Bâtiments artisanaux et entreprises industrielles pas
-particulièrement classés, ainsi qu’entreprises mixtes
-(sans travail du bois, moulin, entrepôt)
+Bibliothèque (voir Centres artistiques)
 
-4.3
+-
 
-–
+-
 
-3
-
-Bâtiments d’aérodromes
-
-1.1
-
-–
-
-E
-
-Bâtiments de la police (voir Immeubles de bureaux)
-
-–
-
-–
-
-–
-
-Bâtiments de la poste
-
-1.1
-
-–
-
-E
-
-Bâtiments de l’armée (à l’excl. des ateliers)
-
-1.2
-
-–
-
-2
-
-Bâtiments d’habitation agricoles avec partie
-d’exploitation agricole (voir Ferme)
-
-–
-
-–
-
-–
-
-Bâtiments historiques (VA 18 millions, bâtis avant
-1850)
-
-RS
-
-–
-
-Y
-
-Bâtiments historiques («antiques» récents)
-
-RS
-
-–
-
-Y
-
-Bâtiments historiques (VA < 18 millions, bâtis avant
-1850)
-
-RS
-
-–
-
-Y
-
-Bâtiments pour le service autos sans les ateliers
-de réparation (voir Points de vente d’essence)
-
-–
-
-–
-
-–
-
-Bâtiments publics (pas particulièrement classés)
-
-1.1
-
-–
-
-E
-
-Bâtiments servant au trafic ferroviaire, à l’incl. de halles à
-marchandises (voir Gare)
-
-–
-
-–
-
-–
-
-Belvédères (voir Bâtiments publics, pas particulièrement
-classés)
-
-–
-
-–
-
-–
-
-Bibliothèque (voir Centres culturels)
-
-–
-
-–
-
-–
+-
 
 Bijouterie (fabrication) (voir Industrie horlogère)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Boucherie (fabrication) (voir Industrie de la viande)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Boulangerie (fabrication)
 
 4.4
 
-–
+-
 
 4
 
@@ -1882,7 +1960,7 @@ Brasseries
 
 4.4
 
-–
+-
 
 4
 
@@ -1890,7 +1968,7 @@ Briquetage
 
 4.5
 
-–
+-
 
 5
 
@@ -1898,27 +1976,15 @@ Briqueterie
 
 4.5
 
-–
+-
 
 5
-
-4
-
-873.111.2-A9
-
-Annexe 2
-
-Annexe 3
-
-Annexe 4
-
-Degrés tarifaires
 
 Brocante
 
 4.6
 
-–
+-
 
 6
 
@@ -1926,79 +1992,79 @@ Cabane de club CAS ou similaire
 
 1.3
 
-–
+-
 
 3
 
 Cabanes forestières (voir Ferme)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Câbleries (voir Traitement de métal brut)
+Câbleries (voir Transformation de métal brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Calcination de goudron (voir Traitement de l’asphalte)
+Calcination de goudron (voir Traitement de l'asphalte)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Calcination de la chaux
 
 4.4
 
-–
+-
 
 4
 
-Cantine
+Cantine (voir Restaurant)
 
-4.5
+-
 
-–
+-
 
-5
+-
 
 Carrière (voir Industrie minière)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Carrosserie (voir Atelier pour autos)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Cartonnage (fabrication) (voir Industrie du papier)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Caserne
 
 1.1
 
-–
+-
 
 E
 
@@ -2010,95 +2076,13 @@ Casinos
 
 15
 
-Centrales de chauffage de tous genres (en dessous de
-1.8 million de fr.)
+Centrales de chauffage de tous genres (en dessous de 2.0 million de fr. )
 
 1.1
 
-–
+-
 
 0
-
-Centrales de chauffage de tous genres ( 1.8 million de
-fr.)
-
-4.8
-
-–
-
-10
-
-Centrales électriques (voir Production d’énergie électrique)
-
-–
-
-–
-
-–
-
-Centrales thermiques à production et combustion combinées (voir Centrales de chauffage)
-
-–
-
-–
-
-–
-
-Centraux téléphoniques
-
-1.1
-
-–
-
-E
-
-Centre commercial (voir Grand magasin)
-
-–
-
-–
-
-–
-
-Centre de vacances
-
-1.1
-
-–
-
-E
-
-Centre fitness (voir Centres de sports)
-
-–
-
-–
-
-–
-
-Centres artistiques (voir Centres culturels)
-
-–
-
-–
-
-–
-
-Centres culturels
-
-1.2
-
-–
-
-2
-
-Centres de sports
-
-1.2
-
-–
-
-2
 
 5
 
@@ -2110,30 +2094,112 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Centres d’entretien (sans travail du bois) (voir Artisanat
+Centrales de chauffage de tous genres (≥ 2.0 million de fr.)
+
+4.8
+
+-
+
+10
+
+Centrales électriques (voir Production d'énergie électrique)
+
+-
+
+-
+
+-
+
+Centrales thermiques à production et combustion combinées (voir
+Installations de chauffage)
+
+-
+
+-
+
+-
+
+Centraux téléphoniques / Centres de télécommunications
+
+1.1
+
+-
+
+E
+
+Centre commercial (voir Grand magasin)
+
+-
+
+-
+
+-
+
+Centre de vacances
+
+1.1
+
+-
+
+E
+
+Centre fitness (voir Centres de sports)
+
+-
+
+-
+
+-
+
+Centres artistiques (voir Centres culturels)
+
+-
+
+-
+
+-
+
+Centres culturels
+
+1.2
+
+-
+
+2
+
+Centres de sports
+
+1.2
+
+-
+
+2
+
+Centres d'entretien (sans travail du bois) (voir Artisanat
 du bâtiment)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Chalet d’alpage (voir Ferme avec échelonnement tarifaire)
+Chalet d'alpage (voir Ferme avec échelonnement tarifaire)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Chalets
 
 2.1
 
-–
+-
 
 C
 
@@ -2141,156 +2207,58 @@ Chalets de vacances
 
 2.1
 
-–
+-
 
-–
+-
 
-Chantier naval
+Chantier naval (bateaux)
 
 1.4
 
-–
+-
 
 4
 
-Chapelle ardente (voir Bâtiments publics, pas particulièrement classés)
+Chapelle ardente (voir Bâtiments publics, pas particulièrement
+classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Chapelles (voir Eglise)
+Chapelles (voir bâtiment sacré)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Charpenterie (voir Travail du bois)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Charronnage (voir Travail du bois)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Châteaux (voir Bâtiments historiques)
 
-–
+-
 
-–
+-
 
-–
-
-Cinémas
-
-1.2
-
-–
-
-2
-
-Clinique psychiatrique (voir Hôpital)
-
-–
-
-–
-
-–
-
-Cliniques (voir Hôpital)
-
-–
-
-–
-
-–
-
-Clocher avec horloge (voir Bâtiments publics, pas particulièrement classés)
-
-–
-
-–
-
-–
-
-Clochers, à l’excl. de tours historiques (voir Tours)
-
-–
-
-–
-
-–
-
-Construction d’appareils mécaniques de précision (voir
-Industrie des machines)
-
-–
-
-–
-
-–
-
-Construction d’appareils, à l’incl. d’appareils électriques
-(voir Industrie des machines)
-
-–
-
-–
-
-–
-
-Construction d’avions
-
-1.4
-
-–
-
-4
-
-Construction de bateaux
-
-1.4
-
-–
-
-4
-
-Construction de chauffages
-
-4.3
-
-–
-
-3
-
-Construction et réparation de mobylettes, cyclomoteurs
-
-4.3
-
-–
-
-3
-
-Construction et réparation de véhicules (voir Atelier pour
-autos)
-
-–
-
-–
-
-–
+-
 
 6
 
@@ -2302,54 +2270,143 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Constructions de protection civile (voir Bâtiments publics,
-pas particulièrement classés)
+Cinémas
 
-–
+1.2
 
-–
+-
 
-–
+2
+
+Clinique psychiatrique (voir Hôpital)
+
+-
+
+-
+
+-
+
+Cliniques (voir Hôpital)
+
+-
+
+-
+
+-
+
+Clocher avec horloge (voir Bâtiments publics, pas particulièrement classés)
+
+-
+
+-
+
+-
+
+Clochers, à l'excl. des tours historiques (voir Tours)
+
+-
+
+-
+
+-
+
+Construction d'appareils mécaniques de précision (voir Industrie
+des machines)
+
+-
+
+-
+
+-
+
+Construction d'appareils, à l'incl. d'appareils électriques (voir Industrie des machines)
+
+-
+
+-
+
+-
+
+Construction d'avions
+
+1.4
+
+-
+
+4
+
+Construction de bateaux
+
+1.4
+
+-
+
+4
+
+Construction de chauffages
+
+4.3
+
+-
+
+3
+
+Construction et réparation de mobylettes, cyclomoteurs
+
+4.3
+
+-
+
+3
+
+Construction et réparation de véhicules (voir Atelier pour autos)
+
+-
+
+-
+
+-
+
+Constructions de protection civile (voir Bâtiments publics, pas particulièrement classés)
+
+-
+
+-
+
+-
 
 COP (centres opératoires protégés) (voir Hôpital)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Corderie
+Couvents (voir Église)
 
-4.5
+-
 
-–
+-
 
-5
-
-Couvents (voir Eglise)
-
-–
-
-–
-
-–
+-
 
 Crématorium (voir Bâtiments publics, pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Cuisson de plâtre
 
 4.4
 
-–
+-
 
 4
 
@@ -2357,7 +2414,7 @@ Cure
 
 1.1
 
-–
+-
 
 E
 
@@ -2369,127 +2426,13 @@ Dancing
 
 15
 
-Dépendances (voir Immeubles d’habitation)
+Dépendances (voir Immeubles d'habitation agricoles)
 
-–
+-
 
-–
+-
 
-–
-
-Dépendances agricoles avec VA < fr. 54 000
-
-3.1
-
-–
-
-–
-
-Dépendances agricoles avec VA  fr. 54 000 (voir Ferme)
-
-–
-
-–
-
-–
-
-Dépôt de munitions (voir Fabrique d’explosifs)
-
-–
-
-–
-
-–
-
-Dépôts de bus (voir Garage pour camions)
-
-–
-
-–
-
-–
-
-Dépôts de matériaux de construction (voir Entrepôts)
-
-–
-
-–
-
-–
-
-Dépôts pour jeunes remontes
-
-1.2
-
-–
-
-2
-
-Dépôts pour locomotives (voir Gare)
-
-–
-
-–
-
-–
-
-Dépôts pour trams (voir Gare)
-
-–
-
-–
-
-–
-
-Distillerie
-
-4.4
-
-–
-
-4
-
-Distribution de gaz (voir Production de gaz)
-
-–
-
-–
-
-–
-
-Distribution d’énergie électrique (voir Production
-d’énergie électrique)
-
-–
-
-–
-
-–
-
-Dortoirs (voir Hôtel)
-
-–
-
-–
-
-–
-
-Ecoles
-
-1.1
-
-–
-
-E
-
-Ecoles techniques (à l’incl. des laboratoires de
-recherches) (voir Ecoles)
-
-–
-
-–
-
-–
+-
 
 7
 
@@ -2501,13 +2444,127 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Eglise
+Dépendances agricoles avec VA < fr. 60 000
+
+3.1
+
+-
+
+-
+
+Dépendances agricoles avec VA  fr. 60 000 (voir Ferme)
+
+-
+
+-
+
+-
+
+Dépôt de munitions (voir Fabrique d'explosifs)
+
+-
+
+-
+
+-
+
+Dépôts de bus (voir Garage pour camions)
+
+-
+
+-
+
+-
+
+Dépôts de matériaux de construction (voir Entrepôts)
+
+-
+
+-
+
+-
+
+Dépôts pour jeunes remontes
+
+1.2
+
+-
+
+2
+
+Dépôts pour locomotives (voir Gare)
+
+-
+
+-
+
+-
+
+Dépôts pour trams (voir Gare)
+
+-
+
+-
+
+-
+
+Distillerie
+
+4.4
+
+-
+
+4
+
+Distribution de gaz (voir Production de gaz)
+
+-
+
+-
+
+-
+
+Distribution d'énergie électrique (voir Production d'énergie électrique)
+
+-
+
+-
+
+-
+
+Dortoirs (voir Hôtel)
+
+-
+
+-
+
+-
+
+Écoles
 
 1.1
 
-–
+-
+
+E
+
+Écoles techniques (à l'incl. des laboratoires de recherches) (voir
+Écoles)
+
+-
+
+-
+
+-
+
+Église
+
+1.1
+
+-
 
 E
 
@@ -2515,11 +2572,11 @@ Entrepôt frigorifique
 
 4.6
 
-–
+-
 
 6
 
-Entrepôts (suivant le genre d’entrepôt)
+Entrepôts (suivant le genre d'entrepôt)
 
 4.9
 
@@ -2529,153 +2586,27 @@ Entrepôts (suivant le genre d’entrepôt)
 
 Entreprise de couvreurs (voir Artisanat du bâtiment)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Entreprise de transport (voir Garage pour camions)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Entreprise pour carton bitumé (voir Traitement de
-l’asphalte)
+Entreprise pour carton bitumé (voir Traitement de l'asphalte)
 
-–
+-
 
-–
+-
 
-–
-
-Entreprises industrielles et bâtiments artisanaux pas
-particulièrement classés, ainsi qu’entreprises mixtes
-(sans travail du bois, moulin, entrepôt)
-
-4.3
-
-–
-
-3
-
-Entreprises pour usinage et traitement de fibres textiles
-et de textiles
-
-4.5
-
-–
-
-5
-
-Escaliers (couverts) (voir Bâtiments publics, pas particulièrement classés)
-
-–
-
-–
-
-–
-
-Estampage de métaux pour l’industrie horlogère
-(voir Industrie horlogère)
-
-–
-
-–
-
-–
-
-Etables (voir Ferme)
-
-–
-
-–
-
-–
-
-Etables d’alpages (voir Ferme)
-
-–
-
-–
-
-–
-
-Etablissement de photocalques/copies héliographiques
-(voir Arts graphiques)
-
-–
-
-–
-
-–
-
-Etablissement de restauration (voir Restaurant)
-
-–
-
-–
-
-–
-
-Etablissement horticole (pur immeuble d’habitation)
-
-3.1
-
-–
-
-C
-
-Etablissement horticole avec local de vente d’une surface de vente < 1000 m2
-
-3.1
-
-–
-
-0
-
-Etablissement horticole avec local de vente d’une surface de vente  1000 m2
-
-3.3
-
-–
-
-3
-
-Etablissement pénitentiaire
-
-1.3
-
-–
-
-3
-
-Etablissement thermal
-
-–
-
-–
-
-–
-
-Etablissements de danse
-
-4.9
-
-24.3
-
-15
-
-Exploitation souterraine (voir Industrie minière)
-
-–
-
-–
-
-–
+-
 
 8
 
@@ -2687,216 +2618,166 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Extraction de métal (voir Traitement de métal brut)
+Entreprises industrielles et bâtiments artisanaux pas particulièrement classés, ainsi qu'entreprises mixtes (sans travail du bois,
+moulin, entrepôt)
 
-–
+4.3
 
-–
+-
 
-–
+3
 
-Fabrication d’aliments
+Entreprises pour usinage et traitement de fibres textiles et de textiles
+
+4.5
+
+-
+
+5
+
+Escaliers (couverts) (voir Bâtiments publics, pas particulièrement
+classés)
+
+-
+
+-
+
+-
+
+Estampage de métaux pour l'industrie horlogère
+(voir Industrie horlogère)
+
+-
+
+-
+
+-
+
+Étables (voir Ferme)
+
+-
+
+-
+
+-
+
+Étables d'alpages (voir Ferme)
+
+-
+
+-
+
+-
+
+Établissement de photocalques / copies héliographiques (voir Arts
+graphiques)
+
+-
+
+-
+
+-
+
+Établissement de restauration (voir Restaurant)
+
+-
+
+-
+
+-
+
+Établissement horticole (pur immeuble d'habitation)
+
+3.1
+
+-
+
+C
+
+Établissement horticole avec local de vente d’une surface de
+vente < 1200 m2
+
+3.1
+
+-
+
+0
+
+Établissement horticole avec local de vente d’une surface de
+vente ≥ 1200 m2
+
+3.3
+
+-
+
+3
+
+Établissement pénitentiaire
+
+1.3
+
+-
+
+3
+
+Établissements de danse
+
+4.9
+
+24.3
+
+15
+
+Exploitation souterraine (voir Industrie minière)
+
+-
+
+-
+
+-
+
+Extraction de métal (voir Transformation de métal brut)
+
+-
+
+-
+
+-
+
+Fabrication d'aliments
 
 4.2
 
-–
+-
 
 2
 
 Fabrication de balais (voir Vanneries)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Fabrication de biscuits (voir Boulangerie)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Fabrication de boissons
 
 4.2
 
-–
+-
 
 2
-
-Fabrication de bougies
-
-4.5
-
-–
-
-5
-
-Fabrication de brosses (voir Vanneries)
-
-–
-
-–
-
-–
-
-Fabrication de ciment
-
-4.4
-
-–
-
-4
-
-Fabrication de drapeaux (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabrication de fibres synthétiques (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabrication de gaufres (voir Boulangerie)
-
-–
-
-–
-
-–
-
-Fabrication de gaz
-
-4.4
-
-–
-
-4
-
-Fabrication de gaz comprimés
-
-4.9
-
-24.2
-
-12
-
-Fabrication de linge (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabrication de pâtes alimentaires
-
-4.4
-
-–
-
-4
-
-Fabrication de pinceaux (voir Vanneries)
-
-–
-
-–
-
-–
-
-Fabrication de souliers
-
-4.4
-
-–
-
-4
-
-Fabrication d’habits (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabrication et traitement du cuir
-
-4.2
-
-–
-
-2
-
-Fabrique chimique
-
-4.9
-
-24.2
-
-12
-
-Fabrique d’allumettes (voir Fabrique d’explosifs)
-
-–
-
-–
-
-–
-
-Fabrique d’articles en ciment avec calcination
-
-4.5
-
-–
-
-5
-
-Fabrique d’articles en ciment sans calcination
-
-4.2
-
-–
-
-2
-
-Fabrique d’articles en émail
-
-4.4
-
-–
-
-4
-
-Fabrique d’articles en feutre (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabrique d’articles pyrotechniques (voir Fabrique
-d’explosifs)
-
-–
-
-–
-
-–
 
 9
 
@@ -2908,7 +2789,168 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
+
+Fabrication de bougies
+
+4.5
+
+-
+
+5
+
+Fabrication de brosses (voir Vanneries)
+
+-
+
+-
+
+-
+
+Fabrication de ciment
+
+4.4
+
+-
+
+4
+
+Fabrication de drapeaux (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabrication de fibres (synthétiques) (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabrication de gaufres (voir Boulangerie)
+
+-
+
+-
+
+-
+
+Fabrication de gaz
+
+4.4
+
+-
+
+4
+
+Fabrication de linge (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabrication de pâtes alimentaires
+
+4.4
+
+-
+
+4
+
+Fabrication de pinceaux (voir Vanneries)
+
+-
+
+-
+
+-
+
+Fabrication de souliers
+
+4.4
+
+-
+
+4
+
+Fabrication d'habits (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabrication et traitement du cuir
+
+4.2
+
+-
+
+2
+
+Fabrique chimique
+
+4.9
+
+24.2
+
+12
+
+Fabrique d'allumettes (voir Fabrique d'explosifs)
+
+-
+
+-
+
+-
+
+Fabrique d'articles en ciment avec calcination
+
+4.5
+
+-
+
+5
+
+Fabrique d'articles en ciment sans calcination
+
+4.2
+
+-
+
+2
+
+Fabrique d'articles en émail
+
+4.4
+
+-
+
+4
+
+Fabrique d'articles en feutre (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabrique d'articles pyrotechniques (voir Fabrique d'explosifs)
+
+-
+
+-
+
+-
 
 Fabrique de celluloïd
 
@@ -2917,187 +2959,6 @@ Fabrique de celluloïd
 24.3
 
 15
-
-Fabrique de chocolat
-
-4.2
-
-–
-
-2
-
-Fabrique de cirage (voir Fabrique de détergents)
-
-–
-
-–
-
-–
-
-Fabrique de couleurs
-
-4.8
-
-–
-
-10
-
-Fabrique de détergents
-
-4.5
-
-–
-
-5
-
-Fabrique de faïence
-
-4.5
-
-–
-
-5
-
-Fabrique de graisse alimentaire
-
-4.8
-
-–
-
-10
-
-Fabrique de grès
-
-4.5
-
-–
-
-5
-
-Fabrique de munitions (voir Fabrique d’explosifs)
-
-–
-
-–
-
-–
-
-Fabrique de porcelaine
-
-4.5
-
-–
-
-5
-
-Fabrique de poterie (voir Travail de la pierre)
-
-–
-
-–
-
-–
-
-Fabrique de savons (voir Fabrique de détergents)
-
-–
-
-–
-
-–
-
-Fabrique de tricotages (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabrique de vernis (voir Fabrique de couleurs)
-
-–
-
-–
-
-–
-
-Fabrique d’explosifs
-
-4.9
-
-24.3
-
-15
-
-Fabrique d’habits (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabrique d’huile alimentaire (voir Fabrique de graisse
-alimentaire)
-
-–
-
-–
-
-–
-
-Fabrique d’ouate (voir Textiles)
-
-–
-
-–
-
-–
-
-Fabriques de tapis (voir Textiles)
-
-–
-
-–
-
-–
-
-Ferblanterie
-
-4.3
-
-–
-
-3
-
-Ferblanterie pour autos (voir Atelier pour autos)
-
-–
-
-–
-
-–
-
-Ferblanteries (voir Extraction du métal et traitement de
-matières premières)
-
-–
-
-–
-
-–
-
-Ferme avec VA fr. 54 000 1)
-avec et sans entreprise artisanale additionnelle
-d’importance secondaire (part de m3 < 20%), sans travail
-du bois, moulin, entrepôt
-
-3.2
-
-–
-
-2
 
 10
 
@@ -3109,61 +2970,248 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Ferme avec VA fr. 560 000 1)
-avec et sans entreprise artisanale additionnelle
-d’importance secondaire
-(part de m3 < 20%), sans travail du bois, moulin, entrepôt
+Fabrique de chocolat
 
-3.3
+4.2
 
-–
+-
 
-4
+2
 
-Ferme avec VA  fr. 1 290 000 1)
-avec et sans entreprise artisanale additionnelle
-d’importance secondaire (part de m3 < 20%), sans travail
-du bois, moulin, entrepôt
+Fabrique de cirage (voir Fabrique de détergents)
 
-3.5
+-
 
-–
+-
 
-6
+-
 
-Ferme avec VA fr. 1 660 000 1)
-avec et sans entreprise artisanale additionnelle
-d’importance secondaire (part de m3 < 20%), sans travail
-du bois, moulin, entrepôt
+Fabrique de couleurs
 
-3.6
+4.8
 
-–
-
-8
-
-Ferme avec VA fr. 2 260 000 1)
-avec et sans entreprise artisanale additionnelle
-d’importance secondaire (part de m3 < 20%), sans travail
-du bois, moulin, entrepôt
-
-3.7
-
-–
+-
 
 10
 
-1) si la partie rurale n’est plus utilisée pour l’agriculture, le
-supplément de prime est réduit de 50%
+Fabrique de détergents
 
-3.2–
+4.5
+
+-
+
+5
+
+Fabrique de faïence
+
+4.5
+
+-
+
+5
+
+Fabrique de graisse alimentaire
+
+4.8
+
+-
+
+10
+
+Fabrique de grès
+
+4.5
+
+-
+
+5
+
+Fabrique de munitions (voir Fabrique d'explosifs)
+
+-
+
+-
+
+-
+
+Fabrique de porcelaine
+
+4.5
+
+-
+
+5
+
+Fabrique de poterie (voir Travail de la pierre)
+
+-
+
+-
+
+-
+
+Fabrique de savons (voir Fabrique de détergents)
+
+-
+
+-
+
+-
+
+Fabrique de tricotages (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabrique de vernis (voir Fabrique de couleurs)
+
+-
+
+-
+
+-
+
+Fabrique d'explosifs
+
+4.9
+
+24.3
+
+15
+
+Fabrique d'habits (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabrique d'huile alimentaire (voir Fabrique de graisse alimentaire)
+
+-
+
+-
+
+-
+
+Fabrique d'ouate (voir Textiles)
+
+-
+
+-
+
+-
+
+Fabriques de tapis (voir Textiles)
+
+-
+
+-
+
+-
+
+Ferblanterie
+
+4.3
+
+-
+
+3
+
+Ferblanterie pour autos (voir Atelier pour autos)
+
+-
+
+-
+
+-
+
+Ferblanteries (voir Extraction du métal et traitement de matières
+premières)
+
+-
+
+-
+
+-
+
+11
+
+873.111.2-A9
+
+Annexe 2
+
+Annexe 3
+
+Annexe 4
+
+Degrés
+tarifaires
+
+Ferme avec VA fr. 60 000 1)
+avec et sans entreprise artisanale additionnelle d'importance secondaire
+(part de m3 < 20 %), sans travail du bois, moulin, entrepôt
+
+3.2
+
+-
+
+2
+
+Ferme avec VA fr. 620 000 1)
+avec et sans entreprise artisanale additionnelle d'importance secondaire
+(part de m3 < 20 %), sans travail du bois, moulin, entrepôt
+
+3.3
+
+-
+
+4
+
+Ferme avec VA  fr. 1 425 000 1)
+avec et sans entreprise artisanale additionnelle d'importance secondaire
+(part de m3 < 20 %), sans travail du bois, moulin, entrepôt
+
+3.5
+
+-
+
+6
+
+Ferme avec VA fr. 1 835 000 1)
+avec et sans entreprise artisanale additionnelle d'importance secondaire
+(part de m3 < 20 %), sans travail du bois, moulin, entrepôt
+
+3.6
+
+-
+
+8
+
+Ferme avec VA fr. 2 500 000 1)
+avec et sans entreprise artisanale additionnelle d'importance secondaire
+(part de m3 < 20 %), sans travail du bois, moulin, entrepôt
+
 3.7
 
-–
+-
 
-–
+10
+
+1) si la partie rurale n'est plus utilisée pour l'agriculture, le supplément de prime est réduit de 50 %
+
+3.2 3.7
+
+-
+
+-
 
 Ferme avec entrepôt
 
@@ -3173,31 +3221,18 @@ Ferme avec entrepôt
 
 22
 
-Ferme avec entreprise artisanale d’importance secondaire (part de m320%sans travail du boismoulin, entrepôt (voir Ferme)
+Ferme avec entreprise artisanale d'importance secondaire
+(part de m3 20 %sans travail du boismoulin, entrepôt (voir
+Ferme)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Ferme avec entreprise artisanale d’importance secondaire (part de m320%sans travail du bois, moulin, entrepôt
-
-3.8
-
-23.2
-
-13
-
-Ferme avec moulin
-
-3.8
-
-23.4
-
-30
-
-Ferme avec restaurant (au centre) (part 20%)
+Ferme avec entreprise artisanale d'importance secondaire
+(part de m320 %sans travail du bois, moulin entrepôt
 
 3.8
 
@@ -3205,7 +3240,28 @@ Ferme avec restaurant (au centre) (part 20%)
 
 13
 
-Ferme avec restaurant (très à l’écart) (part 20%)
+12
+
+873.111.2-A9
+
+Annexe 2
+
+Annexe 3
+
+Annexe 4
+
+Degrés
+tarifaires
+
+Ferme avec restaurant (au centre) (part 20%)
+
+3.8
+
+23.2
+
+13
+
+Ferme avec restaurant (très à l'écart) (part 20 %)
 
 3.8
 
@@ -3223,53 +3279,41 @@ Ferme avec travail du bois
 
 Fibres synthétiques (Fabrication) (voir Textiles)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Filature (voir Textiles)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Fonderie (voir Traitement de métal brut)
+Fonderie (voir Transformation de métal brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Forges
 
 4.4
 
-–
+-
 
 4
 
-11
-
-873.111.2-A9
-
-Annexe 2
-
-Annexe 3
-
-Annexe 4
-
-Degrés tarifaires
-
-Foyer d’éducation
+Foyer d'éducation
 
 1.3
 
-–
+-
 
 3
 
@@ -3277,64 +3321,56 @@ Foyer pour skieurs (au centre)
 
 4.1
 
-–
+-
 
 1
 
-Foyer pour skieurs (très à l’écart)
+Foyer pour skieurs (très à l'écart)
 
 4.3
 
-–
+-
 
 3
 
 Foyer pour touristes (voir Foyer pour skieurs)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Fromagerie avec VA < 1.8 million de fr.
+Fromagerie/laiteries avec VA < 2.0 million de fr.
 
 4.1
 
-–
+-
 
 0
 
-Fromagerie avec VA  1.8 million de fr. (voir Fabrication
-d’aliments)
+Fromagerie/laiteries avec VA  2.0 million de fr. (voir Fabrication
+d'aliments)
 
-–
+-
 
-–
+-
 
-–
-
-Garage (voir Atelier pour autos)
-
-–
-
-–
-
-–
+-
 
 Garage (voir Parking)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Garage pour camions (jusqu’à 2 camions)
+Garage pour camions (jusqu'à 2 camions)
 
 1.2
 
-–
+-
 
 2
 
@@ -3342,15 +3378,16 @@ Garage pour camions (plus de 2 camions)
 
 1.4
 
-–
+-
 
 4
 
-Garage pour voitures (privées)
+Garage pour voitures (Garage / Stationnement privé appartenant
+à l'immeuble résidentiel privées)
 
 2.1
 
-–
+-
 
 0
 
@@ -3358,291 +3395,22 @@ Gare
 
 1.1
 
-–
+-
 
 E
-
-Grand magasin d’une surface de vente < 1000 m2
 
 4.1
 
-–
+-
 
 0
 
-Grand magasin d’une surface de vente  1000 m
+Garage (voir Atelier pour autos)
 
-4.4
-
-–
-
-4
-
-Grande salle pour obsèques (voir Bâtiments publics, pas
-particulièrement classés)
-
-–
-
-–
-
-–
-
-Grange (voir Ferme avec échelonnement tarifaire)
-
-–
-
-–
-
-–
-
-Hall d’exposition (analogue aux Entrepôts)
-
-1.5
-
-–
-
-5
-
-Halles à marchandises (voir Gare)
-
-–
-
-–
-
-–
-
-Halls d’attente de bus
-
-1.1
-
-–
-
-E
-
-Hangar pour avions
-
-1.1
-
-–
-
-E
-
-Hangars à bateaux
-
-RS
-
-Y
-
-Y
-
-Home/asile pour personnes âgées
-
-1.1
-
-–
-
-E
-
-Home d’enfants
-
-1.1
-
-–
-
-E
-
-Home pour requérants d’asile
-
-4.5
-
-–
-
-5
-
-Home pour requérants d’asile (très à l’écart)
-
-4.9
-
-24.3
-
-15
+Grand magasin d'une surface de vente < 1200 m
+incl. part du stock
 
 2
-
-12
-
-873.111.2-A9
-
-Annexe 2
-
-Annexe 3
-
-Annexe 4
-
-Degrés tarifaires
-
-Hôpital
-
-1.1
-
-–
-
-E
-
-Hôpital pour animaux (voir Hôpital)
-
-–
-
-–
-
-–
-
-Hôtel (au centre)
-
-4.5
-
-–
-
-5
-
-Hôtel (très à l’écart)
-
-4.9
-
-24.3
-
-15
-
-Hôtels de villes/mairies, à l’excl. de bâtiments historiques
-(voir Immeubles de bureaux)
-
-–
-
-–
-
-–
-
-Immeuble d’habitation agricole (dépendance, p. ex.)
-
-3.1
-
-–
-
-0
-
-Immeuble d’habitation avec bureau, mais sans autre
-usage
-
-2.1
-
-–
-
-C
-
-Immeuble d’habitation avec dépôt
-
-2.4
-
-22.3
-
-12
-
-Immeuble d’habitation avec entreprise artisanale
-d’importance secondaire (part de m3 < 20%), sans travail
-du bois, moulin, entrepôt
-
-2.1
-
-–
-
-C
-
-Immeuble d’habitation avec entreprise artisanale
-d’importance secondaire (part de m3  20%), sans travail
-du bois, moulin, entrepôt
-
-2.2
-
-–
-
-3
-
-Immeuble d’habitation avec grange (voir Ferme)
-
-–
-
-–
-
-–
-
-2.4
-
-22.4
-
-40
-
-Immeuble d’habitation avec restaurant (part de m
-20%) (très à l’écart)
-
-2.4
-
-22.3
-
-12
-
-Immeuble d’habitation avec restaurant (part de m3
- 20%) (au centre)
-
-2.2
-
-–
-
-3
-
-Immeubles de bureaux (publics/économie privée)
-
-1.1
-
-–
-
-E
-
-Immeubles d’habitation avec diverses entreprises artisanales d’importance secondaire (part de m3
-< 20%), sans travail du bois, moulin, entrepôt
-
-2.1
-
-–
-
-C
-
-Immeubles d’habitation avec diverses entreprises artisanales d’importance secondaire (part de m3
-20%), sans travail du bois, moulin, entrepôt
-
-2.2
-
-–
-
-3
-
-Immeubles d’habitation avec travail du bois
-
-2.4
-
-22.5
-
-40
-
-Imprimerie (voir Arts graphiques)
-
-–
-
-–
-
-–
-
-Immeuble d’habitation avec moulin
-3
 
 13
 
@@ -3654,13 +3422,283 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Incinération d’ordures
+Grand magasin d'une surface de vente  1200 m2
+incl. part du stock
 
 4.4
 
-–
+-
+
+4
+
+Grande salle pour obsèques (voir Bâtiments publics, pas particulièrement classés)
+
+-
+
+-
+
+-
+
+Grange (voir Ferme avec échelonnement tarifaire)
+
+-
+
+-
+
+-
+
+Hall d'exposition (analogue aux Entrepôts)
+
+-
+
+-
+
+-
+
+Halles à marchandises (voir Gare)
+
+-
+
+-
+
+-
+
+Halls d'attente de bus
+
+1.1
+
+-
+
+E
+
+Hangar pour avion
+
+1.1
+
+-
+
+E
+
+Hangars à bateaux
+
+2.2
+
+-
+
+Y
+
+Home / asile pour personnes âgées
+
+1.1
+
+-
+
+E
+
+Home d'enfants
+
+1.1
+
+-
+
+E
+
+Home pour requérants d’asile
+
+4.5
+
+-
+
+5
+
+Home pour requérants d’asile (très à l’écart)
+
+4.9
+
+24.3
+
+15
+
+Hôpital
+
+1.1
+
+-
+
+E
+
+Hôpital pour animaux (voir Hôpital)
+
+-
+
+-
+
+-
+
+Hôtel (au centre)
+
+4.5
+
+-
+
+5
+
+Hôtel (très à l'écart)
+
+4.9
+
+24.3
+
+15
+
+Hôtels de villes / mairies, à l'excl. de bâtiments historiques (voir
+Immeubles de bureaux publics)
+
+-
+
+-
+
+-
+
+Immeuble d'habitation agricole (dépendance, p. ex.)
+
+3.1
+
+-
+
+0
+
+Immeuble d'habitation avec bureau, mais sans autre usage
+
+2.1
+
+-
+
+C
+
+Immeuble d'habitation avec dépôt
+
+2.4
+
+22.3
+
+12
+
+14
+
+873.111.2-A9
+
+Annexe 2
+
+Annexe 3
+
+Annexe 4
+
+Degrés
+tarifaires
+
+Immeuble d'habitation avec entreprise artisanale d'importance secondaire
+(part de m3 < 20%), sans travail du bois, moulin, entrepôt
+
+2.1
+
+-
+
+C
+
+Immeuble d'habitation avec entreprise artisanale d'importance secondaire
+(part de m3 ≥ 20%), sans travail du bois, moulin, entrepôt
+
+2.2
+
+-
+
+3
+
+Immeuble d'habitation avec grange (voir Ferme)
+
+-
+
+-
+
+-
+
+2.4
+
+22.4
+
+40
+
+Immeuble d'habitation avec restaurant (part de m 20 %) (très
+à l'écart)
+
+2.4
+
+22.3
+
+12
+
+Immeuble d'habitation avec restaurant (part de m  20 %) (au
+centre)
+
+2.2
+
+-
+
+3
+
+Immeubles de bureaux (publics / économie privée)
+
+1.1
+
+-
+
+E
+
+Immeubles d'habitation avec diverses entreprises artisanales
+d'importance secondaire (part de m 3 < 20 %), sans travail du bois,
+moulin, entrepôt
+
+2.1
+
+-
+
+C
+
+Immeubles d'habitation avec diverses entreprises artisanales
+d'importance secondaire (part de m3 20 %), sans travail du
+bois, moulin, entrepôt
+
+2.2
+
+-
+
+3
+
+Immeubles d'habitation avec travail du bois
+
+2.4
+
+22.5
+
+40
+
+Imprimerie (voir Arts graphiques)
+
+-
+
+-
+
+-
+
+Incinération d'ordures
+
+4.4
+
+-
 
 4
 
@@ -3668,7 +3706,7 @@ Industrie de la viande
 
 4.4
 
-–
+-
 
 4
 
@@ -3676,7 +3714,7 @@ Industrie des machines
 
 4.2
 
-–
+-
 
 2
 
@@ -3684,7 +3722,7 @@ Industrie du papier
 
 4.4
 
-–
+-
 
 4
 
@@ -3692,7 +3730,7 @@ Industrie du tabac
 
 4.2
 
-–
+-
 
 2
 
@@ -3700,15 +3738,33 @@ Industrie horlogère
 
 4.2
 
-–
+-
 
 2
+
+Immeuble d'habitation avec moulin
+3
+
+3
+
+15
+
+873.111.2-A9
+
+Annexe 2
+
+Annexe 3
+
+Annexe 4
+
+Degrés
+tarifaires
 
 Industrie minière
 
 4.2
 
-–
+-
 
 2
 
@@ -3724,15 +3780,15 @@ Installation de peinture au pistolet
 
 4.4
 
-–
+-
 
 4
 
-Installation de séchage de l’herbe
+Installation de séchage de l'herbe
 
 3.4
 
-–
+-
 
 5
 
@@ -3740,7 +3796,7 @@ Installations de torréfaction
 
 4.4
 
-–
+-
 
 4
 
@@ -3752,21 +3808,21 @@ Y
 
 Y
 
-Internats (voir Ecoles)
+Internats (voir Écoles)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Jardins d’enfants (voir Ecoles)
+Jardins d'enfants (voir Écoles)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Kursaal
 
@@ -3786,72 +3842,88 @@ Laboratoire
 
 Laboratoires (chimique, physique et autres) (voir Industrie chimique)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Laiterie avec VA < 1.8 million de fr.
+Laiterie avec VA < 2.0 million de fr.
 
 4.1
 
-–
+-
 
 0
 
-Laiterie avec VA  1.8 million de fr. (voir Fabrication
-d’aliments)
+Laiterie avec VA ≥ 2.0 million de fr. (voir Fabrication d'aliments)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Lithographie (voir Arts graphiques)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Locaux de sociétés de tir (voir Bâtiments publics, pas
-particulièrement classés)
+Locaux de sociétés de tir (voir Bâtiments publics, pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Magasin à appareils et engins d’extinction (voir
-Bâtiments publics, pas particulièrement classés)
+Magasin à appareils et engins d'extinction (voir Bâtiments publics,
+pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Magasin à grande surface (voir Grand magasin)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Magasin de brocanteur (Entrepôts)
 
-–
+-
 
-–
+-
 
-–
+-
 
-14
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Magasins (voir Entrepôts)
+2
+
+Magasins d'une surface de vente < 1200 m (voir Grand magasin)
+incl. part du stock
+
+16
 
 873.111.2-A9
 
@@ -3861,150 +3933,150 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-–
+Magasins d'une surface de vente  1200 m2 (voir Grand magasin)
+incl. part du stock
 
-–
+-
 
-–
+-
 
-Magasins d’une surface de vente < 1000 m (voir Grand
-magasin)
+-
 
-–
+Maison de pesage (voir Bâtiments publics, pas particulièrement
+classés)
 
-–
+-
 
-–
+-
 
-Magasins d’une surface de vente  1000 m2 (voir Grand
-magasin)
+-
 
-–
+Maison d'habitation (faisant partie d'une exploitation agricole, d'un
+établissement horticole ou d'une exploitation forestière) (voir Immeuble d'habitation agricole)
 
-–
+-
 
-–
+-
 
-Maison de pesage (voir Bâtiments publics, pas particulièrement classés)
+-
 
-–
+Maisons avec pâture (voir Ferme avec échelonnement tarifaire)
 
-–
+-
 
-–
+-
 
-Maison d’habitation (faisant partie d’une exploitation
-agricole, d’un établissement horticole ou d’une exploitation forestière) (voir Immeuble d’habitation agricole)
+-
 
-–
+Maisons communales (voir Immeubles de bureaux publics)
 
-–
+-
 
-–
+-
 
-Maisons avec pâture (voir Ferme avec échelonnement
-tarifaire)
+-
 
-–
+Maisons d'associations (ecclésiastiques) (voir Église)
 
-–
+-
 
-–
+-
 
-Maisons communales (voir Immeubles de bureaux)
+-
 
-–
+Maisons de commerce avec surface de vente < 1200 m (voir
+Grand magasin) incl. part du stock
 
-–
+-
 
-–
+-
 
-Maisons d’associations ecclésiastiques (voir Eglise)
+-
 
-–
+Maisons de commerce avec surface de vente ˃ 1200 m (voir
+Grand magasin) incl. part du stock
 
-–
+-
 
-–
+-
 
-Maisons de commerce avec surface de vente
-< 1000 m2 (voir Grand magasin)
-
-–
-
-–
-
-–
-
-Maisons de commerce avec surface de vente
- 1000 m2 (voir Grand magasin)
-
-–
-
-–
-
-–
+-
 
 Maisons de gardes-barrières (voir Gare)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Maisons de vacances
 
 2.1
 
-–
+-
 
-–
+-
 
-Maisons d’habitation avec plus de 2 logements (voir Immeubles d’habitation avec + sans bureau, mais sans
+Maisons d'habitation avec plus de 2 logements (voir Immeubles
+d'habitation avec + sans bureau, mais sans autre usage)
+
+-
+
+-
+
+-
+
+Maisons d'habitation comprenant jusqu'à 2 logements avec bureau (voir Immeubles d'habitation avec + sans bureau, mais sans
 autre usage)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Maisons d’habitation comprenant jusqu’à 2 logements
-avec bureau (voir Immeubles d’habitation avec + sans
-bureau, mais sans autre usage)
+Maisons d'habitation comprenant plus de 2 logements avec bureaux (voir Immeubles d'habitation avec + sans bureau, mais
+sans autre usage)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Maisons d’habitation comprenant plus de 2 logements
-avec bureaux (voir Immeubles d’habitation avec + sans
-bureau, mais sans autre usage)
+Maisons d'habitation jusqu'à 2 logements (voir Immeubles d'habitation avec + sans bureau, mais sans autre usage)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Maisons d’habitation jusqu’à 2 logements (voir Immeubles d’habitation avec + sans bureau, mais sans autre
-usage)
+Maisons forestières (habitées) (voir Ferme)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Magasins (voir Entrepôts)
+Maisons forestières (inhabitées) (voir Ferme)
+
+-
+
+-
+
+-
+
 2
 
-15
+2
+
+17
 
 873.111.2-A9
 
@@ -4014,114 +4086,96 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
-
-Maisons forestières (habitées) (voir Immeuble
-d’habitation agricole)
-
-–
-
-–
-
-–
-
-Maisons forestières (inhabitées) (voir Immeuble
-d’habitation agricole)
-
-–
-
-–
-
-–
+Degrés
+tarifaires
 
 Manège couvert (privé) (voir Ferme)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Manège couvert (public) (Voir Centres de sports)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Marché couvert (voir Bâtiments publics, pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Martelleries
 
 4.4
 
-–
+-
 
 4
 
 Menuiserie (voir Travail du bois)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Menuiserie pour antiquités (voir Travail du bois)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Menuiserie scolaire avec VA < 1.8 mio
+Menuiserie scolaire avec VA < 2 mio.
 
 4.8
 
-–
+-
 
 10
 
-Menuiserie scolaire avec VA  1.8 mio
+Menuiserie scolaire avec VA  2 mio.
 
 4.8
 
-–
+-
 
 10
 
 Meubles en jonc (fabrication) (voir Vanneries)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Morgue (voir Bâtiments publics, pas particulièrement
-classés)
+Morgue (voir Bâtiments publics, pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Motel (voir Hôtel)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Moulin avec dépôt
 
@@ -4141,41 +4195,41 @@ Moulin sans dépôt
 
 Moulins à céréales (voir Moulin)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Moulins à fourrages (voir Moulin)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Murs d’enceinte/remparts (voir Bâtiments historiques)
+Murs d'enceinte / remparts (voir Bâtiments historiques)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Musée (voir Centres culturels)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Nettoyage chimique
 
 4.6
 
-–
+-
 
 6
 
@@ -4183,7 +4237,7 @@ Parking pour moins de 50 vhc.
 
 1.1
 
-–
+-
 
 0
 
@@ -4191,7 +4245,7 @@ Parking pour plus de 50 vhc.
 
 1.4
 
-–
+-
 
 4
 
@@ -4199,19 +4253,11 @@ Pelleterie
 
 4.6
 
-–
+-
 
 6
 
-Pension (voir Hôtel)
-
-–
-
-–
-
-–
-
-16
+18
 
 873.111.2-A9
 
@@ -4221,37 +4267,46 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
+
+Pension (voir Hôtel)
+
+-
+
+-
+
+-
 
 Piscine couverte (voir Centres de sports)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Piscines (voir Centres de sports)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Plasturgie
 
 4.5
 
-–
+-
 
 5
 
-Points de vente d’essence
+Points de vente d'essence
 
 1.4
 
-–
+-
 
 4
 
@@ -4259,7 +4314,7 @@ Pont en bois (couvert)
 
 1.4
 
-–
+-
 
 4
 
@@ -4271,27 +4326,27 @@ Y
 
 Y
 
-Poste d’aiguillage (voir Gare)
+Poste d'aiguillage (voir Gare)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Poste de secours sanitaire (voir Hôpital)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Postes d’attente de bus
+Postes d'attente de bus
 
 1.1
 
-–
+-
 
 E
 
@@ -4299,56 +4354,56 @@ Poterie
 
 4.2
 
-–
+-
 
 2
 
 Poulaillers (voir Dépendances agricoles avec
-VA < fr. 54 000)
+VA < fr. 60 000)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Pouponnière (voir Hôpital)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Presbytère
 
 1.1
 
-–
+-
 
 E
 
-Prison (voir Etablissement pénitentiaire)
+Prison (voir Établissement pénitentiaire)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Production de gaz
 
 4.4
 
-–
+-
 
 4
 
-Production d’énergie électrique
+Production d'énergie électrique
 
 4.3
 
-–
+-
 
 3
 
@@ -4356,7 +4411,7 @@ Quincaillerie
 
 4.3
 
-–
+-
 
 3
 
@@ -4368,64 +4423,23 @@ Y
 
 Y
 
-Récupération d’ordures (voir Incinération d’ordures)
+Récupération d'ordures (voir Incinération d'ordures)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Relais, réémetteurs (voir Stations émettrices)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Réparation de véhicules (voir Atelier pour autos)
-
-–
-
-–
-
-–
-
-Réservoir d’eau (seulement l’élément de construction)
-(voir également Station de pompage)
-
-4.1
-
-–
-
-E
-
-Restaurant (au centre)
-
-4.5
-
-–
-
-5
-
-Restaurant (très à l’écart)
-
-4.9
-
-24.2
-
-12
-
-Salles de gymnastique (voir Centres de sports)
-
-–
-
-–
-
-–
-
-17
+19
 
 873.111.2-A9
 
@@ -4435,29 +4449,70 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
+
+Réparation de véhicules (voir Atelier pour autos)
+
+-
+
+-
+
+-
+
+Réservoir d'eau (seulement l'élément de construction) (voir également Station de pompage)
+
+4.1
+
+-
+
+E
+
+Restaurant (au centre)
+
+4.5
+
+-
+
+5
+
+Restaurant (très à l'écart)
+
+4.9
+
+24.2
+
+12
+
+Salles de gymnastique (voir Centres de sports)
+
+-
+
+-
+
+-
 
 Salles de sports (voir Centres de sports)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Sanatoriums (voir Hôpital)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Sauna
 
 1.2
 
-–
+-
 
 2
 
@@ -4465,7 +4520,7 @@ Sculpture sur bois
 
 4.8
 
-–
+-
 
 10
 
@@ -4473,7 +4528,7 @@ Séchage de bois
 
 4.8
 
-–
+-
 
 10
 
@@ -4481,23 +4536,23 @@ Sécherie comme entreprise indépendante
 
 4.3
 
-–
+-
 
 3
 
 Sécherie pour bois (voir Séchage de bois)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Sellerie
 
 4.2
 
-–
+-
 
 2
 
@@ -4513,7 +4568,7 @@ Serrurerie
 
 4.4
 
-–
+-
 
 4
 
@@ -4521,124 +4576,51 @@ Silo à céréales
 
 4.6
 
-–
+-
 
 6
 
-Silos isolés  100 m3 (voir Entrepôts)
+Silos isolés ≥ 100 m3 (voir Entrepôts)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Sous-stations
 
 4.2
 
-–
+-
 
 2
 
-Stade de glace/patinoire (voir Centres de sports)
+Stade de glace / patinoire (voir Centres de sports)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Station de lavage d’autos
+Station de lavage d'autos
 
 4.4
 
-–
+-
 
 4
 
-Station de pompage/installations de pompage (eau)
+Station de pompage / installations de pompage (eau)
 
 4.2
 
-–
+-
 
 2
 
-Station de transformateurs (voir Production d’énergie
-électrique)
-
-–
-
-–
-
-–
-
-Station d’épuration (voir STEP)
-
-–
-
-–
-
-–
-
-Stations (voir Gare)
-
-–
-
-–
-
-–
-
-Stations de réduction de la pression de gaz (voir Production de gaz)
-
-–
-
-–
-
-–
-
-Stations émettrices
-
-1.2
-
-–
-
-2
-
-Stations navales (voir Gare)
-
-–
-
-–
-
-–
-
-Stations-service
-
-1.4
-
-–
-
-4
-
-STEP
-
-4.2
-
-–
-
-2
-
-Studio de radio
-
-1.2
-
-–
-
-2
-
-18
+20
 
 873.111.2-A9
 
@@ -4648,61 +4630,135 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
+Degrés
+tarifaires
 
-Studio de télévision
+Station de transformateurs (voir Production d'énergie électrique)
+
+-
+
+-
+
+-
+
+Station d'épuration (voir STEP)
+
+-
+
+-
+
+-
+
+Stations (voir Gare)
+
+-
+
+-
+
+-
+
+Stations de réduction de la pression de gaz (voir Production de
+gaz)
+
+-
+
+-
+
+-
+
+Stations émettrices
 
 1.2
 
-–
+-
 
 2
+
+Stations navales (voir Gare)
+
+-
+
+-
+
+-
+
+Stations-service
+
+1.4
+
+-
+
+4
+
+STEP
+
+4.2
+
+-
+
+2
+
+Studio de radio (voir Stations émettrices)
+
+-
+
+-
+
+-
+
+Studio de télévision (voir Stations émettrices)
+
+-
+
+-
+
+-
 
 Sucrerie
 
 4.4
 
-–
+-
 
 4
 
 Supermarché (voir Grand magasin)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Tannerie
 
 4.6
 
-–
+-
 
 6
 
 Tea-room (voir Restaurant)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Teinturerie (voir Textiles)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Télécabine
 
 1.3
 
-–
+-
 
 3
 
@@ -4710,7 +4766,7 @@ Téléphérique
 
 1.3
 
-–
+-
 
 3
 
@@ -4718,39 +4774,53 @@ Télésiège
 
 1.3
 
-–
+-
 
 3
 
-Téléski
+Téléski (voir Téléphérique)
 
-1.3
+-
 
-–
+-
 
-3
+-
 
-Téléviseurs (fabrication/atelier de réparations) (voir Industrie des machines)
+Téléviseurs (fabrication/atelier de réparations) (voir Industrie des
+machines)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Tennis couvert (voir Centres de sports)
 
-–
+-
 
-–
+-
 
-–
+-
+
+21
+
+873.111.2-A9
+
+Annexe 2
+
+Annexe 3
+
+Annexe 4
+
+Degrés
+tarifaires
 
 Textiles (usinage et traitement)
 
 4.5
 
-–
+-
 
 5
 
@@ -4764,49 +4834,49 @@ Théâtre
 
 Tonnellerie (voir Travail du bois)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Torréfaction de café
 
 4.4
 
-–
+-
 
 4
 
-Tours (très à l’écart)
+Tours (très à l'écart)
 
 1.5
 
-–
+-
 
 5
 
 Tours (voir Bâtiments publics, pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Tours d’enceinte (voir Bâtiments historiques)
+Tours d'enceinte (voir Bâtiments historiques)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Traitement de fourrures
 
 4.6
 
-–
+-
 
 6
 
@@ -4814,7 +4884,7 @@ Traitement de la céramique
 
 4.4
 
-–
+-
 
 4
 
@@ -4822,15 +4892,15 @@ Traitement de la gomme
 
 4.5
 
-–
+-
 
 5
 
-Traitement de l’asphalte
+Traitement de l'asphalte
 
 4.7
 
-–
+-
 
 8
 
@@ -4838,7 +4908,7 @@ Traitement de métal brut
 
 4.4
 
-–
+-
 
 4
 
@@ -4846,11 +4916,75 @@ Traitement du caoutchouc
 
 4.5
 
-–
+-
 
 5
 
-19
+Traitement du liège
+
+4.4
+
+-
+
+4
+
+Traitements de gravier (voir Travail de la pierre)
+
+-
+
+-
+
+-
+
+Transformation de l'acier (voir Transformation de métal brut)
+
+-
+
+-
+
+-
+
+Transmission d'énergie électrique (voir Production d'énergie électrique)
+
+-
+
+-
+
+-
+
+Transport d'autos (voir Garage pour camions)
+
+-
+
+-
+
+-
+
+Transporteur
+
+1.3
+
+-
+
+3
+
+Transporteur aérien
+
+1.3
+
+-
+
+3
+
+Travail de la pierre avec calcination
+
+4.5
+
+-
+
+5
+
+22
 
 873.111.2-A9
 
@@ -4860,88 +4994,24 @@ Annexe 3
 
 Annexe 4
 
-Degrés tarifaires
-
-Traitement du liège
-
-4.4
-
-–
-
-4
-
-Traitement de gravier (voir Travail de la pierre)
-
-–
-
-–
-
-–
-
-Transformation de l’acier (voir Traitement de métal brut)
-
-–
-
-–
-
-–
-
-Transmission d’énergie électrique (voir Production
-d’énergie électrique)
-
-–
-
-–
-
-–
-
-Transporteurs d’autos (voir Garage pour camions)
-
-–
-
-–
-
-–
-
-Transporteur
-
-1.3
-
-–
-
-3
-
-Transporteur aérien
-
-1.3
-
-–
-
-3
-
-Travail de la pierre avec calcination
-
-4.5
-
-–
-
-5
+Degrés
+tarifaires
 
 Travail de la pierre sans calcination
 
 4.2
 
-–
+-
 
 2
 
 Travail de la terre (voir Travail de la pierre)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Travail du bois
 
@@ -4955,58 +5025,58 @@ Travail du verre
 
 4.2
 
-–
+-
 
 4
 
 Tribunes (voir Centres de sports)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Université
 
 1.1
 
-–
+-
 
 E
 
-Usinage des tôles (voir Traitement de métal brut)
+Usinage des tôles (voir Transformation de métal brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Usines à gaz (voir Production de gaz)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Usines de laminage de fer (voir Traitement de métal
-brut)
+Usines de laminage de fer (voir Transformation de métal brut)
 
-–
+-
 
-–
+-
 
-–
+-
 
-Utilisation industrielle de voitures de démolition (voir Ateliers pour autos)
+Utilisation industrielle de voitures de démolition (voir Ateliers pour
+autos)
 
-–
+-
 
-–
+-
 
-–
+-
 
 Valeur de démolition
 
@@ -5020,7 +5090,7 @@ Vanneries
 
 4.4
 
-–
+-
 
 4
 
@@ -5028,17 +5098,17 @@ Verreries
 
 4.4
 
-–
+-
 
 4
 
 W.-C. (voir Bâtiments publics, pas particulièrement classés)
 
-–
+-
 
-–
+-
 
-–
+-
 
 1
 

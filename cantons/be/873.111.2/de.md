@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.111.2"
 title: "Prämientarif der Gebäudeversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220626/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19766"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 873.111.2
 
 Prämientarif der Gebäudeversicherung
-vom 20.11.2014 (Stand 01.01.2022)
+vom 20.11.2014 (Stand 01.01.2023)
 
-Die Gebäudeversicherung des Kantons Bern (GVB),
-gestützt auf Artikel 15 des Gesetzes vom 9. Juni 2010 über die Gebäudeversicherung (GVG)1),
+Die Gebäudeversicherung Bern (GVB),
+gestützt auf Artikel 15 des Gesetzes vom 9. Juni 2010 über die Gebäudeversicherung (GVG)1), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -30,16 +30,16 @@ anwendbar.
 
 Massgebend für die Prämienbemessung der Gebäude sind namentlich ihre
 Zweckbestimmung, Bauart und Grösse sowie ihre besonderen Brand- und Elementarrisiken.
-Die konkrete Bemessung der Prämie für ein Gebäude ergibt sich aus den
-nachfolgenden Tarifpositionen. Gebäude mit Zweckbestimmungen, die im vorliegenden Tarif nicht aufgeführt sind, werden aufgrund vergleichbarer Zweckbestimmungen und in Berücksichtigung von Absatz 2 vorstehend tarifiert.
 3
 
+Die konkrete Bemessung der Prämie für ein Gebäude ergibt sich aus den
+nachfolgenden Tarifpositionen. Gebäude mit Zweckbestimmungen, die im vorliegenden Tarif nicht aufgeführt sind, werden aufgrund vergleichbarer Zweckbestimmungen und in Berücksichtigung von Absatz 2 vorstehend tarifiert.
 4
 
 Auf der Versicherungsprämie ist die eidgenössische Stempelsteuer geschuldet. Keine Stempelsteuer wird erhoben auf der Präventionsabgabe für Feuerund Elementarschäden. Der Verwaltungsrat setzt jährlich die Höhe der Präventionsabgabe fest.
-Artfremde Nutzungen eines Gebäudes werden bei der Tarifierung nur berücksichtigt, wenn sie mehr als 20 Prozent des Gesamtvolumens ausmachen.
 5
 
+Artfremde Nutzungen eines Gebäudes werden bei der Tarifierung nur berücksichtigt, wenn sie mehr als 20 Prozent des Gesamtvolumens ausmachen.
 Art. 2
 Grund- und Zuschlagsprämie
 1
@@ -49,10 +49,11 @@ Bauart und der Gebäudekategorie richtet.
 
 Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt, so wird überdies
 ein Prämienzuschlag erhoben. Wirkt sich die erhöhte Schadengefahr auf Nachbargebäude aus, so ist der Prämienzuschlag auch für diese zu entrichten.
+1)
+
 BSG 873.11
 * Änderungstabellen am Schluss des Erlasses
 15-24
-1)
 
 873.111.2
 
@@ -66,9 +67,9 @@ Die Grundprämien werden gemäss Anhang 1 erhoben.
 
 Als massiv gelten Gebäude, deren Umfassungswände, Dachflächen, Tragkonstruktionen und Decken flächenmässig und als Ganzes zu mindestens 4/5
 aus nicht brennbaren Baustoffen oder Bauelementen bestehen, die feuerhemmend (REI 30) sind. *
-Alle nicht unter Absatz 2 vorstehend fallende Gebäude gelten als nicht massiv.
 3
 
+Alle nicht unter Absatz 2 vorstehend fallende Gebäude gelten als nicht massiv.
 4
 
 Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs, kann die GVB die Grundprämiensätze erhöhen
@@ -77,23 +78,25 @@ Art. 4
 Zuschlagsprämie
 1
 Die Prämienzuschläge werden gemäss nachstehenden Zuschlagstarifen erhoben.
+2
+
 Für Gebäude mit einem Versicherungswert bis zu zehn Millionen Franken gilt
 die vereinfachte Zuschlagstarifierung (Anhang 2). Dabei richtet sich die Zuschlagsprämie nach der Bauart, der Zweckbestimmung und dem Brandschutzstandard des entsprechenden Gebäudes. Für Spezialrisiken (SR) bis zu zehn
 Millionen Franken Versicherungswert gilt Anhang 3.
-2
-
 3
 
 Für Gebäude mit einem Versicherungswert von mehr als zehn Millionen Franken ist der Grosstarif anwendbar (Anhang 4). Dabei richtet sich die Zuschlagsprämie nach der Zweckbestimmung, der Grösse und dem Brandrisikokennwert
 r (Anhang 5) des betreffenden Gebäudes.
-Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs, kann die GVB die Zuschlagsprämien erhöhen oder
-ermässigen.
 4
 
+Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs, kann die GVB die Zuschlagsprämien erhöhen oder
+ermässigen.
 Art. 5
-Bauversicherung
+Bauzeitversicherung *
 1
-Der Prämiensatz für die Bauversicherung beträgt 2/3 des ordentlichen Satzes. Als Basis für die Prämienberechnung dient die Bausumme (Anhang 6).
+Der Prämiensatz für die Bauzeitversicherung beträgt 2/3 des ordentlichen
+Satzes. Als Basis für die Prämienberechnung dient die Bausumme (Anhang
+6). *
 
 3
 
@@ -108,10 +111,10 @@ Dem nachfolgenden Tarif (Anhänge 1 bis 10) liegt der ordentliche GVBSelbstbehal
 
 Sofern weiter gehende Selbstbehalte gewünscht werden, wird auf der entsprechenden Bruttoprämie des Gebäudes ein Rabatt gemäss Anhang 7
 gewährt.
-Aus wichtigen Gründen, namentlich infolge hoher Schadenbelastung oder
-Schadenfrequenz, kann die GVB höhere Selbstbehalte verfügen.
 3
 
+Aus wichtigen Gründen, namentlich infolge hoher Schadenbelastung oder
+Schadenfrequenz, kann die GVB höhere Selbstbehalte verfügen.
 Art. 7
 Gewinnbeteiligung
 1
@@ -164,10 +167,10 @@ Die konkrete Bemessung dieser Zuschläge richtet sich nach den Schadenrisiken.
 2
 
 Die GVB kann sowohl bei den Grundprämien wie auch bei den Prämienzuschlägen im Einzelfall Rabatte gewähren, wenn sich diese aus wichtigen Gründen, namentlich aufgrund der Risikobeurteilung, aufdrängen.
-Zuschlagsprämien für Dienstleistungen und Produkte, die in diesem Tarif
-nicht ausdrücklich erwähnt sind, werden aufgrund der damit verbundenen Risiken und Kosten bemessen.
 3
 
+Zuschlagsprämien für Dienstleistungen und Produkte, die in diesem Tarif
+nicht ausdrücklich erwähnt sind, werden aufgrund der damit verbundenen Risiken und Kosten bemessen.
 Art. 9
 Prämienanpassungen
 1
@@ -197,19 +200,20 @@ Die Prämien werden auf den Versicherungswerten gemäss Artikel 12 und Artikel 1
 
 Die Prämien sind innert 30 Tagen nach ihrer Fälligkeit zu bezahlen.
 
-Wird die Prämie nicht fristgerecht bezahlt, ist die Eigentümerin oder der
-Eigentümer zu mahnen. In besonderen Fällen kann die Mahnung unterbleiben.
 3
 
+Wird die Prämie nicht fristgerecht bezahlt, ist die Eigentümerin oder der
+Eigentümer zu mahnen. In besonderen Fällen kann die Mahnung unterbleiben.
 4
 
 Die GVB verrechnet einen marktüblichen Verzugszins ab Ablauf der Mahnfrist.
 Art. 11
 Baukostenindex
 1
-Der vorliegende Tarif basiert auf einem Baukostenindex von 194 Punkten.
-Die GVB kann diesen Tarif der Veränderung des Baukostenindexes entsprechend anpassen.
+Der vorliegende Tarif basiert auf einem Baukostenindex von 214 Punkten. *
 2
+
+Die GVB kann diesen Tarif der Veränderung des Baukostenindexes entsprechend anpassen.
 
 5
 
@@ -249,26 +253,56 @@ Beschluss
 20.11.2014
 03.06.2021
 03.06.2021
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
 
 Inkrafttreten
 01.01.2011
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
 Art. 3 Abs. 2
 Anhang 07
+Ingress
+Art. 5
+Art. 5 Abs. 1
+Art. 11 Abs. 1
+Anhang 06
+Anhang 09
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
+geändert
+Titel geändert
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 15-24
 22-068
 22-068
+22-118
+22-118
+22-118
+22-118
+22-118
+22-118
 
 7
 
@@ -277,28 +311,58 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 3 Abs. 2
+Art. 5
+Art. 5 Abs. 1
+Art. 11 Abs. 1
+Anhang 06
 Anhang 07
+Anhang 09
 
 Beschluss
 20.11.2014
+02.11.2022
 03.06.2021
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
 03.06.2021
+02.11.2022
 
 Inkrafttreten
 01.01.2011
+01.01.2023
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
+01.01.2023
 
 Änderung
 Erstfassung
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 15-24
+22-118
 22-068
+22-118
+22-118
+22-118
+22-118
 22-068
+22-118
 
 1
 
@@ -1182,16 +1246,17 @@ umgerechnet.
 873.111.2-A6
 
 Anhang 6 zu Artikel 5
-(Stand 01.04.2015)
+(Stand 01.01.2023)
 
-Bauversicherung
+Bauzeitversicherung
+
 Bausumme
 
 2/3 des Grundprämiensatzes
 
-Die Bauversicherung ist vor Baubeginn durch den Gebäudebesitzer oder durch
-einen beauftragten Dritten abzuschliessen. Die Prämie für die Bauversicherung ist
-ab Baubeginn geschuldet. Der Versicherungsschutz beginnt frühestens zum Zeitpunkt der Versicherungsanmeldung.
+Die Bauzeitversicherung ist vor Baubeginn durch die Gebäudebesitzerin oder den
+Gebäudebesitzer oder durch einen beauftragten Dritten abzuschliessen. Die Prämie ist ab Baubeginn geschuldet. Der Versicherungsschutz beginnt frühestens
+zum Zeitpunkt der Versicherungsanmeldung.
 
 1
 
@@ -1320,7 +1385,7 @@ höheren Schadenrisiko können Prämienzuschläge erhoben werden. Die Anwendung 
 873.111.2-A9
 
 Anhang 9
-(Stand 01.04.2015)
+(Stand 01.01.2023)
 
 Tarifierungsregister
 Anhang 2
@@ -1339,8 +1404,7 @@ Y
 
 Y
 
-Abdankungshalle (s. öffentliche Gebäude, nicht bes.
-eingereiht)
+Abdankungshalle (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
@@ -1424,8 +1488,7 @@ Asylantenheim (sehr abgelegen)
 
 15
 
-Aufbahrungshalle (s. öffentliche Gebäude, nicht
-bes. eingereiht)
+Aufbahrungshalle (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
@@ -1433,8 +1496,7 @@ bes. eingereiht)
 
 –
 
-Aussichtstürme (s. öffentliche Gebäude, nicht bes.
-eingereiht)
+Aussichtstürme (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
@@ -1450,8 +1512,7 @@ Ausstellungshalle (analog Lagergebäude)
 
 5
 
-Autoservicegebäude (ohne Reparaturwerkstätten)
-(s. Benzinverkaufsstelle)
+Autoservicegebäude (ohne Reparaturwerkstätten) (s. Benzinverkaufsstelle)
 
 –
 
@@ -1570,8 +1631,8 @@ Y
 Y
 
 Bauernhaus mit Gewerbebetrieb von untergeordneter Bedeutung
-(Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle,
-Lager (s. Bauernhaus)
+(Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager (s.
+Bauernhaus)
 
 –
 
@@ -1580,8 +1641,7 @@ Lager (s. Bauernhaus)
 –
 
 Bauernhaus mit Gewerbebetrieb von untergeordneter Bedeutung
-(Anteil m3 ≥ 20%) exkl. Holzverarbeitung, Mühle,
-Lager
+(Anteil m3 ≥ 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.8
 
@@ -1613,8 +1673,7 @@ Bauernhaus mit Mühle
 
 30
 
-Bauernhaus mit Restaurant (im Zentrum) (Anteil ≥
-20%)
+Bauernhaus mit Restaurant (im Zentrum) (Anteil ≥ 20%)
 
 3.8
 
@@ -1622,8 +1681,8 @@ Bauernhaus mit Restaurant (im Zentrum) (Anteil ≥
 
 13
 
-Bauernhaus mit Restaurant (sehr abgelegen) (Anteil
-≥ 20%)
+Bauernhaus mit Restaurant (sehr abgelegen) (Anteil ≥
+20%)
 
 3.8
 
@@ -1632,8 +1691,7 @@ Bauernhaus mit Restaurant (sehr abgelegen) (Anteil
 22
 
 Bauernhaus VK ≥ Fr. 54 000 1)
-mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl.
-Holzverarbeitung, Mühle, Lager
+mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.2
 
@@ -1642,8 +1700,7 @@ Holzverarbeitung, Mühle, Lager
 2
 
 Bauernhaus VK ≥ Fr. 560 000 1)
-mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl.
-Holzverarbeitung, Mühle, Lager
+mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.3
 
@@ -1652,8 +1709,7 @@ Holzverarbeitung, Mühle, Lager
 4
 
 Bauernhaus VK ≥ Fr. 1 290 000 1)
-mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl.
-Holzverarbeitung, Mühle, Lager
+mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.5
 
@@ -1662,8 +1718,7 @@ Holzverarbeitung, Mühle, Lager
 6
 
 Bauernhaus VK ≥ Fr. 1 660 000 1)
-mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl.
-Holzverarbeitung, Mühle, Lager
+mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.6
 
@@ -1672,7 +1727,7 @@ Holzverarbeitung, Mühle, Lager
 8
 
 Bauernhaus VK ≥ Fr. 2 260 000 1)
-mit und ohne zusätzlichen Gewerbebetrieb von un-
+mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3< 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.7
 
@@ -1738,8 +1793,8 @@ Besenfabrikation (s. Korbwaren)
 
 –
 
-Betriebe zur Be- und Verarbeitung von Textilfasern
-und Textilien
+Betriebe zur Be- und Verarbeitung von Textilfasern und
+Textilien
 
 4.5
 
@@ -1778,6 +1833,9 @@ Blechverarbeitung (s. Rohmetallverarbeitung)
 –
 
 –
+
+1) Wird der Ökonomieteil nicht mehr vollumfänglich landwirtschaftlich genutzt (z.B. nur noch Hobby), reduziert sich
+der Prämienzuschlag um 50%.
 
 Bootsbau
 
@@ -1917,27 +1975,6 @@ Chemische Reinigung
 
 6
 
-tergeordneter Bedeutung (Anteil m3< 20%) exkl.
-Holzverarbeitung, Mühle, Lager
-1) Wird der Ökonomieteil nicht mehr vollumfänglich
-landwirtschaftlich genutzt (z.B. nur noch Hobby),
-reduziert sich der Prämienzuschlag um 50%.
-
-–
-C
-
-4
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
 Dachdeckergeschäfte (s. Baugewerbe)
 
 –
@@ -1953,6 +1990,21 @@ Dachpappebetrieb (s. Asphaltverarbeitung)
 –
 
 –
+
+–
+C
+
+4
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
 
 Dancing
 
@@ -2058,7 +2110,8 @@ Eisstadion (s. Sportgebäude)
 
 –
 
-Elektrische Apparate (Fabrikation/Reparaturwerkstatt) (s. Maschinenindustrie)
+Elektrische Apparate (Fabrikation/Reparaturwerkstatt) (s.
+Maschinenindustrie)
 
 –
 
@@ -2194,6 +2247,22 @@ Ferienhäuser
 
 –
 
+Ferienheim
+
+1.1
+
+–
+
+E
+
+Fernsehapparate (Fabrikation/Reparaturwerkstatt) (s. Maschinenindustrie)
+
+–
+
+–
+
+–
+
 5
 
 873.111.2-A9
@@ -2205,23 +2274,6 @@ Anhang 3
 Anhang 4
 
 Tarifstufen
-
-Ferienheim
-
-1.1
-
-–
-
-E
-
-Fernsehapparate (Fabrikation/Reparaturwerkstatt)
-(s. Maschinenindustrie)
-
-–
-
-–
-
-–
 
 Fernsehstudio
 
@@ -2441,23 +2493,6 @@ Gemeindehäuser (s. Bürogebäude)
 
 –
 
-4
-E
-
-Garage (s. Autowerkstatt)
-
-6
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
 Gerberei
 
 4.6
@@ -2490,6 +2525,23 @@ Getreidesilo
 
 6
 
+4
+E
+
+Garage (s. Autowerkstatt)
+
+6
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
+
 Gewächshaus (s. Treibhäuser)
 
 –
@@ -2498,8 +2550,7 @@ Gewächshaus (s. Treibhäuser)
 
 –
 
-Gewerbliche und industrielle Betriebe, welche nicht
-besonders eingereiht sind, sowie gemischte Betriebe (exkl. Holzverarbeitung, Mühle,
+Gewerbliche und industrielle Betriebe, welche nicht besonders eingereiht sind, sowie gemischte Betriebe (exkl. Holzverarbeitung, Mühle,
 Lager)
 
 4.3
@@ -2627,15 +2678,13 @@ Hammerschmieden
 Handelshäuser < 1000 m2 Verkaufsfläche
 (s. Warenhaus)
 
-4
-
 –
 
 –
 
 –
 
-Handelshäuser ≥ 1000 m Verkaufsfläche
+Handelshäuser ≥ 1000 m2 Verkaufsfläche
 (s. Warenhaus)
 
 –
@@ -2684,27 +2733,13 @@ Herstellung von komprimierten Gasen
 
 12
 
-Historische Gebäude (≥ 18 Mio. VK, vor 1850 er-
+Historische Gebäude (≥ 18 Mio. VK, vor 1850 erstellt)
 
 SR
 
 –
 
 Y
-
-2
-
-7
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
 
 Historische Gebäude (< 18 Mio. VK, vor 1850 erstellt)
 
@@ -2738,6 +2773,20 @@ Holzschnitzerei
 
 10
 
+4
+
+7
+
+873.111.2-A9
+
+Anhang 3
+
+Anhang 4
+
+Anhang 2
+
+Tarifstufen
+
 Holztröcknerei
 
 4.8
@@ -2770,8 +2819,8 @@ Hotel (sehr abgelegen)
 
 15
 
-Hühnerhäuser (s. landwirtschaftl. Nebengebäude
-VK < Fr. 54 000)
+Hühnerhäuser (s. landwirtschaftl. Nebengebäude VK < Fr.
+54 000)
 
 –
 
@@ -2779,9 +2828,7 @@ VK < Fr. 54 000)
 
 –
 
-Industrielle und gewerbliche Betriebe, welche nicht
-besonders eingereiht sind, und gemischte Betriebe
-(exkl. Holzverarbeitung, Mühle, Lager)
+Industrielle und gewerbliche Betriebe, welche nicht besonders eingereiht sind, und gemischte Betriebe (exkl. Holzverarbeitung, Mühle, Lager)
 
 4.3
 
@@ -2933,20 +2980,6 @@ Y
 
 Y
 
-stellt)
-
-8
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
 Kernreaktoren
 
 SR
@@ -3002,6 +3035,18 @@ Kirche
 –
 
 E
+
+8
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
 
 Kläranlage (s. ARA)
 
@@ -3083,8 +3128,7 @@ Korkverarbeitung
 
 4
 
-Krematorium (s. öffentliche Gebäude, nicht bes.
-eingereiht)
+Krematorium (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
@@ -3198,19 +3242,7 @@ Ladengebäude < 1000 m2 Verkaufsfläche
 
 –
 
-9
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Ladengebäude ≥ 1000 m2 Verkaufsfläche
+Ladengebäude ≥ 1000 m Verkaufsfläche
 (s. Warenhaus)
 
 –
@@ -3227,7 +3259,8 @@ Lagergebäude (je nach Lagerart)
 
 12
 
-Landw. Gebäude mit Büro < Fr. 54 000 (s. Landwirtschaftl. Nebengebäude VK < Fr. 54 000)
+Landw. Gebäude mit Büro < Fr. 54 000 (s. Landwirtschaftl.
+Nebengebäude VK < Fr. 54 000)
 
 –
 
@@ -3252,8 +3285,21 @@ Landwirtschaftl. Nebengebäude VK < Fr. 54 000
 
 –
 
-Landwirtschaftl. Nebengebäude VK ≥ Fr. 54 000 (s.
-Bauernhaus)
+2
+
+9
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
+
+Landwirtschaftl. Nebengebäude VK ≥ Fr. 54 000 (s. Bauernhaus)
 
 –
 
@@ -3269,7 +3315,8 @@ Landwirtschaftl. Wohngebäude (z.B. Stöckli)
 
 –
 
-Landwirtschaftl. Wohngebäude m. landw. Betriebsteil (s. Bauernhaus)
+Landwirtschaftl. Wohngebäude m. landw. Betriebsteil (s.
+Bauernhaus)
 
 –
 
@@ -3285,8 +3332,7 @@ Lederfabrikation und -bearbeitung
 
 2
 
-Leichenhalle (s. öffentliche Gebäude, nicht bes.
-eingereiht)
+Leichenhalle (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
@@ -3318,8 +3364,8 @@ Lokomotivdepots (s. Bahnhof)
 
 –
 
-Löschgerätemagazin (s. öffentliche Gebäude, nicht
-bes. eingereiht)
+Löschgerätemagazin (s. öffentliche Gebäude, nicht bes.
+eingereiht)
 
 –
 
@@ -3423,18 +3469,6 @@ Metzgerei (Fabrikation) (s. Fleischverarbeitung)
 
 –
 
-10
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
 Mofabau und -reparatur
 
 4.3
@@ -3507,7 +3541,20 @@ Museum (s. Kulturgebäude)
 
 –
 
-Musikinstrumente und -apparate, (Gewerbe + Handel) (s. Maschinenindustrie)
+10
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
+
+Musikinstrumente und -apparate, (Gewerbe + Handel) (s.
+Maschinenindustrie)
 
 –
 
@@ -3623,8 +3670,7 @@ Pumpstation/-werke (Wasser)
 
 2
 
-Radioapparate (Fabrikation/Reparaturwerkstätte) (s.
-Maschinenindustrie)
+Radioapparate (Fabrikation/Reparaturwerkstätte) (s. Maschinenindustrie)
 
 –
 
@@ -3671,20 +3717,6 @@ Reithalle (privat) (s. Bauernhaus)
 –
 
 –
-
-0
-
-11
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
 
 Remontendepots
 
@@ -3760,6 +3792,20 @@ Rohrmöbel (Fabrikation) (s. Korbwaren)
 
 –
 
+0
+
+11
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
+
 Sanatorien (s. Spital)
 
 –
@@ -3808,7 +3854,8 @@ Scheune (s. Bauernhaus mit Tarifabstufung)
 
 –
 
-Schienenverkehr dienende Gebäude inkl. Güterschuppen (s. Bahnhof)
+Schienenverkehr dienende Gebäude inkl. Güterschuppen
+(s. Bahnhof)
 
 –
 
@@ -3904,8 +3951,7 @@ Schulschreinerei VK ≥ 1.8 Mio.
 
 10
 
-Schützenhäuser (s. öffentliche Gebäude, nicht bes.
-eingereiht)
+Schützenhäuser (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
@@ -3928,18 +3974,6 @@ Seifenfabrik (s. Waschmittelfabrik)
 –
 
 –
-
-12
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
 
 Seilbahn
 
@@ -4028,6 +4062,18 @@ Speisefettfabrik
 –
 
 10
+
+12
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
 
 Speiseölfabrik (s. Speisefettfabrik)
 
@@ -4205,18 +4251,6 @@ Strickwarenfabrik (s. Textilien)
 
 –
 
-13
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
 Supermarkt (s. Warenhaus)
 
 –
@@ -4305,6 +4339,18 @@ Telefonzentrale
 
 E
 
+13
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
+
 Tennishalle (s. Sportgebäude)
 
 –
@@ -4345,8 +4391,7 @@ Tierspital (s. Spital)
 
 –
 
-Toilettenanlage (s. öffentliche Gebäude, nicht bes.
-eingereiht)
+Toilettenanlage (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
@@ -4410,8 +4455,8 @@ L
 
 L
 
-Treppenanlagen (gedeckt) (s. öffentliche Gebäude,
-nicht besonders eingereiht)
+Treppenanlagen (gedeckt) (s. öffentliche Gebäude, nicht
+besonders eingereiht)
 
 –
 
@@ -4467,20 +4512,8 @@ Turnhallen (s. Sportgebäude)
 
 –
 
-14
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Übertragung elektrischer Energie (s. Erzeugung
-elektr. Energie)
+Übertragung elektrischer Energie (s. Erzeugung elektr.
+Energie)
 
 –
 
@@ -4536,8 +4569,7 @@ Vereinshäuser (kirchlich) (s. Kirche)
 
 –
 
-Verteilung elektrischer Energie (s. Erzeugung elektr.
-Energie)
+Verteilung elektrischer Energie (s. Erzeugung elektr. Energie)
 
 –
 
@@ -4560,6 +4592,18 @@ Verwaltungsgebäude (s. Bürogebäude)
 –
 
 –
+
+14
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
 
 Verzinkereien (s. Rohmetallverarbeitung)
 
@@ -4714,19 +4758,9 @@ Wohngebäude mit Büro, jedoch ohne weitere Nutzung
 
 C
 
-15
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Wohngebäude mit Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
+Wohngebäude mit Gewerbebetrieb von untergeordneter
+Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung,
+Mühle, Lager
 
 2.1
 
@@ -4734,7 +4768,9 @@ Wohngebäude mit Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) 
 
 C
 
-Wohngebäude mit Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 ≥ 20%) exkl. Holzverarbeitung, Mühle, Lager
+Wohngebäude mit Gewerbebetrieb von untergeordneter
+Bedeutung (Anteil m3 ≥ 20%) exkl. Holzverarbeitung,
+Mühle, Lager
 
 2.2
 
@@ -4766,14 +4802,15 @@ Wohngebäude mit Mühle
 
 40
 
+Wohngebäude mit Restaurant (Anteil m3 ≥ 20%) (im Zentrum)
+
 2.2
 
 –
 
 3
 
-Wohngebäude mit Restaurant (Anteil m ≥ 20%)
-(sehr abgelegen)
+Wohngebäude mit Restaurant (Anteil m3 ≥ 20%) (sehr abgelegen)
 
 2.4
 
@@ -4789,8 +4826,20 @@ Wohngebäude mit Scheune (s. Bauernhaus)
 
 –
 
-Wohngebäude mit verschiedenen Gewerbebetrieben von untergeordneter Bedeutung (Anteil m3 <
-20%) exkl. Holzverarbeitung, Mühle, Lager
+15
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
+
+Wohngebäude mit verschiedenen Gewerbebetrieben von
+untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 2.1
 
@@ -4798,8 +4847,8 @@ Wohngebäude mit verschiedenen Gewerbebetrieben von untergeordneter Bedeutung (A
 
 C
 
-Wohngebäude mit verschiedenen Gewerbebetrieben von untergeordneter Bedeutung (Anteil m3 ≥
-20%) exkl. Holzverarbeitung, Mühle, Lager
+Wohngebäude mit verschiedenen Gewerbebetrieben von
+untergeordneter Bedeutung (Anteil m3 ≥ 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 2.2
 
@@ -4807,8 +4856,8 @@ Wohngebäude mit verschiedenen Gewerbebetrieben von untergeordneter Bedeutung (A
 
 3
 
-Wohnhaus (zur Landw., Gärtn. u. Forstw. gehörend)
-(s. Stöckli)
+Wohnhaus (zur Landw., Gärtn. u. Forstw. gehörend) (s.
+Stöckli)
 
 –
 
@@ -4816,8 +4865,8 @@ Wohnhaus (zur Landw., Gärtn. u. Forstw. gehörend)
 
 –
 
-Wohnhäuser bis 2 Wohnungen (s. Wohngebäude
-mit + ohne Büro, jedoch ohne weitere Nutzung)
+Wohnhäuser bis 2 Wohnungen (s. Wohngebäude mit +
+ohne Büro, jedoch ohne weitere Nutzung)
 
 –
 
@@ -4834,8 +4883,8 @@ Wohnhäuser bis 2 Wohnungen mit Büro (s. Wohngebäude mit + ohne Büro, jedoch 
 –
 
 Wohnhäuser mit mehr als 2 Wohnungen
-(s. Wohngebäude mit + ohne Büro, jedoch ohne
-weitere Nutzung)
+(s. Wohngebäude mit + ohne Büro, jedoch ohne weitere
+Nutzung)
 
 –
 
@@ -4843,9 +4892,8 @@ weitere Nutzung)
 
 –
 
-Wohnhäuser mit mehr als 2 Wohnungen mit Büros
-(s. Wohngebäude mit + ohne Büro, jedoch ohne
-weitere Nutzung)
+Wohnhäuser mit mehr als 2 Wohnungen mit Büros (s.
+Wohngebäude mit + ohne Büro, jedoch ohne weitere Nutzung)
 
 –
 
@@ -4884,22 +4932,6 @@ Zementfabrikation
 –
 
 4
-
-Wohngebäude mit Restaurant (Anteil m3 ≥ 20%) (im
-Zentrum)
-3
-
-16
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
 
 Zementwarenfabrik mit Brennerei
 
@@ -4941,8 +4973,7 @@ Zimmerei (s. Holzverarbeitung)
 
 –
 
-Zivilschutzbauten (s. öffentliche Gebäude, nicht bes.
-eingereiht)
+Zivilschutzbauten (s. öffentliche Gebäude, nicht bes. eingereiht)
 
 –
 
