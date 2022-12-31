@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 162.100"
 title: "Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20162.100/versions/5310/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20162.100/versions/5725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stad
 
 (Anstellungsordnung, AO[^1])
 
-Vom 28. April 1998 (Stand 1. Juli 2021)
+Vom 28. April 1998 (Stand 1. Januar 2023)
 
 Der Bürgergemeinderat der Stadt Basel erlässt,
 
@@ -128,7 +128,7 @@ gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^2] 
 
 <sup>1</sup> Der Bürgerrat legt unter Einbezug der sozialpartnerschaftlichen Begutachtungskommission die durchschnittliche wöchentliche Arbeitszeit fest.
 
-###### § 16 \* Ferien
+###### § 16 Ferien
 
 <sup>1</sup> Der Ferienanspruch beträgt bis zum 49. Lebensjahr 25, vom 50. Lebensjahr an 30 und vom 60. an 31 Tage.
 
@@ -180,19 +180,17 @@ gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^2] 
 
 <sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter sind an den Prämien für diese Versicherungen bis maximal 50% beteiligt. \*
 
-###### § 23 \* Nebenbeschäftigungen
+###### § 23 \* Nebenbeschäftigung \*
 
-<sup>1</sup> Die Personalverantwortlichen sind über eine Nebenbeschäftigung zu informieren. Ab einem Beschäftigungsgrad von 80 Prozent in der Bürgergemeinde bedarf das Ausüben von Nebenbeschäftigungen der ausdrücklichen Zustimmung der Personalstelle der jeweiligen Institution.
+<sup>1</sup> Als Nebenbeschäftigung gilt jede neben dem Anstellungsverhältnis ausgeübte entgeltliche oder unentgeltliche Tätigkeit und die Ausübung eines öffentlichen Amtes. \*
 
-<sup>2</sup> Diese wird erteilt, unter der Voraussetzung, dass keine Nebenbeschäftigungen ausgeübt werden, die sich entweder nachteilig auf die unmittelbare Aufgabenerfüllung auswirken, eine Konkurrenzierung der Unternehmen der Bürgergemeinde bedeuten oder sonstwie deren Interessen zuwiderlaufen können.
+<sup>2</sup> Neben dem Anstellungsverhältnis ausgeübte Tätigkeiten und öffentliche Ämter können von einer Melde- und Bewilligungspflicht abhängig gemacht werden. \*
 
-###### § 24 Öffentliche Ämter
+<sup>3</sup> Für die Ausübung öffentlicher Ämter wird grundsätzlich der erforderliche Urlaub gewährt; bei starker Inanspruchnahme von Arbeitszeit kann eine angemessene Reduktion des Lohnes verlangt werden. \*
 
-<sup>1</sup> Die Übernahme öffentlicher Ämter bedarf der Einwilligung der Institutionsleitung und ist dem Bürgerrat zur Kenntnis zu bringen. \*
+<sup>4</sup> Das Nähere wird in den Ausführungsbestimmungen geregelt. \*
 
-<sup>2</sup> Die Bewilligung kann aus wichtigem Grund verweigert werden, insbesondere wenn im Einzelfall betrieblich unzumutbare Verhältnisse drohen.
-
-<sup>3</sup> Für die Ausübung öffentlicher Ämter wird grundsätzlich der erforderliche Urlaub gewährt; bei starker Inanspruchnahme von Arbeitszeit kann eine angemessene Reduktion des Lohnes verlangt werden.
+###### § 24 \* …
 
 ###### § 25 Geschenke
 
@@ -253,7 +251,6 @@ KB 06.05.1998
 | 16.09.2008 | 01.01.2009 | § 13 | totalrevidiert | - |
 | 16.09.2008 | 01.01.2009 | § 14 | aufgehoben | - |
 | 16.09.2008 | 01.01.2009 | § 15 | totalrevidiert | - |
-| 16.09.2008 | 01.01.2009 | § 16 | totalrevidiert | - |
 | 16.09.2008 | 01.01.2009 | § 17 | Titel geändert | - |
 | 16.09.2008 | 01.01.2009 | § 17 Abs. 2 | eingefügt | - |
 | 16.09.2008 | 01.01.2009 | § 18 | Titel geändert | - |
@@ -273,6 +270,12 @@ KB 06.05.1998
 | 28.03.2017 | 01.09.2017 | § 21 Abs. 4 | eingefügt | KB 24.05.2017 |
 | 28.03.2017 | 01.09.2017 | § 22 | Titel geändert | KB 24.05.2017 |
 | 22.06.2021 | 01.07.2021 | § 17a | eingefügt | KB 31.07.2021 |
+| 27.09.2022 | 01.01.2023 | § 23 | Titel geändert | KB 25.06.2022 |
+| 27.09.2022 | 01.01.2023 | § 23 Abs. 1 | geändert | KB 25.06.2022 |
+| 27.09.2022 | 01.01.2023 | § 23 Abs. 2 | geändert | KB 25.06.2022 |
+| 27.09.2022 | 01.01.2023 | § 23 Abs. 3 | eingefügt | KB 25.06.2022 |
+| 27.09.2022 | 01.01.2023 | § 23 Abs. 4 | eingefügt | KB 25.06.2022 |
+| 27.09.2022 | 01.01.2023 | § 24 | aufgehoben | KB 25.06.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -305,7 +308,6 @@ KB 06.05.1998
 | § 13 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 14 | 16.09.2008 | 01.01.2009 | aufgehoben | - |
 | § 15 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
-| § 16 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 17 | 16.09.2008 | 01.01.2009 | Titel geändert | - |
 | § 17 Abs. 1 | 14.06.2005 | 01.07.2005 | geändert | - |
 | § 17 Abs. 2 | 16.09.2008 | 01.01.2009 | eingefügt | - |
@@ -319,6 +321,12 @@ KB 06.05.1998
 | § 22 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 22 Abs. 2 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 23 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
+| § 23 | 27.09.2022 | 01.01.2023 | Titel geändert | KB 25.06.2022 |
+| § 23 Abs. 1 | 27.09.2022 | 01.01.2023 | geändert | KB 25.06.2022 |
+| § 23 Abs. 2 | 27.09.2022 | 01.01.2023 | geändert | KB 25.06.2022 |
+| § 23 Abs. 3 | 27.09.2022 | 01.01.2023 | eingefügt | KB 25.06.2022 |
+| § 23 Abs. 4 | 27.09.2022 | 01.01.2023 | eingefügt | KB 25.06.2022 |
+| § 24 | 27.09.2022 | 01.01.2023 | aufgehoben | KB 25.06.2022 |
 | § 24 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 27 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
 
