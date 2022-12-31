@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/191"
 title: "Vorsorgereglement vom 3. Dezember 2007 des Vorsorgewerks ETH-Bereich für die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs (VR-ETH 1)"
 short: "VR-ETH 1"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2012-191-20220701-de-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-191-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Vorsorgereglement <br>des Vorsorgewerks ETH-Bereich für die Mitarbeiterinnen un
 
 (VR-ETH 1)
 
-vom 3. Dezember 2007 (Stand am 1. Juli 2022)
+vom 3. Dezember 2007 (Stand am 1. Januar 2023)
 
 Das paritätische Organ des Vorsorgewerks ETH-Bereich (PO ETH),
 
@@ -842,9 +842,25 @@ Die versicherte Person teilt PUBLICA spätestens drei Monate vor dem Bezug der �
 
 ## 3. Abschnitt: Sozialplanleistungen
 
-###### Art. 64
+###### Art. 64[^86]
 
-Beendet der Arbeitgeber das Arbeitsverhältnis einer versicherten Person, die das 58. Altersjahr beendet hat, ohne dass sie daran ein Verschulden trifft, so entsteht ein Anspruch auf eine lebenslängliche Altersrente und eine vom Arbeitgeber finanzierte Überbrückungsrente gemäss Artikel 61. Die Höhe der Altersrente richtet sich nach Artikel 63 Absatz 2. Für die Finanzierung der Altersrente und der Überbrückungsrente findet Artikel 62 Absatz 10 sinngemäss Anwendung.
+<sup>1</sup> Wird das Arbeitsverhältnis einer versicherten Person, die das 60. Altersjahr vollendet hat, gemäss den arbeitsrechtlichen Bestimmungen (Art. 21-23 PVO-ETH) nach Sozialplan beendet, so entsteht ein Anspruch auf eine lebenslängliche Altersrente und eine vom Arbeitgeber vollständig finanzierte Überbrückungsrente gemäss Artikel 61.
+
+<sup>2</sup>
+
+Hat die versicherte Person bei Beginn des Anspruchs auf Altersleistungen das 63. Altersjahr noch nicht vollendet, so erhält sie die Altersrente, die ihr im Falle der Pensionierung bei Vollendung des 63. Altersjahres zustünde. Massgebend ist der Umwandlungssatz gemäss Anhang 4 im Zeitpunkt der Entstehung des Rentenanspruchs. Als Altersguthaben werden angerechnet:
+
+- a. das Altersguthaben nach Artikel 36, das die versicherte Person bis zum Beginn des Anspruchs auf Altersleistungen erworben hat;
+- b. die Summe der Altersgutschriften nach Artikel 24 ab Beginn des Anspruchs auf Altersleistungen bis zur Vollendung des 63. Altersjahres; massgebend für die Höhe der Altersgutschriften ist der versicherte Verdienst unmittelbar vor Beginn des Anspruchs auf Altersleistungen; und
+- c. der Zins von zwei Prozent pro Jahr für die Zeit vom Beginn des Anspruchs auf Altersleistungen bis zur Vollendung des 63. Altersjahres; Artikel 36 Absätze 4, 5 und 7 gilt sinngemäss.
+
+<sup>3</sup> Hat die versicherte Person bei Beginn des Anspruchs auf Altersleistungen das 63. Altersjahr vollendet, so erhält sie die Altersrente nach Artikel 39.
+
+<sup>4</sup> Ein allfälliges Guthaben aus dem ZP-Konto (Art. 25) kann zur Erhöhung der nach den Absätzen 2 und 3 festgelegten Altersrente verwendet werden.
+
+<sup>5</sup> Das Altersguthaben nach Artikel 36 und das Guthaben aus dem ZP-Konto können in Anwendung von Artikel 40 als einmalige Kapitalabfindung bezogen werden. Bei einem Anspruch auf die Altersrente nach Absatz 2 wird das Altersguthaben gemäss Absatz 2 Buchstabe c projiziert, danach im Umfang des Bezugs des Altersguthabens als Kapitalabfindung reduziert und die Altersrente auf dieser neuen Basis berechnet.
+
+<sup>6</sup> Der Arbeitgeber überweist PUBLICA das für die Finanzierung der Altersrente nach Absatz 2 und der Überbrückungsrente fehlende Deckungskapital.
 
 # 8. Kapitel: Gemeinsame Bestimmungen zu den Leistungen
 
@@ -862,7 +878,7 @@ PUBLICA richtet anstelle von Renten immer dann eine nach den versicherungstechni
 
 - a. die Altersrente weniger als 10 Prozent oder die Alters-Kinderrente weniger als zwei Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt;
 - b. die Ehegatten- oder die Lebenspartnerrente weniger als 6 Prozent oder die Waisenrente weniger als zwei Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt;
-- c.[^86] die Invalidenrente weniger als 10 Prozent oder die Invaliden-Kinderrente weniger als zwei Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt.
+- c.[^87] die Invalidenrente weniger als 10 Prozent oder die Invaliden-Kinderrente weniger als zwei Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt.
 
 <sup>2</sup> Mit der Kapitalauszahlung erlöschen alle weiteren Ansprüche der versicherten Person oder ihrer Hinterlassenen gegenüber PUBLICA, insbesondere auf allfällige künftige gesetzliche oder freiwillige Anpassungen an die Preisentwicklung sowie auf Alters-Kinderrente oder Invaliden-Kinderrente.
 
@@ -894,7 +910,7 @@ Wird PUBLICA vorleistungspflichtig, weil die für die Leistungserbringung zustä
 
 <sup>1</sup> Stellt sich nachträglich heraus, dass eine Leistung unrichtig festgesetzt worden ist, nimmt PUBLICA die Berichtigung vor.
 
-<sup>2</sup> Hat PUBLICA zu tiefe Rentenleistungen erbracht, so leistet sie die infolge Berichtigung erforderliche Nachzahlung unverzüglich ohne Zins. Wird PUBLICA in Verzug gesetzt, so bezahlt sie Verzugszinsen nach Anhang 1.[^87]
+<sup>2</sup> Hat PUBLICA zu tiefe Rentenleistungen erbracht, so leistet sie die infolge Berichtigung erforderliche Nachzahlung unverzüglich ohne Zins. Wird PUBLICA in Verzug gesetzt, so bezahlt sie Verzugszinsen nach Anhang 1.[^88]
 
 ###### Art. 72 Rückerstattung von zu Unrecht bezogenen Leistungen
 
@@ -924,7 +940,7 @@ Die Alters-, Hinterlassenen- und Invalidenrenten werden im Rahmen der finanziell
 
 <sup>2</sup> In Härtefällen kann die Kürzung der Leistungen ganz oder teilweise unterbleiben. Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
 
-###### Art. 77[^88] Überentschädigung
+###### Art. 77[^89] Überentschädigung
 
 <sup>1</sup> Für die Überentschädigungsberechnung sind die Artikel 34*a* BVG sowie 24, 24*a* und 25 BVV 2 anwendbar. Abweichend von Artikel 34*a* Absatz 1 BVG dürfen die Hinterlassenen-, Invaliden- und Berufsinvalidenleistungen von PUBLICA zusammen mit anderen Leistungen gleicher Art und Zweckbestimmung sowie weiteren anrechenbaren Einkünften 100 Prozent des mutmasslich entgangenen Verdienstes nicht übersteigen.
 
@@ -956,7 +972,7 @@ Endet das Arbeitsverhältnis einer versicherten Person vor dem 1. Januar nach Vo
 
 <sup>2</sup> Bei einer teilinvaliden Person beschränkt sich der Anspruch auf Austrittsleistung auf den aktiven Teil der Versicherung.
 
-###### Art. 81a[^89] Anspruch am Ende der Versicherung nach Artikel 18d
+###### Art. 81a[^90] Anspruch am Ende der Versicherung nach Artikel 18d
 
 Endet die Versicherung, ohne dass ein Vorsorgefall eintritt, so richtet sich der Anspruch auf die Austrittsleistung nach Artikel 18*d* Absätze 6 und 7.
 
@@ -981,7 +997,7 @@ Endet die Versicherung, ohne dass ein Vorsorgefall eintritt, so richtet sich der
 Die versicherte Person kann die Barauszahlung der Austrittsleistung verlangen, wenn:
 
 - a. sie die Schweiz endgültig verlässt und sich nicht im Fürstentum Liechtenstein niederlässt; Absatz 4 bleibt vorbehalten;
-- b.[^90] sie in der Schweiz eine selbständige Erwerbstätigkeit aufnimmt und der obligatorischen beruflichen Vorsorge nicht mehr untersteht; oder
+- b.[^91] sie in der Schweiz eine selbständige Erwerbstätigkeit aufnimmt und der obligatorischen beruflichen Vorsorge nicht mehr untersteht; oder
 - c. die Austrittsleistung weniger als dem von ihr entrichteten Jahresbeitrag entspricht.
 
 <sup>2</sup>
@@ -995,25 +1011,25 @@ Die austretende Person hat den Nachweis für das Bestehen eines Barauszahlungsgr
 
 <sup>4</sup> Verlegt die versicherte Person ihren Wohnsitz in einen Mitgliedstaat der Europäischen Union, nach Island oder nach Norwegen und untersteht sie in diesem Staat weiterhin der obligatorischen Versicherung für das Alter und gegen die Risiken Tod und Invalidität, so kann sie die Barauszahlung im Umfang des bis zum Austritt aus PUBLICA erworbenen Altersguthabens nach Artikel 15 BVG nicht verlangen.
 
-<sup>5</sup> … [^91]
+<sup>5</sup> … [^92]
 
 <sup>6</sup> Bei verheirateten versicherten Personen setzt die Barauszahlung der Austrittsleistung die schriftliche Zustimmung des Ehegatten oder der Ehegattin mittels beglaubigter Unterschrift voraus. Statt die Unterschrift beglaubigen zu lassen, kann der Ehegatte oder die Ehegattin bei PUBLICA die Zustimmungserklärung persönlich unter Vorlage eines amtlichen Personalausweises unterschreiben.
 
 <sup>7</sup> Hat die versicherte Person zur Verbesserung ihres Vorsorgeschutzes innerhalb der letzten drei Jahre vor der Barauszahlung einen Einkauf geleistet, bleiben allfällige gesetzliche Auszahlungsbeschränkungen vorbehalten.
 
-###### Art. 84 Anspruch bei ganzer oder teilweiser Beendigung <br>des Arbeitsverhältnisses nach Vollendung des 60. Altersjahres[^92]
+###### Art. 84 Anspruch bei ganzer oder teilweiser Beendigung <br>des Arbeitsverhältnisses nach Vollendung des 60. Altersjahres[^93]
 
 <sup>1</sup>
 
 Wird das Arbeitsverhältnis einer versicherten Person nach Vollendung des 60. und vor Vollendung des 65. Altersjahres aus anderen Gründen als infolge Tod oder Invalidität ganz oder teilweise beendet (Art. 37 Abs. 3 und 38 Abs. 4), so kann sie wählen zwischen:
 
 - a. der Überweisung der Austrittsleistung an die Vorsorgeeinrichtung des neuen Arbeitgebers;
-- a<sup>bis</sup>.[^93] der Überweisung der Austrittsleitung an eine Freizügigkeitseinrichtung, wenn sie als arbeitslos gemeldet ist oder eine selbstständige Erwerbstätigkeit aufnimmt; oder
+- a<sup>bis</sup>.[^94] der Überweisung der Austrittsleitung an eine Freizügigkeitseinrichtung, wenn sie als arbeitslos gemeldet ist oder eine selbstständige Erwerbstätigkeit aufnimmt; oder
 - b. dem Bezug der Altersleistungen.
 
-<sup>2</sup> Versicherte Personen, die das 65. Altersjahr vollendet haben, können die Überweisung der Austrittsleistung nach Absatz 1 Buchstabe a nur verlangen, wenn sie nach dem Reglement der Vorsorgeeinrichtung des neuen Arbeitgebers in die Versicherung aufgenommen werden und ihre Vorsorge nach Artikel 33*b* BVG weiterführen.[^94]
+<sup>2</sup> Versicherte Personen, die das 65. Altersjahr vollendet haben, können die Überweisung der Austrittsleistung nach Absatz 1 Buchstabe a nur verlangen, wenn sie nach dem Reglement der Vorsorgeeinrichtung des neuen Arbeitgebers in die Versicherung aufgenommen werden und ihre Vorsorge nach Artikel 33*b* BVG weiterführen.[^95]
 
-###### Art. 84a[^95] Anspruch bei Verminderung des massgebenden Jahreslohnes <br>nach Vollendung des 60. Altersjahres
+###### Art. 84a[^96] Anspruch bei Verminderung des massgebenden Jahreslohnes <br>nach Vollendung des 60. Altersjahres
 
 Vermindert sich der massgebende Jahreslohn einer versicherten Person nach Vollendung des 60. Altersjahres aus anderen Gründen als infolge Invalidität, so kann sie, ausser zwischen den Möglichkeiten nach Artikel 84, zusätzlich wählen zwischen:
 
@@ -1026,19 +1042,19 @@ Vermindert sich der massgebende Jahreslohn einer versicherten Person nach Vollen
 
 <sup>2</sup>
 
-Der Mindestbetrag nach Artikel 17 FZG setzt sich unter Abzug von Vorbezügen für Wohneigentum, von aus der Pfandverwertung des Vorsorgeguthabens erzielten Erlösen und von Auszahlungen infolge Scheidung zusammen aus der Summe der:[^96]
+Der Mindestbetrag nach Artikel 17 FZG setzt sich unter Abzug von Vorbezügen für Wohneigentum, von aus der Pfandverwertung des Vorsorgeguthabens erzielten Erlösen und von Auszahlungen infolge Scheidung zusammen aus der Summe der:[^97]
 
-- a.[^97] von der versicherten Person eingebrachten Austrittsleistungen und geleisteten Einkäufe, beides samt Zinsen;
-- b.[^98] während der Beitragsdauer von der versicherten Person geleisteten Sparbeiträge (Art. 24 und 25) mit Zins, erhöht um einen Zuschlag von 4 Prozent pro Altersjahr ab dem 20. Altersjahr, höchstens aber von 100 Prozent; vorbehalten ist Absatz 5;
+- a.[^98] von der versicherten Person eingebrachten Austrittsleistungen und geleisteten Einkäufe, beides samt Zinsen;
+- b.[^99] während der Beitragsdauer von der versicherten Person geleisteten Sparbeiträge (Art. 24 und 25) mit Zins, erhöht um einen Zuschlag von 4 Prozent pro Altersjahr ab dem 20. Altersjahr, höchstens aber von 100 Prozent; vorbehalten ist Absatz 5;
 - c. allfälligen vom Arbeitgeber geleisteten Einkäufen nach Artikel 87 samt Zins.
 
-<sup>2bis</sup> …[^99]
+<sup>2bis</sup> …[^100]
 
-<sup>3</sup> Der Zinssatz für die Verzinsung nach Absatz 2 richtet sich nach dem FZG. Während der Dauer einer Unterdeckung kann er auf den Zinssatz, mit welchem die Altersguthaben verzinst werden, herabgesetzt werden.[^100]
+<sup>3</sup> Der Zinssatz für die Verzinsung nach Absatz 2 richtet sich nach dem FZG. Während der Dauer einer Unterdeckung kann er auf den Zinssatz, mit welchem die Altersguthaben verzinst werden, herabgesetzt werden.[^101]
 
-<sup>4</sup> Die allenfalls zur Behebung einer Unterdeckung erhobenen Beiträge (Art. 34) werden nicht angerechnet (Art. 17 Abs. 2 Bst. f FZG).[^101]
+<sup>4</sup> Die allenfalls zur Behebung einer Unterdeckung erhobenen Beiträge (Art. 34) werden nicht angerechnet (Art. 17 Abs. 2 Bst. f FZG).[^102]
 
-<sup>5</sup> Für Sparbeiträge, welche die versicherte Person bei unbezahltem Urlaub nach Artikel 18*a*, bei der Weiterführung der Vorsorge nach Artikel 18*c* oder bei der Weiterführung der Versicherung nach Artikel 18*d* anstelle des Arbeitgebers geleistet hat, wird kein Zuschlag nach Absatz 2 Buchstabe b berechnet.[^102]
+<sup>5</sup> Für Sparbeiträge, welche die versicherte Person bei unbezahltem Urlaub nach Artikel 18*a*, bei der Weiterführung der Vorsorge nach Artikel 18*c* oder bei der Weiterführung der Versicherung nach Artikel 18*d* anstelle des Arbeitgebers geleistet hat, wird kein Zuschlag nach Absatz 2 Buchstabe b berechnet.[^103]
 
 ###### Art. 86 Berichtigung von Austrittsleistungen
 
@@ -1057,11 +1073,11 @@ Die versicherte Person und die neue Vorsorgeeinrichtung beziehungsweise die Frei
 - a. die Höhe des Altersguthabens gemäss Artikel 36;
 - b. die Höhe des Mindestbetrags gemäss Artikel 85 Absatz 2 (Art. 17 FZG);
 - c. die Höhe des Altersguthabens gemäss Artikel 15 BVG;
-- d.[^103] Informationen betreffend Vorbezüge für die Wohneigentumsförderung gemäss den Artikeln 91–97;
+- d.[^104] Informationen betreffend Vorbezüge für die Wohneigentumsförderung gemäss den Artikeln 91–97;
 - e. Informationen betreffend die Verpfändung des Anspruchs auf Vorsorgeleistungen gemäss den Artikeln 91 und 94;
-- f.[^104] gegebenenfalls die Höhe des Altersguthabens bei Vollendung des 50. Altersjahres;
+- f.[^105] gegebenenfalls die Höhe des Altersguthabens bei Vollendung des 50. Altersjahres;
 - g. gegebenenfalls die Höhe des Altersguthabens bei Heirat beziehungsweise am 1. Januar 1995;
-- h.[^105] Informationen betreffend Beträge, die nach Artikel 99 Absatz 1 infolge Scheidung übertragen worden sind.
+- h.[^106] Informationen betreffend Beträge, die nach Artikel 99 Absatz 1 infolge Scheidung übertragen worden sind.
 
 ###### Art. 89 Erhaltung des Vorsorgeschutzes in besonderen Fällen
 
@@ -1079,7 +1095,7 @@ Wechselt die versicherte Person vom Vorsorgewerk ETH-Bereich zu einem anderen Vo
 
 <sup>1</sup> Zur Finanzierung von Wohneigentum zum eigenen Bedarf im Sinne der Artikel 1–4 WEFV kann die versicherte Person Leistungen von PUBLICA vor deren Fälligkeit vorbeziehen oder den Anspruch auf Vorsorgeleistungen oder einen Betrag bis zur Höhe ihrer Austrittsleistung verpfänden.
 
-<sup>1bis</sup> Hat die Weiterführung der Versicherung nach Artikel 18*d* mehr als zwei Jahre gedauert, so besteht kein Anspruch auf Vorbezug oder Verpfändung.[^106]
+<sup>1bis</sup> Hat die Weiterführung der Versicherung nach Artikel 18*d* mehr als zwei Jahre gedauert, so besteht kein Anspruch auf Vorbezug oder Verpfändung.[^107]
 
 <sup>2</sup> Für Vorbezug und Verpfändung zur Finanzierung von Wohneigentum kann PUBLICA Verwaltungsgebühren erheben. Diese werden im Kostenreglement festgehalten und der versicherten Personen auf Verlangen vorgängig mitgeteilt.
 
@@ -1089,7 +1105,7 @@ Wechselt die versicherte Person vom Vorsorgewerk ETH-Bereich zu einem anderen Vo
 
 <sup>2</sup> Der Mindestbetrag für den Vorbezug beträgt 20 000 Franken. Dieser Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an Wohnbaugenossenschaften und von ähnlichen Beteiligungen.
 
-<sup>3</sup> Ein Vorbezug kann bis zur Vollendung des 62. Altersjahres alle fünf Jahre geltend gemacht werden. Hat die versicherte Person vor der Aufnahme bei PUBLICA bei einer anderen Vorsorgeeinrichtung einen Vorbezug getätigt, so sind die seither vergangenen Jahre anzurechnen.[^107]
+<sup>3</sup> Ein Vorbezug kann bis zur Vollendung des 62. Altersjahres alle fünf Jahre geltend gemacht werden. Hat die versicherte Person vor der Aufnahme bei PUBLICA bei einer anderen Vorsorgeeinrichtung einen Vorbezug getätigt, so sind die seither vergangenen Jahre anzurechnen.[^108]
 
 <sup>4</sup> Die versicherte Person darf bis zum 50. Altersjahr einen Betrag bis zur Höhe der Austrittsleistung beziehen.
 
@@ -1116,13 +1132,13 @@ Der vorbezogene Betrag muss zurückbezahlt werden, wenn:
 
 <sup>2</sup>
 
-Der vorbezogene Betrag kann zurückbezahlt werden, bis:[^108]
+Der vorbezogene Betrag kann zurückbezahlt werden, bis:[^109]
 
-- a.[^109] zur Vollendung des 65. Altersjahres;
+- a.[^110] zur Vollendung des 65. Altersjahres;
 - b. zum Eintritt eines anderen Vorsorgefalles; oder
 - c. zur Barauszahlung der Austrittsleistung.
 
-<sup>3</sup> Bezahlt die versicherte Person den Vorbezug zurück, so wird der entsprechende Betrag valutagerecht dem Altersguthaben nach Artikel 36 Absatz 2 Buchstabe e gutgeschrieben. Der Mindestbetrag für die Rückzahlung beträgt 10 000 Franken. Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung in einem einzigen Betrag zu leisten.[^110]
+<sup>3</sup> Bezahlt die versicherte Person den Vorbezug zurück, so wird der entsprechende Betrag valutagerecht dem Altersguthaben nach Artikel 36 Absatz 2 Buchstabe e gutgeschrieben. Der Mindestbetrag für die Rückzahlung beträgt 10 000 Franken. Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung in einem einzigen Betrag zu leisten.[^111]
 
 ###### Art. 94 Verpfändung
 
@@ -1158,25 +1174,25 @@ Will eine versicherte Person von einem Vorbezug oder einer Verpfändung Gebrauch
 
 <sup>4</sup> Ist eine Auszahlung innerhalb von sechs Monaten aus Liquiditätsgründen nicht möglich oder zumutbar, so erstellt PUBLICA eine Prioritätenordnung, die der Aufsichtsbehörde zur Kenntnis zu bringen ist.
 
-###### Art. 97 Vorsorgerechtliche Auswirkungen[^111]
+###### Art. 97 Vorsorgerechtliche Auswirkungen[^112]
 
-<sup>1</sup> Bei der Auszahlung eines Vorbezuges oder Verwertung eines Pfandes werden ein Guthaben aus dem ZP-Konto und, soweit erforderlich, das Altersguthaben um den betreffenden Betrag reduziert und die versicherten Leistungen entsprechend herabgesetzt. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Guthaben aus dem ZP-Konto herabgesetzt.[^112]
+<sup>1</sup> Bei der Auszahlung eines Vorbezuges oder Verwertung eines Pfandes werden ein Guthaben aus dem ZP-Konto und, soweit erforderlich, das Altersguthaben um den betreffenden Betrag reduziert und die versicherten Leistungen entsprechend herabgesetzt. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Guthaben aus dem ZP-Konto herabgesetzt.[^113]
 
 <sup>2</sup> Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod oder Invalidität zu vermeiden, informiert PUBLICA die versicherte Person über die Möglichkeiten einer Risikoversicherung bei einer Privatversicherung.
 
-<sup>3</sup> Bezahlt die versicherte Person den Vorbezug oder die Auszahlung wegen einer Pfandverwertung zurück, so wird der entsprechende Betrag valutagerecht entsprechend der Herabsetzung nach Absatz 1 gutgeschrieben. Das Altersguthaben nach BVG wird im selben Verhältnis wie bei der Herabsetzung nach Absatz 1 erhöht.[^113]
+<sup>3</sup> Bezahlt die versicherte Person den Vorbezug oder die Auszahlung wegen einer Pfandverwertung zurück, so wird der entsprechende Betrag valutagerecht entsprechend der Herabsetzung nach Absatz 1 gutgeschrieben. Das Altersguthaben nach BVG wird im selben Verhältnis wie bei der Herabsetzung nach Absatz 1 erhöht.[^114]
 
 # 11. Kapitel: Scheidung
 
-###### Art. 98[^114] Vorsorgeausgleich
+###### Art. 98[^115] Vorsorgeausgleich
 
 Für den Vorsorgeausgleich bei Scheidung gelten die entsprechenden Bestimmungen des ZGB, der ZPO, des BVG und des FZG samt Ausführungsbestimmungen.
 
-###### Art. 99[^115] Vorsorgerechtliche Auswirkungen
+###### Art. 99[^116] Vorsorgerechtliche Auswirkungen
 
 <sup>1</sup> Ein zugunsten einer versicherten Person infolge Scheidung übertragener Anteil der Austrittsleistung oder als lebenslange Rente beziehungsweise in Kapitalform übertragener Rentenanteil wird im Verhältnis, in dem er der Vorsorge des verpflichteten Ehegatten oder der verpflichteten Ehegattin belastet wurde, dem Altersguthaben nach BVG und dem Altersguthaben nach diesem Reglement gutgeschrieben.
 
-<sup>2</sup> Ein zulasten einer versicherten Person infolge Scheidung übertragener Anteil der Austrittsleistung wird von einem Guthaben aus dem ZP-Konto und, soweit erforderlich, vom Altersguthaben abgezogen. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Guthaben aus dem ZP-Konto herabgesetzt. Die versicherte Person kann sich im Rahmen der übertragenen Austrittsleistung wieder einkaufen; bei einem Wiedereinkauf wird das Altersguthaben nach BVG im selben Verhältnis wie bei der Herabsetzung erhöht. Artikel 32 Absatz 4 ist anwendbar.[^116]
+<sup>2</sup> Ein zulasten einer versicherten Person infolge Scheidung übertragener Anteil der Austrittsleistung wird von einem Guthaben aus dem ZP-Konto und, soweit erforderlich, vom Altersguthaben abgezogen. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Guthaben aus dem ZP-Konto herabgesetzt. Die versicherte Person kann sich im Rahmen der übertragenen Austrittsleistung wieder einkaufen; bei einem Wiedereinkauf wird das Altersguthaben nach BVG im selben Verhältnis wie bei der Herabsetzung erhöht. Artikel 32 Absatz 4 ist anwendbar.[^117]
 
 <sup>3</sup> Wird infolge Scheidung ein Anteil der Austrittsleistung einer invaliden versicherten Person zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen, so führt dies zu einer Reduktion der Austrittsleistung. Diese berechnet sich nach Artikel 54 Absatz 3. Die Kürzung der Invalidenrente der verpflichteten Person berechnet sich nach Artikel 19 Absätze 2 und 3 BVV 2. Dieser Absatz gilt sinngemäss für berufsinvalide Personen.
 
@@ -1200,15 +1216,15 @@ Für den Vorsorgeausgleich bei Scheidung gelten die entsprechenden Bestimmungen 
 
 ## 1. Abschnitt: Übergangsbestimmungen
 
-###### Art. 101[^117]
+###### Art. 101[^118]
 
 ###### Art. 102 Versicherungsleistungen nach bisherigem Recht
 
-<sup>1</sup> Alle unter bisherigem Recht entstandenen Renten, festen Zuschläge, Überbrückungsrenten und IV-Ersatzrenten werden betragsmässig überführt.[^118]
+<sup>1</sup> Alle unter bisherigem Recht entstandenen Renten, festen Zuschläge, Überbrückungsrenten und IV-Ersatzrenten werden betragsmässig überführt.[^119]
 
 <sup>2</sup> Die Kürzung der Altersrenten infolge Bezugs einer nach bisherigem Recht ausgerichteten Überbrückungsrente richtet sich nach bisherigem Recht (Anhang 7).
 
-<sup>3</sup> Die infolge administrativer Entlassung im Sinne von Artikel 32 der EVK-Statuten und Artikel 43 der PKB-Statuten zugesprochenen Renten werden bei Erreichen des ordentlichen AHV-Alters in Altersrenten gleicher Höhe umgewandelt.[^119]
+<sup>3</sup> Die infolge administrativer Entlassung im Sinne von Artikel 32 der EVK-Statuten und Artikel 43 der PKB-Statuten zugesprochenen Renten werden bei Erreichen des ordentlichen AHV-Alters in Altersrenten gleicher Höhe umgewandelt.[^120]
 
 <sup>4</sup>
 
@@ -1222,7 +1238,7 @@ Für unter bisherigem Recht entstandene Renten, die nach Absatz 1 überführt wo
   die Überentschädigungsberechnung (Art. 77):
   - 1. beim Tod der rentenbeziehenden Person,
   - 2. wenn die rentenbeziehende Person das ordentliche AHV-Alter erreicht, oder
-  - <sup>3.</sup> bei der Neuberechnung des Leistungsanspruchs durch die MV, UV oder eine andere Sozialversicherung.[^120]
+  - <sup>3.</sup> bei der Neuberechnung des Leistungsanspruchs durch die MV, UV oder eine andere Sozialversicherung.[^121]
 
 ###### Art. 103 Fester Zuschlag, Überbrückungsrente und IV-Ersatzrente <br>nach bisherigem Recht
 
@@ -1234,9 +1250,9 @@ Der Anspruch auf den festen Zuschlag und die Überbrückungsrente nach bisherige
 - b. wenn der Ehegatte oder die Ehegattin der rentenbeziehenden Person stirbt, spätestens aber, wenn er oder sie das ordentliche AHV-Alter erreicht, oder bei Scheidung der Ehe, sofern die rentenbeziehende Person einen Zuschlag gemäss Artikel 29 Absatz 1 Buchstabe b Ziffer 3 der EVK-Statuten oder gemäss Artikel 40 Absatz 1 Buchstabe b Ziffer 3 der PKB-Statuten bezieht; oder
 - c. wenn mit Wirkung nach dem Inkrafttreten dieses Reglements erstmals eine IV-Rente zugesprochen oder der Anspruch auf eine IV-Rente geändert oder der Berufsinvaliditätsgrad nach Feststellung des ärztlichen Dienstes erhöht oder herabgesetzt wird.
 
-<sup>2</sup> Erlischt gemäss Absatz 1 Buchstabe c der Anspruch auf den festen Zuschlag, so hat die Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente bezieht, entsprechend dem noch bestehenden Berufsinvaliditätsgrad Anspruch auf eine IV‑Ersatzrente nach diesem Reglement. Dasselbe gilt, wenn die Person keinen Anspruch auf einen festen Zuschlag hatte und der Anspruch auf eine IV-Rente erstmals und mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt wird.[^121]
+<sup>2</sup> Erlischt gemäss Absatz 1 Buchstabe c der Anspruch auf den festen Zuschlag, so hat die Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente bezieht, entsprechend dem noch bestehenden Berufsinvaliditätsgrad Anspruch auf eine IV‑Ersatzrente nach diesem Reglement. Dasselbe gilt, wenn die Person keinen Anspruch auf einen festen Zuschlag hatte und der Anspruch auf eine IV-Rente erstmals und mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt wird.[^122]
 
-<sup>3</sup> Wird der Berufsinvaliditätsgrad infolge eines Entscheides der IV oder des ärztlichen Dienstes[^122] mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird die Höhe der unter bisherigem Recht entstandenen IV-Ersatzrente entsprechend der Herabsetzung des Berufsinvaliditätsgrades gekürzt.[^123]
+<sup>3</sup> Wird der Berufsinvaliditätsgrad infolge eines Entscheides der IV oder des ärztlichen Dienstes[^123] mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird die Höhe der unter bisherigem Recht entstandenen IV-Ersatzrente entsprechend der Herabsetzung des Berufsinvaliditätsgrades gekürzt.[^124]
 
 <sup>4</sup> Der Anspruch auf die IV-Ersatzrente nach bisherigem Recht erlischt beim Tod, spätestens aber bei Erreichen des ordentlichen AHV-Alters der rentenbeziehenden Person.
 
@@ -1246,23 +1262,23 @@ Der Anspruch auf den festen Zuschlag und die Überbrückungsrente nach bisherige
 
 <sup>2</sup> PUBLICA-Invalidenrenten mit Anspruchsbeginn vor dem Inkrafttreten dieses Reglements werden betragsmässig in Invalidenrenten überführt.
 
-<sup>3</sup> Für die Invaliden- oder Berufsinvalidenrenten gemäss den Absätzen 1 und 2 findet dieses Reglement Anwendung in Bezug auf die Voraussetzungen (Art. 62 und 51) und den Umfang (Art. 62 und 56) des Rentenanspruchs. Ebenfalls Anwendung findet es in Bezug auf den Beginn (Art. 62 und 52) und die Berechnung (Art. 63 und 57) des aus einer Erhöhung des Invaliditäts- oder Berufsinvaliditätsgrades resultierenden Leistungsanspruchs, sofern diese Erhöhung nach dem Inkrafttreten dieses Reglements Wirkung entfaltet.[^124]
+<sup>3</sup> Für die Invaliden- oder Berufsinvalidenrenten gemäss den Absätzen 1 und 2 findet dieses Reglement Anwendung in Bezug auf die Voraussetzungen (Art. 62 und 51) und den Umfang (Art. 62 und 56) des Rentenanspruchs. Ebenfalls Anwendung findet es in Bezug auf den Beginn (Art. 62 und 52) und die Berechnung (Art. 63 und 57) des aus einer Erhöhung des Invaliditäts- oder Berufsinvaliditätsgrades resultierenden Leistungsanspruchs, sofern diese Erhöhung nach dem Inkrafttreten dieses Reglements Wirkung entfaltet.[^125]
 
-<sup>4</sup> Für die Invaliden- oder Berufsinvalidenrenten gemäss den Absätzen 1 und 2 findet dieses Reglement Anwendung in Bezug auf das Ende des Rentenanspruchs (Art. 62 Abs. 6 und 52*a*).[^125]
+<sup>4</sup> Für die Invaliden- oder Berufsinvalidenrenten gemäss den Absätzen 1 und 2 findet dieses Reglement Anwendung in Bezug auf das Ende des Rentenanspruchs (Art. 62 Abs. 6 und 52*a*).[^126]
 
-<sup>5</sup> Wird der Anspruch auf eine Invaliden- oder Berufsinvalidenrente gemäss den Absätzen 1 und 2 infolge eines Entscheides der IV oder des ärztlichen Dienstes mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird der Betrag der Rente entsprechend der Herabsetzung des Anspruchs gekürzt. Wenn die IV mit Wirkung nach dem Inkrafttreten dieses Reglements erstmals eine Rente zuspricht oder erstmals den Rentenanspruch ändert, so bleibt der Betrag der Invalidenrente, auf die der Anspruch vor dem 1. Juni 2003 entstanden ist, unverändert.[^126]
+<sup>5</sup> Wird der Anspruch auf eine Invaliden- oder Berufsinvalidenrente gemäss den Absätzen 1 und 2 infolge eines Entscheides der IV oder des ärztlichen Dienstes mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird der Betrag der Rente entsprechend der Herabsetzung des Anspruchs gekürzt. Wenn die IV mit Wirkung nach dem Inkrafttreten dieses Reglements erstmals eine Rente zuspricht oder erstmals den Rentenanspruch ändert, so bleibt der Betrag der Invalidenrente, auf die der Anspruch vor dem 1. Juni 2003 entstanden ist, unverändert.[^127]
 
-###### Art. 105[^127] Wiedereingliederung von Bezügerinnen und Bezügern <br>einer überführten Invalidenrente
+###### Art. 105[^128] Wiedereingliederung von Bezügerinnen und Bezügern <br>einer überführten Invalidenrente
 
 Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder eine vor dem 1. Juli 2008 entstandene PUBLICA-Berufsinvalidenrente oder PUBLICA-Invalidenrente (Art. 104 Abs. 1 oder 2) bezieht, mit Wirkung nach dem Inkrafttreten dieses Reglements wiedereingegliedert, so wird auf den Vortag des Inkrafttretens dieses Reglements eine Austrittsleistung nach Artikel 46 PKBV 1 beziehungsweise Artikel 27 Absatz 3 PKBV 2 berechnet. Dieser Betrag wird in dem ab Inkrafttreten dieses Reglements nach Artikel 54 Absatz 2 weiter geäufneten Altersguthaben für die Berechnung der Austrittsleistung berücksichtigt (Art. 54 Abs. 3).
 
-###### Art. 106[^128]
+###### Art. 106[^129]
 
 ###### Art. 107 Garantie nach Artikel 25 PUBLICA-Gesetzes
 
 <sup>1</sup> Die Garantie setzt voraus, dass bis zum Beginn des Rentenanspruchs die reglementarischen Sparbeiträge des Arbeitgebers und der angestellten Person lückenlos und entsprechend dem Beschäftigungsgrad am Vortag des Inkrafttretens dieses Reglements bezahlt wurden.
 
-<sup>2</sup> …[^129]
+<sup>2</sup> …[^130]
 
 <sup>3</sup> Nach dem Inkrafttreten dieses Reglements geleistete Einkäufe, Rückzahlungen von Vorbezügen für die Wohneigentumsförderung oder Einlagen infolge Scheidung beeinflussen den Garantieanspruch nicht.
 
@@ -1270,19 +1286,19 @@ Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder 
 
 <sup>5</sup> Wird das Altersguthaben der versicherten Person aus Gründen nach Absatz 4 reduziert und erfolgt vor dem Rücktritt eine vollständige Rückerstattung oder ein vollständiger Wiedereinkauf, so lebt der ursprüngliche Garantieanspruch wieder auf. Ansonsten erfolgt eine versicherungstechnische Kürzung des ursprünglichen Garantieanspruchs im Umfang der nicht erfolgten Rückerstattung oder des nicht erfolgten Wiedereinkaufs.
 
-###### Art. 107a[^130] Übergangsbestimmung zu den Änderungen vom 31. März und <br>10. Mai 2011
+###### Art. 107a[^131] Übergangsbestimmung zu den Änderungen vom 31. März und <br>10. Mai 2011
 
 <sup>1</sup> Die bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2008 und dem Inkrafttreten der Änderungen vom 31. März und 10. Mai entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 102 Absatz 2.
 
 <sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderungen vom 31. März und 10. Mai 2011 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 102 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2008 und dem Inkrafttreten dieser Änderungen entstandene Altersrente bezieht, vor Erreichen des AHV-Alters stirbt.
 
-###### Art. 107b[^131] Übergangsbestimmung zur Änderung vom 25. November 2013
+###### Art. 107b[^132] Übergangsbestimmung zur Änderung vom 25. November 2013
 
 <sup>1</sup> Die bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2012 und dem Inkrafttreten der Änderung vom 25. November 2013 entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 102 Absatz 2.
 
 <sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderung vom 25. November 2013 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 102 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2012 und dem Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des AHV-Alters stirbt.
 
-###### Art. 107c[^132] Übergangsbestimmungen zur Änderung vom 1. Dezember 2016
+###### Art. 107c[^133] Übergangsbestimmungen zur Änderung vom 1. Dezember 2016
 
 <sup>1</sup> Geschiedene Ehegatten oder Ehegattinnen, denen vor Inkrafttreten der Änderung vom 1. Dezember 2016 infolge Scheidung eine Rente oder eine Kapitalabfindung für eine lebenslängliche Rente zugesprochen wurde, haben Anspruch auf Hinterlassenenleistungen nach bisherigem Recht.
 
@@ -1290,15 +1306,15 @@ Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder 
 
 <sup>3</sup> Nach Inkrafttreten dieser Änderung infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragene Anteile der Austrittsleistung führen zu einer versicherungstechnischen Kürzung des Garantieanspruchs nach Artikel 107.
 
-<sup>4</sup> Für die vor dem 1. Juli 2008 entstandenen Renten, die nach Artikel 102 Absatz 1 betragsmässig überführt worden sind, gilt in Bezug auf die Reduktion der Austrittsleistung und der Leistungen infolge Scheidung Artikel 99 Absätze 3–5. Die Kürzung dieser Renten wird mit den im Zeitpunkt der Rechtskraft des Scheidungsurteils geltenden technischen Grundlagen berechnet.[^133]
+<sup>4</sup> Für die vor dem 1. Juli 2008 entstandenen Renten, die nach Artikel 102 Absatz 1 betragsmässig überführt worden sind, gilt in Bezug auf die Reduktion der Austrittsleistung und der Leistungen infolge Scheidung Artikel 99 Absätze 3–5. Die Kürzung dieser Renten wird mit den im Zeitpunkt der Rechtskraft des Scheidungsurteils geltenden technischen Grundlagen berechnet.[^134]
 
-###### Art. 107d[^134] Übergangsbestimmung zur Änderung vom 30. November 2017: Anpassung der technischen Parameter per 1. Januar 2019 – nominelle Besitzstandsgarantie für die Altersrente
+###### Art. 107d[^135] Übergangsbestimmung zur Änderung vom 30. November 2017: Anpassung der technischen Parameter per 1. Januar 2019 – nominelle Besitzstandsgarantie für die Altersrente
 
 <sup>1</sup> Versicherte Personen, die am 31. Dezember 2018 mindestens 60 Jahre alt sind, haben bei Altersrücktritt Anspruch auf eine Altersrente, die mindestens der Altersrente entspricht, auf die bei Rücktritt per 31. Dezember 2018 ohne Anpassung der technischen Parameter Anspruch bestanden hätte.
 
 <sup>2</sup> Wird das Altersguthaben oder ein Guthaben aus dem ZP-Konto ab dem 1. Januar 2019 vermindert, insbesondere bei Bezug der Altersleistungen als einmalige Kapitalabfindung, bei Teilaltersrücktritt, bei Bezug von Teilinvaliden- oder Teilberufsinvalidenleistungen, bei Vorbezügen, Auszahlungen wegen einer Pfandverwertung oder infolge Scheidung bzw. gerichtlicher Auflösung der eingetragenen Partnerschaft, so entfällt die Garantie gemäss Absatz 1. Die Garantie entfällt auch bei Austritt aus dem Vorsorgewerk ab dem 1. Januar 2019.
 
-###### Art. 107e[^135] Übergangsbestimmung zur Änderung vom 30. November 2017: Anpassung der technischen Parameter per 1. Januar 2019 – Aufwertung der Alters-, Invaliden- oder Hinterlassenenrente
+###### Art. 107e[^136] Übergangsbestimmung zur Änderung vom 30. November 2017: Anpassung der technischen Parameter per 1. Januar 2019 – Aufwertung der Alters-, Invaliden- oder Hinterlassenenrente
 
 <sup>1</sup> Zur Abfederung der Auswirkungen der per 1. Januar 2019 in Kraft tretenden neuen technischen Grundlagen werden die Altersguthaben und Guthaben aus dem ZP-Konto von zwischen dem 1. Januar 2018 und dem 31. Dezember 2018 ununterbrochen im Vorsorgewerk ETH-Bereich versicherten und am 31. Dezember 2018 mindestens 60 Jahre alten Personen nach den Absätzen 2–5 aufgewertet.
 
@@ -1334,17 +1350,17 @@ Für die Aufwertung massgebend sind:
 
 <sup>7</sup> Stirbt eine versicherte Person nach dem 31. Dezember 2018, so erfolgt die Aufwertung nach den Absätzen 1 und 3–5 auf dem am 31. Dezember 2018 vorhandenen Altersguthaben für die Berechnung der Hinterlassenenrente. Wird die Ehegatten- oder die Lebenspartnerrente ganz oder teilweise als einmalige Kapitalabfindung bezogen, so wird die Aufwertung anteilsmässig gekürzt.
 
-###### Art. 107f[^136] Übergangsbestimmung zur Änderung vom 30. November 2017
+###### Art. 107f[^137] Übergangsbestimmung zur Änderung vom 30. November 2017
 
 <sup>1</sup> Die bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Januar 2015 und dem Inkrafttreten der Änderung vom 30. November 2017 entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 102 Absatz 2.
 
 <sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderung vom 30. November 2017 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 102 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Januar 2015 und dem Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des AHV-Alters stirbt.
 
-###### Art. 107g[^137] Übergangsbestimmung zur Änderung vom 16. Oktober 2019
+###### Art. 107g[^138] Übergangsbestimmung zur Änderung vom 16. Oktober 2019
 
 Bestehende Gesundheitsvorbehalte werden mit dem Inkrafttreten der Änderung vom 16. Oktober 2019 hinfällig.
 
-###### Art. 107h[^138] Übergangsbestimmung zur Änderung vom 20. November 2020
+###### Art. 107h[^139] Übergangsbestimmung zur Änderung vom 20. November 2020
 
 Versicherte, die vor dem 1. Dezember 2020 das 62. Altersjahr vollendet und vor dem 1. Januar 2021 Vorbezüge für die Wohneigentumsförderung noch nicht zurückbezahlt haben:
 
@@ -1365,7 +1381,7 @@ Anhang 1
 
 # Zinsen
 
-|  |  | Stand 2017<sup>[^139]</sup> |
+|  |  | Stand 2017<sup>[^140]</sup> |
 |---|---|---|
 | Art. 24 und 36 | Verzinsung von Altersgutschriften und Altersguthaben | 1,00 % |
 | Art. 25 | Verzinsung von freiwilligen Sparbeiträgen (ZP‑Konto) | 1,00 % |
@@ -1391,7 +1407,7 @@ Anhang 2
 
 - a. Standardplan für angestellte Personen bis und mit Funktionsstufe 9 und für die pauschal entschädigten Personen:
 
-| Altersstaffelung (Beitragsklasse) | **Sparbeitrag (Art. 24) der angestellten Pe****r****son (%)** | **Risikoprämie (Art. 26) der angestellten Pe****r****son (%)** | **Total** | **Sparbeitrag (Art. 24) des Arbeitg****e****bers (%)** | **zuzüglich Risik****o****prämie des A****r****beit****gebers (%)** |
+| Altersstaffelung (Beitragsklasse) | **Sparbeitrag (Art. 24) der angestellten Person (%)** | **Risikoprämie (Art. 26) der angestellten Person (%)** | **Total** | **Sparbeitrag (Art. 24) des Arbeitgebers (%)** | **zuzüglich Risikoprämie des Arbeit****gebers (%)** |
 |---|---|---|---|---|---|
 | 22–34 | 4,80 | 0,55 | 5,35 | 8,45 | **(mind. 0,55 %)** |
 | 35–44 | 6,05 | 0,55 | 6,60 | 10,70 |  |
@@ -1400,7 +1416,7 @@ Anhang 2
 
 - b. Kaderplan 1 für angestellte Personen ab Funktionsstufe 10 bis und mit Funktionsstufe 12:
 
-| Altersstaffelung (Beitragsklasse) | **Sparbeitrag der angestellten Pe****r****son (%)** | **Risikoprämie (Art. 26) der angestel****l****ten Person (%)** | **Total** | **Sparbeitrag (Art. 24) des Arbeitg****e****bers (%)** | **zuzüglich Risik****o****prämie des A****r****beit****gebers (%)** |
+| Altersstaffelung (Beitragsklasse) | **Sparbeitrag der angestellten Person (%)** | **Risikoprämie (Art. 26) der angestellten Person (%)** | **Total** | **Sparbeitrag (Art. 24) des Arbeitgebers (%)** | **zuzüglich Risikoprämie des Arbeit****gebers (%)** |
 |---|---|---|---|---|---|
 | 22–34 | 4,80 | 0,55 | 5,35 | 8,45 | **(mind. 0,55 %)** |
 | 35–44 | 6,05 | 0,55 | 6,60 | 10,70 |  |
@@ -1409,7 +1425,7 @@ Anhang 2
 
 - c. Kaderplan 2 für angestellte Personen ab Funktionsstufe 13:
 
-| Altersstaffelung (Beitragsklasse) | **Sparbe****i****trag der angestellten Pe****r****son (%)** | **Risikoprämie (Art. 26) der angestellten Pe****r****son (%)** | **Total** | **Sparbeitrag (Art. 24) des Arbeitg****e****bers (%)** | **zuzüglich Risik****o****prämie des A****r****beit****gebers (%)** |
+| Altersstaffelung (Beitragsklasse) | **Sparbeitrag der angestellten Person (%)** | **Risikoprämie (Art. 26) der angestellten Person (%)** | **Total** | **Sparbeitrag (Art. 24) des Arbeitgebers (%)** | **zuzüglich Risikoprämie des Arbeit****gebers (%)** |
 |---|---|---|---|---|---|
 | 22–34 | 5,80 | 0,55 | 6,35 | 10,30 | **(mind. 0,55 %)** |
 | 35–44 | 7,05 | 0,55 | 7,60 | 12,50 |  |
@@ -1571,7 +1587,7 @@ Betrag gemäss Tabelle 1a oder b × Anteil des Arbeitnehmers × (ÜR pro Monat/1
 
 Tabelle 2:
 
-**Auskauf der Kürzung der****monatlichen****Altersrente bei sofort beginnender <br>lebenslänglicher Kürzung (Art. 60 Abs. 4 Bst. c)**
+**Auskauf der Kürzung der****monatlichen****Altersrente bei sofort beginnender****<br>lebenslänglicher Kürzung (Art. 60 Abs. 4 Bst. c)**
 
 | Barwerte für den Auskauf der Rentenkürzung |  |  |
 |---|---|---|
@@ -1604,7 +1620,7 @@ Anhang 6
 
 # Überbrückungsrente
 
-**Kürzung der monatlichen Altersrente beim Bezug der Überbrückungsrente (ÜR) und Auskauf der Rentenkürzung – lebenslängliche Kürzung nach Erre****i****chen des AHV-Alters**
+**Kürzung der monatlichen Altersrente beim Bezug der Überbrückungsrente (ÜR) und Auskauf der Rentenkürzung – lebenslängliche Kürzung nach Erreichen des AHV-Alters**
 
 I. **Lebenslängliche** Kürzung nach Erreichen des AHV-Alters
 
@@ -1766,7 +1782,7 @@ Betrag gemäss Tabelle a oder b × Anteil des Arbeitnehmers × (ÜR pro Monat/10
 - a. AHV-Alter 65: 368.20 × 0.5 × 2.21 = **Fr. 406.85**
 - b. AHV-Alter 64: 280.30 × 0.5 × 2.21 = **Fr. 309.75**
 
-**III. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2012 und dem 31. Dezember 2014 entstandenen monatl****i****chen Altersrente wegen bezogener Überbrückungsrente (Art. 107b Abs. 1**
+**III. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2012 und dem 31. Dezember 2014 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 107b Abs. 1**
 
 Tabelle:
 
@@ -1829,7 +1845,7 @@ Betrag gemäss Tabelle a oder b × Anteil des Arbeitnehmers × (ÜR pro Monat/10
 - a. AHV-Alter 65: 338.25 × 0.5 × 2.32 = **Fr. 392.35**
 - b. AHV-Alter 64: 271.95 × 0.5 × 2.32 = **Fr. 315.45**
 
-**IV. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Januar 2015 und dem 31. Dezember 2018 entstandenen monatlichen Altersrente wegen bezog****e****ner Überbrückungsrente (Art.****107*****f*****Abs. 1****)**
+**IV. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Januar 2015 und dem 31. Dezember 2018 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art.****107*****f*****Abs. 1****)**
 
 a) AHV-Alter 65
 
@@ -2040,57 +2056,58 @@ ZP-Konto Zusatzplankonto (Art. 25)
 [^83]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 993).
 [^84]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 993).
 [^85]: Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 30. März 2022, vom BR genehmigt am 29. Juni 2022 und mit Wirkung seit 1. Juli 2022 (AS 2022 393).
-[^86]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. März 2022, vom BR genehmigt am 29. Juni 2022 und in Kraft seit 1. Juli 2022 (AS 2022 393).
-[^87]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 993).
-[^88]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
-[^89]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
-[^90]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
-[^91]: Aufgehoben durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022, mit Wirkung seit 1. Jan. 2021 (AS 2022 74).
-[^92]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^93]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^94]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^95]: Eingefügt durch die Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, vom ETH-Rat genehmigt am 26. Sept. 2013, vom BR am 8. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3407).
-[^96]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. Sept. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4751).
-[^97]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^98]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. Sept. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4751).
-[^99]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011 (AS 2012 2091). Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 2465).
-[^100]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^86]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 19. Aug. 2022, vom BR genehmigt am 23. Nov. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 749).
+[^87]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. März 2022, vom BR genehmigt am 29. Juni 2022 und in Kraft seit 1. Juli 2022 (AS 2022 393).
+[^88]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 993).
+[^89]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
+[^90]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
+[^91]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
+[^92]: Aufgehoben durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022, mit Wirkung seit 1. Jan. 2021 (AS 2022 74).
+[^93]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^94]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^95]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^96]: Eingefügt durch die Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, vom ETH-Rat genehmigt am 26. Sept. 2013, vom BR am 8. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3407).
+[^97]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. Sept. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4751).
+[^98]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^99]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. Sept. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4751).
+[^100]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011 (AS 2012 2091). Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 2465).
 [^101]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^102]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011 (AS 2012 2091). Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
-[^103]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
+[^102]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^103]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011 (AS 2012 2091). Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
 [^104]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
 [^105]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
-[^106]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
-[^107]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^108]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
+[^106]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
+[^107]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
+[^108]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
 [^109]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
-[^110]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
-[^111]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
-[^112]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
-[^113]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
-[^114]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
+[^110]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
+[^111]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
+[^112]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
+[^113]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
+[^114]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
 [^115]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
-[^116]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
-[^117]: Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, mit Wirkung seit 1. Jan. 2017 (AS 2017 3291).
-[^118]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^116]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
+[^117]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
+[^118]: Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, mit Wirkung seit 1. Jan. 2017 (AS 2017 3291).
 [^119]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
 [^120]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
 [^121]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^122]: Ausdruck gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^123]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^122]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^123]: Ausdruck gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^124]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^125]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 993).
-[^126]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^125]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^126]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 993).
 [^127]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^128]: Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 24. Sept. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4751).
+[^128]: Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
 [^129]: Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 24. Sept. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4751).
-[^130]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
-[^131]: Eingefügt durch die Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, vom ETH-Rat genehmigt am 26. Sept. 2013, vom BR am 8. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3407).
-[^132]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
-[^133]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
-[^134]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2465).
+[^130]: Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 24. Sept. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4751).
+[^131]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2091).
+[^132]: Eingefügt durch die Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, vom ETH-Rat genehmigt am 26. Sept. 2013, vom BR am 8. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3407).
+[^133]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3291).
+[^134]: Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2465).
 [^135]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2465).
 [^136]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2465).
-[^137]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 21. März und 16. Okt. 2019, vom BR genehmigt am 6. Dez. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4735).
-[^138]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
-[^139]: Die aktuellen Zinssätze sind auf der Homepage von PUBLICA abrufbar.
+[^137]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2465).
+[^138]: Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 21. März und 16. Okt. 2019, vom BR genehmigt am 6. Dez. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4735).
+[^139]: Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 26. März/20. Nov. 2020, vom BR genehmigt am 26. Jan. 2022 und in Kraft seit 1. Jan. 2021 (AS 2022 74).
+[^140]: Die aktuellen Zinssätze sind auf der Homepage von PUBLICA abrufbar.
