@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.420"
 title: "Ausführungsbestimmungen über die Steuerveranlagung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221002/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 641.420
 Ausführungsbestimmungen
 über die Steuerveranlagung *
-vom 20. November 2012 (Stand 1. Januar 2022)
+vom 20. November 2012 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober 19941) und Artikel 37 der Vollziehungsverordnung zum Steuergesetz
 (VV zum StG) vom 18. November 19942),
 beschliesst:
-1. Steuerperiode 2021 *
-1.1. Steuererklärung 2021 *
+1. Steuerperiode 2022 *
+1.1. Steuererklärung 2022 *
 Art. 1
 
 Formulare
@@ -36,8 +36,8 @@ Art. 2
 Zustellung
 
 Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Februar 2022 eine Mitteilung zuzustellen, dass die
-Steuererklärung 2021 einzureichen ist. Wer die Mitteilung bis Ende Februar 2022 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. *
+Personen bis Ende Februar 2023 eine Mitteilung zuzustellen, dass die
+Steuererklärung 2022 einzureichen ist. Wer die Mitteilung bis Ende Februar 2023 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. *
 1
 
 Steuerpflichtige können bei der Steuerverwaltung eine Steuererklärung
@@ -58,7 +58,7 @@ Art. 3
 Einreichung
 
 Die steuerpflichtigen natürlichen Personen haben die Steuererklärung
-2021 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der
+2022 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der
 kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung
 nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung einzureichen. *
 1
@@ -71,22 +71,22 @@ Art. 4
 
 Wegleitung und Auskünfte
 
-Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2021. *
+Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2022. *
 1
 
 2
 
 Auskünfte erteilt die kantonale Steuerverwaltung.
 
-2. Steuerperiode 2022 *
+2. Steuerperiode 2023 *
 2.1. Hauptveranlagung
 Art. 5
 
 Steuerperiode
 
-Im Jahr 2022 erfolgt für die steuerpflichtigen natürlichen und juristischen
+Im Jahr 2023 erfolgt für die steuerpflichtigen natürlichen und juristischen
 Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer
-2022 und für die direkte Bundessteuer 2022. *
+2023 und für die direkte Bundessteuer 2023. *
 1
 
 2.2. Berechnungsgrundlagen
@@ -95,7 +95,7 @@ Art. 6
 Einkommen
 a. Allgemeines
 
-Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2022 massgebend. Zum steuerbaren
+Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2023 massgebend. Zum steuerbaren
 Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. *
 1
 
@@ -125,7 +125,7 @@ Art. 8
 
 Vermögen
 
-Für das Vermögen ist der Stand am 31. Dezember 2022 massgebend. *
+Für das Vermögen ist der Stand am 31. Dezember 2023 massgebend. *
 
 2.3. Fälligkeit, Verzugszins sowie Ausgleichszins
 Art. 9
@@ -146,7 +146,7 @@ Verzugszins
 
 Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
 Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist
-im Kalenderjahr 2022 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
+im Kalenderjahr 2023 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
 1
 
 3
@@ -168,8 +168,8 @@ Art. 12
 
 Natürliche Personen
 
-Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2021 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und
-Gemeindesteuern 2022 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. *
+Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2022 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und
+Gemeindesteuern 2023 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. *
 1
 
 Art. 13
@@ -185,7 +185,7 @@ Art. 14
 Geltungsdauer *
 
 Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für
-die Perioden 2021 und 2022. *
+die Perioden 2022 und 2023. *
 1
 
 4
@@ -212,14 +212,17 @@ geändert durch:
 2020, 48),
 - Nachtrag vom 19. Oktober 2021, in Kraft seit 1. Januar 2022 (OGS
 2021, 34)
+- Nachtrag vom 22. November 2022, in Kraft seit 1. Januar 2023 (OGS
+2022, 27)
 
 5
 
 641.420
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -264,6 +267,46 @@ Fundstelle
 03.11.2015
 03.11.2015
 03.11.2015
+03.11.2015
+
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Erlass
 Erlasstitel
@@ -302,6 +345,7 @@ Art. 2 Abs. 1
 Art. 3 Abs. 1
 Art. 4 Abs. 1
 Titel 2.
+Art. 5 Abs. 1
 
 Erstfassung
 geändert
@@ -319,6 +363,7 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -371,6 +416,7 @@ OGS 2014, 48
 OGS 2014, 48
 OGS 2014, 48
 OGS 2014, 48
+OGS 2015, 58
 OGS 2015, 58
 OGS 2015, 58
 OGS 2015, 58
@@ -381,47 +427,10 @@ OGS 2015, 58
 
 6
 
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
 641.420
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -436,7 +445,6 @@ Fundstelle
 03.11.2015
 03.11.2015
 03.11.2015
-03.11.2015
 22.11.2016
 22.11.2016
 22.11.2016
@@ -469,8 +477,51 @@ Fundstelle
 05.12.2017
 05.12.2017
 05.12.2017
+20.11.2018
+20.11.2018
 
-Art. 5 Abs. 1
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2019
+01.01.2019
+
 Art. 6 Abs. 1
 Art. 8 Abs. 1
 Art. 10 Abs. 1
@@ -510,8 +561,9 @@ Art. 8 Abs. 1
 Art. 10 Abs. 1
 Art. 12 Abs. 1
 Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
 
-geändert
 geändert
 geändert
 geändert
@@ -551,6 +603,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 OGS 2015, 58
 OGS 2015, 58
@@ -559,7 +613,6 @@ OGS 2015, 58
 OGS 2015, 58
 OGS 2015, 58
 OGS 2015, 58
-OGS 2015, 58
 OGS 2016, 72
 OGS 2016, 72
 OGS 2016, 72
@@ -592,53 +645,14 @@ OGS 2017, 59
 OGS 2017, 59
 OGS 2017, 59
 OGS 2017, 59
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
+OGS 2018, 41
+OGS 2018, 41
 7
 
 641.420
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -656,8 +670,6 @@ Fundstelle
 20.11.2018
 20.11.2018
 20.11.2018
-20.11.2018
-20.11.2018
 29.10.2019
 29.10.2019
 29.10.2019
@@ -686,49 +698,44 @@ Fundstelle
 03.11.2020
 03.11.2020
 
-Titel 1.
-Titel 1.1.
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Titel 2.
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 8 Abs. 1
-Art. 10 Abs. 1
-Art. 12 Abs. 1
-Art. 14 Abs. 1
-Titel 1.
-Titel 1.1.
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Titel 2.
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1, a.
-Art. 7 Abs. 1, b.
-Art. 7 Abs. 1, c.
-Art. 8 Abs. 1
-Art. 10 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 12 Abs. 1
-Art. 14 Abs. 1
-Titel 1.
-Titel 1.1.
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Titel 2.
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 7 Abs. 1,
-c., 1.
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -777,8 +784,6 @@ OGS 2018, 41
 OGS 2018, 41
 OGS 2018, 41
 OGS 2018, 41
-OGS 2018, 41
-OGS 2018, 41
 OGS 2019, 51
 OGS 2019, 51
 OGS 2019, 51
@@ -806,58 +811,6 @@ OGS 2020, 48
 OGS 2020, 48
 OGS 2020, 48
 OGS 2020, 48
-
-8
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-641.420
-Beschlussda- Inkrafttreten
-tum
-
-Element
-
-Änderung
-
-Fundstelle
 
 03.11.2020
 
@@ -868,46 +821,128 @@ geändert
 OGS 2020, 48
 
 03.11.2020
-03.11.2020
-03.11.2020
-03.11.2020
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
-19.10.2021
 
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
 
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, c.
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 1,
+c., 1.
 Art. 7 Abs. 1,
 c., 2.
 Art. 8 Abs. 1
+
+geändert
+
+OGS 2020, 48
+
+8
+
+641.420
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.11.2020
+03.11.2020
+03.11.2020
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
 Art. 10 Abs. 1
 Art. 12 Abs. 1
 Art. 14 Abs. 1
@@ -925,6 +960,18 @@ Art. 8 Abs. 1
 Art. 10 Abs. 1
 Art. 12 Abs. 1
 Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 14 Abs. 1
 
 geändert
 geändert
@@ -944,11 +991,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2020, 48
 OGS 2020, 48
 OGS 2020, 48
-OGS 2020, 48
 OGS 2021, 34
 OGS 2021, 34
 OGS 2021, 34
@@ -963,6 +1020,18 @@ OGS 2021, 34
 OGS 2021, 34
 OGS 2021, 34
 OGS 2021, 34
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
+OGS 2022, 28
 
 9
 
@@ -971,8 +1040,9 @@ OGS 2021, 34
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -989,6 +1059,8 @@ Titel 1.
 Titel 1.
 Titel 1.
 Titel 1.
+Titel 1.
+Titel 1.1.
 Titel 1.1.
 Titel 1.1.
 Titel 1.1.
@@ -1003,6 +1075,7 @@ Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
@@ -1013,8 +1086,6 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 1
 
 20.11.2012
 15.10.2013
@@ -1027,6 +1098,7 @@ Art. 3 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 15.10.2013
 04.11.2014
 03.11.2015
@@ -1036,6 +1108,7 @@ Art. 3 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 15.10.2013
 04.11.2014
 03.11.2015
@@ -1050,9 +1123,47 @@ Art. 3 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 05.12.2017
-15.10.2013
-04.11.2014
+
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2018
 
 Erstfassung
 geändert
@@ -1078,6 +1189,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1088,9 +1201,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
 
 OGS 2012, 67
 OGS 2013, 46
@@ -1103,6 +1215,7 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -1112,6 +1225,7 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -1126,55 +1240,17 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2017, 59
-OGS 2013, 46
-OGS 2014, 48
 
 10
-
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2018
-01.01.2014
-01.01.2015
 
 641.420
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -1187,6 +1263,10 @@ Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
@@ -1205,6 +1285,7 @@ Titel 2.
 Titel 2.
 Titel 2.
 Titel 2.
+Titel 2.
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
@@ -1214,20 +1295,9 @@ Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
+Art. 5 Abs. 1
 Art. 6 Abs. 1
 
-03.11.2015
-22.11.2016
-05.12.2017
-20.11.2018
-29.10.2019
-03.11.2020
-19.10.2021
 15.10.2013
 04.11.2014
 03.11.2015
@@ -1237,6 +1307,7 @@ Art. 6 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 15.10.2013
 04.11.2014
 03.11.2015
@@ -1246,6 +1317,7 @@ Art. 6 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 15.10.2013
 04.11.2014
 03.11.2015
@@ -1255,12 +1327,60 @@ Art. 6 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 15.10.2013
 04.11.2014
 03.11.2015
 22.11.2016
 05.12.2017
 20.11.2018
+29.10.2019
+03.11.2020
+19.10.2021
+22.11.2022
+15.10.2013
+
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2014
 
 geändert
 geändert
@@ -1302,14 +1422,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2018, 41
-OGS 2019, 51
-OGS 2020, 48
-OGS 2021, 34
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -1319,6 +1433,7 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -1328,6 +1443,7 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -1337,66 +1453,37 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
 OGS 2018, 41
-
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-
+OGS 2019, 51
+OGS 2020, 48
+OGS 2021, 34
+OGS 2022, 28
+OGS 2013, 46
 11
 
 641.420
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
@@ -1422,6 +1509,7 @@ Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 9 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -1431,16 +1519,16 @@ Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
-Art. 10 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 2
 
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 22.11.2016
 29.10.2019
 22.11.2016
@@ -1452,9 +1540,15 @@ Art. 11 Abs. 2
 29.10.2019
 03.11.2020
 
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2017
 01.01.2020
 01.01.2017
@@ -1471,6 +1565,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1480,9 +1580,15 @@ geändert
 eingefügt
 geändert
 
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2016, 72
 OGS 2019, 51
 OGS 2016, 72
@@ -1511,6 +1617,7 @@ OGS 2020, 48
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 22.11.2016
 15.10.2013
 04.11.2014
@@ -1520,12 +1627,6 @@ OGS 2020, 48
 20.11.2018
 29.10.2019
 03.11.2020
-19.10.2021
-03.11.2015
-22.11.2016
-29.10.2019
-03.11.2015
-29.10.2019
 
 01.01.2014
 01.01.2015
@@ -1536,6 +1637,7 @@ OGS 2020, 48
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2017
 01.01.2014
 01.01.2015
@@ -1545,12 +1647,6 @@ OGS 2020, 48
 01.01.2019
 01.01.2020
 01.01.2021
-01.01.2022
-01.01.2016
-01.01.2017
-01.01.2020
-01.01.2016
-01.01.2020
 
 geändert
 geändert
@@ -1570,11 +1666,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 OGS 2013, 46
@@ -1586,6 +1677,7 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2016, 72
 OGS 2013, 46
 OGS 2014, 48
@@ -1595,25 +1687,28 @@ OGS 2017, 59
 OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
-OGS 2021, 34
-OGS 2015, 58
-OGS 2016, 72
-OGS 2019, 51
-OGS 2015, 58
-OGS 2019, 51
 
 12
 
 641.420
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
+Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 2
+Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
@@ -1634,7 +1729,15 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 
+19.10.2021
+22.11.2022
+03.11.2015
+22.11.2016
+29.10.2019
+03.11.2015
+29.10.2019
 15.10.2013
 04.11.2014
 03.11.2015
@@ -1644,6 +1747,7 @@ Art. 14 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 15.10.2013
 15.10.2013
 15.10.2013
@@ -1655,7 +1759,46 @@ Art. 14 Abs. 1
 29.10.2019
 03.11.2020
 19.10.2021
+22.11.2022
 
+01.01.2022
+01.01.2023
+01.01.2016
+01.01.2017
+01.01.2020
+01.01.2016
+01.01.2020
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1676,7 +1819,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
+OGS 2021, 34
+OGS 2022, 28
+OGS 2015, 58
+OGS 2016, 72
+OGS 2019, 51
+OGS 2015, 58
+OGS 2019, 51
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -1686,6 +1837,7 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
+OGS 2022, 28
 OGS 2013, 46
 OGS 2013, 46
 OGS 2013, 46
@@ -1697,26 +1849,6 @@ OGS 2018, 41
 OGS 2019, 51
 OGS 2020, 48
 OGS 2021, 34
-
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
+OGS 2022, 28
 
 13
