@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3196/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.01.2022)
+Vom 03.05.2017 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -98,7 +98,7 @@ beschliesst:
 
 - a) Bereitstellen von Informationen und Auskunftserteilung zum Bildungs- und Berufsangebot,
 - b) Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
-- b<sup>bis</sup>) \* Standortbestimmungen und Potentialabklärungen für Personen ab dem vollendeten 40. Altersjahr im Rahmen des Programms viamia zur Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit,[^5]
+- b<sup>bis</sup>) \* Standortbestimmungen und Potentialabklärungen für Personen ab dem vollendeten 40. Altersjahr im Rahmen des Programms viamia zur Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit,
 - c) Gruppenberatungen,
 - d) Informationsveranstaltungen.
 
@@ -347,6 +347,8 @@ beschliesst:
 
 <sup>1</sup> Die §§ 1–18 und 37 dieser Verordnung treten am 1. Januar 2018 in Kraft, die §§ 19–36 am 1. August 2018.
 
+<sup>2</sup> Die Geltungsdauer von § 10 Abs. 1 lit. b<sup>bis</sup> wird bis 31. Dezember 2024 verlängert. \*
+
 Aarau, 3. Mai 2017
 
 Landammann
@@ -372,6 +374,8 @@ Trivigno
 | 29.04.2020 | 01.08.2020 | § 5 Abs. 1, lit. a) | aufgehoben | 2020/9-07 |
 | 07.04.2021 | 01.01.2022 | § 24 Abs. 2, lit. a) | geändert | 2021/12-18 |
 | 15.09.2021 | 01.01.2022 | § 10 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2021/18-11 |
+| 07.09.2022 | 01.01.2023 | § 10 Abs. 1, lit. b<sup>bis</sup>) | geändert | 2022/15-07 |
+| 07.09.2022 | 01.01.2023 | § 37 Abs. 2 | eingefügt | 2022/15-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -382,13 +386,14 @@ Trivigno
 | § 5 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 5 Abs. 1, lit. a) | 29.04.2020 | 01.08.2020 | aufgehoben | 2020/9-07 |
 | § 10 Abs. 1, lit. b<sup>bis</sup>) | 15.09.2021 | 01.01.2022 | eingefügt | 2021/18-11 |
+| § 10 Abs. 1, lit. b<sup>bis</sup>) | 07.09.2022 | 01.01.2023 | geändert | 2022/15-07 |
 | § 10 Abs. 3, lit. e) | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 10 Abs. 3, lit. f) | 27.02.2019 | 01.05.2019 | eingefügt | 2019/2-03 |
 | § 10 Abs. 5 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 24 Abs. 2, lit. a) | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
+| § 37 Abs. 2 | 07.09.2022 | 01.01.2023 | eingefügt | 2022/15-07 |
 
 [^1]: SAR 401.100
 [^2]: SAR 150.700
 [^3]: SAR 150.711
 [^4]: Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 2020-1646)
-[^5]: Diese Bestimmung gilt vom 1. Januar 2022 bis 31. Dezember 2022.
