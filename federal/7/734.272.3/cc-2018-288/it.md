@@ -4,8 +4,8 @@ sr: "734.272.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/288"
 title: "Ordinanza del DATEC del 30 aprile 2018 sugli impianti elettrici a bassa tensione"
 lang: "it"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20180601/it/xml/fedlex-data-admin-ch-eli-cc-2018-288-20180601-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-288-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DATEC <br>sugli impianti elettrici a bassa tensione
 
-del 30 aprile 2018 (Stato 1° giugno 2018)
+del 30 aprile 2018 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
 
@@ -114,17 +114,19 @@ La Commissione d’esame è composta:
 
 L’esame comprende le materie seguenti:
 
-- a. nozioni di base di elettrotecnica: prova scritta e orale, ciascuna di 30 minuti;
-- b. utilizzazione sicura dell’elettricità: prova orale, 30 minuti;
-- c. prescrizioni e norme d’installazione: prova orale, 30 minuti;
-- d. controllo degli impianti e metrologia: prova orale, 30 minuti;
-- e. tecnica di raccordo e scienza dei materiali: prova pratica/orale, 30 minuti.
+- a. nozioni di base di elettrotecnica;
+- b. utilizzazione sicura dell’elettricità;
+- c. prescrizioni e norme d’installazione;
+- d. controllo degli impianti e metrologia;
+- e. tecnica di raccordo e scienza dei materiali.[^3]
+
+<sup>3</sup> La Commissione d’esame stabilisce la durata dell’esame di ogni singola materia.[^4]
 
 ###### Art. 8 Esame per l’installazione di impianti elettrici speciali e per il raccordo di materiali elettrici
 
 <sup>1</sup> Durante l’esame per l’installazione di impianti elettrici speciali e per il raccordo di materiali elettrici si verifica se il candidato possiede le necessarie capacità e conoscenze.
 
-<sup>2</sup> Per le materie e la durata dell’esame si applica per analogia l’articolo 7 capoverso 2.
+<sup>2</sup> Alle materie e alla durata dell’esame di ogni singola materia si applica per analogia l’articolo 7 capoversi 2 e 3.[^5]
 
 <sup>3</sup> I requisiti e le materie d’esame sono definiti di volta in volta dalla Commissione d’esame in funzione del tipo d’impianto per il quale deve essere sostenuto l’esame.
 
@@ -132,9 +134,9 @@ L’esame comprende le materie seguenti:
 
 <sup>1</sup> La Commissione d’esame organizza gli esami almeno una volta all’anno.
 
-<sup>2</sup> L’iscrizione all’esame deve essere presentata per iscritto. Vanno allegati i documenti comprovanti l’adempimento delle condizioni di ammissione, in particolare certificati di capacità, diplomi e attestati di lavoro a dimostrazione dell’attività pratica svolta.
+<sup>2</sup> L’iscrizione all’esame può essere presentata per iscritto o in formato elettronico. Vanno allegati i documenti comprovanti l’adempimento delle condizioni di ammissione, in particolare certificati di capacità, diplomi e attestati di lavoro a dimostrazione dell’attività pratica svolta.[^6]
 
-<sup>3</sup> La Commissione d’esame decide sull’ammissione dei candidati e comunica loro la decisione per iscritto al più tardi quattro settimane prima dell’inizio delle prove.
+<sup>3</sup> La Commissione d’esame decide sull’ammissione dei candidati e comunica loro la decisione per iscritto al più tardi quattro settimane prima dell’esame. Se il candidato ha acconsentito alla trasmissione per via elettronica, la comunicazione della decisione può essere notificata in formato elettronico.[^7]
 
 <sup>4</sup> Gli esami sono svolti in tedesco, francese o italiano.
 
@@ -146,7 +148,7 @@ L’esame comprende le materie seguenti:
 
 <sup>2</sup> La scala dei voti è la seguente:
 
-| Voto | prestazioni |
+| Voto | Prestazioni |
 |---|---|
 | 6 | quantitativamente e qualitativamente ottimo |
 | 5 | buono, corrispondente agli obiettivi |
@@ -210,17 +212,17 @@ Esso deve essere redatto per i seguenti controlli:
 
 # Sezione 5: Tasse
 
-###### Art. 15
+###### Art. 15[^8]
 
-<sup>1</sup> Per lo svolgimento degli esami l’Ispettorato riscuote tasse conformemente all’ordinanza del 7 dicembre 1992[^3] sull’Ispettorato federale degli impianti a corrente forte.
+<sup>1</sup> Per lo svolgimento degli esami l’Ispettorato riscuote tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^9] sull’Ispettorato federale degli impianti a corrente forte. Al momento dell’iscrizione l’Ispettorato richiede il pagamento anticipato della tassa d’esame.
 
-<sup>2</sup> La tassa è rimborsata se il candidato notifica il suo ritiro al più tardi 10 giorni lavorativi prima dell’esame oppure se non può parteciparvi per motivi validi subentrati nel frattempo.
+<sup>2</sup> La tassa è ridotta se il candidato non può partecipare all’esame per motivi validi subentrati dopo l’iscrizione. In questo caso la quota corrispondente del pagamento anticipato è rimborsata.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 16 Abrogazione di altri atti normativi
 
-L’ordinanza del DATEC del 15 maggio 2002[^4] sugli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del DATEC del 15 maggio 2002[^10] sugli impianti elettrici a bassa tensione è abrogata.
 
 ###### Art. 17 Entrata in vigore
 
@@ -228,5 +230,11 @@ La presente ordinanza entra in vigore il 1° giugno 2018.
 
 [^1]: RS 734.27
 [^2]: RS 412.101
-[^3]: RS 734.24
-[^4]: [RU 2002 1367]
+[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^4]: Introdotto dal n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^5]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^6]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^7]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^8]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^9]: RS 734.24
+[^10]: [RU 2002 1367]
