@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/215140/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237036/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Nr. 314
 Kantonale Ordnungsbussenverordnung
 (KOBV)
-vom 26. November 2019 (Stand 1. September 2020)
+vom 26. November 2019 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 5 des Übertretungsstrafgesetzes vom 14. September 1976 1,
+gestützt auf § 5 des Übertretungsstrafgesetzes vom 14. September 19761,
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
@@ -358,19 +358,21 @@ Friedhöfen, Badeanstalten,
 Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen
 von Schulhausanlagen und
 Spiel- und Sportfeldern (§ 2
-Verordnung über das Halten von Hunden vom 10.
-Dezember 19739)
+Absatz 1 Verordnung über
+das Halten von Hunden
+vom 10. Dezember
+19739) *
 Missachtung des Leinen100
 zwangs in öffentlich zugänglichen Lokalen, wie
 namentlich in Wirtschaften
 und Verkaufsläden, in
 Parkanlagen, in öffentlichen Verkehrsmitteln und
 auf verkehrsreichen
-Strassen (§ 3 Verordnung
-über das Halten von Hunden)
+Strassen (§ 3 Absatz 1 Verordnung über das Halten
+von Hunden) *
 Missachtung des Leinen150
-zwangs in Naturschutzgebieten (§ 3 Verordnung
-über das Halten von Hunden)
+zwangs in Naturschutzgebieten (§ 3 Absatz 1 Verordnung über das Halten
+von Hunden) *
 
 51a
 
@@ -392,30 +394,56 @@ Erlass
 § 4 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 4
+§ A5-1 Abs. 1, Tabelle,
+"50" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51a" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51b" / "Übertretung"
 
 Beschlussdatum
 26.11.2019
 17.08.2020
 17.08.2020
 17.08.2020
+15.11.2022
 
 Inkrafttreten
 01.01.2020
 01.09.2020
 01.09.2020
 01.09.2020
+01.01.2023
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2019-061
 G 2020-068
 G 2020-068
 G 2020-068
+G 2022-068
+
+15.11.2022
+
+01.01.2023
+
+geändert
+
+G 2022-068
+
+15.11.2022
+
+01.01.2023
+
+geändert
+
+G 2022-068
 
 Nr. 314
 
@@ -427,27 +455,53 @@ Beschlussdatum
 17.08.2020
 17.08.2020
 17.08.2020
+15.11.2022
 
 Inkrafttreten
 01.01.2020
 01.09.2020
 01.09.2020
 01.09.2020
+01.01.2023
+
+15.11.2022
+
+01.01.2023
+
+15.11.2022
+
+01.01.2023
 
 Element
 Erlass
 § 4 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 4
+§ A5-1 Abs. 1, Tabelle,
+"50" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51a" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51b" / "Übertretung"
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2019-061
 G 2020-068
 G 2020-068
 G 2020-068
+G 2022-068
+
+geändert
+
+G 2022-068
+
+geändert
+
+G 2022-068
