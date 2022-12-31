@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/699"
 title: "Verordnung vom 17. Oktober 2012 über die Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen (Kinder- und Jugendförderungsverordnung, KJFV)"
 short: "KJFV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/699/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-699-20130101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/699/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-699-20230101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung der ausserschulischen Arbeit<br>mit Kindern u
 
 (Kinder- und Jugendförderungsverordnung, KJFV)
 
-vom 17. Oktober 2012 (Stand am 1. Januar 2013)
+vom 17. Oktober 2012 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -282,47 +282,9 @@ Das BSV pflegt die Kontakte und den Austausch mit den für die Kinder- und Jugen
 
 Die Eidgenössische Kommission für Kinder- und Jugendfragen gibt sich eine Geschäftsordnung und legt sie dem Eidgenössischen Departement des Innern zur Genehmigung vor.
 
-# 9. Abschnitt: Finanzhilfen für kantonale Programme im Bereich Aufbau und<br>Weiterentwicklung der Kinder- und Jugendpolitik
+# 9. Abschnitt
 
-###### Art. 26 Voraussetzungen
-
-<sup>1</sup>
-
-Finanzhilfen nach Artikel 26 KJFG können für Programme zum Aufbau und zur Weiterentwicklung der kantonalen Kinder- und Jugendpolitik gewährt werden, die:
-
-- a. konzeptionelle und planerische Grundlagen enthalten;
-- b. konkrete Massnahmen zu den Themen Förderung, Schutz oder Partizipation entwickeln.
-
-<sup>2</sup> Das BSV schliesst pro Jahr höchstens vier Vereinbarungen mit Kantonen ab. Pro Kanton werden höchstens 450 000 Franken gesprochen.
-
-###### Art. 27 Verfahren
-
-<sup>1</sup> Die Kantone können ihre Gesuche bis 2019 beim BSV einreichen. Gesuche um Finanzhilfe für das folgende Jahr sind bis Ende Juni einzureichen.
-
-<sup>2</sup>
-
-Das Gesuch muss mindestens Angaben enthalten über:
-
-- a. die Art und den Umfang des kantonalen Programms;
-- b. das Ziel und den Nutzen des kantonalen Programms;
-- c. mögliche Kooperationen mit anderen Kantonen;
-- d. die am kantonalen Programm beteiligten Personen und Organisationen;
-- e. die Finanzierung und das Budget.
-
-<sup>3</sup> Das BSV prüft das Gesuch. Es kann die Überarbeitung oder Ergänzung des Gesuchs verlangen und Stellungnahmen von aussenstehenden Fachleuten einholen.
-
-<sup>4</sup> Es kann mit dem gesuchstellenden Kanton eine Vereinbarung abschliessen.
-
-<sup>5</sup> Es kann Vorbereitungsarbeiten des Kantons finanziell unterstützen.
-
-###### Art. 28 Vereinbarungen zwischen Bund und Kanton
-
-Die Vereinbarungen gelten für höchstens drei Jahre und regeln namentlich:
-
-- a. die Zielsetzung der kantonalen Programme;
-- b. die Leistungen des Kantons;
-- c. die Berichterstattung und die Qualitätssicherung;
-- d. die Zahlungsmodalitäten.
+###### Art. 26–28[^3]
 
 # 10. Abschnitt: Schlussbestimmungen
 
@@ -332,7 +294,7 @@ Das BSV vollzieht diese Verordnung.
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die Jugendförderungsverordnung vom 10. Dezember 1990[^3] wird aufgehoben.
+Die Jugendförderungsverordnung vom 10. Dezember 1990[^4] wird aufgehoben.
 
 ###### Art. 31 Übergangsbestimmungen
 
@@ -346,4 +308,5 @@ Die Finanzhilfen für die Aus- und Weiterbildung werden 2013 gestützt auf die A
 
 [^1]: SR 446.1
 [^2]: SR 415.0
-[^3]: [AS 1990 2012, 1994 18, 2002 179, 2003 3993, 2012 3967 Art. 82 Ziff. 4]
+[^3]: In Kraft vom 1. Jan. 2013 bis zum 31. Dez. 2022 (siehe Art. 32 Abs. 2).
+[^4]: [AS 1990 2012, 1994 18, 2002 179, 2003 3993, 2012 3967 Art. 82 Ziff. 4]
