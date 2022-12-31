@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/2886/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/3492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Prämienverbilligung in der Krankenpflegeversicherung
 
 (Prämienverbilligungsverordnung, PVV)
 
-Vom 12.11.2002 (Stand 01.01.2020)
+Vom 12.11.2002 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -57,23 +57,15 @@ beschliesst:
 
 ###### § 5 Richtprämie (§ 8a Abs. 2 EG KVG)
 
-<sup>1</sup> Die Richtprämie beträgt für das Jahr 2020: \*
+<sup>1</sup> Die Richtprämie beträgt: \*
 
-- a. \* CHF 250.– im Monat für Erwachsene,
-- b. \* CHF 225.– im Monat für junge Erwachsene,
-- c. \* CHF 115.– im Monat für Kinder.
+- a. \* CHF 305.– im Monat für Erwachsene;
+- b. \* CHF 271.– im Monat für junge Erwachsene;
+- c. \* CHF 142.– im Monat für Kinder.
 
-<sup>1<sup>bis</sup></sup> Sie beträgt für das Jahr 2021: \*
+<sup>1<sup>bis</sup></sup> … \*
 
-- a. CHF 260.– im Monat für Erwachsene,
-- b. CHF 235.– im Monat für junge Erwachsene,
-- c. CHF 125.– im Monat für Kinder.
-
-<sup>1<sup>ter</sup></sup> Sie beträgt ab dem Jahr 2022: \*
-
-- a. CHF 275.– im Monat für Erwachsene,
-- b. CHF 250.– im Monat für junge Erwachsene,
-- c. CHF 135.– für Kinder.
+<sup>1<sup>ter</sup></sup> … \*
 
 <sup>2</sup> Bei Änderungen der Richtprämien informiert der Regierungsrat die zuständige Kommission des Landrates.
 
@@ -382,6 +374,12 @@ GS 34.0694
 | 12.11.2019 | 01.01.2020 | Ingress | geändert | GS 2019.061 |
 | 12.11.2019 | 01.01.2020 | § 3 | Titel geändert | GS 2019.061 |
 | 12.11.2019 | 01.01.2020 | § 6 Abs. 2 | geändert | GS 2019.061 |
+| 20.12.2022 | 01.01.2023 | § 5 Abs. 1 | geändert | GS 2022.109 |
+| 20.12.2022 | 01.01.2023 | § 5 Abs. 1, Bst. a. | geändert | GS 2022.109 |
+| 20.12.2022 | 01.01.2023 | § 5 Abs. 1, Bst. b. | geändert | GS 2022.109 |
+| 20.12.2022 | 01.01.2023 | § 5 Abs. 1, Bst. c. | geändert | GS 2022.109 |
+| 20.12.2022 | 01.01.2023 | § 5 Abs. 1<sup>bis</sup> | aufgehoben | GS 2022.109 |
+| 20.12.2022 | 01.01.2023 | § 5 Abs. 1<sup>ter</sup> | aufgehoben | GS 2022.109 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -400,16 +398,22 @@ GS 34.0694
 | § 4 Abs. 4 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.024 |
 | § 5 Abs. 1 | 20.10.2009 | 01.01.2010 | geändert | GS 36.1213 |
 | § 5 Abs. 1 | 09.04.2019 | 01.01.2020 | geändert | GS 2021.004 |
+| § 5 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | GS 2022.109 |
 | § 5 Abs. 1, Bst. a. | 30.09.2014 | 01.01.2015 | geändert | GS 2014.101 |
 | § 5 Abs. 1, Bst. a. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. a. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
+| § 5 Abs. 1, Bst. a. | 20.12.2022 | 01.01.2023 | geändert | GS 2022.109 |
 | § 5 Abs. 1, Bst. b. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. b. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
 | § 5 Abs. 1, Bst. b. | 09.04.2019 | 01.01.2020 | geändert | GS 2021.004 |
+| § 5 Abs. 1, Bst. b. | 20.12.2022 | 01.01.2023 | geändert | GS 2022.109 |
 | § 5 Abs. 1, Bst. c. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. c. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
+| § 5 Abs. 1, Bst. c. | 20.12.2022 | 01.01.2023 | geändert | GS 2022.109 |
 | § 5 Abs. 1<sup>bis</sup> | 09.04.2019 | 01.01.2020 | eingefügt | GS 2021.004 |
+| § 5 Abs. 1<sup>bis</sup> | 20.12.2022 | 01.01.2023 | aufgehoben | GS 2022.109 |
 | § 5 Abs. 1<sup>ter</sup> | 09.04.2019 | 01.01.2020 | eingefügt | GS 2021.004 |
+| § 5 Abs. 1<sup>ter</sup> | 20.12.2022 | 01.01.2023 | aufgehoben | GS 2022.109 |
 | § 6 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018.083 |
 | § 6 Abs. 2 | 25.10.2005 | 01.01.2006 | geändert | GS 35.710 |
 | § 6 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | GS 2019.061 |
