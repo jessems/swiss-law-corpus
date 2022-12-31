@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/281-108.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/281-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -276,9 +276,9 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
 - Turbenthal, Zell
 
-## Bezirk Andelfingen[^23]
+## Bezirk Andelfingen[^23][^24]
 
-- Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
+- Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
 - Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Marthalen, Rheinau, Trüllikon
 
 ## Bezirk Bülach
@@ -330,5 +330,6 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 [^21]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
 [^22]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 [^23]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
-[^24]: Vom Bund genehmigt am 18. Januar 2008.
-[^25]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
+[^24]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
+[^25]: Vom Bund genehmigt am 18. Januar 2008.
+[^26]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
