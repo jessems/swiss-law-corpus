@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.111"
 title: "Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/414.253.111-112.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.111-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23747"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -147,12 +147,12 @@ Das Bachelordiplom wird erteilt, wenn
 
 <sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
-###### § 18 Titel
+###### § 18[^4] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
-- a. Bachelor of Arts ZFH in Architektur,
-- b. Bachelor of Science ZFH in Bauingenieurwesen.
+- a. Bachelor of Arts ZHAW in Architektur,
+- b. Bachelor of Science ZHAW in Bauingenieurwesen.
 
 # F. Schluss- und Übergangsbestimmungen
 
@@ -172,7 +172,7 @@ Der Anhang zur Studienordnung für die Bachelorstudiengänge Architektur und Bau
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -187,3 +187,4 @@ www.zhaw.ch ) eingesehen werden.
 [^1]: OS 76, 1; Begründung siehe ABl 2020-11-20. Vom Fachhochschulrat genehmigt am 3. November 2020.
 [^2]: Inkrafttreten: 1. April 2021.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 490; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
