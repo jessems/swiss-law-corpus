@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/6949/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/7597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Wald und den Schutz vor Naturereignissen
 
 (WSG)
 
-vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2022)
+vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -291,7 +291,7 @@ beschliesst:
 
 ###### Art. 30 Verkehr – Fahrräder, andere Fahrzeuge, Reiten
 
-<sup>1</sup> Im Wald ist es abseits der Strassen und Fahrwege und ausserhalb der besonders gekennzeichneten Strecken verboten Rad zu fahren, mit anderen Fahrzeugen zu verkehren oder zu reiten.
+<sup>1</sup> Im Wald ist es abseits der Strassen und Fahrwege sowie der besonders gekennzeichneten Mobilitätsrouten verboten, Rad zu fahren, mit anderen Fahrzeugen zu verkehren oder zu reiten.
 
 ## 2.4 Schutz vor anderen Beeinträchtigungen
 
@@ -1034,6 +1034,7 @@ BL/AGS 1999 f 58 / d 59
 | 06.10.2021 | Art. 77c | aufgehoben | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 77d | aufgehoben | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 78 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 05.11.2021 | Art. 30 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1084,6 +1085,7 @@ BL/AGS 1999 f 58 / d 59
 | Art. 26 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 26 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 26 Abs. 4 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 30 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 30a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 36 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 37 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |

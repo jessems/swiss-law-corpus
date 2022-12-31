@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/6949/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/7597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les forêts et la protection contre les catastrophes naturelles
 
 (LFCN)
 
-du 02.03.1999 (version entrée en vigueur le 01.01.2022)
+du 02.03.1999 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -291,7 +291,7 @@ Décrète:
 
 ###### Art. 30 Circulation – Cycles, autres véhicules, cavaliers
 
-<sup>1</sup> Le cyclisme, la circulation d'autres véhicules et l'équitation en forêt sont interdits en dehors des routes et des chemins carrossables ainsi qu'en dehors des parcours spécialement réservés.
+<sup>1</sup> Le cyclisme, la circulation d'autres véhicules et l'équitation en forêt sont interdits en dehors des routes et des chemins carrossables ainsi que des itinéraires de mobilité qui leur sont spécialement réservés.
 
 ## 2.4 Protection des forêts contre d'autres atteintes
 
@@ -1034,6 +1034,7 @@ BL/AGS 1999 f 58 / d 59
 | 06.10.2021 | Art. 77c | abrogé | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 77d | abrogé | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 78 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 05.11.2021 | Art. 30 al. 1 | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -1084,6 +1085,7 @@ BL/AGS 1999 f 58 / d 59
 | Art. 26 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 26 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 26 al. 4 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 30 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 30a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 36 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 37 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
