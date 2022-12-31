@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211442/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Beschluss des Regierungsrates betreffend die amtliche Schreibweise der
 Gemeindenamen
-vom 07.02.1956 (Stand 01.01.2022)
+vom 07.02.1956 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf den Bundesratsbeschluss vom 5. Februar 1954 über die Orts-,
@@ -42,11 +42,10 @@ Gemeindenamen, die für eine politische Gemeinde nur einmal vorkommen,
 ausserdem aber noch als Ortsbezeichnungen gebraucht werden, haben einen
 für den Postverkehr bestimmten Zusatz erhalten, der keinen Namensbestandteil bildet. Er ist in kleiner Schrift in eckiger Klammer unter dem Gemeindenamen vermerkt, z.B.: Radelfingen [Radelfingen bei Aarberg] *
 
-1)
-
 Aufgehoben durch BRB vom 30. 12. 1970 über Orts-, Gemeinde- und Stationsnamen
 * Änderungstabellen am Schluss des Erlasses
 1956 d 9 | f 10
+1)
 
 172.121
 
@@ -77,9 +76,7 @@ h
 Amtsbezirk Erlach: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen,
 Ins, Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
 i * Amtsbezirk Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
-Diemerswil, Fraubrunnen, Jegenstorf, Iffwil, Mattstetten, Moosseedorf,
-Münchenbuchsee, Urtenen-Schönbühl, Utzenstorf , Wiggiswil, Wiler bei
-Utzenstorf, Zielebach, ZuzwiI (BE).
+Fraubrunnen, Jegenstorf, Iffwil, Mattstetten, Moosseedorf, Münchenbuchsee, Urtenen-Schönbühl, Utzenstorf , Wiggiswil, Wiler bei Utzenstorf, Zielebach, ZuzwiI (BE).
 k
 Amtsbezirk Frutigen: Adelboden, Aeschi bei Spiez, Frutigen, Kandergrund, Kandersteg, Krattigen, Reichenbach im Kandertal.
 
@@ -392,6 +389,7 @@ Beschluss
 14.10.2020
 16.12.2020
 20.10.2021
+23.11.2022
 
 6
 Inkrafttreten
@@ -411,6 +409,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2023
 
 Element
 Art. 5 Abs. 1, i
@@ -429,8 +428,10 @@ Art. 5 Abs. 1, b
 Art. 5 Abs. 1, f
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, o
+Art. 5 Abs. 1, i
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -465,6 +466,7 @@ BAG-Fundstelle
 20-104
 20-141
 21-089
+22-108
 
 7
 
@@ -494,6 +496,7 @@ Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
+Art. 5 Abs. 1, i
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
@@ -513,7 +516,6 @@ Art. 5 Abs. 1, q
 Art. 5 Abs. 1, r
 Art. 5 Abs. 1, s
 Art. 5 Abs. 1, t
-Art. 5 Abs. 1, w
 
 Beschluss
 07.02.1956
@@ -538,6 +540,7 @@ Beschluss
 06.11.2013
 13.11.2013
 28.10.2015
+23.11.2022
 19.05.1993
 14.01.2004
 01.11.2006
@@ -557,7 +560,6 @@ Beschluss
 11.11.2009
 06.11.2013
 06.11.2013
-01.12.2010
 
 Inkrafttreten
 07.02.1956
@@ -582,6 +584,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2016
+01.01.2023
 01.01.1993
 01.01.2004
 01.01.2007
@@ -601,7 +604,6 @@ Inkrafttreten
 01.01.2010
 01.01.2014
 01.01.2014
-01.01.2011
 
 Änderung
 Erstfassung
@@ -670,6 +672,7 @@ BAG-Fundstelle
 13-98
 13-101
 15-89
+22-108
 GS 1993
 04–7
 06–126
@@ -689,10 +692,10 @@ GS 1993
 09-143
 13-98
 13-98
-10-106
 
 172.121
 Element
+Art. 5 Abs. 1, w
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
@@ -712,6 +715,7 @@ Art. 5 Abs. 1, ab
 
 8
 Beschluss
+01.12.2010
 14.01.2004
 15.10.2008
 14.12.2011
@@ -730,6 +734,7 @@ Beschluss
 06.11.2019
 
 Inkrafttreten
+01.01.2011
 01.01.2004
 01.01.2009
 01.01.2012
@@ -764,8 +769,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
+10-106
 04-7
 08-116
 12–8

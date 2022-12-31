@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211442/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224173/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2022)
+du 07.02.1956 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
@@ -44,12 +44,11 @@ Art. 4
 Les noms qui désignent une seule commune politique, mais qui sont en outre
 employés pour la désignation de lieux, ont été pourvus, pour les besoins du
 trafic postal, d’une adjonction qui ne constitue toutefois pas une partie intégrante du nom, par exemple: Radelfingen2). *
-1)
-
 Abrogé par l'ACF du 30. 12. 1970 concernant les noms des lieux, des communes et des gares.
 Radelfingen bei Aarberg
 * Tableaux des modifications à la fin du document
 1956 d 9 | f 10
+1)
 2)
 
 172.121
@@ -81,9 +80,7 @@ h
 District de Cerlier: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen, Ins,
 Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
 i * District de Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
-Diemerswil, Fraubrunnen, Jegenstorf, Iffwil, Mattstetten, Moosseedorf,
-Münchenbuchsee, Urtenen-Schönbühl, Utzenstorf , Wiggiswil, Wiler bei
-Utzenstorf, Zielebach, ZuzwiI (BE).
+Fraubrunnen, Jegenstorf, Iffwil, Mattstetten, Moosseedorf, Münchenbuchsee, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler bei Utzenstorf, Zielebach, ZuzwiI (BE).
 k
 District de Frutigen: Adelboden, Aeschi bei Spiez, Frutigen, Kandergrund,
 Kandersteg, Krattigen, Reichenbach im Kandertal.
@@ -397,6 +394,7 @@ Décision
 14.10.2020
 16.12.2020
 20.10.2021
+23.11.2022
 
 6
 Entrée en vigueur
@@ -417,6 +415,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2023
 
 Elément
 
@@ -441,7 +440,9 @@ Art. 5 al. 1, b
 Art. 5 al. 1, f
 Art. 5 al. 1, x
 Art. 5 al. 1, o
+Art. 5 al. 1, i
 
+modifié
 modifié
 modifié
 modifié
@@ -477,6 +478,7 @@ modifié
 20-104
 20-141
 21-089
+22-108
 
 7
 
@@ -509,6 +511,7 @@ Art. 5 al. 1, i
 Art. 5 al. 1, i
 Art. 5 al. 1, i
 Art. 5 al. 1, i
+Art. 5 al. 1, i
 Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, m
@@ -527,7 +530,6 @@ Art. 5 al. 1, p
 Art. 5 al. 1, q
 Art. 5 al. 1, r
 Art. 5 al. 1, s
-Art. 5 al. 1, t
 
 07.02.1956
 28.10.2015
@@ -551,6 +553,7 @@ Art. 5 al. 1, t
 06.11.2013
 13.11.2013
 28.10.2015
+23.11.2022
 19.05.1993
 14.01.2004
 01.11.2006
@@ -568,7 +571,6 @@ Art. 5 al. 1, t
 28.11.2018
 06.11.2013
 11.11.2009
-06.11.2013
 06.11.2013
 
 Entrée en vigueur
@@ -594,6 +596,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2016
+01.01.2023
 01.01.1993
 01.01.2004
 01.01.2007
@@ -611,7 +614,6 @@ Entrée en vigueur
 01.01.2019
 01.01.2014
 01.01.2010
-01.01.2014
 01.01.2014
 
 Modification
@@ -682,6 +684,7 @@ modifié
 13-98
 13-101
 15-89
+22-108
 GS 1993
 04–7
 06–126
@@ -700,7 +703,6 @@ GS 1993
 13-98
 09-143
 13-98
-13-98
 
 172.121
 
@@ -710,6 +712,7 @@ Elément
 
 Décision
 
+Art. 5 al. 1, t
 Art. 5 al. 1, w
 Art. 5 al. 1, x
 Art. 5 al. 1, x
@@ -728,6 +731,7 @@ Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 
+06.11.2013
 01.12.2010
 14.01.2004
 15.10.2008
@@ -747,6 +751,7 @@ Art. 5 al. 1, ab
 06.11.2019
 
 Entrée en vigueur
+01.01.2014
 01.01.2011
 01.01.2004
 01.01.2009
@@ -786,7 +791,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
+13-98
 10-106
 04-7
 08-116
