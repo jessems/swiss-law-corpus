@@ -1,76 +1,62 @@
 ---
 jurisdiction: "SG"
 number: "573.2"
-title: "Kantonsratsbeschluss über das Mehrjahresprogramm der Standortförderung für die Jahre 2019 bis 2022"
+title: "Kantonsratsbeschluss über das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/82460/de"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/573.2/versions/3466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16722"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 573.2
 
-Kantonsratsbeschluss
-über das Mehrjahresprogramm der Standortförderung für die
-Jahre 2019 bis 2022
-vom 20. November 2018 (Stand 1. Januar 2019)
+Kantonsratsbeschluss<br>über das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027
+
+vom 24.01.2023 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 13. März 20181 Kenntnis genommen
-und
+
+hat von der Botschaft der Regierung vom 5. April 2022[^1] Kenntnis genommen und
+
 erlässt
-in Ausführung von Art. 13 des Standortförderungsgesetzes vom 30. Mai 20062
-als Beschluss:3
-Ziff. 1
-Das Mehrjahresprogramm der Standortförderung für die Jahre 2019 bis 2022
-wird genehmigt.
-1
 
-Ziff. 2
-Für die Deckung der Kosten wird ein Sonderkredit von Fr. 7'500'000.– gewährt.
-Der Sonderkredit wird der Erfolgsrechnung belastet.
-1
+in Ausführung von Art. 13 des Standortförderungsgesetzes vom 30. Mai 2006[^2]
 
-1
-2
-3
+als Beschluss:[^3]
 
-ABl 2018, 2032 ff.
-sGS 573.0.
-Vom Kantonsrat erlassen am 19. September 2018; nach unbenützter Referendumsfrist
-rechtsgültig geworden am 20. November 2018; in Vollzug von 1. Januar 2019 bis 31. Dezember 2022.
+###### Ziff. 1
 
-nGS 2018-069
+<sup>1</sup> Das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027 wird genehmigt.
 
-573.2
+###### Ziff. 2
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+<sup>1</sup> Für die Deckung der Kosten wird ein Sonderkredit von Fr. 11'800'000.– gewährt. Der Sonderkredit wird der Erfolgsrechnung belastet.
 
-Änderungstyp
-Grunderlass
+St.Gallen, 30. November 2022
 
-nGS-Fundstelle
-2018-069
+Der Präsident des Kantonsrates:
 
-Erlassdatum Vollzugsbeginn
-20.11.2018
-01.01.2019
+Jens Jäger
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-20.11.2018
-01.01.2019
-Erlass
+Der Leiter der Parlamentsdienste:
 
-2
+Lukas Schmucki
 
-Änderungstyp
-Grunderlass
+nGS 2023-003
 
-nGS-Fundstelle
-2018-069
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2023-003 | 24.01.2023 | 01.01.2023 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 24.01.2023 | 01.01.2023 | Erlass | Grunderlass | 2023-003 |
+
+[^1]: ABl 2022-00.069.106.
+[^2]: sGS 573.0.
+[^3]: Vom Kantonsrat erlassen am 30. November 2022; nach unbenützter Referendumsfrist rechtsgültig geworden am 24. Januar 2023; in Vollzug ab 1. Januar 2023 bis 31. Dezember 2027.
