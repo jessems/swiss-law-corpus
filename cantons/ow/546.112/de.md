@@ -3,232 +3,142 @@ jurisdiction: "OW"
 number: "546.112"
 title: "Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehren der Gemeinden Sarnen und Engelberg"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/227813/de"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.112/versions/1810/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13396"
-format: "pdf"
+format: "lexwork"
 ---
 
 546.112
-Ausführungsbestimmungen
-über die Stützpunktaufgaben der Feuerwehren der
-Gemeinden Sarnen und Engelberg
-vom 5. Dezember 2017 (Stand 1. Januar 2018)
+
+Ausführungsbestimmungen<br>über die Stützpunktaufgaben der Feuerwehren der Gemeinden Sarnen und Engelberg
+
+vom 05.12.2017 (Stand 01.01.2023)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 16 Absatz 2 Buchstabe a des Feuerwehrgesetzes vom
-23. Oktober 20081),
+
+gestützt auf Artikel 16 Absatz 2 Buchstabe a des Feuerwehrgesetzes vom 23. Oktober 2008[^1],
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Grundsatz
+# 1. Allgemeine Bestimmungen
 
-Die Feuerwehren Sarnen und Engelberg erfüllen die kantonalen Stützpunktaufgaben im Rahmen dieser Ausführungsbestimmungen.
-1
+###### Art. 1 Grundsatz
 
-2. Aufgaben und Ausrüstung
-Art. 2
+<sup>1</sup> Die Feuerwehren Sarnen und Engelberg erfüllen die kantonalen Stützpunktaufgaben im Rahmen dieser Ausführungsbestimmungen.
 
-Aufgaben
-a. Feuerwehr Sarnen
+# 2. Aufgaben und Ausrüstung
 
-Die Feuerwehr Sarnen übernimmt folgende Aufgaben:
-a.
-alle Einsätze, welche die Feuerwehr erfordern im Bereich der Anlagen der Zentralbahn, der Pilatus Zahnradbahn und in den Strassentunnels;
-b.
-die Personenrettung und -bergung aus verunfallten Fahrzeugen im
-ganzen Sarneraatal;
-c.
-Einsätze mit dem Hubretter und den schweren Löschpumpen zugunsten der Gemeinde- und Betriebsfeuerwehren und des Sanitätsdienstes;
-d.
-Einsätze im ganzen Kantonsgebiet mit Spezialgeräten wie Wärmebildkamera, Rettungswinde usw.
-1
+###### Art. 2 Aufgaben a. Feuerwehr Sarnen
 
-1)
+<sup>1</sup> Die Feuerwehr Sarnen übernimmt folgende Aufgaben:
 
-GDB 546.1
+- a. alle Einsätze, welche die Feuerwehr erfordern im Bereich der Anlagen der Zentralbahn, der Pilatus Zahnradbahn und in den Strassentunnels;
+- b. die Personenrettung und -bergung aus verunfallten Fahrzeugen im ganzen Sarneraatal;
+- c. Einsätze mit dem Hubretter und den schweren Löschpumpen zugunsten der Gemeinde- und Betriebsfeuerwehren und des Sanitätsdienstes;
+- d. Einsätze im ganzen Kantonsgebiet mit Spezialgeräten wie Wärmebildkamera, Rettungswinde usw.
 
-OGS 2017, 66
+###### Art. 3 b. Feuerwehr Engelberg
 
-546.112
-Art. 3
+<sup>1</sup> Die Feuerwehr Engelberg übernimmt im ganzen Gemeindegebiet die Personenrettung und -bergung aus verunfallten Fahrzeugen, ausgenommen aus Schienenfahrzeugen und Seilbahnanlagen.
 
-b. Feuerwehr Engelberg
+###### Art. 4 Ausrüstung
 
-Die Feuerwehr Engelberg übernimmt im ganzen Gemeindegebiet die
-Personenrettung und -bergung aus verunfallten Fahrzeugen, ausgenommen aus Schienenfahrzeugen und Seilbahnanlagen.
-1
+<sup>1</sup> Die Feuerwehren Sarnen und Engelberg verfügen über Stützpunkteinsatzmittel, welche der Kanton finanziert.
 
-Art. 4
+# 3. Alarmierung und Pikettdienst
 
-Ausrüstung
+###### Art. 5 Alarmierung
 
-Die Feuerwehren Sarnen und Engelberg verfügen über Stützpunkteinsatzmittel, welche der Kanton finanziert.
-1
+<sup>1</sup> Die Alarmierung erfolgt über die Einsatzleitzentrale der Kantonspolizei Obwalden.
 
-3. Alarmierung und Pikettdienst
-Art. 5
+###### Art. 6 Pikettdienst
 
-Alarmierung
+<sup>1</sup> Pikettdienst wird nur in Ausnahmefällen durch das Feuerwehrkommando angeordnet und vom Feuerwehrinspektorat bewilligt.
 
-Die Alarmierung erfolgt über die Einsatzleitzentrale der Kantonspolizei
-Obwalden.
-1
+# 4. Kosten
 
-Art. 6
+###### Art. 7 Investitionen
 
-Pikettdienst
+<sup>1</sup> Der Regierungsrat legt die Kostenbeteiligung des Kantons an Fahrzeugen, Gebäulichkeiten und Gerätschaften für Stützpunktaufgaben im Einzelfall fest, welche auch für weitere Aufgaben genutzt werden.
 
-Pikettdienst wird nur in Ausnahmefällen durch das Feuerwehrkommando
-angeordnet und vom Feuerwehrinspektorat bewilligt.
-1
+###### Art. 8 Betriebskosten a. Allgemein
 
-4. Kosten
-Art. 7
+<sup>1</sup> Die Gemeinden Sarnen und Engelberg erfassen die Betriebskosten für Stützpunktaufgaben in einer gesonderten Rechnung, schliessen diese jeweils per 31. Dezember ab und übergeben sie bis spätestens 15. Januar dem kantonalen Feuerwehrinspektorat.
 
-Investitionen
+<sup>2</sup> Als Betriebskosten gelten die Ausbildungs- und die Materialkosten sowie Wartung und Unterhalt des Stützpunktmaterials, der Gerätschaften und der Fahrzeuge.
 
-Der Regierungsrat legt die Kostenbeteiligung des Kantons an Fahrzeugen, Gebäulichkeiten und Gerätschaften für Stützpunktaufgaben im Einzelfall fest, welche auch für weitere Aufgaben genutzt werden.
-1
+###### Art. 9 b. Feuerwehr Sarnen
 
-Art. 8
+<sup>1</sup> Die Personal- und Betriebskosten werden wie folgt entschädigt (Beträge in Fr.):
 
-Betriebskosten
-a. Allgemein
+- a. Ausbildungskosten (Proben) pro AdF[^2] und Std.
+- b. Ausbildungskosten (Kurse) pro AdF und Tag
+- c. \* Pauschalentschädigung für Garagierung der Fahrzeuge/Geräte pro Jahr
+- d. \* Pauschalentschädigung für Administration pro Jahr
+- e. \* Pauschalentschädigung für Materialverwalter pro Jahr
+- f. \* Pauschalentschädigung für Feuerwehrkommandant pro Jahr
 
-Die Gemeinden Sarnen und Engelberg erfassen die Betriebskosten für
-Stützpunktaufgaben in einer gesonderten Rechnung, schliessen diese jeweils per 31. Dezember ab und übergeben sie bis spätestens 15. Januar
-dem kantonalen Feuerwehrinspektorat.
-1
+###### Art. 10 c. Feuerwehr Engelberg
 
-Als Betriebskosten gelten die Ausbildungs- und die Materialkosten sowie
-Wartung und Unterhalt des Stützpunktmaterials, der Gerätschaften und
-der Fahrzeuge.
-2
+<sup>1</sup> Die Personal- und Betriebskosten werden wie folgt entschädigt (Beträge in Fr.):
 
-2
+- a. Ausbildungskosten (Proben) pro AdF und Std.
+- b. Ausbildungskosten (Kurse) pro AdF und Tag
+- c. \* Pauschalentschädigung für Garagierung der Fahrzeuge/Geräte pro Jahr
+- d. \* Pauschalentschädigung für Administration pro Jahr
+- e. \* Pauschalentschädigung für Materialverwalter pro Jahr
+- f. \* Pauschalentschädigung für Feuerwehrkommandant pro Jahr
 
-546.112
-Art. 9
+###### Art. 11 Einsatzkosten
 
-b. Feuerwehr Sarnen
+<sup>1</sup> Die Kostenverrechnung richtet sich nach den Ausführungsbestimmungen über die Kosten der Feuerwehr-, Ölwehr-, Chemiewehr- und Strahlschutzeinsätze[^3].
 
-Die Personal- und Betriebskosten werden wie folgt entschädigt (Beträge
-in Fr.):
-a.
-Ausbildungskosten (Proben) pro AdF2) und Std.
-30.–
-b.
-Ausbildungskosten (Kurse) pro AdF und Tag
-200.–
-c.
-Garagierung pauschal pro Jahr für alle Fahrzeuge
-9'000.–
-d.
-Pauschalentschädigung für Administration pro Jahr
-2'000.–
-e.
-Materialverwalter pro Std.
-65.60
-1
+**Informationen zum Erlass**
 
-Art. 10
-
-c. Feuerwehr Engelberg
-
-Die Personal- und Betriebskosten werden wie folgt entschädigt (Beträge
-in Fr.):
-a.
-Ausbildungskosten (Proben) pro AdF und Std.
-30.–
-b.
-Ausbildungskosten (Kurse) pro AdF und Tag
-200.–
-c.
-Garagierung pauschal pro Jahr für alle Fahrzeuge
-500.–
-d.
-Pauschalentschädigung für Administration pro Jahr
-200.–
-e.
-Pauschalentschädigung für Materialverwalter pro Jahr
-300.–
-1
-
-Art. 11
-
-Einsatzkosten
-
-Die Kostenverrechnung richtet sich nach den Ausführungsbestimmungen über die Kosten der Feuerwehr-, Ölwehr-, Chemiewehr- und Strahlschutzeinsätze3).
-1
-
-2)
-3)
-
-Angehöriger der Feuerwehr
-GDB 546.116
-3
-
-546.112
-Informationen zum Erlass
 Ursprüngliche Fundstelle OGS 2017, 66
+
 Ursprüngliches Inkrafttretensdatum 1. Januar 2018
+
 Aufgehobene Erlasse
-- Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr
-der Gemeinde Sarnen vom 17. Mai 2004 (OGS 2004, 43, OGS 2008,
-103),
-- Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr
-der Gemeinde Engelberg vom 17. Mai 2004 (OGS 2004, 40, OGS 2008,
-103)
 
-4
+- Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Sarnen vom 17. Mai 2004 (OGS 2004, 43, OGS 2008, 103),
+- Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Engelberg vom 17. Mai 2004 (OGS 2004, 40, OGS 2008, 103)
 
-546.112
+geändert durch:
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-05.12.2017
-
-01.01.2018
-
-Erlass
-
-Erstfassung
+- Nachtrag vom 27. Juni 2023, in Kraft seit 1. Januar 2023 (OGS 2023, 18)
 
 OGS 2017, 66
 
-5
+# Änderungstabelle - Nach Beschluss
 
-546.112
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.12.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 66 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, c. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, d. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, e. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, f. | eingefügt | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, c. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, d. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, e. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, f. | eingefügt | OGS 2023,18 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.12.2017 | 01.01.2018 | Erstfassung | OGS 2017, 66 |
+| Art. 9 Abs. 1, c. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 9 Abs. 1, d. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 9 Abs. 1, e. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 9 Abs. 1, f. | 27.06.2023 | 01.01.2023 | eingefügt | OGS 2023,18 |
+| Art. 10 Abs. 1, c. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 10 Abs. 1, d. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 10 Abs. 1, e. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 10 Abs. 1, f. | 27.06.2023 | 01.01.2023 | eingefügt | OGS 2023,18 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-05.12.2017
-
-01.01.2018
-
-Erstfassung
-
-OGS 2017, 66
-
-6
+[^1]: GDB 546.1
+[^2]: Angehöriger der Feuerwehr
+[^3]: GDB 546.116
