@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/218671/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Contrat-type de travail avec
 salaires minimaux impératifs de
@@ -38,11 +38,8 @@ Dispositions générales
 
 Art. 1
 Champ d'application
-1 Sont considérés comme travailleurs de l'économie domestique, au sens du présent contrat-type, les
-travailleuses et travailleurs (ci-après : travailleurs) occupés dans :
-a) un ménage privé;
-b) une pension ou autre institution non soumise à la loi fédérale sur le travail dans l'industrie, l'artisanat et le
-commerce, du 13 mars 1964 (LTr), et qui n’est pas régie par une convention collective de travail.
+1 Le présent contrat-type s'applique aux rapports de travail du personnel de l'économie domestique occupé
+dans un ménage privé.(7)
 2 Le présent contrat-type s’applique à tout le personnel, y compris aux travailleurs dont les services ont été
 loués, affecté aux activités domestiques traditionnelles ou nouvelles, notamment aux maîtres d'hôtel,
 gouvernantes, cuisiniers, cuisinières, valets de chambre, femmes de chambre, chauffeurs, jardiniers,
@@ -71,16 +68,13 @@ de l’article 34d du règlement sur l'assurance-vieillesse et survivants, du 31
 k) aux secrétaires personnels, assistants administratifs employés par des personnes physiques ou ménages
 privés.(3)
 Art. 2
-
 Dérogations
-
+1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en
+italiques.
+2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
-1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en
-
-italiques.
-2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
 
 Chapitre II
 
@@ -105,7 +99,7 @@ Obligations du travailleur
 
 Art. 5
 Durée du travail
-1 La durée de la semaine de travail des travailleurs à temps complet est de 45 heures.
+1 La durée de la semaine de travail est de 45 heures.(7)
 2 La journée de travail effectif des travailleurs à temps partiel ne doit pas dépasser 8 heures.
 3 Le travailleur bénéficie d'une pause d'au minimum une demi-heure pour les repas de midi et du soir et d'une
 pause d'un quart d’heure par demi-journée. Ces pauses ne sont pas comprises dans la durée du travail.
@@ -137,72 +131,55 @@ Salaires (art. 322, 322c et 360a CO)
 1 Les salaires minimaux bruts sont les suivants :
 Catégories salariales
 fr. x 12
-Jardinier et jardinière porteurs
-d'un CFC ou d’un titre ou d’une
-expérience équivalents
-Employé porteur d'un CFC ou,
-dans les métiers ci-après, d’un
-titre ou d’une expérience de
-5 ans équivalents :
-– cuisiniers, cuisinières et
-chauffeurs
-
 fr. x 13
 
 fr./h.
 
-4 939,35
+Personnel qualifié porteur d'un
+CFC d'horticultrice ou
+d'horticulteur ou d'un titre
+équivalent
 
-4 559,40
+5 097,30
 
-25,33
+4 705,20
 
-4 537,65
+26,14
 
-4 188,60
+Personnel qualifié, porteur
+d'un autre CFC ou d'un titre
+équivalent
 
-23,27
+4 780,00
 
+4 412,31
+
+24,51
+
+Personnel qualifié porteur
+d'une AFP, d'un titre
+équivalent ou avec 4 ans
+d'expérience professionnelle
+
+4 730,00
+
+4 366,15
+
+24,26
+
+Personnel sans qualification
+ou avec expérience
+
+4 680,00
+
+4 320,00
+
+24,00(7)
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
-– maîtres d'hôtel et
-gouvernantes
-Employé porteur d'un AFP
-
-4 537,65
-
-4 188,60
-
-23,27
-
-Employé porteur d’un autre
-titre
-
-4 537,65
-
-4 188,60
-
-23,27
-
-Employé non qualifié avec
-4 ans d’expérience
-professionnelle utile au poste
-
-4 537,65
-
-4 188,60
-
-23,27
-
-Employé non qualifié
-
-4 537,65
-
-4 188,60
-
-23,27(6)
-
+professionnelle inférieure à
+4 ans
 1bis Entre 20 h 00 et 07 h 00, le travailleur perçoit du salaire minimum visé à l'alinéa 1 :
 
 a) 60%, pour les veilles de nuit accomplies sans interruption;
@@ -221,9 +198,9 @@ dernier jour tombe un dimanche ou un jour férié, le jour ouvrable précédent.
 6 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures
 supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la source) est remis chaque
 mois au travailleur.
-7 Les salaires minimaux prévus aux alinéas 1 et 1bis ont un caractère impératif au sens de l’article 360a CO
-pour une durée hebdomadaire de 45 heures. En cas de travail partiel, le salaire minimum est calculé prorata
-temporis.(3)
+7 Les salaires minimaux prévus aux alinéas 1 et 1bis ont un caractère impératif au sens de l’article 360a CO.
+Les salaires mensualisés ont été calculés pour une durée hebdomadaire de 45 heures. En cas de travail partiel,
+le salaire minimum est calculé prorata temporis.(7)
 8 Le caractère impératif des salaires minimaux est valable pour une durée de 3 ans, soit jusqu’au 31 décembre
 2023.(5)
 Art. 10bis(3) Contrat de travail et registre des heures
@@ -251,11 +228,7 @@ Art. 13(6) Maladie (art. 324a CO)
 1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant
 720 jours dans une période de 900 jours. Les primes sont payées paritairement chaque mois, sauf accord écrit
 mettant la totalité des primes à la charge de l’employeur.
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 2 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas
-
 responsable du défaut d’assurance.
 Art. 14
 Accidents (art. 324b CO)
@@ -263,6 +236,10 @@ Accidents (art. 324b CO)
 8 heures par semaine, contre les accidents non professionnels.
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents
 non professionnels à la charge de l’employé.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
+
 Art. 15
 
 Service militaire, service civil et protection civile
@@ -314,27 +291,29 @@ congé payé en compensation, dans les 4 semaines qui précèdent ou qui suivent
 s’applique aux travailleurs payés à l’heure et qui travaillent le 1 er août.(3)
 Art. 20
 Absences justifiées (art. 329 al. 3 CO)
-1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
+1 En plus des jours fériés, l’employeur accorde au personnel concerné, sans réduction du salaire :(7)
 a) 3 jours de congé en cas de mariage du travailleur ou d’enregistrement de partenariat;
-b) 3 jours de congé lors de la naissance d’un enfant;
+b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
+paternité ou adoption au sens de l'alinéa 4 ne sont pas réalisées; (7)
 c) 3 jours de congé en cas de décès du conjoint, d'un partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
 des beaux-parents;
 e) 1 jour de congé en cas de décès d’un oncle ou d’une tante.
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 2 Lorsque le mariage, l’enregistrement de partenariat, la naissance ou les obsèques ont lieu à l’étranger et que
+
 le voyage en train, simple course, dure plus de 8 heures, l’employeur accorde un jour de congé payé
 supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
 vigueur.
-4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
-5 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
-(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
-(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
-maternité et d'adoption, du 21 avril 2005.(6)
+4 Sont réservés les congés payés prévus par le droit fédéral en cas d'adoption, de maternité (art. 329f CO), de
+paternité (art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans
+sa santé (art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas
+de maternité et d'adoption, du 21 avril 2005.(7)
+5 Les absences justifiées qui tombent sur un jour non travaillé ou pendant les vacances sont compensées. (7)
 Art. 21
 Vacances (art. 329a et 329d CO)
 1 La durée des vacances annuelles payées obligatoires est de :
@@ -381,11 +360,7 @@ surveillance.
 2 Ils sont chargés notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes
 gens et des personnes en formation ainsi que la sécurité des installations.
 Art. 25
-
 Juridiction
-Source SILGENEVE PUBLIC, 5
-
-rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent
 contrat-type.
 
@@ -397,14 +372,15 @@ Art. 26
 Clause abrogatoire
 Le contrat-type de travail pour les travailleurs de l'économie domestique à temps complet et à temps partiel, du
 30 mars 2004, est abrogé.
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
+
 Art. 27
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe(3)
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante :
-https://silgeneve.ch/legis
 L'ordonnance fédérale du 6 juin 2011 sur les domestiques privés peut être téléchargée à l'adresse Internet
 suivante :
 http://www.admin.ch/ch/f/rs/1/192.126.fr.pdf
@@ -448,6 +424,15 @@ n.t. : 1/4d, 10/1, 10/8, 13/2b, 13/2c,
 13/2d, 13/2e, annexe (paragraphe 4),
 annexe (paragraphe 5);
 a. : 1/4l, annexe (paragraphe 6)
+5. n.t. : 1/2, 1/4d, 1/4h, 7 (note), 10/1,
+10/1bis, 10/8, 10bis/4, 17, 24, annexe
+(paragraphe 5);
+a. : 7/3
+6. n. : 20/5;
+n.t. : 10/1, 10/2, 13;
+a. : annexe (paragraphe 5)
+7. n.t. : 1/1, 5/1, 10/1, 10/7, 20/1 phr. 1,
+20/1b, 20/4, 20/5
 
 Date
 d'adoption
@@ -471,17 +456,6 @@ vigueur
 
 01.01.2018
 
-Source SILGENEVE PUBLIC, 6
-
-rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
-5. n.t. : 1/2, 1/4d, 1/4h, 7 (note), 10/1,
-10/1bis, 10/8, 10bis/4, 17, 24, annexe
-(paragraphe 5);
-a. : 7/3
-6. n. : 20/5;
-n.t. : 10/1, 10/2, 13;
-a. : annexe (paragraphe 5)
-
 15.12.2020
 
 01.01.2021
@@ -490,4 +464,8 @@ a. : annexe (paragraphe 5)
 
 01.01.2022
 
-Source SILGENEVE PUBLIC, 7
+15.12.2022
+
+01.01.2023
+
+Source SILGENEVE PUBLIC, 6
