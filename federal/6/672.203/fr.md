@@ -4,8 +4,8 @@ sr: "672.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/6"
 title: "Ordonnance du 22 décembre 2004 sur le dégrèvement des dividendes suisses payés dans les cas de participations importantes détenues par des sociétés étrangères"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-6-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-6-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le dégrèvement des dividendes suisses payés dans les cas de participations importantes détenues par des sociétés étrangères
 
-du 22 décembre 2004 (Etat le 1<sup>er</sup> janvier 2022)
+du 22 décembre 2004 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -25,13 +25,13 @@ arrête:
 
 <sup>1</sup> La présente ordonnance règle, pour les cas de participations importantes, la procédure de déclaration par laquelle le dégrèvement de l’impôt sur les dividendes, prévu par une convention de double imposition ou par un autre traité international, est opéré à la source.
 
-<sup>2</sup> Elle s’applique aux sociétés suisses qui perçoivent un impôt à la source sur les dividendes conformément à la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^3] et dans lesquelles une société de capitaux, qui est un résident d’un Etat avec lequel la Suisse a conclu une convention de double imposition (société étrangère), détient une participation importante.
+<sup>2</sup> Elle s*’*applique aux sociétés suisses qui perçoivent un impôt à la source sur les dividendes conformément à la loi fédérale du 13 octobre 1965 sur l*’*impôt anticipé[^3] et dans lesquelles une société au sens de la convention de double imposition ou du traité international applicable, qui est sise dans un État avec lequel la Suisse a conclu une convention de double imposition ou un autre traité international (société étrangère), détient une participation importante.[^4]
 
 ###### Art. 2 Participation importante
 
 <sup>1</sup> Une société étrangère détient une participation importante dans la société suisse qui verse les dividendes lorsqu’elle dispose au minimum d’une participation donnant droit, selon la convention de double imposition déterminante ou un autre traité international, à un dégrèvement supplémentaire ou total de l’impôt anticipé.
 
-<sup>2</sup> Si la convention de double imposition ou le traité international déterminant ne contient pas de disposition spéciale concernant un dégrèvement supplémentaire en cas de participation importante, la société étrangère doit détenir directement ’au moins 20 % du capital de la société suisse.
+<sup>2</sup> Si la convention de double imposition ou le traité international déterminant ne contient pas de disposition spéciale concernant un dégrèvement supplémentaire en cas de participation importante, la société étrangère doit détenir directement au moins 10 % du capital de la société suisse.[^5]
 
 ###### Art. 3 Autorisation de la procédure de déclaration
 
@@ -41,7 +41,7 @@ arrête:
 
 <sup>3</sup> L’AFC vérifie si la société étrangère a droit au dégrèvement conformément à la convention de double imposition applicable ou à un traité international applicable.
 
-<sup>4</sup> L’autorisation est délivrée par écrit; elle est valable trois ans.
+<sup>4</sup> L’autorisation est délivrée par écrit; elle est valable cinq ans.[^6]
 
 <sup>5</sup> Si la demande est rejetée en tout ou en partie, la société suisse peut requérir une décision de l’AFC.
 
@@ -55,21 +55,27 @@ La société suisse qui verse les dividendes avise immédiatement l’AFC dès q
 
 <sup>2</sup> L’al. 1 est également applicable si l’autorisation n’a pas encore été accordée ou si la demande d’autorisation n’a pas pu être déposée à temps pour de justes motifs. Dans ce dernier cas, la demande doit être déposée ultérieurement avec la formule 108. Si la vérification selon l’art. 3, al. 3 révèle que la procédure de déclaration a été utilisée abusivement, l’impôt anticipé et, le cas échéant, les intérêts moratoires sont perçus après coup. Si la perception ultérieure de l’impôt est contestée, l’AFC rend une décision.
 
-###### Art. 6[^4] Voies de droit
+###### Art. 6[^7] Voies de droit
 
 <sup>1</sup> Les décisions de l’AFC sont sujettes à recours conformément aux dispositions générales de la procédure fédérale.
 
 <sup>2</sup> L’AFC a également qualité pour recourir devant le Tribunal fédéral.
 
-###### Art. 7 Echange de renseignements
+###### Art. 7 Échange de renseignements
 
 L’AFC peut transmettre aux autorités fiscales étrangères compétentes un duplicata des formules 108.
 
 ###### Art. 8 Réciprocité
 
-<sup>1</sup> L’AFC décide dans quelle mesure la procédure de déclaration ne s’applique qu’aux Etats garantissant la réciprocité.
+<sup>1</sup> L’AFC décide dans quelle mesure la procédure de déclaration ne s’applique qu’aux États garantissant la réciprocité.
 
-<sup>2</sup> Les Etats auxquels la procédure de déclaration ne s’applique pas sont énumérés dans une annexe à la présente ordonnance. L’AFC tient cette liste à jour.
+<sup>2</sup> Les États auxquels la procédure de déclaration ne s’applique pas sont énumérés dans une annexe à la présente ordonnance. L’AFC tient cette liste à jour.
+
+###### Art. 8a[^8] Dispositions transitoires de la modification du 4 mai 2022
+
+<sup>1</sup> L’art. 2, al. 2, de l’ancien droit s’applique aux demandes qui sont pendantes à l’entrée en vigueur de la modification du 4 mai 2022.
+
+<sup>2</sup> L’art. 1, al. 2, et l’art. 3, al. 4, de l’ancien droit s’appliquent aux demandes d’autorisation qui sont pendantes à l’entrée en vigueur de ladite modification.
 
 ###### Art. 9 Entrée en vigueur
 
@@ -78,4 +84,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
 [^1]: RS 672.2
 [^2]: Nouvelle teneur selon le ch. II 2 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
 [^3]: RS 642.21
-[^4]: Nouvelle teneur selon le ch. II 50 de l'O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^4]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mai 2022 sur la procédure de déclaration au sein du groupe en matière d’impôt anticipé, en vigueur depuis le 1er janv. 2023 (RO 2022 307).
+[^5]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mai 2022 sur la procédure de déclaration au sein du groupe en matière d’impôt anticipé, en vigueur depuis le 1er janv. 2023 (RO 2022 307).
+[^6]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mai 2022 sur la procédure de déclaration au sein du groupe en matière d’impôt anticipé, en vigueur depuis le 1er janv. 2023 (RO 2022 307).
+[^7]: Nouvelle teneur selon le ch. II 50 de l'O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^8]: Introduit par le ch. I 2 de l’O du 4 mai 2022 sur la procédure de déclaration au sein du groupe en matière d’impôt anticipé, en vigueur depuis le 1er janv. 2023 (RO 2022 307).
