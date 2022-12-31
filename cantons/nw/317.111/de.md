@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "317.111"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/229337/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13565"
 format: "pdf"
 ---
 
 317.111
 Zentralschweizer Fachhochschul-Verordnung
-vom 14. Dezember 2012 (Stand 1. Januar 2021)
+vom 14. Dezember 2012 (Stand 1. Januar 2023)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 19 Absatz 1b der Zentralschweizer FachhochschulVereinbarung vom 15. September 20111),
@@ -162,13 +162,9 @@ Mietverträge mit einer Mietzinssumme von über 200'000 Franken pro
 Jahr bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
 1
 
-Art. 11
-
-Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone
-
-Die Leistungen der Standortkantone im Bereich der Infrastrukturplanung und der Liegenschaftsbewirtschaftung und deren Entschädigung
-werden zwischen Konkordatsrat und Standortkantonen durch Leistungsvereinbarung geregelt.
-1
+Davon ausgenommen sind Mietverträge für Studierendenwohnungen,
+welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat abschliessen kann. *
+2
 
 3)
 
@@ -177,6 +173,14 @@ NG 317.11
 3
 
 317.111
+Art. 11
+
+Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone
+
+Die Leistungen der Standortkantone im Bereich der Infrastrukturplanung und der Liegenschaftsbewirtschaftung und deren Entschädigung
+werden zwischen Konkordatsrat und Standortkantonen durch Leistungsvereinbarung geregelt.
+1
+
 Art. 12
 
 Raumkosten
@@ -228,6 +232,16 @@ totalrevidiert
 
 A 2021, 723
 
+22.12.2022
+
+01.01.2023
+
+Art. 10 Abs. 2
+
+eingefügt
+
+2023-013
+
 5
 
 317.111
@@ -261,5 +275,15 @@ Art. 4
 totalrevidiert
 
 A 2021, 723
+
+Art. 10 Abs. 2
+
+22.12.2022
+
+01.01.2023
+
+eingefügt
+
+2023-013
 
 6
