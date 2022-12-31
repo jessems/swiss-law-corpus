@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Ordinanza del 7 dicembre 1998 concernente l'analisi della sostenibilità in agricoltura"
 lang: "it"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/19990101/it/xml/fedlex-data-admin-ch-eli-cc-1999-58-19990101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1999-58-20230101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza<br>concernente l’analisi della sostenibilità <br>in agricoltura
 
-del 7 dicembre 1998 (Stato 1° gennaio 1999)
+del 7 dicembre 1998 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 185 capoverso 2 della legge sull’agricoltura[^1],
+visti gli articoli 6*a* capoverso 2, 6*b* capoverso 3 e 185 capoverso 2 della legge del 29 aprile 1998[^1] sull’agricoltura (LAgr),[^2]
 
 ordina:
 
@@ -25,7 +25,13 @@ ordina:
 
 ###### Art. 1 Oggetto e campo d’applicazione
 
-<sup>1</sup> La presente ordinanza disciplina l’analisi della politica agricola e delle prestazioni dell’agricoltura dal profilo della sostenibilità.
+<sup>1</sup>
+
+La presente ordinanza disciplina:
+
+- a. l’analisi della politica agricola e delle prestazioni dell’agricoltura dal profilo della sostenibilità;
+- b. gli obiettivi di riduzione per le perdite di sostanze nutritive; e
+- c. i metodi per il calcolo delle perdite di azoto e di fosforo nonché dei rischi associati all’uso di prodotti fitosanitari.[^3]
 
 <sup>2</sup> L’analisi considera le ripercussioni economiche, ecologiche e sociali della politica agricola e delle prestazioni dell’agricoltura. È effettuata periodicamente.
 
@@ -64,7 +70,7 @@ Per analizzare la situazione economica del settore agricolo, l’Ufficio federal
 
 ###### Art. 4 Aziende agricole di riferimento
 
-<sup>1</sup> Per analizzare le aziende agricole di riferimento l’Ufficio federale utilizza i dati dell’analisi centralizzata dei dati contabili secondo l’ordinanza del 30 giugno 1993[^2] sull’esecuzione di rilevazioni statistiche federali.
+<sup>1</sup> Per analizzare le aziende agricole di riferimento l’Ufficio federale utilizza i dati dell’analisi centralizzata dei dati contabili secondo l’ordinanza del 30 giugno 1993[^4] sull’esecuzione di rilevazioni statistiche federali.
 
 <sup>2</sup>
 
@@ -91,7 +97,7 @@ Inoltre:
 
 <sup>1</sup> La situazione economica dell’agricoltura è analizzata anche regionalmente.
 
-<sup>2</sup> Le regioni considerate corrispondono alle zone o ai gruppi di zone definiti nell’ordinanza del 7 dicembre 1998[^3] sulle zone agricole.
+<sup>2</sup> Le regioni considerate corrispondono alle zone o ai gruppi di zone definiti nell’ordinanza del 7 dicembre 1998[^5] sulle zone agricole.
 
 # Sezione 3: Analisi secondo criteri ecologici e sociali
 
@@ -121,6 +127,38 @@ Per l’analisi ecologica l’Ufficio federale si fonda sui seguenti indicatori:
 
 <sup>2</sup> Osserva e analizza l’evoluzione dei relativi indicatori.
 
+# Sezione 3a:[^6] Perdite di sostanze nutritive nell’agricoltura e rischi associati all’uso di prodotti fitosanitari
+
+###### Art. 10a Obiettivo di riduzione per le perdite di azoto e di fosforo
+
+Rispetto al valore medio degli anni 2014–2016, entro il 2030 le perdite sono ridotte come segue:
+
+- a. azoto: di almeno il 10 per cento;
+- b. fosforo: di almeno il 20 per cento.
+
+###### Art. 10b Metodo per il calcolo delle perdite di azoto e di fosforo
+
+Per calcolare le perdite di azoto e di fosforo di cui all’articolo 10*a* si utilizza un metodo di bilancio nazionale input-output per l’agricoltura svizzera. È determinante il metodo di calcolo descritto nella pubblicazione «Bilancio delle sostanze nutritive dell’agricoltura svizzera per gli anni 1975–2018»[^7].
+
+###### Art. 10c Metodo per il calcolo dei rischi associati all’uso di prodotti fitosanitari
+
+<sup>1</sup> I rischi di cui all’articolo 6*b* LAgr sono determinati addizionando i rischi correlati all’utilizzo dei singoli principi attivi.
+
+<sup>2</sup>
+
+Sono calcolati valori di rischio per ogni principio attivo. Il calcolo avviene come segue:
+
+- a. per le acque superficiali e per gli habitat seminaturali: in base alla quantità del principio attivo che durante l’applicazione può potenzialmente finire in tali ambienti e in base alla tossicità del principio attivo;
+- b. per le acque sotterranee: in base alla quantità dei metaboliti del principio attivo che durante l’applicazione può potenzialmente finire nelle acque sotterranee.
+
+<sup>3</sup>
+
+I rischi sono calcolati annualmente per principio attivo come segue:
+
+- a. per le acque superficiali: moltiplicando il valore di rischio per gli organismi acquatici per la superficie trattata e per il fattore d’esposizione dipendente dalle condizioni d’uso;
+- b. per gli habitat seminaturali: moltiplicando il valore di rischio per gli organismi non bersaglio per la superficie trattata e per il fattore d’esposizione dipendente dalle condizioni d’uso;
+- c. per le acque sotterranee: moltiplicando il valore di rischio correlato al potenziale carico di metaboliti nelle acque sotterranee per la superfice trattata.
+
 # Sezione 4: Rapporto
 
 ###### Art. 11
@@ -136,5 +174,9 @@ Per l’analisi ecologica l’Ufficio federale si fonda sui seguenti indicatori:
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 [^1]: RS 910.1
-[^2]: RS 431.012.1
-[^3]: RS 912.1
+[^2]: Nuovo testo giusta il n. I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 266).
+[^3]: Nuovo testo giusta il n. I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 266).
+[^4]: RS 431.012.1
+[^5]: RS 912.1
+[^6]: Introdotta dal n. I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 266).
+[^7]: Agroscope (2020): Bilancio delle sostanze nutritive dell’agricoltura svizzera per gli anni 1975–2018, capitolo 2 (Materiale e metodi). Agroscope Science N. 100 / 2020, consultabile sotto www. agroscope.admin.ch > Pubblicazioni > Agroscope Science.

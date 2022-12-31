@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Verordnung vom 7. Dezember 1998 über die Beurteilung der Nachhaltigkeit in der Landwirtschaft"
 lang: "de"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/19990101/de/xml/fedlex-data-admin-ch-eli-cc-1999-58-19990101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-58-20230101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>über die Beurteilung der Nachhaltigkeit <br>in der Landwirtschaft
 
-vom 7. Dezember 1998 (Stand am 1. Januar 1999)
+vom 7. Dezember 1998 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 185 Absatz 2 des Landwirtschaftsgesetzes[^1],
+gestützt auf die Artikel 6*a* Absatz 2, 6*b* Absatz 3 und 185 Absatz 2 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG),[^2]
 
 verordnet:
 
@@ -25,7 +25,13 @@ verordnet:
 
 ###### Art. 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Beurteilung der Agrarpolitik und der Leistungen der Landwirtschaft unter dem Gesichtspunkt der Nachhaltigkeit.
+<sup>1</sup>
+
+Diese Verordnung regelt:
+
+- a. die Beurteilung der Agrarpolitik und der Leistungen der Landwirtschaft unter dem Gesichtspunkt der Nachhaltigkeit;
+- b. die Reduktionsziele für Nährstoffverluste; und
+- c. die Methoden zur Berechnung der Stickstoff- und Phosphorverluste sowie der Risiken durch den Einsatz von Pflanzenschutzmitteln.[^3]
 
 <sup>2</sup> Die Beurteilung betrifft die wirtschaftlichen, ökologischen und sozialen Auswirkungen der Agrarpolitik und der Leistungen der Landwirtschaft. Sie ist periodisch vorzunehmen.
 
@@ -64,7 +70,7 @@ Das Bundesamt stützt sich für die wirtschaftliche Beurteilung des Agrarsektors
 
 ###### Art. 4 Referenzbetriebe
 
-<sup>1</sup> Das Bundesamt verwendet für die Untersuchung der Referenzbetriebe die Daten aus der zentralen Auswertung von Buchhaltungsdaten nach der Verordnung vom 30. Juni 1993[^2] über die Durchführung von statistischen Erhebungen des Bundes.
+<sup>1</sup> Das Bundesamt verwendet für die Untersuchung der Referenzbetriebe die Daten aus der zentralen Auswertung von Buchhaltungsdaten nach der Verordnung vom 30. Juni 1993[^4] über die Durchführung von statistischen Erhebungen des Bundes.
 
 <sup>2</sup>
 
@@ -91,7 +97,7 @@ Dazu:
 
 <sup>1</sup> Die wirtschaftliche Beurteilung der Landwirtschaft erfolgt auch regionsweise.
 
-<sup>2</sup> Die zu Grunde gelegten Regionen entsprechen den in der landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 1998[^3] definierten Zonen oder Zonengruppen.
+<sup>2</sup> Die zu Grunde gelegten Regionen entsprechen den in der landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 1998[^5] definierten Zonen oder Zonengruppen.
 
 # 3. Abschnitt: Beurteilung nach ökologischen und sozialen Gesichtspunkten
 
@@ -121,6 +127,38 @@ Das Bundesamt stützt sich für die ökologische Beurteilung auf folgende Indika
 
 <sup>2</sup> Es verfolgt und beurteilt die Entwicklung entsprechender Indikatoren.
 
+# 3a. Abschnitt:[^6] Nährstoffverluste in der Landwirtschaft und Risiken durch den Einsatz von Pflanzenschutzmitteln
+
+###### Art. 10a Reduktionsziel für Stickstoff- und Phosphorverluste
+
+Im Vergleich zum Mittelwert der Jahre 2014–2016 werden bis zum Jahr 2030 die Verluste wie folgt reduziert:
+
+- a. Stickstoff: um mindestens 20 Prozent;
+- b. Phosphor: um mindestens 20 Prozent.
+
+###### Art. 10b Methode zur Berechnung der Stickstoff- und Phosphorverluste
+
+Zur Berechnung der Stickstoff- und Phosphorverluste nach Artikel 10*a* wird eine nationale Input-Output-Bilanz-Methode für die Schweizer Landwirtschaft verwendet. Massgebend ist die in der Publikation «Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018»[^7] beschriebene Berechnungsmethode.
+
+###### Art. 10c Methode zur Berechnung der Risiken durch den Einsatz von Pflanzenschutzmitteln
+
+<sup>1</sup> Die Risiken nach Artikel 6*b* LwG werden durch die Addition der mit der Verwendung der einzelnen Wirkstoffe verbundenen Risiken ermittelt.
+
+<sup>2</sup>
+
+Für jeden Wirkstoff werden Risikowerte berechnet. Diese basieren auf Folgendem:
+
+- a. für Oberflächengewässer und naturnahe Lebensräume: auf der Menge des Wirkstoffs, die bei der Anwendung potenziell in diese Umgebung gelangen kann, und auf der Toxizität des Wirkstoffs;
+- b. für das Grundwasser: auf der Menge der Metaboliten des Wirkstoffs, die bei der Anwendung potenziell ins Grundwasser gelangen kann.
+
+<sup>3</sup>
+
+Die Risiken werden jährlich pro Wirkstoff wie folgt berechnet:
+
+- a. für Oberflächengewässer: durch Multiplikation des Risikowertes für Wasserorganismen mit der behandelten Fläche und dem von den Anwendungsbedingungen abhängigen Expositionsfaktor;
+- b. für naturnahe Lebensräume: durch Multiplikation des Risikowertes für Nichtzielorganismen mit der behandelten Fläche und dem von den Anwendungsbedingungen abhängigen Expositionsfaktor;
+- c. für das Grundwasser: durch Multiplikation des Risikowertes für die potenzielle Metabolitenbelastung im Grundwasser mit der behandelten Fläche.
+
 # 4. Abschnitt: Berichterstattung
 
 ###### Art. 11
@@ -136,5 +174,9 @@ Das Bundesamt stützt sich für die ökologische Beurteilung auf folgende Indika
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 [^1]: SR 910.1
-[^2]: SR 431.012.1
-[^3]: SR 912.1
+[^2]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 266).
+[^3]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 266).
+[^4]: SR 431.012.1
+[^5]: SR 912.1
+[^6]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 266).
+[^7]: Agroscope (2020): Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018, Kapitel 2 (Material und Methoden). Agroscope Science Nr. 100 / 2020, abrufbar unter: www.agroscope.admin.ch > Publikationen > Agroscope Science.
