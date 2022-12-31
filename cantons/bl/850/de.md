@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222427/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Sozial- und die Jugendhilfe * (Sozialhilfegesetz,
 SHG)
-Vom 21. Juni 2001 (Stand 1. Januar 2022)
+Vom 21. Juni 2001 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1, § 103, § 105 und § 107 Abs. 2 der Kantonsverfassung
 vom 17. Mai 19841),
@@ -81,12 +81,16 @@ Gemeindegesetzes2) gemeinsam wahrnehmen.
 § 4
 Anspruch auf Hilfe
 1
-Notleidende Personen haben Anspruch auf unentgeltliche Beratung und auf
-materielle Unterstützung.
+Hilfesuchende Personen haben Anspruch auf unentgeltliche Beratung und bei
+vorliegender Bedürftigkeit Anspruch auf materielle Unterstützung. *
 2
-Die zuständige Gemeinde hat alle hilfesuchenden und hilfsbedürftigen Personen fachgerecht zu beraten und im erforderlichen Umfang zu unterstützen. *
+Die zuständige Gemeinde hat alle hilfesuchenden und hilfsbedürftigen Personen fachgerecht zu beraten, aktiv über ihre Rechte und Pflichten aufzuklären
+und im erforderlichen Umfang zu unterstützen. *
 3
 Die Festlegung der Hilfe soll zusammen mit der hilfesuchenden Person erfolgen. Die Hilfe kann mit Gegenleistungen verknüpft werden.
+4
+Bei der Festlegung der Hilfe ist auf das Wohl der Kinder besonders Rücksicht
+zu nehmen. *
 § 4a *
 Zuständigkeit
 1
@@ -96,12 +100,7 @@ zuständig.
 Für die Bestimmung des Unterstützungswohnsitzes, des Aufenthaltsorts und
 des Abschiebungsverbots gelten die Vorschriften des Bundesgesetzes vom
 24. Juni 19773) über die Zuständigkeit für die Unterstützung Bedürftiger sinngemäss.
-2.1 Materielle Unterstützungen
-§ 4b *
-Unklare Bedürftigkeit
-1
-Bei unklarer Bedürftigkeit werden materielle Unterstützungen verweigert oder
-eingestellt.
+
 2) SGS 180
 3) SR 851.1
 
@@ -113,6 +112,12 @@ GS 34.0143
 
 850
 
+2.1 Materielle Unterstützungen
+§ 4b *
+Unklare Bedürftigkeit
+1
+Bei unklarer Bedürftigkeit werden materielle Unterstützungen verweigert oder
+eingestellt.
 § 4c *
 Nothilfe
 1
@@ -124,8 +129,7 @@ b.
 Ausländerinnen und Ausländer, die sich lediglich zum Zweck der Stellensuche in der Schweiz aufhalten sowie deren Familienangehörige,
 c.
 Touristinnen und Touristen sowie
-d.
-Personen mit einer rechtskräftigen ausländerrechtlichen Wegweisungsverfügung ab Ablauf der festgesetzten Ausreisefrist.
+d. * Personen mit einer rechtskräftigen ausländerrechtlichen Wegweisungsverfügung.
 2
 Auf Antrag wird Nothilfe im Sinne von Art. 12 der Bundesverfassung der
 Schweizerischen Eidgenossenschaft4) ausgerichtet.
@@ -148,19 +152,12 @@ Umfang
 Unterstützungen werden an die Aufwendungen für den Grundbedarf, eine
 angemessene Wohnung, obligatorische Versicherungen, medizinische Behandlung und Pflege, Tagesbetreuung, familienstützende Massnahmen sowie
 an weitere notwendige Aufwendungen gewährt. *
-2
-Unterstützungen werden nur an laufende Aufwendungen gemäss Abs. 1
-gewährt. Ausnahmsweise können Unterstützungen zur Schuldentilgung, insbesondere von Wohnungs- oder Gesundheitskosten, gewährt werden, wenn damit einer bestehenden oder drohenden Notlage zweckmässig begegnet werden kann. *
-2bis
-Es können ausnahmsweise Unterstützungen gewährt werden zur Tilgung
-von Schulden, die während der Unterstützung aufgrund nicht bestimmungsgemässer Verwendung der Unterstützungsleistung entstehen. *
-2ter
-Materielle Unterstützungen gemäss den Abs. 2 und 2bis können von der laufenden Unterstützung bis maximal 30 % des Grundbedarfs abgezogen werden.
-Ausgenommen sind unterstützte Personen, bei denen sich der Grundbedarf
-nach § 10 der Sozialhilfeverordnung5) richtet. *
+1bis
+Unterstützten Personen, insbesondere Kindern, Jugendlichen und jungen
+Erwachsenen, ist eine ihren Fähigkeiten entsprechende persönliche Förderung
+und Ausbildung zu ermöglichen. *
 
 4) SR 101
-5) SGS 850.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -170,10 +167,25 @@ GS 34.0143
 
 850
 
-Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach
-der Grösse des Haushalts und Alterskategorie ab. Er kann sich dabei an den
-Richtlinien der Schweizerischen Konferenz für Sozialhilfe orientieren. *
+Unterstützungen werden nur an laufende Aufwendungen gemäss Abs. 1
+gewährt. Ausnahmsweise können Unterstützungen zur Schuldentilgung, insbesondere von Wohnungs- oder Gesundheitskosten, gewährt werden, wenn damit einer bestehenden oder drohenden Notlage zweckmässig begegnet werden kann. *
+2bis
+Es können ausnahmsweise Unterstützungen gewährt werden zur Tilgung
+von Schulden, die während der Unterstützung aufgrund nicht bestimmungsgemässer Verwendung der Unterstützungsleistung entstehen. *
+2ter
+Materielle Unterstützungen gemäss den Abs. 2 und 2bis können von der laufenden Unterstützung bis maximal 30 % des Grundbedarfs abgezogen werden.
+Ausgenommen sind unterstützte Personen, bei denen sich der Grundbedarf
+nach § 10 der Sozialhilfeverordnung5) richtet. *
+2quater
+Bei der Ausrichtung der Unterstützung darf die Nothilfe nicht unterschritten werden. *
 3
+Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach
+der Grösse des Haushalts, Alterskategorie und weiteren Kriterien ab. Er kann
+sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe
+(SKOS) orientieren. Er passt die Unterstützung der Teuerung an. Betreffend
+die Teuerung übernimmt er die Empfehlungen der Konferenz der kantonalen
+Sozialdirektorinnen und Sozialdirektoren (SODK). *
+2
 
 § 6a *
 Besitz, Unterhalt und Betrieb eines Motorfahrzeugs
@@ -197,6 +209,17 @@ oder zu veräussern.
 Belehnt oder veräussert die bedürftige Person ihr Vermögen nicht im festgelegten Umfang, wird die Unterstützung entsprechend eingeschränkt.
 3
 Der Regierungsrat legt freie Einkünfte sowie freie Vermögensbeträge fest.
+
+5) SGS 850.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+5
+
+850
+
 § 7a *
 Gefestigtes Konkubinat
 1
@@ -218,18 +241,9 @@ Nichtgefestigtes Konkubinat und Wohngemeinschaft *
 Werden Personen unterstützt, die mit nichtunterstützten Personen in einem
 nichtgefestigten Konkubinat oder in Wohngemeinschaft leben und für diese
 Haushalts- oder Betreuungsarbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-5
-
-850
-
+2
 Beim nichtgefestigten Konkubinat gemäss Abs. 1 besteht die Vermutung,
 dass die unterstützte Person Haushalts- oder Betreuungsarbeit leistet. *
-2
-
 § 9
 Ausrichtung
 1
@@ -251,7 +265,15 @@ Pflichten der unterstützten Person
 1
 Die unterstützte Person ist verpflichtet, alle Massnahmen, die der Erreichung
 und Erhaltung ihrer Selbständigkeit dienen, aktiv zu nutzen und zu unterstützen.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+6
+
+850
+
 Die unterstützte Person ist insbesondere verpflichtet, bei der Abklärung des
 Anspruchs auf Unterstützungsleistungen mitzuwirken, mit den Behörden und
 Organen zusammenzuarbeiten sowie deren Auflagen und Weisungen zu befolgen. *
@@ -268,16 +290,7 @@ Verletzt die unterstützte Person schuldhaft ihre Pflichten, wird die Unterstüt
 Art. 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft 6), herabgesetzt. *
 4
 Der Regierungsrat regelt die Einzelheiten. *
-
-6) SR 101
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-6
-
-850
+2
 
 2.2 Rückerstattung
 § 12
@@ -288,7 +301,7 @@ Umfang zurückzuerstatten, als ihr nachträglich gesetzliche oder vertragliche
 Leistungen Dritter für den Unterstützungszeitraum zufliessen.
 2
 Das unterstützende Gemeinwesen kann die Leistungen Dritter direkt bei diesen einfordern und mit der zurückzuerstattenden Unterstützung verrechnen.
-§ 13
+§ 13 *
 Rückerstattung aufgrund wirtschaftlicher Verhältnisse
 1
 Die unterstützte Person ist verpflichtet, bezogene Unterstützungen zurückzuerstatten, wenn sich ihre wirtschaftlichen Verhältnisse so weit gebessert haben, dass eine Rückerstattung ganz oder teilweise zumutbar ist. *
@@ -300,7 +313,16 @@ unterstützte Person für sich und für die mit ihr gemeinsam unterstützten Per
 Unrechtmässig bezogene Leistungen sind samt 5 % Zins zurückzuzahlen. In
 Fällen grosser Härte ist die Rückerstattungsforderung auf Gesuch hin ganz
 oder teilweise zu erlassen.
-2
+6) SR 101
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+7
+
+850
+
 Bei einer laufenden Unterstützung kann die Sozialhilfebehörde die unrechtmässig bezogenen Leistungen bis maximal 30 % des Grundbedarfs in Abzug
 bringen.
 3
@@ -309,6 +331,8 @@ Grundes, spätestens jedoch 10 Jahre seit Ausrichtung der Leistung.
 4
 Rückerstattungsforderungen, die aufgrund einer strafbaren Handlung bestehen, verjähren nach Massgabe des Strafrechts, sofern dieses eine längere
 Verjährungsfrist vorsieht.
+2
+
 § 14
 Rückerstattungsschuld
 1
@@ -321,22 +345,12 @@ Die Rückerstattungsforderungen gemäss den §§ 12 und 13 verjähren nach
 10 Jahren seit Ende des Unterstützungszeitraums. *
 4
 Die durch ein Grundpfand gesicherte Rückerstattung unterliegt keiner Verjährung. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-7
-
-850
-
 § 14a * Befreiung von der Rückerstattungspflicht
 1
 Nicht der Rückerstattungspflicht gemäss § 13 Abs. 1 unterliegen Unterstützungen an junge Erwachsene bis zum vollendeten 25. Lebensjahr, die diese
 aufgrund eigenen Rechts erhalten haben.
 2
-Die Kosten für die Förderungsprogramme, für die Beschäftigungen sowie für
-die Anreizbeiträge unterliegen keiner Rückerstattungspflicht.
+Die Kosten für die Integrationsmassnahmen, die Zuschüsse sowie die Anreizbeiträge unterliegen keiner Rückerstattungspflicht. *
 2.3 Überbrückungshilfen
 § 15
 Gewährung von Überbrückungshilfen
@@ -347,30 +361,6 @@ das Ende der Notlage sowie die Rückzahlung absehbar sind.
 Erweist sich das Ende der Notlage und die Rückzahlung nicht als absehbar
 wie angenommen, ist die Überbrückungshilfe in eine Unterstützung umzuwandeln.
 
-3 Eingliederung bedürftiger Personen *
-§ 16 *
-Förderungsprogramme
-1
-Die Gemeinden bieten unterstützten Personen Programme an, die deren
-Arbeitsmarktfähigkeit fördern (kurz: Förderungsprogramme). *
-2
-Sie können die Teilnahme an Förderungsprogrammen anordnen. *
-3
-Die Förderungsprogramme umfassen alle zweckgerichteten Arten von Tätigkeiten, Schulungen und Weiterbildungen und sind auf bereits erfolgte Förderungsmassnahmen abzustimmen. Sie sind auf die Vereinbarkeit von beruflichen und familiären Aufgaben auszurichten und haben die Verbesserung der
-Geschlechtervertretung in den verschiedenen Funktionen zu fördern.
-§ 17 *
-Anreizbeiträge an Arbeitgebende
-1
-Die Gemeinden vergüten Arbeitgebenden, die unterstützte, leistungsreduzierte Personen anstellen, die Lohnnebenkosten und richten ihnen eine Betreuungspauschale aus (kurz: Anreizbeitrag).
-2
-Vor Ausrichtung eines Anreizbeitrags ist die Stellungnahme der Sozialpartner
-einzuholen.
-3
-Die Arbeitgebenden dürfen die Personen nicht an Einsatzbetriebe verleihen.
-§ 18 *
-Ausführungsbestimmungen
-1
-Der Regierungsrat legt die Betreuungspauschale fest.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
@@ -379,19 +369,90 @@ GS 34.0143
 
 850
 
-Die Gemeinden überprüfen mindestens einmal jährlich den Grad der Leistungsreduktion.
+3 Eingliederung bedürftiger Personen *
+§ 15a * Assessmentcenter
+1
+Der Kanton betreibt ein Assessmentcenter als Anlaufs-, Beratungs- und Koordinationsstelle.
 2
+Das Assessmentcenter hat zum Ziel, durch geeignete Massnahmen einer
+Sozialhilfeabhängigkeit frühzeitig entgegenzuwirken. Dies erfolgt insbesondere
+durch Förderung der Arbeitsmarktfähigkeit unter Einbezug und Koordination
+der einzelnen Institutionen.
+3
+Das Assessmentcenter richtet sich in erster Linie an im Kanton wohnhafte erwerbslose Personen, insbesondere an Personen, denen eine Aussteuerung
+droht.
+4
+Personen, die von der Sozialhilfe unterstützt werden, können unter bestimmten Voraussetzungen durch die Gemeinden dem Assessmentcenter zugewiesen werden.
+5
+Das Nähere regelt der Regierungsrat.
+§ 16 *
+Integrationsmassnahmen *
+1
+Die Gemeinden ermöglichen den unterstützten Personen die Teilnahme an
+Integrationsmassnahmen. *
+2
+Integrationsmassnahmen sind: *
+a. * Förderungsprogramme,
+b. * Sprachförderungskurse,
+c. * Grundkompetenzkurse,
+d. * Beschäftigungsprogramme,
+e. * Massnahmen der sozialen Integration,
+f. * Massnahmen der frühen Sprachförderung.
+3
+Die Gemeinden können die Teilnahme an Integrationsmassnahmen anordnen. *
+4
+Integrationsmassnahmen sind auf bereits erfolgte Integrationsmassnahmen
+abzustimmen. Sie sind auf die Vereinbarkeit von beruflichen und familiären
+Aufgaben auszurichten. *
+§ 16a * Definitionen der Integrationsmassnahmen
+1
+Förderungsprogramme dienen der Förderung der Arbeitsmarktfähigkeit.
+2
+Sprachförderungskurse dienen dem Erwerb der deutschen Sprache.
+3
+Grundkompetenzkurse dienen dem Erlangen von grundlegenden Kenntnissen und Fähigkeiten in den Bereichen Lesen, Schreiben, mündliche Ausdrucksfähigkeit, Grundkenntnisse der Mathematik sowie Anwendung von Informations- und Kommunikationstechnologien.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+9
+
+Beschäftigungsprogramme dienen einer geordneten Alltagsbewältigung.
+Massnahmen der sozialen Integration dienen der Förderung des Zusammenlebens, insbesondere der einheimischen und der zugewanderten Bevölkerung.
+6
+Massnahmen der frühen Sprachförderung dienen dem Erwerb der deutschen
+Sprache im Vorschulalter.
+4
+5
+
+§ 17 *
+Anreizbeiträge an Arbeitgebende
+1
+Anreizbeiträge fördern die Eingliederung in den ersten Arbeitsmarkt und zielen auf die Ablösung von der Sozialhilfe ab. *
+1bis
+Anreizbeiträge setzen sich zusammen aus: *
+a.
+den Lohnnebenkosten (arbeitgeberseitig) und
+b.
+der Betreuungspauschale.
+1ter
+Die Gemeinden vergüten Arbeitgebenden, die unterstützte leistungsreduzierte Personen anstellen, für in der Regel maximal 1 Jahr die Lohnnebenkosten (arbeitgeberseitig) und richten ihnen eine Betreuungspauschale aus. *
+2
+Die Gemeinden können Arbeitgebenden, die unterstützte Personen anstellen,
+für eine begrenzte Zeit die Lohnnebenkosten (arbeitgeberseitig) ausrichten. *
+3
+Die Arbeitgebenden dürfen die Personen nicht an Einsatzbetriebe verleihen.
+4
+Das Nähere regelt der Regierungsrat. *
+§ 18 *
+
+…
 
 § 19 *
-Beschäftigungen
-1
-Die Gemeinden bieten unterstützten Personen zumutbare Beschäftigungen
-an, die deren geordnete Alltagsbewältigung fördern oder erhalten (kurz: Beschäftigungen).
-2
-Sie können die Ausübung einer Beschäftigung anordnen.
-3
-Die Beschäftigungen können insbesondere zugunsten der Allgemeinheit und
-gemeinnütziger Institutionen erfolgen.
+
+…
 
 4 Therapien für alkohol- oder drogenkranke Personen
 § 20
@@ -406,12 +467,6 @@ Unterstützungen für stationäre Drogentherapien
 Der Kanton gewährt bedürftigen Personen materielle Unterstützungen für stationäre, freiwillige oder aufgrund des Kindes- und Erwachsenenschutzrechts
 angeordnete Drogentherapien. Die Therapien müssen die Rehabilitation und
 so weit als möglich die Abstinenz zum Ziel haben. *
-2
-Bei Drogentherapien von Minderjährigen richtet der Kanton Beiträge aus, welche sich an den Bestimmungen der Jugendhilfe über die Beiträge an die Unterbringung in Wohnheimen orientieren. Die Unterhaltspflichtigen beteiligen sich
-gemäss § 28a an den Beiträgen. Der Regierungsrat regelt die Einzelheiten. *
-3
-Geht die Therapie über die Volljährigkeit hinaus, wird ab diesem Zeitpunkt
-eine Unterstützung gemäss Abs. 1 ausgerichtet. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -419,10 +474,17 @@ GS 34.0143
 
 850
 
-9
+10
+
+Bei Drogentherapien von Minderjährigen richtet der Kanton Beiträge aus, welche sich an den Bestimmungen der Jugendhilfe über die Beiträge an die Unterbringung in Wohnheimen orientieren. Die Unterhaltspflichtigen beteiligen sich
+gemäss § 28a an den Beiträgen. Der Regierungsrat regelt die Einzelheiten. *
+3
+Geht die Therapie über die Volljährigkeit hinaus, wird ab diesem Zeitpunkt
+eine Unterstützung gemäss Abs. 1 ausgerichtet. *
+2
+
 5 Bevorschussung und Vollstreckungshilfe für Unterhaltsbeiträge *
 5.1 Bevorschussung
-
 § 22 *
 Unterhaltsbeiträge für Kinder
 1
@@ -454,6 +516,15 @@ Eine nachträgliche Bevorschussung von Unterhaltsbeiträgen ist nur für den
 vorangegangenen Monat zulässig.
 2
 Die Unterhaltspflichtigen sind für die Vollstreckungsgebühren ersatzpflichtig.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+11
+
+850
+
 5.2 Vollstreckungshilfe *
 § 25
 
@@ -466,14 +537,7 @@ der von der Kindesschutzbehörde genehmigten oder gerichtlich verfügten Unterha
 Er hilft geschiedenen oder getrennten Ehegatten mit Niederlassung im
 Kanton bei der Vollstreckung der gerichtlich verfügten Unterhaltsansprüche,
 wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-10
-
-850
-
+2bis
 Abs. 2 gilt auch für Personen in aufgelöster eingetragener Partnerschaft sowie für Partner und Partnerinnen in eingetragener Partnerschaft, deren Getrenntleben gerichtlich geregelt ist. *
 3
 Die Unterhaltspflichtigen sowie die unterhaltsberechtigten Ehegatten oder
@@ -483,8 +547,6 @@ Vollstreckungsgebühren ersatzpflichtig. *
 Unterhaltsberechtigte Ehegatten und Partner und Partnerinnen in guten
 wirtschaftlichen Verhältnissen entrichten im Falle einer erfolgreichen Vollstreckung eine Gebühr für die kantonale Hilfe bei der Vollstreckung ihrer Unterhaltsansprüche (kurz: Inkassogebühr). Die Inkassogebühr beträgt höchstens
 CHF 1'000.–. *
-2bis
-
 § 25a * Beschränkung bei der Inkassohilfe
 1
 Für fällig gewordene Unterhaltsbeiträge wird die Inkassohilfe nur gewährt,
@@ -503,19 +565,20 @@ baulichen Anforderungen erfüllt.
 3
 Als bewilligungspflichtiges Heim für Kinder oder Jugendliche gilt jede Institution oder Abteilung davon, die regelmässig Minderjährigen Erziehung, Pflege
 oder Betreuung tags- oder nachtsüber gewährt.
-4
-Als bewilligungspflichtiges Heim für Erwachsene gilt jede privatrechtliche Institution oder Abteilung davon, die regelmässig Erwachsenen Pflege oder
-Betreuung tags- oder nachtsüber gewährt.
-5
-Für die Alters- und Pflegeheime sowie für die Heime für Personen mit Behinderung gelten die speziellen Regelungen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
-11
+12
 
 850
+
+Als bewilligungspflichtiges Heim für Erwachsene gilt jede privatrechtliche Institution oder Abteilung davon, die regelmässig Erwachsenen Pflege oder
+Betreuung tags- oder nachtsüber gewährt.
+5
+Für die Alters- und Pflegeheime sowie für die Heime für Personen mit Behinderung gelten die speziellen Regelungen. *
+4
 
 7 Jugendhilfe *
 7.1 Angebote *
@@ -544,27 +607,25 @@ Der Kanton gewährt Beiträge:
 a.
 an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen oder
 benachbarten ausländischen Wohnheimen;
-*
-b.
-an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen
+b. * an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen
 in anerkannten, inländischen Pflegefamilien;
 c. * an die Kosten für Leistungen der ambulanten erzieherischen Hilfen von
 anerkannten Anbietern.
 2
 Beiträge werden gewährt, wenn die Leistung fachlich indiziert oder jugendstrafrechtlich oder im Rahmen des Kindesschutzrechts angeordnet ist und das
 Kind bzw. die oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat. *
-3
-Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen
-Gründen können sie darüber hinaus gewährt werden, sofern eine Leistung
-während der Minderjährigkeit begonnen hat. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
 850
 
-12
+13
+
+Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen
+Gründen können sie darüber hinaus gewährt werden, sofern eine Leistung
+während der Minderjährigkeit begonnen hat. *
+3
 
 § 28a * Kostenbeteiligung
 1
@@ -605,29 +666,25 @@ Die Anerkennung eines Angebots der ambulanten erzieherischen Hilfen richtet sich
 Im Bereich der Unterstützung bedürftiger Personen
 1
 Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33.
-2
-Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen,
-die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes 7). *
-3
-Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen: *
-a. * die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben;
-7) SR 851.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
-13
+14
 
 850
 
+Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen,
+die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes 7). *
+3
+Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen: *
+a. * die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben;
 b.
-
 für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist.
-
 4
-
 ... *
+2
 
 § 32
 Im Bereich der Unterstützung Asylsuchender
@@ -645,7 +702,7 @@ d.
 kann Erstaufnahmeheime führen.
 3
 Der Regierungsrat regelt die Einzelheiten.
-§ 33
+§ 33 *
 Im Bereich der Rückerstattung *
 1
 Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, klärt
@@ -660,21 +717,25 @@ legt die Ansätze fest. *
 § 34 *
 Im Bereich der Eingliederung bedürftiger Personen
 1
-Die Gemeinden tragen die mit den Förderungsprogrammen und Beschäftigungen zusammenhängenden Kosten sowie die Anreizbeiträge.
+Die Gemeinden tragen die mit den Integrationsmassnahmen zusammenhängenden Kosten sowie die Lohnnebenkosten gemäss § 17 Abs. 1bis Bst. a. *
 2
 Der Kanton vergütet der Gemeinde, welche die Unterstützung ausgerichtet
-hat, die Hälfte der angefallenen Kosten für die Förderungsprogramme und Be schäftigungen. Der Regierungsrat legt die Voraussetzungen sowie eine Obergrenze für die Kantonsvergütungen fest. *
-3
-Er vergütet der Gemeinde, welche die Unterstützung ausgerichtet hat, die
-Hälfte der ausgerichteten Anreizbeiträge. *
+hat, die Hälfte der angefallenen Kosten für die Integrationsmassnahmen. Der
+Regierungsrat legt die Voraussetzungen sowie eine Obergrenze für die
+Kantonsvergütungen fest. *
+7) SR 851.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
-14
+15
 
 850
+
+Der Kanton trägt die Betreuungspauschale gemäss § 17 Abs. 1bis Bst. b und
+vergütet diese der Gemeinde. *
+3
 
 § 35
 Im Bereich der Unterstützungen für stationäre Drogentherapien
@@ -702,7 +763,7 @@ Gemeindeaufgaben dieses Gesetzes (kurz: Sozialhilfebehörde).
 2
 Die Gemeindeordnung bestimmt das Wahlorgan der Sozialhilfebehörde sowie
 die Zahl derer Mitglieder. Sie kann vorsehen, dass ein Mitglied dem Gemeinderat angehört. *
-§ 38
+§ 38 *
 Schweigepflicht
 1
 Personen, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, haben über Angelegenheiten, die ihnen dabei zur
@@ -716,31 +777,30 @@ eine Straftat zur Anzeige gebracht wird; oder
 c.
 aufgrund einer gesetzlichen Bestimmung ein Auskunftsrecht oder eine
 Auskunftspflicht besteht.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+16
+
+850
+
 § 38a * Informationsbeschaffung
 1
 Die für den Vollzug dieses Gesetzes benötigten Informationen sind in erster
 Linie im Rahmen der Mitwirkungspflicht gemäss § 11 Abs. 2 bei der Person,
 die Unterstützung beantragt oder beansprucht, zu beschaffen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-15
-
-850
-
+2
 Ist dies nicht möglich oder sinnvoll, können die Informationen gestützt auf die
 nachstehenden Bestimmungen direkt bei Dritten eingeholt werden.
 3
 Können die benötigten Informationen gestützt auf Abs. 1 und 2 nicht eingeholt
 werden, kann sich die Sozialhilfebehörde Informationen gestützt auf eine bei
 der Person, die Unterstützung beantragt oder beansprucht, eingeholten Vollmacht beschaffen.
-2
-
 § 38b * Weitergabe von Informationen unter den Sozialhilfebehörden
 1
-Die Sozialhilfebehörden können untereinander die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Informationen austauschen, die für eine
-effiziente und sachliche Bearbeitung der Unterstützungsfälle angezeigt sind.
+Die Sozialhilfebehörden tauschen untereinander die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Informationen aus, die für eine effiziente und sachliche Bearbeitung der Unterstützungsfälle angezeigt sind. *
 2
 Auf Nachfrage erteilen die Sozialhilfebehörden einer nachfolgenden Gemeinde bei Wechsel des Unterstützungswohnsitzes einer unterstützten Person die
 für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Auskünfte.
@@ -776,14 +836,13 @@ c.
 der Integration der unterstützten Person;
 d.
 der Rückerstattungspflicht nach diesem Gesetz.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
 850
 
-16
+17
 
 Die in Abs. 1 genannten Behörden können den für den Vollzug dieses Gesetzes zuständigen Behörden von sich aus Informationen zukommen lassen,
 wenn sie Kenntnis haben, dass die von der Meldung betroffenen Personen
@@ -841,7 +900,7 @@ GS 34.0143
 
 850
 
-17
+18
 3
 
 …*
@@ -886,77 +945,12 @@ Der Regierungsrat regelt die Einzelheiten.
 
 …
 
-10 Schlussbestimmungen
-§ 44
-Änderung des Einführungsgesetzes zur AHV und IV
+10 Übergangs- und Schlussbestimmungen *
+§ 43a * Übergangsbestimmung zur Änderung vom 4. November 2021
 1
-Das Einführungsgesetz vom 22. September 1994 10) zu den Bundesgesetzen
-über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
-(EG AHVG/IVG - BL) wird wie folgt geändert: ... 11)
+Zuschüsse gemäss § 6bis und Minderungen gemäss § 6ter werden per Inkrafttreten der Änderung vom 4. November 202110) auch auf laufende Unterstützungsfälle angewendet.
 9) SGS 175
-10) SGS 831
-11) GS 34.154
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-18
-
-850
-
-§ 45
-Änderung des Einführungsgesetzes zur Krankenversicherung
-1
-Das Einführungsgesetz vom 25. März 199612) zum Bundesgesetz über die
-Krankenversicherung wird wie folgt geändert: ... 13)
-§ 46
-Änderung des Gesundheitsgesetzes
-1
-Das Gesundheitsgesetz vom 10. Dezember 1973 14) wird wie folgt
-geändert: ...15)
-§ 47
-Änderung des Jugendstrafrechtspflegegesetzes
-1
-Das Gesetz vom 1. Dezember 198016) über die Jugendstrafrechtspflege wird
-wie folgt geändert: ...17)
-§ 48
-Änderung des Gemeindegesetzes
-1
-Das Gesetz vom 28. Mai 1970 18) über die Organisation und die Verwaltung
-der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 19)
-§ 49
-Änderung des Steuer- und Finanzgesetzes
-1
-Das Gesetz vom 7. Februar 1974 20) über die Staats- und Gemeindesteuern
-und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt
-geändert: ...21)
-§ 50
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a.
-das Gesetz vom 24. September 1951 22) über die Kinder- und Erziehungsheime;
-b.
-das Gesetz vom 29. April 1965 23) betreffend das Fürsorgewesen für Alkoholgefährdete;
-c.
-das Dekret vom 27. September 1965 24) über das Fürsorgewesen für Alkoholgefährdete;
-d.
-das Fürsorgegesetz vom 6. Mai 197425);
-12) SGS 362
-13) GS 34.154
-14) GS 25.379
-15) GS 34.154
-16) GS 27.672
-17) GS 34.155
-18) SGS 180
-19) GS 34.155
-20) SGS 331
-21) GS 34.156
-22) GS 20.352, SGS 855
-23) GS 23.164
-24) GS 23.183, SGS 852.1
-25) GS 25.568, SGS 851
+10) Vom Regierungsrat am 25. Oktober 2022 mit RRB Nr. 2022-1556 gestaffelt in Kraft gesetzt per 1. Januar 2023, ausgenommen die §§ 6bis, 6ter und 7 SHG: Diese treten per 1. April 2023 in Kraft.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -966,19 +960,86 @@ GS 34.0143
 
 850
 
-e.
-f.
+§ 44
+Änderung des Einführungsgesetzes zur AHV und IV
+1
+Das Einführungsgesetz vom 22. September 1994 11) zu den Bundesgesetzen
+über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
+(EG AHVG/IVG - BL) wird wie folgt geändert: ... 12)
+§ 45
+Änderung des Einführungsgesetzes zur Krankenversicherung
+1
+Das Einführungsgesetz vom 25. März 199613) zum Bundesgesetz über die
+Krankenversicherung wird wie folgt geändert: ... 14)
+§ 46
+Änderung des Gesundheitsgesetzes
+1
+Das Gesundheitsgesetz vom 10. Dezember 1973 15) wird wie folgt
+geändert: ...16)
+§ 47
+Änderung des Jugendstrafrechtspflegegesetzes
+1
+Das Gesetz vom 1. Dezember 198017) über die Jugendstrafrechtspflege wird
+wie folgt geändert: ...18)
+§ 48
+Änderung des Gemeindegesetzes
+1
+Das Gesetz vom 28. Mai 1970 19) über die Organisation und die Verwaltung
+der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 20)
+§ 49
+Änderung des Steuer- und Finanzgesetzes
+1
+Das Gesetz vom 7. Februar 1974 21) über die Staats- und Gemeindesteuern
+und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt
+geändert: ...22)
+§ 50
+Aufhebung bisherigen Rechts
+1
+Es werden aufgehoben:
+a.
+das Gesetz vom 24. September 1951 23) über die Kinder- und Erziehungsheime;
 
-das Fürsorgedekret vom 17. April 197526);
-die Verordnung von 17. Oktober 1983 27) über die Bevorschussung von
+11) SGS 831
+12) GS 34.154
+13) SGS 362
+14) GS 34.154
+15) GS 25.379
+16) GS 34.154
+17) GS 27.672
+18) GS 34.155
+19) SGS 180
+20) GS 34.155
+21) SGS 331
+22) GS 34.156
+23) GS 20.352, SGS 855
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+20
+
+850
+
+b.
+
+das Gesetz vom 29. April 1965 24) betreffend das Fürsorgewesen für Alkoholgefährdete;
+das Dekret vom 27. September 1965 25) über das Fürsorgewesen für Alkoholgefährdete;
+das Fürsorgegesetz vom 6. Mai 197426);
+das Fürsorgedekret vom 17. April 197527);
+die Verordnung von 17. Oktober 1983 28) über die Bevorschussung von
 Alimenten;
-die Verordnung vom 27. Mai 1997 28) über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
-§ 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 197329)
+die Verordnung vom 27. Mai 1997 29) über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+§ 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 197330)
 zur AHV und IV,
-§ 16a Abs. 4 des Spitalgesetzes vom 24. Juni 197630);
-§ 22 Satz 2 des Gesetzes vom 7. Januar 1980 31) über die Erbschafts- und
+§ 16a Abs. 4 des Spitalgesetzes vom 24. Juni 197631);
+§ 22 Satz 2 des Gesetzes vom 7. Januar 1980 32) über die Erbschafts- und
 die Schenkungssteuer.
 
+c.
+d.
+e.
+f.
 g.
 h.
 i.
@@ -987,19 +1048,22 @@ k.
 § 51
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 32). Er kann ein
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 33). Er kann ein
 gestaffeltes Inkrafttreten vorsehen.
 § 52 *
 
 …
 
-26) GS 25.829, SGS 851.1
-27) GS 28.514, SGS 851.2
-28) GS 32.822, SGS 837.11
-29) GS 25.130, SGS 833
-30) GS 26.187
-31) GS 27.476, SGS 334
-32) Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+24) GS 23.164
+25) GS 23.183, SGS 852.1
+26) GS 25.568, SGS 851
+27) GS 25.829, SGS 851.1
+28) GS 28.514, SGS 851.2
+29) GS 32.822, SGS 837.11
+30) GS 25.130, SGS 833
+31) GS 26.187
+32) GS 27.476, SGS 334
+33) Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1007,7 +1071,7 @@ GS 34.0143
 
 850
 
-20
+21
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -1029,6 +1093,46 @@ Erlass
 Erstfassung
 
 GS 34.0143
+
+01.12.1999
+
+01.01.2000
+
+§8
+
+totalrevidiert
+
+GS 2015.$$$
+
+01.12.1999
+
+01.01.2000
+
+§ 13
+
+totalrevidiert
+
+GS 2015.$$$
+
+01.12.1999
+
+01.01.2000
+
+§ 33
+
+totalrevidiert
+
+GS 2015.$$$
+
+01.12.1999
+
+01.01.2000
+
+§ 38
+
+totalrevidiert
+
+GS 2015.$$$
 
 05.06.2003
 
@@ -1360,6 +1464,23 @@ aufgehoben
 
 GS 36.1181
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+22
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 26.11.2009
 
 01.07.2010
@@ -1399,23 +1520,6 @@ GS 37.0062
 totalrevidiert
 
 GS 37.0062
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-21
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 26.11.2009
 
@@ -1787,6 +1891,23 @@ geändert
 
 GS 38.0229
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+23
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 30.05.2013
 
 01.01.2014
@@ -1826,23 +1947,6 @@ GS 38.0229
 geändert
 
 GS 38.0229
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-22
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 31.10.2013
 
@@ -2214,6 +2318,23 @@ geändert
 
 GS 2015.071
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+24
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 10.09.2015
 
 01.01.2016
@@ -2253,23 +2374,6 @@ GS 2015.071
 eingefügt
 
 GS 2015.071
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-23
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 10.09.2015
 
@@ -2641,6 +2745,23 @@ eingefügt
 
 GS 2021.077
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+25
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 16.12.2020
 
 01.01.2022
@@ -2681,23 +2802,6 @@ geändert
 
 GS 2021.077
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-24
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 16.12.2020
 
 01.01.2022
@@ -2708,13 +2812,363 @@ Inhalt geändert
 
 GS 2021.077
 
+04.11.2021
+
+01.01.2023
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 4 Abs. 4
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 4c Abs. 1, lit. d.
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 6 Abs. 1bis
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 6 Abs. 2quater
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 14a Abs. 2
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 15a
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16
+
+Titel geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 2, lit. e.
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 2, lit. f.
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 3
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16 Abs. 4
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 16a
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 17 Abs. 1bis
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 17 Abs. 1ter
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 17 Abs. 2
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 17 Abs. 4
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 18
+
+aufgehoben
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 19
+
+aufgehoben
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 34 Abs. 1
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 34 Abs. 2
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 34 Abs. 3
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 38b Abs. 1
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+Titel 10
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+§ 43a
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
 850
 
-25
+26
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2837,6 +3291,16 @@ aufgehoben
 
 GS 2015.071
 
+§ 4 Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
 § 4 Abs. 2
 
 10.09.2015
@@ -2846,6 +3310,26 @@ GS 2015.071
 geändert
 
 GS 2015.071
+
+§ 4 Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 4 Abs. 4
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
 
 § 4a
 
@@ -2876,6 +3360,16 @@ GS 2015.071
 eingefügt
 
 GS 2015.071
+
+§ 4c Abs. 1, lit. d.
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
 
 § 5 Abs. 1
 
@@ -2927,6 +3421,16 @@ geändert
 
 GS 35.1013
 
+§ 6 Abs. 1bis
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
 § 6 Abs. 2
 
 10.09.2015
@@ -2957,6 +3461,16 @@ eingefügt
 
 GS 2015.071
 
+§ 6 Abs. 2quater
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
 § 6 Abs. 3
 
 10.09.2015
@@ -2966,6 +3480,16 @@ GS 2015.071
 geändert
 
 GS 2015.071
+
+§ 6 Abs. 3
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
 
 § 6a
 
@@ -2986,6 +3510,16 @@ GS 2015.071
 eingefügt
 
 GS 2015.071
+
+§8
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
 
 §8
 
@@ -3026,6 +3560,23 @@ GS 36.0009
 geändert
 
 GS 2015.071
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+27
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 8 Abs. 2
 
@@ -3107,23 +3658,6 @@ aufgehoben
 
 GS 2015.071
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-26
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 11 Abs. 2, lit. ebis.
 
 25.04.2013
@@ -3183,6 +3717,16 @@ GS 2015.071
 eingefügt
 
 GS 2015.071
+
+§ 13
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
 
 § 13 Abs. 1
 
@@ -3244,6 +3788,16 @@ eingefügt
 
 GS 2015.071
 
+§ 14a Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
 Titel 3
 
 25.04.2013
@@ -3253,6 +3807,16 @@ Titel 3
 geändert
 
 GS 38.0204
+
+§ 15a
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
 
 § 16
 
@@ -3264,6 +3828,16 @@ totalrevidiert
 
 GS 38.0204
 
+§ 16
+
+04.11.2021
+
+01.01.2023
+
+Titel geändert
+
+GS 2022.079
+
 § 16 Abs. 1
 
 22.06.2006
@@ -3273,6 +3847,16 @@ GS 38.0204
 geändert
 
 GS 35.0969
+
+§ 16 Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
 
 § 16 Abs. 2
 
@@ -3284,6 +3868,106 @@ geändert
 
 GS 35.0969
 
+§ 16 Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 16 Abs. 2, lit. a.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, lit. b.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, lit. c.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, lit. d.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, lit. e.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, lit. f.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 3
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 16 Abs. 4
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16a
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
 § 17
 
 25.04.2013
@@ -3294,6 +3978,73 @@ totalrevidiert
 
 GS 38.0204
 
+§ 17 Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+28
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 17 Abs. 1bis
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 17 Abs. 1ter
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 17 Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 17 Abs. 4
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
 § 18
 
 25.04.2013
@@ -3303,6 +4054,16 @@ GS 38.0204
 totalrevidiert
 
 GS 38.0205
+
+§ 18
+
+04.11.2021
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.079
 
 § 19
 
@@ -3323,6 +4084,16 @@ GS 35.0969
 totalrevidiert
 
 GS 38.0205
+
+§ 19
+
+04.11.2021
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.079
 
 § 21 Abs. 1
 
@@ -3534,23 +4305,6 @@ eingefügt
 
 GS 37.0063
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-27
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 26 Abs. 5
 
 29.09.2016
@@ -3660,6 +4414,23 @@ GS 2016.071
 eingefügt
 
 GS 2021.077
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+29
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 28
 
@@ -3953,6 +4724,16 @@ GS 37.0064
 
 § 33
 
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
+
+§ 33
+
 30.05.2013
 
 01.01.2014
@@ -3960,23 +4741,6 @@ GS 37.0064
 Titel geändert
 
 GS 38.0229
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-28
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 33 Abs. 1
 
@@ -4078,6 +4842,33 @@ totalrevidiert
 
 GS 38.0205
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+30
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 34 Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
 § 34 Abs. 2
 
 26.11.2009
@@ -4098,6 +4889,16 @@ geändert
 
 GS 2015.071
 
+§ 34 Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
 § 34 Abs. 3
 
 10.09.2015
@@ -4107,6 +4908,16 @@ GS 2015.071
 geändert
 
 GS 2015.071
+
+§ 34 Abs. 3
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
 
 § 35 Abs. 2
 
@@ -4188,6 +4999,16 @@ geändert
 
 GS 37.0064
 
+§ 38
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
+
 § 38 Abs. 1
 
 10.09.2015
@@ -4227,6 +5048,16 @@ GS 2015.071
 eingefügt
 
 GS 2015.071
+
+§ 38b Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
 
 § 38c
 
@@ -4328,6 +5159,26 @@ aufgehoben
 
 GS 36.0690
 
+Titel 10
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 43a
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
 § 52
 
 22.06.2006
@@ -4388,23 +5239,6 @@ Inhalt geändert
 
 GS 2021.007
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-29
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 16.12.2020
@@ -4415,6 +5249,16 @@ Inhalt geändert
 
 GS 2021.077
 
+Anhang 1
+
+04.11.2021
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
@@ -4423,7 +5267,8 @@ Vademecum SGS 850
 
 Erlasstitel
 
-Gesetz über die Sozial- und die Jugendhilfe (Sozialhilfegesetz, SHG)
+Gesetz über die Sozial- und die Jugendhilfe (Sozialhilfegesetz,
+SHG)
 
 SGS-Nr.
 
@@ -4441,7 +5286,7 @@ In Kraft seit
 
 01.01.2002
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
 weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
 den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
@@ -4450,7 +5295,12 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+04.11.2021 2022.079
+
+01.04.2023 2021/124, Anreize stärken – Arbeitsintegration fördern (§§ 6bis, 6ter, 7 per 1. April 2023)
+01.01.2023
 
 16.12.2020 2021.077
 
@@ -4499,9 +5349,13 @@ neue Berechnungsgrundlage
 01.07.2010 2009/069, Anpassung an bundesgerichtliche
 Rechtsprechung zum Thema Konkubinat
 
+1/2
+
+Vademecum SGS 850
+
 25.06.2009
 
-36.1181
+36.1180
 
 01.01.2010 2009/078, Totalrevision Finanzausgleichsgesetz
 
@@ -4510,10 +5364,6 @@ Rechtsprechung zum Thema Konkubinat
 36.0690
 
 01.09.2008 2007/174, Kantonales Statistikgesetz
-
-1/2
-
-Vademecum SGS 850
 
 21.06.2007
 
@@ -4557,7 +5407,7 @@ Partnerschaft gleichgeschlechtlicher Paare
 
 05.06.2003
 
-34.1134
+34.1130
 
 01.08.2003 2002/223, Erlass des Finanzausgleichsgesetzes
 
