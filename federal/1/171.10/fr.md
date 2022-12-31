@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20211218/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20211218-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi*<br>*sur l’Assemblée fédérale
 
 (Loi sur le Parlement, LParl)
 
-du 13 décembre 2002 (Etat le 18 décembre 2021)
+du 13 décembre 2002 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -452,7 +452,7 @@ La Conférence de coordination exerce les attributions suivantes:
 
 <sup>4</sup> Les décisions de la Conférence de coordination sont soumises à l’approbation des bureaux des deux conseils. L’élection prévue à l’al. 2, let. d, a lieu à la majorité absolue des votants.[^44]
 
-<sup>5</sup> ...[^45]
+<sup>5</sup> …[^45]
 
 ###### Art. 38 Délégation administrative
 
@@ -596,7 +596,7 @@ Les commissions informent le public des résultats de leurs délibérations.
 
 <sup>4</sup> Si un objet concerne plusieurs domaines de compétences, les autres commissions peuvent adresser un rapport aux commissions chargées de procéder à son examen préalable.
 
-<sup>5</sup> ...[^56]
+<sup>5</sup> …[^56]
 
 ### Section 2 Commissions des finances
 
@@ -648,7 +648,7 @@ Les commissions informent le public des résultats de leurs délibérations.
 
 ###### Art. 54[^65]
 
-###### Art. 55 ...[^66]
+###### Art. 55 …[^66]
 
 Une fois par an, les Commissions des finances et les Commissions de gestion rendent compte au conseil dont elles dépendent des principaux résultats de leurs travaux.
 
@@ -1042,7 +1042,7 @@ Si les divergences entre les conseils se rapportent à un objet dans son entier,
 - f. la clause d’urgence;
 - g.[^90] la décision de donner suite ou non à une initiative d’un canton;
 - h. l’approbation d’une ordonnance du Conseil fédéral;
-- i.[^91] ...
+- i.[^91] …
 - j. le maintien en délibération d’un objet qu’il a été proposé de classer.
 
 ## Chapitre 3 Procédure applicable au traitement des initiatives populaires
@@ -1131,7 +1131,7 @@ Lorsque l’Assemblée fédérale soumet au vote du peuple et des cantons une in
 
 <sup>1</sup> Si l’un des conseils a pris une décision sur un contre-projet ou un projet d’acte en rapport étroit avec l’initiative populaire, l’Assemblée fédérale peut proroger d’un an le délai imparti pour traiter l’initiative.
 
-<sup>1bis</sup> ...[^98]
+<sup>1bis</sup> …[^98]
 
 <sup>2</sup> Si les conseils ne parviennent pas à prendre de décision concordante sur la prorogation du délai, celui-ci n’est pas prorogé.
 
@@ -1277,7 +1277,7 @@ Les interventions parlementaires sont:
 
 <sup>3</sup> Le libellé d’une intervention ne peut être modifié après le dépôt de celle-ci; l’art. 121, al. 3, let. b, est réservé.[^116]
 
-<sup>4</sup> ...[^117]
+<sup>4</sup> …[^117]
 
 <sup>5</sup>
 
@@ -1286,7 +1286,7 @@ Une intervention déposée par un député ou un groupe parlementaire est class�
 - a. si le conseil n’a pas achevé son examen dans un délai de deux ans à compter de son dépôt;
 - b. si son auteur a quitté le conseil et qu’aucun autre député n’a repris l’intervention à son compte pendant la première semaine de la session suivante.[^118]
 
-<sup>6</sup> ...[^119]
+<sup>6</sup> …[^119]
 
 ### Section 2 Motion
 
@@ -2007,7 +2007,7 @@ II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^184]
+…[^184]
 
 [^1]: RS 101
 [^2]: FF 2001 3298
@@ -2018,7 +2018,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^7]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
 [^9]: RS 171.21
-[^10]: Introduit par le ch. I de la LF du 10 déc. 2020 (COVID-19: participation aux votes du Conseil national; interruption ou report de la session) (RO 2020 5375; FF 2020 8963, 8975). Nouvelle teneur selon le ch. III 1 de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515).
+[^10]: Introduit par le ch. I de la LF du 10 déc. 2020 (COVID-19: participation aux votes du Conseil national; interruption ou report de la session) (RO 2020 5375; FF 2020 8963, 8975). Nouvelle teneur selon le ch. III 1 de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515) et prolongé jusqu’au 30 juin 2024 par l’annexe ch. 1 de la LF du 16 déc. 2022 (RO 2022 817; FF 2022 1549).
 [^11]: Introduit par le ch. I de la LF du 10 déc. 2020 (COVID-19: participation aux votes du Conseil national; interruption ou report de la session), en vigueur du 11 déc. 2020 au 1er oct. 2021 au plus tard (RO 2020 5375; FF 2020 8963, 8975).
 [^12]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3461; FF 2017 6425 6493).
 [^13]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3461; FF 2017 6425 6493).
