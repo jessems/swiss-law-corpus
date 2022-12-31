@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Verordnung vom 26. November 2003 über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)"
 short: "SBMV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2003-720-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2003-720-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die sozialen Begleitmassnahmen <br>in der Landwirtschaft
 
 (SBMV)
 
-vom 26. November 2003 (Stand am 1. Januar 2021)
+vom 26. November 2003 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -38,57 +38,66 @@ Die Kantone können Bewirtschafterinnen und Bewirtschaftern eines bäuerlichen B
 
 <sup>2</sup> Eine finanzielle Bedrängnis liegt vor, wenn die Gesuchstellerin oder der Gesuchsteller vorübergehend ausser Stande ist, den finanziellen Verpflichtungen nachzukommen. Es muss eine verzinsliche Ausgangsverschuldung von mehr als 50 Prozent des Ertragswertes vorliegen.[^4]
 
-<sup>3</sup> ...[^5]
+<sup>3</sup> …[^5]
 
-###### Art. 2[^6] Erforderliche Betriebsgrösse
+###### Art. 2[^6] Minimale Betriebsgrösse
 
-<sup>1</sup> Betriebshilfedarlehen werden nur ausgerichtet, wenn die Betriebsgrösse mindestens einer Standarbeitskraft (SAK) entspricht.
-
-<sup>2</sup> Das Bundesamt für Landwirtschaft (BLW) kann ergänzend zu Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^7] für spezielle Betriebszweige für die Berechnung der SAK zusätzliche Faktoren festlegen.
-
-###### Art. 3[^8] Erforderliche Betriebsgrösse in gefährdeten Gebieten
-
-<sup>1</sup> In Gebieten des Berg- und Hügelgebiets, in denen die Bewirtschaftung oder eine genügende Besiedelungsdichte gefährdet ist, beträgt die erforderliche Betriebsgrösse mindestens 0,60 SAK.
-
-<sup>2</sup> Das BLW legt die Kriterien für den Entscheid fest, ob ein Betrieb in einem gefährdeten Gebiet liegt.
-
-###### Art. 4 Persönliche Voraussetzungen
-
-<sup>1</sup> Betriebshilfedarlehen werden nur ausgerichtet, wenn die Bewirtschafterin oder der Bewirtschafter die Voraussetzungen nach den Artikeln 3 und 4 sowie 12–34 der Direktzahlungsverordnung vom 23. Oktober 2013[^9] erfüllt.[^10]
+<sup>1</sup> Betriebshilfedarlehen werden nur ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf von mindestens einer Standarbeitskraft (SAK) besteht.
 
 <sup>2</sup>
 
-Die Gewährung eines Betriebshilfedarlehens nach Artikel 1 Absatz 1 Buchstabe b setzt zudem voraus, dass die Gesuchstellerin oder der Gesuchsteller über eine der folgenden Qualifikationen verfügt:
+In den folgenden Fällen genügt eine Betriebsgrösse von mindestens 0,60 SAK:
 
-- a. eine berufliche Grundbildung als Landwirtin/Landwirt mit einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom 13. Dezember 2002[^11] (BBG);
-- b. eine Berufsbildung als Bäuerin mit Fachausweis nach Artikel 42 BBG; oder
-- c. eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.[^12]
+- a. für Betriebshilfedarlehen in den Bergzonen III und IV zur Sicherung der Bewirtschaftung;
+- b. für Betriebshilfedarlehen in Gebieten des Berg- und Hügelgebiets zur Sicherung einer genügenden Besiedelungsdichte.
 
-<sup>3</sup> Bei verheirateten oder in eingetragener Partnerschaft lebenden Gesuchstellerinnen und Gesuchstellern muss eine der beiden Personen die Voraussetzungen nach Absatz 2 erfüllen.[^13]
+<sup>3</sup> Die Kriterien zur Beurteilung, ob die Besiedelungsdichte nach Absatz 2 Buchstabe b gefährdet ist, sind im Anhang festgelegt.
 
-<sup>4</sup> Eine während mindestens drei Jahren ausgewiesene, erfolgreiche Betriebsführung ist den Qualifikationen nach Absatz 2 gleichgestellt.[^14]
+<sup>4</sup> Für die Bestimmung der Betriebsgrösse gelten zusätzlich zu den SAK-Faktoren nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^7] auch die SAK-Faktoren nach Artikel 2*a* der der Verordnung vom 4. Oktober 1993[^8] über das bäuerliche Bodenrecht.
 
-<sup>5</sup> Für Bewirtschafterinnen oder Bewirtschafter von Betrieben in Gebieten nach Artikel 3 Absatz 1 ist der beruflichen Grundbildung nach Absatz 2 Buchstabe a eine andere berufliche Grundbildung mit einem Eidgenössischen Berufsattest nach Artikel 37 BBG oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG gleichgestellt.[^15]
+###### Art. 3[^9]
 
-###### Art. 5[^16] Vermögen
+###### Art. 4[^10] Persönliche Voraussetzungen
+
+<sup>1</sup> Betriebshilfedarlehen werden natürlichen Personen gewährt, die den Betrieb selber bewirtschaften.
+
+<sup>2</sup> Ist die Gesuchstellerin oder der Gesuchstellerin verheiratet oder lebt sie oder er in eingetragener Partnerschaft, so werden Betriebshilfedarlehen auch gewährt, wenn der Betrieb durch die Partnerin oder den Partner bewirtschaftet wird.
+
+<sup>3</sup> Juristischen Personen werden Betriebshilfedarlehen gewährt, wenn sie zu zwei Dritteln im Eigentum natürlicher Personen sind, die nach dieser Verordnung Betriebshilfedarlehen erhalten können, und wenn diese natürlichen Personen mindestens über zwei Drittel der Stimmrechte und bei Kapitalgesellschaften zusätzlich über zwei Drittel des Kapitals verfügen.
+
+<sup>4</sup>
+
+Für Betriebshilfedarlehen nach Artikel 1 Absatz 1 Buchstaben a und b muss die Bewirtschafterin oder der Bewirtschafter des landwirtschaftlichen Betriebes über eine der folgenden Qualifikationen verfügen:
+
+- a. eine berufliche Grundbildung als Landwirtin/Landwirt mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom 13. Dezember 2002[^11] (BBG);
+- b. eine Berufsbildung als Bäuerin/bäuerlicher Haushaltleiter mit einem Fachausweis nach Artikel 43 BBG; oder
+- c. eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.
+
+<sup>5</sup> Bei verheirateten oder in eingetragener Partnerschaft lebenden Gesuchstellerinnen und Gesuchstellern muss eine der beiden Personen die Voraussetzungen nach Absatz 4 erfüllen.
+
+<sup>6</sup> Eine während mindestens drei Jahren ausgewiesene erfolgreiche Betriebsführung ist den Qualifikationen nach Absatz 4 gleichgestellt.
+
+<sup>7</sup> Das BLW legt Inhalte und Beurteilungskriterien für die erfolgreiche Betriebsführung fest.
+
+###### Art. 5[^12] Vermögen
 
 <sup>1</sup> Übersteigt das veranlagte steuerbare Vermögen der Gesuchstellerin oder des Gesuchstellers 600 000 Franken, so wird kein Betriebshilfedarlehen nach Artikel 1 Absatz 1 Buchstaben a und b gewährt.
 
-<sup>2</sup> Bauland ist zum ortsüblichen Verkehrswert anzurechnen, ausgenommen landwirtschaftlich genutzte Hofparzellen.
+<sup>2</sup> Bei juristischen Personen, bei Personengesellschaften und bei verheirateten oder in eingetragener Partnerschaft lebenden Gesuchstellerinnen und Gesuchstellern ist das arithmetische Mittel des veranlagten steuerbaren Vermögens der beteiligten natürlichen Personen massgebend.[^13]
 
-###### Art. 6[^17] Voraussetzungen für eine Umschuldung
+###### Art. 6[^14] Voraussetzungen für eine Umschuldung
 
 <sup>1</sup> Nach Abschluss einer grösseren Investition kann ein Darlehen nach Artikel 1 Absatz 1 Buchstabe b erst nach einer Wartefrist von drei Jahren gewährt werden.
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> …[^15]
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> …[^16]
 
-<sup>4</sup> Die letzte Umschuldung muss mindestens zehn Jahre zurückliegen.
+<sup>4</sup> Die letzte Umschuldung muss mindestens drei Jahre zurückliegen.[^17]
 
-###### Art. 6a[^20] Voraussetzungen für Darlehen bei Betriebsaufgabe
+###### Art. 6a[^18] Voraussetzungen für Darlehen bei Betriebsaufgabe
 
-<sup>1</sup> Darlehen nach Artikel 1 Absatz 1 Buchstabe c können nur gewährt werden, wenn das frei werdende Land an ein oder mehrere bestehende, innerhalb einer Fahrdistanz von höchstens 15 km liegende Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 1991[^21] über das bäuerliche Bodenrecht (BGBB) verkauft oder für mindestens 12 Jahre verpachtet wird.[^22]
+<sup>1</sup> Darlehen nach Artikel 1 Absatz 1 Buchstabe c können nur gewährt werden, wenn das frei werdende Land an ein oder mehrere bestehende, innerhalb einer Fahrdistanz von höchstens 15 km liegende Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 1991[^19] über das bäuerliche Bodenrecht (BGBB) verkauft oder für mindestens 12 Jahre verpachtet wird.[^20]
 
 <sup>2</sup> Die Gesuchstellerinnen und Gesuchsteller können die Gebäude und eine Fläche von höchstens 100 Aren landwirtschaftliche Nutzfläche, wovon höchstens 30 Aren Rebland oder Obstkulturen, behalten.
 
@@ -106,9 +115,9 @@ Die Belastung ist tragbar, wenn die Gesuchstellerin oder der Gesuchsteller in de
 - d. die künftig notwendigen Investitionen zu tätigen; und
 - e. zahlungsfähig zu bleiben.
 
-<sup>3</sup> Die Kantone können für Betriebshilfedarlehen eine Obergrenze je Betrieb festlegen. Die Obergrenze darf nicht unter 200 000 Franken liegen.*[^23]*
+<sup>3</sup> Die Kantone können für Betriebshilfedarlehen eine Obergrenze je Betrieb festlegen. Die Obergrenze darf nicht unter 200 000 Franken liegen.[^21]
 
-###### Art. 8[^24]
+###### Art. 8[^22]
 
 ###### Art. 9 Gesuche, Prüfung und Entscheid
 
@@ -116,31 +125,29 @@ Die Belastung ist tragbar, wenn die Gesuchstellerin oder der Gesuchsteller in de
 
 <sup>2</sup> Der Kanton prüft das Gesuch, beurteilt die Notwendigkeit, entscheidet über das Gesuch und legt im Einzelfall die Bedingungen und Auflagen fest. Er kann auf die Gewährung von Darlehen unter 20 000 Franken verzichten.
 
-<sup>3</sup> Bei Gesuchen bis zum Grenzbetrag nach Artikel 10 Absatz 2 übermittelt der Kanton gleichzeitig mit der Eröffnung der Verfügung an die Gesuchstellerin oder den Gesuchsteller dem BLW die sachdienlichen Daten elektronisch. Die kantonale Verfügung muss dem BLW nicht eröffnet werden.[^25]
+<sup>3</sup> Bei Gesuchen bis zum Grenzbetrag nach Artikel 10 Absatz 2 übermittelt der Kanton gleichzeitig mit der Eröffnung der Verfügung an die Gesuchstellerin oder den Gesuchsteller dem BLW die sachdienlichen Daten elektronisch. Die kantonale Verfügung muss dem BLW nicht eröffnet werden.[^23]
 
-<sup>4</sup> Bei Gesuchen über dem Grenzbetrag unterbreitet der Kanton seinen Entscheid dem BLW. Er übermittelt die sachdienlichen Daten elektronisch. Er eröffnet der Gesuchstellerin oder dem Gesuchsteller den Entscheid nach der Genehmigung durch das BLW.[^26]
+<sup>4</sup> Bei Gesuchen über dem Grenzbetrag unterbreitet der Kanton seinen Entscheid dem BLW. Er übermittelt die sachdienlichen Daten elektronisch. Er eröffnet der Gesuchstellerin oder dem Gesuchsteller den Entscheid nach der Genehmigung durch das BLW.[^24]
 
 ###### Art. 10 Genehmigungsverfahren
 
-<sup>1</sup> Die Genehmigungsfrist von 30 Tagen beginnt am Tag der elektronischen Übermittlung der vollständigen Akten ans BLW.[^27]
+<sup>1</sup> Die Genehmigungsfrist von 30 Tagen beginnt am Tag der elektronischen Übermittlung der vollständigen Akten ans BLW.[^25]
 
-<sup>2</sup> Der Grenzbetrag beträgt 500 000 Franken, einschliesslich Saldo früherer Investitionskredite und Betriebshilfedarlehen.[^28]
+<sup>2</sup> Der Grenzbetrag beträgt 500 000 Franken, einschliesslich Saldo früherer Investitionskredite und Betriebshilfedarlehen.[^26]
 
 <sup>3</sup> Entscheidet das BLW in der Sache selbst, so legt es im Einzelfall die Bedingungen und Auflagen fest.
 
-###### Art. 11 Buchhaltungspflicht
+###### Art. 11[^27] Buchhaltungspflicht
 
-<sup>1</sup> Während der Laufzeit der Darlehen sind dem Kanton auf Verlangen betriebswirtschaftliche Buchhaltungen einzureichen.
-
-<sup>2</sup> In Ausnahmefällen können für Darlehen unter dem Grenzbetrag nach Artikel 10 Absatz 2 Aufzeichnungen eingereicht werden.
+Während der Laufzeit der Darlehen ist dem Kanton auf Verlangen die Buchhaltung einzureichen.
 
 ###### Art. 12 Sicherung der Darlehen
 
 <sup>1</sup> Darlehen sind wenn möglich gegen Realsicherheiten zu gewähren.
 
-<sup>2</sup> Soweit die Darlehensnehmerin oder der Darlehensnehmer kein bestehendes Grundpfandrecht auf den Kanton übertragen kann, ist der Kanton befugt, zusammen mit dem Entscheid über die Darlehensgewährung die Errichtung einer Grundpfandverschreibung oder eines Register-Schuldbriefes zu verfügen. Eine solche Verfügung gilt als Ausweis für das Grundbuchamt zur Eintragung der Grundpfandverschreibung oder des Register-Schuldbriefes im Grundbuch.[^29]
+<sup>2</sup> Soweit die Darlehensnehmerin oder der Darlehensnehmer kein bestehendes Grundpfandrecht auf den Kanton übertragen kann, ist der Kanton befugt, zusammen mit dem Entscheid über die Darlehensgewährung die Errichtung einer Grundpfandverschreibung oder eines Register-Schuldbriefes zu verfügen. Eine solche Verfügung gilt als Ausweis für das Grundbuchamt zur Eintragung der Grundpfandverschreibung oder des Register-Schuldbriefes im Grundbuch.[^28]
 
-<sup>3</sup> Der Kanton kann die jährlichen Rückzahlungen mit den fälligen Leistungen des Bundes an die Darlehensnehmerin oder den Darlehensnehmer verrechnen.[^30]
+<sup>3</sup> Der Kanton kann die jährlichen Rückzahlungen mit den fälligen Leistungen des Bundes an die Darlehensnehmerin oder den Darlehensnehmer verrechnen.[^29]
 
 ###### Art. 13 Widerruf der Darlehen
 
@@ -150,7 +157,7 @@ Als wichtige Gründe für den Widerruf eines Darlehens gelten insbesondere:
 
 - a. die Veräusserung des Betriebes;
 - b. die Überbauung oder Verwendung von Boden zu anderen als landwirtschaftlichen Zwecken;
-- c. die Aufgabe der Selbstbewirtschaftung nach Artikel 9 BGBB[^31], ausser bei Verpachtung an einen Nachkommen;
+- c. die Aufgabe der Selbstbewirtschaftung nach Artikel 9 BGBB[^30], ausser bei Verpachtung an einen Nachkommen;
 - d. die dauernde Verwendung von wesentlichen Betriebsteilen für nichtlandwirtschaftliche Zwecke;
 - e. die Nichterfüllung von Bedingungen und Auflagen der Verfügung;
 - f. die Neuaufnahme von Fremdkapital ohne vorgängige Rücksprache mit dem Kanton;
@@ -158,23 +165,21 @@ Als wichtige Gründe für den Widerruf eines Darlehens gelten insbesondere:
 - h. die Nichtbezahlung einer Tilgungsrate trotz Mahnung innerhalb von sechs Monaten nach der Fälligkeit;
 - i. die Gewährung eines Darlehens auf Grund falscher oder irreführender Angaben.
 
-<sup>2</sup> Für Darlehen bei Betriebsaufgabe gelten nur diejenigen nach Absatz 1 Buchstaben e, h und i als wichtige Gründe.[^32]
+<sup>2</sup> Für Darlehen bei Betriebsaufgabe gelten nur diejenigen nach Absatz 1 Buchstaben e, h und i als wichtige Gründe.[^31]
 
-<sup>3</sup> Anstelle eines Widerrufs gestützt auf Absatz 1 Buchstabe a oder c kann der Kanton bei einer Verpachtung ausserhalb der Familie oder bei einem Verkauf des Betriebes das Betriebshilfedarlehen zu gleichen Bedingungen an die Nachfolgerin oder den Nachfolger übertragen, sofern diese oder dieser die Eintretensbedingungen nach den Artikeln 2–7 erfüllt und die verlangte Sicherheit gewährleistet. Artikel 15 bleibt vorbehalten.[^33]
+<sup>3</sup> Anstelle eines Widerrufs gestützt auf Absatz 1 Buchstabe a oder c kann der Kanton bei einer Verpachtung ausserhalb der Familie oder bei einem Verkauf des Betriebs das Betriebshilfedarlehen zu gleichen Bedingungen an die Nachfolgerin oder den Nachfolger übertragen, sofern diese oder dieser die Bedingungen nach Artikel 7 Absatz 2 erfüllt und die verlangte Sicherheit erbringt und sofern es sich um keine gewinnbringende Veräusserung hand.[^32]
 
-###### Art. 14 Rückzahlung
+###### Art. 14[^33] Rückzahlung
 
-<sup>1</sup> Die verfügende Behörde bestimmt die Frist für die Rückzahlung des Darlehens. Sie beträgt höchstens 20 Jahre, für Darlehen bei Betriebsaufgabe höchstens 10 Jahre.[^34]
+<sup>1</sup> Darlehen sind spätestens 20 Jahre, Darlehen bei Betriebsaufgabe spätestens 10 Jahre nach der Schlusszahlung zurückzuzahlen. Die Frist beginnt spätestens zwei Jahre nach der ersten Teilzahlung.
 
-- [tab] <sup>2</sup> Die Rückzahlungsfristen der Darlehen sind nach den wirtschaftlichen Möglichkeiten der Darlehensnehmerin oder des Darlehensnehmers festzusetzen.
+<sup>2</sup> Der Kanton bestimmt die Frist für die Rückzahlung innerhalb der Fristen nach Absatz 1. Er berücksichtigt dabei die wirtschaftlichen Möglichkeiten der Darlehensnehmerin oder des Darlehensnehmers.
 
-<sup>3</sup> Der Kanton kann die Rückzahlung der Darlehen nach Artikel 1 Absatz 1 Buchstabe a innerhalb der Frist nach Absatz 1 um höchstens drei Jahre aufschieben.
+<sup>3</sup> Bei finanziellen Schwierigkeiten kann die Darlehensnehmerin oder der Darlehensnehmer beim Kanton einen Aufschub der ersten Rückzahlung oder eine Stundung der Rückzahlung beantragen. Die maximale Rückzahlungsfrist nach Absatz 1 ist einzuhalten.
 
-<sup>4</sup> Er kann die Rückzahlung des Darlehens innerhalb der Frist nach Absatz 1 um ein Jahr stunden, falls sich die wirtschaftlichen Verhältnisse der Darlehensnehmerin oder des Darlehensnehmers unverschuldet verschlechtern.
+<sup>4</sup> Haben sich die wirtschaftlichen Verhältnisse der Darlehensnehmerin oder des Darlehensnehmers wesentlich verbessert, so kann der Kanton die Tilgungsrate während der Vertragsdauer angemessen erhöhen oder das Restdarlehen vorzeitig zurückfordern.
 
-<sup>5</sup> Haben sich die wirtschaftlichen Verhältnisse der Darlehensnehmerin oder des Darlehensnehmers wesentlich verbessert, kann der Kanton die Tilgungsrate während der Vertragsdauer angemessen erhöhen oder das Restdarlehen vorzeitig zurückfordern.
-
-###### Art. 15[^35] Gewinnbringende Veräusserung
+###### Art. 15[^34] Gewinnbringende Veräusserung
 
 <sup>1</sup> Wird der Betrieb oder ein Betriebsteil gewinnbringend veräussert, so ist der noch nicht zurückbezahlte Teil des Darlehens zurückzuzahlen.
 
@@ -182,7 +187,7 @@ Als wichtige Gründe für den Widerruf eines Darlehens gelten insbesondere:
 
 ###### Art. 16 Finanzierung
 
-<sup>1</sup> Die Leistung des Kantons beträgt 100 Prozent der Bundesleistung.[^36]
+<sup>1</sup> Die Leistung des Kantons beträgt 100 Prozent der Bundesleistung.[^35]
 
 <sup>2</sup> Der Kanton beantragt beim BLW die Bundesmittel nach Massgabe des Bedarfs.
 
@@ -193,9 +198,9 @@ Als wichtige Gründe für den Widerruf eines Darlehens gelten insbesondere:
 In Abweichung von Absatz 3 kann der Bund die geforderte Leistung der Kantone auf Antrag vorschiessen, wenn:
 
 - a. in einer oder mehreren Regionen ausserordentliche Ereignisse eingetreten sind; und
-- b. die ordentlichen Mittel des kantonalen Fonds de Roulement der Betriebshilfe für die Darlehensgewährung nicht ausreichen.[^37]
+- b. die ordentlichen Mittel des kantonalen Fonds de Roulement der Betriebshilfe für die Darlehensgewährung nicht ausreichen.[^36]
 
-<sup>5</sup> Der Kanton zahlt die Kantonsleistung nach Absatz 1 in den Fonds de Roulement der Betriebshilfe ein. Tut er dies nicht, so muss er den Vorschuss und die Leistung des Bundes bis spätestens sechs Jahre nach der Zahlung des Vorschusses zurückbezahlen.[^38]
+<sup>5</sup> Der Kanton zahlt die Kantonsleistung nach Absatz 1 in den Fonds de Roulement der Betriebshilfe ein. Tut er dies nicht, so muss er den Vorschuss und die Leistung des Bundes bis spätestens sechs Jahre nach der Zahlung des Vorschusses zurückbezahlen.[^37]
 
 ###### Art. 17 Verwaltung der Bundesmittel
 
@@ -210,111 +215,143 @@ Er meldet dem BLW bis zum 10. Januar folgende Bestände per 31. Dezember des vor
 - c. die aufgelaufenen Zinsen der Bundes- und der Kantonsmittel;
 - d. die Verwendung der Zinsen nach Artikel 85 Absatz 2 LwG;
 - e. die liquiden Mittel;
-- f. die Summe der gewährten, jedoch noch nicht ausbezahlten Betriebshilfedarlehen.[^39]
+- f. die Summe der gewährten, jedoch noch nicht ausbezahlten Betriebshilfedarlehen.[^38]
 
 <sup>3</sup>
 
 Er meldet dem BLW bis zum 15. Juli folgende Bestände per 30. Juni:
 
 - a. die liquiden Mittel;
-- b. die Summe der gewährten, jedoch noch nicht ausbezahlten Betriebshilfedarlehen.[^40]
+- b. die Summe der gewährten, jedoch noch nicht ausbezahlten Betriebshilfedarlehen.[^39]
 
-###### Art. 18[^41] Kündigungsfrist für die Rückforderung der Bundesmittel
+###### Art. 18[^40] Kündigungsfrist für die Rückforderung der Bundesmittel
 
 Die Kündigungsfrist für rückzufordernde Bundesmittel beträgt drei Monate.
 
-###### Art. 18a[^42] Oberaufsicht
+###### Art. 18a[^41] Oberaufsicht
 
 <sup>1</sup> Das BLW übt die Oberaufsicht aus. Es kann Kontrollen vor Ort durchführen.
 
 <sup>2</sup> Stellt das BLW im Rahmen seiner Oberaufsicht Verletzungen von Rechtsvorschriften, zu Unrecht gewährte Betriebshilfedarlehen oder andere Widerrufsgründe fest, so kann es verfügen, dass der Kanton ihm den zu Unrecht gewährten Betrag zurückerstattet.
 
-# 2. Abschnitt: Umschulungsbeihilfen[^43]
+# 2. Abschnitt: Umschulungsbeihilfen[^42]
 
-###### Art. 19–27[^44]
+###### Art. 19–27[^43]
 
-###### Art. 28[^45] Grundbuchanmerkung
+###### Art. 28[^44] Grundbuchanmerkung
 
-<sup>1</sup> Wurden Umschulungsbeihilfen nach Artikel 86*a* LwG gewährt, so erfolgt bei der Aufgabe des Betriebes eine Anmerkung als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch, welche untersagt, dass die der Gesuchstellerin oder dem Gesuchsteller verbleibende Fläche sowie das Gebäude Bestandteile eines Betriebes gemäss der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^46] bilden.
+<sup>1</sup> Wurden Umschulungsbeihilfen nach Artikel 86*a* LwG gewährt, so erfolgt bei der Aufgabe des Betriebes eine Anmerkung als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch, welche untersagt, dass die der Gesuchstellerin oder dem Gesuchsteller verbleibende Fläche sowie das Gebäude Bestandteile eines Betriebes gemäss der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^45] bilden.
 
 <sup>2</sup> Die Anmerkung gilt ab Aufgabe des Betriebes für die Dauer von 20 Jahren. Die Kosten trägt die Gesuchstellerin oder der Gesuchsteller. Eine Löschung dieser Eigentumsbeschränkung innerhalb dieser Frist kann nur mit Zustimmung des BLW erfolgen.
 
-###### Art. 29[^47] Rückzahlung von Beihilfen
+###### Art. 29[^46] Rückzahlung von Beihilfen
 
 <sup>1</sup> Erfolgt die Aufgabe der Bewirtschaftung des Betriebes einer Gesuchstellerin oder eines Gesuchstellers nicht spätestens zwei Jahre nach Auszahlung der letzten Beihilfen, so müssen die Beihilfen innerhalb von zwei Jahren voll zurückbezahlt werden. Es werden 1000 Franken Verwaltungskosten verrechnet.
 
 <sup>2</sup> Wird eine Umschulung abgebrochen, so sind die bezogenen Beihilfen zurückzuzahlen, sofern der Betrieb weitergeführt wird. Zusätzlich werden Verwaltungskosten in der Höhe von 1000 Franken erhoben. Bei einer unverschuldeten finanziellen Notlage kann das BLW auf die erforderliche Rückzahlung teilweise oder ganz verzichten.
 
-<sup>3</sup> Wer nach Erhalt von Umschulungsbeihilfen und der Betriebsaufgabe innerhalb von 20 Jahren seit der letzten Auszahlung erneut einen Betrieb übernimmt und nach der Direktzahlungsverordnung vom 23. Oktober 2013[^48] Beiträge erhält, muss die Umschulungsbeihilfen zurückzahlen. Die Frist für die Rückzahlung und die Verwaltungskosten richten sich nach Absatz 1. Der zu bezahlende Betrag wird von den Direktzahlungen abgezogen.
+<sup>3</sup> Wer nach Erhalt von Umschulungsbeihilfen und der Betriebsaufgabe innerhalb von 20 Jahren seit der letzten Auszahlung erneut einen Betrieb übernimmt und nach der Direktzahlungsverordnung vom 23. Oktober 2013[^47] Beiträge erhält, muss die Umschulungsbeihilfen zurückzahlen. Die Frist für die Rückzahlung und die Verwaltungskosten richten sich nach Absatz 1. Der zu bezahlende Betrag wird von den Direktzahlungen abgezogen.
 
-###### Art. 30[^49]
+###### Art. 30[^48]
 
 # 3. Abschnitt: Schlussbestimmungen
 
 ###### Art. 31 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 1998[^50] über die Betriebshilfe als soziale Begleitmassnahme in der Landwirtschaft wird aufgehoben.
+Die Verordnung vom 7. Dezember 1998[^49] über die Betriebshilfe als soziale Begleitmassnahme in der Landwirtschaft wird aufgehoben.
 
-###### Art. 32[^51]
+###### Art. 32[^50]
 
 ###### Art. 33 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2004 in Kraft.
 
-<sup>2</sup> Der 2. Abschnitt (Art. 19–30) tritt am 1. Januar 2004 in Kraft und gilt bis zum 31. Dezember 2015.[^52]
+<sup>2</sup> Der 2. Abschnitt (Art. 19–30) tritt am 1. Januar 2004 in Kraft und gilt bis zum 31. Dezember 2015.[^51]
 
-<sup>3</sup> Die Geltungsdauer des 2. Abschnitts (Art. 19–30) wird bis zum 31. Dezember 2019 verlängert.[^53]
+<sup>3</sup> Die Geltungsdauer des 2. Abschnitts (Art. 19–30) wird bis zum 31. Dezember 2019 verlängert.[^52]
+
+Anhang
+
+(Art. 2 Abs. 3)
+
+# Gefährdung der Besiedelungsdichte
+
+Die Besiedelungsdichte in einem Gebiet des Berg- und Hügelgebiets ist gefährdet, wenn die Aufrechterhaltung eines sozialen Gefüges und einer dörflichen Gemeinschaft längerfristig nicht mehr sichergestellt ist. Die Beurteilung der Gefährdung erfolgt nach der folgenden Matrix:
+
+## Matrix zur Beurteilung der Gefährdung der Besiedelung
+
+| Kriterium | Einheit | Kleine Erschwernis | Mittlere Erschwernis | Hohe Erschwernis | Gewicht | Punkte |
+|---|---|---|---|---|---|---|
+| Finanzkraft der Gemeinde | Kopfquote der direkten Bundessteuer in % des CH-∅ | > 70 | 60–70 | < 60 | 1 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Rückläufige Bevölkerungszahl der Gemeinde | Prozent der letzten 10 Jahre | < 2 | 2–5 | > 5 | 2 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Grösse des Ortes, dem der Betrieb zugeordnet wird | Anzahl Einwohner/innen | > 1000 | 500–1000 | < 500 | 1 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Verkehrserschliessung öffentlicher Verkehr | Häufigkeit der Verbindungen pro Tag | >12 | 6–12 | < 6 | 1 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Verkehrserschliessung Privatverkehr | Strassenqualität (ganzjährig): Zufahrt PW und LKW | problem-los | möglich | eingeschränkt | 2 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Fahrdistanz zur Primarschule | km | < 3 | 3–6 | > 6 | 1 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Fahrdistanz zu Läden des täglichen Bedarfs | km | < 5 | 5–10 | > 10 | 2 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Fahrdistanz <br>zum nächsten Zentrum | km | < 15 | 15–20 | > 20 | 1 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Spezielles Merkmal der Region: ........................ |  |  |  |  | 2 |  |
+|  |  | 1 | 2 | 3 |  |  |
+| Total Punkte (max. Punktzahl = 39) |  |  |  |  |  |  |
+| Mindestens notwendige Punktzahl für die Unterstützung eines Betriebs nach <br>Artikel 80 Absatz 2 LwG | 26 |  |  |  |  |  |
 
 [^1]: SR 910.1
 [^2]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
 [^3]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
 [^4]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
 [^5]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6211).
-[^6]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
+[^6]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 735).
 [^7]: SR 910.91
-[^8]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
-[^9]: SR 910.13
-[^10]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
+[^8]: SR 211.412.110
+[^9]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 735).
+[^10]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 735).
 [^11]: SR 412.10
-[^12]: Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006 (AS 2006 887).
-[^13]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^14]: Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006 (AS 2006 887).
-[^15]: Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006 (AS 2006 887).
-[^16]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^17]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6353).
-[^18]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3927).
-[^19]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5517).
-[^20]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
-[^21]: SR 211.412.11
-[^22]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
-[^23]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
-[^24]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5517).
+[^12]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^13]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 735).
+[^14]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6353).
+[^15]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3927).
+[^16]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5517).
+[^17]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 735).
+[^18]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
+[^19]: SR 211.412.11
+[^20]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
+[^21]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
+[^22]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5517).
+[^23]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^24]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
 [^25]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^26]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^27]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^28]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
-[^29]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^30]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6353).
-[^31]: SR 211.412.11
-[^32]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
-[^33]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
-[^34]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
-[^35]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^36]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
+[^26]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
+[^27]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 735).
+[^28]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^29]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6353).
+[^30]: SR 211.412.11
+[^31]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
+[^32]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3927). Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 735).
+[^33]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 735).
+[^34]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^35]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
+[^36]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
 [^37]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
-[^38]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6103).
-[^39]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6211). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
-[^40]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
-[^41]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
-[^42]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^43]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^44]: Siehe Art. 33 Abs. 3.
-[^45]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^46]: SR 910.91
-[^47]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
-[^48]: SR 910.13
-[^49]: Siehe Art. 33 Abs. 3.
-[^50]: [AS 1998 3121, 2001 169]
-[^51]: Aufgehoben durch Ziff. IV 60 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^52]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
-[^53]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
+[^38]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6211). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
+[^39]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
+[^40]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
+[^41]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^42]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^43]: Siehe Art. 33 Abs. 3.
+[^44]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^45]: SR 910.91
+[^46]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5517).
+[^47]: SR 910.13
+[^48]: Siehe Art. 33 Abs. 3.
+[^49]: [AS 1998 3121, 2001 169]
+[^50]: Aufgehoben durch Ziff. IV 60 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^51]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6211).
+[^52]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
