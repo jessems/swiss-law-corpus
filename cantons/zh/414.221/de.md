@@ -1,33 +1,27 @@
 ---
 jurisdiction: "ZH"
 number: "414.221"
-title: "Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule"
+title: "Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/134236/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24018"
 format: "pdf"
 ---
 
-Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule
+Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge
 
 414.221
 
 Rahmenstudienordnung
-für Weiterbildungs-Masterstudiengänge
-der Zürcher Fachhochschule
+für Weiterbildungs-Masterstudiengänge5
 (vom 19. April 2016)1
-Der Fachhochschulrat,
-gestützt auf das Fachhochschulgesetz des Kantons Zürich vom 2. April
-20073 und das Bundesgesetz über die Förderung der Hochschulen und
-die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) vom 30. September 20114,
-beschliesst:
+Der Fachhochschulrat beschliesst:5
 
 I. Geltung
 § 1. 1 Diese Rahmenstudienordnung gilt für die eingeschriebenen Geltung
-Studierenden von Weiterbildungs-Masterstudiengängen an Hochschulen der Zürcher Fachhochschule (ZFH). Sie regelt die Zulassung, den
-Verlauf, die Überprüfung des Studienerfolgs sowie den Erwerb eines
-Diploms.
+Studierenden von Weiterbildungs-Masterstudiengängen an den staatlichen Hochschulen gemäss § 3 Abs. 1 des Fachhochschulgesetzes vom
+2. April 2007 (FaHG)3. Sie regelt die Zulassung, den Verlauf, die Überprüfung des Studienerfolgs sowie den Erwerb eines Diploms.5
 2 Die Hochschulen erlassen studienspezifische Regelungen.
 
 II. Zulassung
@@ -37,31 +31,31 @@ diengängen werden in den studienspezifischen Regelungen der Hochschulen definie
 III. Studium
 A. Allgemeine Bestimmungen
 § 3. Weiterbildungs-Masterstudiengänge sind modular aufgebaut. Struktur
+§ 4. 1 Ein Modul ist eine inhaltlich und zeitlich abgeschlossene Modul
+Lehr- und Lerneinheit mit einem bestimmten thematischen oder inhaltlichen Schwerpunkt.
+2 Module können zu Modulgruppen zusammengefasst werden.
+§ 5. Die Studienleitung erstellt für jedes Modul eine Beschrei- Modulbeschreibung
+bung. Modulbeschreibungen enthalten insbesondere Angaben zu:
+– den Lernzielen und zu erwerbenden Kompetenzen,
+– den Lerninhalten,
+– der Anzahl der zu erwerbenden Credits,
 
-1. 7. 16 - 93
+1. 4. 23 - 120
 
 1
 
 414.221
+–
+–
+–
+–
 
-Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule
+Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge
 
-Modul
-
-§ 4. 1 Ein Modul ist eine inhaltlich und zeitlich abgeschlossene
-Lehr- und Lerneinheit mit einem bestimmten thematischen oder inhaltlichen Schwerpunkt.
-2 Module können zu Modulgruppen zusammengefasst werden.
-
-Modulbeschreibung
-
-§ 5. Die Studienleitung erstellt für jedes Modul eine Beschreibung. Modulbeschreibungen enthalten insbesondere Angaben zu:
-– den Lernzielen und zu erwerbenden Kompetenzen,
-– den Lerninhalten,
-– der Anzahl der zu erwerbenden Credits,
-– Zugangsvoraussetzungen,
-– Art, Form und Umfang der Leistungsnachweise,
-– der Ermittlung der Modulbewertung,
-– Unterrichtssprache.
+Zugangsvoraussetzungen,
+Art, Form und Umfang der Leistungsnachweise,
+der Ermittlung der Modulbewertung,
+Unterrichtssprache.
 
 B. Verlauf und Abschluss
 Anrechnung
@@ -89,22 +83,26 @@ Weiterbildungsangebotes
 2 Die Hochschule regelt die Voraussetzungen für das Bestehen des
 Weiterbildungs-Masterstudiengangs.
 
-2
+Abschlusszeugnis
 
-Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule
-
-414.221
-
-§ 9. 1 Nach Abschluss des Weiterbildungs-Masterstudiengangs stel- Abschlusslen die Hochschulen ein Abschlusszeugnis mit Angaben zum erhaltenen zeugnis
+§ 9. 1 Nach Abschluss des Weiterbildungs-Masterstudiengangs stellen die Hochschulen ein Abschlusszeugnis mit Angaben zum erhaltenen
 Titel, den im Studiengang besuchten promotionsrelevanten Modulen
 mit den erworbenen Credits und den Bewertungen, der erzielten Abschlussbewertung und den erworbenen Credits aus.
 2 Die Hochschulen regeln dessen Unterzeichnung.
-§ 10. Die Datenabschrift nach ECTS (Transcript of Records) um- Datenabschrift
-fasst alle besuchten Module mit Modultitel, Modulbewertung und Cre- nach European
+
+Datenabschrift
+nach European
 Credit Transfer
-dits.
 and Accumulation System
 (ECTS)
+
+§ 10. Die Datenabschrift nach ECTS (Transcript of Records) umfasst alle besuchten Module mit Modultitel, Modulbewertung und Credits.
+
+2
+
+Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge
+
+414.221
 
 § 11. 1 Die erfolgreichen Absolventinnen und Absolventen erhal- Urkunde
 ten eine Urkunde. Die Urkunde enthält keine Bewertungen.
@@ -127,28 +125,23 @@ falls weitere Teilleistungen umfasst. Diese werden in der Modulbeschreibung bzw.
 Einzel- oder Gruppenarbeit geleistet werden.
 2 Die studienspezifische Zulassung für die Masterarbeit wird von
 den Hochschulen festgelegt.
-
-1. 7. 16 - 93
-
-3
-
-414.221
-
-Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule
-
-Zuständigkeit
-
-§ 15. 1 Die Hochschulen regeln die Bedingungen für Leistungsnachweise.
+§ 15. 1 Die Hochschulen regeln die Bedingungen für Leistungs- Zuständigkeit
+nachweise.
 2 Sie definiert für parallele Lehrveranstaltungen des gleichen Moduls gleiche Leistungsnachweise und Bedingungen.
-
-Credits
-
-§ 16. 1 Studienleistungen werden nach dem Europäischen System
+§ 16. 1 Studienleistungen werden nach dem Europäischen System Credits
 zur Übertragung und Akkumulierung von Studienleistungen (European Credit Transfer and Accumulation System, ECTS) berechnet. Ist
 das Modul bestanden, werden die dem Modul zugeordneten Credits
 vergeben.
 2 Ein Credit entspricht 25 bis 30 Stunden Arbeitsleistung einer oder
 eines durchschnittlich begabten Studierenden.
+
+1. 4. 23 - 120
+
+3
+
+414.221
+
+Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge
 
 Hilfsmittel
 
@@ -181,22 +174,30 @@ und Experten
 § 20. Die Hochschulen regeln den Einsatz von Expertinnen und
 Experten.
 
+B. Bewertungen
+Bewertungssystem
+
+§ 21. Für die Bewertung von Leistungen der Studierenden sind
+Noten von 6 bis 1 oder beschreibende Beurteilungen zulässig. Note 6:
+sehr gut, Note 5: gut, Note 4: genügend, Note 3: ungenügend, Note 2:
+schwach, Note 1: sehr schwach.
+
+Bewertung
+der Leistungsnachweise
+
+§ 22. Leistungsnachweise werden durch die prüfenden Dozierenden oder speziell damit beauftragte Personen bewertet.
+
+Abschlussbewertung
+
+§ 23. Nach Abschluss des Weiterbildungs-Masterstudiengangs wird
+eine Abschlussbewertung ermittelt. Die Hochschule regelt die Einzelheiten.
+
 4
 
-Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule
+Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge
 
 414.221
 
-B. Bewertungen
-§ 21. Für die Bewertung von Leistungen der Studierenden sind BewertungsNoten von 6 bis 1 oder beschreibende Beurteilungen zulässig. Note 6: system
-sehr gut, Note 5: gut, Note 4: genügend, Note 3: ungenügend, Note 2:
-schwach, Note 1: sehr schwach.
-§ 22. Leistungsnachweise werden durch die prüfenden Dozieren- Bewertung
-der Leistungsden oder speziell damit beauftragte Personen bewertet.
-nachweise
-
-§ 23. Nach Abschluss des Weiterbildungs-Masterstudiengangs wird Abschlusseine Abschlussbewertung ermittelt. Die Hochschule regelt die Einzel- bewertung
-heiten.
 § 24. Ein Modul ist bestanden, wenn die erforderlichen Leistungs- Kriterien für das
 nachweise erbracht wurden und eine genügende Modulbewertung er- Bestehen eines
 zielt ist. Die Regeln für Modulgruppen werden von den Hochschulen Moduls
@@ -222,17 +223,17 @@ V. Rekurse
 § 26. Verfügungen über die Nichtzulassung zu einem Weiterbil- Anfechtbare
 dungs-Masterstudiengang sowie Nichterteilung eines Diploms können Entscheide
 mit Rekurs angefochten werden.
-1. 7. 16 - 93
+§ 27. Gegen die in § 26 genannten Entscheide kann bei der Rekurs- Rekursweg
+kommission der Zürcher Hochschulen, Walcheplatz 2, 8090 Zürich, rekurriert werden. Der Rekurs hat schriftlich und begründet zu erfolgen.
+Die Rekursfrist beträgt 30 Tage seit Mitteilung des Entscheids. Im Übrigen richtet sich das Verfahren nach den Bestimmungen des Verwaltungsrechtspflegegesetzes2.
+
+1. 4. 23 - 120
 
 5
 
 414.221
-Rekursweg
 
-Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule
-
-§ 27. Gegen die in § 26 genannten Entscheide kann bei der Rekurskommission der Zürcher Hochschulen, Walcheplatz 2, 8090 Zürich, rekurriert werden. Der Rekurs hat schriftlich und begründet zu erfolgen.
-Die Rekursfrist beträgt 30 Tage seit Mitteilung des Entscheids. Im Übrigen richtet sich das Verfahren nach den Bestimmungen des Verwaltungsrechtspflegegesetzes2.
+Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge
 
 VI. Schlussbestimmung
 Inkrafttreten
@@ -245,6 +246,8 @@ OS 71, 226.
 LS 175.2.
 3 LS 414.10.
 4 SR 414.20.
+5 Fassung gemäss B vom 13. Dezember 2022 (OS 78, 72; ABl 2022-12-23). In
+Kraft seit 1. Januar 2023.
 2
 
 6
