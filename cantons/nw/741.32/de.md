@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "741.32"
-title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2022"
+title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2023"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213719/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13504"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 741.32
 Verordnung
 zur Begrenzung der anrechenbaren Pflegeheimkosten
-im Bereich der Ergänzungsleistungen für das Jahr 2022
-vom 30. November 2021 (Stand 1. Januar 2022)
+im Bereich der Ergänzungsleistungen für das Jahr 2023
+vom 6. Dezember 2022 (Stand 1. Januar 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 4
@@ -27,37 +27,17 @@ Die anrechenbaren Kosten bei Aufenthalt in einem vom Kanton anerkannten Pflegehe
 lit. a des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2) auf höchstens 365 Prozent begrenzt.
 1
 
-§ 2
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 1. Dezember 2020 zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für
-das Jahr 20213) wird aufgehoben.
-1
-
-§ 3
-
-Inkrafttreten
-
-Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch
-den Bund4) am 1. Januar 2022 in Kraft.
-1
+1)
+2)
 
 NG 741.3
 SR 831.30
-3)
-A 2020, 2402
-4)
-vom Bund genehmigt am 31. Januar 2022
-1)
-2)
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 741.32
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -69,20 +49,19 @@ Element
 
 Fundstelle
 
-30.11.2021
+06.12.2022
 
-01.01.2022
+01.01.2023
 
 Erlass
 
 Erstfassung
 
-2022-006
+2022-032
 
 2
 
 741.32
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -96,12 +75,12 @@ Fundstelle
 
 Erlass
 
-30.11.2021
+06.12.2022
 
-01.01.2022
+01.01.2023
 
 Erstfassung
 
-2022-006
+2022-032
 
 3
