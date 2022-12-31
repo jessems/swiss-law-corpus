@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Loi fédérale du 18 décembre 2020 sur les crédits garantis par un cautionnement solidaire à la suite du coronavirus (Loi sur les cautionnements solidaires liés au COVID-19, LCaS-COVID-19)"
 short: "LCaS-COVID-19"
 lang: "fr"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20201219-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les crédits garantis par un cautionnement<br>solidaire à
 
 (Loi sur les cautionnements solidaires liés au COVID-19, <br>LCaS-COVID-19)
 
-du 18 décembre 2020 (Etat le 19 décembre 2020)
+du 18 décembre 2020 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -287,15 +287,15 @@ Les membres de l’organe supérieur de direction ou d’administration du prene
 
 <sup>3</sup> Le réviseur agréé ou l’organe de révision rend compte des résultats de son contrôle à l’organisation de cautionnement et au preneur de crédit.
 
-###### Art. 24 Perte de capital et surendettement
+###### Art. 24[^20] Perte de capital et surendettement
 
-<sup>1</sup> Pour le calcul de la couverture du capital et des réserves au sens de l’art. 725, al. 1, CO[^20] et pour le calcul d’un surendettement au sens de l’art. 725, al. 2, CO, les crédits cautionnés au sens de l’art. 3 OCaS-COVID-19[^21] ne sont pas pris en compte en tant que capitaux étrangers.
+<sup>1</sup> Pour le calcul de la couverture du capital et des réserves au sens de l’art. 725*a*, al. 1, CO[^21] et pour le calcul d’un surendettement au sens de l’art. 725*b*, al. 1, CO, les crédits cautionnés au sens de l’art. 3 OCaS-COVID-19[^22] ne sont pas pris en compte en tant que capitaux étrangers.
 
-<sup>2</sup> L’al. 1 s’applique par analogie à toutes les formes juridiques pour lesquelles la loi prévoit un avis obligatoire en cas de perte de capital et de surendettement au sens de l’art. 725 CO.
+<sup>2</sup> L’al. 1 s’applique par analogie à toutes les formes juridiques pour lesquelles la loi prévoit un avis obligatoire en cas de perte de capital et de surendettement au sens de l’art. 725*a* et 725*b* CO.
 
 ###### Art. 25 Disposition pénale
 
-<sup>1</sup> Quiconque, de manière intentionnelle, obtient un crédit en vertu de l’OCaS-COVID-19[^22] en fournissant de fausses indications ou viole une ou plusieurs prescriptions de l’art. 2, al. 2 à 4 est puni d’une amende de 100 000 francs au plus. La commission d’une infraction pénale plus grave au sens du code pénal[^23] est réservée.
+<sup>1</sup> Quiconque, de manière intentionnelle, obtient un crédit en vertu de l’OCaS-COVID-19[^23] en fournissant de fausses indications ou viole une ou plusieurs prescriptions de l’art. 2, al. 2 à 4 est puni d’une amende de 100 000 francs au plus. La commission d’une infraction pénale plus grave au sens du code pénal[^24] est réservée.
 
 <sup>2</sup> L’action pénale se prescrit par sept ans pour les contraventions au sens de la présente loi. Ce délai de prescription s’applique également aux infractions à l’OCaS-COVID-19, pour autant que la prescription de l’action pénale ne soit pas encore échue à l’entrée en vigueur de la présente loi.
 
@@ -313,7 +313,7 @@ Le Conseil fédéral prévoit que des cautionnements solidaires peuvent être oc
 
 - a. qui sont particulièrement touchées par les effets persistants de l’épidémie de COVID-19;
 - b.
-  qui, en relation avec un crédit bancaire garanti par un cautionnement solidaire en vertu de l’OCaS-COVID-19[^24]:
+  qui, en relation avec un crédit bancaire garanti par un cautionnement solidaire en vertu de l’OCaS-COVID-19[^25]:
   - 1. n’ont pas obtenu un tel crédit,
   - 2. n’ont pas bénéficié entièrement du montant total visé à l’art. 7 OCaS-COVID-19, ou qui
   - 3. ont déjà remboursé intégralement le crédit;
@@ -342,11 +342,11 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 <sup>5</sup>
 
-À cet effet, il peut édicter des dispositions dérogeant au CO[^25] et à la loi du 17 décembre 2010 sur l’organisation de la Poste[^26] concernant:
+À cet effet, il peut édicter des dispositions dérogeant au CO[^26] et à la loi du 17 décembre 2010 sur l’organisation de la Poste[^27] concernant:
 
 - a. l’octroi de cautionnements (art. 492 ss CO);
 - b. les attributions de l’organe de révision (art.728*a* ss CO);
-- c. la perte de capital et le surendettement (art. 725 et 725*a* CO);
+- c.[^28] la perte de capital et le surendettement (art. 725 ss CO);
 - d. le transfert simplifié des créances de crédit ainsi que celui des privilèges et des droits accessoires en vue du refinancement par la BNS (art. 164 ss CO);
 - e. l’octroi de crédits garantis par des cautionnements solidaires de PostFinance SA aux clients qu’elle servait déjà avant le 26 mars 2020 et la poursuite de ces crédits jusqu’à leur amortissement complet.
 
@@ -354,7 +354,7 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 ###### Art. 27 Maintien des cautionnements et des conditions-cadres
 
-<sup>1</sup> L’abrogation de l’OCaS-COVID-19[^27] et l’entrée en vigueur de la présente loi n’affectent ni la validité des cautionnements octroyés en vertu de l’OCaS-COVID-19 ni les conditions-cadres applicables aux crédits COVID-19 jusqu’à 500 000 francs figurant à l’annexe 1 de l’OCaS-COVID-19.
+<sup>1</sup> L’abrogation de l’OCaS-COVID-19[^29] et l’entrée en vigueur de la présente loi n’affectent ni la validité des cautionnements octroyés en vertu de l’OCaS-COVID-19 ni les conditions-cadres applicables aux crédits COVID-19 jusqu’à 500 000 francs figurant à l’annexe 1 de l’OCaS-COVID-19.
 
 <sup>2</sup> Si, après l’entrée en vigueur de la présente loi, les fonds sont utilisés pour de nouveaux investissements illicites au sens de l’OCaS-COVID-19, mais licites au sens de la présente loi, cette utilisation ne constitue pas une violation de contrat de la part du preneur de crédit.
 
@@ -362,11 +362,11 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^28]
+...[^30]
 
 ###### Art. 29 Coordinations avec la loi fédérale du 25 septembre 2020 sur la protection des données
 
-À l’entrée en vigueur de la loi du 25 septembre 2020 sur la protection des données[^29], le titre précédant l’art. 49 et l’art. 49*a* de la loi du 3 octobre 2003 sur la banque nationale[^30] (art. 28, ch. 3) auront la teneur suivante:
+À l’entrée en vigueur de la loi du 25 septembre 2020 sur la protection des données[^31], le titre précédant l’art. 49 et l’art. 49*a* de la loi du 3 octobre 2003 sur la banque nationale[^32] (art. 28, ch. 3) auront la teneur suivante:
 
 Titre précédant l’art. 49
 
@@ -378,19 +378,9 @@ La Banque nationale peut traiter des données personnelles, y compris des donné
 
 ###### Art. 30 Coordination avec le code des obligations
 
-À l’entrée en vigueur de la modification du 19 juin 2020[^31] du code des obligations[^32], les dispositions suivantes de la présente loi auront la teneur suivante:
+À l’entrée en vigueur de la modification du 19 juin 2020[^33] du code des obligations[^34], les dispositions suivantes de la présente loi auront la teneur suivante:
 
-###### Art. 24 Perte de capital et surendettement
-
-<sup>1</sup> Pour le calcul de la couverture du capital et des réserves au sens de l’art. 725*a*, al. 1, CO[^33] et pour le calcul d’un surendettement au sens de l’art. 725*b*, al. 1, CO, les crédits cautionnés au sens de l’art. 3 OCaS-COVID-19[^34] ne sont pas pris en compte en tant que capitaux étrangers.
-
-<sup>2</sup> L’al. 1 s’applique par analogie à toutes les formes juridiques pour lesquelles la loi prévoit un avis obligatoire en cas de perte de capital et de surendettement au sens de l’art. 725*a* et 725*b* CO.
-
-Art. 26, al. 5, let. c
-
-<sup>5</sup> À cet effet, il peut édicter des dispositions dérogeant au CO[^35] et à la loi du 17 décembre 2010 sur l’organisation de la Poste[^36] concernant:
-
-c. la perte de capital et le surendettement (art. 725 ss CO);
+…[^35]
 
 ###### Art. 31 Référendum, entrée en vigueur et durée de validité
 
@@ -419,20 +409,19 @@ c. la perte de capital et le surendettement (art. 725 ss CO);
 [^17]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^18]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^19]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^20]: RS 220
-[^21]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^22]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^23]: RS 311.0
-[^24]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^25]: RS 220
-[^26]: RS 783.1
-[^27]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^28]: Les mod. peuvent être consultés au RO 2020 5831.
-[^29]: RS 235.1; FF 2020 7397
-[^30]: RS 951.11
-[^31]: RO 2020 4005
-[^32]: RS 220
-[^33]: RS 220
-[^34]: RO 2020 1077 1207 1233 3799
-[^35]: RS 220
-[^36]: RS 783.1
+[^20]: Teneur selon l’art. 30 ci-après, en vigueur depuis le 1er janv. 2023.
+[^21]: RS 220
+[^22]: RO 2020 1077 1207 1233 3799
+[^23]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^24]: RS 311.0
+[^25]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^26]: RS 220
+[^27]: RS 783.1
+[^28]: Teneur selon l’art. 30 ci-après, en vigueur depuis le 1er janv. 2023.
+[^29]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^30]: Les mod. peuvent être consultés au RO 2020 5831.
+[^31]: RS 235.1; FF 2020 7397
+[^32]: RS 951.11
+[^33]: RO 2020 4005
+[^34]: RS 220
+[^35]: Les mod. peuvent être consultés au RO 2020 5831.
