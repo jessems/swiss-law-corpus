@@ -1,23 +1,24 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.411"
-title: "Studienordnung für die Bachelorstudiengänge Angewandte Sprachen, Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Kommunikation, Mehrsprachige Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200903/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "pdf"
 ---
 
-Angew. Sprachen, Kommunikation/Sprachliche Integration
+Kommunikation, sprachliche Integration
 
 414.253.411
 
 Studienordnung
-für die Bachelorstudiengänge Angewandte Sprachen,
-Kommunikation und Sprachliche Integration –
-Deutsch als Fremd- und Zweitsprache an der Zürcher
-Hochschule für Angewandte Wissenschaften8
+für die Bachelorstudiengänge Kommunikation,
+Mehrsprachige Kommunikation und Sprachliche
+Integration – Deutsch als Fremd- und Zweitsprache
+an der Zürcher Hochschule für Angewandte
+Wissenschaften15
 (vom 4. Juni 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
@@ -31,28 +32,27 @@ Departements Angewandte Linguistik.
 § 2. Einzelheiten zu den Studiengängen, insbesondere zu den an- Anhang
 gebotenen Studienrichtungen, zu den zu absolvierenden Modulen und
 zur Gewichtung der Modulnoten, werden in einem Anhang geregelt.
-§ 3.8 1 Die ZHAW bietet am Departement Angewandte Linguistik Studiengänge
-die Bachelorstudiengänge Angewandte Sprachen, Kommunikation und und
-Vertiefungen
-Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an.
-2 Die Studiengänge Angewandte Sprachen und Kommunikation
-können in den folgenden Vertiefungen durchgeführt werden:
-a.11 Angewandte Sprachen:
-– Mehrsprachige Kommunikation,
-– Fachkommunikation und Informationsdesign,
-– Multimodale Kommunikation,
-b. Kommunikation:
+§ 3.15 1 Die ZHAW bietet am Departement Angewandte Linguistik Studiengänge
+die Bachelorstudiengänge Kommunikation, Mehrsprachige Kommunika- und
+tion und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache Vertiefungen
+an.
+2 Die Studiengänge Kommunikation und Mehrsprachige Kommunikation können in den folgenden Vertiefungen durchgeführt werden:
+a. Kommunikation:
 – Journalismus,
-– Organisationskommunikation.
-§§ 4 und 5.9
-1. 4. 21 - 112
+– Organisationskommunikation,
+b. Mehrsprachige Kommunikation:
+– Fachkommunikation & Informationsdesign,
+– Multimodale Kommunikation & Translation,
+– Mündliche Kommunikation & Sprachmittlung.
+1. 1. 23 - 119
 
 1
 
 414.253.411
 
-Angew. Sprachen, Kommunikation/Sprachliche Integration
+Kommunikation, sprachliche Integration
 
+§§ 4 und 5.9
 Studienform
 
 § 6. 1 Die Bachelorstudiengänge des Departements Angewandte
@@ -69,12 +69,13 @@ während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 2 Die Studiengangleitung entscheidet über Ausnahmen.
 
 B. Zulassung zum Studium
-Eignungsprüfung
+Aufnahmeprüfung
+fachliche
+Eignung
 
-§ 8. 1 Für die Zulassung zum Bachelorstudium ist eine Eignungsprüfung zu bestehen.
-2 Es werden studiengangspezifisch folgende Kompetenzen geprüft:
-a. Kommunikative Fähigkeiten,
-b. Potenzial für Studium und Beruf.
+§ 8.15 1 Für die Zulassung zum Bachelorstudium ist eine Aufnahmeprüfung fachliche Eignung zu bestehen.
+2 Die Aufnahmeprüfung fachliche Eignung wird mittels studiengangspezifischem Sprachtest durchgeführt, mit dem überprüft wird, ob
+die Studienbewerbenden über die für das Studium relevanten Sprachkompetenzen verfügen.
 3 Die Einzelheiten werden im Anhang geregelt.
 § 9.12
 
@@ -99,10 +100,9 @@ Hauptstudium
 a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen des
 Hauptstudiums bestanden sind,
 b. die im Anhang vorgeschriebene Anzahl ECTS-Credits erreicht sind.
-
 2
 
-Angew. Sprachen, Kommunikation/Sprachliche Integration
+Kommunikation, sprachliche Integration
 
 414.253.411
 
@@ -138,20 +138,20 @@ a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
 b. wie die Studierenden bei der Wahl der Module bestimmen, welche
 Wahlpflichtmodule überzählig sind.
 3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
-§ 18.6 Die Bachelorstudiengänge werden mit folgenden Titeln Titel
-abgeschlossen:
-a. Bachelor of Arts ZFH in Angewandten Sprachen mit Vertiefung in
-[gewählte Vertiefungsrichtung],
-b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in [gewählte Vertiefungsrichtung],
-1. 4. 21 - 112
+§ 18. Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
+geschlossen:15
+a. Bachelor of Arts ZHAW in Kommunikation mit Vertiefung in [gewählte Vertiefungsrichtung],
+b. Bachelor of Arts ZHAW in Mehrsprachiger Kommunikation mit
+Vertiefung in [gewählte Vertiefungsrichtung],
+1. 1. 23 - 119
 
 3
 
 414.253.411
 
-Angew. Sprachen, Kommunikation/Sprachliche Integration
+Kommunikation, sprachliche Integration
 
-c.7 Bachelor of Arts ZFH in Sprachlicher Integration – Deutsch als
+c. Bachelor of Arts ZHAW in Sprachlicher Integration – Deutsch als
 Fremd- und Zweitsprache.
 
 F.11 Schlussbestimmung
@@ -192,7 +192,7 @@ Leistungen.
 
 4
 
-Angew. Sprachen, Kommunikation/Sprachliche Integration
+Kommunikation, sprachliche Integration
 
 414.253.411
 
@@ -205,6 +205,13 @@ nach der Änderung vom 24. September 2020 geltenden Regelung.
 § 24.10 Studierende, die ihr Studium vor dem Herbstsemester 2021/ Studiengänge
 2022 begonnen haben, werden der Studienordnung gemäss der nach der Kommunikation und SprachÄnderung vom 24. September 2020 geltenden Regelung unterstellt.
 liche Integration
+
+I. Übergangsbestimmungen zur Änderung vom 7. Juli 202214
+§ 25.14 Studierende, die vor dem Herbstsemester 2023/2024 mit Altrechtlicher
+dem Studium im Studiengang Angewandte Sprachen begonnen haben, Studiengang
+schliessen mit dem Titel Bachelor of Arts ZHAW in Angewandten Spra- Angewandte
+Sprachen
+chen mit Vertiefung in [gewählte Vertiefungsrichtung] ab.
 
 1
 
@@ -222,7 +229,19 @@ seit 1. April 2015.
 1. Oktober 2019.
 8 Fassung gemäss B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit
 1. Oktober 2019.
-9 Aufgehoben durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft
+2
+
+1. 1. 23 - 119
+
+5
+
+414.253.411
+
+9
+
+Kommunikation, sprachliche Integration
+
+Aufgehoben durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft
 seit 1. Oktober 2019.
 10 Eingefügt durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In
 Kraft seit 1. April 2021.
@@ -230,30 +249,33 @@ Kraft seit 1. April 2021.
 Kraft seit 1. April 2021.
 12 Aufgehoben durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In
 Kraft seit 1. April 2021.
-2
+13 Fassung gemäss B vom 2. Juni 2022 (OS 77, 504; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+14 Eingefügt durch B vom 7. Juli 2022 (OS 77, 564; ABl 2022-10-28). In Kraft seit
+1. Januar 2023.
+15 Fassung gemäss B vom 7. Juli 2022 (OS 77, 564; ABl 2022-10-28). In Kraft seit
+1. Januar 2023.
 
-1. 4. 21 - 112
+6
 
-5
+Kommunikation, sprachliche Integration
 
 414.253.411
 
-Angew. Sprachen, Kommunikation/Sprachliche Integration
-
-Anhang8
+Anhang15
 zur Studienordnung für die Bachelorstudiengänge
-Angewandte Sprachen, Kommunikation
+Kommunikation, Mehrsprachige Kommunikation
 und Sprachliche Integration – Deutsch als Fremdund Zweitsprache an der Zürcher Hochschule
 für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für die Bachelorstudiengänge Angewandte Sprachen, Kommunikation und Sprachliche Integration –
-Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für
-Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen.
-Er kann bei der
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Kommunikation, Mehrsprachige Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule
+für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
-6
+1. 1. 23 - 119
+
+7
