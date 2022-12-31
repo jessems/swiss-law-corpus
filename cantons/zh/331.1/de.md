@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.1"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215036/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22620"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ und Führung
 chef und die Geschäftsleitung.
 2 Der Amtschefin oder dem Amtschef obliegt die Gesamtführung a. Amtsleitung
 des Amtes und seine Vertretung gegen aussen in wesentlichen Fragen.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -152,7 +152,7 @@ g. betreiben die kantonale Koordinationsstelle für das automatisierte
 Strafregister sowie diejenige gemäss Art. 4 Abs. 2 des Bundesgesetzes vom 18. Dezember 2015 zum Internationalen Übereinkommen
 zum Schutz aller Personen vor dem Verschwindenlassen9.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 3
 
@@ -230,7 +230,7 @@ vollzogen werden. Die einzelnen Gefängnisse werden je von einer Leiterin oder e
 a. Untersuchungs- und Sicherheitsgefangene sowie Gefangene in Auslieferungshaft,
 b. Gefangene in Polizeihaft,
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
 
@@ -304,7 +304,7 @@ e. bei Inhaftierten in Auslieferungshaft wird das Auslieferungsverfahren nach Ma
 2 Sie dürfen die Rechte verurteilter Personen nur so weit beschränken, als es der Vollzug der Sanktion erfordert.
 3 Sie erbringen ihre Leistungen interdisziplinär sowie nach erprobten und anerkannten Qualitätsstandards.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 7
 
@@ -397,7 +397,7 @@ der Verfahrensleitung gemäss Art. 61 StPO die Aufhebung des vorzeitigen Vollzug
 det über Gesuche um Entlassung sowie um Straf- oder Massnahmen- Unterbruch
 unterbruch.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 9
 
@@ -494,7 +494,7 @@ gen fest.
 ansetzen, um ein Gesuch um Bewilligung einer anderen besonderen
 Vollzugsform einzureichen.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 11
 
@@ -576,7 +576,7 @@ Person ihre Strafe im offenen oder geschlossenen Vollzug verbüssen
 muss. Der Vollzug der Strafe in einer besonderen Vollzugsform wird in
 der Regel nicht mehr bewilligt.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 13
 
@@ -674,7 +674,7 @@ die Halbgefangenschaft ohne vorangehende Ermahnung abbrechen.
 3 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der Halbgefangenschaft unterbrochen oder
 abgebrochen werden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 15
 
@@ -770,7 +770,7 @@ die Gewährung des Arbeitsexternats und des Wohnexternats, die elektronische Üb
 bei einem privaten Arbeitgeber17.26
 3 Fluchtgefährliche Personen dürfen nicht ausserhalb der Vollzugseinrichtungen beschäftigt werden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 17
 
@@ -865,7 +865,7 @@ Ostschweizer Strafvollzugskommission33 über den Vollzug von Freiheitsstrafen un
 a. sie nicht mehr gemeingefährlich sind oder
 b. Dritte vor einer verbleibenden Gefahr durch begleitende Massnahmen ausreichend geschützt werden können.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 19
 
@@ -945,7 +945,7 @@ Informationspflicht und der Entbindung von der beruflichen Schweigepflicht Kennt
 termin oder ist sie unbekannten Aufenthalts, kann das Amt sie zur Verhaftung
 Aufenthaltsnachforschung oder Verhaftung ausschreiben und polizeilich zuführen lassen.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 21
 
@@ -1043,7 +1043,7 @@ e. die Behandlung verweigert.
 2 In diesen Fällen wird der Vollzug der Massnahme nach vorgängiger
 Verwarnung eingestellt und die Massnahme im Sinne von Art. 62 c
 Abs. 1 StGB bzw. Art. 63 a Abs. 2 Bst. b StGB aufgehoben.26
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 23
 
@@ -1129,7 +1129,7 @@ durch medizinisches Fachpersonal abgeklärt.
 urteilte Person fotografiert, und es werden die erforderlichen Körpermerkmale festgehalten, namentlich Grösse, Gewicht und Augenfarbe.
 2 Beim Eintritt oder im Laufe des Aufenthalts können für die interne Identifikation der verurteilten Person weitere biometrische Daten erfasst werden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 25
 
@@ -1216,7 +1216,7 @@ Vollzug
 werden vom Amt besondere Vorschriften erlassen. Diese sind von der
 Vorsteherin oder dem Vorsteher der Direktion der Justiz und des Innern zu genehmigen.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 27
 
@@ -1303,7 +1303,7 @@ b. Kosten, die unmittelbar mit der Durchführung des Straf- oder Massnahmevollzu
 aufkommt, die verurteilte Person oder die fürsorgerechtlich zuständige
 Behörde.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 29
 
@@ -1384,7 +1384,7 @@ Fonds oder einer Stiftung zur Unterstützung von Gefangenen oder Entlassenen gut
 Stunde pro Woche besucht werden. Dieser Kontakt kann auf zwei Besuche pro Monat beschränkt werden, wenn die Besuchszeit entsprechend verlängert wird.
 2 Zur Unterstützung der Resozialisierung oder der erzieherischen
 Entwicklung der verurteilten Person können zusätzliche Besuche gestattet werden.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 31
 
@@ -1471,7 +1471,7 @@ werden.
 Direktor der Vollzugseinrichtung in Absprache mit der Amtsleiterin
 oder dem Amtsleiter getroffen.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 33
 
@@ -1544,6 +1544,7 @@ b. des Zwangsmassnahmengerichts,
 c. des Amts.
 2 Die Aufnahme in den Vollzug von Auslieferungshaft sowie die
 Entlassung erfolgt aufgrund eines durch das Bundesamt für Justiz ausgestellten Auslieferungshaftbefehls.
+3 Das Amt entscheidet, in welchem Gefängnis die Untersuchungsund Sicherheitshaft sowie die Auslieferungshaft vollzogen werden.35
 § 130. 1 Die Verfahrensleitung gemäss Art. 6131 StPO kann die Un- Unterbringung
 terbringung in Einzelhaft anordnen, wenn der Untersuchungszweck dies in Einzelhaft
 erfordert.26
@@ -1562,7 +1563,7 @@ tet.
 Mit ihrer Zustimmung kann ihnen Arbeit zugewiesen werden. Für
 diese erhalten sie ein Arbeitsentgelt gemäss den Richtlinien der Ostschweizer Strafvollzugskommission über das Arbeitsentgelt.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 35
 
@@ -1649,7 +1650,7 @@ d. einer Anordnung einer für eine administrative Festnahme zuständigen Behörd
 2 Das Amt entscheidet, in welchem Gefängnis die Polizeihaft durchgeführt wird.
 3 Die Entlassung oder Versetzung erfolgt aufgrund einer Anordnung der hierzu im Einzelfall zuständigen Behörde.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 37
 
@@ -1740,7 +1741,7 @@ Stunden mit anderen Inhaftierten ausserhalb ihrer Zelle zubringen. Erfolgt der A
 4 Die Hausordnung regelt, in welchem Umfang bestimmte Gruppen
 inhaftierter Personen ihr Essen selbst zubereiten dürfen.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 39
 
@@ -1833,7 +1834,7 @@ von Art. 81 Abs. 1 Satz 2 AIG in Verbindung mit § 6 Abs. 1 und 2 der
 Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 4. Dezember 19964 mit den inhaftierten Personen privilegiert.
 § 121 Abs. 1, 2 und 4 sind anwendbar.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 41
 
@@ -1923,7 +1924,7 @@ lungnahme sind schriftlich festzuhalten.
 des bisherigen Verhaltens im Vollzug und der Beweggründe. Die Massnahme soll zum begangenen Disziplinarvergehen in Beziehung stehen
 und geeignet sein, künftige Verstösse gegen die Anstaltsdisziplin zu verhindern.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 43
 
@@ -2016,7 +2017,7 @@ Kraft seit 1. April 2014.
 In Kraft seit 1. Januar 2018.
 2
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 45
 
@@ -2043,5 +2044,7 @@ Kraft seit 1. April 2022.
 Kraft seit 1. April 2022.
 34 Aufgehoben durch RRB vom 12. Januar 2022 (OS 77, 167; ABl 2022-01-28).
 In Kraft seit 1. April 2022.
+35 Eingefügt durch RRB vom 31. August 2022 (OS 77, 532; ABl 2022-09-09). In
+Kraft seit 1. Januar 2023.
 
 46
