@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211708/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zur Steuergesetzgebung
 (ABzStG)
-Vom 27. November 2007 (Stand 1. Januar 2022)
+Vom 27. November 2007 (Stand 1. Januar 2023)
 
 Gestützt auf Art. 182 Abs. 4 des Bundesgesetzes über die direkte Bundessteuer vom
 14. Dezember 1990 (DBG)1) sowie Art. 72 Abs. 3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember
@@ -57,13 +57,13 @@ BR 720.000
 Art. 2
 2. Personengemeinschaften *
 1
-Personengemeinschaften ohne juristische Persönlichkeit, die nach Artikel 11 Absatz 2 StG2) als Ganzes besteuert werden, sind am Orte des Sitzes, der tatsächlichen
+Personengemeinschaften ohne juristische Persönlichkeit, die nach Artikel 11 Absatz 2 StG1) als Ganzes besteuert werden, sind am Orte des Sitzes, der tatsächlichen
 Verwaltung oder des letzten Wohnsitzes des Erblassers steuerpflichtig.
 Art. 2a *
 3. Besteuerung nach dem Aufwand (Art. 15 Abs. 1 lit. a StG) *
 1
 Der Mindestbetrag gemäss Artikel 15 Absatz 1 Litera a StG entspricht jenem von
-Artikel 14 Absatz 3 Litera a DBG3).
+Artikel 14 Absatz 3 Litera a DBG2).
 
 1.2. EINKOMMENSSTEUER
 Art. 3
@@ -82,27 +82,26 @@ Art. 4 *
 
 …
 
+Art. 4a *
+2. Kapitalband (Art. 21c Abs. 6 StG)
+1
+Artikel 21c Absatz 1 StG gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach den Artikeln 653s ff. des Obligationenrechts (OR) 3) geleistet werden,
+nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbands
+übersteigen.
 Art. 5
 
-2. Unternutzungsabzug (Art. 22 Abs. 3 StG)
-a) Begriff
+3. Unternutzungsabzug (Art. 22 Abs. 3 StG)
+a) Begriff *
 1
 Der Eigenmietwert für eine offensichtlich untergenutzte Liegenschaft wird anteilig
 gekürzt.
 2
 Der Unternutzungsabzug kann nur für die am Wohnsitz dauernd selbst bewohnte
 Liegenschaft gewährt werden.
-3
-Eine Liegenschaft wird nur dann offensichtlich untergenutzt, wenn ein oder mehrere Zimmer während des ganzen Jahres weder als Schlaf-, Wohn-, Arbeits-, Bastelnoch als Gästezimmer oder auf andere Weise genutzt werden.
-4
-Mit dem Unternutzungsabzug wird lediglich einer räumlichen, nicht aber einer
-zeitlichen Unternutzung Rechnung getragen.
-Art. 6
-b) Berechtigte Personen
-1
-Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen gewährt werden,
-die ungewollt über eine zu grosse Liegenschaft verfügen.
+
+1)
 2)
+
 3)
 
 2
@@ -110,10 +109,21 @@ die ungewollt über eine zu grosse Liegenschaft verfügen.
 BR 720.000
 SR 642.11 Die Bestimmung von Art. 14 DBG tritt per 1. Januar 2016 in Kraft; vgl. BBl
 2012 8251
+SR 220
 
 720.015
-2
+Eine Liegenschaft wird nur dann offensichtlich untergenutzt, wenn ein oder mehrere Zimmer während des ganzen Jahres weder als Schlaf-, Wohn-, Arbeits-, Bastelnoch als Gästezimmer oder auf andere Weise genutzt werden.
+4
+Mit dem Unternutzungsabzug wird lediglich einer räumlichen, nicht aber einer
+zeitlichen Unternutzung Rechnung getragen.
+3
 
+Art. 6
+b) Berechtigte Personen
+1
+Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen gewährt werden,
+die ungewollt über eine zu grosse Liegenschaft verfügen.
+2
 Wer eine Liegenschaft mit einer Vielzahl von Zimmern erwirbt und diese allein
 oder mit seinem Partner bewohnt, kann den Unternutzungsabzug nicht beanspruchen.
 3
@@ -142,6 +152,10 @@ In der Regel soll der Unternutzungsabzug nach der folgenden Formel berechnet
 werden:
 Abzug = (Mietwert ohne Garage x Anzahl nicht genutzter Räume) / (Anzahl Zim mer + 2 oder 3 [Nebenräume]). Für Wohnungen gelangt grundsätzlich der Faktor 2,
 für Einfamilienhäuser der Faktor 3 zur Anwendung.
+
+3
+
+720.015
 Art. 9
 e) Beweislast
 1
@@ -151,17 +165,13 @@ vom Steuerpflichtigen zu beweisen ist.
 Wird der Veranlagungsbehörde die Überprüfung der Unternutzung verunmöglicht,
 kann ein Unternutzungsabzug nicht gewährt werden.
 Art. 10 *
-3. Reduktion Eigenmietwert (Art. 22 Abs. 4 StG)
+4. Reduktion Eigenmietwert (Art. 22 Abs. 4 StG) *
 1
 Bei einem steuerbaren Vermögen von weniger als 600 000 Franken darf der steuerbare Eigenmietwert höchstens 30 Prozent der Bareinkünfte betragen.
-
-3
-
-720.015
 Art. 10a *
 
-4. Mehrkosten für Verpflegung und Unterkunft (Art. 31 Abs. 1 lit. b
-StG)
+5. Mehrkosten für Verpflegung und Unterkunft (Art. 31 Abs. 1 lit. b
+StG) *
 1
 Für die Mehrkosten der auswärtigen Verpflegung können folgende Abzüge vorgenommen werden:
 a)
@@ -182,7 +192,9 @@ Als notwendige Mehrkosten für die auswärtige Unterkunft können die ortsüblic
 Auslagen für ein Zimmer abgezogen werden. Der Abzug beträgt maximal 9600
 Franken pro Jahr.
 Art. 10b *
-5. Geldspiele (Art. 30 Abs. 1 lit. m und n, Art. 36 Abs. 1 lit. n StG)
+
+6. Geldspiele (Art. 30 Abs. 1 lit. m und lit. n, Art. 36 Abs. 1 lit. n
+StG) *
 1
 Steuerfrei sind:
 a)
@@ -195,7 +207,15 @@ Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der
 Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
 c)
 die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+1)
+
+4
+
+SR 935.51
+
+720.015
 d)
+
 die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem
 nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten
 wird.
@@ -204,22 +224,14 @@ Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach
 Absatz 1 steuerfrei sind, werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an
 Spielbankenspielen nach Absatz 1 Buchstabe b werden die vom Online-Spielerkonto
 abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken abgezogen.
-
-1)
-
-4
-
-SR 935.51
-
-720.015
 Art. 10c *
 
-6. Überbrückungsleistungen für ältere Arbeitslose
-(Art. 30 Abs. 1 lit. o StG)
+7. Überbrückungsleistungen für ältere Arbeitslose
+(Art. 30 Abs. 1 lit. o StG) *
 1
 Steuerfrei sind Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose1).
 Art. 11
-7. Sitzungsgelder (Art. 31 Abs. 2 StG) *
+8. Sitzungsgelder (Art. 31 Abs. 2 StG) *
 1
 Für nebenamtliche Tätigkeiten im Interesse der Öffentlichkeit gilt ab der Steuerperiode 2008 folgende Regelung:
 a)
@@ -228,25 +240,27 @@ b)
 Für darüber hinausgehende Beträge gelten 50 Prozent, höchstens aber 1000
 Franken als pauschale Gewinnungskosten. Höhere effektive Gewinnungskosten sind insgesamt nachzuweisen.
 Art. 11a *
-8. Abschreibungen und Rückstellungen *
+9. Abschreibungen und Rückstellungen *
 1
 Die Abschreibungen gemäss Artikel 32 Absatz 1 Litera a beziehungsweise Artikel 81 Absatz 1 Litera b StG und die Rückstellungen gemäss Artikel 32 Absatz 1 Litera b beziehungsweise Artikel 81 Absatz 1 Litera c StG werden in den Anhängen
 dieses Erlasses geregelt.
+Art. 12
+
+10. Rücklagen für Forschungs- und Entwicklungskosten
+a) Grundsatz *
+1
+Rücklagen für Forschung und Entwicklung im Sinne von Artikel 32 Absatz 1 Litera c beziehungsweise Artikel 81 Absatz 1 Litera d StG2) können nur bezogen auf
+konkrete Projekte oder Produkte gebildet werden. Die Unternehmung hat zu belegen, dass die entsprechenden Ausgaben in einem Zeitraum von rund fünf Jahren anfallen werden.
 
 1)
+2)
 
 SR 837.2
+BR 720.000
 
 5
 
 720.015
-Art. 12
-
-9. Rücklagen für Forschungs- und Entwicklungskosten
-a) Grundsatz *
-1
-Rücklagen für Forschung und Entwicklung im Sinne von Artikel 32 Absatz 1 Litera c beziehungsweise Artikel 81 Absatz 1 Litera d StG1) können nur bezogen auf
-konkrete Projekte oder Produkte gebildet werden. Die Unternehmung hat zu belegen, dass die entsprechenden Ausgaben in einem Zeitraum von rund fünf Jahren anfallen werden.
 Art. 13
 b) Umfang
 1
@@ -262,8 +276,8 @@ Forschungs- und Entwicklungskosten für Produkte oder Projekte, für die eine R�
 dem Aufwand belastet werden.
 Art. 14a *
 
-10. Finanzielle Sanktionen (Art. 32 Abs. 1 lit. h, Abs. 2 und Abs. 3
-StG)
+11. Finanzielle Sanktionen (Art. 32 Abs. 1 lit. h, Abs. 2 und Abs. 3
+StG) *
 1
 Selbständig Erwerbende können die geschäfts- oder berufsmässig begründeten
 Kosten abziehen, insbesondere die gewinnabschöpfenden Sanktionen, soweit sie
@@ -285,16 +299,8 @@ a)
 die Sanktion gegen den schweizerischen Ordre public verstösst; oder
 b)
 die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
-
-1)
-
-6
-
-BR 720.000
-
-720.015
 Art. 15
-11. Ersatzbeschaffungen *
+12. Ersatzbeschaffungen *
 1
 Die zweijährige Frist für die Abschreibung auf dem Ersatzobjekt im Sinne von Artikel 33 Absatz 3 beziehungsweise Artikel 84 Absatz 3 StG1) kann auf begründetes
 Gesuch hin um ein weiteres Jahr erstreckt werden. Die Veranlagungsbehörde hat
@@ -303,9 +309,17 @@ eröffnen, gegen die Einsprache und Beschwerde erhoben werden kann.
 2
 Gesuche, denen nicht entsprochen wird, hemmen den Lauf der zweijährigen Frist
 nach Artikel 33 Absatz 3 beziehungsweise Artikel 84 Absatz 3 StG nicht.
+
+1)
+
+6
+
+BR 720.000
+
+720.015
 Art. 16
 
-12. Liegenschaftenunterhalt (Art. 35 Abs. 2 StG)
+13. Liegenschaftenunterhalt (Art. 35 Abs. 2 StG)
 a) Pauschalabzug *
 1
 Für den Abzug von Verwaltungs- und Unterhaltskosten von überbauten Privatliegenschaften beträgt der Pauschalabzug:
@@ -319,21 +333,30 @@ b) Unternutzung
 1
 Bei Unternutzung ist die Unterhaltspauschale von dem um den Unternutzungsabzug gekürzten Eigenmietwert zu berechnen.
 Art. 18 *
-13. Kinderabzug: Konkubinat (Art. 38 Abs. 1 lit. d StG) *
+14. Kinderabzug: Konkubinat (Art. 38 Abs. 1 lit. d StG) *
 1
 In Konkubinatsverhältnissen mit gemeinsamen Kindern wird vermutet, dass der
 Konkubinatspartner mit dem höheren Reineinkommen den Unterhalt der Kinder zur
 Hauptsache bestreitet.
 Art. 19
-14. Verheiratetentarif *
+15. Verheiratetentarif *
 1
 Lebt das Kind abwechslungsweise im Haushalt der Mutter beziehungsweise des
-Vaters und kann kein Elternteil Kinderalimente in Abzug bringen, wird die Entlastung im Sinne von Artikel 39 Absatz 3 StG2) in der Regel dem Elternteil mit dem höheren Reineinkommen gewährt. *
+Vaters und kann kein Elternteil Kinderalimente in Abzug bringen, wird die Entlastung im Sinne von Artikel 39 Absatz 3 StG1) in der Regel dem Elternteil mit dem höheren Reineinkommen gewährt. *
 Art. 20 *
 
 …
 
 1.3. GRUNDSTÜCKGEWINNSTEUER
+Art. 21
+Gemischte Rechtsgeschäfte (Art. 43 lit. a StG)
+1
+Bei teilentgeltlichen Rechtsgeschäften wird die Besteuerung nur aufgeschoben, soweit das Entgelt den Anlagewert des bisherigen Eigentümers nicht übersteigt.
+2
+Für den Erwerber findet im Falle des Steueraufschubes Artikel 46 Absatz 2 StG2)
+Anwendung. Andernfalls gilt das Entgelt als Erwerbspreis.
+3
+Der Besitzesdauerabzug bemisst sich nach der mittleren Eigentumsdauer unter Berücksichtigung der Anlagewerte.
 
 1)
 2)
@@ -344,16 +367,6 @@ BR 720.000
 7
 
 720.015
-Art. 21
-Gemischte Rechtsgeschäfte (Art. 43 lit. a StG)
-1
-Bei teilentgeltlichen Rechtsgeschäften wird die Besteuerung nur aufgeschoben, soweit das Entgelt den Anlagewert des bisherigen Eigentümers nicht übersteigt.
-2
-Für den Erwerber findet im Falle des Steueraufschubes Artikel 46 Absatz 2 StG1)
-Anwendung. Andernfalls gilt das Entgelt als Erwerbspreis.
-3
-Der Besitzesdauerabzug bemisst sich nach der mittleren Eigentumsdauer unter Berücksichtigung der Anlagewerte.
-
 1.4. ZEITLICHE BEMESSUNG
 Art. 22
 
@@ -385,16 +398,7 @@ Abs. 3bis StG)
 Zum geschäftsmässig begründeten Aufwand gehören insbesondere die Steuern des
 Bundes, der Kantone und der Gemeinden sowie gewinnabschöpfende Sanktionen,
 soweit sie keinen Strafzweck haben.
-
-1)
-
-8
-
-BR 720.000
-
-720.015
 2
-
 Nicht zum geschäftsmässig begründeten Aufwand gehören insbesondere:
 a)
 Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
@@ -411,6 +415,10 @@ a)
 die Sanktion gegen den schweizerischen Ordre public verstösst; oder
 b)
 die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
+
+8
+
+720.015
 Art. 24
 2. Gesellschaften mit Passiveinkünften *
 1
@@ -421,6 +429,18 @@ Die Quote der Auslanderträge wird nach dem Umfang und der Bedeutung der Verwalt
 Art. 24a *
 
 …
+
+Art. 24b *
+
+3. Geschäftsabschluss in ausländischer Währung (Art. 97 Abs. 1bis
+und Abs. 2bis StG)
+1
+Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist der steuerbare
+Reingewinn in Franken umzurechnen. Massgebend ist der durchschnittliche Devisenkurs (Verkauf) der Steuerperiode.
+2
+Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist das steuerbare
+Eigenkapital in Franken umzurechnen. Massgebend ist der Devisenkurs (Verkauf)
+am Ende der Steuerperiode.
 
 3. Quellensteuern *
 3.1. ALLGEMEINE BESTIMMUNGEN *
@@ -511,14 +531,14 @@ SR 0.642.045.43
 SR 0.672.913.62
 
 720.015
-2
-
 Die Kantonale Steuerverwaltung berechnet die Monatstarife gemäss Absatz 1 Litera a - c, f, g - j sowie l mit und ohne Berücksichtigung der Kirchensteuer entsprechend den bei ordentlicher Veranlagung geltenden Abzügen und Tarifen. *
 3
 Für die Satzbestimmung werden die ordentlichen Einkünfte auf ein Jahr umgerechnet. Für die Ermittlung des Steuersatzes bei Tarifcode C wird vom gleich hohen Erwerbseinkommen des Quellensteuerpflichtigen und seines Ehegatten ausgegangen,
 wobei die Kantonale Steuerverwaltung das Ehegatteneinkommen plafoniert. *
 4
 …*
+2
+
 Art. 26
 2. Berechnung der Quellensteuer *
 1
@@ -589,6 +609,8 @@ scheiden lassen oder sich tatsächlich oder rechtlich trennen. *
 5
 Bei unterjähriger Steuerpflicht richtet sich die Berechnung des Mindestbetrags
 nach Artikel 66 Absatz 3 StG. *
+Art. 28a *
+
 2. Nachträgliche ordentliche Veranlagung auf Antrag (Art. 105abis
 StG)
 1
@@ -596,8 +618,6 @@ Ein gestellter Antrag im Sinne von Artikel 105abis StG kann nicht mehr zurückge
 2
 Geschiedene sowie tatsächlich oder rechtlich getrennte Eheleute, die nach Artikel 105abis StG auf Antrag nachträglich ordentlich veranlagt wurden, werden bis zum
 Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
-Art. 28a *
-
 Art. 28b *
 3. Regelung von Härtefällen
 1
@@ -611,9 +631,9 @@ angewendet wird, kann die Steuerbehörde zur Milderung von Härtefällen bei der
 SR 823.11
 
 720.015
+Wurden Unterhaltsbeiträge bei der Anwendung eines dieser Tarifcodes berücksichtigt, so wird die nachträgliche ordentliche Veranlagung nur auf Antrag der quellensteuerpflichtigen Person durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt, so wird diese bis zum Ende der Quellensteuerpflicht durchgeführt.
 2
 
-Wurden Unterhaltsbeiträge bei der Anwendung eines dieser Tarifcodes berücksichtigt, so wird die nachträgliche ordentliche Veranlagung nur auf Antrag der quellensteuerpflichtigen Person durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt, so wird diese bis zum Ende der Quellensteuerpflicht durchgeführt.
 Art. 29
 
 4. Wechsel von der Quellenbesteuerung zur ordentlichen Besteuerung *
@@ -842,8 +862,6 @@ des Kalenderjahres, in dem der Steuerabzug hätte erfolgen müssen. *
 17
 
 720.015
-3
-
 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen. Hat er hierüber bereits mit der zuständigen Bezugsbehörde abgerechnet, so kann diese den Differenzbetrag direkt dem Steuerpflichtigen zurückerstatten.
 4
 Im Übrigen richtet sich die Rückerstattungspflicht nach Artikel 157 StG.
@@ -852,6 +870,8 @@ Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung
 der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte
 steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde
 und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist. *
+3
+
 Art. 44
 g) Rechtsmittel *
 1
@@ -988,16 +1008,15 @@ SR 831.30
 BR 546.250
 
 720.015
-3
-
 Mit dem Antrag gemäss Absatz 1 verzichtet der Steuerpflichtige auf die Geltendmachung seines Verrechnungssteueranspruchs.
+3
 
 4.4. BEHÖRDEN
 Art. 52
 Kantonale Steuerverwaltung (Art. 104 Abs. 4 DBG) *
 1
 Der Kantonalen Steuerverwaltung obliegt:
-a) * die Erhebung der Quellensteuern nach DBG1);
+a) * die Erhebung der Quellensteuern nach DBG3);
 b) * …
 c)
 die Verfolgung von Steuerhinterziehungen und von Verletzungen von Verfahrenspflichten gemäss Artikel 182 Absatz 4 DBG.
@@ -1032,16 +1051,16 @@ Art. 55
 Die Gemeinde kann beantragen, 50, 60, 70 oder 80 Prozent der Fälle zu veranla gen. Der Antrag auf Mitarbeit oder Wechsel des Umfangs der Mitarbeit muss der
 Kantonalen Steuerverwaltung bis Ende April des laufenden Jahres für das nächste
 Jahr schriftlich eingereicht werden. *
-1)
+3)
 
 SR 642.11
 
 21
 
 720.015
+Die Steuerverwaltung kann in fachlich begründeten Fällen eine höhere Quote bewilligen, wenn die Arbeitsabläufe dadurch nicht erschwert werden.
 2
 
-Die Steuerverwaltung kann in fachlich begründeten Fällen eine höhere Quote bewilligen, wenn die Arbeitsabläufe dadurch nicht erschwert werden.
 Art. 56
 4. Mitarbeit bei der Veranlagung (Art. 170 Abs. 1 StG)
 1
@@ -1093,15 +1112,14 @@ e)
 2
 Die prozentuale Quote ist zu berechnen vom Total der Steuerpflichtigen abzüglich
 der Selbständigerwerbenden.
-
 22
 
 720.015
-3
-
 Übersteigen die nach Absatz 1 auszurichtenden Entschädigungen den nach Artikel 171 Absatz 1 StG1) zur Verfügung stehenden Betrag, sind die Ansätze nach Absatz 1 prozentual zu kürzen.
 4
 Die Kantonale Steuerverwaltung kann eine Kürzung der Entschädigung vornehmen, wenn die veranlagende Person nicht über die geforderte Aus- und Weiterbildung im Steuerrecht verfügt oder die Arbeitsqualität nicht den verlangten Anforderungen entspricht. *
+3
+
 Art. 59a *
 6. Führung Registerdaten und Meldung (Art. 171 Abs. 2 lit. b StG)
 1
@@ -1157,7 +1175,7 @@ der Gewinn- und Kapitalsteuer für die Gemeinden sowie der Kultussteuer eine Geb
 
 5. Verrechnungssteuer, Anrechnung ausländischer
 Quellensteuern, Rückerstattung und Verrechnung des
-zusätzlichen Steuerrückbehalts USA1) *
+zusätzlichen Steuerrückbehalts USA2) *
 Art. 62
 
 1. Rückerstattung
@@ -1176,7 +1194,7 @@ Art. 64
 1
 Die Rückerstattung der anrechenbaren ausländischen Quellensteuern sowie des zusätzlichen Steuerrückbehalts USA erfolgt nach den Regeln für die Verrechnungssteuer (Art. 72 StG). *
 
-1)
+2)
 
 24
 
@@ -1225,19 +1243,17 @@ c) Liegenschaftensteuer (Art. 19 Abs. 1 GKStG)
 Die Veranlagung der Liegenschaftensteuer der Steuerperiode 2008 und früherer
 Steuerperioden erfolgt für die juristischen Personen durch die Gemeinde, für die natürlichen Personen durch die nach Steuergesetz für die direkten Steuern zuständige
 Behörde.
-Art. 69c *
 
 1)
-
-d) Tarifkorrektur (Art. 191a StG)
 
 SR 672.201
 
 25
 
 720.015
+Art. 69c *
+d) Tarifkorrektur (Art. 191a StG)
 1
-
 Steuerpflichtige nach Artikel 98 Absatz 1 Litera a sowie unter Artikel 98 Absatz 1 Litera b StG fallende Quasi-Ansässige können, soweit kein fester Steuersatz
 zur Anwendung gelangt, für das Steuerjahr 2020 bis zum 31. März 2021 bei der
 Kantonalen Steuerverwaltung schriftlich ein Begehren um Tarifkorrektur stellen.
@@ -2224,6 +2240,21 @@ Beschluss
 21.12.2021
 21.12.2021
 21.12.2021
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
+29.11.2022
 
 30
 
@@ -2244,6 +2275,21 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Art. 69c
@@ -2262,6 +2308,21 @@ Art. 46a
 Art. 47
 Art. 47 Abs. 1
 Art. 47a
+Art. 4a
+Art. 5
+Art. 10
+Art. 10a
+Art. 10b
+Art. 10c
+Art. 11
+Art. 11a
+Art. 12
+Art. 14a
+Art. 15
+Art. 16
+Art. 18
+Art. 19
+Art. 24b
 
 Änderung
 eingefügt
@@ -2279,6 +2340,21 @@ Titel geändert
 Titel geändert
 Titel geändert
 geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
 eingefügt
 
 AGS Fundstelle
@@ -2298,6 +2374,21 @@ AGS Fundstelle
 2021-053
 2021-053
 2021-053
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
+2022-040
 
 720.015
 
@@ -2312,30 +2403,44 @@ Art. 2
 Art. 2a
 Art. 2a
 Art. 4
+Art. 4a
+Art. 5
+Art. 10
 Art. 10
 Art. 10a
+Art. 10a
 Art. 10b
+Art. 10b
+Art. 10c
 Art. 10c
 Art. 11
 Art. 11
 Art. 11
+Art. 11
 Art. 11a
 Art. 11a
 Art. 11a
+Art. 11a
+Art. 12
 Art. 12
 Art. 12
 Art. 12
 Art. 14a
+Art. 14a
+Art. 15
 Art. 15
 Art. 15
 Art. 15
 Art. 16
 Art. 16
 Art. 16
+Art. 16
 Art. 18
 Art. 18
 Art. 18
 Art. 18
+Art. 18
+Art. 19
 Art. 19
 Art. 19
 Art. 19
@@ -2349,6 +2454,257 @@ Art. 24
 Art. 24
 Art. 24
 Art. 24a
+Art. 24b
+
+Beschluss
+27.11.2007
+17.03.2020
+11.12.2018
+09.02.2021
+11.12.2018
+09.02.2021
+23.09.2014
+09.02.2021
+01.03.2011
+29.11.2022
+29.11.2022
+15.10.2013
+29.11.2022
+15.02.2016
+29.11.2022
+11.12.2018
+29.11.2022
+21.12.2021
+29.11.2022
+15.02.2016
+11.12.2018
+21.12.2021
+29.11.2022
+15.02.2016
+11.12.2018
+21.12.2021
+29.11.2022
+15.02.2016
+11.12.2018
+21.12.2021
+29.11.2022
+21.12.2021
+29.11.2022
+15.02.2016
+11.12.2018
+21.12.2021
+29.11.2022
+15.02.2016
+11.12.2018
+21.12.2021
+29.11.2022
+18.12.2012
+15.02.2016
+11.12.2018
+21.12.2021
+29.11.2022
+15.02.2016
+11.12.2018
+21.12.2021
+29.11.2022
+15.02.2016
+15.10.2013
+11.12.2018
+09.02.2021
+21.12.2021
+22.12.2009
+11.12.2018
+09.02.2021
+21.12.2021
+01.03.2011
+29.11.2022
+
+Inkrafttreten
+01.01.2008
+01.01.2020
+01.01.2019
+01.01.2021
+01.01.2019
+01.01.2021
+01.01.2016
+01.01.2021
+01.01.2011
+01.01.2023
+01.01.2023
+01.01.2014
+01.01.2023
+01.01.2016
+01.01.2023
+01.01.2019
+01.01.2023
+01.07.2021
+01.01.2023
+01.01.2016
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2016
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2016
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2016
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2016
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2013
+01.01.2016
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2016
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2016
+01.01.2014
+01.01.2019
+01.01.2021
+01.01.2022
+01.01.2010
+01.01.2019
+01.01.2021
+01.01.2022
+01.01.2011
+01.01.2023
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
+aufgehoben
+eingefügt
+Titel geändert
+totalrevidiert
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+totalrevidiert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+aufgehoben
+eingefügt
+
+AGS Fundstelle
+2020-010
+2018-019
+2021-008
+2018-019
+2021-008
+2014-019
+2021-008
+2022-040
+2022-040
+2022-040
+2016-002
+2022-040
+2018-019
+2022-040
+2021-053
+2022-040
+2016-002
+2018-019
+2021-053
+2022-040
+2016-002
+2018-019
+2021-053
+2022-040
+2016-002
+2018-019
+2021-053
+2022-040
+2021-053
+2022-040
+2016-002
+2018-019
+2021-053
+2022-040
+2016-002
+2018-019
+2021-053
+2022-040
+2016-002
+2018-019
+2021-053
+2022-040
+2016-002
+2018-019
+2021-053
+2022-040
+2016-002
+2018-019
+2021-008
+2021-053
+2018-019
+2021-008
+2021-053
+2022-040
+
+31
+
+720.015
+Element
 Titel 3.
 Titel 3.1.
 Titel 3.1.
@@ -2364,253 +2720,6 @@ Art. 25 Abs. 1, m)
 Art. 25 Abs. 1bis
 Art. 25 Abs. 2
 Art. 25 Abs. 2
-
-Beschluss
-27.11.2007
-17.03.2020
-11.12.2018
-09.02.2021
-11.12.2018
-09.02.2021
-23.09.2014
-09.02.2021
-01.03.2011
-15.10.2013
-15.02.2016
-11.12.2018
-21.12.2021
-15.02.2016
-11.12.2018
-21.12.2021
-15.02.2016
-11.12.2018
-21.12.2021
-15.02.2016
-11.12.2018
-21.12.2021
-21.12.2021
-15.02.2016
-11.12.2018
-21.12.2021
-15.02.2016
-11.12.2018
-21.12.2021
-18.12.2012
-15.02.2016
-11.12.2018
-21.12.2021
-15.02.2016
-11.12.2018
-21.12.2021
-15.02.2016
-15.10.2013
-11.12.2018
-09.02.2021
-21.12.2021
-22.12.2009
-11.12.2018
-09.02.2021
-21.12.2021
-01.03.2011
-09.02.2021
-15.10.2013
-09.02.2021
-15.10.2013
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-15.10.2013
-09.02.2021
-
-Inkrafttreten
-01.01.2008
-01.01.2020
-01.01.2019
-01.01.2021
-01.01.2019
-01.01.2021
-01.01.2016
-01.01.2021
-01.01.2011
-01.01.2014
-01.01.2016
-01.01.2019
-01.07.2021
-01.01.2016
-01.01.2019
-01.01.2022
-01.01.2016
-01.01.2019
-01.01.2022
-01.01.2016
-01.01.2019
-01.01.2022
-01.01.2022
-01.01.2016
-01.01.2019
-01.01.2022
-01.01.2016
-01.01.2019
-01.01.2022
-01.01.2013
-01.01.2016
-01.01.2019
-01.01.2022
-01.01.2016
-01.01.2019
-01.01.2022
-01.01.2016
-01.01.2014
-01.01.2019
-01.01.2021
-01.01.2022
-01.01.2010
-01.01.2019
-01.01.2021
-01.01.2022
-01.01.2011
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2014
-01.01.2021
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-Titel geändert
-eingefügt
-Titel geändert
-aufgehoben
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-Titel geändert
-Titel geändert
-eingefügt
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-eingefügt
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-totalrevidiert
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-
-AGS Fundstelle
-2020-010
-2018-019
-2021-008
-2018-019
-2021-008
-2014-019
-2021-008
-2016-002
-2018-019
-2021-053
-2016-002
-2018-019
-2021-053
-2016-002
-2018-019
-2021-053
-2016-002
-2018-019
-2021-053
-2021-053
-2016-002
-2018-019
-2021-053
-2016-002
-2018-019
-2021-053
-2016-002
-2018-019
-2021-053
-2016-002
-2018-019
-2021-053
-2016-002
-2018-019
-2021-008
-2021-053
-2018-019
-2021-008
-2021-053
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-
-31
-
-720.015
-Element
 Art. 25 Abs. 3
 Art. 25 Abs. 3
 Art. 25 Abs. 4
@@ -2662,25 +2771,25 @@ Art. 34
 Art. 34 Abs. 1
 Art. 34 Abs. 1, a)
 Art. 34 Abs. 1, b)
-Art. 34 Abs. 2
-Art. 34a
-Art. 35
-Art. 35 Abs. 1
-Art. 35 Abs. 2
-Art. 36
-Art. 36 Abs. 1
-Art. 36 Abs. 2
-Art. 36 Abs. 2, a)
-Art. 36 Abs. 2, b)
-Art. 37
-Art. 37 Abs. 1, a)
-Titel 3.4.
-Art. 38 Abs. 1
-Art. 40
 
 32
 
 Beschluss
+09.02.2021
+15.10.2013
+09.02.2021
+15.10.2013
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+15.10.2013
+09.02.2021
 15.10.2013
 09.02.2021
 15.10.2013
@@ -2732,23 +2841,23 @@ Beschluss
 09.02.2021
 09.02.2021
 09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-15.10.2013
-09.02.2021
-15.10.2013
 
 Inkrafttreten
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2014
+01.01.2021
 01.01.2014
 01.01.2021
 01.01.2014
@@ -2800,25 +2909,25 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2014
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 Titel geändert
@@ -2868,21 +2977,6 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-totalrevidiert
 
 AGS Fundstelle
 2021-008
@@ -2895,6 +2989,18 @@ AGS Fundstelle
 2021-008
 2021-008
 2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 2016-002
 2016-002
 2021-008
@@ -2925,23 +3031,24 @@ AGS Fundstelle
 2021-008
 2021-008
 2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
--
 
 720.015
 Element
+Art. 34 Abs. 2
+Art. 34a
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 36
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 2, a)
+Art. 36 Abs. 2, b)
+Art. 37
+Art. 37 Abs. 1, a)
+Titel 3.4.
+Art. 38 Abs. 1
+Art. 40
 Art. 41 Abs. 1, b)
 Art. 41 Abs. 1, c)
 Art. 41 Abs. 3
@@ -2993,23 +3100,23 @@ Art. 51 Abs. 1
 Art. 51 Abs. 2
 Art. 52
 Art. 52 Abs. 1, a)
-Art. 52 Abs. 1, b)
-Art. 52 Abs. 2
-Art. 53 Abs. 1, c)
-Art. 53 Abs. 1, d)
-Art. 54 Abs. 1
-Art. 54 Abs. 2
-Art. 55 Abs. 1
-Art. 56 Abs. 1, a)
-Art. 56 Abs. 1, b)
-Art. 57 Abs. 1
-Art. 57 Abs. 2
-Art. 58 Abs. 1
-Art. 59 Abs. 4
-Art. 59a
-Art. 60 Abs. 3
 
 Beschluss
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+15.10.2013
+09.02.2021
+15.10.2013
 15.10.2013
 15.10.2013
 15.10.2013
@@ -3061,23 +3168,23 @@ Beschluss
 26.09.2017
 15.10.2013
 15.10.2013
-22.12.2009
-15.10.2013
-15.02.2016
-15.02.2016
-15.10.2013
-15.02.2016
-15.10.2013
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-15.10.2013
-15.10.2013
-15.02.2016
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -3129,23 +3236,23 @@ Inkrafttreten
 01.01.2018
 01.01.2014
 01.01.2014
-01.01.2010
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2016
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2014
-01.01.2016
 
 Änderung
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+totalrevidiert
 geändert
 aufgehoben
 geändert
@@ -3197,23 +3304,21 @@ geändert
 geändert
 Titel geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 AGS Fundstelle
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 2021-008
 2021-008
 2021-008
@@ -3240,20 +3345,27 @@ AGS Fundstelle
 2016-002
 2016-002
 2017-035
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
+-
 
 33
 
 720.015
 Element
+Art. 52 Abs. 1, b)
+Art. 52 Abs. 2
+Art. 53 Abs. 1, c)
+Art. 53 Abs. 1, d)
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 55 Abs. 1
+Art. 56 Abs. 1, a)
+Art. 56 Abs. 1, b)
+Art. 57 Abs. 1
+Art. 57 Abs. 2
+Art. 58 Abs. 1
+Art. 59 Abs. 4
+Art. 59a
+Art. 60 Abs. 3
 Art. 61a
 Art. 61b
 Titel 5.
@@ -3274,6 +3386,21 @@ Anhang 2
 34
 
 Beschluss
+22.12.2009
+15.10.2013
+15.02.2016
+15.02.2016
+15.10.2013
+15.02.2016
+15.10.2013
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.10.2013
+15.10.2013
+15.02.2016
 15.10.2013
 15.02.2016
 17.03.2020
@@ -3292,6 +3419,21 @@ Beschluss
 15.02.2016
 
 Inkrafttreten
+01.01.2010
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2016
 01.01.2014
 01.01.2016
 01.01.2020
@@ -3310,6 +3452,21 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -3328,6 +3485,15 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
 2016-002
 2020-010
 2020-010
