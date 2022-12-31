@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Militärstrafgesetz vom 13. Juni 1927 (MStG)"
 short: "MStG"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20210701/de/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20210701-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230101/de/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Militärstrafgesetz
 
 (MStG)
 
-vom 13. Juni 1927 (Stand am 1. Juli 2021)
+vom 13. Juni 1927 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -419,9 +419,9 @@ Absatz 1 gilt nicht, wenn das Gericht feststellt, dass:
 
 <sup>2</sup> Wurde die Geldstrafe durch eine Verwaltungsbehörde verhängt, so entscheidet das Gericht über die Ersatzfreiheitsstrafe.
 
-<sup>3–5</sup> ...[^36]
+<sup>3–5</sup> …[^36]
 
-##### 2. ...
+##### 2. …
 
 ###### Art. 31–33[^37]
 
@@ -751,7 +751,7 @@ Das Gericht kann in besonders leichten Fällen ausnahmsweise von der Anordnung e
 
 <sup>6</sup> Das Gericht kann für die Dauer der Verbote Bewährungshilfe anordnen.[^82]
 
-<sup>7</sup> ...[^83]
+<sup>7</sup> …[^83]
 
 ##### Inhalt und Umfang
 
@@ -824,7 +824,7 @@ Der Täter kann bei der zuständigen Behörde um eine inhaltliche oder zeitliche
 
 - a. bei einem Verbot nach Artikel 50 Absatz 1 oder nach Artikel 50*b*: nach zwei Jahren des Vollzugs;
 - b. bei einem befristeten Verbot nach Artikel 50 Absatz 2: nach der Hälfte der Verbotsdauer, jedoch frühestens nach drei Jahren des Vollzugs;
-- c.[^90] ...
+- c.[^90] …
 - d.[^91] bei einem lebenslänglichen Verbot nach Artikel 50 Absatz 2<sup>bis</sup>: nach zehn Jahren des Vollzugs.
 
 <sup>6</sup> Ist nicht mehr zu befürchten, dass der Täter eine Tätigkeit zur Begehung weiterer Verbrechen oder Vergehen missbraucht oder bei einem Kontakt zu bestimmten Personen oder Personen einer bestimmten Gruppe weitere Verbrechen oder Vergehen begeht, und hat er den von ihm verursachten Schaden soweit zumutbar ersetzt, so hebt die zuständige Behörde das Verbot in den Fällen nach Absatz 4 oder 5 auf.
@@ -1260,11 +1260,11 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 ###### Art. 77[^124]
 
-<sup>1.</sup> Wer ein Geheimnis offenbart, das ihm in dienstlicher oder amtlicher Eigenschaft anvertraut wird, oder das er in seiner dienstlichen oder amtlichen Stellung wahrnimmt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+<sup>1.</sup> Wer ein Geheimnis offenbart, das ihm in dienstlicher oder amtlicher Eigenschaft anvertraut wird oder das er in seiner dienstlichen oder amtlichen Stellung oder als Hilfsperson eines solchen Geheimnisträgers wahrnimmt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>2.</sup> Die Verletzung des Dienst- oder Amtsgeheimnisses ist auch nach Beendigung des dienstlichen oder amtlichen Verhältnisses strafbar.
+<sup>2.</sup> Die Verletzung des Dienst- oder Amtsgeheimnisses ist auch nach Beendigung des dienstlichen oder amtlichen Verhältnisses oder der Hilfstätigkeit strafbar.
 
 #### Fälschung dienstlicher <br>Aktenstücke
 
@@ -1313,66 +1313,69 @@ Hat der Täter in diesem selbstverschuldeten Zustand eine mit Freiheitsstrafe al
 Mit Freiheitsstrafe bis zu 18 Monaten oder Geldstrafe wird bestraft, wer in der Absicht, den Militärdienst zu verweigern:
 
 - a. nicht am Orientierungstag oder an der Rekrutierung teilnimmt;
+- a<sup>bis</sup>.[^131] den Termin für die persönliche Befragung bei Personensicherheitsprüfungen oder für die medizinische Untersuchung zur Neubeurteilung der Tauglichkeit nicht wahrnimmt;
 - b. eine Militärdienstleistung, zu der er aufgeboten ist, nicht antritt;
 - c. seine Truppe oder Dienststelle ohne Erlaubnis verlässt;
 - d. nach einer rechtmässigen Abwesenheit nicht zurückkehrt; oder
-- e. nach Antritt der Militärdienstleistung einem an ihn gerichteten Befehl in Dienstsachen nicht gehorcht.[^131]
+- e. nach Antritt der Militärdienstleistung einem an ihn gerichteten Befehl in Dienstsachen nicht gehorcht.[^132]
 
-<sup>1bis</sup> Für eine strafbare Handlung nach Absatz 1 ist eine Geldstrafe oder der Vollzug in Form gemeinnütziger Arbeit bei gleichzeitigem Ausschluss aus der Armee nach Artikel 49 ausgeschlossen.[^132]
+<sup>1bis</sup> Für eine strafbare Handlung nach Absatz 1 ist eine Geldstrafe oder der Vollzug in Form gemeinnütziger Arbeit bei gleichzeitigem Ausschluss aus der Armee nach Artikel 49 ausgeschlossen.[^133]
 
 <sup>2</sup> Im Aktivdienst ist die Strafe Freiheitsstrafe oder Geldstrafe.
 
-<sup>3</sup> Wer als Angehöriger einer religiösen Gemeinschaft aus religiösen Gründen den Militärdienst verweigert und kein Gesuch um Zulassung zum Zivildienst stellt, wird schuldig erklärt und zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet, deren Dauer sich in der Regel nach Artikel 8 des Zivildienstgesetzes vom 6. Oktober 1995[^133] richtet. Die Arbeitsleistung wird im Rahmen und nach den Vorschriften des Zivildienstes vollzogen. Der Richter kann den Täter aus der Armee ausschliessen.
+<sup>3</sup> Wer als Angehöriger einer religiösen Gemeinschaft aus religiösen Gründen den Militärdienst verweigert und kein Gesuch um Zulassung zum Zivildienst stellt, wird schuldig erklärt und zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet, deren Dauer sich in der Regel nach Artikel 8 des Zivildienstgesetzes vom 6. Oktober 1995[^134] richtet. Die Arbeitsleistung wird im Rahmen und nach den Vorschriften des Zivildienstes vollzogen. Der Richter kann den Täter aus der Armee ausschliessen.
 
 <sup>4</sup> Wer glaubhaft darlegt, dass er den Ausbildungsdienst für einen höheren Grad mit seinem Gewissen nicht vereinbaren kann, aber bereit ist, im bisherigen Grad Militärdienst zu leisten, wird zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet. Sie dauert in der Regel 1,1‑mal so lange wie der verweigerte Ausbildungsdienst zur Erreichung des höheren Grades und wird im Rahmen und nach den Vorschriften des Zivildienstes vollzogen.
 
 <sup>5</sup> Der Bundesrat erlässt die für den Vollzug der Arbeitsleistung nach den Absätzen 3 und 4 erforderlichen ergänzenden Bestimmungen.
 
-<sup>6</sup> Artikel 84 bleibt vorbehalten.[^134]
+<sup>6</sup> Artikel 84 bleibt vorbehalten.[^135]
 
 #### Militärdienstversäumnis <br>und unerlaubte <br>Entfernung
 
-###### Art. 82[^135]
+###### Art. 82[^136]
 
 <sup>1</sup>
 
-Mit Geldstrafe wird bestraft, wer ohne Absicht, den Militärdienst zu verweigern:[^136]
+Mit Geldstrafe wird bestraft, wer ohne Absicht, den Militärdienst zu verweigern:[^137]
 
 - a. nicht am Orientierungstag oder an der Rekrutierung teilnimmt;
+- a<sup>bis</sup>.[^138] den Termin für die persönliche Befragung bei Personensicherheitsprüfungen oder für die medizinische Untersuchung zur Neubeurteilung der Tauglichkeit nicht wahrnimmt;
 - b. eine Militärdienstleistung, zu der er aufgeboten ist, nicht antritt;
 - c. seine Truppe oder Dienststelle ohne Erlaubnis verlässt;
-- d. nach einer rechtmässigen Abwesenheit nicht zurückkehrt.[^137]
+- d. nach einer rechtmässigen Abwesenheit nicht zurückkehrt.[^139]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 <sup>3</sup> Im Aktivdienst ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-<sup>4</sup> Stellt sich der Täter nachträglich aus eigenem Antrieb zum Dienst, so kann der Richter die Strafe mildern (Art. 42*a*).[^138]
+<sup>4</sup> Stellt sich der Täter nachträglich aus eigenem Antrieb zum Dienst, so kann der Richter die Strafe mildern (Art. 42*a*).[^140]
 
-<sup>5</sup> Artikel 84 bleibt vorbehalten.[^139]
+<sup>5</sup> Artikel 84 bleibt vorbehalten.[^141]
 
 #### Fahrlässiges<br>Militärdienstversäumnis
 
-###### Art. 83[^140]
+###### Art. 83[^142]
 
 <sup>1</sup>
 
-Mit Busse[^141] wird bestraft, wer fahrlässig:
+Mit Busse[^143] wird bestraft, wer fahrlässig:
 
 - a. nicht am Orientierungstag oder an der Rekrutierung teilnimmt;
+- a<sup>bis</sup>.[^144] den Termin für die persönliche Befragung bei Personensicherheitsprüfungen oder für die medizinische Untersuchung zur Neubeurteilung der Tauglichkeit nicht wahrnimmt;
 - b. eine Militärdienstleistung, zu der er aufgeboten ist, nicht antritt;
 - c. seine Truppe oder Dienststelle ohne Erlaubnis verlässt;
-- d. nach einer rechtmässigen Abwesenheit nicht zurückkehrt.[^142]
+- d. nach einer rechtmässigen Abwesenheit nicht zurückkehrt.[^145]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 <sup>3</sup> Im Aktivdienst kann der Richter eine Geldstrafe bis zu 90 Tagessätzen verhängen.
 
-<sup>4</sup> Artikel 84 bleibt vorbehalten.[^143]
+<sup>4</sup> Artikel 84 bleibt vorbehalten.[^146]
 
 #### Verletzung der Pflicht zur Dienstleistung bei Zulassung zum Zivildienst, Zuweisung zum waffenlosen Dienst und Dienstuntauglichkeit
 
-###### Art. 84[^144]
+###### Art. 84[^147]
 
 <sup>1</sup>
 
@@ -1400,7 +1403,7 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 #### 1. Verrat.
 
-##### Spionage und <br>landesverräterische Verletzung militärischer <br>Geheimnisse<sup>[^145]</sup>
+##### Spionage und <br>landesverräterische Verletzung militärischer <br>Geheimnisse<sup>[^148]</sup>
 
 ###### Art. 86
 
@@ -1408,15 +1411,15 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 wer vorsätzlich Tatsachen, Vorkehren, Verfahren oder Gegenstände, die mit Rücksicht auf die Landesverteidigung geheim zu halten sind, weil deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der Armee gefährden würde, einem fremden Staate oder dessen Agenten bekannt oder zugänglich macht,
 
-wird mit Freiheitsstrafe bestraft.[^146]
+wird mit Freiheitsstrafe bestraft.[^149]
 
-<sup>2.</sup> Werden diese Handlungen in einer Zeit verübt, da Truppen zum aktiven Dienst aufgeboten sind, so ist die Strafe Freiheitsstrafe nicht unter drei Jahren. Stört oder gefährdet der Täter durch diese Handlungen die Unternehmungen der schweizerischen Armee, so kann auf lebenslängliche Freiheitsstrafe erkannt werden.[^147]
+<sup>2.</sup> Werden diese Handlungen in einer Zeit verübt, da Truppen zum aktiven Dienst aufgeboten sind, so ist die Strafe Freiheitsstrafe nicht unter drei Jahren. Stört oder gefährdet der Täter durch diese Handlungen die Unternehmungen der schweizerischen Armee, so kann auf lebenslängliche Freiheitsstrafe erkannt werden.[^150]
 
 <sup>3.</sup> Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
 ##### Sabotage
 
-###### Art. 86a[^148]
+###### Art. 86a[^151]
 
 Wer der Armee dienende Anlagen oder Sachen vernichtet, beschädigt oder in ihrer Verwendung gefährdet,
 
@@ -1428,7 +1431,7 @@ wer Bekleidungs- oder Ausrüstungsgegenstände oder Abzeichen der schweizerische
 
 und dadurch wissentlich die Landesverteidigung beeinträchtigt oder gefährdet,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, in schweren Fällen mit Freiheitsstrafe nicht unter einem Jahr[^149] bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, in schweren Fällen mit Freiheitsstrafe nicht unter einem Jahr[^152] bestraft.
 
 ##### Militärischer <br>Landesverrat
 
@@ -1436,15 +1439,15 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, in schweren Fällen
 
 <sup>1.</sup> Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee unmittelbar stört oder gefährdet, wer insbesondere der Armee dienende Verkehrs- oder Nachrichtenmittel, Anlagen oder Sachen beschädigt oder vernichtet, oder den Betrieb von Anstalten, die der Armee dienen, hindert oder stört, wird mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 
-<sup>2.</sup> Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee mittelbar stört oder gefährdet, wer insbesondere die öffentliche Ordnung stört oder Betriebe, die für die Allgemeinheit oder die Armeeverwaltung wichtig sind, hindert oder stört, wird mit Freiheitsstrafe nicht unter sechs Monaten bestraft.[^150]
+<sup>2.</sup> Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee mittelbar stört oder gefährdet, wer insbesondere die öffentliche Ordnung stört oder Betriebe, die für die Allgemeinheit oder die Armeeverwaltung wichtig sind, hindert oder stört, wird mit Freiheitsstrafe nicht unter sechs Monaten bestraft.[^153]
 
-<sup>3.</sup> In schweren Fällen kann auf lebenslängliche Freiheitsstrafe erkannt werden.[^151]
+<sup>3.</sup> In schweren Fällen kann auf lebenslängliche Freiheitsstrafe erkannt werden.[^154]
 
 <sup>4.</sup> Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
 ##### Franktireur
 
-###### Art. 88[^152]
+###### Art. 88[^155]
 
 Wer in Kriegszeiten Feindseligkeiten gegen die schweizerische Armee unternimmt, ohne zu der von der Schweiz anerkannten bewaffneten Macht des Gegners zu gehören, wird mit lebenslänglicher Freiheitsstrafe oder mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 
@@ -1452,13 +1455,13 @@ Wer in Kriegszeiten Feindseligkeiten gegen die schweizerische Armee unternimmt, 
 
 ###### Art. 89
 
-<sup>1</sup> Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee durch Verbreitung unwahrer Nachrichten stört oder gefährdet, wird mit Freiheitsstrafe oder Geldstrafe nicht unter 60 Tagessätzen[^153] bestraft.
+<sup>1</sup> Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee durch Verbreitung unwahrer Nachrichten stört oder gefährdet, wird mit Freiheitsstrafe oder Geldstrafe nicht unter 60 Tagessätzen[^156] bestraft.
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
 ##### Waffenhilfe
 
-###### Art. 90[^154]
+###### Art. 90[^157]
 
 <sup>1</sup> Der Schweizer, der, ohne dazu gezwungen zu sein, in einem Krieg die Waffen gegen die Eidgenossenschaft trägt oder in eine feindliche Armee eintritt, wird mit Freiheitsstrafe bestraft.
 
@@ -1474,9 +1477,9 @@ wer durch Dienstleistungen oder Lieferungen den Feind begünstigt,
 
 wer bei einer Anleihe eines mit der Schweiz im Kriege befindlichen Staates mitwirkt oder auf sie zeichnet,
 
-wird mit Freiheitsstrafe nicht unter sechs Monaten bestraft.[^155]
+wird mit Freiheitsstrafe nicht unter sechs Monaten bestraft.[^158]
 
-<sup>2.</sup> In schweren Fällen kann auf lebenslängliche Freiheitsstrafe erkannt werden.[^156]
+<sup>2.</sup> In schweren Fällen kann auf lebenslängliche Freiheitsstrafe erkannt werden.[^159]
 
 #### 2. Neutralitätsverletzungen.
 
@@ -1498,7 +1501,7 @@ wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 
 wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^157]
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^160]
 
 <sup>2.</sup> In schweren Fällen kann auf Freiheitsstrafe erkannt werden.
 
@@ -1508,13 +1511,13 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^157]
 
 ##### Fremder Militärdienst
 
-###### Art. 94[^158]
+###### Art. 94[^161]
 
 <sup>1</sup> Der Schweizer, der ohne Erlaubnis des Bundesrates in fremden Militärdienst eintritt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 <sup>2</sup> Der Schweizer, der noch eine andere Staatszugehörigkeit besitzt, im andern Staate niedergelassen ist und dort Militärdienst leistet, bleibt straflos.
 
-<sup>3</sup> Wer einen Schweizer für fremden Militärdienst anwirbt oder der Anwerbung Vorschub leistet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe nicht unter 30 Tagessätzen bestraft. Mit der Freiheitsstrafe ist Geldstrafe zu verbinden[^159].
+<sup>3</sup> Wer einen Schweizer für fremden Militärdienst anwirbt oder der Anwerbung Vorschub leistet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe nicht unter 30 Tagessätzen bestraft. Mit der Freiheitsstrafe ist Geldstrafe zu verbinden[^162].
 
 <sup>4</sup> In Kriegszeiten kann auf Freiheitsstrafe erkannt werden.
 
@@ -1540,9 +1543,9 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 ##### Verletzung <br>vertraglicher Leistungspflichten
 
-###### Art. 97[^160]
+###### Art. 97[^163]
 
-<sup>1.</sup> Wer vorsätzlich in einer Zeit, da Truppen zum Aktivdienste aufgeboten sind, vertraglich übernommene Leistungen für die Armee nicht oder nicht gehörig erfüllt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe[^161] bestraft.
+<sup>1.</sup> Wer vorsätzlich in einer Zeit, da Truppen zum Aktivdienste aufgeboten sind, vertraglich übernommene Leistungen für die Armee nicht oder nicht gehörig erfüllt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe[^164] bestraft.
 
 Liegt der Nichterfüllung Fahrlässigkeit zugrunde, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
@@ -1566,7 +1569,7 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 ##### Untergrabung <br>der militärischen Disziplin
 
-###### Art. 99[^162]
+###### Art. 99[^165]
 
 Wer eine Vereinigung gründet, die bezweckt oder deren Tätigkeit darauf gerichtet ist, die militärische Disziplin zu untergraben, insbesondere Dienstpflichtige zum Ungehorsam gegen militärische Befehle, zur Dienstverletzung, zur Dienstverweigerung oder zum Ausreissen zu bewegen oder zu verleiten,
 
@@ -1578,9 +1581,9 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 ##### Störung des <br>Militärdienstes
 
-###### Art. 100[^163]
+###### Art. 100[^166]
 
-<sup>1</sup> Wer einen Angehörigen der Armee in der Ausübung des Dienstes hindert oder stört, wird mit Geldstrafe bestraft.[^164]
+<sup>1</sup> Wer einen Angehörigen der Armee in der Ausübung des Dienstes hindert oder stört, wird mit Geldstrafe bestraft.[^167]
 
 <sup>2</sup> Im aktiven Dienst ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
@@ -1604,7 +1607,7 @@ Wer in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, wider bessere
 
 ##### Fälschung von Aufgeboten <br>oder Weisungen
 
-###### Art. 103[^165]
+###### Art. 103[^168]
 
 <sup>1.</sup> Wer vorsätzlich ein militärisches Aufgebot oder eine für Dienstpflichtige bestimmte Weisung fälscht, verfälscht, unterdrückt oder beseitigt,
 
@@ -1630,23 +1633,23 @@ wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 
 <sup>2.</sup> Wird die Tat von einem zusammengerotteten Haufen begangen, so wird jeder, der an der Zusammenrottung teilnimmt, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen[^166] bestraft.
+Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen[^169] bestraft.
 
 ##### Verletzung <br>militärischer <br>Geheimnisse
 
-###### Art. 106[^167]
+###### Art. 106[^170]
 
-<sup>1</sup> Wer vorsätzlich Akten oder Gegenstände, Vorkehren, Verfahren oder Tatsachen, die mit Rücksicht auf die Landesverteidigung oder aufgrund vertraglicher Abmachungen geheim zu halten sind, weil deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der Armee gefährden würde, veröffentlicht oder auf andere Weise Unbefugten bekannt oder zugänglich macht, solche Akten oder Gegenstände widerrechtlich an sich nimmt, abbildet oder vervielfältigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.[^168]
+<sup>1</sup> Wer vorsätzlich Akten oder Gegenstände, Vorkehren, Verfahren oder Tatsachen, die mit Rücksicht auf die Landesverteidigung oder aufgrund vertraglicher Abmachungen geheim zu halten sind, weil deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der Armee gefährden würde, veröffentlicht oder auf andere Weise Unbefugten bekannt oder zugänglich macht, solche Akten oder Gegenstände widerrechtlich an sich nimmt, abbildet oder vervielfältigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.[^171]
 
 <sup>2</sup> Im Fall aktiven Dienstes ist die Strafe Freiheitsstrafe.
 
 <sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-<sup>4</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.[^169]
+<sup>4</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.[^172]
 
 ##### Ungehorsam <br>gegen militärische und <br>behördliche Massnahmen
 
-###### Art. 107[^170]
+###### Art. 107[^173]
 
 Wer vom Bundesrate, kantonalen Regierungen oder andern bürgerlichen oder militärischen zuständigen Stellen zur Wahrung der militärischen Interessen oder der Neutralität oder in Ausübung der Polizeigewalt erlassenen allgemeinen Befehlen oder bekannt gemachten Verordnungen vorsätzlich oder fahrlässig zuwiderhandelt,
 
@@ -1654,7 +1657,7 @@ wer vorsätzlich besondern Anordnungen oder Weisungen zuwiderhandelt, die von ei
 
 wird, sofern keine andere Strafbestimmung zutrifft, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, in leichten Fällen disziplinarisch bestraft.
 
-### Sechster Abschnitt:[^171] Völkermord und Verbrechen gegen die Menschlichkeit
+### Sechster Abschnitt:[^174] Völkermord und Verbrechen gegen die Menschlichkeit
 
 #### Völkermord
 
@@ -1713,21 +1716,21 @@ Mit Freiheitsstrafe nicht unter fünf Jahren, wird bestraft, wer im Rahmen eines
 
 <sup>3</sup> In weniger schweren Fällen nach Absatz 1 Buchstaben c–j kann auf Freiheitsstrafe nicht unter einem Jahr erkannt werden.
 
-### Sechster Abschnitt<sup>bis</sup>: Kriegsverbrechen[^172]
+### Sechster Abschnitt<sup>bis</sup>: Kriegsverbrechen[^175]
 
 #### 1. Anwendungsbereich
 
-###### Art. 110[^173]
+###### Art. 110[^176]
 
 Die Artikel 112–114 finden Anwendung im Zusammenhang mit internationalen bewaffneten Konflikten einschliesslich Besetzungen sowie, soweit aus der Natur der Straftaten nichts anderes hervorgeht, im Zusammenhang mit nicht internationalen bewaffneten Konflikten.
 
 #### 2. Schwere <br>Verletzungen <br>der Genfer Konventionen
 
-###### Art. 111[^174]
+###### Art. 111[^177]
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe nicht unter fünf Jahren wird bestraft, wer im Zusammenhang mit einem internationalen bewaffneten Konflikt eine schwere Verletzung der Genfer Konventionen vom 12. August 1949[^175] durch eine der folgenden Handlungen gegen die nach diesen Konventionen geschützten Personen oder Güter begeht:
+Mit Freiheitsstrafe nicht unter fünf Jahren wird bestraft, wer im Zusammenhang mit einem internationalen bewaffneten Konflikt eine schwere Verletzung der Genfer Konventionen vom 12. August 1949[^178] durch eine der folgenden Handlungen gegen die nach diesen Konventionen geschützten Personen oder Güter begeht:
 
 - a. Vorsätzliche Tötung;
 - b. Geiselnahme;
@@ -1747,14 +1750,14 @@ Mit Freiheitsstrafe nicht unter fünf Jahren wird bestraft, wer im Zusammenhang 
 
 ##### a. Angriffe gegen zivile Personen und Objekte
 
-###### Art. 112[^176]
+###### Art. 112[^179]
 
 <sup>1</sup>
 
 Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer im Zusammenhang mit einem bewaffneten Konflikt einen Angriff richtet:
 
 - a. gegen die Zivilbevölkerung als solche oder gegen Zivilpersonen, die an den Feindseligkeiten nicht unmittelbar teilnehmen;
-- b. gegen Personen, Einrichtungen, Material oder Fahrzeuge, die Teil einer humanitären Hilfsmission oder einer friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen vom 26. Juni 1945[^177] sind, solange sie vom humanitären Völkerrecht geschützt sind;
+- b. gegen Personen, Einrichtungen, Material oder Fahrzeuge, die Teil einer humanitären Hilfsmission oder einer friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen vom 26. Juni 1945[^180] sind, solange sie vom humanitären Völkerrecht geschützt sind;
 - c. gegen zivile Objekte, unverteidigte Siedlungen oder Gebäude oder gegen entmilitarisierte Zonen, die kein militärisches Ziel darstellen;
 - d. gegen Sanitätseinheiten, Gebäude, Material oder Fahrzeuge, die ein Schutzzeichen des humanitären Völkerrechts verwenden oder deren geschützter Charakter auch ohne Schutzzeichen erkennbar ist, Krankenhäuser oder Sammelplätze für Kranke und Verwundete;
 - e. gegen Kulturgut oder mit seinem Schutz betraute Personen oder seinem Transport dienende Fahrzeuge, gegen Gebäude, die religiösen Handlungen, der Kunst, Erziehung, Wissenschaft oder Wohltätigkeit dienen, solange sie vom humanitären Völkerrecht geschützt sind.
@@ -1765,7 +1768,7 @@ Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer im Zusammenhang m
 
 ##### b. Ungerechtfertigte medizinische Behandlung, Verletzungen der sexuellen Selbstbestimmung und der Menschenwürde
 
-###### Art. 112a[^178]
+###### Art. 112a[^181]
 
 <sup>1</sup>
 
@@ -1781,7 +1784,7 @@ Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer im Zusammenhang m
 
 ##### c. Rekrutierung <br>und Verwendung von Kindersoldaten
 
-###### Art. 112b[^179]
+###### Art. 112b[^182]
 
 <sup>1</sup> Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer ein Kind unter fünfzehn Jahren in Streitkräfte oder bewaffnete Gruppen eingliedert, zu diesem Zweck rekrutiert oder zur Teilnahme an bewaffneten Konflikten verwendet.
 
@@ -1791,7 +1794,7 @@ Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer im Zusammenhang m
 
 ##### d. Verbotene Methoden der Kriegführung
 
-###### Art. 112c[^180]
+###### Art. 112c[^183]
 
 <sup>1</sup>
 
@@ -1812,7 +1815,7 @@ Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer im Zusammenhang m
 
 ##### e. Einsatz <br>verbotener <br>Waffen
 
-###### Art. 112d[^181]
+###### Art. 112d[^184]
 
 <sup>1</sup>
 
@@ -1828,7 +1831,7 @@ Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer im Zusammenhang m
 
 #### 4. Bruch eines Waffenstillstandes oder des Friedens. Vergehen gegen einen Parlamentär. Verzögerte Heimschaffung von Kriegsgefangenen.
 
-###### Art. 113[^182]
+###### Art. 113[^185]
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
@@ -1838,13 +1841,13 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 #### 5. Andere Verstösse gegen <br>das humanitäre Völkerrecht
 
-###### Art. 114[^183]
+###### Art. 114[^186]
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer im Zusammenhang mit einem bewaffneten Konflikt auf andere Weise als nach den Artikeln 111–113 eine Vorschrift des humanitären Völkerrechts verletzt, deren Verletzung durch das Völkergewohnheitsrecht oder ein internationales, von der Schweiz als verbindlich anerkanntes Übereinkommen als strafbar erklärt wird.
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-### Sechster Abschnitt<sup>ter</sup>:[^184] Gemeinsame Bestimmungen für den sechsten Abschnitt und den sechsten Abschnitt<sup>bis</sup>
+### Sechster Abschnitt<sup>ter</sup>:[^187] Gemeinsame Bestimmungen für den sechsten Abschnitt und den sechsten Abschnitt<sup>bis</sup>
 
 #### Strafbarkeit des Vorgesetzten
 
@@ -1860,13 +1863,13 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 Die Verfolgung von Taten nach dem sechsten Abschnitt oder dem sechsten Abschnitt<sup>bis</sup> und nach Artikel 114*a* bedarf keiner Ermächtigung nach einer der folgenden Bestimmungen:
 
-- a. Artikel 14 und 15 des Verantwortlichkeitsgesetzes vom 14. März 1958[^185];
-- b. Artikel 17 des Parlamentsgesetzes vom 13. Dezember 2002[^186];
-- c. Artikel 61*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^187];
-- d. Artikel 11 des Bundesgerichtsgesetzes vom 17. Juni 2005[^188];
-- e. Artikel 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^189];
-- f. Artikel 16 des Patentgerichtsgesetzes vom 20. März 2009[^190];
-- g. Artikel 50 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^191].
+- a. Artikel 14 und 15 des Verantwortlichkeitsgesetzes vom 14. März 1958[^188];
+- b. Artikel 17 des Parlamentsgesetzes vom 13. Dezember 2002[^189];
+- c. Artikel 61*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^190];
+- d. Artikel 11 des Bundesgerichtsgesetzes vom 17. Juni 2005[^191];
+- e. Artikel 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^192];
+- f. Artikel 16 des Patentgerichtsgesetzes vom 20. März 2009[^193];
+- g. Artikel 50 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^194].
 
 ### Siebenter Abschnitt: Verbrechen oder Vergehen gegen Leib und Leben
 
@@ -1874,7 +1877,7 @@ Die Verfolgung von Taten nach dem sechsten Abschnitt oder dem sechsten Abschnitt
 
 ##### Vorsätzliche <br>Tötung
 
-###### Art. 115[^192]
+###### Art. 115[^195]
 
 Wer vorsätzlich einen Menschen tötet, ohne dass eine der besondern Voraussetzungen der nachfolgenden Artikel zutrifft, wird mit Freiheitsstrafe nicht unter fünf Jahren bestraft.
 
@@ -1882,19 +1885,19 @@ Wer vorsätzlich einen Menschen tötet, ohne dass eine der besondern Voraussetzu
 
 ###### Art. 116
 
-<sup>1</sup> Handelt der Täter besonders skrupellos, sind namentlich sein Beweggrund, der Zweck der Tat oder die Art der Ausführung besonders verwerflich, so ist die Strafe lebenslängliche Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren.[^193]
+<sup>1</sup> Handelt der Täter besonders skrupellos, sind namentlich sein Beweggrund, der Zweck der Tat oder die Art der Ausführung besonders verwerflich, so ist die Strafe lebenslängliche Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren.[^196]
 
-<sup>2</sup> ...[^194]
+<sup>2</sup> …[^197]
 
 ##### Totschlag
 
-###### Art. 117[^195]
+###### Art. 117[^198]
 
-Handelt der Täter in einer nach den Umständen entschuldbaren heftigen Gemütsbewegung oder unter grosser seelischer Belastung, so ist die Strafe Freiheitsstrafe von einem bis zu zehn Jahren[^196].
+Handelt der Täter in einer nach den Umständen entschuldbaren heftigen Gemütsbewegung oder unter grosser seelischer Belastung, so ist die Strafe Freiheitsstrafe von einem bis zu zehn Jahren[^199].
 
 ##### Tötung auf <br>Verlangen
 
-###### Art. 118[^197]
+###### Art. 118[^200]
 
 Wer aus achtenswerten Beweggründen, namentlich aus Mitleid, einen Menschen auf dessen ernsthaftes und eindringliches Verlangen tötet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -1906,7 +1909,7 @@ Wer aus selbstsüchtigen Beweggründen jemanden zum Selbstmord verleitet oder ih
 
 ##### Fahrlässige <br>Tötung
 
-###### Art. 120[^198]
+###### Art. 120[^201]
 
 Wer fahrlässig den Tod eines Menschen verursacht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -1914,7 +1917,7 @@ Wer fahrlässig den Tod eines Menschen verursacht, wird mit Freiheitsstrafe bis 
 
 ##### Schwere Körperverletzung
 
-###### Art. 121[^199]
+###### Art. 121[^202]
 
 Wer vorsätzlich einen Menschen lebensgefährlich verletzt,
 
@@ -1922,7 +1925,7 @@ wer vorsätzlich den Körper, ein wichtiges Organ oder Glied eines Menschen vers
 
 wer vorsätzlich eine andere schwere Schädigung des Körpers oder der körperlichen oder geistigen Gesundheit eines Menschen verursacht,
 
-wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^200]
+wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^203]
 
 ##### Einfache Körperverletzung. <br>Tätlichkeiten
 
@@ -1932,9 +1935,9 @@ wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^200]
 
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>2.</sup> und 3. ...[^201]
+<sup>2.</sup> und 3. …[^204]
 
-###### Art. 123[^202]
+###### Art. 123[^205]
 
 ##### Fahrlässige Körperverletzung
 
@@ -1944,15 +1947,15 @@ In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>2.</sup> ...[^203]
+<sup>2.</sup> …[^206]
 
 #### 3. Gefährdung <br>von Leib <br>und Leben.
 
-###### Art. 125–127[^204]
+###### Art. 125–127[^207]
 
 ##### Raufhandel
 
-###### Art. 128[^205]
+###### Art. 128[^208]
 
 <sup>1</sup> Wer sich an einem Raufhandel beteiligt, der den Tod oder die Körperverletzung eines Menschen zur Folge hat, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -1962,19 +1965,19 @@ In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 ##### Angriff
 
-###### Art. 128a[^206]
+###### Art. 128a[^209]
 
 <sup>1</sup> Wer sich an einem Angriff auf einen oder mehrere Menschen beteiligt, der den Tod oder die Körperverletzung eines Angegriffenen oder
 
-eines Dritten zur Folge hat, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe[^207] bestraft.
+eines Dritten zur Folge hat, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe[^210] bestraft.
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-### Achter Abschnitt:[^208] Verbrechen oder Vergehen gegen das Vermögen
+### Achter Abschnitt:[^211] Verbrechen oder Vergehen gegen das Vermögen
 
 #### Unrechtmässige Aneignung
 
-###### Art. 129[^209]
+###### Art. 129[^212]
 
 <sup>1.</sup> Wer sich eine fremde bewegliche Sache aneignet, um sich oder einen andern damit unrechtmässig zu bereichern, wird, wenn nicht die besonderen Voraussetzungen der Artikel 130–132 zutreffen, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -1984,7 +1987,7 @@ In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 #### Veruntreuung
 
-###### Art. 130[^210]
+###### Art. 130[^213]
 
 <sup>1.</sup> Wer sich eine ihm anvertraute fremde bewegliche Sache aneignet, um sich oder einen andern unrechtmässig zu bereichern,
 
@@ -1992,7 +1995,7 @@ wer ihm anvertraute Vermögenswerte unrechtmässig in seinem oder eines andern N
 
 wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-<sup>2.</sup> Der Täter kann mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe[^211] bestraft werden:
+<sup>2.</sup> Der Täter kann mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe[^214] bestraft werden:
 
 wenn er die Veruntreuung gegenüber einem Vorgesetzten, Untergebenen oder einem Kameraden, gegenüber seinem Quartiergeber oder einer zu dessen Hausstand gehörigen Person begeht,
 
@@ -2002,19 +2005,19 @@ wenn er eine ihm dienstlich anvertraute Sache veruntreut.
 
 #### Diebstahl
 
-###### Art. 131[^212]
+###### Art. 131[^215]
 
 <sup>1.</sup> Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-<sup>2.</sup> Der Dieb wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen[^213] bestraft,
+<sup>2.</sup> Der Dieb wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen[^216] bestraft,
 
 wenn er einen Vorgesetzten, einen Untergebenen oder einen Kameraden bestiehlt,
 
 wenn er den Diebstahl in einem Raume begeht, zu dem er infolge Kantonierung oder Einquartierung erleichterten Zutritt hat.
 
-<sup>3.</sup> Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen[^214] bestraft, wenn er gewerbsmässig stiehlt.
+<sup>3.</sup> Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen[^217] bestraft, wenn er gewerbsmässig stiehlt.
 
-<sup>4.</sup> Der Dieb wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft,[^215]
+<sup>4.</sup> Der Dieb wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft,[^218]
 
 wenn er den Diebstahl als Mitglied einer Bande ausführt, die sich zur fortgesetzten Verübung von Raub oder Diebstahl zusammengefunden hat,
 
@@ -2026,13 +2029,13 @@ wenn er sonst wie durch die Art, wie er den Diebstahl begeht, seine besondere Ge
 
 #### Raub
 
-###### Art. 132[^216]
+###### Art. 132[^219]
 
-<sup>1.</sup> Wer mit Gewalt gegen eine Person oder unter Androhung gegenwärtiger Gefahr für Leib oder Leben oder nachdem er den Betroffenen zum Widerstand unfähig gemacht hat, einen Diebstahl begeht, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^217]
+<sup>1.</sup> Wer mit Gewalt gegen eine Person oder unter Androhung gegenwärtiger Gefahr für Leib oder Leben oder nachdem er den Betroffenen zum Widerstand unfähig gemacht hat, einen Diebstahl begeht, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^220]
 
 Wer, bei einem Diebstahl auf frischer Tat ertappt, Nötigungshandlungen nach Absatz 1 begeht, um die gestohlene Sache zu behalten, wird mit der gleichen Strafe belegt.
 
-<sup>2.</sup> Der Räuber wird mit Freiheitsstrafe nicht unter einem Jahr[^218] bestraft, wenn er zum Zweck des Raubes eine Schusswaffe oder eine andere gefährliche Waffe mit sich führt.
+<sup>2.</sup> Der Räuber wird mit Freiheitsstrafe nicht unter einem Jahr[^221] bestraft, wenn er zum Zweck des Raubes eine Schusswaffe oder eine andere gefährliche Waffe mit sich führt.
 
 <sup>3.</sup> Der Räuber wird mit Freiheitsstrafe nicht unter zwei Jahren bestraft,
 
@@ -2044,7 +2047,7 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 #### Sachentziehung
 
-###### Art. 133[^219]
+###### Art. 133[^222]
 
 <sup>1</sup> Wer dem Berechtigten ohne Aneignungsabsicht eine bewegliche Sache entzieht und ihm dadurch einen erheblichen Nachteil zufügt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2052,7 +2055,7 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 #### Unrechtmässige Verwendung von Vermögenswerten
 
-###### Art. 133a[^220]
+###### Art. 133a[^223]
 
 <sup>1</sup> Wer Vermögenswerte, die ihm ohne seinen Willen zugekommen sind, unrechtmässig in seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2060,7 +2063,7 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 #### Sachbeschädigung
 
-###### Art. 134[^221]
+###### Art. 134[^224]
 
 <sup>1</sup> Wer eine Sache, an der ein fremdes Eigentums-, Gebrauchs- oder Nutzniessungsrecht besteht, beschädigt, zerstört oder unbrauchbar macht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2070,7 +2073,7 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 #### Betrug
 
-###### Art. 135[^222]
+###### Art. 135[^225]
 
 <sup>1</sup> Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, jemanden durch Vorspiegelung oder Unterdrückung von Tatsachen arglistig irreführt oder ihn in einem Irrtum arglistig bestärkt und so den Irrenden zu einem Verhalten bestimmt, wodurch dieser sich selbst oder einen andern am Vermögen schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
@@ -2078,11 +2081,11 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 <sup>3</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>4</sup> Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft. ...[^223]
+<sup>4</sup> Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft. …[^226]
 
 #### Zechprellerei
 
-###### Art. 136[^224]
+###### Art. 136[^227]
 
 <sup>1.</sup> Wer sich in einem Gastgewerbebetrieb beherbergen, Speisen oder Getränke vorsetzen lässt oder andere Dienstleistungen beansprucht und den Betriebsinhaber um die Bezahlung prellt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2090,7 +2093,7 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 #### Arglistige Vermögensschädigung
 
-###### Art. 137[^225]
+###### Art. 137[^228]
 
 <sup>1</sup> Wer jemanden ohne Bereicherungsabsicht durch Vorspiegelung oder Unterdrückung von Tatsachen arglistig irreführt oder ihn in einem Irrtum arglistig bestärkt und so den Irrenden zu einem Verhalten bestimmt, wodurch dieser sich selbst oder einen andern am Vermögen schädigt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2098,11 +2101,11 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 #### Erpressung
 
-###### Art. 137a[^226]
+###### Art. 137a[^229]
 
-<sup>1.</sup> Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, jemanden durch Gewalt oder Androhung ernstlicher Nachteile zu einem Verhalten bestimmt, wodurch dieser sich selber oder einen andern am Vermögen schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. ...[^227]
+<sup>1.</sup> Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, jemanden durch Gewalt oder Androhung ernstlicher Nachteile zu einem Verhalten bestimmt, wodurch dieser sich selber oder einen andern am Vermögen schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. …[^230]
 
-<sup>2.</sup> Handelt der Täter gewerbsmässig oder erpresst er die gleiche Person fortgesetzt, so wird er mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.[^228]
+<sup>2.</sup> Handelt der Täter gewerbsmässig oder erpresst er die gleiche Person fortgesetzt, so wird er mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.[^231]
 
 <sup>3.</sup> Wendet der Täter gegen eine Person Gewalt an oder bedroht er sie mit einer gegenwärtigen Gefahr für Leib und Leben, so richtet sich die Strafe nach Artikel 132.
 
@@ -2110,7 +2113,7 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 
 #### Hehlerei
 
-###### Art. 137b[^229]
+###### Art. 137b[^232]
 
 <sup>1.</sup> Wer eine Sache, von der er weiss oder annehmen muss, dass sie ein anderer durch eine strafbare Handlung gegen das Vermögen erlangt hat, erwirbt, sich schenken lässt, zum Pfande nimmt, verheimlicht oder veräussern hilft, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
@@ -2120,7 +2123,7 @@ Ist die Vortat ein Antragsdelikt, so wird die Hehlerei nur verfolgt, wenn ein An
 
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>2.</sup> Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft. ...[^230]
+<sup>2.</sup> Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft. …[^233]
 
 #### Marode
 
@@ -2132,19 +2135,19 @@ In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 #### Plünderung
 
-###### Art. 139[^231]
+###### Art. 139[^234]
 
 <sup>1</sup> Wer in Kriegszeiten oder im aktiven Dienst plündert, sich auf andere Weise unrechtmässig Gut aneignet oder Gewalt an fremdem Gut verübt, wird mit Freiheitsstrafe oder Geldstrafe nicht unter 60 Tagessätzen bestraft.
 
 <sup>2</sup> Verübt der Täter Gewalt gegen eine Person, bedroht er sie mit einer unmittelbaren Gefahr für Leib oder Leben oder macht er sie in anderer Weise zum Widerstand unfähig, so wird er mit Freiheitsstrafe nicht unter fünf Jahren bestraft.
 
-###### Art. 140[^232]
+###### Art. 140[^235]
 
 ### Neunter Abschnitt: Bestechung und ungetreue Geschäftsführung
 
 #### Bestechen
 
-###### Art. 141[^233]
+###### Art. 141[^236]
 
 Wer einem Angehörigen der Armee im Zusammenhang mit dessen dienstlicher Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung zu dessen Gunsten oder zu Gunsten eines Dritten einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt,
 
@@ -2152,17 +2155,17 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 #### Vorteilsgewährung
 
-###### Art. 141a[^234]
+###### Art. 141a[^237]
 
 <sup>1</sup> Wer einem Angehörigen der Armee im Hinblick auf die Dienstausübung zu dessen Gunsten oder zu Gunsten eines Dritten einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^235]
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^238]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 #### Sich bestechen<br>lassen
 
-###### Art. 142[^236]
+###### Art. 142[^239]
 
 Wer im Zusammenhang mit seiner dienstlichen Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt,
 
@@ -2170,37 +2173,37 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 #### Vorteilsannahme
 
-###### Art. 143[^237]
+###### Art. 143[^240]
 
 <sup>1</sup> Wer im Hinblick auf die Dienstausübung für sich oder einen Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^238]
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^241]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 #### Gemeinsame <br>Bestimmungen <br>für die Artikel 141–143
 
-###### Art. 143a[^239]
+###### Art. 143a[^242]
 
 <sup>1.</sup> Sind sowohl die Schwere der Tat wie auch die Schuld derart gering, dass eine Strafe unangemessen wäre, so ist von der Überweisung an das Gericht oder der Bestrafung abzusehen.
 
 <sup>2.</sup> Keine nicht gebührenden Vorteile sind dienstrechtlich erlaubte sowie geringfügige, sozial übliche Vorteile.
 
-#### Ungetreue Geschäftsbesorgung<sup>[^240]</sup>
+#### Ungetreue Geschäftsbesorgung<sup>[^243]</sup>
 
 ###### Art. 144
 
 <sup>1</sup> Wer bei Besorgung der militärischen Verwaltung, insbesondere bei der Berechnung, Austeilung oder sonstigen Verwendung von Sold, Lebens- oder Futtermitteln, Munition oder andern Gegenständen des militärischen Bedarfs, die ihm anvertrauten Interessen schädigt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>2</sup> Handelt der Täter aus Gewinnsucht, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. ...[^241]
+<sup>2</sup> Handelt der Täter aus Gewinnsucht, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^244]
 
 <sup>3</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-###### Art. 144a[^242]
+###### Art. 144a[^245]
 
 #### Leichter Fall
 
-###### Art. 144b[^243]
+###### Art. 144b[^246]
 
 Ein leichter Fall im Sinne der im achten und neunten Abschnitt erwähnten Bestimmungen liegt insbesondere dann vor, wenn sich die Tat nur auf einen geringen Vermögenswert oder auf einen geringen Schaden richtet.
 
@@ -2208,13 +2211,13 @@ Ein leichter Fall im Sinne der im achten und neunten Abschnitt erwähnten Bestim
 
 #### Üble Nachrede
 
-###### Art. 145[^244]
+###### Art. 145[^247]
 
 <sup>1.</sup> Wer jemanden bei einem andern eines unehrenhaften Verhaltens oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen, beschuldigt oder verdächtigt,
 
 wer eine solche Beschuldigung oder Verdächtigung weiter verbreitet,
 
-wird auf Antrag des Verletzten oder der zur Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Geldstrafe bestraft.[^245]
+wird auf Antrag des Verletzten oder der zur Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Geldstrafe bestraft.[^248]
 
 <sup>2.</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
@@ -2226,11 +2229,11 @@ wird auf Antrag des Verletzten oder der zur Erteilung des Befehles zur Anhebung 
 
 <sup>6.</sup> Hat der Beschuldigte den Wahrheitsbeweis nicht erbracht, oder sind seine Äusserungen unwahr oder nimmt der Beschuldigte sie zurück, so hat der Richter dies im Urteil oder in einer andern Urkunde festzustellen.
 
-<sup>7.</sup> ...[^246]
+<sup>7.</sup> …[^249]
 
 #### Verleumdung
 
-###### Art. 146[^247]
+###### Art. 146[^250]
 
 <sup>1.</sup> Wer jemanden wider besseres Wissen bei einem andern eines unehrenhaften Verhaltens oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen, beschuldigt oder verdächtigt,
 
@@ -2238,17 +2241,17 @@ wer eine solche Beschuldigung oder Verdächtigung wider besseres Wissen verbreit
 
 wird auf Antrag des Verletzten oder der für die Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-In leichten Fällen erfolgt disziplinarische Bestrafung.[^248]
+In leichten Fällen erfolgt disziplinarische Bestrafung.[^251]
 
-<sup>2.</sup> Ist der Täter planmässig darauf ausgegangen, den guten Ruf einer Person zu untergraben, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen[^249].
+<sup>2.</sup> Ist der Täter planmässig darauf ausgegangen, den guten Ruf einer Person zu untergraben, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen[^252].
 
 <sup>3.</sup> Zieht der Täter seine Äusserungen vor dem Richter als unwahr zurück, so kann er milder bestraft werden. Der Richter stellt dem Verletzten über den Rückzug eine Urkunde aus.
 
-<sup>4.</sup> ...[^250]
+<sup>4.</sup> …[^253]
 
 #### Gemeinsame <br>Bestimmung
 
-###### Art. 147[^251]
+###### Art. 147[^254]
 
 Der mündlichen üblen Nachrede und der mündlichen Verleumdung ist die Äusserung durch Schrift, Bild, Gebärde oder durch andere Mittel gleichgestellt.
 
@@ -2256,7 +2259,7 @@ Der mündlichen üblen Nachrede und der mündlichen Verleumdung ist die Äusseru
 
 ###### Art. 148
 
-<sup>1.</sup> Wer jemanden in anderer Weise durch Wort, Schrift, Bild, Gebärde oder Tätlichkeiten in seiner Ehre angreift, wird auf Antrag des Verletzten oder der für die Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Geldstrafe bis zu 90 Tagessätzen oder mit Busse bestraft.[^252]
+<sup>1.</sup> Wer jemanden in anderer Weise durch Wort, Schrift, Bild, Gebärde oder Tätlichkeiten in seiner Ehre angreift, wird auf Antrag des Verletzten oder der für die Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Geldstrafe bis zu 90 Tagessätzen oder mit Busse bestraft.[^255]
 
 Richtet sich die Beschimpfung gegen einen Vorgesetzten oder Höheren, gegen eine militärische Wache, gegen einen Untergebenen oder im Range Nachstehenden, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
@@ -2266,17 +2269,17 @@ In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 Ist die Beschimpfung unmittelbar mit einer Beschimpfung oder Tätlichkeit erwidert worden, so kann der Richter einen Täter oder beide von Strafe befreien.
 
-<sup>3.</sup> ...[^253]
+<sup>3.</sup> …[^256]
 
 #### Antragsrecht
 
-###### Art. 148a[^254]
+###### Art. 148a[^257]
 
-<sup>1</sup> Das Antragsrecht erlischt nach Ablauf von drei Monaten. Die Frist beginnt mit dem Tag, an welchem der Täter der antragsberechtigten Person bekannt wird.[^255]
+<sup>1</sup> Das Antragsrecht erlischt nach Ablauf von drei Monaten. Die Frist beginnt mit dem Tag, an welchem der Täter der antragsberechtigten Person bekannt wird.[^258]
 
 <sup>2</sup> Stellt ein Antragsberechtigter gegen einen an der Tat Beteiligten Strafantrag, so sind alle Beteiligten zu verfolgen.
 
-<sup>3</sup> Der Strafantrag kann zurückgezogen werden, solange das Urteil der zweiten Instanz noch nicht eröffnet ist.[^256]
+<sup>3</sup> Der Strafantrag kann zurückgezogen werden, solange das Urteil der zweiten Instanz noch nicht eröffnet ist.[^259]
 
 <sup>4</sup> Wer seinen Strafantrag zurückgezogen hat, kann ihn nicht nochmals stellen.
 
@@ -2284,7 +2287,7 @@ Ist die Beschimpfung unmittelbar mit einer Beschimpfung oder Tätlichkeit erwide
 
 #### Verfolgungsverjährung
 
-###### Art. 148b[^257]
+###### Art. 148b[^260]
 
 Die Verfolgung der Ehrverletzungen verjährt in vier Jahren.
 
@@ -2302,15 +2305,15 @@ Die Verfolgung der Ehrverletzungen verjährt in vier Jahren.
 
 ###### Art. 150
 
-<sup>1</sup> Wer jemanden durch Gewalt oder Androhung ernstlicher Nachteile oder durch andere Beschränkung seiner Handlungsfreiheit nötigt, etwas zu tun, zu unterlassen oder zu dulden, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^258]
+<sup>1</sup> Wer jemanden durch Gewalt oder Androhung ernstlicher Nachteile oder durch andere Beschränkung seiner Handlungsfreiheit nötigt, etwas zu tun, zu unterlassen oder zu dulden, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^261]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-###### Art. 151[^259]
+###### Art. 151[^262]
 
 #### Freiheitsberaubung und Entführung
 
-###### Art. 151a[^260]
+###### Art. 151a[^263]
 
 <sup>1.</sup> Wer jemanden unrechtmässig festnimmt oder gefangen hält oder jemandem in anderer Weise unrechtmässig die Freiheit entzieht,
 
@@ -2322,7 +2325,7 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 #### Erschwerende <br>Umstände
 
-###### Art. 151b[^261]
+###### Art. 151b[^264]
 
 Freiheitsberaubung und Entführung werden mit Freiheitsstrafe nicht unter einem Jahr bestraft,
 
@@ -2336,7 +2339,7 @@ wenn die Gesundheit des Opfers erheblich gefährdet wird.
 
 #### Geiselnahme
 
-###### Art. 151c[^262]
+###### Art. 151c[^265]
 
 <sup>1.</sup> Wer jemanden der Freiheit beraubt, entführt oder sich seiner sonst wie bemächtigt, um einen Dritten zu einer Handlung, Unterlassung oder Duldung zu nötigen,
 
@@ -2348,11 +2351,11 @@ wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
 
 <sup>3.</sup> In besonders schweren Fällen, namentlich wenn die Tat viele Menschen betrifft, kann der Täter mit lebenslänglicher Freiheitsstrafe bestraft werden.
 
-4.[^263] Tritt der Täter von der Nötigung zurück und lässt er das Opfer frei, so kann er milder bestraft werden (Art. 42*a*).
+4.[^266] Tritt der Täter von der Nötigung zurück und lässt er das Opfer frei, so kann er milder bestraft werden (Art. 42*a*).
 
 #### Verschwindenlassen
 
-###### Art. 151d[^264]
+###### Art. 151d[^267]
 
 Mit Freiheitsstrafe nicht unter einem Jahr wird bestraft, wer in der Absicht, eine Person für längere Zeit dem Schutz des Gesetzes zu entziehen:
 
@@ -2363,11 +2366,11 @@ Mit Freiheitsstrafe nicht unter einem Jahr wird bestraft, wer in der Absicht, ei
 
 ###### Art. 152
 
-<sup>1</sup> Wer gegen den Willen des Berechtigten in ein Haus, in eine Wohnung, in einen abgeschlossenen Raum eines Hauses oder in einen unmittelbar zu einem Hause gehörenden umfriedeten Platz, Hof oder Garten oder in einen Werkplatz unrechtmässig eindringt oder, trotz der Aufforderung eines Berechtigten, sich zu entfernen, darin verweilt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^265]
+<sup>1</sup> Wer gegen den Willen des Berechtigten in ein Haus, in eine Wohnung, in einen abgeschlossenen Raum eines Hauses oder in einen unmittelbar zu einem Hause gehörenden umfriedeten Platz, Hof oder Garten oder in einen Werkplatz unrechtmässig eindringt oder, trotz der Aufforderung eines Berechtigten, sich zu entfernen, darin verweilt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^268]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-### Zwölfter Abschnitt:[^266] Strafbare Handlungen gegen die sexuelle Integrität
+### Zwölfter Abschnitt:[^269] Strafbare Handlungen gegen die sexuelle Integrität
 
 #### Sexuelle <br>Nötigung
 
@@ -2381,7 +2384,7 @@ Mit Freiheitsstrafe nicht unter einem Jahr wird bestraft, wer in der Absicht, ei
 
 ###### Art. 154
 
-<sup>1</sup> Wer eine Person weiblichen Geschlechts zur Duldung des Beischlafs nötigt, namentlich indem er sie bedroht, Gewalt anwendet, sie unter psychischen Druck setzt oder zum Widerstand unfähig macht, wird mit Freiheitsstrafe von einem Jahr[^267] bis zu zehn Jahren bestraft.
+<sup>1</sup> Wer eine Person weiblichen Geschlechts zur Duldung des Beischlafs nötigt, namentlich indem er sie bedroht, Gewalt anwendet, sie unter psychischen Druck setzt oder zum Widerstand unfähig macht, wird mit Freiheitsstrafe von einem Jahr[^270] bis zu zehn Jahren bestraft.
 
 <sup>2</sup> Handelt der Täter grausam, verwendet er namentlich eine gefährliche Waffe oder einen anderen gefährlichen Gegenstand, so ist die Strafe Freiheitsstrafe nicht unter drei Jahren.
 
@@ -2391,7 +2394,7 @@ Mit Freiheitsstrafe nicht unter einem Jahr wird bestraft, wer in der Absicht, ei
 
 Wer eine urteilsunfähige oder eine zum Widerstand unfähige Person in Kenntnis ihres Zustandes zum Beischlaf, zu einer beischlafsähnlichen oder einer anderen sexuellen Handlung missbraucht, wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe bestraft.
 
-###### Art. 155a[^268]
+###### Art. 155a[^271]
 
 #### Sexuelle <br>Handlungen mit Kindern
 
@@ -2407,13 +2410,13 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 <sup>2.</sup> Die Handlung ist nicht strafbar, wenn der Altersunterschied zwischen den Beteiligten nicht mehr als drei Jahre beträgt.
 
-<sup>3.</sup> Hat der Täter zur Zeit der Tat das 20. Altersjahr noch nicht zurückgelegt und liegen besondere Umstände vor oder hat die verletzte Person mit ihm die Ehe geschlossen oder ist sie mit ihm eine eingetragene Partnerschaft eingegangen, so kann die zuständige Behörde von der Überweisung an das Gericht oder der Bestrafung absehen.[^269]
+<sup>3.</sup> Hat der Täter zur Zeit der Tat das 20. Altersjahr noch nicht zurückgelegt und liegen besondere Umstände vor oder hat die verletzte Person mit ihm die Ehe geschlossen oder ist sie mit ihm eine eingetragene Partnerschaft eingegangen, so kann die zuständige Behörde von der Überweisung an das Gericht oder der Bestrafung absehen.[^272]
 
 <sup>4.</sup> Handelte der Täter in der irrigen Vorstellung, das Kind sei mindestens 16 Jahre alt, hätte er jedoch bei pflichtgemässer Vorsicht den Irrtum vermeiden können, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-<sup>5.</sup> ...[^270]
+<sup>5.</sup> …[^273]
 
-<sup>6.</sup> ...[^271]
+<sup>6.</sup> …[^274]
 
 #### Ausnützung <br>der militärischen Stellung
 
@@ -2429,7 +2432,7 @@ Aufgehoben
 
 ###### Art. 159
 
-<sup>1</sup> Wer eine exhibitionistische Handlung vornimmt, wird mit Geldstrafe bestraft.[^272]
+<sup>1</sup> Wer eine exhibitionistische Handlung vornimmt, wird mit Geldstrafe bestraft.[^275]
 
 <sup>2</sup> Unterzieht sich der Täter einer ärztlichen Behandlung, so kann das Strafverfahren eingestellt werden. Es wird wieder aufgenommen, wenn sich der Täter der Behandlung entzieht.
 
@@ -2457,7 +2460,7 @@ Wird eine strafbare Handlung dieses Abschnittes gemeinsam von mehreren Personen 
 
 #### Brandstiftung
 
-###### Art. 160[^273]
+###### Art. 160[^276]
 
 <sup>1</sup> Wer vorsätzlich zum Schaden eines andern oder unter Herbeiführung einer Gemeingefahr eine Feuersbrunst verursacht, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
 
@@ -2467,7 +2470,7 @@ Wird eine strafbare Handlung dieses Abschnittes gemeinsam von mehreren Personen 
 
 #### Fahrlässige Verursachung einer Feuersbrunst
 
-###### Art. 160a[^274]
+###### Art. 160a[^277]
 
 <sup>1</sup> Wer fahrlässig zum Schaden eines anderen oder unter Herbeiführung einer Gemeingefahr eine Feuersbrunst verursacht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. In leichten Fällen erfolgt disziplinarische Bestrafung.
 
@@ -2497,17 +2500,17 @@ Zerstört der Täter in Kriegszeiten der Armee dienende Sachen, so wird er mit F
 
 #### Gefährdung ohne verbrecherische Absicht. <br>Fahrlässige <br>Gefährdung
 
-###### Art. 163[^275]
+###### Art. 163[^278]
 
 <sup>1</sup> Wer vorsätzlich, jedoch ohne verbrecherische Absicht, oder wer fahrlässig durch Sprengstoffe oder giftige Gase Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-<sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.[^276]
+<sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.[^279]
 
 #### Herstellen, Verbergen, Weiterschaffen von Sprengstoffen <br>und giftigen <br>Gasen
 
-###### Art. 164[^277]
+###### Art. 164[^280]
 
-<sup>1</sup> Wer Sprengstoffe oder giftige Gase herstellt, die, wie er weiss oder annehmen muss, zu verbrecherischem Gebrauch bestimmt sind, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^278]
+<sup>1</sup> Wer Sprengstoffe oder giftige Gase herstellt, die, wie er weiss oder annehmen muss, zu verbrecherischem Gebrauch bestimmt sind, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.[^281]
 
 <sup>2</sup> Wer Sprengstoffe, giftige Gase oder Stoffe, die zu deren Herstellung geeignet sind, sich verschafft, einem andern übergibt, von einem andern übernimmt, aufbewahrt, verbirgt oder weiterschafft, wird, wenn er weiss oder annehmen muss, dass sie zu verbrecherischem Gebrauch bestimmt sind, mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.
 
@@ -2517,7 +2520,7 @@ Zerstört der Täter in Kriegszeiten der Armee dienende Sachen, so wird er mit F
 
 ###### Art. 165
 
-<sup>1.</sup> Wer vorsätzlich eine Überschwemmung oder den Einsturz eines Bauwerks oder den Absturz von Erd- und Felsmassen verursacht und dadurch wissentlich Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.[^279]
+<sup>1.</sup> Wer vorsätzlich eine Überschwemmung oder den Einsturz eines Bauwerks oder den Absturz von Erd- und Felsmassen verursacht und dadurch wissentlich Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.[^282]
 
 Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe bis zu drei Jahren oder Geldstrafe erkannt werden.
 
@@ -2545,11 +2548,11 @@ Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe bis zu drei
 
 #### Verbreiten menschlicher Krankheiten
 
-###### Art. 167[^280]
+###### Art. 167[^283]
 
 Wer aus gemeiner Gesinnung eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Freiheitsstrafe von einem bis zu fünf Jahren bestraft.
 
-#### Verbreiten einer Tierseuche<sup>[^281]</sup>
+#### Verbreiten einer Tierseuche<sup>[^284]</sup>
 
 ###### Art. 168
 
@@ -2569,7 +2572,7 @@ Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist d
 
 #### Störung des <br>öffentlichen <br>Verkehrs
 
-###### Art. 169a[^282]
+###### Art. 169a[^285]
 
 <sup>1.</sup> Wer vorsätzlich oder fahrlässig den öffentlichen Verkehr, namentlich den Verkehr auf der Strasse, auf dem Wasser oder in der Luft hindert, stört oder gefährdet und dadurch wissentlich Leib und Leben von Menschen in Gefahr bringt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2581,7 +2584,7 @@ Handelt der Täter fahrlässig, so wird er in leichten Fällen disziplinarisch b
 
 #### Störung des <br>Eisenbahnverkehrs
 
-###### Art. 170[^283]
+###### Art. 170[^286]
 
 <sup>1</sup> Wer vorsätzlich den Eisenbahnverkehr hindert, stört oder gefährdet und dadurch wissentlich Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, namentlich die Gefahr einer Entgleisung oder eines Zusammenstosses herbeiführt, wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 
@@ -2591,7 +2594,7 @@ Handelt der Täter fahrlässig, so wird er in leichten Fällen disziplinarisch b
 
 ###### Art. 171
 
-1.[^284] Wer vorsätzlich den Betrieb einer öffentlichen Verkehrsanstalt, namentlich den Eisenbahn-, Post-, Telegrafen- oder Telefonbetrieb hindert, stört oder gefährdet,
+1.[^287] Wer vorsätzlich den Betrieb einer öffentlichen Verkehrsanstalt, namentlich den Eisenbahn-, Post-, Telegrafen- oder Telefonbetrieb hindert, stört oder gefährdet,
 
 wer vorsätzlich den Betrieb einer zur allgemeinen Versorgung mit Wasser, Licht, Kraft oder Wärme dienenden Anstalt oder Anlage hindert, stört oder gefährdet,
 
@@ -2601,17 +2604,17 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 #### Öffentliche <br>Aufforderung <br>zu Verbrechen oder zur <br>Gewalttätigkeit
 
-###### Art. 171a[^285]
+###### Art. 171a[^288]
 
 <sup>1</sup> Wer öffentlich zu einem Verbrechen auffordert, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>1bis</sup> Die öffentliche Aufforderung zum Völkermord (Art. 108), der ganz oder teilweise in der Schweiz begangen werden soll, ist auch strafbar, wenn die Aufforderung im Ausland erfolgt.[^286]
+<sup>1bis</sup> Die öffentliche Aufforderung zum Völkermord (Art. 108), der ganz oder teilweise in der Schweiz begangen werden soll, ist auch strafbar, wenn die Aufforderung im Ausland erfolgt.[^289]
 
 <sup>2</sup> Wer öffentlich zu einem Vergehen mit Gewalttätigkeit gegen Menschen oder Sachen auffordert, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 #### Strafbare <br>Vorbereitungshandlungen
 
-###### Art. 171b[^287]
+###### Art. 171b[^290]
 
 <sup>1</sup>
 
@@ -2626,16 +2629,16 @@ Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer planm
 - g. Raub (Art. 132);
 - h. Freiheitsberaubung und Entführung (Art. 151*a*);
 - i. Geiselnahme (Art. 151*c*);
-- i<sup>bis</sup>.[^288] Verschwindenlassen (Art. 151*d*);
-- j. Brandstiftung (Art. 160).[^289]
+- i<sup>bis</sup>.[^291] Verschwindenlassen (Art. 151*d*);
+- j. Brandstiftung (Art. 160).[^292]
 
 <sup>2</sup> Führt der Täter aus eigenem Antrieb die Vorbereitungshandlung nicht zu Ende, so bleibt er straflos.
 
-<sup>3</sup> Strafbar ist auch, wer die Vorbereitungshandlung im Ausland begeht, wenn die beabsichtigten strafbaren Handlungen in der Schweiz verübt werden sollen. Artikel 10 Absatz 2 ist anwendbar.[^290]
+<sup>3</sup> Strafbar ist auch, wer die Vorbereitungshandlung im Ausland begeht, wenn die beabsichtigten strafbaren Handlungen in der Schweiz verübt werden sollen. Artikel 10 Absatz 2 ist anwendbar.[^293]
 
-#### Diskriminierung und Aufruf zu Hass[^291]
+#### Diskriminierung und Aufruf zu Hass[^294]
 
-###### Art. 171c[^292]
+###### Art. 171c[^295]
 
 <sup>1</sup> Wer öffentlich gegen eine Person oder eine Gruppe von Personen wegen ihrer Rasse, Ethnie, Religion oder sexuellen Orientierung zu Hass oder zu Diskriminierung aufruft,
 
@@ -2647,7 +2650,7 @@ wer öffentlich durch Wort, Schrift, Bild, Gebärden, Tätlichkeiten oder in and
 
 wer eine von ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person oder einer Gruppe von Personen wegen ihrer Rasse, Ethnie, Religion oder sexuellen Orientierung verweigert,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^293]
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^296]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
@@ -2655,7 +2658,7 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^293]
 
 #### Urkundenfälschung
 
-###### Art. 172[^294]
+###### Art. 172[^297]
 
 <sup>1.</sup> Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,
 
@@ -2669,7 +2672,7 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 #### Erschleichung <br>einer falschen <br>Beurkundung
 
-###### Art. 173[^295]
+###### Art. 173[^298]
 
 Wer durch Täuschung bewirkt, dass sein Vorgesetzter, ein Beamter oder eine Person öffentlichen Glaubens eine rechtlich erhebliche Tatsache unrichtig beurkundet, namentlich eine falsche Unterschrift oder eine unrichtige Abschrift beglaubigt,
 
@@ -2679,15 +2682,15 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 #### Unterdrückung von Urkunden
 
-###### Art. 174[^296]
+###### Art. 174[^299]
 
 Wer eine Urkunde, über die er nicht allein verfügen darf, beschädigt, vernichtet, beiseite schafft oder entwendet, in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 #### Gemeinsame <br>Bestimmungen
 
-###### Art. 175[^297]
+###### Art. 175[^300]
 
-<sup>1</sup> Urkunden sind Schriften, die bestimmt und geeignet sind, oder Zeichen, die bestimmt sind, eine Tatsache von rechtlicher Bedeutung zu beweisen. Die Aufzeichnung auf Bild- und Datenträgern steht der Schriftform gleich, sofern sie demselben Zweck dient.[^298]
+<sup>1</sup> Urkunden sind Schriften, die bestimmt und geeignet sind, oder Zeichen, die bestimmt sind, eine Tatsache von rechtlicher Bedeutung zu beweisen. Die Aufzeichnung auf Bild- und Datenträgern steht der Schriftform gleich, sofern sie demselben Zweck dient.[^301]
 
 <sup>2</sup> Öffentliche Urkunden sind die von einer Behörde, die von einem Beamten kraft seines Amtes und die von einer Person öffentlichen Glaubens in dieser Eigenschaft ausgestellten Urkunden. Nicht als öffentliche Urkunden gelten Schriftstücke, die von der Verwaltung der wirtschaftlichen Unternehmungen und Monopolbetriebe des Staates oder anderer öffentlich-rechtlicher Körperschaften und Anstalten in zivilrechtlichen Geschäften ausgestellt werden.
 
@@ -2699,9 +2702,9 @@ Wer eine Urkunde, über die er nicht allein verfügen darf, beschädigt, vernich
 
 ###### Art. 176
 
-<sup>1</sup> Wer jemanden der Strafverfolgung, dem Strafvollzug oder dem Vollzug einer der in den Artikeln 59–61, 63 und 64 des Strafgesetzbuches[^299] vorgesehenen Massnahmen entzieht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^300]
+<sup>1</sup> Wer jemanden der Strafverfolgung, dem Strafvollzug oder dem Vollzug einer der in den Artikeln 59–61, 63 und 64 des Strafgesetzbuches[^302] vorgesehenen Massnahmen entzieht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^303]
 
-<sup>1bis</sup> Ebenso wird bestraft, wer jemanden, der im Ausland wegen eines Verbrechens nach Artikel 59 dieses Gesetzes verfolgt wird oder verurteilt wurde, der dortigen Strafverfolgung oder dem dortigen Vollzug einer Freiheitsstrafe oder einer Massnahme im Sinne der Artikel 59‑61, 63 und 64 des Strafgesetzbuches entzieht.[^301]
+<sup>1bis</sup> Ebenso wird bestraft, wer jemanden, der im Ausland wegen eines Verbrechens nach Artikel 59 dieses Gesetzes verfolgt wird oder verurteilt wurde, der dortigen Strafverfolgung oder dem dortigen Vollzug einer Freiheitsstrafe oder einer Massnahme im Sinne der Artikel 59‑61, 63 und 64 des Strafgesetzbuches entzieht.[^304]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
@@ -2711,7 +2714,7 @@ Wer eine Urkunde, über die er nicht allein verfügen darf, beschädigt, vernich
 
 ###### Art. 177
 
-1.[^302] Wer mit Gewalt, Drohung oder List einen Arrestanten, einen Verhafteten, einen Gefangenen oder einen andern auf amtliche Anordnung in eine Anstalt Eingewiesenen befreit oder ihm zur Flucht behilflich ist, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+1.[^305] Wer mit Gewalt, Drohung oder List einen Arrestanten, einen Verhafteten, einen Gefangenen oder einen andern auf amtliche Anordnung in eine Anstalt Eingewiesenen befreit oder ihm zur Flucht behilflich ist, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 <sup>2.</sup> Wird die Tat von einem zusammengerotteten Haufen begangen, so wird jeder, der an der Zusammenrottung teilnimmt, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2719,7 +2722,7 @@ Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit Freiheitsst
 
 #### Falsche <br>Anschuldigung
 
-###### Art. 178[^303]
+###### Art. 178[^306]
 
 <sup>1.</sup> Wer einen Nichtschuldigen wider besseres Wissen bei einer militärischen oder bürgerlichen Stelle eines Verbrechens oder Vergehens beschuldigt, in der Absicht, eine Strafverfolgung gegen ihn herbeizuführen,
 
@@ -2731,15 +2734,15 @@ wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 
 #### Falsches <br>Zeugnis. Falsches Gutachten. <br>Falsche Übersetzung
 
-###### Art. 179[^304]
+###### Art. 179[^307]
 
 <sup>1</sup> Wer in einem Militärstrafverfahren als Zeuge, Sachverständiger, Übersetzer oder Dolmetscher zur Sache falsch aussagt, einen falschen Befund oder ein falsches Gutachten abgibt oder falsch übersetzt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-<sup>2</sup> Bezieht sich die falsche Äusserung auf Tatsachen, die für die richterliche Entscheidung unerheblich sind, so ist die Strafe Geldstrafe.[^305]
+<sup>2</sup> Bezieht sich die falsche Äusserung auf Tatsachen, die für die richterliche Entscheidung unerheblich sind, so ist die Strafe Geldstrafe.[^308]
 
 #### Strafmilderungen
 
-###### Art. 179a[^306]
+###### Art. 179a[^309]
 
 <sup>1</sup> Berichtigt der Täter seine falsche Anschuldigung (Art. 178) oder seine falsche Aussage (Art. 179) aus eigenem Antrieb und bevor durch sie ein Rechtsnachteil für einen andern entstanden ist, so kann der Richter die Strafe mildern (Art. 42*a*) oder von einer Bestrafung Umgang nehmen.
 
@@ -2747,11 +2750,11 @@ wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 
 #### Verfahren vor internationalen Gerichten
 
-###### Art. 179b[^307]
+###### Art. 179b[^310]
 
 Die Artikel 179 und 179*a* finden auch Anwendung auf Verfahren vor internationalen Gerichten, deren Zuständigkeit die Schweiz als verbindlich anerkennt.
 
-# Zweites Buch:[^308] Disziplinarstrafordnung
+# Zweites Buch:[^311] Disziplinarstrafordnung
 
 ## Erster Abschnitt: Allgemeine Bestimmungen
 
@@ -2773,7 +2776,7 @@ Dem Disziplinarfehler gleichgestellt sind:
 
 - a. leichte Fälle von Straftaten, für die das erste Buch disziplinarische Bestrafung vorsieht;
 - b. leichte Fälle von Widerhandlungen gegen die Gesetzgebung des Bundes über den Strassenverkehr gemäss den Bestimmungen von Artikel 218 Absatz 3;
-- c. Widerhandlungen gegen das BetmG[^309] gemäss den Bestimmungen von Artikel 218 Absatz 4.
+- c. Widerhandlungen gegen das BetmG[^312] gemäss den Bestimmungen von Artikel 218 Absatz 4.
 
 ### Strafbarkeit
 
@@ -2809,7 +2812,7 @@ Dem Disziplinarfehler gleichgestellt sind:
 
 <sup>1</sup> Der Disziplinarstrafordnung ist unterstellt, wer dem Militärstrafrecht untersteht.
 
-<sup>2</sup> Die disziplinarische Verantwortlichkeit der Angehörigen des Grenzwachtkorps richtet sich nach den Bestimmungen des Bundespersonalgesetzes vom 24. März 2000[^310] und der Bundespersonalverordnung vom 3. Juli 2001[^311] sowie nach den Vorschriften des entsprechenden Reglements der Oberzolldirektion.
+<sup>2</sup> Die disziplinarische Verantwortlichkeit der Angehörigen des Grenzwachtkorps richtet sich nach den Bestimmungen des Bundespersonalgesetzes vom 24. März 2000[^313] und der Bundespersonalverordnung vom 3. Juli 2001[^314] sowie nach den Vorschriften des entsprechenden Reglements der Oberzolldirektion.
 
 ### Verfolgungsverjährung
 
@@ -2821,11 +2824,11 @@ Dem Disziplinarfehler gleichgestellt sind:
 
 ### Vollstreckungsverjährung
 
-###### Art. 185
+###### Art. 185[^315]
 
-<sup>1</sup> Die Vollstreckung einer Disziplinarstrafe verjährt zwölf Monate nach ihrer rechtskräftigen Verfügung.
+<sup>1</sup> Die Vollstreckung einer Disziplinarbusse verjährt drei Jahre nach ihrer rechtskräftigen Verfügung.
 
-<sup>2</sup> Während eines Rechtsmittelverfahrens gegen einen Bussenumwandlungsentscheid ruht die Vollstreckungsverjährung. Wird am Ende des Rechtsmittelverfahrens die Busse in Arrest umgewandelt, so verjährt die Vollstreckung zwölf Monate nach dem rechtskräftigen Umwandlungsentscheid.
+<sup>2</sup> Die Vollstreckung der übrigen Disziplinarstrafen verjährt zwölf Monate nach ihrer rechtskräftigen Verfügung.
 
 ## Zweiter Abschnitt: Disziplinarstrafen
 
@@ -2868,7 +2871,7 @@ Eine Disziplinarbusse kann für alle Disziplinarfehler ausgesprochen werden. Sie
 
 <sup>4</sup> Die Frist zur Bezahlung von Disziplinarbussen beträgt ab Eintritt der Rechtskraft zwei Monate.
 
-<sup>5</sup> Bei Nichtbezahlung werden Disziplinarbussen in Arrest umgewandelt. Dabei werden 100 Franken einem Tag Arrest gleichgesetzt.
+<sup>5</sup> Werden Disziplinarbussen nicht fristgerecht bezahlt, so ordnet die Vollzugsbehörde die Betreibung an, wenn davon ein Ergebnis zu erwarten ist. Sind die Disziplinarbussen auf dem Betreibungsweg uneinbringlich, so werden sie in Arrest umgewandelt. Dabei werden 100 Franken einem Tag Arrest gleichgesetzt. Der Arrest entfällt, soweit die Disziplinarbussen nachträglich bezahlt werden.[^316]
 
 <sup>6</sup> Für den Umwandlungsentscheid ist die Militärbehörde zuständig, die die Disziplinarbusse verfügt hat. Vom Truppenkommandanten verfügte Disziplinarbussen werden von der Militärbehörde des Vollzugskantons umgewandelt.
 
@@ -2909,6 +2912,8 @@ Eine Disziplinarbusse kann für alle Disziplinarfehler ausgesprochen werden. Sie
 <sup>2</sup> Der Arrest kann in den Formen der Halbgefangenschaft vollzogen werden. Der Arrestant setzt dabei seine Arbeit oder Ausbildung fort und verbringt die Ruhe- und Freizeit am Vollzugsort.
 
 <sup>3</sup> Der Vollzug des Arrests in Strafanstalten oder Untersuchungsgefängnissen ist nur zulässig, wenn eine eindeutige Trennung zwischen Arrestvollzug und Strafvollzug gewährleistet ist.
+
+<sup>4</sup> Verfügt der Wohnsitzkanton über zu wenige geeignete Mittel, um den Arrest vor Eintritt der Vollstreckungsverjährung zu vollziehen, so kann er den Chef der Armee um Unterstützung mit Mitteln der Militärverwaltung oder der Armee ersuchen. Eine Unterstützung darf nur bewilligt werden, wenn dadurch die Erfüllung der Aufgaben der Militärverwaltung oder der Armee nicht beeinträchtigt wird.[^317]
 
 ### Einziehung
 
@@ -3036,7 +3041,7 @@ Der Bundesrat regelt die Strafbefugnisse:
 
 <sup>1</sup> Wer bei einem Disziplinarfehler ertappt wird, kann von jedem Vorgesetzten, jedem Ranghöheren und jedem militärischen Polizei- oder Kontrollorgan zur Feststellung der Personalien und des Sachverhalts angehalten werden.
 
-<sup>2</sup> Die Anhaltung und die vorläufige Festnahme nach den Artikeln 54‑55*a* des Militärstrafprozesses vom 23. März 1979[^312] bleiben vorbehalten.
+<sup>2</sup> Die Anhaltung und die vorläufige Festnahme nach den Artikeln 54‑55*a* des Militärstrafprozesses vom 23. März 1979[^318] bleiben vorbehalten.
 
 ### Inhalt und Eröffnung der Strafverfügung
 
@@ -3097,7 +3102,7 @@ Einträge in der Strafkontrolle dürfen nur bekannt gegeben werden:
 
 <sup>7</sup> Disziplinarstrafen gegenüber Offizieren sind der unmittelbar vorgesetzten Kommandostelle des strafenden Kommandanten zu melden.
 
-## Fünfter Abschnitt: Rechtsmittel[^313]
+## Fünfter Abschnitt: Rechtsmittel[^319]
 
 ### 1. Disziplinarbeschwerde.
 
@@ -3178,7 +3183,7 @@ Der Beschwerdeentscheid darf die ausgesprochene Strafe nicht verschärfen. Er ka
 
 ###### Art. 210
 
-<sup>1</sup> Für das Verfahren vor dem Ausschuss des Militärappellationsgerichts und vor dem Militärkassationsgericht gelten sinngemäss die Vorschriften des Militärstrafprozesses vom 23. März 1979[^314] über die Öffentlichkeit und die Sitzungspolizei (Art. 48–50) sowie über die Vorbereitung der Hauptverhandlung, die Hauptverhandlung und das Urteil (Art. 124–154). Die Artikel 127, 131, 148 Absatz 3, 149 Absatz 1 und 150 des Militärstrafprozesses vom 23. März 1979 sind nicht anwendbar. Für Säumnisfolgen gilt sinngemäss Artikel 179 des Militärstrafprozesses vom 23. März 1979.
+<sup>1</sup> Für das Verfahren vor dem Ausschuss des Militärappellationsgerichts und vor dem Militärkassationsgericht gelten sinngemäss die Vorschriften des Militärstrafprozesses vom 23. März 1979[^320] über die Öffentlichkeit und die Sitzungspolizei (Art. 48–50) sowie über die Vorbereitung der Hauptverhandlung, die Hauptverhandlung und das Urteil (Art. 124–154). Die Artikel 127, 131, 148 Absatz 3, 149 Absatz 1 und 150 des Militärstrafprozesses vom 23. März 1979 sind nicht anwendbar. Für Säumnisfolgen gilt sinngemäss Artikel 179 des Militärstrafprozesses vom 23. März 1979.
 
 <sup>2</sup> Der Beschwerdeführer kann sich verbeiständen lassen. Die Verpflichtung zum persönlichen Erscheinen richtet sich nach Artikel 130 Absatz 3 des Militärstrafprozesses vom 23. März 1979.
 
@@ -3230,7 +3235,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 # Drittes Buch: Einführung und Anwendung des Gesetzes
 
-## Erster Titel:[^315] Verhältnis dieses Gesetzes zum bisherigen Recht
+## Erster Titel:[^321] Verhältnis dieses Gesetzes zum bisherigen Recht
 
 ### Vollzug früherer Urteile
 
@@ -3240,7 +3245,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 <sup>2</sup> Bedroht das neue Recht die Tat, für welche nach bisherigem Recht eine Verurteilung erfolgt ist, nicht mit Strafe, so wird die ausgesprochene Strafe oder Massnahme nicht mehr vollzogen.
 
-<sup>3</sup> Die Bestimmungen des Strafgesetzbuches[^316] über das Vollzugsregime von Strafen und Massnahmen sowie über die Rechte und Pflichten des Gefangenen sind auch auf Täter anwendbar, die nach bisherigem Recht verurteilt wurden.
+<sup>3</sup> Die Bestimmungen des Strafgesetzbuches[^322] über das Vollzugsregime von Strafen und Massnahmen sowie über die Rechte und Pflichten des Gefangenen sind auch auf Täter anwendbar, die nach bisherigem Recht verurteilt wurden.
 
 ### Verjährung
 
@@ -3254,31 +3259,31 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 *Aufgehoben*
 
-## Zweiter Titel: Gerichtsbarkeit[^317]
+## Zweiter Titel: Gerichtsbarkeit[^323]
 
 ### Militärgerichtsbarkeit
 
-###### Art. 218[^318]
+###### Art. 218[^324]
 
-<sup>1</sup> Untersteht eine Person dem Militärstrafrecht, so ist sie unter Vorbehalt der Artikel 9 und 9*a* der Militärgerichtsbarkeit unterworfen.[^319]
+<sup>1</sup> Untersteht eine Person dem Militärstrafrecht, so ist sie unter Vorbehalt der Artikel 9 und 9*a* der Militärgerichtsbarkeit unterworfen.[^325]
 
 <sup>2</sup> Diese Unterstellung gilt auch, wenn die strafbare Handlung im Ausland begangen wird.
 
 <sup>3</sup> Die dem Militärstrafrecht unterstehenden Personen sind ferner der Militärgerichtsbarkeit unterworfen, wenn sie bei einer militärischen Übung, bei einer dienstlichen Verrichtung der Truppe oder im Zusammenhang mit einer in diesem Gesetz vorgesehenen strafbaren Handlung eine Widerhandlung gegen die Gesetzgebung des Bundes über den Strassenverkehr begehen. Die Strafbestimmungen des zivilen Rechts sind anwendbar. In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>4</sup> Der Militärgerichtsbarkeit ist auch unterworfen, wer während der Dienstzeit unbefugt geringfügige Mengen von Betäubungsmitteln im Sinne von Artikel 1 des BetmG[^320] vorsätzlich konsumiert oder besitzt oder zum eigenen Konsum eine Widerhandlung gegen Artikel 19 BetmG begeht. Der Täter wird disziplinarisch bestraft.[^321]
+<sup>4</sup> Der Militärgerichtsbarkeit ist auch unterworfen, wer während der Dienstzeit unbefugt geringfügige Mengen von Betäubungsmitteln im Sinne von Artikel 1 des BetmG[^326] vorsätzlich konsumiert oder besitzt oder zum eigenen Konsum eine Widerhandlung gegen Artikel 19 BetmG begeht. Der Täter wird disziplinarisch bestraft.[^327]
 
 ### Bürgerliche <br>Gerichtsbarkeit
 
-###### Art. 219[^322]
+###### Art. 219[^328]
 
-<sup>1</sup> Unter Vorbehalt von Artikel 218 Absätze 3 und 4 bleiben die dem Militärstrafrecht unterstehenden Personen für strafbare Handlungen, die in diesem Gesetz nicht vorgesehen sind, der zivilen Strafgerichtsbarkeit unterworfen.[^323]
+<sup>1</sup> Unter Vorbehalt von Artikel 218 Absätze 3 und 4 bleiben die dem Militärstrafrecht unterstehenden Personen für strafbare Handlungen, die in diesem Gesetz nicht vorgesehen sind, der zivilen Strafgerichtsbarkeit unterworfen.[^329]
 
-<sup>2</sup> Steht die strafbare Handlung mit dem militärischen Dienstverhältnis des Täters im Zusammenhang, so kann die Verfolgung nur mit Ermächtigung des VBS[^324] erfolgen. Ist ein Oberbefehlshaber der Armee ernannt worden, so ist die Ermächtigung zur Verfolgung von diesem zu erteilen, wenn der Täter dem Armeekommando untersteht.
+<sup>2</sup> Steht die strafbare Handlung mit dem militärischen Dienstverhältnis des Täters im Zusammenhang, so kann die Verfolgung nur mit Ermächtigung des VBS[^330] erfolgen. Ist ein Oberbefehlshaber der Armee ernannt worden, so ist die Ermächtigung zur Verfolgung von diesem zu erteilen, wenn der Täter dem Armeekommando untersteht.
 
 ### Gerichtsbarkeit <br>bei Beteiligung von Zivilpersonen
 
-###### Art. 220[^325]
+###### Art. 220[^331]
 
 <sup>1</sup> Sind an einem rein militärischen Verbrechen oder Vergehen (Art. 61‑85) oder an einem Verbrechen oder Vergehen gegen die Landesverteidigung und gegen die Wehrkraft des Landes (Art. 86‑107) neben Personen, die dem Militärstrafrecht unterstehen, andere Personen beteiligt, so sind alle Beteiligten der Militärstrafgerichtsbarkeit unterworfen.
 
@@ -3294,7 +3299,7 @@ Ist jemand mehrerer strafbarer Handlungen beschuldigt, die teils der militärisc
 
 ### Gerichtsbarkeit <br>bei Völkermord, Verbrechen gegen die Menschlichkeit und Kriegsverbrechen
 
-###### Art. 221a[^326]
+###### Art. 221a[^332]
 
 <sup>1</sup> Sind an Völkermord, Verbrechen gegen die Menschlichkeit (sechster Abschnitt des zweiten Teils und Art. 114*a*) oder Kriegsverbrechen (sechster Abschnitt<sup>bis</sup> des zweiten Teils und Art. 114*a*) mehrere Personen beteiligt, die teils der militärischen und teils der zivilen Gerichtsbarkeit unterstehen, so kann der Bundesrat auf Antrag des Oberauditors oder des Bundesanwalts alle Personen entweder der zivilen oder der militärischen Gerichtsbarkeit unterstellen. In diesem Fall ist für alle Personen das gleiche Recht anwendbar.
 
@@ -3321,41 +3326,41 @@ Ist jemand mehrerer strafbarer Handlungen beschuldigt, die teils der militärisc
 
 ###### Art. 223
 
-<sup>1</sup> Anstände über die Zuständigkeit der militärischen und der zivilen Gerichtsbarkeit werden vom Bundesstrafgericht endgültig entschieden.[^327]
+<sup>1</sup> Anstände über die Zuständigkeit der militärischen und der zivilen Gerichtsbarkeit werden vom Bundesstrafgericht endgültig entschieden.[^333]
 
-<sup>2</sup> Das Bundesstrafgericht hebt Verfahren oder Urteile auf, die einen Übergriff der zivilen in die militärische Gerichtsbarkeit oder der militärischen in die zivile Gerichtsbarkeit enthalten. Es trifft nötigenfalls vorsorgliche Massnahmen.[^328]
+<sup>2</sup> Das Bundesstrafgericht hebt Verfahren oder Urteile auf, die einen Übergriff der zivilen in die militärische Gerichtsbarkeit oder der militärischen in die zivile Gerichtsbarkeit enthalten. Es trifft nötigenfalls vorsorgliche Massnahmen.[^334]
 
 <sup>3</sup> Die infolge des aufgehobenen Urteils vollzogene Strafe wird auf eine infolge des andern Urteils zu erstehende Strafe angerechnet.
 
-## Dritter Titel: Verfahren[^329]
+## Dritter Titel: Verfahren[^335]
 
-###### Art. 224[^330]
+###### Art. 224[^336]
 
-## Vierter Titel: Urteilsvollzug[^331]
+## Vierter Titel: Urteilsvollzug[^337]
 
-###### Art. 225[^332]
+###### Art. 225[^338]
 
-## Fünfter Titel: Strafregister[^333]
+## Fünfter Titel: Strafregister[^339]
 
 ### Strafregister
 
-###### Art. 226[^334]
+###### Art. 226[^340]
 
 <sup>1</sup> Die Verpflichtung zur Arbeitsleistung im öffentlichen Interesse gemäss Artikel 81 Absatz 3 oder 4 sowie Disziplinarstrafen werden nicht in das Strafregister eingetragen.
 
-<sup>2</sup> Im Übrigen gelten die Artikel 365–371 des Strafgesetzbuches[^335].
+<sup>2</sup> Im Übrigen gelten die Artikel 365–371 des Strafgesetzbuches[^341].
 
-###### Art. 227[^336]
+###### Art. 227[^342]
 
-## Sechster Titel: Rehabilitationsverfahren[^337]
+## Sechster Titel: Rehabilitationsverfahren[^343]
 
-### Art. 228<sup>─</sup>232[^338]
+### Art. 228<sup>─</sup>232[^344]
 
-## Siebter Titel:[^339] Begnadigung und Amnestie[^340]
+## Siebter Titel:[^345] Begnadigung und Amnestie[^346]
 
 ### 1. Begnadigung.
 
-#### Zulässigkeit<sup>[^341]</sup>
+#### Zulässigkeit<sup>[^347]</sup>
 
 ###### Art. 232a
 
@@ -3363,25 +3368,25 @@ Die Begnadigung ist zulässig bei allen durch rechtskräftiges Urteil ausgesproc
 
 #### Zuständigkeit
 
-###### Art. 232b[^342]
+###### Art. 232b[^348]
 
 Bei Urteilen nach dem Militärstrafgesetz wird das Recht der Begnadigung ausgeübt:
 
 - a. wenn ein Militärgericht geurteilt hat vom Bundesrat; nachdem ein General ernannt wurde, von diesem;
-- b.[^343] wenn das Bundesstrafgericht geurteilt hat, von der Bundesversammlung;
+- b.[^349] wenn das Bundesstrafgericht geurteilt hat, von der Bundesversammlung;
 - c. wenn eine kantonale Behörde geurteilt hat, von der Begnadigungsbehörde des Kantons.
 
 #### Begnadigungsgesuch
 
 ###### Art. 232c
 
-<sup>1</sup> Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzlichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner gestellt werden.[^344]
+<sup>1</sup> Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzlichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner gestellt werden.[^350]
 
 <sup>2</sup> Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit einem politischen Verbrechen oder Vergehen zusammenhängen, kann der Bundesrat oder die Kantonsregierung von sich aus das Begnadigungsverfahren aufnehmen.
 
 <sup>3</sup> Die Begnadigungsbehörde kann bestimmen, dass ein abgelehntes Begnadigungsgesuch vor Ablauf eines gewissen Zeitraumes nicht erneuert werden darf.
 
-<sup>4</sup> ...[^345]
+<sup>4</sup> …[^351]
 
 #### Wirkungen
 
@@ -3395,19 +3400,19 @@ Bei Urteilen nach dem Militärstrafgesetz wird das Recht der Begnadigung ausgeü
 
 ### 2. Amnestie
 
-###### Art. 232e[^346]
+###### Art. 232e[^352]
 
 <sup>1</sup> Die Bundesversammlung kann in Strafsachen, auf die dieses Gesetz Anwendung findet, eine Amnestie gewähren.
 
 <sup>2</sup> Durch die Amnestie wird die strafrechtliche Verfolgung bestimmter Taten oder Kategorien von Tätern ausgeschlossen und der Erlass entsprechender Strafen ausgesprochen.
 
-## Achter Titel: Ergänzende Bestimmungen und Schlussbestimmungen[^347]
+## Achter Titel: Ergänzende Bestimmungen und Schlussbestimmungen[^353]
 
-###### Art. 233[^348]
+###### Art. 233[^354]
 
 ### Verweisung auf aufgehobene <br>Bestimmungen
 
-###### Art. 234[^349]
+###### Art. 234[^355]
 
 Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch dieses Gesetz geändert oder aufgehoben werden, so sind diese Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
@@ -3417,8 +3422,8 @@ Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch dieses Gesetz g
 
 Vorbehalten bleiben:
 
-- 1. die Strafbestimmungen der Verordnung vom 7. Dezember 1925[^350] über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878[^351] über den Militärpflichtersatz, und andere Bestimmungen des militärpolizeilichen Übertretungsrechtes;
-- 2.[^352] das Disziplinarstrafrecht der Angehörigen des Grenzwachtkorps.
+- 1. die Strafbestimmungen der Verordnung vom 7. Dezember 1925[^356] über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878[^357] über den Militärpflichtersatz, und andere Bestimmungen des militärpolizeilichen Übertretungsrechtes;
+- 2.[^358] das Disziplinarstrafrecht der Angehörigen des Grenzwachtkorps.
 
 ### Dem Militärstrafrecht unterstelltes Personal
 
@@ -3428,7 +3433,7 @@ Vorbehalten bleiben:
 
 <sup>2</sup> Auf die dem Militärstrafrecht unterstellten Beamten, Angestellten und Arbeiter finden die Bestimmungen des ersten bis vierten Abschnittes des zweiten Teils des ersten Buchs dieses Gesetzes entsprechende Anwendung.
 
-###### Art. 236a[^353]
+###### Art. 236a[^359]
 
 ### Inkrafttreten
 
@@ -3436,29 +3441,29 @@ Vorbehalten bleiben:
 
 Dieses Gesetz tritt mit dem 1. Januar 1928 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 23. März 1979[^354]
+# Schlussbestimmungen der Änderung vom 23. März 1979[^360]
 
-<sup>1</sup> Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Artikeln 215, 216 Ziffer 2 und 217 Absatz 2.[^355]
+<sup>1</sup> Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Artikeln 215, 216 Ziffer 2 und 217 Absatz 2.[^361]
 
 <sup>2</sup> Wehrmänner, gegen die vor dem Inkrafttreten dieses Gesetzes eine militärgerichtliche Voruntersuchung eröffnet worden ist, bleiben für die betreffende strafbare Handlung dem Militärstrafrecht unterstellt, auch wenn nach dem neuen Recht das bürgerliche Strafrecht anwendbar wäre.
 
-# Schlussbestimmungen der Änderung vom 21. März 2003[^356]
+# Schlussbestimmungen der Änderung vom 21. März 2003[^362]
 
 1. Vollzug von Strafen
 
-<sup>1</sup> Artikel 40 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem Recht angeordnet wurde, anwendbar. Das Gericht kann anstelle der Freiheitsstrafe eine Geldstrafe (Art. 28–30) oder gemeinnützige Arbeit (Art. 31–33) anordnen.[^357]
+<sup>1</sup> Artikel 40 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem Recht angeordnet wurde, anwendbar. Das Gericht kann anstelle der Freiheitsstrafe eine Geldstrafe (Art. 28–30) oder gemeinnützige Arbeit (Art. 31–33) anordnen.[^363]
 
-<sup>2</sup> Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-Art. 38[^358]) und Landesverweisung auf Grund eines Strafurteils (alt-Art. 40[^359]) sind mit Inkrafttreten dieses Gesetzes aufgehoben.
+<sup>2</sup> Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-Art. 38[^364]) und Landesverweisung auf Grund eines Strafurteils (alt-Art. 40[^365]) sind mit Inkrafttreten dieses Gesetzes aufgehoben.
 
-<sup>3</sup> Die Bestimmungen des Strafgesetzbuches[^360] über den Vollzug von Freiheitsstrafen (Art. 74–85, 91, 92 des Strafgesetzbuches) sowie über die Bewährungshilfe, die Weisungen und die freiwillige soziale Betreuung (Art. 93–96 des Strafgesetzbuches) sind auch auf die Täter anwendbar, die nach bisherigem Recht verurteilt wurden.
+<sup>3</sup> Die Bestimmungen des Strafgesetzbuches[^366] über den Vollzug von Freiheitsstrafen (Art. 74–85, 91, 92 des Strafgesetzbuches) sowie über die Bewährungshilfe, die Weisungen und die freiwillige soziale Betreuung (Art. 93–96 des Strafgesetzbuches) sind auch auf die Täter anwendbar, die nach bisherigem Recht verurteilt wurden.
 
 2. Strafregister
 
 <sup>1</sup> Die Bestimmungen des Strafgesetzbuches über das Strafregister (Art. 365–371 des Strafgesetzbuches) sind auch auf Urteile anwendbar, die auf Grund des bisherigen Rechts ergangen sind.
 
-<sup>2</sup> Nach bisherigem Recht gelöschte Eintragungen erscheinen nicht mehr im Strafregisterauszug für Privatpersonen.[^361]
+<sup>2</sup> Nach bisherigem Recht gelöschte Eintragungen erscheinen nicht mehr im Strafregisterauszug für Privatpersonen.[^367]
 
-# Übergangsbestimmung zur Änderung vom 19. Juni 2015[^362]
+# Übergangsbestimmung zur Änderung vom 19. Juni 2015[^368]
 
 Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat nach bisherigem Recht zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt, so ist der Aufschub des Vollzugs einer Strafe (Art. 36 Abs. 1) nur zulässig, wenn besonders günstige Umstände vorliegen.
 
@@ -3585,242 +3590,248 @@ Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat nach bisherigem R
 [^121]: Ausdruck gemäss Ziff. II 1 Abs. 16 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
 [^122]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
 [^123]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^124]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^124]: Fassung gemäss Anhang 1 Ziff. 9 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 232, 750; BBl 2017 2953).
 [^125]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
 [^126]: Heute: Art. 81.
 [^127]: Ausdruck gemäss Ziff. II 1 Abs. 11 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
 [^128]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 [^129]: Fassung des zweiten Abs. gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 IIV184).
 [^130]: Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-[^131]: Fassung gemäss Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
-[^132]: Eingefügt durch Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung) (AS 2004 921; BBl 2002 7859). Fassung gemäss Ziff. I 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^133]: SR 824.0
-[^134]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^135]: Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-[^136]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^137]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
-[^138]: Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^139]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^140]: Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-[^141]: Ausdruck gemäss Ziff. II 1 Abs. 5 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^142]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
-[^143]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^144]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^145]: Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
-[^146]: Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
-[^147]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^148]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^149]: Ausdruck gemäss Ziff. II 1 Abs. 17 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^150]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^151]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^152]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^153]: Ausdruck gemäss Ziff. II 1 Abs. 19 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^154]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^155]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^156]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^157]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^158]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^159]: Ausdruck gemäss Ziff. II 1 Abs. 20 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^160]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^161]: Ausdruck gemäss Ziff. II 1 Abs. 3 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^162]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^163]: Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^164]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^131]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^132]: Fassung gemäss Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
+[^133]: Eingefügt durch Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung) (AS 2004 921; BBl 2002 7859). Fassung gemäss Ziff. I 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^134]: SR 824.0
+[^135]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^136]: Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
+[^137]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^138]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^139]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
+[^140]: Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^141]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^142]: Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
+[^143]: Ausdruck gemäss Ziff. II 1 Abs. 5 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^144]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^145]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
+[^146]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^147]: Fassung gemäss Ziff. II 2 des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^148]: Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^149]: Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^150]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
+[^151]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
+[^152]: Ausdruck gemäss Ziff. II 1 Abs. 17 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^153]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^154]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
+[^155]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
+[^156]: Ausdruck gemäss Ziff. II 1 Abs. 19 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^157]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^158]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^159]: Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
+[^160]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^161]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
+[^162]: Ausdruck gemäss Ziff. II 1 Abs. 20 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^163]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
+[^164]: Ausdruck gemäss Ziff. II 1 Abs. 3 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
 [^165]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^166]: Ausdruck gemäss Ziff. II 1 Abs. 21 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^167]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
-[^168]: Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
-[^169]: Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^170]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^171]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^172]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^173]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^166]: Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
+[^167]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^168]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^169]: Ausdruck gemäss Ziff. II 1 Abs. 21 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^170]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
+[^171]: Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^172]: Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
+[^173]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
 [^174]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^175]: Genfer Abk. vom 12. Aug. 1949 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte im Felde (GA I), SR 0.518.12; Genfer Abk. vom 12. Aug. 1949 zur Verbesserung des Loses der Verwundeten, Kranken und Schiffbrüchigen der bewaffneten Kräfte zur See (GA II), SR 0.518.23; Genfer Abk. vom 12. Aug. 1949 über die Behandlung der Kriegsgefangenen (GA III), SR 0.518.42; Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (GA IV), SR 0.518.51.
+[^175]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 [^176]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^177]: SR 0.120
-[^178]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^179]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^180]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^177]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^178]: Genfer Abk. vom 12. Aug. 1949 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte im Felde (GA I), SR 0.518.12; Genfer Abk. vom 12. Aug. 1949 zur Verbesserung des Loses der Verwundeten, Kranken und Schiffbrüchigen der bewaffneten Kräfte zur See (GA II), SR 0.518.23; Genfer Abk. vom 12. Aug. 1949 über die Behandlung der Kriegsgefangenen (GA III), SR 0.518.42; Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (GA IV), SR 0.518.51.
+[^179]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^180]: SR 0.120
 [^181]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^182]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^183]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^182]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^183]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 [^184]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^185]: SR 170.32
-[^186]: SR 171.10
-[^187]: SR 172.010
-[^188]: SR 173.110
-[^189]: SR 173.32
-[^190]: SR 173.41
-[^191]: SR 173.71
-[^192]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^193]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^194]: Aufgehoben durch Ziff. I des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^195]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^196]: Ausdruck gemäss Ziff. II 1 Abs. 22 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^197]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^198]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^199]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^200]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^201]: Aufgehoben durch Ziff. II des BG vom 23. Juni 1989, mit Wirkung seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^202]: Aufgehoben durch Ziff. II des BG vom 23. Juni 1989, mit Wirkung seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^203]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 1967, mit Wirkung seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
+[^185]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^186]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^187]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^188]: SR 170.32
+[^189]: SR 171.10
+[^190]: SR 172.010
+[^191]: SR 173.110
+[^192]: SR 173.32
+[^193]: SR 173.41
+[^194]: SR 173.71
+[^195]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^196]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^197]: Aufgehoben durch Ziff. I des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
+[^198]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^199]: Ausdruck gemäss Ziff. II 1 Abs. 22 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^200]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^201]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^202]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^203]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 [^204]: Aufgehoben durch Ziff. II des BG vom 23. Juni 1989, mit Wirkung seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^205]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^206]: Eingefügt durch Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^207]: Ausdruck gemäss Ziff. II 1 Abs. 6 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^208]: In den Art. 129–137b, in der Fassung der Änd. vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290 Ziff. II), ist die ursprüngliche Reihenfolge der Tatbestände nicht mehr eingehalten.
-[^209]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^210]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^211]: Ausdruck gemäss Ziff. II 1 Abs. 7 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^205]: Aufgehoben durch Ziff. II des BG vom 23. Juni 1989, mit Wirkung seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^206]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 1967, mit Wirkung seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
+[^207]: Aufgehoben durch Ziff. II des BG vom 23. Juni 1989, mit Wirkung seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^208]: Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^209]: Eingefügt durch Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^210]: Ausdruck gemäss Ziff. II 1 Abs. 6 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^211]: In den Art. 129–137b, in der Fassung der Änd. vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290 Ziff. II), ist die ursprüngliche Reihenfolge der Tatbestände nicht mehr eingehalten.
 [^212]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^213]: Ausdruck gemäss Ziff. II 1 Abs. 14 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^214]: Ausdruck gemäss Ziff. II 1 Abs. 8 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^215]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^216]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^217]: Fassung erstes Lemma gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^218]: Ausdruck gemäss Ziff. II 1 Abs. 10 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^213]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^214]: Ausdruck gemäss Ziff. II 1 Abs. 7 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^215]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^216]: Ausdruck gemäss Ziff. II 1 Abs. 14 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^217]: Ausdruck gemäss Ziff. II 1 Abs. 8 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^218]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 [^219]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^220]: Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^221]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^220]: Fassung erstes Lemma gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^221]: Ausdruck gemäss Ziff. II 1 Abs. 10 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
 [^222]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^223]: Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^224]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^225]: Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^226]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^227]: Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^228]: Strafdrohung neu festgelegt gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^223]: Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^224]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^225]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^226]: Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^227]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^228]: Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
 [^229]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
 [^230]: Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^231]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^232]: Aufgehoben durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, mit Wirkung seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^233]: Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
-[^234]: Eingefügt durch Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
-[^235]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 1287).
+[^231]: Strafdrohung neu festgelegt gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^232]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^233]: Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^234]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^235]: Aufgehoben durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, mit Wirkung seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 [^236]: Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
-[^237]: Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
+[^237]: Eingefügt durch Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
 [^238]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 1287).
-[^239]: Eingefügt durch Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
-[^240]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^241]: Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^242]: Eingefügt durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003 (AS 2006 3389; BBl 1999 1979). Aufgehoben durch Ziff. I 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), mit Wirkung seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^243]: Eingefügt durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^244]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^245]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^246]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1979 II 1).
-[^247]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^248]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^249]: Ausdruck gemäss Ziff. II 1 Abs. 24 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^250]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1979 II 1).
-[^251]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^252]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^253]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^254]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
-[^255]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^256]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^257]: Eingefügt durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1). Fassung gemäss Ziff. II des BG vom 22. März 2002 (Verjährung der Strafverfolgung), in Kraft seit 1. Okt. 2002 (AS 2002 2986; BBl 2002 2673 1649).
-[^258]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^259]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981, mit Wirkung seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
-[^260]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
-[^261]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
-[^262]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
-[^263]: Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^264]: Eingefügt durch Anhang 2 Ziff. 3 des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem Verschwindenlassen, in Kraft seit 1. Jan. 2017 (AS 2016 4687; BBl 2014 453).
-[^265]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^266]: Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009).
-[^267]: Ausdruck gemäss Ziff. II 1 Abs. 4 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
-[^268]: Aufgehoben durch Ziff. II des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der Partnerschaft), mit Wirkung seit 1. April 2004 (AS 2004 1403; BBl 2003 1909 1937).
-[^269]: Fassung gemäss Anhang Ziff. 22 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^270]: Aufgehoben durch Ziff. II des BG vom 21. März 1997, mit Wirkung seit 1. Sept. 1997 (AS 1997 1626; BBl 1996 IV 1318 1322).
-[^271]: Eingefügt durch Ziff. II des BG vom 21. März 1997 (AS 1997 1626; BBl 1996 IV 1318 1322). Aufgehoben durch Ziff. II des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im allgemeinen und bei Sexualdelikten an Kindern), mit Wirkung seit 1. Okt. 2002 (AS 2002 2993; BBl 2000 2943).
-[^272]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^273]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^274]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^275]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^276]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^277]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^278]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^279]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^280]: Fassung gemäss Art. 86 Ziff. 2 des Epidemiengesetzes vom 28. Sept. 2012 , in Kraft seit 1. Jan. 2016 (AS 2015 1435; BBl 2011 311).
-[^281]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^282]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
-[^283]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^284]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^285]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
-[^286]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^287]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
-[^288]: Eingefügt durch Anhang 2 Ziff. 3 des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem Verschwindenlassen, in Kraft seit 1. Jan. 2017 (AS 2016 4687; BBl 2014 453).
-[^289]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^290]: Fassung des Satzes gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^291]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 (Diskriminierung und Aufruf zu Hass aufgrund der sexuellen Orientierung), in Kraft seit 1. Juli 2020 (AS 2020 1609; BBl 2018 3773 5231).
-[^292]: Eingefügt durch Art. 2 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995 (AS 1994 2887; BBl 1992 III 269).
-[^293]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 (Diskriminierung und Aufruf zu Hass aufgrund der sexuellen Orientierung), in Kraft seit 1. Juli 2020 (AS 2020 1609; BBl 2018 3773 5231).
-[^294]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^295]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^296]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997)
-[^297]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997)
-[^298]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-[^299]: SR 311.0
-[^300]: Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^301]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1535; BBl 1980 I 1241). Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^302]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^303]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^304]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^305]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^306]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^307]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 (Rechtspflegedelikte vor internationalen Gerichten), in Kraft seit 1. Juli 2002 (AS 2002 1491 1492; BBl 2001 391).
-[^308]: Fassung gemäss Ziff. II des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
-[^309]: SR 812.121
-[^310]: SR 172.220.1
-[^311]: SR 172.220.111.3
-[^312]: SR 322.1
-[^313]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1, ParlG, SR 171.10).
-[^314]: SR 322.1
-[^315]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^316]: SR 311.0
-[^317]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^318]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
-[^319]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^320]: SR 812.121. Heute: von Art. 2 BetmG.
-[^321]: Eingefügt durch Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2512; BBl 1985 II 1009).
-[^322]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
-[^323]: Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2512; BBl 1985 II 1009).
-[^324]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^325]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^326]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^327]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^328]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^329]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^330]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^331]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^332]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^333]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^334]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
-[^335]: SR 311.0
-[^336]: Aufgehoben durch Ziff. I des BG vom 13. Juni 1941, mit Wirkung seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^239]: Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
+[^240]: Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
+[^241]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 1287).
+[^242]: Eingefügt durch Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
+[^243]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^244]: Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^245]: Eingefügt durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003 (AS 2006 3389; BBl 1999 1979). Aufgehoben durch Ziff. I 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), mit Wirkung seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^246]: Eingefügt durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^247]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
+[^248]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^249]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1979 II 1).
+[^250]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^251]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
+[^252]: Ausdruck gemäss Ziff. II 1 Abs. 24 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^253]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1979 II 1).
+[^254]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^255]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
+[^256]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
+[^257]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437; BBl 1949 II 137).
+[^258]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^259]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^260]: Eingefügt durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1). Fassung gemäss Ziff. II des BG vom 22. März 2002 (Verjährung der Strafverfolgung), in Kraft seit 1. Okt. 2002 (AS 2002 2986; BBl 2002 2673 1649).
+[^261]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^262]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981, mit Wirkung seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
+[^263]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
+[^264]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
+[^265]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
+[^266]: Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^267]: Eingefügt durch Anhang 2 Ziff. 3 des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem Verschwindenlassen, in Kraft seit 1. Jan. 2017 (AS 2016 4687; BBl 2014 453).
+[^268]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^269]: Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009).
+[^270]: Ausdruck gemäss Ziff. II 1 Abs. 4 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten Buches berücksichtigt.
+[^271]: Aufgehoben durch Ziff. II des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der Partnerschaft), mit Wirkung seit 1. April 2004 (AS 2004 1403; BBl 2003 1909 1937).
+[^272]: Fassung gemäss Anhang Ziff. 22 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^273]: Aufgehoben durch Ziff. II des BG vom 21. März 1997, mit Wirkung seit 1. Sept. 1997 (AS 1997 1626; BBl 1996 IV 1318 1322).
+[^274]: Eingefügt durch Ziff. II des BG vom 21. März 1997 (AS 1997 1626; BBl 1996 IV 1318 1322). Aufgehoben durch Ziff. II des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im allgemeinen und bei Sexualdelikten an Kindern), mit Wirkung seit 1. Okt. 2002 (AS 2002 2993; BBl 2000 2943).
+[^275]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^276]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^277]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^278]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^279]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^280]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^281]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^282]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^283]: Fassung gemäss Art. 86 Ziff. 2 des Epidemiengesetzes vom 28. Sept. 2012 , in Kraft seit 1. Jan. 2016 (AS 2015 1435; BBl 2011 311).
+[^284]: Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^285]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
+[^286]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^287]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^288]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
+[^289]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^290]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1535; BBl 1980 I 1241).
+[^291]: Eingefügt durch Anhang 2 Ziff. 3 des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem Verschwindenlassen, in Kraft seit 1. Jan. 2017 (AS 2016 4687; BBl 2014 453).
+[^292]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^293]: Fassung des Satzes gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^294]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 (Diskriminierung und Aufruf zu Hass aufgrund der sexuellen Orientierung), in Kraft seit 1. Juli 2020 (AS 2020 1609; BBl 2018 3773 5231).
+[^295]: Eingefügt durch Art. 2 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995 (AS 1994 2887; BBl 1992 III 269).
+[^296]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 (Diskriminierung und Aufruf zu Hass aufgrund der sexuellen Orientierung), in Kraft seit 1. Juli 2020 (AS 2020 1609; BBl 2018 3773 5231).
+[^297]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^298]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^299]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997)
+[^300]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997)
+[^301]: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^302]: SR 311.0
+[^303]: Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^304]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1535; BBl 1980 I 1241). Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^305]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^306]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^307]: Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^308]: Fassung gemäss Ziff. II 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^309]: Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^310]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 (Rechtspflegedelikte vor internationalen Gerichten), in Kraft seit 1. Juli 2002 (AS 2002 1491 1492; BBl 2001 391).
+[^311]: Fassung gemäss Ziff. II des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
+[^312]: SR 812.121
+[^313]: SR 172.220.1
+[^314]: SR 172.220.111.3
+[^315]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^316]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^317]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^318]: SR 322.1
+[^319]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1, ParlG, SR 171.10).
+[^320]: SR 322.1
+[^321]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^322]: SR 311.0
+[^323]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^324]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
+[^325]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^326]: SR 812.121. Heute: von Art. 2 BetmG.
+[^327]: Eingefügt durch Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2512; BBl 1985 II 1009).
+[^328]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212; BBl 1967 I 581).
+[^329]: Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2512; BBl 1985 II 1009).
+[^330]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^331]: Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^332]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesge-setzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^333]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^334]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^335]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^336]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
 [^337]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^338]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^339]: Eingefügt durch Ziff. II des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^340]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^341]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^342]: Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^343]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^344]: Fassung gemäss Anhang Ziff. 22 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^345]: Aufgehoben durch Ziff. I des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^346]: Eingefügt durch Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^338]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
+[^339]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^340]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
+[^341]: SR 311.0
+[^342]: Aufgehoben durch Ziff. I des BG vom 13. Juni 1941, mit Wirkung seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^343]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^344]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^345]: Eingefügt durch Ziff. II des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^346]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
 [^347]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^348]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^349]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1). Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^350]: [AS 41 755, 51 171. BS 5 398 Art. 92 Abs. 1]. Heute: die Strafbestimmungen der V vom 10. Dez. 2004 (SR 511.22).
-[^351]: [BS 5 565. AS 1959 2035 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (SR 661).
-[^352]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
-[^353]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 1352 1355; BBl 1987 II 1311). Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^354]: AS 1979 1037; BBl 1977 II 1
-[^355]: Art. 215 und 216 haben eine neue Fassung und Art. 217 ist aufgehoben.
-[^356]: AS 2006 3389; BBl 1999 1979
-[^357]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
-[^358]: AS 1975 55, 1979 1037
-[^359]: AS 1951 437
-[^360]: SR 311.0
-[^361]: Fassung gemäss Ziff. II des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689)
-[^362]: AS 2016 1249; BBl 2012 4721
+[^348]: Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
+[^349]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^350]: Fassung gemäss Anhang Ziff. 22 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^351]: Aufgehoben durch Ziff. I des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
+[^352]: Eingefügt durch Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^353]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^354]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^355]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1). Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^356]: [AS 41 755, 51 171. BS 5 398 Art. 92 Abs. 1]. Heute: die Strafbestimmungen der V vom 10. Dez. 2004 (SR 511.22).
+[^357]: [BS 5 565. AS 1959 2035 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (SR 661).
+[^358]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
+[^359]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 1352 1355; BBl 1987 II 1311). Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^360]: AS 1979 1037; BBl 1977 II 1
+[^361]: Art. 215 und 216 haben eine neue Fassung und Art. 217 ist aufgehoben.
+[^362]: AS 2006 3389; BBl 1999 1979
+[^363]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
+[^364]: AS 1975 55, 1979 1037
+[^365]: AS 1951 437
+[^366]: SR 311.0
+[^367]: Fassung gemäss Ziff. II des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689)
+[^368]: AS 2016 1249; BBl 2012 4721
