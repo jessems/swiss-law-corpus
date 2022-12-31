@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.125"
 title: "Besondere Studienordnung für den Master of Arts in Theater der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/132878/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23670"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ zu leiten und umzusetzen und dafür über eine angemessene Praxiserfahrung zu ve
 3 Dies wird unterstützt durch ein forschungsbasiertes Unterrichtsangebot, das die Tendenzen der Entwicklung der darstellenden Künste
 aufnimmt und in die individuelle Ausbildung integriert.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 1
 
@@ -129,7 +129,7 @@ und Aufgaben sowie das Bestehen der Aufnahmeprüfung sind Voraussetzung für die
 5 Eine nicht bestandene fachliche Eignungsabklärung kann einmal
 pro Studiengang wiederholt werden.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 3
 
@@ -217,7 +217,7 @@ des Moduls besucht worden sind.
 6 Geöffnete Lehrveranstaltungen werden nach der jeweiligen BSO
 des anbietenden Studiengangs bewertet.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 5
 
@@ -307,7 +307,7 @@ f. Vermittlungskompetenzen.
 4 Zuständig für Leistungsnachweise sind die Modulverantwortlichen. In Zweifelsfällen entscheiden die Praxisfeldverantwortlichen
 in Abstimmung mit der Studienleitung.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 7
 
@@ -399,7 +399,7 @@ b. Studienabsicht und Projektidee: Beschreibung einer praxisfeldspezifischen Fra
 und theoretisch-reflexive MA-Diplomthesis, die während des Studiums verfolgt wird,
 c. Lebenslauf,
 d. Motivationsschreiben für den Wechsel,
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 9
 
@@ -447,8 +447,8 @@ G. Diplom
 erreicht sowie alle Leistungsnachweise erbracht wurden.
 2 Von den 120 ECTS-Punkten müssen jeweils mindestens 112
 ECTS-Punkte an der ZHdK, 8 ECTS-Punkte an den Campus-Partnerschulen erworben werden.
-3 Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH
-in Theater mit Praxisfeld in [gewähltes Praxisfeld]» abgeschlossen.
+3 Der Masterstudiengang wird mit dem Titel «Master of Arts ZHdK
+in Theater mit Praxisfeld in [gewähltes Praxisfeld]» abgeschlossen.4
 
 H. Besonderes
 § 33. 1 Die ZHdK schliesst mit Theaterinstitutionen Koopera- Praktika, Gasttionsverträge für die Durchführung von freiwilligen Praktika für die tätigkeiten
@@ -465,7 +465,7 @@ Produzentin.
 3 Die ZHdK kann in einzelnen Fällen Koproduktionsverträge abschliessen. Die Leistungen, Verantwortlichkeiten und Rechte der jeweiligen Koproduzentinnen und -produzenten sind mit separaten Verträgen vor Produktionsbeginn zu regeln.
 4 Die Studierenden können am Gewinn beteiligt werden.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 11
 
@@ -489,6 +489,8 @@ Theater der Zürcher Hochschule der Künste vom 28. März 2012 ab.
 
 OS 73, 229; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 2 Inkrafttreten: 1. August 2018.
-3 LS 414.262.
+3 Obsolet.
+4 Fassung gemäss B vom 24. August 2022 (OS 77, 575; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
 
 12
