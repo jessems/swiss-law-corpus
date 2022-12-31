@@ -4,16 +4,16 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2004-729-20211201-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-729-20230101-fr-xml-11.xml"
 format: "akn"
 ---
 
 312.3
 
-Ordonnance<br>réglant la communication des décisions pénales prises par les autorités cantonales**[^1]**
+Ordonnance<br>réglant la communication des décisions pénales prises par les autorités cantonales[^1]
 
-du 10 novembre 2004 (Etat le 1<sup>er</sup> décembre 2021)
+du 10 novembre 2004 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -97,7 +97,7 @@ Annexe
 - 3. Loi fédérale du 25 mars 1954 concernant la protection de l’emblème et du nom de la Croix-Rouge, art. 10, al. 2 (RS *232.22*);
 - 4. Loi fédérale du 15 décembre 1961 concernant la protection des noms et emblèmes de l’Organisation des Nations Unies et d’autres organisations intergouvernementales, art. 9, al. 2 (RS *232.23*);
 - 5. Loi fédérale du 19 décembre 1986 contre la concurrence déloyale, art. 27, al. 2 (RS *241*);
-- 6. Loi fédérale du 15 juin 1934 sur la procédure pénale, art. 255 [PPF; <br> RS *3*295], en ce qui concerne les causes pénales transmises aux cantons en vertu des art. 18 et 18<sup>bis</sup> PPF;
+- 6. Loi fédérale du 15 juin 1934 sur la procédure pénale, art. 255 [PPF; RS *3*295], en ce qui concerne les causes pénales transmises aux cantons en vertu des art. 18 et 18<sup>bis</sup> PPF;
 - 7. Loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, art. 6, al. 1 (RS *312.4*);
 - 8. Loi fédérale du 22 mars 1974 sur le droit pénal administratif, art. 79, al. 2, en relation avec l’art. 74, al. 1, en ce qui concerne les causes pénales transmises aux cantons en vertu de l’art. 73, al. 1 (RS *313.0*);
 - 9. Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile, art. 70, al. 2[^28] [RO *2003*4187];
@@ -106,12 +106,13 @@ Annexe
 - 12. Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse, art. 15, al. 3 (RS *747.30*);
 - 13. Loi du 3 octobre 1951 sur les stupéfiants, art. 28, al. 2[^30] (RS *812.121*);
 - 14. Loi fédérale du 6 octobre 1995 sur le service civil, art. 78*a*, al. 1 (RS *824.0*);
-- 15. à 18 ...
+- 15. à 18. ...
 - 19. Loi du 29 avril 1998 sur l’agriculture, art. 166, al. 4 (RS *910.1*);
 - 20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS *922.0*);
 - 21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52, al. 1 [RS *10* 247];
 - 21<sup>bis</sup>. Loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24 (RS *221.302*);
 - 22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exportation, art. 16, al. 5 [RO *1959* 409][^31];
+- 22<sup>bis</sup>. Loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles, art. 20 (RS *941.42*);
 - 23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 2[^32] (RS *955.0*).
 
 [^1]: Tit. court abrogé par le ch. II 1 de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5999).
@@ -123,7 +124,7 @@ Annexe
 [^7]: Nouvelle teneur selon le ch. II 2 de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
 [^8]: RS 171.10
 [^9]: RS 170.32
-[^10]: Actuellement: Loi du 16 déc. 2005 sur les étrangers et l'intégration (RS 142.20).
+[^10]: Actuellement: Loi du 16 déc. 2005 sur les étrangers et l’intégration (RS 142.20).
 [^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^12]: Actuellement: L du 21 juin 2013 sur la protection des armoiries de la Suisse et des autres signes publics (RS 232.21).
 [^13]: Actuellement: L du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
@@ -137,7 +138,7 @@ Annexe
 [^21]: Introduit par l’annexe ch. II 4 de l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
 [^22]: Actuellement: LF du 17 juin 2011 sur la métrologie (RS 941.20).
 [^23]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^24]: Introduit par le ch. 1 de l’annexe à l’O du 19 mai 2010 sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, en vigueur depuis le 1er juil. 2010 (RO 2010 2631).
+[^24]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2010 sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, en vigueur depuis le 1er juil. 2010 (RO 2010 2631).
 [^25]: Nouvelle teneur selon l’annexe 1 ch. II 3 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^26]: RS 956.1
 [^27]: Nouvelle teneur selon l’annexe 1 ch. II 3 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
