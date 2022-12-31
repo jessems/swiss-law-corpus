@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2020-11-12"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/2766/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/3130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>du Grand Conseil
 
 (RGC)
 
-du 13.09.2001 (état 12.11.2020)
+du 13.09.2001 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -390,7 +390,7 @@ ordonne:
 
 ###### Art. 43 Commission de justice
 
-<sup>1</sup> La commission de justice, composée de 13 membres, contrôle, dans le cadre de la haute surveillance, la gestion des autorités judiciaires et du Ministère public. Elle soumet au Grand Conseil, après rapport du Conseil de la magistrature, ses propositions quant à l'élection des juges cantonaux et des procureurs membres du Bureau du Ministère public. \*
+<sup>1</sup> La commission de justice, composée de 13 membres, contrôle, dans le cadre de la haute surveillance, la gestion des autorités judiciaires et du Ministère public. Elle soumet au Grand Conseil, après rapport du Conseil de la magistrature, ses propositions quant à l'élection des juges cantonaux, des juges suppléants, des juges assesseurs et des procureurs membres du Bureau du Ministère public. \*
 
 <sup>2</sup> La commission de justice examine et préavise en outre:
 
@@ -1665,6 +1665,7 @@ RCV RO/AGS 2001 f 216 | d 221
 | 12.11.2020 | 12.11.2020 | Art. 144 al. 4 | modifié | RO/AGS 2020-115 |
 | 12.11.2020 | 12.11.2020 | Art. 144 al. 5 | modifié | RO/AGS 2020-115 |
 | 12.11.2020 | 12.11.2020 | Art. 151 | abrogé | RO/AGS 2020-115 |
+| 11.03.2022 | 01.01.2023 | Art. 43 al. 1 | modifié | RO/AGS 2022-102 |
 
 # Tableau des modifications par disposition
 
@@ -1739,6 +1740,7 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 38 al. 5 | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
 | Art. 42 al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 43 al. 1 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
+| Art. 43 al. 1 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 | Art. 43 al. 2, a) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 43 al. 2, a) | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 44 al. 2, c) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |

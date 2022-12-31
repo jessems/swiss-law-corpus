@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2020-11-12"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/2766/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/3130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>des Grossen Rates
 
 (RGR)
 
-vom 13.09.2001 (Stand 12.11.2020)
+vom 13.09.2001 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -390,7 +390,7 @@ verordnet:
 
 ###### Art. 43 Justizkommission
 
-<sup>1</sup> Die aus 13 Mitgliedern bestehende Justizkommission kontrolliert als Oberaufsicht die Geschäftsführung der Gerichtsbehörden und der Staatsanwaltschaft. Gestützt auf den Bericht des Justizrates unterbreitet sie dem Grossen Rat ihre Vorschläge hinsichtlich der Wahl der Kantonsrichter und der Staatsanwälte, die Mitglied des Büros der Staatsanwaltschaft sind. \*
+<sup>1</sup> Die aus 13 Mitgliedern bestehende Justizkommission kontrolliert als Oberaufsicht die Geschäftsführung der Gerichtsbehörden und der Staatsanwaltschaft. Gestützt auf den Bericht des Justizrates unterbreitet sie dem Grossen Rat ihre Vorschläge hinsichtlich der Wahl der Kantonsrichter, der Ersatzrichter, der Beisitzer und der Staatsanwälte, die Mitglied des Büros der Staatsanwaltschaft sind. \*
 
 <sup>2</sup> Die Justizkommission prüft und begutachtet unter anderem:
 
@@ -1665,6 +1665,7 @@ CSW RO/AGS 2001 f 216 | d 221
 | 12.11.2020 | 12.11.2020 | Art. 144 Abs. 4 | geändert | RO/AGS 2020-115 |
 | 12.11.2020 | 12.11.2020 | Art. 144 Abs. 5 | geändert | RO/AGS 2020-115 |
 | 12.11.2020 | 12.11.2020 | Art. 151 | aufgehoben | RO/AGS 2020-115 |
+| 11.03.2022 | 01.01.2023 | Art. 43 Abs. 1 | geändert | RO/AGS 2022-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1739,6 +1740,7 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 38 Abs. 5 | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
 | Art. 42 Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 43 Abs. 1 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
+| Art. 43 Abs. 1 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 | Art. 43 Abs. 2, a) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 43 Abs. 2, a) | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 44 Abs. 2, c) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
