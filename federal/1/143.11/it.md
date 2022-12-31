@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordinanza del 20 settembre 2002 sui documenti d'identità dei cittadini svizzeri (Ordinanza sui documenti d'identità, ODI)"
 short: "ODI"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220601-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui documenti d’identità dei cittadini svizzeri
 
 (Ordinanza sui documenti d’identità, ODI)
 
-del 20 settembre 2002 (Stato 1° giugno 2022)
+del 20 settembre 2002 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -788,7 +788,7 @@ A = consultazione; E = registrazione e consultazione
 | Particolarità dei documenti d’identità diplomatici e consolari, lett. j <br>(campo particolare) | A |  |  | E |  |  |  |  |  |  |  |  |
 | Stato del documento | E | A | E | E | A | A | A | E | A | A | A |  |
 
-Abbreviazioni:Fedpol Doc. id.:Ufficio federale di polizia, sezione Documenti d’identità<br>(art. 12 cpv. 1 lett. a LDI)Fedpol Pol:Ufficio federale di polizia come servizio di polizia competente della Confederazione (art. 12 cpv. 2 lett. d e f nonché cpv. 3 LDI)DFAE A. est. rilascio:Autorità di rilascio esterne del DFAE per i documenti d’identità, <br>i passaporti provvisori e i passaporti biometrici (art. 12 cpv. 1 lett. b LDI) = rappresentanze estereDFAE A. int. rilascio:Autorità di rilascio interne del DFAE per passaporti diplomatici biometrici, passaporti di servizio biometrici e passaporti provvisori (art. 12 cpv. 1 lett. b LDI)DFAE A. int. rilascio sost.:Autorità di rilascio interna del DFAE per documenti di viaggio sostitutiviCgcf:Corpo delle guardie di confine (art. 12 cpv. 2 lett. c LDI)SIC:Servizio delle attività informative della Confederazione (art. 12 cpv. 2 lett. g LDI)Cant. A. rilascio:Autorità cantonale di rilascio (art. 12 cpv. 1 lett. b LDI)Cant. UPP:Autorità cantonale di rilascio per passaporti provvisori<br>(art. 12 cpv. 1 lett. b LDI)Uff. pol. CID chiarimenti:Uffici di polizia designati dai Cantoni per la verifica dell’identità (art. 12 cpv. 2 lett. d LDI)Uff. pol. perdita:Uffici di polizia designati dai Cantoni per la registrazione delle comunicazioni concernenti la perdita (art. 12 cpv. 2 lett. e LDI)S. allestimento:servizio preposto all’allestimento dei documenti d’identità ordinari (art. 12 cpv. 1 lett. c LDI)
+Abbreviazioni:Fedpol Doc. id.:Ufficio federale di polizia, sezione Documenti d’identità<br>(art. 12 cpv. 1 lett. a LDI)Fedpol Pol:Ufficio federale di polizia come servizio di polizia competente della Confederazione e come servizio competente per l’esecuzione della legge federale del 25 settembre 2020[^86] sui precursori di sostanze esplodenti (art. 12 cpv. 2 lett. a, d ed f nonché cpv. 3 LDI)DFAE A. est. rilascio:Autorità di rilascio esterne del DFAE per i documenti d’identità, <br>i passaporti provvisori e i passaporti biometrici (art. 12 cpv. 1 lett. b LDI) = rappresentanze estereDFAE A. int. rilascio:Autorità di rilascio interne del DFAE per passaporti diplomatici biometrici, passaporti di servizio biometrici e passaporti provvisori (art. 12 cpv. 1 lett. b LDI)DFAE A. int. rilascio sost.:Autorità di rilascio interna del DFAE per documenti di viaggio sostitutiviCgcf:Corpo delle guardie di confine (art. 12 cpv. 2 lett. c LDI)SIC:Servizio delle attività informative della Confederazione (art. 12 cpv. 2 lett. g LDI)Cant. A. rilascio:Autorità cantonale di rilascio (art. 12 cpv. 1 lett. b LDI)Cant. UPP:Autorità cantonale di rilascio per passaporti provvisori<br>(art. 12 cpv. 1 lett. b LDI)Uff. pol. CID chiarimenti:Uffici di polizia designati dai Cantoni per la verifica dell’identità (art. 12 cpv. 2 lett. d LDI)Uff. pol. perdita:Uffici di polizia designati dai Cantoni per la registrazione delle comunicazioni concernenti la perdita (art. 12 cpv. 2 lett. e LDI)S. allestimento:servizio preposto all’allestimento dei documenti d’identità ordinari (art. 12 cpv. 1 lett. c LDI)
 
 Allegato 2
 
@@ -922,3 +922,4 @@ Allegato 3
 [^83]: Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
 [^84]: Introdotto dal n. I dell’O del 2 lug. 2003, in vigore dal 1° ago. 2003 (RU 2003 2195).
 [^85]: Introdotti dal n. I dell’O del 21 ott. 2009 (RU 2009 5535). Abrogati dal n. I dell’O del 1° feb. 2012, con effetto dal 1° mar. 2012 (RU 2012 779).
+[^86]: RS 941.42

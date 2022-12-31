@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220601-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les documents d’identité des ressortissants suisses
 
 (Ordonnance sur les documents d’identité, OLDI)
 
-du 20 septembre 2002 (Etat le 1<sup>er</sup> juin 2022)
+du 20 septembre 2002 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -790,7 +790,7 @@ Abréviations:
 
 Fedpol Doc. Id.: Section Documents d’identité de l’Office fédéral de la police <br>(service compétent de la Confédération, art. 12, al. 1, let. a, LDI)
 
-Fedpol Pol: Office fédéral de la police en tant que service de police compétent <br>de la Confédération (art. 12, al. 2, let. d et f, et art. 12, al. 3, LDI)
+Fedpol Pol: Office fédéral de la police en tant que service de police compétent<br>de la Confédération et en tant que service compétent pour<br>l’exécution de la loi fédérale du 25 septembre 2020 sur les<br>précurseurs de substances explosibles[^87] (art. 12, al. 2, let. a, d et f,<br>et al. 3, LDI)
 
 DFAE Ext A. ét.: Autorité d’établissement externe du DFAE pour les documents <br>d’identité, les passeports provisoires et les passeports <br>biométriques (art. 12, al. 1, let. b, LDI) = représentation suisse à <br>l’étranger
 
@@ -949,3 +949,4 @@ Annexe 3
 [^84]: Introduit par le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 455).
 [^85]: Introduit par le ch. I de l’O du 2 juil. 2003, en vigueur depuis le 1er août 2003 (RO 2003 2195).
 [^86]: Introduit par le ch. I de l’O du 21 oct. 2009 (RO 2009 5535). Abrogé par le ch. I de l’O du 1er février 2012, avec effet au 1er mars 2012 (RO 2012 779).
+[^87]: RS 941.42
