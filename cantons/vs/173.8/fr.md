@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "fr"
-version: "2022-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/3024/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/3205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>fixant le tarif des frais et dépens devant les autorités judiciaires ou
 
 (LTar)
 
-du 11.02.2009 (état 01.05.2022)
+du 11.02.2009 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -303,10 +303,10 @@ ordonne:
 
 ###### Art. 31 Procédures devant le juge de commune
 
-<sup>1</sup> 1 Devant le juge de commune, les honoraires sont fixés comme il suit:
+<sup>1</sup> Devant le juge de commune, les honoraires sont fixés comme il suit:
 
 - a) pour la proposition de jugement de 60 à 250 francs;
-- b) pour la procédure de décision de 250à 900 francs.
+- b) pour la procédure de décision de 250 à 900 francs.
 
 <sup>2</sup> Pour la procédure de révision, d'interprétation et de rectification, les honoraires oscillent entre 250 et 900 francs.
 
@@ -431,7 +431,7 @@ ordonne:
 
 <sup>2</sup> Les jugements, décisions, transactions judiciaires, acquiescements et désistements comportant l'obligation de payer une somme sont exemptés du timbre proportionnel.
 
-<sup>3</sup> Sont affranchis du droit spécial perçu en application de la loi créant un fonds cantonal pour la lutte contre la tuberculose les séances devant le juge de commune ou une autorité judiciaire, ainsi que les jugements et décisions des autorités judiciaires et des autorités de protection de l'enfant et de l'adulte.
+<sup>3</sup> Sont affranchis du droit spécial perçu en application de la loi sur la santé les séances devant le juge de commune ou une autorité judiciaire, ainsi que les jugements et décisions des autorités judiciaires. \*
 
 ###### Art. 43 Renchérissement
 
@@ -533,6 +533,7 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | 18.11.2021 | 01.05.2022 | Art. 15 al. 1, a) | modifié | RO/AGS 2022-029, 2022-030 |
 | 18.11.2021 | 01.05.2022 | Art. 15 al. 1, b) | modifié | RO/AGS 2022-029, 2022-030 |
 | 18.11.2021 | 01.05.2022 | Art. 23 al. 1, c) | modifié | RO/AGS 2022-029, 2022-030 |
+| 18.11.2021 | 01.01.2023 | Art. 42 al. 3 | modifié | RO/AGS 2022-029, 2022-030 |
 
 # Tableau des modifications par disposition
 
@@ -594,3 +595,4 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | Art. 25 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 26 al. 1 | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 26 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 42 al. 3 | 18.11.2021 | 01.01.2023 | modifié | RO/AGS 2022-029, 2022-030 |
