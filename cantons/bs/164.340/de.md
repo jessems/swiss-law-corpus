@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.340"
 title: "Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211556/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3005"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Unterhaltszulagen: Verordnung
 
 Verordnung über die Ausrichtung von Unterhaltszulagen an die
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
-Vom 11. November 2008 (Stand 1. Januar 2022)
+Vom 11. November 2008 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 17 Abs. 3 (in der Fassung des Grossratsbeschlusses vom 4. Juni 2008) des Lohngesetzes vom 18. Januar 1995 1),
 beschliesst:
@@ -161,7 +161,7 @@ Anhang 164.340
 Unterhaltszulagen: Verordnung
 
 Anhang zur Verordnung über die Ausrichtung von Unterhaltszulagen an
-die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt 1)
+die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt1)
 Unterhaltszulage
 (gemäss §§ 8 und 9 VO)
 
@@ -171,37 +171,35 @@ pro Jahr
 
 Bei einer Familienzulage bzw. zu unterstützenden verwandten Person
 
-Fr. 421.00
+Fr. 433.25
 
-Fr. 5’052
+Fr. 5’199
 
 Bei zwei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 514.75
+Fr. 529.75
 
-Fr. 6’177
+Fr. 6’357
 
 Bei drei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 551.00
+Fr. 567.00
 
-Fr. 6'612
+Fr. 6'804
 
 Bei vier und mehr Familienzulagen
 bzw. zu unterstützenden verwandten
 Personen
 
-Fr. 579.75
+Fr. 596.50
 
-Fr. 6'975
+Fr. 7'158
 
-Wegfall des Anspruchs auf eine Unterhaltszulage, wenn das jährliche Einkommen bzw. der Erwerbsersatz (z.B. Waisenrente) des Kindes höher ist als die maximale volle Altersrente der
-AHV(§ 2 Abs. 4 / Fr. 28'4402).
+Wegfall des Anspruchs auf eine Unterhaltszulage, wenn das jährliche Einkommen bzw. der Erwerbsersatz (z.B. Waisenrente) des Kindes höher ist als die maximale volle Altersrente der AHV
+(§ 2 Abs. 4 / Fr. 29'400).
 
 1)
-2)
 
-Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
-Der Bundesrat hat am 14. Oktober 2020 beschlossen, diesen Betrag per 1. Januar 2021 auf Fr. 28‘680 zu erhöhen.
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
 
 1
