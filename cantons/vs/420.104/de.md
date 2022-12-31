@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "420.104"
-title: "Reglement betreffend die Ausübung von Bildungstätigkeiten der Tertiärstufe durch private, vom Staat Wallis nicht subventionierte Leistungserbringer"
+title: "Reglement über die Ausübung von Bildungstätigkeiten der Tertiärstufe durch private, vom Staat Wallis nicht subventionierte Leistungserbringer"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200907/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33425"
 format: "pdf"
 ---
@@ -12,14 +12,15 @@ format: "pdf"
 420.104
 
 Reglement
-betreffend die Ausübung von
-Bildungstätigkeiten der Tertiärstufe durch
-private, vom Staat Wallis nicht
-subventionierte Leistungserbringer
-vom 31.03.2021 (Stand 01.04.2021)
+über die Ausübung von Bildungstätigkeiten
+der Tertiärstufe durch private, vom Staat
+Wallis nicht subventionierte
+Leistungserbringer *
+(RABTP)
+vom 31.03.2021 (Stand 01.01.2023)
 
-Der Staatsrat des Kantons Wallis:
-eingesehen die Artikel 29 und 76 des Bundesgesetzes über die Förderung
+Der Staatsrat des Kantons Wallis
+eingesehen die Artikel 29 und 63 des Bundesgesetzes über die Förderung
 der Hochschulen und die Koordination im schweizerischen Hochschulbereich vom 30. September 2011 (Hochschulförderungs- und Koordinationsgesetz, HFKG);
 eingesehen die Verordnung des Hochschulrates über die Koordination der
 Lehre an den Schweizer Hochschulen vom 29. November 2019;
@@ -38,12 +39,12 @@ universitären Hochschulen und Forschungsinstituten vom 2. Februar 2001;
 eingesehen den Artikel 22 Absatz 3 des Gesetzes über die Information der
 Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008
 (GIDA);
-auf Antrag des für die Bildung zuständigen Departements,
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 420.104
+auf Antrag des für die Bildung zuständigen Departements, *
 verordnet: 1)
 
 1 Allgemeine Bestimmungen
@@ -95,7 +96,7 @@ kantonalen und eidgenössischen gesetzlichen Grundlagen einhält;
 ein laufendes oder validiertes Verfahren für eine internationale Anerkennung der Kategorie Hochschule durch eine anerkannte Stelle ausweisen, welche Mitglied eines die Transparenz, die Unabhängigkeit
 und die Integrität gewährleistenden Verbandes ist;
 
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts, oder der
+Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status, oder der
 Funktion in gleicher Weise für Frau und Mann.
 
 420.104
@@ -116,8 +117,9 @@ i)
 j)
 
 den zuständigen kantonalen Stellen jede angebotene Ausbildung, die
-Programme und Studienpläne, die verliehenen Titel sowie die Zulassungsbedingungen melden. Jede Änderung der verliehenen Titel
-muss mindestens 6 Monate vor Beginn der Ausbildung bekannt gegeben werden;
+Programme und Studienpläne, die verliehenen Titel sowie die Zulassungsbedingungen melden. Jede Änderung der verliehenen Titel muss
+mindestens 6 Monate vor Beginn der Ausbildung bekannt gegeben
+werden;
 der verantwortlichen Dienststelle im Sinne von Artikel 3 Absatz 1 des
 vorliegenden Reglements eine umfassende Dokumentation über die
 Ausbildungsprogramme, insbesondere über deren Zielsetzungen sowie über die Reglemente und Studienpläne zur Verfügung stellen und
@@ -130,9 +132,7 @@ mindestens derjenigen der verliehenen Titel entspricht, und deren
 berufliche Qualifikation bescheinigt werden muss. Vorbehalten bleiben
 die geltenden gesetzlichen Bestimmungen über Aufenthalts- und
 Arbeitsbewilligungen;
-die Sittlichkeit der Direktion durch einen Strafregisterauszug, einen
-Betreibungsregisterauszug und einen Verlustschein oder, falls der Gesuchsteller sich im Ausland befindet, durch eine Bescheinigung der
-zuständigen Behörden in dessen Wohnsitzland ausweisen;
+die Sittlichkeit der Direktion durch einen Strafregisterauszug, einen Betreibungsregisterauszug und einen Verlustschein oder, falls der Gesuchsteller sich im Ausland befindet, durch eine Bescheinigung der zuständigen Behörden in dessen Wohnsitzland ausweisen;
 einen Betreibungsregisterauszug der Gesellschaft und der Aktionäre
 unterbreiten, damit überprüft wird, dass sowohl die Gesellschaft als
 auch deren Aktionäre nicht Gegenstand eines Verfahrens gemäss
@@ -144,14 +144,12 @@ die für jedes Diplom verwendete Vorlage bereitstellen.
 3
 
 420.104
-Der private Leistungserbringer muss ein umfassendes und detailliertes
-Geschäftsmodell (Businessplan) liefern und eine genügende Finanzkraft
-ausweisen, damit die Neuabsolventen die angebotenen Ausbildungen beenden können.
+Der private Leistungserbringer muss ein umfassendes und detailliertes Geschäftsmodell (Businessplan) liefern und eine genügende Finanzkraft ausweisen, damit die Neuabsolventen die angebotenen Ausbildungen beenden
+können.
 2
 
 Der private Leistungserbringer muss der verantwortlichen Dienststelle im
-Sinne von Artikel 3 Absatz 1 des Reglements sämtliche Dokumente übermitteln, aus denen hervorgeht, dass er die in den Absätzen 1 und 2 des
-vorliegenden Artikels genannten Bedingungen erfüllt.
+Sinne von Artikel 3 Absatz 1 des Reglements sämtliche Dokumente übermitteln, aus denen hervorgeht, dass er die in den Absätzen 1 und 2 des vorliegenden Artikels genannten Bedingungen erfüllt.
 3
 
 2 Behörde
@@ -164,15 +162,11 @@ Hochschulwesen beauftragte Dienststelle (nachfolgend: die verantwortliche
 Dienststelle).
 1
 
-Die verantwortliche Dienststelle kann die Durchführung der Aufsichtsaufgaben an Dritte übertragen. Sie kann die Zusammenarbeit von anderen
-staatlichen Dienststellen in Anspruch nehmen und Experten beauftragen.
-Die Entlöhnung allfälliger Experten erfolgt gemäss den Bestimmungen des
-Beschlusses über die Kommissionsentschädigungen, welcher analog angewendet wird.
+Die verantwortliche Dienststelle kann die Durchführung der Aufsichtsaufgaben an Dritte übertragen. Sie kann die Zusammenarbeit von anderen staatlichen Dienststellen in Anspruch nehmen und Experten beauftragen. Die Entlöhnung allfälliger Experten erfolgt gemäss den Bestimmungen des Beschlusses über die Kommissionsentschädigungen, welcher analog angewendet wird.
 2
 
-Die verantwortliche Dienststelle oder die beauftragten Experten können
-jederzeit Kontrollen, insbesondere durch Besuche vor Ort vornehmen und
-die Übermittlung von Dokumenten verlangen.
+Die verantwortliche Dienststelle oder die beauftragten Experten können jederzeit Kontrollen, insbesondere durch Besuche vor Ort vornehmen und die
+Übermittlung von Dokumenten verlangen.
 3
 
 Art. 4
@@ -185,15 +179,16 @@ Dienststelle legt die Verfahren fest und informiert die privaten Leistungserbrin
 1
 
 Sie sorgt insbesondere für die Einhaltung der Bestimmungen betreffend
-den Schutz der Bezeichnungen und Diplome. Dabei nimmt sie insbesondere die folgenden Aufgaben wahr:
+den Schutz der Bezeichnungen und Diplome. Dabei nimmt sie insbesondere
+die folgenden Aufgaben wahr:
 2
 
 a)
 
 4
 
-sie überwacht die ordnungsgemässe Verwendung der geschützten
-Bezeichnungen durch die auf dem Kantonsgebiet angesiedelten, privaten Leistungserbringer der Tertiärstufe;
+sie überwacht die ordnungsgemässe Verwendung der geschützten Bezeichnungen durch die auf dem Kantonsgebiet angesiedelten, privaten
+Leistungserbringer der Tertiärstufe;
 
 420.104
 b)
@@ -202,12 +197,12 @@ c)
 
 d)
 
-sie überprüft die konforme Verwendung der Diplombezeichnungen
-und die Übereinstimmung der Information an die Öffentlichkeit über
-die verliehenen Diplome und die Anerkennungen;
+sie überprüft die konforme Verwendung der Diplombezeichnungen und
+die Übereinstimmung der Information an die Öffentlichkeit über die verliehenen Diplome und die Anerkennungen;
 sie überprüft den Vollzug von Artikel 2 Absatz 1 Buchstabe b des vorliegenden Reglements, das Qualitätssicherungssystem und die Umsetzung der Programme und Studienpläne, die eingerichtet wurden;
 sie verlangt von den privaten Leistungserbringern, dass sie unklare,
-unrichtige oder irreführende Informationen, die an Dritte erteilt wurden, unverzüglich korrigieren.
+unrichtige oder irreführende Informationen, die an Dritte erteilt wurden,
+unverzüglich korrigieren.
 
 Art. 5
 
@@ -263,14 +258,15 @@ Art. 9
 
 Sanktionen
 
-Falls der private Leistungserbringer eine unklare, unkorrekte oder irreführende Information an Dritte liefert oder wesentliche Informationen vorenthält, verordnet die verantwortliche Dienststelle eine unverzügliche, regelkonforme Anpassung, verbunden mit einer Sanktion.
+Falls der private Leistungserbringer eine unklare, unkorrekte oder irreführende Information an Dritte liefert oder wesentliche Informationen vorenthält,
+verordnet die verantwortliche Dienststelle eine unverzügliche, regelkonforme
+Anpassung, verbunden mit einer Sanktion.
 1
 
 Die verantwortliche Dienststelle spricht die Sanktion in Form einer Busse
-im Sinne von Artikel 27 Absatz 3 Buchstaben a des Gesetzes über Bildung
-und Forschung von universitären Hochschulen und Forschungsinstituten
-aus. Vor jeder Sanktion wird der betroffene private Leistungserbringer
-angehört.
+im Sinne von Artikel 63 HFKG in Bezug auf den Bezeichnungsschutz (Art. 6)
+beziehungsweise Artikel 27 Absatz 3 Buchstabe a des Gesetzes über Bildung und Forschung von universitären Hochschulen und Forschungsinstituten in Bezug auf den Titelschutz (Art. 7) aus. Vor jeder Sanktion wird der
+betroffene private Leistungserbringer angehört. *
 2
 
 Das Departement kann die Einstellung der Bildungstätigkeiten anordnen
@@ -291,13 +287,18 @@ nach einer Aufforderung zur regelkonformen Anpassung veröffentlicht
 der private Leistungserbringer erneut eine missbräuchliche und irreführende Information, oder
 für alle anderen, schwerwiegenden Verstösse.
 
-Die Nichteinhaltung der Artikel 6 und 7 des vorliegenden Reglements wird
-mit einer Busse in der Höhe von maximal 10'000 Franken geahndet.
+Die Nichteinhaltung des Artikels 6 des vorliegenden Reglements wird mit
+einer Busse von bis zu 200'000 Franken geahndet, wenn der private Leistungserbringer vorsätzlich gehandelt hat oder mit einer Busse von bis zu
+100'000 Franken geahndet, wenn er fahrlässig gehandelt hat. *
 4
 
 6
 
 420.104
+Die Nichteinhaltung des Artikels 7 des vorliegenden Reglements wird mit
+einer Busse von bis zu 10'000 Franken geahndet. *
+5
+
 Art. 10
 
 Beschwerde
@@ -327,37 +328,87 @@ Voraussetzung.
 Änderungstabelle - Nach Beschluss
 Beschluss
 31.03.2021
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
 8
 
 Inkrafttreten
 01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 9 Abs. 2
+Art. 9 Abs. 4
+Art. 9 Abs. 5
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2021-038
+RO/AGS 2023-014
+RO/AGS 2023-014
+RO/AGS 2023-014
+RO/AGS 2023-014
+RO/AGS 2023-014
 
 420.104
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 9 Abs. 2
+Art. 9 Abs. 4
+Art. 9 Abs. 5
 
 Beschluss
 31.03.2021
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
 Inkrafttreten
 01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2021-038
+RO/AGS 2023-014
+RO/AGS 2023-014
+RO/AGS 2023-014
+RO/AGS 2023-014
+RO/AGS 2023-014
 
 9
