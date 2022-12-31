@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.13"
 title: "Verordnung über die Pflegeheimliste"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221714/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4170"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Pflegeheimliste
-Vom 5. Dezember 1995 (Stand 1. Januar 2022)
+Vom 5. Dezember 1995 (Stand 1. Januar 2023)
 Der Regierungsrat,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
 19841) und § 34 des Altersbetreuungs- und Pflegegesetzes vom 16. November
@@ -62,8 +62,8 @@ GS 32.345
 
 2
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -272,6 +272,26 @@ Anhang 2
 Inhalt geändert
 
 GS 2021.117
+
+29.11.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.094
+
+29.11.2022
+
+01.01.2023
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2022.094
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -284,7 +304,7 @@ GS 32.345
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -442,6 +462,16 @@ Inhalt geändert
 
 GS 2021.117
 
+Anhang 1
+
+29.11.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.094
+
 Anhang 2
 
 15.03.2016
@@ -482,6 +512,16 @@ Inhalt geändert
 
 GS 2021.117
 
+Anhang 2
+
+29.11.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.094
+
 Anhang 3
 
 17.12.2019
@@ -496,86 +536,22 @@ GS 2019.080
 
 GS 32.345
 
-Anhang zu SGS 941.13, Stand 01.01.2022
+Anhang zu SGS 941.13, Stand 01.01.2023
 
 1
 
 Anhang 1 1: Bewilligte Betten in Alters- und Pflegeheimen
-Institution
 
-Ort
-
-Alterszentrum «Im Brüel»
 Aesch
-Alterszentrum Am Bachgraben
 Allschwil
-2
-Adullam Spital und Pflegezentren
 Basel
-Stiftung Landruhe
 Arlesheim
-Stiftung Obesunne
 Arlesheim
-Stiftung Alters- und Pflegeheime Binningen 3
 Binningen
-Verein Pflegewohnungen
 Binningen
-Alterszentrum Birsfelden
 Birsfelden
-Wohn- und Pflegeheim Am Weiher
-Bubendorf
-Dahay AG, gepflegt wohnen im Alter
 Frenkendorf
-Seniorenzentrum Schönthal
 Füllinsdorf
-Altersheimstiftung Bürgergemeinde Gelterkinden
-Gelterkinden
-«zum eibach»
-Rosengarten Seniorenzentrum Laufental
-Laufen
-Laufen/BreitenZentrum Passwang
-bach
-Alters- und Pflegeheim Homburg
-Läufelfingen
-5
-Senevita Scholer Areal
-Lausen
-Pflegezentrum Brunnmatt
-Liestal
-Leben, Wohnen und Betreuung im Alter,
-Liestal
-Frenkenbündten
-Wohn- und Pflegezentrum Rebgarten/ TertiLiestal
-anum AG
-Stiftung Hofmatt
-Münchenstein
-Alters- und Pflegeheim Zum Park
-Muttenz
-6
-Alters- und Pflegeheim Käppeli
-Muttenz
-Gritt Seniorenzentrum Waldenburgertal
-Niederdorf
-7
-DREILINDEN, leben und wohnen im Alter
-Oberwil
-8
-Zentrum Ergolz
-Ormalingen
-Alters- und Pflegeheim Madle
-Pratteln
-9
-Alters- und Pflegeheim Nägelin-Stiftung
-Pratteln
-Senevita Sonnenpark AG
-Pratteln
-Alters- und Pflegeheim Moosmatt
-Reigoldswil
-10
-Senevita, Projekt auf dem Stöcklin-Areal
-Reinach/Aesch
-Seniorenzentrum Aumatt
-Reinach
 
 bewilligte
 Betten
@@ -587,7 +563,6 @@ Betten
 175
 35
 170
-21
 59
 95
 
@@ -595,9 +570,17 @@ davon Demenzbetten
 24
 140
 
+Gelterkinden
+
 84
 
 4
+
+Laufen
+Laufen/Breitenbach
+Läufelfingen
+Lausen
+Liestal
 
 130
 
@@ -614,18 +597,28 @@ davon Demenzbetten
 8
 15
 
-139
+Liestal
+
+160
 
 24
 
-29
-24
-29
-36
-13
-26
+Liestal
 
 40
+
+Münchenstein
+Muttenz
+Muttenz
+Niederdorf
+Oberwil
+Ormalingen
+Pratteln
+Pratteln
+Pratteln
+Reigoldswil
+Reinach/Aesch
+
 165
 138
 67
@@ -634,21 +627,64 @@ davon Demenzbetten
 107
 115
 60
-48
+50
 67
 88
-169
 
-1 Fassung vom 14. Dezember 2021 (GS 2021.117), in Kraft ab 1. Januar 2022.
+Institution
+
+Ort
+
+Alterszentrum «Im Brüel»
+Alterszentrum Am Bachgraben
+Adullam Spital und Pflegezentren 2
+Stiftung Landruhe
+Stiftung Obesunne
+Stiftung Alters- und Pflegeheime Binningen 3
+Verein Pflegewohnungen
+Alterszentrum Birsfelden
+Dahay AG, gepflegt wohnen im Alter
+Seniorenzentrum Schönthal
+Altersheimstiftung Bürgergemeinde
+Gelterkinden «zum eibach»
+Rosengarten Seniorenzentrum Laufental
+Zentrum Passwang
+Alters- und Pflegeheim Homburg
+Senevita Scholer Areal 5
+Pflegezentrum Brunnmatt
+Leben, Wohnen und Betreuung im Alter,
+Frenkenbündten
+Wohn- und Pflegezentrum Rebgarten/
+Tertianum AG
+Stiftung Hofmatt
+Alters- und Pflegeheim Zum Park
+Alters- und Pflegeheim Käppeli 6
+Gritt Seniorenzentrum Waldenburgertal
+DREILINDEN, leben und wohnen im Alter7
+Zentrum Ergolz 8
+Alters- und Pflegeheim Madle
+Alters- und Pflegeheim Nägelin-Stiftung 9
+Senevita Sonnenpark AG
+Alters- und Pflegeheim Moosmatt
+Senevita, Projekt auf dem Stöcklin-Areal 10
+
+1 Fassung vom 29. November 2022 (GS 2022.094), in Kraft seit 1. Januar 2023.
 2 Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
-3 Davon werden 32 Betten als Gerontopsychiatriebetten betrieben (ehemals 24 Betten Psychiatrie Baselland).
+3 Davon werden 32 Betten als spezialisierte Gerontopsychiatriebetten betrieben.
 4 Integratives Pflegekonzept, Menschen mit einer demenziellen Erkrankung werden aufgenommen.
 5 Geplante Eröffnung 2025.
 6 Durchmischte Abteilungen, Demenz nicht mehr separat.
 7 Theoretisch weitere 40 Betten als Demenzbetten nutzbar.
 8 103 Betten in Betrieb für Daueraufenthalt, zusätzlich 4 Betten für Ferienzimmer (Entlastungsangebote).
 9 Inkl. 2 Ferienbetten.
-10 Geplante Eröffnung Anfang 2023.
+10 Geplante Eröffnung Herbst 2025.
+
+29
+58
+29
+36
+13
+26
 
 74
 19
@@ -659,14 +695,16 @@ davon Demenzbetten
 9
 24
 10
-29
 
 2
 
-Anhang zu SGS 941.13, Stand 01.01.2022
+Anhang zu SGS 941.13, Stand 01.01.2023
 
-Mülimatt Sissach, Zentrum für Pflege und BeSissach
-treuung 11
+Seniorenzentrum Aumatt
+Reinach
+Mülimatt Sissach, Zentrum für Pflege und
+Sissach
+Betreuung 11
 Stiftung Blumenrain 12
 Therwil
 Alters- und Pflegeheim Jakobushaus
@@ -674,7 +712,11 @@ Thürnen
 Total
 
 11 140 Betten in Betrieb.
-12 14 Plätze in Pflegewohnung Ettingen, theoretisch weitere 22 Betten als Demenzbetten nutzbar.
+12 14 Plätze in Pflegewohnung Ettingen, theoretisch weitere 22 Betten als Demenzbetten nutzbar
+
+169
+
+29
 
 145
 
@@ -682,13 +724,13 @@ Total
 
 141
 57
-3‘353
+3‘355
 
 22
 13
-760
+794
 
-Anhang zu SGS 941.13, Stand 01.01.2022
+Anhang zu SGS 941.13, Stand 01.01.2023
 
 1
 
@@ -696,21 +738,20 @@ Anhang 2 1: Bewilligte Betten in Spitälern (Langzeitpflege)
 Klinik und Spitäler
 Psychiatrie Baselland
 Kantonsspital Baselland
-Hospiz im Park 2
+Hospiz im Park
 Total
 
 Ort
 
 Arlesheim
 
-1 Fassung vom 14. Dezember 2021 (GS 2021.117), in Kraft ab 1. Januar 2022.
-2 2 Betten in Betrieb.
+1 Fassung vom 29. November 2022 (GS 2022.094), in Kraft seit 1. Januar 2023.
 
 bewilligte Betten
-12
-10
 3
-25
+10
+2
+15
 
 Anhang zu SGS 941.13, Stand 01.01.2020
 
