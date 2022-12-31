@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/673"
 title: "Ordinanza del 31 ottobre 2018 sul coordinamento dei controlli delle aziende agricole (OCoC)"
 short: "OCoC"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/673/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2018-673-20200701-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/673/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-673-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul coordinamento dei controlli delle aziende agricole
 
 (OCoC)
 
-del 31 ottobre 2018 (Stato 1° luglio 2020)
+del 31 ottobre 2018 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -35,7 +35,7 @@ Si applica ai controlli previsti dalle ordinanze seguenti:
 - a. ordinanza del 28 ottobre 1998[^3] sulla protezione delle acque;
 - b. ordinanza del 23 ottobre 2013[^4] sui pagamenti diretti (OPD);
 - c. ordinanza del 23 ottobre 2013[^5] sui contributi per singole colture;
-- d. ordinanza del 31 ottobre 2012[^6] sull’allevamento di animali.
+- d.[^6] ...
 
 <sup>3</sup> Il capoverso 2 non si applica al controllo della tenuta stagna degli impianti di deposito per il concime aziendale e il digestato liquido.
 
@@ -59,7 +59,7 @@ Si applica ai controlli previsti dalle ordinanze seguenti:
 
 <sup>4</sup> Un’azienda gestita tutto l’anno deve essere sottoposta a un controllo in loco almeno due volte ogni otto anni.
 
-<sup>5</sup> In ciascun Cantone almeno il 40 per cento dei controlli di base relativi ai contributi per il benessere degli animali va svolto senza preavviso.
+<sup>5</sup> In ciascun Cantone almeno il 40 per cento di tutti i controlli di base annuali relativi ai contributi per il benessere degli animali va svolto senza preavviso.[^7]
 
 <sup>6</sup>
 
@@ -87,19 +87,19 @@ Oltre ai controlli di base sono svolti controlli in funzione del rischio. Questi
 
 <sup>2</sup> Le aziende d’estivazione con lacune in un controllo di base o in un controllo in funzione del rischio devono essere sottoposte a un ulteriore controllo entro i tre anni civili successivi al controllo. In caso di avanzamento del bosco o abbandono e a condizione che sia presente un adeguato piano di risanamento si applica un termine di cinque anni civili.
 
-<sup>3</sup> Ogni anno deve essere svolto un controllo in loco in almeno il 5 per cento delle aziende gestite tutto l’anno, delle aziende d’estivazione e delle aziende con pascoli comunitari secondo i criteri di cui all’articolo 4 capoverso 1 lettere b–d.
+<sup>3</sup> Ogni anno deve essere svolto un controllo in loco in almeno il 5 per cento delle aziende gestite tutto l’anno, delle aziende d’estivazione e delle aziende con pascoli comunitari secondo i criteri di cui all’articolo 4 capoverso 1 lettere b e d.[^8]
 
 <sup>4</sup>
 
 In caso di prima notifica per un determinato tipo di pagamenti diretti o di reiscrizione dopo un’interruzione, va svolto un controllo in funzione del rischio nel primo anno di contribuzione. Per i seguenti tipi di pagamenti diretti si applicano deroghe:
 
 - a. contributo per la produzione di latte e carne basata sulla superficie inerbita: primo controllo in funzione del rischio nel secondo anno di contribuzione successivo alla prima notifica o reiscrizione;
-- b. contributo per la biodiversità del livello qualitativo I, senza le strisce fiorite per impollinatori e altri organismi utili e senza i maggesi da rotazione: primo controllo in funzione del rischio entro i primi due anni di contribuzione;
+- b.[^9] contributo per la biodiversità del livello qualitativo I, esclusi i maggesi da rotazione: primo controllo in funzione del rischio entro i primi due anni di contribuzione;
 - c. contributo per l’interconnessione: primo controllo in funzione del rischio entro i primi otto anni di contribuzione.
 
 <sup>5</sup> Non deve essere svolto un nuovo controllo secondo il capoverso 1 nelle aziende gestite tutto l’anno, nelle aziende d’estivazione e nelle aziende con pascoli comunitari nei confronti delle quali è stata applicata una riduzione dei pagamenti diretti o dei contributi per singole colture pari o inferiore a 200 franchi.
 
-<sup>6</sup> In ciascun Cantone almeno il 40 per cento di tutti i controlli in funzione del rischio relativi ai contributi per il benessere degli animali va svolto senza preavviso.
+<sup>6</sup> In ciascun Cantone almeno il 40 per cento di tutti i controlli in funzione del rischio annuali relativi ai contributi per il benessere degli animali va svolto senza preavviso.[^10]
 
 <sup>7</sup> I capoversi 1–6 non si applicano ai controlli secondo la legislazione sulla protezione delle acque.
 
@@ -113,16 +113,16 @@ Le disposizioni degli articoli 2–5 non si applicano alle aziende gestite tutto
 
 <sup>2</sup>
 
-Conformemente all’ordinanza del 17 giugno 1996[^7] sull’accreditamento e sulla designazione, gli organi di diritto privato devono essere accreditati secondo la norma «SN EN ISO/IEC 17020 Criteri generali per il funzionamento dei vari tipi di organismi che effettuano attività di ispezione»[^8]. Ciò non vale per il controllo relativo ai dati sulle superfici, ai contributi per singole colture e ai seguenti tipi di pagamenti diretti:
+Conformemente all’ordinanza del 17 giugno 1996[^11] sull’accreditamento e sulla designazione, gli organi di diritto privato devono essere accreditati secondo la norma «SN EN ISO/IEC 17020 Criteri generali per il funzionamento dei vari tipi di organismi che effettuano attività di ispezione»[^12]. Ciò non vale per il controllo relativo ai dati sulle superfici, ai contributi per singole colture e ai seguenti tipi di pagamenti diretti:
 
-- a. contributo per la produzione estensiva di cereali, girasoli, leguminose, lupini e colza;
+- a.[^13] contributi per la rinuncia a prodotti fitosanitari, per la biodiversità funzionale, per il miglioramento della fertilità del suolo, per l’impiego efficiente dell’azoto in campicoltura e per una maggiore durata di utilizzo delle vacche;
 - b. contributi per la biodiversità del livello qualitativo II e per l’interconnessione;
 - c. contributo per la qualità del paesaggio;
 - d. contributi per l’efficienza delle risorse.
 
 <sup>3</sup> Inoltre sono determinanti eventuali altre disposizioni sull’accreditamento nelle basi giuridiche rilevanti per il rispettivo ambito.
 
-<sup>4</sup> Una persona addetta al controllo che constata una palese violazione di una disposi-zione di un’ordinanza di cui all’articolo 1 capoverso 2 della presente ordinanza o di cui all’articolo 10 capoverso 1 dell’ordinanza del 27 maggio 2020[^9] sul piano di controllo nazionale della filiera agroalimentare e degli oggetti d’uso (OPCNP), la deve segnalare alle competenti autorità d’esecuzione, anche se non aveva il compito di controllare l’osservanza di tale disposizione.[^10]
+<sup>4</sup> Una persona addetta al controllo che constata una palese violazione di una disposi-zione di un’ordinanza di cui all’articolo 1 capoverso 2 della presente ordinanza o di cui all’articolo 10 capoverso 1 dell’ordinanza del 27 maggio 2020[^14] sul piano di controllo nazionale della filiera agroalimentare e degli oggetti d’uso (OPCNP), la deve segnalare alle competenti autorità d’esecuzione, anche se non aveva il compito di controllare l’osservanza di tale disposizione.[^15]
 
 ###### Art. 8 Compiti dei Cantoni e degli organi di coordinamento dei controlli
 
@@ -131,9 +131,9 @@ Conformemente all’ordinanza del 17 giugno 1996[^7] sull’accreditamento e sul
 Ogni Cantone designa un organo di coordinamento dei controlli che coordina i controlli di base secondo le seguenti ordinanze:
 
 - a. ordinanze di cui all’articolo 1 capoverso 2;
-- b.[^11] ordinanze di cui all’articolo 10 capoverso 1 OPCNP[^12].
+- b.[^16] ordinanze di cui all’articolo 10 capoverso 1 OPCNP[^17].
 
-<sup>2</sup> Le autorità d’esecuzione delle ordinanze secondo il capoverso 1 informano l’organo di coordinamento dei controlli sui controlli in funzione del rischio da loro previsti secondo lʼarticolo 4 della presente ordinanza e sui controlli supplementari da loro previsti secondo l’articolo 8 OPCNP.[^13]
+<sup>2</sup> Le autorità d’esecuzione delle ordinanze secondo il capoverso 1 informano l’organo di coordinamento dei controlli sui controlli in funzione del rischio da loro previsti secondo lʼarticolo 4 della presente ordinanza e sui controlli supplementari da loro previsti secondo l’articolo 8 OPCNP.[^18]
 
 <sup>3</sup>
 
@@ -156,9 +156,13 @@ Previa consultazione dei Cantoni e degli organi di controllo, nei propri ambiti 
 - a. allestire elenchi che stabiliscono i punti da verificare nei controlli di base e in quelli in funzione del rischio nonché i criteri per la valutazione di tali punti;
 - b. emanare direttive concernenti lo svolgimento dei controlli di base e di quelli in funzione del rischio.
 
+###### Art. 9a[^19] Disposizione transitoria della modifica del 13 aprile 2022
+
+In caso di notifica per contributi di cui agli articoli 55 capoverso 1 lettera q, 70, 71, 71*a*–71*e,* 75*a,*82*b*e 82*c* OPD[^20] negli anni 2023–2025 il primo controllo in funzione del rischio di cui all’articolo 5 capoverso 4 va svolto entro la fine del 2026.
+
 ###### Art. 10 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 23 ottobre 2013[^14] sul coordinamento dei controlli delle aziende agricole è abrogata.
+<sup>1</sup> L’ordinanza del 23 ottobre 2013[^21] sul coordinamento dei controlli delle aziende agricole è abrogata.
 
 <sup>2</sup> La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
@@ -170,23 +174,19 @@ Allegato 1
 
 (art. 2 cpv. 2)
 
-# Istruzioni per i controlli di base degli effettivi di animali, dei dati sulle superfici, delle superfici con contributi per singole colture o con un contributo per la produzione estensiva e delle superfici per la promozione della biodiversità
+# Istruzioni per i controlli di base degli effettivi di animali e delle superfici per la promozione della biodiversità
 
 ## 1. Controlli di base degli effettivi di animali
 
 - 1.1 *Effettivi di animali della specie bovina e bufali, animali della specie equina e bisonti:*le eventuali differenze tra gli effettivi presenti in loco e quelli secondo l’attuale lista degli animali della banca dati sul traffico di animali vanno chiarite e documentate.
 - 1.2 *Altri effettivi di animali (senza animali della specie bovina e bufali, animali della specie equina e bisonti):* le eventuali differenze tra gli effettivi presenti in loco e quelli dichiarati nella domanda vanno chiarite e documentate in caso di dubbio.
 
-## 2. Controlli di base dei dati sulle superfici nonché delle superfici con contributi per singole colture o con un contributo per la produzione estensiva
-
-- 2.1 *Dati sulle superfici:* le colture dichiarate vanno verificate in loco.
-- 2.2 *Superfici con contributi per singole colture:* le colture dichiarate e il rispetto dell’obbligo relativo al raccolto vanno verificati in loco.
-- 2.3 *Superfici con un contributo per la produzione estensiva:* le colture dichiarate e il rispetto dell’obbligo relativo al raccolto nonché il rispetto delle altre condizioni e degli oneri di gestione vanno verificati in loco.
+## 2. ...
 
 ## 3. Controlli di base delle superfici per la promozione della biodiversità (SPB)
 
-- 3.1 *SPB**con contributo del livello qualitativo**I:*il rispetto delle condizioni e degli oneri di gestione va verificato in loco. La verifica avviene su un campione di superfici e alberi selezionato per ogni tipo di SPB ai sensi dell’articolo 55 OPD[^15].
-- 3.2 *SPB**con contributo del livello qualitativo**II:*sulle paludi, sui prati e sui pascoli secchi nonché sui siti di riproduzione di anfibi che sono biotopi d’importanza nazionale secondo l’articolo 18*a* della legge federale del 1° luglio 1966[^16] sulla protezione della natura e del paesaggio e che sono notificati come superfici per la promozione della biodiversità del livello qualitativo II, non devono essere svolti controlli di base delle esigenze poste al livello qualitativo II. Va verificato in loco un campione di superfici e alberi notificati (particelle) tenendo assolutamente conto di ogni tipo di SPB secondo l’articolo 55 OPD e di tutte le superfici seminate per la prima volta negli anni precedenti.
+- 3.1 *SPB**con contributo del livello qualitativo**I:*il rispetto delle condizioni e degli oneri di gestione va verificato in loco. La verifica avviene su un campione di superfici e alberi selezionato per ogni tipo di SPB ai sensi dell’articolo 55 OPD[^22].
+- 3.2 *SPB**con contributo del livello qualitativo**II:*sulle paludi, sui prati e sui pascoli secchi nonché sui siti di riproduzione di anfibi che sono biotopi d’importanza nazionale secondo l’articolo 18*a* della legge federale del 1° luglio 1966[^23] sulla protezione della natura e del paesaggio e che sono notificati come superfici per la promozione della biodiversità del livello qualitativo II, non devono essere svolti controlli di base delle esigenze poste al livello qualitativo II. Va verificato in loco un campione di superfici e alberi notificati (particelle) tenendo assolutamente conto di ogni tipo di SPB secondo l’articolo 55 OPD e di tutte le superfici seminate per la prima volta negli anni precedenti.
 - 3.3 *SPB con contributo per l’interconnessione:*il rispetto delle condizioni e degli oneri di gestione va verificato in loco. La verifica avviene su un campione di superfici per ogni misura notificata.
 
 Allegato 2
@@ -197,22 +197,29 @@ Allegato 2
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## ...[^17]
+## ...[^24]
 
 [^1]: RS 910.1
 [^2]: RS 916.020
 [^3]: RS 814.201
 [^4]: RS 910.13
 [^5]: RS 910.17
-[^6]: RS 916.310
-[^7]: RS 946.512
-[^8]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^9]: RS 817.032
-[^10]: Nuovo testo giusta l’all. 4 n. 4 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^11]: Nuovo testo giusta l’all. 4 n. 4 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^12]: RS 817.032
-[^13]: Nuovo testo giusta l’all. 4 n. 4 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^14]: [RU 2013 3867, 2015 4517, 2016 3315 n. III, 2017 339 all. 3 n. 4]
-[^15]: RS 910.13
-[^16]: RS 451
-[^17]: Le mod. possono essere consultate alla RU 2018 4171.
+[^6]: Abrogata dal n. I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 751).
+[^7]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 751).
+[^8]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 751).
+[^9]: Nuovo testo giusta l’all. n. 1 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^10]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 751).
+[^11]: RS 946.512
+[^12]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^13]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 751).
+[^14]: RS 817.032
+[^15]: Nuovo testo giusta l’all. 4 n. 4 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^16]: Nuovo testo giusta l’all. 4 n. 4 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^17]: RS 817.032
+[^18]: Nuovo testo giusta l’all. 4 n. 4 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^19]: Introdotto dall’all. n. 1 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^20]: RS 910.13
+[^21]: [RU 2013 3867, 2015 4517, 2016 3315 n. III, 2017 339 all. 3 n. 4]
+[^22]: RS 910.13
+[^23]: RS 451
+[^24]: Le mod. possono essere consultate alla RU 2018 4171.
