@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2098/show_as_json"
+version: "2023-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2179/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 01.01.2022)
+vom 03.04.2001 (Stand 01.01.2023)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -170,8 +170,8 @@ beschliesst:
 - a) Departementssekretariat
 - b) Strassenverkehrsamt
 - c) Kantonspolizei
-- d) Verwaltungspolizei
-- e) Amt für Ausländerfragen
+- d) \* Amt für Inneres
+- e) \*
 - f) \* Amt für Militär und Bevölkerungsschutz
 - g) Zivilstandsamt
 - h) \* ...
@@ -364,6 +364,8 @@ cGS -
 | 28.09.2021 | 01.01.2022 | Art. 9 Abs. 2, b) | geändert | 2021-29 |
 | 28.09.2021 | 01.01.2022 | Art. 9 Abs. 2, c) | geändert | 2021-29 |
 | 28.09.2021 | 01.01.2022 | Art. 9 Abs. 3 | eingefügt | 2021-29 |
+| 06.12.2022 | 01.01.2023 | Art. 6 Abs. 1, d) | geändert | 2022-42 |
+| 06.12.2022 | 01.01.2023 | Art. 6 Abs. 1, e) | geändert | 2022-42 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -415,6 +417,8 @@ cGS -
 | Art. 5 Abs. 5, b) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 6 | 01.07.2003 | 01.07.2003 | geändert | - |
 | Art. 6 | 03.05.2011 | 03.05.2011 | geändert | - |
+| Art. 6 Abs. 1, d) | 06.12.2022 | 01.01.2023 | geändert | 2022-42 |
+| Art. 6 Abs. 1, e) | 06.12.2022 | 01.01.2023 | geändert | 2022-42 |
 | Art. 6 Abs. 1, f) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
 | Art. 6 Abs. 1, f) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 6 Abs. 1, h) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
