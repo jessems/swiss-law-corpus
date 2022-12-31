@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/194028/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/3
 Gesetz über Schule und Bildung
 (Bildungsgesetz)
-Vom 6. Mai 2001 (Stand 1. August 2017)
+Vom 6. Mai 2001 (Stand 1. Januar 2023)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -21,11 +21,11 @@ Art. 1
 
 Geltungsbereich
 
-Dieses Gesetz regelt die Bildung und Erziehung an den öffentlichen Schu len und an Privatschulen. Es enthält zudem Bestimmungen über die Förderung anderer Bildungsbereiche und über die Tagesstrukturen. *
+Dieses Gesetz regelt die Bildung und Erziehung an den öffentlichen Schulen und an Privatschulen. Es enthält zudem Bestimmungen über die Förderung anderer Bildungsbereiche und über die Tagesstrukturen. *
 2
-Auf die Berufsbildung ist dieses Gesetz anwendbar, soweit nicht das Bun desgesetz über die Berufsbildung oder das betreffende kantonale Einführungsrecht besondere Regelungen enthalten.
+Auf die Berufsbildung ist dieses Gesetz anwendbar, soweit nicht das Bundesgesetz über die Berufsbildung oder das betreffende kantonale Einführungsrecht besondere Regelungen enthalten.
 3
-…… *
+…*
 1
 
 Art. 2
@@ -40,8 +40,7 @@ Sie weckt das Verständnis für Mitmenschen und Umwelt und bildet die
 Lernenden, ausgehend von christlichen Grundsätzen, zu selbstständigen
 und verantwortungsbewussten Mitgliedern der Gemeinschaft heran.
 4
-Sie fördert die schöpferischen Kräfte, die Bereitschaft zum Lernen und erweitert das Wissen und die Urteilsfähigkeit der Lernenden im Hinblick auf
-eine sinnvolle Gestaltung und Bewältigung des Lebens.
+Sie fördert die schöpferischen Kräfte, die Bereitschaft zum Lernen und erweitert das Wissen und die Urteilsfähigkeit der Lernenden im Hinblick auf eine sinnvolle Gestaltung und Bewältigung des Lebens.
 1
 
 Art. 3 *
@@ -77,7 +76,7 @@ Art. 5 *
 Zusammenarbeit zwischen Gemeinden
 
 Die Gemeinden können Schulen gemeinsam führen.
-Die Form der Zusammenarbeit richtet sich nach dem Gemeindegesetz 1).
+Die Form der Zusammenarbeit richtet sich nach dem Gemeindegesetz1).
 
 Art. 6
 
@@ -169,7 +168,7 @@ selber aufzukommen. An Fachexkursionen, Schulverlegungen und Projekten
 haben sich die Lernenden bzw. die Erziehungsberechtigten angemessen zu
 beteiligen; die zuständige Behörde legt die Einzelheiten fest. *
 4
-In Härtefällen kann die zuständige Behörde die Kosten gemäss den Absät zen 2 und 3 reduzieren oder erlassen. *
+In Härtefällen kann die zuständige Behörde die Kosten gemäss den Absätzen 2 und 3 reduzieren oder erlassen. *
 1
 
 2. Öffentliche Schulen und öffentliche Bildungsförderung
@@ -213,13 +212,13 @@ Art. 13
 Kindergarten
 
 Der Kindergarten umfasst die ersten zwei Schuljahre. *
-…… *
+…*
 3
 Der Kindergarten ergänzt die Erziehung der Kinder in der Familie und in
 anderen Lebensgemeinschaften. Er fördert die geistig-seelische, die soziale
 und körperliche Entwicklung der Kinder. Er führt sie zur Schulfähigkeit.
 4
-…… *
+…*
 1
 2
 
@@ -238,7 +237,7 @@ Die Primarstufe umfasst das dritte bis achte Schuljahr. *
 Art. 15–17 *
 Art. 18
 
-……
+…
 
 Sekundarstufe I
 
@@ -259,14 +258,14 @@ verschiedenen Schultypen der Sekundarstufe I. Die Regelungen gewährleisten die 
 Art. 19 *
 4
 
-……
+…
 
 IV B/1/3
 Art. 20 *
 
 Oberschule
 
-Die Oberschule umfasst das neunte bis elfte Schuljahr. Sie vertieft und er weitert die Allgemeinbildung und fördert handwerkliche und gestalterische
+Die Oberschule umfasst das neunte bis elfte Schuljahr. Sie vertieft und erweitert die Allgemeinbildung und fördert handwerkliche und gestalterische
 Fähigkeiten. Sie bereitet auf die Berufsausbildung und das Erwerbsleben
 vor.
 1
@@ -312,7 +311,7 @@ eidgenössischem Recht die Vorbereitung auf die Maturität.
 
 Art. 24 *
 
-……
+…
 
 Art. 25 *
 
@@ -330,7 +329,7 @@ Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Ma
 Sonderpädagogik aufgrund der Ermittlung des individuellen Bedarfs über
 die Anordnung verstärkter Massnahmen.
 4
-Der Landrat erlässt eine Verordnung über die Sonderschulung 1). Er regelt
+Der Landrat erlässt eine Verordnung über die Sonderschulung2). Er regelt
 insbesondere
 a.
 die Angebote und Organisation der Kompetenzzentren,
@@ -351,13 +350,13 @@ Jugendliche mit individuellen Bildungsdefiziten, dient der Festigung der
 Berufsreife sowie der Integration und erleichtert damit den Einstieg in Erwerbsleben oder in eine Berufsausbildung. Der Kanton kann die Führung
 von Teilbereichen Dritten übertragen.
 2
-Der Landrat regelt das Weitere auf Stufe Verordnung 2).
+Der Landrat regelt das Weitere auf Stufe Verordnung3).
 1
 
 Art. 27–31 *
 Art. 32
 
-……
+…
 
 Kantonsschule
 
@@ -368,13 +367,13 @@ eine Fachmittelschule und in ein Gymnasium.
 Die Kantonsschule wird von der Schulleitung geführt und steht unter der
 Aufsicht des Kantonsschulrats. Der Landrat regelt die Grundzüge der Organisation sowie der Aufsicht. *
 3
-…… *
+…*
 1
 
 Art. 33–35 *
 Art. 36
 
-……
+…
 
 Auswärtige Bildungsgänge
 
@@ -384,8 +383,8 @@ durch den Abschluss interkantonaler Vereinbarungen sicherzustellen und zu
 erleichtern.
 1
 
-1)
 2)
+3)
 
 6
 
@@ -400,7 +399,7 @@ des Landrates.
 Art. 37–38 *
 Art. 39
 
-……
+…
 
 Erwachsenenbildung
 
@@ -412,7 +411,7 @@ Der Kanton kann die allgemeine Erwachsenenbildung durch Beiträge unterstützen.
 
 Art. 40 *
 
-……
+…
 
 3. Lernende
 Art. 41
@@ -473,8 +472,9 @@ Disziplinarische Anordnungen im Rahmen des Unterrichtsbetriebes treffen
 die Lehrpersonen nach pflichtgemässem Ermessen. Weitergehende Massnahmen dürfen nur aufgrund eines kantonalen oder kommunalen Erlasses
 angeordnet werden und fallen unter Vorbehalt von Absatz 3 in die Zuständigkeit der Schulleitung. *
 3
-Nach erfolgloser schriftlicher Verwarnung kann die Schulkommission Lernende vom Schulbesuch ausschliessen. Bei schweren Verfehlungen ist ein
-sofortiger Ausschluss möglich. *
+Nach erfolgloser schriftlicher Verwarnung kann die Schulkommission
+Lernende vom Schulbesuch ausschliessen. Bei schweren Verfehlungen ist
+ein sofortiger Ausschluss möglich. *
 4
 Sind die ausgeschlossenen Lernenden noch schulpflichtig, sorgt die Schulkommission dafür, dass die Schulpflicht an einem geeigneten Ort erfüllt werden kann. Im letzten Jahr der Schulpflicht kann die Schulkommission statt
 dessen für die Vermittlung einer Arbeitsstelle besorgt sein, wenn dies den
@@ -512,7 +512,7 @@ Beurteilung und Promotion der Lernenden
 
 Die Lernenden werden ganzheitlich und nachvollziehbar beurteilt.
 2
-Der Regierungsrat erlässt Promotionsvorschriften1), welche namentlich Inhalt und Art der Beurteilung, deren schulische Folgen und deren Eröffnung
+Der Regierungsrat erlässt Promotionsvorschriften4), welche namentlich Inhalt und Art der Beurteilung, deren schulische Folgen und deren Eröffnung
 regeln.
 1
 
@@ -531,7 +531,7 @@ Zur Stützung und Förderung von Lernenden, die wegen teilweisen oder generellen
 die Lernziele der Volksschule nicht oder nur teilweise erfüllen, treffen die
 Gemeinden ambulante Fördermassnahmen (Schulische Heilpädagogik, Logopädie, Psychomotorik). Sie können Einführungs- und Kleinklassen führen.
 2
-Der Regierungsrat regelt das Weitere2).
+Der Regierungsrat regelt das Weitere5).
 1
 
 Art. 50
@@ -543,7 +543,7 @@ Schaffung von fachbezogenen Leistungsgruppen innerhalb der Volksschule,
 durch das Überspringen einer Klasse oder durch den vorzeitigen Übertritt in
 höhere Stufen gefördert werden. Die übersprungenen Jahre werden der obligatorischen Schulpflicht (Art. 44) angerechnet.
 2
-Der Regierungsrat regelt das Weitere3). *
+Der Regierungsrat regelt das Weitere6). *
 1
 
 Art. 51 *
@@ -553,13 +553,13 @@ Förderangebot für fremdsprachige Lernende
 Die Gemeinden ermöglichen fremdsprachigen Kindern den erleichterten
 Eintritt in eine Klasse der Volksschule durch besondere Fördermassnahmen.
 2
-Der Regierungsrat regelt das Weitere4).
+Der Regierungsrat regelt das Weitere7).
 1
 
-1)
-2)
-3)
 4)
+5)
+6)
+7)
 
 GS IV B/31/4, IV B/4/8, IV B/4/10
 GS IV B/31/2
@@ -575,7 +575,7 @@ Gesundheitsförderung
 
 Die Förderung der Gesundheit der Lernenden und die Überwachung durch
 den Schulmedizinischen und Schulzahnärztlichen Dienst richten sich nach
-dem Gesundheitsgesetz3).
+dem Gesundheitsgesetz8).
 1
 
 Art. 53 *
@@ -583,10 +583,10 @@ Art. 53 *
 Soziale Massnahmen
 
 Erscheint ein Kind in seinem leiblichen oder geistig-seelischen Wohl gefährdet oder ist es verwahrlost, so sind die Schulorgane verpflichtet, die zu
-seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Die Schulorgane arbeiten dabei mit den gemäss Sozialhilfegesetz 4) zuständigen Stellen
+seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Die Schulorgane arbeiten dabei mit den gemäss Sozialhilfegesetz9) zuständigen Stellen
 zusammen.
 2
-Falls dies im Interesse des Kindes angezeigt erscheint, muss die Schul kommission der KESB Meldung erstatten. *
+Falls dies im Interesse des Kindes angezeigt erscheint, muss die Schulkommission der KESB Meldung erstatten. *
 1
 
 Art. 54 *
@@ -601,13 +601,13 @@ Nutzung dieses Angebots ist fakultativ. *
 3
 Sie erheben von den Erziehungsberechtigten für die Nutzung der Tagesstrukturen einen angemessenen Kostenbeitrag.
 4
-Die Aufsicht richtet sich nach den Bestimmungen des Bundes (Pflegekinderverordnung). Der Regierungsrat regelt die Übertragung der Aufsicht. *
+…*
 1
 
 4. Erziehungsberechtigte
 Art. 55 *
 
-……
+…
 
 Art. 56
 
@@ -626,13 +626,13 @@ Vorhaben im Zusammenhang mit dem Unterricht und dem Schulbetrieb
 frühzeitig informiert.
 1
 
-3)
-4)
-
-10
+8)
+9)
 
 GS VIII A/1/1
 GS VIII E/21/3
+
+10
 
 IV B/1/3
 Die Gemeinde trifft geeignete Massnahmen, um die Mitwirkung der Erziehungsberechtigten zu fördern. *
@@ -653,10 +653,9 @@ die schulische Situation des Kindes von Bedeutung sind.
 Sie haben Einsicht in die Beurteilung ihres Kindes zu nehmen und das
 Zeugnis oder den Schulbericht zu unterzeichnen.
 4
-Sie haben nach Massgabe der anwendbaren Bestimmungen über das Absenzenwesen1) (Art. 93 Abs. 2) für voraussehbare Absenzen eine Bewilligung
-einzuholen und für anderweitiges Fernbleiben ihres Kindes vom Schulunterricht den Grund mitzuteilen.
+Sie haben nach Massgabe der anwendbaren Bestimmungen über das Absenzenwesen10) (Art. 93 Abs. 2) für voraussehbare Absenzen eine Bewilligung einzuholen und für anderweitiges Fernbleiben ihres Kindes vom Schulunterricht den Grund mitzuteilen.
 5
-…… *
+…*
 1
 
 5. Lehrpersonen
@@ -690,7 +689,7 @@ b.
 sich durch die Fachstellen des Departements beraten zu lassen;
 1
 
-1)
+10)
 
 GS IV B/31/2; IV B/4/7
 
@@ -706,7 +705,7 @@ Pflichten der Lehrpersonen
 Die Lehrpersonen sind zu gewissenhafter Berufsausübung verpflichtet.
 Sie haben die seelische, geistige und körperliche Integrität der ihnen anvertrauten Lernenden zu respektieren.
 3
-…… *
+…*
 1
 2
 
@@ -740,7 +739,7 @@ Die Anstellung der Lehrpersonen ist öffentlich-rechtlich und grundsätzlich
 unbefristet. Befristete Anstellungen erfolgen, wo es Gesetz oder Verordnungen vorschreiben. Im Übrigen können befristete Anstellungen vorgenommen
 werden, wenn dafür ein besonderer Bedarf besteht.
 2
-…… *
+…*
 3
 Das Anstellungsverhältnis wird durch einen schriftlichen Vertrag begründet. *
 1
@@ -772,7 +771,6 @@ Art. 66
 Kündigung
 
 Das unbefristete Anstellungsverhältnis kann beidseitig gekündigt werden.
-2
 Kündigungen können nur auf Ende eines Semesters erfolgen. Sie sind
 schriftlich bis 31. März bzw. 31. Oktober mitzuteilen. Kündigungen seitens
 der Ausstellungsinstanz sind zu begründen. *
@@ -782,11 +780,12 @@ der beiden Lehrkräfte, so kann die Anstellungsinstanz das Dienstverhältnis
 der anderen Lehrkraft ebenfalls auflösen. Für diese Kündigungen gelten die
 Fristen gemäss Absatz 2.
 1
+2
 
 Art. 67–70 *
 Art. 71 *
 
-……
+…
 
 Mutterschaftsurlaub
 
@@ -828,7 +827,7 @@ Art. 74 *
 
 Besoldungen
 
-Der Landrat regelt die Besoldung der Lehrpersonen durch Verordnung 1).
+Der Landrat regelt die Besoldung der Lehrpersonen durch Verordnung11).
 Über die individuelle Einreihung sowie über Besoldungsanpassungen entscheidet in der Volksschule die zuständige Gemeindebehörde, bei den weiteren Lehrpersonen die Anstellungsinstanz.
 1
 2
@@ -837,14 +836,14 @@ Art. 75
 
 Lohnfortzahlung
 
-…… *
+…*
 Die Gemeinden können bezüglich der Lohnfortzahlung für ihre Lehrpersonen abweichende Bestimmungen erlassen. *
 1–3
 4
 
 Art. 76 *
 
-……
+…
 
 Art. 77 *
 
@@ -859,7 +858,7 @@ Fragen, die das persönliche Interesse aller oder einzelner Lehrpersonen
 betreffen, in den Ausstand zu treten, nachdem ihr vorher Gelegenheit geboten wurde, sich zu äussern. Für die Schulleitungsvertretung gilt die Ausstandspflicht bei Fragen, die ihr persönliches Interesse betreffen.
 3
 Die Vertretung der Lehrpersonen und der Schulleitung sind im Sinne des
-Gemeindegesetzes bzw. des Personalgesetzes 2) zur Verschwiegenheit verpflichtet. *
+Gemeindegesetzes bzw. des Personalgesetzes12) zur Verschwiegenheit verpflichtet. *
 1
 
 Art. 78 *
@@ -876,17 +875,17 @@ Art. 79
 
 Regierungsrat
 
-Der Regierungsrat hat die Oberaufsicht über das gesamte Schul- und Bil dungswesen inne. Er erlässt die ihm gemäss diesem Gesetz zustehenden
+Der Regierungsrat hat die Oberaufsicht über das gesamte Schul- und Bildungswesen inne. Er erlässt die ihm gemäss diesem Gesetz zustehenden
 Verordnungen und nimmt die zugewiesenen Wahlen vor.
 1
 
-1)
-2)
-
-14
+11)
+12)
 
 GS II C/1/1
 GS II E/2 bzw. II A/6/1
+
+14
 
 IV B/1/3
 Art. 80 *
@@ -937,12 +936,12 @@ Die individuelle Lohneinreihung sowie die weiteren Anstellungsbedingungen richte
 
 Art. 83–85 *
 
-……
+…
 
 7. Schuldienste
 Art. 86–88 *
 
-……
+…
 
 15
 
@@ -1103,9 +1102,6 @@ der zuständigen Stelle des neuen Wohn- oder Aufenthaltsortes schriftlich
 zum Schulbesuch angemeldet werden.
 1
 
-18
-
-IV B/1/3
 Art. 103 * Unentgeltliche Bereitstellung von Schulräumen
 Die Gemeinden sind verpflichtet, ihre Schulräume und Einrichtungen für die
 Weiterbildungsveranstaltungen des Departements, für die Durchführung des
@@ -1115,10 +1111,17 @@ zur Verfügung zu stellen, soweit die Räumlichkeiten nicht für den ordentliche
 1
 
 Art. 104 * Schulverordnung
-Der Landrat regelt durch Verordnung 1) die organisatorischen Grundzüge
+Der Landrat regelt durch Verordnung13) die organisatorischen Grundzüge
 des Volksschulbetriebs.
 1
 
+13)
+
+GS IV B/31/1
+
+18
+
+IV B/1/3
 9. Finanzielle Bestimmungen
 Art. 105 * Finanzierung der Volksschule
 Die Gemeinden tragen unter Vorbehalt der nachfolgenden Absätze die
@@ -1128,19 +1131,12 @@ Der Kanton trägt die Kosten der Sonderschulung gemäss Artikel 25 sowie
 die Kosten der kantonalen Schulen, soweit das Gesetz nichts Abweichendes
 vorsieht.
 3
-Der Kanton leistet für die Tagesstrukturen gemäss Artikel 54 Absatz 2
-pauschale Beiträge. Der Landrat regelt die Bemessung der Beiträge durch
-Verordnung und befindet über deren Höhe mit dem Budget. *
+…*
 1
 
-Art. 105a * Beiträge an die Betreuung vorschulpflichtiger Kinder
-Der Kanton richtet Institutionen für die Betreuung von vorschulpflichtigen
-Kindern Beiträge gemäss Artikel 105 Absatz 3 aus.
-1
+Art. 105a–112 *
 
-Art. 106–112 *
-
-……
+…
 
 10. Rechtsschutz-, Übergangs- und Schlussbestimmungen
 Art. 113
@@ -1149,21 +1145,11 @@ Amtspflichtverletzung und Haftung
 
 Jeder Person steht das Recht zu, Tatsachen aus der Führung und Verwaltung des Trägers einer öffentlichen Schule anzuzeigen, die eine Überprüfung
 oder ein Einschreiten der Aufsichtsbehörde erfordern. Die Behandlung der
-Anzeige richtet sich nach dem Gemeindegesetz bzw. dem Verwaltungsrechtspflegegesetz2).
-1
-
-1)
-2)
-
-GS IV B/31/1
-GS III G/1
-
-19
-
-IV B/1/3
-Die vermögensrechtliche Verantwortlichkeit der Organe und Amtsträger
-des Bildungswesens richtet sich nach dem Staatshaftungsgesetz 1).
+Anzeige richtet sich nach dem Gemeindegesetz bzw. dem Verwaltungsrechtspflegegesetz14).
 2
+Die vermögensrechtliche Verantwortlichkeit der Organe und Amtsträger
+des Bildungswesens richtet sich nach dem Staatshaftungsgesetz15).
+1
 
 Art. 114
 
@@ -1179,12 +1165,21 @@ der Beschwerde an das Verwaltungsgericht. *
 Gegen Verfügungen des Departements sowie gegen Verfügungen und Entscheide des Kantonsschulrates und von Schulbehörden anderer kantonaler
 Schulen kann beim Regierungsrat und gegen dessen Beschwerdeentscheide beim Verwaltungsgericht Beschwerde erhoben werden. *
 4
-…… *
+…*
 5
 Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen
 übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage.
 1
 
+14)
+15)
+
+GS III G/1
+GS II F/2
+
+19
+
+IV B/1/3
 Art. 115
 
 Privatschulen
@@ -1212,36 +1207,29 @@ Art. 117
 
 Änderung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:2)
+Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:16)
 1
 
-1)
-2)
-
-20
-
-GS II F/2
-Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-
-IV B/1/3
 Art. 118 * Übergangsbestimmung zur Änderung vom 3. Mai 2009
 Die Verschiebung des Stichtags auf das Datum gemäss Artikel 43 Absatz 1
 erfolgt während drei Jahren gestaffelt um einen Monat pro Schuljahr. Der
-Regierungsrat legt den Beginn der Verschiebung fest, sobald das HarmosKonkordat zustande gekommen ist. 3)
+Regierungsrat legt den Beginn der Verschiebung fest, sobald das HarmosKonkordat zustande gekommen ist.17)
 1
 
 Art. 119
 1
 
-3)
-
 Inkrafttreten
 
 Dieses Gesetz tritt auf den 1. August 2002 in Kraft.
 
+16)
+17)
+
+Die Änderungen wurden in den betreffenden Erlassen eingefügt.
 Beginn der Verschiebung: Schuljahr 2009/2010 (B RR 12. Mai 2009)
 
-21
+20
 
 IV B/1/3
 
@@ -1626,7 +1614,7 @@ aufgehoben
 
 SBE XI/2 144
 
-22
+21
 
 IV B/1/3
 Beschluss
@@ -2049,7 +2037,7 @@ geändert
 
 SBE XI/2 144
 
-23
+22
 
 IV B/1/3
 Beschluss
@@ -2472,7 +2460,7 @@ aufgehoben
 
 SBE XI/2 144
 
-24
+23
 
 IV B/1/3
 Beschluss
@@ -2835,7 +2823,37 @@ aufgehoben
 
 SBE 2017 11
 
-25
+01.05.2022
+
+01.01.2023
+
+Art. 54 Abs. 4
+
+aufgehoben
+
+SBE 2022 61
+
+01.05.2022
+
+01.01.2023
+
+Art. 105 Abs. 3
+
+aufgehoben
+
+SBE 2022 61
+
+01.05.2022
+
+01.01.2023
+
+Art. 105a
+
+aufgehoben
+
+SBE 2022 61
+
+24
 
 IV B/1/3
 
@@ -3220,7 +3238,7 @@ aufgehoben
 
 SBE X/5 263
 
-26
+25
 
 IV B/1/3
 Element
@@ -3523,6 +3541,16 @@ geändert
 
 SBE 2015 23
 
+Art. 54 Abs. 4
+
+01.05.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 61
+
 Art. 55
 
 04.05.2014
@@ -3633,17 +3661,7 @@ geändert
 
 SBE XI/2 144
 
-Art. 62 Abs. 2
-
-03.05.2009
-
-01.08.2011
-
-geändert
-
-SBE XI/2 144
-
-27
+26
 
 IV B/1/3
 Element
@@ -3655,6 +3673,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 62 Abs. 2
+
+03.05.2009
+
+01.08.2011
+
+geändert
+
+SBE XI/2 144
 
 Art. 63 Abs. 2
 
@@ -4056,17 +4084,7 @@ aufgehoben
 
 SBE XI/2 144
 
-Art. 87
-
-03.05.2009
-
-01.08.2011
-
-aufgehoben
-
-SBE XI/2 144
-
-28
+27
 
 IV B/1/3
 Element
@@ -4078,6 +4096,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 87
+
+03.05.2009
+
+01.08.2011
+
+aufgehoben
+
+SBE XI/2 144
 
 Art. 88
 
@@ -4239,6 +4267,16 @@ geändert
 
 SBE 2015 23
 
+Art. 105 Abs. 3
+
+01.05.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 61
+
 Art. 105a
 
 03.05.2015
@@ -4248,6 +4286,16 @@ Art. 105a
 eingefügt
 
 SBE 2015 23
+
+Art. 105a
+
+01.05.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 61
 
 Art. 106
 
@@ -4429,4 +4477,4 @@ totalrevidiert
 
 SBE XI/2 144
 
-29
+28
