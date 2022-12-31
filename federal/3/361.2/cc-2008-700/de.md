@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das informatisierte Personennachweis‑, <br>Aktennachweis-
 
 (IPAS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. Januar 2022)
+vom 15. Oktober 2008 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -251,7 +251,7 @@ Stämme von Objekten
 - 1. Nummer
 - 2. Name des Objekts
 - 3. Beschreibung
-- 4. Ereignisbezogene Daten (Datum/Zeit von ... bis ...)
+- 4. Ereignisbezogene Daten (Datum/Zeit von … bis …)
 - 5. Land, aus dem das Objekt oder Ereignis stammt
 - 6. Objekt- oder Ereignistyp
 - 7. Adresse
@@ -329,7 +329,7 @@ A = Add (anzeigen, Daten erfassen, und die von der Verwaltungseinheit erfassten 
 | Abteilung Nationale Polizeisysteme | G |  | G |  | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
 | Abteilung AFIS-DNA | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  | A |
 | Sektion Ausweisschriften Nachforschungen nach vermissten Personen | G | G | G |  | A | G | G |  | A | G | G |  | A | G | G |  | A | A | A | A | A | A | A | A | A |
-| Zentralstellen Sprengstoff, Pyrotechnik und Waffen | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+| Zentralstellen Explosivstoffe und Waffen | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
 | Fachbereich Hooliganismus | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
 
 ## Bundeskriminalpolizei
