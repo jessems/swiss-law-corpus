@@ -3,21 +3,21 @@ jurisdiction: "BS"
 number: "833.110"
 title: "Ordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/223304/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4795"
 format: "pdf"
 ---
 
 833.110
 
-Berufliche Vorsorge: Verordnung
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Ordnung über die berufliche Vorsorge
 
 1)
 
-Vom 23. Januar 2012 (Stand 1. Januar 2018)
+Vom 23. Januar 2012 (Stand 1. Januar 2023)
 Der Verwaltungsrat der BSABB (BVG- und Stiftungsaufsicht beider Basel),
 gestützt auf § 6 lit. j und k des BVG- und Stiftungsaufsichtsvertrags vom 8./14. Juni 2011 2) i.V.m.
 Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
@@ -50,7 +50,7 @@ zuständigen Handelsregister das Statut zur Eintragung ein.
 
 Aufgaben der BSABB
 
-Die BSABB wacht darüber, dass die beaufsichtigten Einrichtungen die gesetzlichen Vorschriften einhalten. Sie erfüllt die ihr durch das Bundesrecht übertragenen Aufgaben (BVG und dessen Ausfüh rungsbestimmungen sowie ZGB). Sie nimmt Einsicht in die jährliche Berichterstattung der Vorsorgeeinrichtung, die Berichte der Revisionsstelle und die Berichte der Expertin oder des Experten für
+Die BSABB wacht darüber, dass die beaufsichtigten Einrichtungen die gesetzlichen Vorschriften einhalten. Sie erfüllt die ihr durch das Bundesrecht übertragenen Aufgaben (BVG und dessen Ausführungsbestimmungen sowie ZGB). Sie nimmt Einsicht in die jährliche Berichterstattung der Vorsorgeeinrichtung, die Berichte der Revisionsstelle und die Berichte der Expertin oder des Experten für
 berufliche Vorsorge. Sie prüft insbesondere
 a)
 die Organisation der Vorsorgeeinrichtung (Art. 51 BVG und Art. 89a Abs. 6 ZGB) 6)
@@ -76,7 +76,7 @@ SR 831.435.1.
 
 1
 
-Berufliche Vorsorge: Verordnung
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 d)
 
@@ -89,7 +89,7 @@ Die BSABB führt auch die Register über die berufliche Vorsorge, sowie die übr
 3
 Die BSABB genehmigt Urkundenänderungen bei beaufsichtigten Einrichtungen. Bei den Vorsorgegenossenschaften und den Vorsorgeeinrichtungen des öffentlichen Rechts prüft sie Statutenänderungen auf deren Rechtskonformität hin.
 4
-Beschlüsse über die Liquidation oder Fusion sowie von damit zusammenhängenden Vermögensübertragungen und -aufteilungen von beaufsichtigten Einrichtungen bedürfen vor deren Vollzug der Genehmigung durch die BSABB. 7)
+Beschlüsse über die Liquidation oder Fusion sowie von damit zusammenhängenden Vermögensübertragungen und -aufteilungen von beaufsichtigten Einrichtungen bedürfen vor deren Vollzug der Genehmigung durch die BSABB. *
 5
 Die BSABB hebt beaufsichtigte Einrichtungen auf Antrag oder von Amtes wegen auf, wenn diese ihren Zweck nachweislich nicht mehr erfüllen können.
 2
@@ -146,18 +146,14 @@ Es gelten für die Rechnungslegung die besonderen Vorschriften des BVG und seine
 Die Berichterstattungsunterlagen sind im Original und rechtsgültig unterzeichnet einzureichen.
 3
 
-7)
-
-§ 3 Abs. 4 in der Fassung des VR-Beschlusses vom 2. 10. 2014 (wirksam seit 1. 1. 2015).
-
 2
 
-Berufliche Vorsorge: Verordnung
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 5
 
 833.110
 
-… 8)
+…*
 
 § 7
 
@@ -186,7 +182,7 @@ Die Unterlagen können im Entwurf zur Vorprüfung bei der BSABB eingereicht werd
 
 Mitteilungspflichten
 
-Vom obersten Organ der beaufsichtigten Einrichtung erlassene Reglemente und deren allfällige Änderungen sind der BSABB umgehend zur Kenntnis zu bringen. Die Unterlagen sind der BSABB in Papierform zuzustellen. Vorbehältlich anderer Abmachung mit der BSABB löst die Einreichung von Unterlagen in elektronischer Form Gebühren zu Lasten der beaufsichtigten Einrichtung aus.
+Vom obersten Organ der beaufsichtigten Einrichtung erlassene Reglemente und deren allfällige Änderungen sind der BSABB umgehend zur Kenntnis zu bringen. Die Unterlagen sind der BSABB in Papierform oder über deren Portal elektronisch zuzustellen. *
 2
 Änderungen der Organe von beaufsichtigten Einrichtungen und ihrer Zusammensetzung sind, soweit
 sie im Handelsregister einzutragen sind, dem zuständigen Handelsregister zur Eintragung zu melden.
@@ -198,7 +194,7 @@ der Einrichtung wesentlichen Einfluss haben können.
 4
 Die Informationspflichten der Revisionsstellen und der Expertinnen oder der Experten für berufliche
 Vorsorge richten sich nach den Bestimmungen der Verordnung über die berufliche Vorsorge
-(BVV2). 9)
+(BVV2). 7)
 1
 
 IV. Gebühren
@@ -206,23 +202,194 @@ IV. Gebühren
 Die BSABB erhebt für ihre Tätigkeit Gebühren gemäss Anhang.
 Die Höhe der durch die BSABB den Vorsorgeeinrichtungen für die Oberaufsichtskommission in
 Rechnung zu stellenden Oberaufsichtsabgabe richtet sich nach Art. 7 Abs. 1 der Verordnung über die
-Aufsicht in der beruflichen Vorsorge (BVV1). 10)
+Aufsicht in der beruflichen Vorsorge (BVV1). *
 1
 2
 
 V. Schlussbestimmung
+
 Diese Ordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Sie ist dem Eidg. Departement
 des Innern gestützt auf Art. 97 Abs. 3 BVG zur Kenntnis zu bringen.
 
-8)
-9)
-10)
+7)
 
-§ 6 Abs. 5 aufgehoben durch VR-Beschluss vom 2. 10. 2014 (wirksam seit 1. 1. 2015).
 SR 831.441.1.
-§ 9 Abs. 2 in der Fassung des VR-Beschlusses vom 2. 10. 2014 (wirksam seit 1. 1. 2015).
 
 3
+
+833.110
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+23.01.2012
+
+01.01.2012
+
+Erlass
+
+Erstfassung
+
+KB 28.01.2012
+
+02.10.2014
+
+01.01.2015
+
+§ 3 Abs. 4
+
+geändert
+
+-
+
+02.10.2014
+
+01.01.2015
+
+§ 6 Abs. 5
+
+aufgehoben
+
+-
+
+02.10.2014
+
+01.01.2015
+
+§ 9 Abs. 2
+
+geändert
+
+-
+
+25.10.2017
+
+01.01.2018
+
+Anhang 833.110
+
+Inhalt geändert
+
+KB 25.11.2017
+
+29.08.2022
+
+01.01.2023
+
+§ 8 Abs. 1
+
+geändert
+
+KB 29.10.2022
+
+29.08.2022
+
+01.01.2023
+
+Anhang 833.110
+
+Inhalt geändert
+
+KB 29.10.2022
+
+4
+
+833.110
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+23.01.2012
+
+01.01.2012
+
+Erstfassung
+
+KB 28.01.2012
+
+§ 3 Abs. 4
+
+02.10.2014
+
+01.01.2015
+
+geändert
+
+-
+
+§ 6 Abs. 5
+
+02.10.2014
+
+01.01.2015
+
+aufgehoben
+
+-
+
+§ 8 Abs. 1
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+KB 29.10.2022
+
+§ 9 Abs. 2
+
+02.10.2014
+
+01.01.2015
+
+geändert
+
+-
+
+Anhang 833.110
+
+25.10.2017
+
+01.01.2018
+
+Inhalt geändert
+
+KB 25.11.2017
+
+Anhang 833.110
+
+29.08.2022
+
+01.01.2023
+
+Inhalt geändert
+
+KB 29.10.2022
+
+5
 
 Berufliche Vorsorge: Ordnung
 
@@ -241,74 +408,72 @@ ab
 
 1)
 
-Gebühr in Fr.
-
 100’000
 
-455
+Gebühr in Fr.
+500
 
 100’001 - 500’000
 
-935
+1’025
 
 500’001 - 1’000’000
 
-1’280
+1’405
 
 1’000’001 - 5’000’000
 
-1’625
+1’935
 
 5’000’001 -10’000’000
 
-2’020
+2’410
 
 10’000’001 - 20’000’000
 
-2’950
+3’660
 
 20’000’001 - 50’000’000
 
-3’520
+4’365
 
 50’000’001 - 100’000’000
 
-4’150
+5’145
 
 100’000’001 - 250’000’000
 
-5’050
+6’505
 
 250’000’001 - 500’000’000
 
-6’030
+7’765
 
 500’000’001 - 750’000’000
 
-7’500
+9’660
 
 750’000’001 - 1’000’000’000
 
-8’950
+11’525
 
 1’000’000’001 - 2’500’000’000
 
-13’450
+17’965
 
 2’500’000’001 - 5’000’000’000
 
-18’900
+25’245
 
 5’000’000’001 - 10’000’000’000
 
-24’300
+32’460
 
 10’000’000’001
 
-31’500
+42’075
 
-Anhang in der Fassung des VR-Beschlusses vom 25. 10. 2017 (wirksam seit 1. 1. 2018).
-
+Fassung vom 29. August 2022, in Kraft seit 1. Januar 2023 (KB 29.10.2022)
 1
 
 Berufliche Vorsorge: Ordnung
@@ -318,7 +483,6 @@ Anhang 833.110
 2
 
 Die BSABB erhebt für die nachfolgend umschriebenen Handlungen Gebühren in folgendem Gebührenrahmen:
-
 Handlung
 
 Gebühr in Fr.
@@ -438,15 +602,6 @@ Mahnungen von Berichterstattungsunterlagen (inkl. Vollständigkeitsmahnungen) un
 
 s)
 
-Kopiaturen von elektronisch eingereichten Prüfunterlagen (z.B. PDFFormat)
-Grundgebühr
-zusätzlich je Seite
-
-100
-2
-
-t)
-
 Registerauszug pro Einrichtung
 
 50
@@ -456,17 +611,9 @@ Registerauszug pro Einrichtung
 Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die Amtshandlung veranlasst. Wer eine
 Amtshandlung veranlasst, kann zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei
 Aufsichtsbeschwerden und bei Beschwerden nach Art. 53d Abs. 6 BVG werden die Gebühren der unterliegenden Partei auferlegt. Davon ausgenommen sind Verfahren nach Art. 86a Abs. 8 BVG.
-
-2
-
-Berufliche Vorsorge: Ordnung
-
-Anhang 833.110
-
 4
-
 Gibt eine beaufsichtigte Einrichtung Anlass zu ausserordentlicher Kontrolle oder zu ausserordentlichen Abklärungen, so können die Gebühren, bei Gebührenrahmen die obere Gebühr, maximal verdoppelt werden.
 5
 Die Gebühr wird bei Rechnungsstellung fällig und sie ist innert 30 Tagen zu bezahlen.
 
-3
+2
