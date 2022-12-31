@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "761"
 title: "Gesetz über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/761/versions/1891/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/761/versions/3486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3606"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Prävention vor Schäden durch Brand- und gravitative Naturg
 
 (Brand- und Naturgefahrenpräventionsgesetz, BNPG)
 
-Vom 12.01.2017 (Stand 01.01.2018)
+Vom 12.01.2017 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -143,9 +143,9 @@ beschliesst:[^2]
 
 ###### § 17 Vollzug
 
-<sup>1</sup> Der Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen richtet sich nach der Gesetzgebung über das Verwaltungsverfahren. Die Direktion der BGV bzw. der Gemeinderat gelten als sachlich zuständige Direktion.
+<sup>1</sup> Der Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen richtet sich nach der Gesetzgebung über das Verwaltungsverfahren. Die Geschäftsleitung der BGV bzw. der Gemeinderat gelten als sachlich zuständige Direktion. \*
 
-<sup>2</sup> Die Direktion der BGV kann auf den Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen verzichten und die Baute oder Anlage von deren Versicherung ausschliessen. Die Einzelheiten richten sich nach der Sachversicherungsgesetzgebung.
+<sup>2</sup> Die Geschäftsleitung der BGV kann auf den Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen verzichten und die Baute oder Anlage von deren Versicherung ausschliessen. Die Einzelheiten richten sich nach der Gebäudeversicherungsgesetzgebung. \*
 
 ###### § 18 Beiträge
 
@@ -153,7 +153,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Sie kann auch Beiträge an Schutzmassnahmen gegen Schäden durch andere als gravitative Naturgefahren leisten.
 
-<sup>3</sup> Die Verwaltungskommission der BGV (Verwaltungskommission) regelt die Beiträge im Reglement.
+<sup>3</sup> Der Verwaltungsrat der BGV («Verwaltungsrat») regelt die Beiträge. \*
 
 # 3 Schlussbestimmungen
 
@@ -163,7 +163,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Gegen Schutzmassnahmeverfügungen der BGV kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Beschwerde ist innert weiteren 30 Tagen zu begründen.
 
-<sup>3</sup> Gegen Beitragsverfügungen der BGV kann innert 10 Tagen bei der Verwaltungskommission Beschwerde erhoben werden. Gegen ihre Beschwerdeentscheide kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden.
+<sup>3</sup> Gegen Beitragsverfügungen der BGV kann innert 10 Tagen beim Verwaltungsrat Beschwerde erhoben werden. Gegen seine Beschwerdeentscheide kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden. \*
 
 ###### § 20 Strafbestimmung
 
@@ -175,19 +175,29 @@ GS 2017.043
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2366)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12445)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 12.01.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.043 |
+| 24.03.2022 | 01.01.2023 | § 17 Abs. 1 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 17 Abs. 2 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 18 Abs. 3 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 19 Abs. 3 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.106 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.01.2017 | 01.01.2018 | Erstfassung | GS 2017.043 |
+| § 17 Abs. 1 | 24.03.2022 | 01.01.2023 | geändert | GS 2022.106 |
+| § 17 Abs. 2 | 24.03.2022 | 01.01.2023 | geändert | GS 2022.106 |
+| § 18 Abs. 3 | 24.03.2022 | 01.01.2023 | geändert | GS 2022.106 |
+| § 19 Abs. 3 | 24.03.2022 | 01.01.2023 | geändert | GS 2022.106 |
+| Anhang 1 | 24.03.2022 | 01.01.2023 | Inhalt geändert | GS 2022.106 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 16. März 2017. Mit Verfügung der Landeskanzlei vom 17. März 2017 für rechtskräftig erklärt.
