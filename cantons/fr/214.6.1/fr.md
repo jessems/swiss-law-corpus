@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/220343/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "pdf"
 ---
 
 214.6.1
 Loi sur la mensuration officielle (LMO)
-du 07.11.2003 (version entrée en vigueur le 01.07.2016)
+du 07.11.2003 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 950 du code civil suisse;
@@ -814,8 +814,7 @@ Plan-inventaire du domaine et des passages publics
 Les géomètres établissent un plan-inventaire du domaine et des passages
 publics, qui comprend:
 a) les lacs et les cours d'eau du domaine public;
-b) les routes, chemins et autres voies, qui sont du domaine public cantonal
-ou communal, y compris les chemins publics de dévestiture et les sentiers publics;
+b) les infrastructures de mobilité qui font partie du domaine public cantonal ou communal;
 c) les passages établis sous forme de servitudes inscrites au registre foncier en faveur de l'Etat ou de la commune concernée;
 d) …
 2
@@ -2082,6 +2081,7 @@ Elément touché
 17.03.2015
 17.03.2015
 17.03.2016
+05.11.2021
 
 Section 1.2.4
 Art. 27
@@ -2130,6 +2130,7 @@ Art. 109
 Art. 110
 Art. 111
 Art. 34
+Art. 50 al. 1, b)
 
 Type de
 modification
@@ -2178,6 +2179,7 @@ modifié
 introduit
 abrogé
 abrogé
+modifié
 modifié
 modifié
 
@@ -2232,6 +2234,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.07.2016
+01.01.2023
 
 Source (ROF depuis 2002)
 2015_029
@@ -2281,6 +2284,7 @@ Source (ROF depuis 2002)
 2015_029
 2015_029
 2016_051
+2021_147
 
 214.6.1
 
@@ -2556,6 +2560,7 @@ Art. 46
 Art. 47
 Art. 48
 Art. 50
+Art. 50 al. 1, b)
 Art. 52
 Art. 55a
 Art. 59
@@ -2599,6 +2604,7 @@ Art. 111
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -2655,6 +2661,7 @@ Adoption
 17.03.2015
 17.03.2015
 10.02.2012
+05.11.2021
 17.03.2015
 17.03.2015
 17.03.2015
@@ -2707,6 +2714,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2013
+01.01.2023
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2756,6 +2764,7 @@ Source (ROF depuis 2002)
 2015_029
 2015_029
 2012_016
+2021_147
 2015_029
 2015_029
 2015_029

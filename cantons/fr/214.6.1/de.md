@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/220343/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "pdf"
 ---
 
 214.6.1
 Gesetz über die amtliche Vermessung (AVG)
-vom 07.11.2003 (Fassung in Kraft getreten am 01.07.2016)
+vom 07.11.2003 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 950 des Schweizerischen Zivilgesetzbuches und die Artikel 38-48 des Schlusstitels;
@@ -811,8 +811,8 @@ Durchgänge
 1
 Die Geometerin oder der Geometer erstellt einen Inventarplan des öffentlichen Gebietes und der öffentlichen Durchgänge. Dieser enthält:
 a) die öffentlichen Seen und Wasserläufe;
-b) die Strassen, Wege und anderen Verkehrsverbindungen, die zu den öffentlichen Sachen des Staates und der Gemeinden gehören (inbegriffen
-die öffentlichen Flurwege und Fusswege);
+b) Mobilitätsinfrastrukturen, die zu den öffentlichen Sachen des Staates
+und der Gemeinden gehören;
 c) die Durchgangsrechte, die zugunsten des Staates oder der betreffenden
 Gemeinde als Dienstbarkeiten im Grundbuch eingetragen sind;
 d) …
@@ -2088,6 +2088,7 @@ Beschluss
 17.03.2015
 17.03.2015
 17.03.2016
+05.11.2021
 
 Berührtes Element
 Art. 27
@@ -2136,6 +2137,7 @@ Art. 109
 Art. 110
 Art. 111
 Art. 34
+Art. 50 Abs. 1, b)
 
 Änderungstyp
 aufgehoben
@@ -2182,6 +2184,7 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -2234,6 +2237,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.07.2016
+01.01.2023
 
 Quelle (ASF seit 2002)
 2015_029
@@ -2282,6 +2286,7 @@ Quelle (ASF seit 2002)
 2015_029
 2015_029
 2016_051
+2021_147
 
 214.6.1
 
@@ -2559,6 +2564,7 @@ Art. 46
 Art. 47
 Art. 48
 Art. 50
+Art. 50 Abs. 1, b)
 Art. 52
 Art. 55a
 Art. 59
@@ -2601,6 +2607,7 @@ Art. 110
 Art. 111
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -2655,6 +2662,7 @@ Beschluss
 17.03.2015
 17.03.2015
 10.02.2012
+05.11.2021
 17.03.2015
 17.03.2015
 17.03.2015
@@ -2705,6 +2713,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2013
+01.01.2023
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2753,6 +2762,7 @@ Quelle (ASF seit 2002)
 2015_029
 2015_029
 2012_016
+2021_147
 2015_029
 2015_029
 2015_029
