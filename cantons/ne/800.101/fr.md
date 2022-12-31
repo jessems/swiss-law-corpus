@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "800.101"
-title: "Loi portant constitution d’un établissement de droit public pour le maintien à domicile (NOMAD – Neuchâtel organise le maintien à domicile)"
+title: "Loi sur Nomad"
 lang: "fr"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/63034/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11987"
 format: "pdf"
 ---
@@ -15,17 +15,15 @@ septembre
 2006
 
 Loi
-portant constitution d’un établissement de droit public
-pour le maintien à domicile
-(NOMAD – Neuchâtel organise le maintien à domicile)
+sur Nomad (LNomad)1)
 
 Etat au
-1er novembre 2019
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
-Neuchâtel, du 24 septembre 20001);
-vu la loi de santé (LS), du 6 février 19952);
+Neuchâtel, du 24 septembre 20002);
+vu la loi de santé (LS), du 6 février 19953);
 sur la proposition du Conseil d'Etat, du 26 juin 2006,
 décrète:
 
@@ -34,90 +32,132 @@ Dispositions générales
 Raison sociale et
 statut
 
-Article premier 1Sous la raison sociale "NOMAD – Neuchâtel organise le
-maintien à domicile" (ci-après: NOMAD), il est constitué un établissement de
-droit public cantonal.
+Article premier4) 1Un établissement de droit public cantonal est constitué sous
+la raison sociale «Nomad».
+Nomad est une organisation de soins et d’aide à domicile (OSAD) au sens de
+l’article 51 de l’Ordonnance fédérale sur l’assurance-maladie (OAMal), du 27
+juin 1995 et une institution de santé au sens de la loi de santé, du 6 février 1995.
 2
-
-Il est doté de la personnalité juridique.
 
 3
 
-Il est reconnu d'utilité publique, au sens de l'article 84, alinéa 1, LS.
-
+Il est doté de la personnalité juridique et est reconnu d'utilité publique, au sens
+de l'article 84, alinéa 1 LS.
 Siège
 
-Art. 2 NOMAD a son siège à La Chaux-de-Fonds.
+Art. 2 Nomad a son siège à La Chaux-de-Fonds.
 
 Buts
 
-Art. 3 NOMAD a pour buts de:
-a) favoriser le maintien à domicile sur tout le territoire du canton de Neuchâtel,
-notamment par la livraison de prestations d'aide et de soins à domicile;
-b) garantir à la population l'accès à des prestations de maintien à domicile de
-proximité, économiques et de qualité;
-c) collaborer étroitement avec les services de l'Etat, les communes, les milieux
-associatifs concernés, les intervenants à domicile privés ou publics, pour
-appliquer la politique de maintien à domicile définie par le Conseil d'Etat;
-d) maîtriser l'évolution des coûts de la santé par une affectation optimale des
-ressources à disposition;
-e) proposer d'autres mesures innovantes afin de favoriser le maintien à
-domicile à des conditions sociales et économiques adéquates.
+Art. 35) Nomad a pour buts et missions de:
+a) participer à la mise en œuvre de la planification sanitaire pour l’ensemble du
+territoire cantonal, en offrant des prestations de soins, d’accompagnement et
+de soutien à domicile au sens de la législation fédérale en matière
+d’assurances sociales et au sens de la loi sur l’accompagnement et le soutien
+à domicile (LASDom), du 1er novembre 20226);
+b) offrir des prestations économiques, de qualité et durables;
+c) collaborer étroitement avec les acteurs du réseau socio-sanitaire ainsi
+qu’avec les services de l'Etat, les communes et les milieux associatifs
+concernés;
 
-Garantie de l'Etat
+1)
 
-Art. 4 L'Etat peut garantir les engagements financiers de NOMAD.
-
+Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
 FO 2006 No 69
-1) RSN 101
-2) RSN 800.1
+2) RSN 101
+3) RSN 800.1
+4) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+5) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+6) RSN 800.4
 
 1
 
 800.101
+d) participer à la maîtrise des coûts de la santé par une affectation optimale des
+ressources à disposition et par une recherche de la complémentarité tant
+interne qu’externe;
+e) contribuer à la relève du personnel soignant en déployant des activités de
+formation;
+f) proposer des programmes de santé publique et d'autres mesures innovantes
+permettant aux bénéficiaires de vivre à domicile dans des conditions sociales
+et économiques adéquates et, sur mandat du Conseil d’Etat, participer à leur
+mise en œuvre;
+g) participer aux activités de recherche et de développement par la collaboration
+avec les instituts académiques, techniques et industriels;
+h) contribuer au développement économique et social du canton et de ses
+régions, en favorisant notamment le maintien et la circulation de revenus ainsi
+que le partenariat social.
+Garantie de l'Etat
+
+Art. 4 L'Etat peut garantir les engagements financiers de Nomad.
+
 Patrimoine
 
-Art. 5 Le patrimoine de NOMAD est constitué des biens dont il est
-propriétaire et qu'il gère de manière autonome.
+Art. 5 Le patrimoine de Nomad est constitué des biens dont il est propriétaire
+et qu'il gère de manière autonome.
 
 Exonération fiscale Art. 6
-Droit des
-patient-e-s
+Droit des patiente-s
 
-NOMAD est exonéré de tout impôt et taxe cantonaux et communaux.
+Nomad est exonéré de tout impôt et taxe cantonaux et communaux.
 
-Art. 7 Dans le cadre de la planification sanitaire cantonale et des mandats de
-prestations à lui confier, NOMAD garantit aux patient-e-s:
-a) une assistance médicale et socio-sanitaire d'égale qualité, quelle que soit la
-nature de leur couverture d'assurance;
+Art. 77) Dans le cadre de la planification sanitaire cantonale et des mandats de
+prestations qui lui sont attribués, Nomad garantit à ses bénéficiaires:
+a) des prestations d'égale qualité, quelle que soit la nature de leur couverture
+d’assurance;
 b) le respect absolu de leur dignité et de leur liberté;
 c) une large information leur permettant de se déterminer et de donner leur
 consentement éclairé.
 
 Responsabilité
 
-Art. 8 La responsabilité de tout le personnel de NOMAD, y compris celle des
+Art. 8 La responsabilité de tout le personnel de Nomad, y compris celle des
 membres du Conseil d'administration, est régie par la loi sur la responsabilité
 des collectivités publiques et de leurs agents (loi sur la responsabilité), du 26
-juin 19893).
+juin 19898).
 
-Rapports de travail Art. 94)
+Rapports de travail Art. 99)
 
 1
 
 La convention collective de travail CCT Santé 21 régit les rapports de
-travail du personnel de NOMAD, sous réserve des exceptions prévues par la
-CCT Santé 21 elle-même.
+travail du personnel de Nomad, sous réserve des exceptions prévues par la CCT
+Santé 21 elle-même.
 Si les partenaires sociaux ne sont pas parvenus à un accord, le Conseil d’Etat
 fixe les conditions de travail.
 2
 
-Formation du
-personnel
+7)
 
-Art. 10 NOMAD favorise la formation, notamment par la création et la
-coordination de places de stage et d'apprentissage à l'intérieur de ses
-structures, ainsi que par la formation continue et post-grade du personnel.
+8)
+9)
+
+2
+
+Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+RSN 150.10
+Teneur selon L du 19 février 2019 (FO 2019 N° 10) avec effet au 1 er novembre 2019 et L du
+1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+
+800.101
+Formation et
+réinsertion
+professionnelle
+
+Art. 1010) 1Nomad favorise la formation, notamment par la création et la
+coordination de places de stage et d'apprentissage, ainsi que par la formation
+continue et post-grade du personnel.
+2
+
+Il soutient au besoin la reconversion professionnelle de son personnel.
+
+3
+
+Il favorise la réinsertion professionnelle.
 
 CHAPITRE 2
 Autorités supérieures
@@ -125,11 +165,11 @@ Autorités
 supérieures
 1. Désignation
 
-Art. 11 Les autorités supérieures de NOMAD sont:
+Art. 1111) Les autorités supérieures de Nomad sont:
 
 2. Grand Conseil
 
-Art. 125)
+Art. 1212)
 
 a) le Grand Conseil;
 b) le Conseil d'Etat.
@@ -137,73 +177,81 @@ b) le Conseil d'Etat.
 
 Le Grand Conseil:
 
-a) adopte le budget et les comptes de NOMAD par le budget et les comptes
-de l'Etat;
-b) approuve les options stratégiques s'inscrivant dans le cadre de la
-planification sanitaire prises par NOMAD.
+a) valide les contributions de l'Etat à Nomad par l’adoption du budget et des
+comptes de l'Etat;
+b) garantit si nécessaire les engagements de Nomad;
+c) valide les options stratégiques de Nomad;
 2
 
-Il est informé de la réalisation des objectifs de NOMAD par un rapport
-quadriennal établi par le Conseil d'Etat, conformément à l'article 83, alinéa 3,
-LS.
-3)
-4)
-5)
-
-2
-
-RSN 150.10
-Teneur selon L du 19 février 2019 (FO 2019 N° 10) avec effet au 1er novembre 2019
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
-
-800.101
+Il est informé de la réalisation des objectifs et des options stratégiques de
+Nomad, ainsi que du subventionnement des prestations d’intérêt général par un
+rapport quadriennal établi par le Conseil d’Etat conformément à la LS.
 3
 
-Il garantit si nécessaire les engagements de NOMAD.
+Abrogé.
 
 3. Conseil d'Etat
 
-Art. 13
+Art. 1313)
 
 1
 
 Le Conseil d'Etat:
 
-a) exerce la haute surveillance sur NOMAD;
-b) nomme les membres du Conseil d'administration de NOMAD;
-c) définit les champs d'activité couverts par NOMAD;
-d) veille à ce que les prestations de NOMAD soient livrées de manière égale
-dans l'ensemble du canton;
-e) détermine avec NOMAD les mandats de prestations dans le cadre de
-l'organisation sanitaire cantonale;
-f) fixe avec NOMAD le mode de financement de ses prestations;
-g) fixe avec NOMAD son budget annuel global et, dans ce cadre, la
-participation de l'Etat, sous forme d'indemnité;
-h) fixe la rémunération des membres du Conseil d'administration;
-i) autorise les investissements et les désinvestissements exceptionnels de
-NOMAD qui ne sont pas prévus dans le contrat de prestations.
+a) exerce la haute surveillance sur Nomad;
+b) nomme les membres du Conseil d'administration de Nomad;
+c) définit les champs d'activité couverts par Nomad;
+d) peut obliger Nomad d’effectuer des prestations de manière à assurer la
+couverture de l’entier de territoire;
+e) veille à ce que les prestations de Nomad soient économiques, de qualité et
+durables;
+f) présente les options stratégiques de Nomad au Grand Conseil;
+g) définit et négocie avec Nomad les mandats de prestations;
+h) fixe avec Nomad le mode de financement de ses prestations dans le respect
+des législations fédérale et cantonale;
+i) approuve la rémunération des membres du Conseil d'administration;
+
+10)
+
+Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+11) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41) et L du 1er novembre 2022 (FO 800.4;
+FO 2022 N° 46) avec effet au 1er janvier 2023
+12) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41) et L du 1er novembre 2022 (FO 800.4;
+FO 2022 N° 46) avec effet au 1er janvier 2023
+13) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+
+3
+
+800.101
+j) autorise les investissements et les désinvestissements exceptionnels de
+Nomad qui ne sont pas prévus dans le contrat de prestations;
+k) veille à ce que l’activité de Nomad contribue à un développement
+économique et social équilibré du canton et de ses régions;
+l) approuve les comptes annuels de Nomad et donne décharge sur la gestion.
 2
 
 Il désigne le département compétent pour l'exécution de ces tâches, lequel
-dispose du service de la santé publique comme organe opérationnel.
+dispose du service en charge de la santé publique comme organe opérationnel.
 3
 
-Il dispose du Conseil de santé prévu aux articles 13 et suivants LS comme
-organe consultatif en matière de maintien à domicile.
+Abrogé.
 
 CHAPITRE 3
 Organisation
 Organes
 
-Art. 14 Les organes de NOMAD sont:
+Art. 1414) Les organes de Nomad sont:
 a) le Conseil d'administration;
 b) la direction générale.
 
 Section 1: Le Conseil d'administration
 Composition
 
-Art. 15 1Le Conseil d'administration se compose de cinq membres nommés
-par le Conseil d'Etat.
+Art. 1515) 1Le Conseil d'administration se compose au minimum de cinq
+membres et au maximum de sept membres. Ils sont nommés par le Conseil
+d'Etat.
 2
 
 Le Conseil d'Etat désigne parmi eux un-e président-e et un-e vice-président-e
@@ -214,86 +262,143 @@ Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
 d'Etat et le département compétent.
 Durée
 
-Art. 16 1Les membres du Conseil d'administration de NOMAD sont nommés
+Art. 1616) 1Les membres du Conseil d'administration de Nomad sont nommés
 pour quatre ans au début de chaque période de législature.
 2
 
-Ils sont immédiatement rééligibles au maximum trois fois.
+Ils peuvent être repourvus dans leur fonction au maximum deux fois.
 
 Limite d'âge
 
-Art. 176)
+Art. 1717)
 ans.
-6)
 
 1
 
 L'âge limite des membres du Conseil d'administration est fixée à 70
 
-Teneur selon L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1er décembre 2018
-
-3
-
-800.101
 2
 
-Lorsque le membre atteint 70 ans en cours de législature, son mandat peut
-être exceptionnellement prolongé jusqu’à la fin de celle-ci.
+Lorsque le membre atteint 70 ans en cours de mandat, il peut aller au terme de
+son mandat avec l’accord du Conseil d’Etat.
+Incompatibilités
+
+Art. 17a18) Ne peuvent être nommés au Conseil d'administration:
+a) les membres du personnel de Nomad;
+b) les personnes se trouvant en situation de conflit d'intérêt.
+14)
+
+Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+15) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+16) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+17) Teneur selon L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 er décembre 2018 et L du
+1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+18) Introduit par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+
+4
+
+800.101
+Récusation
+
+Art. 17b19) Appelés à prendre part à une discussion ou à un vote, les membres
+du Conseil d'administration de Nomad doivent se récuser d'office pour les motifs
+prévus à l'article 11 de la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197920).
+
 Compétences
 1. Généralités
 
-Art. 18
+Art. 1821)
 
 1
 
-Le Conseil d'administration est le pouvoir supérieur de NOMAD.
+Le Conseil d'administration est le pouvoir supérieur de Nomad.
 
 2
 
-Il en assume la surveillance et répond de sa bonne gestion.
-
+Il en assume la surveillance, la conduite stratégique et répond de sa bonne
+gestion.
 3
 
 Le Conseil d'administration a tous les pouvoirs que la loi ne réserve pas
-expressément à une autorité supérieure ou à un autre organe de NOMAD.
+expressément à une autorité supérieure ou à un autre organe de Nomad.
 4
 
-Il édicte les règlements relatifs à l'organisation et à la gestion de NOMAD.
+Il édicte les règlements relatifs à l'organisation et à la gestion de Nomad.
 
 2. Compétences
 stratégiques
 
-Art. 19 Le Conseil d'administration, notamment:
-a) définit la stratégie et la politique de NOMAD dans le cadre fixé par le
-Conseil d'Etat;
-b) négocie avec le Conseil d'Etat les mandats de prestations;
-c) détermine la politique d'information au sein de NOMAD et à travers les
-médias.
+Art. 1922) Le Conseil d'administration, notamment:
+a) définit la stratégie et la politique de Nomad dans le cadre fixé par la loi et
+soumet ses options stratégiques au Conseil d’Etat;
+b) négocie avec le Conseil d'État les mandats de prestations;
+c) ratifie les accords de partenariat et de collaboration avec d’autres institutions;
+d) détermine la politique de communication interne et externe et en assure la
+coordination avec celle de l’Etat.
 
 3. Compétences
 financières
 
-Art. 20 Le Conseil d'administration, notamment:
-a) négocie avec le Conseil d'Etat le budget annuel de NOMAD;
-b) négocie les conventions tarifaires avec les assureurs;
-c) négocie les accords de partenariat ou de collaboration avec les institutions
-reconnues d'utilité publique, les institutions privées intégrées dans la
-planification sanitaire et les institutions partenaires;
-d) contracte les emprunts nécessaires;
-e) décide de l'acquisition ou de l'aliénation des biens mobiliers ou immobiliers,
-à l'exception des dispositions prévues à l'article 13, alinéa 1, lettre i;
-f) décide de l'acceptation de donations.
+Art. 2023) Le Conseil d'administration, notamment:
+a) adopte le budget de Nomad;
+b) approuve les comptes et les transmet au Conseil d’Etat;
+c) adopte les conventions tarifaires avec les assureurs;
+d) négocie les accords de partenariat ou de collaboration avec d’autres
+institutions;
+e) contracte les emprunts nécessaires;
+f) décide de l'acquisition ou de l'aliénation des biens mobiliers ou immobiliers,
+à l'exception des dispositions prévues à l'article 13, alinéa 1, lettre j;
+g) décide de l'acceptation de donations.
 
+Rémunération
+
+Art. 20a24)
+
+1
+
+Le Conseil d'administration fixe la rémunération de ses membres.
+
+Les tâches particulières peuvent faire l’objet d’une rémunération spéciale.
+
+2
+
+Les rémunérations sont soumises à l’approbation du Conseil d'Etat.
+
+3
+
+19)
+
+Introduit par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+20) RSN 152.130
+21) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+22) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+23) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+24) Introduit par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+
+5
+
+800.101
 4. Compétences
 administratives
 
-Art. 21 Le Conseil d'administration, notamment:
+Art. 2125) Le Conseil d'administration, notamment:
 a) règle le cahier des charges et les attributions de la direction générale;
 b) définit la politique du personnel;
 c) détermine le mode de signature;
 d) établit le rapport de gestion annuel à l'attention du Conseil d'Etat;
 e) fixe les délégations de compétence entre les administrateurs;
-f) arrête la politique de formation du personnel.
+f) édicte les règlements relatifs à l’organisation et à la gestion de Nomad;
+g) arrête la politique de formation du personnel.
 
 5. Compétences
 Art. 22 Le Conseil d'administration nomme et révoque:
@@ -312,13 +417,8 @@ Art. 24 1Le Conseil d'administration se réunit sur convocation du ou de la
 président-e ou du ou de la vice-président-e.
 2
 
-Il se réunit également sur demande écrite et motivée d'au moins
-
-4
-
-800.101
-deux membres du Conseil d'administration ou du directeur ou de la directrice
-général-e.
+Il se réunit également sur demande écrite et motivée d'au moins deux membres
+du Conseil d'administration ou du directeur ou de la directrice général-e.
 Quorum
 
 Art. 25 Le Conseil d'administration délibère valablement en présence de trois
@@ -349,6 +449,26 @@ membres de la direction générale.
 
 Il peut faire appel à des experts externes.
 
+Devoir de
+discrétion
+
+Art. 28a26) 1Les membres du Conseil d'administration et les personnes
+participant aux séances de celui-ci ont un devoir de discrétion s'agissant des
+faits révélés dans le cadre de ces séances.
+2
+
+Le Conseil d'administration décide, le cas échéant, de la divulgation.
+
+25)
+
+Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+26) Introduit par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+
+6
+
+800.101
 Section 2: La direction générale
 Composition
 
@@ -364,16 +484,16 @@ générale.
 
 Compétences
 
-Art. 31 La direction générale:
-a) exerce la direction opérationnelle de NOMAD;
+Art. 3127) La direction générale:
+a) exerce la direction opérationnelle de Nomad;
 b) exécute les décisions du Conseil d'administration;
 c) instruit et préavise, à l'intention du Conseil d'administration, les dossiers qui
 sont de la compétence de celui-ci;
-d) nomme et révoque le personnel de NOMAD;
-e) exerce la surveillance directe sur les activités de NOMAD;
+d) nomme et révoque le personnel de Nomad;
+e) exerce la surveillance directe sur les activités de Nomad;
 f) se charge de toutes les affaires qui lui sont confiées par le Conseil
 d'administration;
-g) constitue et définit les missions des commissions permanentes;
+g) abrogée;
 h) intervient dans l'urgence et en rend compte sans délai au Conseil
 d'administration.
 
@@ -383,85 +503,40 @@ Art. 32 Le fonctionnement interne, le cahier des charges et les attributions de
 la direction générale font l'objet d'un règlement élaboré par le Conseil
 d'administration.
 
-5
+CHAPITRE 428)
 
-800.101
-CHAPITRE 4
-Commissions permanentes
-Constitution
+Art. 3329)
 
-Art. 33 1La direction générale peut constituer une ou plusieurs commissions
-permanentes ayant un rôle consultatif pour l'assister dans l'accomplissement
-de ses missions et celles des unités fonctionnelles.
-2
+CHAPITRE 530)
 
-Le fonctionnement et les missions de ces commissions permanentes font
-l'objet d'un règlement élaboré par la direction générale.
-
-CHAPITRE 5
-Groupe d'appui
-Statut
-
-Art. 34 Le groupe d'appui est une structure consultative permanente de
-NOMAD.
-
-Nomination
-
-Art. 35 Le groupe d'appui est nommé, sur proposition de NOMAD, par le
-département compétent pour quatre ans au début de chaque période
-législative.
-
-Composition
-
-Art. 36 Le groupe d'appui se compose de quinze membres au plus
-représentant les diverses régions, les professionnels de la santé, les milieux
-associatifs, les communes, les représentants des structures à vocation
-cantonale s'occupant de maintien à domicile ainsi qu'un représentant du
-personnel.
-
-Participant-e-s
-avec voix
-consultative
-
-Art. 37 Les membres du Conseil d'administration, les membres de la direction
-générale ainsi qu'un-e représentant-e du département compétent peuvent
-assister de droit aux séances du groupe d'appui, avec voix consultative.
-
-Secrétariat
-
-Art. 38 Le secrétariat est assuré par NOMAD.
-
-Missions
-
-Art. 39 1Le groupe d'appui est consulté par la direction générale sur tous les
-sujets en lien avec le maintien à domicile.
-2
-
-Il propose à la direction générale les mesures qui lui paraissent nécessaires
-pour le bon fonctionnement de NOMAD.
-3
-
-Les procès-verbaux des séances du groupe d'appui sont transmis au
-département compétent.
-Indemnités
-
-Art. 40 Les membres du groupe d'appui ont droit aux indemnités de présence
-et de déplacement versées aux membres des commissions administratives,
-consultatives, d'examens ou d'experts, qui sont nommés ou désignés en cette
-qualité par le Conseil d'Etat.
+Art. 34 à 4031)
 
 CHAPITRE 6
 Organe de révision
+
+27)
+
+Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+28) Abrogé par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+29) Abrogé par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+30) Abrogé par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+31) Abrogés par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+
+7
+
+800.101
 Nomination et
 durée du mandat
 
-6
+Art. 4132) 1Le Conseil d'administration nomme un organe de révision externe
+pour une durée de deux ans.
+L’organe de révision peut être repourvu dans ses fonctions au maximum trois
+fois.
+2
 
-Art. 41 Le Conseil d'administration nomme un organe de révision externe
-pour une durée de deux ans et qui peut être renommé.
-
-800.101
-Qualité de l'organe Art. 42
+Qualité de l'organe Art. 4233)
 de révision
 
 1
@@ -474,19 +549,18 @@ Il doit présenter des qualifications professionnelles particulières au sens du
 droit des sociétés.
 3
 
-Il doit être indépendant de NOMAD et de l'Etat.
+Il doit être indépendant de Nomad et de l'Etat.
 
 Missions
 
 Art. 43 L'organe de révision doit:
 a) vérifier si la comptabilité, les comptes annuels et les opérations de gestion
 sont conformes à la loi;
-b) établir à l'intention du Conseil d'Etat un rapport sur les résultats de la
-révision;
+b) établir à l'intention du Conseil d'Etat un rapport sur les résultats de la révision;
 c) recommander au Conseil d'Etat l'approbation des comptes annuels avec ou
 sans restriction ou leur renvoi au Conseil d'administration;
-d) attester dans son rapport annuel qu'il remplit les exigences de qualification
-et d'indépendance;
+d) attester dans son rapport annuel qu'il remplit les exigences de qualification et
+d'indépendance;
 e) établir à l'intention du Conseil d'administration un rapport dans lequel il
 commente l'exécution et le résultat de sa vérification.
 
@@ -497,124 +571,72 @@ Art. 44 Le Conseil d'Etat ou le Conseil d'administration peut charger l'organe
 de révision de vérifications complémentaires.
 
 CHAPITRE 7
-Financement de NOMAD
-Principe
+Financement de Nomad34)
+Ressources
+financières
 
-Art. 45 Les ressources financières de NOMAD sont composées des recettes
-de l'exercice annuel et des subventions de l'Etat, sous forme d'indemnités,
-définies chaque année dans le cadre du budget global.
+Art. 4535) 1Les ressources financières de Nomad sont composées des recettes
+de l'exercice annuel et des contributions de l’Etat dont des subventions sous
+forme d'indemnités.
+Les indemnités de l’Etat comprennent:
 
-Versement des
-subventions
-
-Art. 46 Toutes les subventions de l'Etat, sous forme d'indemnités, aux
-prestations permettant le maintien à domicile sont versées à NOMAD.
-
-Relations avec les
-partenaires
-
-Art. 47 1NOMAD négocie avec ses partenaires la prise en charge des patiente-s dans le cadre du maintien à domicile.
 2
 
-Le coût qui en résulte est pris en charge dans le subventionnement global
-annuel de NOMAD.
-Paiement des
-indemnités
-
-Art. 48 Les indemnités à charge de l'Etat sont payées mensuellement à
-NOMAD.
-
-CHAPITRE 8
-Dispositions transitoires et finales
-Section 1: Intégration des institutions actuelles du maintien à domicile à
-NOMAD
-Principe
-
-Art. 49 1L'intégration des institutions actuelles du maintien à domicile doit être
-négociée avec les fondations et les associations qui en sont propriétaires.
-
-7
-
-800.101
-2
-
-Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
-
-Cadre des
-négociations
-
-Art. 50 Les principes généraux suivants doivent prévaloir dans le cadre des
-négociations, à savoir:
-a) le personnel des institutions est repris par NOMAD sur la base de la
-convention collective de travail CCT Santé 21 de droit public;
-b) le personnel des institutions repris doit être affilié à une caisse de pensions;
-le transfert est défini et géré par l'Etat;
-c) seuls les biens mobiliers et immobiliers afférents au secteur maintien à
-domicile des institutions sont vendus en toute propriété à NOMAD;
-d) les valeurs des biens vendus à NOMAD ne doivent pas excéder leur valeur
-au bilan reconnue par le département compétent au 31 décembre 2006;
-e) les institutions gardent la propriété de l'ensemble de leur patrimoine non
-affecté au maintien à domicile.
-
-Durée des
-négociations et
-conciliation
-
-Art. 51 1Les négociations doivent avoir abouti au plus tard six mois après
-l'entrée en vigueur de la présente loi.
-2
-
-En cas de divergences, les parties aux négociations ou l'une d'entre elles
-seulement peuvent faire appel en tout temps au Conseil d'Etat pour tenter la
-conciliation ou pour procéder à un arbitrage.
+a) la participation de l’Etat au coût des prestations en matière
+d’accompagnement et de soutien à domicile, au sens de la loi sur
+l’accompagnement et le soutien à domicile (LASDom), du 1er novembre 2022
+définies par contrat de prestations;
+b) la participation au coût des prestations d'intérêt général définies par contrat
+de prestations.
+Le Conseil d’Etat renseigne annuellement le Grand Conseil sur la composition
+de la contribution de l’Etat à Nomad.
 3
 
-Le Conseil d'Etat détermine de cas en cas les modalités de son intervention.
+32)
 
-Exonération fiscale Art. 52
-
-Les éventuels transferts immobiliers résultant de l'intégration des
-institutions sont exonérés des lods et des émoluments du registre foncier.
-
-NonArt. 53 1Si les négociations n'aboutissent pas avec l'une ou l'autre des
-aboutissement des institutions, celles-ci conservent leur statut et leur mode de financement
-négociations
-
-actuels jusqu'au 31 décembre 2007.
-2
-
-Un accord de partenariat ou de collaboration, au sens de l'article 20, lettre c,
-peut être négocié avec NOMAD.
-3
-
-Dès le 1er janvier 2008, les institutions ne peuvent plus se prévaloir des droits
-et des obligations résultant de la présente loi et perdent leur droit à toute
-subvention.
-Section 2: Phase de transition en matière institutionnelle et financière
-Composition du
-Conseil
-d'administration
-
-Art. 54 En dérogation aux dispositions de l'article 15, le Conseil d'Etat peut
-nommer sept membres au sein du Conseil d'administration pour la première
-période de fonctionnement de l'institution.
-
-Mode de
-financement
-
-Art. 55 Jusqu'à la mise en place des moyens nécessaires à l'établissement
-du cadre budgétaire global prévu aux articles 45 à 48, le mode de financement
-des institutions actuellement en vigueur subsiste.
-Section 3: Modification du droit en vigueur
-
-Modification du
-droit en vigueur
+Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+33) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+34) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+35) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
 
 8
 
-Art. 56 La modification du droit en vigueur est réglée en annexe.
-
 800.101
+Art. 46 et 4736)
+Paiement des
+indemnités
+
+Art. 4837) Les indemnités à charge de l'Etat sont payées mensuellement à
+Nomad.
+
+CHAPITRE 8
+Dispositions transitoires et finales
+Section 1: Financement transitoire38)
+Financement
+transitoire
+
+Art. 4939) 1Un financement transitoire, complémentaire à celui prévu à l'article
+45, sous forme d'indemnités, peut être accordé à Nomad.
+2
+
+Le Conseil d'Etat en fixe le montant et le terme, sous réserve de l'approbation
+du budget annuel de l'Etat par le Grand Conseil.
+Le financement transitoire ne peut être accordé au maximum que jusqu’à
+l’année 2024.
+3
+
+Art. 50 à 5340)
+
+Section 241)
+Art. 54 et 5542)
+
+Section 343)
+Art. 5644)
+
 Section 4: Dispositions finales
 Référendum
 facultatif
@@ -634,10 +656,34 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
+36)
+
+Abrogés par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+37) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+38) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+39) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+40) Abrogés par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+41) Abrogée par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+42) Abrogés par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+43) Abrogée par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
+44) Abrogé par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+
+9
+
+800.101
+
 Loi promulguée par le Conseil d’Etat le 30 octobre 2006.
 L’entrée en vigueur est immédiate.
 
-9
+10
 
 800.101
 Annexe
@@ -646,37 +692,37 @@ Loi portant constitution d'un établissement de droit public
 pour le maintien à domicile
 (NOMAD – Neuchâtel organise le maintien à domicile)
 Modification du droit en vigueur (art. 56)
-1. Loi de santé (LS), du 6 février 19957)
-Art. 9, al. 2, let. h (nouvelle)8)
-Art. 16, al. 39)
-Art. 53, al. 2, let. a10)
-Art. 7711)
-Art. 78, let. b12)
-Art. 83, al. 313)
-Titre précédant l'art. 8714)
-Art. 87, al. 2 et 315)
-Art. 8816)
-Titre précédant l'art. 90a17)
-Art. 90a18)
-2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199619)
-Article premier20)
+1. Loi de santé (LS), du 6 février 199545)
+Art. 9, al. 2, let. h (nouvelle)46)
+Art. 16, al. 347)
+Art. 53, al. 2, let. a48)
+Art. 7749)
+Art. 78, let. b50)
+Art. 83, al. 351)
+Titre précédant l'art. 8752)
+Art. 87, al. 2 et 353)
+Art. 8854)
+Titre précédant l'art. 90a55)
+Art. 90a56)
+2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199657)
+Article premier58)
 
-7)
+45)
 
 RSN 800.1
 Texte inséré dans ladite L
-9) Texte inséré dans ladite L
-10) Texte inséré dans ladite L
-11) Texte inséré dans ladite L
-12) Texte inséré dans ladite L
-13) Texte inséré dans ladite L
-14) Texte inséré dans ladite L
-15) Texte inséré dans ladite L
-16) Abrogé
-17) Texte inséré dans ladite L
-18) Texte inséré dans ladite L
-19) RSN 802.10
-20) Texte inséré dans ladite L
-8)
+47) Texte inséré dans ladite L
+48) Texte inséré dans ladite L
+49) Texte inséré dans ladite L
+50) Texte inséré dans ladite L
+51) Texte inséré dans ladite L
+52) Texte inséré dans ladite L
+53) Texte inséré dans ladite L
+54) Abrogé
+55) Texte inséré dans ladite L
+56) Texte inséré dans ladite L
+57) RSN 802.10
+58) Texte inséré dans ladite L
+46)
 
-10
+11
