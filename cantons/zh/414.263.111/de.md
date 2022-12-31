@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.111"
 title: "Besondere Studienordnung für den Bachelor of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/132614/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23622"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ professionellem Handeln im Bereich der Assistenz.
 3 Bachelor Film, Praxisfeld Production Design: Ausbildung der
 Fähigkeit zu professionellem Handeln mit Raum und filmischem Bild.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 1
 
@@ -136,7 +136,7 @@ Fachrichtung tätige Dozierende.
 3 Über die definitive Zulassung entscheidet die Studienleitung auf
 Antrag der Prüfungskommission.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 3
 
@@ -234,7 +234,7 @@ das Basiskolloquium nicht bestanden, erfolgt die Aufnahme ins Projektstudium mit
 4 Werden mehr als ein Drittel der Basisprüfungen sowie das Basiskolloquium nicht bestanden, kann ein Ausschluss aus dem Studium bei
 der Departementsleitung beantragt werden.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 5
 
@@ -314,7 +314,7 @@ ECTS-Punkten
 2 Sind die Module jenen des Studiengangs gleichwertig, so erfolgt
 eine vollständige Anrechnung.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 7
 
@@ -396,7 +396,7 @@ Studium betreffen. Insbesondere sind sie verpflichtet, an ihre ZHdKAdresse gesan
 Studium betreffen, gelten als verbindlich zugestellt, sobald sie von der
 ZHdK-Adresse abrufbar sind.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 9
 
@@ -425,10 +425,9 @@ Diplom
 
 § 34. 1 Das Bachelordiplom wird verliehen, wenn 180 ECTSPunkte nachgewiesen werden können und die Diplomprüfungen und
 die Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
-2 Der Bachelorstudiengang wird je nach gewähltem Bereich mit
-folgendem Titel abgeschlossen:
-a. «Bachelor of Arts ZFH in Film»,
-b. «Bachelor of Arts ZFH in Film, Praxisfeld Production Design».
+2 Der Bachelorstudiengang wird je nach gewähltem Bereich mit folgendem Titel abgeschlossen:4
+a. «Bachelor of Arts ZHdK in Film»,
+b. «Bachelor of Arts ZHdK in Film, Praxisfeld Production Design».
 
 H. Produktion
 Rechte
@@ -458,7 +457,9 @@ dieser unterstellt.
 
 OS 73, 205; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 2 Inkrafttreten: 1. August 2018.
-3 LS 414.262.
-1. 7. 18 - 101
+3 Obsolet.
+4 Fassung gemäss B vom 24. August 2022 (OS 77, 573; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
+1. 1. 23 - 119
 
 11
