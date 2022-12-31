@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185641/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ B. Zulassung zum Studium
 § 5.6 1 Zum Studium zugelassen werden können Bewerberinnen Vorausund Bewerber mit einem Bachelorabschluss von mindestens 180 ECTS- setzungen
 Credits:
 a. in Wirtschaftsrecht oder in einem gleichwertigen rechts- und wirtschaftswissenschaftlichen Studiengang,
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 1
 
@@ -120,13 +120,13 @@ legt Termine und Modalitäten fest.
 Credits6 erreicht sind.
 
 E. Studienabschluss und Masterdiplom
-§ 15. Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZFH in Management and Law» abgeschlossen.
+§ 15.10 Das Masterstudium wird mit dem Titel «Master of Science Titel
+ZHAW in Management and Law» abgeschlossen.
 § 16. Der Mastertitel wird vergeben, wenn
 a.6 alle erforderlichen Pflichtmodule bestanden und
 b. 90 ECTS-Credits6 erreicht sind.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 Abschluss des
 Studiums
@@ -171,6 +171,8 @@ seit 1. Februar 2019.
 seit 1. April 2020.
 9 Fassung gemäss B vom 22. August 2019 (OS 75, 49; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
+10 Fassung gemäss B vom 2. Juni 2022 (OS 77, 520; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 
 4
 
@@ -185,12 +187,12 @@ für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
 die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 5
