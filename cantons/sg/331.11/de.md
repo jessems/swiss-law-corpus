@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210630/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/238163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Krankenversicherung
-vom 9. November 1995 (Stand 1. Dezember 2021)
+vom 9. November 1995 (Stand 1. Januar 2023)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 23. Mai 19951 Kenntnis genommen und
 erlässt
-in Ausführung der Bundesgesetzgebung über die Krankenversicherung 2 (im folgenden Bundesgesetzgebung)
+in Ausführung der Bundesgesetzgebung über die Krankenversicherung2 (im folgenden Bundesgesetzgebung)
 als Gesetz:3
 
 I. Zuständigkeit
@@ -43,7 +43,7 @@ Art. 2*
 Departement
 
 Das zuständige Departement vollzieht die Bundes- und die kantonale Gesetzgebung über die Krankenversicherung, soweit dieses Gesetz sowie das Gesetz über
-die Spitalplanung und -finanzierung vom 31. Januar 2012 4 keine andere Zuständigkeit vorsehen.
+die Spitalplanung und -finanzierung vom 31. Januar 20124 keine andere Zuständigkeit vorsehen.
 1
 
 1
@@ -73,8 +73,14 @@ b) die Prämienverbilligung.
 Sie zahlt die Prämienverbilligung dem Versicherer aus, bei dem die Person versichert ist.
 2
 
-Der Kanton entschädigt die Sozialversicherungsanstalt für die erbrachten Leistungen.
+Der Kanton entschädigt die Sozialversicherungsanstalt für die nach Abs. 1 Bst. b
+dieser Bestimmung erbrachten Leistungen.*
 3
+
+Die politischen Gemeinden entschädigen die Sozialversicherungsanstalt für die
+nach Abs. 1 Bst. a dieser Bestimmung erbrachten Leistungen. Der Anteil der politischen Gemeinden wird nach der Bevölkerung gemäss der letzten Erhebung der
+kantonalen Statistikstelle berechnet.*
+4
 
 Art. 4
 
@@ -92,7 +98,7 @@ Art. 5
 
 Versicherungsgericht
 
-Das Versicherungsgericht ist Schiedsgericht nach dem Bundesgesetz. 5
+Das Versicherungsgericht ist Schiedsgericht nach dem Bundesgesetz.5
 
 II. Obligatorische Krankenversicherung
 1. Einhaltung der Versicherungspflicht
@@ -115,6 +121,14 @@ Sie weist eine versicherungspflichtige Person, die nicht innert vierzehn Tagen
 dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
 3
 
+5
+
+2
+
+Art. 89 des BG über die Krankenversicherung vom 18. März 1994 (Referendumsvorlage
+BBl 1994 II, 236).
+
+331.11
 Art. 7
 
 Auskunft
@@ -124,14 +138,6 @@ Eine versicherungspflichtige Person erteilt der Kontrollstelle Auskunft, bei wem
 sie versichert ist.
 1
 
-5
-
-2
-
-Art. 89 des BG über die Krankenversicherung vom 18. März 1994 (Referendumsvorlage
-BBl 1994 II, 236).
-
-331.11
 Art. 8
 
 b) Versicherer
@@ -183,6 +189,13 @@ Art. 8d*
 
 …
 
+6
+
+sGS 381.1.
+
+3
+
+331.11
 Art. 8e*
 
 …
@@ -191,13 +204,6 @@ Art. 8f*
 
 …
 
-6
-
-sGS 381.1.
-
-3
-
-331.11
 1ter. Uneinbringliche Prämien und Kostenbeteiligungen*
 Art. 8g*
 
@@ -245,6 +251,13 @@ Grundsatz
 Der Kanton gewährt Versicherten in bescheidenen wirtschaftlichen Verhältnissen eine Prämienverbilligung.
 1
 
+7
+
+4
+
+SR 832.102.
+
+331.11
 Art. 10
 
 Voraussetzungen
@@ -254,16 +267,9 @@ Eine Prämienverbilligung wird in der Schweiz obligatorisch krankenversicherten
 Personen gewährt, die:*
 a)* im Kanton St.Gallen am 1. Januar des Jahres, für das die Prämienverbilligung
 beansprucht wird, ihren zivilrechtlichen Wohnsitz haben;
+b) ein die Prämienverbilligung auslösendes Einkommen erzielen.
 1
 
-7
-
-4
-
-SR 832.102.
-
-331.11
-b) ein die Prämienverbilligung auslösendes Einkommen erzielen.
 Keine Prämienverbilligung wird gewährt:
 1.* Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit
 einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt und Grenzgängern mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen
@@ -296,13 +302,6 @@ Entspricht das ermittelte Einkommen offensichtlich nicht der wirtschaftlichen
 Leistungsfähigkeit, wird auf diese abgestellt.
 3
 
-Art. 11bis*
-
-c) Anmeldung
-
-Der Anspruch auf Prämienverbilligung setzt eine Anmeldung bei der Sozialversicherungsanstalt bis am 31. März des Jahres voraus, für das die Prämienverbilligung beansprucht wird.
-1
-
 8
 9
 
@@ -312,6 +311,13 @@ SR 836.1.
 5
 
 331.11
+Art. 11bis*
+
+c) Anmeldung
+
+Der Anspruch auf Prämienverbilligung setzt eine Anmeldung bei der Sozialversicherungsanstalt bis am 31. März des Jahres voraus, für das die Prämienverbilligung beansprucht wird.
+1
+
 Für folgende Personen bestimmt die Regierung die Frist zur Anmeldung der Prämienverbilligung durch Verordnung:
 a) Zuzüger aus dem Ausland und Personen mit einer Aufenthaltsberechtigung
 im Kanton;
@@ -351,6 +357,19 @@ den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200013 sachgem
 
 …*
 
+10
+11
+12
+13
+
+6
+
+SR 830.1.
+Art. 9 Abs. 1 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+Art. 10 Abs. 3 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+SR 830.1.
+
+331.11
 Art. 14*
 
 Finanzierung
@@ -363,19 +382,6 @@ b)* ein vom Kantonsrat mit dem Budget festgelegter Kantonsbeitrag.
 Der Kantonsbeitrag beträgt wenigstens 45,4 und höchstens 54,6 Prozent der Beiträge des Bundes.*
 2
 
-10
-11
-12
-13
-
-6
-
-SR 830.1.
-Art. 9 Abs. 1 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Al ters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
-Art. 10 Abs. 3 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
-SR 830.1.
-
-331.11
 Unterschreitungen des unteren Grenzwerts werden in den Folgejahren im Ausmass von je einem Fünftel zum oberen und unteren Grenzwert hinzugezählt.
 Überschreitungen des oberen Grenzwerts werden in den Folgejahren im Ausmass
 von je einem Fünftel vom oberen und unteren Grenzwert abgezogen.
@@ -472,9 +478,9 @@ Aufhebung bisherigen Rechts
 (3.)
 
 Aufgehoben werden:
-a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966; 18
+a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;18
 b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;19
-c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964. 20
+c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.20
 1
 
 Art. 20*
@@ -521,7 +527,7 @@ Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeitr�
 
 Art. 21a*
 
-c) des VIII. Nachtrags vom 17. November 2019 21
+c) des VIII. Nachtrags vom 17. November 201921
 
 Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor
 Vollzugsbeginn des VIII. Nachtrags vom 17. November 201922 nach Massgabe des
@@ -560,6 +566,8 @@ Erlass
 Art. 1
 Art. 2
 Art. 3
+Art. 3, Abs. 3
+Art. 3, Abs. 4
 Gliederungstitel 2.1bis.
 Art. 8a
 Art. 8b
@@ -594,8 +602,6 @@ Art. 12, Abs. 2, a)
 Art. 12, Abs. 2, b)
 Art. 13, Abs. 1
 Art. 13, Abs. 2
-Art. 14
-Art. 14
 
 10
 
@@ -604,6 +610,8 @@ Grunderlass
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -638,14 +646,14 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
 43–131
 47–44
 47–44
 47–90
+2023-002
+2023-002
 47–90
 47–90
 47–90
@@ -680,14 +688,14 @@ nGS-Fundstelle
 2020-092
 2015-012
 2015-012
-43–40
-45–49
 
 Erlassdatum
 09.11.1995
 31.01.2012
 31.01.2012
 26.06.2012
+24.01.2023
+24.01.2023
 26.06.2012
 26.06.2012
 26.06.2012
@@ -722,14 +730,14 @@ Erlassdatum
 17.11.2020
 18.11.2014
 18.11.2014
-23.09.2007
-20.04.2010
 
 Vollzugsbeginn
 01.01.1996
 keine Angabe
 keine Angabe
 01.01.2014
+01.01.2023
+01.01.2023
 keine Angabe
 01.01.2013
 01.01.2013
@@ -764,11 +772,11 @@ keine Angabe
 01.01.2021
 01.01.2015
 01.01.2015
-keine Angabe
-keine Angabe
 
 331.11
 Bestimmung
+Art. 14
+Art. 14
 Art. 14, Abs. 1, b)
 Art. 14, Abs. 2
 Art. 14a
@@ -786,6 +794,8 @@ Art. 21a
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -799,6 +809,8 @@ geändert
 eingefügt
 
 nGS-Fundstelle
+43–40
+45–49
 2019-092
 2019-092
 47–90
@@ -814,6 +826,8 @@ nGS-Fundstelle
 2019-092
 
 Erlassdatum
+23.09.2007
+20.04.2010
 17.11.2019
 17.11.2019
 26.06.2012
@@ -829,6 +843,8 @@ Erlassdatum
 17.11.2019
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
 01.01.2020
 01.01.2020
 01.01.2012
@@ -868,8 +884,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
 43–131
@@ -885,8 +899,6 @@ nGS-Fundstelle
 45–49
 47–44
 47–44
-47–90
-47–90
 47–90
 47–90
 47–90
@@ -925,8 +937,6 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
-26.06.2012
-26.06.2012
 
 Vollzugsbeginn
 01.01.1996
@@ -951,8 +961,6 @@ keine Angabe
 01.01.2015
 01.01.2015
 keine Angabe
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 
@@ -981,13 +989,13 @@ Art. 8f
 Gliederungstitel 2.1ter.
 Art. 8g
 Art. 8h
-Art. 14a
-Art. 14bis
 
 11
 
 331.11
 Erlassdatum
+26.06.2012
+26.06.2012
 26.06.2012
 18.11.2014
 18.11.2014
@@ -1015,10 +1023,14 @@ Erlassdatum
 16.11.2021
 16.11.2021
 16.11.2021
+24.01.2023
+24.01.2023
 
 12
 
 Vollzugsbeginn
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2015
 01.01.2015
@@ -1046,8 +1058,12 @@ Vollzugsbeginn
 01.12.2021
 01.12.2021
 01.12.2021
+01.01.2023
+01.01.2023
 
 Bestimmung
+Art. 14a
+Art. 14bis
 Art. 15
 Art. 8h, Abs. 4
 Art. 10, Abs. 1
@@ -1075,8 +1091,12 @@ Art. 8c
 Art. 8d
 Art. 8e
 Art. 8f
+Art. 3, Abs. 3
+Art. 3, Abs. 4
 
 Änderungstyp
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1104,8 +1124,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 
 nGS-Fundstelle
+47–90
+47–90
 47–90
 2015-012
 2015-012
@@ -1133,3 +1157,5 @@ nGS-Fundstelle
 2021-081
 2021-081
 2021-081
+2023-002
+2023-002
