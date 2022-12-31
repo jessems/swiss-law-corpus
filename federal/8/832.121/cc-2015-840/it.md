@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Ordinanza del 18 novembre 2015 concernente la vigilanza sull'assicurazione sociale contro le malattie (Ordinanza sulla vigilanza sull'assicurazione malattie, OVAMal)"
 short: "OVAMal"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2015-840-20210601-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-840-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la vigilanza sull’assicurazione sociale <br>contro l
 
 (Ordinanza sulla vigilanza sull’assicurazione malattie, OVAMal)
 
-del 18 novembre 2015 (Stato 1° giugno 2021) (Stato 1° giugno 2021)
+del 18 novembre 2015 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -52,7 +52,7 @@ Due o più imprese formano un gruppo assicurativo se:
 
 <sup>1</sup>
 
-Un assicuratore può, in via eccezionale, essere esentato completamente o in parte dall’obbligo di offrire l’assicurazione sociale malattie anche a persone tenute ad assicurarsi che risiedono in uno Stato membro dell’Unione europea, in Islanda o in Norvegia, se:
+Un assicuratore può, in via eccezionale, essere esentato completamente o in parte dall’obbligo di offrire l’assicurazione sociale malattie anche a persone tenute ad assicurarsi che risiedono in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito, se:[^4]
 
 - a. conta meno di 500 000 assicurati;
 - b. non vuole esercitare l’assicurazione sociale malattie in nessuno di questi Stati o vuole esercitarla solo in alcuni di essi; e
@@ -103,7 +103,7 @@ Le riserve di un assicuratore che chiede l’autorizzazione devono ammontare ad 
 
 <sup>3</sup> Il valore degli impegni deve essere stimato con la massima precisione mediante metodi attuariali riconosciuti.
 
-<sup>4</sup> Ai fini della determinazione del valore degli attivi e del valore degli impegni, le posizioni di bilancio dell’attività assicurativa ai sensi della legge del 2 aprile 1908[^4] sul contratto d’assicurazione (LCA) non sono considerate.
+<sup>4</sup> Ai fini della determinazione del valore degli attivi e del valore degli impegni, le posizioni di bilancio dell’attività assicurativa ai sensi della legge del 2 aprile 1908[^5] sul contratto d’assicurazione (LCA) non sono considerate.
 
 <sup>5</sup> Il Dipartimento federale dell’interno (DFI) può stabilire come devono essere valutati gli attivi e gli impegni.
 
@@ -181,7 +181,7 @@ Entro il 31 marzo, l’assicuratore comunica all’autorità di vigilanza l’im
 
 <sup>4</sup> Su richiesta, per la costituzione del patrimonio vincolato l’autorità di vigilanza può ammettere totalmente o parzialmente le pretese derivanti da contratti di riassicurazione, a condizione che il riassicuratore garantisca tali pretese con il suo patrimonio vincolato.
 
-<sup>5</sup> Gli assicuratori, che offrono sia l’assicurazione sociale malattie sia assicurazioni secondo la LCA[^5], devono definire come tale il patrimonio vincolato dell’assicurazione sociale malattie.
+<sup>5</sup> Gli assicuratori, che offrono sia l’assicurazione sociale malattie sia assicurazioni secondo la LCA[^6], devono definire come tale il patrimonio vincolato dell’assicurazione sociale malattie.
 
 ###### Art. 19 Investimenti adeguati
 
@@ -194,8 +194,8 @@ Sono considerati adeguati i seguenti investimenti:
 - c. azioni, buoni di partecipazione e di godimento, quote di società cooperative e altre partecipazioni al capitale, purché siano negoziati in una borsa o su un altro mercato regolamentato aperto al pubblico e possano essere venduti a breve termine;
 - d. immobili residenziali o commerciali, in proprietà o comproprietà, inclusi i locali amministrativi per uso proprio;
 - e.
-  investimenti collettivi di capitale ai sensi degli articoli 8, 9 e 119 capoverso 1 della legge del 23 giugno 2006[^6] sugli investimenti collettivi che:
-  - 1.[^7] sono approvati e autorizzati all’offerta in Svizzera dall’Autorità federale di vigilanza sui mercati finanziari (FINMA),
+  investimenti collettivi di capitale ai sensi degli articoli 8, 9 e 119 capoverso 1 della legge del 23 giugno 2006[^7] sugli investimenti collettivi che:
+  - 1.[^8] sono approvati e autorizzati all’offerta in Svizzera dall’Autorità federale di vigilanza sui mercati finanziari (FINMA),
   - 2. contengono soltanto investimenti di cui alle lettere a–d, e
   - 3. sono organizzati in materia di direttive di investimento, ripartizione delle competenze, determinazione delle quote nonché vendita e riscatto delle quote in modo che gli interessi degli assicuratori partecipanti siano chiaramente salvaguardati;
 - f.
@@ -215,7 +215,7 @@ Sono considerati adeguati i seguenti investimenti:
 
 A meno che siano effettivamente garantiti da strumenti finanziari derivati di cui all’articolo 19 capoverso 1 lettera f, gli investimenti del patrimonio vincolato che superano uno dei seguenti limiti sono considerati inadeguati:
 
-- a. per tutti gli investimenti: il 5 per cento del patrimonio vincolato per debitore; per gli investimenti di cui all’articolo 19 capoverso 1 lettera a: il 20 per cento del patrimonio vincolato per debitore, sempre che il debitore sia una banca ai sensi della legge dell’8 novembre 1934[^8] sulle banche;
+- a. per tutti gli investimenti: il 5 per cento del patrimonio vincolato per debitore; per gli investimenti di cui all’articolo 19 capoverso 1 lettera a: il 20 per cento del patrimonio vincolato per debitore, sempre che il debitore sia una banca ai sensi della legge dell’8 novembre 1934[^9] sulle banche;
 - b. per gli investimenti di cui all’articolo 19 capoverso 1 lettera c: il 25 per cento del patrimonio vincolato;
 - c.
   per gli investimenti di cui all’articolo 19 capoverso 1 lettera d: il 25 per cento del patrimonio vincolato, fermo restando che l’assicuratore può investire:
@@ -279,13 +279,13 @@ Il ricavato del patrimonio vincolato viene utilizzato innanzitutto per coprire l
 
 <sup>2</sup> I costi ai sensi dell’articolo 16 capoverso 3 LVAMal comprendono tutti i costi a carico dell’assicuratore nel Cantone interessato, dedotta una parte dei redditi da capitale.
 
-<sup>3</sup> I premi degli assicurati residenti in uno Stato membro dell’Unione europea, in Islanda o in Norvegia coprono i costi che l’assicuratore deve sostenere per gli assicurati di questi Stati nel loro insieme, dedotta una parte dei redditi da capitale. Per fissare i premi per ciascuno Stato, l’assicuratore tiene conto delle differenze di costi tra i diversi Stati.
+<sup>3</sup> I premi degli assicurati residenti in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito coprono i costi che l’assicuratore deve sostenere per gli assicurati di questi Stati nel loro insieme, dedotta una parte dei redditi da capitale. Per fissare i premi per ciascuno Stato, l’assicuratore tiene conto delle differenze di costi tra i diversi Stati.[^10]
 
 <sup>4</sup> Per definire la parte dei redditi da capitale di cui ai capoversi 2 e 3, l’assicuratore può utilizzare solo i redditi generati dal suo capitale che non superano la percentuale da lui conseguita in media negli ultimi dieci anni. Tale parte viene fissata in funzione della stima dei premi incassati nel Cantone o nello Stato in questione.
 
 <sup>5</sup> Le riserve sono eccessive ai sensi dell’articolo 16 capoverso 4 lettera d LVAMal quando la copertura dell’ammontare minimo delle riserve dell’assicuratore è garantita a lungo termine anche con riserve più basse. Per la valutazione l’autorità di vigilanza si basa sul piano d’esercizio e sulle indicazioni di cui all’articolo 12 capoverso 3.
 
-###### Art. 26[^9] Riduzione volontaria delle riserve
+###### Art. 26[^11] Riduzione volontaria delle riserve
 
 <sup>1</sup> L’assicuratore può ridurre le sue riserve se quelle stimate per la fine dell’anno civile successivo, secondo l’articolo 12 capoverso 3, rimangono superiori all’ammontare minimo di cui all’articolo 11 capoverso 1.
 
@@ -303,7 +303,7 @@ Il ricavato del patrimonio vincolato viene utilizzato innanzitutto per coprire l
 
 <sup>2</sup> L’autorità di vigilanza fissa in un’istruzione quali documenti e informazioni devono essere allegati alle tariffe dei premi e secondo quali standard devono essere trasmessi.
 
-<sup>3</sup> L’autorità di vigilanza concede ai Cantoni un termine per esporre il proprio parere secondo l’articolo 16 capoverso 6 LVAMal, tenendo conto dei termini di cui all’articolo 7 capoverso 2 della legge federale del 18 marzo 1994[^10] sull’assicurazione malattie (LAMal).
+<sup>3</sup> L’autorità di vigilanza concede ai Cantoni un termine per esporre il proprio parere secondo l’articolo 16 capoverso 6 LVAMal, tenendo conto dei termini di cui all’articolo 7 capoverso 2 della legge federale del 18 marzo 1994[^12] sull’assicurazione malattie (LAMal).
 
 <sup>4</sup> L’autorità di vigilanza approva le tariffe dei premi per un anno civile. Se, sulla base dei documenti presentati, sussistono dubbi sul fatto che i premi soddisfino i requisiti di cui all’articolo 16 LVAMal, essa può approvare una tariffa dei premi per una durata inferiore a un anno. L’assicuratore comunica agli assicurati questa durata di validità dell’approvazione unitamente al nuovo premio.
 
@@ -323,15 +323,15 @@ Gli articoli 25, 26, 27 capoversi 1, 2 e 4, nonché l’articolo 28 si applicano
 
 I costi cumulati di un assicuratore corrispondono al totale dei suoi costi in un anno.
 
-###### Art. 30a[^11] Premi nettamente superiori
+###### Art. 30a[^13] Premi nettamente superiori
 
 <sup>1</sup> I premi incassati sono nettamente superiori ai costi cumulati se la differenza tra il rapporto atteso tra i costi e i premi e il rapporto effettivo tra i costi e i premi è superiore alla deviazione standard.
 
 <sup>2</sup> La deviazione standard è calcolata per assicuratore e per Cantone secondo la formula riportata nell’allegato 1.
 
-###### Art. 30b[^12] Effettivo determinante per la compensazione dei premi incassati <br>in eccesso
+###### Art. 30b[^14] Effettivo determinante per la compensazione dei premi incassati <br>in eccesso
 
-L’assicuratore può compensare i premi incassati in eccesso in un Cantone se l’effettivo dei suoi assicurati in questo Cantone è superiore all’effettivo molto piccolo ai sensi dell’articolo 91 capoverso 1 OAMal[^13].
+L’assicuratore può compensare i premi incassati in eccesso in un Cantone se l’effettivo dei suoi assicurati in questo Cantone è superiore all’effettivo molto piccolo ai sensi dell’articolo 91 capoverso 1 OAMal[^15].
 
 ###### Art. 31 Valutazione della situazione economica dell’assicuratore
 
@@ -450,7 +450,7 @@ La documentazione comprende in particolare i seguenti punti:
 
 <sup>1</sup> L’assicuratore deve investire, gestire e controllare accuratamente il suo patrimonio.
 
-<sup>2</sup> Sono considerati patrimonio tutti gli elementi tranne quelli dell’attività assicurativa secondo la LCA[^14].
+<sup>2</sup> Sono considerati patrimonio tutti gli elementi tranne quelli dell’attività assicurativa secondo la LCA[^16].
 
 <sup>3</sup> L’assicuratore provvede alla sicurezza e alla sostenibilità degli investimenti, garantisce la liquidità necessaria e ripartisce i rischi in maniera appropriata per quanto concerne le categorie di investimento, le regioni, i settori economici e i debitori.
 
@@ -525,11 +525,11 @@ Sono considerati non rischiosi:
 
 ###### Art. 50 Relazione sulla gestione
 
-<sup>1</sup> La relazione sulla gestione è allestita conformemente alle disposizioni della Fondazione per le raccomandazioni concernenti la presentazione dei conti «Swiss GAAP FER»[^15]. Si compone del rapporto annuale e del conto annuale (bilancio, conto economico, conto dei flussi di tesoreria, documentazione del capitale proprio e allegato). L’UFSP definisce la versione applicabile delle norme Swiss GAAP FER.[^16]
+<sup>1</sup> La relazione sulla gestione è allestita conformemente alle disposizioni della Fondazione per le raccomandazioni concernenti la presentazione dei conti «Swiss GAAP FER»[^17]. Si compone del rapporto annuale e del conto annuale (bilancio, conto economico, conto dei flussi di tesoreria, documentazione del capitale proprio e allegato). L’UFSP definisce la versione applicabile delle norme Swiss GAAP FER.[^18]
 
 <sup>2</sup> L’UFSP può fissare ulteriori requisiti specifici. In tal caso, l’assicuratore può decidere se applicare le norme Swiss GAAP FER oppure le norme Swiss GAAP FER integrate con i requisiti specifici in questione.
 
-<sup>3</sup> Nella relazione sulla gestione figurano i dati principali per ramo d’assicurazione ai sensi dell’articolo 1*a* capoverso 1 LAMal[^17] e i dati di cui all’articolo 28*b* OAMal[^18].
+<sup>3</sup> Nella relazione sulla gestione figurano i dati principali per ramo d’assicurazione ai sensi dell’articolo 1*a* capoverso 1 LAMal[^19] e i dati di cui all’articolo 28*b* OAMal[^20].
 
 <sup>4</sup> L’assicuratore pubblica la relazione sulla gestione entro il 30 giugno dell’anno successivo all’esercizio cui si riferisce.
 
@@ -537,13 +537,13 @@ Sono considerati non rischiosi:
 
 <sup>1</sup> L’UFSP fissa requisiti specifici per il conto annuale secondo il diritto in materia di vigilanza.
 
-<sup>2</sup> Il conto annuale secondo il diritto in materia di vigilanza è allestito secondo le norme Swiss GAAP FER[^19] integrate con i requisiti specifici di cui al capoverso 1.
+<sup>2</sup> Il conto annuale secondo il diritto in materia di vigilanza è allestito secondo le norme Swiss GAAP FER[^21] integrate con i requisiti specifici di cui al capoverso 1.
 
 <sup>3</sup> L’assicuratore trasmette il conto annuale secondo il diritto in materia di vigilanza all’autorità di vigilanza entro il 31 marzo dell’anno successivo all’esercizio cui si riferisce.
 
 ###### Art. 52 Ufficio di revisione esterno
 
-<sup>1</sup> Nella misura in cui la LVAMal, la presente ordinanza o le istruzioni dell’autorità di vigilanza non contengano disposizioni speciali applicabili agli assicuratori, si applicano le norme del Codice delle obbligazioni[^20] (CO) sull’ufficio di revisione della società anonima.
+<sup>1</sup> Nella misura in cui la LVAMal, la presente ordinanza o le istruzioni dell’autorità di vigilanza non contengano disposizioni speciali applicabili agli assicuratori, si applicano le norme del Codice delle obbligazioni[^22] (CO) sull’ufficio di revisione della società anonima.
 
 <sup>2</sup> La responsabilità dell’ufficio di revisione esterno è retta dalle disposizioni del diritto della società anonima.
 
@@ -565,8 +565,8 @@ Sono considerati non rischiosi:
 
 L’ufficio di revisione esterno allestisce ogni anno:
 
-- a. un rapporto sul conto annuale secondo le norme Swiss GAAP FER<sup>[^21]</sup>;
-- b. un rapporto dettagliato all’attenzione dell’organo d’amministrazione secondo le norme del CO[^22] e le istruzioni dell’autorità di vigilanza;
+- a. un rapporto sul conto annuale secondo le norme Swiss GAAP FER<sup>[^23]</sup>;
+- b. un rapporto dettagliato all’attenzione dell’organo d’amministrazione secondo le norme del CO[^24] e le istruzioni dell’autorità di vigilanza;
 - c. un rapporto sul conto annuale secondo il diritto in materia di vigilanza secondo le istruzioni dell’autorità di vigilanza.
 
 <sup>2</sup> Esso trasmette i suoi rapporti all’autorità di vigilanza e all’ufficio di revisione interno.
@@ -620,6 +620,7 @@ L’autorizzazione a esercitare la riassicurazione ha effetto a partire dall’i
 È considerato abuso ai sensi dell’articolo 34 capoverso 1 lettera e LVAMal il pregiudizio arrecato:
 
 - a. ripetutamente a un assicurato;
+
 - b. a un assicurato attraverso una notevole disparità di trattamento non giustificabile dal punto di vista giuridico o attuariale;
 - c. sistematicamente a un gruppo di assicurati.
 
@@ -641,6 +642,51 @@ L’autorità di vigilanza e la FINMA coordinano le loro attività di vigilanza 
 - j. una violazione delle disposizioni in materia di vigilanza.
 
 <sup>2</sup> L’autorità di vigilanza e la FINMA possono coordinare le loro attività di vigilanza anche nel quadro di un regolare scambio di informazioni sui soggetti giuridici sottoposti alla loro vigilanza.
+
+###### Art. 62a[^25] Dati degli assicuratori
+
+<sup>1</sup>
+
+I dati che devono essere comunicati dagli assicuratori conformemente all’articolo 35 capoverso 2 LVAMal per ogni assicurato servono a:
+
+- a. sorvegliare l’applicazione uniforme della LAMal[^26] e della LVAMal;
+- b. garantire la parità di trattamento degli assicurati;
+- c. garantire che le differenze di premio corrispondano alle differenze dei costi cantonali e regionali e che le risorse dell’assicurazione sociale malattie siano utilizzate esclusivamente per i suoi scopi;
+- d. verificare i premi fatturati dagli assicuratori e garantire che il premio applicato corrisponda a quello approvato;
+- e. verificare i premi dei riassicuratori;
+- f. analizzare gli effetti della LAMal e della LVAMal e della loro esecuzione, nonché predisporre le basi decisionali per le modifiche della legge e della sua relativa esecuzione.
+
+<sup>2</sup>
+
+Per adempiere i compiti di cui al capoverso 1, gli assicuratori comunicano regolarmente all’autorità di vigilanza i seguenti dati di ogni assicurato:
+
+- a.
+  dati sociodemografici:
+  - 1. il codice di collegamento,
+  - 2. l’età, il sesso e il domicilio,
+  - 3. il gruppo di rischio secondo l’articolo 11 dell’ordinanza del 19 ottobre 2016[^27] sulla compensazione dei rischi nell’assicurazione malattie (OCoR) e la ripartizione dell’assicurato in un gruppo di costo farmaceutico secondo l’articolo 12 OCoR;
+- b.
+  informazioni sulla copertura assicurativa:
+  - 1. l’inizio e la fine del periodo di copertura,
+  - 2. le caratteristiche dei premi, quali il raggio d’attività territoriale dell’assicuratore, la regione di premio, la categoria delle forme particolari d’assicurazione di cui agli articoli 93–101 OAMal[^28], la forma di assicurazione, la denominazione del modello e la sua abbreviazione, l’appartenenza dell’assicurato a un’economia domestica con più minorenni o giovani adulti, il grado di premi nell’assicurazione con bonus, l’ammontare della franchigia e la copertura dell’infortunio,
+  - 3. l’ammontare del premio con e senza il contributo del Cantone, il supplemento di premio di cui all’articolo 8 OAMal, le riduzioni di premi e altri ribassi,
+  - 4. l’indicazione se la copertura assicurativa di cui all’articolo 3 capoverso 4 LAMal sia sospesa o meno,
+  - 5. l’indicazione se l’assicurato sia assoggettato alla compensazione dei rischi o meno,
+  - 6. i motivi del cambiamento riferiti alla copertura assicurativa, quali ammissione e dimissione, nascita, decesso, cambiamento d’assicuratore e cambiamento interno,
+  - 7. i costi complessivi delle prestazioni rimunerate e la partecipazione ai costi,
+  - 8. per gli assicurati con una dimissione in uno degli anni precedenti: la data di dimissione.
+
+<sup>3</sup> Gli assicurati forniscono all’autorità di vigilanza tutti i dati in formato elettronico, in forma aggregata o per ogni assicurato. In caso di adeguamento delle rilevazioni possono, su richiesta e per un periodo limitato, esserne dispensati dall’autorità di vigilanza se non dispongono dei mezzi tecnici adeguati.
+
+<sup>4</sup> Gli assicuratori forniscono all’autorità di vigilanza i dati di cui al capoverso 3 in modo corretto, completo, tempestivo e a proprie spese.
+
+<sup>5</sup> L’autorità di vigilanza provvede affinché la fornitura dei dati provochi agli assicuratori il minore aggravio di lavoro possibile.
+
+<sup>6</sup> Per ridurre tale aggravio, l’autorità di vigilanza può collegare i dati di cui al capoverso 2 con altre fonti di dati, laddove questo risulti necessario per adempiere i propri compiti di cui al capoverso 1. Per adempiere ulteriori compiti, può collegare i dati di cui al capoverso 2 con altre fonti di dati, soltanto se tali dati sono stati anonimizzati.
+
+<sup>7</sup> L’autorità di vigilanza, consultati gli assicuratori, stabilisce direttive sulle misure di cui ai capoversi 1–4.
+
+<sup>8</sup> L’utilizzazione dei dati ai sensi dell’articolo 35 capoverso 2 LVAMal comprende qualsiasi forma di trattamento degli stessi in virtù del diritto in materia di protezione dei dati della Confederazione, compresa la loro comunicazione.
 
 ###### Art. 63 Notifica di eventi di grande importanza
 
@@ -728,7 +774,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
 Prima del termine di cui al capoverso 4, gli assicuratori le cui riserve non raggiungono l’ammontare minimo devono disporre di:
 
-- a. riserve di sicurezza secondo l’articolo 78 capoverso 4 OAMal[^23] nella versione del 26 aprile 2006<sup>[^24]</sup>; e
+- a. riserve di sicurezza secondo l’articolo 78 capoverso 4 OAMal[^29] nella versione del 26 aprile 2006<sup>[^30]</sup>; e
 - b. una riassicurazione, se assicurano meno di 50 000 persone nell’assicurazione obbligatoria delle cure medico-sanitarie.
 
 <sup>6</sup> L’assicuratore rende noto il regolamento di investimento all’autorità di vigilanza entro due anni dall’entrata in vigore della presente ordinanza.
@@ -745,7 +791,7 @@ Allegato 1
 
 (art. 30*a* cpv. 2)
 
-**Formula di calcolo della deviazione standard**[^25]
+**Formula di calcolo della deviazione standard**[^31]
 
 Allegato 2
 
@@ -755,31 +801,37 @@ Allegato 2
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^26]
+...[^32]
 
 [^1]: RS 832.12
 [^2]: RS 832.102
 [^3]: RS 961.01
-[^4]: RS 221.229.1
+[^4]: Nuovo testo giusta il n. I 6 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
 [^5]: RS 221.229.1
-[^6]: RS 951.31
-[^7]: Nuovo testo giusta l’all. n. II 8 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^8]: RS 952.0
-[^9]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
-[^10]: RS 832.10
-[^11]: Introdotto dal n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
-[^12]: Introdotto dal n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
-[^13]: RS 832.102
-[^14]: RS 221.229.1
-[^15]: Le raccomandazioni possono essere consultate gratuitamente od ottenute a pagamento presso: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo; www.verlagskv.ch.
-[^16]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
-[^17]: RS 832.10
-[^18]: RS 832.102
-[^19]: Le raccomandazioni possono essere richieste, a pagamento, a: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo (www.verlagskv.ch).
-[^20]: RS 220
+[^6]: RS 221.229.1
+[^7]: RS 951.31
+[^8]: Nuovo testo giusta l’all. n. II 8 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^9]: RS 952.0
+[^10]: Nuovo testo giusta il n. I 6 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^11]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^12]: RS 832.10
+[^13]: Introdotto dal n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^14]: Introdotto dal n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^15]: RS 832.102
+[^16]: RS 221.229.1
+[^17]: Le raccomandazioni possono essere consultate gratuitamente od ottenute a pagamento presso: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo; www.verlagskv.ch.
+[^18]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^19]: RS 832.10
+[^20]: RS 832.102
 [^21]: Le raccomandazioni possono essere richieste, a pagamento, a: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo (www.verlagskv.ch).
 [^22]: RS 220
-[^23]: RS 832.102
-[^24]: RU 2006 1717
-[^25]: La formula di calcolo della deviazione standard non è pubblicata nella RU conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Può essere consultata all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie
-[^26]: Le mod. possono essere consultate alla RU 2015 5165.
+[^23]: Le raccomandazioni possono essere richieste, a pagamento, a: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo (www.verlagskv.ch).
+[^24]: RS 220
+[^25]: Introdotto dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 814).
+[^26]: RS 832.10
+[^27]: RS 832.112.1
+[^28]: RS 832.102
+[^29]: RS 832.102
+[^30]: RU 2006 1717
+[^31]: La formula di calcolo della deviazione standard non è pubblicata nella RU conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Può essere consultata all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie
+[^32]: Le mod. possono essere consultate alla RU 2015 5165.
