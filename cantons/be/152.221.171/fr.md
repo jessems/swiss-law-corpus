@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/211122/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.05.2021)
+du 18.10.1995 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -36,18 +36,16 @@ prépare la législation qui concerne l'ensemble de son champ d'activité;
 d * conseille et seconde les services spécialisés des Directions et de la
 Chancellerie d’Etat pour les questions de finances, de personnel, d’organisation, d’informatique, de télécommunications et de statistique ainsi que
 de subventions cantonales, élabore des mesures interdirectionnelles et dirige les organes de coordination interdirectionnels correspondants;
-e * donne, en tenant compte de la législation sur le pilotage des finances et
-des prestations, son préavis en procédure de corapport sur les affaires du
-Conseil-exécutif qui concernent les finances;
+e * donne, en tenant compte de la législation sur les finances, son préavis en
+procédure de corapport sur les affaires du Conseil-exécutif qui concernent
+les finances;
 f * élabore le budget et le plan intégré «mission-financement»;
 g * est responsable des aspects matériels et techniques de la gestion financière, et établit le rapport de gestion, les comptes du groupe ainsi que
 l’extrapolation correspondante;
-
-1)
-
 RSB 152.01
 * Tableaux des modifications à la fin du document
 95-84
+1)
 
 152.221.171
 
@@ -127,9 +125,9 @@ Directeur ou directrice
 1
 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
 pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
+Il ou elle édicte le règlement de la Direction et y règle les détails de l'organisation de celle-ci, en particulier *
 2
 
-Il ou elle édicte le règlement de la Direction et y règle les détails de l'organisation de celle-ci, en particulier *
 a * la subdivision du Secrétariat général et des offices en autres unités administratives (sections, etc.),
 b * l’attribution des tâches aux unités administratives,
 c
@@ -145,10 +143,10 @@ de la Direction.
 
 4
 
-3
-
 Il ou elle édicte les descriptifs des postes de tous les collaborateurs et collaboratrices qui lui sont directement subordonnés et approuve les règlements au
 sens de l'article 6, 2e alinéa.
+3
+
 Art. 6
 Chefs d'office
 1
@@ -161,10 +159,9 @@ Ils fixent par écrit les tâches, les compétences et les responsabilités de l
 collaborateurs et collaboratrices et définissent l'organisation et la marche des
 affaires de leur unité administrative dans un règlement qui complète, dans la
 mesure requise, celui de la Direction.
-3
-
 Les présentes dispositions s’appliquent par analogie aux chefs et cheffes des
 unités administratives au sein du Secrétariat général et des offices. *
+3
 
 4 Tâches des unités administratives
 Art. 7
@@ -230,25 +227,23 @@ Administration des finances (AF)
 1
 L'Administration des finances
 a
-b
-
-c
 
 est le centre de services et de compétences pour toutes les questions
 matérielles et techniques concernant la gestion financière;
-assiste le Secrétariat général dans la préparation de la législation dans
-les domaines du pilotage des finances et des prestations ainsi que de la
-péréquation financière, et édicte les instructions techniques et d’organisation nécessaires;
+b * assiste le Secrétariat général dans la préparation de la législation dans
+les domaines des finances ainsi que de la péréquation financière, et
+édicte les instructions techniques et d’organisation nécessaires;
+c
 élabore et coordonne les mesures interdirectionnelles concernant les aspects matériels et techniques de la gestion financière;
+d
+dirige les organes de coordination interdirectionnels et intradirectionnels
+dans la comptabilité du groupe;
 
 152.221.171
-d
+e
 
 6
 
-dirige les organes de coordination interdirectionnels et intradirectionnels
-dans la comptabilité du groupe;
-e
 traite les questions fondamentales de politique financière ou contribue à
 leur traitement;
 f
@@ -289,16 +284,14 @@ r
 coordonne les questions relatives aux statistiques du canton, assure la
 collaboration avec les services de statistique extérieurs à l’administration
 cantonale, tient un registre cantonal des statistiques et établit les statistiques financières;
+s
+s’occupe, dans son domaine d'activité, de la planification des tâches et
+des ressources, de leur exécution et des rapports y relatifs, ainsi que de
+la gestion des risques.
 
 7
 
 152.221.171
-
-s
-
-s’occupe, dans son domaine d'activité, de la planification des tâches et
-des ressources, de leur exécution et des rapports y relatifs, ainsi que de
-la gestion des risques.
 
 Art. 9
 Intendance des impôts (ICI)
@@ -341,17 +334,17 @@ o * met à la disposition des autorités cantonales compétentes les données
 fiscales qui leur sont nécessaires pour exécuter la législation fédérale et
 la législation spéciale, pour autant que ces dernières contiennent la base
 légale autorisant le transfert des données;
-
-152.221.171
-
-8
-
 p * s’occupe, dans son domaine d’activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs ainsi que de la
 gestion des risques.
 2
 L'Intendance des impôts traite directement avec les autres autorités fiscales
 et les contribuables.
+
+152.221.171
+
+8
+
 Art. 10
 Office du personnel (OP)
 1
@@ -391,19 +384,20 @@ décentralisée et la saisie des données dans le système informatique du
 personnel;
 o
 assure la liaison entre le canton et la Caisse de pension bernoise;
-
-9
-
-152.221.171
-
 p * prépare les affaires de la commission d'évaluation et en exécute les décisions;
 q * s’occupe, dans son domaine d’activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs ainsi que de la
 gestion des risques;
 r * assure, à l’intention du personnel, un service de conseil sur les questions
 relatives à la carrière, à la gestion et à la collaboration.
-2
+
+9
+
+152.221.171
+
 L'agence du personnel cantonal de la Caisse de compensation est administrativement subordonnée à l'Office du personnel.
+2
+
 Art. 11 *
 Office d’informatique et d’organisation (OIO)
 1
@@ -430,34 +424,33 @@ l'ordonnance du 20 janvier 2021 sur la plate-forme des systèmes des registres c
 Il assume en outre les tâches suivantes: *
 a
 b
-
-1)
-2)
-3)
-4)
+c
+d
 
 Il traite des questions fondamentales dans le domaine de l'organisation.
 Il est responsable du service juridique et de la préparation de la législation
 dans son domaine d'activité.
-
-RSB 152.042
-RSB 731.22
-RSB 152.05
-RSB 152.051
-
-152.221.171
-c
-d
-
-10
-
 Il se charge, dans son domaine d'activité, de la planification, de l'exécution et du compte rendu concernant les tâches et les moyens, ainsi que
 de la gestion des risques.
 Il collabore, dans son domaine d'activité, avec d'autres autorités et collectivités publiques, et représente le canton dans des organisations spécialisées.
 
 Art. 12–13 *
 
+1)
+2)
+3)
+4)
+
+RSB 152.042
+RSB 731.22
+RSB 152.05
+RSB 152.051
+
 …
+
+152.221.171
+
+10
 
 5 Personnel
 Art. 14
@@ -942,8 +935,43 @@ modifié
 21-026
 
 13
+Décision
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
 
 152.221.171
+Entrée en vigueur
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 1 al. 1, e
+Art. 1 al. 1, f
+Art. 7 al. 1, p
+Art. 8 al. 1, b
+
+modifié
+modifié
+modifié
+modifié
+
+22-099
+22-099
+22-099
+22-099
+
+152.221.171
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -954,6 +982,8 @@ Texte législatif
 Art. 1 al. 1, b
 Art. 1 al. 1, d
 Art. 1 al. 1, e
+Art. 1 al. 1, e
+Art. 1 al. 1, f
 Art. 1 al. 1, f
 Art. 1 al. 1, g
 Art. 1 al. 1, h
@@ -983,20 +1013,20 @@ Art. 7 al. 1, k
 Art. 7 al. 1, l
 Art. 7 al. 1, m
 Art. 7 al. 1, p
+Art. 7 al. 1, p
 Art. 7 al. 1, q
 Art. 7 al. 1, q
 Art. 7 al. 1, r
 Art. 8
-Art. 8 al. 1, m
-Art. 8 al. 1, p
-Art. 9 al. 1, b
-Art. 9 al. 1, c
+Art. 8 al. 1, b
 
 18.10.1995
 20.10.2004
 27.04.2005
 27.04.2005
+16.11.2022
 27.04.2005
+16.11.2022
 27.04.2005
 27.04.2005
 27.04.2005
@@ -1025,21 +1055,21 @@ Art. 9 al. 1, c
 27.04.2005
 29.10.2008
 27.04.2005
+16.11.2022
 27.04.2005
 24.01.2018
 27.04.2005
 27.04.2005
-24.01.2018
-05.11.2014
-27.04.2005
-27.04.2005
+16.11.2022
 
 Entrée en vigueur
 01.01.1996
 01.01.2005
 01.07.2005
 01.07.2005
+01.01.2023
 01.07.2005
+01.01.2023
 01.07.2005
 01.07.2005
 01.07.2005
@@ -1068,14 +1098,12 @@ Entrée en vigueur
 01.07.2005
 01.01.2009
 01.07.2005
+01.01.2023
 01.07.2005
 01.03.2018
 01.07.2005
 01.07.2005
-01.03.2018
-01.01.2015
-01.07.2005
-01.07.2005
+01.01.2023
 
 Modification
 
@@ -1093,6 +1121,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -1114,12 +1144,10 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 introduit
 modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 
@@ -1127,7 +1155,9 @@ modifié
 04-86
 05-35
 05-35
+22-099
 05-35
+22-099
 05-35
 05-35
 05-35
@@ -1156,23 +1186,25 @@ modifié
 05-35
 08-122
 05-35
+22-099
 05-35
 18-012
 05-35
 05-35
-18-012
-14-109
-05-35
-05-35
+22-099
+
+15
 
 152.221.171
-
-14
 
 Elément
 
 Décision
 
+Art. 8 al. 1, m
+Art. 8 al. 1, p
+Art. 9 al. 1, b
+Art. 9 al. 1, c
 Art. 9 al. 1, k
 Art. 9 al. 1, k
 Art. 9 al. 1, n
@@ -1213,11 +1245,11 @@ Art. 11 al. 1, q
 Art. 11 al. 2
 Art. 11 al. 2, c
 Art. 11 al. 3
-Art. 12
-Art. 13
-Art. 14 al. 1, c
-Annexe 1
 
+24.01.2018
+05.11.2014
+27.04.2005
+27.04.2005
 27.04.2005
 24.01.2018
 16.12.2009
@@ -1258,12 +1290,12 @@ Annexe 1
 24.01.2018
 20.01.2021
 24.01.2018
-20.10.2004
-01.11.2000
-20.10.2004
-27.04.2005
 
 Entrée en vigueur
+01.03.2018
+01.01.2015
+01.07.2005
+01.07.2005
 01.07.2005
 01.03.2018
 01.03.2010
@@ -1304,10 +1336,6 @@ Entrée en vigueur
 01.03.2018
 01.03.2021
 01.03.2018
-01.01.2005
-01.01.2001
-01.01.2005
-01.07.2005
 
 Modification
 
@@ -1334,6 +1362,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -1353,11 +1385,11 @@ abrogé
 introduit
 modifié
 introduit
-abrogé
-abrogé
-modifié
-Contenu modifié
 
+18-012
+14-109
+05-35
+05-35
 05-35
 18-012
 10-8
@@ -1398,14 +1430,44 @@ Contenu modifié
 18-012
 21-006
 18-012
+
+152.221.171
+
+16
+
+Elément
+
+Décision
+
+Art. 12
+Art. 13
+Art. 14 al. 1, c
+Annexe 1
+
+20.10.2004
+01.11.2000
+20.10.2004
+27.04.2005
+
+Entrée en vigueur
+01.01.2005
+01.01.2001
+01.01.2005
+01.07.2005
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+modifié
+Contenu modifié
+
 04-86
 00-116
 04-86
 05-35
-
-15
-
-152.221.171
 
 1
 
