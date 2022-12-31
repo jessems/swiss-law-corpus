@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Verordnung des VBS vom 11. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung des VBS)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2004-1-20160101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2004-1-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung des VBS<br>über das Schiesswesen ausser Dienst
 
-(Schiessverordnung des VBS)**[^1]**
+(Schiessverordnung des VBS)[^1]
 
-vom 11. Dezember 2003 (Stand am 1. Januar 2016)
+vom 11. Dezember 2003 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS), <br>im Einvernehmen mit dem Eidgenössischen Finanzdepartement,
 
@@ -49,15 +49,15 @@ Für folgende Schiessanlässe gibt der Bund Gratismunition ab:
 
 <sup>2</sup> Für freiwillige Schiessübungen des Schiesswesens ausser Dienst gibt der Bund Kaufmunition zu einem im Anhang 7 festgelegten Kaufpreis ab.[^4]
 
-###### Art. 3 Jugendschiessen mit dem Sturmgewehr
+###### Art. 3 Jugendschiessanlässe mit dem Sturmgewehr[^5]
 
-<sup>1</sup> Jugendschiessen werden auf Gesuch hin durch die Abgabe von Kaufmunition und, sofern es die Bestände erlauben, die Ausleihe von Sturmgewehren 90 (Stgw 90) unterstützt. Für die Ausleihe gelten die Bestimmungen von Artikel 48 ff. sinngemäss.
+<sup>1</sup> Jugendschiessanlässe werden auf Gesuch hin durch die Abgabe von Kaufmunition und, sofern es die Bestände erlauben, die Ausleihe von Sturmgewehren 90 (Stgw 90) unterstützt. Für die Ausleihe gelten die Bestimmungen von Artikel 48 ff. sinngemäss.[^6]
 
 <sup>2</sup> Sie dürfen nur von anerkannten Schiessvereinen durchgeführt werden. Die Teilnehmenden sind bei der Waffenhandhabung anzuleiten und zu betreuen durch Schützenmeisterinnen oder Schützenmeister beziehungsweise durch Trainerinnen oder Trainer des Schweizer Schiesssportverbandes (SSV).
 
 <sup>3</sup> Die Gesuche müssen unter Beilage des Nachweises für einen Versicherungsschutz nach Artikel 5 spätestens drei Monate vor dem Anlass der Gruppe Verteidigung eingereicht werden. Diese entscheidet über die Abgabe von Kaufmunition und über die Ausleihe von Stgw 90.
 
-<sup>4</sup> Für Ausbildungskurse von Jugendlichen werden keine Leihwaffen abgegeben.[^5]
+<sup>4</sup> Für Ausbildungskurse von Jugendlichen werden keine Leihwaffen abgegeben.[^7]
 
 ###### Art. 4 Schiessen ausserhalb der anerkannten Schiessvereine
 
@@ -70,7 +70,7 @@ Schiessen mit Ordonnanzwaffen und Ordonnanzmunition ausserhalb der anerkannten S
 
 <sup>2</sup> Die Gesuche müssen unter Beilage der Nachweise nach Absatz 1 spätestens drei Monate vor dem Schiessen der Gruppe Verteidigung eingereicht werden. Diese entscheidet über die Gesuche und über die Abgabe von Kaufmunition.
 
-###### Art. 4a[^6] Historische Schiessen
+###### Art. 4a[^8] Historische Schiessen
 
 <sup>1</sup>
 
@@ -84,23 +84,23 @@ Die Gruppe Verteidigung unterstützt historische Schiessen. Diese können auf Ge
 
 <sup>3</sup> Die Gruppe Verteidigung entscheidet über die Gesuche, über die Abgabe von Kaufmunition und über Bundesgaben.
 
-###### Art. 5[^7] Versicherungsschutz
+###### Art. 5[^9] Versicherungsschutz
 
-Die Teilnehmerinnen und Teilnehmer an Jugendschiessen, an Schiessen ausserhalb der anerkannten Schiessvereine und an historischen Schiessen sind gegen die Folgen von Unfällen und Sachschäden sowie die Haftpflicht zu versichern.
+Die durchführende Organisation versichert die Teilnehmerinnen und Teilnehmer an Jugendschiessanlässen, an Schiessen ausserhalb der anerkannten Schiessvereine und an historischen Schiessen gegen die Folgen von Unfällen und Sachschäden sowie die Haftpflicht.
 
-# 3. Kapitel: Dispensationen[^8]
+# 3. Kapitel: Dispensationen[^10]
 
 ###### Art. 6
 
 Von der Schiesspflicht sind namentlich dispensiert:
 
 - a. Schiesspflichtige, die im betreffenden Jahr mindestens 45 Tage besoldeten Militärdienst leisten;
-- a<sup>bis</sup>.[^9] Schiesspflichtige, die im betreffenden Jahr mindestens 45 Tage Ausbildung oder Einsatz für die Friedensförderung, die Stärkung der Menschenrechte oder die humanitäre Hilfe leisten;
+- a<sup>bis</sup>.[^11] Schiesspflichtige, die im betreffenden Jahr mindestens 45 Tage Ausbildung oder Einsatz für die Friedensförderung, die Stärkung der Menschenrechte oder die humanitäre Hilfe leisten;
 - b. Schiesspflichtige, die vor dem 1. August einen Auslandurlaub erhalten haben, sowie Militärdienstpflichtige, die aus dem Auslandurlaub zurückkehren und erst nach dem 31. Juli wieder mit der persönlichen Waffe ausgerüstet werden;
-- c. Schiesspflichtige, deren persönliche Waffe nach Artikel 7 der Verordnung vom 5. Dezember 2003[^10] über die persönliche Ausrüstung der Armeeangehörigen vorsorglich abgenommen wurde und die diese erst nach dem 31. Juli zurück erhalten;
+- c. Schiesspflichtige, deren persönliche Waffe nach Artikel 7 der Verordnung vom 5. Dezember 2003[^12] über die persönliche Ausrüstung der Armeeangehörigen vorsorglich abgenommen wurde und die diese erst nach dem 31. Juli zurück erhalten;
 - d. Militärdienstpflichtige, die wieder in der Armee eingeteilt werden und mit der persönlichen Waffe erst nach dem 31. Juli wieder ausgerüstet worden sind;
 - e. die von einer medizinischen Untersuchungskommission (UC) Dispensierten, sofern die Dispensation nach dem 31. Juli abläuft;
-- f. die von der Militärbehörde des Wohnortkantons wegen Freiheitsentzug oder Krankheit Dispensierten, sofern die Dispensation nach dem 31. Juli abläuft;
+- f.[^13] die von der Militärbehörde des Wohnortkantons wegen Freiheitsentzug, Krankheit, Unfall oder Mutterschaft Dispensierten, sofern die Dispensation nach dem 31. Juli abläuft;
 - g. Schiesspflichtige, die wegen Dienstverweigerung in Strafuntersuchung oder im Strafvollzug stehen;
 - h. Schiesspflichtige, die ein Gesuch um waffenlosen Militärdienst eingereicht haben, bis über das Gesuch rechtskräftig entschieden ist;
 - i. Schiesspflichtige, die ein Gesuch um Zulassung zum Zivildienst eingereicht haben, bis über das Gesuch rechtskräftig entschieden ist.
@@ -109,9 +109,9 @@ Von der Schiesspflicht sind namentlich dispensiert:
 
 ## 1. Abschnitt: Schweizer Schiesssportverband
 
-###### Art. 7
+###### Art. 7[^14]
 
-Als einziger Landesschützenverband wird der SSV anerkannt.
+Als einziger Landesschützenverband ist der SSV anerkannt.
 
 ## 2. Abschnitt: Schiessvereine
 
@@ -121,13 +121,13 @@ Als einziger Landesschützenverband wird der SSV anerkannt.
 
 <sup>2</sup> Als Schützenmeisterin oder Schützenmeister 25/50 m anerkannt ist, wer einen Schützenmeisterkurs 25/50 m erfolgreich absolviert hat.
 
-<sup>3</sup> Die Schützenmeisterinnen und Schützenmeister leiten die Bundesübungen und die freiwilligen Schiessübungen nach Artikel 4 Absatz 1 Buchstaben a und b der Schiessverordnung. Sie sind insbesondere für die Betreuung der schwachen und unerfahrenen Schützinnen und Schützen verantwortlich.[^11]
+<sup>3</sup> Die Schützenmeisterinnen und Schützenmeister leiten die Bundesübungen und die freiwilligen Schiessübungen nach Artikel 4 Absatz 1 Buchstaben a und b der Schiessverordnung. Sie sind insbesondere für die Betreuung der schwachen und unerfahrenen Schützinnen und Schützen verantwortlich.[^15]
 
 ###### Art. 9 Jungschützenleiterinnen und Jungschützenleiter
 
 <sup>1</sup> Als Jungschützenleiterin oder Jungschützenleiter anerkannt ist, wer einen Jungschützenleiterkurs erfolgreich absolviert hat.
 
-<sup>2</sup> Die Jungschützenleiterinnen und Jungschützenleiter sind insbesondere für die Ausbildung der Jungschützinnen und Jungschützen zuständig und können als Schützenmeisterinnen oder Schützenmeister 300 m tätig sein.
+<sup>2</sup> Die Jungschützenleiterinnen und Jungschützenleiter sind für die Ausbildung der Jungschützinnen und Jungschützen zuständig und können als Schützenmeisterinnen oder Schützenmeister 300 m tätig sein.[^16]
 
 ###### Art. 10 Instruktionsrapport
 
@@ -139,13 +139,13 @@ Als Vertreterinnen oder Vertreter der Schiessvereine nehmen teil:
 
 - a. die Präsidentin oder der Präsident;
 - b. die Schiesssekretärin oder der Schiesssekretär;
-- c. die Schützenmeisterin oder der Schützenmeister 300 m;
-- d. die Schützenmeisterin oder der Schützenmeister 25/50 m; und
+- c.[^17] mindestens eine Schützenmeisterin oder ein Schützenmeister 300 m;
+- d.[^18] mindestens eine Schützenmeisterin oder ein Schützenmeister 25/50 m; und
 - e. die Jungschützenleiterin oder der Jungschützenleiter.
 
 <sup>3</sup> Die Jungschützenleiterinnen und Jungschützenleiter haben nur teilzunehmen, wenn im betreffenden Jahr ein Jungschützenkurs durchgeführt wird.
 
-###### Art. 11[^12] Dienstweg
+###### Art. 11[^19] Dienstweg
 
 Schiessvereine haben alle Anfragen, Gesuche und Meldungen an das zuständige Mitglied der kantonalen Schiesskommission zu richten.
 
@@ -153,7 +153,7 @@ Schiessvereine haben alle Anfragen, Gesuche und Meldungen an das zuständige Mit
 
 Schiessvereine unter besonderer Aufsicht dürfen Bundesübungen nur in Anwesenheit eines Mitgliedes der kantonalen Schiesskommission durchführen.
 
-###### Art. 12a[^13] Veröffentlichung von Ranglisten
+###### Art. 12a[^20] Veröffentlichung von Ranglisten
 
 <sup>1</sup> Schiessvereine dürfen Ranglisten von Schiesswettkämpfen, die im Rahmen von Schiessübungen und Ausbildungskursen nach Artikel 4 Absatz 1 der Schiessverordnung stattfinden, erstellen und veröffentlichen.
 
@@ -163,19 +163,19 @@ Schiessvereine unter besonderer Aufsicht dürfen Bundesübungen nur in Anwesenhe
 
 # 5. Kapitel: Schiessbetrieb
 
-###### Art. 13[^14] Sicherheitsvorschriften
+###### Art. 13[^21] Sicherheitsvorschriften
 
-<sup>1</sup> Für das Schiesswesen ausser Dienst gelten die Waffenreglemente der Armee sowie die Schiessanlagen-Verordnung vom 15. November 2004[^15].
+<sup>1</sup> Für das Schiesswesen ausser Dienst gelten die Waffenreglemente der Armee sowie die Schiessanlagen-Verordnung vom 15. November 2004[^22].
 
 <sup>2</sup> Für die Einhaltung der Sicherheitsvorschriften ist die Schützenmeisterin oder der Schützenmeister verantwortlich.
 
-###### Art. 14[^16] Aufsicht
+###### Art. 14[^23] Aufsicht
 
 <sup>1</sup> Die Schützenmeisterinnen und Schützenmeister tragen die Verantwortung für den Schiessbetrieb bei den Bundesübungen und bei den freiwilligen Schiessübungen.
 
 <sup>2</sup> Sie führen die Entladekontrolle durch.
 
-###### Art. 15[^17] Gehörschutz
+###### Art. 15[^24] Gehörschutz
 
 <sup>1</sup> Alle im Schiessstand anwesenden Personen müssen während den Schiessübungen Gehörschutzschalen tragen. Entsprechende Hinweise sind in den Schiessständen gut sichtbar anzubringen.
 
@@ -189,11 +189,11 @@ Schiessvereine unter besonderer Aufsicht dürfen Bundesübungen nur in Anwesenhe
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 16[^18] Meldung von Bundesübungen, Schiessübungen und Schiesskursen
+###### Art. 16[^25] Meldung von Bundesübungen, Schiessübungen und Schiesskursen
 
-<sup>1</sup> Der Schiessverein trägt mindestens 14 Tage vor der ersten Bundesübung, spätestens aber bis zum 10. April, Zeit und Ort aller bis am 31. August vorgesehenen Bundesübungen, freiwilligen Schiessübungen sowie Schiesskurse in das System der Vereins- und Verbandsadministration (VVAdmin) ein.
+<sup>1</sup> Der Schiessverein trägt mindestens 14 Tage vor der ersten Schiessübung, spätestens aber am 10. April, Zeit und Ort aller bis am 31. August vorgesehenen Bundesübungen und bis Ende Kalenderjahr sämtliche weiteren freiwilligen Schiessübungen sowie Schiesskurse in das Informationssystem Schiesswesen und Ausserdienstliche Tätigkeiten (SAT-Admin) ein.[^26]
 
-<sup>2</sup> Muss ein Eintrag nach dem 10. April geändert werden, so ist dies sofort dem Mitglied der kantonalen Schiesskommission zu melden, das die Änderung im System der VVAdmin nachführt.
+<sup>2</sup> Muss ein Eintrag nach dem 10. April geändert werden, so ist dies sofort dem Mitglied der kantonalen Schiesskommission zu melden, dass die Änderung im SAT-Admin nachführt.[^27]
 
 <sup>3</sup> Vor dem Instruktionsrapport dürfen die Schiessvereine Bundesübungen, Jungschützenkurse sowie Pistolenjuniorenkurse nur mit Einwilligung der Präsidentin oder des Präsidenten der zuständigen kantonalen Schiesskommission durchführen.
 
@@ -201,17 +201,17 @@ Schiessvereine unter besonderer Aufsicht dürfen Bundesübungen nur in Anwesenhe
 
 <sup>1</sup> Wer im betreffenden Jahr das 20. Altersjahr vollendet oder die Rekrutenschule bestanden hat, ist berechtigt, die Bundesübungen mit der Hand- und der Faustfeuerwaffe pro Jahr und Waffenart je einmal in einem Schiessverein zu schiessen.
 
-<sup>2</sup> …[^19]
+<sup>2</sup> …[^28]
 
 <sup>3</sup> Das obligatorische Programm mit der Pistole und das Pistolenfeldschiessen können je einmal geschossen werden. Die Wahl der Distanzen ist freigestellt.
 
 <sup>4</sup> Die Einzelheiten über die Bundesübungen sind in Anhang 1 geregelt.
 
-<sup>5</sup> Zu den Bundesübungen darf nur zugelassen werden, wer Gewähr für eine sichere Handhabung der Waffe bietet. Die Vereinsvorstände sind verantwortlich für die Zulassung.[^20]
+<sup>5</sup> Zu den Bundesübungen darf nur zugelassen werden, wer Gewähr für eine sichere Handhabung der Waffe bietet. Die Vereinsvorstände sind verantwortlich für die Zulassung.[^29]
 
 ###### Art. 18 Teilnahmeberechtigung für Jungschützinnen und Jungschützen sowie Pistolenjuniorinnen und Pistolenjunioren
 
-<sup>1</sup> Zu den Bundesübungen auf Distanz von 300 m können auch die Teilnehmerinnen und Teilnehmer der Jungschützenkurse zugelassen werden.
+<sup>1</sup> Zu den Bundesübungen auf Distanz von 300 m sind auch die Teilnehmerinnen und Teilnehmer der Jungschützenkurse zugelassen.[^30]
 
 <sup>2</sup> Zu den Bundesübungen auf Distanz von 25 m können auch Schützinnen und Schützen zugelassen werden, die im betreffenden Jahr das 17. Altersjahr vollenden und an einem Ausbildungskurs für Juniorinnen und Junioren im Pistolenschiessen teilnehmen.
 
@@ -225,7 +225,7 @@ Ausländische Schützinnen und Schützen können an den Bundesübungen teilnehme
 
 <sup>1</sup> Schiesspflichtige Unteroffiziere und Angehörige der Mannschaft schiessen das obligatorische Programm 300 m mit ihrer persönlichen Waffe. Die Übungen dürfen nur aus zwingenden Gründen mit der Waffe einer anderen Schützin oder eines anderen Schützen geschossen werden.
 
-<sup>2</sup> Schiesspflichtige Subalternoffiziere schiessen das obligatorische Programm 300 m mit ihrer persönlichen Leihwaffe. Haben sie keine persönliche Leihwaffe, so können sie die Waffe einer anderen Schützin oder eines anderen Schützen benutzen.[^21]
+<sup>2</sup> Schiesspflichtige Subalternoffiziere schiessen das obligatorische Programm 300 m mit ihrer persönlichen Leihwaffe. Haben sie keine persönliche Leihwaffe, so können sie die Waffe einer anderen Schützin oder eines anderen Schützen benutzen.[^31]
 
 <sup>3</sup> Schiesspflichtige Subalternoffiziere schiessen das obligatorische Programm 25 m mit ihrer persönlichen Waffe.
 
@@ -233,7 +233,7 @@ Ausländische Schützinnen und Schützen können an den Bundesübungen teilnehme
 
 <sup>5</sup> Angehörige der Polizeikorps und des Grenzwachtkorps können die Bundesübungen mit ihrer Dienstwaffe schiessen.
 
-<sup>6</sup> Die übrigen Schützinnen und Schützen schiessen die Bundesübungen mit einer Ordonnanzwaffe oder mit einer nach dem Hilfsmittelverzeichnis zugelassenen Waffe.[^22]
+<sup>6</sup> Die übrigen Schützinnen und Schützen schiessen die Bundesübungen mit einer Ordonnanzwaffe oder mit einer nach dem Hilfsmittelverzeichnis zugelassenen Waffe.[^32]
 
 ###### Art. 21 Standblattformulare
 
@@ -250,7 +250,7 @@ Die Gruppe Verteidigung bezeichnet die Ordonnanzscheiben welche:
 
 <sup>2</sup> Die Einzelheiten über die Scheiben- und Zeigerordnung sind in den Anhängen 2 und 3 geregelt.
 
-###### Art. 23[^23] Zeiger
+###### Art. 23[^33] Zeiger
 
 Eine Person kann ab dem Jahr, in dem sie das 15. Altersjahr vollendet hat, als Zeigerin oder Zeiger eingesetzt werden.
 
@@ -262,7 +262,7 @@ Eine Person kann ab dem Jahr, in dem sie das 15. Altersjahr vollendet hat, als Z
 
 <sup>2</sup> Der zuständige eidgenössische Schiessoffizier kann auf Gesuch hin Ausnahmen bewilligen.
 
-###### Art. 25[^24] Kontrolle
+###### Art. 25[^34] Kontrolle
 
 <sup>1</sup> Bei Bundesübungen 300 m hat eine Schützenmeisterin oder ein Schützenmeister die Eingangskontrolle vorzunehmen.
 
@@ -274,7 +274,7 @@ Eine Person kann ab dem Jahr, in dem sie das 15. Altersjahr vollendet hat, als Z
 
 <sup>5</sup> Der Schiessverein prüft die Identität der Schiesspflichtigen und stellt fest, ob diese das obligatorische Programm nicht bereits in einem anderen Schiessverein geschossen haben.
 
-###### Art. 26[^25] Probeschüsse
+###### Art. 26[^35] Probeschüsse
 
 <sup>1</sup> Die Schützinnen und Schützen können vor den einzelnen Übungen Patronen für Probeschüsse kaufen.
 
@@ -299,11 +299,11 @@ Die Schiesspflicht gilt als bestanden, wenn die oder der Schiesspflichtige:
 
 <sup>2</sup> Für jede Wiederholung ist ein eigenes Standblatt mit dem Vermerk «Wiederholung 1 oder 2» zu verwenden.
 
-<sup>3</sup> Im Leistungsausweis oder Schiessbüchlein sind die Resultate aller geschossenen Programme einzutragen. Wiederholungen sind mit dem entsprechenden Vermerk «Wiederholung 1 oder 2» zu bezeichnen.
+<sup>3</sup> Im Leistungsausweis sind die Resultate aller geschossenen Programme einzutragen. Wiederholungen sind mit dem entsprechenden Vermerk «Wiederholung 1» beziehungsweise «Wiederholung 2» zu bezeichnen.[^36]
 
-<sup>4</sup> Die Schiesspflichtigen, welche die Schiesspflicht auf 300 m nach zwei Wiederholungen nicht bestanden haben, gelten als verblieben.
+<sup>4</sup> Die Schiesspflichtigen, welche die Schiesspflicht auf 300 m nicht bestanden haben, gelten als verblieben.[^37]
 
-<sup>5</sup> Die Schiesspflichtigen, welche die Schiesspflicht auf 25 m nach zwei Wiederholungen nicht bestanden haben, müssen das obligatorische Programm 300 m schiessen (Art. 10 Abs. 2 Schiessverordnung).
+<sup>5</sup> Die Schiesspflichtigen, welche die Schiesspflicht auf 25 m nicht bestanden haben, müssen das obligatorische Programm 300 m schiessen (Art. 10 Abs. 2 Schiessverordnung).[^38]
 
 ## 3. Abschnitt: Feldschiessen
 
@@ -321,7 +321,7 @@ Die Schiesspflicht gilt als bestanden, wenn die oder der Schiesspflichtige:
 
 <sup>1</sup> Der SSV legt im Einvernehmen mit der Gruppe Verteidigung die Schiesstage fest.
 
-<sup>2</sup> Auf den Schiessanlagen, auf denen das Feldschiessen stattfindet, dürfen an den betreffenden Schiesshalbtagen auf die gleiche Distanz vorher oder gleichzeitig nicht andere Übungen geschossen werden.
+<sup>2</sup> …[^39]
 
 ###### Art. 31 Bescheinigung
 
@@ -331,7 +331,7 @@ Die geschossenen Resultate des Feldschiessens sind vom durchführenden Schiessve
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 32[^26]
+###### Art. 32[^40]
 
 ###### Art. 33 Zulassung von Hilfsmitteln
 
@@ -339,13 +339,13 @@ Die geschossenen Resultate des Feldschiessens sind vom durchführenden Schiessve
 
 <sup>2</sup> Die Gruppe Verteidigung erstellt ein Verzeichnis der bewilligten Hilfsmittel für Ordonnanzwaffen.
 
-<sup>3</sup> Sie hört vor Erlass den SSV an.[^27]
+<sup>3</sup> Sie hört vor Erlass den SSV an.[^41]
 
-###### Art. 34[^28] Waffenmängel
+###### Art. 34[^42] Waffenmängel
 
 Bundeseigene Ordonnanzwaffen, an denen Mängel festgestellt werden, sind von den Besitzerinnen und Besitzern, mit einer Mängelbeschreibung, etikettiert der nächstgelegenen Retablierungsstelle der Logistikbasis der Armee (LBA) zuzustellen.
 
-###### Art. 35[^29] Verwechslung oder Verlust
+###### Art. 35[^43] Verwechslung oder Verlust
 
 <sup>1</sup> Die Schützinnen und Schützen sind für ihre Waffen persönlich verantwortlich.
 
@@ -355,7 +355,7 @@ Bundeseigene Ordonnanzwaffen, an denen Mängel festgestellt werden, sind von den
 
 ###### Art. 36 Aufbewahrung
 
-<sup>1</sup> Waffen dürfen nur in Schützenhäusern aufbewahrt werden, sofern die entsprechenden Räumlichkeiten oder Behältnisse den Sicherheitsanforderungen für die Munitionseinlagerung genügen. Der Verschluss ist getrennt von der Waffe und unter Verschluss aufzubewahren.[^30]
+<sup>1</sup> Waffen dürfen nur in Schützenhäusern aufbewahrt werden, sofern die entsprechenden Räumlichkeiten oder Behältnisse den Sicherheitsanforderungen für die Munitionseinlagerung genügen. Der Verschluss ist getrennt von der Waffe und unter Verschluss aufzubewahren.[^44]
 
 <sup>2</sup> Waffen und Munition sind getrennt voneinander zu lagern.
 
@@ -376,64 +376,70 @@ Persönliche Leihwaffen dürfen abgegeben werden an:
 
 Als an der entsprechenden Waffe ausgebildet gilt, wer:
 
-- a.[^31] mit dem Stgw 90 bzw. der Pistole 75 ausgerüstet wenigstens 45 Tage in einer Rekrutenschule oder 35 Tage in einem Grundausbildungsdienst der Kaderanwärter und Kader geleistet hat;
+- a.[^45] mit dem Stgw 90 bzw. der Pistole 75 ausgerüstet wenigstens 45 Tage in einer Rekrutenschule oder 35 Tage in einem Grundausbildungsdienst der Kaderanwärter und Kader geleistet hat;
 - b. einen Ausbildungsdienst geleistet hat, in dessen Verlauf die betreffende Formation auf das Stgw 90 bzw. die Pistole 75 umgerüstet worden ist;
 - c. später mit der Waffe ausgerüstet wurde und einen Wiederholungskurs geleistet hat;
 - d. einen Schiesskurs mit dem Stgw 90 bzw. der Pistole 75 absolviert hat;
 - e. eine schriftliche Bestätigung der Präsidentin oder des Präsidenten seines Schiessvereins über die Ausbildung in der Handhabung und im Schiessen mit dieser Waffe vorweisen kann.
 
-###### Art. 39[^32] Bezugseinschränkungen
+###### Art. 39[^46] Bezugseinschränkungen
 
 Leihwaffen dürfen nicht abgegeben werden an Schützinnen und Schützen, die:
 
-- a. nach den Ziffern NM IV (R) oder NM 2460–2550, 2580–2621, 2691, <br> 2700–2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 und 3930 beziehungsweise NM 240–247, 250, 251, 253, 259–262, 270–275, 280–290, 306, 307, 392 und 393 der Codes der *Nosologia Militaris*[^33] dienstuntauglich erklärt worden sind;
-- b. nach Militärgesetz vom 3. Februar 1995[^34] und Militärstrafgesetz vom 13. Juni 1927[^35] von der persönlichen Dienstleistung oder aus der Armee ausgeschlossen sind;
+- a. nach den Ziffern NM IV (R) oder NM 2460–2550, 2580–2621, 2691, <br> 2700–2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 und 3930 beziehungsweise NM 240–247, 250, 251, 253, 259–262, 270–275, 280–290, 306, 307, 392 und 393 der Codes der *Nosologia Militaris*[^47] dienstuntauglich erklärt worden sind;
+- b. nach Militärgesetz vom 3. Februar 1995[^48] und Militärstrafgesetz vom 13. Juni 1927[^49] von der persönlichen Dienstleistung oder aus der Armee ausgeschlossen sind;
 - c. zur Annahme Anlass geben, dass sie sich selbst oder Dritte mit der Waffe gefährden;
 - d. schiessuntauglich sind;
 - e. auf die Ausrüstung mit einer persönlichen Waffe verzichtet haben;
-- f.[^36] bereits eine Waffe der gleichen Art vom Bund zu Eigentum erhalten haben oder mit einer solchen Waffe als persönliche Waffe ausgerüstet sind;
-- g.[^37] …
-- h. wegen Entzugs von Armeewaffen in der Datenbank nach Artikel 32*a* Absatz 1 Buchstabe d des Waffengesetzes vom 20. Juni 1997[^38] registriert sind.
+- f.[^50] bereits eine Waffe der gleichen Art vom Bund zu Eigentum erhalten haben oder mit einer solchen Waffe als persönliche Waffe ausgerüstet sind;
+- g.[^51] …
+- h. wegen Entzugs von Armeewaffen in der Datenbank nach Artikel 32*a* Absatz 1 Buchstabe d des Waffengesetzes vom 20. Juni 1997[^52] registriert sind;
+- i.[^53] zum Zivildienst zugelassen worden sind.
 
 ###### Art. 40 Vorbehalt ausreichender Bestände
 
 Persönliche Leihwaffen werden nur abgegeben, soweit die Bestände es gestatten.
 
-###### Art. 41 Ausleihe von persönlichen Leihwaffen
+###### Art. 41[^54] Ausleihe von persönlichen Waffen
 
-Persönliche Leihwaffen dürfen an Dritte zur Teilnahme an ausserdienstlichen Schiessübungen und militärischen Wettkämpfen im Sinne von Artikel 41 Absatz 3 der Verordnung des VBS vom 9. Dezember 2003[^39] über die persönliche Ausrüstung der Armeeangehörigen ausgeliehen werden, sofern die Benützerin oder der Benützer Gewähr für eine den Vorschriften entsprechende Handhabung, Wartung und Aufbewahrung der Waffe bietet.
+Persönliche Leihwaffen dürfen an Dritte zur Teilnahme an ausserdienstlichen Schiessübungen und militärischen Wettkämpfen im Sinne von Artikel 20 der Verordnung vom 21. November 2018[^55] über die persönliche Ausrüstung der Armeeangehörigen ausgeliehen werden, sofern die Benützerin oder der Benützer Gewähr für eine den Vorschriften entsprechende Handhabung, Wartung und Aufbewahrung der Waffe bietet.
 
-###### Art. 42[^40]
+###### Art. 42[^56]
 
-###### Art. 43[^41]
+###### Art. 43[^57]
 
-###### Art. 44[^42]
+###### Art. 44[^58]
 
-###### Art. 45[^43] Voraussetzung für den Bezug von persönlichen Leihwaffen
+###### Art. 45[^59] Voraussetzung für den Bezug von persönlichen Leihwaffen
 
-<sup>1</sup> Die bezugsberechtigten Schützinnen und Schützen erhalten eine Leihwaffe, wenn sie gegenüber der nächstgelegenen Retablierungsstelle der LBA den Nachweis erbringen, dass sie während der letzten drei Jahre zweimal das obligatorische Programm und zweimal das Feldschiessen mit der entsprechenden Waffe geschossen haben.[^44]
+<sup>1</sup> Die bezugsberechtigten Schützinnen und Schützen erhalten eine Leihwaffe, wenn sie gegenüber der nächstgelegenen Retablierungsstelle der LBA den Nachweis erbringen, dass sie während der letzten drei Kalenderjahre vier Bundesübungen mit der entsprechenden Waffe geschossen haben.
 
-<sup>2</sup> Im Leistungsausweis oder Schiessbüchlein müssen die entsprechenden Eintragungen enthalten sein.
+<sup>2</sup> Die Dispensation von der Schiesspflicht für Angehörige der Armee bedeutet nicht die Dispensation von der Erfüllung des Schiessnachweises.
 
-<sup>3</sup> …[^45]
+<sup>3</sup> Im Leistungsausweis und im SAT-Admin müssen die entsprechenden Eintragungen enthalten sein.
 
-<sup>4</sup> Bezugsberechtigte Schützinnen und Schützen, die nicht in der Armee eingeteilt sind, erhalten die persönliche Leihwaffe nach Vorlage eines gültigen Waffenerwerbsscheins nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^46].[^47]
+<sup>4</sup> Bezugsberechtigte Schützinnen und Schützen, die nicht in der Armee eingeteilt sind, erhalten die persönliche Leihwaffe nach Vorlage eines gültigen Waffenerwerbsscheins nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^60]. In Ausnahmefällen reicht eine Kopie des eingereichten Gesuchs für den Waffenerwerbsschein, das vor mindestens 30 Kalendertagen dem zuständigen Waffenbüro eingereicht worden ist. Wird der gültige Waffenerwerbsschein nicht innerhalb von 30 Kalendertagen nachgereicht, so zieht die LBA die Leihwaffe zurück.
 
-<sup>5</sup> Angehörige der Armee, die auf eine andere persönliche Waffe umgerüstet werden, erhalten eine persönliche Leihwaffe, ohne den Schiessnachweis nach Absatz 1 erbringen zu müssen.[^48]
+<sup>5</sup> Angehörige der Armee, die auf eine andere persönliche Waffe umgerüstet werden, erhalten eine persönliche Leihwaffe, ohne den Schiessnachweis nach Absatz 1 erbringen zu müssen.
 
-###### Art. 46[^49] Kontrolle der Leihwaffen
+###### Art. 46[^61] Kontrolle der Leihwaffen
 
-<sup>1</sup> Die nächstgelegene Retablierungsstelle der LBA führt Kontrolle über die abgegebenen Leihwaffen. Besitzerinnen und Besitzer einer persönlichen Leihwaffe haben diese mit Dienstbüchlein, Leistungsausweis oder Schiessbüchlein mindestens alle drei Jahre unaufgefordert im nächstgelegenen Armeelogistikcenter zur Kontrolle vorzuweisen. Gleichzeitig haben sie die Berechtigung zur Belassung der Leihwaffe nachzuweisen.
+<sup>1</sup> Die LBA führt Kontrolle über die abgegebenen Leihwaffen. Besitzerinnen und Besitzer einer persönlichen Leihwaffe haben diese mindestens alle drei Jahre unaufgefordert im nächstgelegenen Armeelogistikcenter zur Kontrolle vorzuweisen. Gleichzeitig haben sie die Berechtigung zur Belassung der Leihwaffe nachzuweisen.[^62]
 
 <sup>2</sup> Die Bedingungen zur Belassung der Leihwaffe sind erfüllt, wenn die Leihwaffenbesitzerinnen und Leihwaffenbesitzer den Schiessnachweis nach Artikel 45 Absatz 1 erbracht haben.
 
-<sup>3</sup> Die Besitzerinnen und Besitzer einer Leihwaffe tragen die Reise- und Transportkosten.
+<sup>3</sup>
 
-<sup>4</sup> …[^50]
+Der Schiessnachweis nach Artikel 45 Absatz 1 wird belegt durch entsprechende Einträge im:
 
-<sup>5</sup> Die LBA kann die Berechtigung zur Belassung von Leihwaffen jederzeit überprüfen. Sie erlässt die notwendigen Weisungen.[^51]
+- a. SAT-Admin; und
+- b. Schiessbüchlein oder militärischen Leistungsausweis.[^63]
 
-###### Art. 47[^52] Rückgabe und Einzug von persönlichen Leihwaffen
+<sup>4</sup> Die Besitzerinnen und Besitzer einer Leihwaffe tragen die Reise- und Transportkosten.[^64]
+
+<sup>5</sup> Die LBA kann die Berechtigung zur Belassung von Leihwaffen jederzeit überprüfen. Sie erlässt die notwendigen Weisungen.[^65]
+
+###### Art. 47[^66] Rückgabe und Einzug von persönlichen Leihwaffen
 
 <sup>1</sup>
 
@@ -447,11 +453,15 @@ Die Besitzerin oder der Besitzer einer persönlichen Leihwaffe gibt diese sofort
 Die LBA zieht die persönliche Leihwaffe insbesondere ein, wenn:
 
 - a. deren Besitzerin oder Besitzer daran vorschriftswidrige Änderungen vorgenommen hat oder zugelassen hat, dass solche vorgenommen werden;
-- b. deren Besitzerin oder Besitzer den Schiessnachweis nach Artikel 45 Absatz 1 nicht erbracht hat;
+- b.[^67] deren Besitzerin oder Besitzer den Schiessnachweis nach Artikel 45 Absatz 1 nicht erbracht hat; sie oder er kann eine erneute Überprüfung durch die LBA innerhalb von 30 Tagen fordern;
 - c. deren Besitzerin oder Besitzer der Kontrollpflicht nach Artikel 46 Absatz 1 nach erfolgter Mahnung nicht nachgekommen ist;
 - d. eine Bezugseinschränkung nach Artikel 39 besteht.
 
-<sup>3</sup> Der Einzug nach Absatz 2 Buchstabe a ist definitiv. Der Einzug nach Absatz 2 Buchstabe c erfolgt für mindestens drei Jahre.
+<sup>3</sup> Der Einzug nach Absatz 2 Buchstabe a ist definitiv. Der Einzug nach Absatz 2 Buchstabe c erfolgt für mindestens ein Jahr.[^68]
+
+###### Art. 47a[^69] Schaden und Verlust
+
+Die Besitzerin oder der Besitzer ist für die ihr oder ihm anvertraute Leihwaffe verantwortlich und haftet für Schaden und Verlust.
 
 ## 3. Abschnitt: Unpersönliche Leihwaffen
 
@@ -459,29 +469,29 @@ Die LBA zieht die persönliche Leihwaffe insbesondere ein, wenn:
 
 <sup>1</sup> Die anerkannten Schiessvereine sind berechtigt, für die Durchführung von Jungschützenkursen Stgw 90 zu beziehen. Die Abgabebestimmungen werden durch die Gruppe Verteidigung erlassen.
 
-<sup>2</sup> Die Leihsturmgewehre sind drei Wochen vor Kursbeginn mithilfe des Systems der VVAdmin zu bestellen.[^53]
+<sup>2</sup> Die Leihsturmgewehre sind drei Wochen vor Kursbeginn mithilfe des SAT-Admin zu bestellen.[^70]
 
-<sup>3</sup> Die Leihsturmgewehre werden von den nächstgelegenen Retablierungsstellen der LBA ab dem 15. Februar des jeweiligen Kursjahres zur Abholung bereitgestellt. Die Abgabe erfolgt nur an Jungschützenleiterinnen und Jungschützenleiter, die sich als solche ausweisen und einen amtlichen Ausweis vorlegen können, oder an eine von der bestellenden Jungschützenleiterin oder dem bestellenden Jungschützenleiter bevollmächtigte Person unter Vorlage eines amtlichen Ausweises.[^54]
+<sup>3</sup> Die Leihsturmgewehre werden von den nächstgelegenen Retablierungsstellen der LBA ab dem 15. Februar des jeweiligen Kursjahres zur Abholung bereitgestellt. Die Abgabe erfolgt nur an Jungschützenleiterinnen und Jungschützenleiter, die sich als solche ausweisen und einen amtlichen Ausweis vorlegen können, oder an eine von der bestellenden Jungschützenleiterin oder dem bestellenden Jungschützenleiter bevollmächtigte Person unter Vorlage eines amtlichen Ausweises.[^71]
 
-<sup>4</sup> Die verantwortliche Jungschützenleiterin oder der verantwortliche Jungschützenleiter hat die Leihsturmgewehre nach Abschluss der Jungschützenkurse spätestens bis am 31. Oktober des jeweiligen Jahres der Retablierungsstelle der LBA, bei der diese gefasst wurden, zurückzugeben. Die Retablierungsstelle der LBA kann auf Gesuch hin einen späteren Rückgabetermin bewilligen. Vor der Rückgabe muss ein Parkdienst durchgeführt werden.[^55]
+<sup>4</sup> Die verantwortliche Jungschützenleiterin oder der verantwortliche Jungschützenleiter hat die Leihsturmgewehre nach Abschluss der Jungschützenkurse spätestens bis am 31. Oktober des jeweiligen Jahres der Retablierungsstelle der LBA, bei der diese gefasst wurden, zurückzugeben. Die Retablierungsstelle der LBA kann auf Gesuch hin einen späteren Rückgabetermin bewilligen. Vor der Rückgabe muss ein Parkdienst durchgeführt werden.[^72]
 
 <sup>5</sup> Der Hin- und Rücktransport der Leihwaffen für Jungschützenkurse ist Sache des Schiessvereins.
 
 ###### Art. 49 Leihwaffen zur Ausbildung von Juniorinnen und Junioren <br>im Pistolenschiessen
 
-<sup>1</sup> An der Schweizerischen Pistolenschiessschule ausgebildete Trainerinnen und Trainer des SSV sind berechtigt, für die Juniorinnen und Junioren (Art. 18 Abs. 2), die an den Bundesübungen und freien Pistolenschiessen teilnehmen, Leihpistolen 75 zu beziehen.
+<sup>1</sup> Ausgebildete Leiterpersonen und Trainerinnen und Trainer des SSV sind berechtigt, für die Juniorinnen und Junioren, die an den Bundesübungen und freien Pistolenschiessen teilnehmen, Leihpistolen 75 zu beziehen.[^73]
 
 <sup>2</sup> Abgabegesuche sind mit Angabe der Personalien der betreffenden Juniorinnen und Junioren an die Gruppe Verteidigung zu stellen.
 
-###### Art. 50[^56]
+###### Art. 50[^74]
 
 ###### Art. 51 Verantwortung
 
-<sup>1</sup> Die Vereinsvorstände sind dafür verantwortlich, dass die Leihwaffen, die zur Ausbildung von Jungschützinnen, Jungschützen, Juniorinnen und Junioren im Pistolenschiessen abgegeben worden sind, ordnungsgemäss gewartet, aufbewahrt und verwendet werden.[^57]
+<sup>1</sup> Die Vereinsvorstände sind dafür verantwortlich, dass die Leihwaffen, die zur Ausbildung von Jungschützinnen, Jungschützen, Juniorinnen und Junioren im Pistolenschiessen abgegeben worden sind, ordnungsgemäss gewartet, aufbewahrt und verwendet werden.[^75]
 
-<sup>2</sup> Leihsturmgewehre dürfen Jungschützinnen und Jungschützen, die das 17. Altersjahr vollendet haben, nur ohne Verschluss zur Aufbewahrung überlassen werden.[^58]
+<sup>2</sup> Leihsturmgewehre dürfen Jungschützinnen und Jungschützen, die das 17. Altersjahr vollendet haben, nur ohne Verschluss zur Aufbewahrung überlassen werden.[^76]
 
-<sup>3</sup> Leihpistolen dürfen Juniorinnen und Junioren im Pistolenschiessen nicht zur Aufbewahrung überlassen werden.[^59]
+<sup>3</sup> Leihpistolen dürfen Juniorinnen und Junioren im Pistolenschiessen nicht zur Aufbewahrung überlassen werden.[^77]
 
 ###### Art. 52 Reparatur- und Reinigungskosten
 
@@ -493,7 +503,7 @@ Die LBA zieht die persönliche Leihwaffe insbesondere ein, wenn:
 
 ###### Art. 53 Allgemeines
 
-<sup>1</sup> Aus Ordonnanzwaffen oder den gemäss Hilfsmittelverzeichnis zugelassenen Waffen darf für sämtliche Schiessübungen und Ausbildungskurse nach Artikel 4 der Schiessverordnung nur unveränderte Ordonnanzmunition oder gemäss Hilfsmittelverzeichnis zugelassene Munition verschossen werden.[^60]
+<sup>1</sup> Aus Ordonnanzwaffen oder den gemäss Hilfsmittelverzeichnis zugelassenen Waffen darf für sämtliche Schiessübungen und Ausbildungskurse nach Artikel 4 der Schiessverordnung nur unveränderte Ordonnanzmunition oder gemäss Hilfsmittelverzeichnis zugelassene Munition verschossen werden.[^78]
 
 <sup>2</sup> Es darf nur soviel Gratismunition und Kaufmunition an die Schützinnen und Schützen abgegeben werden, als für die betreffende Schiessübung erforderlich ist.
 
@@ -503,7 +513,7 @@ Die LBA zieht die persönliche Leihwaffe insbesondere ein, wenn:
 
 Bestellung und Rückschub der Munition sind in Anhang 4 geregelt.
 
-###### Art. 55[^61] Abgabestelle
+###### Art. 55[^79] Abgabestelle
 
 Die Munition für das Schiesswesen ausser Dienst wird durch die Gruppe Verteidigung abgegeben.
 
@@ -513,13 +523,15 @@ Die Munition für das Schiesswesen ausser Dienst wird durch die Gruppe Verteidig
 
 <sup>2</sup> Die anerkannten Schiessvereine sind nach Massgabe von Anhang 4 berechtigt, jährlich im Rahmen der bewilligten Kredite Gratis- und Kaufmunition zur Deckung ihres Jahresbedarfs anzufordern.
 
+<sup>3</sup> Betreiber von Gemeinschaftsschiessanlagen können Ordonnanzmunition für Schiessen im Sinne dieser Verordnung beim VBS beziehen. Sie sorgen für eine angemessene Kontrolle der Munitionsabgabe.[^80]
+
 ###### Art. 57 Verwendung
 
 <sup>1</sup> Für das Schiesswesen ausser Dienst bezogene Munition darf nur auf den bewilligten Schiessanlagen oder Schiessgeländen verwendet werden.
 
-<sup>2</sup> und <sup>3</sup> …[^62]
+<sup>2 und <sup>3</sup></sup> …[^81]
 
-###### Art. 58 Weitergabe[^63]
+###### Art. 58 Weitergabe[^82]
 
 <sup>1</sup> Die Weitergabe von Munition an nicht anerkannte Schiessvereine, Organisationen und an militärische Einheiten ist verboten.
 
@@ -529,9 +541,9 @@ Ausgenommen hiervon sind:
 
 - a. Munitionsabgaben für Schiesskurse gegen Gutschein;
 - b. Munitionsabgaben für kleinere Schiessanlässe nach Anhang 4 Ziffer 3;
-- c.[^64] …
+- c.[^83] …
 
-<sup>3</sup> Der Munitionsaustausch unter anerkannten Schiessvereinen bis zu 5000 Schuss pro Munitionssorte ist erlaubt.[^65]
+<sup>3</sup> Der Munitionsaustausch unter anerkannten Schiessvereinen bis zu 5000 Schuss pro Munitionssorte ist erlaubt.[^84]
 
 ###### Art. 59 Buchhaltung
 
@@ -541,7 +553,7 @@ Die anerkannten Schiessvereine müssen über bezogene, geschossene und zurückge
 
 <sup>1</sup>
 
-Bei Munitionsstörungen sind der Munitionsabgabestelle ohne Verzug zu übermitteln:
+Bei Munitionsstörungen sind der Gruppe Verteidigung ohne Verzug zu übermitteln:[^85]
 
 - a. die Patrone oder Hülse, bei der die Störung auftrat;
 - b. das Paket mit dem noch vorhandenen Rest der Munition sowie allenfalls die Papierumhüllung mit dem Aufdruck der Laborierdaten, die Plombe und der Packzettel;
@@ -553,17 +565,17 @@ Bei Munitionsstörungen sind der Munitionsabgabestelle ohne Verzug zu übermitte
   - 4. Beschreibung des Lagerraums der Munition,
   - 5. Personalien der Schützin oder des Schützen, der Schützenmeisterin oder des Schützenmeisters und der Vereinspräsidentin oder des Vereinspräsidenten.
 
-<sup>2</sup> Ist mit der Munitionsstörung gleichzeitig ein Waffendefekt eingetreten, so ist die Waffe in unverändertem und ungereinigtem Zustand, etikettiert und zusammen mit der Übermittlung nach Absatz 1 der nächstgelegenen Retablierungsstelle der LBA zur Abklärung zuzustellen.[^66]
+<sup>2</sup> Ist mit der Munitionsstörung gleichzeitig ein Waffendefekt an einer bundeseigenen Waffe eingetreten, so ist die Waffe in unverändertem und ungereinigtem Zustand, etikettiert und zusammen mit der Übermittlung nach Absatz 1 der nächstgelegenen Retablierungsstelle der LBA zur Abklärung zuzustellen.[^86]
 
-###### Art. 61 Munitions- und Verpackungsfehler
+###### Art. 61[^87] Munitions- und Verpackungsfehler
 
-Allfällige Munitions- und Verpackungsfehler sind unter Beilage des Lieferscheins und der Verpackung mit Etikette der betreffenden Sendung unverzüglich der Munitionsabgabestelle zu melden.
+Allfällige Munitions- und Verpackungsfehler sind unter Beilage des Lieferscheins und der Verpackung mit Etikette der betreffenden Sendung unverzüglich der Gruppe Verteidigung zu melden.
 
 ###### Art. 62 Aufbewahrung
 
 <sup>1</sup> Die Vereinsvorstände haben dafür zu sorgen, dass die Munition zweckmässig und sicher aufbewahrt wird. Die technischen Anforderungen für die Munitionseinlagerung werden in Weisungen geregelt.
 
-<sup>2</sup> Munition mit Lager- und Feuchtigkeitsschäden ist sofort an die Abgabestelle zurückzuschieben. Der Bericht über die Schadensursache ist von der zuständigen kantonalen Schiesskommission zu visieren und der Gruppe Verteidigung zuzustellen. Diese entscheidet, ob die Munition ersetzt wird.[^67]
+<sup>2</sup> Munition mit Lager- und Feuchtigkeitsschäden ist sofort an die Abgabestelle zurückzuschieben. Der Bericht über die Schadensursache ist von der zuständigen kantonalen Schiesskommission zu visieren und der Gruppe Verteidigung zuzustellen. Diese entscheidet, ob die Munition ersetzt wird.[^88]
 
 <sup>3</sup> Beschädigte Patronen sind an die Abgabestelle zurückzusenden. Solche Patronen werden nicht ersetzt, jedoch dem Schiessverein in der Jahresabrechnung gutgeschrieben.
 
@@ -585,7 +597,7 @@ Die Entschädigungen an den SSV werden gemäss Anhang 6 aufgrund der erhaltenen 
 
 <sup>1</sup> Die Bundesleistungen an die Vereine werden gemäss Anhang 6 ausgerichtet, wenn die Standblätter und die Schiessberichte vorschriftsgemäss ausgefüllt und termingerecht eingereicht worden sind.
 
-<sup>2</sup> Die Bundesleistungen werden jährlich einmal pro Bundesübung und nur für die vorschriftsgemäss geschossenen und beendeten Übungen ausgerichtet, sofern bei deren Absolventinnen und Absolventen eine Einteilung oder Zugehörigkeit nach Artikel 40 Absatz 2 der Schiessverordnung, zwischen dem 1. Januar und dem 31. August des laufenden Jahres, nachgewiesen werden kann.
+<sup>2</sup> Die Bundesleistungen werden jährlich einmal pro Bundesübung und nur für die vorschriftsgemäss geschossenen und beendeten Übungen ausgerichtet, sofern bei deren Absolventinnen und Absolventen eine Zugehörigkeit zu einer Kategorie nach Artikel 40 Absatz 2 der Schiessverordnung für den Zeitraum zwischen dem 1. Januar und dem 31. August des laufenden Jahres nachgewiesen werden kann.[^89]
 
 <sup>3</sup> In den Bundesleistungen an die Vereine inbegriffen ist eine Abgeltung des Versicherungsschutzes gegen die Folgen von Sachschäden und die Haftpflicht für die Teilnehmerinnen und Teilnehmer an Bundesübungen und Vorübungen dazu sowie an Schiesskursen nach Artikel 42 Absatz 2 der Schiessverordnung.
 
@@ -629,33 +641,33 @@ Die Richtigkeit der Eintragungen ist durch ein Vorstandsmitglied unterschriftlic
 
 <sup>5</sup> Die Eintragungen erfolgen unentgeltlich.
 
-###### Art. 70[^68] Meldung über die erfüllte Schiesspflicht
+###### Art. 70[^90] Meldung über die Bundesübungen
 
-Die Schiessvereine tragen sämtliche Personen, die gemäss Terminliste der Gruppe Verteidigung an den Bundesübungen teilnehmen, in das System der VVAdmin ein.
+Die Schiessvereine tragen sämtliche Personen, die gemäss Terminliste der Gruppe Verteidigung an den Bundesübungen teilnehmen, in das SAT-Admin ein.
 
 ## 3. Abschnitt: Verbliebenenverzeichnis
 
-###### Art. 71[^69]
+###### Art. 71[^91]
 
-Der Schiessverein meldet die Verbliebenen durch Eintrag in das System der VVAdmin dem zuständigen Mitglied der kantonalen Schiesskommission.
+Der Schiessverein meldet die Verbliebenen durch Eintrag im SAT-Admin dem zuständigen Mitglied der kantonalen Schiesskommission.
 
 ## 4. Abschnitt: Schiessbericht
 
-###### Art. 72[^70] Erstellung und Übermittlung des Schiessberichts
+###### Art. 72[^92] Erstellung und Übermittlung des Schiessberichts
 
-<sup>1</sup> Der Vereinsvorstand erstellt anhand der Standblätter den jährlichen Schiessbericht im System der VVAdmin.
+<sup>1</sup> Der Vereinsvorstand erstellt anhand der Standblätter den jährlichen Schiessbericht im SAT-Admin.
 
-<sup>2</sup> Der Vereinsvorstand bestätigt mit der Erfassung der Daten und der elektronischen Visierung im System der VVAdmin die Richtigkeit der Standblätter und des Schiessberichts.
+<sup>2</sup> Der Vereinsvorstand bestätigt mit der Erfassung der Daten und der elektronischen Visierung im SAT-Admin die Richtigkeit der Standblätter und des Schiessberichts.
 
 <sup>3</sup>
 
 Die Schiessvereine übermitteln jährlich innerhalb der vorgesehenen Fristen dem zuständigen Mitglied der kantonalen Schiesskommission:
 
 - a. die Standblätter der Bundesübungen und des Jungschützenkurses;
-- b. den Schiessbericht mithilfe des Systems der VVAdmin;
-- c. die Munitionsbestellung für das folgende Jahr mithilfe des Systems der VVAdmin.
+- b. den Schiessbericht mithilfe des Systems SAT-Admin;
+- c. die Munitionsbestellung für das folgende Jahr mithilfe des SAT-Admin.
 
-###### Art. 73[^71] Aufbewahrung der Standblätter und der Schiessberichte
+###### Art. 73[^93] Aufbewahrung der Standblätter und der Schiessberichte
 
 Der Schiessverein hat die Standblätter und die Schiessberichte nach der Rückgabe durch das Mitglied der kantonalen Schiesskommission während fünf Jahren aufzubewahren.
 
@@ -673,19 +685,25 @@ Für die Revisionsentscheide der Gruppe Verteidigung ist allein der vom Schiessv
 
 Die Information der Betroffenen und das Formularwesen sind in Anhang 5 geregelt.
 
-###### Art. 77 Jahresabrechnung
+###### Art. 77[^94] Auszahlung von Bundesbeiträgen und Vergütung von Gratismunition
 
-<sup>1</sup> Die Gruppe Verteidigung stellt bis Ende Jahr den Schiessvereinen die Jahresabrechnung zu. Diese weist die Guthaben für die Barbeiträge, die berechtigt verschossene Gratismunition und die Forderungen des Bundes für die bezogene Kaufmunition und allenfalls weitere Verrechnungsposten aus.
+<sup>1</sup> Die Gruppe Verteidigung stellt den Schiessvereinen bis Ende Jahr die Jahresabrechnung zu. Diese weist die Guthaben für die Barbeiträge und die berechtigt verschossene Gratismunition aus.
 
-<sup>2</sup> Schliesst die Jahresabrechnung zugunsten des Schiessvereins ab, so wird diesem sein Guthaben bis Ende Jahr ausbezahlt. Schliesst sie zugunsten des Bundes ab, so ist dessen Guthaben innerhalb von 30 Tagen nach Ausstellung zu begleichen.
+<sup>2</sup> Das Guthaben zugunsten des Schiessvereins wird diesem bis Ende Jahr ausbezahlt.
 
-<sup>3</sup> Säumige Vereine werden durch die Gruppe Verteidigung unter Fristansetzung einmal gemahnt. Hat diese Mahnung keinen Erfolg, so können gegen die betreffenden Vereine Massnahmen nach Artikel 51 Absatz 2 Schiessverordnung getroffen werden.
+<sup>3</sup> Einsprachen gegen die Jahresabrechnung oder gegen allfällige Revisionsentscheide sind innert zehn Tagen nach Empfang auf dem Dienstweg an die Gruppe Verteidigung zu richten.
 
-<sup>4</sup> Einsprachen gegen die Jahresabrechnung oder gegen allfällige Revisionsentscheide sind innert zehn Tagen nach Empfang auf dem Dienstweg an die Gruppe Verteidigung zu richten.
+<sup>4</sup> Die Gruppe Verteidigung stellt dem SSV bis Ende Jahr die Zahlen betreffend die bezogene Munition pro Verein zur Verfügung.
+
+###### Art. 77a[^95] Munitionsrechnung
+
+<sup>1</sup> Die im Vorjahr bestellte Ordonnanzmunition, inklusive Nachbestellungen, werden den Schiessvereinen durch die Gruppe Verteidigung in Rechnung gestellt.
+
+<sup>2</sup> Säumige Vereine werden durch die Gruppe Verteidigung unter Fristansetzung einmal gemahnt. Wird die Rechnung nicht innerhalb der Frist beglichen, so können gegen die betreffenden Vereine Massnahmen nach Artikel 51 Absatz 2 der Schiessverordnung getroffen werden.
 
 # 11. Kapitel: Schlussbestimmungen
 
-###### Art. 78[^72] Vollzug
+###### Art. 78[^96] Vollzug
 
 <sup>1</sup> Die Gruppe Verteidigung vollzieht diese Verordnung.
 
@@ -693,7 +711,7 @@ Die Information der Betroffenen und das Formularwesen sind in Anhang 5 geregelt.
 
 ###### Art. 79 Aufhebung bisherigen Rechts
 
-Die Schiessordnung-VBS vom 29. Februar 1996[^73] wird aufgehoben.
+Die Schiessordnung-VBS vom 29. Februar 1996[^97] wird aufgehoben.
 
 ###### Art. 80 Inkrafttreten
 
@@ -717,11 +735,11 @@ Anhang 1
 
 ### 12 Stellungen
 
-<sup>1</sup> Mit Karabiner (Kar) oder Langgewehr können die einzelnen Übungen entweder liegend frei oder liegend aufgelegt geschossen werden. Mit Stgw 57 ist das Programm ab Mittel- oder Vorderstütze, mit Stgw 90 ab Zweibeinstütze zu schiessen.
+<sup>1</sup> Mit Karabiner (Kar) oder Langgewehr können die einzelnen Übungen entweder liegend frei, liegend aufgelegt oder ab Zweibeinstütze geschossen werden. Mit Stgw 57 ist das Programm ab Mittel- oder Vorderstütze, mit Stgw 90 ab Zweibeinstütze zu schiessen.
 
 <sup>2</sup> Bei der Stellung «liegend frei» mit Kar oder Langgewehr darf der Oberkörper nur auf beiden Ellbogen ruhen. Weder der Ober- noch der Unterarm noch der Handrücken noch der Abzugsbügel darf aufliegen. Die Verwendung von Kissen oder ähnlichen Polsterungen ist verboten.
 
-<sup>3</sup> Bei der Stellung «liegend aufgelegt» mit Kar oder Langgewehr muss die Waffe auf der Unterlage frei und ohne Befestigung aufliegen. Anstelle der direkten Auflage der Waffe kann auch die die Waffe haltende Hand auf der Unterlage aufliegen bzw. der Vorderarm an der Unterlage angelegt werden.
+<sup>3</sup> Bei der Stellung «liegend aufgelegt» mit Kar oder Langgewehr muss die Waffe auf der Unterlage frei und ohne Befestigung aufliegen. Anstelle der direkten Auflage der Waffe kann auch die die Waffe haltende Hand auf der Unterlage aufliegen bzw. der Vorderarm an der Unterlage angelegt werden. In diesem Fall darf das Gewehr die Unterlage nicht berühren. Der Oberarm darf weder auf- noch anliegen.
 
 <sup>4</sup> Als Unterlage können gepolsterte Holzkonstruktionen oder Stative und dergleichen verwendet werden. Unterlagen, die eine seitliche Stabilisierung der Waffe ermöglichen, sind verboten.
 
@@ -729,7 +747,7 @@ Anhang 1
 
 <sup>6</sup> Mit Faustfeuerwaffen darf nur freistehend und mit freien Armen ein- oder zweihändig geschossen werden. Die Waffe selbst (Pistolengriff) darf nur mit einer Hand gehalten werden. Die Benützung von Schlaufen ist verboten.
 
-<sup>7</sup> Beim Pistolenschiessen beginnt das Schiessen für alle zeitgebundenen Feuer und Programme aus der «Bereitstellung». Der Schiessarm bzw. die Schiessarme (beim zweihändigen Schiessen), dürfen von unten höchstens 45° von der Senkrechten abweichen und müssen in dieser Stellung gehalten werden. Wenn die Ladebank dies verhindert, müssen die Arme mindestens bis auf diese gesenkt werden.
+<sup>7</sup> Beim Pistolenschiessen beginnt das Schiessen für alle zeitgebundenen Feuer und Programme aus der «Bereitstellung». Der Schiessarm bzw. die Schiessarme (beim zweihändigen Schiessen) dürfen von unten höchstens 45° von der Senkrechten abweichen und müssen in dieser Stellung gehalten werden. Wenn die Ladebank dies verhindert, muss die Pistole respektive der Schiessarm mindestens auf diese abgesenkt werden, ohne sie zu berühren.
 
 <sup>8</sup> In der «Bereitstellung» wartet der Schütze mit abwärts gehaltener Waffe bis auf das Kommando (Kdo) «Feuer» oder auf das Erscheinen der Scheiben. Erst auf das Kdo «Feuer» oder wenn die Scheiben zu drehen beginnen, darf der Schütze die Waffe in Anschlag nehmen. Nach dem Abheben der Waffe darf das Ziel nur von unten anvisiert werden.
 
@@ -1052,7 +1070,7 @@ Die Trefferwerte sind mit folgenden Zeigerkellen anzuzeigen:
 
 ## 10 Gültige Treffer
 
-<sup>1</sup> Die in der vorgeschriebenen Zeit nicht abgegebenen Schüsse sind auf dem Standblatt mit Null einzutragen. Ein Nachschiessen ist nur bei Materialbruch gestattet. Waffen- und Ladestörungen gehen zu Lasten des Schützen.
+<sup>1</sup> Die in der vorgeschriebenen Zeit nicht abgegebenen Schüsse sind auf dem Standblatt mit Null einzutragen. Ein Nachschiessen ist nur bei Materialbruch, Munitionsversagen oder Störungen, die der Schütze von sich aus nicht hätte verhindern können, gestattet.
 
 <sup>2</sup> Für zu spät abgegebene Schüsse im raschen Einzelfeuer muss die gleiche Zahl der besten Treffer gestrichen werden. Bei elektronischen Trefferanzeigeanlagen werden die letzten überzähligen Treffer gestrichen.
 
@@ -1080,50 +1098,48 @@ Anhang 4
 
 <sup>1</sup> Der SSV hat seine Bestellungen der Gruppe Verteidigung einzureichen.
 
-<sup>2</sup> Organisationskomitees (OK), die im Auftrag des SSV einen Schiessanlass durchführen, haben die Bestellung unter Vorlage eines Versicherungsnachweises bei der Gruppe Verteidigung einzureichen.
+<sup>2</sup> Organisationskomitees (OK), die einen durch den SSV bewilligten Schiessanlass durchführen, haben die Bestellung unter Vorlage eines Versicherungsnachweises bei der Gruppe Verteidigung einzureichen.
 
-### 12 Anerkannte Schiessvereine
+### 12 Anerkannte Schiessvereine und Gemeinschaftsschiessanlagen
 
-<sup>1</sup> Die Munitionsbestellungen sind durch die Schiessvereine zusammen mit den Schiessberichten mithilfe des Systems der VVAdmin dem zuständigen Mitglied der kantonalen Schiesskommission zur Prüfung und Weiterleitung an die Präsidentin oder den Präsidenten (Präsident) der kantonalen Schiesskommission einzureichen. Der Präsident der kantonalen Schiesskommission leitet die Bestellungen mithilfe des Systems der VVAdmin bis zum 30. Oktober des laufenden Jahres an die Gruppe Verteidigung weiter.
+<sup>1</sup> Die Munitionsbestellungen sind durch die Schiessvereine zusammen mit den Schiessberichten bis jeweils zum 20. September mithilfe des SAT-Admin dem zuständigen Mitglied der kantonalen Schiesskommission zur Prüfung und Weiterleitung an die Präsidentin oder den Präsidenten der kantonalen Schiesskommission einzureichen. Die Präsidentin oder der Präsident der kantonalen Schiesskommission leitet die Bestellungen mithilfe des SAT-Admin bis zum 30. Oktober des laufenden Jahres an die Gruppe Verteidigung weiter.
 
-<sup>2</sup> Allfällige Nachbestellungen sind direkt über das System der VVAdmin abzuwickeln.
+<sup>2</sup> Die Munitionsbestellungen für Gemeinschaftsschiessanlagen sind jeweils bis zum 20. September mithilfe des Systems des SAT-Admin dem zuständigen Mitglied der kantonalen Schiesskommission zur Prüfung und Weiterleitung an die Präsidentin oder den Präsidenten der kantonalen Schiesskommission einzureichen. Die Präsidentin oder der Präsident der kantonalen Schiesskommission leitet die Bestellungen mithilfe des SAT-Admin bis zum 30. Oktober des laufenden Jahres an die Gruppe Verteidigung weiter.
 
-### 13 Organisation von Schiessen ausserhalb anerkannter Schiessvereine
+<sup>3</sup> Allfällige Nachbestellungen sind direkt über das SAT-Admin abzuwickeln.
 
-Die Munitionsbestellung ist zusammen mit dem Gesuch nach Artikel 4 an die Gruppe Verteidigung zu richten.
+### 13 Organisation von Schiessen ausserhalb anerkannter Schiessvereine oder von historischen Schiessen
 
-### 14 Jugendschiessen
+Die Munitionsbestellung ist zusammen mit dem Gesuch nach Artikel 4 beziehungsweise Artikel 4*a* an die Gruppe Verteidigung zu richten.
+
+### 14 Jugendschiessanlässe
 
 Die Munitionsbestellung ist zusammen mit dem Gesuch nach Artikel 3 an die Gruppe Verteidigung zu richten.
 
 ### 15 Kleinere Schiessanlässe
 
-<sup>1</sup> Munition für kleinere Schiessanlässe kann auf Gesuch hin, bis zu 5000 Schuss pro Munitionssorte, bei einem Schiessverein bezogen werden.
+<sup>1</sup> Munition für kleinere Schiessanlässe kann bis zu 5000 Schuss pro Munitionssorte bei einem Schiessverein bezogen werden.
 
-<sup>2</sup> Das Verfahren richtet sich nach Ziffer 3.
+<sup>2</sup> …
 
 ## 2 Munitionslieferung durch das Armeelogistik-Center Thun,<br>Aussenstelle Zentrallager Uttigen (ALC-TH/AS ZL Uttigen)
 
-| Organisation | Gruppe | Bestellung/<br>Adressat | Termin | Lieferung | Rückschub | Rechnung |
+| Organisation | Kategorie | Bestellung/<br>Adressat | Termin | Lieferung | Rückschub | Rechnung |
 |---|---|---|---|---|---|---|
-| 21 SSV (oder in Vertretung durch das OK des betr. Anlasses) | A, B, C* | Gruppe Verteidigung | gemäss Vorschriften des SSV | Lieferschein des LTHU/ AS ZL<br>Uttigen | Rückschubliste/Transportpapier an LTHU/AS ZL Uttigen. Die Restmunition ist vollständig zurückzuschieben | Gruppe Verteidigung |
+| 21 SSV (oder in Vertretung durch das OK des betr. Anlasses) | A, B, C* | Gruppe Verteidigung | gemäss Vorschriften des SSV | Lieferschein des LTHU/ AS ZL<br>Uttigen | Rückschubliste/Transportpapier an LTHU/AS ZL Uttigen. Die Restmunition ist vollständig zurückzuschieben. | Gruppe Verteidigung |
 
-Bei Munitionsbezügen über 30 000 Franken ist der Gruppe Verteidigung eine bis zur Bezahlung der Rechnung gültige Bankgarantie für den vollen Betrag zu stellen oder eine Anzahlung von 50 % der bestellten Munition zu leisten.
+Bei Munitionsbezügen über 30 000 Franken ist der Gruppe Verteidigung eine Anzahlung von 50 % der bestellten Munition zu leisten.
 
 * A = Bundesübungen, B = Vereinswettkämpfe, C = Schützenfeste
 
-| Organisation | Gruppe | Bestellung/<br>Adressat | Termin | Lieferung | Rückschub | Rechnung |
+| Organisation | Kategorie | Bestellung/<br>Adressat | Termin | Lieferung | Rückschub | Rechnung |
 |---|---|---|---|---|---|---|
-| 22 Anerkannte Schiessvereine | A, B | VVAdmin | bis 20. 9. des Vorjahres | Lieferschein des LTHU AS/ZL Uttigen |  | Abrechnung via Jahresrechnung Bundesbeiträge und Munition |
-|  | C | VVAdmin | Weisungen des SSV |  |  | Gruppe Verteidigung |
-| Nachbestellungen | A, B | VVAdmin | bis 10. 9. des laufenden Jahres |  |  | Abrechnung via Jahresrechnung des Vereins |
-| 23 Schiessanlässe ausserhalb der Schiessvereine | C | Gruppe Verteidigung | 3 Monate vor dem Anlass | Lieferschein des LTHU AS/ZL Uttigen | Die Restmunition ist vollständig zurückzuschieben | Gruppe Verteidigung |
+| 22 Anerkannte Schiessvereine und Gemeinschaftsschiessanlagen | A, B | SAT-Admin | bis 20. 9. des Vorjahres | Lieferschein des LTHU AS/ZL Uttigen |  | Rechnung durch Gruppe Verteidigung Rückerstattung der Gratismunition durch Gruppe Verteidigung |
+|  | C | Gruppe Verteidigung | Weisungen des SSV |  |  | Rechnung durch Gruppe Verteidigung |
+| Nachbestellungen | A, B | SAT-Admin | Im laufenden Jahr |  |  | Rechnung durch Gruppe Verteidigung |
+| 23 Schiessanlässe ausserhalb der Schiessvereine und historische Schiessen | B, C | Einverständnis Schiessverein und Bewilligungsvermerk durch Gruppe Verteidigung zur Durchführung und zum Munitionsbezug | 3 Monate vor dem Anlass | Lieferschein des LTHU AS/ZL Uttigen | Die Restmunition ist vollständig zurückzuschieben. | Rechnung durch Gruppe Verteidigung |
 
-## 3 Munitionsbezug bei einem anerkannten Schiessverein<br>(bis zu 5000 Schuss pro Munitionssorte)
-
-| Organisation | Gruppe | Bestellung/<br>Adressat | Termin | Lieferung | Rückschub | Rechnung |
-|---|---|---|---|---|---|---|
-| 31<br>Schiessanlässe ausserhalb der Schiessvereine | B, C | Einverständnis Schiessverein und Bewilligungsvermerk durch Gruppe Verteidigung zur Durchführung und zum Munitionsbezug | 3 Monate <br>vor dem Anlass | Lieferung durch den Schiessverein | Restmunition und Packmaterial an Schiessverein | direkte Bezahlung an den Schiessverein |
+## 3 …
 
 ## 4 Transport
 
@@ -1167,24 +1183,13 @@ Anhang 5
 
 # Vorschriften und Formulare
 
-## 1 Handbuch für das Schiesswesen ausser Dienst
+## 1 Elektronisches Handbuch für das Schiesswesen ausser Dienst
 
-<sup>1</sup> Das «Handbuch für das Schiesswesen ausser Dienst» beinhaltet die Vorschriften und Formulare für das Schiesswesen ausser Dienst. Es wird den folgenden Personen und Stellen abgegeben:
-
-- a. eidgenössischen Schiessoffizieren;
-- b. Präsidentinnen und Präsidenten sowie Mitgliedern der kantonalen Schiesskommissionen;
-- c. Militärverwaltungen der Kantone;
-- d. SSV;
-- e. anerkannten Schiessvereinen;
-- f. Standchefs grosser Schiessanlagen;
-- g. Schützenmeisterinnen und Schützenmeistern;
-- h. Jungschützenleiterinnen und Jungschützenleitern.
-
-<sup>2</sup> Die Vorschriften und Formulare gehören zu den Dienstakten. Diese sind nachzuführen und bei Funktionswechsel dem Nachfolger zu übergeben.
+Das elektronische «Handbuch für das Schiesswesen ausser Dienst» (App-SAT) beinhaltet die Vorschriften und Formulare für das Schiesswesen ausser Dienst.
 
 ## 2 Formulare und Drucksachen
 
-<sup>1</sup> Der jährliche Bedarf an Formularen, insbesondere die Standblätter, wird den Schiessvereinen aufgrund ihrer Bestellungen im System der VVAdmin im Auftrag der Gruppe Verteidigung durch das Bundesamt für Bauten und Logistik (BBL) spätestens Ende Februar zugestellt.
+<sup>1</sup> Der jährliche Bedarf an Formularen, insbesondere an Standblättern, wird den Schiessvereinen aufgrund ihrer Bestellungen im SAT-Admin im Auftrag der Gruppe Verteidigung durch das Bundesamt für Bauten und Logistik spätestens Ende Februar zugestellt.
 
 <sup>2</sup> Nachbestellungen von Drucksachen sind an die Gruppe Verteidigung zu richten.
 
@@ -1192,7 +1197,7 @@ Anhang 5
 
 <sup>4</sup> Den ESO, den kantonalen Schiesskommissionen und den Militärbehörden der Kantone werden die Muster der gültigen Formulare zugestellt.
 
-<sup>5</sup> Veraltete Formulare dürfen nicht mehr verwendet werden und sind zu vernichten. Die aktuellen Formulare können im Internet unter der Adresse www.armee.ch/SAT abgerufen werden.
+<sup>5</sup> Veraltete Formulare dürfen nicht mehr verwendet werden und sind zu vernichten. Die aktuellen Formulare können im Internet unter der Adresse www.armee.ch/SAT oder durch die App-SAT abgerufen werden.
 
 Anhang 6
 
@@ -1207,13 +1212,13 @@ Anhang 6
 <sup>2</sup> Die Entschädigung beträgt zwei Franken:
 
 - a.
-  pro obligatorisches Programm (OP), das mit dem Stgw 90, der Pistole 75 oder, sofern damit ausgerüstet, mit dem Stgw 57, der Pistole 49 oder der Pistole 03 geschossen wurde von:
-  - 1. Angehörigen der Armee, ohne die der Armee zugewiesenen Personen,
+  pro obligatorisches Programm (OP), das mit dem Stgw 90, der Pistole 75 oder, sofern damit ausgerüstet, mit dem Stgw 57, der Pistole 49 oder der Pistole 12/15 geschossen wurde von:
+  - 1. Angehörigen der Armee,
   - 2. ESO,
   - 3. Präsidenten und Präsidentinnen sowie Mitgliedern der kantonalen Schiesskommissionen,
   - 4. Absolventinnen und Absolventen von Jungschützenkursen 300 m,
   - 5. Absolventinnen und Absolventen von Pistolenkursen für Juniorinnen und Junioren;
-- b. pro Feldschiessen, das von den Teilnehmerinnen und Teilnehmern nach den Artikeln 17 und 18 schweizerischer Nationalität mit dem Stgw 90, der Pistole 75 oder, sofern damit ausgerüstet, mit dem Stgw 57, der Pistole 49 oder der Pistole 03 geschossen wurde;
+- b. pro Feldschiessen, das von den Teilnehmerinnen und Teilnehmern nach den Artikeln 17 und 18 schweizerischer Nationalität mit dem Stgw 90, der Pistole 75 oder, sofern damit ausgerüstet, mit dem Stgw 57, der Pistole 49 oder der Pistole 12/15 geschossen wurde;
 - c. pro Teilnehmende am Nachschiesskurs.
 
 ## 2 Anerkannte Schiessvereine
@@ -1224,15 +1229,15 @@ Anhang 6
 
 - a. 50 Franken als Grundbeitrag pro Jahr;
 - b.
-  20.50 Franken pro OP, das mit dem Stgw 90, der Pistole 75 oder, sofern damit ausgerüstet, mit dem Stgw 57, der Pistole 49 oder der Pistole 03 geschossen wurde von:
-  - 1. Angehörigen der Armee, ohne die der Armee zugewiesenen Personen,
+  20.50 Franken pro OP, das mit dem Stgw 90, der Pistole 75 oder, sofern damit ausgerüstet, mit dem Stgw 57, der Pistole 49 oder der Pistole 12/15 geschossen wurde von:
+  - 1. Angehörigen der Armee,
   - 2. ESO,
   - 3. Präsidenten und Präsidentinnen sowie Mitgliedern der kantonalen Schiesskommissionen,
   - 4. Absolventinnen und Absolventen von Jungschützenkursen 300 m,
   - 5. Absolventinnen und Absolventen von Pistolenkursen für Juniorinnen und Junioren;
 - c. 6 Franken pro durch Schiesspflichtige wiederholtes OP.
 
-<sup>3</sup> Die Entschädigung für das Feldschiessen, das mit dem Stgw 90 oder 57 oder mit der Pistole 75, der Pistole 49 oder der Pistole 03 geschossen wurde, beträgt pro Teilnehmerin oder Teilnehmer nach den Artikeln 17 und 18 schweizerischer Nationalität 10 Franken.
+<sup>3</sup> Die Entschädigung für das Feldschiessen, das mit dem Stgw 90 oder 57 oder mit der Pistole 75, der Pistole 49 oder der Pistole 12/15 geschossen wurde, beträgt pro Teilnehmerin oder Teilnehmer nach den Artikeln 17 und 18 schweizerischer Nationalität 10 Franken.
 
 <sup>4</sup> Die Entschädigungen für die Jungschützenkurse betragen:
 
@@ -1247,7 +1252,7 @@ Anhang 6
 - b. 20.50 Franken pro im Kurs absolviertes OP;
 - c. 6 Franken pro im Kurs wiederholtes OP.
 
-## 3 Chefinnen und Chefs der kantonale Jungschützen
+## 3 Kantonale Jungschützenchefinnen und Jungschützenchefs
 
 Die kantonalen Jungschützenchefinnen und -chefs erhalten pro kantonalen Schiesskreis jährlich einen Beitrag von 150 Franken an die Auslagen für den Postversand.
 
@@ -1269,72 +1274,96 @@ Anhang 7
 [^2]: SR 512.31
 [^3]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
 [^4]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^5]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^6]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^7]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^8]: Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6797).
-[^9]: Eingefügt durch Art.12 der V des VBS vom 25. Aug. 2009 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe, in Kraft seit 1. Okt. 2009 (AS 2009 4773).
-[^10]: SR 514.10
-[^11]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^12]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^13]: Eingefügt durch Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^14]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^15]: SR 510.512
-[^16]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^17]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^18]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^19]: Aufgehoben durch Ziff. I der V des VBS vom 16. Dez. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 6465).
-[^20]: Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6797).
+[^5]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^6]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^7]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^8]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^9]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^10]: Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6797).
+[^11]: Eingefügt durch Art.12 der V des VBS vom 25. Aug. 2009 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe, in Kraft seit 1. Okt. 2009 (AS 2009 4773).
+[^12]: SR 514.10
+[^13]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^14]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^15]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^16]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^17]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^18]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^19]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^20]: Eingefügt durch Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
 [^21]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^22]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^22]: SR 510.512
 [^23]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^24]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^24]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
 [^25]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^26]: Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6797).
-[^27]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^28]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^29]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^30]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^31]: Fassung gemäss Ziff. I der V des VBS vom 2. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6733).
-[^32]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^33]: Regl 59.10; in der AS nicht veröffentlicht.
-[^34]: SR 510.10
-[^35]: SR 321.0
-[^36]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^37]: Aufgehoben durch Ziff. I der V des VBS vom 23. Jan. 2013, mit Wirkung seit 1. März 2013 (AS 2013 557).
-[^38]: SR 514.54
-[^39]: SR 514.101
-[^40]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
-[^41]: Aufgehoben durch Ziff. I der V des VBS vom 2. Dez. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6733).
-[^42]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
+[^26]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^27]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^28]: Aufgehoben durch Ziff. I der V des VBS vom 16. Dez. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 6465).
+[^29]: Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6797).
+[^30]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^31]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^32]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^33]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^34]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^35]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^36]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^37]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^38]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^39]: Aufgehoben durch Ziff. I der V des VBS vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 825).
+[^40]: Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6797).
+[^41]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^42]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
 [^43]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^44]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^45]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
-[^46]: SR 514.54
-[^47]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^48]: Eingefügt durch Ziff. I der V des VBS vom 23. Jan. 2013, in Kraft seit 1. März 2013 (AS 2013 557).
-[^49]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^50]: Aufgehoben durch Ziff. I der V des VBS vom 23. Jan. 2013, mit Wirkung seit 1. März 2013 (AS 2013 557).
-[^51]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^52]: Fassung gemäss Ziff. I der V des VBS vom 23. Jan. 2013, in Kraft seit 1. März 2013 (AS 2013 557).
-[^53]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^54]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^55]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^44]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^45]: Fassung gemäss Ziff. I der V des VBS vom 2. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6733).
+[^46]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^47]: Regl 59.10; in der AS nicht veröffentlicht.
+[^48]: SR 510.10
+[^49]: SR 321.0
+[^50]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^51]: Aufgehoben durch Ziff. I der V des VBS vom 23. Jan. 2013, mit Wirkung seit 1. März 2013 (AS 2013 557).
+[^52]: SR 514.54
+[^53]: Eingefügt durch Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^54]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^55]: SR 514.10
 [^56]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
-[^57]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^58]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^59]: Eingefügt durch Ziff. I der V des VBS vom 2. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6733).
-[^60]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^61]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^62]: Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6797).
-[^63]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^64]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
-[^65]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^66]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^67]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^68]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^69]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^70]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^71]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
-[^72]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
-[^73]: [AS 1996 1351, 1999 1378, 2003 362]
+[^57]: Aufgehoben durch Ziff. I der V des VBS vom 2. Dez. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6733).
+[^58]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
+[^59]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^60]: SR 514.54
+[^61]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^62]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^63]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^64]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^65]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^66]: Fassung gemäss Ziff. I der V des VBS vom 23. Jan. 2013, in Kraft seit 1. März 2013 (AS 2013 557).
+[^67]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^68]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^69]: Eingefügt durch Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^70]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^71]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^72]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^73]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^74]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
+[^75]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^76]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^77]: Eingefügt durch Ziff. I der V des VBS vom 2. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6733).
+[^78]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^79]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^80]: Eingefügt durch Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^81]: Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6797).
+[^82]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^83]: Aufgehoben durch Ziff. I der V des VBS vom 14. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5643).
+[^84]: Eingefügt durch Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^85]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^86]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^87]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^88]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^89]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^90]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^91]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^92]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^93]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6465).
+[^94]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^95]: Eingefügt durch Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 825).
+[^96]: Fassung gemäss Ziff. I der V des VBS vom 14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5643).
+[^97]: [AS 1996 1351; 1999 1378; 2003 362]
