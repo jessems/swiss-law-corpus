@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG)"
 short: "WRG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20210101/de/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20230101/de/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Bundesgesetz <br>über die Nutzbarmachung der Wasserkräfte
 
-(Wasserrechtsgesetz, WRG)**[^1]**
+(Wasserrechtsgesetz, WRG)[^1]
 
-vom 22. Dezember 1916 (Stand am 1. Januar 2021)
+vom 22. Dezember 1916 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 76 und 81 der Bundesverfassung[^2],[^3]<br>nach Einsicht in die Botschaft des Bundesrates vom 19. April 1912[^4],
+gestützt auf die Artikel 76 und 81 der Bundesverfassung[^2],[^3] <br>nach Einsicht in die Botschaft des Bundesrates vom 19. April 1912[^4],
 
 beschliesst:
 
@@ -170,7 +170,7 @@ Bei der Nutzung der Wasserkraft von Gewässerstrecken, welche die Landesgrenze b
 
 <sup>3</sup> Erhebt ein Kanton im Zeitpunkt der Inanspruchnahme eine besondere Steuer im Sinne des Artikels 49 Absatz 3, so ist er für deren Wegfall schadlos zu halten.
 
-<sup>4</sup> ...[^18]
+<sup>4</sup> …[^18]
 
 ##### c. Steuerausgleich
 
@@ -186,7 +186,7 @@ Bei der Nutzung der Wasserkraft von Gewässerstrecken, welche die Landesgrenze b
 
 <sup>3</sup> Sache des Kantons ist es, die ihm zukommende Entschädigung ganz oder teilweise den durch den Steuerausfall betroffenen Gemeinden, Bezirken oder andern Körperschaften zuzuwenden.
 
-<sup>4</sup> ...[^22]
+<sup>4</sup> …[^22]
 
 #### 9. Ausgleich <br>des Abflusses
 
@@ -200,7 +200,7 @@ Bei der Nutzung der Wasserkraft von Gewässerstrecken, welche die Landesgrenze b
 
 <sup>3</sup> Sind mehrere Kantone daran beteiligt, so wird der Anteil eines jeden im Verhältnis seines Interesses bestimmt.
 
-<sup>4</sup> Beteiligte Gemeinden, Körperschaften und Private können von der zuständigen kantonalen Behörde im Verhältnis der Vorteile, welche ihnen aus der Ausführung dieser Werke erwachsen, zu den Kosten herangezogen werden. ...[^23]
+<sup>4</sup> Beteiligte Gemeinden, Körperschaften und Private können von der zuständigen kantonalen Behörde im Verhältnis der Vorteile, welche ihnen aus der Ausführung dieser Werke erwachsen, zu den Kosten herangezogen werden. …[^23]
 
 ##### b. Regulierung <br>des Abflusses
 
@@ -266,7 +266,7 @@ Erhebt der Kanton von Wasserkraftwerken, die aufgrund eines privatrechtlichen Ve
 
 <sup>3</sup> Der Bund richtet den betroffenen Gemeinwesen Ausgleichsbeiträge zur Abgeltung erheblicher Einbussen der Wasserkraftnutzung aus, sofern diese Einbussen eine Folge der Erhaltung und Unterschutzstellung schützenswerter Landschaften von nationaler Bedeutung sind.[^29]
 
-<sup>4</sup> ...[^30]
+<sup>4</sup> …[^30]
 
 <sup>5</sup> Der Bundesrat regelt die Ausgestaltung der Ausgleichsbeiträge.[^31]
 
@@ -321,7 +321,7 @@ Für die Schiffbarmachung der Gewässer nach Artikel 24 Absatz 2 erstellt der Bu
 
 <sup>1</sup> Bei neuen Wasserwerksanlagen ist der Besitzer zum Bau der notwendigen Flössereieinrichtungen und zu deren Bedienung verpflichtet, wenn die daraus erwachsenden Kosten mit der Bedeutung der Flösserei in einem angemessenen Verhältnis stehen.
 
-<sup>2</sup> Bei schon bestehenden Wasserwerken kann der Besitzer nur gegen billige Entschädigung zum Bau und zur Bedienung neuer Anlagen für die Flösserei verhalten werden. ...[^37]
+<sup>2</sup> Bei schon bestehenden Wasserwerken kann der Besitzer nur gegen billige Entschädigung zum Bau und zur Bedienung neuer Anlagen für die Flösserei verhalten werden. …[^37]
 
 ### VI. Hydrometrie
 
@@ -463,7 +463,7 @@ Die Behörde berücksichtigt bei ihrem Entscheide das öffentliche Wohl, die wir
 
 <sup>1</sup> Die Konzession wird einer bestimmten, natürlichen oder juristischen Person oder einer Personengemeinschaft erteilt.
 
-<sup>2–4</sup> ...[^50]
+<sup>2–4</sup> …[^50]
 
 ### II. Bei Mitbewerbung mehrerer
 
@@ -479,7 +479,7 @@ Unter mehreren Bewerbern gebührt demjenigen der Vorzug, dessen Unternehmen dem 
 
 <sup>2</sup> Die Behörde soll ihre Zustimmung nicht verweigern, wenn der neue Erwerber allen Erfordernissen der Konzession genügt und keine Gründe des öffentlichen Wohls der Übertragung entgegenstehen.[^52]
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> …[^53]
 
 ## D. Das <br>Nutzungsrecht
 
@@ -491,7 +491,7 @@ Unter mehreren Bewerbern gebührt demjenigen der Vorzug, dessen Unternehmen dem 
 
 <sup>2</sup> Das einmal verliehene Nutzungsrecht kann nur aus Gründen des öffentlichen Wohles und gegen volle Entschädigung zurückgezogen oder geschmälert werden.
 
-<sup>3</sup> ...[^55]
+<sup>3</sup> …[^55]
 
 ### II. Störung durch öffentliche Bauten
 
@@ -501,7 +501,7 @@ Unter mehreren Bewerbern gebührt demjenigen der Vorzug, dessen Unternehmen dem 
 
 <sup>2</sup> Wird der Bau oder Betrieb eines Wasserkraftwerkes durch Korrektionsbauten oder andere wasserpolizeiliche Arbeiten vorübergehend erschwert oder unterbrochen, so hat der Konzessionär keinen Anspruch auf Schadenersatz, es sei denn, dass die Arbeiten unnötig verzögert werden.[^58]
 
-<sup>3</sup> ...[^59]
+<sup>3</sup> …[^59]
 
 ### III. Verhältnis <br>zu Dritten
 
@@ -551,9 +551,9 @@ Das Enteignungsverfahren und die Entschädigungspflicht richten sich nach dem En
 
 ###### Art. 49[^70]
 
-<sup>1</sup> Der Wasserzins darf bis Ende 2024 jährlich 110 Franken pro Kilowatt Bruttoleistung nicht übersteigen. Davon kann der Bund höchstens 1 Franken pro Kilowatt Bruttoleistung zur Finanzierung der Ausgleichsbeiträge an Kantone und Gemeinden nach Artikel 22 Absätze 3–5 beziehen.[^71]
+<sup>1</sup> Der Wasserzins darf bis Ende 2030 jährlich 110 Franken pro Kilowatt Bruttoleistung nicht übersteigen. Davon kann der Bund höchstens 1 Franken pro Kilowatt Bruttoleistung zur Finanzierung der Ausgleichsbeiträge an Kantone und Gemeinden nach Artikel 22 Absätze 3–5 beziehen.[^71]
 
-<sup>1bis</sup> Der Bundesrat unterbreitet der Bundesversammlung rechtzeitig einen Erlassentwurf für die Festlegung der Maximalhöhe des Wasserzinses für die Zeit nach dem 1. Januar 2025.[^72]
+<sup>1bis</sup> Der Bundesrat unterbreitet der Bundesversammlung rechtzeitig einen Erlassentwurf für die Festlegung der Maximalhöhe des Wasserzinses für die Zeit nach dem 1. Januar 2031.[^72]
 
 <sup>2</sup> Die auf Konzession beruhenden Wasserkraftwerke und die von solchen Werken erzeugte elektrische Energie dürfen nicht mit besondern Steuern belegt werden. Jedoch kann in Kantonen, in denen der Maximalwasserzins gesetzlich auf weniger als den nach den eidgenössischen Vorschriften zulässigen Ansatz festgesetzt ist, eine besondere kantonale Steuer erhoben werden, die zusammen mit dem maximalen Wasserzins nicht mehr als höchstens diesen Ansatz ausmacht.
 
@@ -644,7 +644,7 @@ Die Konzessionen können auch andere als die gesetzlich vorgeschriebenen Bestimm
 - b. über den Ausweis eines genügenden Baukapitals und die Bau- und die jährlichen Betriebsrechnungen des Unternehmens;
 - c. über die Beteiligung des verleihenden Gemeinwesens an der Verwaltung und am Gewinn des Unternehmens;
 - d.[^84] über die Tarife für die Abgabe der erzeugten elektrischen Energie, über die unentgeltlich oder zu Vorzugspreisen abzugebende elektrische Energie, über die Herabsetzung der Strompreise bei erhöhtem Gewinn, über die Versorgung einer Gegend mit elektrischer Energie;
-- e.[^85] ...
+- e.[^85] …
 
 ### III. Rechnungswesen
 
@@ -754,9 +754,9 @@ Das Konzessionsgesuch ist mit den erforderlichen Unterlagen beim Bundesamt einzu
 
 <sup>2</sup> Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
 
-<sup>3</sup> ...[^104]
+<sup>3</sup> …[^104]
 
-##### d. ...
+##### d. …
 
 ###### Art. 62d[^105]
 
@@ -806,7 +806,7 @@ Das vereinfachte Verfahren wird angewendet bei:
 
 <sup>1</sup> Nach Abschluss des Konzessionsverfahrens wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG[^117] durchgeführt.[^118]
 
-<sup>2</sup> ...[^119]
+<sup>2</sup> …[^119]
 
 <sup>3</sup> Der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren Konzessionsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
 
@@ -932,7 +932,7 @@ Entsteht zwischen dem Konzessionär und andern Nutzungsberechtigten Streit über
 
 <sup>2</sup> Er bezeichnet auf dem Wege der Verordnung die Bestimmungen des Gesetzes, die auf kleinere Wasserwerke keine Anwendung finden.
 
-<sup>3</sup> ...[^132]
+<sup>3</sup> …[^132]
 
 ### II. Wasserwirtschaftskommission
 
@@ -950,13 +950,13 @@ Das Departement ernennt zur Vorbereitung und Begutachtung von Fragen und Geschä
 
 <sup>2</sup> Vom dritten Abschnitte gelten für die vor dem 25. Oktober 1908 begründeten Wasserrechte nur die Bestimmungen über die Störung eines Wasserwerkes durch öffentliche Bauten (Art. 44), über das Enteignungsrecht (Art. 46 und 47), über die Abgabe von Wasser zu öffentlichen Zwecken (Art. 53) und über die Entscheidung von Streitigkeiten (Art. 70 und 71). Wenn jedoch dem Inhaber eines älteren Wasserwerkes nach diesem Zeitpunkt neue Wasserkräfte verliehen worden sind oder noch verliehen werden, so gilt bezüglich der für diese neuen Wasserkräfte zu entrichtenden wiederkehrenden Leistungen ebenfalls das gegenwärtige Gesetz.
 
-<sup>3</sup> ...[^135]
+<sup>3</sup> …[^135]
 
 <sup>3bis</sup> Artikel 49 Absatz 1 gilt, soweit keine wohlerworbenen Rechte verletzt werden.[^136]
 
 <sup>4</sup> Artikel 50 findet nicht Anwendung auf Wasserrechte, die vom 25. Oktober 1908 an bis zum Inkrafttreten dieses Gesetzes gegeben worden sind.
 
-<sup>5</sup> ...[^137]
+<sup>5</sup> …[^137]
 
 ### II. Ausführungsmassnahmen <br>der Kantone
 
@@ -1055,8 +1055,8 @@ Datum des Inkrafttretens: 1. Januar 1918[^139]
 [^68]: Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997 (AS 1997 991; BBl 1995 IV 991).
 [^69]: Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997 (AS 1997 991; BBl 1995 IV 991).
 [^70]: Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997 (AS 1997 991; BBl 1995 IV 991).
-[^71]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3099; BBl 2018 3419).
-[^72]: Eingefügt durch Ziff. I 1 des BG vom 18. Juni 2010 (AS 2010 5061; BBl 2009 1229 1255, 2010 351). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3099; BBl 2018 3419).
+[^71]: Fassung gemäss Ziff. II des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^72]: Eingefügt durch Ziff. I 1 des BG vom 18. Juni 2010 (AS 2010 5061; BBl 2009 1229 1255, 2010 351). Fassung gemäss Ziff. II des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
 [^73]: Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997 (AS 1997 991; BBl 1995 IV 991).
 [^74]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3099; BBl 2018 3419).
 [^75]: SR 730.0

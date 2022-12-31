@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Legge federale del 22 dicembre 1916 sull'utilizzazione delle forze idriche (Legge sulle forze idriche, LUFI)"
 short: "LUFI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20210101/it/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20230101/it/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
 721.80
 
-Legge federale <br>sull’utilizzazione delle forze idriche**<sup>[^1]</sup>**
+Legge federale <br>sull’utilizzazione delle forze idriche<sup>[^1]</sup>
 
-(Legge sulle forze idriche, LUFI**[^2]**)
+(Legge sulle forze idriche, LUFI[^2])
 
-del 22 dicembre 1916 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 22 dicembre 1916 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -551,9 +551,9 @@ La procedura di espropriazione e l’obbligo di indennizzo sono regolati dalla L
 
 ###### Art. 49[^61]
 
-<sup>1</sup> Il canone annuo non può superare 110 franchi per chilowatt lordo sino alla fine del 2024. Su questo importo la Confederazione può riscuotere al massimo 1 franco per chilowatt lordo per finanziare i contributi di compensazione versati ai Cantoni e ai Comuni in virtù dell’articolo 22 capoversi 3–5.[^62]
+<sup>1</sup> Il canone annuo non può superare 110 franchi per chilowatt lordo sino alla fine del 2030. Su questo importo la Confederazione può riscuotere al massimo 1 franco per chilowatt lordo per finanziare i contributi di compensazione versati ai Cantoni e ai Comuni in virtù dell’articolo 22 capoversi 3–5.[^62]
 
-<sup>1bis</sup> Il Consiglio federale sottopone tempestivamente all’Assemblea federale un disegno di atto normativo per la determinazione dell’aliquota massima del canone annuo applicabile a partire dal 1° gennaio 2025.[^63]
+<sup>1bis</sup> Il Consiglio federale sottopone tempestivamente all’Assemblea federale un disegno di atto normativo per la determinazione dell’aliquota massima del canone annuo applicabile a partire dal 1° gennaio 2031.[^63]
 
 <sup>2</sup> Gli impianti idraulici al beneficio di una concessione e la forza da essi prodotta non possono essere gravati da imposte speciali. Nei Cantoni però in cui il canone massimo è stabilito per legge in modo che sia inferiore all’aliquota ammessa dalle prescrizioni federali, potrà essere riscossa un’imposta cantonale speciale che, sommata col canone massimo, non deve essere superiore a siffatta aliquota.
 
@@ -644,7 +644,7 @@ Le concessioni possono contenere anche altre disposizioni oltre quelle prescritt
 - b. sulla giustificazione di un capitale sufficiente di costruzione, nonché sui conti di costruzione e sui conti annuali d’esercizio dell’impresa;
 - c. sulla partecipazione della comunità concedente all’amministrazione e agli utili dell’impresa;
 - d. sulle tariffe per la vendita della forza prodotta, sulla forza da cedersi gratuitamente o a prezzi di favore, sul ribasso dei prezzi della corrente in caso di aumento del reddito, sulla fornitura di forza pei bisogni di una regione;
-- e. ...[^71]
+- e.[^71] ...
 
 ### III. Contabilità
 
@@ -1008,7 +1008,7 @@ Data dell’entrata in vigore: 1° gennaio 1918[^118]
 [^21]: Introdotto dal n. I della LF del 21 dic. 1967, in vigore dal 1° lug. 1968 (RU 1968 757; FF 1967 I 701).
 [^22]: Introdotto dal n. I della LF del 21 dic. 1967, in vigore dal 1° lug. 1968 (RU 1968 757; FF 1967 I 701).
 [^23]: Abrogato dall’all. n. 29 della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
-[^24]: Abrogato dall’all. n. 29 della LF del 4 ott. 1991, con effetto dal 1o gen. 1994 (RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+[^24]: Secondo per. abrogato dall’all. n. 29 della LF del 4 ott. 1991, con effetto dal 1o gen. 1994 (RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 [^25]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991; FF 1995 IV 903).
 [^26]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991; FF 1995 IV 903).
 [^27]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991; FF 1995 IV 903).
@@ -1046,8 +1046,8 @@ Data dell’entrata in vigore: 1° gennaio 1918[^118]
 [^59]: RS 711
 [^60]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991; FF 1995 IV 903).
 [^61]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° mag. 1997 (RU 1997 991; FF 1995 IV 903).
-[^62]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2020 (RU 2019 3099; FF 2018 2877).
-[^63]: Introdotto dal n. I 1 della LF del 18 giu. 2010 (RU 2010 5061; FF 2009 969 995, 2010 305). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2020 (RU 2019 3099; FF 2018 2877).
+[^62]: Nuovo testo giusta il n. II della LF del 21 ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^63]: Introdotto dal n. I 1 della LF del 18 giu. 2010 (RU 2010 5061; FF 2009 969 995, 2010 305). Nuovo testo giusta il n. II della LF del 21 ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
 [^64]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2020 (RU 2019 3099; FF 2018 2877).
 [^65]: RS 730.0
 [^66]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2020 (RU 2019 3099; FF 2018 2877).

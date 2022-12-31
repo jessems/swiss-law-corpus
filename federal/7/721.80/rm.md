@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Lescha federala dals 22 da december 1916 davart l'utilisaziun da las forzas d'aua (Lescha davart il dretg da las auas, LDA)"
 short: "LDA"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20210101-rm-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20230101-rm-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart l’utilisaziun da las forzas d’aua
 
-(Lescha davart il dretg da las auas, LDA)**[^1]**
+(Lescha davart il dretg da las auas, LDA)[^1]
 
-dals 22 da december 1916 (versiun dal 1. da schaner 2021)
+dals 22 da december 1916 (versiun dal 1. da schaner 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -465,7 +465,7 @@ L’autoritad resguarda en sia decisiun il bainstar public, l’utilisaziun econ
 
 <sup>1</sup> La concessiun vegn surdada per ina tscherta persuna natirala u giuridica u per ina societad da persunas.
 
-<sup>2 a 4</sup> ...[^50]
+<sup>2</sup> a<sup>4</sup> ...[^50]
 
 ### II. En cas da plirs concurrents
 
@@ -553,9 +553,9 @@ La procedura d’expropriaziun e l’obligaziun d’indemnisaziun sa drizzan ten
 
 ###### Art. 49[^70]
 
-<sup>1</sup> Fin la fin da l’onn 2024 na dastga il tschains d’aua betg surpassar 110 francs per kilowatt prestaziun brutta per onn. Da quels dastga la Confederaziun retrair maximalmain 1 franc per kilowatt prestaziun brutta per finanziar las contribuziuns da cumpensaziun als chantuns ed a las vischnancas tenor l’artitgel 22 alineas 3–5.[^71]
+<sup>1</sup> Fin la fin da l’onn 2030 na dastga il tschains d’aua betg surpassar 110 francs per kilowatt prestaziun brutta per onn. Da quels dastga la Confederaziun retrair maximalmain 1 franc per kilowatt prestaziun brutta per finanziar las contribuziuns da cumpensaziun als chantuns ed a las vischnancas tenor l’artitgel 22 alineas 3–5.[^71]
 
-<sup>1bis</sup> Il Cussegl federal suttametta a l’Assamblea federala a temp in sboz d’in decret per fixar l’autezza maximala dal tschains d’aua per il temp suenter il 1. da schaner 2025.[^72]
+<sup>1bis</sup> Il Cussegl federal suttametta a l’Assamblea federala a temp in sboz d’in decret per fixar l’autezza maximala dal tschains d’aua per il temp suenter il 1. da schaner 2031.[^72]
 
 <sup>2</sup> Las ovras idraulicas che possedan ina concessiun e l’energia electrica che vegn producida da talas ovras na dastgan betg vegnir engrevgiadas da taglias spezialas. En chantuns, nua ch’il tschains d’aua maximal è fixà per lescha cun in import pli bass che l’import admess da las prescripziuns federalas, po però vegnir incassada ina taglia chantunala speziala ch’è – ensemen cun il tschains d’aua maximal – maximalmain uschè auta sco il tschains federal.
 
@@ -865,7 +865,7 @@ Sche la concessiun na dispona betg insatge auter, è il concessiunari, dal qual 
 
 ##### a. En cas d’auas chantunalas
 
-###### Art. 67[^125]
+###### Art. 67
 
 <sup>1</sup>
 
@@ -878,9 +878,9 @@ En cas dal return da las ovras idraulicas ha la communitad concedenta – nun ch
 
 <sup>3</sup> Il concessiunari è obligà da mantegnair en funcziun ils stabiliments ed ils indrizs ch’èn suttamess al dretg da return.
 
-<sup>4</sup> Investiziuns da modernisaziun e d’engrondiment vegnan indemnisadas al concessiunari il mument dal return, sch’el ha fatg la modernisaziun u l’engrondiment en enclegientscha cun la communitad che ha dà la concessiun. L’indemnisaziun correspunda maximalmain a la valur restanta da l’investiziun, resguardond l’amortisaziun usitada en la branscha e la midada da la valur monetara.
+<sup>4</sup> Investiziuns da modernisaziun e d’engrondiment vegnan indemnisadas al concessiunari il mument dal return, sch’el ha fatg la modernisaziun u l’engrondiment en enclegientscha cun la communitad che ha dà la concessiun. L’indemnisaziun correspunda maximalmain a la valur restanta da l’investiziun, resguardond l’amortisaziun usitada en la branscha e la midada da la valur monetara.[^125]
 
-<sup>5</sup> La communitad che ha surdà la concessiun po apportar la valur dal dretg da return en l’interpresa existenta sco quota da participaziun, sch’il concessiunari è perencletg cun quai. Ella po duvrar il dretg da return er en in’autra moda che stat en l’interess public.
+<sup>5</sup> La communitad che ha surdà la concessiun po apportar la valur dal dretg da return en l’interpresa existenta sco quota da participaziun, sch’il concessiunari è perencletg cun quai. Ella po duvrar il dretg da return er en in’autra moda che stat en l’interess public.[^126]
 
 ##### b. En cas d’auas situadas sin il territori da plirs chantuns
 
@@ -888,11 +888,11 @@ En cas dal return da las ovras idraulicas ha la communitad concedenta – nun ch
 
 <sup>1</sup> Sch’ils trajects d’aua utilisads èn situads sin il territori da plirs chantuns, daventa l’ovra idraulica en cas dal return, uschenavant ch’ella vegn pertutgada da quest return, cumproprietad da quests chantuns. La quota dals chantuns a la cumproprietad vegn fixada tenor la proporziun, en la quala mintga chantun contribuescha a l’explotaziun da la forza idraulica.
 
-<sup>2</sup> Sch’ils chantuns n’arrivan betg da sa cunvegnir davart l’ulteriura utilisaziun e davart la quota da mintga chantun vi da tala, decida il departament (art. 6).[^126]
+<sup>2</sup> Sch’ils chantuns n’arrivan betg da sa cunvegnir davart l’ulteriura utilisaziun e davart la quota da mintga chantun vi da tala, decida il departament (art. 6).[^127]
 
 #### 3. Pervia da scadenza, peremziun u renunzia
 
-###### Art. 69[^127]
+###### Art. 69[^128]
 
 <sup>1</sup> Sche la concessiun finescha tras scadenza senza return u tras peremziun u tras renunzia, restan – en mancanza d’autras prescripziuns en la concessiun – ils stabiliments construids sin terren privat al proprietari vertent, entant ch’ils stabiliments construids sin terren public van a la communitad concedenta.
 
@@ -902,7 +902,7 @@ En cas dal return da las ovras idraulicas ha la communitad concedenta – nun ch
 
 ### V. Lavurs da midada avant la scadenza da la concessiun
 
-###### Art. 69a[^128]
+###### Art. 69a[^129]
 
 Ils ultims 10 onns avant la scadenza da la concessiun sto il concessiunari far – cunter indemnisaziun cumplaina – tut las lavurs da midada, en spezial talas per modernisar e per engrondir il stabiliment, che vegnan pretendidas da l’autoritad da concessiun u d’approvaziun en vista al transferiment da l’ovra idraulica ad in auter gestiunari.
 
@@ -910,17 +910,17 @@ Ils ultims 10 onns avant la scadenza da la concessiun sto il concessiunari far �
 
 ### I. Tranter ils giudiders
 
-###### Art. 70[^129]
+###### Art. 70[^130]
 
 Sch’i dat dispita tranter il concessiunari ed auters giudiders davart la dimensiun da lur dretgs d’utilisaziun, decidan las dretgiras en chaussa.
 
 ### II. Tranter l’autoritad da concessiun ed il concessiunari
 
-###### Art. 71[^130]
+###### Art. 71[^131]
 
 <sup>1</sup> Sch’i dat dispita tranter il concessiunari e l’autoritad da concessiun davart ils dretgs e davart las obligaziuns che resultan tras la relaziun da concessiun, decida – nua che questa lescha u la concessiun na determinescha betg insatge auter – en emprima instanza l’autoritad giudiziala chantunala cumpetenta ed en segunda instanza il Tribunal federal.
 
-<sup>2</sup> Sche la concessiun è vegnida surdada da plirs chantuns, dal Cussegl federal u dal departament, decretescha il departament ina disposiziun en cas d’ina dispita. Cunter quella poi vegnir fatg recurs tenor las disposiziuns generalas da la giurisdicziun federala.[^131]
+<sup>2</sup> Sche la concessiun è vegnida surdada da plirs chantuns, dal Cussegl federal u dal departament, decretescha il departament ina disposiziun en cas d’ina dispita. Cunter quella poi vegnir fatg recurs tenor las disposiziuns generalas da la giurisdicziun federala.[^132]
 
 # Quart chapitel: Disposiziuns executivas e transitoricas
 
@@ -934,11 +934,11 @@ Sch’i dat dispita tranter il concessiunari ed auters giudiders davart la dimen
 
 <sup>2</sup> El designescha tras in’ordinaziun las disposiziuns da la lescha che na vegnan betg applitgadas per ovras idraulicas pli pitschnas.
 
-<sup>3</sup> ...[^132]
+<sup>3</sup> ...[^133]
 
 ### II. Cumissiun da l’economia d’aua
 
-###### Art. 73[^133]
+###### Art. 73[^134]
 
 Per preparar e per giuditgar dumondas e fatschentas dal sectur da l’economia d’aua nominescha il departament ina cumissiun; sias cumpetenzas e sia organisaziun èn da determinar tras in’ordinaziun.
 
@@ -948,17 +948,17 @@ Per preparar e per giuditgar dumondas e fatschentas dal sectur da l’economia d
 
 ###### Art. 74
 
-<sup>1</sup> Ils artitgels 7*a*, 8, 9 e 12–16 sco er il segund chapitel valan per tut ils dretgs da las auas existents.[^134]
+<sup>1</sup> Ils artitgels 7*a*, 8, 9 e 12–16 sco er il segund chapitel valan per tut ils dretgs da las auas existents.[^135]
 
 <sup>2</sup> Dal terz chapitel valan per dretgs da las auas concedids avant ils 25 d’october 1908 mo las disposiziuns davart il disturbi d’ina ovra idraulica tras edifizis publics (art. 44), davart il dretg d’expropriaziun (art. 46 e 47), davart la cessiun d’aua per intents publics (art. 53) e davart la decisiun en cas da dispitas (art. 70 e 71). Sch’i èn dentant vegnidas u sch’i vegnan però anc concedidas suenter quest termin novas forzas idraulicas ad in possessur d’ina ovra idraulica pli veglia, vala la lescha preschenta er per las prestaziuns periodicas che ston vegnir pajadas per questas forzas idraulicas.
 
-<sup>3</sup> ...[^135]
+<sup>3</sup> ...[^136]
 
-<sup>3bis</sup> L’artitgel 49 alinea 1 vala, uschenavant ch’i na vegnan violads nagins dretgs bain acquistads.[^136]
+<sup>3bis</sup> L’artitgel 49 alinea 1 vala, uschenavant ch’i na vegnan violads nagins dretgs bain acquistads.[^137]
 
 <sup>4</sup> L’artitgel 50 na vegn betg applitgà per dretgs da las auas ch’èn vegnids concedids a partir dals 25 d’october 1908 fin a l’entrada en vigur da questa lescha.
 
-<sup>5</sup> ...[^137]
+<sup>5</sup> ...[^138]
 
 ### II. Mesiras executivas dals chantuns
 
@@ -972,7 +972,7 @@ Per preparar e per giuditgar dumondas e fatschentas dal sectur da l’economia d
 
 ### III. Disposiziuns transitoricas da la midada dals 18 da zercladur 1999
 
-###### Art. 75a[^138]
+###### Art. 75a[^139]
 
 Il dretg da procedura vegl è applitgabel per:
 
@@ -985,7 +985,7 @@ Il dretg da procedura vegl è applitgabel per:
 
 Il Cussegl federal fixescha il termin da l’entrada en vigur da questa lescha.
 
-Data da l’entrada en vigur: 1. da schaner 1918[^139]
+Data da l’entrada en vigur: 1. da schaner 1918[^140]
 
 [^1]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^2]: SR 101
@@ -1057,8 +1057,8 @@ Data da l’entrada en vigur: 1. da schaner 1918[^139]
 [^68]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^69]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^70]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^71]: Versiun tenor la cifra I da la LF dals 22 da mars 2019, en vigur dapi il 1. da schan. 2020 (AS 2019 3099; BBl 2018 3419).
-[^72]: Integrà tras la cifra I 1 da la LF dals 18 da zer. 2010 (AS 2010 5061; BBl 2009 1229 1255, 2010 351). Versiun tenor la cifra I da la LF dals 22 da mars 2019, en vigur dapi il 1. da schan. 2020 (AS 2019 3099; BBl 2018 3419).
+[^71]: Versiun tenor la cifra II da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^72]: Integrà tras la cifra I 1 da la LF dals 18 da zer. 2010 (AS 2010 5061; BBl 2009 1229 1255, 2010 351). Versiun tenor la cifra II da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
 [^73]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^74]: Integrà tras la cifra I da la LF dals 22 da mars 2019, en vigur dapi il 1. da schan. 2020 (AS 2019 3099; BBl 2018 3419).
 [^75]: SR 730.0
@@ -1111,18 +1111,19 @@ Data da l’entrada en vigur: 1. da schaner 1918[^139]
 [^122]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^123]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^124]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^125]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^126]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^125]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^126]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^127]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^128]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^129]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^128]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^129]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^130]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^131]: Versiun tenor la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^132]: Abolì tras la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^133]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns d’organisaziun dal dretg federal, en vigur dapi il 1. da favr. 2003 (AS 2003 187; BBl 2001 3845).
-[^134]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^135]: Abolì tras la cifra I da la LF dals 13 da dec. 1996, cun effect dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^136]: Integrà tras la cifra I da la LF dals 8 d’oct. 1976 (AS 1977 171; BBl 1975 II 2138). Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^137]: Disp. trans. senza object.
-[^138]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^139]: COCF dals 20 d’avr. 1917.
+[^131]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^132]: Versiun tenor la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^133]: Abolì tras la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^134]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns d’organisaziun dal dretg federal, en vigur dapi il 1. da favr. 2003 (AS 2003 187; BBl 2001 3845).
+[^135]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^136]: Abolì tras la cifra I da la LF dals 13 da dec. 1996, cun effect dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^137]: Integrà tras la cifra I da la LF dals 8 d’oct. 1976 (AS 1977 171; BBl 1975 II 2138). Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^138]: Disp. trans. senza object.
+[^139]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
+[^140]: COCF dals 20 d’avr. 1917.
