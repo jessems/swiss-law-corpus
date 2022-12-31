@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7383/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/8405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la profession d'avocat
 
 (OAv)
 
-du 01.07.2003 (version entrée en vigueur le 01.02.2022)
+du 01.07.2003 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La présente ordonnance règle l'exécution de la loi sur la profession d'avocat.
+<sup>1</sup> La présente ordonnance règle l'exécution de la loi sur la profession d'avocat[^1].
 
 <sup>2</sup> Elle règle en particulier:
 
@@ -42,7 +42,7 @@ Arrête:
 
 <sup>3</sup> …
 
-###### Art. 2 Commission du barreau (art. 3, 4 et 5 LAv) – Organisation
+###### Art. 2 Commission du barreau (art. 3, 4 et 5 LAv[^2]) – Organisation
 
 <sup>1</sup> La Commission du barreau désigne parmi ses membres deux vice-présidents ou vice-présidentes, l'un francophone et l'autre germanophone.
 
@@ -54,7 +54,7 @@ Arrête:
 
 <sup>5</sup> L'adresse de la Commission du barreau est au Service de la justice.
 
-###### Art. 3 Commission du barreau (art. 3, 4 et 5 LAv) – Fonctionnement
+###### Art. 3 Commission du barreau (art. 3, 4 et 5 LAv[^3]) – Fonctionnement
 
 <sup>1</sup> La Commission du barreau est convoquée par la présidence selon les besoins, mais au moins une fois par semestre, ou si trois membres en font la demande.
 
@@ -68,7 +68,7 @@ Arrête:
 - d) délivre les autorisations de stage et accorde une réduction de la durée de celui-ci;
 - e) décide de l'opportunité de publier un retrait provisoire de l'autorisation ou une interdiction temporaire de pratiquer communiqués par l'autorité de surveillance d'un autre canton.
 
-###### Art. 4 Commission du barreau (art. 3, 4 et 5 LAv) – Organe consultatif
+###### Art. 4 Commission du barreau (art. 3, 4 et 5 LAv[^4]) – Organe consultatif
 
 <sup>1</sup> La Commission du barreau est consultée par la Direction de la sécurité, de la justice et du sport ou par le Conseil d'Etat sur tous les problèmes concernant la profession d'avocat et peut formuler des propositions dans les domaines de sa compétence.
 
@@ -88,7 +88,7 @@ Arrête:
 
 # 2 Registre et tableau
 
-###### Art. 5 Généralités (art. 9 et 10 LAv)
+###### Art. 5 Généralités (art. 9 et 10 LAv[^5])
 
 <sup>1</sup> Le registre et le tableau, tenus sous la forme de dossiers matériels, contiennent les données communiquées ainsi que les attestations et documents produits. Ils font foi des données qu'ils contiennent.
 
@@ -110,7 +110,7 @@ Arrête:
 
 <sup>3</sup> Le Service de la justice vérifie d'office si tous les documents et informations nécessaires à l'inscription sont réunis.
 
-###### Art. 7 Assurance responsabilité civile professionnelle (art. 12 let. f LLCA)
+###### Art. 7 Assurance responsabilité civile professionnelle (art. 12 let. f LLCA[^6])
 
 <sup>1</sup> Les personnes inscrites au registre doivent prouver qu'elles ont conclu une assurance responsabilité civile professionnelle d'un montant minimal de 1 million de francs. Une attestation est fournie à cet égard au Service de la justice.
 
@@ -124,7 +124,7 @@ Arrête:
 
 <sup>3</sup> Les dispositions de l'article 7 s'appliquent par analogie à l'assurance responsabilité civile professionnelle.
 
-###### Art. 9 Obligation d'informer (art. 12 let. j LLCA)
+###### Art. 9 Obligation d'informer (art. 12 let. j LLCA[^7])
 
 <sup>1</sup> Les personnes inscrites au registre ou au tableau sont tenues d'annoncer au Service de la justice, par écrit et sans délai, toute modification des données enregistrées.
 
@@ -136,7 +136,7 @@ Arrête:
 
 <sup>2</sup> Les inscriptions au tableau sont communiquées à l'autorité compétente de l'Etat de provenance de la personne inscrite.
 
-###### Art. 11 Renonciation (art. 14 LAv)
+###### Art. 11 Renonciation (art. 14 LAv[^8])
 
 <sup>1</sup> La personne inscrite au registre ou au tableau peut en tout temps requérir la radiation de son inscription; cette renonciation est publiée conformément à l'article 13 de la loi.
 
@@ -144,7 +144,7 @@ Arrête:
 
 # 3 Stage d'avocat
 
-###### Art. 12 Documents à produire (art. 18 LAv)
+###### Art. 12 Documents à produire (art. 18 LAv[^9])
 
 <sup>1</sup> La personne concernée adresse sa requête d'autorisation par écrit à la Commission du barreau, en produisant les documents suivants:
 
@@ -153,7 +153,7 @@ Arrête:
 - c) un extrait du casier judiciaire ou une attestation analogue;
 - d) une attestation de l'Office des poursuites et de l'Office des faillites.
 
-###### Art. 13 Registre des stagiaires (art. 19 LAv)
+###### Art. 13 Registre des stagiaires (art. 19 LAv[^10])
 
 <sup>1</sup> Le registre des stagiaires contient, en plus des documents mentionnés à l'article 12, les données personnelles suivantes:
 
@@ -166,7 +166,7 @@ Arrête:
 
 <sup>3</sup> Le Service de la justice diffuse sur l'Internet les nom(s) et prénom(s) des avocats et avocates stagiaires, le nom de l'étude dans laquelle le stage est effectué ainsi que l'échéance de l'autorisation de stage.
 
-###### Art. 14 Temps partiel et interruptions de stage (art. 20 et 21 LAv)
+###### Art. 14 Temps partiel et interruptions de stage (art. 20 et 21 LAv[^11])
 
 <sup>1</sup> Exceptionnellement, la Commission du barreau peut autoriser un stage à temps partiel. Si une formation à temps partiel est acceptée, la durée du stage est prolongée en conséquence.
 
@@ -180,13 +180,13 @@ Arrête:
 
 # 4 Procédure disciplinaire
 
-###### Art. 16 Dénonciation (art. 32 et 33 LAv)
+###### Art. 16 Dénonciation (art. 32 et 33 LAv[^12])
 
 <sup>1</sup> Toute personne ayant à se plaindre d'une violation par un avocat ou une avocate de ses devoirs professionnels ou des dispositions de la loi sur la profession d'avocat peut s'adresser à la Commission du barreau.
 
 <sup>2</sup> Si la dénonciation n'apparaît pas d'emblée mal fondée, la Commission du barreau informe l'avocat ou l'avocate des reproches qui lui sont faits et l'invite à se prononcer.
 
-<sup>3</sup> La décision sommaire de classement de l'article 33 LAv doit être rendue dans un délai de trois mois.
+<sup>3</sup> La décision sommaire de classement de l'article 33 LAv[^13] doit être rendue dans un délai de trois mois.
 
 <sup>4</sup> L'auteur-e d'une dénonciation est avisé-e si une suite a été donnée ou non à sa dénonciation.
 
@@ -198,7 +198,7 @@ Arrête:
 
 <sup>1</sup> Lorsque des motifs graves le justifient et lorsqu'il est vraisemblable qu'une interdiction de pratiquer sera prononcée, la Commission du barreau peut retirer provisoirement l'autorisation de pratiquer.
 
-###### Art. 19 Décision (art. 33 et 36 LAv)
+###### Art. 19 Décision (art. 33 et 36 LAv[^14])
 
 <sup>1</sup> Les décisions de la Commission du barreau sont motivées et notifiées aux avocats ou avocates concernés.
 
@@ -328,6 +328,17 @@ La durée d'une interrogation est de quinze minutes en principe.
 
 <sup>1</sup> Le délai pour recourir conformément au code de procédure et de juridiction administrative commence à courir dès la réception de l'extrait du procès-verbal constatant l'échec.
 
+###### Art. 19n Fraude
+
+<sup>1</sup> Commet une fraude la personne qui influe ou tente d'influer de manière illicite sur les résultats des examens, en particulier qui:
+
+- a) pendant l'épreuve écrite ou orale, utilise ou tente d'utiliser des moyens non autorisés;
+- b) pendant l'épreuve écrite ou orale, accepte l'aide d'un tiers, l'aide d'autres candidats, ou tente de tels actes.
+
+<sup>2</sup> La fraude est sanctionnée par une exclusion de la session et un échec aux examens.
+
+<sup>3</sup> L'échec aux examens et l'exclusion de la session pour cause de fraude font l'objet d'une décision de la Commission.
+
 # 5 Emoluments
 
 ###### Art. 20
@@ -411,6 +422,7 @@ La durée d'une interrogation est de quinze minutes en principe.
 | 14.12.2021 | Art. 19h al. 2 | modifié | 01.01.2022 | 2021_182 |
 | 14.12.2021 | Art. 19k al. 5 | abrogé | 01.01.2022 | 2021_182 |
 | 18.02.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_018 |
+| 02.11.2022 | Art. 19n | introduit | 01.01.2023 | 2022_112 |
 
 # Tableau des modifications – Par article
 
@@ -449,4 +461,20 @@ La durée d'une interrogation est de quinze minutes en principe.
 | Art. 19l | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Section 4a.4 | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19m | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19n | introduit | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 20 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
+
+[^1]: RSF 137.1
+[^2]: RSF 137.1
+[^3]: RSF 137.1
+[^4]: RSF 137.1
+[^5]: RSF 137.1
+[^6]: RS 935.61
+[^7]: RS 935.61
+[^8]: RSF 137.1
+[^9]: RSF 137.1
+[^10]: RSF 137.1
+[^11]: RSF 137.1
+[^12]: RSF 137.1
+[^13]: RSF 137.1
+[^14]: RSF 137.1
