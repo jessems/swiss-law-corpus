@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219399/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7326"
 format: "pdf"
 ---
 
 I A/1/1
 Verfassung des Kantons Glarus
-Vom 1. Mai 1988 (Stand 1. Juli 2022)
+Vom 1. Mai 1988 (Stand 1. Januar 2023)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den
 Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
@@ -73,7 +73,7 @@ Art. 5
 
 Persönliche Freiheit
 
-Jedermann hat das Recht auf Leben, körperliche und geistige Unversehrt heit, Bewegungsfreiheit, persönliche Sicherheit, Schutz der Gesundheit sowie Schutz vor Missbrauch der ihn betreffenden Daten.
+Jedermann hat das Recht auf Leben, körperliche und geistige Unversehrtheit, Bewegungsfreiheit, persönliche Sicherheit, Schutz der Gesundheit sowie Schutz vor Missbrauch der ihn betreffenden Daten.
 2
 Das Privatleben und das Hausrecht sind unverletzlich.
 1
@@ -199,7 +199,7 @@ Kanton, Gemeinden und weitere Träger öffentlicher Aufgaben haften für
 den Schaden, den die für sie tätigen Personen durch eine Amtshandlung
 rechtswidrig verursacht haben. Das Gesetz regelt die Einzelheiten, namentlich die Ausdehnung der Haftpflicht, die Anwendbarkeit anderweitiger Haftungsnormen und den Rückgriff auf die Haftungsverursacher. *
 2–3
-…… *
+…*
 1
 
 Art. 19
@@ -218,7 +218,7 @@ Das Kantonsbürgerrecht begründet alle Rechte und Pflichten eines Bürgers des 
 2
 Das Kantonsbürgerrecht ist mit dem Gemeindebürgerrecht untrennbar verbunden. *
 3
-…… *
+…*
 4
 Das Gesetz regelt Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts. *
 1
@@ -362,7 +362,7 @@ Das Gesetz regelt die Aufsicht des Kantons über das Gesundheitswesen.
 3
 Der Kanton ordnet das Medizinalwesen und die Gesundheitspolizei.
 4
-…… *
+…*
 1
 
 Art. 33
@@ -372,10 +372,9 @@ Spitäler und Heime
 Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton
 Glarus (Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform. *
 2
-Die Gemeinden sorgen für die stationäre Altersbetreuung. *
+Der Kanton gewährleistet die ambulante und stationäre Gesundheitsversorgung. *
 3
-Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte
-übertragen. *
+…*
 4
 Das Gesetz regelt die Aufsicht. *
 1
@@ -695,11 +694,11 @@ Art. 58
 
 Memorialsanträge
 
-Die Stimmberechtigten haben das Recht, jederzeit zuhanden der Landsgemeinde selbstständig oder gemeinsam mit anderen Stimmberechtigten Memorialsanträge zu stellen. Dieses Recht steht auch den Gemeinden und ih ren Vorsteherschaften zu. *
+Die Stimmberechtigten haben das Recht, jederzeit zuhanden der Landsgemeinde selbstständig oder gemeinsam mit anderen Stimmberechtigten Memorialsanträge zu stellen. Dieses Recht steht auch den Gemeinden und ihren Vorsteherschaften zu. *
 2
 Ein Memorialsantrag kann jeden Gegenstand betreffen, der in die Zuständigkeit der Landsgemeinde fällt. *
 3
-…… *
+…*
 4
 Verletzt der Antrag die Einheit der Form, die Einheit der Materie oder übergeordnetes Recht oder ist er undurchführbar, so erklärt ihn der Landrat für
 ganz oder teilweise unzulässig. *
@@ -712,13 +711,13 @@ Der Antrag muss genau umschrieben, begründet und von den Antragstellern unterze
 I A/1/1
 6
 
-…… *
+…*
 
 Art. 59
 
 Behandlung der Memorialsanträge
 
-…… *
+…*
 Der Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und
 beschliesst über deren Erheblichkeit. Zulässige Anträge sind erheblich,
 wenn sie wenigstens zehn Stimmen auf sich vereinigen. *
@@ -758,11 +757,11 @@ Das Landsgemeindememorial enthält die an der Landsgemeinde zur Behandlung komme
 Die vom Landrat unerheblich erklärten Memorialsanträge werden ohne
 Stellungnahme gesondert aufgeführt.
 3
-…… *
+…*
 4
 Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt. *
 5
-…… *
+…*
 1
 
 Art. 63
@@ -781,7 +780,7 @@ I A/1/1
 Eine ausserordentliche Landsgemeinde findet statt, wenn die Landsgemeinde es beschliesst, wenn es mindestens 2000 Stimmberechtigte unter
 Angabe der zu behandelnden Gegenstände verlangen oder wenn der Landrat die Stimmberechtigten zur Behandlung dringlicher Geschäfte zusammenruft.
 4
-…… *
+…*
 5
 Der Regierungsrat kann Massnahmen zur Erleichterung der Teilnahme treffen, besonders für Stimmberechtigte aus entfernteren Gemeinden.
 3
@@ -814,7 +813,7 @@ Auf die vom Landrat nicht erheblich erklärten Memorialsanträge tritt die
 Landsgemeinde nur auf besonderen Antrag hin ein; sie kann entweder die
 Ablehnung oder die Behandlung auf das folgende Jahr beschliessen.
 5
-Wer sich zu einer Sachvorlage äussern will, hat zuerst seinen Antrag zu for mulieren und ihn danach kurz zu begründen.
+Wer sich zu einer Sachvorlage äussern will, hat zuerst seinen Antrag zu formulieren und ihn danach kurz zu begründen.
 1
 
 Art. 66
@@ -1150,9 +1149,9 @@ Verfassung;
 
 1)
 
-18
-
 GS III G/1
+
+18
 
 I A/1/1
 c.
@@ -1234,7 +1233,7 @@ eine Standesinitiative einreicht;
 b.
 zusammen mit andern Kantonen ein Standesreferendum ergreift;
 c. *
-……
+…
 1
 
 Art. 93
@@ -1435,7 +1434,7 @@ Es bestimmt insbesondere die Wahlvoraussetzungen und Unvereinbarkeiten für die 
 5.3 Rechtspflege *
 Art. 106–107 *
 
-……
+…
 
 5.3.1. Gerichte *
 Art. 107a * Richterliche Unabhängigkeit
@@ -1460,10 +1459,10 @@ kantonale Instanz. *
 Es besteht aus zwei Präsidien und einer durch Gesetz bestimmten Anzahl
 von Mitgliedern. *
 3
-…… *
+…*
 1
 
-Art. 109 * ……
+Art. 109 * …
 Art. 110 * Obergericht
 Das Obergericht urteilt in Zivil-, Straf- und Jugendstrafsachen als letzte
 oder einzige kantonale Instanz.
@@ -1471,7 +1470,7 @@ oder einzige kantonale Instanz.
 Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl
 von Mitgliedern. *
 3
-…… *
+…*
 3a
 Das Obergericht übt die Aufsicht über die Geschäftsführung des Kantonsgerichts aus. *
 1
@@ -1482,7 +1481,7 @@ Das Verwaltungsgericht urteilt in verwaltungs- und anderen öffentlichrechtliche
 Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl
 von Mitgliedern. *
 2
-…… *
+…*
 2a
 Das Verwaltungsgericht übt die Aufsicht über die Geschäftsführung der
 verwaltungsunabhängigen Kommissionen aus. *
@@ -1492,15 +1491,15 @@ Art. 112 * Organisation *
 Das Gesetz regelt die Organisation und die Zuständigkeiten der Gerichte
 sowie das Verfahren vor Gericht.
 2–4
-…… *
+…*
 1
 
 5.3.2. Strafverfolgungsbehörden *
-Art. 113 * ……
+Art. 113 * …
 Art. 114 * Organisation *
 Das Gesetz regelt die Organisation und die Zuständigkeiten der Strafverfolgungsbehörden sowie die Aufsicht über diese. *
 2
-…… *
+…*
 1
 
 24
@@ -1552,7 +1551,7 @@ Die Gemeinden und die Zweckverbände arbeiten bei der Erfüllung aller
 Aufgaben, die im gemeinsamen Interesse liegen, mit andern Gemeinden
 oder Zweckverbänden zusammen.
 3
-…… *
+…*
 1
 2
 
@@ -1625,7 +1624,7 @@ I A/1/1
 Art. 123–126a *
 Art. 127
 
-……
+…
 
 Kirchgemeinde
 
@@ -1949,7 +1948,7 @@ Durch Gesetz oder durch Vereinbarung zwischen den Gemeinden ist innerhalb von vi
 welche Gemeinden oder Zweckverbände die Aufgaben der Wahlgemeinden
 übernehmen und welche Behörden und Amtsstellen dafür vorgesehen sind.
 3
-…… *
+…*
 1
 
 Art. 146
@@ -1986,7 +1985,7 @@ Näfels und Mollis;
 2.
 Netstal, Riedern, Glarus und Ennenda;
 3.
-Mitlödi, Sool, Schwändi, Schwanden, Haslen 1), Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Engi, Matt und Elm.
+Mitlödi, Sool, Schwändi, Schwanden, Haslen2), Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Engi, Matt und Elm.
 2
 Vorbehalten bleiben weitere freiwillige Zusammenschlüsse.
 3
@@ -2005,11 +2004,11 @@ Soweit die Schulgemeinden bis 31. Dezember 2010 noch nicht mit den entsprechende
 1
 
 Art. 150 * Zusammenlegung der Tagwen und der Ortsgemeinden
-Soweit die Tagwen bis 31. Dezember 2010 noch nicht mit den entsprechenden Ortsgemeinden vereinigt sind, erfolgt dieser Zusammenschluss
-ohne weitere Beschlussfassung auf den 1. Januar 2011 zur Einheitsgemeinde im Rahmen von Artikel 148 Absatz 1.
+Soweit die Tagwen bis 31. Dezember 2010 noch nicht mit den entsprechenden Ortsgemeinden vereinigt sind, erfolgt dieser Zusammenschluss ohne weitere Beschlussfassung auf den 1. Januar 2011 zur Einheitsgemeinde
+im Rahmen von Artikel 148 Absatz 1.
 1
 
-1)
+2)
 
 Der Zusammenschluss der Ortsgemeinden Nidfurn, Leuggelbach und Haslen tritt
 am 1. Juli 2006 in Kraft. Es rechtfertigt sich, dass der Landrat dies im Zuge der
@@ -2030,7 +2029,7 @@ Ortsgemeinde rechtskräftig beschlossen war. Das Gesetz regelt die Einzelheiten.
 
 Art. 152 * Vormundschaftswesen
 Mit Inkrafttreten von Artikel 29 Absatz 1 in der Fassung vom 7. Mai 2006
-werden die Vormundschaftsbehörden1) der Gemeinden aufgehoben. Das Gesetz kann vorsehen, dass diese Vormundschaftsbehörden vor dem Inkrafttreten anhängig gemachte Fälle noch zu Ende führen. Es regelt Einzelheiten.
+werden die Vormundschaftsbehörden3) der Gemeinden aufgehoben. Das Gesetz kann vorsehen, dass diese Vormundschaftsbehörden vor dem Inkrafttreten anhängig gemachte Fälle noch zu Ende führen. Es regelt Einzelheiten.
 1
 
 Art. 153 * Zuständigkeiten des Regierungsrates
@@ -2049,11 +2048,11 @@ Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in
 Kraft.
 1
 
-1)
-
-34
+3)
 
 ab 2013 Kindes- und Erwachsenenschutzbehörde (KESB)
+
+34
 
 I A/1/1
 Art. 154 * Zuständigkeiten der neuen Vorsteherschaften
@@ -2064,10 +2063,10 @@ und Zuständigkeiten der am 30. Juni 2010 ausscheidenden Gemeinde-, Tagwen- und 
 1
 
 Art. 155 * Ausgleich der Vermögensverhältnisse, Finanzierungsbeschluss
-Die Landsgemeinde erlässt in einem besonderen Beschluss die Bestimmungen über die Art und die Finanzierung des Ausgleichs der unterschiedli chen Vermögensverhältnisse bei den sich zusammenschliessenden Gemeinden gemäss Artikel 148 Absatz 1. Sie bestimmt namentlich die Höhe des
+Die Landsgemeinde erlässt in einem besonderen Beschluss die Bestimmungen über die Art und die Finanzierung des Ausgleichs der unterschiedlichen Vermögensverhältnisse bei den sich zusammenschliessenden Gemeinden gemäss Artikel 148 Absatz 1. Sie bestimmt namentlich die Höhe des
 Kantonsbeitrages und legt den Höchstbetrag fest, der einer zusammengeschlossenen Gemeinde nach Artikel 148 Absatz 1 unter dem Titel des Ausgleichs unterschiedlicher Vermögensverhältnisse zukommen kann.
 2
-Dabei kann sie ihre Zuständigkeiten dem Landrat übertragen, insbesondere soweit es um die Anpassung der von ihr im Jahre 2006 festgelegten Bei träge an die Verhältnisse am 31. Dezember 2010 geht.
+Dabei kann sie ihre Zuständigkeiten dem Landrat übertragen, insbesondere soweit es um die Anpassung der von ihr im Jahre 2006 festgelegten Beiträge an die Verhältnisse am 31. Dezember 2010 geht.
 3
 Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in
 Kraft.
@@ -4183,6 +4182,26 @@ eingefügt
 
 SBE 2022 09
 
+05.09.2021
+
+01.01.2023
+
+Art. 33 Abs. 2
+
+geändert
+
+SBE 2022 52
+
+05.09.2021
+
+01.01.2023
+
+Art. 33 Abs. 3
+
+aufgehoben
+
+SBE 2022 52
+
 01.05.2022
 
 01.07.2022
@@ -4438,6 +4457,16 @@ geändert
 
 SBE X/5 329
 
+Art. 33 Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 52
+
 Art. 33 Abs. 3
 
 07.05.2006
@@ -4457,6 +4486,16 @@ Art. 33 Abs. 3
 geändert
 
 SBE X/5 329
+
+Art. 33 Abs. 3
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 52
 
 Art. 33 Abs. 4
 
@@ -4588,6 +4627,19 @@ eingefügt
 
 SBE XI/5 333
 
+42
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 56 Abs. 1
 
 06.05.2007
@@ -4607,19 +4659,6 @@ Art. 56 Abs. 2
 geändert
 
 SBE XII/4 282
-
-42
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 57 Abs. 1, a.
 
@@ -5011,6 +5050,19 @@ geändert
 
 SBE XI/6 385
 
+43
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 78 Abs. 5
 
 02.05.2010
@@ -5030,19 +5082,6 @@ Art. 82 Abs. 1
 geändert
 
 SBE X/5 522
-
-43
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 83
 
@@ -5434,6 +5473,19 @@ aufgehoben
 
 SBE 2022 09
 
+44
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 108 Abs. 1, b.
 
 05.09.2021
@@ -5453,19 +5505,6 @@ Art. 108 Abs. 1, c.
 aufgehoben
 
 SBE 2022 09
-
-44
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 108 Abs. 2
 
@@ -5857,6 +5896,19 @@ geändert
 
 SBE V/3 133
 
+45
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 121 Abs. 1
 
 02.05.2004
@@ -5876,19 +5928,6 @@ Titel 6.2.
 geändert
 
 SBE X/2 111
-
-45
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 122
 
@@ -6280,6 +6319,19 @@ eingefügt
 
 SBE X/2 111
 
+46
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 149
 
 07.05.2006
@@ -6299,19 +6351,6 @@ Art. 150
 eingefügt
 
 SBE X/2 111
-
-46
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 151
 
