@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinaziun dals 29 da november 2013 tar la Lescha federala davart la promoziun da la perscrutaziun e da l'innovaziun (Ordinaziun da perscrutaziun e d'innovaziun, O-LPPI)"
 short: "O-LPPI"
 lang: "rm"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20220201/rm/xml/fedlex-data-admin-ch-eli-cc-2013-814-20220201-rm-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,43 +18,43 @@ Ordinaziun <br>tar la Lescha federala davart la promoziun da la perscrutaziun e 
 
 (Ordinaziun da perscrutaziun e d’innovaziun, O-LPPI)
 
-dals 29 da november 2013 (versiun dal 1. da favrer 2022)
+dals 29 da november 2013 (versiun dal 1. da schaner 2023)
 
 Il Cussegl federal svizzer,
 
-sa basond sin ils artitgels 10 alinea 4 segunda frasa, 15 alinea 6, 16 alinea 6 <br>segunda frasa, 19 alinea 2 litera d, 23 alinea 2, 29 alinea 2, 47 alinea 1 e 56 <br>da la Lescha federala dals 14 da december 2012[^1] davart la promoziun <br>da la perscrutaziun e da l’innovaziun (LPPI) <br>sco er sin l’artitgel 1 alinea 5 da la Lescha Innosuisse dals 17 da zercladur 2016[^2] (LASPI),[^3]
+sa basond sin ils artitgels 10 alinea 4 segunda frasa ed alinea 6 terza frasa,<br>15 alinea 6, 16 alinea 6 segunda frasa, 23 alinea 2, 29 alinea 2, 47 alinea 1 e 56<br>da la Lescha federala dals 14 da december 2012[^1] davart la promoziun da la perscrutaziun e da l’innovaziun (LPPI)<br>sco er sin l’artitgel 1 alinea 5 da la Lescha Innosuisse dals 17 da zercladur 2016[^2] (LASPI),[^3]
 
 decretescha:
 
-# 1. chapitel Programs da promoziun tematics da las instituziuns per promover la perscrutaziun e da l’Agentura svizra per la promoziun da l’innovaziun[^4]
+# 1. chapitel Programs spezials e programs da promoziun tematics da las instituziuns da promoziun da la perscrutaziun e da l’Agentura svizra per la promoziun da l’innovaziun[^4]
 
 ## 1. secziun Disposiziuns generalas
 
 (art. 7 al. 3 LPPI)
 
-###### Art. 1 Princips
+###### Art. 1[^5] Princips
 
-<sup>1</sup> Ils programs da promoziun tematics ston servir ad in interess naziunal.
+<sup>1</sup> Ils programs spezials ed ils programs da promoziun tematics ston servir ad in interess naziunal.
 
 <sup>2</sup>
 
-Ils programs da promoziun tematics pon vegnir realisads:
+Ils programs spezials ed ils programs da promoziun tematics pon vegnir realisads:
 
 - a.
   cun agid dals instruments da promoziun dals suandants organs da promoziun (organs da promoziun):
-  - 1. da las instituziuns per promover la perscrutaziun tenor l’artitgel 4 litera a LPPI,
-  - 2. da l’Agentura svizra per la promoziun da l’innovaziun (Innosuisse[^5]);
+  - 1. da las instituziuns da promoziun da la perscrutaziun tenor l’artitgel 4 litera a LPPI,
+  - 2. da l’Agentura svizra per la promoziun da l’innovaziun (Innosuisse);
 - b. cun agid da mesiras spezialas che ston vegnir prendidas en il rom da las cumpetenzas da promoziun dals organs da promoziun.
 
-<sup>3</sup> Ils programs da promoziun tematics èn limitads.
+<sup>3</sup> Ils programs spezials ed ils programs da promoziun tematics èn da durada limitada.
 
 <sup>4</sup> En cas da basegn vegnan fixadas mesiras ch’èn adattadas per evaluar ils programs en il cas singul, en spezial per controllar ils effects.
 
-###### Art. 2 Procedura
+###### Art. 2[^6] Procedura
 
-<sup>1</sup> L’incarica da realisar in program da promoziun tematic vegn dada sin fundament dal conclus finanzial respectiv ch’è vegnì prendì da l’Assamblea federala en il rom da las missivas periodicas per promover la furmaziun, la perscrutaziun e l’innovaziun (missivas FPI) tenor l’artitgel 35 alinea 1 litera a LPPI.
+<sup>1</sup> L’incarica da realisar in program spezial u in program da promoziun tematic vegn dada sin fundament dal conclus finanzial respectiv ch’è vegnì prendì da l’Assamblea federala en il rom da las missivas periodicas per promover la furmaziun, la perscrutaziun e l’innovaziun (missivas FPI) tenor l’artitgel 35 alinea 1 litera a LPPI.
 
-<sup>2</sup> En cas urgents po vegnir dumandà per ina incarica er in conclus finanzial cun ina missiva specifica per promover la perscrutaziun e l’innovaziun tenor l’artitgel 35 alinea 1 litera b LPPI.
+<sup>2</sup> En cas urgents, particularmain per programs spezials, po vegnir dumandà per ina incarica er in conclus finanzial cun ina missiva specifica per promover la perscrutaziun e l’innovaziun tenor l’artitgel 35 alinea 1 litera b LPPI.
 
 ## 2. secziun Programs naziunals da perscrutaziun dal Fond naziunal svizzer
 
@@ -87,43 +87,33 @@ Tar la selecziun dals programs vegni er resguardà, sche:
 
 <sup>2</sup> Il SEFRI examinescha periodicamain las propostas inoltradas. El consultescha ils servetschs federals ch’èn represchentads en il Comité da coordinaziun interdepartamental per la perscrutaziun da l’administraziun e fa sin fundament da quai ina glista da prioritads.
 
-<sup>3</sup> El elavura per ils temas d’auta prioritad curtas propostas da program che preciseschan las dumondas respectivas e che preschentan l’incarica da perscrutaziun decisiva ed ulteriuras prescripziuns da program.
+<sup>3</sup> El elavura per ils temas d’auta prioritad propostas da program che preciseschan las dumondas respectivas e che preschentan l’incarica da perscrutaziun decisiva ed ulteriuras prescripziuns da program.[^7]
 
-###### Art. 5 Examinaziun da la realisabladad, elavuraziun dals concepts da program<sup>[^6]</sup>
+###### Art. 5[^8] Examinaziun da la realisabladad, elavuraziun dals concepts da program
 
-<sup>1</sup> Il SEFRI incumbensescha il FNS da controllar, sche las propostas da program èn realisablas, e da las concretisar.
+<sup>1</sup> Il SEFRI incumbensescha il FNS da controllar, sche las propostas da program èn realisablas, e d’elavurar ils concepts da program.
 
-<sup>2</sup>
+<sup>2</sup> Per temas da perscrutaziun economics garantescha il FNS la cooperaziun da la Innosuisse per elavurar ils concepts da program.
 
-Sa basond sin ils resultats da l’examinaziun da la realisabladad formulescha il FNS, per las propostas consideradas sco realisablas, l’incarica da perscrutaziun en il concept da program en furma da dumondas e da problematicas che sa laschan elavurar scientificamain. En quest connex resguarda el ils suandants puncts centrals dal program pussaivel:
+<sup>3</sup> En cas spezials, particularmain per temas socials actuals d’impurtanza naziunala, po il SEFRI – per incumbensa dal Cussegl federal u dal Departament federal d’economia, furmaziun e retschertga (DEFR) ed en divergenza da la procedura tenor l’artitgel 4 alineas 2 e 3 – incaricar directamain il FNS da controllar la realisabladad e d’elavurar in concept da program. Per quest intent communitgescha el al FNS las dumondas ed ulteriuras prescripziuns per il program che sto vegnir controllà.
 
-- a. las finamiras ed ils accents dal program;
-- b. la durada da la perscrutaziun che stat en connex cun il program;
-- c. la repartiziun summarica dals meds finanzials sin ils accents;
-- d. l’ambient da retschertga naziunal ed internaziunal;
-- e. ils adressats ed il niz pratic.<sup>[^7]</sup>
+###### Art. 6[^9] Examinaziun e tscherna dals programs
 
-<sup>3</sup> Per temas da perscrutaziun economics garantescha il FNS la cooperaziun da l’Innosuisse per elavurar ils concepts da program.[^8]
+<sup>1</sup> Il SEFRI consultescha ils servetschs federals ch’èn represchentads en il Comité da coordinaziun interdepartamental per la perscrutaziun da l’administraziun areguard la relevanza e l’urgenza dals programs per las incumbensas federalas. Ultra da quai po el dumandar ina posiziun dal Cussegl svizzer da la scienza (CSS).
 
-<sup>4</sup> En cas spezials, particularmain per temas socials actuals d’impurtanza naziunala po il SEFRI, per incarica dal Cussegl federal u dal Departament federal d’economia, furmaziun e retschertga (DEFR) sco er divergentamain da la procedura tenor l’artitgel 4 alineas 2 e 3, incumbensar directamain il FNS da controllar la realisabladad d’in program. Per quest intent communitgescha el al FNS las dumondas ed ulteriuras prescripziuns per il program che sto vegnir controllà.
+<sup>2</sup> El suttametta periodicamain al DEFR propostas per novs programs.
 
-###### Art. 6 Examinaziun e tscherna dals programs
+<sup>3</sup> Il DEFR propona al Cussegl federal da realisar PNP. Per quest intent resguarda el il volumen da finanzas cumprovà en la missiva FPI e fixà en la cunvegna da prestaziuns cun il FNS per mintga perioda da contribuziun.
 
-<sup>1</sup> Il SEFRI procura ch’ils servetschs federals ch’èn represchentads en il Comité da coordinaziun interdepartamental per la perscrutaziun da l’administraziun controllian ils concepts da program areguard la relevanza e l’urgenza dals programs per las incumbensas federalas. Ultra da quai po el dumandar ina posiziun dal Cussegl svizzer da la scienza (CSS)[^9].[^10]
-
-<sup>2</sup> El suttametta periodicamain al DEFR ina tscherna da propostas per novs programs.
-
-<sup>3</sup> Il DEFR propona periodicamain al Cussegl federal da realisar 1 fin 3 PNP. Per quest intent resguarda el il volumen da finanzas cumprovà en la missiva FPI e fixà en la cunvegna da prestaziuns cun il FNS per mintga perioda da contribuziun.
-
-###### Art. 7<sup>[^11]</sup> Documents da publicaziun e realisaziun dals programs
+###### Art. 7<sup>[^10]</sup> Documents da publicaziun e realisaziun dals programs
 
 <sup>1</sup> Per mintga program elavura il FNS in document da publicaziun tenor la decisiun dal Cussegl federal.
 
 <sup>2</sup> Per mintga program designescha el ina gruppa directiva u installescha in’autra structura directiva adattada.
 
-<sup>3</sup> Per mintga program designescha il SEFRI represchentants da l’administraziun federala (observaturs) ch’èn cumpetents per la transmissiun d’infurmaziuns e per il transfer da savida tranter il program ed ils uffizis respectivs.
+<sup>3</sup> Per mintga program designescha il SEFRI ina represchentanza da l’administraziun federala. Las incumbensas da la represchentanza vegnan regladas en in carnet d’obligaziuns.[^11]
 
-<sup>4</sup> Il DEFR approvescha ils documents da publicaziun. El po delegar questa cumpetenza al SEFRI. Ils posts interessads da l’administraziun federala vegnan consultads avant in’approvaziun.
+<sup>4</sup> Il DEFR approvescha ils documents da publicaziun. El po delegar questa cumpetenza al SEFRI. Ils posts interessads da l’administraziun federala vegnan consultads avant l’approvaziun.[^12]
 
 <sup>5</sup> Il FNS fa la publicaziun, evaluescha las propostas da project inoltradas e decida davart ils projects che duain vegnir realisads en il rom dals programs.
 
@@ -156,7 +146,7 @@ In accent naziunal da perscrutaziun (accent da perscrutaziun) vegn definì sco s
 - a. el è in project da perscrutaziun d’impurtanza naziunala attribuì ad in champ da perscrutaziun determinà cleramain e limità tematicamain;
 - b. el è affilià ad ina u a pliras instituziuns ospitantas e posseda ina rait da partenaris e d’instituziuns partenarias che sa chattan entaifer u ordaifer il sectur da las scolas autas.
 
-<sup>2</sup> Sco instituziuns ospitantas vegnan en dumonda mo instituts da perscrutaziun en scolas autas.
+<sup>2</sup> Sco instituziuns ospitantas vegnan en dumonda mo instituts da la perscrutaziun en scolas autas.
 
 <sup>3</sup> Instituziuns ospitantas per propi pon esser mo instituziuns che pon ademplir en atgna cumpetenza tut las finamiras da l’accent da perscrutaziun respectiv tenor l’alinea 4.
 
@@ -190,7 +180,7 @@ En il rom dal contract da l’accent da perscrutaziun (art. 15) prenda ella deci
 
 ###### Art. 13 Procedura da selecziun e da decisiun
 
-<sup>1</sup> Per incumbensa dal DEFR fa il FNS la publicaziun dals accents da perscrutaziun.
+<sup>1</sup> Per incumbensa dal DEFR fa il FNS la publicaziun per novas serias d’accents da perscrutaziun.[^13]
 
 <sup>2</sup> La procedura da selecziun e da decisiun sa splega sur 2 stgalims: ils perscrutaders inoltreschan l’emprim skizzas ed alura la dumonda.
 
@@ -204,11 +194,11 @@ Il SEFRI è cumpetent per valitar las dumondas sut il punct da vista da la polit
 
 - a. fa el ils scleriments necessaris e maina las tractativas cun las scolas autas e cun las instituziuns da perscrutaziun involvidas;
 - b. dumonda el la posiziun dals servetschs federals ch’èn represchentads en il Comité da coordinaziun interdepartamental per la perscrutaziun da l’administraziun areguard l’impurtanza dal project per las incumbensas da la Confederaziun;
-- c. dumonda el la posiziun da l’Innosuisse areguard l’impurtanza dal project per la promoziun da l’innovaziun;
+- c. dumonda el la posiziun da la Innosuisse[^14] areguard l’impurtanza dal project per la promoziun da l’innovaziun;
 - d. sa perenclegia el cun il FNS areguard las cundiziuns finanzialas e structuralas;
 - e. dumonda el la posiziun dal CSS areguard la valitaziun generala dal project.
 
-<sup>6</sup> El fa ina proposta motivada al DEFR concernent la constituziun d’accents da perscrutaziun.
+<sup>6</sup> El fa ina proposta motivada al DEFR concernent la constituziun da novs accents da perscrutaziun.[^15]
 
 <sup>7</sup> Il DEFR decida davart ils accents da perscrutaziun che ston vegnir constituids. Per quest intent fixescha el per mintga accent da perscrutaziun las cundiziuns ed il rom finanzial per l’emprima perioda da contribuziun.
 
@@ -220,23 +210,23 @@ Il SEFRI è cumpetent per valitar las dumondas sut il punct da vista da la polit
 
 ###### Art. 15 Contract d’accent da perscrutaziun
 
-<sup>1</sup> Il FNS, las instituziuns ospitantas e la direcziun da l’accent da perscrutaziun concludan in contract d’accent da perscrutaziun per mintga perioda da finanziaziun.
+<sup>1</sup> Il FNS, las instituziuns ospitantas e la direcziun da l’accent da perscrutaziun concludan in contract per mintga perioda da finanziaziun.[^16]
 
 <sup>2</sup> Il FNS suttametta, avant la suttascripziun, il contract al SEFRI per l’approvaziun. Il SEFRI controlla che las regulaziuns previsas vegnian observadas areguard il rom finanzial fixà, areguard las cundiziuns ed ils dretgs sco er las obligaziuns respectivas da las parts participadas.
 
 ###### Art. 16 Realisaziun dals accents da perscrutaziun
 
-<sup>1</sup> Il FNS finanziescha, accumpogna e surveglia ils accents da perscrutaziun.
+<sup>1</sup> Il FNS finanziescha ed accumpogna ils accents da perscrutaziun e controllescha che las cundiziuns dal contract vegnian observadas.[^17]
 
 <sup>2</sup> Suenter ch’ina perioda da finanziaziun è scadida, decida el davart la prolungaziun dal sustegn sa basond sin ina dumonda da cuntinuar cun la finanziaziun inoltrada da la direcziun da l’accent da perscrutaziun. Ad ina tala dumonda sto esser agiuntada ina brev da las instituziuns ospitantas, en la quala quellas garanteschan lur dotaziun finanziala da l’accent da perscrutaziun e lur plans da svilup structural. Il FNS resguarda en sia decisiun er ils resultats da sia evaluaziun intermediara.
 
-<sup>3</sup> Sch’il FNS beneventa ina dumonda da prolungaziun, vegn concludì in nov contract tenor l’artitgel 15 per la nova perioda da contribuziun.
+<sup>3</sup> Sch’il FNS approvescha ina dumonda da prolungaziun, vegn concludì in nov contract tenor l’artitgel 15 per la nova perioda da finanziaziun.[^18]
 
 ###### Art. 17 Monitoring, rapport ed evaluaziun
 
-<sup>1</sup> Il FNS procura per in monitoring cuntinuà dals accents da perscrutaziun currents. El nominescha in Comité d’accumpagnament internaziunal per il monitoring da mintga accent da perscrutaziun.
+<sup>1</sup> Il FNS procura per in monitoring dals accents da perscrutaziun currents. El nominescha in comité d’accumpagnament internaziunal per il monitoring da mintga accent da perscrutaziun.[^19]
 
-<sup>2</sup> El fa in rapport final per mintga accent da perscrutaziun terminà. Quest rapport cuntegna il rendaquint finanzial sco er in rapport davart ils resultats scientifics e structurals. En quest rapport fa el ina valitaziun finala da las finamiras principalas che l’accent da perscrutaziun ha persequità. Per quest intent sa basa el sin ils rapports finals correspundents da la direcziun da l’accent da perscrutaziun sco er sin l’evaluaziun dal Comité d’accumpagnament internaziunal.
+<sup>2</sup> El fa in rapport final per mintga accent da perscrutaziun terminà. Quest rapport cuntegna il rendaquint finanzial sco er in rapport davart ils resultats scientifics e structurals. En quest rapport fa el ina valitaziun finala da las finamiras principalas che l’accent da perscrutaziun ha persequità. Per quest intent sa basa el sin ils rapports finals correspundents da la direcziun da l’accent da perscrutaziun sco er sin l’evaluaziun dal comité d’accumpagnament internaziunal.
 
 <sup>3</sup> Il SEFRI decida, suenter avair consultà il FNS, sch’in accent da perscrutaziun terminà u ina seria d’accents da perscrutaziun terminads u l’instrument da l’accent da perscrutaziun sco tal vegnan suttamess, per incumbensa dal SEFRI, ad ina controlla cumplessiva dals effects, e quai sut la dumonda directiva, sche las finamiras èn vegnidas cuntanschidas. Suenter avair consultà il FNS decida el davart las modalitads d’ina eventuala controlla e surdat las incumbensas respectivas.
 
@@ -253,6 +243,21 @@ Il SEFRI è cumpetent per valitar las dumondas sut il punct da vista da la polit
 ###### Art. 19 Procedura
 
 Il DEFR regla en in’ordinaziun ils detagls da la procedura per publitgar, selecziunar ed evaluar in accent da perscrutaziun.
+
+## 4. secziun[^20] Reservas dal FNS (art. 10 al. 6 LPPI)
+
+###### Art. 19a Surpassament da la tariffa maximala da las reservas
+
+<sup>1</sup>
+
+Entaifer in onn chalendar (onn da gestiun n) dastga il FNS excepziunalmain surpassar la tariffa maximala da 15 pertschient da la contribuziun federala ch’il Parlament ha approvà per il FNS, sche:
+
+- a. il total da las reservas na surpassa betg 20 pertschient da la summa da las obligaziuns betg bilantschadas dal FNS per ils dus onns suandants (onns n+1 ed n+2); e
+- b. la tariffa maximala da 15 pertschient da la contribuziun federala annuala previsibla per il FNS vegn observada per l’onn suandant (n+3).
+
+<sup>2</sup> Il FNS suttametta al SEFRI ina planisaziun correspundenta da las reservas che vegn actualisada mintga onn.
+
+<sup>3</sup> Il SEFRI prenda enconuschientscha da tala ed approvescha in’eventuala excepziun tenor l’alinea 1 suenter avair consultà l’Administraziun federala da finanzas.
 
 # 2. chapitel Promoziun da la perscrutaziun tras l’administraziun federala
 
@@ -284,7 +289,7 @@ La dumonda sto cuntegnair:
 
 <sup>3</sup> Mo a las scolas autas èsi permess da furnir ina participaziun finanziala exclusivamain tras prestaziuns materialas.
 
-<sup>4</sup> Sch’i vegnan furnidas prestaziuns materialas, ston quellas pudair vegnir cumprovadas ultra da quai cleramain sco entradas da l’infrastructura da perscrutaziun u da l’instituziun da perscrutaziun.
+<sup>4</sup> Eventualas prestaziuns materialas ston vegnir cumprovadas e cudeschadas cleramain sco entradas da l’infrastructura da perscrutaziun u da l’instituziun da perscrutaziun.[^21]
 
 ###### Art. 22 Calculaziun da las contribuziuns a favur dals centers da cumpetenzas tecnologicas
 
@@ -294,9 +299,9 @@ La dumonda sto cuntegnair:
 
 <sup>3</sup> Mo a las scolas autas èsi permess da furnir ina participaziun finanziala exclusivamain tras prestaziuns materialas.
 
-<sup>4</sup> Sch’i vegnan furnidas prestaziuns materialas, ston quellas pudair vegnir cumprovadas ultra da quai cleramain sco entradas dal center da cumpetenzas tecnologicas.
+<sup>4</sup> Eventualas prestaziuns materialas ston vegnir cumprovadas e cudeschadas cleramain sco entradas dal center da cumpetenzas tecnologicas.[^22]
 
-<sup>5</sup> Novs champs d’activitad en il senn da l’artitgel 15 alinea 6 LPPI ston sa distinguer dals accents da perscrutaziun existents d’auters instituts da perscrutaziun en scolas autas e ston esser d’impurtanza naziunala.
+<sup>5</sup> Novs champs d’activitad en il senn da l’artitgel 15 alinea 6 LPPI ston sa distinguer dals accents da perscrutaziun existents d’auters instituts da la perscrutaziun en scolas autas e ston esser d’impurtanza naziunala.
 
 <sup>6</sup> Cun sviluppar novs champs d’activitad pon vegnir resguardads ils eventuals meds finanzials da perscrutaziun ch’èn vegnids obtegnids sin via cumpetitiva, il mument ch’i vegn calculada la finanziaziun da basa, durant maximalmain duas periodas FRI. L’imputaziun dals meds finanzials da perscrutaziun correspundents premetta che quels possian vegnir attribuids al nov champ d’activitad.
 
@@ -327,17 +332,17 @@ Per conceder contribuziuns a centers da cumpetenzas tecnologicas che fundeschan 
 
 # 3. chapitel Promoziun da l’innovaziun
 
-(art. 18–25 LPPI; art. 23 LASPI)[^12]
+(art. 18–25 LPPI; art. 23 LASPI)[^23]
 
 ###### Art. 26 La basa per la promoziun da l’innovaziun (art. 18 al. 3 LPPI)
 
 <sup>1</sup> Il SEFRI elavura la basa per la promoziun da l’innovaziun, particularmain la strategia da la politica d’innovaziun, e suttametta quella al Cussegl federal mintga 4 onns en il rom da la missiva FPI.
 
-<sup>2</sup> El sa coordinescha cun l’Innosuisse sco er cun auters servetschs federals e garantescha che l’economia ed ils organs da las scolas autas vegnian integrads adequatamain.[^13]
+<sup>2</sup> El sa coordinescha cun la Innosuisse sco er cun auters servetschs federals e garantescha che l’economia ed ils organs da las scolas autas vegnian integrads adequatamain.[^24]
 
-###### Art. 26a[^14] Sedia da l’Innosuisse (art. 1 al. 5 LASPI)
+###### Art. 26a[^25] Sedia da la Innosuisse (art. 1 al. 5 LASPI)
 
-La sedia da l’Innosuisse è a Berna.
+La sedia da la Innosuisse è a Berna.
 
 ###### Art. 27 Evaluaziun da la promoziun da l’innovaziun (art. 18 al. 4 LPPI)
 
@@ -345,41 +350,15 @@ La sedia da l’Innosuisse è a Berna.
 
 <sup>2</sup> El rapporta al Cussegl federal mintga 4 onns il resultat en il rom da la missiva FPI.
 
-###### Art. 28[^15]
+###### Art. 28[^26]
 
-###### Art. 29 Contribuziuns da l’Innosuisse a favur da projects d’innovaziun (art. 19 LPPI)[^16]
+###### Art. 29 e 30[^27]
 
-L’Innosuisse sustegna projects d’innovaziun cun contribuziuns mo, sch’ils partenaris da realisaziun participads cumprovan ch’ina realisaziun efficazia dals resultats da perscrutaziun d’in project possia vegnir spetgada sin il martgà u per la societad. En quest connex ston vegnir resguardads:
-
-- a. las consequenzas probablas dal project per la cumpetitivitad dals partenaris da realisaziun ubain per l’economia publica;
-- b. la probabla creaziun da valur en Svizra ch’è colliada cun la realisaziun;
-- c. il niz economic u social che resulta probablamain per ils partenaris da realisaziun.
-
-###### Art. 30 Participaziun dals partenaris da realisaziun (art. 19 al. 2 lit. d LPPI)
-
-<sup>1</sup>
-
-L’Innosuisse po fixar la participaziun dal partenari da realisaziun vi dals custs dal project excepziunalmain a main che 50 pertschient, sche:[^17]
-
-- a. la realisaziun dal project è surproporziunalmain ristgada e cumprova a medem temp in potenzial per il success economic surproporziunal u per in niz social fitg aut;
-- b. dals resultats ch’èn da spetgar na po profitar betg mo il partenari da realisaziun, mabain er in vast circul d’utilisaders che n’èn betg participads al project; u
-- c. la participaziun dal partenari da realisaziun, ensemen cun ina finanziaziun da terzas persunas che na pervegn betg da meds finanzials federals, correspunda almain a la mesadad da la participaziun als custs dal project.
-
-<sup>2</sup>
-
-Ultra da quai po ella fixar la participaziun dals partenaris da realisaziun vi dals custs dal project a main che 50 pertschient, sch’i sa tracta d’in project d’innovaziun, al qual sa participeschan unicamain interpresas cun ina quota d’emploiads da maximalmain 500 equivalents a temp cumplain. En quest connex importa la participaziun dals partenaris da realisaziun dentant:
-
-- a. almain 30 pertschient;
-- b.
-  almain 20 pertschient en cas da projects che:
-  - 1. contribueschan a la superaziun da la midada structurala, en spezial tras l’elavuraziun da novs models da fatschenta u tras la realisaziun da projects d’investiziun radicals u disruptivs, e
-  - 2. pretendan da recurrer a prestaziuns da terzs furniturs spezialisads.[^18]
-
-###### Art. 31[^19] Contribuziun federala per cuvrir ils custs da manaschi da l’instituziun responsabla per la constituziun dal Parc d’innovaziun
+###### Art. 31[^28] Contribuziun federala per cuvrir ils custs da manaschi da l’instituziun responsabla per la constituziun dal Parc d’innovaziun
 
 <sup>1</sup> A l’instituziun responsabla per la constituziun dal Parc d’innovaziun po il SEFRI conceder sin dumonda ina contribuziun als custs da manaschi da ses secretariat.
 
-<sup>2</sup> La contribuziun serva a cuvrir ils custs imputabels dal secretariat ch’èn necessaris per ademplir las incumbensas tenor l’artitgel 4 dal contract da dretg public dals 21 da december 2016[^20] tranter il Cussegl federal svizzer e la fundaziun «Switzerland Innovation» davart il Parc d’innovaziun.
+<sup>2</sup> La contribuziun serva a cuvrir ils custs imputabels dal secretariat ch’èn necessaris per ademplir las incumbensas tenor l’artitgel 4 dal contract da dretg public dals 21 da december 2016[^29] tranter il Cussegl federal svizzer e la fundaziun «Switzerland Innovation» davart il Parc d’innovaziun.
 
 <sup>3</sup>
 
@@ -395,7 +374,7 @@ Sco custs imputabels valan:
 
 <sup>6</sup> El indemnisescha mo las expensas effectivas e cumprovadas. Sche meds finanzials d’ina contribuziun federala d’in tschert onn na vegnan betg duvrads, vegnan els scuntrads cun la contribuziun federala da l’onn suandant, suenter ch’il quint annual da l’instituziun responsabla è avant maun.
 
-###### Art. 32[^21] Dumonda per la contribuziun federala
+###### Art. 32[^30] Dumonda per la contribuziun federala
 
 <sup>1</sup> Fin il pli tard la fin da l’onn precedent inoltrescha l’instituziun responsabla per la constituziun dal Parc d’innovaziun al SEFRI ina dumonda per la contribuziun federala annuala als custs da manaschi dal secretariat.
 
@@ -410,13 +389,13 @@ La dumonda sto cuntegnair en spezial il suandant:
 
 ## 1. secziun Disposiziuns generalas
 
-###### Art. 33 Intent da las contribuziuns a favur dals custs da perscrutaziun indirects
+###### Art. 33[^31] Intent da las contribuziuns a favur dals custs da perscrutaziun indirects
 
-Las contribuziuns a favur dals custs da perscrutaziun indirects servan ad indemnisar parzialmain ils custs che resultan a las instituziuns tras projects da perscrutaziun che vegnan sustegnids dal FNS, da l’Innosuisse e da l’administraziun federala en il rom da lur promoziun da perscrutaziun e d’innovaziun.
+Las contribuziuns a favur dals custs da perscrutaziun indirects (overhead) represchentan ina contribuziun als custs che resultan a las instituziuns tras projects da perscrutaziun, che vegnan sustegnids dal FNS, da la Innosuisse e da l’administraziun federala en il rom da lur promoziun da perscrutaziun e d’innovaziun.
 
 ###### Art. 34 Rapport e controlla
 
-<sup>1</sup> Per mintga perioda da contribuziun fan il FNS e l’Innosuisse in rapport per mauns dal SEFRI davart lur contribuziuns pajadas a favur dals custs da perscrutaziun indirects. En quest connex explitgeschan els particularmain la repartiziun da las contribuziuns tenor instituziuns, tenor instruments da promoziun e tenor secturs spezials da perscrutaziun.
+<sup>1</sup> Per mintga perioda da contribuziun fan il FNS e la Innosuisse in rapport per mauns dal SEFRI davart lur contribuziuns pajadas a favur dals custs da perscrutaziun indirects. En quest connex explitgeschan els particularmain la repartiziun da las contribuziuns tenor instituziuns, tenor instruments da promoziun e tenor secturs spezials da perscrutaziun.
 
 <sup>2</sup> En il rom da sias incumbensas da controlla examinescha il SEFRI, sche la tariffa maximala da contribuziun che vegn fixada en il conclus da finanziaziun decisiv vegn observada ed approvescha eventualmain il rapport.
 
@@ -433,7 +412,7 @@ Las contribuziuns a favur dals custs da perscrutaziun indirects servan ad indemn
 Il FNS calculescha las contribuziuns a favur dals custs da perscrutaziun indirects sin fundament da las contribuziuns da project ch’el ha permess l’onn precedent ed en il rom:
 
 - a. dals credits permess; e
-- b. da la tariffa da contribuziun maximala ch’il parlament ha fixà en il conclus da finanziaziun decisiv.
+- b. da la tariffa da contribuziun maximala ch’il Parlament ha fixà en il conclus da finanziaziun decisiv.
 
 <sup>2</sup> El permetta las contribuziuns tras ina disposiziun.
 
@@ -450,26 +429,26 @@ Il FNS decretescha in reglament davart las contribuziuns a favur dals custs da p
 
 <sup>2</sup> Il reglament basegna l’approvaziun dal Cussegl federal.
 
-## 3. secziun Contribuziuns da l’Innosuisse a favur dals custs da perscrutaziun indirects
+## 3. secziun Contribuziuns da la Innosuisse a favur dals custs da perscrutaziun indirects
 
-(art. 23 al. 2 LPPI)[^22]
+(art. 23 al. 2 LPPI)[^32]
 
-###### Art. 37<sup>[^23]</sup> Calculaziun, attribuziun e pajament
+###### Art. 37<sup>[^33]</sup> Calculaziun, attribuziun e pajament
 
 <sup>1</sup>
 
-L’Innosuisse calculescha las contribuziuns a favur dals custs da perscrutaziun indirects sin fundament da las contribuziuns da project ch’ella ha permess l’onn chalendar en il rom:
+La Innosuisse calculescha las contribuziuns a favur dals custs da perscrutaziun indirects sin fundament da las contribuziuns da project ch’ella ha permess l’onn chalendar en il rom:
 
 - a. dals credits permess; e
-- b. da la tariffa da contribuziun maximala ch’il parlament ha fixà en il conclus da finanziaziun decisiv.
+- b. da la tariffa da contribuziun maximala ch’il Parlament ha fixà en il conclus da finanziaziun decisiv.
 
 <sup>2</sup> Ella fixescha l’autezza da las contribuziuns en il rom da l’approvaziun dal project.
 
 <sup>3</sup> Las contribuziuns a favur dals custs da perscrutaziun indirects vegnan pajadas a medem temp sco las contribuziuns per ils custs da perscrutaziun directs.
 
-###### Art. 38[^24] Ordinaziun da contribuziuns
+###### Art. 38[^34] Ordinaziun da contribuziuns
 
-En sia ordinaziun da contribuziuns fixescha l’Innosuisse ils detagls per conceder contribuziuns a favur dals custs da perscrutaziun indirects.
+En sia ordinaziun da contribuziuns fixescha la Innosuisse ils detagls per conceder contribuziuns a favur dals custs da perscrutaziun indirects.
 
 ## 4. secziun Contribuziuns a favur dals custs da perscrutaziun indirects en la perscrutaziun da l’administraziun
 
@@ -477,9 +456,9 @@ En sia ordinaziun da contribuziuns fixescha l’Innosuisse ils detagls per conce
 
 ###### Art. 39
 
-<sup>1</sup> L’administraziun federala cumprova separadamain las contribuziuns a favur dals custs da perscrutaziun indirects per las mesiras tenor l’artitgel 16 alinea 2 literas b e c LPPI en sias decisiuns.
+<sup>1</sup> L’administraziun federala cumprova separadamain las contribuziuns a favur dals custs da perscrutaziun indirects per las mesiras tenor l’artitgel 16 alinea 2 literas c e d LPPI en sias decisiuns.[^35]
 
-<sup>2</sup> Las contribuziuns a favur dals custs da perscrutaziun indirects vegnan calculadas sin basa da la tariffa da contribuziun maximala ch’è vegnida fixada dal parlament per las contribuziuns dal FNS a favur dals custs da perscrutaziun indirects.
+<sup>2</sup> Las contribuziuns a favur dals custs da perscrutaziun indirects vegnan calculadas sin basa da la tariffa da contribuziun maximala ch’è vegnida fixada dal Parlament per las contribuziuns dal FNS a favur dals custs da perscrutaziun indirects.
 
 <sup>3</sup> Las contribuziuns a favur dals custs da perscrutaziun indirects vegnan pajadas a medem temp sco las contribuziuns per ils custs da perscrutaziun directs.
 
@@ -495,17 +474,17 @@ En sia ordinaziun da contribuziuns fixescha l’Innosuisse ils detagls per conce
 
 Sch’ils organs da perscrutaziun decidan en il senn da l’alinea 1, vegnan applitgadas las suandantas reglas:
 
-- a. ils perscrutaders che obtegnan, exequind lur activitads finanziadas cun meds finanzials federals, resultats relevants dal puntg da vista dal dretg dals bains immaterials ston infurmar l’institut patrun da perscrutaziun en scolas autas;
-- b. ils perscrutaders e lur instituts patruns da perscrutaziun en scolas autas s’obligheschan da na betg pregiuditgar la protecziun da la proprietad intellectuala vi dals resultats da perscrutaziun tras publicaziuns anticipadas u en in’autra moda;
-- c. sche l’institut patrun da perscrutaziun en scolas autas utilisescha ils dretgs dals bains immaterials vi dals resultats da perscrutaziun, paja el ina indemnisaziun adequata als perscrutaders tenor ils princips da l’artitgel 332 alinea 4 dal Dretg d’obligaziuns[^25]. Resalvadas restan las disposiziuns da dretg spezial;
-- d. sche l’institut patrun da perscrutaziun en scolas autas na prenda betg mesiras per promover l’utilisaziun dals dretgs dals bains immaterials vi dals resultats da perscrutaziun entaifer in temp che sto vegnir fixà cas per cas suenter che l’infurmaziun è vegnida fatga tras ils perscrutaders, pon quels pretender la retrocessiun da quests dretgs;
-- e. sch’i vegnan obtegnids, en in institut da perscrutaziun en scolas autas, exequind in’activitad ch’è vegnida finanziada cun meds finanzials federals sco er cun meds finanzials da terzas persunas, resultats da perscrutaziun ch’èn relevants or dal puntg da vista dal dretg dals bains immaterials, è l’institut da perscrutaziun en scolas autas participà al gudogn ch’è vegnì realisà utilisond ils dretgs dals bains immaterials almain en la proporziun dals meds finanzials federals cun ils custs totals dal project da perscrutaziun respectiv. L’artitgel 41 resta resalvà.
+- a. ils perscrutaders che obtegnan, exequind lur activitads finanziadas cun meds finanzials federals, resultats relevants dal puntg da vista dal dretg dals bains immaterials ston infurmar l’institut patrun da la perscrutaziun en scolas autas;
+- b. ils perscrutaders e lur instituts patruns da la perscrutaziun en scolas autas s’obligheschan da na betg pregiuditgar la protecziun da la proprietad intellectuala vi dals resultats da perscrutaziun tras publicaziuns anticipadas u en in’autra moda;
+- c. sche l’institut patrun da la perscrutaziun en scolas autas utilisescha ils dretgs dals bains immaterials vi dals resultats da perscrutaziun, paja el ina indemnisaziun adequata als perscrutaders tenor ils princips da l’artitgel 332 alinea 4 dal Dretg d’obligaziuns[^36]. Resalvadas restan las disposiziuns da dretg spezial;
+- d. sche l’institut patrun da la perscrutaziun en scolas autas na prenda betg mesiras per promover l’utilisaziun dals dretgs dals bains immaterials vi dals resultats da perscrutaziun entaifer in temp che sto vegnir fixà cas per cas suenter che l’infurmaziun è vegnida fatga tras ils perscrutaders, pon quels pretender la retrocessiun da quests dretgs;
+- e. sch’i vegnan obtegnids, en in institut da la perscrutaziun en scolas autas, exequind in’activitad ch’è vegnida finanziada cun meds finanzials federals sco er cun meds finanzials da terzas persunas, resultats da perscrutaziun ch’èn relevants or dal puntg da vista dal dretg dals bains immaterials, è l’institut da la perscrutaziun en scolas autas participà al gudogn ch’è vegnì realisà utilisond ils dretgs dals bains immaterials almain en la proporziun dals meds finanzials federals cun ils custs totals dal project da perscrutaziun respectiv. L’artitgel 41 resta resalvà.
 
-<sup>3</sup> Sch’in institut patrun da perscrutaziun en scolas autas u in institut da perscrutaziun betg commerzial situà ordaifer il sectur da las scolas autas n’ademplescha betg las obligaziuns ch’èn liadas a la concessiun da meds finanzials federals per l’utilisaziun dals resultats da perscrutaziun, pon ils organs da promoziun reducir las contribuziuns garantidas u pretender enavos las contribuziuns gia pajadas.
+<sup>3</sup> Sch’in institut patrun da la perscrutaziun en scolas autas u in institut da perscrutaziun betg commerzial situà ordaifer il sectur da las scolas autas n’ademplescha betg las obligaziuns ch’èn liadas a la concessiun da meds finanzials federals per l’utilisaziun dals resultats da perscrutaziun, pon ils organs da promoziun reducir las contribuziuns garantidas u pretender enavos las contribuziuns gia pajadas.
 
 ###### Art. 41 Reglamentaziun concernent la proprietad intellectuala ed ils dretgs d’utilisaziun en ils projects d’innovaziun
 
-<sup>1</sup> L’Innosuisse decida per mintga dumonda, sch’ella vul liar la concessiun da contribuziuns a la cundiziun ch’ils partenaris da perscrutaziun e da realisaziun preschentian ina cunvegna davart la proprietad intellectuala e davart ils dretgs d’utilisaziun.
+<sup>1</sup> La Innosuisse decida per mintga dumonda, sch’ella vul liar la concessiun da contribuziuns a la cundiziun ch’ils partenaris da perscrutaziun e da realisaziun preschentian ina cunvegna davart la proprietad intellectuala e davart ils dretgs d’utilisaziun.
 
 <sup>2</sup>
 
@@ -528,23 +507,23 @@ Cun fixar ina indemnisaziun per in’utilisaziun exclusiva dals resultats dal pr
 - a. la part finanziala dals partenaris da realisaziun vi da la finanziaziun dal project d’innovaziun sustegnì vegnia resguardada; e
 - b. l’obligaziun d’indemnisar na pregiuditgescha betg l’utilisaziun cun success dals resultats dal project; in’eventuala periclitaziun sto vegnir explitgada dals partenaris da realisaziun.
 
-# 5a. chapitel[^26] Communicaziun da datas tras instituziuns per promover la perscrutaziun
+# 5a. chapitel[^37] Communicaziun da datas tras instituziuns da promoziun da la perscrutaziun
 
 (art. 9 LPPI)
 
 ###### Art. 41a
 
-<sup>1</sup> Per intents da controlla e d’execuziun pon las instituziuns per promover la perscrutaziun render accessiblas a las instituziuns emploiantas tras ina procedura d’invista datas davart las dumondas da contribuziun entradas e davart las decisiuns da promoziun.
+<sup>1</sup> Per intents da controlla e d’execuziun pon las instituziuns da promoziun da la perscrutaziun render accessiblas a las instituziuns emploiantas tras ina procedura d’invista datas davart las dumondas da contribuziun entradas e davart las decisiuns da promoziun.
 
 <sup>2</sup>
 
 L’instituziun emploianta ha unicamain access a datas davart projects da perscrutaziun ch’ils perscrutaders exequeschan u han l’intenziun d’exequir en questa instituziun. Ella utilisescha las datas per:
 
-- a. posiziuns e confermas che las instituziuns per promover la perscrutaziun dovran per elavurar questas dumondas e per pajar las contribuziuns;
+- a. posiziuns e confermas che las instituziuns da promoziun da la perscrutaziun dovran per elavurar questas dumondas e per pajar las contribuziuns;
 - b. administrar las contribuziuns;
 - c. evaluar l’utilisaziun da meds da terzs.
 
-<sup>3</sup> Sur la procedura d’invista n’èn accessiblas naginas datas persunalas spezialmain sensiblas e nagins profils da persunalitad en il senn da l’artitgel 3 litera c respectivamain d da la Lescha federala dals 19 da zercladur 1992[^27] davart la protecziun da datas.
+<sup>3</sup> Sur la procedura d’invista n’èn accessiblas naginas datas persunalas spezialmain sensiblas e nagins profils da persunalitad en il senn da l’artitgel 3 litera c respectivamain d da la Lescha federala dals 19 da zercladur 1992[^38] davart la protecziun da datas.
 
 # 6. chapitel Collavuraziun internaziunala
 
@@ -554,9 +533,9 @@ L’instituziun emploianta ha unicamain access a datas davart projects da perscr
 
 ###### Art. 42 Contracts e decleraziuns d’intenziun
 
-<sup>1</sup> En il rom da la collavuraziun internaziunala da perscrutaziun e d’innovaziun è il DEFR autorisà da far contracts internaziunals d’ina impurtanza restrenschida en il senn da l’artitgel 7*a* alinea 2 da la Lescha dals 21 da mars 1997[^28] davart l’organisaziun da la regenza e da l’administraziun. Resalvadas restan las disposiziuns da dretg spezial.
+<sup>1</sup> En il rom da la collavuraziun internaziunala da perscrutaziun e d’innovaziun è il DEFR autorisà da far contracts internaziunals d’ina impurtanza restrenschida en il senn da l’artitgel 7*a* alinea 2 da la Lescha dals 21 da mars 1997[^39] davart l’organisaziun da la regenza e da l’administraziun. Resalvadas restan las disposiziuns da dretg spezial.
 
-<sup>2</sup> En il rom da sia cumpetenza tenor l’alinea 1 è il DEFR autorisà da far decleraziuns d’intenziun per promover la collavuraziun internaziunala en il sectur da la perscrutaziun e da l’innovaziun, particularmain en il rom da la Cooperaziun europeica en il sectur da la perscrutaziun scientifica e tecnica (COST).
+<sup>2</sup> En il rom da sia cumpetenza tenor l’alinea 1 è il DEFR autorisà da far decleraziuns d’intenziun per promover la collavuraziun internaziunala en il sectur da la perscrutaziun e da l’innovaziun.[^40]
 
 <sup>3</sup> El po surdar las cumpetenzas tenor ils alineas 1 e 2 al SEFRI.
 
@@ -566,7 +545,7 @@ L’instituziun emploianta ha unicamain access a datas davart projects da perscr
 
 <sup>2</sup> El envida ulteriurs servetschs federals ed ils organs da perscrutaziun che, pervia da lur champ d’incumbensas, pudessan avair in interess da seser en las delegaziuns, da proponer ils commembers da las delegaziuns sco er ils experts.
 
-###### Art. 44[^29]
+###### Art. 44[^41]
 
 ## 2. secziun Contribuziuns per promover la collavuraziun svizra vi da projects d’organisaziuns internaziunalas e vi da programs internaziunals; infurmaziun e cussegliaziun
 
@@ -582,19 +561,19 @@ En il rom d’ina instituziun u d’ina organisaziun permettan las contribuziuns
 - b. da s’integrar en projects ch’èn da gronda impurtanza per la futura politica svizra da perscrutaziun e d’innovaziun, per la Svizra sco plazza scientifica ubain per la preschientscha da la scienza svizra a l’exteriur;
 - c. da duvrar l’infrastructura d’organisaziuns scientificas internaziunalas.
 
-<sup>2</sup> Resalvads restan ils contracts internaziunals sco er las disposiziuns da dretg spezial, particularmain per la participaziun als programs da perscrutaziun da l’Uniun europeica ed a las activitads naziunalas en il sectur da l’astronautica.[^30]
+<sup>2</sup> Resalvads restan ils contracts internaziunals sco er las disposiziuns da dretg spezial, particularmain per la participaziun als programs da perscrutaziun da l’Uniun europeica ed a las activitads naziunalas en il sectur da l’astronautica.[^42]
 
 ###### Art. 46 Premissas e calculaziuns da las contribuziuns
 
 <sup>1</sup>
 
-Las contribuziuns vegnan concedidas a las instituziuns ed a las organisaziuns, sch’il project:
+Las contribuziuns pon vegnir concedidas a las instituziuns ed a las organisaziuns, sche:
 
-- a. è d’in interess naziunal;
-- b. na po betg vegnir finanzià autramain e sche la participaziun da la Svizra n’è betg pussaivla senza agids finanzials da la Confederaziun;
-- c. vegn purtà d’ina instituziun u d’ina organisaziun che garantescha che las contribuziuns vegnian impundidas en moda effizienta e ch’ils custs administrativs èn bass.
+- a. il project è d’in interess naziunal;
+- b. la participaziun da la Svizra n’è betg pussaivla senza agids finanzials da la Confederaziun;
+- c. il project vegn purtà d’ina instituziun u d’ina organisaziun che garantescha che las contribuziuns vegnan impundidas en moda effizienta e ch’ils custs administrativs èn bass.[^43]
 
-<sup>2</sup> Las contribuziuns vegnan concedidas per maximalmain 5 onns. Ina u pliras prolungaziuns dal sustegn per maximalmain 5 onns èn pussaivlas. Il dretg da survegnir contribuziuns vegn examinà avant mintga prolungaziun.
+<sup>2</sup> Las contribuziuns vegnan mintgamai concedidas per maximalmain 5 onns. Ina u pliras prolungaziuns dal sustegn per maximalmain 5 onns èn pussaivlas. Il dretg da survegnir contribuziuns vegn examinà avant mintga prolungaziun.
 
 ###### Art. 47 Proposta
 
@@ -611,19 +590,25 @@ Las dumondas da contribuziuns ston vegnir inoltradas al SEFRI. Ellas ston cunteg
 
 Il SEFRI consultescha auters uffizis u organs da perscrutaziun che pon esser pertutgads u interessads al project.
 
-###### Art. 49 Decisiun
+###### Art. 49[^44] Decisiun
 
-<sup>1</sup> Il SEFRI decida da las contribuziuns fin 1 milliun francs.
+<sup>1</sup> Il SEFRI decida davart contribuziuns fin 3 milliuns francs.
 
-<sup>2</sup> Il DEFR decida da las contribuziuns da passa 1 milliun francs. Il SEFRI fa la proposta.
+<sup>2</sup> Il DEFR decida davart contribuziuns da passa 3 milliun francs. Il SEFRI fa ina proposta.
 
-<sup>3</sup> Per contribuziuns da passa 2 milliuns francs sto vegnir dumandà ordavant il consentiment dal Departament federal da finanzas. Sch’i na dat nagina reconciliaziun, decida il Cussegl federal sin proposta dal DEFR.
+<sup>3</sup> Per contribuziuns da passa 5 milliuns francs sto vegnir dumandà ordavant il consentiment dal Departament federal da finanzas. Sch’i na dat nagina cunvegnientscha, decida il Cussegl federal sin proposta dal DEFR.
 
 <sup>4</sup> Las contribuziuns pon vegnir concedidas tras disposiziuns u en il rom da contracts.
 
-###### Art. 50[^31] Infurmaziun e cussegliaziun
+###### Art. 50[^45] Infurmaziun e cussegliaziun
 
-Il SEFRI po infurmar ils organs da perscrutaziun, las organisaziuns e las interpresas cun sedia en Svizra davart las activitads che vegnan sustegnidas da la Confederaziun e che pertutgan ils programs ed ils projects internaziunals ed als po cussegliar per elavurar e per inoltrar dumondas.
+<sup>1</sup> Il SEFRI po infurmar ils organs da perscrutaziun, las organisaziuns e las interpresas cun sedia en Svizra davart las activitads che vegnan sustegnidas da la Confederaziun e che pertutgan ils programs ed ils projects internaziunals ed als po cussegliar per elavurar e per inoltrar dumondas.
+
+<sup>2</sup> El po pajar contribuziuns ad instituziuns ed ad organisaziuns betg commerzialas per activitads d’infurmaziun e da cussegliaziun tenor l’artitgel 29 alinea 1 litera f LPPI.
+
+<sup>3</sup> Per las contribuziuns tenor l’alinea 2 fixescha el, en ils contracts u en las disposiziuns, in import annual maximal en il rom dals meds finanzials disponibels. Quai fa el cun resguardar ils custs da persunal, ils custs da locaziun ed ils custs materials che stattan en connex cun l’activitad d’infurmaziun e da cussegliaziun, sco er auters meds finanzialas che vegnan contribuids dal maun public u da terzs.
+
+<sup>4</sup> Las contribuziuns vegnan mintgamai concedidas per maximalmain 4 onns. Ina u pliras prolungaziuns dal sustegn per mintgamai maximalmain 4 onns èn pussaivlas. Il dretg da survegnir contribuziuns vegn examinà avant mintga prolungaziun.
 
 ## 3. secziun Contribuziuns per la collavuraziun scientifica bilaterala ordaifer las organisaziuns ed ils programs internaziunals
 
@@ -631,29 +616,29 @@ Il SEFRI po infurmar ils organs da perscrutaziun, las organisaziuns e las interp
 
 ###### Art. 51 Princips
 
-<sup>1</sup> I pon vegnir pajadas contribuziuns ad instituts da perscrutaziun en scolas autas per promover la collavuraziun ed il barat cun ils pajais e cun las regiuns da prioritad da la politica da perscrutaziun e d’innovaziun da la Svizra.
+<sup>1</sup> I pon vegnir pajadas contribuziuns ad instituts da la perscrutaziun en scolas autas per promover la collavuraziun ed il barat cun las regiuns ed ils pajais designads en il rom da la politica internaziunala da perscrutaziun e d’innovaziun da la Svizra.[^46]
 
-<sup>2</sup> La collavuraziun tranter ils instituts da perscrutaziun en scolas autas svizzers ed esters vegn realisada tras programs da perscrutaziun cuminaivels, tras l’utilisaziun cuminaivla da labors, tras l’attribuziun da diploms universitars cuminaivels, tras la finanziaziun da stipendis per il barat da students e da perscrutaders sco er tras projects punctuals e tras activitads da pilot.
+<sup>2</sup> La collavuraziun tranter ils instituts da la perscrutaziun en scolas autas svizzers ed esters vegn realisada tras programs da perscrutaziun cuminaivels, tras l’utilisaziun cuminaivla da labors, tras l’attribuziun da diploms universitars cuminaivels, tras la finanziaziun da stipendis per il barat da students e da perscrutaders sco er tras projects punctuals e tras activitads da pilot.
 
 <sup>3</sup> Ils programs ed ils projects vegnan sustegnids, sch’ils pajais partenaris garanteschan la reciprocitad.
 
 <sup>4</sup> Sche l’interess da la politica scientifica d’in project e sia excellenza scientifica giustifitgescha quai per la Svizra, na sto betg vegnir resguardà il princip da la reciprocitad, sch’ils purtaders dals projects ubain las instituziuns che promovan la perscrutaziun mettan a disposiziun ils meds finanzials adequats.
 
-###### Art. 52 Proceduras per publicaziuns da project cuminaivlas cun ils pajais e las regiuns da prioritad
+###### Art. 52[^47] Procedura per publicaziuns da projects cuminaivels
 
-<sup>1</sup> Il SEFRI installescha comités directivs naziunals per ils pajais u per las regiuns da prioritad. Quests comités fixeschan, eventualmain en accordanza cun il leading house cumpetent tenor l’alinea 2, l’orientaziun dal program da collavuraziun ord vista naziunala.
+<sup>1</sup> Per las regiuns ed ils pajais designads en il rom da la politica internaziunala da perscrutaziun e d’innovaziun da la Svizra nominescha il SEFRI in comité directiv naziunal. Il comité fixescha l’orientaziun dal program da collavuraziun ord vista naziunala.
 
-<sup>2</sup> Il SEFRI po numnar per mintga pajais u per mintga regiun da prioritad in institut svizzer da perscrutaziun en scolas autas (leading house) che po vegnir incumbensà da coordinar e da realisar il program da collavuraziun. Per quest intent consultescha il SEFRI ordavant la Conferenza dals recturs da las universitads svizras (CRUS) e la Conferenza dals recturs da las scolas autas spezialisadas svizras (CRSAS).[^32] Sch’i n’è betg vegnì numnà in leading house per in pajais u per ina regiun da prioritad, prenda il SEFRI las mesiras e las decisiuns necessarias.
+<sup>2</sup> Per mintga regiun u pajais po il SEFRI designar in institut svizzer da la perscrutaziun en scolas autas sco leading house, che po vegnir incumbensà da coordinar e da realisar il program da collavuraziun. Per quest intent consultescha il SEFRI swissuniversities. Sch’i n’è betg vegnì designà in leading house per ina regiun u in pajais, prenda il SEFRI las mesiras e las decisiuns necessarias.
 
-<sup>3</sup> Il FNS è cumpetent, per incumbensa dal SEFRI, per la publicaziun dals projects da perscrutaziun cuminaivels en il rom da la collavuraziun scientifica bilaterala sco er per lur evaluaziun, e decida tenor ils criteris da ses reglament da contribuziun davart l’admissiun dals projects en la stretga tscherna.
+<sup>3</sup> Il FNS è cumpetent, per incumbensa dal SEFRI, per la publicaziun dals projects da perscrutaziun cuminaivels en il rom da la collavuraziun scientifica bilaterala sco er per lur evaluaziun. La procedura sa drizza tenor ils reglaments sco er tenor la publicaziun dal FNS.
 
 <sup>4</sup> Las cunvegnas bilateralas cun il pajais partenari reglan la furmaziun da gruppas da lavur cuminaivlas e las incumbensas da quellas. Las gruppas da lavur decidan particularmain davart l’approvaziun u la refusa da las dumondas da project ch’èn vegnidas inoltradas en il rom dals programs.
 
-<sup>5</sup> Il DEFR regla ils detagls da la procedura en in’ordinaziun.
+<sup>5</sup> Il DEFR decretescha in’ordinaziun che regla la represchentanza en il Comité directiv naziunal e sia moda da lavurar.
 
 ###### Art. 53 Fixaziun da las contribuziuns, incaricas da prestaziun
 
-<sup>1</sup> En il rom dals credits permess fixescha il DEFR l’import maximal che po vegnir garantì per la perioda da contribuziun respectiva a mintga program da collavuraziun cun in pajais u cun ina regiun da prioritad per realisar il program.
+<sup>1</sup> En il rom dals credits approvads fixescha il DEFR l’import maximal che po vegnir garantì per la perioda da contribuziun respectiva a mintga program da collavuraziun per realisar il program.[^48]
 
 <sup>2</sup> Il SEFRI fa cun mintga leading house in contract da prestaziuns che fixescha las finamiras da la collavuraziun bilaterala, las prestaziuns ch’il leading house sto furnir e las prescripziuns per il rapport (reporting e controlling). En il contract da prestaziuns po il SEFRI surdar al leading house ina cumpetenza da decisiun per la tscherna da singuls projects e da singulas activitads da pilot.
 
@@ -675,26 +660,28 @@ Il SEFRI elavura periodicamain u tenor basegn in rapport per mauns dal Cussegl f
 - b. ils svilups en il spazi da perscrutaziun e d’innovaziun europeic ed extra-europeic;
 - c. las mesiras tenor l’artitgel 29 LPPI ch’èn vegnidas prendidas en il rom da la collavuraziun internaziunala en il sectur da la perscrutaziun e da l’innovaziun.
 
-<sup>2</sup> El coordinescha questa activitad cun ils servetschs ch’èn cumpetents per la politica exteriura dal Departament federal d’affars exteriurs sco er cun ulteriurs servetschs federals interessads e consultescha il FNS e l’Innosuisse particularmain areguard las incumbensas ch’els han survegnì tenor l’artitgel 30 LPPI e tenor l’artitgel 3 alinea 3 LASPI.[^33]
+<sup>2</sup> El coordinescha questa activitad cun ils servetschs ch’èn cumpetents per la politica exteriura dal Departament federal d’affars exteriurs sco er cun ulteriurs servetschs federals interessads e consultescha il FNS e la Innosuisse particularmain areguard las incumbensas ch’els han survegnì tenor l’artitgel 30 LPPI e tenor l’artitgel 3 alinea 3 LASPI.[^49]
 
 <sup>3</sup> Il Cussegl federal prenda enconuschientscha dal rapport tenor l’alinea 1 e concluda las mesiras da coordinaziun necessarias.
 
-###### Art. 55 Infrastructuras da perscrutaziun
+###### Art. 55[^50] Infrastructuras da perscrutaziun
 
 <sup>1</sup>
 
-Il SEFRI elavura periodicamain u tenor basegn in rapport per mauns dal Cussegl federal davart il stadi ed il svilup da las infrastructuras da perscrutaziun, en spezial dals gronds instituts da perscrutaziun internaziunals sco er d’ulteriuras infrastructuras da perscrutaziun coordinadas sin plaun internaziunal ed a las qualas la Svizra è participada. El resguarda en quest connex:
+Il SEFRI elavura periodicamain u tenor basegn in rapport per mauns dal DEFR davart il stadi ed il svilup da las infrastructuras da perscrutaziun, en spezial dals gronds instituts da perscrutaziun internaziunals sco er d’ulteriuras infrastructuras da perscrutaziun coordinadas sin plaun internaziunal, a las qualas la Svizra è participada. El resguarda en quest connex:
 
-- a. las obligaziuns da la Svizra or dals contracts internaziunals;
-- b. ils svilups dal spazi da perscrutaziun e d’innovaziun europeic en spezial areguard la constituziun ed il manaschi d’infrastructuras da perscrutaziun coordinadas sin plaun internaziunal;
+- a. las obligaziuns da la Svizra sin basa da contracts internaziunals;
+- b. ils svilups dal spazi da perscrutaziun e d’innovaziun europeic, en spezial areguard la constituziun ed il manaschi d’infrastructuras da perscrutaziun coordinadas sin plaun internaziunal;
 - c. las prioritads da svilup dals secturs spezials e da las disciplinas en Svizra en il sectur da la perscrutaziun e da l’innovaziun;
 - d. las prioritads da svilup correspundentas en il sectur da las SPF ed a las ulteriuras scolas autas.
 
-<sup>2</sup> El consultescha ils organs da promoziun, ils servetschs federals pertutgads sco er en cas da basegn il CSS e garantescha che las expertisas scientificas necessarias vegnian realisadas.
+<sup>2</sup> El consultescha ils organs da promoziun ed ils servetschs federals pertutgads sco er en cas da basegn il CSS e procura che las expertisas scientificas necessarias vegnian realisadas.
 
-<sup>3</sup> Plinavant garantescha el ch’i vegnia fatga in’armonisaziun materiala tranter la planisaziun politica da la perscrutaziun e da l’innovaziun tenor la LPPI e la coordinaziun da la politica da scola auta tenor la Lescha federala dals 30 da settember 2011[^34] davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras (LASA) en cas, nua ch’igl exista in connex direct cun secturs che chaschunan custs spezialmain gronds tenor la LASA.[^35]
+<sup>3</sup> Plinavant garantescha el ch’i vegnia fatga in’armonisaziun materiala tranter la planisaziun politica da la perscrutaziun e da l’innovaziun tenor la LPPI e la coordinaziun da la politica da scola auta tenor la Lescha federala dals 30 da settember 2011[^51] davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras (LASA) en cas, nua ch’igl exista in connex direct cun secturs che chaschunan custs spezialmain gronds tenor la LASA.
 
-<sup>4</sup> Il Cussegl federal prenda enconuschientscha dal rapport e concluda las mesiras da coordinaziun necessarias.
+<sup>4</sup> Il DEFR prenda enconuschientscha dal rapport.
+
+<sup>5</sup> Eventualas propostas per finanziar las infrastructuras da perscrutaziun vegnan fatgas en il rom da las missivas FPI periodicas.
 
 ###### Art. 56 Projects da promoziun naziunals
 
@@ -713,7 +700,7 @@ Il Comité da coordinaziun interdepartamental per la perscrutaziun da l’admini
 
 <sup>2</sup> Ils commembers tenor l’alinea 1 represchentan las direcziuns dals servetschs federals respectivs. La nominaziun vegn fatga tras ils servetschs federals cumpetents.
 
-<sup>3</sup> A las sesidas dal Comité prendan part represchentants dal FNS, da l’Innosuisse e dal Cussegl da las SPF cun vusch consultativa.
+<sup>3</sup> A las sesidas dal Comité prendan part represchentants dal FNS, da la Innosuisse e dal Cussegl da las SPF cun vusch consultativa.
 
 <sup>4</sup> Il secretari da stadi dal SEFRI maina il Comité. El po designar in substitut.
 
@@ -734,11 +721,13 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 <sup>2</sup> Il SEFRI metta in termin per ils organs da perscrutaziun, entaifer il qual quels ston inoltrar lur programs da plirs onns.
 
-###### Art. 59 Plan da promoziun annual da las instituziuns per promover la perscrutaziun (art. 48 LPPI)
+###### Art. 59 Plan da promoziun annual da las instituziuns da promoziun da la perscrutaziun (art. 48 LPPI)
 
-<sup>1</sup> Cun far il plan da promoziun annual examinescha mintga instituziun per promover la perscrutaziun, sche ses program da plirs onns è valaivel. Las divergenzas da las cunvegnas da prestaziun che sa basan sin ils programs da plirs onns ston vegnir motivadas.
+<sup>1</sup> Cun far il plan da promoziun annual examinescha mintga instituziun da promoziun da la perscrutaziun, sche ses program da plirs onns è valaivel. Las divergenzas da las cunvegnas da prestaziun che sa basan sin ils programs da plirs onns ston vegnir motivadas.
 
 <sup>2</sup> Il plan da promoziun mussa, co ch’ils meds finanzials duain vegnir duvrads l’onn proxim. La preschentaziun vegn fatga en francs ed en procentualas dals custs totals; per cumparegliar vegnan inditgadas las cifras correspundentas dals 2 onns precedents. La promoziun planisada sto vegnir motivada.
+
+<sup>3</sup> Il plan da promoziun annual vegn approvà dal SEFRI.[^52]
 
 ## 3. secziun Svilup persistent
 
@@ -748,7 +737,7 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 <sup>1</sup> Ils organs da promoziun pretendan, en il rom da la procedura da dumonda, indicaziuns davart la contribuziun dals projects a favur dal svilup persistent.
 
-<sup>2</sup> Las instituziuns per promover la perscrutaziun e l’administraziun federala infurmeschan, en il rom da lur rapport tenor l’artitgel 52 LPPI, co ch’ellas han resguardà las finamiras da la Confederaziun a favur d’in svilup persistent da la societad, da l’economia e da l’ambient cun ademplir lur activitad da promoziun; l’Innosuisse fa quai en ses rapport da gestiun tenor l’artitgel 7 alinea 1 litera o LASPI.[^36]
+<sup>2</sup> Las instituziuns da promoziun da la perscrutaziun e l’administraziun federala infurmeschan, en il rom da lur rapport tenor l’artitgel 52 LPPI, co ch’ellas han resguardà las finamiras da la Confederaziun a favur d’in svilup persistent da la societad, da l’economia e da l’ambient cun ademplir lur activitad da promoziun; la Innosuisse fa quai en ses rapport da gestiun tenor l’artitgel 7 alinea 1 litera o LASPI.[^53]
 
 # 8. chapitel Cussegl svizzer da la scienza
 
@@ -756,7 +745,7 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 ###### Art. 61
 
-<sup>1</sup> Il Cussegl svizzer da la scienza (CSS) è ina cumissiun administrativa permanenta tenor l’artitgel 8*a* alinea 2 da l’Ordinaziun dals 25 da november 1998[^37] davart l’organisaziun da la regenza e da l’administraziun. El è attribuì administrativamain al DEFR.
+<sup>1</sup> Il Cussegl svizzer da la scienza (CSS)[^54] è ina cumissiun administrativa permanenta tenor l’artitgel 8*a* alinea 2 da l’Ordinaziun dals 25 da november 1998[^55] davart l’organisaziun da la regenza e da l’administraziun. El è attribuì administrativamain al DEFR.
 
 <sup>2</sup> El ha in agen secretariat.
 
@@ -766,68 +755,86 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 ###### Art. 62 Aboliziun e midada d’auters decrets
 
-<sup>1</sup> L’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985[^38] vegn abolida.
+<sup>1</sup> L’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985[^56] vegn abolida.
 
 <sup>2</sup> Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-...[^39]
+...[^57]
 
 ###### Art. 63 Disposiziuns transitoricas
 
-<sup>1</sup> Per conceder las contribuziuns da l’Innosuisse a favur dals custs da perscrutaziun indirects, sco er per ils detagls concernent la calculaziun da las contribuziuns, vala, fin l’entrada en vigur da las disposiziuns davart la finanziaziun e davart las contribuziuns federalas tenor il 7. ed 8. chapitel da la LASA[^40] e fin il pli tard ils 31 da december 2016, l’artitgel 10*s* alineas 6 e 7 cun agiunta sco er la disposiziun transitorica appartegnenta dals 24 da november 2010[^41] da l’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985.
+<sup>1</sup> Per conceder las contribuziuns da la Innosuisse a favur dals custs da perscrutaziun indirects, sco er per ils detagls concernent la calculaziun da las contribuziuns, vala, fin l’entrada en vigur da las disposiziuns davart la finanziaziun e davart las contribuziuns federalas tenor il 7. ed 8. chapitel da la LASA[^58] e fin il pli tard ils 31 da december 2016, l’artitgel 10*s* alineas 6 e 7 cun agiunta sco er la disposiziun transitorica appartegnenta dals 24 da november 2010[^59] da l’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985.
 
 <sup>2</sup> Fin a l’entrada en vigur dals chapitels 1 fin 5 da la LASA ha l’artitgel 52 alinea 2, segunda frasa, il suandant text:
 
-...[^42]
+...[^60]
 
 ###### Art. 64 Entrada en vigur
 
 <sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 2014, e quai cun resalva dals alineas 2 e 3.
 
-<sup>2</sup> L’artitgel 55 alinea 3 entra en vigur a medem temp cun ils chapitels 1 fin 5 da la LASA[^43].
+<sup>2</sup> L’artitgel 55 alinea 3 entra en vigur a medem temp cun ils chapitels 1 fin 5 da la LASA[^61].
 
 <sup>3</sup> Ils artitgels 37 e 38 entran en vigur a medem temp cun las disposiziuns davart la finanziaziun e davart las contribuziuns federalas tenor il 7. ed il 8. chapitel da la LASA, il pli tard però il 1. da schaner 2017.
 
 [^1]: SR 420.1
 [^2]: SR 420.2
-[^3]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^4]: Expressiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607). Questa midada è vegnida resguardada en l’entir decret.
-[^5]: Expressiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607). Questa midada è vegnida resguardada en l’entir decret.
-[^6]: Versiun tenor la cifra I da l’O dals 30 da sett. 2016, en vigur dapi il 1. da nov. 2016 (AS 2016 3565).
-[^7]: Versiun tenor la cifra I da l’O dals 30 da sett. 2016, en vigur dapi il 1. da nov. 2016 (AS 2016 3565).
-[^8]: Versiun tenor la cifra I da l’O dals 30 da sett. 2016, en vigur dapi il 1. da nov. 2016 (AS 2016 3565).
-[^9]: Expressiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607). Questa midada è vegnida resguardada en l’entir decret.
+[^3]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^4]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^5]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^6]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^7]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^8]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^9]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
 [^10]: Versiun tenor la cifra I da l’O dals 30 da sett. 2016, en vigur dapi il 1. da nov. 2016 (AS 2016 3565).
-[^11]: Versiun tenor la cifra I da l’O dals 30 da sett. 2016, en vigur dapi il 1. da nov. 2016 (AS 2016 3565).
-[^12]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^13]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^14]: Integrà tras la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^15]: Abolì tras la cifra I da l’O dals 15 da nov. 2017, cun effect dapi il 1. da schan. 2018 (AS 2017 6607).
-[^16]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^17]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^18]: Integrà tras la cifra I da l’O dals 3 da zer. 2016 (AS 2016 1843). Versiun tenor la cifra I da l’O dals 11 da dec. 2020, en vigur dal 1. da schan. 2021 fin ils 31 da dec. 2022 (AS 2020 5427).
-[^19]: Versiun tenor la cifra I da l’O dals 19 da mars 2021, en vigur dapi ils 15 d’avr. 2021 (AS 2021 187).
-[^20]: BBl 2021 705
-[^21]: Versiun tenor la cifra I da l’O dals 19 da mars 2021, en vigur dapi ils 15 d’avr. 2021 (AS 2021 187).
-[^22]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^23]: En vigur dapi il 1. da schan. 2017.
+[^11]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^12]: Versiun da la terza frasa tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^13]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^14]: Expressiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607). Questa midada è vegnida resguardada en l’entir decret.
+[^15]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^16]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^17]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^18]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^19]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^20]: Integrà tras la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^21]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^22]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^23]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
 [^24]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^25]: SR 220
-[^26]: Integrà tras la cifra I da l’O dals 3 da zer. 2016, en vigur dapi il 1. da fan. 2016 (AS 2016 1843).
-[^27]: SR 235.1
-[^28]: SR 172.010
-[^29]: Abolì tras la cifra I da l’O dals 15 da nov. 2017, cun effect dapi il 1. da schan. 2018 (AS 2017 6607).
-[^30]: Versiun tenor l’art. 20 da l’O dals 17 da dec. 2021 davart la promoziun da las activitads naziunalas en il sectur da l’astronautica, en vigur dapi il 1. da favr. 2022 (AS 2021 929).
-[^31]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^32]: En vigur dapi il 1. da schan. 2015.
-[^33]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^34]: SR 414.20
-[^35]: En vigur dapi il 1. da schan. 2015.
-[^36]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^37]: SR 172.010.1
-[^38]: [AS 1985 775; 1996 1807; 2000 187 art. 21 cifra 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 agiunta cifra 8, 2010 5461; 2012 3631 cifra I 8; 2013 2641]
-[^39]: Las midadas pon vegnir consultadas en la AS 2013 4593.
-[^40]: SR 414.20
-[^41]: AS 2010 5461
-[^42]: Integrà en la disposiziun menziunada fin ils 31 da dec. 2014.
-[^43]: SR 414.20
+[^25]: Integrà tras la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
+[^26]: Abolì tras la cifra I da l’O dals 15 da nov. 2017, cun effect dapi il 1. da schan. 2018 (AS 2017 6607).
+[^27]: Abolì tras la cifra I da l’O dals 26 d’oct. 2022, cun effect dapi il 1. da schan. 2023 (AS 2022 699).
+[^28]: Versiun tenor la cifra I da l’O dals 19 da mars 2021, en vigur dapi ils 15 d’avr. 2021 (AS 2021 187).
+[^29]: BBl 2021 705
+[^30]: Versiun tenor la cifra I da l’O dals 19 da mars 2021, en vigur dapi ils 15 d’avr. 2021 (AS 2021 187).
+[^31]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^32]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
+[^33]: En vigur dapi il 1. da schan. 2017.
+[^34]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
+[^35]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^36]: SR 220
+[^37]: Integrà tras la cifra I da l’O dals 3 da zer. 2016, en vigur dapi il 1. da fan. 2016 (AS 2016 1843).
+[^38]: SR 235.1
+[^39]: SR 172.010
+[^40]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^41]: Abolì tras la cifra I da l’O dals 15 da nov. 2017, cun effect dapi il 1. da schan. 2018 (AS 2017 6607).
+[^42]: Versiun tenor l’art. 20 da l’O dals 17 da dec. 2021 davart la promoziun da las activitads naziunalas en il sectur da l’astronautica, en vigur dapi il 1. da favr. 2022 (AS 2021 929).
+[^43]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^44]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^45]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^46]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^47]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^48]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^49]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
+[^50]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^51]: SR 414.20
+[^52]: Integrà tras la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^53]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
+[^54]: Expressiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607). Questa midada è vegnida resguardada en l’entir decret.
+[^55]: SR 172.010.1
+[^56]: [AS 1985 775; 1996 1807; 2000 187 art. 21 cifra 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 agiunta cifra 8, 2010 5461; 2012 3631 cifra I 8; 2013 2641]
+[^57]: Las midadas pon vegnir consultadas en la AS 2013 4593.
+[^58]: SR 414.20
+[^59]: AS 2010 5461
+[^60]: Integrà en la disposiziun menziunada fin ils 31 da dec. 2014.
+[^61]: SR 414.20
