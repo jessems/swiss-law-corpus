@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/221742/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/231112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. Juli 2022)
+Vom 14. November 2017 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -1037,16 +1037,15 @@ Bilanzierungsgrundsätze (§ 56 FHG)
 Aktivierungen in das Verwaltungsvermögen erfolgen über Ausgaben und Einnahmen der Investitionsrechnung.
 2
 Aktiviert werden:
-a.
-Sachanlagen, die in rechtlichem oder wirtschaftlichem Eigentum des
-Kantons stehen, wenn ihr Wert CHF 300‘000.– übersteigt;
-*
-b.
-Investitionen, die durch Finanzierungsleasing finanziert werden, wenn ihr
-Wert CHF 300'000.– übersteigt.
+a. * Sachanlagen und deren Teile, die in rechtlichem oder wirtschaftlichem
+Eigentum des Kantons stehen, wenn ihr Gesamtwert CHF 300‘000.–
+übersteigt;
+b. * Investitionen und deren Teile, die durch Finanzierungsleasing finanziert
+werden, wenn ihr Gesamtwert CHF 300'000.– übersteigt.
 3
 Nicht aktiviert werden Mobilien, Fahrzeuge, Maschinen, Informatikhardware
-und -software sowie immaterielle Anlagen, auch wenn sie durch Finanzierungsleasing angeschafft worden sind. *
+und -software sowie immaterielle Anlagen, auch wenn sie durch Finanzierungsleasing angeschafft worden sind. Die Finanz- und Kirchendirektion legt
+die Ausnahmen im Handbuch Finanz- und Rechnungswesen fest. *
 § 58
 Zahlungsverkehr (§ 64 Abs. 1 Bst. h FHG)
 1
@@ -1224,8 +1223,8 @@ GS 2017.064
 
 23
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1622,7 +1621,7 @@ GS 2017.064
 310.11
 
 24
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2049,11 +2048,68 @@ GS 2017.064
 310.11
 
 25
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+13.12.2022
+
+01.01.2023
+
+§ 57 Abs. 2, lit. a.
+
+geändert
+
+GS 2022.101
+
+13.12.2022
+
+01.01.2023
+
+§ 57 Abs. 2, lit. b.
+
+geändert
+
+GS 2022.101
+
+13.12.2022
+
+01.01.2023
+
+§ 57 Abs. 3
+
+geändert
+
+GS 2022.101
+
+13.12.2022
+
+01.01.2023
+
+Anhang I
+
+Inhalt geändert
+
+GS 2022.101
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+26
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2447,10 +2503,10 @@ GS 2017.064
 
 310.11
 
-26
+27
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2738,7 +2794,37 @@ eingefügt
 
 GS 2020.103
 
+§ 57 Abs. 2, lit. a.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.101
+
 § 57 Abs. 2, lit. b.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.103
+
+§ 57 Abs. 2, lit. b.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.101
+
+§ 57 Abs. 3
 
 01.12.2020
 
@@ -2750,13 +2836,13 @@ GS 2020.103
 
 § 57 Abs. 3
 
-01.12.2020
+13.12.2022
 
-01.01.2021
+01.01.2023
 
 geändert
 
-GS 2020.103
+GS 2022.101
 
 Anhang I
 
@@ -2798,6 +2884,16 @@ Inhalt geändert
 
 GS 2021.101
 
+Anhang I
+
+13.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.101
+
 Anhang II
 
 03.12.2019
@@ -2827,6 +2923,23 @@ Anhang III
 Inhalt geändert
 
 GS 2018.084
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+28
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Anhang III
 
@@ -2872,15 +2985,7 @@ GS 2020.103
 
 GS 2017.064
 
-27
-
-* Änderungstabellen am Schluss des Erlasses
-
-310.11
-
-GS 2017.064
-
-SGS 310.11 – Anhang 1
+SGS 310.11 – Anhang 1, Stand 01.01.2023
 
 Anhang I: Kleinere Organisationseinheiten und Spezialfinanzierungen (§ 14)
 1
@@ -2889,7 +2994,6 @@ Finanz- und Kirchendirektion:
 a. Generalsekretariat:
 1. Gleichstellung für Frauen und Männer Kanton Basel-Landschaft
 b. Finanzverwaltung
-1. Fonds für regionale Infrastrukturvorhaben (neurechtlich: Spezialfinanzierung)
 c. Steuerverwaltung:
 1. Kantonale Steuern
 
@@ -2914,12 +3018,11 @@ b. Tiefbauamt:
 1. Strassen, Wasserbau, Öffentlicher Verkehr
 2. Fahrzeugwesen
 c. Hochbauamt:
-1. Schulhausfonds (neurechtlich: Spezialfinanzierung)
-2. Fonds Campus FHNW (neurechtlich: Spezialfinanzierung)
+1. Fonds Campus FHNW (neurechtlich: Spezialfinanzierung)
 
 1/2
 
-SGS 310.11 – Anhang 1
+SGS 310.11 – Anhang 1, Stand 01.01.2023
 
 d. Amt für Raumplanung:
 1. Kantonale Denkmalpflege
@@ -2931,7 +3034,7 @@ e. Amt für Umweltschutz und Energie:
 
 Sicherheitsdirektion:
 a. Amt für Militär und Bevölkerungsschutz
-1. Schutzplatzfonds (neurechtlich: Spezialfinanzierung)
+1. Spezialfinanzierung Schutzplatz
 
 5
 
@@ -2955,7 +3058,7 @@ c. Amt für Volksschulen:
 Anhang II: Fonds (§ 8 Abs. 1, § 29 Abs. 1)
 Finanz- und Kirchendirektion:
 a.
-Statistisches Amt:
+Amt für Daten und Statistik:
 1.
 Ausgleichsfonds
 2.
