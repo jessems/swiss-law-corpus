@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.18"
 title: "Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.18/versions/5031/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.18/versions/7576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4594"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la garantie de la rémunération en cas de maladie et d'accident du personnel de l'Etat
 
-du 16.09.2003 (version entrée en vigueur le 01.01.2014)
+du 16.09.2003 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -99,7 +99,7 @@ Les articles 6 et 7 sont réservés.
 
 ###### Art. 10 Financement de la garantie complète – Retenue salariale
 
-<sup>1</sup> La retenue salariale est de 1,5 ‰ du traitement brut.
+<sup>1</sup> La retenue salariale est de 2,3 ‰ du traitement brut.
 
 <sup>2</sup> La retenue salariale est effectuée sur le traitement du collaborateur ou de la collaboratrice, y compris pendant les périodes d'incapacité de travail. La retenue salariale n'est en revanche pas effectuée sur les indemnités journalières versées par la Caisse de prévoyance.
 
@@ -110,19 +110,19 @@ Les articles 6 et 7 sont réservés.
 <sup>2</sup> La Caisse de prévoyance facture chaque année au fonds:
 
 - a) le montant correspondant aux indemnités journalières qu'elle verse, déduction faite de ses propres prestations ainsi que de celles qui découlent de l'article 83 RPers;
-- b) un montant correspondant à ses frais de gestion, convenu préalablement avec la Direction des finances après consultation de la Commission consultative permanente pour les questions de personnel (ci-après: la Commission) ainsi que des partenaires reconnus selon l'article 128 LPers.
+- b) un montant correspondant à ses frais de gestion, convenu préalablement avec la Direction des finances après consultation de la Délégation du Conseil d'Etat pour les questions de personnel (ci-après: la DCEQP) ainsi que des partenaires reconnus selon l'article 128 LPers.
 
 ###### Art. 12 Financement de la garantie complète – Gestion du fonds
 
 <sup>1</sup> Le fonds est géré par la Caisse de prévoyance. Les intérêts du compte courant bancaire et, le cas échéant, des placements sont bonifiés au fonds.
 
-<sup>2</sup> La Caisse de prévoyance communique annuellement l'état du fonds à la Direction des finances, à la Commission ainsi qu'aux partenaires reconnus selon l'article 128 LPers.
+<sup>2</sup> La Caisse de prévoyance communique annuellement l'état du fonds à la Direction des finances, à la DCEQP ainsi qu'aux partenaires reconnus selon l'article 128 LPers.
 
-<sup>3</sup> L'Inspection des finances contrôle annuellement les comptes du fonds et communique son rapport à la Commission.
+<sup>3</sup> L'Inspection des finances contrôle annuellement les comptes du fonds et communique son rapport à la DCEQP.
 
 ###### Art. 13 Financement de la garantie complète – Ajustement des retenues salariales
 
-<sup>1</sup> Tous les trois ans, sur la base de l'état du fonds, la Direction des finances propose au Conseil d'Etat, après consultation de la Commission et des partenaires reconnus, le maintien ou la modification du taux des retenues salariales.
+<sup>1</sup> Tous les trois ans, sur la base de l'état du fonds, la Direction des finances propose au Conseil d'Etat, après consultation de la DCEQP, le maintien ou la modification du taux des retenues salariales.
 
 # 3 Garantie partielle de la rémunération
 
@@ -240,6 +240,11 @@ Les articles 6 et 7 sont réservés.
 | 07.11.2006 | Art. 21 | modifié | 01.01.2007 | 2006_140 |
 | 06.11.2007 | Art. 10 | modifié | 01.01.2008 | 2007_104 |
 | 24.09.2013 | Art. 10 | modifié | 01.01.2014 | 2013_074 |
+| 14.12.2021 | Art. 10 al. 1 | modifié | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 11 al. 2, b) | modifié | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 12 al. 2 | modifié | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 12 al. 3 | modifié | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 13 al. 1 | modifié | 01.01.2023 | 2021_180 |
 
 # Tableau des modifications – Par article
 
@@ -249,4 +254,9 @@ Les articles 6 et 7 sont réservés.
 | Art. 5 | modifié | 11.10.2004 | 01.10.2004 | 2004_107 |
 | Art. 10 | modifié | 06.11.2007 | 01.01.2008 | 2007_104 |
 | Art. 10 | modifié | 24.09.2013 | 01.01.2014 | 2013_074 |
+| Art. 10 al. 1 | modifié | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 11 al. 2, b) | modifié | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 12 al. 2 | modifié | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 12 al. 3 | modifié | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 13 al. 1 | modifié | 14.12.2021 | 01.01.2023 | 2021_180 |
 | Art. 21 | modifié | 07.11.2006 | 01.01.2007 | 2006_140 |

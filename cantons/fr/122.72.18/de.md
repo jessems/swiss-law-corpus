@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.18"
 title: "Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.18/versions/5031/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.18/versions/7576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4594"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall
 
-vom 16.09.2003 (Fassung in Kraft getreten am 01.01.2014)
+vom 16.09.2003 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -99,7 +99,7 @@ Die Artikel 6 und 7 bleiben vorbehalten.
 
 ###### Art. 10 Finanzierung der vollständigen Lohngarantie – Lohnrückbehalt
 
-<sup>1</sup> Der Lohnrückbehalt beträgt 1,5 ‰ des Bruttogehalts.
+<sup>1</sup> Der Lohnrückbehalt beträgt 2,3 ‰ des Bruttogehalts.
 
 <sup>2</sup> Der Lohnrückbehalt wird auf dem Gehalt der Mitarbeiterinnen und Mitarbeiter vorgenommen, auch während der Dauer einer Arbeitsunfähigkeit. Der Lohnrückbehalt wird jedoch nicht von den Taggeldern der Pensionskasse abgezogen.
 
@@ -110,19 +110,19 @@ Die Artikel 6 und 7 bleiben vorbehalten.
 <sup>2</sup> Die Pensionskasse belastet dem Fonds jedes Jahr:
 
 - a) den Betrag der von ihr ausgerichteten Taggelder, abzüglich ihrer eigenen Leistungen sowie der Leistungen, die sich aus Artikel 83 StPR ergeben;
-- b) einen Betrag für ihre Verwaltungskosten, der nach Anhören der ständigen beratenden Kommission für Personalfragen (die Kommission) und der nach Artikel 128 StPG anerkannten Partner im Voraus mit der Finanzdirektion vereinbart wird.
+- b) einen Betrag für ihre Verwaltungskosten, der nach Anhören der Delegation des Staatsrats für das Personalwesen (die Delegation für das Personalwesen) und der nach Artikel 128 StPG anerkannten Partner im Voraus mit der Finanzdirektion vereinbart wird.
 
 ###### Art. 12 Finanzierung der vollständigen Lohngarantie – Fondsverwaltung
 
 <sup>1</sup> Der Fonds wird von der Pensionskasse verwaltet. Die Zinsen des Bankkontokorrents und gegebenenfalls der Kapitalanlagen werden dem Fonds gutgeschrieben.
 
-<sup>2</sup> Die Pensionskasse informiert die Finanzdirektion, die Kommission sowie die nach Artikel 128 StPG anerkannten Partner jedes Jahr über den Vermögensstand des Fonds.
+<sup>2</sup> Die Pensionskasse informiert die Finanzdirektion, die Delegation für das Personalwesen sowie die nach Artikel 128 StPG anerkannten Partner jedes Jahr über den Vermögensstand des Fonds.
 
-<sup>3</sup> Das Finanzinspektorat kontrolliert jährlich die Rechnung des Fonds und teilt der Kommission seinen Bericht mit.
+<sup>3</sup> Das Finanzinspektorat kontrolliert jährlich die Rechnung des Fonds und teilt der Delegation für das Personalwesen seinen Bericht mit.
 
 ###### Art. 13 Finanzierung der vollständigen Lohngarantie – Anpassung des Lohnrückbehalts
 
-<sup>1</sup> Die Finanzdirektion beantragt dem Staatsrat alle drei Jahre anhand des Vermögensstandes des Fonds nach Stellungnahme der Kommission und der anerkannten Partner die Beibehaltung oder die Änderung des Satzes für den Lohnrückbehalt.
+<sup>1</sup> Die Finanzdirektion beantragt dem Staatsrat alle drei Jahre anhand des Vermögensstandes des Fonds nach Stellungnahme der Delegation für das Personalwesen und der anerkannten Partner die Beibehaltung oder die Änderung des Satzes für den Lohnrückbehalt.
 
 # 3 Teil-Lohngarantie
 
@@ -240,6 +240,11 @@ Die Artikel 6 und 7 bleiben vorbehalten.
 | 07.11.2006 | Art. 21 | geändert | 01.01.2007 | 2006_140 |
 | 06.11.2007 | Art. 10 | geändert | 01.01.2008 | 2007_104 |
 | 24.09.2013 | Art. 10 | geändert | 01.01.2014 | 2013_074 |
+| 14.12.2021 | Art. 10 Abs. 1 | geändert | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 11 Abs. 2, b) | geändert | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 12 Abs. 2 | geändert | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 12 Abs. 3 | geändert | 01.01.2023 | 2021_180 |
+| 14.12.2021 | Art. 13 Abs. 1 | geändert | 01.01.2023 | 2021_180 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -249,4 +254,9 @@ Die Artikel 6 und 7 bleiben vorbehalten.
 | Art. 5 | geändert | 11.10.2004 | 01.10.2004 | 2004_107 |
 | Art. 10 | geändert | 06.11.2007 | 01.01.2008 | 2007_104 |
 | Art. 10 | geändert | 24.09.2013 | 01.01.2014 | 2013_074 |
+| Art. 10 Abs. 1 | geändert | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 11 Abs. 2, b) | geändert | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 12 Abs. 2 | geändert | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 12 Abs. 3 | geändert | 14.12.2021 | 01.01.2023 | 2021_180 |
+| Art. 13 Abs. 1 | geändert | 14.12.2021 | 01.01.2023 | 2021_180 |
 | Art. 21 | geändert | 07.11.2006 | 01.01.2007 | 2006_140 |
