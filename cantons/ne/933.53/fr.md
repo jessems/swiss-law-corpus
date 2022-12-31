@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.53"
 title: "Règlement d’exécution de la loi d’introduction de la loi fédérale sur les jeux d’argent"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194367/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33302"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi d’introduction de la loi fédérale sur
 les jeux d’argent (RELILJAr)
 
 État au
-1er janvier 2021
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi d’introduction de la loi fédérale sur les jeux d’argent (LILJAr), du 26 mai
@@ -30,8 +30,9 @@ arrête :
 
 Organisation
 
-Article premier 1Le Département de l’économie et de l’action sociale (ciaprès : le département) est chargé de la mise en œuvre générale de la
-législation sur les jeux d’argent.
+Article premier2) 1Le Département de l’économie, de la sécurité et de la
+culture (ci-après : le département) est chargé de la mise en œuvre générale de
+la législation sur les jeux d’argent.
 2
 
 Le département auquel est rattachée la police du commerce est chargé de
@@ -40,16 +41,20 @@ surveillance des maisons de jeu.
 Organes de
 répartition
 
-Art. 2 1Les commissions de répartition pour les contributions destinées au
-domaine du sport d’une part et les contributions destinées à la culture, au social,
-au sport handicap et aux autres domaines de l’utilité publique d’autre part sont
-chargées de la répartition du 90% de la part des bénéfices d'exploitation de la
-Loterie romande attribuée au canton en l’affectant à des buts d’utilité publique.
-Le Conseil d’État est chargé de la répartition du 10% restant. Il affecte cette
-part à des manifestations publiques, uniques ou récurrentes, ayant une portée
-touristique et générant des retombées importantes. En cas de circonstances
-exceptionnelles, notamment en cas d’absence de demandes de soutien pour de
-telles manifestations, il peut s’écarter de ce cadre.
+Art. 23) 1Les commissions de répartition pour les contributions destinées au
+domaine du sport d’une part et les contributions destinées aux autres domaines
+de l’utilité publique, soit l’action sociale, les personnes âgées, la jeunesse et
+l’éducation, la santé et le handicap, la culture, la formation et la recherche, la
+conservation du patrimoine, l’environnement, la promotion, le tourisme et le
+développement, d’autre part sont chargées de la répartition du 90% de la part
+des bénéfices d'exploitation de la Loterie Romande attribuée au canton en
+l’affectant à des buts d’utilité publique.
+Le Conseil d’État est chargé de la répartition du 10% restant de la part des
+bénéfices d’exploitation de la Loterie Romande attribuée au canton. Il affecte
+cette part à des manifestations publiques, uniques ou récurrentes, ayant une
+portée touristique et générant des retombées importantes. En cas de
+circonstances exceptionnelles, notamment en cas d’absence de demandes de
+soutien pour de telles manifestations, il peut s’écarter de ce cadre.
 2
 
 3
@@ -60,6 +65,18 @@ Collaboration
 
 Art. 3 1Les présidences des commissions de répartition ainsi que de la
 commission consultative et la cheffe ou le chef de département se rencontrent
+FO 2020 No 52
+1) RSN 933.52
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+3) Teneur selon A du 9 janvier 2023 (FO 2023 N° 2) avec effet au 1er janvier 2023
+
+1
+
+933.53
 au moins une fois par année pour procéder à un échange d’informations en
 relation avec la répartition de la part des bénéfices attribuée au canton.
 En cas de survenance d’un différend quant à la compétence d’une commission
@@ -70,12 +87,6 @@ département peut être appelé-e à arbitrer.
 Membres des
 commissions
 
-FO 2020 No 52
-1) RSN 933.52
-
-1
-
-933.53
 Art. 4 1La commission LORO est composée d’au maximum neuf membres
 avec voix délibérative et de deux représentant-e-s de l’État avec voix
 consultative.
@@ -94,7 +105,7 @@ notamment s’il y a renouvellement en cours de législature, limite d’âge, e
 les membres sortants peuvent être reconduits au maximum deux fois.
 Organisation
 
-Art. 5 1Les commissions de répartition s’organisent librement ; elles peuvent
+Art. 54) 1Les commissions de répartition s’organisent librement ; elles peuvent
 se doter d’un comité. Si elles délèguent des tâches décisionnelles à ce comité,
 les représentant-e-s de l’État doivent pouvoir y participer avec voix consultative.
 2
@@ -105,7 +116,13 @@ durable.
 3
 
 Les règlements internes des commissions de répartition spécifient les
-conditions de rémunération et de défraiement des membres de celles-ci.
+conditions de rémunération et de défraiement des membres de celles-ci et sont
+ratifiés par le Conseil d’État.
+4
+
+Les frais de fonctionnement des organes cantonaux de répartition sont couverts
+par la part des bénéfices de la Loterie Romande revenant à leurs domaines
+respectifs.
 Audit
 
 Art. 6 Les commissions de répartition font auditer leurs comptes par le contrôle
@@ -115,11 +132,14 @@ Surveillance
 
 Art. 7 Les commissions de répartition remettent au Conseil d’État les comptes
 annuels ainsi que le rapport d’audit du CCF.
+Lorsqu’un-e requérant-e sollicite un soutien d’un montant supérieur à
+300'000 francs, elle ou il est tenu-e de joindre à sa demande une
+recommandation délivrée par le département.
 
-Recommandations Art. 8 1Lorsqu’un-e requérant-e sollicite un soutien d’un montant supérieur à
+Recommandations Art. 85)
 
-200'000 francs, elle ou il est tenu de joindre à sa demande une recommandation
-délivrée par l’État.
+1
+
 2
 
 Elle ou il sollicite la recommandation auprès du département, qui consulte les
@@ -132,6 +152,16 @@ plusieurs années.
 
 La recommandation ne lie pas la commission de répartition, qui statue en toute
 indépendance.
+
+4)
+5)
+
+2
+
+Teneur selon A du 9 janvier 2023 (FO 2023 N° 2) avec effet au 1er janvier 2023
+Teneur selon A du 9 janvier 2023 (FO 2023 N° 2) avec effet au 1er janvier 2023
+
+933.53
 Ratification des
 attributions
 
@@ -150,37 +180,44 @@ Conseil d’État
 1. commission
 consultative
 
-2
-
 Art. 10 Le Conseil d’État nomme une commission consultative pour les
 attributions LoRo cantonales, composée de quatre représentant-e-s de l’État,
 d’un-e représentant-e de Tourisme neuchâtelois et deux représentant-e-s de
 chacune des deux commissions de répartition. Elle est présidée par un-e des
-
-933.53
 membres représentant l’État et son secrétariat est assuré par le secrétariat
 général du département.
+
 2. procédure
 
-Art. 11 1La demande de soutien, accompagnée de tous les documents utiles,
-doit être déposée auprès du secrétariat général du département jusqu’à la fin du
-mois de janvier pour un traitement au deuxième trimestre et jusqu’à la fin du
-mois de juillet pour un traitement au quatrième trimestre :
-a) Pour les manifestations uniques : au plus tard une année avant la
-manifestation ; ce délai peut être réduit avant la manifestation lorsque la
-tenue de la manifestation est décidée moins d’une année avant la date
-retenue ;
-b) Pour les manifestations récurrentes : au plus tard huit mois avant la
-manifestation.
+Art. 116)
+année.
+
+Le Conseil d’État statue sur les demandes de soutien quatre fois par
+
+1
+
 2
 
-Elle est soumise à la commission consultative pour les attributions LoRo
-cantonales qui siège au début du deuxième trimestre et au début du quatrième
-trimestre pour préaviser les demandes déposées.
+La demande de soutien, accompagnée de tous les documents utiles, doit être
+déposée auprès du secrétariat général du département. Les délais à respecter
+sont les suivants :
+a) pour les manifestations uniques : au plus tard huit mois avant la
+manifestation ; ce délai peut exceptionnellement être réduit ;
+b) pour les manifestations récurrentes : au plus tard six mois avant la
+manifestation.
 3
+
+Elle est soumise à la commission consultative pour les attributions LoRo
+cantonales pour préaviser les demandes déposées.
+4
 
 Le suivi administratif et financier est assuré par le secrétariat général du
 département.
+Émolument
+
+Art. 11a7) Le département perçoit un émolument pour la surveillance des
+commissions de répartition.
+
 Disposition
 transitoire
 
@@ -200,6 +237,15 @@ des dossiers est fixée à la fin du mois d’avril pour un traitement au troisi
 trimestre et le délai d’une année est réduit à huit mois.
 4
 
+6)
+7)
+
+Teneur selon A du 9 janvier 2023 (FO 2023 N° 2) avec effet au 1er janvier 2023
+Introduit par A du 9 janvier 2023 (FO 2023 N° 2) avec effet au 1er janvier 2023
+
+3
+
+933.53
 En 2021, le Conseil d’État verse 500'000 francs à la commission LORO et
 250'000 francs à la commission LORO-Sport. Il prélève ces montants dans le
 fonds pour les attributions LORO cantonales.
@@ -213,7 +259,7 @@ Art. 13 La modification du droit en vigueur figure en annexe.
 Abrogation
 
 Art. 14 L’arrêté concernant la répartition de la part des bénéfices de la Loterie
-Romande en faveur du sport (ARLoS), du 15 août 20122), est abrogé.
+Romande en faveur du sport (ARLoS), du 15 août 20128), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -225,11 +271,11 @@ des articles 8 et 14 qui entrent en vigueur le 1er janvier 2022.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+8)
+
+4
 
 FO 2021 N° 34
-
-3
 
 933.53
 ANNEXE
@@ -284,7 +330,7 @@ c) le montant de la mise de départ ;
 d) les dates et les horaires du tournoi et le nombre de tournois par jour ;
 e) le montant de la taxe de participation.
 
-4
+5
 
 933.53
 En sus des documents exigés par la législation fédérale et l’article 8, la
@@ -337,4 +383,4 @@ loteries.
 Art. 63
 Abrogé.
 
-5
+6
