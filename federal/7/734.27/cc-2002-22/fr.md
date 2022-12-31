@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT)"
 short: "OIBT"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-22-20220701-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-22-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations électriques à basse tension
 
 (Ordonnance sur les installations à basse tension, OIBT)
 
-du 7 novembre 2001 (Etat le 1<sup>er</sup> juillet 2022)
+du 7 novembre 2001 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -162,11 +162,11 @@ Lorsqu’une entreprise emploie le responsable technique à temps partiel, l’a
 
 <sup>1</sup> Les entreprises doivent affecter à la surveillance technique au moins un responsable technique à plein temps pour 20 personnes occupées à des travaux d’installation.
 
-<sup>2</sup> Si une entreprise occupe plus de 20 personnes à des travaux d’installation, un responsable technique à plein temps peut superviser au maximum trois personnes habilitées au sens de l’art. 27, al. 1, à effectuer les contrôles d’installations et travaillant à plein temps; ces personnes peuvent à leur tour surveiller 10 personnes au maximum chacune.
+<sup>2</sup> Une entreprise peut affecter tout responsable technique à la supervision d’au maximum trois personnes habilitées, au sens de l’art. 27, al. 1, à effectuer les contrôles d’installations; ces personnes peuvent à leur tour surveiller 10 personnes au maximum chacune.[^20]
 
 <sup>3</sup> À l’instar de l’entreprise, les succursales sont tenues de respecter les exigences visées à l’al. 1. Elles peuvent s’organiser conformément à l’al. 2.
 
-###### Art. 10a[^20] Exécution de travaux d’installation par l’entreprise elle-même
+###### Art. 10a[^21] Exécution de travaux d’installation par l’entreprise elle-même
 
 <sup>1</sup>
 
@@ -187,7 +187,7 @@ Les entreprises ne peuvent confier l’exécution des travaux d’installation q
 
 <sup>7</sup> L’Inspection statue sur l’équivalence des diplômes de formation.
 
-###### Art. 10b[^21] Recours à d’autres entreprises ou à des particuliers
+###### Art. 10b[^22] Recours à d’autres entreprises ou à des particuliers
 
 <sup>1</sup>
 
@@ -202,13 +202,13 @@ Les entreprises disposant d’une autorisation d’installer au sens de l’art.
 
 ###### Art. 11 Autorisation temporaire
 
-<sup>1</sup> Si une entreprise n’emploie momentanément aucune personne du métier, l’Inspection peut lui accorder une autorisation temporaire si elle emploie au moins une personne autorisée à contrôler ou une personne remplissant les conditions requises pour l’octroi d’une autorisation pour des travaux effectués sur des installations propres à l’entreprise (art. 13). L’autorisation temporaire mentionnera cette personne.[^22]
+<sup>1</sup> Si une entreprise n’emploie momentanément aucune personne du métier, l’Inspection peut lui accorder une autorisation temporaire si elle emploie au moins une personne autorisée à contrôler ou une personne remplissant les conditions requises pour l’octroi d’une autorisation pour des travaux effectués sur des installations propres à l’entreprise (art. 13). L’autorisation temporaire mentionnera cette personne.[^23]
 
 <sup>2</sup> L’autorisation temporaire est valable six mois; elle peut être prolongée de six mois au plus.
 
 <sup>3</sup> L’Inspection surveille tout spécialement les travaux d’installation des entreprises au bénéfice d’une autorisation temporaire. Les frais sont à la charge du titulaire de l’autorisation.
 
-## Section 3[^23] Autorisations d’installer limitées
+## Section 3[^24] Autorisations d’installer limitées
 
 ###### Art. 12 Types d’autorisation
 
@@ -256,8 +256,8 @@ Le titulaire de l’autorisation fait en sorte que:
 
 L’autorisation pour l’exécution de travaux sur des installations nécessitant des connaissances spéciales, notamment sur les dispositifs d’alarme, les monte-charges, les bandes transporteuses, les enseignes lumineuses, les installations photovoltaïques, les installations d’accumulateurs fixes, les systèmes d’alimentation en électricité sans coupure et les bateaux, est accordée à une entreprise si les membres du personnel chargés d’exécuter les travaux:
 
-- a.[^24] remplissent les conditions requises pour l’octroi d’une autorisation d’effectuer des travaux sur des installations propres à l’entreprise (art. 13, al. 1) et peuvent justifier d’une activité pratique de trois ans sur de telles installations, sous la surveillance d’une personne du métier ou sous la direction d’une personne ayant réussi l’examen correspondant de l’Inspection, ou
-- b.[^25]
+- a.[^25] remplissent les conditions requises pour l’octroi d’une autorisation d’effectuer des travaux sur des installations propres à l’entreprise (art. 13, al. 1) et peuvent justifier d’une activité pratique de trois ans sur de telles installations, sous la surveillance d’une personne du métier ou sous la direction d’une personne ayant réussi l’examen correspondant de l’Inspection, ou
+- b.[^26]
   ont réussi un examen organisé par l’Inspection et:
   - 1. peuvent justifier d’une activité pratique de trois ans sur de telles installations, sous la direction d’une personne titulaire de l’autorisation, ou
   - 2. ont achevé une formation spécifique, déterminée par l’Inspection, portant sur de telles installations.
@@ -266,7 +266,7 @@ L’autorisation pour l’exécution de travaux sur des installations nécessita
 
 <sup>3</sup> L’art. 13, al. 4, let. a et b, s’applique par analogie.
 
-<sup>4</sup> Les membres du personnel qui ne sont pas mentionnés dans l’autorisation sont autorisés à effectuer des travaux de maintenance et de réparation sur des dispositifs d’alarme, des monte-charges, des bandes transporteuses et des bateaux s’ils ont suivi, au sein de l’entreprise ou d’un centre de formation agréé, un cours sur la sécurité électrique reconnu par l’Inspection de 40 leçons au minimum sur des travaux de ce type effectué sur les installations concernées. Les travaux de ce type se terminent par un contrôle. Ce contrôle doit être documenté.[^26]
+<sup>4</sup> Les membres du personnel qui ne sont pas mentionnés dans l’autorisation sont autorisés à effectuer des travaux de maintenance et de réparation sur des dispositifs d’alarme, des monte-charges, des bandes transporteuses et des bateaux s’ils ont suivi, au sein de l’entreprise ou d’un centre de formation agréé, un cours sur la sécurité électrique reconnu par l’Inspection de 40 leçons au minimum sur des travaux de ce type effectué sur les installations concernées. Les travaux de ce type se terminent par un contrôle. Ce contrôle doit être documenté.[^27]
 
 ###### Art. 15 Autorisation de raccordement
 
@@ -281,20 +281,20 @@ L’autorisation de raccordement est accordée à une entreprise si les membres 
 
 <sup>3</sup> L’art. 13, al. 4, let. a et b, s’applique par analogie.
 
-<sup>4</sup> Les membres du personnel qui ne sont pas mentionnés dans l’autorisation sont autorisés à effectuer des travaux de maintenance et de réparation sur des éléments essentiels du fonctionnement d’installations des domaines sanitaire, du chauffage, de la réfrigération, de la ventilation et de la climatisation qui sont directement raccordés aux commandes de l’installation en aval d’un interrupteur principal, s’ils ont suivi, au sein de l’entreprise ou d’un centre de formation agréé, un cours sur la sécurité électrique reconnu par l’Inspection de 40 leçons au minimum sur des travaux de ce type effectué sur les installations concernées. Les travaux de ce type se terminent par un contrôle. Ce contrôle doit être documenté.[^27]
+<sup>4</sup> Les membres du personnel qui ne sont pas mentionnés dans l’autorisation sont autorisés à effectuer des travaux de maintenance et de réparation sur des éléments essentiels du fonctionnement d’installations des domaines sanitaire, du chauffage, de la réfrigération, de la ventilation et de la climatisation qui sont directement raccordés aux commandes de l’installation en aval d’un interrupteur principal, s’ils ont suivi, au sein de l’entreprise ou d’un centre de formation agréé, un cours sur la sécurité électrique reconnu par l’Inspection de 40 leçons au minimum sur des travaux de ce type effectué sur les installations concernées. Les travaux de ce type se terminent par un contrôle. Ce contrôle doit être documenté.[^28]
 
 ## Section 4 Travaux d’installation sans autorisation
 
 ###### Art. 16
 
-<sup>1</sup> Ne doivent pas demander d’autorisation les personnes du métier visées à l’art. 8, les personnes autorisées à contrôler visées à l’art. 27, al. 1, ainsi que les installateurs-électriciens CFC, pour les travaux d’installation dans les locaux d’habitation et les locaux annexes qu’ils habitent ou dont ils sont propriétaires.[^28]
+<sup>1</sup> Ne doivent pas demander d’autorisation les personnes du métier visées à l’art. 8, les personnes autorisées à contrôler visées à l’art. 27, al. 1, ainsi que les installateurs-électriciens CFC, pour les travaux d’installation dans les locaux d’habitation et les locaux annexes qu’ils habitent ou dont ils sont propriétaires.[^29]
 
 <sup>2</sup>
 
 L’autorisation n’est en outre pas nécessaire pour:
 
 - a. l’installation de prises et d’interrupteurs effectuée sur des équipements existants dans le logement occupé en propre ou les locaux annexes à celui-ci sur des circuits terminaux monophasés précédés d’un coupe-surintensité divisionnaire, à condition que les installations soient protégées par un disjoncteur à courant différentiel-résiduel de 30 mA au maximum;
-- b. le raccordement ou le débranchement des luminaires ou le remplacement des interrupteurs dans le logement occupé en propre ou les locaux annexes à celui-ci.[^29]
+- b. le raccordement ou le débranchement des luminaires ou le remplacement des interrupteurs dans le logement occupé en propre ou les locaux annexes à celui-ci.[^30]
 
 <sup>3</sup> Les installations électriques selon les al. 1 et 2, let. a, doivent être contrôlées par le titulaire d’une autorisation. Cette personne remettra une attestation de contrôle au propriétaire de l’installation.
 
@@ -307,7 +307,7 @@ L’autorisation n’est en outre pas nécessaire pour:
 L’autorisation générale d’installer accordée à une entreprise indique:
 
 - a. le titulaire de l’autorisation;
-- b.[^30] le responsable technique et son taux d’occupation ainsi que les personnes autorisées à contrôler visées à l’art. 10, al. 2, et
+- b.[^31] le responsable technique et son taux d’occupation ainsi que les personnes autorisées à contrôler visées à l’art. 10, al. 2, et
 - c. les autres personnes compétentes ayant le droit de signature vis-à-vis des exploitants du réseau.
 
 <sup>2</sup>
@@ -316,7 +316,7 @@ Les autorisations d’installer limitées indiquent:
 
 - a. le titulaire de l’autorisation;
 - b. la personne qui possède les connaissances professionnelles requises pour l’autorisation, et
-- c. la nature et l’ampleur des travaux d’installation autorisés ainsi que, le cas échéant, les équipements et les installations auxquels se rapporte l’autorisation.[^31]
+- c. la nature et l’ampleur des travaux d’installation autorisés ainsi que, le cas échéant, les équipements et les installations auxquels se rapporte l’autorisation.[^32]
 
 <sup>3</sup> Les autorisations pour les travaux d’installation à l’intérieur de l’entreprise indiquent en outre l’organisme d’inspection accrédité qui assure le suivi technique selon l’art. 13, al. 4.
 
@@ -337,7 +337,7 @@ L’autorisation d’installer est révoquée si:
 - a. les conditions d’octroi ne sont plus remplies;
 - b. malgré un avertissement, le titulaire de l’autorisation ou son personnel enfreignent gravement la présente ordonnance.
 
-<sup>3</sup> L’Inspection rend publique la révocation d’une autorisation d’installer.[^32]
+<sup>3</sup> L’Inspection rend publique la révocation d’une autorisation d’installer.[^33]
 
 ###### Art. 20 Registre des autorisations d’installer
 
@@ -349,7 +349,7 @@ L’autorisation d’installer est révoquée si:
 
 <sup>1</sup> L’Inspection organise des examens prescrits pour l’obtention des autorisations d’installer limitées (art. 13, al. 1, let. c, 14, al. 1, let. b et 15, al. 3).
 
-<sup>2</sup> Le DETEC règle les exigences de l’examen en collaboration avec les Ortra.[^33]
+<sup>2</sup> Le DETEC règle les exigences de l’examen en collaboration avec les Ortra.[^34]
 
 # Chapitre 3 Exécution des travaux d’installation
 
@@ -365,17 +365,17 @@ En règle générale, les travaux sur des installations électriques ne doivent 
 - d. mettre en court-circuit et à la terre, s’il existe un danger de tension induite ou de retour de tension;
 - e. protéger des parties voisines restées sous tension.
 
-<sup>2</sup> Sont seuls autorisés à travailler sur des installations électriques sous tension les installateurs-électriciens CFC ou les personnes justifiant d’une formation équivalente. Ils doivent être spécialement instruits et équipés selon les connaissances les plus récentes pour l’exécution de tels travaux.[^34]
+<sup>2</sup> Sont seuls autorisés à travailler sur des installations électriques sous tension les installateurs-électriciens CFC ou les personnes justifiant d’une formation équivalente. Ils doivent être spécialement instruits et équipés selon les connaissances les plus récentes pour l’exécution de tels travaux.[^35]
 
 <sup>3</sup> Les travaux sur des installations électriques sous tension doivent être effectués par deux personnes. L’une d’elles sera désignée comme responsable.
 
-###### Art. 23[^35] Obligation d’annoncer en cas d’autorisation générale d’installer
+###### Art. 23[^36] Obligation d’annoncer en cas d’autorisation générale d’installer
 
 <sup>1</sup> Les titulaires d’une autorisation d’installer, générale ou temporaire, ont l’obligation d’annoncer les travaux d’installation au gestionnaire du réseau à basse tension auquel l’installation électrique est reliée avant que ceux-ci ne débutent.
 
 <sup>2</sup> L’Inspection peut accorder ou ordonner des exceptions à l’obligation d’annoncer.
 
-###### Art. 24[^36] Première vérification et contrôle final propre à l’entreprise
+###### Art. 24[^37] Première vérification et contrôle final propre à l’entreprise
 
 <sup>1</sup> Une première vérification doit être effectuée avant la mise en service d’une installation électrique ou de parties de l’installation électrique, parallèlement à la construction. Cette première vérification doit être consignée dans un procès-verbal.
 
@@ -390,21 +390,21 @@ Un contrôle final propre à l’entreprise doit être effectué avant la remise
 
 <sup>4</sup> Les personnes qui effectuent le contrôle final doivent consigner les résultats de celui-ci dans un rapport de sécurité (art. 37).
 
-<sup>5</sup> Le rapport de sécurité doit être remis au propriétaire par le titulaire de l’autorisation d’installer générale ou temporaire. Le procès-verbal de la première vérification suffit pour les travaux auxquels l’Inspection a accordé une exception au sens de l’art. 23.[^37]
+<sup>5</sup> Le rapport de sécurité doit être remis au propriétaire par le titulaire de l’autorisation d’installer générale ou temporaire. Le procès-verbal de la première vérification suffit pour les travaux auxquels l’Inspection a accordé une exception au sens de l’art. 23.[^38]
 
 <sup>6</sup> À l’issue du contrôle final, le propriétaire de l’installation annonce au gestionnaire de réseau la fin des travaux d’installation et lui transmet le rapport de sécurité.
 
-###### Art. 25[^38] Obligation d’annonce en cas d’autorisation limitée
+###### Art. 25[^39] Obligation d’annonce en cas d’autorisation limitée
 
-<sup>1</sup> Les travaux d’installation effectués sur la base d’une autorisation limitée d’installer doivent être annoncés, avant leur exécution, au gestionnaire du réseau à basse tension auquel l’installation est reliée.[^39]
+<sup>1</sup> Les travaux d’installation effectués sur la base d’une autorisation limitée d’installer doivent être annoncés, avant leur exécution, au gestionnaire du réseau à basse tension auquel l’installation est reliée.[^40]
 
-<sup>1bis</sup> L’Inspection peut accorder ou ordonner des exceptions à l’obligation d’annoncer.[^40]
+<sup>1bis</sup> L’Inspection peut accorder ou ordonner des exceptions à l’obligation d’annoncer.[^41]
 
 <sup>2</sup> Les personnes mentionnées dans l’autorisation limitée effectuent une première vérification ou un contrôle des travaux effectués et en consignent les résultats dans un procès-verbal. Elles signent ce document et le conservent à l’attention des organes de contrôle.
 
 <sup>3</sup> Elles dressent une liste des travaux effectués.
 
-<sup>4</sup> Le titulaire d’une autorisation d’installer limitée remet au propriétaire le procès‑verbal de la première vérification ou du contrôle des travaux effectués.[^41]
+<sup>4</sup> Le titulaire d’une autorisation d’installer limitée remet au propriétaire le procès‑verbal de la première vérification ou du contrôle des travaux effectués.[^42]
 
 # Chapitre 4 Contrôle des installations
 
@@ -430,9 +430,9 @@ Les exploitants de réseaux peuvent assumer les tâches des organes de contrôle
 - a. s’ils constituent une unité organisationnelle indépendante sur les plans juridique et financier, ou
 - b. s’ils accomplissent des contrôles techniques d’installations électriques comme organe de contrôle indépendant ou organisme d’inspection accrédité uniquement sur des installations électriques, qui ne sont pas alimentées par leurs réseaux à basse tension. Dans ce cas, une comptabilité séparée doit être tenue pour le contrôle technique.
 
-<sup>4</sup> L’accréditation des organismes d’inspection est régie par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^42]. Le DETEC peut fixer les exigences techniques relatives à l’accréditation; il consulte à cet effet l’Inspection et les organisations professionnelles.
+<sup>4</sup> L’accréditation des organismes d’inspection est régie par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^43]. Le DETEC peut fixer les exigences techniques relatives à l’accréditation; il consulte à cet effet l’Inspection et les organisations professionnelles.
 
-###### Art. 27[^43] Autorisation de contrôler
+###### Art. 27[^44] Autorisation de contrôler
 
 <sup>1</sup>
 
@@ -467,9 +467,9 @@ L’autorisation de contrôler est révoquée lorsque:
 - a. les conditions d’octroi ne sont plus remplies;
 - b. malgré un avertissement, le titulaire ou son personnel, enfreignent gravement la présente ordonnance.
 
-<sup>3</sup> L’autorisation de contrôler accordée à une entreprise s’éteint lorsque celle-ci n’emploie plus de personnel disposant des connaissances techniques exigées.[^44]
+<sup>3</sup> L’autorisation de contrôler accordée à une entreprise s’éteint lorsque celle-ci n’emploie plus de personnel disposant des connaissances techniques exigées.[^45]
 
-<sup>4</sup> L’Inspection rend publique la révocation d’une autorisation de contrôler.[^45]
+<sup>4</sup> L’Inspection rend publique la révocation d’une autorisation de contrôler.[^46]
 
 ###### Art. 29 Registre des autorisations de contrôler
 
@@ -487,7 +487,7 @@ Celui qui a participé à la conception, à l’exécution, à la modification o
 
 ## Section 2 Compétences et tâches des organes de contrôle
 
-###### Art. 32[^46] Contrôles techniques
+###### Art. 32[^47] Contrôles techniques
 
 <sup>1</sup> Les organes de contrôle indépendants et les organismes d’inspection accrédités effectuent des contrôles techniques sur mandat des propriétaires d’installations électriques et établissent les rapports de sécurité correspondants.
 
@@ -502,13 +502,13 @@ Les activités prévues à l’al. 1 doivent être exécutées uniquement par de
 
 <sup>4</sup> Les compétences en matière de contrôle des installations électriques et les périodes de contrôle sont définies dans l’annexe.
 
-###### Art. 33[^47] Tâches des exploitants de réseaux
+###### Art. 33[^48] Tâches des exploitants de réseaux
 
 <sup>1</sup> Les gestionnaires de réseau veillent à ce que les rapports de sécurité concernant les installations électriques alimentées par leurs réseaux à basse tension soient déposés, pour autant que cette tâche de surveillance ne relève pas de la compétence de l’Inspection conformément à l’art. 34, al. 3.
 
-<sup>1bis</sup> Ils annoncent à l’Inspection l’achèvement des installations de production d’énergie reliées à leur réseau de distribution à basse tension dans les 14 jours à compter du dépôt des rapports de sécurité visés à l’art. 35, al. 3.[^48]
+<sup>1bis</sup> Ils annoncent à l’Inspection l’achèvement des installations de production d’énergie reliées à leur réseau de distribution à basse tension dans les 14 jours à compter du dépôt des rapports de sécurité visés à l’art. 35, al. 3.[^49]
 
-<sup>1ter</sup> L’Inspection peut accorder ou ordonner des exceptions à l’obligation d’annoncer.[^49]
+<sup>1ter</sup> L’Inspection peut accorder ou ordonner des exceptions à l’obligation d’annoncer.[^50]
 
 <sup>2</sup> Ils vérifient sporadiquement l’exactitude des rapports de sécurité et ordonnent, le cas échéant, les mesures nécessaires pour remédier aux insuffisances constatées.
 
@@ -529,13 +529,13 @@ Ils tiennent un registre des installations électriques qu’ils alimentent; ce 
 
 ###### Art. 34 Tâches de l’Inspection
 
-<sup>1</sup> L’Inspection supervise les autres organes de contrôle, les titulaires d’une autorisation d’installer générale ou temporaire. Elle assiste les autres organes de contrôle dans la surveillance du contrôle des installations et peut ordonner des mesures nécessaires à cet effet.[^50]
+<sup>1</sup> L’Inspection supervise les autres organes de contrôle, les titulaires d’une autorisation d’installer générale ou temporaire. Elle assiste les autres organes de contrôle dans la surveillance du contrôle des installations et peut ordonner des mesures nécessaires à cet effet.[^51]
 
-<sup>2</sup> Elle contrôle les installations électriques qui ne sont contrôlées ni par un organe de contrôle indépendant ni par un organisme d’inspection accrédité.[^51]
+<sup>2</sup> Elle contrôle les installations électriques qui ne sont contrôlées ni par un organe de contrôle indépendant ni par un organisme d’inspection accrédité.[^52]
 
 <sup>3</sup> Si les contrôles techniques des installations électriques selon l’art. 32, al. 2, ont été confiés à des organismes d’inspection accrédités, l’Inspection se procure les rapports de sécurité et en vérifié ponctuellement l’exactitude. L’art. 33, al. 3 et 4, s’applique par analogie.
 
-<sup>3bis</sup> L’Inspection peut confier au titulaire d’une autorisation d’installer, sur demande de celui-ci, la gestion et la surveillance d’une liste des rapports de sécurité devant être déposés.[^52]
+<sup>3bis</sup> L’Inspection peut confier au titulaire d’une autorisation d’installer, sur demande de celui-ci, la gestion et la surveillance d’une liste des rapports de sécurité devant être déposés.[^53]
 
 <sup>4</sup> En cas de litige, l’Inspection décide si une installation est conforme aux prescriptions de la présente ordonnance.
 
@@ -548,25 +548,25 @@ Ils tiennent un registre des installations électriques qu’ils alimentent; ce 
 Lorsque le propriétaire reprend du constructeur une installation dont la période de contrôle selon l’annexe est de 20 ans, il doit présenter au gestionnaire du réseau qui lui fournit l’énergie un rapport de sécurité selon l’art. 37 qui établit que l’installation remplit les conditions suivantes:
 
 - a. elle est conforme aux prescriptions de la présente ordonnance et aux règles de la technique;
-- b. elle a été contrôlée selon l’art 24.[^53]
+- b. elle a été contrôlée selon l’art 24.[^54]
 
 <sup>2</sup> S’il s’agit d’une installation de production d’énergie au sens de l’art. 2, al. 1, let. c, non connectée à un réseau de distribution à basse tension pour l’injection dans une installation fixe, le propriétaire remet le rapport de sécurité à l’Inspection lors de la mise en service.
 
-<sup>3</sup> Lorsque le propriétaire reprend du constructeur une installation de production d’énergie au sens de l’art. 2, al. 1, let. c, reliée à un réseau de distribution à basse tension, il fait faire, dans les 2 mois à compter de la réception de l’installation, un contrôle de réception de celle-ci par un organisme indépendant de l’installateur ou par un organisme d’inspection accrédité. Il remet dans le même délai le rapport de sécurité au gestionnaire de réseau ou, dans le cas d’installations visées à l’art. 32, al. 2, à l’Inspection.[^54]
+<sup>3</sup> Lorsque le propriétaire reprend du constructeur une installation de production d’énergie au sens de l’art. 2, al. 1, let. c, reliée à un réseau de distribution à basse tension, il fait faire, dans les 2 mois à compter de la réception de l’installation, un contrôle de réception de celle-ci par un organisme indépendant de l’installateur ou par un organisme d’inspection accrédité. Il remet dans le même délai le rapport de sécurité au gestionnaire de réseau ou, dans le cas d’installations visées à l’art. 32, al. 2, à l’Inspection.[^55]
 
-<sup>4</sup> Lorsque le propriétaire reprend du constructeur une installation électrique dont la période de contrôle selon l’annexe est inférieure à 20 ans, il fait faire, dans les 6 mois à compter de la réception de l’installation, un contrôle de réception par un organisme indépendant ou par un organisme d’inspection accrédité. Il remet dans le même délai le rapport de sécurité au gestionnaire de réseau ou, dans le cas d’installations visées l’art. 32, al. 2, à l’Inspection.[^55]
+<sup>4</sup> Lorsque le propriétaire reprend du constructeur une installation électrique dont la période de contrôle selon l’annexe est inférieure à 20 ans, il fait faire, dans les 6 mois à compter de la réception de l’installation, un contrôle de réception par un organisme indépendant ou par un organisme d’inspection accrédité. Il remet dans le même délai le rapport de sécurité au gestionnaire de réseau ou, dans le cas d’installations visées l’art. 32, al. 2, à l’Inspection.[^56]
 
 ###### Art. 36 Rapports périodiques
 
 <sup>1</sup> Six mois au moins avant l’expiration d’une période de contrôle, les exploitants de réseaux invitent par écrit les propriétaires des installations qu’ils alimentent à présenter un rapport de sécurité selon l’art. 37 avant la fin de la période de contrôle.
 
-<sup>1bis</sup> Les représentants de regroupements dans le cadre de la consommation propre (art. 18, al. 1, let. a, de l’ordonnance du 1er novembre 2017 sur l’énergie[^56]) communiquent à l’exploitant du réseau l’identité des propriétaires des installations électriques utilisées au sein du regroupement. Les propriétaires soutiennent les représentants en conséquence et leur signalent notamment tout changement de propriétaire.[^57]
+<sup>1bis</sup> Les représentants de regroupements dans le cadre de la consommation propre (art. 18, al. 1, let. a, de l’ordonnance du 1er novembre 2017 sur l’énergie[^57]) communiquent à l’exploitant du réseau l’identité des propriétaires des installations électriques utilisées au sein du regroupement. Les propriétaires soutiennent les représentants en conséquence et leur signalent notamment tout changement de propriétaire.[^58]
 
-<sup>2</sup> Six mois au moins avant l’expiration de la période de contrôle, l’Inspection invite par écrit les propriétaires d’installations spéciales visées à l’annexe, ch. 1, ainsi que les propriétaires d’installations de production d’énergie visées à l’art. 35, al. 2, à présenter le rapport de sécurité.[^58]
+<sup>2</sup> Six mois au moins avant l’expiration de la période de contrôle, l’Inspection invite par écrit les propriétaires d’installations spéciales visées à l’annexe, ch. 1, ainsi que les propriétaires d’installations de production d’énergie visées à l’art. 35, al. 2, à présenter le rapport de sécurité.[^59]
 
 <sup>3</sup> Le délai peut être prorogé d’une année, au plus, après l’expiration de la période de contrôle fixée. Si le rapport de sécurité n’est pas présenté dans le délai malgré deux rappels, l’exploitant de réseau confie l’exécution du contrôle périodique à l’Inspection.
 
-<sup>3bis</sup> L’Inspection invite par écrit les titulaires d’une autorisation pour des travaux effectués sur des installations propres à l’entreprise visés à l’art. 13 à fournir une attestation de l’organisme d’inspection accrédité choisi par leurs soins au moins six mois avant l’expiration de chaque troisième période de contrôle; les titulaires d’une autorisation d’installer limitée visée aux art. 14 et 15 doivent fournir cette attestation avant l’expiration de chaque période de contrôle.[^59]
+<sup>3bis</sup> L’Inspection invite par écrit les titulaires d’une autorisation pour des travaux effectués sur des installations propres à l’entreprise visés à l’art. 13 à fournir une attestation de l’organisme d’inspection accrédité choisi par leurs soins au moins six mois avant l’expiration de chaque troisième période de contrôle; les titulaires d’une autorisation d’installer limitée visée aux art. 14 et 15 doivent fournir cette attestation avant l’expiration de chaque période de contrôle.[^60]
 
 <sup>4</sup> La périodicité des contrôles pour les différentes installations est réglée dans l’annexe. L’Inspection peut autoriser des exceptions.
 
@@ -577,7 +577,7 @@ Lorsque le propriétaire reprend du constructeur une installation dont la pério
 Le rapport de sécurité doit contenir au moins les indications suivantes:
 
 - a. l’emplacement de l’installation et l’adresse du propriétaire;
-- b.[^60] la description de l’installation, y compris les normes appliquées et les particularités éventuelles;
+- b.[^61] la description de l’installation, y compris les normes appliquées et les particularités éventuelles;
 - c. la périodicité du contrôle;
 - d. le nom et l’adresse de l’installateur;
 - e. les résultats du contrôle final propre à l’entreprise selon l’art. 24;
@@ -588,7 +588,7 @@ Le rapport de sécurité doit contenir au moins les indications suivantes:
 Le rapport de sécurité doit être signé:
 
 - a. par les personnes qui ont effectué le contrôle, et
-- b. par une des personnes autorisées à contrôler dont le nom est mentionné dans l’autorisation d’installer.[^61]
+- b. par une des personnes autorisées à contrôler dont le nom est mentionné dans l’autorisation d’installer.[^62]
 
 <sup>3</sup> Le DETEC fixe le contenu technique du rapport de sécurité. Il consulte au préalable l’Inspection et les organisations professionnelles.
 
@@ -614,17 +614,17 @@ Le rapport de sécurité doit être signé:
 
 <sup>3</sup> Si les défauts ne sont pas éliminés ou si les mesures ordonnées ne sont pas prises dans le délai fixé, l’exploitant de réseau fait appel à l’Inspection.
 
-<sup>3bis</sup> L’Inspection accorde un délai supplémentaire pour l’élimination des défauts. Si ce délai arrive à échéance sans que les défauts ne soient éliminés, l’Inspection peut ordonner l’élimination des défauts par des tiers aux frais du propriétaire de l’installation, interrompre, ou faire interrompre, l’approvisionnement en électricité des éléments de l’installation concernés pour autant que ces éléments ne servent pas directement en cas d’urgence.[^62]
+<sup>3bis</sup> L’Inspection accorde un délai supplémentaire pour l’élimination des défauts. Si ce délai arrive à échéance sans que les défauts ne soient éliminés, l’Inspection peut ordonner l’élimination des défauts par des tiers aux frais du propriétaire de l’installation, interrompre, ou faire interrompre, l’approvisionnement en électricité des éléments de l’installation concernés pour autant que ces éléments ne servent pas directement en cas d’urgence.[^63]
 
-<sup>4</sup> L’Inspection peut informer d’autres organes intéressés, notamment les autorités de prévention des incendies ou la compagnie auprès de laquelle le bâtiment est assuré, des défauts des installations et du refus du propriétaire de l’installation de les éliminer.[^63]
+<sup>4</sup> L’Inspection peut informer d’autres organes intéressés, notamment les autorités de prévention des incendies ou la compagnie auprès de laquelle le bâtiment est assuré, des défauts des installations et du refus du propriétaire de l’installation de les éliminer.[^64]
 
-# Chapitre 5[^64] Émoluments et dispositions pénales
+# Chapitre 5[^65] Émoluments et dispositions pénales
 
 ###### Art. 41 Émoluments
 
-L’Inspection perçoit des émoluments pour les contrôles et les décisions prises en vertu de la présente ordonnance selon les art. 9 et 10 de l’ordonnance du 7 décembre 1992 sur l’Inspection fédérale des installations à courant fort[^65].
+L’Inspection perçoit des émoluments pour les contrôles et les décisions prises en vertu de la présente ordonnance selon les art. 9 et 10 de l’ordonnance du 7 décembre 1992 sur l’Inspection fédérale des installations à courant fort[^66].
 
-###### Art. 42[^66] Dispositions pénales
+###### Art. 42[^67] Dispositions pénales
 
 Est puni selon l’art. 55, al. 3, LIE quiconque:
 
@@ -644,11 +644,11 @@ Est puni selon l’art. 55, al. 3, LIE quiconque:
 
 ###### Art. 43 Abrogation du droit en vigueur
 
-L’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension[^67] est abrogée.
+L’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension[^68] est abrogée.
 
 ###### Art. 44 Dispositions transitoires
 
-<sup>1</sup> et <sup>2</sup> …[^68]
+<sup>1</sup> et <sup>2</sup> …[^69]
 
 <sup>3</sup> Les attestations de personnes du métier délivrées restent valables.
 
@@ -667,9 +667,9 @@ Les périodes de contrôle en cours selon l’ancien droit sont maintenues. Si l
 
 <sup>8</sup> Les exploitants de réseaux qui ne satisfont pas aux exigences de l’art. 26, al. 3, peuvent assumer les tâches d’un organe de contrôle indépendant ou d’un organisme d’inspection accrédité pendant six mois au plus, à compter de l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 44a[^69] Dispositions transitoires relatives à la modification du 23 août 2017
+###### Art. 44a[^70] Dispositions transitoires relatives à la modification du 23 août 2017
 
-<sup>1</sup> Les attestations de la qualité de personne du métier et les autorisations à contrôler délivrées avant l’entrée en vigueur de la modification du 23 août 2017 ou sur la base des règlements de l’EIT.swiss[^70] du 28 mai 2003 concernant le déroulement des examens professionnels et des examens professionnels supérieurs dans les métiers de l’installation électrique et de la télématique ou sur le déroulement de l’examen pratique du 14 décembre 2009 restent valables.
+<sup>1</sup> Les attestations de la qualité de personne du métier et les autorisations à contrôler délivrées avant l’entrée en vigueur de la modification du 23 août 2017 ou sur la base des règlements de l’EIT.swiss[^71] du 28 mai 2003 concernant le déroulement des examens professionnels et des examens professionnels supérieurs dans les métiers de l’installation électrique et de la télématique ou sur le déroulement de l’examen pratique du 14 décembre 2009 restent valables.
 
 <sup>2</sup> Les entreprises ayant obtenu une autorisation d’installer avant l’entrée en vigueur de la modification du 23 août 2017 sont tenues d’adapter leur organisation aux dispositions de l’art. 9 dans un délai de trois ans à compter de l’entrée en vigueur des présentes modifications.
 
@@ -737,7 +737,7 @@ Annexe
 - 2.4.8 des exploitations agricoles;
 - 2.4.9 des constructions de la protection civile qui ne sont pas soumises au contrôle visé au ch. 1.4.1;
 - 2.4.10 des bateaux de plaisance;
-- 2.4.11 ...
+- 2.4.11 …
 - 2.4.12 des routes nationales de 1<sup>re</sup> et de 2<sup>e</sup> classe qui ne sont pas soumises au contrôle selon le ch. 1.3.1;
 - 2.4.13 des installations de téléphonie mobile situées sur des bâtiments, alimentées par le système d’approvisionnement général.
 - 2.5 Toutes les autres installations électriques sont soumises au contrôle tous les 20 ans.
@@ -769,54 +769,55 @@ Annexe
 [^17]: RS 412.101
 [^18]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^20]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 800).
 [^21]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^22]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^26]: Erratum du 31 oct. 2017 (RO 2017 5761).
-[^27]: Erratum du 28 déc. 2017 (RO 2017 7785).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^27]: Erratum du 31 oct. 2017 (RO 2017 5761).
+[^28]: Erratum du 28 déc. 2017 (RO 2017 7785).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^40]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^42]: RS 946.512
-[^43]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^41]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^43]: RS 946.512
 [^44]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^48]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^49]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^50]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^52]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^55]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
-[^56]: RS 730.01
-[^57]: Introduit par le ch. II de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^59]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^53]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^56]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 372).
+[^57]: RS 730.01
+[^58]: Introduit par le ch. II de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^60]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^62]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^63]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^65]: RS 734.24
-[^66]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^67]: [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4, 1999 704 ch. II 20, 2000 762 ch. I 4]
-[^68]: Abrogés par le ch. IV 24 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^69]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
-[^70]: La désignation de l’union a été adaptée au 22 juin 2019 en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
+[^65]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^66]: RS 734.24
+[^67]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^68]: [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4, 1999 704 ch. II 20, 2000 762 ch. I 4]
+[^69]: Abrogés par le ch. IV 24 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^70]: Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
+[^71]: La désignation de l’union a été adaptée au 22 juin 2019 en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
