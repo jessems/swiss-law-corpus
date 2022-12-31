@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordonnance du 23 septembre 2016 sur le système électronique de gestion de personnes, de dossiers et d'affaires de l'Office fédéral de la justice (Ordonnance GPDA)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20210401-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur le système électronique de gestion de personnes, de dossiers
 
 (Ordonnance GPDA)
 
-du 23 septembre 2016 (Etat le 1<sup>er</sup> avril 2021)
+du 23 septembre 2016 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^1],<br>vu l’art. 11*a*, al. 4, de la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale (EIMP)[^2],
+vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement <br>et de l’administration[^1], <br>vu l’art. 11*a*, al. 4, de la loi du 20 mars 1981 sur l’entraide pénale internationale (EIMP)[^2],<br>vu la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^3],[^4]
 
 arrête:
 
@@ -37,7 +37,7 @@ Aux fins du traitement des données personnelles dans le système de gestion de 
 - d. règle les droits d’accès;
 - e. règle la conservation, l’archivage et la destruction des données.
 
-<sup>2</sup> L’ordonnance GEVER du 30 novembre 2012[^3] s’applique sauf disposition contraire de la présente ordonnance.
+<sup>2</sup> L’ordonnance GEVER du 30 novembre 2012[^5] s’applique sauf disposition contraire de la présente ordonnance.
 
 ###### Art. 2 Autorité responsable
 
@@ -51,6 +51,12 @@ Le système contient des données relevant des domaines d’application suivants
 - b. données se rapportant aux tâches de l’OFJ dans les domaines du droit international privé et de la procédure civile internationale, notamment en matière d’enlèvements internationaux d’enfants, d’adoptions internationales, de protection internationale des enfants et des adultes, de recouvrement international d’aliments, de successions internationales et d’entraide judiciaire internationale en matière civile et commerciale;
 - c. données se rapportant aux tâches de l’OFJ dans le domaine de l’assistance administrative internationale;
 - d. données se rapportant aux tâches de l’OFJ dans le domaine du droit public, relatives aux mesures de coercition à des fins d’assistance et aux placements extrafamiliaux antérieurs à 1981.
+
+###### Art. 3a[^6] Registre des donneurs de sperme
+
+<sup>1</sup> En sus des domaines d’application mentionnés à l’art. 3, le système contient également le registre des donneurs de sperme visé au chapitre 2, section 1, de l’ordonnance du 4 décembre 2000 sur la procréation médicalement assistée[^7], avec les données des donneurs de sperme qui ont été consignées.
+
+<sup>2</sup> Le registre des donneurs de sperme est soumis à la législation sur la procréation médicalement assistée, notamment concernant les droits d’accès et de traitement, la conservation des données et la communication des informations.
 
 ###### Art. 4 But du système
 
@@ -86,7 +92,7 @@ Le système contient:
 
 ###### Art. 6 Conversion de documents
 
-L’OFJ peut régler la conversion de documents dans le règlement de traitement (art. 7 de l’ordonnance GEVER du 30 novembre 2012[^4]) en dérogation aux directives de la Chancellerie fédérale visées à l’art. 10, al. 1, de ladite ordonnance.
+L’OFJ peut régler la conversion de documents dans le règlement de traitement (art. 7 de l’ordonnance GEVER du 30 novembre 2012[^8]) en dérogation aux directives de la Chancellerie fédérale visées à l’art. 10, al. 1, de ladite ordonnance.
 
 # Section 3 Droits d’accès et de traitement des unités organisationnelles de l’OFJ
 
@@ -134,7 +140,7 @@ Les unités organisationnelles ci-après de l’Office fédéral de la police on
 
 ###### Art. 11 Service de renseignement de la Confédération
 
-Les unités organisationnelles du Service de renseignement de la Confédération qui sont compétentes pour l’exécution de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^5] ont accès en ligne à l’identité des personnes qui font l’objet de la part de l’OFJ d’un traitement des données dans le domaine de l’entraide judiciaire internationale en matière pénale.
+Les unités organisationnelles du Service de renseignement de la Confédération qui sont compétentes pour l’exécution de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^9] ont accès en ligne à l’identité des personnes qui font l’objet de la part de l’OFJ d’un traitement des données dans le domaine de l’entraide judiciaire internationale en matière pénale.
 
 # Section 5 Communication de données à d’autres autorités
 
@@ -160,11 +166,11 @@ Les unités organisationnelles du Service de renseignement de la Confédération
 
 La sécurité informatique est régie par les dispositions suivantes:
 
-- a. ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^6];
-- b.[^7] ordonnance du 27 mai 2020 sur les cyberrisques[^8];
-- c.[^9] …
+- a. ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^10];
+- b.[^11] ordonnance du 27 mai 2020 sur les cyberrisques[^12];
+- c.[^13] …
 
-<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^10], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
+<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^14], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
 
 ###### Art. 15 Journalisation
 
@@ -180,7 +186,7 @@ La sécurité informatique est régie par les dispositions suivantes:
 
 ###### Art. 17 Statistiques
 
-<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 22 de la loi fédérale du 19 juin 1992 sur la protection des données[^11].
+<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 22 de la loi fédérale du 19 juin 1992 sur la protection des données[^15].
 
 <sup>2</sup> Les données utilisées et publiées à des fins de statistique doivent être présentées sous une forme qui empêche toute identification des personnes concernées.
 
@@ -188,7 +194,7 @@ La sécurité informatique est régie par les dispositions suivantes:
 
 ###### Art. 18 Abrogation d’un autre acte
 
-L’ordonnance PAGIRUS du 16 décembre 2009[^12] est abrogée.
+L’ordonnance PAGIRUS du 16 décembre 2009[^16] est abrogée.
 
 ###### Art. 19 Dispositions transitoires
 
@@ -201,9 +207,13 @@ Les données suivantes sont saisies dans le nouveau système en vertu de la pré
 - a. toutes les données électroniques de PAGIRUS;
 - b. les documents papier nécessaires à la poursuite d’une procédure.
 
-<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^13] et par les dispositions du règlement de traitement relatives à la conversion de documents.
+<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^17] et par les dispositions du règlement de traitement relatives à la conversion de documents.
 
 <sup>4</sup> Les autres dossiers papier PAGIRUS et les documents qu’ils contiennent restent soumis à l’ancien droit.
+
+###### Art. 19a[^18] Disposition transitoire relative à la modification du 2 novembre 2022
+
+Les données de l’ancien registre des donneurs de sperme sont migrées dans le système et sont ensuite détruites dans l’ancien registre.
 
 ###### Art. 20 Entrée en vigueur
 
@@ -211,14 +221,19 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2016.
 
 [^1]: RS 172.010
 [^2]: RS 351.1
-[^3]: [RO 2010 6669; 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^4]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^5]: RS 120
-[^6]: RS 235.11
-[^7]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^8]: RS 120.73
-[^9]: Abrogée par l’annexe ch. 16 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^10]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^11]: RS 235.1
-[^12]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
-[^13]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^3]: RS 810.11
+[^4]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
+[^5]: [RO 2010 6669; 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^6]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
+[^7]: RS 810.112.2
+[^8]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^9]: RS 120
+[^10]: RS 235.11
+[^11]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^12]: RS 120.73
+[^13]: Abrogée par l’annexe ch. 16 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^14]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^15]: RS 235.1
+[^16]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
+[^17]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^18]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
