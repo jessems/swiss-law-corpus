@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220458/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
 
 917.1
 Loi sur les améliorations foncières (LAF)
-du 30.05.1990 (version entrée en vigueur le 01.01.2022)
+du 30.05.1990 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr) et ses ordonnances
@@ -140,11 +140,9 @@ c) à l'Etat.
 Art. 10
 Amélioration imposée
 1
-Dans l'intérêt public, notamment lors de la construction de routes, de voies
-ferrées ou lors de corrections de cours d'eau, le Conseil d'Etat peut ordonner
-l'exécution d'un remaniement parcellaire ou d'une autre amélioration foncière,
-ainsi que les mesures propres à assurer le maintien des aires agricole, viticole
-et forestière.
+Dans l'intérêt public, notamment lors de la construction d'une infrastructure
+de mobilité ou lors de corrections de cours d'eau, le Conseil d'Etat peut ordonner l'exécution d'un remaniement parcellaire ou d'une autre amélioration
+foncière, ainsi que les mesures propres à assurer le maintien des aires agricole, viticole et forestière.
 2
 L'entreprise s'organise sous la forme d'un syndicat d'améliorations foncières.
 Au besoin, le Conseil d'Etat décide de cette organisation.
@@ -232,12 +230,14 @@ Art. 18a Projet de construction – Principes
 Les projets d'améliorations foncières qui concernent des constructions sont
 mis à l'enquête conformément aux articles 16 et suivants. Au terme de la procédure d'enquête et d'opposition, ils sont approuvés par la Direction.
 2
-Ils ne sont pas soumis aux procédures d'autorisation prévues par la législation sur l'aménagement du territoire et les constructions et par la législation
-sur les routes.
+Sous réserve des alinéas 3 et 4, ils ne sont pas soumis aux procédures d'autorisation prévues par la législation sur l'aménagement du territoire et les
+constructions.
 3
-Toutefois, les ouvrages du bâtiment sont soumis exclusivement à l'enquête
-publique et à l'obligation du permis de construire prévues par la législation
-sur l'aménagement du territoire et les constructions.
+Les ouvrages du bâtiment sont soumis exclusivement à l'enquête publique et
+à l'obligation du permis de construire prévues par la législation sur l'aménagement du territoire et les constructions.
+4
+Les infrastructures de mobilité incluses dans un projet d'amélioration foncière et qui ne servent pas majoritairement un intérêt d'exploitation agricole,
+forestière ou alpestre sont soumises à la législation sur la mobilité.
 Art. 18b Projet de construction – Procédure d'approbation
 1
 La Direction statue sur les recours contre les décisions prises sur opposition
@@ -245,15 +245,16 @@ La Direction statue sur les recours contre les décisions prises sur opposition
 2
 Elle effectue la pondération des intérêts en présence, en tenant compte de
 toutes les prescriptions fédérales et cantonales auxquelles le projet est soumis.
-3
-Les décisions préalables rendues dans le cours de la procédure sont notifiées
-aux intéressés en même temps que la décision de la Direction relative à l'ap probation du projet.
 
 5
 
 917.1
 
 Améliorations foncières – L
+
+Les décisions préalables rendues dans le cours de la procédure sont notifiées
+aux intéressés en même temps que la décision de la Direction relative à l'ap probation du projet.
+3
 
 Art. 19
 Exonération de droits et d'émoluments
@@ -294,25 +295,25 @@ Travaux préparatoires
 Lorsque le concours des pouvoirs publics est assuré, les initiateurs font établir, en accord avec le service compétent, un avant-projet comprenant notamment l'énumération des opérations envisagées, un devis estimatif, le périmètre proposé et les sous-périmètres envisagés.
 2
 L'avant-projet est soumis à l'approbation de la Direction.
-Art. 23
-Procédure de consultation
-1
-L'approbation obtenue, les initiateurs convoquent en assemblée consultative
-les propriétaires des immeubles à améliorer et, avec la collaboration des services intéressés, les renseignent sur les travaux prévus et leur financement.
+
 6
 
 917.1
 
 Améliorations foncières – L
 
+Art. 23
+Procédure de consultation
+1
+L'approbation obtenue, les initiateurs convoquent en assemblée consultative
+les propriétaires des immeubles à améliorer et, avec la collaboration des services intéressés, les renseignent sur les travaux prévus et leur financement.
+2
 La convocation est publiée dans la Feuille officielle avec l'avis qu'un avantprojet est déposé au secrétariat de toutes les communes et à la préfecture des
 districts dont le territoire est touché, et qu'il peut être consulté pendant trente
 jours au moins.
 3
 Pendant ce laps de temps, des observations peuvent être déposées, par écrit,
 à l'intention des initiateurs, au secrétariat communal ou à la préfecture.
-2
-
 Art. 24
 Frais
 1
@@ -342,24 +343,24 @@ que d'une seule voix.
 2
 Les autres propriétaires peuvent se faire représenter par une personne munie
 d'une procuration écrite. Le mandataire ne peut avoir plus de deux procurations.
-Art. 28
 
-Assemblée constitutive – Décision de constitution et réalisation
-du projet
-1
-L'assemblée décide de la constitution du syndicat et de la réalisation du projet à la majorité des propriétaires ou des surfaces de terrain.
 7
 
 917.1
 
 Améliorations foncières – L
 
+Art. 28
+
+Assemblée constitutive – Décision de constitution et réalisation
+du projet
+1
+L'assemblée décide de la constitution du syndicat et de la réalisation du projet à la majorité des propriétaires ou des surfaces de terrain.
+2
 La réalisation du projet peut aussi être décidée lors d'une assemblée générale ultérieure à la même majorité.
 3
 Les voix des propriétaires absents, ou qui n'ont pas voté, ou qui ont voté
 blanc, et les voix nulles sont ajoutées à celles des votants favorables.
-2
-
 Art. 29
 Assemblée constitutive – Autres attributions
 1
@@ -392,6 +393,13 @@ personnels.
 L'acquéreur d'un droit sur ces immeubles est subrogé à son prédécesseur, en
 droits et en obligations. L'acte notarié doit contenir une attestation de l'acquéreur selon laquelle il a été informé par le syndicat de l'état de ces droits et
 obligations.
+
+8
+
+917.1
+
+Améliorations foncières – L
+
 Art. 32
 Mention
 1
@@ -399,15 +407,8 @@ Dès l'approbation des statuts, le service compétent requiert le conservateur
 du registre foncier de mentionner, sur les feuillets de tous les immeubles
 compris dans le périmètre de constitution, la procédure d'amélioration foncière et, en outre, en cas de remaniement parcellaire précédant l'établissement
 du registre foncier fédéral, la procédure d'établissement dudit registre.
-8
-
-917.1
-
-Améliorations foncières – L
-
-A cet effet, il produit un exemplaire des statuts approuvés et un plan du périmètre de constitution.
 2
-
+A cet effet, il produit un exemplaire des statuts approuvés et un plan du périmètre de constitution.
 2.1.3
 
 Organisation du syndicat
@@ -443,14 +444,17 @@ Organes
 Les organes du syndicat sont:
 a) l'assemblée générale;
 b) le comité;
-c) les vérificateurs des comptes;
-d) si elle est instituée, la commission de classification.
-
 9
 
 917.1
 
 Améliorations foncières – L
+
+c)
+d)
+
+les vérificateurs des comptes;
+si elle est instituée, la commission de classification.
 
 Art. 36
 Assemblée générale – Organisation
@@ -494,22 +498,20 @@ des membres du syndicat.
 3
 Les statuts précisent, au besoin, la représentation des communes au sein du
 comité.
-Art. 40
-Comité – Attributions
-1
-Le comité a les attributions suivantes:
-a) il dirige l'entreprise sous la surveillance du service compétent;
+
 10
 
 917.1
 
 Améliorations foncières – L
 
-b)
-c)
-
-il procède aux mises à l'enquête;
-il ordonne et surveille l'exécution des travaux avec la collaboration
+Art. 40
+Comité – Attributions
+1
+Le comité a les attributions suivantes:
+a) il dirige l'entreprise sous la surveillance du service compétent;
+b) il procède aux mises à l'enquête;
+c) il ordonne et surveille l'exécution des travaux avec la collaboration
 constante de la direction technique et, le cas échéant, de la commission
 de classification;
 d) il décide des modifications peu importantes du projet;
@@ -548,14 +550,14 @@ Commission de classification – Attributions
 1
 La commission prend toutes les décisions que placent dans sa compétence la
 loi, le règlement d'exécution et les statuts.
-2
-Le syndicat peut lui confier d'autres tâches.
-
 11
 
 917.1
 
 Améliorations foncières – L
+2
+
+Le syndicat peut lui confier d'autres tâches.
 
 Art. 45
 Mesures de surveillance
@@ -1068,30 +1070,20 @@ sous réserve de l'approbation du service compétent. Les communes sont
 consultées.
 3
 Ces décisions sont prises avant l'établissement du nouvel état.
+Art. 94a Chemins – Statut
+1
+Les chemins construits par un syndicat sont des routes privées.
 Art. 95
 Chemins – Reprise des chemins
 1
-Généralement et sous réserve de l'approbation de l'autorité communale compétente, les chemins sont repris par la commune.
+Le syndicat tant qu'il n'est pas dissous ou le syndicat d'entretien s'il est
+constitué peut demander à la commune de reprendre la propriété d'une route
+privée d'amélioration foncière.
 2
-Les chemins non repris peuvent être classés chemins publics de dévestiture
-par la commission de classification.
+…
 Art. 96
-Chemins – Chemins non repris
-1
-Les chemins qui ne passent pas au domaine public communal (art. 95) sont
-des routes privées qui, sur décision de la commission de classification, sont
-affectées ou non à l'usage commun.
-2
-La désaffectation est décidée par le conseil communal, ou par le Conseil
-d'Etat si le chemin est situé sur le territoire de plusieurs communes. La décision est de la compétence du syndicat tant qu'il n'est pas dissous ou du syndicat d'entretien s'il est constitué.
-3
-Les décisions concernant l'affectation et la désaffectation sont mises à l'enquête publique pendant trente jours.
 
-22
-
-917.1
-
-Améliorations foncières – L
+…
 
 Art. 97
 Reprise des autres ouvrages
@@ -1102,6 +1094,13 @@ syndicat sont abornés et deviennent propriété de la commune.
 Les autres ouvrages collectifs construits ou améliorés par le syndicat deviennent propriété des intéressés, de la commune ou d'un syndicat d'entretien
 constitué selon l'article 174. La commission de classification décide de cette
 attribution.
+
+22
+
+917.1
+
+Améliorations foncières – L
+
 Art. 98
 Prise de possession anticipée
 1
@@ -1129,13 +1128,6 @@ Art. 102 Taxation – Enquête
 1
 Les taxes types, les principes de taxation et les taxes de détail sont mis à
 l'enquête généralement en même temps que l'ancien état.
-
-23
-
-917.1
-
-Améliorations foncières – L
-
 Art. 103
 
 Emprise nécessaire pour les travaux d'intérêt commun du syndicat
@@ -1149,6 +1141,13 @@ avantages potentiels que procureront les ouvrages.
 3
 Le terrain non utilisé reste acquis au syndicat et sera attribué selon les
 conditions fixées par l'assemblée générale.
+
+23
+
+917.1
+
+Améliorations foncières – L
+
 Art. 104 Emprise nécessaire pour les travaux d'utilité publique
 1
 Si le terrain nécessaire à la construction d'ouvrages d'utilité publique entrepris par la Confédération, l'Etat ou les communes ne peut être acquis autrement, le Conseil d'Etat en ordonne le prélèvement sous forme de retenue supplémentaire.
@@ -1172,13 +1171,6 @@ de terrains résultant de travaux exécutés après la taxation de détail.
 2
 Elles font l'objet d'une taxation spéciale et sont compensées si possible en
 terrain.
-
-24
-
-917.1
-
-Améliorations foncières – L
-
 Art. 107 Prise des vœux
 1
 Lors de l'étude de la nouvelle répartition des terres, les membres du syndicat
@@ -1194,8 +1186,15 @@ Art. 109 Colonisation
 1
 Après leur mise à l'enquête, les aires de colonisation ne peuvent plus être
 modifiées sans l'accord du colon.
-2
+24
+
+917.1
+
+Améliorations foncières – L
+
 Si la mise à l'enquête a eu lieu avant celle du nouvel état, de légères rectifi cations demeurent possibles.
+2
+
 Art. 110 Nouvelle répartition
 1
 En échange des parcelles qu'il abandonne, chaque propriétaire a le droit de
@@ -1215,13 +1214,6 @@ Art. 111 Propriété de minime importance
 Si les opérations de remaniement ne permettent pas d'attribuer à un propriétaire d'une parcelle de minime importance, en compensation de sa prétention
 nette, une parcelle qui soit économiquement et rationnellement exploitable, la
 commission de classification la compense à sa valeur vénale.
-
-25
-
-917.1
-
-Améliorations foncières – L
-
 Art. 112 Adaptation – des servitudes et autres droits
 1
 La commission de classification supprime, modifie ou crée les servitudes,
@@ -1234,10 +1226,17 @@ Elle taxe, au besoin, les droits traités.
 4
 Les droits et leur taxation éventuelle sont mis à l'enquête en même temps
 que le nouvel état de propriété.
-Art. 113 Adaptation – des sentiers publics
+Art. 113 Adaptation – des passages publics
 1
-La commission de classification adapte également les sentiers publics,
+La commission de classification adapte également les passages publics,
 conformément à l'article 112.
+
+25
+
+917.1
+
+Améliorations foncières – L
+
 Art. 114 Mise en culture – Décision
 1
 Lorsque la procédure d'enquête relative au nouvel état est terminée, que les
@@ -1266,15 +1265,7 @@ Le cadastre transitoire est l'ensemble des documents qui décrivent les immeuble
 2
 Le géomètre établit le cadastre transitoire qui comprend:
 a) les plans et l'état descriptif des biens-fonds;
-26
-
-917.1
-
-Améliorations foncières – L
-
-b)
-
-l'état des droits de propriété, des annotations, des mentions et des droits
+b) l'état des droits de propriété, des annotations, des mentions et des droits
 réels limités, à l'exclusion des droits de gages;
 c) les droits produits ayant fait l'objet d'une inscription ou d'une inscription provisoire, lorsque le remaniement précède l'établissement du registre foncier fédéral.
 3
@@ -1287,9 +1278,17 @@ Les droits reportés, mais non traités, ne font pas l'objet d'une enquête.
 Art. 117 Report des droits de gages
 1
 Le cadastre transitoire est remis au conservateur du registre foncier.
-2
+
+26
+
+917.1
+
+Améliorations foncières – L
+
 Le conservateur du registre foncier reporte les droits de gages et les met à
 l'enquête, conformément à la législation sur le registre foncier.
+2
+
 Art. 118 Approbation et entrée en vigueur
 1
 Lorsque les décisions sur les oppositions consécutives aux enquêtes sur le
@@ -1313,13 +1312,6 @@ requiert l'accord des propriétaires touchés ou prend une décision. Les modifi
 remaniement.
 3
 Une copie des plans d'abornement est déposée au registre foncier et remplace ceux du cadastre transitoire.
-
-27
-
-917.1
-
-Améliorations foncières – L
-
 Art. 120 Objet des enquêtes
 1
 Le comité met à l'enquête, conformément à l'article 16, les phases suivantes:
@@ -1328,9 +1320,17 @@ b) l'état descriptif de l'ancien état et les droits inscrits ou annotés au re
 c) les principes de taxation, les taxes types, les taxes de détail et les prétentions de chaque propriétaire;
 d) le réseau général des chemins et les autres ouvrages collectifs, leur classification ainsi que leurs principales caractéristiques;
 e) les retenues;
+
+27
+
+917.1
+
+Améliorations foncières – L
+
 f)
+
 le nouvel état de propriété, des servitudes, des charges foncières, des
-droits personnels annotés et des sentiers publics ainsi que les soultes et
+droits personnels annotés et des passages publics ainsi que les soultes et
 leur adaptation à la valeur réelle;
 g) les valeurs passagères;
 h) le cadastre transitoire, sous réserve des compléments de la compétence
@@ -1353,19 +1353,9 @@ Sous réserve des articles 122 à 128, les remaniements exécutés à l'occasion
 de travaux d'intérêt public, volontaires ou imposés, sont régis par les dispositions applicables aux remaniements parcellaires agricoles.
 2
 En cas de contestation sur le caractère d'intérêt public de l'ouvrage à réaliser, le Conseil d'Etat statue.
-Art. 122
-
-Avant-projet
-
-L'avant-projet de remaniement est établi conformément à la législation spéciale.
+Art. 122 Avant-projet
 1
-
-28
-
-917.1
-
-Améliorations foncières – L
-
+L'avant-projet de remaniement est établi conformément à la législation spéciale.
 Art. 123 Périmètre
 1
 Le périmètre est fixé de manière à permettre une nouvelle répartition des
@@ -1376,7 +1366,13 @@ Art. 124 Prise de possession anticipée
 Lorsqu'un ouvrage d'intérêt public doit être construit avant la mise en
 culture, le Conseil d'Etat ordonne la prise de possession anticipée du terrain
 nécessaire.
-2
+
+28
+
+917.1
+
+Améliorations foncières – L
+
 Une compensation en nature ou une pleine indemnité est due. Toutefois,
 lorsqu'une exploitation agricole est gravement compromise, la compensation
 réelle est obligatoire, à moins qu'elle ne puisse être raisonnablement exigée
@@ -1385,6 +1381,8 @@ d'autres inconvénients.
 3
 La compensation en nature et les indemnités sont fixées par la commission
 de classification.
+2
+
 Art. 125 Examen du projet de nouvel état
 1
 Le nouvel état de propriété est soumis, avant sa mise à l'enquête, au maître
@@ -1407,6 +1405,12 @@ Art. 127 Décompte final
 1
 A l'achèvement des travaux du remaniement, le comité établit le décompte
 final et le soumet pour approbation au maître de l'ouvrage d'intérêt public.
+Art. 128 Indemnités pour inconvénients
+1
+Lorsque des inconvénients ne peuvent être réparés par des opérations d'améliorations foncières, la commission de classification fixe les indemnités dues
+au lésé par le maître de l'ouvrage.
+2
+En cas de litige, la législation sur l'expropriation est applicable.
 
 29
 
@@ -1414,12 +1418,6 @@ final et le soumet pour approbation au maître de l'ouvrage d'intérêt public.
 
 Améliorations foncières – L
 
-Art. 128 Indemnités pour inconvénients
-1
-Lorsque des inconvénients ne peuvent être réparés par des opérations d'améliorations foncières, la commission de classification fixe les indemnités dues
-au lésé par le maître de l'ouvrage.
-2
-En cas de litige, la législation sur l'expropriation est applicable.
 3.3
 
 Remaniements parcellaires viticoles
@@ -1453,6 +1451,9 @@ de chemins, leur redistribution en vue d'en faciliter l'exploitation et d'en
 maintenir ou d'en accroître la fonction protectrice et sociale.
 2
 Les forêts sont définies par la législation forestière et délimitées par les au torités compétentes en la matière.
+Art. 134 Droit applicable
+1
+Les dispositions régissant les remaniements parcellaires agricoles s'appliquent aux remaniements parcellaires forestiers et aux sous-périmètres forestiers, sous réserve des articles 135 à 138 et de la législation forestière.
 
 30
 
@@ -1460,9 +1461,6 @@ Les forêts sont définies par la législation forestière et délimitées par l
 
 Améliorations foncières – L
 
-Art. 134 Droit applicable
-1
-Les dispositions régissant les remaniements parcellaires agricoles s'appliquent aux remaniements parcellaires forestiers et aux sous-périmètres forestiers, sous réserve des articles 135 à 138 et de la législation forestière.
 Art. 135 Travaux et direction techniques
 1
 Les travaux techniques sont confiés à un géomètre breveté et à un ingénieur
@@ -1500,18 +1498,17 @@ Art. 140 Projet
 1
 Les propriétaires soumettent leur projet à l'approbation du Conseil d'Etat,
 après examen par le Service des forêts et de la nature.
+2
+Le Conseil d'Etat peut subordonner son approbation à la condition que la
+réunion parcellaire comporte une surface minimale.
+3
+L'approbation par l'autorité fédérale est réservée.
 
 31
 
 917.1
 
 Améliorations foncières – L
-
-Le Conseil d'Etat peut subordonner son approbation à la condition que la
-réunion parcellaire comporte une surface minimale.
-3
-L'approbation par l'autorité fédérale est réservée.
-2
 
 Art. 141 Organisation
 1
@@ -1548,18 +1545,17 @@ Art. 146 Inscription au registre foncier
 1
 L'inscription au registre foncier est opérée sur la base du contrat constitutif
 et du verbal de mutation ou du cadastre transitoire, après approbation du nouvel état par le Conseil d'Etat.
-32
-
-917.1
-
-Améliorations foncières – L
-
+2
 Lorsque la réunion est imposée, la décision du Conseil d'Etat tient lieu de
 contrat constitutif.
 3
 Au besoin, le conservateur du registre foncier reporte les droits de gages,
 conformément à l'article 802 du code civil.
-2
+32
+
+917.1
+
+Améliorations foncières – L
 
 3.6
 
@@ -1592,13 +1588,6 @@ des parcelles à échanger ne dépasse pas quatre hectares et la soulte éventue
 Le conservateur procède conformément à la loi sur le notariat, appliquée par
 analogie. Pour l'établissement des actes, il perçoit un émolument modéré fixé
 par le Conseil d'Etat.
-
-33
-
-917.1
-
-Améliorations foncières – L
-
 3.7
 
 Améliorations alpestres
@@ -1607,6 +1596,13 @@ Art. 151 Définition
 1
 Les améliorations alpestres comprennent les mesures tendant à rationaliser
 l'exploitation et à améliorer le rendement des alpages et des forêts en montagne.
+
+33
+
+917.1
+
+Améliorations foncières – L
+
 Art. 152 Chemins alpestres
 1
 Est considéré notamment comme amélioration alpestre l'aménagement de
@@ -1642,13 +1638,6 @@ par la Direction sert de pièce justificative pour la mise à jour du registre f
 3
 L'adaptation des servitudes est contrôlée et, au besoin, complétée par le
 conservateur du registre foncier, avant la mise à l'enquête.
-
-34
-
-917.1
-
-Améliorations foncières – L
-
 Art. 156 Modification des immeubles
 1
 Dès l'inscription au registre foncier de la mention «améliorations foncières»,
@@ -1656,22 +1645,31 @@ aucune modification de fait ou de droit ne peut être apportée aux immeubles
 inclus dans le périmètre sans l'autorisation du service compétent.
 2
 L'article 86 al. 4 et 5 est applicable.
+
+34
+
+917.1
+
+Améliorations foncières – L
+
 Art. 157 Statut des chemins
 1
-A moins qu'ils ne soient repris par les communes dont ils empruntent le territoire, les chemins alpestres construits par un syndicat sont des routes privées qui, sur décision du syndicat et après consultation des communes, sont
-affectées ou non à l'usage commun.
+Les chemins alpestres construits par un syndicat sont des routes privées.
+1a
+Le syndicat peut demander à la commune de reprendre la propriété d'un
+chemin alpestre.
 2
-La désaffectation est décidée par le syndicat, après consultation des communes.
+…
 3
-Les décisions concernant l'affectation et la désaffectation sont mises à l'enquête publique pendant trente jours.
+…
 Art. 158 Entretien des chemins – Principes
 1
 Les chemins repris par les communes sont entretenus par elles, dès que le
 transfert a été opéré.
 2
-Les chemins du syndicat, affectés ou non à l'usage commun, sont entretenus
-par le syndicat. Les communes peuvent toutefois se charger de l'entretien et
-demander aux propriétaires intéressés une contribution fixée par la commission de classification.
+Les chemins restés en propriété du syndicat, qu'ils soient à usage public ou
+non, sont entretenus par le syndicat. Les communes peuvent toutefois se
+charger de l'entretien et demander aux propriétaires intéressés une contribution fixée par la commission de classification.
 Art. 159 Entretien des chemins – Cas particuliers
 1
 Lorsque les chemins du syndicat servent dans une mesure importante des intérêts non agricoles ou forestiers, notamment des intérêts touristiques (zone
@@ -1688,13 +1686,6 @@ Art. 161 Subventions – Remise en état importante
 Les frais de remise en état importante d'un chemin alpestre, notamment à la
 suite de dommages causés par les forces naturelles, sont subventionnés
 conformément aux articles 179 et suivants. ...
-
-35
-
-917.1
-
-Améliorations foncières – L
-
 3.8 Entreprises à buts multiples
 Art. 162 Définition
 1
@@ -1704,6 +1695,12 @@ du sol à réaliser sur une surface représentant une unité géographique.
 Elles ont pour buts de coordonner les mesures d'amélioration et de rationaliser les travaux à entreprendre, en tenant compte notamment des objectifs de
 l'aménagement du territoire, des exigences de la protection de la nature et des
 sites ainsi que des besoins de l'économie régionale.
+35
+
+917.1
+
+Améliorations foncières – L
+
 Art. 163 Projet
 1
 Les initiateurs requièrent le concours des communes et de tous les services
@@ -1734,18 +1731,10 @@ Art. 167 Projet et subventions
 1
 Le projet retenu doit répondre à des critères techniques et économiques
 adaptés à l'exploitation envisagée.
-
-36
-
-917.1
-
-Améliorations foncières – L
-
+2
 Le subventionnement des bâtiments ruraux importants est fondé en particulier sur un programme d'occupation des volumes, un budget d'exploitation et
 un plan de financement démontrant que les frais restant à la charge du maître
 de l'ouvrage sont supportables.
-2
-
 3.10
 
 Autres améliorations foncières
@@ -1753,6 +1742,13 @@ Autres améliorations foncières
 Art. 168 Autres améliorations
 1
 Toute amélioration foncière au sens de l'article 2, dont la procédure d'exécution n'est pas expressément prévue par la loi, est régie par les dispositions applicables au genre d'amélioration qui s'en rapproche le plus.
+
+36
+
+917.1
+
+Améliorations foncières – L
+
 4
 
 Maintien de l'amélioration foncière
@@ -1785,18 +1781,11 @@ a) Principe
 Tant que le syndicat demeure constitué, les frais d'entretien des ouvrages ne
 passant pas au domaine public communal sont répartis selon un tableau établi
 par la commission de classification.
-37
-
-917.1
-
-Améliorations foncières – L
-
+2
 Les communes dont le territoire est touché par l'amélioration pourvoient à
 l'entretien des ouvrages communautaires et perçoivent les contributions des
 intéressés. Elles peuvent aussi prendre ces frais à leur charge, en totalité ou
 partiellement.
-2
-
 Art. 174
 
 Entretien des ouvrages – Ouvrages des syndicats
@@ -1807,8 +1796,15 @@ plusieurs ouvrages peut être assumé par un ou plusieurs propriétaires constit
 2
 De tels syndicats ou entreprises comprennent les propriétaires d'immeubles
 intéressés au maintien et à l'utilisation de l'ouvrage. Ils se constituent et s'organisent conformément aux articles 25 et suivants ou 74 et suivants.
-3
+37
+
+917.1
+
+Améliorations foncières – L
+
 Au besoin, le Conseil d'Etat peut imposer la constitution d'un syndicat d'entretien.
+3
+
 Art. 175
 
 Entretien des ouvrages – Ouvrages des syndicats
@@ -1834,13 +1830,6 @@ Celui qui détériore un ouvrage est passible des peines prévues par l'article
 145 du code pénal.
 2
 Les dommages et intérêts sont réservés.
-
-38
-
-917.1
-
-Améliorations foncières – L
-
 5 Subventions
 5.1 Subventions ordinaires
 Art. 179 Octroi – En général
@@ -1853,6 +1842,13 @@ taux maximaux des subventions.
 Il peut en subordonner l'octroi à la participation des communes intéressées.
 4
 Les conditions propres au subventionnement des bâtiments ruraux sont réservées (art. 166 et 167).
+
+38
+
+917.1
+
+Améliorations foncières – L
+
 Art. 180
 
 Octroi – En particulier
@@ -1866,12 +1862,8 @@ l'agriculture est réservé.
 Elle en fixe le taux en tenant compte:
 a) de l'intérêt public, de la situation économique de la région, de l'ampleur
 et du genre d'amélioration;
-b)
-c)
-
-des autres contributions et subventions, notamment celles de la Confédération;
-des charges de l'entreprise, de l'avantage escompté et de la situation financière du requérant, que celui-ci agisse seul ou avec d'autres.
-
+b) des autres contributions et subventions, notamment celles de la Confédération;
+c) des charges de l'entreprise, de l'avantage escompté et de la situation financière du requérant, que celui-ci agisse seul ou avec d'autres.
 Art. 181
 
 Octroi – En particulier
@@ -1886,13 +1878,6 @@ La décision alloue une subvention sous réserve.
 La décision de principe se fonde sur un avant-projet, une estimation des
 frais et un programme d'exécution indiquant les crédits annuels qui seront
 probablement nécessaires.
-
-39
-
-917.1
-
-Améliorations foncières – L
-
 Art. 182 Retrait et réduction
 1
 Les subventions peuvent être retirées ou réduites si les conditions d'octroi
@@ -1908,6 +1893,13 @@ Art. 184 Acceptation des subventions
 Dans le délai qui lui est imparti par le service compétent, le bénéficiaire des
 subventions doit déclarer qu'il accepte les sommes octroyées et les conditions
 de leur octroi.
+
+39
+
+917.1
+
+Améliorations foncières – L
+
 Art. 185 Acompte
 1
 Des acomptes sont versés selon l'avancement des travaux et les disponibilités budgétaires.
@@ -1928,13 +1920,6 @@ Fonds des améliorations foncières
 Art. 188 But
 1
 Le Fonds des améliorations foncières (ci-après: le Fonds) sert à subventionner les entreprises définies à l'article 191.
-
-40
-
-917.1
-
-Améliorations foncières – L
-
 Art. 189 Affectation spéciale
 1
 Lorsque le capital du Fonds dépasse 2 millions de francs, le surplus est utilisé pour couvrir, le cas échéant, la part des subventions aux améliorations foncières agricoles incombant à l'Etat à la suite de crédits supplémentaires alloués en cours d'année par la Confédération.
@@ -1950,6 +1935,13 @@ abis) la taxe sur la plus-value perçue en application de la loi cantonale sur
 l'aménagement du territoire et les constructions;
 b) les subventions remboursées provenant du Fonds;
 c) les intérêts du capital.
+
+40
+
+917.1
+
+Améliorations foncières – L
+
 Art. 191 Sortes de subventions
 1
 Le Fonds est utilisé pour:
@@ -1967,13 +1959,6 @@ dont le revêtement n'a pas pu bénéficier de subventions lors de la
 construction.
 2
 Exceptionnellement, l'aide du Fonds peut être accordée à d'autres entreprises en relation avec les améliorations foncières agricoles et viticoles.
-
-41
-
-917.1
-
-Améliorations foncières – L
-
 Art. 192 Conditions et taux
 1
 Les entreprises définies à l'article 191 ne peuvent recevoir l'aide du Fonds si
@@ -1994,6 +1979,13 @@ Art. 194 Versement
 La subvention est versée après la reconnaissance des travaux et la vérification du décompte final par Grangeneuve.
 2
 Des acomptes peuvent être versés selon l'avancement des travaux.
+
+41
+
+917.1
+
+Améliorations foncières – L
+
 Art. 195 Mention
 1
 En principe, Grangeneuve requiert une mention au registre foncier ou la
@@ -2017,15 +2009,7 @@ Art. 197 Décisions sujettes à opposition
 Peuvent faire l'objet d'une opposition auprès de l'organe qui a rendu la décision:
 a) les décisions du comité et de la commission de classification d'un syndicat, à l'exception des décisions prises conformément à l'article 59 al.
 2;
-42
-
-917.1
-
-Améliorations foncières – L
-
-b)
-
-les décisions des organes d'une entreprise communale ou intercommunale au sens de l'article 80, lorsqu'elles concernent les objets mis à l'enquête en vertu de la présente loi;
+b) les décisions des organes d'une entreprise communale ou intercommunale au sens de l'article 80, lorsqu'elles concernent les objets mis à l'enquête en vertu de la présente loi;
 c) les décisions du conseil communal pour tout ce qui concerne l'entretien
 des ouvrages après la dissolution du syndicat.
 2
@@ -2041,9 +2025,17 @@ a) à la Direction chargée de la protection de la nature et du paysage et à la
 Direction chargée de la protection des biens culturels, dans leurs domaines respectifs;
 b) aux organisations cantonales dotées de la qualité pour agir en vertu de
 la législation sur l'aménagement du territoire et les constructions.
-3
+
+42
+
+917.1
+
+Améliorations foncières – L
+
 Le droit de recours des organisations prévu par la législation fédérale sur la
 protection de la nature et du paysage est en outre réservé.
+3
+
 Art. 199 Délai
 1
 Les oppositions doivent être déposées avant l'expiration du délai d'enquête.
@@ -2062,17 +2054,9 @@ conclusions formulées; l'article 115 al. 1 est réservé.
 Art. 202 Conciliation et décision
 1
 L'autorité convoque l'opposant et les tiers intéressés par l'opposition et recherche avec eux les bases d'un accord.
-
-43
-
-917.1
-
-Améliorations foncières – L
-
+2
 Si aucune entente n'intervient, l'autorité rend une décision motivée, qui
 mentionne le délai et l'autorité de recours.
-2
-
 Art. 202a Opposition aux projets de construction
 1
 L'opposition aux projets de construction (art. 18a) est régie par application
@@ -2089,15 +2073,21 @@ d'améliorations foncières:
 a) les décisions rendues sur opposition (art. 197), à l'exception des décisions concernant les projets de construction (art. 202a);
 b) les décisions prises par la commission de classification conformément à
 l'article 59 al. 2.
-2
+
+43
+
+917.1
+
+Améliorations foncières – L
+
 La Commission tranche en outre les recours qui lui sont dévolus par d'autres
 lois, notamment en matière de remembrements de terrains à bâtir.
 3
 Elle statue en dernière instance cantonale.
-Art. 204
+2
 
-Composition de la Commission
-
+Art. 204 Composition de la Commission
+1
 La Commission est composée d'un président, d'un vice-président et de neuf
 assesseurs, dont l'élection est régie par une loi spéciale.
 2
@@ -2108,21 +2098,12 @@ Le président et le vice-président doivent être titulaires d'une licence ou d'
 master en droit.
 4
 Pour siéger, la Commission est composée du président, ou du vice-président, et de deux assesseurs désignés par lui.
-1
-
 Art. 205 Organisation de la Commission
 1
 La Commission est indépendante dans l'exercice de ses attributions.
 2
 Elle est rattachée administrativement à la Direction. Toutefois, la surveillance de l'organisation et du fonctionnement appartient au Conseil de la
 magistrature, conformément à la législation spéciale.
-
-44
-
-917.1
-
-Améliorations foncières – L
-
 Art. 206 Qualité pour recourir
 1
 Ont qualité pour recourir les mêmes personnes, autorités et organisations
@@ -2136,6 +2117,13 @@ En règle générale, la Commission ordonne des débats. Elle statue nonobstant 
 Art. 207a Information du public et publicité des jugements
 1
 La Commission assure l'information du public et la publicité de ses jugements. Les dispositions de la loi sur la justice sont applicables par analogie.
+
+44
+
+917.1
+
+Améliorations foncières – L
+
 6.3
 
 Autres voies de droit
@@ -2164,13 +2152,6 @@ Art. 210 Décisions des conservateurs du registre foncier
 Les décisions des conservateurs du registre foncier peuvent être attaquées
 auprès de l'Autorité de surveillance du registre foncier, dans la mesure où la
 législation spéciale le prévoit.
-
-45
-
-917.1
-
-Améliorations foncières – L
-
 Art. 211 Contestations concernant les droits inscrits au registre foncier
 1
 Les contestations relatives à l'existence, à l'étendue ou à la titularité d'un
@@ -2187,6 +2168,13 @@ du droit qu'il revendique et la décision contestée devient exécutoire.
 …
 
 Art. 212-222 ...
+
+45
+
+917.1
+
+Améliorations foncières – L
+
 7
 
 Dispositions transitoires et finales
@@ -2217,12 +2205,6 @@ nationales
 1
 La loi du 14 février 1961 d'application de la loi fédérale sur les routes nationales est modifiée comme suit:
 ...
-46
-
-917.1
-
-Améliorations foncières – L
-
 Art. 230 Modifications – Loi sur les routes
 1
 La loi du 15 décembre 1967 sur les routes est modifiée comme suit:
@@ -2236,6 +2218,13 @@ Art. 232 Modifications – Loi sur le registre foncier
 1
 La loi du 28 février 1986 sur le registre foncier est modifiée comme suit:
 ...
+
+46
+
+917.1
+
+Améliorations foncières – L
+
 Art. 233 Abrogation
 1
 La loi du 28 juin 1960 sur les améliorations foncières est abrogée.
@@ -2824,6 +2813,22 @@ Elément touché
 05.11.2021
 05.11.2021
 05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Art. 198
 Art. 190
@@ -2844,6 +2849,22 @@ Art. 195 al. 1
 Art. 208 al. 1
 Art. 208 al. 2
 Art. 208 al. 3
+Art. 10 al. 1
+Art. 18a al. 2
+Art. 18a al. 3
+Art. 18a al. 4
+Art. 94a
+Art. 95 al. 1
+Art. 95 al. 2
+Art. 96
+Art. 113
+Art. 113 al. 1
+Art. 120 al. 1, f)
+Art. 157 al. 1
+Art. 157 al. 1a
+Art. 157 al. 2
+Art. 157 al. 3
+Art. 158 al. 2
 
 Type de
 modification
@@ -2866,6 +2887,22 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
 
 Entrée en
 vigueur
@@ -2888,6 +2925,22 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -2901,22 +2954,6 @@ vigueur
 01.03.2007
 01.01.2003
 01.01.2003
-01.03.2007
-01.04.2019
-01.01.2022
-01.01.2022
-01.03.2007
-01.01.2003
-01.01.2003
-01.01.1997
-01.01.2003
-01.03.2007
-01.04.2019
-01.01.2022
-01.01.1997
-01.01.1997
-01.01.1997
-01.03.2007
 
 Source (ROF depuis 2002)
 
@@ -2939,6 +2976,22 @@ Source (ROF depuis 2002)
 2021_144
 2021_144
 2021_144
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 
 Tableau des modifications – Par article
 Elément touché
@@ -2950,22 +3003,6 @@ Art. 3
 Art. 3
 Art. 4
 Art. 5
-Art. 5
-Art. 5 al. 1
-Art. 5 al. 1
-Art. 5 al. 3
-Art. 6
-Art. 7
-Art. 13
-Art. 14
-Art. 14
-Art. 14
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 16
-Art. 18a
-Art. 18b
-Art. 18b
 
 Type de
 modification
@@ -2977,22 +3014,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
 
 Adoption
 30.05.1990
@@ -3003,22 +3024,6 @@ Adoption
 03.10.2006
 14.11.2002
 14.11.2002
-03.10.2006
-02.04.2019
-05.11.2021
-05.11.2021
-03.10.2006
-14.11.2002
-14.11.2002
-12.11.1996
-14.11.2002
-03.10.2006
-02.04.2019
-05.11.2021
-12.11.1996
-12.11.1996
-12.11.1996
-03.10.2006
 
 50
 
@@ -3030,27 +3035,31 @@ BL/AGS 1991 f 448 / d 455
 2006_111
 2002_120
 2002_120
-2006_111
-2019_023
-2021_144
-2021_144
-2006_111
-2002_120
-2002_120
-BL/AGS 1996 f 562 / d 567
-2002_120
-2006_111
-2019_023
-2021_144
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1996 f 562 / d 567
-2006_111
 
 917.1
 
 Améliorations foncières – L
 Elément touché
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 1
+Art. 5 al. 3
+Art. 6
+Art. 7
+Art. 10 al. 1
+Art. 13
+Art. 14
+Art. 14
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1
+Art. 16
+Art. 18a
+Art. 18a al. 2
+Art. 18a al. 3
+Art. 18a al. 4
+Art. 18b
+Art. 18b
 Art. 19
 Art. 21
 Art. 51
@@ -3066,7 +3075,14 @@ Art. 75
 Art. 78
 Art. 80
 Art. 84
+Art. 94a
+Art. 95 al. 1
+Art. 95 al. 2
+Art. 96
+Art. 113
+Art. 113 al. 1
 Art. 115
+Art. 120 al. 1, f)
 Art. 135
 Art. 138
 Art. 138 al. 1
@@ -3075,6 +3091,227 @@ Art. 140 al. 1
 Art. 145
 Art. 145 al. 1
 Art. 147
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+03.10.2006
+02.04.2019
+05.11.2021
+05.11.2021
+03.10.2006
+14.11.2002
+05.11.2021
+14.11.2002
+12.11.1996
+14.11.2002
+03.10.2006
+02.04.2019
+05.11.2021
+12.11.1996
+12.11.1996
+05.11.2021
+05.11.2021
+05.11.2021
+12.11.1996
+03.10.2006
+14.11.2002
+14.11.2002
+07.11.2003
+14.11.2002
+02.04.2019
+25.09.1991
+08.09.2011
+10.02.2012
+08.09.2011
+10.02.2012
+31.05.2010
+14.11.2002
+25.09.1991
+25.09.1991
+07.11.2003
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+25.09.1991
+05.11.2021
+07.11.2003
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+28.03.2008
+
+51
+
+Entrée en
+vigueur
+01.03.2007
+01.04.2019
+01.01.2022
+01.01.2022
+01.03.2007
+01.01.2003
+01.01.2023
+01.01.2003
+01.01.1997
+01.01.2003
+01.03.2007
+01.04.2019
+01.01.2022
+01.01.1997
+01.01.1997
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.1997
+01.03.2007
+01.01.2003
+01.01.2003
+01.02.2004
+01.01.2003
+01.04.2019
+01.01.1992
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2011
+01.01.2003
+01.01.1992
+01.01.1992
+01.02.2004
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.1992
+01.01.2023
+01.02.2004
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.05.2008
+
+Source (ROF depuis 2002)
+2006_111
+2019_023
+2021_144
+2021_144
+2006_111
+2002_120
+2021_147
+2002_120
+BL/AGS 1996 f 562 / d 567
+2002_120
+2006_111
+2019_023
+2021_144
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1996 f 562 / d 567
+2021_147
+2021_147
+2021_147
+BL/AGS 1996 f 562 / d 567
+2006_111
+2002_120
+2002_120
+2003_161
+2002_120
+2019_023
+BL/AGS 1991 f 448 / d 455
+2011_107
+2012_016
+2011_107
+2012_016
+2010_066
+2002_120
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2003_161
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+BL/AGS 1991 f 448 / d 455
+2021_147
+2003_161
+2002_120
+2019_023
+2002_120
+2019_023
+2002_120
+2019_023
+2008_041
+
+917.1
+
+Améliorations foncières – L
+Elément touché
 Art. 148
 Art. 149
 Art. 152
@@ -3082,6 +3319,11 @@ Art. 152
 Art. 152 al. 2
 Art. 152 al. 2
 Art. 155
+Art. 157 al. 1
+Art. 157 al. 1a
+Art. 157 al. 2
+Art. 157 al. 3
+Art. 158 al. 2
 Art. 160
 Art. 161
 Art. 163
@@ -3102,6 +3344,25 @@ Art. 193
 Art. 193
 Art. 193 al. 1
 Art. 194
+Art. 194 al. 1
+Art. 195
+Art. 195 al. 1
+Section 6
+Section 6.1
+Art. 197
+Art. 197
+Art. 198
+Art. 198
+Art. 198
+Art. 199
+Art. 200
+Art. 201
+Art. 202
+Art. 202a
+Section 6.2
+Art. 203
+Art. 203
+Art. 204
 
 Type de
 modification
@@ -3113,28 +3374,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
+introduit
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+abrogé
 modifié
 abrogé
 modifié
@@ -3152,36 +3394,31 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
 modifié
 
 Adoption
-14.11.2002
-14.11.2002
-07.11.2003
-14.11.2002
-02.04.2019
-25.09.1991
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-31.05.2010
-14.11.2002
-25.09.1991
-25.09.1991
-07.11.2003
-25.09.1991
-07.11.2003
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-28.03.2008
 07.11.2003
 07.11.2003
 14.11.2002
@@ -3189,6 +3426,11 @@ Adoption
 02.04.2019
 05.11.2021
 07.11.2003
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 11.01.1994
 11.01.1994
 02.03.1999
@@ -3209,35 +3451,30 @@ Adoption
 03.10.2006
 05.11.2021
 03.10.2006
+05.11.2021
+03.10.2006
+05.11.2021
+25.09.1991
+25.09.1991
+25.09.1991
+14.11.2002
+25.09.1991
+14.11.2002
+12.09.2012
+25.09.1991
+25.09.1991
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
 
-51
+52
 
 Entrée en
 vigueur
-01.01.2003
-01.01.2003
-01.02.2004
-01.01.2003
-01.04.2019
-01.01.1992
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2011
-01.01.2003
-01.01.1992
-01.01.1992
-01.02.2004
-01.01.1992
-01.02.2004
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.05.2008
 01.02.2004
 01.02.2004
 01.01.2003
@@ -3245,6 +3482,11 @@ vigueur
 01.04.2019
 01.01.2022
 01.02.2004
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.1994
 01.01.1994
 01.11.1999
@@ -3265,32 +3507,27 @@ vigueur
 01.03.2007
 01.01.2022
 01.03.2007
+01.01.2022
+01.03.2007
+01.01.2022
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.2003
+01.01.1992
+01.01.2003
+01.01.2014
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
 
 Source (ROF depuis 2002)
-2002_120
-2002_120
-2003_161
-2002_120
-2019_023
-BL/AGS 1991 f 448 / d 455
-2011_107
-2012_016
-2011_107
-2012_016
-2010_066
-2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2003_161
-BL/AGS 1991 f 448 / d 455
-2003_161
-2002_120
-2019_023
-2002_120
-2019_023
-2002_120
-2019_023
-2008_041
 2003_161
 2003_161
 2002_120
@@ -3298,6 +3535,11 @@ BL/AGS 1991 f 448 / d 455
 2019_023
 2021_144
 2003_161
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 BL/AGS 1994 f 58 / d 59
 BL/AGS 1994 f 58 / d 59
 BL/AGS 1999 f 58 / d 59
@@ -3318,30 +3560,30 @@ BL/AGS 1993 f 449 / d 452
 2006_111
 2021_144
 2006_111
+2021_144
+2006_111
+2021_144
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2002_120
+BL/AGS 1991 f 448 / d 455
+2002_120
+2012_084
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1991 f 448 / d 455
 
 917.1
 
 Améliorations foncières – L
 Elément touché
-Art. 194 al. 1
-Art. 195
-Art. 195 al. 1
-Section 6
-Section 6.1
-Art. 197
-Art. 197
-Art. 198
-Art. 198
-Art. 198
-Art. 199
-Art. 200
-Art. 201
-Art. 202
-Art. 202a
-Section 6.2
-Art. 203
-Art. 203
-Art. 204
 Art. 204
 Art. 204
 Art. 205
@@ -3377,25 +3619,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
 modifié
 modifié
@@ -3416,25 +3639,6 @@ abrogé
 abrogé
 
 Adoption
-05.11.2021
-03.10.2006
-05.11.2021
-25.09.1991
-25.09.1991
-25.09.1991
-14.11.2002
-25.09.1991
-14.11.2002
-12.09.2012
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
 17.09.1998
 11.05.2007
 25.09.1991
@@ -3461,29 +3665,10 @@ Adoption
 25.09.1991
 25.09.1991
 
-52
+53
 
 Entrée en
 vigueur
-01.01.2022
-01.03.2007
-01.01.2022
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.2003
-01.01.1992
-01.01.2003
-01.01.2014
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
 01.01.1999
 01.01.2008
 01.01.1992
@@ -3511,25 +3696,6 @@ vigueur
 01.01.1992
 
 Source (ROF depuis 2002)
-2021_144
-2006_111
-2021_144
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-2002_120
-2012_084
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 462 / d 469
 2007_060
 BL/AGS 1991 f 448 / d 455

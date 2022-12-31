@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220458/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
 
 917.1
 Gesetz über die Bodenverbesserungen (BVG)
-vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2022)
+vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
@@ -138,7 +138,8 @@ c) dem Staate.
 Art. 10
 Angeordnete Bodenverbesserung
 1
-Besteht ein öffentliches Interesse, insbesondere beim Strassen- und Schienenbau oder bei Gewässerkorrektionen, so kann der Staatsrat die Durchführung einer Güterzusammenlegung oder einer andern Bodenverbesserung sowie Massnahmen zur Erhaltung der landwirtschaftlichen, rebbaulichen und
+Besteht ein öffentliches Interesse, insbesondere beim Bau einer Mobilitätsinfrastruktur oder bei Gewässerkorrektionen, so kann der Staatsrat die Durchführung einer Güterzusammenlegung oder einer anderen Bodenverbesserung
+sowie Massnahmen zur Erhaltung der landwirtschaftlichen, rebbaulichen und
 forstwirtschaftlichen Fläche anordnen.
 3
 
@@ -228,16 +229,12 @@ Art. 18a Bauprojekte – Grundsätze
 Die Bodenverbesserungsprojekte, die Bauten betreffen, werden nach den
 Artikeln 16 ff. aufgelegt. Nach Abschluss des Auflage- und Einspracheverfahrens werden sie von der Direktion genehmigt.
 2
-Sie sind den in der Raumplanungs- und Baugesetzgebung und in der
-Strassengesetzgebung vorgesehenen Bewilligungsverfahren nicht unterstellt.
+Sie sind den in der Raumplanungs- und Baugesetzgebung vorgesehenen Bewilligungsverfahren nicht unterstellt; die Absätze 3 und 4 bleiben vorbehalten.
 3
 Für Hochbauten ist jedoch lediglich eine öffentliche Auflage und eine Baubewilligung gemäss Raumplanungs- und Baugesetzgebung erforderlich.
-Art. 18b Bauprojekte – Genehmigungsverfahren
-1
-Die Direktion entscheidet über die Beschwerden gegen einen Einspracheentscheid (Art. 209 Abs. 3); sie entscheidet über die Genehmigung des
-Projekts.
-2
-Sie wägt die Interessen unter Berücksichtigung aller Vorschriften des Bundesrechts und des kantonalen Rechts ab, denen das Projekt untersteht.
+4
+Mobilitätsinfrastrukturen, die in ein Bodenverbesserungsprojekt eingebunden sind und nicht überwiegend einem land-, forst- oder alpwirtschaftlichen
+Interesse dienen, unterliegen der Gesetzgebung über die Mobilität.
 
 5
 
@@ -245,10 +242,15 @@ Sie wägt die Interessen unter Berücksichtigung aller Vorschriften des Bundesre
 
 Bodenverbesserungen – G
 
+Art. 18b Bauprojekte – Genehmigungsverfahren
+1
+Die Direktion entscheidet über die Beschwerden gegen einen Einspracheentscheid (Art. 209 Abs. 3); sie entscheidet über die Genehmigung des
+Projekts.
+2
+Sie wägt die Interessen unter Berücksichtigung aller Vorschriften des Bundesrechts und des kantonalen Rechts ab, denen das Projekt untersteht.
+3
 Die während des Verfahrens getroffenen Vorentscheide werden den Beteiligten gleichzeitig mit dem Entscheid der Direktion über die Genehmigung
 des Projekts eröffnet.
-3
-
 Art. 19
 Befreiung von Abgaben und Gebühren
 1
@@ -280,6 +282,13 @@ Initianten
 Die Initianten (Art. 9) richten ihr Gesuch an das zuständige Amt und ersuchen um die Mitwirkung der öffentlichen Hand.
 2
 Das zuständige Amt entscheidet, wenn nötig nach Anhören der Konsultativkommission und von Sachverständigen.
+
+6
+
+917.1
+
+Bodenverbesserungen – G
+
 Art. 22
 Vorarbeiten
 1
@@ -288,12 +297,6 @@ im Einvernehmen mit dem zuständigen Amt ein Vorprojekt erstellen, das namentlic
 vorgeschlagenen Perimeter und die vorgesehenen Unterperimeter umfasst.
 2
 Das Vorprojekt ist der Direktion zur Genehmigung zu unterbreiten.
-6
-
-917.1
-
-Bodenverbesserungen – G
-
 Art. 23
 Vernehmlassungsverfahren
 1
@@ -326,6 +329,13 @@ erfolgt mindestens 20 Tage im voraus durch eingeschriebenen Brief, der jedem bek
 2
 In der Versammlung führt ein Mitglied des Gemeinderates den Vorsitz oder,
 wenn die Körperschaft mehrere Gemeinden umfasst, der Oberamtmann.
+
+7
+
+917.1
+
+Bodenverbesserungen – G
+
 Art. 26
 Gründungsversammlung – Zusammensetzung
 1
@@ -337,18 +347,10 @@ Gründungsversammlung – Vertretung
 Inhaber von Miteigentums- und von Gesamteigentumsrechten werden durch
 einen einzigen Handlungsbevollmächtigten vertreten, der eine schriftliche
 Vollmacht besitzt und nur über eine Stimme verfügt.
-
-7
-
-917.1
-
-Bodenverbesserungen – G
-
+2
 Die übrigen Eigentümer können sich durch Personen vertreten lassen, die
 über eine schriftliche Vollmacht verfügen. Ein Vertreter darf aber nicht mehr
 als zwei Vollmachten haben.
-2
-
 Art. 28
 
 Gründungsversammlung – Gründungs- und Ausführungsbeschluss
@@ -375,6 +377,13 @@ Mehrheit der Stimmen gefasst, wobei Enthaltungen, leere und ungültige
 Stimmzettel nicht gezählt werden. Jeder Eigentümer verfügt dabei, unabhängig von der Fläche seiner Grundstücke, nur über eine Stimme. Bei Stimmengleichheit gibt der Präsident den Stichentscheid.
 3
 Die gleichen Beschlüsse können auch an einer späteren Generalversammlung gefasst werden.
+
+8
+
+917.1
+
+Bodenverbesserungen – G
+
 Art. 30
 Statutengenehmigung
 1
@@ -385,21 +394,13 @@ Wirkungen der Genehmigung
 1
 Die Genehmigung der Statuten durch den Staatsrat verleiht der Körperschaft
 die öffentlich-rechtliche Rechtspersönlichkeit.
-
-8
-
-917.1
-
-Bodenverbesserungen – G
-
+2
 Mit der Genehmigung erlangt das Unternehmen verbindlichen Charakter für
 die Inhaber dinglicher oder persönlicher Rechte an den im Gründungsperimeter befindlichen Grundstücken.
 3
 Wer ein Recht an diesen Grundstücken erwirbt, tritt in die Rechte und
 Pflichten des früheren Eigentümers ein. Die notarielle Urkunde muss die Bestätigung enthalten, dass der Erwerber von der Körperschaft über den Stand
 seiner Rechte und Pflichten unterrichtet worden ist.
-2
-
 Art. 32
 Anmerkung
 1
@@ -426,18 +427,19 @@ d) das Aufsichtsverfahren gemäss Artikel 45;
 e) die Vertretung nach aussen;
 f)
 die bei Statutenänderungen zu erfüllenden Bedingungen und die Auflösung der Körperschaft.
-2
-Unter Vorbehalt der gesetzlichen Mindestanforderungen können die Statuten darüber hinaus namentlich Folgendes bestimmen:
-a) die Befugnisse der Organe;
-b) das Wahl- und Stimmverfahren;
-c) das Verfahren, das bei der Einberufung der Generalversammlung und
-bei der Veröffentlichung der Auflagen zu beachten ist.
 
 9
 
 917.1
 
 Bodenverbesserungen – G
+
+Unter Vorbehalt der gesetzlichen Mindestanforderungen können die Statuten darüber hinaus namentlich Folgendes bestimmen:
+a) die Befugnisse der Organe;
+b) das Wahl- und Stimmverfahren;
+c) das Verfahren, das bei der Einberufung der Generalversammlung und
+bei der Veröffentlichung der Auflagen zu beachten ist.
+2
 
 Art. 34
 Ergänzendes Recht
@@ -473,23 +475,21 @@ d) sie entscheidet über die bedeutenden Projektänderungen;
 e) sie entscheidet über die Schaffung von Unterperimetern;
 f)
 sie entscheidet über die Auflösung der Körperschaft.
-Art. 38
-Generalversammlung – Einberufung
-1
-Bis zur Schlussabrechnung versammelt sich die Generalversammlung alljährlich und ausserdem auf Einberufung durch den Vorstand hin oder auf
-schriftliches und begründetes Gesuch eines Fünftels der Körperschaftsmitglieder.
-
 10
 
 917.1
 
 Bodenverbesserungen – G
 
+Art. 38
+Generalversammlung – Einberufung
+1
+Bis zur Schlussabrechnung versammelt sich die Generalversammlung alljährlich und ausserdem auf Einberufung durch den Vorstand hin oder auf
+schriftliches und begründetes Gesuch eines Fünftels der Körperschaftsmitglieder.
+2
 Die Einladung, auf der die Traktandenliste aufgeführt ist, wird mindestens
 zwanzig Tage vor der Generalversammlung jedem Körperschaftsmitglied
 persönlich zugestellt.
-2
-
 Art. 39
 Vorstand – Organisation
 1
@@ -524,17 +524,16 @@ Vorstand – Beteiligung von Staat und Gemeinden
 Der Staat und, wenn sie nicht im Vorstand vertreten sind, die Gemeinden,
 welche Beiträge gewähren, sind zu den Sitzungen des Vorstandes einzuladen,
 an denen ihre Vertreter mit beratender Stimme teilnehmen.
-Art. 42
-Rechnungsrevisoren
-1
-Die Rechnungsrevisoren und ihre Stellvertreter können ausserhalb der Körperschaftsmitglieder gewählt werden.
-
 11
 
 917.1
 
 Bodenverbesserungen – G
 
+Art. 42
+Rechnungsrevisoren
+1
+Die Rechnungsrevisoren und ihre Stellvertreter können ausserhalb der Körperschaftsmitglieder gewählt werden.
 Art. 43
 Schätzungskommission – Organisation
 1
@@ -570,10 +569,6 @@ Art. 46
 Pflicht zur Bestimmung eines Perimeters
 1
 Für jede Bodenverbesserungskörperschaft wird ein Perimeter festgelegt.
-Art. 47
-Freiwilliger Perimeter – Bereinigung
-1
-Der von der Generalversammlung bestimmte Perimeter wird von der Schätzungskommission bereinigt.
 
 12
 
@@ -581,6 +576,11 @@ Der von der Generalversammlung bestimmte Perimeter wird von der Schätzungskommi
 
 Bodenverbesserungen – G
 
+Art. 47
+Freiwilliger Perimeter – Bereinigung
+1
+Der von der Generalversammlung bestimmte Perimeter wird von der Schätzungskommission bereinigt.
+2
 Erweist sich eine bedeutende Erweiterung des Perimeters als notwendig, so
 beruft der Vorstand die Mitglieder der Generalversammlung und die neuen
 Eigentümer ein. Dabei hält er sich an das in den Artikeln 21 ff. bestimmte
@@ -588,8 +588,6 @@ Verfahren.
 3
 Ist im Gegenteil eine deutliche Verkleinerung des Gründungsperimeters
 notwendig, so unterbreitet der Vorstand den Fall der Generalversammlung.
-2
-
 Art. 48
 Freiwilliger Perimeter – Auflage
 1
@@ -621,21 +619,21 @@ Art. 52
 1
 Sobald der Perimeter endgültig ist sowie bei jeder späteren Änderung, verlangt das zuständige Amt die notwendigen Ergänzungen oder Streichungen
 der Anmerkungen im Grundbuch.
-Art. 53
-Unterperimeter – Begriff und Abgrenzung
-1
-Der Unterperimeter ist ein Teil des Perimeters, bei dem die Bodenverbesserungsarbeiten nach ihren eigenen Grundsätzen ausgeführt werden oder bei
-dem die Arbeiten nur eine beschränkte Anzahl der Eigentümer betrifft.
+
 13
 
 917.1
 
 Bodenverbesserungen – G
 
+Art. 53
+Unterperimeter – Begriff und Abgrenzung
+1
+Der Unterperimeter ist ein Teil des Perimeters, bei dem die Bodenverbesserungsarbeiten nach ihren eigenen Grundsätzen ausgeführt werden oder bei
+dem die Arbeiten nur eine beschränkte Anzahl der Eigentümer betrifft.
+2
 Die durch die Generalversammlung beschlossenen Unterperimeter werden
 durch die Schätzungskommission abgegrenzt und öffentlich aufgelegt.
-2
-
 Art. 54
 Unterperimeter – Ausführung der Operationen
 1
@@ -673,7 +671,6 @@ Notwendige Dienstbarkeit
 Erfordert die Ausführung einer Bodenverbesserung die Errichtung einer
 Dienstbarkeit ausserhalb des Perimeters, so ist der Eigentümer verpflichtet,
 deren Errichtung gegen volle Entschädigung zu dulden.
-
 14
 
 917.1
@@ -1082,27 +1079,20 @@ Gleichzeitig entscheidet der Vorstand auf Vorschlag der Schätzungskommission un
 über die technischen Hauptmerkmale der Wege. Die Gemeinden werden hiezu befragt.
 3
 Diese Entscheide werden vor der Erstellung des neuen Zustandes getroffen.
+Art. 94a Wege – Rechtsstellung
+1
+Von einer Körperschaft erstellte Wege gelten als Privatstrassen.
 Art. 95
 Wege – Übernahme von Wegen
 1
-Unter Vorbehalt der Genehmigung durch die zuständige Gemeindebehörde
-werden die Wege in der Regel durch die Gemeinde übernommen.
+Die Körperschaft, solange sie nicht aufgelöst ist, oder die Unterhaltskörperschaft, wenn sie gebildet wird, können von der Gemeinde verlangen, dass sie
+das Eigentum an einer privaten Bodenverbesserungsstrasse übernimmt.
 2
-Die Schätzungskommission kann nicht übernommene Wege zu öffentlichen
-Flurwegen erklären.
+…
 Art. 96
-Wege – Nicht übernommene Wege
-1
-Wege, die nicht zu den öffentlichen Sachen der Gemeinde übergegangen
-sind (Art. 95), gelten als Privatstrassen, die gemäss Entscheid der Schätzungskommission dem Gemeingebrauch zugewiesen wurden oder nicht.
-2
-Die Änderung dieser Zweckbestimmung wird durch den Gemeinderat oder,
-wenn der Weg auf dem Gebiet mehrerer Gemeinden gelegen ist, durch den
-Staatsrat beschlossen. Wurde die Körperschaft nicht aufgelöst, so fällt der
-Entscheid in ihre Kompetenz; wurde eine Unterhaltskörperschaft gegründet,
-so ist sie dafür zuständig.
-3
-Die Entscheide über die Zweckbestimmung und deren Änderung sind während dreissig Tagen öffentlich aufzulegen.
+
+…
+
 Art. 97
 Übernahme anderer Werke
 1
@@ -1112,13 +1102,6 @@ Die übrigen gemeinschaftlichen Anlagen, die durch die Körperschaft erstellt
 oder verbessert wurden, werden Eigentum der Betroffenen, der Gemeinde
 oder der gemäss Artikel 174 gegründeten Unterhaltskörperschaft. Über diese
 Zuweisung entscheidet die Schätzungskommission.
-
-23
-
-917.1
-
-Bodenverbesserungen – G
-
 Art. 98
 Vorzeitige Inbesitznahme
 1
@@ -1127,6 +1110,13 @@ erstellt werden, sind die Eigentümer verpflichtet, der Körperschaft das notwen
 2
 Im Falle bedeutender Nachteile ist Ersatz zu leisten; dieser wird durch die
 Schätzungskommission bestimmt und trägt den Vorteilen Rechnung, die daraus gezogen werden.
+
+23
+
+917.1
+
+Bodenverbesserungen – G
+
 Art. 99
 Bonitierung – Grundsätze
 1
@@ -1160,12 +1150,6 @@ möglichen Vorteilen von der Schätzungskommission festgesetzt.
 3
 Das nicht benützte Land bleibt Eigentum der Körperschaft und wird gemäss
 den von der Generalversammlung bestimmten Bedingungen zugeteilt.
-24
-
-917.1
-
-Bodenverbesserungen – G
-
 Art. 104 Notwendige Landabtretung für die gemeinnützigen Arbeiten
 1
 Kann das Land, das für die von der Eidgenossenschaft, vom Kanton oder
@@ -1175,6 +1159,12 @@ nicht auf andere Weise erworben werden, so ordnet der Staatsrat dessen
 2
 Der Abzug wird durch die Schätzungskommission festgesetzt, die auch die
 vollumfängliche Entschädigung bestimmt, zu der er berechtigt.
+24
+
+917.1
+
+Bodenverbesserungen – G
+
 Art. 105 Vorübergehende Werte
 1
 Die vorübergehenden Werte sind mit dem Grundstück verbundene Bestandteile, die bei der Detailbonitierung nicht erfasst wurden.
@@ -1205,13 +1195,6 @@ die interessierten Eigentümer ihre Zustimmung zum Grundsatz eines Austausches g
 2
 Die Bestimmungen des Bundes über die Kündigung des Pachtvertrages sind
 auf die ausgetauschten Parzellen anwendbar.
-
-25
-
-917.1
-
-Bodenverbesserungen – G
-
 Art. 109 Siedlungen
 1
 Siedlungsareale können nach ihrer Auflage nur mit der Zustimmung des
@@ -1219,6 +1202,13 @@ Siedlers geändert werden.
 2
 Leichte Bereinigungen sind jedoch möglich, wenn die Auflage vor der des
 neuen Zustandes erfolgte.
+
+25
+
+917.1
+
+Bodenverbesserungen – G
+
 Art. 110 Neuzuteilung
 1
 Jeder Eigentümer hat das Recht, als Ersatz für die Grundstücke, die er abtritt, Land zu erhalten, das dem Wert seines alten Besitzstandes entspricht,
@@ -1250,9 +1240,10 @@ Nötigenfalls schätzt sie die behandelten Rechte.
 4
 Die Rechte und ihre allfällige Schätzung werden zu gleicher Zeit wie der
 neue Zustand des Eigentums aufgelegt.
-Art. 113 Anpassung – der öffentlichen Fusswege
+Art. 113 Anpassung – der öffentlichen Durchgänge
 1
-Die Schätzungskommission passt ebenfalls die öffentlichen Fusswege gemäss Artikel 112 an.
+Die Schätzungskommission passt ebenfalls die öffentlichen Durchgänge gemäss Artikel 112 an.
+
 26
 
 917.1
@@ -1357,8 +1348,7 @@ d) das generelle Wegnetz und die anderen gemeinschaftlichen Werke, deren Klassif
 e) die Abzüge;
 f)
 der neue Zustand des Eigentums, der Dienstbarkeiten, der Grundlasten,
-der vorgemerkten persönlichen Rechte und der öffentlichen Fusswege
-sowie die Ausgleichszahlungen und ihre Anpassung an den Realwert;
+der vorgemerkten persönlichen Rechte und der öffentlichen Durchgänge sowie die Ausgleichszahlungen und ihre Anpassung an den Realwert;
 g) die vorübergehenden Werte;
 h) der Übergangskataster, unter Vorbehalt der Ergänzungen, die in die
 Kompetenz des Grundbuchverwalters fallen;
@@ -1373,12 +1363,16 @@ Der Vorstand legt andere Dokumente auf, wenn er dies für notwendig erachtet ode
 Durch Arbeiten von öffentlichem Interesse verursachte
 Güterzusammenlegungen
 
-Art. 121 Anwendbares Recht
-1
+Art. 121
+
+Anwendbares Recht
+
 Für freiwillige oder angeordnete Güterzusammenlegungen, die aufgrund
 von Arbeiten von öffentlichem Interesse ausgeführt werden, gelten die Vorschriften über die landwirtschaftlichen Güterzusammenlegungen, unter Vorbehalt der Artikel 122–128.
 2
 Wird das öffentliche Interesse des zu erstellenden Werkes bestritten, so entscheidet der Staatsrat.
+1
+
 Art. 122 Vorprojekt
 1
 Das Vorprojekt für die Zusammenlegung wird gemäss der Spezialgesetzgebung erstellt.
@@ -1670,21 +1664,22 @@ eine Änderung der Grundstücke im Perimeter ohne Bewilligung des zuständigen A
 Anwendbar ist der Artikel 86 Abs. 4 und 5.
 Art. 157 Rechtsstellung der Wege
 1
-Durch eine Körperschaft erstellte Alpwege, die nicht von den Gemeinden
-übernommen wurden, auf deren Gebiet sie liegen, gelten als Privatstrassen,
-die, gemäss Entscheid der Körperschaft und nach Anhören der Gemeinden,
-dem Gemeingebrauch zugewiesen wurden oder nicht.
+Von einer Körperschaft erstellte Alpwege gelten als Privatstrassen.
+1a
+Die Körperschaft kann von der Gemeinde verlangen, dass sie das Eigentum
+an einem Alpweg übernimmt.
 2
-Die Änderung dieser Zweckbestimmung wird durch die Körperschaft nach
-Anhören der Gemeinden beschlossen.
+…
 3
-Die Entscheide über die Zweckbestimmung oder deren Änderung sind während dreissig Tagen öffentlich aufzulegen.
+…
 Art. 158 Unterhalt der Wege – Grundsätze
 1
 Die durch die Gemeinden übernommenen Wege werden durch diese unterhalten, sobald die Übertragung vollzogen wurde.
 2
-Die Körperschaftswege werden, unabhängig davon, ob sie dem Gemeingebrauch zugewiesen wurden oder nicht, von der Körperschaft unterhalten. Die
-Gemeinden können dennoch den Unterhalt übernehmen und von den interessierten Eigentümern einen von der Schätzungskommission festgesetzten Beitrag verlangen.
+Die Wege, die im Eigentum der Körperschaft bleiben, unabhängig davon,
+ob sie im Gemeingebrauch sind oder nicht, werden von der Körperschaft unterhalten. Die Gemeinden können dennoch den Unterhalt übernehmen und
+von den interessierten Eigentümern einen von der Schätzungskommission
+festgesetzten Beitrag verlangen.
 Art. 159 Unterhalt der Wege – Besondere Fälle
 1
 Dienen die Körperschaftswege in bedeutendem Masse weder land- noch
@@ -1695,16 +1690,16 @@ Art. 160
 
 Beiträge – Unterhalt
 
+Art. 161 Beiträge – Erhebliche Wiederinstandstellung
+1
+An die Kosten für eine erhebliche Wiederinstandstellung eines namentlich
+durch Naturgewalten beschädigten Alpweges werden Beiträge gemäss Artikel 179 ff. gewährt. ...
 36
 
 917.1
 
 Bodenverbesserungen – G
 
-Art. 161 Beiträge – Erhebliche Wiederinstandstellung
-1
-An die Kosten für eine erhebliche Wiederinstandstellung eines namentlich
-durch Naturgewalten beschädigten Alpweges werden Beiträge gemäss Artikel 179 ff. gewährt. ...
 3.8
 
 Mehrzweckunternehmen
@@ -1735,12 +1730,6 @@ Art. 165 Begriff
 Die landwirtschaftlichen Hochbauten umfassen namentlich die Haupt- und
 Nebengebäude des landwirtschaftlichen Betriebes, die Gemeinschaftsstallungen, die Siedlungsgehöfte, die Alpgebäude, die Anlagen zur Aufbewahrung
 von Hofdünger und die Dorfkäsereien.
-37
-
-917.1
-
-Bodenverbesserungen – G
-
 Art. 166
 
 …
@@ -1749,9 +1738,16 @@ Art. 167 Projekt und Beiträge
 1
 Das Ausführungsprojekt hat technischen und wirtschaftlichen Bedingungen
 zu entsprechen, die der beabsichtigten Bewirtschaftung angepasst sind.
-2
+37
+
+917.1
+
+Bodenverbesserungen – G
+
 Die Gewährung von Beiträgen an bedeutende landwirtschaftliche Hochbauten erfolgt auf der Grundlage eines Raumprogrammes, eines Betriebsvoranschlages und eines Finanzierungsplanes, der darlegt, dass die dem Bauherrn
 verbleibenden Kosten für ihn tragbar sind.
+2
+
 3.10
 
 Andere Bodenverbesserungen
@@ -1780,6 +1776,12 @@ Im Falle einer Zweckentfremdung kann sie die gesamte oder die teilweise
 Rückerstattung der kantonalen und eidgenössischen Beiträge fordern. Die
 Gemeinde, die Beiträge gewährt hat, kann ebenfalls deren Rückerstattung
 fordern.
+Art. 172
+
+Unterhalt der Werke – Durch die Gemeinde übernommene Werke
+1
+Die Wege und die andern von der Gemeinde übernommenen Werke sind, ab
+ihrer Abnahme durch den Bauherrn, von ihr zu unterhalten.
 
 38
 
@@ -1787,12 +1789,6 @@ fordern.
 
 Bodenverbesserungen – G
 
-Art. 172
-
-Unterhalt der Werke – Durch die Gemeinde übernommene Werke
-1
-Die Wege und die andern von der Gemeinde übernommenen Werke sind, ab
-ihrer Abnahme durch den Bauherrn, von ihr zu unterhalten.
 Art. 173
 
 Unterhalt der Werke – Körperschaftswerke
@@ -1832,15 +1828,16 @@ Art. 176 Unterhalt der Werke – Werke anderer Unternehmen
 1
 Für den Unterhalt der durch privatrechtliche oder durch kommunale oder
 durch interkommunale Unternehmen erstellten Werke hat der Bauherr aufzukommen.
+Art. 177 Unterhalt der Werke – Alpwege
+1
+Die Alpwege sind gemäss Artikel 158 und 159 zu unterhalten.
+
 39
 
 917.1
 
 Bodenverbesserungen – G
 
-Art. 177 Unterhalt der Werke – Alpwege
-1
-Die Alpwege sind gemäss Artikel 158 und 159 zu unterhalten.
 Art. 178 Schäden
 1
 Wer ein Werk beschädigt, macht sich gemäss Artikel 145 des Strafgesetzbuches strafbar.
@@ -2828,6 +2825,22 @@ Beschluss
 05.11.2021
 05.11.2021
 05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Berührtes Element
 Art. 5 Abs. 1
@@ -2847,6 +2860,22 @@ Art. 195 Abs. 1
 Art. 208 Abs. 1
 Art. 208 Abs. 2
 Art. 208 Abs. 3
+Art. 10 Abs. 1
+Art. 18a Abs. 2
+Art. 18a Abs. 3
+Art. 18a Abs. 4
+Art. 94a
+Art. 95 Abs. 1
+Art. 95 Abs. 2
+Art. 96
+Art. 113
+Art. 113 Abs. 1
+Art. 120 Abs. 1, f)
+Art. 157 Abs. 1
+Art. 157 Abs. 1a
+Art. 157 Abs. 2
+Art. 157 Abs. 3
+Art. 158 Abs. 2
 
 Änderungstyp
 geändert
@@ -2866,6 +2895,22 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 
 Inkrafttreten
 01.04.2019
@@ -2885,6 +2930,22 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2019_023
@@ -2904,6 +2965,22 @@ Quelle (ASF seit 2002)
 2021_144
 2021_144
 2021_144
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 
 Inkrafttreten
 01.01.1991
@@ -2918,22 +2995,6 @@ Inkrafttreten
 01.04.2019
 01.01.2022
 01.01.2022
-01.03.2007
-01.01.2003
-01.01.2003
-01.01.1997
-01.01.2003
-01.03.2007
-01.04.2019
-01.01.2022
-01.01.1997
-01.01.1997
-01.01.1997
-01.03.2007
-01.01.2003
-01.01.2003
-01.02.2004
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 241 / d 242
@@ -2948,22 +3009,6 @@ BL/AGS 1991 f 448 / d 455
 2019_023
 2021_144
 2021_144
-2006_111
-2002_120
-2002_120
-BL/AGS 1996 f 562 / d 567
-2002_120
-2006_111
-2019_023
-2021_144
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1996 f 562 / d 567
-2006_111
-2002_120
-2002_120
-2003_161
-2002_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2979,22 +3024,6 @@ Art. 5
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 3
-Art. 6
-Art. 7
-Art. 13
-Art. 14
-Art. 14
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 16
-Art. 18a
-Art. 18b
-Art. 18b
-Art. 19
-Art. 21
-Art. 51
-Art. 54
 
 Änderungstyp
 Grunderlass
@@ -3004,22 +3033,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -3039,22 +3052,6 @@ Beschluss
 02.04.2019
 05.11.2021
 05.11.2021
-03.10.2006
-14.11.2002
-14.11.2002
-12.11.1996
-14.11.2002
-03.10.2006
-02.04.2019
-05.11.2021
-12.11.1996
-12.11.1996
-12.11.1996
-03.10.2006
-14.11.2002
-14.11.2002
-07.11.2003
-14.11.2002
 
 52
 
@@ -3062,6 +3059,26 @@ Beschluss
 
 Bodenverbesserungen – G
 Berührtes Element
+Art. 6
+Art. 7
+Art. 10 Abs. 1
+Art. 13
+Art. 14
+Art. 14
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 16
+Art. 18a
+Art. 18a Abs. 2
+Art. 18a Abs. 3
+Art. 18a Abs. 4
+Art. 18b
+Art. 18b
+Art. 19
+Art. 21
+Art. 51
+Art. 54
 Art. 54 Abs. 4
 Art. 59
 Art. 67
@@ -3073,7 +3090,14 @@ Art. 75
 Art. 78
 Art. 80
 Art. 84
+Art. 94a
+Art. 95 Abs. 1
+Art. 95 Abs. 2
+Art. 96
+Art. 113
+Art. 113 Abs. 1
 Art. 115
+Art. 120 Abs. 1, f)
 Art. 135
 Art. 138
 Art. 138 Abs. 1
@@ -3087,8 +3111,236 @@ Art. 149
 Art. 152
 Art. 152
 Art. 152 Abs. 2
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+03.10.2006
+14.11.2002
+05.11.2021
+14.11.2002
+12.11.1996
+14.11.2002
+03.10.2006
+02.04.2019
+05.11.2021
+12.11.1996
+12.11.1996
+05.11.2021
+05.11.2021
+05.11.2021
+12.11.1996
+03.10.2006
+14.11.2002
+14.11.2002
+07.11.2003
+14.11.2002
+02.04.2019
+25.09.1991
+08.09.2011
+10.02.2012
+08.09.2011
+10.02.2012
+31.05.2010
+14.11.2002
+25.09.1991
+25.09.1991
+07.11.2003
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+25.09.1991
+05.11.2021
+07.11.2003
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+28.03.2008
+07.11.2003
+07.11.2003
+14.11.2002
+03.10.2006
+02.04.2019
+
+53
+
+Inkrafttreten
+01.03.2007
+01.01.2003
+01.01.2023
+01.01.2003
+01.01.1997
+01.01.2003
+01.03.2007
+01.04.2019
+01.01.2022
+01.01.1997
+01.01.1997
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.1997
+01.03.2007
+01.01.2003
+01.01.2003
+01.02.2004
+01.01.2003
+01.04.2019
+01.01.1992
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2011
+01.01.2003
+01.01.1992
+01.01.1992
+01.02.2004
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.1992
+01.01.2023
+01.02.2004
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.05.2008
+01.02.2004
+01.02.2004
+01.01.2003
+01.03.2007
+01.04.2019
+
+Quelle (ASF seit 2002)
+2006_111
+2002_120
+2021_147
+2002_120
+BL/AGS 1996 f 562 / d 567
+2002_120
+2006_111
+2019_023
+2021_144
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1996 f 562 / d 567
+2021_147
+2021_147
+2021_147
+BL/AGS 1996 f 562 / d 567
+2006_111
+2002_120
+2002_120
+2003_161
+2002_120
+2019_023
+BL/AGS 1991 f 448 / d 455
+2011_107
+2012_016
+2011_107
+2012_016
+2010_066
+2002_120
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2003_161
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+BL/AGS 1991 f 448 / d 455
+2021_147
+2003_161
+2002_120
+2019_023
+2002_120
+2019_023
+2002_120
+2019_023
+2008_041
+2003_161
+2003_161
+2002_120
+2006_111
+2019_023
+
+917.1
+
+Bodenverbesserungen – G
+Berührtes Element
 Art. 152 Abs. 2
 Art. 155
+Art. 157 Abs. 1
+Art. 157 Abs. 1a
+Art. 157 Abs. 2
+Art. 157 Abs. 3
+Art. 158 Abs. 2
 Art. 160
 Art. 161
 Art. 163
@@ -3114,34 +3366,34 @@ Art. 195
 Art. 195 Abs. 1
 Abschnitt 6
 Abschnitt 6.1
+Art. 197
+Art. 197
+Art. 198
+Art. 198
+Art. 198
+Art. 199
+Art. 200
+Art. 201
+Art. 202
+Art. 202a
+Abschnitt 6.2
+Art. 203
+Art. 203
+Art. 204
+Art. 204
+Art. 204
+Art. 205
+Art. 205
+Art. 205
+Art. 206
 
 Änderungstyp
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
+eingefügt
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -3158,6 +3410,26 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3170,33 +3442,13 @@ geändert
 geändert
 
 Beschluss
-02.04.2019
-25.09.1991
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-31.05.2010
-14.11.2002
-25.09.1991
-25.09.1991
-07.11.2003
-25.09.1991
-07.11.2003
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-28.03.2008
-07.11.2003
-07.11.2003
-14.11.2002
-03.10.2006
-02.04.2019
 05.11.2021
 07.11.2003
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 11.01.1994
 11.01.1994
 02.03.1999
@@ -3222,37 +3474,37 @@ Beschluss
 05.11.2021
 25.09.1991
 25.09.1991
+25.09.1991
+14.11.2002
+25.09.1991
+14.11.2002
+12.09.2012
+25.09.1991
+25.09.1991
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
+17.09.1998
+11.05.2007
+25.09.1991
+14.11.2002
+11.05.2007
+25.09.1991
 
-53
+54
 
 Inkrafttreten
-01.04.2019
-01.01.1992
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2011
-01.01.2003
-01.01.1992
-01.01.1992
-01.02.2004
-01.01.1992
-01.02.2004
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.05.2008
-01.02.2004
-01.02.2004
-01.01.2003
-01.03.2007
-01.04.2019
 01.01.2022
 01.02.2004
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.1994
 01.01.1994
 01.11.1999
@@ -3278,35 +3530,35 @@ Inkrafttreten
 01.01.2022
 01.01.1992
 01.01.1992
+01.01.1992
+01.01.2003
+01.01.1992
+01.01.2003
+01.01.2014
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
+01.01.1999
+01.01.2008
+01.01.1992
+01.01.2003
+01.01.2008
+01.01.1992
 
 Quelle (ASF seit 2002)
-2019_023
-BL/AGS 1991 f 448 / d 455
-2011_107
-2012_016
-2011_107
-2012_016
-2010_066
-2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2003_161
-BL/AGS 1991 f 448 / d 455
-2003_161
-2002_120
-2019_023
-2002_120
-2019_023
-2002_120
-2019_023
-2008_041
-2003_161
-2003_161
-2002_120
-2006_111
-2019_023
 2021_144
 2003_161
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 BL/AGS 1994 f 58 / d 59
 BL/AGS 1994 f 58 / d 59
 BL/AGS 1999 f 58 / d 59
@@ -3332,31 +3584,31 @@ BL/AGS 1993 f 449 / d 452
 2021_144
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2002_120
+BL/AGS 1991 f 448 / d 455
+2002_120
+2012_084
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1998 f 462 / d 469
+2007_060
+BL/AGS 1991 f 448 / d 455
+2002_120
+2007_060
+BL/AGS 1991 f 448 / d 455
 
 917.1
 
 Bodenverbesserungen – G
 Berührtes Element
-Art. 197
-Art. 197
-Art. 198
-Art. 198
-Art. 198
-Art. 199
-Art. 200
-Art. 201
-Art. 202
-Art. 202a
-Abschnitt 6.2
-Art. 203
-Art. 203
-Art. 204
-Art. 204
-Art. 204
-Art. 205
-Art. 205
-Art. 205
-Art. 206
 Art. 207
 Art. 207a
 Art. 207a
@@ -3379,26 +3631,6 @@ Art. 212-222
 
 Änderungstyp
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -3420,26 +3652,6 @@ aufgehoben
 
 Beschluss
 25.09.1991
-14.11.2002
-25.09.1991
-14.11.2002
-12.09.2012
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
-17.09.1998
-11.05.2007
-25.09.1991
-14.11.2002
-11.05.2007
-25.09.1991
-25.09.1991
 17.09.1998
 08.01.2008
 09.09.2009
@@ -3459,29 +3671,9 @@ Beschluss
 25.09.1991
 25.09.1991
 
-54
+55
 
 Inkrafttreten
-01.01.1992
-01.01.2003
-01.01.1992
-01.01.2003
-01.01.2014
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
-01.01.1999
-01.01.2008
-01.01.1992
-01.01.2003
-01.01.2008
-01.01.1992
 01.01.1992
 01.01.1999
 01.01.2008
@@ -3503,26 +3695,6 @@ Inkrafttreten
 01.01.1992
 
 Quelle (ASF seit 2002)
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-2002_120
-2012_084
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 462 / d 469
-2007_060
-BL/AGS 1991 f 448 / d 455
-2002_120
-2007_060
-BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 462 / d 469
 2008_001
