@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.411"
 title: "Besondere Studienordnung für den Bachelor of Arts in Fine Arts der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2019-08-01"
-source: "https://zh.odat.ch/cc/414.263.411-105.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.263.411-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23935"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -321,7 +321,7 @@ Für einen Abschluss im Bachelor Fine Arts sind mindestens fünf Semester im Bac
 
 <sup>4</sup> Die Diplomurkunde wird am Ende des Abschlusssemesters überreicht.
 
-<sup>5</sup> Der Bachelorstudiengang wird mit dem Titel «Bachelor of Arts ZFH in Fine Arts» abgeschlossen.
+<sup>5</sup> Der Bachelorstudiengang wird mit dem Titel «Bachelor of Arts ZHdK in Fine Arts» abgeschlossen.[^4]
 
 # H. Schlussbestimmungen
 
@@ -339,4 +339,5 @@ Diese Studienordnung ersetzt die Besondere Studienordnung des Studiengangs Bache
 
 [^1]: OS 74, 150; Begründung siehe ABl 2019-02-01. Vom Fachhochschulrat genehmigt am 11. Dezember 2018.
 [^2]: Inkrafttreten: 1. August 2019.
-[^3]: LS 414.262.
+[^3]: Obsolet.
+[^4]: Fassung gemäss B vom 24. August 2022 (OS 77, 579; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
