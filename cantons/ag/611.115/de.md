@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Fonds"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/2943/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/3251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Fonds \*
 
 (Swisslos-Fonds-Verordnung, SLFV)
 
-Vom 13.09.1999 (Stand 01.01.2021)
+Vom 13.09.1999 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -71,13 +71,13 @@ beschliesst:
 
 ###### § 4 Beitragsgesuch
 
-<sup>1</sup> Das Gesuch um einen Beitrag aus dem Swisslos-Fonds ist dem Regierungsrat oder dem zuständigen Departement einzureichen. \*
+<sup>1</sup> Das Gesuch um einen Beitrag aus dem Swisslos-Fonds ist dem Departement Bildung, Kultur und Sport (BKS) einzureichen. \*
 
 <sup>2</sup> Dem Gesuch sind alle sachdienlichen Unterlagen, mindestens aber ein Kostenvoranschlag und ein Finanzierungsplan beizulegen. Es ist anzugeben, an welche Stellen ebenfalls Beitragsgesuche gerichtet wurden.
 
-<sup>3</sup> Das zuständige Departement prüft die Unterlagen auf Vollständigkeit und kann die Vorlage weiterer Unterlagen wie Statuten, Jahresrechnungen, Pläne, Verträge usw. verlangen.
+<sup>3</sup> Das BKS prüft die Unterlagen auf Vollständigkeit und kann die Vorlage weiterer Unterlagen wie Statuten, Jahresrechnungen, Pläne, Verträge usw. verlangen. \*
 
-<sup>4</sup> Über Gesuche um Beiträge gemäss § 2 Abs. 2 lit. g entscheidet das Departement Bildung, Kultur und Sport. \*
+<sup>4</sup> Über Gesuche um Beiträge gemäss § 2 Abs. 2 lit. g entscheidet das BKS. \*
 
 ###### § 5 Nachträgliche Gesuche
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>2</sup> Beitragszusicherungen erfolgen unter dem Vorbehalt, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen, kantonalen und kommunalen Rechts eingeholt und erteilt werden.
 
-<sup>3</sup> Nach Abschluss der Arbeiten ist dem in der Beitragszusicherung genannten zuständigen Departement die detaillierte Bauabrechnung vorzulegen. Die definitive Festlegung des Beitrags erfolgt gestützt auf die Bauabrechnung und allfällige weitere Abklärungen durch das Departement.
+<sup>3</sup> Nach Abschluss der Arbeiten ist dem BKS die detaillierte Bauabrechnung vorzulegen. Die definitive Festlegung des Beitrags erfolgt gestützt auf die Bauabrechnung und allfällige weitere Abklärungen durch das BKS. \*
 
 <sup>4</sup> Der Beitrag kann nach Massgabe des Baufortschritts gestützt auf Teilabrechnungen in Teilbeiträgen ausgerichtet werden. In diesem Fall ist eine genügende Summe bis zur Schlussabrechnung zurückzubehalten.
 
@@ -103,15 +103,15 @@ beschliesst:
 
 <sup>1</sup> Beiträge für Veranstaltungen werden in der Form eines festen Beitrags oder einer Defizitgarantie gewährt. Unter gleichzeitiger Bestimmung eines Maximalbetrages wird die Übernahme eines prozentualen Anteils am Defizit (Beitragssatz) zugesichert.
 
-<sup>2</sup> Nach Abschluss der Veranstaltung ist dem in der Beitragszusicherung genannten zuständigen Departement eine Abrechnung vorzulegen. Die definitive Festlegung des Beitrags erfolgt gestützt auf die Abrechnung und allfällige weitere Abklärungen durch das Departement.
+<sup>2</sup> Nach Abschluss der Veranstaltung ist dem BKS eine Abrechnung vorzulegen. Die definitive Festlegung des Beitrags erfolgt gestützt auf die Abrechnung und allfällige weitere Abklärungen durch das BKS. \*
 
 ###### § 8 Auszahlung der Beiträge
 
-<sup>1</sup> Das zuständige Departement überprüft die Einhaltung allfälliger Bedingungen und Auflagen und beauftragt anschliessend die zuständige Zentrale Rechnungsstelle mit der Beitragsauszahlung.
+<sup>1</sup> Das BKS überprüft die Einhaltung allfälliger Bedingungen und Auflagen und beauftragt anschliessend die zuständige Zentrale Rechnungsstelle mit der Beitragsauszahlung. \*
 
 ###### § 9 Kontrolle
 
-<sup>1</sup> Das zuständige Departement sorgt für die Überprüfung einer zweckmässigen Verwendung der gewährten Beiträge.
+<sup>1</sup> Das BKS sorgt für die Überprüfung einer zweckmässigen Verwendung der gewährten Beiträge. \*
 
 <sup>2</sup> Es ist zur Überprüfung aller Vorhaben befugt und kann die Vorlage aller zweckdienlichen Unterlagen verlangen. \*
 
@@ -119,11 +119,11 @@ beschliesst:
 
 # 3. Organisation
 
-###### § 10 Zuständigkeiten des Regierungsrates
+###### § 10 Zuständigkeit des Regierungsrats \*
 
 <sup>1</sup> Der Regierungsrat
 
-- a) befindet über alle Beitragsgesuche;
+- a) \* entscheidet über die Ausrichtung von Beiträgen über Fr. 20'000.– im Einzelfall;
 - b) \* genehmigt die Finanzplanung mit den Jahresschwerpunkten für
   -  Kultur (Kultur allgemein; Kunst; Theater, Film und Musik),
   -  Denkmalpflege und Archäologie,
@@ -133,27 +133,34 @@ beschliesst:
   -  Sozialwesen (Soziale Wohlfahrt),
   -  Gesundheit,
   -  übrige gemeinnützige Vorhaben;
-- c) bestimmt das für die Federführung eines Bereichs zuständige Departement;
+- c) \* …
 - d) \* genehmigt die Jahresrechnung und orientiert den Grossen Rat zusammen mit der Vorlage des Jahresberichts mit Jahresrechnung über die Verwendung der Mittel aus dem Swisslos-Fonds.
 
-###### § 11 Zuständigkeiten der Departemente, der Staatskanzlei oder der Justizleitung \*
+###### § 11 Zuständigkeit des BKS \*
 
-<sup>1</sup> Die Departemente, die Staatskanzlei oder die Justizleitung \*
+<sup>1</sup> Das BKS \*
 
-- a) stellen dem Regierungsrat mittels Einzelvortrag Antrag zu Gesuchen um Ausrichtung von Beiträgen über Fr. 300'000.– im Einzelfall;
-- b) können dem Regierungsrat mittels Sammelvortrag, in der Regel höchstens viermal pro Jahr, Antrag zu Gesuchen um Ausrichtung von Beiträgen bis zu Fr. 300'000.– im Einzelfall stellen;
-- c) weisen in ihren Vorlagen den Stand des Kredits der jeweiligen Bereiche aus;
-- d) prüfen die Abrechnungen, legen die definitive Beitragshöhe für Fälle gemäss Ziff. 6 Abs. 3 und Ziff. 7 Abs. 2 fest und veranlassen die Auszahlung der bewilligten Beiträge;
-- e) weisen ungenügend dokumentierte Gesuche zur Vervollständigung an die Gesuchstellenden zurück;
-- f) können offensichtlich aussichtslose Gesuche mit entsprechender Begründung zurückweisen.
+- a) \* entscheidet über die Ausrichtung von Beiträgen bis Fr. 20'000.– im Einzelfall;
+- b) \* stellt dem Regierungsrat Antrag um Ausrichtung von Beiträgen über Fr. 20'000.– im Einzelfall; bei Beiträgen bis Fr. 250'000.– im Einzelfall kann dies mittels Sammelvortrag erfolgen;
+- c) \* weist in seinen Vorlagen die finanzielle Auswirkung auf die Finanzplanung gemäss § 10 Abs. 1 lit. b aus;
+- d) \* prüft die Abrechnungen, legt die definitive Beitragshöhe für Fälle gemäss den §§ 6 Abs. 3 und 7 Abs. 2 fest und veranlasst die Auszahlung der bewilligten Beiträge;
+- e) \* weist ungenügend dokumentierte Gesuche zur Vervollständigung an die Gesuchstellenden zurück;
+- f) \* lehnt Gesuche, welche die lotterierechtlichen Vorgaben nicht erfüllen, ab;
+- g) \* holt bei den betroffenen Departementen oder der Staatskanzlei eine Stellungnahme ein.
 
-###### § 12 Zuständigkeiten des Departementes Finanzen und Ressourcen \*
+<sup>2</sup> In begründeten Einzelfällen, namentlich bei Differenzen in der Beurteilung zwischen dem BKS und den Departementen beziehungsweise der Staatskanzlei, bei besonderer politischer Tragweite, bei besonderer Bedeutung oder in Fällen mit grosser präjudizierender Wirkung wird die Angelegenheit dem Regierungsrat zum Entscheid unterbreitet. \*
+
+###### § 12 Zuständigkeit des Departements Finanzen und Ressourcen \*
 
 <sup>1</sup> Das Departement Finanzen und Ressourcen verwaltet den Swisslos-Fonds und \*
 
 - a) stellt dem Regierungsrat Antrag über die Festlegung der Jahresschwerpunkte und des Rahmenbudgets;
 - b) \* legt jeweils zum Jahresbeginn dem Regierungsrat eine Gesamtübersicht über die geplanten Erträge und Aufwendungen sowie über die hängigen Verpflichtungen vor;
 - c) \* erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen und unterbreitet sie dem Regierungsrat zusammen mit dem Jahresbericht zur Genehmigung.
+
+###### § 12a \* Mitberichtsverfahren
+
+<sup>1</sup> Bei Beiträgen über Fr. 20'000.– ist ein Mitberichtsverfahren mit dem Departement Finanzen und Ressourcen sowie dem Rechtsdienst des Regierungsrats durchzuführen; bei Differenzen in der Beurteilung ist auch das jeweilige Departement beziehungsweise die Staatskanzlei in das Mitberichtsverfahren miteinzubeziehen.
 
 # 4. Schluss- und Übergangsbestimmungen
 
@@ -168,6 +175,10 @@ beschliesst:
 ###### § 14a \* Übergangsbestimmung zur Änderung vom 22. Januar 2014
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens der Rechtsänderung vom 22. Januar 2014 hängigen Gesuche werden nach neuem Recht beurteilt.
+
+###### § 14b \* Übergangsbestimmung zur Änderung vom 22. Dezember 2021
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der Rechtsänderung vom 22. Dezember 2021 hängigen Gesuche werden nach bisherigem Recht beurteilt.
 
 ###### § 15 Inkrafttreten
 
@@ -250,6 +261,29 @@ Pfirter
 | 15.04.2020 | 20.04.2020 | § 3 Abs. 5 | eingefügt | 2020/5--10 |
 | 15.04.2020 | 20.04.2020 | § 4 Abs. 4 | eingefügt | 2020/5--10 |
 | 11.11.2020 | 01.01.2021 | Ingress | geändert | 2020/15-24 |
+| 22.12.2021 | 01.01.2023 | § 4 Abs. 1 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 4 Abs. 3 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 4 Abs. 4 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 6 Abs. 3 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 7 Abs. 2 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 8 Abs. 1 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 9 Abs. 1 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 10 | Titel geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 10 Abs. 1, lit. a) | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 10 Abs. 1, lit. c) | aufgehoben | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 | Titel geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1 | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1, lit. a) | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1, lit. b) | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1, lit. c) | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1, lit. d) | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1, lit. e) | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1, lit. f) | geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 1, lit. g) | eingefügt | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 11 Abs. 2 | eingefügt | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 12 | Titel geändert | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 12a | eingefügt | 2022/18-01 |
+| 22.12.2021 | 01.01.2023 | § 14b | eingefügt | 2022/18-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -291,28 +325,51 @@ Pfirter
 | § 3 Abs. 4 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 3 Abs. 5 | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5--10 |
 | § 4 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 4 Abs. 1 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 4 Abs. 3 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 4 Abs. 4 | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5--10 |
+| § 4 Abs. 4 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 6 | 22.01.2014 | 01.03.2014 | Titel geändert | 2014/1-04 |
 | § 6 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 6 Abs. 1<sup>bis</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
 | § 6 Abs. 1<sup>ter</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
 | § 6 Abs. 1<sup>quater</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 6 Abs. 3 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 7 Abs. 2 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 8 Abs. 1 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 9 Abs. 1 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 9 Abs. 2 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 10 | 22.12.2021 | 01.01.2023 | Titel geändert | 2022/18-01 |
+| § 10 Abs. 1, lit. a) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 10 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 10 Abs. 1, lit. b) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 10 Abs. 1, lit. b), 8. | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 10 Abs. 1, lit. c) | 22.12.2021 | 01.01.2023 | aufgehoben | 2022/18-01 |
 | § 10 Abs. 1, lit. d) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 10 Abs. 1, lit. d) | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 11 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
+| § 11 | 22.12.2021 | 01.01.2023 | Titel geändert | 2022/18-01 |
 | § 11 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 11 Abs. 1 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1, lit. a) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1, lit. b) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1, lit. c) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1, lit. d) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1, lit. e) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1, lit. f) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1, lit. g) | 22.12.2021 | 01.01.2023 | eingefügt | 2022/18-01 |
+| § 11 Abs. 2 | 22.12.2021 | 01.01.2023 | eingefügt | 2022/18-01 |
 | § 12 | 23.11.2005 | 01.01.2006 | Titel geändert | 2005 S. 761 |
+| § 12 | 22.12.2021 | 01.01.2023 | Titel geändert | 2022/18-01 |
 | § 12 Abs. 1 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 345 |
 | § 12 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 12 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 12 Abs. 1, lit. c) | 29.06.2005 | 01.09.2005 | geändert | 2005 S.345 |
+| § 12a | 22.12.2021 | 01.01.2023 | eingefügt | 2022/18-01 |
 | § 13 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 14 | 22.01.2014 | 01.03.2014 | aufgehoben | 2014/1-04 |
 | § 14a | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 14b | 22.12.2021 | 01.01.2023 | eingefügt | 2022/18-01 |
 | § 15 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 
 [^1]: SAR 959.300
