@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ein- und Ausfuhr von Gemüse, <br>Obst und Gartenbauerz
 
 (VEAGOG)
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2022)
+vom 7. Dezember 1998 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -95,17 +95,17 @@ Als zu Beginn der Bewirtschaftungsperiode vorhanden im Sinne von Artikel 15 des 
 
 <sup>1</sup> Die anmeldepflichtige Person nach Artikel 55 der Zollverordnung vom 1. November 2006[^29], die Inhaberin oder Inhaber von Zollkontingentsanteilen ist, kann in der nicht bewirtschafteten Periode eingeführte landwirtschaftliche Erzeugnisse, die zu Beginn der Bewirtschaftungsperiode auf Handelsstufe bei ihr noch vorhanden sind, auf den Beginn des entsprechenden Zeitpunkts nach Artikel 7 Absatz 1 ihrem Zollkontingentsanteil anrechnen lassen.
 
-<sup>2</sup> Die Inhaberin oder der Inhaber von Zollkontingentsanteilen muss die anzurechnende Warenmenge vor dem Einreichen der Zollanmeldung nach Artikel 59 der Zollverordnung vom 1. November 2006 über die gesicherte Internetanwendung abbuchen.
+<sup>2</sup> Die Inhaberin oder der Inhaber von Zollkontingentsanteilen muss die anzurechnende Warenmenge vor dem Einreichen der Zollanmeldung nach Artikel 59 der Zollverordnung über die vom BLW bereitgestellte Internetanwendung abbuchen.[^30]
 
-###### Art. 8[^30]
+###### Art. 8[^31]
 
-###### Art. 9[^31] Konformitätskontrolle für die Ausfuhr
+###### Art. 9[^32] Konformitätskontrolle für die Ausfuhr
 
-<sup>1</sup> Die Ausfuhr von Waren nach Anhang 1 muss den Normen entsprechen, die in der Verordnung der Europäischen Gemeinschaft nach Anhang 1 festgehalten oder anerkannt sind. Sie untersteht der Konformitätskontrolle.[^32]
+<sup>1</sup> Die Ausfuhr von Waren nach Anhang 1 muss den Normen entsprechen, die in der Verordnung der Europäischen Gemeinschaft nach Anhang 1 festgehalten oder anerkannt sind. Sie untersteht der Konformitätskontrolle.[^33]
 
 <sup>2</sup> Der Exporteur ist verpflichtet, rechtzeitig an die nach Artikel 20 beauftragte Organisation den Kontrollort und die Tarifnummer des Produktes, die Produktemenge sowie den vorgesehenen Versandzeitpunkt anzumelden.
 
-<sup>3</sup> Das BLW kann Anhang 1 dem jeweiligen geltenden Stand der Verordnung der Europäischen Gemeinschaft anpassen und die betroffenen Waren bezeichnen.[^33]
+<sup>3</sup> Das BLW kann Anhang 1 dem jeweiligen geltenden Stand der Verordnung der Europäischen Gemeinschaft anpassen und die betroffenen Waren bezeichnen.[^34]
 
 ## 2. Abschnitt: Tiefkühlgemüse
 
@@ -113,11 +113,11 @@ Als zu Beginn der Bewirtschaftungsperiode vorhanden im Sinne von Artikel 15 des 
 
 Das BLW kann das Zollkontingent Nummer 16 vorübergehend erhöhen:
 
-- a.[^34] ...
+- a.[^35] …
 - b. bei nachgewiesenen Ernteausfällen von Schweizer Konserven- und Tiefkühlgemüse;
 - c. für die Zuteilung einer Mindestmenge an Erstgesuchsteller.
 
-###### Art. 11[^35] Zuteilung der Zollkontingentsanteile
+###### Art. 11[^36] Zuteilung der Zollkontingentsanteile
 
 Das BLW teilt die Zollkontingentsanteile nach folgenden Kriterien zu:
 
@@ -126,13 +126,13 @@ Das BLW teilt die Zollkontingentsanteile nach folgenden Kriterien zu:
 
 ## 3. Abschnitt: Schnittblumen
 
-###### Art. 12[^36] Zollkontingent
+###### Art. 12[^37] Zollkontingent
 
 <sup>1</sup> Die Kontingentsperiode dauert jeweils vom 1. Mai bis zum 25. Oktober.
 
 <sup>2</sup> Auf eine Regelung zur Verteilung des Zollkontingents Nr. 13 wird verzichtet*.*
 
-###### Art. 13 und 14[^37]
+###### Art. 13 und 14[^38]
 
 ## 4. Abschnitt: Mostobst und Obsterzeugnisse
 
@@ -144,19 +144,19 @@ Das BLW teilt die Zollkontingentsanteile nach folgenden Kriterien zu:
 
 <sup>3</sup> Die Verteilung der zusätzlichen Mengen erfolgt nach denselben Kriterien wie bei den Zollkontingenten.
 
-###### Art. 16[^38] Zuteilung der Anteile an den Zollkontingenten Nummer 20 und 21
+###### Art. 16[^39] Zuteilung der Anteile an den Zollkontingenten Nummer 20 und 21
 
 Die Anteile an den Zollkontingenten Nummer 20 und 21 werden nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
 
-###### Art. 17[^39]
+###### Art. 17[^40]
 
 ## 5. Abschnitt: Obstgehölze
 
-###### Art. 18[^40]
+###### Art. 18[^41]
 
-###### Art. 18a[^41] Freigabe des Zollkontingents Obstgehölze
+###### Art. 18a[^42] Freigabe des Zollkontingents Obstgehölze
 
-<sup>1</sup> Das Zollkontingent Nummer 104 (Obstgehölze) nach Anhang 3 der Freihandelsverordnung 1 vom 18. Juni 2008[^42] wird in mehreren Tranchen zeitlich gestaffelt frei- gegeben. Das BLW kann den Beginn der Perioden ändern, damit dieser nicht auf einen staatlich anerkannten Feiertag, einen Samstag oder einen Sonntag fällt.
+<sup>1</sup> Das Zollkontingent Nummer 104 (Obstgehölze) nach Anhang 3 der Freihandelsverordnung 1 vom 18. Juni 2008[^43] wird in mehreren Tranchen zeitlich gestaffelt frei- gegeben. Das BLW kann den Beginn der Perioden ändern, damit dieser nicht auf einen staatlich anerkannten Feiertag, einen Samstag oder einen Sonntag fällt.
 
 <sup>2</sup> Das Zollkontingent wird in folgenden Teilmengen für die Einfuhr freigegeben:
 
@@ -165,21 +165,21 @@ Die Anteile an den Zollkontingenten Nummer 20 und 21 werden nach der Reihenfolge
 | 20 000 Pflanzen | 2. Februar bis 31. Dezember |
 | 20 000 Pflanzen | 2. März bis 31. Dezember |
 | 10 000 Pflanzen | 3. November bis 31. Dezember |
-| 10 000 Pflanzen | 30. November bis 31. Dezember.[^43] |
+| 10 000 Pflanzen | 30. November bis 31. Dezember.[^44] |
 
 # 3. Kapitel: Vollzugsbestimmungen
 
 ## 1. Abschnitt: Aufgaben und Kompetenzen
 
-###### Art. 19[^44] BLW
+###### Art. 19[^45] BLW
 
 Das BLW legt die Daten nach den Artikeln 4 Absatz 1 Buchstabe b, 6 Absatz 1 Buchstabe a und 11 Buchstabe b sowie die Zollkontingentsteilmengen nach Artikel 5 Absätze 1 und 3 Buchstabe b in einer Verordnung fest. Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen auf seiner Website. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Der vollständige Text der Verordnungsänderungen kann beim BLW eingesehen oder bezogen werden.
 
 ###### Art. 20 Konformitätskontrollstelle
 
-<sup>1</sup> Das BLW beauftragt eine private Organisation mit der Kontrolle der Konformität mit den Normen der Europäischen Gemeinschaft.[^45]
+<sup>1</sup> Das BLW beauftragt eine private Organisation mit der Kontrolle der Konformität mit den Normen der Europäischen Gemeinschaft.[^46]
 
-<sup>2</sup> Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung der Konformitätskontrollen.
+<sup>2</sup> Der Leistungsauftrag wird mittels Vertrag erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrags.[^47]
 
 <sup>3</sup> Die Kosten der Konformitätskontrolle werden vom BLW und von der Organisation getragen.
 
@@ -189,17 +189,17 @@ Das BLW legt die Daten nach den Artikeln 4 Absatz 1 Buchstabe b, 6 Absatz 1 Buch
 
 ## 2. Abschnitt: Notwendige Daten
 
-###### Art. 21[^46] Datenerhebung
+###### Art. 21[^48] Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 49 der Agrareinfuhrverordnung vom 26. Oktober 2011[^47] verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 49 der Agrareinfuhrverordnung vom 26. Oktober 2011[^49] verantwortlich.
 
 ###### Art. 22 Koordinationsstellen
 
 <sup>1</sup> Das BLW kann andere Stellen mit der Koordination der Tätigkeit der Kantone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 
-<sup>2</sup> Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 49 der Agrareinfuhrverordnung vom 26. Oktober 2011[^48] beauftragen.[^49]
+<sup>2</sup> Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 49 der Agrareinfuhrverordnung vom 26. Oktober 2011[^50] beauftragen.[^51]
 
-<sup>3</sup> Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
+<sup>3</sup> Der Leistungsauftrag wird mittels Vertrag erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrags.[^52]
 
 <sup>4</sup> Das BLW kann dafür Entschädigungen leisten.
 
@@ -207,7 +207,7 @@ Die Kantone sind für die Erhebung der Daten nach Artikel 49 der Agrareinfuhrver
 
 ## 3. Abschnitt: Verwaltungsmassnahmen
 
-###### Art. 23[^50]
+###### Art. 23[^53]
 
 Inhaberinnen und Inhaber einer GEB, die die Auflagen nach Artikel 6 Absatz 2 nicht einhalten, müssen auf der eingeführten Ware den AKZA entrichten.
 
@@ -217,11 +217,11 @@ Inhaberinnen und Inhaber einer GEB, die die Auflagen nach Artikel 6 Absatz 2 nic
 
 Das BLW vollzieht diese Verordnung.
 
-###### Art. 24a[^51] Übergangsbestimmung zur Änderung vom 11. November 2020
+###### Art. 24a[^54] Übergangsbestimmung zur Änderung vom 11. November 2020
 
 In Abweichung von Artikel 16 erfolgt die Zuteilung der Anteile am Zollkontingent Nummer 21 für die Kontingentsperiode 2021 in Form der Versteigerung.
 
-###### Art. 25[^52]
+###### Art. 25[^55]
 
 ###### Art. 26 Inkrafttreten
 
@@ -233,14 +233,14 @@ Anhang 1
 
 # Gemüse und Obst
 
-Die Vermarktungsnormen der Europäischen Union für die unten aufgeführten Waren sind in der Durchführungsverordnung (EU) Nr. 543/2011[^53] festgelegt.
+Die Vermarktungsnormen der Europäischen Union für die unten aufgeführten Waren sind in der Durchführungsverordnung (EU) Nr. 543/2011[^56] festgelegt.
 
 | Tarifnummer | Warenbezeichnung |
 |---|---|
 | 0702 | Tomaten, frisch oder gekühlt |
 | 0703 | Speisezwiebeln, Schalotten, Knoblauch, Lauch und andere Gemüse der *Allium*-Arten, frisch oder gekühlt |
 | 0704 | Kohl, Blumenkohl, Kohlrabi, Wirsingkohl und ähnliche <br>geniessbare Kohlarten der Gattung *Brassica*, frisch oder gekühlt |
-| 0705 | Salate (*Lactuca sativa*) und Chicorée (*C**i**chorium*-Arten), frisch oder gekühlt |
+| 0705 | Salate (*Lactuca sativa*) und Chicorée (*Cichorium*-Arten), frisch oder gekühlt |
 | 0706 | Karotten und Speisemöhren, Speiserüben, rote Rüben, Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare Wurzeln, frisch oder gekühlt |
 | 0707 | Gurken und Cornichons, frisch oder gekühlt |
 | 0708 | Hülsenfrüchte, auch ausgelöst, frisch oder gekühlt |
@@ -282,7 +282,7 @@ Anhang 2
 [^7]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
 [^8]: SR 916.01
 [^9]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
-[^10]: [2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995 Anhang 4 Ziff. II 8 4659, 2007 1469 Anhang 4 Ziff. 22 2273 3417. AS 2008 3519 Art. 7]. Siehe heute: die Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0).
+[^10]: [2002 1158; 2004 4599, 4971; 2005 569; 2006 867 Anhang Ziff. 3, 2901, 2995 Anhang 4 Ziff. II 8, 4659; 2007 1469 Anhang 4 Ziff. 22, 2273, 3417. AS 2008 3519 Art. 7]. Siehe heute: die Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0).
 [^11]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3329).
 [^12]: SR 632.10 Anhang
 [^13]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
@@ -302,27 +302,30 @@ Anhang 2
 [^27]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6265).
 [^28]: Eingefügt durch Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^29]: SR 631.01
-[^30]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6265).
-[^31]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 936).
-[^32]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^30]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 734).
+[^31]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6265).
+[^32]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 936).
 [^33]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
-[^34]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3329).
-[^35]: Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 2527).
-[^36]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3329).
-[^37]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3329).
-[^38]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5529).
-[^39]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5529).
-[^40]: Aufgehoben durch Ziff. I der V vom 26. Juni 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2509).
-[^41]: Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Febr. 2010 (AS 2009 6361).
-[^42]: SR 632.421.0
-[^43]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5529).
-[^44]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3329).
-[^45]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 936).
-[^46]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
-[^47]: SR 916.01
-[^48]: SR 916.01
-[^49]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
-[^50]: Fassung gemäss Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^51]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5529).
-[^52]: Aufgehoben durch Ziff. IV 65 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^53]: Durchführungsverordnung (EU) Nr. 543/2011 der Kommission vom 7. Juni 2011 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 1234/2007 des Rates für die Sektoren Obst und Gemüse und Verarbeitungserzeugnisse aus Obst und Gemüse, Fassung gemäss ABl. L 157 vom 15.6.2011, S. 1.
+[^34]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^35]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3329).
+[^36]: Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 2527).
+[^37]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3329).
+[^38]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3329).
+[^39]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5529).
+[^40]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5529).
+[^41]: Aufgehoben durch Ziff. I der V vom 26. Juni 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2509).
+[^42]: Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Febr. 2010 (AS 2009 6361).
+[^43]: SR 632.421.0
+[^44]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5529).
+[^45]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3329).
+[^46]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 936).
+[^47]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 734).
+[^48]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^49]: SR 916.01
+[^50]: SR 916.01
+[^51]: Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^52]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 734).
+[^53]: Fassung gemäss Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^54]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5529).
+[^55]: Aufgehoben durch Ziff. IV 65 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^56]: Durchführungsverordnung (EU) Nr. 543/2011 der Kommission vom 7. Juni 2011 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 1234/2007 des Rates für die Sektoren Obst und Gemüse und Verarbeitungserzeugnisse aus Obst und Gemüse, Fassung gemäss ABl. L 157 vom 15.6.2011, S. 1.
