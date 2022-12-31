@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/223093/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Krankenversicherung: Verordnung
 
 Verordnung über die Krankenversicherung im Kanton Basel-Stadt
 (KVO)
-Vom 25. November 2008 (Stand 1. April 2022)
+Vom 25. November 2008 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 3) sowie das Bundesgesetz über die Krankenversicherung (KVG)
 vom 18. März 1994 4),
@@ -105,7 +105,7 @@ die Anwendung der §§ 5 und 6 der Verordnung zum Gesetz betreffend die öffentl
 Zahnpflege (Zahnpflegeverordnung) vom 30. Oktober 2001.
 11)
 e)
-die Ausrichtung undKontrolle der kantonalen Beiträge an die Spital- und Pflegeheimtaxen gemäss § 8a;
+die Ausrichtung und Kontrolle der kantonalen Beiträge an die Spital- und Pflegeheimtaxen gemäss § 8a;
 12)
 f)
 die Ausrichtung und Kontrolle der kantonalen Beiträge an die Kosten der ambulanten
@@ -1301,9 +1301,7 @@ Anhang 2 834.410
 
 Krankenversicherung: Verordnung
 
-Anhang zu § 22 Abs. 2
-
-1)
+Anhang zu § 22 Abs. 21)
 
 T1
 
@@ -1323,7 +1321,7 @@ Krankenversicherungsprämien in Fr. (pro Monat)
 
 Beiträge an die Krankenversicherungsprämien in
 Fr. (pro Monat) in einer besonderen Versicherungsform gemäss Art. 62 Abs. 1
-KVG und § 21 Abs. 1a
+KVG und § 21 Abs. 1bis
 KVO
 
 Kinder
@@ -1374,17 +1372,17 @@ Erwachsene
 
 01
 
-133
-
-292
-
-386
-
 139
 
-298
+304
 
-416
+402
+
+145
+
+310
+
+432
 
 24‘375
 
@@ -1404,17 +1402,17 @@ Erwachsene
 
 02
 
-124
+129
 
-273
+284
 
-362
+377
 
-130
+135
 
-279
+290
 
-392
+407
 
 25‘625
 
@@ -1434,17 +1432,17 @@ Erwachsene
 
 03
 
-116
+121
 
-257
+267
 
-335
+349
 
-122
+127
 
-263
+273
 
-365
+379
 
 26‘875
 
@@ -1464,17 +1462,17 @@ Erwachsene
 
 04
 
-108
+113
 
-238
+247
 
-306
+319
 
-114
+119
 
-244
+253
 
-336
+349
 
 b
 
@@ -1498,17 +1496,17 @@ b
 
 05
 
-105
+110
 
-220
+229
 
-283
+295
 
-111
+116
 
-226
+235
 
-313
+325
 
 29‘375
 
@@ -1528,139 +1526,137 @@ b
 
 06
 
-105b
+110b
 
-204c
+213
 
-258
+269
 
-111b
+116b
 
-210c
+219
 
-288
+299
 
 07
 
-105b
+110b
 
-204
-
-c
-
-231
-
-111
-
-b
+212
 
 c
 
-210
+241
 
-261
+116b
+
+218c
+
+271
 
 87‘000
 
 08
 
-105
+110
 
 b
 
-204
+212
 
 c
 
-206
+215
 
-111
+116
 
 b
 
 c
 
-210
+218
 
-236
+245
 
 89‘000
 
 09
 
-105
+110
 
 b
 
-204c
+212c
 
-182
+190
 
-111b
+116
 
-210c
+b
 
-212
+218c
+
+220
 
 10
 
-105
+110
 
 b
 
-204c
+212c
 
-156
+163
 
-111b
+116
 
-210c
+b
 
-186
+218c
+
+193
 
 11
 
-105b
+110b
 
-204c
+212c
 
-130
+135
 
-111b
+116b
 
-210c
+218c
 
-160
+165
 
 c
 
-103
+107
 
-111
+116b
+
+c
+
+218
+
+137
+
+82
+
+116
 
 b
 
 c
 
-210
+218
 
-133
+112
 
-79
+218c
 
-111
-
-b
-
-c
-
-210
-
-109
-
-210c
-
-84
+86
 
 30‘625
 31‘875
@@ -1756,19 +1752,19 @@ c
 
 12
 
-105b
+110b
 
-204
+212
 
 97‘000
 
 13
 
-105
+110
 
 b
 
-204
+212
 
 c
 
@@ -1776,61 +1772,61 @@ c
 
 14
 
-105
+110
 
 b
 
-204c
-
-54
-
-111b
-
-b
-
-38
-
-111b
-
-210c
-
-68
-
-33
-
-111b
-
-210c
-
-63
-
-29
-
-111
-
-b
-
-c
-
-210
-
-59
-
-26
-
-111
-
-b
-
-c
-
-210
+212c
 
 56
 
-210c
+116b
 
-53
+b
+
+40
+
+116b
+
+218c
+
+70
+
+34
+
+116b
+
+218c
+
+64
+
+30
+
+116
+
+b
+
+c
+
+218
+
+60
+
+27
+
+116
+
+b
+
+c
+
+218
+
+57
+
+218c
+
+54
 
 40‘625
 
@@ -1850,9 +1846,9 @@ c
 
 15
 
-105
+110
 
-204c
+212c
 
 41‘875
 
@@ -1872,9 +1868,9 @@ c
 
 16
 
-105b
+110b
 
-204c
+212c
 c
 
 43‘125
@@ -1909,19 +1905,19 @@ c
 
 17
 
-105b
+110b
 
-204
+212
 
 107‘000
 
 18
 
-105
+110
 
 b
 
-204
+212
 
 c
 
@@ -1929,21 +1925,41 @@ c
 
 19
 
-105
+110
 
 b
 
-204c
+212c
 
-23
+24
 
-111b
+116b
 
 b
 
-210c
+21
 
-50
+116b
+
+218c
+
+51
+
+18
+
+116b
+
+218c
+
+48
+
+16
+
+b
+
+212c
+
+25
 
 46‘875
 
@@ -1963,13 +1979,9 @@ b
 
 20
 
-105
+110
 
-204c
-
-20
-
-111b
+212c
 
 48‘125
 
@@ -1989,29 +2001,13 @@ b
 
 21
 
-105b
+110b
 
-204c
+212c
 
-17
-
-111b
-
-210c
-
-47
-
-105b
+110b
 
 c
-
-15
-
-105b
-
-204c
-
-24
 
 49‘375
 
@@ -2031,7 +2027,9 @@ c
 
 22
 
-204
+212
+
+110
 
 PH = Personenhaushalt
 a
@@ -2043,9 +2041,9 @@ c
 = mind. 50% der Richtprämie. Richtprämie = 90% der kantonalen Durchschnittsprämie der jeweiligen
 Personenkategorie gemäss Tabelle 1
 
-1)
+1
 
-Fassung vom 19. Oktober 2021, in Kraft seit 01. Januar 2022 (KB 23.10.2021).
+Fassung vom 25. Oktober 2022, in Kraft seit 01. Januar 2023 (KB 14.01.2023)
 
 1
 
