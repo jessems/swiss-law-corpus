@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2022-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1593/show_as_json"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.07.2022)
+vom 04.06.2002 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -264,11 +264,8 @@ beschliesst:
 <sup>1</sup> Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende Aufgabenbereiche zugeteilt:
 
 - a. \* Departementssekretariat:
-- b. \* Hoch- und Tiefbauamt:
-  -  Immobilien- und Raumbewirtschaftung,
-  -  Hochbauprojekte,
-  -  Energie und Klima,
-  -  Nutzung der Gewässer,
+- b. \* Tiefbauamt:
+  -  …
   -  Bergregal,
   -  Kantonsstrassen und kantonale Velowege,
   -  Nationalstrassen,
@@ -280,9 +277,9 @@ beschliesst:
   -  Natur- und Landschaftsschutz,
   -  Wildtiere und Jagd,
   -  Naturgefahren,
-  -  Wasserbau,
+  -  Wasserbau, Gewässerunterhalt, Inanspruchnahme von Gewässern und Materialentnahmen sowie Nutzung der Gewässer zu Trink- und Gebrauchszwecken,
   -  …
-- d. \* Amt für Raumentwicklung und Verkehr:
+- d. \* Amt für Raumentwicklung und Energie:
   -  Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und Erschliessungsreglementen),
   -  Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
   -  Gesamtverkehrsplanung,
@@ -290,7 +287,11 @@ beschliesst:
   -  Öffentlicher Verkehr,
   -  Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt,
   -  Telekommunikationsanlagen,
-  -  Baukoordination.
+  -  Energie und Klima (eingeschlossen Ausnützung der Wasserkraft);
+- e. \* Hochbauamt:
+  -  Baukoordination,
+  -  Gebäudebewirtschaftung,
+  -  Hochbauprojekte.
 
 <sup>2</sup> Dem Bau- und Raumentwicklungsdepartement ist zugewiesen: \*
 
@@ -343,7 +344,8 @@ geändert durch:
 - Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2),
 - AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember 2020, in Kraft seit 1.1.2021 (OGS 2021, 2),
 - AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31),
-- Nachtrag vom 21. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 20)
+- Nachtrag vom 21. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 20),
+- Nachtrag vom 8. November 2022, in Kraft seit 1. Januar 2023 (OGS 2022, 25)
 
 OGS 2002, 33
 
@@ -569,6 +571,15 @@ OGS 2002, 33
 | 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, d., 4a. | eingefügt | OGS 2022, 20 |
 | 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, d., 5. | geändert | OGS 2022, 20 |
 | 21.06.2022 | 01.07.2022 | Art. 6 Abs. 2 | eingefügt | OGS 2022, 20 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, b. | geändert | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, b., 1. | aufgehoben | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, b., 2. | aufgehoben | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, b., 3. | aufgehoben | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, b., 3a. | aufgehoben | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, c., 10. | geändert | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, d. | geändert | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, d., 7. | geändert | OGS 2022, 25 |
+| 08.11.2022 | 01.01.2023 | Art. 6 Abs. 1, e. | eingefügt | OGS 2022, 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -754,10 +765,15 @@ OGS 2002, 33
 | Art. 6 Abs. 1, a., 1. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 6 Abs. 1, a., 2. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
 | Art. 6 Abs. 1, b. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b. | 08.11.2022 | 01.01.2023 | geändert | OGS 2022, 25 |
 | Art. 6 Abs. 1, b., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 1. | 08.11.2022 | 01.01.2023 | aufgehoben | OGS 2022, 25 |
 | Art. 6 Abs. 1, b., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 2. | 08.11.2022 | 01.01.2023 | aufgehoben | OGS 2022, 25 |
 | Art. 6 Abs. 1, b., 3. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 3. | 08.11.2022 | 01.01.2023 | aufgehoben | OGS 2022, 25 |
 | Art. 6 Abs. 1, b., 3a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 3a. | 08.11.2022 | 01.01.2023 | aufgehoben | OGS 2022, 25 |
 | Art. 6 Abs. 1, b., 5. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
 | Art. 6 Abs. 1, b., 5. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, b., 5a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
@@ -774,6 +790,7 @@ OGS 2002, 33
 | Art. 6 Abs. 1, c., 8. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, c., 9. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, c., 10. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 10. | 08.11.2022 | 01.01.2023 | geändert | OGS 2022, 25 |
 | Art. 6 Abs. 1, c., 11. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 6 Abs. 1, c., 12. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
 | Art. 6 Abs. 1, c., 13. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
@@ -782,6 +799,7 @@ OGS 2002, 33
 | Art. 6 Abs. 1, c., 16. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
 | Art. 6 Abs. 1, c., 17. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
 | Art. 6 Abs. 1, d. | 20.10.2009 | 01.12.2009 | eingefügt | OGS 2009, 48 |
+| Art. 6 Abs. 1, d. | 08.11.2022 | 01.01.2023 | geändert | OGS 2022, 25 |
 | Art. 6 Abs. 1, d., 3. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
 | Art. 6 Abs. 1, d., 3. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, d., 4. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
@@ -791,6 +809,8 @@ OGS 2002, 33
 | Art. 6 Abs. 1, d., 5. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, d., 6. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
 | Art. 6 Abs. 1, d., 7. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 6 Abs. 1, d., 7. | 08.11.2022 | 01.01.2023 | geändert | OGS 2022, 25 |
+| Art. 6 Abs. 1, e. | 08.11.2022 | 01.01.2023 | eingefügt | OGS 2022, 25 |
 | Art. 6 Abs. 2 | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 
 [^1]: GDB 133.11
