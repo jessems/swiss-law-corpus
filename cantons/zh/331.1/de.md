@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.1"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://zh.odat.ch/cc/331.1-116.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/331.1-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22620"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1096,6 +1096,8 @@ Soweit dies durch die jeweilige Vollzugsform geboten ist, regelt die Hausordnung
 
 <sup>2</sup> Die Aufnahme in den Vollzug von Auslieferungshaft sowie die Entlassung erfolgt aufgrund eines durch das Bundesamt für Justiz ausgestellten Auslieferungshaftbefehls.
 
+<sup>3</sup> Das Amt entscheidet, in welchem Gefängnis die Untersuchungs- und Sicherheitshaft sowie die Auslieferungshaft vollzogen werden.[^32]
+
 ###### § 130 Unterbringung in Einzelhaft
 
 <sup>1</sup> Die Verfahrensleitung gemäss Art. 61[^14] StPO kann die Unterbringung in Einzelhaft anordnen, wenn der Untersuchungszweck dies erfordert.[^11]
@@ -1304,7 +1306,7 @@ Die inhaftierten Personen sind berechtigt, sich selbst zu beschäftigen. Die sel
 
 ###### § 150a[^20] d. Privilegierte Kontakte
 
-Zusätzlich zu § 121 Abs. 1 sind auch die Kontakte mit nichtanwaltlichen Rechtsvertreterinnen und Rechtsvertretern im Sinne von Art. 81 Abs. 1 Satz 2 AIG in Verbindung mit § 6 Abs. 1 und 2 der Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 4. Dezember 1996[^32] mit den inhaftierten Personen privilegiert. § 121 Abs. 1, 2 und 4 sind anwendbar.
+Zusätzlich zu § 121 Abs. 1 sind auch die Kontakte mit nichtanwaltlichen Rechtsvertreterinnen und Rechtsvertretern im Sinne von Art. 81 Abs. 1 Satz 2 AIG in Verbindung mit § 6 Abs. 1 und 2 der Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 4. Dezember 1996[^33] mit den inhaftierten Personen privilegiert. § 121 Abs. 1, 2 und 4 sind anwendbar.
 
 ###### § 151 e. Vorführung
 
@@ -1395,9 +1397,9 @@ Für den Vollzug des Arrests können verurteilte Personen in Halbgefangenschaft,
 
 # 8.[^8] Teil: Rechtsmittel und Schlussbestimmungen
 
-###### § 167[^33] Rekurs
+###### § 167[^34] Rekurs
 
-Die Anordnungen des Amts[^9] und seiner Hauptabteilungen können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^34]
+Die Anordnungen des Amts[^9] und seiner Hauptabteilungen können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^35]
 
 angefochten werden.
 
@@ -1442,6 +1444,7 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 [^29]: Aufgehoben durch RRB vom 12. Januar 2022 (OS 77, 167; ABl 2022-01-28). In Kraft seit 1. April 2022.
 [^30]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 603; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 [^31]: SR 210.
-[^32]: LS 211.56.
-[^33]: Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 342; ABl 2010, 1187). In Kraft seit 1. Juli 2010.
-[^34]: LS 175.2.
+[^32]: Eingefügt durch RRB vom 31. August 2022 (OS 77, 532; ABl 2022-09-09). In Kraft seit 1. Januar 2023.
+[^33]: LS 211.56.
+[^34]: Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 342; ABl 2010, 1187). In Kraft seit 1. Juli 2010.
+[^35]: LS 175.2.
