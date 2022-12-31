@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222612/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zur Interkantonalen Vereinbarung über das öffentliche
 Beschaffungswesen (IVöBV)
-vom 17.11.2021 (Stand 01.11.2022)
+vom 17.11.2021 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 8. Juni 2021 über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG) 1),
@@ -71,7 +71,7 @@ des Einladungsverfahrens erreicht ist.
 Der Auftraggeber weist seine Mitarbeiterinnen und Mitarbeiter, die an Vergabeverfahren mitwirken, regelmässig darauf hin, wie sie Interessenkonflikte und
 Korruption wirksam vermeiden.
 Art. 4
-Meldestelle für Missstände (Art. 11 Abs. 1 Bst. b IVöB)
+Meldestelle Missstände (Art. 11 Abs. 1 Bst. b IVöB) *
 1
 Der Auftraggeber stellt sicher, dass sich seine Mitarbeiterinnen und Mitarbeiter an eine von ihren Vorgesetzten unabhängige Meldestelle wenden können,
 um Verstösse gegen Vorschriften des öffentlichen Beschaffungswesens zu
@@ -83,19 +83,10 @@ Die Meldestelle behandelt solche Meldungen vertraulich. Den Mitarbeiterinnen und
 
 Gemeinden und andere kommunale Auftraggeber können darauf verzichten,
 eine Meldestelle gemäss Absatz 1 einzurichten. In diesem Fall ist die Regierungsstatthalterin oder der Regierungsstatthalter die Meldestelle.
-Die Finanzkontrolle ist nach Massgabe von Artikel 17a des Gesetzes vom 1.
-Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz,
-KFKG)2) die Meldestelle gemäss Absatz 1 für Mitarbeiterinnen und Mitarbeiter
-des Kantons.
+Die Finanzkontrolle ist nach Massgabe von Artikel 40 bis 43 des Kantonalen
+Finanzkontrollgesetzes vom 7. März 2022 (KFKG) 2) die Meldestelle gemäss
+Absatz 1 für Mitarbeiterinnen und Mitarbeiter des Kantons. *
 4
-
-2)
-
-BSG 622.1
-
-3
-
-731.21
 
 Art. 5
 
@@ -106,8 +97,17 @@ Der Auftraggeber sieht im Vertrag mit dem Auftragnehmer vor, dass dieser
 ihm eine Konventionalstrafe schuldet, wenn
 a
 
+2)
+
 der Auftragnehmer im Zusammenhang mit dem Auftrag unzulässige Wettbewerbsabreden trifft, wobei die Konventionalstrafe mindestens zehn Prozent der bereinigten Angebotssumme beträgt,
+BSG 622.1
+
+3
+
+731.21
+
 b
+
 Subunternehmer oder Lieferanten des Auftragnehmers im Zusammenhang mit dem Auftrag oder dessen Vorleistungen unzulässige Wettbewerbsabreden treffen, wobei die Konventionalstrafe mindestens zehn
 Prozent der Gesamtvergütung für die Leistung des Subunternehmers
 oder Lieferanten beträgt.
@@ -141,21 +141,22 @@ Nachweise (Art. 12, Art. 26 Abs. 3, Art. 27 Abs. 3, Art. 44 IVöB)
 Um zu prüfen, ob die Anbieter die Teilnahmebedingungen erfüllen, fordert der
 Auftraggeber in der Ausschreibung oder in den Ausschreibungsunterlagen die
 Nachweise gemäss Anhang 1 ein.
-
-731.21
 2
-
-4
-
-Anstelle dieser Nachweise können die Anbieter einreichen
 
 a
 b
+
+Anstelle dieser Nachweise können die Anbieter einreichen
 
 ein Zertifikat gemäss Absatz 4 oder
 gleichwertige Nachweise ihres ausländischen Sitzstaates.
 3
 Der Auftraggeber kann unter Berücksichtigung des konkreten Auftrags weitere Nachweise einfordern.
+
+731.21
+
+4
+
 Anbieter können bei der Zentralen Koordinationsstelle Beschaffung (ZKB) ein
 Zertifikat über das Erbringen der Nachweise gemäss Anhang 1 beziehen. Die
 Nachweise sind in digitaler Form einzureichen, und das Zertifikat wird in digitaler Form ausgestellt. Es gilt bis zum Erreichen des Höchstalters eines der
@@ -193,11 +194,6 @@ Entschädigung der Anbieter (Art. 24 Abs. 3 Bst. c und Art. 36 Abs.
 1
 Anbieter haben keinen Anspruch auf eine Entschädigung für die Teilnahme
 an einem Verfahren.
-
-5
-
-731.21
-
 Verlangt der Auftraggeber Vorleistungen, die über den gewöhnlichen Aufwand hinausgehen, so gibt er in den Ausschreibungsunterlagen bekannt, ob
 und wie er diese Vorleistungen entschädigt.
 2
@@ -206,10 +202,15 @@ Art. 11
 Subunternehmer (Art. 26, 31 IVöB)
 1
 Der Anbieter muss allfällige Subunternehmer im Angebot bezeichnen.
-2
+
+5
+
+731.21
 
 Der Auftraggeber kann in der Ausschreibung oder in der Einladung vorsehen,
 dass
+2
+
 a
 b
 
@@ -226,9 +227,9 @@ IVöB)
 1
 Die Öffnung und die Evaluation der Angebote werden durch den Auftraggeber
 so dokumentiert, dass sie nachvollziehbar sind.
+Das Protokoll der Angebotsbereinigung enthält mindestens folgende Angaben:
 2
 
-Das Protokoll der Angebotsbereinigung enthält mindestens folgende Angaben:
 a
 b
 c
@@ -247,18 +248,13 @@ Vertragsabschluss (Art. 42 IVöB)
 Der Auftraggeber schliesst den Vertrag in Schriftform ab. Eine eigenhändige
 Unterschrift oder eine elektronische Signatur beim Abschluss in digitaler
 Form sind nicht erforderlich.
-Er wendet seine allgemeinen Geschäftsbedingungen (AGB) an, es sei denn,
-die Art der Leistung erfordere besondere Vertragsbedingungen.
 2
 
-3
-
+Er wendet seine allgemeinen Geschäftsbedingungen (AGB) an, es sei denn,
+die Art der Leistung erfordere besondere Vertragsbedingungen.
 Verfügt er nicht über eigene AGB, wendet er die AGB des Kantons an
 (www.be.ch/agb).
-
-731.21
-
-6
+3
 
 Art. 14
 Veröffentlichungen (Art. 48 IVöB)
@@ -270,9 +266,14 @@ Debriefing (Art. 51 IVöB)
 1
 Der Auftraggeber führt mit einem nicht berücksichtigten Anbieter auf dessen
 Verlangen hin ein Gespräch (Debriefing).
-2
+
+731.21
+
+6
 
 Im Debriefing werden insbesondere die wesentlichen Gründe für die Nichtberücksichtigung des Angebots bekanntgegeben. Die Vertraulichkeit gemäss Artikel 51 Absatz 4 IVöB ist zu beachten.
+2
+
 Art. 16
 Ausbildung
 1
@@ -304,10 +305,6 @@ c
 über eine andere Ausbildung im öﬀentlichen Beschaﬀungswesen verfügen, welche die Kompetenzen gemäss Absatz 1 vermittelt, oder
 über eine angemessene Erfahrung als Verantwortliche für die Durchführung von oﬀenen oder selektiven Vergabeverfahren verfügen.
 
-7
-
-731.21
-
 4 Sprachen
 Art. 17
 Sprache des Verfahrens
@@ -316,12 +313,16 @@ Vergabeverfahren werden in der Amtssprache durchgeführt, die im betreffenden Ve
 2
 
 a
-b
-c
 
 Der Auftraggeber bestimmt die Sprache des Verfahrens, wenn
 mehrere Verwaltungskreise mit unterschiedlichen Amtssprachen betroffen
 sind,
+
+7
+b
+c
+
+731.21
 ein örtlicher Anknüpfungspunkt fehlt oder
 von der Sache her der Verwaltungskreis Biel/Bienne betroffen ist.
 
@@ -359,25 +360,28 @@ Gesetzgebung über das öffentliche Beschaffungswesen.
 
 a
 b
+c
+d
+
+1)
 
 Für die Aufsicht sind zuständig
 die Direktionen und die Staatskanzlei für die Aufträge der ihnen unterstellten Organisationseinheiten,
 der Regierungsrat für die Aufträge der Direktionen und der Staatskanzlei,
+die Justizleitung für die Aufträge der Gerichtsbehörden und der Staatsanwaltschaft,
+der Regierungsrat, auf Antrag der für den betreffenden Aufgabenbereich
+zuständigen Direktion oder der Staatskanzlei, für die Aufträge der anderen Trägerinnen und Träger kantonaler Aufgaben (Art. 95 Abs. 3 der Verfassung des Kantons Bern1)),
+BSG 101.1
 
 731.21
 
 8
 
-c
-
-die Justizleitung für die Aufträge der Gerichtsbehörden und der Staatsanwaltschaft,
-d
-der Regierungsrat, auf Antrag der für den betreffenden Aufgabenbereich
-zuständigen Direktion oder der Staatskanzlei, für die Aufträge der anderen Trägerinnen und Träger kantonaler Aufgaben (Art. 95 Abs. 3 der Verfassung des Kantons Bern1)),
 e
+
 die Regierungsstatthalterinnen und Regierungsstatthalter für die Aufträge
 der Gemeinden (Art. 87 des Gemeindegesetzes vom 16. März 1998
-[GG]2)),
+[GG]1)),
 f
 die Gemeinden für die Aufträge der Trägerinnen und Träger kommunaler
 Aufgaben (Art. 65 Abs. 2 und Art. 69 Abs. 1 GG).
@@ -395,7 +399,7 @@ die Berichterstattung über die Erfüllung dieser Pflicht.
 Art. 21
 Vollzug
 1
-Die Organe gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV) 3) sowie die Auftraggeber
+Die Organe gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV) 2) sowie die Auftraggeber
 vollziehen die Gesetzgebung über das öffentliche Beschaffungswesen.
 
 5a Anwendung der IVöB als kantonales Gesetzesrecht *
@@ -409,12 +413,13 @@ Art. 22
 Einrichten der Meldestelle gemäss Artikel 4
 1
 Kantonale Auftraggeber richten die Meldestelle gemäss Artikel 4 innerhalb eines Jahres nach dem Inkrafttreten dieser Verordnung ein.
+Art. 22a * Anwendbares Recht
+1
+Artikel 64 Absatz 1 IVöB ist anwendbar.
 
 1)
 2)
-3)
 
-BSG 101.1
 BSG 170.11
 BSG 731.22
 
@@ -422,9 +427,6 @@ BSG 731.22
 
 731.21
 
-Art. 22a * Anwendbares Recht
-1
-Artikel 64 Absatz 1 IVöB ist anwendbar.
 Art. 23
 Änderung von Erlassen
 1
@@ -433,7 +435,7 @@ a
 b
 c
 
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)1),
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)3),
 Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)2),
 Verordnung vom 10 September 1997 über das Angebot im öffentlichen
 Verkehr (Angebotsverordnung; AGV)3).
@@ -455,7 +457,7 @@ Nachweise
 
 1
 
-1)
+3)
 2)
 3)
 4)
@@ -771,6 +773,12 @@ Inkrafttreten
 01.11.2022
 01.11.2022
 
+16.11.2022
+16.11.2022
+
+01.01.2023
+01.01.2023
+
 Element
 Erlass
 Titel 5a
@@ -778,6 +786,8 @@ Art. 21a
 Art. 22a
 Art. A1-1 Abs. 1,
 Tabelle, "6" / "Inhalt des Nachweises"
+Art. 4
+Art. 4 Abs. 4
 
 Änderung
 Erstfassung
@@ -792,6 +802,12 @@ BAG-Fundstelle
 22-085
 22-085
 22-085
+
+Titel geändert
+geändert
+
+22-099
+22-099
 
 731.21
 
@@ -800,6 +816,8 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4
+Art. 4 Abs. 4
 Titel 5a
 Art. 21a
 Art. 22a
@@ -808,6 +826,8 @@ Tabelle, "6" / "Inhalt des Nachweises"
 
 Beschluss
 17.11.2021
+16.11.2022
+16.11.2022
 21.09.2022
 21.09.2022
 21.09.2022
@@ -815,6 +835,8 @@ Beschluss
 
 Inkrafttreten
 01.02.2022
+01.01.2023
+01.01.2023
 01.11.2022
 01.11.2022
 01.11.2022
@@ -822,6 +844,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -829,6 +853,8 @@ geändert
 
 BAG-Fundstelle
 21-111
+22-099
+22-099
 22-085
 22-085
 22-085

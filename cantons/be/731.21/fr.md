@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222612/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 concernant l’accord intercantonal sur les marchés publics (OAIMP)
-du 17.11.2021 (état au 01.11.2022)
+du 17.11.2021 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 8 de la loi du 8 juin 2021 concernant l'adhésion à l'accord intercanto nal sur les marchés publics (LAIMP)1),
@@ -74,7 +74,7 @@ L’adjudicateur veille à ce que ses collaborateurs et collaboratrices qui part
 Art. 4
 
 Service d'enregistrement des irrégularités (art. 11, al. 1, lit. b
-AIMP)
+AIMP) *
 1
 L'adjudicateur s'assure que ses collaborateurs et collaboratrices peuvent
 s'adresser à un service indépendant de leur hiérarchie pour signaler des manquements aux prescriptions sur les marchés publics.
@@ -89,8 +89,7 @@ des irrégularités.
 
 4
 
-Le Contrôle des finances est, conformément à l'article 17a de la loi cantonale
-du 1er décembre 1999 sur le Contrôle des finances (LCCF) 2), le service d'enregistrement des irrégularités au sens de l'alinéa 1 pour les collaborateurs et collaboratrices du canton.
+Le Contrôle des finances est, conformément aux articles 40 à 43 de la loi cantonale du 7 mars 2022 sur le Contrôle des finances (LCCF) 2), le service d'enregistrement des irrégularités au sens de l'alinéa 1 pour les collaborateurs et collaboratrices du canton. *
 Art. 5
 
 Peine conventionnelle contre les accords illicites affectant la
@@ -834,6 +833,12 @@ Entrée en vigueur
 01.11.2022
 01.11.2022
 
+16.11.2022
+16.11.2022
+
+01.01.2023
+01.01.2023
+
 Elément
 
 Modification
@@ -847,6 +852,8 @@ Art. 22a
 Art. A1-1 al. 1,
 Tableau, "6" /
 "Contenu du justificatif"
+Art. 4
+Art. 4 al. 4
 
 première version
 introduit
@@ -859,6 +866,12 @@ modifié
 22-085
 22-085
 22-085
+
+titre modifié
+modifié
+
+22-099
+22-099
 
 731.21
 
@@ -870,6 +883,8 @@ Elément
 Décision
 
 Texte législatif
+Art. 4
+Art. 4 al. 4
 Titre 5a
 Art. 21a
 Art. 22a
@@ -878,6 +893,8 @@ Tableau, "6" /
 "Contenu du justificatif"
 
 17.11.2021
+16.11.2022
+16.11.2022
 21.09.2022
 21.09.2022
 21.09.2022
@@ -885,6 +902,8 @@ Tableau, "6" /
 
 Entrée en vigueur
 01.02.2022
+01.01.2023
+01.01.2023
 01.11.2022
 01.11.2022
 01.11.2022
@@ -895,12 +914,16 @@ Modification
 Référence ROB
 
 première version
+titre modifié
+modifié
 introduit
 introduit
 introduit
 modifié
 
 21-111
+22-099
+22-099
 22-085
 22-085
 22-085
