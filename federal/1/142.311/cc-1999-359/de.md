@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20220901/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20220901-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 1. September 2022)
+vom 11. August 1999 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -756,11 +756,11 @@ Anhang 3
 
 |  | in Prozent |  | in Prozent |
 |---|---|---|---|
-| Aargau | 8,0 | Nidwalden | 0,5 |
+| Aargau | 8,1 | Nidwalden | 0,5 |
 | Appenzell AR | 0,6 | Obwalden | 0,4 |
 | Appenzell IR | 0,2 | Schaffhausen | 1,0 |
 | Basel-Landschaft | 3,4 | Schwyz | 1,9 |
-| Basel-Stadt | 2,3 | Solothurn | 3,2 |
+| Basel-Stadt | 2,2 | Solothurn | 3,2 |
 | Bern | 12,0 | St. Gallen | 5,9 |
 | Freiburg | 3,8 | Tessin | 4,0 |
 | Genf | 5,8 | Thurgau | 3,3 |
