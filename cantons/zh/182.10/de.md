@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2021-07-02"
-source: "https://zh.odat.ch/cc/182.10-107.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/182.10-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -659,8 +659,8 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 |---|---|
 | Adliswil | Adliswil |
 | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Hedingen, Obfelden, Ottenbach |
-| Andelfingen-Feuerthalen<sup>[^16]</sup><sup>[^17]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen- Uhwiesen, Marthalen, Ossingen, Stammheim, Trüllikon, Truttikon |
-| Bauma<sup>[^18]</sup> | Bäretswil, Bauma, Fischenthal |
+| Andelfingen-Feuerthalen<sup>[^16]</sup><sup>[^17]</sup><sup>[^18]</sup> | Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Stammheim, Trüllikon, Truttikon |
+| Bauma<sup>[^19]</sup> | Bäretswil, Bauma, Fischenthal |
 | Birmensdorf | Aesch, Birmensdorf, Uitikon |
 | Bonstetten | Bonstetten, Stallikon, Wettswil a. A. |
 | Bülach | Bachenbülach, Bülach, Hochfelden, Höri, Winkel |
@@ -668,17 +668,17 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 | Dietikon | Dietikon |
 | Dübendorf | Dübendorf, Fällanden, Schwerzenbach |
 | Egg | Egg, Maur, Mönchaltorf, Oetwil a. S. |
-| Elgg<sup>[^19]</sup> | Elgg, Hagenbuch |
+| Elgg<sup>[^20]</sup> | Elgg, Hagenbuch |
 | Geroldswil | Geroldswil, Oetwil a. d. L., Weiningen |
-| Glattfelden-Eglisau-Rafz<sup>[^20]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach,Wil |
+| Glattfelden-Eglisau-Rafz<sup>[^21]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
 | Hausen-Mettmenstetten | Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Rifferswil |
 | Herrliberg | Herrliberg |
 | Hinwil | Hinwil |
 
-| Hombrechtikon<sup>[^21]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
+| Hombrechtikon<sup>[^22]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
 |---|---|
-| Horgen<sup>[^22]</sup><sup>[^23]</sup> | Horgen |
-| Illnau-Effretikon<sup>[^24]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
+| Horgen<sup>[^23]</sup><sup>[^24]</sup> | Horgen |
+| Illnau-Effretikon<sup>[^25]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
 | Kilchberg | Kilchberg |
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
@@ -689,15 +689,15 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 | Oberrieden | Oberrieden |
 | Opfikon | Opfikon |
 | Pfäffikon | Fehraltorf, Hittnau, Pfäffikon, Russikon |
-| Pfungen | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^25]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^26]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
-| Rüti<sup>[^21]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
+| Rüti<sup>[^22]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
 | Schlieren | Schlieren |
-| St. Petrus Embrachertal<sup>[^26]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Petrus Embrachertal<sup>[^27]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Pirminius Pfungen<sup>[^28]</sup> | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
@@ -705,13 +705,13 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 | Urdorf | Urdorf |
 |---|---|
 | Uster | Greifensee, Uster, Volketswil |
-| Wädenswil<sup>[^27]</sup><sup>[^23]</sup> | Wädenswil |
+| Wädenswil<sup>[^29]</sup><sup>[^24]</sup> | Wädenswil |
 | Wald | Wald |
 | Wallisellen | Dietlikon, Wallisellen, Wangen-Brüttisellen |
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
-| Zell<sup>[^24]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
-| Zollikon-Zumikon<sup>[^28]</sup> | Zollikon, Zumikon |
+| Zell<sup>[^25]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
+| Zollikon-Zumikon<sup>[^30]</sup> | Zollikon, Zumikon |
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
@@ -755,14 +755,16 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 [^15]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
 [^16]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
 [^17]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
-[^18]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^19]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^20]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
-[^21]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
-[^22]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
-[^23]: Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565; ABl 2019-10-11). In Kraft seit 1. Januar 2020.
-[^24]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
-[^25]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^26]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
-[^27]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^28]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^18]: Fassung gemäss B vom 28. November 2022 (ABl 2022-12-09). In Kraft seit 1. Januar 2023.
+[^19]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^20]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^21]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
+[^22]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
+[^23]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
+[^24]: Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565; ABl 2019-10-11). In Kraft seit 1. Januar 2020.
+[^25]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
+[^26]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^27]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^28]: Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
+[^29]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^30]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
