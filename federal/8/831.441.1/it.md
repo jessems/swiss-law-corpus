@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2)"
 short: "OPP 2"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla previdenza professionale per la vecchiaia,<br>i superstiti e 
 
 (OPP 2)
 
-del 18 aprile 1984 (Stato 1° gennaio 2022)
+del 18 aprile 1984 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -171,7 +171,7 @@ Nel suo regolamento l’istituto di previdenza può derogare al salario determin
 
 ###### Art. 3a[^20] Importo minimo del salario assicurato (art. 8 LPP)
 
-<sup>1</sup> Per le persone che sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 LPP e che percepiscono da un datore di lavoro un salario determinante AVS superiore a 21 510 franchi, deve essere assicurato un importo di almeno 3585 franchi.[^21]
+<sup>1</sup> Per le persone che sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 LPP e che percepiscono da un datore di lavoro un salario determinante AVS superiore a 22 050 franchi, deve essere assicurato un importo di almeno 3675 franchi.[^21]
 
 <sup>2</sup> Il salario minimo assicurato secondo il capoverso 1 vale anche per l’assicurazione obbligatoria di persone per le quali gli importi limite sono ridotti conformemente all’articolo 4.
 
@@ -185,10 +185,10 @@ Gli importi limite di cui agli articoli 2, 7, 8 e 46 LPP sono aumentati come seg
 
 | Importi precedenti <br>in fr. | Nuovi importi <br>in fr. |
 |---|---|
-| 21 330 | 21 510 |
-| 24 885 | 25 095 |
-| 85 320 | 86 040 |
-| 3 555 | 3 585 |
+| 21 510 | 22 050 |
+| 25 095 | 25 725 |
+| 86 040 | 88 200 |
+| 3 585 | 3675 |
 
 ###### Art. 6[^25] Inizio dell’assicurazione (art. 10 cpv. 1 LPP)
 
@@ -995,7 +995,7 @@ Il patrimonio di un istituto di previdenza può essere investito in:
 I crediti non elencati al capoverso 1 lettera b, d<sup>bis</sup> o d<sup>ter</sup> sono considerati investimenti alternativi, in particolare:[^179]
 
 - a. i crediti non espressi in importi fissi o il cui rimborso totale o parziale è soggetto a condizioni;
-- b. i crediti cartolarizzati, quali i titoli garantiti da attività (*asset backed secur**i**ties*), e altri crediti derivanti da un trasferimento di rischi, quali i crediti nei confronti di una società veicolo o quelli basati su derivati creditizi;
+- b. i crediti cartolarizzati, quali i titoli garantiti da attività (*asset backed securities*), e altri crediti derivanti da un trasferimento di rischi, quali i crediti nei confronti di una società veicolo o quelli basati su derivati creditizi;
 - c. i prestiti garantiti senior (*senior secured loan*).
 
 <sup>4</sup> Gli investimenti alternativi possono essere effettuati soltanto mediante investimenti collettivi diversificati, certificati diversificati o prodotti strutturati diversificati.
@@ -1369,10 +1369,10 @@ Allegato
 [^18]: Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279 4653).
 [^19]: RS 823.11
 [^20]: Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^21]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4621).
+[^21]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 609).
 [^22]: Nuovo testo giusta l’all. n. 3 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^23]: RS 831.20
-[^24]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4621).
+[^24]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 609).
 [^25]: Nuovo testo giusta l’all. n. 1 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^26]: RS 837.0
 [^27]: Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279, 4653).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2)"
 short: "BVV 2"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die berufliche Alters-, Hinterlassenen- <br>und Invalidenvo
 
 (BVV 2)
 
-vom 18. April 1984 (Stand am 1. Januar 2022)
+vom 18. April 1984 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -171,7 +171,7 @@ Die Vorsorgeeinrichtung kann in ihrem Reglement vom massgebenden Lohn der AHV ab
 
 ###### Art. 3a[^20] Mindestbetrag des versicherten Lohnes (Art. 8 BVG)
 
-<sup>1</sup> Für Personen, die gemäss Artikel 2 BVG obligatorisch zu versichern sind und die bei einem Arbeitgeber einen massgebenden AHV-Lohn von mehr als 21 510 Franken beziehen, muss ein Betrag in der Höhe von mindestens 3585 Franken versichert werden.[^21]
+<sup>1</sup> Für Personen, die gemäss Artikel 2 BVG obligatorisch zu versichern sind und die bei einem Arbeitgeber einen massgebenden AHV-Lohn von mehr als 22 050 Franken beziehen, muss ein Betrag in der Höhe von mindestens 3675 Franken versichert werden.[^21]
 
 <sup>2</sup> Der versicherte Mindestlohn nach Absatz 1 gilt auch für die obligatorische Versicherung von Personen, bei denen die Grenzbeträge nach Artikel 4 gekürzt werden.
 
@@ -179,16 +179,16 @@ Die Vorsorgeeinrichtung kann in ihrem Reglement vom massgebenden Lohn der AHV ab
 
 Für Personen, die im Sinne des Bundesgesetzes vom 19. Juni 1959[^23] über die Invalidenversicherung (IVG) teilweise invalid sind, werden die Grenzbeträge nach den Artikeln 2, 7, 8 Absatz 1 und 46 BVG entsprechend dem prozentualen Anteil ihres Teilrentenanspruchs gekürzt.
 
-###### Art. 5[^24] Anpassung an die AHV
+###### Art. 5[^24] Anpassung an die AHV (Art. 9 BVG)
 
 Die Grenzbeträge nach den Artikeln 2, 7, 8 und 46 BVG werden wie folgt erhöht:
 
 | Bisherige Beträge <br>Franken | Neue Beträge <br>Franken |
 |---|---|
-| 21 330 | 21 510 |
-| 24 885 | 25 095 |
-| 85 320 | 86 040 |
-| 3 555 | 3 585 |
+| 21 510 | 22 050 |
+| 25 095 | 25 725 |
+| 86 040 | 88 200 |
+| 3 585 | 3 675 |
 
 ###### Art. 6[^25] Beginn der Versicherung (Art. 10 Abs. 1 BVG)
 
@@ -1376,10 +1376,10 @@ Wobei für Vk gilt: Versicherungstechnisch notwendiges Vorsorgekapital per Bilan
 [^18]: Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279 4653).
 [^19]: SR 823.11
 [^20]: Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279 4653).
-[^21]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4621).
+[^21]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 609).
 [^22]: Fassung gemäss Anhang Ziff. 3 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^23]: SR 831.20
-[^24]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4621).
+[^24]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 609).
 [^25]: Fassung gemäss Anhang Ziff. 1 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^26]: SR 837.0
 [^27]: Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4279 4653).
