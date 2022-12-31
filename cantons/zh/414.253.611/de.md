@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.611"
 title: "Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213613/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23811"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ B. Zulassung zum Studium
 § 6. 1 Nicht prüfungsfrei zugelassene Studienanwärterinnen und AufnahmeStudienanwärter müssen eine Aufnahmeprüfung ablegen. Die Anforde- prüfung
 rungen der Aufnahmeprüfung entsprechen dem allgemeinbildenden
 Teil der Berufsmaturität.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -122,8 +122,8 @@ werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind.
 3 Der Abgabetermin der Bachelorarbeit wird bei Beginn der Bachelorarbeit festgelegt.
 
 E. Studienabschluss und Bachelordiplom
-§ 13. Das Bachelorstudium wird mit dem Titel «Bachelor of Titel
-Science ZFH in Sozialer Arbeit» abgeschlossen.
+§ 13.7 Das Bachelorstudium wird mit dem Titel «Bachelor of Sci- Titel
+ence ZHAW in Sozialer Arbeit» abgeschlossen.
 § 14. Das Bachelordiplom wird erteilt, wenn die gemäss Anhang Bestehensvoraussetzungen
 erforderlichen Module bestanden sind.
 § 15. 1 Die Abschlussnote errechnet sich aus sämtlichen promo- Abschlussnote
@@ -131,7 +131,7 @@ tionsrelevanten Modulnoten.
 2 Die Modulnoten werden grundsätzlich nach der Anzahl Credits
 eines Moduls gewichtet.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 3
 
@@ -168,6 +168,8 @@ seit 1. Februar 2019.
 seit 1. Februar 2019.
 6 Fassung gemäss B vom 26. August 2021 (OS 77, 13; ABl 2021-10-29). In Kraft
 seit 1. Februar 2022.
+7 Fassung gemäss B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 
 4
 
@@ -175,19 +177,19 @@ Bachelorstudiengang Soziale Arbeit an der ZHAW
 
 414.253.611
 
-Anhang4
+Anhang7
 zur Studienordnung für den Bachelorstudiengang Soziale
 Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Bachelorstudiengang Soziale
 Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
