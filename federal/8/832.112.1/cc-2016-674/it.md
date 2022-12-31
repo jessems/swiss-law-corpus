@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/674"
 title: "Ordinanza del 19 ottobre 2016 sulla compensazione dei rischi nell'assicurazione malattie (OCoR)"
 short: "OCoR"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/674/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-674-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/674/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-674-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla compensazione dei rischi nell’assicurazione malattie
 
 (OCoR)
 
-del 19 ottobre 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 19 ottobre 2016 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -150,10 +150,10 @@ Per il raggruppamento dei dati e il calcolo della compensazione dei rischi, l’
 Nel calcolo dell’effettivo degli assicurati non sono presi in considerazione:
 
 - a. le persone residenti all’estero assicurate su base contrattuale conformemente agli articoli 7*a* e 132 capoverso 3 dell’ordinanza del 27 giugno 1995[^13] sull’assicurazione malattie (OAMal);
-- b. gli assicurati di cui all’articolo 1 capoverso 2 lettere d ed e OAMal;
+- b.[^14] gli assicurati di cui all’articolo 1 capoverso 2 lettere d–e<sup>bis</sup> OAMal;
 - c. i richiedenti l’asilo, le persone ammesse a titolo provvisorio e le persone bisognose di protezione non titolari di un permesso di dimora che soggiornano in Svizzera e beneficiano dell’aiuto sociale;
 - d. gli assicurati di cui agli articoli 4 e 5 OAMal, sempre che per loro non sia riscosso un premio per assicurati con domicilio in Svizzera;
-- e. gli assicurati soggetti all’assicurazione malattie svizzera in virtù dell’Accordo del 30 novembre 1979[^14] relativo alla sicurezza sociale dei battellieri del Reno;
+- e. gli assicurati soggetti all’assicurazione malattie svizzera in virtù dell’Accordo del 30 novembre 1979[^15] relativo alla sicurezza sociale dei battellieri del Reno;
 - f. gli assicurati che al 31 dicembre dell’anno in questione non hanno ancora compiuto i 19 anni.
 
 ###### Art. 10 Aggregazione degli insiemi di dati e raggruppamento dei dati
@@ -167,7 +167,7 @@ Nel calcolo dell’effettivo degli assicurati non sono presi in considerazione:
 Se, sulla base dei dati, riscontra che una persona è assicurata per 13 o più mesi nello stesso anno civile, comunica a ciascun assicuratore interessato:
 
 - a. il corrispondente numero di riga della fornitura di dati degli assicuratori interessati;
-- b. nome e numero d’identificazione dell’altro assicuratore o degli altri assicuratori.[^15]
+- b. nome e numero d’identificazione dell’altro assicuratore o degli altri assicuratori.[^16]
 
 ###### Art. 11 Ripartizione degli assicurati in gruppi di rischio
 
@@ -177,7 +177,7 @@ L’istituzione comune suddivide gli assicurati in gruppi di rischio, per Canton
 
 <sup>1</sup> L’istituzione comune suddivide gli assicurati nei rispettivi PCG sulla base dei dati relativi ai medicamenti dispensati, se soddisfano le condizioni di cui all’articolo 5 capoverso 2.
 
-<sup>2</sup> Assegna gli assicurati a un PCG combinato qualora essi siano assegnati a entrambi i PCG di cui è costituito il PCG combinato.[^16]
+<sup>2</sup> Assegna gli assicurati a un PCG combinato qualora essi siano assegnati a entrambi i PCG di cui è costituito il PCG combinato.[^17]
 
 ###### Art. 13 Calcolo delle medie di gruppo
 
@@ -206,13 +206,13 @@ Il totale delle prestazioni nette attese nei singoli gruppi di rischio per l’a
 
 ###### Art. 15 Supplementi per PCG
 
-<sup>1</sup> Gli assicuratori ricevono supplementi per PCG per i loro assicurati con un rischio di malattia elevato sulla base dell’indicatore «PCG». Per i PCG non autonomi non ricevono alcun supplemento.[^17]
+<sup>1</sup> Gli assicuratori ricevono supplementi per PCG per i loro assicurati con un rischio di malattia elevato sulla base dell’indicatore «PCG». Per i PCG non autonomi non ricevono alcun supplemento.[^18]
 
 <sup>2</sup> Se un assicurato è attribuito a diversi PCG organizzati secondo un ordine gerarchico, l’assicuratore riceve il supplemento unicamente per il PCG gerarchicamente superiore.
 
 <sup>3</sup> Se un assicurato è attribuito a diversi PCG organizzati secondo un ordine non gerarchico, l’assicuratore riceve il supplemento per tutti i PCG cui è attribuito l’assicurato.
 
-<sup>4</sup> Se un assicurato è attribuito a un PCG combinato, l’assicuratore riceve il supplemento unicamente per il PCG combinato, ma non per i singoli PCG dei quali è costituito il PCG combinato.[^18]
+<sup>4</sup> Se un assicurato è attribuito a un PCG combinato, l’assicuratore riceve il supplemento unicamente per il PCG combinato, ma non per i singoli PCG dei quali è costituito il PCG combinato.[^19]
 
 ###### Art. 16 Determinazione dei supplementi per PCG
 
@@ -239,7 +239,7 @@ I supplementi per PCG sono finanziati mediante un adeguamento degli importi dell
 
 <sup>3</sup> Gli assicuratori ricevono, per tutti gli assicurati di un gruppo di rischio la cui media di gruppo modificata è superiore alla media generale di cui all’articolo 14, un contributo compensativo corrispondente alla differenza tra la media di gruppo modificata e la media generale.
 
-###### Art. 18a[^19] Calcolo dello sgravio per i giovani adulti
+###### Art. 18a[^20] Calcolo dello sgravio per i giovani adulti
 
 <sup>1</sup> Lo sgravio secondo l’articolo 16*a*LAMal ammonta, per Cantone, al 50 per cento della differenza tra la somma delle tasse di rischio versate dall’insieme degli assicuratori per i giovani adulti e la somma dei contributi compensativi e supplementi per PCG ricevuti dall’insieme degli assicuratori per i giovani adulti.
 
@@ -252,7 +252,7 @@ I supplementi per PCG sono finanziati mediante un adeguamento degli importi dell
 L’istituzione comune calcola per ciascun Cantone:
 
 - a. lo sgravio e la quota parte di ciascun assicuratore allo sgravio;
-- b. la quota parte di ciascun assicuratore al finanziamento dello sgravio.[^20]
+- b. la quota parte di ciascun assicuratore al finanziamento dello sgravio.[^21]
 
 # Sezione 4: Pagamenti a titolo di compensazione dei rischi
 
@@ -263,7 +263,7 @@ L’istituzione comune calcola per ciascun Cantone:
 Per la compensazione dei rischi di ogni anno di compensazione, ogni assicuratore versa o riceve:
 
 - a. un acconto corrispondente alla metà della tassa di rischio o del contributo compensativo, versato o ricevuto per la compensazione dei rischi del penultimo anno civile precedente l’anno di compensazione;
-- b.[^21] un pagamento finale risultante dal calcolo secondo gli articoli 9–18*a*, detratto l’acconto già versato.
+- b.[^22] un pagamento finale risultante dal calcolo secondo gli articoli 9–18*a*, detratto l’acconto già versato.
 
 <sup>2</sup>
 
@@ -288,13 +288,13 @@ Sono vietate:
 - a. la compensazione di crediti e debiti degli assicuratori tra le compensazioni dei rischi di diversi anni, nonché tra acconti e pagamenti finali;
 - b. la compensazione di crediti e debiti tra diversi assicuratori, ad eccezione della compensazione di crediti e debiti tra diversi assicuratori in caso di successiva fusione.
 
-<sup>6</sup> Nell’ambito dell’acconto, è riscosso un interesse sugli importi pagati in eccesso o in difetto rispetto al calcolo di cui agli articoli 9–18*a*. Gli interessi sono calcolati in funzione dei termini di versamento e di pagamento per l’acconto e il pagamento finale, come pure in considerazione dei contributi effettivamente percepiti o pagati. Il tasso d’interesse corrisponde al rendimento delle obbligazioni della Confederazione, se è di segno positivo. L’istituzione comune accredita e richiede gli interessi entro il 31 dicembre dell’anno successivo all’anno di compensazione.[^22]
+<sup>6</sup> Nell’ambito dell’acconto, è riscosso un interesse sugli importi pagati in eccesso o in difetto rispetto al calcolo di cui agli articoli 9–18*a*. Gli interessi sono calcolati in funzione dei termini di versamento e di pagamento per l’acconto e il pagamento finale, come pure in considerazione dei contributi effettivamente percepiti o pagati. Il tasso d’interesse corrisponde al rendimento delle obbligazioni della Confederazione, se è di segno positivo. L’istituzione comune accredita e richiede gli interessi entro il 31 dicembre dell’anno successivo all’anno di compensazione.[^23]
 
 <sup>7</sup> Gli assicuratori che non effettuano i pagamenti tempestivamente devono versare all’istituzione comune un interesse di mora del 5 per cento all’anno.
 
 # Sezione 5: Saldo, informazione e correzioni
 
-###### Art. 20[^23] Saldo e informazione
+###### Art. 20[^24] Saldo e informazione
 
 <sup>1</sup>
 
@@ -347,11 +347,11 @@ Dopo ogni calcolo della compensazione dei rischi, allestisce una statistica conc
 - c. gli importi delle tasse di rischio e dei contributi compensativi per i gruppi di rischio: per Cantone;
 - d. i supplementi per PCG;
 - e. lo sgravio degli assicuratori per singolo giovane adulto: per Cantone;
-- f. l’aggravio degli assicuratori per singolo assicurato che ha già compiuto 26 anni sulla base delle ripercussioni delle quote parte degli assicuratori al finanziamento dello sgravio: per Cantone.[^24]
+- f. l’aggravio degli assicuratori per singolo assicurato che ha già compiuto 26 anni sulla base delle ripercussioni delle quote parte degli assicuratori al finanziamento dello sgravio: per Cantone.[^25]
 
 <sup>3</sup> Essa redige ogni anno un rapporto sull’esecuzione della compensazione dei rischi.
 
-<sup>4</sup> La statistica e il rapporto devono essere pubblicati ogni anno entro il 10 giugno.[^25]
+<sup>4</sup> La statistica e il rapporto devono essere pubblicati ogni anno entro il 10 giugno.[^26]
 
 <sup>5</sup> L’istituzione comune e l’UFSP stabiliscono congiuntamente il contenuto della statistica e del rapporto.
 
@@ -361,7 +361,7 @@ Ai fini del calcolo dei premi dei giovani adulti, l’istituzione comune pubblic
 
 - a. mesi d’assicurazione: per Cantone e per tutta la Svizzera;
 - b. prestazioni lorde: per Cantone e per tutta la Svizzera;
-- c. partecipazioni ai costi: per Cantone e per tutta la Svizzera.[^26]
+- c. partecipazioni ai costi: per Cantone e per tutta la Svizzera.[^27]
 
 # Sezione 7: Finanziamento
 
@@ -400,13 +400,13 @@ Gli assicuratori sono tenuti a costituire annualmente i ratei e i risconti neces
 
 <sup>1</sup> L’istituzione comune, salvo nei confronti dell’UFSP e dei propri organi di revisione, è tenuta a mantenere il segreto sui dati che permettono d’identificare l’assicuratore. Anche i terzi incaricati di elaborare i dati devono mantenere il segreto in merito.
 
-<sup>2</sup> L’istituzione comune può utilizzare i dati forniti dagli assicuratori solo per l’esecuzione della compensazione dei rischi, l’allestimento della statistica, il controllo dei dati e la comunicazione di cui all’articolo 10 capoverso 3.[^27]
+<sup>2</sup> L’istituzione comune può utilizzare i dati forniti dagli assicuratori solo per l’esecuzione della compensazione dei rischi, l’allestimento della statistica, il controllo dei dati e la comunicazione di cui all’articolo 10 capoverso 3.[^28]
 
 <sup>3</sup> L’istituzione comune e l’UFSP sono responsabili affinché, nell’ambito dell’utilizzazione dei dati, l’anonimato degli assicurati sia salvaguardato.
 
 ###### Art. 27 Procedura e contenzioso
 
-In caso di contestazione tra un assicuratore e l’istituzione comune riguardo all’esecuzione della compensazione dei rischi, l’istituzione comune emana una decisione ai sensi dell’articolo 5 della legge del 20 dicembre 1968[^28] sulla procedura amministrativa.
+In caso di contestazione tra un assicuratore e l’istituzione comune riguardo all’esecuzione della compensazione dei rischi, l’istituzione comune emana una decisione ai sensi dell’articolo 5 della legge del 20 dicembre 1968[^29] sulla procedura amministrativa.
 
 ###### Art. 28 Fatturazione delle spese supplementari e misure disciplinari
 
@@ -432,11 +432,11 @@ L’UFSP effettua un’analisi scientifica parallela. Vanno segnatamente analizz
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza del 12 aprile 1995[^29] sulla compensazione dei rischi nell’assicurazione malattie è abrogata.
+L’ordinanza del 12 aprile 1995[^30] sulla compensazione dei rischi nell’assicurazione malattie è abrogata.
 
 ###### Art. 31 Modifica di un altro atto normativo
 
-...[^30]
+...[^31]
 
 ###### Art. 32 Disposizioni transitorie
 
@@ -463,20 +463,21 @@ La presente ordinanza entra in vigore il 1° gennaio 2020.
 [^11]: RS 832.12
 [^12]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
 [^13]: RS 832.102
-[^14]: RS 0.831.107
-[^15]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
-[^16]: Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
-[^17]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
-[^18]: Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
+[^14]: Nuovo testo giusta il n. I 3 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^15]: RS 0.831.107
+[^16]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
+[^17]: Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
+[^18]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
 [^19]: Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
-[^20]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
-[^21]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
+[^20]: Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
+[^21]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
 [^22]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
-[^23]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
+[^23]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 1847).
 [^24]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
 [^25]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
-[^26]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
-[^27]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
-[^28]: RS 172.021
-[^29]: [RU 1995 1371, 1998 1841, 2001 140, 2002 925, 2004 5079, 2005 5643, 2006 4705 n. II 96 4739 n. I 6, 2007 4477 n. IV 52, 2009 4761, 2010 6163, 2011 5291, 2013 789, 2014 3481]
-[^30]: La mod. può essere consultata alla RU 2016 4059.
+[^26]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
+[^27]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
+[^28]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 3917).
+[^29]: RS 172.021
+[^30]: [RU 1995 1371; 1998 1841; 2001 140; 2002 925; 2004 5079; 2005 5643; 2006 4705 n. II 96, 4739 n. I 6; 2007 4477 n. IV 52; 2009 4761; 2010 6163; 2011 5291; 2013 789; 2014 3481]
+[^31]: La mod. può essere consultata alla RU 2016 4059.
