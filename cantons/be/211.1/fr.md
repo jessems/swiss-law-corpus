@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211435/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'introduction du Code civil suisse * (LiCCS)
-du 28.05.1911 (état au 01.01.2022)
+du 28.05.1911 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 52 du titre final du Code civil suisse1),
@@ -226,7 +226,7 @@ Publication
 1 En général
 1
 Les publications prévues par le droit civil fédéral et les dispositions cantonales d’application ainsi que les communications officielles des autorités ont
-lieu par insertion dans les feuilles officielles d’avis. *
+lieu dans les organes de publication officiels des communes. *
 
 3)
 4)
@@ -2728,8 +2728,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2741,8 +2741,8 @@ modifié
 introduit
 modifié
 titre modifié
-titre modifié
 modifié
+titre modifié
 modifié
 introduit
 modifié
@@ -3180,8 +3180,8 @@ Art. 9
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 abrogé
@@ -3212,8 +3212,8 @@ modifié
 modifié
 introduit
 introduit
-modifié
 titre modifié
+modifié
 modifié
 titre modifié
 introduit
@@ -3651,8 +3651,8 @@ introduit
 introduit
 titre modifié
 introduit
-modifié
 titre modifié
+modifié
 modifié
 introduit
 modifié
@@ -3908,8 +3908,8 @@ titre modifié
 modifié
 abrogé
 abrogé
-modifié
 titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -3922,8 +3922,8 @@ modifié
 abrogé
 introduit
 introduit
-modifié
 titre modifié
+modifié
 introduit
 introduit
 
@@ -4134,10 +4134,10 @@ abrogé
 abrogé
 titre modifié
 modifié
-modifié
 titre modifié
 modifié
 titre modifié
+modifié
 abrogé
 titre modifié
 modifié
@@ -4482,6 +4482,7 @@ Décision
 09.03.2021
 09.03.2021
 09.03.2021
+08.12.2021
 
 211.1
 Entrée en vigueur
@@ -4523,6 +4524,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 
 Elément
 
@@ -4568,6 +4570,7 @@ Art. 109b al. 1, b
 Art. 109d al. 1
 Art. 109d al. 1, a
 Art. 109d al. 2
+Art. 13 al. 1
 
 titre modifié
 modifié
@@ -4607,6 +4610,7 @@ abrogé
 modifié
 modifié
 modifié
+modifié
 
 20-088
 20-088
@@ -4646,6 +4650,7 @@ modifié
 21-121
 21-121
 21-121
+22-062
 
 211.1
 
@@ -4908,6 +4913,7 @@ Art. 11 al. 2
 Art. 12
 Art. 13 al. 1
 Art. 13 al. 1
+Art. 13 al. 1
 Art. 14
 Art. 14
 Art. 14 al. 1
@@ -4921,7 +4927,6 @@ Art. 17
 Art. 17
 Art. 17
 Art. 17 al. 2
-Art. 17 al. 3
 
 28.03.2006
 01.02.2012
@@ -4953,6 +4958,7 @@ Art. 17 al. 3
 08.02.1978
 14.03.1995
 24.03.2010
+08.12.2021
 01.02.2012
 08.03.2021
 08.02.1978
@@ -4965,7 +4971,6 @@ Art. 17 al. 3
 22.11.1989
 26.11.1998
 10.04.2008
-02.09.2020
 02.09.2020
 
 Entrée en vigueur
@@ -4999,6 +5004,7 @@ Entrée en vigueur
 01.01.1979
 01.01.1997
 01.11.2010
+01.01.2023
 01.01.2013
 01.12.2021
 01.01.1979
@@ -5011,7 +5017,6 @@ Entrée en vigueur
 01.01.1991
 01.01.2000
 01.01.2009
-01.11.2020
 01.11.2020
 
 Modification
@@ -5048,6 +5053,7 @@ modifié
 abrogé
 modifié
 modifié
+modifié
 titre modifié
 titre modifié
 modifié
@@ -5060,7 +5066,6 @@ modifié
 abrogé
 introduit
 titre modifié
-modifié
 modifié
 
 08-134 | 09-90
@@ -5093,6 +5098,7 @@ modifié
 1978 d 47 | f 47
 95-64
 10-75
+22-062
 12-47
 21-094
 1978 d 47 | f 47
@@ -5106,7 +5112,6 @@ modifié
 99-60
 08-109
 20-088
-20-088
 
 211.1
 
@@ -5116,6 +5121,7 @@ Elément
 
 Décision
 
+Art. 17 al. 3
 Art. 17 al. 4
 Art. 17 al. 4
 Art. 17 al. 4
@@ -5159,8 +5165,8 @@ Art. 23a
 Art. 24
 Art. 25
 Art. 25
-Art. 25
 
+02.09.2020
 10.04.2008
 11.06.2009
 02.09.2020
@@ -5204,9 +5210,9 @@ Art. 25
 01.02.2012
 09.09.1997
 11.06.2009
-01.02.2012
 
 Entrée en vigueur
+01.11.2020
 01.01.2009
 01.01.2011
 01.11.2020
@@ -5250,12 +5256,12 @@ Entrée en vigueur
 01.01.2013
 01.07.1998
 01.01.2011
-01.01.2013
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 modifié
 modifié
@@ -5299,8 +5305,8 @@ abrogé
 abrogé
 modifié
 modifié
-abrogé
 
+20-088
 08-109
 09-148 | 10-44
 20-088
@@ -5344,7 +5350,6 @@ abrogé
 12-47
 98-12
 09-148 | 10-44
-12-47
 
 51
 
@@ -5354,6 +5359,7 @@ Elément
 
 Décision
 
+Art. 25
 Art. 26
 Art. 26
 Art. 26
@@ -5397,8 +5403,8 @@ Art. 26e
 Art. 26e
 Art. 26e
 Art. 26e
-Art. 26e al. 1
 
+01.02.2012
 03.12.1961
 22.11.1989
 22.11.1989
@@ -5442,9 +5448,9 @@ Art. 26e al. 1
 11.06.2009
 01.02.2012
 03.12.2020
-01.02.2012
 
 Entrée en vigueur
+01.01.2013
 01.07.1962
 01.01.1991
 01.01.1991
@@ -5488,12 +5494,12 @@ Entrée en vigueur
 01.01.2011
 01.01.2013
 01.01.2022
-01.01.2013
 
 Modification
 
 Référence ROB
 
+abrogé
 modifié
 modifié
 titre modifié
@@ -5537,8 +5543,8 @@ introduit
 modifié
 titre modifié
 titre modifié
-modifié
 
+12-47
 1961 d 293 | f 331
 1990 d 38 | f 40
 1990 d 38 | f 40
@@ -5582,7 +5588,6 @@ modifié
 09-148 | 10-44
 12-47
 21-066
-12-47
 
 211.1
 
@@ -5592,6 +5597,7 @@ Elément
 
 Décision
 
+Art. 26e al. 1
 Art. 26e al. 1
 Art. 26e al. 2
 Art. 26e al. 3
@@ -5635,8 +5641,8 @@ Art. 38
 Art. 38
 Art. 39
 Art. 39
-Art. 40
 
+01.02.2012
 02.09.2020
 01.02.2012
 01.02.2012
@@ -5680,9 +5686,9 @@ Art. 40
 01.02.2012
 28.03.2006
 01.02.2012
-01.02.2012
 
 Entrée en vigueur
+01.01.2013
 01.11.2020
 01.01.2013
 01.01.2013
@@ -5726,12 +5732,12 @@ Entrée en vigueur
 01.01.2013
 01.01.2010
 01.01.2013
-01.01.2013
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 abrogé
@@ -5775,8 +5781,8 @@ modifié
 abrogé
 modifié
 abrogé
-abrogé
 
+12-47
 20-088
 12-47
 12-47
@@ -5820,7 +5826,6 @@ abrogé
 12-47
 08-134 | 09-90
 12-47
-12-47
 
 53
 
@@ -5830,6 +5835,7 @@ Elément
 
 Décision
 
+Art. 40
 Art. 40a
 Art. 40a
 Art. 40a
@@ -5873,8 +5879,8 @@ Art. 53b
 Art. 54
 Art. 55
 Art. 55
-Art. 56
 
+01.02.2012
 14.03.1995
 19.02.2004
 01.02.2012
@@ -5918,9 +5924,9 @@ Art. 56
 22.11.1989
 22.11.1989
 11.06.2009
-22.11.1989
 
 Entrée en vigueur
+01.01.2013
 01.01.1997
 01.01.2005
 01.01.2013
@@ -5964,17 +5970,17 @@ Entrée en vigueur
 01.01.1991
 01.01.1991
 01.01.2011
-01.01.1991
 
 Modification
 
 Référence ROB
 
-introduit
-modifié
 abrogé
 introduit
 modifié
+abrogé
+introduit
+modifié
 modifié
 abrogé
 modifié
@@ -6012,9 +6018,9 @@ introduit
 abrogé
 titre modifié
 titre modifié
-abrogé
 abrogé
 
+12-47
 95-64
 04-70
 12-47
@@ -6058,7 +6064,6 @@ abrogé
 1990 d 38 | f 40
 1990 d 38 | f 40
 09-148 | 10-44
-1990 d 38 | f 40
 
 211.1
 
@@ -6068,6 +6073,7 @@ Elément
 
 Décision
 
+Art. 56
 Art. 57 al. 1
 Art. 58
 Art. 59 al. 3
@@ -6111,8 +6117,8 @@ Art. 79o
 Art. 83
 Art. 83
 Art. 83
-Art. 83
 
+22.11.1989
 20.05.1973
 16.06.2011
 21.05.2000
@@ -6156,9 +6162,9 @@ Art. 83
 23.06.1993
 11.06.2009
 16.06.2011
-16.06.2011
 
 Entrée en vigueur
+01.01.1991
 01.01.1974
 01.01.2012
 01.01.2001
@@ -6202,12 +6208,12 @@ Entrée en vigueur
 01.01.1994
 01.01.2010
 01.01.2012
-01.01.2012
 
 Modification
 
 Référence ROB
 
+abrogé
 modifié
 modifié
 introduit
@@ -6251,8 +6257,8 @@ introduit
 modifié
 modifié
 titre modifié
-modifié
 
+1990 d 38 | f 40
 1973 d 149 | f 170
 11-116
 00-124
@@ -6296,7 +6302,6 @@ modifié
 1993 d 425 | f 445
 09-148 | 10-5
 11-116
-11-116
 
 55
 
@@ -6306,6 +6311,7 @@ Elément
 
 Décision
 
+Art. 83
 Art. 83 al. 1
 Art. 84
 Art. 85
@@ -6349,8 +6355,8 @@ Art. 109d
 Art. 109d al. 1
 Art. 109d al. 1, a
 Art. 109d al. 2
-Art. 109e
 
+16.06.2011
 02.09.2020
 16.06.2011
 16.06.2011
@@ -6394,9 +6400,9 @@ Art. 109e
 09.03.2021
 09.03.2021
 09.03.2021
-16.06.2011
 
 Entrée en vigueur
+01.01.2012
 01.11.2020
 01.01.2012
 01.01.2012
@@ -6440,13 +6446,13 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2012
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -6489,8 +6495,8 @@ introduit
 modifié
 modifié
 modifié
-introduit
 
+11-116
 20-088
 11-116
 11-116
@@ -6534,7 +6540,6 @@ introduit
 21-121
 21-121
 21-121
-11-116
 
 211.1
 
@@ -6544,6 +6549,7 @@ Elément
 
 Décision
 
+Art. 109e
 Art. 110
 Art. 110 al. 1
 Art. 111
@@ -6587,8 +6593,8 @@ Art. 123
 Art. 123
 Art. 123
 Art. 124
-Art. 124
 
+16.06.2011
 16.06.2011
 21.06.1995
 28.03.2006
@@ -6632,9 +6638,9 @@ Art. 124
 20.11.2002
 28.03.2006
 14.03.1995
-10.04.2008
 
 Entrée en vigueur
+01.01.2012
 01.01.2012
 01.01.1996
 01.01.2010
@@ -6678,12 +6684,12 @@ Entrée en vigueur
 01.08.2003
 01.01.2010
 01.01.1997
-01.01.2009
 
 Modification
 
 Référence ROB
 
+introduit
 titre modifié
 modifié
 modifié
@@ -6726,9 +6732,9 @@ abrogé
 modifié
 modifié
 abrogé
-titre modifié
 titre modifié
 
+11-116
 11-116
 95-109
 08-134 | 09-90
@@ -6772,7 +6778,6 @@ titre modifié
 03-44
 08-134 | 09-90
 95-64
-08-109
 
 57
 
@@ -6782,6 +6787,7 @@ Elément
 
 Décision
 
+Art. 124
 Art. 124 al. 1
 Art. 124 al. 1
 Art. 124 al. 1
@@ -6825,8 +6831,8 @@ Art. 132
 Art. 132
 Art. 132 al. 2
 Art. 132 al. 3
-Art. 135
 
+10.04.2008
 14.03.1995
 20.11.2002
 10.04.2008
@@ -6870,9 +6876,9 @@ Art. 135
 16.02.1977
 28.03.2006
 11.06.2009
-05.12.1986
 
 Entrée en vigueur
+01.01.2009
 01.01.1997
 01.08.2003
 01.01.2009
@@ -6916,12 +6922,12 @@ Entrée en vigueur
 01.07.1977
 01.01.2010
 01.01.2010
-01.07.1987
 
 Modification
 
 Référence ROB
 
+titre modifié
 modifié
 modifié
 modifié
@@ -6964,9 +6970,9 @@ modifié
 modifié
 titre modifié
 modifié
-abrogé
 abrogé
 
+08-109
 95-64
 03-44
 08-109
@@ -7010,7 +7016,6 @@ abrogé
 1977 d 42 | f 42
 08-134 | 09-90
 09-148 | 10-5
-1987 d 6 | f 8
 
 211.1
 
@@ -7020,6 +7025,7 @@ Elément
 
 Décision
 
+Art. 135
 Art. 136
 Art. 136 al. 1
 Art. 136 al. 1
@@ -7063,8 +7069,8 @@ Art. 139 al. 4
 Art. 139 al. 5
 Art. 139 al. 5
 Art. 139 al. 5
-Art. 139 al. 5
 
+05.12.1986
 22.11.1989
 14.03.1995
 11.06.2009
@@ -7108,9 +7114,9 @@ Art. 139 al. 5
 22.11.1989
 14.03.1995
 10.04.2008
-11.06.2009
 
 Entrée en vigueur
+01.07.1987
 01.01.1991
 01.01.1997
 01.01.2011
@@ -7154,13 +7160,13 @@ Entrée en vigueur
 01.01.1991
 01.01.1997
 01.01.2009
-01.01.2010
 
 Modification
 
 Référence ROB
 
 abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -7203,8 +7209,8 @@ modifié
 introduit
 abrogé
 introduit
-abrogé
 
+1987 d 6 | f 8
 1990 d 38 | f 40
 95-64
 09-148 | 10-44
@@ -7248,7 +7254,6 @@ abrogé
 1990 d 38 | f 40
 95-64
 08-109
-09-148 | 10-5
 
 59
 
@@ -7258,6 +7263,7 @@ Elément
 
 Décision
 
+Art. 139 al. 5
 Art. 139 al. 5
 Art. 139 al. 6
 Art. 140
@@ -7297,6 +7303,7 @@ Art. 171 al. 1
 Art. 176
 Art. 177 al. 2
 
+11.06.2009
 16.06.2011
 11.06.2009
 07.06.1970
@@ -7337,6 +7344,7 @@ Art. 177 al. 2
 21.06.1978
 
 Entrée en vigueur
+01.01.2010
 01.01.2012
 01.01.2010
 01.01.1971
@@ -7380,6 +7388,7 @@ Modification
 
 Référence ROB
 
+abrogé
 introduit
 introduit
 modifié
@@ -7419,6 +7428,7 @@ modifié
 abrogé
 modifié
 
+09-148 | 10-5
 11-116
 09-148 | 10-5
 1970 d 207 | f 218
