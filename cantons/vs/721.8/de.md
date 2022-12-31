@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/234574/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/246984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Nutzbarmachung der Wasserkräfte
 (kWRG)
-vom 28.03.1990 (Stand 01.01.2018)
+vom 28.03.1990 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30, 37 und 44 der Kantonsverfassung;
@@ -363,8 +363,7 @@ Art. 17
 
 Instruktion der Einsprachen
 
-Nach Ablauf dieser Auflage teilt das zuständige Departement dem Bewerber und der(n) verleihenden Gemeinde(n) alle Einsprachen mit und setzt ihnen eine Frist an, um eine gütliche Lösung zu finden und gegebenenfalls
-ihre Bemerkungen anzubringen.
+Nach Ablauf dieser Auflage teilt das zuständige Departement dem Bewerber und der(n) verleihenden Gemeinde(n) alle Einsprachen mit und setzt ihnen eine Frist an, um eine gütliche Lösung zu finden und gegebenenfalls ih re Bemerkungen anzubringen.
 1
 
 Art. 18
@@ -396,6 +395,7 @@ Entscheid über das Gesuch und die Einsprachen
 Der Staatsrat entscheidet über:
 
 a)
+
 b)
 
 die Einsprachen gegen eine kantonale Wasserrechtskonzession, indem er diese erteilt und hiefür die Bedingungen festlegt, oder indem er
@@ -1161,9 +1161,7 @@ aufweisen.
 
 Art. 59a * Beteiligungsrecht des Kantons bei erstmaliger Nutzbarmachung
 kommunaler Wasserkräfte
-Der Kanton ist berechtigt, sich bis zu maximal 30 Prozent an Wasserkraftgesellschaften zu beteiligen, wenn eine verfügungsberechtigte Gemeinde
-ihre Wasserkräfte erstmalig nutzbar macht. Er übernimmt die Investitionskosten für die neue Wasserkraftanlage im Verhältnis zu seiner prozentualen
-Beteiligung.
+Der Kanton ist berechtigt, sich bis zu maximal 30 Prozent an Wasserkraftgesellschaften zu beteiligen, wenn eine verfügungsberechtigte Gemeinde ihre Wasserkräfte erstmalig nutzbar macht. Er übernimmt die Investitionskosten für die neue Wasserkraftanlage im Verhältnis zu seiner prozentualen Beteiligung.
 1
 
 23
@@ -1296,6 +1294,7 @@ Art. 59g * Aufteilung der Gewinne im Sinne der Solidarität
 Die kantonale Dienststelle, der die Wasserkraft unterstellt ist, verteilt:
 
 a)
+
 b)
 
 26
@@ -1490,6 +1489,15 @@ Für die vom Bund beanspruchten Wasserkräfte ist der Maximalwasserzins
 derjenige, welcher im Bundesgesetz über die Nutzbarmachung der Wasserkräfte festgelegt ist.
 3
 
+Wenn ein Betrieb des Bundes im Sinne von Artikel 12 WRG der besonderen Wasserkraftsteuer unterworfen ist, entspricht der kommunale Wasserzins 40 Prozent des in Artikel 49 Absatz 1 WRG vorgesehenen maximalen
+Wasserzinses, um dem Kanton die Erhebung der besonderen Steuer zu ermöglichen. *
+4
+
+Falls besagter Betrieb von der besonderen Wasserkraftsteuer befreit ist,
+bezahlt die verfügungsberechtigte Gemeinde dem Kanton 60 Prozent des
+maximalen Wasserzinses. *
+5
+
 Art. 66
 
 Berechnung der Bruttoleistung
@@ -1505,6 +1513,9 @@ Rückgabe angesehen.
 Als nutzbare Wassermenge gilt die gestützt auf die Wasserrechtskonzession verfügbare Wassermenge, soweit diese die Schluckfähigkeit der bewilligten Anlagen nicht überschreitet.
 3
 
+30
+
+721.8
 Erweist sich die Bestimmung der Bruttoleistung als technisch besonders
 schwierig, so kann diese aufgrund der erzeugten Energie berechnet werden,
 wobei das ungenutzte Gefälle und die ungenutzte Wassermenge zu berücksichtigen sind. Das zuständige Departement entscheidet darüber, in welchen
@@ -1518,9 +1529,6 @@ kann sowohl die Verleihungsbehörde als auch der Konzessionär jederzeit
 verlangen, dass die Berechnung der Bruttoleistung revidiert werde.
 5
 
-30
-
-721.8
 Art. 67
 
 Revision
@@ -1559,6 +1567,9 @@ Kanton erfolgt im gleichen Verhältnis wie der Wasserzins und die kantonale
 Wasserkraftsteuer.
 4
 
+31
+
+721.8
 Während der für den Bau bewilligten Frist darf keine Pumpwerkabgabe erhoben werden.
 5
 
@@ -1571,9 +1582,6 @@ Mit dem Inkrafttreten des vorliegenden Gesetzes sind auch bestehende
 Pumpwerke dieser Abgabe unterworfen.
 7
 
-31
-
-721.8
 Art. 69 *
 
 Fonds für die Gewässer und die Deckung der nicht versicherbaren Elementarschäden
@@ -1607,6 +1615,9 @@ Zehn Prozent der vom Kanton erhobenen Wasserzinsen und der besonderen Wasserkraf
 verzinslichen Spezialfonds angelegt, der vom zuständigen Departement verwaltet wird. *
 1bis
 
+32
+
+721.8
 Dieser Fonds wird zum Kauf oder Rückkauf von Wasserkraftanlagen oder
 zum Erwerb von Beteiligungsrechten an Gesellschaften, die solche Anlagen
 betreiben, verwendet. *
@@ -1617,9 +1628,10 @@ fonds perdu, zinslosen oder anderweitig günstigen Darlehen zur Erfüllung
 der für die WEG in Artikel 2 des Gesetzes über die Walliser Elektrizitätsgesellschaft festgelegten Ziele verwendet werden. *
 3
 
-32
+Bis 2035 kann dieser Fonds auch zur Finanzierung der im kantonalen
+Energiegesetz vorgesehenen Finanzhilfen und Fördermassnahmen verwendet werden, sofern der Saldo des Fonds 150 Millionen Franken beträgt.
+3bis
 
-721.8
 Falls die ordentlichen Mittel des Finanzierungsfonds nicht zur Deckung des
 Bedarfs der WEG ausreichen, kann der Staatsrat dem Fonds Vorschüsse in
 Form von Darlehen gewähren.
@@ -1654,6 +1666,9 @@ Wasserkräfte vorgesehenen Höchstansatzes beträgt.
 
 …*
 
+33
+
+721.8
 Fünfzehn Prozent der gesamten vom Kanton beziehbaren besonderen
 Wasserkraftsteuer werden jedes Jahr in einem Finanzierungsfonds angelegt, der zur Erhöhung des Aktienkapitals der Walliser Elektrizitätsgesellschaft (WEG) dient. Dieser Fonds wird dem Kanton und den Gemeinden zur
 Verfügung gestellt, welche ihn im Verhältnis zu ihren Rechten an der nach
@@ -1668,9 +1683,6 @@ des Aktienkapitals der Walliser Elektrizitätsgesellschaft AG ausreichen, kann
 der Staatsrat dem Fonds Vorschüsse in Form von Darlehen gewähren. *
 4
 
-33
-
-721.8
 Der Staatsrat kann auf Begehren für eine bestimmte Dauer die besondere
 Wasserkraftsteuer für die im Kanton produzierte elektrische Energie herabsetzen, wenn diese Energie durch wirtschaftlich bedeutende Betriebe, welche im Kanton ansässig sind, verbraucht wird und unter der Bedingung,
 dass diese Betriebe von dieser Herabsetzung einen direkten Vorteil ziehen.
@@ -1684,11 +1696,10 @@ Art. 72
 
 Verteilung der Bundesentschädigung infolge Steuerausfalls
 
-Die Entschädigung, die der Bund dem Kanton für die Beanspruchung von
-Wasserkräften als Ausgleich des Ausfalles an kantonalen und kommunalen
-Steuern zu entrichten hat, fällt zur Hälfte dem Kanton zu. Die andere Hälfte
-wird unter den Gemeinden, auf deren Gebiet sich die Anlagen befinden, in
-einem Verhältnis verteilt, nach welchem sie vom Werk Steuern erheben würden, wenn dieses davon nicht befreit wäre.
+Die Entschädigung, die der Bund dem Kanton als Ausgleich für den Ausfall
+an kantonalen und kommunalen Steuern (Art. 14 WRG) bezahlt, fällt zu 40
+Prozent an den Kanton; die verbleibenden 60 Prozent werden aufgeteilt unter den Gemeinden, auf deren Gebiet der Bund Wasserkräfte in Anspruch
+nimmt. Der Anteil jeder Gemeinde wird im Verhältnis zur nutzbaren Wasserkraft bestimmt. *
 1
 
 Art. 73
@@ -1701,6 +1712,9 @@ zum Inhalt haben, kann der Kanton während der Bauzeit und auf Begehren
 des Konzessionärs die besondere Wasserkraftsteuer auf die wirklich genutzte Wasserkraft erheben.
 1
 
+34
+
+721.8
 Art. 74
 
 Ausführungsreglement des Kantons
@@ -1713,9 +1727,6 @@ Gemeindebeteiligung an den Fonds für die Korrektion und den Unterhalt der
 kantonalen und kommunalen Gewässer, den Rückkaufsfonds von Wasserkraftanlagen und den kantonalen Fonds für die Vorausfinanzierung des Aktienkapitals der WEG und über deren Veranlagungs-, Einsprache und Rekursverfahren.
 1
 
-34
-
-721.8
 4 Aufsicht und Überwachung
 Art. 75
 
@@ -1745,6 +1756,9 @@ Alle Erstellungs-, Betriebs- und Prüfungskosten der Messanlagen obliegen
 dem Konzessionär.
 3
 
+35
+
+721.8
 Art. 77
 
 Angaben des Konzessionärs zuhanden des zuständigen Departements
@@ -1766,9 +1780,6 @@ Das zuständige Departement hat in Zusammenarbeit mit den verfügungsberechtigte
 dieser Angaben notwendigen Daten und Unterlagen verlangen.
 2
 
-35
-
-721.8
 5 Wasserrechtsverzeichnis
 Art. 78
 
@@ -1790,6 +1801,9 @@ Die im Laufe des Aufgebotsverfahrens nicht angemeldeten Rechte werden
 als untergegangen vermutet (Art. 75 Abs. 3 WRG).
 2
 
+36
+
+721.8
 6 Transport, Verkauf und Ausfuhr von elektrischer Energie
 Art. 80
 
@@ -1816,9 +1830,6 @@ Die Eigentümer elektrischer Starkstromanlagen müssen dem Kanton die
 notwendigen Rechte für den Transport von im Wallis produzierter elektrischer Energie einräumen. Die Entschädigung wird anhand des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen festgelegt.
 2
 
-36
-
-721.8
 Der Staatsrat tritt das in Absatz 2 gewährte Recht an die WEG ab. Er kann
 es an eine Gemeinde oder an eine Gemeindevereinigung abtreten.
 3
@@ -1835,6 +1846,9 @@ sichern und Stromunterbrüche zu verhindern, kann der Staatsrat den Zusammenschl
 
 Die Kosten gehen zu Lasten der Elektrizitätsunternehmen.
 
+37
+
+721.8
 Art. 83
 
 Verpflichtung des Unternehmens zur Versorgung seines Verteilkreises
@@ -1872,9 +1886,6 @@ Zu statistischen Zwecken haben die Stromexporteure dem zuständigen
 Departement jährlich ihre Produktions- und Ausfuhrmengen zu melden.
 1
 
-37
-
-721.8
 Bei ernsten Versorgungsstörungen im Wallis ist der Staatsrat ermächtigt,
 die entsprechenden Massnahmen zu ergreifen und die Ausfuhr von aus einheimischen Wasserkräften erzeugter Energie in andere Kantone zu beschränken. Die Befugnisse der Bundesbehörden bleiben vorbehalten (Art. 9
 WRG).
@@ -1889,6 +1900,9 @@ Art. 88 *
 
 …
 
+38
+
+721.8
 Art. 89 *
 
 …
@@ -1918,9 +1932,6 @@ Dritten eingegangenen Verpflichtungen gewähren, falls sich diese Massnahmen zur
 Die Gewährung der Bürgschaften liegt in der ausschliesslichen und unbeschränkten Kompetenz des Grossen Rates.
 2
 
-38
-
-721.8
 8 Rechtsschutz und Strafbestimmungen
 Art. 94
 
@@ -1936,14 +1947,16 @@ Verfügung aufheben oder abändern, können die Gemeinden beim kantonalen Verwal
 rügen.
 2
 
+39
+
+721.8
 Art. 95
 
 Streitigkeiten
 a) Im allgemeinen
 
 Streitigkeiten, die sich aus der Anwendung dieses Gesetzes ergeben, werden vom Staatsrat auf Antrag des zuständigen Departements entschieden,
-soweit dafür nach Bundesrecht oder nach dem vorliegenden Gesetz nicht
-eine andere Behörde zuständig ist.
+soweit dafür nach Bundesrecht oder nach dem vorliegenden Gesetz nicht eine andere Behörde zuständig ist.
 1
 
 Art. 96
@@ -1970,9 +1983,6 @@ Verwaltungsgericht und in zweiter Instanz durch das Bundesgericht entschieden.
 Ist die Verleihung auch von einem anderen Kanton oder vom Bundesrat erteilt worden, so entscheidet das Bundesgericht erst- und letztinstanzlich.
 2
 
-39
-
-721.8
 Art. 98
 
 d) Vorbehalt der Zivilgerichtsbarkeit
@@ -1992,6 +2002,9 @@ vom zuständigen Departement mit einer Busse von 1'000 Franken bis
 200'000 Franken bestraft. *
 1
 
+40
+
+721.8
 Wenn die Zuwiderhandlung in der Geschäftsführung einer juristischen Person, einer Kollektivgesellschaft oder einer anderen Gemeinschaft ohne
 Rechtspersönlichkeit begangen wird, ist es erlaubt auf die Verfolgung der
 strafbaren Person zu verzichten und an deren Stelle die juristische Person,
@@ -2027,9 +2040,6 @@ schweizerischen Strafgesetzbuches. Die Busse verjährt mit Ablauf von fünf
 Jahren.
 3
 
-40
-
-721.8
 9 Übergangs- und Schlussbestimmungen
 Art. 101
 
@@ -2041,8 +2051,8 @@ namentlich:
 
 a)
 b)
+
 c)
-d)
 
 das Gesetz über die Nutzbarmachung der Wasserkräfte vom 5. Februar 1957;
 das Reglement vom 15. Oktober 1986 betreffend die Ausführung des
@@ -2050,6 +2060,11 @@ Gesetzes über die Nutzbarmachung der Wasserkräfte vom 5. Februar
 1957;
 das Dekret betreffend die Schaffung eines Fonds zum Rückkauf von
 Wasserkraftanlagen vom 14. November 1977;
+41
+
+721.8
+d)
+
 das Dekret betreffend die finanzielle Beteiligung des Kantons am Ausbau der Wasserkräfte im Wallis vom 3. Juli 1957, mit Ausnahme des
 Artikels 3 Absatz 2 betreffend die Finanzkompetenzen.
 
@@ -2058,6 +2073,7 @@ Bestimmungen suspendiert, namentlich:
 2
 
 a)
+
 b)
 
 c)
@@ -2065,6 +2081,12 @@ d)
 
 e)
 f)
+g)
+
+h)
+i)
+
+42
 
 Artikel 9 des Forstgesetzes vom 1. Februar 1985 und die Artikel 9 und
 10 des Vollziehungsreglementes zum Forstgesetz vom 11. Dezember
@@ -2080,18 +2102,6 @@ namentlich die Artikel 7, 22, 31 und 34 des Gesetzes betreffend die
 Vollziehung des Bundesgesetzes über den Schutz der Gewässer gegen die Verunreinigung vom 16. November 1978 sowie auch die Artikel 1 und 7 bis 11 des Beschlusses betreffend die Kies- und Sandausbeutung vom 10. April 1964;
 die Artikel 3 und 33 bis 43 des Gesetzes zur Ausführung des Bundesgesetzes über die Raumplanung vom 23. Januar 1987;
 die Artikel 4 und 20 bis 42 der Bauverordnung vom 5. Januar 1983;
-
-41
-
-721.8
-g)
-h)
-i)
-
-k)
-
-l)
-
 die Artikel 5, 6 und 8 der Verordnung betreffend die Organisation und
 die Aufgabe der Kommission für Naturschutz, Landschaftsschutz und
 Heimatschutz vom 18. Juni 1982;
@@ -2102,6 +2112,12 @@ nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom
 18. Oktober 1954 sowie die Artikel 2 bis 6 der Verordnung betreffend
 den Bau und den Betrieb der nicht eidgenössisch konzessionierten
 Luftseilbahnen und Skilifte vom 5. Februar 1958;
+
+721.8
+k)
+
+l)
+
 die Artikel 1, 2 und 6 des kantonalen Arbeitsgesetzes vom 16. November 1966 sowie die Artikel 1 und 2 des Ausführungsreglementes vom
 12. Juli 1974 zum besagten Gesetz, die Artikel 3 bis 8 des Beschlusses betreffend Organisation der Arbeit und den Arbeitnehmerschutz
 auf grossen Bauplätzen vom 25. Juli 1973 und Artikel 11 des Beschlusses betreffend Maschinen, die bei Untertagsarbeiten wie Stollenbauten und öffentlichen und zivilen Arbeiten gebraucht werden vom
@@ -2131,15 +2147,12 @@ a)
 b)
 c)
 
-42
-
 der Umfang des Nutzungsrechtes;
 die konzessionsmässigen Leistungen des Konzessionärs sowie die
 Auflagen;
 der grundsätzliche Bestand und Umfang des Heimfallrechtes nach derjenigen Gesetzgebung, die bei der Erteilung der Wasserrechtskonzessionen in Kraft stand, sofern in diesen die Geltung des neuen Rechtes
 nicht im Einzelnen und ausdrücklich vorbehalten worden ist.
 
-721.8
 Für Wasserrechtskonzessionen, die vor dem Inkrafttreten des kantonalen
 Gesetzes über die Nutzbarmachung der Wasserkräfte vom 5. Februar 1957,
 aber nach der Inkraftsetzung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916 (formell in Kraft getreten
@@ -2147,6 +2160,9 @@ am 1. Januar 1918, rückwirkend anwendbar für alle seit dem 25. Oktober
 1908 erteilten Konzessionen) erteilt worden sind, gelten hinsichtlich des Umfangs des Heimfallrechts die bundesrechtlichen Bestimmungen. *
 4
 
+43
+
+721.8
 Art. 103
 
 b) Steuerbefreiung beim Heimfall
@@ -2186,9 +2202,6 @@ Die Vertreter des Kantons in der WEG sorgen dafür, dass deren Statuten
 den Bestimmungen dieses Gesetzes entsprechen.
 1
 
-43
-
-721.8
 Die WEG im Sinne dieses Gesetzes übernimmt das Geschäft der WEG gemäss Dekret vom 3. Juli 1957 mit Aktiven und Passiven.
 2
 
@@ -2203,6 +2216,9 @@ An öffentlichen Gewässern kann kein Recht gestützt auf das vorliegende
 Gesetz durch Ersitzung erworben werden.
 1
 
+44
+
+721.8
 Art. 107
 
 Vollzugsbestimmungen
@@ -2223,31 +2239,15 @@ Das vorliegende Gesetz wird der Volksabstimmung unterbreitet.
 
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-44
+45
 
 721.8
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-28.03.1990
-
-Inkrafttreten
-01.01.1991
-
-Element
+Beschluss Inkrafttreten Element
+28.03.1990 01.01.1991
 Erlass
-
-Änderung
-Erstfassung
-
 13.11.1995
-
-01.05.1996
-
-Art. 2a
-
-eingefügt
-
 15.12.2004
 15.12.2004
 15.12.2004
@@ -2264,7 +2264,42 @@ eingefügt
 12.03.2014
 12.03.2014
 10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
 
+46
+
+01.05.1996
 01.06.2005
 01.06.2005
 01.06.2005
@@ -2281,7 +2316,40 @@ eingefügt
 01.01.2015
 01.01.2015
 15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
 
+Art. 2a
 Art. 70 Abs. 2
 Art. 70 Abs. 3
 Art. 71 Abs. 4
@@ -2298,654 +2366,302 @@ Art. 69
 Art. 70 Abs. 1
 Art. 71 Abs. 2
 Art. 1 Abs. 1
-
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 Abs. 1, a)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 Abs. 1, b)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 Abs. 1, c)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 Abs. 1, d)
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 Abs. 2
-
-aufgehoben
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 Abs. 1
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 Abs. 2
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 Abs. 3
-
-aufgehoben
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 Abs. 4
-
-aufgehoben
-
-10.11.2016
-
-15.03.2017
-
 Art. 12 Abs. 2
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 12 Abs. 3
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 20 Abs. 3
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 20 Abs. 4
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
 Art. 22
-
-Titel geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 22 Abs. 2
-
-eingefügt
-
-Quelle Publikation
-RO/AGS 1990 f 11, 172
-| d 11, 180
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 23/2008
-BO/Abl. 38/2011
-BO/Abl. 15/2014
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-
-45
-
-721.8
-Beschluss
-10.11.2016
-
-Inkrafttreten
-15.03.2017
-
-Element
 Art. 26 Abs. 1, b)
-
-Änderung
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 Abs. 1, e)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 Abs. 1, f)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 Abs. 1, j)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 Abs. 1, k)
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 Abs. 1, l)
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
 Art. 27 Abs. 2
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 27 Abs. 2, a)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 27 Abs. 2, b)
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 31
-
-Titel geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 31 Abs. 3
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
 Art. 31 Abs. 4
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
 Art. 32
-
-totalrevidiert
-
-10.11.2016
-
-15.03.2017
-
 Art. 33 Abs. 1
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 33 Abs. 2
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
 Art. 33 Abs. 3
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
 Art. 37 Abs. 1
 
-geändert
-
-10.11.2016
-
-15.03.2017
-
-Art. 37 Abs. 2
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
-Art. 50
-
-Titel geändert
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 Abs. 1
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 Abs. 3
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 Abs. 4
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 Abs. 5
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 53 Abs. 3
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 55 Abs. 3
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 55 Abs. 4
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 55 Abs. 5
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 59
-
-totalrevidiert
-
-46
+Änderung
+Erstfassung
 
 Quelle Publikation
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+RO/AGS 1990 f 11, 172 | d 11,
+180
+eingefügt
+RO/AGS 1996 f 54 | d 55
+geändert
+BO/Abl. 2/2005
+geändert
+BO/Abl. 2/2005
+geändert
+BO/Abl. 2/2005
+aufgehoben
+BO/Abl. 2/2005
+aufgehoben
+BO/Abl. 2/2005
+aufgehoben
+BO/Abl. 2/2005
+aufgehoben
+BO/Abl. 2/2005
+aufgehoben
+BO/Abl. 2/2005
+aufgehoben
+BO/Abl. 2/2005
+aufgehoben
+BO/Abl. 2/2005
+eingefügt
+BO/Abl. 2/2005
+geändert
+BO/Abl. 23/2008
+totalrevidiert
+BO/Abl. 38/2011
+aufgehoben
+BO/Abl. 15/2014
+aufgehoben
+BO/Abl. 15/2014
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+aufgehoben
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+aufgehoben
+BO/Abl. 49/2016, 12/2017
+aufgehoben
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+Titel geändert BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+Titel geändert BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+totalrevidiert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
 
 721.8
 Beschluss
 10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
 15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+01.01.2018
+01.01.2018
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
+Art. 37 Abs. 2
+Art. 50
+Art. 50 Abs. 1
+Art. 50 Abs. 3
+Art. 50 Abs. 4
+Art. 50 Abs. 5
+Art. 53 Abs. 3
+Art. 55 Abs. 3
+Art. 55 Abs. 4
+Art. 55 Abs. 5
+Art. 59
 Art. 59a
+Art. 59b
+Art. 59c
+Art. 59d
+Art. 59e
+Art. 59f
+Art. 59g
+Art. 60
+Art. 61 Abs. 2
+Art. 61 Abs. 3
+Art. 70
+Art. 70a
+Art. 99 Abs. 1
+Art. 102 Abs. 4
+Art. 70 Abs. 1bis
+Art. 71 Abs. 2bis
+Art. 65 Abs. 4
+Art. 65 Abs. 5
+Art. 72 Abs. 1
 
 Änderung
+geändert
+Titel geändert
+geändert
 eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 59b
-
 eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 59c
-
 eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 59d
-
 eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 59e
-
 eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 59f
-
 eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 59g
-
 eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 60
-
 totalrevidiert
-
-10.11.2016
-
-15.03.2017
-
-Art. 61 Abs. 2
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
-Art. 61 Abs. 3
-
-geändert
-
-10.11.2016
-
-15.03.2017
-
-Art. 70
-
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
-
-10.11.2016
-
-15.03.2017
-
-Art. 70a
-
-eingefügt
-
-10.11.2016
-
-15.03.2017
-
-Art. 99 Abs. 1
-
 geändert
-
-10.11.2016
-
-15.03.2017
-
-Art. 102 Abs. 4
-
 geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 70 Abs. 1bis
-
+totalrevidiert
 eingefügt
-
-10.11.2016
-
-01.01.2018
-
-Art. 71 Abs. 2bis
-
+geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 Quelle Publikation
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2024-043
+RO/AGS 2024-043
+RO/AGS 2024-043
 
 47
 
@@ -2955,637 +2671,283 @@ BO/Abl. 49/2016,
 Element
 Erlass
 
-Beschluss
-28.03.1990
-
-Inkrafttreten
-01.01.1991
-
-Änderung
+Beschluss Inkrafttreten Änderung
+28.03.1990 01.01.1991
 Erstfassung
 
 Art. 1 Abs. 1
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 1 Abs. 1, a)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 1 Abs. 1, b)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 1 Abs. 1, c)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 1 Abs. 1, d)
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 1 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-aufgehoben
-
 Art. 2a
-
-13.11.1995
-
-01.05.1996
-
-eingefügt
-
 Art. 8 Abs. 4
 Art. 10 Abs. 1
-
-08.05.2008
-10.11.2016
-
-01.01.2009
-15.03.2017
-
-geändert
-geändert
-
 Art. 10 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 10 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-aufgehoben
-
 Art. 10 Abs. 4
-
-10.11.2016
-
-15.03.2017
-
-aufgehoben
-
 Art. 12 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 12 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 20 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 20 Abs. 4
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 22
-
-10.11.2016
-
-15.03.2017
-
-Titel geändert
-
 Art. 22 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 26 Abs. 1, b)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 26 Abs. 1, e)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 26 Abs. 1, f)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 26 Abs. 1, j)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 26 Abs. 1, k)
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 26 Abs. 1, l)
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 27 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
-48
-
-Quelle Publikation
-RO/AGS 1990 f 11, 172
-| d 11, 180
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 23/2008
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-
-721.8
-Element
 Art. 27 Abs. 2, a)
-
-Beschluss
-10.11.2016
-
-Inkrafttreten
-15.03.2017
-
-Änderung
-geändert
-
 Art. 27 Abs. 2, b)
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 31
-
-10.11.2016
-
-15.03.2017
-
-Titel geändert
-
 Art. 31 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 31 Abs. 4
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 32
-
-10.11.2016
-
-15.03.2017
-
-totalrevidiert
-
 Art. 33 Abs. 1
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 33 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 33 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 37 Abs. 1
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 37 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 50
-
-10.11.2016
-
-15.03.2017
-
-Titel geändert
-
 Art. 50 Abs. 1
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 50 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 50 Abs. 4
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 50 Abs. 5
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 53 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 55 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 55 Abs. 4
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 55 Abs. 5
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 59
-
-10.11.2016
-
-15.03.2017
-
-totalrevidiert
-
 Art. 59a
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 59b
-
-10.11.2016
-
-15.03.2017
-
-eingefügt
-
 Art. 59c
 
 10.11.2016
-
-15.03.2017
-
-eingefügt
-
-Art. 59d
-
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+13.11.1995
+08.05.2008
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
 10.11.2016
 
-15.03.2017
-
-eingefügt
-
-Art. 59e
-
-10.11.2016
+48
 
 15.03.2017
-
-eingefügt
-
-Art. 59f
-
-10.11.2016
-
 15.03.2017
-
-eingefügt
-
-Art. 59g
-
-10.11.2016
-
 15.03.2017
-
-eingefügt
+15.03.2017
+15.03.2017
+15.03.2017
+01.05.1996
+01.01.2009
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
 
 Quelle Publikation
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-
-49
+RO/AGS 1990 f 11, 172 | d 11,
+180
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+aufgehoben
+BO/Abl. 49/2016, 12/2017
+eingefügt
+RO/AGS 1996 f 54 | d 55
+geändert
+BO/Abl. 23/2008
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+aufgehoben
+BO/Abl. 49/2016, 12/2017
+aufgehoben
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+Titel geändert BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+Titel geändert BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+totalrevidiert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+Titel geändert BO/Abl. 49/2016, 12/2017
+geändert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+totalrevidiert
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
+eingefügt
+BO/Abl. 49/2016, 12/2017
 
 721.8
 Element
+Art. 59d
+Art. 59e
+Art. 59f
+Art. 59g
 Art. 60
-
-Beschluss
-10.11.2016
-
-Inkrafttreten
-15.03.2017
-
-Änderung
-totalrevidiert
-
 Art. 61 Abs. 2
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
 Art. 61 Abs. 3
-
-10.11.2016
-
-15.03.2017
-
-geändert
-
+Art. 65 Abs. 4
+Art. 65 Abs. 5
 Art. 69
 Art. 70
-
-15.09.2011
-10.11.2016
-
-01.01.2012
-15.03.2017
-
-totalrevidiert
-totalrevidiert
-
 Art. 70 Abs. 1
 Art. 70 Abs. 1bis
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-aufgehoben
-eingefügt
-
 Art. 70 Abs. 2
 Art. 70 Abs. 3
 Art. 70a
-
-15.12.2004
-15.12.2004
-10.11.2016
-
-01.06.2005
-01.06.2005
-15.03.2017
-
-geändert
-geändert
-eingefügt
-
 Art. 71 Abs. 2
 Art. 71 Abs. 2bis
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-aufgehoben
-eingefügt
-
 Art. 71 Abs. 4
+Art. 72 Abs. 1
 Art. 87
 Art. 88
 Art. 89
@@ -3595,8 +2957,29 @@ Art. 92
 Art. 93
 Art. 93a
 Art. 99 Abs. 1
+Art. 102 Abs. 4
 
+Beschluss
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+13.03.2024
+13.03.2024
+15.09.2011
+10.11.2016
+12.03.2014
+10.11.2016
 15.12.2004
+15.12.2004
+10.11.2016
+12.03.2014
+10.11.2016
+15.12.2004
+13.03.2024
 15.12.2004
 15.12.2004
 15.12.2004
@@ -3606,8 +2989,29 @@ Art. 99 Abs. 1
 15.12.2004
 15.12.2004
 10.11.2016
+10.11.2016
 
+Inkrafttreten
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+01.01.2023
+01.01.2023
+01.01.2012
+15.03.2017
+01.01.2015
+01.01.2018
 01.06.2005
+01.06.2005
+15.03.2017
+01.01.2015
+01.01.2018
+01.06.2005
+01.01.2023
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3617,7 +3021,28 @@ Art. 99 Abs. 1
 01.06.2005
 01.06.2005
 15.03.2017
+15.03.2017
 
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -3628,37 +3053,29 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-
-Art. 102 Abs. 4
-
-10.11.2016
-
-15.03.2017
-
 geändert
 
-50
-
 Quelle Publikation
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+RO/AGS 2024-043
+RO/AGS 2024-043
 BO/Abl. 38/2011
-BO/Abl. 49/2016,
-12/2017
+BO/Abl. 49/2016, 12/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 2/2005
 BO/Abl. 2/2005
-BO/Abl. 49/2016,
-12/2017
+BO/Abl. 49/2016, 12/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 2/2005
+RO/AGS 2024-043
 BO/Abl. 2/2005
 BO/Abl. 2/2005
 BO/Abl. 2/2005
@@ -3667,8 +3084,7 @@ BO/Abl. 2/2005
 BO/Abl. 2/2005
 BO/Abl. 2/2005
 BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+
+49

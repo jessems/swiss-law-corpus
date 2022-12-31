@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/234574/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/246984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur l'utilisation des forces hydrauliques
 (LcFH)
-du 28.03.1990 (état 01.01.2018)
+du 28.03.1990 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 vu les articles 30, 37 et 44 de la Constitution cantonale;
@@ -22,7 +22,7 @@ vu la loi fédérale sur l'utilisation des forces hydrauliques du 22 décembre
 1916 (LFH), modifiée par celle du 21 juin 1985 et la loi fédérale concernant
 les installations électriques à faible et à fort courant du 24 juin 1902;
 vu la loi cantonale sur les cours d'eau du 6 juillet 1932;
-vu la loi cantonale concernant l'attribution de la propriété des biens du domaine public et des choses sans maître du 17 janvier 1933;
+vu la loi cantonale concernant l'attribution de la propriété des biens du do maine public et des choses sans maître du 17 janvier 1933;
 sur la proposition du Conseil d'Etat,
 ordonne:
 
@@ -142,7 +142,7 @@ Art. 6
 2. Eaux privées
 a) Utilisation dans l'intérêt général, b) Utilisation par l'ayant droit
 
-Si la force d'un cours d'eau privé ou celle provenant de droits privés grevant un cours d'eau public est nécessaire à la création d'une oeuvre d'utilité
+Si la force d'un cours d'eau privé ou celle provenant de droits privés gre vant un cours d'eau public est nécessaire à la création d'une oeuvre d'utilité
 publique cantonale ou communale, ou si son acquisition est indispensable à
 l'aménagement d'une oeuvre d'intérêt général par une entreprise privée, elle
 peut être expropriée avec les biens-fonds et droits réels nécessaires, conformément à la législation cantonale sur les expropriations (art. 19 LFH).
@@ -190,7 +190,7 @@ Les propriétaires fonciers et autres détenteurs de droits sont tenus de tolér
 2
 
 Le bénéficiaire de l'autorisation est tenu d'aviser le propriétaire foncier huit
-jours avant de pénétrer sur son fonds, il doit pleine indemnité pour les dommages et inconvénients causés.
+jours avant de pénétrer sur son fonds, il doit pleine indemnité pour les dom mages et inconvénients causés.
 3
 
 A défaut d'entente, l'indemnité est fixée par une commission d'estimation
@@ -227,7 +227,7 @@ morales nommément désignées. Cette disposition est également applicable
 aux concessions interdépendantes délivrées par plusieurs communautés. *
 1
 
-S’il s’agit de mettre en valeur une section de cours d’eau située sur le territoire de plusieurs communes ou, dans une seule et même usine, plusieurs
+S’il s’agit de mettre en valeur une section de cours d’eau située sur le terri toire de plusieurs communes ou, dans une seule et même usine, plusieurs
 sections situées dans des communes différentes et que les communes ne
 puissent s’entendre, le Conseil d’Etat statue, après avoir entendu les communes. *
 2
@@ -404,6 +404,7 @@ Décision sur la demande et sur les oppositions
 Le Conseil d'Etat statue:
 
 a)
+
 b)
 
 s'il s'agit d'oppositions dirigées contre une concession de droits d'eau
@@ -437,7 +438,7 @@ En particulier, un approvisionnement sûr en eau potable doit être sauvegardé.
 2
 
 L’approbation est refusée si le projet d’utilisation de la concession est
-contraire à l’intérêt public, en particulier aux buts de la présente loi ou à l’utilisation rationnelle du cours d’eau. *
+contraire à l’intérêt public, en particulier aux buts de la présente loi ou à l’uti lisation rationnelle du cours d’eau. *
 3
 
 Un changement de contrôle économique au sein du concessionnaire est
@@ -820,7 +821,7 @@ Utilisation des canaux d'irrigation
 
 La dérivation d'eaux d'arrosage au moyen de conduites et de canaux appartenant à des consortages ou à des propriétaires fonciers est réservée.
 Sauf usage local contraire, ou dispositions spéciales de la concession, cette
-dérivation est cependant limitée à la période allant du 1er avril au 30 septembre.
+dérivation est cependant limitée à la période allant du 1 er avril au 30 septembre.
 1
 
 15
@@ -1261,6 +1262,7 @@ d’un droit de préemption à hauteur de 30 pour cent au maximum sur:
 1
 
 a)
+
 b)
 c)
 
@@ -1308,7 +1310,7 @@ qui dispose de la force informe sans délai le canton de la conclusion d’un
 contrat de vente ou d’un acte juridique similaire.
 2
 
-Le canton fait valoir son droit de préemption envers la commune qui dispose de la force au plus tard dans les 270 jours suivant la prise de connaissance du contenu du contrat de vente valide et au moyen d’une déclaration
+Le canton fait valoir son droit de préemption envers la commune qui dispose de la force au plus tard dans les 270 jours suivant la prise de connais sance du contenu du contrat de vente valide et au moyen d’une déclaration
 sans réserve ni condition. Faute de quoi, il sera déchu de son droit.
 3
 
@@ -1348,7 +1350,7 @@ autres fixées les modalités de paiement.
 25
 
 721.8
-FMV entendue, l’Etat peut déroger aux dispositions des alinéas 1 à 3. L’alinéa 4 demeure applicable par analogie.
+FMV entendue, l’Etat peut déroger aux dispositions des alinéas 1 à 3. L’ali néa 4 demeure applicable par analogie.
 5
 
 Art. 59g * Répartition des bénéfices issus de la solidarité
@@ -1357,6 +1359,7 @@ Art. 59g * Répartition des bénéfices issus de la solidarité
 Le service cantonal en charge des forces hydrauliques répartit:
 
 a)
+
 b)
 2
 
@@ -1517,6 +1520,7 @@ Les émoluments peuvent être réduits:
 
 a)
 b)
+
 28
 
 s'il s'agit d'installations de forces hydrauliques d'une puissance installée inférieure à trois mégawatts;
@@ -1550,6 +1554,15 @@ Pour les forces requises par la Confédération, la redevance maximum est
 celle fixée par la loi fédérale sur l'utilisation des forces hydrauliques.
 3
 
+Si une entreprise de la Confédération au sens de l’article 12 LFH est assu jettie à l’impôt spécial sur les forces hydrauliques, la redevance communale
+correspond à 40 pour cent du montant maximum prévu par l’article 49 alinéa
+1 LFH afin de permettre au canton de percevoir l’impôt spécial. *
+4
+
+Si ladite entreprise est exonérée de l’impôt spécial sur les forces hydrauliques, la commune qui dispose de la force verse au canton le 60 pour cent
+de la redevance maximale. *
+5
+
 Art. 66
 
 Calcul de la puissance théorique
@@ -1566,15 +1579,15 @@ de la concession de droits d'eau, pour autant que celle-ci ne dépasse pas la
 capacité d'absorption des installations autorisées.
 3
 
+29
+
+721.8
 Si la détermination de la puissance théorique moyenne rencontre des difficultés d'ordre technique particulières, celle-ci peut être calculée sur la base
 de l'énergie produite, compte tenu de la hauteur de chute et du débit disponible non utilisés. Le département compétent décide dans quels cas ce
 mode de calcul peut être adopté et ordonne au besoin les mesures nécessaires. Il tient à la disposition des communes toutes les données techniques
 et les assiste de ses conseils pour le calcul de la redevance.
 4
 
-29
-
-721.8
 Si les conditions de l'utilisation des forces hydrauliques se trouvent modifiées pendant la durée de la concession de droits d'eau, l'autorité concédante aussi bien que le concessionnaire peuvent en tout temps réclamer
 une révision du calcul de la puissance théorique moyenne.
 5
@@ -1605,7 +1618,7 @@ les installations de pompage plus petites.
 
 La taxe de pompage-turbinage est adaptée automatiquement, tous les cinq
 ans, à l'indice partiel des prix de l'énergie électrique de l'indice suisse des
-prix de gros la première fois au 1er janvier 1995 compte tenu de la variation
+prix de gros la première fois au 1 er janvier 1995 compte tenu de la variation
 d'indice dès le 1er janvier 1991.
 2
 
@@ -1617,15 +1630,15 @@ installations de pompage-turbinage, les installations destinées seulement à
 augmenter les apports naturels.
 3
 
+30
+
+721.8
 Le partage de la taxe de pompage-turbinage annuelle entre la(les) commune(s) et l'Etat s'effectue dans le même rapport que la redevance et l'impôt cantonal spécial sur les forces hydrauliques du canton.
 4
 
 Pendant la période autorisée de construction, aucune taxe de pompageturbinage ne peut être prélevée.
 5
 
-30
-
-721.8
 Aussi longtemps que l'exploitant ou le promoteur d'une installation apporte
 la preuve que la taxe de pompage-turbinage entrave de façon prépondérante la rentabilité de l'exploitation ou de la mise en oeuvre d'une telle installation, le Conseil d'Etat peut reporter la perception de cette taxe.
 6
@@ -1671,16 +1684,22 @@ forces hydrauliques perçus par l'Etat est versé à un fonds spécial, rémuné
 selon les conditions usuelles et géré par le département compétent. *
 1bis
 
-Ce fonds est affecté à l’achat ou au rachat d’aménagements hydroélectriques ou à l’acquisition de droits de participation dans des sociétés exploitant de tels aménagements. *
-2
-
 31
 
 721.8
+Ce fonds est affecté à l’achat ou au rachat d’aménagements hydroélectriques ou à l’acquisition de droits de participation dans des sociétés exploitant de tels aménagements. *
+2
+
 Ce fonds peut aussi être affecté à la réalisation des buts imposés à FMV
 par l’article 2 de la loi sur les Forces Motrices Valaisannes sous forme de
 contributions financières, de contributions à fonds perdu, de prêts sans intérêts ou de prêts à d‘autres conditions favorables. *
 3
+
+Jusqu'en 2035, ce fonds peut aussi être affecté au financement des aides
+financières et des mesures d’encouragement prévues dans la loi cantonale
+sur l’énergie, pour autant que le solde du fonds soit de 150 millions de
+francs.
+3bis
 
 Lorsque les ressources ordinaires du fonds ne sont pas suffisantes pour
 répondre aux besoins de FMV, le Conseil d’Etat peut octroyer au fonds des
@@ -1713,8 +1732,11 @@ la mise en service de l'usine, un impôt spécial sur les forces hydrauliques
 
 2
 
+32
+
 …*
 
+721.8
 Le quinze pour cent de l'impôt spécial brut revenant au canton est versé
 chaque année dans un fonds de financement destiné à l'augmentation du
 capital social des Forces motrices valaisannes (FMV). Ce fonds est à disposition du canton et des communes qui pourront l'utiliser proportionnellement
@@ -1724,9 +1746,6 @@ capital social des Forces motrices valaisannes (FMV). Ce fonds est à dispositio
 Ce fonds de financement est exempté de tous impôts et est géré par le département compétent.
 3
 
-32
-
-721.8
 Lorsque les ressources ordinaires du fonds ne sont pas suffisantes pour
 répondre aux besoins de libération du capital-actions des Forces Motrices
 Valaisannes S.A., le Conseil d'Etat peut octroyer au fonds des avances sous
@@ -1748,9 +1767,9 @@ Art. 72
 Répartition de l'indemnité versée par la Confédération pour
 perte d'impôts
 
-L'indemnité que la Confédération paie au canton pour la réquisition de
-forces hydrauliques, à titre de compensation pour la perte d'impôts cantonaux et communaux, revient pour la moitié au canton, l'autre moitié étant répartie entre les communes sur le territoire desquelles se trouvent les installations, au prorata de l'impôt qu'elles percevraient de l'entreprise si celle-ci
-n'était pas exonérée.
+L'indemnité que la Confédération paie au canton à titre de compensation
+pour la perte d'impôts cantonaux et communaux (art. 14 LFH), revient pour
+40 pour cent au canton, le 60 pour cent restant étant réparti entre les communes sur le territoire desquelles la Confédération requiert des forces hydrauliques. La part de chacune est fixée proportionnellement aux forces utilisables. *
 1
 
 Art. 73
@@ -1762,6 +1781,9 @@ l'installation de forces hydrauliques, le canton peut, sur demande expresse
 du concessionnaire, prélever durant la période de construction l'impôt spécial calculé sur la force hydraulique réellement utilisée.
 1
 
+33
+
+721.8
 Art. 74
 
 Règlement d'exécution cantonal
@@ -1777,9 +1799,6 @@ des FMV ainsi que celles sur la procédure de taxation, de réclamation et de
 recours.
 1
 
-33
-
-721.8
 4 Surveillance et contrôle
 Art. 75
 
@@ -1809,6 +1828,9 @@ par des spécialistes et inspectés officiellement. Demeure réservée l'approba
 Tous les frais d'installation, d'exploitation et de contrôle des stations de jaugeage incombent au concessionnaire.
 3
 
+34
+
+721.8
 Art. 77
 
 Indications à fournir par le concessionnaire au département
@@ -1833,9 +1855,6 @@ Le département compétent, en collaboration avec les communes qui disposent de 
 jaugeage. Il peut en particulier exiger du concessionnaire le dépôt des données et pièces nécessaires au contrôle de ces indications.
 2
 
-34
-
-721.8
 5 Registre des droits d'eau
 Art. 78
 
@@ -1857,6 +1876,9 @@ le recensement des droits d'eau existant sur les eaux publiques.
 Les droits non produits au cours de la sommation publique seront présumés éteints (art. 75 al. 3 LFH).
 2
 
+35
+
+721.8
 6 Transport, vente et exportation d'énergie électrique
 Art. 80
 
@@ -1890,9 +1912,6 @@ Le Conseil d'Etat cède le droit conféré par l'alinéa 2 ci-dessus aux FMV. Il
 peut le céder à une commune ou à un groupement de communes.
 3
 
-35
-
-721.8
 Art. 82
 
 b) La connexion des réseaux
@@ -1916,6 +1935,9 @@ Chaque entreprise jouissant d'un droit exclusif pour la distribution du courant 
 des conditions normales, tous les consommateurs de son rayon.
 1
 
+36
+
+721.8
 Une entreprise électrique n'est pas habilitée à réserver soit à son profit soit
 en faveur d'un tiers le monopole d'installation de travaux intérieurs et de la
 vente de matériel dans son réseau de distribution et elle est tenue d'accorder l'autorisation d'établir les installations intérieures aux gens du métier, au
@@ -1952,9 +1974,6 @@ forces hydrauliques indigènes. Les compétences des autorités fédérales
 sont réservées (art. 9 LFH).
 2
 
-36
-
-721.8
 7 Forces motrices valaisannes
 Art. 87 *
 
@@ -1971,7 +1990,9 @@ Art. 89 *
 Art. 90 *
 
 …
+37
 
+721.8
 Art. 91 *
 
 …
@@ -2008,9 +2029,6 @@ décision communale. Elles peuvent invoquer comme motifs de recours la
 violation du droit et l'inopportunité de la décision.
 2
 
-37
-
-721.8
 Art. 95
 
 Contestations
@@ -2020,6 +2038,9 @@ En tant qu'elles ne relèvent pas d'une autre autorité en vertu du droit fédé
 du département compétent.
 1
 
+38
+
+721.8
 Art. 96
 
 b) Entre usagers
@@ -2064,9 +2085,6 @@ la situation réelle sont punies d’une amende allant de 1'000 francs à 200'00
 francs prononcée par le département compétent. *
 1
 
-38
-
-721.8
 Lorsque l'infraction a été commise dans la gestion d'une personne morale,
 d'une société en nom collectif ou d'une autre collectivité sans personnalité
 juridique, il est loisible de renoncer à poursuivre les personnes punissables
@@ -2079,10 +2097,14 @@ la société en nom collectif ou la collectivité sans personnalité juridique.
 Demeure réservé pour l'autorité le droit de:
 
 a)
-b)
 
 décider la déchéance de la concession de droits d'eau (art. 52 de la
 présente loi);
+39
+
+721.8
+b)
+
 ordonner la remise en état conformément aux dispositions légales ou
 de la concession de droits d'eau.
 
@@ -2122,9 +2144,6 @@ l'utilisation des forces hydrauliques du 5 février 1957;
 le décret concernant la création d'un fonds pour le rachat d'aménagements hydroélectriques du 14 novembre 1977;
 le décret concernant la participation financière du canton à l'aménagement hydroélectrique du Valais du 3 juillet 1957, à l'exception de l'article 3 alinéa 2 relatif aux compétences financières.
 
-39
-
-721.8
 Sont suspendues au sens de l'article 18 alinéa 4 de la présente loi toutes
 les dispositions contraires, notamment:
 2
@@ -2133,17 +2152,6 @@ a)
 b)
 
 c)
-d)
-
-e)
-f)
-g)
-h)
-i)
-
-k)
-
-l)
 
 40
 
@@ -2155,15 +2163,30 @@ sur l'autorisation spéciale pour interventions techniques dans des eaux
 piscicoles ne serait pas le Conseil d'Etat;
 les articles 9, 10 et 47 alinéa 1 lettre f de la loi du 6 juillet 1932 sur les
 cours d'eau du 6 juillet 1932;
+
+721.8
+d)
+
+e)
+f)
+g)
+
+h)
+i)
+
+k)
+
+l)
+
 notamment les articles 7, 22, 31 et 34 de la loi concernant l'application
 de la loi fédérale sur la protection des eaux contre la pollution du 16
 novembre 1978 ainsi que les articles premier et 7 à 11 de l'arrêté
 concernant l'exploitation de gravières du 10 avril 1964;
-les articles 3 et 33 à 43 de la loi concernant l'application de la loi fédérale sur l'aménagement du territoire du 23 janvier 1987;
+les articles 3 et 33 à 43 de la loi concernant l'application de la loi fédé rale sur l'aménagement du territoire du 23 janvier 1987;
 les articles 4 et 20 à 42 de l'ordonnance sur les constructions du 5 janvier 1983;
 les articles 5, 6 et 8 de l'ordonnance sur l'organisation et les attributions de la Commission cantonale pour la protection de la nature, du
 paysage et des sites du 18 juin 1982;
-les articles 15, 38 à 49 et 228 à 233 de la loi sur les routes du 3 septembre 1965;
+les articles 15, 38 à 49 et 228 à 233 de la loi sur les routes du 3 sep tembre 1965;
 les articles premier à 6 du règlement concernant l'établissement et
 l'exploitation des téléphériques et skilifts sans concession fédérale du
 18 octobre 1954 ainsi que les articles 2 à 6 de l'ordonnance du 5 février 1958 concernant l'établissement et l'exploitation de téléphériques
@@ -2177,7 +2200,6 @@ l'article 11 de la loi sur la protection contre l'incendie et les éléments
 naturels du 18 novembre 1977, les articles 3 et 11 du règlement d'application du 4 octobre 1978 de dite loi et l'article 11 de l'ordonnance
 d'exécution de la loi fédérale et de l'ordonnance fédérale sur les substances explosibles du 30 mars 1983.
 
-721.8
 Art. 102
 
 Dispositions transitoires
@@ -2190,6 +2212,9 @@ Les concessions de droits d'eau accordées avant l'entrée en vigueur de la
 présente loi sont également soumises à la présente loi.
 2
 
+41
+
+721.8
 3
 
 Toutefois:
@@ -2232,16 +2257,16 @@ taux de l'impôt est de quatre pour cent pour l'impôt cantonal et de quatre
 pour cent pour l'impôt communal.
 2
 
-41
-
-721.8
-Les dispositions relatives au remploi (au sens de la législation fiscale en vigueur) sont applicables par analogie. Il incombe aux autorités fiscales cantonales d'appliquer ces prescriptions.
+Les dispositions relatives au remploi (au sens de la législation fiscale en vi gueur) sont applicables par analogie. Il incombe aux autorités fiscales cantonales d'appliquer ces prescriptions.
 3
 
 La procédure de taxation, de réclamation et de recours est réglée par la loi
 fiscale en vigueur.
 4
 
+42
+
+721.8
 Art. 104
 
 c) Détermination de la date de mise en service des installations
@@ -2296,37 +2321,16 @@ La présente loi sera soumise à la votation populaire.
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-42
+43
 
 721.8
 
 Tableau des modifications par date de décision
 Adoption
-
-Elément
-
-Modification
-
-Source publication
-
-28.03.1990
-
-Entrée en
-vigueur
-01.01.1991
-
+Entrée en vigueur Elément
+28.03.1990 01.01.1991
 Acte législatif
-
 13.11.1995
-
-01.05.1996
-
-Art. 2a
-
-première
-version
-introduit
-
 15.12.2004
 15.12.2004
 15.12.2004
@@ -2340,7 +2344,45 @@ introduit
 15.12.2004
 08.05.2008
 15.09.2011
+12.03.2014
+12.03.2014
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
 
+44
+
+01.05.1996
 01.06.2005
 01.06.2005
 01.06.2005
@@ -2354,7 +2396,43 @@ introduit
 01.06.2005
 01.01.2009
 01.01.2012
+01.01.2015
+01.01.2015
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
 
+Art. 2a
 Art. 70 al. 2
 Art. 70 al. 3
 Art. 71 al. 4
@@ -2368,679 +2446,305 @@ Art. 93
 Art. 93a
 Art. 8 al. 4
 Art. 69
-
-12.03.2014
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2015
-15.03.2017
-
 Art. 70 al. 1
 Art. 71 al. 2
 Art. 1 al. 1
-
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-modifié
-révisé
-totalement
-abrogé
-abrogé
-modifié
-
-RO/AGS 1990 f 11, 172
-| d 11, 180
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 23/2008
-BO/Abl. 38/2011
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 al. 1, a)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 al. 1, b)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 al. 1, c)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 al. 1, d)
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 1 al. 2
-
-abrogé
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 al. 1
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 al. 2
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 al. 3
-
-abrogé
-
-10.11.2016
-
-15.03.2017
-
 Art. 10 al. 4
-
-abrogé
-
-10.11.2016
-
-15.03.2017
-
 Art. 12 al. 2
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 12 al. 3
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 20 al. 3
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 20 al. 4
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 22
-
-titre modifié
-
-BO/Abl. 15/2014
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-
-43
-
-721.8
-Adoption
-
-Elément
-
-Modification
-
-Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-15.03.2017
-
 Art. 22 al. 2
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 al. 1, b)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 al. 1, e)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 al. 1, f)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 al. 1, j)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 al. 1, k)
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 26 al. 1, l)
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 27 al. 2
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 27 al. 2, a)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 27 al. 2, b)
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 31
-
-titre modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 31 al. 3
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 31 al. 4
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 32
-
-10.11.2016
-
-15.03.2017
-
 Art. 33 al. 1
-
-révisé
-totalement
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 33 al. 2
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
 Art. 33 al. 3
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
 Art. 37 al. 1
 
+Modification
+première version
+
+Source publication
+RO/AGS 1990 f 11, 172 |
+d 11, 180
+introduit
+RO/AGS 1996 f 54 | d 55
 modifié
-
-10.11.2016
-
-15.03.2017
-
-Art. 37 al. 2
-
+BO/Abl. 2/2005
 modifié
-
-10.11.2016
-
-15.03.2017
-
-Art. 50
-
+BO/Abl. 2/2005
+modifié
+BO/Abl. 2/2005
+abrogé
+BO/Abl. 2/2005
+abrogé
+BO/Abl. 2/2005
+abrogé
+BO/Abl. 2/2005
+abrogé
+BO/Abl. 2/2005
+abrogé
+BO/Abl. 2/2005
+abrogé
+BO/Abl. 2/2005
+abrogé
+BO/Abl. 2/2005
+introduit
+BO/Abl. 2/2005
+modifié
+BO/Abl. 23/2008
+révisé totalement BO/Abl. 38/2011
+abrogé
+BO/Abl. 15/2014
+abrogé
+BO/Abl. 15/2014
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+abrogé
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+abrogé
+BO/Abl. 49/2016, 12/2017
+abrogé
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
 titre modifié
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 al. 1
-
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
 modifié
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 al. 3
-
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
 introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 al. 4
-
+BO/Abl. 49/2016, 12/2017
 introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 50 al. 5
-
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+titre modifié
+BO/Abl. 49/2016, 12/2017
 introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 53 al. 3
-
+BO/Abl. 49/2016, 12/2017
 introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 55 al. 3
-
+BO/Abl. 49/2016, 12/2017
+révisé totalement BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
 introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 55 al. 4
-
-introduit
-
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-
-44
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
 
 721.8
 Adoption
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+13.03.2024
+13.03.2024
+13.03.2024
+
+Entrée en vigueur
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+01.01.2018
+01.01.2018
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
+Art. 37 al. 2
+Art. 50
+Art. 50 al. 1
+Art. 50 al. 3
+Art. 50 al. 4
+Art. 50 al. 5
+Art. 53 al. 3
+Art. 55 al. 3
+Art. 55 al. 4
+Art. 55 al. 5
+Art. 59
+Art. 59a
+Art. 59b
+Art. 59c
+Art. 59d
+Art. 59e
+Art. 59f
+Art. 59g
+Art. 60
+Art. 61 al. 2
+Art. 61 al. 3
+Art. 70
+Art. 70a
+Art. 99 al. 1
+Art. 102 al. 4
+Art. 70 al. 1bis
+Art. 71 al. 2bis
+Art. 65 al. 4
+Art. 65 al. 5
+Art. 72 al. 1
 
 Modification
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+révisé totalement
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+révisé totalement
+modifié
+modifié
+révisé totalement
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
 
 Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-15.03.2017
-
-Art. 55 al. 5
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 59
-
-10.11.2016
-
-15.03.2017
-
-Art. 59a
-
-révisé
-totalement
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 59b
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 59c
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 59d
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 59e
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 59f
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 59g
-
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 60
-
-10.11.2016
-
-15.03.2017
-
-Art. 61 al. 2
-
-révisé
-totalement
-modifié
-
-10.11.2016
-
-15.03.2017
-
-Art. 61 al. 3
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
-Art. 70
-
-10.11.2016
-
-15.03.2017
-
-Art. 70a
-
-révisé
-totalement
-introduit
-
-10.11.2016
-
-15.03.2017
-
-Art. 99 al. 1
-
-modifié
-
-10.11.2016
-
-15.03.2017
-
-Art. 102 al. 4
-
-modifié
-
-10.11.2016
-
-01.01.2018
-
-Art. 70 al. 1bis
-
-introduit
-
-10.11.2016
-
-01.01.2018
-
-Art. 71 al. 2
-
-introduit
-
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-
-bis
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2024-043
+RO/AGS 2024-043
+RO/AGS 2024-043
 
 45
 
@@ -3048,667 +2752,287 @@ bis
 
 Tableau des modifications par disposition
 Elément
-
-Adoption
-
 Acte législatif
 
-28.03.1990
-
-Entrée en
-vigueur
-01.01.1991
-
-Modification
-
-Source publication
-
-15.03.2017
-
-première
-version
-modifié
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 1 al. 1, b)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 1 al. 1, c)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 1 al. 1, d)
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
-Art. 1 al. 2
-
-10.11.2016
-
-15.03.2017
-
-abrogé
-
-Art. 2a
-
-13.11.1995
-
-01.05.1996
-
-introduit
-
-Art. 8 al. 4
-Art. 10 al. 1
-
-08.05.2008
-10.11.2016
-
-01.01.2009
-15.03.2017
-
-modifié
-modifié
-
-Art. 10 al. 2
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 10 al. 3
-
-10.11.2016
-
-15.03.2017
-
-abrogé
-
-Art. 10 al. 4
-
-10.11.2016
-
-15.03.2017
-
-abrogé
-
-Art. 12 al. 2
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 12 al. 3
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 20 al. 3
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 20 al. 4
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
-Art. 22
-
-10.11.2016
-
-15.03.2017
-
-titre modifié
-
-Art. 22 al. 2
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
-Art. 26 al. 1, b)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 26 al. 1, e)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 26 al. 1, f)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 26 al. 1, j)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
-Art. 26 al. 1, k)
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
-Art. 26 al. 1, l)
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
-RO/AGS 1990 f 11, 172
-| d 11, 180
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 23/2008
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+Adoption
+Entrée en vigueur Modification
+28.03.1990 01.01.1991
+première version
 
 Art. 1 al. 1
-
-10.11.2016
-
 Art. 1 al. 1, a)
-
-46
-
-721.8
-Elément
-
-Adoption
-
-Modification
-
-Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-15.03.2017
-
+Art. 1 al. 1, b)
+Art. 1 al. 1, c)
+Art. 1 al. 1, d)
+Art. 1 al. 2
+Art. 2a
+Art. 8 al. 4
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 4
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 20 al. 3
+Art. 20 al. 4
+Art. 22
+Art. 22 al. 2
+Art. 26 al. 1, b)
+Art. 26 al. 1, e)
+Art. 26 al. 1, f)
+Art. 26 al. 1, j)
+Art. 26 al. 1, k)
+Art. 26 al. 1, l)
 Art. 27 al. 2
-
-modifié
-
 Art. 27 al. 2, a)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
 Art. 27 al. 2, b)
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
 Art. 31
-
-10.11.2016
-
-15.03.2017
-
-titre modifié
-
 Art. 31 al. 3
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 31 al. 4
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 32
-
-10.11.2016
-
-15.03.2017
-
 Art. 33 al. 1
-
-10.11.2016
-
-15.03.2017
-
-révisé
-totalement
-modifié
-
 Art. 33 al. 2
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
 Art. 33 al. 3
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 37 al. 1
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
 Art. 37 al. 2
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
 Art. 50
-
-10.11.2016
-
-15.03.2017
-
-titre modifié
-
 Art. 50 al. 1
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
 Art. 50 al. 3
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 50 al. 4
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 50 al. 5
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 53 al. 3
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 55 al. 3
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 55 al. 4
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 55 al. 5
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 59
-
-10.11.2016
-
-15.03.2017
-
 Art. 59a
-
-10.11.2016
-
-15.03.2017
-
-révisé
-totalement
-introduit
-
 Art. 59b
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 59c
 
 10.11.2016
-
-15.03.2017
-
-introduit
-
-Art. 59d
-
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+13.11.1995
+08.05.2008
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
 10.11.2016
 
-15.03.2017
-
-introduit
-
-Art. 59e
-
-10.11.2016
+46
 
 15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+01.05.1996
+01.01.2009
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
 
+Source publication
+RO/AGS 1990 f 11, 172 |
+d 11, 180
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
 introduit
-
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-
-47
+BO/Abl. 49/2016, 12/2017
+abrogé
+BO/Abl. 49/2016, 12/2017
+introduit
+RO/AGS 1996 f 54 | d 55
+modifié
+BO/Abl. 23/2008
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+abrogé
+BO/Abl. 49/2016, 12/2017
+abrogé
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+titre modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+titre modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+révisé totalement BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+titre modifié
+BO/Abl. 49/2016, 12/2017
+modifié
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+révisé totalement BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
+introduit
+BO/Abl. 49/2016, 12/2017
 
 721.8
 Elément
-
-Adoption
-
-Modification
-
-Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-15.03.2017
-
+Art. 59d
+Art. 59e
 Art. 59f
-
-introduit
-
 Art. 59g
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 Art. 60
-
-10.11.2016
-
-15.03.2017
-
 Art. 61 al. 2
-
-10.11.2016
-
-15.03.2017
-
-révisé
-totalement
-modifié
-
 Art. 61 al. 3
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
+Art. 65 al. 4
+Art. 65 al. 5
 Art. 69
-
-15.09.2011
-
-01.01.2012
-
 Art. 70
-
-10.11.2016
-
-15.03.2017
-
 Art. 70 al. 1
 Art. 70 al. 1bis
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-révisé
-totalement
-révisé
-totalement
-abrogé
-introduit
-
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 38/2011
-
 Art. 70 al. 2
 Art. 70 al. 3
 Art. 70a
-
-15.12.2004
-15.12.2004
-10.11.2016
-
-01.06.2005
-01.06.2005
-15.03.2017
-
-modifié
-modifié
-introduit
-
 Art. 71 al. 2
 Art. 71 al. 2bis
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-abrogé
-introduit
-
 Art. 71 al. 4
+Art. 72 al. 1
 Art. 87
 Art. 88
 Art. 89
@@ -3718,8 +3042,29 @@ Art. 92
 Art. 93
 Art. 93a
 Art. 99 al. 1
+Art. 102 al. 4
 
+Adoption
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+13.03.2024
+13.03.2024
+15.09.2011
+10.11.2016
+12.03.2014
+10.11.2016
 15.12.2004
+15.12.2004
+10.11.2016
+12.03.2014
+10.11.2016
+15.12.2004
+13.03.2024
 15.12.2004
 15.12.2004
 15.12.2004
@@ -3729,8 +3074,29 @@ Art. 99 al. 1
 15.12.2004
 15.12.2004
 10.11.2016
+10.11.2016
 
+Entrée en vigueur
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+15.03.2017
+01.01.2023
+01.01.2023
+01.01.2012
+15.03.2017
+01.01.2015
+01.01.2018
 01.06.2005
+01.06.2005
+15.03.2017
+01.01.2015
+01.01.2018
+01.06.2005
+01.01.2023
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3740,7 +3106,28 @@ Art. 99 al. 1
 01.06.2005
 01.06.2005
 15.03.2017
+15.03.2017
 
+Modification
+introduit
+introduit
+introduit
+introduit
+révisé totalement
+modifié
+modifié
+introduit
+introduit
+révisé totalement
+révisé totalement
+abrogé
+introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
 modifié
 abrogé
 abrogé
@@ -3751,39 +3138,38 @@ abrogé
 abrogé
 introduit
 modifié
-
-Art. 102 al. 4
-
-10.11.2016
-
-15.03.2017
-
 modifié
 
-48
+Source publication
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
+RO/AGS 2024-043
+RO/AGS 2024-043
+BO/Abl. 38/2011
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 2/2005
+RO/AGS 2024-043
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 49/2016, 12/2017
+BO/Abl. 49/2016, 12/2017
 
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+47
