@@ -1,23 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "923.13"
-title: "Verordnung über die dringende Finanzhilfe für Berufsfischer für die Jahre 2020, 2021 und 2022"
+title: "Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2023 und 2024"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.13/versions/6504/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.13/versions/7674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6283"
 format: "lexwork"
 ---
 
 923.13
 
-Verordnung über die dringende Finanzhilfe für Berufsfischer für die Jahre 2020, 2021 und 2022
+Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2023 und 2024
 
-vom 28.04.2020 (Fassung in Kraft getreten am 01.01.2020)
+vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
-
-gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV);
 
 gestützt auf das Gesetz vom 15. Mai 1979 über die Fischerei (FischG);
 
@@ -27,13 +25,13 @@ gestützt auf das Konkordat vom 19. Mai 2003 über die Fischerei im Murtensee;
 
 in Erwägung:
 
-Am 27. Juni 2019 hat der Grosse Rat die Resolution 2019-GC-106 «Berufsfischer in Schwierigkeiten» erheblich erklärt. Am 17. Dezember 2019 erklärte er die Motion 2019-GC-108 «Regulierung des Kormorans und Wiederaufbau der Fischfauna» und den Auftrag 2019-GC-145 «Dringende Finanzhilfe für die Berufsfischer» erheblich.
+Am 28. April 2020 hat der Staatsrat die Verordnung über die dringende Finanzhilfe für Berufsfischer für die Jahre 2020, 2021 und 2022 verabschiedet, um die Berufsfischerei, wie vom Grossen Rat gewünscht, zu unterstützen. Eine begrenzte Dauer von drei Jahren war festgelegt worden, damit die Entwicklung der Berufsfischerei in den grossen Seen beobachtet werden konnte.
 
-Für die Umsetzung dieser parlamentarischen Vorstösse bedarf es vorgängig einer formalgesetzlichen Grundlage in Form einer Änderung des Gesetzes über die Fischerei, die vom Grossen Rat angenommen werden muss.
+Im Januar 2021 wurde durch eine Änderung des Gesetzes über die Fischerei eine gesetzliche Grundlage geschaffen, die es ermöglicht, die Berufsfischerei mit technischen und finanziellen Massnahmen zu unterstützen.
 
-Die Massnahmen zur Eindämmung der Ausbreitung des Coronavirus (COVID-19) haben die finanziellen Schwierigkeiten der Berufsfischer jedoch noch zusätzlich verschärft, da diese ihren Fang insbesondere auf den Märkten oder an Restaurantbetreiber nicht mehr veräussern können.
+Die aktuelle Situation der Berufsfischerei im Neuenburgersee ist nach wie vor besorgniserregend. Die Fischfänge sind immer noch auf einem Tiefpunkt und die Ursache dafür bleibt ungeklärt.
 
-Es müssen daher ab sofort konkrete Massnahmen getroffen werden, damit die Zahlung einer dringenden Finanzhilfe an die Berufsfischer, wie vom Grossen Rat gewünscht, sichergestellt werden kann.
+Die im Fischereigesetz vorgesehene finanzielle Unterstützung durch den Staat anhand der Zahlung einer Finanzhilfe an Berufsfischer muss daher fortgesetzt werden.
 
 Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
@@ -41,11 +39,11 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> In dieser Verordnung werden die Voraussetzungen und Modalitäten für die Gewährung einer dringenden Finanzhilfe für die Berufsfischer festgelegt.
+<sup>1</sup> In dieser Verordnung werden die Voraussetzungen und Modalitäten für die Gewährung einer Finanzhilfe für die Berufsfischer festgelegt.
 
 ###### Art. 2 Empfänger
 
-<sup>1</sup> Auf ein entsprechendes Gesuch hin wird folgenden Personen eine jährliche dringende Finanzhilfe gewährt:
+<sup>1</sup> Auf ein entsprechendes Gesuch hin wird folgenden Personen eine jährliche Finanzhilfe gewährt:
 
 - a) Fischern, die über ein Berufsfischereipatent (Patent A) verfügen;
 - b) Fischern, die über ein Spezialberufspatent (Patent B) verfügen und eine AHV- oder eine IV-Rente beziehen.
@@ -58,12 +56,12 @@ beschliesst:
 
 ###### Art. 4 Voraussetzungen
 
-<sup>1</sup> Um die jährliche dringende Finanzhilfe zu erhalten, muss die Gesuchstellerin oder der Gesuchsteller:
+<sup>1</sup> Um die jährliche Finanzhilfe zu erhalten, muss der Gesuchsteller:
 
-- a) ihr oder sein Gesuch bis am 30. Juni des Jahres, für das die Hilfe beantragt wird, schriftlich beim Amt für Wald und Natur (das Amt) einreichen;
+- a) sein Gesuch bis am 30. Juni des Jahres, für das die Hilfe beantragt wird, schriftlich beim Amt für Wald und Natur (das Amt) einreichen;
 - b) ein Jahresjournal mit der Aufzeichnung der Tage, an denen aktiv auf dem See gefischt wurde, führen und dieses dem Amt bis am 15. November des Jahres, in dem das Gesuch eingereicht wurde, zustellen.
 
-<sup>2</sup> Das administrative Jahr für die dringende Finanzhilfe beginnt am 1. November vor dem Jahr, für das die Finanzhilfe beantragt wird, und endet am 31. Oktober. Das Jahresjournal der Tage, an denen aktiv auf dem See gefischt wurde, muss für diesen Zeitraum geführt werden.
+<sup>2</sup> Das administrative Jahr für die Finanzhilfe beginnt am 1. November vor dem Jahr, für das die Finanzhilfe beantragt wird, und endet am 31. Oktober. Das Jahresjournal der Tage, an denen aktiv auf dem See gefischt wurde, muss für diesen Zeitraum geführt werden.
 
 ###### Art. 5 Verfügung und Auszahlung
 
@@ -73,16 +71,16 @@ beschliesst:
 
 <sup>3</sup> Der für die Finanzhilfen bestimmte Betrag stammt aus dem Voranschlag des Amts.
 
-2020_045
+2022_134
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 28.04.2020 | Erlass | Grunderlass | 01.01.2020 | 2020_045 |
+| 12.12.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_134 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 28.04.2020 | 01.01.2020 | 2020_045 |
+| Erlass | Grunderlass | 12.12.2022 | 01.01.2023 | 2022_134 |
