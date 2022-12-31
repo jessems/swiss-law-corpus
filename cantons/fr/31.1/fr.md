@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220351/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
 
 31.1
 Loi d'application du code pénal (LACP)
-du 06.10.2006 (version entrée en vigueur le 01.01.2022)
+du 06.10.2006 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu le code pénal suisse du 21 décembre 1937, dans sa teneur selon les modifications du 13 décembre 2002 et du 24 mars 2006 (ci-après: le code pénal);
@@ -93,11 +93,11 @@ Le droit de grâce est exercé par le Grand Conseil dans les causes jugées par
 les autorités cantonales en application du code pénal, d'une autre loi fédérale
 ou du droit cantonal.
 2
-Le recours en grâce, qui doit être motivé, est adressé au Conseil d'Etat.
+Le recours en grâce, qui doit être motivé, est adressé au Grand Conseil.
 3
-Le Conseil d'Etat transmet le recours au Grand Conseil après que l'autorité
-chargée de l'application des sanctions pénales a pris les renseignements
-utiles.
+La Commission des grâces, des pétitions et des motions populaires requiert
+de l'autorité chargée de l'application des sanctions pénales les renseignements
+utiles à l'examen du recours.
 
 1)
 
@@ -457,6 +457,8 @@ Elément touché
 06.10.2021
 06.10.2021
 06.10.2021
+13.10.2022
+13.10.2022
 
 Acte
 Art. 4
@@ -479,6 +481,8 @@ Art. 8b
 Art. 9 al. 2
 Art. 10 al. 1
 Art. 10 al. 3
+Art. 7 al. 2
+Art. 7 al. 3
 
 Type de
 modification
@@ -503,6 +507,8 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -527,6 +533,8 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -538,6 +546,8 @@ vigueur
 01.01.2018
 01.01.2011
 01.01.2011
+01.01.2023
+01.01.2023
 01.01.2011
 01.07.2020
 01.07.2020
@@ -548,10 +558,6 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2014
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2011
 
 Source (ROF depuis 2002)
 
@@ -576,6 +582,8 @@ Source (ROF depuis 2002)
 2021_120
 2021_120
 2021_120
+2022_110
+2022_110
 
 Tableau des modifications – Par article
 Elément touché
@@ -585,6 +593,8 @@ Art. 2
 Art. 3
 Art. 4
 Art. 5
+Art. 7 al. 2
+Art. 7 al. 3
 Art. 8
 Art. 8a
 Art. 8b
@@ -595,10 +605,6 @@ Art. 10
 Art. 10 al. 1
 Art. 10 al. 3
 Art. 12a
-Art. 15
-Art. 16
-Art. 17
-Art. 19
 
 Type de
 modification
@@ -609,19 +615,17 @@ abrogé
 modifié
 modifié
 modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
-abrogé
-abrogé
-abrogé
+introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Adoption
 06.10.2006
@@ -630,6 +634,8 @@ Adoption
 07.10.2016
 31.05.2010
 31.05.2010
+13.10.2022
+13.10.2022
 31.05.2010
 24.06.2020
 24.06.2020
@@ -640,10 +646,6 @@ Adoption
 06.10.2021
 06.10.2021
 11.09.2013
-07.10.2016
-07.10.2016
-07.10.2016
-31.05.2010
 
 9
 
@@ -653,6 +655,8 @@ Adoption
 2016_127
 2010_066
 2010_066
+2022_110
+2022_110
 2010_066
 2020_085
 2020_085
@@ -663,22 +667,30 @@ Adoption
 2021_120
 2021_120
 2013_070
-2016_127
-2016_127
-2016_127
-2010_066
 
 31.1
 
 Code pénal – Loi d'application
 Elément touché
+Art. 15
+Art. 16
+Art. 17
+Art. 19
 Art. 21
 
 Type de
 modification
 abrogé
+abrogé
+abrogé
+modifié
+abrogé
 
 Adoption
+07.10.2016
+07.10.2016
+07.10.2016
+31.05.2010
 07.10.2016
 
 10
@@ -686,6 +698,14 @@ Adoption
 Entrée en
 vigueur
 01.01.2018
+01.01.2018
+01.01.2018
+01.01.2011
+01.01.2018
 
 Source (ROF depuis 2002)
+2016_127
+2016_127
+2016_127
+2010_066
 2016_127

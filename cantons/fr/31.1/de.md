@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220351/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
 
 31.1
 Einführungsgesetz zum Strafgesetzbuch (EGStGB)
-vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2022)
+vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Schweizerische Strafgesetzbuch vom 21. Dezember 1937, in
@@ -91,10 +91,11 @@ Begnadigung
 Das Recht der Begnadigung wird in den Fällen, die von den kantonalen Behörden in Anwendung des Strafgesetzbuches, eines anderen Bundesgesetzes
 oder des kantonalen Rechts abgeurteilt werden, vom Grossen Rat ausgeübt.
 2
-Das begründete Begnadigungsgesuch ist beim Staatsrat einzureichen.
+Das begründete Begnadigungsgesuch ist beim Grossen Rat einzureichen.
 3
-Nachdem das für den Vollzug der Strafsanktionen zuständige Amt die nötigen Auskünfte eingeholt hat, übermittelt der Staatsrat das Gesuch dem
-Grossen Rat.
+Die Begnadigungs-, Petitions- und Volksmotionskommission verlangt von
+der Behörde, die mit dem Vollzug der strafrechtlichen Sanktionen beauftragt
+ist, die für die Prüfung des Gesuchs nützlichen Informationen.
 
 1)
 
@@ -438,6 +439,8 @@ Beschluss
 06.10.2021
 06.10.2021
 06.10.2021
+13.10.2022
+13.10.2022
 
 Berührtes Element
 Erlass
@@ -461,6 +464,8 @@ Art. 8b
 Art. 9 Abs. 2
 Art. 10 Abs. 1
 Art. 10 Abs. 3
+Art. 7 Abs. 2
+Art. 7 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -484,6 +489,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2007
@@ -507,6 +514,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2006_120
@@ -530,6 +539,8 @@ Quelle (ASF seit 2002)
 2021_120
 2021_120
 2021_120
+2022_110
+2022_110
 
 Inkrafttreten
 01.01.2007
@@ -538,6 +549,8 @@ Inkrafttreten
 01.01.2018
 01.01.2011
 01.01.2011
+01.01.2023
+01.01.2023
 01.01.2011
 01.07.2020
 01.07.2020
@@ -550,9 +563,6 @@ Inkrafttreten
 01.01.2014
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2011
-01.01.2018
 
 Quelle (ASF seit 2002)
 2006_120
@@ -561,6 +571,8 @@ Quelle (ASF seit 2002)
 2016_127
 2010_066
 2010_066
+2022_110
+2022_110
 2010_066
 2020_085
 2020_085
@@ -572,9 +584,6 @@ Quelle (ASF seit 2002)
 2021_120
 2013_070
 2016_127
-2016_127
-2016_127
-2010_066
 2016_127
 
 Änderungstabelle – Nach Artikel
@@ -585,6 +594,8 @@ Art. 2
 Art. 3
 Art. 4
 Art. 5
+Art. 7 Abs. 2
+Art. 7 Abs. 3
 Art. 8
 Art. 8a
 Art. 8b
@@ -597,9 +608,6 @@ Art. 10 Abs. 3
 Art. 12a
 Art. 15
 Art. 16
-Art. 17
-Art. 19
-Art. 21
 
 Änderungstyp
 Grunderlass
@@ -609,6 +617,8 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -619,9 +629,6 @@ geändert
 geändert
 eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
 aufgehoben
 
 Beschluss
@@ -631,6 +638,8 @@ Beschluss
 07.10.2016
 31.05.2010
 31.05.2010
+13.10.2022
+13.10.2022
 31.05.2010
 24.06.2020
 24.06.2020
@@ -643,14 +652,35 @@ Beschluss
 11.09.2013
 07.10.2016
 07.10.2016
-07.10.2016
-31.05.2010
-07.10.2016
 
 9
 
 31.1
 
 Strafgesetzbuch – Einführungsgesetz
+Berührtes Element
+Art. 17
+Art. 19
+Art. 21
+
+Änderungstyp
+aufgehoben
+geändert
+aufgehoben
+
+Beschluss
+07.10.2016
+31.05.2010
+07.10.2016
 
 10
+
+Inkrafttreten
+01.01.2018
+01.01.2011
+01.01.2018
+
+Quelle (ASF seit 2002)
+2016_127
+2010_066
+2016_127
