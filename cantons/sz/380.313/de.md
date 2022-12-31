@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.313"
 title: "Verordnung über Betreuungseinrichtungen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/85941/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17483"
 format: "pdf-layout"
 ---
@@ -15,20 +15,26 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 27 des Gesetzes über soziale Einrichtungen vom 28. März 2007,[^2]
+gestützt auf § 27 des Gesetzes über soziale Einrichtungen vom 28. März 2007[^2],
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 1. Geltungsbereich
+###### § 1[^3] 1. Geltungsbereich
 
-<sup>1</sup> Dem Gesetz über soziale Einrichtungen und dieser Verordnung unterstehen:
+<sup>1</sup> Dem Gesetz über soziale Einrichtungen und dieser Verordnung unterstehen stationäre Einrichtungen und Personen gemäss § 2 Abs. 1 Bst. a Ziff. 2 bis 4 des Gesetzes, die:
 
-- a) Einrichtungen gemäss § 14 Bst. b und c des Gesetzes, die fünf und mehr Personen regelmässig entgeltliche oder unentgeltliche Pflege oder Betreuung gewähren (Pflegeheime sowie Kinder- und Jugendheime);
-- b) Personen gemäss § 14 Bst. d des Gesetzes mit Sitz im Kanton Schwyz, die Pflege- und Betreuungsplätze für Kinder und Jugendliche vermitteln.
+- a) grundsätzlich fünf und mehr Personen regelmässig entgeltliche oder unentgeltliche Pflege oder Betreuung gewähren (Pflegeheime sowie Kinder- und Jugendheime);
+- b) ein oder mehrere Pflegekinder für mehr als einen Monat entgeltlich oder Kinder im Rahmen von Kriseninterventionen regelmässig in ihren Haushalt aufnehmen;
+- c) Pflege- und Betreuungsplätze für Kinder und Jugendliche vermitteln.
 
-<sup>2</sup> Das Departement des Innern führt eine Liste der bewilligten Einrichtungen und Vermittlungsstellen.
+<sup>2</sup> Dem Gesetz über soziale Einrichtungen und dieser Verordnung unterstehen ambulante Einrichtungen und Personen gemäss § 2 Abs. 1 Bst. b des Gesetzes, die:
+
+- a) regelmässig entgeltliche Pflege und Betreuung gewähren;
+- b) Tagespflege und familienergänzende Kinderbetreuung gemäss der Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 1977 (Pflegekinderverordnung, PAVO)[^4], soweit diese von der Kindes- und Erwachsenenschutzbehörde (KESB) angeordnet oder zur Wahrung des Kindeswohls erforderlich sind, anbieten.
+
+<sup>3</sup> Das Departement des Innern führt eine Liste der bewilligten Einrichtungen und Vermittlungsstellen.
 
 ###### § 2 2. Rechte der betreuten Personen
 
@@ -38,40 +44,40 @@ beschliesst:
 
 <sup>3</sup> Die gleiche Orientierungspflicht trifft Vermittlungsstellen vor einer Vermittlung.
 
-# II. Bewilligung und Aufsicht
+# II. Bewilligung, Aufsicht und Zuständigkeit[^5]
 
-###### § 3 1. Bewilligungspflicht
+###### § 3[^6] 1. Bewilligungspflicht
 
-<sup>1</sup> Die Einrichtungen und Vermittlungsstellen gemäss § 1 Abs. 1 bedürfen einer Bewilligung des Departements des Innern.
+<sup>1</sup> Die Einrichtungen und Vermittlungsstellen gemäss § 1 Abs. 1 Bst. a und c bedürfen nach Massgabe des Gesetzes über soziale Einrichtungen einer Bewilligung.
 
 <sup>2</sup> Die Bewilligung kann natürlichen oder juristischen Personen erteilt werden.
 
 <sup>3</sup> Sie kann befristet oder mit weiteren Nebenbestimmungen versehen werden.
 
-###### § 4 2. Gesuch
+###### § 4[^7] 2. Gesuch
 
-<sup>1</sup> Das Gesuch um Erteilung einer Bewilligung ist mindestens vier Monate vor der geplanten Eröffnung der Einrichtung bzw. der Aufnahme der Tätigkeit beim Departement des Innern einzureichen.
+<sup>1</sup> Das Gesuch um Erteilung einer Bewilligung ist mindestens vier Monate vor der geplanten Eröffnung der Einrichtung bzw. der Aufnahme der Tätigkeit beim Amt für Gesundheit und Soziales (AGS) einzureichen.
 
-<sup>2</sup> Mit dem Gesuch sind jene Unterlagen einzureichen, die gemäss §§ 5 - 7 für eine Beurteilung erforderlich sind.
+<sup>2</sup> Mit dem Gesuch sind jene Unterlagen einzureichen, die gemäss §§ 5 bis 7 für eine Beurteilung erforderlich sind.
 
-<sup>3</sup> Das Departement des Innern kann weitere Unterlagen einfordern und zusätzliche Abklärungen durchführen.
+<sup>3</sup> Das Amt kann weitere Unterlagen einfordern und zusätzliche Abklärungen durchführen.
 
 ###### § 5 3. Einrichtungen für Betagte und Pflegebedürftige
 
 <sup>1</sup> Für die Erteilung einer Bewilligung müssen die folgenden Voraussetzungen erfüllt sein:
 
 - a) Persönliche Voraussetzungen:
-  - - Die persönliche Qualifikation der Leitungsperson und der Betreuungs- und Pflegeverantwortlichen umfasst einen guten Leumund und eine der Funktion entsprechende fachbezogene Ausbildung;
-  - - Bestand und Qualifikation des Betreuungs- und Pflegepersonals richten sich nach den Betreuungs- und Pflegebedürfnissen der zu betreuenden Personen.
+  - – Die persönliche Qualifikation der Leitungsperson und der Betreuungs- und Pflegeverantwortlichen umfasst einen guten Leumund und eine der Funktion entsprechende fachbezogene Ausbildung;
+  - – Bestand und Qualifikation des Betreuungs- und Pflegepersonals richten sich nach den Betreuungs- und Pflegebedürfnissen der zu betreuenden Personen.
 - b) Betriebliche Voraussetzungen: Jede Einrichtung hat in einem Konzept darzulegen:
-  - - die Art und Grösse der betreuten Personengruppen;
-  - - das Pflege- und Betreuungsangebot;
-  - - die Organisations- und Führungsstruktur;
-  - - die geordnete finanzielle Grundlage für den langfristigen Betrieb und eine der Grösse der Einrichtung entsprechende Versicherungsdeckung;
-  - - das Schlichtungsverfahren für Streitigkeiten zwischen einer betreuten Person und der Einrichtung.
+  - – die Art und Grösse der betreuten Personengruppen;
+  - – das Pflege- und Betreuungsangebot;
+  - – die Organisations- und Führungsstruktur;
+  - – die geordnete finanzielle Grundlage für den langfristigen Betrieb und eine der Grösse der Einrichtung entsprechende Versicherungsdeckung;
+  - – das Schlichtungsverfahren für Streitigkeiten zwischen einer betreuten Person und der Einrichtung.
 - c) Bauliche Voraussetzungen:
-  - - Bauten und Anlagen haben die Planungs-, Bau- und Sicherheitsvorschriften einzuhalten;
-  - - Einrichtungen, die Kantonsbeiträge beanspruchen, haben den Richtlinien des Departements des Innern zu entsprechen.
+  - – Bauten und Anlagen haben die Planungs-, Bau- und Sicherheitsvorschriften einzuhalten;
+  - – Einrichtungen, die Kantonsbeiträge beanspruchen, haben den Richtlinien des Departements des Innern zu entsprechen.
 
 <sup>2</sup> Im Übrigen sorgen die Einrichtungen für eine angemessene Qualitätssicherung und anerkennen die Qualitätsrichtlinien des Departements des Innern.
 
@@ -101,13 +107,20 @@ beschliesst:
 - c) Wechsel des Bewilligungsnehmers oder der leitenden Personen;
 - d) Änderungen in der wirtschaftlichen Basis oder in der Infrastruktur.
 
-###### § 9 7. Aufsicht
+###### § 8a[^8] 7. Zuständigkeit
+
+<sup>1</sup> Soweit das Gesetz und diese Verordnung nichts anderes vorschreiben, ist das AGS namentlich zuständig:
+
+- a) für die Erteilung der Bewilligung nach § 3;
+- b) als Verbindungsstelle nach der Interkantonalen Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002/14. September 2007 (IVSE)[^9].
+
+<sup>2</sup> Eine Bewilligung kann eingeschränkt oder entzogen werden, wenn einzelne Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder auf Beanstandung hin nicht innert einer angesetzten Frist wiederhergestellt werden.
+
+###### § 9[^10] 8. Aufsicht
 
 <sup>1</sup> Das Departement des Innern übt die Aufsicht über die bewilligten Einrichtungen aus.
 
 <sup>2</sup> Müssen weitere Berichte eingeholt oder Kontrollen durch Fachleute angeordnet werden, so trägt die Einrichtung die Kosten dafür.
-
-<sup>3</sup> Eine Bewilligung kann eingeschränkt oder entzogen werden, wenn einzelne Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder auf Beanstandung hin nicht innert einer angesetzten Frist wieder hergestellt werden.
 
 # III. Bedarfsplanung und Anerkennung von Einrichtungen
 
@@ -121,11 +134,11 @@ beschliesst:
 
 Der Regierungsrat anerkennt innerkantonale Einrichtungen oder einzelne Plätze für Betagte und Pflegebedürftige durch Aufnahme in die Pflegeheimliste, wenn ihr Leistungsangebot der kantonalen Bedarfsplanung entspricht und sie im Besitze einer kantonalen Bewilligung sind.
 
-###### § 12 3. Aufnahme in die Liste sozialer Einrichtungen
+###### § 12[^11] 3. Aufnahme in die Liste sozialer Einrichtungen
 
-Der Regierungsrat unterstellt innerkantonale Kinder- und Jugendheime der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE),[^3] wenn
+Der Regierungsrat unterstellt innerkantonale Kinder- und Jugendheime der IVSE[^12] wenn:
 
-- a) sie die Voraussetzungen gemäss IVSE erfüllen;
+- a) sie die Voraussetzungen gemäss dieser Vereinbarung erfüllen;
 - b) ihr Leistungsangebot der kantonalen Bedarfsplanung entspricht; und
 - c) sie im Besitze einer kantonalen Bewilligung sind.
 
@@ -137,7 +150,9 @@ Der Regierungsrat unterstellt innerkantonale Kinder- und Jugendheime der Interka
 
 # IV. Finanzierung
 
-###### § 14 1. Einrichtungen für Pflegebedürftige – a) Allgemeine Voraussetzungen
+## A. Einrichtungen für Pflegebedürftige[^13]
+
+###### § 14[^14] 1. Baubeiträge – a) Allgemeine Voraussetzungen
 
 <sup>1</sup> Beitragsberechtigt sind Neubauten und wesentliche bauliche Veränderungen von anerkannten innerkantonalen Einrichtungen für Pflegebedürftige, sofern das Bauvorhaben eine Erweiterung des Angebots an Pflegeplätzen gemäss kantonaler Bedarfsplanung vorsieht.
 
@@ -180,17 +195,215 @@ Der Regierungsrat unterstellt innerkantonale Kinder- und Jugendheime der Interka
 - e) Instandhaltung, Instandsetzung und Erneuerung (Unterhaltskosten),
 - f) Angebote ohne pflegerische Betreuung.
 
-###### § 18 2. Kinder- und Jugendheime
+## B. Einrichtungen für Kinder und Jugendliche[^15]
 
-Für Beiträge an Neu- und Umbauten von Kinder- und Jugendheimen gelten §§ 14 - 17 sinngemäss.
+###### § 18[^16] 1. Baubeiträge
+
+Für Beiträge an Neu- und Umbauten von Kinder- und Jugendheimen gelten §§ 14 bis 17 sinngemäss.
+
+###### § 19[^17] 2. Leistungsabgeltungen – a) Betriebskostenanteil
+
+<sup>1</sup> Der Betriebskostenanteil bei IVSE anerkannten Einrichtungen gemäss § 20a Abs. 1 des Gesetzes berechnet sich nach den Bestimmungen der IVSE.
+
+<sup>2</sup> Der Betriebskostenanteil bei nicht IVSE anerkannten Einrichtungen gemäss § 20a Abs. 1 des Gesetzes entspricht den Kosten, die für die Erbringung der Leistung zugunsten der betreuungsbedürftigen Person in einer stationären Einrichtung für Kinder und Jugendliche erforderlich sind, abzüglich der folgenden Erträge:
+
+- a) Sozialversicherungsleistungen, soweit diese zur Finanzierung des Angebots bestimmt sind;
+- b) Beiträge der Unterhaltspflichtigen;
+- c) allfällige Nebenkosten.
+
+<sup>3</sup> Der Betriebskostenanteil gemäss § 20a Abs. 2 des Gesetzes entspricht den Kosten, die für die Inanspruchnahme eines ambulanten Angebots einer Einrichtung für Kinder und Jugendliche erforderlich sind, abzüglich der folgenden Erträge:
+
+- a) Sozialversicherungsleistungen, soweit diese zur Finanzierung des Angebots bestimmt sind;
+- b) Pauschale der Unterhaltspflichtigen.
+
+###### § 20[^18] b) Kostenbeteiligung Unterhaltspflichtige
+
+<sup>1</sup> Unterhaltspflichtige beteiligen sich an den Kosten für:
+
+- a) die Unterbringung in einer stationären Einrichtung gemäss § 20d des Gesetzes mit einem Beitrag von Fr. 30.-- pro Tag und Kind;
+- b) das Angebot einer Einrichtung für ambulante Hilfe gemäss § 20e des Gesetzes mit einer Pauschale von 10 %, jedoch mit maximal Fr. 300.-- pro Monat und Kind.
+
+<sup>2</sup> Der Beitrag und die Pauschale der Unterhaltspflichtigen dürfen insgesamt Fr. 930.-- pro Monat und Kind nicht übersteigen.
+
+<sup>3</sup> Der Beitrag der Erziehungsberechtigten gemäss der Volksschulgesetzgebung ist bei sozialbedingten Unterbringungen mit Sonderschulbedarf nicht zusätzlich geschuldet.
+
+###### § 21[^19] 3. Meldepflichten
+
+<sup>1</sup> Die KESB im Kanton Schwyz melden der für den Betriebskostenanteil zuständigen Gemeinde und dem AGS ihre Beschlüsse über angeordnete Massnahmen oder deren Änderungen.
+
+<sup>2</sup> Liegt ein Beschluss einer ausserkantonalen KESB oder ein Gerichtsentscheid über eine angeordnete Massnahme oder deren Änderung vor, meldet die zuständige Gemeinde dies dem AGS.
+
+<sup>3</sup> Die Meldung hat folgende Informationen zu enthalten:
+
+- a) Auszug des Dispositivs des Beschlusses;
+- b) Angaben zur Einrichtung;
+- c) voraussichtliche Dauer sowie Höhe der Kosten der Massnahme;
+- d) Angaben zum betroffenen Kind oder Jugendlichen und zu den Sorgeberechtigten und deren Wohnsitz.
+
+<sup>4</sup> Das AGS kann bei Bedarf weitere Informationen und Unterlagen bei der KESB oder der Gemeinde einholen.
+
+###### § 22[^20] 4. Kostenübernahmegarantie bei angeordneten Massnahmen in IVSE anerkannten Einrichtungen – a) Gesuch
+
+<sup>1</sup> Die IVSE anerkannte Einrichtung reicht über die Verbindungsstelle des Standortkantons das Gesuch um Kostenübernahmegarantie ein:
+
+- a) in der Regel vor der Unterbringung;
+- b) wenn sich die Leistung oder Zuständigkeit während des Aufenthalts ändert.
+
+<sup>2</sup> Die Verbindungsstelle des Kantons Schwyz prüft die Vollständigkeit und Richtigkeit des Gesuchs und hört an:
+
+- a) die für den Betriebskostenanteil zuständige Gemeinde, soweit der Beschluss nicht nach § 21 gemeldet wurde;
+- b) die für den Beitrag der Unterhaltspflichtigen zuständige Gemeinde;
+- c) das Amt für Volksschulen und Sport (AVS), soweit die Einrichtung im Bereich A der IVSE anerkannt ist und über ein Angebot für Sonderschulung verfügt.
+
+###### § 23[^21] b) Gewährung
+
+<sup>1</sup> Die Verbindungsstelle erteilt die Kostenübernahmegarantie.
+
+<sup>2</sup> Die Kostenübernahmegarantie kann:
+
+- a) befristet und
+- b) längstens für ein Jahr rückwirkend erteilt werden.
+
+<sup>3</sup> Die Verbindungsstelle informiert die Gemeinde, die:
+
+- a) für den Betriebskostenanteil zuständig ist;
+- b) für den Beitrag der Unterhaltspflichtigen zuständig ist.
+
+###### § 24[^22] 5. Kostenübernahmegarantie bei angeordneten Massnahmen in übrigen Einrichtungen – a) Gesuch
+
+<sup>1</sup> Liegt keine Meldung nach § 21 vor, reicht die Einrichtung beim AGS das Gesuch um Kostenübernahmegarantie ein:
+
+- a) in der Regel vor der Unterbringung oder Inanspruchnahme des Angebots für ambulante Hilfe;
+- b) wenn sich die Leistung oder Zuständigkeit während der Unterbringung oder Inanspruchnahme des Angebots für ambulante Hilfe ändert.
+
+<sup>2</sup> Das AGS prüft die Vollständigkeit und Richtigkeit des Gesuchs und hört an:
+
+- a) die für den Betriebskostenanteil zuständige Gemeinde;
+- b) die für den Beitrag bzw. die Pauschale der Unterhaltspflichtigen zuständige Gemeinde.
+
+<sup>3</sup> Liegt eine Meldung nach § 21 vor, prüft das AGS die Vollständigkeit und Richtigkeit der Meldung und hört die für den Beitrag bzw. die Pauschale der Unterhaltspflichtigen zuständige Gemeinde an.
+
+###### § 25[^23] b) Gewährung
+
+<sup>1</sup> Das AGS erteilt die Kostenübernahmegarantie.
+
+<sup>2</sup> Die Kostenübernahmegarantie kann:
+
+- a) befristet und
+- b) längstens für ein Jahr rückwirkend erteilt werden.
+
+<sup>3</sup> Das AGS informiert über seinen Entscheid:
+
+- a) die für den Betriebskostenanteil zuständige Gemeinde;
+- b) die für den Beitrag oder die Pauschale der Unterhaltspflichtigen zuständige Gemeinde;
+- c) die Einrichtung.
+
+###### § 26[^24] 6. Kostenübernahmegarantie ohne angeordnete Massnahme in IVSE anerkannten, ausserkantonalen Einrichtungen – a) Vorprüfung Massnahme
+
+<sup>1</sup> Liegt keine angeordnete Massnahme der KESB oder eines Gerichts vor, reichen Sorgeberechtigte bei der Fürsorgebehörde der für den Betriebskostenanteil zuständigen Gemeinde ein Gesuch um Kostengutsprache für die Unterbringung in einer IVSE anerkannten, ausserkantonalen Einrichtung für Kinder und Jugendliche ein:
+
+- a) in der Regel vor der Unterbringung;
+- b) wenn sich die Leistung oder Zuständigkeit während des Aufenthalts ändert.
+
+<sup>2</sup> Die Fürsorgebehörde prüft das Gesuch unter Berücksichtigung des Kindeswohls und nach dem Grundsatz der Verhältnismässigkeit.
+
+###### § 27[^25] b) Antrag
+
+<sup>1</sup> Bei Vorliegen der Voraussetzungen stellt die Fürsorgebehörde der für den Betriebskostenanteil zuständigen Gemeinde beim AGS einen Antrag auf hälftige Kostenübernahme.
+
+<sup>2</sup> Der Antrag enthält insbesondere folgende Informationen:
+
+- a) Angaben zur Einrichtung und Höhe der Kosten der Massnahme;
+- b) Angaben zum betroffenen Kind oder Jugendlichen und zu den Sorgeberechtigten sowie der Nachweis über deren Wohnsitz;
+- c) Begründung zur Notwendigkeit und Dauer der Massnahme.
+
+<sup>3</sup> Das AGS kann bei Bedarf weitere Informationen und Unterlagen bei der Fürsorgebehörde einholen.
+
+###### § 28[^26] c) Gesuch
+
+<sup>1</sup> Die IVSE anerkannte, ausserkantonale Einrichtung reicht über die Verbindungsstelle des Standortkantons das Gesuch um Kostenübernahmegarantie ein:
+
+- a) in der Regel vor der Unterbringung;
+- b) wenn sich die Leistung oder Zuständigkeit während des Aufenthalts ändert.
+
+<sup>2</sup> Die Verbindungsstelle des Kantons Schwyz prüft die Vollständigkeit und Richtigkeit des Gesuchs und:
+
+- a) holt einen Antrag bei der Fürsorgebehörde der für den Betriebskostenanteil zuständigen Gemeinde ein, soweit kein Antrag nach § 27 vorliegt;
+- b) hört die für den Beitrag der Unterhaltspflichtigen zuständige Gemeinde an;
+- c) hört das AVS an, soweit die Einrichtung im Bereich A der IVSE anerkannt ist und über ein Angebot für Sonderschulung verfügt.
+
+###### § 29[^27] d) Gewährung
+
+<sup>1</sup> Die Verbindungsstelle erteilt die Kostenübernahmegarantie.
+
+<sup>2</sup> Die Kostenübernahmegarantie kann:
+
+- a) befristet und
+- b) längstens für ein Jahr rückwirkend erteilt werden.
+
+<sup>3</sup> Die Verbindungsstelle informiert über ihren Entscheid:
+
+- a) die Fürsorgebehörde der für den Betriebskostenanteil zuständigen Gemeinde;
+- b) die für den Beitrag der Unterhaltspflichtigen zuständige Gemeinde.
+
+###### § 30[^28] 7. Kostenübernahmegarantie ohne angeordnete Massnahme in übrigen Einrichtungen – a) Vorprüfung Massnahme
+
+<sup>1</sup> Liegt keine angeordnete Massnahme der KESB oder eines Gerichts vor, reichen Sorgeberechtigte bei der Fürsorgebehörde der für den Betriebskostenanteil zuständigen Gemeinde ein Gesuch um Kostengutsprache ein für:
+
+- a) die Unterbringung in einer IVSE anerkannten, innerkantonalen Einrichtung für Kinder und Jugendliche;
+- b) die Unterbringung in einer übrigen stationären Einrichtung für Kinder und Jugendliche;
+- c) das Angebot einer Einrichtung für ambulante Hilfe für Kinder und Jugendliche.
+
+<sup>2</sup> Das Gesuch um Kostengutsprache ist einzureichen:
+
+- a) in der Regel vor der Unterbringung;
+- b) wenn sich die Leistung oder Zuständigkeit während des Aufenthalts ändert.
+
+<sup>3</sup> Die Fürsorgebehörde prüft das Gesuch unter Berücksichtigung des Kindeswohls und nach dem Grundsatz der Verhältnismässigkeit.
+
+###### § 31[^29] b) Antrag
+
+<sup>1</sup> Bei Vorliegen der Voraussetzungen stellt die Fürsorgebehörde der für den Betriebskostenanteil zuständigen Gemeinde beim AGS einen Antrag auf hälftige Kostenübernahme.
+
+<sup>2</sup> Der Antrag enthält insbesondere folgende Informationen:
+
+- a) Angaben zur Einrichtung und Höhe der Kosten der Massnahme;
+- b) Angaben zum betroffenen Kind oder Jugendlichen und zu den Sorgeberechtigten sowie der Nachweis über deren Wohnsitz;
+- c) Begründung zur Notwendigkeit und Dauer der Massnahme.
+
+<sup>3</sup> Das AGS kann bei Bedarf weitere Informationen und Unterlagen bei der Fürsorgebehörde einholen.
+
+###### § 32[^30] c) Gewährung
+
+<sup>1</sup> Das AGS prüft die Vollständigkeit und Richtigkeit des Antrags und erteilt bei Vorliegen der Voraussetzungen die Kostenübernahmegarantie.
+
+<sup>2</sup> Die Kostenübernahmegarantie kann:
+
+- a) befristet und
+- b) längstens für ein Jahr rückwirkend erteilt werden.
+
+<sup>3</sup> Das AGS informiert über seinen Entscheid:
+
+- a) die Fürsorgebehörde der für den Betriebskostenanteil zuständigen Gemeinde;
+- b) die für den Beitrag oder die Pauschale der Unterhaltspflichtigen zuständige Gemeinde;
+- c) die Einrichtung.
+
+###### § 33[^31] 8. Kostenabwicklung
+
+<sup>1</sup> Die Einrichtung stellt wie folgt Rechnung:
+
+- a) dem AGS die Kosten für den gesamten Betriebskostenanteil;
+- b) der bevorschussenden Gemeinde den Beitrag bzw. die Pauschale der Unterhaltspflichtigen und allfällige Nebenkosten.
+
+<sup>2</sup> Das AGS fordert pro Quartal die Hälfte des Betriebskostenanteils bei den zuständigen Gemeinden zurück.
 
 # V. Schlussbestimmungen
 
-###### § 19 1. Aufhebung und Änderung von Erlassen
+###### § 34[^32] 1. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Der Regierungsratsbeschluss über die Gewährung von Beiträgen an die Stiftungen „Für das Alter“, „Pro Juventute“ und „Pro Infirmis“ vom 10. März 1964[^4] wird aufgehoben.
+<sup>1</sup> Der Regierungsratsbeschluss über die Gewährung von Beiträgen an die Stiftungen «Für das Alter», «Pro Juventute» und «Pro Infirmis» vom 10. März 1964[^33] wird aufgehoben.
 
-<sup>2</sup> Die Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung) vom 30. Oktober 1984[^5] wird wie folgt geändert:
+<sup>2</sup> Die Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung) vom 30. Oktober 1984[^34] wird wie folgt geändert:
 
 § 1
 
@@ -212,7 +425,7 @@ Abs. 4 wird aufgehoben.
 
 § 11
 
-<sup>1</sup> Zuständige kantonale Stelle im Sinne von Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^6] ist das Amt für Gesundheit und Soziales.
+<sup>1</sup> Zuständige kantonale Stelle im Sinne von Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^35] ist das Amt für Gesundheit und Soziales.
 
 <sup>2</sup> Einsprachen im Sinne von Art. 33 des Bundesgesetzes erhebt das Amt für Gesundheit und Soziales. Das Departement des Innern ist zuständig zum Erlass von Abweisungsbeschlüssen und zur Beschwerdeführung gemäss Art. 34 des Bundesgesetzes.
 
@@ -220,17 +433,48 @@ Abs. 4 wird aufgehoben.
 
 <sup>2</sup> Das Amt für Gesundheit und Soziales ist befugt, unter Kenntnisgabe an die zuständige Fürsorgebehörde von sich aus Einsprachen zu erheben oder einen Abweisungsbeschluss oder eine Beschwerde zu beantragen, wenn es die Voraussetzungen hiefür als gegeben erachtet.
 
-§§ 21 – 31 Werden aufgehoben.
+§§ 21 bis 31 Werden aufgehoben.
 
-###### § 20 2. Inkrafttreten
+###### § 35[^36] 2. Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2009 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2009 in Kraft.[^37]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-67.
+[^1]: GS 22-67 mit Änderungen vom 16. November 2022 (GS 26-91).
 [^2]: SRSZ 380.300.
-[^3]: SRSZ 380.311.1.
-[^4]: GS 14-867.
-[^5]: GS 17-511.
-[^6]: SR 851.1.
+[^3]: Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 16. November 2022.
+[^4]: SR 211.222.338.
+[^5]: Haupttitel in der Fassung vom 16. November 2022.
+[^6]: Abs. 1 in der Fassung vom 16. November 2022.
+[^7]: Abs. 1 und 3 in der Fassung vom 16. November 2022.
+[^8]: Neu eingefügt am 16. November 2022.
+[^9]: SRSZ 380.311.1.
+[^10]: Überschrift in der Fassung vom und Abs. 3 aufgehoben am 16. November 2022.
+[^11]: Einleitungssatz und Bst. a in der Fassung vom 16. November 2022.
+[^12]: SRSZ 380.311.1.
+[^13]: Gliederungstitel neu eingefügt am 16. November 2022.
+[^14]: Überschrift in der Fassung vom 16. November 2022.
+[^15]: Gliederungstitel neu eingefügt am 16. November 2022.
+[^16]: Überschrift in der Fassung vom 16. November 2022.
+[^17]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 16. November 2022.
+[^18]: Neu eingefügt am 16. November 2022.
+[^19]: Neu eingefügt am 16. November 2022.
+[^20]: Neu eingefügt am 16. November 2022.
+[^21]: Neu eingefügt am 16. November 2022.
+[^22]: Neu eingefügt am 16. November 2022.
+[^23]: Neu eingefügt am 16. November 2022.
+[^24]: Neu eingefügt am 16. November 2022.
+[^25]: Neu eingefügt am 16. November 2022.
+[^26]: Neu eingefügt am 16. November 2022.
+[^27]: Neu eingefügt am 16. November 2022.
+[^28]: Neu eingefügt am 16. November 2022.
+[^29]: Neu eingefügt am 16. November 2022.
+[^30]: Neu eingefügt am 16. November 2022.
+[^31]: Neu eingefügt am 16. November 2022.
+[^32]: Neu eingefügt am 16. November 2022, bisheriger § 19 wird zu § 34.
+[^33]: GS 14-867.
+[^34]: GS 17-511.
+[^35]: SR 851.1.
+[^36]: Neu eingefügt am 16. November 2022, bisheriger § 20 wird zu § 35.
+[^37]: Änderungen vom 16. November 2022 am 1. Januar 2023 (Abl 2022 2904) in Kraft getreten.
