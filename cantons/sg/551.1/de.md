@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "551.1"
 title: "Verordnung über das Messwesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211778/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/238065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16668"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über das Messwesen
-vom 31. August 2021 (Stand 1. Januar 2022)
+vom 31. August 2021 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-in Ausführung der Bundesgesetzgebung über das Messwesen 1
+in Ausführung der Bundesgesetzgebung über das Messwesen1
 als Verordnung:2
 
 I. Allgemeines
@@ -116,7 +116,7 @@ Arbeit einen jährlichen Bericht über das vorangegangene Kalenderjahr. Der Beri
 a) die erhobenen Gebühren und die übrigen Vergütungen;
 b) die Vollzugstätigkeit und die kontrollierten Betriebe;
 c) die gewerbsmässigen Tätigkeiten ausserhalb der hoheitlichen Aufgaben, für
-die das Amt für Wirtschaft und Arbeit eine Bewilligung erteilt hat; 5
+die das Amt für Wirtschaft und Arbeit eine Bewilligung erteilt hat;5
 d) die in der Leistungsvereinbarung nach Art. 5 dieses Erlasses festgelegten Informationen.
 1
 
@@ -178,7 +178,7 @@ Art. 10
 
 Entschädigung durch den Kanton
 
-Für bundesrechtliche Kontrolltätigkeiten 9, für die keine Gebühren erhoben werden können, haben die Eichmeisterinnen und Eichmeister Anspruch auf eine jährliche pauschale Entschädigung durch den Kanton.
+Für bundesrechtliche Kontrolltätigkeiten9, für die keine Gebühren erhoben werden können, haben die Eichmeisterinnen und Eichmeister Anspruch auf eine jährliche pauschale Entschädigung durch den Kanton.
 1
 
 6
@@ -220,28 +220,32 @@ Art. 25 der eidgenössischen Messmittelverordnung vom 15. Februar 2006, SR 941.2
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang –
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2021-071
+Inhalt geändert 2022-061
 
 Erlassdatum Vollzugsbeginn
 31.08.2021
 01.01.2022
+06.12.2022
+01.01.2023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 31.08.2021
 01.01.2022
 Erlass
+06.12.2022
+01.01.2023
+Anhang –
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2021-071
+Inhalt geändert 2022-061
 
 5
 
@@ -266,6 +270,26 @@ Oberbüren
 Niederbüren
 Niederhelfenschwil
 
+Eichkreis
+SG+21
+
+Politische Gemeinden
+Jonschwil
+Uzwil
+Oberuzwil
+Flawil
+Degersheim
+Wildhaus-Alt St.Johann
+Nesslau
+Ebnat-Kappel
+Wattwil
+Lichtensteig
+Neckertal
+Bütschwil-Ganterschwil
+Lütisburg
+Mosnang
+Kirchberg
+
 SG+3
 
 Sennwald
@@ -287,26 +311,11 @@ Weesen
 Schänis
 Benken
 Kaltbrunn
-
-SG+2
-
-Jonschwil
-Uzwil
-Oberuzwil
-Flawil
-Degersheim
-Wildhaus-Alt St.Johann
-Nesslau
-Ebnat-Kappel
-Wattwil
-Lichtensteig
-Oberhelfenschwil
-Neckertal
-Hemberg
-Bütschwil-Ganterschwil
-Lütisburg
-Mosnang
-Kirchberg
+Gommiswald
+Uznach
+Schmerikon
+Rapperswil-Jona
+Eschenbach
 
 SG+4
 
@@ -329,21 +338,9 @@ Diepoldsau
 Widnau
 Rebstein
 Marbach
-
-551.1
-Eichkreis
-SG+3
-
-Politische Gemeinden
-Gommiswald
-Uznach
-Schmerikon
-Rapperswil-Jona
-Eschenbach
-
-SG+4
-
 Altstätten
 Eichberg
 Oberriet
 Rüthi
+
+1	Geändert durch Abschnitt II Ziff. 3 des V. Nachtrags zur Strafprozessverordnung vom 6. Dezember 2022, nGS 2022-061 (sGS 962.11).
