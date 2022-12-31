@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331/versions/2718/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331/versions/3502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2762"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Staats- und Gemeindesteuern \*
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2021)
+Vom 07.02.1974 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 
@@ -402,7 +402,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 
 ###### § 27<sup>ter</sup> \* 8. Mietwert selbst genutzter Liegenschaften (Eigenmietwert) \*
 
-<sup>1</sup> Der Eigenmietwert leitet sich von dem gemäss dem Sachversicherungsgesetz vom 12. Januar 1981[^5] geschätzten einfachen Brandlagerwert einer Liegenschaft ab, welcher mit einem gemeindespezifischen Korrekturfaktor, einem Korrekturfaktor nach Alter der Liegenschaft und einem Korrekturfaktor für Stockwerkeigentum multipliziert wird, was den steuerlichen Brandlagerwert ergibt.
+<sup>1</sup> Der Eigenmietwert leitet sich vom einfachen Brandlagerwert einer Liegenschaft ab, welcher mit einem gemeindespezifischen Korrekturfaktor, einem Korrekturfaktor nach Alter der Liegenschaft und einem Korrekturfaktor für Stockwerkeigentum multipliziert wird, was den steuerlichen Brandlagerwert ergibt. \*
+
+<sup>1<sup>bis</sup></sup> Als einfacher Brandlagerwert gilt der Zeitwert gemäss der Gebäudeversicherungsgesetzgebung, zurückgerechnet auf den Basiswert 1939 von 100 Indexpunkten. \*
 
 <sup>2</sup> Die gemeindespezifischen Korrekturfaktoren werden vom Regierungsrat festgelegt.
 
@@ -478,10 +480,11 @@ Bei einem steuerlichen Brandlagerwert von über CHF 435'000 beträgt der Eigenmi
 - i. \* der Erlös aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
 - k. \* die Ergänzungsleistungen, Hilflosenentschädigungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung, sowie die Hilflosenrenten der Schweizerischen Unfallversicherungsanstalt;
 - l. \* die Zahlung von Genugtuungssummen;
-- m. \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz vom 29. September 2017[^6] über Geldspiele (Geldspielgesetz, BGS) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- m. \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz vom 29. September 2017[^5] über Geldspiele (Geldspielgesetz, BGS) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
 - n. \* die einzelnen Gewinne bis zum Betrag von CHF 1 Mio. aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
 - o. \* die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
-- p. \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e BGS diesem nicht unterstehen, sofern die Grenze von CHF 1‘000.– nicht überschritten wird.
+- p. \* die einzelnen Gewinne aus Lotterien und Geschicklichkeits-spielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e BGS diesem nicht unterstehen, sofern die Grenze von CHF 1‘000.– nicht überschritten wird;
+- q. \* Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose vom 19. Juni 2020[^6].
 
 ###### § 29 III. Ermittlung des Reineinkommens – 1. Abzüge
 
@@ -673,7 +676,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>3</sup> Bei der Bewertung bestrittener oder unsicherer Rechte und Forderungen ist der Wahrscheinlichkeit von Verlusten Rechnung zu tragen.
 
-<sup>4</sup> Steht der Verkehrswert nach den Absätzen 1 und 2 in einem offensichtlichen Missverhältnis zum Ertrag, so ist der Steuerwert vom Regierungsrat angemessen herabzusetzen.
+<sup>4</sup> … \*
 
 <sup>5</sup> Das Nähere bestimmt die Vollziehungsverordnung.
 
@@ -703,21 +706,22 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Für die Steuerberechnung werden vom Reinvermögen abgezogen:
 
-- a. \* für in ungetrennter Ehe lebende Steuerpflichtige sowie für Steuerpflichtige, welche die satzbestimmende Reduktion gemäss § 34 Absatz 2 geltend machen können
-- b. für alle anderen Steuerpflichtigen
+- a. \* für in ungetrennter Ehe lebende Steuerpflichtige sowie für Steuerpflichtige, welche die satzbestimmende Reduktion gemäss § 34 Abs. 2 geltend machen können
+- b. \* für alle anderen Steuerpflichtigen
 
 ###### § 51 2. Vermögenssteuersatz
 
-<sup>1</sup> Für Vermögen von CHF 10'000 beträgt der Vermögenssteuersatz 1,15‰.
+<sup>1</sup> Vermögen unter CHF 10'000 sind steuerfrei. \*
 
-<sup>2</sup> Für jedes um CHF 1000 höhere Vermögen erhöht sich der Steuersatz gleichmässig bei steuerbaren Vermögen von:
+<sup>2</sup> Der Vermögenssteuersatz beträgt bei steuerbaren Vermögen: \*
 
-- a. CHF 10'000 bis 500'000
-- b. CHF 500'000 bis 1'000'000
+- a. \* für die ersten CHF 150'000
+- b. \* für die weiteren CHF 200'000 von CHF 150'001 bis CHF 350'000
+- c. \* für die über CHF 350'000 liegenden Vermögensteile
 
-<sup>3</sup> Für Vermögen über CHF 1'000'000 beträgt der Steuersatz einheitlich 4,6‰.
+<sup>3</sup> … \*
 
-<sup>4</sup> Vermögen unter CHF 10'000 sind steuerfrei.
+<sup>4</sup> … \*
 
 ### 1.2.3 Steuern der juristischen Personen
 
@@ -2384,7 +2388,7 @@ GS 25.427
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7048)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14742)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -3010,6 +3014,22 @@ GS 25.427
 | 11.06.2020 | 01.01.2021 | § 107 Abs. 1 | geändert | GS 2020.066 |
 | 11.06.2020 | 01.01.2021 | § 121b Abs. 1 | geändert | GS 2020.066 |
 | 11.06.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2020.066 |
+| 24.03.2022 | 01.01.2023 | § 27<sup>ter</sup> Abs. 1 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 27<sup>ter</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.106 |
+| 15.09.2022 | 01.01.2023 | § 28 Abs. 1, Bst. p. | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 28 Abs. 1, Bst. q. | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 46 Abs. 4 | aufgehoben | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 50 Abs. 1, Bst. a. | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 50 Abs. 1, Bst. b. | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 51 Abs. 1 | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 51 Abs. 2 | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 51 Abs. 2, Bst. a. | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 51 Abs. 2, Bst. b. | geändert | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 51 Abs. 2, Bst. c. | eingefügt | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 51 Abs. 3 | aufgehoben | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | § 51 Abs. 4 | aufgehoben | GS 2022.115 |
+| 15.09.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.115 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -3111,6 +3131,8 @@ GS 25.427
 | § 27<sup>bis</sup> Abs. 3 | 19.06.2003 | 01.01.2004 | geändert | GS 34.1300 |
 | § 27<sup>ter</sup> | 21.09.2006 | 01.01.2007 | totalrevidiert | GS 35.1050 |
 | § 27<sup>ter</sup> | 21.06.2007 | 01.01.2008 | Titel geändert | GS 36.416 |
+| § 27<sup>ter</sup> Abs. 1 | 24.03.2022 | 01.01.2023 | geändert | GS 2022.106 |
+| § 27<sup>ter</sup> Abs. 1<sup>bis</sup> | 24.03.2022 | 01.01.2023 | eingefügt | GS 2022.106 |
 | § 27<sup>ter</sup> Abs. 4 | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 27<sup>ter</sup> Abs. 5 | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 27<sup>ter</sup> Abs. 5 | 12.01.2017 | 01.01.2016 | geändert | GS 2017.022 |
@@ -3210,6 +3232,8 @@ GS 25.427
 | § 28 Abs. 1, Bst. n. | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 28 Abs. 1, Bst. o. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 28 Abs. 1, Bst. p. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 28 Abs. 1, Bst. p. | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
+| § 28 Abs. 1, Bst. q. | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
 | § 29 Abs. 1, Bst. a. | 28.05.1990 | 01.01.1991 | geändert | GS 30.427 |
 | § 29 Abs. 1, Bst. a. | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 29 Abs. 1, Bst. a. | 29.09.2016 | 01.01.2017 | geändert | GS 2016.066 |
@@ -3266,6 +3290,7 @@ GS 25.427
 | § 42 | 25.06.2009 | 01.01.2010 | totalrevidiert | GS 36.1193 |
 | § 42 Abs. 3 | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 43 Abs. 4 | 18.05.2000 | 01.01.2001 | aufgehoben | GS 33.1335 |
+| § 46 Abs. 4 | 15.09.2022 | 01.01.2023 | aufgehoben | GS 2022.115 |
 | § 46 Abs. 6 | 25.06.2009 | 01.01.2010 | geändert | GS 36.1193 |
 | § 46 Abs. 7 | 25.04.2013 | 01.01.2013 | eingefügt | GS 38.209 |
 | § 46 Abs. 8 | 25.04.2013 | 01.01.2013 | eingefügt | GS 38.209 |
@@ -3274,6 +3299,15 @@ GS 25.427
 | § 49 | 18.05.2000 | 01.01.2001 | totalrevidiert | GS 33.1335 |
 | § 50 | 25.06.1986 | 01.01.1987 | totalrevidiert | GS 29.316 |
 | § 50 Abs. 1, Bst. a. | 21.09.2006 | 01.01.2007 | geändert | GS 35.1050 |
+| § 50 Abs. 1, Bst. a. | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
+| § 50 Abs. 1, Bst. b. | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
+| § 51 Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
+| § 51 Abs. 2 | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
+| § 51 Abs. 2, Bst. a. | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
+| § 51 Abs. 2, Bst. b. | 15.09.2022 | 01.01.2023 | geändert | GS 2022.115 |
+| § 51 Abs. 2, Bst. c. | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
+| § 51 Abs. 3 | 15.09.2022 | 01.01.2023 | aufgehoben | GS 2022.115 |
+| § 51 Abs. 4 | 15.09.2022 | 01.01.2023 | aufgehoben | GS 2022.115 |
 | § 52 Abs. 2<sup>bis</sup> | 25.06.2009 | 01.01.2010 | geändert | GS 36.1193 |
 | § 52 Abs. 3 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 53 Abs. 1, Bst. c. | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
@@ -3635,13 +3669,15 @@ GS 25.427
 | Anhang 1 | 06.06.2019 | 01.01.2019 | Inhalt geändert | GS 2019.075 |
 | Anhang 1 | 06.06.2019 | 01.01.2020 | Inhalt geändert | GS 2019.075 |
 | Anhang 1 | 11.06.2020 | 01.01.2021 | Inhalt geändert | GS 2020.066 |
+| Anhang 1 | 24.03.2022 | 01.01.2023 | Inhalt geändert | GS 2022.106 |
+| Anhang 1 | 15.09.2022 | 01.01.2023 | Inhalt geändert | GS 2022.115 |
 
 [^1]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
 [^2]: SR 951.31
 [^3]: SR 192.12
 [^4]: SR 831.40
-[^5]: GS 27.690, SGS 350
-[^6]: SR 935.51
+[^5]: SR 935.51
+[^6]: SR 837.2
 [^7]: SR 831.40
 [^8]: SR 161.1
 [^9]: SR 151.3
