@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2021-07-02"
-source: "https://www.lexfind.ch/tolv/207591/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)6.
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 5
 
@@ -318,7 +318,7 @@ d. Festsetzung der Beitragssätze für die finanziellen Leistungen der
 Kirchgemeinden an die Zentralkasse,
 e. Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 7
 
@@ -414,7 +414,7 @@ tätigen Mitgliedern des Seelsorgekapitels steht ein Vorschlagsrecht
 zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 9
 
@@ -515,7 +515,7 @@ V. Die Rekurskommission
 Art. 4321 1 Die Rekurskommission ist die Judikative der Körper- Bestand
 schaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 11
 
@@ -600,7 +600,7 @@ aufgeführt.
 2 Sie umfassen die auf ihrem Gebiet wohnhaften Mitglieder der
 Körperschaft.
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 13
 
@@ -695,7 +695,7 @@ gemeinden
 namentlich für die Organisation von Seelsorgeräumen und für die
 Seelsorge Anderssprachiger.
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 15
 
@@ -784,7 +784,7 @@ c. die Konkretisierung der negativen Zweckbindung der Steuern der
 juristischen Personen,
 d. den Finanzausgleich zwischen den Kirchgemeinden.
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 17
 
@@ -860,7 +860,8 @@ mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565;
 ABl 2019-10-11). In Kraft seit 1. Januar 2020.
 29 Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
-1. 1. 20 - 107
+30 Fassung gemäss B vom 28. November 2022 (ABl 2022-12-09). In Kraft seit 1. Januar 2023.
+1. 4. 23 - 120
 
 19
 
@@ -884,13 +885,10 @@ Affoltern a. A.
 Aeugst a. A., Affoltern a. A., Hedingen,
 Obfelden, Ottenbach
 
-Andelfingen-Feuerthalen11, 26
-
-Adlikon, Andelfingen, Benken,
-Dachsen, Feuerthalen, Flurlingen,
-Humlikon, Kleinandelfingen, LaufenUhwiesen, Marthalen, Ossingen,
-Stammheim, Trüllikon, Truttikon
-
+Andelfingen-Feuerthalen11, 26, 30 Andelfingen, Benken, Dachsen,
+Feuerthalen, Flurlingen, Kleinandelfingen, Laufen-Uhwiesen, Marthalen,
+Ossingen, Stammheim, Trüllikon,
+Truttikon
 Bauma15
 
 Bäretswil, Bauma, Fischenthal
@@ -1073,7 +1071,7 @@ Turbenthal
 
 Turbenthal, Wila, Wildberg
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 21
 
@@ -1230,6 +1228,6 @@ Zürich-St. Theresia
 
 Zürich (Friesenbergquartier)
 
-1. 1. 20 - 107
+1. 4. 23 - 120
 
 23
