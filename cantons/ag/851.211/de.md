@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219295/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Juli 2022)
+Vom 28. August 2002 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1 bis und 4, 19 Abs. 1 und 5, 19b
@@ -58,6 +58,10 @@ Unrechtmässiger Bezug (§ 3 SPG)
 von 5 % zu verzinsen.
 2 Forderungen auf Rückzahlung unrechtmässig bezogener Leistungen können unter
 Beachtung der Existenzsicherung im Sinne der §§ 3 Abs. 1 und 15 Abs. 2 dieser Verordnung auch mit künftigen Leistungen verrechnet werden.
+§ 2a * SKOS-Richtlinien
+1 Für die Sozialhilfe sind die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien (SKOS-Richtlinien) in der ab 1. Januar 2022 geltenden Fassung
+gemäss Anhang verbindlich. Vorbehalten bleiben die in dieser Verordnung sowie im
+SPG beziehungsweise dessen Ausführungserlassen enthaltenen Ausnahmen.
 
 2. Sozialhilfe
 § 3
@@ -66,17 +70,10 @@ Existenzsicherung und soziales Existenzminimum (§ 4 SPG)
 2 Das soziale Existenzminimum gewährleistet zudem die Teilhabe am Sozial- und Arbeitsleben nach den individuellen Verhältnissen.
 § 4
 Anspruch und Subsidiarität (§ 5 SPG)
-1
-Anspruch auf Sozialhilfe haben Einzelpersonen oder Personengemeinschaften, die
+1 Anspruch auf Sozialhilfe haben Einzelpersonen oder Personengemeinschaften, die
 eine Unterstützungseinheit gemäss § 32 Abs. 3 bilden. Vorbehalten bleiben die Bestimmungen über den Unterstützungswohnsitz. *
 2 Als andere Hilfeleistungen im Sinne von § 5 Abs. 1 SPG gelten Ansprüche aus familienrechtlicher Unterhalts- und Verwandtenunterstützungspflicht, Ansprüche aus
 Sozial- und anderen Versicherungen, Stipendien sowie Zuwendungen Dritter.
-§ 5
-Notfallhilfe; Zuständigkeit (§ 6 SPG)
-1 Die Notfallhilfe umfasst die sofortige Hilfe in Notfallsituationen, insbesondere bei
-Erkrankung, Unfall und plötzlicher Mittellosigkeit. Der Aufenthaltsort leistet situationsgerechte Notfallhilfe. Eine allfällige weiter gehende Hilfeleistung ist in Koordination mit dem Kostenträger zu erbringen.
-2 Die Gemeinde prüft umgehend ihre Zuständigkeit als Unterstützungswohnsitz oder
-Aufenthaltsort und gewährt die notwendige Hilfe. Bei fehlendem Unterstützungswohnsitz oder bei Gewährung von Notfallhilfe benachrichtigt die Gemeinde umgehend den Kantonalen Sozialdienst oder die zuständige Wohnsitzgemeinde.
 
 1)
 
@@ -85,8 +82,13 @@ Aufenthaltsort und gewährt die notwendige Hilfe. Bei fehlendem Unterstützungsw
 SAR 271.200
 
 851.211
+§ 5
+Notfallhilfe; Zuständigkeit (§ 6 SPG)
+1 Die Notfallhilfe umfasst die sofortige Hilfe in Notfallsituationen, insbesondere bei
+Erkrankung, Unfall und plötzlicher Mittellosigkeit. Der Aufenthaltsort leistet situationsgerechte Notfallhilfe. Eine allfällige weiter gehende Hilfeleistung ist in Koordination mit dem Kostenträger zu erbringen.
+2 Die Gemeinde prüft umgehend ihre Zuständigkeit als Unterstützungswohnsitz oder
+Aufenthaltsort und gewährt die notwendige Hilfe. Bei fehlendem Unterstützungswohnsitz oder bei Gewährung von Notfallhilfe benachrichtigt die Gemeinde umgehend den Kantonalen Sozialdienst oder die zuständige Wohnsitzgemeinde.
 3 Die Gemeinde, welche ihre Zuständigkeit als Wohnsitz- oder Aufenthaltsgemeinde
-
 verneint, tritt umgehend mit der ihrer Meinung nach zuständigen Gemeinde in Kontakt. Kommt zwischen den Gemeinden keine Einigung zustande, wird die Zuständigkeitsfrage dem Kantonalen Sozialdienst zum Entscheid unterbreitet. Dieser trifft die
 erforderlichen vorsorglichen Anordnungen.
 4 Der Kantonale Sozialdienst kann in besonderen Fällen Personen ohne Unterstützungswohnsitz einem Aufenthaltsort zur Hilfeleistung zuweisen.
@@ -106,19 +108,21 @@ materielle Hilfe. *
 Materielle Hilfe (§ 9 SPG); Gesuch und Gegenstand
 1 Das Gesuch um materielle Hilfe hat schriftlich zu erfolgen. Der Kantonale Sozialdienst stellt den Gemeinden hierzu ein entsprechendes Formular zur Verfügung.
 2 Das Gesuch ist von der gesuchstellenden Person, bei nicht getrennt lebenden Ehepaaren in der Regel von beiden zu unterzeichnen.
+
+3
+
+851.211
 3 Besondere Umstände im Sinne von § 9 Abs. 2 SPG liegen insbesondere vor, wenn
+
 die materielle Hilfe beziehende Person keine genügende Gewähr für eine zweckkonforme Verwendung der erbrachten Leistungen bietet. Anstelle von Geldleistungen fallen insbesondere Direktzahlungen, Gutscheine oder Sachleistungen in Betracht.
 3bis … *
 4 Erbringt die Gemeinde als Folge einer nicht zweckkonformen Verwendung der materiellen Hilfe Mehrleistungen, können diese unter Beachtung der Existenzsicherung
 im Sinne der §§ 3 Abs. 1 und 15 Abs. 2 dieser Verordnung mit künftigen Leistungen
 verrechnet werden.
-
-3
-
-851.211
 § 9
 Kostengutsprache
-1 Kostengutsprachen sind, sofern die Voraussetzungen zur Gewährung materieller
+1
+Kostengutsprachen sind, sofern die Voraussetzungen zur Gewährung materieller
 Hilfe gegeben sind, insbesondere an medizinische Leistungserbringer im ambulanten
 und im stationären Bereich sowie an Heime zu erteilen.
 2 Das Gesuch um Kostengutsprache ist durch die Hilfe suchende Person oder durch
@@ -127,27 +131,24 @@ zu stellen. Absatz 3 bleibt vorbehalten.
 3 Bei ambulanter ärztlicher Behandlung oder bei Einweisung in ein Spital ist das Gesuch um Kostengutsprache, sofern eine vorgängige Gesuchstellung nicht möglich ist,
 spätestens innert 60 Tagen seit Behandlungsbeginn oder Eintritt einzureichen. § 14
 Abs. 2 SPG bleibt vorbehalten.
-4
-Ohne Kostengutsprache oder bei verspäteter Gesuchstellung besteht keine Pflicht
+4 Ohne Kostengutsprache oder bei verspäteter Gesuchstellung besteht keine Pflicht
 zur Kostenübernahme bereits erbrachter Leistungen.
 5 Mit der Erteilung der Kostengutsprache kann die Sozialbehörde den Vorbehalt anbringen, dass Kosten nur in dem Umfang übernommen werden, als nicht die gesuchstellende Person oder Dritte dafür aufkommen. § 7 SPG bleibt vorbehalten. Zur Geltendmachung der Kostenübernahme hat die gesuchstellende Person oder ihre bevollmächtigte Vertretung in diesem Fall der Sozialbehörde den Nachweis zu erbringen,
 dass ihre eigenen Mittel beziehungsweise die Leistungen Dritter nicht ausreichen.
 § 10
-Bemessungsrichtlinien (§ 10 SPG)
-1 Für die Bemessung der materiellen Hilfe sind die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien vom April 2005 (4. überarbeitete Ausgabe)
-für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien) mit den bis
-zum 1. Januar 2017 ergangenen Änderungen, unter Vorbehalt der Absätze 4–5 und
-soweit das SPG beziehungsweise dessen Ausführungserlasse keine weiteren Abweichungen enthalten, gemäss Anhang verbindlich. *
+
+Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
+(§ 10 SPG) *
+
+1…*
 2…*
 2bis … *
-3…*
-4 Die Prämien der obligatorischen Krankenpflegeversicherung sind im Rahmen der
-materiellen Hilfe zu übernehmen.
+3
 
-4
+…*
 
-851.211
-5 Es gelten folgende Abweichungen von den SKOS-Richtlinien: *
+4…*
+5 Es gelten folgende Ausnahmen von den SKOS-Richtlinien: *
 
 a)
 
@@ -155,7 +156,11 @@ Die Finanzierung der Kosten von Urlaubs- oder Erholungsaufenthalten erfolgt
 in der Regel über Fonds und Stiftungen.
 b) * Die in den SKOS-Richtlinien vorgesehene automatische Teuerungsanpassung
 kommt nicht zur Anwendung.
+4
+
+851.211
 c)
+
 Sofern die Benützung eines Motorfahrzeuges nicht beruflich oder krankheitsbedingt zwingend erforderlich ist, werden die Betriebskosten in Abzug gebracht. Liegen solche Gründe vor, entfällt der Abzug. Ein durch Dritte zur Verfügung gestelltes Motorfahrzeug gilt als Naturalleistung, die ohne Vorliegen
 der erwähnten zwingenden Gründe als eigene Mittel angerechnet wird.
 d) * …
@@ -173,13 +178,22 @@ decken sind.
 Vermögenswerte beziehungsweise Güter, auf die ein Eigentumsanspruch besteht, sowie realisierbare Versicherungs- und Vorsorgeansprüche. Leistungen aus Genugtuung und Integritätsentschädigung gelten nur soweit als Vermögen, als sie die in
 Art. 11 Abs. 1 lit. c des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 1) enthaltenen
 Vermögensfreigrenzen überschreiten. *
-4 Der Vermögensfreibetrag pro Person beträgt Fr. 1'500.–, maximal aber Fr. 4'500.–
+4
+Der Vermögensfreibetrag pro Person beträgt Fr. 1'500.–, maximal aber Fr. 4'500.–
 pro Unterstützungseinheit gemäss § 32 Abs. 3. *
 § 12
 
-Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche Beziehung
+Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche
+Beziehung
 1 Einer unterstützten Person, die in einer stabilen, eheähnlichen Beziehung lebt, werden die finanziellen Mittel der Partnerin oder des Partners ganz oder teilweise angerechnet, sofern nicht glaubhaft gemacht werden kann, dass die Beziehung keinen eheähnlichen Charakter aufweist. Beim Umfang der anzurechnenden finanziellen Mittel
 ist den konkreten Umständen, insbesondere bestehenden Verpflichtungen, angemessen Rechnung zu tragen.
+2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
+a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
+b)
+ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
+c)
+auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
+anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 
 1)
 
@@ -188,22 +202,13 @@ SR 831.30
 5
 
 851.211
-2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
-
-a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
-b)
-ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
-c)
-auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
-anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 § 13
 Entschädigung für die Haushaltsführung *
 1 Ist eine in Wohn- und Lebensgemeinschaft lebende unterstützte Person in der
 Lage, den Haushalt für eine oder mehrere Personen, die nicht unterstützt werden, zu
 führen, wird ihr ein Betrag als Haushaltsentschädigung – ungeachtet einer effektiven
 Auszahlung – als eigene Mittel angerechnet. *
-2
-Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
+2 Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
 sich nach den SKOS-Richtlinien. Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Person und die erwartete Arbeitsleistung zu berücksichtigen. *
 3 Übernimmt die unterstützte Person zusätzlich die Betreuung von einem oder mehreren Kindern der nicht unterstützten Person, ist der Betrag an die unterstützte Person
 im Rahmen der finanziellen Leistungsfähigkeit mindestens zu verdoppeln. *
@@ -224,6 +229,11 @@ die obligatorische Krankenpflegeversicherung.
 Der den Richtwert übersteigende Betrag kann mit laufenden Leistungen verrechnet
 werden.
 3 In begründeten Fällen kann vom Richtwert abgewichen werden.
+§ 15b * Wohnungsmietzins
+1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
+des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
+2 Die Richtlinien sind periodisch zu überprüfen.
+3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 
 1)
 
@@ -232,11 +242,6 @@ werden.
 SAR 837.211
 
 851.211
-§ 15b * Wohnungsmietzins
-1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
-des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
-2 Die Richtlinien sind periodisch zu überprüfen.
-3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 § 16
 Therapieeinrichtungen (§ 15 SPG); Kostengutspracheverfahren
 1 Das Gesuch um Kostengutsprache erfolgt schriftlich und muss sämtliche zur Beurteilung der Kostenübernahme des Aufenthalts in einer Therapieeinrichtung erforderlichen Angaben über die persönlichen und wirtschaftlichen Verhältnisse samt den
@@ -258,17 +263,20 @@ mehrere Bewilligungsvoraussetzungen gemäss § 15 Abs. 2 SPG nicht mehr erfüllt
 sind.
 3 Das Departement Gesundheit und Soziales führt eine Liste der anerkannten Therapieeinrichtungen und berät die zuständigen Behörden.
 4 Zuständig für die Anerkennung im Einzelfalls gemäss § 15 Abs. 4 SPG ist das Departement Gesundheit und Soziales.
-
-7
-
-851.211
-§ 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den Zuständigkeiten gemäss § 17a SPG
+§ 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den
+Zuständigkeiten gemäss § 17a SPG
 1 Von der Zuständigkeit des Kantons gemäss § 17a Abs. 1 SPG kann im Einzelfall abgewichen werden, insbesondere
 a)
 zur Zusammenführung von Familienmitgliedern mit unterschiedlichem Aufenthaltsstatus,
 b)
 wenn der Aufenthalt in der Gemeinde aus schulischen Gründen angezeigt ist.
-2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzelfall abgewichen werden, insbesondere
+
+7
+
+851.211
+2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzel-
+
+fall abgewichen werden, insbesondere
 a)
 wenn der Bund dem Kanton Personen zuweist, die bereits ein Aufenthaltsrecht
 haben,
@@ -290,17 +298,18 @@ eingeräumt.
 4 In Ausnahmefällen, insbesondere zur Unterbringung von Familien oder auf ausdrücklichen Wunsch der Gemeinde, können Zuweisungen auch über der Aufnahmequote erfolgen. Die Gemeinde ist vorgängig anzuhören.
 § 17d * Kostenpauschale für Ersatzvornahmen
 1 Die Kostenpauschale für Ersatzvornahmen beträgt Fr. 90.– pro Person und Tag. *
-
-8
-
-851.211
 § 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
 1 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
 Verpflegung:
 a) * für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 8.–
 b) * für Kinder bis zum vollendeten 16. Altersjahr Fr. 7.50
 c) * …
+
+8
+
+851.211
 2 Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darüber
+
 hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
 3 Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein Kleidergeld
 von Fr. 60.– pro Quartal und Person ausgerichtet.
@@ -457,38 +466,53 @@ weiterzuleiten. Sie können gestützt auf die Daten Auswertungen zum Zweck der P
 3. Rückerstattung
 § 20
 
-Voraussetzungen, Umfang und Ausnahmen
-(§ 20 SPG)
+Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
+(§§ 20 und 21 SPG) *
 1 Bessere wirtschaftliche Verhältnisse liegen vor, wenn Vermögen vorhanden ist, Vermögen gebildet wird oder Vermögen gebildet werden könnte.
 2 Ein Vermögensfreibetrag von Fr. 5'000.– für eine Person, jedoch höchstens
 Fr. 15'000.– für eine Unterstützungseinheit gemäss § 32 Abs. 3 ist zu gewähren. Bei
 Leistungen aus Genugtuung und Integritätsentschädigungen ist eine Rückerstattung
 nur soweit zulässig, als die in Art. 11 Abs. 1 lit. c ELG enthaltenen Vermögensfreigrenzen überschritten werden. *
-3 Die Rückerstattung aus Einkommen erfolgt auf der Basis des sozialen Existenzminimums (Grundbedarf für den Lebensunterhalt, Wohnkosten, situationsbedingte Leistungen) zuzüglich Einkommensfreibetrag gemäss § 20a und Integrationszulage gemäss § 20b mit einem Zuschlag von 20 % und erweitert um die Auslagen für Steuern,
-Unterhaltsverpflichtungen und Darlehenstilgung. *
-4 Die an Minderjährige und Volljährige in Ausbildung bis zum vollendeten 20. Altersjahr ausgerichteten Leistungen unterliegen nicht der Rückerstattungspflicht. *
-
-4. Massnahmen der sozialen Prävention
-4.1. Massnahmen zur wirtschaftlichen Verselbstständigung
-§ 20a * Einkommensfreibetrag
-1 Auf Einkommen von unterstützten Personen aus dem ersten Arbeitsmarkt wird ein
-Einkommensfreibetrag gewährt.
-2 Der Einkommensfreibetrag wird nach Massgabe des Arbeitspensums gewährt. Bei
-einer Vollzeitbeschäftigung beträgt er Fr. 400.– pro Monat.
-3
-Auszubildende haben Anspruch auf die Hälfte des Einkommensfreibetrags.
-§ 20b * Integrationszulage
-1 Unterstützte Personen, die sich besonders um ihre soziale und/oder berufliche Integration bemühen, haben Anspruch auf eine Integrationszulage.
+2bis Ausgelöstes Guthaben der gebundenen Altersvorsorge darf nicht zur Rückerstattung herangezogen werden. *
+3 Für die Rückerstattung aus Einkommen gelten folgende Ausnahmen und Präzisierungen: *
+a) * Als monatliche Rückerstattung aus Einkommen ist höchstens die Hälfte der ermittelten Differenz zwischen dem aktuellen Einkommen und dem anrechenbaren Bedarf einzufordern. Der anrechenbare Bedarf berechnet sich auf der Basis
+des doppelten Grundbedarfs für den Lebensunterhalt, der effektiven Wohnkosten und der medizinischen Grundversorgung. Er wird erweitert um die Auslagen für Steuern, Versicherungen, Unterhaltsbeiträge, Krankheitskosten,
+Schuldzinsen und Schuldentilgung sowie weitere begründete Auslagen nach effektivem Aufwand.
+b) * Die Rückzahlungen aus Einkommen sind auf eine zumutbare Dauer zu begrenzen.
 
 13
 
 851.211
-2 Als Integrationsbemühungen gelten bei Nachweis durch die unterstützte Person na-
+4 Zu den rückerstattungspflichtigen Leistungen und Personen gelten folgende Aus-
 
-mentlich das Absolvieren einer Ausbildung oder eines Praktikums, die Teilnahme an
+nahmen und Präzisierungen: *
+a) * Die zugunsten von Minderjährigen und Volljährigen in Erstausbildung bis zum
+vollendeten 25. Altersjahr ausgerichteten Leistungen unterliegen nicht der
+Rückerstattungspflicht.
+b) * Neben den Leistungen zur Förderung der beruflichen und sozialen Integration
+sind zusätzlich Einarbeitungszuschüsse sowie die für eine Arbeitsleistung ausgerichtete Sozialhilfe und allfällig damit verbundene Sozialversicherungsbeiträge von der Rückerstattungspflicht ausgenommen.
+c) * Leistungen zur Deckung der Prämien für die obligatorische Krankenversicherung, die zusätzlich zur individuellen Prämienverbilligung (IPV) geleistet wurden, sowie Leistungen, die aus Gründen einer Behinderung ergänzend zur Gesundheitsversorgung der materiellen Grundsicherung geleistet wurden, unterliegen der Rückerstattungspflicht.
+5 Zur Förderung der freiwilligen Rückerstattung ist bei Zustandekommen einer Vereinbarung grundsätzlich ein Drittel der Schuld zu erlassen. *
+
+4. Massnahmen der sozialen Prävention
+4.1. Massnahmen zur wirtschaftlichen Verselbstständigung
+§ 20a * Einkommensfreibetrag
+1
+Auf Einkommen von unterstützten Personen aus dem ersten Arbeitsmarkt wird ein
+Einkommensfreibetrag gewährt.
+2 Der Einkommensfreibetrag wird nach Massgabe des Arbeitspensums gewährt. Bei
+einer Vollzeitbeschäftigung beträgt er Fr. 400.– pro Monat.
+3 Auszubildende haben Anspruch auf die Hälfte des Einkommensfreibetrags.
+§ 20b * Integrationszulage
+1 Unterstützte Personen, die sich besonders um ihre soziale und/oder berufliche Integration bemühen, haben Anspruch auf eine Integrationszulage.
+2 Als Integrationsbemühungen gelten bei Nachweis durch die unterstützte Person namentlich das Absolvieren einer Ausbildung oder eines Praktikums, die Teilnahme an
 Arbeits- und Beschäftigungsprogrammen, regelmässige Einsätze in der Freiwilligenarbeit sowie eine über das übliche Mass hinausgehende Nachbarschaftshilfe.
 3 Die Integrationszulage wird nach Massgabe des Arbeitspensums gewährt. Bei einer
 Vollzeitbeschäftigung beträgt sie Fr. 200.– pro Monat.
+
+14
+
+851.211
 § 20c * Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
 1 Die Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
 beträgt Fr. 550.– pro Unterstützungseinheit und Monat. Sind Personen gemäss § 20a
@@ -504,11 +528,30 @@ Abs. 3 Teil der Unterstützungseinheit, beträgt die Obergrenze Fr. 650.– pro 
 § 22
 Anspruchsberechtigung; Einkünfte und Grenzbeträge (§ 27 SPG)
 1 Für die Berechnung der voraussichtlichen Halbjahreseinkünfte gilt § 11 sinngemäss.
-2 Für die Berechnung des Grenzbetrags für die Halbjahreseinkünfte gelten die jeweils
-gültigen Ansätze gemäss Art. 10 Abs. 1 ELG. Für Kinder gilt jedoch durchwegs der
-Ansatz des Ergänzungsleistungsgesetzes für den Lebensbedarf ab dem dritten Kind. *
+1bis 18 % des Reinvermögens sind zusätzlich als halbjährliche Einkünfte hinzuzurechnen. *
+1ter Es wird ein Einkommensfreibetrag nach Massgabe des Arbeitspensums gewährt.
+Bei einer Vollzeitbeschäftigung beträgt dieser für den zur Hauptsache betreuenden
+Elternteil Fr. 150.– pro Monat und für den anderen Elternteil Fr. 300.– pro Monat. *
+2
+Für die Berechnung des Grenzbetrags für die Halbjahreseinkünfte gilt die Hälfte der
+jeweils gültigen Ansätze gemäss Art. 10 Abs. 1 ELG. Für Kinder gilt jedoch durchwegs die Hälfte des Ansatzes des Ergänzungsleistungsgesetzes für den Lebensbedarf
+ab dem dritten Kind. Junge Erwachsene zwischen dem 19. und dem 25. Altersjahr
+werden in der Bemessung berücksichtigt, wenn eine Unterstützung durch die Eltern
+gemäss § 9 Abs. 3 lit. a des Gesetzes zum Bundesgesetz über die Krankenversicherung
+(KVGG) vom 15. Dezember 2015 1) anzunehmen ist. *
+2bis Die anerkannten Ausgaben gemäss Art. 10 Abs. 3 lit. a, d und f ELG sind als Zuschlag bei der Berechnung des Grenzbetrags für die Halbjahreseinkünfte zu berücksichtigen. *
+2ter Die zu erwartenden Einkommenssteuern sind als Zuschlag bei der Berechnung des
+Grenzbetrags für die Halbjahreseinkünfte zu berücksichtigen. *
 3 Der Grenzbetrag für das Vermögen ist überschritten, wenn steuerbares Vermögen
 vorhanden ist.
+
+1)
+
+SAR 837.200
+
+15
+
+851.211
 § 23
 Verfahren (§ 28 SPG)
 1 Dem Gesuch um Elternschaftsbeihilfe sind insbesondere beizulegen:
@@ -520,10 +563,6 @@ c)
 Angaben zu den familiären und persönlichen Verhältnissen der Anspruchsberechtigten;
 d)
 Angaben über die Betreuungssituation des Kindes.
-
-14
-
-851.211
 § 24
 Härtefall (§ 28 SPG)
 1 Als Härtefall, der eine Verlängerung der Leistungen bis zu maximal 24 Monaten
@@ -557,59 +596,103 @@ die Einkünfte um 20 %.
 geringfügig, kann die Gebühr angemessen reduziert werden. *
 3…*
 
-15
+16
 
 851.211
 4.4. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 27
 Anspruchsberechtigung; Grenzbeträge (§ 33 SPG) *
-1 Anspruch auf Bevorschussung von Unterhaltsbeiträgen besteht, wenn sowohl das
-Reinvermögen gemäss steuerrechtlichen Vorgaben als auch die voraussichtlichen Jahreseinkünfte unter den folgenden Grenzbeträgen liegen: *
+1 Die Grenzbeträge gemäss Absatz 1bis beruhen auf dem Landesindex der Konsumentenpreise des Bundesamtes für Statistik (Basis Dezember 2015 = 100,0 Punkte).
+Massgebend für eine Änderung der Grenzbeträge ist der September-Index. Die Änderung erfolgt per 1. Januar des Folgejahrs, wenn zwischen dem September-Index des
+laufenden Jahres und dem für die letzte Grenzbetragsänderung massgebenden September-Index ein Unterschied von mindestens 1 % besteht. Das Departement Gesundheit und Soziales teilt den Gemeinden jeweils die massgebenden Grenzbeträge
+mit. 1) *
+a) * …
+b) * …
+c) * …
+d) * …
+1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszugehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 =
+100,0 Punkte): *
 a)
-Beim nicht unterhaltsbeitragspflichtigen, allein stehenden Elternteil:
-1. * Reinvermögen: Fr. 50'747.– zuzüglich Fr. 10'150.– für jedes unterhaltsberechtigte Kind
-2. * Voraussichtliche Jahreseinkünfte: Fr. 39'770.– zuzüglich Fr. 10'465.– für
-jedes unterhaltsberechtigte Kind
-b) * Beim nicht unterhaltsbeitragspflichtigen, verheirateten oder in einer stabilen
+Beim nicht unterhaltsbeitragspflichtigen, alleinstehenden Elternteil:
+1.
+Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
+2.
+Voraussichtliche Jahreseinkünfte: Fr. 38'300.– zuzüglich Fr. 10'100.– für
+jedes unterhaltsberechtigte Kind.
+b)
+Beim nicht unterhaltsbeitragspflichtigen, verheirateten oder in einer stabilen
 eheähnlichen Beziehung gemäss § 12 Abs. 2 lebenden Elternteil und seinem
 Eheteil beziehungsweise seiner Partnerin oder seinem Partner:
-1. * Reinvermögen: Fr. 101'496.– zuzüglich Fr. 10'150.– für jedes unterhaltsberechtigte Kind, Fr. 10'150.– für jedes Kind des Eheteils beziehungsweise der Partnerin oder des Partners, wenn es unter dessen oder deren
-Obhut steht
-2. * Voraussichtliche Jahreseinkünfte: Fr. 55'468.– zuzüglich Fr. 10'465.– für
-jedes unterhaltsberechtigte Kind, Fr. 10'465.– für jedes Kind des Eheteils
-beziehungsweise der Partnerin oder des Partners, wenn es unter dessen
-oder deren Obhut steht, oder bei geleisteten Unterhaltszahlungen
-c)
-Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
-1. * Reinvermögen: Fr. 50'747.– zuzüglich Fr. 10'150.– für jedes unterhaltsberechtigte Kind
-2. * Voraussichtliche Jahreseinkünfte: Fr. 31'397.– zuzüglich Fr. 10'465.– für
-jedes unterhaltsberechtigte Kind
-d) * Beim minderjährigen Kind, wenn es nicht im Haushalt des obhutsberechtigten
-Elternteils wohnt, sowie beim volljährigen Kind, wenn es nicht bei einem Elternteil wohnt:
-1. * Reinvermögen: Fr. 20'299.–
-2. * Voraussichtliche Jahreseinkünfte: Fr. 15'699.–
-2…*
-3 Die Grenzbeträge gemäss Absatz 1 beruhen auf einem Indexstand der Konsumentenpreise des Bundesamtes für Statistik von 101,8 Punkten (Stand September 2015;
-Basis Dezember 2005 = 100,0 Punkte). Sie verändern sich per 1. Januar des folgenden
-Jahres aufgrund der Veränderung des Landesindexes der Konsumentenpreise des laufenden Jahres, wenn diese mindestens 1 % beträgt. Grundlage für die Berechnung bildet der September-Index des laufenden Jahres. Das Departement Gesundheit und Soziales teilt den Gemeinden jeweils die massgebenden Grenzbeträge mit 1). *
+1.
+Reinvermögen: Fr. 69'000.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind, Fr. 6'900.– für jedes Kind des Eheteils beziehungsweise
+der Partnerin oder des Partners, wenn es unter deren oder dessen Obhut
+steht,
+2.
+Voraussichtliche Jahreseinkünfte: Fr. 53'500.– zuzüglich Fr. 10'100.– für
+jedes unterhaltsberechtigte Kind, Fr. 10'100.– für jedes Kind des Eheteils
+beziehungsweise der Partnerin oder des Partners, wenn es unter deren
+oder dessen Obhut steht, oder bei geleisteten Unterhaltszahlungen.
+
 1)
 
-16
+Die aktuellen Grenzbeträge sind im Handbuch Soziales einsehbar
+https://www.ag.ch/alimentenbevorschussung/anspruchsvoraussetzungen.
 
-Die aktuellen Grenzbeträge sind unter https://www.ag.ch/de/dgs/gesellschaft/soziales/oeffentlichesozialhilfe/alimenteundinkassohilfe/AlimenteundInkassohilfe.jsp einsehbar.
+unter
+
+17
 
 851.211
-4 Zu den Jahreseinkünften gehören namentlich das Erwerbseinkommen abzüglich ge-
+c)
 
-leisteter Sozialversicherungsbeiträge des Elternteils, des Eheteils und des Kindes,
-Kinderzulagen, Leistungen von privaten und öffentlich-rechtlichen Versicherungen
-des Elternteils, des Eheteils und des Kindes, Vermögenserträge sowie erhältliche familienrechtliche Unterhaltsbeiträge ohne die Kinderunterhaltsbeiträge, um deren Bevorschussung nachgesucht wird. Nicht zu berücksichtigen sind öffentliche Sozialhilfeleistungen, andere Leistungen nach dem SPG, freiwillige Zuwendungen Dritter und
-Stipendien. *
+Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
+1.
+Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
+2.
+Voraussichtliche Jahreseinkünfte: Fr. 30'300.– zuzüglich Fr. 10'100.– für
+jedes unterhaltsberechtigte Kind.
+Beim minderjährigen Kind, wenn es nicht im Haushalt des obhutsberechtigten
+Elternteils wohnt, sowie beim volljährigen Kind, wenn es nicht bei einem Elternteil wohnt:
+1.
+Reinvermögen: Fr. 13'800.–,
+2.
+Voraussichtliche Jahreseinkünfte: Fr. 15'100.–.
+
+d)
+
+2…*
+3…*
+4 Zu den Jahreseinkünften gehört das Erwerbseinkommen unter Berücksichtigung der
+
+folgenden Beträge: *
+a) * zuzüglich Familienzulagen,
+b) * zuzüglich Leistungen von privaten und öffentlich-rechtlichen Versicherungen
+des Elternteils, seines Eheteils beziehungsweise seiner Partnerin oder seinem
+Partner gemäss § 12 Abs. 2 und des Kindes,
+c) * zuzüglich Vermögenserträge,
+d) * zuzüglich erhältliche familienrechtliche Unterhaltsbeiträge ohne die Kinderunterhaltsbeiträge, um deren Bevorschussung nachgesucht wird,
+e) * abzüglich Berufsauslagen,
+f) * abzüglich Ausgaben für die ausgewiesene und notwendige familienergänzende
+Kinderbetreuung unter Anrechnung der Unterstützungsbeiträge gemäss dem
+Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG) vom 12. Januar 2016 1),
+g) * abzüglich Einkommensfreibetrag nach Massgabe des Arbeitspensums. Bei einer Vollzeitbeschäftigung beträgt dieser Fr. 300.– pro Monat,
+h) * abzüglich geleisteter Sozialversicherungsbeiträge sowie Prämien der obligatorischen Krankenpflegeversicherung des Elternteils, seines Eheteils beziehungsweise seiner Partnerin oder seinem Partner gemäss § 12 Abs. 2 und des Kindes.
+4bis Nicht zu berücksichtigen sind öffentliche Sozialhilfeleistungen, andere Leistungen
+gemäss SPG, freiwillige Zuwendungen Dritter, Stipendien, Prämienverbilligungen
+und Ergänzungsleistungen. *
 5 Ist das Kind in einem Heim, einer Anstalt oder einer Pflegefamilie untergebracht,
-erfolgt die Bevorschussung innerhalb der in Absatz 1 festgelegten Grenzen nur bis
-zum Betrag, der zur Deckung des Kostgeldes einschliesslich der erforderlichen Nebenauslagen notwendig ist.
+erfolgt die Bevorschussung innerhalb der in den Absätzen 1 und 1bis festgelegten
+Grenzen nur bis zum Betrag, der zur Deckung des Kostgeldes einschliesslich der erforderlichen Nebenauslagen notwendig ist. *
 6 Auf volljährige Kinder bis zum vollendeten 20. Altersjahr, die im Haushalt des nicht
-unterhaltsbeitragspflichtigen Elternteiles leben, finden Absatz 1 lit. a, b oder c Anwendung. *
+unterhaltsbeitragspflichtigen Elternteils leben, finden die Absätze 1 und 1 bis lit. a, b
+oder c Anwendung. *
+1)
+
+18
+
+SAR 815.300
+
+851.211
 § 28
 Höhe der Bevorschussung (§ 35 SPG)
 1 Übersteigen die Jahreseinkünfte zuzüglich die aus einem Rechtstitel zu bevorschussenden Unterhaltsbeiträge den gemäss § 27 Abs. 1 dieser Verordnung massgebenden Grenzbetrag, so entspricht die Bevorschussung der Differenz zwischen dem
@@ -634,13 +717,7 @@ ist.
 2 Das Gesuch um Bevorschussung von Unterhaltsbeiträgen ist durch die gesetzliche
 Vertretung beziehungsweise das volljährige Kind zu stellen. *
 3 Die Gemeinde teilt dem unterhaltsbeitragspflichtigen Elternteil schriftlich den Übergang des Forderungsrechts auf die Gemeinde mit und hält ihn zur Zahlung der bevorschussten Unterhaltsbeiträge an die Gemeinde an.
-
-17
-
-851.211
-4 Die Auszahlung der Bevorschussung erfolgt an die gesetzliche Vertretung bezie-
-
-hungsweise das volljährige Kind. Bei Vorliegen besonderer Umstände kann die Auszahlung ausnahmsweise direkt an das minderjährige Kind oder an Dritte erfolgen. *
+4 Die Auszahlung der Bevorschussung erfolgt an die gesetzliche Vertretung beziehungsweise das volljährige Kind. Bei Vorliegen besonderer Umstände kann die Auszahlung ausnahmsweise direkt an das minderjährige Kind oder an Dritte erfolgen. *
 5 Die Gemeinde hat von Amtes wegen jährlich mindestens einmal den Anspruch auf
 Bevorschussung zu überprüfen.
 
@@ -650,7 +727,11 @@ Beschäftigungsprogramme (§ 41 SPG)
 1 Die Finanzierung der Teilnahme an einem Beschäftigungsprogramm setzt voraus,
 dass es die Lebensqualität durch eine geordnete Tagesstruktur verbessert und ein erwünschtes soziales Verhalten unterstützt. Soweit möglich ist eine erneute berufliche
 Eingliederung anzustreben.
-2 Von der Rückerstattungspflicht sind nebst den Programmkosten auch die Sozialversicherungsbeiträge und die während der Programmdauer als Lohn ausgerichtete Sozialhilfe ausgenommen.
+2…*
+
+19
+
+851.211
 § 30a * Einarbeitungszuschüsse; Dauer und Höhe, Modalitäten (§ 41b SPG)
 1 Einarbeitungszuschüsse werden für längstens sechs Monate ausgerichtet, in begründeten Ausnahmefällen für längstens zwölf Monate.
 2 Die Einarbeitungszuschüsse betragen für den 1. und 2. Monat maximal 60 %, für
@@ -660,7 +741,7 @@ zusammen mit einer Bestätigung des Arbeitgebers vor Antritt des Arbeitsverhält
 4…*
 5 Einarbeitungszuschüsse werden an Arbeitgebende ausbezahlt. Diese entrichten den
 Arbeitnehmenden von Anfang an einen branchen- und marktüblichen Lohn. Einarbeitungszuschüsse werden nur für unbefristet abgeschlossene Arbeitsverträge gewährt.
-6 Einarbeitungszuschüsse sind nicht rückerstattungspflichtig.
+6…*
 7…*
 
 5. Behörden
@@ -668,10 +749,6 @@ Arbeitnehmenden von Anfang an einen branchen- und marktüblichen Lohn. Einarbeit
 Auskunft und Aktenherausgabe (§ 46 SPG)
 1 Mit der Auskunftserteilung im Rahmen der Amtshilfe können die entsprechenden
 Unterlagen in Kopie herausgegeben werden.
-
-18
-
-851.211
 § 31a * Kanton; Aufgaben der Gemeinden (§ 42 Abs. 3 SPG)
 1 Der Kantonale Sozialdienst übernimmt im Auftrag und auf Gesuch einer Gemeinde
 a)
@@ -684,44 +761,42 @@ c) * im Rahmen des Aussendiensts die Sachverhaltsabklärung vor Ort bei Sozialhi
 3 Der Kantonale Sozialdienst schliesst mit der Gemeinde, welche einen entsprechenden Auftrag erteilt, eine Leistungsvereinbarung gegen kostendeckende Entschädigung
 ab.
 
+20
+
+851.211
 6. Kostentragung und Kostenteilung
 § 32
 Definitionen (§ 47 SPG) *
-1 Als Fall gemäss § 47 Abs. 3 SPG (kostenintensiver Sozialhilfefall) gilt die Ausrichtung von Leistungen gemäss § 47 Abs. 1 lit. a, b und e SPG an eine Person oder eine
-Unterstützungseinheit innerhalb eines Kalenderjahres. *
+1 Als Fall gemäss § 47 Abs. 3 SPG (kostenintensiver Sozialhilfefall) gilt die Ausrichtung von Leistungen gemäss § 47 Abs. 1 lit. a, b und e SPG an eine Person beziehungsweise eine Unterstützungseinheit innerhalb eines Kalenderjahres. *
 2 Als Nettokosten gemäss § 47 Abs. 3 SPG gelten die innerhalb eines Kalenderjahres
 ausgerichteten Leistungen gemäss § 47 Abs. 1 lit. a, b und e SPG abzüglich der im
 gleichen Zeitraum eingegangenen Zahlungen, insbesondere Rückerstattungen, Rückzahlungen oder Kostenersatz. *
-3 Als Unterstützungseinheit gelten Ehepaare sowie Familien im gleichen Haushalt.
-Nicht zur Unterstützungseinheit gehören insbesondere volljährige Kinder mit eigenem Unterstützungsbudget, Personen in einer Wohn- und Lebensgemeinschaft sowie
-Einzelpersonen im Haushalt einer Unterstützungseinheit. *
+3 Als Unterstützungseinheit gelten Einzelpersonen, Ehepaare sowie Familien im gleichen Haushalt. In Bezug auf einen kostenintensiven Sozialhilfefall gemäss Absatz 1
+sind Eltern und deren fremdplatzierte minderjährige Kinder einer Unterstützungseinheit gleichgestellt, sofern deren Unterstützungswohnsitze in derselben Gemeinde liegen. Nicht zur Unterstützungseinheit gehören insbesondere volljährige Kinder mit eigenem Unterstützungsbudget, Personen in einer Wohn- und Lebensgemeinschaft sowie Einzelpersonen im Haushalt einer Unterstützungseinheit. *
 § 33
 Kostenintensive Sozialhilfefälle; Verfahren *
 1 Die Gemeinde meldet Fälle gemäss § 47 Abs. 3 SPG spätestens bis zum 31. März
 des Folgejahres dem Kantonalen Sozialdienst auf dem von diesem zur Verfügung gestellten Formular. *
 2 Die Gemeinde meldet nachträgliche Rückerstattungen gemäss § 47 Abs. 4 SPG umgehend, jedoch spätestens bis zum 31. März des Folgejahres, dem Kantonalen Sozialdienst auf dem von diesem zur Verfügung gestellten Formular. *
 3 Der Kantonale Sozialdienst überprüft die Angaben und verifiziert sie gegebenenfalls. Er kann die abrechnungsrelevante Fallführung kontrollieren. *
-
-19
-
-851.211
-4 Der Kantonale Sozialdienst berechnet aufgrund der gemeldeten Fälle den Finanzie-
-
-rungsanteil der einzelnen Gemeinden und stellt ihnen diesen in Rechnung. Er leitet
+4 Der Kantonale Sozialdienst berechnet aufgrund der gemeldeten Fälle den Finanzierungsanteil der einzelnen Gemeinden und stellt ihnen diesen in Rechnung. Er leitet
 die eingegangenen Zahlungen, abzüglich des Anteils für den Vollzugsaufwand gemäss § 47 Abs. 6 SPG, an die beitragsberechtigten Gemeinden gemäss § 47 Abs. 3
 SPG weiter. *
 5…*
 § 34
-
-Kostentragung durch den Kanton; Verfahren
-(§ 51 SPG)
-1 Für Flüchtlinge gilt § 47 Abs. 2 SPG sinngemäss, solange der Bund dem Kanton
+Kostentragung durch den Kanton; Verfahren (§ 51 SPG)
+1
+Für Flüchtlinge gilt § 47 Abs. 2 SPG sinngemäss, solange der Bund dem Kanton
 Abgeltungen leistet. *
-2
-Für die vom Kanton gemäss § 51 Abs. 1 lit. b, c und d SPG voll zu vergütenden
+2 Für die vom Kanton gemäss § 51 Abs. 1 lit. b, c und d SPG voll zu vergütenden
 Sozialhilfekosten stellen die Gemeinden dem Kantonalen Sozialdienst vierteljährlich
 innert 60 Tagen nach Quartalsende Rechnung. *
+
+21
+
+851.211
 3 Die Gemeinde ist verpflichtet, jene Fälle, in denen der Kanton die Kosten trägt, dem
+
 Kantonalen Sozialdienst umgehend zu melden. Dieser stellt für die Meldung ein entsprechendes Formular zur Verfügung. Meldepflichtig sind insbesondere geleistete
 Unterstützungen an:
 a)
@@ -754,9 +829,6 @@ die Finanzierung unter Einbezug von Ansprüchen gegenüber Dritten anderweitig n
 
 …
 
-20
-
-851.211
 8. Rechtsschutz
 § 39
 Zuständigkeiten
@@ -768,6 +840,10 @@ b)
 Rückerstattungen gemäss § 21 Abs. 4 SPG;
 c) * Streitigkeiten zwischen Gemeinden beziehungsweise einer Gemeinde und dem
 Kantonalen Sozialdienst im Bereich der kostenintensiven Sozialhilfefälle gemäss § 47 Abs. 3 SPG;
+
+22
+
+851.211
 d) * Streitigkeiten zwischen Gemeinden im Bereich des Kostenersatzes gemäss § 53
 SPG;
 e)
@@ -790,23 +866,22 @@ Entscheide, die gestützt auf die Bestimmungen des SPG und der SPV ergehen. *
 9. Übergangs- und Schlussbestimmungen
 § 41
 Übergangsrecht (§ 60 SPG)
-1 Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung im Sinne von § 60 Absatz 4 SPG richtet sich materiell nach den §§ 7
+1
+Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung im Sinne von § 60 Absatz 4 SPG richtet sich materiell nach den §§ 7
 beziehungsweise 20 ff. SPG. Die Zuständigkeit liegt beim Kantonalen Sozialdienst.
 Die Gemeinde, welche Zahlungen erhält, auf die der Kanton Anspruch hat, meldet
 diese dem Kanton.
-
-21
-
-851.211
 2 Nach Ablauf der Übergangsfrist von 5 Jahren übergibt der Kantonale Sozialdienst
-
 die Akten der jeweils zuständigen Gemeinde. Verfahren, in denen der Kantonale Sozialdienst im Zeitpunkt des Übergangs bereits verfügt hat beziehungsweise die prozessual rechtshängig, aber noch nicht rechtskräftig sind, werden vom Kantonalen Sozialdienst zu Ende betreut.
 § 41a * Übergangsrecht der Änderung vom 4. August 2004
 1 Die §§ 19a–19e gelten auch für die Nothilfe an Personen, auf deren Asylgesuch vor
 dem Inkrafttreten dieser Bestimmungen nicht eingetreten wurde.
+
+23
+
+851.211
 § 41b * Übergangsrecht der Änderung vom 4. November 2015
-1
-Die im Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2015 in einer
+1 Die im Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2015 in einer
 Gemeinde untergebrachten Personen bleiben weiterhin in deren Zuständigkeit, auch
 wenn die Gemeinde damit mehr Personen unterbringt, als sie gemäss Aufnahmequote
 verpflichtet ist. In diesem Fall werden keine neuen Zuweisungen vorgenommen.
@@ -825,21 +900,6 @@ und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürs
 Änderung bisherigen Rechts (§ 61 SPG)
 1 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-
-1)
-
-2)
-3)
-
-22
-
-AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S. 51,
-73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
-AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
-AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
-S. 70 (SAR 301.151)
-
-851.211
 § 44
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
@@ -853,11 +913,22 @@ HASLER
 Staatsschreiber
 PFIRTER
 
-23
+1)
+
+2)
+3)
+
+24
+
+AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S. 51,
+73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
+AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
+AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002 S.
+70 (SAR 301.151)
 
 851.211
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 26.05.2004
 26.05.2004
 26.05.2004
@@ -922,8 +993,6 @@ Beschluss
 25.05.2011
 25.05.2011
 25.05.2011
-
-24
 
 Inkrafttreten
 01.07.2004
@@ -1189,8 +1258,10 @@ AGS Fundstelle
 2011/3-36
 2011/3-36
 
+25
+
 851.211
-Beschluss
+Beschlussdatum
 16.11.2011
 16.11.2011
 30.05.2012
@@ -1397,6 +1468,8 @@ Anhang 1
 § 32 Abs. 1
 § 32 Abs. 2
 
+26
+
 Änderung
 geändert
 eingefügt
@@ -1533,10 +1606,8 @@ AGS Fundstelle
 2017/9-08
 2017/9-08
 
-25
-
 851.211
-Beschluss
+Beschlussdatum
 21.06.2017
 21.06.2017
 21.06.2017
@@ -1586,8 +1657,24 @@ Beschluss
 16.02.2022
 18.05.2022
 18.05.2022
-
-26
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
 
 Inkrafttreten
 31.12.2017
@@ -1637,8 +1724,26 @@ Inkrafttreten
 01.07.2021
 01.05.2022
 01.05.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2022
-01.07.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 § 32 Abs. 3
@@ -1688,8 +1793,26 @@ Element
 § 20c Abs. 1
 § 17e Abs. 1, lit. b)
 § 17e Abs. 1, lit. c)
+§ 22 Abs. 1bis
+§ 22 Abs. 1ter
+§ 22 Abs. 2
+§ 22 Abs. 2bis
+§ 22 Abs. 2ter
 § 26 Abs. 3
-§ 35
+§ 27 Abs. 1
+§ 27 Abs. 1, lit. a)
+§ 27 Abs. 1, lit. b)
+§ 27 Abs. 1, lit. c)
+§ 27 Abs. 1, lit. d)
+§ 27 Abs. 1bis
+§ 27 Abs. 3
+§ 27 Abs. 4
+§ 27 Abs. 4, lit. a)
+§ 27 Abs. 4, lit. b)
+§ 27 Abs. 4, lit. c)
+§ 27 Abs. 4, lit. d)
+§ 27 Abs. 4, lit. e)
+§ 27 Abs. 4, lit. f)
 
 Änderung
 eingefügt
@@ -1739,8 +1862,26 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2017/9-08
@@ -1792,6 +1933,169 @@ AGS Fundstelle
 2022/10-07
 2022/12-10
 2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+
+27
+
+851.211
+Beschlussdatum
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+
+28
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+§ 27 Abs. 4, lit. g)
+§ 27 Abs. 4, lit. h)
+§ 27 Abs. 4bis
+§ 27 Abs. 5
+§ 27 Abs. 6
+§ 35
+§ 2a
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 20
+§ 20 Abs. 2bis
+§ 20 Abs. 3
+§ 20 Abs. 3, lit. a)
+§ 20 Abs. 3, lit. b)
+§ 20 Abs. 4
+§ 20 Abs. 4, lit. a)
+§ 20 Abs. 4, lit. b)
+§ 20 Abs. 4, lit. c)
+§ 20 Abs. 5
+§ 30 Abs. 2
+§ 30a Abs. 6
+§ 32 Abs. 1
+§ 32 Abs. 3
+Anhang 1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+Name und Inhalt geändert
+
+AGS Fundstelle
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
 
 851.211
 Änderungstabelle - Nach Paragraph
@@ -1800,12 +2104,15 @@ Ingress
 Ingress
 Ingress
 § 1 Abs. 4
+§ 2a
 § 4 Abs. 1
 §7
 § 7 Abs. 1
 § 7 Abs. 2
 § 8 Abs. 3bis
 § 8 Abs. 3bis
+§ 10
+§ 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
@@ -1813,6 +2120,8 @@ Ingress
 § 10 Abs. 2bis
 § 10 Abs. 3
 § 10 Abs. 3
+§ 10 Abs. 4
+§ 10 Abs. 5
 § 10 Abs. 5
 § 10 Abs. 5, lit. b)
 § 10 Abs. 5, lit. d)
@@ -1855,31 +2164,31 @@ Ingress
 § 17f Abs. 2, lit. c), 1.
 § 17f Abs. 2, lit. c), 2.
 § 17f Abs. 2, lit. c), 2.
-§ 17f Abs. 2, lit. c), 3.
-§ 17f Abs. 2, lit. c), 4.
-§ 17f Abs. 2, lit. c), 4.
-§ 17f Abs. 2, lit. d)
-§ 17f Abs. 4, lit. b)
 
-Beschluss
+Beschlussdatum
 07.05.2008
 25.05.2011
 04.11.2015
 21.05.2008
+22.06.2022
 21.06.2017
 18.10.2017
 18.10.2017
 18.10.2017
 16.01.2019
 22.01.2020
+22.06.2022
 13.10.2004
 19.10.2016
+22.06.2022
 19.10.2016
 22.11.2006
 19.10.2016
 22.11.2006
 19.10.2016
+22.06.2022
 19.10.2016
+22.06.2022
 19.10.2016
 19.10.2016
 07.05.2008
@@ -1921,31 +2230,31 @@ Beschluss
 12.05.2021
 08.11.2017
 12.05.2021
-08.11.2017
-08.11.2017
-12.05.2021
-08.11.2017
-31.03.2021
 
 Inkrafttreten
 01.07.2008
 01.07.2011
 01.01.2016
 01.01.2009
+01.01.2023
 31.12.2017
 01.01.2018
 01.01.2018
 01.01.2018
 01.03.2019
 01.03.2020
+01.01.2023
 01.01.2005
 01.01.2017
+01.01.2023
 01.01.2017
 01.01.2007
 01.01.2017
 01.01.2007
 01.01.2017
+01.01.2023
 01.01.2017
+01.01.2023
 01.01.2017
 01.01.2017
 01.07.2008
@@ -1987,30 +2296,30 @@ Inkrafttreten
 01.07.2021
 01.01.2018
 01.07.2021
-01.01.2018
-01.01.2018
-01.07.2021
-01.01.2018
-01.01.2022
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 Titel geändert
 geändert
 geändert
 eingefügt
 aufgehoben
+Titel geändert
 geändert
 geändert
+aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
 geändert
 aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -2053,31 +2362,31 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
 
 AGS Fundstelle
 2008 S. 137
 2011/3-36
 2015/6-23
 2008 S. 470
+2022/13-01
 2017/9-08
 2017/9-19
 2017/9-19
 2017/9-19
 2019/1-05
 2020/1-12
+2022/13-01
 2004 S. 287
 2016/7-25
+2022/13-01
 2016/7-25
 2006 S. 306
 2016/7-25
 2006 S. 306
 2016/7-25
+2022/13-01
 2016/7-25
+2022/13-01
 2016/7-25
 2016/7-25
 2008 S. 137
@@ -2119,16 +2428,16 @@ AGS Fundstelle
 2021/07-09
 2017/9-26
 2021/07-09
-2017/9-26
-2017/9-26
-2021/07-09
-2017/9-26
-2021/12-16
 
-27
+29
 
 851.211
 Element
+§ 17f Abs. 2, lit. c), 3.
+§ 17f Abs. 2, lit. c), 4.
+§ 17f Abs. 2, lit. c), 4.
+§ 17f Abs. 2, lit. d)
+§ 17f Abs. 4, lit. b)
 § 17f Abs. 5, lit. a)
 § 17g
 § 17h
@@ -2156,10 +2465,20 @@ Element
 § 19e Abs. 1
 § 19e Abs. 2
 § 19e Abs. 2
+§ 20
 § 20 Abs. 2
 § 20 Abs. 2
+§ 20 Abs. 2bis
 § 20 Abs. 3
+§ 20 Abs. 3
+§ 20 Abs. 3, lit. a)
+§ 20 Abs. 3, lit. b)
 § 20 Abs. 4
+§ 20 Abs. 4
+§ 20 Abs. 4, lit. a)
+§ 20 Abs. 4, lit. b)
+§ 20 Abs. 4, lit. c)
+§ 20 Abs. 5
 § 20a
 § 20b
 § 20c
@@ -2176,30 +2495,20 @@ Element
 § 21b
 § 21b
 § 21b Abs. 1
+§ 22 Abs. 1bis
+§ 22 Abs. 1ter
 § 22 Abs. 2
-§ 26 Abs. 1
-§ 26 Abs. 2
-§ 26 Abs. 3
-§ 27
-§ 27 Abs. 1
-§ 27 Abs. 1, lit. a), 1.
-§ 27 Abs. 1, lit. a), 2.
-§ 27 Abs. 1, lit. b)
-§ 27 Abs. 1, lit. b), 1.
-§ 27 Abs. 1, lit. b), 2.
-§ 27 Abs. 1, lit. c), 1.
-§ 27 Abs. 1, lit. c), 2.
-§ 27 Abs. 1, lit. d)
-§ 27 Abs. 1, lit. d), 1.
-§ 27 Abs. 1, lit. d), 2.
-§ 27 Abs. 2
-§ 27 Abs. 3
-§ 27 Abs. 3
-§ 27 Abs. 4
+§ 22 Abs. 2
+§ 22 Abs. 2bis
 
-28
+30
 
-Beschluss
+Beschlussdatum
+08.11.2017
+08.11.2017
+12.05.2021
+08.11.2017
+31.03.2021
 31.03.2021
 04.11.2015
 04.11.2015
@@ -2227,10 +2536,20 @@ Beschluss
 11.05.2011
 07.05.2008
 11.05.2011
+22.06.2022
 26.11.2008
 21.06.2017
+22.06.2022
 19.10.2016
+22.06.2022
+22.06.2022
+22.06.2022
 30.05.2012
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
+22.06.2022
 19.10.2016
 19.10.2016
 19.10.2016
@@ -2247,28 +2566,18 @@ Beschluss
 26.05.2004
 19.10.2016
 30.05.2012
-26.11.2008
-22.11.2006
+18.05.2022
+18.05.2022
 26.11.2008
 18.05.2022
-22.11.2006
-26.11.2008
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-30.05.2012
-02.12.2015
-02.12.2015
-22.11.2006
-26.11.2008
-02.12.2015
-25.05.2011
+18.05.2022
 
 Inkrafttreten
+01.01.2018
+01.01.2018
+01.07.2021
+01.01.2018
+01.01.2022
 01.01.2022
 01.01.2016
 01.01.2016
@@ -2296,10 +2605,20 @@ Inkrafttreten
 01.08.2011
 01.07.2008
 01.08.2011
+01.01.2023
 01.01.2009
 31.12.2017
+01.01.2023
 01.01.2017
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2013
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2316,28 +2635,18 @@ Inkrafttreten
 01.07.2004
 01.01.2017
 01.01.2013
+01.01.2023
+01.01.2023
 01.01.2009
-01.01.2007
-01.01.2009
-01.07.2022
-01.01.2007
-01.01.2009
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2009
-01.01.2016
-01.07.2011
+01.01.2023
+01.01.2023
 
 Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2365,10 +2674,20 @@ eingefügt
 geändert
 geändert
 geändert
+Titel geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2385,28 +2704,18 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
+eingefügt
 
 AGS Fundstelle
+2017/9-26
+2017/9-26
+2021/07-09
+2017/9-26
+2021/12-16
 2021/12-16
 2015/6-23
 2015/6-23
@@ -2434,10 +2743,20 @@ AGS Fundstelle
 2011/3-28
 2008 S. 137
 2011/3-28
+2022/13-01
 2008 S. 572
 2017/9-08
+2022/13-01
 2016/7-25
+2022/13-01
+2022/13-01
+2022/13-01
 2012/6-07
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
+2022/13-01
 2016/7-25
 2016/7-25
 2016/7-25
@@ -2454,42 +2773,70 @@ AGS Fundstelle
 2004 S. 79
 2016/7-25
 2012/6-07
-2008 S. 572
-2006 S. 306
+2022/12-10
+2022/12-10
 2008 S. 572
 2022/12-10
-2006 S. 306
-2008 S. 572
-2015/6-31
-2015/6-31
-2015/6-31
-2015/6-31
-2015/6-31
-2015/6-31
-2015/6-31
-2012/6-07
-2015/6-31
-2015/6-31
-2006 S. 306
-2008 S. 572
-2015/6-31
-2011/3-36
+2022/12-10
 
 851.211
 Element
+§ 22 Abs. 2ter
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 26 Abs. 3
+§ 27
+§ 27 Abs. 1
+§ 27 Abs. 1
+§ 27 Abs. 1, lit. a)
+§ 27 Abs. 1, lit. a), 1.
+§ 27 Abs. 1, lit. a), 2.
+§ 27 Abs. 1, lit. b)
+§ 27 Abs. 1, lit. b)
+§ 27 Abs. 1, lit. b), 1.
+§ 27 Abs. 1, lit. b), 2.
+§ 27 Abs. 1, lit. c)
+§ 27 Abs. 1, lit. c), 1.
+§ 27 Abs. 1, lit. c), 2.
+§ 27 Abs. 1, lit. d)
+§ 27 Abs. 1, lit. d)
+§ 27 Abs. 1, lit. d), 1.
+§ 27 Abs. 1, lit. d), 2.
+§ 27 Abs. 1bis
+§ 27 Abs. 2
+§ 27 Abs. 3
+§ 27 Abs. 3
+§ 27 Abs. 3
+§ 27 Abs. 4
+§ 27 Abs. 4
+§ 27 Abs. 4, lit. a)
+§ 27 Abs. 4, lit. b)
+§ 27 Abs. 4, lit. c)
+§ 27 Abs. 4, lit. d)
+§ 27 Abs. 4, lit. e)
+§ 27 Abs. 4, lit. f)
+§ 27 Abs. 4, lit. g)
+§ 27 Abs. 4, lit. h)
+§ 27 Abs. 4bis
+§ 27 Abs. 5
+§ 27 Abs. 6
 § 27 Abs. 6
 § 29 Abs. 2
 § 29 Abs. 4
+§ 30 Abs. 2
 § 30a
 § 30a Abs. 3
 § 30a Abs. 4
+§ 30a Abs. 6
 § 30a Abs. 7
 § 31a
 § 31a Abs. 1, lit. c)
 § 32
 § 32 Abs. 1
 § 32 Abs. 1
+§ 32 Abs. 1
 § 32 Abs. 2
+§ 32 Abs. 3
 § 32 Abs. 3
 § 33
 § 33 Abs. 1
@@ -2501,6 +2848,287 @@ Element
 § 34 Abs. 2
 § 34 Abs. 3, lit. b)
 § 35
+
+Beschlussdatum
+18.05.2022
+22.11.2006
+26.11.2008
+18.05.2022
+22.11.2006
+26.11.2008
+18.05.2022
+18.05.2022
+02.12.2015
+02.12.2015
+02.12.2015
+18.05.2022
+02.12.2015
+02.12.2015
+18.05.2022
+02.12.2015
+02.12.2015
+30.05.2012
+18.05.2022
+02.12.2015
+02.12.2015
+18.05.2022
+22.11.2006
+26.11.2008
+02.12.2015
+18.05.2022
+25.05.2011
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+18.05.2022
+30.05.2012
+18.05.2022
+30.05.2012
+30.05.2012
+22.06.2022
+25.05.2011
+18.10.2017
+18.10.2017
+22.06.2022
+18.10.2017
+25.05.2011
+16.11.2011
+21.06.2017
+30.05.2012
+21.06.2017
+22.06.2022
+21.06.2017
+21.06.2017
+22.06.2022
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+07.05.2008
+21.06.2017
+18.10.2017
+24.11.2004
+
+Inkrafttreten
+01.01.2023
+01.01.2007
+01.01.2009
+01.07.2022
+01.01.2007
+01.01.2009
+01.01.2023
+01.01.2023
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2023
+01.01.2016
+01.01.2016
+01.01.2023
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2023
+01.01.2016
+01.01.2016
+01.01.2023
+01.01.2007
+01.01.2009
+01.01.2016
+01.01.2023
+01.07.2011
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2013
+01.01.2023
+01.01.2013
+01.01.2013
+01.01.2023
+01.07.2011
+01.01.2018
+01.01.2018
+01.01.2023
+01.01.2018
+01.07.2011
+01.01.2012
+31.12.2017
+01.01.2013
+31.12.2017
+01.01.2023
+31.12.2017
+31.12.2017
+01.01.2023
+31.12.2017
+31.12.2017
+31.12.2017
+31.12.2017
+31.12.2017
+31.12.2017
+01.07.2008
+31.12.2017
+08.04.2018
+01.01.2005
+
+Änderung
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+
+AGS Fundstelle
+2022/12-10
+2006 S. 306
+2008 S. 572
+2022/12-10
+2006 S. 306
+2008 S. 572
+2022/12-10
+2022/12-10
+2015/6-31
+2015/6-31
+2015/6-31
+2022/12-10
+2015/6-31
+2015/6-31
+2022/12-10
+2015/6-31
+2015/6-31
+2012/6-07
+2022/12-10
+2015/6-31
+2015/6-31
+2022/12-10
+2006 S. 306
+2008 S. 572
+2015/6-31
+2022/12-10
+2011/3-36
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2022/12-10
+2012/6-07
+2022/12-10
+2012/6-07
+2012/6-07
+2022/13-01
+2011/3-36
+2017/9-19
+2017/9-19
+2022/13-01
+2017/9-19
+2011/3-36
+2011/6-28
+2017/9-08
+2012/6-07
+2017/9-08
+2022/13-01
+2017/9-08
+2017/9-08
+2022/13-01
+2017/9-08
+2017/9-08
+2017/9-08
+2017/9-08
+2017/9-08
+2017/9-08
+2008 S. 137
+2017/9-08
+2017/9-19
+2004 S. 340
+
+31
+
+851.211
+Element
 § 35
 § 35 Abs. 4, lit. c)
 § 35 Abs. 5bis
@@ -2526,31 +3154,7 @@ Element
 § 41c
 Anhang 1
 
-Beschluss
-30.05.2012
-30.05.2012
-30.05.2012
-25.05.2011
-18.10.2017
-18.10.2017
-18.10.2017
-25.05.2011
-16.11.2011
-21.06.2017
-30.05.2012
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-07.05.2008
-21.06.2017
-18.10.2017
-24.11.2004
+Beschlussdatum
 18.05.2022
 24.11.2004
 24.11.2004
@@ -2577,30 +3181,6 @@ Beschluss
 23.11.2016
 
 Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.07.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2011
-01.01.2012
-31.12.2017
-01.01.2013
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-01.07.2008
-31.12.2017
-08.04.2018
-01.01.2005
 01.07.2022
 01.01.2005
 01.01.2005
@@ -2626,31 +3206,15 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 
+Anhang 1
+
+22.06.2022
+
+01.01.2023
+
+32
+
 Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
 aufgehoben
 geändert
 eingefügt
@@ -2675,32 +3239,9 @@ eingefügt
 eingefügt
 eingefügt
 Name und Inhalt geändert
+Name und Inhalt geändert
 
 AGS Fundstelle
-2012/6-07
-2012/6-07
-2012/6-07
-2011/3-36
-2017/9-19
-2017/9-19
-2017/9-19
-2011/3-36
-2011/6-28
-2017/9-08
-2012/6-07
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2008 S. 137
-2017/9-08
-2017/9-19
-2004 S. 340
 2022/12-10
 2004 S. 340
 2004 S. 340
@@ -2725,4747 +3266,5862 @@ AGS Fundstelle
 2015/6-23
 2016/7-25
 2016/7-50
+2022/13-01
 
-29
+A.
+A.1.
 
-851.211
-
+Allgemeiner Teil
+Bedeutung und Geltungsbereich
 Richtlinien
-für die
-Ausgestaltung und
-Bemessung
-der Sozialhilfe
 
-Schweizerische Konferenz für Sozialhilfe
-Empfehlungen zuhanden der Sozialhilfeorgane von Bund, Kantonen,
-Gemeinden und Organisationen der privaten Sozialhilfe
+1
 
-Anhang zur Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002 (SAR 851.211)
+Die Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS) sind
+Empfehlungen zuhanden der Sozialhilfeorgane des Bundes, der Kantone, der
+Gemeinden sowie der Organisationen privater Sozialhilfe.
 
-Richtlinien für die Ausgestaltung und Bemessung
-der Sozialhilfe
-Konzept und Redaktion:
+2
 
-Schweizerische Konferenz für Sozialhilfe
+Die Richtlinien bieten Gewähr für mehr Rechtssicherheit und
+Rechtsgleichheit. Sie werden durch die kantonale bzw. kommunale
+Gesetzgebung und die Rechtsprechung verbindlich.
 
-Illustration und Umschlag:
+3
 
-pol konzeption und gestaltung gmbh, Bern
+Nicht direkt in den Geltungsbereich dieser Richtlinien fällt die Unterstützung
+von Asylsuchenden, vorläufig aufgenommenen Personen ohne
+Flüchtlingseigenschaften sowie Auslandschweizerinnen und -schweizer.
+Erläuterungen
 
-Druck:
+a)
 
-rubmedia, Wabern/Bern
+Bedeutung
+Die SKOS-Richtlinien sind das Ergebnis einer breit abgestützten
+Zusammenarbeit der verschiedenen Akteure der Sozialhilfe aus Kantonen,
+Gemeinden und privater Träger. Sie haben im Laufe der Jahre in Praxis und
+Rechtsprechung ständig an Bedeutung gewonnen.
 
-4. überarbeitete Ausgabe April 2005
-(Im Impressum der Ergänzungen 12/14 hat sich mit «5. Ausgabe» ein Druckfehler eingeschlichen.)
-Ergänzungen 12/05, 12/07, 12/08, 12/10, 12/12, 12/14, 12/15, 12/16
-Das Urheberrecht an diesen Richtlinien steht der SKOS zu. Ohne schriftliche Genehmigung
-der SKOS dürfen die Richtlinien weder übersetzt noch in irgendeiner Form vervielfältigt und
-verbreitet werden.
+b)
 
-Bestelladresse:
-Schweizerische Konferenz für Sozialhilfe
-Monbijoustrasse 22, Postfach, 3000 Bern 14
-Fax
-031 326 19 10
-E-Mail admin@skos.ch
-Internet www.skos.ch
+Geltungsbereich
+Die SKOS-Richtlinien gelten für alle Personen mit Bleiberecht in der Schweiz.
+Wo unterstützte Personen in besonderen Wohnformen leben, die in den
+vorliegenden Richtlinien, Erläuterungen und Praxishilfen nicht geregelt
+werden, sind die nachfolgenden Inhalte nur sinngemäss und entsprechend
+der individuellen Situation anzuwenden.
+Nicht in den Geltungsbereich der SKOS-Richtlinien fallen Asylsuchende,
+vorläufig aufgenommene Personen ohne Flüchtlingseigenschaften sowie
+Personen mit einem rechtskräftigen Wegweisungsentscheid. Für die
+Unterstützung dieser Personen gelten andere gesetzliche Grundlagen und
+Empfehlungen.
 
-Zur Bedeutung dieser Richtlinien
-Die Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS) sind Empfehlungen zuhanden der Sozialhilfeorgane des Bundes, der Kantone, der Gemeinden sowie der
-Organisationen der privaten Sozialhilfe.
-Die Richtlinien setzen eine zielbezogene Zusammenarbeit der öffentlichen und privaten Träger der Sozialhilfe voraus. Zusammenarbeit bedeutet, dass wirksame Hilfe im Rahmen verschiedener Institutionen und
-­Strukturen geleistet werden kann. Dabei sind jedoch die in diesen Richt­
-linien formulierten grundlegenden Prinzipien von allen Beteiligten zu
-­beachten.
-Die Richtlinien der Schweizerischen Konferenz für Sozialhilfe haben im
-­Laufe der Jahre in Praxis und Rechtsprechung ständig an Bedeutung gewonnen.
-Verbindlich werden die Richtlinien erst durch die kantonale
-Gesetzgebung, die kommunale Rechtsetzung und die Rechtsprechung.
-Die Richtlinien sind an sich nur Empfehlungen, doch dienen sie als Referenz für die Rechtsprechung. Damit bieten sie Gewähr für mehr Rechtssicherheit und Rechtsgleichheit. Sie lassen aber auch Spielraum für angepasste, einzelfall- und bedürfnisgerechte Lösungen offen.
+SKOS-Richtlinien
 
-Diese Richtlinien gelten für alle längerfristig unterstützten Personen (inkl.
-anerkannte Flüchtlinge), die in Privathaushaltungen leben und die fähig
-sind, den damit verbundenen Verpflichtungen nachzukommen. Sie können
-deshalb auf nur vorübergehend unterstützten Personen oder auf Personen ohne eigenen Haushalt lediglich sinngemäss und entsprechend der
-individuellen Situation angewendet werden.
-Von diesen Richtlinien nicht direkt erfasst werden Asylsuchende und vorläufig Aufgenommene sowie Auslandschweizerinnen und -schweizer.
-Die Richtlinien werden grundsätzlich der Preis- und Lohnentwicklung angepasst.
-Die SKOS überprüft diese Richtlinien laufend und aktualisiert sie in der
-Regel jährlich.
-
-Stellungnahme der Konferenz
-der Kantonalen Sozialdirektoren
-und -direktorinnen SODK
-Die vorliegenden „Richtlinien für die Ausgestaltung und Bemessung der
-Sozialhilfe“ geben fachlich breit abgestützte Antworten zu Fragen der
-Ausgestaltung der Sozialhilfe im Allgemeinen und zur Bemessung des
-sozialen Existenzminimums im Speziellen.
-Die SODK hat die vorliegenden Richtlinien am 20. Mai 2016 ­genehmigt
-und empfiehlt den Kantonen, diese anzuwenden.
-
-Inhaltsverzeichnis
-A
-
-VORAUSSETZUNGEN UND GRUNDSÄTZE
-
-A.1 Ziele der Sozialhilfe
-A.2 Zum ethischen Verständnis der Sozialhilfe
-A.3 Existenzsicherung und Integration: Materielle und persönliche Hilfe
-A.4 Grundprinzipien der Sozialhilfe
-A.5 Rechte und Pflichten unterstützter Personen
-A.5.1		 Rechte
-A.5.2		 Pflichten
-A.6 Unterstützungsbudget und Unterstützungsbedürftigkeit
-A.7 Auszahlung von Unterstützungsleistungen
-A.8 Auflagen, Leistungskürzungen und Leistungseinstellung
-A.8.1		 Auflagen
-A.8.2		 Leistungskürzung als Sanktion
-A.8.3		 Nichteintreten, Ablehnung oder Einstellung von Leistungen
-A.9 Nothilfe
-A.10 Sozialhilfe und Schwelleneffekte
-A.11 Zusammenarbeit zwischen der privaten und öffentlichen Sozialhilfe
-A.11.1 Ausgangslage
-A.11.2 Grundsätze
-A.11.3 Massnahmen
-
-B
-
-A.1—1
-A.2—1
-A.3—1
-A.4—1
-A.5—1
-A.5—1
-A.5—3
-A.6—1
-A.7—1
-A.8—1
-A.8—2
-A.8—3
-A.8—5
-A.9—1
-A.10—1
-A.11—1
-A.11—1
-A.11—2
-A.11—3
-
-MATERIELLE GRUNDSICHERUNG
-
-B.1 Begriff und Bedeutung
-B.2 Grundbedarf für den Lebensunterhalt (GBL)
-B.2.1		 Anspruch und Inhalt
-B.2.2		 Empfohlene Beträge für den GBL
-B.2.3		 Personen in familienähnlichen Wohn- und Lebensgemeinschaften
-B.2.4		 Personen in Zweck-Wohngemeinschaften
-B.2.5		 Personen in stationären Einrichtungen
-B.3 Wohnkosten
-B.4 Junge Erwachsene
-B.5 Medizinische Grundversorgung (inkl. Krankenversicherung und
-Selbstbehalte/Franchisen)
-
-B.1—1
-B.2—1
-B.2—1
-B.2—4
-B.2—5
-B.2—5
-B.2—6
-B.3—1
-B.4—1
-B.5—1
-
-C
-
-SITUATIONSBEDINGTE LEISTUNGEN
-UND INTEGRATIONSZULAGEN
-
-C.1 Situationsbedingte Leistungen (SIL): Grundsätze
-C.1.1		 Erwerb und Integration
-C.1.2		 Bildung
-C.1.3		 Familie
-C.1.4		 Gesundheit
-C.1.5		 Weitere situationsbedingte Leistungen
-C.2 Integrationszulage (IZU) für Nicht-Erwerbstätige
-
-D
-
-MASSNAHMEN ZUR SOZIALEN UND BERUFLICHEN
-INTEGRATION
-
-D.1
-D.2
-D.3
-D.4
-D.5
-
-Ausgangslage
-Grundsätze
-Art und Qualität von Integrationsmassnahmen
-Organisatorische Aspekte
-Finanzielle Aspekte
-
-E
-
-ANRECHNUNG VON EINKOMMEN UND VERMÖGEN
-
-E.1 Einkommen
-E.1.1		 Grundsatz
-E.1.2		 Einkommens-Freibeträge (EFB) für Erwerbstätige
-E.1.3		 Einkommen von Minderjährigen
-E.2 Vermögen
-E.2.1		 Grundsatz und Freibeträge
-E.2.2		 Grundeigentum
-E.2.3		 Lebensversicherungen der freien Vorsorge (Säule 3b)
-E.2.4		 AHV-Vorbezug
-E.2.5		 Freizügigkeitsguthaben (2. Säule) und Guthaben
-		 der privaten gebundenen Vorsorge (Säule 3a)
-E.3 Sozialhilferechtliche Rückerstattungspflicht
-E.3.1 		 Rückerstattung bei rechtmässigem Bezug
-E.3.2 		 Rückerstattung bei unrechtmässigem Bezug
-
-C.1—1
-C.1—4
-C.1—5
-C.1—6
-C.1—8
-C.1—9
-C.2—1
-
-D.1—1
-D.2—1
-D.3—1
-D.4—1
-D.5—1
-
-E.1—1
-E.1—1
-E.1—2
-E.1—4
-E.2—1
-E.2—1
-E.2—4
-E.2—5
-E.2—6
-E.2—7
-E.3—1
-E.3—2
-E.3—3
-
-F
-
-FINANZIELLE ANSPRÜCHE GEGENÜBER DRITTEN
-
-F.1 Grundsätze
-F.2 Bevorschusste Leistungen Dritter
-F.3 Eheliche und elterliche Unterhaltspflicht
-F.3.1		 Grundsatz
-F.3.2		 Eheliche Unterhaltspflicht
-F.3.3		 Elterliche Unterhaltspflicht
-F.4 Familienrechtliche Unterstützungspflicht (Verwandtenunterstützung)
-F.5 Familienähnliche Wohn- und Lebensgemeinschaften
-F.5.1		 Grundsätze
-F.5.2		 Entschädigung für Haushaltsführung
-F.5.3		 Konkubinatsbeitrag
-
-G
-
-RECHTSGRUNDLAGEN
-
-H
-
-PRAXISHILFEN
-
-H.1 Zu Kapitel A.6: Berechnungsblatt
-H.2 Erläuterungen zu zahnärztlichen Behandlungen
-H.3 Zu Kapitel F.3.3: Berechnung von Elternbeiträgen
-H.4 Zu Kapitel F.4: Berechnung der Verwandtenunterstützung
-H.5 Externe Fachberatung
-H.6 Aus-, Fort- und Weiterbildung
-H.7 Unterstützung von selbständig Erwerbenden
-H.7.1		 Selbständig Erwerbende aus dem Landwirtschaftsbereich
-H.8 Zu Kapitel B.4.1: Empfehlungen zur Krankenversicherung bei
-Personen ohne Unterstützungswohnsitz
-H.9 Zu Kapitel E.3: Berechnung der sozialhilferechtlichen
-Rückerstattungspflicht
-H.10 Zu Kapitel F.5: Berechnung der Sozialhilfe für Wohn- und
-Lebensgemeinschaften
-H.11 Junge Erwachsene in der Sozialhilfe
-H.12 Zu Kapitel A.8.1: Auflagen
-H.13 Zu Kapitel A.8.3: Einstellungen von Leistungen
-
-F.1—1
-F.2—1
-F.3—1
-F.3—1
-F.3—2
-F.3—4
-F.4—1
-F.5—1
-F.5—1
-F.5—2
-F.5—3
-
-H.1—1
-H.2—1
-H.3—1
-H.4—1
-H.5—1
-H.6—1
-H.7—1
-H.7—3
-H.8—1
-H.9—1
-H.10—1
-H.11—1
-H.12—1
-H.13—1
-
-Stichwortverzeichnis
-A
-Ablehnung von Gesuchen 
-A.8—5/6
-AHV-Mindestbeiträge 
-B.1—2
-AHV-Vorbezug 
-E.2—6
-Akteneinsicht 
-A.5—2
-Alimente 
-F.3—1
-Angemessenheit der Hilfe 
-A.4—2
-A.3—1, A.6—3, C.2—1, D.2—2, E.1—2/3
-Anreiz 
-Anspruchsberechnung 
-A.6—1/2
-Äquivalenzskala 
-B.2—3/4
-Arbeit 
-A.5—3, C.1— 4, C.2—1, D.1—1/2,
-
-E.1—1/2/3, C.1— 6
-Auflagen 
-A.8—1/2, H.12—1/2
-Ausbildung 
-C.1—5, C.2—1, F.3—4, H.6—1/2, H.11—1/2
-Auskunfts- und Meldepflicht 
-A.5—3
-Ausweispapiere 
-C.1—9
-Auszahlung von Unterstützungsleistungen 
-A.7—1
-Auto 
-C.1— 4, E.2—1
-
-B
-Bedarfsdeckung 
-A.4—2
-Bekleidung 
-B.2—1, C.1—5
-Berechnungsblatt 
-H.1—1/2, H.7—5, H.10— 4/5
-Berufliche Vorsorge 
-E.2—7
-Besuchsrecht 
-C.1—7
-Betreuung von Kindern und Jugendlichen 
-C.1—6
-Bildung 
-C.1—2, H.6—1/2
-Bücher 
-B.2—1
-Budgetberatung 
-B.2—4
-Bundesgerichtsurteile 
-G.1—1
-Bundesverfassung 
-A.1—1, A.3—1
-BVG 
-E.2—7
-
-C
-Coiffeur 
-Computer 
-
-B.2—1
-B.2—1
-
-D
-Dentalhygiene 
-Drittauszahlung 
-Drittansprüche 
-Drucker 
-
-C.1—8
-F.2—1
-A.5— 4, F.1—1
-B.2—1
-
-E
-Eheliche Unterhaltspflicht 
-F.3—1/2/3
-Eigentumsanspruch 
-B.3—2, E.2—4
-Eigenverantwortung 
-A.1—1, A.2—1, E.2—3
-Einkommensdezil 
-B.2—2
-Einkommens-Freibetrag EFB 
-E.1—1/2/3
-Einkommen von Minderjährigen 
-E.1— 4
-Einmalige Leistungen 
-C.1—2
-Einstellung von Unterstützungsleistungen 
-A.8—1/5/6/7, H.13—1
-Eintritts- und Austrittsbestimmungen 
-A.6—2, A.10—1, E.1—2
-Elternbeitrag 
-F.3—4, H.3—1
-Energieverbrauch 
-B.2—1
-Entschädigung für Haushaltsführung 
-F.5—2, H.10—1/3
-Erholungsaufenthalt 
-C.1—10
-Erstausbildung 
-F.3—4, H.6—1, H.11—2
-Erwerbstätigkeit, Erwerbseinkommen 
-A.5.—3, C.1—4, C.1—6,
-E.1—1/2/3
-Erwerbskosten 
-C.1— 4
-Existenzminimum 
-A.1—1/2, A.2—2, A.3—1/2, A.6—1/2/3, B.1—1
-
-F
-Fachberatung 
-Familie 
-Fehlverhalten 
-Ferien 
-Fördermassnahmen 
-Fort- und Weiterbildung 
-Finanzielle Aspekte 
-Franchisen 
-Freiwillige Leistungen Dritter 
-Freizeitaktivitäten 
-Freizügigkeitskonto, Freizügigkeitsguthaben 
-Fremdbetreuung (Kinderbetreuung) 
-Fremdplatzierung 
-
-A.4—3, H.5—1
-C.1—6
-A.8—3/4
-C.1—10
-C.1—7
-H.6—1/2
-D.5—1
-B.5—1/2
-A.4—2
-C.1—7
-E.2—7
-C.1—6
-F.3—4, H.3—1
-
-G
-Gegenleistung 
-A.4—3, A.8—1, D.2—2
-Genugtuungsleistungen 
-E.2—2
-Geschenke 
-B.2—1
-Gesetzmässigkeit von Auflagen 
-H.12—1/2
-Gesundheit 
-B.5—1/2, C.1—8
-Gesundheitspflege 
-B.2—1
-Getränke 
-B.2—1
-Getrenntleben 
-F.3—3
-Gleichgeschlechtliche Partnerschaften 
-F.5—1
-Gratifikation 
-E.1—1
-Grundbedarf für den Lebensunterhalt GBL 
-B.2—1/2/3/4/5/6,
-B.4—1/2/3
-Grundeigentum 
-B.3—2, E.2—4
-Grundpfandsicherheit, Grundpfandsicherung 
-B.3—2, E.2—4
-Grundsicherung 
-A.1—1/2, A.2—2, A.3—1/2, A.6—1/2/3, B.1—1
-
-H
-Haftpflichtversicherung 
-Halbtaxabo 
-Handlungsfähigkeit 
-Haushaltsführung 
-Haushaltsgegenstände 
-Hausratversicherung 
-Haustierhaltung 
-Heime 
-Heizung 
-Höchstgrenzen 
-Hypothekarzins 
-
-C.1—9
-B.2—1
-A.5—1
-F.5—2, H.10—1/3
-B.2—1
-C.1—9
-B.2—1
-B.2—6
-B.3—1
-B.3—2, C.1—3, C.2—1, E.1—3
-B.3—2
-
-I
-Interstitutionelle Zusammenarbeit IIZ 
-A.2—2, D.4—1
-Immobilienbesitz 
-B.3—2, E.2—4
-Individualisierung 
-A.4—2
-Integration berufliche und soziale 
-A.1—1/2, A.3—1/2, A.5—4,
-
-C.1—4/6, C.2—1, D.1—1/2, D.2—1/2/3, D.3—1, E.1—2/3
-Integrationszulage IZU 
-C.2—1
-Integritätsentschädigung 
-E.2—2
-Internet 
-B.2—1
-
-J
-Junge Erwachsene 
-
-B.4—1/2/3, H.11—1/2
-
-K
-Kaution für Mietzins 
-B.3—3
-Kehrichtgebühren 
-B.2—1
-Kinderbetreuung 
-C.1—6
-Kindesschutzmassnahmen 
-F.3— 4
-Kindesvermögen 
-E.1—4, E.2—2
-Kino 
-B.2—1
-Kleider 
-B.2—1
-Klinik 
-B.2—6
-Konkubinat 
-B.2—5, F.5—1/2/3, H.10—1/2/3/4/5
-Körperpflege 
-C.1—8, B.2—1
-Krankenversicherung KVG
-B.5—1/2, C.1—8, H.8—1
-Krankheits- und behinderungsbedingte Kosten 
-B.5—1/2, C.1—8
-Kürzungen 
-A.8—1/3/4
-
-L
-Landwirtschaft 
-Lebensversicherung 
-Lehrlingslohn 
-Leistungen Dritter 
-Leistungseinstellung 
-Leistungskürzungen 
-Liegenschaften 
-
-H.7—3/4/5/6/7/8
-E.2—5
-E.1—2
-A.4—2, F.1—1, F.2—1
-A.8—1/5/6/7, H.13—1
-A.8—1/3/4, D.2—3
-B.3—2, E.2—2
-
-M
-Materielle Grundsicherung 
-Medikamente 
-Melde- und Auskunftspflicht 
-Medizinische Grundversorgung 
-Mietzins 
-Mietzinsdepot/Mietzinskaution 
-Mietzinsgutsprache 
-Minderung der Bedürftigkeit 
-Missbrauch 
-Mitspracherecht 
-Möbelanschaffungen 
-Monatslohn, 13. 
-
-A.3—1/2, A.6—1/2/3, B.1—1
-B.2—1
-A.5—3
-B.5—1/2, C.1—8
-B.3—1/2/3
-B.3—3
-B.3—3
-A.5—3
-E.3—1/3
-A.4—1
-C.1—9
-E.1—1
-
-N
-Nachrichtenübermittlung 
-Nahrungsmittel 
-Nahverkehr 
-Naturalleistungen 
-Nebenkosten 
-Nichteintreten auf Gesuche 
-Nothilfe 
-Notunterkunft 
-
-B.2—1
-B.2—1, C.1—4
-B.2—1
-A.7—1
-B.3—1
-A.8—5
-A.9—1
-B.3—3
-
-O
-Obergrenze 
-Objektfinanzierung 
-
-B.3—1, C.1—3, C.2—1, E.1—3
-D.5—1/2
-
-P
-Pauschalen 
-Pauschale für gehobene Lebensführung 
-Persönliche Hilfe 
-Pflichten unterstützter Personen 
-Pflichtverletzung 
-Post 
-Prämienverbilligung 
-Private Sozialhilfe 
-Privatfahrzeug/Personenwagen 
-Professionalität 
-Pro-Rata-Auszahlungen 
-
-C.1—3
-H.4—1/2
-A.3—2
-A.5—3/4
-A.8—1/2/3/4/5/6/7
-B.2—1
-B.5—1
-A.11—1/2/3
-C.1—4, E.2—1
-A.4—3
-A.7—1, B.2—4
-
-R
-Radio/TV-Konzession und -Geräte 
-B.2—1
-Rechte unterstützter Personen 
-A.5—1/2
-Rechtliches Gehör 
-A.5—2, A.8—5, H.12—1/2
-Rechtsmittelbelehrung 
-A.5—2, A.7—1
-Rechtsverweigerung und Rechtsverzögerung 
-A.5—1
-Reinigung 
-B.2—1
-Rückerstattung 
-A.5—4, D.2—3, E.2—4, E.3—1/2/3, H.9—1
-
-S
-Sanktionen 
-Säule 3b 
-Säule 2, 3a 
-Schreibmaterial 
-Schuhe 
-Schulbesuch, Schulkosten 
-Schuldenberatung 
-Schullager 
-Schulpflicht, gesetzliche 
-Schwelleneffekte 
-Selbständig Erwerbende 
-Selbstbehalte 
-Selbsthilfe 
-Situationsbedingte Leistungen SIL 
-Sozialversicherungen 
-Spezialunterricht 
-Spielgruppe 
-Spielsachen 
-Sport 
-Sprachkurse 
-Stationäre Einrichtungen 
-Steuern 
-Stipendien 
-Subjektfinanzierung 
-Subsidiarität 
-SUVA-Tarif 
-
-A.8—1/3/4, D.2—3
-E.2—5
-E.2—7
-B.2—1
-B.2—1
-B.2—1, C.1—5
-H.5—1
-C.1—5
-C.1—5
-A.10—1/2
-H.7—1/2
-B.5—1/2
-A.5—2/3, D.2—3
-C.1—1/2/3/4-10
-A.4—2, F.2—1/2
-C.1—5
-C.1—7
-B.2—1
-B.2—1
-H.5—1, H.6—2
-B.2—6
-B.1—2
-A.4—2, C.1—5, H.6—1, H.11—2
-D.5—1/2
-A.4—1, A.8—6/7, E.2—1, F.3—2
-B.5—3
-
-T
-Tabakwaren 
-Telefon 
-Teuerung 
-Toilettenartikel 
-TV-/Radio-Konzession und -Geräte 
-
-B.2—1
-B.2—1
-B.2—2/4
-B.2—1
-B.2—1
-
-U
-Überbrückung 
-Umschulung 
-Umzug 
-Unfallversicherung 
-Unrechtmässiger Leistungsbezug 
-Unterhaltsbeiträge 
-eheliche 
-elterliche 
-Unterstützungsbudget 
-Unterstützungseinheit 
-Unterstützungsleistung 
-
-A.6—2, C.1—2
-H.6—1
-B.3—3, C.1—9
-B.5—1
-E.3—1/3
-F.3—1/2/3
-F.3—1/4/5, H.3—1
-A.6—1/2/3
-B.2—5, F.5—1
-A.6—1/2/3
-
-V
-Velo 
-B.2—1
-Vereinsbeiträge 
-B.2—1
-Verfügung 
-A.5—2, A.7—1, A.8—2/3/6, H.12—1/2
-Verhältnismässigkeit von Auflagen 
-H. 12—1/2
-Verkehrsauslagen 
-B.2—1
-Vermögen 
-E.2—1/2/3
-Vermögensanfall 
-E.3—2
-Vermögensfreibetrag 
-E.2—3
-Vermögensverzehr 
-H.4—1
-Verwandtenunterstützung 
-D.2—3, D.5—1, F.4—1/2, H.4—1/2
-Vollmacht 
-A.5—1
-Vorbezug der AHV 
-E.2—6
-
-W
-Waisenrente 
-F.3—4
-Warmwasser 
-B.3—1
-Wegzug aus der Gemeinde 
-B.3—3, C.1—9
-Weiterbildung 
-H.6—1/2
-Wirtschaft
-Einbezug 
-D.2—1, D.4—1
-Wirtschaftlichkeit der Hilfe 
-A.4—3
-Wohneigentum 
-B.3—2, E.2—4
-Wohngemeinschaften 
-Familienähnliche Wohn- und Lebensgemeinschaften  B.2—5, B.3—2,
-
-B.4—1, F.5—1/2, H.10—1/2/3, H.11—3
-Zweck-Wohngemeinschaften 
-B.2—5, B.3—2, B.4—2, H.11—3
-Therapeutische Wohngemeinschaften 
-B.2—6
-Wohnkosten 
-B.3—1/2/3, F.5—1, H.11—3/4
-Wohnnebenkosten 
-B.3—1
-Wohnraum 
-B.3—1
-
-
-Z
-Zahnarztkosten 
-Zeitidentität 
-Zeitungen 
-Zusatzrente für Kinder 
-Zweck-Wohngemeinschaften 
-Zweitausbildung 
-Zweite Säule 
-Zusatzversicherungen 
-
-C.1—8
-F.2—2
-B.2—1
-F.3— 4
-B.2—5, B.3—2, B.4—2, H.11—3
-H.6—1
-E.2—7
-C.1—8
-
-A
-
-Voraussetzungen und Grundsätze
-
-A.1
-
-Ziele der Sozialhilfe
-
-Sozialhilfe sichert die Existenz bedürftiger Personen, fördert
-ihre wirtschaftliche und persönliche Selbständigkeit und
-gewährleistet die soziale und berufliche Integration. Die
-wirtschaftliche Existenzsicherung und die persönliche Hilfe
-werden von der seit 1. Januar 2000 gültigen Bundesverfassung
-ausdrücklich garantiert.
-Gemäss Artikel 12 der Bundesverfassung besteht ein Recht auf Hilfe in
-Notlagen. Wer in Not gerät und nicht in der Lage ist, für sich zu sorgen,
-hat Anspruch auf Hilfe und Betreuung und auf die Mittel, die für ein menschenwürdiges Dasein unerlässlich sind.
-Die Gewährleistung des Rechts auf Existenzsicherung bildet die Grund­
-lage der Sozialhilfe.
-Das soziale Existenzminimum umfasst nicht nur die Existenz
-und das Überleben der Be­dürftigen, sondern auch ihre Teilhabe
-am Sozial- und Arbeitsleben. Es fördert die Eigenverantwortung und die Hilfe zur Selbsthilfe.
-
-SKOS-Richtlinien 12/15
-
-A.1–1
-
-Die Sozialhilfe, wie sie in den kantonalen Sozialhilfegesetzen geregelt ist,
-verfolgt weitergehende Ziele als die Sicherung des Existenzminimums.
-Neben der physischen Existenzsicherung soll unterstützten Personen
-auch die Teilnahme und Teilhabe am wirtschaftlichen und sozialen Leben
-ermöglicht sowie ihre berufliche und soziale Integration gefördert werden. Diese Ziele teilt die Sozialhilfe mit anderen öffentlichen und privaten
-Institutionen der sozialen Sicherung, mit welchen sie zusammenarbeitet.
-
-A.1–2
-
-SKOS-Richtlinien 04/05
-
-A.2
-
-Zum ethischen Verständnis der Sozialhilfe
-
-Alle Fürsorge besteht darin, dass man entweder einem Menschen hilft, sich in der gegebenen Umwelt einzuordnen, zu
-behaupten, zurechtzufinden – oder dass man seine Umwelt
-so umgestaltet, verändert, beeinflusst, dass er sich darin bewähren, seine Kräfte entfalten kann.
-(Alice Salomon, 1926)
-Die starken wirtschaftlichen und sozialen Veränderungen sowie das zu­
-nehmende Spannungsfeld von Ansprüchen und Anforderungen an das
-Sozialwesen bei gleichzeitig knappen öffentlichen Mitteln haben einen
-Wandel im Sozialstaatsverständnis vom Versorgerstaat zum aktivierenden Sozialstaat bewirkt.
-Diese Veränderung der Rahmenbedingungen hat auch das Menschenbild
-in der Sozialhilfe beeinflusst:
-Im Vordergrund stehen nicht primär die Defizite der Hilfesuchenden, sondern ihre Stärken und Ressourcen, die es von
-staatlicher Seite zu unterstützen und zu fördern gilt.
-Gleichzeitig treten vermehrt die Eigenverantwortung und die Pflicht zur
-Milderung der Abhängigkeit von staatlichen Leistungen in den Vorder­grund. Ausgehend von einem positiven Menschenbild, das allen zutraut,
-einen eigenständigen Beitrag zur selbständigen Lebensführung und Eingliederung in die Gesellschaft zu leisten, wird der Grundsatz „Fördern
-und Fordern“ zur Maxime.
-Auf der anderen Seite ist es die Aufgabe der Sozialhilfeorgane, sich dafür
-einzusetzen, dass die gesellschaftlichen Strukturen (z.B. in den Bereichen
-Erwerbsarbeit, Bildung, Gesundheit oder Wohnen) so ausgestaltet sind,
-SKOS-Richtlinien 04/05
-
-A.2–1
-
-dass die Entstehung von Armut verhindert wird und möglichst alle
-Menschen ihr Leben selbstverantwortet und selbstbestimmt gestalten
-können.
-Soziale Gerechtigkeit und die Wahrung der Menschenwürde
-sind Grundlagen eines modernen Verständnisses von Sozialhilfe.
-Die Sozialhilfepraxis zeigt, dass die grosse Mehrheit der Hilfesuchenden
-nach Kräften mit den Sozialhilfeorganen zusammenarbeitet. In diesem
-Sinn ist Sozialhilfe partnerschaftliche Hilfe, die Übervorteilung oder
-Miss­brauch ausschliesst. Deshalb enthalten diese Richtlinien zwar Instrumente zur Bekämpfung jeglichen Sozialhilfemissbrauchs; sie setzen aber
-den widerrechtlichen Bezug von Sozialhilfe nicht als Regelfall voraus und
-verkommen damit nicht zu einer „Missbrauchsgesetzgebung“.
-Das soziale Existenzminimum, das neben dem physischen Existenzbedarf
-auch die Teilhabe an der Gesellschaft beinhaltet, bleibt die entscheidende
-Referenzgrösse. Damit sollen Ausgrenzung, Verelendung, Kriminalität
-und Ghettobildung vermieden werden. Dies bedeutet einen wesentlichen
-Beitrag zur Armutsbekämpfung und zur Erhaltung des sozialen Friedens.
-Neben der Existenzsicherung wird die Integrationsaufgabe zunehmend
-wichtiger. Das Ziel der Wiedereingliederung erwerbsloser, behinderter
-und bedürftiger Personen ist der Arbeitslosenversicherung, der Invali­
-denversicherung und der Sozialhilfe gemeinsam. Darum drängt sich gerade zwischen diesen Institutionen eine enge und intensive Zusammen­
-arbeit auf. Das bedeutet, dass Interinstitutionelle Zusammenarbeit (IIZ,
-vgl. Kap. D.4) heute wichtiger ist denn je. Integrationsaufgaben können
-nur dann erfolgreich interinstitutionell bewältigt werden, wenn die in den
-einzelnen Institutionen entwickelten Kernkompetenzen bereichsübergreifend genutzt und abgestimmt werden. Mit IIZ sollen geeignete Formen
-der praktischen Zusammenarbeit etabliert werden; mittel- und langfristig
-wird auch eine gesetzliche und finanzielle Harmonisierung angestrebt.
-
-A.2–2
-
-SKOS-Richtlinien 04/05
-
-A.3
-
-Existenzsicherung und Integration:
-Materielle und persönliche Hilfe
-
-Sozialhilfe ist Existenzsicherung und Integration: Die Sozialhilfe versteht sich als unterstes Netz der sozialen Sicherheit,
-das verhindert, dass Personen oder Personengruppen von der
-Teilnahme und Teilhabe an der Gesellschaft ausgeschlossen
-werden. Sie trägt wesentlich dazu bei, die Grundlagen unseres
-demokratischen Staates zu erhalten und den sozialen Frieden
-zu sichern.
-Jeder Mensch, der seine Existenz nicht rechtzeitig oder hinreichend aus
-eigener Kraft sichern kann, hat Anspruch auf Sicherung einer menschenwürdigen Existenz und Hilfe in Notlagen durch den Staat. Dieser An­spruch wird im Kerngehalt durch Art. 12 der Bundesverfassung garantiert und hat einen unmittelbaren Bezug zu Art. 7 der Bundesverfassung
-(Menschenwürde).
-Im Rahmen der materiellen Hilfe unterscheiden wir
-– die materielle Grundsicherung, bestehend aus den anrechenbaren
-Wohnkosten WOK, der medizinischen Grundversorgung MGV und
-dem Grundbedarf für den Lebensunterhalt GBL. Mit der materiellen
-Grundsicherung werden die wesentlichen Bedürfnisse einer angemessenen, jedoch bescheidenen Lebensführung inkl. der Teilhabe am sozialen
-Leben abgedeckt.
-– die situationsbedingten Leistungen (SIL), welche nach den Umständen des Einzelfalles bemessen werden und zur materiellen Grundsicherung hinzukommen.
-– Einkommens-Freibetrag (EFB) und Integrationszulage (IZU),
-welche Anstrengungen der Betroffenen voraussetzen und die beruflichen
-und sozialen Integrationsbestrebungen honorieren.
-Das soziale Existenzminimum umfasst im Minimum die materielle Grundsicherung. Wenn die Voraussetzungen dazu erfüllt sind, können situationsbedingte Leistungen (SIL) dazu kommen. Dem gegenüber werden
-
-SKOS-Richtlinien 04/05
-12/15
-
-A.3–1
-
-Einkommens-Freibetrag (EFB) und Integrationszulage (IZU) leistungsbezogen gewährt. (vgl. Kapitel C.1 und C.2).
-Neben der materiellen Hilfe (finanzielle Unterstützung und
-weitere geldwerte Leistungen) bildet die persönliche Hilfe
-einen unabdingbaren Teil wirkungsorientierter Sozialhilfe.
-Die persönliche Hilfe in Form von Beratung, Stützung, Motivierung, För­
-derung, Strukturierung des Alltags oder Vermittlung spezieller Dienstleistungen bildet das Bindeglied zwischen materieller Existenzsicherung
-als Zweck und beruflicher sowie sozialer Integration als Ziel der Sozialhilfe.
-Moderne Sozialhilfe erfüllt neben ihrer subsidiären Funktion als letztes
-Auffangnetz sowohl im Rahmen der materiellen Existenzsicherung als
-auch im Rahmen der sozialen Integration eine komplementäre Funktion
-zum Arbeitsmarkt. Um den wirtschaftlichen und sozialen Ausschluss von
-Stellenlosen zu verhindern, entwickelt die Sozialhilfe besondere Arbeitsund Integrationsangebote. Damit bietet sie Instrumente, um nicht nur
-individuelle, sondern in wesentlichem Ausmass auch strukturelle Notlagen zu bewältigen. Dabei stösst die Sozialhilfe aber vermehrt an Grenzen. Es ist deshalb Aufgabe der Sozial- und Gesellschaftspolitik, andere,
-tragfähigere Grundlagen zur Vermeidung und Verminderung struktureller
-Not zu schaffen.
-Die Sozialhilfe muss, um sozialen Ausschlussprozessen zu
-begegnen, kompensierende Angebote zum sich verengenden
-Arbeitsmarkt bereitstellen. Materielle Grundsicherung und
-Beratung im Einzelfall sind mit Massnahmen zur sozialen und
-beruflichen Integration zu verbinden (vgl. Kapitel D).
-
-A.3–2
-
-SKOS-Richtlinien 12/15
-
-A.4
-
-Grundprinzipien der Sozialhilfe
-
-Die Sozialhilfe kennt fundamentale Prinzipien, die in der Gesetzgebung
-vielfach nur angedeutet werden:
-■
-
-Wahrung der Menschenwürde
-
-■
-
-Subsidiarität
-
-■
-
-Individualisierung
-
-■
-
-Bedarfsdeckung
-
-■
-
-Angemessenheit der Hilfe
-
-■
-
-Professionalität
-
-■
-
-Wirtschaftlichkeit
-
-■
-
-Leistung und Gegenleistung
-
-■
-
-Wahrung der Menschenwürde
-
-Dieser Grundsatz besagt, dass jede Person um ihres Menschseins willen vom Gemeinwesen die Sicherung der baren Existenz fordern darf.
-Zudem setzt dieser Grundsatz voraus, dass der unterstützten Person
-ein Mitspracherecht zukommt, so dass sie nicht zum Objekt staatlichen
-Handelns degradiert wird.
-■
-
-Subsidiarität
-
-Sozialhilfe wird dann gewährt, wenn die bedürftige Person sich nicht selbst
-helfen kann, und wenn Hilfe von dritter Seite nicht oder nicht rechtzeitig
-erhältlich ist. Es besteht kein Wahlrecht zwischen vorrangigen Hilfsquellen und der Sozialhilfe. Die Sozialhilfe ist subsidiär gegenüber folgenden
-Hilfsquellen:
-
-SKOS-Richtlinien 04/05
-
-A.4–1
-
-■
-
-■
-
-■
-
-■
-
-Möglichkeiten der Selbsthilfe: Die hilfesuchende Person ist verpflichtet,
-alles Zumutbare zu unternehmen, um eine Notlage aus eigenen
-Kräften abzuwenden oder zu beheben. In Frage kommen insbesondere die Verwendung von vorhandenem Einkommen oder
-Vermögen sowie der Einsatz der eigenen Arbeitskraft.
-Leistungsverpflichtungen Dritter: Dem Bezug von Sozialhilfe gehen
-alle privat- und öffentlich-rechtlichen Ansprüche vor. In Frage
-kommen insbesondere Leistungen der Sozialversicherungen,
-familienrechtliche Unterhaltsbeiträge, Ansprüche aus Verträgen,
-Schadenersatz­ansprüche und Stipendien.
-Freiwillige Leistungen Dritter: Sozialhilfeleistungen sind grundsätzlich
-auch subsidiär gegenüber Leistungen Dritter, die ohne rechtliche
-Verpflichtung erbracht werden.
-
-Individualisierung
-
-Das Prinzip der Individualisierung verlangt, dass Hilfeleistungen jedem
-einzelnen Fall angepasst sind und sowohl den Zielen der Sozialhilfe im
-Allgemeinen als auch den Bedürfnissen der betroffenen Person im Besonderen entsprechen. Basis dazu bilden eine systemische Abklärung der wirtschaftlichen, persönlichen und sozialen Situation der hilfesuchenden Person
-und der daraus abgeleitete Hilfsplan (vgl. unten: Professionalität).
-■
-
-Bedarfsdeckung
-
-Dieses Prinzip besagt, dass die Sozialhilfe einer Notlage abhelfen soll, die
-individuell, konkret und aktuell ist. Die Hilfe darf nicht von den Ursachen
-der Notlage abhängig gemacht werden. Sozialhilfeleistungen werden nur
-für die Gegenwart und (sofern die Notlage anhält) für die Zukunft ausgerichtet, nicht jedoch für die Vergangenheit.
-■
-
-Angemessenheit der Hilfe
-
-Unterstützte Personen sind materiell nicht besser zu stellen als nicht unterstützte, die in bescheidenen wirtschaftlichen Verhältnissen leben. Die
-Betragsempfehlungen der SKOS tragen diesem Grundsatz Rechnung.
-A.4–2
-
-SKOS-Richtlinien 04/05
-
-■
-
-Professionalität
-
-Grundlage der professionellen Sozialhilfe bildet eine umfassende Abklärung der persönlichen und sozialen Situation der betroffenen Person.
-Besonders wichtig sind diese persönliche Fachberatung und eine fundierte Analyse bei Personen, die erstmals in Kontakt mit der Sozialhilfe
-treten. Oberstes Ziel dabei ist die Sicherung der grösstmöglichen Autonomie der Betroffenen bei bestmöglicher Integration ins berufliche und
-soziale Umfeld.
-In der Regel wird mit der hilfesuchenden Person ein Hilfsplan erarbeitet
-und darauf basierend ein auf ihre Situation zugeschnittenes Hilfsangebot
-vorgeschlagen. Persönliche Fachberatung durch die Sozialhilfestelle oder
-andere spezialisierte Dienste – als Ergänzung zur materiellen Hilfe – sollte
-den Betroffenen während des gesamten Hilfsprozesses als freiwillig oder
-verbindlich vereinbart zu nutzendes Angebot zur Verfügung stehen.
-■
-
-Wirtschaftlichkeit
-
-Die Wirtschaftlichkeit der Sozialhilfe soll durch gewisse Standardisierungen optimiert werden. Neben einfachen Richtlinien zur Berechnung des
-­Unterstützungsbudgets gilt es auch an verschiedene Möglichkeiten der
-Sozialberatung zu denken: Nicht alle Sozialhilfesuchenden brauchen in
-gleichem Mass individuelle Beratung und in vielen Fällen ist eine gruppenweise Beratung möglich (z.B. im Rahmen von Integrationsprogrammen).
-Die Sozialhilfe muss deshalb über die nötigen personellen, finanziellen,
-organisatorischen und strukturellen Ressourcen verfügen.
-■
-
-Leistung und Gegenleistung
-
-Die Gewährung des sozialen Existenzminimums ist auf Grund der kantonalen Sozialhilfegesetze an die Mitwirkung der Hilfesuchenden gebunden.
-Massnahmen oder Programme zur beruflichen und/oder sozialen Inte­
-gration (vgl. Kapitel D) bauen darüber hinaus spezifisch auf dem Prinzip
-von Leistung und Gegenleistung auf: Das Erbringen von Erwerbsarbeit oder
-einer Leistung zur beruflichen und/oder sozialen Integration werden durch
-einen Einkommens-Freibetrag (EFB) bzw. durch eine Integrationszulage
-(IZU) anerkannt.
-SKOS-Richtlinien 12/15
-
-A.4–3
-
-SKOS-Richtlinien 04/05
-
-A.5
-
-Rechte und Pflichten unterstützter
-Personen
-
-Die Sozialhilfeorgane sollten die allgemeinen Rechte und
-Pflichten von Sozialhilfesuchenden auf einem Merkblatt festhalten.
-Mit Ausnahme besonderer Gruppen (wie der Asylsuchenden, die unter
-Bundesrecht fallen) richten sich die Rechte und Pflichten nach der kantonalen Gesetzgebung und umfassen mindestens die folgenden Punkte:
-
-A.5.1
-
-Rechte
-
-Die Sozialhilfeorgane sind verpflichtet, die Grundrechte
-(materielle Rechte und Verfahrensrechte) der unterstützten
-Personen zu respektieren.
-
-■
-
-Rechts- und Handlungsfähigkeit
-
-Die Tatsache, dass eine Person Sozialhilfe bezieht, schränkt ihre zivilrechtliche Rechts- und Handlungsfähigkeit nicht ein. Sie kann insbesondere
-nach wie vor Verträge abschliessen, ein Testament abfassen oder Prozesse
-führen. Die Unterstützung hat keine Auswirkung auf die Ausübung
-der elterlichen Sorge. Sozialhilfeorgane dürfen nur dann im Namen der
-unterstützten Person Rechte und Pflichten begründen, wenn sie dazu
-ausdrücklich ermächtigt sind (Vollmacht).
-■
-
-Verbot der Rechtsverweigerung und Rechtsverzögerung
-
-Sozialhilfeorgane dürfen eine Entscheidung nicht ausdrücklich verweigern
-oder stillschweigend unterlassen. Sie dürfen die Behandlung eines Gesuches
-auch nicht über Gebühr verzögern.
-SKOS-Richtlinien 04/05
-
-A.5–1
-
-■
-
-Rechtliches Gehör und Akteneinsicht
-
-Unterstützte Personen haben das Recht auf Akteneinsicht, das Recht auf
-Orientierung, Äusserung und Mitwirkung bei der Sachverhaltsabklärung,
-das Recht auf Prüfung ihres Ersuchens und auf Begründung des Entscheides
-sowie das Recht, sich im Verfahren anwaltlich vertreten zu lassen.
-■
-
-Schriftlich begründete Verfügung
-
-Die Sozialhilfeorgane eröffnen nach Massgabe des kantonalen Rechts
-ablehnende Entscheide schriftlich unter Angabe der Rechtsmittel. Nicht
-vollumfänglich gutgeheissene Gesuche sowie belastende Verfügungen
-sind zu begründen. Die Begründung muss so umfassend sein, dass die betroffene Person in der Lage ist, die Tragweite der Verfügung zu beurteilen
-und diese allenfalls, in voller Kenntnis der Umstände, an die Beschwerde­
-instanz weiterzuziehen. In der Verfügung müssen die Überlegungen genannt
-werden, von denen sich die Sozialhilfeorgane leiten liessen und auf die sie
-sich stützen.Vorbehalten bleibt das kantonale Recht.
-■
-
-Hilfe zur Selbsthilfe
-
-Die Sozialhilfeorgane sind verpflichtet, den Betroffenen solche Hilfe anzubieten, die sie in den Stand setzt, eine Notlage abzuwenden oder ihre
-Situation selbständig zu verbessern bzw. zu stabilisieren.
-
-A.5–2
-
-SKOS-Richtlinien 04/05
-
-A.5.2
-
-Pflichten
-
-Unterstützte Personen haben Pflichten, welche sich aus den
-Zielsetzungen der Sozialhilfe ergeben und in der kantonalen
-Gesetzgebung festgehalten sind. Diese beruhen insbesondere
-auf dem Grundgedanken von Leistung und Gegenleistung
-sowie auf dem Subsidiaritätsprinzip.
-
-■
-
-Auskunfts- und Meldepflicht
-
-Wer Sozialhilfe beantragt, ist verpflichtet, bei der Abklärung des Sachverhalts mitzuwirken. Die hilfesuchende Person hat wahrheitsgetreu über ihre
-Einkommens-, Vermögens- und Familienverhältnisse Auskunft zu geben.
-Insbesondere muss Einblick in Unterlagen gewährt werden, welche für
-die Feststellung der Unterstützungsbedürftigkeit und für die Budgetberechnung relevant sind (Mietverträge, Lohnabrechnungen, Bankbelege,
-Gerichtsentscheide usw.). Sie muss ihre Angaben schriftlich bestätigen
-und wird auf die Folgen falscher Auskunft hingewiesen. Veränderungen
-in den finanziellen und persönlichen Verhältnissen sind unverzüglich und
-unaufgefordert zu melden.
-■
-
-Minderung der Bedürftigkeit (zumutbare Selbsthilfe)
-
-Wer Sozialhilfe bezieht, hat nach seinen Kräften zur Verminderung und
-Behebung der Notlage beizutragen. Der Minderung der Bedürftigkeit
-dienen insbesondere
-– Suche und Aufnahme einer zumutbaren Erwerbstätigkeit
-Zumutbar ist eine Arbeit, die dem Alter, dem Gesundheitszustand und
-den persönlichen Verhältnissen der bedürftigen Person angemessen
-ist. Der zumutbaren Erwerbstätigkeit gleichzusetzen ist die Teilnahme
-an einem von den Sozialhilfeorganen anerkannten lohnwirksamen
-Beschäftigungsprogramm des zweiten Arbeitsmarktes, mit dem der
-eigene Unterhalt zumindest teilweise gedeckt werden kann. Bei der
-Arbeitssuche kann verlangt werden, dass nicht nur im angestammten
-Beruf, sondern in weiteren Erwerbsfeldern nach Arbeit gesucht wird.
-SKOS-Richtlinien 12/10
-
-A.5–3
-
-– Beitrag zur beruflichen und sozialen Integration
-Unterstützte Personen können zur Teilnahme an zweckmässigen und
-zumutbaren Massnahmen zur beruflichen und/oder sozialen Integration
-verpflichtet werden.
-– Geltendmachung von Drittansprüchen
-In Ausschöpfung des Subsidiaritätsprinzips sind unterstützte Personen
-verpflichtet, einen Rechtsanspruch auf (Ersatz-)Einkommen geltend zu
-machen (z.B. Lohnguthaben, Alimente, Versicherungsleistungen) sowie
-Nachzahlungen von Versicherungsleistungen abzutreten.
-■
-
-Sozialhilferechtliche Rückerstattungspflicht
-
-Kapitel E.3
-
-A.5–4
-
-SKOS-Richtlinien 12/10
-
-A.6
-
-Unterstützungsbudget und
-Unterstützungsbedürftigkeit
-
-Das individuelle Unterstützungsbudget setzt sich in jedem
-Fall aus der materiellen Grundsicherung (Kapitel B) und in
-vielen Fällen zusätzlich aus situationsbedingten Leistungen
-(Kapitel C.1), aus Integrationszulagen (Kapitel C.2) und/oder
-aus Einkommens-Freibeträgen (Kapitel E.1.2) zusammen.
-Zur materiellen Grundsicherung zählen folgende Positionen:
-■
-
-Wohnkosten (samt üblichen Nebenauslagen)
-
-■
-
-Medizinische Grundversorgung
-
-■
-
-Grundbedarf für den Lebensunterhalt
-
-Durch die materielle Grundsicherung werden die Grundbedürfnisse für
-eine bescheidene Lebensführung gedeckt.
-Situationsbedingte Leistungen (Kapitel C.1), Integrationszulagen (Kapitel
-C.2) sowie Einkommens-Freibeträge (Kapitel E.1.2) tragen über die Existenzsicherung hinaus dazu bei, wirtschaftliche und soziale Integration zu
-fördern oder zu erhalten.
-Ob eine Person unterstützt werden muss, zeigt nur ein genauer Vergleich
-der anrechenbaren Ausgaben und Einnahmen für ihren Haushalt. Je nach
-Situation kann der Bedarf bei gleicher Haushaltsgrösse auch mit identischen Wohnungs- und Gesundheitskosten unterschiedlich hoch sein.
-
-SKOS-Richtlinien 12/16
-
-A.6–1
-
-In der Regel sind Haushaltungen unterstützungsbedürftig,
-wenn das monatliche Nettoeinkommen nicht ausreicht, um
-die Kosten für die Grundsicherung gemäss Kapitel B dieser
-Richtlinien zu decken. Die Sozialhilfeorgane haben die Möglichkeit, bei Erwerbstätigkeit in der Anspruchsberechnung
-auf das Erwerbsbeinkommen einen Freibetrag gemäss E.1.2
-zu gewähren. Bei Anspruch auf eine Integrationszulage gemäss C.2 kann auch diese in der Anspruchsberechnung berücksichtigt werden. Situationsbedingte Leistungen gemäss
-Kapitel C.1 werden mit berücksichtigt, sofern es sich um
-ausgewiesene, bezifferbare und regelmässig wiederkehrende Auslagen handelt, die in der konkreten Lebenssituation
-zwingend notwendig sind.
-Diese Berechnung des Unterstützungsbudgets gilt für alle längerfristig
-unterstützten Personen, die in Privathaushaltungen leben und die fähig
-sind, den damit verbundenen Verpflichtungen nachzukommen. Vorbehalten bleiben kurzfristige Unterstützungen mit Überbrückungscharakter
-(während max. 3 Monaten) und einer realistischen Chance für Wiederherstellung der materiellen Unabhängigkeit. In diesen Fällen kann das
-soziale Existenzminimum sowohl unterschritten als auch überschritten
-werden.
-Die Darstellung auf der nächsten Seite enthält alle möglichen Rubriken
-im Unterstützungsbudget – von den Kosten für die materielle Grundsicherung (Wohnen, Gesundheit, Lebensunterhalt) über die situationsbedingten Leistungen bis zum Einkommens-Freibetrag (EFB) sowie der Integrationszulage (IZU) und stellt diese in den allgemeinen Zusammenhang
-der Bemessung von Unterstützungsleistungen und Existenzminima (vgl.
-auch Kapitel A.3) sowie in den konkreten Zusammenhang der folgenden
-Kapitel (B, C und E) dieser Richtlinien.
-
-A.6–2
-
-SKOS-Richtlinien 12/16
-
-leistungsbezogen
-
-Integrationszulage IZU
-
-EinkommensFreibetrag EFB
-
-Medizinische Grundversorgung MGV
-
-bedarfsbezogen
-
-Grundbedarf für den Lebensunterhalt GBL
-
-Wohnkosten WOK
-
-Supplément
-d'intégration SI
-
-Franchise sur le revenu provenant
-d'une activité lucrative FR
-
-Selon les
-prestations
-
-Materielle Grundsicherung
-
-max. Sanktionskürzung 30%
-
-Soziales Existenzminimum
-
-Soziales Existenzminimum plus EFB / IZU
-
-Situationsbedingte Leistungen SIL
-
-Prestations circonstancielles
-
-Frais médicaux de base
-
-Selon les besoins
-
-es besoins de base
-
-Forfait pour l'entretien FE
-
-SKOS-Richtlinien 12/15
-
-ial
-
-al plus FR / SI
-
-Réduction à titre de sanction max. 30%
-
-A.6–3
-
-SKOS-Richtlinien 12/12
-
-A.7
-
-Auszahlung von Unterstützungsleistungen
-
-Unterstützungsleistungen werden auf Grund einer Verfügung
-der zuständigen Behörde ausbezahlt.
-Gestützt auf das kantonale Prozessrecht gewährt das zuständige Sozialhilfeorgan Unterstützungsleistungen mittels einer Verfügung. Diese kann
-einen Rahmencharakter haben und nur die anrechenbaren Bedarfs- und
-Einnahmepositionen enthalten. Die zuständige Dienststelle hat so die
-Möglichkeit, das Budget regelmässig den effektiven Kosten (Ausgaben)
-und Einnahmen anzupassen. Ist die hilfesuchende Person mit der Bemessung der Unterstützung bzw. dem ausbezahlten Betrag nicht einverstanden, hat sie Anspruch auf eine schriftliche Verfügung mit Rechtsmittel­
-belehrung.
-Das zuständige Sozialhilfeorgan überweist den Unterstützungsbetrag in der Regel auf ein Konto der betroffenen Person oder händigt ihn in Form eines Schecks aus.
-In begründeten Fällen, das heisst, wenn die Person ihr Geld nicht einteilen kann oder wenn sie vom bargeldlosen Zahlungsverkehr überfordert
-ist, kann die zuständige Dienststelle die Unterstützung ratenweise bar
-ausbezahlen oder die Rechnungen direkt begleichen.
-Naturalleistungen haben einen diskriminierenden Charakter. Sie dürfen
-deshalb nur in Ausnahmefällen und mit besonderer Begründung ausgerichtet werden.
-
-SKOS-Richtlinien 04/05
-
-A.7–1
-
-SKOS-Richtlinien 04/05
-
-A.8
-
-Auflagen, Leistungskürzung und
-Leistungseinstellung
-
-Die Unterstützung durch die Sozialhilfe ist an die Mitwirkung der Hilfesuchenden gebunden. Die Sozialhilfeorgane haben unterstützte Personen
-im Einzelfall umfassend über ihre Rechte und Pflichten (vgl. Kapitel A.5.1
-und A.5.2) sowie über die Rechtsfolgen bei Nichterfüllung der Pflichten
-zu informieren.
-Einzelne Pflichten der unterstützten Person ergeben sich direkt aus der
-Gesetzgebung, andere müssen im Einzelfall konkretisiert werden. Dazu
-gehört insbesondere die Gegenleistungspflicht. Art und Umfang einer
-Gegenleistung orientieren sich an den individuellen Ressourcen und
-den persönlichen Verhältnissen der unterstützten Person und wird nach
-Möglich­keit gemeinsam ausgehandelt. Nicht alle Sozialhilfebeziehenden
-sind in der Lage, mit Gegenleistungen einen aktiven Beitrag zur Minderung der Unterstützungsbedürftigkeit beizutragen. Gründe dafür sind
-vielfach psychische oder körperliche Beeinträchtigungen. Das Ziel der
-Existenzsicherung darf in solchen Fällen nicht in Frage gestellt werden.
-Beim Einfordern von Pflichten sind die Grundsätze der Zumutbarkeit und
-der Verhältnismässigkeit zu beachten. Zu berücksichtigen sind neben den
-individuellen Möglichkeiten der betroffenen Person auch die tatsächlich
-vorhandenen Voraussetzungen zur Erbringung einer bestimmten Gegenleistung.
-Bei Nichteinhaltung von Auflagen und gesetzlichen Pflichten ist eine angemessene Leistungskürzung zu prüfen (vgl. Kapitel A.8.2).
-Das formelle Verfahren beim Anordnen von Auflagen und
-Sanktionen richtet sich nach der kantonalen Gesetzgebung.
-
-SKOS-Richtlinien 12/15
-
-A.8–1
-
-A.8.1
-
-Auflagen
-
-Die Ausrichtung wirtschaftlicher Hilfe kann mit einer Auflage verbunden
-werden. Damit soll auf das Verhalten der unterstützten Person eingewirkt
-und die Erfüllung von Pflichten verbindlich eingefordert werden. Auflagen
-müssen sich auf eine rechtliche Grundlage stützen. Der mit der Auflage
-verfolgte Zweck muss sich zwingend mit dem Zweck der Sozialhilfe
-decken. Die Auflage soll demnach die wirtschaftliche und persönliche
-Selbstständigkeit fördern oder die zweckdienliche Verwendung der Sozialhilfegelder sicherstellen. Die Prinzipien der Verhältnismässigkeit und
-der Gleichbehandlung sind zu beachten.
-Auflagen sind der betroffenen Person klar zu kommunizieren,
-entsprechend den kantonalen verfahrensrechtlichen Vorgaben in einfacher Schrift- oder in Verfügungsform. Die betroffene Person muss unmissverständlich wissen, was von ihr
-verlangt wird und welche Konsequenzen die Nichterfüllung
-einer Auflage nach sich zieht. Sie muss Gelegenheit erhalten,
-sich vorgängig zum Sachverhalt zu äussern.
-Verfahrensgrundsätze bei Auflagen und Sanktionen: vgl. Praxishilfe H.12.
-
-A.8–2
-
-SKOS-Richtlinien 12/15
-
-A.8.2
-
-Leistungskürzung als Sanktion
-
-Befolgt eine unterstützte Person die Auflagen nicht oder verletzt sie ihre
-gesetzlichen Pflichten, ist eine angemessene Leistungskürzung als Sanktion zu prüfen.
-Leistungskürzungen brauchen eine Grundlage in der kantonalen Gesetzgebung und müssen dem Grundsatz der Verhältnismässigkeit entsprechen. Sie sind in Form einer beschwerdefähigen Verfügung zu erlassen und entsprechend zu begründen
-(vgl. dazu H.12). Die betroffene Person muss Gelegenheit
-erhalten, sich vorgängig zum Sachverhalt zu äussern.
-Bevor eine Leistungskürzung als Sanktion angeordnet wird, ist zu prüfen, ob
-■
-■
-
-■
-
-das Fehlverhalten eine Kürzung rechtfertigt;
-der betroffenen Person bekannt war, welches Verhalten erwartet
-wird und dass die Nichtbefolgung zu einer Kürzung führen kann;
-die betroffene Person relevante Gründe für ihr Verhalten vorbringen kann.
-
-Eine Leistungskürzung als Sanktion muss klar von einer Verrechnung von
-Sozialhilfeleistungen im Rahmen der Rückerstattungspflicht (vgl. Kapitel
-E.3) unterschieden werden. Fallen Kürzung und Rückerstattungspflicht
-zusammen, darf der nachfolgende Sanktionsrahmen nicht überschritten
-werden.
-
-SKOS-Richtlinien 12/15
-
-A.8–3
-
-Kürzungsumfang
-
-■
-
-Als Sanktion können unter Beachtung des Grundsatzes der
-Verhältnismässigkeit der Grundbedarf für den Lebensunterhalt (GBL) um 5 bis 30 Prozent sowie Zulagen für Leistungen
-(EFB und IZU) gekürzt bzw. gestrichen werden.
-
-Der Grundsatz der Verhältnismässigkeit gebietet ein differenziertes, fallspezifisches Vorgehen. Die Kürzung hat sowohl in persönlicher als auch in sachlicher und zeitlicher Hinsicht in einem angemessenen Verhältnis zum Fehlverhalten zu stehen:
-■
-
-■
-
-■
-
-A.8–4
-
-Die Auswirkungen auf mitbetroffene Personen einer Unterstützungseinheit – insbesondere Kinder und Jugendliche – sind zu
-berücksichtigen;
-Das Ausmass des Fehlverhaltens ist bei der Bestimmung des
-Kürzungsumfangs zu beachten. Die maximale Kürzung von
-30 Prozent des Grundbedarfes für den Lebensunterhalt ist nur
-bei wiederholtem oder schwerwiegendem Fehlverhalten zulässig;
-Die Kürzung ist unter Berücksichtigung des Ausmasses des
-Fehlverhaltens zeitlich auf max. 12 Monate zu befristen. Bei
-Kürzungen von 20% und mehr ist diese in jedem Fall auf max.
-6 Monate zu befristen und dann zu überprüfen.
-
-SKOS-Richtlinien 12/15
-
-A.8.3
-
-Nichteintreten, Ablehnung oder Einstellung
-von Leistungen
-
-Es ist zu unterscheiden zwischen dem Nichteintreten auf ein Gesuch
-um Ausrichtung von Sozialhilfe, der Ablehnung eines Gesuchs sowie der
-Einstellung von Leistungen bei laufender Unterstützung.
-■
-
-Nichteintreten auf Gesuch oder Leistungseinstellung mangels
-Nachweis der Bedürftigkeit
-
-Der Anspruch auf Sozialhilfe setzt Bedürftigkeit voraus. Die hilfesuchende
-Person muss sowohl bei der Einreichung eines Unterstützungsgesuchs als
-auch während der Unterstützung über ihre Verhältnisse Auskunft erteilen
-und diese dokumentieren, soweit diese für die Beurteilung und Bemessung
-des Anspruchs erforderlich sind.
-Wenn eine gesuchstellende Person sich weigert, die zur
-­Bedarfsbemessung nötigen Angaben und Unterlagen vorzulegen, obwohl sie dazu ermahnt und über die Konsequenzen
-schriftlich informiert wurde, kann ein allfälliger Anspruch auf
-Sozialhilfeleistungen durch das Sozialhilfeorgan nicht geprüft
-werden. In diesem Falle ist ein Nichteintretensentscheid zu fällen. Bei laufenden Unterstützungsfällen können bei gleichem
-Sachverhalt nach entsprechender Mahnung und Gewährung
-des rechtlichen Gehörs die Leistungen eingestellt werden, mit
-der Begründung, dass die Bedürftigkeit nicht mehr beurteilt
-werden kann und erhebliche Zweifel an deren Fortbestand
-bestehen.
-
-Sind Hilfesuchende aufgrund persönlicher Einschränkungen objektiv
-nicht in der Lage, ihre Mitwirkungspflichten selbstständig wahrzunehmen, sind sie von den Sozialhilfeorganen bei der Beschaffung der
-Unterlagen zu unterstützen.
-
-SKOS-Richtlinien 12/10
-
-A.8–5
-
-Ablehnung des Gesuchs bei fehlenden Anspruchsvoraussetzungen
-
-■
-
-Wer ein Gesuch um Unterstützung durch die Sozialhilfe stellt, hat
-Anspruch auf eine Sachverhaltsabklärung. Sind die Voraussetzungen
-für einen Leistungsbezug nicht gegeben (fehlende Bedürftigkeit aufgrund der Bedarfsrechnung, Vermögen vorhanden), ist das Gesuch
-abzulehnen. Ablehnende Entscheide sind auf Begehren der antragstellenden Person in Form einer Verfügung zu erlassen.
-Einstellung von Leistungen wegen Verletzung der
-Subsidiarität
-
-■
-
-Die teilweise oder gänzliche Einstellung von Unterstützungsleistungen für die Grundsicherung stellt eine einschneidende Massnahme dar. Sie ist nur bei Verletzung
-der Subsidiarität zulässig und kann nicht als Sanktion
-verfügt werden. (Hinweise zum Vorgehen: vgl. Praxishilfe
-H.13).
-Eine (Teil-)Einstellung von Unterstützungsleistungen wegen Verletzung des Subsidiaritätsprinzips ist dann zulässig, wenn die unterstützte Person sich in Kenntnis der Konsequenzen ausdrücklich
-weigert, eine ihr mögliche, zumutbare und konkret zur Verfügung
-stehende Arbeit anzunehmen (vgl. Kapitel A.5.2). Gleiches gilt, wenn
-sich die unterstützte Person weigert, einen ihr zustehenden, bezifferbaren und durchsetzbaren Rechtsanspruch auf Ersatzeinkommen
-geltend zu machen, wodurch sie in der Lage wäre, ganz oder teilweise
-für sich selber zu sorgen. Die Geltendmachung des Ersatzeinkommens muss zumutbar sein.
-
-A.8–6
-
-SKOS-Richtlinien 12/15
-
-Im Umfang des erzielbaren Ersatzeinkommens besteht im Sinne
-des Subsidiaritätsprinzips keine Bedürftigkeit. Das erzielbare Ersatzeinkommen ist in der Bedarfsrechnung als Einkommen zu berücksichtigen und allenfalls ergänzend Sozialhilfe zu gewähren.
-Ferner ist eine Einstellung der Leistungen zulässig, wenn sich die unterstützte Person weigert, eine Liegenschaft oder andere über dem
-Vermögensfreibetrag liegende Vermögenswerte (z.B. Personenwagen, Schiffe, wertvolle Sammlerobjekte) innerhalb einer zumutbaren
-Frist zu verwerten (vgl. Kapitel E.2, E.2.2).
-
-SKOS-Richtlinien 12/15
-
-A.8–7
-
-A.9
-
-Nothilfe
-
-Nothilfe wird an Personen ausgerichtet, die kein Recht auf einen Verbleib in der Schweiz haben und in einer existenziellen
-Notlage sind.
-Wer in der Schweiz bleiben darf, beurteilt sich nach Bundesrecht, namentlich nach dem Ausländerrecht und dem Asylrecht. Insbesondere folgenden
-Personenkategorien steht kein Bleiberecht zu und sie erhalten bei Bedarf
-nur Nothilfe:
-–	Asylsuchende mit einem rechtskräftigen Nichteintretensentscheid
-und einer rechtskräftigen Wegweisung (inkl. Dublin-Out)
-–	Asylsuchende mit einem rechtskräftigen Negativentscheid und einer
-rechtskräftigen Wegweisung
-–	Personen, deren vorläufige Aufnahme aufgehoben wurde
-–	Personen, die das Bleiberecht nach Ausländerrecht verloren haben
-Entsprechend ist dieses Unterstützungssystem auf Personen aus der regulären Wohnbevölkerung nicht anwendbar.Vorbehalten bleibt das Sanktionssystem. Die SODK hat zur Nothilfe Empfehlungen herausgegeben.
-
-SKOS-Richtlinien 12/16
-
-A.9–1
-
-A.10 Sozialhilfe und Schwelleneffekte
-Das Zusammenspiel von Sozialleistungen, Erwerbseinkommen
-und Steuern kann zu Schwelleneffekten führen. In solchen
-Fällen kann es trotz Erhöhung des Erwerbs- und Renteneinkommens zu einer Verringerung des effektiv verfügbaren
-Einkommens kommen. Das verfügbare Einkommen ist dasjenige, welches einem Haushalt nach Abzug der Fixkosten und
-Steuern noch zur Verfügung steht.
-Schwelleneffekte führen zu negativen Erwerbsanreizen und widersprechen
-dem Grundsatz, dass sich Arbeit lohnen soll. Damit kann aus finanziellen
-Gründen oftmals der Verbleib in einem Leistungssystem attraktiver sein.
-Werden Schwelleneffekte vermieden, kann die Ablösung aus der Sozialhilfe
-erleichtert werden.
-■
-
-Schwelleneffekte in der Sozialhilfe
-
-Schwelleneffekte in der Sozialhilfe entstehen vor allem beim Ein- und beim
-Austritt. Diese können vermieden werden, wenn sowohl bei der Berechnung des Anspruchs beim Eintritt als auch beim Austritt aus der Sozialhilfe
-neben den Wohnkosten, den Gesundheitskosten und dem Grundbedarf die
-Integrationszulage (vgl. Kapitel C.2), der Einkommensfreibetrag (vgl. Kapitel
-E.1.2) und vorhersehbare situationsbedingte Leistungen (vgl. Kapitel A.6
-und C.1) einberechnet werden. Schwelleneffekte werden vermieden, wenn
-die Leistungen so lange gewährt werden, bis das Erwerbs- oder Renteneinkommen über dem verfügbaren Einkommen liegt, das ein Haushalt mit
-Sozialhilfe erzielt. Der Entscheid über das Vorgehen ist Sache der Kantone.
-■
-
-Systemübergreifende Schwelleneffekte
-
-Weitere Schwelleneffekte können im Zusammenspiel zwischen Sozialhilfe
-und anderen Sozialleistungen, dem Steuersystem oder dem Vollzug des
-Betreibungsrechts entstehen. Dies insbesondere dann, wenn in einem
-System sozialhilfebeziehenden Personen oder Haushaltungen bestimmte
-Leistungen (z.B. die volle individuelle Prämienverbilligung) oder EntlasA.10–1
-
-SKOS-Richtlinien 12/16
-
-tungen vorbehalten sind. Kann sich ein Haushalt aufgrund einer geringen
-Einkommenssteigerung von der Sozialhilfe ablösen, sind in der Folge
-Steuern zu bezahlen oder die volle Prämienverbilligung kann entfallen.
-Dadurch kann das verfügbare Einkommen stärker abnehmen, als das
-Erwerbs- oder Renteneinkommen gewachsen ist. Nur durch ein koordiniertes und gut abgestimmtes Transfersystem lassen sich Schwelleneffekte
-dauerhaft eliminieren.
-Je nach Ausgestaltung können alle der Sozialhilfe vorgelagerten Bedarfs­
-leistungen sowie einkommensabhängigen Tarife zu Schwelleneffekten
-führen. Das gilt beispielsweise für:
-–	Individuelle Prämienverbilligung
-–	Alimentenbevorschussung
-–	Tarife für familienergänzende Betreuung
-Generell weisen Leistungen, die mittels eines Prozentsystems oder eines
-Stufenmodells mit kleinen Stufen berechnet werden, keine oder geringe
-Schwelleneffekte auf. Leistungen mit groben Stufen und ohne Teilleistungen führen zu grösseren Schwelleneffekten.
-
-SKOS-Richtlinien 12/16
-
-A.10–2
-
-A.11 Zusammenarbeit zwischen
-der privaten und öffentlichen Sozialhilfe
-
-A.11.1 Ausgangslage
-Die Aufgabenteilung zwischen öffentlichen und nichtstaatlichen, nicht
-gewinnorientierten sozialen Institutionen hat heute komplementären
-Charakter. Das Ausmass der privaten Ausgaben im Funktionsbereich der
-Sozialhilfe beläuft sich auf rund ein Drittel der Ausgaben der öffentlichen
-Hand. Private Institutionen stellen nicht wegzudenkende soziale Angebote
-und Dienstleistungen zur Verfügung. Dieser namhaften Rolle ist Rechnung
-zu tragen.
-Deshalb gilt es, die Beziehungen zwischen öffentlichen und privaten Institutionen im Hinblick auf das Ziel der sozialen und beruflichen Integration
-von hilfesuchenden Personen partnerschaftlich zu gestalten.
-
-A11–1
-
-SKOS-Richtlinien 12/16
-
-A.11.2 Grundsätze
-Die Koordination der öffentlichen und privaten Sozialhilfe hat zum Ziel,
-die sozialen Leistungen für die Betroffenen zu verbessern. Dieses Ziel
-wird erreicht durch
-■
-
-■
-
-■
-
-■
-
-die Schaffung eines kohärenten und harmonisierten sozialen
-Netzwerks von öffentlichen und privaten Diensten
-den Austausch von Informationen, Wissen und Kompetenzen
-(unter Einhaltung der Bestimmungen des Datenschutzes)
-die Teilnahme der privaten Institutionen an der Ausgestaltung
-und Realisierung der Sozialpolitik
-den Zugang bedürftiger Personen zu geeigneten sozialen Stellen
-
-SKOS-Richtlinien 12/16
-
-A.11–2
-
-A.11.3 Massnahmen
-■
-
-Leistungsaufträge
-
-Die Ausgestaltung von Leistungsaufträgen mit verbindlichen Zielverein­
-barungen zwischen Institutionen erfolgt auf partnerschaftlicher Basis.
-■
-
-Gesetzliche Grundlage
-
-Der Grundsatz der Zusammenarbeit zwischen privaten und öffentlichen
-Sozialinstitutionen wird in die kantonalen Sozialhilfegesetze aufgenommen.
-■
-
-Öffentlichkeitsarbeit
-
-Um die Kenntnisse über Ausmass und Charakter der privaten sozialen
-Hilfe zu fördern, wird eine offensive Öffentlichkeitsarbeit betrieben.
-■
-
-Vertrauensbildende Massnahmen
-
-Öffentliche und private Institutionen fördern den Fachaustausch und
-etablieren einen reibungslosen Informationsfluss.
-■
-
-Koordination
-
-Mit der flächendeckenden Schaffung von Koordinations- und Kompetenzzentren wird ein interdisziplinärer Integrationsansatz verfolgt.
-
-A.11–3
-
-SKOS-Richtlinien 12/16
-
-B
-
-Materielle Grundsicherung
-
-B.1
-
-Begriff und Bedeutung
-
-Die materielle Grundsicherung umfasst alle in einem Privat­
-haushalt notwendigen Ausgabenpositionen. Diese sind im
-Umfang der empfohlenen Beträge bzw. der effektiven Kosten
-anzurechnen. Abweichungen von dieser Regelung sind nur
-im Rahmen der kantonalen Gesetzgebung oder im Rahmen
-der vorliegenden Richtlinien zulässig. Sie müssen durch das
-zuständige Sozialhilfeorgan begründet verfügt werden.
-Über die materielle Grundsicherung wird nicht nur das verfassungsmässige
-Recht auf eine menschenwürdige Existenz eingelöst, sondern auch der
-in der Schweiz übliche Unterstützungsstandard gemäss den kantonalen
-Sozialhilfegesetzen bestimmt.
-Die materielle Grundsicherung umfasst
-–
-
-den Grundbedarf für den Lebensunterhalt (nach Grösse des Haushaltes abgestuft, vgl. Äquivalenzskala in Kapitel B.2.2)
-
-–
-
-die Wohnkosten (einschliesslich der mietrechtlich anerkannten
-Neben­kosten)
-
-–
-
-die Kosten für die medizinische Grundversorgung
-
-Bei jungen Erwachsenen gelten bezüglich Grundbedarf und Wohnkosten
-besondere Regeln (vgl. Kapitel B.4).
-
-SKOS-Richtlinien 12/10
-12/16
-
-B.1–1
-
-■
-
-AHV-Mindestbeiträge
-
-AHV-Mindestbeiträge gelten nicht als Sozialhilfeleistungen und unterliegen
-keiner Rückerstattungspflicht. Aufgrund der Bundesgesetzgebung über
-die AHV/IV (Art. 11 AHVG und Art. 3 IVG) übernimmt das zuständige
-Gemeinwesen die AHV-Mindestbeiträge für bedürftige Personen.
-
-■
-
-Steuern
-
-Grundsätzlich werden aus Mitteln der Sozialhilfe weder laufende Steuern
-noch Steuerrückstände bezahlt.
-Für längerfristig unterstützungsbedürftige Personen ist ein Steuererlass
-zu erwirken. Bei nur vorübergehend Unterstützten ist zumindest um eine
-Stundung, u.U. verbunden mit einem Teilerlass, zu ersuchen.
-Eine besondere Situation kann sich im Zusammenhang mit EinkommensFreibeträgen (vgl. Kapitel E.1.2) stellen: Ab einem bestimmten Erwerbs­
-einkommen sind Steuern geschuldet, welche dann aber in der Regel aus
-dem Einkommens-Freibetrag beglichen werden können.
-
-B.1–2
-
-SKOS-Richtlinien 12/16
-
-B.2
-
-Grundbedarf für den Lebensunterhalt (GBL)
-
-B.2.1
-
-Anspruch und Inhalt
-
-Allen Bedürftigen, die in einem Privathaushalt leben und
-fähig sind, einen solchen zu führen, steht der Grundbedarf
-für den Lebensunterhalt zu (vgl. Kapitel A.6).
-
-DER GRUNDBEDARF FÜR DEN LEBENSUNTERHALT
-UMFASST DIE FOLGENDEN AUSGABENPOSITIONEN:
-■
-
-Nahrungsmittel, Getränke und Tabakwaren
-
-■
-
-Bekleidung und Schuhe
-
-■
-
-Energieverbrauch (Elektrizität, Gas etc.) ohne Wohnnebenkosten
-
-■
-
-■
-■
-
-■
-
-■
-■
-
-Laufende Haushaltsführung (Reinigung/Instandhaltung von
-Kleidern und Wohnung) inkl. Kehrichtgebühren
-Kleine Haushaltsgegenstände
-Gesundheitspflege ohne Selbstbehalte und Franchisen (z.B. selbst
-gekaufte Medikamente)
-Verkehrsauslagen inkl. Halbtaxabo (öffentlicher Nahverkehr,
-Unterhalt Velo/Mofa)
-Nachrichtenübermittlung (z.B.Telefon, Post)
-Bildung und Unterhaltung (z.B. Radio/TV-Konzession und -Geräte, Computer, Drucker, Sport, Spielsachen, Zeitungen, Bücher,
-Schulkosten, Kino, Haustierhaltung)
-
-■
-
-Körperpflege (z.B. Coiffeur,Toilettenartikel)
-
-■
-
-Persönliche Ausstattung (z.B. Schreibmaterial)
-
-■
-
-Auswärts eingenommene Getränke
-
-■
-
-Übriges (z.B. Vereinsbeiträge, kleine Geschenke)
-
-SKOS-Richtlinien 12/15
-
-B.2–1
-
-Nicht inbegriffen sind die Wohnungsmiete, die Wohnnebenkosten und
-die Kosten für die medizinische Grundversorgung sowie die situations­
-bedingten Leistungen (vgl. Kapitel C).
-Die Zusammensetzung der Ausgabenpositionen und die Höhe
-des Grundbedarfs für den Lebensunterhalt (GBL) orien­tieren
-sich an einem eingeschränkten Warenkorb an Gütern und
-Dienstleistungen des untersten Einkommensdezils, d.h. der
-einkommensschwächsten zehn Prozent der Schweizer Haus­
-haltungen. Auf diese Weise wird erreicht, dass die Lebensun­
-terhaltskosten von Unterstützten einem Vergleich mit den
-Ausgaben nicht unterstützter Haushaltungen, die in sehr be­
-scheidenen wirtschaftlichen Verhältnissen leben, standhalten.
-
-Die Anpassung des Grundbedarfs für den Lebensunterhalt an
-die Teuerung erfolgt zeitgleich und im gleichen prozentualen
-Umfang wie die Teuerungsanpassung der Ergänzungsleis­
-tungen zu AHV/IV. Die Beträge werden auf den nächsten
-Franken gerundet.
-
-B.2–2
-
-SKOS-Richtlinien 12/15
-
-Der Grundbedarf für den Lebensunterhalt (GBL) entspricht
-den alltäglichen Verbrauchsaufwendungen in einkommens­
-schwachen Haushaltungen und stellt somit das Mindestmass
-einer auf Dauer angelegten menschenwürdigen Existenz dar.
-Der Betrag liegt sowohl unter demjenigen für die Bemessung von Ergänzungsleistungen zu AHV und IV, als auch unter dem von der Konferenz der
-Betreibungs- und Konkursbeamten der Schweiz für die Berechnung des
-betreibungsrechtlichen Existenzminimums empfohlenen Grundbetrag. Er
-darf deshalb nur in begründeten Fällen und zeitlich befristet um einen
-bestimmten Prozentsatz unterschritten werden (vgl. Kapitel A.8.3). Bezüglich der besonderen Lebenssituation von jungen Erwachsenen wird
-auf Kapitel B.4 verwiesen.
-Der Grundbedarf für den Lebensunterhalt wird nach der Anzahl Personen in einem gemeinsam geführten Haushalt festgesetzt. Die unterschiedliche Verbrauchsstruktur von Kindern und Erwachsenen ist im Rahmen
-der Gesamtpauschale unerheblich.
-Über die von der SKOS entwickelte und langjährig erprobte Äquivalenzskala (vgl. Kapitel B.2.2) wird – ausgehend vom Haushalt mit einer
-Person – durch Multiplikation der analoge Gleichwert (= das Äquivalent)
-für den Mehrpersonen-Haushalt ermittelt. Die SKOS-Äquivalenzskala
-entspricht den Ergebnissen der nationalen Verbrauchsstatistik und hält
-auch internationalen Vergleichen stand.
-
-SKOS-Richtlinien 12/15
-
-B.2–3
-
-B.2.2
-
-Ab 2017* empfohlene Beträge für den
-Grundbedarf für den Lebensunterhalt (GBL)
-
-HaushaltsÄquivalenzGrundbedarf
-Pauschale
-grösse
-skala
-ab 2017		Person/Mt.
-
-Pauschale		ab 2017
-
-Mt./Fr.
-1 Person		1.00
-986.–		986.–
-2 Personen		1.53
-1’509.–		755.–
-3 Personen		1.86
-1’834.–		611.–
-4 Personen		2.14
-2’110.–		528.–
-5 Personen		2.42
-2’386.–		477.–
-pro weitere Person
-
-+200.–
-
-Ansätze für junge Erwachsene vgl. Kapitel B.4.
-Diese Pauschalbeträge ermöglichen es unterstützten Personen, ihr verfügbares Einkommen selbst einzuteilen und die Verantwortung dafür zu
-übernehmen. Ist eine unterstützte Person dazu nicht im Stand, trifft die
-zuständige Stelle geeignete Massnahmen (Budgetberatung, Pro-RataAuszahlungen, direkte Begleichung von anfallenden Kosten).
-
-* Der Grundbedarf 2017 entspricht dem Grundbedarf 2013 und den beschlossenen Richtlinienänderungen per 01.01.2016. Die Teuerungsanpassung von 0.4% per
-01.01.2015 wurde nicht übernommen. 2017 wird der Lebensbedarf bei den Ergänzungsleistungen zur AHV/IV nicht angepasst, entsprechend ergibt sich kein Teuerungsausgleich
-auf dem Grundbedarf der Sozialhilfe.
-
-B.2–4
-
-SKOS-Richtlinien 12/16
-
-B.2.3
-
-Personen in familienähnlichen Wohnund Lebensgemeinschaften
-
-Der Grundbedarf für den Lebensunterhalt wird anteilmässig
-im Verhältnis zur gesamten Haushaltsgrösse festgelegt.
-Unter den Begriff familienähnliche Wohn- und Lebensgemeinschaften fallen Paare oder Gruppen, welche die Haushaltfunktionen (Wohnen, Essen,
-Waschen, Reinigen usw.) gemeinsam ausüben und/oder finanzieren, also
-zusammenleben, ohne eine Unterstützungseinheit zu bilden (z.B. Konkubinatspaare, Eltern mit volljährigen Kindern).
-Durch das gemeinsame Führen des Haushalts entspricht der Bedarf der
-Wohn- und Lebensgemeinschaft jenem einer Unterstützungseinheit gleicher Grösse.
-
-B.2.4
-
-Personen in Zweck-Wohngemeinschaften
-
-Der Grundbedarf für den Lebensunterhalt wird unabhängig
-von der gesamten Haushaltsgrösse festgelegt. Er bemisst sich
-nach der Anzahl Personen in der Unterstützungseinheit. Der
-entsprechende Grundbedarf wird um 10 Prozent reduziert.
-Unter den Begriff Zweck-Wohngemeinschaften fallen Personengruppen,
-welche mit dem Zweck zusammen wohnen, die Miet- und Nebenkosten
-gering zu halten. Die Ausübung und Finanzierung der Haushaltsfunktionen
-(Wohnen, Essen, Waschen, Reinigen usw.) erfolgt vorwiegend getrennt.
-Durch das gemeinsame Wohnen werden neben der Miete einzelne Kosten, welche im Grundbedarf enthalten sind, geteilt und somit verringert
-(z.B.Abfallentsorgung, Energieverbrauch, Festnetz, Internet,TV-Gebühren,
-Zeitungen, Reinigung).
-Für junge Erwachsene in Zweck-Wohngemeinschaften ist die Berechnung
-gemäss Kapitel B.4 vorzunehmen.
-
-SKOS-Richtlinien 12/15
-
-B.2–5
-
-B.2.5 Personen in stationären Einrichtungen
-Bedürftigen Personen in stationären Einrichtungen (Heimen, Kliniken usw.),
-in therapeutischen Wohngemeinschaften oder in Pensionen ist an Stelle
-des Grundbedarfs für den Lebensunterhalt eine Pauschale zur Deckung
-der nicht im Pensionsarrangement enthaltenen Ausgabepositionen zu gewähren. Die Höhe der Pauschale ist nach der körperlichen und geistigen
-Mobilität abzustufen. Der Situation Jugendlicher und junger Erwachsener
-ist in diesem Zusammenhang besonders Rechnung zu tragen.
-Die Pauschale beträgt 255 bis 510 Franken pro Monat, falls
-nicht anderweitige kantonale Regelungen gelten.
-
-B.2–6
-
-SKOS-Richtlinien 12/14
-
-B.3
-
-Wohnkosten
-
-Anzurechnen sind die Wohnkosten nach den örtlichen Ver­
-hältnissen. Ebenfalls anzurechnen sind die mietrechtlich an­
-erkannten Nebenkosten.
-
-■
-
-Wohnraum
-
-Von Sozialhilfe beziehenden Personen wird erwartet, dass sie in günstigem
-Wohnraum leben. Das Mietzinsniveau ist regional oder kommunal unterschiedlich. Es wird deshalb empfohlen, nach Haushaltgrösse abgestufte
-Obergrenzen für die Wohnkosten festzulegen, die periodisch überprüft
-werden. Die erlassenen Mietzinsrichtlinien dürfen jedoch nicht dazu
-dienen, den Zu- oder Wegzug von wirtschaftlich schwachen Personen
-zu steuern. Entsprechend ist auf eine fachlich begründete Berechnungsmethode abzustellen, die gestützt auf Daten des lokalen und aktuellen
-Wohnungsangebotes angewendet wird. Bis zur definierten Obergrenze
-sind die Kosten zu übernehmen.
-Kinder haben nicht grundsätzlich Anspruch auf ein eigenes Zimmer.
-Bezüglich der besonderen Wohn- und Lebenssituation von jungen Erwachsenen sind die Kapitel B.4 und H.11 massgebend.
-
-■
-
-Nebenkosten
-
-Bei Mietverhältnissen sind nur die vertraglich vereinbarten Nebenkosten
-zu übernehmen, die rechtlich zulässig sind. Kosten für Heizung und Warmwasser sind nach effektivem Aufwand zu vergüten, sofern sie nicht über
-die Nebenkosten abgerechnet werden.
-
-SKOS-Richtlinien 12/10
-12/16
-
-B.3–1
-
-■
-
-Wohnkosten für Wohngemeinschaften
-
-Werden innerhalb einer Wohngemeinschaft nicht alle Personen unterstützt, werden in der Regel die für die jeweilige Haushaltsgrösse angemessenen Wohnkosten auf die Personen aufgeteilt.
-Bei Zweck-Wohngemeinschaften ist zu berücksichtigen, dass diese einen
-grösseren Wohnraumbedarf haben als familienähnliche Wohn- und Lebensgemeinschaften gleicher Grösse.
-
-■
-
-Wohneigentum
-
-Erweist sich der Verbleib im Wohneigentum als günstige und angemessene Lösung, sind der Hypothekarzins anstelle der Miete und die üblichen
-Nebenkosten bis auf weiteres zu übernehmen. Gleiches gilt für Gebühren
-sowie die nötigsten Reparaturkosten. Es besteht aber kein Anspruch auf
-Erhalt des Wohneigentums. Bei einer längerfristigen Unterstützung ist
-sorgfältig zu prüfen, ob ein Verkauf und Umzug in eine Mietwohnung nicht
-günstiger sind. Dabei ist auch zu klären, ob allfällige Mehrkosten für den
-Erhalt der Liegenschaft über eine Grundpfandsicherheit abgedeckt werden
-können (vgl. Kapitel E.2.2).
-
-■
-
-Überhöhte Wohnkosten
-
-Überhöhte Wohnkosten sind so lange zu übernehmen, bis eine zumutbare
-günstigere Lösung zur Verfügung steht. Übliche Kündigungsbedingungen
-sind in der Regel zu berücksichtigen.
-Bevor ein Umzug verlangt wird, ist die Situation im Einzelfall zu prüfen.
-Insbesondere ist zu berücksichtigen: Die Grösse und Zusammensetzung
-der Familie, allfällige Verwurzelung an einem bestimmten Ort, Alter und
-Gesundheit der betroffenen Personen sowie der Grad ihrer sozialen Integration. Ob bei jungen Erwachsenen mit eigenem Haushalt ein Wechsel
-in eine andere, günstigere Wohnform verlangt werden kann, ist anhand
-der im Kapitel B.4 erwähnten Kriterien zu prüfen.
-B.3–2
-
-SKOS-Richtlinien 12/16
-
-■
-
-Missachten der Auflage
-
-Weigern sich unterstützte Personen, eine günstigere Wohnung zu suchen
-oder in eine effektiv verfügbare und zumutbare günstigere Wohnung
-umzuziehen, dann können die anrechenbaren Wohnkosten auf jenen Betrag reduziert werden, der durch den Bezug einer günstigeren Wohnung
-entstanden wäre. Führt die Leistungsreduktion zum Verlust der Wohnung,
-unterbreitet das Gemeinwesen ein Angebot zur Notunterbringung.
-
-■
-
-Antritt und Beendigung von Mietverhältnissen
-
-Bei Bedarf und wenn eine Garantieerklärung nicht ausreicht, kann eine
-Sicherheitsleistung gewährt werden (Versicherung, Mietzinsgutsprache,
-Kaution). Ist sie nötig, gelten die Auslagen als Leistung im Rahmen der
-Wohnkosten. Die Sozialhilfeorgane müssen die Rückerstattung sicherstellen.
-Bei einem Wegzug aus der Gemeinde sollte das bisherige Sozialhilfeorgan
-abklären, ob der künftige Mietzins in der neuen Gemeinde akzeptiert wird.
-In der Regel werden beim Wegzug nebst der Miete die weiteren Unterstützungsleistungen für den ersten Monat vom bisherigen Sozialhilfeorgan
-ausgerichtet.
-
-SKOS-Richtlinien 12/16 
-
-B.3–3
-
-SKOS-Richtlinien 12/16
-
-B.4
-
-Junge Erwachsene
-
-Als „junge Erwachsene“ gelten in der Sozialhilfe alle Men­
-schen zwischen dem vollendeten 18. und dem vollendeten
-25. Altersjahr.
-Die spezifische Lebenssituation der jungen Erwachsenen in der Phase
-zwischen Schule, Berufsbildung und Arbeitsaufnahme (siehe dazu Praxishilfe
-H.11) und der Vergleich zu nicht unterstützten Personen in vergleichbarer
-Lebenslage verlangen eine sachlich differenzierte Anwendung der geltenden
-Unterstützungsrichtlinien. Bildungs- und Integrationsmassnahmen stehen
-bei dieser Gruppe im Fokus. Junge Erwachsene sollen aber durch materielle
-Unterstützung nicht besser gestellt werden als nicht unterstützte junge
-Leute mit niedrigem Einkommen.
-Von jungen Erwachsenen ohne abgeschlossene Erstausbildung
-wird erwartet, dass sie bei ihren Eltern wohnen, sofern kei­
-ne unüberbrückbaren Konflikte bestehen. Ist ein vom Fami­
-lienhaushalt abgelöstes Wohnen gerechtfertigt, haben junge
-Erwachsene eine günstige Wohngelegenheit in einer ZweckWohngemeinschaft zu suchen. Das Führen eines eigenen
-Haushaltes wird nur in Ausnahmefällen finanziert.
-
-■
-
-Junge Erwachsene in Wohn- und Lebensgemeinschaften
-Junge Erwachsene, die im Haushalt der Eltern oder in anderen
-familienähnlichen Gemeinschaften wohnen, werden nach den
-Prinzipien für Wohn- und Lebensgemeinschaften unterstützt
-(vgl. Kapitel F.5).
-
-SKOS-Richtlinien 12/15
-
-B.4–1
-
-Sie erhalten zur Deckung ihres Lebensunterhaltes den auf sie anteilsmässig anfallenden Grundbedarf (Unterhaltsbetrag geteilt durch die Anzahl
-der im Haushalt lebenden Personen = Kopfquote). Die anteilsmässigen
-Wohnkosten werden bei jungen Erwachsenen, die im Haushalt der Eltern
-leben, nur dann angerechnet, wenn den Eltern die Übernahme der vollen
-Wohnkosten nach den gesamten Umständen (wie persönliche Beziehung,
-finanzielle Verhältnisse) nicht zugemutet werden kann.
-
-Junge Erwachsene in Zweck-Wohngemeinschaften
-
-■
-
-Junge Erwachsene, die in einer Wohngemeinschaft ohne ge­
-meinsame Haushaltsführung leben, werden nach den Ansät­
-zen für den Zweipersonenhaushalt – umgerechnet auf die Ein­
-zelperson – unterstützt.
-Gemeint sind junge Erwachsene, die weder einen eigenen Haushalt führen, noch im Haushalt der Eltern leben oder sich in einer stationären
-Einrichtung mit Vollpension aufhalten; sondern in einer Wohngemeinschaft
-leben, ohne eine Wirtschaftsgemeinschaft zu bilden (sogenannte ZweckWohngemeinschaft, wie z.B. eine Studenten-Wohngemeinschaft). Sie erhalten zur Deckung ihres Lebensunterhaltes anteilmässig den Grundbedarf
-auf der Basis eines Zweipersonenhaushalts. Bei den Wohnkosten ist zu
-berücksichtigen, dass Zweck-Wohngemeinschaften einen grösseren Wohnraumbedarf haben als Wohn- und Lebensgemeinschaften gleicher Grösse.
-
-Junge Erwachsene mit eigenem Haushalt
-
-■
-
-Wenn aus zwingenden Gründen die Führung eines eigenen
-Haushaltes anerkannt wird, erfolgt die Unterstützung grund­
-sätzlich nach Kapitel B.2 und B.3.
-
-B.4–2
-
-SKOS-Richtlinien 12/15
-
-Der Grundbedarf für den Lebensunterhalt wird in den Fällen um 20 Prozent reduziert, wenn der oder die junge Erwachsene:
-–	nicht an einer auf die arbeitsmarktliche Integration ausgerichteten
-Ausbildung oder Massnahme teilnimmt,
-–
-keiner angemessenen Erwerbstätigkeit nachgeht,
-–
-keine eigenen Kinder betreut.
-Liegen die Voraussetzungen für einen eigenen Haushalt nicht vor, erfolgt die
-Unterstützungsberechnung nach einer angemessenen Übergangsfrist wie
-bei jungen Erwachsenen in Zweck-Wohngemeinschaften und der Umzug
-in eine günstigere Wohngelegenheit ist zu prüfen.
-
-SKOS-Richtlinien 12/15
-
-B.4–3
-
-SKOS-Richtlinien 12/15
-
-B.5
-
-Medizinische Grundversorgung (inkl.
-Krankenversicherung und Selbstbehalte/
-Franchise
-
-Die Gesundheitsversorgung im Rahmen der obligatorischen
-Grundversicherung gemäss KVG bildet Teil der materiellen
-Grundsicherung und ist in jedem Fall zu gewährleisten.
-Besteht ausnahmsweise kein Versicherungsschutz, so sind die Gesundheitskosten gegebenenfalls von der Sozialhilfe zu decken. Dies gilt auch
-für Selbstbehalte und Franchisen.
-Trotz des Obligatoriums kommt es vor, dass in der Schweiz lebende
-Personen nicht gegen Krankheit versichert sind. Dabei kann es sich insbesondere um Nichtsesshafte handeln. Bei ihnen sollte die Sozialhilfe für
-den Versicherungsschutz besorgt sein. Die Praxishilfen enthalten dazu
-konkrete Empfehlungen (vgl. Kapitel H.8).
-Die obligatorische Krankenversicherung gewährt Leistungen bei Krankheit, Unfall (soweit dafür keine Unfallversicherung aufkommt) und bei der
-Niederkunft. Familien und Einzelpersonen in bescheidenen wirtschaftlichen
-Verhältnissen haben Anspruch auf Prämienermässigung. Höhe und Art der
-Prämienverbilligung sind von Kanton zu Kanton verschieden.
-Die Prämien der obligatorischen Krankenversicherung
-(Grundversicherung) gelten nicht als Sozialhilfeleistung. Sie
-dürfen daher einem kostenersatzpflichtigen Gemeinwesen
-(z.B. Heimatkanton, vgl. ZUG Art. 3) nicht in Rechnung ge­
-stellt werden. Vorbehalten bleiben kantonale Ausführungs­
-bestimmungen zum KVG.
-
-SKOS-Richtlinien 12/16
-
-B.5–1
-
-Jener Teil der Prämien für die obligatorische Krankenversicherung, den
-bedürftige Personen allenfalls selbst bezahlen müssen, ist als Aufwandposition im Unterstützungsbudget zu berücksichtigen, ebenso wie die
-Kosten für Selbstbehalte und Franchisen.
-In begründeten Ausnahmefällen oder über einen absehbaren
-Zeitraum hinweg können auch Prämien für weitergehende
-Versicherungsleistungen angerechnet werden. Dieser Teil der
-Prämien gilt dann als situationsbedingte Sozialhilfeleistung
-(vgl. Kapitel C.1).
-
-B.5–2
-
-SKOS-Richtlinien 04/05
-
-C
-
-Situationsbedingte Leistungen
-und Integrationszulagen
-
-C.1
-
-Situationsbedingte Leistungen (SIL):
-Grundsätze
-
-Situationsbedingte Leistungen (SIL) berücksichtigen die besondere gesundheitliche, wirtschaftliche, persönliche und familiäre Lage von unterstützten Personen.
-Situationsbedingte Leistungen ermöglichen es einerseits, Sozialhilfe individuell sowie nach Bedarf auszurichten und andererseits das Gewähren
-besonderer Mittel mit bestimmten Zielen zu verknüpfen. Daraus ergeben
-sich zwei Arten von SIL:
-–
-
-Grundversorgende SIL, die zu gewähren sind, sobald ein bestimmter
-Bedarf eingetreten ist
-
-–	Fördernde SIL, die das Erreichen einer bestimmten Zielsetzung
-unter­stützen
-Bei der Beurteilung, ob die Kosten übernommen werden, spielt das Ermessen der Behörde eine wichtige Rolle. Je nach Art der SIL ist der Ermessenspielraum von sehr klein bis zu sehr gross, wobei auch entscheidend
-ist, welche Interessen sich konkret gegenüber stehen. In jedem Falle ist
-aber das Gewähren oder Nichtgewähren der Leistungen fachlich zu begründen und die übernommenen Kosten sollen stets in einem sinnvollen
-Verhältnis zum erzielten Nutzen stehen. Gleichzeitig ist zu vermeiden, dass
-SIL in einem Umfang gewährt werden, welcher gegenüber der Situation
-von Haushalten in bescheidenen wirtschaftlichen Verhältnissen, die nicht
-unterstützt werden, unangemessen erscheint.
-
-SKOS-Richtlinien 12/16
-
-C.1–1
-
-Grundversorgende SIL
-Es gibt Kosten, die nicht in jedem unterstützten Haushalt bzw. nur in
-bestimmten Situationen anfallen. Tritt diese Situation aber ein, ist die
-Übernahme angemessener Kosten stets nötig, weil sonst die Grundversorgung des Haushaltes infrage gestellt wird oder es für die unterstützten
-Personen nicht mehr möglich ist, selbstständig zu einer Verbesserung der
-Situation beizutragen. In diesen Konstellationen hat die Behörde teilweise
-keinen bzw. nur einen engen Ermessenspielraum. Hier geht es meist um
-folgende SIL: krankheits- oder behinderungsbedingte Auslagen, Kosten
-für die Betreuung von Kindern oder Erwerbsunkosten.
-Fördernde SIL
-Es gibt Kosten, deren Übernahme sinnvoll erscheint, weil die unterstützte
-Person dadurch einem nützlichen und mit der Sozialhilfe angestrebten Ziel
-näher gebracht wird. In diesen Fällen hat die Behörde meist ein grosses
-Ermessen; aber gleichzeitig auch Gelegenheit und eine Verantwortung,
-unterstützte Personen zu befähigen oder ihre Lage zu stabilisieren bzw.
-zu verbessern.
-Abgrenzung zum Grundbedarf
-Die Aufwendungen für situationsbedingte Leistungen werden im indivi­
-duellen Unterstützungsbudget berücksichtigt. Dabei ist zu beachten, dass
-im Grundbedarf (vgl. Kapitel B.2.1) bereits gewisse Leistungen enthalten
-sind, die nicht zusätzlich vergütet werden (z.B. Auslagen für den öffent­
-lichen Nahverkehr, Halbtaxabo).
-Einmalige Leistung
-Um eine drohende Notlage abzuwenden, können im Sinne der Präven­tion
-situationsbedingte Leistungen einmalig gewährt werden.
-
-C.1–2
-
-SKOS-Richtlinien 12/16
-
-Pauschalen und Höchstgrenzen
-In der Sozialhilfe werden grundsätzlich die effektiven anerkannten Kosten
-übernommen. Die zuständigen Organe können im Sinne einer Vollzugs­
-weisung aber Vorgaben machen, dass bestimmte SIL pauschalisiert oder
-nur bis zu einem bestimmten Maximum übernommen werden. In begründeten Ausnahmefällen geht das Individualisierungsprinzip trotz Pauschalisierung oder einer Höchstgrenze vor.
-
-SKOS-Richtlinien 12/16
-
-C.1–3
-
-C.1.1
-
-Erwerb und Integration
-
-Erwerbstätigkeit – ob voll- oder teilzeitlich – sowie die Erbringung nicht lohnmässig honorierter Leistungen (z.B. Beschäftigungsprogramme, Freiwilligenarbeit) sind in der Regel
-mit Auslagen verbunden, welche zu übernehmen sind.
-In der Bedarfsrechnung sind die effektiven Zusatzkosten für Erwerb und Integration vollumfänglich zu berücksichtigen, sofern diese das Erreichen der
-individuellen Ziele im Rahmen der Sozialhilfe unterstützen. Diese Kosten
-dürfen nicht mit Integrationszulagen (vgl. Kapitel C.2) oder EinkommensFreibeträgen (vgl. Kapitel E.1.2) verrechnet werden.
-Bei der Anrechnung der Kosten ist zu beachten, dass gewisse Kostenanteile (z.B. öffentliche Verkehrsmittel im Ortsnetz oder Nahrungsmittel
-und Getränke) bereits im Grundbedarf berücksichtigt sind (vgl. Kapitel
-B.2.1); deshalb ist nur die Differenz zu gewähren. Für die Mehrkosten
-auswärts eingenommener Hauptmahlzeiten gilt allgemein ein Ansatz von
-8–10 Franken pro Mahlzeit.
-Die Kosten für die Benützung eines privaten Motorfahrzeuges sind dann
-zu berücksichtigen, wenn das Fahrziel nicht auf zumutbare Weise mit den
-öffentlichen Verkehrsmitteln erreicht werden kann.
-Nicht als Erwerbsunkosten gelten die Auslagen für die Fremdbetreuung
-von Kindern Erwerbstätiger; diese Kosten werden gesondert angerechnet
-(vgl. Kapitel C.1.3).
-
-C.1–4 
-
-SKOS-Richtlinien 12/16
-
-C.1.2
-
-Bildung
-
-Die im Zusammenhang mit dem Schul-, Kurs- oder Ausbildungsbesuch entstehenden Kosten werden übernommen,
-­soweit sie nicht im Grundbedarf für den Lebensunterhalt (vgl.
-Kapitel B.2.1) enthalten sind oder über Stipendien gedeckt
-werden können.
-Die Grundkosten, die durch die Erfüllung der gesetzlichen Schulpflicht
-entstehen, sind durch den Grundbedarf für den Lebensunterhalt bereits
-abgegolten. Es können sich jedoch situationsbedingte Aufwendungen ergeben, die einer positiven Entwicklung des Kindes zuträglich sind.
-Allgemein sind im Grundbedarf für den Lebensunterhalt die üblichen
-Transportkosten am Wohnort der unterstützten Person eingerechnet.
-Erhöhte Fahrtkosten, besondere Kleidung oder auswärts einzunehmende
-Mahlzeiten sind gesondert zu entschädigen.
-Zur Beurteilung, wann Aus- und Weiterbildungskosten übernommen
-werden, beachte die Richtlinie H.6.
-
-SKOS-Richtlinien 12/16 
-
-C.1–5
-
-C.1.3
-
-Familie
-
-Den besonderen Bedürfnissen von Familien ist Beachtung zu
-schenken. Allfällige Mehrkosten sind im Rahmen der Sozialhilfe zu übernehmen.
-
-■
-
-Familienergänzende Betreuung
-
-Bei erwerbstätigen Eltern fallen häufig Kosten für die stunden- oder tageweise familienergänzende Betreuung der Kinder während der Arbeitszeit
-an. Diese Auslagen sind nach ortsüblichen Ansätzen anzurechnen. Während den Schulferien ist auf den erhöhten Betreuungsbedarf Rücksicht
-zu nehmen.
-Die Kosten für familienergänzende Kinderbetreuung sind auch dann zu
-übernehmen, wenn die Eltern aktiv auf Stellensuche sind oder an einer
-Integrationsmassnahme teilnehmen.
-Im Interesse des Kindes kann auch in anderen Situationen eine familien­
-ergänzende Kinderbetreuung nahe liegen und die Übernahme der Kosten
-rechtfertigen.
-■
-
-Vereinbarkeit von Beruf und Familie
-
-Gemeinsam mit der unterstützten Person ist – immer mit dem Kindswohl
-im Blick – die Vereinbarkeit von Berufstätigkeit und Familienpflichten abzuwägen. Der berufliche (Wieder-)Einstieg nach einer Geburt ist unter
-Berücksichtigung der individuellen Ressourcen und der Rahmenbedingungen so früh wie möglich zu planen. Erwartet wird eine Erwerbstätigkeit
-oder eine Teilnahme an einer Integrationsmassnahme, spätestens wenn das
-Kind das erste Lebensjahr vollendet hat (vgl. Kapitel A.5.2).*
-*	Ist die Aufnahme von Integrationsbemühungen gestützt auf die alte Regelung bei einer
-Person zurück gestellt worden, bis das jüngste Kind das dritte Lebensjahr vollendet
-hat, ist eine Übergangsfrist zu gewähren. Die neue Richtlinie soll in diesen Fällen erst
-ab Januar 2018 verbindlich angewendet werden.
-C.1–6
-
-SKOS-Richtlinien 12/16
-
-■
-
-Förderung und soziale Integration
-
-Fördermassnahmen, eine ambulante Unterstützung der Familie oder der
-Besuch einer Spielgruppe zur sozialen Integration bzw. Sprachförderung
-können sinnvoll sein. Gleiches gilt für Freizeitaktivitäten. Diese Auslagen
-sind entsprechend zu vergüten.
-■
-
-Besuchsrecht
-
-Reisekosten und zusätzliche Auslagen wie Mehrkosten für Verpflegung
-und Miete im Zusammenhang mit der Ausübung des Besuchsrechts oder
-der Pflege wichtiger verwandtschaftlicher Beziehungen sind zu vergüten.
-
-SKOS-Richtlinien 12/16 
-
-C.1–7
-
-C.1.4
-
-Gesundheit
-
-Im Bereich der Gesundheitsversorgung gibt es Leistungen
-und Kosten, welche über die medizinische Grundversorgung
-gemäss KVG (vgl. Kapitel B.5) hinausgehen, jedoch im konkreten Einzelfall sinnvoll, nutzbringend und ausgewiesen sind.
-Vergütet werden Auslagen für:
-–
-
-Hilfsmittel
-
-–
-
-Hilfe, Pflege und Betreuung zu Hause oder in Tagesstrukturen
-
-–
-
-Transport zur nächstgelegenen Behandlungsstelle
-
-■
-
-Zahnarztkosten
-
-Die Kosten jährlicher Zahnkontrollen und Dentalhygiene werden übernommen. Die Kosten für Zahnbehandlungen sind zu übernehmen, wenn
-die Behandlung nötig ist und in einer einfachen, wirtschaftlichen und
-zweckmässigen Weise erfolgt.
-Ausser in Notfällen ist vor jeder Behandlung ein Kostenvoranschlag zu
-verlangen. Dieser soll auch über das Behandlungsziel Auskunft geben.
-Die Kosten werden zum SUVA-Tarif bzw. zum Sozialtarif des jeweiligen
-Kantons übernommen. Bei kostspieligen Zahnbehandlungen kann das
-Sozialhilfeorgan die freie Wahl des Zahnarztes einschränken und einen
-Vertrauenszahnarzt beiziehen.
-■
-
-Zusatzversicherungen
-
-Die Prämien und Kosten, die über die medizinische Grundversorgung
-hinausgehen, können in begründeten Fällen übernommen werden. So
-z.B. für Alternativmedizin, Krankentaggeldversicherungen und Zahnversicherungen für Kinder.
-
-C.1–8 
-
-SKOS-Richtlinien 12/16
-
-C.1.5
-
-Weitere situationsbedingte Leistungen
-
-Soziale, psychologische oder pädagogische Gründe oder besondere Situationen von Betroffenen können weitere materielle Leistungen nötig machen. Diese müssen im Einzelfall
-begründet sein, und ihr Nutzen soll in einem sinnvollen Verhältnis zum finanziellen Aufwand stehen.
-Im Sinne einer nicht abschliessenden Aufzählung sind folgende Leistungen
-zu nennen:
-■
-
-Hausrat- und Haftpflichtversicherung
-
-Die Prämien für eine den Verhältnissen angepasste Hausrat- und Haftpflichtversicherung sowie die minimalen Selbstbehalte bei von der Versicherung anerkannten Schadensfällen sind zu übernehmen.
-■
-
-Ausweispapiere
-
-Die Auslagen für die Erneuerung von Ausweispapieren werden übernommen. Übernommen werden auch die Kosten für Aufenthaltsbewilligungen
-und die dafür notwendigen Papiere.
-■
-
-Wohnungseinrichtung
-
-Eine minimale Wohnungseinrichtung ist zu gewährleisten.
-■
-
-Umzug
-
-Von Sozialhilfebeziehenden wird erwartet, dass sie selbstständig und ohne
-Hilfe von professionellen Unternehmen umziehen. In besonderen Fällen
-können aber die Kosten für Hilfestellung beim Umzug übernommen
-werden. Die Auslagen für ein Mietfahrzeug für den Transport werden in
-der Regel übernommen.
-SKOS-Richtlinien 12/16
-
-C.1–9
-
-■
-
-Erholungsaufenthalte
-
-Erholungsaufenthalte sollen langfristig unterstützten Personen ermöglicht
-werden, die nach Kräften erwerbstätig sind, Betreuungsaufgaben wahrnehmen oder vergleichbare Eigenleistungen erbringen. Für die Finanzierung
-können Fonds und Stiftungen beigezogen werden.
-
-C.1–10 
-
-SKOS-Richtlinien 12/16
-
-C.2
-
-Integrationszulage (IZU)
-für Nicht-Erwerbstätige
-
-Mit der Integrationszulage werden Leistungen nicht erwerbstätiger Personen für ihre soziale und/oder berufliche Integration finanziell anerkannt.
-Die Integrationszulage beträgt je nach erbrachter Leistung
-und deren Bedeutung in der Regel zwischen 100 und 300
-Franken pro Person und Monat.
-
-Als anerkannte Leistungen gelten solche, welche die Chancen auf eine
-erfolgreiche Integration erhöhen oder erhalten. Sie sind überprüfbar und
-setzen eine individuelle Anstrengung voraus.
-Die Integrationszulage ist eine personenbezogene Leistung, die mehreren
-Personen im selben Haushalt gewährt werden kann.
-Die zuständigen Sozialhilfeorgane können die Obergrenze der kumulierten
-Integrationszulagen und Einkommens-Freibeträge bestimmen.
-
-SKOS-Richtlinien 12/15
-
-C.2–1
-
-SKOS-Richtlinien 12/15
-
-D
-
-Massnahmen zur sozialen
-und beruflichen Integration
-
-D.1
-
-Ausgangslage
-
-Die wirtschaftlichen und gesellschaftlichen Rahmenbedingungen haben sich grundlegend verändert. Für eine wachsende
-Gruppe von Personen im erwerbsfähigen Alter, insbesondere
-für ausgesteuerte Personen, besteht wenig Aussicht auf eine
-rasche und dauerhafte Integration in den Arbeitsmarkt. Deshalb braucht es Massnahmen zur sozialen und beruflichen
-Integration.
-Der Alltag unserer Gesellschaft ist dadurch geprägt, dass Menschen eine
-Leistung in Form von bezahlter oder unbezahlter Arbeit für andere er­
-bringen.Arbeit und Leistungsanerkennung sind zentrale Punkte der so­zialen
-Integration in unserer Gesellschaft. Entfallen diese, dann ergeben sich
-daraus oft eine Fülle von wirtschaftlichen, sozialen, gesundheitlichen und
-persönlichen Problemen. Die klassische Sozialhilfearbeit (mit individuell
-geleisteter wirtschaftlicher und persönlicher Hilfe) stösst überall dort an
-Grenzen, wo strukturelle Problemlagen, wie z.B. dauernde Erwerbslosigkeit
-oder fehlende bzw. falsche berufliche Qualifikation, hauptsächliche Ursache
-von Sozialhilfebedürftigkeit sind.
-Existenzsicherung im Sinne der Sozialhilfe meint immer auch
-Teilhabe und Teilnahme am wirt­schaftlichen, sozialen, kulturellen und politischen Leben. Eine moderne Sozialhilfe kann
-sich nicht allein auf finanzielle Aspekte beschränken. Sie muss
-den Integrationsgedanken in die Praxis umsetzen.
-
-SKOS-Richtlinien 04/05
-
-D.1–1
-
-Angesichts der Tatsache, dass sich der Anteil der vom sozialen Ausschluss
-bedrohten Bevölkerung vergrössert, kann sich die moderne Sozialhilfe
-nicht mehr auf die materielle Grundsicherung beschränken. Die Gesell­
-schaft hat alles Interesse, die soziale und berufliche Integration unter­
-stützter Personen zu fördern. Nicht nur wirkt sie damit einem drohenden sozialen Bruch entgegen, sondern es können dadurch auch weitere
-soziale Kosten (Kriminalität, psychische Krankheiten, chronische finanzielle Abhängigkeit usw.) verhindert oder zumindest eingedämmt werden
-(vgl. Kapitel A.3).
-
-D.1–2
-
-SKOS-Richtlinien 04/05
-
-D.2
-
-Grundsätze
-
-Zweck der Sozialhilfe ist die materielle Existenzsicherung. Ziel der
-Sozialhilfe ist die soziale und berufliche Integration.
-Jede bedürftige Person hat – unabhängig davon, ob sie an
-Integrationsmassnahmen teilnimmt – Anspruch auf Existenzsicherung (vgl. Kapitel A).
-Die Sozialhilfeorgane fördern die soziale und berufliche Integration von Hilfesuchenden. Dies geschieht durch finanzielle
-Anreize, verbunden mit persönlicher Beratung. Die Sozialhilfe kann diese Aufgabe nicht allein, sondern nur im Zusammenwirken mit den wirtschaftlichen und politischen Kräften
-auf lokaler, regionaler und kantonaler Ebene bewältigen.
-
-■
-
-Pflicht der Sozialhilfeorgane
-
-Die Sozialhilfeorgane haben dafür zu sorgen, dass den Hilfesuchenden
-geeignete, den lokalen und kantonalen Gegebenheiten angepasste Mass­
-nahmen zur Verfügung stehen oder solche vermittelt werden. Geeignet
-ist eine Massnahme, die dem Alter, dem Gesundheitszustand, den persönlichen Verhältnissen und den Fähigkeiten der hilfesuchenden Person
-angemessen ist, die deren soziale und berufliche Integration ermöglicht
-oder fördert und dadurch den gesellschaftlichen Ausschluss verhindert.
-Um den unterschiedlichen Lebenslagen der Betroffenen gerecht zu
-werden, muss eine breite Palette von Massnahmen angeboten werden.
-Berufliche Integration beginnt mit Sozialkompetenzen wie Zuverlässigkeit,
-Pünktlichkeit, Engagement, Lernbereitschaft, Beziehungsfähigkeit usw.
-Für einen nicht unbedeutenden Teil der Hilfesuchenden sind aus gesund­
-heitlichen oder anderen persönlichen Gründen rein berufliche Integrationsmassnahmen entweder nicht angezeigt oder nicht möglich: Für sie
-
-SKOS-Richtlinien 04/05
-
-D.2–1
-
-sollen soziale Integrationsmassnahmen bereitstehen, welche eine Alltags­
-struktur vermitteln und das Selbstbewusstsein der Betroffenen stärken.
-■
-
-Leistung – Gegenleistung (Prinzip der Gegenseitigkeit)
-
-Integrationsmassnahmen basieren auf der Idee von Leistung und Gegen­
-leistung als wechselseitig nützlichem Prozess. Die hilfesuchende Person
-nimmt an einem Projekt oder Programm teil, das ihr direkt zugute kommt.
-Für ihr Engagement sollen Hilfesuchende – auch im Sinne eines Anreizes – finanziell honoriert werden (vgl. Kapitel C.2). Weitere Anreize
-können z.B. der Erhalt einer Wohnung, die Erlangung eines Zertifikates
-oder die sozialen Kontaktmöglichkeiten und Anlässe sein, welche mit der
-Programmteilnahme verbunden sind.
-■
-
-Integrationsmassnahmen als Investition
-
-Integrationsmassnahmen müssen weitgehend von der öffentlichen Hand
-organisiert und finanziert werden, weil die Gemeinschaft vital an erfolg­
-reichen Integrations- und Reintegrationsprozessen interessiert ist. Ent­
-sprechende Investitionen zahlen sich längerfristig doppelt aus: über die
-Verminderung von Sozialleistungskosten (durch erhöhte wirtschaftliche
-Selbständigkeit der Betroffenen) und über die Sicherung des sozialen
-Friedens bzw. die Vermeidung von unfruchtbaren und in der Bekämpfung
-kostspieligen Spannungen (z.B. durch Schwarzarbeit, Kriminalität, Unru­
-hen, Ghettobildung, Häufung von psychosomatischen und psychischen
-Krankheiten).
-■
-
-Professionelle Abklärung und Begleitung
-
-Mit Integrationsmassnahmen soll eine drohende Desintegration für die
-Betroffenen aufgehalten und idealerweise ins Gegenteil verkehrt werden.
-Dies ist ein komplexer psychosozialer Prozess. Gezielte und wirksame
-Integrationsmassnahmen setzen daher von Anfang an eine gute fachliche
-Abklärung voraus, in deren Verlauf die hilfesuchende Person auch ent­
-sprechend informiert und motiviert wird.
-
-D.2–2
-
-SKOS-Richtlinien 04/05
-
-■
-
-Verbindlichkeit der Massnahme
-
-Die Teilnahme an einer Integrationsmassnahme wird in einem schriftlichen Vertrag zwischen der betroffenen Person und dem zuständigen
-Sozialhilfeorgan bzw. Programmträger festgehalten. Dieser Vertrag umfasst
-mindestens die folgenden Punkte:
-– Ziel, Zweck und Dauer der Massnahme
-– Gegenseitige Rechte und Pflichten
-– Ausmass der finanziellen und weiteren Leistungen
-– Konsequenzen bei Nichteinhaltung des Vertrags
-■
-
-Sanktionen
-
-Wenn die hilfesuchende Person eine schriftlich vereinbarte Massnahme
-ohne Zustimmung der anderen Vertragspartei abbricht bzw. gar nicht
-erst antritt oder wenn sie sich weigert, an einer ihr zumutbaren und als
-hilfreich qualifizierten Massnahme teilzunehmen, so kann dieses Verhalten
-gemäss Kapitel A.8 sanktioniert werden.
-■
-
-Verzicht auf Rückerstattung
-
-Den kantonalen Gesetzgebern wird empfohlen, Sozialhilfeleistungen, die
-auf dem Prinzip der Gegenseitigkeit und somit auf einer Gegenleistung
-der Bezüger/innen beruhen, von der Rückerstattungspflicht auszunehmen
-und auf die Geltendmachung der Verwandtenunterstützungspflicht zu
-verzichten.
-■
-
-Hilfe zur Selbsthilfe
-
-Massnahmen zur sozialen und beruflichen Integration beruhen grund­
-sätzlich auf den Stärken der betroffenen Personen. Sie gehen von den
-Ressourcen der Betroffenen – und nicht von ihren Defiziten – aus und
-bauen auf diesen auf. Deshalb ist qualifiziertes Fachpersonal sowohl bei
-der Planung als auch bei der Durchführung der Integrationsmassnahmen
-notwendig. Dadurch wird ein wirkungsorientierter und effizienter Einsatz
-der zur Verfügung stehenden Mittel gewährleistet.
-SKOS-Richtlinien 04/05
-
-D.2–3
-
-SKOS-Richtlinien 04/05
-
-D.3
-
-Art und Qualität von Integrationsmassnahmen
-
-Die Qualität einer Massnahme bemisst sich an ihrer Wirkung,
-d.h. am Nutzen, welchen sie für die teilnehmende Person einerseits und für die Allgemeinheit anderseits mit sich bringt.
-Jede Massnahme, jedes Projekt soll beiderseitigen Nutzen
-erzielen. Dabei stehen die Mehrung der Selbständigkeit und
-die Hebung des Selbstbewusstseins der Teilnehmenden im
-Vordergrund.
-Die Palette von Massnahmen zur sozialen und beruflichen Integration ist
-vielfältig. Grundsätzlich lassen sich folgende Massnahmen unterscheiden:
-– Berufliche Orientierungsmassnahmen
-– Integrationshilfen in den ersten Arbeitsmarkt
-– Einsatz- oder Beschäftigungsprogramme
-– Angebote im zweiten Arbeitsmarkt
-– Sozialpädagogische und sozialtherapeutische Angebote
-Alle diese Massnahmen können sowohl zur sozialen als auch
-zur beruflichen Integration beitragen und werden einzeln
-oder in Kombination von zwei oder mehreren Massnahmen
-eingesetzt. Welche Massnahmen im Einzelfall angebracht
-sind, hängt von der persönlichen Situation der Betroffenen
-ab. Die Zielsetzungen der Massnahmen sind gemeinsam mit
-den Betroffenen festzulegen und müssen die persönlichen
-Ressourcen wie auch das Umfeld (Familie, Arbeitsmarktsituation) realistisch berücksichtigen. Professionelle Abklärung, Begleitung (vgl. Kapitel A.4) und Evaluation (vgl.
-Kapitel D.4) von Integrationsmassnahmen sind deshalb unumgänglich.
-
-SKOS-Richtlinien 12/07
-
-D.3–1
-
-SKOS-Richtlinien 04/05
-
-D.4
-
-■
-
-Organisatorische Aspekte
-
-Interinstitutionelle Zusammenarbeit (IIZ)
-
-Im Bereich der sozialen und beruflichen Integration sind mit RAV, IV, Be­
-rufsberatung, Sozialhilfe, kirchlichen, gemeinnützigen und privaten Trägern
-die verschiedensten Stellen tätig. Nur eine enge Zusammenarbeit dieser
-Stellen verhindert Doppelspurigkeiten und führt zum Erfolg. Insbesondere zeigt die Erfahrung, dass eine klare inhaltliche und organisatorische
-Trennung zwischen sozialen und beruflichen Integrationsmassnahmen nicht
-möglich ist: Insbesondere bei langfristig oder dauerhaft Erwerbslosen ist
-eine ganzheitliche Problemsicht nötig. Auf lokaler oder regionaler Ebene
-ist daher eine Koordination der Angebote anzustreben, welche die un­
-terschiedlichen Interessen und Ausgangslagen der einzelnen Institutionen
-berücksichtigt und Zuständigkeiten wie Abgrenzungen deutlich festhält.
-■
-
-Einbezug der Wirtschaft
-
-Zusätzlich zur Interinstitutionellen Zusammenarbeit (IIZ) muss die Wirt­
-schaft in Form lokaler und regionaler Arbeitgeber einbezogen werden.
-Dies erhöht nicht nur die Vielfalt der Angebote, sondern ermöglicht auch
-nachhaltige berufliche Integration. Arbeitgeber sind über die Möglich­
-keiten der Integrationsmassnahmen von RAV, IV, Sozialhilfe usw. sowie
-über deren Leistungen wie Taggelder, Zulagen, Arbeitsplatzeinrichtung zu
-informieren. Ausserdem können die Arbeitgeber über materielle Anreize
-dazu angeregt werden, Sozialhilfesuchenden Arbeitsmöglichkeiten zur
-Verfügung zu stellen: Dies kann über die zeitlich befristete Übernahme
-eines Lohnanteils (Kombilöhne), die Übernahme des Arbeitgeberanteils an
-den Sozialversicherungsabgaben oder über andere Formen der Entlastung
-des Arbeitgebers geschehen; dadurch wird die allenfalls eingeschränkte
-Arbeitsproduktivität von Sozialhilfesuchenden kompensiert.
-
-SKOS-Richtlinien 04/05
-
-D.4–1
-
-■
-
-Einzugsgebiet von Integrationsprogrammen
-
-Gewisse Programme können nur von grösseren Institutionen oder für
-eine grössere Anzahl von Betroffenen angeboten werden. Erfolgversprechende Integrationsmassnahmen dürfen weder an einem zu kleinen
-Einzugsgebiet noch an engen Zugangsbeschränkungen noch an Zustän­
-digkeitsfragen scheitern. Für Gemeinden ausserhalb städtischer Agglo­
-merationen empfiehlt sich entsprechend die regionale Zusammenarbeit
-oder der Beitritt zu einem grösseren Verbund. Wirksame Integrations­
-programme erfordern ein differenziertes Angebot und ausreichend per­
-sonelle Ressourcen.
-■
-
-Überprüfung der Wirksamkeit
-
-Die Wirksamkeit angebotener Massnahmen zur sozialen und beruflichen
-Integration soll periodisch wissenschaftlich überprüft werden. Dabei ist
-es sinnvoll, sich auf kantonaler oder grossregionaler Ebene zum Zweck
-von Wirksamkeitsanalysen zusammenzuschliessen.
-■
-
-Kostenteilung zwischen Gemeinden und Kanton
-
-Die Aufgaben und Angebote moderner Sozialhilfe übersteigen die Mög­
-lichkeiten vieler Gemeinden. Die Umsetzung des Integrationsauftrages
-darf aber nicht an der mangelnden Solidarität einzelner Gemeinwesen
-scheitern. Kantone und Gemeinden sollten deshalb die Verantwortung
-für Integrationsmassnahmen gemeinsam tragen. Ein funktionierender
-horizontaler (interkommunaler) und vertikaler (kantonal-kommunal)
-Lastenausgleich bildet die Voraussetzung dafür, dass das Prinzip von
-Leistung und Gegenleistung in der Sozialhilfepraxis verwirklicht werden
-kann.
-
-D.4–2
-
-SKOS-Richtlinien 04/05
-
-D.5
-
-Finanzielle Aspekte
-
-Massnahmen zur sozialen und beruflichen Integration können grundsätzlich auf zwei Arten finanziert werden. In beiden Fällen muss Transpa­
-renz durch eine Vollkostenrechnung hergestellt werden:
-■
-
-Subjektfinanzierung
-
-Bei der Subjektfinanzierung werden die Kosten, die bei einer Integrationsmassnahme entstehen, von der zuständigen Sozialhilfebehörde zu
-Lasten des individuellen Unterstützungskontos übernommen.
-Bei der Subjektfinanzierung stellen sich besondere rechtliche Fragen be­
-züglich der Rückerstattungs- und Verwandtenunterstützungspflicht sowie
-der Weiterverrechnung (vgl. Kapitel D.2).
-■
-
-Objektfinanzierung
-
-Bei der Objektfinanzierung erhält der Träger Subventionen, die aufgrund
-eines Leistungsauftrages festgelegt werden. Nur über die Objektfinanzierung sind präventive Massnahmen möglich, die den Sozialhilfebezug
-erübrigen sollen. Die Finanzierung aus weiteren Quellen (IVG, AVIG,
-kantonale Arbeitslosenfonds) ist dabei zu prüfen.
-Es sind auch Mischvarianten zwischen Objekt- und Subjektfinanzierung
-denkbar.
-Leistungen, die der sozialen oder beruflichen Integration dienen, sind im
-Rahmen des ZUG verrechenbar, wenn es sich dabei um Unterstützun­
-gen im Sinne von Art. 3 ZUG handelt. Um diese Bedingung zu erfüllen,
-müssen die Leistungen
-■
-
-dem kantonalen Sozialhilferecht unterstehen und wirtschaftliche Hilfe darstellen,
-
-SKOS-Richtlinien 12/07
-
-D.5–1
-
-■
-
-■
-
-durch Sozialhilfeorgane an oder für bedürftige, an der Integrationsmassnahme teilnehmende Personen ausgerichtet werden,
-im Einzelfall aufgrund des individuellen Bedarfs bemessen sein.
-
-Unter diesen Voraussetzungen können solche Unterstützungen
-■
-
-■
-
-■
-
-den allgemeinen Lebensunterhalt der an der Integrationsmass­
-nahme Teilnehmenden decken,
-die von der Trägerschaft der Integrationsmassnahme den
-Teilnehmenden gegenüber erhobenen Beiträge übernehmen
-(Subjektfinanzierung),
-im Rahmen der Subjektfinanzierung neben den individuell
-zugeordneten bzw. den Teilnehmenden belasteten lnfrastrukturkosten auch die den Teilnehmenden durch die Trägerschaft der
-Integrationsmassnahme ausgerichteten Vergütungen umfassen.
-
-Aufgrund des ZUG nicht weiterverrechenbare Unterstützungen sind
-■
-
-■
-
-D.5–2
-
-Löhne inkl. Sozialleistungen, die auf einem Arbeitsvertrag
-beruhen bzw. mit Sozialversicherungsbeiträgen verbunden
-werden oder welche vom individuellen Bedarf unabhängig
-sind, ausser in Fällen, wo solche Vergütungen bereits über Teilnahmebeiträge (Subjektfinanzierung) gedeckt werden;
-an die lnfrastrukturkosten gewährte Staatsbeiträge (Objektfinanzierung).
-
-SKOS-Richtlinien 04/05
-
-E
-
-Anrechnung von Einkommen
-und Vermögen
-
-E.1
-
-Einkommen
-
-E.1.1
-
-Grundsatz
-
-Bei der Bemessung von finanziellen Leistungen der Sozial­
-hilfe wird prinzipiell das ganze verfügbare Einkommen einbezogen. Auf Erwerbseinkommen wird ein Freibetrag nicht
-angerechnet (vgl. Kapitel E.1.2).
-Gratifikationen, 13. Monatslohn oder einmalige Zulagen gelten als Erwerbseinkommen und werden zum Zeitpunkt der Auszahlung voll angerechnet
-(ohne Abzug eines Freibetrags).
-
-SKOS-Richtlinien 12/10
-
-E.1–1
-
-E.1.2
-
-Einkommens-Freibeträge EFB für Erwerbstätige
-
-Auf Erwerbseinkommen aus dem ersten Arbeitsmarkt von
-über 16-jährigen Unterstützten wird ein Freibetrag innerhalb
-der Bandbreite von 400 bis 700 Franken pro Monat gewährt.
-Kantone und/oder Gemeinden legen die Einkommens-Freibeträge (EFB)
-in Abhängigkeit vom Beschäftigungsumfang und/oder von der Lohnhöhe
-fest. Dabei sollen sie insbesondere die Auswirkungen der kantonalen
-Steuergesetzgebung auf niedrige Einkommen mit berücksichtigen. Für
-Jugendliche und junge Erwachsene bis zum vollendeten 25. Lebensjahr
-können besondere Regelungen getroffen werden.
-Mit dem Einkommens-Freibetrag (EFB) wird primär das Ziel verfolgt, die
-Erwerbsaufnahme oder die Erhöhung des Arbeitspensums zu erleichtern
-und damit die Integrationschancen zu verbessern. So soll ein Anreiz zur
-möglichst umfassenden und einträglichen Erwerbstätigkeit von Unterstützten geschaffen werden, wodurch dauerhaft finanzielle Leistungen der
-Sozialhilfe eingespart werden können.
-Praktika oder die Teilnahme an Integrations- oder Beschäftigungsprogrammen gelten nicht als Erwerbstätigkeit im Sinne der EinkommensFreibeträge (EFB). Die entsprechenden Leistungen werden deshalb mit
-Integrationszulagen (vgl. Kapitel C.2) honoriert. Die Behandlung von Lehrlingslöhnen kann besonders geregelt werden.
-Die Anspruchsberechtigung muss mindestens ein Mal jährlich überprüft
-werden. Den Kantonen wird empfohlen, den Übergang von materiellen
-Sozialhilfeleistungen zur wirtschaftlichen Selbständigkeit von Betroffenen
-derart zu gestalten, dass sich deren verfügbares Einkommen dadurch
-möglichst nicht verändert. Haushalte ohne Sozialhilfe sollen nicht schlechter gestellt sein als erwerbstätige Haushalte mit Sozialhilfe. Um dies zu
-erreichen und damit den Arbeitsanreiz zu erhalten, kann der Einkommensfreibetrag sowohl bei der Eintritts- als auch bei der Austrittsberechnung
-einbezogen werden.
-E.1–2
-
-SKOS-Richtlinien 12/10
-
-Die zuständigen Sozialhilfeorgane bestimmen die Obergrenze der kumulierten Einkommens-Freibeträge und Integrationszulagen (IZU); diese
-beträgt mindestens 850 Franken pro Haushalt und Monat.
-Die gewährten Freibeträge sollen im Unterstützungsbudget aufgeführt
-werden, um Transparenz zu gewährleisten.
-
-SKOS-Richtlinien 04/05
-
-E.1–3
-
-E.1.3
-
-Einkommen von Minderjährigen
-
-Erwerbseinkommen oder andere Einkünfte Minderjähriger,
-die mit unterstützungsbedürftigen Eltern im gleichen Haus­
-halt leben, sind im Gesamtbudget nur bis zur Höhe des auf
-diese Personen entfallenden Anteils anzurechnen.
-Die zur Deckung des Unterhalts bestimmten periodischen Leistungen wie
-Unterhaltsbeiträge, Kinderzulagen, Sozialversicherungsrenten sind für den
-Unterhalt des Kindes zu verwenden.Auch mittelbar oder unmittelbar zur
-Deckung des Unterhalts und somit zum Verbrauch bestimmte Leistungen
-wie Abfindungen, Schadenersatz und ähnliche Leistungen dürfen in Teilbeträgen gestützt auf Art. 320 Abs. 1 ZGB entsprechend den laufenden
-Bedürfnissen für den Unterhalt des Kindes – auch ohne Bewilligung der
-Kindesschutzbehörde – verbraucht, d.h. mit den Auslagen verrechnet
-werden.
-Übersteigen die periodischen Leistungen des Kindes aber den auf das
-minderjährige Kind entfallenden Anteil im Unterstützungsbudget, so bildet
-der übersteigende Teil Kindesvermögen im Sinne von Art. 319 ZGB.
-Arbeitserwerb des minderjährigen Kindes steht unter seiner Verwaltung
-und Nutzung, auch wenn es zusammen mit seinen Eltern im gleichen
-Haushalt lebt (Art. 323 Abs. 1 ZGB). Die Eltern sind in dem Mass von
-der Unterhaltspflicht befreit, als dem Kind zugemutet werden kann,
-den Un­terhalt aus seinem Arbeitserwerb selbst zu bestreiten (Art. 276
-Abs. 3 ZGB). In entsprechendem Umfang reduziert sich das Unterstützungsbudget der Eltern, denn die Eltern können gemäss Art. 323 Abs. 2
-ZGB verlangen, dass das Kind einen angemessenen Beitrag an seinen
-Unterhalt leistet.
-Es empfiehlt sich bei erwerbstätigen Jugendlichen ein eigenes
-Budget zu erstellen.
-
-E.1–4
-
-SKOS-Richtlinien 12/12
-
-E.2
-
-Vermögen
-
-E.2.1
-
-Grundsatz und Freibeträge
-
-In Übereinstimmung mit dem Subsidiaritätsprinzip ist die
-Verwertung von Bank- und Postcheckguthaben, Aktien, Obli­
-gationen, Forderungen, Wertgegenständen, Liegenschaften
-und anderen Vermögenswerten Voraussetzung für die Gewäh­
-rung von materieller Hilfe.
-
-■
-
-Persönliche Effekten und Hausrat
-
-Persönliche Effekten und Hausrat gehören zum unantastbaren und nicht
-anrechenbaren Besitz und entsprechen den unpfändbaren Vermögenswerten gemäss Schuldbetreibungs- und Konkursrecht.
-■
-
-Übriges Vermögen
-
-Sozialhilferechtlich zählen alle Geldmittel, Guthaben, Wertpapiere,
-Privatfahrzeuge und Güter, auf die eine hilfesuchende Person einen
-Eigentumsanspruch hat, zum anrechenbaren Vermögen. Für die Beurteilung
-der Bedürftigkeit jedoch sind die tatsächlich verfügbaren oder kurzfristig
-realisierbaren Mittel massgebend.
-Die Sozialhilfeorgane können von einer Verwertung des Vermögens absehen, wenn
-■
-
-■
-■
-
-dadurch für die Hilfeempfangenden oder ihre Angehörigen
-ungebührliche Härten entstünden,
-die Verwertung unwirtschaftlich wäre,
-die Veräusserung von Wertgegenständen aus anderen Gründen
-unzumutbar ist.
-
-SKOS-Richtlinien 04/05
-
-E.2–1
-
-Leistungen aus Genugtuung und Integritätsentschädigungen
-
-■
-
-Leistungen aus Genugtuung und Integritätsentschädigungen sind nur so
-weit anzurechnen, als sie bei Einzelpersonen 25’000 Franken, bei Ehepaaren
-40’000 Franken, zuzüglich pro minderjähriges Kind 15’000 Franken, maximal pro Familie 55’000 Franken übersteigen; massgeblich ist die Grösse der
-Unterstützungseinheit. Dadurch wird dem Umstand Rechnung getragen,
-dass die betreffenden Personen einen immateriellen Schaden erlitten haben
-und ihnen ein gewisser Ausgleich zugestanden werden muss.
-Kindesvermögen
-
-■
-
-Vermögen von minderjährigen Kindern darf nur im Rahmen des
-Kindesrechts angerechnet werden.
-Die Berücksichtigung von Erträgen des Kindesvermögens ist zulässig,
-soweit es sich nicht um freies Kindesvermögen im Sinne der Art. 321 und
-322 ZGB handelt. Für den Arbeitserwerb gilt Art. 323 ZGB (siehe auch
-Kapitel E.1.3). Während Abfindungen, Schadenersatz und ähnliche, für
-den Unterhalt des Kindes bestimmte Vermögensteile ohne Weiteres für
-den Kindesunterhalt verwendet und deshalb auch angerechnet werden
-dürfen, muss für den Einbezug des übrigen Kindesvermögens eine Einwilligung der Kindesschutzbehörde vorhanden sein (Art. 320 ZGB). Bei
-einer Sozialhilfe beziehenden Familie wird von den Eltern erwartet, dass
-sie um eine solche Bewilligung ersuchen.Andernfalls kann auch das Sozial­
-hilfeorgan an die Kindesschutzbehörde gelangen.
-
-E.2–2
-
-SKOS-Richtlinien 12/14
-
-■
-
-Vermögensfreibeträge
-
-Zur Stärkung der Eigenverantwortung und zur Förderung des Willens zur
-Selbsthilfe wird zu Beginn der Unterstützung oder wenn eine laufende
-Unterstützung abgelöst werden kann der gesuchstellenden bzw. unterstützten Person ein Vermögensfreibetrag zugestanden.
-EMPFOHLENE VERMÖGENSFREIBETRÄGE:
-für Einzelpersonen
-
-Fr. 4’000.–
-
-für Ehepaare
-
-Fr. 8’000.–
-
-für jedes minderjährige Kind
-
-Fr. 2’000.–
-
-jedoch max. Fr. 10’000.– pro Familie.
-
-SKOS-Richtlinien 04/05
-
-E.2–3
-
-E.2.2
-
-Grundeigentum
-
-Es besteht grundsätzlich kein Anspruch darauf, Grundeigen­
-tum zu erhalten.
-Verfügen unterstützte Personen über Grundeigentum (insbesondere Liegenschaften und Miteigentumsanteile), so gehören diese Vermögenswerte
-zu den eigenen Mitteln. Personen, die Liegenschaften besitzen, sollen
-nicht besser gestellt sein als Personen, die Vermögenswerte in Form von
-Sparkonten oder Wertschriften angelegt haben.
-Wenn eine Liegenschaft von der unterstützten Person selbst bewohnt
-wird, ist auf die Verwertung zu verzichten, falls sie zu marktüblichen oder
-sogar günstigeren Bedingungen wohnen kann (vgl. Kapitel B.3).
-Die Sozialhilfeorgane können ebenfalls von der Verwertung absehen, wenn
-jemand voraussichtlich nur kurz- oder mittelfristig unterstützt wird, wenn
-jemand in relativ geringem Umfang unterstützt wird oder wenn wegen
-ungenügender Nachfrage nur ein zu tiefer Erlös erzielt werden könnte.
-Für Immobilien im Ausland gelten dieselben Prinzipien wie
-für Immobilien in der Schweiz.
-Ist es sinnvoll, Grundbesitz zu erhalten, so empfiehlt es sich, eine Rück­
-erstattungsverpflichtung mit Grundpfandsicherung zu vereinbaren. Diese
-Rückerstattungsverpflichtung soll fällig werden, wenn die Liegenschaft
-veräussert wird oder wenn die unterstützte Person stirbt.
-
-E.2–4
-
-SKOS-Richtlinien 12/08
-
-E.2.3
-
-Lebensversicherungen der freien Vorsorge
-(Säule 3b)
-
-Eine Lebensversicherung zählt mit ihrem Rückkaufswert
-grundsätzlich zu den liquiden Eigenmitteln.
-Vom Rückkauf der Versicherung können Sozialhilfeorgane absehen, wenn
-der Ablauf der Versicherung oder Zahlungen aufgrund von Invalidität unmittelbar bevorstehen oder auf Grund der Ergebnisse aus der
-IV-Frühintervention Zahlungen der freien Vorsorge zu erwarten sind. In
-diesen Fällen ist es sinnvoll, die Prämie weiter zu zahlen und die Leistungen
-abtreten zu lassen.
-
-SKOS-Richtlinien 12/08
-
-E.2–5
-
-E.2.4
-
-AHV-Vorbezug
-
-Leistungen der AHV gehen grundsätzlich der Sozialhilfe vor
-und sind im Budget der unterstützten Person vollumfänglich
-anzurechnen.
-Mit der 10. AHV-Revision wurde die Möglichkeit geschaffen, die Altersrente bereits höchstens 2 Jahre vor der Erreichung des ordentlichen
-Rentenalters zu beziehen. Dieser Vorbezug führt zu einer lebenslänglichen
-Kürzung der Rente. Diese Einbusse kann entweder durch BVG-Leistungen
-oder mit Ergänzungsleistungen aufgefangen werden.
-Die gesetzliche Ordnung stellt sicher, dass beim Rentenvorbezug im
-Rahmen der Berechnung der jährlichen Ergänzungsleistungen lediglich die
-gekürzte Rente als Einnahme angerechnet wird. Damit soll auch Personen
-in bescheidenen wirtschaftlichen Verhältnissen der Rentenvorbezug ohne
-finanzielle Einbusse ermöglicht werden.
-Der Anspruch auf Rentenvorbezug kann nur für ein oder zwei ganze Jahre
-und nicht rückwirkend geltend gemacht werden, was bedeutet, dass er
-jeweils spätestens bis zum Geburtsmonat (für das dem Geburtsmonat
-folgende Lebensjahr) geltend gemacht werden muss. Die Anmeldung zum
-Vorbezug muss vom oder von der Versicherten persönlich erfolgen.
-Unterstützte Personen sollen grundsätzlich zum AHV-Renten-Vorbezug
-angehalten werden.
-
-E.2–6
-
-SKOS-Richtlinien 12/08
-
-E.2.5
-
-Freizügigkeitsguthaben (2. Säule) und Guthaben
-der privaten gebundenen Vorsorge (Säule 3a)
-
-Leistungen der 2. Säule und der Säule 3a gehen grundsätzlich
-der Sozialhilfe vor und sind im Budget der unterstützten Per­
-son vollumfänglich anzurechnen.
-Die Freizügigkeitsordnung sieht vor, dass Guthaben aus Freizügigkeitspolicen (bei Lebensversicherern) oder aus Freizügigkeitskonten (bei
-Banken) frühestens 5 Jahre vor und spätestens 5 Jahre nach Erreichen
-des BVG-Rentenalters ausbezahlt werden. Ebenso wird (auf Begehren)
-das Guthaben ausgelöst, wenn die InhaberInnen der Policen bzw. Konten
-eine ganze IV-Rente beziehen und das Invaliditätsrisiko nicht zusätzlich
-versichert haben, ihren Wohnsitz ins Ausland verlegen oder eine anerkannte selbständige Tätigkeit aufnehmen.
-Grundsätzlich sind Freizügigkeitsguthaben der 2. Säule und der Säule 3a
-zusammen mit dem AHV-Vorbezug oder dem Bezug einer ganzen IV-Rente
-herauszulösen. Der Lebensunterhalt ist ergänzend zur AHV- bzw. IV-Rente
-mit dem ausgelösten Guthaben zu bestreiten. Um der Zielsetzung der
-2. Säule (Sicherung der gewohnten Lebenshaltung in Ergänzung zu den
-Leistungen der AHV/IV) Rechnung zu tragen, soll die Anzehrung auslösbarer Freizügigkeitsguthaben nicht früher erfolgen. Decken AHV- bzw.
-IV-Rente und der anrechenbare Vermögensverzehr aus dem Freizügigkeitsguthaben den Lebensunterhalt nicht, können Ergänzungsleistungen
-beantragt werden.
-Ausgelöste Guthaben der 2. Säule und der Säule 3a sind liquides Vermögen und nach Eintritt der Fälligkeit für den zukünftigen Lebensunterhalt
-zu verwenden.
-
-SKOS-Richtlinien 12/08
-
-E.2–7
-
-SKOS-Richtlinien 04/05
-
-E.3
-
-Sozialhilferechtliche Rückerstattungs­
-pflicht
-
-Es ist zu unterscheiden zwischen Rückerstattung bei rechtmässigem Bezug
-und Rückerstattung bei unrechtmässigem Bezug. Bei Rückerstattungsforderungen gelten die Bestimmungen der kantonalen Sozialhilfegesetzgebung.
-Die Zuständigkeit und das anwendbare Recht ergeben sich aus Art. 26
-ZUG.
-Sind die gesetzlichen Grundlagen gegeben, ist die Rückerstattung von
-Sozialhilfeleistungen sowohl während einer laufenden Unterstützung
-als auch nach einer Ablösung von der Sozialhilfe statthaft. Bei laufendem
-Sozialhilfebezug kann die Rückerstattung ratenweise mit der auszurichtenden Sozialhilfe verrechnet werden. Bei der Festsetzung der monatlichen
-Raten ist darauf zu achten, dass die Höhe der Rückerstattung inkl. einer
-allfälligen Sanktion nicht weiter geht als die maximale Kürzungslimite von
-30%. Die Bedürfnisse mitunterstützter Personen (Kinder, Ehepartner/in)
-sind zu berücksichtigen.
-
-SKOS-Richtlinien 12/15
-
-E.3–1
-
-E.3.1 Rückerstattung bei rechtmässigem Bezug
-Die Wiedererlangung der wirtschaftlichen Unabhängigkeit unterstützter
-Personen ist das primäre Ziel der Sozialhilfe. Zur Förderung dieser Zielsetzung empfiehlt die SKOS:
-■
-
-■
-
-■
-
-■
-
-E.3–2
-
-Grundsätzlich keine Geltendmachung von Rückerstattungen
-aus späterem Erwerbseinkommen.
-Dort, wo die gesetzlichen Grundlagen die Rückerstattung aus
-Erwerbseinkommen zwingend vorsehen, wird empfohlen, eine
-grosszügige Einkommensgrenze zu berücksichtigen und die
-zeitliche Dauer der Rückerstattungen zu begrenzen, um die wirtschaftliche und soziale Integration nicht zu gefährden (H.9).
-Keine Rückerstattungspflicht auf Leistungen, welche zur Förderung der beruflichen und sozialen Integration gewährt wurden
-(EFB, IZU, SIL im Zusammenhang mit Integrationsmassnahmen).
-Personen, die infolge eines erheblichen Vermögensanfalles keine
-Unterstützung mehr benötigen, ist ein angemessener Betrag
-zu belassen (Einzelperson Fr. 25 000.–, Ehepaare Fr. 40 000.–,
-zuzüglich pro minderjähriges Kind Fr. 15000.–).
-Diese Freibeträge sollen auch zur Anwendung kommen, wenn
-nach Abschluss der Unterstützung innerhalb der kantonal geregelten Verjährungs- und Verwirkungsfristen bei späterem Vermögensanfall eine Pflicht zur Rückerstattung früher bezogener
-Leistungen besteht.
-
-SKOS-Richtlinien 12/10
-
-E.3.2 Rückerstattung bei unrechtmässigem
-		Bezug
-Unrechtmässig bezogene Unterstützungsleistungen sind rückerstattungspflichtig. Ein unrechtmässiger Bezug liegt insbesondere bei folgenden
-Sachverhalten vor:
-■
-
-Verletzung der Auskunfts- und Meldepflichten
-
-Die Sozialhilfeorgane machen die Hilfesuchenden auf die Pflicht aufmerksam, wahrheitsgetreu Auskunft zu geben und Änderungen in ihren
-Verhältnissen zu melden ( Kapitel A.5.2). Bezieht eine Person aufgrund
-falscher Auskünfte zu ihren Verhältnissen oder weil sie Änderungen in
-ihren Verhältnissen nicht gemeldet hat zu Unrecht Sozialhilfeleistungen,
-sind diese zurückzuerstatten.
-■
-
-Zweckwidrige Verwendung von Sozialhilfeleistungen
-
-Eine zweckwidrige Verwendung liegt vor, wenn Unterstützungsleistungen
-für klar definierte Ausgaben wie Mietzins, Krankenkassenprämien, Kosten
-für Fremdbetreuung usw. für andere Zwecke verwendet werden und
-dadurch eine Doppelzahlung zur Verhinderung einer möglichen künftigen
-Notlage erforderlich wird.
-Auf eine Rückerstattung kann (teilweise) verzichtet werden, wenn die
-betroffene Person die Sozialhilfeleistungen in gutem Glauben bezogen hat
-und die Rückforderung zu einer grossen Härte führen würde. Vor dem
-Entscheid ist eine Anhörung durchzuführen.
-
-SKOS-Richtlinien 12/10
-
-E.3–3
-
-SKOS-Richtlinien 12/10
-
-F
-
-Finanzielle Ansprüche gegenüber
-Dritten
-
-F.1
-
-Grundsätze
-
-Weil finanzielle Unterstützung immer subsidiär zu den an­
-deren Hilfsquellen geleistet wird (vgl. Kapitel A.4), macht die
-Sozialhilfe grundsätzlich alle zulässigen finanziellen Ansprü­
-che gegenüber Dritten geltend.
-Dabei kann es sich um Leistungen handeln, deren Einforderung im unmittelbaren Interesse der Sozialhilfesuchenden selbst liegt (z.B. ausstehende
-Lohn- oder Versicherungsleistungen). Andere Ansprüche werden vor­
-wiegend im Interesse der öffentlichen Finanzen bzw. der Steuerzahlenden
-geltend gemacht (z.B. Unterstützungsbeiträge von Verwandten oder
-Rückerstattungen von früher Unterstützten vgl. Kapitel E.3). Die Allgemeinheit hat ein Interesse daran, dass die Sozialhilfe ihren Auftrag
-so effizient wie möglich erfüllt. Die verschiedenen Interessenlagen sind
-leider nicht immer deckungsgleich.
-Wenn finanzielle Leistungen Dritter geltend gemacht werden,
-müssen im Einzelfall die wohlverstandenen Interessen der
-Hilfesuchenden, der Steuerzahlenden und der Allgemeinheit
-sorgsam gegeneinander abgewogen werden.
-
-SKOS-Richtlinien 04/05
-
-F.1–1
-
-SKOS-Richtlinien 04/05
-
-F.2
-
-Bevorschusste Leistungen Dritter
-
-Gemäss den kantonalen Sozialhilfegesetzen sind die Sozialhilfeorgane
-verpflichtet, den notwendigen Existenzbedarf auch dann sicherzustellen, wenn anderweitige Hilfe zwar im Prinzip beanspruchbar, aber nicht
-rechtzeitig verfügbar ist. Dies ist häufig bei Ansprüchen gegenüber der
-Sozialversicherung der Fall. Bevorschusst die Sozialbehörde solche Leis­
-tungen (im Umfang des Existenzbedarfs) und ergibt sich aus dem Gesetz
-kein klares Rückforderungsrecht, so hat sich die anspruchsberechtigte
-Person schriftlich zur Rückerstattung des bevorschussten Betrages zu
-verpflichten. Diese Verpflichtung gilt nur für den Fall, dass die erwartete
-Leistung später gewährt wird.
-Die Auszahlung von Versicherungsleistungen an Dritte
-(Drittauszahlung) bedarf eines Zahlungsauftrages des/der
-Berechtigten. Mit diesem Zahlungsauftrag wird die Sozial­
-versicherung angewiesen, das Guthaben dem entsprechenden
-Sozialhilfeorgan zu überweisen.
-Im Sozialversicherungsrecht besteht ein Abtretungs- und Pfändungsverbot
-(Ausnahme: Krankenversicherung). Damit kann grundsätzlich nur die
-berechtigte Person über die Versicherungsleistung verfügen.
-Gegen den Willen der berechtigten Person kann eine Drittauszahlung nur
-ausnahmsweise vorgenommen werden: nämlich dann, wenn die Gefahr
-einer Zweckentfremdung von Sozialversicherungsleistungen besteht.
-Hierfür müssen jedoch konkrete Hinweise gegeben sein.
-Im Bereich der Invalidenversicherung kann dem bevorschussenden So­
-zialhilfeorgan ein direktes Rückforderungsrecht zustehen, wenn das kantonale Sozialhilferecht es ausdrücklich vorsieht. In diesem Fall bedarf es
-keiner Ermächtigung durch die anspruchsberechtigte Person.
-
-SKOS-Richtlinien 04/05
-
-F.2–1
-
-Nachträglich eingehende Sozialversicherungsleistungen dür­
-fen nur dann mit im Voraus ausgerichteten Sozialhilfegeldern
-verrechnet werden, wenn die Leistungen und die Sozialhilfe­
-gelder denselben Zeitraum betreffen (Zeitidentität).
-Die Gemeinwesen (Bund, Kantone, Gemeinden) sollen nicht für denselben Zeitraum und für denselben Zweck doppelte Leistungen erbringen
-müssen. Die für einen bestimmten Zeitraum nachträglich eingehenden
-Versicherungsleistungen werden mit den im gleichen Zeitraum erbrachten
-Sozialhilfeleistungen verrechnet (BGE 121 V 17).
-
-F.2–2
-
-SKOS-Richtlinien 04/05
-
-F.3
-
-Eheliche und elterliche Unterhaltspflicht
-
-F.3.1
-
-Grundsatz
-
-Wenn unterstützte Personen Alimentenverpflichtungen
-haben, werden diese nicht ins Unterstützungsbudget aufge­
-nommen, da sie nicht der eigenen Existenzsicherung bzw.
-derjenigen des eigenen Haushaltes dienen.
-Alimentenberechtigte, die dadurch, dass Zahlungen nicht eingehen, in
-finanzielle Schwierigkeiten geraten, können ihr Recht auf Inkassohilfe und
-Bevorschussung geltend machen. Sind sie darüber hinaus unterstützungsbedürftig, so begründen sie an ihrem Wohnort einen eigenen Anspruch
-auf Sozialhilfe.
-
-SKOS-Richtlinien 04/05
-
-F.3–1
-
-F.3.2
-
-Eheliche Unterhaltspflicht
-
-Eheleute sorgen gemeinsam, ein jeder nach seinen Kräften,
-für den gebührenden Unterhalt der Familie (Art. 163 ff. ZGB).
-Werden Personen unterstützt, denen ein nachehelicher Unterhalt zusteht, so geht der entsprechende Anspruch im Umfang der bezogenen
-Sozialhilfe mit allen Rechten von Gesetzes wegen auf das unterstützende
-Gemeinwesen über (Art. 131 Abs. 3 ZGB).
-Während der Ehe kann das unterstützende Sozialhilfeorgan entweder
-eine Geltendmachung oder eine Abtretung des Unterhaltsanspruchs
-verlangen. Im Falle einer Abtretung sollte über den Anspruch bereits ein
-Rechtstitel bestehen.
-Verzichtet eine unterstützte Person auf eheliche Unterhalts­
-beiträge, obwohl der Ehegatte offensichtlich solche leisten
-könnte, so muss sie sich einen angemessenen Betrag anrech­
-nen lassen. Im Umfang dieses Betrags besteht im Sinne des
-Subsidiaritätsprinzips keine Bedürftigkeit.
-Unterhaltsbeiträge dürfen nur verrechnet werden, wenn die „verzichtende“
-unterstützte Person vorher über die Konsequenzen klar informiert und
-verwarnt wurde und wenn ihr genügend Zeit eingeräumt wurde, um
-ihre Ansprüche geltend zu machen. Die Anrechnung darf nicht erfolgen,
-wenn die unterstützte Person glaubhaft darlegt, dass sie keinen Ehegattenunterhalt erhalten kann.
-
-F.3–2
-
-SKOS-Richtlinien 04/05
-
-Die auf dem getrennten Wohnen von verheirateten Personen beruhenden
-Mehrauslagen sind lediglich dann zu berücksichtigen, wenn das Getrenntleben gerichtlich geregelt ist oder sonst wichtige Gründe dafür vorhanden
-sind. Letzteres kann z.B. bei beruflichen Umständen der Fall sein oder
-wenn ein Zusammenleben nicht zumutbar ist. Soweit in solchen Fällen
-keine angemessenen Unterhaltsbeiträge vereinbart worden sind, darf von
-der unterstützten Person verlangt werden, dass sie innert dreissig Tagen
-eine gerichtliche Festsetzung beantragt.
-
-SKOS-Richtlinien 04/05
-
-F.3–3
-
-F.3.3
-
-Elterliche Unterhaltspflicht
-
-Die Eltern haben für den Unterhalt des Kindes aufzukom­
-men, auch für die Kosten von Erziehung, Ausbildung und
-Kindesschutzmassnahmen (Art. 276 Abs. 1 ZGB).
-Wird der Unterhalt eines Kindes ganz oder teilweise aus öffentlichen
-Mitteln bestritten, so geht der Unterhaltsanspruch des Kindes gegenüber
-seinen Eltern in diesem Umfang mit allen Rechten auf das Gemeinwesen
-über (Art. 289 Abs. 2 ZGB). Ist die Unterhaltspflicht in einem gerichtlichen
-Urteil oder einem Unterhaltsvertrag festgelegt, so ist dieser Beitrag in
-Bezug auf den bereits verpflichteten Elternteil auch für die Sozialhilfe­
-organe verbindlich.
-Trägt die Sozialhilfe die Kosten für den Unterhalt von fremd­
-platzierten oder von mündigen, noch in Erstausbildung ste­
-henden Kindern (Art. 277 Abs. 2 ZGB), so hat die zuständige
-Behörde gestützt auf Art. 289 Abs. 2 ZGB bei den Eltern für
-die Dauer der Fremdplatzierung oder Erstausbildung Beiträge
-einzufordern.
-Fremdplatzierungen verursachen überdurchschnittliche Kosten in der
-Familie und wirken sich emotional und finanziell belastend aus. Bei der
-Berechnung des Elternbeitrages ist deshalb den Verhältnissen gebührend
-Beachtung zu schenken.
-Die Höhe des Unterhaltsbetrages soll der Leistungsfähigkeit der Eltern
-Rechnung tragen (Art. 285 ZGB) (vgl. Praxishilfe H.3). Kinderzulagen und
-andere für den Unterhalt des Kindes bestimmte Leistungen (Alimente,
-Waisenrenten, Zusatzrenten usw.) sind an das unterstützende Gemeinwesen zu überweisen. Daraus soll sich aber keine Unterstützungsbedürftigkeit der Eltern ergeben. Grundsätzlich hat auch jener Elternteil, dessen
-Unterhaltspflicht noch nicht mit Urteil oder Unterhaltsvertrag geregelt
-ist, Unterhaltsbeiträge zu entrichten.
-F.3–4
-
-SKOS-Richtlinien 12/07
-
-Unterhaltsbeiträge können nicht mit Beschluss der Fürsorgebehörde
-eingefordert werden. Wenn kein Urteil oder kein Unterhaltsvertrag
-vorliegt, hat im Streitfall das unterstützungspflichtige oder kostentragende Gemeinwesen (Art. 25 ZUG) eine Zivilklage zu erheben, die sich auf
-Unterhaltsleistungen für die Zukunft und für ein Jahr vor Klageerhebung
-erstrecken kann (Art. 279 ZGB).
-
-SKOS-Richtlinien 04/05
-
-F.3–5
-
-SKOS-Richtlinien 04/05
-
-F.4
-
-Familienrechtliche Unterstützungspflicht
-(Verwandtenunterstützung)
-
-Die gegenseitige Unterstützungspflicht in auf- und absteigender Linie
-(Kinder–Eltern–Grosseltern) ist in den Artikeln 328 und 329 ZGB geregelt. Pflichtig sind in erster Linie Eltern gegenüber (mündigen) Kindern
-und umgekehrt. Weder pflichtig noch unterstützungsberechtigt sind
-Geschwister, Stiefeltern und Stiefkinder sowie verschwägerte Personen.
-Der Anspruch auf Leistungen ist in der Reihenfolge der Erbberechtigung
-geltend zu machen. Sind mehrere in Frage kommende Verwandte vorhanden, so sind primär die Verwandten ersten Grades (Eltern, Kinder)
-heranzuziehen. Unter Verwandten gleichen Grades besteht eine nach ihren
-Verhältnissen anteilmässige Verpflichtung.
-Beitragsleistungen sollen lediglich bei Verwandten mit über­
-durchschnittlichem Einkommen bzw. Vermögen gestützt auf
-die Angaben der Steuerbehörde geprüft werden.
-Gemäss Art. 328 Abs. 1 ZGB sind nur diejenigen Verwandten unterstützungspflichtig, die in günstigen Verhältnissen leben. Gemäss Rechtsprechung des Bundesgerichts lebt in günstigen Verhältnissen, wem aufgrund
-seiner Einkommens- und Vermögenssituation eine wohlhabende Lebensführung möglich ist. Massgebende Bemessungsgrundlage ist das steuerbare
-Einkommen gemäss Bundessteuer zuzüglich Vermögensverzehr. Die
-Prüfung der Beitragsfähigkeit sollte deshalb nur erfolgen, wenn die Einkommenszahlen der in Privathaushalten lebenden Verwandten über den
-nachfolgenden Sätzen liegen:
-
-SKOS-Richtlinien 12/08
-
-F.4–1
-
-Alleinstehende
-Verheiratete
-
-Fr. 120’000 .–
-
-Fr. 180’000 .–
-
-Zuschlag
-pro minderjähriges
-oder in Ausbildung
-befindliches Kind
-Fr. 20’000 .–
-
-Vom steuerbaren Vermögen ist ein Freibetrag (Alleinstehende Fr. 250’000.–,
-Verheiratete Fr. 500’000–, pro Kind Fr. 40’000.–) abzuziehen. Der verbleibende Betrag soll aufgrund der durch­schnittlichen Lebenserwartung
-umgerechnet (Jahresbetrag) und zum Einkommen gezählt werden (vgl.
-Umrechnungstabelle in Praxishilfen H.4).
-Es ist sinnvoll, Beiträge von Verwandten auf Grund gegensei­
-tiger Absprachen zu erzielen, wobei stets die Auswirkungen
-auf die Hilfesu­chenden und auf den Hilfsprozess mit zu be­
-denken sind.
-Verwandtenbeiträge können nicht mit Beschluss der Fürsorgebehörden
-eingefordert werden. Im Streitfall hat das unterstützungspflichtige oder
-kostentragende Gemeinwesen (Art. 25 ZUG) eine Zivilklage zu erheben,
-die sich auf Unterhaltsleistungen für die Zukunft und für höchstens ein Jahr
-vor Klageerhebung erstrecken kann (Art. 279 ZGB).Wie bei der Berechnung der Elternbeiträge müssen auch bei der Verwandtenunterstützung
-die Verhältnisse im Einzelfall genau geprüft werden, bevor Beiträge geltend
-gemacht werden. Die aktive Unterstützung der pflichtigen Verwandten
-bei der Problembewältigung (z.B. Betreuungsleistungen) ist angemessen
-zu berücksichtigen.
-Gemäss Art. 329 Abs. 2 ZGB ist die Unterstützungspflicht in besonderen
-Umständen (z.B. schweres Verbrechen gegenüber dem Pflichtigen oder
-einer diesem nahe verbundenen Per­son, Verletzung familienrechtlicher
-Pflichten gegenüber dem Pflichtigen oder dessen Angehö­rigen) zu ermässigen oder gar aufzuheben.
-F.4–2
-
-SKOS-Richtlinien 12/08
-
-Haben Pflichtige in erheblichem Umfang Grundeigentum oder andere
-Vermögenswerte, deren (teilweise) Verwertung im Moment nicht möglich
-oder nicht zumutbar ist, sind spezielle Vereinbarungen zu treffen (Fälligkeit des Betrages nach Verkauf der Vermögenswerte oder nach Ableben
-der Pflichtigen, gegebenenfalls mit grundpfandrechtlicher Sicherstellung).
-
-SKOS-Richtlinien 04/05
-
-F.4–3
-
-SKOS-Richtlinien 04/05
-
-F.5
-
-Familienähnliche Wohnund Lebensgemeinschaften
-
-F. 5.1
-
-Grundsätze
-
-Die in einer familienähnlichen Wohn- und Lebensgemeinschaft
-(vgl. Definition Kapitel B.2.3) zusammenlebenden Personen
-werden nicht als Unterstützungseinheit erfasst.
-Für jede unterstützte Person ist ein individuelles Unterstützungskonto
-zu führen.
-Nicht unterstützte Personen haben alle Kosten, die sie verursachen, selbst
-zu tragen. Dies betrifft insbesondere die Aufwendungen für den Grund­
-bedarf für den Lebensunterhalt, die Wohnkosten und die situationsbedingten Leistungen. Die Kosten werden innerhalb der Gemeinschaft grundsätzlich nach Pro-Kopf-Anteilen berücksichtigt (vgl. Kapitel B.2 und B.3).
-Die in familienähnlichen Wohn- und Lebensgemeinschaften
-zusammenlebenden Personen sind in der Regel rechtlich nicht
-zu gegenseitiger Unterstützung verpflichtet. Einkommen und
-Vermögen werden daher nicht zusammengerechnet.
-Ein Beitrag der nicht unterstützten Person im Budget der unterstützten
-Person kann nur unter den Titeln Entschädigung für Haushaltführung oder
-Konkubinatsbeitrag angerechnet werden, sofern die entsprechenden Voraussetzungen erfüllt sind. Insbesondere ist zu beachten, dass ein Konkubinatsbeitrag nur bei einem stabilen Konkubinat angerechnet werden kann.
-Ein Konkubinat (auch gleichgeschlechtliche eheähnliche Wohn- und Lebensgemeinschaft) gilt als stabil, wenn es mindestens zwei Jahre andauert
-oder die Partner mit einem gemeinsamen Kind zusammenleben.
-
-SKOS-Richtlinien 12/14
-
-F.5–1
-
-F.5.2
-
-Entschädigung für Haushaltsführung
-
-Von einer unterstützten, in einer Wohn- und Lebensgemein­
-schaft lebenden Person wird zur Minderung der Unterstüt­
-zungsbedürftigkeit (vgl. Kapitel A.5.2) erwartet, im Rahmen
-ihrer zeitlichen und persönlichen Möglichkeiten den Haushalt
-für nicht unterstützte berufstätige Kinder, Eltern, Partner und
-Partnerin zu führen. Ausgeschlossen sind Wohngemeinschaf­
-ten ohne gemeinsame Haushaltsführung.
-Für die erwartete Arbeitsleistung im Haushalt hat die unterstützte Person
-Anspruch auf eine Entschädigung, die ihr als Einnahme anzurechnen ist.
-Die Rollenverteilung wird aufgrund äusserer Indizien (Arbeitspensum,
-Arbeits- und Leistungsfähigkeit) eingeschätzt.
-Der Umfang der von der unterstützten Person erwarteten Arbeitsleistung
-im Haushalt hängt von ihrer zeitlichen Verfügbarkeit und ihrer Arbeitsleistungsfähigkeit ab. Insbesondere sind deren Erwerbstätigkeit,Teilnahme
-an Ausbildungs- oder Integrationsmassnahmen und die gesundheitliche
-Situation zu beachten.
-Die Höhe der Entschädigung ist einerseits von der erwarteten Arbeitsleistung der unterstützten Person und andererseits von der finanziellen
-Leistungsfähigkeit der pflichtigen Person abhängig. Die Hälfte des Überschusses (Einnahmen minus erweitertes SKOS-Budget, vgl. Praxishilfe H.10)
-wird bis maximal 950 Franken angerechnet.
-Der Betrag an die unterstützte Person ist im Rahmen der finanziellen
-Leistungsfähigkeit mindestens zu verdoppeln, wenn eines oder mehrere
-Kinder der pflichtigen Person betreut werden.
-
-F.5–2
-
-SKOS-Richtlinien 12/14
-
-F.5.3
-
-Konkubinatsbeitrag
-
-Leben die Partner in einem stabilen Konkubinat und wird nur
-eine Person unterstützt, werden Einkommen und Vermögen
-des nicht unterstützten Konkubinatspartners angemessen
-berücksichtigt.
-Vom nicht unterstützten Konkubinatspartner wird erwartet, dass er
-zunächst für seine eigenen Kosten und bei gegebener Leistungsfähigkeit
-für die vollen Kosten der gemeinsamen, im gleichen Haushalt lebenden
-Kinder aufkommt.
-Bei weiterer Leistungsfähigkeit wird ein Konkubinatsbeitrag mittels erweitertem SKOS-Budget errechnet (vgl. Praxishilfe H.10).
-Konkubinatspaare, bei denen beide Partner unterstützt werden, sind
-­materiell nicht besser zu stellen als ein unterstütztes Ehepaar.
-
-SKOS-Richtlinien 12/14
-
-F.5–3
-
-SKOS-Richtlinien 12/14
-
-G
-
-Rechtsgrundlagen
-
-ZGB
-
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907
-(SR 210)
-
-ZUG
-
-Bundesgesetz über die Zuständigkeit für die Unterstützung
-­Bedürftiger (Zuständigkeitsgesetz) vom 24. Juni 1977 (SR 851.1)
-
-Auf der Webseite der SKOS (www.skos.ch), unter der Rubrik «SKOSRichtlinien " Rechtsgrundlagen», finden sich unter anderem folgende
-Informationen:
-– Kantonale Sozialhilfegesetze und -verordnungen
-– Zusammengefasste Bundesgerichtsentscheide
-Weitere nützliche Webseiten sind:
-– sozialhilferecht.weblaw.ch
-Diese Datenbank zum Sozialhilferecht umfasst alle relevanten Entscheide
-des Bundesgerichts ab 1975, Entscheide des EJPD zum Zuständigkeitsgesetz (ZUG), kantonale Rechtsprechung, die SKOS-Richtlinien, kantonale
-Gesetzesgrundlagen und ein Thesaurus für das Sozialhilferecht. Um auf
-die Datenbank zugreifen zu können, braucht es ein Abonnement.
-– swisslex.ch
-Das umfassende Angebot dieser Rechtsinformationsplattform beinhaltet die
-Urteilssammlungen der eidgenössischen Gerichte und der meisten letztinstanzlichen kantonalen Gerichte, zurückgehend zum Teil bis in die 70er-Jahre
-des letzten Jahrhunderts, im Falle des Bundesgerichts sogar ab 1954. Um
-auf die Datenbank zugreifen zu können, braucht es ein Abonnement.
-– bger.ch
-Entscheidsammlung des Bundesgerichts
-SKOS-Richtlinien 12/12
-
-G.1–1
-
-SKOS-Richtlinien 12/12
-
-H
+Version vom 1.1.2022
 
 Praxishilfen
 
-H.1
+SKOS-Beratungsforum
+Allgemeiner Teil: Geltungsbereich, Ziele und Prinzipien
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Grundlagen der Sozialhilfe, SKOS/Köniz 2021
+Unterstützung im Migrationsbereich
+
+Unterstützung ausländischer Personen aus Drittstaaten,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem EU/EFTA-Raum,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem Asyl- und
+Flüchtlingsbereich, Merkblatt SKOS 2019
+
+Medizinische Nothilfe / Finanzierungsfragen bei
+Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+Anwendung der SKOS-Richtlinien in den Kantonen
+
+SKOS-Monitoring Sozialhilfe: Bericht 2018
+
+SKOS-Monitoring Sozialhilfe: Bericht 2016
+
+SKOS-Monitoring Sozialhilfe: Bericht 2014
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+A.2.
+
+Ziele der Sozialhilfe
+Richtlinien
+
+1
+
+Sozialhilfe sichert die Existenz von bedürftigen Personen. Sie stellt Angebote
+bereit, um die berufliche und soziale Integration zu fördern.
+
+2
+
+Sozialhilfe ermöglicht die Teilhabe am wirtschaftlichen, sozialen, kulturellen
+und politischen Leben und garantiert damit die Voraussetzungen für ein
+menschenwürdiges Dasein.
+
+3
+
+Sozialhilfe ist das unterste Netz der sozialen Sicherheit und trägt wesentlich
+dazu bei, die Grundlagen unseres demokratischen Staates zu erhalten und
+den sozialen Frieden zu sichern.
+Erläuterungen
+
+a)
+
+Verfassungsrechtliche Grundlagen
+Aus verschiedenen verfassungsrechtlichen Garantien (insbesondere dem
+Schutz der Menschenwürde dem Diskriminierungsverbot und der
+persönlichen Freiheit) erschliesst sich, dass existenzsichernde Leistungen
+nicht bloss das nackte Überleben, sondern darüber hinaus eine minimale
+Teilhabe am sozialen, kulturellen und politischen Leben ermöglichen sollen.
+Ohne einen angemessenen Lebensstandard greifen zahlreiche
+Grundrechtspositionen ins Leere (u.a. das Recht auf Ehe und Familie, die
+Meinungs- und Informationsfreiheit oder politische Rechte). Das
+verfassungsrechtliche Leistungsziel liegt somit darin, ein menschenwürdiges
+Dasein innerhalb einer Gesellschaft zu ermöglichen.
+
+b)
+
+Bedeutung von Kooperation und Lastenausgleich
+Die Ziele der Sozialhilfe lassen sich nur durch Zusammenwirken mit den
+wirtschaftlichen und politischen Kräften auf lokaler, regionaler und
+kantonaler Ebene erreichen. Dabei ist auch ein funktionierender
+horizontaler (interkommunaler) und vertikaler (kantonal-kommunaler)
+Lastenausgleich zur Finanzierung der Sozialhilfe notwendig.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+c)
+
+Angebote zur beruflichen und sozialen Integration
+Jede Person nimmt Verantwortung für sich selber wahr und trägt nach ihren
+Kräften zur Bewältigung der Aufgaben in Staat und Gesellschaft bei (Art. 6
+BV). Die Sozialhilfe fördert die Eigenverantwortung durch Hilfe zur
+Selbsthilfe.
+Die Sozialhilfe bietet aber auch Hilfestellungen, um individuelle Notlagen zu
+bewältigen und deren strukturelle Ursachen zu kompensieren. Wo die
+individuellen Ressourcen zur Verhinderung oder Überwindung einer Notlage
+fehlen, werden kompensierende Angebote zur Förderung der beruflichen
+und sozialen Integration bereitgestellt.
+Geeignet sind Angebote, welche den beruflichen Voraussetzungen, dem
+Alter, dem Gesundheitszustand, den persönlichen Verhältnissen und den
+Fähigkeiten der unterstützten Person entsprechen.
+Bei der Bewältigung von individuellen und strukturell verursachten Notlagen
+stösst die Sozialhilfe an Grenzen. Es ist deshalb Aufgabe der Sozial- und
+Gesellschaftspolitik, tragfähige Grundlagen zur Vermeidung und
+Verminderung von individueller und struktureller Not zu schaffen.
+
+Praxishilfen
 
-Zu Kapitel A.6: Berechnungsblatt
+SKOS-Beratungsforum
+Allgemeiner Teil: Geltungsbereich, Ziele und Prinzipien
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Grundlagen der Sozialhilfe, SKOS/Köniz 2021
+Soziale Existenzsicherung
+
+Das soziale Existenzminimum der Sozialhilfe, Grundlagen
+SKOS 2020
+
+Armut und Armutsgrenze, Grundlagen SKOS 2020
+
+Der Anspruch auf existenzsichernde Leistungen und seine
+verfassungsrechtlichen Grundlagen, Studie SKOS/Pascal Coullery 2019
+Herausforderungen für Sozialhilfeziele
+
+Langzeitbezug in der Sozialhilfe, Grundlagen SKOS 2021
 
-Berechnungsblatt zur Bemessung der Sozialhilfe
-Klient/in:
+SKOS-Richtlinien
 
-Monat, Jahr:
+Version vom 1.1.2022
 
-Ausgaben:
-Materielle Grundsicherung:
-B.2.2
-B.3
-B.3
+
 
-B.5
+Corona-Epidemie Aktuelle Lage und zukünftige
+Herausforderungen für die Sozialhilfe, Analysepapier SKOS 2020
+
+Kostenentwicklung der Sozialhilfeleistungen,
+Grundlagen SKOS 2021
+
+Berufliche Integration von Flüchtlingen und vorläufig
+Aufgenommenen, Grundlagen SKOS 2016
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+A.3.
 
-Grundbedarf für den Lebensunterhalt
-für _____-Personen-Haushalt
-Wohnungskosten  ❑ mit NK   ❑ ohne NK
-Allfällige Wohn-Nebenkosten
-•
-Medizinische Grundversorgung
-• Grundversicherung KVG
-• Weitere
+Prinzipien der Sozialhilfe
+Richtlinien
 
-Fr. pro Monat
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
+Menschenwürde
+1
 
-Situationsbedingte Leistungen (Gestehungskosten)
-bei Berufstätigkeit/Integrationsmassnahmen
-C.1.1
-
-C.1.3
-
-• Mehrkosten auswärtige Verpflegung
-• Zusatzkosten Verkehrsauslagen
-• Fremdbetreuung Kinder
-• Weitere
-
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-
-Total Grundsicherung		Fr.______.___
-
-Integrationszulage
-C.2
-
-Integrationszulage (IZU)
-IZU zweite Person
-
-Fr.______.___
-Fr.______.___
-
-Total Integrationszulagen		Fr.______.___
-
-Weitere situationsbedingte Leistungen
-Kapitel C
-
-•
-•
-
-Total situationsbedingte Leistungen
-
-Fr.______.___
-
-Total anrechenbarer Aufwand
-
-Fr.______.___
-
-SKOS-Richtlinien 12/16
-
-Fr.______.___
-Fr.______.___
-
-H.1–1
-
-Einnahmen:
-E.1.1
-
-F.3
-F.1
-F.5.2
-
-Erwerbseinkommen: 1. Person
-Erwerbseinkommen: 2. Person
-Kinderzulagen
-Alimente, Alimentenbevorschussung
-Einkommen aus Renten, Versicherungsleistungen
-Individuelle Prämienverbilligung (IPV)
-Entschädigung für Haushaltführung
-Weitere Einnahmen
-•
-•
-
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-Fr.______.___
-
-Total Einnahmen		Fr.______.___
-E.1.2
-
-H.1–2
-
-Abzüglich Erwerbseinkommensfreibetrag (EFB)
-
-Fr.______.___
-
-Total anrechenbares Einkommen
-nach Abzug EFB
-
-Fr.______.___
-
-Fehlbetrag/Mehreinnahmen
-
-Fr.______.___
-
-SKOS-Richtlinien 12/16
-
-H.2	Erläuterungen zu zahnärztlichen
-Behandlungen
-Kapitel aufgehoben.Text wurde hinsichtlich des grundsätzlichen Gehaltes
-ins Kapitel C.1.4 integriert.
-
-SKOS-Richtlinien 12/16 
-
-H.2–1
-
-SKOS-Richtlinien 12/05
-
-H.3
-
-Zu Kapitel F.3.3: Berechnung
-von Elternbeiträgen
-
-Auch derjenige Elternteil, dessen Unterhaltspflicht noch
-nicht mit Urteil oder Unterhaltsvertrag geregelt ist, hat
-Unterhaltsbeiträge zu entrichten.
-Zur Berechnung der Unterhaltsbeiträge ist ein erweitertes Budget
-nach den SKOS-Richtlinien zu erstellen, das die effektiven Wohnkosten,
-Steuern, Ausbildungskosten und Unterhaltsbeiträge mit einbezieht.
-Die Unterhaltsbeitragspflicht geht allen anderen Verpflichtungen vor. Darum können Schulden und Kreditamortisationen nur dann berücksichtigt
-werden, wenn sie zwecks Anschaffung notwendiger Güter und zur Existenzsicherung begründet wurden. Ausnahmsweise können zusätzliche
-Kreditamortisationen im Budget berücksichtigt werden, wenn sonst eine
-finanzielle Bedrängnis droht, die zu Pfändungen und erheblichen sozialen
-Problemen führen würde.
-Der errechnete Betrag ist dem aktuellen Einkommen gegenüberzustellen. In das Einkommen ist ein Vermögensverzehr von rund 10% jährlich
-einzubeziehen, wenn das Vermögen den Freibetrag gemäss Kapitel E.2.1
-dieser Richtlinien übersteigt.
-Von der Differenz zwischen Bedarf und Einkommen kann für
-die Dauer der Unterstützung rund die Hälfte als Beitragsleistung von den Eltern gefordert werden.
-Bei erheblichem Vermögen der Eltern ist denkbar, dass ihnen die ganzen
-Fremdplatzierungskosten in Rechnung gestellt werden (Art. 285 Abs. 1
-ZGB). Das Einkommen und Vermögen von Stiefeltern ist bei der Bemessung des Unterhaltsbeitrages gemäss Art. 278 Abs. 2 ZGB angemessen
-zu berücksichtigen. Das Konfliktpotential ist in solchen Fällen besonders
-gross und ruft meist nach individuellen Verhandlungslösungen.
-SKOS-Richtlinien 04/05
-
-H.3–1
-
-SKOS-Richtlinien 04/05
-
-H.4
-
-■
-
-Zu Kapitel F.4: Berechnung
-der Verwandtenunterstützung
-
-Ermittlung des anrechenbaren Einkommens
-
-Das anrechenbare Einkommen von Pflichtigen setzt sich zusammen aus
-dem effektiven Einkommen und einem Vermögensverzehr. Dieser wird
-wie folgt berechnet:
-Vom steuerbaren Vermögen sind die folgenden Freibeträge abzuziehen:
-Alleinstehende
-Verheiratete
-pro Kind (minderjährig oder in Ausbildung)
-
-Fr. 250’000.–
-Fr. 500’000.–
-plus Fr. 40’000.–
-
-Vom verbleibenden Betrag wird gemäss nachstehender Tabelle der jährliche Vermögensverzehr berechnet.
-Alter des/der Pflichtigen
-
-Umwandlungsquoten
-(Verzehr pro Jahr)
-
-		 18–30
-		 31–40
-		 41–50
-		 51–60
-
-Ab 61
-■
-
-1/60
-1/50
-1/40
-1/30
-1/20
-
-Pauschale für gehobene Lebensführung
-
-Die anrechenbare Pauschale für Haushalte von unterstützungspflichtigen
-Verwandten orientiert sich an einer gehobenen Lebensführung und wird
-– gestützt auf die Verbrauchserhebung des BFS – wie folgt festgelegt:
-
-SKOS-Richtlinien 12/08
-
-H.4–1
-
-Pauschale für gehobene Lebensführung
-1-Personenhaushalt
-Fr. 10’000.–/Mt.
-2-Personenhaushalt
-Fr. 15’000.–/Mt.
-Zuschlag pro Kind (minderjährig oder in Ausbildung) Fr. 1’700.–/Mt.
-
-Als Verwandtenbeitrag ist grundsätzlich die Hälfte der er­
-mittelten Differenz zwischen dem anrechenbaren Einkommen und der Pauschale für gehobene Lebensführung einzufordern.
-Bezieht ein Ehepaar Sozialhilfe und können nur die Eltern einer der beiden
-Personen zur Verwandtenunterstützung herangezogen werden, so soll vom
-Gesamtbetrag der Unterstützung ausgegangen und höchstens die Hälfte
-davon über die Verwandtenunterstützung eingefordert werden.
-Erhalten die Eltern einer verheirateten Person Sozialhilfe, so darf im Rahmen der Verwandtenunterstützung höchstens auf das von dieser Person
-selber erzielte Einkommen zurückgegriffen werden. Unter dieser Voraussetzung entspricht die maximale Höhe der Verwandtenunterstützung
-dem Anspruch des betreffenden Ehegatten auf einen Beitrag zur freien
-Ver-fügung nach Art. 164 ZGB (sofern die dort erwähnten Kriterien erfüllt
-sind). Dieser errechnet sich, indem der Überschuss der Einkünfte beider
-Ehegatten über den gemeinsamen Bedarf durch zwei geteilt wird.
-Muss das volljährige Kind einer nicht mit dem anderen Elternteil, sondern
-mit einem Dritten verheirateten Person unterstützt werden, so darf im
-Rahmen der Verwandtenunterstützung höchstens das vom leiblichen
-Elternteil selber erzielte Einkommen beansprucht werden. Im Übrigen
-wird die Verwandtenunterstützung nach den im vorhergehenden Absatz
-erwähnten Kriterien festgesetzt.
-
-H.4–2
-
-SKOS-Richtlinien 12/08
-
-H.5
-
-■
-
-Externe Fachberatung
+Jede Person darf um ihr Menschsein willen vom Gemeinwesen ihre
+Existenzsicherung verlangen. Unterstützte Personen dürfen nicht zu
+Objekten staatlichen Handelns degradiert werden.
+Subsidiarität
+
+2
+
+Ein Anspruch auf Sozialhilfe besteht, wenn eine Person sich nicht selbst
+helfen kann, und auch von Dritten keine oder nicht rechtzeitig Hilfe erhält.
+Es besteht kein Wahlrecht zwischen vorrangigen Hilfsquellen und der
+Sozialhilfe.
+Individualisierung
+
+3
+
+Hilfeleistungen werden jedem einzelnen Fall im Rahmen des Ermessens und
+der rechtlichen Rahmenbedingungen angepasst. Sie entsprechen sowohl
+den Zielen der Sozialhilfe als auch dem Bedarf der betroffenen Person.
+Unterstützte Personen sollen materiell nicht bessergestellt werden als jene
+ohne Anspruch auf Unterstützung, die in bescheidenen wirtschaftlichen
+Verhältnissen leben.
+Bedarfsdeckung
+
+4
+
+Mit Sozialhilfe wird eine aktuelle Notlage behoben.
+Ursachenunabhängigkeit
+
+5
+
+Im Unterschied zu Sozialversicherungen basiert Sozialhilfe auf dem
+Finalprinzip. Ihre Leistungen dürfen nicht von den Ursachen einer Notlage
+abhängig gemacht werden.
+Leistung und Gegenleistung
+
+6
+
+Massnahmen oder Programme zur beruflichen und sozialen Integration
+basieren auf dem Prinzip von Leistung und Gegenleistung.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+7
+
+Die Erwerbstätigkeit wird mit einem EFB honoriert, andere Bemühungen um
+soziale und/oder berufliche Integration mit einer IZU.
+Professionalität und Qualität
+
+8
+
+Unterstützte Personen werden professionell beraten und begleitet. Die mit
+der Ausrichtung von Sozialhilfe betrauten Personen benötigen dazu
+fachspezifische Kompetenzen und genügend Ressourcen.
+Koordination mit Dritten
+
+9
+
+Sozialhilfe ist eine Verbundaufgabe und wird in Koordination mit anderen
+Leistungszweigen des Sozialsystems erbracht. Ergänzt und gestärkt wird die
+Sozialhilfe durch das Einbinden privater Strukturen und Ressourcen (Familie,
+Nachbarschaft, Vereine, Freiwilligenarbeit).
+Erläuterungen
+
+a)
+
+Subsidiarität
+Jede Person nimmt Verantwortung für sich selber wahr und trägt nach ihren
+Kräften zur Bewältigung der Aufgaben in Staat und Gesellschaft bei (Art. 6
+BV (101.1)). Jeder und jede hat daher alles Zumutbare zu unternehmen, um
+eine Notlage aus eigenen Kräften zu beheben. Namentlich sind Einkommen,
+Vermögen, freiwillige Zuwendungen und die eigene Arbeitskraft zu
+verwerten sowie Ansprüchen gegenüber Dritten geltend zu machen.
+
+b)
+
+Individualisierung
+Die Leistungen der Sozialhilfe sind weitgehend pauschalisiert. Je nach
+Lebensform und dem damit verbundenen Bedarf kann aber eine punktuelle
+Anpassung notwendig sein. So bestehen je nach Umständen abweichende
+Richtlinien für die Deckung des Grundbedarfs für den Lebensunterhalt
+(C.3.2) sowie der Wohnkosten (C.4.2). Besonderen gesundheitlichen,
+wirtschaftlichen, persönlichen und familiären Lagen kann zudem mit
+situationsbedintgen Leistungen entsprochen werden (C.6.1).
+Nicht nur die wirtschaftliche Hilfe ist auf den Einzelfall anzupassen, sondern
+auch die persönliche Hilfe. Sie beinhaltet eine sorgfältige
+Situationsabklärung, Planung, Evaluation und den Aufbau eines
+Vertrauensverhältnisses. Dies kann auch zum Ergebnis führen, dass auf
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Auflagen zur beruflichen Integration verzichtet wird, weil keine realistische
+Aussicht auf eine nachhaltige berufliche Integration besteht.
+c)
+
+Bedarfsdeckung
+Mit Sozialhilfe wird ein aktueller Bedarf gedeckt. Aktuell bedeutet, dass
+Sozialhilfeleistungen für die Gegenwart und (sofern die Notlage anhält) für
+die Zukunft ausgerichtet werden, nicht jedoch für die Vergangenheit.
+Grundsätzlich besteht kein Anspruch, dass Schulden von der Sozialhilfe
+übernommen werden (C.1).
+Die Orientierung am Bedarf bedeutet, dass jeweils das sozialhilferechtliche
+Existenzminimum massgebend ist (A.2).
+Unterstützte Personen sollen durch wirtschaftliche Leistungen materiell
+nicht bessergestellt werden als jene, die in bescheidenen wirtschaftlichen
+Verhältnissen leben, aber keinen Anspruch auf Unterstützung haben. Siehe
+auch: Schwelleneffekte (C.2).
+Konkubinatspaare, bei denen beide Partner unterstützt werden, sind
+materiell nicht besser zu stellen als ein unterstütztes Ehepaar.
+
+d)
+
+Ursachenunabhängigkeit
+Für einen Anspruch auf Sozialhilfe ist nicht entscheidend, welche Ursachen
+zu einer Notlage geführt haben. Relevant ist nur der Umstand, ob jemand in
+eine Notlage geraten ist, die aus eigener Kraft nicht überwunden werden
+kann. Ein zentraler Grund für diese Ausrichtung der Sozialhilfe liegt in deren
+Bedeutung als unterstes Netz zur Sicherung eines sozialhilferechtlichen
+Existenzminimums. Vorbehalten bleiben die Anwendung des
+Subsidiaritätsprinzips und das Verbot des Rechtsmissbrauchs.
+
+e)
+
+Leistung und Gegenleistung
+Sozialhilfe hat neben ihrer subsidiären Funktion als unterstes Auffangnetz
+auch die Aufgabe zur Förderung der beruflichen und sozialen Integration
+beizutragen. Dazu werden besondere Arbeits- und Integrationsangebote zur
+Verfügung gestellt (Leistung). Die Teilnahme an geeigneten Angeboten kann
+verlangt werden (Gegenleistung).
+Die Erwerbstätigkeit wird mit einem EFB honoriert (D.2). Leistungen nicht
+erwerbstätiger Personen für ihre soziale und/oder berufliche Integration
+werden finanziell mit einer IZU honoriert (C.6.7).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+f)
+
+Professionalität und Qualität
+Sozialhilfe orientiert sich an einem positiven Menschenbild und an den
+Ressourcen der unterstützten Personen. Im Fokus steht die Maxime von
+angemessenem Fördern und Fordern. Dies setzt voraus, dass die Hilfe von
+Fachpersonen, namentlich der sozialen Arbeit, ausgerichtet wird und
+unterstützte Personen bedarfsgerecht beraten und begleitet werden.
+Um die Anforderungen an einen professionellen Sozialdienst erfüllen zu
+können, ist den Vollzugsorganen ein ausreichender Ermessensspielraum
+zuzugestehen und sie müssen mit ausreichend personellen, finanziellen und
+strukturellen Ressourcen ausgestattet werden.
+
+g)
+
+Koordination mit Dritten
+Einen Beitrag zur Koordination der Sozialhilfe mit Dritten leisten die Arbeiten
+der interinstitutionellen Zusammenarbeit (IIZ). Dieser kommt bei der
+Arbeits- und der Bildungsintegration von Sozialhilfebeziehenden eine
+wichtige Rolle zu. Unter dem Begriff IIZ wird die Zusammenarbeit von
+verschiedenen Institutionen im Bereich der sozialen Sicherung und der
+Bildung verstanden. IIZ wird in den Kantonen in unterschiedlicher
+Ausprägung interpretiert.
+IIZ umfasst Modelle der formalen und informalen Kooperation in Bezug auf
+Strategien, operative Prozesse, Koordination von Angeboten und
+Zusammenarbeit auf Einzelfallebene.
+Wichtig für die Arbeit auf der Einzelfallebene sind geklärte Abläufe und
+Zuständigkeiten, ein regelmässiger Austausch und ein gemeinsames
+Verständnis der unterschiedlichen Systemlogiken. Hierzu gehört auch die
+Klärung des Daten- und Informationsaustausches. In vielen Kantonen sind
+verbindliche Abläufe und Vereinbarungen über die Zusammenarbeit
+abgeschlossen worden.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Allgemeiner Teil: Geltungsbereich, Ziele und Prinzipien
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Grundlagen der Sozialhilfe, SKOS/Köniz 2021
+Subsidiarität
+
+
+Erbschaft während Sozialhilfebezug: Was gilt es zu
+beachten?, Praxisbeispiel ZESO 2/21
+
+Wie sind freiwillige Zuwendungen Dritter zu
+berücksichtigen? Praxisbeispiel ZESO 2/20
+Bedarfsdeckung
+
+Ab welchem Zeitpunkt besteht Anspruch auf
+Unterstützung?, Praxisbeispiel ZESO 2/17
+
+Können Betreuungskosten mit Schulden verrechnet
+werden?, Praxisbeispiel ZESO 2/07
+Leistung und Gegenleistung
+
+Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/
+BASS 2015
+Koordination mit Dritten
+
+Webseite Nationales IIZ Steuerungsgremium, www.iiz.ch
+
+Opferhilfe und Sozialhilfe – welche Zuständigkeiten gelten?,
+Praxisbeispiel ZESO 3/19
+
+Opferhilfe und Sozialhilfe, Merkblatt SKOS/SODK 2018
+
+Änderung bei der IV-Rentenbemessung, Merkblatt
+SKOS 2018
+
+Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt
+SKOS/SODK/KKJPD 2015
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+A.4. Rechte, Pflichten und Verfahrensgrundsätze
+A.4.1. Unterstützte Personen
+Richtlinien
+
+Rechts- und Handlungsfähigkeit
+1
+
+Die Tatsache, dass eine Person Sozialhilfe bezieht, schränkt ihre
+zivilrechtliche Rechts- und Handlungsfähigkeit nicht ein.
+Rechte im Verfahren
+
+2
+
+Wer Sozialhilfe bezieht, hat Anspruch auf rechtliches Gehör und damit auf
+Orientierung, Äusserung und Mitwirkung bei der Sachverhaltsabklärung,
+Prüfung der Anträge, Akteneinsicht, Erlass und Begründung des Entscheides,
+Rechtsmittel sowie das Recht, sich im Verfahren vertreten zu lassen.
+Datenschutz
+
+3
+
+Wer Sozialhilfe bezieht hat ein Recht auf Schutz der persönlichen Daten.
+Daten dürfen nur im Rahmen der geltenden Datenschutzbestimmungen
+beschafft, bearbeitet und bekanntgegeben werden.
+Mitwirkungspflicht
+
+4
+
+Wer Sozialhilfe beantragt und bezieht, ist zur Mitwirkung verpflichtet.
+Auskunfts- und Meldepflicht
+
+5
+
+Soweit es für die Beurteilung und Bemessung der Sozialhilfe erforderlich ist,
+hat die hilfesuchende Person in Bezug auf ihre persönlichen und finanziellen
+Verhältnisse Auskunft zu erteilen und ihre Angaben zu belegen. Diese
+Auskunfts- und Meldepflicht bezieht sich unter anderem auf:
+a. Einkommens- und Vermögensverhältnisse
+b. Grösse und Zusammensetzung der Haushaltsgemeinschaft
+c. Familienverhältnisse
+d. Verpflichtungen der materiellen Grundsicherung
+e. Informationen zur Gesundheit
+
+6
+
+Veränderungen in den finanziellen und persönlichen Verhältnissen müssen
+unverzüglich und unaufgefordert gemeldet werden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+7
+
+Die Richtigkeit und Vollständigkeit der Angaben muss schriftlich bestätigt
+werden.
+Pflicht zur Minderung der Bedürftigkeit
+
+8
+
+Wer Sozialhilfe bezieht, hat nach eigenen Kräften zur Verminderung und
+Behebung der Bedürftigkeit beizutragen. Der Minderung der Bedürftigkeit
+dienen namentlich:
+a. die Suche und Aufnahme einer zumutbaren Erwerbstätigkeit
+b. ein Beitrag zur beruflichen und sozialen Integration
+c. die Geltendmachung von Drittansprüchen
+d. die Senkung von überhöhten Fixkosten
+Erläuterungen
+
+a)
+
+Sozialhilfe als Teilgebiet des Verwaltungsrechts
+Unterstützte Personen stehen in einem engen Rechtsverhältnis zum
+Sozialhilfeorgan. Dieses Verhältnis wie auch die damit verbundenen Rechte
+und Pflichten gründen insbesondere im Verwaltungsrecht. Neben diesem
+sind die spezifischen Regeln des kantonalen Sozialhilferechts zu beachten.
+Die SKOS-Richtlinien beschränken sich auf die zentralen Rechte und
+Pflichten.
+
+b)
+
+Vertretung im Verfahren
+Das Recht zur Vertretung beschränkt sich in der Sozialhilfe insb. auf das
+Rechtsmittelverfahren. Ein Sozialhilfeorgan darf in der Regel verlangen, dass
+eine hilfesuchende Person zur Abklärung des Sachverhalts resp. deren
+Bedürftigkeit persönlich erscheint. Dies gilt sowohl für erstmalige
+Beurteilungen der Bedürftigkeit wie auch für periodische Gespräche zur
+Kontrolle und zum Austausch. Die Auflage zum persönlichen Erscheinen ist
+aber in jenen Fällen unzumutbar, in denen eine unterstützte Person wegen
+Alters oder Krankheit nicht zum Erscheinen in der Lage ist.
+
+c)
+
+Auskunfts- und Meldepflicht
+Unterstützte Personen müssen dem Sozialdienst umfassend Auskunft geben
+über ihre persönliche und finanzielle Situation. Die Auskunfts- und
+Meldepflicht erstreckt sich auf sämtliche Informationen und Unterlagen, die
+zur Feststellung eines Anspruchs und des konkreten Umfangs auf
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Unterstützung notwendig sind. Dazu gehören Informationen und Unterlagen
+zu eigenen Einkommens- und Vermögensverhältnissen, zu den Haushaltsund Familienverhältnissen sowie zu Verpflichtungen der materiellen
+Grundsicherung (z.B. Mietvertrag oder Krankenkassenpolice).
+Nur bei einer Erfüllung der Auskunfts- und Meldepflicht ist der Sozialdienst
+in der Lage, die Situation zu prüfen, den Unterstützungsanspruch einer
+Person festzustellen und einen zielgerichteten Hilfsplan zu entwickeln.
+Das kantonale Recht regelt, inwiefern auch Dritten (z.B. Arbeitgeber oder
+Vermieter) gegenüber den Sozialdiensten eine Auskunfts- und Meldepflicht
+zukommt.
+d)
+
+Pflicht zur Minderung der Bedürftigkeit
+Wer Sozialhilfe bezieht, muss alles Zumutbare unternehmen, um den
+Unterstützungsbedarf möglichst gering zu halten und rasch wieder finanziell
+selbständig zu werden. Dazu gehört auch die Pflicht, einen Anspruch auf
+(Ersatz-)Einkommen geltend zu machen (z.B. Lohnguthaben, Alimente,
+Versicherungsleistungen).
+Wenn Massnahmen der beruflichen und sozialen Integration angezeigt und
+im konkreten Fall als zumutbar erscheinen, besteht eine Mitwirkungspflicht.
+Die Umsetzung der Massnahme kann als Pflicht auferlegt werden (F.1).
+Zumutbar ist eine Arbeit, die dem Alter, dem Gesundheitszustand und den
+persönlichen Verhältnissen der bedürftigen Person angemessen ist. Der
+zumutbaren Erwerbstätigkeit gleichzusetzen ist die Teilnahme an einer von
+den Sozialhilfeorganen anerkannten Massnahme.
+
+e)
+
+Rechts- und Handlungsfähigkeit
+Der Bezug von Sozialhilfe ist ohne Einfluss auf die Rechts- und
+Handlungsfähigkeit. Unterstützte Personen können nach wie vor Verträge
+abschliessen oder kündigen, ein Testament abfassen oder Prozesse führen.
+Sozialhilfeorgane haben dies zu berücksichtigen und dürfen im Namen der
+unterstützten Personen ohne Vollmacht keine Rechte und Pflichten
+begründen (A.4.2).
+
+f)
+
+Rechtliches Gehör und Akteneinsicht
+Das rechtliche Gehör umfasst Ansprüche auf Teilnahme am Verfahren,
+vorgängige Äusserung zu allen relevanten Fragen, Mitwirkung am
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Beweisverfahren, das Recht auf Akteneinsicht sowie das Recht auf einen
+begründeten Entscheid.
+Das Recht, sich gegenüber einem Sozialdienst vertreten zu lassen, gilt im
+Bereich der Sozialhilfe nur beschränkt. Ein Sozialdienst darf in der Regel
+verlangen, dass eine hilfesuchende Person zur Abklärung des Sachverhalts
+resp. deren Bedürftigkeit persönlich erscheint. Dies gilt sowohl für
+erstmalige Beurteilungen der Bedürftigkeit wie auch für periodische
+Gespräche zur Kontrolle und zum Austausch. Die Auflage zum persönlichen
+Erscheinen ist aber in jenen Fällen unzumutbar, in denen eine unterstützte
+Person wegen Alter oder Krankheit stark beeinträchtigt ist. Gesundheitliche
+Einschränkungen sind zu belegen.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Allgemeiner Teil: Rechte, Pflichten, Verfahren
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Rechte beim Sozialhilfebezug, SKOS/Köniz 2021
+
+Pflichten beim Sozialhilfebezug, SKOS/Köniz 2021
+
+Sozialhilfe einfach erklärt, Merkblatt SKOS 2020
+Pflicht zur Minderung der Bedürftigkeit
+
+Erbschaft während Sozialhilfebezug: Was gilt es zu
+beachten?, Praxisbeispiel ZESO 2/21
+
+Berufliche Integration von Minderjährigen – Auflagen und
+SanktionenPraxisbeispiel ZESO 3/21
+
+Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
+Praxisbeispiel ZESO 1/17
+
+Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/
+BASS 2015
+
+Keine IV-Rente: Wie verhält sich das Sozialamt?,
+Praxisbeispiel ZESO 4/11
+Rechtliches Gehör und Akteneinsicht
+
+Ab welchem Zeitpunkt besteht Anspruch auf
+Unterstützung?, Praxisbeispiel ZESO 2/17
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+A.4.2. Sozialhilfeorgane
+Richtlinien
+
+1
+
+Sozialhilfeorgane gestalten ihre Prozesse so, dass die grundrechtlichen
+Verfahrensgarantien gewährleistet sind.
+Verbot der Rechtsverweigerung und Rechtsverzögerung
+
+2
+
+Die Behandlung eines Gesuches darf nicht verzögert werden. Entscheide
+dürfen nicht verweigert oder unterlassen werden.
+Verhältnismässigkeit
+
+3
+
+Entscheide und Auflagen müssen verhältnismässig sein. Sie müssen
+geeignet, erforderlich und für die betroffene Person zumutbar sein, um die
+Ziele der Sozialhilfe zu erreichen.
+Ausübung des Ermessens
+
+4
+
+Beim Vollzug der Sozialhilfe verfügen Sozialhilfeorgane in gewissen
+Leistungsbereichen über Handlungsspielräume. Diese Spielräume sind
+pflichtgemäss auszuschöpfen.
+Rechts- und Handlungsfähigkeit
+
+5
+
+Sozialhilfeorgane dürfen nur dann im Namen der unterstützten Person
+handeln, wenn sie dazu ausdrücklich ermächtigt sind (Vollmacht).
+Schutz der Rechte im Verfahren
+
+6
+
+Sozialhilfeorgane haben unterstützte Personen über ihre Rechte und
+Pflichten schriftlich zu informieren und sich dies bestätigen zu lassen. Auf
+mögliche Folgen falscher oder unvollständiger Angaben ist hinzuweisen.
+
+7
+
+Sozialhilfeorgane haben die Rechte auf Akteneinsicht, Orientierung,
+Äusserung und Mitwirkung bei der Sachverhaltsabklärung zu wahren. Sie
+haben Anträge zu prüfen und begründete Entscheide zu erlassen.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Datenschutz
+8
+
+Sozialhilfeorgane haben bei der Beschaffung, Bearbeitung und Bekanntgabe
+von Personendaten die geltenden Datenschutzbestimmungen zu beachten.
+Erläuterungen
+
+a)
+
+Verbot der Rechtsverweigerung und Rechtsverzögerung
+Sozialhilfeorgane dürfen eine Entscheidung nicht ausdrücklich verweigern
+oder stillschweigend unterlassen. Sie dürfen die Behandlung eines
+vollständigen Gesuchs um materielle Hilfe auch nicht verzögern, sondern sie
+haben dem Gesuch rechtzeitig nachzukommen. Bei offensichtlicher
+wirtschaftlicher Notlage muss die Hilfe sofort erfolgen.
+
+b)
+
+Verhältnismässigkeit
+Entscheide und Auflagen der Sozialhilfe sind dann verhältnismässig, wenn
+sie ein geeignetes und notwendiges Mittel darstellen, um Ziele der
+Sozialhilfe zu erreichen, und wenn im konkreten Fall auch die Zumutbarkeit
+gegeben ist. Konkret bedeuten diese Begriffe folgendes:
+
+c)
+
+
+
+Geeignetheit: Der Entscheid oder die Auflage vermag das angestrebte
+Ziel zu verwirklichen.
+
+
+
+Erforderlichkeit: Der Entscheid oder die Auflage ist das mildeste
+verfügbare Mittel, um das angestrebte Ziel zu erreichen. Dies sowohl in
+sachlicher, zeitlicher wie auch räumlicher Hinsicht.
+
+
+
+Zumutbarkeit: Beim Entscheid oder der Auflage besteht ein vernünftiges
+Verhältnis zwischen dem angestrebten Ziel und den Einschränkungen, die
+sich dadurch für die unterstützten Personen ergeben.
+
+Ausübung des Ermessens
+Im Sozialhilferecht gibt es viele offene (juristisch: generell-abstrakte)
+Bestimmungen und Begriffe, die sich auf unterschiedliche Weise anwenden
+lassen. Damit wird der grossen Vielfalt individueller Problemlagen Rechnung
+getragen. Wo der rechtliche Rahmen nicht zu starr ist und im Einzelfall
+genügend Raum lässt für sachgerechte Lösungen, ist das Prinzip der
+Individualisierung durch Ermessensausübung zu verwirklichen (A.3).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+d)
+
+Rechts- und Handlungsfähigkeit
+Sozialhilfeorgane haben zu respektieren, dass die Rechts- und
+Handlungsfähigkeit durch die Unterstützung nicht eingeschränkt wird. Dies
+bedeutet insbesondere auch, dass Sozialhilfeorgane diese Fähigkeiten nicht
+einschränken dürfen.
+Einerseits bedeutet dies, dass unterstützte Personen nicht mit Auflagen
+dazu verpflichtet werden dürfen, ein bestehendes Mietverhältnis oder eine
+Versicherung zu kündigen. In diesen Beispielfällen haben sich Auflagen
+darauf zu beschränken, eine günstigere Wohnung oder eine günstigere
+Versicherung zu suchen.
+Andererseits wird das Sozialhilfeorgan auch daran gehindert, seinerseits
+Rechte und Pflichten in Namen von unterstützten Personen zu begründen.
+Dies ist nur beim Vorliegen einer entsprechenden Vollmacht zulässig. Bei
+Vollmachten ist darauf zu achten, dass diese nur dann gültig sind, wenn sie
+von den unterstützten Personen in voller Kenntnis des betreffenden
+Rahmens erteilt wurden. Vollmachten sind abhängig von den konkreten
+Bedürfnissen des Einzelfalls einzuholen.
+
+e)
+
+Rechtliches Gehör und Akteneinsicht
+Die Sozialhilfeorgane eröffnen nach Massgabe des kantonalen Rechts
+einschneidende Entscheide schriftlich und unter Angabe der Rechtsmittel.
+Nicht vollumfänglich gutgeheissene Gesuche sowie belastende Verfügungen
+sind zu begründen. Die Begründung muss so umfassend sein, dass die
+Tragweite der Verfügung beurteilt und diese allenfalls, in voller Kenntnis der
+Umstände, an die Einsprache- resp. Beschwerdeinstanz weitergezogen
+werden kann. In der Verfügung müssen die Überlegungen genannt werden,
+von denen sich das Sozialhilfeorgan leiten liess.
+
+f)
+
+Fristen des Sozialhilferechts
+Die Sozialhilfeorgane beachten die verschiedenen Fristen von Amtes wegen.
+Bei den verschiedenen Fristen ist folgendes zu berücksichtigen:
+
+
+Verjährung und Verwirkung: Verjährung und Verwirkung sind nicht
+dasselbe. Betreffend Sozialhilfeschulden bedeutet eine Verjährung, dass
+die Schuld noch besteht, aber vom Sozialhilfeorgan nicht mehr
+eingefordert werden kann.
+Eine Verwirkung dagegen bedeutet, dass die Schuld an sich wegfällt.
+
+
+
+Absolute und relative Verjährung: Die relative Verjährung betrifft die
+Frist, innert welcher eine Rückforderung ab Kenntnis der Tatsache, z.B.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+der Erfüllung von Rückerstattungsvoraussetzungen, geltend gemacht
+werden muss.
+Die absolute Verjährung betrifft die Frist, innert welcher eine
+Leistungsschuld (z.B. Rückerstattungspflicht) nicht mehr eingefordert
+werden kann.
+
+
+g)
+
+Verjährungsfristen des Strafrechts: Beim Vorliegen von strafbaren
+Handlungen können sich die Fristen im Bereich der Sozialhilfe verlängern.
+Dadurch soll verhindert werden, dass eine strafrechtliche Verurteilung
+erfolgt und ein unrechtmässiger Bezug festgestellt wird, aber wegen
+Fristablauf keine Pflicht zur Rückerstattung der betreffenden Leistung
+mehr besteht. Damit sich die Fristen im Sozialhilfegesetz (SHG)
+verlängern, bedarf es einer gesetzlichen Grundlage im kantonalen
+Sozialhilferecht.
+
+Mediation
+Mit Einverständnis der unterstützten Person kann das Sozialhilfeorgan ein
+Verfahren vor Erlass des definitiven Entscheids sistieren oder auf das
+Beschreiten eines Rechtswegs verzichten, um durch Mediation auf eine
+einvernehmliche Lösung hinwirken zu können. Es empfiehlt sich dazu der
+Beizug unabhängiger und anerkannter Fachpersonen.
+Dieses Vorgehen kann sowohl im Interesse des Sozialhilfeorgans wie auch
+der unterstützten Personen liegen, wenn die Akzeptanz von Entscheiden
+gesteigert und Beschwerdeverfahren vermieden werden können.
+Klare Rahmenbedingungen des Sozialhilfeorgans sind Voraussetzung dieser
+mediativen Arbeit. Insbesondere ist festzuhalten, dass:
+
+
+bei Ergebnislosigkeit dieser Form der Konsensfindung das sistierte
+Verfahren wieder aufgenommen wird und der Entscheid durch das
+Sozialhilfeorgan erfolgt;
+
+
+
+die Kosten einer Mediation (unabhängig vom Ergebnis) zum
+Verwaltungsaufwand gehören und diese somit weder der unterstützten
+Person verrechnet noch rückerstattungspflichtig werden;
+
+Ziel ist eine schriftliche Vereinbarung. Falls im kantonalen Verwaltungsrecht
+keine Grundlage für die Verbindlichkeit einer solchen Vereinbarung besteht,
+können die Einigungspunkte in die Verfügung einfliessen, um die
+Vollstreckbarkeit sicherzustellen.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Allgemeiner Teil: Rechte, Pflichten, Verfahren
+Verbot der Rechtsverweigerung und Rechtsverzögerung
+
+Ab welchem Zeitpunkt besteht Anspruch auf
+Unterstützung?, Praxisbeispiel ZESO 2/17
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+A.5.
+
+Hilfe in Notlagen
+Richtlinien
+
+1
+
+Das Recht auf Hilfe in Notlagen garantiert allen Menschen mit Aufenthalt in
+der Schweiz, die sich in einer finanziellen Notlage befinden, die Mittel für ein
+menschenwürdiges Dasein. Dieser Anspruch darf nicht eingeschränkt
+werden.
+
+2
+
+Personen ohne Recht auf Verbleib in der Schweiz haben keinen Anspruch
+auf Sozialhilfe. Gelangen sie in der Schweiz in eine Notlage, haben Sie
+Anspruch auf Hilfe in Notlagen in folgendem Umfang:
+a. Wenn eine Rückreise möglich und zumutbar ist, beschränkt sich der
+Anspruch auf Notfallhilfe, namentlich die Rückreisekosten und
+Essensgeld
+b. Solange eine Rückreise nicht möglich oder zumutbar ist, besteht ein
+Anspruch auf Nahrung, Obdach, Kleidung und medizinische
+Grundversorgung
+Erläuterungen
+
+a)
+
+Garantie der Bundesverfassung
+Das Recht auf Hilfe in Notlagen ist ein Menschenrecht (Art. 12 BV). Alle
+Menschen, die sich im Hoheitsgebiet der Schweiz in einer materiellen
+Notlage befinden oder wo eine solche unmittelbar droht, haben einen
+Anspruch auf Stützung durch die Gemeinschaft, soweit notwendige Güter
+und Leistungen betroffen sind.
+Der Anspruch auf Hilfe in Notlagen ist ein sog. Kerngehalt der
+Grundrechtsgarantien und ist daher unantastbar, der Anspruch darf nicht
+eingeschränkt werden (Art. 36 Abs. 4 BV).
+Der Anspruch auf Hilfe in Notlagen muss auch in jenen Fällen gewahrt
+werden, wo das kantonale Sozialhilferecht weitergehende
+Leistungskürzungen oder (Teil-)Einstellungen der Sozialhilfe als Sanktion
+vorsieht.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+b)
+
+Unterstützung für Personen ohne Bleiberecht
+Der Anspruch auf Hilfe in Notlagen besteht unabhängig vom
+aufenthaltsrechtlichen Status, die blosse Anwesenheit in der Schweiz reicht
+aus, um im Falle einer Notlage und unter Berücksichtigung der Subsidiarität
+einen Anspruch auf Hilfe in Notlagen begründen zu können.
+Für Personen des Asylbereichs und andere Personen ohne Bleiberecht und
+ohne Anspruch auf Sozialhilfe oder Asylsozialhilfe wird die Hilfe in Notlagen
+regelmässig unter der Bezeichnung «Nothilfe» erbracht.
+Die Zuständigkeit zur Unterstützung von ausländischen Personen ohne
+Bleiberecht in der Schweiz ist in Art. 21 ZUG geregelt.
+
+c)
+
+Höhe der Hilfe in Notlagen
+Nach bundesgerichtlicher Rechtsprechung umfasst die Hilfe in Notlagen
+«einzig die in einer Notlage im Sinne einer Überbrückungshilfe
+unerlässlichen Mittel (in Form von Nahrung, Kleidung, Obdach und
+medizinischer Grundversorgung), um überleben zu können, wobei sich diese
+minimale individuelle Nothilfe auf das absolut Notwendige beschränkt»
+(BGE 142 V 513 (517) E5.1). Zum Kerngehalt gehören auch notwendige SIL,
+die nötig sind, um z.B. die medizinische Grundversorgung wahrnehmen zu
+können (z.B. Verkehrsauslagen, Spezialernährung).
+Gestützt auf die geltende Rechtsprechung haben die Kantone detailliertere
+Regelungen der Hilfe in Notlage erlassen. Zudem hat die Konferenz der
+kantonalen Sozialdirektorinnen und Sozialdirektoren (SODK) Empfehlungen
+zur Nothilfe für ausreisepflichtige Personen des Asylbereichs erlassen.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Allgemeiner Teil: Hilfe in Notlagen
+Nothilfe als Schranke für Leistungskürzungen
+
+Der Anspruch auf existenzsichernde Leistungen und seine
+verfassungsrechtlichen Grundlagen, Studie SKOS/Pascal Coullery 2019
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Migrationsrecht
+
+Unterstützung ausländischer Personen aus Drittstaaten,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem EU/EFTA-Raum,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem Asyl- und
+Flüchtlingsbereich, Merkblatt SKOS 2019
+
+Medizinische Nothilfe / Finanzierungsfragen bei
+Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+Höhe der Hilfe in Notlage / Nothilfe
+
+Tabelle der Unterstützungsleistungen im Asyl- und
+Flüchtlingsbereich, Übersicht SODK 2019
+
+Nothilfe für ausreisepflichtige Personen des Asylbereichs,
+Empfehlungen SODK (Nothilfeempfehlungen) 2012
+Kantonales Sanktionsrecht
+
+Keine Einstellung der Nothilfe wegen Arbeitsverweigerung,
+BGE 142 I 1
+Notfallhilfe
+
+
+Medizinische Nothilfe / Finanzierungsfragen bei
+Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+B.
+B.1.
+
+Persönliche Hilfe
+Zweck der persönlichen Hilfe
+Richtlinien
+
+1
+
+Persönliche Hilfe zielt darauf ab, Menschen in belastenden Lebenslagen
+durch individualisierte Massnahmen zu stabilisieren und zu stärken.
+Erläuterungen
+
+a)
+
+Bedeutung der persönlichen Hilfe
+Sozialhilfe hat die Existenz von unterstützten Personen zu sichern und ihre
+soziale und berufliche Integration zu fördern. Um dieses Ziel zu erreichen,
+bedarf es in der Regel mehr als materieller Sozialhilfe. Persönliche Hilfe soll
+diese Lücke füllen und Notlagen verhindern oder überwinden. Persönliche
+Hilfe ist im Bedarfsfall auch dann zu erbringen, wenn kein Anspruch auf
+wirtschaftliche Unterstützung besteht (B.2).
+Dieser Anspruch ist verfassungsrechtlich verankert und gilt damit auch in
+jenen Kantonen, welche in ihrem Sozialhilferecht keine persönliche Hilfe
+vorsehen. Gemäss Art. 12 BV haben Personen in einer Notlage und zur
+Sicherung eines menschenwürdigen Daseins ein Anspruch «auf Hilfe und
+Betreuung», soweit sie sich nicht selber helfen können (Art. 12 BV).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Persönliche Hilfe
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+B.2.
+
+Anspruchsvoraussetzungen
+Richtlinien
+
+1
+
+Anspruch auf persönliche Hilfe haben Personen, die eine belastende
+Lebenslage nicht selbstständig zu bewältigen vermögen.
+
+2
+
+Persönliche Hilfe wird im Einvernehmen mit der hilfesuchenden Person
+gewährt und ist an kein bestimmtes Verfahren gebunden. Ein
+Sozialhilfeorgan bietet sie von sich aus an, wenn ein Bedarf erkennbar ist.
+Erläuterungen
+
+a)
+
+Voraussetzung der belastenden Lebenslage
+Nicht jede Schwierigkeit der Lebensführung verschafft einen Anspruch auf
+persönliche Hilfe. Mit Blick auf die Prinzipien der Sozialhilfe (A.3) ist
+vorausgesetzt, dass sich Personen mit einer belastenden Lebenslage
+konfrontiert sehen, die sie selbständig oder durch Inanspruchnahme
+vorhandener Hilfe Dritter nicht zu bewältigen vermögen.
+Die Lebenslage muss nicht unbedingt wegen fehlender Finanzen belastend
+sein. Insbesondere kann ein Anspruch auf persönliche Hilfe auch dann
+bestehen, wenn kein Anspruch auf wirtschaftliche Sozialhilfe besteht. Dies
+auch deshalb, weil mit persönlicher Hilfe eine Abhängigkeit von
+wirtschaftlicher Sozialhilfe verhindert werden kann (B.1). Möglich ist eine
+Kombination solcher Hilfe mit einmaligen wirtschaftlichen Leistungen (C.2).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Persönliche Hilfe
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+B.3.
+
+Inhalt, Art und Umfang der persönlichen Hilfe
+Richtlinien
+
+1
+
+Persönliche Hilfe umfasst eine auf die individuelle Lebenslage
+zugeschnittene Beratung und Begleitung.
+
+2
+
+Persönliche Hilfe kann in der Vermittlung von spezifischen Angeboten
+bestehen oder von den Sozialhilfeorganen selber erbracht werden.
+Erläuterungen
+
+a)
+
+Beratung, Begleitung und Vermittlung
+Die persönliche Hilfe ist grundsätzlich nicht beschränkt und kann neben
+Gesprächen auch Schreibhilfen, Unterstützung bei Arbeits- und
+Wohnungssuche, administrative Korrespondenz mit Sozialversicherungen
+bis hin zu aufwändigen Abklärungen umfassen.
+
+b)
+
+Freiwillige Einkommensverwaltung
+Eine häufige Form der persönlichen Hilfe ist die freiwillige
+Einkommensverwaltung durch Sozialdienste. Diese Form der Hilfe ist
+Sozialhilfeorganen dort möglich, wo eine Person auf Unterstützung
+angewiesen ist, um ihre finanziellen Angelegenheiten zu besorgen und die
+vorhandenen knappen Mittel sachgerecht einzusetzen. Vorausgesetzt ist,
+dass das Sozialhilfeorgan von der unterstützten Person mit der
+Einkommensverwaltung beauftragt und dazu ermächtigt wird, sie gegenüber
+Dritten rechtsgültig zu vertreten. Je nach Grad der Beeinträchtigung der
+unterstützten Person ist jedoch eine Meldung an die zuständige Kindes- und
+Erwachsenenschutzbehörde (KESB) zu prüfen, damit sie weitere
+Massnahmen prüfen kann.
+
+c)
 
 Schuldenberatung
+In verschiedenen Kantonen existieren Schuldenberatungsstellen mit einem
+unterschiedlichen Beratungsangebot, die ihre Leistungen z.T. unentgeltlich
+anbieten, weil sie von der öffentlichen Hand subventioniert sind.
 
-In verschiedenen Kantonen existieren Schuldenberatungsstellen mit
-einem unterschiedlichen Beratungsangebot, die ihre Leistungen z.T.
-unentgeltlich anbieten, weil sie von der öffentlichen Hand subventioniert
-sind. Zunehmend gehen diese Spezialstellen dazu über, insbesondere die
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Zunehmend gehen diese Spezialstellen dazu über, insbesondere die
 zeitintensive und fachliches Know-how erfordernde Langzeitberatung
 personenbezogen und verursachergerecht in Rechnung zu stellen.
 Schuldensanierungen und damit verbundene Lohnverwaltungen dauern
 mehrere Jahre und erfordern ein stetiges Stabilisieren der Situation der
-betroffenen Personen. Allen diesen Fällen ist gemeinsam, dass die betroffenen überschuldeten Personen, selbst wenn sie ihren Lebensunterhalt mit
-eigenem Einkommen zu decken vermögen, in der Regel nicht über die
-liquiden Mittel verfügen, um die Beratungs- und Sanierungsleistung der
+betroffenen Personen. Allen diesen Fällen ist gemeinsam, dass die
+betroffenen Personen, selbst wenn sie ihren Lebensunterhalt mit eigenem
+Einkommen zu decken vermögen, in der Regel nicht über die liquiden Mittel
+verfügen, um die Beratungs- und Sanierungsleistung der
 Schuldenberatungsstelle zu bezahlen, da sie laufend von den Gläubigern
 bedrängt werden oder bereits Pfändungsverfügungen erhalten haben.
-Es wird empfohlen, die Beratungsleistungen derjenigen Schuldenberatungsstellen zu finanzieren, die dem Schweizerischen Dachverband Schuldenberatung angeschlossen sind und sich den Beratungsgrundsätzen dieses
-Fachverbandes verpflichtet fühlen.
-■
+Es wird empfohlen, die Beratungsleistungen derjenigen
+Schuldenberatungsstellen zu finanzieren, die dem Verband
+Schuldenberatung Schweiz (www.schulden.ch) angeschlossen sind und sich
+den Beratungsgrundsätzen dieses Fachverbandes verpflichten.
 
-Weitere Fachberatung/-begleitung
+Praxishilfen
 
-Der Förderung der sozialen Kompetenzen kommt immer grösseres
-­Gewicht zu. Immer weniger kann dies im Rahmen der persönlichen
-Beratung und durch die Sozialdienste geleistet werden. In diesem Fall
-sind aussenstehende Fachleute resp. Fachdienste beizuziehen. Dies gilt
-bei­spielsweise für den Bereich Wohnen, wenn geeigneter Wohnraum gefunden resp. erhalten werden muss. Aber auch die Vermittlung von Sprachkursen, die in erster Linie der sozialen Integration dienen, ist hier zu nennen.
+SKOS-Beratungsforum
+Persönliche Hilfe
+Schulden
+
 
-SKOS-Richtlinien 04/05
+Schulden und Sozialhilfe, Grundlagen SKOS 2021
+
+Werden Schulden von der Sozialhilfe übernommen?,
+Praxisbeispiel ZESO 4/19
 
-H.5–1
+SKOS-Richtlinien
 
-SKOS-Richtlinien 04/05
+Version vom 1.1.2022
 
-H.6
+C.
+C.1.
 
-Aus-, Fort- und Weiterbildung
+Materielle Grundsicherung
+Zweck der materiellen Grundsicherung
+Richtlinien
 
-Beiträge an eine Aus-, Fort- oder Weiterbildung sind nur zu gewähren,
-wenn diese nicht über andere Quellen (Stipendien, Elternbeiträge, Leistungen der Arbeitslosen- oder Invalidenversicherung, Fondsmittel usw.)
-finanziert werden kann.
-■
+1
 
-Erstausbildung bei Volljährigen
+Die materielle Grundsicherung ermöglicht eine bescheidene und
+menschenwürdige Lebensführung mit sozialer Teilhabe (soziales
+Existenzminimum). Sie umfasst folgende Positionen:
+a. Grundbedarf für den Lebensunterhalt (GBL)
+b. anrechenbare Wohnkosten
+c. medizinische Grundversorgung; und
+d. grundversorgende situationsbedingte Leistungen (grundversorgende SIL)
 
-Eine Erstausbildung fällt grundsätzlich in die Unterhaltspflicht der Eltern.
-Diese Unterhaltspflicht besteht auch dann, wenn eine volljährige Person
-ohne angemessene Ausbildung ist (Art. 277 Abs.2 ZGB). Kann den Eltern
-nicht zugemutet werden, für den Unterhalt und die Ausbildung ihres volljährigen Kindes aufzukommen, und reichen die Einnahmen (Lohn, Stipendien,
-Beiträge aus Fonds und Stiftungen usw.) nicht aus, um den Unterhalt und
-die ausbildungsspezifischen Auslagen zu decken, so kann die Sozialbehörde
-eine ergänzende Unterstützung beschliessen.
-■
+2
 
-Zweitausbildung und Umschulung
+Die materielle Grundsicherung wird individuell ergänzt durch:
+a. fördernde situationsbedingte Leistungen (fördernde SIL)
+b. Integrationszulagen (IZU); und
+c. Einkommensfreibeträge (EFB)
+Erläuterungen
 
-Beiträge an eine Zweitausbildung oder Umschulung können nur geleistet
-werden, wenn mit der Erstausbildung kein existenzsicherndes Einkommen
-erzielt werden kann und dieses Ziel voraussichtlich mit der Zweitausbildung oder Umschulung erreicht wird. Ebenso ist eine Zweitausbildung
-oder Umschulung zu unterstützen, wenn damit die Vermittlungsfähigkeit
-der betroffenen Person erhöht werden kann. Dabei sollte es sich um eine
-anerkannte Ausbildung oder Umschulung handeln. Für die entsprechenden
-Abklärungen sind Fachstellen (Berufsberatung, Regionales Arbeitsvermittlungszentrum usw.) beizuziehen. Persönliche Neigungen stellen keinen
-ausreichenden Grund für die Unterstützung einer Zweitausbildung oder
-Umschulung dar.
+a)
 
-SKOS-Richtlinien12/07
+Bestandteile der materiellen Grundsicherung
+Die materielle Grundsicherung umfasst alle in einem Privathaushalt
+notwendigen Ausgabenpositionen. Abweichungen von dieser Regelung sind
+nur im Rahmen der kantonalen Gesetzgebung oder im Rahmen der
+vorliegenden Richtlinien zulässig. Sie müssen durch das zuständige
+Sozialhilfeorgan begründet und verfügt werden.
+SIL sind Teil der materiellen Grundsicherung, wenn ihnen für den Haushalt
+eine grundversorgende Bedeutung zukommt, deren Übernahme mit Blick
+auf die Ziele der Sozialhilfe notwendig ist.
+Die nachfolgende Darstellung zeigt die Bestandteile und möglichen
+Ergänzungen der materiellen Grundsicherung:
 
-H.6–1
+SKOS-Richtlinien
 
-■
+Version vom 1.1.2022
 
-Fort- und Weiterbildung
+b)
 
-Die Kosten von beruflichen Fort- und Weiterbildungsmassnahmen sowie
-von persönlichkeitsbildenden Kursen können im individuellen Unterstützungsbudget berücksichtigt werden, wenn diese zur Erhaltung bzw. zur
-Förderung der beruflichen Qualifikation oder der sozialen Kompetenzen
-beitragen.
+Auslagen ausserhalb der materiellen Grundsicherung
+Nicht zur materiellen Grundsicherung gehören beispielsweise folgende
+Positionen:
+
 
-H.6–2
+AHV-Mindestbeiträge gelten nicht als Sozialhilfeleistungen und
+unterliegen keiner Rückerstattungspflicht. Aufgrund der
+Bundesgesetzgebung über die AHV/IV (Art. 11 AHVG und Art. 3 IVG)
+übernimmt das zuständige Gemeinwesen die AHV-Mindestbeiträge für
+bedürftige Personen.
 
-SKOS-Richtlinien 12/05
+
 
-H.7
+Steuern: Grundsätzlich werden aus Mitteln der Sozialhilfe weder
+laufende Steuern noch Steuerrückstände bezahlt. Für längerfristig
+unterstützungsbedürftige Personen ist ein Steuererlass zu erwirken. Bei
+nur vorübergehend Unterstützten ist zumindest um eine Stundung, u.U.
+verbunden mit einem Teilerlass, zu ersuchen.
 
-Unterstützung von selbstständig
-Erwerbenden
+
 
-Bei der Unterstützung von selbstständig Erwerbenden kann grundsätzlich
-unterschieden werden zwischen dem Ziel der wirtschaftlichen Unabhängigkeit und dem Ziel der Erhaltung einer Tagesstruktur.
-■
+Unterhaltsbeiträge: Wenn unterstützte Personen
+Alimentenverpflichtungen haben, werden diese nicht ins
+Unterstützungsbudget aufgenommen, da sie nicht der eigenen
+Existenzsicherung bzw. derjenigen des eigenen Haushaltes dienen.
 
-Überbrückungshilfen bei bestehender selbstständiger
-Erwerbstätigkeit
+
 
-Voraussetzung für Überbrückungshilfen ist die Bereitschaft, innert nützlicher Frist eine fachliche Überprüfung vornehmen zu lassen, ob die Voraussetzungen für das wirtschaftliche Überleben des Betriebes gegeben
-sind. Wir empfehlen dazu den Beizug von Fachpersonen (z.B. Adlatus
-Schweiz, Vereinigung von Fachexperten und ehemaligen Führungskräften
-aus Wirtschaft und Industrie) oder Fachverbänden. Daraus entstehende
-Kosten sind dem individuellen Unterstützungskonto zu belasten.
-Voraussetzung für die Gewährung von Überbrückungshilfen ist eine schriftliche Vereinbarung, die mindestens die folgenden Punkte regelt:
-■
+Schulden: Grundsätzlich werden Schulden nicht in der
+Budgetberechnung angerechnet. Die Sozialhilfe orientiert sich am
+Bedarfsdeckungsprinzip und erbringt nur Leistungen, die auf die konkrete
+und aktuelle Notlage bezogen sind. Sie richtet keine rückwirkenden
+Leistungen aus. Ausnahmsweise kann die Sozialhilfe Schulden
+übernehmen, wenn dadurch eine drohende Notlage verhindert wird
+(beispielsweise Mietzinsausstände). Zum Thema Schuldenberatung siehe
+(B.3).
 
-Frist für das Beibringen der notwendigen Unterlagen
+SKOS-Richtlinien
 
-■
+Version vom 1.1.2022
 
-Frist für die fachliche Überprüfung
+Praxishilfen
 
-■
+SKOS-Beratungsforum
+Materielle Grundsicherung: Zweck, Anspruchsvoraussetzungen und
+Auszahlung
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+
+Sozialhilfe einfach erklärt, Merkblatt SKOS 2020
+Schulden
+
 
-Zeitdauer
+Schulden und Sozialhilfe, Grundlagen SKOS 2021
+
+Werden Schulden von der Sozialhilfe übernommen?,
+Praxisbeispiel ZESO 4/19
+
+Muss eine Schuldneranweisung akzeptiert werden?,
+Praxisbeispiel ZESO 2/08
+
+Können Betreuungskosten mit Schulden verrechnet
+werden?, Praxisbeispiel ZESO 2/07
+
+Schulden tilgen und dann auf die Sozialhilfe?, Praxisbeispiel
+ZESO 1/06
 
-■
+SKOS-Richtlinien
 
-Form der Beendigung der finanziellen Leistungen
+Version vom 1.1.2022
 
-Die finanziellen Leistungen bestehen in der (ergänzenden) Sicherstellung
-des Lebensunterhalts für eine befristete Zeitdauer (bis 6 Monate). Diese
-Zeitspanne kann verlängert werden, wenn der Turnaround kurz bevorsteht.
-Kleininvestitionen können zu Lasten der Sozialhilfe getätigt werden, wenn
-der Betrieb bereits den Lebensunterhalt abwirft, dadurch die Sozialhilfeabhängigkeit vermeidet und dies auch zukünftig tun wird.
-Betriebskosten werden in der Regel nicht zu Lasten der Sozialhilfe übernommen.
-SKOS-Richtlinien 12/07
+C.2.
 
-H.7–1
+Anspruchsvoraussetzungen
+Richtlinien
 
-■
+1
 
-Selbstständige Tätigkeit zur Verhinderung der sozialen
-Desintegration
+Einen Anspruch auf finanzielle Unterstützung hat, wer nicht oder nicht
+rechtzeitig in der Lage ist, die materielle Grundsicherung aus eigenen
+Mitteln und Ansprüchen zu decken.
 
-Bei fehlender Vermittlungsfähigkeit kann die zuständige Instanz einer selbständigen Erwerbstätigkeit einer sozialhilfeabhängigen Person zustimmen,
-wenn der erzielbare Ertrag mindestens den Betriebsaufwand deckt. Die
-betroffene Person ist zu einer minimalen Rechnungsführung anzuhalten.
-Die Vereinbarungen sind in einem schriftlichen Vertrag festzuhalten.
+2
 
-H.7–2
+Die Höhe der materiellen Grundsicherung ergibt sich aus der Anzahl
+Personen einer Unterstützungseinheit, die zusammen in einem Haushalt
+lebt.
 
-SKOS-Richtlinien 12/07
+3
 
-H.7.1
+Um Schwelleneffekte zu vermeiden, können bei der materiellen
+Grundsicherung fördernde SIL, IZU und EFB berücksichtigt werden.
 
-Selbstständig Erwerbende aus dem
-Landwirtschaftsbereich
+4
 
-Die Agrarpolitik 2007 und der damit verbundene Strukturwandel in der
-Landwirtschaft gefährden verschiedene Bauernbetriebe in ihrer Existenz.
-Für Bauernfamilien gelten die gleichen Unterstützungsgrundsätze wie für die anderen selbständig Erwerbenden, sofern
-eine Bedürftigkeit nachgewiesen wird. Um die Bedürftigkeit
-zu beurteilen und um die Höhe allfälliger Sozialhilfeleistungen
-zu ermitteln, sind die verfügbaren Unterlagen des Landwirtschaftsbetriebs beizuziehen.
-Voraussetzung für eine Teilunterstützung oder für Überbrückungshilfe
-ist die Bereitschaft, innert nützlicher Frist eine Überprüfung durch den
-landwirtschaftlichen Beratungsdienst (z.B. Inforama, Landwirtschaftliches
-Amt für Betriebsberatung) vornehmen zu lassen. Die Beratungen sind teils
-kostenpflichtig und können als situationsbedingte Leistungen ins Budget
-aufgenommen werden. Im Weiteren müssen auch folgende Bedingungen
-erfüllt sein:
-■
+Um eine drohende oder vorübergehende Notlage abzuwenden, können
+Leistungen einmalig gewährt werden, auch wenn das soziale
+Existenzminimum aus eigenen Mitteln gedeckt werden kann.
+Erläuterungen
 
-■
+a)
 
-■
+Budgetberechnung
+Ob jemand einen Anspruch auf Sozialhilfe hat, zeigt nur ein genauer
+Vergleich der anrechenbaren Ausgaben und Einnahmen.
+Auf der Einnahmenseite werden berücksichtigt:
+
 
-■
+Einnahmen (D.1) mit Ausnahme des EFB (D.2)
 
-eine Überbrückung mittels sozialer Institutionen (Stiftungen,
-Hilfswerke usw.) ist nicht möglich;
-der ausgewiesene Betriebsertrag reicht mindestens zur Deckung
-der Betriebskosten;
-während der Unterstützung werden nur die nötigsten Investitionen getätigt;
-die Unterstützung darf maximal 2–3 Jahre dauern.
+
 
-Die Berechnung der Wirtschaftlichkeit und der Zukunftsaussichten eines
-Betriebes erfordert Fachwissen. Die Art des Betriebes, die Hypothekarbelastung des Wohngebäudes und der Nebengebäude, der Wert der
-Tiere, der Zustand und der Wert des Maschinenparks usw. sind zu berücksichtigen. Es ist zwingend, für diese Fragen Fachpersonen/Fachstellen
-SKOS-Richtlinien 12/07
+Vermögen (D.3)
 
-H.7–3
+
 
-beizuziehen. Zudem ist abzuklären, ob durch Nebenerwerb, Betriebsumstellung, Betriebsgemeinschaft mit Nachbarn, Maschinenpark auf genossenschaftlicher Basis, Verpachtung usw. die Existenz längerfristig wieder
-gesichert werden kann. Denkbar ist auch eine Kombination der oben
-aufgelisteten Massnahmen.
-■
+Finanzielle Ansprüche gegenüber Dritten (D.4)
 
-Betriebsvermögen
+Auf der Ausgabenseite werden berücksichtigt:
+
 
-Auf einen Vermögensverzehr wird ausdrücklich verzichtet, da dieser die
-mittel- bis langfristige Perspektive des Betriebes in Frage stellen würde
-und es sich somit um einen effektiven Substanzverlust handeln würde.
+GBL (C.3)
 
-H.7–4
+
 
-SKOS-Richtlinien 12/07
+Wohnkosten (C.4)
 
-Ermittlung des monatlichen Erwerbseinkommens aus
-der Landwirtschaft
-Adresse
+
 
-Datengrundlage
-Buchhaltung  ❑ ja   ❑ nein
-Buchhaltungs-Jahr
-Besprechung mit Gesuchsteller/in am
+Medizinische Grundversorgung (C.5)
 
-Erfolgsrechnung:
-Erfolgsgrösse
-+/–
-Gesamtdeckungsbeitrag		 Fr. _______.__
-Fremde Strukturkosten
-– Fr. _______.__
-Landwirtschaftliches Einkommen
-= Fr. _______.__
-Eigenmietwert Betriebsleiterwohnung
-– Fr. _______.__
-2/3 sämtlicher Abschreibungen
-+ Fr. _______.__
-Weitere Korrekturen
-+ Fr. _______.__
-Weitere Korrekturen
-– Fr. _______.__
-Landwirtschaftliches Einkommen korrigiert
-= Fr. _______.__
-Selbstständiges Nebeneinkommen
-+ Fr. _______.__
-Erwerbseinkommen aus Landwirtschaft pro Jahr
-= Fr. _______.__
-Erwerbseinkommen aus Landwirtschaft pro Monat = Fr. _______.__
+
 
-Pflichtrückzahlung beim Fremdkapital:
-Fremdkapital		Rückzahlung
-Investitionskredit		 Fr. _______.__
-Hypothek		 Fr. _______.__
-Übrige Darlehen		 Fr. _______.__
-Total Pflichtrückzahlung pro Jahr		 Fr. _______.__
-In Erfolgsrechnung verbleibende Abschreibung (1/3)		 Fr. _______.__
+SIL (C.6.1)
 
-SKOS-Richtlinien 12/07
+SKOS-Richtlinien
 
-H.7–5
+Version vom 1.1.2022
+
+
+
+IZU (C.6.7)
+
+Je nach Situation kann der Unterstützungsanspruch bei gleich grossen
+Haushalten mit identischen Wohnungs- und Gesundheitskosten
+unterschiedlich hoch sein.
+b)
+
+Unterstützungseinheit
+Der Begriff der Unterstützungseinheit umschreibt die mit einer um
+Unterstützung ersuchenden Person zusammenwohnenden Personen, für die
+sie unterhaltspflichtig ist, sei dies wegen elterlichem oder ehelichem
+Unterhaltsrecht oder wegen dem Unterhaltsrecht zwischen eingetragenen
+Partnern.
+
+c)
+
+Einmalige Leistungen
+Einmalige Leistungen (z.B. SIL) können zur Abwehr einer drohenden oder
+vorübergehenden Notlage einmalig auch Personen gewährt werden, deren
+soziales Existenzminimum hinsichtlich der laufenden Ausgaben knapp
+gedeckt ist.
+
+d)
+
+Schwelleneffekte
+Ein Schwelleneffekt tritt dann ein, wenn sich das frei verfügbare Einkommen
+eines Haushalts infolge einer geringfügigen Einkommenssteigerung abrupt
+verringert. Dies kann der Fall sein, wenn das zusätzliche Einkommen dazu
+führt, dass ein Haushalt den Anspruch auf Sozialhilfe (oder eine andere
+Transferleistung) verliert oder seine Zwangsausgaben (bspw. Steuern oder
+Kosten für die familienergänzende Kinderbetreuung) sprunghaft ansteigen.
+Solche Effekte können im Rahmen der Sozialhilfe vermieden werden, wenn:
+
+
+bei der Bemessung der Eintritts- wie auch der Austrittsschwelle neben
+der materiellen Grundsicherung auch die ergänzenden Positionen
+berücksichtigt werden; und
+
+
+
+die Unterstützungsleistungen so lange gewährt werden, bis das Erwerbsoder Renteneinkommen über dem verfügbaren Einkommen liegt, das ein
+Haushalt mit Sozialhilfe erzielt.
+
+Durch die Sozialhilfe alleine lassen sich Schwelleneffekte aber nicht
+verhindern. Letztlich kann nur ein ganzheitliches Abstimmen aller Systeme
+(Bedarfsleistungen, Sozialversicherungsleistungen, Steuerrecht etc.) dazu
+führen, dass Schwelleneffekte beseitigt werden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+e)
+
+Örtliche Zuständigkeit
+Die örtliche Zuständigkeit im Bereich der Sozialhilfe wird im interkantonalen
+Bereich im Bundesgesetz über die Zuständigkeit für die Unterstützung
+Bedürftiger (ZUG) geregelt. Im ZUG wird ein eigener Wohnsitzbegriff
+definiert (sog. Unterstützungswohnsitz), der unabhängig besteht vom
+Wohnsitz gemäss Zivilgesetzbuch (Art. 23ff. ZGB).
+Die Kantone regeln die innerkantonale Zuständigkeit autonom. In einer
+Vielzahl der Kantone mit kommunaler Sozialhilfe-Zuständigkeit werden die
+Bestimmungen des ZUG zur Klärung innerkantonaler Zuständigkeitsfragen
+weitgehend analog für anwendbar erklärt. Einzelne Kantone haben jedoch
+Spezialregelungen oder erklären den Wohnsitz gemäss ZGB für massgebend.
+Ortsabwesenheiten: Ein vorübergehender Auslandsaufenthalt (analog
+Arbeitsrecht max. 4-5 Wochen pro Jahr, vgl. Art. 329a OR) verändert oder
+unterbricht den Unterstützungswohnsitz nicht und führt nicht automatisch
+zu einem Verlust des Anspruchs auf wirtschaftliche Sozialhilfe. Längere
+Ortsabwesenheiten können jedoch budgetrelevant sein, weshalb die
+Unterstützung während des Auslandaufenthalts durch den Sozialdienst im
+Voraus geklärt werden muss. Sozialhilfebeziehende, die eine längere Reise
+ins Ausland planen, haben dies dem Sozialdienst daher frühzeitig zu melden.
+
+f)
+
+Zeitliche Zuständigkeit
+Fragen zur zeitlichen Zuständigkeit für die Anrechnung gewisser Ausgaben
+stellen sich regelmässig im Zusammenhang mit dem Unterstützungsbeginn
+oder der Ablösung von der Sozialhilfe. Hier ist der Grundsatz zu beachten,
+dass im Rahmen der Sozialhilfe jene Ausgaben berücksichtigt werden
+können, deren Leistung im Unterstützungszeitraum fällig wird. Auch eine
+Orientierung am Rechnungsdatum ist möglich. Ebenfalls zu berücksichtigen
+sind gültige Kostengutsprachen.
+Illustrieren lässt sich dies anhand des Beispiels einer Arztrechnung für eine
+Behandlung während der Unterstützung, die aber erst im Anschluss in
+Rechnung gestellt wurde. Entscheidend ist nicht der Behandlungszeitraum,
+sondern der Zeitpunkt der Fälligkeit der betreffenden Rechnung. In der
+Regel wird auf Rechnungen eine Zahlungsfrist ausgewiesen. Spätestens am
+letzten Tag der Frist wird die Rechnung fällig und muss bezahlt werden.
+Wenn dieser Fälligkeitstermin in den Zeitraum einer Unterstützungsperiode
+fällt, ist der Rechnungsbetrag bei der Bemessung der
+Unterstützungsleistungen zu berücksichtigen. Wenn zu diesem Zeitpunkt
+bereits der Unterstützungswohnsitz gewechselt hat oder eine Ablösung
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+erfolgte, besteht kein Anspruch mehr auf Übernahme der Kosten durch die
+Sozialhilfe.
+g)
+
+Materielle Grundsicherung beim Umzug
+Beim Wegzug werden für den ersten Monat im neuen Wohnort die Miete
+sowie weitere Unterstützungsleistungen vom bisher zuständigen
+Sozialhilfeorgan übernommen (C.4.3).
+
+h)
+
+Selbständigerwerbende
+Eine selbständige Erwerbstätigkeit schliesst nicht aus, dass (zumindest
+vorübergehend) ein Anspruch auf Sozialhilfe bestehen kann.
+Bei der Unterstützung von Selbständigerwerbenden ist grundsätzlich danach
+zu unterscheiden, ob eine Unterstützung als Überbrückung gewährt werden
+soll, damit eine selbständige Erwerbstätigkeit beendet oder gewinnbringend
+werden kann, oder ob sie dauerhaft erhalten bleiben soll, um für
+unterstützte Personen die soziale Integration und eine Tagesstruktur zu
+gewährleisten.
+Voraussetzung für Überbrückungshilfen ist die Bereitschaft eine fachliche
+Überprüfung vornehmen zu lassen, ob die Voraussetzungen für das
+wirtschaftliche Überleben des Betriebes gegeben sind, sowie der Abschluss
+einer schriftlichen Vereinbarung. Darin zu regeln sind die Fristen für die
+fachliche Überprüfung sowie das Beibringen der hierfür notwendigen
+Unterlagen, die Zeitdauer der ergänzenden Unterstützung, Termine zur
+Überprüfung der wirtschaftlichen Erfolge, Angaben zum zu erzielenden Lohn
+und die Form der Beendigung der finanziellen Leistung.
+Bei fehlender Vermittlungsfähigkeit kann die zuständige Instanz einer
+selbständigen Erwerbstätigkeit einer sozialhilfeabhängigen Person
+zustimmen, wenn der erzielbare Ertrag mindestens den Betriebsaufwand
+deckt und durch die Unterstützung keine Verzerrung des Wettbewerbs
+erfolgt. Die betroffene Person ist mindestens zu einer minimalen
+Rechnungsführung anzuhalten. Die Vereinbarungen sind in einem
+schriftlichen Vertrag festzuhalten.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: Zweck, Anspruchsvoraussetzungen und
+Auszahlung
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+Berechnungsgrundlagen
+
+SKOS-Budget, Berechnungsblatt SKOS 2020
+
+Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+
+Anrechnung von Einnahmen bei spät eintreffenden
+Lohnbelegen Praxisbeispiel ZESO 4/21
+Unterstützungseinheit
+
+SKOS-Weiterbildung Einführung in die öffentliche Sozialhilfe,
+Modul D: Budgetberechnung bei Familien und Wohngemeinschaften
+Migrationsbereich
+
+Unterstützung ausländischer Personen aus Drittstaaten,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem EU/EFTA-Raum,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem Asyl- und
+Flüchtlingsbereich, Merkblatt SKOS 2019
+
+Medizinische Nothilfe / Finanzierungsfragen bei
+Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+Schwelleneffekte
+
+Einheitliches massgebliches Einkommen, Grundlagen
+SKOS 2013
+
+Schwelleneffekte und negative Erwerbsanreize, Studie
+SKOS 2012
+
+Auswirkungen der Besteuerung von
+Unterstützungsleistungen auf die frei verfügbaren Einkommen, Studie
+SKOS 2012
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Unterstützungsbeginn
+
+Ab welchem Zeitpunkt besteht Anspruch auf
+Unterstützung?, Praxisbeispiel ZESO 2/17
+Örtliche Zuständigkeit
+
+Örtliche Zuständigkeit in der Sozialhilfe, Merkblatt
+SKOS 2019
+
+Wie lange muss die Sozialhilfe bei einem Auslandaufenthalt
+bezahlen?, Praxisbeispiel ZESO 1/21
+
+Welche Gemeinde ist für Wochenaufenthalter zuständig?,
+Praxisbeispiel ZESO 2/18
+
+Negative Kompetenzkonflikte im interkantonalen Bereich,
+Merkblatt SKOS 2012
+
+Finanziert die Sozialhilfe einen Sprachaufenthalt?,
+Praxisbeispiel ZESO 2/11
+Selbständigerwerbende
+
+Unterstützung für Selbständigerwerbende, Merkblatt SKOS
+2021
+
+Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+Praxisbeispiel ZESO 1/18
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.3. Grundbedarf für den Lebensunterhalt (GBL)
+C.3.1. Grundbedarf im Allgemeinen
+Richtlinien
+
+1
+
+Der GBL in Privathaushalten (Einzelpersonen oder familienähnliche Wohnund Lebensgemeinschaften) umfasst die folgenden Ausgabenpositionen:
+a. Nahrungsmittel, Getränke und Tabakwaren
+b. Bekleidung und Schuhe
+c. Energieverbrauch (ohne Wohnnebenkosten)
+d. Allgemeine Haushaltsführung
+e. Persönliche Pflege
+f. Verkehrsauslagen (örtlicher Nahverkehr)
+g. Nachrichtenübermittlung, Internet, Radio/TV
+h. Bildung, Freizeit, Sport, Unterhaltung
+i. Übriges
+
+1bis Der GBL wird nach der Anzahl Personen in einem gemeinsam geführten Haushalt
+festgesetzt. Die unterschiedliche Verbrauchsstruktur von Kindern und
+Erwachsenen ist im Rahmen der Gesamtpauschale unerheblich. Es gelten
+folgende Beträge:1
+Haushaltsgrösse
+
+Äquivalenzskala
+
+Grundbedarf
+Pauschale
+Mt./Fr.
+
+Pauschale
+Person/Mt
+
+1 Person
+
+1.00
+
+1'006 Fr.
+
+1'006 Fr.
+
+2 Personen
+
+1.53
+
+1'539 Fr.
+
+770 Fr.
+
+3 Personen
+
+1.86
+
+1'871 Fr.
+
+624 Fr.
+
+4 Personen
+
+2.14
+
+2'153 Fr.
+
+538 Fr.
+
+5 Personen
+
+2.42
+
+2'435 Fr.
+
+487 Fr.
+
+pro weitere
+Person
+
++ 204 Fr.
+
+3
+
+Pauschalbeträge ermöglichen unterstützten Personen, ihr verfügbares
+Einkommen selbst einzuteilen (Dispositionsfreiheit).
+
+4
+
+Die Anpassung des Grundbedarfs für den Lebensunterhalt an die Teuerung
+erfolgt im gleichen prozentualen Umfang wie die Teuerungsanpassung der
+
+1
+
+geändert gemäss Beschluss der SODK vom 20. November 2020, Übergangsfrist bis 1. Januar 2022.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Ergänzungsleistungen zu AHV/IV, spätestens mit einem Jahr Verzögerung.
+Die Beträge werden auf den nächsten Franken gerundet.
+Erläuterungen
+
+a)
+
+Grundbedarf und Warenkorb
+Im Detail umfasst der Warenkorb nachfolgend aufgeführte Positionen:
+
+
+Nahrungsmittel, Getränke und Tabakwaren
+Nahrungsmittel zuhause, Zuhause und auswärts eingenommene
+alkoholfreie und alkoholische Getränke, Tabakwaren
+
+
+
+Bekleidung und Schuhe
+Alltags-, Sport- und Arbeitskleider, Schuhe
+
+
+
+Energieverbrauch (ohne Wohnnebenkosten)
+Elektrizität, Gas und andere Brennstoffe
+
+
+
+Allgemeine Haushaltsführung
+Reparaturen, Unterhalt der Wohnung, Laufende Haushaltsführung,
+Haushaltswäsche und Heimtextilien, Haushalts- und Küchengeräte
+
+
+
+Persönliche Pflege
+Persönliche Ausstattung, pharmazeutische Produkte resp. selber bezahlte
+Medikamente, Apparate und Artikel für die Körperpflege,
+Sanitätsmaterial, Coiffeur
+
+
+
+Verkehrsauslagen (örtlicher Nahverkehr)
+Billette Bahn, Tram, Bus, Halbtax, Velo-Ersatzteile
+
+
+
+Nachrichtenübermittlung, Internet, Radio/TV
+Nachrichtenübermittlung, Abgabe für Radio/TV, Audiovisuelle-, Foto- und
+EDV-Ausrüstung und Zubehör (Drucker etc.)
+
+
+
+Bildung, Freizeit, Sport, Unterhaltung
+Bücher, Presseerzeugnisse, Papeteriewaren, Sport, Erholung und Kultur
+(inkl. Vereinsbeiträge), Spielzeug, Gesellschaftsspiele und
+Freizeitgestaltung, Haustiere & Produkte für deren Haltung
+
+
+
+Übriges
+Finanzielle Dienstleistungen (z.B. Gebühren für Kontoführung),
+Geschenke und Einladungen.
+
+Der GBL entspricht den alltäglichen Verbrauchsaufwendungen in
+einkommensschwachen Haushaltungen und stellt somit das Mindestmass
+einer auf Dauer angelegten menschenwürdigen Existenz dar.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Die Zusammensetzung der Ausgabenpositionen und die Höhe des GBL
+orientieren sich an einem eingeschränkten Warenkorb an Gütern und
+Dienstleistungen des untersten Einkommensdezils, d.h. der
+einkommensschwächsten zehn Prozent der Schweizer Haushaltungen
+gemäss Haushaltsbudgeterhebung des Bundesamts für Statistik (HABE). Auf
+diese Weise wird erreicht, dass der Lebensstandard von Unterstützten
+einem Vergleich mit Haushalten ohne Anspruch auf Unterstützung, die in
+sehr bescheidenen wirtschaftlichen Verhältnissen leben, standhält.
+Der GBL liegt sowohl unter dem Betrag für den allgemeinen Lebensbedarf
+für die Bemessung von Ergänzungsleistungen zu AHV und IV, als auch unter
+dem von der Konferenz der Betreibungs- und Konkursbeamten der Schweiz
+für die Berechnung des betreibungsrechtlichen Existenzminimums
+empfohlenen monatlichen Grundbetrag.
+b)
+
+Familienähnliche Wohn- und Lebensgemeinschaften
+Darunter fallen Paare oder Gruppen, welche die Haushaltfunktionen
+(Wohnen, Essen, Waschen, Reinigen usw.) gemeinsam ausüben und/oder
+finanzieren, also zusammenleben, ohne eine Unterstützungseinheit zu
+bilden (z.B. Konkubinatspaare, Eltern mit volljährigen Kindern).
+Durch das gemeinsame Wohnen werden neben der Miete einzelne Kosten,
+welche im GBL enthalten sind, geteilt und somit verringert (z.B.
+Abfallentsorgung, Energieverbrauch, Festnetz, Internet, TV-Gebühren,
+Zeitungen, Reinigung).
+
+c)
+
+Dispositionsfreiheit
+Der GBL wird als Pauschalbetrag ausbezahlt und unterstützte Personen
+haben das Recht, den Pauschalbetrag selbst einzuteilen und die
+Verantwortung für ihre individuelle Existenzsicherung zu übernehmen.
+Insbesondere sind unterstützte Personen bei ihrem Ausgabeverhalten nicht
+an jene Gewichtung gebunden, die den Positionen des SKOS-Warenkorbs
+entsprechen. Diese Gewichtung gibt nicht vor, wie viel Geld für die
+einzelnen Positionen ausgegeben werden darf.
+Ist eine unterstützte Person nicht dazu in der Lage, ihr verfügbares
+Einkommen selbst einzuteilen, trifft die zuständige Stelle geeignete
+Massnahmen (Budgetberatung, Pro-Rata-Auszahlungen, direkte Begleichung
+von anfallenden Kosten).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+d)
+
+Äquivalenzskala
+Über die von der SKOS entwickelte und langjährig erprobte Äquivalenzskala
+wird - ausgehend vom Haushalt mit einer Person - durch Multiplikation der
+analoge Gleichwert (= das Äquivalent) für den Mehrpersonen-Haushalt
+ermittelt. Die SKOS-Äquivalenzskala wurde aufgrund der Ergebnisse der
+nationalen Verbrauchsstatistik definiert und hält auch internationalen
+Vergleichen stand.
+
+e)
+
+Rundung
+Die Pauschalen für Einzelpersonen oder Unterstützungseinheiten in
+Mehrpersonenhaushalten sind auf den nächsten Franken aufzurunden.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: Grundbedarf für den Lebensunterhalt
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+Berechnungsgrundlagen
+
+SKOS-Budget, Berechnungsblatt SKOS 2020
+
+Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+
+Anrechnung von Einnahmen bei spät eintreffenden
+Lohnbelegen Praxisbeispiel ZESO 4/21
+Grundbedarf und Warenkorb
+
+Das soziale Existenzminimum der Sozialhilfe, Grundlagen
+SKOS 2020
+
+SKOS-Warenkorb, Merkblatt SKOS 2019
+
+Grundbedarf in den SKOS-Richtlinien, Studie SKOS/Büro
+Bass 2019
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.3.2. Grundbedarf im Besonderen
+Richtlinien
+
+1
+
+Besondere Wohn- und Lebensumstände können eine Anpassung des
+berücksichtigten Grundbedarfs für den Lebensunterhalt rechtfertigen.
+Personen in Zweck-Wohngemeinschaften
+
+2
+
+Der GBL wird unabhängig von der gesamten Haushaltsgrösse festgelegt. Er
+bemisst sich nach der Anzahl Personen in der Unterstützungseinheit. Der
+entsprechende Grundbedarf wird um 10% reduziert.
+Junge Erwachsene
+
+3
+
+Junge Erwachsene in Zweck-Wohngemeinschaften erhalten zur Deckung
+ihres Lebensunterhaltes anteilmässig den Grundbedarf auf der Basis eines
+Zweipersonenhaushalts.
+
+4
+
+Bei jungen Erwachsenen in einem eigenen Haushalt wird der allgemeine GBL
+um 20% reduziert, wenn der oder die junge Erwachsene:
+a. nicht an einer auf die arbeitsmarktliche Integration ausgerichteten
+Ausbildung oder Massnahme teilnimmt
+b. keiner angemessenen Erwerbstätigkeit nachgeht; oder
+c. keine eigenen Kinder betreut
+Personen in stationären Einrichtungen
+
+5
+
+Der GBL für Personen in stationären Einrichtungen orientiert sich an den
+kantonal anerkannten Beiträgen für persönliche Auslagen im
+Geltungsbereich des Bundesgesetzes über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung (ELG).
+Personen in besonderen Wohnformen
+
+6
+
+Der Grundbedarf für Personen in besonderen Wohnformen (z.B. Hotel,
+Pension, Notunterkunft) kann angepasst werden, wenn zusätzliche Auslagen
+anfallen oder Positionen des Warenkorbs eingespart werden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Eltern mit Besuchsrechten
+7
+
+Der Grundbedarf von Eltern mit Besuchsrechten wird um die Auslagen
+erweitert, die durch den Besuch ihrer Kinder entstehen.
+Erläuterungen
+
+a)
+
+Grundbedarf im Besonderen
+Der Grundbedarf im Allgemeinen vermag nicht allen Lebensformen gerecht
+zu werden (Individualisierung (A.3). Für einzelne Fälle werden hier
+besondere Bemessungsgrundlagen für den Grundbedarf empfohlen. Die
+Liste mit den besonderen Bedarfsformen ist nicht abschliessend.
+Anpassungen beim Grundbedarf können beispielsweise auch notwendig sein
+für Personen:
+
+
+ohne festen Wohnsitz (Obdachlose),
+
+
+
+mit Unterkunft in einer Pension,
+
+
+
+mit fahrender Lebensweise, oder
+
+
+
+mit alternierender Obhut.
+
+In solchen Fällen ist zu berücksichtigen, wenn einzelne Positionen aus dem
+Warenkorb des Grundbedarfs im Allgemeinen nicht anfallen oder aber nicht
+(ausreichend) berücksichtigt werden.
+b)
+
+Zweck-Wohngemeinschaften
+Darunter fallen Personengruppen, welche mit dem Ziel zusammenwohnen,
+die Miet- und Nebenkosten gering zu halten. Die Ausübung und
+Finanzierung der Haushaltsfunktionen (Wohnen, Essen, Waschen, Reinigen
+usw.) erfolgt vorwiegend nach Unterstützungseinheiten getrennt.
+Möglich ist auch, dass Personen zwar keine Unterstützungseinheit bilden,
+aber innerhalb einer Zweck-WG dennoch eine familienähnliche Wohn- und
+Lebensgemeinschaft bilden (z.B. Konkubinatspaar innerhalb einer WG mit
+weiteren Personen). Diese Gemeinschaft wird unabhängig von der gesamten
+Haushaltsgrösse mit dem um 10% reduzierten Grundbedarf unterstützt.
+Der Abzug in der Höhe von 10% für Personen in ZweckWohngemeinschaften gründet auf der Berücksichtigung von Ausgaben, die
+auch in reinen Zweck-WGs geteilt werden. Auch wenn innerhalb einer
+Wohngemeinschaft keine gemeinsame Haushaltsführung besteht, fallen pro
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Person geringere Ausgaben an für Energie, Abgaben für Radio/TV oder
+einzelne Positionen der Haushaltsführung.
+c)
+
+Junge Erwachsene
+Als «junge Erwachsene» gelten in der Sozialhilfe alle Menschen zwischen
+dem vollendeten 18. und dem vollendeten 25. Altersjahr. Mit dem Tag des
+25. Geburtstags qualifiziert eine Person daher nicht mehr als jung
+erwachsen.
+Leben junge Erwachsene in einem eigenen Haushalt, ohne dass die
+Voraussetzungen zur Finanzierung eines eigenen Haushalts vorliegen, dann
+erfolgt die Unterstützungsberechnung nach einer angemessenen
+Übergangsfrist wie bei jungen Erwachsenen in Zweck-Wohngemeinschaften
+und der Umzug in eine günstigere Wohngelegenheit ist zu prüfen.
+
+d)
+
+Stationären Einrichtungen
+Im Geltungsbereich der Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung (EL) haben die Kantone zu regeln, welcher Betrag
+bei Personen in stationären Einrichtungen für persönliche Auslagen
+anerkannt wird (vgl. Art. 10 Abs. 2 lit. b ELG). Dieser Betrag wird
+grundsätzlich in den kantonalen Einführungsgesetzen zum ELG definiert.
+Unter stationären Einrichtungen werden Heime, Spitäler, Kliniken,
+Rehabilitationszentren und vergleichbare Institutionen verstanden. Auch
+Wohnheime mit Vollpension oder therapeutische Wohngemeinschaften
+können als stationäre Einrichtungen gelten. Entscheidend ist, dass ein
+gewisser Teil der Positionen aus dem Grundbedarf durch das
+Pensionsarrangement gedeckt ist und sich daher die Auszahlung eines
+geringeren Grundbedarfs für den Lebensunterhalt rechtfertigt.
+
+e)
+
+Personen in besonderen Wohnformen
+Die im GBL berücksichtigten Mittel orientieren sich an den Kosten für selber
+gekochte Mahlzeiten. Verfügt eine Wohngelegenheit über keine
+Kochgelegenheiten, sind unterstützte Personen auf eine auswärtige
+Verpflegung angewiesen. Dadurch entstehende Mehrauslagen sind
+angemessen zu berücksichtigen und als situationsbedingte Leistung zu
+übernehmen. Wohnt die Person in einer Pension und sind gewisse
+Mahlzeiten im Pensionsarrangement gedeckt, kann der GBL angemessen
+gesenkt werden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+f)
+
+Eltern mit Besuchsrechten
+Sowohl der nicht sorgeberechtigte Elternteil als auch die Kinder haben
+Anspruch auf persönlichen Kontakt. Die Sozialhilfe ist in solchen Fällen so
+auszugestalten, dass die Ausübung des Besuchsrechts aufgrund der
+finanziellen Mittel nicht eingeschränkt oder gar verunmöglicht wird.
+
+
+Bei einer Aufenthaltsdauer bis zu fünf Tagen wird der Tagesansatz von 20
+Franken pro Kind empfohlen.
+
+
+
+Bei Aufenthalten ab sechs Tagen (Ferienbesuche, alternierende Obhut)
+werden die Kosten für den Lebensunterhalt, die für den Besuch der
+Kinder entstehen, anteilsmässig auf der Basis des Grundbedarfs
+berechnet.
+
+Die zusätzlichen Auslagen für Eltern mit Besuchsrechten sind ein Teil jener
+situationsbedingten Leistungen, die als grundversorgende SIL zu
+übernehmen sind (C.6.4).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: Grundbedarf für den Lebensunterhalt
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+Berechnungsgrundlagen
+
+SKOS-Budget, Berechnungsblatt SKOS 2020
+
+Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+
+Anrechnung von Einnahmen bei spät eintreffenden
+Lohnbelegen Praxisbeispiel ZESO 4/21
+Wohngemeinschaften
+
+Leben in einer Wohngemeinschaft: Wie berechnet sich der
+Grundbedarf?, Praxisbeispiel ZESO 1/15
+
+Muss sich ein Rekrut an den Haushaltskosten beteiligen?,
+Praxisbeispiel ZESO 4/08
+Junge Erwachsene
+
+Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes
+Wohnen?, Praxisbeispiel ZESO 4/17
+Stationären Einrichtungen
+
+Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt
+SKOS/SODK/KKJPD 2015
+
+Übernimmt die Sozialhilfe Spitalbeiträge?, Praxisbeispiel
+ZESO 2/12
+Eltern mit Besuchsrechten
+
+Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe
+berechnet?, Praxisbeispiel ZESO 2/14
+
+Kommt die Sozialhilfe für Gäste von Sozialhilfebeziehenden
+auf?, Praxisbeispiel ZESO 4/10
+
+Zusätzliche Leistungen, wenn die Kinder auf Besuch
+kommen? Praxisbeispiel ZESO 1/20
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.4. Wohnen
+C.4.1. Wohn- und Nebenkosten im Allgemeinen
+Richtlinien
+
+Grundsatz: günstiges Wohnen
+1
+
+Von unterstützten Personen wird erwartet, dass sie in günstigem
+Wohnraum leben. Kinder haben nicht grundsätzlich Anspruch auf je ein
+eigenes Zimmer.
+
+2
+
+Anzurechnen sind die Wohnkosten nach den örtlichen Verhältnissen
+inklusive der mietrechtlich anerkannten Nebenkosten.
+Überhöhte Wohnkosten
+
+3
+
+Überhöhte Wohnkosten sind so lange zu übernehmen, bis eine zumutbare
+günstigere Lösung zur Verfügung steht. Kündigungsbedingungen sind in der
+Regel zu berücksichtigen.
+
+4
+
+Bevor ein Umzug verlangt wird, ist die Situation im Einzelfall zu prüfen.
+Insbesondere zu berücksichtigen sind:
+a. die Grösse und Zusammensetzung der Familie
+b. allfällige Verwurzelung an einem bestimmten Ort
+c. Alter und Gesundheit der unterstützten Personen; sowie
+d. der Grad ihrer sozialen Integration
+
+5
+
+Wird die Suche nach einer günstigeren Wohnung oder der Umzug in eine
+verfügbare und zumutbare günstigere Wohnung verweigert, dann besteht
+kein Anspruch auf Übernahme des überhöhten Teils der Wohnkosten.
+
+6
+
+Wenn unterstützte Personen nachweislich nicht in der Lage sind, eine
+Wohngelegenheit zu finden, unterbreitet das Sozialhilfeorgan Angebote zur
+Notunterbringung.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
 
 Erläuterungen
-Die Erfolgsrechnung wird aus der Buchhaltung entnommen bzw. gemäss
-dem üblichen Vorgehen mit Durchschnittszahlen berechnet.
-Das landwirtschaftliche Einkommen wird wie folgt korrigiert:
-■
 
-■
+a)
 
-■
+Mietzinsrichtlinien
+Das Mietzinsniveau ist regional oder kommunal unterschiedlich. Es wird
+deshalb empfohlen, nach Haushaltgrösse abgestufte Obergrenzen für die
+Wohnkosten festzulegen, die periodisch überprüft werden. Die erlassenen
+Mietzinsrichtlinien müssen fachlich begründet sein und sich auf Daten des
+lokalen und aktuellen Wohnungsangebotes abstützen. Sie dürfen nicht dazu
+dienen, den Zu- oder Wegzug von wirtschaftlich schwachen Personen zu
+steuern.
 
-■
+b)
 
-Der Eigenmietwert der Betriebsleiterwohnung wird vom landwirtschaftlichen Einkommen abgezogen. Die Kosten der Wohnung
-(Unterhalt, Versicherungen, Schuldzinsen, usw.) sind unter der
-Position „fremde Strukturkosten“ in der Buchhaltung enthalten
-und müssen somit nicht mehr in das SKOS-Budget aufgenommen
-werden.
-Sämtliche Abschreibungen werden auf einen Drittel gekürzt. Bei
-der Überbrückung eines Liquiditätsengpasses ist es vertretbar,
-die Investitionen in Maschinen und Gebäude vorübergehend auf
-ein Minimum zu beschränken. Die Abschreibungen sollten jedoch
-nicht tiefer als die jährlichen Pflichtrückzahlungen für Hypotheken und Darlehen ausfallen. Andernfalls drohen, trotz einer
-Unterstützung mit Sozialhilfegeldern, Zahlungsengpässe.
-Ein selbständiges Nebeneinkommen, für das keine separate Buchhaltung geführt wird, wird zum landwirtschaftlichen Einkommen
-hinzugezählt.
-Weitere ausserordentliche Einnahmen oder Kosten, die die ak­
-tuelle finanzielle Situation der antragstellenden Person verfälschen,
-werden korrigiert.
+Überhöhte Wohnkosten
+Bestehen überhöhte Wohnkosten und wird der Umzug in eine günstigere
+Wohnung als zumutbar erachtet, ist unterstützten Personen eine
+angemessene Frist zur Wohnungssuche zu setzen. Innerhalb dieser Frist sind
+die überhöhten Wohnkosten zu übernehmen, soweit die Suche nach einer
+günstigeren Wohnung nicht zuvor verweigert wird. Bei längeren
+Kündigungsfristen kann von den unterstützten Personen verlangt werden,
+dass sie die rechtlichen Möglichkeiten zur vorzeitigen Kündigung (Art. 266g
+OR) oder Übertragung des Mietverhältnisses an eine Nachmieterschaft (Art.
+264 OR) ausschöpfen.
 
-Umrechnung für ein SKOS-Budget
-Ziel dieser Zusammenstellung ist es, das landwirtschaftliche Einkommen
-der Gesuchsteller festzustellen. Die Daten aus einer Buchhaltung oder
-einer Planerfolgsrechnung werden so angepasst, dass die Zahlen verwendet
-werden können, um ein Budget nach SKOS zu berechnen.
-Das ermittelte landwirtschaftliche Erwerbseinkommen wird im SKOSBudget bei den Einnahmen voll angerechnet.
-Der Grundbedarf für den Lebensunterhalt kann je nach Selbstversorgungsgrad reduziert werden.
-H.7–6
+c)
 
-SKOS-Richtlinien 12/07
+Mietzins inkl. Nebenkosten
+Zur materiellen Grundsicherung gehören der Mietzins für eine angemessene
+Wohnung sowie die damit verbundenen, mietrechtlich anerkannten
+Nebenkosten. Ob und inwiefern die Nebenkosten in den Mietzinsrichtlinien
+berücksichtigt werden, ist Sache der Sozialdienste.
+Wichtig ist, dass Nebenkosten im Rahmen der materiellen Grundsicherung
+übernommen werden, soweit sie mietrechtlich zulässig sind. Dies gilt für
+Akontobeiträge ebenso wie für jährliche Nachzahlungen, soweit deren
+Fälligkeit in eine Unterstützungsperiode fällt. Rückzahlungen von zu viel
+geleisteten Akontozahlungen sind im Auszahlungszeitpunkt als Einkommen
+anzurechnen (D.1).
 
-Fachbegriffs-Erklärungen
-Gesamtdeckungsbeitrag
-Der Deckungsbeitrag des Gesamtbetriebes (Gesamtdeckungsbeitrag)
-ist die Gesamtheit der von den einzelnen Betriebszweigen erbrachten
-Deckungsbeiträge und übriger Erträge aus dem Betrieb (inkl. Direktzahlungen und Wohnungsmiete). Dieser ist ein sinnvolles Instrument für die
-Betriebsplanung. Er sagt aus, wie gut jemand die Produktionstechnik im
-Griff hat. Für die finanzielle Situation des Betriebes hat er nur eine geringe
-Aussagekraft, da die Strukturkosten sehr unterschiedlich hoch sein können.
-Vergleichbarer Deckungsbeitrag
-Leistung abzüglich Direktkosten, die für jeden Betriebszweig in Buchführungsrichtlinien exakt definiert wurden, ergibt den vergleichbaren
-Deckungsbeitrag. Der vergleichbare Deckungsbeitrag ermöglicht eine
-erste Beurteilung der Wirtschaftlichkeit der Betriebszweige im Vergleich
-mit den Vorjahren auf dem gleichen Betrieb oder im Vergleich mit anderen Betrieben im gleichen Jahr. Diese Beurteilung ist jedoch mit Vorsicht zu interpretieren, da beim vergleichbaren Deckungsbeitrag erst die
-Direktkosten dem Betriebszweig angelastet sind (Teilkostenrechnung);
-Rückschlüsse auf das Einkommen können noch keine gezogen werden.
-Gesamtleistung
-Sie entspricht dem landwirtschaftlichen Betriebsertrag aus der Finanzbuchhaltung, zuzüglich des Werts der internen Lieferungen und Verrechnungen. Durch die Verrechnung der internen Lieferungen können
-Leistung und Direktkosten einzelner Betriebszweige zeitlich und sachlich
-abgegrenzt und berechnet werden.
-Direktkosten
-Die Direktkosten lassen sich einzelnen Produkten, Dienstleistungen oder
-Betriebszweigen, also den Kostenträgern, leicht oder direkt zuteilen. Sie
-verändern sich proportional mit dem Umfang des Betriebszweigs. Die
-Direktkosten sollen zwischen verschiedenen Betrieben vergleichbar sein,
-wenn sie auf die Produktionseinheit umgerechnet sind.
-SKOS-Richtlinien 12/07
+SKOS-Richtlinien
 
-H.7–7
+Version vom 1.1.2022
 
-Beispiele von Direktkosten im Pflanzenbau: Saatgut, Dünger, Pflanzenschutzmittel,Verpackung und Trocknung, allgemeine direkte Kosten;
-Beispiele von Direktkosten in der Tierhaltung: Tierzukäufe, Raufutterzukäufe, Ergänzungsfutter, übrige wie Viehversicherung, Tierarztkosten,
-Sprunggelder und KB, Alpungskosten.
-Fremde Strukturkosten
-Die Kosten der Grundausstattung des Betriebes (Land, Gebäude, Ma­
-schinen, Arbeitskräfte) werden zu den fremden Strukturkosten zusammengefasst. Diese zeigen auf, wo die Kosten anfallen (Kostenstellen), lassen
-sich aber den einzelnen Betriebszweigen (Kostenträgern) nicht leicht und
-direkt zuteilen und verändern sich auch nicht proportional zum Umfang
-der Betriebszweige.
-Nicht enthalten in den fremden Strukturkosten sind Ansprüche für die
-Abgeltung des eigenen Arbeitseinsatzes und des eigenen Kapitals.
-Beispiele fremder Strukturkosten: Arbeiten durch Dritte; Maschinenmieten; Gebäudekosten, Kosten der festen Einrichtungen, Kosten der
-Meliorationen; Kosten von Maschinen, Zugkräften und Kleinmaterial;
-­Automobilkosten, allgemeine Betriebskosten, Abschreibungen, Personalkosten, Pachtzinse, Mietzinse, Schuldzinse.
+d)
 
-H.7–8
+Wohnungsgrösse
+Die Grösse einer Wohnung stellt in der Sozialhilfe nur in zweiter Linie ein
+relevantes Kriterium dar. Einerseits wird beim Festlegen von Obergrenzen
+pro Haushalt bereits automatisch auch die Wohnungsgrösse beschränkt.
+Andererseits macht ein behördlicher Eingriff kaum Sinn bzw. dieser liesse
+sich rechtlich nicht begründen, wenn eine Person in einer grossen Wohnung
+lebt, deren Kosten aber innerhalb der definierten Ansätze liegen.
 
-SKOS-Richtlinien 12/07
+Praxishilfen
 
-H.8
+SKOS-Beratungsforum
+Materielle Grundsicherung: Wohnen
+Wohnversorgung
+
+Wohnen – Herausforderungen aus Sicht der Sozialhilfe,
+Grundlagen SKOS 2020
+
+Wohnversorgung in der Schweiz, Studie SKOS/FHNW 2016
+Überhöhte Wohnkosten
+
+Wer muss die überhöhten Wohnkosten bezahlen?,
+Praxisbeispiel ZESO 4/18
+
+Anrechnung zu hoher Wohnkosten bei hängigem IVVerfahren, Praxisbeispiel ZESO 4/15
+
+Ist ein Gemeindewechsel bei überhöhten Wohnkosten
+zumutbar?, Praxisbeispiel ZESO 3/11
 
-Zu Kapitel B.4.1: Empfehlungen
-zur Krankenversicherung bei
-Personen ohne Unterstützungswohnsitz
+SKOS-Richtlinien
 
-Damit auch alle Nichtsesshaften obligatorisch versichert werden, sollten
-die Kantone auch dann für die Einhaltung der Versicherungspflicht und die
+Version vom 1.1.2022
+
+C.4.2. Besondere Wohnkosten
+Richtlinien
+
+1
+
+Besondere Wohn- und Lebensumstände können eine Anpassung der
+berücksichtigten Wohnkosten rechtfertigen.
+Wohnkosten für Wohngemeinschaften
+
+2
+
+Die für die jeweilige Haushaltsgrösse angemessenen Wohnkosten werden
+auf die Personen aufgeteilt.
+
+3
+
+Bei Zweck-Wohngemeinschaften ist zu berücksichtigen, dass diese einen
+grösseren Wohnraumbedarf haben als familienähnliche Wohn- und
+Lebensgemeinschaften gleicher Grösse.
+Wohnkosten für junge Erwachsene
+
+4
+
+Von jungen Erwachsenen ohne abgeschlossene Erstausbildung wird
+erwartet, dass sie bei ihren Eltern wohnen, sofern keine unüberbrückbaren
+Konflikte bestehen.
+
+5
+
+Die anteilsmässigen Wohnkosten werden bei jungen Erwachsenen, die im
+Haushalt der Eltern leben, nur dann angerechnet, wenn den Eltern die
+Übernahme der vollen Wohnkosten nach den gesamten Umständen (wie
+persönliche Beziehung, finanzielle Verhältnisse) nicht zugemutet werden
+kann.
+
+6
+
+Ist ein vom Familienhaushalt abgelöstes Wohnen gerechtfertigt, haben
+junge Erwachsene eine günstige Wohngelegenheit in einer
+Wohngemeinschaft zu suchen. Das Führen eines Einpersonenhaushalts wird
+nur in Ausnahmefällen finanziert.
+Wohnkosten für Eltern mit Besuchsrechten
+
+7
+
+Unterstützten Eltern mit Besuchsrechten sind die Kosten für eine Wohnung
+anzurechnen, welche den Kindern das Schlafen in einem separaten Zimmer
+ermöglicht. Vorausgesetzt ist, dass die Besuche tatsächlich stattfinden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Wohnkosten bei Wohneigentum
+8
+
+Wohneigentum kann bei Sozialhilfebezug nur in Ausnahmefällen erhalten
+bleiben.
+
+9
+
+Beim Bewohnen von Wohneigentum sind der Hypothekarzins anstelle der
+Miete und die üblichen Nebenkosten zu übernehmen. Gleiches gilt für
+Gebühren sowie die nötigsten Reparaturkosten.
+Erläuterungen
+
+a)
+
+Wohnkosten für Eltern mit Besuchsrechten
+Die erhöhten Wohnkosten für Eltern mit Besuchsrechten sind ein Teil jener
+SIL, die als grundversorgende SIL zu übernehmen sind (C.6.4).
+
+b)
+
+Wohnkosten bei Wohneigentum
+Wohneigentum als Vermögenswert siehe (D.3.2).
+Sicherung der Rückerstattung von geleisteter Sozialhilfe beim Erhalt von
+Wohneigentum siehe (E.2.3).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: Wohnen
+Wohnkosten für junge Erwachsene
+
+Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+
+Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes
+Wohnen?, Praxisbeispiel ZESO 4/17
+
+Wohnkosten und Sanktionen bei jungen Erwachsenen,
+Praxisbeispiel ZESO 4/16
+Wohnkosten und Besuche
+
+Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe
+berechnet?, Praxisbeispiel ZESO 2/14
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+Kommt die Sozialhilfe für Gäste von Sozialhilfebeziehenden
+auf?, Praxisbeispiel ZESO 4/10
+
+Zusätzliche Leistungen, wenn die Kinder auf Besuch
+kommen? Praxisbeispiel ZESO 1/20
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.4.3. Beginn und Beendigung von Mietverhältnissen
+Richtlinien
+
+1
+
+Die Begründung eines Mietverhältnisses für günstigen Wohnraum darf nicht
+an fehlenden Mitteln für eine Sicherheitsleistung scheitern.
+
+2
+
+Bei Bedarf und wenn eine Garantieerklärung nicht ausreicht, kann eine
+Sicherheitsleistung gewährt werden (Versicherungsprämien, Kautionen oder
+Mietzinsgutsprachen).
+
+3
+
+Bei einem Wegzug aus der Gemeinde sollte das bisherige Sozialhilfeorgan
+abklären, ob der künftige Mietzins in der neuen Gemeinde akzeptiert wird.
+
+4
+
+Beim Wegzug werden für den ersten Monat im neuen Wohnort die
+Positionen der materiellen Grundsicherung vom bisher zuständigen
+Sozialhilfeorgan übernommen.
+Erläuterungen
+
+a)
+
+Sicherheitsleistungen
+Bei Bedarf und wenn eine Garantieerklärung nicht ausreicht, kann
+ausnahmsweise eine Sicherheitsleistung gewährt werden. Die betreffenden
+Auslagen gelten als Leistung im Rahmen der Wohnkosten. Sie sind davon
+abhängig zu machen, dass die unterstützte Person ihre Rückerstattung
+gewährleistet (E.2.3).
+
+b)
+
+Übergangsmonat
+Beim Wegzug in eine andere Gemeinde sind die Positionen der materiellen
+Grundsicherung (Grundbedarf, Wohnkosten, Gesundheitskosten,
+grundversorgende SIL) durch die bisherige Unterstützungsgemeinde zu
+übernehmen, soweit eine Unterstützungsbedürftigkeit weiter besteht.
+Damit bleiben der unterstützten Person und der neuen Wohngemeinde
+mehr Zeit für die Klärung des Unterstützungsanspruchs sowie für das
+Festlegen individueller Pflichten.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+c)
+
+Wohnen und Umzug
+Betreffend Auslagen für eine angemessene Wohnungseinrichtung und
+Umzug siehe (C.6.6).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: Wohnen
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.5.
+
+Medizinische Grundversorgung
+Richtlinien
+
+1
+
+Die Gesundheitsversorgung im Rahmen der obligatorischen
+Grundversicherung gemäss KVG bildet Teil der materiellen Grundsicherung
+und ist in jedem Fall zu gewährleisten.
+
+2
+
+Jener Teil der Prämien für die obligatorische Krankenversicherung, den
+unterstützte Personen selbst bezahlen müssen, ist als Aufwandposition im
+Unterstützungsbudget zu berücksichtigen, ebenso wie die Kosten für
+Selbstbehalte und Franchisen.
+
+3
+
+Besteht ausnahmsweise kein Versicherungsschutz, so sind die
+Gesundheitskosten im Rahmen der obligatorischen Grundversicherung
+gemäss KVG gegebenenfalls von der Sozialhilfe zu decken.
+Erläuterungen
+
+a)
+
+Individuelle Prämienverbilligung
+Die obligatorische Krankenversicherung gewährt Leistungen bei Krankheit,
+Unfall (soweit dafür keine Unfallversicherung aufkommt) und bei Geburt.
+Familien und Einzelpersonen in bescheidenen wirtschaftlichen Verhältnissen
+haben einen Anspruch darauf, dass Ihnen der Wohnkanton eine
+Prämienverbilligung gewährt (vgl. Art. 65f. KVG, Art. 106ff. KVV). Höhe und
+Art dieser individuellen Prämienverbilligung ist von Kanton zu Kanton
+verschieden, ebenso die konkreten Anspruchsvoraussetzungen.
+
+b)
+
+Prämienausgaben als Sozialhilfeleistungen
+Wenn die individuelle Prämienverbilligung nicht ausreicht, um die
+monatlichen Prämienkosten decken zu können, ist der Differenzbetrag als
+Teil der materiellen Grundsicherung zu übernehmen.
+Diese Unterstützungsleistungen sind nicht rückerstattungspflichtig siehe
+(E.2.4).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+c)
+
+Krankenversicherung bei Personen ohne Unterstützungswohnsitz
+Trotz des Versicherungsobligatoriums (vgl. Art. 3 KVG) kommt es vor, dass in
+der Schweiz lebende Personen nicht gegen Krankheit versichert sind. Dabei
+kann es sich insbesondere um Nichtsesshafte handeln. Bei ihnen sollte die
+Sozialhilfe für den Versicherungsschutz besorgt sein.
+Damit auch alle Nichtsesshaften obligatorisch versichert werden, sollten die
+Kantone auch dann für die Einhaltung der Versicherungspflicht und die
 Bezahlung der Prämien (durch den zivilrechtlichen Wohnkanton) sorgen,
-wenn es um Personen geht, die im betreffenden Kanton zwar keinen zivilrechtlichen Wohnsitz, dafür aber ständigen Aufenthalt haben und welche
-zudem vom örtlichen Sozialhilfeorgan betreut werden.
+wenn es um Personen geht, die im betreffenden Kanton zwar keinen
+zivilrechtlichen Wohnsitz, dafür aber ständigen Aufenthalt haben und
+welche zudem vom örtlichen Sozialhilfeorgan betreut werden.
 In solchen Fällen hat zunächst eine Meldung des Aufenthaltskantons an den
 Wohnkanton zu erfolgen, mit der Aufforderung, die betreffenden Personen
 zu versichern. Bei bestrittener oder sonst unklarer Zuständigkeit sollte
 vorläufig der Aufenthaltskanton das Obligatorium durchsetzen und die
 Versicherungsprämien übernehmen.
-Die gleichen Grundsätze können auch dann herangezogen werden, wenn
-es deswegen Schwierigkeiten gibt, weil jemand zwar über einen fürsorgerechtlichen Wohnsitz verfügt, dieser aber nicht mit dem zivilrechtlichen
-Wohnsitz übereinstimmt.
+Das gleiche Vorgehen ist anzuwenden, wenn es deswegen Schwierigkeiten
+gibt, weil jemand zwar über einen fürsorgerechtlichen Wohnsitz verfügt,
+dieser aber nicht mit dem zivilrechtlichen Wohnsitz übereinstimmt.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: Medizinische Grundversorgung
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.6. Situationsbedingte Leistungen (SIL)
+C.6.1. Grundsätze
+Richtlinien
+
+1
+
+SIL berücksichtigen die besondere gesundheitliche, wirtschaftliche,
+persönliche und familiäre Lage von unterstützten Personen.
+
+2
 
-SKOS-Richtlinien 04/05
+Es werden zwei Arten von SIL unterschieden:
+a. Grundversorgende SIL: Es gibt Kosten, die nur in bestimmten Situationen
+anfallen. Diese sind zu übernehmen, wenn sie Teil der materiellen
+Grundsicherung des Haushalts sind
+b. Fördernde SIL: Es gibt Kosten, deren Übernahme sinnvoll aber nicht
+zwingend ist. Diese können übernommen werden, wenn sie den Zielen
+der Sozialhilfe dienen
 
-H.8–1
+3
 
-SKOS-Richtlinien 04/05
+In der Sozialhilfe werden grundsätzlich die anerkannten und belegten
+Kosten übernommen.
+Erläuterungen
 
-H.9
+a)
 
-Zu Kapitel E.3: Berechnung
-der sozialhilferechtlichen
-Rückerstattungspflicht
+Individualisierung durch SIL
+SIL ermöglichen es einerseits, Sozialhilfe individuell sowie nach Bedarf
+auszurichten und andererseits das Gewähren besonderer Mittel mit
+bestimmten Zielen zu verknüpfen.
+Bei der Beurteilung, ob SIL übernommen werden, spielt das Ermessen der
+Behörde eine wichtige Rolle. Je nach Art der SIL kann der
+Ermessenspielraum von sehr klein bis zu sehr gross reichen, wobei auch
+entscheidend ist, welche Interessen sich konkret gegenüberstehen. In jedem
+Falle ist aber das Gewähren oder Nichtgewähren der Leistungen fachlich zu
+begründen und die übernommenen Kosten sollen stets in einem sinnvollen
+Verhältnis zum erzielten Nutzen stehen. Gleichzeitig ist zu vermeiden, dass
+SIL in einem Umfang gewährt werden, welcher gegenüber der Situation von
+Haushalten in bescheidenen wirtschaftlichen Verhältnissen, die keinen
+Anspruch auf Sozialhilfe haben, unangemessen erscheint.
 
-Zur Berechnung des monatlichen Rückerstattungsbetrages ist ein erweitertes Budget nach SKOS-Richtlinien zu erstellen, das folgende Positionen
-umfasst:
-■
+SKOS-Richtlinien
 
-doppelter Ansatz des Grundbedarfs gem. Kapitel B.2
+Version vom 1.1.2022
 
-■
+b)
 
-Wohnkosten gem. Kapitel B.3
+Grundversorgende SIL
+Es gibt Kosten, die nicht in jedem unterstützten Haushalt bzw. nur in
+bestimmten Situationen anfallen. Tritt diese Situation aber ein, ist die
+Übernahme angemessener Kosten stets nötig, weil sonst die
+Grundversorgung des Haushaltes infrage gestellt wird oder es für die
+unterstützten Personen nicht mehr möglich ist, selbstständig zu einer
+Verbesserung der Situation beizutragen. In diesen Konstellationen hat die
+Behörde teilweise keinen bzw. nur einen engen Ermessenspielraum. Hier
+geht es meist um folgende SIL: krankheits- oder behinderungsbedingte
+Auslagen, Kosten für die Betreuung von Kindern oder Erwerbsunkosten.
 
-■
+c)
 
-Medizinische Grundversorgung gem. Kapitel B.5
+Fördernde SIL
+Es gibt Kosten, deren Übernahme sinnvoll ist, weil die unterstützte Person
+dadurch einem nützlichen und mit der Sozialhilfe angestrebten Ziel
+nähergebracht wird. In diesen Fällen hat die Behörde meist ein grosses
+Ermessen; aber gleichzeitig auch Gelegenheit und Verantwortung,
+unterstützte Personen zu befähigen oder ihre Lage zu stabilisieren bzw. zu
+verbessern.
 
-■
+d)
 
-Erwerbsauslagen gem. Kapitel C.1.1
+Umfang von SIL
+In der Sozialhilfe werden grundsätzlich die anerkannten und belegten
+Kosten übernommen. Die zuständigen Organe können im Sinne einer
+Vollzugsweisung aber Vorgaben machen, dass bestimmte SIL pauschalisiert
+oder nur bis zu einem bestimmten Maximum übernommen werden. Solche
+Begrenzungen und Pauschalisierungen sollen aber nicht absolut gelten: In
+begründeten Ausnahmefällen muss das Individualisierungsprinzip vorgehen
+(A.3).
+Die Aufwendungen für SIL werden im individuellen Unterstützungsbudget
+als Ausgaben berücksichtigt. Dabei ist zu beachten, dass im GBL bereits
+gewisse Leistungen enthalten sind (z.B. Auslagen für den öffentlichen
+Nahverkehr (C.3.1). Die betreffenden Beträge aus dem GBL sind nicht
+zusätzlich zu vergüten, sondern bei der Leistung von SIL in Abzug zu bringen.
 
-■
+Praxishilfen
 
-übrige Kosten: Steuern, Versicherungen, Unterhaltsbeiträge,
-Krankheitskosten, Schuldzinsen und Schuldentilgung sowie
-weitere begründete Auslagen nach effektivem Aufwand.
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
 
-Der errechnete Bedarf ist dem aktuellen Einkommen gegenüberzustellen.
-Als monatliche Rückerstattung ist höchstens die Hälfte der
-ermittelten Differenz zwischen dem aktuellen Einkommen
-und dem anrechenbaren Bedarf einzufordern.
-Die Rückerstattungszahlungen sollten bei mehrjähriger Unterstützungs­
-dauer frühestens ein Jahr nach Unterstützungsende geltend gemacht
-werden, um die soziale und wirtschaftliche Integration nicht zu gefährden.
-Weiter sollte die gesamte Rückzahlungsdauer vier Jahre nicht überschreiten und auf die Rückzahlung der nach diesem Zeitraum ungedeckten
-Auslagen vollständig verzichtet werden.
-
-SKOS-Richtlinien 12/16 
-
-H.9–1
-
-SKOS-Richtlinien 04/05
-
-H.10 Zu Kapitel F.5: Berechnung des Konkubinatsbeitrages in stabilen Konkubinaten
-und der Entschädigung für Haushaltsführung in Wohn- und Lebensgemeinschaften
-Die Grundlage zur Berechnung des Bedarfs der nicht unterstützten leistungspflichtigen Person bildet das erweiterte SKOS-Budget.
-Erweitertes SKOS-Budget
-■
-
-SKOS-Budget
-
-Im SKOS-Budget werden folgende Ausgaben der pflichtigen Person und
-der im gleichen Haushalt lebenden eigenen und gemeinsamen Kinder
-berücksichtigt:
-– Grundbedarf für den Lebensunterhalt
-– Wohnkosten inkl. Nebenkosten und allfällige Nachrechnungen
-(siehe unten)
-– Medizinische Grundversorgung (obligatorische Grundversicherung)
-– Eine Pauschale für Franchise und Selbstbehalte der obligatorischen
-Grundversicherung (1/12 der vertraglich festgehaltenen Franchise und
-des maximalen Jahresselbstbehalts)
-– Ausgewiesene, bezifferbare situationsbedingte Leistungen
-– Versicherungsprämien für Hausrat- und Privathaftpflichtversicherung
-(1/12 der Jahresprämie)
-– Zahnbehandlungskosten
-– Einkommensfreibeträge oder Integrationszulagen, welche bei Unterstützung gewährt würden
-Der nicht unterstützte Konkubinatspartner hat bei gegebener Leistungsfähigkeit für die vollen Kosten gemeinsamer, im
-gleichen Haushalt lebender Kinder aufzukommen.
-Nur wenn er nicht vollumfänglich für gemeinsame Kinder aufkommen
-kann, werden diese im Budget der unterstützten Person berücksichtigt.
-
-SKOS-Richtlinien 12/15
-
-H.10–1
-
-In diesem Fall wird der Konkubinatsbeitrag jedoch auf Basis des SKOSBudgets ohne die nachfolgenden Erweiterungen berechnet.
-■
-
-Erweiterungen
-
-Das SKOS-Budget wird um folgende Positionen erweitert:
-– Rechtlich geschuldete und tatsächlich geleistete Unterhaltszahlungen
-(gegenüber Kindern, ehemalige Partner/-innen, welche nicht im gleichen
-Haushalt wohnen)
-– Laufende Steuern (1/12 der jährlichen Steuern)
-– Schuldentilgung (siehe unten)
-■
-
-Wohnkosten
-
-Es wird derjenige Mietzinsanteil angerechnet, welcher nicht im Budget
-der unterstützten Person berücksichtigt wird (vgl. Kapitel B.3 und F.5).
-Bei einem stabilen Konkubinat wird eine überhöhte Miete nur so lange
-angerechnet, bis eine zumutbare günstigere Wohnung zur Verfügung steht
-(vgl. Kapitel B.3).
-■
-
-Schuldentilgung
-
-Die Abzahlung von Schulden wird im erweiterten SKOS-Budget angerechnet, sofern sie rechtskräftig oder vertraglich gebunden sind und tatsächlich
-geleistet werden. Dies, um eine Betreibung zu vermeiden, welche dazu
-führen würde, dass die leistungspflichtige Person die Zahlungen an den/
-die Wohnpartner/-in nicht mehr leisten könnte.
-Bei Konkubinaten mit gemeinsamen Kindern werden Schuldabzahlungen
-nicht berücksichtigt, da diese Konkubinate betreibungsrechtlich wie eine
-Familie behandelt werden und somit der Familienunterhalt der Schuldentilgung vorgeht.
-■
-
-Pfändung
-
-Eine laufende Pfändung von Einkommen oder von Vermögenswerten wird
-berücksichtigt, sofern keine bzw. bis eine Neuberechnung erwirkt werden
-kann.
-H.10–2
-
-SKOS-Richtlinien 12/12
-
-Berechnung des Konkubinatsbeitrages
-(stabiles Konkubinat)
-Dem erweiterten SKOS-Budget werden die Einnahmen der/des Pflichtigen
-gegenübergestellt. Dabei sind sämtliche Einkommen (inkl. Vermögensertrag, 13. Monatslohn usw.) zu berücksichtigen, ebenso Einkünfte der im
-erweiterten SKOS-Budget berücksichtigten Kinder (wie Kinderzulagen,
-Sozialversicherungsrenten). Der Einnahmeüberschuss wird im Budget der
-antragstellenden Person vollumfänglich als Einnahme (Konkubinatsbeitrag)
-angerechnet.
-Sofern die leistungspflichtige Person über Vermögen verfügt, welches
-insgesamt den Vermögensfreibetrag für Leistungen aus Genugtuung und
-Integritätsentschädigung (vgl. Kapitel E.2.1) übersteigt, ist dieses für den
-Lebensunterhalt des gesamten Haushalts zu verwenden. Es wird (vorläufig)
-keine Sozialhilfe ausgerichtet.
-Ist der/die Konkubinatspartner/-in nicht bereit, die Einkommens- und
-Vermögensverhältnisse offenzulegen, wird die Unterstützung mangels
-Nachweis der Bedürftigkeit abgelehnt (vgl. Kapitel A.8.3).
-
-Berechnung der Entschädigung für Haushaltsführung
-(familienähnliche Wohn- und Lebensgemeinschaften)
-Dem erweiterten SKOS-Budget werden die Einnahmen des Pflichtigen
-gegenübergestellt. Dabei sind sämtliche Einkommen (inkl. Vermögensertrag, 13. Monatslohn usw.) zu berücksichtigen. Der Einnahmeüberschuss
-wird zu 50 Prozent im Budget der antragstellenden Person als Einnahme
-angerechnet, jedoch höchstens bis zum Maximalbetrag gemäss Kapitel F.5.2.
-Sofern die leistungspflichtige Person Vermögen in erheblichem Umfang
-besitzt, wird ein Vermögensverzehr nach den Regeln zur Verwandten­
-unterstützung (vgl. Kapitel H.4) berechnet. Dieser wird zum Einkommen
-hinzugerechnet.
-Ist die leistungspflichtige Person nicht bereit, ihre Einkommens- und Vermögensverhältnisse offenzulegen, wird der Maximalbetrag gemäss Kapitel
-F.5.2 im Budget der antragstellenden Person als Einnahme angerechnet.
-
-SKOS-Richtlinien 12/12
-
-H.10–3
-
-Vorlage zur Bedarfsberechnung gemäss erweitertem
-SKOS-Budget
-Name:
-
-Bedarf gemäss SKOS-Richtlinien
-Materielle Grundsicherung
-B.2.2
-B.3
-B.3
-B.5
-
-Grundbedarf für den Lebensunterhalt
-für _____-Personen-Haushalt
-Wohnkosten    ❑ mit NK    ❑ ohne NK
-Allfällige Wohn-Nebenkosten
-Medizinische Grundversorgung
-■ Grundversicherung KVG
-■ Pauschale für Franchise und Selbstbehalte
-
-Fr. pro Monat Total
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-
-Situationsbedingte Leistungen
-C.1.1
-
-Mehrkosten auswärtige Verpflegung
-Zusatzkosten Verkehrsauslagen
-■ Fremdbetreuung Kinder
-■ Krankheits- und behinderungsbedingte
-Spezialauslagen
-■ Zahnbehandlungskosten
-■ Weitere situationsbedingte Leistungen
-■ Hausrat-/Privathaftpflichtversicherung
-■
-■
-
-C.1.3
-C.1.4
-
-C.1.5
-
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
+SKOS-Richtlinien
 
-Anreizleistungen
-C.2/E.1.2
+Version vom 1.1.2022
 
-Integrationszulage/EFB
-
-Fr. _______.__
-
-Fr. _______.__
-
-Erweiterungen
-
-H.10–4
-
-Unterhaltsverpflichtungen
-Steuern
-Schuldentilgung
-
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-
-Total anrechenbare Ausgaben
-
-Fr. _______.__
-
-Fr. _______.__
-
-SKOS-Richtlinien 12/16
-
-Einnahmen
-E.1.1
-
-E.1.3
-F.3
-F.1
-
-Erwerbseinkommen netto
-Gratifikation, 13. Monatslohn
-Familienzulagen
-Erwerbseinkommen von Minderjährigen
-Alimente
-Einkommen aus Renten
-Einkommen aus Taggeldern
-Weitere Einnahmen
-
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-Fr. _______.__
-
-Fr. _______.__
-
-Vermögen
-E.2.1
-H4
-
-Bei Konkubinatsbeitrag
-Vermögen abzüglich Vermögensfreibetrag
-Bei Entschädigung Haushaltsführung
-Vermögensverzehr
-
-Fr. _______.__
-Fr. _______.__
-
-Total anrechenbare Einnahmen		Fr. _______.__
-
-Fehlbetrag/Mehreinnahmen
-
-Fr. _______.__
-
-F.5.1
-
-Konkubinatsbeitrag
-(entspricht dem gesamten Einnahmeüberschuss)
-
-Fr. _______.__
-Fr. _______.__
-
-F.5.2
-
-Entschädigung für Haushaltsführung
-(entspricht 50% des Einnahmeüberschusses bis
-zum Maximalbetrag)
-
-Fr. ______.__
-
-SKOS-Richtlinien 12/12
-
-Fr. _______.__
-
-H.10–5
-
-SKOS-Richtlinien 12/12
-
-H.11 Junge Erwachsene in der Sozialhilfe
-
-Einleitung
-Als „junge Erwachsene” gelten in der Sozialhilfe alle Menschen zwischen dem vollendeten 18. und dem vollendeten
-25. Altersjahr. Bei ihnen ist der nachhaltigen beruflichen Integration höchste Priorität beizumessen; sie sollen eine ihren
-Fähigkeiten entsprechende Erstausbildung abschliessen.
-Grundsätzlich wird von jeder hilfesuchenden Person eine den persönlichen
-Fähigkeiten und Möglichkeiten entsprechende Eigenleistung erwartet, um
-kurzfristig die Notlage zu reduzieren und mittel- und langfristig ihre persönliche und wirtschaftliche Situation nachhaltig zu verbessern. Langfristig
-vermindert insbesondere der Abschluss einer Berufsausbildung das Risiko
-längerer Unterstützungsbedürftigkeit.
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
+2021
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.6.2. Bildung
+Richtlinien
+
+1
+
+Schul-, Kurs- oder Ausbildungsbesuche können Mehrkosten verursachen, die
+nicht im GBL enthalten sind.
+
+2
+
+Mehrkosten für Anschaffungen und Aktivitäten, die von der Schule oder der
+Bildungsinstitution verlangt werden, sind zusätzlich zu übernehmen.
+
+3
+
+Weitere Bildungsmassnahmen können übernommen werden, wenn sie eine
+positive Entwicklung der unterstützten Personen fördern.
+
+4
+
+Kosten für Fort- und Weiterbildung können übernommen werden, wenn
+diese zur Unterstützung der beruflichen und/oder sozialen Integration
+beitragen.
+
+5
+
+Beiträge an eine Zweitausbildung oder Umschulung können geleistet
+werden, wenn mit der Erstausbildung kein existenzsicherndes Einkommen
+erzielt werden kann.
+Erläuterungen
+
+a)
+
+Subsidiarität zur Finanzierung von Bildung
+Beiträge an eine Aus-, Fort- oder Weiterbildung sind nur zu gewähren, wenn
+diese nicht über andere Quellen (Stipendien, Elternbeiträge, Leistungen der
+Arbeitslosen- oder Invalidenversicherung usw.) finanziert werden können.
+
+b)
+
+Grundschule
+Der Anspruch auf ausreichenden und unentgeltlichen Grundschulunterricht
+ist verfassungsrechtlich gewährleistet (Art. 19 BV). Daraus ergibt sich, dass
+alle notwendigen und unmittelbar dem Unterrichtszweck der Grundschule
+dienenden Mittel unentgeltlich zur Verfügung gestellt werden müssen. Dazu
+gehören auch Aufwendungen für Exkursionen und Lager, sofern eine Pflicht
+zur Teilnahme besteht. Eltern dürfen dafür nur diejenigen Kosten in
+Rechnung gestellt werden, die sie aufgrund der Abwesenheit der Kinder
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+einsparen. In Frage kommen dabei einzig die Verpflegungskosten, da die
+Eltern die Unterkunft der Kinder auch bei deren Abwesenheit bereithalten
+müssen. Soweit diese Kosten für auswärtige Verpflegung den im GBL
+enthaltenen Verpflegungsanteil der Kinder überschreitet, sind sie als
+grundversorgende SIL zu übernehmen.
+c)
+
+Erstausbildung bei Jugendlichen und jungen Erwachsenen
+Bei Jugendlichen und jungen Erwachsenen ist der nachhaltigen beruflichen
+Integration höchste Priorität beizumessen; sie sollen eine ihren Fähigkeiten
+entsprechende Erstausbildung absolvieren.
 Die spezielle Situation der jungen Erwachsenen beim Übergang von der
-Schulpflicht ins Berufsleben erfordert angepasste Angebots- und Programmstrukturen, welche die Beratungs- und Motivationsarbeit sowie das
-Coaching stärker in den Vordergrund stellen. Dazu sind allenfalls ergänzend
-zu bestehenden Massnahmen zusätzliche Abklärungs-, Qualifizierungs- und
+Schulpflicht ins Berufsleben erfordert angepasste Angebots- und
+Programmstrukturen, welche die Beratungs- und Motivationsarbeit sowie
+das Coaching in den Vordergrund stellen. Dazu sind allenfalls ergänzend zu
+bestehenden Massnahmen zusätzliche Abklärungs-, Qualifizierungs- und
 Integrationsangebote bereitzustellen, um die Chancen junger Erwachsener
 bei der Ausbildung und beim Berufseinstieg zu verbessern. Eine rasche
 Zuweisung ist entscheidend.
-Unterschiedliche Klienten-/Klientinnengruppen
-■
 
-Junge Erwachsene ohne Erstausbildung
+d)
 
-Primäres Ziel bei dieser Personengruppe ist es, den Einstieg in eine den
-Fähigkeiten angemessene Ausbildung zu fördern und zu ermöglichen.
-Ergänzend zur Existenzsicherung sind die jungen Erwachsenen zur Berufsausbildung zu motivieren, bei der Berufsfindung und Lehrstellensuche zu
-SKOS-Richtlinien 12/14
+Erstausbildung bei Erwachsenen
+Eine Erstausbildung fällt grundsätzlich in die Unterhaltspflicht der Eltern.
+Diese Unterhaltspflicht besteht teilweise auch dann, wenn eine volljährige
+Person ohne angemessene Ausbildung ist (Art. 277 Abs. 2 ZGB). Kann den
+Eltern nicht zugemutet werden, für den Unterhalt und die Ausbildung ihres
+volljährigen Kindes aufzukommen, und reichen die Einnahmen (Lohn,
+Stipendien, Beiträge aus Fonds und Stiftungen usw.) nicht aus, um den
+Unterhalt und die ausbildungsspezifischen Auslagen zu decken, so kann von
+der Sozialhilfe eine ergänzende Unterstützung erfolgen.
 
-H.11–1
+e)
 
-unterstützen und es sind allfällige Bildungslücken zu schliessen. Dies gilt
-auch dann, wenn die junge Person bereits erwerbstätig ist oder war. Die
-Eltern sind nach Möglichkeit frühzeitig in den Hilfsprozess einzubeziehen;
-Rollen, Erwartungen und finanzielle Aspekte sind zu klären.
+Zweitausbildung und Umschulung
+Beiträge an eine Zweitausbildung oder Umschulung können nur geleistet
+werden, wenn mit der Erstausbildung kein existenzsicherndes Einkommen
+erzielt werden kann und dieses Ziel voraussichtlich mit der Zweitausbildung
+oder Umschulung erreicht wird. Ebenso ist eine Zweitausbildung oder
+Umschulung zu unterstützen, wenn damit die Vermittlungsfähigkeit der
+betroffenen Person erhöht werden kann. Dabei sollte es sich um eine
+anerkannte Ausbildung oder Umschulung handeln. Für die entsprechenden
+Abklärungen können Fachstellen (Berufs- und Laufbahnberatung, Regionales
+Arbeitsvermittlungszentrum usw.) beigezogen werden. Persönliche
 
-■
+SKOS-Richtlinien
 
-Junge Erwachsene in Erstausbildung
+Version vom 1.1.2022
 
-Jungen Erwachsenen, die sich in einer Erstausbildung befinden, ist der
-Ausbildungsabschluss zu ermöglichen. Dazu ist erforderlich, dass die
-Existenz gesichert ist.
-Grundsätzlich haben die Eltern für den Unterhalt des Kindes und die
-Kosten einer angemessenen Erstausbildung aufzukommen (Art. 276 Abs. 1
-ZGB). Diese Unterhaltspflicht besteht auch dann, wenn sich junge mündige
-Personen noch in Ausbildung befinden (Art. 277 Abs. 2 ZGB). Junge Erwachsene in Ausbildung werden demnach in denjenigen Fällen unterstützt,
-in denen die Einnahmen (z.B. Lehrlingslohn, Stipendien) nicht ausreichen
-und die Eltern den notwendigen Unterhalt nicht leisten können oder nicht
-bereit sind, ihrer Unterhaltspflicht nachzukommen. Im letztgenannten Fall
-hat die Unterstützung bevorschussenden Charakter; die Sozialbehörde
-tritt in den Unterhaltsanspruch ein und macht ihn bei den Eltern geltend
-(vgl. Art. 289 Abs. 2 ZGB).
+Neigungen stellen keinen ausreichenden Grund für die Unterstützung einer
+Zweitausbildung oder Umschulung dar.
+f)
 
-■
+Fort- und Weiterbildung
+Die Kosten von beruflichen Fort- und Weiterbildungsmassnahmen sowie von
+persönlichkeitsbildenden Kursen können im individuellen
+Unterstützungsbudget berücksichtigt werden, wenn diese zur Erhaltung
+bzw. zur Förderung der beruflichen Qualifikation oder der sozialen
+Kompetenzen beitragen.
 
-Junge Erwachsene mit abgeschlossener Erstausbildung
+Praxishilfen
 
-Anspruch auf finanzielle Sozialhilfe haben auch junge Erwachsene, wenn
-eigene Mittel und Leistungen Dritter nicht genügen. Ziel ist, die dauerhafte
-Eingliederung in den Arbeitsmarkt individuell zu fördern.
-Zum Ganzen beachte auch Kapitel B.4.
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
+2021
+Mögliche SIL für Bildung
+
+Finanziert die Sozialhilfe einen Sprachaufenthalt?,
+Praxisbeispiel ZESO 2/11
+Jugendliche und junge Erwachsene
+
+Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+Stipendien
+
 
-H.11–2
+Wie kann man das Stipendium bei der Kalkulation
+berücksichtigen?, Praxisbeispiel ZESO 3/18
+
+Stipendien statt Sozialhilfe, Grundlagen SKOS 2011
+Förderung der Bildung
+
+Arbeit dank Bildung, Position SKOS/SVEB 2018
+
+Arbeit statt Sozialhilfe, Position SKOS 2017
 
-SKOS-Richtlinien 12/15
+SKOS-Richtlinien
 
-H.12 Zu Kapitel A.8.1: Auflagen
+Version vom 1.1.2022
 
-Fragenkatalog vor dem Anordnen von Auflagen
+C.6.3. Erwerb
+Richtlinien
+
+1
+
+Erwerbstätigkeit, die Teilnahme an Integrationsprogrammen und das Leisten
+von Freiwilligenarbeit können mit Mehrkosten verbunden sein, die nicht im
+GBL enthalten sind. Diese sind zu übernehmen, wenn die Tätigkeit den
+Zielen der Sozialhilfe dient.
+
+2
+
+Übernommen werden insbesondere Mehrkosten für:
+a. auswärtige Verpflegung (8-10 Franken pro Mahlzeit)
+b. öffentliche Verkehrsmittel
+c. private Motorfahrzeuge, wenn das Fahrziel nicht auf zumutbare Weise
+mit den öffentlichen Verkehrsmitteln erreicht werden kann
+d. Prämien für den UVG-Versicherungsschutz
+Erläuterungen
+
+a)
+
+Keine Verrechnung von SIL mit IZU oder EFB
+Unkosten für bezahlte oder unbezahlte Tätigkeiten sind bei ausgewiesenem
+Bedarf als SIL ergänzend zu übernehmen. Sie dürfen bei der
+Budgetberechnung nicht mit IZU (C.6.7) oder EFB (D.2) verrechnet werden.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
+2021
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Allgemeines
+
+
+Masken: Empfehlungen zur Sozialhilfe während EpidemieMassnahmen, Merkblatt SKOS 2021
+
+Wie werden mit dem Lohn ausbezahlte Verpflegungskosten/
+Spesen in der Sozialhilfe behandelt?, Praxisbeispiel ZESO 2/19
+
+Versicherungspflicht Unfallversicherung bei unbezahlten
+Arbeitseinsätzen (Arbeitsversuche, Praktika), SKOS Empfehlungen 2019
+
+Übernimmt die Sozialhilfe Kosten für die Stellensuche?,
+Praxisbeispiel ZESO 3/10
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.6.4. Familie
+Richtlinien
+
+Vereinbarkeit von Beruf und Familie
+1
+
+Bei erwerbstätigen Eltern sind die Auslagen für die familienergänzende
+Kinderbetreuung nach ortsüblichen Ansätzen anzurechnen. Während den
+Schulferien ist auf den erhöhten Betreuungsbedarf Rücksicht zu nehmen.
+
+2
+
+Die Kosten für familienergänzende Kinderbetreuung sind auch dann zu
+übernehmen, wenn die Eltern aktiv auf Stellensuche sind oder an einer
+Integrationsmassnahme teilnehmen.
+
+3
+
+Im Interesse des Kindes können Kosten für familienergänzende Betreuung
+auch in anderen Situationen übernommen werden.
+
+4
+
+Der berufliche (Wieder-)Einstieg nach einer Geburt ist unter
+Berücksichtigung der individuellen Ressourcen und der Rahmenbedingungen
+so früh wie möglich zu planen.
+
+5
+
+Gemeinsam mit der unterstützten Person ist – immer mit dem Kindswohl im
+Blick – die Vereinbarkeit von Berufstätigkeit und Familienpflichten
+abzuwägen. Erwartet wird eine Erwerbstätigkeit oder eine Teilnahme an
+einer Integrationsmassnahme, spätestens wenn das Kind das erste
+Lebensjahr vollendet hat.
+Besuchsrecht
+
+6
+
+Zusätzliche Kosten im Zusammenhang mit der Ausübung des Besuchsrechts
+oder der Pflege wichtiger verwandtschaftlicher Beziehungen sind zu
+vergüten.
+Erläuterungen
+
+a)
+
+Vereinbarkeit von Beruf und Familie
+Fördermassnahmen, eine ambulante Unterstützung der Familie oder der
+Besuch einer Spielgruppe zur sozialen Integration bzw. Sprachförderung
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+können sinnvoll und wichtig sein. Gleiches gilt für Freizeitaktivitäten der
+Kinder. Auslagen für solche Massnahmen können als fördernde SIL
+übernommen werden. Bei der Prüfung der Kosten ist zu berücksichtigen,
+dass Kinder und Jugendliche einen grundrechtlich garantierten Anspruch
+haben auf besonderen Schutz ihrer Unversehrtheit und auf Förderung ihrer
+Entwicklung (Art. 11 BV).
+(Alleinerziehende) Mütter und Väter sollen möglichst bald nach der Geburt
+wieder Anschluss an den Arbeitsmarkt finden. Die Beurteilung, wann ein
+Einstieg verlangt werden kann, bestimmt sich nach den individuellen
+Ressourcen und Rahmenbedingungen. Mit einer Arbeitsaufnahme
+verbunden ist die Voraussetzung, dass die Erziehungsberechtigten ihr Kind
+oder ihre Kinder fremdbetreuen lassen können.
+b)
+
+Besuchsrecht
+In den Kapiteln zum GBL (C.3.2) und zu den Wohnkosten (C.4.2) ist
+festgehalten, dass begründete Mehrauslagen für die Wahrnehmung des
+Besuchsrechts als Teil der materiellen Grundsicherung zu übernehmen sind.
+Zudem können auch SIL im Zusammenhang mit der Ausübung des
+Besuchsrechts oder der Pflege wichtiger verwandtschaftlicher Beziehungen
+übernommen werden (z.B. Transportkosten, Kosten für begleitetes
+Besuchsrecht).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
+2021
+Kinderauslagen
+
+
+Unterstützt der Sozialdienst die Freizeitaktivitäten von
+Kindern?, Praxisbeispiel ZESO 3/12
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Vereinbarkeit von Beruf und Familie
+
+Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
+Praxisbeispiel ZESO 1/17
+Besuchsrecht
+
+
+Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe
+berechnet?, Praxisbeispiel ZESO 2/14
+
+Zusätzliche Leistungen, wenn die Kinder auf Besuch
+kommen? Praxisbeispiel ZESO 1/20
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.6.5. Gesundheit
+Richtlinien
+
+1
+
+Kosten, die nicht in der obligatorischen Krankenversicherung eingeschlossen
+sind, aber zur materiellen Grundsicherung gehören, sind zu übernehmen.
+Dazu gehören namentlich:
+a. Hilfsmittel
+b. Transport zur nächstgelegenen Behandlungsstelle
+c. Zahnarztkosten für Kontrolle, Dentalhygiene und weitere Behandlungen,
+sofern diese nötig sind und in einer einfachen, wirtschaftlichen und
+zweckmässigen Weise erfolgen
+
+2
+
+Weitere Kosten können übernommen werden, wenn sie den Zielen der
+Sozialhilfe dienen. Dazu gehören namentlich:
+a. Hilfe, Pflege und Betreuung zu Hause oder in Tagesstrukturen
+b. Zusatz- und Krankentaggeldversicherungen
+c. Zahnversicherung für Kinder
+d. Alternativmedizin
+Erläuterungen
+
+a)
+
+Zahnarztkosten
+Kosten für jährliche Kontrolle, Dentalhygiene und Schmerzbehandlungen
+sind als grundversorgende SIL zu übernehmen.
+Weitere Behandlungen sind als grundversorgende SIL zu übernehmen,
+sofern diese in einer einfachen, wirtschaftlichen und zweckmässigen Weise
+erfolgen. Vor diesen Behandlungen ist ein Kostenvoranschlag einzuholen
+und dem Sozialhilfeorgan mit dem Antrag um Kostenübernahme vorzulegen.
+Der Kostenvoranschlag soll auch über das Behandlungsziel Auskunft geben.
+Die Kosten werden zum Sozialtarif des jeweiligen Kantons übernommen.
+Bei kostspieligen Zahnbehandlungen kann das Sozialhilfeorgan die freie
+Wahl des Zahnarztes einschränken und einen Vertrauenszahnarzt beiziehen.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
+2021
+Zahnarztkosten
+
+
+Revidierter Zahnarzttarif: Auswirkungen auf die Sozialhilfe,
+Merkblatt SKOS 2017
+Stationäre Gesundheitskosten
+
+Übernimmt die Sozialhilfe Spitalbeiträge?, Praxisbeispiel
+ZESO 2/12
+Notfallhilfe
+
+
+Medizinische Nothilfe / Finanzierungsfragen bei
+Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+
+
+
+Wie ist die Hilflosenentschädigung zu berücksichtigen?,
+Praxisbeispiel ZESO 4/20
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.6.6. Wohnen und Umzug
+Richtlinien
+
+1
+
+Eine minimale Wohnungseinrichtung ist zu gewährleisten.
+
+2
+
+Beim Umzug werden notwendige Auslagen, namentlich für Mietfahrzeug
+oder Entsorgung, in der Regel übernommen. Kosten für Transport- und
+Reinigungsfirmen werden nur in begründeten Fällen übernommen.
+Erläuterungen
+
+a)
+
+Wohnen als Teil der materiellen Grundsicherung
+Betreffend Vorgehen und Kosten im Zusammenhang mit Beginn und
+Beendigung von Mietverhältnissen siehe (C.4.3).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
+2021
+Allgemeines
+
+
+SKOS-Richtlinien
+
+Wohnversorgung in der Schweiz, Studie SKOS/FHNW 2016
+
+Version vom 1.1.2022
+
+C.6.7. Integrationszulage für Nichterwerbstätige (IZU)
+Richtlinien
+
+1
+
+Es besteht ein Anspruch auf Unterstützung bei der sozialen und beruflichen
+Integration. Jugendlichen und jungen Erwachsenen ist dabei besondere
+Aufmerksamkeit entgegen zu bringen.
+IZU
+
+2
+
+Mit der IZU werden Leistungen nicht erwerbstätiger Personen für ihre
+soziale und/oder berufliche Integration finanziell anerkannt.
+
+3
+
+Die IZU beträgt je nach erbrachter Leistung und deren Bedeutung zwischen
+100 und 300 Franken pro Person und Monat.
+
+4
+
+Als anerkannte Leistungen gelten solche, welche die Chancen auf eine
+erfolgreiche Integration erhöhen oder erhalten. Sie sind überprüfbar und
+setzen eine individuelle Anstrengung voraus.
+
+5
+
+Die IZU ist eine personenbezogene Leistung, die mehreren Personen im
+selben Haushalt gewährt werden kann.
+
+6
+
+Die Obergrenze der kumulierten IZU und EFB beträgt 850 Franken pro
+Monat und Unterstützungseinheit.
+Integrationsangebote
+
+7
+
+Die Sozialhilfe gewährleistet den Zugang zu Angeboten und Programmen
+der beruflichen und sozialen Integration. Dadurch wird die persönliche
+Situation verbessert und stabilisiert.
+
+8
+
+Die Teilnahme an geeigneten Integrationsangeboten kann verfügt werden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Erläuterungen
+
+a)
+
+Berufliche und soziale Integration
+Die berufliche und soziale Integration ist unter Berücksichtigung der
+persönlichen Situation der Betroffenen zu planen und umzusetzen. Im
+Einzelfall, insbesondere bei Jugendlichen und jungen Erwachsenen, ist eine
+professionelle Einschätzung (Potentialabklärung) einzuholen.
+
+b)
+
+IZU
+Eine IZU wird ausgerichtet, wenn sich die unterstützte Person mit einer
+Eigenleistung um ihre soziale und/oder berufliche Integration bemüht.
+Die in Frage kommenden Leistungen müssen überprüfbar sein und eine
+individuelle Anstrengung voraussetzen. Die IZU soll gewährt werden, wenn
+eine Person gemessen an ihren persönlichen Ressourcen eine individuelle
+Anstrengung unternimmt und sich um ihre Integration ernsthaft bemüht.
+
+c)
+
+Ausnahmen vom Anspruch auf eine IZU
+Unbezahlte Leistungen, die zwar eine individuelle Anstrengung von
+unterstützten Personen darstellen, aber für deren Integration nicht
+förderlich sind, können grundsätzlich nicht mit einer IZU honoriert werden.
+Von diesem Grundsatz kann bei einer nur kurzfristig notwendigen
+Unterstützung mit Sozialhilfe oder bei der Pflege eines nahen Angehörigen
+abgewichen werden. Auch wenn die Arbeitsmarktferne der hilfeleistenden
+Person eine berufliche Wiedereingliederung verunmöglicht, kann in solchen
+Situationen die Ausrichtung einer IZU ins Auge gefasst werden.
+In zahlreichen Kantonen wird Lernenden für ihre Tätigkeit keine IZU,
+sondern ein EFB gewährt (D.2).
+
+d)
+
+Integrationsangebote
+Bei der Förderung der beruflichen und sozialen Integration wird den
+individuellen Ressourcen Rechnung getragen.
+Die Sozialhilfeorgane sorgen dafür, dass den hilfesuchenden Personen
+geeignete, den lokalen und kantonalen Gegebenheiten angepasste
+Angebote zur Verfügung stehen und vermittelt werden (A.3). Geeignet ist
+ein Angebot, das den beruflichen Voraussetzungen, dem Alter, dem
+Gesundheitszustand, den persönlichen Verhältnissen und den Fähigkeiten
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+der hilfesuchenden Person Rechnung trägt, ihre berufliche und soziale
+Integration ermöglicht oder fördert und dadurch den gesellschaftlichen
+Ausschluss verhindert.
+Eine nachhaltige Förderung Betroffener kann nur dann gelingen, wenn eine
+breite Palette von Integrationsangeboten zur Verfügung steht. Massnahmen
+für die berufliche Integration sollen den Erwerb von Grund- und
+Schlüsselkompetenzen ebenso ermöglichen wie Arbeitstrainings in der
+Wirtschaft oder das Erlangen von anerkannten Ausbildungsabschlüssen.
+e)
+
+Qualität von Integrationsangeboten
+Anbieter von Integrationsmassnahmen können zertifiziert sein, bei der Wahl
+der Massnahmen ist darauf zu achten.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+Voraussetzungen einer IZU
+
+Wie ist die Hilflosenentschädigung zu berücksichtigen?,
+Praxisbeispiel ZESO 4/20
+
+Wann wird eine Integrationszulage für Nichterwerbstätige
+ausgerichtet?, Praxisbeispiel ZESO 3/17
+Jugendliche und junge Erwachsene
+
+Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+
+Berufliche Integration von Minderjährigen – Auflagen und
+SanktionenPraxisbeispiel ZESO 3/21
+Integrationsangebote
+
+Arbeiten unter sozialhilferechtlichen Bedingungen,
+Unibas/HSLU 2020
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+Leistungsvereinbarungen zwischen Sozialwerken und
+Unternehmen der sozialen und beruflichen Integration (USBI), Leitfaden
+BSV 2018
+
+IN-Qualis Zertifizierte Qualität der Arbeitsintegration,
+Arbeitsintegration Schweiz 2019
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.6.8. Weitere SIL
+Richtlinien
+
+1
+
+In Einzelfällen können weitere SIL notwendig oder angezeigt sein.
+
+2
+
+Als grundversorgende SIL sind namentlich zu übernehmen:
+a. Prämien für eine den Verhältnissen angepasste Hausrat- und
+Haftpflichtversicherung sowie die minimalen Selbstbehalte bei von der
+Versicherung anerkannten Schadensfällen
+b. Auslagen für die Erneuerung von Ausweispapieren, für
+Aufenthaltsbewilligungen und die dafür notwendigen Papiere
+
+3
+
+Als fördernde SIL können namentlich übernommen werden:
+a. Kosten für Schuldenberatung
+b. Kosten für Erholungsaufenthalte langfristig unterstützter Personen, die
+nach Kräften erwerbstätig sind, Betreuungsaufgaben wahrnehmen oder
+vergleichbare Eigenleistungen erbringen. Für die Finanzierung können
+auch Fonds und Stiftungen beigezogen werden
+Erläuterungen
+
+keine Erläuterungen
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: SIL und IZU
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
+2021
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+C.7.
+
+Auszahlung
+Richtlinien
+
+1
+
+Das zuständige Sozialhilfeorgan überweist den Unterstützungsbetrag in der
+Regel monatlich auf ein Konto der unterstützten Person.
+
+2
+
+In begründeten Fällen können anfallende Kosten in Form von
+Direktzahlungen durch das Sozialhilfeorgan beglichen werden.
+
+3
+
+Naturalleistungen sollen nur in Ausnahmefällen und mit besonderer
+Begründung ausgerichtet werden.
+Erläuterungen
+
+a)
+
+Auszahlung in Raten/Bargeld/Naturalien
+In begründeten Fällen, das heisst, wenn die Person ihr Geld nicht einteilen
+kann oder wenn sie mit dem bargeldlosen Zahlungsverkehr überfordert ist,
+kann die zuständige Dienststelle die Unterstützung ratenweise bar
+ausbezahlen oder die Rechnungen direkt begleichen (Direktzahlung).
+Längerfristige, umfassende Direktzahlungen stehen dem Ziel der Sozialhilfe
+entgegen, Personen zur selbständigen Lebensführung zu ermächtigen und
+zu fördern. Solche Direktzahlungen müssen daher ausreichend begründet
+werden.
+Zudem sollen Direktzahlungen nur dann gemacht werden, soweit dadurch
+keine Einschränkungen des Grundbedarfs für den Lebensunterhalt erfolgen.
+Letzteres wäre der Fall, wenn überhöhte Wohnkosten bezahlt werden oder
+Zusatzversicherungen, die nicht als SIL übernommen werden. In beiden
+Fällen gehen die Leistungen ganz oder teilweise zulasten des Grundbedarfs
+für den Lebensunterhalt. Diese Ausgaben sind von den unterstützten
+Personen selber zu tätigen.
+Naturalleistungen haben einen diskriminierenden Charakter und sie stehen
+der Dispositionsfreiheit entgegen (C.3.1). Sie dürfen deshalb nur in
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Ausnahmefällen und mit besonderer Begründung an Stelle von
+Überweisungen oder Barzahlungen ausgerichtet werden.
+b)
+
+Rahmenverfügung und Unterstützungsbudget
+Gestützt auf das kantonale Prozessrecht gewährt das zuständige
+Sozialhilfeorgan Unterstützungsleistungen auf Grundlage einer Verfügung.
+Diese kann einen Rahmencharakter haben und nur die anrechenbaren
+Bedarfs- und Einnahmepositionen enthalten. Das Sozialhilfeorgan hat so die
+Möglichkeit, das Budget regelmässig den effektiven Kosten (Ausgaben) und
+Einnahmen anzupassen. Ist die hilfesuchende Person mit der Bemessung der
+Unterstützung bzw. dem ausbezahlten Betrag nicht einverstanden, hat sie
+Anspruch auf eine schriftliche Verfügung mit Rechtsmittelbelehrung.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Materielle Grundsicherung: Zweck, Anspruchsvoraussetzungen und
+Auszahlung
+Allgemeines
+
+
+Wann darf eine Klientin die Miete wieder selber
+überweisen?, Praxisbeispiel ZESO 1/16
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.
+D.1.
+
+Leistungsbemessung
+Einnahmen
+Richtlinien
+
+1
+
+Bei der Bemessung von finanziellen Leistungen der Sozialhilfe werden alle
+verfügbaren Einnahmen berücksichtigt.
+
+2
+
+Einnahmen von Minderjährigen sind im Gesamtbudget des Haushalts nur bis
+zur Höhe des auf diese Personen entfallenden Anteils anzurechnen.
+Erläuterungen
+
+a)
+
+Begriff der verfügbaren Einnahmen
+Zu den Einnahmen gehören alle geldwerten Zuflüsse, die einer unterstützten
+Person zur Verfügung stehen. Bei der Bemessung von finanziellen
+Leistungen der Sozialhilfe werden unter anderem folgende Einnahmen
+berücksichtigt:
+
+
+Erwerbseinkünfte, Gratifikationen, 13. Monatslohn oder einmalige
+Zulagen;
+
+
+
+Renten, Pensionen und andere wiederkehrende Leistungen,
+einschliesslich Renten der AHV/IV/UV sowie Ergänzungsleistungen und
+Beihilfen;
+
+
+
+Familienzulagen (wie Kinder-, Ausbildungs-, Unterhaltszulagen);
+
+
+
+Familienrechtliche Unterhaltsbeiträge (gerichtlich festgelegt oder
+vereinbart), Beiträge der Alimentenbevorschussung und der
+Verwandtenunterstützung (D.4.3);
+
+
+
+Ausbildungsbeiträge; (Stipendien, Studiendarlehen);
+
+
+
+Rückerstattungen aus überschüssigen Akontozahlungen (Steuern,
+Nebenkosten);
+
+
+
+Freiwillige Zuwendungen Dritter, sofern keine Ausnahme gewährt wird;
+
+
+
+Versicherungsleistungen, soweit sie nicht für notwendigen Schadenersatz
+benötigt werden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+b)
+
+Drittauszahlung von Sozialversicherungsleistungen
+Die Auszahlung laufender Sozialversicherungsleistungen an die Sozialhilfe ist
+dann zulässig, wenn dies zur Gewährleistung der zweckmässigen
+Verwendung notwendig ist (Art. 20 Abs. 1 ATSG). Die Tatsache allein, dass
+jemand mit Sozialhilfe unterstützt wird, rechtfertigt die Auszahlung an das
+Sozialhilfeorgan nicht.
+
+
+Auszahlung der Kinderrente AHV/IV an das Kind oder den anderen
+Elternteil: Art. 71ter AHVV; Art. 82 Abs. 1 IVV;
+
+
+
+Auszahlung des gesondert berechneten EL-Anteils an das volljährige Kind
+(analog Art. 71ter Abs. 3 AHVV);
+
+
+
+Auszahlung Familienzulagen direkt an das Kind oder den gesetzlichen
+Vertreter (Art. 9 FamZG).
+
+Ansprüche auf Nachzahlungen von Sozialversicherungsleistungen können an
+das Sozialhilfeorgan abgetreten werden, wenn dieses den Lebensunterhalt
+in der betreffenden Zeit durch Bevorschussung sichergestellt hat (Art. 22
+Abs. 2 ATSG, vgl. Erläuterungen zu den Sicherungsmassnahmen (E.2.3).
+c)
+
+Einnahmen von Minderjährigen
+Die zur Deckung des Unterhalts bestimmten periodischen Leistungen wie
+Unterhaltsbeiträge (ausser Betreuungsunterhalt D.4.1), Kinderzulagen,
+Sozialversicherungsrenten sind für den Unterhalt des Kindes zu verwenden.
+Auch mittelbar oder unmittelbar zur Deckung des Unterhalts und somit zum
+Verbrauch bestimmte Leistungen wie
+Abfindungen, Schadenersatz und ähnliche Leistungen dürfen in Teilbeträgen
+gestützt auf Art. 320 Abs. 1 ZGB entsprechend den laufenden Bedürfnissen
+für den Unterhalt des Kindes – auch ohne Bewilligung der
+Kindesschutzbehörde – verbraucht, d.h. mit den Auslagen verrechnet
+werden.
+Übersteigen die periodischen Leistungen des Kindes aber den auf das
+minderjährige Kind entfallenden Anteil im Unterstützungsbudget, so bildet
+der übersteigende Teil Kindesvermögen im Sinne von Art. 319 ZGB.
+Arbeitserwerb des minderjährigen Kindes steht unter seiner Verwaltung und
+Nutzung, auch wenn es zusammen mit seinen Eltern im gleichen Haushalt
+lebt (Art. 323 Abs. 1 ZGB). Die Eltern sind in dem Mass von der
+Unterhaltspflicht befreit, als dem Kind zugemutet werden kann, den
+Unterhalt aus seinem Arbeitserwerb selbst zu bestreiten (Art. 276 Abs. 3
+ZGB).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+In entsprechendem Umfang reduziert sich das Unterstützungsbudget der
+Eltern, denn die Eltern können gemäss Art. 323 Abs. 2 ZGB verlangen, dass
+das Kind einen angemessenen Beitrag an seinen Unterhalt leistet.
+Es empfiehlt sich bei erwerbstätigen Jugendlichen ein eigenes Budget zu
+erstellen.
+d)
+
+Zeitpunkt und Umfang der Anrechnung und Auszahlung
+Verfügbare Einnahmen werden im Zeitpunkt der Auszahlung angerechnet
+und es wird erwartet, dass das Geld zur Finanzierung des Lebensbedarfs
+verwendet wird (sog. Zuflusstheorie). Bei der Anrechnung in die
+Monatsbudgets ist zu berücksichtigen, für welchen Monat die Einnahme
+effektiv gedacht ist. So sind Lohnzahlungen, die per Ende eines Monats
+erfolgen, im folgenden Monat als Einnahmen zu berücksichtigen.
+Bei laufender Unterstützung werden die verfügbaren Einnahmen voll
+angerechnet, es wird kein Freibetrag gewährt. Dies gilt grundsätzlich auch
+für rückwirkend ausbezahlte Leistungen, die eigentlich für eine Zeit vor
+Unterstützungsbeginn gedacht sind. Ausnahmen gelten für Leistungen aus
+Genugtuung oder Integritätsentschädigung, auf die auch bei laufender
+Unterstützung ein Freibetrag gewährt wird (D.3.1).
+Das Bundesgericht hat sich im Entscheid 8C_79/2012 zur Zuflusstheorie
+geäussert. Zur Anrechnung einer Leistung für Erwerbsersatz für eine Zeit vor
+Unterstützungsbeginn im aktuellen Unterstützungsbudget als Einkommen
+hält es fest (E.2.2): «Dass mit dem Geldzufluss allenfalls Ansprüche aus einer
+Zeit vor dem Bezug von Sozialhilfegeldern abgegolten sein sollen, ist in
+diesem Zusammenhang so oder anders unerheblich. Entscheidend ist allein,
+dass Geld zugeflossen ist, das der Bestreitung des laufenden
+Lebensunterhalts hätte dienen können.»
+Die Auszahlung der Sozialhilfe erfolgt in der Regel vorschüssig, d.h. die
+Unterstützung ist so zu leisten, dass bedürftige Personen ihren anerkannten
+Verpflichtungen nachkommen können und der Bedarf gedeckt ist.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Einnahmen
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+Berechnungsgrundlagen
+
+SKOS-Budget, Berechnungsblatt SKOS 2020
+
+Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+
+Anrechnung von Einnahmen bei spät eintreffenden
+Lohnbelegen Praxisbeispiel ZESO 4/21
+
+Begriff der verfügbaren Einnahmen
+
+Wie ist die Hilflosenentschädigung zu berücksichtigen?,
+Praxisbeispiel ZESO 4/20
+
+Wie werden mit dem Lohn ausbezahlte Verpflegungskosten/
+Spesen in der Sozialhilfe behandelt?, Praxisbeispiel ZESO 2/19
+
+Wie kann man das Stipendium bei der Kalkulation
+berücksichtigen?, Praxisbeispiel ZESO 3/18
+
+Ferienerwerb des Kindes: Wie viel wird der Unterstützung
+angerechnet?, Praxisbeispiel ZESO 2/13
+
+Schulden tilgen und dann auf die Sozialhilfe?, Praxisbeispiel
+ZESO 1/06
+Einnahmen von Minderjährigen
+
+Auswirkungen des revidierten Rechts zum Kindesunterhalt
+auf die Sozialhilfe, Merkblatt SKOS 2017
+
+Anrechnung von Kindesvermögen im Sozialhilfebudget der
+Eltern, Praxisbeispiel ZESO 3/16
+
+Ferienerwerb des Kindes: Wie viel wird der Unterstützung
+angerechnet?, Praxisbeispiel ZESO 2/13
+
+Wie wird der Lehrlingslohn im Budget der Mutter
+angerechnet?, Praxisbeispiel ZESO 4/06
+Zuwendungen Dritter
+
+Wie sind freiwillige Zuwendungen Dritter zu
+berücksichtigen?, Praxisbeispiel ZESO 2/20
+
+Müssen Zuwendungen für Ferien im Budget angerechnet
+werden?, Praxisbeispiel ZESO 2/09
+Unregelmässige Einnahmen
+
+Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+Praxisbeispiel ZESO 1/18
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+Unregelmässige Einkommen: Wann ist die
+Sozialhilfeablösung möglich?, Praxisbeispiel ZESO 1/14
+Abgrenzung Einnahme/Vermögen
+
+Wie wird eine rückerstattete Mietkaution angerechnet?,
+Praxisbeispiel ZESO 4/14
+
+IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
+Praxisbeispiel ZESO 1/12
+Verzicht auf Einnahmen
+
+Können Betreuungskosten mit Schulden verrechnet
+werden?, Praxisbeispiel ZESO 2/07
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.2.
+
+Einkommensfreibetrag (EFB)
+Richtlinien
+
+1
+
+Auf Erwerbseinkommen aus dem ersten Arbeitsmarkt wird ein Freibetrag
+gewährt. Ausnahmen können vorgesehen werden.
+
+2
+
+Damit ein EFB ausgerichtet werden kann, muss eine Arbeitsleistung erbracht
+werden.
+
+3
+
+Der Freibetrag beträgt 400 bis 700 Franken pro Monat für eine
+Vollanstellung.
+
+4
+
+Die Obergrenze der kumulierten IZU und EFB beträgt 850 Franken pro
+Monat und Unterstützungseinheit.
+Erläuterungen
+
+a)
+
+EFB fördert die Integration
+Mit dem EFB wird primär das Ziel verfolgt, die Erwerbsaufnahme oder die
+Erhöhung des Arbeitspensums zu erleichtern und damit die
+Integrationschancen zu verbessern. So soll ein Anreiz zur möglichst
+umfassenden und einträglichen Erwerbstätigkeit von unterstützten
+Personen geschaffen werden, um dauerhaft finanzielle Leistungen der
+Sozialhilfe einsparen zu können.
+Die gewährten Freibeträge müssen im Unterstützungsbudget aufgeführt
+werden, um Transparenz zu gewährleisten.
+
+b)
+
+Ausnahmen vom Anspruch auf EFB
+In zahlreichen Kantonen werden Lernende vom Anspruch auf einen EFB
+ausgenommen, ihre Leistungen werden stattdessen mit IZU honoriert.
+Praktika oder die Teilnahme an Integrations- oder
+Beschäftigungsprogrammen gelten nicht als Erwerbstätigkeit im Sinne der
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Richtlinien zum EFB. Die entsprechenden Leistungen werden mit IZU
+honoriert (C.6.7).
+Auf Ersatzeinkommen (z.T. Taggelder von Sozialversicherungen) wird kein
+EFB gewährt, weil es an der erwarteten Arbeitsleistung fehlt.
+c)
+
+EFB und Schwelleneffekte
+Bei der Festlegung von EFB sind von den Kantonen die Auswirkungen der
+kantonalen Steuergesetzgebung auf niedrige Einkommen zu
+berücksichtigen.
+Den Kantonen wird empfohlen, den Übergang von der Sozialhilfe zur
+wirtschaftlichen Selbständigkeit derart zu gestalten, dass sich das verfügbare
+Einkommen von Personen um diese Schwelle möglichst nicht verändert.
+Haushalte ohne Anspruch auf Sozialhilfe sollen nicht schlechter gestellt sein
+als erwerbstätige Haushalte mit Sozialhilfe. Um dies zu erreichen und damit
+den Arbeitsanreiz zu erhalten, ist der EFB sowohl bei der Eintritts- als auch
+bei der Austrittsberechnung zu berücksichtigen (C.2).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Einnahmen
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+Anspruchsvoraussetzungen
+
+Wie wird der Lehrlingslohn im Budget der Mutter
+angerechnet?, Praxisbeispiel ZESO 4/06
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.3. Vermögen
+D.3.1. Grundsätze und Freibeträge
+Richtlinien
+
+Vermögensbegriff
+1
+
+Zum Vermögen gehören sämtliche Vermögenswerte, auf die eine
+hilfesuchende Person einen Eigentumsanspruch hat. Für die Beurteilung der
+Bedürftigkeit sind die tatsächlich verfügbaren oder kurzfristig realisierbaren
+Mittel massgebend. Ausgenommen sind persönliche Effekten und Hausrat.
+
+2
+
+Bei der Beurteilung der Bedürftigkeit kann von einer Berücksichtigung
+bestimmter Vermögenswerte verzichtet werden, wenn:
+a. dadurch für die Hilfeempfangenden oder ihre Angehörigen
+ungebührliche Härten entstünden
+b. die Verwertung unwirtschaftlich wäre; oder
+c. die Veräusserung von Wertgegenständen aus anderen Gründen
+unzumutbar ist
+
+3
+
+Für die Veräusserung von realisierbaren Mitteln muss eine angemessene
+Frist gewährt werden. Bei Bedarf muss in der Zwischenzeit wirtschaftliche
+Unterstützung geleistet werden.
+Vermögensfreibeträge
+
+4
+
+Bei Unterstützungsbeginn werden folgende Vermögensfreibeträge gewährt:
+a. Fr. 4’000.- für Einzelpersonen
+b. Fr. 8’000.- für Ehepaare
+c. Fr. 2’000.-für jedes minderjährige Kind
+d. jedoch max. Fr. 10’000.- pro Unterstützungseinheit
+
+5
+
+Auf Leistungen aus Genugtuung und Integritätsentschädigung werden
+folgende Freibeträge gewährt:
+a. Fr. 30'000.- für Einzelpersonen
+b. Fr. 50'000.- für Ehepaare
+c. Fr. 15'000.- für jedes minderjährige Kind
+d. jedoch max. Fr. 65’000.- pro Unterstützungseinheit
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Erläuterungen
+
+a)
+
+Vermögensbegriff
+Zum anrechenbaren Vermögen gehören unter anderem folgende
+Positionen, an denen eine hilfesuchende Person einen Eigentumsanspruch
+hat:
+
+
+Geldmittel
+
+
+
+Guthaben auf Bank- und Postkonten
+
+
+
+Guthaben an digitalen Zahlungsmitteln
+
+
+
+Aktien, Obligationen und andere Wertpapiere
+
+
+
+Grundstücke, Liegenschaften (D.3.2)
+
+
+
+Forderungen
+
+
+
+Privatfahrzeuge und andere Wertgegenstände
+
+
+
+Herauszulösende Vorsorgeguthaben (D.3.3)
+
+Nicht zum anrechenbaren Vermögen gehören Vermögenswerte, die im
+Bundesgesetz über Schuldbetreibung und Konkurs als unpfändbar erklärt
+werden (Art. 92 SchKG). Dazu gehören die dem persönlichen Gebrauch
+dienenden Gegenstände wie Kleider, Effekten, Hausgeräte, Möbel oder
+andere bewegliche Sachen, soweit sie unentbehrlich sind.
+b)
+
+Vermögensfreibeträge
+Zur Stärkung der Eigenverantwortung wird zu Beginn der Unterstützung ein
+Vermögensfreibetrag zugestanden. Massgebend zur Bemessung des
+Unterstützungsanspruchs ist das Vermögen, das am ersten Tag des Monats
+vorhanden ist, ab dem eine Unterstützung beansprucht wird.
+Für Leistungen aus Genugtuung und Integritätsentschädigung gelten
+besondere Regeln und höhere Freibeträge. Auf diese Leistungen werden
+Freibeträge auch dann gewährt, wenn sie während einer
+Unterstützungsperiode anfallen. Durch die Höhe wird dem Umstand
+Rechnung getragen, dass anspruchsberechtigte Personen einen
+immateriellen Schaden erlitten haben, ihnen wird daher ein materieller
+Ausgleich gewährt.
+Die Freibeträge orientieren sich an den Vermögensfreibeträgen, wie sie bei
+der Berechnung von jährlichen Ergänzungsleistungen gemäss Bundesgesetz
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (Art. 11 Abs. 1 lit. c ELG) berücksichtigt werden.
+c)
+
+Kurzfristig nicht realisierbare Vermögenswerte
+Hilfesuchende Personen können über Vermögenswerte verfügen, die
+grundsätzlich anrechenbar sind und den Vermögensfreibetrag
+überschreiten, deren Realisierung aber kurzfristig nicht möglich ist. Als
+Beispiele genannt werden können Miteigentum in einer Erbengemeinschaft,
+Grundeigentum (D.3.2) oder Wertgegenstände.
+In diesen Fällen ist zu berücksichtigen, dass mangels liquider Mittel trotz
+Vermögen eine finanzielle Notlage bestehen kann. In diesen Fällen ist die
+materielle Grundsicherung betroffener Personen bevorschussend zu
+erbringen und es ist eine angemessene Frist zur Veräusserung der
+betreffenden Vermögenswerte zu setzen. Die Rückerstattung der
+bevorschussend ausgerichteten Sozialhilfe ist sicherzustellen (E.2.3).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Vermögen
+Sozialhilfe einfach erklärt (Erklärvideos)
+
+Bemessung der Unterstützung, SKOS/Köniz 2021
+Abgrenzung Einkommen/Vermögen
+
+Erbschaft während Sozialhilfebezug: Was gilt es zu
+beachten?, Praxisbeispiel ZESO 2/21
+
+Wie wird eine rückerstattete Mietkaution angerechnet?,
+Praxisbeispiel ZESO 4/14
+
+IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
+Praxisbeispiel ZESO 1/12
+Verzicht auf Vermögen
+
+Wer bezahlt, wenn die Altersrente nicht reicht?,
+Praxisbeispiel ZESO 2/16
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.3.2. Grundeigentum
+Richtlinien
+
+1
+
+Grundeigentum im In- und Ausland gehört zum Vermögen und wird bei der
+Prüfung der Anspruchsvoraussetzungen berücksichtigt. Es besteht kein
+Anspruch auf dessen Erhalt.
+
+2
+
+Auf eine Verwertung kann verzichtet werden, wenn:
+a. eine Liegenschaft von der unterstützten Person selbst bewohnt wird, falls
+sie zu marktüblichen oder sogar günstigeren Bedingungen wohnen kann
+b. wenn jemand voraussichtlich nur kurz- oder mittelfristig unterstützt wird
+c. wenn jemand in relativ geringem Umfang unterstützt wird; oder
+d. wenn wegen ungenügender Nachfrage nur ein zu tiefer Erlös erzielt
+werden könnte
+
+3
+
+Wenn auf eine Verwertung verzichtet wird, muss die Rückerstattung mit
+geeigneten Massnahmen sichergestellt werden.
+Erläuterungen
+
+a)
+
+Grundeigentum als anrechenbares Vermögen
+Personen, die Liegenschaften besitzen, sollen nicht bessergestellt sein als
+Personen, die Vermögenswerte in Sparkonten oder Wertschriften angelegt
+haben. Es besteht daher kein Anspruch auf Erhalt des Wohneigentums.
+
+b)
+
+Sicherstellung
+Erfolgt eine Unterstützung trotz vorhandenem Grundeigentum, ist die
+geleistete Sozialhilfe als bevorschussend zu betrachten. Die Rückerstattung
+dieser bevorschussten Sozialhilfe kann durch das Errichten eines
+Grundpfands sichergestellt werden (E.2.3).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Vermögen
+Allgemeines
+
+
+Erbschaft während Sozialhilfebezug: Was gilt es zu
+beachten?, Praxisbeispiel ZESO 2/21
+Liegenschaften im In - und Ausland, Merkblatt SKOS 2012
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.3.3. Altersvorsorge
+Richtlinien
+
+1
+
+Leistungen und Vermögen der Altersvorsorge gehen der Sozialhilfe
+grundsätzlich vor. Es gilt jedoch sicherzustellen, dass eine angemessene
+Existenzsicherung im Alter nicht gefährdet wird.
+AHV-Leistungen
+
+2
+
+AHV-Leistungen gehen der Sozialhilfe vor, unterstützte Personen sind
+deshalb grundsätzlich zum frühstmöglichen Vorbezug verpflichtet.
+Altersvorsorge der 2. Säule und der Säule 3a
+
+3
+
+Vermögen der 2. Säule und der Säule 3a sind grundsätzlich zusammen mit
+dem AHV-Vorbezug oder dem Bezug einer ganzen IV-Rente herauszulösen.
+
+4
+
+Älteren Arbeitslosen ist bis zum AHV-Vorbezug eine Weiterführung der
+Altersvorsorge in der 2. Säule bei ihrer bisherigen Vorsorgeeinrichtung zu
+ermöglichen.
+
+5
+
+Ausgelöste Guthaben der Altersvorsorge gehören zum anrechenbaren
+Vermögen und sind für den aktuellen und zukünftigen Lebensunterhalt zu
+verwenden.
+Freie Vorsorge (Säule 3b)
+
+6
+
+Vermögen der freien Vorsorge (Säule 3b) ist grundsätzlich herauszulösen
+und wird angerechnet.
+Erläuterungen
+
+a)
+
+AHV-Rente
+Sozialhilfeleistungen sind gegenüber AHV-Versicherungsleistungen
+subsidiär, unterstützte Personen haben AHV-Leistungen daher
+vorzubeziehen (A.3), (A.4.1).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Ein AHV-Vorbezug kann ein oder zwei Jahre vor der Erreichung des
+ordentlichen Rentenalters geltend gemacht werden. Der Antrag hat von der
+unterstützten Person persönlich und spätestens bis zum Geburtsmonat für
+das kommende Lebensjahr zu erfolgen. Wird diese Frist verpasst, ist ein
+Vorbezug erst für das folgende Lebensjahr wieder möglich.
+Der AHV-Vorbezug führt zu einer lebenslänglichen Kürzung der Rente. Diese
+Einbusse kann mit Ergänzungsleistungen (EL) kompensiert werden. Zudem
+können BVG-Leistungen zu einer angemessenen Existenzsicherung im Alter
+beitragen.
+Im Falle eines AHV-Vorbezugs wird bei der EL-Anspruchsberechnung
+lediglich die gekürzte Rente als Einnahme angerechnet. Damit wird
+sichergestellt, dass keine Leistungskürzungen erfolgen und das soziale
+Existenzminimum im Alter gesichert ist.
+b)
+
+Gebundene Vorsorge
+Die Freizügigkeitsordnung sieht vor, dass Guthaben aus
+Freizügigkeitspolicen (bei Lebensversicherern) oder aus Freizügigkeitskonten
+(bei Banken) frühestens 5 Jahre vor und spätestens 5 Jahre nach Erreichen
+des BVG-Rentenalters ausbezahlt werden. Ebenso wird (auf Begehren) das
+Guthaben ausgelöst, wenn die InhaberInnen der Policen bzw. Konten
+
+
+eine ganze IV-Rente beziehen und das Invaliditätsrisiko nicht zusätzlich
+versichert haben,
+
+
+
+ihren Wohnsitz ins Ausland ohne Sozialversicherungsabkommen mit der
+Schweiz verlegen oder
+
+
+
+eine anerkannte selbständige Tätigkeit aufnehmen.
+
+In der Sozialhilfe gilt der Grundsatz, dass eine Auflage zum Bezug der Mittel
+der gebundenen Vorsorge erst zusammen mit jener zum AHV-Vorbezug
+oder beim Bezug einer ganzen IV-Rente erfolgen soll. So kann der
+Zielsetzung der 2. und 3. Säule entsprochen werden, wonach die gebundene
+Vorsorge in Ergänzung zu den Leistungen der AHV/IV zur Sicherung einer
+gewohnten Lebenshaltung beitragen soll. Decken AHV- bzw. IV-Rente und
+der anrechenbare Vermögensverzehr aus dem Freizügigkeitsguthaben den
+Lebensunterhalt nicht, können Ergänzungsleistungen beantragt werden.
+Eine versicherte Person, die nach Vollendung des 58. Altersjahres ihre Stelle
+verliert, kann ihrer bisherigen Vorsorgeeinrichtung unterstellt bleiben (Art.
+47a BVG). Sie hat die gleichen Rechte wie andere Versicherte, namentlich
+kann sie das Altersguthaben in Form einer Rente beziehen. Diese
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Möglichkeit fördert eine angemessene Existenzsicherung im Alter, weshalb
+die betreffenden Risikoprämien von der Sozialhilfe als SIL übernommen
+werden können. Die Kostenübernahme durch die Sozialhilfe ist
+gerechtfertigt, weil davon nur eine sehr beschränkte Anzahl Personen
+betroffen ist, für die Betreffenden aber ein wesentlicher Beitrag an die
+Existenzsicherung im Alter geleistet werden kann.
+Ausgelöstes Guthaben der gebundenen Vorsorge ist für den aktuellen und
+zukünftigen Lebensunterhalt zu verwenden. Aus den betreffenden Mitteln
+kann daher grundsätzlich keine Rückerstattung von rechtmässig bezogener
+Sozialhilfe verlangt werden (E.2.1).
+c)
+
+Freie Vorsorge
+Von der Auflage zum Rückkauf einer Lebensversicherung können
+Sozialhilfeorgane absehen, wenn:
+
+
+der Ablauf der Versicherung kurz bevorsteht;
+
+
+
+Zahlungen aufgrund von Invalidität unmittelbar bevorstehen; oder
+
+
+
+auf Grund der Ergebnisse aus der IV-Frühintervention Zahlungen der
+freien Vorsorge zu erwarten sind.
+
+In diesen Fällen ist es sinnvoll, die Prämie weiter zu zahlen und die
+Leistungen abtreten zu lassen (E.2.3).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Vermögen
+Allgemeines
+
+
+Freizügigkeitskonto auflösen, um Sozialhilfe
+zurückzuzahlen?, Praxisbeispiel ZESO 1/09
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.3.4. Kindesvermögen
+Richtlinien
+
+1
+
+Die Anrechnung von Kindesvermögen richtet sich nach den Bestimmungen
+des Zivilrechts.
+
+2
+
+Bei Minderjährigen, die mit unterstützen Eltern im gleichen Haushalt leben,
+dürfen folgende Positionen bis zur Höhe ihres Anteils im Budget
+berücksichtigt werden:
+a. Erwerbseinkommen und andere Einnahmen
+b. Erträge des Kindesvermögens
+c. Abfindungen, Schadenersatz und ähnliche Leistungen
+
+3
+
+Überschüsse und weitere Vermögenswerte des Kindes fallen ins
+Kindesvermögen. Dieses darf bei der Budgetberechnung nur mit Einwilligung
+der zuständigen Kindesschutzbehörde berücksichtigt werden.
+Erläuterungen
+
+a)
+
+Zivilrechtlicher Schutz des Kindesvermögens
+Dem Kind zustehende Vermögenswerte dürfen von der Sozialhilfe nur im
+Rahmen des Kindesrechts angerechnet werden (Art. 319 ff. ZGB).
+Einnahmen, Erträge des Kindesvermögens (Art. 319 ZGB) sowie
+Abfindungen, Schadenersatz und ähnliche Leistungen (Art. 320 Abs. 1 ZGB)
+dürfen bis zur Höhe ihres Anteils im Budget berücksichtigt werden.
+Überschüsse fallen ins Kindesvermögen und dürfen grundsätzlich nicht
+berücksichtigt werden. Dazu gehören auch jene Vermögenswerte und deren
+Erträge, die zum «freien Kindesvermögen» gehören. Dieses untersteht
+alleine der Verwaltung und Nutzung des Kindes, weil sie diesem – mündlich
+oder schriftlich – mit besonderer Bestimmung zugewendet werden (Art. 321
+ZGB). Es dürfen auch jene Beträge nicht angerechnet werden, die dem Kind
+als Pflichtteil aus einem Erbe zufallen, der gemäss Testament oder
+Erbvertrag von der Verwaltung der Eltern ausgenommen ist (Art. 322 ZGB).
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Das geschützte Kindesvermögen wird bei der Bemessung von
+Vermögensfreibeträgen nicht berücksichtigt (D.3.1).
+Das übrige Kindesvermögen darf von den Eltern und der Sozialhilfe nur dann
+für den Unterhalt, die Erziehung oder die Ausbildung des Kindes
+angerechnet werden, wenn die Kindesschutzbehörde einem
+entsprechenden Antrag zustimmt (Art. 320 Abs. 2 ZGB). Der Antrag erfolgt in
+ausdrücklicher Absprache mit den Eltern durch das zuständige
+Sozialhilfeorgan.
+b)
+
+Kindesvermögen auf Sperrkonto oder Konto der Eltern
+Geschütztes Kindesvermögen ist auf einem separaten Konto, das auf dem
+Namen des Kindes lautet zu verwalten (regelmässig werden solche Konten
+von den Banken für die Eltern gesperrt, sog. «Sperrkonto»). Es wird bei der
+Budgetberechnung nicht berücksichtigt.
+Befinden sich Vermögensbeträge auf einem auf die Eltern oder einen
+Elternteil lautenden Konto, das jedoch eine Bezeichnung auf das Kind hat,
+kann nicht ohne weiteres von geschütztem Kindesvermögen ausgegangen
+werden. Diese Beträge können bei der Budgetberechnung dann
+berücksichtigt werden, wenn aus den Kontoauszügen ersichtlich ist, dass sie
+von den Eltern nachweislich rechtmässig für den Unterhalt des Kindes
+verwendet werden. Ist jedoch von geschütztem Kindesvermögen
+auszugehen, gelten die hiervor angeführten Grundsätze.
+Ist durch das Sozialhilfeorgan rechtsgenüglich nachgewiesen, dass an
+Vermögenwerten, die auf das Kind lauten, die Eltern oder ein Elternteil
+wirtschaftlich berechtigt sind, handelt es sich nicht um geschütztes
+Kindesvermögen.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Vermögen
+Allgemeines
+
+
+Anrechnung von Kindesvermögen im Sozialhilfebudget der
+Eltern, Praxisbeispiel ZESO 3/16
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.4. Finanzielle Ansprüche gegenüber Dritten
+D.4.1. Eheliche und partnerschaftliche Unterhaltspflichten
+Richtlinien
+
+1
+
+Personen in Ehe und eingetragener Partnerschaft sind sich unabhängig von
+ihrem Wohnort gegenseitig zu Beistand und Unterhalt verpflichtet.
+
+2
+
+Fehlt eine Vereinbarung zur Leistung angemessenen Unterhalts, kann von
+der unterstützten Person verlangt werden, dass sie eine Einigung anstrebt.
+Wo keine oder keine angemessene Einigung erreicht wird, kann verlangt
+werden, dass die unterstützte Person eine gerichtliche Regelung beantragt.
+
+3
+
+Soweit das Sozialhilfeorgan für den Unterhalt der berechtigten Person
+aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das
+Sozialhilfeorgan über.
+
+4
+
+Verändern sich die finanziellen Verhältnisse der unterhaltspflichtigen
+Person, kann eine Anpassung der Unterhaltsregelung verlangt werden.
+
+5
+
+Im Sonderfall, dass separate Haushalte geführt werden, ohne dass eine
+Trennungsabsicht besteht, werden Mehrauslagen für getrenntes Wohnen
+nur berücksichtigt, wenn wichtige Gründe dafür bestehen.
+Erläuterungen
+
+a)
+
+Familienrechtliche Unterhaltspflichten gemäss ZGB/PartG
+Die Eheleute oder eingetragene Partner sorgen gemeinsam für den
+Unterhalt der Familie, namentlich durch Geldzahlungen, Besorgen des
+Haushalts, Betreuen der Kinder oder Mithilfe im Beruf oder Gewerbe (Art.
+163 ZGB, Art. 13 PartG).
+Bei getrennten Haushalten ohne gerichtliche Regelung des Getrenntlebens
+oder vertraglicher Unterhaltsregelung kann das Sozialhilfeorgan verlangen,
+dass eine Vereinbarung zum Unterhalt getroffen wird.
+Können keine angemessenen Unterhaltsbeiträge vereinbart werden, kann
+von der unterstützten Person verlangt werden, dass sie innerhalb von 30
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Tagen eine gerichtliche Regelung des Getrenntlebens resp. eine gerichtliche
+Regelung des Unterhalts beantragt (Art. 176 ZGB). Von dieser Auflage kann
+dann abgesehen werden, wenn die unterstützte Person glaubhaft darlegt,
+dass sie keinen Ehegattenunterhalt erhalten kann.
+Wird ein festgesetzter Unterhaltsbeitrag von der pflichtigen Person nicht
+geleistet, und muss der Lebensbedarf für die berechtigte Person deswegen
+von der Sozialhilfe sichergestellt werden, so geht der Unterhaltsanspruch
+mit allen Rechten auf die unterstützende Gemeinde über (Art. 131a Abs. 2
+ZGB). Das Sozialhilfeorgan hat in diesen Fällen ein Mitspracherecht beim
+Abschluss einer Vereinbarung zur Regelung des Unterhalts.
+Kommt eine pflichtige Person ihren Unterhaltspflichten nicht nach, haben
+Unterhaltsberechtigte einen Anspruch auf Inkassohilfe. In einzelnen
+Kantonen besteht in diesen Fällen auch ein Anspruch auf Bevorschussung
+(Art. 131 ZGB).
+b)
+
+Anrechnung von hypothetischen Unterhaltsbeiträgen
+Verzichtet eine unterstützte Person auf Unterhaltsbeiträge, obwohl die
+unterhaltspflichtige Person solche offensichtlich leisten könnte, so muss sie
+sich einen angemessenen hypothetischen Betrag anrechnen lassen (F.3). Im
+Umfang dieses Betrags besteht im Sinne des Subsidiaritätsprinzips keine
+Bedürftigkeit (A.3).
+Hypothetische Unterhaltsbeiträge dürfen nur dann berücksichtigt werden,
+wenn die unterstützte Person vorher über die Konsequenzen klar informiert
+und verwarnt wurde und wenn ihr genügend Zeit eingeräumt wurde, um
+ihre Ansprüche geltend zu machen. Eine Anrechnung darf dann nicht
+erfolgen, wenn die unterstützte Person glaubhaft darlegt, dass sie keine
+Unterhaltsleistungen erhalten kann.
+
+c)
+
+Wichtige Gründe für separate Haushalte ohne Trennungsabsicht
+Bestehen wichtige Gründe für das Führen separater Haushalte, können die
+dadurch entstehenden Mehrauslagen von der Sozialhilfe berücksichtigt
+werden. Wichtige Gründe können beispielsweise in beruflichen Umständen
+bestehen (echter Wochenaufenthalt) oder wenn ein Zusammenleben nicht
+möglich ist (z.B. aus migrationsrechtlichen oder gesundheitlichen Gründen).
+Wenn keine wichtigen Gründe für das Führen von getrennten Haushalten
+bestehen, müssen dadurch entstehende Mehrkosten durch die Sozialhilfe
+nicht übernommen werden. Sind die Einnahmen der Partner nicht
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+ausreichend, um zwei getrennte oder einen gemeinsamen Haushalt zu
+finanzieren, kann die Unterstützung auf jene Höhe reduziert werden, auf die
+bei gemeinsamer Haushaltsführung ein Anspruch bestehen würde. Würden
+die Einnahmen aber ausreichen, das Existenzminimum bei gemeinsamer
+Haushaltsführung zu decken, kann bei Fortführung der getrennten
+Haushalte die Unterstützung nach Ablauf einer angemessenen Frist
+eingestellt werden.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Eheliche und partnerschaftliche Unterhaltspflichten
+Allgemeines
+
+
+Ehepaar mit getrennten Wohnsitzen: Wie bemisst sich die
+Unterstützung?, Praxisbeispiel ZESO 3/14
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.4.2. Elterliche Unterhaltspflichten
+Richtlinien
+
+1
+
+Die Eltern sorgen gemeinsam, ein jeder Elternteil nach seinen Kräften, für
+den gebührenden Unterhalt des Kindes und tragen insbesondere die Kosten
+von Betreuung, Erziehung, Ausbildung und Kindesschutzmassnahmen.
+
+2
+
+Die Unterhaltspflicht der Eltern dauert bis zur Volljährigkeit bzw. bis zum
+Abschluss einer angemessenen Ausbildung.
+
+3
+
+Der Unterhaltsanspruch ist nicht durch den Sozialdienst festzulegen. Nach
+Möglichkeit ist eine Vereinbarung zur Leistung von Elternbeiträgen zu
+treffen, die von der KESB zu genehmigen ist. Ist keine Einigung möglich, ist
+der Anspruch vor dem Zivilgericht geltend zu machen.
+
+4
+
+Kommt das Sozialhilfeorgan für die Unterstützung eines
+unterhaltsberechtigten Kindes auf, geht der Unterhaltsanspruch mit allen
+Rechten auf das Sozialhilfeorgan über.
+
+5
+
+Verändern sich die finanziellen Verhältnisse der unterhaltspflichtigen Eltern,
+kann eine Anpassung des Unterhaltsanspruchs verlangt werden.
+Erläuterungen
+
+a)
+
+Elterliche Unterhaltspflichten gemäss ZGB
+Für den Unterhalt des Kindes haben die Eltern aufzukommen. Inbegriffen
+sind dabei die Kosten von Betreuung, Erziehung, Ausbildung und
+Kindesschutzmassnahmen. Der Unterhalt wird durch Pflege, Erziehung und
+Geldzahlung geleistet.
+Lebt ein unterhaltspflichtiger Elternteil nicht mit dem Kind zusammen, wird
+der Unterhaltsanteil primär in Geldzahlung geleistet. Mit einer Geldzahlung
+gedeckt werden sollen die Kosten für Betreuung, Erziehung, Ausbildung und
+Kindesschutzmassnahmen. Der Anteil für die Betreuung
+(Betreuungsunterhalt) ist als Teilgehalt des Kindesunterhalts ausgestattet,
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+steht also rechtlich dem Kind zu, dient aber der Deckung des
+Lebensunterhalts des betreuenden Elternteils.
+Die Eltern sind von der Unterhaltspflicht in dem Masse befreit, als dem
+Kinde zugemutet werden kann, den Unterhalt aus seinem Arbeitserwerb
+oder anderen Mitteln zu bestreiten (Art. 276 ZGB, vgl. Einnahmen von
+Minderjährigen (D.1).
+Als Eltern im Sinne des Unterhaltsrechts gelten primär jene Personen, die
+über ein zivilrechtliches Kindesverhältnis verfügen (Art. 252 ZGB). Ein Entzug
+des Sorgerechts oder des Aufenthaltsbestimmungsrechts hat keinen Einfluss
+auf das Bestehen einer elterlichen Unterhaltspflicht.
+Stiefeltern haben ihren Ehegatten in der Erfüllung der Unterhaltspflicht
+gegenüber vorehelichen Kindern in angemessener Weise beizustehen (Art.
+278 Abs. 2 ZGB). Dabei ist zu berücksichtigen, dass Stiefeltern allenfalls eine
+vorrangige Unterhaltspflicht gegenüber eigenen Kindern haben (Art. 276a
+ZGB).
+Erfüllt der unterhaltspflichtige Elternteil die gerichtlich oder behördlich
+genehmigte Unterhaltspflicht nicht, besteht ein Anspruch auf Inkassohilfe
+(Art. 290 ZGB) oder Vorschüsse (Art. 293 Abs. 2 ZGB).
+b)
+
+Geltendmachung des elterlichen Unterhalts durch das Sozialhilfeorgan
+Kommt das Sozialhilfeorgan für den Unterhalt des Kindes auf, geht der
+Unterhaltsanspruch von Gesetzes wegen mit allen Rechten auf das
+Sozialhilfeorgan über (Art. 289 Abs. 2 ZGB). Das Sozialhilfeorgan wird
+dadurch zur Partei im Unterhaltsverfahren, weshalb zu klären ist, wer zur
+Geltendmachung von elterlichem Unterhalt berechtigt resp. aktivlegitimiert
+ist.
+Gemäss Rechtsprechung des Bundesgerichts gehen beim Kind dessen
+Gestaltungsrechte und prozessualen Befugnisse durch den Übergang des
+Unterhaltsanspruchs an das Sozialhilfeorgan nicht verloren (vgl. BGE 143 III
+177). Das Kind verliert also den Anspruch auf den Unterhalt, nicht aber die
+rechtlichen Möglichkeiten dazu, einen Elternteil zur Leistung von Unterhalt
+zu verklagen.
+Der Unterhalt für ein unterstütztes Kind kann also sowohl vom
+Sozialhilfeorgan wie auch vom betreffenden Kind resp. stellvertretend vom
+anderen Elternteil gerichtlich eingeklagt werden.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+c)
+
+Sonderfall: Unterhalt für Volljährige/junge Erwachsene
+Die Unterhaltspflicht dauert grundsätzlich bis zur Volljährigkeit des Kindes.
+Hat das Kind dann noch keine angemessene Ausbildung, so haben die Eltern,
+soweit es ihnen nach den gesamten Umständen zugemutet werden kann,
+für seinen Unterhalt aufzukommen, bis eine entsprechende Ausbildung
+ordentlich abgeschlossen werden kann (Art. 277 ZGB).
+Es können nur jene Volljährigen gegenüber ihren Eltern einen Anspruch auf
+Unterhalt haben, die sich effektiv in einer Erstausbildung befinden und diese
+ernstlich verfolgen.
+Von jungen Erwachsenen ohne abgeschlossene Erstausbildung wird
+erwartet, dass sie bei ihren Eltern wohnen, sofern keine unüberbrückbaren
+Konflikte bestehen. Ihre anteilsmässigen Wohnkosten werden nur dann
+berücksichtigt, wenn den Eltern die Übernahme der vollen Wohnkosten
+nach den gesamten Umständen (wie persönliche Beziehung, finanzielle
+Verhältnisse) nicht zugemutet werden kann (C.4.2). Dies gilt auch dann,
+wenn aktuell keine Erstausbildung verfolgt wird.
+
+d)
+
+Berechnung von Elternbeiträgen
+Wenn eine Unterhaltspflicht besteht und eine Regelung notwendig ist, ist
+nicht ohne weiteres der Gang an ein Gericht erforderlich. Möglich ist auch
+das Treffen einer Vereinbarung, welche zum Erreichen ihrer Gültigkeit
+jedoch von der zuständigen Kindes- und Erwachsenenschutzbehörde
+genehmigt werden muss (Art. 287 Abs. 1 ZGB).
+Als Grundlage für eine Vereinbarung dienen die Empfehlungen der SKOS zur
+Berechnung von Elternbeiträgen. Diese sollen der Leistungsfähigkeit der
+Eltern Rechnung tragen (Art. 285 ZGB). Gleichzeitig ist die vorliegend
+empfohlene Berechnung aber so ausgestaltet, dass sie den
+Unterhaltspflichtigen im Vergleich zur Berechnung von Zivilgerichten einen
+grösseren Spielraum lässt und so eine aussergerichtliche Vereinbarung
+begünstigt.
+Die Elternbeiträge müssen zusätzlich zu Familienzulagen,
+Sozialversicherungsrenten und ähnlichen für den Unterhalt des Kindes
+bestimmten Leistungen geleistet werden (Art. 285a ZGB). Diese Leistungen
+sind an das unterstützende Sozialhilfeorgan weiterzuleiten. Wenn die
+unterhaltspflichtigen Eltern die betreffenden Leistungen nicht weiterleiten,
+kann allenfalls eine direkte Auszahlung an das finanzierende Sozialhilfeorgan
+verlangt werden (Familienzulagen: Art. 9 FamZG, Kinderrente/
+Hilflosenentschädigung: Art. 71ter AHVV/Art. 82 Abs. 1 IVV,
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Ergänzungsleistungen: analog Art. 71ter AHVV. Allgemein bei
+Zweckentfremdung: Art. 20 ATSG).
+Zur Berechnung von Elternbeiträgen ist ein erweitertes SKOS-Budget zu
+erstellen, wobei folgende Besonderheit zu berücksichtigen ist: Die
+Unterhaltsbeitragspflicht geht allen anderen Verpflichtungen vor. Darum
+können Schulden und Kreditamortisationen nur dann berücksichtigt werden,
+wenn sie zwecks Anschaffung notwendiger Güter und zur Existenzsicherung
+begründet wurden. Ausnahmsweise können zusätzliche
+Kreditamortisationen im Budget berücksichtigt werden, wenn sonst eine
+finanzielle Bedrängnis droht, die zu Pfändungen und erheblichen sozialen
+Problemen führen würde.
+Der errechnete Bedarf gemäss erweitertem SKOS-Budget ist dem aktuellen
+Einkommen gegenüberzustellen. In das Einkommen ist ein
+Vermögensverzehr von rund 10% jährlich einzubeziehen, wenn das
+Vermögen den allgemeinen Freibetrag übersteigt (D.3.1). Von der Differenz
+zwischen Bedarf und Einkommen kann für die Dauer der Unterstützung rund
+die Hälfte als Elternbeitrag gefordert werden.
+Bei erheblichem Vermögen von unterhaltspflichtigen Eltern ist denkbar, dass
+ihnen die gesamten Unterhaltskosten in Rechnung gestellt werden. Davon
+können auch die Kosten für Kindesschutzmassnahmen erfasst sein.
+Das Einkommen und Vermögen von Stiefeltern ist bei der Bemessung von
+Elternbeiträgen angemessen zu berücksichtigen (Art. 278 Abs. 2 ZGB). Das
+Konfliktpotential ist in solchen Fällen besonders gross und ruft meist nach
+individuellen Verhandlungslösungen.
+e)
+
+Gerichtliche Festsetzung von Unterhaltsbeiträgen
+Kommt keine Einigung zur Leistung angemessener Elternbeiträge zustande,
+kann der Unterhaltsbetrag nicht durch das Sozialhilfeorgan festgesetzt
+werden. In diesen Fällen ist der Unterhalt durch das finanzierende
+Sozialhilfeorgan klageweise beim zuständigen Gericht geltend zu machen.
+Für Unterhaltsklagen ist das Gericht am Wohnsitz einer der Parteien
+zuständig (Art. 26 ZPO). Die Klage kann auf Unterhaltsleistung für die
+Zukunft und für ein Jahr vor Klageerhebung lauten (Art. 279 ZGB).
+
+f)
+
+Änderung der Verhältnisse
+Die in einer genehmigten Vereinbarung oder in einem Gerichtsentscheid
+festgelegten Unterhaltszahlungen können angepasst werden, dabei ist das
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+ursprüngliche Verfahren zu beschreiten (Genehmigung durch KESB oder
+Anpassung durch das Gericht, Art. 286 ZGB).
+Für die Vergangenheit, maximal für die letzten fünf Jahre, kann nachträglich
+ein gebührender Unterhalt festgelegt werden, wenn ursprünglich ein Manko
+ausgewiesen wurde und sich seither die Verhältnisse des
+unterhaltspflichtigen Elternteils ausserordentlich verbessert haben (Art.
+286a ZGB).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Elterliche Unterhaltspflichten
+Berechnungsgrundlagen
+
+Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+Umfang der elterlichen Unterhaltspflicht
+
+Auswirkungen des revidierten Rechts zum Kindesunterhalt
+auf die Sozialhilfe, Merkblatt SKOS 2017
+
+Lehrabschluss nicht bestanden: Müssen Eltern weiter
+unterstützen?, Praxisbeispiel ZESO 3/15
+
+Junge Erwachsene in Ausbildung: Wann bezahlt die
+Sozialhilfe?, Praxisbeispiel ZESO 1/08
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.4.3. Verwandtenunterstützung
+Richtlinien
+
+1
+
+Bei bedürftigen Personen kann ein Anspruch auf Verwandtenunterstützung
+bestehen. Unterstützungspflichtig sind Verwandte in auf- und absteigender
+Linie, die in günstigen Verhältnissen leben.
+
+2
+
+Die Verwandtenunterstützung ist nachrangig gegenüber anderen
+zivilrechtlichen Unterhaltsansprüchen.
+
+3
+
+Kann mit den Verwandten keine Vereinbarung zur Leistung von
+Unterstützung erreicht werden, muss die Verwandtenunterstützung
+klageweise vor Zivilgericht geltend gemacht werden.
+
+4
+
+Kommt das Sozialhilfeorgan für die Unterstützung einer berechtigten Person
+auf, geht der Anspruch auf Verwandtenunterstützung auf das
+Sozialhilfeorgan über.
+Erläuterungen
+
+a)
+
+Verwandtenunterstützung gemäss ZGB
+Wer in günstigen Verhältnissen lebt, ist verpflichtet, Verwandte in auf- und
+absteigender Linie zu unterstützen, die ohne diesen Beistand in Not geraten
+würden (Art. 328 Abs. 1 ZGB).
+Der Begriff der Notlage deckt sich nicht mit jenem der sozialhilferechtlichen
+Bedürftigkeit, von der Rechtsprechung wird er tendenziell enger gefasst.
+Nicht in jedem Fall, in dem eine Person mit Sozialhilfe unterstützt wird,
+besteht demnach auch eine Notlage, welche für einen Anspruch auf
+Verwandtenunterstützung vorauszusetzen ist.
+Unterstützungspflichtig sind Verwandte in auf- und absteigender Linie. Das
+Recht zum Kindesunterhalt sieht hierbei jedoch eine Ausnahme vor:
+Alleinerziehende können gegenüber ihren Eltern keine
+Verwandtenunterstützung geltend machen, wenn die Notlage auf einer
+Einschränkung der Erwerbstätigkeit zur Betreuung eigener Kinder beruht
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+(Art. 329 Abs. 1bis ZGB). Diese Ausnahme gilt jedoch nicht zwischen den
+Eltern und dem Kind der alleinerziehenden Person. Kinder von
+Alleinerziehenden (resp. das unterstützende Sozialhilfeorgan) können also
+Verwandtenunterstützung von ihren Grosseltern beanspruchen.
+Wenn mehrere Verwandte in günstigen Verhältnissen leben, so ist die
+Verwandtenunterstützung in der Reihenfolge der Erbberechtigung geltend
+zu machen (Art. 329 Abs. 1 ZGB). Primär sind die Verwandten ersten Grades
+(Eltern, Kinder) heranzuziehen. Unter Verwandten gleichen Grades besteht
+eine nach ihren Verhältnissen anteilmässige Unterstützungspflicht.
+In besonderen Umständen besteht eine eingeschränkte oder keine Pflicht
+zur Verwandtenunterstützung, selbst wenn die betreffenden Personen in
+günstigen Verhältnissen leben. Dies beispielsweise dann, wenn die
+unterstützte Person ein schweres Verbrechen gegenüber den fraglichen
+Verwandten oder einer diesen nahestehenden Person begangen hat (Art.
+329 Abs. 2 ZGB).
+b)
+
+Sonderfall: Unterstützung von Eltern/Kinder der Partner
+Ehepartner und eingetragene Partner sind sich gegenseitig zur
+Unterstützung verpflichtet. Bei der Prüfung der günstigen Verhältnisse und
+der Bemessung eines Betrags zur Verwandtenunterstützung können daher
+die Einkommens- und Vermögensverhältnisse von Ehepartnern und
+eingetragenen Partnerinnen und Partnern indirekt berücksichtigt werden.
+Dabei ist aber zu berücksichtigen, dass diese Personen nicht direkt zur
+Leistung von Verwandtenunterstützung verpflichtet werden. Unterstützte
+Personen haben keinen direkten Anspruch gegenüber wohlhabenden
+Partnerinnen oder Partnern von unterstützungspflichtigen Verwandten.
+
+c)
+
+Umfang und Bemessung der Pflicht zur Verwandtenunterstützung
+Zur Festlegung angemessener Beiträge der Verwandtenunterstützung hat
+die SKOS eine Praxishilfe veröffentlicht.
+Unterstützungspflichtig sind nur jene Verwandten, die in günstigen
+Verhältnissen leben (Art. 328 Abs. 1 ZGB). Gemäss Rechtsprechung des
+Bundesgerichts lebt eine Person in günstigen Verhältnissen, wenn ihr
+aufgrund der Einkommens- und Vermögenssituation eine wohlhabende
+Lebensführung möglich ist.
+Es ist sinnvoll, Beiträge von Verwandten auf Grund gegenseitiger
+Absprachen zu erzielen, wobei stets die Auswirkungen auf die
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Hilfesuchenden und auf den Hilfsprozess mit zu bedenken sind. Wie bei der
+Berechnung von Elternbeiträgen (D.4.2) müssen auch bei der
+Verwandtenunterstützung die Verhältnisse im Einzelfall genau geprüft
+werden, bevor Beiträge geltend gemacht werden.
+Verfügen unterstützungspflichtige Verwandte über Vermögenswerte in
+erheblichem Umfang, deren (teilweise) Verwertung im Zeitpunkt der
+Prüfung nicht möglich oder nicht zumutbar ist, können spezielle
+Vereinbarungen getroffen werden. Möglich ist, einen Betrag der
+Verwandtenunterstützung für den Fall vorzusehen, dass ein Vermögenswert
+veräussert wird. Dabei können auch Sicherungsmassnahmen verlangt
+werden, z.B. eine grundpfandrechtliche Sicherung (E.2.3).
+d)
+
+Gerichtliche Festsetzung der Verwandtenunterstützung
+Kommt keine Einigung zur Leistung angemessener
+Verwandtenunterstützung zustande, kann der Betrag nicht durch das
+Sozialhilfeorgan festgesetzt werden. In diesen Fällen ist die
+Verwandtenunterstützung durch das finanzierende Sozialhilfeorgan
+klageweise beim zuständigen Gericht geltend zu machen. Für Klagen um
+Verwandtenunterstützung ist das Gericht am Wohnsitz einer der Parteien
+zuständig (Art. 26 ZPO). Die Klage kann auf Unterstützung für die Zukunft
+und für ein Jahr vor Klageerhebung lauten (Art. 329 Abs. 3 i.V.m. 279 ZGB).
+
+e)
+
+Änderung der Verhältnisse
+Verändern sich die finanziellen Verhältnisse der unterstützungspflichtigen
+Verwandten erheblich, kann die Unterhaltsregelung abgeändert werden.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Verwandtenunterstützung
+Berechnungsgrundlagen
+
+Berechnung der Verwandtenunterstützung, Praxishilfe SKOS
+2021
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Voraussetzungen
+
+Auswirkungen des revidierten Rechts zum Kindesunterhalt
+auf die Sozialhilfe, Merkblatt SKOS 2017
+
+Wer bezahlt, wenn die Altersrente nicht reicht?,
+Praxisbeispiel ZESO 2/16
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.4.4. Konkubinatsbeitrag
+Richtlinien
+
+1
+
+In einem stabilen Konkubinat werden Einkommen und Vermögen einer nicht
+unterstützten Person angemessen berücksichtigt, um den
+Sozialhilfeanspruch der Partnerin oder des Partners sowie gemeinsamer
+Kinder zu bestimmen.
+
+2
+
+Ein Konkubinat gilt als stabil, wenn die Partner seit mindestens zwei Jahren
+in einer Beziehung zusammenleben oder wenn sie weniger als zwei Jahre
+zusammenleben aber ein gemeinsames Kind haben. Diese Vermutung kann
+umgestossen werden.
+
+3
+
+Einkommen und Vermögen werden in Form eines Konkubinatsbeitrags
+berücksichtigt. Dieser wird der unterstützten Person als Einnahme
+angerechnet.
+Erläuterungen
+
+a)
+
+Rechtliche Grundlagen des Konkubinatsbeitrags
+Das Bundesgericht hält mit Verweis auf das geltende Familienrecht fest,
+dass zwischen Konkubinatspartnern keine gesetzlichen Beistands-,
+Unterhalts- und Unterstützungspflichten bestehen. Das Gericht anerkennt
+jedoch, dass Ehepaare und eingetragene Partnerschaften gegenüber
+Konkubinaten nicht schlechter gestellt werden sollen (Art. 14 und Art. 8 Abs.
+2 BV). Den Kantonen ist daher erlaubt, bei der Prüfung der
+sozialhilferechtlichen Bedürftigkeit das Einkommen und Vermögen eines
+nicht unterstützten Konkubinatspartners oder einer Konkubinatspartnerin
+angemessen zu berücksichtigen.
+
+b)
+
+Stabiles Konkubinat
+Eheähnliche Lebensgemeinschaften können ganz unterschiedlich starke
+Beziehungsgrade zwischen den Partnern aufweisen. Ein stabiles Konkubinat
+wird durch die Bereitschaft der Partner gekennzeichnet, sich gegenseitig zu
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+helfen und beizustehen und sich allenfalls auch in finanzieller Hinsicht zu
+unterstützen.
+Die rechtliche Vermutung eines gefestigten Konkubinats aufgrund der Dauer
+der Beziehung oder gemeinsamer Kinder kann umgestossen werden.
+Konkret muss von der unterstützten Person dargelegt werden, dass trotz
+Gründen für die Vermutung eines gefestigten Konkubinats keine
+eheähnliche Gemeinschaft besteht. Massgebend ist das Beweismass der
+«überwiegenden Wahrscheinlichkeit», d.h. das Sozialhilfeorgan muss von
+den vorgebrachten Indizien gegen das stabile Konkubinat mehr überzeugt
+sein als von jenen, die dafürsprechen. Eine blosse Glaubhaftmachung ist
+nicht ausreichend. Es müssen stichhaltige und nach aussen in Erscheinung
+tretende Anhaltspunkte bzw. Indizien vorgebracht werden, die bei
+objektiver Betrachtungsweise geeignet sind, die Annahme einer der Ehe
+vergleichbaren inneren Verbundenheit, d.h. die Bereitschaft zur Leistung
+von Treue und Beistand, zu beseitigen.
+c)
+
+Bemessung des Konkubinatsbeitrags
+Eine angemessene Berücksichtigung von Einkommen und Vermögen nicht
+unterstützter Konkubinatspartner ist auf Grundlage eines erweiterten SKOSBudgets möglich.
+
+d)
+
+Kinder der Konkubinatspartner
+Es wird erwartet, dass eine nicht unterstützte Person im stabilen Konkubinat
+zuerst für ihre eigenen Kosten und bei gegebener Leistungsfähigkeit für die
+vollen Kosten der gemeinsamen, im gleichen Haushalt lebenden Kinder
+aufkommt.
+Eine nicht unterstützte Person hat gegenüber nicht gemeinsamen Kindern
+keine direkte Unterhaltspflicht. In einem stabilen Konkubinat geht die SKOS
+jedoch davon aus, dass auch «Stiefeltern» im Konkubinat ihre Partner beim
+Unterhalt der nicht gemeinsamen Kinder unterstützen. Dabei ist jedoch dem
+Umstand Rechnung zu tragen, dass diese Unterstützung nicht gleich weit
+gehen soll wie in Ehen und eingetragenen Partnerschaften.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Konkubinat und Haushaltsführung
+Berechnungsgrundlagen
+
+Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+D.4.5. Entschädigung für Haushaltsführung
+Richtlinien
+
+1
+
+Von unterstützten Personen in familienähnlichen Wohn- und
+Lebensgemeinschaften wird erwartet, dass sie im Rahmen ihrer zeitlichen
+und persönlichen Möglichkeiten den Haushalt für nicht unterstützte
+berufstätige Kinder, Eltern oder Partner im selben Haushalt führen.
+
+2
+
+Die Haushaltsführung ist von den Mitbewohnern zu entschädigen. Die Höhe
+der Entschädigung ist von der geleisteten Arbeit der unterstützten Person
+und dem Einkommen der Mitbewohner abhängig. Sie beträgt maximal 950
+Franken für jeden leistungspflichtigen Mitbewohner und wird der
+unterstützten Person als Einnahme angerechnet.
+
+3
+
+Die Entschädigung ist im Rahmen der finanziellen Leistungsfähigkeit
+mindestens zu verdoppeln, wenn eines oder mehrere Kinder der pflichtigen
+Person betreut werden.
+Erläuterungen
+
+a)
+
+Voraussetzungen zum Verlangen einer Haushaltsführung
+Die Entschädigung für die Haushaltsführung entspringt der Pflicht zur
+Minderung der Bedürftigkeit (A.4.1). Sofern keine ausserhäusliche
+Erwerbstätigkeit vorhanden oder zumutbar ist, kann – in Gleichbehandlung
+von Erwerbsarbeit mit Haushalt- und Betreuungsarbeit – eine
+entschädigungspflichtige Tätigkeit im Haushalt verlangt werden.
+Eine Haushaltsführung kann nur unter folgenden Voraussetzungen erwartet
+werden:
+
+
+Die Personen leben in einer familienähnlichen Wohn- und
+Lebensgemeinschaft, Zweck-Wohngemeinschaften sind ausgeschlossen.
+
+
+
+Die unterstützte Person ist zeitlich und persönlich zur Haushaltsführung
+in der Lage. Zu berücksichtigen sind insbesondere ihre Gesundheit,
+Erwerbstätigkeit und die Teilnahme an Ausbildungs- oder
+Integrationsmassnahmen.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+Die Mitbewohner sind selber voll erwerbstätig. Besteht keine oder nur
+eine Teil-Erwerbstätigkeit, ist davon auszugehen, dass der Haushalt
+teilweise selber geführt wird. In diesen Fällen ist die mögliche
+Entschädigung entsprechend zu reduzieren.
+
+Wo aufgrund fehlender Voraussetzungen eine Haushaltsführung nicht
+erwartet, aber dennoch geleistet wird, ist eine Entschädigung für die
+Haushaltsführung zu verlangen und anzurechnen.
+b)
+
+Bemessung der Entschädigung für die Haushaltsführung
+Die finanzielle Leistungsfähigkeit der Mitbewohner wird auf Grundlage des
+erweiterten SKOS-Budgets bestimmt. Für jede leistungspflichtige
+Mitbewohnerin und für jeden leistungspflichtigen Mitbewohner wird ein
+erweitertes SKOS-Budget erstellt. Ist Vermögen in erheblichem Umfang
+vorhanden, wird ein Vermögensverzehr nach den Regeln zur
+Verwandtenunterstützung (D.4.3) zum Einkommen hinzugerechnet.
+Bis zur Hälfte kann der Überschuss (Einnahmen minus erweitertes SKOSBudget) als Entschädigung für die Haushaltsführung verlangt werden, max.
+jedoch 950 Franken pro Mitbewohner. Beim Vorhandensein mehrerer
+entschädigungsfähiger Mitbewohner ist zu berücksichtigen, dass die
+Entschädigung mit der zu leistenden Haushaltsarbeit in einem
+angemessenen Verhältnis steht.
+Die Entschädigung für die Haushaltsführung ist im Rahmen der finanziellen
+Leistungsfähigkeit mindestens zu verdoppeln, wenn eines oder mehrere
+Kinder von Mitbewohnern betreut werden.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Leistungsbemessung: Konkubinat und Haushaltsführung
+Berechnungsgrundlagen
+
+Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Voraussetzungen
+
+Muss die Schwester ihre Schwester entschädigen?,
+Praxisbeispiel ZESO 4/12
+
+Wie wird die Haushaltsführung entschädigt?, Praxisbeispiel
+ZESO 3/06
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.
+E.1.
+
+Rückerstattung
+Unrechtmässig bezogene und zweckentfremdete
+Leistungen
+Richtlinien
+
+1
+
+Unrechtmässig bezogene Leistungen müssen rückerstattet werden. Ein
+unrechtmässiger Bezug liegt vor, wenn Unterstützungsleistungen unter
+unwahren oder unvollständigen Angaben erwirkt oder wenn
+unterstützungsrelevante Änderungen nicht oder nicht rechtzeitig gemeldet
+wurden.
+
+2
+
+Leistungen müssen rückerstattet werden, wenn sie nicht entsprechend ihrer
+Zweckbestimmung verwendet und daher doppelt geleistet werden.
+Erläuterungen
+
+keine Erläuterungen
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+Allgemeines
+
+
+Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen
+
+SKOS 2010
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.2. Rechtmässig bezogene Leistungen
+E.2.1. Günstige Verhältnisse
+Richtlinien
+
+1
+
+Rechtmässig bezogene Unterstützungsleistungen müssen rückerstattet
+werden, wenn eine ehemals unterstützte Person in günstige finanzielle
+Verhältnisse gelangt.
+
+2
+
+Bei günstigen Verhältnissen aufgrund eines Vermögensanfalles sind
+folgende Freibeträge zu gewähren:
+a. für Einzelpersonen Fr. 30'000.b. für Ehepaare und eingetragene Partner Fr. 50'000.c. für jedes minderjährige Kind Fr. 15'000-
+
+3
+
+Bei günstigen Verhältnissen aufgrund Erwerbseinkommen ist auf eine
+Geltendmachung der Rückerstattung zu verzichten. Wo die gesetzlichen
+Grundlagen eine Rückerstattung aus Erwerbseinkommen vorsehen, ist eine
+grosszügige Einkommensgrenze zu gewähren und die zeitliche Dauer der
+Rückerstattung ist zu begrenzen.
+Erläuterungen
+
+a)
+
+Freibeträge bei günstigen Verhältnissen
+Die Freibeträge orientieren sich an den Vermögensfreibeträgen, wie sie bei
+der Berechnung von jährlichen Ergänzungsleistungen gemäss Bundesgesetz
+über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (Art. 11 Abs. 1 lit. c ELG) berücksichtigt werden.
+Ein Vermögensanfall durch die Auszahlung von Freizügigkeitsleistungen ist
+bei der Prüfung der Rückerstattungspflicht nicht zu berücksichtigen ( D.3.3).
+
+b)
+
+Rückerstattung aus Erwerbseinkommen
+Die Wiedererlangung der wirtschaftlichen Unabhängigkeit unterstützter
+Personen ist das primäre Ziel der Sozialhilfe. Damit dies nicht gefährdet
+wird, ist eine Rückerstattung aus Erwerbseinkommen nur zurückhaltend zu
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+fordern. In diesen Fällen ist zur Berechnung des monatlichen
+Rückerstattungsbetrages ein Rückerstattungsbudget nach folgendem Bedarf
+zu erstellen:
+
+
+Doppelter Ansatz des Grundbedarfs (C.3.1)
+
+
+
+Effektive Wohnkosten (C.4)
+
+
+
+Medizinische Grundversorgung (C.5)
+
+
+
+Übrige Kosten: Steuern, Versicherungen, Unterhaltsbeiträge,
+Krankheitskosten, Schuldzinsen und Schuldentilgung sowie weitere
+begründete Auslagen nach effektivem Aufwand (C.6.1).
+
+Der errechnete Bedarf ist dem aktuellen Einkommen gegenüberzustellen.
+Als monatliche Rückerstattung ist höchstens die Hälfte der ermittelten
+Differenz zwischen dem aktuellen Einkommen und dem anrechenbaren
+Bedarf einzufordern.
+Die Rückerstattungszahlungen sollten bei mehrjähriger Unterstützungsdauer
+frühestens ein Jahr nach Unterstützungsende geltend gemacht werden, um
+die soziale und wirtschaftliche Integration nicht zu gefährden. Weiter sollte
+die gesamte Rückzahlungsdauer vier Jahre nicht überschreiten und auf die
+Rückzahlung der nach diesem Zeitraum ungedeckten Auslagen ist zu
+verzichten.
+c)
+
+Freiwillige Rückerstattung
+Rechtmässig bezogene Sozialhilfe kann freiwillig rückerstattet werden, auch
+wenn die Person die Voraussetzung günstiger Verhältnisse nicht erfüllt (z.B.,
+weil sie die Mittel für die Rückerstattung nur durch Aufnahme eines
+Darlehens aufbringen kann).
+Wo ehemals unterstützte Personen eine freiwillige Rückerstattung
+wünschen, damit beispielsweise die Voraussetzungen für eine Einbürgerung
+erfüllt werden können, ist ihnen dies zu ermöglichen.
+Von einer freiwilligen Rückerstattung kann aber nur dann gesprochen
+werden, wenn von Seiten des Sozialhilfeorgans kein Druck ausgeübt wird.
+
+d)
+
+Berücksichtigung einer Verschuldung
+Bei der Prüfung der Frage, ob eine Rückforderung von Sozialhilfe wegen
+günstiger Verhältnisse verhältnismässig ist, gilt es auch die
+Verschuldenssituation der betreffenden Person zu berücksichtigen. Wenn
+neben rückerstattungspflichtigen Sozialhilfeschulden noch Schulden bei
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+anderen Gläubigerinnen und Gläubigern bestehen, ist grundsätzlich eine
+ganzheitliche Schuldensanierung anzustreben. Dies kann unter Einbezug
+einer Schuldenberatungsstelle geschehen, die dem Verband
+Schuldenberatung Schweiz (www.schulden.ch) angeschlossen ist und sich
+den Beratungsgrundsätzen dieses Fachverbandes verpflichtet (B.3).
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+Allgemeines
+
+
+Freizügigkeitskonto auflösen, um Sozialhilfe
+zurückzuzahlen?, Praxisbeispiel ZESO 1/09
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.2.2. Bevorschusste Leistungen
+Richtlinien
+
+1
+
+Rückwirkend eingehende Leistungen Dritter werden mit bevorschussten
+Sozialhilfeleistungen verrechnet.
+
+2
+
+Verrechnet werden dürfen nur jene Leistungen, die zeitlich und sachlich
+übereinstimmen (sog. Kongruenz).
+Erläuterungen
+
+a)
+
+Zeitliche Kongruenz
+Nachträglich eingehende Zahlungen dürfen nur dann mit im Voraus
+ausgerichteten Sozialhilfegeldern verrechnet werden, wenn die
+eingehenden Leistungen und die Sozialhilfegelder denselben Zeitraum
+betreffen. Voraussetzung einer Verrechnung ist somit grundsätzlich
+Zeitidentität resp. zeitliche Kongruenz.
+Die Voraussetzung der zeitlichen Kongruenz ist beispielsweise dann nicht
+erfüllt, wenn eine unterstützte Person rückwirkend eine
+Sozialversicherungsrente zugesprochen erhält, die ganz oder teilweise eine
+Periode betrifft, in der noch keine Sozialhilfe geleistet wurde.
+Es ist nicht erforderlich, jeden Monat (oder jedes Jahr) einzeln abzurechnen.
+Beispielsweise sind nachträglich eingehende Sozialversicherungsleistungen
+für drei Monate gesamthaft mit den Sozialhilfeleistungen für die
+entsprechenden drei Monate zu verrechnen.
+Überschüsse und vorperiodische Leistungen sind von der Verrechnung
+auszunehmen und der anspruchsberechtigten Person im aktuellen Budget
+voll als Einkommen anzurechnen.
+
+b)
+
+Sachliche Kongruenz
+Eingehenden Leistungen und die Sozialhilfegelder müssen demselben Zweck
+resp. dem Lebensunterhalt dienen, damit sie sich verrechnen lassen.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+c)
+
+Beispiele von vorperiodischen Leistungen
+Zu den Leistungen, welche den Zeitraum vor dem Sozialhilfebezug betreffen,
+gehören beispielsweise Lohnnachzahlungen oder rückwirkend ausbezahlte
+Sozialversicherungsleistungen für die Zeit vor Unterstützungsbeginn.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+Allgemeines
+
+
+Erbschaft während Sozialhilfebezug: Was gilt es zu
+beachten?, Praxisbeispiel ZESO 2/21
+
+Welche Zahlungseingänge darf die Sozialhilfe verrechnen?,
+Praxisbeispiel ZESO 3/20
+
+IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
+Praxisbeispiel ZESO 1/12
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.2.3. Sicherungsmassnahmen
+Richtlinien
+
+Grundpfand
+1
+
+Hat die unterstützte Person Eigentum an einer Liegenschaft, kann das
+Sozialhilfeorgan eine Sicherung der erbrachten und künftig zu erbringenden
+Unterstützungsleistungen mittels Grundpfandverschreibung verlangen.
+Abtretung
+
+2
+
+Hat die unterstützte Person fällige oder künftige Forderungen, kann das
+Sozialhilfeorgan deren Abtretung verlangen, soweit dem nicht Gesetz,
+Vereinbarung oder Natur des Rechtsverhältnisses entgegenstehen.
+
+3
+
+Das Gesetz kann die Abtretung von Gesetzes wegen vorsehen (Legalzession).
+In diesen Fällen gehen die Rechte und Pflichten einer Forderung auf das
+Sozialhilfeorgan über.
+Gesetzliches Rückforderungsrecht
+
+4
+
+Von leistungspflichtigen Dritten kann verlangt werden, dass Ansprüche auf
+rückwirkende Leistungen direkt an ein bevorschussendes Sozialhilfeorgan
+ausgerichtet werden
+Zahlungsanweisung
+
+5
+
+Eine unterstützte Person kann einen Schuldner anweisen, eine Forderung
+direkt an das Sozialhilfeorgan zu leisten.
+Erläuterungen
+
+Zur Sicherstellung einer Rückerstattung von bevorschussten
+Unterstützungsleistungen gibt es verschiedene Instrumente, deren
+Anwendbarkeit von der jeweiligen Leistung und vom kantonalen
+Sozialhilferecht abhängig ist.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+a)
+
+Grundpfand (Art. 793ff. ZGB)
+Das Grundpfand (Grundpfandverschreibung, Art. 824 ff. ZGB oder
+Schuldbrief, Art. 842 ff. ZGB) eignet sich als Maximalhypothek zur Sicherung
+einer betragsmässig nicht von vornherein bestimmten Forderung, wie dies
+beim Bezug von wirtschaftlicher Hilfe in der Regel der Fall ist. Das
+Pfandrecht erfordert eine kostenpflichtige öffentliche Beurkundung und
+entsteht erst mit der Eintragung in das Grundbuch (Art. 799 Abs. 1 ZGB).
+Forderungen, für die ein Grundpfand eingetragen ist, unterliegen keiner
+Verjährung (Art. 807 ZGB).
+Ein Grundpfand ist ohne weiteres bei Allein- und Miteigentum bzw.
+Stockwerkeigentum (in Bezug auf den eigenen Anteil, Art. 646 Abs. 3 ZGB)
+möglich. Bei Gesamteigentum müssen alle Eigentümer einverstanden sein
+(Art. 653 Abs. 2 ZGB). Wohnt die Familie in der Liegenschaft, ist das
+Einverständnis des Ehegatten einzuholen (Art. 169 ZGB).
+
+b)
+
+Abtretung auf Vertragsbasis (Art. 164ff. OR)
+Eine Abtretungserklärung muss schriftlich erfolgen und ausserdem
+umgehend dem betreffenden Schuldner angezeigt werden (Notifikation).
+Von einem korrekt informierten Schuldner oder einer Schuldnerin kann in
+diesen Fällen nur noch an das Sozialhilfeorgan befreiend geleistet werden.
+Die unterstützte Person (ehemalige Forderungsinhaberin) hat dem
+Sozialhilfeorgan alle Unterlagen zur Forderung auszuhändigen (Art. 170 OR).
+Das Sozialhilfeorgan wird durch die Abtretung Forderungsinhaberin mit allen
+Rechten und Pflichten.
+Eine Abtretung von Sozialversicherungsleistungen ist verboten, ausser es
+handelt sich um Nachzahlungen (Art. 22 ATSG). Auch bei der Abtretung
+künftiger Lohnforderungen gibt es gesetzliche Einschränkungen (Art. 325
+OR).
+In vielen Sozialhilfegesetzen wird die Abtretungserklärung als Pflicht der
+unterstützten Person aufgeführt, indem der Anspruch auf wirtschaftliche
+Hilfe von einer solchen Abtretung abhängig gemacht wird.
+
+c)
+
+Abtretung von Gesetzes wegen
+Enthält das kantonale Sozialhilfegesetz eine Bestimmung, die anordnet, dass
+(bestimmte) Forderungen der unterstützten Person auf das
+bevorschussende Sozialhilfeorgan übergehen, dann handelt es sich um eine
+Abtretung von Gesetzes wegen (sog. Legalzession oder Subrogation). Diese
+wird gegenüber dem Schuldner ohne Zustimmung der unterstützten Person
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+wirksam (Art. 166 OR). Damit der Schuldner Kenntnis erhält, sollte das
+Sozialhilfeorgan dem Schuldner die gesetzliche Abtretung umgehend zur
+Kenntnis bringen.
+Auf Bundesebene sind Abtretungen von Gesetzes wegen im Zusammenhang
+mit dem Ehegatten- und Kindesunterhalt sowie der
+Verwandtenunterstützung vorgesehen (D.4). Bevorschusst das
+Sozialhilfeorgan etwa Alimente, dann geht dieser Anspruch nach ZGB von
+Gesetzes wegen auf die Sozialhilfe über.
+d)
+
+Gesetzliches Rückforderungsrecht
+Damit das Sozialhilfeorgan eine Drittauszahlung verlangen kann, ist eine
+entsprechende Grundlage im kantonalen Sozialhilferecht vorausgesetzt
+(Legalzession, allenfalls reicht auch ein eindeutiges Rückforderungsrecht
+gegenüber leistungspflichtigen Dritten). Ohne gesetzliche Grundlage kann
+eine Drittauszahlung nur gestützt auf eine Abtretung des Anspruchs durch
+die unterstützte Person verlangt werden (Art. 164 OR). Dies gilt auch bei
+Nachzahlungen von Sozialversicherungen (Art. 22 Abs. 2 ATSG, Art. 39 BVG),
+wobei in einzelnen Sozialversicherungszweigen eine rechtliche Grundlage
+für die Direktauszahlung an das bevorschussende Sozialhilfeorgan
+geschaffen wurde, worauf sich diese ohne Abtretungsvertrag direkt berufen
+kann:
+
+
+IV-Renten: Art. 85bis IVV (eindeutiges gesetzliches Rückforderungsrecht
+erforderlich)
+
+
+
+Ergänzungsleistungen: Art. 22 Abs. 4 ELV (Bevorschussung erforderlich)
+
+
+
+Leistungen der Arbeitslosenversicherung: Art. 94 Abs. 3 AVIG
+(Bevorschussung und sofortige Anzeige erforderlich)
+
+
+
+Militärversicherung: Art. 10 Abs. 2 MVG (Bevorschussung erforderlich)
+
+e)
+
+Zahlungsanweisung (Art. 466 ff. OR)
+Zur Wirksamkeit einer Zahlungsanweisung ist eine sofortige Anzeige
+gegenüber dem Schuldner erforderlich. Im Unterschied zur Abtretung
+verschafft die Zahlungsanweisung kein direktes Forderungsrecht, ausser der
+Angewiesene bestätigt gegenüber dem Anweisungsempfänger die Annahme
+der Anweisung vorbehaltslos.
+
+f)
+
+Falschauszahlung von Dritten
+Geht eine Zahlung nicht an das Sozialhilfeorgan, obschon eine
+entsprechende Sicherungsmassnahme (Abtretung) ergriffen wurde, kann
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+das Sozialhilfeorgan (im Falle einer Abtretung oder bei Bestehen eines
+gesetzlichen Rückforderungsrechts) vom Schuldner eine erneute, korrekte
+Leistung verlangen. Bei der Zahlungsanweisung hat die Sozialhilfe diese
+komfortable Rechtsposition nicht, ausser der Angewiesene hat die
+vorbehaltslose Annahme erklärt. Falls keine Annahme erfolgte, muss sich
+das Sozialhilfeorgan an die unterstützte Person wenden und das Geld
+gestützt auf die Rückerstattungsbestimmungen zurückfordern.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+Allgemeines
+
+
+Erbschaft während Sozialhilfebezug: Was gilt es zu
+beachten?, Praxisbeispiel ZESO 2/21
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.2.4. Rückerstattungspflichtige Leistungen
+Richtlinien
+
+1
+
+Von der Rückerstattungspflicht erfasst werden individuelle wirtschaftliche
+Unterstützungsleistungen, die nach den Bedürfnissen unterstützter
+Personen bemessen werden.
+
+2
+
+Von der Rückerstattungspflicht nicht erfasst werden Leistungen, die:
+a. zur Förderung der beruflichen und sozialen Integration geleistet wurden
+(EFB, IZU, SIL im Zusammenhang mit Integrationsmassnahmen)
+b. zur Deckung der Prämien für die obligatorische Krankenversicherung
+zusätzlich zur individuellen Prämienverbilligung (IPV) geleistet wurden
+c. aus Gründen einer Behinderung ergänzend zur Gesundheitsversorgung
+der materiellen Grundsicherung geleistet wurden (SIL im Zusammenhang
+mit behinderungsbedingten Gesundheitskosten)
+
+3
+
+Die Leistungen gemäss Abs. 2 sind dann nicht von der Rückerstattungspflicht
+ausgenommen, wenn Sozialhilfe nachträglich mit bevorschussten Leistungen
+verrechnet wird.
+Erläuterungen
+
+a)
+
+Weitere Beispiele für nicht rückerstattungspflichtige Leistungen
+Nicht als individuelle wirtschaftliche Unterstützungsleistungen gelten
+namentlich (vgl. Art. 3 Abs. 2 ZUG):
+
+
+Beiträge mit Subventionscharakter
+
+
+
+gesetzlich oder reglementarisch festgelegte Staats- und
+Gemeindebeiträge an Wohnungs-, Ausbildungs- und
+Versicherungskosten
+
+
+
+die von einem Gemeinwesen anstelle von Versicherten zu leistende
+Mindestbeiträge an obligatorische Versicherungen (insb. AHVMindestbeiträge)
+
+
+
+Verfahrenskosten
+
+
+
+Übersetzungs- und Gutachtenskosten
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+Soziallöhne
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+Allgemeines
+
+
+Rückerstattungspflicht auch für Integrationsmassnahmen?,
+Praxisbeispiel ZESO 1/19
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.2.5. Rückerstattungspflichtige Personen
+Richtlinien
+
+1
+
+Von der Rückerstattungspflicht erfasst werden Personen, die selber
+wirtschaftliche Hilfe bezogen haben. Die Rückerstattungspflicht erstreckt
+sich auch auf Unterstützungsleistungen für Familienangehörige, die zum
+Zeitpunkt der Unterstützung in der gleichen Unterstützungseinheit gelebt
+haben (Ehepartner, eingetragene Partner, Kinder mit Unterhaltsanspruch).
+
+2
+
+Ehepartner und eingetragene Partner sind gestützt auf Unterhalts- und
+Beistandspflichten solidarisch zur Rückerstattung von
+Unterstützungsleistungen verpflichtet, die während der Ehedauer resp. der
+Dauer der eingetragenen Partnerschaft ausgerichtet wurden.
+
+3
+
+Erben sind zur Rückerstattung von Unterstützungsleistungen verpflichtet,
+die zu Lebzeiten an eine verstorbene Person ausgerichtet wurden, soweit sie
+aus dem Nachlass bereichert sind.
+
+4
+
+Nicht zur Rückerstattung verpflichtet sind jene Personen, welche während
+der Minderjährigkeit oder als junge Erwachsene während einer
+Erstausbildung rechtmässig unterstützt wurden.
+Erläuterungen
+
+a)
+
+Alleinerziehende
+Bei der Neuregelung des Kindesunterhaltsrechts per 1. Januar 2017 wurde
+Art. 7 Abs. 2 ZUG so revidiert, dass Kinder, die nicht mit beiden Elternteilen
+zusammenleben, in jedem Fall einen eigenen Unterstützungswohnsitz
+haben. Damit sollte eine Grundlage dafür geschaffen werden, um
+Alleinerziehende von der Pflicht zur Rückerstattung von Sozialhilfeleistungen
+auszunehmen, die für minderjährige Kinder in ihrem Haushalt geleistet
+wurden. Inwiefern diese Ausnahme von der Rückerstattungspflicht aber
+tatsächlich gilt, ist vom kantonalen Sozialhilferecht abhängig.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+b)
+
+Minderjährige
+Die Ausnahme von Minderjährigen oder jungen Erwachsenen in
+Erstausbildung aus der Rückerstattungspflicht bedeutet nicht, dass
+unterhaltspflichtige Eltern ebenfalls ausgenommen wären.
+Unterhaltspflichtige Eltern können zur Rückerstattung von Sozialhilfe
+herangezogen werden, die ihren Kindern ausgerichtet wurde, auch wenn die
+Kinder selber von der Pflicht zur Rückerstattung der betreffenden Leistungen
+ausgenommen sind.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+Minderjährige
+
+
+Auswirkungen des revidierten Rechts zum Kindesunterhalt
+auf die Sozialhilfe, Merkblatt SKOS 2017
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.3.
+
+Falschauszahlungen
+Richtlinien
+
+1
+
+Leistungen, die wegen eines Versehens des Sozialhilfeorgans ohne
+Rechtsgrund ausgerichtet werden, sind wegen unrechtmässigem Bezug
+grundsätzlich rückerstattungspflichtig.
+Erläuterungen
+
+a)
+
+Analoge Anwendung des Bereicherungsrechts
+Fehlt im kantonalen Recht eine Grundlage, um Falschauszahlungen an
+unrechtmässig unterstützte Personen zurückzufordern, können die
+Bestimmungen zur ungerechtfertigten Bereicherung des Privatrechts (Art.
+62ff. OR) analog angewendet werden.
+
+b)
+
+Prüfung der Rückforderung von Falschauszahlungen
+In Fällen, wo die Bereicherung auf Seiten von begünstigten Personen nach
+einer Falschauszahlung noch besteht, ist eine Rückerstattung zu fordern. Mit
+einer Rückforderung muss zudem rechnen, wer einen so hohen Betrag
+überwiesen erhält, dass nicht davon ausgegangen werden kann, dass die
+Auszahlung zu Recht erfolgt ist. Das ist beispielsweise der Fall, wenn die
+Auszahlung von Unterstützungsleistungen wöchentlich anstatt monatlich
+erfolgt.
+Wenn das Sozialhilfeorgan die Falschauszahlung zu einem Zeitpunkt
+bemerkt, in dem die Bereicherung nicht mehr besteht, ist beim Entscheid
+zur Rückforderung zu berücksichtigen, ob die begünstigte Person bei der
+Verwendung der falsch ausbezahlten Gelder gutgläubig war. Von
+Gutgläubigkeit kann dann ausgegangen werden, wenn unredliches,
+moralisch verwerfliches Handeln ausgeschlossen werden kann. Sind diese
+Kriterien erfüllt, sind die Voraussetzungen für eine Rückforderung nicht
+gegeben.
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.4.
+
+Verrechnung von unrechtmässig bezogenen oder
+zweckentfremdeten Leistungen mit laufender
+Unterstützung
+Richtlinien
+
+1
+
+Eine Forderung auf Rückerstattung kann mit der laufenden Unterstützung
+desselben Sozialhilfeorgans ratenweise verrechnet werden.
+
+2
+
+Die Höhe der Verrechnung inklusive einer allfälligen Sanktion darf nicht
+weiter gehen als die maximal zulässige Limite für Leistungskürzungen (30%
+des GBL).
+Erläuterungen
+
+a)
+
+Rechtliche Voraussetzungen zur Verrechnung
+Bei der Verrechnung ist zu berücksichtigen, dass eine Verrechnung nur
+zulässig ist, wenn sich die jeweiligen Gläubiger und Schuldner der
+betreffenden Forderungen entsprechen (vgl. Art. 120 OR). Ein
+Sozialhilfeorgan kann daher nur jene Rückerstattungsansprüche mit
+laufenden Unterstützungsleistungen verrechnen, die ihm selber zustehen. Es
+ist nicht zulässig, dass ein Sozialhilfeorgan bei der laufenden Auszahlung
+Sozialhilfeschulden verrechnet, die gegenüber einem anderen Gemeinwesen
+(z.B. der früheren Unterstützungsgemeinde) oder (bei kantonaler Sozialhilfe)
+dem früheren Unterstützungskanton bestehen.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+E.5.
+
+Verzicht oder Stundung
+Richtlinien
+
+1
+
+In Härtefällen kann auf Gesuch hin:
+a. auf eine Rückforderung ganz oder teilweise verzichtet werden; oder
+b. die Rückerstattungsschuld gestundet werden
+
+2
+
+Ein Härtefall liegt vor, wenn die Rückerstattungsforderung aufgrund der
+gesamten Umstände unbillig oder unter Berücksichtigung der finanziellen
+und persönlichen Situation unverhältnismässig ist.
+Erläuterungen
+
+keine Erläuterungen
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Rückerstattung
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+F.
+F.1.
+
+Auflagen, Sanktionen, Ablehnung und Einstellung
+Auflagen
+Richtlinien
+
+1
+
+Die Ausrichtung wirtschaftlicher Hilfe kann mit Auflagen verbunden werden.
+
+2
+
+Auflagen müssen sich auf eine rechtliche Grundlage stützen und dem Zweck
+der Sozialhilfe dienen. Der Grundsatz der Verhältnismässigkeit ist zu
+beachten.
+Erläuterungen
+
+a)
+
+Rechtliche Grundlagen von Auflagen
+Mit Auflagen kann von unterstützten Personen ein bestimmtes Tun oder
+Unterlassen verlangt werden. So können konkrete Rechte und Pflichten von
+unterstützten Personen individuell ausgestaltet werden. Rechtlich gründen
+sie auf der Verfügung, in welcher der Anspruch auf Unterstützung einer
+Person festgehalten wird.
+Auflagen sind schriftlich zu erlassen und der Rechtsweg hat für deren
+Überprüfung offen zu stehen. Wichtig ist, dass der Grund, der Bestand und
+der Umfang von Auflagen für unterstützte Personen klar ersichtlich sind.
+
+b)
+
+Grundrechtliche Hürden von Auflagen
+Beim Erlass von Auflagen ist zu beachten, dass damit in Grundrechte von
+unterstützten Personen eingegriffen werden kann. Als Beispiele zu nennen
+sind Auflagen zur Durchführung einer gewissen Therapie, oder Auflagen zur
+Begründung oder Auflösung von Vertragsverhältnissen (Miete,
+Krankenkasse).
+Sozialhilfeorgane haben zu respektieren, dass die Rechts- und
+Handlungsfähigkeit von unterstützten Personen grundsätzlich nicht
+eingeschränkt ist. Dies bedeutet insbesondere auch, dass Sozialhilfeorgane
+diese Fähigkeiten nicht ohne weiteres einschränken dürfen (A.4.2). Wo die
+Schutzbereiche von Grundrechten betroffen sind, müssen die Schranken von
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Art. 36 BV berücksichtigt werden. Insbesondere ist eine ausreichende
+gesetzliche Grundlage vorausgesetzt.
+Rechtliche Schwierigkeiten können vermieden werden, wenn beispielsweise
+bei überhöhten Wohnkosten keine Auflage zur Kündigung der überteuerten
+Wohnung ergeht, sondern eine Auflage zur Suche nach einer günstigeren
+Wohnung mit dem Hinweis, dass bei einem Nichtbefolgen die
+berücksichtigten Wohnkosten auf das zulässige Mass reduziert werden.
+c)
+
+Inhaltliche Anforderungen: Zweckmässigkeit und Verhältnismässigkeit
+Auflagen sollen die wirtschaftliche und persönliche Selbstständigkeit fördern
+und/oder die zweckdienliche Verwendung der Sozialhilfegelder
+sicherstellen. Sie sind nach Möglichkeit vom Sozialhilfeorgan mit der
+unterstützten Person gemeinsam auszuhandeln.
+Bei der Konkretisierung der Mitwirkungspflicht ist zu berücksichtigen, dass
+sich die Auflagen in Art und Umfang an den individuellen Ressourcen und
+den persönlichen Verhältnissen der unterstützten Person orientieren. Nicht
+alle unterstützten Personen sind in der Lage, einen aktiven Beitrag zur
+Minderung der Bedürftigkeit zu leisten. Gründe dafür können psychische
+oder körperliche Beeinträchtigungen sein, soweit sie glaubhaft belegt
+werden. Das Ziel der sozialen Existenzsicherung darf in solchen Fällen nicht
+in Frage gestellt werden.
+Neben den individuellen Möglichkeiten sind auch die tatsächlich
+vorhandenen Möglichkeiten zur Erbringung einer bestimmten Gegenleistung
+zu berücksichtigen. Sozialhilfeorgane haben bei Bedarf angemessene
+Angebote zur Verfügung zu stellen (A.3), (C.6.7).
+
+d)
+
+Prüfung von Auflagen
 Bevor eine Auflage erteilt wird, sind folgende Fragen zu klären:
-■ Welcher Zweck wird mit der Auflage verfolgt?
-■ Ist die Auflage geeignet, um den Zweck zu erfüllen?
-■ Weiss die betroffene Person, was von ihr erwartet wird und weshalb?
-■ Ist die Auflage zumutbar? Ist die betroffene Person aufgrund ihrer psychischen und physischen Verfassung sowie unter Berücksichtigung ihrer
-persönlichen Umstände in der Lage, die geforderte Leistung zu erbringen?
-■ Ist die Auflage umsetzbar? Sind die strukturellen Rahmenbedingungen
-gegeben?
-■ Was sagt die betroffene Person? Will sie der Auflage nachkommen? Hat
+
+
+Welcher Zweck wird mit der Auflage verfolgt?
+
+
+
+Ist die Auflage geeignet, um den Zweck zu erfüllen?
+
+
+
+Weiss die betroffene Person, was von ihr erwartet wird und weshalb?
+
+
+
+Ist die Auflage zumutbar? Ist die betroffene Person aufgrund ihrer
+psychischen und physischen Verfassung sowie unter Berücksichtigung
+ihrer persönlichen Umstände in der Lage, die geforderte Leistung zu
+erbringen?
+
+
+
+Ist die Auflage umsetzbar? Sind entsprechende Angebote vorhanden
+und/oder stehen Arbeitsplätze zur Verfügung?
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+Was sagt die betroffene Person? Will sie der Auflage nachkommen? Hat
 sie Einwände?
-■ Haben sich die zuständigen Sozialhilfeorgane mit den Einwänden auseinandergesetzt (Nachvollziehbarkeit), gegebenenfalls die betroffene Person
-zum Beweis aufgefordert? Wurden die Beweise gewürdigt?
-■ Werden gleichgelagerte Fälle gleich behandelt?
 
-Vorgehen bei der Anordnung von Auflagen
-1. 		Art der Auflage festlegen (z.B. Bewerbungen schreiben,Teilnahme an
-einem Arbeits- oder Beschäftigungsprogramm, ärztliche Abklärung
-mit Diagnose bzgl. Arbeitsfähigkeit usw.).
-2.		Prüfung der Gesetzmässigkeit und Verhältnismässigkeit der Auflage,
-Beachtung des Rechtsgleichheitsgebots und des Willkürverbots.
-Auflagen müssen mit dem verfolgten Zweck übereinstimmen, z.B.
-Integration in den ersten Arbeitsmarkt.
-2.1 		Gesetzmässigkeit: Auflagen und Weisungen stellen einen Eingriff in
-das Selbstbestimmungsrecht der bedürftigen Person dar und müssen
-sich deshalb auf eine gesetzliche Grundlage stützen. In der Regel finden sich in den kantonalen Sozialhilfegesetzen zum Thema Auflagen
-offen formulierte Rechtssätze, aufgrund derer dem Sozialhilfeorgan
-SKOS-Richtlinien 12/15
+
 
-H.12–1
+Haben sich die zuständigen Sozialhilfeorgane mit den Einwänden
+auseinandergesetzt (Nachvollziehbarkeit), gegebenenfalls die betroffene
+Person zum Beweis aufgefordert? Wurden die Beweise gewürdigt?
 
-ein Ermessensspielraum zukommt. Damit kann eine dem Einzelfall
-angepasste Auflage formuliert werden, die aber dem Erreichen des
-Gesetzeszweckes dienen muss.
-2.2 		Verhältnismässigkeit: Bei der Anordnung von Auflagen ist der
-Grundsatz der Verhältnismässigkeit zu beachten (Eignung bzw.
-Tauglichkeit, Erforderlichkeit, Angemessenheit).
-2.3 		Rechtsgleichheit: Auflagen müssen dem Gebot der Rechtsgleichheit
-Rechnung tragen (Gleichbehandlung von gleichgelagerten Fällen).
-Das Gleichbehandlungsgebot setzt nicht voraus, dass identische
-Situationen vorliegen, sondern nur, dass die wesentlichen Elemente,
-welche im angewendeten Gesetz verlangt werden, gleich sind.
-2.4		Willkürverbot: Die Anordnung von Auflagen darf nicht willkürlich
-sein. Willkür meint grobe, qualifizierte Unrichtigkeit und bedeutet
-Entscheiden nach Belieben. Ein Willkürakt verletzt elementare
-Gerechtigkeitserwartungen und entzieht sich jeder vernünftigen
-Begründung.
-3. 		Anordnung der Auflage: Die betroffene Person muss die Gelegenheit
-erhalten, sich vorgängig zum Sachverhalt zu äussern. Das zuständige
-Sozialhilfeorgan muss sich mit den Argumenten der betroffenen
-Person auseinandersetzen. Die betroffene Person muss wissen, was
-von ihr verlangt wird und weshalb. Die Auflage muss entsprechend
-den kantonalen verfahrensrechtlichen Vorgaben in einfacher Schriftoder Verfügungsform mitgeteilt und begründet werden. Spätestens
-im Zeitpunkt der Sanktionierung ist zu verfügen und vorgängig das
-rechtliche Gehör zu gewähren.
+
 
-H.12–2
+Werden gleichgelagerte Fälle gleichbehandelt?
+Praxishilfen
 
-SKOS-Richtlinien 12/15
+SKOS-Beratungsforum
+Auflagen, Sanktionen, Ablehnung und Einstellung
+Wirkung von Auflagen
+
+Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/
+BASS 2015
+Inhalte von Auflagen
+
+Unterstützung für Selbständigerwerbende, Merkblatt SKOS
+2021
+
+Berufliche Integration von Minderjährigen – Auflagen und
+Sanktionen Praxisbeispiel ZESO 3/21
+
+Wer muss die überhöhten Wohnkosten bezahlen?,
+Praxisbeispiel ZESO 4/18
+
+Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+Praxisbeispiel ZESO 1/18
+
+Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
+Praxisbeispiel ZESO 1/17
+
+Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes
+Wohnen?, Praxisbeispiel ZESO 4/17
+
+Wohnkosten und Sanktionen bei jungen Erwachsenen,
+Praxisbeispiel ZESO 4/16
+
+Anrechnung zu hoher Wohnkosten bei hängigem IVVerfahren, Praxisbeispiel ZESO 4/15
+
+Keine IV-Rente: Wie verhält sich das Sozialamt?,
+Praxisbeispiel ZESO 4/11
+
+Ist ein Gemeindewechsel bei überhöhten Wohnkosten
+zumutbar?, Praxisbeispiel ZESO 3/11
 
-H.13 Zu Kapitel A.8.3: Einstellung
-von Leistungen
+SKOS-Richtlinien
 
-Gestützt auf die in A.8.3 formulierten Grundsätze ist beim konkreten
-Vorgehen Folgendes zu beachten:
-■ Zunächst hat durch das zuständige Sozialhilfeorgan eine schriftliche
-Auflage zur Aufnahme einer zumutbaren und konkret zur Verfügung
-stehenden Arbeit bzw. zur Geltendmachung eines Rechtsanspruchs zu
-erfolgen, unter Ansetzung einer angemessenen Frist und unter Androhung des Leistungsentzugs bei Nichtbefolgung der Anordnung.
-■ Wird die Auflage gleichwohl nicht erfüllt, so kann nach Abklärung des
+Version vom 1.1.2022
+
+
+
+Darf der Erziehungsstil der Eltern sanktioniert werden?,
+Praxisbeispiel ZESO 1/07
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+F.2.
+
+Sanktionen
+Richtlinien
+
+1
+
+Befolgt eine unterstützte Person die Auflagen nicht oder verletzt sie ihre
+gesetzlichen Pflichten, ist eine verhältnismässige Leistungskürzung zu
+prüfen.
+
+2
+
+Als Sanktion können gekürzt werden:
+a. der GBL um 5 bis 30%
+b. Zulagen für Leistungen (EFB und IZU)
+c. fördernde SIL
+
+3
+
+Die Kürzung ist unter Berücksichtigung des Ausmasses des Fehlverhaltens
+zeitlich auf max. 12 Monate zu befristen. Eine Kürzung von 20% und mehr ist
+auf max. 6 Monate zu befristen. Nach Ablauf der Fristen können Kürzungen
+überprüft und gestützt darauf verlängert werden.
+
+4
+
+Nach Erfüllen der Auflagen sind darauf bezogene Kürzungen in der Regel
+aufzuheben. Bei wiederholtem und schwerwiegendem Fehlverhalten
+können Kürzungen bis zum Ablauf der Fristen fortgeführt werden.
+
+5
+
+Die Auswirkungen einer Kürzung auf Kinder und Jugendliche sind zu
+berücksichtigen.
+
+6
+
+Fallen Sanktion und Rückerstattung zusammen, darf der maximale
+Kürzungsumfang von 30% des GBL nicht überschritten werden.
+Erläuterungen
+
+a)
+
+Begründung von Sanktionen
+Bevor eine Leistungskürzung als Sanktion angeordnet wird, ist zu prüfen, ob:
+
+
+das Fehlverhalten eine Kürzung rechtfertigt;
+
+
+
+der betroffenen Person bekannt war, welches Verhalten erwartet wird
+und dass die Nichtbefolgung zu einer Kürzung führen kann;
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+
+
+die betroffene Person relevante Gründe für ihr Verhalten vorbringen
+kann.
+
+Jede Sanktion ist individuell in Bezug auf die Verhältnismässigkeit zu prüfen.
+Diese gebietet ein differenziertes, fallspezifisches Vorgehen. Die Kürzung hat
+sowohl in persönlicher als auch in sachlicher und zeitlicher Hinsicht in einem
+angemessenen Verhältnis zum Fehlverhalten zu stehen:
+
+
+Die Auswirkungen auf mitbetroffene Personen einer
+Unterstützungseinheit – insbesondere Kinder und Jugendliche – sind zu
+berücksichtigen;
+
+
+
+Das Ausmass des Fehlverhaltens ist bei der Bestimmung des
+Kürzungsumfangs zu beachten. Die maximale Kürzung von 30% des
+Grundbedarfes für den Lebensunterhalt ist nur bei wiederholtem oder
+schwerwiegendem Fehlverhalten zulässig.
+
+Ein Grund für die Notwendigkeit einer sorgfältigen Prüfung angemessener
+Sanktionen besteht in der knappen Bemessung der Sozialhilfe. Das von der
+Sozialhilfe garantierte soziale Existenzminimum liegt sowohl unter
+demjenigen für die Bemessung von Ergänzungsleistungen zu AHV und IV, als
+auch unter dem von der Konferenz der Betreibungs- und Konkursbeamten
+der Schweiz für die Berechnung des betreibungsrechtlichen
+Existenzminimums empfohlenen Grundbetrag. Die Sozialhilfe darf deshalb
+nur in begründeten Fällen und zeitlich befristet um einen bestimmten
+Prozentsatz unterschritten werden.
+b)
+
+Berücksichtigung von Kindern und Jugendlichen
+Die Interessen von Personen in einer Unterstützungseinheit, die durch eine
+Kürzung indirekt mitbetroffen werden, sind zu berücksichtigen. Konkret
+können dies Ehepartner, eingetragene Partner oder Kinder der
+sanktionierten Person sein.
+Mit Blick auf die grundrechtlichen Garantien von Kindern und Jugendlichen
+auf besonderen Schutz ihrer Unversehrtheit und auf Förderung ihrer
+Entwicklung (Art. 11 BV) ist ihr Bedarf von der Kürzung grundsätzlich
+auszunehmen.
+
+c)
+
+Sanktionen bei Personen mit reduziertem Grundbedarf
+Bei Sanktionen wird jeweils an dem für die betreffende Person geltenden
+Grundbedarf angeknüpft. Hat jemand einen reduzierten Grundbedarf (z.B.
+junge Erwachsene oder Personen in stationären Einrichtungen, vgl. (C.3.2)),
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+dann ist eine Sanktion von diesem bereits reduzierten Betrag aus zu
+rechnen. Weil die materielle Grundsicherung für betroffene Personen
+dadurch stark eingeschränkt werden kann, ist hinsichtlich Umfangs und
+zeitlicher Befristung der Sanktionen besonderes Augenmass geboten.
+d)
+
+Sanktion und Verrechnung
+Eine Leistungskürzung als Sanktion muss klar von einer Verrechnung von
+Sozialhilfeleistungen im Rahmen der Rückerstattungspflicht unterschieden
+werden. Fallen die beiden Einschnitte zusammen, muss der maximale
+Kürzungsrahmen berücksichtigt werden. Die Richtlinien zum Umfang sind
+daher zu berücksichtigen.
+
+e)
+
+Verhältnis zum Strafrecht
+Der Nachweis von Betrug, unrechtmässigem Leistungsbezug und weiteren
+Delikten im Bereich der Sozialhilfe kann mit der Feststellung einhergehen,
+dass eine Bedürftigkeit nicht mehr erwiesen ist. Dies bietet eine Grundlage
+zur Leistungseinstellung. Wo eine Bedürftigkeit trotz laufendem
+Strafverfahren oder gar einer Verurteilung nach wie vor nachgewiesen
+werden kann, ist eine Leistungseinstellung nicht möglich.
+
+Praxishilfen
+
+SKOS-Beratungsforum
+Auflagen, Sanktionen, Ablehnung und Einstellung
+Voraussetzungen
+
+Rückerstattung verlangen und gleichzeitig kürzen: Geht
+das?, Praxisbeispiel ZESO 1/11
+
+Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen
+SKOS 2010
+Sanktionswürdige Pflichtverletzungen
+
+Wohnkosten und Sanktionen bei jungen Erwachsenen,
+Praxisbeispiel ZESO 4/16
+
+Darf der Erziehungsstil der Eltern sanktioniert werden?,
+Praxisbeispiel ZESO 1/07
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+Schnittstellen zum Strafrecht
+
+Umsetzung der Ausschaffungsinitiative, Merkblatt
+SKOS 2016
+
+Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt
+SKOS/SODK/KKJPD 2015
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+F.3.
+
+Ablehnung und Einstellung von Leistungen
+Richtlinien
+
+Ablehnung von Leistungen
+1
+
+Auf ein Gesuch um Unterstützung wird nicht eingetreten, wenn die
+Bedürftigkeit nicht ausreichend nachgewiesen ist.
+
+2
+
+Ergibt die Sachverhaltsabklärung keine Bedürftigkeit, wird das Gesuch
+abgewiesen.
+(Teil-)Einstellung von Leistungen
+
+3
+
+Die teilweise oder vollumfängliche Einstellung von Leistungen ist zulässig,
+wenn:
+a. die Bedürftigkeit während der laufenden Unterstützung nicht mehr
+nachgewiesen ist
+b. die unterstützte Person in Kenntnis der Konsequenzen eine ihr mögliche,
+zumutbare und konkret zur Verfügung stehende Arbeit nicht annimmt
+c. sich die unterstützte Person weigert, einen ihr zustehenden,
+bezifferbaren und durchsetzbaren Rechtsanspruch auf
+Unterhaltsbeiträge oder ein Ersatzeinkommen geltend zu machen; oder
+d. sich die unterstützte Person weigert, Vermögenswerte innerhalb einer
+angemessenen Frist zu verwerten
+
+4
+
+Das Einstellen von Leistungen ist nur bei Verletzung der Subsidiarität
+zulässig und kann nicht als Sanktion verfügt werden. Die
+Verhältnismässigkeit und Interessen von Personen einer
+Unterstützungseinheit – insbesondere Kinder und Jugendliche – sind zu
+berücksichtigen.
+Erläuterungen
+
+a)
+
+Ablehnen von Leistungen
+Bei unvollständigem Gesuch sind Personen zum Nachreichen von fehlenden
+Unterlagen aufzufordern, die zur Bedarfsbemessung notwendig sind. Es ist
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
+
+zu würdigen, wenn sich gewisse Unterlagen nicht oder nur erschwert
+beschaffen lassen.
+Sind Hilfesuchende aufgrund persönlicher Einschränkungen objektiv nicht in
+der Lage, ihre Mitwirkungspflichten selbstständig wahrzunehmen, sind sie
+vom Sozialhilfeorgan bei der Beschaffung der Unterlagen zu unterstützen.
+Wenn eine gesuchstellende Person sich weigert, die zur Bedarfsbemessung
+nötigen und zumutbaren Angaben und Unterlagen vorzulegen, obwohl sie
+dazu ermahnt und über die Konsequenzen schriftlich informiert wurde, kann
+ein allfälliger Anspruch auf Sozialhilfeleistungen durch das Sozialhilfeorgan
+nicht geprüft werden. In diesem Falle ist ein Nichteintretensentscheid zu
+fällen.
+b)
+
+Vorgehen beim Einstellen von Leistungen
+Bei der (Teil-)Einstellung von Sozialhilfeleistungen wegen Verletzung der
+Subsidiarität oder mangels Nachweises der Bedürftigkeit sind folgende
+Punkte zu beachten:
+
+
+Zunächst hat durch das zuständige Sozialhilfeorgan eine schriftliche
+Auflage zu erfolgen (Annahme Erwerbstätigkeit, Nachweis Bedürftigkeit,
+etc.), unter Ansetzung einer angemessenen Frist und unter Androhung
+des Leistungsentzugs bei Nichtbefolgung der Anordnung.
+
+
+
+Wird die Auflage gleichwohl nicht erfüllt, so kann nach Abklärung des
 Sachverhaltes und Einräumung des rechtlichen Gehörs (Anhörung der
-betroffenen Person) eine gänzliche oder teilweise Einstellung von Sozialhilfeleistungen erfolgen.
-■ Die Einstellung von Leistungen ist in einer anfechtbaren Verfügung mitzuteilen. Die aufschiebende Wirkung kann nur in Ausnahmefällen gemäss
-kantonalem Verfahrensrecht entzogen werden.
-■ Auch nachdem ein solcher Leistungsentzug rechtskräftig geworden ist,
+betroffenen Person) eine gänzliche oder teilweise Einstellung von
+Sozialhilfeleistungen erfolgen.
+
+
+
+Die Einstellung von Leistungen ist in einer anfechtbaren Verfügung
+mitzuteilen. Die aufschiebende Wirkung kann nur in Ausnahmefällen
+gemäss kantonalem Verfahrensrecht entzogen werden.
+
+
+
+Auch nachdem ein solcher Leistungsentzug rechtskräftig geworden ist,
 muss die betroffene Person bei veränderter Situation die Möglichkeit
 haben, ein neues Unterstützungsgesuch zu stellen und den Anspruch auf
 Sozialhilfe wieder prüfen zu lassen; darauf ist im Einstellungsentscheid
 hinzuweisen.
+Praxishilfen
 
-SKOS-Richtlinien 12/12
+SKOS-Beratungsforum
+Auflagen, Sanktionen, Ablehnung und Einstellung
 
-H.13–1
+SKOS-Richtlinien
 
-SKOS-Richtlinien 12/12
+Version vom 1.1.2022
 
-Notizen
+Fehlende Bedürftigkeit, Verletzung der Subsidiarität
+
+Unterstützung für Selbständigerwerbende, Merkblatt SKOS
+2021
+
+Erbschaft während Sozialhilfebezug: Was gilt es zu
+beachten?, Praxisbeispiel ZESO 2/21
+
+Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+Praxisbeispiel ZESO 1/18
+
+Unregelmässige Einkommen: Wann ist die
+Sozialhilfeablösung möglich?, Praxisbeispiel ZESO 1/14
+
+Liegenschaften im In - und Ausland, Merkblatt SKOS 2012
+Fehlende sachliche Zuständigkeit
+
+Opferhilfe und Sozialhilfe – welche Zuständigkeiten gelten?,
+Praxisbeispiel ZESO 3/19
+
+Opferhilfe und Sozialhilfe, Merkblatt SKOS/SODK 2018
+Fehlende örtliche Zuständigkeit
+
+Wie lange muss die Sozialhilfe bei einem Auslandaufenthalt
+bezahlen?, Praxisbeispiel ZESO 1/21
+
+Welche Gemeinde ist für Wochenaufenthalter zuständig?,
+Praxisbeispiel ZESO 2/18
+
+Negative Kompetenzkonflikte im interkantonalen Bereich,
+Merkblatt SKOS 2012
+Verfahren
+
 
-Notizen
+Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen
 
-Notizen
+SKOS 2010
+
 
-Notizen
+Medizinische Nothilfe / Finanzierungsfragen bei
+Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+Rechtsmissbrauch
+
+Wer bezahlt, wenn die Altersrente nicht reicht?,
+Praxisbeispiel ZESO 2/16
+Einschränkungen Migrationsbereich
+
+Unterstützung ausländischer Personen aus Drittstaaten,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem EU/EFTA-Raum,
+Merkblatt SKOS 2019
+
+Unterstützung von Personen aus dem Asyl- und
+Flüchtlingsbereich, Merkblatt SKOS 2019
 
-Notizen
+SKOS-Richtlinien
 
-Notizen
+Version vom 1.1.2022
+
+G.
+G.1.
+
+Weitere Inhalte der Handbücher
+Weitere Inhalte der Handbücher
+Richtlinien
+
+Siehe Spalte «Handbücher»
+Erläuterungen
+
+Praxishilfen
+
+SKOS-Richtlinien
+
+Version vom 1.1.2022
