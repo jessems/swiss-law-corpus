@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/213304/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les communes (LCo)
-du 16.03.1998 (état au 01.11.2020)
+du 16.03.1998 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -148,15 +148,13 @@ le cadre d’une votation sur le contrat de fusion.
 Le contrat de fusion contient les dispositions nécessaires à la mise en œuvre
 de la fusion. Il prévoit, notamment,
 a
-b
-c
-d
-e
-
 la date de la fusion,
+b
 le nom et les frontières de la nouvelle commune,
+c
 les grandes lignes de l’organisation de la nouvelle commune,
-la prise de décision sur le premier budget de la nouvelle commune,
+d * la prise de décision sur le premier budget de la nouvelle commune,
+e
 la prise de décision sur un éventuel règlement de fusion (art. 4f).
 3
 En cas de fusion par combinaison, il règle en outre
@@ -257,7 +255,7 @@ d’autorisation de dépenses du peuple sont déléguées au Grand Conseil.
 
 L’éventuelle contribution exceptionnelle est octroyée en plus de l’aide financière au sens de la loi du 25 novembre 2004 sur l’encouragement des fusions
 de communes (loi sur les fusions de communes, LFCo) 1) et est portée à la
-charge du compte de fonctionnement.
+charge du compte de résultats. *
 
 1.2 Coopération intercommunale
 Art. 5
@@ -934,70 +932,74 @@ vice à temps.
 Quiconque contrevient à l’obligation de contester sans délai perd le droit de
 recourir ultérieurement contre les élections et arrêtés concernés.
 
-1.3a Feuilles officielles d'avis *
-Art. 49b * Principe
+1.3a Communications officielles *
+Art. 49b * Principes *
 1
-Les feuilles officielles d’avis sont les organes de publication officiels des communes.
+Les organes de publication officiels pour les communications officielles des
+communes sont *
+a * les feuilles officielles d’avis pour la forme imprimée,
+b * la plateforme de publication accessible par Internet pour la forme électronique.
 2
+Les communes municipales et les communes mixtes recourent à un organe
+de publication officiel, conformément à l’alinéa 1, en désignant leur feuille officielle d’avis (lit. a) ou la plateforme de publication (lit. b) ou encore les deux organes comme organes de publication officiels. *
+3
 
-La publication des feuilles officielles d’avis incombe aux communes municipales et aux communes mixtes.
-Art. 49c * Désignation et périmètre de diffusion des feuilles officielles d’avis
-1
-Chaque commune municipale et chaque commune mixte désigne une feuille
-officielle d’avis en tant qu’organe de publication officiel.
-2
+Si la publication a lieu dans les deux organes de publication officiels, la communication sous forme imprimée fait foi. *
+4
 
-Les organes de publication officiels des communes bourgeoises et des corporations bourgeoises sont les feuilles officielles d’avis désignées par les communes municipales et les communes mixtes correspondantes.
+La publication supplémentaire des communications officielles dans d’autres
+organes de publication est admissible, mais non déterminante. *
 
 170.11
 
 18
 
-3
+5
 
-Les organes de publication officiels des paroisses et des paroisses générales
-des Eglises nationales, des syndicats de communes, des sections de communes, des corporations de digues et des conférences régionales sont les
-feuilles officielles d’avis désignées par les communes municipales et les communes mixtes dans le périmètre concerné.
-4
-
-Plusieurs communes sises dans une même région administrative peuvent publier conjointement une seule feuille officielle d’avis.
-Art. 49d * Forme
+Les communications officielles des autres collectivités de droit communal au
+sens de l’article 2, alinéa 1 ont lieu dans l’organe de publication officiel déterminant pour le périmètre concernant les communes municipales et les communes
+mixtes. La parution supplémentaire dans l’autre organe de publication officiel et
+d’autres organes de publication est admise. *
+Art. 49c * Effet de la publication et consultation *
 1
-Les feuilles officielles d’avis sont publiées sous forme imprimée.
+Le contenu des communications officielles qui paraît dans les organes de publication officiels est réputé connu. *
 2
 
-Elles peuvent en outre être publiées sous forme électronique. La version imprimée fait foi.
+Les communes veillent à ce que toute personne puisse consulter gratuitement les communications officielles qu’elles ont publiées pendant l’année en
+cours et l’année précédente. *
+3–4
+
+…*
+
+1.3a.1 Feuilles officielles d'avis *
+Art. 49d * Publication et distribution *
+1
+La publication des feuilles officielles d’avis incombe aux communes municipales et aux communes mixtes. *
+2
+
+Les communes municipales et les communes mixtes peuvent publier conjointement une seule feuille officielle d’avis pour plusieurs communes d'une même
+région administrative. *
+3
+
+Les feuilles officielles d’avis peuvent contenir, en plus de la partie officielle,
+une partie non officielle. *
+4
+
+Elles sont envoyées gratuitement à toutes les entreprises et à tous les ménages du périmètre de diffusion, exception faite des appartements de vacances ou des résidences secondaires. Elles peuvent aussi être diffusées sous
+forme d’encarts volants insérés dans des quotidiens ou des hebdomadaires. *
 Art. 49e * Partie officielle
 1
 La partie officielle ne peut contenir que des communications officielles des
 autorités au sens de l’article 2 de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA)1), des autorités des Eglises nationales ainsi
-que des autorités fédérales.
+juridiction administratives (LPJA)1) et des autorités fédérales. *
 2
 
-Le contenu des communications officielles publiées dans les feuilles officielles
-d’avis est réputé connu.
+…*
+
 3
 
 Les organismes responsables des feuilles officielles d’avis règlent la question
 des frais de publication des communications officielles des communes.
-4
-
-Les communications officielles des autorités des Eglises nationales, du canton et de la Confédération sont publiées à titre onéreux. Les réglementations
-dérogatoires des organismes responsables des feuilles officielles d’avis sont
-réservées.
-Art. 49f * Partie non officielle
-1
-Les feuilles officielles d’avis peuvent contenir une partie non officielle qui doit
-être clairement séparée de la partie officielle.
-2
-
-Les contributions rédactionnelles et commentaires formateurs d'opinion ainsi
-que les annonces et autres contributions qui mettent en danger l’ordre public,
-sont discriminatoires ou portent atteinte à la morale sont exclus.
-3
-
-Les contributions des communes qui servent à l’accomplissement de leur devoir d’information au sens de la loi sur l’information du public sont admises.
 1)
 
 RSB 155.21
@@ -1008,29 +1010,39 @@ RSB 155.21
 
 4
 
-Les organismes responsables des feuilles officielles d’avis déterminent les
-frais de publication dans la partie non officielle.
-Art. 49g * Obligation de diffusion, accessibilité, conservation
+Les communications officielles des autorités des Eglises nationales, du canton et de la Confédération sont publiées à titre onéreux. Les réglementations
+dérogatoires des organismes responsables des feuilles officielles d’avis sont
+réservées.
+Art. 49f * Partie non officielle
 1
-Les feuilles officielles d’avis sont envoyées gratuitement à toutes les entreprises et à tous les ménages du périmètre de diffusion, exception faite des appartements de vacances ou des résidences secondaires.
+La partie non officielle doit être clairement séparée de la partie officielle. *
 2
 
-Les communes veillent à ce que toute personne puisse consulter gratuitement les communications officielles qu’elles ont publiées dans les feuilles officielles d’avis pendant l’année en cours et l’année précédente.
+Les contributions et les commentaires formateurs d'opinion ainsi que les annonces et autres contributions qui mettent en danger l’ordre public, sont discriminatoires ou portent atteinte à la morale sont exclus. *
 3
 
-Les communes municipales et les communes mixtes désignent les services
-tenus de conserver durablement les parties officielles des feuilles officielles
-d’avis les concernant.
-Art. 49h * Diffusion et encarts
+Les contributions des autorités communales qui servent à l’accomplissement
+de leur devoir d’information au sens de la loi du 2 novembre 1993 sur l’information du public (loi sur l’information; LIn)2) sont admises. *
+4
+
+Les organismes responsables des feuilles officielles d’avis déterminent les
+frais de publication dans la partie non officielle.
+Art. 49g *
+
+…
+
+Art. 49h * Encarts *
 1
-Les feuilles officielles d’avis peuvent être diffusées sous forme d’encarts volants insérés dans des quotidiens ou des hebdomadaires. L’article 49g, alinéa
-1 est applicable par analogie.
+Les feuilles officielles d’avis peuvent contenir des encarts volants. *
 2
 
-Les feuilles officielles d’avis peuvent contenir des encarts volants. Ces encarts sont régis par les mêmes règles que la partie non officielle des feuilles of ficielles d’avis conformément à l’article 49f, alinéa 2. Les contributions des
-communes qui servent à l’accomplissement de leur devoir d’information au
-sens de la loi sur l’information du public, ainsi que les cahiers consacrés à la
-culture, sont admis.
+Ces encarts sont régis par les mêmes règles que la partie non officielle des
+feuilles officielles d’avis conformément à l'article 49f, alinéas 2 et 3. *
+
+1.3a.2 Plateforme de publication accessible par Internet *
+Art. 49i *
+1
+Les communications officielles sous forme électronique ont lieu sur une plateforme de publication accessible par Internet. Les communes désignent les plateformes et visent une solution uniforme au niveau cantonal.
 
 1.4 Compétences législatives
 Art. 50
@@ -1042,15 +1054,18 @@ l'accomplissement de leurs tâches dans les limites du droit supérieur.
 
 Les actes législatifs édictés par le corps électoral et le parlement communal
 sont appelés règlements.
-3
+2)
 
-Les actes législatifs édictés par le conseil communal ou les organes qui lui
-sont subordonnés sont appelés ordonnances.
+RSB 107.1
 
 170.11
 
 20
 
+3
+
+Les actes législatifs édictés par le conseil communal ou les organes qui lui
+sont subordonnés sont appelés ordonnances.
 Art. 51
 Règlement d'organisation
 1
@@ -1098,16 +1113,17 @@ Examen préalable
 1
 Le règlement d'organisation est soumis au service cantonal compétent pour
 examen préalable qui ne donne lieu à la perception d'aucun émolument. *
+
+21
+
+170.11
+
 2
 
 Les actes législatifs ne requérant pas l'approbation du canton peuvent être
 soumis au service cantonal compétent en vue d'un examen préalable dont les
 coûts sont facturés en fonction du temps requis. *
-
-21
 3
-
-170.11
 
 …*
 
@@ -2147,13 +2163,11 @@ Art. 146 * 2. Compétences
 1
 L'assemblée régionale est seule compétente pour
 a
-b
-c
-d
-
 les objets mentionnés dans la législation spéciale,
-l'approbation du budget, du compte annuel et des crédits d'engagement,
+b * l'approbation du budget, des comptes annuels et des crédits d'engagement,1)
+c
 l'élection du directoire, des commissions et de l'organe de contrôle,
+d
 la constitution du secrétariat, sauf disposition contraire du règlement d'organisation.
 2
 Elle adopte à l’intention des communes les règlements concernant la délégation d’autres tâches à la conférence régionale ou à une sous-conférence. *
@@ -2188,15 +2202,20 @@ dispositions de la législation spéciale sont réservées.
 
 Le mandat d’un représentant ou d’une représentante d’une commune au sein
 d’une commission prend fin si la personne concernée quitte ses fonctions communales ou transfère son domicile dans une commune située hors du périmètre de la conférence régionale. *
-4
 
-Le transfert de compétences décisionnelles aux commissions requiert une
-base dans le règlement d'organisation.
+1)
+
+Rectifiée par la Commission de rédaction le 1 er juillet 2022 en application de l’article 25 de la loi
+sur les publications officielles.
 
 41
 
 170.11
 
+4
+
+Le transfert de compétences décisionnelles aux commissions requiert une
+base dans le règlement d'organisation.
 5
 
 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à des tiers (représentations du canton et des régions
@@ -2237,6 +2256,8 @@ a
 b
 c
 
+1)
+
 Si un arrêté de l'assemblée régionale sur une affaire concernant principalement le Jura bernois ne réunit pas la majorité des voix exprimées par
 les communes du Jura bernois, il est possible de demander qu'une autre
 réglementation soit soumise au vote.
@@ -2245,28 +2266,25 @@ Jura bernois au moins doivent demander avant le vote que les voix soient
 comptées séparément.
 La nouvelle décision est arrêtée à la majorité des voix représentées.
 
-Art. 149 * Votation populaire régionale
-1
-Font l'objet d’une votation populaire régionale
-a
-b
-1)
-
-la création et la dissolution d'une conférence régionale,
-les référendums ayant abouti, et
 RSB 631.1
 
 170.11
 
 42
 
+Art. 149 * Votation populaire régionale
+1
+Font l'objet d’une votation populaire régionale
+a
+b
 c
 
+la création et la dissolution d'une conférence régionale,
+les référendums ayant abouti, et
 les initiatives.
+2
 Les votations sur les objets mentionnés à l'alinéa 1 ont lieu à la majorité des
 votants et à la majorité des communes concernées.
-2
-
 Art. 150 * Référendum populaire et référendum des autorités
 1
 Dans les 90 jours à compter de la publication, deux pour cent du corps électoral ou dix pour cent des communes du périmètre concerné peuvent exiger une
@@ -2304,6 +2322,11 @@ contenir une clause de retrait exempte de réserve ainsi que le nom des personne
 
 Les initiatives doivent être déposées au secrétariat six mois au plus tard
 après le début de la collecte de signatures.
+
+43
+
+170.11
+
 5
 
 Le directoire invalide toute initiative contraire à la loi ou irréalisable après
@@ -2311,11 +2334,6 @@ avoir entendu le comité d'initiative.
 6
 
 Le corps électoral est appelé à se prononcer sur les initiatives valables lorsqu'elles portent sur la dissolution d’une conférence régionale ou que l'assemblée régionale les a rejetées.
-
-43
-
-170.11
-
 Art. 152 * Disposition commune
 1
 L'assemblée régionale traite les référendums et les initiatives ayant abouti.
@@ -2354,6 +2372,10 @@ Les conférences régionales gèrent leurs finances conformément aux dispositio
 
 Le directoire est responsable de la gestion financière.
 
+170.11
+
+44
+
 3
 
 Les comptes sont vérifiés par un organe de contrôle indépendant. L’article 37,
@@ -2361,11 +2383,6 @@ alinéa 2 est applicable par analogie. *
 Art. 155 * Financement et répartition des coûts
 1
 Les frais administratifs liés à la gestion d'une conférence régionale sont répartis entre les communes membres en fonction de leur importance démographique.
-
-170.11
-
-44
-
 2
 
 L’importance démographique est déterminée en application des articles 7 et 9
@@ -2394,14 +2411,18 @@ La conférence régionale répond de ses engagements sur sa fortune. La responsa
 
 En cas de liquidation d'une conférence régionale, les communes membres répondent solidairement des engagements existant au moment de la dissolution.
 3
+4
 
 La liquidation incombe au directoire.
-
-4
 
 Tout excédent de fortune ou de dettes est réparti entre les communes au pro
 rata des contributions qu'elles ont versées (art. 155, al. 1) au cours des deux
 dernières années.
+
+45
+
+170.11
+
 Art. 158 * Surveillance
 1
 Les conférences régionales sont placées sous la surveillance du canton.
@@ -2412,10 +2433,6 @@ moins que des dispositions spéciales ne l’attribuent à d’autres services c
 3
 
 Les articles 85 ss sont applicables par analogie.
-
-45
-
-170.11
 
 Art. 158a *
 1
@@ -2458,9 +2475,15 @@ Il édicte en particulier des prescriptions
 de procédure sur la formation et la suppression de communes, de même
 que sur les modifications territoriales,
 b * de procédure sur la protection des minorités,
+
+170.11
+
+46
+
 c
-sur la gestion financière des communes,
 d
+
+sur la gestion financière des communes,
 concernant la surveillance des communes et la coopération intercommunale,
 e
 sur la publication des actes législatifs communaux,
@@ -2469,13 +2492,7 @@ concernant le pouvoir répressif des communes,
 g
 concernant les compétences et les particularités de groupements composés de communes de plusieurs cantons,
 h* …
-
-170.11
-
-46
-
 3
-
 Il peut déléguer sa compétence législative selon l'alinéa 2, lettre c en totalité
 ou en partie à la Direction de l’intérieur et de la justice. *
 Art. 162
@@ -2509,23 +2526,6 @@ Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 a
 b
-c
-d
-e
-f
-
-loi du 20 mai 1973 sur les communes,
-loi du 13 décembre 1990 sur les finances des communes,
-loi du 10 octobre 1853 concernant la classification judiciaire des biens
-communaux,
-décret du 16 février 1977 sur la fusion de petites communes,
-décret du 12 septembre 1985 sur la protection des minorités,
-décret du 9 janvier 1919 concernant le pouvoir répressif des communes.
-
-Art. 164
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 1)
 2)
 3)
@@ -2537,6 +2537,8 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 8)
 9)
 
+loi du 20 mai 1973 sur les communes,
+loi du 13 décembre 1990 sur les finances des communes,
 Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
 RSB 432.210
 RSB 823.1
@@ -2551,10 +2553,36 @@ RSB 107.1
 
 170.11
 
+c
+
+loi du 10 octobre 1853 concernant la classification judiciaire des biens
+communaux,
+décret du 16 février 1977 sur la fusion de petites communes,
+décret du 12 septembre 1985 sur la protection des minorités,
+décret du 9 janvier 1919 concernant le pouvoir répressif des communes.
+
+d
+e
+f
+
+Art. 164
+Entrée en vigueur
+1
+Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+
 T1 Disposition transitoire de la modification du 21.03.2018 *
 Art. T1-1 *
 1
 La modification des articles 126, alinéas 1 et 2 et 129, alinéa 1 ne sont applicables qu'au 1er janvier 2020.
+
+T2 Disposition transitoire de la modification du 08.12.2021 *
+Art. T2-1 *
+1
+Pour les communes qui, au 1 er janvier 2023, publient conjointement une
+feuille officielle d’avis à l’intérieur de la même région administrative, la présente
+modification est applicable au plus tôt au 1 er janvier 2025 à moins que l’organe
+compétent de l’organisation de la feuille d’avis conjointe ne décide, à la majorité, comme cela serait requis pour la dissolution de l'organisation concernée,
+que les communes affiliées peuvent déjà mettre en œuvre la présente modification avant cette date.
 
 Berne, 16 mars 1998
 
@@ -3498,12 +3526,84 @@ Décision
 02.09.2020
 02.09.2020
 02.09.2020
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
 
 52
 Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -3514,14 +3614,122 @@ Référence ROB
 Art. 116 al. 3
 Art. 161 al. 2, b
 Art. 161 al. 3
+Art. 4e al. 2, d
+Art. 4l al. 3
+Titre 1.3a
+Art. 49b
+Art. 49b al. 1
+Art. 49b al. 1, a
+Art. 49b al. 1, b
+Art. 49b al. 2
+Art. 49b al. 3
+Art. 49b al. 4
+Art. 49b al. 5
+Art. 49c
+Art. 49c al. 1
+Art. 49c al. 2
+Art. 49c al. 3
+Art. 49c al. 4
+Titre 1.3a.1
+Art. 49d
+Art. 49d al. 1
+Art. 49d al. 2
+Art. 49d al. 3
+Art. 49d al. 4
+Art. 49e al. 1
+Art. 49e al. 2
+Art. 49f al. 1
+Art. 49f al. 2
+Art. 49f al. 3
+Art. 49g
+Art. 49h
+Art. 49h al. 1
+Art. 49h al. 2
+Titre 1.3a.2
+Art. 49i
+Art. 146 al. 1, b
+Titre T2
+Art. T2-1
 
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
 
 20-091
 20-091
 20-091
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
 
 53
 
@@ -3550,12 +3758,14 @@ Art. 4c
 Art. 4c al. 2
 Art. 4d
 Art. 4e
+Art. 4e al. 2, d
 Art. 4f
 Art. 4g
 Art. 4h
 Art. 4i
 Art. 4k
 Art. 4l
+Art. 4l al. 3
 Art. 7 al. 1, c
 Art. 10 al. 2, d
 Art. 10 al. 2, e
@@ -3571,8 +3781,6 @@ Art. 35 al. 4
 Art. 35 al. 5
 Art. 37 al. 1, d
 Art. 37 al. 2
-Titre 1.3.9
-Art. 47 al. 2
 
 16.03.1998
 17.06.2007
@@ -3592,12 +3800,14 @@ Art. 47 al. 2
 21.03.2018
 23.09.2012
 23.09.2012
+08.12.2021
 23.09.2012
 23.09.2012
 23.09.2012
 23.09.2012
 23.09.2012
 23.09.2012
+08.12.2021
 17.06.2007
 23.06.2004
 23.06.2004
@@ -3612,8 +3822,6 @@ Art. 47 al. 2
 23.06.2004
 23.06.2004
 08.09.2005
-08.09.2005
-10.04.2008
 08.09.2005
 
 Entrée en vigueur
@@ -3635,12 +3843,14 @@ Entrée en vigueur
 01.10.2018
 01.01.2013
 01.01.2013
+01.01.2023
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2023
 01.01.2008
 01.05.2005
 01.05.2005
@@ -3655,8 +3865,6 @@ Entrée en vigueur
 01.05.2005
 01.05.2005
 01.01.2007
-01.01.2007
-01.01.2009
 01.01.2007
 
 Modification
@@ -3681,15 +3889,10 @@ introduit
 modifié
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
-modifié
-modifié
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -3700,9 +3903,14 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 introduit
-modifié
-modifié
+introduit
+introduit
+introduit
 modifié
 
 98-57
@@ -3723,12 +3931,14 @@ modifié
 18-062
 12-83
 12-83
+22-062
 12-83
 12-83
 12-83
 12-83
 12-83
 12-83
+22-062
 07-103
 05-14
 05-14
@@ -3744,8 +3954,6 @@ modifié
 05-14
 06-39
 06-39
-08-109
-06-39
 
 170.11
 
@@ -3755,17 +3963,244 @@ Elément
 
 Décision
 
+Titre 1.3.9
+Art. 47 al. 2
 Art. 47 al. 2, a
 Art. 47 al. 2, b
 Art. 49a
 Titre 1.3a
+Titre 1.3a
 Art. 49b
+Art. 49b
+Art. 49b al. 1
+Art. 49b al. 1, a
+Art. 49b al. 1, b
+Art. 49b al. 2
+Art. 49b al. 3
+Art. 49b al. 4
+Art. 49b al. 5
 Art. 49c
+Art. 49c
+Art. 49c al. 1
+Art. 49c al. 2
+Art. 49c al. 3
+Art. 49c al. 4
+Titre 1.3a.1
 Art. 49d
+Art. 49d
+Art. 49d al. 1
+Art. 49d al. 2
+Art. 49d al. 3
+Art. 49d al. 4
 Art. 49e
+Art. 49e al. 1
+Art. 49e al. 2
 Art. 49f
+Art. 49f al. 1
+Art. 49f al. 2
+Art. 49f al. 3
+Art. 49g
 Art. 49g
 Art. 49h
+Art. 49h
+Art. 49h al. 1
+Art. 49h al. 2
+Titre 1.3a.2
+Art. 49i
+
+10.04.2008
+08.09.2005
+28.03.2012
+28.03.2012
+10.04.2008
+24.03.2010
+08.12.2021
+24.03.2010
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+24.03.2010
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+24.03.2010
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+24.03.2010
+08.12.2021
+08.12.2021
+24.03.2010
+08.12.2021
+08.12.2021
+08.12.2021
+24.03.2010
+08.12.2021
+24.03.2010
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+
+Entrée en vigueur
+01.01.2009
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2009
+01.11.2010
+01.01.2023
+01.11.2010
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.11.2010
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.11.2010
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.11.2010
+01.01.2023
+01.01.2023
+01.11.2010
+01.01.2023
+01.01.2023
+01.01.2023
+01.11.2010
+01.01.2023
+01.11.2010
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+
+08-109
+06-39
+12-67
+12-67
+08-109
+10-75
+22-062
+10-75
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+10-75
+22-062
+22-062
+22-062
+22-062
+22-062
+22-062
+10-75
+22-062
+22-062
+22-062
+22-062
+22-062
+10-75
+22-062
+22-062
+10-75
+22-062
+22-062
+22-062
+10-75
+22-062
+10-75
+22-062
+22-062
+22-062
+22-062
+22-062
+
+55
+
+170.11
+
+Elément
+
+Décision
+
 Art. 54 al. 1
 Art. 55 al. 1
 Art. 55 al. 2
@@ -3799,18 +4234,18 @@ Art. 79 al. 1
 Art. 81 al. 4
 Art. 81 al. 4
 Art. 82 al. 2
+Art. 82 al. 2
+Art. 82 al. 3
+Art. 82 al. 3, a
+Art. 83
+Art. 83 al. 3
+Art. 84 al. 1
+Art. 84 al. 1
+Art. 84 al. 2
+Art. 91a
+Titre 1.9
+Art. 92
 
-28.03.2012
-28.03.2012
-10.04.2008
-24.03.2010
-24.03.2010
-24.03.2010
-24.03.2010
-24.03.2010
-24.03.2010
-24.03.2010
-24.03.2010
 28.01.2009
 23.06.2004
 23.06.2004
@@ -3844,19 +4279,19 @@ Art. 82 al. 2
 16.09.2004
 24.03.2010
 24.03.2010
+02.09.2020
+24.03.2010
+02.09.2020
+24.03.2010
+10.04.2008
+10.04.2008
+24.03.2010
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
 
 Entrée en vigueur
-01.01.2013
-01.01.2013
-01.01.2009
-01.11.2010
-01.11.2010
-01.11.2010
-01.11.2010
-01.11.2010
-01.11.2010
-01.11.2010
-01.11.2010
 01.09.2009
 01.05.2005
 01.05.2005
@@ -3890,22 +4325,22 @@ Entrée en vigueur
 01.01.2005
 01.11.2010
 01.11.2010
+01.11.2020
+01.11.2010
+01.11.2020
+01.11.2010
+01.01.2009
+01.01.2009
+01.11.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
 modifié
 modifié
@@ -3939,18 +4374,18 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+abrogé
 
-12-67
-12-67
-08-109
-10-75
-10-75
-10-75
-10-75
-10-75
-10-75
-10-75
-10-75
 09-64
 05-14
 05-14
@@ -3984,26 +4419,26 @@ modifié
 05-45
 10-75
 10-75
-
-55
+20-091
+10-75
+20-091
+10-75
+08-109
+08-109
+10-75
+08-109
+08-109
+08-109
+08-109
 
 170.11
+
+56
 
 Elément
 
 Décision
 
-Art. 82 al. 2
-Art. 82 al. 3
-Art. 82 al. 3, a
-Art. 83
-Art. 83 al. 3
-Art. 84 al. 1
-Art. 84 al. 1
-Art. 84 al. 2
-Art. 91a
-Titre 1.9
-Art. 92
 Art. 93
 Art. 94
 Art. 95
@@ -4037,18 +4472,18 @@ Art. 137 al. 4
 Art. 138
 Art. 138 al. 2
 Art. 138 al. 2
+Art. 139
+Art. 139 al. 3
+Art. 140
+Art. 141
+Art. 141 al. 1, b
+Art. 141 al. 1, d
+Art. 142
+Art. 143
+Art. 143 al. 4
+Art. 144
+Art. 144 al. 5
 
-02.09.2020
-24.03.2010
-02.09.2020
-24.03.2010
-10.04.2008
-10.04.2008
-24.03.2010
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
 10.04.2008
 10.04.2008
 10.04.2008
@@ -4082,19 +4517,19 @@ Art. 138 al. 2
 17.06.2007
 23.06.2004
 10.04.2008
+17.06.2007
+23.06.2004
+17.06.2007
+17.06.2007
+15.05.2011
+15.05.2011
+17.06.2007
+17.06.2007
+24.03.2010
+17.06.2007
+24.03.2010
 
 Entrée en vigueur
-01.11.2020
-01.11.2010
-01.11.2020
-01.11.2010
-01.01.2009
-01.01.2009
-01.11.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4128,22 +4563,22 @@ Entrée en vigueur
 01.01.2008
 01.05.2005
 01.01.2009
+01.01.2008
+01.05.2005
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2008
+01.01.2008
+01.11.2010
+01.01.2008
+01.11.2010
 
 Modification
 
 Référence ROB
 
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-abrogé
 abrogé
 abrogé
 abrogé
@@ -4177,18 +4612,18 @@ introduit
 introduit
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
-20-091
-10-75
-20-091
-10-75
-08-109
-08-109
-10-75
-08-109
-08-109
-08-109
-08-109
 08-109
 08-109
 08-109
@@ -4222,28 +4657,29 @@ modifié
 07-103
 05-14
 08-109
+07-103
+05-14
+07-103
+07-103
+11-91
+11-91
+07-103
+07-103
+10-75
+07-103
+10-75
+
+57
 
 170.11
-
-56
 
 Elément
 
 Décision
 
-Art. 139
-Art. 139 al. 3
-Art. 140
-Art. 141
-Art. 141 al. 1, b
-Art. 141 al. 1, d
-Art. 142
-Art. 143
-Art. 143 al. 4
-Art. 144
-Art. 144 al. 5
 Art. 145
 Art. 146
+Art. 146 al. 1, b
 Art. 146 al. 2
 Art. 146 al. 3, d
 Art. 146 al. 4
@@ -4275,20 +4711,15 @@ Art. 160 al. 2
 Art. 161 al. 2, b
 Art. 161 al. 2, h
 Art. 161 al. 3
+Art. 161 al. 3
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
 
 17.06.2007
-23.06.2004
 17.06.2007
-17.06.2007
-15.05.2011
-15.05.2011
-17.06.2007
-17.06.2007
-24.03.2010
-17.06.2007
-24.03.2010
-17.06.2007
-17.06.2007
+08.12.2021
 24.03.2010
 24.03.2010
 24.03.2010
@@ -4320,21 +4751,16 @@ Art. 161 al. 3
 02.09.2020
 31.03.2009
 23.06.2004
+02.09.2020
+21.03.2018
+21.03.2018
+08.12.2021
+08.12.2021
 
 Entrée en vigueur
 01.01.2008
-01.05.2005
 01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2008
-01.11.2010
-01.01.2008
-01.11.2010
-01.01.2008
-01.01.2008
+01.01.2023
 01.11.2010
 01.11.2010
 01.11.2010
@@ -4366,6 +4792,11 @@ Entrée en vigueur
 01.11.2020
 01.01.2010
 01.05.2005
+01.11.2020
+01.10.2018
+01.10.2018
+01.01.2023
+01.01.2023
 
 Modification
 
@@ -4373,17 +4804,7 @@ Référence ROB
 
 introduit
 introduit
-introduit
-introduit
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -4414,21 +4835,16 @@ modifié
 introduit
 modifié
 abrogé
+introduit
+modifié
+introduit
+introduit
+introduit
 introduit
 
 07-103
-05-14
 07-103
-07-103
-11-91
-11-91
-07-103
-07-103
-10-75
-07-103
-10-75
-07-103
-07-103
+22-062
 10-75
 10-75
 10-75
@@ -4460,36 +4876,8 @@ introduit
 20-091
 09-146
 05-14
-
-57
-
-170.11
-
-Elément
-
-Décision
-
-Art. 161 al. 3
-Titre T1
-Art. T1-1
-
-02.09.2020
-21.03.2018
-21.03.2018
-
-Entrée en vigueur
-01.11.2020
-01.10.2018
-01.10.2018
-
-Modification
-
-Référence ROB
-
-modifié
-introduit
-introduit
-
 20-091
 18-062
 18-062
+22-062
+22-062
