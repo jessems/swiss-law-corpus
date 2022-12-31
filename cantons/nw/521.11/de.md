@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214492/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -14,14 +14,13 @@ Vollzugsverordnung
 zum Gesetz über die Steuern des Kantons und der
 Gemeinden *
 (Steuerverordnung, StV)
-vom 19. Dezember 2000 (Stand 1. Januar 2022)
+vom 19. Dezember 2000 (Stand 1. Januar 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281
 des Gesetzes vom 22. März 2000 über die Steuern des Kantons und
 der Gemeinden (Steuergesetz)1),
 beschliesst:
-
 1 Einkommens- und Vermögenssteuern
 1.1 Steuerpflicht
 § 1
@@ -951,9 +950,6 @@ Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse
 die Regeln für interkantonale Sachverhalte.
 2
 
-17
-
-521.11
 § 51
 
 Steuerbefreiung
@@ -973,6 +969,13 @@ Mitteilung zu machen. Im Unterlassungsfall finden die Vorschriften über
 die Nach- und Strafsteuer Anwendung.
 2
 
+21)
+
+NG 521.1
+
+17
+
+521.11
 § 52
 
 Steuererleichterungen
@@ -1010,17 +1013,8 @@ Ermässigung für Patentboxerträge (Art. 77a des Steuergesetzes).
 
 § 54 *
 
-21)
-22)
-
-NG 521.1
-NG 521.1
-
-18
-
 …
 
-521.11
 § 55
 
 Abschreibungen, Wertberichtigungen, Rückstellungen
@@ -1041,6 +1035,15 @@ Ein qualifizierter Fehlbetrag im Sinne von Art. 670 des Obligationenrechts23) is
 Sanierungsleistungen.
 2
 
+22)
+23)
+
+NG 521.1
+SR 220
+
+18
+
+521.11
 § 57 *
 
 Kapitalgewinne auf Beteiligungen
@@ -1067,16 +1070,6 @@ Der Betrag gemäss Art. 118 Abs. 1 Ziff. 1 des Steuergesetzes25) richtet
 sich nach Art. 9 der Quellensteuerverordnung.
 2
 
-SR 220
-SR 642.118.2
-25)
-NG 521.1
-23)
-24)
-
-19
-
-521.11
 § 59
 
 Steuertarife
@@ -1105,6 +1098,16 @@ Die in den Steuertarifen berücksichtigten Abzüge werden im Anhang
 festgelegt.
 1
 
+SR 642.118.2
+NG 521.1
+26)
+SR 642.118.2
+24)
+25)
+
+19
+
+521.11
 § 61–62 *
 
 …
@@ -1132,16 +1135,6 @@ Anwendbares Recht
 Für die Erhebung der Quellensteuer sind Art. 2–4 und Art. 7 der Quellensteuerverordnung28) sinngemäss anwendbar.
 1
 
-SR 642.118.2
-SR 642.118.2
-28)
-SR 642.118.2
-26)
-27)
-
-20
-
-521.11
 § 64
 
 Abrechnungsperiode
@@ -1173,6 +1166,15 @@ Schuldner der steuerbaren Leistung kann diese bei der Einzahlung der
 Quellensteuer direkt abziehen. *
 1
 
+27)
+28)
+
+SR 642.118.2
+SR 642.118.2
+
+20
+
+521.11
 Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. *
 2
 
@@ -1194,15 +1196,8 @@ die Erhebung der Quellensteuer massgebend sind. Die Arbeitgeberinnen und Arbeitg
 
 § 66–67 *
 
-29)
-
 …
 
-NG 521.1
-
-21
-
-521.11
 3.4 Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des
 Steuergesetzes,30) *
 § 67a *
@@ -1218,6 +1213,18 @@ Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 22–24 der
 Quellensteuerverordnung32). *
 2
 
+NG 521.1
+NG 521.1
+31)
+NG 521.1
+32)
+SR 642.118.2
+29)
+30)
+
+21
+
+521.11
 4 Verkehrssteuern auf Grundstücken
 § 68 *
 
@@ -1254,18 +1261,6 @@ Bei teilweisem Steueraufschub wird die Eigentumsdauer lediglich auf
 dem aufgeschobenen Gewinnanteil nicht unterbrochen.
 1
 
-NG 521.1
-NG 521.1
-32)
-SR 642.118.2
-33)
-NG 521.1
-30)
-31)
-
-22
-
-521.11
 5 Erbschafts- und Schenkungssteuern
 § 71
 1
@@ -1280,6 +1275,13 @@ Schenkung erfolgt die Besteuerung lediglich auf dem unentgeltlich zugewendeten A
 
 § 72–72a * …
 
+33)
+
+NG 521.1
+
+22
+
+521.11
 6 Verfahrensrecht
 6.1 Organisation und Zuständigkeiten
 § 73
@@ -1311,28 +1313,34 @@ Stellvertreterin oder seinen Stellvertreter wahrgenommen.
 
 Verwaltungskosten
 
-Die Verwaltungskosten für die Steuererhebung werden unter Einbezug
-der erhobenen Gebühren und Bussen dem Gesamtsteuerertrag des
-Kantons und der Gemeinden belastet. *
+Die Verwaltungskosten für die Erhebung und den Bezug von Steuern
+und Feuerwehrersatzabgaben werden beim Kanton erfasst. Sie werden
+den verschiedenen Körperschaften belastet. *
 1
 
 Die Verwaltungskosten beinhalten:
-1. * die Personal- und Sachkosten des kantonalen Steueramtes;
-2.
-den Kostenanteil des Amtes für Informatik;
-3.
-den Kostenanteil des Grundbuchamtes;
+1. * die Nettoaufwendungen des Kantonalen Steueramtes gemäss
+der Erfolgsrechnung ohne Ausgleichskonto Steuerverwaltungskosten;
+2. * die Entschädigung des Kantons an die politischen Gemeinden für
+die Führung der Gemeindesteuerämter.
+3.–5. * …
 2
+
+Die Verwaltungskosten werden aufgeteilt: *
+1.
+zu einem Sechstel zulasten des Kantons, zuzüglich seines Anteils
+gemäss Ziff. 2;
+2.
+zu fünf Sechsteln zulasten der Körperschaften.
+3
+
+Der Regierungsrat legt die Aufteilung des Anteils von fünf Sechsteln
+unter den Körperschaften in einem Beschluss fest. *
+4
 
 23
 
 521.11
-4.
-5.
-
-den Kostenanteil der Finanzverwaltung;
-eine leistungsbezogene Entschädigung der politischen Gemeinden für die Führung der Gemeindesteuerämter.
-
 6.2 Allgemeine Verfahrensgrundsätze
 § 76
 
@@ -2082,11 +2090,11 @@ Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozen
 1
 
 Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte
-Steuern gemäss § 83 beträgt 0 Prozent. *
+Steuern gemäss § 83 beträgt 0.1 Prozent. *
 2
 
 Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern,
-Gebühren und Bussen gemäss § 84 beträgt 0 Prozent. Der gleiche
+Gebühren und Bussen gemäss § 84 beträgt 0.1 Prozent. Der gleiche
 Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. *
 3
 
@@ -2120,33 +2128,23 @@ angerechnet:
 1.
 AHV/IV/EO-Beiträge:
 5.3%;
-2.
-Beiträge an die Arbeitslosenkasse:
-a)
-bis Fr. 148'200.–:
-1.1%, höchstens Fr. 1'630.20;
-b)
-ab Fr. 148'201.–:
-0.5%;
+2. * Beiträge an die Arbeitslosenkasse: 1.1%, höchstens Fr. 1'630.20;
 3.
 Beiträge an die Nichtberufsunfallversicherung: 1.0%, höchstens
 Fr. 1'482.–;
+4. * Berufliche Vorsorge:
+6%;
 1
 
 37
 
 521.11
-4.
 5.
 
-Berufliche Vorsorge:
-5.5%;
 Prämien für Krankenkassen, Unfall- und Lebensversicherungen:
-a)
-Ledige:
-3%, höchstens Fr. 1'700.–;
-b)
-Verheiratete:5%, höchstens Fr. 3'500.–, zuzüglich Fr. 700.–
+a) * Ledige:
+3%, höchstens Fr. 1'800.–;
+b) * Verheiratete:5%, höchstens Fr. 3'600.–, zuzüglich Fr. 700.–
 je Kind.
 
 § A1-21 *
@@ -2154,7 +2152,7 @@ je Kind.
 Abzüge für Familienlasten
 
 Der Abzug für Familienlasten beträgt Fr. 6'000.– für den Kinderabzug
-und Fr. 3'000.– für den Eigenbetreuungsabzug.
+und Fr. 3'100.– für den Eigenbetreuungsabzug. *
 1
 
 § A1-22 *
@@ -2226,7 +2224,7 @@ Fr. 11.00
 Steuerfuss
 
 Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis
-des gewogenen Mittels 2020 ein Steuerfuss von 4.97 Einheiten zugrunde gelegt.
+des gewogenen Mittels 2022 ein Steuerfuss von 4.90 Einheiten zugrunde gelegt. *
 1
 
 § A1-24 *
@@ -2244,7 +2242,6 @@ www.steuern-nw.ch/natuerlichepersonen/quellensteuer
 39
 
 521.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -3515,10 +3512,189 @@ geändert
 
 A 2021, 2212
 
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 1
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 2, 1.
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 2, 2.
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 2, 3.
+
+aufgehoben
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 2, 4.
+
+aufgehoben
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 2, 5.
+
+aufgehoben
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 3
+
+eingefügt
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ 75 Abs. 4
+
+eingefügt
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-18 Abs. 2
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-18 Abs. 3
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-20 Abs. 1, 2.
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-20 Abs. 1, 2., a)
+
+aufgehoben
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-20 Abs. 1, 2., b)
+
+aufgehoben
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-20 Abs. 1, 4.
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-20 Abs. 1, 5., a)
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-20 Abs. 1, 5., b)
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-21 Abs. 1
+
+geändert
+
+2022-037
+
+13.12.2022
+
+01.01.2023
+
+§ A1-23 Abs. 1
+
+geändert
+
+2022-037
+
 43
 
 521.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -4183,6 +4359,16 @@ geändert
 
 A 2006, 1894
 
+§ 75 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
+
 § 75 Abs. 2, 1.
 
 06.12.2011
@@ -4192,6 +4378,89 @@ A 2006, 1894
 geändert
 
 A 2011, 1659
+
+§ 75 Abs. 2, 1.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
+
+§ 75 Abs. 2, 2.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
+
+§ 75 Abs. 2, 3.
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-037
+
+§ 75 Abs. 2, 4.
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-037
+
+§ 75 Abs. 2, 5.
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-037
+
+§ 75 Abs. 3
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+2022-037
+
+§ 75 Abs. 4
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+2022-037
+
+45
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 76 Abs. 1, 4.
 
@@ -4272,19 +4541,6 @@ Titel 6.5
 geändert
 
 A 2020, 2392
-
-45
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 82
 
@@ -4586,6 +4842,19 @@ totalrevidiert
 
 A 2006, 1894
 
+46
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § A1-18
 
 11.12.2012
@@ -4636,6 +4905,16 @@ geändert
 
 A 2021, 2212
 
+§ A1-18 Abs. 2
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
+
 § A1-18 Abs. 3
 
 30.11.2021
@@ -4645,6 +4924,16 @@ A 2021, 2212
 geändert
 
 A 2021, 2212
+
+§ A1-18 Abs. 3
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
 
 § A1-19
 
@@ -4666,19 +4955,6 @@ totalrevidiert
 
 A 2006, 1894
 
-46
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § A1-20
 
 01.12.2020
@@ -4688,6 +4964,66 @@ Fundstelle
 totalrevidiert
 
 A 2020, 2392
+
+§ A1-20 Abs. 1, 2.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
+
+§ A1-20 Abs. 1, 2., a)
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-037
+
+§ A1-20 Abs. 1, 2., b)
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-037
+
+§ A1-20 Abs. 1, 4.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
+
+§ A1-20 Abs. 1, 5., a)
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
+
+§ A1-20 Abs. 1, 5., b)
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
 
 § A1-21
 
@@ -4708,6 +5044,16 @@ A 2006, 1894
 totalrevidiert
 
 A 2020, 2392
+
+§ A1-21 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
 
 § A1-22
 
@@ -4768,6 +5114,16 @@ A 2011, 1659
 totalrevidiert
 
 A 2020, 2392
+
+§ A1-23 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-037
 
 § A1-24
 
