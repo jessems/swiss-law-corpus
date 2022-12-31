@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.511"
 title: "Besondere Studienordnung für den Bachelor of Arts in Musik und den Bachelor of Arts in Musik und Bewegung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/133787/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23873"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ die spezifischen Fähigkeiten und Kenntnisse der in § 8 aufgeführten
 Vertiefungen. Der Studiengang ermöglicht den Erwerb der Kompetenzen für den Zugang zum Masterstudium, dessen Abschluss als Regelabschluss eines Musikstudiums gilt. Der Bachelorabschluss kann
 zudem Voraussetzungen für einen Eintritt in Berufe im Musikmanagement, in der Kulturadministration oder in der Musikpublizistik vermitteln.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 1
 
@@ -118,7 +118,7 @@ Fachdozierenden.
 4 Die Departementsleitung bestimmt den Termin der fachlichen
 Eignungsabklärung.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 3
 
@@ -212,7 +212,7 @@ Profilleitung.
 «nicht bestanden» oder mit den Noten 6 bis 1 in Viertelschritten be- Leistungsnachweise
 wertet.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 5
 
@@ -296,7 +296,7 @@ Frist nachgebessert werden können.
 F. Organisation des Studiums
 § 20. 1 Die Profilleitung genehmigt Art, Inhalt, Dauer sowie An- Praktikum
 erkennung des allfälligen Praktikums vor Praktikumsbeginn.
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 7
 
@@ -370,9 +370,9 @@ Leistungsnachweise und Diplomprüfungen bestanden sind und die erforderlichen 18
 Transcript of Records sowie ein Zeugnisblatt mit Diplomnote und Bewertungen der einzelnen Studienleistungen.
 3 Die Diplomurkunde wird nach Ende des Abschlusssemesters
 erteilt.
-4 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
-a. Bachelor of Arts ZFH in Musik mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt]),
-b. Bachelor of Arts ZFH in Musik und Bewegung.
+4 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:4
+a. Bachelor of Arts ZHdK in Musik mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt]),
+b. Bachelor of Arts ZHdK in Musik und Bewegung.
 
 H. Schlussbestimmung
 § 28. Diese Studienordnung ersetzt die Besondere Studienord- Aufhebung bisnung für den Bachelor of Arts in Musik und den Bachelor of Arts in herigen Rechts
@@ -383,7 +383,9 @@ Musik und Bewegung der Zürcher Hochschule der Künste vom 6. Juli
 
 OS 73, 256; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 2 Inkrafttreten: 1. August 2018.
-3 LS 414.262.
-1. 7. 18 - 101
+3 Obsolet.
+4 Fassung gemäss B vom 24. August 2022 (OS 77, 580; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
+1. 1. 23 - 119
 
 9
