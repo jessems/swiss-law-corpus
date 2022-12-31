@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220701-it-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230101-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° luglio 2022)
+del 25 novembre 1998 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -200,13 +200,13 @@ Nell’allegato 1 sono elencate in modo esaustivo con la relativa attribuzione a
 
 <sup>2</sup> Non sono previsti limiti di età per la nomina.[^18]
 
-###### Art. 8c Rappresentanza dei sessi
+###### Art. 8c[^19] Rappresentanza dei sessi
 
-<sup>1</sup> La rappresentanza dell’uno o dell’altro sesso in una commissione extraparlamentare non può essere inferiore al 30 per cento. Occorre perseguire a lungo termine una rappresentanza paritetica dei due sessi.
+<sup>1</sup> La rappresentanza dell’uno o dell’altro sesso in una commissione extraparlamentare non può essere inferiore al 40 per cento. Occorre perseguire a lungo termine una rappresentanza paritetica dei due sessi.
 
-<sup>2</sup> Se la proporzione di uomini o di donne è inferiore al 30 per cento, la Cancelleria federale esige dal dipartimento interessato una motivazione scritta.
+<sup>2</sup> Se la proporzione di uomini o di donne è inferiore al 40 per cento, la Cancelleria federale esige dal dipartimento interessato una motivazione scritta.
 
-###### Art. 8c<sup>bis</sup>[^19] Rappresentanza delle comunità linguistiche
+###### Art. 8c<sup>bis</sup>[^20] Rappresentanza delle comunità linguistiche
 
 <sup>1</sup> Nelle commissioni extraparlamentari devono essere rappresentate, per quanto possibile, le comunità linguistiche tedesca, francese e italiana. Occorre adoperarsi affinché vi sia una persona di lingua romancia.
 
@@ -233,25 +233,25 @@ Un superamento è giustificato in particolare se:
 La decisione istitutiva deve in particolare:
 
 - a. motivare la necessità della commissione e definirne in modo dettagliato i compiti;
-- b.[^20] ...
-- c.[^21] citare il numero dei membri e motivare, se del caso, un superamento del numero massimo di membri previsto dalla legge;
-- d.[^22] ...
+- b.[^21] ...
+- c.[^22] citare il numero dei membri e motivare, se del caso, un superamento del numero massimo di membri previsto dalla legge;
+- d.[^23] ...
 - e. disciplinare l’organizzazione della commissione;
 - f. disciplinare il modo in cui la commissione riferisce sulle sue attività e informa il pubblico;
 - g. disciplinare l’obbligo di mantenere il segreto;
-- g<sup>bis</sup>.[^23] stabilire la categoria di indennizzo cui la commissione è attribuita secondo gli articoli 8*n* e 8*p*, nonché secondo l’allegato 2;
+- g<sup>bis</sup>.[^24] stabilire la categoria di indennizzo cui la commissione è attribuita secondo gli articoli 8*n* e 8*p*, nonché secondo l’allegato 2;
 - h. fissare i diritti della Confederazione in materia d’utilizzazione dei documenti e delle procedure eventualmente elaborati dalla commissione e protetti dai diritti d’autore;
 - i. disciplinare, se necessario, i rapporti della commissione con i Cantoni, i partiti e le altre organizzazioni;
-- j.[^24] attribuire la commissione all’autorità competente (dipartimento o Cancelleria federale) e designare il servizio amministrativo che assume il lavoro di segreteria per la commissione;
-- k.[^25] indicare il servizio amministrativo responsabile per il finanziamento della commissione extraparlamentare;
-- l.[^26] disciplinare il diritto d’informazione della commissione nei confronti dell’Amministrazione;
-- m.[^27] contenere, per le commissioni extraparlamentari che svolgono compiti di vigilanza e regolamentazione, il profilo dei requisiti dei relativi membri.
+- j.[^25] attribuire la commissione all’autorità competente (dipartimento o Cancelleria federale) e designare il servizio amministrativo che assume il lavoro di segreteria per la commissione;
+- k.[^26] indicare il servizio amministrativo responsabile per il finanziamento della commissione extraparlamentare;
+- l.[^27] disciplinare il diritto d’informazione della commissione nei confronti dell’Amministrazione;
+- m.[^28] contenere, per le commissioni extraparlamentari che svolgono compiti di vigilanza e regolamentazione, il profilo dei requisiti dei relativi membri.
 
-###### Art. 8e<sup>bis</sup>[^28] Nomina dei membri
+###### Art. 8e<sup>bis</sup>[^29] Nomina dei membri
 
 Il Consiglio federale nomina i membri. Determina la loro funzione, sempre che questa non risulti da disposizioni speciali sull’organizzazione della commissione interessata.
 
-###### Art. 8e<sup>ter</sup>[^29] Periodo di attesa per i membri di commissioni che svolgono compiti di vigilanza e regolamentazione
+###### Art. 8e<sup>ter</sup>[^30] Periodo di attesa per i membri di commissioni che svolgono compiti di vigilanza e regolamentazione
 
 <sup>1</sup> Per i membri di commissioni che svolgono compiti di vigilanza e regolamentazione, il Consiglio federale può prevedere nella decisione di nomina un periodo di attesa qualora si presuma che, dopo l’uscita dalla commissione, l’inizio immediato di un’attività presso un datore di lavoro o un mandante del settore sottoposto a vigilanza o regolamentato generi un conflitto di interesse.
 
@@ -270,7 +270,7 @@ Un conflitto d’interesse può sussistere in particolare se:
 
 <sup>6</sup> Le indennità percepite indebitamente durante il periodo di attesa devono essere restituite.
 
-###### Art. 8f [^30] Indicazione delle relazioni d’interesse
+###### Art. 8f [^31] Indicazione delle relazioni d’interesse
 
 <sup>1</sup>
 
@@ -282,13 +282,13 @@ Ogni membro di una commissione informa su:
 - d. le sue attività di direzione o consulenza per gruppi di interesse svizzeri ed esteri;
 - e. la sua partecipazione ad altri organi della Confederazione.
 
-<sup>2</sup> È fatto salvo il segreto professionale ai sensi del Codice penale[^31].
+<sup>2</sup> È fatto salvo il segreto professionale ai sensi del Codice penale[^32].
 
-<sup>3</sup> Il membro della commissione annuncia senza indugio ogni modifica delle relazioni d’interesse intervenuta durante il mandato al dipartimento competente. Quest’ultimo aggiorna l’elenco di cui all’articolo 8*k**.*[^32]
+<sup>3</sup> Il membro della commissione annuncia senza indugio ogni modifica delle relazioni d’interesse intervenuta durante il mandato al dipartimento competente. Quest’ultimo aggiorna l’elenco di cui all’articolo 8*k**.*[^33]
 
-<sup>4</sup> Può essere revocato il membro della commissione che in occasione della nomina ha omesso di indicare tutte le sue relazioni d’interesse oppure ha omesso di annunciarne la modifica durante il suo mandato, nonostante la richiesta in tal senso dell’autorità competente.[^33]
+<sup>4</sup> Può essere revocato il membro della commissione che in occasione della nomina ha omesso di indicare tutte le sue relazioni d’interesse oppure ha omesso di annunciarne la modifica durante il suo mandato, nonostante la richiesta in tal senso dell’autorità competente.[^34]
 
-###### Art. 8f<sup>bis</sup>[^34] Utilizzazione delle informazioni interne
+###### Art. 8f<sup>bis</sup>[^35] Utilizzazione delle informazioni interne
 
 <sup>1</sup> I membri delle commissioni possono utilizzare le informazioni non pubbliche, acquisite nell’ambito della loro attività in seno alla commissione, soltanto nell’ambito di tale attività.
 
@@ -296,7 +296,7 @@ Ogni membro di una commissione informa su:
 
 ###### Art. 8g Durata del mandato
 
-<sup>1</sup> La durata del mandato dei membri delle commissioni extraparlamentari è di quattro anni. Essa coincide con la legislatura del Consiglio nazionale. Il mandato inizia il 1° gennaio e termina il 31 dicembre.[^35]
+<sup>1</sup> La durata del mandato dei membri delle commissioni extraparlamentari è di quattro anni. Essa coincide con la legislatura del Consiglio nazionale. Il mandato inizia il 1° gennaio e termina il 31 dicembre.[^36]
 
 <sup>2</sup> Il mandato dei membri nominati nel corso della legislatura termina alla fine di quest’ultima.
 
@@ -316,7 +316,7 @@ Ogni membro di una commissione informa su:
 
 <sup>3</sup> La limitazione della durata della funzione non si applica agli impiegati della Confederazione che sono indispensabili al buon funzionamento delle commissioni extraparlamentari o la cui qualità di membro è prevista d’ufficio da un altro atto normativo.
 
-###### Art. 8i<sup>bi</sup><sup>s</sup>[^36] Segreterie delle commissioni
+###### Art. 8i<sup>bi</sup><sup>s</sup>[^37] Segreterie delle commissioni
 
 <sup>1</sup> Ogni commissione extraparlamentare dispone di una segreteria, che è gestita da un servizio dell’Amministrazione federale centrale.
 
@@ -324,21 +324,21 @@ Ogni membro di una commissione informa su:
 
 <sup>3</sup> Sono fatte salve le disposizioni derogatorie di diritto speciale o contenute nella decisione istitutiva.
 
-###### Art. 8i<sup>ter</sup>[^37] Informazione del pubblico
+###### Art. 8i<sup>ter</sup>[^38] Informazione del pubblico
 
 Le commissioni che sulla base della loro decisione istitutiva comunicano senza consultare l’autorità competente mantengono il necessario riserbo quando informano il pubblico su questioni politiche.
 
-## Sezione 1b:[^38] Organi di direzione di organizzazioni della Confederazione e rappresentanti della Confederazione in organizzazioni di diritto pubblico o privato[^39]
+## Sezione 1b:[^39] Organi di direzione di organizzazioni della Confederazione e rappresentanti della Confederazione in organizzazioni di diritto pubblico o privato[^40]
 
-###### Art. 8j Poteri del Consiglio federale[^40]
+###### Art. 8j Poteri del Consiglio federale[^41]
 
-<sup>1</sup> Il Consiglio federale nomina i membri degli organi di direzione di organizzazioni di diritto pubblico della Confederazione conformemente alle disposizioni organizzative, in particolare i membri del consiglio d’amministrazione o del consiglio d’istituto degli stabilimenti della Confederazione.[^41]
+<sup>1</sup> Il Consiglio federale nomina i membri degli organi di direzione di organizzazioni di diritto pubblico della Confederazione conformemente alle disposizioni organizzative, in particolare i membri del consiglio d’amministrazione o del consiglio d’istituto degli stabilimenti della Confederazione.[^42]
 
-<sup>1bis</sup> Se la nomina incombe a un altro organo oppure se una disposizione organizzativa di diritto pubblico o privato prevede la rappresentanza della Confederazione in un organo di direzione, il Consiglio federale designa o nomina i membri del rispettivo organo di direzione, in particolare i rappresentanti che l’assemblea generale deve eleggere e i rappresentanti che la Confederazione ha il diritto di delegare in organizzazioni di diritto privato in virtù degli articoli 762 e 926 del Codice delle obbligazioni[^42].[^43]
+<sup>1bis</sup> Se la nomina incombe a un altro organo oppure se una disposizione organizzativa di diritto pubblico o privato prevede la rappresentanza della Confederazione in un organo di direzione, il Consiglio federale designa o nomina i membri del rispettivo organo di direzione, in particolare i rappresentanti che l’assemblea generale deve eleggere e i rappresentanti che la Confederazione ha il diritto di delegare in organizzazioni di diritto privato in virtù degli articoli 762 e 926 del Codice delle obbligazioni[^43].[^44]
 
 <sup>2</sup> Per ogni organizzazione il Consiglio federale elabora un profilo dei requisiti tecnici e personali che un rappresentante deve soddisfare. Esercita il suo diritto di nomina e di designazione sulla base di tale profilo.
 
-###### Art. 8j<sup>bis</sup>[^44] Periodo di attesa per i membri di consigli di amministrazione e d’istituto degli stabilimenti della Confederazione che svolgono compiti di vigilanza e regolamentazione
+###### Art. 8j<sup>bis</sup>[^45] Periodo di attesa per i membri di consigli di amministrazione e d’istituto degli stabilimenti della Confederazione che svolgono compiti di vigilanza e regolamentazione
 
 <sup>1</sup> Per i membri di consigli di amministrazione e d’istituto degli stabilimenti della Confederazione che svolgono compiti di vigilanza e regolamentazione, il Consiglio federale può prevedere nella decisione di nomina un periodo di attesa qualora si presuma che, dopo l’uscita dal consiglio di amministrazione o d’istituto, l’inizio immediato di un’attività presso un datore di lavoro o un mandante del settore sottoposto a vigilanza o a regolamentazione possa generare un conflitto d’interesse.
 
@@ -351,11 +351,11 @@ Un conflitto d’interesse può sussistere in particolare se:
 
 <sup>3</sup> L’articolo 8*e*<sup>ter</sup> capoversi 3–6 si applica per analogia.
 
-## Sezione 1c:[^45] Elenco dei membri delle commissioni extraparlamentari, degli organi di direzione e dei rappresentanti della Confederazione
+## Sezione 1c:[^46] Elenco dei membri delle commissioni extraparlamentari, degli organi di direzione e dei rappresentanti della Confederazione
 
 ###### Art. 8k
 
-<sup>1</sup> In collaborazione con i dipartimenti, la Cancelleria federale pubblica in forma elettronica un elenco dei membri delle commissioni extraparlamentari, dei membri degli organi di direzione di organizzazioni della Confederazione nonché dei rappresentanti della Confederazione in organizzazioni di diritto pubblico o privato.[^46]
+<sup>1</sup> In collaborazione con i dipartimenti, la Cancelleria federale pubblica in forma elettronica un elenco dei membri delle commissioni extraparlamentari, dei membri degli organi di direzione di organizzazioni della Confederazione nonché dei rappresentanti della Confederazione in organizzazioni di diritto pubblico o privato.[^47]
 
 <sup>2</sup>
 
@@ -366,18 +366,18 @@ L’elenco contiene i seguenti dati sulle persone di cui al capoverso 1:
 - c. lingua madre;
 - d. anno di nascita;
 - e. titolo;
-- f.[^47] relazioni d’interesse;
-- g.[^48] Cantone secondo l’indirizzo di corrispondenza.
+- f.[^48] relazioni d’interesse;
+- g.[^49] Cantone secondo l’indirizzo di corrispondenza.
 
-<sup>3</sup> ...[^49]
+<sup>3</sup> ...[^50]
 
 <sup>4</sup> I dati possono essere consultati in linea dalla nomina a membro sino alle dimissioni della persona interessata.
 
 <sup>5</sup> I dati possono essere archiviati per scopi statistici.
 
-## Sezione 1d:[^50] Indennizzo dei membri delle commissioni extraparlamentari
+## Sezione 1d:[^51] Indennizzo dei membri delle commissioni extraparlamentari
 
-###### Art. 8l [^51] Aventi diritto
+###### Art. 8l [^52] Aventi diritto
 
 Ha diritto a un indennizzo conformemente alla presente sezione chi è stato nominato membro o membro supplente di una commissione extraparlamentare ed è attivo in seno a questa commissione.
 
@@ -398,13 +398,13 @@ Per quanto concerne l’indennizzo dei loro membri, le commissioni politico-soci
 - b. categoria S2: le commissioni la cui attività richiede elevate conoscenze specialistiche generali e che dispongono di poteri decisionali sovrani;
 - c. categoria S1: le commissioni la cui attività richiede elevate conoscenze specialistiche generali e che hanno compiti consultivi.
 
-<sup>2</sup> L’attribuzione delle commissioni politico-sociali alle categorie di indennizzo è disciplinata nell’allegato 2 numero 1.[^52]
+<sup>2</sup> L’attribuzione delle commissioni politico-sociali alle categorie di indennizzo è disciplinata nell’allegato 2 numero 1.[^53]
 
 ###### Art. 8o Indennizzo dei membri delle commissioni politico-sociali
 
 <sup>1</sup> I membri e i membri supplenti delle commissioni politico-sociali hanno diritto a una diaria per l’attività svolta in seno alla commissione.
 
-<sup>2</sup> Gli importi sono riportati nell’allegato 2 numero 1. Essi si applicano per il vicepresidente e per gli altri membri.[^53]
+<sup>2</sup> Gli importi sono riportati nell’allegato 2 numero 1. Essi si applicano per il vicepresidente e per gli altri membri.[^54]
 
 <sup>3</sup> La diaria del presidente è maggiorata del 25 per cento. In casi eccezionali motivati, l’autorità competente può accordare al presidente al massimo una diaria doppia.
 
@@ -413,9 +413,9 @@ Per quanto concerne l’indennizzo dei loro membri, le commissioni politico-soci
 Se la legislazione speciale o la decisione istitutiva della commissione prevede che membri della commissione debbano essere indipendenti da un settore le cui attività rientrano nella sfera di competenza della stessa e se i membri sono in tal modo limitati nell’esercizio della loro attività professionale, l’autorità competente può:
 
 - a. accordare un aumento della diaria del 50 per cento al massimo; se il membro interessato è il presidente, essa tiene conto della diaria maggiorata di cui al capoverso 3; e
-- b. versare al membro, oltre alla diaria, un importo forfetario di 30 000 franchi all’anno al massimo; gli importi forfetari versati devono essere indicati e motivati nel rapporto sul rinnovo integrale delle commissioni extraparlamentari secondo l’articolo 8*h* capoverso 3.[^54]
+- b. versare al membro, oltre alla diaria, un importo forfetario di 30 000 franchi all’anno al massimo; gli importi forfetari versati devono essere indicati e motivati nel rapporto sul rinnovo integrale delle commissioni extraparlamentari secondo l’articolo 8*h* capoverso 3.[^55]
 
-<sup>4</sup> L’autorità competente può accordare al massimo 16 diarie supplementari all’anno al membro che, al di fuori delle sedute e delle ispezioni, risulta impegnato considerevolmente nello studio di atti o rapporti o nella preparazione di relazioni. Se un mandato stabilito nella legislazione speciale richiede un impegno ancora maggiore, l’autorità competente può autorizzare, secondo il caso, la concessione di più di 16 diarie. Le diarie accordate oltre alle 16 diarie supplementari devono essere indicate e motivate nel rapporto sul rinnovo integrale delle commissioni extraparlamentari secondo l’articolo 8*h* capoverso 3.[^55]
+<sup>4</sup> L’autorità competente può accordare al massimo 16 diarie supplementari all’anno al membro che, al di fuori delle sedute e delle ispezioni, risulta impegnato considerevolmente nello studio di atti o rapporti o nella preparazione di relazioni. Se un mandato stabilito nella legislazione speciale richiede un impegno ancora maggiore, l’autorità competente può autorizzare, secondo il caso, la concessione di più di 16 diarie. Le diarie accordate oltre alle 16 diarie supplementari devono essere indicate e motivate nel rapporto sul rinnovo integrale delle commissioni extraparlamentari secondo l’articolo 8*h* capoverso 3.[^56]
 
 <sup>5</sup> L’autorità competente accorda, per il giorno di viaggio, una mezza diaria al membro di una commissione che deve lasciare il domicilio già la vigilia della seduta oppure che può farvi ritorno soltanto l’indomani.
 
@@ -434,13 +434,13 @@ Per quanto concerne l’indennizzo dei loro membri, le commissioni di vigilanza 
 - c. categoria M2/B: commissioni i cui lavori hanno un influsso su un intero settore e che sostengono il funzionamento di un mercato, ma non si occupano della sua vigilanza;
 - d. categoria M1: commissioni i cui lavori hanno un influsso su una parte di un settore o che esercitano funzioni d’arbitrato.
 
-<sup>2</sup> L’attribuzione delle commissioni di vigilanza sul mercato alle categorie di indennizzo è disciplinata nell’allegato 2 numero 2.[^56]
+<sup>2</sup> L’attribuzione delle commissioni di vigilanza sul mercato alle categorie di indennizzo è disciplinata nell’allegato 2 numero 2.[^57]
 
 ###### Art. 8q Indennizzo dei membri delle commissioni di vigilanza sul mercato
 
 <sup>1</sup> I membri delle commissioni di vigilanza sul mercato hanno diritto a un’indennità forfetaria per l’attività svolta in seno alla commissione.
 
-<sup>2</sup> Gli importi sono riportati nell’allegato 2 numero 2. Nei limiti di tali importi e delle disposizioni seguenti del presente articolo, il DEFR[^57] può disciplinare in maniera differenziata le indennità per la Commissione per la tecnologia e l’innovazione.[^58]
+<sup>2</sup> Gli importi sono riportati nell’allegato 2 numero 2.[^58]
 
 <sup>3</sup> Gli importi comprendono tutte le spese, eccetto quelle rimborsate.
 
@@ -976,7 +976,7 @@ Allegato 1
 
 L’Amministrazione federale consta delle seguenti unità amministrative:
 
-| A. | Bundeskanzlei (BK)<br>Chancellerie fédérale (ChF)<br>Cancelleria federale (CaF)<br>Chanzlia federala (ChF) |  |  |  |
+| A. | Bundeskanzlei (BK)Chancellerie fédérale (ChF)<br>Cancelleria federale (CaF)<br>Chanzlia federala (ChF) |  |  |  |
 |---|---|---|---|---|
 |  | **1.** | **Unità amministrative dell’Amministrazione federale** centrale**:** |  |  |
 |  |  | 1.1 | Bundeskanzlei (BK) Chancellerie fédérale (ChF) Cancelleria federale (CaF) Chanzlia federala (ChF) |  |
@@ -985,7 +985,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  | 2.1.1 | Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB) Préposé fédéral à la protection des données et à la transparence (PFPDT) Incaricato federale della protezione dei dati e della trasparenza (IFPDT) Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) |
 |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  | Nessuno |  |
-|  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Conf****e****derazione:** |  |
+|  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
 |  |  |  | Nessuna |  |
 | B. | Departemente <br>Départements <br>Dipartimenti <br>Departaments |  |  |  |
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) Département fédéral des affaires étrangères (DFAE)<br>Dipartimento federale degli affari esteri (DFAE)<br>Departament federal d'affars exteriurs (DFAE) |  |  |
@@ -1016,11 +1016,11 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale**<br>decentralizzata**:** |  |  |
 |  |  |  | **2.1** | **Unità amministrative senza personalità giuridica autonome sul piano organizzativo:** |  |
 |  |  |  |  |  | Nessuna |
-|  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giur****i****dico:** |  |
+|  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
-|  |  |  |  | 2.2.4 | Compenswiss (Ausgleichsfonds AHV/IV/EO) compenswiss (Fonds de compensation AVS/AI/APG) compenswiss (Fondi di compensazione AVS/AI/IPG) Compenswiss (Fonds da compensaziun AVS/AI/UCG) |
+|  |  |  |  | 2.2.4 | Ausgleichsfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi di compensazione AVS/AI/IPG (compenswiss) Fonds da compensaziun AVS/AI/UCG (Compenswiss) |
 |  |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
 |  |  |  |  |  | Nessuna |
 
@@ -1040,7 +1040,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) |
 |  |  |  |  | 2.2.3 | Eidgenössische Revisionsaufsichtsbehörde (RAB) Autorité fédérale de surveillance en matière de révision (ASR) Autorità federale di sorveglianza dei revisori (ASR) Autoritad federala da surveglianza en chaussas da revisiun (ASR) |
-|  |  |  |  | 2.2.4 | Eidgenössisches Institut für Metrologie METAS Institut fédéral de métrologie METAS Istituto federale di metrologia METAS Institut federal da metrologia METAS |
+|  |  |  |  | 2.2.4 | Eidgenössisches Institut für Metrologie (METAS) Institut fédéral de métrologie (METAS) Istituto federale di metrologia (METAS) Institut federal da metrologia (METAS) |
 |  |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
 |  |  |  |  | Nessuna |  |
 
@@ -1072,16 +1072,16 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  | 1.3 | Eidgenössische Finanzverwaltung (EFV) Administration fédérale des finances (AFF) Amministrazione federale delle finanze (AFF) Administraziun federala da finanzas (AFF) |  |
 |  |  |  | 1.4 | Eidgenössisches Personalamt (EPA) Office fédéral du personnel (OFPER) Ufficio federale del personale (UFPER) Uffizi federal da persunal (UFPER) |  |
 |  |  |  | 1.5 | Eidgenössische Steuerverwaltung (ESTV) Administration fédérale des contributions (AFC) Amministrazione federale delle contribuzioni (AFC) Administraziun federala da taglia (AFT) |  |
-|  |  |  | 1.6 | Bundesamt für Zoll und Grenzsicherheit (BAZG) Office fédéral de la douane et de la sécurité des frontières (OFDF) Ufficio federale della dogana e della sicurezza dei confini (UDSC) Uffizi federal de la duana e de la segirezza dals cunfins (UDSC) |  |
+|  |  |  | 1.6 | Bundesamt für Zoll und Grenzsicherheit (BAZG) Office fédéral de la douane et de la sécurité des frontières (OFDF) Ufficio federale della dogana e della sicurezza dei confini (UDSC) Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) |  |
 |  |  |  | 1.7 | Bundesamt für Informatik und Telekommunikation (BIT) Office fédéral de l’informatique et de la télécommunication (OFIT) Ufficio federale dell’informatica e della telecomunicazione (UFIT) Uffizi federal d’informatica e da telecommunicaziun (UFIT) |  |
 |  |  |  | 1.8 | Bundesamt für Bauten und Logistik (BBL) Office fédéral des constructions et de la logistique (OFCL) Ufficio federale delle costruzioni e della logistica (UFCL) Uffizi federal per edifizis e logistica (UFEL) |  |
 |  |  |  | 1.9 | *Abrogato* |  |
-|  |  | **2.** | **Unità amministrative dell’Amministrazione federale<br>**decentralizzata**:** |  |  |
+|  |  | **2.** | **Unità amministrative dell’Amministrazione federale****<br>**decentralizzata**:** |  |  |
 |  |  |  | **2.1** | **Unità amministrative senza personalità giuridica autonome sul piano organizzativo:** |  |
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) |
 |  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da finanzas (FINMA) |
-|  |  |  |  | 2.2.2 | Pensionskasse des Bundes PUBLICA Caisse fédérale de pensions PUBLICA Cassa pensioni della Confederazione PUBLICA Cassa federala da pensiun PUBLICA |
+|  |  |  |  | 2.2.2 | Pensionskasse des Bundes (PUBLICA) Caisse fédérale de pensions (PUBLICA) Cassa pensioni della Confederazione (PUBLICA) Cassa federala da pensiun (PUBLICA) |
 |  |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
 |  |  |  |  | Nessuna |  |
 
@@ -1097,7 +1097,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  | 1.7 | Bundesamt für wirtschaftliche Landesversorgung (BWL) Office fédéral pour l’approvisionnement économique du pays (OFAE) Ufficio federale per l’approvvigionamento economico del Paese (UFAE) Uffizi federal per il provediment economic dal pajais (UFPE) |  |
 |  |  |  | 1.8 | Bundesamt für Wohnungswesen (BWO) Office fédéral du logement (OFL) Ufficio federale delle abitazioni (UFAB) Uffizi federal d’abitaziuns (UFAB) |  |
 |  |  |  | 1.9 | Bundesamt für Zivildienst (ZIVI) Office fédéral du service civil (CIVI) Ufficio federale del servizio civile (CIVI) Uffizi federal dal servetsch civil (CIVI) |  |
-|  |  | **2.** | **Unità amministrative dell’Amministrazione federale <br>**decentralizzata**:** |  |  |
+|  |  | **2.** | **Unità amministrative dell’Amministrazione federale****<br>**decentralizzata**:** |  |  |
 |  |  |  | 2.1.1 | Bereich der Eidgenössischen Technischen Hochschulen <br>(ETH-Bereich) Domaine des écoles polytechniques fédérales <br>(domaine des EPF) Settore dei politecnici federali (settore dei PF) Sectur da las scolas politecnicas federalas <br>(sectur da las PF) |  |
 |  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
@@ -1171,7 +1171,7 @@ Allegato 2
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
 | DFAE | Commissione consultiva per la cooperazione internazionale Commissione svizzera per l’UNESCO |
-| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione e la risposta alle pandemie Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie Commissione per gli impianti di stabulazione Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
+| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione e la risposta alle pandemie Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES Commissione per gli impianti di stabulazione Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
 | DFF | Commissione per l’armonizzazione delle imposte dirette della Confederazione, dei Cantoni e dei Comuni Commissione di conciliazione secondo la legge sulla parità dei sessi Organo consultivo per l’imposta sul valore aggiunto |
 | DFGP | Commissione federale della migrazione Commissione federale degli esperti del registro di commercio Commissione incaricata di esaminare le domande di sussidio per progetti sperimentali Commissione federale in materia di esecuzione e fallimento Commissione consultiva per le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 |
 | DEFR | Commissione consultiva per l’agricoltura Commissione federale tripartita inerente alle attività dell’OIL Commissione federale del lavoro Commissione federale della formazione professionale Commissione federale del consumo Commissione federale dell’abitazione Commissione federale di accreditamento Commissione federale di maturità professionale Ufficio federale di conciliazione per i conflitti collettivi di lavoro Commissione federale per le questioni spaziali Commissione federale delle borse per studenti stranieri Forum PMI Commissione per la politica economica Commissione degli appalti pubblici Confederazione-Cantoni Consiglio della ricerca agronomica Comitato nazionale svizzero per la FAO Commissione tripartita federale per le misure accompagnatorie alla libera circolazione delle persone Commissione peritale per le questioni relative alle tariffe doganali Commissione federale per la consulenza al Punto di contatto nazionale per le Linee guida dell’OCSE destinate alle imprese multinazionali |
@@ -1243,46 +1243,46 @@ Allegato 3
 [^16]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^17]: Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
 [^18]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
-[^19]: Introdotto dall’all. n. II 1 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
-[^20]: Abrogata dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3819).
-[^21]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
-[^22]: Abrogata dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3819).
-[^23]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^24]: Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
-[^25]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
+[^19]: Nuovo testo giusta il n. I 1 dell’O del 9 dic. 2022 sull’adeguamento di ordinanze in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2023 (RU 2022 842).
+[^20]: Introdotto dall’all. n. II 1 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
+[^21]: Abrogata dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3819).
+[^22]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
+[^23]: Abrogata dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3819).
+[^24]: Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^25]: Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
 [^26]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
-[^27]: Introdotta dal n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^28]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
-[^29]: Introdotto dal n. I 1 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen. 2016 (RU 2015 5019).
-[^30]: Vedi anche le disp. trans. della mod. del 26 nov. 2008 alla fine del presente testo.
-[^31]: RS 311.0
-[^32]: Nuovo testo giusta il n. I 8.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^33]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
-[^34]: Introdotto dal n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 205).
-[^35]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
-[^36]: Introdotto dal n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 205).
-[^37]: Introdotto dal n. I dell’O del 5 dic. 2014, in vigore dal 1° gen. 2015 (RU 2014 4445).
-[^38]: Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
-[^39]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^40]: Introdotto dal n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^41]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^42]: RS 220
-[^43]: Introdotto dal n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155
-[^44]: Introdotto dal n. I 1 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen. 2016 (RU 2015 5019).
-[^45]: Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
-[^46]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^47]: Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4813).
-[^48]: Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4813).
-[^49]: Abrogato dal n. I dell’O del 9 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4813).
-[^50]: Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
-[^51]: Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 205).
-[^52]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^27]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
+[^28]: Introdotta dal n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^29]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
+[^30]: Introdotto dal n. I 1 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen. 2016 (RU 2015 5019).
+[^31]: Vedi anche le disp. trans. della mod. del 26 nov. 2008 alla fine del presente testo.
+[^32]: RS 311.0
+[^33]: Nuovo testo giusta il n. I 8.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^34]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
+[^35]: Introdotto dal n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 205).
+[^36]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
+[^37]: Introdotto dal n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 205).
+[^38]: Introdotto dal n. I dell’O del 5 dic. 2014, in vigore dal 1° gen. 2015 (RU 2014 4445).
+[^39]: Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
+[^40]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^41]: Introdotto dal n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^42]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^43]: RS 220
+[^44]: Introdotto dal n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155
+[^45]: Introdotto dal n. I 1 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen. 2016 (RU 2015 5019).
+[^46]: Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
+[^47]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^48]: Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4813).
+[^49]: Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4813).
+[^50]: Abrogato dal n. I dell’O del 9 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4813).
+[^51]: Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
+[^52]: Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 205).
 [^53]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^54]: Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3819). Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4813).
-[^55]: Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 7 427).
-[^56]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^57]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^58]: Nuovo testo giusta il n. IV dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5461).
+[^54]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^55]: Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3819). Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4813).
+[^56]: Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 7 427).
+[^57]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^58]: Nuovo testo giusta il n. I 1 dell’O del 9 dic. 2022 sull’adeguamento di ordinanze in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2023 (RU 2022 842).
 [^59]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3819).
 [^60]: Introdotto dal n. I dell’O del 19 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 205).
 [^61]: Abrogati dall’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).

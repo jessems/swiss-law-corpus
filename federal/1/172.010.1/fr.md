@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220701-fr-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230101-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (Etat le 1<sup>er</sup> juillet 2022)
+du 25 novembre 1998 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -199,13 +199,13 @@ L’annexe 1 dresse la liste complète des unités qui suivent et indique le dé
 
 <sup>2</sup> Il n’y a aucune limite d’âge.[^18]
 
-###### Art. 8c Représentation des sexes
+###### Art. 8c[^19] Représentation des sexes
 
-<sup>1</sup> Toute commission extraparlementaire doit se composer d’au moins 30 % d’hommes et d’au moins 30 % de femmes. L’objectif à terme est d’atteindre la parité.
+<sup>1</sup> Toute commission extraparlementaire doit se composer d’au moins 40 % d’hommes et d’au moins 40 % de femmes. L’objectif à terme est d’atteindre la parité.
 
-<sup>2</sup> Si la proportion d’hommes ou de femmes est inférieure à 30 %, la Chancellerie fédérale demande au département compétent de le justifier par écrit.
+<sup>2</sup> Si la proportion d’hommes ou de femmes est inférieure à 40 %, la Chancellerie fédérale demande au département compétent de le justifier par écrit.
 
-###### Art. 8c<sup>bis</sup>[^19] Représentation des communautés linguistiques
+###### Art. 8c<sup>bis</sup>[^20] Représentation des communautés linguistiques
 
 <sup>1</sup> Toute commission extraparlementaire doit se composer si possible de germanophones, de francophones et d’italophones. Une personne de langue romanche est souhaitable.
 
@@ -232,25 +232,25 @@ Un dépassement se justifie notamment dans les cas suivants:
 L’acte d’institution doit notamment:
 
 - a. justifier la nécessité d’instituer la commission et définir de manière détaillée sa mission;
-- b.[^20] ...
-- c.[^21] indiquer le nombre de membres que compte la commission et, le cas échéant, pour quelles raisons le nombre maximal de membres prévu par la loi a été dépassé;
-- d.[^22] ...
+- b.[^21] ...
+- c.[^22] indiquer le nombre de membres que compte la commission et, le cas échéant, pour quelles raisons le nombre maximal de membres prévu par la loi a été dépassé;
+- d.[^23] ...
 - e. régler l’organisation de la commission;
 - f. fixer la manière dont la commission rendra compte de ses activités et informera le public;
 - g. fixer les règles de confidentialité;
-- g<sup>bis</sup>.[^23] indiquer à quel type de commission la commission appartient pour la détermination du montant des indemnités en vertu des art. 8*n*et 8*p* et de l’annexe 2;
+- g<sup>bis</sup>.[^24] indiquer à quel type de commission la commission appartient pour la détermination du montant des indemnités en vertu des art. 8*n*et 8*p* et de l’annexe 2;
 - h. définir les droits concédés à la Confédération pour l’utilisation des documents et des procédures élaborés par la commission s’ils sont protégés par le droit d’auteur;
 - i. régler, le cas échéant, les rapports de la commission avec les cantons, les partis et d’autres organisations;
-- j.[^24] rattacher la commission à l’autorité compétente (département ou Chancellerie fédérale) et désigner l’unité administrative chargée d’assumer le secrétariat de la commission.
-- k.[^25] indiquer le service qui assure le financement de la commission;
-- l.[^26] régler le droit de la commission de demander des renseignements à l’administration;
-- m.[^27] contenir, pour les commissions assumant des fonctions de surveillance ou de réglementation, le profil des compétences auxquelles les membres de la commission doivent répondre.
+- j.[^25] rattacher la commission à l’autorité compétente (département ou Chancellerie fédérale) et désigner l’unité administrative chargée d’assumer le secrétariat de la commission.
+- k.[^26] indiquer le service qui assure le financement de la commission;
+- l.[^27] régler le droit de la commission de demander des renseignements à l’administration;
+- m.[^28] contenir, pour les commissions assumant des fonctions de surveillance ou de réglementation, le profil des compétences auxquelles les membres de la commission doivent répondre.
 
-###### Art. 8e<sup>bis</sup>[^28] Nomination des membres
+###### Art. 8e<sup>bis</sup>[^29] Nomination des membres
 
 Le Conseil fédéral nomme les membres des commissions. Il détermine la fonction qu’ils occupent si elle ne découle d’aucune disposition spéciale sur l’organisation de la commission.
 
-###### Art. 8e<sup>ter</sup>[^29] Délai de carence pour les membres de commissions assumant des fonctions de surveillance ou de réglementation
+###### Art. 8e<sup>ter</sup>[^30] Délai de carence pour les membres de commissions assumant des fonctions de surveillance ou de réglementation
 
 <sup>1</sup> Dans sa décision de nomination, le Conseil fédéral peut prévoir un délai de carence pour les membres de commissions assumant des fonctions de surveillance ou de réglementation s’il faut s’attendre à ce qu’après leur départ de la commission, la reprise immédiate d’une activité auprès d’un employeur ou d’un mandant du domaine surveillé ou réglementé mène à un conflit d’intérêts.
 
@@ -269,7 +269,7 @@ Il y a conflit d’intérêts notamment lorsque:
 
 <sup>6</sup> Les indemnités pour délai de carence perçues à tort doivent être remboursées.
 
-###### Art. 8f[^30] Obligation de signaler les intérêts
+###### Art. 8f[^31] Obligation de signaler les intérêts
 
 <sup>1</sup>
 
@@ -281,13 +281,13 @@ Les membres des commissions indiquent:
 - d. les fonctions permanentes de direction ou de conseil qu’ils exercent pour le compte de groupes d’intérêts suisses ou étrangers;
 - e. les fonctions qu’ils exercent au sein d’autres organes de la Confédération.
 
-<sup>2</sup> Le secret professionnel au sens du code pénal[^31] est réservé.
+<sup>2</sup> Le secret professionnel au sens du code pénal[^32] est réservé.
 
-<sup>3</sup> Les membres des commissions communiquent immédiatement toute modification de leurs liens d’intérêts survenant au cours de leur mandat au département compétent. Ce dernier met à jour l’annuaire visé à l’art. 8*k.*[^32]
+<sup>3</sup> Les membres des commissions communiquent immédiatement toute modification de leurs liens d’intérêts survenant au cours de leur mandat au département compétent. Ce dernier met à jour l’annuaire visé à l’art. 8*k.*[^33]
 
-<sup>4</sup> Le Conseil fédéral peut révoquer les membres qui omettent de signaler tous leurs liens d’intérêts ou de communiquer des modifications survenues au cours de leur mandat alors que l’autorité compétente leur a demandé de s’exécuter.[^33]
+<sup>4</sup> Le Conseil fédéral peut révoquer les membres qui omettent de signaler tous leurs liens d’intérêts ou de communiquer des modifications survenues au cours de leur mandat alors que l’autorité compétente leur a demandé de s’exécuter.[^34]
 
-###### Art. 8f<sup>bis</sup>[^34] Utilisation des informations internes
+###### Art. 8f<sup>bis</sup>[^35] Utilisation des informations internes
 
 <sup>1</sup> Les membres des commissions ne peuvent utiliser les informations non publiques dont ils ont connaissance dans le cadre de leur activité au sein de la commission qu’en rapport avec l’exercice de cette activité.
 
@@ -295,7 +295,7 @@ Les membres des commissions indiquent:
 
 ###### Art. 8g Durée du mandat
 
-<sup>1</sup> Les membres des commissions extraparlementaires sont nommés pour quatre ans. Leur mandat coïncide avec la législature du Conseil national. Il commence le 1<sup>er</sup> janvier et se termine le 31 décembre.[^35]
+<sup>1</sup> Les membres des commissions extraparlementaires sont nommés pour quatre ans. Leur mandat coïncide avec la législature du Conseil national. Il commence le 1<sup>er</sup> janvier et se termine le 31 décembre.[^36]
 
 <sup>2</sup> Le mandat des membres nommés en cours de législature se termine à la fin de celle-ci.
 
@@ -315,7 +315,7 @@ Les membres des commissions indiquent:
 
 <sup>3</sup> Le mandat des employés de la Confédération sans lesquels des commissions extraparlementaires ne peuvent remplir leur mission ou dont la qualité de membre est prévue d’office par un autre acte est illimité.
 
-###### Art. 8i<sup>bis</sup>[^36] Secrétariats des commissions
+###### Art. 8i<sup>bis</sup>[^37] Secrétariats des commissions
 
 <sup>1</sup> Chaque commission extraparlementaire dispose d’un secrétariat géré par une unité de l’administration fédérale centrale.
 
@@ -323,21 +323,21 @@ Les membres des commissions indiquent:
 
 <sup>3</sup> Les dispositions spéciales ou de l’acte d’institution contraires sont réservées.
 
-###### Art. 8i<sup>ter</sup>[^37] Information du public
+###### Art. 8i<sup>ter</sup>[^38] Information du public
 
 Les commissions qui, conformément à leur acte d’institution, informent le public sans en référer à leur autorité compétente veillent à s’exprimer avec réserve sur les sujets politiques.
 
-## Section 1b[^38] Organes de direction des organisations de la Confédération et représentants de la Confédération au sein d’organisations de droit public ou de droit privé[^39]
+## Section 1b[^39] Organes de direction des organisations de la Confédération et représentants de la Confédération au sein d’organisations de droit public ou de droit privé[^40]
 
-###### Art. 8j Compétences du Conseil fédéral[^40]
+###### Art. 8j Compétences du Conseil fédéral[^41]
 
-<sup>1</sup> Le Conseil fédéral nomme les membres des organes de direction des organisations de droit public de la Confédération conformément aux actes régissant leur organisation, notamment les membres du conseil d’administration ou du conseil d’institut des établissements de la Confédération.[^41]
+<sup>1</sup> Le Conseil fédéral nomme les membres des organes de direction des organisations de droit public de la Confédération conformément aux actes régissant leur organisation, notamment les membres du conseil d’administration ou du conseil d’institut des établissements de la Confédération.[^42]
 
-<sup>1bis</sup> Si le Conseil fédéral n’est pas l’organe de nomination ou si un acte de droit public ou de droit privé régissant l’organisation prévoit que la Confédération est représentée au sein de l’organe de direction, le Conseil fédéral désigne ou nomme les membres de l’organe de direction concerné, notamment les représentants que l’assemblée générale doit élire et les représentants que la Confédération a le droit de déléguer en vertu des art. 762 et 926 du code des obligations[^42].[^43]
+<sup>1bis</sup> Si le Conseil fédéral n’est pas l’organe de nomination ou si un acte de droit public ou de droit privé régissant l’organisation prévoit que la Confédération est représentée au sein de l’organe de direction, le Conseil fédéral désigne ou nomme les membres de l’organe de direction concerné, notamment les représentants que l’assemblée générale doit élire et les représentants que la Confédération a le droit de déléguer en vertu des art. 762 et 926 du code des obligations[^43].[^44]
 
 <sup>2</sup> Le Conseil fédéral établit pour chaque organisation un profil des compétences personnelles et techniques auxquelles les représentants doivent répondre. Il se fonde sur ce profil pour les nommer.
 
-###### Art. 8j<sup>bis</sup>[^44] Délai de carence pour les membres des conseils d’administration ou d’institut des établissements de la Confédération assumant des fonctions de surveillance ou de réglementation
+###### Art. 8j<sup>bis</sup>[^45] Délai de carence pour les membres des conseils d’administration ou d’institut des établissements de la Confédération assumant des fonctions de surveillance ou de réglementation
 
 <sup>1</sup> Dans sa décision de nomination, le Conseil fédéral peut prévoir un délai de carence pour les membres des conseils d’administration ou d’institut des établissements de la Confédération assumant des fonctions de surveillance ou de réglementation s’il faut s’attendre à ce qu’après leur départ du conseil, la reprise immédiate d’une activité auprès d’un employeur ou d’un mandant du domaine surveillé ou réglementé mène à un conflit d’intérêts.
 
@@ -350,11 +350,11 @@ Il y a conflit d’intérêts notamment lorsque:
 
 <sup>3</sup> L’art. 8*e*<sup>ter</sup>, al. 3 à 6, s’applique par analogie.
 
-## Section 1c[^45] Annuaire des membres des commissions extraparlementaires, des membres des organes de direction et des représentants de la Confédération
+## Section 1c[^46] Annuaire des membres des commissions extraparlementaires, des membres des organes de direction et des représentants de la Confédération
 
 ###### Art. 8k
 
-<sup>1</sup> La Chancellerie fédérale publie en ligne, en collaboration avec les départements, un annuaire des membres des commissions extraparlementaires, des membres des organes de direction des organisations de la Confédération et des représentants de la Confédération au sein d’organisations de droit public ou de droit privé.[^46]
+<sup>1</sup> La Chancellerie fédérale publie en ligne, en collaboration avec les départements, un annuaire des membres des commissions extraparlementaires, des membres des organes de direction des organisations de la Confédération et des représentants de la Confédération au sein d’organisations de droit public ou de droit privé.[^47]
 
 <sup>2</sup>
 
@@ -365,18 +365,18 @@ L’annuaire contient les données suivantes sur les personnes visées à l’al
 - c. langue maternelle;
 - d. année de naissance;
 - e. titre;
-- f.[^47] liens d’intérêts;
-- g.[^48] canton selon l’adresse de correspondance.
+- f.[^48] liens d’intérêts;
+- g.[^49] canton selon l’adresse de correspondance.
 
-<sup>3</sup> ...[^49]
+<sup>3</sup> ...[^50]
 
 <sup>4</sup> Les données sont accessibles en ligne dès que la personne est nommée membre de la commission et jusqu’à ce qu’elle quitte la commission.
 
 <sup>5</sup> Un historique des données peut être établi à des fins de statistique.
 
-## Section 1d[^50] Indemnisation des membres des commissions extraparlementaires
+## Section 1d[^51] Indemnisation des membres des commissions extraparlementaires
 
-###### Art. 8l[^51] Ayants droit
+###### Art. 8l[^52] Ayants droit
 
 Toute personne nommée membre ou membre suppléant d’une commission extraparlementaire touche, pour son activité au sein de cette commission, l’indemnité prévue par la présente section.
 
@@ -397,13 +397,13 @@ Pour déterminer le montant de l’indemnité, les commissions politico-sociales
 - b. les commissions de type S2 regroupent les commissions dont les activités requièrent des connaissances générales poussées dans un domaine technique et qui disposent d’un pouvoir régalien de décision;
 - c. les commissions de type S1 regroupent les commissions dont les activités requièrent des connaissances générales poussées dans un domaine technique et qui donnent des avis.
 
-<sup>2</sup> La répartition des commissions politico-sociales entre les trois groupes est définie à l’annexe 2, ch. 1.[^52]
+<sup>2</sup> La répartition des commissions politico-sociales entre les trois groupes est définie à l’annexe 2, ch. 1.[^53]
 
 ###### Art. 8o Indemnité des membres des commissions politico-sociales
 
 <sup>1</sup> Les membres et les membres suppléants d’une commission politico-sociale touchent une indemnité journalière pour leurs activités au sein de la commission.
 
-<sup>2</sup> Le montant de l’indemnité est fixé à l’annexe 2, ch. 1. Il vaut pour le vice-président et pour les autres membres de la commission.[^53]
+<sup>2</sup> Le montant de l’indemnité est fixé à l’annexe 2, ch. 1. Il vaut pour le vice-président et pour les autres membres de la commission.[^54]
 
 <sup>3</sup> Le président touche un supplément de 25 % sur le montant de l’indemnité. L’autorité compétente peut toutefois, à titre exceptionnel et si une augmentation se justifie, lui accorder un supplément équivalent à une indemnité au maximum.
 
@@ -412,9 +412,9 @@ Pour déterminer le montant de l’indemnité, les commissions politico-sociales
 Si des dispositions spéciales ou l’acte d’institution de la commission prévoient que les membres de la commission doivent être indépendants de la branche dont les activités relèvent de la compétence de la commission et lorsque cette obligation d’indépendance restreint un membre dans l’exercice de ses activités professionnelles, l’autorité compétente peut:
 
 - a. accorder un supplément de 50 % au maximum sur le montant de l’indemnité; si le président de la commission est concerné, elle tient compte du supplément qu’il touche en vertu de l’al. 3, et
-- b. verser au membre, en sus de son indemnité journalière, un forfait de 30 000 francs par an au plus; les forfaits versés sont présentés et justifiés dans le rapport sur le renouvellement intégral des commissions extraparlementaires conformément à l’art. 8*h*, al. 3.[^54]
+- b. verser au membre, en sus de son indemnité journalière, un forfait de 30 000 francs par an au plus; les forfaits versés sont présentés et justifiés dans le rapport sur le renouvellement intégral des commissions extraparlementaires conformément à l’art. 8*h*, al. 3.[^55]
 
-<sup>4</sup> Si un membre d’une commission doit, en dehors des séances et des inspections, consacrer plus que temps que d’ordinaire à l’étude de dossiers, à l’élaboration de rapports ou à la préparation d’exposés, l’autorité compétente peut lui accorder chaque année un supplément équivalent à seize indemnités au maximum. Si un mandat découlant de dispositions spéciales exige un surcroît de travail, l’autorité compétente peut selon le cas autoriser l’octroi de plus de seize indemnités. Les indemnités versées en sus du supplément de seize indemnités sont présentées et justifiées dans le rapport sur le renouvellement intégral des commissions extraparlementaires conformément à l’art. 8*h*, al. 3.[^55]
+<sup>4</sup> Si un membre d’une commission doit, en dehors des séances et des inspections, consacrer plus que temps que d’ordinaire à l’étude de dossiers, à l’élaboration de rapports ou à la préparation d’exposés, l’autorité compétente peut lui accorder chaque année un supplément équivalent à seize indemnités au maximum. Si un mandat découlant de dispositions spéciales exige un surcroît de travail, l’autorité compétente peut selon le cas autoriser l’octroi de plus de seize indemnités. Les indemnités versées en sus du supplément de seize indemnités sont présentées et justifiées dans le rapport sur le renouvellement intégral des commissions extraparlementaires conformément à l’art. 8*h*, al. 3.[^56]
 
 <sup>5</sup> Si un membre d’une commission doit quitter son domicile la veille d’une séance ou s’il ne peut le regagner que le lendemain, l’autorité compétente lui accorde une demi-indemnité pour cette journée.
 
@@ -433,13 +433,13 @@ Pour déterminer le montant de l’indemnité, les commissions de suivi du march
 - c. les commissions de type M2/B regroupent les commissions dont les travaux exercent une influence sur l’ensemble d’une branche, qui soutiennent le fonctionnement d’un marché sans exercer de surveillance sur son fonctionnement;
 - d. les commissions de type M1 regroupent les commissions dont les travaux exercent une influence sur une partie d’une branche ou qui exercent des fonctions d’arbitrage.
 
-<sup>2</sup> La répartition des commissions de suivi du marché entre les quatre groupes est définie à l’annexe 2, ch. 2.[^56]
+<sup>2</sup> La répartition des commissions de suivi du marché entre les quatre groupes est définie à l’annexe 2, ch. 2.[^57]
 
 ###### Art. 8q Indemnité des membres des commissions de suivi du marché
 
 <sup>1</sup> Les membres d’une commission de suivi du marché touchent une indemnité forfaitaire pour leurs activités au sein de la commission.
 
-<sup>2</sup> Le montant de l’indemnité est fixé à l’annexe 2, ch. 2. Dans le cadre de ce montant et des dispositions ci-après du présent article, le Département fédéral de l’économie, de la formation et de la recherche[^57] peut prévoir une réglementation différenciée des indemnités pour la Commission pour la technologie et l’innovation.[^58]
+<sup>2</sup> Le montant de l’indemnité est fixé à l’annexe 2, ch. 2.[^58]
 
 <sup>3</sup> Il couvre l’ensemble des frais, à l’exception de ceux soumis à remboursement.
 
@@ -1023,7 +1023,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
-|  |  |  |  | 2.2.4 | Compenswiss (Ausgleichsfonds AHV/IV/EO) compenswiss (Fonds de compensation AVS/AI/APG) Compenswiss (Fondi di compensazione AVS/AI/IPG) Compenswiss ... |
+|  |  |  |  | 2.2.4 | Ausgleichsfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi di compensazione AVS/AI/IPG (compenswiss) Fonds da cumpensaziun AVS/AI/UCG (Compenswiss) |
 |  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
 |  |  |  |  |  | Aucune |
 
@@ -1043,7 +1043,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) |
 |  |  |  |  | 2.2.3 | Eidgenössische Revisionsaufsichtsbehörde (RAB) Autorité fédérale de surveillance en matière de révision (ASR) Autorità federale di sorveglianza dei revisori (ASR) Autoritad federala da surveglianza en chaussas da revisiun (ASR) |
-|  |  |  |  | 2.2.4 | Eidgenössisches Institut für Metrologie METAS Institut fédéral de métrologie METAS Istituto federale di metrologia METAS Institut federal da metrologia METAS |
+|  |  |  |  | 2.2.4 | Eidgenössisches Institut für Metrologie (METAS) Institut fédéral de métrologie (METAS) Istituto federale di metrologia (METAS) Institut federal da metrologia (METAS) |
 |  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
 |  |  |  |  | Aucune |  |
 
@@ -1075,7 +1075,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  | 1.3 | Eidgenössische Finanzverwaltung (EFV) Administration fédérale des finances (AFF) Amministrazione federale delle finanze (AFF) Administraziun federala da finanzas (AFF) |  |
 |  |  |  | 1.4 | Eidgenössisches Personalamt (EPA) Office fédéral du personnel (OFPER) Ufficio federale del personale (UFPER) Uffizi federal da persunal (UFPER) |  |
 |  |  |  | 1.5 | Eidgenössische Steuerverwaltung (ESTV) Administration fédérale des contributions (AFC) Amministrazione federale delle contribuzioni (AFC) Administraziun federala da taglia (AFT) |  |
-|  |  |  | 1.6 | Bundesamt für Zoll und Grenzsicherheit (BAZG) Office fédéral de la douane et de la sécurité des frontières (OFDF) Ufficio federale della dogana e della sicurezza dei confini (UDSC) Uffizi federal de la duana e de la segirezza dals cunfins (UDSC) |  |
+|  |  |  | 1.6 | Bundesamt für Zoll und Grenzsicherheit (BAZG) Office fédéral de la douane et de la sécurité des frontières (OFDF) Ufficio federale della dogana e della sicurezza dei confini (UDSC) Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) |  |
 |  |  |  | 1.7 | Bundesamt für Informatik und Telekommunikation (BIT) Office fédéral de l’informatique et de la télécommunication (OFIT) Ufficio federale dell’informatica e della telecomunicazione (UFIT) Uffizi federal d’informatica e da telecommunicaziun (UFIT) |  |
 |  |  |  | 1.8 | Bundesamt für Bauten und Logistik (BBL) Office fédéral des constructions et de la logistique (OFCL) Ufficio federale delle costruzioni e della logistica (UFCL) Uffizi federal per edifizis e logistica (UFEL) |  |
 |  |  |  | 1.9 | *Abrogé* |  |
@@ -1084,7 +1084,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) |
 |  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da finanzas (FINMA) |
-|  |  |  |  | 2.2.2 | Pensionskasse des Bundes PUBLICA Caisse fédérale de pensions PUBLICA Cassa pensioni della Confederazione PUBLICA Cassa federala da pensiun PUBLICA |
+|  |  |  |  | 2.2.2 | Pensionskasse des Bundes (PUBLICA) Caisse fédérale de pensions (PUBLICA) Cassa pensioni della Confederazione (PUBLICA) Cassa federala da pensiun (PUBLICA) |
 |  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
 |  |  |  |  | Aucune |  |
 
@@ -1176,7 +1176,7 @@ Annexe 2
 | DETEC | Commission d’experts pour la taxe d’incitation sur les COV Commission de la recherche en matière de routes Commission fédérale de la loi sur la durée du travail |
 | DFAE | Commission consultative de la coopération internationale Commission suisse pour l’UNESCO |
 | DFF | Commission de conciliation selon la loi sur l’égalité Commission pour l’harmonisation des impôts directs de la Confédération, des cantons et des communes Organe consultatif en matière de taxe sur la valeur ajoutée |
-| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces Commission pour les aménagements d’étables Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger Commission fédérale pour la préparation et la gestion en cas de pandémie Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^111] |
+| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour la préparation et la gestion en cas de pandémie Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^111] Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces CITES Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger Commission pour les aménagements d’étables |
 | DFJP | Commission chargée d’examiner les demandes de subventions pour des projets pilotes Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981 Commission fédérale d’experts en matière de registre de commerce Commission fédérale en matière de poursuite et de faillite Commission fédérale des migrations[^112] |
 
 ## 2. Commissions extraparlementaires de suivi du marché: types de commission, montant de l’indemnité et département compétent
@@ -1244,46 +1244,46 @@ Annexe 3
 [^16]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
 [^17]: Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5949).
 [^18]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
-[^19]: Introduit par l’annexe ch. II 1 de l’O du 4 juin 2010 sur les langues, en vigueur depuis le 1er juil. 2010 (RO 2010 2653).
-[^20]: Abrogée par le ch. I de l’O du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3819).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
-[^22]: Abrogée par le ch. I de l’O du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3819).
-[^23]: Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6137).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
+[^19]: Nouvelle teneur selon le ch. I 1 de l’O du 9 déc. 2022 portant adaptation d’ordonnances à la suite du réexamen de 2022 des commissions extraparlementaires, en vigueur depuis le 1er janv. 2023 (RO 2022 842).
+[^20]: Introduit par l’annexe ch. II 1 de l’O du 4 juin 2010 sur les langues, en vigueur depuis le 1er juil. 2010 (RO 2010 2653).
+[^21]: Abrogée par le ch. I de l’O du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3819).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
+[^23]: Abrogée par le ch. I de l’O du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3819).
+[^24]: Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6137).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
-[^27]: Introduite par le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
-[^28]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
-[^29]: Introduit par le ch. I 1 de l’O du 25 nov. 2015 sur le délai de carence, en vigueur depuis le 1er janv. 2016 (RO 2015 5019).
-[^30]: Voir aussi les disp. trans. de la mod. du 26 nov. 2008 à la fin du texte.
-[^31]: RS 311.0
-[^32]: Nouvelle teneur selon le ch. I 8.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^33]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
-[^34]: Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 205).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
-[^36]: Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 205).
-[^37]: Introduit par le ch. I de l’O du 5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4445).
-[^38]: Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5949).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
-[^40]: Introduit par le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
-[^41]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
-[^42]: RS 220
-[^43]: Introduit par le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
-[^44]: Introduit par le ch. I 1 de l’O du 25 nov. 2015 sur le délai de carence, en vigueur depuis le 1er janv. 2016 (RO 2015 5019).
-[^45]: Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5949).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
-[^47]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4813).
-[^48]: Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4813).
-[^49]: Abrogé par le ch. I de l’O du 9 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4813).
-[^50]: Introduite par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6137).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 205).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
+[^28]: Introduite par le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
+[^29]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
+[^30]: Introduit par le ch. I 1 de l’O du 25 nov. 2015 sur le délai de carence, en vigueur depuis le 1er janv. 2016 (RO 2015 5019).
+[^31]: Voir aussi les disp. trans. de la mod. du 26 nov. 2008 à la fin du texte.
+[^32]: RS 311.0
+[^33]: Nouvelle teneur selon le ch. I 8.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^34]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
+[^35]: Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 205).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
+[^37]: Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 205).
+[^38]: Introduit par le ch. I de l’O du 5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4445).
+[^39]: Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5949).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
+[^41]: Introduit par le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
+[^42]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
+[^43]: RS 220
+[^44]: Introduit par le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
+[^45]: Introduit par le ch. I 1 de l’O du 25 nov. 2015 sur le délai de carence, en vigueur depuis le 1er janv. 2016 (RO 2015 5019).
+[^46]: Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5949).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155)
+[^48]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4813).
+[^49]: Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4813).
+[^50]: Abrogé par le ch. I de l’O du 9 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4813).
+[^51]: Introduite par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6137).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 205).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^54]: Introduit par le ch. I de l’O du 27 juin 2012 (RO 2012 3819). Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4813).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 7 427).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^57]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2013.
-[^58]: Nouvelle teneur selon le ch. IV de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5461).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^55]: Introduit par le ch. I de l’O du 27 juin 2012 (RO 2012 3819). Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4813).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 7 427).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^58]: Nouvelle teneur selon le ch. I 1 de l’O du 9 déc. 2022 portant adaptation d’ordonnances à la suite du réexamen de 2022 des commissions extraparlementaires, en vigueur depuis le 1er janv. 2023 (RO 2022 842).
 [^59]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3819).
 [^60]: Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 205).
 [^61]: Abrogés par l’annexe ch. 1 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
