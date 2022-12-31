@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193027/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Unvereinbarkeiten
-vom 11.02.1998 (Stand 01.01.2021)
+vom 11.02.1998 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 und 90 der Kantonsverfassung;
@@ -39,8 +39,8 @@ Art. 2
 Bestimmung des Gewählten
 
 Werden zwei Personen, nacheinander in ein Amt, das sie nicht zusammen
-ausüben können, gewählt oder ernannt, gilt jene als nicht gewählt oder
-nicht ernannt, welche die Unvereinbarkeit verursacht hat.
+ausüben können, gewählt oder ernannt, gilt jene als nicht gewählt oder nicht
+ernannt, welche die Unvereinbarkeit verursacht hat.
 1
 
 Werden zwei Personen zur gleichen Zeit in ein Amt gewählt, das sie nicht
@@ -128,10 +128,13 @@ d) * die kantonalen Lehrkräfte, die eine leitende Funktion ausüben. Der
 Staatsrat erstellt das Verzeichnis der leitenden Funktionen;
 e) * unter Vorbehalt der Spezialgesetzgebung die Personen, die eine
 leitende Funktion oder ein Verwaltungsratsmandat in selbstständigen
-Anstalten des öffentlichen Rechts und in Unternehmen mit einem Gesellschaftskapital, an dem der Kanton mit mindestens 50 Prozent beteiligt ist, ausüben. Der Staatsrat erstellt das Verzeichnis der leitenden Funktionen;
+Anstalten des öffentlichen Rechts und in Unternehmen mit einem Gesellschaftskapital, an dem der Kanton mit mindestens 50 Prozent beteiligt ist, ausüben. Der Staatsrat erstellt das Verzeichnis der leitenden
+Funktionen;
 f) * die Regierungsstatthalter und ihre Substitute.
 Art. 8
 1
+
+Staatsrat
 
 Es können nicht Mitglieder des Staatsrates sein:
 
@@ -147,13 +150,12 @@ und Angestellten des Staates, der Gemeinden und der selbständigen
 Anstalten.
 
 Art. 9
-1
-
-Staatsrat
 
 Gerichte
 
-Es können nicht voll- oder nebenamtliche Richter sein: *
+Es können nicht voll- oder nebenamtliche Richter oder Beisitzer am
+Kantonsgericht sein: *
+1
 
 a)
 b)
@@ -172,6 +174,20 @@ die vollamtlichen Vertreter der Staatsanwaltschaft.
 3
 
 160.5
+Art. 9a *
+
+Kindes- und Erwachsenenschutzbehörde
+
+Mit Ausnahme der Mitglieder der Ur- und Burgerversammlungen können
+nicht Mitglieder oder Stellvertreter der Kindes- und Erwachsenenschutzbehörde oder Schreiber der Behörde sein:
+1
+
+a)
+b)
+
+die Mitglieder der Legislativ-, Exekutiv-, Verwaltungs- und Gerichtsbehörden auf Gemeinde-, Burger-, Kantons- und Bundesebene;
+die Beamten und Angestellten der Einwohner- und Burgergemeinden.
+
 2.2 Unvereinbarkeiten aufgrund der Unterordnung eines Amtes unter
 ein anderes Amt
 Art. 10
@@ -192,14 +208,18 @@ als auch mit jenem eines kantonalen und kommunalen Beamten und Angestellten.
 
 2.3 Unvereinbarkeiten aufgrund der Verwandtschaft
 Art. 12
-Die Ehegatten, Verwandten in gerader und in der Seitenlinie bis zum dritten Grad sowie die Verschwägerten bis zum zweiten Grad können nicht
-gleichzeitig Mitglieder des Staatsrates oder des gleichen Gerichtes sein.
+Die Ehegatten, Verwandte in gerader und in der Seitenlinie bis zum dritten
+Grad sowie die Verschwägerten bis zum zweiten Grad können nicht gleichzeitig Mitglieder des Staatsrates, des gleichen Gerichts, Mitglieder oder
+Stellvertreter der gleichen Kindes- und Erwachsenenschutzbehörde sein. *
 1
 
 Sie können auch nicht gleichzeitig administrative oder richterliche Ämter
 besetzen, deren eines dem anderen unmittelbar untergeordnet ist.
 2
 
+4
+
+160.5
 2.4 Unvereinbarkeiten aufgrund der Ausübung einer öffentlichen
 Funktion
 Art. 13
@@ -209,13 +229,11 @@ Magistraten
 Die vollamtlichen Magistraten müssen ihre ganze Zeit ihrer Funktion widmen. Sie dürfen keine andere Funktion ausüben noch einer anderen beruflichen Tätigkeit nachgehen.
 1
 
-Magistraten im Sinne dieses Gesetzes sind die Mitglieder des Staatsrates, des Kantonsgerichts, der Bezirks- und Strafuntersuchungsgerichte,
-des Jugendgerichts, die vollamtlichen Vertreter der Staatsanwaltschaft sowie der Staatskanzler.
+Magistraten im Sinne dieses Gesetzes sind die Mitglieder des Staatsrates,
+des Kantonsgerichts, der Bezirks- und Strafuntersuchungsgerichte, des Jugendgerichts, die vollamtlichen Vertreter der Staatsanwaltschaft sowie der
+Staatskanzler.
 2
 
-4
-
-160.5
 Art. 14
 
 Eidgenössische Räte
@@ -228,7 +246,8 @@ Sind mehrere Mitglieder des Staatsrates nach dem gleichen Wahlsystem
 gewählt worden, ist Artikel 2 Absatz 2 anwendbar.
 2
 
-Sind sie nach einem verschiedenen System gewählt worden, ist die Amtsdauer in der kantonalen Regierung entscheidend. Bei Gleichheit entscheidet das Los.
+Sind sie nach einem verschiedenen System gewählt worden, ist die Amtsdauer in der kantonalen Regierung entscheidend. Bei Gleichheit entscheidet
+das Los.
 3
 
 Art. 15
@@ -247,17 +266,17 @@ Art. 16
 
 Beamte
 
-Die Ausübung jedes Berufes oder jeder Nebenbeschäftigung durch die
-Beamten, Angestellten und Lehrkräfte wird durch die Sondergesetzgebung
+Die Ausübung jedes Berufes oder jeder Nebenbeschäftigung durch die Beamten, Angestellten und Lehrkräfte wird durch die Sondergesetzgebung
 betreffend ihr Dienstverhältnis geregelt.
 1
 
+5
+
+160.5
 3 Gemeindeordnung
 3.1 Unvereinbarkeiten aufgrund der Gewaltentrennung
 Art. 17
 1
-
-Generalrat
 
 Es können nicht Mitglieder des Generalrates sein:
 
@@ -269,24 +288,29 @@ die Mitglieder des Gemeinderates;
 der Richter und der Vizerichter;
 die Beamten und Angestellten der Gemeinde und ihrer Anstalten.
 
-5
-
-160.5
 Art. 18
 1
-
-Es können nicht Mitglieder des Gemeinderates sein:
-
-a)
-b)
-c)
 
 die Mitglieder des Burgerrates und des Generalrates;
 der Richter und der Vizerichter;
 die Beamten und Angestellten der Gemeinde und ihrer Anstalten.
 
 Art. 19
-1
+
+die Mitglieder des Gemeinde- und Generalrates;
+der Richter und der Vizerichter;
+die Beamten und Angestellten der Burgergemeinde und ihrer Anstalten.
+
+Art. 20
+
+Richter und Vizerichter
+
+Es können nicht Richter oder Vizerichter sein:
+
+a)
+b)
+
+6
 
 Burgerrat
 
@@ -296,27 +320,26 @@ a)
 b)
 c)
 
-die Mitglieder des Gemeinde- und Generalrates;
-der Richter und der Vizerichter;
-die Beamten und Angestellten der Burgergemeinde und ihrer Anstalten.
-
-Art. 20
 1
 
 Gemeinderat
 
-Richter und Vizerichter
-
-Es können nicht Richter oder Vizerichter sein:
+Es können nicht Mitglieder des Gemeinderates sein:
 
 a)
 b)
+c)
+
+1
+
+Generalrat
 
 die Mitglieder des General-, Gemeinde- oder Burgerrates;
 die Beamten und Angestellten der Einwohner- und Burgergemeinden.
 
-3.2 Unvereinbarkeiten aufgrund der Unterordnung einer Funktion
-unter eine andere Funktion
+160.5
+3.2 Unvereinbarkeiten aufgrund der Unterordnung einer Funktion unter
+eine andere Funktion
 Art. 21
 1 Das Amt des Präsidenten ist mit jenem des Sekretärs oder Kassiers der
 gleichen Körperschaft unvereinbar.
@@ -326,9 +349,6 @@ gleichen Körperschaft unvereinbar.
 Kassiers der gleichen Körperschaft unvereinbar.
 2
 
-6
-
-160.5
 3.3 Unvereinbarkeiten aufgrund der Verwandtschaft
 Art. 22
 
@@ -345,9 +365,9 @@ Art. 23
 
 Gemeindesekretär und Kassier
 
-Die Ehegatten, Verwandten und Verschwägerten in gerader Linie sowie
-die Verwandten in der Seitenlinie bis zum dritten Grad der vollamtlichen
-Ratsmitglieder oder des Präsidenten der Gemeinde können nicht die Funktion des Gemeindesekretärs oder -kassiers ausüben.
+Die Ehegatten, Verwandten und Verschwägerten in gerader Linie sowie die
+Verwandten in der Seitenlinie bis zum dritten Grad der vollamtlichen Ratsmitglieder oder des Präsidenten der Gemeinde können nicht die Funktion
+des Gemeindesekretärs oder -kassiers ausüben.
 1
 
 In aussergewöhnlichen Umständen kann der Staatsrat Abweichungen bewilligen.
@@ -362,18 +382,19 @@ Art. 24
 
 Niemand kann Mitglied von mehr als einem Gemeinderat sein.
 
+7
+
+160.5
 Art. 25
 
 Wirtschaftliche Unvereinbarkeiten
 
 Der vollamtliche Präsident sowie die vollamtlichen Gemeinderäte müssen
-ihre ganze Zeit ihrem Amte widmen. Sie können nicht eine andere berufliche Tätigkeit ausüben noch Mitglied eines Verwaltungsrates oder der Direktion einer Gesellschaft mit Erwerbszweck sein, ausser sie seien durch eine
-öffentliche Körperschaft delegiert.
+ihre ganze Zeit ihrem Amte widmen. Sie können nicht eine andere berufliche
+Tätigkeit ausüben noch Mitglied eines Verwaltungsrates oder der Direktion
+einer Gesellschaft mit Erwerbszweck sein, ausser sie seien durch eine öffentliche Körperschaft delegiert.
 1
 
-7
-
-160.5
 4 Schlussbestimmungen
 Art. 26
 1
@@ -383,7 +404,6 @@ Aufhebungen
 Mit diesem Gesetz sind aufgehoben:
 
 a)
-
 b)
 c)
 
@@ -392,8 +412,8 @@ Artikel 46 Absatz 3 und 4, 100 Absatz 1 zweiter Satz und Absatz 2,
 17. Mai 1972;
 Artikel 34 Absatz 2 und 40 Absatz 2 und 4 des Gesetzes über die
 Gemeindeordnung vom 13. November 1980;
-Artikel 14 des Gesetzes über die Gerichtsbehörden vom 13. Mai
-1960, sowie alle anderen gegenteiligen kantonalen Gesetzesbestimmungen.
+Artikel 14 des Gesetzes über die Gerichtsbehörden vom 13. Mai 1960,
+sowie alle anderen gegenteiligen kantonalen Gesetzesbestimmungen.
 
 Art. 27
 
@@ -410,7 +430,8 @@ Referendum und Inkraftsetzung
 
 Dieses Gesetz unterliegt dem fakultativen Referendum.
 
-Der Staatsrat setzt das Inkrafttreten dieses Gesetzes gleichzeitig mit jenem des Artikels 90 der Kantonsverfassung fest.
+Der Staatsrat setzt das Inkrafttreten dieses Gesetzes gleichzeitig mit jenem
+des Artikels 90 der Kantonsverfassung fest.
 2
 
 8
@@ -488,15 +509,35 @@ geändert
 
 13.09.2019
 13.09.2019
+17.12.2020
 
 01.01.2021
 01.01.2021
+01.01.2023
 
 Art. 9 Abs. 1, e)
 Art. 9 Abs. 1, f)
+Art. 9a
 
 geändert
 eingefügt
+eingefügt
+
+17.12.2020
+
+01.01.2023
+
+Art. 12 Abs. 1
+
+geändert
+
+11.03.2022
+
+01.01.2023
+
+Art. 9 Abs. 1
+
+geändert
 
 Quelle Publikation
 RO/AGS 1998 f 21, 338
@@ -517,6 +558,11 @@ BO/Abl. 40/2014,
 27/2016
 RO/AGS 2020-054
 RO/AGS 2020-054
+RO/AGS 2021-123,
+2021-124
+RO/AGS 2021-123,
+2021-124
+RO/AGS 2022-102
 
 9
 
@@ -591,17 +637,33 @@ Art. 9 Abs. 1
 
 geändert
 
+Art. 9 Abs. 1
 Art. 9 Abs. 1, e)
 Art. 9 Abs. 1, f)
+Art. 9a
 
+11.03.2022
 13.09.2019
 13.09.2019
+17.12.2020
 
+01.01.2023
 01.01.2021
 01.01.2021
+01.01.2023
 
 geändert
+geändert
 eingefügt
+eingefügt
+
+Art. 12 Abs. 1
+
+17.12.2020
+
+01.01.2023
+
+geändert
 
 10
 
@@ -622,5 +684,10 @@ BO/Abl. 40/2014,
 27/2016
 BO/Abl. 40/2014,
 27/2016
+RO/AGS 2022-102
 RO/AGS 2020-054
 RO/AGS 2020-054
+RO/AGS 2021-123,
+2021-124
+RO/AGS 2021-123,
+2021-124
