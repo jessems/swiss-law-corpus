@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.1"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.1/versions/7177/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.1/versions/7590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5324"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Enteignung
 
 (EntG)
 
-vom 23.02.1984 (Fassung in Kraft getreten am 01.01.2011)
+vom 23.02.1984 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -197,7 +197,7 @@ beschliesst:
 
 ###### Art. 22 Arten der Entschädigung – Sachleistung
 
-<sup>1</sup> An Stelle der Geldleistung kann ganz oder teilweise eine Sachleistung treten, insbesondere dann, wenn infolge der Enteignung ein landwirtschaftliches oder industrielles Gewerbe nicht mehr fortgeführt werden kann, ferner bei Enteignung von Wasserrechten oder bei Störung von Wegverbindungen oder Leitungen.
+<sup>1</sup> An die Stelle der Geldleistung kann ganz oder teilweise eine Sachleistung treten, insbesondere dann, wenn infolge der Enteignung ein landwirtschaftliches oder industrielles Gewerbe nicht mehr fortgeführt werden kann, ferner bei Enteignung von Wasserrechten oder bei Störung von Mobilitätsinfrastrukturen oder Leitungen.
 
 <sup>2</sup> Auferlegt werden darf eine Sachleistung nur, wenn die Interessen des Enteigneten ausreichend gewahrt bleiben und die betreffende Leistung vom Enteigner vernünftigerweise verlangt werden kann.
 
@@ -319,7 +319,7 @@ Diese Bestandteile der Entschädigung sind einzeln zu berechnen.
 
 <sup>1</sup> Vor der öffentlichen Auflage der Pläne sind die durch das zu erstellende Werk bedingten Veränderungen im Gelände durch Aussteckungen zu markieren.
 
-<sup>2</sup> Überdies sind, wenn die Einwirkungen des Werkes auf die nicht enteigneten Teile und Nachbargrundstücke sowie auf die öffentlichen Verkehrswege und Einrichtungen anders nicht leicht beurteilt werden können, Profile aufzustellen.
+<sup>2</sup> Überdies sind, wenn die Einwirkungen des Werkes auf die nicht enteigneten Parzellen und Nachbargrundstücke sowie auf die Mobilitätsinfrastrukturen und Einrichtungen anders nicht leicht beurteilt werden können, Profile aufzustellen.
 
 <sup>3</sup> Im abgekürzten Verfahren (Art. 41) und im besonderen Verfahren (Art. 51) sind Aussteckungen und Profile nur obligatorisch, wenn sie vom Präsidenten der Kommission angeordnet werden.
 
@@ -1180,6 +1180,8 @@ BL/AGS 1984 f 28 / d 30
 | 31.05.2010 | Art. 99 | geändert | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 119 | geändert | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 128 | geändert | 01.01.2011 | 2010_066 |
+| 05.11.2021 | Art. 22 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 36 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1197,8 +1199,10 @@ BL/AGS 1984 f 28 / d 30
 | Art. 5 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 5 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 11a | eingefügt | 02.12.2008 | 01.01.2010 | 2008_154 |
+| Art. 22 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 33 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 34 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 36 Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 37 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 44 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 51 | geändert | 20.05.1994 | 01.01.1995 | BL/AGS 1994 f 266 / d 271 |
