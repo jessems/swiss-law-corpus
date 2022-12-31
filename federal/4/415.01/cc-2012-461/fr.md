@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordonnance du 23 mai 2012 sur l'encouragement du sport et de l'activité physique (Ordonnance sur l'encouragement du sport, OESp)"
 short: "OESp"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-461-20221201-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-461-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement du sport et de l’activité physique
 
 (Ordonnance sur l’encouragement du sport, OESp)
 
-du 23 mai 2012 (Etat le 1<sup>er</sup> décembre 2022)
+du 23 mai 2012 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -45,7 +45,7 @@ La Confédération soutient des programmes et des projets d’encouragement du s
 - a. de concevoir et d’encourager un sport adapté aux enfants et aux jeunes en tenant compte des principes de l’éthique et de la sécurité dans le sport;
 - b. de permettre aux enfants et aux jeunes de vivre pleinement le sport et de participer à la mise en place des activités sportives tout en favorisant leur intégration dans une communauté sportive;
 - c. de contribuer au développement et à l’épanouissement des jeunes d’un point de vue pédagogique et en termes d’intégration sociale et de santé;
-- d.[^3] ...
+- d.[^3] …
 - e. de préparer les moniteurs de sport à leurs tâches de cadres J+S en leur offrant une formation spécifique, une formation continue adaptée à leurs besoins et un suivi dans l’exercice de leur fonction.
 
 <sup>2</sup> À des fins d’intégration sociale ou de santé publique, pour réaliser l’égalité entre les sexes ou pour assurer la promotion du programme J+S, l’Office fédéral du sport (OFSPO) peut prendre des mesures encourageant des groupes spécifiques d’enfants et de jeunes à pratiquer certains sports J+S, ou propres à promouvoir J+S auprès de ces groupes.
@@ -121,11 +121,11 @@ On distingue 6 groupes d’utilisateurs (GU) au sein de J+S. L’OFSPO répartit
 - e. les offres J+S du GU 5 sont des offres proposées par des écoles, qui amènent les enfants ou les jeunes à acquérir et à appliquer, en dehors du programme scolaire obligatoire, des habiletés dans un ou plusieurs sports J+S de manière régulière et ciblée au sein d’un groupe stable; des camps J+S peuvent aussi être organisés pendant les horaires scolaires;
 - f.
   les offres J+S du GU 6 sont des offres proposées par la Confédération, des cantons, des communes, des fédérations sportives, des sociétés sportives ou des organisations au fonctionnement analogue:
-  - 1.[^10] ...
+  - 1.[^10] …
   - 2. comme mesures d’encouragement particulières au sens de l’art. 22, al. 4;
-- g.[^11] ...
+- g.[^11] …
 
-<sup>2</sup> ...[^12]
+<sup>2</sup> …[^12]
 
 ###### Art. 9 Exigences spécifiques auxquelles doivent répondre les sports J+S et les groupes d’utilisateurs
 
@@ -207,7 +207,7 @@ Font partie des cadres J+S toutes les personnes titulaires d’un certificat:[^2
 
 - a.[^24] de moniteur J+S dans un sport J+S ou de moniteur J+S Sport scolaire;
 - b. de coach J+S;
-- c.[^25] ...
+- c.[^25] …
 - d.[^26] d’expert J+S dans un sport J+S ou d’expert J+S Sport scolaire.
 
 <sup>1bis</sup> Sauf disposition contraire de la présente ordonnance ou d’ordonnances qui lui sont subordonnées, les dispositions s’appliquant aux moniteurs J+S dans un sport s’appliquent également aux moniteurs J+S Sport scolaire, et les dispositions s’appliquant aux experts J+S dans un sport s’appliquent également aux experts J+S Sport scolaire.[^27]
@@ -306,7 +306,7 @@ Ces subventions sont allouées:
 - b. si les exigences spécifiques concernant la réalisation de l’offre J+S sont respectées, et
 - c. si, une fois l’offre J+S terminée, l’organisateur a présenté le décompte en temps voulu.
 
-<sup>2bis</sup> Si le nombre minimal d’activités ne peut pas être respecté dans les cours J+S en raison des mesures prises par la Confédération pour lutter contre le coronavirus, l’OFSPO octroie des subventions; les subventions sont versées en fonction des activités effectivement réalisées.[^42]
+<sup>2bis</sup> …[^42]
 
 <sup>3</sup> L’OFSPO fixe dans chaque cas le montant des subventions dans la limite des crédits autorisés et des subventions maximales fixées par le DDPS.
 
@@ -324,7 +324,7 @@ Les autorisations sont accordées:
 - a. par l’autorité responsable de la réalisation de l’offre J+S dans le canton dans lequel l’organisation est sise pour les offres des GU 1, 2, 3 et 5, ainsi que pour les offres des communes s’adressant au GU 4;
 - b.[^44] par l’OFSPO pour les offres des cantons et des fédérations sportives nationales du GU 4 et pour les offres du GU 6.
 
-<sup>6</sup> ...[^45]
+<sup>6</sup> …[^45]
 
 ###### Art. 23 Montant des subventions allouées pour la réalisation d’offres J+S
 
@@ -336,7 +336,7 @@ Les subventions sont fonction:
 - b. du nombre, de la fréquence et du volume des entraînements et des compétitions pendant une période donnée;
 - c. du groupe d’utilisateurs;
 - c<sup>bis</sup>.[^46] du sport;
-- d.[^47] ...
+- d.[^47] …
 
 <sup>2</sup> Des subventions supplémentaires peuvent être allouées aux sports dont la pratique nécessite des mesures de sécurité ou des qualifications particulières de la part des moniteurs. Le DDPS détermine ces sports.
 
@@ -347,27 +347,17 @@ Des subventions supplémentaires peuvent être allouées:
 - a. aux offres J+S du GU 5 intégrant des enfants;
 - b. aux offres J+S intégrant des enfants et des jeunes handicapés.
 
-<sup>4</sup> ...[^48]
+<sup>4</sup> …[^48]
 
 <sup>5</sup> Le DDPS détermine le montant des subventions. Il adapte périodiquement les subventions au renchérissement.
 
-###### Art. 23a[^49] Subvention spéciale
-
-<sup>1</sup> L’OFSPO peut, dans le cadre des crédits alloués, soutenir les organisateurs d’offres J+S avec des subventions spéciales.
-
-<sup>2</sup> Une subvention spéciale peut être versée aux organisateurs d’offres J+S des groupes d’utilisateurs 1, 2 et 3 ainsi qu’aux fédérations sportives nationales du groupe d’utilisateurs 4 qui ont clôturé une offre J+S comportant des activités réalisées entre le 1<sup>er</sup> janvier et le 26 décembre 2021.
-
-<sup>3</sup> La subvention spéciale est calculée sur la base d’un pourcentage des subventions reçues par l’organisateur pour les offres J+S qu’il a clôturées en 2019. Le pourcentage est le même pour tous les organisateurs; il est plafonné à 50 % des subventions reçues en 2019.
-
-<sup>4</sup> Pour les organisateurs au sens de l’al. 2 qui n’ont clôturé aucune offre J+S en 2019, la subvention spéciale est calculée sur la base des offres clôturées en 2018.
-
-<sup>5</sup> Pour les organisateurs au sens de l’al. 2 qui ont clôturé une offre J+S pour la première fois en 2020, la subvention spéciale est calculée sur la base des offres clôturées en 2020.
+###### Art. 23a[^49]
 
 ###### Art. 24 Montant des subventions pour les coachs J+S
 
 <sup>1</sup> Les subventions pour les coachs J+S sont fonction du montant des subventions allouées pour la réalisation des offres J+S. Elles s’élèvent au maximum à 10 % de la somme globale.
 
-<sup>2</sup> Les subventions supplémentaires au sens de l’art. 23, al. 2 et 3, ne sont pas prises en compte dans le calcul de la somme globale. ...[^50]
+<sup>2</sup> Les subventions supplémentaires au sens de l’art. 23, al. 2 et 3, ne sont pas prises en compte dans le calcul de la somme globale. …[^50]
 
 <sup>3</sup> Le DDPS détermine le montant des subventions.
 
@@ -430,7 +420,7 @@ L’OFSPO conclue des contrats de prestations avec les fédérations sportives e
 
 <sup>4</sup> Il peut prendre en charge les frais de transports publics payés par les participants, les moniteurs et les auxiliaires de la formation des cadres pour se rendre aux cours de formation et de formation continue.[^52]
 
-<sup>5</sup> ...[^53]
+<sup>5</sup> …[^53]
 
 ### Section 8 Autres dispositions d’organisation
 
@@ -521,7 +511,7 @@ L’OFSPO retire la reconnaissance d’un cadre ESA dans les cas suivants:
 - a. condamnation pénale inspirant des doutes fondés sur la capacité de ce cadre à assumer sa tâche correctement;
 - b. manquements répétés aux obligations visées à l’art. 35.
 
-<sup>4</sup> ...[^60]
+<sup>4</sup> …[^60]
 
 ### Section 2 Autres mesures d’encouragement du sport et de l’activité physique[^61]
 
@@ -539,7 +529,7 @@ L’OFSPO retire la reconnaissance d’un cadre ESA dans les cas suivants:
 
 ## Chapitre 4 Fédérations sportives nationales
 
-###### Art. 41 ...[^65]
+###### Art. 41 …[^65]
 
 <sup>1</sup> La fédération faîtière du sport suisse reçoit une subvention annuelle pour encourager, développer et soutenir le sport suisse.
 
@@ -869,13 +859,7 @@ La HEFSM peut proposer des filières de formation continue menant aux titres sui
 
 <sup>4</sup> Le DDPS règle l’orientation des études et les prestations d’études à fournir dans le cadre des filières de formation continue ainsi que les exigences liées aux diplômes conformément aux dispositions d’exécution de la LEHE[^91].
 
-###### Art. 63a[^92] Adaptation des filières d’études pendant l’épidémie de coronavirus
-
-<sup>1</sup> La HEFSM peut adapter de manière appropriée le contenu, la date, la forme et le volume des filières d’études, des formations continues et des évaluations de compétences qui ne peuvent pas être réalisées conformément aux exigences des livrets des modules en vigueur en raison des mesures prises par la Confédération pour lutter contre le coronavirus, tant que cela correspond aux objectifs des études. Elle peut adapter les tests d’aptitude préalables à l’admission aux études.
-
-<sup>2</sup> Il n’est pas facturé d’émoluments aux étudiants lorsque, en raison des mesures prises par la Confédération pour lutter contre le coronavirus, ils se désistent ou s’abstiennent de participer aux cours ou aux évaluations de compétences, ou lorsque les cours ou les évaluations de compétences sont, pour cette raison, reportés ou annulés.
-
-<sup>3</sup> Les étudiants qui n’ont pas pu suivre les cours pendant plus de trois semaines en raison d’une convocation à l’armée, à la protection civile ou au service civil en vue de lutter contre le coronavirus ont le droit de demander *a posteriori* un congé pour le semestre d’études. Les taxes d’études déjà acquittées seront remboursées.
+###### Art. 63a[^92]
 
 ###### Art. 64[^93]
 
@@ -967,13 +951,13 @@ L’OFSPO peut, en complément des statistiques de l’Office fédéral de la st
 
 <sup>1</sup>
 
-La Confédération peut participer aux frais de candidature et d’organisation de manifestations sportives internationales si les conditions suivantes sont remplies:
+La Confédération peut participer aux frais de candidature et d’organisation d’une manifestation sportive internationale si les conditions suivantes sont remplies:
 
-- a. le sport concerné revêt une importance particulière en Suisse ou la manifestation revêt une importance particulière pour la place économique suisse;
+- a. le sport concerné revêt une importance particulière en Suisse ou la manifestation revêt une importance particulière pour l’économie suisse;
 - b. il s’agit d’un événement d’envergure européenne ou mondiale qui n’a pas lieu régulièrement en Suisse;
 - c. il s’agit d’un événement qui ne s’inscrit pas dans les séries de compétitions disputées régulièrement;
 - d. l’organisation de la manifestation sportive est attribuée par une fédération internationale ou un organisateur international sur la base d’une candidature;
-- e. la fédération chapeautant le sport dont relève la manifestation prend des mesures d’encouragement spéciales dans le cadre de la manifestation sportive.
+- e. des mesures d’encouragement particulières au sens de l’art. 72*a*, al. 1, sont prises en lien avec la manifestation concernée.[^99]
 
 <sup>2</sup> La participation s’élève au maximum à la moitié du montant imputable alloué conjointement par les cantons et les communes à la manifestation. Le DDPS fixe le montant imputable.
 
@@ -990,7 +974,36 @@ Le montant de la participation dépend:
 
 <sup>5</sup> L’al. 1, let. a et b ainsi que les al. 2 et 3 sont applicables par analogie au soutien des congrès de sport internationaux.
 
-###### Art. 72a[^99] Formation et formation continue des entraîneurs
+###### Art. 72a[^100] Mesures d’encouragement particulières en lien avec les manifestations sportives internationales
+
+<sup>1</sup> Sont considérées comme mesures d’encouragement particulières les mesures prises en lien avec la manifestation sportive internationale qui génèrent une plus-value pour l’encouragement du sport concerné en Suisse.
+
+<sup>2</sup>
+
+La Confédération peut participer aux coûts de mesures d’encouragement particulières si ces mesures:
+
+- a. se fondent sur une stratégie d’encouragement de la fédération sportive nationale compétente pour le sport concerné, et
+- b. contribuent à augmenter l’activité physique et sportive.
+
+<sup>3</sup> La Confédération ne participe pas aux coûts des mesures d’encouragement particulières qui ouvrent droit à des subventions au titre du programme Jeunesse et sport.
+
+<sup>4</sup> La participation de la Confédération est limitée à quatre ans, la date de la manifestation devant se situer durant la période de subventionnement.
+
+<sup>5</sup>
+
+Le montant de la participation de la Confédération dépend:
+
+- a. des moyens disponibles;
+- b. de l’importance des mesures pour l’encouragement du sport et de l’activité physique en général, et
+- c. du coût total de la manifestation.
+
+<sup>6</sup> Il couvre 50 % au plus des coûts des mesures.
+
+<sup>7</sup> La fédération sportive nationale est chargée d’assurer le financement des mesures.
+
+<sup>8</sup> Elle établit une comptabilité distincte concernant la mise en œuvre des mesures. Elle rend compte à l’OFSPO de leur mise en œuvre et de leur effet.
+
+###### Art. 72b[^101] Formation et formation continue des entraîneurs
 
 <sup>1</sup> L’OFSPO gère un centre de compétences pour la formation et la formation continue des entraîneurs de la relève dans le sport de compétition et des sportifs d’élite.
 
@@ -1000,9 +1013,9 @@ Le montant de la participation dépend:
 
 <sup>4</sup> Il peut collaborer avec des organisations du monde du travail dans le domaine de la formation professionnelle des entraîneurs ainsi qu’avec d’autres institutions suisses ou étrangères dans le domaine de la formation des entraîneurs.
 
-# Titre 4 Éthique et sécurité[^100]
+# Titre 4 Éthique et sécurité[^102]
 
-## Chapitre 1 Dopage[^101]
+## Chapitre 1 Dopage[^103]
 
 ###### Art. 73 Agence nationale de lutte contre le dopage
 
@@ -1095,7 +1108,7 @@ Les autorités judiciaires et les autorités de poursuite pénale ne peuvent tra
 - a. elles ne lèsent pas les droits de la personnalité de tiers;
 - b. elles ne compromettent pas l’instruction pénale.
 
-## Chapitre 2[^102] Manipulation de compétitions sportives
+## Chapitre 2[^104] Manipulation de compétitions sportives
 
 ###### Art. 78a
 
@@ -1114,25 +1127,25 @@ Il subordonne les aides financières aux organisations sportives à l’adoption
 - b. sensibiliser leurs membres au risque de manipulation des compétitions par la formation, le conseil, la mise à disposition de documents et l’information;
 - c. veiller à ce que les juges et les arbitres qui interviennent dans une compétition soient nommés le plus tardivement possible.
 
-<sup>4</sup> L’OFSPO peut supprimer ou réduire les aides financières octroyées aux organisations sportives qui violent leurs obligations d’informer au sens de l’art. 64, al. 2, de la loi du 29 septembre 2017 sur les jeux d’argent[^103].
+<sup>4</sup> L’OFSPO peut supprimer ou réduire les aides financières octroyées aux organisations sportives qui violent leurs obligations d’informer au sens de l’art. 64, al. 2, de la loi du 29 septembre 2017 sur les jeux d’argent[^105].
 
 # Titre 5 Exécution
 
 ###### Art. 79 Procédure pour le versement d’aides financières
 
-Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions[^104] sont applicables.
+Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions[^106] sont applicables.
 
 ###### Art. 80 Émoluments et prix pour les prestations de l’OFSPO
 
-<sup>1</sup> ...[^105]
+<sup>1</sup> …[^107]
 
-<sup>2</sup> Pour fixer le prix des formations continues visées à l’art. 57, al. 2, l’OFSPO prend en compte les principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^106].[^107]
+<sup>2</sup> Pour fixer le prix des formations continues visées à l’art. 57, al. 2, l’OFSPO prend en compte les principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^108].[^109]
 
 <sup>3</sup> L’OFSPO publie une liste de prix pour les prestations commerciales courantes.
 
 <sup>4</sup> Il est habilité à ne pas fournir de nouvelles prestations en cas de retard de paiement des émoluments.
 
-###### Art. 80a[^108] Équipement des collaborateurs de l’OFSPO
+###### Art. 80a[^110] Équipement des collaborateurs de l’OFSPO
 
 <sup>1</sup> L’OFSPO peut remettre à ses collaborateurs des vêtements uniformes servant à leur identification, notamment lors d’activités de formation et d’autres activités impliquant un contact avec des tiers.
 
@@ -1144,36 +1157,36 @@ Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que 
 
 Sont abrogées:
 
-- 1. l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports[^109];
-- 2. l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des sports dans les écoles professionnelles[^110];
-- 3. l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation physique dans les universités[^111];
-- 4. l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter lors des contrôles antidopage[^112].
+- 1. l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports[^111];
+- 2. l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des sports dans les écoles professionnelles[^112];
+- 3. l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation physique dans les universités[^113];
+- 4. l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter lors des contrôles antidopage[^114].
 
 ###### Art. 82 Modification du droit en vigueur
 
-...[^113]
+…[^115]
 
 ###### Art. 83 Dispositions transitoires
 
 <sup>1</sup> Les offres J+S des GU 1 à 5 destinées aux enfants et aux jeunes ainsi que les offres de la formation des cadres J+S ayant déjà débuté lors de l’entrée en vigueur de la présente ordonnance sont menées à leur terme et décomptées en vertu de l’ancien droit.
 
-<sup>2</sup> Les offres J+S du GU 7 ayant déjà débuté lors de l’entrée en vigueur de la présente ordonnance sont réalisées en vertu des nouvelles dispositions. L’OFSPO peut conclure avec les organisateurs des conventions portant sur un soutien forfaitaire. Ces conventions sont valables au plus tard jusqu’au 30 septembre 2014[^114].
+<sup>2</sup> Les offres J+S du GU 7 ayant déjà débuté lors de l’entrée en vigueur de la présente ordonnance sont réalisées en vertu des nouvelles dispositions. L’OFSPO peut conclure avec les organisateurs des conventions portant sur un soutien forfaitaire. Ces conventions sont valables au plus tard jusqu’au 30 septembre 2014[^116].
 
 <sup>3</sup> Le plan d’études cadre au sens de l’art. 53 doit être établi dans les 2 ans suivant l’entrée en vigueur de la présente ordonnance. Les plans d’études pour le sport doivent être établis dans les 2 ans suivant l’entrée en vigueur du plan d’études cadre.
 
-###### Art. 83a[^115] Disposition transitoire relative à la modification du 20 août 2014
+###### Art. 83a[^117] Disposition transitoire relative à la modification du 20 août 2014
 
 Les conventions visées à l’art. 83, al. 2, sont valables au plus tard jusqu’au 31 décembre 2015.
 
-###### Art. 83b[^116] Disposition transitoire relative à la modification du 11 septembre 2015
+###### Art. 83b[^118] Disposition transitoire relative à la modification du 11 septembre 2015
 
 Les conventions visées à l’art. 83, al. 2, ont effet jusqu’au 31 décembre 2019 au plus tard.
 
-###### Art. 83c[^117]
+###### Art. 83c[^119]
 
-###### Art. 83d[^118]
+###### Art. 83d[^120]
 
-###### Art. 83e[^119] Disposition transitoire relative à la modification du 30 mars 2022
+###### Art. 83e[^121] Disposition transitoire relative à la modification du 30 mars 2022
 
 <sup>1</sup> Jusqu’au 30 novembre 2025, les offres J+S proposées par des organisateurs qui ont clôturé une offre J+S entre le 1<sup>er</sup> décembre 2019 et le 30 novembre 2022 bénéficient d’autorisations même si ceux-ci ne sont pas encore enregistrés selon les modalités prévues par l’art. 10*a*.
 
@@ -1363,24 +1376,26 @@ Le transfert d’acides nucléiques ou de séquences d’acides nucléiques et/o
 [^96]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
 [^97]: [RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651, 2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639. RO 2013 4425 art. 57 al. 1]. Voir actuellement la LF du 14 déc. 2012 (RS 420.1).
 [^98]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
-[^99]: Introduit par le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
-[^100]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^101]: Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^102]: Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^103]: RS 935.51
-[^104]: RS 616.1
-[^105]: Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du sport, avec effet au 1er janv. 2018 (RO 2017 6601).
-[^106]: RS 419.1
-[^107]: Nouvelle teneur selon le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
-[^108]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
-[^109]: [RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966, 2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3, 2011 5227 ch. I 4.2]
-[^110]: [RO 1976 1403, 1998 1822 art. 24 al. 1 let. e]
-[^111]: [RO 1987 1464, 1996 2243 ch I 22 3021]
-[^112]: [RO 2001 2971, 2007 1469 annexe 4 ch. 6]
-[^113]: Les mod. peuvent être consultées au RO 2012 3967
-[^114]: Voir aussi l’art. 83a.
-[^115]: Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2841).
-[^116]: Introduit par le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 3701).
-[^117]: Introduit par le ch. I de l’O du 3 avr. 2020 (RO 2020 1513). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 217).
-[^118]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur du 1er juin 2020 au 31 déc. 2021 (RO 2020 1757).
-[^119]: Introduit par le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 217).
+[^99]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 810).
+[^100]: Introduit par le ch. I de l’O du 2 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 810).
+[^101]: Anciennement art. 72a. Introduit par le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
+[^102]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^103]: Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^104]: Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^105]: RS 935.51
+[^106]: RS 616.1
+[^107]: Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du sport, avec effet au 1er janv. 2018 (RO 2017 6601).
+[^108]: RS 419.1
+[^109]: Nouvelle teneur selon le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
+[^110]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
+[^111]: [RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966, 2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3, 2011 5227 ch. I 4.2]
+[^112]: [RO 1976 1403, 1998 1822 art. 24 al. 1 let. e]
+[^113]: [RO 1987 1464, 1996 2243 ch I 22 3021]
+[^114]: [RO 2001 2971, 2007 1469 annexe 4 ch. 6]
+[^115]: Les mod. peuvent être consultées au RO 2012 3967
+[^116]: Voir aussi l’art. 83a.
+[^117]: Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2841).
+[^118]: Introduit par le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 3701).
+[^119]: Introduit par le ch. I de l’O du 3 avr. 2020 (RO 2020 1513). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 217).
+[^120]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur du 1er juin 2020 au 31 déc. 2021 (RO 2020 1757).
+[^121]: Introduit par le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 217).

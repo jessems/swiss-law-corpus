@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20221201-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung von Sport und Bewegung
 
 (Sportförderungsverordnung, SpoFöV)
 
-vom 23. Mai 2012 (Stand am 1. Dezember 2022)
+vom 23. Mai 2012 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -307,7 +307,7 @@ Die Beiträge werden gewährt, wenn:
 - b. die spezifischen Anforderungen an die Durchführung des J+S-Angebots eingehalten sind; und
 - c. die Abrechnungsunterlagen vom Organisator rechtzeitig nach Abschluss des J+S-Angebots eingereicht worden sind.
 
-<sup>2bis</sup> Kann in J+S-Kursen als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus die erforderliche Mindestanzahl von Aktivitäten nicht eingehalten werden, so gewährt das BASPO Beiträge; die Beiträge werden für die tatsächlich durchgeführten Aktivitäten gewährt.[^41]
+<sup>2bis</sup> …[^41]
 
 <sup>3</sup> Das BASPO bestimmt im Einzelfall die Beiträge im Rahmen der bewilligten Kredite und der vom VBS festgelegten Maximalbeiträge.
 
@@ -352,17 +352,7 @@ Zusätzliche Beiträge können ausgerichtet werden an:
 
 <sup>5</sup> Das VBS legt den Umfang der Beiträge fest. Es passt die Beiträge periodisch der Teuerung an.
 
-###### Art. 23a[^48] Sonderbeitrag
-
-<sup>1</sup> Das BASPO kann im Rahmen der bewilligten Kredite Organisatoren von J+S-Angeboten mit Sonderbeiträgen unterstützen.
-
-<sup>2</sup> Einen Sonderbeitrag erhalten Organisatoren von J+S-Angeboten der Nutzergruppen 1, 2 und 3 sowie nationale Sportverbände der Nutzergruppe 4, die ein J+S-Angebot mit Aktivitäten im Zeitraum zwischen dem 1. Januar 2021 und dem 26. Dezember 2021 abgeschlossen haben.
-
-<sup>3</sup> Der Sonderbeitrag errechnet sich als Prozentsatz auf den Beiträgen, die der Organisator für seine im Jahr 2019 abgeschlossenen J+S-Angebote erhalten hat. Der Prozentsatz ist für alle Organisatoren identisch; er beträgt höchstens 50 Prozent der im Jahr 2019 bezogenen Beiträge.
-
-<sup>4</sup> Für Organisatoren nach Absatz 2, die im Jahr 2019 keine J+S-Angebote abgeschlossen haben, errechnet sich der Beitrag auf Basis der im Jahr 2018 abgeschlossenen Angebote.
-
-<sup>5</sup> Für Organisatoren nach Absatz 2, die erstmals im Jahr 2020 ein J+S-Angebot abgeschlossen haben, errechnet sich der Beitrag auf der Basis der im Jahr 2020 abgeschlossenen Angebote.
+###### Art. 23a[^48]
 
 ###### Art. 24 Umfang der Beiträge für J+S-Coaches
 
@@ -870,13 +860,7 @@ Die EHSM kann Weiterbildungsstudiengänge anbieten, die zu einem der folgenden A
 
 <sup>4</sup> Das VBS regelt die Ausrichtung und die Studienleistungen der Weiterbildungsstudiengänge sowie die Anforderungen an die Abschlüsse gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^90].
 
-###### Art. 63a[^91] Anpassungen der Studiengänge während der Covid-19-Epidemie
-
-<sup>1</sup> Die EHSM kann Studiengänge, Weiterbildungen und Kompetenznachweise, die als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus nicht nach den Vorgaben des jeweils gültigen Modulhandbuchs durchgeführt werden können, bezüglich Inhalt, Zeitpunkt, Form und Umfang in anderer geeigneter Weise, die der Zielsetzung des Studiengangs entspricht, durchführen. Sie kann die Eignungsabklärungen zur Aufnahme ins Studium anpassen.
-
-<sup>2</sup> Müssen Studierende als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus Lehrveranstaltungen oder Kompetenznachweise verschieben oder absagen, sich von ihnen abmelden oder ihnen fernbleiben, so ergeben sich für sie keine Gebührenfolgen.
-
-<sup>3</sup> Studierende, die als Folge eines angeordneten Militär-, Zivilschutz- oder Zivildiensteinsatzes zur Bekämpfung des Coronavirus während mehr als drei Wochen dem Unterricht fernbleiben mussten, haben das Recht, sich nachträglich für das Studiensemester beurlauben zu lassen. Geleistete Studiengebühren werden rückerstattet.
+###### Art. 63a[^91]
 
 ###### Art. 64[^92]
 
@@ -968,13 +952,13 @@ Das BASPO kann in Ergänzung zu den Statistiken des Bundesamts für Statistik sp
 
 <sup>1</sup>
 
-Die Beteiligung des Bundes an den Kosten der Kandidatur für internationale Sportanlässe oder von deren Durchführung ist möglich, wenn folgende Voraussetzungen erfüllt sind:
+Der Bund kann sich an den Kosten der Kandidatur oder der Durchführung eines internationalen Sportanlasses beteiligen, wenn:
 
-- a. Der betreffenden Sportart kommt in der Schweiz oder dem Anlass kommt für den Standort Schweiz eine besondere Bedeutung zu.
-- b. Es handelt sich um ein Ereignis von europäischer oder weltweiter Bedeutung, das nicht regelmässig in der Schweiz durchgeführt wird.
-- c. Es handelt sich um ein Ereignis ausserhalb von regelmässig stattfindenden Wettkampfserien.
-- d. Die Durchführung des Sportanlasses wird aufgrund einer Bewerbung durch einen internationalen Verband oder einen internationalen Organisator vergeben.
-- e. Der Sportverband, in dessen Sportart der Anlass stattfindet, trifft im Zusammenhang mit dem Sportanlass besondere Fördermassnahmen.
+- a. der betreffenden Sportart in der Schweiz oder dem Anlass für den Standort Schweiz eine besondere Bedeutung zukommt;
+- b. es sich um ein Ereignis von europäischer oder weltweiter Bedeutung handelt, das nicht regelmässig in der Schweiz durchgeführt wird;
+- c. es sich um ein Ereignis ausserhalb von regelmässig stattfindenden Wettkampfserien handelt;
+- d. die Durchführung des Sportanlasses aufgrund einer Bewerbung durch einen internationalen Verband oder einen internationalen Organisator vergeben wird; und
+- e. im Zusammenhang mit der Durchführung des Anlasses besondere Förder-massnahmen nach Artikel 72*a* Absatz 1 getroffen werden.[^98]
 
 <sup>2</sup> Der Beitrag beträgt höchstens die Hälfte des anrechenbaren Betrags, den Kantone und Gemeinden zusammen an den Anlass leisten. Das VBS legt den anrechenbaren Betrag fest.
 
@@ -991,7 +975,36 @@ Die Höhe des Beitrags richtet sich nach:
 
 <sup>5</sup> Für die Unterstützung von internationalen Sportkongressen gelten die Absätze 1 Buchstaben a und b sowie 2 und 3 sinngemäss.
 
-###### Art. 72a[^98] Aus- und Weiterbildung von Trainerinnen und Trainern
+###### Art. 72a[^99] Besondere Fördermassnahmen im Zusammenhang mit internationalen Sportanlässen
+
+<sup>1</sup> Als besondere Fördermassnahmen gelten Massnahmen, die im Zusammenhang mit dem internationalen Sportanlass stehen und einen Mehrwert für die Förderung der entsprechenden Sportart in der Schweiz generieren.
+
+<sup>2</sup>
+
+Der Bund kann sich an den Kosten von besonderen Fördermassnahmen beteiligen, wenn die Massnahmen:
+
+- a. auf einem Förderkonzept des nationalen Sportverbands basieren, in dessen Sportart der Anlass stattfindet; und
+- b. zur Steigerung der Sport- und Bewegungsaktivitäten beitragen.
+
+<sup>3</sup> Der Bund beteiligt sich nicht an den Kosten von besonderen Fördermassnahmen, bei denen Anspruch auf Unterstützung mit Beiträgen aus dem Programm Jugend und Sport besteht.
+
+<sup>4</sup> Die Beteiligung des Bundes ist auf vier Jahre begrenzt, wobei das Datum des Sportanlasses innerhalb der Förderperiode liegen muss.
+
+<sup>5</sup>
+
+Der Beitrag des Bundes richtet sich nach:
+
+- a. den zur Verfügung stehenden Mitteln;
+- b. der Bedeutung der Massnahmen für die allgemeine Sport- und Bewegungsförderung; und
+- c. den Gesamtkosten des Anlasses.
+
+<sup>6</sup> Er deckt höchstens 50 Prozent der Kosten der Massnahmen.
+
+<sup>7</sup> Der nationale Sportverband ist verantwortlich für die Sicherstellung der Finanzierung der Massnahmen.
+
+<sup>8</sup> Er führt betreffend die Umsetzung der Massnahmen eine separate Rechnung. Er erstattet dem BASPO Bericht über die Umsetzung und die Wirkung der Massnahmen.
+
+###### Art. 72b[^100] Aus- und Weiterbildung von Trainerinnen und Trainern
 
 <sup>1</sup> Das BASPO führt ein Kompetenzzentrum für die Aus- und Weiterbildung von Trainerinnen und Trainern im leistungsorientierten Nachwuchssport und im Spitzensport.
 
@@ -1001,9 +1014,9 @@ Die Höhe des Beitrags richtet sich nach:
 
 <sup>4</sup> Es kann mit Organisationen der Arbeitswelt im Bereich der Trainerberufsbildung und mit weiteren inländischen oder ausländischen Institutionen im Bereich der Trainerbildung zusammenarbeiten.
 
-# 4. Titel: Fairness und Sicherheit[^99]
+# 4. Titel: Fairness und Sicherheit[^101]
 
-## 1. Kapitel: Doping[^100]
+## 1. Kapitel: Doping[^102]
 
 ###### Art. 73 Nationale Agentur zur Bekämpfung von Doping
 
@@ -1096,7 +1109,7 @@ Sie dürfen die Informationen nur weitergeben, wenn dadurch:
 - a. die Persönlichkeitsrechte Dritter nicht beeinträchtigt werden; und
 - b. der Zweck der Strafuntersuchung nicht gefährdet wird.
 
-## 2. Kapitel:[^101] Manipulation von Sportwettkämpfen
+## 2. Kapitel:[^103] Manipulation von Sportwettkämpfen
 
 ###### Art. 78a
 
@@ -1115,25 +1128,25 @@ Es gewährt Finanzhilfen nur an Sportorganisationen, die in ihrem Bereich über 
 - b. die Mitglieder der Organisation für das Risiko einer Manipulation von Sportwettbewerben durch Ausbildung, Beratung, Dokumentation und Information sensibilisieren;
 - c. vorsehen, dass die für einen Wettkampf vorgesehenen Kampfrichterinnen und Kampfrichter sowie Schiedsrichterinnen und Schiedsrichter zum spätestmöglichen Zeitpunkt benannt werden.
 
-<sup>4</sup> Das BASPO kann Finanzhilfen an Sportorganisationen streichen oder kürzen, wenn diese ihre Meldepflichten nach Artikel 64 Absatz 2 des Geldspielgesetzes vom 29. September 2017[^102] verletzen.
+<sup>4</sup> Das BASPO kann Finanzhilfen an Sportorganisationen streichen oder kürzen, wenn diese ihre Meldepflichten nach Artikel 64 Absatz 2 des Geldspielgesetzes vom 29. September 2017[^104] verletzen.
 
 # 5. Titel: Vollzug
 
 ###### Art. 79 Verfahren zur Ausrichtung von Finanzhilfen
 
-Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 1990[^103] anwendbar.
+Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 1990[^105] anwendbar.
 
 ###### Art. 80 Gebühren und Preise für Leistungen des BASPO
 
-<sup>1</sup> …[^104]
+<sup>1</sup> …[^106]
 
-<sup>2</sup> Das BASPO beachtet bei der Festsetzung der Preise für Weiterbildungen nach Artikel 57 Absatz 2 die Grundsätze von Artikel 9 des Bundesgesetzes vom 20. Juni 2014[^105] über die Weiterbildung.[^106]
+<sup>2</sup> Das BASPO beachtet bei der Festsetzung der Preise für Weiterbildungen nach Artikel 57 Absatz 2 die Grundsätze von Artikel 9 des Bundesgesetzes vom 20. Juni 2014[^107] über die Weiterbildung.[^108]
 
 <sup>3</sup> Das BASPO veröffentlicht Preislisten für regelmässig erbrachte gewerbliche Leistungen.
 
 <sup>4</sup> Befinden sich Gebührenschuldnerinnen und -schuldner mit der Bezahlung von Gebühren im Verzug, so ist das BASPO berechtigt, sie bis zur vollständigen Bezahlung von der Erbringung weiterer Dienstleistungen auszuschliessen.
 
-###### Art. 80a[^107] Ausrüstung von Mitarbeiterinnen und Mitarbeitern des BASPO
+###### Art. 80a[^109] Ausrüstung von Mitarbeiterinnen und Mitarbeitern des BASPO
 
 <sup>1</sup> Das BASPO kann seinen Mitarbeiterinnen und Mitarbeitern einheitliche Kleidungsstücke abgeben zu ihrer Kennzeichnung, namentlich bei Ausbildungstätigkeiten und andern Tätigkeiten im Kontakt zu Dritten.
 
@@ -1145,36 +1158,36 @@ Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie abweic
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. Oktober 1987[^108] über die Förderung von Turnen und Sport;
-- 2. Verordnung vom 14. Juni 1976[^109] über Turnen und Sport an Berufsschulen;
-- 3. Verordnung vom 21. Oktober 1987[^110] über die Turn- und Sportlehrerausbildung an Hochschulen;
-- 4. Verordnung vom 17. Oktober 2001[^111] über die Mindestanforderungen bei der Durchführung von Dopingkontrollen.
+- 1. Verordnung vom 21. Oktober 1987[^110] über die Förderung von Turnen und Sport;
+- 2. Verordnung vom 14. Juni 1976[^111] über Turnen und Sport an Berufsschulen;
+- 3. Verordnung vom 21. Oktober 1987[^112] über die Turn- und Sportlehrerausbildung an Hochschulen;
+- 4. Verordnung vom 17. Oktober 2001[^113] über die Mindestanforderungen bei der Durchführung von Dopingkontrollen.
 
 ###### Art. 82 Änderung bisherigen Rechts
 
-…[^112]
+…[^114]
 
 ###### Art. 83 Übergangsbestimmungen
 
 <sup>1</sup> J+S-Angebote für Kinder und Jugendliche in den NG 1–5 sowie Angebote der J+S-Kaderbildung, die bei Inkraftsetzung dieser Verordnung bereits begonnen haben, werden nach bisherigem Recht zu Ende geführt und abgerechnet.
 
-<sup>2</sup> J+S-Angebote der NG 7, die bei Inkraftsetzung dieser Verordnung bereits begonnen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben Gültigkeit bis längstens zum 30. September 2014[^113].
+<sup>2</sup> J+S-Angebote der NG 7, die bei Inkraftsetzung dieser Verordnung bereits begonnen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben Gültigkeit bis längstens zum 30. September 2014[^115].
 
-<sup>3</sup> …[^114]
+<sup>3</sup> Der Rahmenlehrplan nach Artikel 53 ist innert zwei Jahren nach Inkrafttreten dieser Verordnung zu erlassen. Die Lehrpläne Sport sind innert zwei Jahren nach Inkrafttreten des Rahmenlehrplans zu erlassen.
 
-###### Art. 83a[^115] Übergangsbestimmung zur Änderung vom 20. August 2014
+###### Art. 83a[^116] Übergangsbestimmung zur Änderung vom 20. August 2014
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember 2015 gültig.
 
-###### Art. 83b[^116] Übergangbestimmung zur Änderung vom 11. September 2015
+###### Art. 83b[^117] Übergangbestimmung zur Änderung vom 11. September 2015
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember 2019 gültig.
 
-###### Art. 83c[^117]
+###### Art. 83c[^118]
 
-###### Art. 83d[^118]
+###### Art. 83d[^119]
 
-###### Art. 83e[^119] Übergangsbestimmung zur Änderung vom 30. März 2022
+###### Art. 83e[^120] Übergangsbestimmung zur Änderung vom 30. März 2022
 
 <sup>1</sup> J+S-Angebote von Organisatoren, die zwischen dem 1. Dezember 2019 und dem 30. November 2022 ein J+S-Angebot abgeschlossen haben, werden bis zum 30. November 2025 auch dann bewilligt, wenn die Organisatoren nicht nach Artikel 10*a* registriert sind.
 
@@ -1363,25 +1376,26 @@ Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gü
 [^95]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
 [^96]: [AS 1984 28; 1992 1027 Art. 19; 1993 901 Anhang Ziff. 4, 2080 Anhang Ziff. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 Anhang Ziff. 39; 2008 433; 2010 651; 2011 4497 Ziff. I 1; 2012 3655 Ziff. I 13; 2013 2639. AS 2013 4425 Art. 57 Abs. 1]. Siehe heute: das BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation (SR 420.1).
 [^97]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^98]: Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^99]: Fassung gemäss Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^100]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^101]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^102]: SR 935.51
-[^103]: SR 616.1
-[^104]: Aufgehoben durch Art. 10 der V vom 15. Nov. 2017 über die Gebühren des Bundesamts für Sport, mit Wirkung seit 1. Jan. 2018 (AS 2017 6601).
-[^105]: SR 419.1
-[^106]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
-[^107]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
-[^108]: [AS 1987 1703; 1990 981; 1994 1392; 1996 3018; 1998 1472; 2000 2427, 2966; 2002 723 Anhang 2 Ziff. 2, 4003, 2004 4593; 2005 257; 2006 4705 Ziff. II 28; 2007 4297, 5823 Ziff. I 3; 2011 5227 Ziff. I 4.2]
-[^109]: [AS 1976 1403; 1998 1822 Art. 24 Abs. 1 Bst. e]
-[^110]: [AS 1987 1464;1996 2243 Ziff. I 22, 3021]
-[^111]: [AS 2001 2971; 2007 1469 Anhang 4 Ziff. 6]
-[^112]: Die Änderungen können unter AS 2012 3967 konsultiert werden.
-[^113]: S. auch: Art. 83a.
-[^114]: Aufgehoben durch Ziff. I der V vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 217).
-[^115]: Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
-[^116]: Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
-[^117]: Eingefügt durch Ziff. I der V vom 3. April 2020 (AS 2020 1513). Aufgehoben durch Ziff. I der V vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 217).
-[^118]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
-[^119]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
+[^98]: Fassung gemäss Ziff. I der V vom 2. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 810).
+[^99]: Eingefügt durch Ziff. I der V vom 2. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 810).
+[^100]: Ursprünglich: Art. 72a. Eingefügt durch Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^101]: Fassung gemäss Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^102]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^103]: Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^104]: SR 935.51
+[^105]: SR 616.1
+[^106]: Aufgehoben durch Art. 10 der V vom 15. Nov. 2017 über die Gebühren des Bundesamts für Sport, mit Wirkung seit 1. Jan. 2018 (AS 2017 6601).
+[^107]: SR 419.1
+[^108]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
+[^109]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
+[^110]: [AS 1987 1703; 1990 981; 1994 1392; 1996 3018; 1998 1472; 2000 2427, 2966; 2002 723 Anhang 2 Ziff. 2, 4003, 2004 4593; 2005 257; 2006 4705 Ziff. II 28; 2007 4297, 5823 Ziff. I 3; 2011 5227 Ziff. I 4.2]
+[^111]: [AS 1976 1403; 1998 1822 Art. 24 Abs. 1 Bst. e]
+[^112]: [AS 1987 1464;1996 2243 Ziff. I 22, 3021]
+[^113]: [AS 2001 2971; 2007 1469 Anhang 4 Ziff. 6]
+[^114]: Die Änderungen können unter AS 2012 3967 konsultiert werden.
+[^115]: S. auch: Art. 83a.
+[^116]: Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
+[^117]: Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
+[^118]: Eingefügt durch Ziff. I der V vom 3. April 2020 (AS 2020 1513). Aufgehoben durch Ziff. I der V vom 30. März 2022, mit Wirkung seit 1. Dez. 2022 (AS 2022 217).
+[^119]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^120]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Dez. 2022 (AS 2022 217).
