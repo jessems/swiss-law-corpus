@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordinanza del 7 novembre 2007 concernente la perequazione finanziaria e la compensazione degli oneri (OPFC)"
 short: "OPFC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-792-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-792-20230101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la perequazione finanziaria <br>e la compensazione degl
 
 (OPFC)
 
-del 7 novembre 2007 (Stato 1° gennaio 2022)
+del 7 novembre 2007 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -593,9 +593,11 @@ Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario net
 
 <sup>2</sup> Per quanto riguarda l’utile di queste persone giuridiche, il calcolo della quota di utili di cui all’articolo 57*b* capoverso 1 moltiplicato per il relativo fattore beta si basa sulla media ponderata degli ultimi tre anni in cui la persona giuridica aveva uno statuto fiscale speciale.
 
+<sup>2</sup> <sup>bis</sup> Per le società non tassate definitivamente negli anni di calcolo 2020–2024, la quota di utili calcolata secondo il capoverso 2 è considerata di qualità equivalente a quella dei dati tassati definitivamente secondo l’articolo 19 capoversi 5 e 6 nella versione del 1° gennaio 2016[^63].[^64]
+
 <sup>3</sup> Se una persona giuridica con statuto fiscale speciale è oggetto di una ristrutturazione, la ponderazione di cui all’articolo 57*b* è considerata in misura proporzionale.
 
-###### Art. 57d[^63]
+###### Art. 57d[^65]
 
 # Titolo 7: Disposizioni finali
 
@@ -603,8 +605,8 @@ Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario net
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 21 dicembre 1973[^64] che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni;
-- 2. ordinanza del 27 novembre 1989[^65] sulla perequazione finanziaria mediante la quota cantonale dell’imposta federale diretta.
+- 1. ordinanza del 21 dicembre 1973[^66] che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni;
+- 2. ordinanza del 27 novembre 1989[^67] sulla perequazione finanziaria mediante la quota cantonale dell’imposta federale diretta.
 
 ###### Art. 59 Entrata in vigore
 
@@ -618,37 +620,37 @@ Allegato 1
 
 ## 1. Potenziale delle risorse
 
-Valori cantonali per l’anno di riferimento 2022
+Valori cantonali per l’anno di riferimento 2023
 
-| Cantone | Potenziale <br>di risorse<br><br>(in 1000 fr.) | Popolazione residente <br>permanente e non <br>permanente media <br>(valore medio <br>2016–2018) | Potenziale di <br>risorse <br>pro capite (in fr.) | Indice delle <br>risorse |
+| Cantone | Potenziale <br>di risorse<br><br>(in 1000 fr.) | Popolazione residente <br>permanente e non <br>permanente media <br>(valore medio 2017–2019) | Potenziale di <br>risorse <br>pro capite (in fr.) | Indice delle <br>risorse |
 |---|---|---|---|---|
-| Zurigo | 66 637 068 | 1 508 364 | 44 178 | 123.3 |
-| Berna | 29 477 880 | 1 034 573 | 28 493 | 79.5 |
-| Lucerna | 13 341 047 | 407 830 | 32 712 | 91.3 |
-| Uri | 941 896 | 36 627 | 25 716 | 71.8 |
-| Svitto | 10 050 768 | 157 730 | 63 721 | 177.9 |
-| Obvaldo | 1 386 884 | 37 792 | 36 698 | 102.4 |
-| Nidvaldo | 2 400 687 | 43 083 | 55 722 | 155.5 |
-| Glarona | 1 057 535 | 40 599 | 26 048 | 72.7 |
-| Zugo | 11 561 954 | 126 362 | 91 499 | 255.4 |
-| Friburgo | 8 129 776 | 315 241 | 25 789 | 72.0 |
-| Soletta | 6 943 789 | 272 546 | 25 478 | 71.1 |
-| Basilea Città | 9 987 533 | 196 446 | 50 841 | 141.9 |
-| Basilea Campagna | 10 026 418 | 287 667 | 34 854 | 97.3 |
-| Sciaffusa | 2 795 011 | 81 879 | 34 136 | 95.3 |
-| Appenzello Esterno | 1 686 171 | 55 188 | 30 553 | 85.3 |
-| Appenzello Interno | 556 731 | 16 145 | 34 483 | 96.3 |
-| San Gallo | 15 059 617 | 506 737 | 29 719 | 83.0 |
-| Grigioni | 6 093 307 | 205 224 | 29 691 | 82.9 |
-| Argovia | 19 639 516 | 672 044 | 29 224 | 81.6 |
-| Turgovia | 7 784 005 | 274 007 | 28 408 | 79.3 |
-| Ticino | 12 253 302 | 356 336 | 34 387 | 96.0 |
-| Vaud | 28 445 252 | 797 472 | 35 669 | 99.6 |
-| Vallese | 8 059 429 | 347 870 | 23 168 | 64.7 |
-| Neuchâtel | 5 144 640 | 179 255 | 28 700 | 80.1 |
-| Ginevra | 24 272 455 | 496 070 | 48 929 | 136.6 |
-| Giura | 1 726 161 | 73 452 | 23 500 | 65.6 |
-| Totale Cantoni | 305 458 831 | 8 526 539 | 35 824 | 100.0 |
+| Zurigo | 69 182 707 | 1 525 010 | 45 365 | 123.1 |
+| Berna | 29 768 654 | 1 039 193 | 28 646 | 77.7 |
+| Lucerna | 14 016 079 | 411 013 | 34 101 | 92.5 |
+| Uri | 961 307 | 36 759 | 26 152 | 70.9 |
+| Svitto | 10 158 921 | 159 089 | 63 857 | 173.2 |
+| Obvaldo | 1 500 687 | 38 005 | 39 486 | 107.1 |
+| Nidvaldo | 2 522 194 | 43 266 | 58 295 | 158.1 |
+| Glarona | 1 093 947 | 40 701 | 26 878 | 72.9 |
+| Zugo | 12 527 255 | 127 783 | 98 035 | 265.9 |
+| Friburgo | 8 251 171 | 318 643 | 25 895 | 70.2 |
+| Soletta | 7 168 242 | 274 582 | 26 106 | 70.8 |
+| Basilea Città | 11 145 764 | 197 452 | 56 448 | 153.1 |
+| Basilea Campagna | 10 387 196 | 289 116 | 35 927 | 97.5 |
+| Sciaffusa | 3 004 225 | 82 402 | 36 458 | 98.9 |
+| Appenzello Esterno | 1 738 787 | 55 338 | 31 421 | 85.2 |
+| Appenzello Interno | 603 622 | 16 184 | 37 297 | 101.2 |
+| San Gallo | 15 704 348 | 509 307 | 30 835 | 83.6 |
+| Grigioni | 6 303 254 | 205 542 | 30 667 | 83.2 |
+| Argovia | 20 303 296 | 679 361 | 29 886 | 81.1 |
+| Turgovia | 8 179 394 | 276 932 | 29 536 | 80.1 |
+| Ticino | 12 264 236 | 356 063 | 34 444 | 93.4 |
+| Vaud | 29 365 257 | 804 975 | 36 480 | 99.0 |
+| Vallese | 8 238 757 | 350 426 | 23 511 | 63.8 |
+| Neuchâtel | 5 101 221 | 178 639 | 28 556 | 77.5 |
+| Ginevra | 25 372 555 | 500 784 | 50 666 | 137.4 |
+| Giura | 1 810 473 | 73 589 | 24 602 | 66.7 |
+| Totale Cantoni | 316 673 548 | 8 590 152 | 36 865 | 100.0 |
 
 ## 2. Gettito fiscale standardizzato
 
@@ -658,9 +660,9 @@ Il gettito fiscale standardizzato della Svizzera corrisponde alla media delle en
 
 L’aliquota d’imposta standardizzata è uguale per tutti i Cantoni e si basa sul potenziale delle risorse e le entrate fiscali della totalità dei Cantoni.
 
-Valore dell’aliquota d’imposta standardizzata per l’anno di riferimento 2022
+Valore dell’aliquota d’imposta standardizzata per l’anno di riferimento 2023
 
-Aliquota d’imposta standardizzata per l’anno di riferimento 2022 = 25,8 %
+Aliquota d’imposta standardizzata per l’anno di riferimento 2023 = 25,5 %
 
 Allegato 2
 
@@ -668,37 +670,37 @@ Allegato 2
 
 # Reddito determinante delle persone fisiche
 
-Valori cantonali per l’anno di riferimento 2022
+Valori cantonali per l’anno di riferimento 2023
 
 | Cantone | Reddito determinante delle <br>persone fisiche (in 1000 fr.) |
 |---|---|
-| Zurigo | 40 524 317 |
-| Berna | 18 280 684 |
-| Lucerna | 7 939 257 |
-| Uri | 581 303 |
-| Svitto | 6 009 034 |
-| Obvaldo | 844 504 |
-| Nidvaldo | 1 284 115 |
-| Glarona | 634 189 |
-| Zugo | 5 485 073 |
-| Friburgo | 5 482 316 |
-| Soletta | 5 136 435 |
-| Basilea Città | 5 220 318 |
-| Basilea Campagna | 7 310 099 |
-| Sciaffusa | 1 457 283 |
-| Appenzello Esterno | 1 065 511 |
-| Appenzello Interno | 335 479 |
-| San Gallo | 8 674 392 |
-| Grigioni | 3 652 876 |
-| Argovia | 13 615 370 |
-| Turgovia | 5 149 128 |
-| Ticino | 7 091 046 |
-| Vaud | 18 263 012 |
-| Vallese | 5 462 917 |
-| Neuchâtel | 2 971 163 |
-| Ginevra | 13 226 673 |
-| Giura | 1 026 464 |
-| Totale Cantoni | 186 722 956 |
+| Zurigo | 41 879 649 |
+| Berna | 18 652 985 |
+| Lucerna | 8 316 781 |
+| Uri | 606 134 |
+| Svitto | 6 289 793 |
+| Obvaldo | 934 750 |
+| Nidvaldo | 1 360 070 |
+| Glarona | 659 908 |
+| Zugo | 5 839 667 |
+| Friburgo | 5 679 614 |
+| Soletta | 5 251 403 |
+| Basilea Città | 5 382 247 |
+| Basilea Campagna | 7 445 778 |
+| Sciaffusa | 1 504 128 |
+| Appenzello Esterno | 1 100 122 |
+| Appenzello Interno | 360 810 |
+| San Gallo | 9 010 956 |
+| Grigioni | 3 768 523 |
+| Argovia | 14 018 312 |
+| Turgovia | 5 325 537 |
+| Ticino | 7 172 369 |
+| Vaud | 18 638 884 |
+| Vallese | 5 580 338 |
+| Neuchâtel | 3 052 640 |
+| Ginevra | 13 553 044 |
+| Giura | 1 061 266 |
+| Totale Cantoni | 192 445 705 |
 
 Allegato 3
 
@@ -750,17 +752,17 @@ Allegato 3
 
 [Bild]
 
-## 3. Valori parametrici per l’anno di riferimento 2022
+## 3. Valori parametrici per l’anno di riferimento 2023
 
 | Parametro | Valore |
 |---|---|
-| γ<sub>2016</sub> | 0.372 |
 | γ<sub>2017</sub> | 0.379 |
 | γ<sub>2018</sub> | 0.381 |
+| γ<sub>2019</sub> | 0.385 |
 | δ | 0.750 |
-| SST<sub>2019</sub> | 0.261 |
 | SST<sub>2020</sub> | 0.261 |
 | SST<sub>2021</sub> | 0.259 |
+| SST<sub>2022</sub> | 0.258 |
 | TC | 0.125 |
 | TD | 0.045 |
 | TE | 0.035 |
@@ -780,37 +782,37 @@ Allegato 3
 - 4.4.4 *Formula (6), frontalieri della Francia (esclusi i frontalieri della Francia a Ginevra)*: l’imposizione ha luogo da parte della Francia; la Svizzera riceve al massimo il 4,5 per cento del reddito lordo. La quota di reddito imponibile in Svizzera è calcolata dividendo il gettito fiscale, TF ⋅ δ ⋅ BQF, per la relativa aliquota d’imposta standardizzata, SST<sub>t+3</sub>.
 - 4.4.5 *Formula (7), frontalieri dell’Italia*: rimborso del 40 per cento delle entrate fiscali all’Italia. Il reddito imponibile determinante, γ ⋅ δ ⋅ BQG, è corretto della quota che spetta all’Italia, TG.
 
-## 5. Valori cantonali per l’anno di riferimento 2022
+## 5. Valori cantonali per l’anno di riferimento 2023
 
 | Cantone | Reddito determinante tassato alla fonte <br>(in 1000 fr.) |
 |---|---|
-| Zurigo | 2 296 180 |
-| Berna | 628 644 |
-| Lucerna | 312 157 |
-| Uri | 31 252 |
-| Svitto | 163 087 |
-| Obvaldo | 39 487 |
-| Nidvaldo | 42 953 |
-| Glarona | 45 847 |
-| Zugo | 252 261 |
-| Friburgo | 262 836 |
-| Soletta | 216 920 |
-| Basilea Città | 788 129 |
-| Basilea Campagna | 425 739 |
-| Sciaffusa | 162 710 |
-| Appenzello Esterno | 16 970 |
-| Appenzello Interno | 9 902 |
-| San Gallo | 481 384 |
-| Grigioni | 417 509 |
-| Argovia | 740 183 |
-| Turgovia | 308 325 |
-| Ticino | 1 158 978 |
-| Vaud | 1 369 536 |
-| Vallese | 444 932 |
-| Neuchâtel | 282 209 |
-| Ginevra | 2 562 799 |
-| Giura | 108 906 |
-| Totale Cantoni | 13 569 836 |
+| Zurigo | 2 240 150 |
+| Berna | 648 672 |
+| Lucerna | 325 679 |
+| Uri | 32 605 |
+| Svitto | 166 161 |
+| Obvaldo | 41 015 |
+| Nidvaldo | 44 873 |
+| Glarona | 46 987 |
+| Zugo | 255 480 |
+| Friburgo | 264 683 |
+| Soletta | 230 905 |
+| Basilea Città | 811 957 |
+| Basilea Campagna | 431 747 |
+| Sciaffusa | 162 691 |
+| Appenzello Esterno | 18 554 |
+| Appenzello Interno | 9 831 |
+| San Gallo | 503 958 |
+| Grigioni | 432 239 |
+| Argovia | 764 852 |
+| Turgovia | 324 755 |
+| Ticino | 1 173 651 |
+| Vaud | 1 377 616 |
+| Vallese | 435 256 |
+| Neuchâtel | 284 132 |
+| Ginevra | 2 676 292 |
+| Giura | 111 223 |
+| Totale Cantoni | 13 815 964 |
 
 Allegato 4
 
@@ -824,7 +826,7 @@ Allegato 4
 - <sub>[Bild]</sub> Sostanza netta
 - <sub>[Bild]</sub> Entrate dell’imposta sul reddito dei Cantoni e dei Comuni
 - <sub>[Bild]</sub> Entrate dell’imposta alla fonte dei Cantoni e dei Comuni
-- <sub>[Bild]</sub> Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^66]
+- <sub>[Bild]</sub> Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^68]
 
 <sub>[Bild]</sub> Entrate dell’imposta federale diretta sul reddito
 
@@ -840,85 +842,85 @@ Allegato 4
 
 - 2.2 Il fattore alfa è calcolato annualmente sulla base degli ultimi sei anni di calcolo disponibili.
 
-## 3. Fattore alfa per gli anni di calcolo 2016–2018
+## 3. Fattore alfa per gli anni di calcolo 2017–2019
 
-|  | 2016 | 2017 | 2018 |
+|  | 2017 | 2018 | 2019 |
 |---|---|---|---|
-| Fattore alfa | 0.014 | 0.014 | 0.015 |
+| Fattore alfa | 0.014 | 0.015 | 0.015 |
 
 ## 4. Commento del calcolo del fattore alfa
 
 Il fattore alfa si calcola dividendo lo sfruttamento fiscale della sostanza per lo sfruttamento fiscale dei redditi. Lo sfruttamento fiscale della sostanza corrisponde al totale delle entrate dell’imposta sulla sostanza dei Cantoni e dei Comuni, diviso per il totale della sostanza netta della Svizzera. Lo sfruttamento fiscale dei redditi si calcola sommando le entrate complessive dell’imposta sul reddito e dell’imposta alla fonte realizzate dai Cantoni e dai Comuni, compresa la quota cantonale alle entrate dell’imposta federale diretta sul reddito, e dividendo tale somma per i redditi determinanti delle persone fisiche secondo l’allegato 2 e i redditi determinanti tassati alla fonte secondo l’allegato 3.
 
-## 5. Valori cantonali per l’anno di riferimento 2022
+## 5. Valori cantonali per l’anno di riferimento 2023
 
 | Cantone | Sostanza determinante delle persone fisiche (in 1000 fr.) |
 |---|---|
-| Zurigo | 6 067 788 |
-| Berna | 2 543 378 |
-| Lucerna | 1 344 698 |
-| Uri | 101 926 |
-| Svitto | 1 726 839 |
-| Obvaldo | 196 017 |
-| Nidvaldo | 505 884 |
-| Glarona | 115 639 |
-| Zugo | 1 031 130 |
-| Friburgo | 451 115 |
-| Soletta | 404 547 |
-| Basilea Città | 882 968 |
-| Basilea Campagna | 657 637 |
-| Sciaffusa | 209 428 |
-| Appenzello Esterno | 217 711 |
-| Appenzello Interno | 84 324 |
-| San Gallo | 1 625 145 |
-| Grigioni | 930 399 |
-| Argovia | 1 772 452 |
-| Turgovia | 861 194 |
-| Ticino | 1 053 574 |
-| Vaud | 2 190 622 |
-| Vallese | 806 118 |
-| Neuchâtel | 282 250 |
-| Ginevra | 1 913 579 |
-| Giura | 107 877 |
-| Totale Cantoni | 28 084 237 |
+| Zurigo | 6 459 471 |
+| Berna | 2 698 759 |
+| Lucerna | 1 473 459 |
+| Uri | 110 961 |
+| Svitto | 1 871 038 |
+| Obvaldo | 216 994 |
+| Nidvaldo | 557 012 |
+| Glarona | 121 629 |
+| Zugo | 1 155 943 |
+| Friburgo | 480 726 |
+| Soletta | 424 631 |
+| Basilea Città | 955 042 |
+| Basilea Campagna | 703 753 |
+| Sciaffusa | 225 049 |
+| Appenzello Esterno | 225 759 |
+| Appenzello Interno | 95 375 |
+| San Gallo | 1 745 420 |
+| Grigioni | 994 345 |
+| Argovia | 1 885 740 |
+| Turgovia | 929 357 |
+| Ticino | 1 149 468 |
+| Vaud | 2 307 878 |
+| Vallese | 856 490 |
+| Neuchâtel | 294 011 |
+| Ginevra | 2 104 537 |
+| Giura | 111 698 |
+| Totale Cantoni | 30 154 544 |
 
 Allegato 5
 
 (art. 16)
 
-# Utili determinanti delle persone giuridiche senza<br>statuto fiscale speciale
+# Utili determinanti delle persone giuridiche senza statuto fiscale speciale
 
-Valori cantonali per l’anno di riferimento 2022
+Valori cantonali per l’anno di riferimento 2023
 
 | Cantone | Utili determinanti delle persone giuridiche senza statuto fiscale speciale (in 1000 fr.) |
 |---|---|
-| Zurigo | 16 829 069 |
-| Berna | 7 506 769 |
-| Lucerna | 3 576 666 |
-| Uri | 219 376 |
-| Svitto | 1 969 091 |
-| Obvaldo | 290 671 |
-| Nidvaldo | 528 508 |
-| Glarona | 221 336 |
-| Zugo | 3 327 779 |
-| Friburgo | 1 640 110 |
-| Soletta | 1 120 095 |
-| Basilea Città | 2 757 889 |
-| Basilea Campagna | 1 321 501 |
-| Sciaffusa | 432 612 |
-| Appenzello Esterno | 372 183 |
-| Appenzello Interno | 124 296 |
-| San Gallo | 3 947 171 |
-| Grigioni | 874 611 |
-| Argovia | 3 326 077 |
-| Turgovia | 1 443 928 |
-| Ticino | 2 679 719 |
-| Vaud | 4 079 170 |
-| Vallese | 1 243 545 |
-| Neuchâtel | 950 720 |
-| Ginevra | 4 930 192 |
-| Giura | 441 466 |
-| Totale Cantoni | 66 154 552 |
+| Zurigo | 17 400 346 |
+| Berna | 7 304 781 |
+| Lucerna | 3 542 833 |
+| Uri | 207 465 |
+| Svitto | 1 643 385 |
+| Obvaldo | 285 955 |
+| Nidvaldo | 516 748 |
+| Glarona | 218 145 |
+| Zugo | 3 447 976 |
+| Friburgo | 1 547 695 |
+| Soletta | 1 183 877 |
+| Basilea Città | 3 449 679 |
+| Basilea Campagna | 1 362 684 |
+| Sciaffusa | 467 739 |
+| Appenzello Esterno | 376 731 |
+| Appenzello Interno | 136 039 |
+| San Gallo | 4 086 815 |
+| Grigioni | 892 055 |
+| Argovia | 3 387 100 |
+| Turgovia | 1 577 950 |
+| Ticino | 2 558 404 |
+| Vaud | 4 399 493 |
+| Vallese | 1 253 414 |
+| Neuchâtel | 1 040 130 |
+| Ginevra | 5 030 796 |
+| Giura | 487 548 |
+| Totale Cantoni | 67 805 781 |
 
 Allegato 6
 
@@ -930,7 +932,7 @@ Allegato 6
 
 ## 1. Definizione delle variabili e dei parametri
 
-- π Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^67]
+- π Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^69]
 - TDBG Aliquota dell’imposta federale diretta sull’utile secondo l’articolo 68 LIFD
 - β* Fattore di base secondo l’articolo 20 capoverso 1
 - ω Fattore di riduzione (retribuzione ai Cantoni per la riscossione dell’imposta federale diretta)
@@ -963,37 +965,37 @@ I fattori di supplemento di cui all’articolo 20 capoverso 2 sono calcolati sec
 
 I fattori beta si calcolano partendo da un fattore di base β* e da un fattore di supplemento. Il fattore di supplemento è calcolato nel seguente modo: in una prima fase l’aliquota dell’imposta federale diretta riscossa sull’utile, TDBG, è moltiplicata per la quota cantonale, π, (TDBG ‧ π). Successivamente ha luogo una correzione pari alla parte già contenuta nel fattore di base (1–β*). Con un’ulteriore correzione (1–ϖ) si tiene conto del fatto che la quota cantonale delle entrate dell’imposta federale diretta equivale almeno in parte a un emolumento di riscossione destinato ai Cantoni. In un’ultima fase, questa aliquota d’imposta rettificata è divisa per l’aliquota d’imposta standardizzata dell’anno 2019, SST<sub>2019</sub>. In tal modo si ottiene per estrapolazione un fattore applicabile agli utili.
 
-## 6. Valori cantonali per l’anno di riferimento 2022
+## 6. Valori cantonali per l’anno di riferimento 2023
 
 | Cantone | Utili determinanti delle persone giuridiche <br>con statuto fiscale speciale (in 1000 fr.) |
 |---|---|
-| Zurigo | 997 590 |
-| Berna | 747 541 |
-| Lucerna | 236 872 |
-| Uri | 896 |
-| Svitto | 186 795 |
-| Obvaldo | 15 449 |
-| Nidvaldo | 39 020 |
-| Glarona | 32 513 |
-| Zugo | 1 495 177 |
-| Friburgo | 438 189 |
-| Soletta | 25 013 |
-| Basilea Città | 454 269 |
-| Basilea Campagna | 317 545 |
-| Sciaffusa | 519 358 |
-| Appenzello Esterno | 18 104 |
-| Appenzello Interno | 1 183 |
-| San Gallo | 330 029 |
-| Grigioni | 125 493 |
-| Argovia | 59 056 |
-| Turgovia | 11 596 |
-| Ticino | 195 760 |
-| Vaud | 2 531 846 |
-| Vallese | 7 202 |
-| Neuchâtel | 568 853 |
-| Ginevra | 1 542 603 |
-| Giura | 20 831 |
-| Totale Cantoni | 10 918 782 |
+| Zurigo | 1 263 060 |
+| Berna | 792 505 |
+| Lucerna | 426 943 |
+| Uri | 874 |
+| Svitto | 199 861 |
+| Obvaldo | 19 455 |
+| Nidvaldo | 44 441 |
+| Glarona | 40 247 |
+| Zugo | 1 863 924 |
+| Friburgo | 388 577 |
+| Soletta | 30 110 |
+| Basilea Città | 683 283 |
+| Basilea Campagna | 445 667 |
+| Sciaffusa | 626 788 |
+| Appenzello Esterno | 22 603 |
+| Appenzello Interno | 785 |
+| San Gallo | 347 162 |
+| Grigioni | 109 601 |
+| Argovia | 63 311 |
+| Turgovia | 14 320 |
+| Ticino | 138 213 |
+| Vaud | 2 592 476 |
+| Vallese | 7 314 |
+| Neuchâtel | 363 272 |
+| Ginevra | 1 921 417 |
+| Giura | 20 108 |
+| Totale Cantoni | 12 426 318 |
 
 Allegato 7
 
@@ -1001,37 +1003,37 @@ Allegato 7
 
 # Riparti fiscali determinanti dell’imposta federale diretta
 
-Valori cantonali per l’anno di riferimento 2022
+Valori cantonali per l’anno di riferimento 2023
 
 | Cantone | Riparti fiscali determinanti dell’imposta <br>federale diretta (in 1000 fr.) |
 |---|---|
-| Zurigo | –77 877 |
-| Berna | –229 135 |
-| Lucerna | –68 603 |
-| Uri | 7 143 |
-| Svitto | –4 076 |
-| Obvaldo | 755 |
-| Nidvaldo | 208 |
-| Glarona | 8 011 |
-| Zugo | –29 466 |
-| Friburgo | –144 791 |
-| Solothurn | 40 779 |
-| Basilea Città | –116 041 |
-| Basilea Campagna | –6 104 |
-| Sciaffusa | 13 621 |
-| Appenzello Esterno | –4 308 |
-| Appenzello Interno | 1 548 |
-| San Gallo | 1 496 |
-| Grigioni | 92 420 |
-| Argovia | 126 378 |
-| Turgovia | 9 834 |
-| Ticino | 74 224 |
-| Vaud | 11 065 |
-| Vallese | 94 714 |
-| Neuchâtel | 89 445 |
-| Ginevra | 96 609 |
-| Giura | 20 616 |
-| Totale Cantoni | 8 467 |
+| Zurigo | –59 968 |
+| Berna | –329 048 |
+| Lucerna | –69 616 |
+| Uri | 3 268 |
+| Svitto | –11 317 |
+| Obvaldo | 2 519 |
+| Nidvaldo | –950 |
+| Glarona | 7 031 |
+| Zugo | –35 735 |
+| Friburgo | –110 125 |
+| Solothurn | 47 315 |
+| Basilea Città | –136 444 |
+| Basilea Campagna | –2 432 |
+| Sciaffusa | 17 829 |
+| Appenzello Esterno | –4 982 |
+| Appenzello Interno | 783 |
+| San Gallo | 10 037 |
+| Grigioni | 106 491 |
+| Argovia | 183 981 |
+| Turgovia | 7 475 |
+| Ticino | 72 131 |
+| Vaud | 48 911 |
+| Vallese | 105 946 |
+| Neuchâtel | 67 036 |
+| Ginevra | 86 469 |
+| Giura | 18 631 |
+| Totale Cantoni | 25 236 |
 
 Allegato 7a
 
@@ -1059,50 +1061,50 @@ Allegato 7a
 
 [Bild]
 
-## 3. Valori parametrici per l’anno di riferimento 2022
+## 3. Valori parametrici per l’anno di riferimento 2023
 
-| Parametro |  | Valore |
-|---|---|---|
-| [Bild] |  | 9 239 |
-| [Bild] |  | 86.5 |
+| Parametro | Valore |
+|---|---|
+| [Bild] | 9 418 |
+| [Bild] | 86.5 |
 
 ## 4. Commento del calcolo
 
 - 4.1 Il calcolo si fonda sul valore dell’indice delle risorse. Se l’indice delle risorse è inferiore a 70 punti, l’importo di compensazione è fissato in modo che, dopo la perequazione, il Cantone raggiunga esattamente la dotazione minima garantita *M*.
 - 4.2 Se l’indice delle risorse è superiore a 70 punti, l’indice risultante dopo la perequazione aumenta progressivamente. Se l’indice delle risorse corrisponde esattamente a 70 punti, l’aumento di un’unità del gettito fiscale standardizzato deve ridurre l’importo di compensazione del 90 per cento di questa unità (prelievo marginale). L’entità della progressione è definita dai parametri *p* e *t*, che dipendono dalla quota della dotazione minima garantita *M*, dal limite di 70 punti da cui inizia la progressione e da un tasso di prelievo marginale del 90 per cento.
 
-## 5. Versamento per l’anno 2022
+## 5. Versamento per l’anno 2023
 
 | Cantone | Indice delle <br>risorse |  | Perequazione delle risorse in franchi |  |
 |---|---|---|---|---|
 |  |  | orizzontale | verticale | totale |
-| Zurigo | 123.3 | 0 | 0 | 0 |
-| Berna | 79.5 | 337 404 050 | 506 106 075 | 843 510 125 |
-| Lucerna | 91.3 | 32 728 476 | 49 092 714 | 81 821 190 |
-| Uri | 71.8 | 20 204 219 | 30 306 329 | 50 510 548 |
-| Svitto | 177.9 | 0 | 0 | 0 |
-| Obvaldo | 102.4 | 0 | 0 | 0 |
-| Nidvaldo | 155.5 | 0 | 0 | 0 |
-| Glarona | 72.7 | 21 203 692 | 31 805 538 | 53 009 230 |
-| Zugo | 255.4 | 0 | 0 | 0 |
-| Friburgo | 72.0 | 171 837 213 | 257 755 819 | 429 593 032 |
-| Soletta | 71.1 | 156 186 139 | 234 279 209 | 390 465 348 |
-| Basilea Città | 141.9 | 0 | 0 | 0 |
-| Basilea Campagna | 97.3 | 3 427 905 | 5 141 857 | 8 569 762 |
-| Sciaffusa | 95.3 | 2 415 637 | 3 623 455 | 6 039 092 |
-| Appenzello Esterno | 85.3 | 10 489 660 | 15 734 490 | 26 224 150 |
-| Appenzello Interno | 96.3 | 326 973 | 490 460 | 817 433 |
-| San Gallo | 83.0 | 122 497 882 | 183 746 823 | 306 244 705 |
-| Grigioni | 82.9 | 49 980 457 | 74 970 685 | 124 951 142 |
-| Argovia | 81.6 | 184 573 360 | 276 860 040 | 461 433 400 |
-| Turgovia | 79.3 | 91 057 499 | 136 586 249 | 227 643 748 |
-| Ticino | 96.0 | 8 079 888 | 12 119 832 | 20 199 720 |
-| Vaud | 99.6 | 473 584 | 710 376 | 1 183 960 |
-| Vallese | 64.7 | 280 645 962 | 420 968 943 | 701 614 905 |
-| Neuchâtel | 80.1 | 55 779 487 | 83 669 230 | 139 448 717 |
-| Ginevra | 136.6 | 0 | 0 | 0 |
-| Giura | 65.6 | 56 738 456 | 85 107 684 | 141 846 140 |
-| Totale Cantoni | 100.0 | 1 606 050 539 | 2 409 075 808 | 4 015 126 347 |
+| Zurigo | 123.1 | 0 | 0 | 0 |
+| Berna | 77.7 | 397 383 676 | 596 075 515 | 993 459 191 |
+| Lucerna | 92.5 | 26 410 462 | 39 615 692 | 66 026 154 |
+| Uri | 70.9 | 21 687 429 | 32 531 144 | 54 218 573 |
+| Svitto | 173.2 | 0 | 0 | 0 |
+| Obvaldo | 107.1 | 0 | 0 | 0 |
+| Nidvaldo | 158.1 | 0 | 0 | 0 |
+| Glarona | 72.9 | 21 409 496 | 32 114 245 | 53 523 741 |
+| Zugo | 265.9 | 0 | 0 | 0 |
+| Friburgo | 70.2 | 195 440 993 | 293 161 490 | 488 602 483 |
+| Soletta | 70.8 | 163 140 263 | 244 710 394 | 407 850 657 |
+| Basilea Città | 153.1 | 0 | 0 | 0 |
+| Basilea Campagna | 97.5 | 3 166 662 | 4 749 993 | 7 916 655 |
+| Sciaffusa | 98.9 | 230 019 | 345 029 | 575 048 |
+| Appenzello Esterno | 85.2 | 10 782 157 | 16 173 235 | 26 955 392 |
+| Appenzello Interno | 101.2 | 0 | 0 | 0 |
+| San Gallo | 83.6 | 117 331 224 | 175 996 836 | 293 328 060 |
+| Grigioni | 83.2 | 49 532 238 | 74 298 356 | 123 830 594 |
+| Argovia | 81.1 | 198 788 930 | 298 183 396 | 496 972 326 |
+| Turgovia | 80.1 | 87 792 071 | 131 688 106 | 219 480 177 |
+| Ticino | 93.4 | 18 423 191 | 27 634 786 | 46 057 977 |
+| Vaud | 99.0 | 2 055 893 | 3 083 839 | 5 139 732 |
+| Vallese | 63.8 | 299 977 880 | 449 966 820 | 749 944 700 |
+| Neuchâtel | 77.5 | 69 538 978 | 104 308 467 | 173 847 445 |
+| Ginevra | 137.4 | 0 | 0 | 0 |
+| Giura | 66.7 | 54 785 220 | 82 177 830 | 136 963 050 |
+| Totale Cantoni | 100.0 | 1 737 876 782 | 2 606 815 173 | 4 344 691 955 |
 
 Allegato 8
 
@@ -1110,7 +1112,7 @@ Allegato 8
 
 # Contributi dei Cantoni finanziariamente forti
 
-## 1. Definizione delle variabili e dei parametri
+# 1. Definizione delle variabili e dei parametri
 
 A contributo complessivo dei Cantoni finanziariamente forti
 
@@ -1122,13 +1124,13 @@ RI<sub>q</sub> indice delle risorse di un Cantone finanziariamente forte *q*
 
 n numero di Cantoni finanziariamente forti
 
-## 2. Calcolo
+# 2. Calcolo
 
 Il contributo di un Cantone finanziariamente forte *q* è calcolato come segue:
 
 [Bild]
 
-## 3. Commento del calcolo
+# 3. Commento del calcolo
 
 Per determinare il contributo di un Cantone finanziariamente forte q, il suo indice delle risorse che supera 100 punti, RI<sub>q</sub>–100, è moltiplicato per la sua popolazione residente permanente e non permanente media, e<sub>q</sub>. Questo valore è infine messo in relazione con la somma dei valori di tutti i Cantoni *n* finanziariamente forti,
 
@@ -1136,37 +1138,37 @@ Per determinare il contributo di un Cantone finanziariamente forte q, il suo ind
 
 Ne risulta la quota dei Cantoni finanziariamente forti al contributo globale, A.
 
-## 4. Contributo per l’anno 2022
+# 4. Contributo per l’anno 2023
 
 | Cantone | Indice delle risorse | Contributi <br>in franchi |
 |---|---|---|
-| Zurigo | 123.3 | 588 685 510 |
-| Berna | 79.5 | 0 |
-| Lucerna | 91.3 | 0 |
-| Uri | 71.8 | 0 |
-| Svitto | 177.9 | 205 569 658 |
-| Obvaldo | 102.4 | 1 542 497 |
-| Nidvaldo | 155.5 | 40 049 604 |
-| Glarona | 72.7 | 0 |
-| Zugo | 255.4 | 328 668 752 |
-| Friburgo | 72.0 | 0 |
-| Soletta | 71.1 | 0 |
-| Basilea Città | 141.9 | 137 818 140 |
-| Basilea Campagna | 97.3 | 0 |
-| Sciaffusa | 95.3 | 0 |
-| Appenzello Esterno | 85.3 | 0 |
-| Appenzello Interno | 96.3 | 0 |
-| San Gallo | 83.0 | 0 |
-| Grigioni | 82.9 | 0 |
-| Argovia | 81.6 | 0 |
-| Turgovia | 79.3 | 0 |
-| Ticino | 96.0 | 0 |
-| Vaud | 99.6 | 0 |
-| Vallese | 64.7 | 0 |
-| Neuchâtel | 80.1 | 0 |
-| Ginevra | 136.6 | 303 716 378 |
-| Giura | 65.6 | 0 |
-| Totale Cantoni | 100.0 | 1 606 050 539 |
+| Zurigo | 123.1 | 610 776 298 |
+| Berna | 77.7 | 0 |
+| Lucerna | 92.5 | 0 |
+| Uri | 70.9 | 0 |
+| Svitto | 173.2 | 202 316 780 |
+| Obvaldo | 107.1 | 4 694 363 |
+| Nidvaldo | 158.1 | 43 684 545 |
+| Glarona | 72.9 | 0 |
+| Zugo | 265.9 | 368 273 367 |
+| Friburgo | 70.2 | 0 |
+| Soletta | 70.8 | 0 |
+| Basilea Città | 153.1 | 182 180 409 |
+| Basilea Campagna | 97.5 | 0 |
+| Sciaffusa | 98.9 | 0 |
+| Appenzello Esterno | 85.2 | 0 |
+| Appenzello Interno | 101.2 | 329 363 |
+| San Gallo | 83.6 | 0 |
+| Grigioni | 83.2 | 0 |
+| Argovia | 81.1 | 0 |
+| Turgovia | 80.1 | 0 |
+| Ticino | 93.4 | 0 |
+| Vaud | 99.0 | 0 |
+| Vallese | 63.8 | 0 |
+| Neuchâtel | 77.5 | 0 |
+| Ginevra | 137.4 | 325 621 657 |
+| Giura | 66.7 | 0 |
+| Totale Cantoni | 100.0 | 1 737 876 782 |
 
 Allegato 9
 
@@ -1188,38 +1190,38 @@ Allegato 12
 
 (art. 33)
 
-# Compensazione dell’aggravio geotopografico: versamenti di compensazione 2022
+# Compensazione dell’aggravio geotopografico: versamenti di compensazione 2023
 
 | Cantone |  |  | Importi di compensazione in franchi |  |  |
 |---|---|---|---|---|---|
 |  | Altitudine degli insediamenti | Declività <br>del terreno | Struttura <br>dell’insediamento | Bassa densità demografica | Totale |
 | Zurigo | 0 | 0 | 0 | 0 | 0 |
-| Berna | 1 924 941 | 1 339 050 | 20 800 683 | 4 059 003 | 28 123 677 |
-| Lucerna | 0 | 0 | 6 007 519 | 0 | 6 007 519 |
-| Uri | 519 856 | 5 677 824 | 1 540 700 | 3 757 928 | 11 496 309 |
-| Svitto | 2 548 391 | 2 101 354 | 1 703 350 | 575 235 | 6 928 330 |
-| Obvaldo | 494 703 | 2 842 374 | 1 489 558 | 1 288 190 | 6 114 824 |
-| Nidvaldo | 0 | 527 563 | 584 480 | 288 180 | 1 400 223 |
-| Glarona | 0 | 3 285 902 | 5 831 | 2 047 474 | 5 339 206 |
+| Berna | 1 984 196 | 1 168 953 | 21 615 176 | 4 242 346 | 29 010 670 |
+| Lucerna | 0 | 0 | 5 739 963 | 0 | 5 739 963 |
+| Uri | 556 565 | 5 803 205 | 1 533 667 | 3 848 326 | 11 741 764 |
+| Svitto | 2 614 151 | 2 127 118 | 1 559 489 | 580 344 | 6 881 102 |
+| Obvaldo | 511 710 | 2 896 288 | 1 470 776 | 1 319 677 | 6 198 452 |
+| Nidvaldo | 0 | 532 859 | 587 764 | 292 923 | 1 413 547 |
+| Glarona | 0 | 3 349 311 | 0 | 2 095 833 | 5 445 144 |
 | Zugo | 0 | 0 | 0 | 0 | 0 |
-| Friburgo | 2 031 933 | 0 | 6 298 692 | 534 826 | 8 865 451 |
+| Friburgo | 2 142 545 | 0 | 6 817 046 | 516 270 | 9 475 862 |
 | Soletta | 0 | 0 | 0 | 0 | 0 |
 | Basilea Città | 0 | 0 | 0 | 0 | 0 |
 | Basilea Campagna | 0 | 0 | 0 | 0 | 0 |
 | Sciaffusa | 0 | 0 | 0 | 0 | 0 |
-| Appenzello Esterno | 17 762 089 | 192 343 | 2 291 458 | 0 | 20 245 890 |
-| Appenzello Interno | 5 236 667 | 372 179 | 2 672 513 | 396 920 | 8 678 279 |
-| San Gallo | 0 | 0 | 1 867 763 | 0 | 1 867 763 |
-| Grigioni | 39 083 297 | 62 557 194 | 9 774 415 | 25 669 849 | 137 084 756 |
+| Appenzello Esterno | 18 262 879 | 190 744 | 2 287 107 | 0 | 20 740 730 |
+| Appenzello Interno | 5 301 325 | 377 692 | 3 066 082 | 405 195 | 9 150 295 |
+| San Gallo | 0 | 0 | 1 867 261 | 0 | 1 867 261 |
+| Grigioni | 40 025 227 | 64 609 966 | 9 667 858 | 26 268 709 | 140 571 760 |
 | Argovia | 0 | 0 | 0 | 0 | 0 |
-| Turgovia | 0 | 0 | 3 159 577 | 0 | 3 159 577 |
-| Ticino | 0 | 10 015 219 | 0 | 4 701 774 | 14 716 994 |
-| Vaud | 107 042 | 0 | 0 | 0 | 107 042 |
-| Vallese | 29 115 153 | 29 480 324 | 488 017 | 14 889 937 | 73 973 431 |
-| Neuchâtel | 20 694 614 | 2 079 472 | 38 216 | 0 | 22 812 303 |
+| Turgovia | 0 | 0 | 3 295 617 | 0 | 3 295 617 |
+| Ticino | 0 | 10 173 334 | 0 | 4 867 556 | 15 040 890 |
+| Vaud | 142 156 | 0 | 0 | 0 | 142 156 |
+| Vallese | 30 158 663 | 30 137 509 | 586 631 | 15 222 206 | 76 105 009 |
+| Neuchâtel | 20 803 475 | 2 115 588 | 75 371 | 0 | 22 994 434 |
 | Ginevra | 0 | 0 | 0 | 0 | 0 |
-| Giura | 952 111 | 0 | 1 512 626 | 2 026 083 | 4 490 819 |
-| Totale Cantoni | 120 470 798 | 120 470 798 | 60 235 399 | 60 235 399 | 361 412 393 |
+| Giura | 979 675 | 0 | 1 571 474 | 2 081 899 | 4 633 047 |
+| Totale Cantoni | 123 482 568 | 123 482 568 | 61 741 284 | 61 741 284 | 370 447 703 |
 
 Allegato 13
 
@@ -1273,12 +1275,12 @@ dove
 - λZS Valore proprio massimo della matrice di correlazione degli indicatori parziali standardizzati
 - xZS Vettore proprio del valore proprio λZS
 
-e) Fattori di ponderazione per l’anno 2022:
+e) Fattori di ponderazione per l’anno 2023:
 
 | μ<sub>ZSA</sub> | 0.56 |
 |---|---|
-| μ<sub>ZSS</sub> | 0.12 |
-| μ<sub>ZSI</sub> | 0.51 |
+| μ<sub>ZSS</sub> | 0.04 |
+| μ<sub>ZSI</sub> | 0.54 |
 
 Allegato 14
 
@@ -1332,11 +1334,11 @@ dove
 - λ<sub>ZF</sub> Valore proprio massimo della matrice di correlazione degli indicatori parziali standardizzati
 - x<sub>ZF</sub> Vettore proprio del valore proprio λ<sub>ZF</sub>
 
-e) Fattori di ponderazione per l’anno 2022:
+e) Fattori di ponderazione per l’anno 2023:
 
-| μ<sub>ZFG</sub> | 0.47 |
+| μ<sub>ZFG</sub> | 0.48 |
 |---|---|
-| μ<sub>ZFS</sub> | 0.49 |
+| μ<sub>ZFS</sub> | 0.50 |
 | μ<sub>ZFB</sub> | 0.33 |
 
 ## 2. Calcolo dell’indice di aggravio dei Cantoni
@@ -1359,12 +1361,12 @@ Allegato 15
 
 (art. 40)
 
-# Compensazione dell’aggravio sociodemografico: versamenti di compensazione 2022
+# Compensazione dell’aggravio sociodemografico: versamenti di compensazione 2023
 
 | Cantone |  | Importi di compensazione in franchi |  |
 |---|---|---|---|
 |  | Oneri speciali dovuti alla struttura demografica | Oneri speciali <br>delle città polo | Totale |
-| Zurigo | 15 494 524 | 93 506 943 | 109 001 467 |
+| Zurigo | 29 963 948 | 95 479 434 | 125 443 382 |
 | Berna | 0 | 0 | 0 |
 | Lucerna | 0 | 0 | 0 |
 | Uri | 0 | 0 | 0 |
@@ -1372,25 +1374,25 @@ Allegato 15
 | Obvaldo | 0 | 0 | 0 |
 | Nidvaldo | 0 | 0 | 0 |
 | Glarona | 0 | 0 | 0 |
-| Zugo | 1 939 001 | 0 | 1 939 001 |
-| Friburgo | 0 | 0 | 0 |
-| Soletta | 8 315 748 | 0 | 8 315 748 |
-| Basilea Città | 45 924 973 | 24 011 773 | 69 936 746 |
+| Zugo | 3 279 987 | 0 | 3 279 987 |
+| Friburgo | 1 044 649 | 0 | 1 044 649 |
+| Soletta | 9 249 877 | 0 | 9 249 877 |
+| Basilea Città | 41 972 247 | 24 352 435 | 66 324 682 |
 | Basilea Campagna | 0 | 0 | 0 |
-| Sciaffusa | 683 401 | 0 | 683 401 |
+| Sciaffusa | 0 | 0 | 0 |
 | Appenzello Esterno | 0 | 0 | 0 |
 | Appenzello Interno | 0 | 0 | 0 |
 | San Gallo | 0 | 0 | 0 |
 | Grigioni | 0 | 0 | 0 |
 | Argovia | 0 | 0 | 0 |
 | Turgovia | 0 | 0 | 0 |
-| Ticino | 6 364 370 | 0 | 6 364 370 |
-| Vaud | 115 023 986 | 4 868 870 | 119 892 856 |
-| Vallese | 12 789 809 | 0 | 12 789 809 |
-| Neuchâtel | 15 001 183 | 0 | 15 001 183 |
-| Ginevra | 112 737 934 | 44 749 878 | 157 487 812 |
+| Ticino | 383 863 | 0 | 383 863 |
+| Vaud | 119 420 906 | 5 019 327 | 124 440 233 |
+| Vallese | 9 671 626 | 0 | 9 671 626 |
+| Neuchâtel | 13 515 156 | 0 | 13 515 156 |
+| Ginevra | 111 796 210 | 45 298 038 | 157 094 248 |
 | Giura | 0 | 0 | 0 |
-| Totale Cantoni | 334 274 929 | 167 137 464 | 501 412 393 |
+| Totale Cantoni | 340 298 469 | 170 149 234 | 510 447 703 |
 
 Allegato 16
 
@@ -1470,10 +1472,10 @@ Allegato 17
 - – Entrate, uscite e debiti dei Cantoni
 - – Differenze di onere fiscale
 - – Quota d’incidenza della spesa pubblica e aliquote fiscali dei Cantoni e dei Comuni nel raffronto nazionale e internazionale
-- – Agevolazioni fiscali in virtù della legge federale del 6 ottobre 1995[^68] in favore delle zone di rilancio economico («Lex Bonny»)
+- – Agevolazioni fiscali in virtù della legge federale del 6 ottobre 1995[^70] in favore delle zone di rilancio economico («Lex Bonny»)
 - – Immigrazione ed emigrazione di contribuenti nel raffronto nazionale e internazionale
 - – Onere fiscale effettivo limite e medio dei Cantoni nel raffronto nazionale e internazionale
-- – Numero di società con imposizione ad aliquota ridotta degli utili da brevetti e diritti analoghi secondo l’articolo 24*b* capoverso 1 LAID[^69]
+- – Numero di società con imposizione ad aliquota ridotta degli utili da brevetti e diritti analoghi secondo l’articolo 24*b* capoverso 1 LAID[^71]
 - – Interdipendenza tra onere fiscale di un Cantone e mercato immobiliare del medesimo Cantone
 - – Ripercussioni di importanti decisioni di politica fiscale su altri Cantoni
 - – Ripercussioni della compensazione dei casi di rigore sul gettito fiscale standardizzato dei Cantoni
@@ -1589,40 +1591,40 @@ Il fattore ε e i Cantoni *z* sono stabiliti con un processo iterativo.
 | Giura | 66.5 | -2.4 % | 3.7 % | 6.1 % | 19 387 554 |
 | Totale Cantoni | 100.0 |  |  |  | 430 454 285 |
 
-## 7. Contributi per l’anno 2022: appuramento del diritto sulla base dell’indice delle risorse 2022
+## 7. Contributi per l’anno 2023: appuramento del diritto sulla base dell’indice delle risorse 2023
 
 + = Aggravio; – = Sgravio dei Cantoni
 
 | Cantone | Indice delle <br>risorse |  | Compensazione dei casi di rigore appurata in franchi |  |
 |---|---|---|---|---|
 |  |  | Versamento | Contributo | Saldo |
-| Zurigo | 123.3 | 0 | 12 816 983 | 12 816 983 |
-| Berna | 79.5 | –33 887 529 | 10 000 475 | –23 887 054 |
-| Lucerna | 91.3 | –15 399 845 | 3 625 940 | –11 773 905 |
-| Uri | 71.8 | 0 | 363 473 | 363 473 |
-| Svitto | 177.9 | 0 | 1 341 842 | 1 341 842 |
-| Obvaldo | 102.4 | 0 | 337 683 | 337 683 |
-| Nidvaldo | 155.5 | 0 | 387 310 | 387 310 |
-| Glarona | 72.7 | –5 309 692 | 402 336 | –4 907 356 |
-| Zugo | 255.4 | 0 | 1 030 318 | 1 030 318 |
-| Friburgo | 72.0 | –89 232 020 | 2 489 726 | –86 742 294 |
-| Soletta | 71.1 | 0 | 2 546 825 | 2 546 825 |
-| Basilea Città | 141.9 | 0 | 2 020 491 | 2 020 491 |
-| Basilea Campagna | 97.3 | 0 | 2 698 859 | 2 698 859 |
-| Sciaffusa | 95.3 | 0 | 769 293 | 769 293 |
-| Appenzello Esterno | 85.3 | 0 | 560 509 | 560 509 |
-| Appenzello Interno | 96.3 | 0 | 153 623 | 153 623 |
-| San Gallo | 83.0 | 0 | 4 707 539 | 4 707 539 |
-| Grigioni | 82.9 | 0 | 1 979 719 | 1 979 719 |
-| Argovia | 81.6 | 0 | 5 675 197 | 5 675 197 |
-| Turgovia | 79.3 | 0 | 2 387 782 | 2 387 782 |
-| Ticino | 96.0 | 0 | 3 222 980 | 3 222 980 |
-| Vaud | 99.6 | 0 | 6 594 873 | 6 594 873 |
-| Vallese | 64.7 | 0 | 2 866 357 | 2 866 357 |
-| Neuchâtel | 80.1 | –70 741 272 | 1 749 358 | –68 991 914 |
-| Ginevra | 136.6 | 0 | 4 285 788 | 4 285 788 |
-| Giura | 65.6 | –12 601 910 | 708 810 | –11 893 100 |
-| Totale Cantoni | 100.0 | –227 172 268 | 75 724 089 | –151 448 179 |
+| Zurigo | 123.1 | 0 | 11 831 061 | 11 831 061 |
+| Berna | 77.7 | –31 280 796 | 9 231 208 | –22 049 588 |
+| Lucerna | 92.5 | –14 215 241 | 3 347 022 | –10 868 219 |
+| Uri | 70.9 | 0 | 335 513 | 335 513 |
+| Svitto | 173.2 | 0 | 1 238 623 | 1 238 623 |
+| Obvaldo | 107.1 | 0 | 311 708 | 311 708 |
+| Nidvaldo | 158.1 | 0 | 357 517 | 357 517 |
+| Glarona | 72.9 | –4 901 254 | 371 387 | –4 529 867 |
+| Zugo | 265.9 | 0 | 951 063 | 951 063 |
+| Friburgo | 70.2 | –82 368 018 | 2 298 209 | –80 069 809 |
+| Soletta | 70.8 | 0 | 2 350 916 | 2 350 916 |
+| Basilea Città | 153.1 | 0 | 1 865 068 | 1 865 068 |
+| Basilea Campagna | 97.5 | 0 | 2 491 254 | 2 491 254 |
+| Sciaffusa | 98.9 | 0 | 710 116 | 710 116 |
+| Appenzello Esterno | 85.2 | 0 | 517 393 | 517 393 |
+| Appenzello Interno | 101.2 | 0 | 141 805 | 141 805 |
+| San Gallo | 83.6 | 0 | 4 345 421 | 4 345 421 |
+| Grigioni | 83.2 | 0 | 1 827 433 | 1 827 433 |
+| Argovia | 81.1 | 0 | 5 238 644 | 5 238 644 |
+| Turgovia | 80.1 | 0 | 2 204 107 | 2 204 107 |
+| Ticino | 93.4 | 0 | 2 975 058 | 2 975 058 |
+| Vaud | 99.0 | 0 | 6 087 575 | 6 087 575 |
+| Vallese | 63.8 | 0 | 2 645 868 | 2 645 868 |
+| Neuchâtel | 77.5 | –65 299 636 | 1 614 792 | –63 684 844 |
+| Ginevra | 137.4 | 0 | 3 956 112 | 3 956 112 |
+| Giura | 66.7 | –11 632 533 | 654 286 | –10 978 247 |
+| Totale Cantoni | 100.0 | –209 697 478 | 69 899 159 | –139 798 319 |
 
 Allegato 19
 
@@ -1635,37 +1637,37 @@ Allegato 19
 - 1.1 Hanno diritto ai versamenti di compensazione tutti i Cantoni che negli anni compresi tra il 2021 e l’attuale anno di riferimento non hanno mai raggiunto un indice delle risorse maggiore o uguale a 100 punti.
 - 1.2 Tutti i Cantoni che hanno diritto ai versamenti di compensazione ricevono negli anni 2021–2025 un contributo uniforme per abitante. Questo contributo è calcolato in modo che la somma totale corrisponda ai mezzi finanziari di cui all’articolo 19*c* capoverso 2 LPFC.
 
-## 2. Contributi per l’anno 2022
+## 2. Contributi per l’anno 2023
 
 | Cantone | Popolazione<br>determinante | Misure di attenuazione in franchi |
 |---|---|---|
 | Zurigo | 0 | 0 |
-| Berna | 1 034 573 | 40 074 723 |
-| Lucerna | 407 830 | 15 797 518 |
-| Uri | 36 627 | 1 418 766 |
+| Berna | 1 039 193 | 32 113 468 |
+| Lucerna | 411 013 | 12 701 254 |
+| Uri | 36 759 | 1 135 923 |
 | Svitto | 0 | 0 |
 | Obvaldo | 0 | 0 |
 | Nidvaldo | 0 | 0 |
-| Glarona | 40 599 | 1 572 636 |
+| Glarona | 40 701 | 1 257 756 |
 | Zugo | 0 | 0 |
-| Friburgo | 315 241 | 12 211 016 |
-| Soletta | 272 546 | 10 557 196 |
+| Friburgo | 318 643 | 9 846 800 |
+| Soletta | 274 582 | 8 485 213 |
 | Basilea Città | 0 | 0 |
-| Basilea Campagna | 287 667 | 11 142 936 |
-| Sciaffusa | 81 879 | 3 171 612 |
-| Appenzello Esterno | 55 188 | 2 137 735 |
-| Appenzello Interno | 16 145 | 625 391 |
-| San Gallo | 506 737 | 19 628 712 |
-| Grigioni | 205 224 | 7 949 451 |
-| Argovia | 672 044 | 26 031 963 |
-| Turgovia | 274 007 | 10 613 795 |
-| Ticino | 356 336 | 13 802 871 |
+| Basilea Campagna | 289 116 | 8 934 358 |
+| Sciaffusa | 82 402 | 2 546 408 |
+| Appenzello Esterno | 55 338 | 1 710 058 |
+| Appenzello Interno | 0 | 0 |
+| San Gallo | 509 307 | 15 738 757 |
+| Grigioni | 205 542 | 6 351 716 |
+| Argovia | 679 361 | 20 993 821 |
+| Turgovia | 276 932 | 8 557 844 |
+| Ticino | 356 063 | 11 003 186 |
 | Vaud | 0 | 0 |
-| Vallese | 347 870 | 13 474 930 |
-| Neuchâtel | 179 255 | 6 943 535 |
+| Vallese | 350 426 | 10 828 990 |
+| Neuchâtel | 178 639 | 5 520 371 |
 | Ginevra | 0 | 0 |
-| Giura | 73 452 | 2 845 214 |
-| Totale Cantoni | 5 163 221 | 200 000 000 |
+| Giura | 73 589 | 2 274 077 |
+| Totale Cantoni | 5 177 603 | 160 000 000 |
 
 [^1]: RS 613.2
 [^2]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
@@ -1729,10 +1731,12 @@ Allegato 19
 [^60]: In vigore dal 1° gen. 2024 (RU 2019 3823).
 [^61]: RS 642.14
 [^62]: In vigore dal 1° gen. 2024 (RU 2019 3823).
-[^63]: In vigore dal 1° gen. 2024 (RU 2019 3823).
-[^64]: [RU 1974 146]
-[^65]: [RU 1989 2470, 2002 3069]
-[^66]: RS 642.11
-[^67]: RS 642.11
-[^68]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301. RU 2007 681 all. n. I 4]. Vedi ora la LF del 6 ott. 2006 sulla politica regionale (RS 901.0).
-[^69]: RS 642.14
+[^63]: RU 2015 4753
+[^64]: Introdotto dal n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 761).
+[^65]: In vigore dal 1° gen. 2024 (RU 2019 3823).
+[^66]: [RU 1974 146]
+[^67]: [RU 1989 2470, 2002 3069]
+[^68]: RS 642.11
+[^69]: RS 642.11
+[^70]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301. RU 2007 681 all. n. I 4]. Vedi ora la LF del 6 ott. 2006 sulla politica regionale (RS 901.0).
+[^71]: RS 642.14
