@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.421"
 title: "Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/631.421-111.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/631.421-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -62,9 +62,9 @@ Für kirchensteuerpflichtige Personen werden die Quellensteuertarife A, B, C und
 
 Die Quellensteuertarife A, B, C, G und H werden im Anhang dieser Verordnung durch Verweisung publiziert. Die in den Tarifen gemäss § 2 eingerechneten Pauschalen werden zusammen mit den Tarifen veröffentlicht.
 
-###### § 5 Spezialtarife – a. Tarif G
+###### § 5[^6] Spezialtarife – a. Tarif G
 
-Der Tarif G wird auf der Basis des Grundtarifs nach § 35 Abs. 1 StG berechnet. Er ist ein Pauschaltarif, bei dem pauschalisierte Abzüge in der Höhe von Fr. 3000 einberechnet werden, aber keine Kirchensteuern enthalten sind. Für die Staatssteuern wird der massgebende Steuerfuss und für die Gemeindesteuern das gewogene Mittel der Gemeindesteuerfüsse im Kanton eingerechnet.
+Der Tarif G wird auf der Basis des Grundtarifs nach § 35 Abs. 1 StG[^3] berechnet. Er ist ein Pauschaltarif, bei dem pauschalisierte Abzüge in der Höhe von Fr. 6000 einberechnet werden, aber keine Kirchensteuern enthalten sind. Für die Staatssteuern wird der massgebende Steuerfuss und für die Gemeindesteuern das gewogene Mittel der Gemeindesteuerfüsse im Kanton eingerechnet.
 
 ###### § 6 b. Grenzgängertarif Deutschland
 
@@ -72,7 +72,7 @@ Die Quellensteuer für deutsche Grenzgängerinnen und Grenzgänger beträgt für
 
 ###### § 7 c. Tarif im vereinfachten Abrechnungsverfahren
 
-Die Quellensteuer für Arbeitnehmerinnen und Arbeitnehmer, die gemäss dem Bundesgesetz zur Bekämpfung der Schwarzarbeit[^6] im vereinfachten Abrechnungsverfahren besteuert werden (Tarif E), beträgt 5% der steuerbaren Bruttoeinkünfte. Darin ist ein Bundessteueranteil von 0,5%, aber kein Kirchensteueranteil enthalten.
+Die Quellensteuer für Arbeitnehmerinnen und Arbeitnehmer, die gemäss dem Bundesgesetz zur Bekämpfung der Schwarzarbeit[^7] im vereinfachten Abrechnungsverfahren besteuert werden (Tarif E), beträgt 5% der steuerbaren Bruttoeinkünfte. Darin ist ein Bundessteueranteil von 0,5%, aber kein Kirchensteueranteil enthalten.
 
 # Anhang zur Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer
 
@@ -95,4 +95,5 @@ bezogen oder unter www.steueramt.zh.ch eingesehen werden.
 [^3]: LS 631.1.
 [^4]: LS 631.41.
 [^5]: SR 0.672.913.62.
-[^6]: SR 822.41.
+[^6]: Fassung gemäss Vfg. vom 14. Dezember 2022 (OS 78, 79; ABl 2023-01-27). In Kraft seit 1. Januar 2023.
+[^7]: SR 822.41.
