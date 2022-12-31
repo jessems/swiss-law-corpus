@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.100"
 title: "Verordnung betreffend die rationelle Energienutzung in Bauten und Anlagen"
 lang: "fr"
-version: "2011-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/730.100/versions/2340/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.100/versions/3105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19272"
 format: "lexwork"
 ---
@@ -15,17 +15,17 @@ Ordonnance<br>sur l'utilisation rationnelle de l'énergie dans les constructions
 
 (OURE)
 
-du 09.02.2011 (état 01.06.2011)
+du 09.02.2011 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la loi sur l'énergie du 15 janvier 2004;
+vu la loi sur l’énergie du 15 janvier 2004 (LcEne);
 
-vu la loi sur les constructions du 8 février 1996, et en particulier son article 29;
+vu la loi sur les constructions du 15 décembre 2016 (LC), en particulier son article 4 alinéa 2;
 
-sur la proposition du Département de l'économie, de l'énergie et du territoire,
+sur la proposition du département en charge de l’énergie, \*
 
-arrête:
+ordonne:
 
 # 1 Généralités
 
@@ -363,6 +363,14 @@ Les épaisseurs indiquées sont valables pour des températures d'exploitation a
 
 <sup>4</sup> Ventilation et climatisation: s'il est démontré que la puissance électrique nécessaire à la ventilation et à la climatisation est inférieure à 7W/m² pour une nouvelle installation, ou inférieure à 12W/m² pour une installation existante ou assainie (selon art. 27), on peut renoncer à justifier le respect de la valeur limite de la consommation annuelle d'électricité pour la ventilation et la climatisation.
 
+###### Art. 28a \* Exigences relatives à l'utilisation de l'énergie solaire pour les nouveaux bâtiments
+
+<sup>1</sup> Lors de la construction de nouveaux bâtiments d'une surface déterminante de construction supérieure à 300 m², une installation solaire doit être mise en place sur les toits ou les façades. Par surface déterminante de construction, on entend la surface située à l’intérieur de la projection du pied de façade.
+
+<sup>2</sup> La surface des panneaux ou des capteurs solaires doit correspondre au minimum à 40 pour cent de la surface déterminante de construction.
+
+<sup>3</sup> Les demandes de dérogations sont régies par l’article 7 de la présente ordonnance. N’est pas considérée comme économiquement disproportionnée une installation solaire dont le prix de revient est inférieur à 20 cts/kWh en calculant avec une durée d’amortissement de 25 ans.
+
 # 5 Piscines chauffées
 
 ###### Art. 29 Principes
@@ -592,9 +600,13 @@ RCV BO/Abl. 7/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 09.02.2011 | 01.06.2011 | Acte législatif | première version | BO/Abl. 7/2011 |
+| 14.12.2022 | 01.01.2023 | Préambule | modifié | RO/AGS 2022-103 |
+| 14.12.2022 | 01.01.2023 | Art. 28a | introduit | RO/AGS 2022-103 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 09.02.2011 | 01.06.2011 | première version | BO/Abl. 7/2011 |
+| Préambule | 14.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-103 |
+| Art. 28a | 14.12.2022 | 01.01.2023 | introduit | RO/AGS 2022-103 |

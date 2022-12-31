@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.100"
 title: "Verordnung betreffend die rationelle Energienutzung in Bauten und Anlagen"
 lang: "de"
-version: "2011-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/730.100/versions/2340/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.100/versions/3105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19272"
 format: "lexwork"
 ---
@@ -15,17 +15,17 @@ Verordnung<br>betreffend die rationelle Energienutzung in Bauten und Anlagen
 
 (VREN)
 
-vom 09.02.2011 (Stand 01.06.2011)
+vom 09.02.2011 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen das Energiegesetz vom 15. Januar 2004;
+eingesehen das Energiegesetz vom 15. Januar 2004 (kEnG);
 
-eingesehen das Baugesetz vom 8. Februar 1996, insbesondere Artikel 29;
+eingesehen das Baugesetz vom 15. Dezember 2016 (BauG), insbesondere Artikel 4 Absatz 2;
 
-auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
+auf Antrag des für die Energie zuständigen Departements, \*
 
-beschliesst:
+verordnet:
 
 # 1 Allgemeines
 
@@ -363,6 +363,14 @@ Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90°C. Falls 
 
 <sup>4</sup> Lüftung/Klimatisierung: Wird der Nachweis erbracht, dass der elektrische Leistungsbedarf für Lüftung/Klimatisierung für eine neue Anlage 7W/m² oder für eine bestehende und sanierte Anlage 12W/m² oder kleiner ist (vgl. Art. 27), kann auf den Nachweis der Einhaltung des Grenzwerts für den jährlichen Elektrizitätsbedarf Lüftung/Kimatisierung verzichtet werden.
 
+###### Art. 28a \* Pflicht zur Nutzung der Sonnenenergie bei neuen Gebäuden
+
+<sup>1</sup> Beim Bau neuer Gebäude mit einer anrechenbaren Gebäudefläche von mehr als 300 m² ist auf den Dächern oder an den Fassaden eine Solaranlage, zu erstellen. Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie.
+
+<sup>2</sup> Die Fläche der Solarpanels oder der Sonnenkollektoren muss mindestens 40 Prozent der anrechenbaren Gebäudefläche betragen.
+
+<sup>3</sup> Die Anträge auf Ausnahmen sind in Artikel 7 dieser Verordnung geregelt. Nicht als wirtschaftlich unverhältnismässig gilt eine Solaranlage, deren Gestehungskosten bei Berechnung mit einer Amortisationszeit von 25 Jahren unter 20 Rp/kWh liegen.
+
 # 5 Beheizte Schwimmbäder
 
 ###### Art. 29 Grundsatz
@@ -592,9 +600,13 @@ CSW BO/Abl. 7/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 09.02.2011 | 01.06.2011 | Erlass | Erstfassung | BO/Abl. 7/2011 |
+| 14.12.2022 | 01.01.2023 | Ingress | geändert | RO/AGS 2022-103 |
+| 14.12.2022 | 01.01.2023 | Art. 28a | eingefügt | RO/AGS 2022-103 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 09.02.2011 | 01.06.2011 | Erstfassung | BO/Abl. 7/2011 |
+| Ingress | 14.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-103 |
+| Art. 28a | 14.12.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-103 |
