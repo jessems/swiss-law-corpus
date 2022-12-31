@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.3"
 title: "RÈGLEMENT sur l'imposition de la famille"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/223592/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/232963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18618"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 23.12.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 29.11.2023
 
 RÈGLEMENT
 sur l'imposition de la famille
@@ -27,6 +27,9 @@ arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 1
+
+3
+
 1 Le présent règlement arrête les dispositions d'application relatives :
 
 a.
@@ -36,7 +39,7 @@ exerçant conjointement l'autorité parentale (art. 9, al. 4 LI [A] ) ;
 
 b.
 
-à la déduction pour frais de garde (art. 37, al. 1, let. k LI) ;
+à la déduction pour frais de garde (art. 37, al. 1, let. k LI et 277l LI) ;
 
 c.
 
@@ -66,6 +69,10 @@ de la déduction supplémentaire pour enfant (art. 42a, al. 2 LI) ;
 parentale (art. 43, al. 2, let. c LI).
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
+3
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
 1
 
 Chapitre I
@@ -87,17 +94,18 @@ Parents exerçant conjointement l'autorité parentale (art. 9, al. 4 LI)
 de 0,25 est octroyée à chacun des parents (art. 5, al. 2 et art. 11, al. 1).
 
 Chapitre II
+
+Déduction pour frais de garde (art. 37, al. 1, let. k et 277l LI)
+3
+
 Art. 3
 
-Déduction pour frais de garde (art. 37, al. 1, let. k LI)
+Parents mariés vivant en ménage commun 1, 2, 3
 
-Parents mariés vivant en ménage commun 1, 2
+1 La déduction pour frais de garde (art. 37, al. 1, let. k et 277l LI) peut être requise par des parents
 
-1 La déduction pour frais de garde (art. 37, al. 1, let. k LI [A] ) peut être requise par des parents mariés
-
-vivant en ménage commun et exerçant tous deux une activité lucrative, pour des frais de garde de
-l'enfant par un tiers consentis durant leur temps de travail.
-
+mariés vivant en ménage commun et exerçant tous deux une activité lucrative, pour des frais de garde
+de l'enfant par un tiers consentis durant leur temps de travail.
 2 Cette déduction peut également être requise par des parents mariés vivant en ménage commun :
 
  lorsqu'ils suivent une formation, pour des frais de garde durant leur temps de formation,
@@ -107,12 +115,11 @@ l'enfant par des tiers.
 3 La déduction est accordée pour des enfants qui n'ont pas encore atteint leur 14ème anniversaire. Elle
 
 correspond aux frais prouvés, engendrés par la garde des enfants par un tiers, mais ne peut excéder
-10100 francs par enfant.
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+13000 francs par enfant.
 
 Art. 4
 
-Parent célibataire, veuf, divorcé ou parent marié imposé séparément 1, 2
+Parent célibataire, veuf, divorcé ou parent marié imposé séparément 1, 2, 3
 
 1 Les dispositions prévues pour les parents mariés s'appliquent par analogie au parent célibataire, veuf,
 
@@ -121,13 +128,15 @@ assure l'entretien complet. Les alinéas 2 et 3 demeurent réservés.
 2 Lorsque des parents divorcés ou imposés séparément (art. 10 LI) exercent en commun l'autorité
 
 parentale sur leur enfant mineur, chacun d'eux peut faire valoir les frais de garde prouvés jusqu'à
-concurrence de 5050 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une
+concurrence de 6500 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une
 mesure comparable. Le versement de contributions déductibles pour l'entretien de l'enfant est sans
 effet.
 
+3
 1
 2
 
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 
@@ -135,11 +144,11 @@ Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 
 3 Les parents non mariés vivant en ménage commun peuvent chacun faire valoir les frais de garde
 
-prouvés jusqu'à concurrence de 5050 francs au maximum :
+prouvés jusqu'à concurrence de 6500 francs au maximum :
 -
 
 en cas d'exercice conjoint de l'autorité parentale sur leur enfant mineur dont ils assurent l'entretien
-complet
+complet;
 
 -
 
