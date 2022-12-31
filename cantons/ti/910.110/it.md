@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2022-10-21"
-source: "https://www.lexfind.ch/tolv/222500/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223627/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -407,8 +407,7 @@ c) studi di mercato
 40%.25
 2Per le misure promozionali concernenti i prodotti di montagna e i prodotti d’alpe le aliquote di
 contributo di cui al cpv. 1 sono maggiorate di 10 punti percentuali.
-2bisPer le misure promozionali concernenti i vini le aliquote di contributo di cui al cpv. 1 sono
-maggiorate di 20 punti percentuali.26
+2bis...26
 3Per stabilire il contributo vengono considerati i seguenti costi computabili:
 a) costi pubblicitari, legati a pubbliche relazioni e alla promozione delle vendite;
 b) costi sostenuti nel settore marketing/comunicazione, ad eccezione dei provvedimenti nel settore
@@ -430,12 +429,13 @@ del bestiame da macello.
 2Sono segnatamente considerati costi organizzativi dei mercati:
 a) la logistica per l’allestimento delle piazze di mercato;
 b) il trasporto organizzato degli animali alle piazze di mercato;
+c) gli stipendi del personale impiegato nell’organizzazione e nell’esecuzione dell’evento;
 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 23 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 24 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 25 Cpv. modificato dal R 13.11.2019; in vigore dal 15.11.2019 - BU 2019, 382.
-26 Cpv. introdotto dal R 10.11.2021; in vigore dal 1.1.2022 al 31.12.2022 - BU 2021, 323.
+26 Cpv. abrogato dal R 10.11.2021; in vigore dal 1.1.2023 - BU 2021, 323.
 27 Art. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 28 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedente modifica: BU 2007,
 615.
@@ -445,7 +445,6 @@ Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 6
 
 910.110
-c) gli stipendi del personale impiegato nell’organizzazione e nell’esecuzione dell’evento;
 d) le spese di cancelleria.
 3L’UCT emana un regolamento relativo ai mercati del bestiame da macello che è approvato dal
 Dipartimento.
