@@ -4,8 +4,8 @@ sr: "672.933.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807"
 title: "Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>zum schweizerisch-amerikanischen <br>Doppelbesteuerungsabkommen vom 2. Oktober 1996
 
-vom 15. Juni 1998 (Stand am 1. Januar 2022)
+vom 15. Juni 1998 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -59,52 +59,52 @@ Der Anspruch auf Rückerstattung der an der Quelle erhobenen schweizerischen Ver
 
 ###### Art. 3 Verfahren für die Rückerstattung
 
-<sup>1</sup> Die Rückerstattung der an der Quelle erhobenen schweizerischen Verrechnungssteuer muss spätestens am 31. Dezember des dritten Jahres, das auf den Ablauf des Kalenderjahres folgt, in dem der besteuerte Ertrag fällig geworden ist, auf amtlichem Formular bei der Eidgenössischen Steuerverwaltung beantragt werden. Für natürliche Personen ist das Formular 82 I, für Gesellschaften das Formular 82 C und für andere Empfänger das Formular 82 E zu verwenden. Wird die Frist nicht eingehalten, so ist der Anspruch verwirkt.
+<sup>1</sup> Die Rückerstattung der an der Quelle erhobenen schweizerischen Verrechnungssteuer muss spätestens am 31. Dezember des dritten Jahres, das auf den Ablauf des Kalenderjahres folgt, in dem der besteuerte Ertrag fällig geworden ist, auf amtlichem Formular bei der Eidgenössischen Steuerverwaltung (ESTV) beantragt werden. Für natürliche Personen ist das Formular 82 I, für Gesellschaften das Formular 82 C und für andere Empfänger das Formular 82 E zu verwenden. Wird die Frist nicht eingehalten, so ist der Anspruch verwirkt.[^5]
 
-<sup>2</sup> Die Frist gilt als eingehalten, wenn der vollständig ausgefüllte Antrag samt den erforderlichen Beweismitteln vor ihrem Ablauf bei der Eidgenössischen Steuerverwaltung eintrifft oder zu deren Handen der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung im Ausland übergeben wird.
+<sup>2</sup> Die Frist gilt als eingehalten, wenn der vollständig ausgefüllte Antrag samt den erforderlichen Beweismitteln vor ihrem Ablauf bei der ESTV[^6] eintrifft oder zu deren Handen der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung im Ausland übergeben wird.
 
-<sup>3</sup> Die Eidgenössische Steuerverwaltung prüft den Antrag. Notwendige ergänzende Auskünfte oder Beweismittel verlangt sie direkt bei der antragstellenden Person oder durch Vermittlung der nach Artikel 3 Absatz 1 Buchstabe f (ii) des Abkommens zuständigen Behörde der Vereinigten Staaten.
+<sup>3</sup> Die ESTV prüft den Antrag. Notwendige ergänzende Auskünfte oder Beweismittel verlangt sie direkt bei der antragstellenden Person oder durch Vermittlung der nach Artikel 3 Absatz 1 Buchstabe f (ii) des Abkommens zuständigen Behörde der Vereinigten Staaten.
 
-<sup>4</sup> Weist die Eidgenössische Steuerverwaltung den Antrag ab oder entspricht sie ihm nur teilweise, so teilt sie dies der antragstellenden Person mit.[^5]
+<sup>4</sup> Weist die ESTV den Antrag ab oder entspricht sie ihm nur teilweise, so teilt sie dies der antragstellenden Person mit.[^7]
 
-<sup>5</sup> Ist die antragstellende Person mit der Mitteilung der Eidgenössischen Steuerverwaltung nicht einverstanden und lässt sich der Anstand nicht auf andere Weise erledigen, so kann sie einen Entscheid der Eidgenössischen Steuerverwaltung verlangen.[^6]
+<sup>5</sup> Ist die antragstellende Person mit der Mitteilung der ESTV nicht einverstanden und lässt sich der Anstand nicht auf andere Weise erledigen, so kann sie einen Entscheid der ESTV verlangen.[^8]
 
-###### Art. 4[^7] Meldeverfahren für Dividenden aus wesentlichen Beteiligungen
+###### Art. 4[^9] Meldeverfahren für Dividenden aus wesentlichen Beteiligungen
 
-<sup>1</sup> Einer schweizerischen Gesellschaft kann auf Gesuch hin bewilligt werden, die einer amerikanischen Kapitalgesellschaft ausgerichteten Dividenden nur um 5 Prozent zu kürzen, wenn im Meldeverfahren nach den Absätzen 2–4 festgestellt worden ist, dass die Voraussetzungen der Artikel 10 Absatz 2 Buchstabe a und 22 des Abkommens erfüllt sind.
+<sup>1</sup> Einer schweizerischen Gesellschaft kann auf Gesuch hin bewilligt werden, die einer amerikanischen Gesellschaft im Sinne von Artikel 3 Absatz 1 Buchstabe b des Abkommens ausgerichteten Dividenden nur um 5 Prozent zu kürzen, wenn im Meldeverfahren nach den Absätzen 2–4 festgestellt worden ist, dass die Voraussetzungen der Artikel 10 Absatz 2 Buchstabe a und 22 des Abkommens erfüllt sind.[^10]
 
 <sup>2</sup>
 
-Die die Dividenden zahlende schweizerische Gesellschaft muss das Gesuch mit Formular 823 bei der Eidgenössischen Steuerverwaltung einreichen, bevor die Dividenden fällig werden. Gleichzeitig muss sie nachweisen, dass die amerikanische Kapitalgesellschaft:
+Die die Dividenden zahlende schweizerische Gesellschaft muss das Gesuch mit Formular 823 bei der ESTV einreichen, bevor die Dividenden fällig werden. Gleichzeitig muss sie nachweisen, dass die amerikanische Gesellschaft:
 
-- a. unmittelbar über mindestens 10 Prozent der Stimmrechte, die in ihrer Generalversammlung ausgeübt werden können, verfügt; und
-- b. nach Artikel 22 des Abkommens abkommensberechtigt ist.
+- a. unmittelbar über mindestens 10 Prozent der Stimmrechte verfügt, die in ihrer Generalversammlung ausgeübt werden können; und
+- b. nach Artikel 22 des Abkommens abkommensberechtigt ist.[^11]
 
-<sup>3</sup> Die Eidgenössische Steuerverwaltung prüft das Gesuch. Eine Bewilligung wird nur erteilt, wenn feststeht, dass die amerikanische Kapitalgesellschaft, auf die die Steuer zu überwälzen wäre, Anspruch auf die in Artikel 10 Absatz 2 Buchstabe a des Abkommens vorgesehene Entlastung von dieser Steuer hätte. Die Bewilligung wird schriftlich mitgeteilt und gilt drei Jahre.
+<sup>3</sup> Die ESTV prüft das Gesuch. Eine Bewilligung wird nur erteilt, wenn feststeht, dass die amerikanische Gesellschaft, auf die die Steuer zu überwälzen wäre, Anspruch auf die in Artikel 10 Absatz 2 Buchstabe a des Abkommens vorgesehene Entlastung von dieser Steuer hätte. Die Bewilligung wird schriftlich mitgeteilt und gilt fünf Jahre.[^12]
 
-<sup>4</sup> Wird das Gesuch ganz oder teilweise abgelehnt, so kann die schweizerische Gesellschaft von der Eidgenössischen Steuerverwaltung einen Entscheid verlangen. Dieser wird ihr mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.
+<sup>4</sup> Wird das Gesuch ganz oder teilweise abgelehnt, so kann die schweizerische Gesellschaft von der ESTV einen Entscheid verlangen. Dieser wird ihr mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.
 
-<sup>5</sup> Die die Dividenden zahlende schweizerische Gesellschaft muss der Eidgenössischen Steuerverwaltung unverzüglich Meldung erstatten, sobald die Voraussetzungen für die Beanspruchung des Meldeverfahrens nicht mehr erfüllt sind.
+<sup>5</sup> Die die Dividenden zahlende schweizerische Gesellschaft muss der ESTV unverzüglich Meldung erstatten, sobald die Voraussetzungen für die Beanspruchung des Meldeverfahrens nicht mehr erfüllt sind.
 
-###### Art. 4a[^8] Meldung an die Eidgenössische Steuerverwaltung
+###### Art. 4a[^13] Meldung an die ESTV
 
-<sup>1</sup> Verfügt die die Dividenden zahlende schweizerische Gesellschaft über eine Bewilligung, so meldet sie die Ausrichtung der Dividende unaufgefordert und innert 30 Tagen mit Formular 108. Dieses ist zusammen mit dem amtlichen Erhebungsformular bei der Eidgenössischen Steuerverwaltung einzureichen.
+<sup>1</sup> Verfügt die die Dividenden zahlende schweizerische Gesellschaft über eine Bewilligung, so meldet sie die Ausrichtung der Dividende unaufgefordert und innert 30 Tagen mit Formular 108. Dieses ist zusammen mit dem amtlichen Erhebungsformular bei der ESTV einzureichen.
 
-<sup>2</sup> Absatz 1 gilt auch, wenn ein Bewilligungsgesuch nicht eingereicht oder noch nicht darüber entschieden wurde. Liegt ein Bewilligungsgesuch nicht vor, so ist dieses zusammen mit dem Formular 108 nachzureichen. Ergibt die Prüfung der Eidgenössischen Steuerverwaltung, dass vom Meldeverfahren zu Unrecht Gebrauch gemacht wurde, so werden die Verrechnungssteuer und ein allfälliger Verzugszins nacherhoben. Wird die Nacherhebung bestritten, so trifft die Eidgenössische Steuerverwaltung einen Entscheid.
+<sup>2</sup> Absatz 1 gilt auch, wenn ein Bewilligungsgesuch nicht eingereicht oder noch nicht darüber entschieden wurde. Liegt ein Bewilligungsgesuch nicht vor, so ist dieses zusammen mit dem Formular 108 nachzureichen. Ergibt die Prüfung der ESTV, dass vom Meldeverfahren zu Unrecht Gebrauch gemacht wurde, so werden die Verrechnungssteuer und ein allfälliger Verzugszins nacherhoben. Wird die Nacherhebung bestritten, so trifft die ESTV einen Entscheid.
 
-###### Art. 5[^9] Rechtsmittel
+###### Art. 5[^14] Rechtsmittel
 
-Entscheide der Eidgenössischen Steuerverwaltung im Sinne der Artikel 3 Absatz 4 und 4 Absatz 4 unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
+Entscheide der ESTV im Sinne der Artikel 3 Absatz 4 und 4 Absatz 4 unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 ###### Art. 6 Steuereinzug durch die Vereinigten Staaten
 
-Stellt sich heraus, dass eine Rückerstattung der an der Quelle erhobenen schweizerischen Verrechnungssteuer einer in den Vereinigten Staaten ansässigen Person zu Unrecht gewährt wurde oder dass der Betrag der zurückerstatteten Steuer denjenigen übersteigt, auf den sie nach den Bestimmungen des Abkommens Anspruch hat, so wird die nach Artikel 3 Absatz 1 Buchstabe f (ii) des Abkommens zuständige Behörde der Vereinigten Staaten aus eigenem Antrieb oder auf Ersuchen der Eidgenössischen Steuerverwaltung den wieder einzuzahlenden Betrag nach Artikel 26 <br>Absatz 2 des Abkommens einfordern und an die Eidgenössische Steuerverwaltung überweisen.
+Stellt sich heraus, dass eine Rückerstattung der an der Quelle erhobenen schweizerischen Verrechnungssteuer einer in den Vereinigten Staaten ansässigen Person zu Unrecht gewährt wurde oder dass der Betrag der zurückerstatteten Steuer denjenigen übersteigt, auf den sie nach den Bestimmungen des Abkommens Anspruch hat, so wird die nach Artikel 3 Absatz 1 Buchstabe f (ii) des Abkommens zuständige Behörde der Vereinigten Staaten aus eigenem Antrieb oder auf Ersuchen der ESTV den wieder einzuzahlenden Betrag nach Artikel 26 Absatz 2 des Abkommens einfordern und an die ESTV überweisen.
 
 # 2. Abschnitt: Quellensteuern auf anderen Einkünften aus schweizerischen Quellen
 
 ###### Art. 7 Steuererhebung
 
-Die nach den Artikeln 91–93 und 95–97 des Bundesgesetzes vom 14. Dezember 1990[^10] über die direkte Bundessteuer (DBG) an der Quelle zu erhebenden Steuern auf Erwerbseinkünften und Vorsorgeleistungen werden auch dann erhoben, wenn die Empfängerin oder der Empfänger Wohnsitz in den Vereinigten Staaten hat. Ausgenommen sind:
+Die nach den Artikeln 91–93 und 95–97 des Bundesgesetzes vom 14. Dezember 1990[^15] über die direkte Bundessteuer (DBG) an der Quelle zu erhebenden Steuern auf Erwerbseinkünften und Vorsorgeleistungen werden auch dann erhoben, wenn die Empfängerin oder der Empfänger Wohnsitz in den Vereinigten Staaten hat. Ausgenommen sind:
 
 - a. Entschädigungen für Referentinnen und Referenten, denen für die Ausübung ihrer Tätigkeit in der Schweiz gewöhnlich keine feste Einrichtung zur Verfügung steht;
 - b. Vergütungen für unselbständige Arbeit als Mitglied der regulären Besatzung eines im internationalen Verkehr betriebenen Seeschiffes oder Luftfahrzeuges;
@@ -115,15 +115,15 @@ Die nach den Artikeln 91–93 und 95–97 des Bundesgesetzes vom 14. Dezember 19
 
 <sup>1</sup>
 
-Ist die Empfängerin oder der Empfänger nach Artikel 4 des Abkommens in den Vereinigten Staaten ansässig, so hat sie oder er Anspruch auf Rückerstattung der erhobenen Quellensteuern:[^11]
+Ist die Empfängerin oder der Empfänger nach Artikel 4 des Abkommens in den Vereinigten Staaten ansässig, so hat sie oder er Anspruch auf Rückerstattung der erhobenen Quellensteuern:[^16]
 
-- a. für Steuern, die auf Einkünften aus Tätigkeiten als Künstler oder Sportler nach Artikel 92 DBG[^12] abgezogen wurden, sofern sie oder er nachweist, dass die Bruttoeinnahmen für das betreffende Steuerjahr insgesamt 10 000 US-Dollar oder den Gegenwert in Schweizerfranken nicht überstiegen;
-- b.[^13] für Steuern, die von Kapitalleistungen privatrechtlicher Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge (Art. 96 DBG) abgezogen wurden, sofern sie oder er nachweist, dass die Kapitalleistung den zuständigen Steuerbehörden der Vereinigten Staaten bekannt ist;
-- c.[^14] für Steuern, die von Kapitalleistungen öffentlich-rechtlicher Einrichtungen der beruflichen Vorsorge (Art. 95 DBG) abgezogen wurden, sofern sie oder er die amerikanische Staatsbürgerschaft besitzt und nachweist, dass die Kapitalleistung den zuständigen Steuerbehörden der Vereinigten Staaten bekannt ist.
+- a. für Steuern, die auf Einkünften aus Tätigkeiten als Künstler oder Sportler nach Artikel 92 DBG[^17] abgezogen wurden, sofern sie oder er nachweist, dass die Bruttoeinnahmen für das betreffende Steuerjahr insgesamt 10 000 US-Dollar oder den Gegenwert in Schweizerfranken nicht überstiegen;
+- b.[^18] für Steuern, die von Kapitalleistungen privatrechtlicher Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge (Art. 96 DBG) abgezogen wurden, sofern sie oder er nachweist, dass die Kapitalleistung den zuständigen Steuerbehörden der Vereinigten Staaten bekannt ist;
+- c.[^19] für Steuern, die von Kapitalleistungen öffentlich-rechtlicher Einrichtungen der beruflichen Vorsorge (Art. 95 DBG) abgezogen wurden, sofern sie oder er die amerikanische Staatsbürgerschaft besitzt und nachweist, dass die Kapitalleistung den zuständigen Steuerbehörden der Vereinigten Staaten bekannt ist.
 
 <sup>2</sup> Die Rückerstattung der auf Einkünften nach Absatz 1 Buchstabe a erhobenen Quellensteuern kann frühestens nach Ablauf des Kalenderjahres, in dem die Einkünfte erzielt worden sind, beantragt werden. Der Antrag muss vor Ablauf des fünften auf die Fälligkeit der Einkünfte folgenden Kalenderjahres bei der Steuerverwaltung des Kantons, der die Quellensteuern erhoben hat, gestellt werden. Wird die Frist nicht eingehalten, so ist der Anspruch verwirkt.
 
-<sup>3</sup> Die Rückerstattung der auf Einkünften nach Absatz 1 Buchstaben b und c erhobenen Quellensteuern muss innert drei Jahren seit Fälligkeit der Einkünfte bei der Steuerverwaltung des Kantons, der die Quellensteuern erhoben hat, beantragt werden. Wird die Frist nicht eingehalten, so ist der Anspruch verwirkt.[^15]
+<sup>3</sup> Die Rückerstattung der auf Einkünften nach Absatz 1 Buchstaben b und c erhobenen Quellensteuern muss innert drei Jahren seit Fälligkeit der Einkünfte bei der Steuerverwaltung des Kantons, der die Quellensteuern erhoben hat, beantragt werden. Wird die Frist nicht eingehalten, so ist der Anspruch verwirkt.[^20]
 
 <sup>4</sup> Für die Berechnung der in den Absätzen 2 und 3 genannten Fristen gilt Artikel 3 Absatz 2 sinngemäss.
 
@@ -131,7 +131,7 @@ Ist die Empfängerin oder der Empfänger nach Artikel 4 des Abkommens in den Ver
 
 # 3. Abschnitt: An der Quelle erhobene Steuern der Vereinigten Staaten
 
-###### Art. 9[^16] Entlastung auf Grund des Abkommens bei direktem Bezug <br>von Einkünften
+###### Art. 9[^21] Entlastung auf Grund des Abkommens bei direktem Bezug <br>von Einkünften
 
 <sup>1</sup>
 
@@ -157,27 +157,27 @@ Eine natürliche Person, die nach Artikel 4 des Abkommens in der Schweiz ansäss
 
 ###### Art. 10 Steuereinzug durch die Schweiz
 
-<sup>1</sup> Stellt sich heraus, dass unter Berufung auf das Abkommen die volle oder teilweise Entlastung von der amerikanischen Steuer zu Unrecht erwirkt worden ist, so zieht die Eidgenössische Steuerverwaltung den entgangenen Steuerbetrag zuhanden der Steuerbehörden der Vereinigten Staaten nachträglich ein.
+<sup>1</sup> Stellt sich heraus, dass unter Berufung auf das Abkommen die volle oder teilweise Entlastung von der amerikanischen Steuer zu Unrecht erwirkt worden ist, so zieht die ESTV den entgangenen Steuerbetrag zuhanden der Steuerbehörden der Vereinigten Staaten nachträglich ein.
 
-<sup>2</sup> Die Eidgenössische Steuerverwaltung ist befugt, Auskünfte zu verlangen, Belege einzufordern, Anweisungen zu erteilen und Entscheide zu treffen, die hierzu erforderlich sind.
+<sup>2</sup> Die ESTV ist befugt, Auskünfte zu verlangen, Belege einzufordern, Anweisungen zu erteilen und Entscheide zu treffen, die hierzu erforderlich sind.
 
 <sup>3</sup> Für Einsprachen und Beschwerden gegen diese Entscheide gilt Artikel 5 sinngemäss.
 
-###### Art. 11[^17] Zusätzlicher Steuerrückbehalt beim Bezug von amerikanischen <br>Dividenden und Zinsen über schweizerische Zwischenstellen
+###### Art. 11[^22] Zusätzlicher Steuerrückbehalt beim Bezug von amerikanischen <br>Dividenden und Zinsen über schweizerische Zwischenstellen
 
-<sup>1</sup> Wer in der Schweiz als «Qualified Intermediary» für fremde Rechnung von amerikanischen Gesellschaften oder deren Zahlstellen amerikanische Dividenden zu 85 oder 95 Prozent ihres Bruttobetrags entgegennimmt, muss von dem zwecks unmittelbarer Zahlung oder Gutschrift an nutzungsberechtigte Empfängerinnen oder Empfänger, die in der Schweiz ansässig sind, oder zwecks Vergütung in deren Auftrag an eine im Ausland ansässige Person empfangenen Betrag 15 Prozent (bei Entgegennahme von 85 Prozent des Bruttobetrags) oder 25 Prozent (bei Entgegennahme von 95 Prozent des Bruttobetrags) der Bruttodividende zurückbehalten und bis 30 Tage nach Ende des Quartals, in dem die Gutschrift erfolgt ist, in Schweizerfranken unter gleichzeitiger Anzeige auf Formular 182 an die Eidgenössische Steuerverwaltung (Konto 30-4120-3) abführen.
+<sup>1</sup> Wer in der Schweiz als «Qualified Intermediary» für fremde Rechnung von amerikanischen Gesellschaften oder deren Zahlstellen amerikanische Dividenden zu 85 oder 95 Prozent ihres Bruttobetrags entgegennimmt, muss von dem zwecks unmittelbarer Zahlung oder Gutschrift an nutzungsberechtigte Empfängerinnen oder Empfänger, die in der Schweiz ansässig sind, oder zwecks Vergütung in deren Auftrag an eine im Ausland ansässige Person empfangenen Betrag 15 Prozent (bei Entgegennahme von 85 Prozent des Bruttobetrags) oder 25 Prozent (bei Entgegennahme von 95 Prozent des Bruttobetrags) der Bruttodividende zurückbehalten und bis 30 Tage nach Ende des Quartals, in dem die Gutschrift erfolgt ist, in Schweizerfranken unter gleichzeitiger Anzeige auf Formular 182 an die ESTV (Konto 30-4120-3) abführen.
 
-<sup>2</sup> Wer in der Schweiz als «Qualified Intermediary» für fremde Rechnung von amerikanischen Schuldnern oder deren Zahlstellen amerikanische Zinsen, die auf Grund des Abkommens von dem nach dem internen Recht der Vereinigten Staaten zu erhebenden Steuerabzug an der Quelle ausgenommen sind, zum vollen Bruttobetrag entgegennimmt, muss von dem zwecks unmittelbarer Zahlung oder Gutschrift an nutzungsberechtigte Empfängerinnen oder Empfänger, die in der Schweiz ansässig sind, oder zwecks Vergütung in deren Auftrag an eine im Ausland ansässige Person empfangenen Betrag 30 Prozent des Bruttozinses zurückbehalten und bis 30 Tage nach Ende des Quartals, in dem die Gutschrift erfolgt ist, in Schweizerfranken unter gleichzeitiger Anzeige auf Formular 182 an die Eidgenössische Steuerverwaltung (Konto 30-4120-3) abführen.
+<sup>2</sup> Wer in der Schweiz als «Qualified Intermediary» für fremde Rechnung von amerikanischen Schuldnern oder deren Zahlstellen amerikanische Zinsen, die auf Grund des Abkommens von dem nach dem internen Recht der Vereinigten Staaten zu erhebenden Steuerabzug an der Quelle ausgenommen sind, zum vollen Bruttobetrag entgegennimmt, muss von dem zwecks unmittelbarer Zahlung oder Gutschrift an nutzungsberechtigte Empfängerinnen oder Empfänger, die in der Schweiz ansässig sind, oder zwecks Vergütung in deren Auftrag an eine im Ausland ansässige Person empfangenen Betrag 30 Prozent des Bruttozinses zurückbehalten und bis 30 Tage nach Ende des Quartals, in dem die Gutschrift erfolgt ist, in Schweizerfranken unter gleichzeitiger Anzeige auf Formular 182 an die ESTV (Konto 30-4120-3) abführen.
 
 <sup>3</sup> Ein «Qualified Intermediary», der einen Steuerrückbehalt nach den Absätzen 1 und 2 abführen muss, kann diese Pflicht auf einen anderen schweizerischen «Qualified Intermediary» übertragen. Artikel 12 findet jedoch auf den seine Abführungspflicht übertragenden «Qualified Intermediary» Anwendung. Dieser ist auch verantwortlich für die Richtigkeit der Informationen, die er dem «Qualified Intermediary», der die Abführungspflicht übernommen hat, im Hinblick auf die Abführung des Steuerrückbehalts zur Verfügung stellt.
 
-<sup>4</sup> Der zusätzliche Steuerrückbehalt ist nicht zu erheben auf amerikanischen Dividenden und Zinsen, die für Rechnung von Personen empfangen werden, welche nach Artikel 56 DBG von der Steuerpflicht befreit oder unmittelbar der SIS SegaIntersettle oder einer anderen von der Eidgenössischen Steuerverwaltung anerkannten Clearingstelle angeschlossen sind.
+<sup>4</sup> Der zusätzliche Steuerrückbehalt ist nicht zu erheben auf amerikanischen Dividenden und Zinsen, die für Rechnung von Personen empfangen werden, welche nach Artikel 56 DBG von der Steuerpflicht befreit oder unmittelbar der SIS SegaIntersettle oder einer anderen von der ESTV anerkannten Clearingstelle angeschlossen sind.
 
 <sup>5</sup> Für die Umrechnung des zusätzlichen Steuerrückbehalts in Schweizerfranken gilt der Kurs am Tag des Eingangs der amerikanischen Dividende oder des Zinses in der Schweiz. Vergütet die zum Abzug des zusätzlichen Steuerrückbehalts verpflichtete Person die amerikanischen Dividenden oder Zinsen der nutzungsberechtigten Empfängerin oder dem nutzungsberechtigten Empfänger vor diesem Zeitpunkt, so gilt für die Umrechnung das Mittel des Geld- und Briefkurses am letzten Werktag vor dem Eingang der amerikanischen Dividende oder des amerikanischen Zinses.
 
 <sup>6</sup> Auf Steuerbeträgen, die nach Ablauf der Fälligkeitstermine nach den Absätzen 1 und 2 ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der Zinssatz ist identisch mit demjenigen für die Verrechnungssteuer.
 
-###### Art. 12[^18] Abrechnung des zusätzlichen Steuerrückbehalts
+###### Art. 12[^23] Abrechnung des zusätzlichen Steuerrückbehalts
 
 <sup>1</sup>
 
@@ -194,13 +194,13 @@ Die zum zusätzlichen Steuerrückbehalt verpflichtete Person muss der Empfänger
 
 ###### Art. 13 Überwachung
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung überwacht die Einhaltung der Bestimmungen der Artikel 11 und 12.
+<sup>1</sup> Die ESTV überwacht die Einhaltung der Bestimmungen der Artikel 11 und 12.
 
 <sup>2</sup> Sie ist befugt, Auskünfte zu verlangen, Belege einzufordern, Anweisungen zu erteilen und Entscheide zu treffen, die hierzu erforderlich sind.
 
 <sup>3</sup> Für Einsprachen und Beschwerden gegen diese Entscheide gilt Artikel 5 sinngemäss.
 
-<sup>4</sup> Wer zur Vornahme des zusätzlichen Steuerrückbehalts verpflichtet ist oder diese Pflicht nach Artikel 11 Absatz 3 auf eine andere Person übertragen hat, muss dafür sorgen, dass seine externe Revisionsstelle jährlich der Eidgenössischen Steuerverwaltung Bericht über die Einhaltung der Vorschriften dieser Verordnung über die Abrechnung und Ablieferung des zusätzlichen Steuerrückbehalts erstattet.[^19]
+<sup>4</sup> Wer zur Vornahme des zusätzlichen Steuerrückbehalts verpflichtet ist oder diese Pflicht nach Artikel 11 Absatz 3 auf eine andere Person übertragen hat, muss dafür sorgen, dass seine externe Revisionsstelle jährlich der ESTV Bericht über die Einhaltung der Vorschriften dieser Verordnung über die Abrechnung und Ablieferung des zusätzlichen Steuerrückbehalts erstattet.[^24]
 
 ###### Art. 14 Rückerstattung oder Verrechnung des zusätzlichen<br>Steuerrückbehalts
 
@@ -210,9 +210,9 @@ Die Person, deren Einkünfte aus amerikanischen Dividenden oder Zinsen nach Arti
 
 - a. im Zeitpunkt der Fälligkeit des besteuerten Ertrages das Recht zur Nutzung der den besteuerten Ertrag abwerfenden amerikanischen Kapitalanlagen besass;
 - b. im Zeitpunkt der Fälligkeit des besteuerten Ertrages nach Artikel 4 des Abkommens in der Schweiz als ansässig gilt;
-- c. nachweist, dass sie nach Artikel 22 des Abkommens abkommensberechtigt ist.[^20]
+- c. nachweist, dass sie nach Artikel 22 des Abkommens abkommensberechtigt ist.[^25]
 
-<sup>1bis</sup> Die Rückerstattung des in Abzug gebrachten zusätzlichen Steuerrückbehalts in Schweizerfranken (Art. 12 Abs. 1 Bst. e) kann auch von im Ausland ansässigen Personen verlangt werden, wenn ihnen Einkünfte fälschlicherweise um den zusätzlichen Steuerrückbehalt gekürzt worden sind.[^21]
+<sup>1bis</sup> Die Rückerstattung des in Abzug gebrachten zusätzlichen Steuerrückbehalts in Schweizerfranken (Art. 12 Abs. 1 Bst. e) kann auch von im Ausland ansässigen Personen verlangt werden, wenn ihnen Einkünfte fälschlicherweise um den zusätzlichen Steuerrückbehalt gekürzt worden sind.[^26]
 
 <sup>2</sup>
 
@@ -226,11 +226,11 @@ Keinen Rückerstattungs- oder Verrechnungsanspruch im Sinne des Abkommens und di
 Den Rückerstattungs- oder Verrechnungsanspruch verwirkt, wer:
 
 - a. die nach Artikel 11 um den zusätzlichen Steuerrückbehalt gekürzten amerikanischen Dividenden oder Zinsen oder Vermögen, aus denen solche Kapitalerträge fliessen, entgegen gesetzlicher Vorschrift der zuständigen Steuerbehörde nicht angibt (natürliche Personen);
-- b. die nach Artikel 11 um den zusätzlichen Steuerrückbehalt gekürzten amerikanischen Dividenden oder Zinsen nicht ordnungsgemäss als Ertrag verbucht (juristische Personen, Handelsgesellschaften ohne juristische Persönlichkeit und ausländische Unternehmen mit inländischer Betriebstätte).[^22]
+- b. die nach Artikel 11 um den zusätzlichen Steuerrückbehalt gekürzten amerikanischen Dividenden oder Zinsen nicht ordnungsgemäss als Ertrag verbucht (juristische Personen, Handelsgesellschaften ohne juristische Persönlichkeit und ausländische Unternehmen mit inländischer Betriebstätte).[^27]
 
 <sup>3</sup> Auf zurückerstatteten oder verrechneten Beträgen wird kein Zins ausgerichtet.
 
-###### Art. 15[^23] Geltendmachung des zusätzlichen Steuerrückbehalts
+###### Art. 15[^28] Geltendmachung des zusätzlichen Steuerrückbehalts
 
 <sup>1</sup>
 
@@ -245,35 +245,35 @@ Die nach Artikel 14 zur Rückforderung oder Verrechnung des zusätzlichen Steuer
 
 ###### Art. 16 Zu Unrecht beanspruchte Rückerstattung oder Verrechnung<br>des zusätzlichen Steuerrückbehalts
 
-<sup>1</sup> Stellt sich heraus, dass ein nach Artikel 11 abgezogener zusätzlicher Steuerrückbehalt zu Unrecht zurückerstattet oder verrechnet worden ist, so ist er wieder an die Eidgenössische Steuerverwaltung (Konto 30-4120-3) einzuzahlen.[^24]
+<sup>1</sup> Stellt sich heraus, dass ein nach Artikel 11 abgezogener zusätzlicher Steuerrückbehalt zu Unrecht zurückerstattet oder verrechnet worden ist, so ist er wieder an die ESTV (Konto 30-4120-3) einzuzahlen.[^29]
 
 <sup>2</sup> Der Wiedereinzug ist Sache der Stelle, welche die ungerechtfertigte Rückerstattung oder Verrechnung angeordnet hat.
 
 ###### Art. 17 Anwendbares Recht
 
-Der zweite und der dritte Abschnitt des VStG[^25] sind sinngemäss anwendbar, ausgenommen die Artikel 23, 24 Absätze 3 und 4, 25, 27 und 28.
+Der zweite und der dritte Abschnitt des VStG[^30] sind sinngemäss anwendbar, ausgenommen die Artikel 23, 24 Absätze 3 und 4, 25, 27 und 28.
 
-###### Art. 18[^26] Abrechnung zwischen Bund und Kantonen
+###### Art. 18[^31] Abrechnung zwischen Bund und Kantonen
 
 <sup>1</sup> Der Anteil der Kantone am jährlichen Reinertrag des zusätzlichen Steuerrückbehalts beträgt 10 Prozent.
 
-<sup>2</sup> Die Verteilung des den Kantonen zustehenden Anteils unter den einzelnen Kantonen richtet sich nach Artikel 2 Absatz 2 VStG[^27].
+<sup>2</sup> Die Verteilung des den Kantonen zustehenden Anteils unter den einzelnen Kantonen richtet sich nach Artikel 2 Absatz 2 VStG[^32].
 
 <sup>3</sup> Die Aufteilung zwischen dem Kanton und den Gemeinden ist Sache des betreffenden Kantons.
 
-# 4. Abschnitt:[^28] Allgemeiner Informationsaustausch
+# 4. Abschnitt:[^33] Allgemeiner Informationsaustausch
 
 ###### Art. 19 Meldungen der Vereinigten Staaten
 
-Die Eidgenössische Steuerverwaltung wertet die ihr von der zuständigen amerikanischen Behörde erstatteten Meldungen über die an schweizerische Empfängerinnen und Empfänger ausgerichteten amerikanischen Dividenden, Zinsen, Lizenzerträge, privaten Pensionen und Leibrenten zuhanden der Steuerbehörden der Kantone aus.
+Die ESTV wertet die ihr von der zuständigen amerikanischen Behörde erstatteten Meldungen über die an schweizerische Empfängerinnen und Empfänger ausgerichteten amerikanischen Dividenden, Zinsen, Lizenzerträge, privaten Pensionen und Leibrenten zuhanden der Steuerbehörden der Kantone aus.
 
-###### Art. 20[^29] Rückerstattungsanträge und Meldungen von Dividenden
+###### Art. 20[^34] Rückerstattungsanträge und Meldungen von Dividenden
 
-Die Eidgenössische Steuerverwaltung kann der zuständigen amerikanischen Behörde Doppel der Formulare 108 sowie der Anträge auf Rückerstattung der Verrechnungssteuer übermitteln, die von amerikanischen Empfängern schweizerischer Dividenden und Zinsen eingereicht wurden.
+Die ESTV kann der zuständigen amerikanischen Behörde Doppel der Formulare 108 sowie der Anträge auf Rückerstattung der Verrechnungssteuer übermitteln, die von amerikanischen Empfängern schweizerischer Dividenden und Zinsen eingereicht wurden.
 
 ###### Art. 20a Durchführung des Abkommens
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung übermittelt der zuständigen amerikanischen Behörde die nach schweizerischem Recht erhältlichen Informationen, die zur richtigen Durchführung der Bestimmungen des Abkommens notwendig sind.
+<sup>1</sup> Die ESTV übermittelt der zuständigen amerikanischen Behörde die nach schweizerischem Recht erhältlichen Informationen, die zur richtigen Durchführung der Bestimmungen des Abkommens notwendig sind.
 
 <sup>2</sup> Sie informiert die in der Sache berechtigte Person (betroffene Person) im Voraus über Art und Umfang der zu übermittelnden Informationen.
 
@@ -281,37 +281,37 @@ Die Eidgenössische Steuerverwaltung kann der zuständigen amerikanischen Behör
 
 ###### Art. 20b Verfahren
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung entscheidet über alle Anstände, die sich aus der Erstattung von Meldungen und der Erteilung von Auskünften ergeben.
+<sup>1</sup> Die ESTV entscheidet über alle Anstände, die sich aus der Erstattung von Meldungen und der Erteilung von Auskünften ergeben.
 
-<sup>2</sup> Stimmt die betroffene Person der Übermittlung von Informationen an die zuständige amerikanische Behörde nicht zu oder antwortet sie innert 30 Tagen nicht, so erlässt die Eidgenössische Steuerverwaltung eine Verfügung.
+<sup>2</sup> Stimmt die betroffene Person der Übermittlung von Informationen an die zuständige amerikanische Behörde nicht zu oder antwortet sie innert 30 Tagen nicht, so erlässt die ESTV eine Verfügung.
 
-<sup>3</sup> Die Rechtsmittel gegen Entscheide und Verfügungen der Eidgenössischen Steuerverwaltung richten sich nach Artikel 5.
+<sup>3</sup> Die Rechtsmittel gegen Entscheide und Verfügungen der ESTV richten sich nach Artikel 5.
 
-# 4a. Abschnitt:[^30] Informationsaustausch bei Verdacht auf Abgabebetrug
+# 4a. Abschnitt:[^35] Informationsaustausch bei Verdacht auf Abgabebetrug
 
 ###### Art. 20c Vorprüfung amerikanischer Ersuchen
 
-<sup>1</sup> Ersuchen der zuständigen amerikanischen Behörde um Informationsaustausch zur Verhütung von Betrugsdelikten nach Artikel 26 des Abkommens werden von der Eidgenössischen Steuerverwaltung vorgeprüft.
+<sup>1</sup> Ersuchen der zuständigen amerikanischen Behörde um Informationsaustausch zur Verhütung von Betrugsdelikten nach Artikel 26 des Abkommens werden von der ESTV vorgeprüft.
 
-<sup>2</sup> Kann einem Ersuchen um Informationsaustausch nicht entsprochen werden, so teilt die Eidgenössische Steuerverwaltung dies der zuständigen amerikanischen Behörde mit. Diese kann ihr Ersuchen ergänzen.
+<sup>2</sup> Kann einem Ersuchen um Informationsaustausch nicht entsprochen werden, so teilt die ESTV dies der zuständigen amerikanischen Behörde mit. Diese kann ihr Ersuchen ergänzen.
 
-<sup>3</sup> Zeigt die Vorprüfung, dass die Voraussetzungen nach Artikel 26 des Abkommens in Verbindung mit Ziffer 10 des Protokolls glaubhaft gemacht sind, so informiert die Eidgenössische Steuerverwaltung diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden (Art. 26 Abs. 1 dritter Satz des Abkommens).
+<sup>3</sup> Zeigt die Vorprüfung, dass die Voraussetzungen nach Artikel 26 des Abkommens in Verbindung mit Ziffer 10 des Protokolls glaubhaft gemacht sind, so informiert die ESTV diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden (Art. 26 Abs. 1 dritter Satz des Abkommens).
 
-<sup>4</sup> Die Eidgenössische Steuerverwaltung ersucht den Informationsinhaber gleichzeitig, ihr die Informationen zuzustellen und die betroffene Person aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
+<sup>4</sup> Die ESTV ersucht den Informationsinhaber gleichzeitig, ihr die Informationen zuzustellen und die betroffene Person aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
 
 ###### Art. 20d Beschaffung der Informationen
 
-<sup>1</sup> Übergibt der Informationsinhaber die verlangten Informationen der Eidgenössischen Steuerverwaltung, so prüft diese die Informationen und erlässt eine Schlussverfügung.
+<sup>1</sup> Übergibt der Informationsinhaber die verlangten Informationen der ESTV, so prüft diese die Informationen und erlässt eine Schlussverfügung.
 
-<sup>2</sup> Stimmt der Informationsinhaber oder die betroffene Person bzw. ihr Zustellungsbevollmächtigter der Übergabe der verlangten Informationen innerhalb von 14 Tagen nicht zu, so erlässt die Eidgenössische Steuerverwaltung gegenüber dem Informationsinhaber eine Verfügung, mit der sie die Herausgabe der im amerikanischen Ersuchen bezeichneten Informationen verlangt.
+<sup>2</sup> Stimmt der Informationsinhaber oder die betroffene Person bzw. ihr Zustellungsbevollmächtigter der Übergabe der verlangten Informationen innerhalb von 14 Tagen nicht zu, so erlässt die ESTV gegenüber dem Informationsinhaber eine Verfügung, mit der sie die Herausgabe der im amerikanischen Ersuchen bezeichneten Informationen verlangt.
 
 <sup>3</sup> Das Bankgeheimnis oder ein Berufsgeheimnis steht der Beschaffung der Informationen nicht entgegen.
 
 ###### Art. 20e Rechte der betroffenen Person
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung eröffnet die an den Informationsinhaber gerichtete Verfügung sowie eine Kopie des Ersuchens der zuständigen amerikanischen Behörde auch der betroffenen Person, die einen schweizerischen Zustellungsbevollmächtigten bezeichnet hat, soweit im Ersuchen nicht ausdrücklich die Geheimhaltung verlangt wird.
+<sup>1</sup> Die ESTV eröffnet die an den Informationsinhaber gerichtete Verfügung sowie eine Kopie des Ersuchens der zuständigen amerikanischen Behörde auch der betroffenen Person, die einen schweizerischen Zustellungsbevollmächtigten bezeichnet hat, soweit im Ersuchen nicht ausdrücklich die Geheimhaltung verlangt wird.
 
-<sup>2</sup> Hat die betroffene Person keinen Zustellungsbevollmächtigten bezeichnet, so ist die Eröffnung von der zuständigen amerikanischen Behörde nach amerikanischem Recht vorzunehmen. Gleichzeitig setzt die Eidgenössische Steuerverwaltung der Person eine Frist zur Zustimmung zum Informationsaustausch oder zur Bestellung eines Zustellungsbevollmächtigten.
+<sup>2</sup> Hat die betroffene Person keinen Zustellungsbevollmächtigten bezeichnet, so ist die Eröffnung von der zuständigen amerikanischen Behörde nach amerikanischem Recht vorzunehmen. Gleichzeitig setzt die ESTV der Person eine Frist zur Zustimmung zum Informationsaustausch oder zur Bestellung eines Zustellungsbevollmächtigten.
 
 <sup>3</sup>
 
@@ -320,23 +320,23 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 - a. für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe bestehen; oder
 - b. wenn Artikel 26 des Abkommens dies erfordert.
 
-<sup>4</sup> Gegenstände, Dokumente und Unterlagen, die der Eidgenössischen Steuerverwaltung ausgehändigt oder von ihr beschafft wurden, dürfen nicht zur Durchsetzung des schweizerischen Steuerrechts verwendet werden. Artikel 20*j* Absatz 4 bleibt vorbehalten.
+<sup>4</sup> Gegenstände, Dokumente und Unterlagen, die der ESTV ausgehändigt oder von ihr beschafft wurden, dürfen nicht zur Durchsetzung des schweizerischen Steuerrechts verwendet werden. Artikel 20*j* Absatz 4 bleibt vorbehalten.
 
 ###### Art. 20f Zwangsmassnahmen
 
-<sup>1</sup> Werden die in der Verfügung verlangten Informationen nicht innert der verfügten Frist der Eidgenössischen Steuerverwaltung übergeben, so können Massnahmen unter Anwendung von Zwang durchgeführt werden. Dabei können Gegenstände, Dokumente und Unterlagen in Schriftform oder auf Bild- oder Datenträgern beschlagnahmt sowie Hausdurchsuchungen vorgenommen werden.
+<sup>1</sup> Werden die in der Verfügung verlangten Informationen nicht innert der verfügten Frist der ESTV übergeben, so können Massnahmen unter Anwendung von Zwang durchgeführt werden. Dabei können Gegenstände, Dokumente und Unterlagen in Schriftform oder auf Bild- oder Datenträgern beschlagnahmt sowie Hausdurchsuchungen vorgenommen werden.
 
-<sup>2</sup> Zwangsmassnahmen sind vom Direktor der Eidgenössischen Steuerverwaltung oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten Beamten durchzuführen, und es dürfen nur Gegenstände, Dokumente und Unterlagen beschlagnahmt werden, die im Zusammenhang mit dem Ersuchen um Informationsaustausch von Bedeutung sein könnten.
+<sup>2</sup> Zwangsmassnahmen sind vom Direktor der ESTV oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten Beamten durchzuführen, und es dürfen nur Gegenstände, Dokumente und Unterlagen beschlagnahmt werden, die im Zusammenhang mit dem Ersuchen um Informationsaustausch von Bedeutung sein könnten.
 
-<sup>3</sup> Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet werden, so darf der Beamte von sich aus eine Zwangsmassnahme durchführen. Die Massnahme ist innert drei Tagen vom Direktor der Eidgenössischen Steuerverwaltung oder von seinem Stellvertreter zu genehmigen.
+<sup>3</sup> Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet werden, so darf der Beamte von sich aus eine Zwangsmassnahme durchführen. Die Massnahme ist innert drei Tagen vom Direktor der ESTV oder von seinem Stellvertreter zu genehmigen.
 
-<sup>4</sup> Die Polizei der Kantone und Gemeinden unterstützt die Eidgenössische Steuerverwaltung bei der Durchführung der Zwangsmassnahmen.
+<sup>4</sup> Die Polizei der Kantone und Gemeinden unterstützt die ESTV bei der Durchführung der Zwangsmassnahmen.
 
 ###### Art. 20g Durchsuchung von Räumen
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Informationsaustausch stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^31] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^36] über das Verwaltungsstrafrecht.
 
 ###### Art. 20h Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -348,39 +348,39 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 
 ###### Art. 20i Vereinfachte Ausführung
 
-<sup>1</sup> Stimmt die betroffene Person der Aushändigung der Informationen an die zuständige amerikanische Behörde zu, so kann sie die Eidgenössische Steuerverwaltung darüber schriftlich informieren. Die Zustimmung ist unwiderruflich.
+<sup>1</sup> Stimmt die betroffene Person der Aushändigung der Informationen an die zuständige amerikanische Behörde zu, so kann sie die ESTV darüber schriftlich informieren. Die Zustimmung ist unwiderruflich.
 
-<sup>2</sup> Die Eidgenössische Steuerverwaltung hält die Zustimmung schriftlich fest und schliesst das Verfahren durch Übermittlung der Informationen an die zuständige amerikanische Behörde.
+<sup>2</sup> Die ESTV hält die Zustimmung schriftlich fest und schliesst das Verfahren durch Übermittlung der Informationen an die zuständige amerikanische Behörde.
 
 <sup>3</sup> Betrifft die Zustimmung nur einen Teil der Informationen, so werden die restlichen Gegenstände, Dokumente und Unterlagen nach den Artikeln 20*d* ff. beschafft und mittels Schlussverfügung übermittelt.
 
 ###### Art. 20j Abschluss des Verfahrens
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung erlässt eine begründete Schlussverfügung. Darin äussert sie sich zur Frage, ob ein Abgabebetrug vorliegt, und entscheidet über die Übermittlung von Gegenständen, Dokumenten und Unterlagen an die zuständige amerikanische Behörde.
+<sup>1</sup> Die ESTV erlässt eine begründete Schlussverfügung. Darin äussert sie sich zur Frage, ob ein Abgabebetrug vorliegt, und entscheidet über die Übermittlung von Gegenständen, Dokumenten und Unterlagen an die zuständige amerikanische Behörde.
 
 <sup>2</sup> Die Verfügung wird der betroffenen Person über den Zustellungsbevollmächtigten eröffnet.
 
 <sup>3</sup> Ist kein Zustellungsbevollmächtigter bezeichnet worden, so erfolgt die Eröffnung durch Publikation im Bundesblatt.
 
-<sup>4</sup> Nach Eintritt der Rechtskraft der Schlussverfügung können die der zuständigen amerikanischen Behörde übermittelten Informationen von der Eidgenössischen Steuerverwaltung verwendet werden.
+<sup>4</sup> Nach Eintritt der Rechtskraft der Schlussverfügung können die der zuständigen amerikanischen Behörde übermittelten Informationen von der ESTV verwendet werden.
 
 ###### Art. 20k Rechtsmittel
 
-<sup>1</sup> Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermittlung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^32]
+<sup>1</sup> Die Schlussverfügung der ESTV über die Übermittlung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^37]
 
 <sup>2</sup> Zur Beschwerde ist auch der Informationsinhaber befugt, soweit er eigene Interessen geltend macht.
 
-<sup>3</sup> …[^33]
+<sup>3</sup> …[^38]
 
 <sup>4</sup> Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit der Schlussverfügung angefochten werden.
 
-###### Art. 20l[^34] Ersuchen ohne Personenangaben
+###### Art. 20l[^39] Ersuchen ohne Personenangaben
 
-<sup>1</sup> Werden die betroffenen Personen im Ersuchen nicht direkt durch Personenangaben genannt, sondern anhand eines bestimmten Verhaltensmusters bestimmt, so ersucht die Eidgenössische Steuerverwaltung den Informationsinhaber, die betroffenen Personen zu identifizieren und sie aufzufordern, in der Schweiz je einen Zustellungsbevollmächtigen zu bezeichnen.
+<sup>1</sup> Werden die betroffenen Personen im Ersuchen nicht direkt durch Personenangaben genannt, sondern anhand eines bestimmten Verhaltensmusters bestimmt, so ersucht die ESTV den Informationsinhaber, die betroffenen Personen zu identifizieren und sie aufzufordern, in der Schweiz je einen Zustellungsbevollmächtigen zu bezeichnen.
 
-<sup>2</sup> Die Eidgenössische Steuerverwaltung informiert den Kreis der betroffenen Personen durch Publikation im Bundesblatt über das Amtshilfeersuchen und über deren Pflicht, je einen Zustellungsbevollmächtigten in der Schweiz zu bezeichnen.
+<sup>2</sup> Die ESTV informiert den Kreis der betroffenen Personen durch Publikation im Bundesblatt über das Amtshilfeersuchen und über deren Pflicht, je einen Zustellungsbevollmächtigten in der Schweiz zu bezeichnen.
 
-<sup>3</sup> Sie weist in der Publikation auf die vereinfachte Ausführung nach Artikel 20*i* hin sowie darauf, dass sie ihre Schlussverfügung einem von ihr bezeichneten Zustellungsbevollmächtigten zustellt, wenn die betroffene Person innert Frist keinen solchen bezeichnet hat. Sie orientiert die betroffenen Personen darüber, dass diese beim von der Eidgenössischen Steuerverwaltung bezeichneten Zustellungsbevollmächtigten weitere Informationen über das Verfahren erhalten können.
+<sup>3</sup> Sie weist in der Publikation auf die vereinfachte Ausführung nach Artikel 20*i* hin sowie darauf, dass sie ihre Schlussverfügung einem von ihr bezeichneten Zustellungsbevollmächtigten zustellt, wenn die betroffene Person innert Frist keinen solchen bezeichnet hat. Sie orientiert die betroffenen Personen darüber, dass diese beim von der ESTV bezeichneten Zustellungsbevollmächtigten weitere Informationen über das Verfahren erhalten können.
 
 <sup>4</sup> Sie informiert in den amerikanischen Medien über die Publikation im Bundesblatt.
 
@@ -392,10 +392,10 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 
 <sup>1</sup>
 
-Nach Artikel 61 des VStG[^35] wird bestraft, wer vorsätzlich oder fahrlässig, zum<br>eigenen Vorteil oder zum Vorteil einer anderen Person:
+Nach Artikel 61 des VStG[^40] wird bestraft, wer vorsätzlich oder fahrlässig, zum<br>eigenen Vorteil oder zum Vorteil einer anderen Person:
 
 - a. der Pflicht zum Abzug eines Steuerrückbehalts nicht nachkommt;
-- b. einen zu Recht oder zu Unrecht vorgenommenen Steuerrückbehalt der Eidgenössischen Steuerverwaltung nicht abliefert;
+- b. einen zu Recht oder zu Unrecht vorgenommenen Steuerrückbehalt der ESTV nicht abliefert;
 - c. eine ungerechtfertigte Rückerstattung oder Verrechnung eines Steuerrückbehalts erwirkt.
 
 <sup>2</sup>
@@ -417,13 +417,17 @@ Nach Artikel 62 des VStG wird bestraft, wer, ohne dass der Tatbestand von Absatz
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. November 1951[^36] zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen wird aufgehoben.
+Die Verordnung vom 2. November 1951[^41] zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen wird aufgehoben.
 
 ###### Art. 23 Übergangsbestimmungen
 
 <sup>1</sup> Unter Vorbehalt von Absatz 2 ist diese Verordnung anwendbar auf Quellensteuern für Einkünfte, die ab dem 1. Februar 1998 gezahlt oder gutgeschrieben werden.
 
 <sup>2</sup> Für Steuerpflichtige, die nach Artikel 29 Absatz 3 des Abkommens beantragt haben, noch während zwölf Monaten ab Inkrafttreten dieser Verordnung nach bisherigem Recht behandelt zu werden, gilt für Quellensteuern auf Einkünften, die bis zum 31. Januar 1999 gezahlt oder gutgeschrieben werden, das bisherige Recht.
+
+###### Art. 23a[^42] Übergangsbestimmung zur Änderung vom 4. Mai 2022
+
+Auf Bewilligungsgesuche, die beim Inkrafttreten der Änderung vom 4. Mai 2022 hängig sind, ist Artikel 4 Absätze 1–3 bisherigen Rechts anwendbar.
 
 ###### Art. 24 Inkrafttreten
 
@@ -433,35 +437,41 @@ Diese Verordnung tritt rückwirkend auf den 1. Februar 1998 in Kraft.
 [^2]: SR 0.672.933.61
 [^3]: Fassung gemäss Ziff. II 9 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
 [^4]: SR 642.21
-[^5]: Fassung gemäss Ziff. II 9 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
-[^6]: Eingefügt durch Ziff. II 9 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
-[^7]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 23).
-[^8]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 23).
-[^9]: Fassung gemäss Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^10]: SR 642.11
-[^11]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^12]: SR 642.11
-[^13]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^14]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^15]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^5]: Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
+[^6]: Ausdruck gemäss Ziff. I 4 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Diese Änd. wurde im ganzen Text berücksichtigt.
+[^7]: Fassung gemäss Ziff. II 9 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^8]: Eingefügt durch Ziff. II 9 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^9]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 23).
+[^10]: Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
+[^11]: Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
+[^12]: Fassung gemäss Ziff. I 4 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
+[^13]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 23).
+[^14]: Fassung gemäss Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^15]: SR 642.11
 [^16]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^17]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^17]: SR 642.11
 [^18]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
 [^19]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
 [^20]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^21]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^22]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^21]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^22]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
 [^23]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^24]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^25]: SR 642.21
-[^26]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^27]: SR 642.21
+[^24]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^25]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^26]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^27]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
 [^28]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^29]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 23).
-[^30]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
-[^31]: SR 313.0
-[^32]: Fassung gemäss Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^33]: Aufgehoben durch Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^34]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 30. Nov. 2011 (AS 2011 5259).
-[^35]: SR 642.21
-[^36]: [AS 1951 1031; 1962 1622 Art. 8; 1967 83; 1974 1962; 1975 2266]
+[^29]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^30]: SR 642.21
+[^31]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^32]: SR 642.21
+[^33]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^34]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 23).
+[^35]: Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2998).
+[^36]: SR 313.0
+[^37]: Fassung gemäss Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^38]: Aufgehoben durch Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^39]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 30. Nov. 2011 (AS 2011 5259).
+[^40]: SR 642.21
+[^41]: [AS 1951 1031; 1962 1622 Art. 8; 1967 83; 1974 1962; 1975 2266]
+[^42]: Eingefügt durch Ziff. I 4 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
