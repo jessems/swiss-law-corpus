@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "834.400"
 title: "Ordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/222425/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33291"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ format: "pdf"
 1
 
 Ordnung über die berufliche Vorsorge
-Vom 23. Januar 2012 (Stand 1. Januar 2018)
+Vom 23. Januar 2012 (Stand 1. Januar 2023)
 Der Verwaltungsrat der BSABB (BVG- und Stiftungsaufsicht beider Basel),
-gestützt auf § 6 lit. j und k des BVG- und Stiftungsaufsichtsvertrags von
-8./14. Juni 20111) i.V.m. Art. 97 Abs. 2 des Bundesgesetzes über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 19822),
+gestützt auf § 6 Abs. 1 Bst. j und k des BVG- und Stiftungsaufsichtsvertrags
+von 8./14. Juni 20111) i. V. m. Art. 97 Abs. 2 des Bundesgesetzes über die
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 19822),
 beschliesst:
+
 I. Geltungsbereich
 § 1
 1
@@ -37,7 +38,6 @@ Bei Neugründungen erfolgt die Übernahme der Aufsicht mit Verfügung der
 BSABB vor der Eintragung der neugegrüdeten beaufsichtigten Einrichtung im
 zuständigen Handelsregister und soweit die notwendigen Unterlagen gemäss
 der Verordnung über die Aufsicht in der beruflichen Vorsorge (BVV 1)5) vorhanden sind.
-
 1)
 2)
 3)
@@ -68,15 +68,15 @@ Aufgaben der BSABB
 Die BSABB wacht darüber, dass die beaufsichtigten Einrichtungen die gesetzlichen Vorschriften einhalten. Sie erfüllt die ihr durch das Bundesrecht
 übertragenen Aufgaben (BVG und dessen Ausführungsbestimmungen sowie
 ZGB). Sie nimmt Einsicht in die jährliche Berichterstattung der Vorsorgeeinrichtung, die Berichte der Revisionsstelle und die Berichte der Expertin oder des
-Experten für berufliche Vorsorge. Sie prüft insbesondere
+Experten für berufliche Vorsorge. Sie prüft insbesondere:
 a) * die Organisation der Vorsorgeeinrichtung (Art. 51 BVG und
-Art. 89a Abs. 6 ZGB)
+Art. 89a Abs. 6 ZGB);
 b)
-die zweckmässige Vermögensverwendung (Art. 84 Abs. 2 ZGB)
+die zweckmässige Vermögensverwendung (Art. 84 Abs. 2 ZGB);
 c)
-die Anlage des Vorsorgevermögens (Art. 71 BVG und dessen Ausführungsbestimmungen
+die Anlage des Vorsorgevermögens (Art. 71 BVG und dessen Ausführungsbestimmungen;
 d)
-die Übereinstimmung von Reglementen und anderen erlassen der Vorsorgeeinrichtung mit der Urkunde und dem Gesetz.
+die Übereinstimmung von Reglementen und anderen Erlassen der Vorsorgeeinrichtung mit der Urkunde und dem Gesetz.
 2
 Die BSABB führt auch Register über die berufliche Vorsorge, sowie die übrigen vom Bundesrecht vorgesehenen Verzeichnisse.
 3
@@ -86,7 +86,7 @@ hin.
 4
 Beschlüsse über die Liquidation oder Fusion sowie von damit zusammenhängenden Vermögensübertragungen und -aufteilungen von beaufsichtigten Einrichtungen bedürfen vor deren Vollzug der Genehmigung durch die BSABB. *
 5
-Die BSABB hebt beaufsichtigte Einrichtungen auf Antrag oder von Amtes wegen auf, wenn diese ihren Zweck nachweislich nicht mehr erfüllen können.
+Die BSABB hebt beaufsichtigte Einrichtungen auf Antrag oder von Amts wegen auf, wenn diese ihren Zweck nachweislich nicht mehr erfüllen können.
 § 4
 Aufsichtsmittel
 1
@@ -120,20 +120,18 @@ III. Aufgaben des obersten Organs
 § 6
 Rechnungsablage
 1
-Das oberste Organ der beaufsichtigten Einrichtungen reicht der BSABB jährlich innert längstens sechs Monaten nach Abschluss des Rechnungsjahres die
-Berichterstattung ein. Allfällige Fristerstreckungsgesuche sind rechtzeitig,
-schriftlich und mit einer kurzen Begründung versehen einzureichen.
+Das oberste Organ der beaufsichtigten Einrichtungen reicht der BSABB jährlich innert längstens 6 Monaten nach Abschluss des Rechnungsjahres die Berichterstattung ein. Allfällige Fristerstreckungsgesuche sind rechtzeitig, schriftlich und mit einer kurzen Begründung versehen einzureichen.
 2
 Die Berichterstattung umfasst folgende Unterlagen:
 a)
-die vom obersten Organ genehmigte, rechtsgültig unterzeichnete Jahresrechnung bestehend aus Bilanz und die Betriebsrechnung mit den Vorjahreszahlen und Anhang
+die vom obersten Organ genehmigte, rechtsgültig unterzeichnete Jahresrechnung bestehend aus Bilanz und die Betriebsrechnung mit den Vorjahreszahlen und Anhang;
 b)
-das Protokoll betreffend die Genehmigung der Jahresrechnung
+das Protokoll betreffend die Genehmigung der Jahresrechnung;
 c)
-den Bericht der Revisionsstelle
+den Bericht der Revisionsstelle;
 d)
 den periodischen Bericht der versicherungstechnischen Expertin oder des
-versicherungstechnischen Experten
+versicherungstechnischen Experten;
 e)
 allfällige weitere von der BSABB einverlangte Unterlagen.
 3
@@ -157,18 +155,18 @@ GS 2020.125
 
 834.400
 
-Das Gesuch umfasst
+Das Gesuch umfasst:
 a)
-die geltende Urkunde
+die geltende Urkunde;
 b)
-die Begründung der Änderung
+die Begründung der Änderung;
 c)
 den Beschluss des obersten Organs der beaufsichtigten Einrichtung
-betreffend die Änderung
+betreffend die Änderung;
 d)
 gegebenenfalls die beurkundete Änderung der Urkunde.
 3
-Die Unterlagen gemäss Abs. 2 lit. a–c sind der BSABB umgehend einzureichen. Die beurkundete Änderung gemäss Abs. 2 lit. d ist direkt dem zuständigen Handelsregister des Kantons Basel-Stadt bzw. Basel-Landschaft einzureichen. Die BSABB teilt dem Handelsregister die Genehmigung der Urkundenänderung mit.
+Die Unterlagen gemäss Abs. 2 Bst. a–c sind der BSABB umgehend einzureichen. Die beurkundete Änderung gemäss Abs. 2 Bst. d ist direkt dem zuständigen Handelsregister des Kantons Basel-Stadt bzw. Basel-Landschaft einzureichen. Die BSABB teilt dem Handelsregister die Genehmigung der Urkundenänderung mit.
 4
 Die Unterlagen können im Entwurf zur Vorprüfung bei der BSABB eingereicht
 werden.
@@ -178,16 +176,16 @@ werden.
 Mitteilungspflichten
 1
 Vom obersten Organ der beaufsichtigten Einrichtung erlassene Reglemente
-und deren allfällige Änderung sind der BSABB umgehend zur Kenntnis zu bringen. Die Unterlagen sind der BSABB in Papierform zuzustellen. Vorbehältlich
-anderer Abmachung mit der BSABB löst die Einreichung der Unterlagen in
-elektronischer Form Gebühren zu Lasten der beaufsichtigten Einrichtung aus.
+und deren allfälligen Änderungen sind der BSABB umgehend zur Kenntnis zu
+bringen. Die Unterlagen sind der BSABB in Papierform oder über deren Portal
+elektronisch zuzustellen. *
 2
 Änderungen der Organe von beaufsichtigten Einrichtungen und ihrer Zusammensetzung sind, soweit sie im Handelsregister einzutragen sind, dem zuständigen Handelsregister zur Eintragung zu melden. Diese Änderungen sind unabhängig von der Eintragungspflicht im Handelsregister umgehend der BSABB
 mitzuteilen.
 3
 Die Organe von beaufsichtigten Einrichtungen benachrichtigen die BSABB
 unverzüglich über diejenigen Vorgänge, welche ein Einschreiten erfordern oder
-auf das Vermögen oder die weitere Tätigkeit der Einrichtung wesentlichen Ein fluss haben können.
+auf das Vermögen oder die weitere Tätigkeit der Einrichtung wesentlichen Einfluss haben können.
 4
 Die Informationspflichten der Revisionsstellen und der Expertinnen oder der
 Experten für berufliche Vorsorge richten sich nach den Bestimmungen über die
@@ -264,7 +262,7 @@ GS 2020.127
 
 01.01.2015
 
-§ 3 Abs. 1, lit. a)
+§ 3 Abs. 1, Bst. a)
 
 geändert
 
@@ -320,6 +318,26 @@ Name und Inhalt geändert
 
 GS 2020.129
 
+29.08.2022
+
+01.01.2023
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2022.085
+
+29.08.2022
+
+01.01.2023
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2022.085
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.125
@@ -328,7 +346,7 @@ GS 2020.125
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -359,7 +377,7 @@ geändert
 
 GS 2020.127
 
-§ 3 Abs. 1, lit. a)
+§ 3 Abs. 1, Bst. a)
 
 02.10.2014
 
@@ -388,6 +406,16 @@ GS 2020.127
 aufgehoben
 
 GS 2020.127
+
+§ 8 Abs. 1
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.085
 
 § 9 Abs. 2
 
@@ -419,16 +447,25 @@ Name und Inhalt geändert
 
 GS 2020.129
 
+Anhang 1
+
+29.08.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+GS 2022.085
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.125
 
 1
 
-Anhang zu SGS 834.400, Stand 01.01.2018
+Anhang zu SGS 834.400, Stand 01.01.2023
 
 Anhang zur Ordnung über die berufliche Vorsorge
-1.
 1 Die jährliche Grundgebühr für die Ausübung der Aufsicht rich-
 
 tet sich nach dem jeweils ausgewiesenen Bruttovermögen (Bilanzsumme, bei Vorsorgeeinrichtungen mit Vollversicherungsverträgen werden die Rückkaufswerte zur Bilanzsumme hinzugerechnet):
@@ -438,71 +475,71 @@ Gebühr in CHF
 
 bis 100'000
 
-455
+500
 
 100'001–500'000
 
-935
+1’025
 
 500'001–1'000'000
 
-1’280
+1’405
 
 1'000'001–5'000'000
 
-1’625
+1’935
 
 5'000'001–10'000'000
 
-2’020
+2’410
 
 10'000'001–20'000'000
 
-2’950
+3’660
 
 20'000'001–50'000'000
 
-3’520
+4’365
 
 50'000'001–100'000'000
 
-4’150
+5’145
 
 100'000'001–250'000'000
 
-5’050
+6’505
 
 250'000'001–500'000'000
 
-6’030
+7’765
 
 500'000’001–750'000'000
 
-7’500
+9’660
 
 750'000'001–1'000'000'000
 
-8’950
+11’525
 
 1'000'000'001–2'500'000'000
 
-13’450
+17’965
 
 2'500'000’001–5'000'000'000
 
-18’900
+25’245
 
 5'000'000'001–10'000'000’000
 
-24’300
+32’460
 
 ab 10'000'000'001
 
-31’500
+42’075
 
 2
 
-Anhang zu SGS 834.400, Stand 01.01.2018
+Anhang zu SGS 834.400, Stand 01.01.2023
 
 2 Die BSABB erhebt für die nachfolgend umschriebenen Hand-
 
@@ -582,7 +619,7 @@ Andere Reglemente
 
 3
 
-Anhang zu SGS 834.400, Stand 01.01.2018
+Anhang zu SGS 834.400, Stand 01.01.2023
 
 l)
 
@@ -628,38 +665,28 @@ Zweite und jede weitere Fristerstreckung
 
 r)
 
-Mahnungen von Berichterstattungsunterlagen und anderen Dokumenten: pro
+Mahnungen von Berichterstattungsunterlagen (inkl. Vollständigkeitsmahnungen) und anderen Dokumenten: pro
 Mahnung
 
 50
 
 s)
 
-Kopiaturen von elektronisch eingereichten Prüfunterlagen (z.B. pdf-Format):
-Grundgebühr
-zusätzlich je Seite
-
-t)
-
 Registerauszug pro Einrichtung
 
-100
-2
 50
 
 3 Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer
 
-die Amtshandlung veranlasst. Wer eine Amtshandlung veranlasst, kann zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei Aufsichtsbeschwerden und bei Beschwer-
+die Amtshandlung veranlasst. Wer eine Amtshandlung veranlasst, kann zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei Aufsichtsbeschwerden und bei Beschwerden nach Art. 53d Abs. 6 BVG werden die Gebühren der unterliegenden Partei auferlegt. Davon ausgenommen sind Verfahren nach Art. 86a Abs. 8 BVG.
 
 4
 
-Anhang zu SGS 834.400, Stand 01.01.2018
+Anhang zu SGS 834.400, Stand 01.01.2023
 
-den nach Art. 53d Abs. 6 BVG werden die Gebühren der unterliegenden Partei auferlegt. Davon ausgenommen sind Verfahren nach Art. 86a Abs. 8 BVG.
 4 Gibt eine beaufsichtigte Einrichtung Anlass zu ausserordentli-
 
-cher Kontrolle oder zu ausserordentlichen Abklärungen, so können die in Abs. 2 genannten Gebühren, bei Gebührenrahmen
-die obere Gebühr, maximal verdoppelt werden.
+cher Kontrolle oder zu ausserordentlichen Abklärungen, so können die Gebühren, bei Gebührenrahmen die obere Gebühr, maximal verdoppelt werden.
 5 Die Gebühr wird bei Rechnungsstellung fällig und sie ist innert
 
 30 Tagen zu bezahlen.
