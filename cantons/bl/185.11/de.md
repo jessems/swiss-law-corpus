@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2022-06-21"
-source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/3356/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/3659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsverordnung
 
 (FAV)
 
-Vom 15.03.2016 (Stand 21.06.2022)
+Vom 15.03.2016 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug des Finanzausgleichsgesetzes (FAG) vom 25. Juni 2009[^3].
 
-<sup>2</sup> Sie wird vom Statistischen Amt (kurz: Amt) vollzogen.
+<sup>2</sup> Sie wird vom Amt für Daten und Statistik (kurz: Amt) vollzogen.
 
 ###### § 2 Ausgleichsfonds
 
@@ -56,6 +56,8 @@ beschliesst:
 - i. \* die Kosten für die Mitglieder der Vorstände der Schulleitungskonferenzen Primarstufe und Musikschulen gemäss den §§ 11 bzw. 18a der Verordnung vom 13. Mai 2003[^6] für die Schulleitungen und die Schulsekretariate,
 - j. \* die Beiträge der Einwohnergemeinden gemäss den §§ 7e Abs. 3 und 4 sowie § 30 Abs. 2 der Anmeldungs- und Registerverordnung vom 13. Mai 2014[^7].
 
+<sup>1<sup>bis</sup></sup> Gleichzeitig verfügt der Regierungsrat das Ausgleichsniveau für das Folgejahr. \*
+
 <sup>2</sup> Die Beiträge werden den Einwohnergemeinden Anfang August ausgerichtet bzw. belastet.
 
 ###### § 5 Bemessungsgrundlagen für EL-Beiträge der Gemeinden
@@ -70,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Die Steuererträge der Einwohnergemeinden richten sich nach den Gemeinderechnungen des Kalenderjahres, das dem Finanzausgleichsjahr vorangegangen ist (kurz: Rechnungsjahr).
 
-<sup>2</sup> Die Gemeinde übermittelt dem Amt bis zum 30. April den gemeinderätlichen Entwurf der Jahresrechnung in elektronischer Form. Zudem reicht sie diesen sowie eine Zusammenstellung der Daten für die Finanzausgleichsberechnung in Papierform ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die Steuererträge ein.
+<sup>2</sup> Die Gemeinde übermittelt dem Amt bis zum 30. April den gemeinderätlichen Entwurf der Jahresrechnung in elektronischer Form via Webplattform. Zudem reicht sie den unterzeichneten Auszug mit den Steuerwerten im PDF-Format ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die Steuererträge ein. \*
 
 <sup>3</sup> Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der Gemeinderechnungsverordnung vom 14. Februar 2012[^9] nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
 
@@ -78,13 +80,27 @@ beschliesst:
 
 <sup>5</sup> Die Einwohnerzahl richtet sich nach der mittleren Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik im Rechnungsjahr.
 
-<sup>6</sup> Eine von der Gemeinde vorgenommene Anrechnung der Ertragssteuer an die Kapitalsteuer wird zurückgerechnet. Die Gemeinde reicht dem Amt die notwendigen Angaben unaufgefordert ein. Das Amt bestimmt das Mass der Zurückrechnung.
+<sup>6</sup> … \*
 
-###### § 7 Ausgleichsniveau
+###### § 7 Festlegung Ausgleichsniveau \*
 
-<sup>1</sup> Das Ausgleichsniveau für die Jahre 2022–2024 beträgt CHF 2‘660.–. \*
+<sup>1</sup> Das Ausgleichsniveau für das Folgejahr wird in der Regel so festgelegt, dass ausgehend von der aktuellen Steuerertragsprognose und einem Fondsbestand: \*
 
-<sup>2</sup> Es kann während seiner Dauer bei erhöhter Steuerkraft rückwirkend angepasst werden. \*
+- a. \* von weniger als CHF -15 Mio. mit einer Fondseinlage von CHF 5 Mio.,
+- b. \* zwischen CHF -15 Mio. und CHF -5 Mio. mit einer Fondseinlage von CHF 2,5 Mio.,
+- c. \* zwischen CHF -5 Mio. und CHF 5 Mio. mit keiner Fondseinlage und keiner Fondsentnahme,
+- d. \* zwischen CHF 5 Mio. und CHF 15 Mio. mit einer Fondsentnahme von CHF 2,5 Mio.,
+- e. \* von mehr als CHF 15 Mio. mit einer Fondsentnahme von CHF 5 Mio.
+
+gerechnet werden kann.
+
+<sup>2</sup> Das Ausgleichsniveau soll dabei von Jahr zu Jahr nicht um mehr als CHF 50.– zu- oder abnehmen. \*
+
+###### § 7b \* Anpassung des Ausgleichsniveaus
+
+<sup>1</sup> Der Ausgleichsfonds darf einen Bestand von CHF -25 Mio. nicht unterschreiten und einen Bestand von CHF 25 Mio. nicht überschreiten.
+
+<sup>2</sup> Sollte Abs. 1 im Finanzausgleichsjahr aufgrund des im Vorjahr festgelegten Ausgleichsniveaus nicht erfüllt sein, wird das Ausgleichsniveau entsprechend angepasst.
 
 # 3 Härtebeitrag
 
@@ -279,6 +295,18 @@ GS 2016.007
 | 31.03.2020 | 01.04.2020 | § 4 Abs. 1, Bst. i. | geändert | GS 2020.030 |
 | 31.03.2020 | 01.04.2020 | § 4 Abs. 1, Bst. j. | eingefügt | GS 2020.030 |
 | 21.06.2022 | 21.06.2022 | § 7 Abs. 1 | geändert | GS 2022.066 |
+| 27.09.2022 | 01.01.2023 | § 4 Abs. 1<sup>bis</sup> | eingefügt | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 6 Abs. 2 | geändert | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 6 Abs. 6 | aufgehoben | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 | Titel geändert | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 Abs. 1 | geändert | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 Abs. 1, Bst. a. | eingefügt | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 Abs. 1, Bst. b. | eingefügt | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 Abs. 1, Bst. c. | eingefügt | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 Abs. 1, Bst. d. | eingefügt | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 Abs. 1, Bst. e. | eingefügt | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7 Abs. 2 | geändert | GS 2022.076 |
+| 27.09.2022 | 01.01.2023 | § 7b | eingefügt | GS 2022.076 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -296,10 +324,22 @@ GS 2016.007
 | § 4 Abs. 1, Bst. i. | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
 | § 4 Abs. 1, Bst. i. | 31.03.2020 | 01.04.2020 | geändert | GS 2020.030 |
 | § 4 Abs. 1, Bst. j. | 31.03.2020 | 01.04.2020 | eingefügt | GS 2020.030 |
+| § 4 Abs. 1<sup>bis</sup> | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
+| § 6 Abs. 2 | 27.09.2022 | 01.01.2023 | geändert | GS 2022.076 |
+| § 6 Abs. 6 | 27.09.2022 | 01.01.2023 | aufgehoben | GS 2022.076 |
+| § 7 | 27.09.2022 | 01.01.2023 | Titel geändert | GS 2022.076 |
 | § 7 Abs. 1 | 24.10.2017 | 01.01.2016 | geändert | GS 2017.054 |
 | § 7 Abs. 1 | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
 | § 7 Abs. 1 | 21.06.2022 | 21.06.2022 | geändert | GS 2022.066 |
+| § 7 Abs. 1 | 27.09.2022 | 01.01.2023 | geändert | GS 2022.076 |
+| § 7 Abs. 1, Bst. a. | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
+| § 7 Abs. 1, Bst. b. | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
+| § 7 Abs. 1, Bst. c. | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
+| § 7 Abs. 1, Bst. d. | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
+| § 7 Abs. 1, Bst. e. | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
 | § 7 Abs. 2 | 24.10.2017 | 01.01.2016 | eingefügt | GS 2017.054 |
+| § 7 Abs. 2 | 27.09.2022 | 01.01.2023 | geändert | GS 2022.076 |
+| § 7b | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
 | Titel 4a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
 | § 14a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
 | § 15 | 13.12.2016 | 01.12.2016 | Titel geändert | GS 2016.077 |
