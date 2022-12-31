@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.010"
 title: "Règlement d'exécution des lois sur la police du commerce et sur les établissements publics"
 lang: "fr"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215593/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11206"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 d'exécution des lois sur la police du commerce et sur les
 établissements publics (RELPComEP)
 
-État au
-1er avril 2022
+Etat au
+1er janvier 2023
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du commerce (LPCom), du 18 février 20141),
@@ -145,7 +145,7 @@ LPCom.
 
 2
 
-Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
 RSN 800.1
@@ -221,7 +221,7 @@ Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 e
 du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1er janvier 2020 et R du 21 décembre 2020
 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier 2021
 9) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-10) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+10) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 
 3
 
@@ -368,7 +368,7 @@ concept d'autocontrôle et les bonnes pratiques d'hygiène.
 13)
 
 RSN 152.130
-Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 15) Teneur selon R du 14 décembre 2016 (RSN 941.71; FO 2016 N° 50) avec effet au 1 er janvier
 2017 et R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier 2021
 16) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
@@ -463,7 +463,7 @@ prestations
 
 6
 
-Abrogé par A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1er janvier 2020
+Abrogé par A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1 er janvier 2020
 Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017 et A
 du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1 er janvier 2020
 
@@ -548,7 +548,7 @@ Le titulaire de l’autorisation peut fixer un âge minimum pour l’accès à s
 19)
 20)
 
-Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 
 7
@@ -629,7 +629,7 @@ Abrogé.
 21)
 
 Abrogé par A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1 er janvier 2020
-Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017 et A
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017 et A
 du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1 er janvier 2020
 23) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 24) Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 er janvier 2015, A
@@ -652,19 +652,18 @@ maximale de 6 personnes, la taxe de base est de 2 francs par nuitée, plafonnée
 Taxe de séjour
 1. montant
 
-Art. 36
+Art. 3625)
 
 1
 
 La taxe de séjour est de:
 
-a) 2 francs par nuitée et par personne dans les campings et hébergements
-collectifs;
-b) 3 francs par nuitée et par personne dans les autres établissements publics et
-les logements de vacances;
-c) de 200 francs par année pour les unités d'habitation qui séjournent de
-manière permanente dans les campings, les nuitées n'étant pas taxées en
-sus.
+a) 3.20 francs par nuitée et par personne dans les campings et les
+hébergements collectifs;
+b) 4.20 francs par nuitée et par personne dans les autres établissements publics
+et les logements de vacances;
+c) 365 francs par année pour les unités d'habitation qui séjournent de manière
+permanente dans les campings, les nuitées n'étant pas taxées en sus.
 2Sont exonérés de la taxe:
 
 a) les mineurs;
@@ -676,7 +675,7 @@ d) les personnes qui séjournent plus de 60 jours consécutifs dans le même
 e) les personnes qui ont leur résidence principale dans l'établissement public.
 2. encaissement
 
-Art. 3725) 1Le responsable de l'encaissement de la taxe de séjour doit fournir
+Art. 3726) 1Le responsable de l'encaissement de la taxe de séjour doit fournir
 tous les trois mois au service un décompte des nuitées.
 2
 
@@ -702,13 +701,13 @@ Les maisons de jeux peuvent ouvrir de 10h00 à 4h00.
 Les établissements publics situés dans le bâtiment qui abrite la maison de jeux
 et qui entretiennent un lien de connexité avec elle peuvent ouvrir selon les
 mêmes horaires.
-Art. 3926)
+Art. 3927)
 
 CHAPITRE 4
 Manifestations publiques
 Exclusion
 
-Art. 4027)
+Art. 4028)
 
 1
 
@@ -716,9 +715,10 @@ Ne constituent pas des manifestations publiques, les événements
 
 25)
 
+Teneur selon A du 5 décembre 2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023
 Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec rétroactif effet au 1er janvier 2017
-Abrogé par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-27) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+27) Abrogé par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+28) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 26)
 
 9
@@ -741,7 +741,7 @@ Abrogé.
 
 Points de vente
 
-Art. 4128) 1Lorsque la manifestation publique comprend plusieurs points de
+Art. 4129) 1Lorsque la manifestation publique comprend plusieurs points de
 vente, le requérant de l'autorisation accompagne sa demande d'une liste de ces
 points de vente avec description de leur activité.
 2
@@ -759,7 +759,7 @@ comme un seul, avec la classification d’alcool la plus haute.
 Domaines
 d'activité et taille
 
-Art. 4229) 1L'autorisation précise les domaines d'activité selon les catégories
+Art. 4230) 1L'autorisation précise les domaines d'activité selon les catégories
 suivantes:
 a) remise de boissons;
 b) remise de denrées alimentaires préemballées acquises de tiers;
@@ -783,8 +783,8 @@ d'autorisation
 
 Art. 43 Les motifs de refus d'autorisation au sens de l'article 17, alinéa 5,
 LPCom sont notamment:
-28)
 29)
+30)
 
 10
 
@@ -801,7 +801,7 @@ b) un risque manifeste pour la sécurité ou l'ordre public engendré par les
 activités prévues, qui ne peut être maitrisé par des moyens raisonnables.
 Redevance
 
-Art. 4430) 1La redevance due par le titulaire d'une autorisation de manifestation
+Art. 4431) 1La redevance due par le titulaire d'une autorisation de manifestation
 publique qui se tient à l’intérieur d’un bâtiment ou d’une tente est:
 a) de 50 francs par jour pour les manifestations de taille A et B;
 b) de 200 francs par jour pour les manifestations de taille C;
@@ -823,7 +823,7 @@ CHAPITRE 5
 Boissons alcooliques
 Emplacements
 
-Art. 4531) 1L'autorisation d'exercer le commerce de détail ou le débit de
+Art. 4532) 1L'autorisation d'exercer le commerce de détail ou le débit de
 boissons alcooliques est liée à un commerce fixe ou une manifestation défini.
 2
 
@@ -845,7 +845,7 @@ publique est délivrée à l'entité organisatrice.
 Domaines
 d'activité
 
-Art. 4832) 1L’autorisation précise les domaines d’activité selon les catégories
+Art. 4833) 1L’autorisation précise les domaines d’activité selon les catégories
 suivantes:
 a) commerce de détail de boissons fermentées;
 b) commerce de détail de boissons spiritueuses;
@@ -853,13 +853,13 @@ c) commerce de détail de toutes boissons alcooliques;
 d) débit de boissons fermentées;
 e) débit de boissons alcooliques.
 
-30)
+31)
 
 Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
 15 février 2017 (FO 2017 N° 7) avec effet au 1er janvier 2017
-31) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
+32) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-32) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015, A du 15
+33) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015, A du 15
 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017 et A du 2 décembre 2019
 (FO 2019 N° 49) avec effet au 1er janvier 2020
 
@@ -883,7 +883,7 @@ Une autorisation pour manifestation publique est toujours de durée déterminée
 Protection de la
 jeunesse
 
-Art. 4933) 1Le requérant d'une autorisation de débit de boissons alcooliques
+Art. 4934) 1Le requérant d'une autorisation de débit de boissons alcooliques
 dans une manifestation publique doit fournir un concept de protection de la
 jeunesse.
 2
@@ -920,7 +920,7 @@ La redevance pour débit de boissons alcooliques est due pour chaque lieu de
 vente.
 Taxation d'office
 
-Art. 5134) 1Si, malgré un rappel, le titulaire de l'autorisation n'a pas déclaré le
+Art. 5135) 1Si, malgré un rappel, le titulaire de l'autorisation n'a pas déclaré le
 chiffre d'affaires soumis à redevance et fourni les documents demandés dans
 les délais octroyés, le service procède à une estimation et à une taxation d'office.
 2
@@ -931,19 +931,19 @@ Redevance pour
 manifestations
 publiques
 
-Art. 5235) 1La redevance due par le titulaire d'une autorisation de débit de
+Art. 5236) 1La redevance due par le titulaire d'une autorisation de débit de
 boissons alcooliques dans une manifestation publique qui se tient à l’intérieur
 d’un bâtiment ou d’une tente est:
 a) de 80 francs par jour pour les manifestations de taille A et B;
 b) de 300 francs par jour pour les manifestations de taille C;
 
-33)
+34)
 
 Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1er janvier 2015
 Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 er janvier 2015
-35) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
+36) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
-34)
+35)
 
 12
 
@@ -972,7 +972,7 @@ Redevance pour
 autorisation
 temporaire
 
-Art. 5336) 1La redevance minimale pour autorisation de débit de boissons
+Art. 5337) 1La redevance minimale pour autorisation de débit de boissons
 alcooliques occasionnel est de 80 francs par jour et par point de vente.
 Elle est de 40 francs par jour et par point de vente si l’autorisation ne concerne
 que les boissons fermentées.
@@ -990,14 +990,14 @@ Redevance pour
 débits
 occasionnels
 
-Art. 53a37) Il n’est pas perçu de redevance annuelle pour les établissements
+Art. 53a38) Il n’est pas perçu de redevance annuelle pour les établissements
 publics dont le chiffre d’affaires annuel n’excède pas 10’000 francs.
 
 Redevance pour
 commerces
 occasionnels
 
-Art. 53b38) 1Les commerces dont le chiffre d’affaires annuel pour les boissons
+Art. 53b39) 1Les commerces dont le chiffre d’affaires annuel pour les boissons
 alcooliques fermentées n’excède pas 10'000 francs sont soumis à une
 redevance annuelle de 100 francs.
 Les commerces dont le chiffre d’affaires annuel pour les boissons alcooliques
@@ -1010,7 +1010,7 @@ distillées se situe entre 5'000 francs et 15'000 francs sont soumis à une
 redevance annuelle de 250 francs.
 3
 
-Redevance en cas Art. 53c39) En cas de cessation d'activité, la redevance est calculée au prorata
+Redevance en cas Art. 53c40) En cas de cessation d'activité, la redevance est calculée au prorata
 de cessation
 du nombre de mois d'activité sur le dernier chiffre d'affaires connu du service.
 d'activité d'un
@@ -1023,19 +1023,19 @@ l'autorisation.
 Exceptions selon
 article 23 LPCom
 
-Art. 53d40) L'exemption et la réduction de redevances prévues à l'article 23
+Art. 53d41) L'exemption et la réduction de redevances prévues à l'article 23
 LPCom sont applicables uniquement aux boissons alcooliques produites dans
-36)
+37)
 
 Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015, A du 15
 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017 et A du 2 décembre 2019
 (FO 2019 N° 49) avec effet au 1er janvier 2020
-37) Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et modifié
+38) Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et modifié
 par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-38) Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et modifié
+39) Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et modifié
 par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-39) Introduit par A du 2 décembre 2019 (FO 2019 N° 49) effet rétroactif au 1 er janvier 2020
 40) Introduit par A du 2 décembre 2019 (FO 2019 N° 49) effet rétroactif au 1 er janvier 2020
+41) Introduit par A du 2 décembre 2019 (FO 2019 N° 49) effet rétroactif au 1er janvier 2020
 
 13
 
@@ -1075,17 +1075,17 @@ majeur, à moins que l'automate puisse déterminer son âge.
 
 CHAPITRE 7
 Loteries, lotos et tombolas
-Art. 5741)
+Art. 5742)
 Teneur de
 l'autorisation
 1. petites loteries
 
-Art. 5842) L'autorisation comprend les clauses spécifiques suivantes:
+Art. 5843) L'autorisation comprend les clauses spécifiques suivantes:
 
 2. petits tournois
 de poker
 
-Art. 5943)
+Art. 5944)
 
 a) le but auquel sera affecté le produit du jeu;
 b) le nombre, le prix, ainsi que la valeur totale des billets;
@@ -1106,14 +1106,14 @@ En sus des documents exigés par la législation fédérale et l’article 8, la
 demande contient une attestation de l’office des poursuites pour le requérant et
 2
 
-41)
+42)
 
 Abrogé par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
-43) Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
+44) Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
-42)
+43)
 
 14
 
@@ -1124,7 +1124,7 @@ Exploitation des
 jeux
 1. petites loteries
 
-Art. 6044)
+Art. 6045)
 
 1
 
@@ -1145,7 +1145,7 @@ site internet qui reste accessible au moins six mois après le tirage.
 2. petits tournois
 de poker
 
-Art. 6145) 1Lors de tournois de poker occasionnels, l’organisateur doit fournir
+Art. 6146) 1Lors de tournois de poker occasionnels, l’organisateur doit fournir
 aux joueurs une information concernant les risques relatifs au jeu excessif.
 Lors de tournois de poker réguliers, l’organisateur doit établir un programme
 indiquant les mesures concrètes qu’il prend pour lutter contre le jeu excessif et
@@ -1155,14 +1155,14 @@ le jeu illégal dans ses locaux.
 Paris sportifs
 locaux
 
-Art. 6246) Le département octroie les autorisations au sens de l’article 11,
+Art. 6247) Le département octroie les autorisations au sens de l’article 11,
 alinéa 2 LILJAr en appliquant par analogie les dispositions relatives aux petites
 loteries.
 
 Fréquence des
 loteries
 
-Art. 6347)
+Art. 6348)
 
 CHAPITRE 8
 Tatouage, maquillage permanent et perçage
@@ -1188,15 +1188,15 @@ a) d'un concept d'autocontrôle relatif aux matériaux utilisés et;
 b) des bonnes pratiques de travail de la branche dont l'application est
 recommandée par la Confédération.
 
-44)
+45)
 
 Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
-45) Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
-2021
 46) Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
-47) Abrogé par R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
+47) Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
+2021
+48) Abrogé par R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
 
 15
@@ -1227,7 +1227,7 @@ CHAPITRE 9
 Commerce professionnel d'occasions et achat de métaux précieux
 Assujettissement
 
-Art. 6648) 1Exerce le commerce professionnel d'occasions celui qui acquiert
+Art. 6649) 1Exerce le commerce professionnel d'occasions celui qui acquiert
 pour les revendre des objets mobiliers auprès de tiers qui n'en font pas
 professionnellement commerce ou agit comme intermédiaire pour de telles
 transactions et il:
@@ -1278,15 +1278,15 @@ e) la période d'activité, si elle n'est pas permanente.
 
 Transactions
 importantes
-48)
+49)
 
 16
 
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et A du
 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 
 941.010
-Art. 7049) 1Lorsqu’elle acquiert des objets mobiliers d’un même vendeur pour
+Art. 7050) 1Lorsqu’elle acquiert des objets mobiliers d’un même vendeur pour
 un montant de plus de 500 francs ou agit comme intermédiaire pour une telle
 transaction, la personne qui exerce le commerce professionnel d’occasions ou
 l’achat de métaux précieux doit relever l’identité du vendeur sur la base d’un
@@ -1350,7 +1350,7 @@ c) la nature des activités exercées;
 d) le nombre d'appareils pour chaque activité;
 e) les produits utilisés.
 
-49)
+50)
 
 Teneur selon A du 2 décembre 2019 (FO 2019 N° 49) effet rétroactif au 1 er janvier 2020
 
@@ -1362,7 +1362,7 @@ Foires et marchés
 Restrictions de
 vente
 
-Art. 7550) Les interdictions et restrictions de vente de marchandises énumérées
+Art. 7551) Les interdictions et restrictions de vente de marchandises énumérées
 à l'annexe 1, chiffre 1, lettres a, b et c et chiffre 2, lettres c, d et e, de l'ordonnance
 sur le commerce itinérant, du 4 septembre 2002, s'appliquent également aux
 foires et marchés.
@@ -1372,11 +1372,11 @@ Les stands présentant des activités telles que décrites aux lettres d, h et i
 l'article 4 de la loi sur les établissements publics (LEP), du 18 février 2014,
 doivent adresser des demandes d’autorisation individuelles au service.
 
-CHAPITRE 11bis51)
+CHAPITRE 11bis52)
 Piscines publiques
 Définition
 
-Art. 75a52) Par piscine publique, il faut entendre tout bassin artificiel, dont l'eau
+Art. 75a53) Par piscine publique, il faut entendre tout bassin artificiel, dont l'eau
 est traitée chimiquement ou biologiquement, destiné à la natation ou à la
 baignade, lié ou pas à un établissement public, accessible à tous ou à un groupe
 de personnes autorisé, non destiné à une utilisation dans un cadre familial,
@@ -1384,7 +1384,7 @@ exploité dans un but économique direct ou indirect.
 
 Documents requis
 
-Art. 75b53) En sus des documents requis par l'article 8, la demande
+Art. 75b54) En sus des documents requis par l'article 8, la demande
 d'autorisation doit comprendre:
 a) un concept d'autocontrôle conforme à la législation sur les denrées
 alimentaires et les objets usuels;
@@ -1394,12 +1394,12 @@ de sécurité;
 d) en cas de nouvelle construction ou de travaux de transformation ou de
 rénovation, un préavis du service de l’aménagement du territoire, portant sur
 le respect de l’article 8 de la loi sur les constructions (LConstr.), du 25 mars
-199654).
+199655).
 
 Personne
 responsable
 
-Art. 75c55) Les articles 10 et 11 ne sont pas applicables pour l'exploitation
+Art. 75c56) Les articles 10 et 11 ne sont pas applicables pour l'exploitation
 d'une piscine publique.
 
 CHAPITRE 12
@@ -1411,15 +1411,15 @@ Art. 76 1Le permis d'exploitation octroyé selon l'article 53 LEP est provisoire
 est remplacé par un permis définitif lorsque la conformité de l'immeuble au sens
 de l'article 15 LEP a été établie.
 
-50)
+51)
 
-Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et modifié
+Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et modifié
 par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-51) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
 52) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
-53) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
-54) RSN 720.0
-55) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1er avril 2022
+53) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1er avril 2022
+54) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
+55) RSN 720.0
+56) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1er avril 2022
 
 18
 
@@ -1438,7 +1438,7 @@ provisoire pour les
 prolongations
 occasionnelles
 
-Art. 7756) 1En dérogation à l'article 26, les dispositions du présent article sont
+Art. 7757) 1En dérogation à l'article 26, les dispositions du présent article sont
 applicables tant que la prestation n'est pas disponible sur le guichet unique.
 2
 
@@ -1499,14 +1499,14 @@ transitoire à la
 modification du
 1er avril 2022
 
-Art. 80a57) Les piscines en activité au moment de l’entrée en vigueur des
+Art. 80a58) Les piscines en activité au moment de l’entrée en vigueur des
 dispositions du chapitre 11bis doivent déposer une demande d’autorisation
 complète dans un délai d’un an à compter de cette date.
-56)
+57)
 
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et A du
 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-57) Introduit par A du 9 mars 2022 (FO 2022 n°10) avec effet au 1 er avril 2022
+58) Introduit par A du 9 mars 2022 (FO 2022 n°10) avec effet au 1 er avril 2022
 
 19
 
@@ -1515,16 +1515,16 @@ Abrogations
 
 Art. 81 Sont abrogés:
 a) le règlement d'exécution de la loi sur la police du commerce, du 4 novembre
-199258);
+199259);
 b) le règlement d'exécution de la loi sur les établissements publics (RLEP), du
-28 juin 199359);
+28 juin 199360);
 c) le règlement concernant les loteries et le commerce professionnel des
-valeurs à lots, du 14 août 200260);
-d) l’arrêté d'exécution de la loi sur les collectes, du 4 novembre 199261);
+valeurs à lots, du 14 août 200261);
+d) l’arrêté d'exécution de la loi sur les collectes, du 4 novembre 199262);
 e) l’arrêté désignant les autorités compétentes en matière de commerce
-itinérant, du 8 janvier 200362);
+itinérant, du 8 janvier 200363);
 f) le règlement concernant l'obtention du certificat neuchâtelois de capacité
-pour chef-fe d'établissement, du 25 octobre 199563).
+pour chef-fe d'établissement, du 25 octobre 199564).
 
 Entrée en vigueur
 
@@ -1535,14 +1535,14 @@ l'article 56, alinéa 3, qui entre en vigueur le 1er janvier 2016.
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-58)
+59)
 
 RLN XVI 539
 FO 1993 N° 50
-60) FO 2002 N° 61
-61) RLN XVI 547
-62) FO 2003 N° 4
-63) FO 1995 N° 83
-59)
+61) FO 2002 N° 61
+62) RLN XVI 547
+63) FO 2003 N° 4
+64) FO 1995 N° 83
+60)
 
 20
