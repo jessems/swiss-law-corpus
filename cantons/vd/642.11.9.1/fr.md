@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/223510/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/232964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 13.12.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 29.11.2023
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -124,7 +124,7 @@ Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
 
 Art. 4
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
 
 1 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est
 
@@ -180,10 +180,13 @@ fixé à :
 
 -
 
-20% (indice 120) pour la période fiscale 2022.
+20% (indice 120) pour la période fiscale 2022 ;
+
+-
+
+24% (indice 124) pour la période fiscale 2023.
 
 3…
-4…
 
 Modifié par le règlement du 19.02.2003 entré en vigueur le 01.01.2003
 Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
@@ -212,10 +215,13 @@ Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
 19 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 20 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
 21 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
+22 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 1
 2
 
 3
+
+4…
 
 Art. 5
 1 Le règlement du 21 novembre 1986 sur la détermination de la valeur locative est abrogé.
