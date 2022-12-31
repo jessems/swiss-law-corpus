@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.422"
 title: "Richtlinie betreffend Unterstützungsleistungen für Personen aus dem Asylbereich ohne Aufenthaltsbewilligung"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221436/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34044"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Richtlinie betreffend Unterstützungsleistungen für
 Personen aus dem Asylbereich ohne
 Aufenthaltsbewilligung
 (Unterstützungsrichtlinie)
-Vom 21. September 2022 (Stand 1. Oktober 2022)
+Vom 21. September 2022 (Stand 1. Januar 2023)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf § 5 Abs. 1 und § 11 Abs. 1 Bst. b der Verordnung betreffend
@@ -41,9 +41,10 @@ Teuerungsanpassung
 1
 Die Anpassung des Grundbedarfs für den Lebensunterhalt an die Teuerung
 erfolgt im gleichen prozentualen Umfang wie die Teuerungsanpassung der
-Ergänzungsleistungen zu AHV/IV, spätestens mit einem Jahr Verzögerung.
-Die Beträge werden auf den nächsten Franken gerundet.
-
+Ergänzungsleistungen zu AHV/IV, spätestens mit einem Jahr Verzögerung. *
+2
+Die Beträge werden für Personengruppen im Asylbereich nach § 1 Abs. 1
+dieser Richtlinie auf den nächsten Franken gerundet. *
 1)
 
 BGS 861.42
@@ -64,34 +65,34 @@ Grundbedarf pro Monat
 
 1 Person
 
-458 Franken
+470 Franken *
 
 2 Personen
 
-866 Franken
+888 Franken *
 
 3 Personen
 
-1241 Franken
+1273 Franken *
 
 4 Personen
 
-1452 Franken
+1489 Franken *
 
 5 Personen
 
-1640 Franken
+1681 Franken *
 
 Pro weitere Person
 
-+ 204 Franken
++ 209 Franken *
+
+2
 
 Je nach den konkreten Umständen, insbesondere der Wohnsituation, kann
 das Kantonale Sozialamt Zuschläge gewähren oder Abzüge veranschlagen.
 3
 Wird die Verpflegung durch Dritte erbracht, sind folgende Abzüge zulässig:
-2
-
 Haushaltgrösse
 
 Kosten pro Mahlzeit und Person
@@ -131,9 +132,9 @@ Benutzungsgebühr angerechnet.
 2
 
 861.422
-Die Benutzungsgebühr wird bei der Unterbringung in einer Kollektivunterkunft wie folgt festgesetzt:
 2
 
+Die Benutzungsgebühr wird bei der Unterbringung in einer Kollektivunterkunft wie folgt festgesetzt:
 Zimmer
 
 Wohnkosten pro Person
@@ -146,10 +147,10 @@ Wohnkosten pro Person
 
 270 Franken
 
-Die Benutzungsgebühr wird bei der Unterbringung in einem Studio oder
-einer Wohnung wie folgt festgesetzt:
 3
 
+Die Benutzungsgebühr wird bei der Unterbringung in einem Studio oder
+einer Wohnung wie folgt festgesetzt:
 Haushaltgrösse
 
 Wohnkosten pro Haushalt
@@ -178,12 +179,12 @@ Pro weitere Person
 
 + 120 Franken
 
+4
+
 Sind Personen in der Lage, ohne finanzielle Unterstützung eine private
 Unterkunft zu beziehen, haben sie innerhalb von sechs Monaten eine eigene
 Wohnung zu suchen, wobei ein Auszug jederzeit ohne Einhaltung von Fristen zulässig ist. Die Nutzung kann unter Umständen unter Berücksichtigung
 der folgenden schrittweisen Gebührenerhöhung verlängert werden:
-4
-
 Stufen
 
 Erhöhung
@@ -264,6 +265,8 @@ d) amtlichen Terminen.
 4
 
 861.422
+3
+
 Bei vorläufig aufgenommenen Ausländerinnen und Ausländern (Ausweis
 F) und Schutzsuchenden (Ausweis S) können die Kosten für ein Hobby mit
 integrativem Charakter bis maximal 400 Franken pro Person und Jahr (inklusive Ausrüstung) übernommen werden. In begründeten Einzelfällen können bei Kindern und Jugendlichen bis zur Volljährigkeit höhere Beiträge
@@ -272,13 +275,12 @@ integrativem Charakter bis maximal 400 Franken pro Person und Jahr (inklusive Au
 Bei Asylsuchenden (Ausweis N) können bei Kindern und Jugendlichen bis
 zur Volljährigkeit die Kosten für eine organisierte Freizeitbeschäftigung
 (Pfadi, Sportverein, Schulkurs, Freizeitkurs und dgl.) bis maximal 400 Franken pro Person und Jahr (inklusive Ausrüstung) übernommen werden.
-3
 
 3. Nothilfeleistungen
 § 8
 Grundbedarf für den Lebensunterhalt
 1
-Wird die Nothilfe in bar geleistet, beträgt der Grundbedarf für den Lebensunterhalt 8 Franken pro Person.
+Wird die Nothilfe in bar geleistet, beträgt der Grundbedarf für den Lebensunterhalt 9 Franken pro Person. *
 2
 Bei unbegleiteten Minderjährigen und bei anderen verletzlichen Personen
 kann das Kantonale Sozialamt den Grundbedarf für den Lebensunterhalt bis
@@ -288,40 +290,154 @@ zu maximal den um 10 Prozent reduzierten Beträgen gemäss § 3 Abs. 1 dieser Ri
 
 861.422
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 21.09.2022
-
-6
+15.12.2022
+15.12.2022
+15.12.2022
 
 Inkrafttreten
 01.10.2022
+01.01.2023
+01.01.2023
+01.01.2023
+
+15.12.2022 01.01.2023
+15.12.2022 01.01.2023
+15.12.2022 01.01.2023
+15.12.2022 01.01.2023
+15.12.2022 01.01.2023
+
+15.12.2022 01.01.2023
+
+6
 
 Element
 Erlass
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 1, Tabelle, "1 Person" /
+"Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "2 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "3 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "4 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "5 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "Pro weitere
+Person" / "Grundbedarf pro Monat"
+§ 8 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2022/049
+GS 2022/073
+GS 2022/073
+GS 2022/073
+
+geändert
+
+GS 2022/073
+
+geändert
+
+GS 2022/073
+
+geändert
+
+GS 2022/073
+
+geändert
+
+GS 2022/073
+
+geändert
+
+GS 2022/073
+
+geändert
+
+GS 2022/073
 
 861.422
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 1, Tabelle, "1 Person" /
+"Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "2 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "3 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "4 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "5 Personen" / "Grundbedarf pro Monat"
+§ 3 Abs. 1, Tabelle, "Pro weitere
+Person" / "Grundbedarf pro Monat"
+§ 8 Abs. 1
 
-Beschlussdatum
+Beschluss
 21.09.2022
+15.12.2022
+15.12.2022
+15.12.2022
 
 Inkrafttreten
 01.10.2022
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2022/049
+GS 2022/073
+GS 2022/073
+GS 2022/073
+
+15.12.2022 01.01.2023
+
+geändert
+
+GS 2022/073
+
+15.12.2022 01.01.2023
+
+geändert
+
+GS 2022/073
+
+15.12.2022 01.01.2023
+
+geändert
+
+GS 2022/073
+
+15.12.2022 01.01.2023
+
+geändert
+
+GS 2022/073
+
+15.12.2022 01.01.2023
+
+geändert
+
+GS 2022/073
+
+15.12.2022 01.01.2023
+
+geändert
+
+GS 2022/073
 
 7
