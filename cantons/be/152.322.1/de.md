@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.322.1"
 title: "Verordnung über die Organisation und Steuerung der dezentralen Verwaltung der Direktion für Inneres und Justiz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211436/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23577"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und Steuerung der dezentralen Verwaltung der
 Direktion für Inneres und Justiz * (OSDV)
-vom 09.09.2009 (Stand 01.01.2022)
+vom 09.09.2009 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 14 Absatz 1 und Artikel 17 Absatz 6 des Gesetzes vom 1.
@@ -40,8 +40,6 @@ Verwaltung der Direktion für Inneres und Justiz. *
 
 Sie legt die Rechte und Pflichten der Geschäftsleitungen der Betreibungsund Konkursämter, der Kindes- und Erwachsenenschutzbehörden (KESB) sowie der Regierungsstatthalterinnen und Regierungsstatthalter einerseits und
 der Direktion für Inneres und Justiz andererseits im gegenseitigen Geschäftsverkehr nach dem Modell der Neuen Verwaltungsführung fest. *
-1)
-
 BSG 213.316
 BSG 152.321
 BSG 211.1
@@ -53,6 +51,7 @@ BSG 153.01
 BSG 620.0
 * Änderungstabellen am Schluss des Erlasses
 09-102
+1)
 2)
 3)
 
@@ -60,11 +59,11 @@ BSG 620.0
 
 2
 
-3
-
 Sie legt die Rechte und Pflichten der Vorsteherin oder des Vorstehers des
 kantonalen Grundbuchamts und der Direktion für Inneres und Justiz im gegenseitigen Geschäftsverkehr nach dem Modell der Neuen Verwaltungsführung
 fest. *
+3
+
 Art. 2
 
 Allgemeine Kompetenzabgrenzung;
@@ -90,9 +89,9 @@ Die Grundbuchämter gliedern sich in das kantonale Grundbuchamt mit regionalen G
 Die Vorsteherin oder der Vorsteher ist verantwortlich für die Vertretung und
 den Kontakt nach aussen. Ihr oder ihm obliegt insbesondere die zweckmässige
 Zuteilung der finanziellen und personellen Ressourcen auf die einzelnen Einheiten.
+Das kantonale Grundbuchamt unterstützt das Rechtsamt bei der Gesetzgebung. Im Übrigen richten sich die Organisation und die Kompetenzen der einzelnen Einheiten nach dem Amtsreglement.
 3
 
-Das kantonale Grundbuchamt unterstützt das Rechtsamt bei der Gesetzgebung. Im Übrigen richten sich die Organisation und die Kompetenzen der einzelnen Einheiten nach dem Amtsreglement.
 Art. 3
 2. Direktion für Inneres und Justiz *
 1
@@ -109,21 +108,20 @@ BSG 152.221.131
 
 152.322.1
 
-2
-
 Die Direktion für Inneres und Justiz steuert die Ämter gemäss Absatz 1 sowie
 die Regierungsstatthalterämter und die KESB durch Leistungsvereinbarung. *
+2
+
 3
 
 Die durch das Bundesrecht vorgeschriebenen Aufsichts- und Prüfungsaufgaben der Kantone gegenüber den Betreibungs- und Konkursämtern sowie
 den Grundbuchämtern nimmt die Direktion für Inneres und Justiz durch die
 Leistungsvereinbarung gemäss Absatz 2 wahr. *
-4
-
 Die Aufgaben gemäss den Absätzen 1 und 2 nimmt seitens der Direktion für
 Inneres und Justiz die Direktorin oder der Direktor wahr. Sie oder er kann diese
 delegieren. Seitens der Ämter gemäss Absatz 1 nimmt die oder der Vorsitzende der Geschäftsleitung oder eine Stellvertretung bzw. die Vorsteherin oder der
 Vorsteher des kantonalen Grundbuchamts die Aufgaben wahr. *
+4
 
 2 Organisation
 Art. 4
@@ -136,20 +134,20 @@ Vorsteherinnen und Vorstehern der regionalen Ämter. Wird ein Amt von mehreren P
 Für die ordentlichen Mitglieder der Geschäftsleitung der Betreibungs- und
 Konkursämter bestimmt die Geschäftsleitung Ersatzmitglieder. Diese sind
 durch die Direktion für Inneres und Justiz zu bestätigen. *
-2a
-
 Die Geschäftsleitung der Grundbuchämter besteht aus der Vorsteherin oder
 dem Vorsteher des kantonalen Grundbuchamts sowie den Vorsteherinnen und
 Vorstehern der regionalen Grundbuchämter. Die Aufgaben und Kompetenzen
 sowie die Organisation der Geschäftsleitung richten sich nach dem Amtsreglement. Über die Sitzungen ist ein Ergebnisprotokoll zu führen. *
+2a
+
 3
 
 …*
 
-4
-
 Für die Geschäftsleitungen der KESB und der Regierungsstatthalterinnen und
 Regierungsstatthalter gelten die Artikel 6 RStG und 16 KESG. *
+4
+
 5
 
 Die Geschäftsleitungen können weitere Personen mit beratender Stimme beiziehen.
@@ -163,17 +161,17 @@ geleitet.
 
 4
 
-2
-
 Die Direktion für Inneres und Justiz ernennt die Vorsitzende oder den Vorsitzenden sowie die stellvertretende Vorsitzende oder den stellvertretenden Vorsitzenden der Geschäftsleitung der Betreibungs- und Konkursämter für eine
 Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die Geschäftsleitung hat
 ein Vorschlagsrecht. *
+2
+
 2a
 
 Die Vorsteherin oder der Vorsteher des kantonalen Grundbuchamts ist Vorsitzende oder Vorsitzender der Geschäftsleitung der Grundbuchämter. *
+Für den Vorsitz der Geschäftsleitung der KESB und den Vorsitz der Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter gilt Artikel 17 KESG bzw. Artikel 6a RStG. *
 3
 
-Für den Vorsitz der Geschäftsleitung der KESB und den Vorsitz der Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter gilt Artikel 17 KESG bzw. Artikel 6a RStG. *
 4
 
 Die oder der Vorsitzende ist, vorbehältlich anderer Regelung, verantwortlich
@@ -192,11 +190,11 @@ sind. Ihre Ausschüsse sind beschlussfähig, wenn zwei Drittel der Mitglieder an
 
 Die Geschäftsleitung der Betreibungs- und Konkursämter ist beschlussfähig,
 wenn vier Mitglieder oder Ersatzmitglieder anwesend sind. *
-3
-
 Die Mitglieder der Geschäftsleitungen und der Ausschüsse haben je eine
 Stimme. Bei Stimmengleichheit entscheidet die oder der Vorsitzende durch
 Stichentscheid.
+3
+
 4
 
 Über die Sitzungen ist ein Ergebnisprotokoll zu führen.
@@ -233,11 +231,11 @@ g
 die Unterstützung der Zentralverwaltung, der Gerichte und der Staatsanwaltschaft bei Bedarf.
 2
 Sie können in ihrem Zuständigkeitsbereich Weisungen erlassen. *
-3
-
 Die detaillierte Abgrenzung der Aufgaben und der damit verbundenen Verantwortung in den einzelnen Produktgruppen regelt die Direktion für Inneres und
 Justiz nach Rücksprache mit den Geschäftsleitungen in Reglementen und in
 den jeweiligen Leistungsvereinbarungen. *
+3
+
 4
 
 Absatz 3 gilt sinngemäss für die Vorsteherin oder den Vorsteher des kantonalen Grundbuchamts, die oder der entsprechende Regelungen im Amtsreglement trifft. *
@@ -245,10 +243,9 @@ Art. 9a *
 Notariatswesen
 1
 Das kantonale Grundbuchamt betreut das Notariatswesen und bereitet in diesem Bereich die Gesetzgebung vor.
-2
-
 Im Bereich der Notariatsaufsicht ist der für das Notariatswesen zuständige
 Bereich fachlich unabhängig.
+2
 
 152.322.1
 
@@ -289,9 +286,8 @@ d * die Vorsteherinnen und Vorsteher der regionalen Grundbuchämter für ihre
 jeweiligen Mitarbeiterinnen und Mitarbeiter.
 2
 …*
-3
-
 Die Anstellungsbehörden setzen das Personal optimal und insbesondere unter Berücksichtigung von Belastungsspitzen an einzelnen Organisationseinheiten ein.
+3
 
 7
 
@@ -322,13 +318,13 @@ Abs. 2 Bst. b PV).
 2
 Die zuständigen Stellen können die Befugnisse gemäss Absatz 1 Buchstaben
 d bis f generell oder im Einzelfall an Personen mit Führungsaufgaben in den regionalen Organisationseinheiten übertragen. *
-3
-
 Personalrechtliche Bewilligungen, welche die PV den Amtsvorsteherinnen
 und Amtsvorstehern zuweist, fallen in die Zuständigkeit der Vorsteherinnen und
 Vorsteher der regionalen Organisationseinheiten bzw. der Vorsteherin oder des
 Vorstehers des kantonalen Grundbuchamts. Diese können sie generell oder im
 Einzelfall an Personen mit Führungsaufgaben übertragen. *
+3
+
 4
 
 Ist ein Mitglied der Geschäftsleitung oder die Vorsteherin oder der Vorsteher
@@ -355,10 +351,10 @@ Standort- und Mitarbeitergespräche *
 1
 Die Direktorin oder der Direktor führt mit den Regierungsstatthalterinnen und
 Regierungsstatthaltern einmal pro Jahr ein Standortgespräch. *
-1a
-
 Sie oder er führt mit der oder dem Vorsitzenden der Geschäftsleitung der Betreibungs- und Konkursämter sowie der Vorsteherin oder dem Vorsteher des
 kantonalen Grundbuchamts das Mitarbeitergespräch. *
+1a
+
 2
 
 Die Vorsteherin oder der Vorsteher des KJA oder eine von ihr oder ihm bezeichnete Person führt mit den Präsidentinnen und Präsidenten der KESB das
@@ -370,11 +366,10 @@ Mitarbeitergespräch.
 4
 
 Die oder der Vorsitzende der Geschäftsleitung der Betreibungs- und Konkursämter führt mit den ordentlichen Mitgliedern der Geschäftsleitung das Mitarbeitergespräch. *
-5
-
 Die Vorsteherin oder der Vorsteher des kantonalen Grundbuchamts führt mit
 den Vorsteherinnen und Vorstehern der regionalen Grundbuchämter, den Mitarbeiterinnen und Mitarbeitern der Stabsstelle sowie den Mitarbeiterinnen und
 Mitarbeitern des für das Notariatswesen zuständigen Bereichs das Mitarbeitergespräch. *
+5
 
 3.2 Finanzen
 Art. 14
@@ -408,11 +403,10 @@ d * gebundene wiederkehrende Ausgaben bis 100'000 Franken.
 2
 Ausgaben, welche die in Absatz 1 genannten Grenzen übersteigen, sind dem
 für die Bewilligung zuständigen Organ vorzulegen.
-3
-
 Die Geschäftsleitungen und Ausschüsse sowie die Vorsteherin oder der Vorsteher des kantonalen Grundbuchamts können die Befugnisse gemäss Absatz
 1 an einzelne Personen mit Führungsfunktionen in den Regionen oder den
 Verwaltungskreisen generell oder im Einzelfall delegieren. Solche Delegationen sind der Direktion für Inneres und Justiz zur Kenntnis zu bringen. *
+3
 
 3.3 Informatik
 Art. 16
@@ -423,10 +417,9 @@ notwendigen Fachapplikationen. *
 
 Sie können sich bei diesen Geschäften durch das Generalsekretariat (GS
 DIJ) beraten lassen oder diesem gewisse Aufgaben mit einer Leistungsvereinbarung übertragen. *
-3
-
 Sie teilen jedem Bereich die notwendigen und möglichen Informatikmittel zu,
 führen das Controlling und erstatten die erforderlichen Berichte. *
+3
 
 3.4 Infrastruktur und Logistik
 Art. 17
@@ -438,10 +431,9 @@ Die Geschäftsleitungen sowie die Vorsteherin oder der Vorsteher des kantonalen 
 
 10
 
-2
-
 Die Geschäftsleitungen sowie die Vorsteherinnen und Vorsteher der regionalen Grundbuchämter sind in den jeweiligen Betriebskommissionen vertreten.
 Sie setzen sich für die optimale Nutzung der jeweiligen Raum- und Infrastrukturressourcen ein. *
+2
 
 3.4a Geschäfts- und Amtsreglement *
 Art. 18
@@ -466,9 +458,9 @@ Art. 18a * Organisation
 1
 Die Geschäftsleitungen im Sinne von Artikel 4 Absatz 1 und 4 können für ihren Fachbereich Ausbildungslehrgänge vorsehen. Zu deren Organisation und
 Durchführung bestellen sie Ausbildungskommissionen. Sie wählen insbesondere das Präsidium sowie die notwendige Anzahl an Mitgliedern. *
+Sie haben Regeln über die Organisation der Ausbildung, den zu vermittelnden Stoff, den Teilnehmerkreis, die Kostentragung und weitere Fragen in einem Reglement zu erlassen. Die Kosten der Ausbildung sind zu budgetieren. *
 2
 
-Sie haben Regeln über die Organisation der Ausbildung, den zu vermittelnden Stoff, den Teilnehmerkreis, die Kostentragung und weitere Fragen in einem Reglement zu erlassen. Die Kosten der Ausbildung sind zu budgetieren. *
 Art. 18b * Finanzielles
 1
 Für die Entschädigung der Referentinnen und Referenten gilt sinngemäss Artikel 10 der Verordnung vom 20. Dezember 2006 über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie Betreibungs- und Konkursbeamten
@@ -486,10 +478,9 @@ BSG 282.222
 
 152.322.1
 
-3
-
 Über die Ansätze gemäss Absatz 1 und 2 sowie über alle anderen Fragen im
 Zusammenhang mit der Ausbildung entscheidet die jeweilige Ausbildungskommission.
+3
 
 4 Zuständigkeit der Direktion für Inneres und Justiz *
 Art. 19 *
@@ -508,10 +499,10 @@ Das GS DIJ ist für das Personalmanagement verantwortlich und hat sich dabei mit
 Staatskanzlei abzustimmen. Das gilt insbesondere für Anstellungen ausserhalb
 des Stellenplans einer Produktgruppe, für Neueinreihungen von im Stellenplan
 enthaltenen Stellen sowie bei entsprechender Abmachung in der Leistungsvereinbarung. *
-3
-
 Das GS DIJ sorgt für die Kommunikation und die einheitliche Umsetzung der
 Vorgaben im Fachbereich Personal. *
+3
+
 4
 
 Es ist Ansprechstelle der Geschäftsleitungen und Ausschüsse sowie der Vorsteherin oder des Vorstehers des kantonalen Grundbuchamts und berät diese
@@ -522,11 +513,10 @@ Finanzen
 Das GS DIJ bestimmt für alle dezentralen Organisationseinheiten die Grundsätze im Bereich Finanzen und Rechnungswesen. Es erlässt diesbezügliche
 Weisungen und ist verantwortlich für den korrekten Ablauf des Finanz- und
 Rechnungswesens. *
+Es koordiniert die Erstellung des Budgets, des Aufgaben- und Finanzplans,
+des Investitionsplans, der Hochrechnung, des Jahresabschlusses sowie die
+Führung der Kosten-, Leistungs- und Erlösrechnung. Es erlässt fachliche Weisungen und sorgt für die diesbezügliche direktionsspezifische Ausbildung. *
 2
-
-Es koordiniert die Erstellung des Voranschlags, des Aufgaben- und Finanzplans, des Investitionsplans, der Hochrechnung, des Jahresabschlusses sowie
-die Führung der Kosten-, Leistungs- und Erlösrechnung. Es erlässt fachliche
-Weisungen und sorgt für die diesbezügliche direktionsspezifische Ausbildung.
 
 152.322.1
 
@@ -540,10 +530,10 @@ Die Direktion für Inneres und Justiz legt die Grundsätze ihrer ICT-Strategie f
 
 Das GS DIJ ist das für die Fach- und Konzernapplikationen der Direktion für
 Inneres und Justiz verantwortliche Fachamt. *
-3
-
 Es betreut die zentral anfallenden ICT-Aufgaben und sorgt zusammen mit
 den Geschäftsleitungen sowie der Vorsteherin oder dem Vorsteher des kantonalen Grundbuchamts für deren Umsetzung. Es sorgt zudem für die Kommunikation, Beratung und Steuerung in diesem Fachbereich. *
+3
+
 Art. 23 *
 Infrastruktur und Logistik
 1
@@ -1295,6 +1285,7 @@ Beschluss
 24.11.2021
 24.11.2021
 24.11.2021
+16.11.2022
 
 16
 Inkrafttreten
@@ -1323,6 +1314,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 
 Element
 Art. 15 Abs. 1, d
@@ -1350,6 +1342,7 @@ Art. 20 Abs. 3
 Art. 21 Abs. 1
 Art. 22 Abs. 2
 Art. 23 Abs. 1
+Art. 21 Abs. 2
 
 Änderung
 geändert
@@ -1364,6 +1357,7 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1404,6 +1398,7 @@ BAG-Fundstelle
 21-119
 21-119
 21-119
+22-099
 
 17
 
@@ -2116,6 +2111,7 @@ Art. 20 Abs. 4
 Art. 21 Abs. 1
 Art. 21 Abs. 1
 Art. 21 Abs. 1
+Art. 21 Abs. 2
 Art. 22 Abs. 1
 Art. 22 Abs. 1
 Art. 22 Abs. 2
@@ -2144,6 +2140,7 @@ Beschluss
 29.08.2012
 23.10.2019
 24.11.2021
+16.11.2022
 24.01.2018
 23.10.2019
 29.08.2012
@@ -2171,6 +2168,7 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2022
+01.01.2023
 01.03.2018
 01.01.2020
 01.01.2013
@@ -2211,6 +2209,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 
@@ -2225,6 +2224,7 @@ BAG-Fundstelle
 12-64
 19-062
 21-119
+22-099
 18-012
 19-062
 12-64
