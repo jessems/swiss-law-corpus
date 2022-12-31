@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Ordonnance du 1<sup>er</sup> avril 2020 sur les mesures prises dans le domaine de l'asile en raison du coronavirus (Ordonnance COVID-19 asile)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-205-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-205-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures prises dans le domaine de l’asile en raison du 
 
 (Ordonnance COVID-19 asile)
 
-du 1<sup>er</sup> avril 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 1<sup>er</sup> avril 2020 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -122,6 +122,8 @@ Dans la procédure accélérée, le délai de recours, qui commence à courir d�
 
 <sup>8</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2022.[^15]
 
+<sup>9</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin 2024.[^16]
+
 [^1]: RS 818.102
 [^2]: Nouvelle teneur selon le ch. I 1 de l’O du 7 oct. 2020 inscrivant les ordonnances COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020 (RO 2020 3971).
 [^3]: RS 142.31
@@ -137,3 +139,4 @@ Dans la procédure accélérée, le délai de recours, qui commence à courir d�
 [^13]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 2 oct. 2020 (RO 2020 3715).
 [^14]: Introduit par le ch. I de l’O du 23 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 381).
 [^15]: Introduit par le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 897).
+[^16]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 830).
