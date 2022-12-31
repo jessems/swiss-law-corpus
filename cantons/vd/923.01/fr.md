@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "923.01"
 title: "LOI sur la pêche"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/75a833b3-b4ae-4373-b379-04e43bd7bf7e/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/923.01?id=4a08feba-baaa-43f3-8a99-c8f6c3f90be9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19924"
 format: "portal-html"
 ---
@@ -145,7 +145,7 @@ décrète
 <sup>1</sup> Le permis ainsi que le droit de pêche peuvent être retirés par le service :
 
 - a. lorsqu'un fait excluant leur octroi se produit ou parvient après coup à sa connaissance;
-- b. lorsque le titulaire a été condamné pour atteinte à l'intégrité corporelle d'un agent de la police de la pêche dans l'exercice de ses fonctions;
+- b. lorsque le titulaire a été condamné pour atteinte à l'intégrité corporelle d'un agent de police faune-nature dans l'exercice de ses fonctions;
 - c. lorsque le titulaire a été condamné pour vol d'un engin de pêche ou pour dommage causé à un tel engin;
 - d. lorsque le titulaire a été condamné pour dommages à la propriété foncière dans l'exercice de la pêche;
 - e. lorsque le titulaire a été condamné pour l'une des infractions à la législation sur la pêche[^1] ou sur la faune[^17] prévues par le Conseil d'Etat.
@@ -169,7 +169,7 @@ décrète
 
 <sup>1</sup> …
 
-<sup>2</sup> Les titulaires de permis sont tenus de porter sur eux leur permis et de le présenter sur réquisition d'un agent chargé de la police de la pêche ou du propriétaire, du locataire ou du fermier des biens-fonds sur lesquels ils passent ou pêchent.
+<sup>2</sup> Les titulaires de permis sont tenus de porter sur eux leur permis et de le présenter sur réquisition d'un agent chargé de la police faune-nature ou du propriétaire, du locataire ou du fermier des biens-fonds sur lesquels ils passent ou pêchent.
 
 <sup>3</sup> Ils doivent également être porteurs d'une pièce d'identité.
 
@@ -323,7 +323,7 @@ décrète
 
 ###### Art. 48 Etat sanitaire de la faune aquatique[^42]
 
-<sup>1</sup> Les poissons et écrevisses malades seront immédiatement signalés ou remis au garde-pêche permanent.
+<sup>1</sup> Les poissons et écrevisses malades seront immédiatement signalés ou remis à l'agent permanent.
 
 ###### Art. 49 Travaux spéciaux
 
@@ -479,7 +479,7 @@ décrète
 - a. un crédit annuel prévu au budget de l'Etat, prélevé sur le produit des permis de pêche ;
 - b. le montant des surtaxes prévues à l'article 17 de la présente loi ;
 - c. le produit de la vente des animaux et engins de pêche confisqués ;
-- d. le produit des amendes perçues pour les infractions à la présente loi ;
+- d. le produit des amendes et des amendes d'ordre perçues pour les infractions à la présente loi et au droit fédéral;
 - e. les dommages-intérêts pour pollution des eaux ou autres dommages prévus par la présente loi ;
 - f. le montant des redevances hydroélectriques affectées aux mesures d'empoissonnement des eaux ;
 - g. les montants découlant des conventions-programmes passées avec la Confédération ;
@@ -493,19 +493,27 @@ décrète
 
 ###### Art. 59 Agents[^60]
 
-<sup>1</sup> Sont chargés de surveiller l'exercice de la pêche:
+<sup>1</sup> La police faune-nature contribue à la police de l'environnement.
 
-- a. les gardes-pêche permanents et les surveillants permanents de la faune;
+- a. ...
 - b. ...
-- c. les gardes-pêche auxiliaires;
-- d. les inspecteurs et gardes forestiers;
-- e. les gardes-frontière, dans la mesure prévue par la législation fédérale.
+- c. ...
+- d. ...
+- e. ...
 
-<sup>2</sup> Au besoin, le Conseil d'Etat peut charger d'autres personnes de cette tâche.
+<sup>2</sup> Le corps de police faune-nature est notamment composé d'agents permanents et d'agents auxiliaires au sens de la présente loi. Ces agents veillent au respect et à l'application de la présente loi, de celle sur la faune et de celle sur la protection de la nature. 3
+
+<sup>3</sup> Contribuent également à la police faune-nature :
+
+- a. les inspecteurs et gardes forestiers de triage;
+- b. les gardes-frontière, dans la mesure prévue par la législation fédérale.
+- c. la gendarmerie et les polices communales et intercommunales.
+
+<sup>4</sup> Les personnes mentionnées aux alinéas 2 et 3 qui précèdent disposent des droits et obligations prévus aux articles 60 et 62.
 
 ###### Art. 60 a) obligations[^61]
 
-<sup>1</sup> Les agents chargés de la police de la pêche sont tenus:
+<sup>1</sup> Les agents de police faune-nature sont tenus :
 
 - a. de dénoncer à l'autorité compétente toutes les infractions à la législation sur la pêche[^1] et à la législation sur la protection des eaux[^45] qui parviennent à leur connaissance;
 - b. de prendre toutes les mesures utiles pour établir les faits, identifier et prévenir de nouvelles infractions.
@@ -517,9 +525,13 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat fixe d'autres droits et obligations de ces agents.
 
+<sup>4</sup> Ils sont compétents pour percevoir, en matière de forêt, chasse, pêche et protection de la nature, les amendes d'ordre de droit fédéral et de droit cantonal.
+
+<sup>5</sup> Ils assurent également des missions de prévention, notamment lors de campagnes de sensibilisation.
+
 ###### Art. 61 c) attributions spéciales[^62]
 
-<sup>1</sup> Les gardes-pêche permanents et les surveillants permanents de la faune ont en outre le droit :
+<sup>1</sup> Les agents permanents au sens de la présente loi et au sens de la loi sur la faune ont en outre le droit :
 
 - a. de visiter les embarcations et les locaux destinés à l'entreposage du poisson appartenant aux pêcheurs, aux restaurateurs ou aux marchands de poissons et d'écrevisses;
 - b. de perquisitionner dans les ports et dans les gares.
@@ -528,7 +540,7 @@ décrète
 
 <sup>3</sup> En cas d'urgence, les pêcheurs sont tenus, moyennant indemnité, de mettre leur bateau à la disposition des agents ci-dessus mentionnés.
 
-<sup>4</sup> Le Conseil d'Etat désigne les gardes-pêche permanents qui ont la compétence de la police judiciaire.
+<sup>4</sup> ...
 
 ###### Art. 62 Secret de fonction
 
@@ -538,21 +550,21 @@ décrète
 
 <sup>3</sup> Les intéressés peuvent toutefois en être déliés par le chef du département.
 
-###### Art. 63 Gardes-pêche permanents[^63]
+###### Art. 63 Agents permanents[^63]
 
-<sup>1</sup> Les gardes-pêche permanents sont à la tête d'une circonscription dont les limites sont fixées par le service.
+<sup>1</sup> Les agents permanents sont à la tête d'une circonscription dont les limites sont fixées par le service.
 
-<sup>2</sup> Le service nomme les gardes-pêche et fixe leur cahier des charges.
+<sup>2</sup> Le service nomme les agents et fixe leur cahier des charges.
 
-###### Art. 64 Gardes-pêche auxiliaires[^64]
+###### Art. 64 Agents auxiliaires[^64]
 
-<sup>1</sup> Le département nomme également des gardes-pêche auxiliaires. Il fixe leurs compétences et la durée de leur mandat.
+<sup>1</sup> Le service nomme également des agents auxiliaires. Il fixe leurs compétences et la durée de leur mandat.
 
-<sup>2</sup> Les gardes-pêche auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour l'exécution de tâches spéciales.
+<sup>2</sup> Les agents auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour l'exécution de tâches spéciales.
 
-###### Art. 65 Formation des gardes-pêche[^65]
+###### Art. 65 Formation des agents[^65]
 
-<sup>1</sup> Le département peut organiser des cours de formation à l'intention des gardes-pêche et des agents qui collaborent à la surveillance de la pêche et à l'aménagement piscicole.
+<sup>1</sup> Le service assure la formation de base et la formation continue des agents permanents et auxiliaires et de ceux qui collaborent à la surveillance de la pêche et à l'aménagement piscicole.
 
 # Chapitre VIII Voies de droit
 
@@ -574,15 +586,23 @@ décrète
 
 <sup>2</sup> Les dispositions pénales de la loi fédérale sur la pêche[^1] sont réservées.
 
-<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions[^69] .
+<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions, sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
 
-###### Art. 69 Communication des décisions judiciaires[^70]
+###### Art. 68a Amendes d'ordre - procédure[^69]
+
+<sup>1</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre (LAO ; RS 314.1) est directement applicable aux contraventions au droit cantonal.
+
+###### Art. 68b Amendes d'ordre - définition et montants[^70]
+
+<sup>1</sup> Le Conseil d'Etat définit les contraventions cantonales qui peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces dernières.
+
+###### Art. 69 Communication des décisions judiciaires[^71]
 
 <sup>1</sup> Toute ordonnance ou jugement prononcés par une autorité pénale doivent être communiqués in extenso au service.
 
 <sup>2</sup> Si le service en fait la demande, le dossier doit lui être soumis.
 
-###### Art. 70 …[^71]
+###### Art. 70 …[^72]
 
 # Chapitre X Exécution de la loi et dispositions finales
 
@@ -626,10 +646,10 @@ décrète
 [^13]: Historique: Modif. 2 du 21.06.1993 (Abrogation Al. 1 c-f,2; entrée en vigueur au 01.01.1994) / Modif. 3 du 07.11.2006 (Modification Art. 15; entrée en vigueur au 01.01.2007)
 [^14]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007; Introduction Al. 3,4; entrée en vigueur au 01.01.2007)
 [^15]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 17; entrée en vigueur au 01.01.2007)
-[^16]: Historique: Modif. 2 du 21.06.1993 (Modification Art. 18; entrée en vigueur au 01.01.1994) / Modif. 3 du 07.11.2006 (Modification Al. 1 e,2-3; entrée en vigueur au 01.01.2007; Abrogation Al. 1 f; entrée en vigueur au 01.01.2007) / Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 8 du 13.09.2022 (Modification Al. 1, b; entrée en vigueur au 01.01.2023; Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
+[^16]: Historique: Modif. 2 du 21.06.1993 (Modification Art. 18; entrée en vigueur au 01.01.1994) / Modif. 3 du 07.11.2006 (Modification Al. 1 e,2-3; entrée en vigueur au 01.01.2007; Abrogation Al. 1 f; entrée en vigueur au 01.01.2007) / Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 8 du 13.09.2022 (Modification Al. 1, b; entrée en vigueur au 01.01.2023)
 [^17]: Loi du 28.02.1989 sur la faune (BLV 922.03)
 [^18]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 19; entrée en vigueur au 01.01.2007)
-[^19]: Historique: Modif. 7 du 06.09.2016 (Abrogation Al. 1; entrée en vigueur au 01.01.2017; Modification Al. 2,3; entrée en vigueur au 01.01.2017) / Modif. 8 du 13.09.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
+[^19]: Historique: Modif. 7 du 06.09.2016 (Abrogation Al. 1; entrée en vigueur au 01.01.2017; Modification Al. 2,3; entrée en vigueur au 01.01.2017) / Modif. 8 du 13.09.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023)
 [^20]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 7 du 06.09.2016 (Abrogation Art. 22; entrée en vigueur au 01.01.2017)
 [^21]: Historique: Modif. 2 du 21.06.1993 (Modification Art. 23; entrée en vigueur au 01.01.1994) / Modif. 3 du 07.11.2006 (Modification Al. 2,3; entrée en vigueur au 01.01.2007)
 [^22]: Voir dispositions du 16.11.2006 sur l'exercice de la pêche, applicables en 2007 (FAO 08.12.2006)
@@ -652,7 +672,7 @@ décrète
 [^39]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 44; entrée en vigueur au 01.01.2007)
 [^40]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
 [^41]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007; Introduction Al. 2; entrée en vigueur au 01.01.2007)
-[^42]: Historique: Modif. 8 du 13.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
+[^42]: Historique: Modif. 8 du 13.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^43]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
 [^44]: Historique: Modif. 2 du 21.06.1993 (Modification Art. 52; entrée en vigueur au 01.01.1994) / Modif. 3 du 07.11.2006 (Modification Art. 52; entrée en vigueur au 01.01.2007)
 [^45]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
@@ -669,18 +689,20 @@ décrète
 [^56]: Historique: Modif. 7 du 06.09.2016 (Introduction ; entrée en vigueur au 01.01.2017)
 [^57]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 57f; entrée en vigueur au 01.01.2017)
 [^58]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 57g; entrée en vigueur au 01.01.2017)
-[^59]: Historique: Modif. 7 du 06.09.2016 (Modification Al. 1,2,4; entrée en vigueur au 01.01.2017) / Modif. 8 du 13.09.2022 (Modification Al. 2, d; entrée en vigueur au 01.01.2023; Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^60]: Historique: Modif. 3 du 07.11.2006 (Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 8 du 13.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 1, a,c,d,e; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023; Introduction Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^61]: Historique: Modif. 2 du 21.06.1993 (Modification Art. 60; entrée en vigueur au 01.01.1994) / Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^62]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^63]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 63; entrée en vigueur au 01.01.2007) / Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^64]: Historique: Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^65]: Historique: Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
+[^59]: Historique: Modif. 7 du 06.09.2016 (Modification Al. 1,2,4; entrée en vigueur au 01.01.2017) / Modif. 8 du 13.09.2022 (Modification Al. 2, d; entrée en vigueur au 01.01.2023)
+[^60]: Historique: Modif. 3 du 07.11.2006 (Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 8 du 13.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 1, a,c,d,e; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023; Introduction Al. 3-4; entrée en vigueur au 01.01.2023)
+[^61]: Historique: Modif. 2 du 21.06.1993 (Modification Art. 60; entrée en vigueur au 01.01.1994) / Modif. 8 du 13.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 4-5; entrée en vigueur au 01.01.2023)
+[^62]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 8 du 13.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 4; entrée en vigueur au 01.01.2023)
+[^63]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 63; entrée en vigueur au 01.01.2007) / Modif. 8 du 13.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023)
+[^64]: Historique: Modif. 8 du 13.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023)
+[^65]: Historique: Modif. 8 du 13.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^66]: Historique: Modif. 5 du 28.10.2008 (Modification Art. 66; entrée en vigueur au 01.01.2009)
 [^67]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^68]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2-3; entrée en vigueur au 01.01.2011) / Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification Al. 3; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^69]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^70]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 69; entrée en vigueur au 01.01.2007) / Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^71]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 70; entrée en vigueur au 01.01.2017)
-[^72]: Voir art. 41 du règlement du 16.02.1979 d'application de la loi du 29.11.1978 sur la pêche (BLV 923.01.1)
-[^73]: Règlement du 25.11.1998 sur la pêche dans les lacs de Joux, Brenet et Ter (BLV 923.01.2)
+[^68]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2-3; entrée en vigueur au 01.01.2011) / Modif. 8 du 13.09.2022 (Modification Al. 3; entrée en vigueur au 01.01.2023)
+[^69]: Historique: Modif. 8 du 13.09.2022 (Introduction tArt; entrée en vigueur au 01.01.2023; Introduction Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023)
+[^70]: Historique: Modif. 8 du 13.09.2022 (Introduction tArt; entrée en vigueur au 01.01.2023; Introduction Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
+[^71]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 69; entrée en vigueur au 01.01.2007) / Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^72]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 70; entrée en vigueur au 01.01.2017)
+[^73]: Voir art. 41 du règlement du 16.02.1979 d'application de la loi du 29.11.1978 sur la pêche (BLV 923.01.1)
+[^74]: Règlement du 25.11.1998 sur la pêche dans les lacs de Joux, Brenet et Ter (BLV 923.01.2)
+[^75]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
