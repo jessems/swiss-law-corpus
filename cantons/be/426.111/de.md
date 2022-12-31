@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214414/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 426.111
 
 Naturschutzverordnung (NSchV)
-vom 10.11.1993 (Stand 01.03.2022)
+vom 10.11.1993 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 62 des Naturschutzgesetzes vom 15. September 1992 1) und
@@ -30,8 +30,7 @@ Die wichtigsten im Naturschutzgesetz3) und in dieser Verordnung verwendeten Begr
 
 2 Schutz von Biotopen und Objekten
 2.1 Allgemeines
-Art. 2
-Schutzwürdigkeit und Einreihung
+Art. 2 Schutzwürdigkeit und Einreihung
 1
 Biotope oder Objekte erhalten ihre Schutzwürdigkeit hauptsächlich aufgrund
 a
@@ -70,8 +69,7 @@ BSG 426.11
 
 Für die Beurteilung der Schutzwürdigkeit können weitere Kriterien wie wissenschaftlicher Wert, geologische Besonderheit, landschaftliche Schönheit oder
 vorhandene Beeinträchtigungen einbezogen werden.
-Art. 3
-Schutzziele
+Art. 3 Schutzziele
 1
 Der Schutz von Gebieten und Objekten verfolgt namentlich folgende Ziele:
 a
@@ -88,8 +86,7 @@ Schaffung störungsfreier Zonen,
 Information und Erziehung und
 wissenschaftliche Forschung.
 
-Art. 4
-Schutzmassnahmen
+Art. 4 Schutzmassnahmen
 1
 Als Schutzmassnahmen kommen insbesondere in Betracht
 a
@@ -107,24 +104,22 @@ Wiederherstellungsanweisungen
 2
 Die Schutzmassnahmen sind so zu wählen, dass die Rechte der Eigentümer
 und allfällig betroffener Dritter nicht mehr als erforderlich eingeschränkt werden.
-Art. 5
-Verkehrsbeschränkungen
+Art. 5 Verkehrsbeschränkungen
 1
 Auf Antrag der ANF verfügt die zuständige Behörde im Einvernehmen mit den
 anderen betroffenen Stellen Beschränkungen des öffentlichen Verkehrs auf
 Strassen und Gewässern. *
 2
 
-Die Zuständigkeit richtet sich nach der Strassenpolizeiverordnung 1) oder dem
-Schiffahrtsgesetz2).
-Art. 6
-Markierung
+Die Zuständigkeit richtet sich nach der Strassenpolizeiverordnung 4) oder dem
+Schiffahrtsgesetz5).
+Art. 6 Markierung
 1
 Geschützte Gebiete sind als solche zu markieren.
 2
 
-1)
-2)
+4)
+5)
 
 Die ANF erlässt die erforderlichen Weisungen. *
 Aufgehoben durch Strassenverkehrsverordnung vom 20. 10. 2004, BSG 761.111
@@ -135,8 +130,7 @@ BSG 767.1
 426.111
 
 2.2 Unterschutzstellung
-Art. 7
-Verträge und Schutzbeschlüsse; Inhalt
+Art. 7 Verträge und Schutzbeschlüsse; Inhalt
 1
 Verträge über den Schutz von Gebieten oder Objekten sowie Schutzbeschlüsse müssen mindestens enthalten
 a
@@ -163,8 +157,7 @@ die Vertragsdauer und die Kündigungsmöglichkeit,
 Bestimmungen über die vorzeitige Auflösung des Vertrages und
 Regeln über die Rechtsnachfolge.
 
-Art. 8
-Mitwirkung der Betroffenen
+Art. 8 Mitwirkung der Betroffenen
 1
 Die ANF sorgt dafür, dass die betroffenen Grundeigentümerinnen und -eigentümer, Bewirtschafterinnen und Bewirtschafter, weitere in ihren Rechten betroffene Personen, Vereinigungen oder Körperschaften sowie Gemeinden über beabsichtigte Unterschutzstellungen frühzeitig informiert werden und schon bei
 der Planung mitwirken können. *
@@ -193,8 +186,7 @@ Form des Gesprächs-, des Versammlungsprotokolls oder eines zusammenfassenden Mi
 4
 
 Vorbehalten bleiben die Verhandlungen über die Zustimmung zur Unterschutzstellung oder einen Vertragsabschluss sowie über allfällige Entschädigungen und Abgeltungen.
-Art. 9
-Publikationen *
+Art. 9 Publikationen *
 1
 In der Publikation des Planentwurfs und der Vorschriften nach Artikel 37 des
 Gesetzes sind anzugeben *
@@ -211,10 +203,8 @@ die Möglichkeit zur Einsprache und der Kreis der Einspracheberechtigten.
 2
 Der Hinweis auf den Schutzbeschluss nach Artikel 40 des Gesetzes ist unter
 Angabe der Gebietsbezeichnung oder der Parzellennummern im Amtsblatt und
-im amtlichen Anzeiger zu veröffentlichen. Die ausführliche Publikation erfolgt
-im Internet auf der Homepage der ANF. *
-Art. 10
-Verzeichnis der Naturschutzgebiete und -objekte
+im amtlichen Publikationsorgan der Gemeinde zu veröffentlichen. Die ausführliche Publikation erfolgt im Internet auf der Homepage der ANF. *
+Art. 10 Verzeichnis der Naturschutzgebiete und -objekte
 1
 Die ANF führt ein öffentlich zugängliches Verzeichnis der geschützten Gebiete von nationaler, regionaler und lokaler Bedeutung sowie der Objekte von nationaler und regionaler Bedeutung. *
 2
@@ -223,8 +213,7 @@ Die Gemeinden melden ihre Unterschutzstellungen der ANF und stellen ihr
 die verlangten Unterlagen zur Verfügung. *
 
 2.3 Besondere Schutzzonen
-Art. 11
-Artenschutzzonen
+Art. 11 Artenschutzzonen
 1
 Zusätzlich zu den Naturschutzgebieten kann die Wirtschafts-, Energie- und
 Umweltdirektion für bestimmte Zonen besondere Vorschriften zum Schutze von
@@ -233,8 +222,7 @@ Tier- und Pflanzenarten verfügen. *
 
 Vorbehalten bleiben die besonderen Bestimmungen der Gesetzgebung über
 Jagd, Wild- und Vogelschutz sowie über die Fischerei.
-Art. 12
-Gewässer
+Art. 12 Gewässer
 1
 Fliessgewässer dürfen nicht eingedolt oder überdeckt werden, nach Möglichkeit sind ihre natürlichen Läufe beizubehalten und eingedolte oder überdeckte
 Gewässer freizulegen.
@@ -248,10 +236,9 @@ Gewässer freizulegen.
 Gewässerverbauungen und -korrekturen sind möglichst naturnah auszuführen.
 3
 
-Das Nähere regeln das Bundesgesetz über den Schutz der Gewässer 1), das
-Bundesgesetz über die Fischerei2) und das Wasserbaugesetz3).
-Art. 13
-Hecken, Feldgehölze, Ufervegetation
+Das Nähere regeln das Bundesgesetz über den Schutz der Gewässer6), das
+Bundesgesetz über die Fischerei7) und das Wasserbaugesetz8).
+Art. 13 Hecken, Feldgehölze, Ufervegetation
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter kann eine Ausnahmebewilligung zur Beseitigung einer Hecke oder eines Feldgehölzes gemäss
 Artikel 27 des Gesetzes erteilen,
@@ -267,28 +254,25 @@ Mit Erteilung der Ausnahmebewilligung ist der Gesuchsteller oder die Gesuchstell
 
 Über Ausnahmen vom Beseitigungsverbot von Ufervegetation entscheidet die
 ANF. Die Absätze 1 und 2 sind sinngemäss anwendbar. *
-Art. 14
-Wald
+Art. 14 Wald
 1
 Der Wald ist als naturnahe Lebensgemeinschaft in seiner Fläche und seiner
 räumlichen Verteilung durch die eidgenössische und kantonale Gesetzgebung
 über den Wald geschützt.
 
 2.4 Pflege geschützter Gebiete oder Objekte
-Art. 15
-Pflegeplan
+Art. 15 Pflegeplan
 1
 Zur Erreichung der Schutzziele nach den Schutzbeschlüssen oder den Verträgen über den Schutz eines Gebietes oder Objektes werden die notwendigen
 Pflege- und Gestaltungsmassnahmen in einem Pflegeplan festgehalten. *
-Art. 16
-Pflege der Hecken und Feldgehölze
+Art. 16 Pflege der Hecken und Feldgehölze
 1
 Eine dem Schutzzweck entsprechende Pflege und Nutzung von Hecken und
 Feldgehölzen, insbesondere das periodische Auslichten, ist gestattet.
 
-1)
-2)
-3)
+6)
+7)
+8)
 
 SR 814.20
 SR 923.0
@@ -303,21 +287,18 @@ BSG 751.11
 Innerhalb von drei Jahren darf höchstens die Hälfte einer Hecke oder eines
 Feldgehölzes auf den Stock gesetzt werden, der gleiche Abschnitt jedoch frühestens wieder nach fünf Jahren. Grössere Bäume sind so lange wie möglich
 zu erhalten.
-Art. 17
-Pflege der Ufervegetation
+Art. 17 Pflege der Ufervegetation
 1
 Für die Pflege der uferbegleitenden Gehölze gelten sinngemäss die Vorschriften für die Pflege von Hecken und Feldgehölzen. Die übrige Ufervegetation
 einschliesslich Auen sind so zu pflegen, dass sie als Biotope erhalten bleiben
 und ihren Artenreichtum beibehalten.
-Art. 18
-Abbrennen
+Art. 18 Abbrennen
 1
 Das Abbrennen von Böschungen, Feldrainen und Weiden ist verboten.
 
 3 Artenvielfalt *
 3.1 Schutz der einheimischen Pflanzen
-Art. 19
-Unbedingt geschützte Blüten- und Farnpflanzen
+Art. 19 Unbedingt geschützte Blüten- und Farnpflanzen
 1
 Die im Anhang 1.1 aufgeführten Blüten- und Farnpflanzen sind vollständig geschützt.
 2
@@ -329,8 +310,7 @@ Es ist untersagt, diese Pflanzen oder Teile davon
 zu pflücken, auszugraben, auszureissen oder auf andere Weise zu schädigen;
 mitzunehmen, zu versenden, feilzubieten, zu veräussern oder sich anzueignen.
 
-Art. 20
-Bedingt geschützte Blütenpflanzen
+Art. 20 Bedingt geschützte Blütenpflanzen
 1
 Pflanzen der in Anhang 1.2 aufgeführten Arten dürfen weder ausgegraben
 noch ausgerissen oder geschädigt werden.
@@ -338,8 +318,7 @@ noch ausgerissen oder geschädigt werden.
 
 Sofern die Art am Standort und in der näheren Umgebung häufig ist, dürfen
 höchstens fünf Blütentriebe, fünf Fruchttriebe oder fünf Zweige sorgfältig gepflückt werden.
-Art. 21
-Übrige Blütenpflanzen
+Art. 21 Übrige Blütenpflanzen
 1
 Bei allen übrigen Blütenpflanzen ist das massenhafte Sammeln verboten. Erlaubt ist das Pflücken eines mittelgrossen Strausses.
 2
@@ -351,8 +330,7 @@ Vorbehalten bleiben die Artikel 22 und 24. *
 426.111
 
 3.2 Sammeln von Pflanzen
-Art. 22
-Pflanzensammeln im ortsüblichen Umfang
+Art. 22 Pflanzensammeln im ortsüblichen Umfang
 1
 Das Sammeln von wildwachsenden Beeren, Tee- und Heilkräutern, Flechten,
 Moosen und Pilzen ist unter Vorbehalt von Artikel 23 im ortsüblichen Umfang
@@ -362,12 +340,9 @@ Standort oder in der näheren Umgebung häufig ist. *
 
 Die Pflanzen sind sorgfältig, artgerecht und unter Schonung benachbarter
 Pflanzen zu pflücken. Das Aufreissen der Bodendecke, jedes unnötige Nachgraben sowie die Verwendung technischer Hilfsmittel wie «Heitisträhl» sind untersagt. *
-Art. 23
+Art. 23 Pilzsammeln *
 1
 …*
-
-Pilzsammeln *
-
 2
 
 Pro Tag und Person dürfen nicht mehr als zwei Kilogramm Pilze gesammelt
@@ -375,8 +350,7 @@ werden. *
 3
 
 Veranstaltungen zum organisierten Sammeln von Pilzen sind verboten. Vorbehalten bleiben geführte Exkursionen zu Ausbildungszwecken. *
-Art. 24
-Sonderbewilligungen
+Art. 24 Sonderbewilligungen
 1
 Das gewerbsmässige Sammeln von wildwachsenden Pflanzen bedarf einer
 Bewilligung der ANF gemäss Artikel 33 des Gesetzes. *
@@ -398,8 +372,7 @@ Keiner Sonderbewilligung bedarf das Graben von bis zu 100 kg Wurzeln des
 gelben Enzians pro Person und Saison.
 
 3.3 Schutz der einheimischen Tiere
-Art. 25
-Geschützte Tierarten
+Art. 25 Geschützte Tierarten
 1
 Die in Anhang 2 aufgeführten Tierarten gelten als geschützt. *
 
@@ -407,8 +380,7 @@ Die in Anhang 2 aufgeführten Tierarten gelten als geschützt. *
 
 8
 
-Art. 26
-Inhalt des Schutzes
+Art. 26 Inhalt des Schutzes
 1
 Es ist verboten, geschützte Tiere absichtlich
 a
@@ -419,8 +391,7 @@ ihre Brutstätten oder bevorzugten Aufenthaltsorte zu stören oder zu beschädig
 d * lebend oder tot mitzuführen, zu versenden, anzubieten, auszuführen,
 anderen zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei
 solchen Handlungen mitzuwirken; dies gilt auch für die Eier, Larven, Puppen und Nester dieser Tiere.
-Art. 27
-Ausnahmebewilligung
+Art. 27 Ausnahmebewilligung
 1
 Die ANF kann ausnahmsweise aus wichtigen Gründen das Fangen, Halten,
 Töten und Präparieren von geschützten Tieren zu wissenschaftlichen oder
@@ -439,8 +410,7 @@ fünf Tage oder werden regelmässig Tiere gepflegt, ist eine Halte- und Pflegebe
 
 Vorbehalten bleiben die besonderen Bestimmungen der Gesetzgebung über
 Jagd, Tier-, Wild- und Vogelschutz. *
-Art. 28
-Bewilligung für Lehrkräfte
+Art. 28 Bewilligung für Lehrkräfte
 1
 Den Lehrkräften an öffentlichen und privaten Schulen sowie Fachstudentinnen und Fachstudenten der Biologie ist es unter den in Absatz 2 genannten
 Bedingungen gestattet, zu Unterrichts- und Studienzwecken ohne besondere
@@ -467,8 +437,7 @@ c
 die Tiere wieder am Fundort ausgesetzt werden.
 3
 Die Tierschutzvorschriften bleiben vorbehalten.
-Art. 29
-Gezüchtete oder eingeführte Tiere
+Art. 29 Gezüchtete oder eingeführte Tiere
 1
 Auf Tiere, Eier, Larven oder Puppen, die nachweisbar aus Zuchtbetrieben
 oder aus Gebieten stammen, in denen sie nicht geschützt sind, finden die
@@ -483,8 +452,7 @@ Die ANF fördert die Artenvielfalt unter besonderer Berücksichtigung der gefäh
 Sie trägt dabei den Erkenntnissen Rechnung, die der Liste der National Prioritären Arten zugrunde liegen.
 
 4 Verschiedene Bestimmungen
-Art. 30
-Naturschutzaufsicht
+Art. 30 Naturschutzaufsicht
 1
 Die Naturschutzaufsicht wird ausgeübt durch die
 a * freiwilligen Naturschutzaufseherinnen und Naturschutzaufseher,
@@ -494,8 +462,7 @@ c
 staatlichen Fischereiaufseherinnen und Fischereiaufseher.
 2
 Die Angehörigen der Naturschutzaufsicht sind Organe der Strafverfolgungsbehörden.
-Art. 31
-Feststellung der Schützwürdigkeit
+Art. 31 Feststellung der Schützwürdigkeit
 1
 Die Person, welche einen Eingriff in ein Biotop vornehmen will, das Gemeinwesen oder die Beschwerdeberechtigten können dessen Schutzwürdigkeit
 durch die zuständige Behörde (Artikel 43 des Gesetzes) beurteilen lassen.
@@ -513,8 +480,7 @@ Unterschutzstellung im Sinne von Artikel 44 des Gesetzes verlangen.
 
 Falls erforderlich, verfügt die zuständige Behörde vorläufige Sicherungs- und
 Erhaltungsmassnahmen und leitet das Verfahren zur Unterschutzstellung ein.
-Art. 32
-Berücksichtigung der Naturschutzbelange
+Art. 32 Berücksichtigung der Naturschutzbelange
 1
 Alle Stellen der öffentlichen Verwaltung, die landschaftswirksame Tätigkeiten
 ausüben oder fördern, tragen gemeinsam Verantwortung für Natur und Landschaft, leisten einen aktiven Beitrag zu deren Erhaltung und unterstützen und
@@ -529,8 +495,7 @@ der Mitberichterstattung zu landschaftswirksamen Massnahmen auch die Belange des
 Als kantonale Fachstelle unterstützt und berät die ANF die anderen Stellen
 der Verwaltung, weist sie auf die Belange des Naturschutzes hin und sorgt für
 den notwendigen Informationsfluss. *
-Art. 33
-Förderung des Naturschutzes
+Art. 33 Förderung des Naturschutzes
 1
 Das Amt für Landwirtschaft und Natur sowie die ANF können insbesondere
 fördern *
@@ -542,8 +507,7 @@ die Aufklärung der Öffentlichkeit,
 die Erziehung zum Naturschutz in den Schulen aller Stufen durch Unterricht, der die Beziehung zur Natur stärkt, zu vertieftem Wissen um die gefährdete Natur und zu verantwortungsbewusstem Handeln führt,
 die wissenschaftliche Forschung zur Beschaffung von Grundlagen.
 
-Art. 34
-Beratung der Gemeinden
+Art. 34 Beratung der Gemeinden
 1
 Die ANF stellt gemeinsam mit dem Amt für Gemeinden und Raumordnung die
 Beratung der Gemeinden in Naturschutzfragen sicher. *
@@ -556,8 +520,7 @@ Gebieten und Objekten von lokaler Bedeutung nebst Musterinventaren Anleitungen f
 
 426.111
 
-Art. 35
-Fachkommission Biodiversität *
+Art. 35 Fachkommission Biodiversität *
 1
 Die Wirtschafts-, Energie- und Umweltdirektion wählt für eine Amtsdauer von
 vier Jahren eine Fachkommission Biodiversität mit höchstens elf Mitgliedern
@@ -583,9 +546,8 @@ Die ANF führt das Sekretariat. *
 
 5
 
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigung der Mitglieder staatlicher Kommissionen1). *
-Art. 36
-Beiträge an Organisationen
+Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigung der Mitglieder staatlicher Kommissionen9). *
+Art. 36 Beiträge an Organisationen
 1
 Unterstützungsbeiträge an Organisationen, die im Interesse des Naturschutzes tätig sind, können im Rahmen der vorhandenen Kredite ausgerichtet werden, falls
 a
@@ -601,7 +563,7 @@ Personen mit dem nötigen Fachwissen der Organisation angehören.
 Dem Beitragsgesuch an die ANF sind die Statuten der Organisation, die Personen in der Geschäftsleitung sowie eine Zusammenstellung der Aktivitäten im
 Interesse des Naturschutzes während der beiden letzten Jahre beizulegen. *
 
-1)
+9)
 
 BSG 152.256
 
@@ -609,16 +571,16 @@ BSG 152.256
 
 12
 
-Art. 36a * Behandlung von Fundstücken
+Art. 36a *
+Behandlung von Fundstücken
 1
 Naturwissenschaftlich bedeutsame Fundstücke sind dem Naturhistorischen
 Museum der Burgergemeinde Bern zur Dokumentation vorzuweisen. Der endgültige Entscheid über die Behandlung dieser Objekte obliegt der ANF.
 2
 
 Die angemessene Vergütung im Sinne von Artikel 724 des Schweizerischen
-Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB) 2) ist bei Meteoriten insbesondere abhängig von der Masse des Fundstücks und kann im gegenseitigen Einvernehmen in der Überlassung eines Teils der Fundmasse bestehen.
-Art. 37
-Dauerwirkung und Erfolgskontrolle
+Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB)10) ist bei Meteoriten insbesondere abhängig von der Masse des Fundstücks und kann im gegenseitigen Einvernehmen in der Überlassung eines Teils der Fundmasse bestehen.
+Art. 37 Dauerwirkung und Erfolgskontrolle
 1
 Die Naturschutzarbeit bemüht sich um möglichst frühzeitige Erkennung von
 Gefährdungen sowie um möglichst langfristige Wirkung der zu treffenden
@@ -629,18 +591,16 @@ Ziele und Wirkungen der Naturschutzarbeit sind periodisch zu überprüfen;
 falls nötig, sind die Ziele und Massnahmen den neuen Gegebenheiten und Erkenntnissen anzupassen.
 
 5 Schlussbestimmungen
-Art. 38
-Aufhebung eines Erlasses
+Art. 38 Aufhebung eines Erlasses
 1
 Die Naturschutzverordnung vom 8. Februar 1972 wird aufgehoben.
-Art. 39
-Inkrafttreten
+Art. 39 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
 Bern, 10. November 1993
 
-2)
+10)
 
 SR 210
 
@@ -895,6 +855,7 @@ Beschluss
 17.02.2021
 17.02.2021
 02.02.2022
+19.10.2022
 
 14
 Inkrafttreten
@@ -918,6 +879,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.03.2022
+01.01.2023
 
 Element
 Titel 3.4
@@ -940,6 +902,7 @@ Art. 26 Abs. 1, d
 Art. 35 Abs. 1
 Art. 35 Abs. 1a
 Art. 35 Abs. 1a
+Art. 9 Abs. 2
 
 Änderung
 eingefügt
@@ -954,6 +917,7 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -984,6 +948,7 @@ BAG-Fundstelle
 21-016
 21-016
 22-010
+22-088
 
 15
 
@@ -1002,6 +967,7 @@ Art. 8 Abs. 3
 Art. 8 Abs. 3
 Art. 9
 Art. 9 Abs. 1
+Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 9 Abs. 2
@@ -1032,7 +998,6 @@ Titel 3.4
 Art. 29a
 Art. 30 Abs. 1, a
 Art. 32 Abs. 3
-Art. 33 Abs. 1
 
 Beschluss
 10.11.1993
@@ -1049,6 +1014,7 @@ Beschluss
 24.01.1996
 25.08.2010
 11.11.2015
+19.10.2022
 06.06.2012
 06.06.2012
 17.02.2021
@@ -1076,7 +1042,6 @@ Beschluss
 11.11.2015
 26.02.2003
 06.06.2012
-11.12.1996
 
 Inkrafttreten
 01.01.1994
@@ -1093,6 +1058,7 @@ Inkrafttreten
 01.04.1996
 01.11.2010
 01.01.2016
+01.01.2023
 01.07.2012
 01.07.2012
 01.04.2021
@@ -1120,7 +1086,6 @@ Inkrafttreten
 01.01.2016
 01.05.2003
 01.07.2012
-01.01.1998
 
 Änderung
 Erstfassung
@@ -1135,6 +1100,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1164,7 +1130,6 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
 1993 d 653 | f 684
@@ -1181,6 +1146,7 @@ BAG-Fundstelle
 96-23
 10-68
 15-97
+22-088
 12-50
 12-50
 21-016
@@ -1208,10 +1174,10 @@ BAG-Fundstelle
 15-97
 03-29
 12-50
-97-11
 
 426.111
 Element
+Art. 33 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 1
@@ -1235,6 +1201,7 @@ Anhang 2
 
 16
 Beschluss
+11.12.1996
 29.10.1997
 22.11.2003
 06.06.2012
@@ -1257,6 +1224,7 @@ Beschluss
 11.11.2015
 
 Inkrafttreten
+01.01.1998
 01.01.1998
 01.01.2004
 01.07.2012
@@ -1283,6 +1251,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1301,6 +1270,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+97-11
 97-94
 03-97
 12-50
