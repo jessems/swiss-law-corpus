@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20220901-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (État le 1<sup>er</sup> septembre 2022)
+du 11 août 1999 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -756,11 +756,11 @@ Annexe 3
 
 |  | En pourcentage |  | En pourcentage |
 |---|---|---|---|
-| Argovie | 8,0 | Nidwalden | 0,5 |
+| Argovie | 8,1 | Nidwald | 0,5 |
 | Appenzell Rhodes-Extérieures | 0,6 | Obwald | 0,4 |
 | Appenzell Rhodes-Intérieures | 0,2 | Schaffhouse | 1,0 |
 | Bâle-Campagne | 3,4 | Schwyz | 1,9 |
-| Bâle-Ville | 2,3 | Soleure | 3,2 |
+| Bâle-Ville | 2,2 | Soleure | 3,2 |
 | Berne | 12,0 | Saint-Gall | 5,9 |
 | Fribourg | 3,8 | Tessin | 4,0 |
 | Genève | 5,8 | Thurgovie | 3,3 |
