@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/220359/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.1
 Loi sur l'aménagement du territoire et les constructions
 (LATeC)
-du 02.12.2008 (version entrée en vigueur le 01.01.2019)
+du 02.12.2008 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 22 juin 1979 sur l'aménagement du territoire;
@@ -230,6 +230,9 @@ Il est accompagné d'un rapport explicatif.
 4
 En particulier, le plan directeur cantonal définit la manière de coordonner
 l'emplacement et le dimensionnement des zones à bâtir à l'échelle supracommunale.
+5
+La stratégie cantonale de mobilité au sens de la législation sur la mobilité y
+est intégrée.
 Art. 15
 Programme d'aménagement cantonal
 1
@@ -245,22 +248,22 @@ Etudes de base
 1
 Les études de base indiquent l'état et les options générales de l'aménagement du territoire en se fondant sur les buts et les principes définis par la loi
 fédérale. Elles n'ont pas d'effet liant.
-Art. 17
-Adoption et approbation
-1
-Le projet définitif du plan directeur cantonal fait l'objet d'un rapport présenté au Grand Conseil, à titre consultatif.
+
 5
 
 710.1
 
 Aménagement du territoire et constructions – L
 
+Art. 17
+Adoption et approbation
+1
+Le projet définitif du plan directeur cantonal fait l'objet d'un rapport présenté au Grand Conseil, à titre consultatif.
+2
 Le Conseil d'Etat adopte le plan directeur cantonal.
+3
 Le plan directeur cantonal est ensuite communiqué au Conseil fédéral pour
 approbation.
-2
-3
-
 Art. 18
 Effets du plan directeur cantonal
 1
@@ -297,15 +300,16 @@ Conditions
 1
 Un plan d'affectation cantonal ne peut être établi que s'il répond à un intérêt
 cantonal ou national reconnu dans une étude de base ou un instrument fédéral. Les préfets et les communes concernés sont préalablement entendus.
-2
-Les dispositions de la législation sur la protection de la nature et du paysage
-relatives à la mise sous protection des biotopes sont réservées.
 
 6
 
 710.1
 
 Aménagement du territoire et constructions – L
+
+Les dispositions de la législation sur la protection de la nature et du paysage
+relatives à la mise sous protection des biotopes sont réservées.
+2
 
 Art. 22
 Procédure d'approbation
@@ -332,18 +336,16 @@ La région constituée établit un plan directeur régional.
 3
 Si la région ne remplit pas ses obligations, le préfet prend les mesures nécessaires en application de la loi sur les communes.
 Art. 23
+
 Tâches de l'aménagement régional
-1
+
 Les tâches de l'aménagement régional consistent à:
 a) définir le développement spatial souhaité à l'échelle régionale;
-b)
-c)
-d)
-
-établir les études de base et les planifications régionales;
-proposer, sur la base d'études régionales, des adaptations du plan directeur cantonal;
-veiller à la coordination interrégionale en matière d'aménagement du
+b) établir les études de base et les planifications régionales;
+c) proposer, sur la base d'études régionales, des adaptations du plan directeur cantonal;
+d) veiller à la coordination interrégionale en matière d'aménagement du
 territoire.
+1
 
 Art. 24
 Région d'aménagement
@@ -354,15 +356,17 @@ intérêts communs et comprend au moins un centre régional ou cantonal.
 2
 Une commune peut appartenir à différentes régions d'aménagement, si cette
 appartenance est justifiée par des motifs suffisants.
-3
-L'appartenance d'une ou de plusieurs communes à une région d'aménagement peut être réexaminée à la demande d'une commune, de la région ellemême ou des régions limitrophes.
-4
-Le Conseil d'Etat arrête le périmètre des régions d'aménagement.
+
 7
 
 710.1
 
 Aménagement du territoire et constructions – L
+
+L'appartenance d'une ou de plusieurs communes à une région d'aménagement peut être réexaminée à la demande d'une commune, de la région ellemême ou des régions limitrophes.
+4
+Le Conseil d'Etat arrête le périmètre des régions d'aménagement.
+3
 
 Art. 25
 Organisation
@@ -403,12 +407,6 @@ projet d'agglomération ou une partie de celui-ci.
 3
 Le Conseil d'Etat est compétent pour signer la convention de prestations accompagnant le projet d'agglomération. D'entente avec la communauté régionale, il veille à mettre en place les mécanismes nécessaires à la mise en
 œuvre coordonnée et contraignante de cette convention.
-Art. 28
-Contenu – En général
-1
-Le plan directeur régional fixe les principes pour les domaines qu'il traite,
-répartit les tâches entre l'organe régional et les communes. Il définit les mesures à entreprendre et identifie les projets à réaliser pour le développement
-territorial de la région.
 
 8
 
@@ -416,12 +414,17 @@ territorial de la région.
 
 Aménagement du territoire et constructions – L
 
+Art. 28
+Contenu – En général
+1
+Le plan directeur régional fixe les principes pour les domaines qu'il traite,
+répartit les tâches entre l'organe régional et les communes. Il définit les mesures à entreprendre et identifie les projets à réaliser pour le développement
+territorial de la région.
+2
 Le plan directeur régional comprend un texte et une carte de synthèse qui
 forment son contenu liant.
 3
 Il est accompagné d'un rapport explicatif.
-2
-
 Art. 29
 Contenu – Contenu minimal et autres thèmes
 1
@@ -455,13 +458,6 @@ autorités cantonales, les autorités communales et les régions voisines.
 2
 Les communes ont l'obligation d'adapter leur plan d'aménagement local aux
 plans directeurs régionaux.
-Art. 33
-Réexamen intégral et modifications
-1
-Le plan directeur régional est réexaminé intégralement tous les dix ans.
-2
-Il fait l'objet des adaptations nécessaires lorsque de nouvelles circonstances
-l'exigent.
 
 9
 
@@ -469,9 +465,15 @@ Aménagement du territoire et constructions – L
 
 710.1
 
-La procédure prévue pour l'établissement du plan directeur régional est applicable.
+Art. 33
+Réexamen intégral et modifications
+1
+Le plan directeur régional est réexaminé intégralement tous les dix ans.
+2
+Il fait l'objet des adaptations nécessaires lorsque de nouvelles circonstances
+l'exigent.
 3
-
+La procédure prévue pour l'établissement du plan directeur régional est applicable.
 2.4
 2.4.1
 
@@ -510,12 +512,6 @@ Le conseil communal est l'autorité responsable de l'aménagement local.
 Le conseil communal constitue une commission d'aménagement permanente
 qui l'appuie dans l'élaboration du plan d'aménagement local et l'application de
 celui-ci. La commission est composée d'au moins cinq membres, dont la majorité est désignée par l'assemblée communale ou par le conseil général.
-Art. 37
-Information et participation
-1
-Le conseil communal organise, en collaboration avec la commission d'aménagement, des séances publiques d'information et ouvre la discussion sur les
-objectifs d'aménagement, le déroulement des études, le contenu des projets et
-des plans.
 
 10
 
@@ -523,9 +519,14 @@ Aménagement du territoire et constructions – L
 
 710.1
 
-Le conseil communal veille à ce que le plan d'aménagement local soit accessible à la population.
+Art. 37
+Information et participation
+1
+Le conseil communal organise, en collaboration avec la commission d'aménagement, des séances publiques d'information et ouvre la discussion sur les
+objectifs d'aménagement, le déroulement des études, le contenu des projets et
+des plans.
 2
-
+Le conseil communal veille à ce que le plan d'aménagement local soit accessible à la population.
 2.4.2
 
 Plan d'aménagement local
@@ -564,16 +565,6 @@ l'organisation future du territoire de celle-ci.
 Le dossier directeur comprend le plan directeur communal et le programme
 d'équipement. Il est accompagné d'un rapport justifiant les options retenues
 par la commune.
-Art. 41
-Plan directeur communal
-1
-Le plan directeur communal fixe les objectifs de la commune au minimum
-en matière d'utilisation du sol, de ressources du sous-sol, de mobilité, de sites,
-paysages et géotopes et d'énergie.
-2
-En particulier, ce plan détermine le réseau des transports, en tenant compte
-des charges existantes, de la mobilité liée au développement prévu par la
-commune et des impacts sur l'environnement qui en résultent.
 
 11
 
@@ -581,6 +572,14 @@ Aménagement du territoire et constructions – L
 
 710.1
 
+Art. 41
+Plan directeur communal
+1
+Le plan directeur communal fixe les objectifs de la commune au minimum
+en matière d'utilisation du sol, de ressources du sous-sol, de mobilité, de sites,
+paysages et géotopes et d'énergie.
+2
+En particulier, ce plan inclut les planifications communales au sens de la législation sur la mobilité.
 Art. 42
 Programme d'équipement
 1
@@ -588,8 +587,10 @@ La commune établit un programme qui détermine le déroulement et les modalité
 à bâtir définies dans le plan d'affectation des zones, compte tenu d'une estimation des coûts à la charge de la commune et des priorités arrêtées par celleci.
 2
 Le programme d'équipement:
-a) est établi sur la base du plan d'affectation des zones, de l'aperçu de l'état
-de l'équipement ainsi que des conceptions ou des plans relatifs à l'équipement;
+a) est établi sur la base du plan d'affectation des zones, des planifications
+communales au sens de la législation sur la mobilité, de l'aperçu de
+l'état de l'équipement ainsi que des conceptions ou des plans relatifs à
+l'équipement;
 b) doit être coordonné avec le plan financier de la commune;
 c) tient compte du développement de la construction sur le territoire communal.
 2.4.2.3 Plan d'affectation des zones
@@ -609,6 +610,11 @@ L'aire forestière est définie et protégée par la législation sur les forêt
 4
 Les surfaces sans affectation comprennent les terrains qui ne peuvent être
 attribués à l'une des affectations mentionnées aux alinéas précédents.
+
+12
+
+Aménagement du territoire et constructions – L
+
 2.4.2.3.1
 
 Zones à bâtir et spéciales
@@ -616,10 +622,6 @@ Zones à bâtir et spéciales
 Art. 44
 
 ...
-
-12
-
-Aménagement du territoire et constructions – L
 
 710.1
 
@@ -665,15 +667,16 @@ d'emption attribué selon l'alinéa 3.
 5
 Si les terrains acquis par l'autorité sont transférés à des tiers, un droit de réméré est constitué en faveur de l'autorité avec obligation contractuelle de
 construire dans un délai fixé.
-6
-Si les terrains ne sont pas construits ni utilisés conformément à leur affectation à l'échéance du délai de quinze ans dès la date d'entrée en force de la dé cision d'approbation, la commune examine l'opportunité de leur maintien en
-zone.
 
 13
 
 Aménagement du territoire et constructions – L
 
 710.1
+
+Si les terrains ne sont pas construits ni utilisés conformément à leur affectation à l'échéance du délai de quinze ans dès la date d'entrée en force de la dé cision d'approbation, la commune examine l'opportunité de leur maintien en
+zone.
+6
 
 Art. 46b Obligation de construire – Exercice du droit d'emption
 1
@@ -712,17 +715,17 @@ Contrats de droit administratif
 La commune peut conclure avec les propriétaires fonciers des contrats de
 droit administratif en vue de la construction des terrains qu'elle entend mettre
 en zone à bâtir.
-2
-Ces contrats peuvent fixer les modalités de financement de l'équipement des
-terrains mis en zone à bâtir. Ils peuvent également prévoir un droit d'emption
-en faveur de la commune si les terrains ne sont pas construits à l'échéance
-d'un certain délai.
-
 14
 
 Aménagement du territoire et constructions – L
 
 710.1
+
+Ces contrats peuvent fixer les modalités de financement de l'équipement des
+terrains mis en zone à bâtir. Ils peuvent également prévoir un droit d'emption
+en faveur de la commune si les terrains ne sont pas construits à l'échéance
+d'un certain délai.
+2
 
 Art. 49
 Etapes d'aménagement
@@ -762,16 +765,16 @@ Art. 52
 Zones mixtes
 1
 Les zones mixtes sont destinées aux activités de service, aux activités industrielles et artisanales moyennement gênantes ainsi qu'aux habitations.
-2
-La création d'une nouvelle zone mixte est subordonnée à l'obligation d'établir un plan d'aménagement de détail.
-3
-Le conseil communal fixe le pourcentage minimal des activités.
-
 15
 
 Aménagement du territoire et constructions – L
 
 710.1
+
+La création d'une nouvelle zone mixte est subordonnée à l'obligation d'établir un plan d'aménagement de détail.
+3
+Le conseil communal fixe le pourcentage minimal des activités.
+2
 
 Art. 53
 Zones résidentielles
@@ -809,7 +812,14 @@ caractéristique de celles-ci et des biens culturels.
 2
 Seules les constructions et installations compatibles avec le caractère de la
 zone sont admissibles.
+
+16
+
+Aménagement du territoire et constructions – L
+
 2.4.2.3.2
+
+710.1
 
 Zones agricoles et vinicoles
 
@@ -818,13 +828,7 @@ Principes
 1
 Les zones agricoles comprennent les terrains qui se prêtent à l'exploitation
 agricole ou à l'horticulture productrice et sont nécessaires à l'accomplissement des différentes tâches dévolues à l'agriculture ou qui, dans l'intérêt général, doivent être exploités par l'agriculture.
-
-16
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+2
 Les zones vinicoles comprennent les surfaces propices à la viticulture, selon
 la législation spéciale en la matière. Elles sont destinées obligatoirement à la
 production de vin.
@@ -835,8 +839,6 @@ L'emplacement des constructions et installations dans les zones agricoles
 doit être choisi en fonction des besoins d'une exploitation rationnelle du sol,
 dans le respect du site et du paysage et en veillant à assurer des possibilités
 de liaison entre les biotopes.
-2
-
 Art. 58
 Périmètres particuliers
 1
@@ -862,13 +864,6 @@ Les zones de protection visent à protéger notamment:
 a) les constructions, les sites construits, les sites historiques ou archéologiques qui présentent pour la communauté une importance particulière
 comme témoins de l'activité spirituelle, de la création artistique et de la
 vie sociale;
-b) les paysages et géotopes d'une beauté particulière, d'une grande valeur
-en tant qu'éléments du milieu naturel ou du patrimoine culturel;
-c) les cours d'eau, les lacs et leurs rives;
-d) les biotopes des animaux et des plantes dignes d'être protégés.
-3
-Les activités, constructions et installations qui sont de nature à entraver la
-protection des surfaces et des objets protégés sont interdites.
 
 17
 
@@ -876,6 +871,15 @@ Aménagement du territoire et constructions – L
 
 710.1
 
+b)
+
+les paysages et géotopes d'une beauté particulière, d'une grande valeur
+en tant qu'éléments du milieu naturel ou du patrimoine culturel;
+c) les cours d'eau, les lacs et leurs rives;
+d) les biotopes des animaux et des plantes dignes d'être protégés.
+3
+Les activités, constructions et installations qui sont de nature à entraver la
+protection des surfaces et des objets protégés sont interdites.
 2.4.2.4 Réglementation communale
 Art. 60
 Réglementation afférente au plan d'affectation des zones
@@ -906,6 +910,13 @@ Définition
 Les plans d'aménagement de détail règlent la constructibilité de secteurs du
 territoire communal pour compléter ou affiner le régime de construction de
 base prévu par le plan d'affectation des zones et sa réglementation.
+
+18
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 63
 Plan d'aménagement de détail obligatoire et facultatif
 1
@@ -914,13 +925,7 @@ dans le plan d'affectation des zones, d'une manière objective et cohérente, le
 périmètres dans lesquels l'établissement d'un plan d'aménagement de détail
 est exigé avant la délivrance d'un permis de construire. Elle fixe dans la réglementation afférente au plan d'affectation des zones les buts et les principes
 en vue de l'établissement du plan d'aménagement de détail.
-
-18
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+2
 Un plan d'aménagement de détail est en outre exigé pour des constructions
 ou installations ayant des effets importants sur l'aménagement, l'équipement,
 l'environnement et les biens culturels, tels les grands centres d'achats, les importantes installations sportives, de loisirs et de camping. Le Conseil d'Etat
@@ -931,8 +936,6 @@ fixées par le conseil communal au début des travaux de planification.
 4
 L'approbation d'un plan d'aménagement de détail peut être subordonnée à
 des justifications et à la prestation de garanties financières.
-2
-
 Art. 63a Plan d'aménagement de détail-cadre
 1
 La commune peut établir un plan d'aménagement de détail-cadre pour la
@@ -956,12 +959,6 @@ Les plans d'aménagement de détail-cadre ont pour but d'assurer, à l'échelle
 d'un grand secteur englobant plusieurs îlots urbains, un aménagement cohérent des espaces publics, ainsi qu'une gestion optimale des transitions entre
 les différents îlots, des points de vue de l'urbanisation, de l'environnement et
 de la mobilité.
-Art. 65
-Contenu – En général
-1
-Le plan d'aménagement de détail contient en particulier des prescriptions
-sur l'ordre des constructions, l'équipement et les aménagements extérieurs
-dans le périmètre défini.
 
 19
 
@@ -969,13 +966,18 @@ Aménagement du territoire et constructions – L
 
 710.1
 
+Art. 65
+Contenu – En général
+1
+Le plan d'aménagement de détail contient en particulier des prescriptions
+sur l'ordre des constructions, l'équipement et les aménagements extérieurs
+dans le périmètre défini.
+2
 Le plan d'aménagement de détail peut comprendre des dérogations aux prescriptions applicables à la zone concernée. Ces dérogations, qui ne doivent pas
 léser des intérêts prépondérants de tiers, peuvent porter sur:
 a) la répartition de la densité;
 b) l'implantation, la dimension des bâtiments et leur caractère architectural;
 c) le nombre de places de parc.
-2
-
 Art. 66
 Contenu – Projets particuliers
 1
@@ -1001,20 +1003,23 @@ La commune qui veut modifier ou abroger un plan d'aménagement de détail
 qui a été élaboré par les propriétaires les entend au préalable.
 4
 Les propriétaires sont tenus de contribuer aux frais de planification et d'approbation. Les articles 100 et suivants sont applicables par analogie.
+5
+Le Service en charge de la mobilité peut exiger une étude de trafic lorsqu'une augmentation de trafic en raison du plan d'aménagement de détail est
+vraisemblable.
+
+20
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 68
 Réexamen
 1
 Lors de la révision générale de son plan d'aménagement local, la commune
 réexamine l'opportunité de maintenir les plans d'aménagement de détail en vigueur. Les plans d'aménagement de détail maintenus doivent être adaptés au
 droit en vigueur.
-
-20
-
-Aménagement du territoire et constructions – L
-
 2.4.3
-
-710.1
 
 Garantie de la situation acquise
 
@@ -1053,7 +1058,6 @@ Hors de la zone à bâtir
 1
 La garantie de la situation acquise hors de la zone à bâtir est régie par le
 droit fédéral.
-
 21
 
 Aménagement du territoire et constructions – L
@@ -1410,8 +1414,8 @@ leur entretien, sont réglées par la législation spéciale, la réglementation
 Art. 97
 Equipement de détail
 1
-En règle générale, l'équipement de détail est réalisé par les propriétaires des
-terrains concernés ou par un syndicat de remaniement de terrains à bâtir.
+En règle générale, l'équipement de détail, à l'exception des infrastructures de
+mobilité, est réalisé par les propriétaires des terrains concernés ou par un syndicat de remaniement de terrains à bâtir.
 2
 En cas de subvention par la commune, le taux et les modalités en sont fixés
 par la réglementation communale.
@@ -1430,8 +1434,8 @@ Les propriétaires lésés sont indemnisés par les bénéficiaires de ces insta
 Art. 99
 Exécution de l'équipement
 1
-L'exécution de l'équipement est soumise à la procédure de permis de
-construire. Les dispositions de la législation spéciale sont réservées.
+L'exécution de l'équipement, à l'exception des infrastructures de mobilité,
+est soumise à la procédure de permis de construire. Les dispositions de la législation spéciale sont réservées.
 
 29
 
@@ -1814,9 +1818,7 @@ ouvrages tels que:
 installations servant à l'approvisionnement en eau et en énergie et aux
 télécommunications;
 4.
-voies de communication et places y relatives, voies cyclables, chemins
-piétons et de randonnée pédestre, promenades, parcs, places publiques
-et fontaines;
+infrastructures de mobilité, parcs, places publiques et fontaines;
 5.
 installations publiques culturelles, de sport et de détente, pistes de ski et
 installations de remontée mécanique;
@@ -3023,6 +3025,13 @@ Elément touché
 21.06.2018
 21.06.2018
 21.06.2018
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Art. 46 al. 2
 Art. 46 al. 3
@@ -3032,6 +3041,13 @@ Art. 47
 Art. 113c al. 2, b)
 Art. 178b
 Art. 178c
+Art. 14 al. 5
+Art. 41 al. 2
+Art. 42 al. 2, a)
+Art. 67 al. 5
+Art. 97 al. 1
+Art. 99 al. 1
+Art. 116 al. 1, 4.
 
 Type de
 modification
@@ -3043,6 +3059,13 @@ titre modifié
 modifié
 introduit
 introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -3054,6 +3077,13 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -3063,10 +3093,13 @@ vigueur
 01.01.2014
 01.01.2018
 01.01.2018
+01.01.2023
 01.01.2014
 01.01.2019
 01.01.2019
 01.01.2014
+01.01.2023
+01.01.2023
 01.01.2018
 01.01.2018
 01.01.2018
@@ -3081,19 +3114,9 @@ vigueur
 01.01.2014
 01.01.2018
 01.01.2018
+01.01.2023
 01.01.2014
 01.01.2014
-01.01.2018
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -3105,6 +3128,13 @@ Source (ROF depuis 2002)
 2018_045
 2018_045
 2018_045
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 
 Tableau des modifications – Par article
 Elément touché
@@ -3112,10 +3142,13 @@ Acte
 Art. 9
 Art. 10
 Art. 14
+Art. 14 al. 5
 Art. 21
 Art. 22a
 Art. 25 al. 1
 Art. 41
+Art. 41 al. 2
+Art. 42 al. 2, a)
 Section 2.4.2.3.1
 Art. 44
 Art. 45
@@ -3130,19 +3163,9 @@ Art. 47
 Art. 59
 Art. 63a
 Art. 64
+Art. 67 al. 5
 Art. 72
 Art. 75
-Art. 83
-Art. 103
-Art. 103
-Art. 108
-Art. 108
-Section 2.7
-Section 2.7.1
-Art. 113a
-Art. 113b
-Art. 113c
-Art. 113c al. 2, b)
 
 Type de
 modification
@@ -3150,8 +3173,11 @@ acte de base
 modifié
 modifié
 modifié
+introduit
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3168,18 +3194,8 @@ titre modifié
 modifié
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
-introduit
-introduit
-introduit
+modifié
 modifié
 
 Adoption
@@ -3187,10 +3203,13 @@ Adoption
 12.09.2012
 15.03.2016
 15.03.2016
+05.11.2021
 12.09.2012
 21.06.2018
 21.06.2018
 12.09.2012
+05.11.2021
+05.11.2021
 15.03.2016
 15.03.2016
 15.03.2016
@@ -3205,19 +3224,9 @@ Adoption
 12.09.2012
 15.03.2016
 15.03.2016
+05.11.2021
 12.09.2012
 12.09.2012
-15.03.2016
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-15.03.2016
-15.03.2016
-15.03.2016
-15.03.2016
-15.03.2016
-21.06.2018
 
 59
 
@@ -3225,10 +3234,13 @@ Adoption
 2012_084
 2016_050
 2016_050
+2021_147
 2012_084
 2018_045
 2018_045
 2012_084
+2021_147
+2021_147
 2016_050
 2016_050
 2016_050
@@ -3243,24 +3255,27 @@ Adoption
 2012_084
 2016_050
 2016_050
+2021_147
 2012_084
 2012_084
-2016_050
-2011_107
-2012_016
-2011_107
-2012_016
-2016_050
-2016_050
-2016_050
-2016_050
-2016_050
-2018_045
 
 710.1
 
 Aménagement du territoire et constructions – L
 Elément touché
+Art. 83
+Art. 97 al. 1
+Art. 99 al. 1
+Art. 103
+Art. 103
+Art. 108
+Art. 108
+Section 2.7
+Section 2.7.1
+Art. 113a
+Art. 113b
+Art. 113c
+Art. 113c al. 2, b)
 Art. 113d
 Art. 113e
 Art. 113e
@@ -3269,6 +3284,7 @@ Art. 113g
 Art. 113h
 Section 2.7.2
 Art. 116
+Art. 116 al. 1, 4.
 Art. 129
 Art. 131
 Art. 135a
@@ -3286,6 +3302,19 @@ Art. A1-1
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
 introduit
 introduit
 modifié
@@ -3293,6 +3322,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -3311,6 +3341,19 @@ modifié
 
 Adoption
 15.03.2016
+05.11.2021
+05.11.2021
+08.09.2011
+10.02.2012
+08.09.2011
+10.02.2012
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+21.06.2018
+15.03.2016
 15.03.2016
 06.05.2016
 15.03.2016
@@ -3318,6 +3361,7 @@ Adoption
 15.03.2016
 15.03.2016
 18.12.2009
+05.11.2021
 09.09.2011
 15.03.2016
 08.02.2017
@@ -3338,6 +3382,19 @@ Adoption
 Entrée en
 vigueur
 01.01.2018
+01.01.2023
+01.01.2023
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2019
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -3345,6 +3402,7 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2011
+01.01.2023
 01.01.2012
 01.01.2018
 01.07.2017
@@ -3362,6 +3420,19 @@ vigueur
 
 Source (ROF depuis 2002)
 2016_050
+2021_147
+2021_147
+2011_107
+2012_016
+2011_107
+2012_016
+2016_050
+2016_050
+2016_050
+2016_050
+2016_050
+2018_045
+2016_050
 2016_050
 2016_050a
 2016_050
@@ -3369,6 +3440,7 @@ Source (ROF depuis 2002)
 2016_050
 2016_050
 2010_004
+2021_147
 2011_085
 2016_050
 2017_010

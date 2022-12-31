@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/220359/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
 
 710.1
 Raumplanungs- und Baugesetz (RPBG)
-vom 02.12.2008 (Fassung in Kraft getreten am 01.01.2019)
+vom 02.12.2008 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung;
@@ -216,6 +216,8 @@ Er wird von einem erläuternden Bericht begleitet.
 4
 Er legt insbesondere fest, wie die Lage und die Grösse der Bauzonen auf
 überkommunaler Ebene koordiniert werden.
+5
+Die kantonale Mobilitätsstrategie im Sinne des Mobilitätsgesetzes wird darin integriert.
 Art. 15
 Kantonales Planungsprogramm
 1
@@ -233,22 +235,22 @@ Grundlagen
 Die Grundlagen beschreiben den Stand und die allgemeinen Ziele der
 Raumplanung gestützt auf die Ziele und Grundsätze des Bundesrechts. Sie
 sind nicht verbindlich.
-Art. 17
-Annahme und Genehmigung
-1
-Ein Bericht zum endgültigen Entwurf des kantonalen Richtplans wird dem
-Grossen Rat zur Information vorgelegt.
+
 5
 
 710.1
 
 Raumplanungs- und Baugesetz
 
-Der Staatsrat nimmt den kantonalen Richtplan an.
-Der kantonale Richtplan wird dem Bundesrat anschliessend zur Genehmigung unterbreitet.
+Art. 17
+Annahme und Genehmigung
+1
+Ein Bericht zum endgültigen Entwurf des kantonalen Richtplans wird dem
+Grossen Rat zur Information vorgelegt.
 2
+Der Staatsrat nimmt den kantonalen Richtplan an.
 3
-
+Der kantonale Richtplan wird dem Bundesrat anschliessend zur Genehmigung unterbreitet.
 Art. 18
 Wirkungen des kantonalen Richtplans
 1
@@ -282,15 +284,15 @@ Bedingungen
 Ein kantonaler Nutzungsplan kann nur erstellt werden, wenn er einem
 kantonalen oder nationalen Interesse entspricht, das in einer Grundlage oder
 in einem Instrument des Bundes anerkannt wird. Die betroffenen Oberamtspersonen und Gemeinden werden vorgängig angehört.
-2
-Die Bestimmungen der Natur- und Landschaftsschutzgesetzgebung über die
-Unterschutzstellung der Biotope bleiben vorbehalten.
-
 6
 
 710.1
 
 Raumplanungs- und Baugesetz
+
+Die Bestimmungen der Natur- und Landschaftsschutzgesetzgebung über die
+Unterschutzstellung der Biotope bleiben vorbehalten.
+2
 
 Art. 22
 Genehmigungsverfahren
@@ -319,39 +321,32 @@ Art. 23
 Aufgaben der Regionalplanung
 1
 Die Regionalplanung hat die Aufgabe:
-a)
-b)
-c)
-d)
-
-die auf regionaler Ebene anzustrebende räumliche Entwicklung festzulegen;
-die Grundlagen und regionalen Planungen auszuarbeiten;
-auf der Grundlage der regionalen Studien Anpassungen des kantonalen
+a) die auf regionaler Ebene anzustrebende räumliche Entwicklung festzulegen;
+b) die Grundlagen und regionalen Planungen auszuarbeiten;
+c) auf der Grundlage der regionalen Studien Anpassungen des kantonalen
 Richtplans vorzuschlagen;
-für eine interregionale Koordination im Bereich der Raumplanung zu
+d) für eine interregionale Koordination im Bereich der Raumplanung zu
 sorgen.
-
 Art. 24
 Planungsregion
 1
 Die Planungsregion ist ein Gebiet, das eine gewisse geografische,
 wirtschaftliche oder kulturelle Einheit darstellt. Sie vereinigt Gemeinden mit
 gemeinsamen Interessen und umfasst mindestens ein regionales oder kantonales Zentrum.
-2
-Eine Gemeinde kann verschiedenen Planungsregionen angehören, soweit
-hinreichende Gründe dies rechtfertigen.
-
 7
 
 710.1
 
 Raumplanungs- und Baugesetz
 
+Eine Gemeinde kann verschiedenen Planungsregionen angehören, soweit
+hinreichende Gründe dies rechtfertigen.
+3
 Die Zugehörigkeit einer oder mehrerer Gemeinden zu einer Planungsregion
 kann auf Antrag einer Gemeinde, der Planungsregion selber oder der angrenzenden Regionen überprüft werden.
 4
 Der Staatsrat legt den Perimeter der Planungsregionen fest.
-3
+2
 
 Art. 25
 Organisation
@@ -385,15 +380,16 @@ Die Agglomerationsprogramme gelten, soweit sie die Raumplanung betreffen, als re
 2
 Bei überwiegenden kantonalen Interessen kann der Staatsrat anstelle der Regionsgemeinschaft das Agglomerationsprogramm ganz oder teilweise selber
 ausarbeiten.
-3
-Der Staatsrat ist zuständig, die Leistungsvereinbarung zum Agglomerationsprogramm zu unterzeichnen. Im Einvernehmen mit der Regionsgemeinschaft
-sorgt er für eine koordinierte und verbindliche Umsetzung dieser Vereinbarung.
 
 8
 
 710.1
 
 Raumplanungs- und Baugesetz
+
+Der Staatsrat ist zuständig, die Leistungsvereinbarung zum Agglomerationsprogramm zu unterzeichnen. Im Einvernehmen mit der Regionsgemeinschaft
+sorgt er für eine koordinierte und verbindliche Umsetzung dieser Vereinbarung.
+3
 
 Art. 28
 Inhalt – Im Allgemeinen
@@ -434,6 +430,13 @@ der Direktion im Hinblick auf dessen Genehmigung zu. Die Statuten der
 Gemeinschaft bestimmen das zur Annahme des Plans zuständige Organ.
 2
 Der Staatsrat genehmigt den regionalen Richtplan.
+
+9
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 32
 Wirkungen des regionalen Richtplans
 1
@@ -443,12 +446,6 @@ verbindlich.
 2
 Die Gemeinden sind verpflichtet, ihren Ortsplan den regionalen Richtplänen
 anzupassen.
-9
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 33
 Gesamtüberprüfung und Änderungen
 1
@@ -481,26 +478,25 @@ Gemeinden koordiniert werden.
 2
 Mehrere Gemeinden können für ihre Gebiete oder Grenzgebiete einen
 gemeindeübergreifenden Richt- oder Zonennutzungsplan erstellen.
+3
 Ist eine Zusammenarbeit zwischen benachbarten Gemeinden nötig und können sie sich nicht verständigen, so können eine oder mehrere Gemeinden die
 Intervention der Oberamtsperson beantragen; diese kann auch von Amtes wegen einschreiten. Kommt keine Einigung zwischen den Gemeinden zustande,
 so überweist die Oberamtsperson die Sache mit ihrer Stellungnahme an die
 Direktion.
-3
-
 Art. 36
 Gemeinderat und Planungskommission
 1
 Der Gemeinderat ist für die Ortsplanung verantwortlich.
-2
-Der Gemeinderat bestellt eine ständige Planungskommission, die ihn bei der
-Ausarbeitung des Ortsplans und dessen Anwendung unterstützt. Die Kommission setzt sich aus mindestens fünf Mitgliedern zusammen, wobei die
-Mehrheit der Mitglieder von der Gemeindeversammlung bzw. vom Generalrat bezeichnet wird.
-
 10
 
 710.1
 
 Raumplanungs- und Baugesetz
+
+Der Gemeinderat bestellt eine ständige Planungskommission, die ihn bei der
+Ausarbeitung des Ortsplans und dessen Anwendung unterstützt. Die Kommission setzt sich aus mindestens fünf Mitgliedern zusammen, wobei die
+Mehrheit der Mitglieder von der Gemeindeversammlung bzw. vom Generalrat bezeichnet wird.
+2
 
 Art. 37
 Information und Mitwirkung
@@ -538,10 +534,6 @@ Definition und Inhalt
 1
 Das Richtplandossier legt die Entwicklungsziele der Gemeinde und deren
 zukünftige territoriale Gestaltung fest.
-2
-Das Richtplandossier besteht aus dem Gemeinderichtplan und dem
-Erschliessungsprogramm. Es wird von einem Bericht begleitet, in dem die
-Gemeinde ihre Zielsetzungen begründet.
 
 11
 
@@ -549,13 +541,18 @@ Gemeinde ihre Zielsetzungen begründet.
 
 Raumplanungs- und Baugesetz
 
+Das Richtplandossier besteht aus dem Gemeinderichtplan und dem
+Erschliessungsprogramm. Es wird von einem Bericht begleitet, in dem die
+Gemeinde ihre Zielsetzungen begründet.
+2
+
 Art. 41
 Gemeinderichtplan
 1
 Der Gemeinderichtplan legt die Ziele mindestens in den Bereichen der Bodennutzung, der Bodenressourcen, der Mobilität, der Landschaften und Geotope und der Energie fest.
 2
-Insbesondere legt dieser Plan das Verkehrsnetz fest, wobei er die bestehenden Verkehrsbelastungen, die von der Gemeinde vorgesehene Entwicklung
-der Mobilität und die entstehenden Umwelteinflüsse berücksichtigt.
+Insbesondere beinhaltet dieser Plan die kommunalen Planungen im Sinne
+der Mobilitätsgesetzgebung.
 Art. 42
 Erschliessungsprogramm
 1
@@ -564,9 +561,9 @@ zur Realisierung der notwendigen Erschliessungseinrichtungen der im Zonennutzung
 geschätzten, auf sie fallenden Kosten und die von ihr festgelegten Prioritäten.
 2
 Das Erschliessungsprogramm:
-a) wird auf der Grundlage des Zonennutzungsplans, der Übersicht über
-den Stand der Erschliessung sowie der Konzepte oder der Pläne über
-die Erschliessung ausgearbeitet;
+a) wird auf der Grundlage des Zonennutzungsplans, der kommunalen Planungen im Sinne des Mobilitätsgesetzes, der Übersicht über den Stand
+der Erschliessung sowie der Konzepte oder der Pläne über die
+Erschliessung ausgearbeitet;
 b) muss mit dem Finanzplan der Gemeinde abgestimmt werden;
 c) berücksichtigt die bauliche Entwicklung auf dem Gemeindegebiet.
 2.4.2.3
@@ -588,15 +585,17 @@ vorsehen.
 Das Waldareal wird durch die Forstgesetzgebung definiert und geschützt.
 4
 Die Flächen ohne Nutzung umfassen die Grundstücke, die nicht einer Nutzung gemäss der vorangehenden Absätze zugeteilt werden können.
-2.4.2.3.1 Bau- und Spezialzonen
-Art. 44
 
-...
 12
 
 710.1
 
 Raumplanungs- und Baugesetz
+
+2.4.2.3.1 Bau- und Spezialzonen
+Art. 44
+
+...
 
 Art. 45
 Projektbezogene Einzonung
@@ -635,15 +634,16 @@ Die Gemeinden und der Staat können das Kaufsrecht nach Absatz 3 subsidiär aus�
 5
 Wenn die von der Behörde erworbenen Grundstücke an Dritte veräussert
 werden, wird ein Rückkaufsrecht zugunsten der Behörde mit einer vertraglichen Pflicht zur Überbauung innert einer festgelegten Frist gebildet.
-6
-Wenn die Grundstücke nicht innerhalb von fünfzehn Jahren ab Rechtskraft
-des Genehmigungsentscheids überbaut und gemäss ihrer Nutzungsbestimmung verwendet werden, überprüft die Gemeinde, ob ihre Belassung in der
-Zone zweckmässig ist.
 13
 
 710.1
 
 Raumplanungs- und Baugesetz
+
+Wenn die Grundstücke nicht innerhalb von fünfzehn Jahren ab Rechtskraft
+des Genehmigungsentscheids überbaut und gemäss ihrer Nutzungsbestimmung verwendet werden, überprüft die Gemeinde, ob ihre Belassung in der
+Zone zweckmässig ist.
+6
 
 Art. 46b Baupflicht – Ausübung des Kaufsrechts
 1
@@ -673,11 +673,6 @@ betroffenen Eigentümerschaft die Auszonung widerrufen und die Wiedereinzonung i
 3
 Die gleichzeitig mit der Auszonung eingezonten Grundstücke gehören so
 lange zu einer Planungszone, als die Auszonung nach Absatz 2 nicht endgültig ist.
-Art. 48
-Verwaltungsrechtliche Verträge
-1
-Die Gemeinde kann mit der Grundeigentümerschaft im Hinblick auf die
-Überbauung von Grundstücken, die sie einzuzonen gedenkt, verwaltungsrechtliche Verträge abschliessen.
 
 14
 
@@ -685,12 +680,16 @@ Die Gemeinde kann mit der Grundeigentümerschaft im Hinblick auf die
 
 Raumplanungs- und Baugesetz
 
+Art. 48
+Verwaltungsrechtliche Verträge
+1
+Die Gemeinde kann mit der Grundeigentümerschaft im Hinblick auf die
+Überbauung von Grundstücken, die sie einzuzonen gedenkt, verwaltungsrechtliche Verträge abschliessen.
+2
 Diese Verträge können die Finanzierungsmodalitäten für die Erschliessung
 der eingezonten Grundstücke festlegen. Sie können ebenfalls ein Kaufsrecht
 zugunsten der Gemeinde vorsehen für den Fall, dass die Grundstücke nach
 Ablauf einer bestimmten Frist nicht überbaut sind.
-2
-
 Art. 49
 Planungsetappen
 1
@@ -724,21 +723,20 @@ Diese Zonen sind für das Wohnen sowie für Dienstleistungs- und mässig
 störende Industrie- und Gewerbebetriebe bestimmt.
 3
 Der Gemeinderat kann den minimalen Wohnanteil in Prozenten festlegen.
-Art. 52
-Mischzonen
-1
-Die Mischzonen sind für Dienstleistungs-, für mässig störende Industrieund Gewerbetätigkeiten sowie für das Wohnen bestimmt.
 15
 
 710.1
 
 Raumplanungs- und Baugesetz
 
+Art. 52
+Mischzonen
+1
+Die Mischzonen sind für Dienstleistungs-, für mässig störende Industrieund Gewerbetätigkeiten sowie für das Wohnen bestimmt.
+2
 Für jede neue Mischzone muss ein Detailbebauungsplan ausgearbeitet werden.
 3
 Der Gemeinderat legt den minimalen Industrie- und Gewerbeanteil in Prozenten fest.
-2
-
 Art. 53
 Wohnzonen
 1
@@ -775,7 +773,6 @@ in den Ortschaften, schützen Aussichtspunkte und ihre charakteristische Erschei
 2
 Es sind nur Bauten und Anlagen zulässig, die mit dem Charakter der Zone
 vereinbar sind.
-
 16
 
 710.1
@@ -956,7 +953,10 @@ Grundeigentümerschaft ausgearbeitet worden ist, ändern oder aufheben, so
 hört sie diese vorgängig an.
 4
 Die Eigentümerschaft muss sich an den Planungs- und Genehmigungskosten beteiligen. Die Artikel 100 ff. sind sinngemäss anwendbar.
-
+5
+Das für die Mobilität zuständige Amt kann eine Verkehrsstudie verlangen,
+wenn aufgrund des Detailbebauungsplans ein Verkehrsanstieg zu erwarten
+ist.
 20
 
 710.1
@@ -1348,7 +1348,7 @@ die Normen für die Ausführung der Arbeiten, namentlich was die Finanzierung, d
 Art. 97
 Feinerschliessung
 1
-In der Regel wird die Feinerschliessung von der betroffenen Grundeigentümerschaft oder von einer Baulandumlegungsgenossenschaft verwirklicht.
+In der Regel wird die Feinerschliessung, mit Ausnahme der Mobilitätsinfrastrukturen, von der betroffenen Grundeigentümerschaft oder von einer Baulandumlegungsgenossenschaft verwirklicht.
 2
 Zahlt die Gemeinde einen Beitrag, so werden der Ansatz und die Bedingungen in den Gemeindevorschriften festgelegt.
 3
@@ -1369,8 +1369,8 @@ Entschädigung durch das Enteignungsgericht festgesetzt.
 Art. 99
 Erschliessungsausführung
 1
-Die Ausführung der Erschliessung untersteht dem Baubewilligungsverfahren. Die Bestimmungen der Spezialgesetzgebung bleiben vorbehalten.
-
+Die Ausführung der Erschliessung, mit Ausnahme der Mobilitätsinfrastrukturen, untersteht dem Baubewilligungsverfahren. Die Bestimmungen der
+Spezialgesetzgebung bleiben vorbehalten.
 29
 
 710.1
@@ -1730,7 +1730,7 @@ Raumplanungs- und Baugesetz
 7.
 8.
 
-Verbindungswege und dazugehörige Plätze, Radwege, Fuss- und Wanderwege, Spazierwege, Parks, öffentliche Plätze und Brunnen;
+Mobilitätsinfrastrukturen, Parks, öffentliche Plätze und Brunnen;
 öffentliche Anlagen für kulturelle Zwecke, Sport- und Erholungsanlagen, Skipisten und Bergbahnen;
 Schiffs- und Bootshäfen;
 unter Schutz gestellte Naturgüter;
@@ -2919,6 +2919,13 @@ Beschluss
 21.06.2018
 21.06.2018
 21.06.2018
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Berührtes Element
 Art. 46 Abs. 3
@@ -2928,6 +2935,13 @@ Art. 47
 Art. 113c Abs. 2, b)
 Art. 178b
 Art. 178c
+Art. 14 Abs. 5
+Art. 41 Abs. 2
+Art. 42 Abs. 2, a)
+Art. 67 Abs. 5
+Art. 97 Abs. 1
+Art. 99 Abs. 1
+Art. 116 Abs. 1, 4.
 
 Änderungstyp
 aufgehoben
@@ -2937,6 +2951,13 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2019
@@ -2946,6 +2967,13 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2018_045
@@ -2955,16 +2983,26 @@ Quelle (ASF seit 2002)
 2018_045
 2018_045
 2018_045
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 
 Inkrafttreten
 01.01.2010
 01.01.2014
 01.01.2018
 01.01.2018
+01.01.2023
 01.01.2014
 01.01.2019
 01.01.2019
 01.01.2014
+01.01.2023
+01.01.2023
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2979,32 +3017,25 @@ Inkrafttreten
 01.01.2014
 01.01.2018
 01.01.2018
+01.01.2023
 01.01.2014
 01.01.2014
 01.01.2018
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2008_154
 2012_084
 2016_050
 2016_050
+2021_147
 2012_084
 2018_045
 2018_045
 2012_084
+2021_147
+2021_147
 2016_050
 2016_050
 2016_050
@@ -3019,22 +3050,12 @@ Quelle (ASF seit 2002)
 2012_084
 2016_050
 2016_050
+2021_147
 2012_084
 2012_084
 2016_050
-2011_107
-2012_016
-2011_107
-2012_016
-2016_050
-2016_050
-2016_050
-2016_050
-2016_050
-2018_045
-2016_050
-2016_050
-2016_050a
+2021_147
+2021_147
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3042,10 +3063,13 @@ Erlass
 Art. 9
 Art. 10
 Art. 14
+Art. 14 Abs. 5
 Art. 21
 Art. 22a
 Art. 25 Abs. 1
 Art. 41
+Art. 41 Abs. 2
+Art. 42 Abs. 2, a)
 Abschnitt 2.4.2.3.1
 Art. 44
 Art. 45
@@ -3060,30 +3084,23 @@ Art. 47
 Art. 59
 Art. 63a
 Art. 64
+Art. 67 Abs. 5
 Art. 72
 Art. 75
 Art. 83
-Art. 103
-Art. 103
-Art. 108
-Art. 108
-Abschnitt 2.7
-Abschnitt 2.7.1
-Art. 113a
-Art. 113b
-Art. 113c
-Art. 113c Abs. 2, b)
-Art. 113d
-Art. 113e
-Art. 113e
+Art. 97 Abs. 1
+Art. 99 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+eingefügt
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3100,21 +3117,11 @@ Titel geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
 geändert
 
 Beschluss
@@ -3122,10 +3129,13 @@ Beschluss
 12.09.2012
 15.03.2016
 15.03.2016
+05.11.2021
 12.09.2012
 21.06.2018
 21.06.2018
 12.09.2012
+05.11.2021
+05.11.2021
 15.03.2016
 15.03.2016
 15.03.2016
@@ -3140,22 +3150,12 @@ Beschluss
 12.09.2012
 15.03.2016
 15.03.2016
+05.11.2021
 12.09.2012
 12.09.2012
 15.03.2016
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-15.03.2016
-15.03.2016
-15.03.2016
-15.03.2016
-15.03.2016
-21.06.2018
-15.03.2016
-15.03.2016
-06.05.2016
+05.11.2021
+05.11.2021
 
 60
 
@@ -3163,11 +3163,25 @@ Beschluss
 
 Raumplanungs- und Baugesetz
 Berührtes Element
+Art. 103
+Art. 103
+Art. 108
+Art. 108
+Abschnitt 2.7
+Abschnitt 2.7.1
+Art. 113a
+Art. 113b
+Art. 113c
+Art. 113c Abs. 2, b)
+Art. 113d
+Art. 113e
+Art. 113e
 Art. 113f
 Art. 113g
 Art. 113h
 Abschnitt 2.7.2
 Art. 116
+Art. 116 Abs. 1, 4.
 Art. 129
 Art. 131
 Art. 135a
@@ -3184,10 +3198,24 @@ Art. 178c
 Art. A1-1
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3205,11 +3233,25 @@ eingefügt
 geändert
 
 Beschluss
+08.09.2011
+10.02.2012
+08.09.2011
+10.02.2012
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+21.06.2018
+15.03.2016
+15.03.2016
+06.05.2016
 15.03.2016
 15.03.2016
 15.03.2016
 15.03.2016
 18.12.2009
+05.11.2021
 09.09.2011
 15.03.2016
 08.02.2017
@@ -3228,11 +3270,25 @@ Beschluss
 61
 
 Inkrafttreten
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2019
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2011
+01.01.2023
 01.01.2012
 01.01.2018
 01.07.2017
@@ -3249,11 +3305,25 @@ Inkrafttreten
 01.07.2013
 
 Quelle (ASF seit 2002)
+2011_107
+2012_016
+2011_107
+2012_016
+2016_050
+2016_050
+2016_050
+2016_050
+2016_050
+2018_045
+2016_050
+2016_050
+2016_050a
 2016_050
 2016_050
 2016_050
 2016_050
 2010_004
+2021_147
 2011_085
 2016_050
 2017_010
