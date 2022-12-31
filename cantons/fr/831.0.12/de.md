@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/220197/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 831.0.12
 Verordnung über die Richtsätze für die Bemessung der
 materiellen Hilfe nach dem Sozialhilfegesetz
-vom 02.05.2006 (Fassung in Kraft getreten am 01.01.2017)
+vom 02.05.2006 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 22a des Sozialhilfegesetzes vom 14. November 1991
@@ -67,45 +67,45 @@ Monatliche Pauschale je Person (gerundet)
 
 1 Person
 
-Fr. 986
+Fr. 997
 
 1,00
 
-Fr. 986
+Fr. 997
 
 2 Personen
 
-Fr. 1'509
+Fr. 1'525
 
 1,53
 
-Fr. 755
+Fr. 763
 
 3 Personen
 
-Fr. 1'834
+Fr. 1'854
 
 1,86
 
-Fr. 611
+Fr. 618
 
 4 Personen
 
-Fr. 2'110
+Fr. 2'134
 
 2,14
 
-Fr. 528
+Fr. 533
 
 5 Personen
 
-Fr. 2'386
+Fr. 2'413
 
 2,42
 
-Fr. 477
+Fr. 483
 
-je weitere Person + Fr. 200
+je weitere Person + Fr. 202
 
 Art. 3
 1
@@ -277,6 +277,24 @@ Beschluss
 04.07.2016
 04.07.2016
 23.08.2016
+14.11.2022
+14.11.2022
+
+14.11.2022
+
+14.11.2022
+
+14.11.2022
+
+14.11.2022
+
+14.11.2022
+
+14.11.2022
+
+14.11.2022
+
+14.11.2022
 
 Berührtes Element
 Erlass
@@ -289,6 +307,25 @@ Art. 3
 Art. 4
 Art. 10
 Art. 6
+Art. 2 Abs. 1, Tabelle, "1 Person" / "Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "1 Person" / "Monatliche Pauschale je
+Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "2 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "2 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "3 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "3 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "4 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "4 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "5 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "5 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
 
 Änderungstyp
 Grunderlass
@@ -301,6 +338,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 Inkrafttreten
 01.01.2007
@@ -313,6 +351,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2023
 
 Quelle (ASF seit 2002)
 2006_034
@@ -325,36 +364,211 @@ Quelle (ASF seit 2002)
 2016_098
 2016_098
 2016_104
+2022_114
 
-Inkrafttreten
-01.01.2007
-01.01.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2014
-01.01.2006
-01.01.2014
+geändert
 
-Quelle (ASF seit 2002)
-2006_034
-2011_068
-2016_098
-2016_098
-2016_098
-2016_104
-2016_098
-2013_067
-2006_034
-2013_067
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+geändert
+
+01.01.2023
+
+2022_114
+
+7
+
+831.0.12
+
+Sozialhilfe, Bemessung der materiellen Hilfe – V
+Beschluss
+14.11.2022
+
+Berührtes Element
+Änderungstyp
+Art. 2 Abs. 1, Tabel- geändert
+le, "je weitere Person"
+/ "Monatliche
+Pauschale"
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2023
+2022_114
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 2
 Art. 2
+Art. 2 Abs. 1, Tabelle, "1 Person" / "Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "1 Person" / "Monatliche Pauschale je
+Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "2 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "2 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "3 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "3 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "4 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "4 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
+Art. 2 Abs. 1, Tabelle, "5 Personen" /
+"Monatliche Pauschale"
+Art. 2 Abs. 1, Tabelle, "5 Personen" /
+"Monatliche Pauschale je Person (gerundet)"
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+
+Beschluss
+02.05.2006
+16.08.2011
+04.07.2016
+14.11.2022
+
+Inkrafttreten
+01.01.2007
+01.01.2012
+01.01.2017
+01.01.2023
+
+Quelle (ASF seit 2002)
+2006_034
+2011_068
+2016_098
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+geändert
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+8
+
+831.0.12
+
+Sozialhilfe, Bemessung der materiellen Hilfe – V
+Berührtes Element
+Art. 2 Abs. 1, Tabelle, "je weitere Person"
+/ "Monatliche
+Pauschale"
 Art. 3
 Art. 4
 Art. 6
@@ -364,9 +578,15 @@ Art. 15
 Art. 15
 
 Änderungstyp
-Grunderlass
 geändert
-geändert
+
+Beschluss
+14.11.2022
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2023
+2022_114
+
 geändert
 geändert
 aufgehoben
@@ -375,10 +595,6 @@ geändert
 eingefügt
 geändert
 
-Beschluss
-02.05.2006
-16.08.2011
-04.07.2016
 04.07.2016
 04.07.2016
 23.08.2016
@@ -387,4 +603,20 @@ Beschluss
 02.05.2006
 27.08.2013
 
-7
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2006
+01.01.2014
+
+9
+
+2016_098
+2016_098
+2016_104
+2016_098
+2013_067
+2006_034
+2013_067

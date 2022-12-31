@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/220197/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 831.0.12
 Ordonnance fixant les normes de calcul de l'aide matérielle
 de la loi sur l'aide sociale
-du 02.05.2006 (version entrée en vigueur le 01.01.2017)
+du 02.05.2006 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 22a de la loi du 14 novembre 1991 sur l'aide sociale (LASoc);
@@ -58,57 +58,57 @@ personnes faisant ménage commun.
 Art. 2
 1
 Les montants forfaitaires mensuels pour l'entretien sont les suivants:
-Nombre de personnes dans le ménage
+Nombre de personnes
+dans le ménage
 
-Forfait par mois Echelle d'équivalence:
-coefficient
+Forfait par mois Echelle d'équivalence: coefficient
 
 Forfait par mois par
 personne (arrondi)
 
 1 personne
 
-Fr. 986
+Fr. 997
 
 1,00
 
-Fr. 986
+Fr. 997
 
 2 personnes
 
-Fr. 1'509
+Fr. 1'525
 
 1,53
 
-Fr. 755
+Fr. 763
 
 3 personnes
 
-Fr. 1'834
+Fr. 1'854
 
 1,86
 
-Fr. 611
+Fr. 618
 
 4 personnes
 
-Fr. 2'110
+Fr. 2'134
 
 2,14
 
-Fr. 528
+Fr. 533
 
 5 personnes
 
-Fr. 2'386
+Fr. 2'413
 
 2,42
 
-Fr. 477
+Fr. 483
 
 par personne supplémentaire
 
-+ Fr. 200
++ Fr. 202
 
 Art. 3
 1
@@ -292,6 +292,7 @@ Elément touché
 04.07.2016
 04.07.2016
 23.08.2016
+14.11.2022
 
 Acte
 Art. 15
@@ -303,6 +304,45 @@ Art. 3
 Art. 4
 Art. 10
 Art. 6
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"par personne supplémentaire" / "Forfait
+par mois"
+
+14.11.2022
+
+14.11.2022
+14.11.2022
+
+14.11.2022
+14.11.2022
+
+14.11.2022
+14.11.2022
+
+14.11.2022
+14.11.2022
+
+14.11.2022
 
 Type de
 modification
@@ -316,6 +356,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 
 Entrée en
 vigueur
@@ -329,23 +370,71 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2023
 
 Source (ROF depuis 2002)
 
-Entrée en
-vigueur
-01.01.2007
-01.01.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2014
-01.01.2006
-01.01.2014
+modifié
 
-Source (ROF depuis 2002)
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+modifié
+
+01.01.2023
+
+2022_114
+
+7
 
 2006_034
 2006_034
@@ -357,12 +446,39 @@ Source (ROF depuis 2002)
 2016_098
 2016_098
 2016_104
+2022_114
 
+831.0.12
+
+Aide sociale, calcul de l'aide matérielle – O
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2
 Art. 2
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"par personne supplémentaire" / "Forfait
+par mois"
 Art. 3
 Art. 4
 Art. 6
@@ -377,6 +493,104 @@ acte de base
 modifié
 modifié
 modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+02.05.2006
+16.08.2011
+04.07.2016
+14.11.2022
+
+Entrée en
+vigueur
+01.01.2007
+01.01.2012
+01.01.2017
+01.01.2023
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
 modifié
 abrogé
 modifié
@@ -384,10 +598,6 @@ modifié
 introduit
 modifié
 
-Adoption
-02.05.2006
-16.08.2011
-04.07.2016
 04.07.2016
 04.07.2016
 23.08.2016
@@ -396,11 +606,14 @@ Adoption
 02.05.2006
 27.08.2013
 
-7
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2006
+01.01.2014
 
-2006_034
-2011_068
-2016_098
 2016_098
 2016_098
 2016_104
@@ -408,3 +621,10 @@ Adoption
 2013_067
 2006_034
 2013_067
+
+8
+
+2006_034
+2011_068
+2016_098
+2022_114
