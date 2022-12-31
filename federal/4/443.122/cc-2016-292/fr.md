@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Ordonnance du DFI du 21 avril 2016 sur les mesures d'encouragement de la présence internationale de la cinématographie suisse et les mesures compensatoires MEDIA (OPICin)"
 short: "OPICin"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-292-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-292-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les mesures d’encouragement de la présence internati
 
 (OPICin)
 
-du 21 avril 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 avril 2016 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -31,17 +31,18 @@ arrête:
 La présente ordonnance définit les conditions et la procédure d’octroi:
 
 - a. des aides financières allouées aux mesures d’encouragement de la présence internationale de la cinématographie suisse;
-- b. des aides financières allouées au secteur cinématographique suisse en compensation de la non-participation au programme MEDIA de l’Union européenne et dans la perspective de la réintégration de la Suisse à ce programme (mesures compensatoires MEDIA).
+- b. des aides financières allouées au secteur cinématographique suisse en compensation de la non-participation au programme MEDIA de l’Union européenne et dans la perspective de la réintégration de la Suisse à ce programme (mesures compensatoires MEDIA);
+- c.[^3] des aides financières allouées aux mesures d’encouragement en faveur du codéveloppement de coproductions entre la Suisse et l’étranger placées sous la responsabilité d’un producteur étranger.
 
 ###### Art. 2 Pays participant au programme MEDIA
 
-<sup>1</sup> Au sens de la présente ordonnance, les pays participant au programme MEDIA sont les États parties au sous-programme MEDIA conformément au règlement (UE) n<sup>o</sup> 1295/2013[^3].
+<sup>1</sup> Au sens de la présente ordonnance, les pays participant au programme MEDIA sont les États parties au sous-programme MEDIA conformément au règlement (UE) n<sup>o</sup> 1295/2013[^4].
 
 <sup>2</sup> L’Office fédéral de la culture (OFC) publie et actualise une liste des pays participant au programme MEDIA.
 
 ###### Art. 3 Rapport avec l’ordonnance sur l’encouragement du cinéma
 
-<sup>1</sup> Les aides financières au sens de la présente ordonnance complètent les aides financières fixées dans l’ordonnance du DFI du 21 avril 2016 sur l’encouragement du cinéma (OECin)[^4] pour autant que le cumul des mesures d’encouragement ne soit pas exclu.
+<sup>1</sup> Les aides financières au sens de la présente ordonnance complètent les aides financières fixées dans l’ordonnance du DFI du 21 avril 2016 sur l’encouragement du cinéma (OECin)[^5] pour autant que le cumul des mesures d’encouragement ne soit pas exclu.
 
 <sup>2</sup> Les dispositions de l’OECin sur les conditions générales d’encouragement, la coordination des instruments d’encouragement, les bases de calcul et les dispositions générales relatives à la procédure sont applicables pour autant que la présente ordonnance n’en dispose pas autrement.
 
@@ -59,11 +60,11 @@ La présence internationale de la cinématographie suisse peut être encouragée
 - b. la participation de cinéastes suisses et de leurs films à d’importants festivals de films internationaux, à des marchés cinématographiques et à des remises de distinctions;
 - c. la formation continue de cinéastes suisses .
 
-<sup>2</sup> Les objectifs et les indicateurs servant à évaluer les instruments d’encouragement sont fixés dans les annexes 1 et 2.[^5]
+<sup>2</sup> Les objectifs et les indicateurs servant à évaluer les instruments d’encouragement sont fixés dans les annexes 1 et 2.[^6]
 
 ###### Art. 5 Compétence
 
-<sup>1</sup> L’Office fédéral de la culture est compétent pour l’octroi des aides financières dans le cadre des mesures d’encouragement de la présence internationale de la création cinématographique suisse.[^6]
+<sup>1</sup> L’Office fédéral de la culture est compétent pour l’octroi des aides financières dans le cadre des mesures d’encouragement de la présence internationale de la création cinématographique suisse.[^7]
 
 <sup>2</sup>
 
@@ -93,12 +94,12 @@ Peut déposer une demande d’aide financière à la distribution à l’étrang
 
 Des aides financières peuvent être allouées pour des films de fiction, des films documentaires et des films d’animation de 60 minutes au moins:
 
-- a.[^7] dont la première projection publique en Suisse ne remonte pas à plus de 24 mois;
+- a.[^8] dont la première projection publique en Suisse ne remonte pas à plus de 24 mois;
 - b. qui ont été réalisés en tant que film suisse ou coproduction avec l’étranger reconnue avec réalisateur suisse et sous la responsabilité d’une entreprise de production suisse;
-- c.[^8] qui sont destinés à une première exploitation en salle de cinéma ou à la distribution sur une plateforme numérique, et
+- c.[^9] qui sont destinés à une première exploitation en salle de cinéma ou à la distribution sur une plateforme numérique, et
 - d. qui n’ont pas accès aux mesures de soutien à la distribution du programme MEDIA de l’Union européenne.
 
-###### Art. 8[^9] Coûts imputables
+###### Art. 8[^10] Coûts imputables
 
 Sont imputables les coûts des rubriques budgétaires suivantes, pour autant qu’ils ne soient pas engendrés plus de 3 mois avant ni plus de 12 mois après le dépôt de la demande:
 
@@ -109,7 +110,7 @@ Sont imputables les coûts des rubriques budgétaires suivantes, pour autant qu�
 - e. les copies ou les supports numériques ainsi que l’encodage ou le transcodage;
 - f. le doublage et le sous-titrage.
 
-###### Art. 9[^10] Critères d’encouragement et pondération
+###### Art. 9[^11] Critères d’encouragement et pondération
 
 <sup>1</sup> La demande doit faire état des différents critères d’encouragement et comporter des indications y relatives.
 
@@ -132,13 +133,13 @@ Les projets obtiennent à chaque fois 5 points additionnels:
 
 <sup>4</sup> Les projets atteignant au minimum 75 points peuvent bénéficier d’un soutien. Les demandes sont approuvées d’après la date du dépôt de la demande.
 
-###### Art. 10[^11] Dépôt de la demande et évaluation
+###### Art. 10[^12] Dépôt de la demande et évaluation
 
 <sup>1</sup> La demande doit être déposée au plus tard deux mois avant la sortie du film en salle ou la publication sur la plateforme.
 
 <sup>2</sup> S’il n’a pas les connaissances nécessaires en la matière, l’OFC fait examiner les demandes par des experts qui connaissent les marchés d’exploitation dans le pays concerné.
 
-###### Art. 10a[^12] Procédure en cas d’exportation dans plusieurs pays
+###### Art. 10a[^13] Procédure en cas d’exportation dans plusieurs pays
 
 <sup>1</sup> S’il est démontré que les droits pour la sortie en salle d’un film ont été vendus dans au moins cinq pays, dont au moins un pays européen ayant une forte production cinématographique, comme l’Allemagne, la France, la Grande-Bretagne, l’Italie ou l’Espagne, il n’est pas effectué de pondération selon l’art. 9, al. 2, let. a et b, et 3. La demande peut bénéficier d’un soutien si elle obtient au moins 30 points pour les autres critères (art. 9, al. 2, let. c à e).
 
@@ -146,9 +147,9 @@ Les projets obtiennent à chaque fois 5 points additionnels:
 
 ###### Art. 11 Calcul des aides financières
 
-L’aide financière ne peut dépasser 50 % des coûts imputables. L’OFC publie annuellement, dans le cadre du plan de répartition, les montants maxima ainsi que la clé de réduction.
+L’aide financière ne peut dépasser 50 % des coûts imputables. L’OFC publie annuellement, dans le cadre du plan de répartition, les montants maximaux[^14] ainsi que la clé de réduction.
 
-###### Art. 12[^13] Modalités de versement
+###### Art. 12[^15] Modalités de versement
 
 <sup>1</sup> Le versement de la première tranche se fait lorsque la sortie en salle est assurée et que la preuve du financement résiduel a été apportée. Elle se monte à 50 % de la contribution accordée. En ce qui concerne l’encouragement à l’exportation dans plusieurs pays au sens de l’art. 10*a*, la première tranche se monte à 35 % de la contribution maximale déterminante.
 
@@ -179,13 +180,13 @@ Des aides financières peuvent être allouées pour:
 - a. des long métrages de fiction, documentaires et d’animation qui sont conçus pour une première exploitation en salle ou à des festivals;
 - b. des courts métrages.
 
-<sup>2</sup> Les films suisses et les coproductions reconnues entre la Suisse et l’étranger peuvent bénéficier d’un soutien.[^14]
+<sup>2</sup> Les films suisses et les coproductions reconnues entre la Suisse et l’étranger peuvent bénéficier d’un soutien.[^16]
 
-###### Art. 15[^15] Manifestations pouvant bénéficier d’un soutien
+###### Art. 15[^17] Manifestations pouvant bénéficier d’un soutien
 
-L’OFC publie une liste des festivals de films, des marchés cinématographiques et des remises de distinctions internationaux importants auxquels des aides financières peuvent être allouées ainsi que les montants maxima ou forfaitaires applicables pour les manifestations et les sections.
+L’OFC publie une liste des festivals de films, des marchés cinématographiques et des remises de distinctions internationaux importants auxquels des aides financières peuvent être allouées ainsi que les montants maximaux ou forfaitaires applicables pour les manifestations et les sections.
 
-###### Art. 16[^16] Coûts imputables
+###### Art. 16[^18] Coûts imputables
 
 <sup>1</sup>
 
@@ -198,7 +199,7 @@ Sont imputables les coûts des rubriques budgétaires suivantes:
 
 <sup>2</sup> En ce qui concerne les frais de repas et d’hébergement visés à l’al. 1, let. c, les valeurs indicatives applicables au personnel du Département fédéral des affaires étrangères sont déterminantes.
 
-###### Art. 16a[^17] Calcul de l’aide financière
+###### Art. 16a[^19] Calcul de l’aide financière
 
 <sup>1</sup> L’aide financière ne peut dépasser 70 % des coûts imputables.
 
@@ -215,11 +216,11 @@ La demande se compose des documents suivants:
 - a. du formulaire de demande;
 - b. de l’invitation au festival;
 - c. des filmographies des participants;
-- d.[^18] d’un budget, lorsque l’aide financière n’est pas calculée de manière forfaitaire.
+- d.[^20] d’un budget, lorsque l’aide financière n’est pas calculée de manière forfaitaire.
 
-<sup>3</sup> Les demandes sont traitées en fonction de la date de réception des demandes. Le versement de l’aide financière se fait dans le cadre des crédits ouverts.[^19]
+<sup>3</sup> Les demandes sont traitées en fonction de la date de réception des demandes. Le versement de l’aide financière se fait dans le cadre des crédits ouverts.[^21]
 
-###### Art. 18[^20] Modalités de versement
+###### Art. 18[^22] Modalités de versement
 
 <sup>1</sup> Les forfaits pour les participations à des festivals jusqu’à 3000 francs sont versés lorsque que les pièces justificatives ont été fournies. Au plus tard deux mois après la participation, un bref rapport doit être présenté.
 
@@ -237,7 +238,7 @@ Peuvent déposer une demande d’aide financière pour une formation continue le
 
 ###### Art. 20 Formations continues pouvant bénéficier d’un soutien
 
-<sup>1</sup> Des aides financières ne peuvent être allouées que pour la participation à des programmes internationaux de formation continue cofinancés par le programme MEDIA de l’Union européenne ou par l’OFC en vertu de la section 6, ou qui ont été cofinancés au cours des trois ans précédant le dépôt de la demande.[^21]
+<sup>1</sup> Des aides financières ne peuvent être allouées que pour la participation à des programmes internationaux de formation continue cofinancés par le programme MEDIA de l’Union européenne ou par l’OFC en vertu de la section 6, ou qui ont été cofinancés au cours des trois ans précédant le dépôt de la demande.[^23]
 
 <sup>2</sup>
 
@@ -252,7 +253,7 @@ Des aides financières peuvent être allouées pour la participation à des prog
 
 ###### Art. 21 Coûts imputables
 
-Pour autant qu’ils atteignent en tout 1500 francs, les coûts des rubriques budgétaires suivantes sont imputables:[^22]
+Pour autant qu’ils atteignent en tout 1500 francs, les coûts des rubriques budgétaires suivantes sont imputables:[^24]
 
 - a. frais de cours ou d’écolage;
 - b. frais de voyage et coûts supplémentaires pour le séjour à l’étranger;
@@ -270,7 +271,7 @@ L’octroi d’une aide financière se fait sur la base des critères suivants:
 
 <sup>2</sup> Les demandes sont allouées dans le cadre des crédits ouverts et en fonction de la date de réception des demandes.
 
-<sup>3</sup> Une seule formation continue est subventionnée par année et par personne.[^23]
+<sup>3</sup> Une seule formation continue est subventionnée par année et par personne.[^25]
 
 ###### Art. 23 Dépôt de la demande
 
@@ -290,9 +291,9 @@ La demande se compose des documents suivants:
 
 <sup>1</sup> Les aides financières ne peuvent pas dépasser 50 % des coûts imputables.
 
-<sup>2</sup> Le montant maximum est de 15 000 francs par formation continue.[^24]
+<sup>2</sup> Le montant maximal[^26] est de 15 000 francs par formation continue.[^27]
 
-###### Art. 25[^25] Modalités de versement
+###### Art. 25[^28] Modalités de versement
 
 <sup>1</sup> Les aides financières inférieures à 4000 francs sont versées au terme de la formation continue si le décompte et un rapport final sont présentés. Les diplômes, les confirmations de participation et tout document attestant du travail fourni doivent être joints spontanément.
 
@@ -319,21 +320,21 @@ Peuvent être allouées dans le cadre du crédit ouvert et au titre des mesures 
 - d. des aides financières destinées à des projets de formation continue au niveau de l’EEE ou au niveau international;
 - e. des aides financières destinées à faciliter l’accès au marché de cinéastes européens et de leurs œuvres;
 - f. des aides financières à des festivals de films qui présentent des films européens;
-- g.[^26] des aides financières destinées à la collaboration à des projets européens et à des réseaux de médiation cinématographique, notamment à un public jeune.
+- g.[^29] des aides financières destinées à la collaboration à des projets européens et à des réseaux de médiation cinématographique, notamment à un public jeune.
 
-<sup>2</sup> Les objectifs et les indicateurs servant à évaluer les mesures d’encouragement sont fixés dans les annexes 1 et 3.[^27]
+<sup>2</sup> Les objectifs et les indicateurs servant à évaluer les mesures d’encouragement sont fixés dans les annexes 1 et 3.[^30]
 
 ###### Art. 27 Subsidiarité des mesures compensatoires MEDIA
 
 <sup>1</sup> Les aides financières au sens des mesures compensatoires MEDIA ne sont accordées que si le projet concerné ne reçoit aucun soutien du programme MEDIA.
 
-<sup>2</sup> S’il apparaît qu’un projet peut recevoir un subside du programme MEDIA, ou qu’une demande n’a pas été déposée alors que le projet aurait pu recevoir un tel subside, le versement des aides financières annoncées au sens de la présente ordonnance peut être refusé et le remboursement des sommes déjà versées exigé.[^28]
+<sup>2</sup> S’il apparaît qu’un projet peut recevoir un subside du programme MEDIA, ou qu’une demande n’a pas été déposée alors que le projet aurait pu recevoir un tel subside, le versement des aides financières annoncées au sens de la présente ordonnance peut être refusé et le remboursement des sommes déjà versées exigé.[^31]
 
 ###### Art. 28 Compétences
 
 <sup>1</sup> L’OFC est compétent pour l’octroi des aides financières au titre des mesures compensatoires MEDIA.
 
-<sup>2</sup> S’il n’a pas les connaissances nécessaires en la matière, l’OFC peut faire examiner les demandes pour les mesures compensatoires MEDIA par des personnes qui travaillent en qualité d’experts pour le programme MEDIA ou qui disposent d’une expérience internationale comparable et qui connaissent les exigences et la pratique propres aux domaines spécifiques soutenus par ce programme.[^29]
+<sup>2</sup> S’il n’a pas les connaissances nécessaires en la matière, l’OFC peut faire examiner les demandes pour les mesures compensatoires MEDIA par des personnes qui travaillent en qualité d’experts pour le programme MEDIA ou qui disposent d’une expérience internationale comparable et qui connaissent les exigences et la pratique propres aux domaines spécifiques soutenus par ce programme.[^32]
 
 <sup>3</sup>
 
@@ -354,7 +355,7 @@ Toute entreprise de production suisse indépendante peut déposer une demande d�
 
 - a. exerce ses activités principales dans la réalisation de films;
 - b. peut justifier d’une existence de 12 mois au moins au moment du dépôt de sa demande et fournit les documents le prouvant;
-- c.[^30]
+- c.[^33]
   a produit, au cours des cinq années civiles précédant l’année du dépôt de la demande, une œuvre au moins qui:
   - 1. remplit les critères de l’aide au développement de projets individuels, et
   - 2. a été exploitée commercialement au cours des trois années civiles précédant l’année du dépôt de la demande dans au moins un pays en dehors de la Suisse;
@@ -365,7 +366,13 @@ Toute entreprise de production suisse indépendante peut déposer une demande d�
 
 <sup>1</sup> Peuvent être soutenus des projets qui pourront selon toute vraisemblance être reconnus en tant que films suisses ou en tant que coproductions entre la Suisse et l’étranger.
 
-<sup>2</sup> Les projets coproduits doivent, à l’initiative et sous la responsabilité de l’entreprise de production suisse qui dépose la demande, être conçus et développés avec une ou plusieurs entreprises de production issues de pays qui ont ratifié la Convention européenne du 2 octobre 1992 sur la coproduction cinématographique[^31] ou la Convention du Conseil de l’Europe du 30 janvier 2017 sur la coproduction cinématographique[^32].[^33]
+<sup>2</sup>
+
+Les projets coproduits doivent, à l’initiative et sous la responsabilité de l’entreprise de production suisse qui dépose la demande, être conçus et développés avec une ou plusieurs entreprises de production issues de pays qui ont:
+
+- a. ratifié la Convention européenne du 2 octobre 1992 sur la coproduction cinématographique[^34];
+- b. ratifié la Convention du Conseil de l’Europe du 30 janvier 2017 sur la coproduction cinématographique[^35], ou
+- c. conclu un accord de coproduction avec la Suisse.[^36]
 
 <sup>3</sup>
 
@@ -377,16 +384,16 @@ Des aides financières peuvent être accordées pour:
   - 1. films de fiction: 90 minutes,
   - 2. films d’animation: 24 minutes,
   - 3. films documentaires de création: 50 minutes;
-- c.[^34] des projets audiovisuels non linéaires, si les éléments narratifs utilisés sont comparables à ceux des projets de films du genre concerné; il n’est pas imposé de durée minimale pour de tels projets.
+- c.[^37] des projets audiovisuels non linéaires, si les éléments narratifs utilisés sont comparables à ceux des projets de films du genre concerné; il n’est pas imposé de durée minimale pour de tels projets.
 
-<sup>4</sup> Le tournage ne peut commencer que 8 mois au plus tôt après le dépôt de la demande. Des exceptions peuvent être autorisées pour des projets de films documentaires, notamment s’il est nécessaire de tourner pour capturer des événements uniques qui ne se répéteront pas ou pour obtenir des déclarations de protagonistes qui ne pourront plus être obtenues par la suite.[^35]
+<sup>4</sup> Le tournage ne peut commencer que 8 mois au plus tôt après le dépôt de la demande. Des exceptions peuvent être autorisées pour des projets de films documentaires, notamment s’il est nécessaire de tourner pour capturer des événements uniques qui ne se répéteront pas ou pour obtenir des déclarations de protagonistes qui ne pourront plus être obtenues par la suite.[^38]
 
 <sup>5</sup>
 
 Aucune aide financière ne peut être allouée pour les projets suivants:
 
 - a. les émissions en direct, jeux télévisés, talk-shows et reality shows;
-- a<sup>bis</sup>.[^36] les vidéos de musique, les jeux vidéo et les livres interactifs;
+- a<sup>bis</sup>.[^39] les vidéos de musique, les jeux vidéo et les livres interactifs;
 - b. les émissions d’information, toute forme de reportage, qu’il concerne les voyages, la nature, les paysages ou les animaux, ainsi que les feuilletons documentaires;
 - c. les films réalisés sur commande, les films publicitaires, les films ayant essentiellement un but didactique et les films qui portent atteinte à la dignité humaine, sont discriminants, glorifient ou minimisent la violence ou ont un caractère pornographique (art. 16 LCin);
 - d. les projets qui, après un premier refus, n’ont pas été remaniés sur les points essentiels;
@@ -400,9 +407,9 @@ Si un projet cumule des instruments de soutien de l’OFC, il convient d’annex
 
 ###### Art. 32 Coûts imputables
 
-Sont imputables les coûts prévus du développement de projet générés à partir du dépôt de la demande jusqu’au début du tournage pour les rubriques budgétaires suivantes:[^37]
+Sont imputables les coûts prévus du développement de projet générés à partir du dépôt de la demande jusqu’au début du tournage pour les rubriques budgétaires suivantes:[^40]
 
-- a.[^38] acquisition des droits d’auteur;
+- a.[^41] acquisition des droits d’auteur, coûts déjà occasionnés et payés dans les douze mois qui ont précédé le dépôt de la demande inclus;
 - b. recherches;
 - c. écriture du scénario (du traitement à la version définitive);
 - d. coûts préliminaires liés à l’attribution des postes importants dans l’équipe et le cast;
@@ -413,7 +420,7 @@ Sont imputables les coûts prévus du développement de projet générés à par
 - i. production du traitement vidéo ou du film pilote;
 - j. 7 % au plus de frais généraux, pour autant que les dépenses correspondantes ne soient pas budgétées séparément.
 
-###### Art. 33[^39] Critères d’encouragement et pondération
+###### Art. 33[^42] Critères d’encouragement et pondération
 
 <sup>1</sup> La demande doit faire état des différents critères d’encouragement et comporter des indications y relatives.
 
@@ -426,17 +433,17 @@ Sont imputables les coûts prévus du développement de projet générés à par
 | Qualité de la stratégie de diffusion et de marketing aux niveaux européen et international | 25 |
 | Qualité de la stratégie de financement et faisabilité du projet | 10 |
 
-<sup>3</sup> Les projets atteignant au minimum 70 points peuvent bénéficier d’un soutien. Ils obtiennent 5 points additionnels lorsqu’il s’agit d’un projet destiné à un public de moins de 16 ans et 5 points lorsqu’il s’agit d’un projet conçu comme coproduction avec l’étranger et qui dispose, au moment du dépôt de la demande, d’un précontrat avec une société de production indépendante issue d’un pays qui a ratifié la Convention européenne du 2 octobre 1992 sur la coproduction cinématographique[^40] ou la Convention du Conseil de l’Europe du 30 janvier 2017 sur la coproduction cinématographique[^41]. Aucun point additionnel n’est attribué aux projets de films d’animation qui s’adressent à un public de moins de 16 ans.
+<sup>3</sup> Les projets atteignant au minimum 70 points peuvent bénéficier d’un soutien. Ils obtiennent 5 points additionnels lorsqu’il s’agit d’un projet destiné à un public de moins de 16 ans et 5 points lorsqu’il s’agit d’un projet conçu comme coproduction avec l’étranger et qui dispose, au moment du dépôt de la demande, d’un précontrat avec une société de production indépendante issue d’un pays qui a ratifié la Convention européenne du 2 octobre 1992 sur la coproduction cinématographique[^43] ou la Convention du Conseil de l’Europe du 30 janvier 2017 sur la coproduction cinématographique[^44]. Aucun point additionnel n’est attribué aux projets de films d’animation qui s’adressent à un public de moins de 16 ans.
 
 <sup>4</sup> Si les projets pouvant bénéficier d’un soutien excèdent les crédits disponibles à l’échéance de dépôt des demandes, le soutien va aux projets comptant le plus grand nombre de points.
 
 ###### Art. 34 Calcul des aides financières
 
-<sup>1</sup> Au total, la part de la Confédération ne peut dépasser 70 % des coûts imputables.[^42]
+<sup>1</sup> Au total, la part de la Confédération ne peut dépasser 70 % des coûts imputables.[^45]
 
 <sup>2</sup>
 
-Pour l’encouragement de projets individuels dans le cadre de la mesure compensatoire MEDIA « Développement d’œuvres audiovisuelles avec un potentiel européen», les montants maxima sont les suivants:
+Pour l’encouragement de projets individuels dans le cadre de la mesure compensatoire MEDIA « Développement d’œuvres audiovisuelles avec un potentiel européen», les montants maximaux sont les suivants:
 
 - a. pour les films d’animation: 60 000 francs;
 - b. pour les films documentaires: 33 000 francs;
@@ -444,15 +451,15 @@ Pour l’encouragement de projets individuels dans le cadre de la mesure compens
   pour les films de fiction:
   - 1. avec un budget de production jusqu’à 1,65 million de francs: 33 000 francs,
   - 2. avec un budget de production de plus de 1,65 million de francs: 55 000 francs,
-- d. pour les séries: 60 000 francs.[^43]
+- d. pour les séries: 60 000 francs.[^46]
 
 ###### Art. 35 Modalités de versement
 
-<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %.[^44]
+<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %.[^47]
 
 <sup>2</sup> La deuxième tranche est versée après présentation du décompte de projet et d’un bref rapport sur l’état d’avancement et les étapes suivantes du projet.
 
-<sup>3</sup> Si le décompte de projet n’est pas présenté dans les 18 mois suivant le versement de la première tranche, un rapport et un décompte intermédiaires doivent être fournis spontanément. Une prolongation de 6 mois peut être accordée dans des cas motivés.[^45]
+<sup>3</sup> Si le décompte de projet n’est pas présenté dans les 18 mois suivant le versement de la première tranche, un rapport et un décompte intermédiaires doivent être fournis spontanément. Une prolongation de 6 mois peut être accordée dans des cas motivés.[^48]
 
 ## Section 3 Développement d’œuvres audiovisuelles ayant un potentiel européen: encouragement d’un ensemble de projets
 
@@ -475,13 +482,13 @@ Toute entreprise de production suisse indépendante peut déposer une demande d�
 
 <sup>2</sup> Les projets devront pouvoir, selon toute vraisemblance, être reconnus en tant que films suisses ou en tant que coproductions entre la Suisse et l’étranger.
 
-<sup>3</sup> La majorité des projets doivent être développés et conçus avec une ou plusieurs entreprises de production issues de pays qui ont ratifié la Convention européenne du 2 octobre 1992 sur la coproduction cinématographique[^46] ou la Convention du Conseil de l’Europe du 30 janvier 2017 sur la coproduction cinématographique[^47].[^48]
+<sup>3</sup> La majorité des projets doivent être développés et conçus avec une ou plusieurs entreprises de production issues de pays qui ont ratifié la Convention européenne du 2 octobre 1992 sur la coproduction cinématographique[^49] ou la Convention du Conseil de l’Europe du 30 janvier 2017 sur la coproduction cinématographique[^50].[^51]
 
 ###### Art. 38 Projets pouvant bénéficier d’un soutien
 
 Les projets qui composent l’ensemble doivent pouvoir bénéficier d’un soutien au sens de l’art. 30.
 
-###### Art. 39[^49] Coûts imputables
+###### Art. 39[^52] Coûts imputables
 
 Sont imputables les coûts prévus du développement de projet générés à partir du dépôt de la demande jusqu’au début du tournage pour les rubriques budgétaires visées à l’art. 32.
 
@@ -496,7 +503,7 @@ Sont imputables les coûts prévus du développement de projet générés à par
 | Qualité de la démarche visant à développer l’ensemble de projets aux niveaux européen et international ainsi que capacité d’innovation de l’entreprise de production |  | 30 |
 | Qualité du contenu de l’ensemble de projets, cohérence de la stratégie de développement |  | 15 |
 | Potentiel d’exploitation aux niveaux européen et international <br>et qualité de la stratégie de diffusion et de marketing |  | 35 |
-| Faisabilité de l’ensemble de projets ainsi que qualité et dimension <br>européenne de la stratégie de financement |  | 20.[^50] |
+| Faisabilité de l’ensemble de projets ainsi que qualité et dimension <br>européenne de la stratégie de financement |  | 20.[^53] |
 
 <sup>3</sup> Des ensembles de projets atteignant au minimum 70 points peuvent recevoir un soutien.
 
@@ -510,19 +517,19 @@ Les aides financières annoncées pour un ensemble de projets ou des projets con
 
 <sup>1</sup> Au total, la part de la Confédération ne peut pas dépasser 70 % des coûts imputables.
 
-<sup>2</sup> Les montants maxima par film sont précisés à l’art. 34 et sont cumulés; les aides financières à un ensemble de projets se montent à un maximum de 220 000 francs.
+<sup>2</sup> Les montants maximaux par film sont précisés à l’art. 34 et sont cumulés; les aides financières à un ensemble de projets se montent à un maximum de 220 000 francs.
 
 ###### Art. 43 Modalités de versement
 
-<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre de tous les projets d’un ensemble est assurée et que la preuve de leur financement a été apportée. La première tranche se monte au maximum à 65 %.[^51]
+<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre de tous les projets d’un ensemble est assurée et que la preuve de leur financement a été apportée. La première tranche se monte au maximum à 65 %.[^54]
 
-<sup>2</sup> La deuxième tranche se monte au maximum à 25 % de la contribution et peut être versée au plus tôt après 12 mois sur présentation d’un rapport intermédiaire et d’un décompte intermédiaire qui attestent que les coûts vont être engagés de façon imminente.[^52]
+<sup>2</sup> La deuxième tranche se monte au maximum à 25 % de la contribution et peut être versée au plus tôt après 12 mois sur présentation d’un rapport intermédiaire et d’un décompte intermédiaire qui attestent que les coûts vont être engagés de façon imminente.[^55]
 
-<sup>3</sup> Dans les cas où un décompte pour un ensemble de projets ne peut pas être fourni dans les 30 mois suivant le paiement de la première tranche, un rapport intermédiaire ainsi qu’un décompte intermédiaire doivent être fournis spontanément. Une prolongation de 6 mois peut être accordée dans des cas motivés.[^53]
+<sup>3</sup> Dans les cas où un décompte pour un ensemble de projets ne peut pas être fourni dans les 30 mois suivant le paiement de la première tranche, un rapport intermédiaire ainsi qu’un décompte intermédiaire doivent être fournis spontanément. Une prolongation de 6 mois peut être accordée dans des cas motivés.[^56]
 
 <sup>4</sup> L’OFC doit être immédiatement informé si un ou plusieurs projets d’un ensemble ne peuvent pas être développés comme indiqué dans la demande de paiement.
 
-<sup>5</sup> La dernière tranche est versée suite à la remise du décompte de l’ensemble de projets. Le décompte doit être vérifié par une personne ou une société fiduciaire agréée au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^54].
+<sup>5</sup> La dernière tranche est versée suite à la remise du décompte de l’ensemble de projets. Le décompte doit être vérifié par une personne ou une société fiduciaire agréée au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^57].
 
 ## Section 4 Aides financières de l’aide sélective pour la distribution en Suisse de films européens
 
@@ -539,38 +546,38 @@ Des aides financières peuvent être accordées à des longs métrages de fictio
 - a. qui ont été réalisés pour une part prépondérante par une entreprise de production d’un pays participant au programme MEDIA;
 - b. à la réalisation duquel des collaborateurs techniques et artistiques ressortissants de pays participant au programme MEDIA ont pris une part essentielle;
 - c. qui ont été terminés au cours des trois années civiles précédant le dépôt de la demande;
-- d.[^55] qui peuvent justifier avoir été vendus pour une sortie en salle dans au moins six pays participant au programme MEDIA, parmi lesquels doivent figurer au moins deux pays ayant une production cinématographique moyenne ou forte, comme la France, l’Allemagne, la Grande-Bretagne, l’Italie l’Espagne, l’Autriche, la Belgique, la Pologne ou les Pays-Bas, et au moins deux pays ayant une faible capacité de production, et
+- d.[^58] qui peuvent justifier avoir été vendus, hors de leur pays de production, pour une sortie en salle dans au moins six pays participant au programme MEDIA, parmi lesquels doivent figurer au moins deux pays ayant une production cinématographique moyenne ou forte, comme la France, l’Allemagne, la Grande-Bretagne, l’Italie, l’Espagne, l’Autriche, la Belgique, la Pologne ou les Pays-Bas, et au moins deux pays ayant une faible capacité de production, et
 - e. pour lesquels un encouragement à la distribution au sens de la présente ordonnance a été refusé une fois au plus.
 
 <sup>2</sup> La proportion des collaborateurs au sens de l’al. 1, let. b, est considérée comme essentielle si plus de la moitié des points possibles selon le tableau ci-dessous est atteinte:
 
-| Fonction | Points |
-|---|---|
-| Réalisation | 3 |
-| Scénario | 3 |
-| Musique/composition | 1 |
-| Rôle principal | 2 |
-| Second rôle principal | 2 |
-| Troisième rôle principal | 2 |
-| Décors | 1 |
-| Photographie | 1 |
-| Montage | 1 |
-| Son | 1 |
-| Lieu de tournage | 1 |
-| Laboratoire/postproduction | 1 |
+| **Fonction** Film de fiction et documentaire | Film d’animation | **Points** |
+|---|---|---|
+| Réalisation | 3 |  |
+| Scénario | 3 |  |
+| Musique/composition | 1 |  |
+| Rôle principal | *Storyboard* | 2 |
+| Second rôle principal | *Character Design* | 2 |
+| Troisième rôle principal | Supervision | 2 |
+| Décors | Direction artistique | 1 |
+| Photographie | Direction technique | 1 |
+| Montage | 1 |  |
+| Son | 1 |  |
+| Lieu de tournage | Studio | 1 |
+| Laboratoire/postproduction | 1 .[^59] |  |
 
 <sup>3</sup>
 
 Aucune aide financière n’est allouée:
 
-- a.[^56] à des films suisses, ni à des coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse;
-- b.[^57] à des films dont les coûts de réalisation sont supérieurs à 16 millions de francs et qui proviennent de pays participant au programme MEDIA;
+- a.[^60] à des films suisses, ni à des coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse;
+- b.[^61] à des films dont les coûts de réalisation sont supérieurs à 16 millions de francs et qui proviennent de pays participant au programme MEDIA;
 - c. à des films dont la sortie en salle en Suisse a eu lieu plus de deux mois avant le dépôt de la demande ou n’aura lieu qu’après le délai suivant de dépôt des demandes;
 - d. à des enregistrements en direct ni à des enregistrements de spectacles tels que des opéras et des concerts;
 - e. à des films réalisés sur commande, à des films publicitaires, à des films ayant essentiellement un but didactique ni à des films qui portent atteinte à la dignité humaine, sont discriminants, glorifient ou minimisent la violence ou ont un caractère pornographique (art. 16 LCin);
-- f.[^58] à des films pour lesquels des bonifications de l’aide à la distribution liée au succès au sens de la présente ordonnance ont été réinvesties dans des activités de promotion ou dans l’acquisition de copies, sauf si l’argent a été réinvesti sous forme de garanties minimales ou dans des coproductions;
-- g.[^59] ...
-- h.[^60] à des films dont la distribution a été soutenue par le fonds du Conseil de l’Europe «EURIMAGES»[^61] si la part de financement de la Confédération additionnée à la part de financement du fonds «EURIMAGES» dépasse 50 % des coûts de distribution;
+- f.[^62] à des films pour lesquels des bonifications de l’aide à la distribution liée au succès au sens de la présente ordonnance ont été réinvesties dans des activités de promotion ou dans l’acquisition de copies, sauf si l’argent a été réinvesti sous forme de garanties minimales ou dans des coproductions;
+- g.[^63] ...
+- h.[^64] à des films dont la distribution a été soutenue par le fonds du Conseil de l’Europe «EURIMAGES»[^65] si la part de financement de la Confédération additionnée à la part de financement du fonds «EURIMAGES» dépasse 50 % des coûts de distribution;
 - i. à des films dont l’aide à la distribution au sens de la présente ordonnance a été refusée deux fois.
 
 ###### Art. 46 Coûts imputables
@@ -580,10 +587,10 @@ Sont imputables les coûts des rubriques budgétaires suivantes:
 - a. matériel promotionnel;
 - b. achat de surfaces publicitaires;
 - c. autres coûts de promotion;
-- d.[^62] frais de matériel tels que copies, Digital Cinema Package (DCP) et encodage;
-- e.[^63] synchronisation, sous-titrage et audiodescription.
+- d.[^66] frais de matériel tels que copies, Digital Cinema Package (DCP) et encodage;
+- e.[^67] synchronisation, sous-titrage et audiodescription.
 
-###### Art. 47[^64] Critères de soutien et pondération
+###### Art. 47[^68] Critères de soutien et pondération
 
 <sup>1</sup>
 
@@ -608,7 +615,7 @@ Il existe deux catégories de films en fonction de leurs coûts de réalisation:
 
 <sup>1</sup> L’aide financière ne peut se monter qu’à 50 % au maximum des coûts imputables.
 
-<sup>2</sup> L’aide financière est fixée sur la base du nombre d’écrans. Les montants maxima sont les suivants:
+<sup>2</sup> L’aide financière est fixée sur la base du nombre d’écrans. Les montants maximaux sont les suivants:
 
 | Nombre d’écrans | Contributions maximales en francs |
 |---|---|
@@ -617,17 +624,17 @@ Il existe deux catégories de films en fonction de leurs coûts de réalisation:
 | 15 à 24 | 25 000 |
 | 25 à 39 | 30 000 |
 | 40 à 59 | 40 000 |
-| 60 à 99 | 60 000.[^65] |
+| 60 à 99 | 60 000.[^69] |
 
 <sup>3</sup> Un seul écran est compté par cinéma.
 
-<sup>4</sup> Le film doit au minimum justifier de quatre séances par semaine et par écran. Ne sont prises en compte que les séances dans des salles enregistrées, à des prix d’entrée normaux.[^66]
+<sup>4</sup> Le film doit au minimum justifier de quatre séances par semaine et par écran. Ne sont prises en compte que les séances dans des salles enregistrées, à des prix d’entrée normaux.[^70]
 
 <sup>5</sup> Est déterminant pour le calcul de la contribution le nombre d’écrans sur lesquels le film a passé pendant la semaine où il a été projeté sur le plus grand nombre d’écrans. Si le lancement dans les salles se fait dans plusieurs régions linguistiques en l’espace de 12 mois, les semaines où le film a passé sur le plus grand nombre d’écrans sont retenues séparément pour chaque région linguistique avant d’être additionnées.
 
 ###### Art. 49 Modalités de versement
 
-<sup>1</sup> La première tranche est versée une fois la sortie en salle confirmée et pour autant que la preuve du financement résiduel ait été apportée. Elle se monte au maximum à 60 %.[^67]
+<sup>1</sup> La première tranche est versée une fois la sortie en salle confirmée et pour autant que la preuve du financement résiduel ait été apportée. Elle se monte au maximum à 60 %.[^71]
 
 <sup>2</sup> Si la sortie dans les salles est renvoyée à une date postérieure au prochain délai de dépôt des demandes, l’aide financière annoncée est caduque. Une nouvelle demande peut être déposée au prochain délai.
 
@@ -649,15 +656,15 @@ Des aides à la distribution liées au succès peuvent être accordées à des l
 - b. à la réalisation duquel des collaborateurs techniques et artistiques ressortissants de pays participant au programme MEDIA ont pris une part essentielle;
 - c. qui ont été terminés au cours des trois années civiles précédant l’année de comptabilisation des entrées de cinéma.
 
-<sup>2</sup> La proportion de collaborateurs au sens l’al. 1, let. b, est considérée comme essentielle si plus de la moitié des points possibles selon le tableau figurant à l’art. 45, al. 2, est atteinte.
+<sup>2</sup> La proportion de collaborateurs au sens de l’al. 1, let. b, est considérée comme essentielle si plus de la moitié des points possibles selon le tableau figurant à l’art. 45, al. 2, est atteinte.[^72]
 
 <sup>3</sup>
 
-Ne sont pas éligibles à l’aide à la distribution liée au succès:[^68]
+Ne sont pas éligibles à l’aide à la distribution liée au succès:[^73]
 
 - a. les enregistrements en direct ni les enregistrements de spectacles tels que des opéras et des concerts;
 - b. les films réalisés sur commande, les films publicitaires, les films ayant essentiellement un but didactique ni les films qui portent atteinte à la dignité humaine, sont discriminant, glorifient ou minimisent la violence ou ont un caractère pornographiques (art. 16 LCin);
-- c.[^69] les films suisses, ni les coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse.
+- c.[^74] les films suisses, ni les coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse.
 
 ###### Art. 52 Calcul des bonifications
 
@@ -665,15 +672,15 @@ Ne sont pas éligibles à l’aide à la distribution liée au succès:[^68]
 
 <sup>2</sup> Les entrées au Liechtenstein sont inclues dans le calcul des bonifications si elles sont justifiées, et s’il est prouvé que le distributeur suisse détient les droits pour le Liechtenstein.
 
-<sup>3</sup> 200 000 entrées par film au maximum peuvent être prises en compte.
+<sup>3</sup> 100 000 entrées par film au maximum peuvent être prises en compte.[^75]
 
 <sup>4</sup> Selon le pays d’origine du film, les montants suivants sont appliqués:
 
-| Pays d’origine | Montant de base par entrée (en francs) | 1 à 25 000 entrées (150 % du montant de base, en francs) | 25 001 à 100 000 entrées (100 % du montant de base, en francs) | 100 001 à 200 000 entrées (35 % du montant de base, en francs) |
-|---|---|---|---|---|
-| France, Grande‑Bretagne | 0,50 | 0,75 | 0,50 | 0,17 |
-| Allemagne, Italie, Espagne | 0,65 | 0,98 | 0,65 | 0,22 |
-| Autres pays participant à MEDIA | 0,90 | 1,35 | 0,90 | 0,31.[^70] |
+| Pays d’origine | Montant de base par entrée (en francs) | 1 à 25 000 entrées (150 % du montant de base, en francs) | 25 001 à 100 000 entrées (100 % du montant de base, en francs) |
+|---|---|---|---|
+| France, Grande‑Bretagne | 0,65 | 1,00 | 0,65 |
+| Allemagne, Italie, Espagne | 0,85 | 1,30 | 0,85 |
+| Autres pays participant à MEDIA | 1,15 | 1,70 | 1,15 .[^76] |
 
 <sup>5</sup> Si le montant total de toutes les bonifications pour l’année civile excède les moyens disponibles, les bonifications sont réduites proportionnellement.
 
@@ -691,7 +698,7 @@ Les bonifications issues de l’aide liée au succès à la distribution selon l
 - b. des options sur des droits cinématographiques ou l’acquisition de droits cinématographiques sur des films étrangers de pays participant au programme MEDIA (minimum garanti);
 - c. les coûts de promotion de films étrangers de pays participant au programme MEDIA.
 
-<sup>2</sup> Les bonifications ne peuvent être réinvesties dans la promotion de films dont la distribution est soutenue dans le cadre de l’aide sélective à la distribution de l’OFC prévue dans la présente ordonnance ou en vertu des art. 7, al. 2, let. e, ou 14*a*, let. a et b, OECin[^71].[^72]
+<sup>2</sup> Les bonifications ne peuvent être réinvesties dans la promotion de films dont la distribution est soutenue dans le cadre de l’aide sélective à la distribution de l’OFC prévue dans la présente ordonnance ou en vertu des art. 7, al. 2, let. e, ou 14*a*, let. a et b, OECin[^77].[^78]
 
 <sup>3</sup>
 
@@ -700,13 +707,13 @@ Sont imputables pour le réinvestissement:
 - a. les coûts supérieurs à 5000 francs et ayant été payés après la fin de l’année civile déterminante pour le calcul des bonifications, et
 - b. les engagements pour un montant supérieur à 5000 francs et ayant été contractés après la fin de l’année civile déterminante pour le calcul des bonifications.
 
-<sup>4</sup> La bonification doit être réinvestie dans le délai de 12 mois mentionné dans la notification du montant de la bonification.[^73]
+<sup>4</sup> La bonification doit être réinvestie dans le délai de 12 mois mentionné dans la notification du montant de la bonification.[^79]
 
-###### Art. 54[^74] Part maximale du réinvestissement sur les coûts imputables
+###### Art. 54[^80] Part maximale du réinvestissement sur les coûts imputables
 
 Le réinvestissement des bonifications ne doit pas dépasser 60 % des coûts imputables.
 
-###### Art. 55[^75] Modalités de versement et échéance de la bonification
+###### Art. 55[^81] Modalités de versement et échéance de la bonification
 
 <sup>1</sup> Si la demande de réinvestissement ne parvient pas à l’OFC dans le délai de réinvestissement, la bonification devient caduque.
 
@@ -728,8 +735,8 @@ Peut déposer une demande d’aide financière pour des projets de formation con
 
 Des aides financières peuvent être accordées pour:
 
-- a.[^76] des projets de formation continue qui contribuent à ce que les cinéastes y participant visent une perspective européenne ou internationale dans leur travail;
-- b.[^77]
+- a.[^82] des projets de formation continue qui contribuent à ce que les cinéastes y participant visent une perspective européenne ou internationale dans leur travail;
+- b.[^83]
   des projets de formation continue dans les domaines suivants:
   - 1. augmentation de l’accès au public, écriture de scénarios, formes de récit innovantes, marketing, distribution, diffusion et exploitation,
   - 2. gestion financière et économique avec un accent particulier mis sur la facilitation de l’accès aux financements,
@@ -752,7 +759,7 @@ Des aides financières peuvent être accordées pour:
 
 ###### Art. 58 Conditions particulières en cas de cumul des instruments de soutien
 
-Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon l’OECin[^78], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
+Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon l’OECin[^84], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
 
 ###### Art. 59 Coûts imputables
 
@@ -767,7 +774,7 @@ Sont imputables:
 
 <sup>2</sup> Un budget séparé doit être présenté pour chaque projet faisant l’objet d’une demande.
 
-###### Art. 60[^79] Critères d’encouragement et pondération
+###### Art. 60[^85] Critères d’encouragement et pondération
 
 <sup>1</sup> La demande doit faire état des différents critères d’encouragement et comporter des indications y relatives.
 
@@ -790,9 +797,9 @@ Sont imputables:
 
 <sup>2</sup> La part totale des aides fédérales ne peut excéder 80 % des coûts imputables.
 
-###### Art. 62[^80] Modalités de versement
+###### Art. 62[^86] Modalités de versement
 
-<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre du projet est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %; pour les projets qui s’étendent sur plus d’une année, ces 70 % sont répartis en plusieurs tranches conformément au besoin de financement.[^81]
+<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre du projet est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %; pour les projets qui s’étendent sur plus d’une année, ces 70 % sont répartis en plusieurs tranches conformément au besoin de financement.[^87]
 
 <sup>2</sup> La dernière tranche est versée après présentation du décompte et d’un rapport final.
 
@@ -805,7 +812,7 @@ Peut déposer une demande d’aide financière pour l’accès facilité au marc
 - a. appartenant majoritairement à des personnes domiciliées en Suisse, et
 - b. dont les cadres sont domiciliés en Suisse.
 
-###### Art. 64[^82] Projets et mesures pouvant bénéficier d’un soutien
+###### Art. 64[^88] Projets et mesures pouvant bénéficier d’un soutien
 
 <sup>1</sup>
 
@@ -825,13 +832,13 @@ Aucune aide financière ne peut être allouée à:
 
 ###### Art. 65 Conditions particulière en cas de cumul des instruments de soutien
 
-Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon l’OECin[^83], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
+Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon l’OECin[^89], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
 
 ###### Art. 66 Coûts imputables
 
 <sup>1</sup>
 
-Sont imputables les coûts suivants:[^84]
+Sont imputables les coûts suivants:[^90]
 
 - a. au maximum 40 % des coûts de personnel totaux du projet;
 - b. coûts d’adjudication de mandats à des tiers;
@@ -839,7 +846,7 @@ Sont imputables les coûts suivants:[^84]
 
 <sup>2</sup> Un budget séparé doit être présenté pour chaque projet faisant l’objet d’une demande.
 
-###### Art. 67[^85] Critères d’encouragement et pondération
+###### Art. 67[^91] Critères d’encouragement et pondération
 
 <sup>1</sup> La demande doit faire état des différents critères d’encouragement et comporter des indications y relatives.
 
@@ -874,9 +881,9 @@ Sont imputables les coûts suivants:[^84]
 
 L’aide financière ne peut excéder 60 % des coûts imputables.
 
-###### Art. 69[^86] Modalités de versement
+###### Art. 69[^92] Modalités de versement
 
-<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %; pour les projets qui s’étendent sur plus d’une année, ces 70 % sont répartis en plusieurs tranches conformément au besoin de financement.[^87]
+<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %; pour les projets qui s’étendent sur plus d’une année, ces 70 % sont répartis en plusieurs tranches conformément au besoin de financement.[^93]
 
 <sup>2</sup> La dernière tranche est versée après présentation du décompte de projet et d’un rapport final.
 
@@ -889,13 +896,13 @@ Peut déposer une demande d’aide financière pour l’aide à la programmation
 - a. appartenant majoritairement à des personnes domiciliées en Suisse, et
 - b. dont les cadres sont domiciliés en Suisse.
 
-###### Art. 71[^88] Projets et mesures pouvant bénéficier d’un soutien
+###### Art. 71[^94] Projets et mesures pouvant bénéficier d’un soutien
 
 <sup>1</sup>
 
 Des aides financières peuvent être accordées pour des festivals de films dont la programmation répond aux exigences suivantes:
 
-- a.[^89] au moins 50 % des films figurant dans le catalogue du festival ou au moins 100 films de long métrage ou 400 films de court métrage proviennent de pays participant au programme MEDIA ou de Suisse;
+- a.[^95] au moins 50 % des films figurant dans le catalogue du festival ou au moins 100 films de long métrage ou 400 films de court métrage proviennent de pays participant au programme MEDIA ou de Suisse;
 - b. 50 % au maximum des films visés à la let. a ont été réalisés pour une part prépondérante par une entreprise de production suisse;
 - c. les films figurant dans le catalogue du festival proviennent d’au moins 14 pays participant au programme MEDIA et de Suisse.
 
@@ -908,7 +915,7 @@ Aucune aide financière n’est allouée aux festivals qui:
 
 ###### Art. 72 Conditions particulières en cas de cumul des instruments de soutien
 
-Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon l’OECin[^90], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
+Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon l’OECin[^96], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
 
 ###### Art. 73 Coûts imputables
 
@@ -943,7 +950,7 @@ Les coûts suivants ne sont pas imputables:
 
 <sup>4</sup> Un budget séparé doit être présenté pour chaque projet faisant l’objet d’une demande d’aide financière.
 
-###### Art. 74[^91] Critères d’encouragement et pondération
+###### Art. 74[^97] Critères d’encouragement et pondération
 
 <sup>1</sup> La demande doit faire état des différents critères d’encouragement et comporter des indications y relatives.
 
@@ -960,7 +967,7 @@ Les coûts suivants ne sont pas imputables:
 
 <sup>4</sup> Si les projets pouvant bénéficier d’un soutien excèdent les crédits disponibles à l’échéance de dépôt des demandes, le soutien va aux projets comptant le plus grand nombre de points.
 
-###### Art. 75[^92] Calcul de l’aide financière
+###### Art. 75[^98] Calcul de l’aide financière
 
 <sup>1</sup> L’aide financière ne peut pas dépasser 60 % des coûts imputables. Les contributions maximales suivantes sont prévues par édition du festival:
 
@@ -986,11 +993,11 @@ Les coûts suivants ne sont pas imputables:
 
 ###### Art. 76 Modalités de versement
 
-<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %.[^93]
+<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %.[^99]
 
 <sup>2</sup> La deuxième tranche est versée après présentation du décompte et d’un rapport final.
 
-## Section 9[^94] Encouragement de la collaboration européenne en matière de médiation cinématographique
+## Section 9[^100] Encouragement de la collaboration européenne en matière de médiation cinématographique
 
 ###### Art. 76a Conditions à remplir par l’organisation requérante
 
@@ -1033,7 +1040,7 @@ Aucune aide financière n’est allouée:
 
 ###### Art. 76c Conditions particulières en cas de cumul des instruments d’encouragement
 
-Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon la présente ordonnance ou l’OECin[^95], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
+Si un projet ou une organisation requérante bénéficie également d’aides financières de l’OFC selon la présente ordonnance ou l’OECin[^101], il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du projet au sens de la présente ordonnance.
 
 ###### Art. 76d Coûts imputables
 
@@ -1072,19 +1079,145 @@ Sont imputables:
 
 ###### Art. 76g Modalités de versement
 
-<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre du projet est assurée, notamment lorsqu’un éventuel financement par le biais du programme MEDIA de l’Union européenne a été confirmé et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %; pour les projets qui s’étendent sur plus de deux ans, ces 70 % sont répartis en plusieurs tranches conformément au besoin de financement.[^96]
+<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre du projet est assurée, notamment lorsqu’un éventuel financement par le biais du programme MEDIA de l’Union européenne a été confirmé et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %; pour les projets qui s’étendent sur plus de deux ans, ces 70 % sont répartis en plusieurs tranches conformément au besoin de financement.[^102]
 
 <sup>2</sup> La dernière tranche est versée après présentation du décompte et d’un rapport final.
 
+# Chapitre 3a[^103] Encouragement du codéveloppement de coproductions entre la Suisse et l’étranger placées sous la responsabilité d’un coproducteur étranger
+
+###### Art. 76h Compétence
+
+<sup>1</sup> L’OFC est compétent pour l’octroi des aides financières au sens du présent chapitre.
+
+<sup>2</sup> S’il n’a pas les connaissances nécessaires en la matière, l’OFC peut faire examiner les demandes par des experts qui disposent de compétences spécialisées dans la production du genre de film concerné et d’une expérience internationale en rapport.
+
+<sup>3</sup>
+
+Les tâches suivantes sont assignées à l’association «Creative Europe – MEDIA Desk Suisse»:
+
+- a. informer la branche cinématographique de la mesure d’encouragement en faveur du codéveloppement de coproductions entre la Suisse et l’étranger prévue par le présent chapitre;
+- b. recevoir les demandes d’aide financière et les soumettre à un examen préliminaire;
+- c. organiser les expertises;
+- d. faire un examen préliminaire des décomptes et vérifier que les obligations découlant du droit des subventions ont été respectées.
+
+<sup>4</sup> L’étendue des tâches, l’indemnité ainsi que les modalités de la collaboration et du contrôle exercé par l’État sont réglées dans la convention de prestations passée entre l’association «Creative Europe – MEDIA Desk Suisse» et l’OFC (art. 28, al. 4).
+
+###### Art. 76i Instrument d’encouragement
+
+Le codéveloppement de coproductions entre la Suisse et l’étranger placées sous la responsabilité d’un coproducteur étranger peut être encouragé par des aides financières de l’aide sélective.
+
+###### Art. 76j Conditions à remplir par l’entreprise requérante
+
+Toute entreprise de production suisse indépendante peut déposer une demande d’aide financière de l’aide sélective pour le codéveloppement d’un projet si elle remplit les conditions suivantes:
+
+- a. elle exerce ses activités principales dans la réalisation de films;
+- b. elle peut justifier d’une existence de 36 mois au moins au moment du dépôt de sa demande et fournit les documents le prouvant;
+- c. elle a assumé, au cours des cinq années civiles précédant l’année de dépôt de la demande, la responsabilité d’au moins un film en tant que coproduction entre la Suisse et l’étranger ayant été exploité commercialement dans au moins un pays en dehors de la Suisse;
+- d. elle a conclu un *Dealmemo* portant sur le projet à soutenir avec une entreprise de production étrangère qui est indépendante par rapport à elle et qui assume la responsabilité dudit projet, et répondant aux conditions d’un accord de coproduction conclu par la Suisse.
+
+###### Art. 76k Projets pouvant bénéficier d’un soutien
+
+<sup>1</sup>
+
+Peuvent bénéficier d’un soutien les projets:
+
+- a. qui pourront selon toute vraisemblance être reconnus en tant que coproductions entre la Suisse et l’étranger;
+- b. dont il est prouvé que le développement est financé à plus de 50 % dans le pays du producteur responsable.
+
+<sup>2</sup>
+
+Des aides financières peuvent être accordées pour:
+
+- a. des projets de films de cinéma d’une durée de 60 minutes au moins;
+- b.
+  des projets de films de télévision ou des projets audiovisuels prévus pour une première exploitation numérique ayant la durée minimale suivante:
+  - 1. films de fiction: 90 minutes,
+  - 2. films d’animation: 24 minutes,
+  - 3. films documentaires de création: 50 minutes,
+  - 4. séries: 90 minutes au total ;
+- c. des projets audiovisuels non linéaires, si les éléments narratifs utilisés sont comparables à ceux des projets de films du genre concerné; il n’est pas imposé de durée minimale pour de tels projets.
+
+<sup>3</sup> Le tournage ne peut commencer que huit mois au plus tôt après le dépôt de la demande. Des exceptions peuvent être autorisées sur demande pour des projets de films documentaires, notamment s’il est nécessaire de tourner pour capturer des événements uniques qui ne se répéteront pas ou pour obtenir des déclarations de protagonistes qui ne pourront plus être obtenues par la suite.
+
+<sup>4</sup>
+
+Aucune aide financière ne peut être allouée pour les projets suivants:
+
+- a. les émissions en direct, les jeux télévisés, les talk-shows et les reality shows;
+- b. les vidéos de musique, les jeux vidéo et les livres interactifs;
+- c. les émissions d’information, toute forme de reportage, qu’il concerne les voyages, la nature, les paysages ou les animaux, ainsi que les feuilletons documentaires;
+- d. les films réalisés sur commande, les films publicitaires, les films ayant essentiellement un but didactique et les films qui portent atteinte à la dignité humaine, sont discriminants, glorifient ou minimisent la violence ou ont un caractère pornographique (art. 16 LCin);
+- e. les projets pour lesquels des demandes d’aide financière pour un codéveloppement ont déjà été refusées;
+- f. les projets pour lesquels une autre demande d’aide financière pour le développement de projet au sens de la présente ordonnance ou de l’OECin[^104] est possible;
+- g. les projets pour lesquels l’OFC a émis une déclaration d’intention à la réalisation, et les projets dans lesquels des bonifications de l’aide liée au succès ont déjà été réinvesties pour la réalisation;
+- h. les projets pour lesquels l’OFC a refusé deux fois une aide sélective à la réalisation.
+
+###### Art. 76l Conditions particulières en cas de cumul des instruments de soutien
+
+Si un projet cumule des instruments de soutien de l’OFC, notamment l’aide sélective à l’écriture de scénarios ou le réinvestissement de bonifications de l’aide liée au succès dans le traitement ou l’écriture de scénarios, il convient d’annexer un budget global et un plan de financement global au budget et au plan de financement du codéveloppement de projet demandé au sens de la présente ordonnance, si les coûts préliminaires ne sont pas encore décomptés au moment du dépôt de la demande ou ne le seront pas avant le versement de l’aide financière.
+
+###### Art. 76m Coûts imputables
+
+Sont imputables les coûts prévus du codéveloppement de projet générés à partir du dépôt de la demande jusqu’au début du tournage pour les rubriques budgétaires suivantes:
+
+- a. acquisition des droits d’auteur, pour autant qu’ils soient nécessaires au développement du projet effectué par l’entreprise de production requérante;
+- b. recherches menées en Suisse;
+- c. écriture du scénario (du traitement à la version définitive);
+- d. honoraires du producteur et frais de déplacement à hauteur de 15 % au plus du budget;
+- e. 7 % au plus des frais généraux, pour autant que les dépenses correspondantes ne soient pas budgétées séparément.
+
+###### Art. 76n Critères d’encouragement et pondération
+
+<sup>1</sup> La demande doit faire état des différents critères d’encouragement et comporter des indications y relatives.
+
+<sup>2</sup> La pondération des critères se fait à l’aide du tableau suivant:
+
+| Critères | Points |
+|---|---|
+| Qualité du projet et potentiel d’atteindre son public en Suisse et à l’international | 40 |
+| Qualité et cohérence de la stratégie de codéveloppement | 35 |
+| Proportion de collaborateurs suisses et lien thématique ou organisationnel avec la Suisse | 20 |
+| Réciprocité entre les pays de coproduction dans le cadre des accords de coproduction respectifs | 5 |
+
+<sup>3</sup>
+
+Les projets atteignant au minimum 70 points peuvent bénéficier d’un soutien. Ils obtiennent 5 points supplémentaires chaque fois qu’ils remplissent une des conditions suivantes:
+
+- a. un auteur participant au codéveloppement de projet vient de Suisse;
+- b. une attention particulière est portée à l’utilisation durable des ressources;
+- c. le projet concerne un film d’animation ou un film pour enfants.
+
+<sup>4</sup> Si les projets pouvant bénéficier d’un soutien excèdent les crédits disponibles à l’échéance de dépôt des demandes, le soutien va aux projets comptant le plus grand nombre de points.
+
+###### Art. 76o Calcul des aides financières
+
+<sup>1</sup> Au total, la part de la Confédération ne peut dépasser 70 % des coûts imputables.
+
+<sup>2</sup>
+
+Les montants maximaux sont les suivants:
+
+- a. pour les films de fiction et les films d’animation: 50 000 francs;
+- b. pour les films documentaires: 25 000 francs;
+- c. pour les séries: 50 000 francs.
+
+###### Art. 76p Modalités de versement
+
+<sup>1</sup> Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et que la preuve du financement résiduel a été apportée. Elle se monte au maximum à 70 %.
+
+<sup>2</sup> La deuxième tranche est versée après présentation du décompte de projet et d’un bref rapport sur l’état d’avancement et les étapes suivantes du projet.
+
+<sup>3</sup> Si le décompte de projet n’est pas présenté dans les 18 mois suivant le versement de la première tranche, un rapport et un décompte intermédiaires doivent être fournis spontanément. Une prolongation de 6 mois peut être accordée dans des cas motivés.
+
 # Chapitre 4 Dispositions finales
 
-###### Art. 77[^97] Dispositions transitoires
+###### Art. 77[^105] Dispositions transitoires
 
 Le calcul des bonifications de l’aide à la distribution liée au succès (art. 52, al. 4) pour l’année civile 2018 se fait sur la base des montants prévus par l’ancien droit.
 
-###### Art. 77a[^98] Dispositions transitoires relatives à la modification du 18 novembre 2020 (aides à la distribution en rapport avec le COVID-19)
+###### Art. 77a[^106] Dispositions transitoires relatives à la modification du 18 novembre 2020 (aides à la distribution en rapport avec le COVID-19)
 
-<sup>1</sup> Si une demande d’aide sélective à la distribution de films européens au sens des art. 44 à 49 est déposée en 2021 ou 2022, l’aide financière ne peut excéder 70 % des coûts imputables, en dérogation à l’art. 48, al. 1.[^99]
+<sup>1</sup> Si une demande d’aide sélective à la distribution de films européens au sens des art. 44 à 49 est déposée en 2021 ou 2022, l’aide financière ne peut excéder 70 % des coûts imputables, en dérogation à l’art. 48, al. 1.[^107]
 
 <sup>2</sup> Le calcul des bonifications de l’aide liée au succès pour la distribution de films européens prévu à l’art. 52 se fait pour les années civiles 2020 et 2021 sur la base des entrées effectivement réalisées.
 
@@ -1092,19 +1225,27 @@ Le calcul des bonifications de l’aide à la distribution liée au succès (art
 
 <sup>4</sup> Si les bonifications visées aux al. 2 et 3 dépassent les montants disponibles, ce sont les bonifications visées à l’al. 3 qui seront proportionnellement réduites en premier.
 
-<sup>5</sup> Les réinvestissements des bonifications selon les art. 53 à 55 sont soumis au droit applicable au moment du dépôt de la demande. Pour les demandes de réinvestissements déposées en 2021 ou 2022, un taux de 70 % des coûts imputables s’applique, en dérogation à l’art. 54.[^100]
+<sup>5</sup> Les réinvestissements des bonifications selon les art. 53 à 55 sont soumis au droit applicable au moment du dépôt de la demande. Pour les demandes de réinvestissements déposées en 2021 ou 2022, un taux de 70 % des coûts imputables s’applique, en dérogation à l’art. 54.[^108]
 
-###### Art. 77b[^101] Dispositions transitoires de la modification du 18 février 2022
+###### Art. 77b[^109] Dispositions transitoires de la modification du 18 février 2022
 
 La nouvelle base de calcul pour les bonifications de l’aide liée au succès pour la distribution (art. 52, al. 4) s’appliquent pour les entrées réalisées en 2021.
+
+###### Art. 77c[^110] Dispositions transitoires relatives à la modification du 19 décembre 2022
+
+<sup>1</sup> La nouvelle base de calcul pour les bonifications de l’aide liée au succès pour la distribution (art. 52, al. 4) s’appliquent pour les entrées réalisées à partir de 2022.
+
+<sup>2</sup> Pour les demandes déposées en 2023 au titre de l’aide sélective à la distribution selon les art. 44 à 49, la part maximale du réinvestissement sur les coûts imputables est, en dérogation à l’art. 48, al. 1, de 70 %.
+
+<sup>3</sup> Pour les demandes de réinvestissements de bonifications selon les art. 53 à 55 déposées en 2023, la part maximale du réinvestissement sur les coûts imputables est, en dérogation à l’art. 54, de 70 %.
 
 ###### Art. 78 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2016.
 
-<sup>2</sup> ...[^102]
+<sup>2</sup> ...[^111]
 
-<sup>3</sup> Les annexes ont effet jusqu’au 31 décembre 2024.[^103]
+<sup>3</sup> Les annexes ont effet jusqu’au 31 décembre 2024.[^112]
 
 Annexe 1
 
@@ -1239,104 +1380,113 @@ Annexe 3
 
 [^1]: RS 443.1
 [^2]: RS 443.11
-[^3]: Règlement (UE) no 1295/2013 du Parlement européen et du Conseil du 11 décembre 2013 établissant le programme «Europe créative» (2014 à 2020) et abrogeant les décisions no 1718/ 2006/CE, no 1855/2006/CE et no 1041/2009/CE, version du JO L 347 du 20.12.2013, p. 221 à 237.
-[^4]: RS 443.113
-[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^3]: Introduite par le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^4]: Règlement (UE) no 1295/2013 du Parlement européen et du Conseil du 11 décembre 2013 établissant le programme «Europe créative» (2014 à 2020) et abrogeant les décisions no 1718/ 2006/CE, no 1855/2006/CE et no 1041/2009/CE, version du JO L 347 du 20.12.2013, p. 221 à 237.
+[^5]: RS 443.113
 [^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^12]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^13]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^14]: Nouvelle expression selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
-[^17]: Introduit par le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
 [^18]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^19]: Introduit par le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
 [^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
-[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^23]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^25]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^26]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^25]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^26]: Nouvelle expression selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
 [^27]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^28]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^29]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
-[^31]: RS 0.443.2
-[^32]: RS 0.443.3
-[^33]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^34]: Introduite par le ch. I de l’O du DFI du 8 juin 2018 (RO 2018 2353). Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^35]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^36]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^37]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^29]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^31]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^32]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^33]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^34]: RS 0.443.2
+[^35]: RS 0.443.3
+[^36]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^37]: Introduite par le ch. I de l’O du DFI du 8 juin 2018 (RO 2018 2353). Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^38]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^39]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^40]: RS 0.443.2
-[^41]: RS 0.443.3
+[^39]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^40]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
 [^42]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^43]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^44]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^45]: Introduit par le ch. I de l’O du DFI du 8 juin 2018 (RO 2018 2353). Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^46]: RS 0.443.2
-[^47]: RS 0.443.3
-[^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^49]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^50]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^51]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^52]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^43]: RS 0.443.2
+[^44]: RS 0.443.3
+[^45]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^46]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^47]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^48]: Introduit par le ch. I de l’O du DFI du 8 juin 2018 (RO 2018 2353). Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^49]: RS 0.443.2
+[^50]: RS 0.443.3
+[^51]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^52]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^53]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^54]: RS 221.302
-[^55]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^54]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^55]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
 [^56]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^57]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^58]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^59]: Abrogée par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5985).
-[^60]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
-[^61]: Les Règles 2017–2018 – Programme de soutien à la distribution du 13 mars 2017 peuvent être consultées gratuitement à l’adresse suivante: www.coe.int/ > FR > Démocratie > Eurimages > Programmes > Distribution > Réglementation en vigueur.
+[^57]: RS 221.302
+[^58]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^59]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^60]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^61]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^62]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^63]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^65]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^63]: Abrogée par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5985).
+[^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^65]: Les Règles 2017–2018 – Programme de soutien à la distribution du 13 mars 2017 peuvent être consultées gratuitement à l’adresse suivante: www.coe.int/ > FR > Démocratie > Eurimages > Programmes > Distribution > Réglementation en vigueur.
 [^66]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^67]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^68]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^69]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^70]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^71]: RS 443.113
-[^72]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^73]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^70]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^71]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^72]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^73]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^74]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^75]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^76]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^77]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^78]: RS 443.113
-[^79]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^75]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^76]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^77]: RS 443.113
+[^78]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^79]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^80]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^81]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^81]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^82]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^83]: RS 443.113
-[^84]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^83]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^84]: RS 443.113
 [^85]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^86]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^87]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
 [^88]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^89]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^90]: RS 443.113
+[^89]: RS 443.113
+[^90]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^91]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^92]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^93]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^94]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
-[^95]: RS 443.113
-[^96]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^97]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
-[^98]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^94]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^95]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^96]: RS 443.113
+[^97]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^98]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
 [^99]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^100]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^101]: Introduit par le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
-[^102]: Abrogé par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5985).
-[^103]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^100]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^101]: RS 443.113
+[^102]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^103]: Introduit par le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^104]: RS 443.113
+[^105]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2353).
+[^106]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^107]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^108]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^109]: Introduit par le ch. I de l’O du DFI du 18 fév. 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 136).
+[^110]: Introduit par le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
+[^111]: Abrogé par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5985).
+[^112]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
