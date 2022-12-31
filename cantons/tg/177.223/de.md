@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/219594/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung (RRV BesVO)
-vom 21. September 1999 (Stand 1. April 2022)
+vom 21. September 1999 (Stand 1. Januar 2023)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -144,7 +144,7 @@ auf ihre Verwaltungseinheiten, wobei die Gerichte als Verwaltungseinheit des Dep
 Gründe einen anderen Zeitpunkt erfordern. *
 § 8
 Lohnerhöhungen
-1 Lohnerhöhungen setzen sehr gut erfüllte oder gut erfüllte Leistungen voraus. *
+1 Lohnerhöhungen setzen erfüllte Leistungen voraus. *
 2 … *
 3 Der Aufstieg in die Leistungszone IV und Lohnerhöhungen in dieser Zone setzen
 sehr gut erfüllte oder gut erfüllte Leistungen voraus. *
@@ -206,17 +206,14 @@ Fachpersonen anhören.
 2 Die Kommission erlässt ihre schriftliche Empfehlung, die auch der gesuchstellenden Person mitgeteilt wird, in der Regel innert zwei Monaten.
 3 Das Gesuch um Begutachtung kann jederzeit schriftlich oder während einer Sitzung der Kommission mündlich zurückgezogen werden.
 § 13
-Leistungs- und Anerkennungsprämien *
+Leistungsprämien *
 1 Einmalige Leistungsprämien für besondere Einzel- oder Teamleistungen können
 insbesondere ausgerichtet werden für besonders anforderungs- und erfolgreiche
-Projektarbeiten, für Tätigkeiten, die einen überdurchschnittlichen Aufwand oder ein
-besonderes Engagement bedingen oder für Tätigkeiten oder Anforderungen, die weit
-über das Aufgabengebiet gemäss Stellenbeschreibung hinausgehen. *
+Projektarbeiten, für innovative Sonderleistungen, für Tätigkeiten, die einen überdurchschnittlichen Aufwand oder ein besonderes Engagement bedingen, oder für
+Tätigkeiten oder Anforderungen, die vorübergehend über das Aufgabengebiet gemäss Stellenbeschreibung hinausgehen. *
 2 Die Prämien werden im Rahmen der vom Regierungsrat erlassenen Richtlinien von
 der für die Besoldungsanpassung zuständigen Stelle gesprochen.
-3 Für besonders innovative Ideen von Mitarbeiterinnen und Mitarbeitern, die der
-Verbesserung der betrieblichen Leistungsfähigkeit dienen, können im Rahmen der
-vom Regierungsrat zum Ideenmanagement erlassenen Richtlinien Anerkennungsprämien ausgerichtet werden. *
+3 … *
 
 1.2.3. Dienstaltersgeschenk
 § 14
@@ -226,20 +223,19 @@ Kantons tätigen Jahre bis zum vollendeten 65. Altersjahr, einschliesslich einer
 2 Als theoretischer Eintritt gilt der Tag des Eintrittes in den Dienst des Kantons, unter Berücksichtigung allfälliger Unterbrüche.
 3 Bei einem Austritt nach dem vollendeten 60. Altersjahr besteht ein anteilsmässiger
 Anspruch für die seit dem letzten Dienstjubiläum geleisteten Dienstjahre. *
+§ 15
+Dienstunterbrüche
+1 Fällt die Dienstleistung während des Dienstverhältnisses wegen Krankheit, Unfall,
+Schwangerschaft oder Niederkunft, Militärdienst oder bezahltem Urlaub aus, wird
+die Zeit des Unterbruches für die Berechnung der Dienstjahre mitgezählt.
 
 5
 
 177.223
-§ 15
 
 RRV BesVO
 
-Dienstunterbrüche
-
-Fällt die Dienstleistung während des Dienstverhältnisses wegen Krankheit, Unfall,
-Schwangerschaft oder Niederkunft, Militärdienst oder bezahltem Urlaub aus, wird
-die Zeit des Unterbruches für die Berechnung der Dienstjahre mitgezählt.
-2 Die Unterbruchszeit wird ebenfalls angerechnet bei unbezahltem Urlaub von weniger als sechs Monaten oder bei Auflösung des Dienstverhältnisses für weniger als
+Die Unterbruchszeit wird ebenfalls angerechnet bei unbezahltem Urlaub von weniger als sechs Monaten oder bei Auflösung des Dienstverhältnisses für weniger als
 sechs Monate.
 3 Fällt die Dienstleistung wegen unbezahltem Urlaub von längerer Dauer aus oder
 wird das Dienstverhältnis für längere Zeit zur Wahrnehmung familiärer Pflichten
@@ -248,7 +244,7 @@ Dienstjahre mitgezählt.
 4 In besonderen Fällen kann die Wahl- oder Anstellungsinstanz im Einvernehmen
 mit dem Personalamt die Zeit vor dem Unterbruch ganz oder teilweise anrechnen,
 wenn das Dienstverhältnis aus anderen als familiären Gründen aufgelöst wird.
-1
+2
 
 § 16
 Dienstaltersurlaub
@@ -271,17 +267,15 @@ Departement einzureichen.
 Berechnungsgrundlagen
 1 Massgebend für die Berechnung des Dienstaltersgeschenkes sind der Beschäftigungsgrad und die Besoldung inklusive Funktions- und Kompetenzzulage im Monat
 des Jubiläums.
+2 Hat der Beschäftigungsgrad vor dem Dienstjubiläum geändert oder ist er schwankend, wird der Anspruch auf der Grundlage des Durchschnitts des Beschäftigungsgrades der vergangenen fünf Kalenderjahre berechnet. *
+3 Bei Mehrfachanstellungen mit einem Beschäftigungsgrad von über 100 % ist der
+Anspruch auf maximal 100 % begrenzt. *
 
 6
 
 RRV BesVO
 
 177.223
-
-Hat der Beschäftigungsgrad vor dem Dienstjubiläum geändert oder ist er schwankend, wird der Anspruch auf der Grundlage des Durchschnitts des Beschäftigungsgrades der vergangenen fünf Kalenderjahre berechnet. *
-3 Bei Mehrfachanstellungen mit einem Beschäftigungsgrad von über 100 % ist der
-Anspruch auf maximal 100 % begrenzt. *
-2
 
 1.2.4. Familienzulage *
 § 19 *
@@ -315,17 +309,17 @@ Soziale Härtefälle
 1 … *
 2 Besoldungsreduktionen infolge verminderter Leistungsfähigkeit und infolge Anrechnung von Sozialversicherungs- oder anderen Leistungen werden für die Berechnung der Familienzulage nicht berücksichtigt.
 
-7
-
-177.223
-
-RRV BesVO
-
 1.2.5. Funktionszulagen
 § 24
 Zusprechung
 1 Für Zusatzfunktionen kann eine Funktionszulage zugesprochen werden. *
 2 Das Personalamt nimmt vorgängig Stellung.
+
+7
+
+177.223
+
+RRV BesVO
 
 1.2.6. Inkonvenienzzulagen
 § 25
@@ -351,6 +345,10 @@ für Pikettdienst (Bereitschaftsdienst in der eigenen Wohnung): Fr. 2.40 pro
 Stunde3)
 2 Zusätzlich zu den Ansätzen gemäss Abs. 1 wird für Bereitschaftsdienst an arbeitsfreien Tagen eine Grundpauschale von Fr. 33.95 pro Halbtag beziehungsweise
 Fr. 67.85 pro Tag4) ausgerichtet.
+3 Für die während des Bereitschaftsdienstes an Samstagen und öffentlichen Ruhetagen sowie während der Nacht tatsächlich geleistete Arbeit werden nur die Zulagen
+gemäss § 24 ausbezahlt. Die geleistete Arbeitszeit kann kompensiert werden.
+4 Mit Zustimmung des Personalamtes können für Bereitschaftsdienst pauschale Entschädigungen festgelegt werden.
+5 Für das Zeughauspersonal gelten bezüglich des vom Bund angeordneten Bereitschaftsdienstes dessen Vorschriften.
 1)
 2)
 3)
@@ -365,21 +363,18 @@ Indexstand 101.8 Punkte (Basis: 1993)
 
 RRV BesVO
 
+§ 28
+
 177.223
 
-Für die während des Bereitschaftsdienstes an Samstagen und öffentlichen Ruhetagen sowie während der Nacht tatsächlich geleistete Arbeit werden nur die Zulagen
-gemäss § 24 ausbezahlt. Die geleistete Arbeitszeit kann kompensiert werden.
-4 Mit Zustimmung des Personalamtes können für Bereitschaftsdienst pauschale Entschädigungen festgelegt werden.
-5 Für das Zeughauspersonal gelten bezüglich des vom Bund angeordneten Bereitschaftsdienstes dessen Vorschriften.
-3
-
-§ 28
 Inkonvenienzzulagen Polizei
-1 Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder anderen Unannehmlichkeiten verbunden
+
+Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder anderen Unannehmlichkeiten verbunden
 sind, erhalten Polizeibeamtinnen und Polizeibeamte eine Entschädigung.
 2 Die Inkonvenienzentschädigung beträgt jährlich höchstens Fr. 8'0001) für im Aussendienst und Fr. 7'5002) für im Fachdienst tätige Personen.
 3 Das Departement für Justiz und Sicherheit legt die anteilsmässige Zusammensetzung dieser Entschädigung fest.
 4 Das Polizeikommando ordnet die Anteile den Stellen und Personen zu und überprüft diese Anordnung jährlich.
+1
 
 1.2.7. Überstunden
 § 29
@@ -391,6 +386,12 @@ Höhe
 1 Die Zulage für Überstunden beträgt 25 % der auf eine Stunde umgerechneten Besoldung.
 2 Für Überstunden während der Nacht sowie an Samstagen und öffentlichen Ruhetagen wird nur die Zulage oder der Zeitzuschlag gemäss § 26 ausgerichtet.
 
+1.3. Besoldung unter besonderen Umständen
+1.3.1. Allgemein
+§ 31
+Anspruchsberechnung
+1 Die Besoldung bei Krankheit, Unfall, Schwangerschaft, Niederkunft oder Militärdienst wird bei unregelmässiger Beschäftigung in der Regel nach dem vorgesehenen
+Beschäftigungsgrad berechnet.
 1)
 2)
 
@@ -403,14 +404,9 @@ Indexstand 101.8 Punkte (Basis: 1993)
 
 RRV BesVO
 
-1.3. Besoldung unter besonderen Umständen
-1.3.1. Allgemein
-§ 31
-Anspruchsberechnung
-1 Die Besoldung bei Krankheit, Unfall, Schwangerschaft, Niederkunft oder Militärdienst wird bei unregelmässiger Beschäftigung in der Regel nach dem vorgesehenen
-Beschäftigungsgrad berechnet.
-2 Lässt sich die massgebliche Besoldung nicht nach dem vorgesehenen Beschäftigungsgrad ermitteln, ist sie nach dem durchschnittlichen oder dem Beschäftigungsgrad in der gleichen Beschäftigungsperiode des Vorjahres zu berechnen.
+Lässt sich die massgebliche Besoldung nicht nach dem vorgesehenen Beschäftigungsgrad ermitteln, ist sie nach dem durchschnittlichen oder dem Beschäftigungsgrad in der gleichen Beschäftigungsperiode des Vorjahres zu berechnen.
 3 Bei sozialen Härtefällen im Sinne von § 16 BesVO kann die Wahl- oder Anstellungsinstanz die Besoldung, welche im Zusammenhang mit der verminderten Leistungsfähigkeit zugesprochen wurde, weiter ausrichten oder angemessen kürzen.
+2
 
 1.3.2. Krankheit oder Unfall
 § 32
@@ -427,6 +423,14 @@ Arztzeugnis, Vertrauensarzt
 1 Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung der Verwaltungseinheit kann auch bei kürzeren Abwesenheiten ein Arztzeugnis verlangen.
 2 Die Leitung der Verwaltungseinheit kann vertrauensärztliche Untersuchungen anordnen; eine Verweigerung führt zu Kürzung oder Sistierung der Leistungen des
 Kantons.
+3 Dauert eine Abwesenheit wegen Krankheit oder Unfall länger als drei Monate und
+ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist ein ärztlicher Bericht über die
+künftige Arbeitsfähigkeit einzuholen.
+§ 34
+Meldepflichten bei Krankheit oder Unfall
+1 Die vorgesetzte Stelle meldet jede länger als einen Monat ununterbrochen dauernde
+oder kumuliert wiederkehrende Abwesenheit infolge von Krankheit oder Unfall dem
+zuständigen Lohnbüro. *
 
 10
 
@@ -434,17 +438,10 @@ RRV BesVO
 
 177.223
 
-Dauert eine Abwesenheit wegen Krankheit oder Unfall länger als drei Monate und
-ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist ein ärztlicher Bericht über die
-künftige Arbeitsfähigkeit einzuholen.
-3
+Dauert eine Arbeitsunfähigkeit wegen Krankheit oder Unfall länger als sechs Monate und ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist die Mitarbeiterin oder
+der Mitarbeiter durch die Leitung der Verwaltungseinheit schriftlich auf die IVAnmeldung aufmerksam zu machen. *
+2
 
-§ 34
-Meldepflichten bei Krankheit oder Unfall
-1 Die vorgesetzte Stelle meldet Beginn und Ende jeder länger als einen Monat dauernden Abwesenheit infolge von Krankheit oder Unfall dem zuständigen Lohnbüro.
-2 Dauert eine Arbeitsunfähigkeit wegen Krankheit oder Unfall länger als sechs Monate und ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist die Mitarbeiterin oder
-der Mitarbeiter durch die Leitung der Verwaltungseinheit auf die IV-Anmeldung
-aufmerksam zu machen und der Pensionskasse Meldung zu erstatten.
 § 35 *
 Auskunftspflicht bei Subrogation durch den Kanton
 1 Tritt der Kanton gemäss § 21 BesVO in die Schadenersatzansprüche gegenüber einem Dritten ein, hat die Mitarbeiterin oder der Mitarbeiter dem Kanton alle nötigen
@@ -486,6 +483,9 @@ Niederkunft am Tag der Niederkunft. Hiervon kann nur gestützt auf Spezialbestim
 3 Bei Niederkunft vor dem errechneten Termin oder bei Verschiebung des Urlaubs
 Richtung Niederkunft entfällt der Schwangerschaftsurlaub ganz oder teilweise. Am
 Anspruch auf 16 Wochen besoldeten Urlaub ändert nichts.
+3bis Bei Spitalaufenthalt des Neugeborenen unmittelbar nach der Geburt verlängert
+sich der Urlaub um die Dauer der Hospitalisierung, höchstens jedoch um 56 Tage,
+wenn die Voraussetzungen gemäss Art. 16c Abs. 3 des Bundesgesetzes über den Erwerbsersatz (EOG)1) erfüllt sind. *
 4 Bei Niederkunft nach dem errechneten Termin oder bei Vorverschiebung des Urlaubs besteht gleichwohl Anspruch auf 14 Wochen Mutterschaftsurlaub ab der Niederkunft, doch wird die Dauer, die den 16 wöchigen, bezahlten Urlaub übersteigt,
 unbezahlter Urlaub gewährt.
 § 39a * Absenzen, Unterbrechung des bezahlten Urlaubs
@@ -503,14 +503,19 @@ Wiederaufnahme der Erwerbstätigkeit.
 2 Erlaubt der Zustand des Neugeborenen eine Wiederaufnahme der Erwerbstätigkeit
 nach Beendigung des Mutterschaftsurlaubs nicht, besteht Anspruch auf unbezahlten
 Urlaub bis zu drei Monaten.
-3 Betreffend der Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss
-dem Erwerbsersatzgesetz gilt § 21 BesVO analog.
+1)
 
 12
+
+SR 834.1
 
 RRV BesVO
 
 177.223
+
+Betreffend der Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss
+dem Erwerbsersatzgesetz gilt § 21 BesVO analog.
+3
 
 1.3.4. Militärdienst
 § 41
@@ -568,7 +573,7 @@ eingeschlossen sind der 13. Monatslohn und der Anteil für Ferien und Feiertage.
 Stundenteiler
 1 Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche betragen die
 Sollstunden zu 100 % beziehungsweise der Stundenteiler:
-1. * bei 23 Arbeitstagen Ferien: 1'910 Stunden
+1. * bei 25 Arbeitstagen Ferien: 1'894 Stunden
 2. * bei 27 Arbeitstagen Ferien: 1'877 Stunden
 3. * bei 30 Arbeitstagen Ferien: 1'852 Stunden
 2 Zur Berechnung des Stundenansatzes bei Auszahlung von Überstunden oder eines
@@ -588,7 +593,8 @@ Inhaberinnen oder Inhaber einzelner Nebenämter
 Geltung der Besoldungsverordnung
 1 Die Vorschriften der Besoldungsverordnung des Grossen Rates 1) gelten auch für
 die Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter, soweit die folgenden Bestimmungen keine Abweichungen vorsehen.
-2 Es besteht kein Anspruch auf Familienzulage, Dienstaltersgeschenke sowie Besoldung bei Arbeitsverhinderung infolge von Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes. *
+2 Es besteht kein Anspruch auf Familienzulage, Dienstaltersgeschenke, Vaterschaftsurlaub und Betreuungsurlaub sowie Besoldung bei Arbeitsverhinderung infolge von
+Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes. *
 3 Die voll- oder hauptamtlich vom Kanton beschäftigten Magistratspersonen, Mitarbeiterinnen und Mitarbeiter haben grundsätzlich keinen Anspruch auf zusätzliche
 Entschädigung für derartige Einsätze. Soweit ihr Einsatz zu Mehrstunden führt, können diese durch Freizeit kompensiert werden. In begründeten Fällen kann eine Entschädigung zugesprochen werden. Die Begrenzung des Beschäftigungsgrades auf
 110 % bei Mehrfachanstellungen ist einzuhalten. *
@@ -769,11 +775,10 @@ abgegeben und instand gehalten oder eine Entschädigung ausgerichtet.
 Büroentschädigung, Arbeitseinrichtungen
 1 Mitarbeiterinnen und Mitarbeitern werden in der Regel der notwendige Büroraum
 und die Arbeitseinrichtungen zur Verfügung gestellt.
-
 1)
 
 Erhöhung von Fr. 0.65 auf Fr. 0.70 mit RRB Nr. 251 vom 12. April 2022 befristet vom
-1. April 2022 bis zum 31. Dezember 2022.
+1. April 2022 bis zum 31. Dezember 2022. Mit RRB Nr. 714 vom 6. Dezember 2022 verlängert bis zum 31. Dezember 2023.
 
 19
 
@@ -841,7 +846,7 @@ Zuordnung Friedensrichteramt
 1 Friedensrichterinnen und Friedensrichter werden vom Departement für Justiz und
 Sicherheit im Rahmen der Richtpositionskette «Fachexperte» eingereiht. *
 2 Die Geschäftslast der Friedensrichterinnen und Friedensrichter richtet sich nach der
-Anzahl der Schlichtungsverfahren. Grundlage bildet der Jahresdurchschnitt der letzten Legislaturperiode. 475 Schlichtungsverfahren entsprechen 100 Stellenprozenten.
+Anzahl der Schlichtungsverfahren. Grundlage bildet der Jahresdurchschnitt der letzten Legislaturperiode. 340 Schlichtungsverfahren entsprechen 100 Stellenprozenten.
 Das Ergebnis wird auf 5 % auf- oder abgerundet. Die Geschäftslast wird alle vier
 Jahre zu Beginn einer neuen Legislaturperiode aufgrund der Durchschnittszahlen der
 letzten Legislaturperiode neu festgelegt. *
@@ -864,25 +869,9 @@ Personal der Zentralverwaltung zugeordnet. *
 1
 
 3. Übergangs- und Schlussbestimmungen
-§ 87–88 * …
-§ 89
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zur Besoldungsverordnung vom 4. Dezember
-1990 wird aufgehoben.
-§ 90 *
-Übergangsrecht
-1 Allfällige in Anstellungsentscheiden und Arbeitsverträgen zugesicherte Ansprüche
-im Zusammenhang mit Entschädigungen für Auslagen zu dienstlichen Zwecken
-werden unter Wahrung der entsprechenden Kündigungsfristen den ab 1. Dezember
-2006 geltenden Entschädigungsregelungen angepasst.
-§ 90a *
+§ 87–90a *
 
-Übergangsrecht
-
-Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und Niederkunft vor
-dem 1. Juli 2005 antreten, richtet sich der Anspruch während der ganzen Dauer des
-Urlaubes nach bisherigem Recht.
-1
+…
 
 § 90b * Übergangsrecht Grundbuchämter und Notariate
 1 Für die Grundbuchverwalterinnen und -verwalter sowie die Notarinnen und Notare,
@@ -893,20 +882,12 @@ gewährleistet.
 eines Grundbuchamtes und Notariates übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 21 bei 148 % eingereiht.
 3 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
 Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
-
-22
-
-RRV BesVO
-
-177.223
-
-Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
+4 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
 Funktion und der allgemein gültigen Regelung.
-4
-
 § 90c *
 Übergangsrecht Friedensrichter- und Betreibungsämter
-1 Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
+1 Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und
+-richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
 Betreibungsamt geleitet haben, wird die bisherige Besoldung bis zum 31. Dezember
 2021 als Besitzstand per 1. Januar 2016 gewährleistet, sofern sie ab dem 1. Juni
 2016 keine Leitung eines Betreibungsamtes oder die Funktion als Friedensrichterin
@@ -915,10 +896,22 @@ oder -richter übernehmen.
 Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
 3 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
 Funktion und der allgemein gültigen Regelung.
-§ 90d * Übergangsrecht Wiederherstellung
-1 Mitarbeiterinnen und Mitarbeitern, die bis zum 31. März 2022 ihren Anspruch auf
+
+22
+
+RRV BesVO
+
+§ 90d *
+
+177.223
+
+Übergangsrecht Wiederherstellung
+
+Mitarbeiterinnen und Mitarbeitern, die bis zum 31. März 2022 ihren Anspruch auf
 Lohnfortzahlung bei Krankheit oder Unfall gemäss § 36 Abs. 2 anteilsmässig wiederhergestellt haben, wird die Verlängerung des jeweiligen Lohnfortzahlungsjahres
 gewährt.
+1
+
 § 91 *
 
 …
@@ -944,6 +937,7 @@ Erlass
 § 7 Abs. 3
 § 8 Abs. 1
 § 8 Abs. 1
+§ 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 2
 § 8 Abs. 3
@@ -956,7 +950,10 @@ Erlass
 § 9 Abs. 5
 § 11 Abs. 2
 § 13
+§ 13
 § 13 Abs. 1
+§ 13 Abs. 1
+§ 13 Abs. 3
 § 13 Abs. 3
 § 14 Abs. 3
 § 16 Abs. 3
@@ -971,10 +968,6 @@ Titel 1.2.4.
 § 19 Abs. 3
 § 19 Abs. 4
 § 20
-§ 21 Abs. 1
-§ 21 Abs. 2
-§ 22
-§ 23 Abs. 1
 
 24
 
@@ -992,6 +985,7 @@ Beschluss
 25.09.2012
 15.03.2016
 30.11.2021
+06.12.2022
 15.03.2016
 30.11.2021
 09.11.1999
@@ -1004,8 +998,11 @@ Beschluss
 05.12.2000
 25.05.2004
 30.11.2021
+06.12.2022
 30.11.2021
+06.12.2022
 30.11.2021
+06.12.2022
 16.01.2006
 16.01.2006
 16.01.2006
@@ -1018,10 +1015,6 @@ Beschluss
 20.03.2018
 23.11.2010
 23.11.2010
-18.11.2008
-18.11.2008
-18.11.2008
-28.11.2006
 18.11.2008
 
 Inkrafttreten
@@ -1038,6 +1031,7 @@ Inkrafttreten
 01.01.2013
 01.01.2018
 01.01.2022
+01.01.2023
 01.01.2018
 01.01.2022
 01.01.2000
@@ -1050,8 +1044,11 @@ Inkrafttreten
 01.01.2001
 01.06.2004
 01.01.2022
+01.01.2023
 01.01.2022
+01.01.2023
 01.01.2022
+01.01.2023
 01.01.2006
 01.01.2006
 01.01.2006
@@ -1065,16 +1062,13 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2007
-01.01.2009
 
 Änderung
 Erstfassung
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1095,8 +1089,11 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1110,10 +1107,6 @@ geändert
 geändert
 eingefügt
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
 
 Amtsblatt
 ABl. 39/1999
@@ -1129,6 +1122,7 @@ ABl. 39/1999
 40/2012
 11/2016
 48/2021
+49/2022
 11/2016
 48/2021
 45/1999
@@ -1141,8 +1135,11 @@ ABl. 39/1999
 49/2000
 21/2004
 48/2021
+49/2022
 48/2021
+49/2022
 48/2021
+49/2022
 3/2006
 3/2006
 3/2006
@@ -1156,35 +1153,40 @@ ABl. 39/1999
 47/2010
 47/2010
 47/2008
-47/2008
-47/2008
-48/2006
-47/2008
 
 177.223
 
 RRV BesVO
 
 Element
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 22
+§ 23 Abs. 1
 § 23 Abs. 1
 § 24 Abs. 1
 § 29 Abs. 2
 § 32 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
 § 35
 § 36
 § 36
 § 36 Abs. 2
 § 38 Abs. 1bis
 § 39
+§ 39 Abs. 3bis
 § 39a
 § 39a Abs. 3
 § 40
 § 41 Abs. 2
 § 43 Abs. 2
 § 47 Abs. 1, 1.
+§ 47 Abs. 1, 1.
 § 47 Abs. 1, 2.
 § 47 Abs. 1, 3.
 § 47 Abs. 2
+§ 48 Abs. 2
 § 48 Abs. 2
 § 48 Abs. 3
 § 48 Abs. 4
@@ -1203,37 +1205,37 @@ Titel 1.5.3.
 § 56
 § 56 Abs. 1
 § 57
-§ 57 Abs. 1
-§ 58
-§ 59 Abs. 1
-§ 59a
-§ 61 Abs. 2
-§ 64
-§ 64 Abs. 1, 1.
-§ 64 Abs. 1, 1.
-§ 64 Abs. 1, 1.
 
 Beschluss
+18.11.2008
+18.11.2008
+28.11.2006
+18.11.2008
 25.09.2018
 05.12.2000
 05.12.2000
 30.11.2021
+06.12.2022
+06.12.2022
 25.05.2004
 28.06.2005
 30.11.2021
 30.11.2021
 18.11.2014
 28.06.2005
+06.12.2022
 28.06.2005
 10.01.2017
 28.06.2005
 18.11.2008
 25.05.2004
 27.11.2007
+06.12.2022
 27.11.2007
 27.11.2007
 16.01.2006
 18.11.2008
+06.12.2022
 23.11.2010
 23.11.2010
 27.11.2007
@@ -1251,37 +1253,37 @@ Beschluss
 17.04.2012
 17.04.2012
 24.09.2019
-24.09.2019
-25.05.2004
-28.11.2006
-28.11.2006
-28.11.2006
-16.01.2006
-19.11.2013
-20.08.2019
-12.04.2022
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2007
+01.01.2009
 01.01.2019
 01.01.2001
 01.01.2001
 01.01.2022
+01.01.2023
+01.01.2023
 01.06.2004
 01.07.2005
 01.01.2022
 01.04.2022
 01.01.2015
 01.07.2005
+01.01.2023
 01.07.2005
 01.02.2017
 01.07.2005
 01.01.2009
 01.06.2004
 01.01.2008
+01.01.2023
 01.01.2008
 01.01.2008
 01.01.2006
 01.01.2009
+01.01.2023
 01.01.2011
 01.01.2011
 01.01.2008
@@ -1299,18 +1301,15 @@ Inkrafttreten
 01.05.2012
 01.05.2012
 01.10.2019
-01.10.2019
-01.06.2004
-01.12.2006
-01.12.2006
-01.12.2006
-01.01.2006
-01.01.2014
-01.01.2020
-01.04.2022
 
 Änderung
+geändert
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1321,7 +1320,10 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1347,37 +1349,37 @@ aufgehoben
 Titel geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Amtsblatt
+47/2008
+47/2008
+48/2006
+47/2008
 39/2018
 49/2000
 49/2000
 48/2021
+49/2022
+49/2022
 21/2004
 26/2005
 48/2021
 48/2021
 47/2014
 26/2005
+49/2022
 26/2005
 2/2017
 26/2005
 47/2008
 21/2004
 48/2007
+49/2022
 48/2007
 48/2007
 3/2006
 47/2008
+49/2022
 47/2010
 47/2010
 48/2007
@@ -1395,20 +1397,21 @@ Amtsblatt
 16/2012
 16/2012
 39/2019
-39/2019
-21/2004
-48/2006
-48/2006
-48/2006
-3/2006
-47/2013
-34/2019
-16/2022
 
 25
 
 177.223
 Element
+§ 57 Abs. 1
+§ 58
+§ 59 Abs. 1
+§ 59a
+§ 61 Abs. 2
+§ 64
+§ 64 Abs. 1, 1.
+§ 64 Abs. 1, 1.
+§ 64 Abs. 1, 1.
+§ 64 Abs. 1, 1.
 § 65
 § 69
 Titel 2.
@@ -1428,6 +1431,7 @@ Titel 2.
 § 83 Abs. 1
 § 83 Abs. 2
 § 83 Abs. 2
+§ 83 Abs. 2
 § 83 Abs. 3
 § 83 Abs. 3
 § 84
@@ -1435,19 +1439,31 @@ Titel 2.
 § 86 Abs. 1
 § 86 Abs. 2
 § 88
+§ 89
 § 90
+§ 90
+§ 90a
 § 90a
 § 90b
 § 90c
 § 90d
 § 91
-Anhang 1
 
 26
 
 RRV BesVO
 
 Beschluss
+24.09.2019
+25.05.2004
+28.11.2006
+28.11.2006
+28.11.2006
+16.01.2006
+19.11.2013
+20.08.2019
+12.04.2022
+06.12.2022
 25.05.2004
 06.12.2005
 23.11.2010
@@ -1467,6 +1483,7 @@ Beschluss
 12.01.2016
 23.11.2010
 12.01.2016
+23.08.2022
 05.12.2000
 12.01.2016
 12.01.2016
@@ -1474,15 +1491,27 @@ Beschluss
 12.01.2016
 12.01.2016
 25.05.2004
+06.12.2022
 28.11.2006
+06.12.2022
 28.06.2005
+06.12.2022
 12.01.2016
 12.01.2016
 30.11.2021
 30.11.2021
-12.01.2016
 
 Inkrafttreten
+01.10.2019
+01.06.2004
+01.12.2006
+01.12.2006
+01.12.2006
+01.01.2006
+01.01.2014
+01.01.2020
+01.04.2022
+01.01.2023
 01.06.2004
 01.01.2006
 01.01.2011
@@ -1502,6 +1531,7 @@ Inkrafttreten
 01.06.2016
 01.01.2011
 01.06.2016
+01.01.2023
 01.01.2001
 01.06.2016
 01.06.2016
@@ -1509,16 +1539,28 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2004
+01.01.2023
 01.12.2006
+01.01.2023
 01.07.2005
+01.01.2023
 01.06.2016
 01.06.2016
 01.01.2022
 01.01.2022
-01.06.2016
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1537,21 +1579,34 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
 geändert
+aufgehoben
 aufgehoben
 wieder in Kraft
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
-Inhalt geändert
 
 Amtsblatt
+39/2019
+21/2004
+48/2006
+48/2006
+48/2006
+3/2006
+47/2013
+34/2019
+16/2022
+49/2022
 21/2004
 49/2005
 47/2010
@@ -1571,6 +1626,7 @@ Amtsblatt
 2/2016
 47/2010
 2/2016
+34/2022
 49/2000
 2/2016
 2/2016
@@ -1578,13 +1634,36 @@ Amtsblatt
 2/2016
 2/2016
 21/2004
+49/2022
 48/2006
+49/2022
 26/2005
+49/2022
 2/2016
 2/2016
 48/2021
 48/2021
+
+177.223
+
+RRV BesVO
+
+Element
+Anhang 1
+
+Beschluss
+12.01.2016
+
+Inkrafttreten
+01.06.2016
+
+Änderung
+Inhalt geändert
+
+Amtsblatt
 2/2016
+
+27
 
 RRV BesVO
 
