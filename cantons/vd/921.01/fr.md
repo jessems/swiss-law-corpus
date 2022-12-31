@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2022-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ec1f9e15-7676-465f-8407-b08ac77a98fe/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3edb7346-d6a5-4dda-bcd3-06da2acf962b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "portal-html"
 ---
@@ -147,6 +147,8 @@ décrète
 
 <sup>1</sup> Le règlement[^3] fixe les compétences de l'inspecteur cantonal des forêts, des inspecteurs des forêts et des gardes forestiers de triage pour l'exécution de la législation fédérale[^1] et cantonale.
 
+<sup>2</sup> Les inspecteurs des forêts et les gardes forestiers de triage sont compétents pour percevoir, en matière de forêt, chasse, pêche et protection de la nature, les amendes d'ordre de droit fédéral et cantonal.
+
 ###### Art. 15 Domaines cantonaux
 
 <sup>1</sup> Le département administre les biens-fonds propriétés de l'Etat soumis à la législation forestière.
@@ -216,6 +218,7 @@ décrète
 - a. les taxes de compensation ;
 - b. la perception des compensations de la plus-value ;
 - c. les recettes liées à l'exécution de mesures de conservation des forêts.
+- d. le produit des amendes et des amendes d'ordre.
 
 <sup>2</sup> Il est affecté au financement :
 
@@ -903,7 +906,15 @@ décrète
 
 <sup>3</sup> Les dispositions pénales de la loi fédérale sur les forêts[^1] sont réservées.
 
-<sup>4</sup> La poursuite se déroule selon la procédure prévue par la loi sur les contraventions[^21] .
+<sup>4</sup> La poursuite se déroule selon la procédure prévue par la loi sur les contraventions, sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
+
+###### Art. 99a Amendes d'ordre - procédure[^21]
+
+<sup>1</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre (LAO; RS 314.1) est directement applicable aux contraventions au droit cantonal.
+
+###### Art. 99b Amendes d'ordre - définition et montants[^22]
+
+<sup>1</sup> Le Conseil d'Etat définit les contraventions cantonales qui peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces dernières.
 
 ###### Art. 100 Exécution forcée (LFo, art. 50)
 
@@ -911,7 +922,7 @@ décrète
 
 <sup>2</sup> Ces frais sont arrêtés par le service.
 
-<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de la loi fédérale sur la poursuite pour dettes et la faillite[^22] .
+<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de la loi fédérale sur la poursuite pour dettes et la faillite[^23] .
 
 ###### Art. 101 Hypothèque légale (LFo, art. 50)
 
@@ -929,7 +940,7 @@ décrète
 
 ###### Art. 103 Voies de recours (LFo, art. 46)
 
-<sup>1</sup> La loi sur la procédure administrative[^23] est applicable aux recours contre les décisions prises en application de la présente loi.
+<sup>1</sup> La loi sur la procédure administrative[^24] est applicable aux recours contre les décisions prises en application de la présente loi.
 
 # Chapitre VIII Dispositions finales
 
@@ -946,10 +957,10 @@ décrète
 [^3]: Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
 [^4]: Voir l'organigramme de l'Etat de Vaud
 [^5]: Code civil suisse du 10 décembre 1907, RS 210
-[^6]: Historique: Modif. 4 du 13.09.2022 (Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 22, Al. 1, d; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^6]: Historique: Modif. 4 du 13.09.2022 (Introduction Al. 2; entrée en vigueur au 01.01.2023)
 [^7]: Historique: Modif. 1 du 24.04.2018 (Introduction Al. 5; entrée en vigueur au 01.09.2018)
 [^8]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-[^9]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 14, Al. 2; entrée en vigueur au 01.01.2023; Introduction Al. 1, d; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^9]: Historique: Modif. 4 du 13.09.2022 (Introduction Al. 1, d; entrée en vigueur au 01.01.2023)
 [^10]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
 [^11]: Historique: Modif. 5 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 69b; entrée en vigueur au 01.01.2025)
 [^12]: Règlement du 02.03.2005 concernant la protection de la flore (BLV 453.11.1)
@@ -960,11 +971,13 @@ décrète
 [^17]: Code des obligations du 30 mars 1911, RS 220
 [^18]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [^19]: Historique: Modif. 2 du 11.12.2019 (Modification Al. 2; entrée en vigueur au 01.03.2020)
-[^20]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 14, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 22, Al. 1, d; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 99a; entrée en vigueur au 01.01.2023; Introduction Art. 99b; entrée en vigueur au 01.01.2023)
-[^21]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^22]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^23]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^24]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^25]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^26]: Service de l'agriculture
-[^27]: Direction générale de l'environnement
+[^20]: Historique: Modif. 4 du 13.09.2022 (Modification Al. 4; entrée en vigueur au 01.01.2023)
+[^21]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 99a; entrée en vigueur au 01.01.2023)
+[^22]: Historique: Modif. 4 du 13.09.2022 (Introduction Art. 99b; entrée en vigueur au 01.01.2023)
+[^23]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^24]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^25]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^26]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^27]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^28]: Service de l'agriculture
+[^29]: Direction générale de l'environnement
