@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.8"
 title: "Loi sur les subventions"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/219707/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11242"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les subventions (LSub)1)
 
 Etat au
-1er juin 2022
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 7 décembre 1998,
@@ -256,6 +256,8 @@ des économies et qu'elle est dans l'intérêt public.
 
 Dans la mesure où la législation spéciale le permet, le taux de
 subventionnement peut être fixé de manière à favoriser la collaboration.
+Art. 15a6) Les manifestations autorisant ou tolérant l’utilisation de vaisselle
+plastique à usage unique ne peuvent pas bénéficier de subvention cantonale.
 Droit déterminant
 
 Art. 16 Le droit déterminant pour l'octroi ou le refus d'une subvention est celui
@@ -301,7 +303,7 @@ pour les frais qu'il a engagés de bonne foi.
 Section 2: Formes juridiques
 Principes
 
-Art. 206) 1En règle générale, les subventions sont allouées par le biais de
+Art. 207) 1En règle générale, les subventions sont allouées par le biais de
 contrats de droit public.
 2
 
@@ -310,8 +312,20 @@ l'objet de décisions.
 Contrats de droit
 public
 
-Art. 217) 1Le contrat de droit public doit décrire de manière détaillée les
+Art. 218) 1Le contrat de droit public doit décrire de manière détaillée les
 prestations de chaque partie. Il doit revêtir la forme écrite.
+6)
+7)
+8)
+
+4
+
+Introduit par L du 29 juin2021 (FO 2021 N° 27) avec effet au 1er janvier 2023
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022 et L du 29
+mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+
+601.8
 2
 
 Il doit indiquer la base légale permettant l'octroi de la subvention, la nature et le
@@ -320,16 +334,6 @@ montant de la subvention.
 
 Il règle au surplus notamment les points suivants:
 
-6)
-7)
-
-4
-
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022 et L du 29
-mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
-
-601.8
 a) le terme prévu pour le versement de la subvention et, le cas échéant, la durée
 de l'aide;
 b) la durée du contrat et les éventuelles possibilités de résiliation;
@@ -345,7 +349,7 @@ les disponibilités budgétaires votées par le Grand Conseil.
 
 Décisions
 
-Art. 228) Les dispositions de l'article 21 sont applicables par analogie aux
+Art. 229) Les dispositions de l'article 21 sont applicables par analogie aux
 décisions d'octroi de subventions.
 
 Section 3: Calcul et versement des subventions
@@ -365,7 +369,7 @@ les règles qui régissent les marchés publics.
 Subventions à
 l'exploitation
 
-Art. 249) 1Les subventions forfaitaires ou globales au sens de l'article 11 sont
+Art. 2410) 1Les subventions forfaitaires ou globales au sens de l'article 11 sont
 calculées en tenant compte des principes suivants:
 a) les dépenses ne sont prises en compte que dans la mesure où elles sont
 effectivement supportées et pour autant qu'elles soient absolument
@@ -382,21 +386,20 @@ par des subventions ne peuvent être pris en compte que pour le surplus;
 e) les revenus sont pris en compte dans la mesure où ils sont effectivement
 perçus et pour autant que les dépenses nécessaires à leur obtention soient
 subventionnées.
-2
-
-Selon les circonstances, le Conseil d'Etat peut fixer des règles de gestion,
-prescrire l'application d'un plan comptable ou soumettre à son approbation le
-tarif des prestations offertes.
-
-8)
 9)
+10)
 
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 
 5
 
 601.8
+2
+
+Selon les circonstances, le Conseil d'Etat peut fixer des règles de gestion,
+prescrire l'application d'un plan comptable ou soumettre à son approbation le
+tarif des prestations offertes.
 3
 
 Abrogé.
@@ -404,7 +407,7 @@ Abrogé.
 Couverture de
 déficit
 
-Art. 24a10) 1Sous réserve de l'alinéa 2 et des dispositions légales et
+Art. 24a11) 1Sous réserve de l'alinéa 2 et des dispositions légales et
 concordataires contraires, les subventions ne prennent pas la forme d'une
 couverture de déficit.
 2
@@ -426,7 +429,7 @@ subventions cantonales peuvent être versées dans les mêmes conditions.
 Frais
 supplémentaires
 
-Art. 2611) La prise en charge d'un éventuel dépassement du montant de la
+Art. 2612) La prise en charge d'un éventuel dépassement du montant de la
 subvention fixée par le contrat de droit public ou par la décision doit faire l'objet
 d'un avenant au contrat ou d'une décision complémentaire.
 
@@ -443,7 +446,7 @@ nécessaires.
 Collaboration et
 renseignements
 
-Art. 2812) 1La ou le bénéficiaire fournit annuellement un rapport d'activités. Au
+Art. 2813) 1La ou le bénéficiaire fournit annuellement un rapport d'activités. Au
 surplus, il ou elle est tenu-e de collaborer avec l'autorité compétente, ou les
 organes de contrôle qu'elle désigne, aussi bien avant qu'après l'octroi de la
 subvention, en mettant ses dossiers à disposition et en fournissant sur demande
@@ -457,34 +460,35 @@ institutions et
 révision
 1. généralités
 
-Art. 2913) 1Les institutions publiques et privées dont les prestations ou les
+Art. 2914) 1Les institutions publiques et privées dont les prestations ou les
 déficits d'exploitation sont subventionnés par le canton doivent être gérées selon
 les principes de l'utilisation économe et efficace des fonds.
 2
 
 Elles sont tenues de faire réviser leurs comptes par un organe compétent. Le
 Conseil d’Etat peut déterminer le type de contrôle qui doit être effectué, édicter
+
+11)
+
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+13) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+14) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022 et L du 29
+mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+12)
+
+6
+
+601.8
 des normes de révision et exempter les institutions qui perçoivent des
 subventions de faible importance de tout contrôle externe.
 3
 
 Abrogé.
 
-10)
-
-Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-12) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-13) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022 et L du 29
-mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
-11)
-
-6
-
-601.8
 2. audit
 
-Art. 29a14) 1Toute subvention excédant un certain montant doit faire l'objet d'un
+Art. 29a15) 1Toute subvention excédant un certain montant doit faire l'objet d'un
 audit périodique spécifique de l'utilisation de la subvention.
 2
 
@@ -538,7 +542,7 @@ octroyée à tort
 1. résiliation du
 contrat
 
-Art. 3215) 1S'il apparaît que la subvention a été indûment promise ou versée en
+Art. 3216) 1S'il apparaît que la subvention a été indûment promise ou versée en
 violation des dispositions légales applicables ou sur la base d'un état de faits
 inexact ou incomplet, l'autorité résilie le contrat de droit public et exige la
 restitution des prestations indûment versées.
@@ -550,25 +554,25 @@ a) si la ou le bénéficiaire a pris, au vu de l'octroi de la subvention, des me
 qui ne sauraient être annulées sans entraîner des pertes financières
 difficilement supportables;
 b) s'il apparaît qu'il lui était difficile de déceler la violation du droit;
-c) si la présentation inexacte ou incomplète des faits ne lui est pas imputable;
-d) si la résiliation du contrat devait avoir des conséquences graves sur la
-réalisation de tâches prescrites par le droit cantonal ou de tâches de droit
-public déléguées par l'Etat.
 
-14)
 15)
+16)
 
-Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 
 7
 
 601.8
+c) si la présentation inexacte ou incomplète des faits ne lui est pas imputable;
+d) si la résiliation du contrat devait avoir des conséquences graves sur la
+réalisation de tâches prescrites par le droit cantonal ou de tâches de droit
+public déléguées par l'Etat.
 3
 
 Abrogé.
 
-2. révocation de la Art. 3316) Les décisions sont révoquées aux mêmes conditions et avec les
+2. révocation de la Art. 3317) Les décisions sont révoquées aux mêmes conditions et avec les
 décision
 mêmes conséquences.
 Intérêt moratoire
@@ -592,10 +596,10 @@ Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit u
 délai de prescription plus long, ce dernier est applicable.
 Voies de droit
 
-Art. 3617) Les décisions des autorités compétentes sont susceptibles de
+Art. 3618) Les décisions des autorités compétentes sont susceptibles de
 recours conformément à la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197918), et la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale (LCE), du 22 mars 198319).
+(LPJA), du 27 juin 197919), et la loi sur l'organisation du Conseil d'Etat et de
+l'administration cantonale (LCE), du 22 mars 198320).
 
 CHAPITRE 4
 Dispositions transitoires et finales
@@ -621,28 +625,28 @@ Les décisions prises et les contrats conclus avant l'entrée en vigueur de la
 présente loi restent soumis à l'ancien droit jusqu'à l'échéance de leur durée de
 validité. Ils peuvent toutefois être adaptés au nouveau droit si celui-ci est plus
 favorable pour le bénéficiaire.
+
+17)
+
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+19) RSN 152.130
+20) RSN 152.100
+18)
+
+8
+
+601.8
 Disposition
 transitoire à la
 modification du 7
 décembre 2021
 
-Art. 38a20) 1Les décisions et contrats de prestations prévoyant la couverture de
+Art. 38a21) 1Les décisions et contrats de prestations prévoyant la couverture de
 déficit restent valables jusqu'à leur échéance. Leur éventuel renouvellement doit
 être conçu de manière à ce qu'aucune subvention garantissant un déficit de
 manière non conforme à la présente loi ne soit versée dès la sixième année
 après l'entrée en vigueur de la présente loi.
-16)
-
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-18) RSN 152.130
-19) RSN 152.100
-20) Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-17)
-
-8
-
-601.8
 2
 
 Les dispositions légales cantonales prévoyant la couverture de déficit doivent
@@ -664,5 +668,9 @@ Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 31 mars 1999. L'entrée en vigueur est
 fixée avec effet au 1er avril 1999.
+
+21)
+
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 
 9
