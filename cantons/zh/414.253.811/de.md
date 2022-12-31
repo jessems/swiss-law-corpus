@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.811"
 title: "Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://zh.odat.ch/cc/414.253.811-116.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.811-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,12 +34,12 @@ Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Vertiefungen
 
 <sup>1</sup> Die ZHAW bietet am Departement Wirtschaft, Management und Recht die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an.[^1]
 
-<sup>2</sup> Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:
+<sup>2</sup> Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:[^4]
 
-- a. Accounting, Controlling, Auditing,
-- b. Banking and Finance,
-- c. [^4] Behavioral Design,
-- d. Economics and Politics,
+- a. Banking and Finance,
+- b. [^5] Behavioral Design,
+- c. Economics and Politics,
+- d. Financial Management,
 - e. General Management,
 - f. Marketing,
 - g. Risk and Insurance.
@@ -51,17 +51,17 @@ Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Vertiefungen
 
 ###### § 4 Studienform
 
-<sup>1</sup> Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium geführt werden.[^5]
+<sup>1</sup> Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium geführt werden.[^6]
 
 <sup>2</sup> Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist erst nach bestandenem Assessment möglich.
 
 ###### § 5 Anrechnung von ECTS-Credits
 
-<sup>1</sup> An der ZHAW oder andernorts erworbene ECTS-Credits[^6] werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
+<sup>1</sup> An der ZHAW oder andernorts erworbene ECTS-Credits[^7] werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 
 <sup>2</sup> Die Studienleitung entscheidet über Ausnahmen.
 
-###### § 6[^7]
+###### § 6[^8]
 
 ###### § 7 Wiederholung von Modulen
 
@@ -71,13 +71,15 @@ Wer ein Modul nicht besteht, muss alle Leistungsnachweise des Moduls wiederholen
 
 ###### § 8 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Das Departement Wirtschaft, Management und Recht der ZHAW stützt sich dabei auf die Vorgaben des Berufsmaturitätsreglements des Kantons Zürich vom 8. September 2014[^8].[^9]
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Das Departement Wirtschaft, Management und Recht der ZHAW stützt sich dabei auf die Vorgaben des Berufsmaturitätsreglements des Kantons Zürich vom 8. September 2014[^9].[^10]
 
 <sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
-###### § 9[^9] Endgültige Abweisung an einer anderen Hochschule
+###### § 9[^10] Endgültige Abweisung
 
-Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium im inhaltlich entsprechenden Studiengang verweigert. Die Entscheidung liegt bei der Studienleitung.
+<sup>1</sup> Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium im inhaltlich entsprechenden Studiengang verweigert. Die Entscheidung liegt bei der Studienleitung.
+
+<sup>2</sup> Personen, die in den Studiengängen Angewandtes Recht oder Wirtschaftsrecht endgültig abgewiesen wurden, wird die Zulassung zum jeweils anderen Studiengang verweigert.[^11]
 
 # C. Assessmentstufe
 
@@ -85,11 +87,11 @@ Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewi
 
 <sup>1</sup> Die ersten zwei Semester im Vollzeitstudium und die ersten drei Semester im Teilzeitstudium bilden die Assessmentstufe.
 
-<sup>2</sup> Die Assessmentstufe umfasst 60 ECTS-Credits[^6].
+<sup>2</sup> Die Assessmentstufe umfasst 60 ECTS-Credits[^7].
 
 ###### § 11 Modulgruppe
 
-<sup>1</sup> Die Assessmentstufe bildet eine Modulgruppe. Zur Berechnung der Modulgruppennote werden die Modulnoten nach ECTS-Credits[^6] gewichtet.
+<sup>1</sup> Die Assessmentstufe bildet eine Modulgruppe. Zur Berechnung der Modulgruppennote werden die Modulnoten nach ECTS-Credits[^7] gewichtet.
 
 <sup>2</sup> Nicht bestandene Module der Assessmentstufe können nur nach Nichtbestehen des gesamten Assessments wiederholt werden.
 
@@ -97,7 +99,7 @@ Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewi
 
 <sup>1</sup> Ein Wechsel der Vertiefung während des Assessments ist nicht möglich.
 
-<sup>2</sup> Wer das Assessment in einer Vertiefung nicht besteht, kann für die Wiederholung in eine andere Vertiefung wechseln. Das Assessment in einem Studiengang darf insgesamt einmal wiederholt werden.[^5]
+<sup>2</sup> Wer das Assessment in einer Vertiefung nicht besteht, kann für die Wiederholung in eine andere Vertiefung wechseln. Das Assessment in einem Studiengang darf insgesamt einmal wiederholt werden.[^6]
 
 ###### § 13 Abschluss
 
@@ -108,9 +110,9 @@ Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewi
 - c. 240 ECTS-Notenpunkte erreicht wurden,
 - d. höchstens 12 Minus-ECTS-Notenpunkte erreicht wurden.
 
-<sup>2</sup> ECTS-Notenpunkte errechnen sich aus der Modulnote multipliziert mit der Anzahl ECTS-Credits[^6] des Moduls.
+<sup>2</sup> ECTS-Notenpunkte errechnen sich aus der Modulnote multipliziert mit der Anzahl ECTS-Credits[^7] des Moduls.
 
-<sup>3</sup> Minus-ECTS-Notenpunkte errechnen sich aus der Differenz zwischen einer ungenügenden Note und der Note 4,0, multipliziert mit der Anzahl ECTS-Credits[^6] des Moduls.
+<sup>3</sup> Minus-ECTS-Notenpunkte errechnen sich aus der Differenz zwischen einer ungenügenden Note und der Note 4,0, multipliziert mit der Anzahl ECTS-Credits[^7] des Moduls.
 
 # D. Hauptstudium
 
@@ -118,7 +120,7 @@ Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewi
 
 Der Beginn des Hauptstudiums in einer Vertiefung setzt das Bestehen des Assessments in der jeweiligen Vertiefung voraus.
 
-###### § 15[^5] Modulgruppe
+###### § 15[^6] Modulgruppe
 
 <sup>1</sup> Das Hauptstudium bildet in der Regel eine Modulgruppe. Zur Berechnung der Note des Hauptstudiums werden die Modulnoten nach ECTS-Credits gewichtet.
 
@@ -128,7 +130,9 @@ Der Beginn des Hauptstudiums in einer Vertiefung setzt das Bestehen des Assessme
 
 ###### § 16 Wechsel der Vertiefung
 
-Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008[^3].
+Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums richtet sich sinngemäss nach
+
+§ 18 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008[^3].
 
 ###### § 17 Abschluss
 
@@ -138,7 +142,7 @@ Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums richtet sich sinngemäs
 - b. keine Modulnote 1 und keine Modulbewertung «nicht bestanden» erzielt wurde,
 - c. 480 ECTS-Notenpunkte erreicht wurden,
 - d. höchstens 18 Minus-ECTS-Notenpunkte erreicht wurden,
-- e. [^10] die nicht zur Modulgruppe gehörenden Module bestanden sind.
+- e. [^12] die nicht zur Modulgruppe gehörenden Module bestanden sind.
 
 <sup>2</sup> Die Berechnung der ECTS-Notenpunkte und der Minus-ECTS-Notenpunkte richtet sich nach § 13 Abs. 2 und 3.
 
@@ -146,21 +150,21 @@ Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums richtet sich sinngemäs
 
 ###### § 18 Expertinnen und Experten
 
-<sup>1</sup> Mündliche Prüfungen werden von einer oder einem Dozierenden unter Beizug einer Expertin oder eines Experten abgenommen.[^9]
+<sup>1</sup> Mündliche Prüfungen werden von einer oder einem Dozierenden unter Beizug einer Expertin oder eines Experten abgenommen.[^10]
 
 <sup>2</sup> Als Expertinnen und Experten werden Dozierende der ZHAW eingesetzt. Die Studienleitung kann Ausnahmen bewilligen.
 
-<sup>3</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.[^5]
+<sup>3</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.[^6]
 
 <sup>4</sup> Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
 
 ###### § 19 Bachelorarbeit
 
-<sup>1</sup> Mit der Bachelorarbeit kann im Vollzeitstudium ab dem dritten Semester des Hauptstudiums, im Teilzeitstudium ab dem vierten Semester des Hauptstudiums begonnen werden. Der Anhang bestimmt den genauen Zeitpunkt.[^5]
+<sup>1</sup> Mit der Bachelorarbeit kann im Vollzeitstudium ab dem dritten Semester des Hauptstudiums, im Teilzeitstudium ab dem vierten Semester des Hauptstudiums begonnen werden. Der Anhang bestimmt den genauen Zeitpunkt.[^6]
 
 <sup>2</sup> Die Studienleitung kann Ausnahmen bewilligen.
 
-###### § 20[^7]
+###### § 20[^8]
 
 # F. Studienabschluss und Bachelordiplom
 
@@ -170,13 +174,13 @@ Das Bachelordiplom wird erteilt, wenn
 
 - a. das Assessment und das Hauptstudium bestanden sind,
 - b. die Bachelorarbeit bestanden ist.
-- c. . . .[^11]
+- c. . . .[^13]
 
-###### § 22[^6] Abschlussnote
+###### § 22[^7] Abschlussnote
 
 Die Abschlussnote setzt sich aus den Modulnoten der Pflicht- und der promotionsrelevanten Wahlpflichtmodule im Assessment und im Hauptstudium zusammen. Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 22a[^12] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 22a[^14] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -187,15 +191,15 @@ Die Abschlussnote setzt sich aus den Modulnoten der Pflicht- und der promotionsr
 
 <sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
-###### § 23 Titel
+###### § 23[^4] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
-- a. [^13] Bachelor of Science ZFH in Angewandtem Recht,
-- b. Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in [Vertiefungsrichtung],
-- c. [^14] Bachelor of Science ZFH in International Management,
-- d. [^5] Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung],
-- e. Bachelor of Science ZFH in Wirtschaftsrecht.
+- a. Bachelor of Science ZHAW in Angewandtem Recht,
+- b. Bachelor of Science ZHAW in Betriebsökonomie mit Vertiefung in [Vertiefungsrichtung],
+- c. Bachelor of Science ZHAW in International Management,
+- d. Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung],
+- e. Bachelor of Science ZHAW in Wirtschaftsrecht.
 
 # G. Schlussbestimmungen
 
@@ -243,29 +247,29 @@ Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in 
 
 Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in Business Information Technology schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in Business Information Technology» ab.
 
-# J. Übergangsbestimmungen zur Änderung vom 3. November 2016[^14]
+# J. Übergangsbestimmungen zur Änderung vom 3. November 2016[^16]
 
-###### § 31[^14] Allgemein
+###### § 31[^16] Allgemein
 
 Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in International Management begonnen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 32[^14] Studierende im Assessment
+###### § 32[^16] Studierende im Assessment
 
 <sup>1</sup> Studierende, die das Assessment im Studiengang Betriebsökonomie mit Vertiefung in International Management nicht bestanden haben, wiederholen das Assessment im Studiengang International Management.
 
 <sup>2</sup> Bereits erbrachte Leistungen werden vollumfänglich angerechnet.
 
-###### § 33[^14] Studierende im Hauptstudium
+###### § 33[^16] Studierende im Hauptstudium
 
 Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in International Management schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in International Management» ab.
 
-# K. Übergangsbestimmungen zur Änderung vom 20. August 2020[^10]
+# K. Übergangsbestimmungen zur Änderung vom 20. August 2020[^12]
 
-###### § 34[^10] Allgemein
+###### § 34[^12] Allgemein
 
 Studierende, die ihr Studium im Studiengang Wirtschaftsinformatik begonnen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 35[^10] Studierende im Assessment
+###### § 35[^12] Studierende im Assessment
 
 <sup>1</sup> Studierende im Vollzeitstudium, die im Frühlingssemester 2021 das Assessment nicht bestanden haben, wiederholen das Assessment nach der Regelung gemäss der Änderung vom 20. August 2020.
 
@@ -273,19 +277,29 @@ Studierende, die ihr Studium im Studiengang Wirtschaftsinformatik begonnen haben
 
 <sup>3</sup> Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
-###### § 36[^1] Studierende im Hauptstudium
+###### § 36[^4] Studierende im Hauptstudium
 
-<sup>1</sup> Studierende, die ab dem Frühlingssemester 2022 mit dem Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen. Sie schliessen mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
+<sup>1</sup> Studierende, die ab dem Frühlingssemester 2022 mit dem Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen. Sie schliessen mit dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
 
-<sup>2</sup> Die Studierenden, die das Hauptstudium noch ohne Vertiefung begonnen haben, schliessen bis Ende des Frühlingssemesters 2024 mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik» ab. Danach schliessen sie mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in Business Information Systems» ab.
+<sup>2</sup> Die Studierenden, die das Hauptstudium noch ohne Vertiefung begonnen haben, schliessen bis Ende des Frühlingssemesters 2024 mit dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik» ab. Danach schliessen sie mit dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in Business Information Systems» ab.
 
-# Anhang[^1] zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften
+# L. Übergangsbestimmungen zur Änderung vom 2. Juni 2022[^11]
+
+###### § 37[^11] Studierende im Studiengang Betriebsökonomie, Vertiefung Accounting, Controlling, Auditing
+
+<sup>1</sup> Studierende im Studiengang Betriebsökonomie, Vertiefung Accounting, Controlling, Auditing, die das Studium bis Ende Frühlingssemester 2026 erfolgreich beendet haben, schliessen mit dem Titel «Bachelor of Science ZHAW in Betriebsökonomie mit Vertiefung in Accounting, Controlling, Auditing» ab.
+
+<sup>2</sup> Alle anderen Studierenden schliessen mit dem Titel «Bachelor of Science ZHAW in Betriebsökonomie mit Vertiefung in Financial Management» ab.
+
+<sup>3</sup> Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
+
+# Anhang[^11] zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -298,17 +312,19 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: Fassung gemäss B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft seit 1. November 2021.
 [^2]: OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
 [^3]: LS 414.252.3.
-[^4]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 14; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
-[^5]: Fassung gemäss B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
-[^6]: Fassung gemäss B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^7]: Aufgehoben durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^8]: LS 413.326.
-[^9]: Fassung gemäss B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^10]: Eingefügt durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
-[^11]: Aufgehoben durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
-[^12]: Eingefügt durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^13]: Eingefügt durch B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft seit 1. November 2021.
-[^14]: Eingefügt durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 514; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^5]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 14; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
+[^6]: Fassung gemäss B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
+[^7]: Fassung gemäss B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^8]: Aufgehoben durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^9]: LS 413.326.
+[^10]: Fassung gemäss B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^11]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 514; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^12]: Eingefügt durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
+[^13]: Aufgehoben durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
+[^14]: Eingefügt durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^15]: Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
-[^16]: Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
-[^17]: Aufgehoben durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^16]: Eingefügt durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^17]: Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
+[^18]: Aufgehoben durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^19]: Eingefügt durch B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft seit 1. November 2021.
