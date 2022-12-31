@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Internationales Übereinkommen von 1978 über Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten, vom 7. Juli 1978 (mit Anlage)"
 lang: "de"
-version: "2020-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20200818/de/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20200818-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20230101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,13 @@ Internationales Übereinkommen von 1978*<br>*über Normen für die Ausbildung, d
 
 Abgeschlossen in London am 7. Juli 1978
 
-Von der Bundesversammlung genehmigt am *9.*März 1987[^1]
+Von der Bundesversammlung genehmigt am 9. März 1987[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987
 
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 18. August 2020)
+(Stand am 1. Januar 2023)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -35,7 +35,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. I Allgemeine Verpflichtungen aufgrund des Übereinkommens
 
-<sup>1.</sup> Die Vertragsparteien verpflichten sich, dem Übereinkommen und seiner Anlage[^2], die Bestandteil des Übereinkommens ist, Wirksamkeit zu verleihen. Jede Bezugnahme auf das Übereinkommen ist gleichzeitig eine Bezugnahme auf die Anlage.
+<sup>1.</sup> Die Vertragsparteien verpflichten sich, dem Übereinkommen und seiner Anlage, die Bestandteil des Übereinkommens ist, Wirksamkeit zu verleihen. Jede Bezugnahme auf das Übereinkommen ist gleichzeitig eine Bezugnahme auf die Anlage.
 
 <sup>2.</sup> Die Vertragsparteien verpflichten sich, alle Gesetze, Verordnungen, Ausführungsbestimmungen und sonstigen Vorschriften zu erlassen und alle sonstigen Massnahmen zu treffen, die erforderlich sind, um dem Übereinkommen volle Wirksamkeit zu verleihen und dadurch zu gewährleisten, dass im Hinblick auf den Schutz des menschlichen Lebens und der Sachwerte auf See sowie im Hinblick auf den Schutz der Meeresumwelt die Seeleute an Bord von Schiffen zur Erfüllung ihrer Aufgaben befähigt und tauglich sind.
 
@@ -47,7 +47,7 @@ Im Sinne des Übereinkommens haben, soweit nicht ausdrücklich etwas anderes bes
 - b) der Ausdruck «Verwaltung» bezeichnet die Regierung der Vertragspartei, deren Flagge das Schiff zu führen berechtigt ist;
 - c) der Ausdruck «Fähigkeitsausweis» bezeichnet eine gültige Urkunde beliebiger Bezeichnung, die von oder mit Genehmigung der Verwaltung ausgestellt oder von ihr anerkannt ist und deren Inhaber ermächtigt ist, die darin genannten oder nach den nationalen Vorschriften zulässigen Aufgaben wahrzunehmen;
 - d) der Ausdruck «Inhaber eines Fähigkeitsausweises» bezeichnet den ordnungsgemässen Besitz eines Fähigkeitsausweises;
-- e) der Ausdruck «Organisation» bezeichnet die Zwischenstaatliche Beratende Seeschiffahrts‑Organisation[^3] (IMCO);
+- e) der Ausdruck «Organisation» bezeichnet die Zwischenstaatliche Beratende Seeschiffahrts‑Organisation[^2] (IMCO);
 - f) der Ausdruck «Generalsekretär» bezeichnet den Generalsekretär der Organisation;
 - g) der Ausdruck «Seeschiff» bezeichnet ein Schiff, das nicht ausschliesslich auf Binnengewässern oder in beziehungsweise in unmittelbarer Nähe von geschützten Gewässern oder in Gebieten verkehrt, die einer Hafenordnung unterliegen;
 - h) der Ausdruck «Fischereifahrzeug» bezeichnet ein Fahrzeug, das für den Fang von Fischen, Walen, Seehunden, Walrossen oder anderen Lebewesen des Meeres verwendet wird;
@@ -211,7 +211,7 @@ Dieses Übereinkommen kann nach einem der beiden folgenden Verfahren geändert w
 
 <sup>1.</sup> Das Übereinkommen wird beim Generalsekretär hinterlegt; dieser übermittelt allen Staaten, die das Übereinkommen unterzeichnet haben oder ihm beigetreten sind, beglaubigte Abschriften.
 
-<sup>2.</sup> Sobald das Übereinkommen in Kraft tritt, übermittelt der Generalsekretär dem Generalsekretär der Vereinten Nationen den Wortlaut zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^4].
+<sup>2.</sup> Sobald das Übereinkommen in Kraft tritt, übermittelt der Generalsekretär dem Generalsekretär der Vereinten Nationen den Wortlaut zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^3].
 
 ###### Art. XVII Sprachen
 
@@ -223,7 +223,7 @@ Geschehen zu London am 7. Juli 1978.
 
 (Es folgen die Unterschriften)
 
-Anhang
+Anlage
 
 Geltungsbereich am 18. August 2020
 
@@ -407,12 +407,11 @@ Geltungsbereich am 18. August 2020
 | Vietnam | 18. Dezember | 1990 B | 18. März | 1991 |
 | Zypern | 28. März | 1985 B | 28. Juni | 1985 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 3. Nov. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.<br>Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Das Übereinkommen gilt nicht für Grönland. |  |  |  |  |
 | <sup>c</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 9. März 1987 (AS 1988 1240).
-[^2]: Der Text dieser Anlage und seiner Änderungen wird in der AS nicht veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich (siehe AS 1993 2512, 2008 187).
-[^3]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschifffahrts-Organisation».
-[^4]: SR 0.120
+[^2]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschifffahrts-Organisation».
+[^3]: SR 0.120

@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe)"
 lang: "fr"
-version: "2020-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20200818/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20200818-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20230101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 décembre 1987
 
 Entrée en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 18 août 2020)
+(État le 1<sup>er</sup> janvier 2023)
 
 Les Parties à la présente Convention,
 
@@ -240,7 +240,7 @@ Annexe
 
 Champ d’application le 18 août 2020
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 27 juillet | 1983 A | 28 avril | 1984 |
 | Albanie | 20 mars | 2002 A | 20 juin | 2002 |
@@ -270,7 +270,7 @@ Champ d’application le 18 août 2020
 | Cap-Vert | 18 septembre | 1989 A | 18 décembre | 1989 |
 | Chili* | 9 juin | 1987 A | 9 septembre | 1987 |
 | Chine* | 8 juin | 1981 | 28 avril | 1984 |
-| [tab]Hong Kong <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Macao | 18 mai | 2005 | 18 mai | 2005 |
 | Chypre | 28 mars | 1985 A | 28 juin | 1985 |
 | Colombie | 27 juillet | 1981 A | 28 avril | 1984 |
@@ -284,8 +284,7 @@ Champ d’application le 18 août 2020
 | Croatie | 27 juillet | 1992 S | 8 octobre | 1991 |
 | Cuba | 5 décembre | 1989 A | 5 mars | 1990 |
 | Danemark* <sup>b</sup> | 20 janvier | 1981 | 28 avril | 1984 |
-| [tab]Îles Féroé | 20 janvier | 1981 | 28 avril | 1984 |
-| Djibouti | 12 octobre | 2015 | 12 janvier | 2016 |
+| Îles Féroé | 20 janvier | 1981 | 28 avril | 1984 |
 | Dominique | 21 juin | 2000 A | 21 septembre | 2000 |
 | Égypte | 22 septembre | 1980 A | 28 avril | 1984 |
 | El Salvador | 29 novembre | 2012 A | 1<sup>er</sup> mars | 2013 |
@@ -304,12 +303,10 @@ Champ d’application le 18 août 2020
 | Géorgie | 19 avril | 1994 A | 19 juillet | 1994 |
 | Ghana | 26 janvier | 1989 A | 26 avril | 1989 |
 | Grèce | 22 mars | 1983 | 28 avril | 1984 |
-| Grenade | 28 juin | 2004 A | 28 juin | 2004 |
 | Guatemala | 17 septembre | 2002 A | 17 décembre | 2002 |
 | Guinée | 5 août | 1994 A | 5 novembre | 1994 |
 | Guinée-Bissau | 24 octobre | 2016 A | 24 janvier | 2017 |
 | Guinée équatoriale | 24 avril | 1996 A | 24 juillet | 1996 |
-| Guyana | 26 novembre | 1997 | 26 février | 1998 |
 | Haïti | 6 avril | 1989 A | 6 juillet | 1989 |
 | Honduras | 24 septembre | 1985 A | 24 décembre | 1985 |
 | Hongrie | 15 octobre | 1985 A | 15 janvier | 1986 |
@@ -379,15 +376,14 @@ Champ d’application le 18 août 2020
 | République dominicaine | 9 juin | 2016 A | 9 septembre | 2016 |
 | Roumanie | 11 janvier | 1993 A | 11 avril | 1993 |
 | Royaume-Uni | 28 novembre | 1980 | 28 avril | 1984 |
-| [tab]Bermudes | 30 décembre | 1988 | 1<sup>er</sup> janvier | 1989 |
-| [tab]Gibraltar | 27 septembre | 1995 | 27 septembre | 1995 |
-| [tab]Île de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
-| [tab]Îles Cayman | 5 avril | 1991 | 1<sup>er</sup> avril | 1991 |
+| Bermudes | 30 décembre | 1988 | 1<sup>er</sup> janvier | 1989 |
+| Gibraltar | 27 septembre | 1995 | 27 septembre | 1995 |
+| Île de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
+| Îles Cayman | 5 avril | 1991 | 1<sup>er</sup> avril | 1991 |
 | Îles Vierges britanniques | 19 juin | 2006 | 19 juin | 2006 |
 | Russie | 9 octobre | 1979 Si | 28 avril | 1984 |
-| Sainte-Lucie | 20 mai | 2004 A | 20 avril | 2004 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 juin | 2004 |
-| Saint-Vincent-et-les‑Grenadines | 28 juin | 1995 A | 28 septembre | 1995 |
+| Saint-Vincent-et-les‑<br> Grenadines | 28 juin | 1995 A | 28 septembre | 1995 |
 | Samoa | 24 mai | 1993 A | 24 août | 1993 |
 | Sao Tomé-et-Principe | 29 octobre | 1998 A | 29 janvier | 1999 |
 | Sénégal | 16 janvier | 1997 A | 16 avril | 1997 |
@@ -418,7 +414,7 @@ Champ d’application le 18 août 2020
 | Venezuela | 13 octobre | 1987 A | 13 janvier | 1988 |
 | Vietnam | 18 décembre | 1990 A | 18 mars | 1991 |
 | Yémen | 14 février | 2005 A | 14 mai | 2005 |
-| * Réserves et déclarations.Les réserves, déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Du 3 nov. 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup>La Convention ne s’applique pas au Groënland.<sup>c</sup>La Convention ne s’applique pas à Tokelau. |  |  |  |  |
+| * Réserves et déclarations.Les réserves, déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de code, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 3 nov. 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> La Convention ne s’applique pas au Groënland.<sup>c</sup> La Convention ne s’applique pas à Tokelau. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. b de l’AF du 9 mars 1987 (RO 1988 1240).
 [^2]: Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime Internationale».
